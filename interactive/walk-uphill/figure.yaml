@@ -1,0 +1,59 @@
+# Q2, chapter 5. The reader chooses a start on the test surface and follows the walk to a pass step by step. The rule is Step of examples/Q2/pass: up along the
+# soft direction, down along the stiff one, no step longer than 0.1, and the end at a slope below 0.001. The still picture is figs/Q2/q2-05-walk-uphill.py.
+inputs:
+  - key: x
+    label: {en: "Start, x", vi: "Điểm bắt đầu, x"}
+    min: -1.5
+    max: 1.2
+    step: 0.05
+    start: -0.7
+  - key: y
+    label: {en: "Start, y", vi: "Điểm bắt đầu, y"}
+    min: -0.2
+    max: 2
+    step: 0.05
+    start: 1.2
+  - key: k
+    label: {en: "Steps", vi: "Số bước đã đi"}
+    min: 0
+    max: 40
+    step: 1
+    start: 6
+readout:
+  - key: step
+    label: {en: "Step", vi: "Bước thứ"}
+    unit: ""
+    digits: 0
+  - key: height
+    label: {en: "Height at this place", vi: "Độ cao tại đây"}
+    unit: ""
+    digits: 1
+say:
+  way:
+    en: "On the way. Each step goes up along the soft direction and down along the stiff one."
+    vi: "Đang trên đường. Mỗi bước đi lên theo hướng mềm và đi xuống theo hướng cứng."
+  high:
+    en: "The walk stands on the high pass. The slopes are zero here."
+    vi: "Cuộc đi đã đứng trên đèo cao. Ở đây các độ dốc bằng 0."
+  low:
+    en: "The walk stands on the low pass. The slopes are zero here."
+    vi: "Cuộc đi đã đứng trên đèo thấp. Ở đây các độ dốc bằng 0."
+  never:
+    en: "After 40 steps it is still on no pass. Most walks like this one never come to a pass."
+    vi: "Sau 40 bước nó vẫn chưa tới đèo nào. Phần lớn những cuộc đi như vậy không bao giờ tới đèo."
+# The numbers of the checks were computed with figs/Q2/_q2_05.py in Python.
+checks:
+  - in: {x: -0.7, y: 1.2, k: 8}
+    out: {step: 8, height: -34.4825845925, say: way}
+  - in: {x: -0.7, y: 1.2, k: 40}
+    out: {step: 13, height: -40.6648435087, say: high}
+  - in: {x: 0.5, y: 0.0, k: 40}
+    out: {step: 11, height: -72.2489401123, say: low}
+  - in: {x: -1.0, y: 0.8, k: 2}
+    out: {step: 2, height: -42.6637405658, say: way}
+  - in: {x: -0.5, y: 1.5, k: 40}
+    out: {step: 40, height: 29.2927644861, say: never}
+  - in: {x: -0.55, y: 1.45, k: 0}
+    out: {step: 0, height: -146.671478407, say: way}
+  - in: {x: 1.0, y: 1.0, k: 40}
+    out: {step: 23, height: -40.6648435087, say: high}

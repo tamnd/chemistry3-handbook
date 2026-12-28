@@ -1,0 +1,53 @@
+# Q2, chapter 5. The land z = (y^2 - x^2) / 2 around a pass, as a model that the reader turns. A driver goes along x and a walker along the ridge, y.
+# Heights are counted from the pass, in the unit of the lengths. The still picture is figs/Q2/q2-05-pass-from-two-sides.py.
+uses: space
+inputs:
+  - key: s
+    label: {en: "Place of the two people, from the pass", vi: "Vị trí của hai người, tính từ đèo"}
+    min: -1
+    max: 1
+    step: 0.1
+    start: -0.7
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 35
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 5
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: driver
+    label: {en: "Height of the driver", vi: "Độ cao của người lái xe"}
+    unit: ""
+    digits: 2
+  - key: walker
+    label: {en: "Height of the walker", vi: "Độ cao của người đi bộ"}
+    unit: ""
+    digits: 2
+say:
+  top:
+    en: "You look across the road. The red line is a hill, and the pass is its top."
+    vi: "Bạn nhìn ngang con đường. Đường màu đỏ là một ngọn đồi, và đèo là đỉnh của nó."
+  bottom:
+    en: "You look along the road. The green line is a hollow, and the pass is its bottom."
+    vi: "Bạn nhìn dọc con đường. Đường màu xanh là một chỗ trũng, và đèo là đáy của nó."
+  both:
+    en: "You see both lines. The place where they cross is a top for one and a bottom for the other."
+    vi: "Bạn thấy cả hai đường. Nơi chúng cắt nhau là đỉnh của đường này và là đáy của đường kia."
+  map:
+    en: "You look down from above, as on a map. From here you cannot see what is high and what is low."
+    vi: "Bạn nhìn từ trên xuống, như trên bản đồ. Từ đây bạn không thấy được chỗ nào cao và chỗ nào thấp."
+checks:
+  - in: {s: -0.7, turn: 0, tilt: 10}
+    out: {driver: -0.245, walker: 0.245, say: top}
+  - in: {s: 0.4, turn: 90, tilt: 10}
+    out: {driver: -0.08, walker: 0.08, say: bottom}
+  - in: {s: 1, turn: 45, tilt: 25}
+    out: {driver: -0.5, walker: 0.5, say: both}
+  - in: {s: 0.2, turn: 45, tilt: 85}
+    out: {driver: -0.02, walker: 0.02, say: map}

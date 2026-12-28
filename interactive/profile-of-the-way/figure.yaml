@@ -1,0 +1,56 @@
+# Q2, chapter 5. The steepest way from the left valley over the high pass to the middle valley and over the low pass to the right one, as a line on the map and as
+# a profile. The way is that of Down in examples/Q2/pass with pieces of 0.01. The still picture is figs/Q2/q2-05-profile-of-the-way.py.
+inputs:
+  - key: s
+    label: {en: "Place on the way, in pieces of 0.01", vi: "Vị trí trên con đường, tính theo đoạn 0,01"}
+    min: -103
+    max: 166
+    step: 1
+    start: -40
+readout:
+  - key: length
+    label: {en: "Length of the way from the high pass", vi: "Độ dài con đường tính từ đèo cao"}
+    unit: ""
+    digits: 2
+  - key: height
+    label: {en: "Height", vi: "Độ cao"}
+    unit: ""
+    digits: 1
+say:
+  left:
+    en: "The bottom of the left valley. All lines around you are closed."
+    vi: "Đáy thung lũng trái. Mọi đường quanh bạn đều khép kín."
+  up:
+    en: "Between the left valley and the high pass. The way goes along the floor of the valley."
+    vi: "Giữa thung lũng trái và đèo cao. Con đường đi dọc theo đáy thung lũng."
+  high:
+    en: "The high pass, the highest place of the whole trip."
+    vi: "Đèo cao, nơi cao nhất của cả chuyến đi."
+  gentle:
+    en: "Between the high pass and the middle valley. The ground falls gently."
+    vi: "Giữa đèo cao và thung lũng giữa. Mặt đất thấp dần thoai thoải."
+  middle:
+    en: "The middle valley. A small place to rest between two passes."
+    vi: "Thung lũng giữa. Một chỗ nghỉ nhỏ giữa hai đèo."
+  low:
+    en: "The low pass, only 8.5 higher than the middle valley."
+    vi: "Đèo thấp, chỉ cao hơn thung lũng giữa 8,5."
+  right:
+    en: "The way down from the low pass into the right valley."
+    vi: "Đường xuống từ đèo thấp vào thung lũng phải."
+# The numbers of the checks were computed with figs/Q2/_q2_05.py in Python.
+checks:
+  - in: {s: -103}
+    out: {length: -1.03, height: -146.694777015, say: left}
+  - in: {s: -50}
+    out: {length: -0.50, height: -102.894376507, say: up}
+  - in: {s: 0}
+    out: {length: 0.00, height: -40.6648435087, say: high}
+  - in: {s: 40}
+    out: {length: 0.40, height: -65.0616329267, say: gentle}
+  - in: {s: 80}
+    out: {length: 0.80, height: -80.7626554833, say: middle}
+  - in: {s: 113}
+    out: {length: 1.13, height: -72.2489401123, say: low}
+  - in: {s: 166}
+    out: {length: 1.66, height: -108.158530456, say: right}
