@@ -100,7 +100,7 @@ You see what a yield is made of: a chain of shares, one after the other, and eac
 From light to a clean air, in four steps. The numbers are for 305 nm, at the ground, at 25 °C and with half of the possible vapour. The last step is for air with 100 ppb of carbon monoxide and 1.9 ppm of methane.
 :::
 
-And then? The radical takes a hydrogen atom from methane, or it gives its oxygen to carbon monoxide. E2 calls it the gas that cleans (@sec:atm-one-missing). We can test one of its numbers. Take air with 100 ppb of carbon monoxide, which is our choice, and with the 1.9 ppm of methane of today. With the measured constants $2.4\times 10^{-13}$ and $6.3\times 10^{-15}$ [@demore1997] the radical is lost by
+And then? The radical takes a hydrogen atom from methane, or it gives its oxygen to carbon monoxide. E2 calls it the gas that cleans (@sec:atm-one-missing). We can test one of its numbers. Take air with 100 ppb of carbon monoxide, which is our choice, and with 1.9 ppm of methane, the value of E2. With the measured constants $2.4\times 10^{-13}$ and $6.3\times 10^{-15}$ [@demore1997] the radical is lost by
 $$ \qty{2.4e-13}{} \times \qty{2.46e12}{} + \qty{6.3e-15}{} \times \qty{4.7e13}{} = 0.59 + 0.29 = 0.88 $$
 in each second. So it lasts about one second. That is the "about a second" of E2, which came by another road. Two of three radicals go to carbon monoxide, and one to methane.
 

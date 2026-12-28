@@ -2,7 +2,7 @@
 title: A Ring in a Gene
 ---
 
-Two double bonds, parallel, about 3.4 Å apart and held in place. We said that a crystal does this. There is another such crystal, thin as a thread and two metres long, and it is in each of your cells. *What does light do there?*
+Two double bonds, parallel, about 3.4 Å apart and held in place. We said that a crystal does this. Something in your cells is built like such a crystal, but it is thin as a thread. In nearly each cell there are 46 pieces of it, and end to end they would be two metres long. *What does light do there?*
 
 ## Neighbours in a stack {#sec:rcl-neighbours}
 
