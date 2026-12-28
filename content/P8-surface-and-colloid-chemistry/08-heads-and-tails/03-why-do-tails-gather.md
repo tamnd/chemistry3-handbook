@@ -23,7 +23,7 @@ $$ X_\mathrm{cmc} = \frac{\qty{0.0082}{mol/L}}{\qty{55.4}{mol/L}} = \qty{1.48e-4
 *The sodium.* The heads carry a minus, and they do not come alone. Of each hundred sodium ions, about 69 stay so close to the ball that they travel with it. They give up their room too, and they had as much of it as the soap. So the step costs $1.69$ such pieces of freedom, and the place in the ball must pay for all of them:
 $$ \Delta G^\circ = 1.69 \times (\qty{-21.9}{kJ/mol}) = \qty{-37}{kJ/mol} . $$
 
-*Look back.* A hydrogen bond between two water molecules is worth some 20 kJ/mol, and a C−C bond some 350. So the hold on one tail is that of about two hydrogen bonds. It is enough to gather the soap, and it is weak enough to let each molecule go again.
+*Look back.* That is about 15 times $RT$, the measure of the jostling in warm water. It is enough to gather the soap, and it is small enough to let each molecule go again. A bond between two carbon atoms is worth some ten times as much, and nobody shakes it open at 25 °C.
 :::
 
 The 69 in a hundred is a measured number. @sec:mcl-salt shows where it comes from.
@@ -48,7 +48,7 @@ One use you can see at once. The left side of @eq:mcl-step is fixed at a given t
 
 ## What the water gains {#sec:mcl-water-gains}
 
-So one mole gains 37 kJ. Where do they come from? Your first guess may be that the tails pull each other. They do, a little, as all molecules do. But they were not lonely before: in the water each tail touched water on all sides, and water holds on to a CH₂ about as well as another CH₂ does. The pull between the tails is not the answer.
+So one mole gains 37 kJ. Where do they come from? Your first guess may be that the tails pull each other. They do, a little, as all molecules do. But they were not lonely before: in the water each tail touched water on all sides, and that touch is a pull too. A small drop of oil even spreads on clean water (@sec:wat-at-the-wall). So the pull between the tails is not the answer.
 
 Look at the water (@fig:mcl-water-gets-its-freedom).
 
