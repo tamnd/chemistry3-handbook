@@ -44,7 +44,7 @@ Read the rules once with the people who will sit at the table with you. The safe
 10. **Starch is wetted with the spoon close to the water,** and no flame is near, because dry dust irritates the lungs and can burn.
 11. **A phone that takes pictures** is off its charger, dry, and lies on two books and not over the water.
 12. **Drops on the floor are wiped up at once,** because soap makes it slippery.
-13. **At the end** the soap water goes down an empty sink with much water, and starch and wet paper go into the bin. The cups with jelly go into the bin with their jelly, and nothing with jelly goes into the sink, because it can set there. The other cups and the syringe stay with the lab things. Everybody washes their hands.
+13. **At the end** the soap water goes down an empty sink with plenty of cold water, and so do the two white waters of Chapter 10, with starch and with milk. Wet paper goes into the bin. The cups with jelly go into the bin with their jelly, and nothing with jelly goes into the sink, because it can set there. The other cups and the syringe stay with the lab things. Everybody washes their hands.
 
 **The numbers on the wall.** Find the number of the poison centre of your country before the first lab, and write it here: ______. Write the emergency number beside it: ______.
 

@@ -21,9 +21,9 @@ COLS = ((8.4, "#174F86", "the whole", "book"), (10.3, "#15803D", "for the", "pow
 
 @figure("p8-00-chapter-graph", size=(FULL, 3.5), aspect="auto", kind="map",
         alt="A list of the thirteen chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that "
-            "uses it: 1 to 2 to 3 to 4; 5 to 6; 2 and 6 to 7; 4 to 8 to 9; 1 to 10 to 11; 2, 8 and 11 to 12; 3, 10 and 12 to 13. "
+            "uses it: 1 to 2 to 3 to 4; 5 to 6; 2, 3 and 6 to 7; 4 to 8 to 9; 1 to 10 to 11; 2, 4, 8 and 11 to 12; 3, 10 and 12 to 13. "
             "Nothing goes to 5. Three columns on the right mark three ways: the whole book; for the powders, with 5, 6 and 7 and a pale "
-            "1, 2 and 13; for the creams, with 1, 2 and 8 to 12 and a pale 3, 4 and 13. A pale mark means that a part is enough.")
+            "1, 2, 3 and 13; for the creams, with 1, 2 and 8 to 12 and a pale 3, 4 and 13. A pale mark means that a part is enough.")
 def views(c):
     for title, _ in PARTS:
         c.text((0.4, HEAD[title]), STRUT + title, pos="right", size="small", color="accent", gap=0)

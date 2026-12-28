@@ -27,8 +27,8 @@ The thirteen chapters and three ways through them. A grey line on the left goes 
 :::
 
 - **The whole book:** Chapters 1 to 13, in this order.
-- **I came for the powders.** You want to go on to porous solids, to catalysts or to clean metal surfaces, in Volumes M10, T7 and P13. Read the first three sections of Chapter 1 and the first three of Chapter 2. Then take Chapters 5, 6 and 7, and the first half of the milestone.
-- **I came for the creams.** You want to go on to food, coatings or medicines, in Volumes E3, T12 and B12. Take Chapters 1 and 2, the fourth section of Chapter 4, and then Chapters 8 to 13 with the second half of the milestone. Chapter 13 uses the contact angle, so read the first section of Chapter 3 before you come there.
+- **I came for the powders.** You want to go on to porous solids, to catalysts or to clean metal surfaces, in Volumes M10, T7 and P13. Read the first three sections of Chapter 1 and the first three of Chapter 2. Then take Chapters 5, 6 and 7, and the first half of the milestone. Chapter 7 pushes mercury into holes and needs the contact angle for it, so read the first section of Chapter 3 before you come there.
+- **I came for the creams.** You want to go on to food, coatings or medicines, in Volumes E3, T12 and B12. Take Chapters 1 and 2, the fourth and the sixth section of Chapter 4, and then Chapters 8 to 13 with the second half of the milestone. Chapter 13 uses the contact angle, so read the first section of Chapter 3 before you come there.
 
 Two chapters need nearly nothing from the ones before them. Chapter 5 needs only the surface that fills from Volume P4 (@law:hel-filled-surface). Chapter 10 needs only the first section of Chapter 1. If dust or milk is the reason why you opened this book, you may start there.
 

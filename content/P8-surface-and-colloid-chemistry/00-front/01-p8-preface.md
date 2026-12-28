@@ -19,7 +19,7 @@ The second idea follows from the first. A liquid with much edge should not exist
 - Say what an edge costs, and weigh the price with drops from a tube.
 - Compute the pressure behind a curved face and say why small drops vanish.
 - Read an angle from a photograph, and say if water climbs in a gap or stays out.
-- Find the size of a molecule with a tray, a ruler and one drop.
+- Work out the size of a molecule from one drop, and from the area of the film that others saw it make.
 - Fit a curve of a gas on a solid, and say which points you may use, and why.
 - Turn cold nitrogen into square metres, and a loop into the width of a hole.
 - Find where a soap begins to make balls, and say what salt and a longer tail do to it.
