@@ -50,10 +50,10 @@ The two families side by side. "Stands" and "is stopped by" are what the two inv
 
 Around 1999 three groups, among them that of Grubbs, put an [[n-heterocyclic-carbene]] in the place of one of the two phosphines. The new catalyst did things that the old one could not do. Everybody had the reason at hand: such a carbene gives strongly, and so it pushes the phosphine on the opposite side out. The door opens faster, hence more metal works. You can read it so in a paper of the Nobel committee of 2005 [@nobelchemistry2005background].
 
-It was a good reason, and it was wrong. When the opening of the door was measured, it was *slower* with the new neighbour (@sec:tol-both). For one of the new catalysts it was 640 times slower [@lummiss2015].
+It was a good reason, and it was wrong. When the opening of the door was measured, it was *slower* with the new neighbour (@sec:tol-both). For one of the new catalysts it was 640 times slower. This number stands in a paper of 2015 that quotes an older measurement [@lummiss2015]. We have not opened the first paper.
 
 ::: figure fig:mts-door {fig=i3-13-better-neighbour-faster-wheel width=1}
-The height of the door, that is, the free energy that it takes to lose the phosphine, for three catalysts. Two of the three values come with an uncertainty, which is drawn as a thin line. The values stand in a paper of 2018 that quotes older measurements [@jawiczuk2018].
+The height of the door, that is, the free energy that it takes to lose the phosphine, for three catalysts. Two of the three values come with an uncertainty, which is drawn as a thin line. The values stand in a paper of 2018 that quotes older measurements [@jawiczuk2018]. We have not opened the first papers.
 :::
 
 How can a slower door make a better catalyst? The door is only the way to the wheel. What counts for the work is how many alkenes a metal changes *before a phosphine finds it again*. In the words of Chapter 10: how long the metal stays on the wheel, and how fast it turns there. Grubbs names two things that help the new catalyst on the wheel: the neighbour gives electrons, and it is large. So the wheel turns faster [@grubbslecture2005]. Few metal atoms are free, and each of them does much.
@@ -69,7 +69,7 @@ and in the same way $k_2 = 8.6 \times 10^{-5}$ and $k_3 = 1.6 \times 10^{-5}\ \m
 
 *The half-lives*, $\ln 2/k$: 42 seconds, 2.2 hours and 12 hours.
 
-*Compare.* Between the first and the third the factor is about 1000. The measured factor is 640, and that is the same within the uncertainty of 1 kcal/mol (4.2 kJ/mol) on the third value, which is a factor of 5 up or down.
+*Compare.* Between the first and the third the factor is about 1000. The factor 640 belongs to the same two catalysts, and that is the same within the uncertainty of 1 kcal/mol (4.2 kJ/mol) on the third value, which is a factor of 5 up or down.
 
 *Where it stops.* The paper gives no temperature beside the three numbers, and we have put in 25 °C. A half-life of 12 hours at 25 °C is one reason why such reactions are often warmed.
 :::

@@ -1,0 +1,58 @@
+# T6, chapter 13. The activity of the catalyst halves in each half-life, and the tube of each day has the conversion 1 - exp(-a k tau).
+# The still picture is figs/T6/t6-13-half-life-slide.py.
+inputs:
+  - key: half
+    label: {en: "Half-life of the catalyst, days", vi: "Thời gian để hoạt tính xúc tác giảm một nửa, ngày"}
+    min: 20
+    max: 400
+    step: 10
+    start: 100
+  - key: catalyst
+    label: {en: "Amount of catalyst, k tau of the first day", vi: "Lượng xúc tác, k tau của ngày đầu"}
+    min: 1
+    max: 8
+    step: 0.5
+    start: 3
+readout:
+  - key: activity
+    label: {en: "Activity on day 100", vi: "Hoạt tính vào ngày 100"}
+    unit: ""
+    digits: 3
+  - key: day
+    label: {en: "Conversion on day 100", vi: "Độ chuyển hóa vào ngày 100"}
+    unit: ""
+    digits: 3
+  - key: year
+    label: {en: "Conversion after a year", vi: "Độ chuyển hóa sau một năm"}
+    unit: ""
+    digits: 3
+say:
+  holds:
+    en: "The conversion hardly moves in a year. Compare it with the activity: the loss is there, and it does not show."
+    vi: "Sau một năm độ chuyển hóa gần như không đổi. Hãy so với hoạt tính: xúc tác vẫn đang mất dần, chỉ là chưa lộ ra."
+  fades:
+    en: "The conversion stays behind the activity. The bed had a reserve, and now it is being used up."
+    vi: "Độ chuyển hóa giảm chậm hơn hoạt tính. Lớp xúc tác có phần dự trữ, và phần ấy đang cạn dần."
+  gone:
+    en: "The reserve is used up long before the year ends. From there on the conversion falls in step with the activity."
+    vi: "Phần dự trữ đã cạn từ lâu trước khi hết năm. Từ đó độ chuyển hóa giảm cùng nhịp với hoạt tính."
+# A second calculation: powers of a root of two for the activity, and the function expm1 for the conversion.
+checks:
+  - in: {half: 100, catalyst: 3}
+    out: {activity: 0.5, day: 0.7768698398516, year: 0.2125694617916, say: gone}
+  - in: {half: 100, catalyst: 1}
+    out: {activity: 0.5, day: 0.3934693402874, year: 0.07656977689877, say: gone}
+  - in: {half: 100, catalyst: 6}
+    out: {activity: 0.5, day: 0.9502129316321, year: 0.3799531474969, say: gone}
+  - in: {half: 50, catalyst: 3}
+    out: {activity: 0.25, day: 0.527633447259, year: 0.01885710314, say: gone}
+  - in: {half: 20, catalyst: 8}
+    out: {activity: 0.03125, day: 0.2211992169286, year: 2.56617927781e-05, say: gone}
+  - in: {half: 200, catalyst: 2}
+    out: {activity: 0.7071067811865, day: 0.7568832655658, year: 0.4313454815184, say: fades}
+  - in: {half: 400, catalyst: 8}
+    out: {activity: 0.8408964152537, day: 0.9988020833093, year: 0.9857373274607, say: holds}
+  - in: {half: 400, catalyst: 4}
+    out: {activity: 0.8408964152537, day: 0.9653890668907, year: 0.8805735685065, say: holds}
+  - in: {half: 60, catalyst: 5}
+    out: {activity: 0.3149802624737, day: 0.7929720172257, year: 0.07108698796089, say: gone}

@@ -1,0 +1,13 @@
+key: croat1984
+type: article
+authors: [J. J. Croat, J. F. Herbst, R. W. Lee, F. E. Pinkerton]
+title: "Pr-Fe and Nd-Fe-based materials: A new class of high-performance permanent magnets"
+journal: Journal of Applied Physics
+volume: 55
+year: 1984
+pages: "2078-2082"
+doi: 10.1063/1.333571
+open: false
+note: "Only the abstract was read. Ribbons from a fast cooled melt have an energy product above 14 megagauss oersted."
+uses:
+  M3/08: "The second way to the same material in the same year."

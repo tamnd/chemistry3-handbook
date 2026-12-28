@@ -220,7 +220,7 @@ Which half has the metal kept from the last guest, and which half does it give a
 ::: solution exr:mts-metal-with-a-taste
 1. The path pair by pair foretells only mixed chains at the start, and 1 : 10 : 1 is near to 0 : 1 : 0.
 2. The left end of a chain is what the metal *kept*: A with the chance $q$. The right end is what the metal *gives away* of the next guest: A if it keeps B, with the chance $1 - q$. So A and A: $q(1-q)$. B and B: $(1-q)q$. The mixed chains: $q \cdot q + (1-q)(1-q)$. The sum is 1. With $q = \tfrac12$ you get 1 : 2 : 1 again.
-3. The middle share is $10/12 = 0.833$. From $2q^2 - 2q + 1 = 0.833$ follows $q = \tfrac12\left(1 + \sqrt{2 \times 0.833 - 1}\right) = 0.91$. For 1 : 20 : 1 the share is $20/22 = 0.909$, and $q = 0.95$. The mirror values 0.09 and 0.05 do as well: the numbers do not say *which* half the metal likes to keep.
+3. The middle share is $10/12 = 0.833$. From $2q^2 - 2q + 1 = 0.833$ follows $q = \tfrac12\left(1 + \sqrt{2 \times 0.833 - 1}\right) = 0.91$. For 1 : 20 : 1 the share is $20/22 = 0.909$, and $q = 0.95$. The mirror values 0.09 and 0.05 do as well: the numbers do not say *which* half the metal keeps more often.
 4. One can use a label that has nothing to do with the taste. Half of the propene has only heavy hydrogen, the other half only light. Pair by pair, both ends of an early chain come from one molecule, so they are both heavy or both light. Half by half they come from two molecules, and a mixed chain, one end heavy and one light, comes in half of the cases, whatever the taste is.
 
 *Look back.* A result that fits the other theory is not yet a proof for it. Here a small addition, a metal with a taste, explains it as well. Then one needs a new test and not a louder voice.

@@ -1,0 +1,11 @@
+key: wikipediaferritemagnet2026
+type: web
+title: "Ferrite (magnet)"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Ferrite_(magnet)"
+accessed: 2026-12-28
+open: true
+note: "Kato and Takei made the first ferrites in 1930. The hard ferrite with barium was found in 1950 at Philips by accident. Its value of 0.78 T for the remanence of strontium ferrite cannot be right, since the saturation of this family is near 0.47 T; the chapter does not use it."
+uses:
+  M3/08: "Who found the hard ferrites, and when."
