@@ -35,7 +35,7 @@ Five starts on the test surface and their ends, for the walk that learns. On a s
 For ethanol this is no toy. Its $\ce{O-H}$ group can point away from the chain or to the side, and each shape has its own valley (@sec:min-names). A program that starts in one of them stays there and reports a perfect minimum. It does not say, "By the way, there is another one."
 
 ::: misconception mis:min-the-structure (The program found the structure of the molecule)
-It sounds right, because the program printed a structure, with a message that all is well. But it found *a* minimum, near the start that a person had typed. With five starts you get three answers on the test surface. The honest sentence is: "This is the minimum of the method, reached from this start." We found no study that counts how often students believe the other sentence. We expect it from everybody who has used one start only.
+It sounds right, because the program printed a structure, with a message that all is well. But it found *a* minimum, near the start that a person had typed. With five starts you get three answers on the test surface (@sec:min-valley-of-the-start). The honest sentence is: "This is the minimum of the method, reached from this start." We found no study that counts how often students believe the other sentence. We expect it from everybody who has used one start only.
 :::
 
 ::: figure fig:min-error-structure {fig=q2-04-error-found-the-structure width=1}

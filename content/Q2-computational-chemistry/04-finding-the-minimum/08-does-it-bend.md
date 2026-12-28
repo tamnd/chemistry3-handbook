@@ -46,9 +46,9 @@ For the end of Walk 2 the program also prints how far each atom goes in the two 
 **Your work.**
 
 1. **Guess.** Cover the second table. Which walks ended at a minimum? Write it down.
-2. **Draw** the angle against the number of the calculation, all four walks in one picture.
-3. **Find** the walk that never leaves its angle. What was special about its start?
-4. **Count** the waves of each end. Does the number fit the shape?
+2. *Draw* the angle against the number of the calculation, all four walks in one picture.
+3. *Find* the walk that never leaves its angle. What was special about its start?
+4. *Count* the waves of each end. Does the number fit the shape?
 5. **Name the motion.** Take the last table and draw the arrows. What do the atoms do?
 6. **Follow Walk 3.** Write down 180° minus the angle for each calculation. By which factor does it grow from one to the next?
 7. **Decide.** A friend shows you only the energies of her four walks. What can you tell her, and what not?
