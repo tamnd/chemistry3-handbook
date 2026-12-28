@@ -18,7 +18,6 @@ from _i3 import (
     say,
 )
 from _i3_numbers import table
-
 from chb.figlib import FULL, figure, tint
 
 
@@ -32,7 +31,7 @@ def seat(c, x, y, word="", r=0.52, taken=0):
 
 
 @figure("i3-02-seats-and-beads", size=(FULL, 2.6), aspect="auto", kind="drawing",
-        alt="A sheet of paper with nine circles, two seats in each, and a long bench below. Beside it a cup with numbered slips and paper dots in two colours, "
+        alt="A sheet of paper with nine circles, two seats in each, and a long bench below. Beside it filled and open paper dots, "
             "and a tray on a cloth for those who use beads.")
 def seats(c):
     page(c, FULL, 2.6)
@@ -48,19 +47,14 @@ def seats(c):
     say(c, 0.55, 2.1, bold("the bench"), pos="right")
     say(c, 7.5, 2.1, "for those who find no seat", pos="left", color="mutedtext")
     say(c, 8.5, 6.02, bold("what you need"), pos="right")
-    say(c, 8.5, 5.35, "paper dots, two colours", pos="right")
+    say(c, 8.5, 5.35, "paper dots, filled and open", pos="right")
     own(c, 8.65, 4.85, 6, r=0.11, step=0.3, pair=0.0)
     gift(c, 10.9, 4.85, 6, r=0.11, step=0.3, pair=0.0)
-    say(c, 8.5, 4.1, "a cup with numbered slips", pos="right")
-    c.polygon([(8.8, 3.75), (10.1, 3.75), (9.9, 2.65), (9.0, 2.65)], fill=tint(METAL, 0.85), color=EDGE, width=1.1)
-    for k, (x, y) in enumerate(((10.7, 3.4), (11.45, 3.05), (12.2, 3.45))):
-        c.rounded_rect(x - 0.26, y - 0.24, x + 0.26, y + 0.24, 0.03, color=SHORE, width=0.9, fill="white")
-        say(c, x, y, f"${k + 1}$", size="footnotesize")
-    say(c, 8.5, 2.05, "or beads in a tray, on a cloth", pos="right", color="mutedtext")
-    c.polygon([(8.55, 0.35), (12.9, 0.35), (13.2, 1.7), (8.85, 1.7)], fill=tint(METAL, 0.92), color=SHORE, width=0.8)
-    c.rounded_rect(9.4, 0.6, 12.3, 1.45, 0.12, color=EDGE, width=1.3, fill=DISC)
+    say(c, 8.5, 3.55, "or beads in a tray, on a cloth", pos="right", color="mutedtext")
+    c.polygon([(8.55, 1.45), (12.9, 1.45), (13.2, 3.05), (8.85, 3.05)], fill=tint(METAL, 0.92), color=SHORE, width=0.8)
+    c.rounded_rect(9.4, 1.8, 12.3, 2.65, 0.12, color=EDGE, width=1.3, fill=DISC)
     for k in range(6):
-        c.circle((9.8 + 0.42 * k, 0.92 + 0.22 * (k % 2)), 0.12, fill="white" if k % 2 else GIFT, color=METAL if k % 2 else GIFT, width=1.0)
+        c.circle((9.8 + 0.42 * k, 2.12 + 0.22 * (k % 2)), 0.12, fill="white" if k % 2 else GIFT, color=METAL if k % 2 else GIFT, width=1.0)
 
 
 @figure("i3-02-histogram-of-fifty", size=(FULL, 2.6), aspect="auto", kind="graph",
