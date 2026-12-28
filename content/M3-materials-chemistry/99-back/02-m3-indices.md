@@ -41,7 +41,7 @@ The first column is a surprise that you may have met in Chapter 5: four metals, 
 ## When the number is not enough {#sec:m3-indices-warnings}
 
 - **The solid must first pass the limits.** An index orders those that are allowed. A pole of pine wins job 5, and in a wet cellar it is still out.
-- **A formula knows one way to fail.** A pole that is stiff enough can still stay bent, so check job 4 after job 2 (@sec:idx-tube). A tube with a thin wall folds before either of them speaks.
+- **A formula knows one way to fail.** A pole that is stiff enough can still stay bent, so check job 4 after job 2 (@sec:idx-tube). The pole of steel in Table B is such a case. A tube with a thin wall folds before either of them speaks.
 - **A crack changes the question.** With a crack of known length the stress that a part bears goes with $K_\mathrm{Ic}$ and no longer with the strength @eq:tou-k.
 - **Differences below about ten percent are no differences.** In the class of Chapter 4 two bars of one copper gave 88 and 78 GPa (Table A).
 - **Two aims need a price.** How many coins may one gram cost? @sec:idx-price shows how to go on when nobody can tell.

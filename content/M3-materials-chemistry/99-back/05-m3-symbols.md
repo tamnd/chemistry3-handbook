@@ -9,6 +9,9 @@ The table lists the quantities of this volume with their symbols, their SI units
 | $\rho$ | density | kg/m³ | 2 |
 | $p$ | porosity, the share of the volume that is pores | none | 2 |
 | $\lambda$ | wavelength | m | 3 |
+| $n$ | refractive index | none | 3 |
+| $U$ | voltage | V | 3 |
+| $E_\mathrm{ph}$ | energy of one photon | J | 3 |
 | $\sigma$ | stress, force for each area | Pa | 4 |
 | $\varepsilon$ | strain, the change of a length for each length | none | 4 |
 | $E$ | Young's modulus | Pa | 4 |
@@ -18,11 +21,11 @@ The table lists the quantities of this volume with their symbols, their SI units
 | $m$, $L$, $r$ | mass, length and radius of a part | kg, m, m | 5 |
 | $S$ | stiffness of a part, force for each distance | N/m | 5 |
 | $M_1$, $M_2$, $M_3$, $M_4$ | index of a rod, a pole, a plate and a strong pole | each its own | 5 |
-| $E_\mathrm{g}$, $E_\mathrm{ph}$ | band gap, energy of one photon | J | 6 |
-| $U$ | voltage | V | 6 |
+| $E_\mathrm{g}$ | band gap | J | 6 |
+| $\kappa$ | electric conductivity | S/m | 6 |
 | $n_\mathrm{e}$, $n_\mathrm{h}$ | electrons and electron holes in each volume | 1/m³ | 6 |
 | $w$ | width of the empty zone at a junction | m | 6 |
-| $\varepsilon_\mathrm{r}$ | relative permittivity | none | 7 |
+| $\varepsilon_\mathrm{r}$ | relative permittivity | none | 6 |
 | $C$ | capacitance | F | 7 |
 | $P$ | electric polarization | C/m² | 7 |
 | $\mathcal{E}$ | electric field | V/m | 7 |
@@ -32,11 +35,9 @@ The table lists the quantities of this volume with their symbols, their SI units
 | $B_\mathrm{r}$, $H_\mathrm{c}$ | remanence, coercivity | T, A/m | 8 |
 | $(BH)_\mathrm{max}$ | energy product of a magnet | J/m³ | 8 |
 | $T_\mathrm{C}$ | temperature at which the order of the moments ends | K | 8 |
-| $n$ | refractive index | none | 9 |
 | $\epsilon$ | emissivity | none | 9 |
 | $R_\square$ | resistance of a square of a film | Ω | 9 |
 | $U_\mathrm{w}$ | heat through a window for each area and kelvin | W/(m² K) | 9 |
-| $\kappa$ | electric conductivity | S/m | 9 |
 | $\lambda_\mathrm{th}$ | thermal conductivity | W/(m K) | 10 |
 | $\alpha_\mathrm{L}$ | linear expansion for each kelvin | 1/K | 10 |
 | $D_\mathrm{th}$ | thermal diffusivity | m²/s | 10 |
@@ -92,14 +93,22 @@ The chapters share one alphabet. The list has the jobs in the text of the chapte
 | | the way of stopping | Chapter 1 |
 | $E$ | Young's modulus, and never an energy when it has no index | everywhere |
 | $f$ | the share of a melt that is still liquid | Chapter 11 |
+| $F$ | a force | Chapters 1, 4, 5, 10, 12, 14 |
+| | how many times faster an oven ages a thing | Chapter 13 |
 | $h$ | what the air takes from each area for each kelvin | Chapters 10 and 14 |
 | | the thickness of a film | Chapter 11 |
 | | Planck's constant | Chapter 6 |
+| $I$ | the second moment of the area of a cross-section | Chapters 5 and 14 |
+| | a current | Chapter 6 |
 | $k$ | a counter, of pairs or of rounds | Chapters 6 and 14 |
 | | the share of a foreign kind that the crystal takes from the melt | Chapter 11 |
 | $\ell$ | the mean cut length of a grain | Chapter 2 |
 | | the length over which heat dies away in a handle | Chapters 10 and 14 |
 | | the length of a fibre | Chapter 12 |
+| $L$ | the size of a crystal in a powder | Chapter 3 |
+| | the length of a part | everywhere else |
+| $m$ | a mass | nearly everywhere |
+| | the moment of a magnet | Chapter 8 |
 | $M$ | with a number, an index | Chapter 5 |
 | | with the index s, the saturation magnetization | Chapter 8 |
 | $n$ | the refractive index | Chapters 3 and 9 |
@@ -127,6 +136,8 @@ The chapters share one alphabet. The list has the jobs in the text of the chapte
 | | the heat of one round, or the work for one mole | Chapters 8 and 14 |
 | $x$ | a distance | Chapters 4, 7, 10, 11, 12 |
 | | a share | Chapters 3, 6, 14 |
+| $\alpha$ | half the angle of the cone of light at a lens | Chapter 3 |
+| | with an index: L for growing with heat, S for the Seebeck coefficient | Chapter 10 |
 | $\beta$ | the width of a line of a powder | Chapter 3 |
 | | the loss of a fibre for each kilometre | Chapter 9 |
 | $\gamma$ | the energy of one square metre of surface | Chapter 11 |

@@ -1,0 +1,11 @@
+key: wikipediaequivalentdose2026
+type: web
+title: "Equivalent dose"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Equivalent_dose
+accessed: 2026-12-28
+open: true
+note: "Read for the weights of the International Commission on Radiological Protection of 2007. We did not open the report of the commission. The year is the year of reading."
+uses:
+  P10/06: "The weights for rays of 2007."

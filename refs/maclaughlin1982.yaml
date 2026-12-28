@@ -1,0 +1,15 @@
+key: maclaughlin1982
+type: article
+title: "Spectral Character of Sunlight Modulates Photosynthesis of Previtamin D3 and Its Photoisomers in Human Skin"
+authors: [J. A. MacLaughlin, R. R. Anderson, M. F. Holick]
+journal: "Science"
+year: 1982
+volume: "216"
+issue: "4549"
+pages: "1001-1003"
+doi: 10.1126/science.6281884
+accessed: 2026-12-28
+open: false
+note: "We read the abstract only: 295 to 300 nm works best, up to 65 percent of the provitamin becomes previtamin at 295 nm, and at most about 20 percent in simulated sunlight."
+uses:
+  P9/13: "Why much light does not make much previtamin."

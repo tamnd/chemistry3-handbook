@@ -1,0 +1,1 @@
+- Added: Chapter 2 of T3, "Hazard and Exposure", in Vietnamese ("Mối nguy hiểm và sự phơi nhiễm"), with its figures.

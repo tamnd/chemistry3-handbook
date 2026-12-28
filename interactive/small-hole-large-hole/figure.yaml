@@ -15,34 +15,34 @@ inputs:
     step: 0.1
     start: 0
   - key: turn
-    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
     min: -180
     max: 180
     step: 5
     start: 20
   - key: tilt
-    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
     min: -90
     max: 90
     step: 5
     start: 35
 readout:
   - key: balls
-    label: {en: "Balls round the hole", vi: "Số quả cầu quanh hốc"}
+    label: {en: "Balls round the hole", vi: "Số quả bóng quanh hốc"}
     digits: 0
   - key: room
-    label: {en: "Largest guest, in radii of a ball", vi: "Khách lớn nhất, theo bán kính quả cầu"}
+    label: {en: "Largest guest, in radii of a ball", vi: "Khách lớn nhất, theo bán kính quả bóng"}
     digits: 3
 say:
   small:
     en: "Four balls stand round the small hole: three of one layer and one of the other."
-    vi: "Bốn quả cầu đứng quanh hốc nhỏ: ba quả của một lớp và một quả của lớp kia."
+    vi: "Bốn quả bóng đứng quanh hốc nhỏ: ba quả của một lớp và một quả của lớp kia."
   large:
     en: "Six balls stand round the large hole: three of each layer, and the two triangles point in opposite directions."
-    vi: "Sáu quả cầu đứng quanh hốc lớn: mỗi lớp ba quả, và hai tam giác quay ngược hướng nhau."
+    vi: "Sáu quả bóng đứng quanh hốc lớn: mỗi lớp ba quả, và hai tam giác quay ngược hướng nhau."
   lifted:
     en: "The upper layer is lifted so that you can look in. The number and the size are for the layers that touch."
-    vi: "Lớp trên được nâng lên để bạn nhìn vào trong. Số quả cầu và kích thước là của hai lớp chạm nhau."
+    vi: "Lớp trên được nâng lên để bạn nhìn vào trong. Số quả bóng và kích thước là của hai lớp chạm nhau."
 checks:
   - in: {which: 1, lift: 0, turn: 20, tilt: 35}
     out: {balls: 4, room: 0.224744871392, say: small}

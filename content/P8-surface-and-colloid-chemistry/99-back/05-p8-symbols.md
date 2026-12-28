@@ -32,7 +32,7 @@ There are more things to name in this volume than there are letters. This list h
 | $f$ | the share of a hanging drop that falls | Chapter 1 |
 | | the share of a floor that a drop touches | Chapter 3 |
 | $h$ | the height of a drop, or how high water climbs | Chapters 1 and 3 |
-| | the gap between two grains, or the thickness of a film | Chapters 11 and 12 |
+| | the gap between two grains, or the thickness of a film | Chapters 4, 11 and 12 |
 | $\theta$ | the share of the seats that are taken | Chapters 5 and 6 |
 | | with the index c, the contact angle | Chapter 3 |
 | | the angle between a beam and the eye | Chapter 10 |
@@ -40,8 +40,10 @@ There are more things to name in this volume than there are letters. This list h
 | | how strongly a material bends light | Chapters 4, 10 and 12 |
 | | the number of carbons in a tail | Chapter 9 |
 | | the number of grains in a volume | Chapters 10 and 11 |
+| | the power in the formula for the flow of a paste | Chapter 13 |
 | $K$ | how well a seat holds its molecule | Chapter 5 |
 | | how fast grains clump | Chapter 11 |
+| | a number in the formula for the flow of a paste | Chapter 13 |
 | $C$ | the constant of the BET equation | Chapter 6 |
 | | the number for the slip of a small grain in air | Chapter 10 |
 | $p$ | a pressure | in most chapters |
@@ -62,6 +64,7 @@ There are more things to name in this volume than there are letters. This list h
 | $D$ | how fast grains spread | from Chapter 10 on |
 | $L$ | the wet way in a paper | Chapter 3 |
 | | the thickness of a coat of chains | Chapter 12 |
+| | the side of a cube in a net | Chapter 13 |
 | $\mu$ | the chemical potential | Chapters 2 to 6 |
 | | the mobility of a grain in a field | Chapters 11 and 13 |
 
