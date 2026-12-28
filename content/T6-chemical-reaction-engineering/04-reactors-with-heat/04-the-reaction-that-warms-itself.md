@@ -53,7 +53,7 @@ The reason is short. A tank works at the rate of its outlet. If the outlet is th
 
 *The ratio.* $0.114/0.00467 = 24$.
 
-*Where does the tube lose its time?* The part from 0 to 0.2 alone has the area 0.091. So the liquid spends 80 percent of its time on the first fifth of the reaction, because it is cold there.
+*Where does the tube lose its time?* The part from 0 to 0.2 by itself has the area 0.091. So the liquid spends 80 percent of its time on the first fifth of the reaction, because it is cold there.
 
 *Look back.* A tank with 380 K inside has a feed of 300 K, and still nobody heats it. Each cold drop falls into a hot crowd and is warm at once. The price is the usual one: the tank must have been warm before. Who lights it, and whether it can go out again, is the subject of Chapter 5.
 :::

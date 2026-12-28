@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.91pt" height="242.58pt" viewBox="0 0 369.91 242.58">
-<!-- figure t6-04-reaction-that-takes-heat from figs/T6/t6-04-reaction-that-takes-heat.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-reaction-that-takes-heat", "source": "figs/T6/t6-04-reaction-that-takes-heat.py", "function": "way", "labels": [], "sha256": "d0e319db79bee9ae358dac75bb42e1615ea6ce397a77eedba12a21c307ba2ca6", "kind": "graph", "alt": "The map of temperature and conversion for an invented reaction that takes heat. The curve of equilibrium climbs to the right. From 620 degrees the line of the first bed climbs to the left and ends at 416 degrees and 0.34. A red arrow heats the gas back to 620, and the second bed ends at 470 degrees and 0.59. After a third bed it is 0.77."}</metadata>
+<!-- figure t6-04-reaction-that-takes-heat from figs/T6/t6-04-reaction-that-takes-heat.py, function way; fig:wrm-reaction-that-takes-heat -->
+<metadata id="m3-figure">{"name": "t6-04-reaction-that-takes-heat", "source": "figs/T6/t6-04-reaction-that-takes-heat.py", "function": "way", "labels": ["fig:wrm-reaction-that-takes-heat"], "sha256": "d0e319db79bee9ae358dac75bb42e1615ea6ce397a77eedba12a21c307ba2ca6", "kind": "graph", "alt": "The map of temperature and conversion for an invented reaction that takes heat. The curve of equilibrium climbs to the right. From 620 degrees the line of the first bed climbs to the left and ends at 416 degrees and 0.34. A red arrow heats the gas back to 620, and the second bed ends at 470 degrees and 0.59. After a third bed it is 0.77."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 
 # names
 from _t6 import LINE, RIGHT, WRONG, cross, hook, mark, page, root, says, words
-from _t6_04 import FIRST_T, FIRST_X, RISE, chart, cool, far, limit, same
+from _t6_04 import FIRST_T, FIRST_X, RISE, chart, cool, end, far, limit, same
 
 from chb.figlib import FULL, figure
 # end
@@ -24,7 +24,8 @@ def way(c):
     c.arrow(at(FIRST_T + 2, FIRST_X), at(HOT - 1, FIRST_X), color=WRONG, width=2.2)
     c.arrow(at(HOT, FIRST_X), at(t, far(t)), color=WRONG, width=2.2)
     cool(c, at(FIRST_T - 3, FIRST_X), at(330, FIRST_X), width=1.8)
-    c.arrow(at(330, FIRST_X + 0.002), at(330, far(330) - 0.002), color=RIGHT, width=2.2)
+    up = end(330, FIRST_X)
+    c.arrow(at(330, FIRST_X), at(*up), color=RIGHT, width=2.2)
     mark(c, *at(FIRST_T, FIRST_X), "ink")
     cross(c, *at(474, 0.948))
     hook(c, *at(320, 0.970))

@@ -67,7 +67,7 @@ $$ \Delta T_\mathrm{ad} = \frac{-\Delta_\mathrm{r}H}{C_\mathrm{A}} . $$ {#eq:wrm
 ::: example ex:wrm-ten-percent-in-a-gas (The gas of the bed)
 *The question.* A gas has 10 percent of carbon monoxide, 30 percent of steam and 60 percent of gases that take no part. In the bed runs the reaction
 $$ \ce{CO + H2O <=> CO2 + H2} . $$
-It is the water-gas shift, with which plants make hydrogen (@def:rfm-water-gas-shift). It gives 39 kJ for each mole of CO at 300 °C, computed from the tables of @wagman1968. A mole of the gas takes up about 33 J for each kelvin. What is the adiabatic rise?
+It is the water-gas shift, with which plants make hydrogen (@def:rfm-water-gas-shift). It gives 39 kJ for each mole of CO at 300 °C, computed from measured heats [@wagman1968]. A mole of the gas takes up about 33 J for each kelvin. What is the adiabatic rise?
 
 *The companions.* One mole of CO comes with 10 mol of gas. So $C_\mathrm{A} = 10\times33 = \qty{330}{J/K}$.
 

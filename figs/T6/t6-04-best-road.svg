@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
-<!-- figure t6-04-best-road from figs/T6/t6-04-best-road.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-best-road", "source": "figs/T6/t6-04-best-road.py", "function": "way", "labels": [], "sha256": "2587a9c98a856d1569c32e9e366ddf623d331dfd690ba9e660a02b63a693df4a", "kind": "graph", "alt": "The enlarged top of the map, conversion 0.90 to 1. The dark curve is the equilibrium. Left of it runs a green line, the temperature of the highest rate: 487 degrees at 0.90, 394 at 0.95, 262 at 0.99. At the crossing at 415 degrees the first bed stands on the dark curve, far from the green line."}</metadata>
+<!-- figure t6-04-best-road from figs/T6/t6-04-best-road.py, function way; fig:wrm-best-road -->
+<metadata id="m3-figure">{"name": "t6-04-best-road", "source": "figs/T6/t6-04-best-road.py", "function": "way", "labels": ["fig:wrm-best-road"], "sha256": "2587a9c98a856d1569c32e9e366ddf623d331dfd690ba9e660a02b63a693df4a", "kind": "graph", "alt": "The enlarged top of the map, conversion 0.90 to 1. The dark curve is the equilibrium. Left of it runs a green line, the temperature of the highest rate: 487 degrees at 0.90, 394 at 0.95, 262 at 0.99. At the crossing at 415 degrees the first bed stands on the dark curve, far from the green line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

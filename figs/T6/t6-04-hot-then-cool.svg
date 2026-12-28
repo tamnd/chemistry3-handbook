@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="212.67pt" viewBox="0 0 370.05 212.67">
-<!-- figure t6-04-hot-then-cool from figs/T6/t6-04-hot-then-cool.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-hot-then-cool", "source": "figs/T6/t6-04-hot-then-cool.py", "function": "way", "labels": [], "sha256": "1b4f10c67c79656cbe42e0baa261853c565650abd64e7e409de070565a080ea3", "kind": "drawing", "alt": "Gas goes from the left through a hot bed, a cooler and a cool bed. The temperatures are 300, 415, 200 and 205 degrees. Below, three bars show the carbon monoxide that is left: 100 parts, then 4.3, then 0.2."}</metadata>
+<!-- figure t6-04-hot-then-cool from figs/T6/t6-04-hot-then-cool.py, function way; fig:wrm-hot-then-cool -->
+<metadata id="m3-figure">{"name": "t6-04-hot-then-cool", "source": "figs/T6/t6-04-hot-then-cool.py", "function": "way", "labels": ["fig:wrm-hot-then-cool"], "sha256": "1b4f10c67c79656cbe42e0baa261853c565650abd64e7e409de070565a080ea3", "kind": "drawing", "alt": "Gas goes from the left through a hot bed, a cooler and a cool bed. The temperatures are 300, 415, 200 and 205 degrees. Below, three bars show the carbon monoxide that is left: 100 parts, then 4.3, then 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,7 +18,7 @@ A vessel that keeps its heat, in three views. The line on the right is the whole
 
 In the first three chapters every vessel had one temperature, and somebody else took care of it. A real vessel does not get this gift. In @fig:wrm-three-views-heat nobody holds the temperature. The reaction sets it. You need one more balance, the one of heat, and you know it from Volume T1.
 
-> **A page to read, not to try.** The vessels of this chapter are models and pictures. The carbon monoxide in the example is a gas that nobody can see or smell, and it kills. A detector belongs in every home that burns something. What you do yourself happens on paper.
+> **A page to read, not to try.** The vessels of this chapter are models and pictures. The carbon monoxide in the example is a gas that nobody can see or smell, and it kills [@nhscarbonmonoxide2025]. A detector belongs in every home that burns something. What you do yourself happens on paper.
 
 ## Goals
 

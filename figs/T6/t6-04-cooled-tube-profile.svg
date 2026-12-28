@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.45pt" height="223.27pt" viewBox="0 0 366.45 223.27">
-<!-- figure t6-04-cooled-tube-profile from figs/T6/t6-04-cooled-tube-profile.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-cooled-tube-profile", "source": "figs/T6/t6-04-cooled-tube-profile.py", "function": "way", "labels": [], "sha256": "0b1eb6e2bd3a08c223efe100031a02c39a58b320636785165b12104f0a3376b6", "kind": "graph", "alt": "The temperature along a tube whose wall is held at 350 kelvin. The liquid comes in at 350, climbs to 360.6 kelvin after about a quarter of the way, and falls slowly back to 352 at the end. A dashed line shows the wall. The shaded space between them drives the heat out."}</metadata>
+<!-- figure t6-04-cooled-tube-profile from figs/T6/t6-04-cooled-tube-profile.py, function way; fig:wrm-cooled-tube-profile -->
+<metadata id="m3-figure">{"name": "t6-04-cooled-tube-profile", "source": "figs/T6/t6-04-cooled-tube-profile.py", "function": "way", "labels": ["fig:wrm-cooled-tube-profile"], "sha256": "0b1eb6e2bd3a08c223efe100031a02c39a58b320636785165b12104f0a3376b6", "kind": "graph", "alt": "The temperature along a tube whose wall is held at 350 kelvin. The liquid comes in at 350, climbs to 360.6 kelvin after about a quarter of the way, and falls slowly back to 352 at the end. A dashed line shows the wall. The shaded space between them drives the heat out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

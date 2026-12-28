@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
-<!-- figure t6-04-beds-and-coolers from figs/T6/t6-04-beds-and-coolers.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-beds-and-coolers", "source": "figs/T6/t6-04-beds-and-coolers.py", "function": "way", "labels": [], "sha256": "b4beb47c3bd27c58d75f1131ca3d627b43931745ec1454059a6c664f93c8eeb6", "kind": "graph", "alt": "Two enlarged maps from conversion 0.94 to 1. Left: three beds, each with 300 degrees at the inlet. They end at 0.957, 0.987 and 0.988, and the third one brings next to nothing. Right: two beds, the second one with 200 degrees at the inlet. It ends at 0.998."}</metadata>
+<!-- figure t6-04-beds-and-coolers from figs/T6/t6-04-beds-and-coolers.py, function way; fig:wrm-beds-and-coolers -->
+<metadata id="m3-figure">{"name": "t6-04-beds-and-coolers", "source": "figs/T6/t6-04-beds-and-coolers.py", "function": "way", "labels": ["fig:wrm-beds-and-coolers"], "sha256": "b4beb47c3bd27c58d75f1131ca3d627b43931745ec1454059a6c664f93c8eeb6", "kind": "graph", "alt": "Two enlarged maps from conversion 0.94 to 1. Left: three beds, each with 300 degrees at the inlet. They end at 0.957, 0.987 and 0.988, and the third one brings next to nothing. Right: two beds, the second one with 200 degrees at the inlet. It ends at 0.998."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

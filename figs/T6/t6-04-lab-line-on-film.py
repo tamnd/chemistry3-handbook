@@ -37,6 +37,6 @@ def way(c):
     e = at(FIRST_T, FIRST_X)
     c.path([p, e], color=MADE, width=2.4)
     c.path([e, (e[0] - 0.12, e[1] + 0.3), (e[0] - 0.75, e[1] + 1.1), (e[0] - 0.98, e[1] + 0.93), (e[0] - 0.3, e[1] + 0.12)], closed=True, color="ink", width=1.0, fill=tint(MADE, 0.6), layer=MARK)
-    words(c, at(396, 0)[0], at(0, 0.885)[1], ["1. two crosses", "2. a ruler", "3. up to the curve"], pos="left")
+    words(c, at(322, 0)[0], at(0, 0.885)[1], ["1. two crosses", "2. a ruler", "3. up to the curve"], pos="right")
     words(c, *at(190, 0.985), "equilibrium", pos="right")
     says(c, 13.35, 0.3, "computed")

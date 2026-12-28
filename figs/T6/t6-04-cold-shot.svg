@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.43pt" height="237.05pt" viewBox="0 0 361.43 237.05">
-<!-- figure t6-04-cold-shot from figs/T6/t6-04-cold-shot.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-cold-shot", "source": "figs/T6/t6-04-cold-shot.py", "function": "way", "labels": [], "sha256": "f2f02653668333c5b5073b48058e35334bd60747e4434af257c9a4b00e0b21ce", "kind": "graph", "alt": "The map of temperature and conversion. The first bed climbs from 300 degrees to 415 degrees and 0.957. Cold feed at 100 degrees and conversion zero is mixed in, and the point moves on a straight line down to 250 degrees and 0.456. From there the second bed climbs to 314 degrees and 0.986. A thin dashed line shows one bed from 195 degrees, which ends at the same point."}</metadata>
+<!-- figure t6-04-cold-shot from figs/T6/t6-04-cold-shot.py, function way; fig:wrm-cold-shot -->
+<metadata id="m3-figure">{"name": "t6-04-cold-shot", "source": "figs/T6/t6-04-cold-shot.py", "function": "way", "labels": ["fig:wrm-cold-shot"], "sha256": "f2f02653668333c5b5073b48058e35334bd60747e4434af257c9a4b00e0b21ce", "kind": "graph", "alt": "The map of temperature and conversion. The first bed climbs from 300 degrees to 415 degrees and 0.957. Cold feed at 100 degrees and conversion zero is mixed in, and the point moves on a straight line down to 250 degrees and 0.456. From there the second bed climbs to 314 degrees and 0.986. A thin dashed line shows one bed from 195 degrees, which ends at the same point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

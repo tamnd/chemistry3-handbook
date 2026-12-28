@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
-<!-- figure t6-04-two-beds from figs/T6/t6-04-two-beds.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-two-beds", "source": "figs/T6/t6-04-two-beds.py", "function": "way", "labels": [], "sha256": "eb6f6b722693edae74f1bf7347e9d7c6556c1cd322fb084e3abad25c5b641f1b", "kind": "graph", "alt": "The map of temperature and conversion with the falling curve of equilibrium. The first red line climbs from 300 degrees to 415 degrees and 0.957. A wavy blue arrow goes back to 200 degrees at the same height. A short second red line ends at 205 degrees and 0.998."}</metadata>
+<!-- figure t6-04-two-beds from figs/T6/t6-04-two-beds.py, function way; fig:wrm-two-beds -->
+<metadata id="m3-figure">{"name": "t6-04-two-beds", "source": "figs/T6/t6-04-two-beds.py", "function": "way", "labels": ["fig:wrm-two-beds"], "sha256": "eb6f6b722693edae74f1bf7347e9d7c6556c1cd322fb084e3abad25c5b641f1b", "kind": "graph", "alt": "The map of temperature and conversion with the falling curve of equilibrium. The first red line climbs from 300 degrees to 415 degrees and 0.957. A wavy blue arrow goes back to 200 degrees at the same height. A short second red line ends at 205 degrees and 0.998."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

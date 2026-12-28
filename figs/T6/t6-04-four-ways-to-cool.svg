@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
-<!-- figure t6-04-four-ways-to-cool from figs/T6/t6-04-four-ways-to-cool.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-four-ways-to-cool", "source": "figs/T6/t6-04-four-ways-to-cool.py", "function": "way", "labels": [], "sha256": "ab4fb500a759f4b0e9e00ba0140f7b6cc074d0414dc5d20fb0eeaacfc28b0eab", "kind": "apparatus", "alt": "Four drawings. One: two beds with a cooler between them. Two: a tube full of grains whose wall is cooled over the whole length. Three: two beds, and cold feed is mixed into the hot gas between them. Four: the hot gas from the outlet runs along the feed and warms it, and gives its own heat away."}</metadata>
+<!-- figure t6-04-four-ways-to-cool from figs/T6/t6-04-four-ways-to-cool.py, function way; fig:wrm-four-ways-to-cool -->
+<metadata id="m3-figure">{"name": "t6-04-four-ways-to-cool", "source": "figs/T6/t6-04-four-ways-to-cool.py", "function": "way", "labels": ["fig:wrm-four-ways-to-cool"], "sha256": "ab4fb500a759f4b0e9e00ba0140f7b6cc074d0414dc5d20fb0eeaacfc28b0eab", "kind": "apparatus", "alt": "Four drawings. One: two beds with a cooler between them. Two: a tube full of grains whose wall is cooled over the whole length. Three: two beds, and cold feed is mixed into the hot gas between them. Four: the hot gas from the outlet runs along the feed and warms it, and gives its own heat away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
