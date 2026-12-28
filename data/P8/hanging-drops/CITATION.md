@@ -17,5 +17,5 @@ A drop of water hangs from a needle in air, and a camera takes a picture of it e
 
 - The files do not say how warm the drops were. They give no uncertainty of the tension.
 - The width at the needle is 2.11 mm in all rows, to two digits. A length error of 1 % makes an error of 2 % in the tension.
-- In the file for water one drop grows to 13.8 microlitres and gives 54.6 mN/m. Six pictures in a row then have volumes of more than 5 millilitres, which no needle can hold, so the fit had failed. After a gap of 26 s a drop of 22.3 microlitres stays for more than 1000 s and gives 74.8 mN/m. The file does not say why the two drops differ, and we do not know it.
+- In the file for water one drop grows to 13.8 microlitres and gives 54.6 mN/m. Seven pictures in a row then have volumes of more than 5 millilitres, which no needle can hold, so the fit had failed. After a gap of 26 s a drop of 22.3 microlitres stays for more than 1000 s and gives 74.8 mN/m. The file does not say why the two drops differ, and we do not know it.
 - The outline of a drop that is much smaller than the capillary length is a ball, whatever the tension is. So the rows with a small volume say little about the tension.
