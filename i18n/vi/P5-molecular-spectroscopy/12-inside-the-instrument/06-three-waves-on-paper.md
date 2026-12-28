@@ -31,7 +31,7 @@ Tờ phiếu. Tín hiệu được tính ra cho bài này và làm tròn đến 
 4. Cộng từng cột xám. Rồi chia mỗi tổng cho 8, vì một sóng có độ cao 1, nhân với chính nó, cho 8 trên 16 chỗ.
 5. Những màu nào có trong ánh sáng? Các sóng của chúng cao bao nhiêu?
 6. *Phép thử.* Hãy dựng lại tín hiệu: ở mỗi hàng, cộng các sóng mà bạn đã tìm thấy, mỗi sóng với độ cao của nó. Kết quả có khớp với cột đầu tiên, nếu bỏ qua việc làm tròn không?
-7. *Nửa quãng đường.* Bây giờ chỉ cộng các tích của tám hàng đầu, rồi chia cho 4. Cái máy nói gì về ba màu nếu gương quay đầu sớm như thế?
+7. *Nửa tín hiệu.* Bây giờ chỉ cộng các tích của tám hàng đầu, rồi chia cho 4. Cái máy nói gì về ba màu nếu gương quay đầu sớm như thế?
 
 :::
 
@@ -55,7 +55,7 @@ Hai sóng có trong tín hiệu, và tổng của chúng. Các chấm là nhữn
 
 *Còn dự báo thì sao?* Với một màu không có mặt, tổng bằng 0. Các tích thì không bằng 0, bạn cứ nhìn mà xem: trong đó có những số 6 và một số 16. Chúng triệt tiêu nhau. Đó là điều cốt lõi. Tổng không nói "ở đây không có gì". Nó nói "phần thuận và phần chống bằng nhau".
 
-*Còn với nửa quãng đường?* Bây giờ A được 2,5, dù không có ánh sáng nào của màu này. B và C đều cao quá. Tám chỗ đầu tiên dài 8 µm. Theo @eq:ftr-way, chúng tách được các màu cách nhau 1250 cm⁻¹, mà ba màu của chúng ta chỉ cách nhau 625. Vì vậy một phần của B và C tràn sang A. Không ai làm sai phép tính. Tín hiệu quá ngắn so với câu hỏi.
+*Còn với nửa tín hiệu?* Bây giờ A được 2,5, dù không có ánh sáng nào của màu này. B và C đều cao quá. Tám chỗ đầu tiên dài 8 µm. Theo @eq:ftr-way, chúng tách được các màu cách nhau 1250 cm⁻¹, mà ba màu của chúng ta chỉ cách nhau 625. Vì vậy một phần của B và C tràn sang A. Không ai làm sai phép tính. Tín hiệu quá ngắn so với câu hỏi.
 
 **Nếu có gì không ổn.** Tổng cho A của bạn không bằng 0: hãy tìm một dấu trừ bị bỏ quên, thường nhất là ở các hàng 5, 6 và 13. Phép thử ở bước 6 chỉ sai ở một hàng: bạn đã nhầm ở hàng ấy. Nó sai ở mọi hàng: bạn đã quên chia cho 8.
 
