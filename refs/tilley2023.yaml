@@ -1,0 +1,15 @@
+key: tilley2023
+type: article
+authors: [Andrew Tilley, Mark P McHenry, Julia Anwar McHenry, Vicky Solah, Kirsty Bayliss]
+title: "Enzymatic browning: The role of substrates in polyphenol oxidase mediated browning"
+journal: "Current Research in Food Science"
+volume: "7"
+year: 2023
+pages: "100623"
+doi: "10.1016/j.crfs.2023.100623"
+url: "https://doi.org/10.1016/j.crfs.2023.100623"
+accessed: 2026-12-28
+open: true
+note: "Read in parts: two copper ions, each held by three histidines, the o-quinone, and the pigments that form without the enzyme and whose way is still open."
+uses:
+  E3/06: "The two copper ions, and what is not known about the brown."

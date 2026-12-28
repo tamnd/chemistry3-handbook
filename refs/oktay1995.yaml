@@ -1,0 +1,16 @@
+key: oktay1995
+type: article
+authors: [M Oktay, I Kufrevioglu, I Kocacaliskan, H Sakiroglu]
+title: "Polyphenoloxidase from Amasya apple"
+journal: "Journal of Food Science"
+volume: "60"
+number: "3"
+year: 1995
+pages: "494-496"
+doi: "10.1111/j.1365-2621.1995.tb09810.x"
+url: "https://doi.org/10.1111/j.1365-2621.1995.tb09810.x"
+accessed: 2026-12-28
+open: false
+note: "The summary was read, the paper was not: best temperature 18 °C and best pH 7.0 with catechol."
+uses:
+  E3/06: "An apple enzyme that works best at 18 °C."

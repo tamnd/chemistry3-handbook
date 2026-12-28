@@ -10,3 +10,5 @@ pages: e10946
 doi: 10.2903/j.efsa.2026.10946
 open: true
 note: Section 3 has the loss of the enzyme of pineapple when it is warm (40 percent in 30 min at 60 degrees, all of it in 60 min at 90 degrees), and the test of its activity with gelatine.
+uses:
+  E3/06: "How much of the enzyme of pineapple a warm bath takes away."
