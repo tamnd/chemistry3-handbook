@@ -163,7 +163,7 @@ def moving(c):
         rect(c, x, 2.4, x + 0.85, 3.3, colour=LINE, width=1.1, fill="#475569", layer=MAIN)
     rect(c, 6.45, 1.0, 7.25, 2.7, colour=LINE, width=1.1, fill=tint(wall, 0.35), layer=MAIN)
     for x, y, t in ((2.3, 5.3, "home"), (11.4, 5.3, "work"), (1.9, 3.9, "neighbours"), (11.8, 3.9, "school friends"), (2.3, 2.5, "care for the old"), (11.5, 2.5, "sleep"), (6.85, 0.5, "a good name")):
-        words(c, x, y, r"\textbf{" + t + "}" if t in ("home", "care for the old") else t)
+        words(c, x, y, r"\textbf{" + t + "}" if t in ("home", "work", "a good name") else t)
     says(c, 13.4, 0.2, "drawn, no real house")
 
 
