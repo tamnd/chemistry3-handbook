@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Làm thế nào để cho chữ "đặc" một con số? Cái thìa không phải là chỗ tốt để đo. Si-rô trên đó chẳng có hình dạng đơn giản nào, lại thay đổi luôn luôn. Vậy ta lấy hình dạng đơn giản nhất có thể có.
+Làm thế nào để cho chữ "đặc" một con số? Cái thìa không phải là chỗ tốt để đo. Si-rô trên đó chẳng có hình dạng đơn giản nào, lại luôn luôn thay đổi. Vậy ta lấy hình dạng đơn giản nhất có thể có.
 
 ## Lực trên mỗi đơn vị diện tích {#sec:vsc-two-plates}
 
@@ -18,11 +18,11 @@ Tấm trên bị kéo, tấm dưới đứng yên. Si-rô bám vào cả hai, n�
 
 Có bốn con số có thể quan trọng: lực $F$, diện tích $A$ của tấm, bề dày $d$ của khe và tốc độ $u$. Hãy nghĩ trước khi tính.
 
-- Tấm có diện tích gấp đôi thì cần lực gấp đôi. Vậy chỉ có $F/A$ là đáng kể.
+- Tấm có diện tích gấp đôi thì cần lực gấp đôi. Vậy chỉ có $F/A$ là quan trọng.
 - Tốc độ gấp đôi cần lực gấp đôi. Đây là điều người ta đo thấy, và nó đúng với nước, dầu, si-rô và không khí.
 - Khe hẹp còn một nửa thì vẫn tốc độ ấy bị dồn vào một nửa bề dày. Lực cũng tăng gấp đôi.
 
-Vậy điều đáng kể không phải là tốc độ, mà là tốc độ *tính cho mỗi milimét của khe*. Đó là độ dốc của đường cong tốc độ. Ta gọi nó là *tốc độ cắt*. Đơn vị của nó là mét trên giây cho mỗi mét, tức là 1/s.
+Vậy điều quan trọng không phải là tốc độ, mà là tốc độ *tính cho mỗi milimét của khe*. Đó là độ dốc của đường cong tốc độ. Ta gọi nó là *tốc độ cắt*. Đơn vị của nó là mét trên giây cho mỗi mét, tức là 1/s.
 
 ::: definition def:vsc-shear-stress (Ứng suất cắt) {lean="none: một định nghĩa"}
 **Ứng suất cắt** $\tau_\mathrm{s}$ là lực dọc theo một bề mặt, tính cho mỗi mét vuông của bề mặt ấy. Đơn vị của nó là pascal. Áp suất đẩy vuông góc với bề mặt, còn ứng suất cắt kéo dọc theo bề mặt.
@@ -81,7 +81,7 @@ Các phân tử làm gì? Trong chất lỏng, mỗi phân tử ngồi trong m�
 
 Từ đây có hai quy tắc ngắn cho việc của chính bạn. Hãy ghi nhiệt độ bên cạnh mỗi độ nhớt, vì không có nhiệt độ thì con số ấy vô giá trị. Và đừng đoán độ nhớt của hỗn hợp bằng cách lấy trung bình. Nước có 1,0 mPa s. Với 20 % đường là 1,96; với 40 % là 6,2; và với 60 % là 59 [@nbs440]. Bước từ 40 lên 60 % làm nó đặc lên gần mười lần. Tất cả số đường trước đó chỉ làm nó đặc lên sáu lần.
 
-> **Ta lấy con số nào?** Năm 1918, cũng phòng thí nghiệm ấy đã đo được 56,5 mPa s cho si-rô 60 % đường ở 20 °C [@binghamjackson1918]. Về sau họ đo được 58,9 [@nbs440]. Tập này tính với 58,5, một giá trị nằm giữa hai số. Lượng đường lệch đi một phần trăm là độ nhớt lệch đi 18 %, nên chẳng si-rô nào làm trong bếp chính xác hơn thế được.
+> **Ta lấy con số nào?** Năm 1918, chính phòng thí nghiệm ấy đã đo được 56,5 mPa s cho si-rô 60 % đường ở 20 °C [@binghamjackson1918]. Về sau họ đo được 58,9 [@nbs440]. Tập này tính với 58,5, một giá trị nằm giữa hai số. Lượng đường lệch đi một phần trăm là độ nhớt lệch đi 18 %, nên chẳng si-rô nào làm trong bếp chính xác hơn thế được.
 
 ::: check chk:syrup-between-two-plates
 1. Giữa hai tấm phẳng có dầu. Bạn làm khe rộng gấp ba và kéo nhanh gấp ba. Lực thay đổi thế nào?

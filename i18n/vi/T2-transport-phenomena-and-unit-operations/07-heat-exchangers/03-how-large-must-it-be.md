@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Nhiệt đi qua một bức vách bằng $U$ nhân diện tích nhân độ chênh. Nhưng độ chênh thay đổi dọc theo vách. Vậy bạn đặt độ chênh nào vào công thức?
 
-## Giá trị trung bình của một độ chênh đang chết dần {#sec:hxr-log}
+## Giá trị trung bình của một độ chênh đang tắt dần {#sec:hxr-log}
 
 Trước hết hãy thử lấy mức giữa. Trong một thiết bị, độ chênh là 70 K ở một đầu và 10 K ở đầu kia. Mức giữa của hai số là 40 K. Đó có phải là trung bình công bằng không?
 
@@ -27,12 +27,12 @@ Nếu $\Delta T_1 = \Delta T_2$ thì trung bình chính là độ chênh ấy.
 ::: proof
 Hãy đi dọc theo vách từ đầu 1, và đếm lượng nhiệt $q$ đã đi qua cho đến lúc này. Nhiệt độ của mỗi dòng thay đổi tỉ lệ với $q$. Vì thế độ chênh cũng thay đổi tỉ lệ với $q$, và nó đi từ $\Delta T_1$ đến $\Delta T_2$ trong khi $q$ đi từ 0 đến $\dot Q$. Với một mẩu vách nhỏ $\mathrm dA$, điều này nói rằng
 $$ \mathrm d(\Delta T) = \frac{\Delta T_2 - \Delta T_1}{\dot Q}\,\mathrm dq, \qquad \mathrm dq = U\,\Delta T\,\mathrm dA . $$
-Đặt cái thứ hai vào cái thứ nhất. Khi ấy độ chênh thay đổi một lượng bằng một số cố định nhân với chính nó:
+Thay công thức thứ hai vào công thức thứ nhất. Khi ấy độ chênh thay đổi một lượng bằng một số cố định nhân với chính nó:
 $$ \frac{\mathrm d(\Delta T)}{\Delta T} = \frac{\Delta T_2 - \Delta T_1}{\dot Q}\,U\,\mathrm dA . $$
 Một đại lượng như thế thay đổi cùng một phần trong mỗi mẩu vách bằng nhau. Hãy cộng mọi mẩu lại. Bên trái bạn được $\ln(\Delta T_2/\Delta T_1)$, bên phải là $(\Delta T_2-\Delta T_1)UA/\dot Q$. Giải ra $\dot Q$ là có công thức.
 :::
 
-Số $\Delta T_\text{lm}$ là **hiệu nhiệt độ trung bình logarit**. Nó nằm dưới mức giữa của hai đầu và trên số nhỏ hơn. Nếu hai đầu hơn kém nhau chưa đến hai lần thì mức giữa sai chưa đến 4 % (@fig:hxr-three-means). Vậy khi đoán nhanh, ở đó bạn cứ dùng mức giữa. Nếu một đầu gần bằng không thì mức giữa sai rất nặng.
+Số $\Delta T_\text{lm}$ là **hiệu nhiệt độ trung bình logarit**. Nó nằm dưới mức giữa của hai đầu và trên số nhỏ hơn. Nếu hai đầu hơn kém nhau chưa đến hai lần thì mức giữa sai chưa đến 4 % (@fig:hxr-three-means). Vậy khi đoán nhanh, ở đó bạn cứ dùng mức giữa. Nếu một đầu gần bằng 0 thì mức giữa sai rất nhiều.
 
 ::: figure fig:hxr-three-means {fig=t2-07-three-means width=1}
 Ba cách lấy trung bình của hai độ chênh. Một đầu giữ ở 40 K, đầu kia giảm dần. Trung bình logarit nằm giữa mức giữa và trung bình nhân. Do tính ra.

@@ -1,0 +1,1 @@
+- Fixed: Three moving figures of F6 write their units in Vietnamese on the Vietnamese page, and the name of indium no longer lies on a line in the forecast figure.

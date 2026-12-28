@@ -97,7 +97,7 @@ Vậy đường phân bố chỉ có thể trơn hơn, không bao giờ gồ gh�
 
 ## Tự tay làm cho nó toả ra {#sec:stw-by-hand}
 
-Từ đường phân bố trước, bạn có thể tính ra đường tiếp theo bằng những con số tròn. Lấy mười cái hộp xếp thành hàng, năm hộp đầu mỗi hộp có 64 phân tử, các hộp còn lại không có gì. Mỗi bước, một hộp cho hộp bên trái một phần tư số phân tử của mình và cho hộp bên phải một phần tư. Một nửa ở lại. Phần nào đáng lẽ đi xuyên qua thành ở hai đầu cũng ở lại. Vậy con số mới của một hộp là
+Từ đường phân bố trước, bạn có thể tính ra đường tiếp theo chỉ bằng các số nguyên. Lấy mười cái hộp xếp thành hàng, năm hộp đầu mỗi hộp có 64 phân tử, các hộp còn lại không có gì. Mỗi bước, một hộp cho hộp bên trái một phần tư số phân tử của mình và cho hộp bên phải một phần tư. Một nửa ở lại. Phần nào đáng lẽ đi xuyên qua thành ở hai đầu cũng ở lại. Vậy con số mới của một hộp là
 $$ \text{mới} = \frac{\text{trái} + 2\times\text{chính nó} + \text{phải}}{4} . $$
 
 | Bước | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
@@ -119,7 +119,7 @@ tức là 13 giờ. Chỉ với một cây bút chì, bạn vừa giải một p
 
 ## Cái cốc kín {#sec:stw-closed-cup}
 
-Trở lại với cốc trà. Lúc đầu tất cả đường nằm trong một lớp mỏng ở đáy, và cốc bị chặn bởi đáy của nó và bởi mặt nước. Cũng quy tắc của các hộp ấy, với hộp mỏng hơn và rất nhiều bước, cho ra các đường cong ở @fig:stw-profile-in-four-times.
+Trở lại với cốc trà. Lúc đầu tất cả đường nằm trong một lớp mỏng ở đáy, và cốc bị chặn bởi đáy của nó và bởi mặt nước. Vẫn quy tắc của các hộp ấy, với hộp mỏng hơn và rất nhiều bước, cho ra các đường cong ở @fig:stw-profile-in-four-times.
 
 ::: figure fig:stw-profile-in-four-times {fig=t2-01-profile-in-four-times width=1}
 Đường trong một cái cốc sâu 8 cm đứng yên. Số 1 trên trục nằm ngang là nồng độ lúc cuối cùng, khi mọi chỗ đã đều. Do tính ra.
@@ -134,12 +134,12 @@ Trong một bình kín, đường phân bố ở giai đoạn cuối lúc nào c
 ::: example ex:stw-cup (Vòng cung cuối cùng mờ dần)
 *Câu hỏi.* Vòng cung cuối cùng cần bao lâu để giảm còn 37 %? Lí thuyết về cái cốc kín cho
 $$ \frac{(\qty{0.080}{m})^2}{\pi^2\times\qty{5.2e-10}{m^2/s}} = \qty{1.25e6}{s} , $$
-tức là 14 ngày. Với chiều sâu 2 cm, cũng công thức ấy cho một phần mười sáu, tức là 0,9 ngày.
+tức là 14 ngày. Với chiều sâu 2 cm, vẫn công thức ấy cho một phần mười sáu, tức là 0,9 ngày.
 
 *Nhìn lại.* Chúng tôi lấy công thức này từ lí thuyết và không chứng minh nó. Nhưng bạn có thể thử nó với các hộp: khi chỉ còn lại một vòng cung, mỗi bước lấy đi của nó cùng một phần.
 :::
 
-Bây giờ có hai thời gian đứng cạnh nhau, 71 ngày và 14 ngày. Chúng không cãi nhau. Đồng hồ khuếch tán cho biết khi nào một đám đông, tính trung bình, đã toả ra được một độ dài. Thời gian kia cho biết chỗ không đều cuối cùng mờ đi nhanh đến đâu. Cả hai đều tăng theo *bình phương* của chiều sâu, và đó là điều cần nhớ.
+Bây giờ có hai thời gian đứng cạnh nhau, 71 ngày và 14 ngày. Chúng không mâu thuẫn với nhau. Đồng hồ khuếch tán cho biết khi nào một đám đông, tính trung bình, đã toả ra được một độ dài. Thời gian kia cho biết chỗ không đều cuối cùng mờ đi nhanh đến đâu. Cả hai đều tăng theo *bình phương* của chiều sâu, và đó là điều cần nhớ.
 
 ::: figure fig:stw-check-where-is-the-flux {fig=t2-01-check-where-is-the-flux width=1}
 Dùng cho phần tự kiểm tra. Một đường phân bố có ngọn đồi, thung lũng và một đoạn thẳng.

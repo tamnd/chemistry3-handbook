@@ -35,7 +35,7 @@ Một lớp nhanh và một lớp chậm. Bao nhiêu phân tử đi xuống thì
 Vậy động lượng cũng có *mật độ dòng*, y như đường ở Chương 1. Trong một giây có bao nhiêu động lượng đi qua một mét vuông? Đơn vị là kg m/s cho mỗi mét vuông và mỗi giây. Bạn thử tính ra xem: đó là một niutơn trên một mét vuông, tức là một pascal. Ứng suất cắt và mật độ dòng động lượng là cùng một con số với hai cái tên.
 
 ::: pitfall pit:vsc-no-stream (Không có chất lỏng nào chảy từ tấm trên xuống bàn)
-"Động lượng đi xuống, vậy si-rô chảy xuống." Không phải. Si-rô chỉ chuyển động dọc theo hai tấm, sang phải. Thứ đi xuống là động lượng hướng sang phải. Mật độ dòng này có hai hướng: hướng của tốc độ được mang đi, và hướng mà nó được trao lại. Trong mọi hình của chúng tôi, mũi tên màu xám xanh cho biết hướng thứ hai.
+"Động lượng đi xuống, vậy si-rô chảy xuống." Không phải. Si-rô chỉ chuyển động dọc theo hai tấm, sang phải. Thứ đi xuống là động lượng hướng sang phải. Mật độ dòng này có hai hướng: hướng của tốc độ được mang đi, và hướng mà nó được trao tiếp. Trong mọi hình của chúng tôi, mũi tên màu xám xanh cho biết hướng thứ hai.
 :::
 
 ## Định luật Newton {#sec:vsc-the-law}
@@ -62,7 +62,7 @@ Hãy đặt định luật này cạnh định luật Fick, như trên tấm th�
 | không khí, 20 °C | $1{,}5\times10^{-5}$ | 0,03 s | 3 s |
 | si-rô, 60 % đường | $4{,}5\times10^{-5}$ | 0,01 s | 1,1 s |
 
-Hãy nhìn hàng đầu. Đường cần 16 phút để qua một milimét nước, còn động lượng chỉ cần nửa giây. Sao lại thế được, khi cũng những phân tử ấy mang nó đi? Trong chất lỏng, một phân tử không cần đi sang mới trao được động lượng. Nó đẩy phân tử bên cạnh. Cái đẩy truyền qua đám đông nhanh hơn một người đi qua đám đông nhiều.
+Hãy nhìn hàng đầu. Đường cần 16 phút để qua một milimét nước, còn động lượng chỉ cần nửa giây. Sao lại thế được, khi động lượng cũng do chính những phân tử ấy mang đi? Trong chất lỏng, một phân tử không cần đi sang mới trao được động lượng. Nó đẩy phân tử bên cạnh. Cái đẩy truyền qua đám đông nhanh hơn một người đi qua đám đông nhiều.
 
 ## Cân bằng trong bốn dòng {#sec:vsc-shell}
 
@@ -83,9 +83,9 @@ Lát mỏng và bốn dòng của nó: vào, sinh ra bên trong, ra, và tổng.
 3. *Ra:* qua mặt phải có $\tau_\mathrm{s}(x+\Delta x)$.
 4. *Trạng thái dừng:* $\tau_\mathrm{s}(x+\Delta x) - \tau_\mathrm{s}(x) = \rho g\,\Delta x$.
 
-Chia dòng cuối cho $\Delta x$ rồi cho lát mỏng đi dần. Ta được $\mathrm{d}\tau_\mathrm{s}/\mathrm{d}x = \rho g$: mật độ dòng tăng thêm đúng bằng trọng lượng mà nó gom được trên đường đi. Chỉ có thế. Phần còn lại là một phép tích phân.
+Chia dòng cuối cho $\Delta x$ rồi cho bề dày của lát nhỏ dần. Ta được $\mathrm{d}\tau_\mathrm{s}/\mathrm{d}x = \rho g$: mật độ dòng tăng thêm đúng bằng trọng lượng mà nó gom được trên đường đi. Chỉ có thế. Phần còn lại là một phép tích phân.
 
-Khi bên trong không sinh ra gì, mật độ dòng ở mọi chỗ như nhau. Khi ấy độ dốc cũng như nhau, và đường cong tốc độ là một đường thẳng. Vì thế mà đường phân bố giữa hai tấm phẳng đã thẳng. Lúc trước chúng tôi mới chỉ nói thế thôi.
+Khi bên trong không sinh ra gì, mật độ dòng ở mọi chỗ như nhau. Khi ấy độ dốc cũng như nhau, và đường cong tốc độ là một đường thẳng. Vì thế đường phân bố giữa hai tấm phẳng là đường thẳng. Lúc trước chúng tôi mới chỉ nói thế mà chưa đưa ra lí do.
 
 ::: figure fig:vsc-check-which-way {fig=t2-02-check-which-way width=1}
 Dùng cho phần tự kiểm tra. Ba khe với đường phân bố của chúng. Trong mỗi khe, động lượng đi về phía nào?

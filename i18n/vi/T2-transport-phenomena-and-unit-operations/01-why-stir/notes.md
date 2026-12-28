@@ -25,7 +25,7 @@ Với hai quan niệm "phân tử nhanh thì sớm đến nơi" và "nửa thờ
 ## Đôi lời về từ ngữ
 
 ::: note {for=teachers}
-Có hai thói quen cho khoảng cách điển hình. Chúng tôi dùng $\sqrt{2Dt}$, căn của trung bình các bình phương theo một hướng. Người khác viết $\sqrt{Dt}$ hay $\sqrt{4Dt}$, và trong không gian là $\sqrt{6Dt}$. Đồng hồ khuếch tán có thể sai hai ba lần. Vậy hãy cho cả lớp dùng một dạng và giữ nguyên dạng ấy.
+Có hai thói quen cho khoảng cách điển hình. Chúng tôi dùng $\sqrt{2Dt}$, căn của trung bình các bình phương theo một hướng. Người khác viết $\sqrt{Dt}$ hay $\sqrt{4Dt}$, và trong không gian là $\sqrt{6Dt}$. Số của đồng hồ khuếch tán có thể lớn hay nhỏ hơn thời gian thật hai ba lần. Vậy hãy cho cả lớp dùng một dạng và giữ nguyên dạng ấy.
 
 Trong định luật Fick có độ dốc của nồng độ, và trông như thể độ dốc đẩy các phân tử. Hàng hộp cho thấy không có gì đẩy cả. Rất đáng bỏ ra mười phút cho cả lớp tự đóng vai: mỗi người tung một đồng xu và bước sang trái hoặc sang phải một viên gạch.
 
@@ -34,7 +34,7 @@ Trong hỗn hợp có hơn hai chất, và trong dung dịch đặc, độ dốc
 
 ## Chương này dẫn đến đâu
 
-Chương 2 có cũng quy tắc ấy cho động lượng, và Chương 3 có nó cho nhiệt. Cả ba hệ số đều có đơn vị m²/s, vì thế cả ba đều có một đồng hồ. Chương 4 trở lại với định luật Fick, với một giọt nước đang khô và một lớp không khí đứng yên. Chương 5 lấy số Péclet và làm ra một đường cong cho cả ba. Tập F1 có chuyến đi của các phân tử nước như một bài toán về đơn vị, còn Tập P3 có muối kéo nước qua một lớp màng.
+Chương 2 có chính quy tắc ấy cho động lượng, và Chương 3 có nó cho nhiệt. Cả ba hệ số đều có đơn vị m²/s, vì thế cả ba đều có một đồng hồ. Chương 4 trở lại với định luật Fick, với một giọt nước đang khô và một lớp không khí đứng yên. Chương 5 lấy số Péclet và làm ra một đường cong cho cả ba. Tập F1 có chuyến đi của các phân tử nước như một bài toán về đơn vị, còn Tập P3 có muối kéo nước qua một lớp màng.
 
 ## Các sách khác
 

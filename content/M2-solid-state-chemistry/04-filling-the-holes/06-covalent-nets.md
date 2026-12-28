@@ -2,7 +2,7 @@
 title: Covalent nets
 ---
 
-In all crystals so far the ions wanted many neighbours. Diamond has only four for each atom, and in the scale of hardness for minerals no other stands above it. How does this go together?
+In all crystals so far many neighbours were good for the energy. Diamond has only four for each atom, and in the scale of hardness for minerals no other stands above it. How does this go together?
 
 ## Diamond in the table of fillings {#sec:hol-diamond}
 
