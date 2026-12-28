@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-04-error-every-wiggle-has-a-cause from figs/P10/p10-04-rest.py, function detective; fig:sur-wiggle -->
-<metadata id="m3-figure">{"name": "p10-04-error-every-wiggle-has-a-cause", "source": "figs/P10/p10-04-rest.py", "function": "detective", "labels": ["fig:sur-wiggle"], "sha256": "d9f18e2a13787ec6e9b85dc6b3834ce386c3633c52a6b4466e3d0ad1c3ca7871", "kind": "story", "alt": "A detective with a hat and a magnifying glass stands before a wall with a ragged curve. A note hangs at each of four peaks: it rained; the lift; the cat; full moon. The curve is made of simulated counts with a mean of 9."}</metadata>
+<metadata id="m3-figure">{"name": "p10-04-error-every-wiggle-has-a-cause", "source": "figs/P10/p10-04-rest.py", "function": "detective", "labels": ["fig:sur-wiggle"], "sha256": "050ef20662134b3b84d22abffe05b51ecc1cd8ed76353e8c3891578b0945d6bd", "kind": "story", "alt": "A detective with a hat and a magnifying glass stands before a wall with a ragged curve. A note hangs at each of four peaks: it rained; the lift; the cat; full moon. The curve is made of simulated counts with a mean of 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

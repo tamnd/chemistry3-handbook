@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-04-problem-three-charts from figs/P10/p10-04-rest.py, function three; fig:sur-problem-three-charts -->
-<metadata id="m3-figure">{"name": "p10-04-problem-three-charts", "source": "figs/P10/p10-04-rest.py", "function": "three", "labels": ["fig:sur-problem-three-charts"], "sha256": "d9f18e2a13787ec6e9b85dc6b3834ce386c3633c52a6b4466e3d0ad1c3ca7871", "kind": "graph", "alt": "Three bar charts with the letters P, Q and R, each with a mean of 9 clicks. P is a narrow hill from 6 to 12. Q is one hill with most of its bars from 6 to 12 and tails from 2 to 18. R has two hills, with tops near 4 and 14, and little between them."}</metadata>
+<metadata id="m3-figure">{"name": "p10-04-problem-three-charts", "source": "figs/P10/p10-04-rest.py", "function": "three", "labels": ["fig:sur-problem-three-charts"], "sha256": "050ef20662134b3b84d22abffe05b51ecc1cd8ed76353e8c3891578b0945d6bd", "kind": "graph", "alt": "Three bar charts with the letters P, Q and R, each with a mean of 9 clicks. P is a narrow hill from 6 to 12. Q is one hill with most of its bars from 6 to 12 and tails from 2 to 18. R has two hills, with tops near 4 and 14, and little between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

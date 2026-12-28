@@ -37,13 +37,13 @@ How large is the scatter? Cut the minute into thin slices, so thin that a slice 
 
 There is one gap left. The rule needs the mean $m$, and nobody knows it. All that you have is one count $n$. But $n$ lies near $m$, and the root changes little when you put the one in place of the other. For $m = 100$ the counts between 90 and 110 have roots between 9.5 and 10.5. So take the root of what you have.
 
-::: law law:sur-square-root (The doubt of a count) {evidence="In 1910 Rutherford and Geiger counted 10,097 flashes in 2608 equal intervals; the shape of their counts is that of chance with one mean." lean="none: an estimate from one count"}
+::: law law:sur-square-root (The doubt of a count) {evidence=xp:cha-rutherford-geiger lean="none: an estimate from one count"}
 A count of $n$ random events has the standard uncertainty
 $$ u(n) = \sqrt{n} . $$ {#eq:sur-root}
 It holds for the number of clicks itself, before you divide by a time or take anything away.
 :::
 
-Is it true for real atoms, and not only for a program? Volume F1 has the test. Rutherford and Geiger let two people count the flashes of alpha particles for 2608 intervals of 7.5 seconds [@rutherford1910]. The mean was 3.87, and the intervals with 0, 1, 2, 3 flashes came as often as chance says (@sec:cha-rare).
+Is it true for real atoms, and not only for a program? Volume F1 has the test. Rutherford and Geiger let two people count the flashes of alpha particles for 2608 intervals of 7.5 seconds [@rutherford1910]. The mean was 3.87, and the intervals with 0, 1, 2, 3 flashes came as often as chance says (@xp:cha-rutherford-geiger).
 
 You can test the rule in our hundred minutes as well. Their mean is 9.39. The mean of the squared distances is 9.32. The two numbers should be equal, and they nearly are.
 

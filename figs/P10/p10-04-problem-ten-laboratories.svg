@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p10-04-problem-ten-laboratories from figs/P10/p10-04-rest.py, function ten; fig:sur-problem-ten-laboratories -->
-<metadata id="m3-figure">{"name": "p10-04-problem-ten-laboratories", "source": "figs/P10/p10-04-rest.py", "function": "ten", "labels": ["fig:sur-problem-ten-laboratories"], "sha256": "d9f18e2a13787ec6e9b85dc6b3834ce386c3633c52a6b4466e3d0ad1c3ca7871", "kind": "graph", "alt": "Net counts of ten laboratories, invented, with bars as long as the root of each count: 396, 412, 381, 407, 423, 389, 402, 415, 371 and 478."}</metadata>
+<metadata id="m3-figure">{"name": "p10-04-problem-ten-laboratories", "source": "figs/P10/p10-04-rest.py", "function": "ten", "labels": ["fig:sur-problem-ten-laboratories"], "sha256": "050ef20662134b3b84d22abffe05b51ecc1cd8ed76353e8c3891578b0945d6bd", "kind": "graph", "alt": "Net counts of ten laboratories, invented, with bars as long as the root of each count: 396, 412, 381, 407, 423, 389, 402, 415, 371 and 478."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

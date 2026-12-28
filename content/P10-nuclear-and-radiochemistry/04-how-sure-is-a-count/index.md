@@ -38,7 +38,7 @@ After this chapter you can:
 
 Compare. In question 1 the difference is $\qty{1.00}{g}$, and the doubts add as squares: $\sqrt{0.04^2 + 0.03^2} = \qty{0.05}{g}$ (@eq:sca-squares-add). In question 2 it is about 5, half the root of the number of throws (@eq:cha-root). In question 3 the blank tells what the method shows when there is nothing to find (@sec:cal-two-errors). In question 4 the atom is not due. It has the same chance in the next year as an atom that was made this morning. Read the boxes if one of these did not come easily.
 
-> **Standard uncertainty.** The number $u(x)$ behind a result $x$ says how far the truth may well be from it (F3, Section 1.3). When you write $\num{52} \pm 3$, the 3 is this number. About two times out of three the truth lies inside such a range, and about 19 times out of 20 inside a range twice as wide. This holds when the errors follow a bell curve.
+> **Standard uncertainty.** The number $u(x)$ behind a result $x$ says how far the truth may well be from it (F3, Section 1.3). When you write $52 \pm 3$, the 3 is this number. About two times out of three the truth lies inside such a range, and about 19 times out of 20 inside a range twice as wide. This holds when the errors follow a bell curve.
 
 > **Becquerel.** One becquerel, 1 Bq, is one decay in one second. It belongs to the *sample*. A rate in counts per minute belongs to the *counter*. The two are never the same, and Section 4.5 builds the bridge between them.
 

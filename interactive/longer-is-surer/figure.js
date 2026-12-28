@@ -22,7 +22,7 @@ chbFigure("longer-is-surer", (function () {
         out += '<line x1="' + X0 + '" y1="' + t.f2(y) + '" x2="' + X1 + '" y2="' + t.f2(y) + '" stroke="#D1D5DB" stroke-width="1"/><text class="lab" x="' + (X0 - 6) + '" y="' + t.f2(y + 4) + '" text-anchor="end">' + w + " %</text>";
       }
       out += '<line x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '" stroke="#374151" stroke-width="1.6"/><line x1="' + X0 + '" y1="' + Y0 + '" x2="' + X0 + '" y2="' + Y1 + '" stroke="#374151" stroke-width="1.6"/>';
-      out += '<line x1="' + t.f2(px(1)) + '" y1="' + t.f2(py(100)) + '" x2="' + t.f2(px(1e5)) + '" y2="' + t.f2(py(100 / Math.sqrt(1e5))) + '" stroke="#0F6868" stroke-width="2.6"/>';
+      out += '<line x1="' + t.f2(px(1)) + '" y1="' + t.f2(py(100)) + '" x2="' + t.f2(px(3e5)) + '" y2="' + t.f2(py(100 / Math.sqrt(3e5))) + '" stroke="#0F6868" stroke-width="2.6"/>';
       x = px(m.n); y = py(m.percent);
       out += '<path d="M' + X0 + " " + t.f2(y) + "H" + t.f2(x) + "V" + Y0 + '" fill="none" stroke="#B45309" stroke-width="1.6" stroke-dasharray="4 3"/>';
       out += '<circle cx="' + t.f2(x) + '" cy="' + t.f2(y) + '" r="6.5" fill="#B45309" stroke="#ffffff" stroke-width="1.4"/>';

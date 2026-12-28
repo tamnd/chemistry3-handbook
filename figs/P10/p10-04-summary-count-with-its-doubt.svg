@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-04-summary-count-with-its-doubt from figs/P10/p10-04-rest.py, function way; fig:sur-summary -->
-<metadata id="m3-figure">{"name": "p10-04-summary-count-with-its-doubt", "source": "figs/P10/p10-04-rest.py", "function": "way", "labels": ["fig:sur-summary"], "sha256": "d9f18e2a13787ec6e9b85dc6b3834ce386c3633c52a6b4466e3d0ad1c3ca7871", "kind": "story", "alt": "Five cards joined by arrows. Count: 1250 clicks in 10 minutes. Doubt: plus or minus 35, the root. Net rate: 125 minus 15 is 110 plus or minus 4 per minute. Line: is the net count above the critical level, 91 clicks? Activity: divide by the efficiency, here 0.10, and by 60: 18.3 plus or minus 0.6 becquerels."}</metadata>
+<metadata id="m3-figure">{"name": "p10-04-summary-count-with-its-doubt", "source": "figs/P10/p10-04-rest.py", "function": "way", "labels": ["fig:sur-summary"], "sha256": "050ef20662134b3b84d22abffe05b51ecc1cd8ed76353e8c3891578b0945d6bd", "kind": "story", "alt": "Five cards joined by arrows. Count: 1250 clicks in 10 minutes. Doubt: plus or minus 35, the root. Net rate: 125 minus 15 is 110 plus or minus 4 per minute. Line: is it there, and could I miss it? Activity: divide by the efficiency, here 0.10, and by 60: 18.3 plus or minus 0.6 becquerels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
