@@ -182,3 +182,21 @@ symbols:
     concept: ligand-exchange
     volume: I2/12-ligands-that-come-and-go
     local: false
+  - latex: 'e'
+    macro: ""
+    meaning: "value for five ions in a row of measurements"
+    concept: ""
+    volume: I2/01-werner-against-jorgensen
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "magnetic susceptibility"
+    concept: ""
+    volume: I2/06-high-spin-and-low-spin
+    local: true
+  - latex: 'e'
+    macro: ""
+    meaning: "elementary charge"
+    concept: ""
+    volume: I2/04-the-crystal-field
+    local: true
