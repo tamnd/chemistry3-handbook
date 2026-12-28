@@ -12,7 +12,7 @@ This lab needs a chair and a pen. You press a long story into four sentences, an
 **The stories.** They are invented.
 
 1. *The benches.* A town painted its park benches with a paint that no weather can harm. For thirty years nobody had to paint again. Now the benches are thrown away. The dump does not take them, because nothing breaks the paint down.
-2. *The lamp.* A works changed 2000 lamps to a new kind that uses half the current. The old ones went into one container behind the hall. Two winters later the ground water at the fence had mercury in it.
+2. *The lamp.* A works changed 2000 lamps to a new kind that uses half the current. The old ones went into one container behind the hall. Two winters later the test well at the fence showed a metal from inside the old lamps.
 3. *The thin bottle.* A firm made its bottle a third lighter. To do so it glued two materials together. Before that the bottles came back and were melted. The new ones cannot be melted, and they are burnt.
 
 **Safety.** Stay at the desk. An old dump, an old works or a closed pit is no place to visit, also not to look over the fence. If the story is about your own street, talk about it with an adult, and leave the ground as it is.
