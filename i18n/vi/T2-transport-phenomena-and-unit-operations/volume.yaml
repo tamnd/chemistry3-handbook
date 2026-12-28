@@ -1,0 +1,33 @@
+code: T2
+title: Các hiện tượng truyền và quá trình đơn vị
+description: >-
+  Trong một căn phòng, phân tử bay nhanh hơn máy bay phản lực, vậy mà mùi cà phê phải nhờ gió mới sang được phòng bên. Tập này nói vì sao, và cho điều đó những con số. Tốc độ, nhiệt và phân tử đi qua một lớp mỏng theo cùng một quy tắc. Vì vậy bạn học quy tắc ấy một lần rồi dùng ba lần: cho si-rô trên chiếc thìa, cho bức tường mùa đông và cho giọt nước trên chiếc lá. Rồi chất lỏng và chất khí bắt đầu chuyển động, và một đường cong đo được nói về cả ba. Phần thứ hai biến quy tắc ấy thành ống, bơm và thiết bị trao đổi nhiệt. Phần thứ ba tách các hỗn hợp: bằng một ngọn tháp nhiều bậc, bằng phép rửa, bằng tinh thể và bằng một lớp da cho nước qua mà giữ muối lại. Bạn thiết kế một cái tháp bằng bút chì và thước kẻ, và tìm ra công tối thiểu mà máy nào cũng phải trả. Tập này giải thích các máy, chứ không chế tạo máy nào. Món quà lớn nhất của nó là một câu để bạn hỏi trước mỗi phép tính: đi hết quãng đường này mất bao lâu?
+slug: transport-phenomena-and-unit-operations
+level: undergraduate
+year: 3
+budget: 606                      # các chương 514, phần đầu sách 14, phần cuối sách 22, lời giải 54 và bảng tra 2, tất cả đếm trong một bản nháp đã dựng
+prerequisites: [T1, P3]
+math3: []
+phys3: []
+cas: [48]
+units: SI
+lean_lib: T2
+thermo: codata
+status: draft                    # chương nào cũng đã có thư mục, nhưng chưa có người nào làm thử các bài thực hành; bỏ dòng này khi phát hành
+chapters:
+  - 01-why-stir
+  - 02-viscosity-and-momentum
+  - 03-conduction-and-heat-flux
+  - 04-ficks-law
+  - 05-convection-and-dimensionless-numbers
+  - 06-pipes-pumps-and-packed-beds
+  - 07-heat-exchangers
+  - 08-equilibrium-stages
+  - 09-distillation
+  - 10-absorption-and-extraction
+  - 11-crystals-filters-and-dryers
+  - 12-membranes-and-adsorbers
+source: content/T2-transport-phenomena-and-unit-operations/volume.yaml
+source_hash: dda0b3df
+translator: agent:vi-2026-12
+reviewed_by: ""
