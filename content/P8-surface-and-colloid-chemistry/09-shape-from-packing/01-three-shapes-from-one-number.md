@@ -105,7 +105,7 @@ Now to your prediction. The molecule gets a second tail, and the head keeps its 
 One tail, two tails, and two tails of which one has a kink. The head is the same in all three. Below each stands its packing number for 0.60 nm².
 :::
 
-Nature uses this. The molecules of a cell wall have two tails, and they make sheets. The soap that washes your hands has one. The third molecule in the figure has a kink in one tail, as many oils have. It is a little shorter and a little wider, so its number is higher still.
+Nature uses this. The molecules of a cell membrane have two tails, and they make sheets. The soap that washes your hands has one. The third molecule in the figure has a kink in one tail, as many oils have. It is a little shorter and a little wider, so its number is higher still.
 
 How well does this simple number work? It is a rule for sorting. It takes the tails as an oil without holes and the head as an area with a sharp edge, and it cannot say what $a$ is. You must take $a$ from a measurement or guess it, and then the third decimal means nothing. What it says well is the *direction*: what makes the head smaller pushes a crowd from ball to rod to sheet, and never the other way.
 

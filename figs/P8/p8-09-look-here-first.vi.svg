@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.1pt" height="165.67pt" viewBox="0 0 349.1 165.67">
 <!-- figure p8-09-look-here-first from figs/P8/p8-09-look-here-first.py, function look; fig:pck-look-here-first -->
-<metadata id="m3-figure">{"name": "p8-09-look-here-first", "source": "figs/P8/p8-09-look-here-first.py", "function": "look", "labels": ["fig:pck-look-here-first"], "sha256": "55381abc383fc4df5a699a3d0fdb8b6a7073c44be1a8fc8c56c646fc2df2e7ae", "kind": "drawing", "sidecar": "65f7e9fc9c8211aa5de051bfa09362ee31797746c7be24e383d931371a137a91", "alt": "On the left a molecule: a red ball with a minus, its head, and a yellow zigzag, its tail. On the right the room that it takes: a yellow cone with its point at the end of the tail. Its wide end is the head area a, its height is the length l, and what it holds is the volume v. The water is on the side of the head."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-look-here-first", "source": "figs/P8/p8-09-look-here-first.py", "function": "look", "labels": ["fig:pck-look-here-first"], "sha256": "55381abc383fc4df5a699a3d0fdb8b6a7073c44be1a8fc8c56c646fc2df2e7ae", "kind": "drawing", "sidecar": "9b4d29c8a116b0bb4a8dcb9b8e3b8f3332ef070abd6f8b3ee0a47ff029e857d5", "alt": "On the left a molecule: a red ball with a minus, its head, and a yellow zigzag, its tail. On the right the room that it takes: a yellow cone with its point at the end of the tail. Its wide end is the head area a, its height is the length l, and what it holds is the volume v. The water is on the side of the head."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -312,18 +312,12 @@
 <use xlink:href="#glyph-0-8" x="331.335" y="68.344"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="338.383" y="68.344"/>
+<use xlink:href="#glyph-1-1" x="304.228" y="79.06"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-38" x="304.228" y="79.06"/>
-<use xlink:href="#glyph-0-19" x="308.754" y="79.06"/>
-<use xlink:href="#glyph-0-14" x="312.841" y="79.06"/>
-<use xlink:href="#glyph-0-8" x="317.688" y="79.06"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="324.735" y="79.06"/>
-<use xlink:href="#glyph-0-8" x="328.563" y="79.06"/>
-<use xlink:href="#glyph-0-13" x="333.375" y="79.06"/>
+<use xlink:href="#glyph-0-10" x="310.524" y="79.06"/>
+<use xlink:href="#glyph-0-8" x="314.352" y="79.06"/>
+<use xlink:href="#glyph-0-13" x="319.164" y="79.06"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="304.228" y="89.804"/>
