@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="182.91pt" viewBox="0 0 378.1 182.91">
 <!-- figure a3-00-safety-page from figs/A3/a3-00-safety-page.py, function eight; fig:a3-safety-page -->
-<metadata id="m3-figure">{"name": "a3-00-safety-page", "source": "figs/A3/a3-00-safety-page.py", "function": "eight", "labels": ["fig:a3-safety-page"], "sha256": "b9298cd364476667a26cc50b138d0461746c02f40b31335035d65d1b0b6080eb", "kind": "drawing", "alt": "Eight small pictures. A small child, crossed out. A large person behind a table with a cup. Safety glasses. The sun and a pointer with a red beam, crossed out. A phone with a white screen beside a lamp with a white cover of its own. Two cups on a tray, and a plug on a cable far from them, crossed out. A cup with coloured water and a label that says LAB. A sheet with a line for the poison centre and a line for the emergency number."}</metadata>
+<metadata id="m3-figure">{"name": "a3-00-safety-page", "source": "figs/A3/a3-00-safety-page.py", "function": "eight", "labels": ["fig:a3-safety-page"], "sha256": "44651fe1a80c3703352580864b20b6e51d4283798914dbee4728f0904c0d9103", "kind": "drawing", "alt": "Eight small pictures. A small child, crossed out. A large person behind a table with a cup. Safety glasses. The sun and a pointer with a red beam, crossed out. A phone with a white screen beside a lamp with a white cover of its own. Two cups on a tray, and a plug on a cable far from them, crossed out. A cup with coloured water and a label that says LAB. A sheet with a line for the poison centre and a line for the emergency number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,7 +181,7 @@
 <path fill="none" stroke-width="1.793" stroke="#b3261e" stroke-miterlimit="10" d="M 161.75 -101.51 L 177.59 -117.33 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.728)"/>
 <path fill="#99afed" d="M 218.72 146.61 L 242.82 146.61 L 245.64 122.04 L 215.89 122.04 Z M 218.72 146.61 "/>
 <path fill="none" stroke-width="1.395" stroke="#5a6470" stroke-miterlimit="10" d="M 216.29 -103.21 L 220.99 -144.23 L 245.14 -144.23 L 249.85 -103.21 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.728)"/>
-<path fill="#ffffff" stroke-width="0.797" stroke="#5a6470" stroke-miterlimit="10" d="M 222.64 -133.03 L 243.53 -133.03 L 243.53 -120.62 L 222.64 -120.62 Z M 222.64 -133.03 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.728)"/>
+<path fill="#ffffff" stroke-width="0.797" stroke="#5a6470" stroke-miterlimit="10" d="M 220.65 -134.53 L 245.51 -134.53 L 245.51 -119.11 L 220.65 -119.11 Z M 220.65 -134.53 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.728)"/>
 <path fill="#ffffff" stroke-width="1.196" stroke="#5a6470" stroke-miterlimit="10" d="M 292.74 -144.23 L 349.94 -144.23 L 349.94 -100.71 L 292.74 -100.71 Z M 292.74 -144.23 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.728)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 303.94 -119.85 L 338.74 -119.85 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.728)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 303.94 -140.26 L 338.74 -140.26 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.728)"/>
