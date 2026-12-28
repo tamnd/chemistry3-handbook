@@ -12,14 +12,14 @@ The table lists the quantities of the book with their symbols and their SI units
 | Letter | Its jobs | Where |
 | -------------- | ------------------------------ | ------------ |
 | A, C, G, T, U | a base in a strand; in a protein A, C, G and T are amino acids: Ala, Cys, Gly, Thr | everywhere |
-| $f$ | the share of errors for a letter; for a word of the message; the share of strands that fall out of step in one round | Chapters 2 and 10; 9; 13 |
+| $f$ | the share of errors for a letter; for a word of the message; the share of strands that fall out of step in one round | Chapters 2, 9 and 13 |
 | $e$, in italics | the share of the errors that pass a test, or the errors for one letter | Chapters 4, 6 and 12 |
 | $\mathrm{e}$, upright | the number 2.718 | everywhere |
 | $c$ | a concentration; the coverage | Chapters 10 and 13 |
 | $r$ | the letters that a machine adds in a second; in a circle the radius | Chapters 3 and 4 |
 | $K_\mathrm{R}$ | how firmly a repressor holds its place, as a concentration | Chapter 10 |
 | P, upright | an atom of phosphorus; the place P of a ribosome | from Chapter 4 on; Chapter 9 |
-| $P$, in italics | the persistence length | Chapter 2 |
+| $P$, in italics | the persistence length; the chance that a letter of a read is wrong | Chapters 2 and 3; 13 |
 | $\mu$, µ | the mutations for a letter and a copying; before a unit "a millionth" | Chapter 4; everywhere |
 
 ## Signs that belong to strands

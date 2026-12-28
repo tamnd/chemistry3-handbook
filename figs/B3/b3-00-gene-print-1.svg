@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="237.67pt" viewBox="0 0 377.9 237.67">
-<!-- figure b3-00-gene-print-1 from figs/B3/b3-00-gene-print.py, function upper; no label -->
-<metadata id="m3-figure">{"name": "b3-00-gene-print-1", "source": "figs/B3/b3-00-gene-print.py", "function": "upper", "labels": [], "sha256": "491aec3ba22a5bb1be4e7c1e4e0c1cf500bde7d7eac3592ae14be2fa11a61214", "kind": "map", "alt": "Letters 1 to 720 of the insulin gene, sixty in a line. The letters 1 to 42 and 222 to 425 stay in the message. The text begins with ATG at letter 239, and one amino acid stands under each word. The letters are those of the table on the milestone page."}</metadata>
+<!-- figure b3-00-gene-print-1 from figs/B3/b3-00-gene-print.py, function upper; fig:b3-gene-print-1 -->
+<metadata id="m3-figure">{"name": "b3-00-gene-print-1", "source": "figs/B3/b3-00-gene-print.py", "function": "upper", "labels": ["fig:b3-gene-print-1"], "sha256": "491aec3ba22a5bb1be4e7c1e4e0c1cf500bde7d7eac3592ae14be2fa11a61214", "kind": "map", "alt": "Letters 1 to 720 of the insulin gene, sixty in a line. The letters 1 to 42 and 222 to 425 stay in the message. The text begins with ATG at letter 239, and one amino acid stands under each word. The letters are those of the table on the milestone page."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -31,7 +31,7 @@ No person has done @lab:pkg-a-strip-with-a-turn or @lab:pkg-round-the-bead yet. 
 
 ## Where it goes
 
-Chapter 4 meets the turning strand again at the fork. Chapter 5 tells why a marked C is a weak place. In Chapter 6 a bead can lie on a start, and a loop can bring a switch close to it. The marks as a code of their own are a subject of Volume B7. Knots and the proof that $Lk$ stays are in Math 3.0, and to pull one molecule with light is in Volume P17.
+Chapter 4 meets the turning strand again at the fork. Chapter 5 tells why a marked C is a weak place. In Chapter 6 a bead can lie on a start, and a loop can bring a switch close to it. The marks as a code of their own are a subject of Volume B8. Knots and the proof that $Lk$ stays are in Math 3.0, and to pull one molecule with light is in Volume A13.
 
 ## Other books
 

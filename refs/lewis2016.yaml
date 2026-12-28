@@ -10,4 +10,5 @@ doi: 10.1073/pnas.1607580113
 open: true
 note: "Free to read, without an open licence. Read in parts: the methods, the table of rate constants, and the values that it quotes from other papers. We copied single numbers and no table."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/05: "How fast C turns into U in warm water, and what follows for 25 °C."

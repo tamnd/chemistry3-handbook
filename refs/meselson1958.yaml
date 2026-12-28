@@ -10,4 +10,5 @@ doi: 10.1073/pnas.44.7.671
 open: true
 note: "Pages 673 to 677 were read as scans. We found no licence, so the book shows no picture of it."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/04: "The bands, the densities and the times, and seven shares read from Figure 4 in data/B3/bands-of-1958."
