@@ -18,7 +18,7 @@ Carbon 1 ở ba trạng thái. Khi hở, nó là C=O. Khi khép, nó có một O
 - *Vòng chia độ.* α mới pha quay +112,2 và β mới pha quay +18,7. Cả hai kết thúc ở +52,7, với chu kì bán huỷ 48 phút ở 20 °C (@sec:sug-one-end). Đó là quay hỗ biến (@def:sug-mutarotation).
 - *Các phần.* 36% α và 64% β, nên $K = 1{,}75$ và β nằm thấp hơn 1,36 kJ/mol (@ex:sug-two-shares, @ex:sug-small-energy).
 - *Chiếc ghế.* Ở β-glucose, mọi nhóm đều ở vành. Loại đường có nhiều nhóm đứng thẳng hơn thì mở ra thường hơn (@sec:sug-rim). α thường gặp hơn mức sự chen chúc nói, và lí do còn để ngỏ (@sec:sug-odd).
-- *Liên kết.* Một liên kết glycoside khoá carbon 1 (@def:sug-glycosidic-bond). Loại đường còn OH tự do ở đó có vòng chia độ chạy và cho các ion đồng electron. Sucrose và trehalose không có OH ấy.
+- *Liên kết.* Một liên kết glycoside khoá carbon 1 (@def:sug-glycosidic-bond). Loại đường còn OH tự do ở đó có vòng chia độ chạy và nhường electron cho các ion đồng. Sucrose và trehalose không có OH ấy.
 - *Nhát cắt.* Sucrose quay +66,5, còn hai nửa của nó cùng nhau quay khoảng −20 (@ex:sug-invert). Mật ong là một hỗn hợp như thế. Glucose của nó cứng lại khi có nhiều gấp hơn hai lần nước.
 - *Bức tường hay thức ăn.* Liên kết α tạo một vòng xoắn mà ta cắt được. Liên kết β tạo một mạch thẳng mà ta không cắt được (@sec:sug-alpha-beta, @sec:sug-key).
 
