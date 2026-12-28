@@ -24,10 +24,12 @@ Table: Yields of whole acetyl radicals at 295 K, first half.
 
 Table: Yields of whole acetyl radicals at 295 K, second half.
 
+No person has done this lab with the chapter in hand yet. A program has counted the points above the line for all three scales.
+
 ::: lab lab:qyd-acetone-three-scales (A curve that slides on a strip) {kind=data data=acetone-helium}
 
 1. *Guess.* Read the five sentences below. Mark each one with "holds on every scale", "holds on some" or "cannot be said", before you compute anything.
-2. *Draw.* Put the wavelength across, from 300 to 330 nm. Put $\log_{10} r$ up, from −1 to 0.5, with 2 cm for 0.1. Mark the eleven points and join them.
+2. *Draw.* Put the wavelength across, from 300 to 330 nm. Put $\log_{10} r$ up, from −1 to 0.5, with 1 cm for 0.1. Mark the eleven points and join them.
 3. *Make the strip.* Cut a strip of the same paper, as long as the upright axis is high. Give it the same steps. Now a yield $\Phi = s \times r$ is a sum on paper: $\log \Phi = \log s + \log r$. Another scale $s$ is a shift of the strip.
 4. *Slide.* On the strip draw a thick line at $\log \Phi = 0$. This is the yield 1. Lay the strip beside the axis and move it, until its line says how high the curve may stand for $s = 0.37$, for 0.45 and for 0.535. (The logarithms of the three are −0.432, −0.347 and −0.272.) Which points stand above the thick line each time?
 5. *Find the edge.* Move the strip until the highest point just touches the line. Which $s$ is this?
@@ -57,4 +59,4 @@ So a dispute about a scale does not make a curve worthless. You have to know whi
 
 We told you that the lines go back to a place where nobody measured. How much hangs on them? Take the measured point with the *least* helium in place of the line. For 302, 305.5 and 308 nm this gives $r$ = 2.75, 2.15 and 2.52.
 
-Draw the three into your sheet. Two of them hardly move. At 308 nm the point jumps up by 40 percent, and the smooth curve gets a bump. Look into the data folder and draw the eleven points of 308 nm yourself. Do they lie on a straight line? What does this tell you about the word "shape"?
+Draw the three into your sheet. Two of them go down a little, by 5 and 9 percent. At 308 nm the point jumps up by 40 percent, and the smooth curve gets a bump. Look into the data folder and draw the eleven points of 308 nm yourself. Do they lie on a straight line? What does this tell you about the word "shape"?

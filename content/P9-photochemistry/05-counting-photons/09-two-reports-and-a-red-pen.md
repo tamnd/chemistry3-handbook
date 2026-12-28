@@ -31,6 +31,8 @@ Table: Report 2, invented.
 
 *The mean of the three is 0.27. This is the yield of T.*
 
+No person has done this lab with the chapter in hand yet. A program has computed the numbers of both reports.
+
 ::: lab lab:qyd-a-paper-report (Read two reports) {kind=data data=two-reports}
 
 1. *Four words.* Take a pencil and look for the event, the wavelength, "absorbed" and the reference in each report. Write down what you find and what is missing.
