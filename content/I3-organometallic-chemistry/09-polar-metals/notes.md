@@ -14,7 +14,7 @@ Wilhelm Schlenk and his son published "On the constitution of Grignard's magnesi
 
 ## Where it is used today
 
-Grignard reagents are made in large plants, mostly for medicines and fragrances. A review of 2025 gives a market of about 2.6 billion dollars for 2016 [@cascella2025]. This is a number of the trade, and we cannot check it. Butyllithium starts the chains of some rubbers. Alkyls of aluminium belong to the catalysts that make polyethylene, and Chapter 12 tells how one opens a place at a metal. The alkyl of lead has left the petrol of cars.
+Grignard reagents are used in industry as well as in research. A review of 2025 gives a market of about 2.6 billion dollars for 2016 [@cascella2025]. This is a number of the trade, and we cannot check it. Butyllithium starts the chains of some rubbers. Alkyls of aluminium belong to the catalysts that make polyethylene, and Chapter 12 tells how one opens a place at a metal. The alkyl of lead has left the petrol of cars.
 
 ## Where it goes
 
