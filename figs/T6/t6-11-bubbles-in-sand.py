@@ -46,5 +46,5 @@ def way(c):
     words(c, 12.0, 5.27, "30 of A", pos="right", gap=0)
     words(c, 12.0, 3.4, "66.5 of B", pos="right", gap=0)
     words(c, 12.0, 2.25, "3.5 of A", pos="right", gap=0)
-    words(c, 9.7, 1.35, "A third of A was never near a grain.")
+    words(c, 9.7, 1.35, "30 of A were never near a grain.")
     says(c, 13.35, 0.35, "invented shares, drawn not to scale")

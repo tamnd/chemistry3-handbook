@@ -12,7 +12,7 @@ H = 3.05
 
 
 @figure("t6-11-the-dilemma-of-size", size=(FULL, H), kind="graph",
-        alt="Two curves against the width of the grain from 0.3 to 8 millimetres. The length of the bed rises nearly in a straight line, from 2.7 metres at 0.3 millimetres to 7.5 at 1, 22 at 3 and 43 at 6 millimetres. The loss of pressure falls steeply from 94 kilopascals at 1 millimetre to 54 at 3 and 44 at 6, and does not go below 38.")
+        alt="Two curves against the width of the grain from 0.3 to 8 millimetres. The length of the bed rises nearly in a straight line, from 2.7 metres at 0.3 millimetres to 7.5 at 1, 22 at 3 and 43 at 6 millimetres. The loss of pressure falls steeply from 94 kilopascals at 1 millimetre to 54 at 3, 44 at 6 and 42 at 8, and hardly falls any more.")
 def way(c):
     page(c, FULL, H)
     box = (1.6, 1.85, 11.6, 6.55)
