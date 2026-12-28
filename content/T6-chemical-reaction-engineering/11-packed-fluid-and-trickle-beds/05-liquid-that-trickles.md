@@ -42,7 +42,7 @@ Three grains. The wet one works and is cooled. What a dry one does depends on wh
 
 So the most important part of a trickle bed is not the bed. It is the plate above it, with its hundreds of small openings that spread the rain. In a tall bed the liquid is caught halfway and spread again.
 
-How can one find dry places from outside? With the tool of Chapter 7. A pulse in the liquid tells how much liquid stands in the bed, for the mean time times the flow is the volume (@prop:rtd-mean-is-space-time). In the Cape Town column three times the flow needed only 7 percent more water in the rock. The water did not go to new places. It ran faster on the old ones.
+How can one find dry places from outside? With the tool of Chapter 7. A pulse in the liquid tells how much liquid stands in the bed, for the mean time times the flow is the volume (@prop:rtd-mean-is-space-time). In the Cape Town column nearly three times the flow needed only 7 percent more water in the rock. So the water hardly went to new places. It ran faster on the old ones.
 
 ::: check chk:bds-liquid-that-trickles
 1. Name the steps for A from the gas to the wall of a pore. Which of them does a single stream of gas over a grain not have?

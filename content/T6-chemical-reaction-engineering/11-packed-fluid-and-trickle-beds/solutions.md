@@ -123,9 +123,9 @@ title: Answers
 ::: solution exr:bds-three-tempers
 *(b)* At 350 K it is 12.7 K for P and Q and 25.5 K for R.
 
-*(c)* P goes 0.7, 1.8, 7.9. Q goes 0.25, 0.39, 0.60, 0.98, 1.6. R goes 0.40, 0.49, 0.60, 0.73, 0.89.
+*(c)* With the values of (b), P goes 0.68, 1.8, 7.9. Q goes 0.24, 0.38, 0.60, 1.0, 1.6. R goes 0.38, 0.47, 0.59, 0.74, 0.94. If you took a new $\Delta T_e$ for each wall, you did it better still, and your numbers differ by up to 6 percent.
 
-*(d)* The second drawing shows the danger. At 350 K the reactions Q and R have the same value, 0.60, though the hill of R is twice as high. And at 360 K Q has passed R and gets steep, while R still climbs calmly. For the question "does the nickel suffer?" you need the first drawing with its true kelvins.
+*(d)* The second drawing shows the danger. At 350 K the reactions Q and R have nearly the same value, 0.6, though the hill of R is twice as high. And at 360 K Q has passed R and gets steep, while R still climbs calmly. For the question "does the nickel suffer?" you need the first drawing with its true kelvins.
 
 *(e)* P has run away from its wall long before. Such a number would be the property of our formula and not of a bed. Nobody should plan with it.
 :::
@@ -215,6 +215,18 @@ There is no single right answer. Begin with the reason that would hurt most if y
 One good answer of several:
 
 *(a)* The reaction gives much heat. The catalyst lives for years in the best case. In a published tube the bed got 412 degrees hotter than its coolant.
+
+*(b)* A plus is good for this case, a minus is bad, and 0 does not decide.
+
+<!-- chb:allow H003 one table: four ways of a bed, judged for methane from carbon dioxide -->
+| | thin tubes at rest | flying | trickle | honeycomb |
+| :-- | :-- | :-- | :-- | :-- |
+| size of a grain | 0: millimetres, so the middle may stay idle | +: fine grains work to the middle | $-$: millimetres, and a skin of liquid around them | +: a thin coat |
+| temperature | $-$: a hill, and it needs care | +: the same everywhere | 0: the liquid carries heat | $-$: little heat goes sideways |
+| how long it stays | +: for years, as the catalyst lives | 0: easy to change, and here nobody needs it | +: for years | +: for years |
+| price | 0: pressure, hundreds of tubes or more | $-$: dust with nickel in it, worn walls | $-$: a liquid that the reaction does not need | $-$: much of the room is empty |
+
+The line on temperature weighs most. It puts the honeycomb out, unless something cools its walls. The trickle bed goes out for another reason: all partners are gases. Two columns stay.
 
 *(c)* *Thin tubes at rest, with a coolant around them.* First, the catalyst lives long, so nobody has to change it on the way. Second, a town has no crew that catches dust and adds grains every day. Third, a tube can be computed and measured piece by piece, and one can begin with catalyst that is thinned at the inlet. The price is the hill, and so the design has to start with it. Another answer is as good: *let it fly*, because the heat is the largest trouble and a flying bed has no hill.
 

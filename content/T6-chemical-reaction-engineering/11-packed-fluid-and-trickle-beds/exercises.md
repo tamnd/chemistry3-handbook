@@ -142,7 +142,7 @@ A flying bed was filled to four heights, and each time the gas had the same spee
 :::
 
 ::: exercise exr:bds-an-old-bed {level=3 kind=computation}
-A bed of 3 mm grains has run for years. Dust has filled a tenth of its gaps, so that $\varepsilon$ went from 0.40 to 0.36. The flow is our gas at 0.5 m/s.
+A bed of 3 mm grains has run for a year. Dust has filled a tenth of its gaps, so that $\varepsilon$ went from 0.40 to 0.36. The flow is our gas at 0.5 m/s.
 
 ::: figure fig:bds-problem-old-bed {fig=t6-11-problem-old-bed width=1}
 The loss of pressure against the empty share, with the new bed as 1.
