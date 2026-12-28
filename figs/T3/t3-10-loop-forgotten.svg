@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure t3-10-loop-forgotten from figs/T3/t3-10-loop-forgotten.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-loop-forgotten", "source": "figs/T3/t3-10-loop-forgotten.py", "function": "fig", "labels": [], "sha256": "03a4a031490b96cdfde2c3a82bf0985a104c8ea5d7f8d760115dbbbf142ea9ae", "kind": "graph", "alt": "Two bars. Without the loop 2.50 kilograms: 1.60 from electricity, 0.80 from steel, 0.10 from the workshop. With the loop 3.26 kilograms: 2.27, 0.89 and 0.10. The difference is 0.76."}</metadata>
+<!-- figure t3-10-loop-forgotten from figs/T3/t3-10-loop-forgotten.py, function fig; fig:lca-forgotten -->
+<metadata id="m3-figure">{"name": "t3-10-loop-forgotten", "source": "figs/T3/t3-10-loop-forgotten.py", "function": "fig", "labels": ["fig:lca-forgotten"], "sha256": "91a401783f6f4cb375898a6641f0a2a5f37e3a3dabfff3dbbb673a7b2f731f47", "kind": "graph", "alt": "Two bars. Without the loop 2.50 kilograms: 1.60 from electricity, 0.80 from steel, 0.10 from the workshop. With the loop 3.26 kilograms: 2.27, 0.89 and 0.10. The difference is 0.76."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

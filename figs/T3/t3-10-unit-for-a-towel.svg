@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure t3-10-unit-for-a-towel from figs/T3/t3-10-unit-for-a-towel.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-unit-for-a-towel", "source": "figs/T3/t3-10-unit-for-a-towel.py", "function": "fig", "labels": [], "sha256": "ab959fe424d7e83f253a1f179cf7ea72073fe1cba6c81d3eadd2dc4edd48867e", "kind": "drawing", "alt": "One service: one pair of hands is dry. Three ways lead to it. Paper: 2 sheets, 4 grams. Warm air: 1.5 kilowatts for 20 seconds. Cloth: one tenth of a wash and one thousandth of a towel. Under them the grams of carbon dioxide equivalent: 5.4, 1.5 and 2.4."}</metadata>
+<!-- figure t3-10-unit-for-a-towel from figs/T3/t3-10-unit-for-a-towel.py, function fig; fig:lca-towel -->
+<metadata id="m3-figure">{"name": "t3-10-unit-for-a-towel", "source": "figs/T3/t3-10-unit-for-a-towel.py", "function": "fig", "labels": ["fig:lca-towel"], "sha256": "d6567f786780e7312b91bebe9c0d3dab67ec70b80669952872c5f5307e05e93e", "kind": "drawing", "alt": "One service: one pair of hands is dry. Three ways lead to it. Paper: 2 sheets, 4 grams. Warm air: 1.5 kilowatts for 20 seconds. Cloth: one tenth of a wash and one thousandth of a towel. Under them the grams of carbon dioxide equivalent: 5.4, 1.5 and 2.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

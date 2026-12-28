@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t3-10-check-which-factor from figs/T3/t3-10-check-which-factor.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-check-which-factor", "source": "figs/T3/t3-10-check-which-factor.py", "function": "fig", "labels": [], "sha256": "f00e57aeb33320126774c134ff950ee83fb3d483c845399626309a73361db1c6", "kind": "drawing", "alt": "On the left five flows: 3 kilowatt hours of electricity, 200 kilometres by car, 0.5 kilograms of new paper, 2 grams of a cooling gas that leaks, 40 tonne kilometres by lorry. On the right four factors without names: 0.167 for a kilometre, 1300 for a kilogram, 1.35 for a kilogram, 0.177 for a kilowatt hour."}</metadata>
+<!-- figure t3-10-check-which-factor from figs/T3/t3-10-check-which-factor.py, function fig; fig:lca-check-factor -->
+<metadata id="m3-figure">{"name": "t3-10-check-which-factor", "source": "figs/T3/t3-10-check-which-factor.py", "function": "fig", "labels": ["fig:lca-check-factor"], "sha256": "90e1e5b22785b3598c3b011858c6f374d042cb368f1646ba040cadfa6ee41fb5", "kind": "drawing", "alt": "On the left five flows: 3 kilowatt hours of electricity, 200 kilometres by car, 0.5 kilograms of new paper, 2 grams of a cooling gas that leaks, 40 tonne kilometres by lorry. On the right four factors without names: 0.167 for a kilometre, 1300 for a kilogram, 1.35 for a kilogram, 0.177 for a kilowatt hour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

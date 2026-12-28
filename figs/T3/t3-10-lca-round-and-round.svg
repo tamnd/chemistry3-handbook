@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure t3-10-lca-round-and-round from figs/T3/t3-10-lca-round-and-round.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-lca-round-and-round", "source": "figs/T3/t3-10-lca-round-and-round.py", "function": "fig", "labels": [], "sha256": "e0586eaf3dd7d2dd78800ce79c02024c989a4372b21d586582049f4784cad7b1", "kind": "drawing", "alt": "A workshop in the middle asks for 4.0 kilowatt hours from a power station and 0.50 kilograms of steel from a steel works. Violet arrows run between the power station and the steel works, because each needs the other. Below, a bar of the electricity after two rounds: 4.00, then 1.40, then 0.22, together 5.62 kilowatt hours, and a mark at the end at 5.68."}</metadata>
+<!-- figure t3-10-lca-round-and-round from figs/T3/t3-10-lca-round-and-round.py, function fig; fig:lca-round -->
+<metadata id="m3-figure">{"name": "t3-10-lca-round-and-round", "source": "figs/T3/t3-10-lca-round-and-round.py", "function": "fig", "labels": ["fig:lca-round"], "sha256": "a72c43be030d97442ace5e9ab3c85eee75342b95d13cecb191c2500ae911f859", "kind": "drawing", "alt": "A workshop in the middle asks for 4.0 kilowatt hours from a power station and 0.50 kilograms of steel from a steel works. Violet arrows run between the power station and the steel works, because each needs the other. Below, a bar of the electricity after two rounds: 4.00, then 1.40, then 0.22, together 5.62 kilowatt hours, and a mark at the end at 5.68."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

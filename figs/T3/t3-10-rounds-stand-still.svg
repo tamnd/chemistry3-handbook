@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure t3-10-rounds-stand-still from figs/T3/t3-10-rounds-stand-still.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-rounds-stand-still", "source": "figs/T3/t3-10-rounds-stand-still.py", "function": "fig", "labels": [], "sha256": "b6467b1e5d28d9d714c6c3bad67d85e66f7fbe77a226ca34c3e37aa16417e35f", "kind": "graph", "alt": "Points for the kilowatt hours after 0 to 6 rounds: 4.00, 5.40, 5.62, 5.67, and then no change that one can see. A dashed line at 5.68. Beside the first arrows the steps: 1.40, 0.22, 0.05."}</metadata>
+<!-- figure t3-10-rounds-stand-still from figs/T3/t3-10-rounds-stand-still.py, function fig; fig:lca-rounds -->
+<metadata id="m3-figure">{"name": "t3-10-rounds-stand-still", "source": "figs/T3/t3-10-rounds-stand-still.py", "function": "fig", "labels": ["fig:lca-rounds"], "sha256": "56345d697a5beeec4670fb85803834ce72129c91d42474a227961f97b5d28fd2", "kind": "graph", "alt": "Points for the kilowatt hours after 0 to 6 rounds: 4.00, 5.40, 5.62, 5.67, and then no change that one can see. A dashed line at 5.68. Beside the first arrows the steps: 1.40, 0.22, 0.05."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

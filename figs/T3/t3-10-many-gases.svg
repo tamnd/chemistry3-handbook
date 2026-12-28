@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure t3-10-many-gases from figs/T3/t3-10-many-gases.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-many-gases", "source": "figs/T3/t3-10-many-gases.py", "function": "fig", "labels": [], "sha256": "7898262579c727231c7dbffe491c9d9ae733ffedad48dccf2e5b555240e84a29", "kind": "graph", "alt": "Two groups of three bars for product P. Left, by mass: carbon dioxide 2.0 kilograms, methane 0.100, nitrous oxide 0.004. Right, by climate: 2.0, 2.8 and 1.06 kilograms of carbon dioxide equivalent. Between them the factors 1, 28 and 265."}</metadata>
+<!-- figure t3-10-many-gases from figs/T3/t3-10-many-gases.py, function fig; fig:lca-many-gases -->
+<metadata id="m3-figure">{"name": "t3-10-many-gases", "source": "figs/T3/t3-10-many-gases.py", "function": "fig", "labels": ["fig:lca-many-gases"], "sha256": "9eb3a1ca316bc178a0d92f9742bf9772386b0a5401024b84fa1befd8c69e7b65", "kind": "graph", "alt": "Two groups of three bars for product P. Left, by mass: carbon dioxide 2.0 kilograms, methane 0.100, nitrous oxide 0.004. Right, by climate: 2.0, 2.8 and 1.06 kilograms of carbon dioxide equivalent. Between them the factors 1, 28 and 265."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

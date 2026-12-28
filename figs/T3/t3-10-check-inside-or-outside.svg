@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
-<!-- figure t3-10-check-inside-or-outside from figs/T3/t3-10-check-inside-or-outside.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-check-inside-or-outside", "source": "figs/T3/t3-10-check-inside-or-outside.py", "function": "fig", "labels": [], "sha256": "7f91e514991c12180f26d02011f8bcece005c511b8e1bef79db4b59a673942dc", "kind": "drawing", "alt": "A dotted line round a bakery with an oven. Six things stand round it, each with a letter: A the flour, B the power for the oven, C the lunch of the baker, D the lorry that brings the flour, E the building of the road, F the bag round the bread."}</metadata>
+<!-- figure t3-10-check-inside-or-outside from figs/T3/t3-10-check-inside-or-outside.py, function fig; fig:lca-check-inside -->
+<metadata id="m3-figure">{"name": "t3-10-check-inside-or-outside", "source": "figs/T3/t3-10-check-inside-or-outside.py", "function": "fig", "labels": ["fig:lca-check-inside"], "sha256": "b41c505a0eb6a79549260996349198bfd116f90253e7b13ce9b368a1e2a8ac39", "kind": "drawing", "alt": "A dotted line round a bakery with an oven. Six things stand round it, each with a letter: A the flour, B the power for the oven, C the lunch of the baker, D the lorry that brings the flour, E the building of the road, F the bag round the bread."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

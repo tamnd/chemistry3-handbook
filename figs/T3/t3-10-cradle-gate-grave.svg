@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
-<!-- figure t3-10-cradle-gate-grave from figs/T3/t3-10-cradle-gate-grave.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-cradle-gate-grave", "source": "figs/T3/t3-10-cradle-gate-grave.py", "function": "fig", "labels": [], "sha256": "0375fc24dcc08ea82ad28d1b878b1ffdb2cb47f1f3c961cc132da20a2d78e179", "kind": "drawing", "alt": "A chain of six boxes: field, mill, sewing, shop, use, end. A first dotted line goes round the sewing only, from gate to gate. A second one goes from the field to the shop, cradle to gate. A third one goes round all six, cradle to grave. The numbers for the shirt stand beside the second and the third: 3.35 and 4.26 kilograms."}</metadata>
+<!-- figure t3-10-cradle-gate-grave from figs/T3/t3-10-cradle-gate-grave.py, function fig; fig:lca-cradle-gate -->
+<metadata id="m3-figure">{"name": "t3-10-cradle-gate-grave", "source": "figs/T3/t3-10-cradle-gate-grave.py", "function": "fig", "labels": ["fig:lca-cradle-gate"], "sha256": "5d9bf92d4ac50675e5293a45d2f74f07316e2cebfb5e718dc48a36cc96f91dd3", "kind": "drawing", "alt": "A chain of six boxes: field, mill, sewing, shop, use, end. A first dotted line goes round the sewing only, from gate to gate. A second one goes from the field to the shop, cradle to gate. A third one goes round all six, cradle to grave. The numbers for the shirt stand beside the second and the third: 3.35 and 4.26 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure t3-10-factor-with-a-year from figs/T3/t3-10-factor-with-a-year.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-factor-with-a-year", "source": "figs/T3/t3-10-factor-with-a-year.py", "function": "fig", "labels": [], "sha256": "1984369c289161bb701ea9ea5ae95dc0206dc4e3564b97e022bf7fc9858860df", "kind": "graph", "alt": "Two groups of four bars for the editions 2020, 2024, 2025 and 2026. Electricity, kilograms for a kilowatt hour: 0.233, 0.207, 0.177, 0.131. New glass, kilograms for a kilogram: 0.84, 1.40, 1.40, 1.40."}</metadata>
+<!-- figure t3-10-factor-with-a-year from figs/T3/t3-10-factor-with-a-year.py, function fig; fig:lca-factor-year -->
+<metadata id="m3-figure">{"name": "t3-10-factor-with-a-year", "source": "figs/T3/t3-10-factor-with-a-year.py", "function": "fig", "labels": ["fig:lca-factor-year"], "sha256": "94d88f3b1e906c675cafbc80c54651a18db08f54ea62d77b9ebf7c7a2d8bb213", "kind": "graph", "alt": "Two groups of four bars for the editions 2020, 2024, 2025 and 2026. Electricity, kilograms for a kilowatt hour: 0.233, 0.207, 0.177, 0.131. New glass, kilograms for a kilogram: 0.84, 1.40, 1.40, 1.40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

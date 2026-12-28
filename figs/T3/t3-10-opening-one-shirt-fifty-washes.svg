@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
-<!-- figure t3-10-opening-one-shirt-fifty-washes from figs/T3/t3-10-opening-one-shirt-fifty-washes.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-opening-one-shirt-fifty-washes", "source": "figs/T3/t3-10-opening-one-shirt-fifty-washes.py", "function": "fig", "labels": [], "sha256": "3030d1763715948f2166574b4bd9f3b20ecce5a912896560dbde200c208e2a1d", "kind": "drawing", "alt": "A shirt in the middle with 150 grams on it. Round it five parts of its life: a cotton field, a mill, a ship and a lorry, a washing machine with fifty washes, and a dryer with fifty turns. Every part has an empty box with a question mark for its kilograms of carbon dioxide."}</metadata>
+<!-- figure t3-10-opening-one-shirt-fifty-washes from figs/T3/t3-10-opening-one-shirt-fifty-washes.py, function fig; fig:lca-opening -->
+<metadata id="m3-figure">{"name": "t3-10-opening-one-shirt-fifty-washes", "source": "figs/T3/t3-10-opening-one-shirt-fifty-washes.py", "function": "fig", "labels": ["fig:lca-opening"], "sha256": "b4c4ec8d73c5c61342dd03e877961024e12cf641048d1fc628a07150017011ce", "kind": "drawing", "alt": "A shirt in the middle with 150 grams on it. Round it five parts of its life: a cotton field, a mill, a ship and a lorry, a washing machine with fifty washes, and a dryer with fifty turns. Every part has an empty box with a question mark for its kilograms of carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

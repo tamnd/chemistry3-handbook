@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure t3-10-one-kilogram-is-not-fair from figs/T3/t3-10-one-kilogram-is-not-fair.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-one-kilogram-is-not-fair", "source": "figs/T3/t3-10-one-kilogram-is-not-fair.py", "function": "fig", "labels": [], "sha256": "34668a5bdcb9b0b33a2d9b8d4c51098805a6379065c8718c05f08102953897c5", "kind": "graph", "alt": "Three pairs of bars for the paints A and B, in kilograms of carbon dioxide equivalent. For one kilogram: 2.0 and 3.0. For one wall, painted once: 6.0 and 6.0. For one wall, painted for ten years: 12.0 and 6.0."}</metadata>
+<!-- figure t3-10-one-kilogram-is-not-fair from figs/T3/t3-10-one-kilogram-is-not-fair.py, function fig; fig:lca-one-kilogram -->
+<metadata id="m3-figure">{"name": "t3-10-one-kilogram-is-not-fair", "source": "figs/T3/t3-10-one-kilogram-is-not-fair.py", "function": "fig", "labels": ["fig:lca-one-kilogram"], "sha256": "2dcec642f60107d26f6dc871cf55ecbbfa49afd93ba5b6f66dc83f270bff10e2", "kind": "graph", "alt": "Three pairs of bars for the paints A and B, in kilograms of carbon dioxide equivalent. For one kilogram: 2.0 and 3.0. For one wall, painted once: 6.0 and 6.0. For one wall, painted for ten years: 12.0 and 6.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

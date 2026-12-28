@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure t3-10-what-is-cut-off from figs/T3/t3-10-what-is-cut-off.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-what-is-cut-off", "source": "figs/T3/t3-10-what-is-cut-off.py", "function": "fig", "labels": [], "sha256": "f287c6a800fa98d8cd02893ce27154186bff3052a6495f0ad1737ba68e332320", "kind": "graph", "alt": "Forty bars from the largest to the smallest, in percent of the mass that goes in, on a log scale. The first is 20 percent. A dashed line at 1 percent cuts off 26 small ones, together 4.4 percent of the mass. One of them, a gas with 0.02 percent, is marked: it carries 12 percent of the climate sum."}</metadata>
+<!-- figure t3-10-what-is-cut-off from figs/T3/t3-10-what-is-cut-off.py, function fig; fig:lca-cut-off -->
+<metadata id="m3-figure">{"name": "t3-10-what-is-cut-off", "source": "figs/T3/t3-10-what-is-cut-off.py", "function": "fig", "labels": ["fig:lca-cut-off"], "sha256": "42a24d4f7239ca29cb1b8c96982cc4f5b6cba22afa45f40671890220da06929a", "kind": "graph", "alt": "Forty bars from the largest to the smallest, in percent of the mass that goes in, on a log scale. The first is 20 percent. A dashed line at 1 percent cuts off 26 small ones, together 4.4 percent of the mass. One of them, a gas with 0.02 percent, is marked: it carries 12 percent of the climate sum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

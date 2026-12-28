@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
-<!-- figure t3-10-three-views-a-kilowatt-hour from figs/T3/t3-10-three-views-a-kilowatt-hour.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-three-views-a-kilowatt-hour", "source": "figs/T3/t3-10-three-views-a-kilowatt-hour.py", "function": "fig", "labels": [], "sha256": "5dd79b3014801ef90101a16b7a8b5268f30a2f5358f24fe67fa58136c46feaac", "kind": "three-views", "alt": "Three boxes. You see: a dryer with a shirt behind the window, and warm damp air that leaves. The particles: water molecules sit between the fibres of the cloth, some of them have left it. The account: 0.15 kilograms of cloth times 0.5 kilowatt hours for a kilogram times 0.177 kilograms for a kilowatt hour gives 0.013 kilograms of carbon dioxide equivalent."}</metadata>
+<!-- figure t3-10-three-views-a-kilowatt-hour from figs/T3/t3-10-three-views-a-kilowatt-hour.py, function fig; fig:lca-three-views -->
+<metadata id="m3-figure">{"name": "t3-10-three-views-a-kilowatt-hour", "source": "figs/T3/t3-10-three-views-a-kilowatt-hour.py", "function": "fig", "labels": ["fig:lca-three-views"], "sha256": "61f621048833e034a7c932d809ecc3e86a2bd04b466c104682c48fb70ce0f922", "kind": "three-views", "alt": "Three boxes. You see: a dryer with a shirt behind the window, and warm damp air that leaves. The particles: water molecules sit between the fibres of the cloth, some of them have left it. The account: 0.15 kilograms of cloth times 0.5 kilowatt hours for a kilogram times 0.177 kilograms for a kilowatt hour gives 0.013 kilograms of carbon dioxide equivalent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure t3-10-another-sum-another-winner from figs/T3/t3-10-another-sum-another-winner.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-another-sum-another-winner", "source": "figs/T3/t3-10-another-sum-another-winner.py", "function": "fig", "labels": [], "sha256": "673d2fda558dbc9507692370555d9f4382fad180e6e401e68996f219cb92707e", "kind": "graph", "alt": "Three pairs of bars, each with its own scale. Climate: shirt F from the field 3.0, shirt O from oil 5.0 kilograms. Land: F 6.0, O 0.5 square metres for one year. Water: F 2.0, O 0.2 cubic metres. O is worse in the first pair, F in the two others."}</metadata>
+<!-- figure t3-10-another-sum-another-winner from figs/T3/t3-10-another-sum-another-winner.py, function fig; fig:lca-another-sum -->
+<metadata id="m3-figure">{"name": "t3-10-another-sum-another-winner", "source": "figs/T3/t3-10-another-sum-another-winner.py", "function": "fig", "labels": ["fig:lca-another-sum"], "sha256": "887b6d92c198edca0dfaacfe01aee84ce11a360054fbf8bf094dcdd192090aad", "kind": "graph", "alt": "Three pairs of bars, each with its own scale. Climate: shirt F from the field 3.0, shirt O from oil 5.0 kilograms. Land: F 6.0, O 0.5 square metres for one year. Water: F 2.0, O 0.2 cubic metres. O is worse in the first pair, F in the two others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
