@@ -1,0 +1,1 @@
+- Fixed: the last answer of T6 Chapter 1 pointed to a Chapter 14, and the volume has thirteen chapters.
