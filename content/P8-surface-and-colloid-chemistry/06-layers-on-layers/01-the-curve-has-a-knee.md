@@ -38,7 +38,7 @@ So the first layer is not the end. The gas goes on to sit, on the only thing tha
 Look here first. One molecule sits on the solid. The other one sits on a molecule.
 :::
 
-The way back is not the same as the way up. Between $x$ = 0.9 and about 0.5 the open points lie higher. Gas that went into the holes comes out later than it went in. Chapter 7 makes a tool out of this. Here we stay at the beginning, where the two ways are one.
+The way back is nearly the way up. In many solids gas that went into holes comes out later than it went in, and then the open points lie higher. Chapter 7 makes a tool out of this. Here they lie about 5 percent *lower*. No hole can do that: a hole can hold gas back, but it cannot let go too early. We read it as an error of the measurement. The instrument adds up many small doses of gas, and their errors add up too. The file says nothing about it. In this chapter we use the full points.
 
 ## Where is the knee? {#sec:bet-knee}
 

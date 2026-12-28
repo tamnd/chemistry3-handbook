@@ -29,7 +29,7 @@ def straight(x, n):
 
 @figure("p8-06-silica-points", size=(FULL, 2.9), aspect="auto", kind="graph",
         alt="Uptake of nitrogen on silica against the relative pressure from 0 to 1. The points climb steeply, bend near 0.1, go on nearly straight to 0.7 and shoot up at the end. On the "
-            "way back the points lie higher between 0.5 and 0.9.")
+            "way back the points lie a little below the first ones.")
 def silica(c):
     """P8, Chapter 6, fig:bet-silica-points."""
     page(c, FULL, 2.9)
@@ -46,7 +46,7 @@ def silica(c):
     f.show("the bend", (0.24, 0.55), 0.11, 1.7, pos="right")
     f.show("a long slope", (0.45, 6.6), 0.45, 3.65, pos="above")
     f.show("nearly a liquid", (0.80, 14.0), 0.94, 15.0, pos="left")
-    f.show("gas comes out", (0.62, 9.6), 0.755, 7.8, pos="above", color=PULL)
+    f.show("gas comes out", (0.62, 8.6), 0.747, 5.75, pos="above", color=PULL)
 
 
 @figure("p8-06-knee-close", size=(FULL, 2.6), aspect="auto", kind="graph",
@@ -114,7 +114,7 @@ def choose(c):
     x, n = SILICA
     for a, b, ink, y, dash in ((0.05, 0.30, SEAT, 0.222, "solid"), (0.01, 0.10, PUSH, 0.202, "dashed")):
         w = window(x, n, a, b)
-        f.curve(lambda u, w=w: w["cut"] + w["slope"] * u, color=ink, width=1.4, dash=dash)
+        f.curve(lambda u, w=w: w["cut"] + w["slope"] * u, 0, min(0.4, (0.24 - w["cut"]) / w["slope"]), color=ink, width=1.4, dash=dash)
         c.segment(f.at(a, y), f.at(b, y), color=ink, width=3.0)
     near = x < 0.4
     f.dots(x[near], straight(x, n)[near], r=2.0, color=INK)
@@ -129,7 +129,7 @@ def rouquerol(c):
     page(c, FULL, 2.7)
     f = Plot(c, (1.2, 1.1, 12.9, 5.9), (0, 0.6), (0.5, 1.05))
     f.axes(xticks=(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6), yticks=(0.5, 0.6, 0.7, 0.8, 0.9, 1), xlabel="relative pressure $x$", ylabel="$n(1-x)$, divided by its top")
-    for solid, ink, dash, name, at in (("nay", OTHER, "dotted", "zeolite NaY", (0.40, 0.80)), ("carbon", INK, "dashed", "carbon", (0.50, 0.66)), ("silica", SEAT, "solid", "silica", (0.10, 0.71))):
+    for solid, ink, dash, name, at in (("nay", OTHER, "dotted", "zeolite NaY", (0.22, 0.66)), ("carbon", INK, "dashed", "carbon", (0.22, 0.59)), ("silica", SEAT, "solid", "silica", (0.22, 0.73))):
         x, n = nitrogen(solid)
         k = (x < 0.6) & (x > 1e-4)
         y = n * (1 - x)
@@ -138,7 +138,8 @@ def rouquerol(c):
         f.points(x[keep], y[keep], color=ink, width=1.6, dash=dash)
         top = x[k][np.argmax(y[k])]
         f.dots([top], [1.0], r=3.0, color=ink)
-        words(c, *f.at(*at), name, color=ink)
+        f.points((at[0], at[0] + 0.05), (at[1], at[1]), color=ink, width=1.6, dash=dash)
+        f.text(at[0] + 0.06, at[1], name, color=ink, pos="right")
         f.text(top + (0.022 if solid != "silica" else 0), 1.035, f"{top:.3f}" if top < 0.05 else f"{top:.2f}", color=ink)
 
 
@@ -179,7 +180,7 @@ def four(c):
     f.room(np.log10(0.05), np.log10(0.30), GREY, 0.8)
     words(c, f.at(np.log10(0.122), 0)[0], 5.65, "the usual window", color=GREY)
     for k, (solid, name, ink) in enumerate((("nay", "zeolite NaY", OTHER), ("carbon", "carbon", INK), ("silica", "silica", SEAT), ("mcm41", "MCM-41", PULL))):
-        x, n = nitrogen(solid)
+        x, n = betsi("MCM-41") if solid == "mcm41" else nitrogen(solid)
         j = x < 0.6
         y = (n * (1 - x))[j]
         top = float(x[j][np.argmax(y)])

@@ -26,7 +26,7 @@ def three_knees(c):
     f.axes(xticks=(0, 0.1, 0.2, 0.3, 0.4, 0.5), yticks=(0, 1, 2, 3, 4, 5, 6), xlabel="relative pressure $x$", ylabel="uptake $n$, mmol/g")
     for v in range(1, 7):
         f.level(v, color="#E5E7EB", width=0.6, dash="solid")
-    for no, m, k, ink, dash, end in ((1, 2, 300, SEAT, "solid", 0.5), (2, 4, 8, PUSH, "dashed", 0.445), (3, 3, 60, PULL, "dotted", 0.488)):
+    for no, m, k, ink, dash, end in ((1, 2, 300, SEAT, "solid", 0.5), (2, 4, 8, PUSH, "dashed", 0.427), (3, 3, 60, PULL, "dotted", 0.488)):
         f.curve(lambda u, m=m, k=k: bet(u, m, k), 0, end, color=ink, width=1.8, dash=dash)
         x, y = {1: (0.38, 2.85), 2: (0.035, 0.42), 3: (0.075, 3.12)}[no]
         f.text(x, y, str(no), color=ink)

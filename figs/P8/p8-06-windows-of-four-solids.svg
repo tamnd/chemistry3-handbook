@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p8-06-windows-of-four-solids from figs/P8/p8-06-plots.py, function four; fig:bet-four-windows -->
-<metadata id="m3-figure">{"name": "p8-06-windows-of-four-solids", "source": "figs/P8/p8-06-plots.py", "function": "four", "labels": ["fig:bet-four-windows"], "sha256": "1a1e691f584375440931ec3808644be5d14198076348987cd6a68d21cdb8258c", "kind": "graph", "alt": "Four bars over a scale of the relative pressure with equal steps for equal factors. From their left ends the allowed windows end at 0.035 for the zeolite, 0.093 for the carbon, 0.34 for the silica and 0.37 for MCM-41. The usual window from 0.05 to 0.30 is a stripe."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-windows-of-four-solids", "source": "figs/P8/p8-06-plots.py", "function": "four", "labels": ["fig:bet-four-windows"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "alt": "Four bars over a scale of the relative pressure with equal steps for equal factors. From their left ends the allowed windows end at 0.035 for the zeolite, 0.093 for the carbon, 0.34 for the silica and 0.37 for MCM-41. The usual window from 0.05 to 0.30 is a stripe."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -94,6 +94,9 @@
 <g id="glyph-0-29">
 <path d="M 2.42 -1.98 C 2.53 -1.98 2.66 -2.23 2.66 -2.34 C 2.66 -2.44 2.62 -2.53 2.53 -2.53 L 0.58 -2.53 C 0.47 -2.53 0.36 -2.31 0.36 -2.16 C 0.36 -2.06 0.41 -1.98 0.48 -1.98 Z M 2.42 -1.98 "/>
 </g>
+<g id="glyph-0-30">
+<path d="M 1.52 -4.77 L 3.11 -4.77 C 2.42 -3.05 1.72 -1.3 1.11 0.05 L 1.17 0.11 L 1.78 0.09 C 2.3 -1.42 2.78 -2.91 3.78 -5.34 L 3.64 -5.45 C 3.48 -5.41 3.3 -5.36 2.95 -5.36 L 1.11 -5.36 C 0.81 -5.36 0.83 -5.44 0.67 -5.48 C 0.64 -5.48 0.64 -5.48 0.64 -5.45 C 0.62 -5.02 0.53 -4.48 0.45 -4.03 C 0.55 -4 0.64 -3.98 0.73 -4 C 0.94 -4.7 1.23 -4.77 1.52 -4.77 Z M 1.52 -4.77 "/>
+</g>
 <g id="glyph-1-0">
 <path d="M 1.78 -2.75 L 2.11 -1.88 L 1.27 -0.66 C 1.17 -0.52 1.08 -0.48 1.02 -0.48 C 0.95 -0.48 0.84 -0.5 0.78 -0.53 C 0.7 -0.58 0.61 -0.59 0.52 -0.59 C 0.33 -0.59 0.17 -0.45 0.17 -0.25 C 0.17 -0.02 0.48 0.09 0.7 0.09 C 1 0.09 1.22 -0.05 1.61 -0.61 L 2.23 -1.5 L 2.56 -0.41 C 2.69 -0.05 2.78 0.09 3.08 0.09 C 3.39 0.09 3.78 -0.08 4.06 -0.55 C 4.03 -0.62 3.94 -0.7 3.84 -0.72 C 3.61 -0.42 3.5 -0.34 3.41 -0.34 C 3.31 -0.34 3.25 -0.47 3.19 -0.67 L 2.7 -2.11 L 3.38 -3.11 C 3.53 -3.31 3.73 -3.36 3.8 -3.36 C 3.88 -3.36 3.98 -3.33 4.06 -3.27 C 4.12 -3.22 4.28 -3.17 4.36 -3.17 C 4.48 -3.17 4.64 -3.36 4.64 -3.56 C 4.64 -3.78 4.41 -3.92 4.2 -3.92 C 3.75 -3.92 3.47 -3.77 3.03 -3.12 L 2.58 -2.48 L 2.33 -3.28 C 2.17 -3.73 2.08 -3.92 1.86 -3.92 C 1.66 -3.92 0.98 -3.55 0.67 -3.31 C 0.69 -3.22 0.72 -3.11 0.8 -3.05 C 0.91 -3.09 1.2 -3.23 1.39 -3.23 C 1.5 -3.23 1.59 -3.22 1.62 -3.12 C 1.67 -3.06 1.73 -2.92 1.78 -2.75 Z M 1.78 -2.75 "/>
 </g>
@@ -111,8 +114,8 @@
 <path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 269.38 -73.87 L 269.38 -56.64 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
 <path fill="#7eb994" d="M 85.67 101.59 L 318.05 101.59 L 318.05 89.79 L 85.67 89.79 Z M 85.67 101.59 "/>
 <path fill="none" stroke-width="1.993" stroke="#15803d" stroke-miterlimit="10" d="M 320.8 -102.16 L 320.8 -84.93 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
-<path fill="#74accb" d="M 85.67 129.73 L 329.79 129.73 L 329.79 117.93 L 85.67 117.93 Z M 85.67 129.73 "/>
-<path fill="none" stroke-width="1.993" stroke="#0369a1" stroke-miterlimit="10" d="M 332.59 -130.43 L 332.59 -113.19 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
+<path fill="#74accb" d="M 85.67 129.73 L 322.16 129.73 L 322.16 117.93 L 85.67 117.93 Z M 85.67 129.73 "/>
+<path fill="none" stroke-width="1.993" stroke="#0369a1" stroke-miterlimit="10" d="M 324.94 -130.43 L 324.94 -113.19 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="76.383" y="147.264"/>
 <use xlink:href="#glyph-0-1" x="80.534" y="147.264"/>
@@ -251,9 +254,9 @@
 <use xlink:href="#glyph-0-2" x="74.326" y="126.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="334.804" y="126.011"/>
-<use xlink:href="#glyph-0-1" x="338.955" y="126.011"/>
-<use xlink:href="#glyph-0-26" x="340.919" y="126.011"/>
-<use xlink:href="#glyph-0-22" x="345.071" y="126.011"/>
+<use xlink:href="#glyph-0-0" x="327.155" y="126.011"/>
+<use xlink:href="#glyph-0-1" x="331.306" y="126.011"/>
+<use xlink:href="#glyph-0-21" x="333.27" y="126.011"/>
+<use xlink:href="#glyph-0-30" x="337.422" y="126.011"/>
 </g>
 </svg>

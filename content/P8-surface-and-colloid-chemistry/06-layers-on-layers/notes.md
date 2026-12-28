@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-*Measured by others, in open files.* The nitrogen on silica, on the zeolite NaY, on a carbon, on MCM-41 and on LiChrospher comes from the files of pyGAPS [@pygaps2026]. The solids of the 61 laboratories and all their areas come from the open data of the study [@osterrieth2022]. We made all lines, windows and areas from these points with our own programs.
+*Measured by others, in open files.* The nitrogen on silica, on the zeolite NaY, on a carbon and on LiChrospher comes from the files of pyGAPS [@pygaps2026]. The MCM-41, the other solids of the 61 laboratories and all their areas come from the open data of the study [@osterrieth2022]. We made all lines, windows and areas from these points with our own programs.
 
 *By agreement.* The tile of 0.162 nm² for nitrogen, 0.166 for argon and 0.202 for krypton [@betsi2026]. If you pack balls as closely as you can and give them the density of liquid nitrogen, 0.81 g/cm³, you get 0.163 nm². We tell this as the idea behind the number, and we did not open the paper in which it was first used.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p8-06-silica-points from figs/P8/p8-06-plots.py, function silica; fig:bet-silica-points -->
-<metadata id="m3-figure">{"name": "p8-06-silica-points", "source": "figs/P8/p8-06-plots.py", "function": "silica", "labels": ["fig:bet-silica-points"], "sha256": "c3542d5ed7a33f9a1c804637b553498cc3c5f3cf835e1c983ddbf6d38ff8f42f", "kind": "graph", "alt": "Uptake of nitrogen on silica against the relative pressure from 0 to 1. The points climb steeply, bend near 0.1, go on nearly straight to 0.7 and shoot up at the end. On the way back the points lie higher between 0.5 and 0.9."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-silica-points", "source": "figs/P8/p8-06-plots.py", "function": "silica", "labels": ["fig:bet-silica-points"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "alt": "Uptake of nitrogen on silica against the relative pressure from 0 to 1. The points climb steeply, bend near 0.1, go on nearly straight to 0.7 and shoot up at the end. On the way back the points lie a little below the first ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -139,7 +139,7 @@
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 112.48 -165.23 L 68.91 -154.69 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 182.86 -109.73 L 182.86 -136.8 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 300.22 -41.87 L 347.13 -32.71 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
-<path fill="none" stroke-width="0.697" stroke="#0369a1" stroke-miterlimit="10" d="M 239.87 -82.23 L 285.11 -98.73 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
+<path fill="none" stroke-width="0.697" stroke="#0369a1" stroke-miterlimit="10" d="M 239.87 -91.39 L 282.45 -117.53 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#0369a1" stroke-miterlimit="10" d="M 320.6 -97.85 C 320.6 -96.81 319.75 -95.96 318.7 -95.96 C 317.66 -95.96 316.81 -96.81 316.81 -97.85 C 316.81 -98.9 317.66 -99.75 318.7 -99.75 C 319.75 -99.75 320.6 -98.9 320.6 -97.85 Z M 320.6 -97.85 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#0369a1" stroke-miterlimit="10" d="M 305.63 -110.13 C 305.63 -109.08 304.78 -108.23 303.73 -108.23 C 302.69 -108.23 301.84 -109.08 301.84 -110.13 C 301.84 -111.17 302.69 -112.02 303.73 -112.02 C 304.78 -112.02 305.63 -111.17 305.63 -110.13 Z M 305.63 -110.13 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#0369a1" stroke-miterlimit="10" d="M 285.67 -119.54 C 285.67 -118.49 284.82 -117.65 283.78 -117.65 C 282.73 -117.65 281.89 -118.49 281.89 -119.54 C 281.89 -120.58 282.73 -121.43 283.78 -121.43 C 284.82 -121.43 285.67 -120.58 285.67 -119.54 Z M 285.67 -119.54 " transform="matrix(0.996, 0, 0, -0.996, -1.522, 2.547)"/>
@@ -369,20 +369,20 @@
 <use xlink:href="#glyph-1-21" x="289.929" y="46.451"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-15" x="211.781" y="78.029"/>
-<use xlink:href="#glyph-1-3" x="216.248" y="78.029"/>
-<use xlink:href="#glyph-1-8" x="220.331" y="78.029"/>
+<use xlink:href="#glyph-1-15" x="211.781" y="87.153"/>
+<use xlink:href="#glyph-1-3" x="216.248" y="87.153"/>
+<use xlink:href="#glyph-1-8" x="220.331" y="87.153"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-24" x="226.049" y="78.029"/>
-<use xlink:href="#glyph-1-13" x="229.873" y="78.029"/>
-<use xlink:href="#glyph-1-12" x="234.376" y="78.029"/>
-<use xlink:href="#glyph-1-1" x="241.435" y="78.029"/>
-<use xlink:href="#glyph-1-8" x="245.428" y="78.029"/>
+<use xlink:href="#glyph-1-24" x="226.049" y="87.153"/>
+<use xlink:href="#glyph-1-13" x="229.873" y="87.153"/>
+<use xlink:href="#glyph-1-12" x="234.376" y="87.153"/>
+<use xlink:href="#glyph-1-1" x="241.435" y="87.153"/>
+<use xlink:href="#glyph-1-8" x="245.428" y="87.153"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="251.147" y="78.029"/>
-<use xlink:href="#glyph-1-9" x="255.65" y="78.029"/>
-<use xlink:href="#glyph-1-4" x="260.394" y="78.029"/>
+<use xlink:href="#glyph-1-13" x="251.147" y="87.153"/>
+<use xlink:href="#glyph-1-9" x="255.65" y="87.153"/>
+<use xlink:href="#glyph-1-4" x="260.394" y="87.153"/>
 </g>
 </svg>

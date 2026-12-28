@@ -229,7 +229,7 @@ def rules(c):
     page(c, FULL, 3.4)
     rows = (("1", ("$n(1-x)$ grows",), ("It is the share of the", "covered seats."), ("zeolite,", "0.05 to 0.30")), ("2", ("$C$ is positive",), ("It is a quotient of two", "positive constants."), ("carbon,", "0.05 to 0.30")),
             ("3", ("$n_\\mathrm{m}$ lies in", "the window"), ("You must have seen the", "place that you name."), ("silica,", "0.01 to 0.10")), ("4", ("curve and $C$ name", "the same pressure"), ("At $n_\\mathrm{m}$ the equation wants", "$x = 1/(1+\\sqrt{C})$."), ("carbon,", "0.002 to 0.02")))
-    for x, s in ((0.95, "The rule"), (5.0, "Why"), (10.4, "A window that breaks it")):
+    for x, s in ((0.95, "The rule"), (5.0, "Why"), (10.4, "A window that fails")):
         words(c, x, 8.2, "\\textbf{" + s + "}", pos="right")
     for k, (no, a, b, d) in enumerate(rows):
         y = 6.95 - 1.85 * k
@@ -288,36 +288,38 @@ def hole(c):
         words(c, x + 1.85, 0.4, t[1], color=GREY)
 
 
+def walk(points, step):
+    """The ends of rulers of one length that are laid from point to point along a line."""
+    here, marks = points[0], [points[0]]
+    k = 0
+    while k < len(points) - 1:
+        a, b = points[k], points[k + 1]
+        for t in np.linspace(0, 1, 41):
+            m = (a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]))
+            if math.dist(m, here) >= step - 1e-6:
+                here = m
+                marks.append(m)
+        k += 1
+    return marks
+
+
 @figure("p8-06-rough-line-longer", size=(FULL, 2.5), aspect="auto", kind="drawing",
-        alt="The same rough line two times. Above, five long rulers cut across the bays. Below, many short rulers go into the bays, and laid in a row they are longer.")
+        alt="The same rough line two times. Above, five long rulers cut across the bays. Below, 28 short rulers go into the bays, and laid in a row they are longer.")
 def coast(c):
     """P8, Chapter 6, fig:bet-coast."""
     page(c, FULL, 2.5)
-    rng = random.Random(11)
-
-    def rough(n=9):
-        p = [0.0, 0.0]
-        amp = 0.5
-        for _ in range(n):
-            q = []
-            for a, b in itertools.pairwise(p):
-                q += [a, (a + b) / 2 + rng.uniform(-amp, amp)]
-            p = [*q, p[-1]]
-            amp *= 0.56
-        return p
-
-    y = rough(7)
-    x = np.linspace(0.4, 9.2, len(y))
-    for base, step, ink, name in ((4.6, 2.0, PRICE, "a long ruler"), (1.4, 0.42, PULL, "a short ruler")):
-        pts = [(u, base + v) for u, v in zip(x, y, strict=True)]
+    rng = random.Random(301)
+    y, amp = [0.0, 0.0], 0.75
+    for _ in range(6):
+        y = [v for a, b in itertools.pairwise(y) for v in (a, (a + b) / 2 + rng.uniform(-amp, amp))] + [0.0]
+        amp *= 0.78
+    line = list(zip(np.linspace(0.4, 10, len(y)), y, strict=True))
+    last = walk(line, 1.8)[-1]
+    line = [p for p in line if p[0] < last[0]] + [last]
+    for base, step, ink, name in ((4.7, 1.8, PRICE, "a long ruler"), (1.5, 0.4, PULL, "a short ruler")):
+        pts = [(u, base + v) for u, v in line]
         c.path(pts, color=GREY, width=1.0)
-        here, k, marks = pts[0], 0, [pts[0]]
-        while k < len(pts) - 1:
-            j = next((q for q in range(k + 1, len(pts)) if math.dist(pts[q], here) >= step), None)
-            if j is None:
-                break
-            here, k = pts[j], j
-            marks.append(here)
+        marks = walk(pts, step)
         c.path(marks, color=ink, width=1.8)
         for m in marks:
             c.point(m, color=ink, r=1.6)

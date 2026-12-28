@@ -2215,7 +2215,7 @@
   term:
     en: multilayer adsorption
     vi: hấp phụ đa lớp
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/02-stairs-of-molecules
   prerequisites: [adsorption]
 - id: bet-isotherm
   term:
@@ -2223,13 +2223,13 @@
     vi: đường đẳng nhiệt BET
   forms:
     en: [BET isotherms]
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/02-stairs-of-molecules
   prerequisites: [multilayer-adsorption, langmuir-isotherm]
 - id: monolayer-capacity
   term:
     en: monolayer capacity
     vi: dung lượng đơn lớp
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/02-stairs-of-molecules
   prerequisites: [bet-isotherm, monolayer]
 - id: bet-area
   term:
@@ -2237,7 +2237,7 @@
     vi: diện tích BET
   forms:
     en: [BET areas]
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/06-what-was-measured
   prerequisites: [monolayer-capacity]
 - id: micropore
   term:

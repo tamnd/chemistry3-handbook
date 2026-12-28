@@ -35,7 +35,7 @@ chbFigure("which-points-may-stay", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], i, end;
       out.push(text("lab", 6, 14, "x/[n(1 − x)], g/mmol", "start"));
-      out.push('<rect x="' + px(v.a).toFixed(1) + '" y="' + Y1 + '" width="' + (px(m.b) - px(v.a)).toFixed(1) + '" height="' + (Y0 - Y1) + '" fill-opacity="0.12" ' + ink("fill", SEAT) + "/>");
+      out.push('<rect x="' + px(v.a).toFixed(1) + '" y="' + Y1 + '" width="' + (px(Math.min(XM, m.b)) - px(v.a)).toFixed(1) + '" height="' + (Y0 - Y1) + '" fill-opacity="0.12" ' + ink("fill", SEAT) + "/>");
       [0, 0.1, 0.2, 0.3].forEach(function (q) {
         out.push('<line class="grid" x1="' + X0 + '" x2="' + X1 + '" y1="' + py(q).toFixed(1) + '" y2="' + py(q).toFixed(1) + '"/>');
         out.push(text("num", X0 - 6, py(q) + 4, t.num(q, 1), "end"));
