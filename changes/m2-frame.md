@@ -1,0 +1,2 @@
+- Added: the frame of Volume M2, Solid State Chemistry, with fourteen chapters, 55 new concepts, the signs and the quantities.
+- Added: Vietnamese terms for the concepts and the quantities of M2. They are choices of this project.

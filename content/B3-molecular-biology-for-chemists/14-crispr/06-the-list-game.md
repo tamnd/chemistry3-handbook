@@ -10,7 +10,7 @@ title: The list game
 
 ::: safety
 - *Scissors* cut. A child cuts only beside an adult. Cut on a table and away from the other hand, and do not walk with open scissors.
-- *No child under six years and no pet* is in the room, for small pieces of paper can choke them. Count the six strips and the five cards before and after.
+- *No child under six years and no animal* is in the room, for small pieces of paper can choke them. Count the six strips and the five cards before and after.
 - *The strips* stay on the table. They never go around a neck, a wrist or a finger. Pick up at once what falls on the floor, for people slip on paper.
 - *Afterwards* all strips and cards go into the waste paper on the same day.
 - *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______

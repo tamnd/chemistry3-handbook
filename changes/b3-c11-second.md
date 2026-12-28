@@ -1,0 +1,1 @@
+- Fixed: B3 Chapter 11 has one number, two answers, one hint and three sentences repaired after the second reading, among them that the E. coli whose letters we count does not carry the scissors itself.

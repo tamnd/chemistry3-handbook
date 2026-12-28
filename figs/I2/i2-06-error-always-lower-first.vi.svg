@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure i2-06-error-always-lower-first from figs/I2/i2-06-error-always-lower-first.py, function error_always_lower_first; fig:spn-error-lower-first -->
-<metadata id="m3-figure">{"name": "i2-06-error-always-lower-first", "source": "figs/I2/i2-06-error-always-lower-first.py", "function": "error_always_lower_first", "labels": ["fig:spn-error-lower-first"], "sha256": "45a1ed22f1adefd2a2e42431c9918420b46d623b9b39d94b5cd1ebc499e0eabb", "kind": "drawing", "sidecar": "463a29694854c14f3e827487ce326f40bd4032614acf63dd5f1a0bec7bc6e121", "alt": "Iron(II) with six water molecules, gap 10,400 per centimetre. Left with a cross: three pairs below and nothing above. Right with a hook: one pair and two single electrons below, two single electrons above. The measured moment 5.20 fits four single electrons."}</metadata>
+<metadata id="m3-figure">{"name": "i2-06-error-always-lower-first", "source": "figs/I2/i2-06-error-always-lower-first.py", "function": "error_always_lower_first", "labels": ["fig:spn-error-lower-first"], "sha256": "45a1ed22f1adefd2a2e42431c9918420b46d623b9b39d94b5cd1ebc499e0eabb", "kind": "drawing", "sidecar": "3fb61614d9b074612b63a317fc626343d9971baf6ddd52565b1b55756dbdb676", "alt": "Iron(II) with six water molecules, gap 10,400 per centimetre. Left with a cross: three pairs below and nothing above. Right with a hook: one pair and two single electrons below, two single electrons above. The measured moment 5.20 fits four single electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -279,54 +279,56 @@
 <use xlink:href="#glyph-1-21" x="72.38" y="63.252"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-22" x="118.185" y="91.984"/>
-<use xlink:href="#glyph-1-23" x="122.578" y="91.984"/>
+<use xlink:href="#glyph-1-22" x="116.778" y="91.984"/>
+<use xlink:href="#glyph-1-23" x="121.17" y="91.984"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="128.877" y="91.984"/>
-<use xlink:href="#glyph-1-24" x="132.691" y="91.984"/>
-<use xlink:href="#glyph-1-25" x="136.763" y="91.984"/>
-<use xlink:href="#glyph-1-26" x="141.387" y="91.984"/>
+<use xlink:href="#glyph-1-9" x="127.469" y="91.984"/>
+<use xlink:href="#glyph-1-24" x="131.283" y="91.984"/>
+<use xlink:href="#glyph-1-25" x="135.355" y="91.984"/>
+<use xlink:href="#glyph-1-26" x="139.979" y="91.984"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="146.457" y="91.984"/>
-<use xlink:href="#glyph-1-19" x="153.495" y="91.984"/>
-<use xlink:href="#glyph-1-10" x="157.986" y="91.984"/>
-<use xlink:href="#glyph-1-1" x="165.025" y="91.984"/>
-<use xlink:href="#glyph-1-20" x="169.008" y="91.984"/>
+<use xlink:href="#glyph-1-10" x="145.049" y="91.984"/>
+<use xlink:href="#glyph-1-19" x="152.088" y="91.984"/>
+<use xlink:href="#glyph-1-10" x="156.578" y="91.984"/>
+<use xlink:href="#glyph-1-1" x="163.617" y="91.984"/>
+<use xlink:href="#glyph-1-20" x="167.6" y="91.984"/>
+<use xlink:href="#glyph-1-17" x="172.429" y="91.984"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="176.064" y="91.984"/>
+<use xlink:href="#glyph-1-7" x="177.472" y="91.984"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-22" x="238.577" y="91.984"/>
-<use xlink:href="#glyph-1-27" x="242.969" y="91.984"/>
-<use xlink:href="#glyph-1-20" x="247.46" y="91.984"/>
+<use xlink:href="#glyph-1-22" x="237.169" y="91.984"/>
+<use xlink:href="#glyph-1-27" x="241.561" y="91.984"/>
+<use xlink:href="#glyph-1-20" x="246.052" y="91.984"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-28" x="254.516" y="91.984"/>
-<use xlink:href="#glyph-1-29" x="259.025" y="91.984"/>
-<use xlink:href="#glyph-1-9" x="263.515" y="91.984"/>
+<use xlink:href="#glyph-1-28" x="253.109" y="91.984"/>
+<use xlink:href="#glyph-1-29" x="257.617" y="91.984"/>
+<use xlink:href="#glyph-1-9" x="262.108" y="91.984"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-17" x="269.556" y="91.984"/>
-<use xlink:href="#glyph-1-5" x="272.372" y="91.984"/>
-<use xlink:href="#glyph-1-30" x="277.165" y="91.984"/>
-<use xlink:href="#glyph-1-20" x="281.237" y="91.984"/>
-<use xlink:href="#glyph-1-26" x="286.067" y="91.984"/>
+<use xlink:href="#glyph-1-17" x="268.149" y="91.984"/>
+<use xlink:href="#glyph-1-5" x="270.964" y="91.984"/>
+<use xlink:href="#glyph-1-30" x="275.758" y="91.984"/>
+<use xlink:href="#glyph-1-20" x="279.83" y="91.984"/>
+<use xlink:href="#glyph-1-26" x="284.659" y="91.984"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="291.136" y="91.984"/>
-<use xlink:href="#glyph-1-19" x="298.175" y="91.984"/>
-<use xlink:href="#glyph-1-10" x="302.666" y="91.984"/>
-<use xlink:href="#glyph-1-1" x="309.705" y="91.984"/>
-<use xlink:href="#glyph-1-20" x="313.687" y="91.984"/>
+<use xlink:href="#glyph-1-10" x="289.728" y="91.984"/>
+<use xlink:href="#glyph-1-19" x="296.767" y="91.984"/>
+<use xlink:href="#glyph-1-10" x="301.258" y="91.984"/>
+<use xlink:href="#glyph-1-1" x="308.297" y="91.984"/>
+<use xlink:href="#glyph-1-20" x="312.28" y="91.984"/>
+<use xlink:href="#glyph-1-17" x="317.109" y="91.984"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="320.744" y="91.984"/>
-<use xlink:href="#glyph-1-31" x="324.887" y="91.984"/>
-<use xlink:href="#glyph-1-32" x="326.847" y="91.984"/>
-<use xlink:href="#glyph-1-7" x="330.99" y="91.984"/>
+<use xlink:href="#glyph-1-8" x="322.152" y="91.984"/>
+<use xlink:href="#glyph-1-31" x="326.295" y="91.984"/>
+<use xlink:href="#glyph-1-32" x="328.255" y="91.984"/>
+<use xlink:href="#glyph-1-7" x="332.398" y="91.984"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="176.2" y="106.35"/>

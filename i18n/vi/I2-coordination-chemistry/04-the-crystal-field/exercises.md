@@ -44,11 +44,11 @@ Sáu electron d trong hình bát diện có thể nằm theo hai cách: bốn �
 :::
 
 ::: figure fig:cfs-passport {fig=i2-04-problem-passport width=1}
-Cho @exr:cfs-passport. Một ion và hộ chiếu của nó.
+Dành cho @exr:cfs-passport. Một ion và hộ chiếu của nó.
 :::
 
 ::: exercise exr:cfs-three-drawings {level=1 kind=context views=true}
-**Phân xử ba hình vẽ.** Ba người đã vẽ các mức d của một hình tứ diện (@fig:cfs-three-drawings). Các con số là khoảng cách đến trung bình, theo một đơn vị bất kì.
+**Chấm ba hình vẽ.** Ba người đã vẽ các mức d của một hình tứ diện (@fig:cfs-three-drawings). Các con số là khoảng cách đến trung bình, theo một đơn vị bất kì.
 
 1. Dùng trung bình để thử từng hình vẽ.
 2. Hình nào trong ba hình là đúng? Mỗi hình còn lại cho thấy điều gì?
@@ -56,7 +56,7 @@ Cho @exr:cfs-passport. Một ion và hộ chiếu của nó.
 :::
 
 ::: figure fig:cfs-three-drawings {fig=i2-04-problem-three-level-drawings width=1}
-Cho @exr:cfs-three-drawings. Ba hình vẽ J, K và L, cái nào cũng định vẽ một hình tứ diện.
+Dành cho @exr:cfs-three-drawings. Ba hình vẽ J, K và L, cái nào cũng định vẽ một hình tứ diện.
 :::
 
 ## Hai ý cùng một lúc
@@ -71,7 +71,7 @@ Cho @exr:cfs-three-drawings. Ba hình vẽ J, K và L, cái nào cũng định v
 :::
 
 ::: figure fig:cfs-problem-cube {fig=i2-04-problem-cube width=1}
-Cho @exr:cfs-cube. Hai trong năm đám mây, mỗi cái ở trong một khối lập phương có điện tích ở mọi đỉnh.
+Dành cho @exr:cfs-cube. Hai trong năm đám mây, mỗi cái ở trong một khối lập phương có điện tích ở mọi đỉnh.
 :::
 
 ::: exercise exr:cfs-leaking-jar {level=2 kind=context}
@@ -80,7 +80,7 @@ Trong bộ sưu tập của một ngôi trường cũ có một cái lọ thuỷ
 1. Cái gì đã vào trong lọ, và từ đâu?
 2. Với một ion đồng ở lớp trên, điều gì đã đổi và điều gì không? Hãy nêu số oxi hoá, số electron d, số láng giềng và loại láng giềng.
 3. Một bạn nói: "Đồng đã bị gỉ." Dòng nào trong câu trả lời của bạn chống lại ý này?
-4. Người ta cân cái lọ vào mùa thu và vào mùa xuân. Bạn chờ đợi điều gì?
+4. Người ta cân cái lọ vào mùa thu và vào mùa xuân. Bạn dự đoán điều gì?
 :::
 
 ::: exercise exr:cfs-heats-and-the-mean {level=2 kind=data}
@@ -89,7 +89,7 @@ Khi một mol $\ce{M^2+}$ và hai mol $\ce{Cl-}$ đi từ thể khí vào nướ
 1. Với những ion nào trong năm ion, khe không đem lại gì?
 2. Vẽ nhiệt theo số electron d. Kẻ một đường thẳng từ Mn đến Zn. Fe và Ni nằm trên đường ấy bao nhiêu?
 3. Tính lại hai số ấy từ các khe 10 400 (sắt) và 8500 (nickel).
-4. Có người đặt các mức ở $+0{,}5$ và $-0{,}5$ thay cho $+0{,}6$ và $-0{,}4$. Bây giờ bạn chờ đợi Ni nằm trên đường từ Mn đến Zn bao nhiêu? Các nhiệt này có chứng tỏ được rằng trung bình đứng yên không?
+4. Có người đặt các mức ở $+0{,}5$ và $-0{,}5$ thay cho $+0{,}6$ và $-0{,}4$. Bây giờ bạn dự đoán Ni nằm trên đường từ Mn đến Zn bao nhiêu? Các nhiệt này có chứng tỏ được rằng trung bình đứng yên không?
 :::
 
 ::: exercise exr:cfs-not-four-ninths {level=2 kind=estimation}
@@ -101,7 +101,7 @@ Với $\ce{[CoCl4]^2-}$ và $\ce{[Co(H2O)6]^2+}$, tỉ số các khe là 0,35, c
 :::
 
 ::: exercise exr:cfs-which-decides {level=2 kind=context}
-**Thí nghiệm nào quyết định?** Ba người giải thích màu xanh của đồng sulfate có nước. Ada nói: "Màu xanh là của ion đồng." Ben nói: "Màu xanh là của nước bị nhốt trong tinh thể." Cleo nói: "Phải có cả hai, đồng và láng giềng của nó."
+**Thí nghiệm nào phân xử được?** Ba người giải thích màu xanh của đồng sulfate có nước. Ada nói: "Màu xanh là của ion đồng." Ben nói: "Màu xanh là của nước bị nhốt trong tinh thể." Cleo nói: "Phải có cả hai, đồng và láng giềng của nó."
 
 Ta biết bốn quan sát:
 
@@ -136,7 +136,7 @@ Chỉ còn hai điện tích, đều nằm trên trục z, một ở trên và m
 :::
 
 ::: figure fig:cfs-two-charges {fig=i2-04-problem-two-far-charges width=1}
-Cho @exr:cfs-two-charges. Năm đám mây giữa hai điện tích.
+Dành cho @exr:cfs-two-charges. Năm đám mây giữa hai điện tích.
 :::
 
 ::: exercise exr:cfs-three-stones {level=3 kind=data}
@@ -149,7 +149,7 @@ Trong ba loại đá quý, ion chromium(III) nằm giữa sáu nguyên tử oxyg
 :::
 
 ::: figure fig:cfs-stones {fig=i2-04-problem-three-stones width=1}
-Cho @exr:cfs-three-stones. Đường cong đi qua ruby. Các thanh kéo dài 1 pm về mỗi phía.
+Dành cho @exr:cfs-three-stones. Đường cong đi qua ruby. Các thanh kéo dài 1 pm về mỗi phía.
 :::
 
 ::: exercise exr:cfs-charge-of-a-water {level=3 kind=estimation}

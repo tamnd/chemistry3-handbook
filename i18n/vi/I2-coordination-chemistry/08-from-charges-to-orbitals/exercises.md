@@ -35,7 +35,7 @@ Số nhóm là: V 5, Fe 8, Zn 12. Mỗi ion có sáu phối tử, mỗi phối t
 
 1. Chất nào là phối tử cho π, chất nào là phối tử nhận π, và chất nào không thuộc loại nào?
 2. Để biết điều đó, bạn hỏi hai câu nào về một phối tử?
-3. Phân tử nitơ có số electron bằng của carbon monoxide. Trong carbon monoxide, orbital trống lớn hơn ở phía carbon. Trong $\ce{N2}$, nó như nhau ở cả hai nguyên tử. Bạn chờ đợi phân tử nào là phối tử nhận tốt hơn? Hãy nêu một lí do.
+3. Phân tử nitơ có số electron bằng của carbon monoxide. Trong carbon monoxide, orbital trống lớn hơn ở phía carbon. Trong $\ce{N2}$, nó như nhau ở cả hai nguyên tử. Bạn dự đoán phân tử nào là phối tử nhận tốt hơn? Hãy nêu một lí do.
 :::
 
 ::: exercise exr:mlo-the-lost-level {level=1 kind=computation}
@@ -48,7 +48,7 @@ Một kim loại có chín đám mây ngoài cùng và *bốn* phối tử xếp
 :::
 
 ::: exercise exr:mlo-three-drawings {level=1 kind=context}
-**Phân xử ba hình vẽ.** @fig:mlo-problem-three có ba hình vẽ cùng một tên: "Phối tử cho π làm gì với khe".
+**Chấm ba hình vẽ.** @fig:mlo-problem-three có ba hình vẽ cùng một tên: "Phối tử cho π làm gì với khe".
 
 1. Hình nào đúng?
 2. Trong hai hình kia có một hình vẽ tốt nhưng đặt sai tên. Đó là hình nào, và tên đúng phải là gì?
@@ -57,7 +57,7 @@ Một kim loại có chín đám mây ngoài cùng và *bốn* phối tử xếp
 :::
 
 ::: figure fig:mlo-problem-three {fig=i2-08-problem-three-drawings width=1}
-Cho @exr:mlo-three-drawings. Trong mỗi hình, bên trái là khi không có phần π, bên phải là khi có.
+Dành cho @exr:mlo-three-drawings. Trong mỗi hình, bên trái là khi không có phần π, bên phải là khi có.
 :::
 
 ## Hai ý cùng một lúc
@@ -83,7 +83,7 @@ Bốn phối tử đứng trên hai trục *x* và *y*. @fig:mlo-problem-square 
 :::
 
 ::: figure fig:mlo-problem-square {fig=i2-08-problem-square-pi width=1}
-Cho @exr:mlo-square. Nhìn từ trên xuống. Bên trái là đám mây nhắm vào phối tử, bên phải là đám mây đứng vào khoảng giữa.
+Dành cho @exr:mlo-square. Nhìn từ trên xuống. Bên trái là đám mây nhắm vào phối tử, bên phải là đám mây đứng vào khoảng giữa.
 :::
 
 ::: exercise exr:mlo-which-length-tells {level=2 kind=data}
@@ -160,7 +160,7 @@ Khí này không màu và không mùi. Nó sinh ra từ một đám cháy hay m�
 :::
 
 ::: figure fig:mlo-problem-cyanides {fig=i2-08-problem-six-cyanides width=1}
-Cho @exr:mlo-row-of-six-cyanides. Mỗi thanh đi từ khoảng cách ngắn nhất đến khoảng cách dài nhất trong một tinh thể. Ở xanh Phổ chỉ vẽ nguyên tử sắt giữ carbon. Ion nickel có bốn phối tử, các ion khác đều có sáu.
+Dành cho @exr:mlo-row-of-six-cyanides. Mỗi thanh đi từ khoảng cách ngắn nhất đến khoảng cách dài nhất trong một tinh thể. Ở xanh Phổ chỉ vẽ nguyên tử sắt giữ carbon. Ion nickel có bốn phối tử, các ion khác đều có sáu.
 :::
 
 ::: exercise exr:mlo-four-ninths-again {level=3 kind=derivation}
@@ -176,7 +176,7 @@ Cho @exr:mlo-row-of-six-cyanides. Mỗi thanh đi từ khoảng cách ngắn nh�
 :::
 
 ::: figure fig:mlo-problem-tetrahedron {fig=i2-08-problem-tetrahedron-sigma width=1}
-Cho @exr:mlo-four-ninths-again. Bốn phối tử ở các góc của một hình lập phương, và cú đẩy của một phối tử trong số đó.
+Dành cho @exr:mlo-four-ninths-again. Bốn phối tử ở các góc của một hình lập phương, và cú đẩy của một phối tử trong số đó.
 :::
 
 ::: exercise exr:mlo-whose-gap-is-it {level=3 kind=context views=true}
@@ -195,14 +195,14 @@ Khe là tính chất của phối tử, của kim loại, hay của cả cặp? 
 :::
 
 ::: exercise exr:mlo-which-experiment {level=3 kind=context views=true}
-**Thí nghiệm nào quyết định?** Ada nói: "Cyanide tạo khe lớn vì nó là phối tử nhận. Nó kéo kệ dưới xuống." Ben nói: "Nó chỉ có một cặp electron tự do tốt thôi. Nó đẩy kệ trên lên, còn kệ dưới đứng yên." Có bốn phép đo để chọn.
+**Thí nghiệm nào phân xử được?** Ada nói: "Cyanide tạo khe lớn vì nó là phối tử nhận. Nó kéo kệ dưới xuống." Ben nói: "Nó chỉ có một cặp electron tự do tốt thôi. Nó đẩy kệ trên lên, còn kệ dưới đứng yên." Có bốn phép đo để chọn.
 
 - P: Đo lại khe của $\ce{[Cr(CN)6]^3-}$, chính xác gấp mười lần.
 - Q: Với cùng một kim loại, đo độ dài từ C đến N, hoặc tần số dao động của chúng, ở hai số electron khác nhau trên kệ dưới.
 - R: Đo phổ của một phức chromium(III) có bốn ammonia và hai ion cyanide nằm đối diện nhau. Phổ này có nhiều dải hơn phổ của phức có sáu phối tử như nhau.
 - S: Đo độ tan của hai phức cyanide trong nước.
 
-1. Với mỗi phép đo, Ada chờ đợi điều gì, và Ben chờ đợi điều gì?
+1. Với mỗi phép đo, Ada dự đoán điều gì, và Ben dự đoán điều gì?
 2. Những phép đo nào quyết định được giữa hai người?
 3. Phép đo nào không quyết định được, dù chính xác đến đâu, và vì sao?
 4. Có thể nào cả hai đều đúng một phần không? Các con số của @fig:mlo-three-kinds nói gì?

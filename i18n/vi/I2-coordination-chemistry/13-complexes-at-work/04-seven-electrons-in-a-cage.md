@@ -16,7 +16,7 @@ Trong ảnh bên trái, nước của phần não lành và nước của chỗ 
 
 ## Vì sao là kim loại này? {#sec:wrk-why-gadolinium}
 
-Gadolinium(III) không thuộc khối d. Nó có bảy electron trong bảy orbital f, mỗi orbital một electron, tất cả cùng spin. Không ion nào có được nhiều hơn thế. Theo quy tắc của Chương 6 (@law:spn-spin-only), momen từ của nó là
+Gadolinium(III) không thuộc khối d. Nó có bảy electron trong bảy orbital f, mỗi orbital một electron, tất cả cùng spin. Không ion nào có được nhiều hơn thế. Theo quy tắc của Chương 6 (@law:spn-spin-only), moment từ của nó là
 
 <!-- chb:allow I001 7,94 là số thập phân có dấu phẩy, công thức giống hệt bản tiếng Anh -->
 $$\sqrt{7 \times 9} = \sqrt{63} = 7{,}94$$
@@ -153,7 +153,7 @@ Hãy đọc lại đường ấy một lần nữa với con mắt nhà hoá h�
 | Kim loại | gadolinium(III), bảy electron f |
 | Láng giềng | bốn nitơ, 265 đến 268 pm; bốn oxygen, 236 đến 238 pm; một nước, 246 pm |
 | Khe | rất nhỏ, và không có vai trò gì |
-| Spin | bảy electron độc thân, momen 7,94 |
+| Spin | bảy electron độc thân, moment 7,94 |
 | Độ bền và thời gian | $\log K$ = 24,7; mất kim loại: hàng năm; mất nước: 108 ns |
 | **Công việc phụ thuộc vào** | **spin, và thời gian theo hai nghĩa** |
 | Cái gì hỏng | mạch hở thì buông, dù hằng số lớn đến đâu |

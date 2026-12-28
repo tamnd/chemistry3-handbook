@@ -23,8 +23,8 @@ chbFigure("p7-change-the-ease", (function () {
       out += '<line class="axis" x1="44" y1="208" x2="440" y2="208"/><line class="axis" x1="44" y1="208" x2="44" y2="20"/>' +
         path([[44, na], [440, na]], CATION, 1.3, 'stroke-dasharray="5 4"') + path([[44, k], [440, k]], CATION, 1.3, 'stroke-dasharray="5 4"') + curve(4, GREY, 1.3, 'stroke-dasharray="2 3"') + curve(v.o, CURVE, 2.6) +
         '<circle cx="' + f1(X(v.p)) + '" cy="' + f1(Y(m.mv)) + '" r="4.5" style="' + ink("fill", INK) + '"/>' +
-        text(50, na + 15, vi ? "natri cân bằng" : "sodium at rest", "", CATION) + text(436, k - 6, vi ? "kali cân bằng" : "potassium at rest", 'text-anchor="end"', CATION);
-      return out + text(8, 13, vi ? "điện áp, trong trừ ngoài, mV" : "inside minus outside, mV") + text(440, 243, vi ? "độ thấm của natri chia cho độ thấm của kali" : "ease of sodium divided by ease of potassium", 'text-anchor="end"');
+        text(50, na + 15, vi ? "sodium cân bằng" : "sodium at rest", "", CATION) + text(436, k - 6, vi ? "potassium cân bằng" : "potassium at rest", 'text-anchor="end"', CATION);
+      return out + text(8, 13, vi ? "điện áp, trong trừ ngoài, mV" : "inside minus outside, mV") + text(440, 243, vi ? "độ thấm của sodium chia cho độ thấm của potassium" : "ease of sodium divided by ease of potassium", 'text-anchor="end"');
     }
   };
 })());

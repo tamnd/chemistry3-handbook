@@ -69,11 +69,11 @@ Khe tính bằng cm⁻¹ và bằng kJ/mol, cùng bước sóng tương ứng. �
 | $\ce{[CoBr4]^2-}$ | tứ diện | 2 900 | 35 | 3 448 |
 | $\ce{[CoI4]^2-}$ | tứ diện | 2 700 | 32 | 3 704 |
 
-## Momen từ {#sec:i2-table-moments}
+## Moment từ {#sec:i2-table-moments}
 
-Tính từ lực hút lên một chất bột, theo một bảng năm 1929 [@ict1929]. Các momen ghi bằng magneton Bohr, và chúng tôi tự tính chúng. Cột cuối là giá trị mà các spin sẽ cho nếu chỉ có chúng góp phần (@law:spn-spin-only).
+Tính từ lực hút lên một chất bột, theo một bảng năm 1929 [@ict1929]. Các moment ghi bằng magneton Bohr, và chúng tôi tự tính chúng. Cột cuối là giá trị mà các spin sẽ cho nếu chỉ có chúng góp phần (@law:spn-spin-only).
 
-| Muối | Electron độc thân | Momen | Chỉ do spin |
+| Muối | Electron độc thân | Moment | Chỉ do spin |
 | --- | --- | --- | --- |
 | $\ce{(NH4)2[Mn(H2O)6](SO4)2}$ | 5 | 5,94 ở 14,9 K; 5,89 ở 289,8 K | 5,92 |
 | $\ce{(NH4)2[Fe(H2O)6](SO4)2}$ | 4 | 5,00 ở 14,6 K; 5,49 ở 290,4 K | 4,90 |

@@ -1,0 +1,15 @@
+key: jackson1972
+type: article
+authors: ["David A. Jackson", "Robert H. Symons", "Paul Berg"]
+title: "Biochemical method for inserting new genetic information into DNA of Simian Virus 40: circular SV40 DNA molecules containing lambda phage genes and the galactose operon of Escherichia coli"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "69"
+number: "10"
+year: 1972
+pages: "2904-2909"
+doi: 10.1073/pnas.69.10.2904
+accessed: 2026-12-28
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/11: "The first ring with a text from three sources, closed with tails of A and T."

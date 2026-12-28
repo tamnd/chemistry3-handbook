@@ -12,7 +12,7 @@ Where the methanol of 2024 went, in million tonnes. The shares were told in roun
 
 @fig:mtl-tree-of-methanol starts with *glue*. A quarter of all methanol gives up two electrons and becomes formaldehyde, one rung higher on the ladder. Formaldehyde joins with urea or phenol to hard resins. They hold the chips together in a chipboard, the sheets in plywood and the kitchen worktop. A finished board can give off traces of the gas for a long time, and this is why there are limits for it and why new furniture should have fresh air.
 
-The largest branch burns. Methanol goes into petrol, into boilers and, more and more, into the engines of ships. One litre holds 15.6 MJ, about half as much as petrol with 33 [@wikipediamethanol2026]. Its one oxygen atom is baggage that does not burn. So a ship needs a tank of twice the size. But the tank can be a simple one, because methanol is a liquid without pressure and without cold. It does catch fire easily [@njmethanol2016], as petrol does.
+The largest branch burns. Methanol goes into petrol, into boilers and, more and more, into the engines of ships. One litre holds 15.6 MJ, about half as much as petrol with 33 [@wikipediamethanol2026]. Its one oxygen atom is baggage that does not burn. So a ship needs a tank of more than twice the size, for a litre of its usual oil holds a little more than one of petrol. But the tank can be a simple one, because methanol is a liquid without pressure and without cold. It does catch fire easily [@njmethanol2016], as petrol does.
 
 The third branch leads to alkenes and so to plastics, and the fourth to acetic acid. Each has its own section below.
 

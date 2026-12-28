@@ -1,0 +1,12 @@
+key: sanger1977phix
+type: article
+authors: ["Frederick Sanger", "G. M. Air", "B. G. Barrell", "N. L. Brown", "Alan R. Coulson", "J. C. Fiddes", "C. A. Hutchison", "P. M. Slocombe", "Michael Smith"]
+title: "Nucleotide sequence of bacteriophage ΦX174 DNA"
+journal: "Nature"
+volume: "265"
+year: 1977
+pages: "687-695"
+doi: "10.1038/265687a0"
+note: "The abstract was read."
+uses:
+  B3/13: "The first text of a whole DNA, with approximately 5375 letters."

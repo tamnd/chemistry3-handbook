@@ -22,7 +22,7 @@ Cái hồ có tấm màn, nhìn từ trên xuống. Cả hai bên nhận nitơ v
 
 Có một câu hỏi thứ hai. Nếu phosphorus khó chặn đến thế, liệu có thể chặn *nitơ* thay cho nó không? Khi ấy nitơ thành thanh ngắn nhất, và tảo cũng phải dừng lại. Có phải thế không?
 
-Cũng nhóm ấy đã thử điều đó ở Hồ 227, rộng 5 hecta. Họ cho hồ ăn từ năm 1969. Trong những năm đầu, hồ nhận nitơ nhiều gấp 12 lần phosphorus, tính theo khối lượng. Rồi họ cho nitơ ít dần, và từ năm 1990 thì không cho chút nào. Phosphorus thì vẫn tiếp tục. Thí nghiệm kéo dài 37 năm (@fig:bod-37-years).
+Chính nhóm ấy đã thử điều đó ở Hồ 227, rộng 5 hecta. Họ cho hồ ăn từ năm 1969. Trong những năm đầu, hồ nhận nitơ nhiều gấp 12 lần phosphorus, tính theo khối lượng. Rồi họ cho nitơ ít dần, và từ năm 1990 thì không cho chút nào. Phosphorus thì vẫn tiếp tục. Thí nghiệm kéo dài 37 năm (@fig:bod-37-years).
 
 ::: figure fig:bod-37-years {fig=e2-08-three-views-of-37-years width=1}
 Hồ 227 từ 1969 đến 2005. Trên: lượng nitơ và phosphorus đưa vào mỗi năm. Dưới: tỉ số của hai lượng, với ranh giới 7,2 là mức mà ở đó tảo có vừa đủ thứ chúng cần. Nitơ giảm xuống 0, và cái hồ vẫn xanh. Số liệu: Bảng 1 của Schindler và các đồng nghiệp [@schindler2008]; hình do chúng tôi vẽ.
@@ -76,7 +76,7 @@ Trong mười năm từ 1965 đến 1974, trung vị của mùa hè trung bình 
 
 ## Vì sao nửa sau khó hơn {#sec:bod-second-half}
 
-Hãy nhìn đầu bên phải của cũng đồ thị ấy. Từ khoảng năm 1995, nó chỉ tăng chút ít. Mùa hè nào con sông cũng vẫn có chỗ võng của mình. Vì sao?
+Hãy nhìn đầu bên phải của đồ thị ấy. Từ khoảng năm 1995, nó chỉ tăng chút ít. Mùa hè nào con sông cũng vẫn có chỗ võng của mình. Vì sao?
 
 **Việc dễ đã làm xong.** Các nhà máy xử lí đã lấy đi thức ăn của vi sinh vật, tức là carbon. Thứ mà chúng vẫn để lọt là ammonia. Bạn đã gặp nó trong @sec:bod-five-days: nó dùng 4,6 g oxygen cho mỗi gam nitơ, một cách chậm chạp, và BOD₅ hầu như không cho thấy nó. Chín nhà máy đưa vào sông 96 phần trăm lượng ammonia của tất cả các nhà máy. Một mô hình cho biết nếu làm sạch ammonia trong nước của chúng thì ích lợi ra sao. Vào ngày xấu nhất, mức oxygen thấp nhất sẽ tăng khoảng 2,3 mg/L, và đoạn sông ở dưới 5 mg/L sẽ co lại từ 51 còn 12 dặm [@drbc2024]. Đó là số tính ra, không phải số đo. Và mỗi miligam ở đây tốn hơn ở nửa đầu.
 

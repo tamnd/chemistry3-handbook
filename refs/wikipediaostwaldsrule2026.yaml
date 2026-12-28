@@ -1,0 +1,11 @@
+key: wikipediaostwaldsrule2026
+type: web
+title: "Ostwald's rule"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ostwald%27s_rule
+accessed: 2026-12-28
+open: true
+note: "The rule of Wilhelm Ostwald of 1897: in general the least stable form crystallises first, and not the most stable one."
+uses:
+  E3/03: "Why the first solid of a fat is not the most stable one."

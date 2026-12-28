@@ -1,0 +1,11 @@
+key: pubchemhydrogenfluoride2026
+type: web
+title: "Hydrofluoric acid, compound summary for CID 14917"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/14917
+accessed: 2026-12-28
+open: true
+note: "Only the statements of hazard were read."
+uses:
+  T4/08: "What hydrogen fluoride does to people."

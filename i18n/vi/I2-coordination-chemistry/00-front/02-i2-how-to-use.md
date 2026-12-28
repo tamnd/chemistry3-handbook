@@ -68,5 +68,5 @@ Có ba kiểu bài tập là của riêng tập này, và chương nào cũng c�
 - Khe ghi bằng cm⁻¹, đúng như máy đo cho ra, và bên cạnh là kJ/mol: 1000 cm⁻¹ là 11,96 kJ/mol.
 - Khoảng cách tính bằng picômét (pm), và năng lượng tính cho một mol.
 - Các hằng số trong sách này dùng cho nồng độ tính bằng mol/L và viết không kèm đơn vị. Chương 11 cho thấy cách chọn ấy gây ra điều gì.
-- Momen từ tính bằng magneton Bohr. Giá trị 3,87 nghĩa là chừng ba electron độc thân.
+- Moment từ tính bằng magneton Bohr. Giá trị 3,87 nghĩa là chừng ba electron độc thân.
 - Λ và Δ đứng trước dấu ngoặc là hai tay của một phức chất. Khe cũng viết là Δ, nhưng khi ấy có một chữ nhỏ đứng ở chân nó. @sec:i2-symbols có mọi chữ cái phải làm nhiều hơn một việc.

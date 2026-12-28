@@ -1,0 +1,11 @@
+key: epatribasic2024
+type: web
+title: "Toxics Release Inventory, Basic Data Files, Louisiana, reporting year 2024"
+publisher: "U.S. Environmental Protection Agency"
+year: 2024
+url: https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_LA/csv
+accessed: 2026-12-28
+open: true
+note: "2906 rows from 396 plants. We added them up by parish and keep no name of a firm. The table is data/T4/tri-one-region."
+uses:
+  T4/14: "The lab on the public record of one region."

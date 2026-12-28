@@ -46,11 +46,11 @@ Hãy đoán nguyên tử cho, và ghi sau mỗi lời đoán bạn chắc đến
 :::
 
 ::: figure fig:hsb-passport {fig=i2-09-problem-passport width=1}
-Cho @exr:hsb-passport. Một ion của thuỷ ngân và hộ chiếu của nó. Hình dạng là lí tưởng, không phải đo được.
+Dành cho @exr:hsb-passport. Một ion của thuỷ ngân và hộ chiếu của nó. Hình dạng là lí tưởng, không phải đo được.
 :::
 
 ::: exercise exr:hsb-three-drawings {level=1 kind=context views=true}
-**Chấm ba bức vẽ.** Ba người vẽ các hằng số đầu tiên của một ion kim loại mềm với bốn halide (@fig:hsb-three-drawings).
+**Chấm ba hình vẽ.** Ba người vẽ các hằng số đầu tiên của một ion kim loại mềm với bốn halide (@fig:hsb-three-drawings).
 
 1. Bức nào trong ba bức cho thấy một ion mềm?
 2. Mỗi bức trong hai bức kia cho thấy điều gì?
@@ -58,7 +58,7 @@ Cho @exr:hsb-passport. Một ion của thuỷ ngân và hộ chiếu của nó. 
 :::
 
 ::: figure fig:hsb-three-drawings {fig=i2-09-problem-three-drawings width=1}
-Cho @exr:hsb-three-drawings. Ba bức vẽ P, Q và R, bức nào cũng định vẽ một ion mềm.
+Dành cho @exr:hsb-three-drawings. Ba bức vẽ P, Q và R, bức nào cũng định vẽ một ion mềm.
 :::
 
 ## Hai ý cùng một lúc
@@ -93,7 +93,7 @@ Một cái lọ đậy kín, chỉ có trên giấy, chứa sắt(III) và cadmi
 :::
 
 ::: figure fig:hsb-bottle {fig=i2-09-problem-two-metals-one-bottle width=1}
-Cho @exr:hsb-two-metals-one-bottle. Hai kim loại và hai halide trong một cái lọ, trước khi có gì được chia ra. Các hợp chất của cadmium độc. Cái lọ là hình vẽ.
+Dành cho @exr:hsb-two-metals-one-bottle. Hai kim loại và hai halide trong một cái lọ, trước khi có gì được chia ra. Các hợp chất của cadmium độc. Cái lọ là hình vẽ.
 :::
 
 ::: exercise exr:hsb-down-one-column {level=2 kind=data}
@@ -117,12 +117,12 @@ Vàng được tìm thấy trong lòng đất ở dạng kim loại, còn sắt 
 Trong F4, bạn đã gặp phân tử thiourea trên platinum(II) (@fig:cpx-thiourea). Nó có một nguyên tử lưu huỳnh và hai nguyên tử nitơ (@fig:hsb-thiourea). F4 nói rằng nó bám vào platinum bằng lưu huỳnh.
 
 1. Platinum(II) được coi là mềm. Quy tắc có đoán đúng nguyên tử ấy không?
-2. **Thí nghiệm nào quyết định được?** Hãy chọn một: màu của dung dịch; khối lượng của chất rắn; cấu trúc tinh thể bằng tia X; hằng số. Nói vì sao, và mỗi thí nghiệm còn lại bỏ ngỏ điều gì.
+2. **Thí nghiệm nào phân xử được?** Hãy chọn một: màu của dung dịch; khối lượng của chất rắn; cấu trúc tinh thể bằng tia X; hằng số. Nói vì sao, và mỗi thí nghiệm còn lại bỏ ngỏ điều gì.
 3. Một hằng số cho bạn biết thiourea được giữ chặt. Nó có cho biết thiourea được giữ bằng nguyên tử nào không?
 :::
 
 ::: figure fig:hsb-thiourea {fig=i2-09-problem-thiourea-again width=1}
-Cho @exr:hsb-thiourea. Thiourea, với những nguyên tử có thể là nguyên tử cho được đánh dấu.
+Dành cho @exr:hsb-thiourea. Thiourea, với những nguyên tử có thể là nguyên tử cho được đánh dấu.
 :::
 
 ::: exercise exr:hsb-other-table {level=2 kind=data}
@@ -163,7 +163,7 @@ Kẽm(II) và iodide gặp nhau trong nước, hoặc chúng gặp nhau trong ac
 :::
 
 ::: figure fig:hsb-cycle {fig=i2-09-problem-cycle width=1}
-Cho @exr:hsb-solvent-cycle. Một cặp và hai chất lỏng.
+Dành cho @exr:hsb-solvent-cycle. Một cặp và hai chất lỏng.
 :::
 
 ::: exercise exr:hsb-is-soft-a-reason {level=3 kind=context views=true}

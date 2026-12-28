@@ -8,7 +8,7 @@ One gas and six things around it. The words on the arrows say what came to the e
 
 Look for ethene in a shop. You will not find it. It is a gas without a colour that burns, and nobody sells it in a bottle on a shelf.
 
-And yet the shop is full of it. The bag in your hand was ethene. So was the hard pipe under the sink, the coolant in the car outside and the fleece on the hook. The white glue and the foam cup have a part of it in them (@fig:ole-opening-one-gas-six-things).
+And yet the shop is full of it. The bag in your hand was ethene. So was the hard pipe under the sink, the coolant in the car outside and the fleece on the hook. (The coolant is ethylene glycol, and it is poisonous to drink: a large amount harms the nerves, then the heart and the lungs, and later the kidneys [@epaethyleneglycol2000].) The white glue and the foam cup have a part of it in them (@fig:ole-opening-one-gas-six-things).
 
 How can one small gas become a pipe, a glue and a jacket? It has two carbon atoms, four hydrogen atoms and one double bond. That does not look like much. So here is the question of this chapter: **how many things can be made from one double bond?**
 

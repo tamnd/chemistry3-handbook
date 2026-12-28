@@ -1,0 +1,14 @@
+key: jensen2020
+type: article
+authors: ["Nicole Jacqueline Jensen", "Helena Zander Wodschow", "Malin Nilsson", "Jørgen Rungby"]
+title: "Effects of Ketone Bodies on Brain Metabolism and Function in Neurodegenerative Diseases"
+journal: "International Journal of Molecular Sciences"
+volume: "21"
+number: "22"
+year: 2020
+pages: "8767"
+doi: 10.3390/ijms21228767
+open: true
+note: "CC BY. A review, read in parts."
+uses:
+  B2/14: "The share of the brain in the mass and in the energy at rest."

@@ -26,7 +26,7 @@ reviewed_by: ""
 1. A năm, B ba, C một.
 2. A là manganese(II), B là chromium(III), C là đồng(II).
 3. A. Manganese(II) có năm electron d và cũng có thể có spin thấp. Ba và chín electron d chỉ có một cách xếp, nên không có gì để so với chữ "cao".
-4. Lực kéo tỉ lệ với bình phương của momen: $(5{,}89/1{,}93)^2 = 9{,}3$.
+4. Lực kéo tỉ lệ với bình phương của moment: $(5{,}89/1{,}93)^2 = 9{,}3$.
 :::
 
 ::: answer chk:spn-shift
@@ -64,17 +64,17 @@ Năm: 5 hoặc 1 electron độc thân, 12 hoặc 18 xu. Bảy: 3 hoặc 1 elect
 1. Căn bậc hai của 3, 8, 15, 24 và 35.
 2. Cũng những số ấy chia cho 8.
 3. $35/3 = 11{,}7$, chứ không phải 5.
-4. $5{,}92/1{,}73 = 3{,}4$. Momen không tăng tỉ lệ với số electron. Các electron hợp lại như một nam châm lớn có nhiều vị trí, và phần nhiều các vị trí ấy chỉ hướng một phần theo từ trường.
+4. $5{,}92/1{,}73 = 3{,}4$. Moment không tăng tỉ lệ với số electron. Các electron hợp lại như một nam châm lớn có nhiều vị trí, và phần nhiều các vị trí ấy chỉ hướng một phần theo từ trường.
 :::
 
 ::: answer exr:spn-who-has-a-choice
-Manganese(III), sắt(III) và cobalt(II). Momen 3,8 khớp với chromium(III).
+Manganese(III), sắt(III) và cobalt(II). Moment 3,8 khớp với chromium(III).
 :::
 
 ::: solution exr:spn-who-has-a-choice
 1. Lấy số nhóm trừ đi điện tích: vanadium(III) có 2 electron d, chromium(III) 3, manganese(III) 4, sắt(III) 5, cobalt(II) 7 và nickel(II) 8. Ion nào có từ 4 đến 7 thì được chọn.
 2. Vanadium 2, chromium 3, manganese 4 hoặc 2, sắt 5 hoặc 1, cobalt 3 hoặc 1, nickel 2.
-3. Chromium(III): ba electron độc thân cho 3,87, và phần do orbital của nó nhỏ. Cobalt(II) có spin cao cũng có ba electron độc thân, nhưng momen đo được trong phòng ấm là gần 4,9, vì có phần do orbital. Vậy ở đó mà gặp 3,8 thì đáng ngạc nhiên.
+3. Chromium(III): ba electron độc thân cho 3,87, và phần do orbital của nó nhỏ. Cobalt(II) có spin cao cũng có ba electron độc thân, nhưng moment đo được trong phòng ấm là gần 4,9, vì có phần do orbital. Vậy ở đó mà gặp 3,8 thì đáng ngạc nhiên.
 :::
 
 ::: answer exr:spn-three-drawings
@@ -82,7 +82,7 @@ Hình A đúng. Hình C là của $\ce{[Fe(CN)6]^3-}$.
 :::
 
 ::: solution exr:spn-three-drawings
-1. A: năm electron độc thân có spin giống nhau. Momen chỉ do spin là 5,92, và đo được 5,89.
+1. A: năm electron độc thân có spin giống nhau. Moment chỉ do spin là 5,92, và đo được 5,89.
 2. C. Hình này có hai cặp và một electron độc thân, như khi có sáu cyanide.
 3. Ở B, mỗi electron có riêng một chỗ, nhưng hai mũi tên chỉ xuống. Có năm electron độc thân, nhưng nam châm của bốn electron triệt tiêu nhau từng đôi, nên cả nhóm như chỉ có *một* electron độc thân. Có những trạng thái như thế, nhưng năng lượng của chúng cao hơn, vì có ít electron cùng spin hơn.
 4. Phần do orbital. Các ô có mũi tên chỉ đếm spin, ngoài ra không đếm gì. Ở ion này phần ấy gần bằng 0, ở ion khác thì không phải vậy. (Các hình cũng không cho biết khe lớn bao nhiêu.)
@@ -105,13 +105,13 @@ Sáu, hình bát diện; +2; 6; 10 400 và 124 kJ/mol; 962 nm, trong vùng hồn
 :::
 
 ::: solution exr:spn-a-cobalt-salt
-1. $24{,}6 \times 395{,}2 + 195 = 9917$ phần triệu, nhân với 300,9 K được 2,984, và momen là $2{,}828 \times 1{,}727 = 4{,}88$.
+1. $24{,}6 \times 395{,}2 + 195 = 9917$ phần triệu, nhân với 300,9 K được 2,984, và moment là $2{,}828 \times 1{,}727 = 4{,}88$.
 2. Chỉ kể spin thì P cho 3,87, Q cho 1,73. Giá trị đo được nằm trên cả hai. Phần do orbital 1,0 đã là lớn, còn thêm hẳn 3,1 vào 1,73 thì không muối nào trong chương này có. Vậy là P.
 3. Cobalt(II) có $9 - 2 = 7$ electron d. Số electron lẻ thì để lại một số lẻ electron không có bạn. Không thể là bốn.
 4. Một electron độc thân: $\chi_\mathrm{m}T = 0{,}375$, vậy $1246 \times 10^{-6}$ ở 300,9 K. Cái cân thấy ít hơn 195, tức là 1051, và một gam có $1051/395{,}2 = 2{,}7$ chứ không phải 24,6.
 
 ::: figure fig:spn-answer-cobalt {fig=i2-06-answer-unknown-cobalt width=1}
-Momen đo được đứng cạnh hai giá trị chỉ do spin.
+Moment đo được đứng cạnh hai giá trị chỉ do spin.
 :::
 :::
 
@@ -121,7 +121,7 @@ Momen đo được đứng cạnh hai giá trị chỉ do spin.
 
 ::: solution exr:spn-evans-backwards
 1. Vạch nằm chính giữa 0,4 và 0,6, tức là ở 0,50 ppm.
-2. 20 mmol/L là $2{,}0\times10^{-5}\ \unit{mol/cm^3}$. Vậy $\chi_\mathrm{m} = 3 \times 0{,}50\times10^{-6} / (4\pi \times 2{,}0\times10^{-5}) = 5{,}97\times10^{-3}\ \unit{cm^3/mol}$. Nhân với 293 K được 1,75, và momen là 3,74.
+2. 20 mmol/L là $2{,}0\times10^{-5}\ \unit{mol/cm^3}$. Vậy $\chi_\mathrm{m} = 3 \times 0{,}50\times10^{-6} / (4\pi \times 2{,}0\times10^{-5}) = 5{,}97\times10^{-3}\ \unit{cm^3/mol}$. Nhân với 293 K được 1,75, và moment là 3,74.
 3. Ba electron độc thân cho 3,87, một cho 1,73 và năm cho 5,92. Đó là chromium(III).
 4. Độ dời tỉ lệ với $n(n+2)$. Đồng có một electron độc thân: $\chi_\mathrm{m} = 0{,}375/293 = 1{,}28\times10^{-3}$, và độ dời là 0,11 ppm. Manganese có năm: 1,25 ppm.
 :::
@@ -133,7 +133,7 @@ Momen đo được đứng cạnh hai giá trị chỉ do spin.
 ::: solution exr:spn-two-colours
 1. $10^7/12000 = 833$ nm, hồng ngoại. $10^7/18000 = 556$ nm, lục. $10^7/26000 = 385$ nm, ở ranh giới giữa tím và tử ngoại.
 2. P không lấy ánh sáng nhìn thấy nên trắng. Q lấy lục và một phần tím. Còn lại đỏ và xanh lam, hai màu ấy gộp lại trông đỏ tía.
-3. Q. Dải thứ nhất của nó nằm cao hơn nhiều. P có spin cao với bốn electron độc thân và momen gần 5, chỉ kể spin thì là 4,90. Q có spin thấp, không có electron độc thân nào và momen bằng 0.
+3. Q. Dải thứ nhất của nó nằm cao hơn nhiều. P có spin cao với bốn electron độc thân và moment gần 5, chỉ kể spin thì là 4,90. Q có spin thấp, không có electron độc thân nào và moment bằng 0.
 4. Q ở 80 K và P ở 300 K. Hơi ấm có lợi cho dạng có nhiều cách tồn tại hơn (@sec:spn-why-warm).
 :::
 
@@ -153,7 +153,7 @@ Phép tính đúng mà kết quả thì không thể có. Tỉ số là $\sqrt 2
 :::
 
 ::: solution exr:spn-factor-one-four
-1. $72{,}9 \times 746{,}8 + 274 = 54\,716$ phần triệu, nhân với 290 K được 15,87, và momen là 11,27. Đúng.
+1. $72{,}9 \times 746{,}8 + 274 = 54\,716$ phần triệu, nhân với 290 K được 15,87, và moment là 11,27. Đúng.
 2. Không. Bảy electron độc thân cho 7,94. Muốn có 11,3 thì một ion phải có hơn mười electron độc thân.
 3. $11{,}27/7{,}97 = 1{,}414$. Đó là $\sqrt 2$. Lực kéo đã lớn gấp đôi, vì một mol theo công thức chứa *hai* mol gadolinium. Khối lượng và phần của các lớp đầy cho một mol gadolinium là một nửa, 373,4 và −137.
 4. Chỗ nhầm này chờ sẵn ở những công thức chứa hai ion kim loại. Năm 1929, phèn sắt(III) được viết là $\ce{Fe2(SO4)3.(NH4)2SO4.24H2O}$, có hai ion sắt. $\ce{FeSO4.7H2O}$ chỉ có một ion sắt trong công thức, nên một mol muối là một mol sắt.
@@ -194,7 +194,7 @@ $1{,}61\times10^{-3}\ \unit{cm^3/mol}$; 31 K; giả thiết là định luật C
 ::: solution exr:spn-how-cold-for-copper
 1. $\chi_\mathrm{m}T = (1{,}93/2{,}828)^2 = 0{,}466$. Chia cho 290 K: $1{,}61\times10^{-3}\ \unit{cm^3/mol}$.
 2. $T = 0{,}466/0{,}0150 = 31$ K.
-3. Rằng đến tận 31 K các ion của nó vẫn không ảnh hưởng đến nhau, và momen vẫn là 1,93. Bảng chỉ có một giá trị cho muối này, nên ta không kiểm tra được.
+3. Rằng đến tận 31 K các ion của nó vẫn không ảnh hưởng đến nhau, và moment vẫn là 1,93. Bảng chỉ có một giá trị cho muối này, nên ta không kiểm tra được.
 4. $(5{,}89/1{,}93)^2 = 9{,}3$, như trong phòng ấm. Cả hai mạnh lên cùng một số lần.
 :::
 
@@ -221,17 +221,17 @@ Hai đường của câu 4.
 :::
 
 ::: hint exr:spn-one-ion-or-two
-Cái cân cộng các lực kéo. Lực kéo tỉ lệ với $\chi_\mathrm{m}T$, tức là với *bình phương* của momen. Hãy tính trung bình của các bình phương.
+Cái cân cộng các lực kéo. Lực kéo tỉ lệ với $\chi_\mathrm{m}T$, tức là với *bình phương* của moment. Hãy tính trung bình của các bình phương.
 :::
 
 ::: answer exr:spn-one-ion-or-two
-0,63 nếu chỉ kể spin, 0,50 với momen 5,49. Đo ở nhiệt độ khác và đo khoảng cách thì phân biệt được P với Q.
+0,63 nếu chỉ kể spin, 0,50 với moment 5,49. Đo ở nhiệt độ khác và đo khoảng cách thì phân biệt được P với Q.
 :::
 
 ::: solution exr:spn-one-ion-or-two
-1. Cái cân cộng lực kéo của mọi ion. $\chi_\mathrm{m}T = 3{,}9^2/8 = 1{,}90$. Ion có bốn electron độc thân cho 3,00, các ion khác cho 0. Vậy phần của chúng là $1{,}90/3{,}00 = 0{,}63$. Momen là căn bậc hai, mà căn bậc hai thì không cộng được với nhau.
-2. $5{,}49^2/8 = 3{,}77$, và $1{,}90/3{,}77 = 0{,}50$. Câu trả lời tuỳ rất nhiều vào phần do orbital. Vì thế, tỉ lệ tìm được từ một lần đo không đáng giá bao nhiêu nếu ta không biết momen của dạng tinh khiết.
-3. P: chromium(III) với ba electron d. (Cobalt(II) với bảy electron d và spin cao cũng có ba electron độc thân, nhưng momen của nó cao hơn.) Q: sắt(II) với sáu electron d, ở gần chỗ nó đổi từ spin thấp sang spin cao.
-4. Thứ nhất, đo ở các nhiệt độ khác. Với P, momen vẫn là 3,9. Với Q, momen tăng khi chất rắn ấm lên và giảm khi nó lạnh đi. Thứ hai, đo các khoảng cách. Với P chúng không đổi, còn với Q thì trung bình dài ra khi ấm lên. Cân thêm một ống thứ hai ở cùng nhiệt độ, với lượng bột gấp đôi, thì chẳng giúp được gì.
-5. Người ấy đã cộng các momen. Trung bình của các bình phương là $0{,}63 \times 24 = 15{,}1$, và căn bậc hai của nó là 3,9.
+1. Cái cân cộng lực kéo của mọi ion. $\chi_\mathrm{m}T = 3{,}9^2/8 = 1{,}90$. Ion có bốn electron độc thân cho 3,00, các ion khác cho 0. Vậy phần của chúng là $1{,}90/3{,}00 = 0{,}63$. Moment là căn bậc hai, mà căn bậc hai thì không cộng được với nhau.
+2. $5{,}49^2/8 = 3{,}77$, và $1{,}90/3{,}77 = 0{,}50$. Câu trả lời tuỳ rất nhiều vào phần do orbital. Vì thế, tỉ lệ tìm được từ một lần đo không đáng giá bao nhiêu nếu ta không biết moment của dạng tinh khiết.
+3. P: chromium(III) với ba electron d. (Cobalt(II) với bảy electron d và spin cao cũng có ba electron độc thân, nhưng moment của nó cao hơn.) Q: sắt(II) với sáu electron d, ở gần chỗ nó đổi từ spin thấp sang spin cao.
+4. Thứ nhất, đo ở các nhiệt độ khác. Với P, moment vẫn là 3,9. Với Q, moment tăng khi chất rắn ấm lên và giảm khi nó lạnh đi. Thứ hai, đo các khoảng cách. Với P chúng không đổi, còn với Q thì trung bình dài ra khi ấm lên. Cân thêm một ống thứ hai ở cùng nhiệt độ, với lượng bột gấp đôi, thì chẳng giúp được gì.
+5. Người ấy đã cộng các moment. Trung bình của các bình phương là $0{,}63 \times 24 = 15{,}1$, và căn bậc hai của nó là 3,9.
 :::

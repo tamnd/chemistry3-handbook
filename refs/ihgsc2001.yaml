@@ -1,0 +1,12 @@
+key: ihgsc2001
+type: article
+authors: ["International Human Genome Sequencing Consortium"]
+title: "Initial sequencing and analysis of the human genome"
+journal: "Nature"
+volume: "409"
+year: 2001
+pages: "860-921"
+doi: "10.1038/35057062"
+note: "The abstract was read."
+uses:
+  B3/13: "The draft of the human text."

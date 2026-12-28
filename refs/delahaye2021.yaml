@@ -1,0 +1,13 @@
+key: delahaye2021
+type: article
+authors: ["Clara Delahaye", "Jacques Nicolas"]
+title: "Sequencing DNA with nanopores: Troubles and biases"
+journal: "PLOS ONE"
+volume: "16"
+year: 2021
+pages: "e0257521"
+doi: "10.1371/journal.pone.0257521"
+open: true
+note: "Read in parts. CC BY."
+uses:
+  B3/13: "Where the errors of a pore sit, and how the speed changes."

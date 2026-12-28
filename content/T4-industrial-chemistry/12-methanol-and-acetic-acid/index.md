@@ -6,7 +6,7 @@ title: Methanol and Acetic Acid
 A jar of vinegar in a kitchen and a plant at a harbour. In both the same molecule is made. In the jar it came from wine, in the plant from two gases and a liquid that have one carbon atom each.
 :::
 
-Leave a glass of wine open for some weeks, and it gets sour. Microbes have turned its alcohol into acetic acid. People have known this trick for thousands of years, and all the vinegar that we eat is still made in this way or in a faster one of the same kind.
+Leave a glass of wine open for some weeks, and it gets sour. Microbes have turned its alcohol into acetic acid. People have known this trick for thousands of years, and nearly all the vinegar that we eat is still made in this way or in a faster one of the same kind.
 
 But industry needs far more acetic acid than all kitchens. It goes into wood glue, paint, film and textile fibres [@wikipediaaceticacid2026]. About three quarters of it never saw a grape and never met a microbe. It is made from methanol and carbon monoxide. Each of these two has only one carbon atom, and acetic acid has two (@fig:mtl-opening-two-vinegars).
 

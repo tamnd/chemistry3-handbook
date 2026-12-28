@@ -1,5 +1,5 @@
 ---
-title: Đáp án và lời giải
+title: Lời giải
 source: content/I2-coordination-chemistry/10-stability-constants/solutions.md
 source_hash: b3d49247
 translator: agent:vi-2026-12

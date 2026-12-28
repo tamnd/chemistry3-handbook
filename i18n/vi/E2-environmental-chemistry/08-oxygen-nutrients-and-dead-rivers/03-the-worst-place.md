@@ -105,7 +105,7 @@ Phép tính. Dấu ngoặc bên trong là $1 - 1 \times 0{,}3/(0{,}3 \times 20) 
 :::
 
 ::: figure fig:bod-river {fig=e2-08-river-with-the-curve width=1}
-Cũng đồ thị ấy đặt trên con sông. Thị trấn có đường ống ở bên trái, còn lũ cá gặp chuyện ở một thị trấn khác. Các khoảng cách là cho một con sông chảy nửa mét trong một giây. Hình vẽ với một đường tính ra.
+Vẫn đồ thị ấy, đặt trên con sông. Thị trấn có đường ống ở bên trái, còn lũ cá gặp chuyện ở một thị trấn khác. Các khoảng cách là cho một con sông chảy nửa mét trong một giây. Hình vẽ với một đường tính ra.
 :::
 
 Vậy đáp án cho câu hỏi ở trang đầu là đáp án thứ ba. Nếu bạn đã vẽ điểm thấp nhất ở đường ống thì nhiều người cũng nghĩ như bạn. Ta sẽ trở lại chuyện này trong mục về những ý hay hiểu nhầm (@sec:bod-wrong-ideas).
@@ -119,7 +119,7 @@ Và đây là một đường cong suy giảm mà không ai gây ra bằng đư�
 Bây giờ hãy thử nghịch với nó. Thay đổi nào giúp con sông nhiều nhất: một nửa chất thải, một con sông chảy nhanh hơn, hay một mùa hè mát hơn?
 
 ::: figure fig:bod-set {fig=e2-08-four-rivers width=1 interactive=set-the-river}
-Trên web, bạn đặt nhu cầu dưới đường ống, lượng oxygen mới từ không khí và nhiệt độ. Đường oxygen và điểm thấp nhất của nó thay đổi theo. Trên giấy in, bạn thấy bốn con sông: con sông của @fig:bod-sag, và cũng con sông ấy với mỗi lần một thay đổi. Các chấm là những điểm thấp nhất. Tính ra; độ ấm làm thay đổi lượng oxygen mới thế nào là giả định của chúng tôi.
+Trên web, bạn đặt nhu cầu dưới đường ống, lượng oxygen mới từ không khí và nhiệt độ. Đường oxygen và điểm thấp nhất của nó thay đổi theo. Trên giấy in, bạn thấy bốn con sông: con sông của @fig:bod-sag, và vẫn con sông ấy với mỗi lần một thay đổi. Các chấm là những điểm thấp nhất. Tính ra; độ ấm làm thay đổi lượng oxygen mới thế nào là giả định của chúng tôi.
 :::
 
 Vài kết quả, luôn với $D_0 = 1$ mg/L:
@@ -137,7 +137,7 @@ Hãy đọc lại hai hàng đầu một lần nữa. Một nửa chất thải 
 
 *Độ ấm trong bảng này.* Ba thứ thay đổi theo nó: độ bão hoà, sự phân huỷ và lượng oxygen mới. Với sự phân huỷ, chúng tôi lấy nhanh hơn 4,7 phần trăm cho mỗi độ, theo bản báo cáo năm 1925. Với oxygen mới, chúng tôi giả định 2,4 phần trăm cho mỗi độ. Con số này là giả định của chúng tôi.
 
-Còn một cách thua thứ hai, và đó là thời tiết. Trong một mùa hè khô hạn, con sông có ít nước hơn, còn đường ống vẫn mang bấy nhiêu chất thải như trước. Cũng chất thải ấy gặp ít nước hơn, và $L_0$ tăng. Nước cạn, nước ấm và những đêm dài lặng gió cùng đến trong một tuần của năm. Phải xây nhà máy xử lí nước cho tuần lễ ấy, chứ không phải cho trung bình của cả năm.
+Còn một cách thua thứ hai, và đó là thời tiết. Trong một mùa hè khô hạn, con sông có ít nước hơn, còn đường ống vẫn mang bấy nhiêu chất thải như trước. Vẫn lượng chất thải ấy gặp ít nước hơn, và $L_0$ tăng. Nước cạn, nước ấm và những đêm dài lặng gió cùng đến trong một tuần của năm. Phải xây nhà máy xử lí nước cho tuần lễ ấy, chứ không phải cho trung bình của cả năm.
 
 ## Thị trấn thứ hai {#sec:bod-second-town}
 

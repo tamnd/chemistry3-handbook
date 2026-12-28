@@ -55,7 +55,7 @@ Dành cho @exr:exg-passport.
 :::
 
 ::: exercise exr:exg-three-drawings {level=1 kind=context views=true}
-**Chấm ba bức vẽ.** @fig:exg-three-drawings có ba bức vẽ về một sự trao đổi theo cách *một ra trước*. Bức nào cũng định vẽ khoảnh khắc ở giữa.
+**Chấm ba hình vẽ.** @fig:exg-three-drawings có ba bức vẽ về một sự trao đổi theo cách *một ra trước*. Bức nào cũng định vẽ khoảnh khắc ở giữa.
 
 1. Bức nào đúng?
 2. Với mỗi bức còn lại, hãy nói nó sai ở đâu và trái với câu nào của chương này.
@@ -110,7 +110,7 @@ Một lít dung dịch màu lam có 0,01 mol đồng(II). Một chỗ trên ion 
 :::
 
 ::: exercise exr:exg-which-experiment {level=2 kind=context}
-**Thí nghiệm nào phân định được?** Với mỗi cặp ý kiến, hãy nêu một phép đo của chương này phân biệt được chúng, và nói mỗi bên đoán trước điều gì.
+**Thí nghiệm nào phân xử được?** Với mỗi cặp ý kiến, hãy nêu một phép đo của chương này phân biệt được chúng, và nói mỗi bên đoán trước điều gì.
 
 1. "Muối lục mất cả hai bromide cùng một lúc." "Nó mất lần lượt từng cái."
 2. "Phức chất này không trao đổi nước." "Nó trao đổi nước với chu kì bán huỷ một ngày."

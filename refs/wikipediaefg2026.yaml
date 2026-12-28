@@ -1,0 +1,11 @@
+key: wikipediaefg2026
+type: web
+title: "EF-G"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/EF-G"
+accessed: 2026-12-28
+open: true
+note: "The work of the protein that moves the message, and the cut of GTP."
+uses:
+  B3/09: "The protein of the step."

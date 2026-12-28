@@ -617,7 +617,7 @@
     vi: tác dụng của insulin
   forms:
     en: [actions of insulin]
-  home: B2/14-the-whole-body
+  home: B2/14-the-whole-body/02-after-a-meal
   prerequisites: [gluconeogenesis]
 
 - id: gene
@@ -900,7 +900,7 @@
   term:
     en: translation of a message
     vi: sự dịch mã
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/01-three-places-and-a-step
   prerequisites: [genetic-code, transfer-rna]
 - id: ribosome
   term:
@@ -908,19 +908,19 @@
     vi: ribosome
   forms:
     en: [ribosomes]
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/01-three-places-and-a-step
   prerequisites: [translation-biology]
 - id: peptidyl-transferase-centre
   term:
     en: peptidyl transferase centre
     vi: trung tâm peptidyl transferase
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/02-an-old-enzyme-of-rna
   prerequisites: [ribosome, peptide-bond]
 - id: kinetic-proofreading
   term:
     en: kinetic proofreading
     vi: sự đọc sửa động học
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/03-a-second-chance-to-fall-off
   prerequisites: [ribosome]
 - id: gene-regulation
   term:
@@ -950,7 +950,7 @@
     vi: enzyme giới hạn
   forms:
     en: [restriction enzymes]
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/01-scissors-that-read
   prerequisites: [double-helix, enzyme]
 - id: dna-ligase
   term:
@@ -958,13 +958,13 @@
     vi: DNA ligase
   forms:
     en: [DNA ligases]
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/02-ends-that-meet
   prerequisites: [double-helix, enzyme]
 - id: recombinant-dna
   term:
     en: recombinant DNA
     vi: DNA tái tổ hợp
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/03-a-text-from-two-places
   prerequisites: [restriction-enzyme, dna-ligase]
 - id: polymerase-chain-reaction
   term:
@@ -984,7 +984,7 @@
   term:
     en: DNA sequencing
     vi: sự giải trình tự DNA
-  home: B3/13-sequencing
+  home: B3/13-sequencing/01-stop-at-a-letter
   prerequisites: [dna-polymerase]
 - id: sequencing-read
   term:
@@ -992,13 +992,13 @@
     vi: đoạn đọc
   forms:
     en: [sequencing reads]
-  home: B3/13-sequencing
+  home: B3/13-sequencing/02-a-film-of-a-thousand-million-dots
   prerequisites: [dna-sequencing]
 - id: sequencing-coverage
   term:
     en: sequencing coverage
     vi: độ phủ khi giải trình tự
-  home: B3/13-sequencing
+  home: B3/13-sequencing/04-how-often-must-you-look
   prerequisites: [sequencing-read]
 - id: crispr
   term:

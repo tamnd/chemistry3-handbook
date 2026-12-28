@@ -1,5 +1,5 @@
 ---
-title: Đáp án và lời giải
+title: Lời giải
 source: content/I2-coordination-chemistry/09-hard-and-soft-ions/solutions.md
 source_hash: 24603b98
 translator: agent:vi-2026-12
@@ -134,7 +134,7 @@ Số dãy có 8 mặt ngửa bằng số cách chọn 2 trong 10 lần tung đ�
 
 ::: answer exr:hsb-charge-and-fluoride
 ::: figure fig:hsb-answer-charge {fig=i2-09-answer-charge-and-fluoride width=1}
-Cho @exr:hsb-charge-and-fluoride. Mười sáu ion và fluoride. Các vạch ngắn là trung bình. Trung bình của 2+ được vẽ không tính thiếc.
+Dành cho @exr:hsb-charge-and-fluoride. Mười sáu ion và fluoride. Các vạch ngắn là trung bình. Trung bình của 2+ được vẽ không tính thiếc.
 :::
 
 1. Xem @fig:hsb-answer-charge.

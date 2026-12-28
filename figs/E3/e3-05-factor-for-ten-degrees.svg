@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure e3-05-factor-for-ten-degrees from figs/E3/e3-05-plots.py, function factor; fig:mad-factor -->
-<metadata id="m3-figure">{"name": "e3-05-factor-for-ten-degrees", "source": "figs/E3/e3-05-plots.py", "function": "factor", "labels": ["fig:mad-factor"], "sha256": "350e5beca7bb5bc44704a42bb2729cd0d7a1e31c443c0674a340ecbe098b9d1d", "kind": "graph", "alt": "The factor for ten degrees against the temperature from 0 to 200 degrees Celsius for 50, 100 and 120 kilojoules per mole. All three fall. The curve of 100 goes from 3.9 at 20 degrees to 1.9 at 150. A dashed line marks the factor 2."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-factor-for-ten-degrees", "source": "figs/E3/e3-05-plots.py", "function": "factor", "labels": ["fig:mad-factor"], "sha256": "774b4b4b7b2fd59d831e1ef25ad7b9999ce54621835aad2a45ef4483f0d3efc9", "kind": "graph", "alt": "The factor for ten degrees against the temperature from 0 to 200 degrees Celsius for 50, 100 and 120 kilojoules per mole. All three fall. The curve of 100 goes from 3.9 at 20 degrees to 1.9 at 150. A dashed line marks the factor 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -309,11 +309,11 @@
 <use xlink:href="#glyph-1-0" x="342.947" y="108.511"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="81.201" y="67.077"/>
-<use xlink:href="#glyph-1-7" x="84.683" y="67.077"/>
-<use xlink:href="#glyph-1-1" x="89.486" y="67.077"/>
-<use xlink:href="#glyph-1-22" x="93.477" y="67.077"/>
-<use xlink:href="#glyph-1-13" x="95.834" y="67.077"/>
+<use xlink:href="#glyph-1-8" x="52.779" y="82.826"/>
+<use xlink:href="#glyph-1-7" x="56.261" y="82.826"/>
+<use xlink:href="#glyph-1-1" x="61.064" y="82.826"/>
+<use xlink:href="#glyph-1-22" x="65.055" y="82.826"/>
+<use xlink:href="#glyph-1-13" x="67.412" y="82.826"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-15" x="268.19" y="123.386"/>

@@ -1,5 +1,5 @@
 ---
-title: Đáp án và lời giải
+title: Lời giải
 source: content/I2-coordination-chemistry/07-the-energy-colour-leaves/solutions.md
 source_hash: 26c0cb03
 translator: agent:vi-2026-12
