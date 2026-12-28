@@ -18,10 +18,10 @@ Four ways to stop a crack. The first one works in front of the crack, the second
 
 ## A shell that beats its own chalk {#sec:tou-shell}
 
-Mother-of-pearl is made of plates of a lime mineral. Each one is 10 to 20 µm wide and half a micrometre thick. Between them lies a thin sheet of soft material, protein and chitin, that the animal made itself [@wikipedianacre2026]. It looks like a wall of bricks.
+Mother of pearl is made of plates of a lime mineral. Each one is 10 to 20 µm wide and half a micrometre thick. Between them lies a thin sheet of soft material, protein and chitin, that the animal made itself [@wikipedianacre2026]. It looks like a wall of bricks.
 
 ::: example ex:tou-shell (How long is the way round?)
-*The question.* A crack runs through a layer of mother-of-pearl that is 0.5 mm thick. The plates are 15 µm wide and 0.5 µm thick. How much longer does its way become, if at each plate it has to go sideways by half a plate?
+*The question.* A crack runs through a layer of mother of pearl that is 0.5 mm thick. The plates are 15 µm wide and 0.5 µm thick. How much longer does its way become, if at each plate it has to go sideways by half a plate?
 
 *Count the plates.* $0.5\ \mathrm{mm} / 0.5\ \text{µm} = 1000$ plates lie one over the other.
 
@@ -30,7 +30,7 @@ Mother-of-pearl is made of plates of a lime mineral. Each one is 10 to 20 µm wi
 *Look back.* Straight through it is 0.5 mm. With the detour it is 8 mm, sixteen times as long. And in every joint a soft layer has to be stretched. This is a model with a strict rule. A real crack also breaks a plate now and then.
 :::
 
-And now the odd part. Dry mother-of-pearl breaks like the pure mineral. Only with water in it is the soft layer soft enough to stretch and to turn the crack [@wikipedianacre2026]. A shell in the sea is wet all its life.
+And now the odd part. Dry mother of pearl breaks like the pure mineral. Only with water in it is the soft layer soft enough to stretch and to turn the crack [@wikipedianacre2026]. A shell in the sea is wet all its life.
 
 ## Glass under pressure {#sec:tou-glass-under-pressure}
 

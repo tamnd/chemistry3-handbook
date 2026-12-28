@@ -1,7 +1,7 @@
 /* I3, chapter 7: iodomethane comes to [Rh(CO)2I2]- from above, methyl turns over, iodide goes round to the other side. Typical distances in angstroms;
    the way is drawn as the model foretells it and was not computed. See figure.yaml. */
 chbFigure("iodomethane-from-behind", (function () {
-  var S = chbSpace, W = 440, H = 345, METAL = ["#CBD2DA", "#1F2328"], R = 0.55;
+  var S = chbSpace, W = 440, H = 365, METAL = ["#CBD2DA", "#1F2328"], R = 0.55;
 
   function places(way) {
     var u = Math.min(1, way / 60), v = Math.max(0, (way - 60) / 40), high = 3.3 - 1.2 * u, d = 0.36 * (2 * u * u * (3 - 2 * u) - 1), r = Math.sqrt(1.1905 - d * d);

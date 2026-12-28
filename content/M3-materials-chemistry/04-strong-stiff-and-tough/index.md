@@ -10,7 +10,7 @@ In October 2025 a class of students in Texas put eleven metal bars into a machin
 
 The first question is easy. You look for the largest load, divide by the size of the bar, and find a bar of steel. The second place goes to the other bar of the same steel, and the two agree to seven percent.
 
-The second question looks as easy, and there the trouble begins. The stiffest bar in the files is steel, too. But its twin, the same metal from the same class, comes out not much stiffer than a bar of brass. One of these numbers must be wrong. In fact nearly all of them are, and nobody made a careless mistake. In this chapter you find out how that can be.
+The second question looks as easy, and there the trouble begins. The stiffest bar in the files is steel, too. But its twin, the same metal from the same class, comes out nearer to a bar of brass than to this winner. One of these numbers must be wrong. In fact nearly all of them are, and nobody made a careless mistake. In this chapter you find out how that can be.
 
 ::: figure fig:tou-three-views-bar {fig=m3-04-three-views-a-bar width=1}
 One bar in three views. The hand sees that it gets longer. The atoms move apart by about a thousandth. The equation joins the two.
