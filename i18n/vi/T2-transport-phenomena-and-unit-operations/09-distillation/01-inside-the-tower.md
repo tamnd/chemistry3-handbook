@@ -30,7 +30,7 @@ A luôn là chất dễ bay hơi hơn, như ở Chương 8. Ở đây nó là be
 
 ## Mỗi bên bao nhiêu? {#sec:dst-how-much}
 
-Trước khi vẽ bất cứ thứ gì, hãy lập phép cân bằng quanh cả cái tháp. Nó không cần đường cong nào và mâm nào.
+Trước khi vẽ bất cứ thứ gì, hãy lập phép cân bằng quanh cả cái tháp. Nó không cần đường cong nào, cũng không cần mâm nào.
 
 $$ \dot n_\mathrm{F} = \dot n_\mathrm{D} + \dot n_\mathrm{B}, \qquad \dot n_\mathrm{F}\,x_\mathrm{F} = \dot n_\mathrm{D}\,x_\mathrm{D} + \dot n_\mathrm{B}\,x_\mathrm{B} . $$ {#eq:dst-whole}
 
@@ -55,7 +55,7 @@ Một con số để so: giữa bậc 1 và bậc 2, nhiệt độ thay đổi 1
 
 ## Dừng không có nghĩa là bằng nhau {#sec:dst-steady}
 
-Khởi động xong, cái tháp yên dần. Các nhiệt kế đứng yên. Mâm nào cũng có cùng thành phần hôm nay và ngày mai. Đó là một *trạng thái dừng*.
+Khởi động xong, cái tháp yên dần. Các nhiệt kế đứng yên. Mâm nào cũng giữ nguyên thành phần của nó, hôm nay cũng như ngày mai. Đó là một *trạng thái dừng*.
 
 Đó không phải là cân bằng. Nếu có cân bằng thì mọi tầng có cùng nhiệt độ, và không có gì chảy. Ở đây các dòng không bao giờ ngừng. Nhiệt vào ở dưới và ra ở trên, suốt cả ngày. Nếu bạn tắt nhiệt, hơi ngừng, chất lỏng rơi xuống qua các lỗ, và một thời gian sau mọi tầng giống nhau. Cái mà nhiệt đã dựng lên không còn nữa, dù không mâm nào nhúc nhích.
 

@@ -20,7 +20,7 @@ Bốn cái tháp với cùng một lượng nước và ngày càng nhiều khí
 Một cái tháp có khí và chất lỏng chảy ngược chiều đến giới hạn **sặc** khi khí níu lại nhiều chất lỏng đến mức chất lỏng không chảy xuống kịp với lượng đi vào nữa. Chất lỏng lấp đầy chỗ trống giữa các vật đệm, và độ giảm áp suất vọt lên.
 :::
 
-Để tính độ giảm áp suất, hãy lấy *mô hình* tầng hạt ở Chương 6 và cho một lớp nước chảy xuống trên vật đệm. Khí cọ vào lớp nước, và lớp nước chiếm chỗ của khí. @fig:abx-pressure-before-flooding cho thấy kết quả. Trong tháp khô, độ giảm áp suất tăng gần như theo bình phương của tốc độ. Trong tháp ướt, đường cong chạy ngay trên đường của tháp khô một chút. Rồi nó uốn lên, và ở 3,0 m/s thì mô hình của chúng tôi không còn đáp số dừng nào nữa. Đó là lúc tháp bị sặc.
+Để tính độ giảm áp suất, hãy lấy *mô hình* tầng hạt ở Chương 6 và cho một lớp nước chảy xuống trên vật đệm. Khí cọ vào lớp nước, và lớp nước chiếm chỗ của khí. @fig:abx-pressure-before-flooding cho thấy kết quả. Trong tháp khô, độ giảm áp suất tăng gần như theo bình phương của tốc độ. Trong tháp ướt, đường cong chạy phía trên đường của tháp khô một chút. Rồi nó uốn lên, và ở 3,0 m/s thì mô hình của chúng tôi không còn lời giải nào cho trạng thái dừng nữa. Đó là lúc tháp bị sặc.
 
 ::: figure fig:abx-pressure-before-flooding {fig=t2-10-pressure-before-flooding width=1}
 Độ giảm áp suất trên mỗi mét tháp theo tốc độ của khí, khi khô và khi có nước. Mô hình của chính chúng tôi, cho một lớp đệm có 200 m² trong mỗi mét khối. Cả hai thang đo đều đi theo từng nấc mười lần. Với các vật đệm thật thì người ta đo, và đường cong của chúng có cùng dáng. Do tính ra.
@@ -44,7 +44,7 @@ Một dòng khí 1 m³/s đi qua tháp với tốc độ 2,1 m/s. Tháp rộng b
 
 Tốc độ làm gì với chiều cao? Theo @eq:abx-unit-height, một đơn vị là $u/(k_\mathrm{o}a_\mathrm{p})$. Với tốc độ bằng một nửa, tháp thấp đi một nửa và có diện tích gấp đôi, nên thể tích của nó vẫn thế, nếu $k_\mathrm{o}$ không đổi. Tháp rộng và thấp thì quạt đẩy nhẹ hơn. Tháp hẹp và cao thì tốn ít đất hơn và cần cái mái nhỏ hơn. Gần lúc sặc thì quạt phải làm việc nặng nhất.
 
-Còn vì sao không dùng cát? Vật đệm nhỏ hơn thì có nhiều bề mặt hơn, nên đơn vị của nó thấp hơn. Nhưng các khe của nó hẹp, và nước bịt chúng lại sớm hơn. Trong mô hình của chúng tôi, 100 m²/m³ bị sặc ở 4,3 m/s, 200 ở 3,0 và 400 ở 2,1. Bề mặt gấp bốn thì phải trả bằng một nửa tốc độ. Cát thì sẽ sặc ngay lập tức.
+Còn vì sao không dùng cát? Vật đệm nhỏ hơn thì có nhiều bề mặt hơn, nên đơn vị của nó thấp hơn. Nhưng các khe của nó hẹp, và nước bịt chúng lại sớm hơn. Trong mô hình của chúng tôi, vật đệm 100 m²/m³ bị sặc ở 4,3 m/s, loại 200 ở 3,0 và loại 400 ở 2,1. Bề mặt gấp bốn thì phải trả bằng một nửa tốc độ. Cát thì sẽ sặc ngay lập tức.
 
 Vậy lại một lần nữa, cái tháp có hai núm kéo về hai phía ngược nhau. Bạn đã thấy điều này ở hồi lưu, ở lượng nước ít nhất và ở các giọt trong bình trộn. *Cái máy nào nhỏ hết mức có thể thì cũng làm việc sát giới hạn của chính nó.*
 
