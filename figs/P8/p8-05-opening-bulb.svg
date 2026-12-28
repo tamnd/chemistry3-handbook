@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure p8-05-opening-bulb from figs/P8/p8-05-pictures.py, function bulb; fig:sts-opening -->
-<metadata id="m3-figure">{"name": "p8-05-opening-bulb", "source": "figs/P8/p8-05-pictures.py", "function": "bulb", "labels": ["fig:sts-opening"], "sha256": "dfa23ff15f398c6595ba8a7dbd42e3fa65d18b50af87a396d5a3168a15432007", "kind": "story", "alt": "Three glass bulbs with a glowing wire. In the first one many molecules fly about. In the second one a few are left and small balls sit on the inside of the glass. In the third one no molecule is left in the space and the glass is covered with one row of balls. The needle of a gauge goes down from bulb to bulb."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-opening-bulb", "source": "figs/P8/p8-05-pictures.py", "function": "bulb", "labels": ["fig:sts-opening"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "story", "alt": "Three glass bulbs with a glowing wire. In the first one many molecules fly about. In the second one a few are left and small balls sit on the inside of the glass. In the third one no molecule is left in the space and the glass is covered with one row of balls. The needle of a gauge goes down from bulb to bulb."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

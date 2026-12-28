@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-10-loop-of-dna from figs/B3/b3-10-loop-of-dna.py, function loop; fig:swi-loop-of-dna -->
-<metadata id="m3-figure">{"name": "b3-10-loop-of-dna", "source": "figs/B3/b3-10-loop-of-dna.py", "function": "loop", "labels": ["fig:swi-loop-of-dna"], "sha256": "ecdbc4b963ebf776afebd58fc3d9bff351a15a2f6ef1ab7939a4bd79b52d514a", "kind": "drawing", "alt": "A line of DNA makes a loop, and a protein with two pairs of heads holds both feet of the loop. Beside it a list: main place only, 20 times; with one extra place, 300 to 500 times; all three places, 1000 times or more."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-loop-of-dna", "source": "figs/B3/b3-10-loop-of-dna.py", "function": "loop", "labels": ["fig:swi-loop-of-dna"], "sha256": "0bb48b5ed6b52bcdd692614fea88d9657dfa7caecb8f393cc4887bf08760ba10", "kind": "drawing", "alt": "A line of DNA makes a loop, and a protein with two pairs of heads holds both feet of the loop. Beside it a list: main place only, 20 times; with one extra place, 300 to 500 times; all three places, 1000 times or more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

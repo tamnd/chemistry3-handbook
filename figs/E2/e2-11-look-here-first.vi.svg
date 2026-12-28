@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.9pt" height="264.32pt" viewBox="0 0 386.9 264.32">
 <!-- figure e2-11-look-here-first from figs/E2/e2-11-molecules.py, function look; fig:pop-look-here -->
-<metadata id="m3-figure">{"name": "e2-11-look-here-first", "source": "figs/E2/e2-11-molecules.py", "function": "look", "labels": ["fig:pop-look-here"], "sha256": "b83912af366278e23ea3aec8ca60f183a89a51b1de993a19f74e4889aff2ca64", "kind": "molecule-3d", "sidecar": "36557c18decceb15f55a12dafb4bd3a02254be2bb8ce4483ceeb47f24092eec5", "alt": "Three ball and stick models under each other, each with its name and a time. DDT, two rings and a group with three chlorine atoms, half gone after 2.3 to 17 years in soil. PCB-153, two rings with six chlorine atoms, half gone after about 14 years in the body. PFOS, a straight chain with fluorine all around it, half gone after 3.4 years in the body."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-look-here-first", "source": "figs/E2/e2-11-molecules.py", "function": "look", "labels": ["fig:pop-look-here"], "sha256": "b83912af366278e23ea3aec8ca60f183a89a51b1de993a19f74e4889aff2ca64", "kind": "molecule-3d", "sidecar": "6e89e875f2ed3504ad54b1641a91522d7c963761fbd6a36ec0d36f25fce2e40f", "alt": "Three ball and stick models under each other, each with its name and a time. DDT, two rings and a group with three chlorine atoms, half gone after 2.3 to 17 years in soil. PCB-153, two rings with six chlorine atoms, half gone after about 14 years in the body. PFOS, a straight chain with fluorine all around it, half gone after 3.4 years in the body."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

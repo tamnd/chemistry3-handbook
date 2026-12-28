@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.76pt" height="208.87pt" viewBox="0 0 376.76 208.87">
 <!-- figure b3-11-check-which-close from figs/B3/b3-11-check-which-close.py, function close; fig:gtl-check-close -->
-<metadata id="m3-figure">{"name": "b3-11-check-which-close", "source": "figs/B3/b3-11-check-which-close.py", "function": "close", "labels": ["fig:gtl-check-close"], "sha256": "105acdff010d6e340b3a3a4b205861426ac04e7c0aecd8e4d08a4335f2c5caff", "kind": "drawing", "alt": "Four pairs of ends that face each other. 1: left G above and CTTAA below, right AATTG above and C below. 2: left with free AATT, right with free GATC. 3: left and right with free AATT, and OH in the place of the phosphate at both 5 prime ends. 4: both free ends belong to the lower strand."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-check-which-close", "source": "figs/B3/b3-11-check-which-close.py", "function": "close", "labels": ["fig:gtl-check-close"], "sha256": "1ee7b3aef678dfe22b69ccb36af52cf691744d49afdcc19d77c4d5573dfed0ab", "kind": "drawing", "alt": "Four pairs of ends that face each other. 1: left G above and CTTAA below, right AATTG above and C below. 2: left with free AATT, right with free GATC. 3: left and right with free AATT, and OH in the place of the phosphate at both 5 prime ends. 4: both free ends belong to the lower strand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

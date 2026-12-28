@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-04-cross-out from figs/E2/e2-04-rounds.py, function cross; fig:ozn-cross-out -->
-<metadata id="m3-figure">{"name": "e2-04-cross-out", "source": "figs/E2/e2-04-rounds.py", "function": "cross", "labels": ["fig:ozn-cross-out"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "drawing", "sidecar": "e67ab8e75f90395e3e87fc085afd99d8ab7f95743c489988ecd47138296942f8", "alt": "Three columns for three helpers: Cl, NO and OH. In each stand two steps under each other. The helper and its oxide are struck out on both sides. Under a line stands the same sum three times: ozone and one oxygen atom give two O2."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-cross-out", "source": "figs/E2/e2-04-rounds.py", "function": "cross", "labels": ["fig:ozn-cross-out"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "drawing", "sidecar": "2388cc7ecac9ee105a646e1ebb6dce7155a8905c11b2ef00295f9380745b8d16", "alt": "Three columns for three helpers: Cl, NO and OH. In each stand two steps under each other. The helper and its oxide are struck out on both sides. Under a line stands the same sum three times: ozone and one oxygen atom give two O2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

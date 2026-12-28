@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.25pt" height="226.87pt" viewBox="0 0 370.25 226.87">
 <!-- figure b3-13-summary-sequencing from figs/B3/b3-13-summary-sequencing.py, function summary; fig:sqc-summary -->
-<metadata id="m3-figure">{"name": "b3-13-summary-sequencing", "source": "figs/B3/b3-13-summary-sequencing.py", "function": "summary", "labels": ["fig:sqc-summary"], "sha256": "4bee058259299b0013a1093b45bc12f6de66cbf4c1029052b13f141cca4219f1", "kind": "three-views", "alt": "On the left three small pictures, one above the other: a ladder with four lanes, a dark square with coloured dots, and a current with steps. Arrows lead from them to snips with one letter in a red frame. From there an arrow leads to rows of snips that overlap, and to one row below them, the text."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-summary-sequencing", "source": "figs/B3/b3-13-summary-sequencing.py", "function": "summary", "labels": ["fig:sqc-summary"], "sha256": "427c439cf7c558151dfcbdc3ae3942c7791b2cd0e65fea5d09f196755364e7bb", "kind": "three-views", "alt": "On the left three small pictures, one above the other: a ladder with four lanes, a dark square with coloured dots, and a current with steps. Arrows lead from them to snips with one letter in a red frame. From there an arrow leads to rows of snips that overlap, and to one row below them, the text."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

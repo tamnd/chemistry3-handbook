@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p8-05-words-ad-and-ab from figs/P8/p8-05-pictures.py, function ad_ab; fig:sts-ad-and-ab -->
-<metadata id="m3-figure">{"name": "p8-05-words-ad-and-ab", "source": "figs/P8/p8-05-pictures.py", "function": "ad_ab", "labels": ["fig:sts-ad-and-ab"], "sha256": "dfa23ff15f398c6595ba8a7dbd42e3fa65d18b50af87a396d5a3168a15432007", "kind": "drawing", "alt": "Two blocks. On the left block balls sit only on the outer edge: adsorption, on the surface. In the right block balls are spread through the inside: absorption, into the inside."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-words-ad-and-ab", "source": "figs/P8/p8-05-pictures.py", "function": "ad_ab", "labels": ["fig:sts-ad-and-ab"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "drawing", "alt": "Two blocks. On the left block balls sit only on the outer edge: adsorption, on the surface. In the right block balls are spread through the inside: absorption, into the inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

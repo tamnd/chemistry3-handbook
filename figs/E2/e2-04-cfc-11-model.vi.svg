@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="206.72pt" viewBox="0 0 386.72 206.72">
 <!-- figure e2-04-cfc-11-model from figs/E2/e2-04-rounds.py, function cfc; fig:ozn-cfc -->
-<metadata id="m3-figure">{"name": "e2-04-cfc-11-model", "source": "figs/E2/e2-04-rounds.py", "function": "cfc", "labels": ["fig:ozn-cfc"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "molecule-3d", "sidecar": "e67ab8e75f90395e3e87fc085afd99d8ab7f95743c489988ecd47138296942f8", "alt": "Left a ball and stick model of CFC-11: a dark carbon atom with three green chlorine atoms and one fluorine atom, and no hydrogen. Right a ladder of heights with the time that a molecule lasts in the light: 4 days at 40 km, 11 days at 30 km, ten months at 20 km, 18 years at 15 km."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-cfc-11-model", "source": "figs/E2/e2-04-rounds.py", "function": "cfc", "labels": ["fig:ozn-cfc"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "molecule-3d", "sidecar": "2388cc7ecac9ee105a646e1ebb6dce7155a8905c11b2ef00295f9380745b8d16", "alt": "Left a ball and stick model of CFC-11: a dark carbon atom with three green chlorine atoms and one fluorine atom, and no hydrogen. Right a ladder of heights with the time that a molecule lasts in the light: 4 days at 40 km, 11 days at 30 km, ten months at 20 km, 18 years at 15 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.54pt" height="190.87pt" viewBox="0 0 373.54 190.87">
 <!-- figure b3-13-snips-to-text from figs/B3/b3-13-snips-to-text.py, function snips_to_text; fig:sqc-snips-to-text -->
-<metadata id="m3-figure">{"name": "b3-13-snips-to-text", "source": "figs/B3/b3-13-snips-to-text.py", "function": "snips_to_text", "labels": ["fig:sqc-snips-to-text"], "sha256": "df6d5ee3d4e089dd8ce776e05cf746ef539c537cdc8ee2380b65eaf07425ab6d", "kind": "drawing", "alt": "Seven rows of coloured letters, each one a little farther to the right than the one above, so that the same letters stand below each other. In one column four rows cross; three of them have G, and one has A in a red frame. Below, after a line, the finished text of 30 letters with a G in that column."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-snips-to-text", "source": "figs/B3/b3-13-snips-to-text.py", "function": "snips_to_text", "labels": ["fig:sqc-snips-to-text"], "sha256": "9c2153e2776131bb97f55def217b4e3733bce382b7964e2c84bcb6cccaeef0cb", "kind": "drawing", "alt": "Seven rows of coloured letters, each one a little farther to the right than the one above, so that the same letters stand below each other. In one column four rows cross; three of them have G, and one has A in a red frame. Below, after a line, the finished text of 30 letters with a G in that column."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
