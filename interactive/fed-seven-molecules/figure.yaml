@@ -1,0 +1,56 @@
+# T4, chapter 2. Five of the seven carriers. The places of the atoms are those of structures/ammonia, methanol, ethene, propene and benzene.
+# The still picture is figs/T4/t4-02-seven-molecules.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, in degrees", vi: "Xoay ngang, tính bằng độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 30
+  - key: tilt
+    label: {en: "Tilt, in degrees", vi: "Nghiêng, tính bằng độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -30
+  - key: which
+    label: {en: "Molecule, from the left", vi: "Phân tử thứ mấy, tính từ trái"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+readout:
+  - key: carbon
+    label: {en: "Carbon, percent of its mass", vi: "Cacbon, phần trăm khối lượng"}
+    digits: 3
+  - key: tonnes
+    label: {en: "Made in 2020, in million tonnes", vi: "Sản lượng năm 2020, tính bằng triệu tấn"}
+    digits: 3
+say:
+  ammonia:
+    en: "Ammonia has no carbon. It brings the nitrogen of the air to the fields."
+    vi: "Amoniac không có cacbon. Nó đưa nitơ của không khí ra đồng ruộng."
+  methanol:
+    en: "Methanol has one carbon atom and one OH group. Glues for wood boards start here."
+    vi: "Methanol có một nguyên tử cacbon và một nhóm OH. Keo dán ván gỗ bắt đầu từ đây."
+  ethene:
+    en: "Ethene is two carbon atoms with a double bond. The double bond is the place where new things join."
+    vi: "Ethene là hai nguyên tử cacbon với một liên kết đôi. Liên kết đôi là chỗ để những phần mới gắn vào."
+  propene:
+    en: "Propene is ethene with one more carbon atom. It has the same double bond."
+    vi: "Propene là ethene có thêm một nguyên tử cacbon. Nó có cùng liên kết đôi ấy."
+  benzene:
+    en: "Benzene is a flat ring of six. With one or two extra carbon atoms on it, it is toluene or a xylene."
+    vi: "Benzene là một vòng phẳng sáu cạnh. Gắn thêm một hay hai nguyên tử cacbon, nó thành toluene hay xylene."
+checks:
+  - in: {turn: 30, tilt: -30, which: 1}
+    out: {carbon: 0, tonnes: 185, say: ammonia}
+  - in: {turn: 30, tilt: -30, which: 2}
+    out: {carbon: 37.4851757069, tonnes: 102, say: methanol}
+  - in: {turn: 30, tilt: -30, which: 3}
+    out: {carbon: 85.6277179725, tonnes: 162, say: ethene}
+  - in: {turn: 30, tilt: -30, which: 4}
+    out: {carbon: 85.6277179725, tonnes: 113, say: propene}
+  - in: {turn: 30, tilt: -30, which: 5}
+    out: {carbon: 92.2574698518, tonnes: 42, say: benzene}
