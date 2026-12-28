@@ -48,9 +48,9 @@ Where do they cross? Both Gibbs energies are equal there, so $\Delta H - T_0\,\D
 
 $$ T_0 = \frac{\Delta H}{\Delta S}. $$ {#eq:flp-crossing}
 
-Take zirconia, a white ceramic that you will meet again at the end of this chapter. Its change into the hot form needs $\Delta H = 8.08$ kJ/mol and happens at 1478 K, that is 1205 °C [@robie1995]. So the entropy grows by $8080/1478 = 5.47$ J/(mol K). At room temperature the hot form then lies $8.08 - 298 \times 0.00547 = 6.45$ kJ/mol too high. It has no business there. Keep this in mind, because there *are* spoons and teeth of it.
+Take zirconia, a white ceramic that you will meet again at the end of this chapter. Its change into the hot form needs $\Delta H = 8.08$ kJ/mol and happens at 1478 K, that is 1205 °C [@robie1995]. So the entropy grows by $8080/1478 = 5.47$ J/(mol K). At room temperature the hot form then lies $8.08 - 298 \times 0.00547 = 6.45$ kJ/mol too high. It has no business there. Keep this in mind, because there *are* knife blades and crowns for teeth of it.
 
-(An encyclopedia has 1170 °C for the same change [@wikipediazirconia2026]. This is not a slip of the pen. On the way up the change comes late and on the way down it comes later still, so two careful people can find two numbers. We come back to this waiting in @sec:flp-speed.)
+(An encyclopedia has 1170 °C for the same change [@wikipediazirconia2026]. This is not a slip of the pen. Such a change can come late on the way up and late on the way down, so two careful people can find two numbers. We come back to this waiting in @sec:flp-speed.)
 
 ## What pressure does {#sec:flp-pressure}
 
@@ -79,16 +79,16 @@ The volumes come from the cells, and you will do this sum in @sec:flp-more-room.
 
 ## Who only waits {#sec:flp-who-waits}
 
-Above the lower line in @fig:flp-gibbs runs a dashed one. Nobody forbids a solid to be there. It is only not the end of the way. Such a form is *metastable*. Diamond is one. At room pressure and room temperature it lies 2.90 kJ/mol above graphite (@ex:ice-diamond), and it has waited for more than a billion years.
+Above the lower line in @fig:flp-gibbs runs a dashed one. Nobody forbids a solid to be there. It is only not the end of the way. Such a form is *metastable*. Diamond is one. At room pressure and room temperature it lies 2.90 kJ/mol above graphite (@ex:ice-diamond), and some diamonds have waited for more than a billion years [@wikipediadiamond2026].
 
 Silica shows how common this is. Quartz has at least three relatives with the same formula, and all three lie in museums at room temperature:
 
 | Form of $\ce{SiO2}$ | Molar volume in cm³ | Found in |
 | --- | ---: | --- |
-| coesite | 20.64 | places that were under great pressure |
-| quartz | 22.69 | sand, granite, your watch |
-| cristobalite | 25.74 | some volcanic stones, old furnace bricks |
-| tridymite | 26.53 | some volcanic stones |
+| coesite | 20.64 | craters, and stones that were deep in the Earth [@wikipediacoesite2026] |
+| quartz | 22.69 | sand, granite, a watch |
+| cristobalite | 25.74 | some volcanic stones, as white spots in dark volcanic glass [@wikipediacristobalite2026] |
+| tridymite | 26.53 | hollows in some volcanic stones [@wikipediatridymite2026] |
 
 The volumes are for 298 K [@robie1995]. Only quartz is at home at room temperature. The others were made where they *were* at home, and then the world around them got cold, or the pressure went away. Read the volumes, and you can say which is which. The dense one comes from pressure. The two open ones come from heat.
 

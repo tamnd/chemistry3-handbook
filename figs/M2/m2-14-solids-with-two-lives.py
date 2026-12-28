@@ -1,4 +1,4 @@
-"""M2, Chapter 14, fig:flp-two-lives. Six solids on one scale of temperature. Each bar changes its colour where the form changes."""
+"""M2, Chapter 14, fig:flp-two-lives. Five solids on one scale of temperature. Each bar changes its colour where the form changes."""
 
 from _m2_14 import COLD, FULL, HOT, MAIN, SECOND, figure, math, page, say, tint
 
