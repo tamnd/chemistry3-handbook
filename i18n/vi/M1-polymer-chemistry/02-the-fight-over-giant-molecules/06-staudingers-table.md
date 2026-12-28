@@ -58,7 +58,7 @@ Một số 9 bị đọc thành số 6? Nghe rất hấp dẫn. Hãy thử: 96,5
 
 **Dòng thấp thứ hai.** Với 170 mắt xích bạn được 0,58, và trang sách nói 0,58. Dòng này khớp *với chính nó*. Nó thấp hơn các dòng khác 12 phần trăm, và đó là độ phân tán của phép đo, hoặc là một mẫu hơi khác. Một chỗ nhầm là một con số mâu thuẫn với chính dòng của nó. Một điểm phân tán là một con số chỉ mâu thuẫn với đường thẳng của bạn. Với loại thứ nhất, bạn được phép hỏi lại. Loại thứ hai thì bạn phải giữ.
 
-**Kết luận.** Chúng tôi sẽ viết: "Tôi sẽ tra lại độ nhớt đặc trưng của mẫu có 41 700 g/mol. Tôi chờ đợi khoảng 96, và tôi sẽ không sửa cái bảng trước khi nhìn thấy con số ấy."
+**Kết luận.** Chúng tôi sẽ viết: "Tôi sẽ tra lại độ nhớt đặc trưng của mẫu có 41 700 g/mol. Tôi dự đoán khoảng 96, và tôi sẽ không sửa cái bảng trước khi nhìn thấy con số ấy."
 
 **Điều còn bỏ ngỏ.** Độ dốc của @fig:gnt-log-log là 1,01 khi không có dòng này và 1,05 khi có nó. Chúng tôi bỏ dòng ấy ra *sau khi* đã thấy nó không khớp. Điều đó nguy hiểm. Chúng tôi được phép làm thế vì dòng ấy mâu thuẫn với chính nó, chứ không phải vì nó làm hỏng đường thẳng của chúng tôi. Nếu bạn bỏ những điểm ra chỉ vì chúng xấu thì định luật nào cũng thành đúng.
 
