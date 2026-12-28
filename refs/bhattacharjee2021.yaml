@@ -13,3 +13,4 @@ open: true
 note: "Only the abstract read. An afterglow at room temperature with a lifetime of about 2 s."
 uses:
   P9/02: "The slowest point of the scale, an afterglow of about two seconds."
+  P9/04: "An afterglow of about two seconds in a warm solid."

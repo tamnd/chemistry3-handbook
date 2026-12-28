@@ -37,7 +37,7 @@ Nếu bạn đề nghị phân tử này trong một kì thi, nó có qua đư�
 Trước hết hãy nói điều gì sẽ chứng tỏ là bạn sai. Nếu hai nguyên tử *không* liên kết với nhau thì chúng sẽ ở đâu? Chúng không chạy đi được, vì có ba chiếc cầu giữ lại. Với các liên kết bên dài 150 pm và các đỉnh hầu như không còn chỗ, chúng sẽ ở gần nhau *trong mọi trường hợp*. Khoảng cách ngắn là điều cả hai phía đều dự đoán. Vậy nó không phân định được.
 
 ::: figure fig:str-is-there {fig=o3-02-is-there-a-bond width=1}
-Hai ý kiến, vẽ thành mô hình của mật độ electron dọc theo đường nối hai nguyên tử bên trong. Các đường cong là bịa ra. Hai ý kiến đồng ý với nhau về khoảng cách, và khác nhau ở giữa.
+Hai ý kiến, vẽ thành mô hình của mật độ electron dọc theo đường nối hai nguyên tử bên trong. Các đường cong là do chúng tôi đặt ra. Hai ý kiến đồng ý với nhau về khoảng cách, và khác nhau ở giữa.
 :::
 
 Bạn còn có thể hỏi gì nữa? Bạn có thể tính chính phân tử ấy với hai electron của liên kết này *không* ghép đôi, để không có liên kết nào nối hai nguyên tử bên trong. Theo tính toán, trạng thái này nằm cao hơn 80 kcal/mol, tức là 335 kJ/mol [@wikipediapropellane2026]. Điều đó ủng hộ việc có một liên kết theo kiểu nào đó. Về độ bền của nó, các ước lượng đi từ 59 đến 65 kcal/mol, tức là 247 đến 272 kJ/mol, xuống đến không bền chút nào. Kéo rời hai nửa của ethane thì tốn 378 kJ/mol, tính từ các giá trị nhiệt ở @sec:str-which-first.

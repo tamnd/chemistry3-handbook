@@ -10,7 +10,7 @@ Bạn vẽ một vòng ba nguyên tử carbon, tức là bạn vẽ ba đường
 
 Bốn orbital của một nguyên tử carbon làm gì khi hai nguyên tử bên cạnh chỉ cách nhau một góc 60°? Nếu cả bốn như nhau, chúng sẽ mở ra 109,5° (@ex:mag-hybrid-angle). Chúng không bắt buộc phải như nhau. Một orbital có ít phần s hơn thì gần với orbital p thuần hơn, mà các orbital p mở ra 90°. Nhưng 90 đã là mức gần nhất mà hai orbital làm từ s và p trên một nguyên tử có thể đến với nhau. Sáu mươi thì ngoài tầm với.
 
-Vậy các orbital *không thể* chỉ vào các nguyên tử bên cạnh. Chúng chỉ chệch ra ngoài.
+Vậy các orbital *không thể* hướng vào các nguyên tử bên cạnh. Chúng hướng chệch ra phía ngoài.
 
 ::: figure fig:str-bent-bond {fig=o3-02-bent-bond width=1}
 Một liên kết thẳng và một liên kết cong, vẽ dưới dạng mô hình. Hai orbital của liên kết cong đi chệch khỏi đường nối hai nguyên tử và gặp nhau ở phía ngoài. Đám mây tô bóng là vùng dễ có electron của liên kết nhất.
@@ -25,12 +25,12 @@ Chúng ta tính được điều đó từ một góc chẳng liên quan gì đ�
 
 *Lời giải.* Với các liên kết nối với hydrogen, $\cos 114{,}5° = -0{,}415$, nên $w = 0{,}415/1{,}415 = 0{,}293$. Hai liên kết ấy dùng hết 0,586 của một orbital s duy nhất mà nguyên tử có. Còn lại cho hai orbital của vòng là 0,414, mỗi orbital 0,207. Khi đó $\cos\theta = -0{,}207/0{,}793 = -0{,}261$, và
 $$ \theta = 105°. $$
-Đường nối đến nguyên tử bên cạnh thì ở 60°. Vậy mỗi orbital chỉ chệch ra ngoài một nửa của hiệu, $(105° - 60°)/2 = 22{,}5°$.
+Đường nối đến nguyên tử bên cạnh thì ở 60°. Vậy mỗi orbital hướng chệch ra ngoài một nửa của hiệu, $(105° - 60°)/2 = 22{,}5°$.
 
 *Kiểm tra.* Một bài viết ghi 104° cho góc này [@wikipediacyclopropane2026]. Mô hình coi như các liên kết với hydrogen là thẳng.
 :::
 
-Hãy xem nguyên tử đã làm gì. Nó có một orbital s để chia, mà orbital s thì nằm thấp hơn orbital p. Trong vòng, đằng nào cũng chẳng có gì chỉ đúng hướng, nên dùng s ở đó là phí. Vì thế mỗi orbital của vòng được ít hơn một phần tư, còn hydrogen được nhiều hơn. Vòng thì cong đi, và các liên kết với hydrogen mở rộng ra.
+Hãy xem nguyên tử đã làm gì. Nó có một orbital s để chia, mà orbital s thì nằm thấp hơn orbital p. Trong vòng, đằng nào cũng chẳng có gì hướng đúng chỗ, nên dùng s ở đó là phí. Vì thế mỗi orbital của vòng được ít hơn một phần tư, còn hydrogen được nhiều hơn. Vòng thì cong đi, và các liên kết với hydrogen mở rộng ra.
 
 ::: figure fig:str-short-wide {fig=o3-02-short-bond-wide-angle width=1}
 Ba hình dạng đo được. Góc H−C−H của cyclopropane nằm gần ethene hơn là gần một mạch hở. Các hình dạng lấy từ những thí nghiệm được gom trong một cơ sở dữ liệu, và các con số của propane lấy từ hai bài viết [@wikipediacyclopropane2026; @wikipediabentbond2026].
@@ -52,7 +52,7 @@ Hãy giữ cho chính xác. Người ta thấy điều ấy ở những họ hà
 
 ## Bức tranh thứ hai {#sec:str-second-picture}
 
-Arthur Walsh vẽ chính cái vòng ấy theo một cách khác. Hãy cho mỗi nguyên tử carbon ba orbital thuộc loại mà ethene có, sp². Hai trong số đó giữ các nguyên tử hydrogen. Orbital thứ ba chỉ vào *giữa* vòng, và ở đó ba orbital như thế gặp nhau. Mỗi nguyên tử còn lại một orbital p. Nó nằm trong mặt phẳng của vòng và chạm vào các orbital bên cạnh theo kiểu kề hông, nửa giống một liên kết π. Hãy nhìn các dấu. Ở hai cạnh của tam giác, hai thuỳ chạm nhau có cùng dấu, còn ở cạnh thứ ba thì không. Bạn lật ngược orbital nào trong ba orbital ấy cũng vậy, vẫn còn một cạnh không hợp nhau.
+Arthur Walsh vẽ chính cái vòng ấy theo một cách khác. Hãy cho mỗi nguyên tử carbon ba orbital thuộc loại mà ethene có, sp². Hai trong số đó giữ các nguyên tử hydrogen. Orbital thứ ba hướng vào *giữa* vòng, và ở đó ba orbital như thế gặp nhau. Mỗi nguyên tử còn lại một orbital p. Nó nằm trong mặt phẳng của vòng và chạm vào các orbital bên cạnh theo kiểu kề hông, nửa giống một liên kết π. Hãy nhìn các dấu. Ở hai cạnh của tam giác, hai thuỳ chạm nhau có cùng dấu, còn ở cạnh thứ ba thì không. Bạn lật ngược orbital nào trong ba orbital ấy cũng vậy, vẫn còn một cạnh không hợp nhau.
 
 ::: figure fig:str-two-pictures {fig=o3-02-two-pictures-of-the-small-ring width=1}
 Hai bức tranh của một cái vòng. Bên trái là ba liên kết cong. Bên phải là ba orbital gặp nhau ở giữa và ba orbital p nằm dọc theo cạnh. Cả hai đều là mô hình.
@@ -92,4 +92,4 @@ Dành cho @chk:str-picture. Bốn sự thật và hai bức tranh. Một mũi t�
 3. Một hình vẽ cho thấy cyclopropane với các đường thẳng giữa các nguyên tử. Hình vẽ ấy có sai không?
 :::
 
-Nguyên tử của chúng ta đã bẻ các orbital đi 22 độ, và cái vòng vẫn giữ được. Có thể đi xa đến đâu? Phân tử tiếp theo có những nguyên tử carbon mà *cả bốn* liên kết đều chỉ về một phía.
+Nguyên tử của chúng ta đã bẻ các orbital đi 22 độ, và cái vòng vẫn giữ được. Có thể đi xa đến đâu? Phân tử tiếp theo có những nguyên tử carbon mà *cả bốn* liên kết đều hướng về một phía.

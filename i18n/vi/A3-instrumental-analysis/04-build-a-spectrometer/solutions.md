@@ -29,7 +29,7 @@ Các bề rộng dải phổ ở gần cặp vạch vàng là 0,9; 2,9 và 5,8 n
 :::
 
 ::: answer chk:grt-choose-a-slit
-Một phần mười của 60 nm là 6 nm, vậy hãy lấy 5 nm. Đo độ hấp thụ ở đỉnh. Rồi đo lại với 2 nm. Nếu hai giá trị khớp nhau trong phạm vi độ phân tán của các số đọc, hãy ở lại với 5 nm, vì nó cho nhiều ánh sáng gấp sáu lần so với 2 nm. Đỉnh chỉ mất 0,3 phần trăm.
+Một phần mười của 60 nm là 6 nm, vậy hãy lấy 5 nm. Đo độ hấp thụ ở đỉnh. Rồi đo lại với 2 nm. Nếu hai giá trị khớp nhau trong phạm vi độ phân tán của các số đọc, hãy giữ 5 nm, vì nó cho nhiều ánh sáng gấp sáu lần so với 2 nm. Đỉnh chỉ mất 0,3 phần trăm.
 :::
 
 ::: answer chk:grt-guest

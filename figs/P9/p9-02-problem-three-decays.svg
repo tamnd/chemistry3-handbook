@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.68pt" height="190.87pt" viewBox="0 0 376.68 190.87">
 <!-- figure p9-02-problem-three-decays from figs/P9/p9-02-graphs.py, function three; fig:jab-problem-decays -->
-<metadata id="m3-figure">{"name": "p9-02-problem-three-decays", "source": "figs/P9/p9-02-graphs.py", "function": "three", "labels": ["fig:jab-problem-decays"], "sha256": "ca29d38b0468b6ac3c500afd8740d0e547e66420952ea35100004ac9d6e080b6", "kind": "graph", "alt": "Three plots of counts against time. A on a plain scale: a curve that falls from 1000 to about 370 at 3.5 nanoseconds. B on a scale of powers of ten: first steep, then a flatter line. C on a scale of powers of ten: a line that bends and becomes flat at 20."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-problem-three-decays", "source": "figs/P9/p9-02-graphs.py", "function": "three", "labels": ["fig:jab-problem-decays"], "sha256": "e1949543b93a4ad9572f6a7f6eaa615d02a430a6aaadb096db2aa4762ba0001b", "kind": "graph", "alt": "Three plots of counts against time. A on a plain scale: a curve that falls from 1000 to about 370 at 3.5 nanoseconds. B on a scale of powers of ten: first steep, then a flatter line. C on a scale of powers of ten: a line that bends and becomes flat at 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

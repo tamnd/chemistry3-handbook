@@ -26,7 +26,7 @@ say:
     vi: "Trung bình nằm trong dải. Dải hẹp dần khi N tăng, nhưng càng về sau càng hẹp chậm."
   end:
     en: "All 100 results are in. The mean is 0.0678 percent, and the band is ten times narrower than for one result."
-    vi: "Đã có đủ 100 kết quả. Trung bình là 0.0678 phần trăm, và dải hẹp hơn mười lần so với khi chỉ có một kết quả."
+    vi: "Đã có đủ 100 kết quả. Trung bình là 0,0678 phần trăm, và dải hẹp hơn mười lần so với khi chỉ có một kết quả."
 # By hand for N = 4: 76 + 67 + 71 + 66 = 280 thousandths, so the mean is 0.070; the band is 0.003036/2 = 0.001518.
 checks:
   - in: {n: 4}

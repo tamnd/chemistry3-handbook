@@ -23,13 +23,13 @@ Two measured numbers go in, and two rate constants come out.
 :::
 
 ::: example ex:jab-quinine (The glow of tonic water)
-*The question.* Quinine is the bitter substance of tonic water. In dilute acid, with light of 347.5 nm, its yield is 0.546 and its lifetime 19.3 ns [@velapoldi1980]. How quickly does it shine, and how quickly does it lose?
+*The question.* Quinine is the bitter substance of tonic water. In dilute acid, with light of 347.5 nm, its yield is 0.546 and its lifetime 19.2 ns [@velapoldi1980]. How quickly does it shine, and how quickly does it lose?
 
 *Work.*
 
-$$ k_\mathrm{f} = \frac{0.546}{19.3 \times 10^{-9}\ \mathrm{s}} = 2.83 \times 10^{7}\ \mathrm{s^{-1}}, \qquad k_\mathrm{nr} = \frac{0.454}{19.3 \times 10^{-9}\ \mathrm{s}} = 2.35 \times 10^{7}\ \mathrm{s^{-1}} . $$
+$$ k_\mathrm{f} = \frac{0.546}{19.2 \times 10^{-9}\ \mathrm{s}} = 2.84 \times 10^{7}\ \mathrm{s^{-1}}, \qquad k_\mathrm{nr} = \frac{0.454}{19.2 \times 10^{-9}\ \mathrm{s}} = 2.36 \times 10^{7}\ \mathrm{s^{-1}} . $$
 
-*Look back.* The two are nearly the same, so about half the molecules should glow. They do. And how long would quinine live if it could only shine? Then $\tau$ would be $1/k_\mathrm{f} = 35.3$ ns.
+*Look back.* The two are nearly the same, so about half the molecules should glow. They do. And how long would quinine live if it could only shine? Then $\tau$ would be $1/k_\mathrm{f} = 35.2$ ns.
 :::
 
 This last time has a name. It is the *natural lifetime*, $\tau_\mathrm{n} = 1/k_\mathrm{f}$. No molecule in the glass lives that long in the mean, for the other ways are open too. It is the time that belongs to the light. The measured time is always shorter: $\tau = \Phi_\mathrm{f}\,\tau_\mathrm{n}$.
@@ -40,7 +40,7 @@ The table has five substances that glow. Everything up to the lifetime is measur
 
 | Molecule | Takes most at, gives most at, nm | $\varepsilon$, L/(mol cm) | $\Phi_\mathrm{f}$ | $\tau$, ns | $k_\mathrm{f}$, s⁻¹ | $k_\mathrm{nr}$, s⁻¹ |
 | --- | --- | --- | --- | --- | --- | --- |
-| Quinine in acid | 347.5, 450 | not used here | 0.546 | 19.3 | 2.83 × 10⁷ | 2.35 × 10⁷ |
+| Quinine in acid | 347.5, 450 | not used here | 0.546 | 19.2 | 2.84 × 10⁷ | 2.36 × 10⁷ |
 | EGFP | 488, 507 | 55,900 | 0.60 | 2.6 | 2.3 × 10⁸ | 1.5 × 10⁸ |
 | mTurquoise2 | 434, 474 | 30,000 | 0.93 | 4.0 | 2.3 × 10⁸ | 1.8 × 10⁷ |
 | mVenus | 515, 527 | 104,000 | 0.64 | 2.7 | 2.4 × 10⁸ | 1.3 × 10⁸ |
@@ -90,7 +90,7 @@ The five substances on a plane. To the right the light is quicker, and upward th
 
 One thing must be true before you use @eq:jab-natural, and it is easy to forget. Each photon that was taken must have brought its molecule to the state that glows. If half the molecules leave from S₂ in another way, the yield is halved, but the lifetime of S₁ does not notice it. Then $\Phi_\mathrm{f}/\tau$ is too small.
 
-There is a second trap. A yield and a lifetime often come from two different papers, with two different solutions. Then you divide a number about one glass by a number about another. The row of ruthenium may be such a case. Its yield belongs to water with air in it, and the page does not say whether air was in the water when the lifetime was measured. Quinine is a case too, and you will see it in the section after the next.
+There is a second trap. A yield and a lifetime often come from two different papers, with two different solutions. Then you divide a number about one glass by a number about another. The row of ruthenium may be such a case. Its yield belongs to water with air in it, and the page does not say whether air was in the water when the lifetime was measured. Quinine is a case too. The report has its yield for sulfuric acid of 0.5 mol/L, and one of its tables has the lifetime for an acid ten times weaker. Here it does little harm. Another table of the same report has both numbers for one acid with 1 mol/L of H⁺, 0.55 and 20.2 ns, and the two rate constants become smaller by only about a twentieth [@velapoldi1980]. In the section after the next you will see two lifetimes of quinine that do not fit together at all.
 
 ::: check chk:jab-which-dye
 @fig:jab-check-dyes has two dyes, A and B, with their bars for light and for loss.
