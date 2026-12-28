@@ -45,7 +45,7 @@ Hai lượt. Ở lượt đầu, một cốc để trần và một cốc đi ha
 
 **Đo.**
 
-1. Đọc ngay nhiệt độ của cả hai cốc. Đây là thời điểm không.
+1. Đọc ngay nhiệt độ của cả hai cốc. Đây là thời điểm 0.
 2. Cứ 5 phút lại đọc cả hai cốc, trong nửa giờ. Chỉ nhấc tờ giấy ra lúc đọc. Giữ nhiệt kế ở nửa chiều cao cho đến khi con số đứng yên.
 3. Đổ nước đi. Làm lại tất cả với một chiếc tất khô cho cốc thứ nhất, bây giờ là cốc C, và bốn chiếc tất khô cho cốc kia, bây giờ là cốc D.
 

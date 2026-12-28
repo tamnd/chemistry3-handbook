@@ -37,7 +37,7 @@ Bạn cần khoảng bốn mươi lăm phút cho hai lần chạy. Trong tám c�
 Hai lần chạy. Lần thứ nhất, toàn bộ nước ấm gặp toàn bộ nước lạnh một lần. Lần thứ hai, hai phần ấm và hai phần lạnh gặp nhau trong ba vòng.
 :::
 
-1. Để 400 g nước lạnh trong bình đong đứng ở phòng. Đọc nhiệt độ của nó.
+1. Cho 400 g nước lạnh vào bình đong và để yên trong phòng. Đọc nhiệt độ của nước.
 2. Cho lần chạy thứ nhất, ghi W lên một cốc hẹp và C lên một cốc rộng. Cho lần thứ hai, ghi W1 và W2 lên hai cốc hẹp, C1 và C2 lên hai cốc rộng. Còn một cốc hẹp và một cốc rộng để dự phòng.
 
 **Lần 1, gặp nhau một lần.**
@@ -79,11 +79,11 @@ Nhiệt độ cuối theo số phần nước. Với một phần thì bạn đ�
 
 Chia mỗi lượng nước thành ba phần thì bạn được 37,2 °C, chia thành mười thì được 40,6 °C (@fig:hxr-lab-portions-result). Một dòng chảy là nước chia thành vô số phần, nên dòng ngược chiều chính là trò chơi này khi chơi đến cùng. Chương 8 chơi nó với một tấm vải bẩn và nước sạch (@sec:eqs-shirts).
 
-Các con số của bạn sẽ thấp hơn. Cốc mất một ít nhiệt ra phòng, và năm phút thì chưa đủ cho phần mười cuối cùng. Điều nên còn lại là lần 2 thắng lần 1, chừng hai hay ba độ.
+Các con số của bạn sẽ thấp hơn. Cốc mất một ít nhiệt ra phòng, và năm phút thì chưa đủ cho phần mười cuối cùng. Nhưng lần 2 vẫn nên thắng lần 1, chừng hai hay ba độ.
 
 ## Không thành công? {#sec:hxr-lab-trouble}
 
-- *Lần 1 dừng ở rất xa dưới mức giữa.* Cốc hẹp đứng quá cao, và chỉ một phần thành cốc có nước ở cả hai bên. Hãy chọn các cốc sao cho hai mực nước cao bằng nhau.
+- *Lần 1 dừng ở thấp hơn mức giữa rất nhiều.* Cốc hẹp đứng quá cao, và chỉ một phần thành cốc có nước ở cả hai bên. Hãy chọn các cốc sao cho hai mực nước cao bằng nhau.
 - *Lần 2 không tốt hơn.* Hãy xem lại thứ tự. W2 phải gặp C1 trước, rồi mới gặp C2.
 - *Mọi thứ đều lạnh hơn trong bảng.* Căn phòng đã lấy một ít nhiệt. Hãy quấn một tờ giấy quanh các cốc rộng, và làm liền một mạch.
 - *Phần nước ấm thứ hai mát hơn phần thứ nhất.* Hãy ghi cả hai nhiệt độ, và dùng trung bình của chúng để tính mức giữa.

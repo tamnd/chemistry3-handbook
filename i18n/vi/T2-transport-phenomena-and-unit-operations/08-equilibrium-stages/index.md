@@ -12,7 +12,7 @@ Ba cách dùng cùng một lượng nước. Ở (a), toàn bộ nước đi qua
 
 Bạn vừa giặt một cái áo, và bây giờ phải giũ cho hết xà phòng. Bên cạnh bạn là một xô nước sạch. Bạn cho cái áo vào cả xô? Hay bạn chia nước ra ba cái chậu nhỏ và giũ ba lần?
 
-Ai giặt bằng tay thì phần nhiều biết câu trả lời. Ba lần giũ nhỏ hơn một lần giũ lớn. Với các số tròn của chúng tôi, sau một lần lớn còn một phần tư xà phòng, còn sau ba lần nhỏ thì còn một phần tám (@fig:eqs-opening-shirt-and-buckets). Nước thì vẫn bằng ấy.
+Ai giặt bằng tay thì phần nhiều biết câu trả lời. Giũ ba lần nhỏ thì sạch hơn giũ một lần lớn. Với các số tròn của chúng tôi, sau một lần lớn còn một phần tư xà phòng, còn sau ba lần nhỏ thì còn một phần tám (@fig:eqs-opening-shirt-and-buckets). Nước thì vẫn bằng ấy.
 
 Nhưng còn cách thứ ba, và nó chỉ để lại một phần bốn mươi. Cách này không cần nhiều nước hơn, cũng không cần nước nóng hơn. Nó cần một *thứ tự* tốt hơn. Thứ tự ấy là gì, và vì sao nó làm được nhiều thế?
 
@@ -33,7 +33,7 @@ Vậy ta cần một ý, và nó là một cái hộp (@fig:eqs-look-here-first)
 Học xong chương này, bạn có thể:
 
 - nói cái gì đi ra khỏi một bậc, và tính nó;
-- đọc và vẽ giản đồ trong đó hơi đứng theo chất lỏng;
+- đọc và vẽ giản đồ cho biết mỗi chất lỏng có hơi nào;
 - nối các bậc thành chuỗi, và tính xem bạn được gì, mất gì;
 - nói vì sao một phần sản phẩm phải quay về;
 - vẽ đường làm việc từ một phép cân bằng, và bước những bước đầu tiên trên giấy;

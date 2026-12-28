@@ -9,10 +9,10 @@ inputs:
     start: 92
 readout:
   - key: x
-    label: {en: "Benzene in the liquid, in percent", vi: "Benzen trong chất lỏng, tính bằng phần trăm"}
+    label: {en: "Benzene in the liquid, in percent", vi: "Benzene trong chất lỏng, tính bằng phần trăm"}
     digits: 1
   - key: y
-    label: {en: "Benzene in the vapour, in percent", vi: "Benzen trong hơi, tính bằng phần trăm"}
+    label: {en: "Benzene in the vapour, in percent", vi: "Benzene trong hơi, tính bằng phần trăm"}
     digits: 1
   - key: alpha
     label: {en: "Relative volatility", vi: "Độ bay hơi tương đối"}
@@ -20,13 +20,13 @@ readout:
 say:
   toluene:
     en: "Nearly all of the liquid is toluene, and still the vapour has more than twice as much benzene."
-    vi: "Chất lỏng gần như toàn là toluen, vậy mà trong hơi có nhiều benzen hơn gấp hai lần."
+    vi: "Chất lỏng gần như toàn là toluene, vậy mà trong hơi có nhiều benzene hơn gấp hai lần."
   middle:
     en: "Here the horizontal line is long, and the point lies far above the diagonal."
     vi: "Ở đây đoạn nằm ngang dài, và điểm nằm cao hơn nhiều so với đường chéo."
   benzene:
     en: "Nearly all of the liquid is benzene. The line gets short, and the point comes back to the diagonal."
-    vi: "Chất lỏng gần như toàn là benzen. Đoạn ngang ngắn lại, và điểm trở về gần đường chéo."
+    vi: "Chất lỏng gần như toàn là benzene. Đoạn ngang ngắn lại, và điểm trở về gần đường chéo."
 checks:
   - in: {t: 92}
     out: {x: 50.4006288805, y: 71.6924997458, alpha: 2.49236944342, say: middle}

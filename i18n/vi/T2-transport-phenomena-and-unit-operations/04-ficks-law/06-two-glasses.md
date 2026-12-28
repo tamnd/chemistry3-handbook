@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi {#sec:mfx-lab-question}
 
-Để nước sâu dưới miệng cốc thì có giữ được nước không? Theo @eq:mfx-film, cốc có mặt nước thấp hơn miệng cốc 1,5 cm mất gấp 4,7 lần cốc có mặt nước thấp hơn 7 cm. Nhưng mô hình nói rằng không khí trong cốc đứng yên. Có thật thế không? Hãy ghi lại hệ số mà bạn chờ đợi trước khi bắt đầu.
+Để nước sâu dưới miệng cốc thì có giữ được nước không? Theo @eq:mfx-film, cốc có mặt nước thấp hơn miệng cốc 1,5 cm mất gấp 4,7 lần cốc có mặt nước thấp hơn 7 cm. Nhưng mô hình nói rằng không khí trong cốc đứng yên. Có thật thế không? Hãy ghi lại hệ số mà bạn dự đoán trước khi bắt đầu.
 
 ::: lab lab:mfx-two-glasses (Nước ở sâu thì có mất chậm hơn không?) {kind=home kit=kitchen,measuring adult=true materials="water 300 mL, plastic-cup 2 pieces, paper 1 piece, pocket-scale 1 piece, measuring-jug 1 piece"}
 
@@ -62,7 +62,7 @@ Mô hình lấy 35 cm², 20 °C và độ ẩm 50 phần trăm. Trong không kh�
 
 ## Bạn sẽ thấy gì {#sec:mfx-lab-find}
 
-Cốc có mực nước cao mất nhiều hơn, và nhiều hơn rõ rệt. Về điều này, mô hình và lẽ thường cùng một ý. Nhưng hãy chờ một hệ số *nhỏ hơn* 4,7. Một lí do đã nằm sẵn trong bảng của mô hình. Trong năm ngày, mực nước cao hạ nửa xentimét, và màng của nó dày lên. Vì thế hệ số của mô hình là 4,5 trong ngày đầu và 4,0 cho cả năm ngày. Chúng tôi nghĩ ra thêm hai lí do mà mô hình bỏ qua.
+Cốc có mực nước cao mất nhiều hơn, và nhiều hơn rõ rệt. Về điều này, mô hình và lẽ thường cùng một ý. Nhưng hệ số của bạn có lẽ sẽ *nhỏ hơn* 4,7. Một lí do đã nằm sẵn trong bảng của mô hình. Trong năm ngày, mực nước cao hạ nửa xentimét, và màng của nó dày lên. Vì thế hệ số của mô hình là 4,5 trong ngày đầu và 4,0 cho cả năm ngày. Chúng tôi nghĩ ra thêm hai lí do mà mô hình bỏ qua.
 
 - *Màng không dừng ở miệng cốc.* Trên miệng cốc cũng có một ít không khí đứng yên. Nếu lớp này dày 1 cm thì các độ sâu không phải là 1,5 và 7 mà là 2,5 và 8 cm, và hệ số là 3,2.
 - *Không khí trong cốc không đứng yên.* Cốc có mực nước thấp có quãng đường dài, và một luồng khí chậm có thể giúp hơi nước ở đó. Theo @ex:mfx-draught, tốc độ chưa đến một milimét trong một giây đã đủ.

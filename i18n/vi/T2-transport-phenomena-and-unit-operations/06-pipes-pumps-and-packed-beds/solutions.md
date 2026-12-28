@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:a-pump-meets-a-pipe-two
 1. Cột áp còn một phần tư, còn công suất còn một phần tám.
-2. Một nửa tốc độ. Đường của ống đi qua số không và có cùng bình phương như định luật của bánh xe. Công suất còn một phần tám.
+2. Một nửa tốc độ. Đường của ống đi qua gốc toạ độ và cũng có bình phương như định luật của bánh xe. Công suất còn một phần tám.
 3. Cột áp phải là 12 m. Một bơm cho cột áp này ở $\dot V = \sqrt{20/0{,}08} = 15{,}8$ m³/h. Mắc song song, chúng cho 31,6 m³/h. Mắc nối tiếp, mỗi bơm chỉ phải cho 6 m, và điều này xảy ra ở 18,0 m³/h.
 :::
 
@@ -52,8 +52,8 @@ reviewed_by: ""
 
 ::: answer chk:when-the-bed-begins-to-float
 1. $\Delta p$ giữ nguyên, vì trọng lượng giữ nguyên. Tầng hạt cao lên, và các hạt nằm xa nhau hơn.
-2. $\Delta p$ tăng gấp đôi, vì trọng lượng trên mỗi mét vuông gấp đôi. $u_\mathrm{mf}$ giữ nguyên, vì nó thuộc về loại hạt.
-3. Cát mịn nhúc nhích trước, ở giữa những hạt thô còn nằm yên. Về sau nó tụ lại ở phía trên. Rửa ngược sắp tầng hạt theo cỡ.
+2. $\Delta p$ tăng gấp đôi, vì trọng lượng trên mỗi mét vuông gấp đôi. $u_\mathrm{mf}$ giữ nguyên, vì nó chỉ tuỳ vào loại hạt.
+3. Cát mịn nhúc nhích trước, ở giữa những hạt thô còn nằm yên. Về sau nó tụ lại ở phía trên. Mỗi lần rửa ngược, các hạt được xếp lại theo cỡ.
 :::
 
 ## Những bước đầu tiên
@@ -131,7 +131,7 @@ Quy tắc: *khi ống đòi nhiều cột áp thì mắc nối tiếp, còn khi 
 ::: solution exr:pum-dirty-filter
 - *(a)* $(1-\varepsilon)^2/\varepsilon^3$ đi từ 5,63 lên 8,78, tức là gấp 1,56 lần. Ở cùng áp suất, lưu lượng là $1/1{,}56$.
 - *(b)* $\Delta p = 150\times\dfrac{0{,}5^2}{0{,}5^3}\times\dfrac{1{,}0\times10^{-3}\times0{,}005}{(20\times10^{-6})^2}\times0{,}002 = 7{,}5$ kPa. Một mét cát sạch 1 mm lấy chưa đến 5 kPa.
-- *(c)* Cặn nằm ở trên mặt, và gần như toàn bộ áp suất mất ở đó. Ai lấy lớp da này đi thì có lại lưu lượng cũ.
+- *(c)* Cặn nằm ở trên mặt, và gần như toàn bộ áp suất mất ở đó. Lấy lớp vỏ mỏng này đi thì lưu lượng trở lại như cũ.
 :::
 
 ::: answer exr:pum-mixed-grains
@@ -205,7 +205,7 @@ Quy tắc: *khi ống đòi nhiều cột áp thì mắc nối tiếp, còn khi 
 :::
 
 ::: hint exr:pum-carry-sand-up
-Lấy tốc độ của Stokes chia cho $1 + 0{,}15\,\mathrm{Re}^{0{,}687}$. Bạn được một tốc độ mới, một Re mới và một số chia mới. Mỗi lần hãy lấy điểm giữa của tốc độ cũ và tốc độ mới, nếu không thì kết quả cứ nhảy qua nhảy lại.
+Lấy tốc độ của Stokes chia cho $1 + 0{,}15\,\mathrm{Re}^{0{,}687}$. Bạn được một tốc độ mới, một Re mới và một số chia mới. Mỗi lần hãy lấy trung bình của tốc độ cũ và tốc độ mới, nếu không thì kết quả cứ nhảy qua nhảy lại.
 :::
 
 ::: answer exr:pum-carry-sand-up
@@ -220,7 +220,7 @@ Lấy tốc độ của Stokes chia cho $1 + 0{,}15\,\mathrm{Re}^{0{,}687}$. B�
 :::
 
 ::: hint exr:pum-magic-device
-Phần nào của cột áp dính đến nước ở trong ống, và phần nào thì với chất lỏng nào, ống nào cũng có?
+Phần nào của cột áp liên quan đến nước ở trong ống, và phần nào thì với chất lỏng nào, ống nào cũng có?
 :::
 
 ::: answer exr:pum-magic-device
