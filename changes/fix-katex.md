@@ -1,0 +1,1 @@
+- Fixed: Five formulas of Q2 Chapter 8 and of the list of symbols of T2 have a form that the website can show.
