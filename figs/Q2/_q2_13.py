@@ -77,3 +77,44 @@ def moves(name="energies.csv", **want):
 def grid(functional="b3lyp", shape="a", turned=0):
     """The energy in hartree for each level of the grid."""
     return {int(r["level"]): float(r["energy_Eh"]) for r in moves(what="grid", functional=functional, shape=shape, turned=turned)}
+
+
+ALANINE = Path(os.environ["Q2_ALA"]) if "Q2_ALA" in os.environ else ROOT / "data" / "Q2" / "alanine-shapes" / "extract"
+HARTREE, CM, RT = 2625.4996, 0.01196266, 2.479
+# our number of a shape, its name in this book, and its name in the study of 2023
+SHAPES = (("4", "I", "I"), ("2", "IIa", "IIm"), ("1", "II", "II"), ("3", "III", "III"), ("8", "I′", "I'"), ("7", "III′ (1)", None), ("5", "III′ (2)", None), ("10", "far (1)", None), ("9", "far (2)", None))
+FAMILIES = ("I", "II, IIa", "III", "I′", "III′", "far")
+
+
+def alanine(name):
+    with open(ALANINE / f"{name}.csv", newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def above(key, table="energies"):
+    """The energy of each shape above shape I in kJ/mol, by one column of hartrees."""
+    e = {r["shape"]: float(r[key]) for r in alanine(table)}
+    return {n: HARTREE * (e[n] - e["4"]) for n, _, _ in SHAPES}
+
+
+def gibbs(key):
+    """The same with the correction to 298 K that GFN2-xTB gives."""
+    e, small, warm = above(key), above("GFN2_Eh", "cheap"), above("GFN2_G298_Eh", "cheap")
+    return {n: e[n] + warm[n] - small[n] for n in e}
+
+
+def family(n):
+    return {"4": "I", "2": "II, IIa", "1": "II, IIa", "3": "III", "8": "I′", "7": "III′", "5": "III′", "10": "far", "9": "far"}[n]
+
+
+def shares(energies):
+    """The share of each family at 298 K, from pairs of a family and an energy in kJ/mol."""
+    w = dict.fromkeys(FAMILIES, 0.0)
+    for name, e in energies:
+        w[name] += math.exp(-e / RT)
+    return {k: v / sum(w.values()) for k, v in w.items()}
+
+
+def study_shares():
+    of = {"I": "I", "IIm": "II, IIa", "II": "II, IIa", "IIIm": "III", "I'": "I′", "I'm": "I′", "III'": "III′", "III'm": "III′"}
+    return shares((of.get(r["shape"], "far"), CM * float(r["G298_cm1"])) for r in alanine("study") if r["G298_cm1"])
