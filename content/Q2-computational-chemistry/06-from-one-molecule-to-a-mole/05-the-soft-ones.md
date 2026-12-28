@@ -103,9 +103,11 @@ Go back to the first picture. The odd row is ethane: our sum gives 228.41, and t
 Our sum for ethane minus the table [@cccbdb2022], with three ways to treat one wave. The constants of turning and the bands are measured, and the levels come from the measured barrier [@cccbdbrotation2022].
 :::
 
+The last bar is a better hit than we have earned. The table gives its own value with an uncertainty of 0.10. And our 6.92 needs one more number: the constant for two ends that turn against each other. We took 10.7 cm⁻¹, from the places of the hydrogen atoms. There is a second way to it. Each end has half of the moment of inertia of the whole, and two ends that turn against each other count as half of one end. So the constant is four times the 2.5197 cm⁻¹ of the long axis, and that is 10.08. With 10.08 the levels give 7.14, and the misfit is $+0.20$. *Believe that the twist takes away most of the 0.75. Do not believe the 0.02.*
+
 Look at the bar in the middle. The mixing rule hardly helps. At 289 cm⁻¹ the spring has the weight 0.986, so the rule leaves the wave as it is. It was made against waves that are too soft to believe. It knows nothing of hills. *What repaired ethane was a better question about the molecule, and not a rule.*
 
-(We must add a warning about the 229.16. It is no reading of an instrument. Somebody made it from spectra with sums over levels, as we did, and probably with the same barrier. We did not open that work. So the last bar shows that the twist explains the row, and it does not prove the barrier.)
+(We must add a warning about the 229.16. It is no reading of an instrument. The page names one book for it, a collection of tables of 1989, and it names the same book for the barrier [@cccbdb2022]. So somebody most likely made it from sums over levels, as we did, and with the same barrier. We did not open that book. So the last bar shows that the twist explains the row, and it does not prove the barrier.)
 
 So much trouble for 0.2 kJ/mol! Why care? Because ethane is the smallest case. Take butane, $\ce{C4H10}$. It has three twists, and its middle bond has a new trick: the molecule can rest in three shapes, one straight and two bent. A program that computes one shape does not know the others. Chapter 7 finds what they add, $\qty{7.87}{J/(mol K)}$ (@ex:cnf-entropy). That is ten times the misfit of ethane, and 2.3 kJ/mol in $TS$. No rule for soft waves can find it.
 

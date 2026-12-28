@@ -174,7 +174,7 @@ $$ \Delta G(\qty{1}{mol/L}) = [G_C + 7.96] - [G_A + 7.96] - [G_B + 7.96] = \Delt
 
 *(b)* Both molecules must climb to the same height, where the atoms are free. $\ce{D2}$ starts lower, by $26.3 - 18.6 = \qty{7.7}{kJ/mol}$. So its bond needs more.
 
-*(c)* The three molecules have the same curve, so $\Delta E = 0$. For HD, $1/\mu = 1/1.00783 + 1/2.01410$, and the wave is 3812.1 cm⁻¹ with 22.80 kJ/mol. Then $\Delta E_0 = 2\times22.80 - 26.33 - 18.62 = \qty{0.66}{kJ/mol}$, with two decimals in each part.
+*(c)* The three molecules have the same curve, so $\Delta E = 0$. For HD, $1/\mu = 1/1.00783 + 1/2.01410$, and the wave is 3812.1 cm⁻¹ with 22.801 kJ/mol. Then $\Delta E_0 = 2\times22.801 - 26.325 - 18.622 = \qty{0.655}{kJ/mol}$, or 0.66. The answer is a small rest of three large numbers, so each of them needs three decimals here.
 
 *(d)* It needs the masses. The curvatures come from the electrons, and the electrons do not notice the mass of the nuclei in this model (@sec:ens-curvature).
 
@@ -258,7 +258,7 @@ At 500 K the two errors give zero together: $\delta E - T\,\delta S = 0$.
 :::
 
 ::: answer exr:ens-methods-paragraph
-*(a)* The waves come from another method than the structure. *(c)* By 7.9 kJ/mol, or 1.9 kcal/mol.
+*(a)* The waves come from another method than the structure. *(c)* By 7.96 kJ/mol, or 1.9 kcal/mol.
 :::
 
 ::: hint exr:ens-methods-paragraph

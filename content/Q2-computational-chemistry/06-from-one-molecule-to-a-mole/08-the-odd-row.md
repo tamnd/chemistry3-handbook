@@ -50,7 +50,7 @@ Do not read on before your points are in the graph.
 | $\ce{CO2}$ | 156.05 | 54.72 | 3.01 | 213.79 | 0.00 |
 | ethane | 151.30 | 68.18 | 8.93 | 228.41 | −0.75 |
 
-Your last digit may differ by one or two. With 6.92 for the twist ethane has 229.14, and the misfit is $-0.02$. With the free turn it is $+5.1$, and with the mixing rule $-0.73$.
+Your last digit may differ by one or two. With 6.92 for the twist ethane has 229.14, and the misfit is $-0.02$. That is closer than the inputs allow (@sec:ens-the-row). With the free turn it is $+5.1$, and with the mixing rule $-0.73$.
 
 The answer to step 6 is the heart of this lab. The size of the numbers does not tell you which one is right. But you know that the hill between two valleys is 12.25 kJ/mol high, five times $RT$. So the group cannot turn freely, and 12.09 is out. You also know that the curve has a top, so the spring is not right either. *You chose with a fact about ethane and not with a rule for low waves.*
 
