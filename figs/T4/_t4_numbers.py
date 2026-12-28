@@ -1,6 +1,6 @@
 """The shared numbers of T4 (docs/plan/volumes/T4.md, section 3.2). A chapter takes its numbers from this file. What can be
-computed is computed here, and an `assert` compares it with the plan. Gases are ideal gases. For reforming and shift the heat
-capacities follow the temperature, for the other reactions they stay at their value at 25 °C. So every curve from here is a
+computed is computed here, and an `assert` compares it with the plan. Gases are ideal gases. For reforming, shift and the
+cracking of ethane the heat capacities follow the temperature, for the other reactions they stay at their value at 25 °C. So every curve from here is a
 model, and the page says so.
 """
 
@@ -44,9 +44,12 @@ def turning(name):
 
 # The heat capacity in J/(K mol) is A + B t + C t² + D t³ + E/t² with t = T/1000 K (NIST Chemistry WebBook, read on 2026-12-28): (up to
 # this temperature in K, A, B, C, D, E). The row of steam begins at 500 K and is used from 25 °C on, where it gives 33.6 J/(K mol).
+# For ethane the WebBook has a table and no formula: its row is our fit to the 14 values from 298.15 to 1500 K, good to 0.15 J/(K mol).
 WARM = {"H2": ((1000, 33.066178, -11.363417, 11.432816, -2.772874, -0.158558), (2500, 18.563083, 12.257357, -2.859786, 0.268238, 1.977990)),
         "CO": ((1300, 25.56759, 6.096130, 4.054656, -2.671301, 0.131021),), "CO2": ((1200, 24.99735, 55.18696, -33.69137, 7.948387, -0.136638), (6000, 58.16639, 2.720074,
-        -0.492289, 0.038844, -6.447293)), "CH4": ((1300, -0.703029, 108.4773, -42.52157, 5.862788, 0.678565),), "H2O": ((1700, 30.09200, 6.832514, 6.793435, -2.534480, 0.082139),)}
+        -0.492289, 0.038844, -6.447293)), "CH4": ((1300, -0.703029, 108.4773, -42.52157, 5.862788, 0.678565),), "H2O": ((1700, 30.09200, 6.832514, 6.793435, -2.534480, 0.082139),),
+        "C2H4": ((1200, -6.387880, 184.4019, -112.9718, 28.49593, 0.315540), (6000, 106.5104, 13.73260, -2.628481, 0.174595, -26.14469)),
+        "C2H6": ((1500, -6.366589, 212.168091, -103.069262, 19.500175, 0.374805),)}
 
 
 def warmed(gas, kelvin):
@@ -203,10 +206,12 @@ def methanol(celsius, bar, carbon="CO"):
     return root(lambda x: x * x * (4 - 2 * x) ** 2 - k * (1 - x) * (3 - 3 * x) ** 3, 0, 1)
 
 
-for celsius, row in {700: (0.35, 0.40, 0.44), 800: (0.67, 0.72, 0.75), 850: (0.80, 0.83, 0.85), 900: (0.88, 0.90, 0.92)}.items():
+for celsius, row in {700: (0.31, 0.35, 0.39), 800: (0.59, 0.65, 0.68), 850: (0.73, 0.77, 0.80), 900: (0.83, 0.86, 0.88)}.items():
     assert all(abs(ethane(celsius, steam=s) - x) < 0.0051 for s, x in zip((0, 0.5, 1), row, strict=True)), (celsius, [ethane(celsius, steam=s) for s in (0, 0.5, 1)])
 for celsius, bar, x, y in ((200, 50, 0.80, 0.33), (250, 50, 0.52, 0.21), (250, 100, 0.71, 0.32), (300, 50, 0.19, 0.13), (350, 300, 0.49, 0.32)):
     assert abs(methanol(celsius, bar) - x) < 0.0051 and abs(methanol(celsius, bar, "CO2") - y) < 0.0051, (celsius, bar)
+
+assert round(constant("ethene", 850), 2) == 2.24 and round(root(lambda t: constant("ethene", t) - 1, 600, 1000)) == 794 and round(reaction_heat("ethene", 850), 1) == 143.9
 
 # ------------------------------------------------------------------------------------------ table I, real plants (plan, table I; the writer opens each source)
 PLANTS = {"ammonia GJ/t": (27, 36), "ethene t CO2/t": (1.0, 1.6), "caustic soda kWh/t": 2500}

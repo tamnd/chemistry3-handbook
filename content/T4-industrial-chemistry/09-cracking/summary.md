@@ -11,7 +11,7 @@ The chapter in five pictures: start, chain, stop, sort, and back to the fire.
 - *The weakest bond goes first.* In ethane it is the one between the two carbon atoms (@sec:crk-weak-bond).
 - *Then a chain does the work.* Each turn uses one ethane and gives one ethene and one hydrogen (@sec:crk-chain).
 - *Break beside, not at.* A radical cuts the bond one place away from its single electron (@sec:crk-cut-beside).
-- *It has to be hot, or it cannot go far.* The reaction turns at about 862 °C (@ex:crk-where-it-turns).
+- *It has to be hot, or it cannot go far.* The reaction turns at about 800 °C (@ex:crk-where-it-turns).
 - *It has to be thin.* One molecule becomes two, so a low pressure and steam help (@sec:crk-thin).
 - *Ethene is a station.* At the end of the line are soot and hydrogen (@sec:crk-end-of-the-line).
 - *Hot, and short.* At 850 °C the half-life of ethane is hundredths of a second in our model (@sec:crk-clock).

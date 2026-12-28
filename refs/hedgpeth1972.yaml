@@ -1,0 +1,15 @@
+key: hedgpeth1972
+type: article
+authors: ["Joe Hedgpeth", "Howard M. Goodman", "Herbert W. Boyer"]
+title: "DNA nucleotide sequence restricted by the RI endonuclease"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "69"
+number: "11"
+year: 1972
+pages: "3448-3452"
+doi: 10.1073/pnas.69.11.3448
+accessed: 2026-12-28
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/11: "The word and its four free letters AATT."

@@ -1,0 +1,12 @@
+key: hansard1960
+type: web
+authors: [House of Commons]
+title: "Synthetic Detergents (Committee's Report), 22 March 1960"
+publisher: "Hansard, volume 620"
+year: 1960
+url: "https://api.parliament.uk/historic-hansard/commons/1960/mar/22/synthetic-detergents-committees-report"
+accessed: 2026-12-28
+open: true
+note: "Column 230."
+uses:
+  T3/08: "Trials with a new detergent material: encouraging, and not yet certain."
