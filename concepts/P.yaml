@@ -2055,7 +2055,7 @@
     vi: áp suất Laplace
   forms:
     en: [Laplace pressures]
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/01-who-pays-for-the-curve
   prerequisites: [surface-tension]
 - id: minimal-surface
   term:
@@ -2063,25 +2063,25 @@
     vi: mặt cực tiểu
   forms:
     en: [minimal surfaces]
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/02-two-radii
   prerequisites: [surface-energy, laplace-pressure]
 - id: kelvin-equation
   term:
     en: Kelvin equation
     vi: phương trình Kelvin
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/03-small-drops-dry-first
   prerequisites: [laplace-pressure, chemical-potential, vapour-pressure]
 - id: ostwald-ripening
   term:
     en: Ostwald ripening
     vi: sự chín Ostwald
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/04-small-die-big-grow
   prerequisites: [kelvin-equation]
 - id: nucleation
   term:
     en: nucleation
     vi: sự tạo mầm
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/05-how-a-cloud-begins
   prerequisites: [surface-energy, gibbs-energy]
 - id: critical-nucleus
   term:
@@ -2089,13 +2089,13 @@
     vi: mầm tới hạn
   forms:
     en: [critical nuclei]
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/05-how-a-cloud-begins
   prerequisites: [nucleation, kelvin-equation]
 - id: gibbs-thomson-effect
   term:
     en: Gibbs-Thomson effect
     vi: hiệu ứng Gibbs-Thomson
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/06-small-crystals-melt-early
   prerequisites: [kelvin-equation]
 - id: young-equation
   term:

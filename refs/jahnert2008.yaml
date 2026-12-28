@@ -1,0 +1,16 @@
+key: jahnert2008
+type: article
+authors: [S. Jähnert, F. Vaca Chávez, G. E. Schaumann, A. Schreiber, M. Schönhoff, G. H. Findenegg]
+title: "Melting and freezing of water in cylindrical silica nanopores"
+journal: Physical Chemistry Chemical Physics
+volume: 10
+number: 39
+pages: "6039-6051"
+year: 2008
+doi: 10.1039/b809438c
+url: https://www.uni-muenster.de/imperia/md/content/physikalische_chemie/schoenhoff/pccp_08_mcm.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in the copy of the authors. Table of pore widths and of the temperatures of melting and freezing; the line with C = 52.4 K nm and a layer of 0.60 nm at the wall that does not freeze; the tension of 31.7 mJ/m² between ice and water. Single numbers only."
+uses:
+  P8/02: "Four melting points of ice in narrow holes, the line through them, and the energy between ice and water."
