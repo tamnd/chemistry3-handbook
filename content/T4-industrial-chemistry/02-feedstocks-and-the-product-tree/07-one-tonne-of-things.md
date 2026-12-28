@@ -26,7 +26,7 @@ The lab takes about half an hour. Take ten things from this list, no others: a d
 
 1. **Guess first.** On how many of the seven carriers do your ten things hang? Write down a number.
 2. **Copy the words.** Write down for each thing the word on the label that says what it is made of: PET, PE, PP, PVC, cotton, wool, polyester, nylon, acrylic, polyurethane.
-3. **Find the branch.** Look for each word in the trees of @sec:fed-tree-of-ethene and @sec:fed-two-more-trees. Write the trunk beside it.
+3. **Find the branch.** Look for each word in @fig:fed-seven-carriers and in the trees of @sec:fed-tree-of-ethene and @sec:fed-two-more-trees. Write the trunk beside it.
 4. **Go to the root.** Write one or two of the ten raw materials beside each trunk (@fig:fed-ten-raw-materials).
 5. **Count.** How many different trunks do you have? How many things did not hang on any trunk?
 
