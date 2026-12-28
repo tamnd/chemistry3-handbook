@@ -7,7 +7,7 @@ If nothing else is said, use water at 25 °C: $\gamma = \qty{72.0}{mN/m}$, densi
 ## First steps {#sec:crv-first-steps}
 
 ::: exercise exr:crv-five-balls {level=1 kind=computation}
-Find the extra pressure inside each of these: a drop of water with a radius of 1.0 mm; a drop of fog with 5 µm; a soap bubble in air with 2.0 cm; a bubble of air *in water* with 0.10 mm; a soap bubble in air with 50 µm. Count the faces first. Which two have the same number of faces, although both are called bubbles or both are called drops?
+Find the extra pressure inside each of these: a drop of water with a radius of 1.0 mm; a drop of fog with 5 µm; a soap bubble in air with 2.0 cm; a bubble of air *in water* with 0.10 mm; a soap bubble in air with 50 µm. Count the faces first. Which two have the same number of faces, although one is called a bubble and the other a drop?
 :::
 
 ::: exercise exr:crv-hollow-side {level=1 kind=derivation}
