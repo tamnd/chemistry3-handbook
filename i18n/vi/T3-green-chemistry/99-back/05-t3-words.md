@@ -36,7 +36,7 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và chỗ giải thích từ
 | hướng dẫn chọn dung môi | một danh sách xếp loại các dung môi, do ai đó viết cho một mục đích nào đó | @def:svt-solvent-guide | solvent guide |
 | tác nhân dùng theo tỉ lệ mol | một chất bị dùng hết, bao nhiêu mol cho mỗi mol sản phẩm | @def:cbr-stoichiometric-reagent | stoichiometric reagent |
 | lượng xúc tác | bao nhiêu chất xúc tác đi vào cho nguyên liệu đầu | @def:cbr-catalyst-loading | catalyst loading |
-| năng lượng cho một kilôgam sản phẩm | toàn bộ nhiệt và điện mà một kilôgam sản phẩm đã dùng | @def:nrj-process-energy | energy for one kilogram |
+| năng lượng cho một kilôgam sản phẩm | toàn bộ nhiệt và điện mà một kilôgam sản phẩm đã dùng | @def:nrj-process-energy | energy for one kilôgam |
 
 ## Carbon và thời gian {#sec:t3-words-carbon}
 
