@@ -54,6 +54,6 @@ The three wrong lines are heptane, butan-1-ol and oct-1-ene.
 
 *Butan-1-ol* is the hard one. It is off by only 1.8 kJ/mol. You find it because the other alcohols go up in such even steps, about 0.6 for each carbon atom. In a graph of all twenty lines nobody would see it.
 
-*Did you mark acetone?* Many alcohols and ketones are close to each other, and acetone starts its series with a larger step than the others. It is right. A line may be a little odd and still be true.
+*Did you mark acetone?* Many alcohols and ketones are close to each other, and the sheet has no ketone with four carbon atoms, so the series of acetone has a gap after its first line. Acetone is right. A line may be a little odd and still be true.
 
 *What the detective cannot do.* You found slips that break a pattern. A line whose error follows the pattern stays hidden. For such a line only the old paper helps (@sec:err-one-line).

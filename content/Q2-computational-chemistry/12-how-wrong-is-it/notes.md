@@ -15,7 +15,7 @@ The three reference energies in @sec:err-three-ways are from the set W4-11 [@kar
 ## History
 
 ::: note {for=history}
-The idea to break a molecule on paper into small pieces with equal bonds was published in 1970 by Hehre, Ditchfield, Radom and Pople [@hehre1970]. We read only its title and what others say about it [@wikipediaisodesmic2026]. It came from need. The computers of that time could treat a small molecule only with a poor method, and energies to atoms were useless. With equal bonds on both sides the same poor method gave heats that a chemist could use.
+The idea to break a molecule on paper into small pieces with equal bonds was published in 1970 by Hehre, Ditchfield, Radom and Pople [@hehre1970]. We read only its title and what others say about it [@wikipediaisodesmic2026]. As we understand it, the idea came from need. The computers of that time could treat a small molecule only with a poor method, and energies to atoms were useless. With equal bonds on both sides the same poor method gave heats that a chemist could use.
 :::
 
 ## For teachers
