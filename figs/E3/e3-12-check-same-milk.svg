@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure e3-12-check-same-milk from figs/E3/e3-12-check-same-milk.py, function check_same_milk; fig:mbc-check-milk -->
-<metadata id="m3-figure">{"name": "e3-12-check-same-milk", "source": "figs/E3/e3-12-check-same-milk.py", "function": "check_same_milk", "labels": ["fig:mbc-check-milk"], "sha256": "758193f4b05a3ab12658338614b9aba81cbbc8626ad8fdd6d129864076f50780", "kind": "drawing", "alt": "From one bottle of milk three arrows lead to three foods. The first is a jar with a white jelly. The second is a wedge of cheese without holes. The third is a wedge of cheese with four holes."}</metadata>
+<metadata id="m3-figure">{"name": "e3-12-check-same-milk", "source": "figs/E3/e3-12-check-same-milk.py", "function": "check_same_milk", "labels": ["fig:mbc-check-milk"], "sha256": "4dc8c78cc89bb9ee4a439116fc6e6d13c475c7b6e2b2f1497060d6dacded254b", "kind": "drawing", "alt": "From one bottle of milk three arrows lead to three foods. The first is a jar with a white jelly. The second is a wedge of cheese without holes. The third is a wedge of cheese with four holes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

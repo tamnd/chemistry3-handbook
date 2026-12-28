@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.45pt" height="219.67pt" viewBox="0 0 370.45 219.67">
 <!-- figure e3-12-buffer-of-milk from figs/E3/e3-12-buffer-of-milk.py, function buffer_of_milk; fig:mbc-buffer -->
-<metadata id="m3-figure">{"name": "e3-12-buffer-of-milk", "source": "figs/E3/e3-12-buffer-of-milk.py", "function": "buffer_of_milk", "labels": ["fig:mbc-buffer"], "sha256": "ec1e68801f90355efe32cbbc3762d6c837bdb64b404bbe1f3ed20686ea41628d", "kind": "graph", "alt": "Two curves against the lactic acid from 0 to 14 grams in a litre. In pure water the pH falls at once from 7 to about 3 and then slowly to 2.4 at 10 grams. In milk it falls slowly from 6.6 and is 4.5 at 10 grams. An arrow between the two at 10 grams shows what milk holds up."}</metadata>
+<metadata id="m3-figure">{"name": "e3-12-buffer-of-milk", "source": "figs/E3/e3-12-buffer-of-milk.py", "function": "buffer_of_milk", "labels": ["fig:mbc-buffer"], "sha256": "7bc635dc5dc039bece1c9df4b1869d7f05f4def02b6719c6274e6580791045f1", "kind": "graph", "alt": "Two curves against the lactic acid from 0 to 14 grams in a litre. In pure water the pH falls at once from 7 to about 3 and then slowly to 2.4 at 10 grams. In milk it falls slowly from 6.6 and is 4.5 at 10 grams. An arrow between the two at 10 grams shows what milk holds up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

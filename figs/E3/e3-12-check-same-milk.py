@@ -5,7 +5,6 @@ from _e3_12 import (
     FULL,
     GREY,
     INK,
-    arrow,
     figure,
     jar,
     page,

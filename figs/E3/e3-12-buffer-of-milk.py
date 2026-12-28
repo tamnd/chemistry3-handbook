@@ -6,7 +6,6 @@ from _e3_12 import (
     GREY,
     PKA_LACTIC,
     WATER,
-    arrow,
     dot,
     figure,
     graph,
