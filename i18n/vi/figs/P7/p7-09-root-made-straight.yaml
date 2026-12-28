@@ -1,0 +1,4 @@
+"time, s": "thời gian, s"
+"current density, µA/cm$^2$": "mật độ dòng điện, µA/cm$^2$"
+"$1/\\sqrt{t}$, with $t$ in s": "$1/\\sqrt{t}$, với $t$ tính bằng s"
+"Two graphs of the same current density. Left: against the time from 0 to 100 seconds, a curve that falls quickly and then slowly. Right: against one over the root of the time from 0 to 1, a straight line through zero up to 144. The same six times, 1, 2, 4, 9, 25 and 100 seconds, are marked in both.": "Hai đồ thị của cùng một mật độ dòng điện. Bên trái: theo thời gian từ 0 đến 100 giây, một đường cong giảm nhanh rồi giảm chậm. Bên phải: theo một chia căn bậc hai của thời gian, từ 0 đến 1, một đường thẳng qua không lên đến 144. Cùng sáu thời điểm 1, 2, 4, 9, 25 và 100 giây được đánh dấu ở cả hai đồ thị."

@@ -107,7 +107,7 @@ Hãy làm cả ba cạnh của khối lập phương ngắn đi một phần mư
 $$ \qty{1.235}{}\times\qty{300}{K} = \qty{370}{K}. $$
 P3 có một quy tắc cho việc này, @eq:acc-adiabat-tv. Với các nguyên tử riêng lẻ, $\gamma - 1 = \tfrac23$. Thể tích bằng $0{,}9^3 = 0{,}729$ thể tích cũ, và $0{,}729^{-2/3} = 1{,}235$. Đúng là con số ấy.
 
-*Nhìn lại.* Cái bơm xe đạp nóng lên khi bơm. Bây giờ bạn biết điều gì xảy ra ở bên trong: không ai cố ý bị đập mạnh hơn. Các chỗ ngồi đi lên, và mọi người vẫn ngồi yên trên đó.
+*Nhìn lại.* Cái bơm xe đạp nóng lên khi bơm. Bây giờ bạn biết điều gì xảy ra ở bên trong: không ai cố ý đập ai mạnh hơn. Các chỗ ngồi đi lên, và mọi người vẫn ngồi yên trên đó.
 :::
 
 ## Tấm bản đồ {#sec:prt-map}

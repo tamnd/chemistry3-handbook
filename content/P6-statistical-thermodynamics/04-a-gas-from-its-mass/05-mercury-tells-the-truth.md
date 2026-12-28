@@ -10,7 +10,7 @@ We ask for the entropy of liquid mercury at −38.88 °C. This is its melting po
 
 *The road up* uses a heater only. Somebody cools solid mercury to 3 K and measures its heat capacity on the way up. The area under $C/T$ gives the entropy of the solid at the melting point. Then the metal melts and takes in the heat of melting. This is the road of P3 (@def:low-standard-entropy).
 
-*The road down* starts in the vapour, above the boiling point. There the formula gives the entropy of the gas. Then the vapour becomes liquid, and the entropy falls by the heat divided by the temperature. Then the liquid cools to the melting point, and the entropy falls once more.
+*The road down* starts in the vapour, at the boiling point. There the formula gives the entropy of the gas. Then the vapour becomes liquid, and the entropy falls by the heat divided by the temperature. Then the liquid cools to the melting point, and the entropy falls once more.
 
 ::: figure fig:mon-two-roads {fig=p6-04-two-roads-to-mercury width=1}
 Two roads to the same liquid. From below: heats of the solid, and the heat of melting. From above: the formula for the vapour, the heat of vaporization, and the cooling of the liquid.
@@ -22,7 +22,7 @@ One step needs care, or the test is empty. From where do you know the heat of va
 
 ::: example ex:mon-mercury (The road down)
 *The gas.* Mercury boils at $\qty{629.73}{K}$ under one atmosphere. An atom has 200.59 u. With @eq:mon-wavelength $\Lambda = \qty{4.91}{pm}$, and
-$$ S_\mathrm{gas} = \qty{8.3145}{J/(mol.K)}\times\left(\ln(7.24\times10^{8}) + 2.5\right) = \qty{190.4}{J/(mol.K)}. $$
+$$ S_\text{gas} = \qty{8.3145}{J/(mol.K)}\times\left(\ln(\qty{7.24}{}\times10^{8}) + \qty{2.5}{}\right) = \qty{190.4}{J/(mol.K)}. $$
 
 *The jump.* Near the boiling point the vapour pressure grows by 13.68 mmHg for each kelvin. For an ideal vapour the entropy of vaporization is
 $$ \frac{\Delta H}{T} = \frac{RT}{p}\,\frac{\mathrm{d}p}{\mathrm{d}T} = \qty{8.3145}{J/(mol.K)}\times\frac{\qty{629.73}{K}}{\qty{760}{mmHg}}\times\qty{13.68}{mmHg/K} = \qty{94.2}{J/(mol.K)}. $$

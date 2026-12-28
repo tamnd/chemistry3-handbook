@@ -1,0 +1,8 @@
+"thickness of the coat in mm": "bề dày lớp áo, mm"
+"heat from 1 m of wire in W": "nhiệt ra từ 1 m dây, W"
+"most heat at 3 mm: 4.2 W": "nhiều nhiệt nhất ở 3 mm: 4,2 W"
+"bare wire: 2.5 W": "dây trần: 2,5 W"
+"bare": "trần"
+"coat": "có áo"
+"computed": "tính ra"
+"A curve of the heat from one metre of a thin wire. With no coat it is 2.5 watts. It rises to 4.2 watts at a coat of 3 millimetres and then falls slowly. A dashed line marks the value of the bare wire.": "Đường cong của nhiệt đi ra từ một mét dây mảnh. Khi không có lớp áo là 2,5 oát. Nó tăng đến 4,2 oát ở lớp áo 3 milimét rồi giảm chậm. Đường gạch đánh dấu giá trị của sợi dây trần."

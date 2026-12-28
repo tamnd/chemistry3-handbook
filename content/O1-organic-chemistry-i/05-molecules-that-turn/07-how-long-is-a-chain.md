@@ -10,7 +10,7 @@ The model of decane in the book is a straight zigzag. In @ex:trn-decane-straight
 
 One pipe cleaner can answer this, if chance bends it. Write down your guess before you start. The stretched chain of this lab measures 14.7 cm from end to end. The mean of ten chains that chance has bent is ______ cm.
 
-::: lab lab:trn-wire-chain (A chain bent by chance) {kind=home kit=models,pharmacy adult=true materials="pipe-cleaner 2 pieces, safety-glasses 2 pieces"}
+::: lab lab:trn-wire-chain (A chain bent by chance) {kind=home kit=models,pharmacy adult=true materials="pipe-cleaner 2 pieces, safety-glasses 2 pieces, scissors 1 piece"}
 
 You need two pipe cleaners of 20 cm or more, sticky tape, a pen, a ruler, a protractor for the corners, blunt scissors for the slips, a cup and two sheets of paper. You and the adult each need safety glasses. The lab takes about 45 minutes. The second pipe cleaner is for the case that the first one breaks.
 

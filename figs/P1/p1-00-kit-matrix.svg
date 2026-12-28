@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure p1-00-kit-matrix from figs/P1/p1-00-kit-matrix.py, function matrix; fig:p1-kit-matrix -->
-<metadata id="m3-figure">{"name": "p1-00-kit-matrix", "source": "figs/P1/p1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:p1-kit-matrix"], "sha256": "f2d9c9332152d9a8dbfe98cd69eb9c5aa49cd605ea8548e96013fecd26a0e991", "kind": "map", "alt": "A table of dots with twenty things of the kit against the fourteen chapters, and the amount for the whole volume. Coins serve in four chapters and modelling clay in three. The labs of Chapters 7 and 12 need nothing of the list."}</metadata>
+<metadata id="m3-figure">{"name": "p1-00-kit-matrix", "source": "figs/P1/p1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:p1-kit-matrix"], "sha256": "776cabab93b2aa2e2b3910d8926ff45585391b5bd34e39ee5f95b265f818b76a", "kind": "map", "alt": "A table of dots with twenty things of the kit against the fourteen chapters, and the amount for the whole volume. Coins serve in four chapters and modelling clay in three. The labs of Chapters 7 and 12 need nothing of the list."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

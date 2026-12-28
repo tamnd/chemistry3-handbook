@@ -6,7 +6,7 @@ title: Beads in a tray
 
 Now you make a pair distribution function yourself. There are two ways. The *paper way* needs one printed page, and we think that it takes about 40 minutes. The *bead way* needs a tray, beads and a photograph, and about an hour. Both give the same kind of curve. If there is a child under six in your home, or if you have no beads, take the paper way. You lose nothing.
 
-::: lab lab:rdf-beads-in-a-tray (A curve from ten beads) {kind=home kit=kitchen materials="beads 200 piece, paper 7 piece, cloth 1 piece"}
+::: lab lab:rdf-beads-in-a-tray (A curve from ten beads) {kind=home kit=kitchen materials="beads 200 piece, paper 7 piece, cloth 1 piece, tray 1 piece"}
 
 You need @fig:rdf-lab-paper on paper, a ruler and a pencil. For the bead way you also need 200 round beads of one size (5 to 8 mm, glass or plastic), a flat tray with an edge of at least 2 cm, a cloth and something that takes photographs.
 

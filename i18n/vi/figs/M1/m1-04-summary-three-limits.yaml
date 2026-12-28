@@ -1,0 +1,8 @@
+"The free ends in percent from 100 to 0.1 against the time from 0.1 to 1000, both in factors of ten. One curve falls without a limit. The second one follows it and stops near 1 percent: the slip. The third one stops at 10 percent: the water.": "Đầu tự do tính bằng phần trăm từ 100 xuống 0,1 theo thời gian từ 0,1 đến 1000, cả hai theo các bậc mười lần. Một đường cong giảm không có giới hạn. Đường thứ hai đi theo nó rồi dừng gần 1 phần trăm: chỗ lệch. Đường thứ ba dừng ở 10 phần trăm: nước."
+"time, in units of the first half": "thời gian, tính bằng nửa đầu tiên"
+"free ends, percent": "đầu tự do, phần trăm"
+"the water:": "nước:"
+"a closed vessel": "bình kín"
+"the slip:": "chỗ lệch:"
+"one sort too few": "thiếu một loại"
+"no limit": "không giới hạn"

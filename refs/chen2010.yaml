@@ -9,5 +9,6 @@ accessed: 2026-12-25
 open: true
 note: "A computation on a crystal of salt with a missing chloride ion. It names the measured gap of 8.5 eV and the measured band at 465 nm. We did not open the older papers behind these two numbers."
 uses:
-  P5/09: "The gap of a crystal of salt and the band of an electron in the place of a missing ion."
   M2/08: "The band of yellow salt at 465 nm."
+  M2/09: "The gap of salt and the band of an F centre at 465 nm."
+  P5/09: "The gap of a crystal of salt and the band of an electron in the place of a missing ion."

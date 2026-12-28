@@ -34,30 +34,30 @@ inputs:
     start: 16
 readout:
   - key: one
-    label: {en: "Share on hydrogen atom 1", vi: "Phần ở nguyên tử hydro 1"}
+    label: {en: "Share on hydrogen atom 1", vi: "Phần ở nguyên tử hydrogen 1"}
     digits: 2
   - key: two
-    label: {en: "Share on hydrogen atom 2", vi: "Phần ở nguyên tử hydro 2"}
+    label: {en: "Share on hydrogen atom 2", vi: "Phần ở nguyên tử hydrogen 2"}
     digits: 2
   - key: three
-    label: {en: "Share on hydrogen atom 3", vi: "Phần ở nguyên tử hydro 3"}
+    label: {en: "Share on hydrogen atom 3", vi: "Phần ở nguyên tử hydrogen 3"}
     digits: 2
   - key: four
-    label: {en: "Share on hydrogen atom 4", vi: "Phần ở nguyên tử hydro 4"}
+    label: {en: "Share on hydrogen atom 4", vi: "Phần ở nguyên tử hydrogen 4"}
     digits: 2
 say:
   none:
     en: "Only 2a₁ is there. All four hydrogen atoms have the same share."
-    vi: "Chỉ có 2a₁. Cả bốn nguyên tử hydro có phần như nhau."
+    vi: "Chỉ có 2a₁. Cả bốn nguyên tử hydrogen có phần như nhau."
   few:
     en: "The sum leans to one side, but it belongs to more than one hydrogen atom. Use all three."
-    vi: "Tổng nghiêng về một phía, nhưng nó thuộc về nhiều hơn một nguyên tử hydro. Hãy dùng cả ba."
+    vi: "Tổng nghiêng về một phía, nhưng nó thuộc về nhiều hơn một nguyên tử hydrogen. Hãy dùng cả ba."
   bond:
     en: "At one hydrogen atom all four agree, and at the other three they cancel. This is one bond."
-    vi: "Ở một nguyên tử hydro cả bốn đều cùng dấu, và ở ba nguyên tử kia chúng triệt tiêu nhau. Đây là một liên kết."
+    vi: "Ở một nguyên tử hydrogen cả bốn orbital cùng dấu, và ở ba nguyên tử kia chúng triệt tiêu nhau. Đây là một liên kết."
   gap:
     en: "These signs belong to no atom. The plus side points into a gap between three hydrogen atoms. Change one sign."
-    vi: "Các dấu này không thuộc về nguyên tử nào. Phía dương chỉ vào khoảng trống giữa ba nguyên tử hydro. Hãy đổi một dấu."
+    vi: "Các dấu này không thuộc về nguyên tử nào. Phía cộng chỉ vào khoảng trống giữa ba nguyên tử hydrogen. Hãy đổi một dấu."
 checks:
   - in: {x: -1, y: -1, z: -1, turn: 0, tilt: 0}
     out: {one: -0.5, two: 0.5, three: 0.5, four: 0.5, say: gap}

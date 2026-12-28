@@ -1,7 +1,7 @@
 ---
 title: Bốn cái cốc và một chiếc đèn
 source: content/P2-general-chemistry-reactions-and-energy/11-who-takes-the-electron/07-four-cups-and-a-lamp.md
-source_hash: 6f791078
+source_hash: 5883a3ab
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong giấm ăn, cái gì định ra sức điện động của kẽm và đ�
 
 Hãy viết dự đoán trước khi bắt đầu: trong nước muối không có giấm, đồng hồ chỉ thấp hơn trong giấm ______ V, vì ______.
 
-::: lab lab:ele-four-cups (Bốn cái cốc và một chiếc đèn) {kind=home kit=kitchen,measuring,electric,light,pharmacy adult=true materials="water, salt 15 g, vinegar 210 mL 5 %, copper-strip 4 pieces, zinc-strip 4 pieces, led 1 piece, resistor 1 piece, ph-paper 4 pieces, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:ele-four-cups (Bốn cái cốc và một chiếc đèn) {kind=home kit=kitchen,measuring,electric,light,pharmacy adult=true materials="water, salt 15 g, vinegar 210 mL 5 %, copper-strip 4 pieces, zinc-strip 4 pieces, led 1 piece, resistor 1 piece, ph-paper 4 pieces, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 Bạn làm những pin để hở từ các lá kim loại đặt trong cốc. Cả bài mất khoảng một giờ. Hãy đọc hết khung an toàn trước khi chạm vào các lá kim loại.
 

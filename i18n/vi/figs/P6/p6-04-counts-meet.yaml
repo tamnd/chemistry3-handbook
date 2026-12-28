@@ -1,0 +1,6 @@
+"number of boxes": "số hộp"
+"true count / simple count": "số đúng / số đơn giản"
+"any number": "bao nhiêu cũng được"
+"in a box": "trong một hộp"
+"at most one": "nhiều nhất một"
+"The number of boxes from 10 to 1000 on a scale of powers. The count with any number of beads in a box begins at 1.32 times the simple count and falls to one. The count with at most one begins at 0.72 and climbs to one. At 100 boxes they stand at 1.03 and 0.97.": "Số hộp từ 10 đến 1000 trên thang luỹ thừa. Số đếm khi một hộp chứa bao nhiêu hạt cũng được bắt đầu ở 1,32 lần số đơn giản và giảm về một. Số đếm khi mỗi hộp nhiều nhất một hạt bắt đầu ở 0,72 và tăng lên một. Ở 100 hộp, chúng là 1,03 và 0,97."
