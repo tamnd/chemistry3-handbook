@@ -13,7 +13,7 @@ title: Notes
 
 *1964.* Hodgkin gets the Nobel Prize in Chemistry. In 1969 she has the structure of insulin, on which she had worked for more than thirty years [@wikipediahodgkin2026].
 
-*1964 too.* Albert Cotton and Charles Harris measure the pair of rhenium atoms again and write of a quadruple bond. Chemists in the Soviet Union had measured such a pair before [@wikipediaquadruplebond2026].
+*1965.* Albert Cotton and Charles Harris print a new measurement of the pair of rhenium atoms and write of a quadruple bond. Chemists in the Soviet Union had measured such a pair before. And in 1844 E. Peligot had described a substance that has such a bond, and nobody knew it for more than a century [@wikipediaquadruplebond2026].
 
 *1976 to 1981.* The word "isolobal" comes up in a paper of 1976, and Roald Hoffmann gives the idea its form in his lecture of 1981 [@hoffmannlecture1981].
 
