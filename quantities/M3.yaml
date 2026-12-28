@@ -283,12 +283,12 @@
 - symbol: R_\square
   name: resistance of a square of film
   dim: M L^2 T^-3 I^-2
-  unit: Ω
+  unit: ohm
   home: M3/09-light-in-solids
 - symbol: \lambda_\mathrm{m}
   name: wavelength at which a clear conductor turns into a mirror
   dim: L
-  unit: µm
+  unit: m
   home: M3/09-light-in-solids
 - symbol: h_\mathrm{r}
   name: heat carried by radiation for each area and kelvin
