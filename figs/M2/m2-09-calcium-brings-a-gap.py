@@ -18,7 +18,7 @@ def calcium(c):
     words(c, 6.95, 4.35, "one goes in")
     ion(c, 7.35, 2.15, "Na+", 0.95, letters=True)
     ion(c, 8.05, 2.15, "Na+", 0.95, letters=True)
-    arrow(c, (6.9, 2.15), (5.3, 2.15), width=1.8)
+    arrow(c, (5.3, 2.15), (6.9, 2.15), width=1.8)
     words(c, 6.55, 1.55, "two go out")
     c.text((b(2, 2)[0], 0.42), "$+1$", color=OTHER)
     c.text((b(4, 2)[0], 0.42), "$-1$", color=POS)
