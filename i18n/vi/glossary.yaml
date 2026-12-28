@@ -9045,6 +9045,16 @@ entries:
     home: T2
     source: choice of this project
     note: "a box with two streams in, and two streams out that are in equilibrium. No textbook was opened for this term yet"
+  - en: feed line
+    vi: đường nguyên liệu
+    home: T2
+    source: choice of this project
+    note: "the line in the vapour-liquid diagram on which the two operating lines of a column cross; its slope tells the state of the feed. No textbook was opened for this term yet"
+  - en: weeping of a tray
+    vi: sự rò lỏng của mâm
+    home: T2
+    source: choice of this project
+    note: "liquid falls through the holes of a tray, because the vapour is too slow to hold it. No textbook was opened for this term yet"
   - en: tray of a column
     vi: mâm
     home: T2
