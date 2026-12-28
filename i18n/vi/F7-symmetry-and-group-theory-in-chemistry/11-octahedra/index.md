@@ -33,7 +33,7 @@ Sau chương này, bạn có thể:
 - tách năm orbital d trong hình bát diện thành một cặp và một bộ ba, bằng các phép và bằng các đặc biểu;
 - làm ra sáu tổ hợp của sáu phối tử, và nói orbital nào của kim loại gặp được tổ hợp nào;
 - chỉ ra bằng một tổng các bình phương rằng hai orbital của cặp mạnh bằng nhau;
-- nói các đám mây hướng ngang làm thay đổi điều gì, và theo chiều nào;
+- nói các đám mây ngang làm thay đổi điều gì, và theo chiều nào;
 - làm như thế với bốn phối tử, trong hình tứ diện và trong hình vuông.
 
 ## Bạn đã sẵn sàng chưa?
