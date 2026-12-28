@@ -16,15 +16,15 @@ Read it in words. A nuclide with a long half-life changes slowly, so for the sam
 | --- | ---: | ---: | ---: |
 | fluorine-18 | 109.8 min | $9.5 \times 10^{9}$ | 0.28 pg |
 | technetium-99m | 6.007 h | $3.1 \times 10^{10}$ | 5.1 pg |
+| indium-111 | 2.805 d | $3.5 \times 10^{11}$ | 65 pg |
 | iodine-131 | 8.025 d | $1.0 \times 10^{12}$ | 0.22 ng |
-| polonium-210 | 138.4 d | $1.7 \times 10^{13}$ | 6.0 ng |
 | strontium-90 | 28.91 years | $1.3 \times 10^{15}$ | 0.20 µg |
 | carbon-14 | 5,700 years | $2.6 \times 10^{17}$ | 6.0 µg |
 
 The half-lives are from the Live Chart of Nuclides [@iaealivechart2026], and the rest is @eq:inv-atoms. A picogram (pg) is a millionth of a millionth of a gram, and a nanogram (ng) is a thousand of them.
 
 ::: figure fig:inv-behind-a-click {fig=p10-08-atoms-behind-a-click width=1}
-Atoms behind one becquerel for the same six nuclides. Each line of the axis stands for a thousand times more than the last one. The height of the bar is the half-life, told in another unit.
+Atoms behind one becquerel for the same six nuclides. Each line of the axis stands for a thousand times more than the last one. The height of the bar is the half-life, told in another unit. The sign at the foot names the ray, and EC is electron capture.
 :::
 
 The six samples make the same number of clicks. In @fig:inv-behind-a-click they differ by a factor of 27 million. *An activity is no amount.* Whoever hears "one megabecquerel" must ask "of what?" before the word "small" has a meaning.
@@ -43,13 +43,13 @@ For @chk:inv-less. Three bottles with one activity and three half-lives.
 
 ## Beside a grain of salt {#sec:inv-beside-salt}
 
-A number such as $10^{13}$ says nothing until something stands beside it. So put a grain of table salt beside it. A cube with an edge of 0.3 mm is a grain that you can still feel between two fingers. It weighs 0.06 mg, and it has $6 \times 10^{17}$ pairs of a sodium ion and a chloride ion.
+A number such as $10^{12}$ says nothing until something stands beside it. So put a grain of table salt beside it. A cube with an edge of 0.3 mm is a grain that you can still feel between two fingers. It weighs 0.06 mg, and it has $6 \times 10^{17}$ pairs of a sodium ion and a chloride ion.
 
 ::: figure fig:inv-scale-of-small {fig=p10-08-scale-of-small width=1}
 A scale of small things, in atoms or pairs of ions, with one line for each power of ten thousand. Above it the grain of salt and the atoms in the tables of this section. Each sample has 1 MBq.
 :::
 
-With carbon-14, 1 MBq is less than half of a grain. With polonium-210 you would have to cut the grain into 35,000 pieces and take one. With technetium-99m you would have to cut it into twenty million. No balance feels these pieces, and no eye sees them.
+With carbon-14, 1 MBq is less than half of a grain. With technetium-99m you would have to cut the grain into twenty million pieces and take one. No balance feels such a piece, and no eye sees it.
 
 In her Nobel lecture of 1911 Marie Curie found a name for it. She spoke of "an entirely separate kind of chemistry for which the current tool we use is the electrometer, not the balance, and which we might well call the chemistry of the imponderable" [@curielecture1911]. *Imponderable* means that it cannot be weighed. For polonium she had the activity, and she had no gram of it.
 

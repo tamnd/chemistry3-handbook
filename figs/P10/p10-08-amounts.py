@@ -1,11 +1,11 @@
 """P10, Chapter 8: how many atoms stand behind an activity, and what they look like beside a grain of salt."""
 
-from _p10_inv import BACK, BLUE, FULL, GREEN, GREY, HOT, INK, VIOLET, YELLOW, Plot, bold, bottle, card, dot, figure, ion, logs, math, np, page, power, sci, spread, tint, words
+from _p10_inv import BACK, BLUE, FULL, GREEN, GREY, HOT, INK, VIOLET, Plot, bold, bottle, card, dot, figure, ion, logs, math, np, page, power, sci, spread, tint, words
 
 DAY = 86400.0
-NUCLIDES = (("F-18", 109.8 * 60, "beta"), ("Tc-99m", 6.007 * 3600, "gamma"), ("I-131", 8.025 * DAY, "beta"), ("Po-210", 138.4 * DAY, "alpha"),
+NUCLIDES = (("F-18", 109.8 * 60, "beta"), ("Tc-99m", 6.007 * 3600, "gamma"), ("In-111", 2.8047 * DAY, "capture"), ("I-131", 8.025 * DAY, "beta"),
             ("Sr-90", 28.91 * 365.25 * DAY, "beta"), ("C-14", 5700 * 365.25 * DAY, "beta"))
-RAY = {"alpha": (YELLOW, r"$\alpha$"), "beta": (BLUE, r"$\beta$"), "gamma": (GREEN, r"$\gamma$")}
+RAY = {"capture": (VIOLET, "EC"), "beta": (BLUE, r"$\beta$"), "gamma": (GREEN, r"$\gamma$")}
 BEHIND = {n: t / math.log(2) for n, t, _ in NUCLIDES}
 SALT = 6e17
 
@@ -37,10 +37,10 @@ def opening(c):
 
 
 @figure("p10-08-atoms-behind-a-click", size=(FULL, 3.1), aspect="auto", kind="graph",
-        alt="Six bars on a scale with one line for each factor of a thousand, from 1 to a million million. Atoms behind one becquerel: fluorine-18 9500, technetium-99m 31,000, iodine-131 1.0 million, polonium-210 17 million, strontium-90 1.3 thousand million, carbon-14 260 thousand million. The letter at the foot names the ray.")
+        alt="Six bars on a scale with one line for each factor of a thousand, from 1 to a million million. Atoms behind one becquerel: fluorine-18 9500, technetium-99m 31,000, indium-111 350,000, iodine-131 1.0 million, strontium-90 1.3 thousand million, carbon-14 260 thousand million. The sign at the foot names the ray, and for indium-111 it is EC, electron capture.")
 def click(c):
     """P10, Chapter 8, fig:inv-behind-a-click."""
-    want = {"F-18": 9.5e3, "Tc-99m": 3.1e4, "I-131": 1.0e6, "Po-210": 1.7e7, "Sr-90": 1.3e9, "C-14": 2.6e11}
+    want = {"F-18": 9.5e3, "Tc-99m": 3.1e4, "In-111": 3.5e5, "I-131": 1.0e6, "Sr-90": 1.3e9, "C-14": 2.6e11}
     for n, v in want.items():
         assert abs(BEHIND[n] / v - 1) < 0.02, n
     page(c, FULL, 3.1)
@@ -57,7 +57,7 @@ def click(c):
         words(c, (x0 + x1) / 2, y1 + (0.28 if k < 5 else -0.35), sci(BEHIND[name]))
         words(c, (x0 + x1) / 2, y0 + 0.35, letter, color=INK)
         words(c, (x0 + x1) / 2, 0.85, bold(name))
-        words(c, (x0 + x1) / 2, 0.38, ("109.8 min", "6.007 h", "8.025 d", "138.4 d", "28.91 years", "5700 years")[k], color=GREY)
+        words(c, (x0 + x1) / 2, 0.38, ("109.8 min", "6.007 h", "2.805 d", "8.025 d", "28.91 years", "5700 years")[k], color=GREY)
 
 
 @figure("p10-08-check-which-is-less", size=(FULL, 2.6), aspect="auto", kind="drawing",
@@ -74,7 +74,7 @@ def less(c):
 
 
 @figure("p10-08-scale-of-small", size=(FULL, 2.9), aspect="auto", kind="graph",
-        alt="A line from 1 to ten to the power 20 with one mark for each factor of ten thousand. Above it seven points: fluorine-18 at 9.5 thousand million, technetium-99m at 31 thousand million, iodine-131 at ten to the 12, polonium-210 at 1.7 times ten to the 13, strontium-90 at 1.3 times ten to the 15, carbon-14 at 2.6 times ten to the 17, and a grain of salt at 6 times ten to the 17.")
+        alt="A line from 1 to ten to the power 20 with one mark for each factor of ten thousand. Above it seven points: fluorine-18 at 9.5 thousand million, technetium-99m at 31 thousand million, indium-111 at 350 thousand million, iodine-131 at ten to the 12, strontium-90 at 1.3 times ten to the 15, carbon-14 at 2.6 times ten to the 17, and a grain of salt at 6 times ten to the 17.")
 def scale(c):
     """P10, Chapter 8, fig:inv-scale-of-small."""
     page(c, FULL, 2.9)

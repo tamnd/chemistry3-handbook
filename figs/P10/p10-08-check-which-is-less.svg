@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-08-check-which-is-less from figs/P10/p10-08-amounts.py, function less; fig:inv-check-less -->
-<metadata id="m3-figure">{"name": "p10-08-check-which-is-less", "source": "figs/P10/p10-08-amounts.py", "function": "less", "labels": ["fig:inv-check-less"], "sha256": "9f292db8261422960a3cfec054c5a9ee5122d5dc9f251073bb02ab286f148638", "kind": "drawing", "alt": "Three bottles with the same label, 1 megabecquerel. Bottle A is the largest and its nuclide has a half-life of 2 hours. Bottle B is small, half-life 60 days. Bottle C has a middle size, half-life 30 years."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-check-which-is-less", "source": "figs/P10/p10-08-amounts.py", "function": "less", "labels": ["fig:inv-check-less"], "sha256": "e6791f7aaf5f2c7f9bf4286d6dc2c3f9a07aba512c6a68ba50bf0c1e8abc1a57", "kind": "drawing", "alt": "Three bottles with the same label, 1 megabecquerel. Bottle A is the largest and its nuclide has a half-life of 2 hours. Bottle B is small, half-life 60 days. Bottle C has a middle size, half-life 30 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

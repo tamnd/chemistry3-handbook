@@ -18,16 +18,16 @@ with the area $a$ in square centimetres. When we compute more closely we take th
 Seats and guests. The drawing shows one piece of the wall and the ions in the water beside it. On the left a trace: there are far more seats than guests. On the right a weighable amount: the seats are full, and most of the guests stay in the water. Move the slider and make the amount larger.
 :::
 
-::: example ex:inv-polonium-on-glass (Can the wall take all of it?)
-*The question.* A bottle has 50 cm² of glass in touch with the water. The water holds 1 MBq of polonium-210, the metal that Marie and Pierre Curie found by its activity. Are there enough seats?
+::: example ex:inv-indium-on-glass (Can the wall take all of it?)
+*The question.* A bottle has 50 cm² of glass in touch with the water. The water holds 1 MBq of indium-111, a metal that hospitals use with their cameras. Are there enough seats?
 
 *Guess first.* One megabecquerel sounds like much. Will a tenth of the atoms find a seat? A half?
 
-*Work.* The table of the last section has the atoms, $1.7 \times 10^{13}$. The seats are
+*Work.* The table of the last section has the atoms, $3.5 \times 10^{11}$. The seats are
 $$ 50\ \mathrm{cm^2} \times 4.9 \times 10^{14}\ \mathrm{cm^{-2}} = 2.5 \times 10^{16}. $$
-The quotient is $1.7 \times 10^{13} / 2.5 \times 10^{16} = 7 \times 10^{-4}$.
+The quotient is $3.5 \times 10^{11} / 2.5 \times 10^{16} = 1.4 \times 10^{-5}$.
 
-*Look back.* If all of the polonium went to the wall, seven seats of ten thousand would be taken. The wall would not even notice. *A trace can go to the wall as a whole.* This says that it can. Whether it does is a question of binding, and it comes next.
+*Look back.* If all of the indium went to the wall, fourteen seats of a million would be taken. The wall would not even notice. *A trace can go to the wall as a whole.* This says that it can. Whether it does is a question of binding, and it comes next.
 :::
 
 ## Why a gram does not notice {#sec:inv-gram}
