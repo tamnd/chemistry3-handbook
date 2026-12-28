@@ -4,7 +4,7 @@ title: Paper strips
 
 **Not yet tested by a person.** The numbers come from a program that followed each strand. No person has done this lab yet.
 
-::: lab lab:pcr-paper-strips (Paper strips) {kind=activity materials="paper 3 pieces" kit=kitchen adult=true}
+::: lab lab:pcr-paper-strips (Paper strips) {kind=activity materials="paper 3 pieces, coin 1 piece" kit=kitchen adult=true}
 
 **The question.** Four cycles by hand: when does the first strand with two set ends appear, and how many are there at the end? I expect the first one in cycle ______, and ______ of them after cycle four.
 

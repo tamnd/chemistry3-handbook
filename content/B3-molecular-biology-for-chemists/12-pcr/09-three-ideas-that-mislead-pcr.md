@@ -1,5 +1,5 @@
 ---
-title: Three wrong ideas
+title: Three ideas that mislead
 ---
 
 We found no study that gives a number for one of these ideas. They are the ones that the method invites. Stop after the question in each box and answer it first.
