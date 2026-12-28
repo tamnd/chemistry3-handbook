@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-14-check-count-cobalt from figs/I3/i3-14-red-crystal.py, function count; fig:cbl-check-count -->
-<metadata id="m3-figure">{"name": "i3-14-check-count-cobalt", "source": "figs/I3/i3-14-red-crystal.py", "function": "count", "labels": ["fig:cbl-check-count"], "sha256": "8bb8215e26e8834f64871c2b1cf2502f01284d0e5139df4c40501e79c395f6db", "kind": "structure", "alt": "Four forms of cobalt with a flat ring drawn as a bar. First with a methyl group above and a base below, charge 1+. A with water above and the base below, charge 2+. B with an empty place above and the base below, charge 1+. C with empty places above and below, no charge."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-check-count-cobalt", "source": "figs/I3/i3-14-red-crystal.py", "function": "count", "labels": ["fig:cbl-check-count"], "sha256": "82ab23c77f55d69cb7dfb96808ee3edf7344b0d5813c8e5442b8120c8bd9ae24", "kind": "structure", "alt": "Four forms of cobalt with a flat ring drawn as a bar. First with a methyl group above and a base below, charge 1+. A with water above and the base below, charge 2+. B with an empty place above and the base below, charge 1+. C with empty places above and below, no charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

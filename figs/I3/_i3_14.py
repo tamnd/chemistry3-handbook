@@ -41,6 +41,18 @@ def photon(nm):
     return H * LIGHT * AVOGADRO / nm * 1e6
 
 
+COLOURS = ((380, "#5B2A86"), (420, "#4B2FC0"), (460, "#2456E0"), (490, "#11A5C9"), (520, "#1FA64A"), (560, "#A9C11E"), (580, "#F2C50F"), (610, "#F08A17"), (650, "#D8302A"), (750, "#7C1512"))
+
+
+def colour(nm):
+    """A colour of the page that stands for light of this wavelength."""
+    for (a, u), (b, v) in zip(COLOURS, COLOURS[1:], strict=False):
+        if a <= nm <= b:
+            t = (nm - a) / (b - a)
+            return "#" + "".join(f"{round(int(u[k:k + 2], 16) * (1 - t) + int(v[k:k + 2], 16) * t):02X}" for k in (1, 3, 5))
+    raise ValueError(nm)
+
+
 # --- atoms from a crystal
 
 def heart(base=True):
@@ -100,7 +112,7 @@ def cobalt(c, x, y, top="CH3", base=True, metal="Co", s=1.0, bond=METAL, dash="s
     if base:
         c.segment((x, y), (x, down), color=METAL, width=1.8)
     c.rounded_rect(x - 1.15 * s, y - 0.1 * s, x + 1.15 * s, y + 0.1 * s, 0.09 * s, color=NITROGEN, width=1.0, fill=tint(NITROGEN, 0.7))
-    c.circle((x, y), 0.3 * s, fill=DISC, color=EDGE, width=1.1)
+    c.circle((x, y), (0.4 if "^" in metal else 0.3) * s, fill=DISC, color=EDGE, width=1.1)
     say(c, x, y, ce(metal), size="footnotesize")
     if top == "empty":
         empty(c, x, up, 0.19 * s)
