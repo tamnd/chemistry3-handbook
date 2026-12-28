@@ -44,11 +44,11 @@ So the *height* of the hill in our tables belongs to the model. What survives is
 
 In the last chapter we left Michael Faraday's red gold with a riddle. The grains are so small that they do not fall. But why did they not clump in 170 years?
 
-Faraday himself knew the enemy. He let brine flow under his red liquid. The lower half turned blue, and the upper one stayed red. After some hours the blue was paler, and a dark deposit lay on the bottom [@faraday1857]. We would say: the salt took the hill away, the grains met, and the lumps are blue.
+Faraday himself knew the enemy. He stirred brine into the lower half of his red liquid. That half turned blue, and the upper one stayed red. After some hours the blue was paler, and a dark deposit lay on the bottom [@faraday1857]. We would say: the salt took the hill away, the grains met, and the lumps are blue.
 
 And without salt? Let us try. Say that the grains have a diameter of 10 nm, as we guessed in @sec:stl-back-to-the-bottle, that there are 0.05 g of gold in a litre, that $A_\mathrm{H} = 2.5\times10^{-19}$ J, and that the potential is high, 100 mV, in very clean water with 0.1 mmol/L of salt. Then the hill is $22\,k_\mathrm{B}T$ high. $W$ is $2\times10^9$. The half time is about two years.
 
-Two years, and not 170! Did the theory fail? Take 20 nm in place of 10 nm. Now the hill has twice the height, and the half time is longer than the age of the Earth. Between "gone after two years" and "there for ever" lies a factor of two in a size that nobody has measured. And at 10 nm the gap at the hill is as large as the grain, so our formula for large balls is stretched too far.
+Two years, and not 170! Did the theory fail? Take 20 nm in place of 10 nm. Now the hill has twice the height, and the half time is longer than the age of the Earth. Between "gone after two years" and "there for ever" lies a factor of two in a size that nobody has measured. And at 10 nm the gap at the hill is as large as the radius of the grain, so our formula for large balls is stretched too far.
 
 An exponential is a poor friend for a prophet. The theory tells you *that* a charge and clean water can keep gold afloat for a long time. It does not tell you that it must be so in this bottle. The people who look after the bottles say the same in their own words: nobody knows why they lasted [@faradaycolloids2026].
 
