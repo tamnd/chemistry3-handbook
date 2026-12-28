@@ -9,13 +9,13 @@ inputs:
     start: 10
 readout:
   - key: odd
-    label: {en: "Sum for 111, in electrons", vi: "Tổng với 111, tính theo electron"}
+    label: {en: "Sum for 111, in electrons", vi: "Tổng ứng với 111, tính theo electron"}
     digits: 0
   - key: even
-    label: {en: "Sum for 200, in electrons", vi: "Tổng với 200, tính theo electron"}
+    label: {en: "Sum for 200, in electrons", vi: "Tổng ứng với 200, tính theo electron"}
     digits: 0
   - key: share
-    label: {en: "Odd plane, in percent of an even one", vi: "Mặt lẻ, tính theo phần trăm mặt chẵn"}
+    label: {en: "Odd plane, in percent of an even one", vi: "Mặt phẳng lẻ, tính theo phần trăm của mặt phẳng chẵn"}
     digits: 1
 say:
   gone:
