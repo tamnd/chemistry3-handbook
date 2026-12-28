@@ -54,7 +54,7 @@ And where is the salt? It is not there. This pull does not care about salt eithe
 
 The free coils need not be chains. Anything small that does not sit on the grain will do. In Chapter 8 the free single soap molecules stopped at the cmc, and all further soap went into balls (@def:mcl-aggregation-number). Such balls swim around in every cream with too much soap in it.
 
-Take 0.1 mol/L of our guide. Its balls, 62 molecules each, press with about 3.7 kPa. That is more than the coils did, but the balls reach only 2 nm. For two drops of 1 µm radius @eq:fom-depletion gives 23 $k_\mathrm{B}T$, and for drops of 5 µm it gives 110. *So the drops gather in clusters and rise as clusters, faster than one by one* (@sec:stl-stokes-link). A cream with more soap may part sooner. We have left out the charge of the balls and of the drops. It makes the real rim wider and the sum more doubtful.
+Take 0.1 mol/L of our guide. Its balls, 62 molecules each, press with about 3.7 kPa. That is more than the coils did, but the balls reach only 2 nm. For two drops of 1 µm radius @eq:fom-depletion gives 23 $k_\mathrm{B}T$, and for drops of 5 µm it gives 110. *So the drops gather in clusters and rise as clusters, faster than one by one* (@sec:stl-square-of-the-size). A cream with more soap may part sooner. We have left out the charge of the balls and of the drops. It makes the real rim wider and the sum more doubtful.
 
 ::: figure fig:fom-little-much {fig=p8-12-little-coats-much-pulls width=1}
 How long do the grains stay apart? A sketch and no measurement. With no chains they touch. With too few they are tied together. With enough they wear full coats. With many free coils they are pushed together.
