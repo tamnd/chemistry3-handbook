@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p10-06-potassium-has-a-level from figs/P10/p10-06-ladder.py, function level; fig:dse-potassium-level -->
-<metadata id="m3-figure">{"name": "p10-06-potassium-has-a-level", "source": "figs/P10/p10-06-ladder.py", "function": "level", "labels": ["fig:dse-potassium-level"], "sha256": "d877ee4ae627e09b545f2ac81f005eb8aba2897287017039c9a967b7d119e5ae", "kind": "drawing", "alt": "Two tubs with an overflow at the same height. Into the left one a thin stream runs, into the right one a thick stream. The water stands at the same level in both. From the right one more water runs out at the overflow."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-potassium-has-a-level", "source": "figs/P10/p10-06-ladder.py", "function": "level", "labels": ["fig:dse-potassium-level"], "sha256": "a828a17a69a8fd8303e8afa9e9d2f8c766b3de71b66a83410ec5e8b43315e5c1", "kind": "drawing", "alt": "Two tubs with an overflow at the same height. The stream that runs into the right one is about a quarter wider than the stream into the left one. The water stands at the same level in both. From the right one more water runs out at the overflow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -133,11 +133,11 @@
 </g>
 </defs>
 <path fill="#c4dae9" d="M 35.09 133.04 L 126.57 133.04 L 126.57 68.46 L 35.09 68.46 Z M 35.09 133.04 "/>
-<path fill="#6ba3c7" d="M 58.09 68.46 L 60.52 68.46 L 60.52 25.41 L 58.09 25.41 Z M 58.09 68.46 "/>
-<path fill="#6ba3c7" d="M 138.02 133.04 L 140.45 133.04 L 140.45 74.39 L 138.02 74.39 Z M 138.02 133.04 "/>
+<path fill="#6ba3c7" d="M 57.16 68.46 L 61.45 68.46 L 61.45 25.41 L 57.16 25.41 Z M 57.16 68.46 "/>
+<path fill="#6ba3c7" d="M 137.08 133.04 L 141.38 133.04 L 141.38 74.39 L 137.08 74.39 Z M 137.08 133.04 "/>
 <path fill="#c4dae9" d="M 218.05 133.04 L 309.54 133.04 L 309.54 68.46 L 218.05 68.46 Z M 218.05 133.04 "/>
-<path fill="#6ba3c7" d="M 239.05 68.46 L 245.5 68.46 L 245.5 25.41 L 239.05 25.41 Z M 239.05 68.46 "/>
-<path fill="#6ba3c7" d="M 318.95 133.04 L 325.42 133.04 L 325.42 74.39 L 318.95 74.39 Z M 318.95 133.04 "/>
+<path fill="#6ba3c7" d="M 239.59 68.46 L 244.96 68.46 L 244.96 25.41 L 239.59 25.41 Z M 239.59 68.46 "/>
+<path fill="#6ba3c7" d="M 319.48 133.04 L 324.88 133.04 L 324.88 74.39 L 319.48 74.39 Z M 319.48 133.04 "/>
 <path fill="none" stroke-width="1.993" stroke="#374151" stroke-miterlimit="10" d="M 41.53 -36.43 L 41.53 -130.88 L 133.29 -130.88 L 133.29 -72.06 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="none" stroke-width="1.993" stroke="#374151" stroke-miterlimit="10" d="M 133.29 -52.61 L 133.29 -36.43 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="none" stroke-width="1.594" stroke="#374151" stroke-miterlimit="10" d="M 133.29 -52.61 L 152.19 -52.61 L 152.19 -85.01 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>

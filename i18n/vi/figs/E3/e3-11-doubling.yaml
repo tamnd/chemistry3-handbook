@@ -1,0 +1,7 @@
+"Two graphs of the same model: 10 cells that double every 20 minutes, for 6 hours. Left, on a plain scale the curve lies on the axis until about hour 4 and then rises like a wall to 2.6 million. Right, on a scale with powers of ten it is a straight line from 10 to 2.6 million.": "Hai đồ thị của cùng một mô hình: 10 tế bào cứ 20 phút lại nhân đôi, trong 6 giờ. Bên trái, trên thang thường, đường cong nằm sát trục cho đến khoảng giờ thứ 4 rồi dựng lên như bức tường đến 2,6 triệu. Bên phải, trên thang luỹ thừa của mười, đó là một đường thẳng từ 10 đến 2,6 triệu."
+"time in hours": "thời gian, giờ"
+"cells, in millions": "số tế bào, triệu"
+"cells, powers of ten": "số tế bào, luỹ thừa của mười"
+"model": "mô hình"
+"a plain scale": "thang thường"
+"a scale of factors": "thang luỹ thừa"

@@ -96,7 +96,7 @@ CARDS = ("analysis", "heat", "magnet", "infrared", "electric field", "crystal")
 
 @figure("i3-01-summary-two-drawings", size=(FULL, 2.3), aspect="auto", kind="drawing",
         alt="A table of five questions. Kinds of hydrogen: tied 3, sandwich 1, measured 1. Neighbours of iron: 2, 10, 10. Dipole: depends, 0, 0. Moment: probably "
-            "not 0, 0 with the ladder, 0. Turning: around one line, around the axis, a hill of 3.8.")
+            "not 0, 0 with the ladder, 0. Electrons counted at iron: 10, 18, a count only.")
 def summary(c):
     page(c, FULL, 2.3)
     rows = [("question", "tied", "sandwich", "measured"),

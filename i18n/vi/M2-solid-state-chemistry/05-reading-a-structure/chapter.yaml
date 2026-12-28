@@ -1,0 +1,10 @@
+title: Đọc một cấu trúc
+budget: 40
+concepts: [powder-pattern, structure-factor, systematic-absence, crystallographic-record]
+figures: [m2-05-opening-two-white-powders, m2-05-three-views-a-pattern, m2-05-spots-become-rings, m2-05-ring-to-line, m2-05-what-is-on-the-axis, m2-05-check-which-axis, m2-05-path-between-planes, m2-05-half-planes, m2-05-angle-against-distance, m2-05-check-distance, m2-05-squares-that-add, m2-05-ladder-of-three-lattices, m2-05-index-copper, m2-05-edge-from-each-line, m2-05-check-index, m2-05-two-waves-in-step, m2-05-sum-in-the-cell, m2-05-slide-the-second-ion, m2-05-check-which-is-gone, m2-05-fall-with-angle, m2-05-salt-against-potash, m2-05-width-and-grain, m2-05-two-in-one-powder, m2-05-glass-has-a-hump, m2-05-what-a-pattern-cannot-say, m2-05-a-record-with-notes, m2-05-one-cell-three-years, m2-05-strips-to-lay, m2-05-error-a-spectrum, m2-05-problem-unknown-cube, m2-05-problem-mixture, m2-05-summary-reading]
+data: [powder-lines]
+sources: [benmore2021, bragg1913, bragg1913a, bragg1922, casas2026, cod9003112, cod9003308, cod9013321, grazulis2012, grazulis2015, nistxray2026, patterson1939, swanson1953, swanson1953a, swanson1955, waasmaier1995]
+source: content/M2-solid-state-chemistry/05-reading-a-structure/chapter.yaml
+source_hash: db0f2cc5
+translator: agent:vi-2026-12
+reviewed_by: ""

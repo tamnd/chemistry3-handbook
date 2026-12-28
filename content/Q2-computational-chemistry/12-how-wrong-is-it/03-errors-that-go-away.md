@@ -97,6 +97,8 @@ Here are the errors of nine real levels.
 
 The errors are in kJ/mol, computed minus reference. We made them from single energies in the database CCCBDB [@cccbdbenergy2022]. Each molecule stands at the structure that the level found itself. There is one exception, ethanol by CCSD(T), which stands at the structure of B3LYP/6-31G*. For methanol the same change costs less than 1 kJ/mol.
 
+Take care with the signs. In the first way ethanol stands on the left side of the arrow, and in the other two it stands on the right. So a *minus* in the first column and a *plus* in the others mean the same thing: the energy of ethanol came out too high. In the row of ωB97X-D the first two errors are both negative. The first puts ethanol too high, the second too low.
+
 ::: figure fig:err-three-ways {fig=q2-12-three-ways-to-one-heat width=1}
 The error of one energy of ethanol by three ways, for six methods in cc-pVTZ. All bars have the same scale. The energies are from CCCBDB [@cccbdbenergy2022], and the reference is W4-11 [@karton2011].
 :::
@@ -150,6 +152,8 @@ Two kinds of molecules in one list. The alcohols are wrong to one side and the e
 The small mean says nothing about your molecule. If it is an alcohol, expect about +6, and if it is an ester, expect about −3. It also depends on the mixture. Four times as many esters of the same sort would move the mean to −1.5 kJ/mol, although no calculation has changed. The mean *absolute* error is not deceived, because signs cannot cancel in it. For this list it is 4.2 kJ/mol. So when a mean error is much smaller than the mean absolute error, look for two heaps.
 
 How do you tell a friend from luck? Ask for the reason. In the reaction with equal bonds you can say *which* error goes away and why. In a lucky case you can only say that it did. Luck ends when you change one thing, for example the size of the molecule or the set of functions.
+
+The table of @sec:err-three-ways has such a case. From the atoms, HF misses by 421.5 kJ/mol in the smallest set and by 900.3 in a good one. How can the better set be worse? Hartree-Fock binds a molecule far too weakly. The small set STO-3G pushes the other way and makes the bond energy 479 kJ/mol larger than the good set does. The two errors have opposite signs, so the poor level hides one behind the other. The good set takes away its own error, and the whole error of the method comes to light.
 
 ::: check chk:err-cancels
 1. Two molecules have the errors +12 and +9 kJ/mol. What is the error of the difference, and what would it be for +12 and −9?

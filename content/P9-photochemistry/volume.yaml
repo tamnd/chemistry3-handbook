@@ -13,7 +13,7 @@ cas: [74]
 units: SI
 lean_lib: P9
 thermo: codata
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all chapters, the front matter and the back matter are here; no person has read the volume
 chapters:
   - 01-the-meal-of-light
   - 02-a-map-after-the-flash

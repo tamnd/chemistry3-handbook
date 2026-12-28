@@ -49,7 +49,7 @@ The two next layers are one step away, and there our plus ion stands above a min
 
 The two layers after them are two steps away, and there it stands above a plus ion. They push, with 0.0008 each. The third pair brings 0.00001 each.
 
-$$ M_\mathrm{A} = 1.6155 + 2 \times 0.0668 - 2 \times 0.0008 + \cdots = 1.7475 $$
+$$ M_\mathrm{A} = \qty{1.6155}{} + 2 \times \qty{0.0668}{} - 2 \times \qty{0.0008}{} + \cdots = \qty{1.7475}{} $$
 
 The digits after rounding give 1.7475, and with more digits it is 1.7476. The own layer has 92 % of the pull. All other layers together have 8 %.
 :::
@@ -66,7 +66,7 @@ This has a consequence that you can hold in your hand. If the layers hardly feel
 
 If the pull of layers dies so fast, there should be a sum that uses it. In 1956 G. C. Benson published a simple formula for the constant of salt [@benson1956]. In the form that is used today it is [@mathworldbenson2026]
 
-$$ M_\mathrm{A} = 12\pi \sum_{i,\,j\ \mathrm{odd}} \operatorname{sech}^2\!\left(\frac{\pi}{2}\sqrt{i^2+j^2}\right). $$ {#eq:hld-benson}
+$$ M_\mathrm{A} = 12\pi \sum_{i,\,j\ \text{odd}} \operatorname{sech}^2\!\left(\frac{\pi}{2}\sqrt{i^2+j^2}\right). $$ {#eq:hld-benson}
 
 Here $i$ and $j$ run over the odd numbers 1, 3, 5 and so on, each for itself. The function sech is one divided by the hyperbolic cosine:
 
@@ -81,7 +81,7 @@ We do not derive the formula here, we test it. But you can see the layers in it:
 
 *Fourth term, 3 with 3.* Here $x = \frac{\pi}{2}\sqrt{18} = 6.6643$, and the term is 0.0002.
 
-$$ 1.7327 + 2 \times 0.0073 + 0.0002 = 1.7475 $$
+$$ \qty{1.7327}{} + 2 \times \qty{0.0073}{} + \qty{0.0002}{} = \qty{1.7475}{} $$
 
 With two digits more in each term it is $1.732666 + 0.014616 + 0.000245 = 1.747527$. The value with many digits is 1.74756. You had to compute three different numbers.
 :::

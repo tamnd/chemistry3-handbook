@@ -31,7 +31,7 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và mục giải thích từ
 | Carbocation | Ion có một nguyên tử carbon phẳng với ba láng giềng, sáu electron và một điện tích dương | @sec:hil-two-measurements |
 | Cặp electron riêng (lone pair) | Hai electron của một nguyên tử không nằm trong liên kết nào | @sec:psh-tails |
 | Cấu dạng bền (conformer) | Hình dạng của một phân tử nằm trong một thung lũng năng lượng, và đổi được chỉ nhờ xoay quanh một liên kết đơn | @sec:trn-ethane |
-| Chất chống oxy hoá (antioxidant) | Chất mà chỉ một lượng nhỏ đã làm chậm việc oxygen phản ứng với các chất khác | @sec:rad-rest |
+| Chất chống oxi hoá (antioxidant) | Chất mà chỉ một lượng nhỏ đã làm chậm việc oxygen phản ứng với các chất khác | @sec:rad-rest |
 | Chất trung gian (intermediate) | Hạt sinh ra ở một giai đoạn, bị dùng ở một giai đoạn sau, và nằm trong một thung lũng ở giữa | @sec:hil-between-two-passes |
 | Chất xúc tác (catalyst) | Chất mà phản ứng dùng ở một giai đoạn và trả lại ở một giai đoạn sau | @sec:psh-catalyst |
 | Chỉ số iodine (iodine number) | Số gam iodine mà 100 g chất béo nhận vào; nó đếm các liên kết đôi | @sec:drw-count-bends |

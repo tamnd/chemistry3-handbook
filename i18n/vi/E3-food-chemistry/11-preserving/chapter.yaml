@@ -1,0 +1,10 @@
+title: Bảo quản thực phẩm
+budget: 40
+concepts: [d-value, z-value, f-value, hurdle]
+figures: [e3-11-opening-three-shelves, e3-11-three-views-heated-milk, e3-11-four-causes, e3-11-doubling, e3-11-check-who-did-it, e3-11-a-tenth-each-time, e3-11-survivors-four-temperatures, e3-11-d-on-the-line, e3-11-check-start-with-more, e3-11-d-against-temperature, e3-11-equal-treatments, e3-11-milk-on-the-line, e3-11-check-warmer-shorter, e3-11-what-the-heat-takes-too, e3-11-cold-slows, e3-11-frozen-but-not-dead, e3-11-check-power-cut, e3-11-ladder-of-limits, e3-11-map-of-food, e3-11-acid-through-the-wall, e3-11-share-not-split, e3-11-hurdles, e3-11-check-remove-one, e3-11-lab-crossed-squares, e3-11-error-freezing-kills, e3-11-problem-read-z, e3-11-problem-two-curves, e3-11-problem-can-record, e3-11-summary-hurdles]
+data: [curd-survivors, three-limits]
+sources: [aamir2013, buhler2026, cdcbotulism2026, deeth2017, donkor2025, efsa2021milk, fain1991, fdapathogen2011, leistner2000, marquezgonzalez2022, munir2023, nhshoney2026, odetokun2022, prisacaru2025, vuksanovic2022, wikipediaappert2026, wikipediabenzoicacid2026, wikipediacuring2026, wikipediahoney2026, wikipediahurdletechnology2026, wikipedialisteria2026, wikipediamilk2026, wikipediapasteurization2026, wikipediasmoking2026, wikipediasorbicacid2026, wittwer2022]
+source: content/E3-food-chemistry/11-preserving/chapter.yaml
+source_hash: a41804c4
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -1,0 +1,1 @@
+- Added: Chapter 12 of Computational Chemistry now shows with four computed waves of carbon monoxide how the wrong reference names the wrong best method.

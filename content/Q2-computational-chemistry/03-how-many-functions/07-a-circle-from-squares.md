@@ -10,7 +10,7 @@ A circle is copied with squares, and the squares get smaller and smaller. Do all
 
 ::: lab lab:bas-circle-from-squares (Two numbers of one circle) {kind=activity materials=none}
 
-You need squared paper with squares of 5 mm, compasses, a pencil and three colours. Nothing here can hurt you, if you are careful with the point of the compasses.
+You need squared paper with squares of 5 mm, compasses, a pencil and three colours. The point of the compasses is sharp. Keep it on the paper, and close the compasses when nobody draws. A child uses them beside an adult.
 
 **Draw.** Make three circles with a radius of 5 cm. Put the centre of the first and of the third on a crossing of the lines. For the second one the centre of the circle has to be the centre of a square of 2 cm.
 

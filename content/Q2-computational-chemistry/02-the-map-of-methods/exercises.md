@@ -130,7 +130,7 @@ Near the end, one round turns the rest $r$ into $-q\,r$ with a positive number $
 A method gives the energy that takes an alkane apart into atoms too small: by 6, 11, 16 and 21 kJ/mol for one, two, three and four carbon atoms. The numbers are invented.
 
 - *(a)* Write the error as a formula with the number $n$ of carbon atoms.
-- *(b)* What do you expect for $n$ = 20? The energy itself is about 1200 kJ/mol for each carbon atom. Is the error in percent larger or smaller than for methane?
+- *(b)* What do you expect for $n$ = 20? The energy itself is 1759 kJ/mol for methane, and each further carbon atom with its hydrogen adds about 1220 kJ/mol. Is the error in percent larger or smaller than for methane?
 - *(c)* What is the error for the reaction $\ce{C3H8 + CH4 -> 2 C2H6}$?
 - *(d)* And for $\ce{C4H10 + 3 H2 -> 4 CH4}$, if the method is exact for $\ce{H2}$?
 - *(e)* Which rule for good reactions do you see in (c) and (d)?

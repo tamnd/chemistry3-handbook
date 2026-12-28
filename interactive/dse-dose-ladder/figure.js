@@ -2,7 +2,7 @@
 chbFigure("dse-dose-ladder", (function () {
   var W = 440, H = 310, X0 = 214, X1 = 372;
   var RUNGS = [      // mSv, name, time: the table "RUNGS" in figs/P10/p10-06-ladder.py
-    [0.0001, "one banana, as often counted", "một quả chuối, theo cách tính quen thuộc", "years after it", "nhiều năm sau đó"],
+    [0.0001, "one banana, as often counted", "quả chuối, cách tính hay gặp", "years after it", "nhiều năm sau đó"],
     [0.051, "flight, Tokyo to Frankfurt", "chuyến bay Tokyo đến Frankfurt", "14 hours", "14 giờ"],
     [0.1, "X-ray of the chest", "chụp X-quang ngực", "an instant", "một khoảnh khắc"],
     [0.17, "potassium in the body", "kali trong cơ thể", "one year", "một năm"],

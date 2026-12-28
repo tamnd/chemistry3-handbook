@@ -126,7 +126,7 @@ Ba câu trả lời cho cùng một câu hỏi.
 Ống nước nằm ngoài nắng thường làm bằng polyethene đen. Các mạch của chất dẻo này là những dãy dài các nhóm $\ce{CH2}$. Một mạch như thế chỉ nhận ánh sáng dưới khoảng 250 nm, còn ánh nắng ở mặt đất bắt đầu từ 280 đến 290 nm. Vậy mà polyethene trong vẫn giòn đi dưới nắng. Màu đen là bột carbon, và nó chặn tia tử ngoại [@wikipediaphotooxidation2026].
 
 1. Nếu các mạch không nhận ánh nắng, thì khởi đầu có thể đến từ đâu? Hãy nghĩ đến những gì còn lại trong chất dẻo sau khi nó được làm nóng trong không khí.
-2. Bột carbon tác động lên loại bước nào trong ba loại, và chất chống oxy hoá tác động lên loại nào?
+2. Bột carbon tác động lên loại bước nào trong ba loại, và chất chống oxi hoá tác động lên loại nào?
 3. Bạn đoán những vết nứt đầu tiên ở chỗ nào của thành ống, khi có carbon và khi không có?
 4. Vì sao cứ một nghìn liên kết C−C có một nhát cắt lại ảnh hưởng nhiều đến độ bền và ít đến khối lượng như vậy?
 :::

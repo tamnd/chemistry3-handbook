@@ -18,10 +18,10 @@ Không. Nấm mốc là vật sống. Nó cần nước, và nó mọc từ mộ
 Bên trái, gạch bỏ: những sinh vật nhỏ ăn dầu. Bên phải: oxygen ở những chỗ yếu của các mạch.
 :::
 
-::: misconception mis:oil-slower (Chất chống oxy hoá làm dầu bị ôi chậm hơn)
-Chất chống oxy hoá nhiều gấp đôi, tốc độ còn một nửa. Đường cong khi ấy trông ra sao?
+::: misconception mis:oil-slower (Chất chống oxi hoá làm dầu bị ôi chậm hơn)
+Chất chống oxi hoá nhiều gấp đôi, tốc độ còn một nửa. Đường cong khi ấy trông ra sao?
 
-Hai đường cong có phần dốc như nhau, và đường thứ hai đến muộn hơn. Khi chất chống oxy hoá còn đó, gần như không có gì xảy ra. Khi nó hết, dầu đi nhanh đúng như khi không có nó. Chất chống oxy hoá làm cho việc ấy *muộn hơn* (@fig:oil-twice). Trong ý nghĩ sai này có một chút sự thật. Những chất chống oxy hoá yếu, chỉ nhận một phần các gốc tự do, thì đúng là làm cho độ dốc thấp hơn và không cho quãng chờ rõ ràng (@sec:oil-lag-law).
+Hai đường cong có phần dốc như nhau, và đường thứ hai đến muộn hơn. Khi chất chống oxi hoá còn đó, gần như không có gì xảy ra. Khi nó hết, dầu đi nhanh đúng như khi không có nó. Chất chống oxi hoá làm cho việc ấy *muộn hơn* (@fig:oil-twice). Trong ý nghĩ sai này có một chút sự thật. Những chất chống oxi hoá yếu, chỉ nhận một phần các gốc tự do, thì đúng là làm cho độ dốc thấp hơn và không cho quãng chờ rõ ràng (@sec:oil-lag-law).
 :::
 
 ::: figure fig:oil-error-slower {fig=e3-07-error-antioxidant-slows width=1}

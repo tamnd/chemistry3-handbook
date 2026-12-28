@@ -23,7 +23,7 @@ $$ \ce{(C6H10O5)_n} + n\,\ce{H2O} \to n\,\ce{C6H12O6} . $$ {#eq:mbc-cut-starch}
 
 100 g are $100/162.1 = \qty{0.617}{mol}$ of links. Each of them gives one glucose:
 
-$$ 0.617 \times 180.2 = \qty{111}{g}. $$
+$$ \qty{0.617}{} \times \qty{180.2}{} = \qty{111}{g}. $$
 
 *Check.* 11 g more came out than went in. That is the water, $0.617 \times 18.0 = \qty{11.1}{g}$.
 :::
@@ -77,7 +77,7 @@ Colour against time at two temperatures. A model with one assumption: 10 °C mor
 
 15 °C less are 1.5 steps of 10 °C. Each step doubles the time:
 
-$$ t = 6 \times 2^{1.5} = 6 \times 2.83 = 17\ \text{months}. $$
+$$ t = 6 \times 2^{\qty{1.5}{}} = 6 \times \qty{2.83}{} = 17\ \text{months}. $$
 
 *Check.* One step would give 12 months and two steps 24 months. 17 lies between them. The factor 2 is a round number for many reactions. For a real sauce it has to be measured.
 :::
@@ -94,7 +94,7 @@ This also tells you why old sauces are darker than young ones. In Korea sauces o
 :::
 
 ::: figure fig:mbc-check-mould {fig=e3-12-check-leave-out-the-mould width=1}
-Two vats with beans, wheat and brine. In the left one a mould worked first. In the right one it did not.
+Two vats with beans, wheat and brine. In the upper one a mould worked first. In the lower one it did not.
 :::
 
 **Look back.** A mould cuts what is too large for the others. Salt lets only a few cells live, and the enzymes go on working. Sugars become acid, alcohol and smells. Free glutamate gives the taste of broth, and sugars with amino acids turn brown, slowly and without fire. In the next section the cutter is not a mould. It is the grain itself.

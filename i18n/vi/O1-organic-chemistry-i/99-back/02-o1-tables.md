@@ -266,8 +266,8 @@ Nhiều bạn đọc đến đây với một trong những câu này trong đ�
 |  | Phân tử càng dài thì màu càng đậm. | @mis:cjg-longer-is-stronger |
 | 12 | Mỗi phân tử cần một photon của riêng nó. | @mis:rad-each-turn-new |
 |  | Bromine kén chọn vì nó chậm. | @mis:rad-weak-is-choosy |
-|  | Gốc tự do thì xấu, còn chất chống oxy hoá thì tốt. | @mis:rad-always-harmful |
-|  | Chất chống oxy hoá tự nhiên thì an toàn ở mọi lượng. | @mis:rad-natural-any-amount |
+|  | Gốc tự do thì xấu, còn chất chống oxi hoá thì tốt. | @mis:rad-always-harmful |
+|  | Chất chống oxi hoá tự nhiên thì an toàn ở mọi lượng. | @mis:rad-natural-any-amount |
 | 13 | OH rời đi dưới dạng HO⁻. | @mis:oxy-oh-leaves |
 |  | Muốn oxi hoá thì phải có oxygen. | @mis:oxy-needs-oxygen |
 |  | Sôi làm đứt liên kết O−H. | @mis:oxy-boiling-breaks |

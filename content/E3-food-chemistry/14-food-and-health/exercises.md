@@ -118,7 +118,7 @@ Before the trial of @sec:trl-beta-carotene many people thought that beta-caroten
 ::: exercise exr:trl-how-many-people {level=3 kind=estimation}
 A study with two equal groups shall find a true gap between the risks $p_1$ and $p_2$ in 8 of 10 attempts, with the usual limit 0.05. A formula of statistics gives the number of people in each group:
 
-$$n = 7.84\,\frac{p_1(1-p_1) + p_2(1-p_2)}{(p_1-p_2)^2}.$$
+$$n = \qty{7.84}{}\,\frac{p_1(1-p_1) + p_2(1-p_2)}{(p_1-p_2)^2}.$$
 
 - *(a)* Compute $n$ for 5 against 10 of 100, and for 5 against 5.9 of 100.
 - *(b)* Compute it for a rare illness, 5 against 5.9 of 10,000.

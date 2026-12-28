@@ -56,7 +56,7 @@ Chỉ số peroxide thấp có thể có hai lí do. Dầu còn tươi, hoặc d
 
 Ta cũng có thể hỏi một thứ dầu xem nó còn sống được bao lâu. Phép thử lấy một mẫu, làm nó ấm lên cao hơn nhiệt độ phòng nhiều, rồi cho một dòng không khí đi qua. Những acid dễ bay hơi đến cùng phần dốc của đường cong thì đi vào nước, và nước bắt đầu dẫn điện. Thời gian cho đến lúc ấy là thời gian cảm ứng, và làm lại thì kết quả khớp tốt [@wikipediarancidification2026].
 
-Khi ấy vài giờ ở 100 °C hoặc hơn thay cho nhiều tháng trong tủ bếp. Như vậy có công bằng không? Thứ tự của những loại dầu giống nhau thường ra đúng. Nhưng một phép thử nóng và một cái tủ mát không nhất thiết chạy qua cùng những bước. Hydroperoxide vỡ nhanh khi nóng và hầu như không vỡ khi lạnh. Lượng oxygen tan vào cũng khác. Một số chất chống oxy hoá bay đi theo không khí ấm. Vậy con số ấy tốt để so sánh, và yếu khi dùng làm lịch.
+Khi ấy vài giờ ở 100 °C hoặc hơn thay cho nhiều tháng trong tủ bếp. Như vậy có công bằng không? Thứ tự của những loại dầu giống nhau thường ra đúng. Nhưng một phép thử nóng và một cái tủ mát không nhất thiết chạy qua cùng những bước. Hydroperoxide vỡ nhanh khi nóng và hầu như không vỡ khi lạnh. Lượng oxygen tan vào cũng khác. Một số chất chống oxi hoá bay đi theo không khí ấm. Vậy con số ấy tốt để so sánh, và yếu khi dùng làm lịch.
 
 ::: check chk:how-rancid-is-it
 1. Một thứ dầu có 7 mmol $\ce{ROOH}$ trong một kilôgam. Tờ giấy ghi gì?

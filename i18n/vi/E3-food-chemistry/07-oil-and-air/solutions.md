@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:a-stick-in-the-wheel
 1. Đường C có nhiều nhất. Quãng chờ 30 ngày của nó dài gấp ba lần 10 ngày của A, nên nó có nhiều gấp ba.
 2. $20/3 = 6{,}7$ ngày. Cùng một lượng người gác gặp số gốc tự do nhiều gấp ba.
-3. Khi phần dốc bắt đầu thì ở mọi mẫu chất chống oxy hoá đều đã hết. Từ đó trở đi, chúng là cùng một thứ dầu với cùng số lần khởi đầu.
+3. Khi phần dốc bắt đầu thì ở mọi mẫu chất chống oxi hoá đều đã hết. Từ đó trở đi, chúng là cùng một thứ dầu với cùng số lần khởi đầu.
 4. Một. Gốc thứ nhất lấy nguyên tử hydrogen của $\ce{AH}$ và trở thành $\ce{ROOH}$. Gốc thứ hai kết hợp với $\ce{A^.}$ và không cho hydroperoxide nào.
 :::
 
@@ -44,7 +44,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dark-cold-and-full
-1. Kim loại là chất xúc tác. Nó trao đi một electron rồi nhận lại một electron, nên một nguyên tử làm ra hết lần khởi đầu này đến lần khác. Chất chống oxy hoá chỉ trao nguyên tử hydrogen của nó một lần.
+1. Kim loại là chất xúc tác. Nó trao đi một electron rồi nhận lại một electron, nên một nguyên tử làm ra hết lần khởi đầu này đến lần khác. Chất chống oxi hoá chỉ trao nguyên tử hydrogen của nó một lần.
 2. Việc đổ đầy. Ba phần tư cái chai là không khí, và như vậy quá đủ oxygen cho phần dầu còn lại. Nắp chỉ chặn không khí mới.
 3. Không công cụ nào trong bốn cái lấy được nó ra. Bóng tối vẫn có ích, vì khi ấy oxygen gặp ít gốc tự do.
 4. Không nhiều. Trong bóng tối, ánh sáng không có vai trò gì, và cả hai thành đều không cho khí nào đi qua. Điều đáng kể bây giờ là lượng không khí ở trên mặt dầu.
@@ -91,7 +91,7 @@ C có hai liên kết đôi, nhưng chúng đứng cạnh nhau, và không có n
 ::: solution exr:oil-half-the-guard
 Theo @law:oil-lag, quãng chờ tỉ lệ thuận với lượng chất và tỉ lệ nghịch với số lần khởi đầu. Một nửa lượng chất cho 18 ngày. Một nửa lượng chất và số lần khởi đầu gấp hai cho 9 ngày. Lượng chất gấp một trăm lần sẽ cho 3600 ngày, gần mười năm.
 
-Ở đó định luật đã rời khỏi nhà của nó. Với nhiều chất chống oxy hoá như thế, gốc trầm lặng của nó hiếm khi gặp bạn ghép, và nó bắt đầu nối tiếp dây chuyền (@sec:oil-law-breaks). Trong dầu óc chó, 0,2 phần trăm vitamin E thêm vào đã làm quãng chờ ngắn đi chứ không dài ra. Và cũng không có thứ gì khác trong dầu giữ nguyên suốt mười năm.
+Ở đó định luật đã rời khỏi nhà của nó. Với nhiều chất chống oxi hoá như thế, gốc trầm lặng của nó hiếm khi gặp bạn ghép, và nó bắt đầu nối tiếp dây chuyền (@sec:oil-law-breaks). Trong dầu óc chó, 0,2 phần trăm vitamin E thêm vào đã làm quãng chờ ngắn đi chứ không dài ra. Và cũng không có thứ gì khác trong dầu giữ nguyên suốt mười năm.
 :::
 
 ::: answer exr:oil-crisps
@@ -131,7 +131,7 @@ Khi cả bốn chai còn đầy và kín, không khí ở cổ chai quá ít đ�
 :::
 
 ::: solution exr:oil-two-guards
-Vitamin E nhận $2 \times 0{,}5 = \qty{1.0}{mmol/L}$ gốc tự do. Mỗi phân tử của chất chống oxy hoá thứ hai sửa lại một phân tử vitamin E, và phân tử này lại nhận được một gốc tự do. Như vậy thêm 1,0 mmol/L. Tổng là 2,0 mmol/L.
+Vitamin E nhận $2 \times 0{,}5 = \qty{1.0}{mmol/L}$ gốc tự do. Mỗi phân tử của chất chống oxi hoá thứ hai sửa lại một phân tử vitamin E, và phân tử này lại nhận được một gốc tự do. Như vậy thêm 1,0 mmol/L. Tổng là 2,0 mmol/L.
 
 Trong hình vẽ, chất thứ hai giảm trước, theo một đường thẳng, còn vitamin E nằm ngang. Khi chất thứ hai hết, vitamin E giảm. Rồi đến chỗ gãy.
 
@@ -145,17 +145,17 @@ Vết đồng hoặc vết sắt làm vỡ hydroperoxide thành gốc tự do m�
 ::: solution exr:oil-copper-and-iron
 $\ce{ROOH + Fe^2+ -> RO^. + OH- + Fe^3+}$, và một hydroperoxide khác làm ra $\ce{Fe^2+}$ trở lại. Đồng cũng làm như vậy với $\ce{Cu+}$ và $\ce{Cu^2+}$. Từ đồng để trần và từ gỉ sắt, một ít kim loại đi vào dầu. Một vết là đủ, vì mỗi ion làm việc nhiều lần. Men là một loại thuỷ tinh và không thả ra những ion ấy. Thép không gỉ có một lớp da oxide kín.
 
-Trong công thức quãng chờ, kim loại đứng ở dưới gạch phân số, trong $R_\mathrm{i}$. Với số lần khởi đầu nhiều gấp mười, cùng lượng chất chống oxy hoá ấy chỉ giữ được một phần mười thời gian. Người hoạ sĩ muốn có mạng lưới các mạch thật sớm, nên với họ chính điều đó lại có ích. Ở đó người ta cố ý thêm kim loại vào, và gọi nó là chất làm khô.
+Trong công thức quãng chờ, kim loại đứng ở dưới gạch phân số, trong $R_\mathrm{i}$. Với số lần khởi đầu nhiều gấp mười, cùng lượng chất chống oxi hoá ấy chỉ giữ được một phần mười thời gian. Người hoạ sĩ muốn có mạng lưới các mạch thật sớm, nên với họ chính điều đó lại có ích. Ở đó người ta cố ý thêm kim loại vào, và gọi nó là chất làm khô.
 :::
 
 ::: answer exr:oil-no-preservatives
-Không có gì được thêm vào: điều đó có thể đúng. Không suy ra được rằng dầu tươi hơn. Một thứ dầu cũng trải qua như vậy mà có ít chất chống oxy hoá hơn thì bị ôi sớm hơn.
+Không có gì được thêm vào: điều đó có thể đúng. Không suy ra được rằng dầu tươi hơn. Một thứ dầu cũng trải qua như vậy mà có ít chất chống oxi hoá hơn thì bị ôi sớm hơn.
 :::
 
 ::: solution exr:oil-no-preservatives
-"Không có chất bảo quản" có thể đúng. Nhưng câu ấy nói về thứ không có mặt, còn độ tươi là chuyện của thời gian, ánh sáng, không khí và hơi ấm. Câu ấy còn giấu đi rằng trong dầu có chất chống oxy hoá từ hạt. Giữa hai thứ dầu giống nhau ở mọi điều khác, thứ có nhiều hơn một chất chống oxy hoá được chọn kĩ sẽ giữ được lâu hơn.
+"Không có chất bảo quản" có thể đúng. Nhưng câu ấy nói về thứ không có mặt, còn độ tươi là chuyện của thời gian, ánh sáng, không khí và hơi ấm. Câu ấy còn giấu đi rằng trong dầu có chất chống oxi hoá từ hạt. Giữa hai thứ dầu giống nhau ở mọi điều khác, thứ có nhiều hơn một chất chống oxi hoá được chọn kĩ sẽ giữ được lâu hơn.
 
-Còn một cái bẫy chữ nữa. Nói cho chặt chẽ, chất bảo quản chống lại vi sinh vật, mà trong dầu thì không có chúng. Những chất chống lại oxygen được gọi là chất chống oxy hoá. Một cái nhãn muốn giúp người mua sẽ ghi ngày ép và ngày đóng chai, cùng một lời về ánh sáng và về việc đậy nắp. Cái nhãn ấy không nói gì về sức khoẻ, và chúng tôi cũng không.
+Còn một cái bẫy chữ nữa. Nói cho chặt chẽ, chất bảo quản chống lại vi sinh vật, mà trong dầu thì không có chúng. Những chất chống lại oxygen được gọi là chất chống oxi hoá. Một cái nhãn muốn giúp người mua sẽ ghi ngày ép và ngày đóng chai, cùng một lời về ánh sáng và về việc đậy nắp. Cái nhãn ấy không nói gì về sức khoẻ, và chúng tôi cũng không.
 :::
 
 ::: answer exr:oil-derive-the-lag
@@ -167,17 +167,17 @@ Hãy đếm gốc tự do, đừng đếm phân tử dầu.
 :::
 
 ::: solution exr:oil-derive-the-lag
-Gốc tự do đi vào với tốc độ $R_\mathrm{i}$. Chúng mất đi theo hai cách. Hai gốc peroxyl gặp nhau, với tốc độ $2k_\mathrm{t}[\ce{ROO^.}]^2$. Hoặc chất chống oxy hoá nhận chúng, $n$ gốc cho mỗi phân tử, với tốc độ $n\,k_\mathrm{inh}[\ce{AH}][\ce{ROO^.}]$. Vòng quay của bánh xe không tính vào đây, vì nó trả gốc tự do lại. Chẳng bao lâu, số mất đi bằng số đến:
+Gốc tự do đi vào với tốc độ $R_\mathrm{i}$. Chúng mất đi theo hai cách. Hai gốc peroxyl gặp nhau, với tốc độ $2k_\mathrm{t}[\ce{ROO^.}]^2$. Hoặc chất chống oxi hoá nhận chúng, $n$ gốc cho mỗi phân tử, với tốc độ $n\,k_\mathrm{inh}[\ce{AH}][\ce{ROO^.}]$. Vòng quay của bánh xe không tính vào đây, vì nó trả gốc tự do lại. Chẳng bao lâu, số mất đi bằng số đến:
 $$ R_\mathrm{i} = 2k_\mathrm{t}[\ce{ROO^.}]^2 + n\,k_\mathrm{inh}[\ce{AH}][\ce{ROO^.}]. $$
-Khi chất chống oxy hoá còn đó, chỉ còn ít gốc peroxyl, và số hạng có bình phương rất nhỏ. Ta bỏ nó đi. Chất chống oxy hoá bị dùng với tốc độ $k_\mathrm{inh}[\ce{AH}][\ce{ROO^.}]$, và tốc độ này bây giờ là $R_\mathrm{i}/n$, một con số không phụ thuộc vào $[\ce{AH}]$. Vậy $[\ce{AH}]$ giảm theo một đường thẳng, và nó bằng không khi $[\mathrm{AH}]_0 = (R_\mathrm{i}/n)\,t_\mathrm{lag}$. Đó là @eq:oil-lag.
+Khi chất chống oxi hoá còn đó, chỉ còn ít gốc peroxyl, và số hạng có bình phương rất nhỏ. Ta bỏ nó đi. Chất chống oxi hoá bị dùng với tốc độ $k_\mathrm{inh}[\ce{AH}][\ce{ROO^.}]$, và tốc độ này bây giờ là $R_\mathrm{i}/n$, một con số không phụ thuộc vào $[\ce{AH}]$. Vậy $[\ce{AH}]$ giảm theo một đường thẳng, và nó bằng không khi $[\mathrm{AH}]_0 = (R_\mathrm{i}/n)\,t_\mathrm{lag}$. Đó là @eq:oil-lag.
 
-*Phép thử.* Từ 0,2 đến 1,0 mmol/L, các điểm nằm trên một đường thẳng có độ dốc 14,2 ngày cho mỗi mmol/L. Vậy $R_\mathrm{i} = 2 \times 10^{-3}/(14{,}2 \times 86400) = \qty{1.6e-9}{mol/(L s)}$. Đường thẳng không đi qua số không mà đi qua 0,3 ngày. Đó là một phần dư nhỏ, có lẽ từ một ít chất chống oxy hoá đã có sẵn trong dầu.
+*Phép thử.* Từ 0,2 đến 1,0 mmol/L, các điểm nằm trên một đường thẳng có độ dốc 14,2 ngày cho mỗi mmol/L. Vậy $R_\mathrm{i} = 2 \times 10^{-3}/(14{,}2 \times 86400) = \qty{1.6e-9}{mol/(L s)}$. Đường thẳng không đi qua số không mà đi qua 0,3 ngày. Đó là một phần dư nhỏ, có lẽ từ một ít chất chống oxi hoá đã có sẵn trong dầu.
 
 Với 2,0 mmol/L, đường thẳng cho 28,7 ngày, mà người ta thấy 21. Định luật đã bắt đầu không còn đúng. Gốc trầm lặng không còn đủ trầm lặng nữa. Bây giờ ta nên đo ở 1,5 và 3 mmol/L, chứ không kéo dài đường thẳng thêm.
 :::
 
 ::: answer exr:oil-turns-from-two-rates
-400 vòng khi không có chất chống oxy hoá và 0,07 khi có. Vào lúc này trong dầu có 0,29 mmol/L chất chống oxy hoá.
+400 vòng khi không có chất chống oxi hoá và 0,07 khi có. Vào lúc này trong dầu có 0,29 mmol/L chất chống oxi hoá.
 :::
 
 ::: hint exr:oil-turns-from-two-rates

@@ -66,7 +66,7 @@ Một gốc peroxyl gặp phần làm việc của vitamin E chứ không gặp 
 Gốc peroxyl nhận được hydrogen của mình, và bây giờ nó là một peroxide. Ở phía bên kia còn lại một gốc tự do, như mọi khi. Nhưng gốc này không đẩy bánh xe đi tiếp. Nó đợi được cho đến khi gốc peroxyl thứ hai đến, và hai gốc ghép lại. Vậy một phân tử vitamin E kết thúc hai dây chuyền.
 
 ::: definition def:rad-antioxidant {lean="none: một định nghĩa, không có gì để chứng minh"}
-**Chất chống oxy hoá.** Một **chất chống oxy hoá** là chất mà chỉ một lượng nhỏ đã làm chậm phản ứng của các chất khác với oxygen. Nhiều chất làm việc này bằng cách cho một nguyên tử hydrogen đến các gốc đang đưa dây chuyền đi tiếp. Phần còn lại của chúng là một gốc quá trầm lặng, không đưa dây chuyền đi tiếp được.
+**Chất chống oxi hoá.** Một **chất chống oxi hoá** là chất mà chỉ một lượng nhỏ đã làm chậm phản ứng của các chất khác với oxygen. Nhiều chất làm việc này bằng cách cho một nguyên tử hydrogen đến các gốc đang đưa dây chuyền đi tiếp. Phần còn lại của chúng là một gốc quá trầm lặng, không đưa dây chuyền đi tiếp được.
 :::
 
 ::: example ex:rad-vitamin-e
@@ -99,9 +99,9 @@ Và cơ thể không phải là một chai dầu. Nó dùng gốc tự do và pe
 Các nghiên cứu lớn đã tìm thấy gì, theo một trang của Viện Y tế Quốc gia Hoa Kỳ (NIH) tháng 7 năm 2023 [@nccih2023]. Ở hai hàng đầu, một số người nhận viên thuốc và những người khác thì không. Ở hàng thứ ba, người ta chỉ hỏi mọi người ăn gì.
 :::
 
-Viên beta-carotene, tức là màu của cà rốt, dẫn đến *nhiều* ca ung thư phổi hơn, nhất là ở người hút thuốc. Viên vitamin E không ngăn được ung thư. Một nhóm chuyên gia ở Hoa Kỳ đã khuyên không dùng cả hai cho mục đích này vào năm 2014, và một lần nữa vào năm 2022. Người ăn nhiều trái cây và rau thì ít bị bệnh hơn, nhưng họ cũng khác ở nhiều điều khác, nên không ai biết bao nhiêu phần trong đó là nhờ các chất chống oxy hoá. Người ta biết một ngoại lệ: với một bệnh mắt ở tuổi già, một hỗn hợp có thể làm bệnh chậm lại. Một người có cần vitamin hay không là câu hỏi dành cho bác sĩ.
+Viên beta-carotene, tức là màu của cà rốt, dẫn đến *nhiều* ca ung thư phổi hơn, nhất là ở người hút thuốc. Viên vitamin E không ngăn được ung thư. Một nhóm chuyên gia ở Hoa Kỳ đã khuyên không dùng cả hai cho mục đích này vào năm 2014, và một lần nữa vào năm 2022. Người ăn nhiều trái cây và rau thì ít bị bệnh hơn, nhưng họ cũng khác ở nhiều điều khác, nên không ai biết bao nhiêu phần trong đó là nhờ các chất chống oxi hoá. Người ta biết một ngoại lệ: với một bệnh mắt ở tuổi già, một hỗn hợp có thể làm bệnh chậm lại. Một người có cần vitamin hay không là câu hỏi dành cho bác sĩ.
 
-Vậy chữ "chống oxy hoá" trên bao bì cho bạn biết một phân tử làm được gì với một dây chuyền gốc tự do. Nó không cho bạn biết rằng gói hàng ấy làm bạn khoẻ mạnh.
+Vậy chữ "chống oxi hoá" trên bao bì cho bạn biết một phân tử làm được gì với một dây chuyền gốc tự do. Nó không cho bạn biết rằng gói hàng ấy làm bạn khoẻ mạnh.
 
 ::: check chk:rad-stop-chain
 1. @fig:rad-check-stop có bốn phân tử. Hai trong số đó chặn được một dây chuyền gốc peroxyl. Hai phân tử nào, và chúng có gì mà hai phân tử kia không có?

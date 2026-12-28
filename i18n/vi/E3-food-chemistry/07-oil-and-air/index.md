@@ -31,7 +31,7 @@ Học xong chương này, bạn có thể:
 - đánh dấu quãng yên trên đồ thị của một loại dầu đang bị ôi, và nói cái gì chấm dứt nó;
 - viết hai bước lặp lại trong dây chuyền, và nói cái gì quay vòng và cái gì bị dùng hết;
 - xếp bốn loại dầu theo thứ tự chúng bị ôi, dựa vào các acid béo trong chúng;
-- tính xem một chất chống oxy hoá giữ được bao lâu, và nói khi nào định luật này không còn đúng;
+- tính xem một chất chống oxi hoá giữ được bao lâu, và nói khi nào định luật này không còn đúng;
 - đọc một chỉ số peroxide, và nói vì sao nó có thể giảm trong một loại dầu đang kém đi;
 - nói mỗi phần của bao bì làm gì để chống ánh sáng, không khí và hơi ấm.
 
@@ -46,6 +46,6 @@ Các câu trả lời là thế này. Ở câu 1, đó là một hạt có một
 
 ## Dự đoán
 
-Hai cái chai giống nhau đựng cùng một thứ dầu. Trong một chai có một chất che chở, gọi là chất chống oxy hoá, nhiều gấp đôi chai kia. Cả hai đứng ở cùng một chỗ, nắp để mở. Dầu được che chở nhiều hơn có bị ôi chậm bằng một nửa không? Hay nó bị ôi nhanh như chai kia, nhưng muộn hơn? Hay là cùng một lúc?
+Hai cái chai giống nhau đựng cùng một thứ dầu. Trong một chai có một chất che chở, gọi là chất chống oxi hoá, nhiều gấp đôi chai kia. Cả hai đứng ở cùng một chỗ, nắp để mở. Dầu được che chở nhiều hơn có bị ôi chậm bằng một nửa không? Hay nó bị ôi nhanh như chai kia, nhưng muộn hơn? Hay là cùng một lúc?
 
 Hãy lấy một tờ giấy. Vẽ thời gian sang phải và phần dầu đã hỏng lên trên. Vẽ cho mỗi chai một đường cong. Rồi cất tờ giấy đi cho đến @sec:a-stick-in-the-wheel.

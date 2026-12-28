@@ -1,0 +1,1 @@
+- Fixed: In the Vietnamese description of the summary picture of P3 Chapter 13, "heat" is now "nhiệt" and no longer "hơi nóng", which means hot vapour.

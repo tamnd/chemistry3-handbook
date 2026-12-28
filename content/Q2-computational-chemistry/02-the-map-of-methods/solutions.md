@@ -55,6 +55,8 @@ title: Solutions
 :::
 
 ::: solution exr:lev-names-and-times
+*(a)* Any order is a good guess, if you wrote it down before you computed. Many jobs with a high power are longer than they look.
+
 *(b)* Job 1 takes $5\ \text{min} \times 3^3 = 135$ min, 2.3 hours. Job 2 takes $5\ \text{min} \times 3^4 = 405$ min, 6.8 hours. Job 3 takes $2\ \text{min} \times 4^5 = 2048$ min, 34 hours. Job 4 takes $1\ \text{min} \times 3^7 = 2187$ min, 36 hours.
 
 *(c)* Job 4. An error of 1.5 in the size becomes $1.5^7 = 17$ in the time. For job 1 it is only $1.5^3 = 3.4$.
@@ -179,7 +181,7 @@ For (c) and (d) add up the errors of the right side and subtract those of the le
 ::: solution exr:lev-error-that-grows
 *(a)* The error is $1 + 5n$ kJ/mol, too weak.
 
-*(b)* 101 kJ/mol. For $n$ = 20 this is 101 of about 24 000 kJ/mol, 0.4 percent. For methane it is 6 of about 1200, 0.5 percent. In percent both are nearly equal, and in kJ/mol the large molecule is much worse.
+*(b)* 101 kJ/mol. For $n$ = 20 the energy is about $1759 + 19 \times 1220 = 24\,939$ kJ/mol, and 101 is 0.40 percent of it. For methane it is 6 of 1759, 0.34 percent. In percent the large molecule is only a little worse, and in kJ/mol it is 17 times worse.
 
 *(c)* Each molecule lies too high by $1 + 5n$. Right side: $2 \times 11 = 22$. Left side: $16 + 6 = 22$. The error is zero.
 

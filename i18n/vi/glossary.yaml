@@ -6060,7 +6060,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: antioxidant
-    vi: chất chống oxy hoá
+    vi: chất chống oxi hoá
     home: O1
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -10558,12 +10558,12 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: micelle
-    vi: mixen
+    vi: micelle
     home: P8
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: critical micelle concentration
-    vi: nồng độ mixen tới hạn
+    vi: nồng độ micelle tới hạn
     home: P8
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -10573,7 +10573,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: solubilization
-    vi: sự hoà tan hoá trong mixen
+    vi: sự hoà tan hoá trong micelle
     home: P8
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -10583,7 +10583,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: wormlike micelle
-    vi: mixen dạng sợi
+    vi: micelle dạng sợi
     home: P8
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -10873,7 +10873,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: plug flow reactor
-    vi: thiết bị phản ứng dòng đẩy lý tưởng
+    vi: thiết bị phản ứng dòng đẩy lí tưởng
     home: T6
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -11234,7 +11234,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: light-emitting diode
-    vi: điôt phát quang
+    vi: điốt phát quang
     home: M3
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -11334,7 +11334,7 @@ entries:
     source: choice of this project
     note: "in 3D is the everyday name; no textbook was opened for this term yet"
   - en: composite
-    vi: vật liệu compozit
+    vi: vật liệu composite
     home: M3
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -11440,7 +11440,7 @@ entries:
     source: choice of this project
     note: "phosphor is a word of E1 for a solid and is another thing; no textbook was opened for this term yet"
   - en: singlet oxygen
-    vi: oxy đơn bội
+    vi: oxygen đơn bội
     home: P9
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -11490,7 +11490,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: photoacid
-    vi: axit quang
+    vi: acid quang
     home: P9
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -11545,10 +11545,15 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: excited oxygen atom
-    vi: nguyên tử oxy kích thích
+    vi: nguyên tử oxygen kích thích
     home: P9
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: non-photochemical quenching
+    vi: sự dập tắt phi quang hoá
+    home: P9
+    source: choice of this project
+    note: no textbook was opened for this term yet
   - en: latent image
     vi: ảnh ẩn
     home: P9
@@ -11574,3 +11579,204 @@ entries:
     home: P9
     source: choice of this project
     note: "how many absorbed photons one event needs, the reciprocal of a yield; no textbook was opened for this term yet"
+  # E4 Geochemistry
+  - en: chondrite
+    vi: chondrite
+    home: E4
+    source: choice of this project
+    note: "a stony meteorite that never melted; no textbook was opened for this term yet"
+  - en: bulk silicate Earth
+    vi: phần silicate của Trái Đất
+    home: E4
+    source: choice of this project
+    note: "the mantle and the crust taken together; no textbook was opened for this term yet"
+  - en: enrichment factor
+    vi: hệ số làm giàu
+    home: E4
+    source: choice of this project
+    note: "here against aluminium and the chondrite; no textbook was opened for this term yet"
+  - en: classes of Goldschmidt
+    vi: phân loại Goldschmidt
+    home: E4
+    source: choice of this project
+    note: "four classes of elements: rock, iron, sulfur and air; no textbook was opened for this term yet"
+  - en: siderophile element
+    vi: nguyên tố ưa sắt
+    home: E4
+    source: choice of this project
+    note: "an element that goes with metallic iron; no textbook was opened for this term yet"
+  - en: lithophile element
+    vi: nguyên tố ưa đá
+    home: E4
+    source: choice of this project
+    note: "an element that goes with silicates and oxides; no textbook was opened for this term yet"
+  - en: chalcophile element
+    vi: nguyên tố ưa đồng
+    home: E4
+    source: choice of this project
+    note: "an element that goes with sulfur, as copper does; no textbook was opened for this term yet"
+  - en: atmophile element
+    vi: nguyên tố ưa khí
+    home: E4
+    source: choice of this project
+    note: "an element that stays in the air or in the water; no textbook was opened for this term yet"
+  - en: rock-forming mineral
+    vi: khoáng vật tạo đá
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ionic substitution
+    vi: sự thay thế ion
+    home: E4
+    source: choice of this project
+    note: "one ion in the place of another in a crystal; no textbook was opened for this term yet"
+  - en: coupled substitution
+    vi: sự thay thế cặp đôi
+    home: E4
+    source: choice of this project
+    note: "two ions change together, so that the charge stays zero; no textbook was opened for this term yet"
+  - en: solidus and liquidus
+    vi: đường rắn và đường lỏng
+    home: E4
+    source: choice of this project
+    note: "where melting starts and where it ends; no textbook was opened for this term yet"
+  - en: partial melting
+    vi: nóng chảy từng phần
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: decompression melting
+    vi: nóng chảy do giảm áp
+    home: E4
+    source: choice of this project
+    note: "a rock melts because its pressure falls; no textbook was opened for this term yet"
+  - en: crystal fractionation of a melt
+    vi: phân dị kết tinh
+    home: E4
+    source: choice of this project
+    note: "crystals leave the melt, and the rest changes; the fractional crystallisation of two salts is another row; no textbook was opened for this term yet"
+  - en: trace element
+    vi: nguyên tố vết
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: incompatible element
+    vi: nguyên tố không tương hợp
+    home: E4
+    source: choice of this project
+    note: "an element that the crystals of a rock do not take; no textbook was opened for this term yet"
+  - en: batch melting
+    vi: nóng chảy theo mẻ
+    home: E4
+    source: choice of this project
+    note: "the melt stays with its crystals until it leaves in one go; no textbook was opened for this term yet"
+  - en: rare-earth pattern
+    vi: biểu đồ đất hiếm
+    home: E4
+    source: choice of this project
+    note: "the rare earths of a rock, each divided by the chondrite; no textbook was opened for this term yet"
+  - en: europium anomaly
+    vi: dị thường europium
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: metamorphism
+    vi: biến chất
+    home: E4
+    source: choice of this project
+    note: "a rock changes its minerals and stays solid; no textbook was opened for this term yet"
+  - en: geothermometer
+    vi: địa nhiệt kế
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: geobarometer
+    vi: địa áp kế
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isochron
+    vi: đường đẳng thời
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: uranium-lead dating
+    vi: định tuổi uranium-chì
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: closure temperature
+    vi: nhiệt độ đóng
+    home: E4
+    source: choice of this project
+    note: "below it a mineral keeps the daughter atoms; no textbook was opened for this term yet"
+  - en: isotope thermometer
+    vi: nhiệt kế đồng vị
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mineral weathering
+    vi: phong hoá khoáng vật
+    home: E4
+    source: choice of this project
+    note: "the reaction of a silicate with water and carbon dioxide; no textbook was opened for this term yet"
+  - en: clay mineral
+    vi: khoáng vật sét
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: silicate thermostat
+    vi: bộ điều nhiệt silicate
+    home: E4
+    source: choice of this project
+    note: "weathering as the slow brake of the climate; no textbook was opened for this term yet"
+  - en: oxygen fugacity
+    vi: hoạt áp của oxygen
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mineral buffer
+    vi: hệ đệm khoáng vật
+    home: E4
+    source: choice of this project
+    note: "minerals that fix the oxygen fugacity at each temperature; no textbook was opened for this term yet"
+  - en: banded iron formation
+    vi: thành hệ sắt dải
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Great Oxidation Event
+    vi: sự kiện oxi hoá lớn
+    home: E4
+    source: choice of this project
+    note: "the first lasting oxygen of the air; no textbook was opened for this term yet"
+  - en: aquifer
+    vi: tầng chứa nước
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: saturation index
+    vi: chỉ số bão hoà
+    home: E4
+    source: choice of this project
+    note: "zero means that water and mineral are in balance; no textbook was opened for this term yet"
+  - en: ore deposit
+    vi: mỏ quặng
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hydrothermal fluid
+    vi: dung dịch nhiệt dịch
+    home: E4
+    source: choice of this project
+    note: "hot water that carries metals in the ground; no textbook was opened for this term yet"
+  - en: rock carbon cycle
+    vi: chu trình carbon chậm
+    home: E4
+    source: choice of this project
+    note: "the slow cycle of carbon between air, sea and rock; no textbook was opened for this term yet"
+  - en: runaway greenhouse
+    vi: hiệu ứng nhà kính mất kiểm soát
+    home: E4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"

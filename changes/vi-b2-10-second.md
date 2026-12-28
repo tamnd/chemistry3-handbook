@@ -1,0 +1,1 @@
+- Fixed: B2 Chapter 10 in Vietnamese, after a second reading: the glycolysis fills its trays in the water of the cell, not outdoors, and the horse, the bacterium and the person of three problems are called invented by us.

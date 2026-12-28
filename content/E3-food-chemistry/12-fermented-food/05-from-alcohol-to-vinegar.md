@@ -31,11 +31,11 @@ In biology a fermentation is a way without oxygen: pieces of the food itself tak
 
 50 g are $50/60.05 = \qty{0.833}{mol}$. By @eq:mbc-vinegar this needs as many moles of alcohol and of oxygen:
 
-$$ 0.833 \times 46.07 = \qty{38}{g}\ \text{of alcohol}, \qquad 0.833 \times 24.8 = \qty{21}{L}\ \text{of oxygen}. $$
+$$ \qty{0.833}{} \times \qty{46.07}{} = \qty{38}{g}\ \text{of alcohol}, \qquad \qty{0.833}{} \times \qty{24.8}{} = \qty{21}{L}\ \text{of oxygen}. $$
 
 Air holds 21 % of oxygen by volume, so about 100 L of air must give all their oxygen. The pH is
 
-$$ \mathrm{pH} \approx \tfrac12(4.76 - \lg 0.833) = \tfrac12(4.76 + 0.08) = 2.4 . $$
+$$ \mathrm{pH} \approx \tfrac12(\qty{4.76}{} - \lg \qty{0.833}{}) = \tfrac12(\qty{4.76}{} + \qty{0.08}{}) = \qty{2.4}{} . $$
 
 *Check.* 38 g of alcohol in a litre are 4.9 % by volume. A drink with 5 % of alcohol gives a vinegar with about 5 % of acid. That fits, and it is no accident: the acid is heavier than the alcohol by a factor of 1.30, and the alcohol is lighter than water by a factor of 0.79.
 :::

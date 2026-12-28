@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure p10-06-dose-ladder from figs/P10/p10-06-ladder.py, function ladder; fig:dse-ladder -->
-<metadata id="m3-figure">{"name": "p10-06-dose-ladder", "source": "figs/P10/p10-06-ladder.py", "function": "ladder", "labels": ["fig:dse-ladder"], "sha256": "d877ee4ae627e09b545f2ac81f005eb8aba2897287017039c9a967b7d119e5ae", "kind": "graph", "alt": "A ladder of nine doses on powers of ten from 0.0001 to 1000 millisievert, from the bottom up: one banana 0.0001; flight from Tokyo to Frankfurt 0.051; X-ray of the chest 0.1; potassium in the body 0.17; natural sources in the world 3.0; all sources in the United States 6.2; a typical scan 9; people who had to leave in 1986, 30; recovery workers 120. Beside each rung stands its time. All rungs have the same colour."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-dose-ladder", "source": "figs/P10/p10-06-ladder.py", "function": "ladder", "labels": ["fig:dse-ladder"], "sha256": "a828a17a69a8fd8303e8afa9e9d2f8c766b3de71b66a83410ec5e8b43315e5c1", "kind": "graph", "alt": "A ladder of nine doses on powers of ten from 0.0001 to 1000 millisievert, from the bottom up: one banana 0.0001; flight from Tokyo to Frankfurt 0.051; X-ray of the chest 0.1; potassium in the body 0.17; natural sources in the world 3.0; all sources in the United States 6.2; a typical scan 9; people who had to leave in 1986, 30; recovery workers 120. Beside each rung stands its time. All rungs have the same colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

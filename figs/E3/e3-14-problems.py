@@ -117,7 +117,7 @@ def people(c):
     assert (round(N(5)), round(N(0.9))) == (431, 9971)
     L = math.log10
     gx, ny = (0.3, 0.5, 1, 2, 5, 10), (100, 1000, 10000, 100000)
-    f = graph(c, (L(0.3), 1.0), (2, 5.1), (1.7, 1.55, 12.9, 6.6), [L(v) for v in gx], [L(v) for v in ny], "gap between the two risks, in people of 100", "people in each group", ["0.3", "0.5", "1", "2", "5", "10"], ["100", "1000", "10,000", "100,000"])
+    f = graph(c, (L(0.3), 1.0), (2, 5.1), (1.7, 1.55, 12.9, 6.6), [L(v) for v in gx], [L(v) for v in ny], "gap between the two risks, in people of 100", "people in each group", ["0.3", "0.5", "1", "2", "5", "10"], ["$10^2$", "$10^3$", "$10^4$", "$10^5$"])
     gs = np.geomspace(0.3, 9.6, 60)
     f.trace([L(g) for g in gs], [L(N(g)) for g in gs], CALM, 2.4)
     for g, t in ((5, "431"), (0.9, "9971")):
