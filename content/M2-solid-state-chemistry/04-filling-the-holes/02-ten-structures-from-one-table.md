@@ -38,7 +38,7 @@ Look at the filled holes from the side (@fig:hol-salt-and-nickel-arsenide). In s
 All large holes filled, in the cubic stack and in the hexagonal one. Beside each stack are two of its octahedra: in salt they share an edge, in nickel arsenide a face.
 :::
 
-Two ions with strong charges would not like this. Metal atoms that share electrons do. So you find the rock salt type among oxides and halides, and the nickel arsenide type among compounds of metals with sulfur, arsenic or antimony, which often look like metals themselves. The stack of these compounds is far from ideal, too. Hard balls ask for $c/a = 1.633$ (see @eq:ccp-axis-ratio), and nickel arsenide has 1.391.
+Two ions with strong charges repel each other, and here they are close. Metal atoms that share electrons are held together by it. So you find the rock salt type among oxides and halides, and the nickel arsenide type among compounds of metals with sulfur, arsenic or antimony, which often look like metals themselves. The stack of these compounds is far from ideal, too. Hard balls ask for $c/a = 1.633$ (see @eq:ccp-axis-ratio), and nickel arsenide has 1.391.
 
 ## Half of the small holes: two zinc sulfides {#sec:hol-half-small}
 
