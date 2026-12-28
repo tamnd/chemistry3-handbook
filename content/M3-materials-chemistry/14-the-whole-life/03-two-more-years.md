@@ -63,12 +63,14 @@ But a screw can be turned back. Then the lid, the ring and the box are what they
 
 So the joint has a job too, and we should write it down in full: hold, keep the water out, *and let go once in ten years when somebody asks*. If the last part of the sentence is missing, nobody will think of it.
 
+One line belongs to every repair on these pages. A thing with a plug, and the cell of a phone, are repaired by a shop or by a person who has learned it, and not at the kitchen table.
+
 ::: pitfall pit:las-swollen-cell (An old phone whose back no longer closes)
 A cell that gets thick, changes its shape or its colour, gets hot, leaks, smells or makes a noise is damaged, and it can catch fire. *Do not press it, do not charge it, and do not use it any more* [@usfabattery2026]. Nobody opens the phone, and nobody pricks the cell.
 
 Is it cool and quiet? Then an adult takes the phone away from people and from things that burn. Do not put it into a drawer or a bin. Ask the maker, the shop or the waste office of your town what comes next [@epabatteryfaq2026].
 
-Is it hot, does it hiss, smoke, leak or smell? Then nobody touches it, not even to carry it out. Everybody goes out, and you call the fire brigade [@usfabatterycommunity2026]. More about it stands in @sec:led-swollen.
+Is it hot, does it hiss, smoke, leak or smell? Then nobody touches it, not even to carry it out. If it burns or smokes, do not try to put it out. Everybody goes out, and you call the emergency number of your country [@usfabatterycommunity2026]. More about it stands in @sec:led-swollen.
 :::
 
 ## When new is better {#sec:las-new-is-better}
