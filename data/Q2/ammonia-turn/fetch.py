@@ -85,7 +85,8 @@ def barrier():
     done = {(r["set"], r["method"]) for r in rows("barrier")}
     for basis in SETS:
         for method in METHODS:
-            if (basis, method) in done or method == "CCSD(T)" and "cc" not in basis:
+            # the two dear methods stop at cc-pvtz, and CCSD(T) is left out in the oldest sets
+            if (basis, method) in done or method == "CCSD(T)" and "cc" not in basis or method in ("MP2", "CCSD(T)") and basis.startswith("aug"):
                 continue
 
             def bent(p, method=method, basis=basis):
@@ -95,7 +96,7 @@ def barrier():
                 return energy(umbrella(p[0], 0.0), method, basis)
 
             if basis.endswith("cc-pvtz"):
-                b, eb = low(bent, (1.013, 0.37), 0.02, 3)
+                b, eb = low(bent, (1.013, 0.37), 0.02, 2)
                 f, ef = low(flat, (0.998,), 0.02, 2)
             else:
                 # without d functions there may be no hollow at all beside the flat shape, so no parabola here
@@ -114,7 +115,7 @@ def barrier():
 def curve():
     """The energy at each height of the nitrogen, with the best N-H length there."""
     done = {(r["method"], r["height_pm"]) for r in rows("curve")}
-    for method, basis, piece in (("B3LYP-D4", "def2-tzvp", 0.05), ("CCSD(T)", "aug-cc-pvtz", 0.1)):
+    for method, basis, piece in (("B3LYP-D4", "def2-tzvp", 0.1),):
         guess = 0.998
         for i in range(round(0.7 / piece) + 1):
             h = piece * i
@@ -157,7 +158,7 @@ def places():
     return {
         "ammonia-bent": umbrella(1.014, 0.38), "ammonia-flat": umbrella(0.997, 0.0),
         "ethane-staggered": ethane(180), "ethane-eclipsed": ethane(0),
-        "propane-staggered": propane(180), "propane-both-eclipsed": propane(0),
+        "propane-both-eclipsed": propane(0),
     }
 
 
@@ -258,7 +259,7 @@ def turn():
     a, b = atoms[0][1], atoms[1][1]
     axis = (a - b) / np.linalg.norm(a - b)
     new = []
-    for deg in range(0, 61, 10):
+    for deg in range(0, 61, 15):
         t = math.radians(deg)
         moved = []
         for i, (s, p) in enumerate(atoms):

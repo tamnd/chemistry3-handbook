@@ -11,7 +11,12 @@ title: Solutions
 4. The hydrogen atom. The number goes with the root of curvature over mass, and hydrogen is about 35 times lighter than chlorine. Its number is about six times larger.
 :::
 
-{{CHK_UMBRELLA}}
+::: answer chk:sad-umbrella
+1. B. The nitrogen atom goes up and the hydrogen atoms go down, out of the plane. A and C stay in the plane, and there the ground rises.
+2. It says that there is no slope in the plane, so an optimizer that starts flat stays flat. It does not say what the flat place is. Here the list tells you: a valley. Flat $\ce{BH3}$ is the molecule itself.
+3. There is no minus in it. For this method the flat shape is a valley, and there is no pass and no umbrella. The method, or its set, is wrong for this molecule.
+4. No. The number 24.2 has the zero-point energy of the other motions in it, and 21.0 has not. Compare with 21.1 for nuclei at rest, and the error is 0.1.
+:::
 
 ::: answer chk:sad-uphill
 1. It goes up along the direction with the smallest curvature, and down along all others.

@@ -182,7 +182,7 @@ def yield_note(side, gone, e, g):
 
 
 def way():
-    """The way down from the half-chair, on both sides, in steps of 0.25 (unit of mass)^(1/2) angstrom."""
+    """The way down from the half-chair, on both sides, in at most 18 steps of 0.5 (unit of mass)^(1/2) angstrom."""
     if rows("way"):
         return
     import numpy as np
@@ -197,7 +197,7 @@ def way():
         k.kernel()
         return k.e_tot, k.nuc_grad_method().kernel().ravel() / w
 
-    points = follow(slope, b, x, 0.25 / BOHR, 45, 4e-5)
+    points = follow(slope, b, x, 0.5 / BOHR, 18, 4e-5)
     top = slope(x)[0]
     points = sorted(points + [(0.0, top, x)], key=lambda p: p[0])
     new = [["%.3f" % (a * BOHR), "%.7f" % e] + ["%.5f" % c for c in (y / w * BOHR)[:18]] for a, e, y in points]

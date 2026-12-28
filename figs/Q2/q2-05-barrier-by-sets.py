@@ -36,5 +36,5 @@ def chart(c):
     c.text((f(5, 0)[0], y1 - 0.25), STRUT + "with d functions on N", size="footnotesize", color="muted")
     for j, (m, color) in enumerate(METHODS):
         y = y1 - 0.75 - 0.4 * j
-        computed(c, (f(5.45, 0)[0], y + 0.02), color, r=2.6)
-        c.text((f(5.45, 0)[0] + 0.25, y), STRUT + m, pos="right", gap=0, color=color)
+        computed(c, (f(6.12, 0)[0], y + 0.02), color, r=2.6)
+        c.text((f(6.12, 0)[0] + 0.25, y), STRUT + m, pos="right", gap=0, color=color)

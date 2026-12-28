@@ -1,5 +1,5 @@
 """Q2, Chapter 5, fig:sad-not-the-line. The two valleys of ammonia with the levels of the nitrogen atom, and three numbers that are not the same."""
-from _q2_05 import BACK, FULL, MEASURED, PASS, STRUT, WAVE, figure, frame, lines, np, num, page, tint, umbrella_curve, umbrella_levels
+from _q2_05 import BACK, FULL, HYBRID, MEASURED, PASS, STRUT, figure, frame, lines, np, num, page, tint, umbrella_curve, umbrella_levels
 
 CM = 0.0119626566          # kJ/mol for 1 cm⁻¹
 
@@ -8,13 +8,13 @@ CM = 0.0119626566          # kJ/mol for 1 cm⁻¹
         alt="A curve with two valleys and a hill between them. Four horizontal lines are the levels: the lowest two lie so close that they look like one, the next two are a little apart. A violet arrow goes from the bottom of a valley to the top of the hill. A black arrow goes from the lowest level to the next one, and this is the line of the spectrum.")
 def chart(c):
     page(c, FULL, 3.4)
-    _, _, g, low, wall, _ = umbrella_curve("CCSD(T)")
-    e = umbrella_levels("CCSD(T)")
+    _, _, g, low, wall, _ = umbrella_curve("B3LYP-D4")
+    e = umbrella_levels("B3LYP-D4")
     x0, y0, x1, y1 = 1.3, 1.15, 9.3, 7.8
     top = 1000 * (int(wall / CM / 1000) + 1)
     f = frame(c, (-58, 58), (0, top), (x0, y0, x1, y1))
     x = np.linspace(-58, 58, 233)
-    c.path([f(a, b) for a, b in zip(x, g(x) / CM, strict=True) if b <= top], color=WAVE, width=2.0)
+    c.path([f(a, b) for a, b in zip(x, g(x) / CM, strict=True) if b <= top], color=HYBRID, width=2.0)
     c.segment((x0, y0), (x1, y0), color="ink", width=0.8)
     c.segment((x0, y0), (x0, y1), color="ink", width=0.8)
     for t in range(-40, 41, 20):

@@ -235,14 +235,15 @@ def pucker(xyz):
     return float(np.sqrt((z ** 2).sum())), math.degrees(math.atan2(math.hypot(x, y), q)), math.degrees(math.atan2(y, x)) % 360
 
 
-def ring_place(xyz, turn=0.0, tilt=18.0, flip=1):
+def ring_place(xyz, turn=0.0, tilt=18.0, flip=1, axes=None):
     """The ring laid down: its mean plane is horizontal, then a turn about the upright axis and a look from a little above. Three numbers for each atom,
     to the right, up on the page and toward the eye. `flip` = -1 gives the mirror image."""
     r = np.asarray(xyz, float)
     r = r - r[:6].mean(axis=0)
-    _, _, axes = np.linalg.svd(r[:6])
-    if np.linalg.det(axes) < 0:
-        axes[2] = -axes[2]
+    if axes is None:
+        _, _, axes = np.linalg.svd(r[:6])
+        if np.linalg.det(axes) < 0:
+            axes[2] = -axes[2]
     r = r @ axes.T
     r[:, 2] *= flip
     a, b = math.radians(turn), math.radians(tilt)
@@ -251,9 +252,42 @@ def ring_place(xyz, turn=0.0, tilt=18.0, flip=1):
     return np.stack([x, z * math.cos(b) + y * math.sin(b), z * math.sin(b) - y * math.cos(b)], axis=1), axes
 
 
-def ring_draw(c, at, xyz, scale=0.0085, turn=0.0, tilt=18.0, flip=1, h=True, rc=0.15, rh=0.085, color="#334155", arrows=None, k=0.6, pale=False):
+def laid_on(xyz, to):
+    """The shape turned until its ring lies on the ring of `to`, and how far the six atoms are apart on average, in pm."""
+    a, b = np.asarray(xyz, float), np.asarray(to, float)
+    a, b = a - a[:6].mean(axis=0), b - b[:6].mean(axis=0)
+    u, _, v = np.linalg.svd(a[:6].T @ b[:6])
+    turn = u @ np.diag([1, 1, np.sign(np.linalg.det(u @ v))]) @ v
+    a = a @ turn
+    return a, float(np.sqrt(((a[:6] - b[:6]) ** 2).sum(axis=1).mean()))
+
+
+def renamed(xyz, first, back):
+    """The same ring, counted from another atom and, with `back`, the other way round. The hydrogen atoms stay behind their carbon atoms."""
+    x = np.asarray(xyz, float)
+    order = [(first + (-i if back else i)) % 6 for i in range(6)]
+    home = [int(np.argmin(np.linalg.norm(x[:6] - q, axis=1))) for q in x[6:]]
+    return x[order + [6 + j for i in order for j, h in enumerate(home) if h == i]]
+
+
+def nearest(xyz, to, mirror=False):
+    """The way to count the atoms of a ring that brings it nearest to `to`, laid on it. With `mirror` the mirror image is taken."""
+    x = np.asarray(xyz, float) * (np.array([1, 1, -1]) if mirror else 1)
+    return min((laid_on(renamed(x, i, b), to) for i in range(6) for b in (False, True)), key=lambda w: w[1])
+
+
+def way_down():
+    """The stored way down from the half-chair, with the side of the chair first: length, energy in kJ/mol over the chair, the ring in pm."""
+    low = next(float(r["energy_small_set_Eh"]) for r in ring("shapes") if r["shape"] == "chair")
+    out = [(float(r["gone"]), (float(r["energy_Eh"]) - low) * KJ, 100 * np.array([[float(r[a + str(i)]) for a in "xyz"] for i in range(1, 7)])) for r in ring("way")]
+    if out[0][1] > out[-1][1]:
+        out = [(-a, b, x) for a, b, x in reversed(out)]
+    return out
+
+
+def ring_draw(c, at, xyz, scale=0.0085, turn=0.0, tilt=18.0, flip=1, h=True, rc=0.15, rh=0.085, color="#334155", arrows=None, k=0.6, pale=False, axes=None):
     """A ring of six carbon atoms, drawn as sticks and small balls. The hydrogen atoms are thin and light. Gives the places of the atoms on the page."""
-    q, axes = ring_place(xyz, turn, tilt, flip)
+    q, axes = ring_place(xyz, turn, tilt, flip, axes)
     p = np.asarray(at, float) + scale * q[:, :2]
     n = len(p)
     bonds = [(i, (i + 1) % 6) for i in range(6)]
@@ -296,6 +330,6 @@ def sheet(x, y):
 __all__ = ["AMMONIA", "BACK", "BAD", "BOHR", "Camera", "FORCE", "FULL", "GOOD", "HF", "HIGH", "HYBRID", "INK", "KJ", "LEFT", "LOW", "MAIN", "MARK",
            "MB", "MEASURED", "MIDDLE", "PASS", "RIGHT", "RING", "SHEET", "SHEET_PASSES", "SHEET_PEAK", "SLOPE", "STRUT", "VALLEYS", "VALLEY_COLOR",
            "WAVE", "ammonia", "arrow_rows", "atoms", "ball", "bar", "bead", "box", "by_others", "card", "climb", "computed", "down", "end_of",
-           "figure", "frame", "functools", "height", "hessian", "inside", "land", "lines", "math", "measured", "motion", "np", "num", "page",
+           "figure", "frame", "functools", "height", "hessian", "inside", "laid_on", "land", "lines", "math", "measured", "motion", "nearest", "np", "num", "page",
            "patch", "pl", "pucker", "ring", "ring_draw", "ring_heights", "ring_place", "roll", "rows", "sheet", "slope", "split", "table", "tint",
-           "track", "umbrella", "umbrella_curve", "umbrella_levels", "uphill", "waves_of"]
+           "track", "umbrella", "umbrella_curve", "umbrella_levels", "uphill", "waves_of", "way_down"]

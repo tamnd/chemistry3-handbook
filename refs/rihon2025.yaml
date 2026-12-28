@@ -1,0 +1,15 @@
+key: rihon2025
+type: article
+authors: [Jérôme Rihon, Sten Reynders, Vitor Bernardes Pinheiro, Eveline Lescrinier]
+title: "The pucke.rs toolkit to facilitate sampling the conformational space of biomolecular monomers"
+journal: "Journal of Cheminformatics"
+year: 2025
+volume: 17
+pages: "53"
+doi: 10.1186/s13321-025-00977-7
+url: https://doi.org/10.1186/s13321-025-00977-7
+accessed: 2026-12-28
+open: true
+note: "Open access, CC BY-NC-ND 4.0. Read in the full text of Europe PMC. It describes the ball of Cremer and Pople for a ring of six: chairs at the poles, boats at the equator."
+uses:
+  Q2/05: "The ball on which all shapes of a ring of six have a place."
