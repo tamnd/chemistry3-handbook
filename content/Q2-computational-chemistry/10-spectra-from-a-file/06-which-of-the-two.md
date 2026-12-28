@@ -74,7 +74,7 @@ You can do the same for the two bottles of this chapter. Here is our sentence: "
 @fig:irn-trust collects what was left over in this chapter, for waves and for shifts.
 
 ::: figure fig:irn-trust {fig=q2-10-how-far-to-trust width=1}
-What is left after the best repair. Left: bands of formaldehyde and acetone with the factors of CCCBDB. Right: the four carbon shifts of ethanol and acetone with tetramethylsilane as the reference. All with 6-31G*.
+What is left after the best repair. Left: the six bands of formaldehyde, for three methods with the factors of CCCBDB. Right: the thirteen carbon shifts with B3LYP, first with tetramethylsilane as the reference, then with the line through the other molecules. All with 6-31G*.
 :::
 
 - *Waves.* @trustwaves

@@ -273,7 +273,7 @@ def dots(c, where, left, name, hues, step):
         words(c, where[0] - 0.2, f(0, t)[1], str(t).replace("-", "$-$"), pos="left", size=SMALL)
     for i, (k, r) in enumerate(left.items()):
         for j, v in enumerate(r):
-            computed(c, [f(i + 0.5 + 0.09 * (j - (len(r) - 1) / 2), v)], color=hues[k])
+            computed(c, [f(i + 0.5 + min(0.09, 0.75 / len(r)) * (j - (len(r) - 1) / 2), v)], color=hues[k])
         words(c, f(i + 0.5, 0)[0], where[1] - 0.45, k, color=hues[k])
     words(c, where[0] - 0.9, where[3] + 0.45, name, pos="right", size=SMALL)
     return f

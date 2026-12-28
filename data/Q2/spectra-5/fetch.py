@@ -32,15 +32,14 @@ START = {
 }
 WAVES = list(START)[:10]
 KNOWN = ["tetramethylsilane", "ethanol-anti", "ethanol-gauche", "dimethyl-ether", "acetone", "acetic-acid", "methanol", "propene", "ethane", "propane"]
-FEW = ["tetramethylsilane", "ethanol-anti", "acetone"]
-# the order in which the chapter needs them; the three with the largest set stand last
+FEW = ["tetramethylsilane", "acetone"]
+# the order in which the chapter needs them; those with the largest set stand last
 JOBS = [("waves", "B3LYP", "6-31g*", s) for s in WAVES[:4]]
 JOBS += [("shieldings", "B3LYP", "6-31g*", s) for s in KNOWN]
 JOBS += [("waves", "HF", "6-31g*", "formaldehyde"), ("waves", "PBE", "6-31g*", "formaldehyde")]
 JOBS += [("waves", m, "6-31g*", "hydrogen-chloride") for m in ("HF", "B3LYP")]
 JOBS += [("waves", "B3LYP", "6-31g*", s) for s in WAVES[4:]]
-JOBS += [("waves", "HF", "6-31g*", "acetone"), ("waves", "PBE", "6-31g*", "acetone")]
-JOBS += [("shieldings", m, b, s) for m, b in (("HF", "6-31g*"), ("B3LYP", "3-21g"), ("B3LYP", "6-311g**")) for s in FEW]
+JOBS += [("shieldings", m, b, s) for m, b in (("HF", "6-31g*"), ("B3LYP", "6-311g**")) for s in FEW]
 ATOMS = {"formaldehyde": 4, "dimethyl-ether": 9, "ethanol-anti": 9, "ethanol-gauche": 9, "methanol": 6, "acetone": 10, "propene": 9, "ethane": 8, "acetaldehyde": 7, "water": 3, "tetramethylsilane": 17, "acetic-acid": 8, "propane": 11, "hydrogen-chloride": 2}
 HEAD = {
     "energies": ["method", "set", "functions", "structure", "energy_Eh", "dipole_D"],

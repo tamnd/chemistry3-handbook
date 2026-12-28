@@ -22,4 +22,4 @@ The shieldings of all sets are for the shape of B3LYP/6-31G*.
 - `fetch.py --check` counts the runs, the waves and the atoms, and looks for imaginary waves.
 - The walk downhill uses fitted pairs of electrons, and the waves are computed with no such fit. So the point stands a little away from the true lowest point. The walk ends at a slope five times smaller than usual.
 - Each number is that of a model: one molecule in empty space, with straight springs. The chapter compares waves and shieldings with measured values, and the misfit is much larger than the error of the arithmetic.
-- The tests with formaldehyde, acetone, ethanol and tetramethylsilane show how far the method and the set move the numbers.
+- Formaldehyde with three methods, and acetone and tetramethylsilane with two methods and two sets, show how far the method and the set move the numbers.

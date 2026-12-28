@@ -46,7 +46,7 @@ $$ \delta(\ce{CH3}) = @tmsb - @ethch3 = @dch3 \text{ ppm}, \qquad \delta(\ce{CH2
 Does the reference do more than set the zero? Look at @fig:irn-reference-work. @refworktext
 
 ::: figure fig:irn-reference-work {fig=q2-10-reference-does-half-the-work width=1}
-The CH₃ carbon atom of acetone by four ways to compute. Left: its shielding. Right: its shift, after the shielding of tetramethylsilane from the same way. The filled mark is measured.
+The CH₃ carbon atom of acetone by three ways to compute. Left: its shielding. Right: its shift, after the shielding of tetramethylsilane from the same way. The filled mark is measured.
 :::
 
 The rule behind it is an old friend from Chapter 2: an error that sits in both numbers falls out of the difference. It works as long as the two atoms are alike. *Tetramethylsilane and a CH₃ group are alike. Tetramethylsilane and a carbon atom of C=O are not.*
@@ -92,10 +92,10 @@ The line no longer needs tetramethylsilane. A bad result for the reference would
 
 ## The same atom in other sets {#sec:irn-sets}
 
-So far all shieldings came from one set of functions. @fig:irn-sets repeats four of them with a smaller set and with a larger one.
+So far all shieldings came from one set of functions. @fig:irn-sets repeats those of acetone with a larger set.
 
 ::: figure fig:irn-sets {fig=q2-10-shift-and-set width=1}
-The two carbon atoms of ethanol (anti) and the two of acetone with B3LYP and three sets, tetramethylsilane as the reference, at the shapes of B3LYP/6-31G*. The last column is measured.
+The two kinds of carbon atoms of acetone with B3LYP and two sets, tetramethylsilane as the reference, at the shapes of B3LYP/6-31G*. The last column is measured.
 :::
 
 @settext
