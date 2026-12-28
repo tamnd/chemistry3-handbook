@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("m1-05-calm-crowd", size=(FULL, 2.9), kind="graph",
-        alt="The mean length after each new chain against the number of chains, from 1 to 10,000 in factors of ten. Three lines begin at different heights and jump between about 3 and 20 units. After a hundred chains they are near 10, and after ten thousand chains they lie on the line at 10.")
+        alt="The mean length after each new chain against the number of chains, from 1 to 10,000 in factors of ten. Three lines begin at different heights and jump between 1 and about 13 units. After a hundred chains they are near 10, and after ten thousand chains they lie on the line at 10.")
 def calm(c):
     page(c, FULL, 2.9)
     f = graph(c, (0, 4), (0, 15), (1.2, 1.25, 12.6, 6.45), range(5), range(0, 16, 5), "number of chains", "mean length, units", xl=["1", "10", "100", "1000", "10{,}000"])

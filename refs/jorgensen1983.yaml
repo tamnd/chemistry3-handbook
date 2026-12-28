@@ -1,0 +1,15 @@
+key: jorgensen1983
+type: article
+authors: [William L. Jorgensen, Jayaraman Chandrasekhar, Jeffry D. Madura, Roger W. Impey, Michael L. Klein]
+title: Comparison of simple potential functions for simulating liquid water
+journal: Journal of Chemical Physics
+volume: 79
+issue: 2
+year: 1983
+pages: "926-935"
+doi: 10.1063/1.445869
+accessed: 2026-12-28
+open: false
+note: We read only the abstract, in OpenAlex. It compares six simple models of water, one of them TIP3P, with measured properties of the liquid. The charges of TIP3P are from lammpstip3p2026.
+uses:
+  Q2/09: "The paper in which the model TIP3P of water was compared with five others."

@@ -1,0 +1,1 @@
+- Fixed: M2 Chapter 2: what the symbol of salt is made of, that glycine is the one amino acid without a hand, how even the two hands of quartz are, and the first view of the seven boxes, where two of them looked flat.

@@ -1,0 +1,14 @@
+key: washburn1921
+type: article
+authors: [Edward W. Washburn]
+title: "The Dynamics of Capillary Flow"
+journal: "Physical Review"
+volume: 17
+number: "3"
+year: 1921
+pages: "273-283"
+doi: 10.1103/PhysRev.17.273
+open: false
+note: "Title and record only. The law is derived in our text."
+uses:
+  P8/03: "The paper with the law for water that walks into a narrow tube."

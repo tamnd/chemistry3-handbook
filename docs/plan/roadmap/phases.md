@@ -91,9 +91,9 @@ Total: 11 volumes, 7,484 pages.
 | 12 | T2 Transport Phenomena and Unit Operations | 606 | 15 | T1, P3 |
 | 13 | T4 Industrial Chemistry | 440 | 15 | T1, I1, O2 |
 | 14 | E3 Food Chemistry | 420 | 3 | B1 |
-| 15 | T3 Green Chemistry | 380 | 0 | O2, P3, E2 |
+| 15 | T3 Green Chemistry | 556 | 0 | O2, P3, E2 |
 
-Total: 15 volumes, 8,957 pages.
+Total: 15 volumes, 9,133 pages.
 
 ### Phase 6: year 4
 
