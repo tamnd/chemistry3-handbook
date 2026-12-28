@@ -8,7 +8,7 @@ inputs:
     step: 0.01
     start: 0.2
   - key: b
-    label: {en: "Bend, <var>b</var>, eV", vi: "Độ võng, <var>b</var>, eV"}
+    label: {en: "Bend, <var>b</var>, eV", vi: "Độ cong, <var>b</var>, eV"}
     min: 0
     max: 2.5
     step: 0.01
@@ -32,13 +32,13 @@ say:
     vi: "Ánh sáng là tử ngoại, không ai nhìn thấy."
   blue:
     en: "Violet or blue light. This is where lamps of this crystal are best."
-    vi: "Ánh sáng tím hoặc lam. Đây là chỗ đèn làm từ tinh thể này tốt nhất."
+    vi: "Ánh sáng tím hoặc xanh lam. Đây là chỗ đèn làm từ tinh thể này tốt nhất."
   green:
     en: "Green light on paper. In a real lamp it is hard to make."
     vi: "Trên giấy là ánh sáng lục. Trong đèn thật thì khó làm."
   red:
     en: "Yellow to red light on paper. With so much indium the crystal gets many faults."
-    vi: "Trên giấy là ánh sáng từ vàng đến đỏ. Với nhiều indium như vậy, tinh thể có nhiều lỗi."
+    vi: "Trên giấy là ánh sáng từ vàng đến đỏ. Với nhiều indium như vậy, tinh thể có nhiều chỗ hỏng."
   ir:
     en: "The light is infrared, and nobody sees it."
     vi: "Ánh sáng là hồng ngoại, không ai nhìn thấy."
