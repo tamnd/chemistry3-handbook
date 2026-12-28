@@ -39,7 +39,7 @@ The first sharp picture came in 1997 [@luger1997], and a sharper one in 2002 [@d
 
 *Compare.* In the entry, the middles of the pairs lie at 4.2 nm on average. Why less? The number 1.67 leaves out the ends, which run almost straight. If you count all 147 pairs in the entry, the angle is 1.83 turns, and the same sum gives 4.2 nm.
 
-*What does it mean?* One persistence length, 50 nm, goes round almost twice. This thread does not like to... it resists each bit of that bend, and somebody pays.
+*What does it mean?* One persistence length, 50 nm, goes round almost twice. A piece that would lie nearly straight in water is bent to a tight circle. Somebody pays for this.
 :::
 
 ## Plus and minus {#sec:pkg-plus-and-minus}
@@ -63,7 +63,7 @@ You wrote down a number at the start. Now count.
 Your number was perhaps 300. That is a good thought, and it would make a bead with no charge at all. But a bead without charge would stick to all its neighbours, and the ball would be a lump. A cell needs a thread that is packed *and* can be opened.
 
 ::: figure fig:pkg-plus-minus {fig=b3-03-plus-and-minus-of-a-bead width=1}
-Where the plus charges of the eight proteins are. About one in three sits on the tails, the loose ends that reach out past the DNA. Counted from the list of units of entry 1KX5 [@davey2002].
+Where the plus charges of the eight proteins are. Nearly two in five sit on the tails, the loose ends that reach out past the DNA. We took 220 of the 980 units as tails. Counted from the list of units of entry 1KX5 [@davey2002].
 :::
 
 The tails deserve a second look. At the end of each histone, some 15 to 35 units have no fixed fold. They hang out between the turns of DNA into the water, and they are full of lysine. The first 20 units of H4 have eight plus charges and not one minus. A thread of plus charges next to threads of minus charges: it reaches for the DNA of its own bead and for the bead next door.
@@ -71,14 +71,14 @@ The tails deserve a second look. At the end of each histone, some 15 to 35 units
 ## The price of the bend {#sec:pkg-price}
 
 ::: figure fig:pkg-price {fig=b3-03-price-of-a-bend width=1}
-The price to bend 146 pairs to a circle, against its radius. Computed from the persistence length of 50 nm at 25 °C. The dots mark the two radii of the example.
+The price to bend 146 pairs to a circle, against its radius. Computed from the persistence length of 50 nm at 25 °C. The two crosses mark the two radii of the example.
 :::
 
-A stiff thread can be bent, and we know the price from its persistence length $P$. For a length $L$ on a circle of radius $R$ it is
+A stiff thread can be bent, and we know the price from its persistence length $P$. For a length $L$ on a circle of radius $r$ it is
 
-$$ E = RT\,\frac{PL}{2R_\mathrm{c}^2} , $$ {#eq:pkg-bend}
+$$ E = RT\,\frac{PL}{2r^2} , $$ {#eq:pkg-bend}
 
-where $R_\mathrm{c}$ is the radius of the circle and $RT$ is 2.48 kJ/mol at 25 °C. With 4.6 nm the price is 142 kJ/mol, and with 4.2 nm it is 170 kJ/mol. That is about 1 kJ/mol for each pair, and as much as five ATP bring in a cell.
+and $RT$ is 2.48 kJ/mol at 25 °C. A problem at the end of the chapter derives it. With 4.6 nm the price is 142 kJ/mol, and with 4.2 nm it is 170 kJ/mol. That is about 1 kJ/mol for each pair, and as much as about three ATP bring in a cell.
 
 Who pays? The path in the entry shows it. Each time the backbone of the DNA turns its inner side to the protein, a few contacts form: a lysine or arginine near a phosphate, and hydrogen bonds from the NH of the protein chain. That happens at 14 places, about ten pairs apart. If the whole bead holds by about 150 kJ/mol more than the bend costs, the 14 places must bring 300 together, some 20 each. This is our estimate. For the 150 we take a computed value of 159 kJ/mol with an uncertainty of 29 [@fenley2010]. Such numbers depend much on the salt.
 

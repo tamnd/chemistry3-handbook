@@ -38,7 +38,7 @@ People glue the thread to its neighbours in the closed nucleus, cut it, and read
 
 One step up, each chromosome has a place of its own. It does not spread through the whole nucleus; its *territory* is one to a few micrometres wide [@wikipediaterritories2026]. Chapter 6 needs these loops, for a switch can lie far from its gene on the thread, and near to it in space.
 
-And the X that you know from pictures? That is a chromosome in a cell that divides. For about one hour of twenty, it is packed ten times as densely, so that it can be pulled across the cell without a break. Then it is two copies held together in the middle. In the other nineteen hours there is no X.
+And the X that you know from pictures? That is a chromosome in a cell that divides. For about one hour of twenty it is packed to a short, firm rod, so that it can be pulled across the cell without a break [@bionumberscellcycle2026]. Then it is two copies held together in the middle. In the other nineteen hours there is no X.
 
 ## How full is it? {#sec:pkg-how-full}
 
@@ -51,7 +51,7 @@ And the X that you know from pictures? That is a chromosome in a cell that divid
 
 *The beads:* there are $6.2\times10^9/200 = 31$ million. Each is a flat drum of 11 nm by 5.5 nm, so 523 nm³. Together they take 16 µm³, or 3 percent. The free thread between them adds 0.3 percent.
 
-*What does it mean?* Of the nucleus 97 parts in 100 are something else: water, other proteins, RNA. If the ball is a football, the thread is a teaspoon and a half of stuff... *Room is not the difficulty.*
+*What does it mean?* Of the nucleus 97 parts in 100 are something else: water, other proteins, RNA. If the nucleus were a football of 5.6 litres, all its beads would fill one small cup of 0.17 litres. *Room is not the difficulty.*
 :::
 
 ::: figure fig:pkg-how-full {fig=b3-03-how-full-is-a-nucleus width=1}
@@ -62,12 +62,12 @@ So the riddle of the first page looks different now. The thread fits thirty time
 
 ## Find a page {#sec:pkg-find}
 
-How does a protein find its page of ten letters among six thousand million pairs? Suppose that it reads the thread from one end like a book. At 1000 pairs in a second it needs 72 days. Now let it swim. A middle-sized protein crosses a nucleus of 10 µm in about two seconds, if nothing holds it (@sec:pkg-how-full tells you why there is room). It touches the thread at a random place, looks at a few letters, leaves, and touches again somewhere else. And there is not one searcher but thousands of the same kind. So a page is found in minutes.
+How does a protein find its page of ten letters among six thousand million pairs? Suppose that it reads the thread from one end like a book. At 1000 pairs in a second it needs 72 days. Now let it swim. A protein of middle size crosses a nucleus of 10 µm in about two seconds, if nothing holds it [@bionumbersdiffusion2026]. It touches the thread at a random place, looks at a few letters, leaves, and touches again somewhere else. A sum for a target of 3 nm says that one such swimmer needs about 20 minutes to hit one given place. With a thousand of them it takes seconds, and each stop at a wrong page makes it longer. Our estimate is rough, but it says *minutes* and not months.
 
 This works only because the thread is *open to the water*. In a crystal of DNA nobody could search. And here the beads matter once more: a page that is wound on a bead is read badly. The cell decides which pages lie free. It uses machines that push beads along the thread and pay with ATP, and it uses small marks.
 
 ::: example ex:pkg-beads-in-a-cell (How much protein does the thread need?)
-**How many beads does a human cell have, how many histones is that, and what do they weigh next to the DNA?** *One bead for 200 pairs.*
+**How many beads does a human cell have, how many histones are they, and what do they weigh next to the DNA?** *One bead for 200 pairs.*
 
 *Beads:* $6.2\times10^9/200 = 3.1\times10^7$, so 31 million.
 

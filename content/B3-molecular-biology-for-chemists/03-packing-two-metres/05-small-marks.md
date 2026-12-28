@@ -30,7 +30,7 @@ The second mark sits on the tails. An enzyme takes the acetyl group of acetyl-Co
 
 What does the loss of a plus do? The first 20 units of H4 have eight plus charges. Three acetyl groups leave five. The tail holds the DNA next door less well, and the heap becomes looser. The bead itself stays: most of its hold comes from the folded middle and not from the tails [@fenley2010]. The second effect is as important. Some proteins have a pocket that fits an acetylated lysine, and they come and bring others with them. So the mark is a change of charge *and* a sign to read.
 
-Do not take the marks for a second code that decides all. Often it is open whether a mark opens a page, or whether it is left there because the page was open. Many marks come and go within minutes or hours. Chapter 6 says who reads.
+Do not take the marks for a second code that decides all. Often it is open whether a mark opens a page, or whether it is left there because the page was open. Acetyl groups are put on and taken off all the time. Chapter 6 says who reads.
 
 ## A mark that is copied {#sec:pkg-copied}
 
@@ -40,7 +40,7 @@ An acetyl group sits on a protein. When the thread is copied, the old beads go t
 One place CG through a copying. Both strands are marked. After the copying each daughter has one marked strand and one new, bare one. The enzyme finds such half-marked places and marks the new strand.
 :::
 
-After the copying each double strand has one old strand with the mark and one new strand without it. Now an enzyme comes that likes nothing... that works fast at *half-marked* places and slowly at bare ones. It puts the methyl on the new strand, and both daughters are as the mother was. A place without a mark stays without one. The enzyme is right at more than 95 of 100 places [@vilkaitis2005]. This is far worse than the copying of letters. After ten rounds with 95 percent each, $0.95^{10} = 60$ percent of the marks would be left. So other enzymes must mend the pattern, and it can change where letters stay.
+After the copying each double strand has one old strand with the mark and one new strand without it. Now an enzyme comes that works fast at *half-marked* places and slowly at bare ones. It puts the methyl on the new strand, and both daughters are as the mother was. A place without a mark stays without one. The enzyme is right at more than 95 of 100 places [@vilkaitis2005]. This is far worse than the copying of letters. After ten rounds with 95 percent each, $0.95^{10} = 60$ percent of the marks would be left. So other enzymes must mend the pattern, and it can change where letters stay.
 
 In this way a cell of the liver and a cell of the skin can have the same text, keep different pages closed, and pass this on to their daughter cells. Biology calls this field *epigenetics*, and you will meet the marks as a code in *Protein and RNA Engineering*.
 
