@@ -14,12 +14,12 @@ Two glasses with oil, water and surfactant. The left one is milky, with drops of
 A **microemulsion** is a clear mixture of oil, water and surfactant that is *stable*: it has the lowest free energy for its parts, forms by itself and does not separate. Its drops, or the threads of oil and water in it, are some 10 to 100 nm wide.
 :::
 
-The name is an unlucky one. It sounds like an emulsion with smaller drops, and it is another thing. A review draws the line in this way [@leng2024]:
+The name is an unlucky one. It sounds like an emulsion with smaller drops, and it is another thing. A review draws the line in this way [@leng2024]. The last two rows are in our own words.
 
 | | Emulsion | Nanoemulsion | Microemulsion |
 | ----------------- | ------------------- | ------------------- | ------------------- |
 | Size of the drops | 1 to 10 µm | 20 to 500 nm | 10 to 100 nm |
-| Looks | milky | clear to milky | clear |
+| Looks | milky | clear to milky | clear, or a little cloudy |
 | Made by | force | much force | itself |
 | Lasts | hours to months | months, perhaps years | for ever, at its temperature |
 

@@ -2,7 +2,7 @@
 title: Three shapes from one number
 ---
 
-Roll a sheet of paper to a pointed cone. Lay a second one beside it, a third, a tenth, each with its point in the middle. They go round, and the ring closes. Now take plain tubes, as wide at one end as at the other. Lay them side by side, and you get a wall that never turns. The cones do not know what a ring is, and the tubes know nothing of a wall. *The shape of the piece became the shape of the crowd.*
+Roll a sheet of paper to a pointed cone. Lay a second one beside it, a third, a tenth, each with its point in the middle. They go round, and the ring closes. Now take plain tubes, as wide at one end as at the other. Lay them side by side, and you get a wall that never turns. The cones do not know what a ring is, and the tubes know nothing of a wall. *The shape of the piece became the shape of the crowd.* When pieces find their order without a plan and without a builder, chemists call it **self-assembly**.
 
 ## A number for a cone {#sec:pck-number}
 

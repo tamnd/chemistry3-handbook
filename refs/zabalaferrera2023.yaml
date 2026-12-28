@@ -11,4 +11,4 @@ doi: 10.3390/membranes13020129
 open: true
 note: "CC BY. The paper collects values for the same lipid from 2.1e-20 to 11e-20 J. They depend on the method."
 uses:
-  P8/9: "How stiff a sheet of lipids is against bending."
+  P8/09: "How stiff a sheet of lipids is against bending."
