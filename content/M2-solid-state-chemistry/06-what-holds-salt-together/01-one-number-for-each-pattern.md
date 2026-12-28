@@ -6,7 +6,7 @@ title: One Number for Each Pattern
 
 Take two ions with the charges +1 and −1 at the distance $r_0$. They pull each other with some energy. Now put the same two ions into a crystal. How many times larger is the energy for one pair? This factor is the Madelung constant $M_\mathrm{A}$ (@def:cyc-madelung-constant), and the pull of the whole crystal is
 
-$$ E_\mathrm{pull} = -M_\mathrm{A}\,\frac{C\,\lvert z_+z_-\rvert}{r_0}, \qquad C = \qty{138935}{kJ.pm/mol}. $$ {#eq:hld-pull}
+$$ E_\text{pull} = -M_\mathrm{A}\,\frac{C\,\lvert z_+z_-\rvert}{r_0}, \qquad C = \qty{138935}{kJ.pm/mol}. $$ {#eq:hld-pull}
 
 Look at what the constant does *not* contain. The charges stand beside it, and the distance stands beside it. Blow the crystal up to twice its size: every distance doubles, and the ratios between them stay. So the constant stays too. It knows the pattern of plus and minus, and nothing else.
 

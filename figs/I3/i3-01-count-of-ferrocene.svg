@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-01-count-of-ferrocene from figs/I3/i3-01-clouds.py, function count; fig:snd-count -->
-<metadata id="m3-figure">{"name": "i3-01-count-of-ferrocene", "source": "figs/I3/i3-01-clouds.py", "function": "count", "labels": ["fig:snd-count"], "sha256": "badc43be0f3deb2ea15f8de346bee9a3da0464c509b9ca85801a089e09575d5b", "kind": "drawing", "alt": "Two sheets. With neutral pieces: iron 8, ring 5, ring 5, total 18. With ions: iron two plus 6, ring minus 6, ring minus 6, total 18. Under each the dots."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-count-of-ferrocene", "source": "figs/I3/i3-01-clouds.py", "function": "count", "labels": ["fig:snd-count"], "sha256": "9fd4828ca1ebfd4bc619caa4a6421a876149375cad069e12d6b0d8ef3fa77e0a", "kind": "drawing", "alt": "Two sheets. With neutral pieces: iron 8, ring 5, ring 5, total 18. With ions: iron two plus 6, ring minus 6, ring minus 6, total 18. Under each the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -27,7 +27,7 @@ $$ \frac{\qty{20300}{J}}{2 \times \qty{47890}{m^2}} = \qty{0.21}{J/m^2}. $$
 Somebody has measured it. In vacuum at 77 K the cost was 0.283 J/m² [@gutshall1965]. Our stiff halves give three quarters of it, which is fair for so simple a picture.
 
 Now a face of 1 cm². With the measured value the two new faces cost
-$$ 2 \times 0.283 \times 10^{-4} = \qty{5.7e-5}{J}. $$
+$$ 2 \times \qty{0.283e-4}{} = \qty{5.7e-5}{J}. $$
 This energy lifts one gram by 6 mm. A strong crystal splits for a tiny price, if the force gets to work at one line of ions after the other.
 :::
 

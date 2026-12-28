@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-14-error-with-is-because from figs/E3/e3-14-people.py, function because; fig:trl-error-because -->
-<metadata id="m3-figure">{"name": "e3-14-error-with-is-because", "source": "figs/E3/e3-14-people.py", "function": "because", "labels": ["fig:trl-error-because"], "sha256": "041ac38cb056c972bb8102408912f3251a0b858ce9a36b1125f0601a23bc609d", "kind": "drawing", "alt": "Left, a wrong picture: an arrow goes from an umbrella to a wet street, and a red cross lies over the arrow. Right, a better picture: a cloud with rain stands above, and one arrow goes from it to the umbrella and one to the wet street."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-error-with-is-because", "source": "figs/E3/e3-14-people.py", "function": "because", "labels": ["fig:trl-error-because"], "sha256": "6c986918d42ce68aba0da5866b31d13a8c74040ff30c9061bdd327148d7d9677", "kind": "drawing", "alt": "Left, a wrong picture: an arrow goes from an umbrella to a wet street, and a red cross lies over the arrow. Right, a better picture: a cloud with rain stands above, and one arrow goes from it to the umbrella and one to the wet street."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

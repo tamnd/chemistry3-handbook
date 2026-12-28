@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="201.67pt" viewBox="0 0 361.26 201.67">
 <!-- figure i3-01-longer-by-each-electron from figs/I3/i3-01-clouds.py, function longer; fig:snd-longer -->
-<metadata id="m3-figure">{"name": "i3-01-longer-by-each-electron", "source": "figs/I3/i3-01-clouds.py", "function": "longer", "labels": ["fig:snd-longer"], "sha256": "badc43be0f3deb2ea15f8de346bee9a3da0464c509b9ca85801a089e09575d5b", "kind": "graph", "alt": "Distance from metal to carbon against the count. 15 for vanadium 226.9 picometres, 18 for iron 206.4, 19 for cobalt about 210, 20 for nickel 217.3 with a spread from 212.5 to 218.6."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-longer-by-each-electron", "source": "figs/I3/i3-01-clouds.py", "function": "longer", "labels": ["fig:snd-longer"], "sha256": "9fd4828ca1ebfd4bc619caa4a6421a876149375cad069e12d6b0d8ef3fa77e0a", "kind": "graph", "alt": "Distance from metal to carbon against the count. 15 for vanadium 226.9 picometres, 18 for iron 206.4, 19 for cobalt about 210, 20 for nickel 217.3 with a spread from 212.5 to 218.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i3-01-summary-two-drawings from figs/I3/i3-01-tables.py, function summary; fig:snd-summary -->
-<metadata id="m3-figure">{"name": "i3-01-summary-two-drawings", "source": "figs/I3/i3-01-tables.py", "function": "summary", "labels": ["fig:snd-summary"], "sha256": "286fc80cfedd478285a96580b9229df6b06b903a2674a168906751c4e5cf3234", "kind": "drawing", "alt": "A table of five questions. Kinds of hydrogen: tied 3, sandwich 1, measured 1. Neighbours of iron: 2, 10, 10. Dipole: depends, 0, 0. Moment: probably not 0, 0 with the ladder, 0. Turning: around one line, around the axis, a hill of 3.8."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-summary-two-drawings", "source": "figs/I3/i3-01-tables.py", "function": "summary", "labels": ["fig:snd-summary"], "sha256": "20eec9cb429d8f5ff6ac5eba504368b64e128010f186a7f2fc9ef8f1c417c5d0", "kind": "drawing", "alt": "A table of five questions. Kinds of hydrogen: tied 3, sandwich 1, measured 1. Neighbours of iron: 2, 10, 10. Dipole: depends, 0, 0. Moment: probably not 0, 0 with the ladder, 0. Electrons counted at iron: 10, 18, a count only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

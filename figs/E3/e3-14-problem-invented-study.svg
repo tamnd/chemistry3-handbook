@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure e3-14-problem-invented-study from figs/E3/e3-14-problems.py, function study; fig:trl-problem-study -->
-<metadata id="m3-figure">{"name": "e3-14-problem-invented-study", "source": "figs/E3/e3-14-problems.py", "function": "study", "labels": ["fig:trl-problem-study"], "sha256": "fc7ac6f3befddcc156cfa850ec04e81f78539dd6972dafcf42d17a901c3bf866", "kind": "drawing", "alt": "Two boxes. People who eat the food: 1000, and 38 of them ill. People who do not: 1000, and 82 of them ill. Below stands an empty field: age, not stated."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-problem-invented-study", "source": "figs/E3/e3-14-problems.py", "function": "study", "labels": ["fig:trl-problem-study"], "sha256": "603faee6e36fff272716c2c888584dafc4a45a1ab1739d2d5ec8e607d4d8891c", "kind": "drawing", "alt": "Two boxes. People who eat the food: 1000, and 38 of them ill. People who do not: 1000, and 82 of them ill. Below stands an empty field: age, not stated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
