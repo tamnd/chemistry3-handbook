@@ -1,7 +1,7 @@
 ---
 title: Một ngọn núi trong một mạch nước
 source: content/E4-geochemistry/09-weathering/04-a-mountain-in-a-spring.md
-source_hash: 86aa5bf0
+source_hash: c132d716
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Sáu chất hoà tan trong tuyết, trong các mạch theo mùa và trong các m
 
 Table: Nước trung bình của dãy Sierra Nevada, tính từ số miligam trong [@feth1964]. Silica được viết là $\ce{SiO2}$, như trong nguồn. Trong nước nó là $\ce{H4SiO4}$, mol đổi mol thì như nhau.
 
-Hãy đọc các cột trước khi tính. Tuyết hầu như không có silica, còn mạch thứ nhất có nhiều gấp một trăm lần. Vậy silica đến từ đá. Chloride thì ngược lại: mạch thứ nhất có đúng bằng tuyết. Granite hầu như không cho chút nào. Nếu chloride chỉ đi cùng dòng nước, nó còn cho biết bao nhiêu nước đã bay hơi, vì bay hơi làm nó đậm lên. Một người khách như thế gọi là *chất chỉ thị dòng*. Nhưng ở đây các tác giả nhắc ta phải cẩn thận. Đất sét trong nước hơi chua có thể giữ chloride lại. Gần một nửa số mẫu nước dưới đất của họ không có nhiều chloride hơn tuyết trung bình, dù không khí vùng núi này có thể làm bay hơi nhiều nước. Vì thế họ không nói được bao nhiêu nước đã mất [@feth1964].
+Hãy đọc các cột trước khi tính. Tuyết hầu như không có silica, còn mạch thứ nhất có nhiều gấp một trăm lần. Vậy silica đến từ đá. Chloride thì ngược lại: mạch thứ nhất có đúng bằng tuyết. Granite hầu như không cho chút nào. Nếu chloride chỉ đi cùng dòng nước, nó còn cho biết bao nhiêu nước đã bay hơi, vì bay hơi làm nó đậm lên. Một người khách như thế gọi là *chất chỉ thị dòng*. Nhưng ở đây các tác giả nhắc ta phải cẩn thận. Đất sét trong nước hơi chua có thể giữ chloride lại. Ở 35 trong 56 mạch quanh năm, nước không có nhiều chloride hơn tuyết trung bình, dù không khí vùng núi này có thể làm bay hơi nhiều nước. Vì thế họ không nói được bao nhiêu nước đã mất [@feth1964].
 
 ::: figure fig:wea-snow-goes {fig=e4-09-where-the-snow-goes width=1}
 Hai lối đi của cùng thứ tuyết đã tan. Lối ngắn đi qua đất và lớp đá đã mục, lối dài đi qua các khe nứt của granite. Hình vẽ, không theo tỉ lệ.
