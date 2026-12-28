@@ -61,4 +61,4 @@ Không nghĩa nào trong ba nghĩa là nói dối. Lời nói dối bắt đầu
 4. "Khu đất này an toàn cho buôn bán và công nghiệp."
 :::
 
-Trở lại khoảng sân của tiệm giặt khô. Sau năm mươi năm, dung môi ở đâu? Mặt trước cách đó khoảng 1,6 km, trên mỗi hạt ở quãng giữa có một lượng vết, và ở chỗ cái ống có thể vẫn còn những giọt nằm trên lớp đất sét. Có ai mang nó về được không? Không phải tất cả. Nhưng người ta có thể chặn nó trước cái giếng của làng, để cho sắt hoặc vi sinh vật lấy chlorine ra khỏi những gì đi tới, và cứ vài năm lại xem một lần. Như thế ít hơn "như trước kia". Nhưng nó nhiều hơn không có gì rất nhiều.
+Trở lại khoảng sân của tiệm giặt khô. Sau năm mươi năm, dung môi ở đâu? Mặt trước cách đó khoảng 1,6 km, trên mỗi hạt ở quãng giữa còn một chút, và ở chỗ cái ống có thể vẫn còn những giọt nằm trên lớp đất sét. Có ai mang nó về được không? Không phải tất cả. Nhưng người ta có thể chặn nó trước cái giếng của làng, để cho sắt hoặc vi sinh vật lấy chlorine ra khỏi những gì đi tới, và cứ vài năm lại xem một lần. Như thế ít hơn "như trước kia". Nhưng nó nhiều hơn không có gì rất nhiều.
