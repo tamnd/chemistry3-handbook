@@ -1,0 +1,16 @@
+key: aumesquet2022
+type: article
+authors: [Miguel-Ángel Aumesquet-Carreto, Bartolomé Ortega-Delgado, Lourdes García-Rodríguez]
+title: "Opportunities of Reducing the Energy Consumption of Seawater Reverse Osmosis Desalination by Exploiting Salinity Gradients"
+journal: Membranes
+year: 2022
+volume: 12
+issue: 11
+pages: "1045"
+doi: 10.3390/membranes12111045
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9694509/
+accessed: 2026-12-26
+open: true
+note: "Licence CC BY 4.0. The introduction was read. It gives the energy for a cubic metre of fresh water from a lake, from the ground and from the sea, below 3 kWh for the stage with the membranes and above 3 kWh for the whole plant."
+uses:
+  T2/12: "What real plants need for a cubic metre of fresh water."

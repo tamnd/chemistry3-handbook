@@ -634,19 +634,19 @@
     vi: công tách tối thiểu
   forms:
     en: [minimum work of separation]
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/01-the-lowest-price
   prerequisites: [chemical-potential]
 - id: reverse-osmosis
   term:
     en: reverse osmosis
     vi: sự thẩm thấu ngược
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/02-push-against-the-salt
   prerequisites: [osmotic-pressure]
 - id: concentration-polarization
   term:
     en: concentration polarization
     vi: phân cực nồng độ
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/03-salt-piles-up
   prerequisites: [stagnant-film, reverse-osmosis]
 - id: breakthrough-curve
   term:
@@ -654,7 +654,7 @@
     vi: đường cong thoát
   forms:
     en: [breakthrough curves]
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/05-a-front-that-walks
   prerequisites: [packed-bed]
 
 # T3 Green Chemistry
