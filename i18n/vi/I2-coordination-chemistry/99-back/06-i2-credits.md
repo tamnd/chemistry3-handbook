@@ -79,7 +79,7 @@ Mỗi chương kết thúc bằng phần ghi chú riêng, nơi các khẳng đ�
 
 Đằng sau những cánh cửa này, chưa phải tập nào cũng viết xong. Kế hoạch của bộ sách nằm ở github.com/tamnd/chemistry3-handbook, và ở đó có ghi tập nào đã xong.
 
-- *Vì sao lại là hai và ba, mà không bao giờ là kiểu khác?* Tập F7, Tính đối xứng và lí thuyết nhóm trong hoá học. Cái bảng nhỏ ở phần đầu sách có lí do của nó ở đó.
+- *Vì sao lại là hai và ba, mà không bao giờ là kiểu khác?* Tập F7, Đối xứng và lí thuyết nhóm trong hoá học. Cái bảng nhỏ ở phần đầu sách có lí do của nó ở đó.
 - *Nếu kim loại giữ carbon thì sao?* Tập I3. Carbon monoxide đứng cuối hàng của chúng ta, còn ở đó nó mở đầu cho cả một ngành hoá học.
 - *Vì sao nhiều ion có ba dải chứ không phải một?* Tập I6 có phổ và từ tính của những ion nhiều electron d, và phần mà orbital góp thêm vào momen.
 - *Một phối tử tìm đường vào bằng cách nào?* Tập I7 đi tiếp từ chỗ Chương 12 dừng lại. Tập P4, Động hoá học, có những định luật tốc độ nằm bên dưới.
