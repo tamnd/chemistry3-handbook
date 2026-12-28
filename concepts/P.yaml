@@ -2654,19 +2654,19 @@
     vi: axit quang
   forms:
     en: [photoacids]
-  home: P9/08-excited-molecules-are-new-molecules
+  home: P9/08-excited-molecules-are-new-molecules/01-an-acid-for-nanoseconds
   prerequisites: [acid, jablonski-diagram]
 - id: forster-cycle
   term:
     en: Förster cycle
     vi: chu trình Förster
-  home: P9/08-excited-molecules-are-new-molecules
+  home: P9/08-excited-molecules-are-new-molecules/02-around-a-square
   prerequisites: [photoacid]
 - id: excited-state-redox
   term:
     en: redox of an excited state
     vi: tính oxi hoá khử của trạng thái kích thích
-  home: P9/08-excited-molecules-are-new-molecules
+  home: P9/08-excited-molecules-are-new-molecules/04-giver-and-taker-at-once
   prerequisites: [electrode-potential, jablonski-diagram]
 - id: photoisomerization
   term:
