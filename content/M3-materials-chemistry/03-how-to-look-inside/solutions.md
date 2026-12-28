@@ -196,7 +196,7 @@ Turn the rule round: $Z = 1 + \sqrt{E_\mathrm{ph}/10.2}$. For the loss, divide w
 3. $\sin 9.3° = 0.1616$, so $d = 154.06/0.3232 = \qty{477}{pm}$. This is the distance from one layer to the next.
 4. $1/d^2 = \tfrac43/314.6^2 + 1/477.0^2 = 1.787 \times 10^{-5}\ \mathrm{pm^{-2}}$, so $d = \qty{236.6}{pm}$ and the line stands at 38.0°. The figure has its strongest line there.
 5. *Settled:* magnesium and oxygen, a crystal with this cell, a loss of 31 percent. *Fits:* the flat plates in the picture fit a solid with layers. *Open:* small amounts of something else, and where the powder is from. The name is magnesium hydroxide.
-6. The loss of mass. The oxide loses nothing. The elements would not have caught it, for both have magnesium and oxygen, and hydrogen is silent. The note in the circular says that before 1950 the card of this pattern was labelled as the oxide [@swanson1956].
+6. The balance. The hydroxide loses 31 percent, and the powder of the oxide loses nothing. The elements would not catch it, for both solids have magnesium and oxygen, and hydrogen is silent. The picture gives a hint at most. The circular tells how it came about: before 1950 the card had the right name, $\ce{MgO}$, and a later card gave the same lines the name of the hydroxide [@swanson1956].
 :::
 
 ::: hint exr:lok-holder-peak

@@ -41,7 +41,7 @@ The fourth letter: two peaks, at 525 and 1487 eV. The places are from the table 
 
 The lower peak is oxygen, the higher one aluminium. No third peak stands above the noise. So the plate has aluminium and oxygen in it, and chromium oxide and quartz are out.
 
-Can you say *how much*? The table says that alumina is 47.1 percent oxygen by mass. But you must not read it from the heights. The X-ray of oxygen has a low energy, and the plate takes most of it back before it gets out. X-rays of 1000 eV, twice that of oxygen, already lose two thirds of their strength on 0.9 µm of alumina [@hubbell2004]. So programs correct for the way out, and for the light elements the correction is larger than the signal.
+Can you say *how much*? The formula says that alumina is 47.1 percent oxygen by mass. But you must not read it from the heights. The X-ray of oxygen has a low energy, and the plate takes most of it back before it gets out. X-rays of 1000 eV, twice that of oxygen, already lose two thirds of their strength on 0.9 µm of alumina [@hubbell2004]. So programs correct for the way out, and for the light elements the correction is larger than the signal.
 
 ## The elements that are missing {#sec:lok-light}
 
