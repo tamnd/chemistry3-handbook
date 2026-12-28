@@ -33,7 +33,7 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:lgt-first
-1. The sun filter: a hydrogen atom moves, and heat comes. The dye in a cell: it turns its spin and hands energy to oxygen. Psoralen: a ring of four atoms closes. The substance under the skin: a ring opens.
+1. A, the sun filter, and 2: a hydrogen atom moves, and heat comes. B, the dye in a cell, and 4: the spin turns, and the energy goes to oxygen. C, psoralen, and 1: a ring of four atoms closes. D, the substance in the skin, and 3: a ring opens.
 2. In the first two. The filter and the dye come back and can take the next photon. Psoralen and the ring that opens are changed for good.
 3. The dye that turns its spin.
 4. It has time. A triplet waits for a turn of a spin, so it lives long enough to meet a partner.
@@ -70,14 +70,14 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:lgt-which-station
-1. Q, S, P, R. 2. Q: M, A, D. S: M\*, A, D. P: M⁺, A⁻, D. R: M, A⁻, D⁺. 3. 2.40 V; 0.35 and 0.75 V. 4. See the solution.
+1. Q, S, P, R. 2. Q: M, A, D. S: M\*, A, D. P: M⁺, A⁻, D. R: M, A⁻, D⁺. 3. 2.60 V; 0.30 and 0.90 V. 4. See the solution.
 :::
 
 ::: solution exr:lgt-which-station
-1. The round begins at the lowest height, Q with 0. The photon lifts the flask to the highest, S with 2.40 V. From there it can only go down: P with 2.05 and R with 1.30 V.
+1. The round begins at the lowest height, Q with 0. The photon lifts the flask to the highest, S with 2.60 V. From there it can only go down: P with 2.30 and R with 1.40 V.
 2. Q: M, A and D. S: M\*, A and D. P: M⁺, A⁻ and D. R: M, A⁻ and D⁺.
-3. The loan is 2.40 V. The first jump gives $2.40 - 2.05 = 0.35$ V, and the second one $2.05 - 1.30 = 0.75$ V.
-4. You would *see* a liquid that perhaps glows a little, because some of the excited M send their light out again. In the *molecules* one electron of M sits in a higher orbital, and a neighbour can take it. The *graph* shows the top of the mountain, 2.40 V above the start. All other steps go down from here.
+3. The loan is 2.60 V. The first jump gives $2.60 - 2.30 = 0.30$ V, and the second one $2.30 - 1.40 = 0.90$ V.
+4. You would *see* a liquid that perhaps glows a little, because some of the excited M send their light out again. In the *molecules* one electron of M sits in a higher orbital, and a neighbour can take it. The *graph* shows the top of the mountain, 2.60 V above the start. All other steps go down from here.
 :::
 
 ::: answer exr:lgt-photon-of-193
