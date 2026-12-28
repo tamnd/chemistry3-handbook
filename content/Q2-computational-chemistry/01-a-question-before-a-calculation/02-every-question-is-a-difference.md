@@ -26,14 +26,14 @@ Both questions have a measured answer. From the heats of formation of the two ga
 
 ## What cancels {#sec:pln-what-cancels}
 
-Now the runs. We computed all three molecules with two methods in eight sets of functions, always at the same three shapes. Here is a part of the table.
+Now the runs. We computed all three molecules with two methods in seven sets of functions, always at the same three shapes. Here is a part of the table.
 
 | Method | Set | Straight ethanol, $E$ in $E_\mathrm{h}$ | Ether − ethanol, kJ/mol | Bent − straight, kJ/mol |
 | --- | --- | --- | --- | --- |
 {{ROWS}}
 
 ::: figure fig:pln-what-cancels {fig=q2-01-what-cancels width=1}
-Ethanol and dimethyl ether by Hartree-Fock in eight sets of functions. Left, the two total energies, each counted from the lowest one of the graph. They fall by {{FALL}} kJ/mol and stay side by side. Right, the difference of the two, on a scale that is {{ZOOM}} times finer.
+Ethanol and dimethyl ether by Hartree-Fock in seven sets of functions. Left, the two total energies, each counted from the lowest one of the graph. They fall by {{FALL}} kJ/mol and stay side by side. Right, the difference of the two, on a scale that is {{ZOOM}} times finer.
 :::
 
 Read the third column from top to bottom. {{READ3}} Now read the fourth column. {{READ4}} How can this be?
