@@ -31,7 +31,7 @@ The model of the skin. Water dissolves in it on the left, walks by the coin of C
 Think of the skin as a liquid that stands still. Water dissolves in it a little. On the side with the pressure there is a little more water in the skin than on the other side, so there is a slope, and the water walks down (@fig:mbr-dissolve-walk-leave). Salt could walk as well. But an ion is bound strongly to the water around it, and only weakly to a plastic. So nearly no salt dissolves in the skin.
 
 ::: figure fig:mbr-pores-of-four-sizes {fig=t2-12-pores-of-four-sizes width=1}
-What each kind of membrane holds back, on an axis in powers of ten. A filter with pores works by size. At the left end no pore is left, and the model of this section takes over.
+What each type of membrane holds back, on an axis in powers of ten. A filter with pores works by size. At the left end no pore is left, and the model of this section takes over. Sizes from [@wikipediareverseosmosis2026].
 :::
 
 Other membranes do have pores, and they work by size (@fig:mbr-pores-of-four-sizes). They hold back sand or germs, and salt goes through all of them.
