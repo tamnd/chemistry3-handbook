@@ -1,0 +1,1 @@
+- Added: The front and back pages of A3, Instrumental Analysis, in Vietnamese, with their six figures.

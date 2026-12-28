@@ -47,7 +47,7 @@ Các ngôi sao cho biết con đường dài đến đâu. ★ cần một ý c�
 
 Có ba loại bài tập riêng của tập này.
 
-**Nếu không có chất ấy.** Bạn nhận một con số và một cái máy. Bạn nói cũng cái máy ấy in ra gì cho mẫu trắng, và vì sao con số in ra khác 0.
+**Nếu không có chất ấy.** Bạn nhận một con số và một cái máy. Bạn nói chính cái máy ấy in ra gì cho mẫu trắng, và vì sao con số in ra khác 0.
 
 **Hộp nào?** Bạn nhận một con số sai. Một trong năm cái hộp đã làm ra nó. Bạn nói đó là hộp nào, và nêu một phép thử cho thấy điều ấy.
 
