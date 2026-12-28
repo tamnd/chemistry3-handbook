@@ -20,7 +20,7 @@ Now look at the *vapour*. It has 0.723 bar of benzene in 1.013 bar in total. So 
 At which temperature does the mixture with $x = 0.300$ boil at 1.013 bar, and what is its vapour?
 
 Guess 98 °C. The pressures are then 1.704 bar and 0.698 bar, and $0.300\times1.704 + 0.700\times0.698 = 1.000$ bar. That is too little, so the temperature must be a bit higher. At 98.5 °C they are 1.728 bar and 0.709 bar, and the sum is 1.014 bar. It fits. The vapour has
-$$ y = \frac{0.300\times\qty{1.728}{bar}}{\qty{1.014}{bar}} = 0.511 . $$
+$$ y = \frac{\qty{0.300}{}\times\qty{1.728}{bar}}{\qty{1.014}{bar}} = \qty{0.511}{} . $$
 
 *Look back.* The mixture does not boil at 80 °C, where benzene boils, and it does not boil at 111 °C, where toluene does. It boils between the two. And its temperature climbs while it boils, because it loses more benzene than toluene.
 :::
