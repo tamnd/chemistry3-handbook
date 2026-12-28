@@ -25,7 +25,7 @@ Trước hết hãy đoán. Vài miligam trong một lít?
 
 Phép tính. Hai hệ số cho $5/10/10 = 0{,}05$ mg cho mỗi kilôgam trong một ngày. Một người nặng 60 kg có thể nhận 3 mg trong một ngày. Không phải tất cả đều đến cùng nước. Giả sử thức ăn mang đến phần lớn và nước mang đến một phần mười, vậy còn 0,3 mg dành cho nước. Trong 2 L, đó là 0,15 mg/L.
 
-*Điều này có nghĩa là:* giữa các con vật và cái cốc có ba lần mười, tức 1000 lần. Hai trong số đó thay cho những điều chưa ai đo, và lần thứ ba dành cho thức ăn. Một cốc nước có 0,16 mg/L nằm trên giới hạn. Với người này, riêng phần nước vẫn còn thấp hơn 900 lần so với liều mà ở đó không ai tìm thấy điều gì.
+*Điều này có nghĩa là:* giữa các con vật và cái cốc có ba lần mười, tức 1000 lần. Hai trong số đó thay cho những điều chưa ai đo, và lần thứ ba dành cho thức ăn. Một cốc nước có 0,16 mg/L nằm trên giới hạn. Với người này, riêng phần nước vẫn còn thấp hơn tới hơn 900 lần so với liều mà ở đó không ai tìm thấy điều gì.
 :::
 
 Các số mười ấy không phải là đo được. Chúng tròn trĩnh vì chúng là một thói quen, một thói quen tốt. Ở nơi người ta biết nhiều hơn, chúng có thể nhỏ lại, và ở nơi biết ít hơn, người ta thêm số thứ ba hay thứ tư.
@@ -46,9 +46,9 @@ Khi chì đi từ 2,4 lên 10 µg trong một đềxilít máu, kết quả gi�
 Số điểm mất đi trong bài kiểm tra cho mỗi micrôgam chì thêm vào trong một đềxilít máu. Bước đầu mất nhiều nhất. Các vạch mảnh là khoảng 95 phần trăm. Số liệu từ [@lanphear2005].
 :::
 
-Tính cho mỗi micrôgam, đó là khoảng 0,5 điểm ở đoạn đầu, 0,2 ở giữa và 0,1 ở phía trên. Đường cong dốc ngay từ đầu. Vì thế, bớt đi một micrôgam ở mức thấp thì có ích hơn ở mức cao, và trên đường ấy không có chỗ nào để người ta viết "từ đây trở đi nó bắt đầu". Một nhóm như thế không loại trừ được rằng có thứ gì khác đi cùng với chì. Bảy nhóm đồng ý với nhau làm cho điều đó khó tin hơn.
+Tính cho mỗi micrôgam, đó là khoảng 0,5 điểm ở đoạn đầu, 0,2 ở giữa và 0,1 ở phía trên. Đường cong dốc nhất ở đoạn đầu. Vì thế, bớt đi một micrôgam ở mức thấp thì có ích hơn ở mức cao, và trên đường ấy không có chỗ nào để người ta viết "từ đây trở đi nó bắt đầu". Một nhóm như thế không loại trừ được rằng có thứ gì khác đi cùng với chì. Bảy nhóm đồng ý với nhau làm cho điều đó khó tin hơn.
 
-Một điều luật làm gì với một đường cong như vậy? Bạn đã thấy trong Chương 10. Mục tiêu cho chì trong nước uống của Hoa Kỳ là số 0, và bên cạnh nó là con số thứ hai, báo cho một nhà máy nước biết khi nào phải hành động (@ex:hgm-two-numbers-for-lead). Một con số nói điều ta mong muốn. Con số kia nói điều ta làm được trước sang năm.
+Một điều luật làm gì với một đường cong như vậy? Bạn đã thấy trong Chương 10. Mục tiêu cho chì trong nước uống của Hoa Kỳ là số 0, và bên cạnh nó là con số thứ hai, báo cho một nhà máy nước biết khi nào phải hành động (@ex:hgm-two-numbers-for-lead). Một con số nói điều ta mong muốn. Con số kia nói điều ta kịp làm đến sang năm.
 
 ## Một chất, sáu con số {#sec:jdg-six-numbers}
 
@@ -68,7 +68,7 @@ Một giới hạn được cắt ra. Nó làm gì con người? Đo được đ
 
 Hãy nhìn Tổ chức Y tế Thế giới. Họ gọi con số 10 µg/L của mình là *tạm thời*, nghĩa là: cho lúc này. Lí do ghi bên cạnh không phải là sức khoẻ. Năm 1993, đó là mức mà các phòng thí nghiệm đo được một cách đáng tin, và từ năm 2011 đó còn là mức mà một nhà máy xử lí đạt được [@frisbie2022]. Vậy con số nổi tiếng này cho bạn biết đôi điều về máy móc.
 
-Còn con số 10 của Hoa Kỳ thì có ngày sinh, 22 tháng 1 năm 2001. Hôm ấy trên bàn của EPA có bốn ứng viên: 3, 5, 10 và 20. Mục tiêu là số 0. 3 µg/L là mức thấp nhất mà các nhà máy lớn đạt được. Trong bản dự thảo của năm trước là số 5. Cơ quan ấy viết 10, vì luật bảo họ tìm con số mà ở đó lợi ích xứng với chi phí [@epaarsenicrule2001]. Vào tháng 3, một chính phủ mới yêu cầu xem lại. Ba nhóm chuyên gia xem xét rủi ro, chi phí và lợi ích. Vào tháng 10, số 10 vẫn ở lại [@epaarsenichistory2026].
+Còn con số 10 của Hoa Kỳ thì có ngày sinh, 22 tháng 1 năm 2001. Hôm ấy trên bàn của EPA có bốn ứng viên: 3, 5, 10 và 20. Mục tiêu là số 0. Mức thấp nhất mà các nhà máy lớn đạt được là 3 µg/L. Trong bản dự thảo của năm trước là số 5. Cơ quan ấy viết 10, vì luật bảo họ tìm con số mà ở đó lợi ích xứng với chi phí [@epaarsenicrule2001]. Vào tháng 3, một chính phủ mới yêu cầu xem lại. Ba nhóm chuyên gia xem xét rủi ro, chi phí và lợi ích. Vào tháng 10, số 10 vẫn ở lại [@epaarsenichistory2026].
 
 Bạn có thể cho rằng đó là lựa chọn sai. Nhiều người đã nghĩ thế, ở cả hai phía. Nhưng bạn chỉ tranh luận được vì cơ quan ấy đã viết ra từng bước. Chúng ta sẽ đi theo các phép tính của họ trong @sec:jdg-next-life.
 

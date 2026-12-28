@@ -6,7 +6,7 @@ year: 2026
 url: "https://www.rcsb.org/structure/4UV3"
 accessed: 2026-12-28
 open: true
-note: "The paper is goyal2014. The header was read, and the distances in the book were measured in the file. X-rays, resolution 3.59 Å. CC0."
+note: "The paper of the authors is in Nature, 2014. The header was read, and the distances in the book were measured in the file. X-rays, resolution 3.59 Å. CC0."
 uses:
   B3/00: "The tables of structures and data at the back."
   B3/13: "A pore of nine chains."

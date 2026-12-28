@@ -1,0 +1,13 @@
+key: coreydahl1961
+type: article
+authors: [Eugene R. Corey, Lawrence F. Dahl]
+title: "Trinuclear osmium and ruthenium carbonyls and their identities with previously reported Os2(CO)9 and Ru2(CO)9"
+journal: Journal of the American Chemical Society
+year: 1961
+volume: "83"
+pages: "2203-2204"
+doi: 10.1021/ja01470a044
+open: false
+note: "Only the entry of the paper at CrossRef was read. The title says what is used here."
+uses:
+  I3/02: "The formula with two osmium atoms was wrong, and a crystal showed three."

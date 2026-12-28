@@ -47,10 +47,10 @@ Một cảm biến rẻ treo trên tường. Với mỗi câu, hãy nói nó là
 ## Hai ý cùng một lúc
 
 ::: exercise exr:trc-grains-for-ten-percent {level=2 kind=derivation}
-Một lượng vết nằm trong vài hạt. Bạn dự đoán trong thìa của mình có $n$ hạt như thế, và chúng nằm rải rác một cách ngẫu nhiên. Khi ấy số hạt trong thìa phân tán khoảng $\sqrt{n}$ từ thìa này sang thìa khác (@eq:qst-relative).
+Một lượng vết nằm trong vài hạt. Trung bình trong thìa của bạn có $n$ hạt như thế, và chúng nằm rải rác một cách ngẫu nhiên. Khi ấy số hạt trong thìa phân tán khoảng $\sqrt{n}$ từ thìa này sang thìa khác (@eq:qst-relative).
 
 1. Viết sai số tương đối của cái thìa thành một công thức theo $n$.
-2. Bạn phải dự đoán có bao nhiêu hạt hiếm trong thìa để sai số là 10 phần trăm? Và 3 phần trăm?
+2. Trung bình trong thìa phải có bao nhiêu hạt hiếm để sai số là 10 phần trăm? Và 3 phần trăm?
 3. Trong cát, trung bình mỗi gam có một mảnh sơn. Muốn sai số 10 phần trăm thì cái thìa phải lớn bao nhiêu?
 4. Bạn có một cối nghiền làm mỗi mảnh vỡ thành 1000 mẩu vụn, rồi bạn trộn kĩ. Bây giờ cái thìa phải lớn bao nhiêu?
 :::
@@ -65,7 +65,7 @@ Sáu cái chai được lắc đều rồi chia đôi. Một nửa của mỗi c
 :::
 
 ::: figure fig:trc-problem-two-labs {fig=e2-13-problem-two-labs width=1}
-Cho @exr:trc-two-laboratories. Sáu cái chai và hai phòng thí nghiệm. Một chấm có thanh là một con số cùng độ không chắc chắn của nó. Một dải đi từ 0 lên đến giới hạn báo cáo. Các con số là tự nghĩ ra.
+Cho @exr:trc-two-laboratories. Sáu cái chai và hai phòng thí nghiệm. Một chấm có thanh là một con số cùng độ không đảm bảo của nó. Một dải đi từ 0 lên đến giới hạn báo cáo. Các con số là tự nghĩ ra.
 :::
 
 ::: exercise exr:trc-foot-of-a-pile {level=2 kind=context}
@@ -146,7 +146,7 @@ Một thị trấn muốn biết trung bình của một lượng vết trong đ
 
 1. Trước hết hãy đoán: phòng thí nghiệm nào cho trung bình tốt nhất?
 2. Với mỗi phòng thí nghiệm, thị trấn trả được tiền cho bao nhiêu túi?
-3. Tính độ không chắc chắn tương đối của trung bình cho mỗi nơi.
+3. Tính độ không đảm bảo tương đối của trung bình cho mỗi nơi.
 4. Bạn phải hỏi phòng thí nghiệm đơn giản hai câu nào trước khi chọn nó?
 5. Trong số các túi, cứ mười túi thì một túi nên là mẫu trắng hoặc mẫu lấy đôi. Điều này thay đổi gì?
 :::

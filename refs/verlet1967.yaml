@@ -1,0 +1,15 @@
+key: verlet1967
+type: article
+authors: [Loup Verlet]
+title: 'Computer "Experiments" on Classical Fluids. I. Thermodynamical Properties of Lennard-Jones Molecules'
+journal: Physical Review
+volume: 159
+issue: 1
+year: 1967
+pages: "98-103"
+doi: 10.1103/PhysRev.159.98
+accessed: 2026-12-28
+open: true
+note: We read only the abstract on the page of the publisher. It has 864 particles with a Lennard-Jones potential, for many temperatures and densities, and compares their equilibrium with argon.
+uses:
+  Q2/09: "That in 1967 a run with 864 balls was compared with argon at many temperatures and densities."

@@ -34,7 +34,7 @@ The starter is gone from this equation. For a given monomer at a given temperatu
 
 Now the flask gets warmer. All three constants grow, but not by the same factor, for their hills have different heights (@fig:rdc-hills). What does the mixture of them do?
 
-A constant follows the law of Arrhenius, $k = A\,\mathrm{e}^{-E_\mathrm{a}/RT}$ (P4 Chapter 4). If you multiply two constants, their energies add. If you divide, they subtract. And a root takes a half. So you can read the energy of the speed from @eq:rdc-rate:
+A constant follows the law of Arrhenius, $k = A\,\mathrm{e}^{-E_\mathrm{a}/RT}$ (P4 Chapter 5). If you multiply two constants, their energies add. If you divide, they subtract. And a root takes a half. So you can read the energy of the speed from @eq:rdc-rate:
 
 $$ E(r) = E_\mathrm{p} + \tfrac{1}{2}\left(E_\mathrm{d} + E_e\right) - \tfrac{1}{2}E_\mathrm{t} . $$ {#eq:rdc-heat-rate}
 

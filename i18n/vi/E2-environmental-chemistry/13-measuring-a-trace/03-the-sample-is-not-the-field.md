@@ -41,7 +41,7 @@ Nếu trung bình thìa của bạn có $n$ hạt thuộc loại hiếm, thì kh
 
 Có hai cách chữa. Lấy một cái thìa lớn hơn. Hoặc nghiền mịn cái túi rồi trộn đều, trước khi lấy một gam. Khi ấy mảnh sơn thành một nghìn mẩu vụn, và gam nào cũng được vài mẩu. Vì thế một phòng thí nghiệm đất tốt có cái cối nghiền ngay ở cửa, và vì thế cối được lau sạch giữa hai túi.
 
-## Giờ cũng là một nơi chốn {#sec:trc-days}
+## Mỗi giờ cũng là một chỗ lấy mẫu {#sec:trc-days}
 
 Một con sông và không khí của một con phố thì tự trộn lấy. Ở đó bạn không cần cối nghiền. Nhưng chúng thay đổi theo thời gian, mà một cái chai đầy trong một phút. Ai sáng nào cũng đến lúc chín giờ thì biết nhiều về chín giờ (@sec:qst-river).
 
@@ -78,7 +78,7 @@ Trong @fig:trc-check-samples, bốn người có kế hoạch, và mỗi ngườ
 
 1. Kế hoạch nào hợp với câu hỏi của nó? Với những kế hoạch kia, hãy nói chỗ nào hỏng.
 2. Người ở bên ao không tìm thấy gì trong ba chai. Hãy viết câu mà cô ấy được phép nói.
-3. Trung bình thìa của bạn có ba mảnh. Bao nhiêu lần cái thìa sẽ không có mảnh nào?
+3. Trung bình thìa của bạn có ba mảnh. Cứ 100 thìa thì mấy thìa không có mảnh nào?
 :::
 
 ::: figure fig:trc-check-samples {fig=e2-13-check-samples width=1}

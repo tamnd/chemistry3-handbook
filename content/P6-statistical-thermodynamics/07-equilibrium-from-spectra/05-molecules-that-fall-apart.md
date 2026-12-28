@@ -14,7 +14,7 @@ Count the chairs on both sides, as in @eq:keq-chairs.
 *One molecule.* It is twice as heavy, so $\Lambda = \qty{3.47}{pm}$, and there are $3.32\times10^9$ states of flight. Turning gives 9313 and shaking 3.78. With the corrections for a bond that is no spring their product is 36,080. Together $1.197\times10^{14}$.
 
 *The constant.* Two atoms on one side, one molecule on the other:
-$$ K = \frac{(4.69\times10^9)^2}{1.197\times10^{14}}\times1.68\times10^{-8} = 1.84\times10^5\times1.68\times10^{-8} = 3.1\times10^{-3}. $$
+$$ K = \frac{(\qty{4.69}{}\times10^9)^2}{\qty{1.197}{}\times10^{14}}\times\qty{1.68}{}\times10^{-8} = \qty{1.84}{}\times10^5\times\qty{1.68}{}\times10^{-8} = \qty{3.1}{}\times10^{-3}. $$
 
 *Look back.* A molecule has more states than an atom, by far. But there are *two* atoms, and each can be anywhere in the vessel. So the pair has $1.8\times10^5$ times as many states as the molecule. That is the number against the price.
 :::

@@ -1,0 +1,13 @@
+key: roberto1970
+type: article
+authors: [James B. Roberto, B. W. Batterman]
+title: "Anharmonicity and the Temperature Dependence of the Forbidden (222) Reflection in Silicon"
+journal: "Physical Review B"
+volume: 2
+number: 8
+pages: 3220-3226
+year: 1970
+doi: 10.1103/PhysRevB.2.3220
+note: "Only the abstract was read, through OpenAlex on 2026-12-28. It says that the strength at room temperature is due almost entirely to the uneven charge of the covalent bonds."
+uses:
+  M2/05: "The faint forbidden line 222 of silicon comes from the electrons of the bonds."

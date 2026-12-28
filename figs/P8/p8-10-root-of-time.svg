@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p8-10-root-of-time from figs/P8/p8-10-root-of-time.py, function root_of_time; fig:stl-root-of-time -->
-<metadata id="m3-figure">{"name": "p8-10-root-of-time", "source": "figs/P8/p8-10-root-of-time.py", "function": "root_of_time", "labels": ["fig:stl-root-of-time"], "sha256": "09b9cf5b881d547e55eeb0030b73ab8c1ea7de179eb0275745fe711caba30f73", "kind": "graph", "alt": "Three parallel rising lines on paper with steps of ten. The typical way against the time from one second to ten days, for grains of 10 nm, 100 nm and 1 µm. In a time a hundred times as long each grain gets ten times as far."}</metadata>
+<metadata id="m3-figure">{"name": "p8-10-root-of-time", "source": "figs/P8/p8-10-root-of-time.py", "function": "root_of_time", "labels": ["fig:stl-root-of-time"], "sha256": "4092cdc8f6a8d75acd7c74cd17add570ef17b94eb3e7358c8c291cd0be232b2e", "kind": "graph", "alt": "Three parallel rising lines on paper with steps of ten. The typical way against the time from one second to ten days, for grains of 10 nm, 100 nm and 1 µm. In a time a hundred times as long each grain gets ten times as far."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -257,16 +257,16 @@
 <use xlink:href="#glyph-0-2" x="328.95" y="74.141"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="166.339" y="123.517"/>
-<use xlink:href="#glyph-0-9" x="170.498" y="123.517"/>
-<use xlink:href="#glyph-0-9" x="174.658" y="123.517"/>
+<use xlink:href="#glyph-0-0" x="191.225" y="123.517"/>
+<use xlink:href="#glyph-0-9" x="195.384" y="123.517"/>
+<use xlink:href="#glyph-0-9" x="199.544" y="123.517"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="181.054" y="123.517"/>
-<use xlink:href="#glyph-0-3" x="183.88" y="123.517"/>
-<use xlink:href="#glyph-0-2" x="186.304" y="123.517"/>
-<use xlink:href="#glyph-0-11" x="193.371" y="123.517"/>
-<use xlink:href="#glyph-0-1" x="197.369" y="123.517"/>
+<use xlink:href="#glyph-0-10" x="205.94" y="123.517"/>
+<use xlink:href="#glyph-0-3" x="208.766" y="123.517"/>
+<use xlink:href="#glyph-0-2" x="211.19" y="123.517"/>
+<use xlink:href="#glyph-0-11" x="218.257" y="123.517"/>
+<use xlink:href="#glyph-0-1" x="222.256" y="123.517"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="230.903" y="104.683"/>

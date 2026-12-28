@@ -64,7 +64,7 @@ Không ai xây 12 cm cả. Máy xúc không đào được như thế, và còn 
 Các nguyên tử chlorine thường không ra đi cùng một lúc. Có phân tử mất một nguyên tử, rời khỏi sắt, rồi bơi tiếp thành một chất mới. Vậy sau tetrachloroethene có thể là trichloroethene, rồi một dichloroethene, rồi chloroethene, quen thuộc hơn với tên vinyl chloride. Nhà hoá học gọi chúng là các chất con. Giới hạn của vinyl chloride trong nước uống còn thấp hơn giới hạn của dung môi ban đầu: 0,002 mg/L thay vì 0,005 [@epadrinking2026].
 
 ::: figure fig:wst-iron-half-lives {fig=e2-12-half-lives-on-iron width=1}
-Chu kì bán huỷ của mười ba dung môi trong nước có sắt, trên thang luỹ thừa của mười. Mỗi điểm ứng với một mét vuông bề mặt sắt trong mỗi mililít nước. Mỗi lớp dung môi có dấu riêng. Do Gillham và O'Hannesin đo hoặc thu thập, 1994, đọc từ một báo cáo về sau [@gavaskar2000].
+Chu kì bán huỷ của mười ba dung môi trong nước có sắt, trên thang luỹ thừa của mười. Mỗi điểm ứng với một mét vuông bề mặt sắt trong mỗi mililít nước. Mỗi nhóm dung môi có dấu riêng. Do Gillham và O'Hannesin đo hoặc thu thập, 1994, đọc từ một báo cáo về sau [@gavaskar2000].
 :::
 
 @fig:wst-iron-half-lives có một quy luật mà bạn dùng được. Phân tử có nhiều nguyên tử chlorine thì rã nhanh. Có ít thì chậm. Trong bảng này, tetrachloroethene có 0,28 giờ, còn một chất con của nó, *cis*-1,2-dichloroethene, có 19,7 giờ. Lâu gấp 70 lần. [@gillham1994] sớm nhận ra rằng quy luật này đúng với phần lớn dung môi, và cũng thấy rằng có những chất hoàn toàn không phản ứng, như dichloromethane.

@@ -1,6 +1,7 @@
 key: marlap2004
 type: report
 authors: ["U.S. Environmental Protection Agency", "U.S. Department of Defense", "U.S. Department of Energy", "U.S. Department of Homeland Security", "U.S. Nuclear Regulatory Commission", "U.S. Food and Drug Administration", "U.S. Geological Survey", "National Institute of Standards and Technology"]
+last_names: [U.S. Environmental Protection Agency]
 title: "Multi-Agency Radiological Laboratory Analytical Protocols Manual, Chapter 19: Measurement Uncertainty"
 publisher: U.S. Environmental Protection Agency
 number: EPA 402-B-04-001C

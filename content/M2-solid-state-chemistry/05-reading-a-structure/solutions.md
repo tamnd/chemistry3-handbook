@@ -121,7 +121,7 @@ The wrong word is "spectrum". The axis is an angle and the wavelength is fixed, 
 ## A long evening
 
 ::: hint exr:pdr-diamond
-The four points of the face-centred lattice give the factor 4, and the pair gives $2f$ times one cosine. For an odd sum the angle is 45° or 135° and so on. For (d) ask whether a ray can be thrown back twice in one crystal.
+The four points of the face-centred lattice give the factor 4, and the pair gives $2f$ times one cosine. For an odd sum the angle is 45° or 135° and so on. For (d) ask two things: can a ray be thrown back twice in one crystal, and is an atom with four bonds a round ball?
 :::
 
 ::: solution exr:pdr-diamond
@@ -131,7 +131,7 @@ The four points of the face-centred lattice give the factor 4, and the pair give
 
 *(c)* 200, 222 and 420 go out. There remain 3, 8, 11, 16, 19, 24, 27. The 4 and the 12 are gone.
 
-*(d)* $543.0/156 = 3.48$, and its square is 12.1. It is the line 222. The structure can still be right. A ray can be thrown back by one stack of planes and then by a second one, and the two together point to where 222 would be. The authors of the table of 1953 give this detour as the reason [@swanson1953]. Rules for a sum of single waves say nothing about double ones.
+*(d)* $543.0/156 = 3.48$, and its square is 12.1. It is the line 222. The structure can still be right, because our sum takes each atom as a round ball and each ray as thrown back once. A ray can be thrown back by one stack of planes and then by a second one, and the two together point to where 222 would be. The authors of the table of 1953 give this detour as the reason [@swanson1953]. Later measurements on single crystals of silicon found a faint 222 of its own. It comes almost only from the electrons of the bonds, which lie between the atoms and are not round [@roberto1970].
 :::
 
 ::: hint exr:pdr-two-edges-and-a-third

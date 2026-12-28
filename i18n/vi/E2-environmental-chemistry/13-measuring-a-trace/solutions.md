@@ -22,20 +22,20 @@ reviewed_by: ""
 :::
 
 ::: answer chk:trc-plans
-1. Kế hoạch C hợp. Cô ấy hỏi nửa nào của cánh đồng tệ hơn, và hai nửa có cùng một lưới. Kế hoạch A bỏ lỡ các trận lũ, mà một trận lũ có thể mang đi phần lớn lượng của cả năm. Trong kế hoạch B, cả ba chai đều lấy từ một đầu ao. Trong kế hoạch D, năm trong sáu ngày không ai nhìn, nên một ngày xấu có thể qua đi mà không ai thấy.
+1. Kế hoạch C hợp. Cô ấy hỏi nửa nào của cánh đồng tệ hơn, và hai nửa có cùng một lưới. Kế hoạch A bỏ sót các trận lũ, mà một trận lũ có thể mang đi phần lớn lượng của cả năm. Trong kế hoạch B, cả ba chai đều lấy từ một đầu ao. Trong kế hoạch D, năm trong sáu ngày không ai nhìn, nên một ngày xấu có thể qua đi mà không ai thấy.
 2. "Trong ba chai lấy ở đầu phía tây của cái ao, vào ngày này, có ít hơn ... µg/L." Về phần còn lại của cái ao, cô ấy không biết gì.
-3. Trong $\mathrm{e}^{-3}$, tức 5 phần trăm số lần.
+3. Khoảng 5 thìa, vì $\mathrm{e}^{-3}$ là 5 phần trăm.
 :::
 
 ::: answer chk:trc-gaps
 1. Năm con số cộng lại được 27. Với các số 0 thì trung bình là $27/8 = 3{,}4$, và với giới hạn thì là $33/8 = 4{,}1$. Vậy trung bình nằm giữa 3,4 và 4,1 µg/L.
-2. Sắp xếp lại, danh sách là < 2; < 2; < 2; 3; 4; 5; 6; 9. Điểm giữa nằm giữa 3 và 4. Vậy trung vị là 3,5, dù những giá trị ẩn là gì.
+2. Sắp xếp lại, danh sách là < 2; < 2; < 2; 3; 4; 5; 6; 9. Điểm giữa nằm giữa 3 và 4. Vậy trung vị là 3,5, dù những giá trị ẩn là bao nhiêu.
 3. "Bạn thấy một phòng thí nghiệm tốt hơn chứ không phải một thứ nước tệ hơn." Trong danh sách thứ hai, 1,1 và 0,8 có con số. Trong danh sách đầu, những giá trị như thế đã bị gõ thành số 0. Phần còn lại không thay đổi.
 4. Số giá trị từ 2 µg/L trở lên (mỗi danh sách có năm), giá trị cao nhất (đều là 9) và trung vị (đều là 3,5). Theo cả ba, không có gì thay đổi.
 :::
 
 ::: answer chk:trc-sensors
-1. "Bốn mươi cái ấy cùng một loại, nên chúng mắc một lỗi bốn mươi lần." Vào một buổi tối ẩm, những cái hộp như thế chỉ khoảng gấp đôi. Cái trạm là cái khác với chúng, và vì thế nó đáng kể. Sau khi hiệu chỉnh theo độ ẩm, các hộp có lẽ sẽ về gần 15.
+1. "Bốn mươi cái ấy cùng một loại, nên chúng mắc một lỗi bốn mươi lần." Vào một buổi tối ẩm, những cái hộp như thế chỉ khoảng gấp đôi. Chỉ có cái trạm là khác loại, và chính vì thế mà con số của nó có giá trị. Sau khi hiệu chỉnh theo độ ẩm, các hộp có lẽ sẽ về gần 15.
 2. Bạn biết rằng chúng ít phân tán, khoảng 1 µg/m³. Bạn không biết giá trị thật là 12 hay là 6. Muốn biết, bạn cần một cái trạm.
 3. Chúng nói được nơi nào trong hai nơi có nhiều bụi hơn, nếu trước đó chúng đã treo cạnh nhau. Chúng không nói được có bao nhiêu bụi, và vì thế không nói được có vượt một giới hạn hay không.
 :::
@@ -81,7 +81,7 @@ Câu 2 là câu đáng suy nghĩ. Cái hộp đo ánh sáng. Số micrôgam trê
 
 ::: solution exr:trc-grains-for-ten-percent
 1. Độ phân tán là $\sqrt{n}$ và số hạt là $n$. Vậy sai số tương đối là $\sqrt{n}/n = 1/\sqrt{n}$.
-2. $1/\sqrt{n} = 0{,}10$ cho $n = 100$. $1/\sqrt{n} = 0{,}03$ cho $n = 1/0{,}0009 = 1111$. Muốn tốt hơn ba lần thì cần nhiều hơn mười một lần.
+2. $1/\sqrt{n} = 0{,}10$ cho $n = 100$. $1/\sqrt{n} = 0{,}03$ cho $n = 1/0{,}0009 = 1111$. Muốn tốt gấp ba thì cần nhiều gấp mười một lần.
 3. Để có 100 mảnh thì cần 100 g.
 4. Bây giờ mỗi gam có 1000 mẩu vụn. Vậy 0,1 g có 100 mẩu. Cái cối nghiền làm được điều mà không thiết bị lớn hơn nào làm nổi. Điều này chỉ đúng nếu bột được trộn kĩ, và nếu không có gì dính lại trong cối.
 :::
@@ -148,13 +148,13 @@ Câu 2 là câu đáng suy nghĩ. Cái hộp đo ánh sáng. Số micrôgam trê
 :::
 
 ::: answer exr:trc-hot-spot
-2. 20 phần trăm, với 25 mẫu. 3. "Phần lớn các vết 5 m đã có thể bị bỏ lỡ." 4. Từ $R = G/\sqrt{2}$ trở lên. 5. Khoảng 200.
+2. 20 phần trăm, với 25 mẫu. 3. "Phần lớn các vết 5 m có lẽ đã bị bỏ sót." 4. Từ $R = G/\sqrt{2}$ trở lên. 5. Khoảng 200.
 :::
 
 ::: solution exr:trc-hot-spot
 1. Một vết bị trúng nếu tâm của nó gần một điểm của lưới hơn $R$. Vậy quanh mỗi điểm có một hình tròn bán kính $R$ gồm những chỗ tốt cho tâm. Mỗi điểm ứng với một hình vuông có diện tích $G^2$. Tâm có thể nằm ở mọi chỗ trong hình vuông với cùng một xác suất. Phần tốt là $\pi R^2/G^2$. Nếu $R$ lớn hơn $G/2$ thì các hình tròn chồng lên nhau, và ta sẽ đếm vài chỗ hai lần.
 2. $\pi\times 25/400 = 0{,}20$. Cứ 400 m² có một mẫu, và cánh đồng có 10 000 m². Vậy có 25 mẫu. Trong hình, một trong năm vết bị trúng, đó là vết gần mép trên.
-3. "Trong 25 mẫu không tìm thấy gì. Một vết bán kính 5 m sẽ bị bỏ lỡ với xác suất 80 phần trăm." Bản báo cáo được phép nói rằng không có vết nào từ 15 m trở lên.
+3. "Trong 25 mẫu không tìm thấy gì. Một vết bán kính 5 m sẽ bị bỏ sót với xác suất 80 phần trăm." Bản báo cáo được phép nói rằng không có vết nào từ 15 m trở lên.
 4. Chỗ xấu nhất cho tâm là chính giữa một ô vuông. Từ đó đến một góc là $G/\sqrt{2} = 0{,}71\,G$. Nếu $R$ lớn bằng chừng ấy thì vết nào cũng bị trúng.
 5. $G = 5\sqrt{2} = 7{,}1$ m. Mỗi mẫu ứng với 50 m², nên cần $10\,000/50 = 200$. Nhiều gấp tám lần số mẫu trước, cho một vết chưa phủ tới một phần trăm cánh đồng.
 :::

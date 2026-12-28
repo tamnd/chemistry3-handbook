@@ -2055,7 +2055,7 @@
     vi: áp suất Laplace
   forms:
     en: [Laplace pressures]
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/01-who-pays-for-the-curve
   prerequisites: [surface-tension]
 - id: minimal-surface
   term:
@@ -2063,25 +2063,25 @@
     vi: mặt cực tiểu
   forms:
     en: [minimal surfaces]
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/02-two-radii
   prerequisites: [surface-energy, laplace-pressure]
 - id: kelvin-equation
   term:
     en: Kelvin equation
     vi: phương trình Kelvin
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/03-small-drops-dry-first
   prerequisites: [laplace-pressure, chemical-potential, vapour-pressure]
 - id: ostwald-ripening
   term:
     en: Ostwald ripening
     vi: sự chín Ostwald
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/04-small-die-big-grow
   prerequisites: [kelvin-equation]
 - id: nucleation
   term:
     en: nucleation
     vi: sự tạo mầm
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/05-how-a-cloud-begins
   prerequisites: [surface-energy, gibbs-energy]
 - id: critical-nucleus
   term:
@@ -2089,31 +2089,31 @@
     vi: mầm tới hạn
   forms:
     en: [critical nuclei]
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/05-how-a-cloud-begins
   prerequisites: [nucleation, kelvin-equation]
 - id: gibbs-thomson-effect
   term:
     en: Gibbs-Thomson effect
     vi: hiệu ứng Gibbs-Thomson
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/06-small-crystals-melt-early
   prerequisites: [kelvin-equation]
 - id: young-equation
   term:
     en: Young equation
     vi: phương trình Young
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/01-three-edges-meet
   prerequisites: [interfacial-tension]
 - id: wetting
   term:
     en: wetting
     vi: sự thấm ướt
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/01-three-edges-meet
   prerequisites: [young-equation, spreading-coefficient]
 - id: work-of-adhesion
   term:
     en: work of adhesion
     vi: công bám dính
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/02-the-price-of-parting
   prerequisites: [young-equation]
 - id: superhydrophobic-surface
   term:
@@ -2121,19 +2121,19 @@
     vi: bề mặt siêu kị nước
   forms:
     en: [superhydrophobic surfaces]
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/03-rough-can-be-dry
   prerequisites: [wetting]
 - id: contact-angle-hysteresis
   term:
     en: contact angle hysteresis
     vi: độ trễ góc tiếp xúc
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/04-a-drop-that-stays
   prerequisites: [wetting]
 - id: capillary-rise
   term:
     en: capillary rise
     vi: sự dâng mao dẫn
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/05-water-climbs
   prerequisites: [laplace-pressure, wetting]
 - id: monolayer
   term:
@@ -2215,7 +2215,7 @@
   term:
     en: multilayer adsorption
     vi: hấp phụ đa lớp
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/02-stairs-of-molecules
   prerequisites: [adsorption]
 - id: bet-isotherm
   term:
@@ -2223,13 +2223,13 @@
     vi: đường đẳng nhiệt BET
   forms:
     en: [BET isotherms]
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/02-stairs-of-molecules
   prerequisites: [multilayer-adsorption, langmuir-isotherm]
 - id: monolayer-capacity
   term:
     en: monolayer capacity
     vi: dung lượng đơn lớp
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/02-stairs-of-molecules
   prerequisites: [bet-isotherm, monolayer]
 - id: bet-area
   term:
@@ -2237,7 +2237,7 @@
     vi: diện tích BET
   forms:
     en: [BET areas]
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/06-what-was-measured
   prerequisites: [monolayer-capacity]
 - id: micropore
   term:
@@ -2287,7 +2287,7 @@
     vi: mixen
   forms:
     en: [micelles]
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/02-the-kink
   prerequisites: [monolayer]
 - id: critical-micelle-concentration
   term:
@@ -2295,7 +2295,7 @@
     vi: nồng độ mixen tới hạn
   forms:
     en: [cmc]
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/02-the-kink
   prerequisites: [micelle]
 - id: aggregation-number
   term:
@@ -2303,13 +2303,13 @@
     vi: số tập hợp
   forms:
     en: [aggregation numbers]
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/04-sixty-in-a-ball
   prerequisites: [micelle]
 - id: solubilization
   term:
     en: solubilization
     vi: sự hoà tan hoá trong mixen
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/06-what-a-ball-carries
   prerequisites: [micelle]
 - id: self-assembly
   term:
@@ -2405,7 +2405,7 @@
     vi: hằng số Hamaker
   forms:
     en: [Hamaker constants]
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/01-two-bodies-pull
   prerequisites: [dispersion-force, colloid]
 - id: zeta-potential
   term:
@@ -2413,25 +2413,25 @@
     vi: thế zeta
   forms:
     en: [zeta potentials]
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/02-charge-with-a-cloud
   prerequisites: [double-layer, colloid]
 - id: dlvo-theory
   term:
     en: DLVO theory
     vi: thuyết DLVO
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/03-add-the-two
   prerequisites: [hamaker-constant, debye-length]
 - id: critical-coagulation-concentration
   term:
     en: critical coagulation concentration
     vi: nồng độ keo tụ tới hạn
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/04-how-much-salt
   prerequisites: [dlvo-theory]
 - id: schulze-hardy-rule
   term:
     en: Schulze-Hardy rule
     vi: quy tắc Schulze-Hardy
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/05-three-charges-count-more
   prerequisites: [critical-coagulation-concentration]
 - id: stability-ratio
   term:
@@ -2439,7 +2439,7 @@
     vi: tỉ số bền
   forms:
     en: [stability ratios]
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/06-how-often-do-they-meet
   prerequisites: [dlvo-theory, brownian-motion]
 - id: steric-stabilization
   term:

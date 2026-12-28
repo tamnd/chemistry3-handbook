@@ -1,0 +1,14 @@
+key: mayer1933
+type: article
+authors: [Joseph E. Mayer]
+title: "Dispersion and Polarizability and the van der Waals Potential in the Alkali Halides"
+journal: "Journal of Chemical Physics"
+volume: 1
+number: "4"
+year: 1933
+pages: "270-279"
+doi: 10.1063/1.1749283
+open: false
+note: "Only the abstract was read. The attraction of the electron clouds is much larger than earlier work had found, and it accounts for the CsCl type of CsCl, CsBr and CsI."
+uses:
+  M2/06: "The attraction of the clouds in salts, and why caesium chloride has its type."

@@ -1,0 +1,42 @@
+# T6, chapter 9. The level of A in half a porous slab, cosh(phi s) / cosh(phi), and the share that works, tanh(phi) / phi.
+# The still picture is figs/T6/t6-09-profile-slide.py.
+inputs:
+  - key: modulus
+    label: {en: "Modulus φ", vi: "Môđun φ"}
+    min: 0.1
+    max: 10
+    step: 0.1
+    start: 2
+readout:
+  - key: middle
+    label: {en: "A in the middle, as a share of outside", vi: "A ở giữa tấm, so với bên ngoài"}
+    unit: "%"
+    digits: 1
+  - key: share
+    label: {en: "Share of the slab that works", vi: "Phần của tấm làm việc"}
+    unit: "%"
+    digits: 1
+say:
+  awake:
+    en: "A gets everywhere. Nearly all of the slab works, and the curve is almost flat."
+    vi: "A đến được mọi chỗ. Gần như cả tấm làm việc, và đường cong gần như nằm ngang."
+  between:
+    en: "The middle gets less A than the outside, so it works less. Move the slider and watch the area."
+    vi: "Giữa tấm nhận ít A hơn bên ngoài nên làm việc ít hơn. Hãy kéo thanh trượt và nhìn phần diện tích."
+  skin:
+    en: "A is used up on its way. Only the outer part works, and the share is about 1 divided by φ."
+    vi: "A bị dùng hết trên đường đi. Chỉ phần ngoài làm việc, và phần đó xấp xỉ 1 chia cho φ."
+# A second calculation: the series of the exponential function for cosh, and Simpson's rule for the area.
+checks:
+  - in: {modulus: 0.1}
+    out: {middle: 99.50207489532, share: 99.66799462496, say: awake}
+  - in: {modulus: 0.4}
+    out: {middle: 92.50074519058, share: 94.98724056381, say: between}
+  - in: {modulus: 1}
+    out: {middle: 64.80542736639, share: 76.15941559558, say: between}
+  - in: {modulus: 2}
+    out: {middle: 26.58022288341, share: 48.20137900379, say: between}
+  - in: {modulus: 3}
+    out: {middle: 9.932792741943, share: 33.16849178956, say: skin}
+  - in: {modulus: 10}
+    out: {middle: 0.009079985933782, share: 9.999999958779, say: skin}

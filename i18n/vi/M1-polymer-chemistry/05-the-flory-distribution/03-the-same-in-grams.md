@@ -104,5 +104,5 @@ Ba mẫu U, V và W. Phần của khối lượng theo độ dài.
 1. Hãy đọc trung bình số của các mẫu trong @fig:flr-check-where-is-the-mass từ các đỉnh. Các độ chuyển hoá là bao nhiêu?
 2. Ở độ dài nào thì phần của các mạch và phần của khối lượng bằng nhau? Hãy nhìn phần đầu của @eq:flr-mass.
 3. Một người bạn rửa hết các mạch có 10 đơn vị trở xuống khỏi một mẫu có $p = 0{,}98$. Cô mất 2 phần trăm khối lượng. Cô mất bao nhiêu phần trăm số mạch?
-4. "Một nửa số đầu đã phản ứng, vậy còn lại một nửa monomer." Hãy sửa câu này bằng bảng của phần này.
+4. "Một nửa số đầu đã phản ứng, vậy còn lại một nửa monomer." Hãy sửa câu này bằng bảng của mục này.
 :::

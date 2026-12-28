@@ -1,0 +1,42 @@
+# P8, chapter 2. A drop of water at 20 °C in vapour with the relative pressure x. Edge 4πr²γ, inside (4/3)πr³ ln(x) kT/v, with 72.74 mN/m and the density by Kell's formula. The still picture is figs/P8/p8-02-hill-of-a-drop.py.
+inputs:
+  - key: x
+    label: {en: "Relative pressure of the vapour", vi: "Áp suất tương đối của hơi nước"}
+    min: 2
+    max: 6
+    step: 0.1
+    start: 4
+readout:
+  - key: r
+    label: {en: "Radius of the critical nucleus", vi: "Bán kính của mầm tới hạn"}
+    unit: "nm"
+    digits: 2
+  - key: g
+    label: {en: "Height of the hill", vi: "Chiều cao của ngọn đồi"}
+    unit: "kT"
+    digits: 0
+  - key: n
+    label: {en: "Molecules in the critical nucleus", vi: "Số phân tử trong mầm tới hạn"}
+    digits: 0
+say:
+  wait:
+    en: "The hill is too high. A cubic centimetre of clean air waits for hours, for years, or far longer than the age of the universe."
+    vi: "Ngọn đồi quá cao. Một xentimét khối không khí sạch phải chờ hàng giờ, hàng năm, hoặc lâu hơn cả tuổi của vũ trụ."
+  border:
+    en: "This is the border. A little more vapour lowers the hill only a little, but the number of new drops goes up by many powers of ten."
+    vi: "Đây là ranh giới. Thêm một ít hơi nước chỉ hạ ngọn đồi xuống một chút, nhưng số giọt mới tăng lên nhiều bậc luỹ thừa của 10."
+  fog:
+    en: "The hill is low enough for chance. New drops come everywhere at once, and the air is full of fog."
+    vi: "Ngọn đồi đủ thấp để ngẫu nhiên vượt qua. Giọt mới sinh ra khắp nơi cùng lúc, và không khí đầy sương."
+# computed again in Python
+checks:
+  - in: {x: 2}
+    out: {r: 1.554004802570356, g: 181.79016919308637, n: 524.5355511544625, say: wait}
+  - in: {x: 3}
+    out: {r: 0.9804678671345759, g: 72.36564057415906, n: 131.74008942115643, say: wait}
+  - in: {x: 4}
+    out: {r: 0.777002401285178, g: 45.44754229827159, n: 65.56694389430781, say: fog}
+  - in: {x: 5}
+    out: {r: 0.6692734396005235, g: 33.718858276468815, n: 41.90140920126915, say: fog}
+  - in: {x: 6}
+    out: {r: 0.6011711203303017, g: 27.205824943444284, n: 30.367720010058473, say: fog}

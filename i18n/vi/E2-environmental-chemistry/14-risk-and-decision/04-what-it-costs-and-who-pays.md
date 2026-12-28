@@ -39,7 +39,7 @@ Bạn hãy tự chia hai cột cuối. Từ 20 xuống 10, một mạng người
 
 Có hai điều không nằm trong bảng. EPA đã ghi lại những tác hại khác của arsenic, lên tim, phổi và dây thần kinh, và không tìm được con số nào mà họ tin được cho chúng. Vì thế chúng nằm trong phần chữ, không nằm trong phép tính. Một phép tính chỉ chứa những gì có người đếm được.
 
-## Một mạng người có được phép có giá không? {#sec:jdg-price}
+## Một mạng người có thể có giá không? {#sec:jdg-price}
 
 Để so sánh mạng người với tiền, cơ quan ấy dùng một con số, 7,4 triệu đô la theo tiền năm 2006 [@epamortalityrisk2026]. Nghe thật kinh khủng. Nó là gì?
 

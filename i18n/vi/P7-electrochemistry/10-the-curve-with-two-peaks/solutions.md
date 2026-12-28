@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:why-a-peak
-1. Chỗ 1 là lúc quay đầu, hình c: ở kim loại đã cạn, vùng vơi dài. Chỗ 2 là hình a: gần đầy. Chỗ 3 là hình d: ở kim loại còn một nửa, và ra xa hơn thì vơi sâu hơn. Chỗ 4 là đỉnh, hình b: ở kim loại còn 25 phần trăm, vùng vơi ngắn.
+1. Hình 1 là lúc quay đầu, chỗ c: ở kim loại đã cạn, vùng vơi dài. Hình 2 là chỗ a: gần đầy. Hình 3 là chỗ d: ở kim loại còn một nửa, và ra xa hơn thì vơi sâu hơn. Hình 4 là đỉnh, chỗ b: ở kim loại còn 25 phần trăm, vùng vơi ngắn.
 2. Nó giảm như dòng điện sau một bước nhảy ở Chương 9, theo một chia căn bậc hai của thời gian.
 3. Phần thiếu $s$. Nó tăng từ 0,02 lên 0,13.
 4. Ở các hàng này, kim loại đã đổi 88 đến 100 phần trăm những gì ở cạnh nó. Vậy phản ứng chạy hết sức của mình. Dòng điện giảm vì $\delta$ tăng từ 28 lên 64 µm. Khuấy lên, và dòng điện trở lại ở cùng điện thế ấy.

@@ -12,3 +12,4 @@ open: true
 note: The theories of Langmuir and of Brunauer, Emmett and Teller written in Lean, with the conditions that the usual derivations do not state. The abstract and the metadata were read.
 uses:
   P8/05: "The conditions that the usual derivations of the law do not state."
+  P8/06: "The conditions that the usual derivations of the law of Langmuir do not state, for the seats of the stairs."

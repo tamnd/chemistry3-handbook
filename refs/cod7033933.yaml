@@ -1,0 +1,11 @@
+key: cod7033933
+type: web
+title: "Crystallography Open Database, entry 7033933: nickelocene at 298 K"
+publisher: Crystallography Open Database
+year: 2015
+url: https://www.crystallography.net/cod/7033933.html
+accessed: 2026-12-28
+open: true
+note: "From Y. Miyamoto and S. Takamizawa, Dalton Transactions 44, 2015, page 5688. The rings are disordered. The file says that the data are in the public domain."
+uses:
+  I3/02: "Nickel to carbon 212.5 to 218.6 pm, computed from the record."
