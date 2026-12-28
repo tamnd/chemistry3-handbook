@@ -30,7 +30,7 @@ Chloride in the cubic stack, sodium in all large holes: that is salt. Each sodiu
 The same stack three times. Left: all large holes are filled, and it is salt. Middle: half of the small ones, sphalerite. Right: all small ones, lithium oxide. In the moving figure you fill the holes one by one.
 :::
 
-Do the same with the hexagonal stack, and you get nickel arsenide, NiAs [@cod9008902]. The formula is the same, and each nickel has six arsenic neighbours as well. (Compounds of arsenic are poisonous. Here it is only a structure.) So is it nearly salt?
+Do the same with the hexagonal stack, and you get nickel arsenide, NiAs [@cod9008902]. The formula is the same, and each nickel has six arsenic neighbours as well. (Compounds of arsenic are poisonous [@epaarsenicrule2001]. Here it is only a structure.) So is it nearly salt?
 
 Look at the filled holes from the side (@fig:hol-salt-and-nickel-arsenide). In salt they change their column from floor to floor. In nickel arsenide they stand straight above each other, and two octahedra share a whole face. From nickel to nickel it is only 250 pm. That is hardly more than from nickel to arsenic, 243 pm.
 

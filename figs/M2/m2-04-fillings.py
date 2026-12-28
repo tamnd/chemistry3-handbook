@@ -142,7 +142,7 @@ def caesium(c):
     c.circle(m, 167 * k, fill=el.colour("Cs"), color=NIGHT, width=0.8, opacity=0.75)
     c.circle(m, 0.414 * cl, color=LARGE, width=1.3, dash="dashed")
     words(c, m[0], 0.85, "too large by far")
-    a = 412.0 * k
+    a = 412.3 * k
     m = np.array([x[2], 3.2])
     q = [m + np.array([u * a / 2 ** 0.5, v * a / 2]) for u in (-1, 1) for v in (-1, 1)]
     c.polygon([q[0], q[1], q[3], q[2]], fill="none", color=GREY, width=0.7, dash="dashed")
@@ -150,7 +150,7 @@ def caesium(c):
         c.circle(p, cl, fill=tint(el.colour("Cl"), 0.25), color=GREY, width=0.6)
     c.circle(m, cs, fill=el.colour("Cs"), color=NIGHT, width=0.8, opacity=0.75)
     words(c, m[0], 0.85, "it fits")
-    assert abs(np.hypot(a / 2 ** 0.5, a / 2) / k - 356.8) < 0.1 and 181 + 174 == 355
+    assert abs(np.hypot(a / 2 ** 0.5, a / 2) / k - 357.1) < 0.1 and 181 + 174 == 355
     words(c, x[0], 0.85, "a simple cube")
 
 

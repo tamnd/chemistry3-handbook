@@ -10,4 +10,5 @@ note: "F m -3 m, a = 5.6401 Å, 298 K, two lines of atoms. The entry takes them 
 uses:
   M2/01: "The edge of the cube and the number of formula units; the density was computed from them."
   M2/02: "The cell of salt, its symbol and the count of its atoms."
+  M2/04: "The edge of salt, for the distance and for the share of the space."
   M2/05: "The edge of the cell of salt, and the example of a record."
