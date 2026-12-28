@@ -160,7 +160,7 @@ Hãy quay lại hai cái sàng, và hỏi ai đã phải làm gì trước khi c
 - *(b)* Không. Cái nhãn gọi tên một mối nguy hiểm. Nó nguy hiểm cho người ấy đến đâu thì còn tuỳ người ấy có dị ứng không, bao nhiêu chất chạm đến da, và bao lâu một lần. Đó là sự phơi nhiễm.
 - *(c)* Không. Người ấy chỉ biết rằng không ai phải viết gì cả.
 - *(d)* Công việc của X và của Y trong chất lỏng là gì? Hình dạng của Y gần với X đến đâu? Y đã qua những phép thử nào, và ai đã làm chúng?
-- *(e)* Chẳng hạn: "Mọi chất vượt quá một gam trong một kilôgam đều được gọi tên trên nhãn, ở mọi nước." Việc này tốn chỗ, tốn công dịch và tốn phép thử, trước hết với nhà sản xuất rồi đến người mua. Các nhà sản xuất nhỏ thấm nhất.
+- *(e)* Chẳng hạn: "Mọi chất vượt quá một gam trong một kilôgam đều được gọi tên trên nhãn, ở mọi nước." Việc này tốn chỗ, tốn công dịch và tốn phép thử, trước hết với nhà sản xuất rồi đến người mua. Các nhà sản xuất nhỏ chịu nặng nhất.
 :::
 
 ::: hint exr:gwr-three-claims
