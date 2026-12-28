@@ -61,7 +61,7 @@ Sức căng của một xà phòng không mang điện ở 25 °C. Các con số
 :::
 
 ::: exercise exr:lyr-weak-current {level=2 kind=context}
-Pockels đặt một chút chất bẩn vào cả hai phía của thanh chắn, phía trái nhiều hơn. Trên cái cân của bà, cả hai mặt nước vẫn có đủ sức căng. Rồi bà bỏ thanh chắn đi, và một dòng chảy yếu đi từ trái sang phải. Bà viết rằng nguyên nhân của nó là một áp suất, và thêm một từ trong ngoặc: "(thẩm thấu?)" [@pockels1891]. (a) Giả sử phía trái có 10 nm² cho mỗi phân tử và phía phải có 100 nm². Hai áp suất màng ở 25 °C bằng bao nhiêu? (b) Cái cân của bà nhận ra được một phần trăm. Nó có thấy được độ chênh này không? (c) Phía nào kéo mạnh hơn, và dòng chảy có đi đúng chiều không? (d) "Thẩm thấu" có phải là một từ hay không? Hãy so $\Pi_\mathrm{f}A = nRT$ với @def:osm-osmotic-pressure.
+Pockels đặt một chút chất bẩn vào cả hai phía của thanh chắn, phía trái nhiều hơn. Trên cái cân của bà, cả hai mặt nước vẫn có đủ sức căng. Rồi bà bỏ thanh chắn đi, và một dòng chảy yếu đi từ trái sang phải. Bà viết rằng nguyên nhân của nó là một áp suất, và thêm một từ trong ngoặc: "(thẩm thấu?)" [@pockels1891]. (a) Giả sử phía trái có 10 nm² cho mỗi phân tử và phía phải có 100 nm². Hai áp suất màng ở 25 °C bằng bao nhiêu? (b) Cái cân của bà nhận ra được một phần trăm. Nó có thấy được độ chênh này không? (c) Phía nào kéo mạnh hơn, và dòng chảy có đi đúng chiều không? (d) Từ "thẩm thấu" có dùng đúng chỗ không? Hãy so $\Pi_\mathrm{f}A = nRT$ với @def:osm-osmotic-pressure.
 :::
 
 ::: exercise exr:lyr-warm-and-cold {level=2 kind=derivation}

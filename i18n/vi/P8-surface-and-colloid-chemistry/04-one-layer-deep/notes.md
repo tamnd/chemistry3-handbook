@@ -53,7 +53,7 @@ Chúng tôi không tìm thấy nghiên cứu nào về cách người học ngh�
 
 ## Chương này dẫn đến đâu
 
-Chương 5 hỏi một bề mặt rắn lấy bao nhiêu từ một chất khí, cũng dày một lớp và cũng có một cái giá cho mỗi chỗ ngồi. Chương 8 bắt đầu ở nơi đường thẳng của chúng ta kết thúc, ở chỗ gập. Trong Chương 12, một lớp biết kéo trở lại giữ cho vách của bọt khỏi vỡ. Hai lớp có đuôi chụm vào nhau là vách của một tế bào trong B1, Chương 11. Lớp loang ra ở mép giọt cũng làm việc khi giặt rửa (@sec:wtn-washing).
+Chương 5 hỏi một bề mặt rắn lấy bao nhiêu từ một chất khí, cũng dày một lớp và cũng có một cái giá cho mỗi chỗ ngồi. Chương 8 bắt đầu ở nơi đường thẳng của chúng ta kết thúc, ở chỗ gập. Trong Chương 12, một lớp biết kéo trở lại giữ cho vách của bọt khỏi vỡ. Hai lớp có đuôi chụm vào nhau là màng của một tế bào trong B1, Chương 11. Lớp loang ra ở mép giọt cũng làm việc khi giặt rửa (@sec:wtn-washing).
 
 ## Hãy trò chuyện
 
