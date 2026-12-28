@@ -25,7 +25,7 @@ Hãy lấy một ô giấy có các sọc đen và trắng. Khi một nửa bề
 - **Điện thoại** chạy bằng pin, không cắm dây, đặt trên một thứ vững không thể đổ. Để trống khoảng sàn giữa điện thoại và tấm thẻ, để không ai vấp ngã.
 - **Giấy dễ cháy:** không để ngọn lửa, lò sưởi hay bóng đèn nóng ở gần tấm thẻ.
 - **Mắt và tay:** không cần kính bảo hộ, vì không có gì bắn ra và không có gì bay.
-- **Dọn dẹp:** bỏ tấm thẻ vào thùng thu giấy hoặc kẹp vào vở. Cất sách và điện thoại về chỗ cũ. Các bức ảnh thì bạn giữ lại hoặc xoá đi. Không bước nào yêu cầu bạn gửi chúng cho ai.
+- **Vứt bỏ và dọn dẹp:** bỏ tấm thẻ vào thùng thu giấy hoặc kẹp vào vở. Cất sách và điện thoại về chỗ cũ. Các bức ảnh thì bạn giữ lại hoặc xoá đi. Không bước nào yêu cầu bạn gửi chúng cho ai.
 
 :::
 
