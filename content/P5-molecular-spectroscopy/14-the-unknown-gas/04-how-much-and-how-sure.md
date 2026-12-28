@@ -31,7 +31,7 @@ One line at half the limit, at the limit and at twice the limit. The dashed line
 
 On a screen you can change the height of the line and the number of measurements, and watch when the line comes out.
 
-First one needs a number for the noise. Go to a place with no line and measure there many times, exactly as you would measure a line. The values scatter around zero. Their [[standard deviation]] is $s_0$. Then one agrees on a border: only what is larger than $3s_0$ counts as seen. Noise with no line in it passes this border only about once in a thousand tries.
+First one needs a number for the noise. Go to a place with no line and measure there many times, exactly as you would measure a line. The values scatter around zero. Their standard deviation is $s_0$. Then one agrees on a border: only what is larger than $3s_0$ counts as seen. Noise with no line in it passes this border only about once in a thousand tries.
 
 ::: definition def:unk-smallest-visible-amount (The smallest visible amount) {lean="none: a definition"}
 The smallest visible amount is the amount whose signal is three times the scatter of an empty measurement:
