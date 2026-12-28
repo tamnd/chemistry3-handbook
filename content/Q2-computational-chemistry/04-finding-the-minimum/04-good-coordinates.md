@@ -12,7 +12,7 @@ In @ex:min-step-too-long the trouble was a valley ten times as steep across as a
 The energy of ethanol when one hydrogen atom moves by up to 20 pm in three ways: a stretch, a bend and a twist. HF/STO-3G, computed here.
 :::
 
-{{STIFF}}
+Look at a way of 12 pm. The stretch costs 35 kJ/mol outward and 55 kJ/mol inward. The bend costs about 6 kJ/mol. The twist costs 0.3 kJ/mol, and you can hardly see it in @fig:min-stiff-soft. For small ways the stretch is 7 times as stiff as the bend, and the bend is 19 times as stiff as the twist. Between stretch and twist the factor is more than 130.
 
 So a molecule is a narrow valley with extreme walls. The stretch sets the largest step, and the twist needs many steps of this size. A walker with one factor for all directions is lost here. But if she knows which direction is a stretch and which is a twist, she can take a short step in one and a long one in the other.
 
@@ -62,13 +62,21 @@ Internal names have a second advantage. The first guess of the curvatures is goo
 
 We let ethanol and butane walk from the same rough start three times, with Hartree-Fock and the small set STO-3G. One walk used the internal names. One used $x$, $y$ and $z$ and the same careful program. And one used $x$, $y$ and $z$ and a plain learning rule that began with equal stiffness for all, as our walker in @sec:min-learned did.
 
-{{LANG}}
+How many calculations does each walk need until the energy is less than 1 kJ/mol above the end, and how many until its rule says stop?
+
+| Walk | Ethanol, 1 kJ/mol | Ethanol, stop | Butane, 1 kJ/mol | Butane, stop |
+| --- | ---: | ---: | ---: | ---: |
+| internal names | 4 | 12 | 8 | 13 |
+| $x$, $y$, $z$, careful program | 7 | 37 | 31 | 54 |
+| $x$, $y$, $z$, equal first guess | 10 | 24 | 32 | 38 |
 
 ::: figure fig:min-two-languages {fig=q2-04-same-walk-two-languages width=1}
-{{LANGCAP}}
+Ethanol and butane walk to the nearest valley from the same start, each in three ways. The height above the lowest end is drawn with powers of ten. HF/STO-3G, computed here.
 :::
 
-{{LANGREAD}}
+Butane has five atoms more than ethanol. With internal names that costs one more calculation until the stop. In $x$, $y$ and $z$ it costs about four times as many until the last 1 kJ/mol. The reason is in the start. Our rough butane is twisted out of shape, and its long chain must turn round soft bonds.
+
+The two walks in $x$, $y$ and $z$ are nearly alike, although one program is much more careful than the other. (The third walk stops earlier because its stopping rule is looser. It ends 0.08 kJ/mol too high for ethanol and 0.18 kJ/mol for butane.) So the cleverness of the rule did little here, and the language did nearly everything.
 
 For you this has a practical side. If a walk takes 150 steps and does not end, look at the coordinates before you blame the method. Two molecules that only lean on each other have no bond between them, and then the names say nothing about how one lies on the other. The program that we use adds six more numbers for each molecule in such a case, three shifts and three turns [@geometricdocs2026].
 

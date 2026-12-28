@@ -20,7 +20,7 @@ def chart(c):
         for k, (v, color) in enumerate(((e, HF), (g, HYBRID), (6 * ATOMS[name] * e, BAD))):
             x, t = f(math.log10(v), 0)[0], y - 0.3 * k
             c.polygon([(3.6, t - 0.12), (x, t - 0.12), (x, t + 0.12), (3.6, t + 0.12)], color=None, fill=color)
-            c.text((x + 0.1, t), STRUT + (f"{v:.1f}" if v < 20 else f"{v:.0f}"), pos="right", gap=0, color=color, size="footnotesize", halo=True)
+            c.text((x + 0.1, t), STRUT + (f"{v:.1f}" if v < 20 else f"{v:.0f}"), pos="right", gap=0, color=color, size="footnotesize")
     for x, color, words in ((0.15, HF, "one energy"), (3.1, HYBRID, "all slopes together"), (7.3, BAD, "all slopes by differences")):
         c.polygon([(x, 6.62), (x + 0.4, 6.62), (x + 0.4, 6.86), (x, 6.86)], color=None, fill=color)
         c.text((x + 0.5, 6.74), STRUT + words, pos="right", gap=0, color=color)

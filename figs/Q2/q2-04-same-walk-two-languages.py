@@ -2,16 +2,16 @@
 from _q2_04 import FULL, HYBRID, KJ, SLOPE, STRUT, WAVE, figure, frame, lines, math, page, walk
 
 WALKS = (("inner", HYBRID, "internal names"), ("plain", SLOPE, "$x$, $y$, $z$"), ("learned-from-nothing", WAVE, "$x$, $y$, $z$, equal first guess"))
-COUNTS = {"ethanol": (12, 37, 24), "butane": (13, 54, 0)}
+COUNTS = {"ethanol": (12, 37, 24), "butane": (13, 54, 38)}
 
 
 @figure("q2-04-same-walk-two-languages", size=(FULL, 3.0), kind="graph",
-        alt="Two graphs of the energy above the end against the number of the calculation, with powers of ten. For ethanol the walk with internal names is below 1 kJ/mol after 4 calculations and the plain ones after 7 or more. For butane the walk with internal names is there after 8 calculations, and the plain walk after 31.")
+        alt="Two graphs of the energy above the end against the number of the calculation, with powers of ten. For ethanol the walk with internal names is below 1 kJ/mol after 4 calculations and the two plain ones after 7 and 10. For butane the walk with internal names is there after 8 calculations, and the plain walks after 31 and 32.")
 def chart(c):
     page(c, FULL, 3.0)
     for i, name in enumerate(("ethanol", "butane")):
         x0 = 1.55 + 6.25 * i
-        f = frame(c, (0, 56), (-2.2, 2.1), (x0, 1.2, x0 + 5.45, 6.25))
+        f = frame(c, (0, 56), (-2.2, 2.6), (x0, 1.2, x0 + 5.45, 6.25))
         f.axes("", "", xticks=(1, 10, 20, 30, 40, 50), yticks=(-2, -1, 0, 1, 2), yticklabels=["$0.01$", "$0.1$", "$1$", "$10$", "$100$"] if i == 0 else [""] * 5, grid=True, over=0)
         walks = [walk(f"{name}-{w[0]}") for w in WALKS]
         low = min(q["E"] for w in walks for q in w)

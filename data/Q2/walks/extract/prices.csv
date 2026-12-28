@@ -1,3 +1,5 @@
 molecule,functions,energy_cpu_s,slopes_cpu_s
 ethanol sto-3g,21,0.98,0.56
 ethanol cc-pvdz,72,2.36,5.15
+butane sto-3g,30,0.78,1.79
+butane cc-pvdz,106,8.03,21.10

@@ -67,7 +67,7 @@ The way out is one of the best bargains of this field. The program knows its own
 The time of one energy and of all slopes for ethanol and butane, in two sets of functions. Beside it stands what the slopes would cost by differences. HF, computed here on one server.
 :::
 
-{{PRICES}}
+In the larger set, one energy of ethanol took 2.4 s of the processor and all 27 slopes together took 5.2 s. That is the price of about two energies. By differences you would pay for 54 energies, which is more than two minutes. For butane, one energy took 8.0 s and all 42 slopes 21 s, against 84 energies and eleven minutes by differences. The times are rough, because other programs ran on the same server. You can see it in the small set, where the larger molecule seems to be the cheaper one.
 
 (Ethanol is a liquid and butane a gas, and both catch fire easily [@cameoethanol2026; @cameobutane2026]. In this chapter they are lists of places.)
 

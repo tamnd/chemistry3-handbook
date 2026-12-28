@@ -13,7 +13,8 @@ def chart(c):
     f.axes("", "", xticks=(-20, -10, 0, 10, 20), yticks=(0, 40, 80, 120), grid=True, over=0)
     lines(c, 7.25, 0.42, "way of the hydrogen atom, pm")
     c.text((1.75, 7.25), STRUT + "energy above the best shape, kJ/mol", pos="right", gap=0)
-    print(data)
+    at = {(k, x): e for k, p in data.items() for x, e in p}
+    assert [round(at[k, 12]) for k in ("stretch", "bend")] == [35, 6] and round(at["stretch", -12]) == 55 and round(at["twist", 12], 1) == 0.3
     for kind, color in (("stretch", BAD), ("bend", SLOPE), ("twist", HYBRID)):
         p = data[kind]
         x, y = np.array(p).T
@@ -22,3 +23,5 @@ def chart(c):
         for q in p:
             if q[1] < 124:
                 computed(c, f(*q), color)
+    for q, words, color in (((-15.2, 108), "stretch", BAD), ((-18.5, 24), "bend", SLOPE), ((-19.7, 6.5), "twist", HYBRID)):
+        c.text(f(*q), STRUT + words, pos="right", gap=0, color=color)
