@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.29pt" height="100.65pt" viewBox="0 0 354.29 100.65">
 <!-- figure m2-06-problem-flat-ions from figs/M2/m2-06-sums-that-arrive.py, function flat; fig:hld-flat-ions -->
-<metadata id="m3-figure">{"name": "m2-06-problem-flat-ions", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "flat", "labels": ["fig:hld-flat-ions"], "sha256": "3ab17db0313e6d93e189925ad762a16a43713b6a2bbf42d14b83c5a3aa32dfa2", "kind": "drawing", "sidecar": "dc615e938e2e3733f59e275c8a52af211fb3dbb094fdcb53237a178c4a5dcad9", "alt": "Two long rows of ions, one above the other, at the distance of one step. The signs change along each row and from row to row. One ion of the lower row is marked. Its distances to the nearest ions are 1, the root of 2, and 2."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-problem-flat-ions", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "flat", "labels": ["fig:hld-flat-ions"], "sha256": "bd0a2157a1288ae19d6711819b11b5ddd7e258d4abe2a5f3acaadfc2ad390601", "kind": "drawing", "sidecar": "77cead98472414949558711f769603bcd0b7aa565aab3ad2273a320990f30e9d", "alt": "Two long rows of ions, one above the other, at the distance of one step. The signs change along each row and from row to row. One ion of the lower row is marked. Its distances to the nearest ions are 1, the root of 2, and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

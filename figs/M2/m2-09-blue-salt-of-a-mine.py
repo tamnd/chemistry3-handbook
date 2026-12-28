@@ -6,7 +6,7 @@ from _m2_vac import *
 
 
 @figure("m2-09-blue-salt-of-a-mine", size=(FULL, 2.5), aspect="auto", kind="drawing",
-        alt="Left: a wall of a mine with pale layers of rock salt. Between them lies an orange layer that is rich in potassium, and beside it are blue patches in the salt. Right: a clear cube of salt with a blue zone that has no sharp shape, and a small ball inside it with the words grain of sodium metal, 2.5 to 3 nanometres.")
+        alt="Left: a wall of a mine with pale layers of rock salt. Between them lies an orange layer that is rich in potassium, and beside it are blue patches in the salt. Right: a clear cube of salt with a blue zone that has no sharp shape. The words under the cube say: in the blue, grains of sodium metal, 2.5 to 3 nanometres.")
 def mine(c):
     page(c, FULL, 2.5)
     rnd = random.Random(4)
@@ -23,5 +23,5 @@ def mine(c):
     salt_cube(c, 9.75, 1.3, 2.3, "#64748B", 0.86)
     c.polygon([(10.0 + 0.0, 1.6), (10.7, 1.45), (11.6, 1.75), (11.85, 2.5), (11.5, 3.1), (10.8, 2.8), (10.3, 3.05), (9.95, 2.3)], fill=tint("#1D4ED8", 0.35), color=tint("#1D4ED8", 0.2), width=0.7)
     words(c, 11.3, 5.1, "one crystal", colour="mutedtext")
-    lines(c, 11.3, 0.95, ("grains of sodium metal,", "2.5 to 3 nm"), colour="ink", line=0.42)
+    lines(c, 11.3, 0.95, ("in the blue: grains of", "sodium metal, 2.5 to 3 nm"), colour="ink", line=0.42)
     note(c, 0.4, 0.25, "a drawing after the words of papers, no photograph", "right")

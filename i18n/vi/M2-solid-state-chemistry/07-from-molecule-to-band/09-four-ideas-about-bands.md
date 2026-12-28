@@ -33,5 +33,5 @@ Không. Mỗi điểm của đường cong là một orbital, và mỗi orbital 
 ::: misconception mis:rtb-own-band (Mỗi nguyên tử có một vùng riêng)
 Natri có một mức 3s, và trong kim loại nó rộng ra. Vậy mỗi nguyên tử natri có mức rộng của riêng mình phải không?
 
-Một nguyên tử mang đến *một* orbital, và từ một orbital chỉ có một mức. Muốn có vùng thì cần tất cả cùng nhau. Không bậc thang nào thuộc về một nguyên tử, và không nguyên tử nào có một bậc của riêng mình (@sec:rtb-four-rings). Điều bạn có thể nói là vùng có số mức bằng số nguyên tử, nên cứ mỗi nguyên tử thì *có* một mức. Đó là phép đếm chứ không phải quyền sở hữu, như trên xe buýt có mỗi hành khách một chỗ ngồi, khi chưa ai ngồi xuống.
+Một nguyên tử mang đến *một* orbital, và từ một orbital chỉ có một mức. Muốn có vùng thì cần tất cả cùng nhau. Không bậc thang nào thuộc về một nguyên tử, và không nguyên tử nào có một bậc của riêng mình (@sec:rtb-four-rings). Điều bạn có thể nói là vùng có số mức bằng số nguyên tử, nên cứ mỗi nguyên tử thì *có* một mức. Đó là phép đếm chứ không phải quyền sở hữu, như trên xe buýt, mỗi hành khách một chỗ ngồi, khi chưa ai ngồi xuống.
 :::

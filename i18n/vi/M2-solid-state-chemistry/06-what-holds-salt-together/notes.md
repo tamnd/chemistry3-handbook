@@ -11,13 +11,13 @@ reviewed_by: ""
 ::: note {for=history}
 Năm 1921, Ewald tách tổng khó thành hai tổng nhanh [@ewald1921]. Năm 1932, trong một bài báo, H. M. Evjen hỏi những tinh thể ion nào bền [@evjen1932], và ngày nay phép cộng theo các khối trung hoà mang tên ông. Cũng năm ấy, Born và Mayer bước từ luỹ thừa sang hàm mũ [@bornmayer1932]. Một năm sau, Mayer cho thấy các đám mây hút mạnh hơn người ta tưởng, và điều đó giải thích kiểu của caesium chloride [@mayer1933].
 
-Bài báo năm 1956 của Benson dài ba trang và có chữ "simple", nghĩa là "đơn giản", ở nhan đề [@benson1956]. Năm 1985, David Borwein, Jonathan Borwein và Keith Taylor chứng minh cách cộng nào đi đến nơi và cách nào không [@borwein1985]. Tổng theo những quả cầu lớn dần là một trong những tổng không bao giờ đến nơi.
+Bài báo năm 1956 của Benson dài ba trang và có chữ "simple", nghĩa là "đơn giản", ở nhan đề [@benson1956]. Năm 1985, David Borwein, Jonathan Borwein và Keith Taylor chứng minh cách cộng nào có chỗ dừng và cách nào không [@borwein1985]. Tổng theo những quả cầu lớn dần là một trong những tổng không bao giờ dừng lại.
 :::
 
 ## Cho thầy cô
 
 ::: note {for=teachers}
-Khó khăn chính ở đây là một khó khăn lặng lẽ. Người học coi tổng Coulomb là năng lượng mạng lưới, và vì nó chỉ lớn hơn 9 %, không có gì báo cho họ biết. Hãy để họ tự tay viết bảng cân đối bốn phần một lần, có ghi dấu. Khó khăn thứ hai là cái cặp: hãy hỏi chloride nào thuộc về sodium nào, trước khi bạn cho xem bất cứ tổng nào.
+Khó khăn chính ở đây là một khó khăn lặng lẽ. Người học coi tổng Coulomb là năng lượng mạng lưới, và vì nó chỉ lớn hơn 9 %, không có gì báo cho họ biết. Hãy để họ tự tay viết bảng cân đối bốn phần một lần, có ghi dấu. Khó khăn thứ hai là ý nghĩ về từng cặp: hãy hỏi chloride nào thuộc về sodium nào, trước khi bạn cho xem bất cứ tổng nào.
 
 Bài thực hành trên giấy hợp nhất cho hai người, một người trượt và một người đo. Ion gần nhất và hai hàng xóm của nó gần như xoá nhau, nên đo sơ sài thì tổng cũng sơ sài. Đây là chỗ tốt để nói về những hiệu nhỏ của các số lớn. Không cần làm vỡ tinh thể nào trong lớp. Nếu có người muốn xem, một đoạn phim cho thấy đúng điều đó mà không có mảnh vụn.
 
@@ -40,7 +40,7 @@ Phép dẫn ra $n$ cần hai lần lấy đạo hàm. Một lớp chưa học gi
 
 ## Chương này dẫn đến đâu
 
-Chương 7 nhận những chất rắn mà với chúng tổng của chương này không có ý nghĩa. Ở Chương 9, một ion rời khỏi tinh thể, và bạn sẽ thấy cái giá nhỏ hơn nhiều so với 787 kJ/mol của mạng. Ở Chương 13, một ion đi bộ xuyên qua chất rắn. Kim loại uốn cong thế nào là chuyện của M8, và một mặt mới làm gì với một chất khí là chuyện của P8. Chiếc thang làm từ nhiệt, công thức ngắn của Kapustinskii và câu hỏi muối nào có thật đều nằm ở I1.
+Chương 7 nói về những chất rắn mà tổng của chương này không dùng được. Ở Chương 9, một ion rời khỏi tinh thể, và bạn sẽ thấy cái giá nhỏ hơn nhiều so với 787 kJ/mol của mạng. Ở Chương 13, một ion đi xuyên qua chất rắn. Kim loại uốn cong thế nào là chuyện của M8, và một mặt mới làm gì với một chất khí là chuyện của P8. Chiếc thang làm từ nhiệt, công thức ngắn của Kapustinskii và câu hỏi muối nào có thật đều nằm ở I1.
 
 ## Hãy trò chuyện
 

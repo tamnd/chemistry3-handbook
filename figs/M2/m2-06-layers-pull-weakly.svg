@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure m2-06-layers-pull-weakly from figs/M2/m2-06-sums-that-arrive.py, function layers; fig:hld-layers -->
-<metadata id="m3-figure">{"name": "m2-06-layers-pull-weakly", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "layers", "labels": ["fig:hld-layers"], "sha256": "3ab17db0313e6d93e189925ad762a16a43713b6a2bbf42d14b83c5a3aa32dfa2", "kind": "drawing", "alt": "Five layers of salt seen from the side, with one marked ion in the middle one. The own layer gives 1.6155, the two next ones together 0.1336, the two after them minus 0.0016. The sum is 1.7475."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-layers-pull-weakly", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "layers", "labels": ["fig:hld-layers"], "sha256": "bd0a2157a1288ae19d6711819b11b5ddd7e258d4abe2a5f3acaadfc2ad390601", "kind": "drawing", "alt": "Five layers of salt seen from the side, with one marked ion in the middle one. The own layer gives 1.6155, the two next ones together 0.1336, the two after them minus 0.0016. The sum is 1.7475."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

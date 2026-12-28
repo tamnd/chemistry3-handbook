@@ -84,7 +84,7 @@ def over(c):
 
 @figure("m2-06-three-terms", size=(WIDE, 2.9), aspect="auto", kind="graph",
         alt="The error of the sum against the number of different terms, on a log scale. Neutral cubes fall slowly, from 0.3 with 3 terms to "
-            "about one in ten thousand with 160 terms. The fast sum falls to two in ten thousand with three terms and to one in a million with five.")
+            "about one in a hundred thousand with 160 terms. The fast sum falls to four in a hundred thousand with three terms and to one in ten million with five.")
 def fast(c):
     f = plot(c, (0, 2.5), (-7, 0), (0, 0, 8.6, 5.2))
     ticks = (1, 3, 10, 30, 100, 300)

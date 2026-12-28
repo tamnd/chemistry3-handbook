@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-solid-state-chemistry/08-metal-semiconductor-insulator/summary.md
-source_hash: bdd82be1
+source_hash: 74378c50
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

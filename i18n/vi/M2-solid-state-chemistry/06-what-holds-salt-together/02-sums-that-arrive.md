@@ -1,5 +1,5 @@
 ---
-title: Những tổng đi đến nơi
+title: Những tổng có chỗ dừng
 source: content/M2-solid-state-chemistry/06-what-holds-salt-together/02-sums-that-arrive.md
 source_hash: f2eb6069
 translator: agent:vi-2026-12
@@ -26,7 +26,7 @@ Tổng trên các ion của một tinh thể thuộc loại này. Số hạng c�
 Một **tổng mạng** có một số hạng cho mỗi ion của một tinh thể vô tận, và một quy tắc về thứ tự cộng các số hạng. Với lực hút lên một ion dương của muối, các số hạng là $\pm r_0/d$: dấu cộng cho mỗi ion âm ở khoảng cách $d$, dấu trừ cho mỗi ion dương.
 :::
 
-Thứ tự nào là đúng? Toán học không trả lời câu này. Tinh thể thì có. Hạt muối thật nào cũng có một mặt ngoài. Nếu bạn cộng theo những quả cầu lớn dần, mỗi quả cầu có một lớp vỏ mang điện, khi thì dương, khi thì âm, và điện tích ấy lớn lên cùng quả cầu. Với muối, tổng theo các quả cầu không bao giờ dừng lại, và đó là một định lí [@borwein1985]. Nhưng không hạt muối nào đi quanh với một lớp vỏ như thế. Vậy chúng ta chỉ được dùng những thứ tự mà bước nào cũng ứng với một mẩu chất không mang điện. Mẩu ấy cũng không được có một mặt dương đối diện với một mặt âm. Mọi thứ tự tốt thuộc loại này đều cho 1,7476.
+Thứ tự nào là đúng? Toán học không trả lời câu này. Tinh thể thì có. Hạt muối thật nào cũng có một mặt ngoài. Nếu bạn cộng theo những quả cầu lớn dần, mỗi quả cầu có một lớp vỏ mang điện, khi thì dương, khi thì âm, và điện tích ấy lớn lên cùng quả cầu. Với muối, tổng theo các quả cầu không bao giờ dừng lại, và đó là một định lí [@borwein1985]. Nhưng không hạt muối nào mang một lớp vỏ như thế. Vậy chúng ta chỉ được dùng những thứ tự mà bước nào cũng ứng với một mẩu chất không mang điện. Mẩu ấy cũng không được có một mặt dương đối diện với một mặt âm. Mọi thứ tự tốt thuộc loại này đều cho 1,7476.
 
 Vậy tinh thể đúng, và câu hỏi đã được đặt sai.
 

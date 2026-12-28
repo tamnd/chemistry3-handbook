@@ -142,7 +142,7 @@ def error(a, b):
     a.segment((2.4, 2.35), (5.6, 2.35), color=WRONG, width=1.2)
     k = 3.8 / 861
     y = 0.6
-    for x, v, words, color, tag in ((2.1, 107.6, "push", WRONG, "+108"), (3.5, -24.3, "clouds", MARK, "-24"), (4.9, 6.0, "motion", PLUS, "+6")):
+    for x, v, words, color, tag in ((1.9, 107.6, "push", WRONG, "+108"), (3.3, -24.3, "clouds", MARK, "-24"), (5.0, 6.0, "motion", PLUS, "+6")):
         b.polygon([(x, y), (x + 0.9, y), (x + 0.9, y + 4 * k * v), (x, y + 4 * k * v)], fill=tint(color, 0.65), color=color, width=0.8)
         b.text((x + 0.45, 4.4), words, pos="above", gap=3, color=color)
         b.label((x + 0.45, max(y, y + 4 * k * v)), tag, pos="above", gap=3, size="footnotesize")

@@ -28,7 +28,7 @@ $$ E_\mathrm{g} = 2|\beta_1 - \beta_2|. $$ {#eq:rtb-pair-gap}
 
 *Ở giữa chúng có thật không có gì không?* Với mọi làn sóng khác, hai mối nối không kéo ngược hẳn nhau. Nếu từ cặp này sang cặp kia làn sóng quay một góc $\theta$, các mối nối cộng lại như hai mũi tên tạo với nhau góc $\theta$:
 $$ E = \alpha \pm \sqrt{\beta_1^2 + \beta_2^2 + 2\beta_1\beta_2\cos\theta}. $$ {#eq:rtb-pair-band}
-Căn ngắn nhất khi hai mũi tên chỉ ngược nhau, và khi ấy nó là $|\beta_1 - \beta_2|$. Vậy không mức nào đến gần $\alpha$ hơn thế.
+Căn nhỏ nhất khi hai mũi tên chỉ ngược nhau, và khi ấy nó là $|\beta_1 - \beta_2|$. Vậy không mức nào đến gần $\alpha$ hơn thế.
 
 *Thử lại.* Với $\beta_1 = \beta_2$, vùng cấm bằng 0, và ta có lại vùng cũ. Với $\beta_2 = 0$, các cặp không chạm nhau, vùng cấm là $2|\beta_1|$, và đó là một hàng phân tử H₂ với các mức $\alpha \pm \beta_1$.
 :::
@@ -86,5 +86,5 @@ Bảng thu chi của việc ghép cặp. Trục là sự thay đổi của các 
 Có chuỗi thật nào làm như vậy không? Hãy lấy một mạch dài gồm các nguyên tử carbon (cacbon), mỗi nguyên tử kèm một nguyên tử hydrogen, và mỗi nguyên tử carbon còn một electron cho một orbital p. Đó là polyacetylene. Theo hình ảnh đầu tiên của chúng ta, vùng của nó đầy một nửa, và nó phải là kim loại. Nó không phải. Các liên kết của nó lần lượt ngắn hơn một chút rồi dài hơn một chút, và có một vùng cấm khoảng 1,7 eV [@nobelpolymers2000]. Bạn đã gặp mạch này ở cuối @sec:huc-colour, nơi màu của những phân tử dài không chịu chạy về không. Bây giờ bạn biết điều gì đã chặn chúng lại. Thế mà tấm màng này đã dẫn đến một giải Nobel cho những chất dẻo dẫn điện. Làm thế nào để có dòng điện đi qua một chuỗi có vùng cấm là câu chuyện của Chương 8.
 
 ::: informal (Có phải kim loại nào cũng như vậy không?)
-Không. Đồng cũng có một vùng đầy một nửa, và các nguyên tử của nó đứng yên ở những chỗ cách đều nhau. Trong một chuỗi, *một* lần dời mở ra vùng cấm cho *mọi* electron ở mực nước cùng một lúc. Trong tinh thể, sóng chạy theo mọi hướng, và một lần dời giúp được vài làn sóng thì không làm gì cho những làn sóng khác. Các lò xo thắng. Hơi ấm cũng chống lại các cặp: khi các mức ở trên vùng cấm nhận electron, phần lợi nhỏ đi.
+Không. Đồng cũng có một vùng đầy một nửa, và các nguyên tử của nó đứng yên ở những chỗ cách đều nhau. Trong một chuỗi, *một* lần dời mở ra vùng cấm cho *mọi* electron ở mực nước cùng một lúc. Trong tinh thể, sóng chạy theo mọi hướng, và một lần dời giúp được vài làn sóng thì không làm gì cho những làn sóng khác. Các lò xo thắng. Nhiệt cũng chống lại việc ghép cặp: khi các mức ở trên vùng cấm nhận electron, phần lợi nhỏ đi.
 :::

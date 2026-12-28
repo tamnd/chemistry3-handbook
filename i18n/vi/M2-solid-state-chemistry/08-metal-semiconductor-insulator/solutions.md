@@ -36,7 +36,7 @@ reviewed_by: ""
 
 ::: answer chk:mse-foreign
 1. Arsenic có năm electron lớp ngoài và là chất cho. Nhôm có ba và là chất nhận.
-2. Kém ngang với silicon tinh khiết. Các electron của phosphorus rơi vào những chỗ trống mà boron mang đến.
+2. Kém gần như silicon tinh khiết. Các electron của phosphorus rơi vào những chỗ trống mà boron mang đến.
 3. Không có gì như thế xảy ra. Carbon mang đến đúng số electron của nguyên tử silicon mà nó thay chỗ. Không thừa electron nào và không có chỗ trống nào.
 4. Cú nhảy qua 5,47 eV không bao giờ xảy ra ở nhiệt độ phòng. Cú nhảy từ vùng đầy lên một mức của boron thì nhỏ hơn nhiều, và ở nhiệt độ phòng một số nguyên tử boron lấy được electron của mình.
 :::
@@ -145,10 +145,10 @@ Thiếc xám có vùng cấm nhỏ. Thừa số ở 280 K là 0,19, so với $8 
 :::
 
 ::: solution exr:mse-grey-tin
-1. Thiếc xám: một vùng đầy, một quãng trống mỏng, một vùng trống. Thiếc trắng: các vùng chồng lên nhau. Mỗi nguyên tử của nó có sáu hàng xóm thay cho bốn. Nhiều mối nối hơn thì các vùng rộng hơn, và số hàng xóm nhiều hơn số cặp electron có để chia cho họ. Vì thế không có bộ liên kết nào nhận hết các electron, và không còn vùng cấm nào.
+1. Thiếc xám: một vùng đầy, một quãng trống mỏng, một vùng trống. Thiếc trắng: các vùng chồng lên nhau. Mỗi nguyên tử của nó có sáu hàng xóm thay cho bốn. Nhiều mối nối hơn thì các vùng rộng hơn, và số hàng xóm nhiều hơn số cặp electron có thể chia cho chúng. Vì thế không có bộ liên kết nào nhận hết các electron, và không còn vùng cấm nào.
 2. 154 pm và 5,47 eV; 235 pm và 1,12 eV; 245 pm và 0,665 eV; 281 pm và 0,08 eV. Liên kết càng dài, mối nối càng yếu, vùng cấm càng nhỏ.
 3. $2k_\mathrm{B}T = 0{,}04826$ eV ở 280 K. $\mathrm{e}^{-0{,}08/0{,}04826} = \mathrm{e}^{-1{,}66} = 0{,}19$. Với silicon, $\mathrm{e}^{-1{,}12/0{,}04826} = \mathrm{e}^{-23{,}2} = 8 \times 10^{-11}$.
-4. Nhiều hơn hẳn: thừa số lớn gấp khoảng hai nghìn triệu lần. Vùng cấm chỉ bằng chừng ba lần $k_\mathrm{B}T$. Thiếc xám dẫn điện kém thiếc trắng, nhưng đứng cạnh silicon thì nó gần như là kim loại.
+4. Nhiều hơn hẳn: thừa số lớn gấp khoảng hai tỉ lần. Vùng cấm chỉ bằng chừng ba lần $k_\mathrm{B}T$. Thiếc xám dẫn điện kém thiếc trắng, nhưng đứng cạnh silicon thì nó gần như là kim loại.
 5. Thiếc trắng: một mẩu sáng màu bạc, một nguyên tử với bốn hàng xóm và hai hàng xóm nữa ở xa hơn một chút. Thiếc xám: một thứ bột xám, một nguyên tử trong hình tứ diện.
 :::
 

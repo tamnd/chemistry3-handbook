@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.36pt" height="67.03pt" viewBox="0 0 352.36 67.03">
 <!-- figure m2-06-summary-holding from figs/M2/m2-06-one-number.py, function summary; fig:hld-summary -->
-<metadata id="m3-figure">{"name": "m2-06-summary-holding", "source": "figs/M2/m2-06-one-number.py", "function": "summary", "labels": ["fig:hld-summary"], "sha256": "fd658c983c7350945e80952a7197bf5c6b475187f6732ea70c1c6e43da86bf02", "kind": "drawing", "sidecar": "1464567165cba205b9881f4574750fd7e950a734eb4975d4a3beeccd4850b864", "alt": "Six boxes in a chain: pattern, constant, distance, push, clouds, faces. Under each box stands what it gives."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-summary-holding", "source": "figs/M2/m2-06-one-number.py", "function": "summary", "labels": ["fig:hld-summary"], "sha256": "700242ac6a5dea71f10f5d35d3f122a52ad650ef85a240d050522dd5756daa81", "kind": "drawing", "sidecar": "d9393ce342f510d9d086bc9886698f966373c915eea973339bfee37b4b09b9d0", "alt": "Six boxes in a chain: pattern, constant, distance, push, clouds, faces. Under each box stands what it gives."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -248,9 +248,14 @@
 <use xlink:href="#glyph-0-2" x="212.31" y="55.431"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="249.478" y="24.772"/>
-<use xlink:href="#glyph-0-27" x="256.46" y="24.772"/>
-<use xlink:href="#glyph-0-26" x="260.499" y="24.772"/>
+<use xlink:href="#glyph-0-24" x="240.626" y="24.927"/>
+<use xlink:href="#glyph-0-19" x="245.098" y="24.927"/>
+<use xlink:href="#glyph-0-3" x="249.138" y="24.927"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-3" x="258.33" y="24.927"/>
+<use xlink:href="#glyph-0-27" x="265.312" y="24.927"/>
+<use xlink:href="#glyph-0-26" x="269.351" y="24.927"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-20" x="236.529" y="55.546"/>

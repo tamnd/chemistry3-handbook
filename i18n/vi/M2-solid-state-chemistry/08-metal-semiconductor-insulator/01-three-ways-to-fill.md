@@ -86,7 +86,7 @@ Trước hết hãy nhìn từng nguyên tử rời. Trong một nguyên tử ma
 Các mức s và p của một kim loại giống magnesium, ở những khoảng cách khác nhau giữa các nguyên tử. Trong kim loại, hai hàng xóm cách nhau 320 pm [@wikipediamagnesium2026]. Mô hình với các số tròn. Trong hình động, bạn tự đưa các nguyên tử lại gần.
 :::
 
-Từ đó trở đi, hình ảnh hai vùng với vùng dưới đầy không còn nữa. Các electron cao nhất của vùng s sẽ ngồi cao hơn những chỗ trống thấp nhất của vùng p. Vì vậy chúng dọn sang, cho đến khi hai bên có cùng một mực nước. Bây giờ vùng s hơi vơi, vùng p không còn trống hẳn, và *cả hai* đều dẫn được dòng điện.
+Từ đó trở đi, hình ảnh hai vùng với vùng dưới đầy không còn nữa. Các electron cao nhất của vùng s sẽ nằm cao hơn những chỗ trống thấp nhất của vùng p. Vì vậy chúng dọn sang, cho đến khi hai bên có cùng một mực nước. Bây giờ vùng s hơi vơi, vùng p không còn trống hẳn, và *cả hai* đều dẫn được dòng điện.
 
 Khi ở xa nhau, các nguyên tử magnesium là một thứ hơi, và hơi đứng yên thì không dẫn điện. Chúng ta không thêm gì vào để nó thành kim loại. Các nguyên tử lại gần nhau hơn, chỉ có thế.
 

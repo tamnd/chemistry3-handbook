@@ -50,7 +50,7 @@ Có phải chất rắn nào cũng có hai cái sừng như thế ở hai đầu
 
 Bây giờ các electron đi vào, mỗi mức hai electron, từ dưới lên. Giả sử mỗi nguyên tử mang đến một electron. Một chuỗi $N$ nguyên tử có $N$ mức với $2N$ chỗ, và $N$ electron lấy một nửa số chỗ. Vùng *đầy một nửa*, và phần được lấp dừng ở $\alpha$, đúng chính giữa.
 
-Chỗ dừng ấy có tên trong vật lí, *mức Fermi*. Hãy nhớ nó như mực nước. Ở dưới nó mọi chỗ đều có người ngồi, ở trên nó mọi chỗ đều trống. Trong một vùng đầy một nửa, chỗ trống kế tiếp gần hơn năng lượng nhiệt đến 20 000 lần (@ex:rtb-step), nên các electron ở mực nước lúc nào cũng có thể đi lên. Chương 8 làm ra một sợi dây dẫn điện từ điều này.
+Chỗ dừng ấy có tên trong vật lí, *mức Fermi*. Hãy nhớ nó như mực nước. Ở dưới nó mọi chỗ đều đã kín, ở trên nó mọi chỗ đều trống. Trong một vùng đầy một nửa, chỗ trống kế tiếp gần hơn năng lượng nhiệt đến 20 000 lần (@ex:rtb-step), nên các electron ở mực nước lúc nào cũng có thể đi lên. Chương 8 làm ra một sợi dây dẫn điện từ điều này.
 
 ::: check chk:rtb-half-filled
 ::: figure fig:rtb-check-filled {fig=m2-07-check-half-filled width=1}
