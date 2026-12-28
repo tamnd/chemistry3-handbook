@@ -49,7 +49,7 @@ Bây giờ phải có người ghi việc này vào sổ. Có hai cách đang đ
 - *Người ghi sổ B* nói: "Nó đến rồi nó đi, nên tôi không ghi gì." Cuối cùng cũng là 0.
 
 ::: figure fig:cgr-two-bookkeepers {fig=t3-07-two-bookkeepers width=1}
-Một kilôgam polyethylene từ mía trong hai cuốn sổ, và một kilôgam từ dầu mỏ. Chỉ tính carbon trong nhựa, không tính máy cày hay cái máy nào. Dòng cuối cùng của hai cuốn sổ giống nhau. Dòng ở cổng nhà máy thì không.
+Một kilôgam polyethylene từ mía trong hai cuốn sổ, và một kilôgam từ dầu mỏ. Chỉ tính carbon trong nhựa, không tính máy kéo hay cái máy nào. Dòng cuối cùng của hai cuốn sổ giống nhau. Dòng ở cổng nhà máy thì không.
 :::
 
 Rắc rối bắt đầu khi câu chuyện dừng lại quá sớm. Giả sử việc ghi sổ kết thúc ở cổng nhà máy. Trong sổ của A có −3,14, còn trong sổ của B là 0. Nếu bạn so A của một hãng với B của một hãng khác, chênh lệch là 3,14 kg cho mỗi kilôgam nhựa. Mà ngoài đời thì chẳng có gì khác nhau.

@@ -21,7 +21,7 @@ Dầu mỏ là carbon với hydrogen và hầu như không có oxygen. Đường
 
 Nấm men đi qua cửa thứ hai khi nó biến đường thành ethanol:
 $$ \mathrm{C_6H_{12}O_6 \rightarrow 2\,C_2H_6O + 2\,CO_2}. $$ {#eq:cgr-to-ethanol}
-Từ ethanol đến ethene thì dùng cửa thứ nhất, $\mathrm{C_2H_6O \rightarrow C_2H_4 + H_2O}$. Cộng hai dòng lại, bạn có cả con đường từ đường ăn đến monomer của polyethylene:
+Từ ethanol đến ethene thì dùng cửa thứ nhất, $\mathrm{C_2H_6O \rightarrow C_2H_4 + H_2O}$. Cộng hai dòng lại, bạn có cả chặng đi từ glucose đến monomer của polyethylene:
 $$ \mathrm{C_6H_{12}O_6 \rightarrow 2\,C_2H_4 + 2\,CO_2 + 2\,H_2O}. $$ {#eq:cgr-to-ethene}
 Cả sáu nguyên tử oxygen đều ở vế phải, trong những thứ không ai muốn có.
 
@@ -81,7 +81,7 @@ Một nhà máy lọc dầu làm ra vài phân tử đơn giản từ dầu mỏ
 Một phân tử ở giữa và các sản phẩm quanh nó. Ethanol dẫn đến thế giới cũ của ethene. Lactic acid dẫn đến những thứ đã giữ lại oxygen của mình.
 :::
 
-Năm 2004, bộ năng lượng của Hoa Kỳ lập một danh sách mười hai phân tử như thế [@wikipedialevulinic2026]. Phần lớn có nhóm acid hoặc nhóm alcohol ở cả hai đầu, và tất cả đều giữ lại một phần oxygen của mình. Danh sách thì cũng chỉ là danh sách. Một phân tử thành phân tử nền khi có người xây một nhà máy lớn cho nó. Với ethanol, điều đó đã xảy ra, và từ năm 2010 người ta làm polyethylene từ mía ở quy mô lớn [@siracusa2020].
+Năm 2004, Bộ Năng lượng Hoa Kỳ lập một danh sách mười hai phân tử như thế [@wikipedialevulinic2026]. Phần lớn có nhóm acid hoặc nhóm alcohol ở cả hai đầu, và tất cả đều giữ lại một phần oxygen của mình. Danh sách thì cũng chỉ là danh sách. Một phân tử thành phân tử nền khi có người xây một nhà máy lớn cho nó. Với ethanol, điều đó đã xảy ra, và từ năm 2010 người ta làm polyethylene từ mía ở quy mô lớn [@siracusa2020].
 
 ::: figure fig:cgr-check-yield {fig=t3-07-check-best-yield width=1}
 Ba sản phẩm có thể làm từ glucose, với công thức của chúng. Chỉ carbon dioxide và nước ra đi.

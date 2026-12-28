@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một giàn khoan đứng trên một khoảnh đất to bằng cái sân chơi. Bên dưới nó là ánh nắng của nhiều triệu năm, đã được gom sẵn. Một mảnh ruộng thì năm nào cũng phải gom ánh sáng lại từ đầu, mà ánh sáng thì mỏng. Vì thế cái giá của carbon trẻ được trả bằng mét vuông.
+Một giàn khoan đứng trên một khoảnh đất to bằng cái sân chơi. Bên dưới nó là ánh nắng của nhiều triệu năm, đã được gom sẵn. Một mảnh ruộng thì năm nào cũng phải gom ánh sáng lại từ đầu, mà ánh sáng thì trải rất mỏng. Vì thế cái giá của carbon trẻ được trả bằng mét vuông.
 
 ## Từ mảnh ruộng đến một tấn {#sec:cgr-from-field-to-tonne}
 
@@ -88,7 +88,7 @@ Giả sử mỗi tấn nhựa từ mía tiết kiệm 2 tấn CO₂ so với m�
 Sổ của một hecta trong 100 năm, với các số tròn của chúng tôi. Đường nằm dưới số 0 nghĩa là không khí có nhiều carbon dioxide hơn so với khi không có nhựa từ mía.
 :::
 
-Các số tròn của chúng tôi không phải là số quá đáng. Một nhóm đã tính món nợ của nhiên liệu từ cây trồng trên đất vốn là rừng mưa, đất than bùn, xa van và đồng cỏ. Món nợ ấy bằng 17 đến 420 lần phần tiết kiệm của một năm [@fargione2008]. Một nhóm khác hỏi điều gì xảy ra nếu ngô làm nhiên liệu chiếm một mảnh ruộng ở Hoa Kỳ, và nông dân ở nơi khác phá đất để bù phần lương thực thiếu. Mô hình của họ về nông nghiệp thế giới cho 167 năm [@searchinger2008]. Đó là một mô hình có nhiều phỏng đoán bên trong, và người ta vẫn còn tranh cãi về con số. Không ai tranh cãi về câu hỏi.
+Các số tròn của chúng tôi không phải là số phóng đại. Một nhóm đã tính món nợ của nhiên liệu từ cây trồng trên đất vốn là rừng mưa, đất than bùn, xa van và đồng cỏ. Món nợ ấy bằng 17 đến 420 lần phần tiết kiệm của một năm [@fargione2008]. Một nhóm khác hỏi điều gì xảy ra nếu ngô làm nhiên liệu chiếm một mảnh ruộng ở Hoa Kỳ, và nông dân ở nơi khác phá đất để bù phần lương thực thiếu. Mô hình của họ về nông nghiệp thế giới cho 167 năm [@searchinger2008]. Đó là một mô hình có nhiều phỏng đoán bên trong, và người ta vẫn còn tranh cãi về con số. Không ai tranh cãi về câu hỏi.
 
 Còn polyethylene thì sao? Hai nhà nghiên cứu ở Thuỵ Điển đã so sánh nhựa từ mía với nhựa từ dầu mỏ. Thay đổi sử dụng đất đã quyết định kết quả. Trong trường hợp xấu nhất của họ, nó làm con số khí hậu của nhựa từ mía tăng hơn gấp đôi [@liptow2012]. Ngay cả ở nơi không cây nào đổ xuống, đất vẫn có thể mất. Ở Brazil, một nghiên cứu so sánh đồng cỏ chăn nuôi lâu năm với những ruộng mà mía đã thế chỗ. Trong 20 năm, đất dưới ruộng mía mất 1,3 tấn carbon trên một hecta mỗi năm [@franco2015].
 

@@ -57,7 +57,7 @@ Một phụ phẩm có ba cái giá không hiện ra trong giá bán của nó.
 - *Nó phải đi xa.* Thưa, ướt và xa thì tốn nhiên liệu.
 - *Nó có một mức trần.* Có bao nhiêu bánh mì thì có bấy nhiêu rơm. Một phụ phẩm không thể lớn lên cùng với công dụng mới của nó.
 
-Nếu bạn ghi ba điều này vào bảng cân đối, một phụ phẩm vẫn có thể là nguyên liệu tốt nhất. Không mảnh ruộng nào bị lấy vì nó, và không khu rừng nào. Nhưng chữ "chất thải" thì không cho thấy điều đó. Bạn phải hỏi: nếu không thì chuyện gì đã xảy ra với nó?
+Nếu bạn ghi ba điều này vào bảng cân đối, một phụ phẩm vẫn có thể là nguyên liệu tốt nhất. Không mảnh ruộng nào bị lấy vì nó, và không khu rừng nào. Nhưng chữ "chất thải" thì không cho thấy điều đó. Bạn phải hỏi: nếu không được dùng vào việc này thì chuyện gì sẽ xảy ra với nó?
 
 ::: check chk:cgr-residue
 1. Vì sao một nhà máy dùng rơm thường đứng giữa các mảnh ruộng, còn nhà máy lọc dầu thì đứng ở cảng?
