@@ -1,7 +1,7 @@
 ---
 title: Một tấn cho một phần mười gam
 source: content/F6-history-of-chemistry-to-1945/11-ions-rays-and-bonds/02-a-ton-for-a-tenth-of-a-gram.md
-source_hash: 5d6acab0
+source_hash: 9c3a8cb3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Một thứ muối là hỗn hợp chloride của barium và của một kim lo�
 
 Gọi phần ấy là *x*. Khi đó số trung bình là
 
-$$137\,(1 - x) + 225\,x = 145.8, \qquad x = \frac{145.8 - 137}{225 - 137} = \frac{8.8}{88} = 0.10.$$
+$$137\,(1 - x) + 225\,x = \qty{145.8}{}, \qquad x = \frac{\qty{145.8}{} - 137}{225 - 137} = \frac{\qty{8.8}{}}{88} = \qty{0.10}{}.$$
 
 Vậy cứ mười nguyên tử kim loại thì có một nguyên tử radium. Với 140 bạn được $3/88 = 0{,}034$, tức là một trong ba mươi. Còn dấu hiệu chắc chắn đầu tiên, cao hơn barium một đơn vị, thì cần $1/88$, một nguyên tử trong khoảng chín mươi. Dưới mức ấy cái cân bị mù, và đó không phải là lỗi của nó.
 
@@ -91,7 +91,7 @@ Năm 1902 bà cân được 0,09192 gam thứ chloride tinh khiết nhất, khô
 
 Một đơn vị công thức $\ce{RaCl2}$ cho hai đơn vị $\ce{AgCl}$, và $2 \times 143{,}2 = 286{,}4$. Vậy chloride có trọng lượng
 
-$$286.4 \times \frac{0.09192}{0.08890} = 296.1,$$
+$$\qty{286.4}{} \times \frac{\qty{0.09192}{}}{\qty{0.08890}{}} = \qty{296.1}{},$$
 
 và bỏ đi hai chlorine thì $296{,}1 - 70{,}8 = 225{,}3$. Bà in 225,3. Hai cặp trọng lượng tiếp theo của bà cho chúng tôi 225,9 và 223,9, còn bà in 225,8 và 224,0. Trung bình của chúng tôi là 225,0, của bà là 225.
 

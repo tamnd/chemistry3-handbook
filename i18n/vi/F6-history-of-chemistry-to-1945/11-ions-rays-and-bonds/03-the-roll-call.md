@@ -1,7 +1,7 @@
 ---
 title: Điểm danh
 source: content/F6-history-of-chemistry-to-1945/11-ions-rays-and-bonds/03-the-roll-call.md
-source_hash: b24e92a3
+source_hash: 00c4f4d0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Hãy nhìn @fig:irb-spectra như ông đã nhìn. Mỗi kim loại có hai vạc
 
 Một bức hình chưa phải là một định luật. Moseley lấy bước sóng λ của vạch mạnh nhất và tính từ đó ra một con số mà ông gọi là Q. Với vạch K, và với λ tính bằng ångström như ông in, quy tắc của ông thành ra
 
-$$Q = \sqrt{\frac{1215.2}{\lambda}}.$$
+$$Q = \sqrt{\frac{\qty{1215.2}{}}{\lambda}}.$$
 
 (Một ångström, viết là Å, bằng 0,1 nanômét. Số 1215,2 được ghép từ một hằng số mà ai cũng biết từ ánh sáng của hydrogen.) Bây giờ hãy xem cái gì hiện ra. Calcium cho 19,00, titanium 20,99, vanadium 21,96, chromium 22,98, manganese 23,99, sắt 24,99. Đó là các số nguyên, trong phạm vi mà ông đo được. Chẳng ai đã bỏ số nguyên vào đó cả.
 
@@ -43,7 +43,7 @@ Từ yttrium trở đi, quy tắc K bắt đầu lạc, và đến bạc thì Q 
 ::: example ex:irb-q-of-copper (Đồng trả lời)
 Vạch đồng của Moseley có 1,549 Å. Đồng ở ô nào? Còn giá trị ngày nay, 1,541 Å, thì cho gì?
 
-$$Q = \sqrt{\frac{1215.2}{1.549}} = \sqrt{784.5} = 28.01, \qquad N = 28.01 + 1 = 29.01.$$
+$$Q = \sqrt{\frac{\qty{1215.2}{}}{\qty{1.549}{}}} = \sqrt{\qty{784.5}{}} = \qty{28.01}{}, \qquad N = \qty{28.01}{} + 1 = \qty{29.01}{}.$$
 
 Đồng ở ô 29. Với 1,541 Å bạn được $Q = 28{,}08$ và $N = 29{,}08$. Vẫn là 29.
 

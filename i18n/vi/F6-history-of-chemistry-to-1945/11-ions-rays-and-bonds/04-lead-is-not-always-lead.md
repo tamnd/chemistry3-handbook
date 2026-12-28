@@ -1,7 +1,7 @@
 ---
 title: Chì không phải lúc nào cũng là chì
 source: content/F6-history-of-chemistry-to-1945/11-ions-rays-and-bonds/04-lead-is-not-always-lead.md
-source_hash: ed1eed80
+source_hash: e3bd3a3d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Khác biệt là $207{,}15 - 206{,}40 = 0{,}75$. Đó là khoảng 75 lần sai 
 
 Bây giờ đến tạp chất. Giả sử trong muối có chút calcium, với 40,1, thứ cũng tính hai chlorine cho mỗi nguyên tử như chì. Gọi phần của nó trong số nguyên tử là *x*:
 
-$$207.15\,(1 - x) + 40.1\,x = 206.40, \qquad x = \frac{0.75}{167.05} = 0.0045.$$
+$$\qty{207.15}{}\,(1 - x) + \qty{40.1}{}\,x = \qty{206.40}{}, \qquad x = \frac{\qty{0.75}{}}{\qty{167.05}{}} = \qty{0.0045}{}.$$
 
 Chỉ một nguyên tử trong 220 là đủ. Vậy lời phản đối "nó không tinh khiết" là một lời phản đối hay, và ông phải trả lời nó. *Kiểm tra:* quang phổ trả lời. Nhiều calcium đến thế thì quang phổ cho thấy ngay, mà nó chỉ cho thấy vết đồng và vết bạc. Một thứ tạp chất nặng 206 mà không quang phổ nào và không phản ứng nào nhìn thấy được thì ta gọi là một đồng vị.
 :::
