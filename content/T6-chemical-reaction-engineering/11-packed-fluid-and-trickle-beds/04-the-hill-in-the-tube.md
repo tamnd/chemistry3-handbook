@@ -43,7 +43,7 @@ The way through one tube for four temperatures of the wall. The feed is as warm 
 | hill above the wall | 5 K | 9 K | 23 K | 101 K |
 | reacted after 100 s | 0.33 | 0.53 | 0.82 | 1.00 |
 
-*Look back.* The first five degrees cost 4 K at the top. The next five cost 14 K, and the last five cost 78 K. The step was the same each time, and the answer was not. And see what tempts the owner: with each step more of A reacts. The reward comes in small, even steps, and the danger does not.
+*Look back.* The first five degrees make the hill 4 K higher. The next five add 14 K to it, and the last five add 78 K. (The wall under the hill is 5 K warmer each time, so the grains at the top get warmer by 9, 19 and 83 K.) The step was the same each time, and the answer was not. And see what tempts the owner: with each step more of A reacts. The reward comes in small, even steps, and the danger does not.
 :::
 
 Can one see it coming? Yes, with a yardstick. How many degrees does it take to make the reaction $e$ times faster? From the law of Arrhenius it is about

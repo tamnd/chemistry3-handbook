@@ -22,10 +22,10 @@ Three beds and one gas. Each line climbs until the loss of pressure is as large 
 
 *Coarse grains.* With 1 mm both terms count. The quadratic equation gives 0.44 m/s, a breeze.
 
-*Look back.* A hundred times the speed would have been the answer from the first term by itself, because the square of the width is a hundred times larger. The second term cuts it down to 64. Other fits of measured beds lift the grains later, by a third to a half [@pappagallo2025]. So do not trust the second digit.
+*Look back.* A hundred times the speed would have been the answer from the first term by itself, because the square of the width is a hundred times larger. The second term cuts it down to 64. One published fit of measured beds lifts the two grains later, by a third to a half [@pappagallo2025]. So trust the power of ten, and not the digits.
 :::
 
-The grains of a flying bed are as fine as this for a good reason. They need little gas to fly. And with 0.1 mm the modulus of our grain is 0.53, so nearly all of it works. Even the pressure is no trouble, because it cannot get higher than the weight. The 1 mm grains of our first example lose 12.5 kPa in each metre where they lie. The finest dust that flies loses 8.5. *Letting go ends the dilemma of size.*
+The grains of a flying bed are as fine as this for a good reason. They need little gas to fly. And with 0.1 mm the modulus of our grain is 0.53, so 87 percent of it works. Even the pressure is no trouble, because it cannot get higher than the weight. The 1 mm grains of our first example lose 12.5 kPa in each metre where they lie. The finest dust that flies loses 8.5. *Letting go ends the dilemma of size.*
 
 ## One temperature {#sec:bds-one-temperature}
 
