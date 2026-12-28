@@ -1,0 +1,1 @@
+- Fixed: Small repairs in T3 Chapters 1 and 3 after the second reading: the scale of the map of the canal, one power of ten, and what is said about the lead that leaves a car.
