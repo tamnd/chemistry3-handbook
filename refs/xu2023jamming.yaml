@@ -14,3 +14,4 @@ open: true
 note: "Read for its first pages: in emulsions of equal drops the stiffness comes abruptly near a share of 0.64, the place of random close packing."
 uses:
   E3/10: "The share of drops at which an emulsion gets stiff."
+  E3/00: "An open question: when a heap of drops becomes a solid."

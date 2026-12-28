@@ -12,7 +12,7 @@ phys3: []
 cas: [17]
 units: SI
 lean_lib: E3
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all fourteen chapters are written; no person has read the volume yet
 chapters:
   - 01-water
   - 02-sugars-and-starch
