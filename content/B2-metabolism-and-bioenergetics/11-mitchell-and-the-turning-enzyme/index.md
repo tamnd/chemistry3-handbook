@@ -34,7 +34,7 @@ After this chapter you can:
 2. What does it cost to make a mole of ATP in a cell?
 3. The water outside has pH 7.3, and the water inside has pH 7.8. On which side is more H⁺, and how many times more?
 
-The first answer is ten and six (@sec:rsp-ten). The second one is about 50 kJ/mol, and it lies between 48 and 55 in the three cells of @ex:adp-three-cells. In question 3 the crowd stands outside, and it is $10^{0.5} = 3.2$ times as large. If you had to look up the third one, read about pH in B1 once more. We shall need it on every page.
+The first answer is ten and six (@sec:rsp-ten). The second one is about 50 kJ/mol, and @ex:adp-three-cells found 48 and 55 in two living cells. In question 3 the crowd stands outside, and it is $10^{0.5} = 3.2$ times as large. If you had to look up the third one, read about pH in B1 once more. We shall need it on every page.
 
 ## Predict
 
