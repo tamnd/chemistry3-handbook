@@ -1,0 +1,11 @@
+key: cod2105681
+type: web
+title: "Crystallography Open Database, entry 2105681: Y0.242Zr0.758O1.879"
+publisher: Crystallography Open Database
+year: 1999
+url: https://www.crystallography.net/cod/2105681.html
+accessed: 2026-12-28
+open: true
+note: "F m -3 m, a = 5.15463 Å, density 5.855 g/cm³. After N. Ishizawa and others, Acta Crystallographica Section B, 1999."
+uses:
+  M2/10: "The cell of a cubic zirconia with yttria."

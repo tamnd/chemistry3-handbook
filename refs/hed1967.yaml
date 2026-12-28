@@ -1,0 +1,13 @@
+key: hed1967
+type: article
+authors: [A. Z. Hed, D. S. Tannhauser]
+title: "High-Temperature Electrical Properties of Manganese Monoxide"
+journal: "The Journal of Chemical Physics"
+volume: 47
+year: 1967
+pages: "2090-2103"
+doi: 10.1063/1.1712241
+open: false
+note: "Only the abstract was read. The conductivity follows the sixth root of the pressure of oxygen."
+uses:
+  M2/10: "The sixth root in manganese oxide."

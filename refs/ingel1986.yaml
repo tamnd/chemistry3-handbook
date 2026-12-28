@@ -1,0 +1,14 @@
+key: ingel1986
+type: article
+authors: [R. P. Ingel, D. Lewis III]
+title: "Lattice Parameters and Density for Y2O3-Stabilized ZrO2"
+journal: "Journal of the American Ceramic Society"
+volume: 69
+number: "4"
+year: 1986
+pages: "325-332"
+doi: 10.1111/j.1151-2916.1986.tb04741.x
+open: false
+note: "Only the abstract was read. The measured densities fit yttrium on places of zirconium with empty places for oxygen."
+uses:
+  M2/10: "The density that shows empty places in zirconia with yttria."
