@@ -25,7 +25,7 @@ $$k = \left(\frac{\tilde\nu}{49.75\ \mathrm{cm^{-1}}}\right)^2\ \mathrm{N/m}$$ {
 
 *The answer.* The best giver makes the three springs softer by 92 of 1800, that is 5 percent. Free carbon monoxide has 1856.
 
-*What it means.* The report is weak, but the ruler is fine. A band can be read to about one cm⁻¹, and the whole ruler is 55 long. A bathroom scale has no better share. The number 5 percent is also a warning. The fourth neighbour changes the metal a little. It does not turn nickel into another element.
+*What it means.* The report is weak, but the ruler is fine. A band can be read to about one cm⁻¹, and from the best giver to the poorest it is 55. The number 5 percent is also a warning. The fourth neighbour changes the metal a little. It does not turn nickel into another element.
 
 *One caution.* The three springs swing together, so one band is not the stiffness of one spring. We compare like with like here, and for this the short formula is good enough.
 :::
