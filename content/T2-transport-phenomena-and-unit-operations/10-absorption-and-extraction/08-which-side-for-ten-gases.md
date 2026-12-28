@@ -9,7 +9,7 @@ Someone brings you ten gases and one tower with rings. For which of them do you 
 No person has done this lab yet. The numbers come from a large open collection of Henry's constants [@sander2023], and we took ten of its gases.
 
 **The numbers.** The second column is $H$, the moles in a cubic metre of water at 25 °C for each pascal of the gas above it. The third column $B$ tells how it changes with the temperature $T$ in kelvin:
-$$ H(T) = H(298.15\ \mathrm{K})\;\exp\!\left[B\left(\frac{1}{T} - \frac{1}{298.15\ \mathrm{K}}\right)\right] . $$
+$$ H(T) = H(\qty{298.15}{}\ \mathrm{K})\;\exp\!\left[B\left(\frac{1}{T} - \frac{1}{\qty{298.15}{}\ \mathrm{K}}\right)\right] . $$
 
 | Substance | $H$ in mol/(m³ Pa) | $B$ in K |
 | --- | ---: | ---: |
