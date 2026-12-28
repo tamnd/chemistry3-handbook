@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure e3-01-error-dry from figs/E3/e3-01-honey.py, function dry; no label -->
-<metadata id="m3-figure">{"name": "e3-01-error-dry", "source": "figs/E3/e3-01-honey.py", "function": "dry", "labels": [], "sha256": "64fe1770f8e1f06d6a65fbd73af26551aa66aef8e7ea6d78dea8b01ab8b32d8f", "kind": "drawing", "alt": "Four foods that are called dry, each as a square of a hundred small squares for 100 g. Water fills 12 squares in raw rice, 12 in dry kidney beans, 16 in raisins and 2 in milk powder."}</metadata>
+<!-- figure e3-01-error-dry from figs/E3/e3-01-honey.py, function dry; fig:jam-error-dry -->
+<metadata id="m3-figure">{"name": "e3-01-error-dry", "source": "figs/E3/e3-01-honey.py", "function": "dry", "labels": ["fig:jam-error-dry"], "sha256": "64fe1770f8e1f06d6a65fbd73af26551aa66aef8e7ea6d78dea8b01ab8b32d8f", "kind": "drawing", "alt": "Four foods that are called dry, each as a square of a hundred small squares for 100 g. Water fills 12 squares in raw rice, 12 in dry kidney beans, 16 in raisins and 2 in milk powder."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

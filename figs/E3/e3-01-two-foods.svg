@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure e3-01-two-foods from figs/E3/e3-01-ice.py, function tin; no label -->
-<metadata id="m3-figure">{"name": "e3-01-two-foods", "source": "figs/E3/e3-01-ice.py", "function": "tin", "labels": [], "sha256": "3e0583f256704e908c82d0531a08062572e2a88be74f5162fb61e451245d13d7", "kind": "drawing", "alt": "A closed tin with two foods in it: raisins with 15.5 g of water in 100 g and a water activity of 0.55, and crisp flakes with 5 g of water and a water activity of 0.30. A question mark stands on an arrow with two heads between them."}</metadata>
+<!-- figure e3-01-two-foods from figs/E3/e3-01-ice.py, function tin; fig:jam-two-foods -->
+<metadata id="m3-figure">{"name": "e3-01-two-foods", "source": "figs/E3/e3-01-ice.py", "function": "tin", "labels": ["fig:jam-two-foods"], "sha256": "3e0583f256704e908c82d0531a08062572e2a88be74f5162fb61e451245d13d7", "kind": "drawing", "alt": "A closed tin with two foods in it: raisins with 15.5 g of water in 100 g and a water activity of 0.55, and crisp flakes with 5 g of water and a water activity of 0.30. A question mark stands on an arrow with two heads between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

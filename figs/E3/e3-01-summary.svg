@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
-<!-- figure e3-01-summary from figs/E3/e3-01-ice.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "e3-01-summary", "source": "figs/E3/e3-01-ice.py", "function": "summary", "labels": [], "sha256": "3e0583f256704e908c82d0531a08062572e2a88be74f5162fb61e451245d13d7", "kind": "drawing", "alt": "Four steps in a row. A gauge over a food shows the pressure p. Divided by the pressure over pure water it gives a point on the scale of water activity. The point stands against the limit of a microbe on a line. The last picture is a jar with a hook for held off and a second jar with a question what else stops it."}</metadata>
+<!-- figure e3-01-summary from figs/E3/e3-01-ice.py, function summary; fig:jam-summary -->
+<metadata id="m3-figure">{"name": "e3-01-summary", "source": "figs/E3/e3-01-ice.py", "function": "summary", "labels": ["fig:jam-summary"], "sha256": "3e0583f256704e908c82d0531a08062572e2a88be74f5162fb61e451245d13d7", "kind": "drawing", "alt": "Four steps in a row. A gauge over a food shows the pressure p. Divided by the pressure over pure water it gives a point on the scale of water activity. The point stands against the limit of a microbe on a line. The last picture is a jar with a hook for held off and a second jar with a question what else stops it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

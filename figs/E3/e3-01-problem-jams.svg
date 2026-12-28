@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure e3-01-problem-jams from figs/E3/e3-01-ice.py, function jams; no label -->
-<metadata id="m3-figure">{"name": "e3-01-problem-jams", "source": "figs/E3/e3-01-ice.py", "function": "jams", "labels": [], "sha256": "3e0583f256704e908c82d0531a08062572e2a88be74f5162fb61e451245d13d7", "kind": "graph", "alt": "Computed water activity of sugar and water against the percent of sucrose by mass from 0 to 65. The curve goes from 1 to 0.863 at 65 percent. Dashed lines show the limit 0.92 for Listeria and 0.94 for Salmonella. The curve crosses 0.94 near 48 percent and 0.92 near 54 percent."}</metadata>
+<!-- figure e3-01-problem-jams from figs/E3/e3-01-ice.py, function jams; fig:jam-problem-jams -->
+<metadata id="m3-figure">{"name": "e3-01-problem-jams", "source": "figs/E3/e3-01-ice.py", "function": "jams", "labels": ["fig:jam-problem-jams"], "sha256": "3e0583f256704e908c82d0531a08062572e2a88be74f5162fb61e451245d13d7", "kind": "graph", "alt": "Computed water activity of sugar and water against the percent of sucrose by mass from 0 to 65. The curve goes from 1 to 0.863 at 65 percent. Dashed lines show the limit 0.92 for Listeria and 0.94 for Salmonella. The curve crosses 0.94 near 48 percent and 0.92 near 54 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

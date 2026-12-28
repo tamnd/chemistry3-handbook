@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure e3-01-lab from figs/E3/e3-01-ice.py, function lab; no label -->
-<metadata id="m3-figure">{"name": "e3-01-lab", "source": "figs/E3/e3-01-ice.py", "function": "lab", "labels": [], "sha256": "3e0583f256704e908c82d0531a08062572e2a88be74f5162fb61e451245d13d7", "kind": "drawing", "alt": "Two clear plastic cups with slices of cucumber, each on a pocket scale. The left one is plain, the right one has grains of salt on the slices. The scales show a question mark. A clock has marks at 10, 20 and 30 minutes."}</metadata>
+<!-- figure e3-01-lab from figs/E3/e3-01-ice.py, function lab; fig:jam-lab -->
+<metadata id="m3-figure">{"name": "e3-01-lab", "source": "figs/E3/e3-01-ice.py", "function": "lab", "labels": ["fig:jam-lab"], "sha256": "3e0583f256704e908c82d0531a08062572e2a88be74f5162fb61e451245d13d7", "kind": "drawing", "alt": "Two clear plastic cups with slices of cucumber, each on a pocket scale. The left one is plain, the right one has grains of salt on the slices. The scales show a question mark. A clock has marks at 10, 20 and 30 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
