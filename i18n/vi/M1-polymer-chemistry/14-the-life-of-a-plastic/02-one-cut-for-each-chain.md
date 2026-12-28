@@ -98,10 +98,10 @@ Chiếc kẹp của bạn là thế đấy. Sau một nhát cắt cho mỗi mạ
 Ai cắt? Ở ngoài trời thì đó là ánh sáng cùng với oxygen (oxi). Bạn đã biết từng bước ở @sec:whl-take.
 
 ::: figure fig:lif-sun-oxygen {fig=m1-14-sun-oxygen-chain width=1}
-Vòng quay oxy hoá trong một chất dẻo. P là một mạch. Một vòng nhận vào một phân tử O₂ và để lại một nhóm peroxide, còn gốc tự do thì trở lại như mới. Về sau peroxide đứt ra, dưới ánh sáng hoặc trong nhiệt, và gốc RO• của nó có thể cắt mạch.
+Vòng quay oxi hoá trong một chất dẻo. P là một mạch. Một vòng nhận vào một phân tử O₂ và để lại một nhóm peroxide, còn gốc tự do thì trở lại như mới. Về sau peroxide đứt ra, dưới ánh sáng hoặc trong nhiệt, và gốc RO• của nó có thể cắt mạch.
 :::
 
-Ánh sáng phải bắt đầu. Đây là một câu đố. Một hàng nhóm CH₂ thuần chỉ nhận ánh sáng có bước sóng ngắn hơn khoảng 250 nm. Nhưng ánh nắng ở mặt đất bắt đầu từ 280 đến 290 nm. Vậy ánh nắng phải đi xuyên qua polyethylene (polietilen) mà không gây hại. Nó vẫn gây hại, vì không chất dẻo nào thuần cả. Chút chất xúc tác còn sót, vài nhóm đã bị oxy hoá trong máy ép nóng, một chất màu: những thứ này nhận ánh sáng và cho những gốc đầu tiên [@wikipediaphotooxidation2026].
+Ánh sáng phải bắt đầu. Đây là một câu đố. Một hàng nhóm CH₂ thuần chỉ nhận ánh sáng có bước sóng ngắn hơn khoảng 250 nm. Nhưng ánh nắng ở mặt đất bắt đầu từ 280 đến 290 nm. Vậy ánh nắng phải đi xuyên qua polyethylene (polietilen) mà không gây hại. Nó vẫn gây hại, vì không chất dẻo nào thuần cả. Chút chất xúc tác còn sót, vài nhóm đã bị oxi hoá trong máy ép nóng, một chất màu: những thứ này nhận ánh sáng và cho những gốc đầu tiên [@wikipediaphotooxidation2026].
 
 Rồi vòng quay cứ quay mà không cần thêm ánh sáng. Một gốc nằm trên mạch nhận O₂. Gốc peroxide lấy một nguyên tử hydrogen (hiđro) của mạch bên cạnh, và thế là có một gốc mới. Trong polypropylene (polipropilen), cứ hai nguyên tử carbon (cacbon) thì một nguyên tử có ba nguyên tử carbon ở cạnh. Nguyên tử hydrogen trên nó được giữ lỏng hơn những nguyên tử khác, và ở đó cuộc tấn công đi dễ nhất [@wikipediaphotooxidation2026]. Vì thế những chiếc kẹp bằng polypropylene cần những người gác tốt.
 

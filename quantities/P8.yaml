@@ -19,7 +19,7 @@
   home: P8/01-why-are-drops-round
 - symbol: S_A
   name: entropy for each unit of surface
-  dim: M T^-2 K^-1
+  dim: M T^-2 Θ^-1
   unit: J/(m^2 K)
   home: P8/01-why-are-drops-round
 - symbol: U_A

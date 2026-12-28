@@ -17,7 +17,7 @@ Một chất dẻo là mạch *cộng với* những kẻ giúp việc của m�
 | Chất hoá dẻo | 10 đến 70 | làm một chất dẻo cứng cong được |
 | Chất độn, thí dụ bột đá phấn | 0 đến 50 | làm nó rẻ hơn, cứng hơn hoặc nặng hơn |
 | Chất chống cháy | 1 đến 30 | làm nó khó bắt lửa hơn |
-| Chất chống oxy hoá | 0,05 đến 3 | chặn các gốc tự do |
+| Chất chống oxi hoá | 0,05 đến 3 | chặn các gốc tự do |
 | Chất ổn định ánh sáng | 0,05 đến 3 | ngăn ánh nắng làm hỏng |
 | Chất màu | 0,001 đến 10 | cho màu |
 
@@ -47,7 +47,7 @@ Hình ảnh những vị khách đẩy các mạch ra xa nhau là một hình �
 
 ## Những người gác cho đi một nguyên tử hydrogen {#sec:lif-guards}
 
-Kẻ giúp việc thứ hai hiếm đến mức bạn sẽ không tìm ra nó bằng cách cân. Trong giấy chứng nhận của người bạn cũ SRM 1475, thứ polyethylene của Chương 3, có một dòng về nó: người làm đã thêm 111 mg một chất chống oxy hoá vào mỗi kilôgam [@nbs1475].
+Kẻ giúp việc thứ hai hiếm đến mức bạn sẽ không tìm ra nó bằng cách cân. Trong giấy chứng nhận của người bạn cũ SRM 1475, thứ polyethylene của Chương 3, có một dòng về nó: người làm đã thêm 111 mg một chất chống oxi hoá vào mỗi kilôgam [@nbs1475].
 
 Một phân tử như thế làm gì? Trong Tập P4 bạn đã gặp những chất chấm dứt một phản ứng dây chuyền (@def:whl-inhibitor). Khi oxygen (oxi) tấn công một chất dẻo, một gốc peroxide (peoxit) ROO• đi từ mạch này sang mạch khác và lấy những nguyên tử hydrogen (hiđro) (@sec:lif-sun). Người gác là một phenol, tức một vòng benzene (benzen) có nhóm O$-$H. Nó cho nguyên tử hydrogen của mình đi dễ hơn bất cứ mạch nào.
 

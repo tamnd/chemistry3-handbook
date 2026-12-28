@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:lif-what-for
-1. Chất hoá dẻo trong ống nước mềm và bột đá phấn trong ống thoát thay đổi việc đồ vật là gì. Chất chống oxy hoá trong chiếc ghế chỉ thay đổi việc nó bền bao lâu. Chất màu của viên gạch đồ chơi thay đổi vẻ ngoài của nó.
+1. Chất hoá dẻo trong ống nước mềm và bột đá phấn trong ống thoát thay đổi việc đồ vật là gì. Chất chống oxi hoá trong chiếc ghế chỉ thay đổi việc nó bền bao lâu. Chất màu của viên gạch đồ chơi thay đổi vẻ ngoài của nó.
 2. Trong ống nước mềm. Những vị khách của nó đã đi. Trong chiếc ghế thì người gác đã bị dùng hết, và các mạch đã bị cắt.
 3. Ngày đầu tiên người ấy không thấy gì. Sau hai mùa hè chiếc ghế gãy.
 :::
@@ -45,7 +45,7 @@ Trung bình số là $60\,000/3 = \qty{20000}{g/mol}$. Một mẫu có Đ $= 2$ 
 :::
 
 ::: solution exr:lif-each-helper
-Ống thoát nước có muội than đen chống ánh sáng và một chất chống oxy hoá. Tấm lát sàn có nhiều chất hoá dẻo, và bột đá phấn làm chất độn. Khung cửa sổ có chất ổn định ánh sáng và một chất màu trắng, và *không* có chất hoá dẻo, vì nó phải cứng. Chậu hoa được tái chế từ nhiều màu và nhuộm đen hoặc nâu, có thể kèm bột đá phấn. Vỏ ấm điện có chất chống oxy hoá, vì nó nóng lên, và có thể có một chất chống cháy. Tấm lát sàn sẽ thay đổi nhiều nhất: không có những vị khách thì nó là một tấm ván cứng. Cái ống sẽ trông khác đi, còn ngoài ra trong vài năm bạn sẽ không nhận thấy gì. Những câu trả lời khác có lí do tốt cũng đúng.
+Ống thoát nước có muội than đen chống ánh sáng và một chất chống oxi hoá. Tấm lát sàn có nhiều chất hoá dẻo, và bột đá phấn làm chất độn. Khung cửa sổ có chất ổn định ánh sáng và một chất màu trắng, và *không* có chất hoá dẻo, vì nó phải cứng. Chậu hoa được tái chế từ nhiều màu và nhuộm đen hoặc nâu, có thể kèm bột đá phấn. Vỏ ấm điện có chất chống oxi hoá, vì nó nóng lên, và có thể có một chất chống cháy. Tấm lát sàn sẽ thay đổi nhiều nhất: không có những vị khách thì nó là một tấm ván cứng. Cái ống sẽ trông khác đi, còn ngoài ra trong vài năm bạn sẽ không nhận thấy gì. Những câu trả lời khác có lí do tốt cũng đúng.
 :::
 
 ::: solution exr:lif-one-year

@@ -1,7 +1,7 @@
 ---
 title: Sấy có giữ được tốc độ không?
 source: content/T2-transport-phenomena-and-unit-operations/11-crystals-filters-and-dryers/06-does-drying-keep-its-speed.md
-source_hash: b3441229
+source_hash: 453efa98
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Ngày đầu bạn cần nửa giờ, sau đó mỗi lần đọc cần hai phú
 
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______ Số của trung tâm chống độc là ______
 - **Ai có mặt:** một người lớn có mặt vào ngày đầu và ngày cuối. Thí nghiệm này không dành cho trẻ dưới sáu tuổi.
-- **Đúng loại cát:** chỉ dùng cát đã rửa, có hạt nhìn thấy được bằng mắt, ví dụ cát mua ở cửa hàng cá cảnh. Không bao giờ dùng bột mịn, và không làm bụi bay lên.
+- **Đúng loại cát:** chỉ dùng cát đã rửa, có hạt nhìn thấy được bằng mắt, ví dụ cát mua ở cửa hàng cá cảnh. Không bao giờ dùng bột mịn, và không làm bụi bay lên, vì bụi mịn của thạch anh làm hại phổi [@hsesilica2024].
 - **Không bụi:** rót cát chậm và sát miệng bát. Không ai thổi vào cát, lắc cát hay xoa cát giữa các ngón tay, lúc đầu cũng như khi cát đã khô.
 - **Mắt:** bạn và người lớn đeo kính bảo hộ khi rót và khuấy. Nếu một hạt cát vào mắt thì đừng dụi. Rửa mắt dưới vòi nước sạch đang chảy. Nếu rửa xong mà vẫn đau thì đi khám bác sĩ.
 - **Chỗ làm:** hai cái bát đứng ở nơi mà không trẻ dưới sáu tuổi và không con vật nào với tới, xa mép bàn và xa mọi thiết bị có dây điện. Không ai ăn hay uống từ hai cái bát ấy.

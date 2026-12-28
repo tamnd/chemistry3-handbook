@@ -1233,7 +1233,7 @@
 - id: plug-flow-reactor
   term:
     en: plug flow reactor
-    vi: thiết bị phản ứng dòng đẩy lý tưởng
+    vi: thiết bị phản ứng dòng đẩy lí tưởng
   forms:
     en: [plug flow reactors]
   home: T6/01-tank-or-tube/01-three-vessels

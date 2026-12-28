@@ -62,12 +62,12 @@ Each line has the plain meaning of a word and the place that explains it. The ex
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
-| micelle | a small ball of soap with its tails inside | @def:mcl-micelle | mixen |
-| critical micelle concentration | from here on new soap goes into balls | @def:mcl-cmc | nồng độ mixen tới hạn |
+| micelle | a small ball of soap with its tails inside | @def:mcl-micelle | micelle |
+| critical micelle concentration | from here on new soap goes into balls | @def:mcl-cmc | nồng độ micelle tới hạn |
 | aggregation number | how many molecules are in a ball | @def:mcl-aggregation-number | số tập hợp |
-| solubilization | a ball takes an oily substance along | @def:mcl-solubilization | sự hoà tan hoá trong mixen |
+| solubilization | a ball takes an oily substance along | @def:mcl-solubilization | sự hoà tan hoá trong micelle |
 | self-assembly | molecules find their order without a hand that puts them there | @def:pck-packing-number | sự tự sắp xếp |
-| wormlike micelle | a long rod of soap that bends, breaks and joins again | @eq:pck-worm | mixen dạng sợi |
+| wormlike micelle | a long rod of soap that bends, breaks and joins again | @eq:pck-worm | micelle dạng sợi |
 | lyotropic liquid crystal | so much soap that rods or sheets stand in order | @def:pck-lyotropic | tinh thể lỏng lyotropic |
 | vesicle | a closed bag with a skin of two layers | @thm:pck-bag-or-disc | túi lipid |
 | bending energy | what it costs to curve a sheet | @def:pck-bending-energy | năng lượng uốn |

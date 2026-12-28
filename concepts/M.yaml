@@ -842,7 +842,7 @@
 - id: light-emitting-diode
   term:
     en: light-emitting diode
-    vi: điôt phát quang
+    vi: điốt phát quang
   forms:
     en: [light-emitting diodes]
   home: M3/06-conductors-and-gaps/04-first-glow
@@ -978,7 +978,7 @@
 - id: composite-material
   term:
     en: composite
-    vi: vật liệu compozit
+    vi: vật liệu composite
   forms:
     en: [composites]
   home: M3/12-joining-unlike-things/01-a-bone-is-a-pair

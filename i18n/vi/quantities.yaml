@@ -690,7 +690,7 @@ rate constant of hydrolysis at a fixed pH: hằng số tốc độ thuỷ phân 
 rate constant of hydrolysis with acid: hằng số tốc độ thuỷ phân có acid
 rate constant of hydrolysis with water: hằng số tốc độ thuỷ phân bằng nước
 rate constant of hydrolysis with base: hằng số tốc độ thuỷ phân có base
-chemical shift: độ dịch chuyển hoá học
+chemical shift: độ chuyển dịch hoá học
 yield of one step: hiệu suất của một bước
 number of steps: số bước
 length of a bond: độ dài liên kết
@@ -821,7 +821,7 @@ sum of the squares of the residuals: tổng bình phương các phần dư
 height of a peak: độ cao của một đỉnh
 width of a peak of Gauss, from its middle to the bend: bề rộng của một đỉnh Gauss, từ giữa đỉnh đến điểm uốn
 time of the tail of a peak: hằng số thời gian của phần đuôi một đỉnh
-resolution of two peaks: độ phân giải của hai đỉnh
+resolution of two peaks: độ phân giải của hai pic
 number for frequency j in a discrete Fourier transform: con số ứng với tần số j trong biến đổi Fourier rời rạc
 longest path difference of an interferometer: hiệu đường đi lớn nhất của giao thoa kế
 change of substance i in step j: lượng thay đổi của chất i trong giai đoạn j
@@ -1352,8 +1352,8 @@ heat of adsorption at a fixed uptake: nhiệt hấp phụ ở lượng giữ kh�
 constant of the BET equation: hằng số của phương trình BET
 area of one gram: diện tích bề mặt của một gam
 volume of the holes in one gram: thể tích lỗ trong một gam
-critical micelle concentration: nồng độ mixen tới hạn
-number of molecules in a micelle: số phân tử trong một mixen
+critical micelle concentration: nồng độ micelle tới hạn
+number of molecules in a micelle: số phân tử trong một micelle
 volume of one tail: thể tích của một đuôi
 length of one tail: chiều dài của một đuôi
 bending stiffness of a sheet: độ cứng uốn của một màng

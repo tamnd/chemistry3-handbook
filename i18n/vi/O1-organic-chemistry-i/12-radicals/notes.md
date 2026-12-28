@@ -34,7 +34,7 @@ Chúng tôi đã tìm những nghiên cứu về cách người học hiểu dâ
 
 ## Hãy trò chuyện
 
-1. Một hãng làm kem bôi mặt viết "có chất chống oxy hoá" lên hộp. Bản thân kem được lợi gì từ chúng? Bạn phải biết điều gì thì mới tin rằng làn da cũng được lợi?
+1. Một hãng làm kem bôi mặt viết "có chất chống oxi hoá" lên hộp. Bản thân kem được lợi gì từ chúng? Bạn phải biết điều gì thì mới tin rằng làn da cũng được lợi?
 2. Bốn trang nói 65, và một bài giảng nói 36. Khi nào thì nên tính theo số đông, và khi nào thì không?
 3. Bình của tủ lạnh thì đóng kín. Làm sao khí của nó lên được tầng bình lưu? Ai có thể đã biết điều đó, và từ khi nào?
 4. Chai dầu thuỷ tinh trong suốt trông đẹp hơn trong tủ kính cửa hàng. Ai trả tiền khi dầu hỏng?

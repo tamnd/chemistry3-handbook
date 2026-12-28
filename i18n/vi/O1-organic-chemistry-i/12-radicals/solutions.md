@@ -180,12 +180,12 @@ B có ba cái móc, và mỗi bên một dấu chấm.
 :::
 
 ::: answer exr:rad-black-pipes
-1. Từ các peroxide và các nhóm C=O đã hình thành trong chất dẻo nóng. 2. Carbon: khởi đầu nhờ ánh sáng. Chất chống oxy hoá: các bước quay. 3. Ở mặt ngoài trong cả hai trường hợp, và muộn hơn nhiều khi có carbon. 4. Độ bền đến từ độ dài của các mạch.
+1. Từ các peroxide và các nhóm C=O đã hình thành trong chất dẻo nóng. 2. Carbon: khởi đầu nhờ ánh sáng. Chất chống oxi hoá: các bước quay. 3. Ở mặt ngoài trong cả hai trường hợp, và muộn hơn nhiều khi có carbon. 4. Độ bền đến từ độ dài của các mạch.
 :::
 
 ::: solution exr:rad-black-pipes
 1. Khi người ta tạo hình chất dẻo, nó nóng và gặp không khí. Một vài mạch nhận oxygen, và các peroxide cùng các nhóm C=O còn lại. Chúng nhận ánh sáng trên 290 nm và vỡ thành gốc tự do. Vậy mạch sạch thì an toàn, còn những lỗi nhỏ của nó thì không.
-2. Carbon nhận ánh sáng trước khi các chỗ lỗi kịp nhận, và như thế có ít khởi đầu hơn. Chất chống oxy hoá cho hydrogen của mình đến các gốc peroxyl, nên nó chặn các bước quay, dù khởi đầu là do đâu. Người làm ống có thể dùng cả hai, vì chúng làm hai việc khác nhau.
+2. Carbon nhận ánh sáng trước khi các chỗ lỗi kịp nhận, và như thế có ít khởi đầu hơn. Chất chống oxi hoá cho hydrogen của mình đến các gốc peroxyl, nên nó chặn các bước quay, dù khởi đầu là do đâu. Người làm ống có thể dùng cả hai, vì chúng làm hai việc khác nhau.
 3. Ở phía có nắng. Không có carbon, ánh sáng đi sâu vào thành ống. Có carbon, nó bị chặn trong một lớp mỏng. Oxygen cũng đến từ bên ngoài.
 4. Một mạch có vài nghìn nhóm $\ce{CH2}$ bị cắt thành nhiều mảnh khi cứ một nghìn liên kết có một liên kết đứt. Mạch dài giữ chất dẻo lại với nhau, vì mỗi mạch bị các láng giềng giữ ở nhiều chỗ. Mạch ngắn thì trượt khỏi nhau. Nhưng các mảnh bị cắt vẫn còn đủ cả, và khối lượng chỉ thay đổi vì một ít nguyên tử oxygen.
 :::

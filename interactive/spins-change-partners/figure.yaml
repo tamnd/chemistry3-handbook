@@ -38,7 +38,7 @@ say:
     vi: "Bước 3: mỗi mũi tên đã có cặp. Oxygen nhận 94,3 kJ/mol, phần còn lại là nhiệt."
   poor:
     en: "The triplet has less than 94.3 kJ/mol. It cannot make singlet oxygen in this way."
-    vi: "Triplet có ít hơn 94,3 kJ/mol. Nó không thể tạo ra oxy đơn bội (oxygen singlet) theo cách này."
+    vi: "Triplet có ít hơn 94,3 kJ/mol. Nó không thể tạo ra oxygen đơn bội (oxygen singlet) theo cách này."
 # Counted by hand; the heat is the energy minus 94.3.
 checks:
   - in: {step: 1, energy: 180}
