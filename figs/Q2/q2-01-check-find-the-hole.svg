@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-01-check-find-the-hole from figs/Q2/q2-01-check-find-the-hole.py, function hole; fig:pln-hole -->
-<metadata id="m3-figure">{"name": "q2-01-check-find-the-hole", "source": "figs/Q2/q2-01-check-find-the-hole.py", "function": "hole", "labels": ["fig:pln-hole"], "sha256": "0e3a5dbea68bb6617517af1f6abd4e72c9463fb4ec370789535a6dee9d6d4c78", "kind": "drawing", "alt": "A filled form. Question: is propane harder to turn about a C-C bond than ethane? Difference: top minus valley of propane, and top minus valley of ethane. Model: one molecule in empty space, 0 kelvin, nuclei at rest. Method: B3LYP-D4 with cc-pVTZ for all four runs. Test: ethane, because its barrier has been measured. End: if ethane misses by more than 1 kilojoule per mole, I stop; files in the folder propane-turn."}</metadata>
+<metadata id="m3-figure">{"name": "q2-01-check-find-the-hole", "source": "figs/Q2/q2-01-check-find-the-hole.py", "function": "hole", "labels": ["fig:pln-hole"], "sha256": "1bfee1f3b47f0a54dc5aaadbba0e1ce149732609227482c6ee36b4ffcdcde440", "kind": "drawing", "alt": "A filled form. Question: is propane harder to turn about a C-C bond than ethane? Difference: top minus valley of propane, and top minus valley of ethane. Model: one molecule in empty space, 0 kelvin, nuclei at rest. Method: B3LYP-D4 with cc-pVTZ for all four runs. Test: ethane, because its barrier has been measured. End: if ethane misses by more than 1 kilojoule per mole, I stop; files in the folder propane-turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
