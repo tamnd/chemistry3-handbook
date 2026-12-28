@@ -1,0 +1,37 @@
+# M3, chapter 3. One line of alumina at 35.15 degrees, for crystals from 5 to 200 nm, with equal area. Copper rays, 0.15406 nm.
+# The still picture is figs/M3/m3-03-lines.py, m3-03-narrow-and-broad. By hand: width = 0.9 x 0.15406 / (size x cos 17.575 degrees), in radians.
+inputs:
+  - key: size
+    label: {en: "Size of the crystals", vi: "Kích thước tinh thể"}
+    unit: "nm"
+    min: 5
+    max: 200
+    step: 5
+    start: 40
+readout:
+  - key: width
+    label: {en: "Width at half the height", vi: "Bề rộng ở nửa chiều cao"}
+    unit: "°"
+    digits: 3
+  - key: planes
+    label: {en: "Planes 1 0 4 behind each other", vi: "Số mặt 1 0 4 nằm sau nhau"}
+    digits: 0
+say:
+  hill:
+    en: "Few planes answer together, and the line is a low hill. Beside a stronger neighbour you would miss it."
+    vi: "Chỉ có ít mặt cùng trả lời, và vạch là một ngọn đồi thấp. Bên cạnh một vạch mạnh hơn, bạn sẽ không nhận ra nó."
+  peak:
+    en: "Here the width tells the size. Double the size, and the line is half as wide."
+    vi: "Ở đây bề rộng cho biết kích thước. Kích thước gấp đôi thì vạch hẹp còn một nửa."
+  needle:
+    en: "A needle. Every machine adds a width of its own, and that hides what is left. For larger crystals take a picture."
+    vi: "Một cây kim. Máy nào cũng thêm bề rộng của chính nó, và điều đó che mất phần còn lại. Với tinh thể lớn hơn, hãy chụp ảnh."
+checks:
+  - in: {size: 5}
+    out: {width: 1.666652978937, planes: 19.600156801254, say: hill}
+  - in: {size: 10}
+    out: {width: 0.833326489468, planes: 39.200313602509, say: hill}
+  - in: {size: 40}
+    out: {width: 0.208331622367, planes: 156.801254410035, say: peak}
+  - in: {size: 100}
+    out: {width: 0.083332648947, planes: 392.003136025088, say: needle}

@@ -92,6 +92,8 @@ Read table (d) row by row. It says $3\nu_1 + \nu_4 = 0$, then $\nu_2 + \nu_4 = 0
 ::: simulation sim:eqp-balance (Balance with whole numbers) {sim=balance}
 You give the program a list of formulas, with their charges, and it gives back each solution of $A\nu = 0$. It never uses a decimal number, so nothing is rounded. We tried it on 20 equations with one free number, the glass of this chapter among them. In each of them every atom and every charge came out at exactly zero. One is a line that few people balance by trying:
 $$ \ce{K4Fe(CN)6 + 6H2SO4 + 6H2O -> 2K2SO4 + FeSO4 + 3(NH4)2SO4 + 6CO} $$
+
+This is an exercise in counting and nothing to try: carbon monoxide, CO, is a poisonous gas.
 :::
 
 ## No answer, or too many {#sec:eqp-free-numbers}

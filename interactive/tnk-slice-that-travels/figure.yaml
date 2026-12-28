@@ -12,7 +12,7 @@ readout:
     label: {en: "A left of 100", vi: "A còn lại trên 100"}
     digits: 1
   - key: done
-    label: {en: "Conversion in percent", vi: "Độ chuyển hóa, %"}
+    label: {en: "Conversion in percent", vi: "Độ chuyển hoá, %"}
     digits: 1
   - key: half
     label: {en: "How many times halved", vi: "Số lần giảm một nửa"}

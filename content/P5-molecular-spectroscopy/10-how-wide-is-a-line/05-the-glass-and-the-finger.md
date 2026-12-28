@@ -66,7 +66,7 @@ What we expect, computed for a tone of 1000 Hz whose swing falls to 1/e in 0.5 s
 The swing of a free glass falls to 1/e in 0.5 s, and that of a touched one in 0.02 s. How wide are the two peaks?
 
 **Solution.** We hear a swing, so we use $\tau_\mathrm{s}$ and hertz:
-$$ \Gamma = \frac{1}{\pi\tau_\mathrm{s}} = \frac{1}{\pi\times0.5\ \mathrm s} = 0.6\ \mathrm{Hz}, \qquad \frac{1}{\pi\times0.02\ \mathrm s} = 16\ \mathrm{Hz}. $$
+$$ \Gamma = \frac{1}{\pi\tau_\mathrm{s}} = \frac{1}{\pi\times\qty{0.5}{}\ \mathrm s} = \qty{0.6}{}\ \mathrm{Hz}, \qquad \frac{1}{\pi\times\qty{0.02}{}\ \mathrm s} = 16\ \mathrm{Hz}. $$
 *The finger makes the peak 25 times as wide, and it makes the ring 25 times as short.* Both times are guesses for a thick glass. Yours may be shorter.
 :::
 

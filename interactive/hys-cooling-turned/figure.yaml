@@ -20,7 +20,7 @@ readout:
 say:
   three:
     en: "Two states can last. Which one it is depends on the past of the tank."
-    vi: "Có hai trạng thái bền được. Bình ở trạng thái nào là tùy quá khứ của nó."
+    vi: "Có hai trạng thái bền được. Bình ở trạng thái nào là tuỳ quá khứ của nó."
   one:
     en: "Only the cold state is left. The tank cannot jump any more, and it does nearly nothing."
     vi: "Chỉ còn trạng thái lạnh. Bình không nhảy vọt được nữa, nhưng cũng gần như không làm gì."

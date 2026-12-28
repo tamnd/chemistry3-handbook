@@ -40,7 +40,7 @@ say:
     vi: "Bạn đang ở trong đám mây ion. Cứ đi xa thêm một độ dài Debye, điện thế giảm còn 37 phần trăm."
   out:
     en: "You are outside. More than three Debye lengths away less than 5 percent is left, and the grain looks nearly neutral."
-    vi: "Bạn đã ở ngoài. Xa hơn ba độ dài Debye chỉ còn chưa tới 5 phần trăm, và hạt trông gần như trung hòa."
+    vi: "Bạn đã ở ngoài. Xa hơn ba độ dài Debye chỉ còn chưa tới 5 phần trăm, và hạt trông gần như trung hoà."
 # computed again in Python
 checks:
   - in: {p: 1, v0: 30, h: 0}

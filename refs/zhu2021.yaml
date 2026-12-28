@@ -1,0 +1,13 @@
+key: zhu2021
+type: article
+authors: ["Liangzhu Zhu", "Anil V. Virkar"]
+title: "Sodium, Silver and Lithium-Ion Conducting β″-Alumina + YSZ Composites, Ionic Conductivity and Stability"
+journal: "Crystals"
+volume: "11 (3)"
+year: 2021
+pages: "293"
+doi: "10.3390/cryst11030293"
+open: true
+note: "Read in parts."
+uses:
+  M2/11: "Sodium beta-alumina conducts about 1 S/cm in one crystal and 0.2 to 0.4 S/cm in many grains at 300 degrees Celsius."

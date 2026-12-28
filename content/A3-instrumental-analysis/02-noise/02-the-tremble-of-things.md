@@ -57,7 +57,7 @@ Here $k_\mathrm{B}$ is the constant of Boltzmann, $T$ is the temperature in kelv
 ::: example ex:noi-warm-resistor (A warm resistor)
 A resistor of 1 MΩ stands in a room at 25 °C. What does it give in a band of 1 Hz?
 
-$$ s_V = \sqrt{4 \times 1.381\times 10^{-23} \times 298 \times 10^{6} \times 1} = 1.3\times 10^{-7}\ \mathrm{V} = 0.13\ \text{µV}. $$
+$$ s_V = \sqrt{4 \times \qty{1.381}{}\times 10^{-23} \times 298 \times 10^{6} \times 1} = \qty{1.3}{}\times 10^{-7}\ \mathrm{V} = \qty{0.13}{}\ \text{µV}. $$
 
 By Ohm's law this looks like a current of 0.13 µV divided by 1 MΩ, which is 0.13 pA.
 

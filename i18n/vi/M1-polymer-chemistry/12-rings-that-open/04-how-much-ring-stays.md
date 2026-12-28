@@ -23,7 +23,7 @@ $$ \ln [\mathrm{M}]_\mathrm{eq} = \frac{\Delta H}{RT} - \frac{\Delta S}{R}. $$ {
 Vậy cái trần của Chương 8 đi theo sang đây mà không cần ý nghĩ mới nào: đó là nhiệt độ mà ở đó $[\mathrm{M}]_\mathrm{eq}$ bằng nồng độ bạn đang có. Cái khác là độ lớn của các con số. Liên kết đôi toả nhiều nhiệt và mất nhiều tự do. Vòng toả ít và mất ít. Thương của chúng có thể vẫn thế.
 
 ::: figure fig:rop-ring-left {fig=m1-12-ring-left-against-heat width=1}
-Lượng vòng còn lại khi cân bằng, với δ-valerolactone và γ-butyrolactone, tính bằng @eq:rop-ring-left từ nhiệt và entropy đo được [@olsen2016thermodynamic] [@monomerdesign2025]. Phía trên vạch gạch của 1 mol/L, một dung dịch 1 mol/L không tạo thành mạch dài.
+Lượng vòng còn lại khi cân bằng, với δ-valerolactone và γ-butyrolactone, tính bằng @eq:rop-ring-left từ nhiệt và entropy đo được [@olsen2016thermodynamic] [@monomerdesign2025]. Phía trên đường nét đứt của 1 mol/L, một dung dịch 1 mol/L không tạo thành mạch dài.
 :::
 
 ::: example ex:rop-valerolactone (Một vòng sáu ở hai nhiệt độ)

@@ -11,5 +11,6 @@ open: false
 note: Only the abstract was read. The radii come from the element pages of PubChem, which name this paper as the source.
 uses:
   I1/01: The covalent radii of the elements.
+  I3/06: The radii of carbon and phosphorus, to compare two bonds to one metal.
   I1/10: "The radii of sulfur and tellurium, for the room round the atom."
   I3/09: "The radii for the sums in the data lab."

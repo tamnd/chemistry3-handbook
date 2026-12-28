@@ -1,0 +1,11 @@
+key: cod4110954
+type: web
+title: "Crystallography Open Database, entry 4110954: iodo(phenyl)palladium(II) with the two-armed phosphine Xantphos"
+publisher: Crystallography Open Database
+year: 2006
+url: https://www.crystallography.net/cod/4110954.html
+accessed: 2026-12-28
+open: true
+note: "293 K. From V. V. Grushin and W. J. Marshall, Journal of the American Chemical Society 128, 2006, pages 12644 to 12645, doi 10.1021/ja064935c."
+uses:
+  I3/06: "P-Pd-P 149.3 degrees, computed from the record."

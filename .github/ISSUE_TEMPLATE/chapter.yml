@@ -10,7 +10,7 @@ body:
     id: volume
     attributes:
       label: Volume
-      description: The code and the title of the volume, as "P2 General Chemistry: Reactions and Energy".
+      description: 'The code and the title of the volume, as "P2 General Chemistry: Reactions and Energy".'
     validations:
       required: true
   - type: input

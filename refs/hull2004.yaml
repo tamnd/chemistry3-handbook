@@ -1,0 +1,12 @@
+key: hull2004
+type: article
+authors: ["Stephen Hull"]
+title: "Superionics: crystal structures and conduction processes"
+journal: "Reports on Progress in Physics"
+volume: "67 (7)"
+year: 2004
+pages: "1233-1314"
+doi: "10.1088/0034-4885/67/7/r05"
+note: "The abstract was read."
+uses:
+  M2/11: "Some solids conduct with ions as well as a melt; Faraday was the first to see it."

@@ -15,7 +15,7 @@ inputs:
     start: 0
 readout:
   - key: seen
-    label: {en: "From the anticodon to the amino acid, as you see it", vi: "Từ anticodon đến axit amin, theo hướng nhìn này"}
+    label: {en: "From the anticodon to the amino acid, as you see it", vi: "Từ anticodon đến amino acid, theo hướng nhìn này"}
     unit: "nm"
     digits: 1
 say:

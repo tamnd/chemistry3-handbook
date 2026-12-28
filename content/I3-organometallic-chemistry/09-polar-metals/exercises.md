@@ -130,12 +130,12 @@ C: "One signal can be a mean."
 :::
 
 ::: exercise exr:slk-label-on-magnesium {level=2 kind=context}
-**The label that did not move.** In 1957 magnesium bromide with radioactive magnesium was mixed with diethylmagnesium, and no exchange was found (@sec:slk-one-signal).
+**The label that did not move.** In 1957 magnesium bromide with radioactive magnesium was mixed with diethylmagnesium, and no exchange was found. Magnesium from another source did show exchange, and this was put down to impurities (@sec:slk-one-signal).
 
 1. What did the people expect to find if the Schlenk equilibrium goes in both directions?
 2. Write down their conclusion and the assumption that stands behind it.
 3. Later the same experiment with other metal gave full exchange. Which of the two results is easier to get by accident, "no exchange" or "full exchange"?
-4. Plan one control that would have shown the hidden cause at once.
+4. There were two sorts of magnesium with two answers. Plan one control that tells which of the two is spoiled.
 :::
 
 ::: exercise exr:slk-even {level=2 kind=derivation}

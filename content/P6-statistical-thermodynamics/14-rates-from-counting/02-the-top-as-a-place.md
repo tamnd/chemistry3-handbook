@@ -26,7 +26,7 @@ Begin small, with invented numbers. A molecule sits in a valley with a ladder of
 
 How full are the states at the top? In a balance all states belong to one crowd. The lowest state of the valley holds the share $1/20$ of the molecules. The lowest state of the top has the same, times $\mathrm{e}^{-10}$. There are two open states at the top. So
 
-$$ p_0 = \frac{2}{20}\times\mathrm{e}^{-10} = 0.1\times4.5\times10^{-5} = 4.5\times10^{-6}. $$
+$$ p_0 = \frac{2}{20}\times\mathrm{e}^{-10} = \qty{0.1}{}\times\qty{4.5}{}\times10^{-5} = \qty{4.5}{}\times10^{-6}. $$
 
 Now let the turnstile work: $k_\mathrm{r} = 6.2\times10^{12}\times4.5\times10^{-6} = 2.8\times10^7$ in a second. This is a rate constant, and we have made it by counting.
 

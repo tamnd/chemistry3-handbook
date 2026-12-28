@@ -1,0 +1,59 @@
+# M3, chapter 5. A ruler on the map of solids: E = 10^height x rho^slope, E in GPa and rho in g/cm3. The index on the line is 10^(height/slope).
+# The solids are those of data/M3/map-of-solids without foams, rubber, polystyrene and concrete. The still picture is figs/M3/m3-05-pole-on-a-map.py.
+inputs:
+  - key: slope
+    label: {en: "Job: 1 rod in a pull, 2 pole, 3 plate", vi: "Việc: 1 thanh bị kéo, 2 cây sào, 3 tấm"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: height
+    label: {en: "Push the ruler up, power of ten", vi: "Đẩy thước lên, lũy thừa của 10"}
+    min: 0
+    max: 2.8
+    step: 0.1
+    start: 0.5
+readout:
+  - key: index
+    label: {en: "Index on the ruler", vi: "Chỉ số trên thước"}
+    unit: ""
+    digits: 2
+  - key: left
+    label: {en: "Solids above the ruler", vi: "Số chất rắn nằm trên thước"}
+    unit: ""
+    digits: 0
+say:
+  many:
+    en: "Many solids lie above the ruler. All of them do this job with less mass than a solid on the ruler."
+    vi: "Nhiều chất rắn nằm trên thước. Tất cả làm việc này nhẹ hơn một chất nằm ngay trên vạch thước."
+  few:
+    en: "Only a few are left, and they carry their letters. Now ask what the map does not know."
+    vi: "Chỉ còn vài chất, có ghi chữ cái. Giờ hãy hỏi điều mà bản đồ không biết."
+  none:
+    en: "Nothing is left. No solid of this sheet is so good at this job."
+    vi: "Không còn chất nào. Không chất rắn nào trên tờ này giỏi việc này đến thế."
+checks:
+  - in: {slope: 2, height: 0.5}
+    out: {index: 1.77827941004, left: 12, say: many}
+  - in: {slope: 2, height: 1}
+    out: {index: 3.16227766017, left: 7, say: few}
+  - in: {slope: 2, height: 1.6}
+    out: {index: 6.3095734448, left: 4, say: few}
+  - in: {slope: 2, height: 1.7}
+    out: {index: 7.07945784384, left: 3, say: few}
+  - in: {slope: 1, height: 1.4}
+    out: {index: 25.1188643151, left: 6, say: few}
+  - in: {slope: 1, height: 2.8}
+    out: {index: 630.95734448, left: 0, say: none}
+  - in: {slope: 3, height: 2.8}
+    out: {index: 8.57695898591, left: 0, say: none}
+  - in: {slope: 3, height: 0}
+    out: {index: 1, left: 14, say: many}
+  - in: {slope: 1, height: 0}
+    out: {index: 1, left: 16, say: many}
+  - in: {slope: 2, height: 0}
+    out: {index: 1, left: 16, say: many}
+  - in: {slope: 2, height: 2.8}
+    out: {index: 25.1188643151, left: 0, say: none}
+  - in: {slope: 3, height: 1.5}
+    out: {index: 3.16227766017, left: 3, say: few}

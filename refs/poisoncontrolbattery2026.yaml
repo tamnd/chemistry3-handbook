@@ -39,6 +39,7 @@ uses:
   I1/06: The button battery of the scale, in the lab with an eggshell.
   M1/00: "A battery that somebody has swallowed, on the page with the kit and the rules."
   M1/01: "The button battery of the kitchen scale, in the lab with two bowls."
+  M2/00: "The two hours after a swallowed battery, on the kit page."
   M2/03: "The button battery of the scale, in the lab with a cup of salt."
   M2/04: "The button battery of the scale, in the lab with balls of clay."
   P3/02: "The button battery of the scale and of the thermometer, in the lab with sand."
@@ -83,3 +84,4 @@ uses:
   T3/10: "The button battery of the scale, in the lab with the packs of a week."
   T4/00: "What a swallowed button battery does, on the kit page."
   T4/13: "The button battery of the thermometer, in the lab with two customers."
+  T6/06: "The button battery of the thermometer, in the lab with two cups of warm water."

@@ -39,7 +39,7 @@ say:
     vi: "Chính CO có dấu đã đi. Không gì sau đó cho ta thấy nó từng đứng ở đâu."
   walks:
     en: "The methyl group lets go of the carbon atom of the acetyl group and walks to the empty place."
-    vi: "Nhóm methyl rời nguyên tử cacbon của nhóm acetyl và đi tới vị trí trống."
+    vi: "Nhóm methyl rời nguyên tử carbon của nhóm acetyl và đi tới vị trí trống."
   moves:
     en: "The CO of the acetyl group moves to the empty place, and the methyl group sinks down on the metal."
     vi: "CO của nhóm acetyl dời tới vị trí trống, và nhóm methyl hạ xuống kim loại."
@@ -57,17 +57,17 @@ checks:
   - in: {place: 1, step: 1, story: 1}
     out: {marks: 1, share: 100, say: start}
   - in: {place: 1, step: 2, story: 1}
-    out: {marks: 0, share: 100, say: hole-mark}
+    out: {marks: 0, share: 25, say: hole-mark}
   - in: {place: 1, step: 4, story: 1}
     out: {marks: 0, share: 25, say: none}
   - in: {place: 2, step: 2, story: 1}
-    out: {marks: 1, share: 100, say: hole}
+    out: {marks: 1, share: 50, say: hole}
   - in: {place: 2, step: 3, story: 1}
-    out: {marks: 1, share: 100, say: walks}
+    out: {marks: 1, share: 50, say: walks}
   - in: {place: 2, step: 4, story: 1}
     out: {marks: 1, share: 50, say: cis}
   - in: {place: 3, step: 3, story: 1}
-    out: {marks: 1, share: 100, say: walks}
+    out: {marks: 1, share: 25, say: walks}
   - in: {place: 3, step: 4, story: 1}
     out: {marks: 1, share: 25, say: trans}
   - in: {place: 4, step: 4, story: 1}
@@ -75,10 +75,10 @@ checks:
   - in: {place: 1, step: 4, story: 2}
     out: {marks: 0, share: 25, say: none}
   - in: {place: 2, step: 3, story: 2}
-    out: {marks: 1, share: 100, say: moves}
+    out: {marks: 1, share: 50, say: moves}
   - in: {place: 2, step: 4, story: 2}
     out: {marks: 1, share: 75, say: cis}
   - in: {place: 3, step: 4, story: 2}
     out: {marks: 1, share: 75, say: cis}
   - in: {place: 4, step: 2, story: 2}
-    out: {marks: 1, share: 100, say: hole}
+    out: {marks: 1, share: 50, say: hole}

@@ -13,7 +13,7 @@ readout:
     unit: ""
     digits: 0
   - key: state
-    label: {en: "Oxidation number", vi: "Số oxi hóa"}
+    label: {en: "Oxidation number", vi: "Số oxi hoá"}
     unit: ""
     digits: 0
 say:
@@ -25,7 +25,7 @@ say:
     vi: "Bước 1: một phosphine đã rời đi. Với 14 electron, phức đứng ở trạm thứ nhất."
   hydrogen:
     en: "Step 2: hydrogen has come and opened. There are two more bonds, 16 electrons, and rhodium is at three."
-    vi: "Bước 2: hydrogen đã đến và mở ra. Có thêm hai liên kết, 16 electron, và rhodium ở số oxi hóa ba."
+    vi: "Bước 2: hydrogen đã đến và mở ra. Có thêm hai liên kết, 16 electron, và rhodium ở số oxi hoá ba."
   full:
     en: "Step 3: the alkene sits down. With 18 electrons the metal is full."
     vi: "Bước 3: alkene ngồi vào chỗ. Với 18 electron, kim loại đã đầy."

@@ -14,3 +14,4 @@ open: true
 note: "Read in parts: the abstract and the section on water in silica glass, which gives the first peak of dry silica glass at 1.53 per angstrom, with an uncertainty of 0.01. The free copy is on the server of the National Science Foundation of the United States."
 uses:
   M2/05: "Where the hump of silica glass has its top."
+  M3/03: "Where the hump of silica glass has its top."

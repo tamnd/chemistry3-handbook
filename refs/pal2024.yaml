@@ -1,0 +1,12 @@
+key: pal2024
+type: preprint
+authors: [Adittya Pal]
+title: "Estimating Reaction Barriers with Deep Reinforcement Learning"
+year: 2024
+arxiv: "2407.12453"
+url: https://arxiv.org/abs/2407.12453
+accessed: 2026-12-28
+open: true
+note: "Section 3.1 prints the constants of the surface of Müller and Brown, its lowest valley and its high pass."
+uses:
+  Q2/04: "The twenty constants of the test surface."

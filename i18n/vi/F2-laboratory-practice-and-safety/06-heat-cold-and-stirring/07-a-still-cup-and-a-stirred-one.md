@@ -1,7 +1,7 @@
 ---
 title: Một cốc đứng yên và một cốc được khuấy
 source: content/F2-laboratory-practice-and-safety/06-heat-cold-and-stirring/07-a-still-cup-and-a-stirred-one.md
-source_hash: bc9584c3
+source_hash: 95e12361
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Cái bàn nhìn từ bên cạnh. Cốc vẽ cho loại 250 mL, trong đó có 1
 Một cái cốc, ba lượt. Ở đây không vẽ cái bát. Lượt nào nước cũng bắt đầu ở cùng một nhiệt độ.
 :::
 
-::: lab lab:bat-two-cups (Một cốc đứng yên và một cốc được khuấy) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, warm-water 450 mL, ice 500 g, measuring-jug 1 piece, safety-glasses 2 pieces"}
+::: lab lab:bat-two-cups (Một cốc đứng yên và một cốc được khuấy) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, warm-water 450 mL, ice 500 g, measuring-jug 1 piece, thermometer 1 piece, safety-glasses 2 pieces"}
 
 Bạn để 150 g nước ấm nguội đi trong nước đá, ba lần, lần nào cũng trong cùng một cái cốc. Hai lần cốc đứng yên, một lần nhiệt kế ở trên và một lần ở đáy. Lần thứ ba thì bạn khuấy. Bài này cần hai người, bạn và một người lớn. Hãy dành ra một giờ.
 

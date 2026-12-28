@@ -1,0 +1,11 @@
+key: cod2220887
+type: web
+title: "Crystallography Open Database, entry 2220887: dichlorido[bis(diphenylphosphino)methane]palladium(II)"
+publisher: Crystallography Open Database
+year: 2009
+url: https://www.crystallography.net/cod/2220887.html
+accessed: 2026-12-28
+open: true
+note: "100 K. From M. Shahid and others, Acta Crystallographica E 65, 2009, pages m158 to m159, doi 10.1107/S1600536808042980."
+uses:
+  I3/06: "P-Pd-P 73.6 degrees, computed from the record; the drawing of the molecule."

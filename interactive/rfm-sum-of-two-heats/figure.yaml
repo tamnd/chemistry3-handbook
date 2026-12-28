@@ -12,7 +12,7 @@ readout:
     label: {en: "The reforming takes, kJ", vi: "Phản ứng reforming thu, kJ"}
     digits: 0
   - key: give
-    label: {en: "The burning gives, kJ", vi: "Phản ứng cháy tỏa, kJ"}
+    label: {en: "The burning gives, kJ", vi: "Phản ứng cháy toả, kJ"}
     digits: 0
   - key: sum
     label: {en: "The sum, kJ", vi: "Tổng, kJ"}

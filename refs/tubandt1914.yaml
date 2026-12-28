@@ -1,0 +1,12 @@
+key: tubandt1914
+type: article
+authors: ["C. Tubandt", "Erich Lorenz"]
+title: "Molekularzustand und elektrisches Leitvermögen kristallisierter Salze"
+journal: "Zeitschrift für Physikalische Chemie"
+volume: "87U (1)"
+year: 1914
+pages: "513-542"
+doi: "10.1515/zpch-1914-8737"
+note: "Only the title was read."
+uses:
+  M2/11: "An early paper on the conductivity of crystals of salts."

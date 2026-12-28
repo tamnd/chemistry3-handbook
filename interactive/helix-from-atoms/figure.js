@@ -87,7 +87,7 @@ chbFigure("helix-from-atoms", (function () {
             S.line([p[3].x, p[3].y], [p[2].x, p[2].y], "stick", t.f2) });
         });
       }
-      ends = [[ATOMS[1][1], vi ? "đầu amin, 23" : "amino end, 23"], [ATOMS[5 * N - 4][1], vi ? "đầu axit, 34" : "acid end, 34"]].map(function (e) {
+      ends = [[ATOMS[1][1], vi ? "đầu amino, 23" : "amino end, 23"], [ATOMS[5 * N - 4][1], vi ? "đầu acid, 34" : "acid end, 34"]].map(function (e) {
         var p = on(e[0]);
         return '<text class="lab" x="' + t.f2(p.x < W / 2 ? 12 : W - 12) + '" y="' + t.f2(Math.max(18, Math.min(H - 8, p.y))) + '" text-anchor="' +
           (p.x < W / 2 ? "start" : "end") + '">' + e[1] + "</text>";

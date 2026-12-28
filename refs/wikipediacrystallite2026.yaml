@@ -1,0 +1,11 @@
+key: wikipediacrystallite2026
+type: web
+title: "Crystallite"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Crystallite
+accessed: 2026-12-28
+open: true
+note: "Most solids are polycrystalline: metals, ceramics, rocks and ice. The grains are from nanometres to millimetres wide, and grain boundaries are up to a few nanometres wide."
+uses:
+  M3/02: "What a polycrystalline solid is, how wide grains are, and the width of a border."
