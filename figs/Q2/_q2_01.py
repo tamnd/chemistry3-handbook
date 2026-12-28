@@ -1,6 +1,6 @@
 """Shared by the figures of Q2, Chapter 1: the numbers of the chapter, the three shapes of ethanol, and the drawing of a form.
 
-The energies come from data/Q2/water-ladder and data/Q1/atoms-hf. The figures compare their numbers with those
+The energies come from data/Q2/water-ladder, data/Q2/ethanol-and-ether and data/Q1/atoms-hf. The figures compare their numbers with those
 that the text prints. The drawn shapes of ethanol are turns of structures/ethanol.yaml about its C-O bond, and they show no computed place.
 """
 
