@@ -22,7 +22,7 @@ You need about 50 minutes. You also need two narrow plastic bowls in which the c
 - **The floor:** work on the tray. Wipe up water at once, because people slip on it.
 - **The thermometer:** take one without mercury. It can have a button battery. The lid stays closed and it lies where no small child can reach it, because a swallowed battery burns the throat within two hours [@poisoncontrolbattery2026]. Never use a thermometer with a cable to a socket near water.
 - **Afterwards:** the water goes into the sink. The cup and the bowls go into a box for the next lab, or into the waste bin for plastic. Wash your hands.
-- **If something goes wrong:** cool a burn with cool water from the tap and call for help. Emergency number: ______ Poison centre: ______
+- **If something goes wrong:** call the emergency number at once when somebody chokes, cannot breathe, has a seizure or cannot be awakened, and also when somebody has swallowed a battery. Do not make the person vomit. Call the poison centre when anything else was swallowed or is in an eye [@poisoncontrolfirstaid2026]. Cool a burn with cool water from the tap and call for help. Emergency number: ______ Poison centre: ______
 
 :::
 
