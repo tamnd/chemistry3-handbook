@@ -1,0 +1,11 @@
+key: wikipediagammaspectroscopy2026
+type: web
+title: "Gamma spectroscopy"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Gamma_spectroscopy"
+accessed: 2026-12-28
+open: true
+note: "The papers that the page cites were not opened."
+uses:
+  P10/04: "The width of a peak with sodium iodide and with germanium."

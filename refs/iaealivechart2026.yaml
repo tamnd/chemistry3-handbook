@@ -11,3 +11,4 @@ uses:
   P10/03: "The half-lives, shares and masses of 28 nuclides, in data/P10/nuclides."
   I1/12: "The share of argon-40 in argon and of potassium-40 in potassium."
   P10/10: "Half-lives, masses and levels of the nuclides in data/P10/making-nuclei."
+  P10/04: "The energies and shares of the gamma lines."

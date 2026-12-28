@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t3-02-opening-two-bottles from figs/T3/t3-02-opening-two-bottles.py, function views; fig:hzx-opening-two-bottles -->
-<metadata id="m3-figure">{"name": "t3-02-opening-two-bottles", "source": "figs/T3/t3-02-opening-two-bottles.py", "function": "views", "labels": ["fig:hzx-opening-two-bottles"], "sha256": "f120e965200f693aa7102b57d08950e13deb8755b5f3c1587c2c882479d59482", "kind": "drawing", "alt": "A small room without a window. On a shelf stand two closed bottles. The label of the left one has a red square on its corner with a skull. The label of the right one has only grey lines. A person stands between a table and the shelf. A clock on the wall shows the hours from eight to four in grey."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-opening-two-bottles", "source": "figs/T3/t3-02-opening-two-bottles.py", "function": "views", "labels": ["fig:hzx-opening-two-bottles"], "sha256": "22f2d59678e841707043f03f553ffcb4c196c9d1aa9de606d9b268a3da6780c6", "kind": "drawing", "alt": "A small room without a window. On a shelf stand two closed bottles. The label of the left one has a red square on its corner with a skull. The label of the right one has only grey lines. A person stands between a table and the shelf. A clock on the wall shows the hours from eight to four in grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
