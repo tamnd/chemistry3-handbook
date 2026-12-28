@@ -478,7 +478,7 @@
     vi: hệ số ma sát
   forms:
     en: [friction factors]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/02-one-chart-for-all-pipes
   prerequisites: [reynolds-number, shear-stress]
 - id: pump-curve
   term:
@@ -486,13 +486,13 @@
     vi: đường đặc tính bơm
   forms:
     en: [pump curves]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/03-a-pump-meets-a-pipe
   prerequisites: [friction-factor]
 - id: cavitation
   term:
     en: cavitation
     vi: sự xâm thực
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/04-why-you-cannot-suck-from-the-moon
   prerequisites: [vapour-pressure, pump-curve]
 - id: packed-bed
   term:
@@ -500,7 +500,7 @@
     vi: tầng hạt cố định
   forms:
     en: [packed beds]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/05-a-bed-of-grains
   prerequisites: [friction-factor]
 - id: fluidized-bed
   term:
@@ -508,13 +508,13 @@
     vi: tầng sôi
   forms:
     en: [fluidized beds]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/06-when-the-bed-begins-to-float
   prerequisites: [packed-bed, settling-velocity]
 - id: counter-current-flow
   term:
     en: counter-current flow
     vi: dòng ngược chiều
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/01-milk-heats-milk
   prerequisites: [energy-balance]
 - id: overall-heat-transfer-coefficient
   term:
@@ -522,7 +522,7 @@
     vi: hệ số truyền nhiệt tổng
   forms:
     en: [overall coefficients, overall heat transfer coefficient]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/02-the-largest-resistance-wins
   prerequisites: [heat-transfer-coefficient, thermal-resistance]
 - id: log-mean-temperature-difference
   term:
@@ -530,7 +530,7 @@
     vi: hiệu nhiệt độ trung bình logarit
   forms:
     en: [log mean temperature difference]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/03-how-large-must-it-be
   prerequisites: [counter-current-flow, overall-heat-transfer-coefficient]
 - id: transfer-unit
   term:
@@ -538,13 +538,13 @@
     vi: đơn vị truyền
   forms:
     en: [transfer units]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/03-how-large-must-it-be
   prerequisites: [log-mean-temperature-difference]
 - id: fouling
   term:
     en: fouling
     vi: sự bám cặn
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/04-dirt-that-grows
   prerequisites: [overall-heat-transfer-coefficient]
 - id: vapour-liquid-diagram
   term:
@@ -604,13 +604,13 @@
   term:
     en: absorption of a gas
     vi: sự hấp thụ khí
-  home: T2/10-absorption-and-extraction
+  home: T2/10-absorption-and-extraction/01-wash-a-gas
   prerequisites: [henry-law, equilibrium-stage]
 - id: flooding
   term:
     en: flooding
     vi: sự sặc
-  home: T2/10-absorption-and-extraction
+  home: T2/10-absorption-and-extraction/06-too-much-gas
   prerequisites: [packed-bed, gas-absorption]
 - id: filter-cake
   term:
@@ -634,19 +634,19 @@
     vi: công tách tối thiểu
   forms:
     en: [minimum work of separation]
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/01-the-lowest-price
   prerequisites: [chemical-potential]
 - id: reverse-osmosis
   term:
     en: reverse osmosis
     vi: sự thẩm thấu ngược
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/02-push-against-the-salt
   prerequisites: [osmotic-pressure]
 - id: concentration-polarization
   term:
     en: concentration polarization
     vi: phân cực nồng độ
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/03-salt-piles-up
   prerequisites: [stagnant-film, reverse-osmosis]
 - id: breakthrough-curve
   term:
@@ -654,7 +654,7 @@
     vi: đường cong thoát
   forms:
     en: [breakthrough curves]
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/05-a-front-that-walks
   prerequisites: [packed-bed]
 
 # T3 Green Chemistry
@@ -676,7 +676,7 @@
   term:
     en: green chemistry
     vi: hoá học xanh
-  home: T3/01-what-went-wrong
+  home: T3/01-what-went-wrong/04-catch-it-or-do-not-make-it
   prerequisites: [hazard]
 - id: twelve-principles
   term:
@@ -684,7 +684,7 @@
     vi: mười hai nguyên tắc của hoá học xanh
   forms:
     en: [twelve principles]
-  home: T3/01-what-went-wrong
+  home: T3/01-what-went-wrong/05-twelve-questions
   prerequisites: [green-chemistry]
 - id: hazard-quotient
   term:

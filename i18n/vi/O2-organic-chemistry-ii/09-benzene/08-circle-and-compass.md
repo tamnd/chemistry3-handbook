@@ -1,24 +1,24 @@
 ---
-title: Hình tròn và com-pa
+title: Hình tròn và compa
 source: content/O2-organic-chemistry-ii/09-benzene/08-circle-and-compass.md
 source_hash: cf7f22ae
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Bài thực hành trên giấy.** Với com-pa và thước kẻ, bạn tìm các mức của sáu vòng, rồi cho electron dọn vào. Bài này mất chừng 45 phút. Chưa có người nào làm thử bài này.
+**Bài thực hành trên giấy.** Với compa và thước kẻ, bạn tìm các mức của sáu vòng, rồi cho electron dọn vào. Bài này mất chừng 45 phút. Chưa có người nào làm thử bài này.
 
 ## Câu hỏi
 
 Hoá học lượng tử tìm các mức của một vòng bằng ma trận. Một hình tròn trên giấy kẻ ô có làm được việc ấy không, và tốt đến đâu?
 
-::: lab lab:bnz-circle-and-compass (Tìm các mức bằng com-pa) {kind=home materials=none}
+::: lab lab:bnz-circle-and-compass (Tìm các mức bằng compa) {kind=home materials=none}
 
-Bạn cần hai tờ giấy kẻ ô, com-pa, thước kẻ, thước đo góc, bút chì và ba bút chì màu. Bạn có thể làm một mình.
+Bạn cần hai tờ giấy kẻ ô, compa, thước kẻ, thước đo góc, bút chì và ba bút chì màu. Bạn có thể làm một mình.
 
 ::: safety {}
 
-- **Nguy hiểm:** mũi com-pa nhọn. Hãy giữ nó xa mắt, và gập com-pa lại khi đặt xuống.
+- **Nguy hiểm:** mũi compa nhọn. Hãy giữ nó xa mắt, và gập compa lại khi đặt xuống.
 - **Mắt và tay:** không cần kính bảo hộ và găng tay, vì không có gì bắn ra được.
 - **Vứt đi:** các tờ giấy vào chỗ gom giấy vụn.
 - **Nếu vẫn có người bị thương:** hãy gọi số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số ấy vào đây trước khi bắt đầu: ______

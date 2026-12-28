@@ -1,6 +1,8 @@
 # A1, chapter 12. The ring 18-crown-6 turns, with a potassium ion or without. The places of the atoms are those of structures/18-crown-6.yaml, from a
 # crystal at 170 K (Crystallography Open Database, entry 2013646); the potassium ion lies at the origin. The size of its ball is not to scale.
 # By hand: the oxygen atom at (0.105, 2.768, -0.195) is sqrt(0.0110 + 7.6618 + 0.0380) = 2.777 away.
+# Source of the places: entry 2013646 of the Crystallography Open Database, from the article of I. Pantenburg and I. Müller, Acta Crystallographica C 59, 2003, pages m427 to m428, doi 10.1107/S010827010301953X.
+# Licence of the places: not the licence of this book. The file says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
 uses: space
 inputs:
   - key: guest

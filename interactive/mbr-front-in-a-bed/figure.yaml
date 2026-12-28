@@ -1,0 +1,48 @@
+# T2, chapter 12. A front that keeps its shape in a bed of 2 m, with the speed 0.18 m in a day. Its shape is half a wave of a sine, so it has an end on both sides.
+# The values stand in figs/T2/t2-12-front-in-a-bed.py, which is also the still picture.
+inputs:
+  - key: time
+    label: {en: "Time in days", vi: "Thời gian, tính bằng ngày"}
+    min: 4
+    max: 15
+    step: 0.5
+    start: 6
+  - key: width
+    label: {en: "Length of the front in metres", vi: "Chiều dài của vùng chuyển tiếp, tính bằng mét"}
+    min: 0.2
+    max: 1.2
+    step: 0.1
+    start: 0.4
+readout:
+  - key: first
+    label: {en: "First trace at the exit after days", vi: "Vết đầu tiên ở đầu ra sau số ngày"}
+    digits: 3
+  - key: used
+    label: {en: "Bed used at the first trace in percent", vi: "Phần tầng hạt đã dùng khi có vết đầu tiên, tính bằng phần trăm"}
+    digits: 3
+  - key: exit
+    label: {en: "Gas at the exit now, in percent of the entry", vi: "Khí ở đầu ra lúc này, tính bằng phần trăm của đầu vào"}
+    digits: 3
+say:
+  inside:
+    en: "The front is inside. The exit is clean and does not show how far the front has come."
+    vi: "Vùng chuyển tiếp còn ở trong tầng hạt. Đầu ra sạch và không cho biết vùng này đã đi đến đâu."
+  through:
+    en: "The front reaches the exit. The gas there rises from day to day."
+    vi: "Vùng chuyển tiếp đã tới đầu ra. Lượng khí ở đó tăng theo từng ngày."
+  gone:
+    en: "The front has left. The bed is full, and what goes in comes out."
+    vi: "Vùng chuyển tiếp đã đi qua hết. Tầng hạt đã đầy, và khí vào bao nhiêu thì ra bấy nhiêu."
+checks:
+  - in: {time: 6, width: 0.4}
+    out: {first: 10, used: 90, exit: 0, say: inside}
+  - in: {time: 11, width: 0.4}
+    out: {first: 10, used: 90, exit: 42.178276748, say: through}
+  - in: {time: 13, width: 0.4}
+    out: {first: 10, used: 90, exit: 100, say: gone}
+  - in: {time: 9, width: 1.2}
+    out: {first: 7.77777777778, used: 70, exit: 8.06647160273, say: through}
+  - in: {time: 15, width: 1.2}
+    out: {first: 7.77777777778, used: 70, exit: 100, say: gone}
+  - in: {time: 4, width: 0.2}
+    out: {first: 10.5555555556, used: 95, exit: 0, say: inside}

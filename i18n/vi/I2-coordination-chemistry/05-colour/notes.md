@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/I2-coordination-chemistry/05-colour/notes.md
-source_hash: 60ac091b
+source_hash: d7dab588
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -55,5 +55,5 @@ Các muối trong chương này là ảnh chụp, là quang phổ và là con s�
 - *Quang phổ của các viên đá* lấy từ Mineral Spectroscopy Server của Viện Công nghệ California, giấy phép CC BY-NC 4.0 [@rossman2025]. Trước khi tính màu, chúng tôi trừ độ hấp thụ nhỏ nhất khỏi cả đường cong, vì một lát đá đã đánh bóng cũng hắt lại một ít ánh sáng ở các mặt của nó.
 - *Quang phổ của cobalt(II), đồng(II) và chromate* là các bảng của National Bureau of Standards năm 1955, thuộc phạm vi công cộng [@nbs1955]. Chúng tôi chép lại từ các trang ấy. Một chương trình đã so hai cột của mỗi trang với nhau, và chưa có người nào so bảng của chúng tôi với các trang.
 - *Các khe* là những giá trị riêng lẻ từ các trang được nêu tên trong bộ số liệu `gaps`.
-- *Các tinh thể* lấy từ Crystallography Open Database, có các bản ghi thuộc phạm vi công cộng: aluminium oxide [@cod1000017] và beryl có chromium [@cod1539823].
+- *Các tinh thể* là hai bản ghi của Crystallography Open Database, aluminium oxide [@cod1000017] và beryl có chromium [@cod1539823]. Cả hai tệp ghi rằng dữ liệu của chúng thuộc phạm vi công cộng.
 - *Các màu tính ra* dùng công thức năm 2013 cho con mắt người trung bình [@wyman2013], và một chiếc đèn phát ra năng lượng như nhau ở mọi bước sóng.

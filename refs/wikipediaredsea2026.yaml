@@ -1,0 +1,11 @@
+key: wikipediaredsea2026
+type: web
+title: "Red Sea"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Red_Sea
+accessed: 2026-12-27
+open: true
+note: "The salt goes from about 36 per mille in the south to 41 per mille in the north, with a mean of 40."
+uses:
+  T2/12: "The salt of the Red Sea, for the data lab."

@@ -1,0 +1,11 @@
+key: epachallenge2026
+type: web
+title: "Information About the Green Chemistry Challenge"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: https://www.epa.gov/greenchemistry/information-about-green-chemistry-challenge
+accessed: 2026-12-27
+open: true
+note: "Read together with the list of the winners, which begins in 1996. The year is the year of reading."
+uses:
+  T3/01: "The prizes of the office, from 1996 on."

@@ -1,0 +1,1 @@
+- Fixed: E3, Chapter 7: how exact the tocopherol values are that were read from a figure, and three sentences that said more than the sources (oxygen in cold oil, much vitamin E in walnut oil, the scatter of the samples).

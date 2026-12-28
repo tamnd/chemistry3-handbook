@@ -1,0 +1,13 @@
+key: cotton2019
+type: web
+authors:
+  - "Simon Cotton"
+title: "CFC-11, trichlorofluoromethane"
+publisher: "University of Bristol, Molecule of the Month"
+year: 2019
+url: https://www.chm.bris.ac.uk/motm/CFC11/CFC11h.htm
+accessed: 2026-12-27
+open: true
+note: "Read: the refrigerants of the 1920s and the deaths from leaks, the search of 1928, the twelve properties that a paper of 1932 lists for the new gas, and the finding of the gas in the open air. The paper of 1932 itself was not opened."
+uses:
+  T3/01: "The old refrigerants, and the list of twelve virtues in which the word stable stands."

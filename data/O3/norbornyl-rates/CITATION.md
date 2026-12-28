@@ -11,6 +11,8 @@
 | `extract/factors-1974.csv` | four ratios of rates at 25 °C with the number of their equation; the two pairs with a methyl group have another leaving group |
 | `typed-again/` | both tables, typed a second time |
 
+`SHA256SUMS` has the checksums of the two scanned pages with the numbers, as PubMed Central showed them on 2026-12-28: page 1658 of 1966 with Table 1, and page 133 of 1974 with the equations 4 to 7.
+
 The paper of 1974 has more pairs. They are not used in the chapter and not kept here.
 
 ## Uncertainty

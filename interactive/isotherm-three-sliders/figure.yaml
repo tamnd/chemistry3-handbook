@@ -1,0 +1,58 @@
+# E3, chapter 1. The sorption curve of eq:jam-gab, w in g per 100 g of dry matter. The broken curve keeps 7, 15 and 0.75.
+# The still picture is figs/E3/e3-01-curve.py (constants). For C above 2 the curve has an early bend.
+inputs:
+  - key: first
+    label: {en: "w0, full first layer, g per 100 g", vi: "w0, lớp đầu đầy, g trên 100 g"}
+    min: 2
+    max: 20
+    step: 1
+    start: 7
+  - key: hold
+    label: {en: "C, how well the first layer holds", vi: "C, lớp đầu giữ nước chặt đến đâu"}
+    min: 1
+    max: 40
+    step: 1
+    start: 15
+  - key: later
+    label: {en: "K, the next layers against liquid water", vi: "K, các lớp sau so với nước lỏng"}
+    min: 0.5
+    max: 1
+    step: 0.01
+    start: 0.75
+  - key: aw
+    label: {en: "Water activity", vi: "Hoạt độ nước"}
+    min: 0.05
+    max: 0.95
+    step: 0.05
+    start: 0.6
+readout:
+  - key: water
+    label: {en: "Water per 100 g of dry matter", vi: "Nước trên 100 g chất khô"}
+    unit: "g"
+    digits: 1
+  - key: full
+    label: {en: "The first layer is full at an activity of", vi: "Lớp đầu đầy ở hoạt độ"}
+    unit: ""
+    digits: 2
+say:
+  bend:
+    en: "The curve climbs at once, then it gets flatter, then it climbs again."
+    vi: "Đường cong dốc ngay từ đầu, rồi thoải hơn, rồi lại dốc."
+  flat:
+    en: "No early bend: the first layer holds hardly better than the next ones."
+    vi: "Không có chỗ uốn sớm: lớp đầu giữ nước hầu như không chặt hơn các lớp sau."
+checks:
+  - in: {first: 7, hold: 15, later: 0.75, aw: 0.6}
+    out: {water: 11.768368618, full: 0.273617462, say: bend}
+  - in: {first: 7, hold: 15, later: 0.75, aw: 0.9}
+    out: {water: 20.868605079, full: 0.273617462, say: bend}
+  - in: {first: 7, hold: 2, later: 0.75, aw: 0.6}
+    out: {water: 7.89968652, full: 0.55228475, say: flat}
+  - in: {first: 10, hold: 15, later: 0.75, aw: 0.4}
+    out: {water: 12.362637363, full: 0.273617462, say: bend}
+  - in: {first: 7, hold: 15, later: 0.95, aw: 0.8}
+    out: {water: 28.565292096, full: 0.216013785, say: bend}
+  - in: {first: 20, hold: 40, later: 1, aw: 0.95}
+    out: {water: 399.474375821, full: 0.136527059, say: bend}
+  - in: {first: 2, hold: 1, later: 0.5, aw: 0.05}
+    out: {water: 0.051282051, full: 1.0, say: flat}

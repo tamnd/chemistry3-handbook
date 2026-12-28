@@ -1,0 +1,1 @@
+- Fixed: P5 Chapter 14 now shows the numbers of its small library as the program calculates them. The field S of the four traps had old numbers.

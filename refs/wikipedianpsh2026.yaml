@@ -1,0 +1,11 @@
+key: wikipedianpsh2026
+type: web
+title: "Net positive suction head"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/w/index.php?title=Net_positive_suction_head&oldid=1392424342
+accessed: 2026-12-27
+open: true
+note: "We read the version 1392424342, not the papers that it names."
+uses:
+  T2/06: "What the need of a pump at its inlet is called, and that the maker gives it."

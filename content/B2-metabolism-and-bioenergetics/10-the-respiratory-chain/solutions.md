@@ -54,7 +54,7 @@ title: Solutions
 - *(b)* $10 \times 10 + 2 \times 6 = 112$.
 - *(c)* There are 12 trays with 24 electrons. Each $\ce{O2}$ takes four, so it needs 6 $\ce{O2}$.
 
-*Check.* $\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O}$ has the same six. (In a cell the 112 is a little too large. The two NADH from the water of the cell cannot get through the inner membrane by themselves. Chapter 13 has their detour.)
+*Check.* $\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O}$ has the same six. (In a cell the 112 is a little too large. The two NADH from the water of the cell cannot get through the inner membrane by themselves. Chapter 11 has their detour.)
 :::
 
 ::: solution exr:rsp-no-oxygen

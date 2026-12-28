@@ -38,7 +38,7 @@ The plants on land bind 130 billion tonnes of carbon in a year, and about the sa
 A guess first: oxygen is a fifth of the air, and that is a huge store. So it will be much longer than for methane.
 
 The sum. The flow is $130\times 10^{15}/12.0 = 1.08\times 10^{16}$ mol a year. The store is $0.2095 \times 1.77\times 10^{20} = 3.7\times 10^{19}$ mol. The residence time is
-$$ \tau = \frac{3.7\times 10^{19}}{1.08\times 10^{16}} = 3400\ \text{years}. $$
+$$ \tau = \frac{\qty{3.7e19}{}}{\qty{1.08e16}{}} = 3400\ \text{years}. $$
 The plants of the sea add to the flow, so the real time is shorter.
 
 *What this means:* in each breath of yours there is oxygen that leaves gave off when the pyramids were new. And in one year all the forests, meadows and fields of the land change only 0.03 percent of it.

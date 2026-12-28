@@ -1,0 +1,57 @@
+# T3, chapter 1. A store that gets 1000 t in each year up to the last filling and loses a fixed share of its content in each year.
+# S(n+1) = (1 - k) S(n) + a over 100 years. The still picture is figs/T3/t3-01-www-a-store-with-a-hole.py.
+inputs:
+  - key: leak
+    label: {en: "Leak: percent of the store in one year", vi: "Rò rỉ: phần trăm của kho trong một năm"}
+    min: 0.5
+    max: 20
+    step: 0.5
+    start: 3
+  - key: last
+    label: {en: "Last year of the filling", vi: "Năm đổ vào cuối cùng"}
+    min: 5
+    max: 80
+    step: 1
+    start: 30
+readout:
+  - key: store
+    label: {en: "In the store at the last filling", vi: "Trong kho ở lần đổ cuối cùng"}
+    unit: "t"
+    digits: 0
+  - key: out
+    label: {en: "Escapes in the first year after it", vi: "Thoát ra trong năm đầu sau đó"}
+    unit: "t"
+    digits: 0
+  - key: half
+    label: {en: "Time for each half afterwards", vi: "Thời gian để mất một nửa sau đó"}
+    unit: "years"
+    digits: 1
+  - key: left
+    label: {en: "Left in the year 100, of what was there at the end", vi: "Còn lại ở năm 100 so với lúc ngừng đổ"}
+    unit: "%"
+    digits: 1
+say:
+  level:
+    en: "The store is nearly level. As much escapes as comes in, and more years add little."
+    vi: "Kho gần như không tăng nữa. Thoát ra gần bằng đổ vào, thêm năm cũng không thêm nhiều."
+  after:
+    en: "The filling has ended, and the store runs out in its own time."
+    vi: "Đã ngừng đổ, và kho cạn dần theo nhịp của riêng nó."
+  slow:
+    en: "In the year 100 more than half is still there."
+    vi: "Đến năm 100 vẫn còn hơn một nửa."
+checks:
+  - in: {leak: 3, last: 30}
+    out: {store: 19966.4310486, out: 598.992931457, half: 22.7565730628, left: 11.8582717502, say: after}
+  - in: {leak: 0.5, last: 30}
+    out: {store: 27923.1616171, out: 139.615808085, half: 138.282572986, left: 70.4069696054, say: slow}
+  - in: {leak: 20, last: 30}
+    out: {store: 4993.8102998, out: 998.762059961, half: 3.10628371951, left: 1.64550455732e-05, say: level}
+  - in: {leak: 3, last: 80}
+    out: {store: 30418.4747694, out: 912.554243081, half: 22.7565730628, left: 54.3794342927, say: slow}
+  - in: {leak: 10, last: 5}
+    out: {store: 4095.1, out: 409.51, half: 6.57881347896, left: 0.00449819622476, say: after}
+  - in: {leak: 1, last: 60}
+    out: {store: 45284.3357609, out: 452.843357609, half: 68.9675639365, left: 66.897175857, say: slow}
+  - in: {leak: 0.5, last: 5}
+    out: {store: 4950.24937563, out: 24.7512468781, half: 138.282572986, left: 62.1144538305, say: slow}

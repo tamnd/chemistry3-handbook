@@ -64,13 +64,13 @@ TTTTTAAA, CTACCTAG, TTGCGTCA, GGCCGCCC, from weak to firm. The two in the middle
 :::
 
 ::: answer exr:dhm-three-salts
-62.9, 57.3 and 49.5 °C.
+62.9, 57.4 and 49.5 °C.
 :::
 
 ::: solution exr:dhm-three-salts
 1. $1.54 \times 18 = 27.7$, and times $\ln c$ this gives −52.6, −83.0 and −127.6 J/(mol K).
-2. The strands add $8.314 \ln(2.5\times10^{-7}) = -126.4$. All together these are −1811.6, −1842.0 and −1886.6. So $T_\mathrm{m}$ is $608{,}800/1811.6 = 336.1$ K, 330.5 K and 322.7 K. In degrees these are 62.9, 57.3 and 49.5 °C.
-3. They melt at the same temperature within 0.1 degrees, although one has 19 pairs and the other 20. That is no accident. In Chapter 12 the two are used side by side in one glass.
+2. The strands add $8.314 \ln(2.5\times10^{-7}) = -126.4$. All together these are −1811.6, −1842.0 and −1886.6. So $T_\mathrm{m}$ is $608{,}800/1811.6 = 336.1$ K, 330.5 K and 322.7 K. In degrees these are 62.9, 57.4 and 49.5 °C.
+3. They melt at the same temperature within 0.2 degrees, although one has 19 pairs and the other 20. That is no accident. In Chapter 12 the two are used side by side in one glass.
 4. From 0.1 to 0.01 mol/L it is about 11 degrees. You can also read it between 0.15 and 0.015 in @fig:dhm-check-salts.
 :::
 

@@ -1,0 +1,15 @@
+key: renzetti2025
+type: article
+authors: [Stefano Renzetti, Jolanda Henket, Eric Raaijmakers, Irene van den Hoek, Ruud van der Sman]
+title: "Hydrogen bond density and glass-transition temperature govern gelatinization and gel rheology in cereal and tuber starches"
+journal: Current Research in Food Science
+volume: 10
+pages: "101101"
+year: 2025
+doi: 10.1016/j.crfs.2025.101101
+url: https://doi.org/10.1016/j.crfs.2025.101101
+accessed: 2026-12-26
+open: true
+note: "Read in the open text for the amylose and the swelling at 95 °C of five starches, for the peaks of melting, for the steps of the machine that stirs and heats, and for sugar that raises the temperature of swelling."
+uses:
+  E3/02: "How much water starch grains take up at 95 °C, and how the thickness of a paste is measured."
