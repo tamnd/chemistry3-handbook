@@ -25,7 +25,7 @@ chbFigure("two-limits-of-a-rate", (function () {
       out += '<path d="' + d + '" fill="none" stroke-width="2.6" ' + ink("stroke", "#334155") + "/>";
       out += line(x(v.partner), Y0, x(v.partner), y(m.rate), 'stroke-width="1.2" ' + ink("stroke", GRAY));
       out += '<circle cx="' + t.f2(x(v.partner)) + '" cy="' + t.f2(y(m.rate)) + '" r="6.5" ' + ink("fill", CEIL) + "/>";
-      out += text(X1, y(10) - 8, vi ? "m\u1ee9c tr\u1ea7n: b\u01b0\u1edbc \u0111\u1ea7u ch\u1eadm" : "ceiling: the first step is slow", "end");
+      out += text(X1, y(10) - 8, vi ? "tr\u1ea7n: giai \u0111o\u1ea1n \u0111\u1ea7u ch\u1eadm" : "ceiling: the first step is slow", "end");
       out += text(X0 - 30, 18, vi ? "h\u1eb1ng s\u1ed1 quan s\u00e1t, 0,0001 tr\u00ean gi\u00e2y" : "observed constant, 0.0001 per second", "start", "lab");
       return out + text((X0 + X1) / 2, H - 14, vi ? "n\u1ed3ng \u0111\u1ed9 c\u1ee7a L, mol/L" : "concentration of L, mol/L", "middle", "lab");
     },
