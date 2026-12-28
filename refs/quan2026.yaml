@@ -1,0 +1,15 @@
+key: quan2026
+type: article
+authors: [Yijun Quan, Sanjay Singhal, Zushu Li, Giovanni Montana]
+title: "Image-Segmentation-Guided Fragmentized Steel Scrap Tramp Material Characterization"
+journal: Journal of Sustainable Metallurgy
+year: 2026
+volume: 12
+number: 4
+pages: 4399-4408
+doi: 10.1007/s40831-026-01569-x
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read in parts: two grades of shredded steel scrap in the United Kingdom may hold 0.20 and 0.25 percent of copper by mass."
+uses:
+  M3/14: "How much copper a grade of steel scrap may hold."

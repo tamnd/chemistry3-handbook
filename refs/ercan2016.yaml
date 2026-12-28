@@ -1,0 +1,12 @@
+key: ercan2016
+type: article
+authors: [Mine Ercan, Jens Malmodin, Pernilla Bergmark, Emma Kimfalk, Ellinor Nilsson]
+title: "Life Cycle Assessment of a Smartphone"
+journal: Proceedings of ICT for Sustainability 2016
+year: 2016
+doi: 10.2991/ict4s-16.2016.15
+accessed: 2026-12-28
+open: true
+note: "One model of phone with its accessories, used for three years, without the network: 57 kg of carbon dioxide equivalents, about 48 of them for making it, 7 for charging and 3 for the last transport. The writers work for the makers. CC BY-NC; we use single numbers."
+uses:
+  M3/14: "Carbon dioxide of making and of charging a phone."
