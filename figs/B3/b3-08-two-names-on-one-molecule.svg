@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.05pt" height="255.67pt" viewBox="0 0 374.05 255.67">
 <!-- figure b3-08-two-names-on-one-molecule from figs/B3/b3-08-two-names-on-one-molecule.py, function two_names; fig:cdn-two-names -->
-<metadata id="m3-figure">{"name": "b3-08-two-names-on-one-molecule", "source": "figs/B3/b3-08-two-names-on-one-molecule.py", "function": "two_names", "labels": ["fig:cdn-two-names"], "sha256": "28ac2432c38093a51841110435a4a083f7cae402c2cdc86d3daea339767a5672", "kind": "molecule-3d", "alt": "Left: the chain of 76 units on paper as a leaf with three arms and a stem. The word GAA is at the bottom, and the amino acid Phe hangs at the top end. Right: the same chain in space has the form of an L. The word is at one end, the amino acid at the other, 7 nanometres apart."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-two-names-on-one-molecule", "source": "figs/B3/b3-08-two-names-on-one-molecule.py", "function": "two_names", "labels": ["fig:cdn-two-names"], "sha256": "3caf92517d23fe6a120d7cca454ecbea7400995af092f9cce95579c63c8c3157", "kind": "molecule-3d", "alt": "Left: the chain of 76 units on paper as a leaf with three arms and a stem. The word GAA is at the bottom, and the amino acid Phe hangs at the top end. Right: the same chain in space has the form of an L. The word is at one end, the amino acid at the other, 7 nanometres apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

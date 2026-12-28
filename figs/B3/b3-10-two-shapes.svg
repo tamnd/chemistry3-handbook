@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-10-two-shapes from figs/B3/b3-10-two-shapes.py, function two_shapes; fig:swi-two-shapes -->
-<metadata id="m3-figure">{"name": "b3-10-two-shapes", "source": "figs/B3/b3-10-two-shapes.py", "function": "two_shapes", "labels": ["fig:swi-two-shapes"], "sha256": "691c8df4b650a6b31a68dc2de733e7aff91e4f4dd7f34f547a4d1192276ab1c3", "kind": "drawing", "alt": "Left: two chains stand upright, and their heads sit on the DNA; the pockets are empty. Right: the bodies lean, the heads are too far apart and hang above the DNA, and a sugar sits in each pocket. Two arrows go between them."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-two-shapes", "source": "figs/B3/b3-10-two-shapes.py", "function": "two_shapes", "labels": ["fig:swi-two-shapes"], "sha256": "20ad0784b9492c59eb56e3f2fb68928dd6435d14d96a9021d61b40804b0136be", "kind": "drawing", "alt": "Left: two chains stand upright, and their heads sit on the DNA; the pockets are empty. Right: the bodies lean, the heads are too far apart and hang above the DNA, and a sugar sits in each pocket. Two arrows go between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

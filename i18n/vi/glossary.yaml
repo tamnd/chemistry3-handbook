@@ -7651,6 +7651,16 @@ entries:
     home: Q1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: coupled cluster
+    vi: chùm tương tác
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: dynamic correlation
+    vi: tương quan động
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: least squares
     vi: bình phương tối thiểu
     home: F3
