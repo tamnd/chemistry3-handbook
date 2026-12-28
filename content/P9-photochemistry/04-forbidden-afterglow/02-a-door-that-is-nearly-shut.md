@@ -58,10 +58,10 @@ Because slow and fast are not what counts. In Chapter 2 you saw a room with thre
 *Guess first.* The glow has 2 parts, the change of spin has 3, and the third way hardly counts. So a little more than half should end in T₁.
 
 *Work.* The sum is $(2 + 0.1 + 3) \times 10^{8} = 5.1 \times 10^{8}\ \mathrm{s^{-1}}$, as before. The share of the change of spin is
-$$ \Phi_\mathrm{isc} = \frac{3 \times 10^{8}}{5.1 \times 10^{8}} = 0.59 . $$
+$$ \Phi_\mathrm{isc} = \frac{3 \times 10^{8}}{\qty{5.1}{} \times 10^{8}} = \qty{0.59}{} . $$
 The glow keeps 0.39, and 0.02 are lost without light. S₁ lives for $1/(5.1 \times 10^{8}\ \mathrm{s^{-1}}) = 1.96$ ns, as before.
 
-*Look back.* The way is forbidden, and still six molecules of ten take it. In this dye a change of spin takes 3.3 ns if nothing else happens. That is an age for a molecule that shakes a trillion times in this time. But its rivals need 5 ns and 100 ns.
+*Look back.* The way is forbidden, and still six molecules of ten take it. In this dye a change of spin takes 3.3 ns if nothing else happens. That is an age for a molecule that shakes about a hundred thousand times in this time. But its rivals need 5 ns and 100 ns.
 :::
 
 ::: figure fig:aft-slow-but-first {fig=p9-04-slow-but-still-first width=1 interactive=slow-but-still-first}
