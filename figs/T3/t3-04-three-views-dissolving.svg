@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t3-04-three-views-dissolving from figs/T3/t3-04-three-views-dissolving.py, function three; fig:svt-three-views -->
-<metadata id="m3-figure">{"name": "t3-04-three-views-dissolving", "source": "figs/T3/t3-04-three-views-dissolving.py", "function": "three", "labels": ["fig:svt-three-views"], "sha256": "110af955be819c8dfba0f2f4a22373ec6e3f16df0073ce4f7bb114cc9c6efe42", "kind": "three-views", "alt": "Three panels. First a glass with a small cube and a dashed line where the cube once ended. Second a block of six-sided sugar molecules, small bent water molecules that pull at its edge with dotted lines, and one sugar molecule that floats free. Third a list: the job is to dissolve, 30 kg go in, 24 kg come back, 6 kg are lost."}</metadata>
+<metadata id="m3-figure">{"name": "t3-04-three-views-dissolving", "source": "figs/T3/t3-04-three-views-dissolving.py", "function": "three", "labels": ["fig:svt-three-views"], "sha256": "4df2e27dcc24de94f913a57dca3eb1dd915d23d243f076fe360dc11818f7b2b6", "kind": "three-views", "alt": "Three panels. First a glass with a small cube and a dashed line where the cube once ended. Second a block of six-sided sugar molecules, small bent water molecules that pull at its edge with dotted lines, and one sugar molecule that floats free. Third a list: the job is to dissolve, 30 kg go in, 24 kg come back, 6 kg are lost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

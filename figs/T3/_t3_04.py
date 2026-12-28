@@ -175,6 +175,26 @@ def jar(c, x, y, w=1.5, h=1.7, water=0.62, sand=0.3, says=""):
         c.text((x, y - 0.3), STRUT + says, pos="center")
 
 
+def sheet(c, x, y, hs, ps, cm, grid=True):
+    """The map on paper: the third number to the right and the second one up, with the same scale of cm centimetres for both."""
+    p = Paper(c, (x, x + (hs[1] - hs[0]) * cm), (y, y + (ps[1] - ps[0]) * cm), hs, ps)
+    p.bottom(range(hs[0], hs[1] + 1, 5), "hydrogen bonds, $\\delta_\\mathrm{H}$ in $\\sqrt{\\mathrm{MPa}}$", grid=grid)
+    p.left(range(ps[0], ps[1] + 1, 5), "charged ends, $\\delta_\\mathrm{P}$ in $\\sqrt{\\mathrm{MPa}}$", grid=grid)
+    return p
+
+
+def ring(c, p, r, colour=ROUND, fill=True, **kw):
+    """A circle of the radius r, in the unit of the map, round a point (hydrogen bonds, charged ends)."""
+    cm = p.at(1, 0)[0] - p.at(0, 0)[0]
+    return lambda u, v: c.circle(p.at(u, v), r * cm, fill=tint(colour, 0.9) if fill else None, color=colour, width=1.1, **kw)
+
+
+def beside(c, p, text, side="right", far=0.2, **kw):
+    """Words beside a mark, with their edge far centimetres from its middle."""
+    dx, dy = {"right": (far, 0), "left": (-far, 0), "above": (0, far), "below": (0, -far)}[side]
+    c.text((p[0] + dx, p[1] + dy), STRUT + text, pos=side, gap=0, **kw)
+
+
 __all__ = ["BEST", "FAR", "FIELDS", "GONE", "GREY", "HEAT", "JAR_KEEPS", "JAR_SALT", "JAR_SAND", "JAR_WATER", "LIQUIDS", "LOSSES", "MAKE", "MASS", "NUMBER", "Paper", "REACH",
-           "ROUND", "ROW", "SCORE", "SEARCH", "SOLID", "TIE", "USED", "WARM_ETHANOL", "WARM_WATER", "WATER", "WAY_A", "WAY_B", "bar", "blend", "chain", "distance", "dot", "dry",
-           "fresh", "glass", "grains", "jar", "liquid", "score", "turns", "two_ways", "with_loss"]
+           "ROUND", "ROW", "SCORE", "SEARCH", "SOLID", "TIE", "USED", "WARM_ETHANOL", "WARM_WATER", "WATER", "WAY_A", "WAY_B", "bar", "beside", "blend", "chain", "distance", "dot", "dry",
+           "fresh", "glass", "grains", "jar", "liquid", "ring", "score", "sheet", "turns", "two_ways", "with_loss"]

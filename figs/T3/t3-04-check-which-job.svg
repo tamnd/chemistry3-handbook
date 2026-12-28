@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-04-check-which-job from figs/T3/t3-04-check-which-job.py, function which; fig:svt-check-job -->
-<metadata id="m3-figure">{"name": "t3-04-check-which-job", "source": "figs/T3/t3-04-check-which-job.py", "function": "which", "labels": ["fig:svt-check-job"], "sha256": "979bd0e328b2d6919bb33b68539832015b50eb4603ab96de119c7ae3da522c3e", "kind": "drawing", "alt": "Four pictures. A: two powders fall into a glass of liquid. B: a closed vessel with a hot wall on the left, vapour rises to a cold lid and drops run back. C: two layers in a glass, points of product go to the upper one, and little squares of salt stay below. D: liquid is poured over crystals on a filter, and brown liquid runs down a pipe."}</metadata>
+<metadata id="m3-figure">{"name": "t3-04-check-which-job", "source": "figs/T3/t3-04-check-which-job.py", "function": "which", "labels": ["fig:svt-check-job"], "sha256": "35172a059a35f14c43b5ceaea4b49af842b5da55a40e3de8cb26da9e31241cf0", "kind": "drawing", "alt": "Four pictures. A: two powders fall into a glass of liquid. B: a closed vessel with a hot wall on the left, vapour rises to a cold lid and drops run back. C: two layers in a glass, points of product go to the upper one, and little squares of salt stay below. D: liquid is poured over crystals on a filter, and brown liquid runs down a pipe."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

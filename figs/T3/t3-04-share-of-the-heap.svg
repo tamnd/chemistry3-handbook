@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure t3-04-share-of-the-heap from figs/T3/t3-04-share-of-the-heap.py, function share; fig:svt-share-of-the-heap -->
-<metadata id="m3-figure">{"name": "t3-04-share-of-the-heap", "source": "figs/T3/t3-04-share-of-the-heap.py", "function": "share", "labels": ["fig:svt-share-of-the-heap"], "sha256": "a7ca4511095c048f62fcfef4df15bdb04bee6186e132aefa8835761f8019bb07", "kind": "graph", "alt": "Four bars of the waste of medicine firms in percent of its mass: solvent 58, water 28, raw materials 8, other things 6. A bracket joins solvent and water, together 86 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t3-04-share-of-the-heap", "source": "figs/T3/t3-04-share-of-the-heap.py", "function": "share", "labels": ["fig:svt-share-of-the-heap"], "sha256": "6ad883afb98a5bc2cd41b82eadcd2c8b9fa04ad0075a8a42259ddc750cea968c", "kind": "graph", "alt": "Four bars of the waste of medicine firms in percent of its mass: solvent 58, water 28, raw materials 8, other things 6. A bracket joins solvent and water, together 86 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t3-04-four-jobs from figs/T3/t3-04-four-jobs.py, function jobs; fig:svt-four-jobs -->
-<metadata id="m3-figure">{"name": "t3-04-four-jobs", "source": "figs/T3/t3-04-four-jobs.py", "function": "jobs", "labels": ["fig:svt-four-jobs"], "sha256": "8dbeaf93394dae2f4d7534caa00634727ddb207456acc2882462fb83f2acc498", "kind": "drawing", "alt": "Four cards. To dissolve: a glass with grains that become points, question: does it take the thing apart? To mix and to move: a glass with a stirrer, question: is it thin enough for the pump? To carry heat: wavy arrows go into the liquid and out of it, question: where does the heat go? To separate and to wash: two layers with an arrow of points from the lower to the upper one, question: does it leave easily at the end?"}</metadata>
+<metadata id="m3-figure">{"name": "t3-04-four-jobs", "source": "figs/T3/t3-04-four-jobs.py", "function": "jobs", "labels": ["fig:svt-four-jobs"], "sha256": "b5733d9c911d0c9300862177de8ec1553d4d6f5a6b42e711cb7fe88f9c971c9c", "kind": "drawing", "alt": "Four cards. To dissolve: a glass with grains that become points, question: does it take the thing apart? To mix and to move: a glass with a stirrer, question: is it thin enough for the pump? To carry heat: wavy arrows go into the liquid and out of it, question: where does the heat go? To separate and to wash: two layers with an arrow of points from the lower to the upper one, question: does it leave easily at the end?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
