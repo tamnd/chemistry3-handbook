@@ -23,7 +23,7 @@ Model. Four pairs of rooms with a wide door. The share times the speed of the ex
 In the first row of @fig:cuh-many-slow-few-fast the two exits are equal, and the full room wins. In the second row the empty room is 99 times as fast, and it is a draw. In the third row it is a thousand times as fast, and it wins by ten to one. The fourth row is the hall from above.
 
 How fast must the rare shape of the opening page be? Its share is 0.5 %, and 95 % of the product comes from it. So its share times its speed is 19 times that of A:
-$$ \frac{0.005 \times k_\mathrm{B}}{0.995 \times k_\mathrm{A}} = \frac{95}{5}, \qquad \frac{k_\mathrm{B}}{k_\mathrm{A}} = 19 \times 199 = 3781. $$
+$$ \frac{\qty{0.005}{} \times k_\mathrm{B}}{\qty{0.995}{} \times k_\mathrm{A}} = \frac{95}{5}, \qquad \frac{k_\mathrm{B}}{k_\mathrm{A}} = 19 \times 199 = 3781. $$
 A factor of nearly four thousand sounds wild. You will see in the next section that it is a difference of 20 kJ/mol between two hills, and that is an ordinary number.
 
 ## From rooms to molecules {#sec:cuh-rooms-to-molecules}
