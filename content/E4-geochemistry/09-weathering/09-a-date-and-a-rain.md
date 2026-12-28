@@ -51,7 +51,7 @@ The fourteen samples, measured by [@murthy1964]. Open signs: a value that stands
 
 **Part C. How much of the mantle melted for this basalt?** (Chapters 4 and 5)
 
-A basalt from the floor of the Atlantic, sample 558-29-1, has six rare earths. In the table, all contents are divided by those of the chondrite. The mantle is ours. It holds 2.7 times the chondrite, and its minerals are 57 percent olivine, 28 percent orthopyroxene and 15 percent of the clear pyroxene diopside.
+A basalt from the floor of the Atlantic, sample 558-29-1, has six rare earths. For the computation, all contents are divided by those of the chondrite. The mantle is ours. It holds 2.7 times the chondrite, and its minerals are 57 percent olivine, 28 percent orthopyroxene and 15 percent diopside, a pyroxene with calcium.
 
 | Element | $K$ olivine | $K$ orthopyroxene | $K$ diopside | Chondrite, ppm | Basalt, ppm |
 | :--- | ---: | ---: | ---: | ---: | ---: |

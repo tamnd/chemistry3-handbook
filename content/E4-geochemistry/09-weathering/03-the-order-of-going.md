@@ -80,7 +80,7 @@ The share of each mineral that is left when grains of 1 mm lie in the beaker. Af
 *"A stone is the thing that stays the same."* In a season you see no change, and in a life hardly any. In a million years, the beaker leaves of a granite some quartz and a little pale mica (@sec:wea-one-granite). A human life is too short to watch, and so we call "for ever" what is only slow.
 :::
 
-Now the joint under the church step makes sense. The feldspar of a granite gets rough and weak first, and it loosens what it held. The quartz falls out nearly whole. The step is not hollow because the quartz dissolved. Its neighbours left.
+Now the joint under the church step makes sense. The feldspar of a granite gets rough and weak first, and it loosens what it held. The quartz falls out nearly whole. The step is not rough because the quartz dissolved. Its neighbours left.
 
 ## Why this order? {#sec:wea-why-this-order}
 

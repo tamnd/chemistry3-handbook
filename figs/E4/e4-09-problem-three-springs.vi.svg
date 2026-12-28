@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.82pt" height="212.47pt" viewBox="0 0 377.82 212.47">
 <!-- figure e4-09-problem-three-springs from figs/E4/e4-09-problems.py, function three; fig:wea-three-springs -->
-<metadata id="m3-figure">{"name": "e4-09-problem-three-springs", "source": "figs/E4/e4-09-problems.py", "function": "three", "labels": ["fig:wea-three-springs"], "sha256": "9599ae4c76cf2ee285113ad2d09954def7501f4eb1b83ca4425bb483343af392", "kind": "map", "sidecar": "d1fe0cd68796420afef9a9f516119125a5d656834711a55a636b66390437e651", "alt": "A hill from above with rings of equal height. Water runs from the summit outwards to spring U in the west, V in the south and W in the east. Place 1 lies on the way to U, place 2 on the way to V, place 4 on the way to W, and place 3 in the north on no way to a spring. A table gives the waters."}</metadata>
+<metadata id="m3-figure">{"name": "e4-09-problem-three-springs", "source": "figs/E4/e4-09-problems.py", "function": "three", "labels": ["fig:wea-three-springs"], "sha256": "9599ae4c76cf2ee285113ad2d09954def7501f4eb1b83ca4425bb483343af392", "kind": "map", "sidecar": "93174223ce09b0ff36c9dc8e2516ba22b0a09f4b4cedb2ca8dca96e286cbafd5", "alt": "A hill from above with rings of equal height. Water runs from the summit outwards to spring U in the west, V in the south and W in the east. Place 1 lies on the way to U, place 2 on the way to V, place 4 on the way to W, and place 3 in the north on no way to a spring. A table gives the waters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

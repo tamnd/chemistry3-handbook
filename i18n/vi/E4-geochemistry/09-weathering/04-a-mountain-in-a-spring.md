@@ -52,7 +52,7 @@ Magnesium đến từ biotite, ba cho mỗi công thức: $21{,}8/3 = \qty{7.3}{
 Bây giờ đến silica. Ở phần natri của plagioclase, cứ mỗi natri có hai silica đi vào nước (@eq:wea-albite), còn ở phần calcium thì không có (@eq:wea-anorthite). Biotite và feldspar kali cho hai với mỗi công thức:
 $$ 2\times\qty{111.8}{} + 2\times\qty{7.3}{} + 2\times\qty{12.4}{} = 263 . $$
 
-*Kiểm tra.* Ta không dùng silica để tìm ba lượng kia. Vì vậy nó được tự do không khớp. Một lít nước đã nhận thêm 270,3 µmol silica, và ta chờ 263. Hai số lệch nhau 3 phần trăm.
+*Kiểm tra.* Ta không dùng silica để tìm ba lượng kia. Vì vậy nó được tự do không khớp. Một lít nước đã nhận thêm 270,3 µmol silica, còn phép tính cho 263. Hai số lệch nhau 3 phần trăm.
 
 *Điều này có nghĩa là:* ba khoáng vật và một loại đất sét là đủ để giải thích mạch thứ nhất. Và thứ plagioclase mà nước đòi hỏi, An38, có thật: dưới kính hiển vi, các mẫu đá có từ An26 đến An40 [@feth1964].
 :::

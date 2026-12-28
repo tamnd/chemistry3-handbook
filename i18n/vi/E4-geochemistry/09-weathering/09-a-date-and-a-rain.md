@@ -1,7 +1,7 @@
 ---
 title: Một tuổi đá và một cơn mưa
 source: content/E4-geochemistry/09-weathering/09-a-date-and-a-rain.md
-source_hash: 35f2c1cb
+source_hash: 394cc312
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -50,12 +50,12 @@ Mười bốn mẫu, do [@murthy1964] đo. Dấu rỗng: một giá trị nằm 
 
 1. Tính đời của một hạt tròn 1 mm cho từng khoáng vật, và cho biết thứ tự.
 2. So với tuyết, một lít nước của các mạch theo mùa đã nhận thêm 111,8 µmol natri, 67,6 calcium, 21,8 magnesium và 19,7 kali. Hãy tìm lượng plagioclase, biotite và feldspar kali đứng sau đó. Tất cả đều thành kaolinite. Một biotite có ba magnesium và một kali.
-3. Bạn chờ bao nhiêu silica? Mỗi natri của plagioclase, mỗi biotite và mỗi feldspar kali mang lại hai, còn calcium của plagioclase thì không. Cộng thêm 2,7 µmol của tuyết. Các mạch nước có 273. Bạn lệch bao nhiêu phần trăm?
+3. Theo phép tính thì phải có bao nhiêu silica? Mỗi natri của plagioclase, mỗi biotite và mỗi feldspar kali mang lại hai, còn calcium của plagioclase thì không. Cộng thêm 2,7 µmol của tuyết. Các mạch nước có 273. Bạn lệch bao nhiêu phần trăm?
 4. Câu trả lời cho câu 1 hợp với câu trả lời cho câu 2 đến đâu? Hãy nêu một khoáng vật hợp và một khoáng vật không hợp.
 
 **Phần C. Bao nhiêu phần lớp manti đã nóng chảy để có khối basalt này?** (Chương 4 và 5)
 
-Một mẫu basalt từ đáy Đại Tây Dương, mẫu 558-29-1, có sáu nguyên tố đất hiếm. Khi tính, mọi hàm lượng đều được chia cho hàm lượng của chondrite. Lớp manti là của chúng tôi. Nó chứa gấp 2,7 lần chondrite, và khoáng vật của nó là 57 phần trăm olivine, 28 phần trăm orthopyroxene và 15 phần trăm diopside, một pyroxene trong.
+Một mẫu basalt từ đáy Đại Tây Dương, mẫu 558-29-1, có sáu nguyên tố đất hiếm. Khi tính, mọi hàm lượng đều được chia cho hàm lượng của chondrite. Lớp manti là của chúng tôi. Nó chứa gấp 2,7 lần chondrite, và khoáng vật của nó là 57 phần trăm olivine, 28 phần trăm orthopyroxene và 15 phần trăm diopside, một pyroxene có calcium.
 
 | Nguyên tố | $K$ olivine | $K$ orthopyroxene | $K$ diopside | Chondrite, ppm | Basalt, ppm |
 | :--- | ---: | ---: | ---: | ---: | ---: |
