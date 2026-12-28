@@ -57,7 +57,7 @@ There is a price for living on a slope. The ring must leave before it burns. So 
 *Silver, if all went well.* The atom economy is 100 percent. One tonne needs $28.05/44.05 = 0.637$ t of ethene and 0.363 t of oxygen.
 
 *Silver, with a selectivity of 80 percent.* This is a round number of ours. Now $0.637/0.80 = 0.796$ t of ethene are needed. A fifth of it burns, and each of these ethene gives two $\ce{CO2}$:
-$$ 2\times\frac{44.01}{44.05}\times\left(\frac{1}{0.80}-1\right) = 0.50\ \text{t of carbon dioxide.} $$
+$$ 2\times\frac{\qty{44.01}{}}{\qty{44.05}{}}\times\left(\frac{1}{\qty{0.80}{}}-1\right) = \qty{0.50}{}\ \text{t of carbon dioxide.} $$
 
 *Look back.* The equation promised that nothing is left. The plant leaves half a tonne of carbon dioxide. The atom economy knows only the wanted equation. The selectivity knows the other one, too. You need both.
 :::
@@ -68,7 +68,7 @@ The report of the United States government says it in one line: the way over sil
 
 Let $S$ be the selectivity as a number between 0 and 1. Then one tonne of the ring needs
 
-$$ m(\text{ethene}) = \frac{0.637\ \text{t}}{S}, \qquad m(\ce{CO2}) = 2.00\ \text{t}\times\left(\frac1S - 1\right). $$ {#eq:ole-ethene-per-tonne}
+$$ m(\text{ethene}) = \frac{\qty{0.637}{}\ \text{t}}{S}, \qquad m(\ce{CO2}) = \qty{2.00}{}\ \text{t}\times\left(\frac1S - 1\right). $$ {#eq:ole-ethene-per-tonne}
 
 ::: figure fig:ole-selectivity-and-carbon {fig=t4-10-selectivity-and-carbon width=1 interactive=silver-percent}
 Ethene and carbon dioxide for one tonne of ethylene oxide, against the selectivity. Computed from @eq:ole-ethene-per-tonne. Two points are marked, at 80 and at 90 percent.
