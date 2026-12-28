@@ -1,0 +1,12 @@
+key: fukui1981lecture
+type: web
+authors: [Kenichi Fukui]
+title: "The Role of Frontier Orbitals in Chemical Reactions"
+publisher: Nobel Prize Outreach
+year: 1981
+url: https://www.nobelprize.org/uploads/2018/06/fukui-lecture.pdf
+accessed: 2026-12-28
+open: true
+note: "Nobel lecture of 8 December 1981. Read in part: the pages on the path of a reaction, where the name intrinsic reaction coordinate stands."
+uses:
+  Q2/05: "The name of the way down from a pass."

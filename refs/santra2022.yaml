@@ -1,0 +1,16 @@
+key: santra2022
+type: article
+authors: [Golokesh Santra, Rivka Calinsky, Jan M. L. Martin]
+title: "Benefits of Range-Separated Hybrid and Double-Hybrid Functionals for a Large and Diverse Data Set of Reaction Energies and Barrier Heights"
+journal: "The Journal of Physical Chemistry A"
+year: 2022
+volume: 126
+number: 32
+pages: "5492-5505"
+doi: 10.1021/acs.jpca.2c03922
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9393870/
+accessed: 2026-12-28
+open: true
+note: "Read in the full text of Europe PMC; its tables are pictures and were not read. 449 reactions with 898 barriers; mean absolute deviation of ωB97X-D 1.50 kcal/mol."
+uses:
+  Q2/05: "The error of a good hybrid for 898 barriers, and what the share of exchange does."

@@ -1,0 +1,16 @@
+key: shukla2023
+type: article
+authors: [Priyanka B. Shukla, Prakash Mishra, Tunna Baruah, Rajendra R. Zope, Koblar A. Jackson, J. Karl Johnson]
+title: "How Do Self-Interaction Errors Associated with Stretched Bonds Affect Barrier Height Predictions?"
+journal: "The Journal of Physical Chemistry A"
+year: 2023
+volume: 127
+number: 7
+pages: "1750-1759"
+doi: 10.1021/acs.jpca.2c07894
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10032567/
+accessed: 2026-12-28
+open: true
+note: "Read in the full text of Europe PMC. Mean errors of the local density approximation for 66 barriers, in two groups of 33: −20.1 and −11.7 kcal/mol."
+uses:
+  Q2/05: "The errors of the local density approximation for barriers, and their reason."

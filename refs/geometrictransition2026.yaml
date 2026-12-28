@@ -1,0 +1,11 @@
+key: geometrictransition2026
+type: web
+title: "geomeTRIC 1.1 documentation: transition states"
+publisher: "geomeTRIC, by Lee-Ping Wang and others"
+year: 2026
+url: https://geometric.readthedocs.io/en/latest/transition.html
+accessed: 2026-12-28
+open: true
+note: "How the program walks to a pass: a table of curvatures at the start, up along the direction with the lowest curvature, a small limit for the step. The page on the way down, irc.html of the same manual, was opened too."
+uses:
+  Q2/05: "The walk to a pass in a program that people use, its limit of a step, and its need for a good guess."

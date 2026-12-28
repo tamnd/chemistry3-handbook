@@ -1,0 +1,16 @@
+key: klopper2001
+type: article
+authors: [Wim Klopper, Claire C. M. Samson, György Tarczay, Attila G. Császár]
+title: "Equilibrium inversion barrier of NH3 from extrapolated coupled-cluster pair energies"
+journal: "Journal of Computational Chemistry"
+year: 2001
+volume: 22
+number: 13
+pages: "1306-1314"
+doi: 10.1002/jcc.1088
+url: https://doi.org/10.1002/jcc.1088
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read, in the record of OpenAlex: 1767 ± 12 cm⁻¹ for nuclei at rest, 2021 ± 20 cm⁻¹ for a curve with one coordinate and the zero-point vibration of the others."
+uses:
+  Q2/05: "The best computed heights of the umbrella turn of ammonia."

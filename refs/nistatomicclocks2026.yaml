@@ -1,0 +1,11 @@
+key: nistatomicclocks2026
+type: web
+title: "A Brief History of Atomic Clocks at NIST"
+publisher: "National Institute of Standards and Technology"
+year: 2026
+url: https://www.nist.gov/pml/time-and-frequency-division/time-services/brief-history-atomic-clocks-nist
+accessed: 2026-12-28
+open: true
+note: "The entry for 1949: the first atomic clock, with ammonia as the source of the vibrations."
+uses:
+  Q2/05: "The clock of ammonia at the start of the chapter."
