@@ -117,7 +117,7 @@ func Valley(p place) string {
 		name string
 		at   place
 	}{
-		{"deep", place{X: -0.5582, Y: 1.4417}},
+		{"left", place{X: -0.5582, Y: 1.4417}},
 		{"middle", place{X: -0.05, Y: 0.4667}},
 		{"right", place{X: 0.6235, Y: 0.028}},
 	} {

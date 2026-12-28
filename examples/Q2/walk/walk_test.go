@@ -14,9 +14,9 @@ func TestThreeRules(t *testing.T) {
 		fixed, search, learned int
 		ends                   [3]string
 	}{
-		{place{X: -1, Y: 0.8}, 160, 53, 9, [3]string{"deep", "deep", "deep"}},
+		{place{X: -1, Y: 0.8}, 160, 53, 9, [3]string{"left", "left", "left"}},
 		{place{X: -0.75, Y: 0.55}, 278, 51, 10, [3]string{"middle", "middle", "middle"}},
-		{place{X: 0, Y: 1.5}, 141, 86, 7, [3]string{"deep", "deep", "deep"}},
+		{place{X: 0, Y: 1.5}, 141, 86, 7, [3]string{"left", "left", "left"}},
 		{place{X: 0.5, Y: 0.5}, 271, 39, 15, [3]string{"middle", "right", "right"}},
 		{place{X: 1, Y: 1}, 268, 47, 14, [3]string{"middle", "middle", "right"}},
 	} {
