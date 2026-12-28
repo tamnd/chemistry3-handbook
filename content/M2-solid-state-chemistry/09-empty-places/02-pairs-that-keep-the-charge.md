@@ -20,7 +20,7 @@ A **Schottky defect** is a set of vacancies on the places of the positive and th
 
 In salt one Schottky defect is a pair: one empty sodium place and one empty chloride place. The two need not be neighbours. In magnesium chloride, $\ce{MgCl2}$, it would be one empty magnesium place and *two* empty chloride places.
 
-Nobody carries an ion through a crystal, of course. An ion beside the surface steps out, the next one steps into the empty place, and the gap walks inward. Chapter 11 follows this walk.
+Nobody carries an ion through a crystal. An ion beside the surface steps out, the next one steps into the empty place, and the gap walks inward. Chapter 11 follows this walk.
 
 What does a pair cost? From the conductivity of salt crystals two physicists found 2.12 electronvolts (eV), with an uncertainty of 0.06 [@dreyfus1962]. The electronvolt is a handy unit for a *single* particle. For a *mole* of particles, 1 eV is 96.485 kJ/mol. So the enthalpy of one mole of Schottky pairs in salt is
 $$ \Delta H_\mathrm{S} = 2.12 \times \qty{96.485}{kJ/mol} = \qty{205}{kJ/mol} . $$
