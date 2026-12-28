@@ -60,7 +60,7 @@ Sẽ có hai dạng, cạnh nhau và đối diện nhau, như ở hình vuông. 
 4. Trong bốn acid có thể có hai acid là cùng một chất, một lần sạch và một lần có lẫn thứ khác. Hoặc một nhóm đã chuyển sang chỗ khác trong lúc phản ứng. Nếu cả hai đều không phải, thì cái vòng có sáu chỗ như nhau đang gặp khó. Hãy xem hai lí do đầu trước đã, rồi mới nói đến lí do thứ ba.
 
 ::: figure fig:smo-answer-tree {fig=f6-08-answer-tree width=1}
-Sáu acid và ba base. Cái vòng có COOH ở trên, và những gì còn lại khi không có nó ở dưới. Hãy đi theo các mũi tên và đếm.
+Sáu acid và ba base. Cái vòng có COOH ở trên, và những gì còn lại khi không có nó ở dưới. Hãy đi theo các vạch và đếm.
 :::
 ::::
 

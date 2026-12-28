@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure f6-08-spring-of-1858 from figs/F6/f6-08-spring-of-1858.py, function line; fig:smo-spring -->
-<metadata id="m3-figure">{"name": "f6-08-spring-of-1858", "source": "figs/F6/f6-08-spring-of-1858.py", "function": "line", "labels": ["fig:smo-spring"], "sha256": "a11681b0f49eeed736a24eb9ff588f3ec0b72493485c1a59187f98e56649763b", "kind": "graph", "sidecar": "fa4d2fb1335f273576ea3fc971db81abe6ece74c1c11c7f0b32b4244fe80655f", "alt": "A line of the months January to August 1858. Above it is the way of Couper's paper: a grey dashed bar for early in 1858, when he gives it to Wurtz, a bar while it lies on the desk, 14 June, when it is read to the Academy, and August, when the long version appears. Below it is the paper of Kekulé with its date, 19 May."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-spring-of-1858", "source": "figs/F6/f6-08-spring-of-1858.py", "function": "line", "labels": ["fig:smo-spring"], "sha256": "a11681b0f49eeed736a24eb9ff588f3ec0b72493485c1a59187f98e56649763b", "kind": "graph", "sidecar": "06083a230d4e9d1c08c8049f22cead52a1293e66f5550866a4a50afb03c874cd", "alt": "A line of the months January to August 1858. Above it is the way of Couper's paper: a grey dashed bar for early in 1858, when he gives it to Wurtz, a bar while it lies on the desk, 14 June, when it is read to the Academy, and August, when the long version appears. Below it is the paper of Kekulé with its date, 19 May."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -327,47 +327,47 @@
 <use xlink:href="#glyph-0-34" x="228.075" y="52.313"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-1" x="225.803" y="24.317"/>
-<use xlink:href="#glyph-0-4" x="229.963" y="24.317"/>
+<use xlink:href="#glyph-0-1" x="244.451" y="24.317"/>
+<use xlink:href="#glyph-0-4" x="248.61" y="24.317"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-29" x="236.358" y="24.317"/>
-<use xlink:href="#glyph-0-27" x="239.185" y="24.317"/>
-<use xlink:href="#glyph-0-25" x="243.998" y="24.317"/>
-<use xlink:href="#glyph-0-34" x="248.085" y="24.317"/>
-<use xlink:href="#glyph-0-40" x="252.934" y="24.317"/>
+<use xlink:href="#glyph-0-29" x="255.006" y="24.317"/>
+<use xlink:href="#glyph-0-27" x="257.833" y="24.317"/>
+<use xlink:href="#glyph-0-25" x="262.645" y="24.317"/>
+<use xlink:href="#glyph-0-34" x="266.733" y="24.317"/>
+<use xlink:href="#glyph-0-40" x="271.581" y="24.317"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-6" x="259.642" y="24.317"/>
-<use xlink:href="#glyph-0-41" x="263.802" y="24.317"/>
+<use xlink:href="#glyph-0-6" x="278.29" y="24.317"/>
+<use xlink:href="#glyph-0-41" x="282.45" y="24.317"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-19" x="268.892" y="24.317"/>
-<use xlink:href="#glyph-0-42" x="273.418" y="24.317"/>
-<use xlink:href="#glyph-0-26" x="277.926" y="24.317"/>
+<use xlink:href="#glyph-0-19" x="220.952" y="35.516"/>
+<use xlink:href="#glyph-0-42" x="225.478" y="35.516"/>
+<use xlink:href="#glyph-0-26" x="229.986" y="35.516"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-29" x="283.991" y="24.317"/>
-<use xlink:href="#glyph-0-14" x="286.818" y="24.317"/>
-<use xlink:href="#glyph-0-20" x="290.145" y="24.317"/>
-<use xlink:href="#glyph-0-43" x="294.895" y="24.317"/>
-<use xlink:href="#glyph-0-26" x="299.377" y="24.317"/>
+<use xlink:href="#glyph-0-29" x="236.051" y="35.516"/>
+<use xlink:href="#glyph-0-14" x="238.878" y="35.516"/>
+<use xlink:href="#glyph-0-20" x="242.205" y="35.516"/>
+<use xlink:href="#glyph-0-43" x="246.955" y="35.516"/>
+<use xlink:href="#glyph-0-26" x="251.437" y="35.516"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-44" x="239.227" y="35.516"/>
-<use xlink:href="#glyph-0-24" x="245.059" y="35.516"/>
-<use xlink:href="#glyph-0-45" x="247.483" y="35.516"/>
-<use xlink:href="#glyph-0-34" x="251.482" y="35.516"/>
+<use xlink:href="#glyph-0-44" x="257.502" y="35.516"/>
+<use xlink:href="#glyph-0-24" x="263.334" y="35.516"/>
+<use xlink:href="#glyph-0-45" x="265.758" y="35.516"/>
+<use xlink:href="#glyph-0-34" x="269.756" y="35.516"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-46" x="258.566" y="35.516"/>
-<use xlink:href="#glyph-0-23" x="265.096" y="35.516"/>
-<use xlink:href="#glyph-0-34" x="269.184" y="35.516"/>
+<use xlink:href="#glyph-0-46" x="276.841" y="35.516"/>
+<use xlink:href="#glyph-0-23" x="283.371" y="35.516"/>
+<use xlink:href="#glyph-0-34" x="287.459" y="35.516"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-17" x="276.269" y="35.516"/>
-<use xlink:href="#glyph-0-47" x="278.63" y="35.516"/>
-<use xlink:href="#glyph-0-36" x="282.718" y="35.516"/>
+<use xlink:href="#glyph-0-17" x="294.543" y="35.516"/>
+<use xlink:href="#glyph-0-47" x="296.905" y="35.516"/>
+<use xlink:href="#glyph-0-36" x="300.993" y="35.516"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-29" x="306.568" y="24.317"/>
