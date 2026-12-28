@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-09-surface-of-a-gram from figs/T6/t6-09-surface-of-a-gram.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-surface-of-a-gram", "source": "figs/T6/t6-09-surface-of-a-gram.py", "function": "way", "labels": [], "sha256": "e647c04fd6f3cbb572b761a2062d45cbde7cac229cefffa648466669e3825ed5", "kind": "drawing", "alt": "A square with a side of 14 metres, seen from the side of a person who stands beside it with 1.7 metres. The square is the wall inside one gram of beads, 200 square metres. An arrow points to a spot that can hardly be seen: the outer surface of the same gram, 15 square centimetres, at the same scale."}</metadata>
+<!-- figure t6-09-surface-of-a-gram from figs/T6/t6-09-surface-of-a-gram.py, function way; fig:pel-surface-of-a-gram -->
+<metadata id="m3-figure">{"name": "t6-09-surface-of-a-gram", "source": "figs/T6/t6-09-surface-of-a-gram.py", "function": "way", "labels": ["fig:pel-surface-of-a-gram"], "sha256": "e647c04fd6f3cbb572b761a2062d45cbde7cac229cefffa648466669e3825ed5", "kind": "drawing", "alt": "A square with a side of 14 metres, seen from the side of a person who stands beside it with 1.7 metres. The square is the wall inside one gram of beads, 200 square metres. An arrow points to a spot that can hardly be seen: the outer surface of the same gram, 15 square centimetres, at the same scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

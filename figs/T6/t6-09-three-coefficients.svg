@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t6-09-three-coefficients from figs/T6/t6-09-three-coefficients.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-three-coefficients", "source": "figs/T6/t6-09-three-coefficients.py", "function": "way", "labels": [], "sha256": "dd73304227b66c1bc5060dbfd5bb137a7583748e0d682f41783ae46ac243d760", "kind": "graph", "alt": "An axis with powers of ten from 10 to the minus 10 to 10 to the minus 4 square metres for each second. In the row gas: free 1 times 10 to the minus 5, in a pore of 10 nanometres 1.4 times 10 to the minus 6, in the bead 3.4 times 10 to the minus 7. In the row liquid: free 4 times 10 to the minus 9, in the bead 1 times 10 to the minus 9."}</metadata>
+<!-- figure t6-09-three-coefficients from figs/T6/t6-09-three-coefficients.py, function way; fig:pel-three-coefficients -->
+<metadata id="m3-figure">{"name": "t6-09-three-coefficients", "source": "figs/T6/t6-09-three-coefficients.py", "function": "way", "labels": ["fig:pel-three-coefficients"], "sha256": "dd73304227b66c1bc5060dbfd5bb137a7583748e0d682f41783ae46ac243d760", "kind": "graph", "alt": "An axis with powers of ten from 10 to the minus 10 to 10 to the minus 4 square metres for each second. In the row gas: free 1 times 10 to the minus 5, in a pore of 10 nanometres 1.4 times 10 to the minus 6, in the bead 3.4 times 10 to the minus 7. In the row liquid: free 4 times 10 to the minus 9, in the bead 1 times 10 to the minus 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

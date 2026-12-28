@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
-<!-- figure t6-09-area-under-the-profile from figs/T6/t6-09-area-under-the-profile.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-area-under-the-profile", "source": "figs/T6/t6-09-area-under-the-profile.py", "function": "way", "labels": [], "sha256": "99b46caf81d46c075eeb839ba538240363588aa744632c72a038e59a0d5d5950", "kind": "graph", "alt": "Two graphs beside each other for the modulus 3. On the left the area below the curve of A is shaded. On the right the same area is a rectangle at the open side with the full height and a width of one third: as if the outer third worked with full strength and the rest did nothing."}</metadata>
+<!-- figure t6-09-area-under-the-profile from figs/T6/t6-09-area-under-the-profile.py, function way; fig:pel-area-under-the-profile -->
+<metadata id="m3-figure">{"name": "t6-09-area-under-the-profile", "source": "figs/T6/t6-09-area-under-the-profile.py", "function": "way", "labels": ["fig:pel-area-under-the-profile"], "sha256": "99b46caf81d46c075eeb839ba538240363588aa744632c72a038e59a0d5d5950", "kind": "graph", "alt": "Two graphs beside each other for the modulus 3. On the left the area below the curve of A is shaded. On the right the same area is a rectangle at the open side with the full height and a width of one third: as if the outer third worked with full strength and the rest did nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

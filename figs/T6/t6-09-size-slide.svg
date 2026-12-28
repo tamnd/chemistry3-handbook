@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-09-size-slide from figs/T6/t6-09-size-slide.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-size-slide", "source": "figs/T6/t6-09-size-slide.py", "function": "way", "labels": [], "sha256": "082554494f5c5ab0fd0045fa298d5f5ea7749c879ad48e652f796e4f6692dfa6", "kind": "graph", "alt": "The working share of our bead against its width, both axes with powers of ten. Below 0.05 millimetres it is nearly 1. It is 0.65 at 0.2 millimetres, 0.18 at 1 millimetre, and 0.047 at 4 millimetres. A line marks 0.06 millimetres, where 95 percent work."}</metadata>
+<!-- figure t6-09-size-slide from figs/T6/t6-09-size-slide.py, function way; fig:pel-size-slide -->
+<metadata id="m3-figure">{"name": "t6-09-size-slide", "source": "figs/T6/t6-09-size-slide.py", "function": "way", "labels": ["fig:pel-size-slide"], "sha256": "082554494f5c5ab0fd0045fa298d5f5ea7749c879ad48e652f796e4f6692dfa6", "kind": "graph", "alt": "The working share of our bead against its width, both axes with powers of ten. Below 0.05 millimetres it is nearly 1. It is 0.65 at 0.2 millimetres, 0.18 at 1 millimetre, and 0.047 at 4 millimetres. A line marks 0.06 millimetres, where 95 percent work."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

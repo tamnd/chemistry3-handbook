@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t6-09-summary-deep-or-shallow from figs/T6/t6-09-summary-deep-or-shallow.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-summary-deep-or-shallow", "source": "figs/T6/t6-09-summary-deep-or-shallow.py", "function": "way", "labels": [], "sha256": "3b7f0854463912f14bea2b54ac4555b5d4cc87f94d2d2166c9210ad05c0ebc81", "kind": "drawing", "alt": "Three beads that are cut open, tinted where A is. With the modulus 0.3 the tint is nearly the same everywhere and 95 percent work. With 1 it is paler in the middle and 67 percent work. With 5 only a rim is tinted and 19 percent work."}</metadata>
+<!-- figure t6-09-summary-deep-or-shallow from figs/T6/t6-09-summary-deep-or-shallow.py, function way; fig:pel-summary-deep-or-shallow -->
+<metadata id="m3-figure">{"name": "t6-09-summary-deep-or-shallow", "source": "figs/T6/t6-09-summary-deep-or-shallow.py", "function": "way", "labels": ["fig:pel-summary-deep-or-shallow"], "sha256": "3b7f0854463912f14bea2b54ac4555b5d4cc87f94d2d2166c9210ad05c0ebc81", "kind": "drawing", "alt": "Three beads that are cut open, tinted where A is. With the modulus 0.3 the tint is nearly the same everywhere and 95 percent work. With 1 it is paler in the middle and 67 percent work. With 5 only a rim is tinted and 19 percent work."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

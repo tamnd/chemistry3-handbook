@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-09-slice-in-a-slab from figs/T6/t6-09-slice-in-a-slab.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-slice-in-a-slab", "source": "figs/T6/t6-09-slice-in-a-slab.py", "function": "way", "labels": [], "sha256": "aeeafc59d254910a93063657f36e3a90f7f9ce6ef5bebffc9545978220c2c57d", "kind": "drawing", "alt": "Half of a porous slab from the side. The middle of the slab is a dashed line at the left, and the open side is at the right, with the fluid behind it. The tint gets paler towards the middle. A thin slice at the place x has the thickness delta x. An arrow comes in from the right, a smaller one goes out to the left, and a third one points down in the slice: used up."}</metadata>
+<!-- figure t6-09-slice-in-a-slab from figs/T6/t6-09-slice-in-a-slab.py, function way; fig:pel-slice-in-a-slab -->
+<metadata id="m3-figure">{"name": "t6-09-slice-in-a-slab", "source": "figs/T6/t6-09-slice-in-a-slab.py", "function": "way", "labels": ["fig:pel-slice-in-a-slab"], "sha256": "aeeafc59d254910a93063657f36e3a90f7f9ce6ef5bebffc9545978220c2c57d", "kind": "drawing", "alt": "Half of a porous slab from the side. The middle of the slab is a dashed line at the left, and the open side is at the right, with the fluid behind it. The tint gets paler towards the middle. A thin slice at the place x has the thickness delta x. An arrow comes in from the right, a smaller one goes out to the left, and a third one points down in the slice: used up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

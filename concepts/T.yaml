@@ -1350,7 +1350,7 @@
     vi: hệ số khuếch tán hiệu dụng
   forms:
     en: [effective diffusivities]
-  home: T6/09-inside-a-pellet
+  home: T6/09-inside-a-pellet/02-walking-in-a-pore
   prerequisites: [diffusion-coefficient]
 - id: thiele-modulus
   term:
@@ -1358,7 +1358,7 @@
     vi: môđun Thiele
   forms:
     en: [Thiele moduli]
-  home: T6/09-inside-a-pellet
+  home: T6/09-inside-a-pellet/03-wander-or-react
   prerequisites: [effective-diffusivity, rate-constant]
 - id: effectiveness-factor
   term:
@@ -1366,7 +1366,7 @@
     vi: hệ số hiệu dụng
   forms:
     en: [effectiveness factors]
-  home: T6/09-inside-a-pellet
+  home: T6/09-inside-a-pellet/03-wander-or-react
   prerequisites: [thiele-modulus]
 - id: transport-limitation
   term:

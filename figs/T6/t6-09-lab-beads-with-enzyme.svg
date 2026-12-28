@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-09-lab-beads-with-enzyme from figs/T6/t6-09-lab-beads-with-enzyme.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-lab-beads-with-enzyme", "source": "figs/T6/t6-09-lab-beads-with-enzyme.py", "function": "way", "labels": [], "sha256": "bf67ebfae686a25af3e89b5c0fad248afe88cd2dd1a78c579521bc4ffa9b2d1a", "kind": "graph", "alt": "The working share of a sphere against the modulus, both axes with powers of ten. A dot at the modulus 1.215 with 0.598 stands on the curve: beads of 3.2 millimetres in the study. A small square at the modulus 0.30 with 0.95: beads of 0.8 millimetres."}</metadata>
+<!-- figure t6-09-lab-beads-with-enzyme from figs/T6/t6-09-lab-beads-with-enzyme.py, function way; fig:pel-lab-beads-with-enzyme -->
+<metadata id="m3-figure">{"name": "t6-09-lab-beads-with-enzyme", "source": "figs/T6/t6-09-lab-beads-with-enzyme.py", "function": "way", "labels": ["fig:pel-lab-beads-with-enzyme"], "sha256": "bf67ebfae686a25af3e89b5c0fad248afe88cd2dd1a78c579521bc4ffa9b2d1a", "kind": "graph", "alt": "The working share of a sphere against the modulus, both axes with powers of ten. A dot at the modulus 1.215 with 0.598 stands on the curve: beads of 3.2 millimetres in the study. A small square at the modulus 0.30 with 0.95: beads of 0.8 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
-<!-- figure t6-09-bent-arrhenius from figs/T6/t6-09-bent-arrhenius.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-bent-arrhenius", "source": "figs/T6/t6-09-bent-arrhenius.py", "function": "way", "labels": [], "sha256": "b1ebd1b93c27b8c0ed2ac7047f22f3bad2f7220951f62f3a82559f8303f2bb81", "kind": "graph", "alt": "The observed rate, with powers of ten, against 1000 over the temperature. From the right, where it is cold, the line rises steeply with 80 kilojoules per mole. In the middle it is half as steep, 40. At the left, where it is hot, it is nearly flat. A dashed line shows how the steep part would go on."}</metadata>
+<!-- figure t6-09-bent-arrhenius from figs/T6/t6-09-bent-arrhenius.py, function way; fig:pel-bent-arrhenius -->
+<metadata id="m3-figure">{"name": "t6-09-bent-arrhenius", "source": "figs/T6/t6-09-bent-arrhenius.py", "function": "way", "labels": ["fig:pel-bent-arrhenius"], "sha256": "b1ebd1b93c27b8c0ed2ac7047f22f3bad2f7220951f62f3a82559f8303f2bb81", "kind": "graph", "alt": "The observed rate, with powers of ten, against 1000 over the temperature. From the right, where it is cold, the line rises steeply with 80 kilojoules per mole. In the middle it is half as steep, 40. At the left, where it is hot, it is nearly flat. A dashed line shows how the steep part would go on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

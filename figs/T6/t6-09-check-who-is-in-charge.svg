@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t6-09-check-who-is-in-charge from figs/T6/t6-09-check-who-is-in-charge.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-check-who-is-in-charge", "source": "figs/T6/t6-09-check-who-is-in-charge.py", "function": "way", "labels": [], "sha256": "801b4965cfb0c1f8677e427c0d38a92098b6e43575a2068f9d7e8d1cbeeb8309", "kind": "graph", "alt": "The observed rate, with powers of ten, against 1000 over the temperature from 2.8 to 3.3. Three straight lines with open rings. P is the steepest, with 82 kilojoules per mole. Q has 41. R is nearly flat, with 9."}</metadata>
+<!-- figure t6-09-check-who-is-in-charge from figs/T6/t6-09-check-who-is-in-charge.py, function way; fig:pel-check-who-is-in-charge -->
+<metadata id="m3-figure">{"name": "t6-09-check-who-is-in-charge", "source": "figs/T6/t6-09-check-who-is-in-charge.py", "function": "way", "labels": ["fig:pel-check-who-is-in-charge"], "sha256": "801b4965cfb0c1f8677e427c0d38a92098b6e43575a2068f9d7e8d1cbeeb8309", "kind": "graph", "alt": "The observed rate, with powers of ten, against 1000 over the temperature from 2.8 to 3.3. Three straight lines with open rings. P is the steepest, with 82 kilojoules per mole. Q has 41. R is nearly flat, with 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

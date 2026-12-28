@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-09-three-shapes-one-line from figs/T6/t6-09-three-shapes-one-line.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-three-shapes-one-line", "source": "figs/T6/t6-09-three-shapes-one-line.py", "function": "way", "labels": [], "sha256": "26e25486b9cf69d7f54ccb598f5510ec677958d5864df557550b74955bf73f8c", "kind": "graph", "alt": "Two graphs with powers of ten on both axes. On the left the working share of a slab, a rod and a sphere against the half thickness or the radius, in reaches: three separate curves, the slab lowest and the sphere highest. On the right the same against the volume divided by the outer surface: the three curves lie nearly on one line."}</metadata>
+<!-- figure t6-09-three-shapes-one-line from figs/T6/t6-09-three-shapes-one-line.py, function way; fig:pel-three-shapes-one-line -->
+<metadata id="m3-figure">{"name": "t6-09-three-shapes-one-line", "source": "figs/T6/t6-09-three-shapes-one-line.py", "function": "way", "labels": ["fig:pel-three-shapes-one-line"], "sha256": "26e25486b9cf69d7f54ccb598f5510ec677958d5864df557550b74955bf73f8c", "kind": "graph", "alt": "Two graphs with powers of ten on both axes. On the left the working share of a slab, a rod and a sphere against the half thickness or the radius, in reaches: three separate curves, the slab lowest and the sphere highest. On the right the same against the volume divided by the outer surface: the three curves lie nearly on one line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

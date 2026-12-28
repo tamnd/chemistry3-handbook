@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-09-profile-slide from figs/T6/t6-09-profile-slide.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-profile-slide", "source": "figs/T6/t6-09-profile-slide.py", "function": "way", "labels": [], "sha256": "4c2ffcb104c18cefb554408830177b804f414d218b5b57665168bd217ae7aea3", "kind": "graph", "alt": "A graph of the level of A in half a slab, from the middle to the open side, for the modulus 2. The curve starts at 0.27 in the middle and rises to 1 at the open side. The area below the curve is shaded and has 48 percent of the whole box. Beside it the slab itself, dark at the open side and pale in the middle."}</metadata>
+<!-- figure t6-09-profile-slide from figs/T6/t6-09-profile-slide.py, function way; fig:pel-profile-slide -->
+<metadata id="m3-figure">{"name": "t6-09-profile-slide", "source": "figs/T6/t6-09-profile-slide.py", "function": "way", "labels": ["fig:pel-profile-slide"], "sha256": "4c2ffcb104c18cefb554408830177b804f414d218b5b57665168bd217ae7aea3", "kind": "graph", "alt": "A graph of the level of A in half a slab, from the middle to the open side, for the modulus 2. The curve starts at 0.27 in the middle and rises to 1 at the open side. The area below the curve is shaded and has 48 percent of the whole box. Beside it the slab itself, dark at the open side and pale in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

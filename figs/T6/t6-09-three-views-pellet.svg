@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-09-three-views-pellet from figs/T6/t6-09-three-views-pellet.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-three-views-pellet", "source": "figs/T6/t6-09-three-views-pellet.py", "function": "way", "labels": [], "sha256": "8877fd33785af7c22de8bf78aeb6661ddbdc85a67249af432fb01d5f1a943edb", "kind": "three-views", "alt": "Three views of a bead of catalyst. What you see: a round bead of 4 millimetres above a scale. What the molecules do: in a pore from the outside to the middle, violet A stands near the mouth and turns to ringed B at the walls, and no A comes to the middle. What the symbols say: the curve of A falls from the surface to the middle, and the working share is tanh phi over phi."}</metadata>
+<!-- figure t6-09-three-views-pellet from figs/T6/t6-09-three-views-pellet.py, function way; fig:pel-three-views-pellet -->
+<metadata id="m3-figure">{"name": "t6-09-three-views-pellet", "source": "figs/T6/t6-09-three-views-pellet.py", "function": "way", "labels": ["fig:pel-three-views-pellet"], "sha256": "8877fd33785af7c22de8bf78aeb6661ddbdc85a67249af432fb01d5f1a943edb", "kind": "three-views", "alt": "Three views of a bead of catalyst. What you see: a round bead of 4 millimetres above a scale. What the molecules do: in a pore from the outside to the middle, violet A stands near the mouth and turns to ringed B at the walls, and no A comes to the middle. What the symbols say: the curve of A falls from the surface to the middle, and the working share is tanh phi over phi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

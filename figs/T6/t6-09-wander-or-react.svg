@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t6-09-wander-or-react from figs/T6/t6-09-wander-or-react.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-wander-or-react", "source": "figs/T6/t6-09-wander-or-react.py", "function": "way", "labels": [], "sha256": "3377a85150a5ed1e5b8f39d70900ba073e518bf84052b0ffb0eaf77243400b9d", "kind": "particles", "alt": "A pore, drawn as ten lanes, one for each of ten walkers. The open end is at the left and the closed end at the right. Each lane has a zigzag line for the way of one walker. Some come out again at the left, the others turn to a ringed B at some place, and no walker comes near the closed end."}</metadata>
+<!-- figure t6-09-wander-or-react from figs/T6/t6-09-wander-or-react.py, function way; fig:pel-wander-or-react -->
+<metadata id="m3-figure">{"name": "t6-09-wander-or-react", "source": "figs/T6/t6-09-wander-or-react.py", "function": "way", "labels": ["fig:pel-wander-or-react"], "sha256": "3377a85150a5ed1e5b8f39d70900ba073e518bf84052b0ffb0eaf77243400b9d", "kind": "particles", "alt": "A pore, drawn as ten lanes, one for each of ten walkers. The open end is at the left and the closed end at the right. Each lane has a zigzag line for the way of one walker. Some come out again at the left, the others turn to a ringed B at some place, and no walker comes near the closed end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

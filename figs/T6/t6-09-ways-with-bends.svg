@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
-<!-- figure t6-09-ways-with-bends from figs/T6/t6-09-ways-with-bends.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-ways-with-bends", "source": "figs/T6/t6-09-ways-with-bends.py", "function": "way", "labels": [], "sha256": "cc192a8a3c7683281786a6d48d0af211bbd8f809fe61d37391de031df2dbc364", "kind": "particles", "alt": "Two pieces of solid of the same thickness. The left one has a straight pore from the left side to the right side. The right one has a pore with four bends, one narrow place and a dead end. The way through it is twice as long. Molecules stand in both pores."}</metadata>
+<!-- figure t6-09-ways-with-bends from figs/T6/t6-09-ways-with-bends.py, function way; fig:pel-ways-with-bends -->
+<metadata id="m3-figure">{"name": "t6-09-ways-with-bends", "source": "figs/T6/t6-09-ways-with-bends.py", "function": "way", "labels": ["fig:pel-ways-with-bends"], "sha256": "cc192a8a3c7683281786a6d48d0af211bbd8f809fe61d37391de031df2dbc364", "kind": "particles", "alt": "Two pieces of solid of the same thickness. The left one has a straight pore from the left side to the right side. The right one has a pore with four bends, one narrow place and a dead end. The way through it is twice as long. Molecules stand in both pores."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

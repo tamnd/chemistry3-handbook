@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t6-09-problem-a-ring from figs/T6/t6-09-problem-a-ring.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-problem-a-ring", "source": "figs/T6/t6-09-problem-a-ring.py", "function": "way", "labels": [], "sha256": "a80e1ee7892aa634174f446c1b3c1a9e2140a96136b41e0ecbd2025da80b67ab", "kind": "drawing", "alt": "Two bodies of the same mass. On the left a full bead, 4 millimetres wide. On the right a ring that stands: 4 millimetres wide, with a hole of 2 millimetres, 3.6 millimetres high."}</metadata>
+<!-- figure t6-09-problem-a-ring from figs/T6/t6-09-problem-a-ring.py, function way; fig:pel-problem-a-ring -->
+<metadata id="m3-figure">{"name": "t6-09-problem-a-ring", "source": "figs/T6/t6-09-problem-a-ring.py", "function": "way", "labels": ["fig:pel-problem-a-ring"], "sha256": "a80e1ee7892aa634174f446c1b3c1a9e2140a96136b41e0ecbd2025da80b67ab", "kind": "drawing", "alt": "Two bodies of the same mass. On the left a full bead, 4 millimetres wide. On the right a ring that stands: 4 millimetres wide, with a hole of 2 millimetres, 3.6 millimetres high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

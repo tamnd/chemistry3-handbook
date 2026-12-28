@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t6-09-opening-bead-and-field from figs/T6/t6-09-opening-bead-and-field.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-opening-bead-and-field", "source": "figs/T6/t6-09-opening-bead-and-field.py", "function": "way", "labels": [], "sha256": "84f273bca5649e6dd787e4ac831c923e359057de7bcdc5141b6e83d7a40cf09a", "kind": "drawing", "alt": "On the left a small bowl with beads, 36 grams, and beside it one bead of 4 millimetres. An arrow with the word unfolded goes to a football field seen from above, 105 by 68 metres."}</metadata>
+<!-- figure t6-09-opening-bead-and-field from figs/T6/t6-09-opening-bead-and-field.py, function way; fig:pel-opening-bead-and-field -->
+<metadata id="m3-figure">{"name": "t6-09-opening-bead-and-field", "source": "figs/T6/t6-09-opening-bead-and-field.py", "function": "way", "labels": ["fig:pel-opening-bead-and-field"], "sha256": "84f273bca5649e6dd787e4ac831c923e359057de7bcdc5141b6e83d7a40cf09a", "kind": "drawing", "alt": "On the left a small bowl with beads, 36 grams, and beside it one bead of 4 millimetres. An arrow with the word unfolded goes to a football field seen from above, 105 by 68 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

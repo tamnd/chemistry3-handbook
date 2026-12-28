@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t6-09-error-larger-bead from figs/T6/t6-09-error-larger-bead.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-error-larger-bead", "source": "figs/T6/t6-09-error-larger-bead.py", "function": "way", "labels": [], "sha256": "6c7d8a443a4b45619005ab5bdd92fab76f130afb242717f5dc2b39d034d613b5", "kind": "graph", "alt": "One bead of 1 millimetre is set to 1. Against the width from 1 to 4 millimetres the mass, dashed, rises to 64. The work of one bead rises only to 17. Beside it: 64 grams give 64 times the work only if the width stays the same."}</metadata>
+<!-- figure t6-09-error-larger-bead from figs/T6/t6-09-error-larger-bead.py, function way; fig:pel-error-larger-bead -->
+<metadata id="m3-figure">{"name": "t6-09-error-larger-bead", "source": "figs/T6/t6-09-error-larger-bead.py", "function": "way", "labels": ["fig:pel-error-larger-bead"], "sha256": "6c7d8a443a4b45619005ab5bdd92fab76f130afb242717f5dc2b39d034d613b5", "kind": "graph", "alt": "One bead of 1 millimetre is set to 1. Against the width from 1 to 4 millimetres the mass, dashed, rises to 64. The work of one bead rises only to 17. Beside it: 64 grams give 64 times the work only if the width stays the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

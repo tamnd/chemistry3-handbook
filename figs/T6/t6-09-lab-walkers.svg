@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-09-lab-walkers from figs/T6/t6-09-lab-walkers.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-lab-walkers", "source": "figs/T6/t6-09-lab-walkers.py", "function": "way", "labels": [], "sha256": "4da330fb36c29cacec3f094c4575e9fab7857ae46cb831249f9b6cb2c20595c2", "kind": "drawing", "alt": "A track with four cells in a row. The left end is open, with an arrow in and an arrow out, and the right end is a thick wall. A violet walker stands in the first cell. Tally marks for a reaction stand under the cells. Below: 1 it reacts, 2 or 3 one cell back, 4 or 5 one cell deeper, 6 it stays."}</metadata>
+<!-- figure t6-09-lab-walkers from figs/T6/t6-09-lab-walkers.py, function way; fig:pel-lab-walkers -->
+<metadata id="m3-figure">{"name": "t6-09-lab-walkers", "source": "figs/T6/t6-09-lab-walkers.py", "function": "way", "labels": ["fig:pel-lab-walkers"], "sha256": "4da330fb36c29cacec3f094c4575e9fab7857ae46cb831249f9b6cb2c20595c2", "kind": "drawing", "alt": "A track with four cells in a row. The left end is open, with an arrow in and an arrow out, and the right end is a thick wall. A violet walker stands in the first cell. Tally marks for a reaction stand under the cells. Below: 1 it reacts, 2 or 3 one cell back, 4 or 5 one cell deeper, 6 it stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

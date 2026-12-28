@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-09-check-smaller-pore from figs/T6/t6-09-check-smaller-pore.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-check-smaller-pore", "source": "figs/T6/t6-09-check-smaller-pore.py", "function": "way", "labels": [], "sha256": "61b77c58245ea6c3e03a0fbd0a33978c2881d5b9b0a7686d34f317eeb248cd2c", "kind": "drawing", "alt": "Two pieces of bead with the same volume of pores. On the left few wide pores of 10 nanometres, on the right many narrow ones of 2 nanometres. Below them a table for a gas. Walls in one gram: 200 and 1000 square metres. Coefficient in the bead: 3.4 and 0.77 times 10 to the minus 7 square metres for each second."}</metadata>
+<!-- figure t6-09-check-smaller-pore from figs/T6/t6-09-check-smaller-pore.py, function way; fig:pel-check-smaller-pore -->
+<metadata id="m3-figure">{"name": "t6-09-check-smaller-pore", "source": "figs/T6/t6-09-check-smaller-pore.py", "function": "way", "labels": ["fig:pel-check-smaller-pore"], "sha256": "61b77c58245ea6c3e03a0fbd0a33978c2881d5b9b0a7686d34f317eeb248cd2c", "kind": "drawing", "alt": "Two pieces of bead with the same volume of pores. On the left few wide pores of 10 nanometres, on the right many narrow ones of 2 nanometres. Below them a table for a gas. Walls in one gram: 200 and 1000 square metres. Coefficient in the bead: 3.4 and 0.77 times 10 to the minus 7 square metres for each second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

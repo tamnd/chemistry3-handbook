@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t6-09-effectiveness-log-log from figs/T6/t6-09-effectiveness-log-log.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-effectiveness-log-log", "source": "figs/T6/t6-09-effectiveness-log-log.py", "function": "way", "labels": [], "sha256": "1901e87b1a7d0fa3a88a59d37c545c0ed4a5b5e1c20247db99df47df916d5aae", "kind": "graph", "alt": "The effectiveness factor of a slab against the modulus, both axes with powers of ten. For small values the curve lies on 1. For large values it falls along the straight line 1 over phi. The two straight lines meet at the modulus 1, where the curve has 0.76. The regions are named all awake and only the outer part."}</metadata>
+<!-- figure t6-09-effectiveness-log-log from figs/T6/t6-09-effectiveness-log-log.py, function way; fig:pel-effectiveness-log-log -->
+<metadata id="m3-figure">{"name": "t6-09-effectiveness-log-log", "source": "figs/T6/t6-09-effectiveness-log-log.py", "function": "way", "labels": ["fig:pel-effectiveness-log-log"], "sha256": "1901e87b1a7d0fa3a88a59d37c545c0ed4a5b5e1c20247db99df47df916d5aae", "kind": "graph", "alt": "The effectiveness factor of a slab against the modulus, both axes with powers of ten. For small values the curve lies on 1. For large values it falls along the straight line 1 over phi. The two straight lines meet at the modulus 1, where the curve has 0.76. The regions are named all awake and only the outer part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

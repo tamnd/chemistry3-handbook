@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t6-09-forms-of-catalyst from figs/T6/t6-09-forms-of-catalyst.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-forms-of-catalyst", "source": "figs/T6/t6-09-forms-of-catalyst.py", "function": "way", "labels": [], "sha256": "c0eae7a5794c66165070755d7a6b267a37e19b3d8b92b13b158ffa6a2dc34b80", "kind": "drawing", "alt": "Four forms, each 4 millimetres wide. A full bead with L of 0.67 millimetres. A ring with a hole of 2 millimetres and L of 0.40. A wheel with seven holes of 0.8 millimetres and L of 0.26. A bead that is cut open: only a shell of 0.2 millimetres is dark and holds metal, and L is 0.18."}</metadata>
+<!-- figure t6-09-forms-of-catalyst from figs/T6/t6-09-forms-of-catalyst.py, function way; fig:pel-forms-of-catalyst -->
+<metadata id="m3-figure">{"name": "t6-09-forms-of-catalyst", "source": "figs/T6/t6-09-forms-of-catalyst.py", "function": "way", "labels": ["fig:pel-forms-of-catalyst"], "sha256": "c0eae7a5794c66165070755d7a6b267a37e19b3d8b92b13b158ffa6a2dc34b80", "kind": "drawing", "alt": "Four forms, each 4 millimetres wide. A full bead with L of 0.67 millimetres. A ring with a hole of 2 millimetres and L of 0.40. A wheel with seven holes of 0.8 millimetres and L of 0.26. A bead that is cut open: only a shell of 0.2 millimetres is dark and holds metal, and L is 0.18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

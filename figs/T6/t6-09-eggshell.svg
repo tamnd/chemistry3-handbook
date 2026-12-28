@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t6-09-eggshell from figs/T6/t6-09-eggshell.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-eggshell", "source": "figs/T6/t6-09-eggshell.py", "function": "way", "labels": [], "sha256": "968799444ae6b70ec4ad5c7a9a241113652595ba0861d1f0b99763c041e088b7", "kind": "graph", "alt": "On the left a cut through a bead of 4 millimetres with metal only in an outer shell of 0.2 millimetres. On the right a graph against the depth below the surface, from 0 to 400 micrometres. The metal reaches down to 200 micrometres, a pale box. The rate falls from its full value at the surface to a third at 32 micrometres and to nearly nothing at 150."}</metadata>
+<!-- figure t6-09-eggshell from figs/T6/t6-09-eggshell.py, function way; fig:pel-eggshell -->
+<metadata id="m3-figure">{"name": "t6-09-eggshell", "source": "figs/T6/t6-09-eggshell.py", "function": "way", "labels": ["fig:pel-eggshell"], "sha256": "968799444ae6b70ec4ad5c7a9a241113652595ba0861d1f0b99763c041e088b7", "kind": "graph", "alt": "On the left a cut through a bead of 4 millimetres with metal only in an outer shell of 0.2 millimetres. On the right a graph against the depth below the surface, from 0 to 400 micrometres. The metal reaches down to 200 micrometres, a pale box. The rate falls from its full value at the surface to a third at 32 micrometres and to nearly nothing at 150."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

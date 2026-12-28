@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t6-09-problem-low-energy from figs/T6/t6-09-problem-low-energy.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-problem-low-energy", "source": "figs/T6/t6-09-problem-low-energy.py", "function": "way", "labels": [], "sha256": "36f2fadc540c828daf0b54381c788b380bd569e09ef9c2be1b2cab3dfc391728", "kind": "graph", "alt": "The observed rate of one gram, with powers of ten, against 1000 over the temperature from 2.8 to 3.3. The pellets of the firm lie on a line with 39 kilojoules per mole. The same catalyst as fine powder lies on a steeper line with 78 kilojoules per mole, and it is higher everywhere."}</metadata>
+<!-- figure t6-09-problem-low-energy from figs/T6/t6-09-problem-low-energy.py, function way; fig:pel-problem-low-energy -->
+<metadata id="m3-figure">{"name": "t6-09-problem-low-energy", "source": "figs/T6/t6-09-problem-low-energy.py", "function": "way", "labels": ["fig:pel-problem-low-energy"], "sha256": "36f2fadc540c828daf0b54381c788b380bd569e09ef9c2be1b2cab3dfc391728", "kind": "graph", "alt": "The observed rate of one gram, with powers of ten, against 1000 over the temperature from 2.8 to 3.3. The pellets of the firm lie on a line with 39 kilojoules per mole. The same catalyst as fine powder lies on a steeper line with 78 kilojoules per mole, and it is higher everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

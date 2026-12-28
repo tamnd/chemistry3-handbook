@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-09-four-profiles from figs/T6/t6-09-four-profiles.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-four-profiles", "source": "figs/T6/t6-09-four-profiles.py", "function": "way", "labels": [], "sha256": "4959c5ff269e3c7b72202902b9dedd166ec4f8f0a55252b77ce8137d7bcbe123", "kind": "graph", "alt": "Four curves of the level of A in half a slab, from the middle to the open side, where all are 1. In the middle the curve for the modulus 0.5 has 0.89, for 1 it has 0.65, for 3 it has 0.10, and for 10 practically nothing. The last one rises only in the outer tenth or so."}</metadata>
+<!-- figure t6-09-four-profiles from figs/T6/t6-09-four-profiles.py, function way; fig:pel-four-profiles -->
+<metadata id="m3-figure">{"name": "t6-09-four-profiles", "source": "figs/T6/t6-09-four-profiles.py", "function": "way", "labels": ["fig:pel-four-profiles"], "sha256": "4959c5ff269e3c7b72202902b9dedd166ec4f8f0a55252b77ce8137d7bcbe123", "kind": "graph", "alt": "Four curves of the level of A in half a slab, from the middle to the open side, where all are 1. In the middle the curve for the modulus 0.5 has 0.89, for 1 it has 0.65, for 3 it has 0.10, and for 10 practically nothing. The last one rises only in the outer tenth or so."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

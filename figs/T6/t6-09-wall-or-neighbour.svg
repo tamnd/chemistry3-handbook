@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t6-09-wall-or-neighbour from figs/T6/t6-09-wall-or-neighbour.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-wall-or-neighbour", "source": "figs/T6/t6-09-wall-or-neighbour.py", "function": "way", "labels": [], "sha256": "0955dad3fb3a3468e03fb7e9878e66011e62e3d950751a99eea2ddeb20727501", "kind": "particles", "alt": "Two pores with a molecule and its zigzag road in each. In the wide pore, 1 micrometre, there are many molecules, and the road turns where it meets another molecule. In the narrow pore, 10 nanometres, there is hardly another molecule, and the road turns at the walls."}</metadata>
+<!-- figure t6-09-wall-or-neighbour from figs/T6/t6-09-wall-or-neighbour.py, function way; fig:pel-wall-or-neighbour -->
+<metadata id="m3-figure">{"name": "t6-09-wall-or-neighbour", "source": "figs/T6/t6-09-wall-or-neighbour.py", "function": "way", "labels": ["fig:pel-wall-or-neighbour"], "sha256": "0955dad3fb3a3468e03fb7e9878e66011e62e3d950751a99eea2ddeb20727501", "kind": "particles", "alt": "Two pores with a molecule and its zigzag road in each. In the wide pore, 1 micrometre, there are many molecules, and the road turns where it meets another molecule. In the narrow pore, 10 nanometres, there is hardly another molecule, and the road turns at the walls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

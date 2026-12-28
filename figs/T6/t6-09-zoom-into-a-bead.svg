@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t6-09-zoom-into-a-bead from figs/T6/t6-09-zoom-into-a-bead.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-zoom-into-a-bead", "source": "figs/T6/t6-09-zoom-into-a-bead.py", "function": "way", "labels": [], "sha256": "2d790d45dd7a392cb420e7ed977489bddeeeedd37143f716aa427157f9c1dfa8", "kind": "drawing", "alt": "Four round pictures in a row, each nearer than the one before. A bead, 4 millimetres wide. A piece of it with lumps and wide gaps, 10 micrometres. Tiny grains with narrow pores between them, 100 nanometres. One pore with crystals of metal on its walls and molecules in it, 10 nanometres."}</metadata>
+<!-- figure t6-09-zoom-into-a-bead from figs/T6/t6-09-zoom-into-a-bead.py, function way; fig:pel-zoom-into-a-bead -->
+<metadata id="m3-figure">{"name": "t6-09-zoom-into-a-bead", "source": "figs/T6/t6-09-zoom-into-a-bead.py", "function": "way", "labels": ["fig:pel-zoom-into-a-bead"], "sha256": "2d790d45dd7a392cb420e7ed977489bddeeeedd37143f716aa427157f9c1dfa8", "kind": "drawing", "alt": "Four round pictures in a row, each nearer than the one before. A bead, 4 millimetres wide. A piece of it with lumps and wide gaps, 10 micrometres. Tiny grains with narrow pores between them, 100 nanometres. One pore with crystals of metal on its walls and molecules in it, 10 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

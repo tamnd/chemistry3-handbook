@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-09-volume-over-surface from figs/T6/t6-09-volume-over-surface.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-volume-over-surface", "source": "figs/T6/t6-09-volume-over-surface.py", "function": "way", "labels": [], "sha256": "3049bf55b578234212b13ee08b69685516d887d4acf9f418d4f8af1857cb6902", "kind": "drawing", "alt": "Three bodies side by side, drawn at one scale, with the same volume over surface L. A slab whose half thickness is L, open at two sides. A long rod whose radius is 2 L. A sphere whose radius is 3 L."}</metadata>
+<!-- figure t6-09-volume-over-surface from figs/T6/t6-09-volume-over-surface.py, function way; fig:pel-volume-over-surface -->
+<metadata id="m3-figure">{"name": "t6-09-volume-over-surface", "source": "figs/T6/t6-09-volume-over-surface.py", "function": "way", "labels": ["fig:pel-volume-over-surface"], "sha256": "3049bf55b578234212b13ee08b69685516d887d4acf9f418d4f8af1857cb6902", "kind": "drawing", "alt": "Three bodies side by side, drawn at one scale, with the same volume over surface L. A slab whose half thickness is L, open at two sides. A long rod whose radius is 2 L. A sphere whose radius is 3 L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t6-09-size-against-pressure from figs/T6/t6-09-size-against-pressure.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-size-against-pressure", "source": "figs/T6/t6-09-size-against-pressure.py", "function": "way", "labels": [], "sha256": "2f26dff4dee3abc2230d64d2a15b82a6ebd2fa5470a19e71555624ff5143caa8", "kind": "drawing", "alt": "Two tubes with beads. On the left large beads with wide gaps: the fluid passes with a small push, and only the outer part of each bead works. On the right small beads with narrow gaps: nearly the whole of each bead works, and the fluid needs a strong push."}</metadata>
+<!-- figure t6-09-size-against-pressure from figs/T6/t6-09-size-against-pressure.py, function way; fig:pel-size-against-pressure -->
+<metadata id="m3-figure">{"name": "t6-09-size-against-pressure", "source": "figs/T6/t6-09-size-against-pressure.py", "function": "way", "labels": ["fig:pel-size-against-pressure"], "sha256": "2f26dff4dee3abc2230d64d2a15b82a6ebd2fa5470a19e71555624ff5143caa8", "kind": "drawing", "alt": "Two tubes with beads. On the left large beads with wide gaps: the fluid passes with a small push, and only the outer part of each bead works. On the right small beads with narrow gaps: nearly the whole of each bead works, and the fluid needs a strong push."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

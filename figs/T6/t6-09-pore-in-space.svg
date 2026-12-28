@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t6-09-pore-in-space from figs/T6/t6-09-pore-in-space.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-pore-in-space", "source": "figs/T6/t6-09-pore-in-space.py", "function": "way", "labels": [], "sha256": "8f401e637dfedb93f090fd0ed50a0a9a9c7a83ddc884c9d27e2eabc27d17fe29", "kind": "drawing", "alt": "A block of pores seen from an angle: seven layers of nine knots, joined by short pores along three directions. Many of the joins are missing, because these pores are closed. The shortest way from the left face to the right face is orange. It makes bends and has nine steps, and a straight way has six."}</metadata>
+<!-- figure t6-09-pore-in-space from figs/T6/t6-09-pore-in-space.py, function way; fig:pel-pore-in-space -->
+<metadata id="m3-figure">{"name": "t6-09-pore-in-space", "source": "figs/T6/t6-09-pore-in-space.py", "function": "way", "labels": ["fig:pel-pore-in-space"], "sha256": "8f401e637dfedb93f090fd0ed50a0a9a9c7a83ddc884c9d27e2eabc27d17fe29", "kind": "drawing", "alt": "A block of pores seen from an angle: seven layers of nine knots, joined by short pores along three directions. Many of the joins are missing, because these pores are closed. The shortest way from the left face to the right face is orange. It makes bends and has nine steps, and a straight way has six."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

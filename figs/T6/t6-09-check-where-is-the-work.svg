@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t6-09-check-where-is-the-work from figs/T6/t6-09-check-where-is-the-work.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-check-where-is-the-work", "source": "figs/T6/t6-09-check-where-is-the-work.py", "function": "way", "labels": [], "sha256": "7cd15a50b4e111fb19811f3ca097c679cf1ef93bfe4f23d50ced403f4d70aea0", "kind": "drawing", "alt": "On the left one bead of 4 millimetres, on the right the same mass as 64 grains of 1 millimetre. Below them a table. Outer surface: half a square centimetre and 2 square centimetres. Walls inside: 6.7 square metres in both. Work: 1 and 3.8."}</metadata>
+<!-- figure t6-09-check-where-is-the-work from figs/T6/t6-09-check-where-is-the-work.py, function way; fig:pel-check-where-is-the-work -->
+<metadata id="m3-figure">{"name": "t6-09-check-where-is-the-work", "source": "figs/T6/t6-09-check-where-is-the-work.py", "function": "way", "labels": ["fig:pel-check-where-is-the-work"], "sha256": "7cd15a50b4e111fb19811f3ca097c679cf1ef93bfe4f23d50ced403f4d70aea0", "kind": "drawing", "alt": "On the left one bead of 4 millimetres, on the right the same mass as 64 grains of 1 millimetre. Below them a table. Outer surface: half a square centimetre and 2 square centimetres. Walls inside: 6.7 square metres in both. Work: 1 and 3.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

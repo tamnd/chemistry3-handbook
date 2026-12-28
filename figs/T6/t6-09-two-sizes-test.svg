@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t6-09-two-sizes-test from figs/T6/t6-09-two-sizes-test.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-09-two-sizes-test", "source": "figs/T6/t6-09-two-sizes-test.py", "function": "way", "labels": [], "sha256": "7ba3cda77b2aa4502e83d7a7dd31f5b7d8156f1b2e0baeeaef574d57d0daace8", "kind": "graph", "alt": "Two pairs of bars, the rate for each gram, with the larger bead set to 1. First pair: 0.1 millimetres 1, 0.05 millimetres 1.11, the reaction is in charge. Second pair: 4 millimetres 1, 2 millimetres 1.97, the pores are in charge."}</metadata>
+<!-- figure t6-09-two-sizes-test from figs/T6/t6-09-two-sizes-test.py, function way; fig:pel-two-sizes-test -->
+<metadata id="m3-figure">{"name": "t6-09-two-sizes-test", "source": "figs/T6/t6-09-two-sizes-test.py", "function": "way", "labels": ["fig:pel-two-sizes-test"], "sha256": "7ba3cda77b2aa4502e83d7a7dd31f5b7d8156f1b2e0baeeaef574d57d0daace8", "kind": "graph", "alt": "Two pairs of bars, the rate for each gram, with the larger bead set to 1. First pair: 0.1 millimetres 1, 0.05 millimetres 1.11, the reaction is in charge. Second pair: 4 millimetres 1, 2 millimetres 1.97, the pores are in charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
