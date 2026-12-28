@@ -12,7 +12,7 @@ Phần lớn ánh sáng đi ngang một phân tử không hề chạm đến nó
 
 Năm 1928, C. V. Raman và K. S. Krishnan kể trong một bức thư ngắn về một loại ánh sáng mới [@raman1928]. Ánh sáng một màu đi vào một chất lỏng, và ở bên cạnh đi ra một chút ánh sáng có những màu khác [@wikipediaramanscattering2026]. Hai người ở Moskva, Landsberg và Mandelstam, tìm thấy đúng điều ấy trong cùng những tuần đó [@wikipediaramanscattering2026]. Raman nhận giải Nobel cho việc này năm 1930 [@nobelraman1930], và ánh sáng ấy mang tên ông.
 
-Chất khí loãng hơn chất lỏng nhiều, nên dấu vết của nó yếu hơn nhiều. Franco Rasetti thử việc này vào mùa đông sau đó, ở Pasadena, California. Đèn của ông là một đèn thuỷ ngân. Chúng tôi chỉ kể về cái đèn này, và không ai làm theo: ánh sáng tử ngoại của nó làm bỏng da và mắt [@wikipediagermicidal2026], còn hơi thuỷ ngân thì độc [@epamercuryhealth2026]. Ông cho ánh sáng của đèn chiếu vào một chất khí và đặt một tấm kính ảnh ở chỗ ánh sáng đi ra bên cạnh. Rồi ông đợi, hai ngày và hơn nữa [@rasetti1929].
+Chất khí loãng hơn chất lỏng nhiều, nên dấu vết của nó yếu hơn nhiều. Franco Rasetti thử việc này vào mùa đông sau đó, ở Pasadena, California. Đèn của ông là một đèn thuỷ ngân (mercury). Chúng tôi chỉ kể về cái đèn này, và không ai làm theo: ánh sáng tử ngoại của nó làm bỏng da và mắt [@wikipediagermicidal2026], còn hơi thuỷ ngân thì độc [@epamercuryhealth2026]. Ông cho ánh sáng của đèn chiếu vào một chất khí và đặt một tấm kính ảnh ở chỗ ánh sáng đi ra bên cạnh. Rồi ông đợi, hai ngày và hơn nữa [@rasetti1929].
 
 Sau thời gian ấy, tấm kính ảnh có các vạch của đèn, đen và dày. Và bên cạnh chúng có vài vạch mờ mà đèn không có.
 
