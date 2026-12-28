@@ -19,23 +19,23 @@ readout:
     unit: ""
     digits: 2
   - key: edge
-    label: {en: "Effect as large as the bar, from", vi: "Ảnh hưởng bằng nửa thanh, từ"}
+    label: {en: "Effect as large as the bar, from", vi: "Hiệu ứng lớn bằng nửa thanh, từ"}
     unit: "mSv"
     digits: 0
   - key: low
-    label: {en: "Dots under the line without a dose", vi: "Số điểm nằm dưới đường không có liều"}
+    label: {en: "Dots under the line without a dose", vi: "Số điểm dưới đường của trường hợp không có liều"}
     unit: ""
     digits: 0
 say:
   none:
     en: "Everything is grey. These groups are too small to show the rule, though the program has put it in."
-    vi: "Tất cả đều xám. Các nhóm này quá nhỏ để cho thấy quy luật, dù chương trình đã đặt nó vào."
+    vi: "Tất cả đều màu xám. Các nhóm này quá nhỏ để cho thấy quy tắc, dù chương trình đã đặt nó vào."
   part:
     en: "At the right the dots climb with the line. In the grey part chance is larger than the effect."
-    vi: "Ở bên phải, các điểm đi lên cùng đường thẳng. Trong phần xám, ngẫu nhiên lớn hơn ảnh hưởng."
+    vi: "Ở bên phải, các điểm leo lên cùng đường thẳng. Trong phần màu xám, sự ngẫu nhiên lớn hơn hiệu ứng."
   many:
     en: "More people, shorter bars. The grey part is narrow now, but it has not gone."
-    vi: "Nhiều người hơn thì thanh ngắn hơn. Phần xám đã hẹp lại, nhưng không mất đi."
+    vi: "Nhiều người hơn thì thanh ngắn hơn. Phần màu xám đã hẹp lại, nhưng không biến mất."
 # A second calculation: the variance of the number of cases, in Python.
 checks:
   - in: {people: 10, play: 1}

@@ -71,7 +71,7 @@ Look at what stands between the becquerel and the gray: a time, an energy and a 
 *Given.* In an adult of 70 kg about 4400 nuclei of potassium-40 decay in each second (@sec:dec-you). *How large is the dose in one year?*
 
 *The energy that stays.* In 89.3 percent of the decays an electron flies out, with 0.560 MeV on average. It stays in the body. In 10.7 percent a gamma ray of 1.461 MeV comes [@iaealivechart2026]. Some of these rays leave the body. We guess that half of their energy stays:
-$$ q = 0.893\times0.560 + 0.107\times\frac{1.461}{2} = \qty{0.58}{MeV} = \qty{9.3e-14}{J} $$
+$$ q = \qty{0.893}{}\times\qty{0.560}{} + \qty{0.107}{}\times\frac{\qty{1.461}{}}{2} = \qty{0.58}{MeV} = \qty{9.3e-14}{J} $$
 
 *The dose.* A year has $\qty{3.16e7}{s}$. So
 $$ D = \frac{\qty{4400}{s^{-1}}\times\qty{3.16e7}{s}\times\qty{9.3e-14}{J}}{\qty{70}{kg}} = \qty{1.8e-4}{J/kg} = \qty{0.18}{mGy} $$
