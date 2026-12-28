@@ -58,4 +58,4 @@ Look back at what you have. A machine of RNA holds two ends side by side, and th
 
 Nobody in this machine knows what a protein is. No part of it can tell alanine from glycine. *And still the text of a gene becomes a protein with the right order, 20 words in a second.*
 
-Many medicines against bacteria act on their ribosomes, because these are built a little differently from ours [@wikipediaribosome2026]. Which substances do this, and how they sit in the machine, is a matter for Volume B10.
+Many medicines against bacteria act on their ribosomes, because these are built a little differently from ours [@wikipediaribosome2026]. Which substances do this, and how they sit in the machine, is a matter for Volume B25.

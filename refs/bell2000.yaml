@@ -10,4 +10,5 @@ doi: 10.1038/73317
 open: false
 note: "Only the abstract was read."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/10: "What is in the crystal: a protein with two chains, a symmetric piece of DNA and a small molecule that makes it hold."

@@ -31,19 +31,19 @@ What happened in India? In April 1901 a report of a commission is in the newspap
 ::: example ex:dye-land-lost (Land and trade do not fall together)
 *The land.* In the five years 1893 to 1898 India had 1,406,000 acres of indigo in the mean. In 1900 it had 964,000.
 
-$$1 - \frac{964{,}000}{1{,}406{,}000} = 0.31$$
+$$1 - \frac{\qty{964000}{}}{\qty{1406000}{}} = \qty{0.31}{}$$
 
 The land fell by 31 percent.
 
 *The trade.* In 1895-96 the country exported 187,000 hundredweight, and in 1899-1900 111,000.
 
-$$1 - \frac{111{,}000}{187{,}000} = 0.41$$
+$$1 - \frac{\qty{111000}{}}{\qty{187000}{}} = \qty{0.41}{}$$
 
 The exports fell by 41 percent. Why not by the same?
 
 *The third number.* A crop is land times yield. The official tables of India print land and crop for each year [@indiacrops1913]. From 1895-96 to 1899-1900 the land fell to 0.726 of what it had been. In the first year an acre gave 15.1 lb of dye, and in the last year 12.2 lb, so the yield fell to 0.807.
 
-$$0.726 \times 0.807 = 0.586$$
+$$\qty{0.726}{} \times \qty{0.807}{} = \qty{0.586}{}$$
 
 This is a fall of 41 percent. The seasons were bad, and the report says so.
 
@@ -63,7 +63,7 @@ You could have looked it up in a much shorter way. An encyclopedia says that in 
 ::: example ex:dye-two-sources (Seven thousand or one million?)
 *Make the units equal.* One acre is 0.004047 km². So the 1,406,000 acres of the commission are
 
-$$1{,}406{,}000 \times 0.004047 = 5690 \text{ km}^2.$$
+$$\qty{1406000}{} \times \qty{0.004047}{} = 5690 \text{ km}^2.$$
 
 The encyclopedia has 7000. This is 1.23 times as much. Is one of them wrong?
 

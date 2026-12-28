@@ -1,0 +1,13 @@
+key: jiang2023
+type: "article"
+authors: ["Victoria S. Jiang", "Antonia M. Calafat", "Paige L. Williams", "Jorge E. Chavarro", "Jennifer B. Ford", "Irene Souter", "Russ Hauser", "Lidia Mínguez-Alarcón"]
+title: "Temporal trends in urinary concentrations of phenols, phthalate metabolites and phthalate replacements between 2000 and 2017 in Boston, MA"
+journal: "Science of the Total Environment"
+volume: 898
+pages: "165353"
+year: 2023
+doi: "10.1016/j.scitotenv.2023.165353"
+open: false
+note: "The abstract was read. 6483 samples of 996 men and 819 women at a clinic in Boston, 2000 to 2017."
+uses:
+  T3/12: "One bridged molecule falls by 6.3 percent a year, two others rise."

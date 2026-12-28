@@ -1,0 +1,46 @@
+# T4, chapter 11. The three xylenes. The places of the atoms are those of structures/1-2-xylene, 1-3-xylene and 1-4-xylene.
+# The still picture is figs/T4/t4-11-three-xylenes.py. Boiling and melting points: linstrom2026.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, in degrees", vi: "Xoay ngang, tính bằng độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, in degrees", vi: "Nghiêng, tính bằng độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -35
+  - key: which
+    label: {en: "Molecule, from the left", vi: "Phân tử thứ mấy, tính từ trái"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+readout:
+  - key: boil
+    label: {en: "It boils at, in °C", vi: "Sôi ở, tính bằng °C"}
+    digits: 1
+  - key: melt
+    label: {en: "It melts at, in °C", vi: "Nóng chảy ở, tính bằng °C"}
+    digits: 1
+say:
+  ortho:
+    en: "The two methyl groups are neighbours. The molecule is short and broad."
+    vi: "Hai nhóm metyl đứng cạnh nhau. Phân tử ngắn và bè."
+  meta:
+    en: "The two methyl groups are one apart. The molecule is bent, and it melts lowest."
+    vi: "Hai nhóm metyl cách nhau một đỉnh. Phân tử bị gập, và nóng chảy ở nhiệt độ thấp nhất."
+  para:
+    en: "The two methyl groups stand opposite. The molecule is straight and slim, and it melts highest."
+    vi: "Hai nhóm metyl đứng đối diện nhau. Phân tử thẳng và thon, và nóng chảy ở nhiệt độ cao nhất."
+checks:
+  - in: {turn: 0, tilt: -35, which: 1}
+    out: {boil: 143.9, melt: -25.4, say: ortho}
+  - in: {turn: 0, tilt: -35, which: 2}
+    out: {boil: 139.2, melt: -48, say: meta}
+  - in: {turn: 90, tilt: 90, which: 3}
+    out: {boil: 138.3, melt: 13.2, say: para}

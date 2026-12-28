@@ -1,0 +1,4 @@
+"temperature / K": "nhiệt độ / K"
+"sum $q$": "tổng $q$"
+"both doors open": "cả hai cửa mở"
+"The sum q against the temperature from 0 to 1000 K for two states with a gap of 1 kJ/mol. It starts at one, stays flat for a short way, climbs fast near 50 to 100 K, and bends towards two, which is a dashed line. Five points show 1.09, 1.30, 1.55, 1.67 and 1.89.": "Tổng q theo nhiệt độ từ 0 đến 1000 K cho hai trạng thái cách nhau 1 kJ/mol. Đường cong bắt đầu ở một, nằm ngang một đoạn ngắn, tăng nhanh ở khoảng 50 đến 100 K, và uốn về hai, là một đường đứt. Năm điểm cho 1,09; 1,30; 1,55; 1,67 và 1,89."

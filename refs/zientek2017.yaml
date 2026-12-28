@@ -1,0 +1,12 @@
+key: zientek2017
+type: report
+authors: [Michael L. Zientek, Patricia J. Loferski, Heather L. Parks, Ruth F. Schulte, Robert R. Seal II]
+title: "Platinum-Group Elements, Chapter N of Critical Mineral Resources of the United States"
+publisher: U.S. Geological Survey, Professional Paper 1802
+year: 2017
+url: https://pubs.usgs.gov/pp/1802/n/pp1802n.pdf
+accessed: 2026-12-28
+open: true
+note: "The page on grades was read: about 5 grams of platinum-group elements and gold in one tonne of ore of the UG2 layer in South Africa, 4 to 6 in the Merensky Reef, and about 15 grams of palladium and platinum in the reef in Montana."
+uses:
+  T3/05: "Five grams of precious metals in a tonne of rock."

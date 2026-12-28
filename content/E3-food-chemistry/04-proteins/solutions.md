@@ -206,7 +206,7 @@ The temperatures are 333.15 and 343.15 K, and $1/T_1 - 1/T_2 = 8.75 \times 10^{-
 
 *The meeting point.* At 75 °C the ratio of the times is $360/50 = 7.2$. The difference of the two hurdles is 79 kJ/mol. The lines meet where $\ln 7.2 = (79\,000/8.314) \times (1/348.15 - 1/T)$, so $1/T = 2.665 \times 10^{-3}$ and $T = 375$ K, or 102 °C.
 
-*Is it worth anything?* Little. The rates were measured where an egg sets in minutes to hours. At 102 °C both times are far below a second, and nobody can heat an egg white that fast. The answer says one useful thing: at every temperature in a kitchen the yolk is the faster one.
+*Is it worth anything?* Little. The rates were measured where an egg sets in minutes to hours. At 102 °C both times are far below a second, and nobody can heat an egg white that fast. The answer says one useful thing: at every temperature that boiling water can give, the yolk is the faster one.
 :::
 
 ::: hint exr:egg-find-the-gel-point

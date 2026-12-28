@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t4-06-why-not-water from figs/T4/t4-06-why-not-water.py, function way; fig:cnt-why-not-water -->
-<metadata id="m3-figure">{"name": "t4-06-why-not-water", "source": "figs/T4/t4-06-why-not-water.py", "function": "way", "labels": ["fig:cnt-why-not-water"], "sha256": "22d8047c2ac1c7c50ddefb314e8adc06b78096c9fe9cfd47ae6ed37a23a64877", "kind": "particles", "alt": "Two vessels. On the left, marked with a cross, water with many water molecules in the gas above it. Sulfur trioxide meets them in the gas, small drops of fog form, and the fog leaves at the top. On the right, marked with a hook, strong acid with no water vapour above it. The sulfur trioxide goes straight into the liquid."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-why-not-water", "source": "figs/T4/t4-06-why-not-water.py", "function": "way", "labels": ["fig:cnt-why-not-water"], "sha256": "8f2a9f57c4c3a33f08748cbdb8cf7759528254e88a7d88041fced02de7bd5834", "kind": "particles", "alt": "Two vessels. On the left, marked with a cross, water with many water molecules in the gas above it. Sulfur trioxide meets them in the gas, small drops of fog form, and the fog leaves at the top. On the right, marked with a hook, strong acid with no water vapour above it. The sulfur trioxide goes straight into the liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

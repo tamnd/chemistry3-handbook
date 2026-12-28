@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.84pt" height="140.47pt" viewBox="0 0 363.84 140.47">
 <!-- figure t4-03-who-uses-hydrogen from figs/T4/t4-03-who-uses-hydrogen.py, function way; fig:rfm-who-uses -->
-<metadata id="m3-figure">{"name": "t4-03-who-uses-hydrogen", "source": "figs/T4/t4-03-who-uses-hydrogen.py", "function": "way", "labels": ["fig:rfm-who-uses"], "sha256": "405af320ce4e16d6a90dcc86c758ce70681a2b5c78ddc6185d25ce7b45334679", "kind": "graph", "alt": "Bars for the use of 94 million tonnes of hydrogen in 2021: refineries 40, ammonia 34, methanol 15, and iron from ore 5 million tonnes. In percent these are 43, 36, 16 and 5."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-who-uses-hydrogen", "source": "figs/T4/t4-03-who-uses-hydrogen.py", "function": "way", "labels": ["fig:rfm-who-uses"], "sha256": "84077b5ebb0d2080622f52c4f6ae414a988a48f4a93d2fae0e1f9eec00ae732b", "kind": "graph", "alt": "Bars for the use of 94 million tonnes of hydrogen in 2021: refineries 40, ammonia 34, methanol 15, and iron from ore 5 million tonnes. In percent these are 43, 36, 16 and 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

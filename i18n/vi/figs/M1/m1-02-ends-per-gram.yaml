@@ -1,0 +1,6 @@
+"A graph of the ends in one gram, in millimoles, against the molar mass from 0 to 240,000 grams per mole. The curve falls steeply: 0.175 at 5700, five points above 0.06 on the left, and 0.0044 at 225,000, close to zero.": "Một đồ thị của số đầu mạch trong một gam, tính bằng milimol, theo khối lượng mol từ 0 đến 240 000 gam trên mol. Đường cong giảm dốc: 0,175 ở 5700, năm điểm nằm trên 0,06 ở bên trái, và 0,0044 ở 225 000, gần sát không."
+"molar mass in g/mol": "khối lượng mol, g/mol"
+"ends in 1 g, in mmol": "đầu mạch trong 1 g, mmol"
+"\\textbf{5700 g/mol: 0.175 mmol}": "\\textbf{5700 g/mol: 0,175 mmol}"
+"\\textbf{225,000 g/mol: 0.0044 mmol}": "\\textbf{225 000 g/mol: 0,0044 mmol}"
+"computed": "kết quả tính"

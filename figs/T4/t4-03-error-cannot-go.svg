@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t4-03-error-cannot-go from figs/T4/t4-03-error-cannot-go.py, function way; fig:rfm-error-cannot-go -->
-<metadata id="m3-figure">{"name": "t4-03-error-cannot-go", "source": "figs/T4/t4-03-error-cannot-go.py", "function": "way", "labels": ["fig:rfm-error-cannot-go"], "sha256": "ecfd82a5a7a445e4c8d6c9dc0b357bc45f86852ebf42d1d9cce2b301d60349e1", "kind": "graph", "alt": "A graph of the share of methane that reacts with steam at 1 bar against the temperature from 25 to 1000 degrees Celsius. A dashed flat line at zero shows the wrong idea: it does not go at 25 degrees, so it never goes. The true curve is zero up to about 200 degrees, reaches one half near 520 degrees and nearly one hundred percent at 800 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-error-cannot-go", "source": "figs/T4/t4-03-error-cannot-go.py", "function": "way", "labels": ["fig:rfm-error-cannot-go"], "sha256": "1cadf8cb1c370d29fb51d04d1172ee9611445d1650d3097206623390d7308711", "kind": "graph", "alt": "A graph of the share of methane that reacts with steam at 1 bar against the temperature from 25 to 1000 degrees Celsius. A dashed flat line at zero shows the wrong idea: it does not go at 25 degrees, so it never goes. The true curve is zero up to about 200 degrees, reaches one half near 520 degrees and nearly one hundred percent at 800 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

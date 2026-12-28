@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure t4-08-problem-two-whites from figs/T4/t4-08-problem-two-whites.py, function f; fig:ore-two-whites -->
-<metadata id="m3-figure">{"name": "t4-08-problem-two-whites", "source": "figs/T4/t4-08-problem-two-whites.py", "function": "f", "labels": ["fig:ore-two-whites"], "sha256": "8592a8a0f600a3124bc922d200610f4f2351c15c4f0176ee0afcc8415647e3b1", "kind": "graph", "alt": "Thickness of the coat from 0 to 400 micrometres to the right, share of the light that comes back upwards from 0 to 100 percent. The curve of paint A climbs fast: 83 percent at 50 micrometres, 90 at 90. That of paint B climbs slowly: 58 percent at 50, 90 at 320. A dashed line stands at 90 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-problem-two-whites", "source": "figs/T4/t4-08-problem-two-whites.py", "function": "f", "labels": ["fig:ore-two-whites"], "sha256": "7d2609978309639501b689724dd6654e163ed41a1e1749abb89231b01b08f61a", "kind": "graph", "alt": "Thickness of the coat from 0 to 400 micrometres to the right, share of the light that comes back upwards from 0 to 100 percent. The curve of paint A climbs fast: 83 percent at 50 micrometres, 90 at 90. That of paint B climbs slowly: 58 percent at 50, 90 at 320. A dashed line stands at 90 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

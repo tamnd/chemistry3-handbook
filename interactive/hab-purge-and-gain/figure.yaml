@@ -1,0 +1,58 @@
+# T4, chapter 4. A loop with a purge: what the plant gains and what the loop has to carry. The still picture is figs/T4/t4-04-purge-and-gain.py.
+inputs:
+  - key: purge
+    label: {en: "Purge, percent of the gas that did not react", vi: "Dòng xả, phần trăm của lượng khí chưa phản ứng"}
+    unit: "%"
+    min: 0
+    max: 10
+    step: 0.5
+    start: 2
+  - key: once
+    label: {en: "Reacts in one pass, percent", vi: "Phản ứng trong một lượt, phần trăm"}
+    unit: "%"
+    min: 5
+    max: 40
+    step: 1
+    start: 15
+readout:
+  - key: share
+    label: {en: "Becomes ammonia in the end, percent", vi: "Cuối cùng thành ammonia, phần trăm"}
+    digits: 1
+  - key: flow
+    label: {en: "Flow into the converter, times the fresh gas", vi: "Dòng vào tháp, so với khí mới"}
+    digits: 2
+  - key: lost
+    label: {en: "Leaves with the purge, percent", vi: "Đi mất theo dòng xả, phần trăm"}
+    digits: 1
+say:
+  shut:
+    en: "Nothing is lost on paper. In a real loop argon and methane would pile up round after round, so this place is closed to a plant."
+    vi: "Trên giấy không mất gì. Trong vòng thật, argon và methane sẽ tích tụ sau mỗi vòng, nên nhà máy không thể chạy ở đây."
+  small:
+    en: "A small purge. Most of the gas becomes ammonia, and the loop carries several times the fresh gas."
+    vi: "Dòng xả nhỏ. Phần lớn khí thành ammonia, và vòng mang lượng khí gấp nhiều lần khí mới."
+  big:
+    en: "A big purge. The loop gets lighter, and much costly hydrogen leaves it."
+    vi: "Dòng xả lớn. Vòng nhẹ hơn, nhưng nhiều hydrogen đắt tiền đi mất."
+# From the Python program of the still pictures (_t4_04.py). By hand: 0.15/(1 - 0.85 x 0.98) = 0.15/0.167 = 0.898, and 1/0.167 = 5.99.
+checks:
+  - in: {purge: 2, once: 15}
+    out: {share: 89.82035928144, flow: 5.988023952096, lost: 10.17964071856, say: small}
+  - in: {purge: 0, once: 15}
+    out: {share: 100, flow: 6.666666666667, lost: 0, say: shut}
+  - in: {purge: 1, once: 15}
+    out: {share: 94.63722397476, flow: 6.309148264984, lost: 5.362776025237, say: small}
+  - in: {purge: 5, once: 15}
+    out: {share: 77.92207792208, flow: 5.194805194805, lost: 22.07792207792, say: big}
+  - in: {purge: 10, once: 15}
+    out: {share: 63.82978723404, flow: 4.255319148936, lost: 36.17021276596, say: big}
+  - in: {purge: 0, once: 5}
+    out: {share: 100, flow: 20, lost: 0, say: shut}
+  - in: {purge: 10, once: 5}
+    out: {share: 34.48275862069, flow: 6.896551724138, lost: 65.51724137931, say: big}
+  - in: {purge: 3, once: 40}
+    out: {share: 95.69377990431, flow: 2.392344497608, lost: 4.306220095694, say: small}
+  - in: {purge: 2, once: 20}
+    out: {share: 92.59259259259, flow: 4.62962962963, lost: 7.407407407407, say: small}
+  - in: {purge: 3.5, once: 30}
+    out: {share: 92.4499229584, flow: 3.081664098613, lost: 7.550077041602, say: big}

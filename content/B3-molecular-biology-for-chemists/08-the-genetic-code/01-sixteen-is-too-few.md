@@ -65,7 +65,7 @@ The text of our gene begins at ATG (@fig:tfp-gene-of-insulin). Its message is AU
 
 Go word by word through @fig:cdn-two-forms: AUG is Met, GCC is Ala, CUG is Leu, UGG is Trp, AUG is Met again, and CGC is Arg. With the signs of one letter this is M A L W M R.
 
-*Back.* The data base of proteins lists the 110 amino acids of this chain, and the list was not made from our table. It begins with MALWMR [@uniprotinsulinhuman2026]. A program read our whole text in the same way, and all 110 agree. The word after the last one is UAG, a stop word.
+*Back.* The data base of proteins lists the 110 amino acids of this chain, and it begins with MALWMR [@uniprotinsulinhuman2026]. A program read our whole text in the same way, and all 110 agree. For the first six this is a weak test, because the list has them from a gene, read with the same table. But 82 of the 110 were also found by taking the protein itself apart, without any gene, and these agree too. The word after the last one is UAG, a stop word.
 :::
 
 ::: check chk:cdn-read-three-words

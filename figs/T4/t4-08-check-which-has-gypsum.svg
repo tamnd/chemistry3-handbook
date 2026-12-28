@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure t4-08-check-which-has-gypsum from figs/T4/t4-08-check-which-has-gypsum.py, function f; fig:ore-check-bags -->
-<metadata id="m3-figure">{"name": "t4-08-check-which-has-gypsum", "source": "figs/T4/t4-08-check-which-has-gypsum.py", "function": "f", "labels": ["fig:ore-check-bags"], "sha256": "885105b148749e4c1b17556f89638e597e5dba38e53a0c792d78c54897383c09", "kind": "drawing", "alt": "Two bags of 50 kg. The left one says 0-20-0, and sulfur 12. The right one says 0-45-0, and sulfur 0. Below, what the four numbers stand for: nitrogen, P2O5, K2O, sulfur."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-check-which-has-gypsum", "source": "figs/T4/t4-08-check-which-has-gypsum.py", "function": "f", "labels": ["fig:ore-check-bags"], "sha256": "a2763e8b6a2d65f60daeff00bb33229fc1503f3aad67c3829810ec3ca0ec3ce7", "kind": "drawing", "alt": "Two bags of 50 kg. The left one says 0-20-0, and sulfur 12. The right one says 0-45-0, and sulfur 0. Below, what the four numbers stand for: nitrogen, P2O5, K2O, sulfur."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

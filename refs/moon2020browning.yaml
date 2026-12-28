@@ -1,0 +1,16 @@
+key: moon2020browning
+type: article
+authors: [Kyoung Mi Moon, Eun-Bin Kwon, Bonggi Lee, Choon Young Kim]
+title: "Recent Trends in Controlling the Enzymatic Browning of Fruit and Vegetable Products"
+journal: "Molecules"
+volume: "25"
+number: "12"
+year: 2020
+pages: "2754"
+doi: "10.3390/molecules25122754"
+url: "https://doi.org/10.3390/molecules25122754"
+accessed: 2026-12-28
+open: true
+note: "Sections on the enzyme, on heat, acids, reducing agents and the loss of oxygen were read: best pH 5 to 7, hardly any activity below pH 3, vitamin C is used up and then the browning goes on, sulfite no longer allowed on raw fruit and vegetables in the United States since 1986."
+uses:
+  E3/06: "The four ways to slow the browning."

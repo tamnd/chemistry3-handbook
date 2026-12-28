@@ -57,7 +57,7 @@ The share is 0.567 (@ex:btl-chlorine-in-pvc), so 1.00 kg holds 567 g of chlorine
 
 ::: solution exr:btl-chains-in-a-bag
 A chain has $100{,}000/28.05 = 3565$ units. The bag has
-$$ \frac{\qty{5.0}{g}}{\qty{100000}{g/mol}} \times \const[4]{N_A} = 3.0 \times 10^{19} $$
+$$ \frac{\qty{5.0}{g}}{\qty{100000}{g/mol}} \times \const[4]{N_A} = \qty{3.0e19}{} $$
 chains and $6.0 \times 10^{19}$ ends. When each chain is cut once, the mass stays as it was, but for the few atoms that close the new ends. There are twice as many chains, $6.0 \times 10^{19}$, and twice as many ends, $1.2 \times 10^{20}$. The scale sees nothing, and the bag gets weaker.
 :::
 
@@ -93,7 +93,7 @@ A right one that begins inside an ester group: cut the bond between $\ce{C=O}$ a
 
 ::: solution exr:btl-film-of-two
 One square centimetre of the film is enough, and the thicknesses can stand for the volumes. With 50 micrometres of polyethylene
-$$ \rho = \frac{12 \times 1.38 + 50 \times 0.92}{12 + 50} = \qty{1.009}{g/cm^3}, $$
+$$ \rho = \frac{12 \times \qty{1.38}{} + 50 \times \qty{0.92}{}}{12 + 50} = \qty{1.009}{g/cm^3}, $$
 and the film sinks. It floats when $12 \times 1.38 + 0.92\,x < 0.998\,(12 + x)$. So $0.078\,x > 4.58$, and $x$ must be more than 59 micrometres.
 
 The plant puts films with thin polyethylene to the heavy flakes and films with thick polyethylene to the light ones. Both times a wrong plastic comes along, and the bath cannot help it, because the two layers do not come apart.
@@ -101,7 +101,7 @@ The plant puts films with thin polyethylene to the heavy flakes and films with t
 
 ::: solution exr:btl-chalk-in-a-lid
 Let $w$ be the share of chalk by mass. One gram has the volume
-$$ \frac{w}{2.71} + \frac{1 - w}{0.90} = \frac{1}{0.998}. $$
+$$ \frac{w}{\qty{2.71}{}} + \frac{1 - w}{\qty{0.90}{}} = \frac{1}{\qty{0.998}{}}. $$
 So $1.1111 - 0.7421\,w = 1.0020$, and $w = 0.147$. With more than 15 percent of chalk by mass the lid sinks.
 
 By volume the share is $y$ with $2.71\,y + 0.90\,(1 - y) = 0.998$, so $y = 0.098/1.81 = 0.054$, about 5 percent. Chalk is three times as dense as the plastic. So a small room holds a large mass.
@@ -109,7 +109,7 @@ By volume the share is $y$ with $2.71\,y + 0.90\,(1 - y) = 0.998$, so $y = 0.098
 
 ::: solution exr:btl-end-to-end
 The bag has $\qty{5.0}{g}/\qty{28.05}{g/mol} = \qty{0.178}{mol}$ of units, $1.07 \times 10^{23}$ of them. Each is 0.255 nm long:
-$$ 1.07 \times 10^{23} \times \qty{2.55e-10}{m} = \qty{2.7e13}{m}. $$
+$$ \qty{1.07e23}{} \times \qty{2.55e-10}{m} = \qty{2.7e13}{m}. $$
 This is about 180 times the way to the Sun, and light needs $2.7 \times 10^{13}/(3.0 \times 10^{8}) = 9.1 \times 10^4$ seconds, 25 hours. The length of the single chains does not matter, because only the number of units counts. Whoever guessed the Moon was still 70,000 times too low.
 :::
 

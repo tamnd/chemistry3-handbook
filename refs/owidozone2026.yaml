@@ -1,0 +1,11 @@
+key: owidozone2026
+type: "web"
+title: "Consumption of ozone-depleting substances"
+publisher: "Our World in Data, from the UN Environment Programme (2023)"
+year: 2026
+url: "https://ourworldindata.org/grapher/ozone-depleting-substance-consumption"
+accessed: 2026-12-28
+open: true
+note: "Six groups of gases for the world and for countries, 1986 to 2021, in tonnes weighted by the harm to ozone. The table has no rows for 1987 and 1988."
+uses:
+  T3/12: "The use of the ozone gases, year by year."

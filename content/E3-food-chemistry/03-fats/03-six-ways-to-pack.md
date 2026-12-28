@@ -14,7 +14,7 @@ Two ways to stack one fork. On the left each half of the layer has straight and 
 
 Now fill a box with such forks. In the first way they point up and down in turns. Then a straight chain has bent neighbours, and there are gaps. In the second way all handles meet in the middle. Bent chains lie beside bent chains, and straight ones beside straight ones. Both kinds pack better. This costs something. Each molecule must find the right neighbour with the right end, and in a cold, thick melt this takes time.
 
-How can anybody know it? X-rays tell. A crystal is a stack of layers (@def:brg-crystal), and the rule of Bragg turns an angle into the distance between them (@law:brg-bragg). With the usual X-rays of a copper tube, 0.154 nm, the peak of form IV stands at 1.96°, and this gives 4.5 nm. The peak of form V stands at 1.38° and gives 6.4 nm [@stobbs2025].
+How can anybody know it? X-rays tell. A crystal is a stack of layers (@def:brg-crystal), and the rule of Bragg turns an angle into the distance between them (@law:brg-bragg). With the usual X-rays of a copper tube, 0.154 nm, the peak of form IV stands at 1.96°, and this gives 4.5 nm. (These angles are $2\theta$, twice the angle in the rule.) The peak of form V stands at 1.38° and gives 6.4 nm [@stobbs2025].
 
 A chain with 18 carbon atoms is about 2.2 nm long when it is straight. We computed this from 17 bonds, each of which adds 0.127 nm. So 4.5 nm is two chains, and 6.4 nm is three chains, a little tilted. A ruler for molecules is enough to tell two solids apart.
 
@@ -52,7 +52,7 @@ Look at real numbers. A group in Belgium melted cocoa butter and cooled it in tw
 | heat to melt 1 g, in J | 96.1 | 147.6 |
 | the last crystal melts at, in °C | 28.8 | 39.1 |
 
-Table: The same cocoa butter after two histories [@declerck2021].
+Table: The same cocoa butter after two histories [@declerck2021]. The last line is higher than the melting points of the figure, because it waits for the *last* crystal (@sec:snp-data-lab).
 
 It takes half as much heat again to pull the β crystals apart. This is the price of the closer packing, and it was paid out as heat when they formed. It is also what you feel. A piece of 10 g with 3 g of cocoa butter takes about 420 J from your mouth when it melts, with 140 J for each gram. That would cool 100 g of water by one degree. Good chocolate feels cool on the tongue.
 
@@ -63,7 +63,7 @@ Of two forms, the one with the lower free energy is the *more stable* one. The o
 If β is the most stable, why does the melt not make it at once? You have seen the answer with bread. For a new crystal a few molecules must first come together in the right order, and such a seed costs energy (@sec:sta-seed-and-walk). A seed of α costs little, for the chains need only stand side by side. A seed of β needs the right tilt and the right partner at each end.
 
 ::: figure fig:snp-stairs {fig=e3-03-stairs-of-stability width=1}
-The way from the melt to the best packing, drawn as an idea. The first hill is the lowest, so the melt goes down the stairs. Straight to β there is one high hill.
+The way from the melt to the best packing, drawn as an idea. The melt is far too cold here, at 0 °C. The first hill is the lowest, so the melt goes down the stairs. Straight to β there is one high hill.
 :::
 
 So the *first* form that comes is the one with the *lowest hill*, and it is not the one with the lowest energy. Wilhelm Ostwald saw this with many substances and made a rule of it in 1897 [@wikipediaostwaldsrule2026]. In a fat you can watch it. The group in Belgium cooled the melt to 0 °C, and the X-rays found only α. They warmed the solid to 25 °C and waited an hour. Now there was no α left, and they found β′ and β [@declerck2021].

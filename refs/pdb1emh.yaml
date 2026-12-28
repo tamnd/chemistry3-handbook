@@ -8,4 +8,5 @@ accessed: 2026-12-27
 open: true
 note: "The structure file of S. S. Parikh and others, 2000. We measured the distances around the letter in the pocket. Data files of the archive are free of copyright, CC0 1.0."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/05: "The letter that the enzyme turned out of the helix."
