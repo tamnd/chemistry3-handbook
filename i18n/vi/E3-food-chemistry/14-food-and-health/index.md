@@ -43,10 +43,10 @@ Học xong chương này, bạn có thể:
 1. Người ta viết một nguy cơ là "3 trong 100 người trong mười năm". Câu này có ba phần nào?
 2. Hai nhóm, mỗi nhóm mười hạt giống, nhận hai loại nước. Nhóm này có 7 hạt nảy mầm, nhóm kia có 5. Có người tính được giá trị $p$ là 0,65. Con số này nói gì?
 3. Trong một bảng hai hàng hai cột có 40 người bị cảm trong 200 người, và 10 trong 100 người. Ở nhóm nào cảm hay gặp hơn?
-4. Một chất chống oxy hoá chấm dứt một dây chuyền trong một chai dầu. Nó đưa một hydrogen cho phân tử nào?
+4. Một chất chống oxi hoá chấm dứt một dây chuyền trong một chai dầu. Nó đưa một hydrogen cho phân tử nào?
 5. Một đồng xu rơi ra mặt ngửa với xác suất 0,5. Xác suất để bốn lần tung không có mặt ngửa nào là bao nhiêu?
 
-Đáp án như sau. Ở câu 1, đó là số ca bệnh, số người và khoảng thời gian (@def:jdg-risk). Ở câu 2, con số nói rằng một chênh lệch như thế hoặc lớn hơn xuất hiện trong 65 của 100 trường hợp, nếu loại nước không tạo ra khác biệt nào (@def:two-p-value). Ở câu 3, đó là nhóm thứ nhất, với 20 trong 100 so với 10 trong 100. Ở câu 4, đó là một gốc peroxyl, và @sec:oil-stick kể câu chuyện ấy. Ở câu 5, đó là $0{,}5^4 = 0{,}0625$. Câu 3 trở lại ở @sec:trl-coffee-town, và câu 5 ở @sec:trl-twenty-times.
+Đáp án như sau. Ở câu 1, đó là số ca bệnh, số người và khoảng thời gian (@def:jdg-risk). Ở câu 2, con số nói rằng một chênh lệch như thế hoặc lớn hơn xuất hiện ở 65 trong 100 trường hợp, nếu loại nước không tạo ra khác biệt nào (@def:two-p-value). Ở câu 3, đó là nhóm thứ nhất, với 20 trong 100 so với 10 trong 100. Ở câu 4, đó là một gốc peroxyl, và @sec:oil-stick kể câu chuyện ấy. Ở câu 5, đó là $0{,}5^4 = 0{,}0625$. Câu 3 trở lại ở @sec:trl-coffee-town, và câu 5 ở @sec:trl-twenty-times.
 
 > **Các từ của chương này.** *Nghiên cứu* là mọi cuộc xem xét có kế hoạch trên người, động vật hay tế bào. *Nhóm* là một tập hợp người được đếm chung. *Mắc bệnh* luôn có nghĩa là mắc một bệnh đã gọi tên, và trong các ví dụ tự nghĩ ra thì bệnh ấy không có tên. *Ca bệnh* là một người mắc bệnh ấy. *Nguy cơ* (rủi ro) là phần của nhóm mắc bệnh trong một khoảng thời gian đã định.
 

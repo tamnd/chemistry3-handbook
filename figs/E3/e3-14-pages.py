@@ -123,7 +123,7 @@ SIX = ("who?", "how many, how long?", "compared with what?", "how large?", "how 
 @figure("e3-14-six-on-one-page", size=(FULL, 3.1), aspect="auto", kind="drawing",
         alt="A table with the six questions and the answers for the trial with two diets. Who: 20 adults in a clinic. How many, how long: 20, two "
             "weeks for each diet. Compared with what: the same people with the other diet, a lot decided the order. How large: 508 plus or "
-            "minus 106 kilocalories a day. How measured: all that was eaten was weighed. Who paid, who again: look it up in the paper, "
+            "minus 106 kilocalories a day. How measured: the meals were handed out, so nobody had to remember. Who paid, who again: look it up in the paper, "
             "and wait for a second trial.")
 def six(c):
     page(c, FULL, 3.1)

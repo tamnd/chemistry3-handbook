@@ -102,7 +102,7 @@ Trước thử nghiệm ở @sec:trl-beta-carotene, nhiều người nghĩ rằn
 :::
 
 ::: exercise exr:trl-a-chemist-proved {level=2 kind=context}
-**Kiểm tra một câu.** Một quảng cáo do chúng tôi nghĩ ra nói: "Một nhà hoá học đã chứng minh nước quả mọng của chúng tôi tốt cho sức khoẻ. Nó có nhiều chất chống oxy hoá gấp 40 lần nước táo."
+**Kiểm tra một câu.** Một quảng cáo do chúng tôi nghĩ ra nói: "Một nhà hoá học đã chứng minh nước quả mọng của chúng tôi tốt cho sức khoẻ. Nó có nhiều chất chống oxi hoá gấp 40 lần nước táo."
 
 - *(a)* Phần nào trong câu này nhà hoá học đo được? Nhà hoá học ấy phải nói gì về con số 40 thì đó mới là một kết quả đầy đủ?
 - *(b)* Giữa con số 40 và chữ *tốt cho sức khoẻ* còn thiếu những bước nào?
@@ -120,7 +120,7 @@ Trước thử nghiệm ở @sec:trl-beta-carotene, nhiều người nghĩ rằn
 :::
 
 ::: exercise exr:trl-how-many-people {level=3 kind=estimation}
-Một nghiên cứu với hai nhóm bằng nhau cần tìm ra một chênh lệch thật giữa hai nguy cơ $p_1$ và $p_2$ trong 8 của 10 lần thử, với giới hạn quen thuộc 0,05. Một công thức của thống kê cho số người trong mỗi nhóm:
+Một nghiên cứu với hai nhóm bằng nhau cần tìm ra một chênh lệch thật giữa hai nguy cơ $p_1$ và $p_2$ ở 8 trong 10 lần thử, với giới hạn quen thuộc 0,05. Một công thức của thống kê cho số người trong mỗi nhóm:
 
 $$n = \qty{7.84}{}\,\frac{p_1(1-p_1) + p_2(1-p_2)}{(p_1-p_2)^2}.$$
 
@@ -158,9 +158,9 @@ Một công ty muốn có công thức rẻ hơn cho món nước chanh của m�
 - *(a)* Nếu không ai nhận ra gì thì trung bình may rủi cho bao nhiêu câu trả lời đúng?
 - *(b)* Công thức nào vượt giới hạn? Xác suất để ít nhất một trong mười hai công thức vượt giới hạn nhờ may rủi là bao nhiêu?
 - *(c)* Công ty nên làm gì với công thức này trước khi nói bất cứ điều gì?
-- *(d)* Công ty viết: "Không phân biệt được mười một công thức với công thức cũ." Đây là lỗi nào trong @sec:trl-one-study? Với 40 người, phép thử chỉ tìm ra một công thức mà 30 trong 100 người nhận thấy trong 82 của 100 lần thử (@exr:nos-how-many-tasters).
+- *(d)* Công ty viết: "Không phân biệt được mười một công thức với công thức cũ." Đây là lỗi nào trong @sec:trl-one-study? Nếu 30 trong 100 người nhận ra một công thức thì với 40 người, phép thử chỉ tìm ra nó ở 82 trong 100 lần thử (@exr:nos-how-many-tasters).
 :::
 
 ::: figure fig:trl-problem-cups {fig=e3-14-problem-three-cups width=1}
-Dùng cho @exr:trl-twelve-recipes. Số câu trả lời đúng của 40 người với mỗi công thức trong mười hai công thức. Vạch là giới hạn của công ty, và dải cho thấy nơi rơi vào hai trong ba kết quả của may rủi thuần tuý. Tự nghĩ ra.
+Dùng cho @exr:trl-twelve-recipes. Số câu trả lời đúng của 40 người với mỗi công thức trong mười hai công thức. Vạch là giới hạn của công ty, và dải là vùng chứa hai phần ba số kết quả khi chỉ có may rủi. Tự nghĩ ra.
 :::
