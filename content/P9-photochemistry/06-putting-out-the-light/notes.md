@@ -14,7 +14,7 @@ The line is a tool of daily work in laboratories that look at proteins, at dyes 
 
 ## Where it goes
 
-In Chapter 7 a partner takes the energy without touching, and the distance decides. In Chapter 8 the partner takes an electron, and the slope of a line like this one tells how the speed goes with the energy. In Chapter 13 the line finds out which of several partners a catalyst meets first. The speed limit itself is in @sec:cro-liquids.
+In Chapter 7 a partner takes the energy from a distance or in touch, and the distance decides. The arithmetic stays the same. There the constant of the jump $k_\mathrm{T}$ stands in the place of $k_\mathrm{q}[\mathrm{Q}]$, and the share that jumps is $1 - F/F_0 = 1 - \tau/\tau_0$ (@eq:rul-share-of-glows, @eq:rul-share-of-lifetimes). In Chapter 8 the partner takes an electron, and the slope of a line like this one tells how the speed goes with the energy. In Chapter 13 the line finds out which of several partners a catalyst meets first. The speed limit itself is in @sec:cro-liquids.
 
 ## What we could not settle
 

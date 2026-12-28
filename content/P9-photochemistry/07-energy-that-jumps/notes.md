@@ -50,6 +50,6 @@ The substances of this chapter are names and numbers. You need none of them, and
 
 - *No photographs.* All pictures of this chapter are drawn.
 - *The spectra* of mTurquoise2 and mVenus are from FPbase, whose terms allow each use [@fpbaseterms2026]. They are in the data folder `glowing-spectra`.
-- *The shares and distances of the test* are typed from the tables of B. Hellenkamp, S. Schmid and others, in the earlier form of their paper [@hellenkamp2017preprint]. The printed paper has the licence CC BY 4.0 [@hellenkamp2018]. They are in the data folder `twenty-laboratories`.
+- *The shares and distances of the test* are typed from the tables of B. Hellenkamp, S. Schmid and others, in the earlier form of their paper [@hellenkamp2017preprint]. The printed paper has the licence CC BY 4.0 [@hellenkamp2018]. They are in the data folder `twenty-laboratories`. We did not reach the supplement of the printed paper, and nobody has compared the typed numbers a second time.
 - *The rates of the exchange* are from M. Häcker and colleagues, under the licence CC BY 4.0 [@hacker2025].
 - *Invented numbers* are the three flasks, the three takers, the four statements and all samples of the problems that name no source. Each figure and each problem says so.

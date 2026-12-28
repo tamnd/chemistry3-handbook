@@ -71,7 +71,7 @@ After all this the partner is mostly free again and goes on. It can put out a se
 
 *What is wrong* (@sec:qch-what-partners-do). A chloride ion does not keep the energy. It goes off as heat into the water, and after that the ion is an ion as before.
 
-*A test.* If each ion could do it only once, the glow would come back while the lamp is on. How soon? Let the lamp excite 1 µmol of quinine in each litre and second. Half of it is quenched, 0.5 µmol. The 10 mmol of chloride would be gone after 20,000 seconds, that is five and a half hours, and the glass would shine as bright as the other one. So watch the glass for a day. The sentence above makes a forecast, and the forecast can be tested.
+*A test.* If each ion could do it only once, the glow would come back while the lamp is on. How soon? Let the lamp excite 1 µmol of quinine in each litre and second. Half of it is quenched, 0.5 µmol. At this pace the 10 mmol of chloride would be gone after 20,000 seconds, that is five and a half hours, and the glass would shine as bright as the other one. So watch the glass for a day. The sentence above makes a forecast, and the forecast can be tested.
 :::
 
 We should say plainly that this is a test in thought. We have found no report of somebody who watched such a glass for a day. What is in the books is the work of Stokes, who found the quinine again.
