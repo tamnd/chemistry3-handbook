@@ -1594,6 +1594,8 @@ cross-section of a nucleus for one reaction: tiết diện của hạt nhân đ�
 particles that cross an area in each second: số hạt đi qua một đơn vị diện tích trong mỗi giây
 yield of a fission product: hiệu suất của một sản phẩm phân hạch
 enthalpy of adsorption: enthalpy hấp phụ
+dead time of a counter: thời gian chết của máy đếm
+counts that the background gives on the average: số đếm trung bình do nền gây ra
 amount of a substance in a pool: lượng chất trong một bể
 amount that runs through a pool in each second: lượng chất chảy qua một bể trong mỗi giây
 time of a pool, its amount divided by the stream through it: thời gian của một bể, bằng lượng chất chia cho dòng chảy qua
