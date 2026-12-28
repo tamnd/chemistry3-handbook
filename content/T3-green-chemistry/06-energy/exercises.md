@@ -129,7 +129,7 @@ A reagent brings one mole of electrons, and to make it somebody burned fuel with
 - *(a)* Derive the voltage $U^*$ at which both ways burn the same fuel.
 - *(b)* Compute it for $q = 0.50$ MJ, $\eta = 0.90$ and $s = 0.45$. These are our round numbers.
 - *(c)* A cell runs at 3 V. Which way burns less fuel? Which heap of @fig:nrj-electron-without-a-partner speaks for the other way?
-- *(d)* The grid is now fed by wind alone. What becomes of $U^*$, and which question replaces it?
+- *(d)* The grid is now fed by wind only. What becomes of $U^*$, and which question replaces it?
 :::
 
 ::: exercise exr:nrj-missing-band {level=3 kind=data}

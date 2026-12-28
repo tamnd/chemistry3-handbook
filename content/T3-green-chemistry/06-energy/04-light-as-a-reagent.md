@@ -10,7 +10,7 @@ It has one thing in common with all the others. It is counted in moles, and mole
 
 At 20 °C the thermal motion has about 2.4 kJ for each mole of molecules ($RT$). A photon of blue light, 450 nm, brings
 $$ \frac{119{,}627}{450} = 266\ \text{kJ for a mole} $$
-to a single place (@eq:lin-photon). That is a hundred times as much, and the liquid around it stays cool. *This* is what light can do and a wall cannot: put much energy into one molecule and leave its neighbours alone.
+to a single place (@eq:lin-photon). That is a hundred times as much, and the liquid around it stays cool. *This* is what light can do and a wall cannot: put much energy into one molecule and leave its neighbours as they are.
 
 ::: figure fig:nrj-mole-of-light {fig=t3-06-mole-of-light width=1}
 The energy of one mole of photons over the colours, computed. The short waves are the dear ones. The point is the lamp of @ex:nrj-lamp. The thermal motion at 20 °C would be a line of 2.4 kJ, too low to be seen here.

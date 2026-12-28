@@ -42,7 +42,7 @@ Here is an account for a plant that we have invented. The product stands at 10 p
 The account of @ex:nrj-one-kilogram as bands. The width is the energy for one kilogram. Everything that has to do with the reaction is in the three thin ones.
 :::
 
-And the reaction itself? Many reactions give heat away. If this one gives 50 kJ for a mole and the product has 150 g/mol, one kilogram gives 0.33 MJ. That would warm the 10 kg of mixture by 8 degrees. In a plant somebody has to *cool* the vessel. So the bottom line of @fig:nrj-where-the-heat-goes is odd: the only step that makes the product needs nothing at all. What costs is to get it alone.
+And the reaction itself? Many reactions give heat away. If this one gives 50 kJ for a mole and the product has 150 g/mol, one kilogram gives 0.33 MJ. That would warm the 10 kg of mixture by 8 degrees. In a plant somebody has to *cool* the vessel. So the bottom line of @fig:nrj-where-the-heat-goes is odd: the only step that makes the product needs nothing at all. What costs is to get it free of the water.
 
 ## To warm is little, to boil is much {#sec:nrj-warm-or-boil}
 

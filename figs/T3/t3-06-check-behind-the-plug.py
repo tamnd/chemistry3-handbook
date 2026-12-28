@@ -22,4 +22,4 @@ def views(c):
         vessel(c, x, 0.6, 1.3, 1.45, blade=False)
         words(c, x, 1.05, "1 MJ")
     arrow(c, [(10.45, 2.4), (10.8, 2.95)], "energy")
-    words(c, 10.6, 2.2, "outside", colour=ENERGY, size="footnotesize")
+    words(c, 10.55, 2.2, "air", colour=ENERGY, size="footnotesize")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t3-06-check-behind-the-plug from figs/T3/t3-06-check-behind-the-plug.py, function views; fig:nrj-check-behind-the-plug -->
-<metadata id="m3-figure">{"name": "t3-06-check-behind-the-plug", "source": "figs/T3/t3-06-check-behind-the-plug.py", "function": "views", "labels": ["fig:nrj-check-behind-the-plug"], "sha256": "c113ff59161ca2d95f33f52abee6bf9424aa5e37532127706a0004edae4d9427", "kind": "drawing", "alt": "Four cards with the letters A to D. In each a flask holds one megajoule. A: fuel, boiler, steam. B: fuel, power station, microwave oven. C: fuel, power station, wire in the liquid. D: fuel, power station, heat pump, which also takes heat from outside."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-check-behind-the-plug", "source": "figs/T3/t3-06-check-behind-the-plug.py", "function": "views", "labels": ["fig:nrj-check-behind-the-plug"], "sha256": "bada1369eba1c0444701f602fbb55df52be96a93f94cc3e6d70c889e18e9e545", "kind": "drawing", "alt": "Four cards with the letters A to D. In each a flask holds one megajoule. A: fuel, boiler, steam. B: fuel, power station, microwave oven. C: fuel, power station, wire in the liquid. D: fuel, power station, heat pump, which also takes heat from outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -78,9 +78,6 @@
 </g>
 <g id="glyph-1-20">
 <path d="M 1.5 -2.56 C 1.5 -2.75 1.58 -2.84 1.64 -2.94 C 1.98 -3.27 2.44 -3.45 2.78 -3.45 C 2.97 -3.45 3.16 -3.34 3.27 -3.14 C 3.36 -2.95 3.38 -2.72 3.38 -2.45 L 3.38 -1.09 C 3.38 -0.36 3.28 -0.33 2.81 -0.28 C 2.77 -0.22 2.77 -0.03 2.81 0.02 C 3.06 0.02 3.38 0 3.73 0 C 4.08 0 4.38 0.02 4.67 0.02 C 4.72 -0.03 4.72 -0.22 4.67 -0.28 C 4.17 -0.33 4.08 -0.36 4.08 -1.09 L 4.08 -2.42 C 4.08 -2.91 4.05 -3.36 3.83 -3.62 C 3.69 -3.81 3.41 -3.92 3.09 -3.92 C 2.66 -3.92 2.12 -3.81 1.58 -3.2 C 1.58 -3.19 1.56 -3.19 1.56 -3.19 C 1.53 -3.14 1.48 -3.09 1.48 -3.2 L 1.5 -5.2 C 1.5 -5.8 1.53 -6.16 1.53 -6.16 C 1.53 -6.22 1.5 -6.23 1.41 -6.23 C 1.19 -6.16 0.52 -6.03 0.16 -6 C 0.14 -5.92 0.16 -5.78 0.22 -5.73 C 0.23 -5.73 0.27 -5.73 0.3 -5.73 C 0.69 -5.7 0.78 -5.7 0.78 -5 L 0.78 -1.09 C 0.78 -0.34 0.67 -0.31 0.16 -0.28 C 0.11 -0.22 0.11 -0.03 0.16 0.02 C 0.45 0.02 0.78 0 1.14 0 C 1.48 0 1.78 0.02 2.03 0.02 C 2.08 -0.03 2.08 -0.22 2.03 -0.28 C 1.58 -0.31 1.5 -0.34 1.5 -1.09 Z M 1.5 -2.56 "/>
-</g>
-<g id="glyph-1-21">
-<path d="M 2.98 -0.45 C 3.03 -0.48 3.11 -0.5 3.12 -0.44 C 3.14 -0.22 3.22 0.09 3.22 0.09 C 3.28 0.11 3.33 0.11 3.39 0.09 C 3.58 -0.08 3.89 -0.2 4.44 -0.27 C 4.5 -0.33 4.5 -0.45 4.44 -0.52 C 3.88 -0.55 3.8 -0.72 3.8 -1.16 L 3.8 -5.2 C 3.8 -5.8 3.83 -6.16 3.83 -6.16 C 3.83 -6.22 3.8 -6.23 3.7 -6.23 C 3.48 -6.16 2.81 -6.03 2.45 -6 C 2.44 -5.92 2.45 -5.78 2.52 -5.73 C 2.53 -5.73 2.56 -5.73 2.59 -5.73 C 2.98 -5.7 3.08 -5.7 3.08 -5 L 3.08 -3.86 C 3.08 -3.8 3.06 -3.77 3 -3.77 C 2.97 -3.77 2.59 -3.92 2.31 -3.92 C 1.72 -3.92 1.33 -3.73 0.97 -3.39 C 0.58 -3 0.34 -2.47 0.34 -1.81 C 0.34 -0.72 0.91 0.09 1.88 0.09 C 2.22 0.09 2.55 -0.09 2.98 -0.45 Z M 3.08 -1.11 C 3.08 -0.94 3.06 -0.86 2.94 -0.77 C 2.61 -0.47 2.33 -0.33 2.09 -0.33 C 1.62 -0.33 1.12 -0.86 1.12 -1.97 C 1.12 -2.62 1.25 -2.97 1.38 -3.16 C 1.66 -3.58 2.03 -3.61 2.2 -3.61 C 2.53 -3.61 2.75 -3.5 2.94 -3.28 C 3.06 -3.14 3.08 -3.08 3.08 -2.81 Z M 3.08 -1.11 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -365,12 +362,8 @@
 <use xlink:href="#glyph-1-14" x="322.761" y="175.734"/>
 </g>
 <g fill="#b91c1c">
-<use xlink:href="#glyph-1-5" x="276.923" y="144.607"/>
-<use xlink:href="#glyph-1-1" x="281.426" y="144.607"/>
-<use xlink:href="#glyph-1-9" x="286.171" y="144.607"/>
-<use xlink:href="#glyph-1-8" x="288.994" y="144.607"/>
-<use xlink:href="#glyph-1-6" x="292.478" y="144.607"/>
-<use xlink:href="#glyph-1-21" x="294.9" y="144.607"/>
-<use xlink:href="#glyph-1-2" x="299.421" y="144.607"/>
+<use xlink:href="#glyph-1-10" x="283.899" y="144.607"/>
+<use xlink:href="#glyph-1-6" x="287.982" y="144.607"/>
+<use xlink:href="#glyph-1-7" x="290.403" y="144.607"/>
 </g>
 </svg>

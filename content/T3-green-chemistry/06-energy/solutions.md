@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:light-as-a-reagent
 1. $119{,}627/600 = 199$ kJ. No. A photon that is not taken in does nothing, however many there are.
 2. The better lamp brings 9.8 kWh down to 7.0, and the better quantum yield brings it down to 4.9. So the shortest bar belongs to the chemist.
-3. $0.5^4 = 6$ percent. That is a sensible depth: little light escapes, and no part is quite dark. A better answer needs the exercise on the best width.
+3. $0.5^4 = 6$ percent. That is a sensible depth: little light escapes, and no part is dark. A better answer needs the exercise on the best width.
 :::
 
 ::: answer chk:electrons-to-order
@@ -137,7 +137,7 @@ Warm 5, stir 1.2, pump 0.4, part 83, dry 10 percent. With the filter 4.3 MJ in p
 
 *(b)* Warm 1.25, stir 0.29, pump and filter 0.12, dry 2.59. Together 4.3 MJ. The band "part" shrinks to a hair, and the band "dry" is now more than half.
 
-*(c)* Through the filter it goes with its neighbours, still held by all of them. In the pan it leaves alone. It has lost its neighbours, and this is what the 2257 kJ are for.
+*(c)* Through the filter it goes with its neighbours, still held by all of them. In the pan each molecule leaves by itself. It has lost its neighbours, and this is what the 2257 kJ are for.
 
 *(d)* For example: "The reaction was stirred for 48 hours at room temperature. Water was removed, and the product was dried." It is the cold way of @ex:nrj-cold-or-hot, with the 127 MJ divided into 124 and 2.6.
 :::
