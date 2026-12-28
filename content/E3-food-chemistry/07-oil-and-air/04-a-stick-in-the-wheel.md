@@ -7,7 +7,7 @@ The model oil of @ex:oil-turns lost its first percent in three hours. The walnut
 ## One hydrogen, and then silence {#sec:oil-stick}
 
 You know the substance from O1. Vitamin E, with the chemical name tocopherol, has an O−H group on a benzene ring (@sec:rad-rest). It gives this hydrogen atom to a peroxyl radical before an oil chain can do so. Here we write $\ce{AH}$ for any antioxidant of this kind:
-$$ \begin{aligned} &\ce{ROO^. + AH -> ROOH + A^.} \\ &\ce{ROO^. + A^. -> products without a single electron}. \end{aligned} $$
+$$ \begin{aligned} &\ce{ROO^. + AH -> ROOH + A^.} \\ &\ce{ROO^. + A^.} \longrightarrow \text{products without a single electron}. \end{aligned} $$
 
 ::: figure fig:oil-stick {fig=e3-07-stick-in-the-wheel width=1}
 Vitamin E gives its hydrogen atom to a peroxyl radical. Only the working part is drawn, and the long tail is written as R′.

@@ -22,7 +22,7 @@ The radical after the hydrogen atom has gone. Three drawings of one particle: th
 
 You can write three drawings, and none of them is the whole truth. The electron sits partly on carbon 9, partly on carbon 11 and partly on carbon 13. An electron with more room has less energy.
 
-And this explains an old puzzle. If oxygen goes where the hydrogen was, the product should have its oxygen on carbon 11. In an oil it is found mostly on carbon 9 and on carbon 13. Oxygen binds at one of the two ends of the row, because then the two double bonds that are left stand next to each other, $\ce{-CH=CH-CH=CH-}$. Such a pair is called conjugated, and it is lower in energy than two double bonds with a $\ce{CH2}$ group between them (@fig:oil-double-bond-moves).
+And this explains an old puzzle. If oxygen goes where the hydrogen was, the product should have its oxygen on carbon 11. In an oil it is found mostly on carbon 9 and on carbon 13. Oxygen binds at one of the two ends of the row, because then the two double bonds that are left stand next to each other, $\ce{R-CH=CH-CH=CH-R}$. Such a pair is called conjugated, and it is lower in energy than two double bonds with a $\ce{CH2}$ group between them (@fig:oil-double-bond-moves).
 
 ::: figure fig:oil-double-bond-moves {fig=e3-07-double-bond-moves width=1}
 The middle piece of linoleic acid before and after one turn of the wheel. One double bond has moved by one place, and now the two are neighbours.
@@ -68,7 +68,7 @@ Food chemistry and paint chemistry are the same chemistry with opposite wishes. 
 
 ## A page about oily cloths {#sec:oil-cloth}
 
-Each turn of the wheel gives off heat. In a bottle, or in a thin film on a table, nobody notices this. A cloth is another thing. It spreads the oil over a very large surface, so the wheel can run in the whole cloth. If the cloth lies crumpled in a heap, the heat cannot get out. It gets warmer inside, the wheel runs faster, and it gets warmer again. A heap of rags with linseed oil can catch fire after some hours, with no match and no spark [@wikipediadryingoil2026]. @sec:air-heap explains why the size of the heap decides.
+Each turn of the wheel gives off heat. In a bottle, or in a thin film on a table, nobody notices this. A cloth is another thing. It spreads the oil over a large surface, so the wheel can run in the whole cloth. If the cloth lies crumpled in a heap, the heat cannot get out. It gets warmer inside, the wheel runs faster, and it gets warmer again. A heap of rags with linseed oil can catch fire after some hours, with no match and no spark [@wikipediadryingoil2026]. @sec:air-heap explains why the size of the heap decides.
 
 These rules are for things with a drying oil on them, such as linseed oil or a wood oil. They come from a safety office of a university [@woolington2018].
 

@@ -37,7 +37,7 @@ First comes the *lag*. Something happens in it, but little. People who test oils
 This is the opposite of what you know from most reactions. A reaction in a flask is fastest at the start, because there is most of everything (@def:fas-half-life). A tablet that dissolves, a cup of tea that cools and a radioactive substance all go fast first and slowly later. Here it is slow first and fast later. So something must be small at the start and grow. Or something must be there at the start that holds the rest back, until it is gone. Keep both ideas. In oil both are true.
 
 ::: definition def:oil-autoxidation (Autoxidation)
-*Autoxidation* is the slow reaction of a substance with the oxygen of the air at ordinary temperatures, without a flame and without an enzyme. In oils and fats it runs as a chain of radicals, and its first products are hydroperoxides, $\ce{ROOH}$.
+**Autoxidation** is the slow reaction of a substance with the oxygen of the air at ordinary temperatures, without a flame and without an enzyme. In oils and fats it runs as a chain of radicals, and its first products are hydroperoxides, $\ce{ROOH}$.
 :::
 
 The word says "by itself", and it means that nobody lit a fire. It does not mean that the reaction needs nothing. It needs oxygen, it needs a first radical, and it needs hydrogen atoms that can be taken away.

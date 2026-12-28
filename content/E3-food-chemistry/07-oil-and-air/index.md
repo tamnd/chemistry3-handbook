@@ -38,7 +38,7 @@ After this chapter you can:
 3. Linoleic acid has 18 carbon atoms and two double bonds. One $\ce{CH2}$ group stands between the two double bonds. Write the piece of the chain with both double bonds in it.
 4. An amount falls to one half in 10 days, whatever the amount is. How much is left after 30 days?
 
-The answers are these. In question 1 it is a particle with a single electron (@def:rad-radical), and oxygen has two of them, so a new bond forms and no old one has to break first (@sec:rad-oxygen). In question 2 the last step that repeats gives back the radical that began the first one (@def:rad-chain-reaction). In question 3 it is $\ce{-CH=CH-CH2-CH=CH-}$. In question 4 one eighth is left, because three half-lives have passed (@def:fas-half-life). Keep question 4 in mind. The oil in this chapter does *not* fall in this way, and that is its secret.
+The answers are these. In question 1 it is a particle with a single electron (@def:rad-radical), and oxygen has two of them, so a new bond forms and no old one has to break first (@sec:rad-oxygen). In question 2 the last step that repeats gives back the radical that began the first one (@def:rad-chain-reaction). In question 3 it is $\ce{R-CH=CH-CH2-CH=CH-R}$. In question 4 one eighth is left, because three half-lives have passed (@def:fas-half-life). Keep question 4 in mind. The oil in this chapter does *not* fall in this way, and that is its secret.
 
 ## Predict
 

@@ -158,9 +158,11 @@ There is another word trap. Strictly, a preservative works against microbes, and
 $R_\mathrm{i} = \qty{1.6e-9}{mol/(L s)}$ from the first five points. The last point lies 8 days below the line.
 :::
 
-::: solution exr:oil-derive-the-lag
-*Hint.* Count radicals, not molecules of oil.
+::: hint exr:oil-derive-the-lag
+Count radicals, not molecules of oil.
+:::
 
+::: solution exr:oil-derive-the-lag
 Radicals come in at the rate $R_\mathrm{i}$. They leave in two ways. Two peroxyl radicals meet, with the rate $2k_\mathrm{t}[\ce{ROO^.}]^2$. Or the antioxidant takes them, $n$ for each molecule, with the rate $n\,k_\mathrm{inh}[\ce{AH}][\ce{ROO^.}]$. The turn of the wheel does not count, for it gives the radical back. Soon as many leave as come:
 $$ R_\mathrm{i} = 2k_\mathrm{t}[\ce{ROO^.}]^2 + n\,k_\mathrm{inh}[\ce{AH}][\ce{ROO^.}]. $$
 While the antioxidant is there, few peroxyl radicals are left, and the term with the square is tiny. We leave it out. The antioxidant is used up at the rate $k_\mathrm{inh}[\ce{AH}][\ce{ROO^.}]$, and this is now $R_\mathrm{i}/n$, a number that does not depend on $[\ce{AH}]$. So $[\ce{AH}]$ falls in a straight line, and it is zero when $[\mathrm{AH}]_0 = (R_\mathrm{i}/n)\,t_\mathrm{lag}$. This is @eq:oil-lag.
@@ -174,9 +176,11 @@ For 2.0 mmol/L the line gives 28.7 days, and 21 were found. The law has begun to
 400 turns without the antioxidant and 0.07 with it. The oil has 0.29 mmol/L of antioxidant at this moment.
 :::
 
-::: solution exr:oil-turns-from-two-rates
-*Hint.* The second flask takes up nearly as much oxygen as there are starts.
+::: hint exr:oil-turns-from-two-rates
+The second flask takes up nearly as much oxygen as there are starts.
+:::
 
+::: solution exr:oil-turns-from-two-rates
 Without the guard: $6.0 \times 10^{-7}/(1.5 \times 10^{-9}) = 400$.
 
 With it: $1.6/1.5 = 1.07$ molecules of oxygen for each start. The first of them is no turn. Each new carbon radical takes up one $\ce{O2}$ in any case, because this step is so fast. What the wheel adds is the 0.07. So one radical in 15 makes a turn before it is caught.
@@ -190,9 +194,11 @@ The number 0.07 is the difference of two nearly equal rates. If one of them is w
 C, D, A, B. With only the peroxide values B would stand between C and D.
 :::
 
-::: solution exr:oil-four-samples
-*Hint.* Which of the two numbers can only go up?
+::: hint exr:oil-four-samples
+Which of the two numbers can only go up?
+:::
 
+::: solution exr:oil-four-samples
 The anisidine value grows with the aldehydes: 1, 3, 14 and 41 for C, D, A and B. So this is the order of age. The peroxide values in this order are 4, 18, 38 and 9. They rise and fall, as in @fig:oil-first-later. From the peroxide values one would get C, B, D, A, and the oldest oil would seem to be the second best.
 
 *The seller* sees "9" on one sheet and thinks that it is below 10, the mark of a fresh oil. *The laboratory* has two sheets, and the pair 9 and 41 says that the hydroperoxides have been there and have gone. *The molecules:* the guard is used up, the wheel has run, many hydroperoxides have broken, and small aldehydes have come off the chains.
@@ -204,9 +210,11 @@ One warning: aldehydes can fly away or react further. So even the second number 
 About 14 mL or 0.55 mmol in a year, enough for a peroxide value of about 1.2. The air in a half-empty bottle has about 8 times as much oxygen.
 :::
 
-::: solution exr:oil-plastic-wall
-*Hint.* First the surface, then the year, then the millimoles.
+::: hint exr:oil-plastic-wall
+First the surface, then the year, then the millimoles.
+:::
 
+::: solution exr:oil-plastic-wall
 The side of the bottle has $\pi \times 0.08 \times 0.26 = \qty{0.065}{m^2}$, and the top and the bottom together 0.010. That is 0.075 m². In a year $0.075 \times 0.5 \times 365 = \qty{14}{mL}$ of oxygen come in, or 0.55 mmol. With 0.92 kg of oil this is 0.6 mmol/kg, or 1.2 meq/kg.
 
 A half-empty bottle has 500 mL of air with 4.2 mmol of oxygen, nearly 8 times as much. So with this wall the bottle that nobody opens is well protected for a year, and the open one has more to fear from its own air.
@@ -218,9 +226,11 @@ A small bag of nuts has much wall and little food. Take $\qty{0.04}{m^2}$ for 10
 One oil, two kinds of glass that differ in colour only, several bottles of each, light and dark for both, and two measured numbers at fixed days.
 :::
 
-::: solution exr:oil-plan-two-packs
-*Hint.* Ask for each thing: if it differs, could it make the difference by itself?
+::: hint exr:oil-plan-two-packs
+Ask for each thing: if it differs, could it make the difference by itself?
+:::
 
+::: solution exr:oil-plan-two-packs
 Equal must be the oil and its day of filling, the size and the shape of the bottles, the wall, the cap, the height of the filling, the temperature *inside* the bottle and the time. The temperature is easy to forget, for brown glass in the light gets warmer. Light and shelf are the same for both, and the places change from week to week.
 
 One bottle of each kind is not enough. If the two differ, nobody knows whether the glass did it or the chance. Three to five of each kind and for each day show how large the scatter is. The best check is a second group in the dark. There the clear and the brown bottles must come out equal. If they do not, the glasses differ in something other than light.

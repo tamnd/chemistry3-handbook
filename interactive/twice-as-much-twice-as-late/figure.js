@@ -40,7 +40,7 @@ chbFigure("twice-as-much-twice-as-late", (function () {
       path(run(v.guard * 1e-3, v.starts * 1e-9), GREEN, 2.8);
       if (v.guard > 0 && m.lag <= HOURS) {
         line(x(m.lag), D, x(m.lag), D - 26, 'style="stroke-dasharray:3 3"');
-        words(Math.min(x(m.lag), R - 30), D - 32, "t = " + Math.round(m.lag), ink("fill", RED, "font-size:12px"), m.lag > 60 ? "end" : "start");
+        words(x(m.lag) + (m.lag > 140 ? -2 : 12), D - 32, "t = " + Math.round(m.lag), ink("fill", RED, "font-size:12px"), m.lag > 140 ? "end" : "start");
       }
       return out.join("");
     }

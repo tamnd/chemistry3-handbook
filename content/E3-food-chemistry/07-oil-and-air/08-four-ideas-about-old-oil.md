@@ -17,7 +17,7 @@ Left, crossed out: small beings that eat the oil. Right: oxygen at the weak plac
 ::: misconception mis:oil-slower (An antioxidant makes the oil go rancid more slowly)
 Twice as much antioxidant, half the speed. What does the curve look like?
 
-The two curves have the same steep part, and the second one comes later. While the antioxidant is there, nearly nothing happens. When it is gone, the oil goes as fast as it would have gone without it. The antioxidant makes it *later* (@fig:oil-twice). There is a grain of truth in the wrong idea. Weak antioxidants, which take only a part of the radicals, do make a lower slope and no clear lag.
+The two curves have the same steep part, and the second one comes later. While the antioxidant is there, nearly nothing happens. When it is gone, the oil goes as fast as it would have gone without it. The antioxidant makes it *later* (@fig:oil-twice). There is a grain of truth in the wrong idea. Weak antioxidants, which take only a part of the radicals, do make a lower slope and no clear lag (@sec:oil-lag-law).
 :::
 
 ::: figure fig:oil-error-slower {fig=e3-07-error-antioxidant-slows width=1}
@@ -27,11 +27,11 @@ Left, crossed out: half as steep from the first day on. Right: the same steep pa
 ::: misconception mis:oil-natural (A natural oil does not oxidize)
 It says "pure and natural" on the bottle, and nothing has been added. So what should go bad?
 
-The weak hydrogen atoms are the most natural part of the oil. The plant made them. Linseed oil comes from a seed, and it is the fastest of all in @fig:oil-four-oils. The protection is natural as well, for vitamin E also comes from the seed. The word on the label tells you nothing about the wheel. Ask how many weak places the oil has, how much guard, how much light and how much air.
+The weak hydrogen atoms are the most natural part of the oil. The plant made them. Linseed oil comes from a seed, and it is the fastest of all in @fig:oil-four-oils (@sec:oil-four-oils). The protection is natural as well, for vitamin E also comes from the seed. The word on the label tells you nothing about the wheel. Ask how many weak places the oil has, how much guard, how much light and how much air.
 :::
 
 ::: misconception mis:oil-low-value (A low peroxide value proves a fresh oil)
 A sheet says "peroxide value 4". Is the oil fresh?
 
-It may be. But hydroperoxides break, and in an old oil or in one that was heated the value can be low again. In the oven test the crude oil went from 62 down to 23 while its aldehydes went up (@fig:oil-cottonseed). A second number for the later products answers the question, or a look at the date.
+It may be. But hydroperoxides break, and in an old oil or in one that was heated the value can be low again. In the oven test the crude oil went from 62 down to 23 while its aldehydes went up (@fig:oil-cottonseed). A second number for the later products answers the question, or a look at the date (@sec:oil-first-and-later).
 :::

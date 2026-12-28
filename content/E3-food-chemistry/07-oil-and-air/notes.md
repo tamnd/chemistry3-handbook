@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The first antioxidants were found in a war. In the First World War Charles Moureu directed laboratories in Paris that worked on poison gases. One of the substances, a tear gas, went bad in its vessels. He and Charles Dufraisse found that oxygen from the air began the change, and that small amounts of certain other substances stopped it [@collegedefrance2011]. They published this in 1922, and they called such substances "antioxygens" [@wikipediacharlesmoureu2026]. After the war the same idea protected rubber, oils and foods. It is right to know both halves of the story. The same knowledge that keeps nuts fresh was looked for in order to keep a weapon usable.
+The first antioxidants were found in a war. In the First World War Charles Moureu directed laboratories in Paris that worked on poison gases. One of the substances, a tear gas, went bad in its vessels. He and Charles Dufraisse found that oxygen from the air began the change, and that small amounts of certain other substances stopped it [@collegedefrance2011]. They published this in 1922, and they called such substances "antioxygens" [@wikipediacharlesmoureu2026]. After the war the same idea protected rubber, oils and foods. It is right to know both halves of the story. The same knowledge that keeps nuts fresh was first looked for to keep a weapon usable.
 :::
 
 Painters knew the drying of linseed oil centuries before anybody spoke of radicals. They did not know why it dried, and they wrote down what helped. We have not looked for the oldest recipes.

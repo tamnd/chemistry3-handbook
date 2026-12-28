@@ -7,7 +7,7 @@ Somebody hands you a sheet from a laboratory. It says "peroxide value 12". Is th
 ## A number on a sheet {#sec:oil-peroxide-number}
 
 ::: definition def:oil-peroxide-value (Peroxide value)
-The *peroxide value* of a fat is the amount of hydroperoxides in one kilogram of it. It is given in milliequivalents for each kilogram, meq/kg. One millimole of $\ce{ROOH}$ counts as two milliequivalents, because it takes two electrons when it is reduced.
+The **peroxide value** of a fat is the amount of hydroperoxides in one kilogram of it. It is given in milliequivalents for each kilogram, meq/kg. One millimole of $\ce{ROOH}$ counts as two milliequivalents, because it takes two electrons when it is reduced.
 :::
 
 So divide by two, and you have millimoles. The test itself lets the hydroperoxides turn iodide into iodine, and the iodine is counted. It needs solvents and acids that belong in a laboratory with trained people, so we do not describe the steps. We read the result.

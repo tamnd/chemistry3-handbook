@@ -14,7 +14,7 @@ Write $\ce{RH}$ for a chain of a fatty acid with one hydrogen atom that sits loo
 $$ \begin{aligned} &\ce{R^. + O2 -> ROO^.} && \text{fast} \\ &\ce{ROO^. + RH -> ROOH + R^.} && \text{slow} \end{aligned} $$
 
 *The stop.* Two peroxyl radicals meet, and nothing is left that has a single electron:
-$$ \ce{2 ROO^. -> products without a single electron}. $$
+$$ \ce{2 ROO^.} \longrightarrow \text{products without a single electron}. $$
 
 ::: figure fig:oil-wheel {fig=e3-07-wheel-of-the-chain width=1 interactive=wheel-of-the-chain}
 The wheel. An arrow with half a head moves one electron. Oxygen and $\ce{RH}$ go in, a hydroperoxide comes out, and the radical is there again.

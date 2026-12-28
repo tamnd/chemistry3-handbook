@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-07-light-and-metal from figs/E3/e3-07-light-and-metal.py, function light_metal; fig:oil-light-metal -->
-<metadata id="m3-figure">{"name": "e3-07-light-and-metal", "source": "figs/E3/e3-07-light-and-metal.py", "function": "light_metal", "labels": ["fig:oil-light-metal"], "sha256": "3b727a2f6fa2e44e00680b89fdae2d0662c3ee7ed23da7624592a376abfb251f", "kind": "energy-profile", "alt": "Left, two bars: the weak O-O bond with 197 kJ per mole and blue light of 450 nm with 266 kJ per mole. Right, two hills over the same way: a high one without metal and a low one with iron, both from a hydroperoxide to radicals. The hills are drawn as an idea."}</metadata>
+<metadata id="m3-figure">{"name": "e3-07-light-and-metal", "source": "figs/E3/e3-07-light-and-metal.py", "function": "light_metal", "labels": ["fig:oil-light-metal"], "sha256": "8c733b4fc382bacc99e39202f1b1538ee143a3911889704411f4eafd9c47dd04", "kind": "energy-profile", "alt": "Left, two bars: the weak O-O bond with 197 kJ per mole and blue light of 450 nm with 266 kJ per mole. Right, two hills over the same way: a high one without metal and a low one with iron, both from a hydroperoxide to radicals. The hills are drawn as an idea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -250,18 +250,18 @@
 <use xlink:href="#glyph-1-27" x="347.441" y="57.947"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-1-12" x="266.015" y="129.721"/>
-<use xlink:href="#glyph-1-20" x="272.689" y="129.721"/>
-<use xlink:href="#glyph-1-9" x="275.11" y="129.721"/>
-<use xlink:href="#glyph-1-10" x="277.933" y="129.721"/>
+<use xlink:href="#glyph-1-12" x="314.316" y="125.117"/>
+<use xlink:href="#glyph-1-20" x="320.99" y="125.117"/>
+<use xlink:href="#glyph-1-9" x="323.411" y="125.117"/>
+<use xlink:href="#glyph-1-10" x="326.235" y="125.117"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-1-20" x="284.974" y="129.721"/>
-<use xlink:href="#glyph-1-26" x="287.395" y="129.721"/>
+<use xlink:href="#glyph-1-20" x="333.275" y="125.117"/>
+<use xlink:href="#glyph-1-26" x="335.697" y="125.117"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-1-4" x="290.656" y="129.721"/>
-<use xlink:href="#glyph-1-15" x="295.159" y="129.721"/>
+<use xlink:href="#glyph-1-4" x="338.958" y="125.117"/>
+<use xlink:href="#glyph-1-15" x="343.461" y="125.117"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-28" x="210.09" y="157.492"/>
