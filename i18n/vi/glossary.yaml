@@ -9040,6 +9040,11 @@ entries:
     home: T2
     source: choice of this project
     note: "salt that gathers before a membrane. No textbook was opened for this term yet"
+  - en: Péclet number
+    vi: số Péclet
+    home: T2
+    source: choice of this project
+    note: "how the flow and diffusion compare over one length. No textbook was opened for this term yet"
   - en: breakthrough curve
     vi: đường cong thoát
     home: T2
