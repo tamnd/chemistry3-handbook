@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.71pt" height="169.27pt" viewBox="0 0 366.71 169.27">
 <!-- figure i3-04-problem-two-crystals from figs/I3/i3-04-tasks.py, function crystals; fig:hap-problem-crystals -->
-<metadata id="m3-figure">{"name": "i3-04-problem-two-crystals", "source": "figs/I3/i3-04-tasks.py", "function": "crystals", "labels": ["fig:hap-problem-crystals"], "sha256": "a37c9a62eab427fc3d470bad20a26f02322d59e3bb931a198e2f5dfc00cf4d7a", "kind": "structure", "alt": "Two held alkynes. A: platinum(II) with three chlorides, triple bond 123.6 pm with an error of 1.5, angles 163.7 and 161.5 degrees. B: platinum(0) with two phosphines, 127.7 pm with an error of 2.5, bend 40 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-problem-two-crystals", "source": "figs/I3/i3-04-tasks.py", "function": "crystals", "labels": ["fig:hap-problem-crystals"], "sha256": "b0edaa5ccca7514eba56bc80bfa258fc7bd8cb1f82da81d8eeab5cbc2bc70f71", "kind": "structure", "alt": "Two held alkynes. A: platinum(II) with three chlorides, triple bond 123.6 pm with an error of 1.5, angles 163.7 and 161.5 degrees. B: platinum(0) with two phosphines, 127.7 pm with an error of 2.5, bend 40 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

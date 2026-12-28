@@ -9,7 +9,7 @@ inputs:
     start: 2
 readout:
   - key: at
-    label: {en: "Hydrogen 1 at the corner with the iron", vi: "Hydrogen 1 ở góc có sắt"}
+    label: {en: "Hydrogen 1 at the corner with the iron", vi: "Hydrogen 1 ở đỉnh có sắt"}
     unit: "%"
     digits: 0
   - key: beside
@@ -23,13 +23,13 @@ readout:
 say:
   start:
     en: "The iron stands still at corner 1. There are three kinds of places: 1 at the iron, 2 and 5 beside it, 3 and 4 far away."
-    vi: "Sắt đứng yên ở góc 1. Có ba loại vị trí: 1 ở góc có sắt, 2 và 5 ở bên cạnh, 3 và 4 ở xa."
+    vi: "Sắt đứng yên ở đỉnh 1. Có ba loại vị trí: 1 ở đỉnh có sắt, 2 và 5 ở bên cạnh, 3 và 4 ở xa."
   first:
     en: "The first round is not complete, and the five bars are different."
     vi: "Vòng đầu tiên chưa xong, và năm cột còn khác nhau."
   equal:
     en: "The iron has been at each corner for the same number of stations. The five bars are equal: 20 % at the iron, 40 % beside it, 40 % far away."
-    vi: "Sắt đã ở mỗi góc với số lần bằng nhau. Năm cột bằng nhau: 20 % ở góc có sắt, 40 % ở bên cạnh, 40 % ở xa."
+    vi: "Sắt đã ở mỗi đỉnh với số lần bằng nhau. Năm cột bằng nhau: 20 % ở đỉnh có sắt, 40 % ở bên cạnh, 40 % ở xa."
   later:
     en: "The bars differ less with each round. A slow camera sees one mean place."
     vi: "Sau mỗi vòng, các cột càng ít khác nhau. Máy ảnh chậm thấy một vị trí trung bình."
