@@ -1,0 +1,65 @@
+# Q2, chapter 7. One low shape and a number of shapes that lie higher, all at the same energy, at 298.15 K. The weight of a shape is exp(-E/RT).
+# The numbers of the checks come from a second calculation with forty digits. The still picture is figs/Q2/q2-07-many-poor-against-one-good.py.
+inputs:
+  - key: number
+    label: {en: "Number of higher shapes", vi: "Số dạng cao hơn"}
+    min: 1
+    max: 60
+    step: 1
+    start: 20
+  - key: energy
+    label: {en: "How much higher they lie", vi: "Chúng nằm cao hơn bao nhiêu"}
+    unit: "kJ/mol"
+    min: 0
+    max: 12
+    step: 0.5
+    start: 5
+readout:
+  - key: low
+    label: {en: "Share of the low shape", vi: "Tỉ phần của dạng thấp"}
+    unit: "%"
+    digits: 1
+  - key: high
+    label: {en: "Share of all higher shapes", vi: "Tỉ phần của mọi dạng cao hơn"}
+    unit: "%"
+    digits: 1
+  - key: need
+    label: {en: "Higher shapes needed for one half", vi: "Số dạng cao hơn cần để chiếm một nửa"}
+    unit: ""
+    digits: 1
+  - key: mixture
+    label: {en: "Gibbs energy of the mixture", vi: "Năng lượng Gibbs của hỗn hợp"}
+    unit: "kJ/mol"
+    digits: 2
+say:
+  crowd:
+    en: "The crowd wins. Each higher shape is rare, but together they are most of the molecules."
+    vi: "Đám đông thắng. Mỗi dạng cao hơn đều hiếm, nhưng gộp lại chúng chiếm phần lớn số phân tử."
+  equal:
+    en: "About half and half. The number of the shapes makes up for their energy."
+    vi: "Khoảng một nửa mỗi bên. Số lượng dạng bù lại cho năng lượng của chúng."
+  part:
+    en: "The low shape leads, but you cannot leave out the others."
+    vi: "Dạng thấp chiếm nhiều nhất, nhưng bạn không thể bỏ qua các dạng khác."
+  few:
+    en: "The higher shapes hardly count at this temperature."
+    vi: "Ở nhiệt độ này các dạng cao hơn hầu như không đáng kể."
+checks:
+  - in: {number: 20, energy: 5}
+    out: {low: 27.3138889451, high: 72.6861110549, need: 7.51557307132, mixture: -3.21712811346, say: crowd}
+  - in: {number: 1, energy: 5}
+    out: {low: 88.2568091234, high: 11.7431908766, need: 7.51557307132, mixture: -0.309669665969, say: part}
+  - in: {number: 1, energy: 0}
+    out: {low: 50, high: 50, need: 1, mixture: -1.71828207577, say: equal}
+  - in: {number: 2, energy: 2.5}
+    out: {low: 57.8188512144, high: 42.1811487856, need: 2.74145455394, mixture: -1.3581097915, say: equal}
+  - in: {number: 60, energy: 12}
+    out: {low: 67.8393968807, high: 32.1606031193, need: 126.563665418, mixture: -0.961902469682, say: part}
+  - in: {number: 60, energy: 0}
+    out: {low: 1.6393442623, high: 98.3606557377, need: 1, mixture: -10.1906796632, say: crowd}
+  - in: {number: 7, energy: 5}
+    out: {low: 51.7759308185, high: 48.2240691815, need: 7.51557307132, mixture: -1.63176057592, say: equal}
+  - in: {number: 4, energy: 8}
+    out: {low: 86.3051483505, high: 13.6948516495, need: 25.2080564461, mixture: -0.365103104778, say: part}
+  - in: {number: 1, energy: 12}
+    out: {low: 99.2160777156, high: 0.783922284391, need: 126.563665418, mixture: -0.0195096671944, say: few}

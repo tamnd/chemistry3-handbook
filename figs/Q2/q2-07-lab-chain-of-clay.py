@@ -20,7 +20,7 @@ def clay(c, atoms, at, scale, turn, tilt):
     return [p[:2] for p in out]
 
 
-def strip(c, p, q, text, color, off):
+def strip(c, p, q, text, color, off, at):
     """A strip of paper beside the line from p to q."""
     p, q = np.array(p), np.array(q)
     u = (q - p) / np.linalg.norm(q - p)
@@ -29,8 +29,7 @@ def strip(c, p, q, text, color, off):
     c.path([tuple(a - 0.16 * n), tuple(b - 0.16 * n), tuple(b + 0.16 * n), tuple(a + 0.16 * n)], closed=True, color=color, fill=tint(color, 0.85), width=0.9)
     for r, s in ((p, a), (q, b)):
         c.segment(tuple(r), tuple(s), color=color, width=0.6, dash="dotted")
-    m = (a + b) / 2 + 0.42 * np.sign(off) * n
-    words(c, m[0], m[1], text, color=color)
+    words(c, *at, text, color=color)
 
 
 @figure("q2-07-lab-chain-of-clay", size=(FULL, 2.7), aspect="auto", kind="drawing",
@@ -40,8 +39,8 @@ def clays(c):
     one, two = chain("aa"), chain("+a")
     assert (round(K * dist(one[0][1], one[3][1]), 1), round(K * dist(two[0][1], two[3][1]), 1), round(K * dist(one[0][1], one[4][1]), 1)) == (15.1, 11.5, 19.6)
     p = clay(c, one, (3.4, 3.7), 1.12, 0, 0)
-    strip(c, p[0], p[3], "anti, 15.1 cm", HYBRID, -1.35)
+    strip(c, p[0], p[3], "anti, 15.1 cm", HYBRID, -1.35, (5.2, 1.5))
     q = clay(c, two, (10.2, 3.7), 1.12, 20, -25)
-    strip(c, q[0], q[3], "gauche, 11.5 cm", EXACT, -1.35)
+    strip(c, q[0], q[3], "gauche, 11.5 cm", EXACT, 0.75, (7.9, 4.6))
     lines(c, 3.4, 0.4, "a a: flat on the table")
     lines(c, 10.2, 0.4, "+ a: the first bond is turned")

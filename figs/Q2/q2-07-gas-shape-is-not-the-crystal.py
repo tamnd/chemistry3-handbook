@@ -24,7 +24,7 @@ def two(c):
     charge(c, 1.75, 4.45, "+", 0.2)
     charge(c, 5.05, 4.35, "−", 0.2)
     dashes(c, (6.9, 0.9), (6.9, 5.9))
-    with_bonds(c, 4, (10.2, 3.6), scale=0.85)
+    with_bonds(c, 4, (10.2, 3.6), scale=0.85, turn=-20, tilt=14, ends=(0, 2, 3))
     words(c, 3.4, 6.55, "in the crystal")
     words(c, 10.2, 6.55, "in the gas")
     lines(c, 3.4, 0.4, "the neighbours hold the charges", color=GREY)

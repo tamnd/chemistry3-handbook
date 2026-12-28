@@ -15,7 +15,7 @@ Butane and its place on the curve. On the screen you can turn the bond with the 
 Only the points at the bottom of the three valleys are shapes that the molecule rests in. The others are held by hand. If you let go at 90 degrees, the molecule slides to gauche.
 
 ::: figure fig:cnf-four-methods {fig=q2-07-butane-by-four-methods width=1}
-The energy of butane against the angle of its middle bond. Black line: the curve fitted to measurements in the gas. Orange: the force field MMFF94. Grey: GFN2-xTB. Blue: B3LYP-D4/def2-TZVP at shapes of B3LYP-D4/def2-SVP. Red: MP2/def2-TZVP at the same shapes. All points computed here. Each method has its own zero at 180°.
+The energy of butane against the angle of its middle bond. Black line: the curve fitted to measurements in the gas. Orange: the force field MMFF94. Teal: GFN2-xTB. Blue: B3LYP-D4/def2-TZVP at shapes of B3LYP-D4/def2-SVP. Red: MP2/def2-TZVP at the same shapes. All points computed here. Each method has its own zero at 180°.
 :::
 
 {{FOURTEXT}}

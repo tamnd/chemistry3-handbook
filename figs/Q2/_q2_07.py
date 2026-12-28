@@ -115,8 +115,8 @@ def fitted(a):
 HOLDS = {1: ((12, 0),), 2: ((12, 0),), 3: ((6, 5), (7, 5)), 4: ((6, 4), (7, 4)), 5: ((6, 5),), 7: ((7, 5),), 8: ((6, 4),), 9: ((6, 5), (7, 5)), 10: ((6, 4), (7, 4))}
 
 
-def with_bonds(c, shape, at, scale=0.72, turn=-20, tilt=14, size=1.0, color="#1D4ED8", width=1.2, ends=(0, 2, 3)):
-    """A shape of alanine, with the hydrogen of N-H or O-H and the atom that holds it joined by a dashed line. The nitrogen is on the left and the acid group on the right."""
+def with_bonds(c, shape, at, scale=0.72, turn=-15, tilt=-15, size=1.0, color="#1D4ED8", width=1.2, ends=(1, 3, 0)):
+    """A shape of alanine, with the hydrogen of N-H or O-H and the atom that holds it joined by a dashed line. The nitrogen stands up, and the acid group is on the right."""
     atoms = turned(alanine(shape), *ends)
     spots = molecule(c, atoms, at, scale=scale, turn=turn, tilt=tilt, size=size)
     for h, x in HOLDS.get(shape, ()):

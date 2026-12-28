@@ -1,5 +1,5 @@
 """Q2, Chapter 7, fig:cnf-shares-t. The share of anti butane from 40 to 1200 K, for one anti shape and two gauche shapes that lie 2.76 kJ/mol higher."""
-from _q2_07 import FULL, GREY, XTB, dashes, figure, graph, measured, np, page, shares, through, words
+from _q2_07 import FULL, GREY, XTB, computed, dashes, figure, graph, np, page, shares, through, words
 
 
 @figure("q2-07-shares-of-butane", size=(FULL, 2.9), aspect="auto", kind="graph",
@@ -12,5 +12,5 @@ def share(c):
     dashes(c, f(0, 100 / 3), f(1200, 100 / 3))
     words(c, *f(1190, 26), "one third: only the number of shapes counts", pos="left", gap=0, color=GREY)
     for t in (100, 298.15, 1000):
-        measured(c, [f(t, of(t))], color=XTB)
+        computed(c, [f(t, of(t))], color=XTB)
         words(c, *f(t + 12, of(t) + 5), f"{t:.0f} K: {of(t):.1f} \\%", pos="right", gap=0)
