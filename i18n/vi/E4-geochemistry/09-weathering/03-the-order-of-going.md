@@ -102,7 +102,7 @@ Ba hạt với tốc độ và kích thước của chúng. Thể tích mol củ
 
 ::: check chk:wea-the-order-of-going
 1. Hãy tính đời của ba hạt trong @fig:wea-check-next và cho biết thứ tự.
-2. Trong 1000 năm, bề mặt của một hạt andesine lùi vào bao nhiêu micromét? Với kích thước 1 mm, nó tồn tại 34 000 năm.
+2. Trong 1000 năm, bề mặt của một hạt andesine lùi vào bao nhiêu micrômét? Với kích thước 1 mm, nó tồn tại 34 000 năm.
 3. Một người bạn nói: "Hạt to được che chở ở bên trong, nên bề mặt của nó lùi vào chậm hơn." Dòng nào của @der:wea-life trả lời câu này?
 4. Cát ở bãi biển thường gần như chỉ có thạch anh. Hãy nêu một lí do thuộc về lực và một lí do thuộc về phản ứng.
 :::

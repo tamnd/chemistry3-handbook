@@ -162,7 +162,7 @@ Một thứ granite tự nghĩ ra có, tính theo thể tích, 30 phần trăm t
 ::: exercise exr:wea-a-stone-for-a-step {level=3 kind=context}
 Một ngôi làng muốn có bậc đá mới trước cửa hội trường. Có ba thứ đá để chọn: đá hoa, tức là calcite, một thứ granite có andesine, và đá quartzite, gần như chỉ có thạch anh. Mưa rơi lên bậc đá, 1000 L trên mỗi mét vuông trong một năm.
 
-- *(a)* Giả sử mỗi lít nước mang theo 10 mg calcite trước khi chảy khỏi đá hoa. Mỗi năm đá hoa mất bao nhiêu micromét? Khối lượng riêng của nó là 2,71 g/cm³.
+- *(a)* Giả sử mỗi lít nước mang theo 10 mg calcite trước khi chảy khỏi đá hoa. Mỗi năm đá hoa mất bao nhiêu micrômét? Khối lượng riêng của nó là 2,71 g/cm³.
 - *(b)* Người ta khắc vào đá hoa những chữ sâu 1 mm. Theo ước lượng này, chữ còn đọc được bao lâu?
 - *(c)* Hãy dùng đời của một hạt andesine 1 mm trong cốc. Bề mặt của andesine lùi vào nhanh bao nhiêu? Vì sao bậc đá vẫn xù xì sớm hơn hẳn so với con số này?
 - *(d)* Đá hoa dễ khắc, granite khó khắc, quartzite còn khó hơn. Hãy lập một bảng ghi mỗi thứ đá cho gì và đòi gì.
