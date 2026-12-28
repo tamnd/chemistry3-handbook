@@ -1,0 +1,12 @@
+key: epadisinfection2020
+type: report
+title: "Disinfection Profiling and Benchmarking: Technical Guidance Manual"
+publisher: U.S. Environmental Protection Agency, Office of Water
+year: 2020
+number: "EPA 815-R-20-003"
+url: https://www.epa.gov/system/files/documents/2022-02/disprof_bench_3rules_final_508.pdf
+accessed: 2026-12-28
+open: true
+note: "Read: Section 4.4.3 with Table 4-2, Appendix E on tracer studies and Appendix G on baffling factors. The report calls its five factors rough estimates."
+uses:
+  T6/07: "The time after which a tenth of the water has left a tank, and the five classes of guiding walls."
