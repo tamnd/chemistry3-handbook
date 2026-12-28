@@ -24,7 +24,7 @@ chbFigure("hab-move-the-pressure", (function () {
       out += '<path d="M' + path.join(" L") + '" fill="none" stroke="' + MAIN + '" stroke-width="2.4"/>';
       out += line(X(v.celsius), Y0, X(v.celsius), Y(m.share), "stroke-dasharray:3 3;stroke-opacity:0.6") + '<circle cx="' + X(v.celsius).toFixed(1) + '" cy="' + Y(m.share).toFixed(1) + '" r="5.5" fill="' + MAIN + '"/>';
       out += '<circle cx="' + (X1 - 6) + '" cy="52" r="3" fill="' + OLD + '"/>' + text(X1 - 14, 56, vi ? "đo năm 1923: 10, 30, 50, 100 atm" : "measured in 1923: 10, 30, 50, 100 atm", "end", OLD);
-      return out + text((X0 + X1) / 2, Y0 + 35, vi ? "nhiệt độ, °C; đường cong: mô hình khí lý tưởng" : "temperature, °C; the curve is a model for ideal gases");
+      return out + text((X0 + X1) / 2, Y0 + 35, vi ? "nhiệt độ, °C; đường cong: mô hình khí lí tưởng" : "temperature, °C; the curve is a model for ideal gases");
     },
   };
 })());

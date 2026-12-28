@@ -1,0 +1,59 @@
+# E4, chapter 4. Dry mantle rock rises, and the start of melting falls faster than its temperature. The reader chooses how hot it is and how deep it stands.
+# rock = top + 0.5 degrees for each km. start = 1120.661 + 132.899 p - 5.104 p^2 with p in GPa (Hirschmann 2000), and p = 3300 kg/m3 * 9.80665 m/s2 * depth.
+# The still picture is figs/E4/e4-04-fire.py (pressure holds it solid).
+inputs:
+  - key: top
+    label: {en: "How hot it would arrive at the top", vi: "Nhiệt độ khi lên tới mặt nếu không nóng chảy"}
+    unit: "°C"
+    min: 1250
+    max: 1450
+    step: 25
+    start: 1350
+  - key: depth
+    label: {en: "Depth", vi: "Độ sâu"}
+    unit: "km"
+    min: 0
+    max: 120
+    step: 1
+    start: 100
+readout:
+  - key: rock
+    label: {en: "Rock, if it did not melt", vi: "Đá, nếu không nóng chảy"}
+    unit: "°C"
+    digits: 0
+  - key: start
+    label: {en: "Start of melting", vi: "Bắt đầu nóng chảy"}
+    unit: "°C"
+    digits: 0
+say:
+  solid:
+    en: "The pressure holds it solid. Let the rock rise."
+    vi: "Áp suất giữ đá ở thể rắn. Hãy cho đá đi lên."
+  begins:
+    en: "Here the first film of melt appears. Nobody has heated the rock."
+    vi: "Ở đây màng nóng chảy đầu tiên xuất hiện. Không ai đun nóng đá cả."
+  melts:
+    en: "The rock is above its start of melting. A small part of it is liquid, and this cools it."
+    vi: "Đá đã vượt nhiệt độ bắt đầu nóng chảy. Một phần nhỏ của nó hoá lỏng, và điều này làm nó nguội bớt."
+# By hand: in 100 km the pressure is 3.24 GPa, and the start is 1120.7 + 430.1 - 53.5 = 1497 °C. The rock has 1350 + 50 = 1400 °C.
+checks:
+  - in: {top: 1350, depth: 100}
+    out: {rock: 1400, start: 1497.29405134, say: solid}
+  - in: {top: 1350, depth: 80}
+    out: {rock: 1390, start: 1430.52007492, say: solid}
+  - in: {top: 1350, depth: 66}
+    out: {rock: 1383, start: 1381.23388285, say: begins}
+  - in: {top: 1350, depth: 50}
+    out: {rock: 1375, start: 1322.34101605, say: melts}
+  - in: {top: 1350, depth: 30}
+    out: {rock: 1365, start: 1244.87624732, say: melts}
+  - in: {top: 1300, depth: 51}
+    out: {rock: 1325.5, start: 1326.10200117, say: begins}
+  - in: {top: 1450, depth: 101}
+    out: {rock: 1500.5, start: 1500.52049684, say: begins}
+  - in: {top: 1450, depth: 100}
+    out: {rock: 1500, start: 1497.29405134, say: begins}
+  - in: {top: 1250, depth: 36}
+    out: {rock: 1268, start: 1268.56469122, say: begins}
+  - in: {top: 1250, depth: 120}
+    out: {rock: 1310, start: 1559.79171085, say: solid}

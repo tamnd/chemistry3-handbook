@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Ruby (hồng ngọc) màu đỏ. Theo mục trước, một chất rắn đỏ có vùng cấm gần 2,0 eV. Vậy ruby có vùng cấm 2,0 eV phải không? Không. Vùng cấm của nó khoảng 9,5 eV [@strehlow1973], lớn ngang với muối ăn. Có thứ gì đó ngồi *trong* vùng cấm.
+Ruby (hồng ngọc) màu đỏ. Theo mục trước, một chất rắn đỏ có vùng cấm gần 2,0 eV. Vậy ruby có vùng cấm 2,0 eV phải không? Không. Vùng cấm của nó khoảng 9,5 eV [@strehlow1973], lớn ngang với muối ăn. Có thứ gì đó nằm *trong* vùng cấm.
 
 ## Bậc thềm hay vết cắn {#sec:mse-step-or-hill}
 
@@ -28,11 +28,11 @@ Một trăm chỗ cho ion kim loại, vẽ trải phẳng. Trong mẩu bên trá
 
 Ion chromium có ba electron d, và sáu hàng xóm oxygen (oxi) của nó tách các orbital d thành hai nhóm (@sec:hue-windows). Giữa hai nhóm ấy có những cú nhảy 2,2 và 3,0 eV, ở 560 và 414 nm. Các mức này thuộc về *ion*. Chúng không chạy khắp tinh thể, vì ion chromium kế tiếp ở cách đó mấy chỗ. Vậy chúng không phải là vùng. Chúng là hai vết cắn trong một viên đá không màu.
 
-Màu xanh lam của các muối đồng cũng là câu chuyện ấy. Ion đồng giữ một vết cắn ở màu đỏ và xa hơn nữa, còn phần kia của tinh thể chỉ là cái khung. Nhà của chuyện này là @sec:hue-titanium, và chúng tôi không kể lại. Ở đây bạn chỉ cần một dòng: một màu như thế đến từ một ion và các hàng xóm gần nhất của nó, và bạn gặp lại nó trong dung dịch, nơi chẳng có tinh thể nào.
+Màu xanh lam của các muối đồng cũng là câu chuyện ấy. Ion đồng giữ một vết cắn ở màu đỏ và xa hơn nữa, còn phần kia của tinh thể chỉ là cái khung. Chuyện này đã được kể ở @sec:hue-titanium, nên chúng tôi không kể lại. Ở đây bạn chỉ cần một dòng: một màu như thế đến từ một ion và các hàng xóm gần nhất của nó, và bạn gặp lại nó trong dung dịch, nơi chẳng có tinh thể nào.
 
 ## Muối có khuyết tật {#sec:mse-yellow-salt}
 
-Muối ăn có thể màu vàng. Vùng cấm của nó khoảng 8,5 eV và không dính dáng gì đến chuyện này. Trong muối vàng, vài ion chloride bị thiếu, và một electron ngồi ở chỗ trống ấy. Nó lấy ánh sáng quanh 465 nm [@chen2010], và tinh thể trông vàng vì phần xanh lam đã mất. Trong đó không có nguyên tử lạ nào, chỉ có một khuyết tật. Chương 9 kể trọn câu chuyện (@sec:vac-electron).
+Muối ăn có thể màu vàng. Vùng cấm của nó khoảng 8,5 eV và không dính dáng gì đến chuyện này. Trong muối vàng, vài ion chloride bị thiếu, và một electron ở chỗ trống ấy. Nó lấy ánh sáng quanh 465 nm [@chen2010], và tinh thể trông vàng vì phần xanh lam đã mất. Trong đó không có nguyên tử lạ nào, chỉ có một khuyết tật. Chương 9 kể trọn câu chuyện (@sec:vac-electron).
 
 (Bảng ở @sec:mse-row ghi 8,97 eV cho muối ăn, còn ở đây là 8,5. Cả hai số đều đã được in ra, từ những phép đo khác nhau [@strehlow1973; @chen2010]. Cả hai đều nằm sâu trong vùng tử ngoại, nên với màu thì không có gì khác.)
 

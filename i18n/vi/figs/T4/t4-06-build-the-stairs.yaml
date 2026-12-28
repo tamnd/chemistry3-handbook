@@ -1,0 +1,7 @@
+"temperature, °C": "nhiệt độ, °C"
+"conversion, percent": "độ chuyển hoá, phần trăm"
+"bed": "tầng"
+"in": "vào"
+"end, \\%": "ra, \\%"
+"computed": "tính ra"
+"The map of conversion against temperature with a staircase whose coolers end at 480 degrees Celsius. Bed 1 starts at 420 degrees and ends at 615 degrees and 65.1 percent. The next beds end at 85.6 percent, at 92.7 percent and at 94.6 percent, each step shorter than the one before.": "Bản đồ độ chuyển hoá theo nhiệt độ với một cầu thang có các chỗ làm mát dừng ở 480 độ C. Tầng 1 bắt đầu ở 420 độ và kết thúc ở 615 độ và 65,1 phần trăm. Các tầng sau kết thúc ở 85,6 phần trăm, ở 92,7 phần trăm và ở 94,6 phần trăm, bậc sau ngắn hơn bậc trước."

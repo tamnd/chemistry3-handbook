@@ -1,0 +1,1 @@
+- Fixed: T4 Chapter 3 in Vietnamese: the notes speak of the town with its bottles of fizzy drink, not of gas cylinders.

@@ -1,0 +1,59 @@
+title: Năng lượng biết nhảy
+budget: 38
+concepts: [forster-transfer, forster-radius, dexter-exchange, photosensitizer]
+figures:
+  - p9-07-opening-two-dyes-on-a-string
+  - p9-07-three-views-a-jump
+  - p9-07-three-signs
+  - p9-07-check-is-it-a-jump
+  - p9-07-no-photon-between
+  - p9-07-two-small-antennas
+  - p9-07-third-power-twice
+  - p9-07-sixth-power-curve
+  - p9-07-all-or-nothing
+  - p9-07-check-double-the-distance
+  - p9-07-overlap-of-two-proteins
+  - p9-07-slide-the-taker
+  - p9-07-arrows-and-directions
+  - p9-07-reach-of-four-pairs
+  - p9-07-check-better-pair
+  - p9-07-share-to-distance
+  - p9-07-where-the-ruler-is-blind
+  - p9-07-check-give-the-doubt
+  - p9-07-twenty-laboratories
+  - p9-07-three-strings
+  - p9-07-spread-of-a-share
+  - p9-07-check-one-laboratory-alone
+  - p9-07-electrons-change-places
+  - p9-07-two-reaches
+  - p9-07-triplets-need-a-touch
+  - p9-07-error-a-flying-photon
+  - p9-07-summary-a-ruler-of-light
+  - p9-07-problem-two-curves
+  - p9-07-problem-hinge-protein
+  - p9-07-problem-two-distances
+  - p9-07-problem-exchange-or-dipole
+sources:
+  - hellenkamp2018
+  - hellenkamp2017preprint
+  - forster1948
+  - dexter1953
+  - haugland1969
+  - stryer1967
+  - mathur2023
+  - hacker2025
+  - mazor2015
+  - wikipediafret2026
+  - wikipediadexter2026
+  - wikipediaphotosensitizer2026
+  - wikipediasingletoxygen2026
+  - fpbasespectra2026
+  - fpbasemturquoise2026
+  - fpbasemvenus2026
+  - fpbaseterms2026
+sims: []
+data: [twenty-laboratories, glowing-spectra]
+source: content/P9-photochemistry/07-energy-that-jumps/chapter.yaml
+source_hash: a7ef9ba7
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure e4-09-check-brake-or-not from figs/E4/e4-09-brake.py, function brake; fig:wea-check-brake -->
-<metadata id="m3-figure">{"name": "e4-09-check-brake-or-not", "source": "figs/E4/e4-09-brake.py", "function": "brake", "labels": ["fig:wea-check-brake"], "sha256": "c4954c4a3c09fd14cce3633e2ba8553deb00b5c45289cb70aa399c5450198e59", "kind": "drawing", "alt": "A table with four changes: a cold winter; a hundred years of coal, oil and gas; volcanoes give twice as much for a million years; the Sun grows brighter over a hundred million years. The column for the answer is empty."}</metadata>
+<metadata id="m3-figure">{"name": "e4-09-check-brake-or-not", "source": "figs/E4/e4-09-brake.py", "function": "brake", "labels": ["fig:wea-check-brake"], "sha256": "0ffb3979c99b4b9e13be924bc3b65bad7a93e8eeee4eaab0ba8f0cb93432911a", "kind": "drawing", "alt": "A table with four changes: a cold winter; a hundred years of coal, oil and gas; volcanoes give twice as much for a million years; the Sun grows brighter over a hundred million years. The column for the answer is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

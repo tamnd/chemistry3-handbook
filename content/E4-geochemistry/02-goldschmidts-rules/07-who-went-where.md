@@ -33,7 +33,7 @@ Ten elements, two columns of numbers and one friend. You find out who left, you 
 1. Divide the two numbers of aluminium. Write the result at the top of your sheet. You will need it ten times.
 2. For each element divide the crust by the chondrite, and then divide by the number of step 1. Keep two digits.
 3. Put the ten factors in order, from large to small.
-4. Draw a line between 0.1 and 1. Write *kept* above it and *lost* below it.
+4. Draw a line at 0.1. Write *kept* above it and *lost* below it.
 5. Colour each element with its class from the table.
 6. Compare. What do you expect for a green element, and what for all the others? Mark each one that does not fit.
 

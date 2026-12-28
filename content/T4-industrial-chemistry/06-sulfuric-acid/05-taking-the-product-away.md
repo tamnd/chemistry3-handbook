@@ -28,7 +28,7 @@ Behind bed 3 the conversion is 96.84 percent. So 3.16 percent of the dioxide are
 *After the washing* the gas has 0.37 percent of dioxide, 7.2 percent of oxygen, and no trioxide. It comes to bed 4 at 430 °C. There is so little to react that it gets warmer by only 11 K. At 441 °C the curve for this thin gas stands at 98.0 percent.
 
 *Put the two together.* Of the 3.16 percent, 98.0 percent react and 2.0 percent are left:
-$$ 3.16\ \% \times 0.020 = 0.063\ \%. $$
+$$ \qty{3.16}{}\ \% \times \qty{0.020}{} = \qty{0.063}{}\ \%. $$
 The conversion of the plant is 99.94 percent.
 
 *Look back.* The same bed that brought us from 96.8 to 98.2 percent now takes us to 99.94. What is left fell from 1.80 to 0.06 percent, to a thirtieth. This is on paper, with a bed that goes to the curve. Real plants with double absorption reach 99.5 to 99.8 percent [@ober2002].

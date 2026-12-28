@@ -9,7 +9,7 @@ inputs:
     step: 0.5
     start: 8
   - key: s
-    label: {en: "Spread of the widths, nm", vi: "Độ rải của các bề rộng, nm"}
+    label: {en: "Spread of the widths, nm", vi: "Độ phân tán của các bề rộng, nm"}
     min: 0.2
     max: 1.2
     step: 0.1
@@ -19,19 +19,19 @@ readout:
     label: {en: "Middle of the step at <var>x</var> =", vi: "Giữa bậc ở <var>x</var> ="}
     digits: 2
   - key: low
-    label: {en: "Lower end of the green piece, <var>x</var> =", vi: "Đầu dưới của phần xanh, <var>x</var> ="}
+    label: {en: "Lower end of the green piece, <var>x</var> =", vi: "Đầu dưới của mẩu màu lục, <var>x</var> ="}
     digits: 2
   - key: high
-    label: {en: "Upper end of the green piece, <var>x</var> =", vi: "Đầu trên của phần xanh, <var>x</var> ="}
+    label: {en: "Upper end of the green piece, <var>x</var> =", vi: "Đầu trên của mẩu màu lục, <var>x</var> ="}
     digits: 2
   - key: top
-    label: {en: "Highest bar", vi: "Cột cao nhất"}
+    label: {en: "Highest bar", vi: "Thanh cao nhất"}
     unit: "mL/(g nm)"
     digits: 2
 say:
   alike:
     en: "The holes are nearly alike. The curve has a steep step, and the list has one or two high bars."
-    vi: "Các lỗ gần như giống nhau. Đường cong có một bậc dốc, và danh sách có một hai cột cao."
+    vi: "Các lỗ gần như giống nhau. Đường cong có một bậc dốc, và danh sách có một hai thanh cao."
   some:
     en: "The widths differ a little. The step leans, and the list is a small hill."
     vi: "Các bề rộng khác nhau một chút. Bậc nghiêng đi, và danh sách là một ngọn đồi nhỏ."

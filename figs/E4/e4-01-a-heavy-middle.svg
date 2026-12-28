@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-01-a-heavy-middle from figs/E4/e4-01-earth.py, function heavy_middle; fig:wtc-heavy-middle -->
-<metadata id="m3-figure">{"name": "e4-01-a-heavy-middle", "source": "figs/E4/e4-01-earth.py", "function": "heavy_middle", "labels": ["fig:wtc-heavy-middle"], "sha256": "5dee54d4dbcac8e8625f6f56f9d832e5f842dfc821f3132341c396f1d60db2ac", "kind": "graph", "alt": "The turning number on the upright axis falls in a straight line from 0.4 to 0.26, while the share of the mass in the core grows from 16 to 60 percent. A dashed line at 0.3307 meets the model at 37 percent. A filled dot at 32.5 percent shows the measured Earth, a little below the model."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-a-heavy-middle", "source": "figs/E4/e4-01-earth.py", "function": "heavy_middle", "labels": ["fig:wtc-heavy-middle"], "sha256": "e3c1842d445e477f9922e3359568b4a2854de7d5c4406c3b65cc393cedd7ba56", "kind": "graph", "alt": "The turning number on the upright axis falls in a straight line from 0.4 to 0.26, while the share of the mass in the core grows from 16 to 60 percent. A dashed line at 0.3307 meets the model at 37 percent. A filled dot at 32.5 percent shows the measured Earth, a little below the model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

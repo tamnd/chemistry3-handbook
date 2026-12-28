@@ -89,7 +89,7 @@ How can a gram have so much floor? It must be fine. A ball has little area for i
 *Question.* Balls of silica have the density $\rho = 2.2\ \mathrm{g/cm^3}$ and no holes. How wide are they if a gram has 217 m²?
 
 *Work.* A ball of the width $d$ has the area $\pi d^2$ and the mass $\rho\,\pi d^3/6$. So
-$$ A_\mathrm{s} = \frac{6}{\rho\,d}, \qquad d = \frac{6}{\rho A_\mathrm{s}} = \frac{6}{2.2\times10^{6}\ \mathrm{g/m^3}\times 217\ \mathrm{m^2/g}} = 1.3\times10^{-8}\ \mathrm{m}. $$
+$$ A_\mathrm{s} = \frac{6}{\rho\,d}, \qquad d = \frac{6}{\rho A_\mathrm{s}} = \frac{6}{\qty{2.2}{}\times10^{6}\ \mathrm{g/m^3}\times 217\ \mathrm{m^2/g}} = \qty{1.3}{}\times10^{-8}\ \mathrm{m}. $$
 
 *What it means.* 13 nm. Balls of this size could give the area. Or the grains are much larger and full of holes. The area cannot say which. The end of the curve in @fig:bet-silica-points knows more, and Chapter 7 reads it.
 :::

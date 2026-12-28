@@ -1,0 +1,8 @@
+"model": "mô hình"
+"constant of the door $k_\\mathrm{d}$, $\\mathrm{s^{-1}}$": "hằng số của cánh cửa $k_\\mathrm{d}$, $\\mathrm{s^{-1}}$"
+"$\\mathrm{P_B}$ : $\\mathrm{P_A}$ at the end": "$\\mathrm{P_B}$ : $\\mathrm{P_A}$ lúc cuối"
+"exit A": "lối ra A"
+"exit B": "lối ra B"
+"the shares decide: 0.1": "theo các phần: 0.1"
+"the passes decide: 10": "theo các ngọn đèo: 10"
+"A graph on powers of ten. The ratio P B to P A at the end against the constant of the door from 0.0001 to 100,000 per second. On the left it is flat at 0.1, the ratio of the shares. Between it rises through 1.1 at a door of 1 and 5.3 at a door of 10. On the right it is flat at 10, where the passes decide.": "Một đồ thị trên thang luỹ thừa của mười. Tỉ số P B trên P A lúc cuối theo hằng số của cánh cửa, từ 0,0001 đến 100 000 mỗi giây. Bên trái, đường nằm ngang ở 0,1, tỉ số của các phần. Ở giữa, nó tăng qua 1,1 khi cửa là 1 và 5,3 khi cửa là 10. Bên phải, nó nằm ngang ở 10, nơi các ngọn đèo quyết định."

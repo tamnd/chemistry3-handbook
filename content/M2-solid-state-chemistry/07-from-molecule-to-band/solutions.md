@@ -104,7 +104,7 @@ Row: $\alpha \pm \sqrt{2}\beta$ and $\alpha$. With two or three electrons the tr
 | 3 | 2.83 | 3 |
 | 4 | 2.83 | 2 |
 
-The row has its third level at $\alpha$, so the third and the fourth electron change nothing. In the triangle they must go into levels that push.
+The row has its second level at $\alpha$, so the third and the fourth electron change nothing. In the triangle they must go into levels that push.
 
 4. The triangle, and by a wide margin. This is what H₃⁺ has.
 :::

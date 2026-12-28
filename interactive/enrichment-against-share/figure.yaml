@@ -1,0 +1,58 @@
+# E4, chapter 5. How many times richer than its rock a batch of melt is, against the melted share (eq:ppm-batch). A model. The grey lines
+# are D = 0.01, 0.1, 1 and 10. The still picture is figs/E4/e4-05-batch.py, enrichment-against-share.
+inputs:
+  - key: power
+    label: {en: "D as a power of ten: the exponent", vi: "D là lũy thừa của mười: số mũ"}
+    min: -3
+    max: 1
+    step: 0.25
+    start: -1
+  - key: share
+    label: {en: "Melted share of the rock, percent", vi: "Phần đá đã nóng chảy, phần trăm"}
+    min: 1
+    max: 100
+    step: 1
+    start: 10
+readout:
+  - key: d
+    label: {en: "D, crystal over melt", vi: "D, tinh thể trên phần chảy"}
+    digits: 3
+  - key: rich
+    label: {en: "How many times richer the melt is", vi: "Phần chảy giàu hơn bao nhiêu lần"}
+    digits: 1
+  - key: first
+    label: {en: "The first drop, 1/D", vi: "Giọt đầu tiên, 1/D"}
+    digits: 1
+  - key: limit
+    label: {en: "With no seat at all, 1/F", vi: "Khi không có chỗ nào, 1/F"}
+    digits: 1
+say:
+  start:
+    en: "The start: D = 0.1 and a tenth melted. Now make D smaller. Does the ring climb without end?"
+    vi: "Lúc đầu: D = 0,1 và một phần mười đã chảy. Bây giờ hãy làm D nhỏ hơn. Vòng tròn có lên mãi không?"
+  flat:
+    en: "D = 1: the line is flat. The melt tells nothing about the share."
+    vi: "D = 1: đường nằm ngang. Phần chảy không nói gì về phần đã nóng chảy."
+  poorer:
+    en: "D is above 1: the melt is poorer than the rock, and it gets richer as more melts."
+    vi: "D lớn hơn 1: phần chảy nghèo hơn đá, và nó giàu lên khi chảy nhiều hơn."
+  share-decides:
+    en: "The share is larger than D. The melt is near 1/F, and D matters little."
+    vi: "Phần chảy lớn hơn D. Phần chảy gần với 1/F, và D ít quan trọng."
+  crystals-decide:
+    en: "D is as large as the share or larger. The seats in the crystals hold the melt down."
+    vi: "D bằng hoặc lớn hơn phần chảy. Các chỗ trong tinh thể giữ phần chảy ở mức thấp."
+# The numbers come from a second program, which solves the balance of masses by halving an interval and does not use the formula of the figure.
+checks:
+  - in: {power: -1, share: 10}
+    out: {d: 0.100000000000, rich: 5.263157894737, first: 10.000000000000, limit: 10.000000000000, say: start}
+  - in: {power: -2, share: 50}
+    out: {d: 0.010000000000, rich: 1.980198019802, first: 100.000000000000, limit: 2.000000000000, say: share-decides}
+  - in: {power: -0.5, share: 5}
+    out: {d: 0.316227766017, rich: 2.853747894199, first: 3.162277660168, limit: 20.000000000000, say: crystals-decide}
+  - in: {power: 0, share: 40}
+    out: {d: 1.000000000000, rich: 1.000000000000, first: 1.000000000000, limit: 2.500000000000, say: flat}
+  - in: {power: 1, share: 20}
+    out: {d: 10.000000000000, rich: 0.121951219512, first: 0.100000000000, limit: 5.000000000000, say: poorer}
+  - in: {power: -2.5, share: 1}
+    out: {d: 0.003162277660, rich: 76.157663792651, first: 316.227766016838, limit: 100.000000000000, say: share-decides}

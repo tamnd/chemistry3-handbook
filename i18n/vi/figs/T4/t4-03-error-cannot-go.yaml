@@ -1,0 +1,7 @@
+"temperature, °C": "nhiệt độ, °C"
+"methane that reacts, percent": "methane phản ứng, phần trăm"
+"what the model says": "điều mô hình nói"
+"\\textquotedblleft not at 25 °C,": "\\textquotedblleft không ở 25 °C,"
+"so never\\textquotedblright": "thì không bao giờ\\textquotedblright"
+"model: equilibrium at 1 bar, three of steam": "theo mô hình: cân bằng ở 1 bar, ba hơi nước"
+"A graph of the share of methane that reacts with steam at 1 bar against the temperature from 25 to 1000 degrees Celsius. A dashed flat line at zero shows the wrong idea: it does not go at 25 degrees, so it never goes. The true curve is zero up to about 200 degrees, reaches one half near 520 degrees and nearly one hundred percent at 800 degrees.": "Đồ thị phần methane phản ứng với hơi nước ở 1 bar theo nhiệt độ từ 25 đến 1000 độ C. Một đường đứt đoạn nằm ngang ở số không cho thấy ý sai: ở 25 độ nó không đi, vậy thì không bao giờ đi. Đường cong đúng bằng không cho đến khoảng 200 độ, đạt một nửa ở gần 520 độ và gần một trăm phần trăm ở 800 độ."

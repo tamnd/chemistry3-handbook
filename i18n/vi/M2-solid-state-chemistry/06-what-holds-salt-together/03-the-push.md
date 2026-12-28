@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các điện tích hút nhau, và phải có cái gì chặn chúng lại. Khi đám mây electron của hai ion bắt đầu chồng lên nhau, năng lượng tăng rất dốc. Ở @sec:cyc-how-sudden, lực đẩy có dạng $b/r^n$, và số mũ Born $n$ lấy từ một bảng: với muối là 8. Bảng ghi một số tròn cho mỗi loại ion. Không phép đo nào trên muối góp vào con số ấy.
 
-Ở đây có hai điều chưa ổn. Con số là đi vay. Và thuyết lượng tử không cho lí do nào để có một luỹ thừa của $r$. Càng ra ngoài, đám mây electron càng loãng đi theo hàm mũ, vậy chỗ chồng lên nhau của hai đám mây cũng phải như thế. Năm 1932, Max Born và Joseph Mayer viết lực đẩy theo dạng này [@bornmayer1932]:
+Ở đây có hai điều chưa ổn. Con số ấy là đi vay. Và thuyết lượng tử không cho lí do nào để có một luỹ thừa của $r$. Càng ra ngoài, đám mây electron càng loãng đi theo hàm mũ, vậy chỗ chồng lên nhau của hai đám mây cũng phải như thế. Năm 1932, Max Born và Joseph Mayer viết lực đẩy theo dạng này [@bornmayer1932]:
 
 $$ E(r) = -\frac{M_\mathrm{A}C\,\lvert z_+z_-\rvert}{r} + b\,\mathrm{e}^{-r/\ell}. $$ {#eq:hld-born-mayer}
 

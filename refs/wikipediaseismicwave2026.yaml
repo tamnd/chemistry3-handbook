@@ -9,3 +9,4 @@ open: true
 note: "The kinds of waves of an earthquake and what they go through."
 uses:
   E4/01: "P waves go through solids and liquids, S waves only through solids."
+  E4/04: "S waves go through the mantle and not through the outer core."

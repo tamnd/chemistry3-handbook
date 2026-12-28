@@ -98,7 +98,7 @@ Three samples of polyethylene have the densities 0.918, 0.940 and 0.960 g/cm³. 
 
 ::: exercise exr:ole-best-selectivity {level=3 kind=derivation}
 A plant lets the share $x$ of the ethene react in each pass. The more reacts, the more burns: $S = S_0 - ax$. The rest goes round, and moving it costs money. For one tonne of ethylene oxide the plant pays
-$$ C = \frac{0.637}{S_0 - ax}\left(p + \frac{q}{x}\right), $$
+$$ C = \frac{\qty{0.637}{}}{S_0 - ax}\left(p + \frac{q}{x}\right), $$
 with $p = 1000$ dollars for a tonne of ethene and $q = 20$ dollars for each tonne that goes through the reactor. All numbers are invented.
 
 - *(a)* Say in words why $C$ is large when $x$ is close to zero, and why it is large again when $x$ is large.

@@ -247,7 +247,7 @@ In *(c)* divide the condition for the best temperature by the speed itself. In *
 | 440 | 0.79 | 0.50 | 0.40 |
 | 465 | 1.40 | 0.66 | 0.47 |
 | 490 | 2.39 | 0.87 | 0.32 |
-| 504 | 3.20 | 1 | 0 |
+| 504 | 3.18 | 1 | 0 |
 
 *(e)* 25 degrees too hot cost a third of the speed, and 39 degrees too hot cost all of it. 25 degrees too cold cost only a sixth. So it is better to be a little too cold. Only not too much, since then the bed goes out (@sec:hab-lit).
 :::

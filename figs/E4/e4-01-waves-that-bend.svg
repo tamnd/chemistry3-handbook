@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="223.27pt" viewBox="0 0 378.1 223.27">
 <!-- figure e4-01-waves-that-bend from figs/E4/e4-01-earth.py, function waves; fig:wtc-waves -->
-<metadata id="m3-figure">{"name": "e4-01-waves-that-bend", "source": "figs/E4/e4-01-earth.py", "function": "waves", "labels": ["fig:wtc-waves"], "sha256": "5dee54d4dbcac8e8625f6f56f9d832e5f842dfc821f3132341c396f1d60db2ac", "kind": "drawing", "alt": "A cut through the Earth with an earthquake at the top. On the right half, blue lines of P waves go through the mantle, and others enter the violet core, bend at its border and come out below. On the left half, red lines of S waves go through the mantle, and those that meet the core end there."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-waves-that-bend", "source": "figs/E4/e4-01-earth.py", "function": "waves", "labels": ["fig:wtc-waves"], "sha256": "e3c1842d445e477f9922e3359568b4a2854de7d5c4406c3b65cc393cedd7ba56", "kind": "drawing", "alt": "A cut through the Earth with an earthquake at the top. On the right half, blue lines of P waves go through the mantle, and others enter the violet core, bend at its border and come out below. On the left half, red lines of S waves go through the mantle, and those that meet the core end there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

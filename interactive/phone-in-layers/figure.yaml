@@ -25,25 +25,25 @@ readout:
 say:
   glass:
     en: "Cover glass. Its job is to show the picture and to stay without scratches. So it is clear, and it is harder than a key."
-    vi: "Kính mặt trước. Việc của nó là cho thấy hình và không bị xước. Vì thế nó trong suốt và cứng hơn chìa khóa."
+    vi: "Kính mặt trước. Việc của nó là cho thấy hình và không bị xước. Vì thế nó trong suốt và cứng hơn chìa khoá."
   film:
     en: "The film that feels a finger. It must conduct, and light must go through it. Few solids can do both, and indium tin oxide is one of them."
-    vi: "Màng cảm nhận ngón tay. Nó phải dẫn điện, và ánh sáng phải đi qua được. Ít chất rắn làm được cả hai việc, và oxit thiếc inđi là một trong số đó."
+    vi: "Màng cảm nhận ngón tay. Nó phải dẫn điện, và ánh sáng phải đi qua được. Ít chất rắn làm được cả hai việc, và indium tin oxide là một trong số đó."
   screen:
     en: "The screen with its lights. The small lamps behind it hold gallium."
-    vi: "Màn hình và các đèn của nó. Những đèn nhỏ phía sau có chứa gali."
+    vi: "Màn hình và các đèn của nó. Những đèn nhỏ phía sau có gallium."
   frame:
     en: "The frame. It holds all other parts and must not stay bent. Here it is an alloy of aluminium, because it is light."
-    vi: "Khung máy. Nó giữ mọi phần khác và không được cong mãi. Ở đây khung là hợp kim nhôm, vì hợp kim này nhẹ."
+    vi: "Khung. Nó giữ mọi chi tiết khác và không được cong mãi. Ở đây khung là hợp kim nhôm, vì hợp kim này nhẹ."
   board:
     en: "The board. Copper lines carry the current, chips of silicon count, and small capacitors with tantalum hold charge near them."
-    vi: "Bo mạch. Các đường đồng dẫn dòng điện, các chip silic tính toán, và những tụ điện nhỏ có tantan giữ điện tích ở gần chip."
+    vi: "Bảng mạch. Các đường đồng dẫn dòng điện, các chip silicon tính toán, và những tụ điện nhỏ có tantalum giữ điện tích ở gần chip."
   cell:
     en: "The cell with lithium and graphite, the speaker with a magnet of rare earths, and the heavy bit of tungsten that shakes the phone."
-    vi: "Pin có liti và than chì, loa có nam châm đất hiếm, và mẩu vonfram nặng làm điện thoại rung."
+    vi: "Pin có lithium và than chì, loa có nam châm đất hiếm, và mẩu tungsten nặng làm điện thoại rung."
   back:
     en: "The back. Radio waves must go through it, so it is glass or plastic. A back of one piece of metal would need openings."
-    vi: "Mặt lưng. Sóng vô tuyến phải đi qua được, nên nó bằng kính hoặc nhựa. Một mặt lưng liền bằng kim loại sẽ cần có khe hở."
+    vi: "Mặt lưng. Sóng vô tuyến phải đi qua được, nên nó bằng kính hoặc nhựa. Một mặt lưng liền bằng kim loại sẽ cần những khe hở."
 # A second calculation: the layers summed one by one, 8/7 mm each, with a gap before each layer but the first.
 checks:
   - in: {gap: 0, part: 1}

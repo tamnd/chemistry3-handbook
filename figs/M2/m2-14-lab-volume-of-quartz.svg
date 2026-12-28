@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure m2-14-lab-volume-of-quartz from figs/M2/m2-14-lab-volume-of-quartz.py, function sheet; fig:flp-lab-sheet -->
-<metadata id="m3-figure">{"name": "m2-14-lab-volume-of-quartz", "source": "figs/M2/m2-14-lab-volume-of-quartz.py", "function": "sheet", "labels": ["fig:flp-lab-sheet"], "sha256": "463b05c8b80cb201b16e93a6562c17e9971039157d4a75dae9a4d6add03918e3", "kind": "graph", "alt": "A sheet with squares. Along the bottom the temperature from 0 to 850 degrees Celsius, upward percent from 99.5 to 105. At 25 degrees all three rows begin at 100. At 805 degrees the last points stand at 101.0 for the height c, 101.7 for the edge a and 104.4 for the volume. All other points are missing."}</metadata>
+<metadata id="m3-figure">{"name": "m2-14-lab-volume-of-quartz", "source": "figs/M2/m2-14-lab-volume-of-quartz.py", "function": "sheet", "labels": ["fig:flp-lab-sheet"], "sha256": "c2cb2451eb95277976187b569301a9d05b222f26531fe9de8885c82384f5e048", "kind": "graph", "alt": "A sheet with squares. Along the bottom the temperature from 0 to 850 degrees Celsius, upward percent from 99.5 to 105. At 25 degrees all three rows begin at 100. At 805 degrees the last points stand at 100.9 for the height c, 101.7 for the edge a and 104.4 for the volume. All other points are missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

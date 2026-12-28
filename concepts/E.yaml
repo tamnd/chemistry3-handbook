@@ -880,25 +880,25 @@
   term:
     en: solidus and liquidus
     vi: đường rắn và đường lỏng
-  home: E4/04-melting
+  home: E4/04-melting/02-two-minerals-melt-early
   prerequisites: [phase-diagram, eutectic]
 - id: partial-melting
   term:
     en: partial melting
     vi: nóng chảy từng phần
-  home: E4/04-melting
+  home: E4/04-melting/03-the-first-drops
   prerequisites: [solidus-and-liquidus]
 - id: decompression-melting
   term:
     en: decompression melting
     vi: nóng chảy do giảm áp
-  home: E4/04-melting
+  home: E4/04-melting/04-three-ways-without-a-fire
   prerequisites: [partial-melting, clapeyron-equation]
 - id: crystal-fractionation
   term:
     en: crystal fractionation of a melt
     vi: phân dị kết tinh
-  home: E4/04-melting
+  home: E4/04-melting/05-crystals-that-leave
   prerequisites: [solidus-and-liquidus]
 - id: trace-element
   term:
@@ -906,7 +906,7 @@
     vi: nguyên tố vết
   forms:
     en: [trace elements]
-  home: E4/05-trace-elements
+  home: E4/05-trace-elements/01-parts-per-million
   prerequisites: [mass-fraction]
 - id: incompatible-element
   term:
@@ -914,13 +914,13 @@
     vi: nguyên tố không tương hợp
   forms:
     en: [incompatible elements]
-  home: E4/05-trace-elements
+  home: E4/05-trace-elements/02-who-wants-to-stay
   prerequisites: [trace-element, ionic-substitution, partition-coefficient]
 - id: batch-melting
   term:
     en: batch melting
     vi: nóng chảy theo mẻ
-  home: E4/05-trace-elements
+  home: E4/05-trace-elements/03-one-batch
   prerequisites: [partial-melting, incompatible-element]
 - id: rare-earth-pattern
   term:
@@ -928,7 +928,7 @@
     vi: biểu đồ đất hiếm
   forms:
     en: [rare-earth patterns]
-  home: E4/05-trace-elements
+  home: E4/05-trace-elements/04-fourteen-brothers
   prerequisites: [trace-element, chondrite]
 - id: europium-anomaly
   term:
@@ -936,7 +936,7 @@
     vi: dị thường europium
   forms:
     en: [europium anomalies]
-  home: E4/05-trace-elements
+  home: E4/05-trace-elements/05-the-missing-europium
   prerequisites: [rare-earth-pattern]
 - id: metamorphism
   term:

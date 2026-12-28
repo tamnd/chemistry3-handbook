@@ -170,7 +170,7 @@ $r = 0.0068$. 7.4 µs. The colour of S₁. For 0.56 eV one gets 440 s, and the m
 ::: solution exr:aft-lifted-by-warmth
 1. Each of the three states of T₁ has the weight 1, and the one state of S₁ has $e^{-\Delta E/k_\mathrm{B}T}$. So $r = \frac13 e^{-\Delta E/k_\mathrm{B}T}$. At 298.15 K: $\frac13 e^{-0.10/0.02569} = \frac13 \times 0.0204 = 0.0068$.
 2. Of all excited molecules the share $r/(1 + r)$ is in S₁, and only from there they leave, with $k_\mathrm{f}$. So the rate constant for the whole is $k_\mathrm{f}\,r/(1 + r)$, and
-$$ \tau = \frac{1 + r}{r\,k_\mathrm{f}} = \frac{1.0068}{0.0068 \times 2 \times 10^{7}\ \mathrm{s^{-1}}} = 7.4 \times 10^{-6}\ \mathrm{s} . $$
+$$ \tau = \frac{1 + r}{r\,k_\mathrm{f}} = \frac{\qty{1.0068}{}}{\qty{0.0068}{} \times 2 \times 10^{7}\ \mathrm{s^{-1}}} = \qty{7.4}{} \times 10^{-6}\ \mathrm{s} . $$
 The glow by itself would last 50 ns.
 3. That of S₁, for the light starts there. It is late glow and not phosphorescence.
 4. $r = \frac13 e^{-0.56/0.02569} = 1.1 \times 10^{-10}$, and $\tau$ = 440 s. NPB does not wait so long. It gives its light from T₁ within some hundred milliseconds or loses its energy.

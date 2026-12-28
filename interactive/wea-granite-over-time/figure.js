@@ -1,8 +1,8 @@
 /* E4, Chapter 9: six minerals of a granite in the beaker after a time that you choose. See figure.yaml. */
 chbFigure("wea-granite-over-time", (function () {
   var X0 = 48, X1 = 460, Y0 = 210, Y1 = 50, GREY = "#6B7280";
-  var MINERALS = [["andesine", 34158.989602886584, "#5B8DB8", "andesine", "andesin"], ["biotite", 232777.65309248888, "#6B4423", "biotite", "biotit"], ["kfeldspar", 276488.5261913115, "#C97B84", "K-feldspar", "fenspat K"],
-    ["albite", 339529.7618737341, "#1E5B8A", "albite", "albit"], ["muscovite", 2802422.6515155276, "#7A7A52", "muscovite", "muscovit"], ["quartz", 15276770.0431635, "#8B93A1", "quartz", "thạch anh"]];
+  var MINERALS = [["andesine", 34158.989602886584, "#5B8DB8", "andesine", "andesine"], ["biotite", 232777.65309248888, "#6B4423", "biotite", "biotite"], ["kfeldspar", 276488.5261913115, "#C97B84", "K-feldspar", "feldspar kali"],
+    ["albite", 339529.7618737341, "#1E5B8A", "albite", "albite"], ["muscovite", 2802422.6515155276, "#7A7A52", "muscovite", "muscovite"], ["quartz", 15276770.0431635, "#8B93A1", "quartz", "thạch anh"]];
   function ink(kind, hex) { return kind + ":color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }
   function f1(x) { return x.toFixed(1); }
   function text(x, y, words, more) { return '<text class="num" x="' + f1(x) + '" y="' + f1(y) + '" ' + (more || "") + ">" + words + "</text>"; }
@@ -27,7 +27,7 @@ chbFigure("wea-granite-over-time", (function () {
         if (h > 0) out += '<rect x="' + f1(x) + '" y="' + f1(Y0 - h) + '" width="' + f1(0.64 * wide) + '" height="' + f1(h) + '" fill-opacity="0.75" style="' + ink("fill", q[2]) + '"/>';
         out += text(x + 0.32 * wide, Y0 + (i % 2 ? 40 : 20), vi ? q[4] : q[3], 'text-anchor="middle" style="' + ink("fill", q[2]) + '"');
       });
-      return out + text((X0 + X1) / 2, 284, (vi ? "sau " : "after ") + String(Math.round(m.years < 100 ? m.years : Number(m.years.toPrecision(2)))).replace(/\B(?=(\d{3})+$)/g, vi ? "." : ",") + (vi ? " năm" : " years"), 'text-anchor="middle"');
+      return out + text((X0 + X1) / 2, 284, (vi ? "sau " : "after ") + String(Math.round(m.years < 100 ? m.years : Number(m.years.toPrecision(2)))).replace(/\B(?=(\d{3})+$)/g, vi ? "\u202f" : ",") + (vi ? " năm" : " years"), 'text-anchor="middle"');
     }
   };
 })());

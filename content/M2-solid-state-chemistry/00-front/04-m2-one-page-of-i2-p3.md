@@ -10,7 +10,7 @@ Four ideas: the ladder of heats for salt, the split of the d levels, the line be
 
 **1. A ladder of heats.** Nobody can take a mole of salt apart into single ions and read a thermometer. But energy does not care about the way. So you go from the elements up to the ions in the gas, and then down to the crystal, and each step but one was measured. For salt, in kJ/mol,
 
-$$ \Delta H_\mathrm{latt} = 609.4 - 233.1 + 411.2 = 787.5 . $$ {#eq:m2-ladder}
+$$ \Delta H_\mathrm{latt} = \qty{609.4}{} - \qty{233.1}{} + \qty{411.2}{} = \qty{787.5}{} . $$ {#eq:m2-ladder}
 
 The first two numbers make the ions from sodium and chlorine, and the last one takes the salt apart into these elements (@sec:cyc-one-ladder). Volume I1 has a shorter word for the last step down, the lattice enthalpy (@def:cyc-lattice-enthalpy). In Chapter 6 this ladder judges our sums, and with 787 we shall be hard to please.
 

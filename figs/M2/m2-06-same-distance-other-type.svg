@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.15pt" height="190.33pt" viewBox="0 0 302.15 190.33">
 <!-- figure m2-06-same-distance-other-type from figs/M2/m2-06-one-number.py, function same; fig:hld-same-distance -->
-<metadata id="m3-figure">{"name": "m2-06-same-distance-other-type", "source": "figs/M2/m2-06-one-number.py", "function": "same", "labels": ["fig:hld-same-distance"], "sha256": "fd658c983c7350945e80952a7197bf5c6b475187f6732ea70c1c6e43da86bf02", "kind": "graph", "alt": "The pull against the distance of the nearest ions for the NaCl type and the CsCl type. The two curves nearly touch. A dot for the NaCl type stands at 282 pm and minus 861; a dot for the CsCl type at 293 pm stands higher, at minus 836 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-same-distance-other-type", "source": "figs/M2/m2-06-one-number.py", "function": "same", "labels": ["fig:hld-same-distance"], "sha256": "700242ac6a5dea71f10f5d35d3f122a52ad650ef85a240d050522dd5756daa81", "kind": "graph", "alt": "The pull against the distance of the nearest ions for the NaCl type and the CsCl type. The two curves nearly touch. A dot for the NaCl type stands at 282 pm and minus 861; a dot for the CsCl type at 293 pm stands higher, at minus 836 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

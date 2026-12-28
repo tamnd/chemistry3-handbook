@@ -48,7 +48,7 @@ chbFigure("lyr-push-the-barrier", (function () {
       }
       out += '<rect x="' + f1(wall + 1) + '" y="' + (Y0 - 5) + '" width="4" height="' + (HIGH * NM + 10) + '" style="' + ink("fill", GREY) + '"/>';
       out += text(X0, 32, (vi ? "nhìn từ trên, " : "from above, ") + m.t + " °C", "", hex) + text(X0, 50, t.num(m.p, 1) + " mN/m");
-      out += text(X0, 196, (vi ? "vách ở " : "wall at ") + t.num(long, 1) + " nm");
+      out += text(X0, 196, (vi ? "thanh chắn ở " : "wall at ") + t.num(long, 1) + " nm");
       if (m.n < ALL) { out += text(X0, 213, vi ? "trong lớp chỉ đủ chỗ cho" : "the layer has room for only") + text(X0, 230, vi ? Math.round(m.n) + " trong 96 phân tử" : Math.round(m.n) + " of the 96 molecules"); }
       return out;
     }

@@ -43,7 +43,7 @@ Victor Goldschmidt gave this number in 1926 [@goldschmidt1926]. He needed no cry
 *The lower part* is the same for all three: $\sqrt2\,(60.5+140) = 283.5$ pm.
 
 *The factors.*
-$$ \frac{134+140}{283.5} = 0.966, \qquad \frac{144+140}{283.5} = 1.002, \qquad \frac{161+140}{283.5} = 1.062 . $$
+$$ \frac{134+140}{\qty{283.5}{}} = \qty{0.966}{}\text{, }\qquad \frac{144+140}{\qty{283.5}{}} = \qty{1.002}{}\text{, }\qquad \frac{161+140}{\qty{283.5}{}} = \qty{1.062}{} . $$
 
 *What it says.* Strontium fits nearly perfectly. Calcium is 3 percent too small and barium 6 percent too large. This does not sound like much. In the next two sections you see what the 3 percent and the 6 percent do.
 :::

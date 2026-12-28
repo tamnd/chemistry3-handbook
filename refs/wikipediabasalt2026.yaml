@@ -9,3 +9,4 @@ open: true
 note: "The density of basalt, a dark lava of plagioclase and pyroxene."
 uses:
   E4/01: "The density of basalt, 2.9 g/cm³."
+  E4/04: "The minerals of a basalt."

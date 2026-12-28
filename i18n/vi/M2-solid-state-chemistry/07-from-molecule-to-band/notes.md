@@ -40,5 +40,5 @@ Bài của Hoffmann đọc được miễn phí dưới dạng một báo cáo n
 ## Hãy trò chuyện
 
 1. Một nét trên giấy thay cho 10²⁰ điểm. Trong hoá học, còn chỗ nào bạn vẽ liền một nét thứ gồm những mảnh rời?
-2. Mô hình có được ngọn đồi của các điểm nóng chảy và bỏ lỡ chỗ lõm. Khi nào thì một mô hình sai một phần vẫn đáng có?
+2. Mô hình có được ngọn đồi của các điểm nóng chảy nhưng không cho thấy chỗ lõm. Khi nào thì một mô hình sai một phần vẫn đáng có?
 3. Các nhà vật lí và các nhà hoá học đặt hai cái tên cho cùng một thứ, "biến dạng Peierls" và "tạo liên kết". Bạn có biết những cặp tên khác như thế không?

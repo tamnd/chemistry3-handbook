@@ -28,7 +28,7 @@ say:
     vi: "Gần như mọi phân tử đều đơn lẻ. Hãy thêm xà phòng và xem đường rời khỏi đáy ở đâu."
   some:
     en: "Some are in balls. With a small number in one ball the line has left the ground early and slowly. With a large number it has a corner."
-    vi: "Một phần đã vào quả cầu. Nếu mỗi quả cầu có ít phân tử, đường rời đáy sớm và chậm. Nếu có nhiều phân tử, đường có một góc gãy."
+    vi: "Một phần đã vào quả cầu. Nếu mỗi quả cầu có ít phân tử, đường rời đáy sớm và chậm. Nếu có nhiều phân tử, đường có một chỗ gãy."
   all:
     en: "Half or more are in balls. With a large number in one ball, new soap makes new balls, and the single ones hardly get more."
     vi: "Một nửa hoặc hơn đã ở trong quả cầu. Nếu mỗi quả cầu có nhiều phân tử, xà phòng thêm vào làm ra quả cầu mới, còn số đơn lẻ hầu như không tăng."

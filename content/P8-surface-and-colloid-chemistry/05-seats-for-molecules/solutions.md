@@ -146,7 +146,7 @@ Neither the hold nor the temperature decides. Their ratio does. The weakest hold
 *(a)* Four hours are 14,400 s. If only one of a hundred seats is hit in this time, one seat waits 100 times as long for its hit, $1.44 \times 10^6$ s. In @ex:sts-hits it waits 3.47 ns at $10^5$ Pa. The waiting time goes with $1/p$, so
 
 $$
-p = 10^5\ \mathrm{Pa} \times \frac{3.47 \times 10^{-9}}{1.44 \times 10^{6}} = 2.4 \times 10^{-10}\ \mathrm{Pa}.
+p = 10^5\ \mathrm{Pa} \times \frac{\qty{3.47}{} \times 10^{-9}}{\qty{1.44}{} \times 10^{6}} = \qty{2.4}{} \times 10^{-10}\ \mathrm{Pa}.
 $$
 
 *(b)* A hundred times more, $2.4 \times 10^{-8}$ Pa.

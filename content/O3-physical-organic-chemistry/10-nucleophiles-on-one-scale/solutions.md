@@ -82,7 +82,7 @@ title: Solutions
 
 *(c)* The sum of the rates is 326 s⁻¹, so the half-life is $0.693/326 = 2.1$ milliseconds.
 
-*(d)* What one sees: the colour is gone before the eye can follow. The particles: around one cation there are some thousand water molecules for each ion, about two chloride ions for a thousand water molecules and one bromide ion for more than five thousand. The symbols: three arrows, one from each partner to the middle carbon atom, with the three rates written beside them.
+*(d)* What one sees: the colour is gone before the eye can follow. The particles: around one cation there are some five hundred water molecules for each halide ion, about two chloride ions for a thousand water molecules and one bromide ion for more than five thousand. The symbols: three arrows, one from each partner to the middle carbon atom, with the three rates written beside them.
 
 :::: figure fig:may-answer-shares {fig=o3-10-answer-shares-in-a-flask width=1}
 The shares in the two flasks. Water takes hardly anything in either of them.

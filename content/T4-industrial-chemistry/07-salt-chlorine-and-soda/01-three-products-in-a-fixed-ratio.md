@@ -62,7 +62,7 @@ The word for this is *co-product*. The three products have the same rank. The eq
 
 What does a fixed ratio do to a market? Take a works and its account for one tonne of chlorine *and* 1.128 tonnes of soda. The electricity, the salt, the people and the building cost, let us say, 600 euros for this pair. All prices here are invented. The works lives if both products together bring this sum:
 
-$$ 1 \cdot p_{\mathrm{Cl}} + 1.128 \cdot p_{\mathrm{NaOH}} = 600. $$ {#eq:brn-two-prices}
+$$ 1 \cdot p_{\mathrm{Cl}} + \qty{1.128}{} \cdot p_{\mathrm{NaOH}} = 600. $$ {#eq:brn-two-prices}
 
 Here $p_{\mathrm{Cl}}$ and $p_{\mathrm{NaOH}}$ are the prices of one tonne in euros. One equation with two unknowns has a whole line of answers (@fig:brn-prices).
 
