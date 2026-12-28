@@ -18,7 +18,7 @@ $$ k_1c_\mathrm{A} = k_2c_\mathrm{B}. $$ {#eq:sel-top}
 This is the top of the hill, and it is the place to stop.
 
 ::: derivation der:sel-best-time (When to stop a tube) {lean="none: the time of the top is checked in Volume F1; here it is read for a tube"}
-*The share of A* that is left is $\mathrm{e}^{-k_1t}$, and B follows @eq:req-chain. At the top @eq:sel-top holds. Volume F1 found the time from it (@eq:req-tmax):
+*The share of A* that is left is $\mathrm{e}^{-k_1t}$, and B follows @eq:req-chain. At the top @eq:sel-top holds. Volume F1 found the time from it, in @eq:req-tmax:
 $$ t_\mathrm{top} = \frac{\ln(k_2/k_1)}{k_2 - k_1}. $$ {#eq:sel-best-time}
 
 *How high is the top?* Put this time into the share of A, and use @eq:sel-top once more, $c_\mathrm{B} = (k_1/k_2)\,c_\mathrm{A}$. What comes out is

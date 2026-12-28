@@ -37,7 +37,7 @@ After this chapter you can:
 2. 100 mol of A go in and 40 mol come out. Of the rest, 45 mol have become B. What are conversion, selectivity and yield?
 3. In A → B → C the two constants are 0.2 and 0.1 per minute. There is 0.4 mol/L of A and 0.5 mol/L of B. Does B grow or shrink at this moment?
 
-The answers are these. In the tank two thirds have reacted, in the tube 86 percent (@eq:tnk-tank-first, @eq:tnk-tube-first). The conversion is 0.60, the selectivity is $45/60 = 0.75$, and the yield is 0.45 (@thm:rxb-yield). B is made with $0.2 \times 0.4 = 0.08$ and used with $0.1 \times 0.5 = 0.05$, so it grows. If one of these was hard, read the boxes.
+The answers are these. In the tank two thirds have reacted, in the tube 86 percent, by @eq:tnk-tank-first and @eq:tnk-tube-first. The conversion is 0.60, the selectivity is $45/60 = 0.75$, and the yield is 0.45 (@thm:rxb-yield). B is made with $0.2 \times 0.4 = 0.08$ and used with $0.1 \times 0.5 = 0.05$, so it grows. If one of these was hard, read the boxes.
 
 > **One point, or all of them.** A stirred tank works at the concentration of its outlet. A tube starts at the feed and passes through all concentrations down to the outlet. On a map of $1/r$ the tank is a rectangle, and the tube is the area under the curve.
 

@@ -8,12 +8,12 @@ Three questions for two reactions, in the order in which you ask them.
 
 ## The main ideas
 
-- *A row of tanks* keeps the rich part rich. Each tank multiplies what is left by the same factor (@eq:sel-row).
+- *A row of tanks* keeps the rich part rich. Each tank multiplies what is left by the same factor, and @eq:sel-row follows.
 - *A long row is a tube.* For two chances 1, 2 and 10 tanks give 0.667, 0.750 and 0.8385, and the tube gives 0.865 (@ex:sel-one-two-many).
 - *The first wall is worth the most,* and a wall is worth more if the product must be pure (@sec:sel-how-many).
 - *A loop with the whole outlet* makes a tube more like a tank. It costs conversion, except where the reaction makes its own helper (@sec:sel-loop-pays).
 - *Two roads side by side:* a high level favours the higher order, a low level the lower one (@prop:sel-high-or-low).
-- *Two steps in a row:* B has a top, and there it is made as fast as it is used (@eq:sel-top). After the top more conversion means less B.
+- *Two steps in a row:* B has a top, and there it is made as fast as it is used, as @eq:sel-top says. After the top more conversion means less B.
 - *The time of the top* needs both constants, and its height needs only their ratio (@der:sel-best-time).
 - *A spread of times costs B.* The tube beats the tank for a product in the middle (@sec:sel-one-time).
 - *Slow feeding* keeps one partner scarce and spreads the heat, as long as what comes in is used up at once (@sec:sel-condition).

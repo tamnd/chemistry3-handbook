@@ -14,7 +14,7 @@ title: Notes
 
 ## What we read
 
-Davis and Davis treat tanks in a row, the tube with a loop and two reactions in one vessel [@davis2003]. The book is free to read, and we read these parts. We took no figure from it, and the numbers here are our own.
+Davis and Davis treat two reactions in a row and side by side in Section 1.5, the semi-batch vessel in Section 3.2, tanks in a row in Section 3.4 and the tube with a loop in Section 3.5 [@davis2003]. The book is free to read, and we read these parts. Their loop is counted as ours is, by what leaves. We took no figure from it, and the numbers here are our own.
 
 The formulas of this chapter are older than that book. We did not look for the people who wrote them first, and so we name nobody.
 
@@ -32,7 +32,7 @@ Can a vessel of the right shape give more B than the best tube? For our two step
 
 ## Where it goes
 
-Chapter 4 gives each vessel a temperature, and then the two constants can change along the tube. Chapter 6 comes back to the slow feed, and to what happens when it stops being used up. Chapter 7 measures the spread of the times that costs us B, and there $N$ becomes a number for a real vessel. Chapter 9 looks for the same hill inside a grain of catalyst. Chapter 13 counts what a plant leaves behind.
+Chapter 4 gives each vessel a temperature, and then the two constants can change along the tube. Chapter 6 comes back to the slow feed, and to what happens when it stops being used up. Chapter 7 measures the spread of the times that costs us B. In Chapter 8 the number $N$ says how far a real vessel is from a tank and from a tube.
 
 ## Talk about it
 

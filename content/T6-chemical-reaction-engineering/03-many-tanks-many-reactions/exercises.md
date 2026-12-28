@@ -34,6 +34,8 @@ A goes to B and to C side by side. Both steps are of first order, and B is made 
 :::
 
 ::: exercise exr:sel-read-the-hill {level=1 kind=data}
+Somebody followed A, B and C in a batch, and B is wanted.
+
 ::: figure fig:sel-problem-read-the-hill {fig=t6-03-problem-read-the-hill width=1}
 Three levels in a batch over 40 minutes. The curves are computed from two constants that you will find.
 :::
@@ -47,6 +49,8 @@ Three levels in a batch over 40 minutes. The curves are computed from two consta
 ## A little more
 
 ::: exercise exr:sel-small-or-large-first {level=2 kind=computation}
+Two tanks stand in a row. Does it matter which one comes first?
+
 ::: figure fig:sel-problem-which-row {fig=t6-03-problem-which-row width=1}
 Three rows with the same volume in all. The numbers are the chances of each tank at the level of the feed.
 :::
@@ -116,7 +120,7 @@ A stirred tank is cheap, and it is easy to keep at one temperature. When is it n
 :::
 
 ::: exercise exr:sel-best-with-way-back {level=3 kind=derivation}
-In a tube with a way back a mole of B costs $(1 + q/X)/S$ in units of the price of A (@eq:sel-price, and the second plant of @fig:sel-two-plants).
+In a tube with a way back a mole of B costs $(1 + q/X)/S$ in units of the price of A. This is @eq:sel-price, and @fig:sel-two-plants shows the plant.
 
 - *(a)* Derive this from a count of what is bought and what runs through the box.
 - *(b)* Show that for small $X$ the selectivity of the tube is about $1 - \rho X/2$, with $\rho = k_2/k_1$.
