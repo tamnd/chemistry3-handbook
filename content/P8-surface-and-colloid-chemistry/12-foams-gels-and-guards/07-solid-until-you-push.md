@@ -16,11 +16,9 @@ How to read a curve with a start. Left, the stress of @eq:fom-herschel against t
 
 Read the left side of @fig:fom-solid-until from below. *Where the line meets the axis, you read the start.* Under it there is no flow. *How steep the line is, tells the thickness,* and here it gets flatter, so ketchup gets thinner the faster it runs. Divide $\tau$ by $\dot\gamma$ and you have the right side. At 1 per second it is 27 Pa·s, like honey. At 100 per second it is 0.8 Pa·s, thirty-five times less.
 
-What does the start do on the plate? A layer of thickness $d$ on an upright wall pulls with $\rho g d$ at the wall. With 1140 kg/m³ the 17.4 Pa hold a layer of 1.6 mm. A thicker one slips, a thinner one stays for ever.
+What does the start do on the plate? A layer of thickness $d$ on an upright wall pulls with $\rho g d$ at the wall. With 1140 kg/m³, a guess of ours for ketchup, the 17.4 Pa hold a layer of 1.6 mm. A thicker one slips, a thinner one stays for ever.
 
-::: warning
-The start is where people quarrel. Wait long enough with a finer instrument, some say, and everything flows. A review of the field sees two questions in it, one of principle and one of practice, and in practice the start can be measured well when one does it slowly and in both directions [@bonn2017]. So write down *how* a start stress was found. The number belongs to the method, too.
-:::
+**The start is where people quarrel.** Wait long enough with a finer instrument, some say, and everything flows. A review of the field sees two questions in it, one of principle and one of practice, and in practice the start can be measured well when one does it slowly and in both directions [@bonn2017]. So write down *how* a start stress was found. The number belongs to the method, too.
 
 ## It needs time to be solid again {#sec:fom-waits-and-sets}
 
@@ -46,9 +44,7 @@ Sand under water stands, as long as each grain leans on others. If water presses
 
 In stories people sink in it up to the hat. They cannot. Quicksand has a density of about 2 g/cm³, and a body has about 1 g/cm³. You float when half of you is in it, and the waist is about as deep as it goes [@wikipediaquicksand2026]. The danger is another one. The sand packs tightly around the legs, it holds them, and the tide or the cold comes. *So nobody tries it out,* and a sign on a beach is there for a reason.
 
-::: note {for=history}
 Chapter 10 asked who wins, weight or warmth. Quicksand is a colloid only in its fine part. Its large grains feel no warmth at all. They stand on each other or they do not. It is in this chapter because it obeys the same sentence: *it is solid as long as there is a way from wall to wall.*
-:::
 
 ::: check chk:fom-push (Check yourself)
 1. A cream has a start stress of 40 Pa and the density of water. How thick a layer stays on an upright wall?

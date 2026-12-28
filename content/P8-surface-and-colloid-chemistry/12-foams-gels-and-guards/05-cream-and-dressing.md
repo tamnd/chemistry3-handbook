@@ -91,7 +91,7 @@ This much is won on the way in and has to be paid on the way out.
 
 *Check.* The number goes with $r^2$. A ball as small as a molecule, 0.3 nm, would have 3 $k_\mathrm{B}T$, so it would come and go. That is what small molecules do.
 
-*What it means.* A molecule of soap costs some ten to twenty $k_\mathrm{B}T$ to take out, and it comes and goes all the time (Chapter 8). A grain of 10 nm never leaves by chance. *Such a skin does not get tired.*
+*What it means.* A molecule of a small soap costs about ten $k_\mathrm{B}T$ to take out, and it comes and goes all the time (Chapter 8). A grain of 10 nm never leaves by chance. *Such a skin does not get tired.*
 :::
 
 ::: figure fig:fom-grain-deep {fig=p8-12-grain-sits-deep width=1}

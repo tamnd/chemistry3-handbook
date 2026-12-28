@@ -18,7 +18,7 @@ And why does the water not drip out below? A net can only lose water if air come
 
 ## Little is enough {#sec:fom-little-is-enough}
 
-How stiff is it? Omid Zandi measured jellies of gelatine at 20 °C for a dissertation in Duisburg [@zandi2008]. We have read the values at the end of the curves from his drawing (@fig:fom-little-is-enough).
+How stiff is it? Mojgan Zandi measured jellies of gelatine at 20 °C for a dissertation in Duisburg [@zandi2008]. We have read the values at the end of the curves from his drawing (@fig:fom-little-is-enough).
 
 ::: figure fig:fom-little-is-enough {fig=p8-12-little-is-enough width=1}
 Stiffness of three jellies of gelatine at 20 °C, read by us from a figure in [@zandi2008]. Both scales go in steps of ten. The dashed line shows what "twice as much, twice as stiff" would look like.
@@ -60,7 +60,7 @@ For $a = \qty{0.1}{µm}$ and $L = \qty{10}{µm}$ this is 0.0006, less than a ten
 *What it means.* Real nets need more, because no chain is straight, and one ball that lets go would cut it. But the direction is right: *the smaller the grain, the less of it you need.*
 :::
 
-Yoghurt is such a gel. Its grains are the balls of casein in milk. The acid of the bacteria takes the charge from their hair, the hair falls down, and the balls stick (@sec:ami-milk). About three grams of casein stand in 100 g. You do not even need a spoon to see the difference to a jelly of gelatine. Take a spoonful out and wait. In the hole there gathers a clear liquid. The net of grains goes on pulling itself together, and it presses water out.
+Yoghurt is such a gel. Its grains are the balls of casein in milk. The acid of the bacteria takes the charge from their hair, the hair falls down, and the balls stick (@sec:ami-milk). Between two and three grams of casein hold 100 g [@wikipediamilk2026]. You do not even need a spoon to see the difference to a jelly of gelatine. Take a spoonful out and wait. In the hole there gathers a clear liquid. The net of grains goes on pulling itself together, and it presses water out.
 
 | | Net of threads | Net of grains |
 | :-- | :---------- | :---------- |
