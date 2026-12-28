@@ -1028,7 +1028,7 @@
   term:
     en: Ostwald process
     vi: quá trình Ostwald
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/01-a-millisecond-on-platinum
   prerequisites: [haber-bosch-process, catalyst]
 - id: fertilizer-grade
   term:
@@ -1036,19 +1036,19 @@
     vi: chỉ số N-P-K của phân bón
   forms:
     en: [grades of a fertilizer]
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/03-three-numbers-on-a-bag
   prerequisites: [ostwald-process]
 - id: reactive-nitrogen
   term:
     en: reactive nitrogen
     vi: nitơ hoạt động
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/04-from-air-to-plate
   prerequisites: [haber-bosch-process]
 - id: nitrogen-use-efficiency
   term:
     en: nitrogen use efficiency
     vi: hiệu suất sử dụng đạm
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/05-what-gets-away
   prerequisites: [reactive-nitrogen]
 - id: contact-process
   term:
