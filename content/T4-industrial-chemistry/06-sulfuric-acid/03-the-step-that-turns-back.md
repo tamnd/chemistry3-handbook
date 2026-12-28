@@ -33,7 +33,7 @@ At 500 °C the constant is $K = 50$. Try $x = 0.93$ for the gas of @fig:cnt-shar
 
 ## Can we push it? {#sec:cnt-can-we-push}
 
-Three things could move the curve. The first is pressure. At 10 bar the step reaches 98 percent at 500 °C in place of 93. Ammonia lives by this. Here most of the gas is nitrogen that only runs along, and all of it would have to be pressed together. The gain is small, because the step is good already, and so most plants run it a little above the pressure of the air. The second is the mixture.
+Three things could move the curve. The first is pressure. At 10 bar the step reaches 98 percent at 500 °C in place of 93. Ammonia lives by this. Here most of the gas is nitrogen that only runs along, and all of it would have to be pressed together. The gain is small, because the step is good already, and so the plants run it at 1 to 2 times the pressure of the air [@wikipediacontactprocess2026]. The second is the mixture.
 
 ::: figure fig:cnt-move-the-gas {fig=t4-06-move-the-gas width=1 interactive=cnt-move-the-gas}
 Three gases with air and different amounts of sulfur dioxide. The gas with less dioxide has more oxygen for each molecule, so it goes further. On screen you move the two shares and read the conversion at one temperature. This is a computed model.
