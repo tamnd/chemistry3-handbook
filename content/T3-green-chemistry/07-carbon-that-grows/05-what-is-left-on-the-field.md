@@ -14,7 +14,7 @@ A plant needs 100,000 tonnes of straw a year. That is small beside a refinery. F
 *Area.* $100{,}000/1.8 = 55{,}600$ hectares of wheat, or 556 km².
 
 *If all the land were wheat*, the circle would have the radius
-$$ R = \sqrt{\frac{556}{\pi}} = 13.3\ \text{km}. $$
+$$ R = \sqrt{\frac{556}{\pi}} = \qty{13.3}{}\ \text{km}. $$
 
 *If one field in five is wheat*, the circle has five times the area: $R = 29.7$ km.
 
