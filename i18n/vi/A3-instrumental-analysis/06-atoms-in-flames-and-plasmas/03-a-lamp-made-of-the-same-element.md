@@ -1,7 +1,7 @@
 ---
 title: "title: Ngọn đèn làm bằng chính nguyên tố ấy"
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/03-a-lamp-made-of-the-same-element.md
-source_hash: 28a65f05
+source_hash: 22cab0eb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một nguyên tử tự do chỉ nhận ánh sáng của một màu. "Một" ở
 
 Độ dịch lớn bằng tỉ số của hai tốc độ. Ánh sáng đi được 300 triệu mét trong một giây. Vậy
 
-$$ \frac{\Delta\lambda}{\lambda} \approx \frac{1.5 \times 10^{3}}{3.0 \times 10^{8}} = 5 \times 10^{-6}, \qquad \Delta\lambda \approx 5 \times 10^{-6} \times \qty{589}{nm} \approx \qty{3}{pm}. $$
+$$ \frac{\Delta\lambda}{\lambda} \approx \frac{\qty{1.5}{} \times 10^{3}}{\qty{3.0}{} \times 10^{8}} = 5 \times 10^{-6}, \qquad \Delta\lambda \approx 5 \times 10^{-6} \times \qty{589}{nm} \approx \qty{3}{pm}. $$
 
 Phép tính đầy đủ xét nguyên tử với mọi tốc độ và mọi hướng, rồi đo bề rộng ở nửa chiều cao. Với natri ở 2500 K, kết quả là 4,4 pm. Va chạm trong ngọn lửa còn làm vạch rộng thêm. Ta bỏ qua điều này, vì nó không làm thay đổi lập luận.
 

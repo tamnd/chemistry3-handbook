@@ -1,7 +1,7 @@
 ---
 title: Từ cây thước đến nanômét
 source: content/A3-instrumental-analysis/04-build-a-spectrometer/02-from-a-ruler-to-nanometres.md
-source_hash: 7a0cbf3b
+source_hash: 8380a944
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

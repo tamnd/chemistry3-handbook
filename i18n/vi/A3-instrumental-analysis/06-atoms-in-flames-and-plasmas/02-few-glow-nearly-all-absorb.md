@@ -1,7 +1,7 @@
 ---
 title: "title: Ít nguyên tử phát sáng, gần như tất cả hấp thụ"
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/02-few-glow-nearly-all-absorb.md
-source_hash: 6bd4a4f6
+source_hash: 04cac883
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Lấy natri ở 2500 K và ở 2510 K.
 
 *Ánh sáng phát ra* tăng theo $N^*$. Số mũ đi từ 9,766 xuống 9,727, nên
 
-$$ \frac{N^*(\qty{2510}{K})}{N^*(\qty{2500}{K})} = \mathrm e^{9.766-9.727} = \mathrm e^{0.039} = 1.040 . $$
+$$ \frac{N^*(\qty{2510}{K})}{N^*(\qty{2500}{K})} = \mathrm e^{\qty{9.766}{}-\qty{9.727}{}} = \mathrm e^{\qty{0.039}{}} = \qty{1.040}{} . $$
 
 Số nguyên tử sáng tăng thêm 4 phần trăm.
 

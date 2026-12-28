@@ -26,7 +26,7 @@ Chọn bằng cách nào? Hai cái khe đứng yên. Bạn quay cách tử. Nó 
 Quay cách tử. Trên bản in, bạn thấy ba vị trí và màu gặp cái khe ở mỗi vị trí. Trên bản web, bạn tự quay, và bạn thấy vị khách nào từ bậc hai cũng đi qua.
 :::
 
-Một động cơ nhỏ quay cách tử từng bước rất nhỏ, và ở mỗi bước đầu dò đọc ánh sáng. Vậy là cái máy đi bộ qua phổ (@fig:grt-turn). Như thế chậm, một phút hoặc hơn cho một phổ. Nhưng mỗi lúc mẫu chỉ nhận một màu, và đầu dò có thể là loại tốt nhất hiện có, vì bạn chỉ cần một cái.
+Một động cơ nhỏ quay cách tử từng bước rất nhỏ, và ở mỗi bước đầu dò đọc ánh sáng. Vậy là cái máy đi từng bước qua phổ (@fig:grt-turn). Như thế chậm, một phút hoặc hơn cho một phổ. Nhưng mỗi lúc mẫu chỉ nhận một màu, và đầu dò có thể là loại tốt nhất hiện có, vì bạn chỉ cần một cái.
 
 ## Mọi màu cùng một lúc {#sec:grt-row-of-detectors}
 
@@ -62,7 +62,7 @@ Cái hộp bìa và một cái máy của phòng thí nghiệm. Các bộ phận
 | Bộ chọn | tấm phim có 500 vạch trong 1 mm | cái gương có 1200 vạch trong 1 mm, trên một quãng đi dài hơn | còn nhiều ánh sáng hơn khi dải hẹp |
 | Bóng tối | băng dính và giấy đen | vách kim loại đen, các tấm lọc, thường có hai bộ đơn sắc | một cái trần cao |
 | Mẫu trắng | một bức ảnh thứ hai | một chùm sáng thứ hai, cùng một lúc | không bị trôi (@sec:noi-two-beams) |
-| Đầu dò | con chip của điện thoại, nó bẻ cong các giá trị | một con chip hay một cái ống có số đọc đi theo ánh sáng | những con số không cần đường cong |
+| Đầu dò | con chip của điện thoại, nó bẻ cong các giá trị | một con chip hay một cái ống có số đọc tỉ lệ với ánh sáng | những con số không cần đường cong |
 | Thang đo | một cây thước | một động cơ, kiểm tra bằng đèn có các vạch đã biết | một phần mười nanômét |
 
 Các con số ở cột thứ ba là giá trị thường gặp của một máy mô hình, không phải của một máy nào cụ thể.

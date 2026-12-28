@@ -18,7 +18,7 @@ Cuộc đời của một giọt trên đường đi lên trong ngọn lửa. K�
 
 1. *Sương.* Một giọt mịn đi vào ngọn lửa. Trong giọt có nước, và có các ion natri (sodium) cùng những ion đi kèm.
 2. *Hạt khô.* Nước sôi và bay đi hết. Còn lại một hạt muối, bé hơn giọt nước nhiều.
-3. *Khí.* Hạt muối nóng chảy rồi thành khí. Trong khí này sodium và chlorine vẫn đi cùng nhau, thành từng cặp $\ce{NaCl}$.
+3. *Khí.* Hạt muối nóng chảy rồi thành khí. Trong khí này natri và chlorine vẫn đi cùng nhau, thành từng cặp $\ce{NaCl}$.
 4. *Nguyên tử.* Nhiệt bẻ gãy các cặp. Bây giờ có những nguyên tử natri tự do, $\ce{Na}$. Phép đo diễn ra ở đây.
 5. *Ion.* Ở chỗ còn nóng hơn nữa, một số nguyên tử mất một electron và thành $\ce{Na+}$. Ion có các mức khác với nguyên tử của nó, nên hai vạch vàng biến mất.
 
