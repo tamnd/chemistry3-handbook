@@ -1,0 +1,37 @@
+# E4, chapter 10. The reader calls the witnesses one after the other. The number is the width of the span that this step leaves, in millions of
+# years: from 2800, where the picture begins, to 2300; from 2400 to 2300; from 2450 to 2090; from 2500 to 2220.
+# The still picture is e4-10-three-witnesses in figs/E4/e4-10-witnesses.py.
+inputs:
+  - key: n
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: width
+    label: {en: "Width of the span that is left", vi: "Độ rộng của khoảng thời gian còn lại"}
+    unit: {en: "million years", vi: "triệu năm"}
+    digits: 0
+say:
+  red:
+    en: "Red beds say that oxygen was there by about 2300. They say nothing about the time before."
+    vi: "Tầng đỏ nói rằng vào khoảng 2300 đã có oxygen. Về thời gian trước đó, chúng không nói gì."
+  grains:
+    en: "Round grains of pyrite say that there was little oxygen until about 2400. With the red beds, a hundred million years are left."
+    vi: "Những hạt pyrite tròn nói rằng cho đến khoảng 2400 vẫn có ít oxygen. Cùng với tầng đỏ, chỉ còn lại một trăm triệu năm."
+  sulfur:
+    en: "The first measurement of the sulfur signal leaves a wide span. Later ones are sharper, but they do not agree."
+    vi: "Phép đo đầu tiên về tín hiệu sulfur để lại một khoảng rộng. Các phép đo sau hẹp hơn, nhưng không khớp nhau."
+  all:
+    en: "With the later measurements: oxygen first showed itself between 2500 and 2420, and stayed for good between 2330 and 2220."
+    vi: "Với các phép đo về sau: oxygen xuất hiện lần đầu trong khoảng 2500 đến 2420, và ở lại lâu dài từ khoảng 2330 đến 2220."
+checks:
+  - in: {n: 1}
+    out: {width: 500, say: red}
+  - in: {n: 2}
+    out: {width: 100, say: grains}
+  - in: {n: 3}
+    out: {width: 360, say: sulfur}
+  - in: {n: 4}
+    out: {width: 280, say: all}

@@ -1,0 +1,14 @@
+key: gumsley2017
+type: article
+authors: [Ashley P. Gumsley, Kevin R. Chamberlain, Wouter Bleeker, Ulf Söderlund, Michiel O. de Kock, Emilie R. Larsson, Andrey Bekker]
+title: "Timing and tempo of the Great Oxidation Event"
+journal: "Proceedings of the National Academy of Sciences"
+year: 2017
+volume: "114"
+number: "8"
+pages: "1811-1816"
+doi: "10.1073/pnas.1608824114"
+open: true
+note: "Read in part."
+uses:
+  E4/10: "The begin of the Great Oxidation Event between 2,460 and 2,426 million years ago."

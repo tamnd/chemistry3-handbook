@@ -1,0 +1,14 @@
+key: crockford2026
+type: article
+authors: [Peter W. Crockford, Ichiko Sugiyama, Michael A. Kipp, Jihua Hao, Lyle L. Nelson, Jordon D. Hemingway, Sabine Wimmer, Mojtaba Fakhraee]
+title: "Revisiting the greatness of Earth's great oxidation"
+journal: "Communications Earth & Environment"
+year: 2026
+volume: "7"
+number: "1"
+pages: "348"
+doi: "10.1038/s43247-026-03518-8"
+open: true
+note: "Read in part. CC BY-NC-ND 4.0."
+uses:
+  E4/10: "A review of the first oxygen: how much it was, and the border below which the sulfur signal is kept."

@@ -1,0 +1,54 @@
+# E4, chapter 10. The iron that a water may hold: 0.0592 V down give ten times more next to Fe2O3, one step of the pH a thousand times more.
+# Below 0.214 - 0.0592 pH magnetite is the stable solid. The still picture is e4-10-how-much-iron-may-dissolve in figs/E4/e4-10-maps.py.
+inputs:
+  - key: pH
+    label: {en: "pH", vi: "pH"}
+    min: 5
+    max: 8
+    step: 0.1
+    start: 7
+  - key: E
+    label: {en: "Potential, <var>E</var>", vi: "Thế, <var>E</var>"}
+    unit: V
+    min: -0.45
+    max: 0.3
+    step: 0.01
+    start: -0.18
+readout:
+  - key: lg
+    label: {en: "Logarithm of the iron in mol/L", vi: "Logarit của lượng sắt tính theo mol/L"}
+    digits: 1
+  - key: mg
+    label: {en: "Iron in one litre", vi: "Sắt trong một lít"}
+    unit: mg
+    digits: 3
+say:
+  gas:
+    en: "You are below the line of hydrogen. Water itself does not last here."
+    vi: "Bạn đang ở dưới đường hydrogen. Ở đây chính nước cũng không bền."
+  beyond:
+    en: "More than a tenth of a mole in a litre. The equation is made for thin solutions and promises too much here."
+    vi: "Hơn một phần mười mol trong một lít. Phương trình này dành cho dung dịch loãng, nên ở đây nó hứa quá nhiều."
+  none:
+    en: "Next to no iron stays in the water. It falls out."
+    vi: "Hầu như không còn sắt trong nước. Sắt lắng xuống."
+  red:
+    en: "The red solid holds the iron back. Go down by 0.06 V, or one step to the left in pH, and compare."
+    vi: "Chất rắn đỏ giữ sắt lại. Hãy giảm thế 0,06 V, hoặc giảm pH một đơn vị, rồi so sánh."
+  black:
+    en: "Now magnetite is the stable solid. Down here the iron grows more slowly, ten times for 0.09 V."
+    vi: "Lúc này magnetite là chất rắn bền. Ở vùng này sắt tan tăng chậm hơn: mười lần cho mỗi 0,09 V."
+# By hand at pH 7: 0.658 - 1.2424 + 0.18 = -0.4044, divided by 0.05916 gives -6.8; 10^-6.8 mol/L times 55845 mg is 0.008 mg.
+checks:
+  - in: {pH: 7, E: -0.18}
+    out: {lg: -6.833671399594319, mg: 0.008190546790567157, say: red}
+  - in: {pH: 6, E: 0}
+    out: {lg: -6.876267748478703, mg: 0.007425343460120915, say: red}
+  - in: {pH: 6, E: -0.3}
+    out: {lg: -2.7023890015776426, mg: 110.81416891937819, say: black}
+  - in: {pH: 5, E: -0.28}
+    out: {lg: -0.2610998422357451, mg: 30611.48886131547, say: beyond}
+  - in: {pH: 8, E: -0.45}
+    out: {lg: -6.345391029975209, mg: 0.025211185349583564, say: black}
+  - in: {pH: 8, E: 0.3}
+    out: {lg: -17.947261663286007, mg: 6.305545037395696e-14, say: none}

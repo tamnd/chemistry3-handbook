@@ -1,0 +1,41 @@
+# E4, chapter 10. The reader slides the temperature and reads the price that each pair holds, and its distance from quartz, fayalite and
+# magnetite. The still picture is e4-10-ladder-of-buffers in figs/E4/e4-10-ladder.py.
+inputs:
+  - key: C
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 700
+    max: 1200
+    step: 10
+    start: 1000
+readout:
+  - key: qfm
+    label: {en: "Log of the fugacity, quartz with fayalite and magnetite", vi: "Log fugacity, thạch anh với fayalite và magnetite"}
+    digits: 1
+  - key: hm
+    label: {en: "Hematite with magnetite lies above it by", vi: "Hematite với magnetite nằm cao hơn"}
+    digits: 1
+  - key: nno
+    label: {en: "Nickel oxide with nickel lies above it by", vi: "Nickel oxide với nickel nằm cao hơn"}
+    digits: 1
+  - key: iw
+    label: {en: "Wüstite with iron, against it", vi: "Wüstite với sắt, so với nó"}
+    digits: 1
+say:
+  cool:
+    en: "All four prices are low now. Nothing was reduced: the stones only cooled."
+    vi: "Lúc này cả bốn giá trị đều thấp. Không có gì bị khử: đá chỉ nguội đi."
+  middle:
+    en: "Slide on and watch two things: the numbers on the axis, and the distances between the lines."
+    vi: "Hãy kéo tiếp và nhìn hai thứ: các số trên trục, và khoảng cách giữa các đường."
+  hot:
+    en: "All four have climbed. The order is the same, and the distances have changed far less."
+    vi: "Cả bốn đều lên cao. Thứ tự vẫn thế, và các khoảng cách thay đổi ít hơn nhiều."
+# By hand at 1000 °C: the table of the chapter has -11.0 for QFM, -5.6 for HM, -10.4 for NNO and -14.9 for IW.
+checks:
+  - in: {C: 700}
+    out: {qfm: -17.021501802143646, hm: 4.958221977219466, nno: 0.7492114796519616, iw: -4.525533407229577, say: cool}
+  - in: {C: 1000}
+    out: {qfm: -11.038322132985822, hm: 5.436780751900744, nno: 0.6785426853300329, iw: -3.819395003262402, say: middle}
+  - in: {C: 1200}
+    out: {qfm: -8.326758471837582, hm: 5.5242225582309965, nno: 0.5525385550960866, iw: -3.5900344572288336, say: hot}

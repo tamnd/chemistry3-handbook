@@ -1,0 +1,14 @@
+key: amils2014
+type: article
+authors: [Ricardo Amils, David Fernández-Remolar, The IPBSL Team]
+title: "Río Tinto: A Geochemical and Mineralogical Terrestrial Analogue of Mars"
+journal: "Life"
+year: 2014
+volume: "4"
+number: "3"
+pages: "511-534"
+doi: "10.3390/life4030511"
+open: true
+note: "Read in part. CC BY 4.0."
+uses:
+  E4/10: "The Tinto river: length, pH, potential, age of the mining, and the pyrite at depth."
