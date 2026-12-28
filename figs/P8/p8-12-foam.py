@@ -1,4 +1,4 @@
-"""P8, Chapter 12: foams and their borders (sections 12.4 and 12.8 to 12.10, the problems, the history)."""
+"""P8, Chapter 12: foams and their borders (sections 12.4 to 12.7, the problems, the history)."""
 
 from _p8_12 import (BACK, BLUE, EDGE, FILL, FULL, HEAD, MAIN, MARK, ORANGE, RED, WATER, Paper, arrow, dot, figure, foam, math, page, polar, random, rows, says, scatter, tint, tumbler, words)
 

@@ -26,7 +26,7 @@ and for wider gaps it is zero. This is called **depletion attraction**, because 
 The two rims are balls of radius $r+\delta$. They share a lens, and it is the lens that you know from @thm:fom-coat-push, with $\delta$ in place of $L$. Its volume is $2\pi r\left(\delta-\tfrac h2\right)^2$. This is the room that the coils win. Giving room to a gas under the pressure $\Pi$ sets free the work $\Pi$ times the volume, and for coils in water it is the same with the osmotic pressure. The grains go downhill by this work.
 :::
 
-Sho Asakura and Fumio Oosawa wrote it down in 1954 [@asakura1954]. See how the two ideas of this chapter use one and the same lens. In the first section the chains were *tied* in it, and the lens pushed. Now they are *kept out* of it, and the lens pulls.
+Sho Asakura and Fumio Oosawa wrote it down in 1954 [@asakura1954]. See how the last two sections use one and the same lens. In the first of them the chains were *tied* in it, and the lens pushed. Now they are *kept out* of it, and the lens pulls.
 
 ## How strong is it? {#sec:fom-how-strong-out}
 
