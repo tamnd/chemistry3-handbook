@@ -20,7 +20,7 @@ The way of carbon-14 from the air to a bone. Living things exchange their carbon
 *The idea.* If this has gone on for much longer than a half-life, as many atoms decay as are made.
 
 *The sum.* Two decays in each second for 8.5 g are
-$$ \frac{2.0\times60}{8.5} = 14 \text{ decays per minute and gram.} $$
+$$ \frac{\qty{2.0}{}\times60}{\qty{8.5}{}} = 14 \text{ decays per minute and gram.} $$
 
 *Compare.* He had measured living things from all over the Earth and found 15.3. He himself said that the two agree within about ten percent. That is all that such a rough store of carbon can promise.
 

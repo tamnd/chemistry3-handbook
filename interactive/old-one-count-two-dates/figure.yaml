@@ -3,13 +3,13 @@
 # figs/P10/p10-07-one-count-two-dates.
 inputs:
   - key: age
-    label: {en: "Radiocarbon age BP", vi: "Tuổi cacbon phóng xạ BP"}
+    label: {en: "Radiocarbon age BP", vi: "Tuổi carbon phóng xạ BP"}
     min: 2200
     max: 2500
     step: 10
     start: 2250
   - key: u
-    label: {en: "Doubt of the age in years", vi: "Độ bất định của tuổi, năm"}
+    label: {en: "Doubt of the age in years", vi: "Độ không chắc của tuổi, năm"}
     min: 15
     max: 50
     step: 5
@@ -33,7 +33,7 @@ say:
     vi: "Một khoảng. Các năm trong đó nằm ở cùng một mức của đường cong."
   two:
     en: "Two pieces. The count meets the curve twice, and it cannot choose between them."
-    vi: "Hai khoảng. Phép đếm gặp đường cong hai lần và không thể chọn giữa hai khoảng."
+    vi: "Hai khoảng. Số đếm gặp đường cong hai lần và không thể chọn giữa hai khoảng."
   more:
     en: "Three pieces or more. The curve goes up and down through the band."
     vi: "Ba khoảng hoặc hơn. Đường cong lên xuống nhiều lần qua dải."
