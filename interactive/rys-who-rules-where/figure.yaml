@@ -23,13 +23,13 @@ readout:
 say:
   low:
     en: "Photons with little energy. In water and in lead one electron mostly takes all."
-    vi: "Photon có năng lượng nhỏ. Trong nước và trong chì, thường một electron nhận hết."
+    vi: "Photon có năng lượng nhỏ. Trong nước và trong chì, thường một electron lấy tất cả."
   all:
     en: "In lead one electron mostly takes all. In water it mostly takes a part."
-    vi: "Trong chì, thường một electron nhận hết. Trong nước, nó thường chỉ nhận một phần."
+    vi: "Trong chì, thường một electron lấy tất cả. Trong nước, nó thường chỉ lấy một phần."
   part:
     en: "In both one electron mostly takes a part. For each gram the two are not far apart."
-    vi: "Trong cả hai, thường một electron nhận một phần. Tính theo mỗi gam, hai chất không khác nhau nhiều."
+    vi: "Trong cả hai, thường một electron lấy một phần. Tính theo mỗi gam, hai chất không khác nhau nhiều."
   pair:
     en: "In lead most photons now end as a pair. In water most of them still give a part to an electron."
     vi: "Trong chì, phần lớn photon giờ kết thúc bằng một cặp. Trong nước, phần lớn vẫn trao một phần cho một electron."
