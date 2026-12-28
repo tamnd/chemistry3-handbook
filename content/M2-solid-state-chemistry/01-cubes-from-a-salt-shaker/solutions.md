@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:from-the-cell-to-the-scale
-1. Not the count, for it would give a factor and no 4 percent. An edge would have to be 1.4 percent too short, and a second X-ray record shows quickly whether it is. The piece on the scale can have holes, so grind another piece and measure again. If both tests change nothing, ions are missing.
+1. Not the count, for it would give a factor and no 4 percent. An edge would have to be 1.4 percent too short, and a second X-ray record shows quickly whether it is. The piece on the scale can have holes, so a laboratory would crush it and measure the powder. If both tests change nothing, ions are missing.
 2. It is 0.3 percent too small.
 3. He put two formula units into the cube in place of four. 1.08 is one half of 2.16.
 :::
