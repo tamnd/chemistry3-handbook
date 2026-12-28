@@ -20,7 +20,7 @@ Do the same with the other models. Most of them fall apart in the same way, into
 Fluorite in three views. What you see: a violet stone with eight flat faces. The particles: calcium ions on the corners and faces of a cube, and eight fluoride ions inside. The symbols: the formula, the edge of the cell [@cod2300449], and one sentence that builds the crystal.
 :::
 
-This chapter teaches the two questions with ten structures. Then it asks something harder. *Why* does an ion choose one hole and not the other? There is a famous rule for it, nearly a hundred years old. You will derive its numbers from two triangles, and then you will see how often it is right.
+This chapter teaches the two questions with ten structures. Then it asks something harder. *Why* is an ion found in one hole and not in the other? There is a famous rule for it, nearly a hundred years old. You will derive its numbers from two triangles, and then you will see how often it is right.
 
 ## Goals
 

@@ -78,7 +78,7 @@ In coordinates: the large holes are at $(\frac12,\frac12,\frac12)$, $(\frac12,0,
 
 The two stacks have the same number of holes. Do the holes also lie in the same way? No, and this will matter.
 
-Take the large holes first. In the hexagonal stack A B A B the free hollow is always over the letter C. So all large holes stand in one column, straight above each other. From one to the next is one layer, $\sqrt{2/3}\,d = 0.816\,d$. Here $d$ is the distance of two balls that touch. In the cubic stack the free letter changes from floor to floor. There the nearest large hole is at the distance $d$.
+Take the large holes first. In the hexagonal stack A B A B the free hollow is always over the letter C. So the large holes stand in columns, straight above each other. From one to the next is one layer, $\sqrt{2/3}\,d = 0.816\,d$. Here $d$ is the distance of two balls that touch. In the cubic stack the free letter changes from floor to floor. There the nearest large hole is at the distance $d$.
 
 With the small holes the difference is larger. In the stack A B A take the middle layer. Straight above a ball B is a small hole, and straight below it is one too. In the cubic stack it is the same. But now look at the *hollow* of the layer B that has a ball A above and a ball A below. Each of these two balls makes a small hole with the same three balls B. The two holes share this triangle, and they are only $0.408\,d$ apart. In the cubic stack no two small holes are nearer than $0.707\,d$.
 

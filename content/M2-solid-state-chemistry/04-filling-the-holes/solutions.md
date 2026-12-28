@@ -169,7 +169,7 @@ The cell has four ions of each kind. Two chloride ions are nearest along the dia
 
 *(c)* $564.0/\sqrt2-2\cdot181 = 36.8$ pm.
 
-*(d)* A chloride ion wants to touch sodium and to stay away from other chloride ions. A looser stack gives it both, and a full one would not.
+*(d)* The energy of a chloride ion is low when it touches sodium and is far from other chloride ions. A looser stack gives both, and a full one would not.
 :::
 
 ::: hint exr:hol-three-distances
