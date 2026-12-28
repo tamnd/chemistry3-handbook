@@ -18,7 +18,7 @@ Van der Waals viết luận án năm 1873, và Tập P3 kể chuyện ấy. Ông
 :::
 
 ::: note {for=history}
-Năm 1949, A. Michels, Hub. Wijker và Hk. Wijker công bố các đường đẳng nhiệt của argon từ 0 đến 150 °C, đến 2900 atmotphe [@michels1949]. Những công trình như thế đứng sau các bảng số mà chúng tôi dùng. Chúng tôi chỉ đọc tên của bài báo.
+Năm 1949, A. Michels, Hub. Wijker và Hk. Wijker công bố các đường đẳng nhiệt của argon từ 0 đến 150 °C, đến 2900 atmôtphe [@michels1949]. Những công trình như thế đứng sau các bảng số mà chúng tôi dùng. Chúng tôi chỉ đọc tên của bài báo.
 :::
 
 ## Các con số của chúng tôi
