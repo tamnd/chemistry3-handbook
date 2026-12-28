@@ -20,7 +20,7 @@ Hãy bắt đầu từ glycerol (glixerol). Đó là một phân tử nhỏ có 
 Một phân tử thường gặp trong bơ ca cao. Phần tô màu đến từ glycerol. Hai mạch đến từ stearic acid và chạy thẳng. Mạch ở giữa đến từ oleic acid. Nó có một liên kết đôi *cis*, và nó gập lại ở đó.
 :::
 
-Bạn đã gặp một phân tử như thế trong @fig:drw-triolein, với ba mạch gập. Trong bơ ca cao, phần lớn phân tử có một mạch gập ở *giữa* và hai mạch thẳng ở hai chỗ phía ngoài [@wikipediacocoabutter2026]. Hãy nhớ điều này. Cả câu chuyện về tiếng tách treo trên đó.
+Bạn đã gặp một phân tử như thế trong @fig:drw-triolein, với ba mạch gập. Trong bơ ca cao, phần lớn phân tử có một mạch gập ở *giữa* và hai mạch thẳng ở hai chỗ phía ngoài [@wikipediacocoabutter2026]. Hãy nhớ điều này. Cả câu chuyện về tiếng tách dựa vào điều đó.
 
 Cần để ý đến cách gọi. Trong bếp, *mỡ* thì rắn và *dầu* thì lỏng. Đó là quy tắc của nhà bếp chứ không phải của hoá học, vì cùng một thứ dầu dừa thì đông cứng trong căn phòng mát và rót được vào ngày hè. Trong chương này, "chất béo" chỉ cả hai. Chai dầu ăn cũng chẳng liên quan gì đến dầu động cơ. Dầu động cơ làm từ hydrocarbon và không có nhóm ester nào.
 
@@ -29,7 +29,7 @@ Cần để ý đến cách gọi. Trong bếp, *mỡ* thì rắn và *dầu* th
 Phần glycerol thì chất béo nào cũng như nhau. Vậy các khác biệt phải đến từ các acid, và một acid có thể khác acid kia ở hai điểm: mạch dài bao nhiêu và có những liên kết đôi nào.
 
 ::: figure fig:snp-bent {fig=e3-03-straight-and-bent width=1}
-Ba acid có 18 nguyên tử carbon và nhiệt độ nóng chảy của chúng [@wikipediastearicacid2026; @wikipediaelaidicacid2026; @wikipediaoleicacid2026]. Chỗ gập thật của mạch *cis* nhỏ hơn trong hình phẳng này, vì các liên kết ở cạnh liên kết đôi xoay được.
+Ba acid có 18 nguyên tử carbon và nhiệt độ nóng chảy của chúng [@wikipediastearicacid2026; @wikipediaelaidicacid2026; @wikipediaoleicacid2026]. Chỗ gập thật của mạch *cis* nhỏ hơn so với hình phẳng này, vì các liên kết ở cạnh liên kết đôi xoay được.
 :::
 
 Hãy nhìn acid thứ hai và acid thứ ba. Chúng có cùng công thức, $\ce{C18H34O2}$, và có một liên kết đôi ở cùng một chỗ. Mạch *trans* cứ thế chạy thẳng, còn mạch *cis* có một chỗ gập. Chỗ gập ấy làm nhiệt độ nóng chảy thấp đi hơn 30 độ. Các mạch thẳng nằm cạnh nhau suốt chiều dài, và nhóm $\ce{CH2}$ nào cũng chạm vào láng giềng. Mỗi chỗ chạm thì yếu, nhưng có rất nhiều chỗ. Còn mạch gập thì đẩy láng giềng ra xa.
@@ -42,11 +42,11 @@ Bây giờ là sáu chất béo trong bếp. Một cơ sở dữ liệu cho bi�
 Các acid béo của sáu chất béo, xếp theo số liên kết đôi. Tính từ FoodData Central [@usdafdc2025]. Những chữ bên phải cho biết chất béo ấy ra sao trong căn phòng 20 °C.
 :::
 
-Ở đầu dưới, quy tắc đúng. Chất béo có ít mạch thẳng thì lỏng. Ở đầu trên, nó không đúng nữa. Dầu dừa có nhiều mạch thẳng hơn bơ, mỡ bò hay mỡ lợn, vậy mà nó nóng chảy ở 24 °C [@wikipediacoconutoil2026], trong khi một miếng mỡ bò ngon vẫn cứng. Vì sao? Thanh màu cho số liên kết đôi không nói gì về *chiều dài*. Khoảng một nửa số mạch thẳng của dầu dừa chỉ có 12 nguyên tử carbon [@wikipediacoconutoil2026]. Ở đây hai quy tắc kéo về hai phía ngược nhau, và mạch ngắn thắng.
+Ở đầu dưới, quy tắc đúng. Chất béo có ít mạch thẳng thì lỏng. Ở đầu trên, nó không đúng nữa. Dầu dừa có nhiều mạch thẳng hơn bơ, mỡ bò hay mỡ lợn, vậy mà nó nóng chảy ở 24 °C [@wikipediacoconutoil2026], trong khi một miếng mỡ bò tốt vẫn cứng. Vì sao? Thanh màu cho số liên kết đôi không nói gì về *chiều dài*. Khoảng một nửa số mạch thẳng của dầu dừa chỉ có 12 nguyên tử carbon [@wikipediacoconutoil2026]. Ở đây hai quy tắc kéo về hai phía ngược nhau, và mạch ngắn thắng.
 
 ## Có bao nhiêu chất béo khác nhau? {#sec:snp-how-many}
 
-Một miếng chất béo có rất nhiều phân tử, và chúng không nhất thiết giống nhau. Chỉ với hai acid, S là stearic và O là oleic, đã có vài cách lấp ba chỗ.
+Một miếng chất béo có rất nhiều phân tử, và chúng không nhất thiết giống nhau. Chỉ với hai acid, S là stearic và O là oleic, đã có nhiều cách lấp ba chỗ.
 
 ::: figure fig:snp-places {fig=e3-03-count-the-places width=1}
 Hai acid trên ba chỗ. SSO đọc từ đầu kia là OSS, và chúng tôi tính đó là cùng một phân tử. SOS và SSO có cùng các acid mà là hai chất khác nhau.

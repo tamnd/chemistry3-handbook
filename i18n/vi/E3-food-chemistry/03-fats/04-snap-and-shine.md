@@ -23,7 +23,7 @@ Khi một khối nóng chảy nguội chậm trên các tinh thể của một d
 :::
 
 ::: figure fig:snp-with-seed {fig=e3-03-cool-with-and-without-seed width=1}
-Hai khối nóng chảy của cùng một thứ bơ ca cao. Ở trên, tinh thể dạng IV đến khắp nơi cùng một lúc và chĩa về mọi hướng. Ở dưới, mọi thứ lớn lên trên vài hạt dạng V. Hình vẽ cho ý tưởng.
+Hai khối nóng chảy của cùng một thứ bơ ca cao. Ở trên, tinh thể dạng IV xuất hiện khắp nơi cùng một lúc và chĩa về mọi hướng. Ở dưới, mọi thứ lớn lên trên vài hạt dạng V. Hình vẽ cho ý tưởng.
 :::
 
 Vậy người làm sô-cô-la cần những hạt dạng V trong khối nóng chảy. Có hai cách để có chúng. Cách thứ nhất đơn giản: bào một thanh sô-cô-la ngon rồi khuấy vào khi khối nóng chảy không còn đủ nóng để làm chảy dạng V. Cách kia tạo mầm ngay trong khối nóng chảy, và chỉ dùng đến các nhiệt độ nóng chảy.
@@ -61,7 +61,7 @@ Người làm sô-cô-la tìm ra con đường này từ lâu trước khi có a
 
 Một thanh sô-cô-la đen có 60 phần trăm ca cao thì khoảng một phần ba khối lượng là bơ ca cao, vì hạt ca cao đã rang và bóc vỏ có khoảng 55 phần trăm chất béo [@stobbs2025], và $0{,}60 \times 0{,}55 = 0{,}33$. Phần còn lại là đường và phần rắn của hạt, xay thành bột mịn. Chất béo giữ bột lại với nhau. Chất béo cứng và giòn thì thanh sô-cô-la cũng vậy.
 
-Trong một thanh đã điều nhiệt, ba điều gặp nhau. Ở trong phòng, nó có phần rắn cao, vì dạng V nóng chảy ở cao hơn 20 °C nhiều. Các tinh thể thì nhỏ và chạm nhau, nên mạng lưới dày. Và trong đó không có gì chảy được. Khi bạn uốn một chất rắn như thế, nó không nhường được. Lực căng lớn dần cho đến khi một vết nứt chạy xuyên qua, cùng một lúc, và vết nứt làm không khí rung lên. Bạn nghe tiếng tách.
+Trong một thanh đã điều nhiệt, ba điều gặp nhau. Ở trong phòng, nó có phần rắn cao, vì dạng V nóng chảy ở cao hơn 20 °C nhiều. Các tinh thể thì nhỏ và chạm nhau, nên mạng lưới dày. Và trong đó không có gì chảy được. Khi bạn uốn một chất rắn như thế, nó không nhường được. Ứng suất lớn dần cho đến khi một vết nứt chạy xuyên qua trong chớp mắt, và vết nứt làm không khí rung lên. Bạn nghe tiếng tách.
 
 Trong thanh sô-cô-la ở chiếc xe nóng, khối nóng chảy nguội đi mà không có mầm. Các dạng có nhiệt độ nóng chảy thấp đến trước, mà ở gần nhiệt độ nóng chảy của mình thì chất rắn nào cũng mềm. Còn một lỗi thứ hai. Khi tinh thể của nhiều dạng lớn lên lộn xộn, chất rắn tự xé mình ra. Một nhóm nhìn vào sô-cô-la bằng tia X đã thấy các vết nứt chiếm 7,9 phần trăm thể tích của một miếng không điều nhiệt, và không thấy vết nứt lớn nào trong một thanh được điều nhiệt tốt [@stobbs2025]. Miếng đầy vết nứt thì không kêu tách. Nó vụn ra. Học sinh phổ thông đã đo sự khác biệt này. Các em làm ấm sô-cô-la đã điều nhiệt và sô-cô-la cùng loại chưa điều nhiệt, và thanh đã điều nhiệt dừng lại một lúc ở gần 34 °C, đúng như dạng V phải làm. Thanh kia không có chỗ dừng nào như thế [@nuneschocolate2026].
 

@@ -52,7 +52,7 @@ Sáu dạng của bơ ca cao nóng chảy ở 17,3; 23,3; 25,5; 27,5; 33,8 và 3
 **Iodine thấy được gì.** 100 g triolein nhận 86,0 g iodine. Khối lượng mol là 889,5 g/mol cho chất béo có một oleic acid và hai stearic acid, 891,5 cho tristearin, 887,5 cho chất béo có một stearic acid và hai oleic acid, và 253,8 cho $\ce{I2}$.
 
 - *(a)* 100 g chất béo có một oleic acid nhận bao nhiêu gam iodine?
-- *(b)* Một hỗn hợp có 80 phần trăm khối lượng là chất béo này và 20 phần trăm là triolein. Con số của nó là bao nhiêu?
+- *(b)* Một hỗn hợp có 80 phần trăm khối lượng là chất béo này và 20 phần trăm là triolein. Chỉ số iodine của nó là bao nhiêu?
 - *(c)* Chất béo X là SOS tinh khiết. Chất béo Y có số phân tử SSS bằng số phân tử SOO. Chỉ số iodine của Y là bao nhiêu?
 - *(d)* Hãy vẽ xem ở 30 °C các mạch làm gì trong X và trong Y, và nói bạn sẽ *thấy* gì trong hai cái đĩa. Phép đo nào phân biệt được X với Y, và con số nào thì không?
 :::

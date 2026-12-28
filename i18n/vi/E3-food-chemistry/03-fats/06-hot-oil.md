@@ -34,7 +34,7 @@ Bên trái có 57 nguyên tử carbon, 106 nguyên tử hydrogen và 7 nguyên t
 
 Table: Điểm bốc khói từ một danh sách [@wikipediasmokepoint2026].
 
-Hãy đọc bảng theo hàng ngang. Dầu hướng dương có *hai* điểm bốc khói, cách nhau 145 độ, mà các triglyceride trong cả hai là một. Tinh luyện đã lấy đi các acid tự do và nhiều phân tử nhỏ có vị và có màu. Trong một nghiên cứu với 48 loại dầu ô liu, các acid tự do cũng đáng kể nhất [@diezbetriu2025]. Điểm bốc khói là con số về những gì có trong dầu *ngoài* chất béo.
+Hãy đọc bảng theo hàng ngang. Dầu hướng dương có *hai* điểm bốc khói, cách nhau 145 độ, mà các triglyceride trong cả hai là một. Tinh luyện đã lấy đi các acid tự do và nhiều phân tử nhỏ có vị và có màu. Trong một nghiên cứu với 48 loại dầu ô liu, các acid tự do cũng có ảnh hưởng lớn nhất [@diezbetriu2025]. Điểm bốc khói là con số về những gì có trong dầu *ngoài* chất béo.
 
 ::: example ex:snp-free (Phần nhỏ, tác động lớn)
 *Hỏi.* Một thứ dầu có 1 phần trăm oleic acid tự do theo khối lượng. Cứ 100 phân tử chất béo thì có bao nhiêu phân tử acid tự do?
@@ -50,7 +50,7 @@ Hãy đọc bảng theo hàng ngang. Dầu hướng dương có *hai* điểm b�
 
 ## Con số ấy không nói điều gì {#sec:snp-not-tell}
 
-Nhiều trang bán điểm bốc khói như một điểm số: càng cao càng tốt cho bạn. Nó không phải thứ như vậy. Ba câu hỏi vẫn để ngỏ.
+Nhiều trang mạng nêu điểm bốc khói như một thang điểm: càng cao càng tốt cho bạn. Nó không phải là như vậy. Ba câu hỏi vẫn để ngỏ.
 
 *Dầu già đi nhanh thế nào trong cái nóng?* Điều đó tuỳ vào các nguyên tử hydrogen ở giữa hai liên kết đôi, và nó diễn ra cả ở thấp hơn điểm bốc khói rất nhiều (@sec:oil-between). Dầu hướng dương tinh luyện có điểm bốc khói cao, và nó có nhiều chỗ yếu như thế.
 
