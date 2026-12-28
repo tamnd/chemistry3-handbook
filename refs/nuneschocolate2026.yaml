@@ -1,0 +1,16 @@
+key: nuneschocolate2026
+type: article
+authors: [Janine K. Nunes, Ananya Chakravarti, Z. Vivian Feng]
+title: "The Chocolate Curriculum: A Gateway to Materials Science and Engineering and Python Programming"
+journal: "Journal of Chemical Education"
+volume: 103
+number: 5
+pages: "2776-2784"
+year: 2026
+doi: 10.1021/acs.jchemed.5c01442
+url: https://doi.org/10.1021/acs.jchemed.5c01442
+accessed: 2026-12-28
+open: true
+note: "Read in the open text, CC BY 4.0. School students warmed tempered and untempered chocolate and saw a plateau near 34 °C with the tempered one."
+uses:
+  E3/03: "A lesson with tempered and untempered chocolate, on the page for teachers."

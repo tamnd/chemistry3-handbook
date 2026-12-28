@@ -1,0 +1,16 @@
+key: declerck2021
+type: article
+authors: [Arnout Declerck, Veronique Nelis, Sabine Danthine, Koen Dewettinck, Paul Van der Meeren]
+title: "Characterisation of Fat Crystal Polymorphism in Cocoa Butter by Time-Domain NMR and DSC Deconvolution"
+journal: "Foods"
+volume: 10
+number: 3
+pages: "520"
+year: 2021
+doi: 10.3390/foods10030520
+url: https://doi.org/10.3390/foods10030520
+accessed: 2026-12-28
+open: true
+note: "Read in the open text, CC BY 4.0. One cocoa butter with and without 40 hours at 26 °C, then one hour each at 0, 5, 15 and 25 °C, two runs each. Table 2 has the melting ranges of the forms, Tables 4 and 5 the form, the end of melting and the heat of melting."
+uses:
+  E3/03: "What the same cocoa butter becomes with and without 40 hours at 26 degrees Celsius, from the table in data/E3/cocoa-butter-cooling."
