@@ -1,0 +1,12 @@
+key: eliasmetalcarbonyls
+type: web
+authors: [A. J. Elias]
+title: "Infrared Spectroscopy: Spectra of Metal Carbonyls, slides of a course in inorganic chemistry"
+publisher: Indian Institute of Technology Delhi
+year: 2026
+url: https://web.iitd.ac.in/~sdeep/Elias_Inorg_lec_6.pdf
+accessed: 2026-12-28
+open: true
+note: "Slides with tables of the CO bands of metal carbonyls. They bear no date, the year is the year of reading, and they do not name the papers behind the numbers. We read them, compared single values with open papers where we found one, and copy no drawing."
+uses:
+  I3/03: "Single bands of carbonyls in per centimetre: 2098, 2000, 1860 and 1747 for the row with six CO, 2057, 1890 and 1815 for the row with four, the ranges for one, two and three metals, and seven pairs of bands of molybdenum with three CO."
