@@ -1,0 +1,12 @@
+key: jacobs1976
+type: article
+authors: ["P. W. M. Jacobs", "S. H. Ong"]
+title: "Point defect parameters for calcium fluoride from ionic conductivity measurements at low temperatures"
+journal: "Journal de Physique Colloques"
+volume: "37 (C7)"
+year: 1976
+pages: "C7-331-C7-336"
+doi: "10.1051/jphyscol:1976777"
+note: "The abstract was read."
+uses:
+  M2/09: "In calcium fluoride the negative ion moves aside, at 2.7 eV for a pair."
