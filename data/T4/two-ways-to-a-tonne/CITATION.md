@@ -8,7 +8,7 @@ What one tonne of methanol needs when it is made from natural gas and when it is
 
 - *From the equation:* the masses of carbon dioxide and hydrogen, from CO2 + 3 H2 giving CH3OH + H2O and the molar masses 44.009, 2.016 and 32.042 g/mol.
 - *Computed in the chapter:* the shares at equilibrium, for ideal gases.
-- *From a paper:* about 50 MWh of electricity for one tonne of hydrogen from water (`schueth2026` in `refs/`).
+- *From a paper:* about 50 MWh of electricity for one tonne of hydrogen from water (`schueth2026` in `refs/`, https://doi.org/10.1002/anie.202522234). It is the only number here from a paper.
 - *Invented:* all prices, the natural gas for one tonne, the electricity for machines, and the coins for building and people. They were chosen to have the right size.
 
 `fetch.py --check` makes the table again and tests the sums of the lab `lab:mtl-two-ways-to-a-tonne`.
