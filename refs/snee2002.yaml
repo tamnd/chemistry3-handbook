@@ -1,0 +1,13 @@
+key: snee2002
+type: report
+authors: ["Lawrence W. Snee"]
+title: "Argon Thermochronology of Mineral Deposits: A Review of Analytical Methods, Formulations, and Selected Applications"
+publisher: "U.S. Geological Survey"
+number: "Bulletin 2194"
+year: 2002
+url: "https://pubs.usgs.gov/bul/b2194/B2194-508.pdf"
+accessed: 2026-12-28
+open: true
+note: "Page 12 was read, with the ranges of closure for five minerals and the objection of Villa. The papers that the page names were not opened."
+uses:
+  E4/07: "The temperatures at which hornblende, muscovite, biotite and feldspar close for argon, and that a fast cooling closes them hotter."

@@ -966,13 +966,13 @@
     vi: đường đẳng thời
   forms:
     en: [isochrons]
-  home: E4/07-radioactive-clocks
+  home: E4/07-radioactive-clocks/03-a-line-that-turns
   prerequisites: [radiometric-dating, decay-constant, least-squares]
 - id: uranium-lead-dating
   term:
     en: uranium-lead dating
     vi: định tuổi uranium-chì
-  home: E4/07-radioactive-clocks
+  home: E4/07-radioactive-clocks/04-two-clocks-in-one-grain
   prerequisites: [radiometric-dating]
 - id: closure-temperature
   term:
@@ -980,7 +980,7 @@
     vi: nhiệt độ đóng
   forms:
     en: [closure temperatures]
-  home: E4/07-radioactive-clocks
+  home: E4/07-radioactive-clocks/05-when-is-it-closed
   prerequisites: [radiometric-dating]
 - id: isotope-thermometer
   term:
