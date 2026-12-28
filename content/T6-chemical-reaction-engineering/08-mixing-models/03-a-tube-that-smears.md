@@ -41,6 +41,19 @@ $$ \frac{\sigma^2}{\bar t^{\,2}} = \frac{2}{\mathrm{Pe}} - \frac{2}{\mathrm{Pe}^
 Two vessels with the same mixing inside. In the closed one nobody comes back through the inlet. In the open one a molecule can pass the mark twice.
 :::
 
+Where does this formula come from? From the *ages* of the molecules that are inside.
+
+::: derivation der:mdl-spread-closed (The spread of a closed tube) {lean="none: a linear equation of second order, solved in the text, and each step can be checked by hand"}
+1. Let $z$ run from 0 at the inlet to 1 at the outlet, and let $a(z)$ be the mean age of the molecules at $z$, counted in units of $\bar t$. While one $\bar t$ goes by, all of them get older by 1. The stream carries young ones in and old ones out, and the walk mixes neighbours. In the steady state these balance:
+$$ \frac{\mathrm{d}a}{\mathrm{d}z} - \frac{1}{\mathrm{Pe}}\,\frac{\mathrm{d}^2a}{\mathrm{d}z^2} = 1 . $$
+2. All that crosses the inlet comes in with the age 0, so there $a - \frac{1}{\mathrm{Pe}}\frac{\mathrm{d}a}{\mathrm{d}z} = 0$. What crosses the outlet has the age of the last slice, so the walk carries nothing there, and $\frac{\mathrm{d}a}{\mathrm{d}z} = 0$.
+3. The solution is
+$$ a(z) = z + \frac{1-\mathrm{e}^{-\mathrm{Pe}(1-z)}}{\mathrm{Pe}} . $$
+Put it into the three conditions and see. At the outlet it gives $a = 1$, the mean stay, as it must.
+4. The mean over the whole tube is $\int_0^1 a\,\mathrm{d}z = \frac12+\frac{1}{\mathrm{Pe}}-\frac{1}{\mathrm{Pe}^2}\left(1-\mathrm{e}^{-\mathrm{Pe}}\right)$.
+5. The mean age inside a vessel is also $(\bar t^{\,2}+\sigma^2)/(2\bar t\,)$ (@exr:rtd-the-age-inside). In units of $\bar t$ this is $\frac12\left(1+\sigma^2/\bar t^{\,2}\right)$. Set the two equal, and @eq:mdl-spread-closed stands there.
+:::
+
 You measure the spread, you find $\mathrm{Pe}$ by trying numbers, and then you ask for the conversion. With $q = \sqrt{1+4k\bar t/\mathrm{Pe}}$, a first-order reaction in a closed tube leaves
 $$ 1-X = \frac{4q\,\mathrm{e}^{\mathrm{Pe}/2}}{(1+q)^2\,\mathrm{e}^{q\mathrm{Pe}/2}-(1-q)^2\,\mathrm{e}^{-q\mathrm{Pe}/2}} . $$ {#eq:mdl-dispersion}
 This is the solution of the balance of a thin slice with flow, spreading and reaction, and with the two closed ends. You need not remember it. Test it at its ends: with a large $\mathrm{Pe}$ it goes to $\mathrm{e}^{-k\bar t}$, with a small one to $1/(1+k\bar t\,)$.
