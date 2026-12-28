@@ -105,11 +105,23 @@ title: Answers and Solutions
 
 ## An evening each
 
+::: hint exr:ply-square-of-n
+For step 2, write the sum of $(b^3 - a^3)$ for two or three layers in full. Which numbers stand there twice, once with plus and once with minus?
+
+For step 3, measure the distances in sheets. The middle sheet has one half of its thickness on each side.
+:::
+
 ::: solution exr:ply-square-of-n
 1. Loose: $n \cdot kt^3$. Joined: $k(nt)^3 = n^3kt^3$. The quotient is $n^2$.
 2. The sum of all $(b^3 - a^3)$ from the middle to the skin leaves only the outermost term, $(nt/2)^3$ on each side. The two sides together are $2(nt/2)^3 = (nt)^3/4$. The number $k$ takes care of the 4, so it is the same for one strip and for the pile.
 3. Count in sheets. The middle sheet reaches from 0 to 0.5, the next one to 1.5, the outer one to 2.5. The cubes are 0.125, 3.375 and 15.625. The shares are $0.125/15.625 = 0.008$, 0.208 and 0.784. Along: $0.008 + 0.05 \times 0.208 + 0.784 = 0.80$. Across: $0.05 \times 0.008 + 0.208 + 0.05 \times 0.784 = 0.25$.
 4. The cubes are 0.125 and 3.375, the shares 0.037 and 0.963. Along: $0.05 \times 0.037 + 0.963 = 0.965$. Across: $0.037 + 0.05 \times 0.963 = 0.085$. The shelf is bent from support to support, so the outer grain must run that way. Then three sheets are the stiffer choice. If the shelf is also loaded sideways, five are better.
+:::
+
+::: hint exr:ply-index-of-a-pole
+Both $\rho$ and $E$ follow the rule of mixtures, @eq:ply-along. Put GPa and g/cm³ into $M_2$ as they stand, and compare only numbers that were made this way.
+
+For step 3, begin with 10 percent and go down. For step 4, ask who brings the load into a thread.
 :::
 
 ::: solution exr:ply-index-of-a-pole
@@ -119,6 +131,12 @@ title: Answers and Solutions
 4. Nothing would bring the load into the threads through their sides, and nothing would stop them from sliding, so the pole would bend like a rope. And round threads leave gaps: packed as closely as possible, they fill 91 percent of the room.
 :::
 
+::: hint exr:ply-warm-held
+The two solids are held together, so the difference of their growth becomes a strain in the thin one. The stress is this strain times the modulus of the thin one.
+
+Take care with the powers of ten: 68 GPa is 68,000 MPa.
+:::
+
 ::: solution exr:ply-warm-held
 1. The strains differ by $(23.1 - 12)\times10^{-6} \times 40 = 4.4\times10^{-4}$. With 68,000 MPa this is 30 MPa.
 2. The plastic had 9.3 MPa. The aluminium differs twelve times less and has three times the stress. It is forty times as stiff, and the stress is the *product* of both.
@@ -126,11 +144,23 @@ title: Answers and Solutions
 4. The two numbers for the growth, and the modulus of the partner that has to give way.
 :::
 
+::: hint exr:ply-half-angle
+Half of the modulus means twice the value of $1/E$. So look for the angle at which the right side is $2/210$.
+
+Try 5, 10 and 9 degrees, and write down each of the three terms by itself.
+:::
+
 ::: solution exr:ply-half-angle
 1. At 9.3 degrees.
 2. The three terms are 0.0045, 0.0001 and 0.0056 GPa⁻¹. The third one is the largest. It has $G$ in it, the stiffness against sliding, and this belongs to the resin.
 3. $300 \times \tan 9.3° = 49$ mm.
 4. 190 GPa instead of 210. This is a loss of ten percent. An instruction could be: "Lay the threads within one degree, and check each sheet with a line on the table." At one degree the loss is one percent.
+:::
+
+::: hint exr:ply-plates-across
+First ask how many millimetres of the needle's way go through mineral. Then divide by the thickness of one plate, in the same unit.
+
+For step 3, compare the extra way with the 5 mm of the wall.
 :::
 
 ::: solution exr:ply-plates-across
