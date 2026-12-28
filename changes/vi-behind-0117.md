@@ -1,0 +1,1 @@
+- Fixed: Eleven Vietnamese files of B1, E2, F7 and O1 follow their English file again, so that these volumes can stand in the Vietnamese book.

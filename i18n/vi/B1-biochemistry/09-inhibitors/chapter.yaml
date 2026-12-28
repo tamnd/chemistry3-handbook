@@ -1,5 +1,5 @@
 title: "Chất ức chế"
-budget: 38
+budget: 40
 concepts: [enzyme-inhibitor, competitive-inhibition, irreversible-inhibition]
 figures:
   - b1-09-opening-where-the-label-went
@@ -35,6 +35,6 @@ sims: []
 data: [michaelis-menten-1913, two-medicines]
 sources: []
 source: content/B1-biochemistry/09-inhibitors/chapter.yaml
-source_hash: ac4bab83
+source_hash: 27e71ed9
 translator: agent:vi-2026-12
 reviewed_by: ""
