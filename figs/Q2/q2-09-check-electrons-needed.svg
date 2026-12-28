@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure q2-09-check-electrons-needed from figs/Q2/q2-09-check-electrons-needed.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-check-electrons-needed", "source": "figs/Q2/q2-09-check-electrons-needed.py", "function": "fig", "labels": [], "sha256": "de2f351c667dee869604f307eacabae5a9a7fb490a8db83a659e9ae1b0b0e761", "kind": "drawing", "alt": "A table with eight questions named A to H in two columns. A: how many neighbours has an atom in liquid argon. B: at which wavelength does benzene take in light. C: is butane straight or bent at 300 kelvin. D: how long is the bond of a molecule that nobody has made. E: how much does water shrink when it is squeezed a little. F: which bond of ethanol breaks first in a flame. G: how do 500 molecules of hexane pack in a layer. H: does an acid give its proton to ammonia."}</metadata>
+<!-- figure q2-09-check-electrons-needed from figs/Q2/q2-09-check-electrons-needed.py, function fig; fig:spr-check-electrons -->
+<metadata id="m3-figure">{"name": "q2-09-check-electrons-needed", "source": "figs/Q2/q2-09-check-electrons-needed.py", "function": "fig", "labels": ["fig:spr-check-electrons"], "sha256": "de2f351c667dee869604f307eacabae5a9a7fb490a8db83a659e9ae1b0b0e761", "kind": "drawing", "alt": "A table with eight questions named A to H in two columns. A: how many neighbours has an atom in liquid argon. B: at which wavelength does benzene take in light. C: is butane straight or bent at 300 kelvin. D: how long is the bond of a molecule that nobody has made. E: how much does water shrink when it is squeezed a little. F: which bond of ethanol breaks first in a flame. G: how do 500 molecules of hexane pack in a layer. H: does an acid give its proton to ammonia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

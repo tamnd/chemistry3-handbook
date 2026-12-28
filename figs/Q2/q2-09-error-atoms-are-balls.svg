@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure q2-09-error-atoms-are-balls from figs/Q2/q2-09-error-atoms-are-balls.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-error-atoms-are-balls", "source": "figs/Q2/q2-09-error-atoms-are-balls.py", "function": "fig", "labels": [], "sha256": "4a1782d4b24db4cc297489189d3dacf3c7e1853b93a7526a558549ad24f0635c", "kind": "drawing", "alt": "Left: two orange balls with a spring between them and the words: the model, two places, a length and a stiffness. Right: two small dots, the protons, inside one soft cloud of electrons and the words: the molecule. An arrow from right to left has the words fitted to."}</metadata>
+<!-- figure q2-09-error-atoms-are-balls from figs/Q2/q2-09-error-atoms-are-balls.py, function fig; fig:spr-not-balls -->
+<metadata id="m3-figure">{"name": "q2-09-error-atoms-are-balls", "source": "figs/Q2/q2-09-error-atoms-are-balls.py", "function": "fig", "labels": ["fig:spr-not-balls"], "sha256": "4a1782d4b24db4cc297489189d3dacf3c7e1853b93a7526a558549ad24f0635c", "kind": "drawing", "alt": "Left: two orange balls with a spring between them and the words: the model, two places, a length and a stiffness. Right: two small dots, the protons, inside one soft cloud of electrons and the words: the molecule. An arrow from right to left has the words fitted to."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

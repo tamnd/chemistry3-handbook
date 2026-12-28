@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure q2-09-nearest-copy from figs/Q2/q2-09-nearest-copy.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-nearest-copy", "source": "figs/Q2/q2-09-nearest-copy.py", "function": "fig", "labels": [], "sha256": "7e2d1dfd80cfd0464f17bc786d17ab36322452e46b770b2565583537e5d0cac2", "kind": "particles", "alt": "Two square boxes side by side, the second a copy of the first. In the first box ball A lies near the left wall and ball B near the right wall. The way inside the box from B to A is long, 0.7 of the side. The way from B to the copy of A in the next box is short, 0.3 of the side."}</metadata>
+<!-- figure q2-09-nearest-copy from figs/Q2/q2-09-nearest-copy.py, function fig; fig:spr-nearest -->
+<metadata id="m3-figure">{"name": "q2-09-nearest-copy", "source": "figs/Q2/q2-09-nearest-copy.py", "function": "fig", "labels": ["fig:spr-nearest"], "sha256": "7e2d1dfd80cfd0464f17bc786d17ab36322452e46b770b2565583537e5d0cac2", "kind": "particles", "alt": "Two square boxes side by side, the second a copy of the first. In the first box ball A lies near the left wall and ball B near the right wall. The way inside the box from B to A is long, 0.7 of the side. The way from B to the copy of A in the next box is short, 0.3 of the side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

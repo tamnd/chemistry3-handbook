@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure q2-09-small-box-small-truth from figs/Q2/q2-09-small-box-small-truth.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-small-box-small-truth", "source": "figs/Q2/q2-09-small-box-small-truth.py", "function": "fig", "labels": [], "sha256": "526a74d576e7163cdba9b7260dc83ea915d5e5678c9ac82e33f18334fdddcb8f", "kind": "drawing", "alt": "Left: a square box with a tinted border as thick as the distance of two neighbours. Most of its area is border. Right: bars for the share of the balls that lie at a wall: 82 percent of 108 balls, 50 of a thousand, 26 of ten thousand, 6 of a million."}</metadata>
+<!-- figure q2-09-small-box-small-truth from figs/Q2/q2-09-small-box-small-truth.py, function fig; fig:spr-small-box -->
+<metadata id="m3-figure">{"name": "q2-09-small-box-small-truth", "source": "figs/Q2/q2-09-small-box-small-truth.py", "function": "fig", "labels": ["fig:spr-small-box"], "sha256": "526a74d576e7163cdba9b7260dc83ea915d5e5678c9ac82e33f18334fdddcb8f", "kind": "drawing", "alt": "Left: a square box with a tinted border as thick as the distance of two neighbours. Most of its area is border. Right: bars for the share of the balls that lie at a wall: 82 percent of 108 balls, 50 of a thousand, 26 of ten thousand, 6 of a million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

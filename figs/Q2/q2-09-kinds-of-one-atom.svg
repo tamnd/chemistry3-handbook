@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure q2-09-kinds-of-one-atom from figs/Q2/q2-09-kinds-of-one-atom.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-kinds-of-one-atom", "source": "figs/Q2/q2-09-kinds-of-one-atom.py", "function": "fig", "labels": [], "sha256": "7fefa2a7f919685cecd51845a91410e914295122ac70522aed8b4327b698d43f", "kind": "molecule-3d", "alt": "Five small models with a number under each: methane, kind 1; ethene, kind 2; formaldehyde, kind 3; ethyne, kind 4; benzene, kind 37. The carbon atoms are dark, hydrogen is white and oxygen is red."}</metadata>
+<!-- figure q2-09-kinds-of-one-atom from figs/Q2/q2-09-kinds-of-one-atom.py, function fig; fig:spr-kinds -->
+<metadata id="m3-figure">{"name": "q2-09-kinds-of-one-atom", "source": "figs/Q2/q2-09-kinds-of-one-atom.py", "function": "fig", "labels": ["fig:spr-kinds"], "sha256": "7fefa2a7f919685cecd51845a91410e914295122ac70522aed8b4327b698d43f", "kind": "molecule-3d", "alt": "Five small models with a number under each: methane, kind 1; ethene, kind 2; formaldehyde, kind 3; ethyne, kind 4; benzene, kind 37. The carbon atoms are dark, hydrogen is white and oxygen is red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

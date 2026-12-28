@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="190.05pt" viewBox="0 0 368.18 190.05">
-<!-- figure q2-09-leap-with-the-mean-force from figs/Q2/q2-09-leap-with-the-mean-force.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-leap-with-the-mean-force", "source": "figs/Q2/q2-09-leap-with-the-mean-force.py", "function": "fig", "labels": [], "sha256": "cafcbcd76fb060e9bc13ac79a6e0073652f2291797297adddc6376b3df6cb23d", "kind": "graph", "alt": "Two graphs of the push on a ball in a valley during one long step. The true push falls from 1 to 0.54 along a curve. Left: the simple rule takes the first push for the whole step, a block that is too high: area 1.00. Right: the better rule takes the first push and the push at the new place, a block with a sloping top: area 0.75. The true area is 0.84."}</metadata>
+<!-- figure q2-09-leap-with-the-mean-force from figs/Q2/q2-09-leap-with-the-mean-force.py, function fig; fig:spr-mean-push -->
+<metadata id="m3-figure">{"name": "q2-09-leap-with-the-mean-force", "source": "figs/Q2/q2-09-leap-with-the-mean-force.py", "function": "fig", "labels": ["fig:spr-mean-push"], "sha256": "cafcbcd76fb060e9bc13ac79a6e0073652f2291797297adddc6376b3df6cb23d", "kind": "graph", "alt": "Two graphs of the push on a ball in a valley during one long step. The true push falls from 1 to 0.54 along a curve. Left: the simple rule takes the first push for the whole step, a block that is too high: area 1.00. Right: the better rule takes the first push and the push at the new place, a block with a sloping top: area 0.75. The true area is 0.84."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

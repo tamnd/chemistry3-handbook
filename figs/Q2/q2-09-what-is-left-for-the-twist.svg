@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure q2-09-what-is-left-for-the-twist from figs/Q2/q2-09-what-is-left-for-the-twist.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-what-is-left-for-the-twist", "source": "figs/Q2/q2-09-what-is-left-for-the-twist.py", "function": "fig", "labels": [], "sha256": "8baa5ca658ada472dedd52ceb3ac1f8715adaefad2a5875788bddfee6ce82d4a", "kind": "graph", "alt": "Three curves of butane against the angle of twist from 0 to 180 degrees. The whole curve of GFN2-xTB starts at 20.7 and has a hill of 10.7 at 120. The part of the springs and the far pairs starts at 14.9, falls to 3 at 75, and has a low hill of 4.5 at about 115. The difference is what the twist term must give: 5.8 at 0, minus 0.9 at 60 and 6.2 at 120."}</metadata>
+<!-- figure q2-09-what-is-left-for-the-twist from figs/Q2/q2-09-what-is-left-for-the-twist.py, function fig; fig:spr-left -->
+<metadata id="m3-figure">{"name": "q2-09-what-is-left-for-the-twist", "source": "figs/Q2/q2-09-what-is-left-for-the-twist.py", "function": "fig", "labels": ["fig:spr-left"], "sha256": "8baa5ca658ada472dedd52ceb3ac1f8715adaefad2a5875788bddfee6ce82d4a", "kind": "graph", "alt": "Three curves of butane against the angle of twist from 0 to 180 degrees. The whole curve of GFN2-xTB starts at 20.7 and has a hill of 10.7 at 120. The part of the springs and the far pairs starts at 14.9, falls to 3 at 75, and has a low hill of 4.5 at about 115. The difference is what the twist term must give: 5.8 at 0, minus 0.9 at 60 and 6.2 at 120."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

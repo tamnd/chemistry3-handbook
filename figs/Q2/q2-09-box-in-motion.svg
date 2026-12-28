@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure q2-09-box-in-motion from figs/Q2/q2-09-box-in-motion.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-box-in-motion", "source": "figs/Q2/q2-09-box-in-motion.py", "function": "fig", "labels": [], "sha256": "dcb5c6e331a4b3534f633bfc3dd1fdd880ed649d054d16ac4310ec4edd62c62a", "kind": "particles", "alt": "Three boxes with the 108 balls of the first run. At 0 picosecond they stand in rows. At 0.5 picosecond the rows are blurred. At 10 picoseconds no row can be seen."}</metadata>
+<!-- figure q2-09-box-in-motion from figs/Q2/q2-09-box-in-motion.py, function fig; fig:spr-motion -->
+<metadata id="m3-figure">{"name": "q2-09-box-in-motion", "source": "figs/Q2/q2-09-box-in-motion.py", "function": "fig", "labels": ["fig:spr-motion"], "sha256": "dcb5c6e331a4b3534f633bfc3dd1fdd880ed649d054d16ac4310ec4edd62c62a", "kind": "particles", "alt": "Three boxes with the 108 balls of the first run. At 0 picosecond they stand in rows. At 0.5 picosecond the rows are blurred. At 10 picoseconds no row can be seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

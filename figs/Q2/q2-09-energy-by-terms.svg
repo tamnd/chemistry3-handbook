@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.97pt" height="204.2pt" viewBox="0 0 368.97 204.2">
-<!-- figure q2-09-energy-by-terms from figs/Q2/q2-09-energy-by-terms.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-energy-by-terms", "source": "figs/Q2/q2-09-energy-by-terms.py", "function": "fig", "labels": [], "sha256": "4649a1e77ffe42b8d7b13f1af49aff0d66efa64fcd68ecb1561324e1eac7c992", "kind": "graph", "alt": "Piled bars for butane at the twists 0, 60, 120 and 180 degrees, by MMFF94, in kilojoules per mole. At 0 the bar is 21.8 high: bends 9.8, twist 6.9, far pairs 4.2 and small parts for the stretch. At 60 it is 3.5, almost all from bends. At 120 it is 16.6, with 12.0 from the twist. At 180 degrees all is zero, because this shape is the start of the count."}</metadata>
+<!-- figure q2-09-energy-by-terms from figs/Q2/q2-09-energy-by-terms.py, function fig; fig:spr-by-terms -->
+<metadata id="m3-figure">{"name": "q2-09-energy-by-terms", "source": "figs/Q2/q2-09-energy-by-terms.py", "function": "fig", "labels": ["fig:spr-by-terms"], "sha256": "4649a1e77ffe42b8d7b13f1af49aff0d66efa64fcd68ecb1561324e1eac7c992", "kind": "graph", "alt": "Piled bars for butane at the twists 0, 60, 120 and 180 degrees, by MMFF94, in kilojoules per mole. At 0 the bar is 21.8 high: bends 9.8, twist 6.9, far pairs 4.2 and small parts for the stretch. At 60 it is 3.5, almost all from bends. At 120 it is 16.6, with 12.0 from the twist. At 180 degrees all is zero, because this shape is the start of the count."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
-<!-- figure q2-09-questions-that-survive from figs/Q2/q2-09-questions-that-survive.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-questions-that-survive", "source": "figs/Q2/q2-09-questions-that-survive.py", "function": "fig", "labels": [], "sha256": "f085a3061c1fdbb970a12ca585bcc3264ecca3c8a4cd8ab9a7edc0eeafdd0fca", "kind": "drawing", "alt": "A table of two columns. Without electrons one can still ask for the shape of a chain, the density of a liquid, the neighbours of a molecule and how fast it wanders. Electrons are needed for a bond that breaks, a colour, the energy to take an electron away and the charge that moves when two molecules meet."}</metadata>
+<!-- figure q2-09-questions-that-survive from figs/Q2/q2-09-questions-that-survive.py, function fig; fig:spr-survive -->
+<metadata id="m3-figure">{"name": "q2-09-questions-that-survive", "source": "figs/Q2/q2-09-questions-that-survive.py", "function": "fig", "labels": ["fig:spr-survive"], "sha256": "f085a3061c1fdbb970a12ca585bcc3264ecca3c8a4cd8ab9a7edc0eeafdd0fca", "kind": "drawing", "alt": "A table of two columns. Without electrons one can still ask for the shape of a chain, the density of a liquid, the neighbours of a molecule and how fast it wanders. Electrons are needed for a bond that breaks, a colour, the energy to take an electron away and the charge that moves when two molecules meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
-<!-- figure q2-09-two-balls-by-hand from figs/Q2/q2-09-two-balls-by-hand.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-two-balls-by-hand", "source": "figs/Q2/q2-09-two-balls-by-hand.py", "function": "fig", "labels": [], "sha256": "02e80e888e63065c367476c30ecc8c71f3ca4c5c51a1d30deddeff1130e053eb", "kind": "drawing", "alt": "Top: two balls with 0.45 nanometre between them and an arrow on each toward the other. Below a table with three rows. At 0, 0.1 and 0.2 picosecond the distance is 0.4500, 0.4484 and 0.4435 nanometre, the pull is 6.42, 6.47 and 6.61 kilojoules per mole and nanometre, and the distance shrinks with 0, 0.0323 and 0.0650 nanometre per picosecond."}</metadata>
+<!-- figure q2-09-two-balls-by-hand from figs/Q2/q2-09-two-balls-by-hand.py, function fig; fig:spr-by-hand -->
+<metadata id="m3-figure">{"name": "q2-09-two-balls-by-hand", "source": "figs/Q2/q2-09-two-balls-by-hand.py", "function": "fig", "labels": ["fig:spr-by-hand"], "sha256": "02e80e888e63065c367476c30ecc8c71f3ca4c5c51a1d30deddeff1130e053eb", "kind": "drawing", "alt": "Top: two balls with 0.45 nanometre between them and an arrow on each toward the other. Below a table with three rows. At 0, 0.1 and 0.2 picosecond the distance is 0.4500, 0.4484 and 0.4435 nanometre, the pull is 6.42, 6.47 and 6.61 kilojoules per mole and nanometre, and the distance shrinks with 0, 0.0323 and 0.0650 nanometre per picosecond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

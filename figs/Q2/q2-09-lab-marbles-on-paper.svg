@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure q2-09-lab-marbles-on-paper from figs/Q2/q2-09-lab-marbles-on-paper.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-lab-marbles-on-paper", "source": "figs/Q2/q2-09-lab-marbles-on-paper.py", "function": "fig", "labels": [], "sha256": "3eaf3dff4df879a90a6213d15d74b3b2feb7ec746db7c15cf30a0cd333a6f696", "kind": "drawing", "alt": "A sheet of squared paper. A scale of distance runs along the top from 0.30 to 0.50 nanometre. Each row is a moment. In the first three rows a dot stands at 0.450, 0.448 and 0.444 nanometre, and a short arrow points to the left. The other rows are empty. A tinted strip under 0.38 has the word push, the rest the word pull."}</metadata>
+<!-- figure q2-09-lab-marbles-on-paper from figs/Q2/q2-09-lab-marbles-on-paper.py, function fig; fig:spr-lab-sheet -->
+<metadata id="m3-figure">{"name": "q2-09-lab-marbles-on-paper", "source": "figs/Q2/q2-09-lab-marbles-on-paper.py", "function": "fig", "labels": ["fig:spr-lab-sheet"], "sha256": "3eaf3dff4df879a90a6213d15d74b3b2feb7ec746db7c15cf30a0cd333a6f696", "kind": "drawing", "alt": "A sheet of squared paper. A scale of distance runs along the top from 0.30 to 0.50 nanometre. Each row is a moment. In the first three rows a dot stands at 0.450, 0.448 and 0.444 nanometre, and a short arrow points to the left. The other rows are empty. A tinted strip under 0.38 has the word push, the rest the word pull."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

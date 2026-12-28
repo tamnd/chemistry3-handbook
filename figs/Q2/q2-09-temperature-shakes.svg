@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure q2-09-temperature-shakes from figs/Q2/q2-09-temperature-shakes.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-temperature-shakes", "source": "figs/Q2/q2-09-temperature-shakes.py", "function": "fig", "labels": [], "sha256": "5d03a3fc83e1eeec17e1748f5e3319bb7b53e0c84088e1e36e6b7e3949fa0263", "kind": "graph", "alt": "The temperature of the box from 0 to 20 picoseconds. It jumps up and down between about 72 and 100 kelvin. A dashed line shows the mean, 86.4 kelvin, and a band of 4.6 kelvin on each side."}</metadata>
+<!-- figure q2-09-temperature-shakes from figs/Q2/q2-09-temperature-shakes.py, function fig; fig:spr-shakes -->
+<metadata id="m3-figure">{"name": "q2-09-temperature-shakes", "source": "figs/Q2/q2-09-temperature-shakes.py", "function": "fig", "labels": ["fig:spr-shakes"], "sha256": "5d03a3fc83e1eeec17e1748f5e3319bb7b53e0c84088e1e36e6b7e3949fa0263", "kind": "graph", "alt": "The temperature of the box from 0 to 20 picoseconds. It jumps up and down between about 72 and 100 kelvin. A dashed line shows the mean, 86.4 kelvin, and a band of 4.6 kelvin on each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

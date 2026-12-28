@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure q2-09-two-seeds-two-runs from figs/Q2/q2-09-two-seeds-two-runs.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-two-seeds-two-runs", "source": "figs/Q2/q2-09-two-seeds-two-runs.py", "function": "fig", "labels": [], "sha256": "862f6c9d148cadc23168df277c6ce9132ab9037a40a206cb7513976edc98b962", "kind": "graph", "alt": "Left: the way of the same ball in two runs over twenty picoseconds, drawn as two crooked lines that start at one point and end at different places. Right: the mean of the temperature from the start up to each moment. Both lines shake at first and come to 86.4 and 87.8 kelvin."}</metadata>
+<!-- figure q2-09-two-seeds-two-runs from figs/Q2/q2-09-two-seeds-two-runs.py, function fig; fig:spr-two-seeds -->
+<metadata id="m3-figure">{"name": "q2-09-two-seeds-two-runs", "source": "figs/Q2/q2-09-two-seeds-two-runs.py", "function": "fig", "labels": ["fig:spr-two-seeds"], "sha256": "862f6c9d148cadc23168df277c6ce9132ab9037a40a206cb7513976edc98b962", "kind": "graph", "alt": "Left: the way of the same ball in two runs over twenty picoseconds, drawn as two crooked lines that start at one point and end at different places. Right: the mean of the temperature from the start up to each moment. Both lines shake at first and come to 86.4 and 87.8 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

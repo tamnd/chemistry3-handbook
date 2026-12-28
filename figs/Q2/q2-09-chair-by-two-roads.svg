@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure q2-09-chair-by-two-roads from figs/Q2/q2-09-chair-by-two-roads.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-chair-by-two-roads", "source": "figs/Q2/q2-09-chair-by-two-roads.py", "function": "fig", "labels": [], "sha256": "d78271a7b5f260fe90de605e6286134acae0461c5a162892c197fd35020a90ad", "kind": "graph", "alt": "Bars for the twist form and the boat of cyclohexane above the chair. By MMFF94 24.8 and 27.9 kilojoules per mole, by GFN2-xTB 22.5 and 27.1, and the values of Chapter 5 of O1 are 21 and 25."}</metadata>
+<!-- figure q2-09-chair-by-two-roads from figs/Q2/q2-09-chair-by-two-roads.py, function fig; fig:spr-rings -->
+<metadata id="m3-figure">{"name": "q2-09-chair-by-two-roads", "source": "figs/Q2/q2-09-chair-by-two-roads.py", "function": "fig", "labels": ["fig:spr-rings"], "sha256": "d78271a7b5f260fe90de605e6286134acae0461c5a162892c197fd35020a90ad", "kind": "graph", "alt": "Bars for the twist form and the boat of cyclohexane above the chair. By MMFF94 24.8 and 27.9 kilojoules per mole, by GFN2-xTB 22.5 and 27.1, and the values of Chapter 5 of O1 are 21 and 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

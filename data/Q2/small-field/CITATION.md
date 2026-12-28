@@ -1,6 +1,6 @@
 # Citation
 
-Made for Chemistry 3.0, Q2, Chapter 9, in December 2026, with RDKit 2026.9.3 (MMFF94), xtb 6.7.1 (GFN2-xTB) and PySCF 2.15.1. *Nothing here is measured*. The way MMFF94 is built into RDKit is in `tosco2014`, and the method GFN2-xTB is in `bannwarth2019`.
+Made for Chemistry 3.0, Q2, Chapter 9, in December 2026, with RDKit 2026.9.3 (MMFF94), xtb 6.7.1 (GFN2-xTB) and PySCF 2.15.1. *Nothing here is measured*. The way MMFF94 is built into RDKit is in `tosco2014`, <https://doi.org/10.1186/s13321-014-0037-3>, and the method GFN2-xTB is in `bannwarth2019`, <https://doi.org/10.1021/acs.jctc.8b01176>.
 
 `raw/make.py` makes all tables again. It holds one length or angle at a value, looks for the lowest energy of all the rest, and does so for each method on its own. The force field gives its energy as a sum, so each table has the sum and its parts.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure q2-09-charges-on-a-rigid-water from figs/Q2/q2-09-charges-on-a-rigid-water.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-charges-on-a-rigid-water", "source": "figs/Q2/q2-09-charges-on-a-rigid-water.py", "function": "fig", "labels": [], "sha256": "da0eb1f8a42630437a8c6a1041e24ee87efec581932f01af221236d117f9e0bd", "kind": "molecule-3d", "alt": "Left: a model of water. The oxygen atom has the charge minus 0.834, each hydrogen atom plus 0.417. The bonds are 95.72 picometres long, the angle is 104.52 degrees. Right: two bars for the dipole moment. The molecule alone in the gas has 1.86 debye, measured. The three charges make 2.35 debye."}</metadata>
+<!-- figure q2-09-charges-on-a-rigid-water from figs/Q2/q2-09-charges-on-a-rigid-water.py, function fig; fig:spr-water -->
+<metadata id="m3-figure">{"name": "q2-09-charges-on-a-rigid-water", "source": "figs/Q2/q2-09-charges-on-a-rigid-water.py", "function": "fig", "labels": ["fig:spr-water"], "sha256": "da0eb1f8a42630437a8c6a1041e24ee87efec581932f01af221236d117f9e0bd", "kind": "molecule-3d", "alt": "Left: a model of water. The oxygen atom has the charge minus 0.834, each hydrogen atom plus 0.417. The bonds are 95.72 picometres long, the angle is 104.52 degrees. Right: two bars for the dipole moment. The molecule alone in the gas has 1.86 debye, measured. The three charges make 2.35 debye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure q2-09-fitted-here-used-there from figs/Q2/q2-09-fitted-here-used-there.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-fitted-here-used-there", "source": "figs/Q2/q2-09-fitted-here-used-there.py", "function": "fig", "labels": [], "sha256": "bcb63d01888cde2101163cb0e2d7bce36b8275346f88f0bffe76e96485548f6f", "kind": "graph", "alt": "Energy of butane against the angle of twist. A coloured field covers 90 to 180 degrees, where seven rings of GFN2-xTB lie on the fitted curve. To the left of the field the fitted curve leaves the rings: at 60 degrees it is 0.7 and the ring 2.9, at 0 degrees it is 13.2 and the ring 20.7."}</metadata>
+<!-- figure q2-09-fitted-here-used-there from figs/Q2/q2-09-fitted-here-used-there.py, function fig; fig:spr-outside -->
+<metadata id="m3-figure">{"name": "q2-09-fitted-here-used-there", "source": "figs/Q2/q2-09-fitted-here-used-there.py", "function": "fig", "labels": ["fig:spr-outside"], "sha256": "bcb63d01888cde2101163cb0e2d7bce36b8275346f88f0bffe76e96485548f6f", "kind": "graph", "alt": "Energy of butane against the angle of twist. A coloured field covers 90 to 180 degrees, where seven rings of GFN2-xTB lie on the fitted curve. To the left of the field the fitted curve leaves the rings: at 60 degrees it is 0.7 and the ring 2.9, at 0 degrees it is 13.2 and the ring 20.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

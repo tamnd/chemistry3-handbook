@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure q2-09-far-pull-of-charges from figs/Q2/q2-09-far-pull-of-charges.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-far-pull-of-charges", "source": "figs/Q2/q2-09-far-pull-of-charges.py", "function": "fig", "labels": [], "sha256": "9c65c18b57d6606c86cf63b89bc8a0494bbf2dc4ea79b2ed669718d4e69f44ef", "kind": "graph", "alt": "Two straight lines on paper with powers of ten on both sides, distance from 0.4 to 3.2 nanometres, size of the energy from one hundred-thousandth to one thousand kilojoules per mole. The line of the charges plus and minus 0.4 falls slowly, from 56 to 7. The line of the pull of argon falls steeply, from 1.7 to 0.0000066."}</metadata>
+<!-- figure q2-09-far-pull-of-charges from figs/Q2/q2-09-far-pull-of-charges.py, function fig; fig:spr-far-pull -->
+<metadata id="m3-figure">{"name": "q2-09-far-pull-of-charges", "source": "figs/Q2/q2-09-far-pull-of-charges.py", "function": "fig", "labels": ["fig:spr-far-pull"], "sha256": "9c65c18b57d6606c86cf63b89bc8a0494bbf2dc4ea79b2ed669718d4e69f44ef", "kind": "graph", "alt": "Two straight lines on paper with powers of ten on both sides, distance from 0.4 to 3.2 nanometres, size of the energy from one hundred-thousandth to one thousand kilojoules per mole. The line of the charges plus and minus 0.4 falls slowly, from 56 to 7. The line of the pull of argon falls steeply, from 1.7 to 0.0000066."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

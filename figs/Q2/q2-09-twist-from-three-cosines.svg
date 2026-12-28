@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure q2-09-twist-from-three-cosines from figs/Q2/q2-09-twist-from-three-cosines.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-twist-from-three-cosines", "source": "figs/Q2/q2-09-twist-from-three-cosines.py", "function": "fig", "labels": [], "sha256": "5191b88d26f19b81ea3325d80fab270dad7b8395cf3a3c504bbd4419d0575603", "kind": "graph", "alt": "Four curves against the angle of twist from 0 to 360 degrees. The first has one hill of height 8.2 at 0 degrees. The second goes down to minus 4.7 at 90 and 270 degrees. The third has hills of 12.2 at 0, 120 and 240. The strong line is their sum: 20.4 at 0, 2.1 near 68, 10.7 at 120 and zero at 180 degrees, and the same way back."}</metadata>
+<!-- figure q2-09-twist-from-three-cosines from figs/Q2/q2-09-twist-from-three-cosines.py, function fig; fig:spr-three-cosines -->
+<metadata id="m3-figure">{"name": "q2-09-twist-from-three-cosines", "source": "figs/Q2/q2-09-twist-from-three-cosines.py", "function": "fig", "labels": ["fig:spr-three-cosines"], "sha256": "5191b88d26f19b81ea3325d80fab270dad7b8395cf3a3c504bbd4419d0575603", "kind": "graph", "alt": "Four curves against the angle of twist from 0 to 360 degrees. The first has one hill of height 8.2 at 0 degrees. The second goes down to minus 4.7 at 90 and 270 degrees. The third has hills of 12.2 at 0, 120 and 240. The strong line is their sum: 20.4 at 0, 2.1 near 68, 10.7 at 120 and zero at 180 degrees, and the same way back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

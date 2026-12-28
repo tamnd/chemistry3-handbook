@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure q2-09-field-from-learning from figs/Q2/q2-09-field-from-learning.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-field-from-learning", "source": "figs/Q2/q2-09-field-from-learning.py", "function": "fig", "labels": [], "sha256": "f7db1117f20a63bbdb39b6cc8eb1c019e866f7b758b5449954e9ceb6e3908eb0", "kind": "drawing", "alt": "Four boxes with arrows. One: many small shapes, each computed with electrons. Two: a function with very many numbers is matched to them. Three: the function moves the balls of a run. Four: is the new shape like the old ones? If yes, go on with the run. If no, compute it with electrons and go back to one."}</metadata>
+<!-- figure q2-09-field-from-learning from figs/Q2/q2-09-field-from-learning.py, function fig; fig:spr-learning -->
+<metadata id="m3-figure">{"name": "q2-09-field-from-learning", "source": "figs/Q2/q2-09-field-from-learning.py", "function": "fig", "labels": ["fig:spr-learning"], "sha256": "f7db1117f20a63bbdb39b6cc8eb1c019e866f7b758b5449954e9ceb6e3908eb0", "kind": "drawing", "alt": "Four boxes with arrows. One: many small shapes, each computed with electrons. Two: a function with very many numbers is matched to them. Three: the function moves the balls of a run. Four: is the new shape like the old ones? If yes, go on with the run. If no, compute it with electrons and go back to one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

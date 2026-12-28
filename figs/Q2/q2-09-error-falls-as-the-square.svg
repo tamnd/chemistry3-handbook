@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.27pt" height="203.29pt" viewBox="0 0 367.27 203.29">
-<!-- figure q2-09-error-falls-as-the-square from figs/Q2/q2-09-error-falls-as-the-square.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-error-falls-as-the-square", "source": "figs/Q2/q2-09-error-falls-as-the-square.py", "function": "fig", "labels": [], "sha256": "5f6ab61078dff862efe158d2d4752675f4c5fe01d4b784e29f3ef3d87078da9d", "kind": "graph", "alt": "Both axes in powers of ten: the error of the total energy for each ball against the step in femtoseconds. The points of the simple rule climb with slope one, from 0.05 to 6 kilojoules per mole. The points of the better rule climb with slope two, from two millionths at 1.25 femtoseconds to three thousandths at 40."}</metadata>
+<!-- figure q2-09-error-falls-as-the-square from figs/Q2/q2-09-error-falls-as-the-square.py, function fig; fig:spr-square -->
+<metadata id="m3-figure">{"name": "q2-09-error-falls-as-the-square", "source": "figs/Q2/q2-09-error-falls-as-the-square.py", "function": "fig", "labels": ["fig:spr-square"], "sha256": "5f6ab61078dff862efe158d2d4752675f4c5fe01d4b784e29f3ef3d87078da9d", "kind": "graph", "alt": "Both axes in powers of ten: the error of the total energy for each ball against the step in femtoseconds. The points of the simple rule climb with slope one, from 0.05 to 6 kilojoules per mole. The points of the better rule climb with slope two, from two millionths at 1.25 femtoseconds to three thousandths at 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

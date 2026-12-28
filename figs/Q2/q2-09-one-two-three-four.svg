@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure q2-09-one-two-three-four from figs/Q2/q2-09-one-two-three-four.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-one-two-three-four", "source": "figs/Q2/q2-09-one-two-three-four.py", "function": "fig", "labels": [], "sha256": "034012f9c4075440b738fb0a19c3ed40aec5a840ebf7c8a8915442519babd765", "kind": "drawing", "alt": "A zigzag chain of five balls with the numbers 1 to 5. From ball 1 three arcs go to the others. The arcs to 2 and to 3 are grey and dashed with the words not counted. The arc to 4 is thin with the words counted in part. The arc to 5 is thick with the words counted in full."}</metadata>
+<!-- figure q2-09-one-two-three-four from figs/Q2/q2-09-one-two-three-four.py, function fig; fig:spr-count-half -->
+<metadata id="m3-figure">{"name": "q2-09-one-two-three-four", "source": "figs/Q2/q2-09-one-two-three-four.py", "function": "fig", "labels": ["fig:spr-count-half"], "sha256": "034012f9c4075440b738fb0a19c3ed40aec5a840ebf7c8a8915442519babd765", "kind": "drawing", "alt": "A zigzag chain of five balls with the numbers 1 to 5. From ball 1 three arcs go to the others. The arcs to 2 and to 3 are grey and dashed with the words not counted. The arc to 4 is thin with the words counted in part. The arc to 5 is thick with the words counted in full."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

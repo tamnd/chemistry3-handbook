@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure q2-09-spread-of-speeds from figs/Q2/q2-09-spread-of-speeds.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-spread-of-speeds", "source": "figs/Q2/q2-09-spread-of-speeds.py", "function": "fig", "labels": [], "sha256": "c54485cff604bb57f877382b75053ade533691a2df3764ce8cc084a8849097f4", "kind": "graph", "alt": "Bars for the speeds of the balls in forty moments of the quiet run, in steps of 50 metres per second. The highest bar is at 150 to 200. A black curve, the rule of Maxwell for 86.4 kelvin, goes through the tops of the bars."}</metadata>
+<!-- figure q2-09-spread-of-speeds from figs/Q2/q2-09-spread-of-speeds.py, function fig; fig:spr-speeds -->
+<metadata id="m3-figure">{"name": "q2-09-spread-of-speeds", "source": "figs/Q2/q2-09-spread-of-speeds.py", "function": "fig", "labels": ["fig:spr-speeds"], "sha256": "c54485cff604bb57f877382b75053ade533691a2df3764ce8cc084a8849097f4", "kind": "graph", "alt": "Bars for the speeds of the balls in forty moments of the quiet run, in steps of 50 metres per second. The highest bar is at 150 to 200. A black curve, the rule of Maxwell for 86.4 kelvin, goes through the tops of the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

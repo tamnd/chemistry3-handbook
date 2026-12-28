@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-In 1964 Aneesur Rahman let 864 balls move on a computer with the name CDC 3600, with a pair curve for argon at 94.4 K [@rahman1964]. He compared the shells with those from X-rays, and the wandering of the balls with that of real atoms. We read the summary of his paper. In 1967 Loup Verlet did runs with 864 balls at many temperatures and densities [@verlet1967]. The way in which he wrote the step is still in use. Our rule is a sister of it that also gives the speeds.
+In 1964 A. Rahman let 864 balls move on a computer with the name CDC 3600, with a pair curve for argon at 94.4 K [@rahman1964]. He compared the shells and the wandering of the balls with experiment. We read only the summary of his paper. In 1967 Loup Verlet did runs with 864 balls at many temperatures and densities [@verlet1967]. His name is on the rule for the step, and our rule is a form of it that also gives the speeds.
 :::
 
 ::: note {for=history}

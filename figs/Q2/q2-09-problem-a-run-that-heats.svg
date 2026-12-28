@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure q2-09-problem-a-run-that-heats from figs/Q2/q2-09-problem-a-run-that-heats.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-problem-a-run-that-heats", "source": "figs/Q2/q2-09-problem-a-run-that-heats.py", "function": "fig", "labels": [], "sha256": "c840d8b28febf7f095fdcc32b098fe9c55d86d48406fb858fddb7af13c14e99e", "kind": "graph", "alt": "The total energy of the box, for each ball, minus that of the start, over one picosecond. It climbs all the time, to 0.47 kilojoule per mole."}</metadata>
+<!-- figure q2-09-problem-a-run-that-heats from figs/Q2/q2-09-problem-a-run-that-heats.py, function fig; fig:spr-heats -->
+<metadata id="m3-figure">{"name": "q2-09-problem-a-run-that-heats", "source": "figs/Q2/q2-09-problem-a-run-that-heats.py", "function": "fig", "labels": ["fig:spr-heats"], "sha256": "c840d8b28febf7f095fdcc32b098fe9c55d86d48406fb858fddb7af13c14e99e", "kind": "graph", "alt": "The total energy of the box, for each ball, minus that of the start, over one picosecond. It climbs all the time, to 0.47 kilojoule per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

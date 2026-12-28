@@ -9,16 +9,16 @@ You want to know how a drop of liquid argon looks from inside. Ten thousand atom
 We can measure the price for small molecules and look how it grows. We took straight chains of carbon atoms with their hydrogen atoms: methane, ethane, and so on. For each we asked three programs for one energy and its slopes, on one thread of an ordinary server (@fig:spr-price).
 
 ::: figure fig:spr-price {fig=q2-09-price-of-ten-thousand width=1}
-The time for one energy with its slopes against the number of atoms, our own runs. Both axes go in powers of ten. The lines go through the points and then on to 10,000 atoms. The dashed part of a line is a guess, because nobody has run it.
+The time for one energy with its slopes against the number of atoms, our own runs. Both axes go in powers of ten. Each line goes through the points and then on to 10,000 atoms. For GFN2-xTB and MMFF94 it uses only the molecules with 50 atoms or more. The dashed part of a line is a guess, because nobody has run it.
 :::
 
 Take butane, with 14 atoms. The density functional B3LYP with the set def2-SVP needed about a minute. The quick method GFN2-xTB [@bannwarth2019], which Chapter 7 uses for its many shapes, needed less than a tenth of a second. The third program has no electrons. It is MMFF94, a sum of springs and pairs [@tosco2014], and it needed less than a ten-thousandth of a second.
 
-The prices also grow in different ways. When the molecule gets twice as large, B3LYP needs between four and five times as long. So the way to 10,000 atoms is long. This is what the lines say:
+The prices also grow in different ways. When the molecule gets twice as large, B3LYP needs about four times as long. The two quick programs are nearly as steep, once the molecule is large enough to give them work. So the way to 10,000 atoms is long. This is what the lines say:
 
 | | butane, 14 atoms | 10,000 atoms, by the line |
 | --- | ---: | ---: |
-| B3LYP/def2-SVP | 57 s | some years |
+| B3LYP/def2-SVP | 57 s | about a year |
 | GFN2-xTB | 0.06 s | some hours |
 | MMFF94 | 0.00007 s | some seconds |
 

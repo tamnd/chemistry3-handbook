@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure q2-09-ball-in-a-valley-energy from figs/Q2/q2-09-ball-in-a-valley-energy.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-ball-in-a-valley-energy", "source": "figs/Q2/q2-09-ball-in-a-valley-energy.py", "function": "fig", "labels": [], "sha256": "bf59c6ebb9d5b112de0c8e84b62e5959df637d950d96f702df71ef23b7423949", "kind": "graph", "alt": "The energy of a ball that swings in a valley, over two full swings, with forty steps for each swing. With the simple rule the energy climbs to seven times the start. With the better rule it stays at the start, on a flat line."}</metadata>
+<!-- figure q2-09-ball-in-a-valley-energy from figs/Q2/q2-09-ball-in-a-valley-energy.py, function fig; fig:spr-valley -->
+<metadata id="m3-figure">{"name": "q2-09-ball-in-a-valley-energy", "source": "figs/Q2/q2-09-ball-in-a-valley-energy.py", "function": "fig", "labels": ["fig:spr-valley"], "sha256": "bf59c6ebb9d5b112de0c8e84b62e5959df637d950d96f702df71ef23b7423949", "kind": "graph", "alt": "The energy of a ball that swings in a valley, over two full swings, with forty steps for each swing. With the simple rule the energy climbs to seven times the start. With the better rule it stays at the start, on a flat line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

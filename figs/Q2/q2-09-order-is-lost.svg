@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure q2-09-order-is-lost from figs/Q2/q2-09-order-is-lost.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-order-is-lost", "source": "figs/Q2/q2-09-order-is-lost.py", "function": "fig", "labels": [], "sha256": "fe5bc3f64066d9465bb014344a2ba7219cae248d383f20c5700dbf3695ba4ea0", "kind": "graph", "alt": "Two graphs over the first three picoseconds. Left: the order falls from 1 to below 0.2 in two picoseconds. Right: the temperature falls from 400 to about 200 kelvin in the first half picosecond and then shakes."}</metadata>
+<!-- figure q2-09-order-is-lost from figs/Q2/q2-09-order-is-lost.py, function fig; fig:spr-order -->
+<metadata id="m3-figure">{"name": "q2-09-order-is-lost", "source": "figs/Q2/q2-09-order-is-lost.py", "function": "fig", "labels": ["fig:spr-order"], "sha256": "fe5bc3f64066d9465bb014344a2ba7219cae248d383f20c5700dbf3695ba4ea0", "kind": "graph", "alt": "Two graphs over the first three picoseconds. Left: the order falls from 1 to below 0.2 in two picoseconds. Right: the temperature falls from 400 to about 200 kelvin in the first half picosecond and then shakes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure q2-09-check-what-the-run-shows from figs/Q2/q2-09-check-what-the-run-shows.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-check-what-the-run-shows", "source": "figs/Q2/q2-09-check-what-the-run-shows.py", "function": "fig", "labels": [], "sha256": "ffd95f4bea7da456ed8be1c91631c5a8eb0b51adde342b71a64d72d01d0221cd", "kind": "drawing", "alt": "Four cards. A: argon at 85 kelvin has a first peak at 0.375 nanometre. B: these 108 balls have a first peak at 0.375 nanometre. C: the run proves that argon atoms are balls. D: a second seed moves the mean temperature by about one kelvin."}</metadata>
+<!-- figure q2-09-check-what-the-run-shows from figs/Q2/q2-09-check-what-the-run-shows.py, function fig; fig:spr-check-run -->
+<metadata id="m3-figure">{"name": "q2-09-check-what-the-run-shows", "source": "figs/Q2/q2-09-check-what-the-run-shows.py", "function": "fig", "labels": ["fig:spr-check-run"], "sha256": "ffd95f4bea7da456ed8be1c91631c5a8eb0b51adde342b71a64d72d01d0221cd", "kind": "drawing", "alt": "Four cards. A: argon at 85 kelvin has a first peak at 0.375 nanometre. B: these 108 balls have a first peak at 0.375 nanometre. C: the run proves that argon atoms are balls. D: a second seed moves the mean temperature by about one kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

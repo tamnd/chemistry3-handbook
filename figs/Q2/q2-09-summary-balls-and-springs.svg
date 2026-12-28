@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
-<!-- figure q2-09-summary-balls-and-springs from figs/Q2/q2-09-summary-balls-and-springs.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-summary-balls-and-springs", "source": "figs/Q2/q2-09-summary-balls-and-springs.py", "function": "fig", "labels": [], "sha256": "d446078ea6cb7329ae9deb1d0289e74642f441e9ab4a76dba640e45511c3e6eb", "kind": "drawing", "alt": "Four boxes. The energy: stretch, bend, twist, push and pull, charges. The step: pushes, new places, mean push, new speeds. What it never does: break a bond, move a charge, make a new kind of atom. The tests: total energy flat, half the step, another seed, a measured value."}</metadata>
+<!-- figure q2-09-summary-balls-and-springs from figs/Q2/q2-09-summary-balls-and-springs.py, function fig; fig:spr-summary -->
+<metadata id="m3-figure">{"name": "q2-09-summary-balls-and-springs", "source": "figs/Q2/q2-09-summary-balls-and-springs.py", "function": "fig", "labels": ["fig:spr-summary"], "sha256": "d446078ea6cb7329ae9deb1d0289e74642f441e9ab4a76dba640e45511c3e6eb", "kind": "drawing", "alt": "Four boxes. The energy: stretch, bend, twist, push and pull, charges. The step: pushes, new places, mean push, new speeds. What it never does: break a bond, move a charge, make a new kind of atom. The tests: total energy flat, half the step, another seed, a measured value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

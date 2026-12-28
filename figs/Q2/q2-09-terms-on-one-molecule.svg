@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure q2-09-terms-on-one-molecule from figs/Q2/q2-09-terms-on-one-molecule.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-terms-on-one-molecule", "source": "figs/Q2/q2-09-terms-on-one-molecule.py", "function": "fig", "labels": [], "sha256": "27d83e87498cc994abe206a744f6c571d671dceedb098fe79756ac0718fe3e85", "kind": "molecule-3d", "alt": "A model of butane in space, bent into the shape with a twist of 60 degrees. A spring lies along one bond of two carbon atoms and has the name stretch. An arc between two bonds has the name bend. A curved arrow around the middle bond has the name twist. A dashed line between two hydrogen atoms of the two ends has the name far pair."}</metadata>
+<!-- figure q2-09-terms-on-one-molecule from figs/Q2/q2-09-terms-on-one-molecule.py, function fig; fig:spr-terms-butane -->
+<metadata id="m3-figure">{"name": "q2-09-terms-on-one-molecule", "source": "figs/Q2/q2-09-terms-on-one-molecule.py", "function": "fig", "labels": ["fig:spr-terms-butane"], "sha256": "27d83e87498cc994abe206a744f6c571d671dceedb098fe79756ac0718fe3e85", "kind": "molecule-3d", "alt": "A model of butane in space, bent into the shape with a twist of 60 degrees. A spring lies along one bond of two carbon atoms and has the name stretch. An arc between two bonds has the name bend. A curved arrow around the middle bond has the name twist. A dashed line between two hydrogen atoms of the two ends has the name far pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure q2-09-loop-of-a-run from figs/Q2/q2-09-loop-of-a-run.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-loop-of-a-run", "source": "figs/Q2/q2-09-loop-of-a-run.py", "function": "fig", "labels": [], "sha256": "9775f782403a0bb4bdbe9a96a1023374bb4251ba05c9053f48fb48486a6dd546", "kind": "drawing", "alt": "Four boxes in a ring with arrows. Places, then the pushes that follow from them, then new places after a short time, then new speeds from the mean of the old and the new push, and back to the start. In the middle stand the words again, a few thousand times."}</metadata>
+<!-- figure q2-09-loop-of-a-run from figs/Q2/q2-09-loop-of-a-run.py, function fig; fig:spr-loop -->
+<metadata id="m3-figure">{"name": "q2-09-loop-of-a-run", "source": "figs/Q2/q2-09-loop-of-a-run.py", "function": "fig", "labels": ["fig:spr-loop"], "sha256": "9775f782403a0bb4bdbe9a96a1023374bb4251ba05c9053f48fb48486a6dd546", "kind": "drawing", "alt": "Four boxes in a ring with arrows. Places, then the pushes that follow from them, then new places after a short time, then new speeds from the mean of the old and the new push, and back to the start. In the middle stand the words again, a few thousand times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

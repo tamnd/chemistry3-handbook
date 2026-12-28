@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure q2-09-opening-108-balls from figs/Q2/q2-09-opening-108-balls.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-opening-108-balls", "source": "figs/Q2/q2-09-opening-108-balls.py", "function": "fig", "labels": [], "sha256": "946f81921cfe75a71dd11f0075e79e6124fe8416e186a54507aba7bf49fca823", "kind": "particles", "alt": "Two boxes in space with 108 balls each. In the left box the balls stand in straight rows. In the right box the same balls lie without any rows, some close together, with small gaps between them. An arrow between the boxes has the words ten picoseconds."}</metadata>
+<!-- figure q2-09-opening-108-balls from figs/Q2/q2-09-opening-108-balls.py, function fig; fig:spr-opening -->
+<metadata id="m3-figure">{"name": "q2-09-opening-108-balls", "source": "figs/Q2/q2-09-opening-108-balls.py", "function": "fig", "labels": ["fig:spr-opening"], "sha256": "946f81921cfe75a71dd11f0075e79e6124fe8416e186a54507aba7bf49fca823", "kind": "particles", "alt": "Two boxes in space with 108 balls each. In the left box the balls stand in straight rows. In the right box the same balls lie without any rows, some close together, with small gaps between them. An arrow between the boxes has the words ten picoseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

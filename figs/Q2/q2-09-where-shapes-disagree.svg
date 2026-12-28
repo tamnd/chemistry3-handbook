@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure q2-09-where-shapes-disagree from figs/Q2/q2-09-where-shapes-disagree.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-where-shapes-disagree", "source": "figs/Q2/q2-09-where-shapes-disagree.py", "function": "fig", "labels": [], "sha256": "a19c58d8f7d8ea7f10333692b5d96be6e62382f9c2d3384571fed0004c62b34b", "kind": "graph", "alt": "Three curves of butane against the angle of twist. Near 65 degrees all three are between 2.5 and 3.5 kilojoules per mole. At 120 degrees MMFF94 has 16.6, the curve from measured light 15.2 and GFN2-xTB 10.7. At 0 degrees they have 21.8, 16.6 and 20.7."}</metadata>
+<!-- figure q2-09-where-shapes-disagree from figs/Q2/q2-09-where-shapes-disagree.py, function fig; fig:spr-disagree -->
+<metadata id="m3-figure">{"name": "q2-09-where-shapes-disagree", "source": "figs/Q2/q2-09-where-shapes-disagree.py", "function": "fig", "labels": ["fig:spr-disagree"], "sha256": "a19c58d8f7d8ea7f10333692b5d96be6e62382f9c2d3384571fed0004c62b34b", "kind": "graph", "alt": "Three curves of butane against the angle of twist. Near 65 degrees all three are between 2.5 and 3.5 kilojoules per mole. At 120 degrees MMFF94 has 16.6, the curve from measured light 15.2 and GFN2-xTB 10.7. At 0 degrees they have 21.8, 16.6 and 20.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

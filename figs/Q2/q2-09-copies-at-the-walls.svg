@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure q2-09-copies-at-the-walls from figs/Q2/q2-09-copies-at-the-walls.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-copies-at-the-walls", "source": "figs/Q2/q2-09-copies-at-the-walls.py", "function": "fig", "labels": [], "sha256": "669e397bbcdb7a1d494643cabf718818757f56b8b2f08d1b010908d09505ac98", "kind": "particles", "alt": "Nine equal square boxes, three by three. The one in the middle has a strong frame and six balls. Each other box has the same six balls at the same places. One red ball crosses the right wall of the middle box, and its copy comes in through the left wall at the same height."}</metadata>
+<!-- figure q2-09-copies-at-the-walls from figs/Q2/q2-09-copies-at-the-walls.py, function fig; fig:spr-copies -->
+<metadata id="m3-figure">{"name": "q2-09-copies-at-the-walls", "source": "figs/Q2/q2-09-copies-at-the-walls.py", "function": "fig", "labels": ["fig:spr-copies"], "sha256": "669e397bbcdb7a1d494643cabf718818757f56b8b2f08d1b010908d09505ac98", "kind": "particles", "alt": "Nine equal square boxes, three by three. The one in the middle has a strong frame and six balls. Each other box has the same six balls at the same places. One red ball crosses the right wall of the middle box, and its copy comes in through the left wall at the same height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

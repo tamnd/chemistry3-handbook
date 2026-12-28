@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure q2-09-spring-that-cannot-break from figs/Q2/q2-09-spring-that-cannot-break.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-spring-that-cannot-break", "source": "figs/Q2/q2-09-spring-that-cannot-break.py", "function": "fig", "labels": [], "sha256": "c717e56445999d7f2394895b3b34526552e54bc3d783f489d1e60ac7169c5669", "kind": "graph", "alt": "Energy of the hydrogen molecule against the distance of its two protons, from 50 to 260 picometres. The spring and the true curve have the same bottom at 74 picometres. The true curve bends over and comes to 454 kilojoules per mole, where the bond is broken. The spring climbs without an end: at 148 picometres, twice the length, it is at about 950 and the true curve at about 270."}</metadata>
+<!-- figure q2-09-spring-that-cannot-break from figs/Q2/q2-09-spring-that-cannot-break.py, function fig; fig:spr-no-break -->
+<metadata id="m3-figure">{"name": "q2-09-spring-that-cannot-break", "source": "figs/Q2/q2-09-spring-that-cannot-break.py", "function": "fig", "labels": ["fig:spr-no-break"], "sha256": "c717e56445999d7f2394895b3b34526552e54bc3d783f489d1e60ac7169c5669", "kind": "graph", "alt": "Energy of the hydrogen molecule against the distance of its two protons, from 50 to 260 picometres. The spring and the true curve have the same bottom at 74 picometres. The true curve bends over and comes to 454 kilojoules per mole, where the bond is broken. The spring climbs without an end: at 148 picometres, twice the length, it is at about 950 and the true curve at about 270."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

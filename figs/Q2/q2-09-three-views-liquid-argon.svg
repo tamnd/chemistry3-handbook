@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure q2-09-three-views-liquid-argon from figs/Q2/q2-09-three-views-liquid-argon.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-three-views-liquid-argon", "source": "figs/Q2/q2-09-three-views-liquid-argon.py", "function": "fig", "labels": [], "sha256": "e69070ddff469dd91520f2f242554a49e3c5ba94c884e15ebeeabf67d1b1d8a6", "kind": "three-views", "alt": "Three panels. Left: a glass vessel with double walls that is half full of a clear liquid. Middle: a round window with orange balls close together, each with a short arrow in its own direction. Right: the energy of two balls against their distance, steep at the left, lowest at 0.39 nanometre and near zero at 0.8."}</metadata>
+<!-- figure q2-09-three-views-liquid-argon from figs/Q2/q2-09-three-views-liquid-argon.py, function fig; fig:spr-three-views -->
+<metadata id="m3-figure">{"name": "q2-09-three-views-liquid-argon", "source": "figs/Q2/q2-09-three-views-liquid-argon.py", "function": "fig", "labels": ["fig:spr-three-views"], "sha256": "e69070ddff469dd91520f2f242554a49e3c5ba94c884e15ebeeabf67d1b1d8a6", "kind": "three-views", "alt": "Three panels. Left: a glass vessel with double walls that is half full of a clear liquid. Middle: a round window with orange balls close together, each with a short arrow in its own direction. Right: the energy of two balls against their distance, steep at the left, lowest at 0.39 nanometre and near zero at 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

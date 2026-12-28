@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure q2-09-pair-curve-with-names from figs/Q2/q2-09-pair-curve-with-names.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-pair-curve-with-names", "source": "figs/Q2/q2-09-pair-curve-with-names.py", "function": "fig", "labels": [], "sha256": "f8e11e366b824a5cc72a10500d0114382c37c113b31e871a77bed192120591b3", "kind": "graph", "alt": "The energy of two atoms of argon against their distance from 0.3 to 0.8 nanometre. The curve falls steeply through zero at 0.349 nanometre, which is the size, and has its lowest point at 0.391 nanometre and minus 0.98 kilojoule per mole, which is the depth. At the left the atoms push, at the right they pull. At 0.8 the curve is nearly zero."}</metadata>
+<!-- figure q2-09-pair-curve-with-names from figs/Q2/q2-09-pair-curve-with-names.py, function fig; fig:spr-pair -->
+<metadata id="m3-figure">{"name": "q2-09-pair-curve-with-names", "source": "figs/Q2/q2-09-pair-curve-with-names.py", "function": "fig", "labels": ["fig:spr-pair"], "sha256": "f8e11e366b824a5cc72a10500d0114382c37c113b31e871a77bed192120591b3", "kind": "graph", "alt": "The energy of two atoms of argon against their distance from 0.3 to 0.8 nanometre. The curve falls steeply through zero at 0.349 nanometre, which is the size, and has its lowest point at 0.391 nanometre and minus 0.98 kilojoule per mole, which is the depth. At the left the atoms push, at the right they pull. At 0.8 the curve is nearly zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

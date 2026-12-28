@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure q2-09-check-may-i-use-it from figs/Q2/q2-09-check-may-i-use-it.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-check-may-i-use-it", "source": "figs/Q2/q2-09-check-may-i-use-it.py", "function": "fig", "labels": [], "sha256": "48ca2249d9c0355f3f228cf6c2ef52090b0cb14da128fa5ff7e99b53ecae4e47", "kind": "drawing", "alt": "Six cards. A: the shapes of octane at 300 kelvin. B: the heat of burning of octane. C: the density of a mixture of two liquids. D: the way of a proton through water. E: a chain that nobody has made, with a kind of bond that the list does not have. F: the neighbours of ethanol in water."}</metadata>
+<!-- figure q2-09-check-may-i-use-it from figs/Q2/q2-09-check-may-i-use-it.py, function fig; fig:spr-check-use -->
+<metadata id="m3-figure">{"name": "q2-09-check-may-i-use-it", "source": "figs/Q2/q2-09-check-may-i-use-it.py", "function": "fig", "labels": ["fig:spr-check-use"], "sha256": "48ca2249d9c0355f3f228cf6c2ef52090b0cb14da128fa5ff7e99b53ecae4e47", "kind": "drawing", "alt": "Six cards. A: the shapes of octane at 300 kelvin. B: the heat of burning of octane. C: the density of a mixture of two liquids. D: the way of a proton through water. E: a chain that nobody has made, with a kind of bond that the list does not have. F: the neighbours of ethanol in water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

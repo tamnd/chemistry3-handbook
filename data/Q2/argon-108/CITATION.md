@@ -4,8 +4,8 @@ Made for Chemistry 3.0, Q2, Chapter 9, in December 2026. No other source has the
 
 `raw/run.py` holds the whole method in one page and makes all tables again in about one minute.
 
-- **The balls.** 108 balls with the mass of argon in a box with a side of 1.7193 nm, so 21.25 balls in 1 nm³. This is the density of liquid argon at 85 K in `data/P6/liquid-argon-85k`. The sides of the box lead back into each other, and each ball meets the nearest copy of each other ball.
-- **The pair.** The smooth pair curve of P6, Chapter 10, with the zero at 0.3486 nm and the depth of 118 K times $k$. It was fitted to the second virial coefficient of the gas. It is cut at 0.8 nm, and a small straight term makes the energy and the force zero there.
+- **The balls.** 108 balls with the mass of argon in a box with a side of 1.7193 nm, so 21.25 balls in 1 nm³. This is the density of liquid argon at 85 K in `data/P6/liquid-argon-85k`, which is from `sullivan2025`, <https://doi.org/10.1021/acs.jpcb.5c05024>. The sides of the box lead back into each other, and each ball meets the nearest copy of each other ball.
+- **The pair.** The smooth pair curve of P6, Chapter 10, with the zero at 0.3486 nm and the depth of 118 K times $k$. It was fitted to the second virial coefficient of the gas in the NIST Chemistry WebBook, <https://webbook.nist.gov/chemistry/fluid/>. It is cut at 0.8 nm, and a small straight term makes the energy and the force zero there.
 - **The start.** The places of a crystal, three by three by three cells with four balls each. The speeds come from random numbers with a seed. Their mean is taken away, and they are scaled to 400 K.
 - **The first run.** 1000 steps of 10 fs with the rule of Verlet, and nobody touches the balls. This is `first-run.csv`.
 - **The quiet run.** After the first run the speeds are set back to 85 K every 0.5 ps, for 10 ps. Then the balls move alone for 20 ps. These 20 ps are the quiet run. It was made with two seeds.

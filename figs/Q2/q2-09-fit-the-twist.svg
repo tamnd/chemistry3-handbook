@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure q2-09-fit-the-twist from figs/Q2/q2-09-fit-the-twist.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-fit-the-twist", "source": "figs/Q2/q2-09-fit-the-twist.py", "function": "fig", "labels": [], "sha256": "c494e0081403159a9760867d2c89ebab3f598007b38aad0cd79bcf3aa4b5c8f8", "kind": "graph", "alt": "Energy of butane against the angle of twist from 0 to 180 degrees. Seven open rings at 20.7, 12.0, 2.9, 5.4, 10.7, 5.3 and 0 kilojoules per mole, and a curve of three cosines through them. The heights are 8.21, minus 4.72 and 12.17, and the rest is 0.26 kilojoules per mole."}</metadata>
+<!-- figure q2-09-fit-the-twist from figs/Q2/q2-09-fit-the-twist.py, function fig; fig:spr-fit -->
+<metadata id="m3-figure">{"name": "q2-09-fit-the-twist", "source": "figs/Q2/q2-09-fit-the-twist.py", "function": "fig", "labels": ["fig:spr-fit"], "sha256": "c494e0081403159a9760867d2c89ebab3f598007b38aad0cd79bcf3aa4b5c8f8", "kind": "graph", "alt": "Energy of butane against the angle of twist from 0 to 180 degrees. Seven open rings at 20.7, 12.0, 2.9, 5.4, 10.7, 5.3 and 0 kilojoules per mole, and a curve of three cosines through them. The heights are 8.21, minus 4.72 and 12.17, and the rest is 0.26 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

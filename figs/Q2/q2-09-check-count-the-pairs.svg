@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure q2-09-check-count-the-pairs from figs/Q2/q2-09-check-count-the-pairs.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-check-count-the-pairs", "source": "figs/Q2/q2-09-check-count-the-pairs.py", "function": "fig", "labels": [], "sha256": "6f0cfd9ca0b6b240a11e276df3ae33d11ff05f5a74ada3e42be336e4351c44e9", "kind": "structure", "alt": "Butane drawn flat with all its atoms: four carbon atoms in a row with the numbers 1 to 4, each end with three hydrogen atoms and each middle one with two, fourteen atoms and thirteen bonds."}</metadata>
+<!-- figure q2-09-check-count-the-pairs from figs/Q2/q2-09-check-count-the-pairs.py, function fig; fig:spr-check-pairs -->
+<metadata id="m3-figure">{"name": "q2-09-check-count-the-pairs", "source": "figs/Q2/q2-09-check-count-the-pairs.py", "function": "fig", "labels": ["fig:spr-check-pairs"], "sha256": "6f0cfd9ca0b6b240a11e276df3ae33d11ff05f5a74ada3e42be336e4351c44e9", "kind": "structure", "alt": "Butane drawn flat with all its atoms: four carbon atoms in a row with the numbers 1 to 4, each end with three hydrogen atoms and each middle one with two, fourteen atoms and thirteen bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

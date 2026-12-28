@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
-<!-- figure q2-09-stretch-bend-twist-scale from figs/Q2/q2-09-stretch-bend-twist-scale.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "q2-09-stretch-bend-twist-scale", "source": "figs/Q2/q2-09-stretch-bend-twist-scale.py", "function": "fig", "labels": [], "sha256": "c321d3e2e0d728ff730c3edcfc5345bd0dabea9590f4645772bae5c1f2196b7d", "kind": "graph", "alt": "Three graphs with the same height of energy, 0 to 20 kilojoules per mole, and a dashed line at 10. A bond of two carbon atoms meets the line at 8.7 picometres to each side, an angle at 10 degrees to each side, and the twist of ethane only at 49 degrees from its valley."}</metadata>
+<!-- figure q2-09-stretch-bend-twist-scale from figs/Q2/q2-09-stretch-bend-twist-scale.py, function fig; fig:spr-scale -->
+<metadata id="m3-figure">{"name": "q2-09-stretch-bend-twist-scale", "source": "figs/Q2/q2-09-stretch-bend-twist-scale.py", "function": "fig", "labels": ["fig:spr-scale"], "sha256": "c321d3e2e0d728ff730c3edcfc5345bd0dabea9590f4645772bae5c1f2196b7d", "kind": "graph", "alt": "Three graphs with the same height of energy, 0 to 20 kilojoules per mole, and a dashed line at 10. A bond of two carbon atoms meets the line at 8.7 picometres to each side, an angle at 10 degrees to each side, and the twist of ethane only at 49 degrees from its valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
