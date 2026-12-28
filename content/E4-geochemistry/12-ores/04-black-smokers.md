@@ -65,9 +65,9 @@ Water of 350 °C, and no bubble. In your kitchen water boils at 100 °C. But "bo
 ::: example ex:vei-vent-water (How deep must it be?)
 *At which depth can water of 350 °C just come out without boiling?*
 
-At 350 °C the vapour of pure water has 165 bar [@nistvapour2026]. A column of sea water with 1030 kg/m³ must press as hard. Take away 1 bar for the air:
+At 350 °C the vapour of pure water has 165.3 bar [@nistvapour2026]. A column of sea water with 1030 kg/m³ must press as hard. Take away 1 bar for the air:
 
-$$ h = \frac{164 \times \qty{1e5}{Pa}}{\qty{1030}{kg/m^3} \times \qty{9.81}{m/s^2}} = \qty{1630}{m} . $$
+$$ h = \frac{\qty{164.3}{} \times \qty{1e5}{Pa}}{\qty{1030}{kg/m^3} \times \qty{9.81}{m/s^2}} = \qty{1630}{m} . $$
 
 *What does this mean?* Black smokers lie at about 2100 m on average [@wikipediavents2026]. There the pressure is 213 bar, and pure water would boil only at 371 °C. Salt water boils a little higher still.
 

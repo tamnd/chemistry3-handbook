@@ -63,7 +63,7 @@ People who compare ores do not start with a map. They start with a table like th
 
 *(a)* Everywhere. Copper is second and mercury is last. The oxygen strips are first, seventh and eighth. So company does not decide *how many times*. It decides *with whom* the metal falls.
 
-What the three highest share is something else: tungsten and tin sit in no early crystal of a melt, and mercury goes with sulfur. None of them has a home in the common minerals of a rock. But copper and lead have none, either, and their factors are smaller.
+What the three highest share is something else: tungsten and tin sit in no early crystal of a melt, and mercury goes with sulfur. None of them has a home in the common minerals of a rock. But copper has none, either, and its factor is much smaller.
 
 *(b)* Two pairs change places, copper with zinc and tungsten with tin. Then the rows agree. If you shuffled seven strips blindly, you would get a row as good as this one in only 17 of 5040 cases.
 

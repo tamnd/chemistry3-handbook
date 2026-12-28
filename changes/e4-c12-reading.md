@@ -1,0 +1,1 @@
+- Fixed: E4 Chapter 12 no longer says that nearly all copper of the hot water stays with the salt, or that lead has no home in the common minerals, and a sum of a depth now gives its printed result.

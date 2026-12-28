@@ -156,7 +156,7 @@ def district(c):
 def summary(c):
     """E4, Chapter 12, fig:vei-summary."""
     page(c, FULL, 2.9)
-    cards = (("melt", MELT, ["collects what its", "first crystals want", "or what none wants"], ["crystals gather", "sulfide parts", "the last water leaves"]),
+    cards = (("melt", MELT, ["collects what its", "first crystals take", "or what none takes"], ["crystals gather", "sulfide parts", "the last water leaves"]),
              ("hot salt water", BRINE, ["holds copper with", "chloride and gold", "with sulfur"], ["it cools or mixes", "sulfur comes, acid goes", "it boils"]),
              ("rain", RUST, ["takes nearly all", "or carries copper", "a little way down"], ["the rest stays behind", "no air at the water table", "sorted by weight"]))
     for k, (head, colour, takes, falls) in enumerate(cards):

@@ -26,7 +26,7 @@ say:
     en: "Look at the orange curve. The crystals take this element first, and the melt loses it early."
     vi: "Hãy nhìn đường màu cam. Tinh thể lấy nguyên tố này trước, và phần nóng chảy mất nó từ sớm."
   late:
-    en: "Now the blue curve goes up fast. What no crystal wants collects in a small rest."
+    en: "Now the blue curve goes up fast. What no crystal takes collects in a small rest."
     vi: "Bây giờ đường màu xanh lên nhanh. Thứ mà không tinh thể nào nhận dồn lại trong phần nhỏ còn lại."
 # By hand: at 10 percent F = 0.1. 1/F = 10, the root of 10 is 3.16, and 0.1^4 = 0.0001.
 checks:
