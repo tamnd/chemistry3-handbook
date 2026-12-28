@@ -120,7 +120,7 @@ Xác suất để có hai phụ nữ hoặc ít hơn trong 43 người, ứng v�
 
 Vậy mọi chuyện tuỳ ở *p*. Chúng tôi đã tìm nó rất lâu, và đây là những gì chúng tôi tìm được.
 
-Ở Hoa Kỳ, có người đã đếm mọi bằng tiến sĩ, mọi ngành gộp lại. Phụ nữ có 8,8 phần trăm số bằng ấy trong các năm 1900 đến 1904, 15,4 phần trăm trong các năm 1925 đến 1929 và 13,5 phần trăm trong các năm 1940 đến 1944 [@nrc1978, page 17]. Trong hoá học thì ít hơn. Với các năm 1920 đến 1974, cũng cuốn sách ấy có những con số để tính ra: khoảng 6 hay 7 trong một trăm [@nrc1978, page 19]. Với hoá học ở Đức, Anh hay Pháp trong những năm ta đang nói đến, chúng tôi không tìm thấy phép đếm nào như thế. Điều đó không có nghĩa là không có.
+Ở Hoa Kỳ, có người đã đếm mọi bằng tiến sĩ, mọi ngành gộp lại. Phụ nữ có 8,8 phần trăm số bằng ấy trong các năm 1900 đến 1904, 15,4 phần trăm trong các năm 1925 đến 1929 và 13,5 phần trăm trong các năm 1940 đến 1944 [@nrc1978, page 17]. Trong hoá học thì ít hơn. Với các năm 1920 đến 1974, chính cuốn sách ấy có những con số để tính ra: khoảng 6 hay 7 trong một trăm [@nrc1978, page 19]. Với hoá học ở Đức, Anh hay Pháp trong những năm ta đang nói đến, chúng tôi không tìm thấy phép đếm nào như thế. Điều đó không có nghĩa là không có.
 
 Hãy đưa nó vào hình. Với 6,5 phần trăm, xác suất để có hai hoặc ít hơn là 46 phần trăm, chẳng khác gì tung đồng xu. Với 13,5 phần trăm, con số của mọi ngành, thì là 6 phần trăm.
 
@@ -138,4 +138,4 @@ Hai cặp số của Hoa Kỳ, từ cùng một nghiên cứu. Cặp trên là n
 
 Cũng trong thời gian ấy, những người phụ nữ thật bước vào giảng đường: 19 phần trăm số bằng đại học ngành hoá học năm 1966, và 48 phần trăm năm 2015. Bức tranh trong đầu đi theo thế giới, nhưng nó khập khiễng theo sau. Và hình như nó là điều người ta học mà có, vì ở trẻ nhỏ nó không mạnh bằng ở trẻ lớn.
 
-Một nhóm nhà sinh học đã xem các sách giáo khoa sinh học với cũng câu hỏi ấy. Bản tóm tắt của họ nói rằng tỉ lệ phụ nữ được nêu tên trong sách tăng cùng nhịp với tỉ lệ phụ nữ trong ngành, còn người da màu thì vẫn hiếm khi được nêu tên [@wood2020]. Với sách hoá học, chúng tôi chưa tìm thấy nghiên cứu mở nào thuộc loại này. Bạn có biết điều đó nghĩa là gì không? Phép đếm mà bạn sẽ làm ở @sec:wim-count-your-book có thể là phép đếm đầu tiên về cuốn sách của bạn.
+Một nhóm nhà sinh học đã xem các sách giáo khoa sinh học với chính câu hỏi ấy. Bản tóm tắt của họ nói rằng tỉ lệ phụ nữ được nêu tên trong sách tăng cùng nhịp với tỉ lệ phụ nữ trong ngành, còn người da màu thì vẫn hiếm khi được nêu tên [@wood2020]. Với sách hoá học, chúng tôi chưa tìm thấy nghiên cứu mở nào thuộc loại này. Bạn có biết điều đó nghĩa là gì không? Phép đếm mà bạn sẽ làm ở @sec:wim-count-your-book có thể là phép đếm đầu tiên về cuốn sách của bạn.

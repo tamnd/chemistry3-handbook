@@ -18,7 +18,7 @@ readout:
     label: {en: "Doors passed", vi: "Số cửa đã qua"}
     digits: 0
   - key: part
-    label: {en: "Doors passed only sometimes, or late", vi: "Số cửa khi qua khi không, hoặc muộn"}
+    label: {en: "Doors passed only sometimes, or late", vi: "Số cửa chỉ thỉnh thoảng hoặc muộn mới qua"}
     digits: 0
   - key: gone
     label: {en: "Doors where the name is missing", vi: "Số cửa thiếu tên"}
@@ -26,10 +26,10 @@ readout:
 say:
   p1d1:
     en: "Boyle was called away, and he left directions with the Laborant. The work was done."
-    vi: "Boyle bị gọi đi, và ông để lại lời dặn cho người phụ việc. Công việc đã được làm."
+    vi: "Boyle bị gọi đi, và ông để lại lời dặn cho Laborant, người phụ việc. Công việc đã được làm."
   p1d2:
     en: "In the book of 1673 stands the job, the Laborant. No name is printed."
-    vi: "Trong cuốn sách năm 1673 chỉ có tên nghề là người phụ việc. Không có tên người."
+    vi: "Trong cuốn sách năm 1673 chỉ có tên của công việc: Laborant. Không cái tên người nào được in."
   p1d3:
     en: "Nobody can copy a name that was never printed."
     vi: "Không ai chép lại được một cái tên chưa từng được in."
@@ -38,10 +38,10 @@ say:
     vi: "Bà làm thí nghiệm và suy nghĩ về điều xảy ra khi cháy."
   p2d2:
     en: "Her book comes out in 1794, and her name stands on it: Mrs Fulhame."
-    vi: "Sách của bà ra đời năm 1794, và trên đó có tên bà: Mrs Fulhame."
+    vi: "Sách của bà ra đời năm 1794, và tên bà có trên đó: Mrs Fulhame."
   p2d3:
     en: "In 1810 an editor prints her book again. He writes that the lectures on chemistry do not have her ideas."
-    vi: "Năm 1810 một người biên tập in lại sách của bà. Ông viết rằng các bài giảng hóa học không có ý tưởng của bà."
+    vi: "Năm 1810, một người biên tập in lại sách của bà. Ông viết rằng các bài giảng hoá học không có những ý của bà."
   p3d1:
     en: "At home she builds a trough with a strip that slides. No university takes her as a student."
     vi: "Ở nhà, bà làm một cái máng có thanh trượt. Không trường đại học nào nhận bà vào học."
@@ -50,19 +50,19 @@ say:
     vi: "Lord Rayleigh gửi thư của bà cho tạp chí Nature, và năm 1891 thư được in với tên bà."
   p3d3:
     en: "Troughs with a sliding strip are called today after Langmuir and Blodgett. You find her name if you look for it."
-    vi: "Ngày nay loại máng có thanh trượt mang tên Langmuir và Blodgett. Nếu tìm thì bạn sẽ thấy tên bà."
+    vi: "Ngày nay, máng có thanh trượt mang tên Langmuir và Blodgett. Nếu tìm thì bạn sẽ thấy tên bà."
   p4d1:
     en: "In Vienna she weighs lead from a uranium ore, together with Otto Hönigschmid."
-    vi: "Ở Vienna, bà cùng Otto Hönigschmid cân chì lấy từ quặng urani."
+    vi: "Ở Vienna, cô cùng Otto Hönigschmid cân chì lấy từ một thứ quặng uranium."
   p4d2:
     en: "Both names stand at the head of the paper of 1914."
-    vi: "Cả hai tên đều có ở đầu bài báo năm 1914."
+    vi: "Cả hai cái tên đều đứng ở đầu bài báo năm 1914."
   p4d3:
     en: "Richards leaves her out of his lecture. Soddy names her in his."
-    vi: "Richards bỏ sót tên bà trong bài giảng của mình. Soddy thì nêu tên bà."
+    vi: "Richards bỏ tên cô ra ngoài bài giảng của mình. Soddy thì có nêu tên cô."
   p5d1:
     en: "By early 1916 she has made the oil into something that a doctor can inject."
-    vi: "Đầu năm 1916, bà đã làm cho thứ dầu ấy trở thành dạng mà bác sĩ có thể tiêm."
+    vi: "Đầu năm 1916, bà đã biến thứ dầu ấy thành một dạng mà bác sĩ tiêm được."
   p5d2:
     en: "She dies on the last day of 1916. She could not print her work on the oil any more."
     vi: "Bà mất vào ngày cuối cùng của năm 1916. Bà không còn kịp in công trình về thứ dầu ấy."
