@@ -1,0 +1,14 @@
+key: geggier2011
+type: article
+authors: ["Stephanie Geggier", "Alexander Kotlyar", "Alexander Vologodskii"]
+title: "Temperature dependence of DNA persistence length"
+journal: "Nucleic Acids Research"
+volume: "39"
+issue: "4"
+year: 2011
+pages: "1419-1426"
+doi: 10.1093/nar/gkq932
+open: true
+note: "Read on PubMed Central: the table of the persistence length from 5 to 60 degrees C."
+uses:
+  B3/02: "The persistence length of DNA, about 50 nm, and how warmth lowers it."

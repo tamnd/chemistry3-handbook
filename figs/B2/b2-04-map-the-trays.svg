@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-04-map-the-trays from figs/B2/b2-04-map-the-trays.py, function draw; fig:nad-map -->
-<metadata id="m3-figure">{"name": "b2-04-map-the-trays", "source": "figs/B2/b2-04-map-the-trays.py", "function": "draw", "labels": ["fig:nad-map"], "sha256": "5bba1f4ec6179d1542f388f20ddc4ecf25354ca379e9250b92ecf4c6952425e1", "kind": "map", "alt": "The map of the volume. A filled round tray stands beside the street from the trioses to pyruvate, beside the street from pyruvate to the acetyl group, at the citric acid cycle and beside the last part of the street of the fats, inside the mitochondrion, and in the leaf, there with the name NADPH. A filled square tray stands at the cycle and at the fats. The street from the cycle to the respiratory chain is blue and wide."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-map-the-trays", "source": "figs/B2/b2-04-map-the-trays.py", "function": "draw", "labels": ["fig:nad-map"], "sha256": "f8a415042916aa5198b79b0e9d0c33909147d1a1f8469fc0a1cdf4d94330ad25", "kind": "map", "alt": "The map of the volume. A filled round tray stands beside the street from the trioses to pyruvate, beside the street from pyruvate to the acetyl group, at the citric acid cycle and beside the last part of the street of the fats, inside the mitochondrion, and in the leaf, there with the name NADPH. A filled square tray stands at the cycle and at the fats. The street from the cycle to the respiratory chain is blue and wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

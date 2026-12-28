@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure a3-13-column-gets-old from figs/A3/a3-13-machine.py, function old; fig:vad-old-column -->
-<metadata id="m3-figure">{"name": "a3-13-column-gets-old", "source": "figs/A3/a3-13-machine.py", "function": "old", "labels": ["fig:vad-old-column"], "sha256": "00ee427367ba3eab660972f6f791edee02c9ad5243f64f926a05edd502e613d5", "kind": "graph", "alt": "Two charts, one above the other, for 40 mornings. The plates fall from about 9,000 to about 5,500 and stay above the dashed limit of 5,000. The tail grows from 1.1, slowly at first and then faster, and crosses the dashed limit of 2 on the morning 35."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-column-gets-old", "source": "figs/A3/a3-13-machine.py", "function": "old", "labels": ["fig:vad-old-column"], "sha256": "e6ff731e919b292f37791fb924479fec809dd6c0fa96647187846de1290788bc", "kind": "graph", "alt": "Two charts, one above the other, for 40 mornings. The plates fall from about 9,000 to about 5,500 and stay above the dashed limit of 5,000. The tail grows from 1.1, slowly at first and then faster, and crosses the dashed limit of 2 on the morning 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,14 @@
+key: friedman1995
+type: article
+authors: ["Richard A. Friedman", "Barry Honig"]
+title: "A free energy analysis of nucleic acid base stacking in aqueous solution"
+journal: "Biophysical Journal"
+volume: "69"
+issue: "4"
+year: 1995
+pages: "1528-1535"
+doi: 10.1016/S0006-3495(95)80023-8
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/02: "Which forces drive the stacking, by a computation."

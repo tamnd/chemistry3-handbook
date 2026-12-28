@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure o3-04-data-lab-sheet from figs/O3/o3-04-data-lab-sheet.py, function sheet; fig:sup-lab-sheet -->
-<metadata id="m3-figure">{"name": "o3-04-data-lab-sheet", "source": "figs/O3/o3-04-data-lab-sheet.py", "function": "sheet", "labels": ["fig:sup-lab-sheet"], "sha256": "5988b7738d1e6edec2d8ca3ee2c8219d975bb00183d0fcd1a74cabe5b3b56dab", "kind": "graph", "alt": "An empty table with ten numbered lines and three columns: in water, in DMSO, in the gas. Line 1 is marked as the best acid, line 10 as the weakest."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-data-lab-sheet", "source": "figs/O3/o3-04-data-lab-sheet.py", "function": "sheet", "labels": ["fig:sup-lab-sheet"], "sha256": "1d85164d80bc6e8a0f8a15544b2bc4230bc32d4b5a5676e9db9cd3e82a39e4d9", "kind": "graph", "alt": "An empty table with ten numbered lines and three columns: in water, in DMSO, in the gas. Line 1 is marked as the best acid, line 10 as the weakest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

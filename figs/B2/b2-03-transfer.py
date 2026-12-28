@@ -102,7 +102,7 @@ def pill(c, x, y, said, ink=GREY):
 
 @figure("b2-03-in-line-transfer", size=(FULL, 3.6), kind="mechanism",
         alt="Three stages. Before: a base B, the partner R-O-H with a free pair, the last phosphate of ATP with a magnesium ion, and ADP at its right. One curved arrow goes from the "
-            "free pair to phosphorus, one from the bond P-O to the oxygen of ADP, one from the base to the hydrogen. In the middle phosphorus has five partners, two of them on one "
+            "free pair to phosphorus, one from the bond P-O to the oxygen of ADP, one from the base to the hydrogen, one from the bond O-H back to the oxygen. In the middle phosphorus has five partners, two of them on one "
             "line with dashed bonds. After: the partner has the phosphate, and ADP is alone.")
 def in_line(c):
     page(c, FULL, 3.6)
@@ -120,6 +120,7 @@ def in_line(c):
     words(c, 2.7, y - 1.85, "B", METAL)
     pair(c, 2.7, y - 1.52, 90)
     bent(c, (2.55, y - 1.5), (2.52, y - 0.95), 0.18)
+    bent(c, (2.76, y - 0.52), (2.93, y - 0.2), -0.3)
     bond(c, p, q, width=1.3)
     for v in (0.82, -0.82):
         bond(c, p, (p[0], y + v), 2 if v > 0 else 1)

@@ -136,9 +136,11 @@ Other answers are possible if you can give a reason. A job often needs two of th
 
 ## An evening's work
 
-::: solution exr:wrk-ninety-minutes
-*Hint.* At every moment two things happen side by side, each with its own constant. How do they share?
+::: hint exr:wrk-ninety-minutes
+At every moment two things happen side by side, each with its own constant. How do they share?
+:::
 
+::: solution exr:wrk-ninety-minutes
 1. With $n$ the amount in the vessel, $k_\text{out}\,n$ flows out in each second and $k_\text{loss}\,n$ falls apart. The ratio of the two is the same at every moment, whatever $n$ is. So of all that goes, the part $\dfrac{k_\text{loss}}{k_\text{loss} + k_\text{out}}$ falls apart. Put $k = 0.693/t$ into it and multiply above and below with $t_\text{loss}\,t_\text{out}/0.693$: $\dfrac{t_\text{out}}{t_\text{out} + t_\text{loss}}$.
 2. $1.5/(1.5 + 10) = 13$ %; $1.5/(1.5 + 240) = 0.62$ %; 36 years are 315,600 hours, so $4.8 \times 10^{-6}$, five in a million.
 3. $30/40 = 75$ %; $30/270 = 11$ %; $9.5 \times 10^{-5}$, one in ten thousand.
@@ -152,9 +154,11 @@ The part that has lost its metal, against the half-life of the loss, for the two
 *Check.* If both times are the same, one half is lost. If the loss needs no time, all is lost.
 :::
 
-::: solution exr:wrk-zinc-competes
-*Hint.* Write both constants as quotients and divide them. The free ligand must fall out.
+::: hint exr:wrk-zinc-competes
+Write both constants as quotients and divide them. The free ligand must fall out.
+:::
 
+::: solution exr:wrk-zinc-competes
 1. $K_\text{Z} = \dfrac{[\text{ZL}]}{[\text{Z}][\text{L}]}$ and $K_\text{M} = \dfrac{[\text{ML}]}{[\text{M}][\text{L}]}$. Divided: $\dfrac{[\text{ZL}][\text{M}]}{[\text{ML}][\text{Z}]} = K$.
 2. Each M that gets free makes one ZL: both are $x$. What is left is $c - x$ of ML and $z - x$ of Z. So $x^2 = K(c - x)(z - x)$.
 3. $K = 10^{-2}$. As a first step take $c - x$ as $c$: $x^2 + 10^{-5}x - 10^{-10} = 0$, and $x = 0.618 \times 10^{-5}$. The full equation gives $6.2 \times 10^{-6}$ mol/L as well. Without Z it is $\sqrt{10^{-3}/10^{17}} = 1.0 \times 10^{-10}$. So Z makes it 62,000 times more.
@@ -165,9 +169,11 @@ The part that has lost its metal, against the half-life of the loss, for the two
 *Check.* With $K = 1$ and $c$ much larger than $z$, nearly all Z should get a ligand. The equation gives $x \approx z$.
 :::
 
-::: solution exr:wrk-every-metal
-*Hint.* For question 3 let both errors stand as unluckily as they can.
+::: hint exr:wrk-every-metal
+For question 3 let both errors stand as unluckily as they can.
+:::
 
+::: solution exr:wrk-every-metal
 1. For example: At which pH were the constants meant, and how much ligand has lost its H⁺ there? What happens when both metals are in the same water with too little ligand for both? How long does the ligand need to take the metal, and to give it back?
 2. The row of Irving and Williams (@law:stb-irving-williams). It comes out with nearly every ligand with nitrogen or oxygen. So the shape of the bars is no achievement. New would be a bar that breaks the row, for example cobalt above nickel, and this is the one bar for which one wants to see a measurement.
 3. The difference is $0.6 \pm 3.0$. The factor lies between $10^{3.6} = 4000$ and $10^{-2.4} = 0.004$. The paper cannot say which of the two metals is held better.

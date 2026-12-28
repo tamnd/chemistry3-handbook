@@ -25,7 +25,7 @@ $$ t = \frac{0.5\ \text{mmol/kg}}{2\ \text{mmol/(kg s)}} = \qty{0.25}{s}. $$
 
 A quarter of a second! A step up the stairs takes longer. The numbers of this muscle are invented, but the point does not depend on them. The stock is small, and the stream through it is large.
 
-In truth the path would slow down before the last empty tray is gone. Step 6 stands close to its rest, as you know from @ex:gly-step-six. It needs about a thousand empty trays for each loaded one in a red blood cell. Take the other numbers of that cell, and load one tray in ten: the step already points backwards. So a cell needs more than *some* empty trays. It needs nearly all of them empty, all the time.
+In truth the path would slow down before the last empty tray is gone. Step 6 stands close to its rest, as you know from @ex:gly-step-six. In a red blood cell there are about a thousand empty trays for each loaded one, and below about 600 the step stands still. Take the other numbers of that cell, and load one tray in ten: the step already points backwards. So a cell needs more than *some* empty trays. It needs nearly all of them empty, all the time.
 
 ::: figure fig:fer-run-out {fig=b2-06-trays-run-out interactive=trays-run-out width=1}
 The model of @ex:fer-tray-stock. Each line is one muscle. A part of the loaded trays is emptied again, from none at all to 90 percent. The more of them come back, the longer the stock lasts. Only with all of them does the line stay level. A computed model with invented numbers.

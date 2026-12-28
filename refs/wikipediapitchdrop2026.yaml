@@ -1,0 +1,11 @@
+key: wikipediapitchdrop2026
+type: web
+title: "Pitch drop experiment"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Pitch_drop_experiment
+accessed: 2026-12-26
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  T2/02: "Parnell's funnel of 1927, the eighth drop in 2000 and the viscosity of pitch."

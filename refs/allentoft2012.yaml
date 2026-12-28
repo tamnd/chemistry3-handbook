@@ -1,0 +1,13 @@
+key: allentoft2012
+type: article
+authors: ["Morten E. Allentoft", "Matthew Collins", "David Harker", "others"]
+title: "The half-life of DNA in bone: measuring decay kinetics in 158 dated fossils"
+journal: "Proceedings of the Royal Society B"
+volume: "279"
+year: 2012
+pages: "4724-4733"
+doi: 10.1098/rspb.2012.1745
+open: true
+note: "Read in parts: the abstract, the half-life and its rate constant for one place, and the energy of activation that the authors took from other work."
+uses:
+  B3/05: "Pieces of 242 pairs in the bones of the moa had a half-life of 521 years."

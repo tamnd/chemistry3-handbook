@@ -3,13 +3,13 @@
 # figs/I2/i2-10-free-against-total.py.
 inputs:
   - key: metal
-    label: {en: "All nickel, in mol/L", vi: "Tổng niken, mol/L"}
+    label: {en: "All nickel, in mol/L", vi: "Toàn bộ nickel, mol/L"}
     min: 0.001
     max: 0.05
     step: 0.001
     start: 0.01
   - key: all
-    label: {en: "All ammonia, in mol/L", vi: "Tổng ammonia, mol/L"}
+    label: {en: "All ammonia, in mol/L", vi: "Toàn bộ ammonia, mol/L"}
     min: 0.005
     max: 0.2
     step: 0.005
@@ -20,7 +20,7 @@ readout:
     unit: "mol/L"
     digits: 4
   - key: held
-    label: {en: "Part of the ammonia that nickel holds", vi: "Phần ammonia mà niken giữ"}
+    label: {en: "Part of the ammonia that nickel holds", vi: "Phần ammonia mà nickel giữ"}
     unit: "%"
     digits: 1
   - key: mean
@@ -30,10 +30,10 @@ readout:
 say:
   plenty:
     en: "Nearly all of the ammonia is free. The quick guess \"free is what I put in\" is good here."
-    vi: "Gần như toàn bộ ammonia là tự do. Ở đây đoán nhanh \"tự do bằng lượng đã cho vào\" là tốt."
+    vi: "Gần như toàn bộ ammonia là tự do. Ở đây lời đoán nhanh \"tự do bằng lượng đã cho vào\" là tốt."
   half:
     en: "Nickel takes a good part, so the quick guess is bad here."
-    vi: "Niken giữ một phần đáng kể, nên cách đoán nhanh không dùng được ở đây."
+    vi: "Nickel giữ một phần đáng kể, nên cách đoán nhanh không dùng được ở đây."
   little:
     en: "Most of the ammonia is held. What is free is small, and still it decides about the shares."
     vi: "Phần lớn ammonia đã bị giữ. Phần tự do nhỏ, nhưng chính nó quyết định các phần."

@@ -1,0 +1,2 @@
+- Added: the front pages, the back pages, the volume file and seven drawings of S15 in Vietnamese, so the whole volume exists in Vietnamese.
+- Changed: the fire line on the F5 kit page in Vietnamese names the second telephone number.

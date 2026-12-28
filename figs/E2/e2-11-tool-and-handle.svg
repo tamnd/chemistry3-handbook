@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-11-tool-and-handle from figs/E2/e2-11-story.py, function handles; fig:pop-tool -->
-<metadata id="m3-figure">{"name": "e2-11-tool-and-handle", "source": "figs/E2/e2-11-story.py", "function": "handles", "labels": ["fig:pop-tool"], "sha256": "2db0ffb4456a44e14ca09f13fa76da6a8b607a956d9baa179fbd06d00d58bc92", "kind": "drawing", "alt": "Two rows with three pictures each. Above, a round enzyme with a pocket meets a molecule that has a pointed handle in its middle, the handle sits in the pocket, and the molecule comes out in two pieces. Below, the same enzyme meets a molecule without this handle, it does not sit in the pocket, and it leaves whole."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-tool-and-handle", "source": "figs/E2/e2-11-story.py", "function": "handles", "labels": ["fig:pop-tool"], "sha256": "50f90bfcff2b4177325402a0cd8ac367443a6d1038356f5260b2e1ccdcbd2bc4", "kind": "drawing", "alt": "Two rows with three pictures each. Above, a round enzyme with a pocket meets a molecule that has a pointed handle in its middle, the handle sits in the pocket, and the molecule comes out in two pieces. Below, the same enzyme meets a molecule without this handle, it does not sit in the pocket, and it leaves whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

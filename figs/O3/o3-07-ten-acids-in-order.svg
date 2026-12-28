@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure o3-07-ten-acids-in-order from figs/O3/o3-07-ten-acids-in-order.py, function ten_acids; fig:ham-ten-acids -->
-<metadata id="m3-figure">{"name": "o3-07-ten-acids-in-order", "source": "figs/O3/o3-07-ten-acids-in-order.py", "function": "ten_acids", "labels": ["fig:ham-ten-acids"], "sha256": "b32296b54d23c0159d22b02318ecb7cdc61089c85069026ef342a1f49305d1c7", "kind": "graph", "alt": "A line of acid constants times 100000 with marks at 2, 5, 10, 20 and 50. Benzoic acid stands at 6.27. Meta guests above the line: CH3 at 5.35, OCH3 at 8.17, F at 13.6, Cl at 14.8, NO2 at 32.1. Para guests below it: OCH3 at 3.38, CH3 at 4.24, F at 7.22, Cl at 10.5, NO2 at 37.0. The left end is the weaker acid and the right end the stronger acid."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-ten-acids-in-order", "source": "figs/O3/o3-07-ten-acids-in-order.py", "function": "ten_acids", "labels": ["fig:ham-ten-acids"], "sha256": "f273414595f2ee43277fb8ab267fc787abb54250531c741aa186f145293cf5e5", "kind": "graph", "alt": "A line of acid constants times 100000 with marks at 2, 5, 10, 20 and 50. Benzoic acid stands at 6.27. Meta guests above the line: CH3 at 5.35, OCH3 at 8.17, F at 13.6, Cl at 14.8, NO2 at 32.1. Para guests below it: OCH3 at 3.38, CH3 at 4.24, F at 7.22, Cl at 10.5, NO2 at 37.0. The left end is the weaker acid and the right end the stronger acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

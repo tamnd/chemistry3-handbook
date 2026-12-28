@@ -1,0 +1,11 @@
+key: wikipediabingham2026
+type: web
+title: "Bingham plastic"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Bingham_plastic
+accessed: 2026-12-26
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  T2/02: "Bingham's law of 1916 for a liquid with a start stress; toothpaste and mayonnaise."

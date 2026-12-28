@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-11-eat-much-lose-little from figs/E2/e2-11-story.py, function eat; fig:pop-eat-much -->
-<metadata id="m3-figure">{"name": "e2-11-eat-much-lose-little", "source": "figs/E2/e2-11-story.py", "function": "eat", "labels": ["fig:pop-eat-much"], "sha256": "2db0ffb4456a44e14ca09f13fa76da6a8b607a956d9baa179fbd06d00d58bc92", "kind": "particles", "alt": "Left ten small fish, each with one red dot. An arrow leads into a large pike in the middle, and ten red dots lie in it. Two wide arrows leave the pike upwards, carbon dioxide and water. A thin arrow to the right leads to a little new fish."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-eat-much-lose-little", "source": "figs/E2/e2-11-story.py", "function": "eat", "labels": ["fig:pop-eat-much"], "sha256": "50f90bfcff2b4177325402a0cd8ac367443a6d1038356f5260b2e1ccdcbd2bc4", "kind": "particles", "alt": "Left ten small fish, each with one red dot. An arrow leads into a large pike in the middle, and ten red dots lie in it. Two wide arrows leave the pike upwards, carbon dioxide and water. A thin arrow to the right leads to a little new fish."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

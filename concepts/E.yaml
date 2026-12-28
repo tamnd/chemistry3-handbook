@@ -619,7 +619,7 @@
   term:
     en: autoxidation
     vi: sự tự oxi hoá
-  home: E3/07-oil-and-air
+  home: E3/07-oil-and-air/01-quiet-then-steep
   prerequisites: [radical, chain-reaction, lipid]
 - id: peroxide-value
   term:
@@ -627,7 +627,7 @@
     vi: chỉ số peroxide
   forms:
     en: [peroxide values]
-  home: E3/07-oil-and-air
+  home: E3/07-oil-and-air/05-how-rancid-is-it
   prerequisites: [autoxidation]
 - id: myoglobin
   term:

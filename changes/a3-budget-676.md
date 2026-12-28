@@ -1,0 +1,1 @@
+- Changed: The page budget of A3 is counted in the draft of the whole volume: 676 pages, of which 570 are the fourteen chapters, 42 the front matter, the back matter and the index, and 64 the solutions.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.51pt" height="183.67pt" viewBox="0 0 373.51 183.67">
 <!-- figure o3-07-history-hammett from figs/O3/o3-07-history-hammett.py, function history; fig:ham-history -->
-<metadata id="m3-figure">{"name": "o3-07-history-hammett", "source": "figs/O3/o3-07-history-hammett.py", "function": "history", "labels": ["fig:ham-history"], "sha256": "7a0bf92d12cebd25e512d885b055536d7f0b4b61f2fdef7428fc5b0f88264db0", "kind": "map", "alt": "A line of years. 1935 first paper of Hammett. 1936 esters of Ingold and Nathan. 1937 second paper of Hammett. 1940 Physical Organic Chemistry, his textbook. 1958 the second ruler, sigma plus, of Brown and Okamoto. 1968 a split in two parts by Swain and Lupton. 1991 the large survey of Hansch, Leo and Taft."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-history-hammett", "source": "figs/O3/o3-07-history-hammett.py", "function": "history", "labels": ["fig:ham-history"], "sha256": "6fe64157de5d8635ee4939c7463221935f367196c0b3b8683f3ce1d24638ddb9", "kind": "map", "alt": "A line of years. 1935 first paper of Hammett. 1936 esters of Ingold and Nathan. 1937 second paper of Hammett. 1940 Physical Organic Chemistry, his textbook. 1958 the second ruler, sigma plus, of Brown and Okamoto. 1968 a split in two parts by Swain and Lupton. 1991 the large survey of Hansch, Leo and Taft."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

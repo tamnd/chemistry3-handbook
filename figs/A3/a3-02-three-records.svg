@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-02-three-records from figs/A3/a3-02-things.py, function records; fig:noi-three-records -->
-<metadata id="m3-figure">{"name": "a3-02-three-records", "source": "figs/A3/a3-02-things.py", "function": "records", "labels": ["fig:noi-three-records"], "sha256": "bc835000e248fa4a6a8fd7782e52c4ae43d25169c81f4381b29b698282937d24", "kind": "graph", "alt": "Three records under each other, over 200 readings. The top one is a dense fur around one level. The middle one swells and sinks slowly in large waves. The bottom one climbs steadily from low at the left to high at the right, with a little fur on it. A bar of equal length beside each shows that the standard deviation is the same."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-three-records", "source": "figs/A3/a3-02-things.py", "function": "records", "labels": ["fig:noi-three-records"], "sha256": "d29792cac40d09e7310cc24c90cf7f0dc4ee6a6c1e1d455939daa6cd6916092b", "kind": "graph", "alt": "Three records under each other, over 200 readings. The top one is a dense fur around one level. The middle one swells and sinks slowly in large waves. The bottom one climbs steadily from low at the left to high at the right, with a little fur on it. A bar of equal length beside each shows that the standard deviation is the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,13 @@
+key: boreikaite2026
+type: article
+authors: ["V. Boreikaite", "R. Faraway", "M. K. Vorländer", "A. W. Phillips", "L. Opitz", "M. Wanke", "G. Yakoub", "G. Raffl", "L. Fin", "R. González-Prieto", "M. S. Luijsterburg", "S. L. Ameres", "C. Plaschka"]
+title: "Mechanism of spliceosome termination"
+journal: "Nature"
+volume: "659"
+year: 2026
+pages: "248-255"
+doi: 10.1038/s41586-026-11101-6
+open: true
+note: "Read in parts."
+uses:
+  B3/07: "Three helicases take the machine apart after the work."

@@ -125,7 +125,7 @@ A cell (invented) runs the path. Then one of the ten enzymes stops working. Afte
 | glyceraldehyde 3-phosphate | 0.007 | 0.050 |
 | 1,3-bisphosphoglycerate | 0.0010 | 0.0001 |
 | 3-phosphoglycerate | 0.12 | 0.010 |
-| phosphoenolpyruvate | 0.023 | 0.002 |
+| phosphoenolpyruvate | 0.008 | 0.0007 |
 
 - *(a)* Which step is closed? Say how you see it.
 - *(b)* Compute $\Delta G$ of the cut after the change. Can the cut still run forward?

@@ -1,0 +1,13 @@
+key: linnhoffhindmarsh1983
+type: article
+authors: [B. Linnhoff, E. Hindmarsh]
+title: "The pinch design method for heat exchanger networks"
+journal: Chemical Engineering Science
+volume: 38
+year: 1983
+pages: 745-763
+doi: 10.1016/0009-2509(83)80185-7
+open: false
+note: "Not opened. Only the title and the place are known to us, from Crossref."
+uses:
+  T2/07: "Named as a paper on the pinch that we did not open."

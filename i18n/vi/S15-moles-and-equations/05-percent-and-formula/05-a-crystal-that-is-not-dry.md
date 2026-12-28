@@ -20,7 +20,7 @@ Lần nào cũng có một người lớn ở bên cạnh bạn, dù bạn bao n
 
 ::: safety {ghs=GHS07}
 
-- **Cái nhãn trước tiên.** Hãy đọc to tên và các kí hiệu trên gói cho người lớn nghe. Trên gói phải ghi "washing soda" (soda giặt) hoặc "sodium carbonate" (natri cacbonat). Baking soda là một chất khác. Không được dùng xút, thuốc thông cống hay bột giặt.
+- **Cái nhãn trước tiên.** Hãy đọc to tên và các kí hiệu trên gói cho người lớn nghe. Trên gói phải ghi "washing soda" (soda giặt) hoặc "sodium carbonate" (natri cacbonat). Baking soda (muối nở) là một chất khác. Không được dùng xút, thuốc thông cống hay bột giặt.
 - **Mắt.** Soda giặt kích ứng mắt rất mạnh, và bột còn tệ hơn tinh thể. Bạn và người lớn đeo kính bảo hộ và găng tay nitrile vào *mỗi* ngày cân. Đừng lấy găng latex, vì có người dị ứng với latex [@hselatex2025].
 - **Không có bụi.** Không ai thổi vào đĩa, cạo đĩa, hay đưa mặt lên phía trên đĩa. Người lớn mang cái đĩa, đi chậm.
 - **Chỗ để.** Nhãn ghi "Soda giặt. Đồ thí nghiệm, không phải đồ ăn" và ngày. Giữa các lần cân, cái đĩa nằm trên cao, ở một chỗ đóng kín mà trẻ em và vật nuôi không với tới.

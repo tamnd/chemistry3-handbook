@@ -1,0 +1,7 @@
+title: "RNA Processing"
+budget: 36
+concepts: [intron, exon, rna-splicing, ribozyme, spliceosome, alternative-splicing]
+figures: [b3-07-opening-scissors-and-letter, b3-07-three-views-splicing, b3-07-loops-of-1977, b3-07-insulin-with-introns, b3-07-borders-of-an-intron, b3-07-gt-and-ag-everywhere, b3-07-check-find-the-intron, b3-07-first-step, b3-07-three-bonds-at-one-a, b3-07-second-step, b3-07-two-steps-no-loss, b3-07-check-close-the-books, b3-07-two-magnesiums-again, b3-07-rna-that-cuts-itself, b3-07-turn-the-lariat, b3-07-hen-and-egg, b3-07-check-which-needs-protein, b3-07-parts-come-and-go, b3-07-what-atp-pays-for, b3-07-heart-of-the-machine, b3-07-check-one-letter-off, b3-07-keep-or-leave, b3-07-three-messages-one-gene, b3-07-cap-and-tail, b3-07-strip-lab, b3-07-error-one-gene-one-protein, b3-07-problem-a-loop-too-many, b3-07-summary-splicing]
+sources: [berget1977, boreikaite2026, ensemblinsulin2026, fica2013, galej2016, kruger1982, padgett1984, pan2008, pdb4r0d, pdb5lj3, piovesan2019, robart2014, ruskin1984, schmucker2000, smithknight2012, steitz1993, uniprotinsulinhuman2026, wang2008, wikipediaalternativesplicing2026, wikipediafiveprimecap2026, wikipediahumangenome2026, wikipediaintron2026, wikipediapolyadenylation2026, wikipediaribozyme2026, wikipediarnasplicing2026, wikipediarnaworld2026, wikipediasharp2026, wikipediaspliceosome2026]
+sims: []
+data: [insulin-gene, messages-of-insulin, splicing-structures]

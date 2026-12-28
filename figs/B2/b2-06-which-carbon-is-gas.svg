@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-06-which-carbon-is-gas from figs/B2/b2-06-alcohol.py, function carbons; fig:fer-which-carbon -->
-<metadata id="m3-figure">{"name": "b2-06-which-carbon-is-gas", "source": "figs/B2/b2-06-alcohol.py", "function": "carbons", "labels": ["fig:fer-which-carbon"], "sha256": "cdd3e6852d4d8b927c08a530317a02dfc239a974d0df6c7d21ed923c6035d736", "kind": "structure", "alt": "Glucose as a chain of six numbered carbon atoms. It is cut between 3 and 4. Each half is a pyruvate with the charged end at atom 3 or atom 4. These two atoms become carbon dioxide. Atoms 1 and 2, and atoms 6 and 5, stay together in two ethanol."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-which-carbon-is-gas", "source": "figs/B2/b2-06-alcohol.py", "function": "carbons", "labels": ["fig:fer-which-carbon"], "sha256": "c9ce3087985fdb018bc275b9e7079a9ab1f935f0f1847a681b738f402ea41aab", "kind": "structure", "alt": "Glucose as a chain of six numbered carbon atoms. It is cut between 3 and 4. Each half is a pyruvate with the charged end at atom 3 or atom 4. These two atoms become carbon dioxide. Atoms 1 and 2, and atoms 6 and 5, stay together in two ethanol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

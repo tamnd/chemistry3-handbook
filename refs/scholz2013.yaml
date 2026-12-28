@@ -1,0 +1,14 @@
+key: scholz2013
+type: article
+authors: [Franz Scholz, Daniel Himmel, Frank W. Heinemann, Paul v. R. Schleyer, Karsten Meyer, Ingo Krossing]
+title: "Crystal Structure Determination of the Nonclassical 2-Norbornyl Cation"
+journal: Science
+volume: 341
+number: 6141
+year: 2013
+pages: 62-64
+doi: 10.1126/science.1238849
+open: false
+note: "We read the abstract only: 40 K, the disorder above 86 K, three ions in the crystal, and the agreement with computed shapes. The measured distances stand in the paper, which we could not open."
+uses:
+  O3/14: "The crystal of 2013."

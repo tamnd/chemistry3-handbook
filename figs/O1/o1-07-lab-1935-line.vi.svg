@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure o1-07-lab-1935-line from figs/O1/o1-07-lab-1935-line.py, function line; fig:hil-lab-1935-line -->
-<metadata id="m3-figure">{"name": "o1-07-lab-1935-line", "source": "figs/O1/o1-07-lab-1935-line.py", "function": "line", "labels": ["fig:hil-lab-1935-line"], "sha256": "e2eb12d45a1f06eaf6eefe8df1f1170064b06d2168ecadb10ac29cbc59c5e263", "kind": "graph", "sidecar": "58a445077e2f7fbb332159562bdcecb062d533dc0f241b732c209cf36883760a", "alt": "The logarithm of k against 1000 divided by T. Four points from 3.195 and minus 5.74 to 3.532 and minus 8.79 lie on a falling line, with the temperature beside each point. The slope gives 75.4 kilojoule per mole."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-lab-1935-line", "source": "figs/O1/o1-07-lab-1935-line.py", "function": "line", "labels": ["fig:hil-lab-1935-line"], "sha256": "f54008235913d3a4e2c7433ea82fe1cb38c5ac96c1ccc2f62089736295587bdf", "kind": "graph", "sidecar": "58a445077e2f7fbb332159562bdcecb062d533dc0f241b732c209cf36883760a", "alt": "The logarithm of k against 1000 divided by T. Four points from 3.195 and minus 5.74 to 3.532 and minus 8.79 lie on a falling line, with the temperature beside each point. The slope gives 75.4 kilojoule per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-13-two-of-groups from figs/A3/a3-13-groups.py, function sums; fig:vad-sums -->
-<metadata id="m3-figure">{"name": "a3-13-two-of-groups", "source": "figs/A3/a3-13-groups.py", "function": "sums", "labels": ["fig:vad-sums"], "sha256": "676f642f3693429fda3bcd35acc0e1acad39a59bb78f2cf83e80cf02f9168270", "kind": "graph", "alt": "A table with five groups. The columns are drink A, drink B, their sum T and their difference D. The sums are 122.24, 125.75, 127.86, 134.87 and 134.78. The differences are 1.28, minus 5.29, 1.48, 2.69 and 0.36. The mean of the sums is 129.10 with a standard deviation of 5.60, the mean of the differences is 0.10 with a standard deviation of 3.13."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-two-of-groups", "source": "figs/A3/a3-13-groups.py", "function": "sums", "labels": ["fig:vad-sums"], "sha256": "e830858eaaa313087d4d3cd259070137ab4cf7471daddfcb2fb3308134c14bdf", "kind": "graph", "alt": "A table with five groups. The columns are drink A, drink B, their sum T and their difference D. The sums are 122.24, 125.75, 127.86, 134.87 and 134.78. The differences are 1.28, minus 5.29, 1.48, 2.69 and 0.36. The mean of the sums is 129.10 with a standard deviation of 5.60, the mean of the differences is 0.10 with a standard deviation of 3.13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -21,7 +21,8 @@ from chb.figlib import FULL, figure
 @figure("a3-14-case-coin", size=(FULL, 2.7), aspect="auto", kind="apparatus",
         alt="Left: a coin lies on a small window in the top of a closed box. In the box a tube sends X-rays up to the coin, and "
             "other X-rays come back to a detector. Right: a line of energy with two rows. A coin of nickel has one line at 7.44 "
-            "kiloelectronvolts. A coin of steel with a skin of chromium has lines at 5.40 and 6.38.")
+            "kiloelectronvolts. A coin of steel with thin layers of nickel and chromium has a large line at 7.44 too, a smaller "
+            "one of iron at 6.38 and a small one of chromium at 5.40.")
 def case_coin(c):
     page(c, FULL, 2.7)
     c.rounded_rect(0.4, 0.6, 5.6, 4.4, 0.2, color=INK, width=1.6, fill=tint(GREY, 0.9))
@@ -38,7 +39,7 @@ def case_coin(c):
     words(c, 4.0, 3.6, "back", ANALYTE, "right")
     g = Graph(c, (5, 8), (0, 2), (7.0, 1.25, 6.0, 4.2), [5, 6, 7, 8], [], "energy, keV", "")
     c.segment(g(5, 1), g(8, 1), color=INK, width=0.7)
-    for base, t, all_lines in ((1, "a coin of nickel", ((27, "Ni 7.44", 0.6),)), (0, "steel, a skin of chromium", ((23, "Cr 5.40", 0.6), (25, "Fe 6.38", 0.42)))):
+    for base, t, all_lines in ((1, "a coin of nickel", ((27, "Ni 7.44", 0.6),)), (0, "steel under nickel and chromium", ((23, "Cr 5.40", 0.12), (25, "Fe 6.38", 0.24), (27, "Ni 7.44", 0.6)))):
         words(c, 7.1, g(0, base + 0.88)[1], t, pos="right")
         for z, w, h in all_lines:
             e = 10.2 * z ** 2 / 1000

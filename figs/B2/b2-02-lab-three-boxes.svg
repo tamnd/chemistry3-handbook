@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-02-lab-three-boxes from figs/B2/b2-02-flow.py, function sheet; fig:fre-lab-boxes -->
-<metadata id="m3-figure">{"name": "b2-02-lab-three-boxes", "source": "figs/B2/b2-02-flow.py", "function": "sheet", "labels": ["fig:fre-lab-boxes"], "sha256": "1e12736b12ab2000f659679f438cbe7907f36e288d38601d6d849c60b658f2f9", "kind": "drawing", "alt": "The sheet for the lab: three boxes A, B and C. Thirty squares lie in A. An arrow from A to B says one half, one back from B to A says one quarter, one from B to C says one half. A dashed arrow into A says six new ones, and a dashed arrow out of C says out."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-lab-three-boxes", "source": "figs/B2/b2-02-flow.py", "function": "sheet", "labels": ["fig:fre-lab-boxes"], "sha256": "a651181dec89b1f832bafb2b20f5c01d9f2a1c1e1789ca720855ff1dba844c3f", "kind": "drawing", "alt": "The sheet for the lab: three boxes A, B and C. Thirty squares lie in A. An arrow from A to B says one half, one back from B to A says one quarter, one from B to C says one half. A dashed arrow into A says six new ones, and a dashed arrow out of C says out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

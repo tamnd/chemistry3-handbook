@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.31pt" height="190.87pt" viewBox="0 0 333.31 190.87">
 <!-- figure a3-13-problem-new-column from figs/A3/a3-13-machine.py, function problem; fig:vad-problem-columns -->
-<metadata id="m3-figure">{"name": "a3-13-problem-new-column", "source": "figs/A3/a3-13-machine.py", "function": "problem", "labels": ["fig:vad-problem-columns"], "sha256": "00ee427367ba3eab660972f6f791edee02c9ad5243f64f926a05edd502e613d5", "kind": "graph", "alt": "The plates of two columns on 15 mornings. Column P begins at 9,000 and falls slowly to 8,160. Column Q begins at 12,000 and falls faster, to 7,800. A dashed line marks the demand of 6,000 plates."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-problem-new-column", "source": "figs/A3/a3-13-machine.py", "function": "problem", "labels": ["fig:vad-problem-columns"], "sha256": "e6ff731e919b292f37791fb924479fec809dd6c0fa96647187846de1290788bc", "kind": "graph", "alt": "The plates of two columns on 15 mornings. Column P begins at 9,000 and falls slowly to 8,160. Column Q begins at 12,000 and falls faster, to 7,800. A dashed line marks the demand of 6,000 plates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

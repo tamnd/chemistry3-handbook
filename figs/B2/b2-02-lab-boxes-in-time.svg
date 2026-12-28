@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-02-lab-boxes-in-time from figs/B2/b2-02-flow.py, function runs; fig:fre-lab-time -->
-<metadata id="m3-figure">{"name": "b2-02-lab-boxes-in-time", "source": "figs/B2/b2-02-flow.py", "function": "runs", "labels": ["fig:fre-lab-time"], "sha256": "1e12736b12ab2000f659679f438cbe7907f36e288d38601d6d849c60b658f2f9", "kind": "graph", "alt": "Two graphs of the number of squares against the round from 0 to 12. Left, closed: A falls from 30 to 0, B rises to 15 and falls to 0, C rises to 30. Right, open: A falls from 30 to 18 and stays, B rises to 15 and stays at 12, and what leaves in a round stays at 6."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-lab-boxes-in-time", "source": "figs/B2/b2-02-flow.py", "function": "runs", "labels": ["fig:fre-lab-time"], "sha256": "a651181dec89b1f832bafb2b20f5c01d9f2a1c1e1789ca720855ff1dba844c3f", "kind": "graph", "alt": "Two graphs of the number of squares against the round from 0 to 12. Left, closed: A falls from 30 to 0, B rises to 15 and falls to 0, C rises to 30. Right, open: A falls from 30 to 18 and stays, B rises to 15 and stays at 12, and what leaves in a round stays at 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

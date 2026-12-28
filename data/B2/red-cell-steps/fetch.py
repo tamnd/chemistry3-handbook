@@ -4,6 +4,8 @@ The two tables of the section "Free energy changes" of the page "Glycolysis" of 
 CC BY-SA 4.0: the concentrations of the substances in human red blood cells, and for each of the ten steps the standard Gibbs energy at pH 7
 and the value that the page computes for the cell. The page takes both tables from a textbook of biochemistry.
 
+The values of extract/steps-2011.csv were typed from Table 4 of a paper, see CITATION.md. The check computes the ten steps from them.
+
 usage:
   python3 -I fetch.py DIR       download the page to DIR, find each number in it again, then check
   python3 -I fetch.py --check   check the numbers only, without the network
@@ -65,6 +67,18 @@ def check():
     used = {s for r in steps for s in r["goes_in"].split(" + ")}
     if made - used != {"NADH", "water", "pyruvate"} or used - made != {"glucose", "phosphate", "NAD+"}:
         fault("the steps do not join")
+    # the second set of standard values, from the paper of 2011
+    second = read("steps-2011.csv")
+    paper = {r["row_of_table_4"]: float(r["value_in_the_paper_kJ_per_mol"]) for r in second}
+    want = [paper["GLK"], paper["PGI"], paper["PFK"], paper["FBA"], -paper["TPI"], paper["GAP"], paper["PGK"] - paper["GAP"], -paper["PGYM"], paper["ENO"], -paper["PYK"]]
+    have = [float(r["standard_kJ_per_mol"]) for r in second]
+    if any(abs(a - b) > 0.001 for a, b in zip(want, have, strict=True)):
+        fault("the second set does not follow from the values of the paper")
+    other = [b + g - float(r["standard_kJ_per_mol"]) for b, g, r in zip(have, cell, steps, strict=True)]
+    whole = sum(n * b for n, b in zip(runs, have, strict=True)), sum(n * g for n, g in zip(runs, other, strict=True))
+    if abs(whole[0] + 88.45) > 0.001 or round(whole[1]) != -112:
+        fault(f"the sums of the second set are {whole[0]:.2f} and {whole[1]:.2f}, want -88.45 and -112")
+    print("with the second set, kJ/mol: " + " ".join(f"{g:.2f}" for g in other))
     print("ten steps in the cell, kJ/mol: " + " ".join(f"{g:.2f}" for g in cell))
     print("15 concentrations and 10 steps: " + ("good" if not faults else "not good"))
 

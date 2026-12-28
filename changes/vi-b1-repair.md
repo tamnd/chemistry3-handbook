@@ -1,0 +1,1 @@
+- Fixed: four places in the Vietnamese B1: the full emergency numbers in the gel room of Chapter 13, one answer of Chapter 9 that said something else than the English, and two words of Chapter 2.

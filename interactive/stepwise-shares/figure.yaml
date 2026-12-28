@@ -2,7 +2,7 @@
 # each haloalkane, and the bars show in which product the chains end. The still picture, figs/O2/o2-12-mixture-of-four.py, has the shares of the nitrogen.
 inputs:
   - key: x
-    label: {en: "Molecules of ammonia for each haloalkane", vi: "Số phân tử ammonia cho mỗi haloalkane"}
+    label: {en: "Molecules of ammonia for each haloalkane", vi: "Số phân tử ammonia cho mỗi dẫn xuất halogen"}
     min: 1
     max: 50
     step: 1
@@ -23,13 +23,13 @@ readout:
 say:
   equal:
     en: "One for each. The chains fall on the nitrogen atoms like rain, and nearly two thirds of them end in the wrong product."
-    vi: "Mỗi bên một phân tử. Các mạch rơi xuống những nguyên tử nitrogen như mưa, và gần hai phần ba rơi vào sản phẩm không mong muốn."
+    vi: "Mỗi bên một phân tử. Các mạch rơi xuống những nguyên tử nitơ như mưa, và gần hai phần ba nằm trong sản phẩm bạn không muốn."
   some:
     en: "More ammonia helps. But the second product goes away slowly, and more and more ammonia is left over."
     vi: "Nhiều ammonia hơn thì tốt hơn. Nhưng sản phẩm thứ hai giảm chậm, còn ammonia thừa thì ngày càng nhiều."
   crowd:
     en: "In such a crowd a haloalkane meets nearly only ammonia. The price is that nearly all of the ammonia is waste."
-    vi: "Giữa đám đông như vậy, haloalkane hầu như chỉ gặp ammonia. Cái giá phải trả là gần như toàn bộ ammonia bị bỏ phí."
+    vi: "Giữa một đám đông như thế, dẫn xuất halogen hầu như chỉ gặp ammonia. Cái giá là gần như toàn bộ ammonia thành phế thải."
 # Computed in Python: the shares are those of random drops on stones, and a stone with four drops takes no fifth.
 checks:
   - in: {x: 1}

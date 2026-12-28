@@ -1,0 +1,51 @@
+# B3, chapter 7. The intron of the entry 4R0D as a band. Places from data/B3/splicing-structures/extract/lariat.csv, rounded to one angstrom. The still picture is figs/B3/b3-07-turn-the-lariat.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+  - key: upto
+    label: {en: "Show the chain up to letter", vi: "Hiện chuỗi đến chữ số"}
+    min: 2
+    max: 622
+    step: 1
+    start: 622
+readout:
+  - key: far
+    label: {en: "From letter 1 to the last letter that is shown", vi: "Từ chữ 1 đến chữ cuối đang hiện"}
+    unit: "nm"
+    digits: 1
+say:
+  front:
+    en: "This is the front of the intron. Follow the chain and watch how far away it goes."
+    vi: "Đây là phần đầu của intron. Hãy đi theo chuỗi và xem nó đi xa đến đâu."
+  away:
+    en: "The chain winds through helix after helix, and all the time it stays within about 10 nm of its beginning."
+    vi: "Chuỗi uốn qua hết xoắn này đến xoắn khác, mà vẫn luôn ở trong khoảng 10 nm quanh điểm đầu của nó."
+  near:
+    en: "Now the chain comes back to its own beginning. Go on to letter 615."
+    vi: "Giờ chuỗi quay về chỗ bắt đầu của chính nó. Hãy đi tiếp đến chữ 615."
+  back:
+    en: "At letter A 615 the chain touches its own first letter. This is the branch. After it only seven letters follow."
+    vi: "Ở chữ A 615, chuỗi chạm vào chữ đầu tiên của chính nó. Đây là điểm nhánh. Sau nó chỉ còn bảy chữ."
+# From a second program (Python) that reads the table and rounds the places.
+checks:
+  - in: {turn: 20, tilt: 0, upto: 622}
+    out: {far: 2.109502310972899, say: back}
+  - in: {turn: 0, tilt: 45, upto: 615}
+    out: {far: 0.812403840463596, say: back}
+  - in: {turn: 90, tilt: 0, upto: 200}
+    out: {far: 6.019966777316965, say: away}
+  - in: {turn: 90, tilt: 0, upto: 20}
+    out: {far: 5.31224999411737, say: front}
+  - in: {turn: 90, tilt: 0, upto: 600}
+    out: {far: 4.505552130427524, say: near}

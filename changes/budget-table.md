@@ -1,0 +1,2 @@
+- Changed: The plan page of the levels has a table of the page budgets that come from built drafts, and a program writes it from the catalogue. Before, it was one long sentence written by hand, in which six volumes were missing.
+- Fixed: The page budget of F6 in the roadmap is 765, as in its plan.

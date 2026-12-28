@@ -134,7 +134,7 @@ a. $66.5 \times 1.0 \times 0.100 = +6.65$°. b. One mole of table sugar has 342.
 :::
 
 ::: answer exr:mir-chlorides-1937
-With 53.8° the excesses are 21.6, 63.2, 66.0, 72.9 and 87.5 %. With 60° each of them gets smaller.
+With 53.8° the excesses are 21.6, 63.2, 66.0, 72.9 and 87.5 %. With 60° each of them gets smaller. With the limits of 1953 the best sample has 35 to 43 %.
 :::
 
 ::: solution exr:mir-chlorides-1937
@@ -149,6 +149,8 @@ With 53.8° as the pure hand:
 | −47.1° | 87.5 % | 93.8 and 6.2 |
 
 For the third sample the right-turning hand is in excess, and for the others the left-turning one. If the pure hand has 60°, you divide by a larger number, and each excess gets smaller. The best one falls from 87.5 % to 78.5 %.
+
+With 133° it is $47.1/133 = 35$ %, and with 109° it is $47.1/109 = 43$ %. So the best chloride of 1937 had about 70 of 100 molecules with the hand that is in excess, and not 94. All excesses in the table are more than twice too large. @sec:sub-sn1-hand shows what this does to a famous result.
 :::
 
 ## Three stars

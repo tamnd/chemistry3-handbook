@@ -1,0 +1,14 @@
+key: shimada2023
+type: article
+authors: [Atsuhiro Shimada, Tomitake Tsukihara, Shinya Yoshikawa]
+title: "Recent progress in experimental studies on the catalytic mechanism of cytochrome c oxidase"
+journal: Frontiers in Chemistry
+volume: 11
+pages: "1108190"
+year: 2023
+doi: "10.3389/fchem.2023.1108190"
+accessed: 2026-12-26
+open: true
+note: "A review. It says which parts of the mechanism are open. CC BY."
+uses:
+  B2/10: "How Complex IV gives four electrons to one oxygen molecule, and what is not known."

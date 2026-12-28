@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure o1-07-far-and-fast from figs/O1/o1-07-far-and-fast.py, function four; fig:hil-far-and-fast -->
-<metadata id="m3-figure">{"name": "o1-07-far-and-fast", "source": "figs/O1/o1-07-far-and-fast.py", "function": "four", "labels": ["fig:hil-far-and-fast"], "sha256": "9362eae3f5d1bc4395b145062cf83f69731deca6b3b0f166eb76aa74acd9a356", "kind": "energy-profile", "alt": "Four small profiles. Far and slow: butane and oxygen, a high hill and a deep drop. Far and fast: H3O plus and OH minus, a tiny hill and a deep drop. Near and slow: the two but-2-enes, a high hill and almost no drop. Near and fast: the flip of a ring, two low passes with a small valley between them, and no drop."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-far-and-fast", "source": "figs/O1/o1-07-far-and-fast.py", "function": "four", "labels": ["fig:hil-far-and-fast"], "sha256": "11272b267ac41891e68f8fcf82c5868b37b38ef647013adb846412d5f68ba570", "kind": "energy-profile", "alt": "Four small profiles. Far and slow: butane and oxygen, a high hill and a deep drop. Far and fast: H3O plus and OH minus, a tiny hill and a deep drop. Near and slow: the two but-2-enes, a high hill and almost no drop. Near and fast: the flip of a ring, two low passes with a small valley between them, and no drop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

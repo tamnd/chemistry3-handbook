@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p6-08-too-quiet from figs/P6/p6-08-too-quiet.py, function f; fig:qui-too-quiet -->
-<metadata id="m3-figure">{"name": "p6-08-too-quiet", "source": "figs/P6/p6-08-too-quiet.py", "function": "f", "labels": ["fig:qui-too-quiet"], "sha256": "82cf2b4103f840dc5c59df18fc6c06798f825bdc3b030de4d253b2285695ff05", "kind": "graph", "alt": "Temperature from 8 to 150 kelvin, heat from ten to the minus 7 to 100, both by powers of ten. The dots of copper lie on a straight line from 0.05 at 10 kelvin upwards and bend near 40. The line of one step falls steeply to eight parts in ten million at 10 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-too-quiet", "source": "figs/P6/p6-08-too-quiet.py", "function": "f", "labels": ["fig:qui-too-quiet"], "sha256": "89940f4981f4d1ac8b3cdbde7e670dca6d2fab00b05a4bedac64b7168edce398", "kind": "graph", "alt": "Temperature from 8 to 150 kelvin, heat from ten to the minus 7 to 100, both by powers of ten. The dots of copper lie on a straight line from 0.05 at 10 kelvin upwards and bend near 40. The line of one step falls steeply to eight parts in ten million at 10 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
