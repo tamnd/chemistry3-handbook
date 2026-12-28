@@ -1,0 +1,12 @@
+key: fpbaseterms2026
+type: web
+title: "Terms of use"
+publisher: "FPbase"
+year: 2026
+url: https://www.fpbase.org/terms/
+accessed: 2026-12-28
+open: true
+note: "Read for the licence of the data: free of all restrictions of copyright."
+uses:
+  P9/02: "The licence of the numbers of the three proteins."
+  P9/03: "The licence of the curves and of the values of the three proteins."

@@ -2544,7 +2544,7 @@
     vi: độ dịch chuyển Stokes
   forms:
     en: [Stokes shifts]
-  home: P9/03-the-glow
+  home: P9/03-the-glow/01-always-a-little-redder
   prerequisites: [fluorescence, vibrational-relaxation]
 - id: mirror-image-rule
   term:
@@ -2552,13 +2552,13 @@
     vi: quy tắc đối xứng gương
   forms:
     en: [mirror image]
-  home: P9/03-the-glow
+  home: P9/03-the-glow/02-a-face-and-its-mirror
   prerequisites: [fluorescence, franck-condon-principle]
 - id: kasha-rule
   term:
     en: Kasha's rule
     vi: quy tắc Kasha
-  home: P9/03-the-glow
+  home: P9/03-the-glow/03-the-colour-that-does-not-matter
   prerequisites: [fluorescence, internal-conversion]
 - id: intersystem-crossing
   term:
