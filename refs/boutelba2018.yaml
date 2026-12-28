@@ -1,0 +1,13 @@
+key: boutelba2018
+type: article
+authors: [I. Boutelba, S. Zid, P. Glouannec, A. Magueresse, S. Youcef-ali]
+title: "Experimental data on convective drying of potato samples with different thickness"
+journal: Data in Brief
+volume: 18
+year: 2018
+pages: "1567-1575"
+doi: 10.1016/j.dib.2018.04.065
+open: true
+note: "Read in Europe PMC, PMC5998751. Licence CC BY 4.0. One slice for each thickness; masses and temperatures every 30 minutes in air of 51 °C and 1 m/s."
+uses:
+  T2/11: "The masses and temperatures of three slices of potato, in data/T2/potato-slices."

@@ -133,7 +133,7 @@ def narrow(c):
 
 @figure("t2-02-sixteen-thin-for-one", size=(FULL, 2.7), kind="drawing",
         alt="On the left one wide pipe cut across. On the right sixteen pipes of half the width in four rows. Between them the words: the same "
-            "flow. The sixteen have four times the area and four times the wall.")
+            "flow. The sixteen have four times the area and eight times the wall.")
 def sixteen(c):
     page(c, FULL, 2.7)
     ring(c, 2.4, 4.2, 1.3)
@@ -143,7 +143,7 @@ def sixteen(c):
         for j in range(4):
             ring(c, 8.3 + 1.36 * i, 1.56 + 1.36 * j, 0.65, width=1.0)
     words(c, 2.4, 2.2, ["one pipe:", "area 1, wall 1"])
-    words(c, 5.7, 1.1, ["sixteen of half the width:", "area 4, wall 4"])
+    words(c, 5.7, 1.1, ["sixteen of half the width:", "area 4, wall 8"])
 
 
 @figure("t2-02-history-poiseuille", size=(FULL, 2.9), kind="story",

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b2-06-check-alcohol-books from figs/B2/b2-06-alcohol.py, function holes; fig:fer-check-books -->
-<metadata id="m3-figure">{"name": "b2-06-check-alcohol-books", "source": "figs/B2/b2-06-alcohol.py", "function": "holes", "labels": ["fig:fer-check-books"], "sha256": "cdd3e6852d4d8b927c08a530317a02dfc239a974d0df6c7d21ed923c6035d736", "kind": "drawing", "alt": "A table with the columns carbon, electrons and ATP. One glucose: 6 and 24. Out: one glycerol with 3 and 14; one ethanal with 2 and an empty field; one carbon dioxide with an empty field and 0. The field for the ATP in all is empty too."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-check-alcohol-books", "source": "figs/B2/b2-06-alcohol.py", "function": "holes", "labels": ["fig:fer-check-books"], "sha256": "c9ce3087985fdb018bc275b9e7079a9ab1f935f0f1847a681b738f402ea41aab", "kind": "drawing", "alt": "A table with the columns carbon, electrons and ATP. One glucose: 6 and 24. Out: one glycerol with 3 and 14; one ethanal with 2 and an empty field; one carbon dioxide with an empty field and 0. The field for the ATP in all is empty too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.56pt" height="194.47pt" viewBox="0 0 363.56 194.47">
 <!-- figure b3-01-the-rest-of-one-percent from figs/B3/b3-01-the-rest-of-one-percent.py, function the_rest_of_one_percent; fig:tfp-rest -->
-<metadata id="m3-figure">{"name": "b3-01-the-rest-of-one-percent", "source": "figs/B3/b3-01-the-rest-of-one-percent.py", "function": "the_rest_of_one_percent", "labels": ["fig:tfp-rest"], "sha256": "13131273565e7b19fe7132f916b754e0a7d306d5c9ff3b5251189f6fa1cb1d8f", "kind": "particles", "alt": "Left a square of a hundred dots, 99 of them for DNA and one for protein. Right twelve threads of DNA, and twelve small balls of protein between them."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-the-rest-of-one-percent", "source": "figs/B3/b3-01-the-rest-of-one-percent.py", "function": "the_rest_of_one_percent", "labels": ["fig:tfp-rest"], "sha256": "220804542199603ff4913ea70fedffdb9ee35ae40340b3248181529c1fb2bcb5", "kind": "particles", "alt": "Left a square of a hundred dots, 99 of them for DNA and one for protein. Right twelve threads of DNA, and twelve small balls of protein between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

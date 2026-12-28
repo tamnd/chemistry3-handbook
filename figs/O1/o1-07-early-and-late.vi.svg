@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.94pt" height="240.64pt" viewBox="0 0 369.94 240.64">
 <!-- figure o1-07-early-and-late from figs/O1/o1-07-early-and-late.py, function two; fig:hil-early-and-late -->
-<metadata id="m3-figure">{"name": "o1-07-early-and-late", "source": "figs/O1/o1-07-early-and-late.py", "function": "two", "labels": ["fig:hil-early-and-late"], "sha256": "26cdb51f4d4af448cfc20bcab9cf3af5eb95df7c2ed919c922dd3425f7de7ee0", "kind": "energy-profile", "sidecar": "8be0e8bd5d3c97e783ce58ba18194b3abb48bee14a585f6975d7a67db779170c", "alt": "Two profiles. With a chlorine atom the end lies 7 kilojoule per mole above the start, and the pass is in the middle. With a bromine atom the end lies 73 above the start and the pass is close to it. Under each one the hydrogen atom stands between carbon and the halogen: in the middle for chlorine, near bromine for bromine."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-early-and-late", "source": "figs/O1/o1-07-early-and-late.py", "function": "two", "labels": ["fig:hil-early-and-late"], "sha256": "c29be2d1079c2ff66bef2bcd27c8c84bb1f0ccb8c5a34ed8e8791e0531eeb195", "kind": "energy-profile", "sidecar": "8be0e8bd5d3c97e783ce58ba18194b3abb48bee14a585f6975d7a67db779170c", "alt": "Two profiles. With a chlorine atom the end lies 7 kilojoule per mole above the start, and the pass is in the middle. With a bromine atom the end lies 73 above the start and the pass is close to it. Under each one the hydrogen atom stands between carbon and the halogen: in the middle for chlorine, near bromine for bromine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

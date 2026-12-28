@@ -5,14 +5,14 @@ description: >-
 slug: instrumental-analysis
 level: undergraduate
 year: 3
-budget: 460                      # the plan expects 584 for the chapters; Chapters 1 and 4 are built and counted first (docs/plan/volumes/A3.md, Section 2.4)
+budget: 676                      # chapters 570, front matter 16, back matter 24, solutions 64 and index 2, all counted in a built draft
 prerequisites: [A1, A2]
 math3: []
 phys3: [physics3:E1]
 cas: [73, 79, 80]
 units: SI
 lean_lib: A3
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # every chapter has its folder now, but no person has tested the labs yet; remove this line for the release
 chapters:
   - 01-inside-the-box
   - 02-noise

@@ -1,0 +1,13 @@
+key: padgett1984
+type: article
+authors: ["Richard A. Padgett", "Maria M. Konarska", "Paula J. Grabowski", "Steven F. Hardy", "Phillip A. Sharp"]
+title: "Lariat RNA's as Intermediates and Products in the Splicing of Messenger RNA Precursors"
+journal: "Science"
+volume: "225"
+year: 1984
+pages: "898-903"
+doi: 10.1126/science.6206566
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/07: "The branch with its two kinds of bonds, and where the phosphate of the seam comes from."

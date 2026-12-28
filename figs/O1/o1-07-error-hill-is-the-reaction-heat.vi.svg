@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297pt" height="183.67pt" viewBox="0 0 297 183.67">
 <!-- figure o1-07-error-hill-is-the-reaction-heat from figs/O1/o1-07-error-hill-is-the-reaction-heat.py, function heat; fig:hil-error-heat -->
-<metadata id="m3-figure">{"name": "o1-07-error-hill-is-the-reaction-heat", "source": "figs/O1/o1-07-error-hill-is-the-reaction-heat.py", "function": "heat", "labels": ["fig:hil-error-heat"], "sha256": "cdc1ed7db9b8789c225dee369d382fae53e4ae618b27e42b9564075f3616c00f", "kind": "energy-profile", "sidecar": "c83e1db76a5f7a478d6a19267a432f63c0c04277d3717940a77c8b23870a56d3", "alt": "One hill with three arrows. From the start up to the pass 95, grey. From the end up to the pass 155, grey. From the start down to the end 60, red, with the words: the heat of the reaction."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-error-hill-is-the-reaction-heat", "source": "figs/O1/o1-07-error-hill-is-the-reaction-heat.py", "function": "heat", "labels": ["fig:hil-error-heat"], "sha256": "79d7c4cab94dc986fecc76c03accf8366cc0cc0922848c238f0dbe70d09e8598", "kind": "energy-profile", "sidecar": "c83e1db76a5f7a478d6a19267a432f63c0c04277d3717940a77c8b23870a56d3", "alt": "One hill with three arrows. From the start up to the pass 95, grey. From the end up to the pass 155, grey. From the start down to the end 60, red, with the words: the heat of the reaction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

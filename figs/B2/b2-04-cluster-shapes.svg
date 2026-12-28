@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-04-cluster-shapes from figs/B2/b2-04-cluster-shapes.py, function draw; fig:nad-clusters -->
-<metadata id="m3-figure">{"name": "b2-04-cluster-shapes", "source": "figs/B2/b2-04-cluster-shapes.py", "function": "draw", "labels": ["fig:nad-clusters"], "sha256": "6526e8277b780e8da4a6dddb852525c6bbfd0e877c91cdf21c1f860391568a27", "kind": "molecule-3d", "alt": "Left, a flat rhomb of two orange iron atoms and two yellow sulfur atoms. Each iron atom has two more sulfur atoms outside, which belong to cysteines. Right, a cube: at its eight corners iron and sulfur take turns, and each of the four iron atoms has one more sulfur atom outside."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-cluster-shapes", "source": "figs/B2/b2-04-cluster-shapes.py", "function": "draw", "labels": ["fig:nad-clusters"], "sha256": "3570794a93812268bb571c64fd7817f89d78d68b8f6d0b2d0ca62a9c85fc1689", "kind": "molecule-3d", "alt": "Left, a flat rhomb of two orange iron atoms and two yellow sulfur atoms. Each iron atom has two more sulfur atoms outside, which belong to cysteines. Right, a cube: at its eight corners iron and sulfur take turns, and each of the four iron atoms has one more sulfur atom outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

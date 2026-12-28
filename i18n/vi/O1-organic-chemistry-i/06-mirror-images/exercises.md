@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/O1-organic-chemistry-i/06-mirror-images/exercises.md
-source_hash: c8ff5f5b
+source_hash: 6b78034c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ a. Một dung dịch có 10,0 g đường ăn trong 100 mL. Hãy tính góc củ
 :::
 
 ::: exercise exr:mir-chlorides-1937 {level=2 kind=data}
-@fig:mir-problem-1937 có góc của năm mẫu (1-chloroethyl)benzene, trong bài báo gọi là 1-phenylethyl chloride, mà ba nhà hoá học đã dùng năm 1937 [@hughes1937phenyl]. Họ không biết tay tinh khiết. Mẫu tốt nhất mà từng có người làm được cho ánh sáng quay 53,8° trong cùng ống ấy. Hãy đọc năm góc, và tính lượng dư cùng các phần, coi như 53,8° là của tay tinh khiết. Rồi giả sử tay tinh khiết có 60°. Các lượng dư của bạn lớn lên hay nhỏ đi?
+@fig:mir-problem-1937 có góc của năm mẫu (1-chloroethyl)benzene, trong bài báo gọi là 1-phenylethyl chloride, mà ba nhà hoá học đã dùng năm 1937 [@hughes1937phenyl]. Họ không biết tay tinh khiết. Mẫu tốt nhất mà từng có người làm được cho ánh sáng quay 53,8° trong cùng ống ấy. Hãy đọc năm góc, và tính lượng dư cùng các phần, coi như 53,8° là của tay tinh khiết. Rồi giả sử tay tinh khiết có 60°. Các lượng dư của bạn lớn lên hay nhỏ đi? Năm 1953, hai nhà hoá học tìm ra rằng tay tinh khiết có từ 109° đến 133° [@burwell1953]. Vậy mẫu tốt nhất trong năm mẫu có lượng dư bao nhiêu?
 :::
 
 ::: figure fig:mir-problem-1937 {fig=o1-06-problem-angles-1937 width=0.95}

@@ -37,7 +37,7 @@ If the rule of the plant is a straight line, then $x^*$ is its fixed point, and 
 :::
 
 ::: lean thm:wfs-jump
-**A computer checked this.** Lean checked where the line through two different guesses crosses the line of equal numbers: at $x^*$ and nowhere else, if $q$ is not 1. It also checked that the jump lands on the fixed point when the rule of the plant is a straight line. The rule of a real plant is often bent. Then the jump is a better guess, and this proof does not say how good.
+**A computer checked this.** Lean checked where the line through two different guesses crosses the line of equal numbers: at $x^*$ and nowhere else, if $q$ is not 1. It also checked that the jump lands on the fixed point when the rule of the plant is a straight line. The rule of a real plant is often bent. Then the jump is only a new guess. It is often a better one, but this proof does not say so.
 :::
 
 You know this formula already, in another coat. $g_1 - x_1$ is the change of the last round. The jump says: go this step, and add at once all the steps that would follow. With $q = 0.5$ this makes the step twice as long, and with $q = 0.975$ it makes it 40 times as long.

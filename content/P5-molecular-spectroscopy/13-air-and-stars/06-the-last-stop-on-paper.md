@@ -38,7 +38,7 @@ Where twenty lights of each kind had their last stop, thrown by a program. The g
 
 *Colder is the colour that is caught well.* In the mean 17 of its 20 lights come from the top strip and 3 from the next one. Both have 217 K. This colour cannot show anything else. The colour that is caught badly comes from everywhere, and 3 of 20 lights are from the ground. In the mean it shows 246 K. In twenty throws you should get between 234 and 258. We got 238.
 
-*Twice the gas.* In the mean the badly caught colour now shows 228 K, colder by 18 degrees. Our own twenty gave 221. And the colour that is caught well? With twice the gas it has the same 217 K as before. *The colour that was black already does not change. The one that was half open does.* That is the whole of @sec:sky-middle-moves in twenty throws.
+*Twice the gas.* In the mean the badly caught colour now shows 228 K, colder by 18 degrees. Our own twenty gave 221, because 13 of them stopped in the top strip in place of 7. So many are rare, about once in 270 tries, and your number will probably lie nearer to 228. And the colour that is caught well? With twice the gas it has the same 217 K as before. *The colour that was black already does not change. The one that was half open does.* That is the whole of @sec:sky-middle-moves in twenty throws.
 
 **Why were you allowed to go backwards?** The question is which strip was the last one to stop a light that got out. All strips above it must have let it pass, and it itself must have stopped it. This is the same sentence in both directions. If you go up from the ground, you do many throws for lights that are caught again and again. The answer is the same, and your hand gets tired.
 

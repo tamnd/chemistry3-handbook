@@ -43,5 +43,5 @@ Hãy đọc các quy tắc một lần cùng với người sẽ ngồi ở bàn
 - **Đọc chương trình của người lạ trước khi chạy nó,** kể cả chương trình của chúng tôi. Trên máy của bạn, bạn làm được gì thì nó cũng làm được như thế.
 - **Không để mật khẩu, tên người hay địa chỉ nào** trong một chương trình hoặc trong một thư mục mà bạn đưa cho người khác (@sec:onc-never).
 - **Máy chủ của Chương 12 chỉ trả lời máy tính của chính bạn.** Đừng mở nó cho người khác.
-- **Đừng chạm vào phích cắm đang nóng hoặc bốc khói.** Rời khỏi phòng, đưa mọi người ra cùng, và gọi số cấp cứu. Ở Việt Nam, khi có cháy hãy gọi 114.
+- **Đừng chạm vào phích cắm đang nóng hoặc bốc khói.** Rời khỏi phòng, đưa mọi người ra cùng, và gọi số cấp cứu. Ở Việt Nam, khi có cháy hãy gọi 114, và nếu không gọi được thì gọi 113.
 - **Ngồi cho đúng, và biết dừng.** Sau nửa giờ, hãy nhìn ra ngoài cửa sổ. Phần lớn các lỗi được tìm thấy ở đó.

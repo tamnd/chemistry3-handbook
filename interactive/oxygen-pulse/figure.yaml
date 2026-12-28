@@ -1,0 +1,60 @@
+# B2, chapter 10, section 5. An invented row of four carriers with one electron each. All are loaded, and at time 0 some oxygen comes in. The model
+# is that of data/B2/invented-pulse: a hop needs a loaded giver and an empty taker, the first carrier is filled with the speed 1 - r, and oxygen
+# empties the last one with the speed 2 r. The amount of oxygen is counted in electrons that it can take, for each copy of a carrier.
+# The still picture is figs/B2/b2-10-oxygen-pulse.py, with the amount 4.
+inputs:
+  - key: gas
+    label: {en: "Oxygen that comes in (electrons it can take)", vi: "Lượng oxygen đưa vào (số electron nó nhận được)"}
+    min: 0
+    max: 8
+    step: 0.5
+    start: 4
+  - key: time
+    label: {en: "Time, in mean hops", vi: "Thời gian, số bước nhảy trung bình"}
+    min: 0
+    max: 20
+    step: 0.25
+    start: 3
+readout:
+  - key: nad
+    label: {en: "NAD, loaded", vi: "NAD, đã nạp"}
+    unit: "%"
+    digits: 0
+  - key: q
+    label: {en: "Q, loaded", vi: "Q, đã nạp"}
+    unit: "%"
+    digits: 0
+  - key: cyt
+    label: {en: "Cytochrome <i>c</i>, loaded", vi: "Cytochrome <i>c</i>, đã nạp"}
+    unit: "%"
+    digits: 0
+  - key: haem
+    label: {en: "Last haem, loaded", vi: "Haem cuối, đã nạp"}
+    unit: "%"
+    digits: 0
+  - key: left
+    label: {en: "Oxygen left (grey)", vi: "Oxygen còn lại (màu xám)"}
+    digits: 2
+say:
+  still:
+    en: "No oxygen has done anything yet. All four carriers are loaded, and nothing moves."
+    vi: "Oxygen chưa làm gì cả. Cả bốn chất mang đều đã nạp, và không có gì chuyển động."
+  runs:
+    en: "Electrons run to oxygen. The last haem is the emptiest, for it stands next to oxygen."
+    vi: "Electron chạy đến oxygen. Haem cuối rỗng nhất, vì nó đứng ngay cạnh oxygen."
+  fills:
+    en: "The oxygen is used up. Food goes on giving electrons, and the row fills again."
+    vi: "Oxygen đã hết. Thức ăn vẫn trao electron, và cả hàng được nạp lại."
+  full:
+    en: "The row is loaded again and waits."
+    vi: "Cả hàng đã được nạp lại và đang chờ."
+# Computed a second time in Python with small straight steps of 0.001 and 0.0005 and the difference between the two.
+checks:
+  - in: {gas: 4, time: 3}
+    out: {nad: 80.41446527224153, q: 67.12595101037991, cyt: 49.79977641860549, haem: 21.641132003695972, left: 1.9625860123599113, say: runs}
+  - in: {gas: 8, time: 10}
+    out: {nad: 68.08679867811757, q: 52.903084762292174, cyt: 38.9789944039346, haem: 16.71894903137883, left: 3.5070127667052144, say: runs}
+  - in: {gas: 2, time: 20}
+    out: {nad: 99.98352437191494, q: 99.99686513861948, cyt: 99.99963290608397, haem: 99.9999791826376, left: 0, say: full}
+  - in: {gas: 0, time: 12}
+    out: {nad: 100, q: 100, cyt: 100, haem: 100, left: 0, say: still}

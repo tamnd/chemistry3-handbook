@@ -14,3 +14,4 @@ open: true
 note: "The page was read. Licence CC BY 4.0. Table 1 has the conversion, the mass and the dispersity of six samples with a sulfur agent."
 uses:
   M1/10: "Six measured masses of a controlled growth, against the masses that a count foretells."
+  M1/99: "The list of the data at the end of the volume."

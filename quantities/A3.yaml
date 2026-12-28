@@ -22,7 +22,7 @@
   dim: T^-1
   unit: Hz
   home: A3/02-noise
-- symbol: s_\mathrm{st}
+- symbol: s
   name: share of stray light in the light of the detector
   dim: 1
   unit: 1
@@ -44,11 +44,6 @@
   home: A3/04-build-a-spectrometer
 - symbol: x
   name: place on the scale of a spectrometer
-  dim: L
-  unit: m
-  home: A3/04-build-a-spectrometer
-- symbol: w_\mathrm{s}
-  name: width of a slit
   dim: L
   unit: m
   home: A3/04-build-a-spectrometer
@@ -202,3 +197,199 @@
   dim: L
   unit: m
   home: A3/01-inside-the-box
+- symbol: T
+  name: transmittance
+  dim: 1
+  unit: 1
+  home: A3/01-inside-the-box
+- symbol: a
+  name: area of the hole of a camera
+  dim: L^2
+  unit: m^2
+  home: A3/01-inside-the-box
+- symbol: I
+  name: electric current of a detector
+  dim: I
+  unit: A
+  home: A3/02-noise
+- symbol: p
+  name: chance of one event
+  dim: 1
+  unit: 1
+  home: A3/02-noise
+- symbol: S
+  name: signal, the part of a reading that the substance makes
+  dim: 1
+  unit: 1
+  home: A3/02-noise
+- symbol: R
+  name: electric resistance
+  dim: L^2 M T^-3 I^-2
+  unit: ohm
+  home: A3/02-noise
+- symbol: \alpha
+  name: share of the blanks above a line
+  dim: 1
+  unit: 1
+  home: A3/03-the-smallest-amount
+- symbol: \theta
+  name: angle by which a grating turns light
+  dim: 1
+  unit: rad
+  home: A3/04-build-a-spectrometer
+- symbol: \varphi
+  name: phase between two waves
+  dim: 1
+  unit: rad
+  home: A3/07-infrared-and-raman-instruments
+- symbol: D
+  name: how fast paper takes up a liquid
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: A3/08-paper-and-thin-layers
+- symbol: \delta
+  name: spread of the energy of ions
+  dim: L^2 M T^-2
+  unit: J
+  home: A3/10-mass-spectrometers
+- symbol: S
+  name: slope of the line of standards
+  dim: 1
+  unit: 1
+  home: A3/03-the-smallest-amount
+- symbol: \alpha
+  name: angle at which light comes to a grating
+  dim: 1
+  unit: rad
+  home: A3/04-build-a-spectrometer
+- symbol: a
+  name: far value among five readings
+  dim: 1
+  unit: 1
+  home: A3/05-molecules-that-absorb-and-glow
+- symbol: R
+  name: correlation of a line with its points, printed as a square
+  dim: 1
+  unit: 1
+  home: A3/05-molecules-that-absorb-and-glow
+- symbol: I
+  name: brightness at the detector
+  dim: 1
+  unit: 1
+  home: A3/07-infrared-and-raman-instruments
+- symbol: p
+  name: share of the time that a substance is on the move
+  dim: 1
+  unit: 1
+  home: A3/08-paper-and-thin-layers
+- symbol: D
+  name: diffusion coefficient
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: A3/09-gas-and-liquid-chromatography
+- symbol: \delta
+  name: small change of the letter that follows; error of a pH
+  dim: 1
+  unit: 1
+  home: A3/11-electrodes-and-sensors
+- symbol: \theta
+  name: angle at which a crystal sends X-rays out
+  dim: 1
+  unit: rad
+  home: A3/14-choose-your-instrument
+- symbol: a
+  name: phase of the first of two waves
+  dim: 1
+  unit: rad
+  home: A3/07-infrared-and-raman-instruments
+- symbol: S
+  name: sum of two waves
+  dim: 1
+  unit: 1
+  home: A3/07-infrared-and-raman-instruments
+- symbol: \alpha
+  name: how many times stronger one of two substances is held
+  dim: 1
+  unit: 1
+  home: A3/08-paper-and-thin-layers
+- symbol: R
+  name: share of the light that a spot sends back
+  dim: 1
+  unit: 1
+  home: A3/08-paper-and-thin-layers
+- symbol: S
+  name: how strongly a layer scatters light
+  dim: L^-1
+  unit: 1/m
+  home: A3/08-paper-and-thin-layers
+- symbol: p
+  name: share of the time that a substance is on the move
+  dim: 1
+  unit: 1
+  home: A3/09-gas-and-liquid-chromatography
+- symbol: R
+  name: resolution of a mass spectrometer
+  dim: 1
+  unit: 1
+  home: A3/10-mass-spectrometers
+- symbol: S
+  name: slope of an electrode for one pH
+  dim: L^2 M T^-3 I^-1
+  unit: V
+  home: A3/11-electrodes-and-sensors
+- symbol: I
+  name: electric current in the circuit of an electrode
+  dim: I
+  unit: A
+  home: A3/11-electrodes-and-sensors
+- symbol: E
+  name: voltage of an electrode
+  dim: L^2 M T^-3 I^-1
+  unit: V
+  home: A3/11-electrodes-and-sensors
+- symbol: R
+  name: recovery, the share that comes through
+  dim: 1
+  unit: 1
+  home: A3/12-sample-preparation
+- symbol: p
+  name: share of the grains that have the substance
+  dim: 1
+  unit: 1
+  home: A3/12-sample-preparation
+- symbol: D
+  name: difference of two results of one group
+  dim: 1
+  unit: 1
+  home: A3/13-validation
+- symbol: \delta
+  name: how much lower the afternoon reads
+  dim: 1
+  unit: 1
+  home: A3/13-validation
+- symbol: R
+  name: recovery, the share that comes through
+  dim: 1
+  unit: 1
+  home: A3/13-validation
+- symbol: T
+  name: tail of a peak; sum of two results of one group
+  dim: 1
+  unit: 1
+  home: A3/13-validation
+- symbol: E
+  name: effect of one switch
+  dim: 1
+  unit: 1
+  home: A3/13-validation
+- symbol: D
+  name: distance from a limit that a plan has to see
+  dim: 1
+  unit: 1
+  home: A3/14-choose-your-instrument
+- symbol: R_\mathrm{f}
+  name: retention factor, the share of the way of the front
+  dim: 1
+  unit: 1
+  home: A3/08-paper-and-thin-layers
+  chapters: [A3/09-gas-and-liquid-chromatography]

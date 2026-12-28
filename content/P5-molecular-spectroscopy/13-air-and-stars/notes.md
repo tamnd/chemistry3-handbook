@@ -18,11 +18,11 @@ Christian Doppler spoke in 1842 about the coloured light of the double stars. He
 
 *The bands.* The places and the strengths are from tables of measured values [@cccbdbairgases2022].
 
-*The small model.* The curves for 140 to 1120 ppm are calculated. The model has one band. Its wings fall by the factor e in 11.5 cm⁻¹, and the shadow grows with the pressure. The air is the standard atmosphere [@noaa1976]. The model has no single lines, no water and no clouds, and it does not let the Earth get warmer. The idea is from an open paper [@romps2022]. The model shows why the edge moves by equal steps. It is no forecast of the climate.
+*The small model.* The curves for 140 to 1120 ppm are calculated. The model has one band. Its wings fall by the factor e in 11.5 cm⁻¹, and the shadow grows with the pressure. Light leaves the air on slanted ways as well as straight up. The model counts this in the usual rough way: each of its optical depths is 1.5 times the one of the way straight up. The air is the standard atmosphere [@noaa1976]. The model has no single lines, no water and no clouds, and it does not let the Earth get warmer. The idea is from an open paper [@romps2022]. The model shows why the edge moves by equal steps. It is no forecast of the climate.
 
 *The galaxy.* The ten lines of M82 are from an open paper [@panuzzo2010]. The two temperatures are from our own straight lines. The places of the lines of carbon monoxide are from the catalog of the Jet Propulsion Laboratory [@jplco2026].
 
-*The studies on teaching.* Of the two studies on wrong ideas we read only the summaries [@boyes1997; @wagoner2010], and also of the paper on the last stop and its limits [@dufresne2020]. For two of our five traps we found no study.
+*The studies on teaching.* Of the two studies on wrong ideas we read only the summaries [@boyes1997; @wagoner2010], and also of the paper on the last stop and its limits [@dufresne2020]. For three of our five traps we found no study.
 
 A program computed each printed number a second time from the formulas. No person has worked them out again on paper.
 

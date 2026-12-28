@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p6-08-row-of-balls from figs/P6/p6-08-row-of-balls.py, function f; fig:qui-row -->
-<metadata id="m3-figure">{"name": "p6-08-row-of-balls", "source": "figs/P6/p6-08-row-of-balls.py", "function": "f", "labels": ["fig:qui-row"], "sha256": "4a8c504fd3ef0aab4592881d0de1ed556319fc0ee2bedca11ee68744e2e4e4bf", "kind": "drawing", "alt": "Four rows of ten balls between two walls. The balls of the first lie on one arch, those of the second on two, those of the third on three. In the last one neighbours lie on opposite sides. The frequencies are 1, 1.98, 2.92 and 6.96."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-row-of-balls", "source": "figs/P6/p6-08-row-of-balls.py", "function": "f", "labels": ["fig:qui-row"], "sha256": "ea0a5f333ee211f05282a9c57fe10ce6635981002d77d2eeb3f5eabeac6c037e", "kind": "drawing", "alt": "Four rows of ten balls between two walls. The balls of the first lie on one arch, those of the second on two, those of the third on three. In the last one neighbours lie on opposite sides. The frequencies are 1, 1.98, 2.92 and 6.96."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

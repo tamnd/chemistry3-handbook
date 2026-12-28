@@ -23,7 +23,7 @@ def draw(c):
     most = max(line_light(j, 10) for j in CO)
     for j in range(1, 6):
         c.segment(g(CO[j], 0), g(CO[j], line_light(j, 10) / most), color=TURN, width=2.0)
-        say(c, *(g(CO[j], line_light(j, 10) / most) + (0.1, 0.0)), rf"$J={j}\rightarrow{j - 1}$", color=TURN, size="footnotesize")
+        say(c, *(g(CO[j], max(0.14, line_light(j, 10) / most)) + (0.1, 0.0)), rf"$J={j}\rightarrow{j - 1}$", color=TURN, size="footnotesize")
     base(c, g, "frequency, GHz", range(0, 601, 100))
     say(c, 0.2, 3.75, "looking up: carbon monoxide in a cloud of 10 K")
     says(c, 12.9, 3.75, "calculated")

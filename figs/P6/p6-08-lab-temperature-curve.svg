@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-08-lab-temperature-curve from figs/P6/p6-08-lab-temperature-curve.py, function f; fig:qui-lab-curve -->
-<metadata id="m3-figure">{"name": "p6-08-lab-temperature-curve", "source": "figs/P6/p6-08-lab-temperature-curve.py", "function": "f", "labels": ["fig:qui-lab-curve"], "sha256": "2488bc6b9338b9eefd80defc2c51926db90e67ceabcca11901230f5324a96f4f", "kind": "graph", "alt": "The mass of cold salt from 0 to 160 grams, the last temperature from 22 down to 17 degrees. Three falling lines. For 6R they end at 21.0, 20.0 and 19.2 degrees for 50, 100 and 150 grams. The line of 3R lies above, the one of 9R below."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-lab-temperature-curve", "source": "figs/P6/p6-08-lab-temperature-curve.py", "function": "f", "labels": ["fig:qui-lab-curve"], "sha256": "730d1f3e53f7f4e449ea893ee25162606eb35a90903427ccfbb8d9d7073500ea", "kind": "graph", "alt": "The mass of cold salt from 0 to 160 grams, the last temperature from 22 down to 17 degrees. Three falling lines. For 6R they end at 21.0, 20.0 and 19.2 degrees for 50, 100 and 150 grams. The line of 3R lies above, the one of 9R below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

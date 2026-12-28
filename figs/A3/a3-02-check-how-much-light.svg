@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.36pt" height="198.07pt" viewBox="0 0 370.36 198.07">
 <!-- figure a3-02-check-how-much-light from figs/A3/a3-02-rain.py, function check; fig:noi-check-light -->
-<metadata id="m3-figure">{"name": "a3-02-check-how-much-light", "source": "figs/A3/a3-02-rain.py", "function": "check", "labels": ["fig:noi-check-light"], "sha256": "8ea31e633951bf696bf4fbc2c7ce5ce7784b6c685b29698ef2e83aa5bed62c73", "kind": "graph", "alt": "Three records on one scale from 60 to 140 percent. A trembles most, by about 10 percent to each side. B trembles by about 3 percent. C is nearly a level line and trembles by about 1 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-check-how-much-light", "source": "figs/A3/a3-02-rain.py", "function": "check", "labels": ["fig:noi-check-light"], "sha256": "2829f68b8dccc999e0e70c3c4518f02e8c9fcaf230dd1b3e884f14ec17c9b5a8", "kind": "graph", "alt": "Three records on one scale from 60 to 140 percent. A trembles most, by about 10 percent to each side. B trembles by about 3 percent. C is nearly a level line and trembles by about 1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

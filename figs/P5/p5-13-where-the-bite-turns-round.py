@@ -23,4 +23,4 @@ def draw(c):
         if k == 0:
             assert round(283 - low) in (56, 57)
     say(c, 0.2, 6.25, "temperature, K", size="footnotesize", color="mutedtext")
-    says(c, 13.2, 6.25, "calculated from the strips, open: nothing measured")
+    says(c, 13.2, 6.25, "calculated from the strips, open: filled in")

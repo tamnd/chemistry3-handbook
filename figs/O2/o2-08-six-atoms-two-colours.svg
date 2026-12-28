@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o2-08-six-atoms-two-colours from figs/O2/o2-08-six-atoms-two-colours.py, function six; fig:mic-six-atoms -->
-<metadata id="m3-figure">{"name": "o2-08-six-atoms-two-colours", "source": "figs/O2/o2-08-six-atoms-two-colours.py", "function": "six", "labels": ["fig:mic-six-atoms"], "sha256": "5a578e3543845605ab4cd4adb8646264a668cc46cc85994d3e3c1c545ee16034", "kind": "structure", "alt": "Left, cyclohexanone with its C=O carbon and one alpha carbon in orange, and but-3-en-2-one with all four carbon atoms in blue. Right of an arrow stand two rings that share a side. In the new ring two atoms are orange and four are blue, and the two bonds between the colours are thick. Water stands below the arrow."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-six-atoms-two-colours", "source": "figs/O2/o2-08-six-atoms-two-colours.py", "function": "six", "labels": ["fig:mic-six-atoms"], "sha256": "61df7e10b834e04494eb77f5057f083352b24d2f9e6abe4d29ebdf42c52627cb", "kind": "structure", "alt": "Left, cyclohexanone with its C=O carbon and one alpha carbon in orange, and but-3-en-2-one with all four carbon atoms in blue. Right of an arrow stand two rings that share a side. In the new ring two atoms are orange and four are blue, and the two bonds between the colours are thick. Water stands below the arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

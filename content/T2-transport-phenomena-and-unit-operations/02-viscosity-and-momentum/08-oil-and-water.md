@@ -2,7 +2,7 @@
 title: How warm water thins
 ---
 
-Many things in chemistry go with $\mathrm e^{-E/RT}$. If the viscosity did it too, its logarithm would be a straight line against $1/T$. The idea behind it is the cage of @sec:vsc-warm. A molecule needs an energy $E$ to slip out between its neighbours, and warmth helps it. Is it true for water?
+Many things in chemistry go with $\mathrm e^{-E/RT}$. If the ease of flowing, $1/\eta$, did it too, the logarithm of the viscosity would be a straight line against $1/T$ that goes up to the right. The idea behind it is the cage of @sec:vsc-warm. A molecule needs an energy $E$ to slip out between its neighbours, and warmth helps it. Is it true for water?
 
 ::: lab lab:vsc-oil-and-water (A line that is nearly straight) {kind=data data=T2/water-viscosity}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-06-charges-on-both-sides from figs/B2/b2-06-lactate.py, function charges; fig:fer-charges -->
-<metadata id="m3-figure">{"name": "b2-06-charges-on-both-sides", "source": "figs/B2/b2-06-lactate.py", "function": "charges", "labels": ["fig:fer-charges"], "sha256": "b2990bafd076c870d0ae0716b2926920b5850b6a79dc5e1cab23b2471490a867", "kind": "drawing", "alt": "Two columns of ions with their charges as small minus signs. Left: glucose none, two ADP with three each, two phosphate with two each, ten in all. Right: two lactate with one each, two ATP with four each, two water none, ten in all."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-charges-on-both-sides", "source": "figs/B2/b2-06-lactate.py", "function": "charges", "labels": ["fig:fer-charges"], "sha256": "48582c761bfb48696ed98d76a1dc77f9a2545fc6794b4f6972581203e9f37a7c", "kind": "drawing", "alt": "Two columns of ions with their charges as small minus signs. Left: glucose none, two ADP with three each, two phosphate with two each, ten in all. Right: two lactate with one each, two ATP with four each, two water none, ten in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

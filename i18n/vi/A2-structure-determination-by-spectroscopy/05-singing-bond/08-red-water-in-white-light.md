@@ -26,13 +26,11 @@ Hoá chất duy nhất là phẩm màu thực phẩm trong nước, nên không 
 - **Không bao giờ nhìn mặt trời, không bao giờ nhìn tia laser.** Chiếc hộp không hướng về phía chúng, dù chỉ trong chốc lát. Ánh sáng như vậy có thể làm hại mắt bạn suốt đời. Hãy làm sau khi mặt trời lặn. Bút chỉ laser phải để ngoài phòng.
 - **Đèn.** Lấy một đèn LED trắng chạy pin, hoặc đèn của một điện thoại thứ hai. Không ai nhìn thẳng vào bóng đèn khi không có giấy che, bằng mắt hay qua hộp. Giữa đèn và nước có một tờ giấy trắng, và bạn chỉ nhìn vào tờ giấy. Tờ giấy được dán băng dính giữa hai quyển sách nặng để không đổ, và chỉ khi nó đã đứng vững thì mới bật đèn. Nếu nó đổ, hãy tắt đèn trước. Đừng lấy đèn nào nóng lên, vì giấy cháy được, và đừng lấy đèn nào phát ra ánh sáng tử ngoại.
 - **Pin.** Đèn nhỏ có thể có pin cúc áo ở trong, và một em nhỏ nuốt phải pin cúc áo có thể bị thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Nắp pin luôn đóng, và làm xong thì cất đèn ở nơi trẻ nhỏ không với tới.
-- **Nước và điện.** Đèn trong nhà chỉ là lựa chọn thứ hai, và cũng phải là đèn LED. Nó đứng ở chỗ mà nước đổ ra không chạm tới được cả đèn lẫn phích cắm. Không ai chạm vào đèn hay phích cắm khi tay ướt.
+- **Nước và điện.** Đèn trong nhà chỉ là lựa chọn thứ hai, và cũng phải là đèn LED. Nó đứng ở chỗ mà nước đổ ra không chạm tới được cả đèn lẫn phích cắm. Không ai chạm vào đèn hay phích cắm khi tay ướt. Nước đổ ra sàn thì lau ngay, vì phòng gần như tối.
 - **Cốc.** Cốc nhựa trong có thành thẳng thì tốt hơn cốc thuỷ tinh. Cốc đứng trong một cái khay có gờ, và nước chỉ đến ba phần tư cốc. Không có dây điện nào ở gần khay. Nếu cốc thuỷ tinh vỡ, người lớn nhặt các mảnh, có đeo găng dày và dùng khăn giấy ướt.
-- **Không ai uống nước này.** Ghi "không được uống" lên cốc. Cốc không quay lại nhà bếp.
-- **Bỏ đi:** sau tấm ảnh cuối cùng, đổ nước màu vào bồn rửa rồi xả nước sạch theo. Cốc bỏ vào thùng rác, hoặc giữ lại để làm thực hành.
+- **Không ai uống nước này.** Ghi "không được uống" lên cốc. Cốc không quay lại nhà bếp. Sau tấm ảnh cuối cùng, đổ nước màu vào bồn rửa rồi xả nước sạch theo. Cốc bỏ vào thùng rác, hoặc giữ lại để làm thực hành.
 - **Vết màu.** Phẩm màu làm bẩn vải, da và gỗ. Hãy mặc quần áo cũ. Dùng nhiều nhất 1 mL, tức là khoảng 20 giọt. Người nào không hợp với phẩm màu thực phẩm thì không làm bài này.
 - **Vào mắt:** rửa ngay với thật nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người khác gọi trung tâm chống độc hoặc số cấp cứu trong khi bạn vẫn đang rửa. Không ngừng rửa cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026].
-- **Sàn nhà:** nước đổ ra thì lau ngay, vì phòng gần như tối.
 - **Nếu có chuyện không ổn, hãy gọi số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::

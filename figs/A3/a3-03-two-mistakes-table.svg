@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.07pt" height="176.47pt" viewBox="0 0 332.07 176.47">
 <!-- figure a3-03-two-mistakes-table from figs/A3/a3-03-mistakes.py, function fields; fig:det-four-fields -->
-<metadata id="m3-figure">{"name": "a3-03-two-mistakes-table", "source": "figs/A3/a3-03-mistakes.py", "function": "fields", "labels": ["fig:det-four-fields"], "sha256": "c8179fe6e38c521ae965be62068aa3c735aa839e515c9fd846c57c4dac0e1a5a", "kind": "drawing", "alt": "A table with two rows, what was said, and two columns, what is there. Said found and it is there: right, with a hook. Said found and it is not there: false alarm, with a cross. Said not detected and it is there: a miss, with a cross. Said not detected and it is not there: right, with a hook."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-two-mistakes-table", "source": "figs/A3/a3-03-mistakes.py", "function": "fields", "labels": ["fig:det-four-fields"], "sha256": "28b6c72df4d4a4aa300497082d76bad170cada15a6470e628b61e2aed0498e09", "kind": "drawing", "alt": "A table with two rows, what was said, and two columns, what is there. Said found and it is there: right, with a hook. Said found and it is not there: false alarm, with a cross. Said not detected and it is there: a miss, with a cross. Said not detected and it is not there: right, with a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure b2-02-shared-molecule from figs/B2/b2-02-partner.py, function shared; fig:fre-shared-molecule -->
-<metadata id="m3-figure">{"name": "b2-02-shared-molecule", "source": "figs/B2/b2-02-partner.py", "function": "shared", "labels": ["fig:fre-shared-molecule"], "sha256": "997e5b419013713c3c63adcd5ad14a7b88a58a57d1ab996c64aed7e21816b91a", "kind": "mechanism", "alt": "Three molecules under each other. Glutamate: a chain with a carbon that has a double bond to oxygen and an O minus. In step 1 ATP turns into ADP, and the phosphate sits on this oxygen: glutamyl phosphate, in a frame. In step 2 ammonia comes and phosphate leaves: glutamine, with NH2 at this carbon."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-shared-molecule", "source": "figs/B2/b2-02-partner.py", "function": "shared", "labels": ["fig:fre-shared-molecule"], "sha256": "97ec0d7c600d13372fbedc63706548e0e67c3777313ee8dc5eb10e1be7b6ccd4", "kind": "mechanism", "alt": "Three molecules under each other. Glutamate: a chain with a carbon that has a double bond to oxygen and an O minus. In step 1 ATP turns into ADP, and the phosphate sits on this oxygen: glutamyl phosphate, in a frame. In step 2 ammonia comes and phosphate leaves: glutamine, with NH2 at this carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

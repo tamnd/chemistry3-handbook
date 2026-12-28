@@ -1,0 +1,15 @@
+key: trost1991
+type: article
+title: "The Atom Economy: A Search for Synthetic Efficiency"
+authors: [Barry M. Trost]
+journal: Science
+year: 1991
+volume: 254
+number: 5037
+pages: "1471-1477"
+doi: 10.1126/science.1962206
+accessed: 2026-12-27
+open: false
+note: "Only the abstract was read, at Crossref. It asks for syntheses in which the greatest possible number of atoms of the reactants appears in the products."
+uses:
+  T3/03: "The first paper with the name atom economy."

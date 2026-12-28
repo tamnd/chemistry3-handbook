@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.82pt" height="198.07pt" viewBox="0 0 333.82 198.07">
 <!-- figure a3-03-answer-water-report from figs/A3/a3-03-report.py, function answer; fig:det-water-report-answer -->
-<metadata id="m3-figure">{"name": "a3-03-answer-water-report", "source": "figs/A3/a3-03-report.py", "function": "answer", "labels": ["fig:det-water-report-answer"], "sha256": "db5d2e17d8425349e26e0cae6acb281e20cf628cca4212f1350eda84c2dfc10f", "kind": "drawing", "alt": "The repaired report. Calcium 46 plus or minus 1 milligrams in a litre. Iron 0.12 plus or minus 0.01 milligrams in a litre. Copper not detected, less than 5 micrograms in a litre. Manganese not detected, less than 1.6. Zinc not detected, less than 2. Nickel not measured."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-answer-water-report", "source": "figs/A3/a3-03-report.py", "function": "answer", "labels": ["fig:det-water-report-answer"], "sha256": "54c46bac23afca1bb19ea97899103252c086bfdb8df4d6a4b94b9cbfc28c1b8a", "kind": "drawing", "alt": "The repaired report. Calcium 46 plus or minus 1 milligrams in a litre. Iron 0.12 plus or minus 0.01 milligrams in a litre. Copper not detected, less than 5 micrograms in a litre. Manganese not detected, less than 1.6. Zinc not detected, less than 2. Nickel not measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

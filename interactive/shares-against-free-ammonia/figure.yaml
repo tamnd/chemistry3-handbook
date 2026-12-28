@@ -3,7 +3,7 @@
 # another ligand needs a new look at its safety first. The still picture is figs/I2/i2-10-shares-against-free-ammonia.py.
 inputs:
   - key: metal
-    label: {en: "Metal: 1 nickel, 2 cobalt, 3 copper, 4 zinc", vi: "Kim loại: 1 niken, 2 coban, 3 đồng, 4 kẽm"}
+    label: {en: "Metal: 1 nickel, 2 cobalt, 3 copper, 4 zinc", vi: "Kim loại: 1 nickel, 2 cobalt, 3 đồng, 4 kẽm"}
     min: 1
     max: 4
     step: 1
@@ -24,7 +24,7 @@ readout:
     unit: ""
     digits: 2
   - key: which
-    label: {en: "The most common ion holds", vi: "Loại ion nhiều nhất giữ"}
+    label: {en: "The most common ion holds", vi: "Loại ion thường gặp nhất giữ"}
     unit: ""
     digits: 0
   - key: share
@@ -37,7 +37,7 @@ say:
     vi: "Ở đây gần như mọi ion chỉ giữ nước."
   mixed:
     en: "No ion has more than 60 percent. Add up the points on the dashed line: they make 100."
-    vi: "Không loại ion nào vượt quá 60 phần trăm. Bạn hãy cộng các điểm trên đường đứt nét: tổng là 100."
+    vi: "Không loại ion nào vượt quá 60 phần trăm. Bạn hãy cộng các điểm trên đường gạch: tổng là 100."
   main:
     en: "One ion is ahead, and others stand beside it."
     vi: "Một loại ion dẫn đầu, và vẫn có loại khác bên cạnh."
