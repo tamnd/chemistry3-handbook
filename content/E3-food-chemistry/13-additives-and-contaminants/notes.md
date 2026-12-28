@@ -24,7 +24,7 @@ What does a mixture do? Each limit was made for one substance. You eat dozens of
 
 ## Where it goes
 
-Chapter 11 has the acids and the salt as hurdles, and Chapter 8 the colours that carry numbers. Chapter 7 has the antioxidants and what they do in the oil. Chapter 14 asks what studies with people can say about processed food and about processed meat. How a poison works in the body is told in E2, and how a limit is argued about in E2 14 (@sec:jdg-two-roads). The sprays of the field have a volume of their own. What an isotope can tell of a reaction stands in O3 8 (@sec:kie-natural), and the measurement of very small amounts in E2 13 (@sec:trc-hills).
+Chapter 11 has the acids and the salt as hurdles, and Chapter 8 the colours that carry numbers. Chapter 7 has the antioxidants and what they do in the oil. Chapter 14 asks what studies with people can say about processed food and about processed meat. How a poison works in the body is told in E2, and how a limit is argued about in E2 14 (@sec:jdg-two-roads). The sprays of the field have a volume of their own. What an isotope can tell of a reaction stands in O3 8 (@sec:kie-natural), and the measurement of tiny amounts in E2 13 (@sec:trc-hills).
 
 ## Other books
 

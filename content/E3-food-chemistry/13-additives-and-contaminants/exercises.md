@@ -60,7 +60,7 @@ Read the ten samples of @fig:enm-ten-samples. Compute the mean and the median. A
 :::
 
 ::: exercise exr:enm-two-jars {level=2 kind=computation views=true}
-Two jars of the study of @elhawari2021. Jar 3: honey −16.0 ‰, protein −23.7 ‰. Jar 28: honey −22.4 ‰, protein −24.4 ‰.
+Two jars of the study from Lebanon [@elhawari2021]. Jar 3: honey −16.0 ‰, protein −23.7 ‰. Jar 28: honey −22.4 ‰, protein −24.4 ‰.
 
 1. Compute the share of the second sugar in both.
 2. The value of a honey is uncertain by 0.2 ‰, that of the protein by 0.4 ‰. Is jar 28 above the line of 7 percent for sure?

@@ -43,7 +43,7 @@ Now to the part that makes this poison so awkward. Citric acid in a drink is eve
 Ten thousand grains, drawn as points. One of them holds all of the poison. Can you find it? And would you find it with one handful?
 :::
 
-If all the poison of a sack is in one grain of ten thousand, this grain holds ten thousand times as much as the mean. The number on the paper of the laboratory is a mean. The sack itself is something else: nearly everywhere nothing, and somewhere very much.
+If all the poison of a sack is in one grain of ten thousand, this grain holds ten thousand times as much as the mean. The number on the paper of the laboratory is a mean. The sack itself is something else: nearly everywhere nothing, and in one place a lot.
 
 How does a real field look? In 2024 a group tested maize from farmers in the province of Nampula in Mozambique. In the district of Mecuburi 43 percent of the samples were above 15 µg/kg. In the district of Malema, in the same province and the same year, not one sample had anything that the machine could see [@nampulamaize2026]. More than half of all samples were below the limit of the method. So the *median* said "nothing here", while some farms had a serious problem.
 

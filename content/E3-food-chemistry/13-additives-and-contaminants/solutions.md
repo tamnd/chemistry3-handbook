@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:enm-one-handful
 1. None. Eight show 0 and two show 100, and the truth is 20.
 2. How large was the sample, and from how many places was it taken? And was all of it ground and mixed before the test?
-3. The larger sample. The machine measures the spoon that it gets very well. The error is in the way from the ship to the spoon.
+3. The larger sample. The machine measures the spoon that it gets with great care. The error is in the way from the ship to the spoon.
 :::
 
 ::: answer chk:enm-three-of-them

@@ -52,7 +52,7 @@ The bad grains are 214, 376, 432, 626, 632, 683, 898, 902, 966, 984.
 
 *The joined sample.* It has one bad grain in 200, so it shows 10 µg/kg, half of the truth. That is much closer than any of the small ones, and it lies above the limit of 4 µg/kg. But a sample of 200 also finds nothing in about one of eight games. If yours did, you have seen how a bad sack gets a good paper.
 
-*What the game leaves out.* Real bad grains are not equal. Some hold a little poison and a few hold very much, and they sit together in one corner of the sack, because moulds spread to their neighbours. Both make it worse. A laboratory helps itself in two ways: it takes many small portions from all places of the lot, and it grinds the whole sample before it weighs out a spoon.
+*What the game leaves out.* Real bad grains are not equal. Some hold a little poison and a few hold a lot, and they sit together in one corner of the sack, because moulds spread to their neighbours. Both make it worse. A laboratory helps itself in two ways: it takes many small portions from all places of the lot, and it grinds the whole sample before it weighs out a spoon.
 
 ::: check chk:enm-the-sack
 1. A sack has the same ten bad grains among 1000, and you test all of them. What do you find?

@@ -74,7 +74,7 @@ And here is what the number does *not* promise.
 ::: check chk:enm-over-the-limit
 @fig:enm-check-over shows the intake of a person over 31 days. On one day it is above the limit.
 
-1. A newspaper writes: "Poisoned! Limit exceeded." What does the limit really say about that day?
+1. A newspaper writes: "Poisoned! Limit exceeded." What does the limit say about that day?
 2. A friend says: "The mean is below the limit, so nothing in the world can happen." What is wrong here?
 3. What would have to change in the picture before the office that sets the limits gets worried?
 :::

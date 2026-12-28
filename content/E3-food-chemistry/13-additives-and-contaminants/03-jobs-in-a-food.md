@@ -57,7 +57,7 @@ Sugar and three sweeteners, drawn to one scale. Sucralose is the sugar with thre
 
 These molecules do not look alike, and all of them are sweet. The taste is made in the receptor on the tongue (@sec:nos-five), and more than one key turns this lock. The sweetness of aspartame was found by accident. In 1965 a chemist, James Schlatter, was looking for a medicine, and he licked his finger to pick up a sheet of paper [@wikipediaaspartame2026]. Today this would be a serious mistake in any laboratory, and it was not a good idea then.
 
-What does the word "200 times sweeter" mean? It means that 1 g of it makes as much water as sweet as 200 g of sugar do. So a drink needs very little.
+What does the word "200 times sweeter" mean? It means that 1 g of it makes as much water as sweet as 200 g of sugar do. So a drink needs only a little.
 
 ::: figure fig:enm-sweet-mass {fig=e3-13-sweetness-against-mass width=1}
 The mass that is as sweet as 10 g of sugar. Each step on the scale is a factor of ten. Computed from the factors of the food office of the United States [@fdasweeteners2025]; where it gives a range, the line shows it.
