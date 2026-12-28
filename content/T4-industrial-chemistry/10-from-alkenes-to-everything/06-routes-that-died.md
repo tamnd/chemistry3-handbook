@@ -19,7 +19,7 @@ Let us walk along @fig:ole-routes-that-died.
 - *Vinyl acetate*, the unit of white glue, was once made mainly from acetylene. Now most of it comes from ethene, acetic acid and oxygen, with palladium. About one third still comes the old way [@wikipediavinylacetate2026].
 - *Vinyl chloride from acetylene, with mercury.* In the United States and in Europe the ethene way has taken its place [@wikipediavinylchloride2026]. In China it is still the main way.
 
-One thing strikes the eye. In four of the six lines the new way starts from *ethene*. When the crackers of Chapter 9 made ethene cheap, acetylene lost its place. It was made from coal [@doeethylene2000], and it is so dangerous to store and to send that a plant had to stand beside its source [@wikipediavinylchloride2026]. A raw material died, and its whole family of processes with it.
+One thing strikes the eye. In three of the six lines the old way starts from *acetylene* and the new one from *ethene*. When the crackers of Chapter 9 made ethene cheap, acetylene lost its place. It was made from coal [@doeethylene2000], and it is so dangerous to store and to send that a plant had to stand beside its source [@wikipediavinylchloride2026]. A raw material died, and its whole family of processes with it.
 
 ## Three reasons {#sec:ole-three-reasons}
 

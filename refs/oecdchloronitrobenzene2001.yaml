@@ -1,0 +1,11 @@
+key: oecdchloronitrobenzene2001
+type: report
+title: "1-Chloro-2-nitrobenzene (CAS 88-73-3)"
+publisher: "OECD, Screening Information Dataset"
+year: 2001
+url: "https://hpvchemicals.oecd.org/ui/handler.axd?id=6a9b7d07-e045-48bc-a7d7-24c775ff0709"
+accessed: 2026-12-28
+open: true
+note: "Report for a meeting in November 2001. Read in parts: the lines on degradation."
+uses:
+  T3/08: "8.2 percent in 14 days."

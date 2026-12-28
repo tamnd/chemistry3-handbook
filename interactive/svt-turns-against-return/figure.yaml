@@ -1,0 +1,45 @@
+# T3, chapter 4. One kilogram of solvent, of which the share r comes back each time, works 1/(1 - r) times in all. A batch takes 100 kg, and
+# what does not come back is bought. The still picture is figs/T3/t3-04-svt-turns-against-return.py.
+inputs:
+  - key: back
+    label: {en: "Share that comes back, percent", vi: "Phần quay lại, phần trăm"}
+    min: 50
+    max: 99
+    step: 1
+    start: 90
+readout:
+  - key: turns
+    label: {en: "Turns of one kilogram", vi: "Số vòng của một kilôgam"}
+    digits: 1
+  - key: bought
+    label: {en: "Bought for each batch of 100 kg", vi: "Mua thêm cho mỗi mẻ 100 kg"}
+    unit: "kg"
+    digits: 0
+  - key: left
+    label: {en: "Still in the loop after ten turns", vi: "Còn trong vòng sau mười lượt"}
+    unit: "%"
+    digits: 1
+say:
+  low:
+    en: "Ten points more give a few turns at most. But they take ten kilograms off each purchase."
+    vi: "Thêm mười điểm thì chỉ được thêm vài vòng. Nhưng lượng phải mua vẫn giảm mười kilôgam."
+  middle:
+    en: "Now the curve begins to rise. Each point back is worth more turns than the one before."
+    vi: "Đường cong bắt đầu đi lên. Mỗi điểm quay lại đáng nhiều vòng hơn điểm trước."
+  high:
+    en: "The steep end. From 98 to 99 looks like one point, and it halves the purchase."
+    vi: "Đoạn dốc. Từ 98 lên 99 trông như một điểm, nhưng lượng phải mua giảm một nửa."
+# From Python: the sum of the powers of r, term by term, against 1/(1 - r).
+checks:
+  - in: {back: 50}
+    out: {turns: 2.0000000000, bought: 50.00000000, left: 0.0976562500, say: low}
+  - in: {back: 79}
+    out: {turns: 4.7619047619, bought: 21.00000000, left: 9.4682760826, say: low}
+  - in: {back: 80}
+    out: {turns: 5.0000000000, bought: 20.00000000, left: 10.7374182400, say: middle}
+  - in: {back: 90}
+    out: {turns: 10.0000000000, bought: 10.00000000, left: 34.8678440100, say: middle}
+  - in: {back: 95}
+    out: {turns: 20.0000000000, bought: 5.00000000, left: 59.8736939238, say: high}
+  - in: {back: 99}
+    out: {turns: 100.0000000000, bought: 1.00000000, left: 90.4382075009, say: high}

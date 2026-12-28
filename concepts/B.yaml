@@ -950,7 +950,7 @@
     vi: enzyme giới hạn
   forms:
     en: [restriction enzymes]
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/01-scissors-that-read
   prerequisites: [double-helix, enzyme]
 - id: dna-ligase
   term:
@@ -958,13 +958,13 @@
     vi: DNA ligase
   forms:
     en: [DNA ligases]
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/02-ends-that-meet
   prerequisites: [double-helix, enzyme]
 - id: recombinant-dna
   term:
     en: recombinant DNA
     vi: DNA tái tổ hợp
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/03-a-text-from-two-places
   prerequisites: [restriction-enzyme, dna-ligase]
 - id: polymerase-chain-reaction
   term:

@@ -1,0 +1,15 @@
+key: crea1978
+type: article
+authors: ["Roberto Crea", "Adam Kraszewski", "Tadaaki Hirose", "Keiichi Itakura"]
+title: "Chemical synthesis of genes for human insulin"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "75"
+number: "12"
+year: 1978
+pages: "5765-5769"
+doi: 10.1073/pnas.75.12.5765
+accessed: 2026-12-28
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/11: "Two short genes from 29 pieces, written from the order of the amino acids."

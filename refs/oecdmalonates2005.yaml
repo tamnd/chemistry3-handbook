@@ -1,0 +1,11 @@
+key: oecdmalonates2005
+type: report
+title: "Malonic acid diesters"
+publisher: "OECD, Screening Information Dataset"
+year: 2005
+url: "https://hpvchemicals.oecd.org/ui/handler.axd?id=3a1e8ac2-7862-4b86-8376-ca6c61817b0e"
+accessed: 2026-12-28
+open: true
+note: "Report for a meeting in April 2005. The table with the flasks is on page 62. Read in parts: the lines on degradation."
+uses:
+  T3/08: "Diethyl malonate day by day: 90 to 94 percent after 7 days, 98 to 99 after 28."

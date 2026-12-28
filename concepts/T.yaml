@@ -736,13 +736,13 @@
     vi: tham số Hansen
   forms:
     en: [Hansen parameter]
-  home: T3/04-solvents
+  home: T3/04-solvents/02-a-map-of-liquids
   prerequisites: []
 - id: solvent-recovery
   term:
     en: solvent recovery
     vi: thu hồi dung môi
-  home: T3/04-solvents
+  home: T3/04-solvents/03-again-and-again
   prerequisites: [recycle, e-factor]
 - id: solvent-guide
   term:
@@ -750,7 +750,7 @@
     vi: hướng dẫn chọn dung môi
   forms:
     en: [solvent selection guides, solvent guide, solvent guides]
-  home: T3/04-solvents
+  home: T3/04-solvents/04-the-traffic-light
   prerequisites: [hazard]
 - id: stoichiometric-reagent
   term:
@@ -772,7 +772,7 @@
   term:
     en: energy for one kilogram of product
     vi: năng lượng cho một kilôgam sản phẩm
-  home: T3/06-energy
+  home: T3/06-energy/01-where-the-energy-goes
   prerequisites: [e-factor]
 - id: biomass-feedstock
   term:
@@ -808,7 +808,7 @@
   term:
     en: design for degradation
     vi: thiết kế để phân huỷ
-  home: T3/08-designed-to-disappear
+  home: T3/08-designed-to-disappear/01-foam-on-a-river
   prerequisites: [persistence, half-life]
 - id: ready-biodegradability
   term:
@@ -816,7 +816,7 @@
     vi: khả năng phân huỷ sinh học nhanh
   forms:
     en: [readily biodegradable]
-  home: T3/08-designed-to-disappear
+  home: T3/08-designed-to-disappear/02-twenty-eight-days
   prerequisites: [design-for-degradation]
 - id: structural-alert
   term:
@@ -1162,19 +1162,19 @@
   term:
     en: C1 chemistry
     vi: hoá học C1
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/01-one-carbon-at-a-time
   prerequisites: [synthesis-gas]
 - id: methanol-synthesis
   term:
     en: methanol synthesis
     vi: tổng hợp methanol
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/02-methanol
   prerequisites: [synthesis-gas, synthesis-loop]
 - id: carbonylation
   term:
     en: carbonylation
     vi: carbonyl hoá
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/04-two-carbons-meet
   prerequisites: [methanol-synthesis, eighteen-electron-rule]
 - id: industrial-cluster
   term:
