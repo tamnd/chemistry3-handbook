@@ -1,0 +1,49 @@
+# I3, chapter 3. The band of six carbon monoxide on one metal against the charge. The still picture is figs/I3/i3-03-line.py, i3-03-slide-the-charge.
+# The bands are those of data/I3/carbonyl-bands. By hand: line = 1981.8 + 115.2 x charge, share = band^2 / 2143^2.
+inputs:
+  - key: charge
+    label: {en: "Charge of the complex", vi: "Điện tích của phức chất"}
+    min: -2
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: band
+    label: {en: "Measured band", vi: "Dải đo được"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: line
+    label: {en: "Band of the line", vi: "Dải theo đường thẳng"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: share
+    label: {en: "Stiffness, as a share of the free molecule", vi: "Độ cứng, so với phân tử tự do"}
+    unit: ""
+    digits: 2
+say:
+  soft:
+    en: "Titanium with two extra electrons shares a lot. The bond to carbon is strong, and the bond to oxygen has lost a third of its stiffness."
+    vi: "Titanium với hai electron thừa chia sẻ rất nhiều. Liên kết với carbon mạnh, còn liên kết với oxygen mất một phần ba độ cứng."
+  minus:
+    en: "Vanadium with one extra electron. The cloud with the star still holds much, and the band is low."
+    vi: "Vanadium với một electron thừa. Đám mây có dấu sao vẫn giữ nhiều electron, và dải nằm thấp."
+  middle:
+    en: "Chromium without a charge. The metal shares some of its electrons, and the spring is softer than in the free molecule."
+    vi: "Chromium không mang điện. Kim loại chia sẻ một phần electron, và lò xo mềm hơn so với phân tử tự do."
+  plus:
+    en: "Manganese holds its electrons more tightly. Less goes into the cloud with the star, and the band is near the free molecule."
+    vi: "Manganese giữ electron chặt hơn. Ít electron đi vào đám mây có dấu sao hơn, và dải nằm gần phân tử tự do."
+  stiff:
+    en: "Iron with 2+ shares little, and its charge pulls at carbon monoxide. The spring is stiffer than in the free molecule."
+    vi: "Sắt với điện tích 2+ chia sẻ ít, và điện tích của nó kéo carbon monoxide. Lò xo cứng hơn so với phân tử tự do."
+checks:
+  - in: {charge: -2}
+    out: {band: 1747, line: 1751.4, share: 0.664571125341, say: soft}
+  - in: {charge: -1}
+    out: {band: 1860, line: 1866.6, share: 0.753323553511, say: minus}
+  - in: {charge: 0}
+    out: {band: 2000, line: 1981.8, share: 0.870994974577, say: middle}
+  - in: {charge: 1}
+    out: {band: 2098, line: 2097.0, share: 0.958443741019, say: plus}
+  - in: {charge: 2}
+    out: {band: 2204, line: 2212.2, share: 1.057739781106, say: stiff}

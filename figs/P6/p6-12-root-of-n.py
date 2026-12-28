@@ -12,7 +12,7 @@ from chb.figlib import figure
         "Seven computed points lie on the line of the root. A dashed line far above shows chains pulled straight.")
 def f(c):
     page(c, FULL, 2.8)
-    at = logs(c, (1.5, 1.35, 9.6, 6.1), 1, 4, 0, 3, "number of links $N$", "distance of the ends, in $b$", xnames=["10", "100", "1000", "10,000"])
+    at = logs(c, (1.5, 1.35, 9.6, 6.1), 1, 4, 0, 3, "number of links $N$", "distance of the ends, in $b$", xnames=["10", "100", "1000", "$10^4$"])
     c.segment(at(10, 10**0.5), at(1e4, 100), color=FACTOR, width=2.0)
     c.segment(at(10, 10), at(1000, 1000), color=GREY, width=1.2, dash="dashed")
     rnd = np.random.default_rng(12)

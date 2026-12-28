@@ -2141,13 +2141,13 @@
     vi: đơn lớp
   forms:
     en: [monolayers]
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/01-spoon-and-pond
   prerequisites: [surface-tension]
 - id: film-pressure
   term:
     en: film pressure
     vi: áp suất màng
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/02-a-trough-in-a-kitchen
   prerequisites: [monolayer]
 - id: surface-excess
   term:
@@ -2155,13 +2155,13 @@
     vi: lượng dư bề mặt
   forms:
     en: [surface excesses]
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/04-how-crowded-is-the-surface
   prerequisites: [surface-tension, chemical-potential]
 - id: marangoni-flow
   term:
     en: Marangoni flow
     vi: dòng Marangoni
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/06-pulled-by-a-difference
   prerequisites: [surface-tension, viscosity]
 - id: adsorption
   term:
@@ -2245,7 +2245,7 @@
     vi: vi mao quản
   forms:
     en: [micropores]
-  home: P8/07-holes
+  home: P8/07-holes/01-three-sizes
   prerequisites: [adsorption]
 - id: mesopore
   term:
@@ -2253,19 +2253,19 @@
     vi: mao quản trung bình
   forms:
     en: [mesopores]
-  home: P8/07-holes
+  home: P8/07-holes/01-three-sizes
   prerequisites: [adsorption]
 - id: capillary-condensation
   term:
     en: capillary condensation
     vi: ngưng tụ mao quản
-  home: P8/07-holes
+  home: P8/07-holes/03-liquid-before-its-time
   prerequisites: [kelvin-equation, mesopore]
 - id: adsorption-hysteresis
   term:
     en: adsorption hysteresis
     vi: trễ hấp phụ
-  home: P8/07-holes
+  home: P8/07-holes/04-late-to-leave
   prerequisites: [capillary-condensation]
 - id: pore-size-distribution
   term:
@@ -2273,13 +2273,13 @@
     vi: phân bố kích thước mao quản
   forms:
     en: [pore size distributions]
-  home: P8/07-holes
+  home: P8/07-holes/05-a-census-of-holes
   prerequisites: [capillary-condensation]
 - id: mercury-porosimetry
   term:
     en: mercury porosimetry
     vi: phép đo mao quản bằng thuỷ ngân
-  home: P8/07-holes
+  home: P8/07-holes/06-mercury-pushed-in
   prerequisites: [laplace-pressure, pore-size-distribution]
 - id: micelle
   term:
@@ -2315,7 +2315,7 @@
   term:
     en: self-assembly
     vi: sự tự sắp xếp
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/01-three-shapes-from-one-number
   prerequisites: [micelle, gibbs-energy]
 - id: wormlike-micelle
   term:
@@ -2323,7 +2323,7 @@
     vi: mixen dạng sợi
   forms:
     en: [wormlike micelles]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/02-worms
   prerequisites: [micelle, self-assembly]
 - id: lyotropic-liquid-crystal
   term:
@@ -2331,7 +2331,7 @@
     vi: tinh thể lỏng lyotropic
   forms:
     en: [lyotropic liquid crystals]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/03-crystals-that-flow
   prerequisites: [self-assembly]
 - id: vesicle
   term:
@@ -2339,13 +2339,13 @@
     vi: túi lipid
   forms:
     en: [vesicles]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/04-sheets-close
   prerequisites: [self-assembly]
 - id: bending-energy
   term:
     en: bending energy
     vi: năng lượng uốn
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/04-sheets-close
   prerequisites: [vesicle]
 - id: microemulsion
   term:
@@ -2353,7 +2353,7 @@
     vi: vi nhũ tương
   forms:
     en: [microemulsions]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/05-clear-and-for-ever
   prerequisites: [micelle, interfacial-tension]
 - id: colloid
   term:

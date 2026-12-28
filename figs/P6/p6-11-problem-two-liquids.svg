@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.07pt" height="176.47pt" viewBox="0 0 332.07 176.47">
 <!-- figure p6-11-problem-two-liquids from figs/P6/p6-11-problem-two-liquids.py, function fig; fig:rdf-problem-two-liquids -->
-<metadata id="m3-figure">{"name": "p6-11-problem-two-liquids", "source": "figs/P6/p6-11-problem-two-liquids.py", "function": "fig", "labels": ["fig:rdf-problem-two-liquids"], "sha256": "701340ded9b31250f872a4267223301c497279b333f8084ff1c1651a00dbfb31", "kind": "graph", "alt": "Two curves against the distance from 0.2 to 1.2 nanometres. Curve A, solid, has a first peak of 2.9, a valley of 0.6 and a second hill of 1.26. Curve B, dashed, has a first peak of 2.3 at nearly the same distance, and its later hills are weaker."}</metadata>
+<metadata id="m3-figure">{"name": "p6-11-problem-two-liquids", "source": "figs/P6/p6-11-problem-two-liquids.py", "function": "fig", "labels": ["fig:rdf-problem-two-liquids"], "sha256": "1169b2e8c0f55cc92b4c96c6e6e1b473dd8d567238b4c984d87fbb7f9c93ce21", "kind": "graph", "alt": "Two curves against the distance from 0.2 to 1.2 nanometres. Curve A, solid, has a first peak of 2.9, a valley of 0.6 and a second hill of 1.26. Curve B, dashed, has a first peak of 2.1 at nearly the same distance, and its later hills are weaker."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

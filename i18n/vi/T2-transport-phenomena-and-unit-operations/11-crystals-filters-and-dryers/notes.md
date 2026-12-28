@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T2-transport-phenomena-and-unit-operations/11-crystals-filters-and-dryers/notes.md
-source_hash: 41fe889b
+source_hash: d63f7267
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Có sách viết phương trình bánh lọc với khối lượng bánh trên m
 
 ## Chương này dẫn đến đâu
 
-Máy sấy và bánh lọc là hai cỗ máy cuối cùng của tập này. Chương 12 viết các phép cân bằng nhỏ của mọi chương thành một phương trình, và ở đó, ranh giới trong một tầng hạt quay lại. Tập P8 hỏi vì sao một tinh thể lại ra đời được. Tập F2 có bộ lọc và tinh thể của phòng thí nghiệm, với cả đôi tay trong hình. Tập T1 có các nồi cô đặc và không khí ẩm.
+Chương 12 có hai cỗ máy cuối cùng của tập này: tấm màng, và tầng hạt bắt chất khí. Ở đó, ranh giới trong một tầng hạt quay lại, và bạn tính được cái giá thấp nhất của mọi cách tách. Tập P8 hỏi vì sao một tinh thể lại ra đời được. Tập F2 có bộ lọc và tinh thể của phòng thí nghiệm, với cả đôi tay trong hình. Tập T1 có các nồi cô đặc và không khí ẩm.
 
 ## Các sách khác
 
@@ -46,4 +46,4 @@ Một cuốn sách về các quá trình đơn vị dành cho mỗi mục của 
 2. Một người bạn sấy trái cây trong lò ở nhiệt độ cao "cho nhanh". Bạn sẽ cho người ấy xem hai hình nào của chương này?
 3. Nhà máy giao cho cỗ máy đắt nhất phần việc nhỏ nhất. Trong đời sống, còn ở đâu thì thứ tự ấy là khôn ngoan?
 
-Và một việc để cho người khác xem. Hãy bày @lab:scd-wet-sand ra cùng với khung an toàn của nó, ở một nơi mà không trẻ nhỏ và không con vật nào với tới. Hãy để mỗi người vẽ lời đoán của mình cho cả đường cong trước lần đọc đầu tiên.
+Và một trò để cả lớp cùng làm. Hãy bày @lab:scd-wet-sand ra cùng với khung an toàn của nó, ở một nơi mà không trẻ nhỏ và không con vật nào với tới. Hãy để mỗi người vẽ lời đoán của mình cho cả đường cong trước lần đọc đầu tiên.

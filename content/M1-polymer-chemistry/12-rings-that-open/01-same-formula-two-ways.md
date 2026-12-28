@@ -20,7 +20,7 @@ The repeat units of nylon 6 and nylon 6,6. Each arrow goes over one link, from i
 *Solution.* Nylon 6 has five CH₂ groups, one C=O and one NH. This is C₆H₁₁NO, with 113.16 g/mol. Nylon 6,6 has the half of the diamine, ${-}\ce{NH-(CH2)6-NH}{-}$, and the half of the diacid, ${-}\ce{CO-(CH2)4-CO}{-}$. This is C₁₂H₂₂N₂O₂, with 226.32 g/mol. The second formula is exactly two times the first one.
 
 The unit of nylon 6,6 has two links, so two molecules of water left, 36.03 g for each mole of units. The monomers had $226.32 + 36.03 = 262.35$ g. The water is
-$$ \frac{36.03}{262.35} = 0.137, $$
+$$ \frac{\qty{36.03}{}}{\qty{262.35}{}} = \qty{0.137}{}, $$
 nearly 14 percent of all that went into the vessel. Caprolactam has the formula C₆H₁₁NO as well. From the ring to the unit nothing leaves.
 
 *Check.* Count the atoms in @fig:rop-nylons. Two units of nylon 6 and one unit of nylon 6,6 have 12 carbon atoms, 22 hydrogen atoms, 2 nitrogen and 2 oxygen atoms each.

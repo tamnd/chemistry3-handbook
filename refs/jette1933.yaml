@@ -12,3 +12,4 @@ open: false
 note: Only the entries 1011163 to 1011169 of the Crystallography Open Database were read, with the composition and the cell edge of seven samples. Six of them are short of iron, from 0.911 to 0.944 iron for one oxygen. The seventh is an FeO without holes. For M2/10 also the measured densities in the same entries, and the abstract of the paper, which gives the range from 76.08 to 76.72 percent iron.
 uses:
   M2/10: "The edges and densities of six crystals of wüstite, and their share of iron by mass."
+  M2/14: "The edge of iron oxide without holes, from the line through seven samples, for the milestone page."

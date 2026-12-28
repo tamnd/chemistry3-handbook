@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.67pt" height="201.3pt" viewBox="0 0 363.67 201.3">
 <!-- figure t2-11-error-straight-line from figs/T2/t2-11-error-straight-line.py, function views; fig:scd-error-straight-line -->
-<metadata id="m3-figure">{"name": "t2-11-error-straight-line", "source": "figs/T2/t2-11-error-straight-line.py", "function": "views", "labels": ["fig:scd-error-straight-line"], "sha256": "eab5cecc080db50918f6fc90d3d38195d3bc68b0c24d4d6a1da36274cb6ae07f", "kind": "graph", "sidecar": "c7e102315cd20391dd2e925390871c01909bad35de16416adb5767107bb5b2c7", "alt": "A line falls straight from 20 grams and has 10 grams left at 10 hours. A dashed line goes on straight to zero at 20 hours. The real curve bends at 12 hours and still holds 3 grams of water at 20 hours."}</metadata>
+<metadata id="m3-figure">{"name": "t2-11-error-straight-line", "source": "figs/T2/t2-11-error-straight-line.py", "function": "views", "labels": ["fig:scd-error-straight-line"], "sha256": "eab5cecc080db50918f6fc90d3d38195d3bc68b0c24d4d6a1da36274cb6ae07f", "kind": "graph", "sidecar": "00f2d1794d96aaabcfea3037ec11fdfa3b15781df8a27cbacee1e2d08e3e9ea9", "alt": "A line falls straight from 20 grams and has 10 grams left at 10 hours. A dashed line goes on straight to zero at 20 hours. The real curve bends at 12 hours and still holds 3 grams of water at 20 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

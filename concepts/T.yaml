@@ -1286,13 +1286,13 @@
   term:
     en: steady-state multiplicity
     vi: đa trạng thái dừng
-  home: T6/05-two-steady-states
+  home: T6/05-two-steady-states/01-two-days
   prerequisites: [steady-state, stirred-tank-reactor, adiabatic-line]
 - id: ignition-and-extinction
   term:
     en: ignition and extinction
     vi: bắt cháy và tắt
-  home: T6/05-two-steady-states
+  home: T6/05-two-steady-states/04-lighting-and-going-out
   prerequisites: [steady-state-multiplicity]
 - id: thermal-runaway
   term:
@@ -1336,13 +1336,13 @@
   term:
     en: axial dispersion
     vi: phân tán dọc trục
-  home: T6/08-mixing-models
+  home: T6/08-mixing-models/03-a-tube-that-smears
   prerequisites: [residence-time-distribution, diffusion-coefficient]
 - id: segregated-flow
   term:
     en: segregated flow
     vi: dòng phân tách
-  home: T6/08-mixing-models
+  home: T6/08-mixing-models/01-small-bags
   prerequisites: [residence-time-distribution, batch-reactor]
 - id: effective-diffusivity
   term:
@@ -1382,7 +1382,7 @@
     vi: điểm nóng
   forms:
     en: [hot spots]
-  home: T6/11-packed-fluid-and-trickle-beds
+  home: T6/11-packed-fluid-and-trickle-beds/04-the-hill-in-the-tube
   prerequisites: [packed-bed, adiabatic-line]
 - id: trickle-bed
   term:
@@ -1390,7 +1390,7 @@
     vi: tầng chảy nhỏ giọt
   forms:
     en: [trickle beds]
-  home: T6/11-packed-fluid-and-trickle-beds
+  home: T6/11-packed-fluid-and-trickle-beds/05-liquid-that-trickles
   prerequisites: [packed-bed]
 - id: hatta-number
   term:

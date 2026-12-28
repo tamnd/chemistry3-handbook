@@ -1,0 +1,54 @@
+# T6, chapter 11. A model reaction in a cooled tube: dX/dt = k (1 - X) with k = 0.010 1/s at 350 K and 80 kJ/mol, dT/dt = 150 K times the rate minus
+# the cooling times (T - T of the wall). The feed has the temperature of the wall. No substance is meant. Still picture: figs/T6/t6-11-hill-of-heat.py.
+inputs:
+  - key: wall
+    label: {en: "Temperature of the wall, K", vi: "Nhiệt độ thành ống, K"}
+    min: 335
+    max: 350
+    step: 1
+    start: 340
+  - key: cool
+    label: {en: "Strength of the cooling, 1/s", vi: "Độ mạnh của việc làm mát, 1/s"}
+    min: 0.1
+    max: 0.24
+    step: 0.01
+    start: 0.12
+readout:
+  - key: hill
+    label: {en: "Height of the hill", vi: "Độ cao của ngọn đồi nhiệt"}
+    unit: "K"
+    digits: 1
+  - key: second
+    label: {en: "Place of its top", vi: "Vị trí của đỉnh"}
+    unit: "s"
+    digits: 1
+  - key: done
+    label: {en: "Conversion after 100 s", vi: "Độ chuyển hóa sau 100 s"}
+    unit: "%"
+    digits: 0
+say:
+  low:
+    en: "A low hill. The wall takes the heat about as fast as it is made."
+    vi: "Đồi thấp. Thành ống lấy nhiệt đi gần như nhanh bằng lúc nhiệt sinh ra."
+  edge:
+    en: "One kelvin at the wall is now several kelvin at the top. A careful engineer stays below this."
+    vi: "Lúc này một kelvin ở thành ống thành nhiều kelvin ở đỉnh. Kỹ sư cẩn thận sẽ ở dưới mức này."
+  high:
+    en: "A steep hill near the inlet. In a real bed it would harm the grains that stand there."
+    vi: "Ngọn đồi dốc đứng gần cửa vào. Trong lớp hạt thật, nó sẽ làm hỏng các hạt ở đó."
+# A second calculation: a method of the fifth order with 20000 steps.
+checks:
+  - in: {wall: 335, cool: 0.12}
+    out: {hill: 4.71232028392, second: 36.13002828, done: 33.460031197, say: low}
+  - in: {wall: 340, cool: 0.12}
+    out: {hill: 8.73553802343, second: 34.50672231, done: 52.8479718687, say: low}
+  - in: {wall: 345, cool: 0.12}
+    out: {hill: 22.8297249579, second: 34.33639631, done: 81.9700642098, say: edge}
+  - in: {wall: 347, cool: 0.12}
+    out: {hill: 55.9765230664, second: 30.01498268, done: 98.8656448168, say: high}
+  - in: {wall: 350, cool: 0.12}
+    out: {hill: 100.566950288, second: 17.93288488, done: 99.999977219, say: high}
+  - in: {wall: 350, cool: 0.24}
+    out: {hill: 10.0367128485, second: 16.75759679, done: 77.131883514, say: low}
+  - in: {wall: 345, cool: 0.1}
+    out: {hill: 70.6582359401, second: 32.45098491, done: 99.8399261318, say: high}

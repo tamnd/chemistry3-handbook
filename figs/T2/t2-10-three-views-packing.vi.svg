@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t2-10-three-views-packing from figs/T2/t2-10-three-views-packing.py, function views; fig:abx-three-views-packing -->
-<metadata id="m3-figure">{"name": "t2-10-three-views-packing", "source": "figs/T2/t2-10-three-views-packing.py", "function": "views", "labels": ["fig:abx-three-views-packing"], "sha256": "676e9269d011034ec613fa2d08f5718125b0afda8901e16a14f92ed5d50956d5", "kind": "three-views", "sidecar": "2ad992b89a206ee8fffac2c2d7030df4bbeaa8585e11223b6369b13a13d56eca", "alt": "Three pictures side by side. Wet rings in a heap; a wall of a ring with a thin film of water and gas beside it, where molecules cross into the water; and a graph of the share in the gas and of the share that would agree with the water, against the height."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-three-views-packing", "source": "figs/T2/t2-10-three-views-packing.py", "function": "views", "labels": ["fig:abx-three-views-packing"], "sha256": "676e9269d011034ec613fa2d08f5718125b0afda8901e16a14f92ed5d50956d5", "kind": "three-views", "sidecar": "939ab1f0e5717ad5ea53ca92d98fcbd4237f74ca28077cdaabd5bc60ef256fc1", "alt": "Three pictures side by side. Wet rings in a heap; a wall of a ring with a thin film of water and gas beside it, where molecules cross into the water; and a graph of the share in the gas and of the share that would agree with the water, against the height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

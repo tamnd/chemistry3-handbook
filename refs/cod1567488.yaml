@@ -1,0 +1,11 @@
+key: cod1567488
+type: web
+title: "Crystallography Open Database, entry 1567488: calcium titanate, CaTiO3, at 296 K"
+publisher: "Crystallography Open Database"
+year: 2005
+url: "https://www.crystallography.net/cod/1567488.html"
+accessed: 2026-12-28
+open: true
+note: "From R. Ali and M. Yashima, Journal of Solid State Chemistry 178, 2005, pages 2867 to 2872. The cell is 537.89, 543.61 and 763.88 pm with four formula units, and the angles are right."
+uses:
+  M2/13: "The leaned frame: the twelve distances from calcium, the links of 155.6 and 156.0 degrees and the density, computed from the record."

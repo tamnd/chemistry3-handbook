@@ -221,8 +221,8 @@ About 2.6 and 0.4 pm; 598.2 pm, so 1.8 of the 2.6 pm; potassium is squeezed; see
 
 ::: solution exr:fex-wrong-mean
 1. About 2.6 pm at a share of 0.5, and 0.4 pm for potassium with rubidium.
-2. $\sqrt[3]{(564.0^3 + 628.8^3)/2} = 598.2$ pm. The straight line gives 596.4 pm. So 1.8 of the 2.6 pm are explained, and 0.9 pm are left.
-3. Half of 599.0 is 299.5 pm. In $\ce{NaCl}$ the distance is 282.0 pm and in $\ce{KCl}$ it is 314.4 pm. Potassium is squeezed by 15 pm, and sodium has 17 pm too much. In truth the chloride ions will shift a little from the middle, towards sodium.
+2. $\sqrt[3]{(564.0^3 + 628.8^3)/2} = 598.2$ pm. The straight line gives 596.4 pm. So 1.8 of the 2.6 pm are explained, and 0.8 pm are left.
+3. Half of 599.0 is 299.5 pm. In $\ce{NaCl}$ the distance is 282.0 pm and in $\ce{KCl}$ it is 314.4 pm. Potassium is squeezed by 14.9 pm, and sodium has 17.5 pm too much. In truth the chloride ions will shift a little from the middle, towards sodium.
 4. The curve is steep where ions are pushed together and flat where they are pulled apart. To squeeze potassium costs more than to stretch the bonds of sodium by as much. So the lowest energy lies at a somewhat larger edge than the mean. This is our reasoning, and we give no number for it.
 5. The two edges differ by 29 pm and not by 65. For a small difference any smooth curve is nearly a straight line.
 :::

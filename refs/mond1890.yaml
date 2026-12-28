@@ -1,0 +1,13 @@
+key: mond1890
+type: article
+authors: [Ludwig Mond, Carl Langer, Friedrich Quincke]
+title: "Action of carbon monoxide on nickel"
+journal: "Journal of the Chemical Society, Transactions"
+year: 1890
+volume: "57"
+pages: "749-753"
+doi: 10.1039/CT8905700749
+open: false
+note: "Only the entry of the paper at CrossRef was read. What the chapter tells of it comes from open pages that name it."
+uses:
+  I3/03: "The paper that told of the first molecule made of a metal and carbon monoxide."

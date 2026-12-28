@@ -1,0 +1,37 @@
+title: Packed, Fluid and Trickle Beds
+budget: 42
+concepts: [hot-spot, trickle-bed]
+figures:
+  - t6-11-opening-still-and-flying
+  - t6-11-three-views-bed
+  - t6-11-check-third-size
+  - t6-11-the-dilemma-of-size
+  - t6-11-rings-and-wheels
+  - t6-11-grains-in-a-tube
+  - t6-11-streams-in-a-bed
+  - t6-11-check-which-column
+  - t6-11-cape-town-pulse
+  - t6-11-cape-town-fit
+  - t6-11-lift
+  - t6-11-even-temperature
+  - t6-11-bubbles-in-sand
+  - t6-11-seconds-and-years
+  - t6-11-two-vessels-one-circle
+  - t6-11-check-lose-by-flying
+  - t6-11-cooled-tube
+  - t6-11-hill-of-heat
+  - t6-11-thin-and-thick
+  - t6-11-methane-tube
+  - t6-11-check-where-is-the-hill
+  - t6-11-trickle
+  - t6-11-wet-and-dry
+  - t6-11-family-at-one-scale
+  - t6-11-four-beds-one-table
+  - t6-11-lab-three-beds
+  - t6-11-lab-column-curve
+  - t6-11-error-smallest-grain
+  - t6-11-problem-old-bed
+  - t6-11-summary-lie-fly-trickle
+sims: []
+data: [T6/packed-rock-columns]
+sources: [argyle2015, cherkaev2019, cherkaevdata2019, pappagallo2025, percivale2026, wikipediafcc2026, wikipediafluidizedreactor2026, wikipediatricklebed2026]

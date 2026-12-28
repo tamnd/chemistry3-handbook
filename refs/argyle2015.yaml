@@ -1,0 +1,16 @@
+key: argyle2015
+type: article
+authors: [Morris D. Argyle, Calvin H. Bartholomew]
+title: "Heterogeneous Catalyst Deactivation and Regeneration: A Review"
+journal: Catalysts
+year: 2015
+volume: 5
+issue: 1
+pages: 145-269
+doi: 10.3390/catal5010145
+url: https://www.mdpi.com/2073-4344/5/1/145
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read in parts: the table of typical lives of catalysts and the places on crushing and on wear. For ammonia synthesis the table and the text give different years."
+uses:
+  T6/11: "How long catalysts live, from seconds to more than ten years, and what crushes and wears grains."

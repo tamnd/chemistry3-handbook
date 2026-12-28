@@ -19,7 +19,7 @@ Có bốn quan niệm làm cho bộ lọc và máy sấy khó hơn mức phải 
 :::
 
 ::: figure fig:scd-error-drying-is-heating {fig=t2-11-error-drying-is-heating width=1}
-Lát khoai 5 mm. Nhiệt độ vỏ và lượng nước của nó theo thời gian, đo được [@boutelba2018]. Nhiệt độ leo lên khi nước đi.
+Lát khoai 5 mm. Nhiệt độ mặt ngoài và lượng nước của nó theo thời gian, đo được [@boutelba2018]. Nhiệt độ leo lên khi nước đi.
 :::
 
 ::: misconception mis:scd-one-speed (Khô với một tốc độ duy nhất)
@@ -49,7 +49,7 @@ Lời dự báo theo đường thẳng và đường cong, cho chỗ cát trong 
 ::: misconception mis:scd-fast-cooling (Nguội nhanh thì tinh thể to)
 **Quan niệm.** Nguội càng nhanh thì càng có nhiều tinh thể, nên tinh thể to ra.
 
-**Sai ở đâu.** Khối lượng do độ tan đặt ra, chứ không do sự vội vàng. Vội vàng làm cho *nhiều tinh thể ra đời hơn*, và cũng khối lượng ấy phải chia cho nhiều tinh thể hơn (@sec:scd-slow-at-first). Đông miệng ăn thì phần mỗi người nhỏ.
+**Sai ở đâu.** Khối lượng do độ tan đặt ra, chứ không do sự vội vàng. Vội vàng làm cho *nhiều tinh thể ra đời hơn*, và vẫn khối lượng ấy mà phải chia cho nhiều tinh thể hơn (@sec:scd-slow-at-first). Đông miệng ăn thì phần mỗi người nhỏ.
 
 **Một phép thử.** Tập A1 có tinh thể của một cái cốc vội vàng và một cái cốc kiên nhẫn (@sec:grv-seeds). Cốc nào có tinh thể to hơn?
 :::

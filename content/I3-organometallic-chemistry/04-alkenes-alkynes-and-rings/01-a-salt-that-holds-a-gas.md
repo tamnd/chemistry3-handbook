@@ -79,7 +79,7 @@ Nine bonds from platinum to chlorine, sorted. The bonds in the bridge fall into 
 *Look again.* The six do not lie evenly. There are three near 232.6 and three near 236.8 pm, and the record gives each bond an error of 0.4 or 0.5 pm. The gap is about ten times as large as that. What is different? The three long ones stand *across from the ethene*. The three shorter ones stand across from a chloride.
 :::
 
-So a neighbour can be felt through the metal, on the other side of the square. The same is seen in Zeise's salt. The chloride across from the ethene is 234 pm from the platinum, and the other two are near 230 pm [@wikipediazeisesalt2026]. Remember the word *across*. In Chapter 6 it gets a name and a scale.
+So a neighbour can be felt through the metal, on the other side of the square. The same is seen in Zeise's salt. The chloride across from the ethene is 234 pm from the platinum, and the other two are near 230 pm [@wikipediazeisesalt2026]. Remember the word *across*. In I7, the volume on mechanisms, it gets a name.
 
 ::: figure fig:hap-check-count {fig=i3-04-check-count-zeise width=1}
 For @chk:hap-count-zeise. A sheet with empty places for the count.

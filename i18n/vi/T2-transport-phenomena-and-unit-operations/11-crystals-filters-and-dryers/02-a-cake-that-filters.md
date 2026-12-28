@@ -36,13 +36,13 @@ $r_\mathrm{c}$ lớn bao nhiêu? Năm 2019, một nhóm ở Anh lọc hai thứ 
 ::: theorem thm:scd-filtration (Thời gian của một bánh lọc) {lean="none: một tích phân của một hàm bậc nhất"}
 Với độ chênh áp suất không đổi và $r_\mathrm{c}$ không đổi, thể tích dịch lọc $V$ cần thời gian
 $$ t = \frac{\eta\,r_\mathrm{c}\,c_\mathrm{s}}{2\,\Delta p}\left(\frac{V}{A}\right)^2 + \frac{\eta\,R_\mathrm{cl}}{\Delta p}\,\frac{V}{A} . $$ {#eq:scd-filtration}
-Khi bánh lọc cản nhiều hơn tấm vải rất xa thì thể tích gấp đôi cần thời gian gấp bốn.
+Khi bánh lọc cản mạnh hơn tấm vải rất nhiều thì thể tích gấp đôi cần thời gian gấp bốn.
 :::
 
 ::: proof
 Lật ngược @eq:scd-cake-rate để nó cho thời gian của một thể tích nhỏ:
 $$ \mathrm dt = \frac{\eta}{\Delta p}\left(r_\mathrm{c}\,c_\mathrm{s}\frac{V}{A} + R_\mathrm{cl}\right)\frac{\mathrm dV}{A} . $$
-Cái ngoặc tăng đều theo $V$. Vậy hãy lấy trung bình của giá trị lúc đầu và giá trị lúc cuối. Phần thứ nhất trong ngoặc có trung bình là $\tfrac12 r_\mathrm{c}c_\mathrm{s}V/A$, còn phần thứ hai giữ nguyên. Nhân với $V/A$.
+Biểu thức trong ngoặc tăng đều theo $V$. Vậy hãy lấy trung bình của giá trị lúc đầu và giá trị lúc cuối. Phần thứ nhất trong ngoặc có trung bình là $\tfrac12 r_\mathrm{c}c_\mathrm{s}V/A$, còn phần thứ hai giữ nguyên. Nhân với $V/A$.
 :::
 
 Bạn đã gặp bình phương này rồi, ở đồng hồ khuếch tán. Lí do ở đây cũng thế, và nói được trong một câu: cái gì đến trước thì đứng chắn lối những cái đến sau.
@@ -62,7 +62,7 @@ $$ \frac{\eta\,R_\mathrm{cl}}{\Delta p} = \qty{100}{s/m} . $$
 :::
 
 ::: figure fig:scd-time-goes-with-the-square {fig=t2-11-time-goes-with-the-square width=1}
-Thể tích theo thời gian trong @ex:scd-press. Đường cong oằn xuống như một người chạy đã mệt. Đường gạch là điều mà phút đầu tiên hứa hẹn.
+Thể tích theo thời gian trong @ex:scd-press. Đường cong oằn xuống như một người chạy đã mệt. Đường nét gạch là điều mà phút đầu tiên hứa hẹn.
 :::
 
 ## Hai hằng số từ một đường thẳng {#sec:scd-two-constants}
@@ -83,14 +83,14 @@ Bốn số đọc bịa ra của một bộ lọc nhỏ, và đường thẳng �
 | $t$, tính bằng s | 71 | 239 | 512 | 878 |
 | $t/V$, tính bằng s/L | 142 | 239 | 341 | 439 |
 
-*Đường thẳng.* Qua 1,5 L, giá trị của $t/V$ tăng 297 s/L. Vậy độ dốc là 198 s/L², và tại số không, đường thẳng đứng ở 43 s/L.
+*Đường thẳng.* Qua 1,5 L, giá trị của $t/V$ tăng 297 s/L. Vậy độ dốc là 198 s/L², và tại $V = 0$, đường thẳng ở mức 43 s/L.
 
 *Bánh lọc.* Tính theo đơn vị SI, độ dốc là $\qty{1.98e8}{s/m^6}$. Giải ra $r_\mathrm{c}$:
 $$ r_\mathrm{c} = \frac{2\,\Delta p\,A^2\times\text{độ dốc}}{\eta\,c_\mathrm{s}} = \frac{2\times\qty{5.0e4}{Pa}\times(\qty{0.010}{m^2})^2\times\qty{1.98e8}{s/m^6}}{\qty{1.0e-3}{Pa.s}\times\qty{20}{kg/m^3}} = \qty{9.9e10}{m/kg} . $$
 
 *Tấm vải.* Cũng như thế, $R_\mathrm{cl} = \qty{4.3e4}{s/m^3}\times\Delta p\,A/\eta = \qty{2.2e10}{1/m}$.
 
-*Nhìn lại.* Bánh lọc trong @ex:scd-press có $10^{11}$ m/kg, vậy đây là một bánh lọc bình thường. Con số của tấm vải thì yếu hơn. Nó treo vào số đọc đầu tiên, mà trong những giây đầu thì không ai đọc đồng hồ cho chuẩn được.
+*Nhìn lại.* Bánh lọc trong @ex:scd-press có $10^{11}$ m/kg, vậy đây là một bánh lọc bình thường. Con số của tấm vải thì yếu hơn. Nó phụ thuộc vào số đọc đầu tiên, mà trong những giây đầu thì không ai đọc đồng hồ cho chuẩn được.
 :::
 
 ## Thêm áp suất, và vì sao nó làm ta thất vọng {#sec:scd-pressure}
@@ -98,10 +98,10 @@ $$ r_\mathrm{c} = \frac{2\,\Delta p\,A^2\times\text{độ dốc}}{\eta\,c_\mathr
 Đẩy mạnh gấp đôi thì chất lỏng chảy nhanh gấp đôi. @eq:scd-cake-rate nói thế, và với những hạt tròn và cứng thì điều ấy gần đúng. Nhưng hạt mềm hoặc dẹt thì nhường. Chúng trượt lại gần nhau, lối đi giữa chúng hẹp lại, và $r_\mathrm{c}$ tăng theo áp suất.
 
 ::: figure fig:scd-cake-that-packs {fig=t2-11-cake-that-packs width=1}
-Tốc độ của một bánh lọc theo áp suất, cả hai so với khi có 20 kPa. Tính từ hai quy luật đo được của trở lực [@mahdi2019]. Đường gạch là một bánh lọc không nhường chút nào.
+Tốc độ của một bánh lọc theo áp suất, cả hai so với lúc ở 20 kPa. Tính từ hai quy luật đo được của trở lực [@mahdi2019]. Đường nét gạch là một bánh lọc không nhường chút nào.
 :::
 
-Với hai thứ bột của mình, nhóm ở Anh đã khớp $r_\mathrm{c} \propto \Delta p^{\,n}$ và được $n = 0{,}19$ cho calcium carbonate, $n = 0{,}47$ cho talc [@mahdi2019]. Đây là một công thức thực nghiệm, dùng được từ khoảng 10 đến 70 kPa. Khi ấy tốc độ đi theo $\Delta p^{\,1-n}$. Áp suất gấp đôi làm tốc độ tăng $2^{0{,}81} = 1{,}75$ lần với chất thứ nhất, và chỉ $2^{0{,}53} = 1{,}44$ lần với chất thứ hai. Nếu $n = 1$ thì thêm áp suất chẳng được gì cả.
+Với hai thứ bột của mình, nhóm ở Anh đã khớp $r_\mathrm{c} \propto \Delta p^{\,n}$ và được $n = 0{,}19$ cho calcium carbonate, $n = 0{,}47$ cho talc [@mahdi2019]. Đây là một công thức thực nghiệm, dùng được từ khoảng 10 đến 70 kPa. Khi ấy tốc độ tỉ lệ với $\Delta p^{\,1-n}$. Áp suất gấp đôi làm tốc độ tăng $2^{0{,}81} = 1{,}75$ lần với chất thứ nhất, và chỉ $2^{0{,}53} = 1{,}44$ lần với chất thứ hai. Nếu $n = 1$ thì thêm áp suất chẳng được gì cả.
 
 Vì thế, câu hỏi hay hơn không phải là "đẩy mạnh hơn bằng cách nào?". Câu ấy là "giữ cho bánh lọc mỏng bằng cách nào?".
 
@@ -121,7 +121,7 @@ Một cái giỏ quay, nhìn từ trên. Thành giỏ bắt các tinh thể đi 
 
 Muốn giữ một vật trên vòng tròn của nó, thành thùng phải đẩy vật ấy vào phía trong, với $\omega^2 r$ cho mỗi kilôgam. Ở đây $\omega$ là góc quay trong mỗi giây, và $r$ là bán kính. Lồng của một máy giặt quay 1200 vòng mỗi phút có $\omega = 126$ 1/s. Với $r = 0{,}24$ m, ta được 3800 m/s², gấp 390 lần trọng lượng. Trong lồng ấy, mỗi giọt nước trên vải nặng bằng 390 giọt.
 
-Đây chính là cái thùng đã chấm dứt bốn mươi ngày của những cái nón đường. Trong nón, si-rô chảy ra nhờ trọng lượng của chính nó. Trong thùng quay, cũng si-rô ấy bị kéo mạnh gấp vài trăm lần, qua một bánh lọc chỉ dày bằng một bàn tay. Nhà máy đường lấy ra được những tinh thể chỉ còn khoảng 1 phần trăm nước [@epasugarcane1997].
+Đây chính là cái thùng đã chấm dứt bốn mươi ngày của những cái nón đường. Trong nón, si-rô chảy ra nhờ trọng lượng của chính nó. Trong thùng quay, chính si-rô ấy bị kéo mạnh gấp vài trăm lần, qua một bánh lọc chỉ dày bằng một bàn tay. Nhà máy đường lấy ra được những tinh thể chỉ còn khoảng 1 phần trăm nước [@epasugarcane1997].
 
 Nhưng hãy nhìn chỗ nước cuối cùng. Khi các lối rộng giữa những hạt đã cạn, vẫn còn một ít chất lỏng ở các góc, nơi hạt chạm hạt. Không áp suất nào đẩy được nó nữa, vì không khí cứ ùa qua những lối đã trống. Ở đây, cánh cửa thứ nhất khép lại.
 

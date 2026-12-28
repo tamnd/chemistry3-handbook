@@ -1,0 +1,11 @@
+key: cod9008568
+type: web
+title: "Crystallography Open Database, entry 9008568: grey tin"
+publisher: Crystallography Open Database
+year: 1963
+url: https://www.crystallography.net/cod/9008568.html
+accessed: 2026-12-28
+open: true
+note: "F d -3 m, a = 6.4912 Å. The entry takes it from R. W. G. Wyckoff, Crystal Structures 1, 1963. The file names no temperature. The file may be used if the paper is named."
+uses:
+  M2/14: "The cell of grey tin."
