@@ -18,7 +18,7 @@ Nitrogen dioxide, NO₂, is the brown one. The oxygen for it is what the net has
 *The order.* Three molecules of gas become two, so the entropy falls: $\Delta S^\circ = -146.5$ J/(K mol).
 
 *The turning temperature.*
-$$ T_1 = \frac{114{,}100}{146.5} = 779\ \text{K} = 506\ \text{°C} . $$
+$$ T_1 = \frac{\qty{114100}{}}{\qty{146.5}{}} = 779\ \text{K} = 506\ \text{°C} . $$
 Below it the products win, above it the raw materials.
 
 *Look back.* The net works at 900 °C. This is 400 K on the wrong side. So the plant cannot make NO₂ at once, even if it had the best catalyst of the world.
