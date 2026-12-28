@@ -624,7 +624,7 @@ what one round of the loop makes of a guess: kết quả của một vòng lặp
 
 number of ways: số cách
 number of molecules in level i: số phân tử ở mức i
-share of level i: tỉ phần của mức i
+share of level i: tỉ lệ của mức i
 energy of a level of one molecule: năng lượng của một mức của một phân tử
 number of states with one energy: số trạng thái có cùng năng lượng
 Boltzmann constant: hằng số Boltzmann
@@ -640,22 +640,22 @@ wave number of a vibration: số sóng của dao động
 energy of a pair of molecules: thế năng của một cặp phân tử
 number of molecules in one unit of volume: số phân tử trong một đơn vị thể tích
 standard deviation of a count: độ lệch chuẩn của một số đếm
-price of a pair of neighbours: năng lượng của một cặp lân cận
-mean mark of a grid: giá trị trung bình của các dấu trên lưới
+price of a pair of neighbours: cái giá của một cặp láng giềng
+mean mark of a grid: điểm trung bình của các ô trên lưới
 length of a link: chiều dài một mắt xích
 force on a chain: lực kéo chuỗi
 work on the sample: công thực hiện lên mẫu
 diameter of a hard ball: đường kính quả cầu cứng
 molar gas constant: hằng số khí
 lowest level for one mole: mức thấp nhất tính cho một mol
-share of level n: tỉ phần của mức n
+share of level n: tỉ lệ của mức n
 number of molecules in level n: số phân tử ở mức n
 speed of light: tốc độ ánh sáng
 standard deviation of the energy: độ lệch chuẩn của năng lượng
 sum over the states of one molecule for one unit of volume: tổng thống kê của một phân tử tính cho một đơn vị thể tích
 rate constant for one pair of molecules: hằng số tốc độ cho một cặp phân tử
-sum over the places of all atoms, for one atom: tổng trên các vị trí của mọi nguyên tử, tính cho một nguyên tử
-factor of a place less one: thừa số của một vị trí trừ đi một
+sum over the places of all atoms, for one atom: tổng theo các chỗ của mọi nguyên tử, tính cho một nguyên tử
+factor of a place less one: thừa số của một chỗ trừ một
 extra room of a pair: phần chỗ dôi ra của một cặp
 room that one ball closes to the centre of another: phần chỗ một quả cầu chặn tâm của quả cầu khác
 reach of a valley over the diameter: tầm với của thung lũng so với đường kính
@@ -665,8 +665,8 @@ volume of one mole: thể tích của một mol
 depth of the smooth pair curve: độ sâu của đường cong cặp trơn
 distance where the smooth pair curve is zero: khoảng cách mà đường cong cặp trơn bằng không
 distance of two centres: khoảng cách giữa hai tâm
-gap between a share and one half: độ lệch giữa một tỉ phần và một nửa
-traffic through one unit of area in one second: lưu lượng qua một đơn vị diện tích trong một giây
+gap between a share and one half: độ lệch của một tỉ lệ so với một nửa
+traffic through one unit of area in one second: dòng qua một đơn vị diện tích trong một giây
 # I2 Coordination Chemistry
 
 molar conductivity: độ dẫn điện mol
@@ -695,20 +695,20 @@ yield of one step: hiệu suất của một bước
 number of steps: số bước
 length of a bond: độ dài liên kết
 charge at one end of a dipole: điện tích ở một đầu lưỡng cực
-sum over the states of one molecule in the room of its gas at one bar, for one mole: tổng trên các trạng thái của một phân tử trong thể tích khí ở một bar, tính cho một mol
+sum over the states of one molecule in the room of its gas at one bar, for one mole: tổng theo các trạng thái của một phân tử trong thể tích khí ở một bar, tính cho một mol
 mean energy of one mole above its lowest level: năng lượng trung bình của một mol tính từ mức thấp nhất
-share of the molecules that have changed: tỉ phần phân tử đã biến đổi
+share of the molecules that have changed: phần phân tử đã biến đổi
 temperature of the one step of a crystal: nhiệt độ ứng với bậc duy nhất của tinh thể
 highest frequency of the count: tần số cao nhất trong phép đếm
-number of the tones up to a frequency: số dao động riêng tính đến một tần số
+number of the tones up to a frequency: số nốt tính đến một tần số
 mean speed of sound in a crystal: tốc độ âm trung bình trong tinh thể
 factor of the heat of the electrons: hệ số nhiệt dung của electron
 number of half waves along one edge: số nửa sóng dọc theo một cạnh
 heat capacity of one gram of the salt water: nhiệt dung của một gam nước muối
 heat capacity of one gram of the salt: nhiệt dung của một gam muối
-sum over the levels with even J: tổng trên các mức có J chẵn
-sum over the levels with odd J: tổng trên các mức có J lẻ
-share of the para molecules: tỉ phần phân tử para
+sum over the levels with even J: tổng theo các mức có J chẵn
+sum over the levels with odd J: tổng theo các mức có J lẻ
+share of the para molecules: phần phân tử para
 spin of a nucleus: spin của hạt nhân
 ways for each molecule of a crystal: số cách cho mỗi phân tử trong tinh thể
 
@@ -835,7 +835,7 @@ number of rings in a molecular graph: số vòng trong một đồ thị phân t
 pair distribution function: hàm phân bố cặp
 size of the change of a wave at an atom: độ lớn của sự đổi sóng tại một nguyên tử
 structure factor of a liquid: thừa số cấu trúc của chất lỏng
-number of neighbours up to the distance R: số phân tử lân cận trong khoảng cách R
+number of neighbours up to the distance R: số láng giềng cho đến khoảng cách R
 energy of all pairs of a liquid: năng lượng của mọi cặp trong chất lỏng
 potential of mean force: thế của lực trung bình
 
@@ -864,15 +864,15 @@ rate constant of the loss of all shapes together: hằng số tốc độ mất 
 
 # P6 Chapter 13
 
-price of a pair of neighbours in units of kT: giá của một cặp láng giềng tính theo kT
-temperature of the change of a grid: nhiệt độ chuyển của mạng
+price of a pair of neighbours in units of kT: cái giá của một cặp láng giềng tính theo kT
+temperature of the change of a grid: nhiệt độ của bước chuyển trên lưới
 factor of a full place: thừa số của một chỗ đầy
 bonus of a pair of full neighbours: phần thưởng của một cặp láng giềng đầy
 factor for the start of a wound piece: thừa số cho chỗ bắt đầu một đoạn xoắn
-factor for one more wound link: thừa số cho thêm một mắt xoắn
-links in a wound piece: số mắt trong một đoạn xoắn
-links of a thread that can wind up: số mắt của sợi có thể xoắn
-number of squares of a grid: số ô của mạng
+factor for one more wound link: thừa số cho thêm một mắt xích xoắn
+links in a wound piece: số mắt xích trong một đoạn xoắn
+links of a thread that can wind up: số mắt xích xoắn được của một sợi
+number of squares of a grid: số ô của lưới
 
 # M1 Polymer Chemistry
 
@@ -1161,8 +1161,39 @@ area that gives one tonne in each year: diện tích đất cho mỗi tấn sả
 exposure divided by its limit: tỉ số giữa mức phơi nhiễm và giới hạn
 share of the harmful substances that a test finds: tỉ lệ chất có hại mà phép thử tìm ra
 share of the harmless substances that a test clears: tỉ lệ chất không có hại mà phép thử loại ra đúng
-mass of a substance that leaves: khối lượng của một chất thoát ra
-factor of a substance for one kind of harm: hệ số của một chất đối với một loại tác hại
+share of harmful substances among all that are tested: tỉ lệ chất có hại trong tất cả các chất được thử
+mass of a gas that leaves for one functional unit: khối lượng khí thoát ra tính cho một đơn vị chức năng
+factor of a gas for one kind of harm: hệ số của một chất khí đối với một loại tác hại
+unfriendliness of a waste: mức gây hại của chất thải
+kilograms of work that one kilogram of solvent does: số kilôgam dung môi mà một kilôgam dung môi thay được
+share of the product in a solution by mass: tỉ lệ khối lượng của sản phẩm trong dung dịch
+moles of catalyst for one mole of the starting material: số mol xúc tác cho một mol chất đầu
+mass of catalyst for one kilogram of product: khối lượng xúc tác cho mỗi kilôgam sản phẩm
+share of what reacts that becomes the product: tỉ lệ chất đã phản ứng trở thành sản phẩm
+waste behind one kilogram of a catalyst: lượng chất thải khi làm ra một kilôgam xúc tác
+share of the carbon atoms that are young: tỉ lệ nguyên tử carbon trẻ
+best yield for one kilogram of raw material: lượng sản phẩm lớn nhất từ một kilôgam nguyên liệu
+harvest of an area in one year: sản lượng thu hoạch của một diện tích trong một năm
+share of sugar or starch in a harvest: tỉ lệ đường hoặc tinh bột trong sản lượng thu hoạch
+debt of carbon of an area: món nợ carbon của một diện tích
+carbon dioxide that an area saves in one year: lượng carbon dioxide mà một diện tích tiết kiệm trong một năm
+steady input into a store: lượng đưa vào đều đặn của một kho chứa
+rate constant of a substance that disappears: hằng số tốc độ của một chất đang mất đi
+burden that several products share: gánh nặng chung của nhiều sản phẩm
+distance of two liquids on the map, in its own unit: khoảng cách giữa hai chất lỏng trên bản đồ, tính bằng đơn vị riêng của bản đồ
+radius of the area around a plant: bán kính của vùng đất quanh một nhà máy
+share of the harmless substances that a quick test clears: tỉ lệ chất vô hại mà một phép thử nhanh loại ra đúng
+weight of a product in a rule of sharing: trọng số của một sản phẩm trong quy tắc phân bổ
+units of a second process that one unit of the first asks for: số đơn vị của quá trình thứ hai mà một đơn vị của quá trình thứ nhất cần
+share of the solvent that comes back on the newer road: tỉ lệ dung môi quay lại trên con đường mới hơn
+kilograms of steel that a table of flows asks for: số kilôgam thép mà một bảng dòng cần
+kilowatt-hours that one kilogram of steel asks for: số kilôoát giờ mà một kilôgam thép cần
+share of the heat that is used again: tỉ lệ nhiệt được dùng lại
+share of the days on which somebody forgets: tỉ lệ số ngày mà ai đó quên
+number of a step, of a gas or of a product: số thứ tự của một bước, một chất khí hoặc một sản phẩm
+waste of one step for each kilogram of its product: lượng chất thải của một bước cho mỗi kilôgam sản phẩm của bước đó
+waste of the last step for each kilogram of its product: lượng chất thải của bước cuối cho mỗi kilôgam sản phẩm của bước đó
+share of its work that a solvent keeps after one turn: tỉ lệ công việc mà dung môi còn làm được sau một vòng
 impact on the climate as a mass of carbon dioxide: tác động đến khí hậu tính bằng khối lượng carbon dioxide
 number of uses: số lần sử dụng
 break-even number of uses: số lần dùng hoà vốn
@@ -1211,6 +1242,11 @@ rate back: tốc độ phản ứng nghịch
 temperature of the highest rate: nhiệt độ cho tốc độ lớn nhất
 purged share: phần khí xả bỏ
 cell voltage: điện áp của bình điện phân
+share of the current that is used: phần dòng điện làm ra sản phẩm
+reserve: trữ lượng
+use in a year: lượng dùng trong một năm
+growth in a year: mức tăng trong một năm
+share of light sent back at one face: phần ánh sáng phản xạ ở một mặt
 contact time: thời gian lưu trong ống nóng
 propene to ethene ratio: tỉ số propen trên eten
 what a store holds: lượng chất trong kho
@@ -1230,7 +1266,6 @@ share of product in a mixture by mass: phần sản phẩm trong hỗn hợp the
 heat to dry one kilogram of product: nhiệt để sấy một kilôgam sản phẩm
 number of electrons for one molecule of product: số electron cho một phân tử sản phẩm
 voltage of a whole cell: điện áp của cả bình điện phân
-voltage at which current and reagent burn the same fuel: điện áp mà tại đó dòng điện và chất phản ứng đốt cùng lượng nhiên liệu
 share of a current that does the job: phần dòng điện làm được việc
 best depth of a vessel for light: độ sâu tốt nhất của bình chiếu sáng
 energy of fuel behind one mole of electrons from a reagent: năng lượng nhiên liệu đứng sau một mol electron của chất phản ứng
@@ -1378,3 +1413,102 @@ surface between gas and liquid for each volume of the vessel: diện tích tiế
 Hatta number: số Hatta
 activity of a catalyst: hoạt độ của xúc tác
 dilution rate: tốc độ pha loãng
+distance of two charges: khoảng cách giữa hai điện tích trong nước
+Debye length: độ dài Debye
+angle between two directions of a thread: góc giữa hai hướng của một sợi
+binding constant of the right partner: hằng số liên kết của phân tử đúng
+binding constant of a wrong partner: hằng số liên kết của phân tử sai
+rate constant at a second temperature: hằng số tốc độ ở nhiệt độ thứ hai
+chance that a new cell has a change: xác suất một tế bào mới mang một thay đổi
+how many times faster a wrong partner falls off: số lần phân tử sai rời ra nhanh hơn phân tử đúng
+chance that a word is a stop word: xác suất một bộ ba là bộ ba kết thúc
+radius of a circle of the strand: bán kính một vòng của sợi
+rate constant at a first temperature: hằng số tốc độ ở nhiệt độ thứ nhất
+chance that a chain ends at a letter: xác suất một chuỗi dừng lại ở một chữ
+
+# I3 Organometallic Chemistry
+
+stiffness of a carbon-oxygen bond: độ cứng của liên kết carbon oxygen
+cone angle, or the angle between two neighbours: góc nón, hoặc góc giữa hai phối tử
+wavenumber of a band: số sóng của một dải hấp thụ
+# M3 Materials Chemistry
+
+mechanical stress: ứng suất
+mechanical strain: biến dạng tương đối
+distance of neighbouring planes in a crystal: khoảng cách giữa hai mặt phẳng kề nhau trong tinh thể
+edge of the cell that stands upright: cạnh đứng của ô mạng
+angle between the beam and the planes: góc giữa chùm tia và mặt phẳng
+width of a line at half of its height: độ rộng của vạch ở nửa chiều cao
+size of one crystal: kích thước của một tinh thể
+smallest distance that can be told apart: khoảng cách nhỏ nhất còn phân biệt được
+half the angle of the cone that a lens takes in: nửa góc của chùm nón mà thấu kính nhận
+momentum of an electron: động lượng của electron
+first number of a set of planes: chỉ số thứ nhất của họ mặt phẳng
+second number of a set of planes: chỉ số thứ hai của họ mặt phẳng
+third number of a set of planes: chỉ số thứ ba của họ mặt phẳng
+stress intensity at a crack: cường độ ứng suất tại vết nứt
+energy for each area of a crack: năng lượng tính cho mỗi đơn vị diện tích vết nứt
+length of a crack: chiều dài vết nứt
+index of a rod that must be stiff in a pull: chỉ số hiệu năng của thanh chịu kéo cần cứng vững
+index of a pole that must be stiff when it is bent: chỉ số hiệu năng của cột chịu uốn cần cứng vững
+index of a plate that must be stiff when it is bent: chỉ số hiệu năng của tấm chịu uốn cần cứng vững
+index of a pole that must be strong when it is bent: chỉ số hiệu năng của cột chịu uốn cần bền
+length of a part: chiều dài của chi tiết
+radius of a part or of a notch: bán kính của chi tiết hoặc của đầu vết khía
+stiffness of a part: độ cứng vững của chi tiết
+second moment of area: mômen quán tính của tiết diện
+free electrons for each volume: số electron tự do trong một đơn vị thể tích
+electron holes for each volume: số lỗ trống trong một đơn vị thể tích
+width of the empty zone at a junction: bề rộng vùng nghèo của lớp tiếp giáp
+capacitance: điện dung
+electric field in a solid: cường độ điện trường trong chất rắn
+strain for each electric field: biến dạng tính cho mỗi đơn vị điện trường
+magnetic field strength: cường độ từ trường
+saturation magnetization: độ từ hoá bão hoà
+remanence: cảm ứng từ dư
+share of light that is thrown back: phần ánh sáng bị phản xạ
+share of light that goes through: phần ánh sáng truyền qua
+linear thermal expansion: hệ số nở dài
+Seebeck coefficient: hệ số Seebeck
+share of the volume that is fibre: phần thể tích là sợi
+share of the volume that is pore: phần thể tích là lỗ xốp
+shear stress at a face between two materials: ứng suất tiếp tại mặt phân cách hai vật liệu
+modulus of the fibre: môđun của sợi
+modulus of the matrix of a composite: môđun của vật liệu nền
+strength of the fibre: độ bền của sợi
+number of loads until a bar breaks: số lần tải cho tới khi gãy
+swing of the stress in one load: biên độ dao động của ứng suất trong một lần tải
+temperature divided by the melting temperature: nhiệt độ chia cho nhiệt độ nóng chảy
+melting temperature of a solid: nhiệt độ nóng chảy của chất rắn
+embodied energy of one kilogram: năng lượng hàm chứa của một kilôgam
+
+# P9 Photochemistry
+
+photons that arrive in each second for each volume: số photon chiếu tới trong mỗi giây tính cho mỗi đơn vị thể tích
+photons absorbed in each second by each volume: số photon bị hấp thụ trong mỗi giây tính cho mỗi đơn vị thể tích
+lifetime of an excited state: thời gian sống của trạng thái kích thích
+rate constant of the glow: hằng số tốc độ của sự phát quang
+rate constant of the loss without light: hằng số tốc độ của sự chuyển nội
+rate constant of the change of spin: hằng số tốc độ của sự chuyển giữa các hệ
+rate constant of the afterglow: hằng số tốc độ của sự lân quang
+rate constant of a reaction of an excited molecule by itself: hằng số tốc độ của phản ứng riêng của phân tử kích thích
+sum of the rate constants of all ways that give no light: tổng các hằng số tốc độ của mọi con đường không phát sáng
+energy between the lowest levels of two states for one mole: năng lượng giữa hai mức thấp nhất của hai trạng thái, tính cho một mol
+size of the spin-orbit coupling as a wavenumber: độ lớn của tương tác spin-quỹ đạo, tính theo số sóng
+tries of a caught charge to leave its trap in each second: số lần điện tích bị bẫy thử thoát ra trong mỗi giây
+rate constant of quenching: hằng số tốc độ của sự dập tắt
+slope of a line of Stern and Volmer: độ dốc của đường thẳng Stern-Volmer
+equilibrium constant of a dark pair: hằng số cân bằng của cặp không phát sáng
+rate constant of the jump of energy: hằng số tốc độ của sự truyền năng lượng
+distance at which half of the energy jumps: khoảng cách mà tại đó một nửa năng lượng được truyền
+overlap of the glow of the giver with the absorption of the taker: độ chồng phủ giữa phổ phát xạ của chất cho và phổ hấp thụ của chất nhận
+factor of the directions of two molecules: thừa số định hướng của hai phân tử
+refractive index: chiết suất
+share of one form in a mixture: phần của một dạng trong hỗn hợp
+chance to stay on the same electronic character at a crossing: xác suất giữ nguyên đặc tính electron khi đi qua chỗ giao nhau
+half of the smallest distance of two surfaces: một nửa khoảng cách nhỏ nhất giữa hai mặt năng lượng
+speed of the nuclei at a crossing: tốc độ của các hạt nhân tại chỗ giao nhau
+slope of an energy surface: độ dốc của mặt năng lượng
+rate constant of a reaction with sunlight: hằng số tốc độ của phản ứng dưới ánh sáng mặt trời
+molecules of a gas above an area: số phân tử khí phía trên một đơn vị diện tích
+photons for each area, time and step of wavelength: số photon tính cho mỗi đơn vị diện tích, thời gian và bước sóng

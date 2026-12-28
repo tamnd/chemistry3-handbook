@@ -1,0 +1,11 @@
+key: cod1543060
+type: web
+title: "Crystallography Open Database, entry 1543060: dimethylzinc at 200 K"
+publisher: "Crystallography Open Database"
+year: 2011
+url: https://www.crystallography.net/cod/1543060.html
+accessed: 2026-12-28
+open: true
+note: "P 42/m n m, 200 K. From J. Bacsa and others, Angewandte Chemie International Edition 50, 2011, page 11685. Each carbon atom has two places. The file says that the data are in the public domain."
+uses:
+  I3/09: "The two bonds of 193.0 pm in a line, computed from the record."

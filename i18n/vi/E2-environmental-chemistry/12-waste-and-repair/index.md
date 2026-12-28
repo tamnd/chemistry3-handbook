@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:wst-opening {fig=e2-12-opening-behind-the-cleaner width=1}
-Khoảng sân sau một tiệm giặt khô, và mặt đất được cắt ra. Chỗ rò có từ năm 1970. Dấu hỏi chính là chương này. Nơi này là tự nghĩ ra. Hình vẽ, không theo tỉ lệ.
+Khoảng sân sau một tiệm giặt khô, và lòng đất nhìn theo mặt cắt. Chỗ rò có từ năm 1970. Dấu hỏi chính là chương này. Nơi này là tự nghĩ ra. Hình vẽ, không theo tỉ lệ.
 :::
 
 Năm 1970, có thứ gì đó chảy ra từ một cái ống sau tiệm giặt khô. Đó là một chất lỏng trong, dùng để lấy mỡ ra khỏi quần áo: tetrachloroethene. Không ai nhìn thấy nó được lâu, vì sân đã uống hết. Một năm sau, không còn ai nghĩ đến nó nữa.
@@ -16,7 +16,7 @@ Chất lỏng chìm xuống giữa các hạt cát cho đến khi gặp nước 
 
 Khoảng sân và các con số là chúng tôi tự nghĩ ra. Loại nơi như thế thì không: ở Hoa Kỳ, người ta đã tìm thấy tetrachloroethene tại 949 trong số 1854 nơi nằm trong danh sách quốc gia cần làm sạch, hoặc được đề nghị đưa vào danh sách ấy [@atsdrpcefaq]. Vậy đây là câu hỏi của chương. *Sau năm mươi năm, dung môi đang ở đâu, và có ai mang nó về được không?*
 
-Bây giờ hãy đi đến một nơi khác, bên bờ một con sông ở North Carolina. Năm 1996, người ta đào ở đó một cái hào dài 46 m, sâu bằng chiều cao một ngôi nhà, rồi đổ đầy hạt sắt vào [@wilkin2019]. Từ đó đến nay sắt vẫn đứng ở đấy. Không ai bơm, cũng không ai khuấy. Nước có dung môi chảy vào ở một phía. Nó đi ra ở phía kia, và phần lớn dung môi đã mất. Một bức tường cho mọi thứ đi qua thì làm sao giữ lại được điều gì?
+Bây giờ hãy đi đến một nơi khác, bên bờ một con sông ở North Carolina. Năm 1996, người ta đào ở đó một cái hào dài 46 m, sâu bằng chiều cao một ngôi nhà, rồi đổ đầy hạt sắt vào [@wilkin2019]. Từ đó đến nay sắt vẫn đứng ở đấy. Không ai bơm, cũng không ai khuấy. Nước có dung môi chảy vào ở một phía. Nó đi ra ở phía kia, và phần lớn dung môi đã mất. Một bức tường cho mọi thứ đi qua thì làm sao giữ lại được thứ gì?
 
 ::: figure fig:wst-look-here {fig=e2-12-look-here-first width=1}
 Hãy nhìn vào đây trước. Ba từ của chương này. *Nguồn*: thứ nằm trong đất và cứ tiếp tục tan. [[plume>|*Vệt ô nhiễm*]]: phần nước có mang một ít chất ấy. *Giếng*: nơi nước gặp con người. Việc sửa chữa nào cũng làm ở một trong ba chỗ này.

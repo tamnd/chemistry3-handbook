@@ -16,7 +16,7 @@ Entropy measures such freedom (P3, Chapter 5), and it can be measured. You cool 
 
 ::: example ex:cei-entropy-from-two-tables (The entropy of growth from two calorimeters)
 One mole of liquid styrene has the entropy 237.57 J/K at 25 °C [@nistmonomers2026]. One mole of units in solid polystyrene has 133.7 J/K [@gaur1982styrene, page 323]. So growth from the pure liquid to the solid has
-$$ \Delta S = 133.7 - 237.6 = \qty{-103.9}{}\ \text{J/(mol K)}. $$
+$$ \Delta S = \qty{133.7}{} - \qty{237.6}{} = \qty{-103.9}{}\ \text{J/(mol K)}. $$
 A review of 2024 uses $-104$ J/(mol K) for styrene [@lohmann2024]. The two agree. The monomer loses almost half of its entropy.
 :::
 
@@ -35,7 +35,7 @@ The liquids are from the WebBook [@nistmonomers2026], and the polymers from thre
 Heat and entropy of growth of four monomers, each drawn as a part of the value for styrene. The heats go from about a half to a little more than one. The entropies stay close together. Entropies measured; heats of the first three measured, and that of isoprene computed from its ceiling, 466 °C, and its entropy.
 :::
 
-The four molecules look different, and one of them has a benzene ring. Still, the four losses lie between 99 and 120. Why? Every free molecule has the same kinds of freedom to lose, whatever it looks like. It can move in three directions, and it can turn about three axes. That makes six. What happens *inside* the molecule changes much less when it joins. So the loss has much to do with the six and little to do with the groups.
+The four molecules look different, and two of them have a benzene ring. Still, the four losses lie between 99 and 120. Why? Every free molecule has the same kinds of freedom to lose, whatever it looks like. It can move in three directions, and it can turn about three axes. That makes six. What happens *inside* the molecule changes much less when it joins. So the loss has much to do with the six and little to do with the groups.
 
 ::: pitfall pit:cei-glass-at-zero (A glass keeps some disorder)
 The tables of the polymers start at 0 K with the value zero. For a perfect crystal this is right. Solid polystyrene is a glass, and a glass keeps some of its disorder even in the deepest cold. The true entropy of the polymer is therefore a little larger, and the true loss a little smaller, by a few J/(mol K). We have not added this, and neither do the tables.

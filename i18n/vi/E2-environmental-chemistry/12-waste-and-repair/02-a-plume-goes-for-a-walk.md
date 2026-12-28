@@ -26,7 +26,7 @@ Vì thế nó chậm. Cục Khảo sát Địa chất Hoa Kỳ gọi 1 foot mộ
 
 ::: law law:wst-water-speed (Nước ngầm đi nhanh đến đâu) {evidence=xp:wst-borden lean="none: một định luật thực nghiệm"}
 $$ v = \frac{K\,i}{\varepsilon} $$ {#eq:wst-water-speed}
-Ở đây $v$ là tốc độ của nước, $i$ là độ dốc của mặt nước ngầm (cứ đi một mét thì nó hạ xuống bao nhiêu mét), $\varepsilon$ là tỉ lệ chỗ trống dành cho các khe, còn $K$ là độ dẫn nước của đất, tính bằng m/s. Nó nói đất này cho nước đi qua dễ đến đâu.
+Ở đây $v$ là tốc độ của nước, $i$ là độ dốc của mặt nước ngầm (cứ đi một mét thì nó hạ xuống bao nhiêu mét), $\varepsilon$ là phần thể tích mà các khe chiếm, còn $K$ là độ dẫn nước của đất, tính bằng m/s. Nó nói đất này cho nước đi qua dễ đến đâu.
 :::
 
 Chữ $K$ hoa là một chữ không may, vì trông nó giống $K_\mathrm{d}$ mà chẳng liên quan gì. Trong chương này, $K$ không có chỉ số luôn là độ dẫn nước. Nó vào khoảng $10^{-3}$ m/s với cát thô, $10^{-4}$ với cát và $10^{-6}$ với đất bụi. Với sàn đất sét của bãi chôn lấp, quy định đòi $10^{-9}$. Có thể đo nó bằng cách bơm thử ở giếng, hoặc bằng một mẫu đất trong phòng thí nghiệm. Định luật đúng cho dòng chảy chậm và êm, mà nước ngầm thì gần như lúc nào cũng thế. Nó từ đâu ra, và quanh một cái giếng thì xảy ra điều gì, đó là chuyện của E6.
@@ -63,7 +63,7 @@ Năm 1982, một nhóm nghiên cứu cho 12 m³ nước có vài chất đã bi�
 
 Hãy giữ điều này cho mục sau.
 
-*Cái khó nằm ở nguồn.* Tetrachloroethene nặng hơn nước, 1,63 kg một lít, và một lít nước chỉ hoà tan được 150 mg [@gavaskar2000]. Vậy một chỗ rò lớn không nổi trên nước ngầm như xăng. Nó chìm vào nước, từng giọt một, cho đến khi gặp một lớp quá khít, ví dụ đất sét. Nó nằm đó và tan ra từ từ. 150 mg/L nghe thì ít. Nhưng giới hạn cho nước uống ở Hoa Kỳ là 0,005 mg/L [@epadrinking2026], tức là ít hơn 30 000 lần.
+*Cái khó nằm ở nguồn.* Tetrachloroethene nặng hơn nước, 1,63 kg một lít, và một lít nước chỉ hoà tan được 150 mg [@gavaskar2000]. Vậy một chỗ rò lớn không nổi trên nước ngầm như xăng. Nó chìm vào nước, từng giọt một, cho đến khi gặp một lớp quá kín, ví dụ đất sét. Nó nằm đó và tan ra từ từ. 150 mg/L nghe thì ít. Nhưng giới hạn cho nước uống ở Hoa Kỳ là 0,005 mg/L [@epadrinking2026], tức là ít hơn 30 000 lần.
 
 ::: check chk:wst-wells
 @fig:wst-check-plume cho thấy một nguồn, những đường nối các chỗ mặt nước ngầm cao bằng nhau, và ba cái giếng.

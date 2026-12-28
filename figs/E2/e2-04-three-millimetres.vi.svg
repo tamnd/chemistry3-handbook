@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure e2-04-three-millimetres from figs/E2/e2-04-pictures.py, function three; fig:ozn-three-mm -->
-<metadata id="m3-figure">{"name": "e2-04-three-millimetres", "source": "figs/E2/e2-04-pictures.py", "function": "three", "labels": ["fig:ozn-three-mm"], "sha256": "16e0fe5bb7506711f0460c9c736444a29a56113f83a735b08f0fc813b158204b", "kind": "drawing", "sidecar": "990d14cee3dd546032d5385887e3554ffd85473cafdc594634c7dd627ceaa321", "alt": "Three slabs on one ground, enlarged to the same scale. The first is 3.0 millimetres high: a mean column of ozone. The second is two coins on top of each other, 1.5 millimetres each. The third is 0.92 millimetres high: the hole of 1994."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-three-millimetres", "source": "figs/E2/e2-04-pictures.py", "function": "three", "labels": ["fig:ozn-three-mm"], "sha256": "16e0fe5bb7506711f0460c9c736444a29a56113f83a735b08f0fc813b158204b", "kind": "drawing", "sidecar": "433d566123d03fe18197d9fd673bc169f7dbbb5d6483f00ab4270b9500ae7147", "alt": "Three slabs on one ground, enlarged to the same scale. The first is 3.0 millimetres high: a mean column of ozone. The second is two coins on top of each other, 1.5 millimetres each. The third is 0.92 millimetres high: the hole of 1994."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

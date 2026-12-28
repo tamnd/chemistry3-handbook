@@ -1,0 +1,54 @@
+# I3, chapter 8. The observed constant of a step with a waiting intermediate, k1 [L] / (k-1/k2 + [L]), with k1 = 10e-4 per second.
+# The still picture is figs/I3/i3-08-rate.py.
+inputs:
+  - key: partner
+    label: {en: "Concentration of the partner L", vi: "Nồng độ của chất L"}
+    unit: "mol/L"
+    min: 0
+    max: 2
+    step: 0.01
+    start: 0.2
+  - key: half
+    label: {en: "Ratio of the way back to the way on, in mol/L", vi: "Tỉ số giữa đường về và đường đi tiếp, tính bằng mol/L"}
+    min: 0.02
+    max: 1
+    step: 0.01
+    start: 0.2
+readout:
+  - key: rate
+    label: {en: "Observed constant, in 0.0001 per second", vi: "Hằng số quan sát, tính bằng 0,0001 trên giây"}
+    digits: 2
+  - key: share
+    label: {en: "Share of the ceiling", vi: "Phần của mức trần"}
+    unit: "%"
+    digits: 0
+say:
+  little:
+    en: "Little partner. The intermediate goes back nearly each time, and twice the partner gives nearly twice the speed."
+    vi: "Ít chất L. Chất trung gian gần như lần nào cũng quay về, và gấp đôi chất L cho tốc độ gần gấp đôi."
+  between:
+    en: "Between the two ends. More partner helps, but less and less."
+    vi: "Ở giữa hai đầu. Thêm chất L có giúp, nhưng ngày càng ít."
+  ceiling:
+    en: "Under the ceiling. The partner waits for the first step, and more of it changes nearly nothing."
+    vi: "Sát mức trần. Chất L phải đợi bước đầu, và thêm nữa hầu như không đổi gì."
+# From the same formula in Python.
+checks:
+  - in: {partner: 0, half: 0.2}
+    out: {rate: 0, share: 0, say: little}
+  - in: {partner: 0.02, half: 0.2}
+    out: {rate: 0.909090909091, share: 9.09090909091, say: little}
+  - in: {partner: 0.2, half: 0.2}
+    out: {rate: 5, share: 50, say: between}
+  - in: {partner: 0.5, half: 0.2}
+    out: {rate: 7.14285714286, share: 71.4285714286, say: between}
+  - in: {partner: 2, half: 0.2}
+    out: {rate: 9.09090909091, share: 90.9090909091, say: ceiling}
+  - in: {partner: 1, half: 0.02}
+    out: {rate: 9.80392156863, share: 98.0392156863, say: ceiling}
+  - in: {partner: 0.1, half: 1}
+    out: {rate: 0.909090909091, share: 9.09090909091, say: little}
+  - in: {partner: 2, half: 1}
+    out: {rate: 6.66666666667, share: 66.6666666667, say: between}
+  - in: {partner: 0.07, half: 0.35}
+    out: {rate: 1.66666666667, share: 16.6666666667, say: between}

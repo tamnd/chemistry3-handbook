@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p8-01-drop-lets-go from figs/P8/p8-01-drop-lets-go.py, function lets_go; fig:dro-drop-lets-go -->
-<metadata id="m3-figure">{"name": "p8-01-drop-lets-go", "source": "figs/P8/p8-01-drop-lets-go.py", "function": "lets_go", "labels": ["fig:dro-drop-lets-go"], "sha256": "0152231bdd3f723b40e1f84f935f063d67f11b001a9f6c44298423d63b1ff576", "kind": "drawing", "alt": "Five tubes with water at the end. In the first a flat cap, in the second a half ball, in the third a long full drop. In the fourth the drop hangs from a thin neck. In the fifth a large drop falls, a small one follows, and a cap stays above."}</metadata>
+<metadata id="m3-figure">{"name": "p8-01-drop-lets-go", "source": "figs/P8/p8-01-drop-lets-go.py", "function": "lets_go", "labels": ["fig:dro-drop-lets-go"], "sha256": "6710871ca3ff037e935b49c401c5d174474bb8a62ae7d06db15c8b3628a0b527", "kind": "drawing", "alt": "Five tubes with water at the end. In the first a flat cap, in the second a half ball, in the third a long full drop. In the fourth the drop hangs from a thin neck. In the fifth a large drop falls, a small one follows, and a cap stays above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

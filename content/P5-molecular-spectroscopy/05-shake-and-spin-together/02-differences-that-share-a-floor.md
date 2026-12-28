@@ -28,7 +28,7 @@ R(0) stands at 2906.25 and P(2) at 2843.63 cm⁻¹ [@plyler1960]. How large is $
 A guess first. The teeth of the band stand about 20 apart, and this is $2\tilde B$. So the constant is near 10.
 
 The sum. Both lines end at $J$ = 1, so the factor is $4 \times 1.5 = 6$:
-$$ \tilde B_0 = \frac{2906.25 - 2843.63}{6} = \frac{62.62}{6} = 10.437\ \mathrm{cm^{-1}}. $$
+$$ \tilde B_0 = \frac{\qty{2906.25}{} - \qty{2843.63}{}}{6} = \frac{\qty{62.62}{}}{6} = \qty{10.437}{}\ \mathrm{cm^{-1}}. $$
 
 *What this means:* two lines are enough for the turning of the lower state, and you did not have to know where the middle is. The factor 6 is the height of the rung $J$ = 2, because $J(J+1)$ is 6 there and 0 on the ground. With all lines and the stretching the constant is 10.441.
 :::
@@ -53,7 +53,7 @@ R(1) stands at 2925.91 and P(1) at 2865.10 cm⁻¹ [@plyler1960]. How large is $
 A guess first. The bond is a little longer in the upper state. So the constant must be a little *smaller* than 10.437.
 
 The sum:
-$$ \tilde B_1 = \frac{2925.91 - 2865.10}{6} = \frac{60.81}{6} = 10.135\ \mathrm{cm^{-1}}. $$
+$$ \tilde B_1 = \frac{\qty{2925.91}{} - \qty{2865.10}{}}{6} = \frac{\qty{60.81}{}}{6} = \qty{10.135}{}\ \mathrm{cm^{-1}}. $$
 
 *What this means:* the constant is smaller by 3 percent. So the moment of inertia is larger by 3 percent, and the bond is longer by one and a half percent. You have just measured how much a bond grows when it shakes one step more.
 :::
@@ -81,7 +81,7 @@ $$ \tilde\nu_\mathrm{R}(J-1) - \tilde\nu_\mathrm{P}(J+1) = (4\tilde B_0 - 6\tild
 Divide by $4(J + \tfrac12)$, and you have a straight line again, this time against $(J+\tfrac12)^2$. Where it starts, you read $\tilde B_0$, less a tiny $\tfrac32\tilde D$ that is smaller than 0.001 cm⁻¹. From its slope, $-2\tilde D$, you read the stretching. The data lab does this with a pencil.
 
 All nineteen lines together give, by least squares,
-$$ \tilde B_0 = 10.441, \quad \tilde B_1 = 10.137, \quad \tilde D = 5.3\times 10^{-4}, \quad \tilde\nu_0 = 2885.98\ \mathrm{cm^{-1}}. $$
+$$ \tilde B_0 = \qty{10.441}{}, \quad \tilde B_1 = \qty{10.137}{}, \quad \tilde D = \qty{5.3e-4}{}, \quad \tilde\nu_0 = \qty{2885.98}{}\ \mathrm{cm^{-1}}. $$
 With these four numbers no line is wrong by more than 0.006 cm⁻¹. Four numbers instead of nineteen: that is what it means to understand a band.
 
 ::: check chk:hcl-which-pair

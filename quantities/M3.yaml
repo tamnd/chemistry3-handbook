@@ -1,0 +1,364 @@
+# M3 Materials Chemistry (quantities/README.md)
+#
+# M3 takes the cell, the band gap and the conductivity of M2, the density of M1 and the heat flow of T2 (docs/plan/volumes/M3.md, Section 1). A letter with one meaning in the whole volume has the home M3. A letter with a meaning in some chapters has its home in the chapter that explains it, with the others behind it. A performance index has a number, because each job has another index with another unit.
+
+- symbol: \sigma
+  name: mechanical stress
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M3
+- symbol: \varepsilon
+  name: mechanical strain
+  dim: 1
+  unit: 1
+  home: M3
+- symbol: E
+  name: Young's modulus
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M3
+- symbol: \sigma_\mathrm{y}
+  name: yield strength
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M3
+- symbol: \sigma_\mathrm{m}
+  name: tensile strength
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M3
+- symbol: a
+  name: edge of the cell
+  dim: L
+  unit: m
+  home: M3/03-how-to-look-inside
+  chapters: [M3/02-structure-at-six-scales, M3/07-materials-that-answer-to-a-field]
+- symbol: d
+  name: distance of neighbouring planes in a crystal
+  dim: L
+  unit: m
+  home: M3/03-how-to-look-inside
+- symbol: c
+  name: edge of the cell that stands upright
+  dim: L
+  unit: m
+  home: M3/03-how-to-look-inside
+- symbol: \theta
+  name: angle between the beam and the planes
+  dim: 1
+  unit: rad
+  home: M3/03-how-to-look-inside
+- symbol: \beta
+  name: width of a line at half of its height
+  dim: 1
+  unit: rad
+  home: M3/03-how-to-look-inside
+- symbol: L
+  name: size of one crystal
+  dim: L
+  unit: m
+  home: M3/03-how-to-look-inside
+- symbol: d_\mathrm{min}
+  name: smallest distance that can be told apart
+  dim: L
+  unit: m
+  home: M3/03-how-to-look-inside
+- symbol: \alpha
+  name: half the angle of the cone that a lens takes in
+  dim: 1
+  unit: rad
+  home: M3/03-how-to-look-inside
+- symbol: p
+  name: momentum of an electron
+  dim: M L T^-1
+  unit: kg m/s
+  home: M3/03-how-to-look-inside
+- symbol: Z
+  name: proton number
+  dim: 1
+  unit: 1
+  home: M3/03-how-to-look-inside
+- symbol: h
+  name: first number of a set of planes
+  dim: 1
+  unit: 1
+  home: M3/03-how-to-look-inside
+- symbol: k
+  name: second number of a set of planes
+  dim: 1
+  unit: 1
+  home: M3/03-how-to-look-inside
+- symbol: l
+  name: third number of a set of planes
+  dim: 1
+  unit: 1
+  home: M3/03-how-to-look-inside
+- symbol: K
+  name: stress intensity at a crack
+  dim: M L^-1/2 T^-2
+  unit: Pa m^1/2
+  home: M3/04-strong-stiff-and-tough
+  chapters: [M3/10-heat, M3/12-joining-unlike-things, M3/13-how-things-fail]
+- symbol: K_\mathrm{Ic}
+  name: fracture toughness
+  dim: M L^-1/2 T^-2
+  unit: Pa m^1/2
+  home: M3
+- symbol: G_\mathrm{c}
+  name: energy for each area of a crack
+  dim: M T^-2
+  unit: J/m^2
+  home: M3/04-strong-stiff-and-tough
+  chapters: [M3/12-joining-unlike-things, M3/13-how-things-fail]
+- symbol: a
+  name: length of a crack
+  dim: L
+  unit: m
+  home: M3/04-strong-stiff-and-tough
+  chapters: [M3/10-heat, M3/12-joining-unlike-things, M3/13-how-things-fail]
+- symbol: M_1
+  name: index of a rod that must be stiff in a pull
+  dim: L^2 T^-2
+  unit: m^2/s^2
+  home: M3/05-choosing-by-numbers
+  chapters: [M3/14-the-whole-life]
+- symbol: M_2
+  name: index of a pole that must be stiff when it is bent
+  dim: M^-1/2 L^5/2 T^-1
+  unit: Pa^1/2 m^3/kg
+  home: M3/05-choosing-by-numbers
+  chapters: [M3/14-the-whole-life]
+- symbol: M_3
+  name: index of a plate that must be stiff when it is bent
+  dim: M^-2/3 L^8/3 T^-2/3
+  unit: Pa^1/3 m^3/kg
+  home: M3/05-choosing-by-numbers
+  chapters: [M3/14-the-whole-life]
+- symbol: M_4
+  name: index of a pole that must be strong when it is bent
+  dim: M^-1/3 L^7/3 T^-4/3
+  unit: Pa^2/3 m^3/kg
+  home: M3/05-choosing-by-numbers
+  chapters: [M3/14-the-whole-life]
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: M3
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: M3
+- symbol: L
+  name: length of a part
+  dim: L
+  unit: m
+  home: M3
+- symbol: r
+  name: radius of a part or of a notch
+  dim: L
+  unit: m
+  home: M3
+- symbol: S
+  name: stiffness of a part
+  dim: M T^-2
+  unit: N/m
+  home: M3/05-choosing-by-numbers
+  chapters: [M3/10-heat, M3/12-joining-unlike-things, M3/14-the-whole-life]
+- symbol: I
+  name: second moment of area
+  dim: L^4
+  unit: m^4
+  home: M3/05-choosing-by-numbers
+  chapters: [M3/12-joining-unlike-things, M3/14-the-whole-life]
+- symbol: E_\mathrm{g}
+  name: band gap
+  dim: M L^2 T^-2
+  unit: J
+  home: M3
+- symbol: E_\mathrm{ph}
+  name: energy of one photon
+  dim: M L^2 T^-2
+  unit: J
+  home: M3
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: M3
+- symbol: U
+  name: voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: M3
+- symbol: n_\mathrm{e}
+  name: free electrons for each volume
+  dim: L^-3
+  unit: 1/m^3
+  home: M3/06-conductors-and-gaps
+  chapters: [M3/09-light-in-solids, M3/10-heat]
+- symbol: n_\mathrm{h}
+  name: electron holes for each volume
+  dim: L^-3
+  unit: 1/m^3
+  home: M3/06-conductors-and-gaps
+  chapters: [M3/09-light-in-solids, M3/10-heat]
+- symbol: w
+  name: width of the empty zone at a junction
+  dim: L
+  unit: m
+  home: M3/06-conductors-and-gaps
+- symbol: \varepsilon_\mathrm{r}
+  name: relative permittivity
+  dim: 1
+  unit: 1
+  home: M3
+- symbol: C
+  name: capacitance
+  dim: M^-1 L^-2 T^4 I^2
+  unit: F
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: P
+  name: electric polarization
+  dim: L^-2 T I
+  unit: C/m^2
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: \mathcal{E}
+  name: electric field in a solid
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: M3
+- symbol: d_{33}
+  name: strain for each electric field
+  dim: M^-1 L^-1 T^3 I
+  unit: m/V
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: H
+  name: magnetic field strength
+  dim: L^-1 I
+  unit: A/m
+  home: M3/08-magnets
+- symbol: B
+  name: magnetic flux density
+  dim: M T^-2 I^-1
+  unit: T
+  home: M3/08-magnets
+- symbol: M_\mathrm{s}
+  name: saturation magnetization
+  dim: L^-1 I
+  unit: A/m
+  home: M3/08-magnets
+- symbol: B_\mathrm{r}
+  name: remanence
+  dim: M T^-2 I^-1
+  unit: T
+  home: M3/08-magnets
+- symbol: H_\mathrm{c}
+  name: coercivity
+  dim: L^-1 I
+  unit: A/m
+  home: M3/08-magnets
+- symbol: n
+  name: refractive index
+  dim: 1
+  unit: 1
+  home: M3
+- symbol: R
+  name: share of light that is thrown back
+  dim: 1
+  unit: 1
+  home: M3/09-light-in-solids
+- symbol: T
+  name: share of light that goes through
+  dim: 1
+  unit: 1
+  home: M3/09-light-in-solids
+- symbol: \epsilon
+  name: emissivity
+  dim: 1
+  unit: 1
+  home: M3/09-light-in-solids
+  chapters: [M3/10-heat]
+- symbol: \lambda_\mathrm{th}
+  name: thermal conductivity
+  dim: M L T^-3 Θ^-1
+  unit: W/(m K)
+  home: M3
+- symbol: \alpha_\mathrm{L}
+  name: linear thermal expansion
+  dim: Θ^-1
+  unit: 1/K
+  home: M3
+- symbol: D_\mathrm{th}
+  name: thermal diffusivity
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: M3/10-heat
+  chapters: [M3/11-making-it]
+- symbol: \alpha_\mathrm{S}
+  name: Seebeck coefficient
+  dim: M L^2 T^-3 I^-1 Θ^-1
+  unit: V/K
+  home: M3/10-heat
+- symbol: V_\mathrm{f}
+  name: share of the volume that is fibre
+  dim: 1
+  unit: 1
+  home: M3/12-joining-unlike-things
+- symbol: p
+  name: share of the volume that is pore
+  dim: 1
+  unit: 1
+  home: M3/02-structure-at-six-scales
+  chapters: [M3/11-making-it]
+- symbol: \ell_\mathrm{c}
+  name: critical length of a fibre
+  dim: L
+  unit: m
+  home: M3/12-joining-unlike-things
+- symbol: \tau
+  name: shear stress at a face between two materials
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M3/12-joining-unlike-things
+- symbol: E_\mathrm{f}
+  name: modulus of the fibre
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M3/12-joining-unlike-things
+- symbol: E_\mathrm{m}
+  name: modulus of the matrix of a composite
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M3/12-joining-unlike-things
+- symbol: \sigma_\mathrm{f}
+  name: strength of the fibre
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M3/12-joining-unlike-things
+- symbol: N
+  name: number of loads until a bar breaks
+  dim: 1
+  unit: 1
+  home: M3/13-how-things-fail
+- symbol: \Delta\sigma
+  name: swing of the stress in one load
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M3/13-how-things-fail
+- symbol: T_\mathrm{h}
+  name: temperature divided by the melting temperature
+  dim: 1
+  unit: 1
+  home: M3/13-how-things-fail
+- symbol: T_\mathrm{m}
+  name: melting temperature of a solid
+  dim: Θ
+  unit: K
+  home: M3
+- symbol: H_\mathrm{m}
+  name: embodied energy of one kilogram
+  dim: L^2 T^-2
+  unit: J/kg
+  home: M3/14-the-whole-life

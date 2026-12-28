@@ -1,0 +1,41 @@
+# I3, chapter 7. Vaska's complex from the crystal of record 4123289 of the Crystallography Open Database, to turn. The still picture is
+# figs/I3/i3-07-squares.py, i3-07-vaska-in-space.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 30
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the line that stands upright on the square, degrees", vi: "Góc giữa hướng nhìn và đường thẳng đứng vuông góc với hình vuông, độ"}
+    unit: ""
+    digits: 0
+say:
+  above:
+    en: "Straight onto the square: four neighbours lie round the iridium, and nothing covers it."
+    vi: "Nhìn thẳng xuống hình vuông: bốn láng giềng nằm quanh iridium, và không có gì che nó."
+  edge:
+    en: "From the edge: the four neighbours are nearly in one line, and above and below the metal there is room."
+    vi: "Nhìn từ cạnh: bốn láng giềng gần như nằm trên một đường, còn phía trên và phía dưới kim loại là chỗ trống."
+  other:
+    en: "Turn until you look straight onto the square. Then look at it from the edge."
+    vi: "Hãy xoay đến khi bạn nhìn thẳng xuống hình vuông. Sau đó nhìn nó từ cạnh."
+# By hand: the square lies flat, so the line upright on it is y. A turn about y leaves it, and a tilt brings it toward the reader: the angle is 90 - |tilt|.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: edge}
+  - in: {turn: 30, tilt: 25}
+    out: {angle: 65, say: other}
+  - in: {turn: 30, tilt: 90}
+    out: {angle: 0, say: above}
+  - in: {turn: -120, tilt: -75}
+    out: {angle: 15, say: above}

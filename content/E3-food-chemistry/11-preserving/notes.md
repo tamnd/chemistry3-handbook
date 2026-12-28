@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-In 1795 the French army offered 12 000 francs for a new way to keep food. In the same year Nicolas Appert, a cook in Paris, began to try things out. He put food into glass vessels, closed them and heated them. In 1810 the state paid him the 12 000 francs, on condition that he made his method public. The food kept, and he did not know why, for nobody knew yet what microbes do [@wikipediaappert2026]. In 1864 Louis Pasteur looked for a way to keep wine from going sour. He found that a short time at 50 to 60 °C was enough, and he could also say what the heat had killed [@wikipediapasteurization2026]. So the practice came first, and the reason came about seventy years later.
+In 1795 the French army offered 12,000 francs for a new way to keep food. In the same year Nicolas Appert, a cook in Paris, began to try things out. He put food into glass vessels, closed them and heated them. In 1810 the state paid him the 12,000 francs, on condition that he made his method public. The food kept, and he did not know why, for nobody knew yet what microbes do [@wikipediaappert2026]. In 1864 Louis Pasteur looked for a way to keep wine from going sour. He found that a short time at 50 to 60 °C was enough, and he could also say what the heat had killed [@wikipediapasteurization2026]. So the practice came first, and the reason came about seventy years later.
 :::
 
 The word *hurdle* for food is much younger. Lothar Leistner and others used it in the second half of the last century, and he summed it up in a short paper in 2000 [@leistner2000].
@@ -24,7 +24,7 @@ What happens to the last cells? The straight line of @law:hur-survivors is an av
 
 ## Where it goes
 
-Chapter 12 is about microbes that are wanted, and about the acid that they make. Chapter 13 has the preservatives with their E numbers. Chapter 14 asks what is known about nitrite and people. The home of the chain that spoils fat is Chapter 7, and that of the water activity Chapter 1. P3 has the reactions of first order and the law of Arrhenius (@sec:fas-first-order), and B1 has the wall of the cell that lets the whole acid through.
+Chapter 12 is about microbes that are wanted, and about the acid that they make. Chapter 13 has the preservatives with their E numbers. Chapter 14 asks what is known about nitrite and people. The home of the chain that spoils fat is Chapter 7, and that of the water activity Chapter 1. P2 has the reactions of first order and the law of Arrhenius (@sec:fas-first-order), and B1 has the wall of the cell that lets the whole acid through.
 
 ## Other books
 

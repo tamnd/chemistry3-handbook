@@ -10,7 +10,7 @@ Two molecules on the left, two on the right: the room for each molecule drops ou
 
 ::: law law:keq-mass-factor (The part of the masses) {lean="none: a ratio of three thermal wavelengths in which all but the masses cancels"}
 When the number of molecules does not change, flying gives the factor $\prod_i m_i^{3\nu_i/2}$. For $\ce{H2 + D2 <=> 2 HD}$ this is
-$$ \left(\frac{m_\mathrm{HD}^2}{m_\mathrm{H_2}\,m_\mathrm{D_2}}\right)^{3/2} = \left(\frac{3.0219^2}{2.0157\times4.0282}\right)^{3/2} = 1.193. $$ {#eq:keq-mass-factor}
+$$ \left(\frac{m_\mathrm{HD}^2}{m_\mathrm{H_2}\,m_\mathrm{D_2}}\right)^{3/2} = \left(\frac{\qty{3.0219}{}^2}{\qty{2.0157}{}\times\qty{4.0282}{}}\right)^{3/2} = \qty{1.193}{}. $$ {#eq:keq-mass-factor}
 :::
 
 This helps $\ce{HD}$ a little. With whole numbers for the masses you see why: $3\times3$ is more than $2\times4$. Two equal masses have a larger product than two unequal ones with the same sum.
@@ -24,9 +24,9 @@ One well for three molecules. The lowest level of each stands above the bottom o
 :::
 
 $\ce{HD}$ lies between the other two. If it lay just in the middle, the floors would cancel. It lies a little higher than the middle:
-$$ 2\times1883.66 - 2170.27 - 1542.30 = \qty{54.75}{cm^{-1}}, $$
+$$ 2\times\qty{1883.66}{} - \qty{2170.27}{} - \qty{1542.30}{} = \qty{54.75}{cm^{-1}}, $$
 and this is $\Delta E_0 = \qty{655}{J/mol}$ (@fig:keq-floor-of-hd). At 298.15 K the price costs the factor
-$$ \mathrm{e}^{-655/(8.3145\times298.15)} = 0.768. $$ {#eq:keq-floor-hd}
+$$ \mathrm{e}^{-655/(\qty{8.3145}{}\times\qty{298.15}{})} = \qty{0.768}{}. $$ {#eq:keq-floor-hd}
 
 ::: figure fig:keq-floor-of-hd {fig=p6-07-floor-of-hd width=1}
 The step from floor to floor, drawn large. Two molecules of $\ce{HD}$ stand 54.8 cm⁻¹ higher than one $\ce{H2}$ and one $\ce{D2}$.
@@ -43,12 +43,12 @@ The terms of the three sums of turning at 298.15 K. The size of each bar is its 
 :::
 
 The sums are 4.988, 1.922 and 3.636. So turning gives
-$$ \frac{4.988^2}{1.922\times3.636} = 3.560. $$ {#eq:keq-turning}
+$$ \frac{\qty{4.988}{}^2}{\qty{1.922}{}\times\qty{3.636}{}} = \qty{3.560}{}. $$ {#eq:keq-turning}
 You may ask where the 4 of the cards is. It is here: each molecule with equal ends has only half of the turns, and there are two of them. With the short formulas the ratio would be $4\times0.889$, and the 0.889 comes from the masses at the ends of the bars.
 
 ::: example ex:keq-hd-parts (The four parts at 298.15 K)
 Shaking first, because it is short. The first step of $\ce{D2}$ is the lowest of the three, 4305 K. The sum is $1 + \mathrm{e}^{-4305/298.15}$, and this is 1 to six digits. For the other two it is the same with more zeros. So shaking gives 1.000. Now multiply:
-$$ K = 1.193\times3.560\times1.000\times0.768 = 3.26. $$
+$$ K = \qty{1.193}{}\times\qty{3.560}{}\times\qty{1.000}{}\times\qty{0.768}{} = \qty{3.26}{}. $$
 And the experiment? Near this temperature, at 296.8 K, 3.28 was measured (@fig:keq-old-points).
 
 *Look back.* Nothing in the 3.26 was fitted. The three masses come from a mass spectrometer, and the constants of the shaking and the turning come from light. The 3.28 comes from a gas mixture. This time it is a test: the two roads have no number in common.
@@ -109,7 +109,7 @@ At 2000 K mass and turning give 4.243, the floor gives 0.961, and shaking 0.978,
 
 ::: example ex:keq-short-formula-too-far (A short formula, taken too far)
 Somebody wants to save work. "In the heat the floor costs nothing, and for the turning I take $T/\theta_\mathrm{r}$." With $\theta_\mathrm{r}$ from @sec:stp-theta he finds
-$$ 1.193\times4\times\frac{85.35\times43.03}{64.26^2} = 4.24, $$
+$$ \qty{1.193}{}\times4\times\frac{\qty{85.35}{}\times\qty{43.03}{}}{\qty{64.26}{}^2} = \qty{4.24}{}, $$
 at each temperature, and he wonders why it is not 4. He forgot the shaking. "Hot" means $kT$ above *all* steps, also those of 5000 K. Then each sum of shaking is $T/\theta_\mathrm{v}$, and the three together give the missing 0.943. As long as the bonds sleep, the floor is there. When they wake up, their sums take its place.
 :::
 

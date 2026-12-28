@@ -1,0 +1,54 @@
+# P8, chapter 8. A model of a ball with sixty molecules, which turns, and which the reader can open from the front. Made with random
+# numbers by random_ball of figs/P8/_p8_ball.py, no measurement. The still picture is figs/P8/p8-08-real-ball.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+  - key: depth
+    label: {en: "Take away the heads nearer to you than, nm", vi: "Bỏ các đầu ở gần bạn hơn, nm"}
+    min: 0
+    max: 2.2
+    step: 0.1
+    start: 2.2
+readout:
+  - key: left
+    label: {en: "Molecules drawn", vi: "Số phân tử được vẽ"}
+    digits: 0
+  - key: near
+    label: {en: "Heads on your side of the middle", vi: "Số đầu ở nửa phía bạn"}
+    digits: 0
+say:
+  whole:
+    en: "The whole ball. Between the red heads you see yellow tails: the ball has a rough skin with gaps. Now take away the front."
+    vi: "Cả quả cầu. Giữa các đầu màu đỏ bạn thấy những đuôi màu vàng: vỏ quả cầu gồ ghề và có khe hở. Giờ hãy bỏ phần phía trước đi."
+  open:
+    en: "The front is off. The tails fill the inside in all directions, and none runs straight to the middle."
+    vi: "Phần phía trước đã bỏ. Các đuôi lấp đầy bên trong theo mọi hướng, và không đuôi nào đi thẳng vào giữa."
+# The counts are from the same numbers in Python.
+checks:
+  - in: {turn: 25, tilt: 20, depth: 2.2}
+    out: {left: 60, near: 31, say: whole}
+  - in: {turn: 25, tilt: 20, depth: 0.2}
+    out: {left: 35, near: 31, say: open}
+  - in: {turn: -90, tilt: 0, depth: 0}
+    out: {left: 31, near: 29, say: open}
+  - in: {turn: 180, tilt: 45, depth: 1}
+    out: {left: 45, near: 32, say: open}
+  - in: {turn: 0, tilt: 85, depth: 0.5}
+    out: {left: 39, near: 29, say: open}
+  - in: {turn: -135, tilt: -30, depth: 1.5}
+    out: {left: 52, near: 32, say: open}
+  - in: {turn: 60, tilt: -85, depth: 0}
+    out: {left: 30, near: 30, say: open}
+  - in: {turn: 5, tilt: 0, depth: 0.8}
+    out: {left: 41, near: 31, say: open}

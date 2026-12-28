@@ -1,0 +1,13 @@
+key: cherkaevdata2019
+type: dataset
+authors: [Alexey Cherkaev, Susan T. L. Harrison, Jochen Petersen]
+title: "Systematic study of liquid and solute flow in packed rock beds in the context of heap leaching: residence time distribution"
+publisher: University of Cape Town
+year: 2019
+doi: 10.25375/uct.7645043.v1
+url: https://zivahub.uct.ac.za/articles/dataset/Systematic_study_of_liquid_and_solute_flow_in_packed_rock_beds_in_the_context_of_heap_leaching_residence_time_distribution/7645043
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Four runs with two columns were taken from three files into data/T6/packed-rock-columns. The means, spreads and numbers of Peclet in this book are computed again from the readings, with the last reading of each run as the zero."
+uses:
+  T6/11: "Salt that is washed out of two columns of crushed rock, slow and fast."

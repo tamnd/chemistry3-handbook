@@ -146,7 +146,7 @@ title: Answers
 | slice | 0 | 1 | 2 | 3 | 4 | 5 |
 | :-- | --: | --: | --: | --: | --: | --: |
 | rate of the start | 1 | 0.600 | 0.456 | 0.373 | 0.317 | 0.277 |
-| rate of the end | 1 | 0.766 | 0.614 | 0.510 | 0.435 | 0.378 |
+| rate of the end | 1 | 0.766 | 0.615 | 0.510 | 0.435 | 0.378 |
 | true | 1 | 0.714 | 0.556 | 0.455 | 0.385 | 0.333 |
 
 *Particles.* The single slices change 40, 14, 8, 6 and 4 molecules. With first order the same slices would change 40, 24, 14, 9 and 5. Here a molecule must find a partner, and the partners get fewer too.

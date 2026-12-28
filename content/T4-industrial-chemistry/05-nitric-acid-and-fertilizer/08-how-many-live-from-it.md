@@ -31,7 +31,7 @@ You have read that nitrogen from works feeds nearly half of all people. Somebody
 3. By *B*, the same share of the harvest came from the bag. By *C*, take 85 percent of it. This is the share of people.
 4. How many people are this?
 
-**Now shake it.** Take 2021 only. Move *A* from 45 to 49.5 percent, a tenth up, and compute the people again. Put it back and move *B*: let the bag be a tenth worse than the other nitrogen. Put it back and move *C* a tenth down, to 76.5 percent. At last move all three, first so that the number of people becomes as small as it can, and then as large as it can.
+**Now shake it.** Take 2021 only. Move *A* from 45 to 49.5 percent, a tenth up, and compute the people again. Put it back and move *B*: let the nitrogen of the bag be used a tenth worse than *A* says, 40.5 percent of it in place of 45. Put it back and move *C* a tenth down, to 76.5 percent. At last move all three, first so that the number of people becomes as small as it can, and then as large as it can.
 
 **Look into the data.** The data set has the estimate of another group for each year. Compare it with your two numbers.
 :::

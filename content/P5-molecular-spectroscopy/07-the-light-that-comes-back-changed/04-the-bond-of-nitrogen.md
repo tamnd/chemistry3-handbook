@@ -60,7 +60,7 @@ How long is the bond of nitrogen, if $\tilde B$ = 1.975 cm⁻¹?
 A guess first. In Chapter 3 carbon monoxide had 1.92 cm⁻¹ and a bond of 113 pm. Nitrogen has nearly the same mass, and its $\tilde B$ is a little larger. So its bond is a little shorter.
 
 The sum. The mass of one atom is 14.003 u, so the reduced mass is $m_\mathrm{r}$ = 7.0015 u. The formula of Chapter 3, $\tilde B = h/8\pi^2cm_\mathrm{r}R^2$, becomes with these units
-$$ R = \frac{410.58\ \text{pm}}{\sqrt{m_\mathrm{r}\tilde B}} = \frac{410.58}{\sqrt{7.0015\cdot1.975}} = 110.4\ \text{pm}. $$
+$$ R = \frac{\qty{410.58}{}\ \text{pm}}{\sqrt{m_\mathrm{r}\tilde B}} = \frac{\qty{410.58}{}}{\sqrt{\qty{7.0015}{}\cdot\qty{1.975}{}}} = \qty{110.4}{}\ \text{pm}. $$
 
 *Look back.* The table of today has $\tilde B_0$ = 1.9896 cm⁻¹ for the same state [@huberherzberg2026], and this gives 110.0 pm. The plate of 1929 is wrong by 4 parts in a thousand. And how sure was Rasetti? His ± 0.01 is half a percent, so the length is good to a quarter of a percent, ± 0.3 pm. The true value lies just outside.
 :::
@@ -97,7 +97,7 @@ The sum. Nitrogen has $J$ = 0, so its first line is at $6\tilde B$ = 11.9 cm⁻�
 Rasetti found $\tilde B$ = 1.430 cm⁻¹ for oxygen. How long is the bond?
 
 The reduced mass is 15.9949/2 = 7.9975 u. So
-$$ R = \frac{410.58}{\sqrt{7.9975\cdot1.430}} = 121.4\ \text{pm}. $$
+$$ R = \frac{\qty{410.58}{}}{\sqrt{\qty{7.9975}{}\cdot\qty{1.430}{}}} = \qty{121.4}{}\ \text{pm}. $$
 
 *Look back.* Today's number for the same state is 121.1 pm. The double bond of oxygen is 11 pm longer than the triple bond of nitrogen, though its atoms are smaller. Two shared pairs pull less than three.
 :::

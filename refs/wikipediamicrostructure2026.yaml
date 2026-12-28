@@ -1,0 +1,11 @@
+key: wikipediamicrostructure2026
+type: web
+title: "Microstructure"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Microstructure
+accessed: 2026-12-28
+open: true
+note: "The grains on galvanized steel, as on a lamp post, can be seen by eye because each reflects the light in its own way."
+uses:
+  M3/02: "The zinc skin whose grains the eye sees."

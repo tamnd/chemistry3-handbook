@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-04-world-avoided from figs/E2/e2-04-sky.py, function avoided; fig:ozn-avoided -->
-<metadata id="m3-figure">{"name": "e2-04-world-avoided", "source": "figs/E2/e2-04-sky.py", "function": "avoided", "labels": ["fig:ozn-avoided"], "sha256": "ffdc47c7ef2bd5e3ffe42019bc5afdf5a1dd7a13c573c36b183f018025064ef4", "kind": "graph", "alt": "The mean ozone of the earth from 1970 to 2070. A line for the world without a treaty falls from 315 DU in 1974 faster and faster, passes 220 DU shortly before 2040, and ends at 110 DU in 2065. Dots for the measured world stay between 280 and 303 DU from 1979 to 2025."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-world-avoided", "source": "figs/E2/e2-04-sky.py", "function": "avoided", "labels": ["fig:ozn-avoided"], "sha256": "23b8eb2e6157758a40f5c9d5d3a537e7c252638d4a1d8e5913bd987bf7a2fa81", "kind": "graph", "alt": "The mean ozone of the earth from 1970 to 2070. A line for the world without a treaty falls from 315 DU in 1974 faster and faster, passes 220 DU shortly before 2040, and ends at 110 DU in 2065. Dots for the measured world stay between 280 and 303 DU from 1979 to 2025."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

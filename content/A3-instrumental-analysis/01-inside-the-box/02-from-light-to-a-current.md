@@ -32,7 +32,7 @@ A weak lamp sends \qty{1.0}{\micro W} of light with \qty{500}{nm} on a photodiod
 *Solution.* First the photons. One of them has the energy
 $$ E = \frac{hc}{\lambda} = \frac{\qty{6.626e-34}{J.s} \times \qty{2.998e8}{m/s}}{\qty{500e-9}{m}} = \qty{3.97e-19}{J} . $$
 In each second \qty{1.0e-6}{J} arrive, so $N = \qty{1.0e-6}{}/\qty{3.97e-19}{} = \qty{2.52e12}{}$. Then the current:
-$$ i = 0.7 \times \qty{2.52e12}{}\ \unit{s^{-1}} \times \qty{1.602e-19}{C} = \qty{2.8e-7}{A} = \qty{0.28}{\micro A} . $$
+$$ i = \qty{0.7}{} \times \qty{2.52e12}{}\ \unit{s^{-1}} \times \qty{1.602e-19}{C} = \qty{2.8e-7}{A} = \qty{0.28}{\micro A} . $$
 
 *Check.* It goes in one line as well. The energy of the photon in electronvolts is $1240/500 = 2.48$. One watt would give $1/2.48 = \qty{0.403}{A}$ if no photon were lost, and seven tenths of this are \qty{0.28}{A}. For a millionth of a watt it is \qty{0.28}{\micro A}.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="206.72pt" viewBox="0 0 386.72 206.72">
 <!-- figure e2-11-pfas-names from figs/E2/e2-11-molecules.py, function names; fig:pop-names -->
-<metadata id="m3-figure">{"name": "e2-11-pfas-names", "source": "figs/E2/e2-11-molecules.py", "function": "names", "labels": ["fig:pop-names"], "sha256": "b83912af366278e23ea3aec8ca60f183a89a51b1de993a19f74e4889aff2ca64", "kind": "structure", "sidecar": "36557c18decceb15f55a12dafb4bd3a02254be2bb8ce4483ceeb47f24092eec5", "alt": "Three names in three cards each, with the formula beside them. PFOS: PF, perfluoro. O, octane, eight carbon atoms. S, sulfonic acid. PFHxS: PF, Hx for hexane, six carbon atoms, S. PFOA: PF, O, eight carbon atoms, A for a carboxylic acid."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-pfas-names", "source": "figs/E2/e2-11-molecules.py", "function": "names", "labels": ["fig:pop-names"], "sha256": "b83912af366278e23ea3aec8ca60f183a89a51b1de993a19f74e4889aff2ca64", "kind": "structure", "sidecar": "6e89e875f2ed3504ad54b1641a91522d7c963761fbd6a36ec0d36f25fce2e40f", "alt": "Three names in three cards each, with the formula beside them. PFOS: PF, perfluoro. O, octane, eight carbon atoms. S, sulfonic acid. PFHxS: PF, Hx for hexane, six carbon atoms, S. PFOA: PF, O, eight carbon atoms, A for a carboxylic acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

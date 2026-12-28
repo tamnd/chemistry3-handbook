@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("m1-05-digits-cut-at-nine", size=(FULL, 1.75), kind="drawing",
-        alt="Two rows of thirty random digits each. A line stands after each 9. Above each finished chain is its length: 8, 17, 7, 2, 4, 1 and 2 units in the order of the digits, and so on to the end of the second row.")
+        alt="Two rows of thirty random digits each. A line stands after each 9. Above each finished chain is its length: 8, 17, 7, 2, 4, 1 and 2 units in the order of the digits. The digits after the last 9 are not yet a complete chain.")
 def cuts(c):
     page(c, FULL, 1.75)
     ds = sheet()[:60]

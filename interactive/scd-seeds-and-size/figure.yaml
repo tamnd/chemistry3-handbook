@@ -2,26 +2,26 @@
 # The slider `tens` is the power of ten of the share of seed. The count takes balls with 1590 kg/m3. The still picture is figs/T2/t2-11-seeds-and-size.py.
 inputs:
   - key: tens
-    label: {en: "Share of seed in the final mass, as a power of ten", vi: "Phần hạt mầm trong khối lượng cuối, theo lũy thừa mười"}
+    label: {en: "Share of seed in the final mass, as a power of ten", vi: "Phần của mầm trong khối lượng cuối, theo luỹ thừa của mười"}
     min: -3
     max: -1
     step: 0.1
     start: -2
   - key: seed
-    label: {en: "Width of the seeds in millimetres", vi: "Bề rộng hạt mầm, tính bằng milimét"}
+    label: {en: "Width of the seeds in millimetres", vi: "Bề ngang của mầm, tính bằng milimét"}
     min: 0.05
     max: 0.3
     step: 0.05
     start: 0.1
 readout:
   - key: grams
-    label: {en: "Seed for 1 kg of sugar, in grams", vi: "Hạt mầm cho 1 kg đường, tính bằng gam"}
+    label: {en: "Seed for 1 kg of sugar, in grams", vi: "Mầm cho 1 kg đường, tính bằng gam"}
     digits: 1
   - key: times
-    label: {en: "The width grows by the factor", vi: "Bề rộng tăng lên gấp"}
+    label: {en: "The width grows by the factor", vi: "Bề ngang tăng lên gấp"}
     digits: 1
   - key: width
-    label: {en: "Width at the end in millimetres", vi: "Bề rộng lúc cuối, tính bằng milimét"}
+    label: {en: "Width at the end in millimetres", vi: "Bề ngang lúc cuối, tính bằng milimét"}
     digits: 2
   - key: count
     label: {en: "Crystals in one gram", vi: "Số tinh thể trong một gam"}
@@ -35,7 +35,7 @@ say:
     vi: "Hạt cỡ như trong một túi đường ăn."
   coarse:
     en: "Coarse grains, over 1 mm. A few seeds have taken everything."
-    vi: "Hạt thô, trên 1 mm. Vài hạt mầm đã lấy hết đường."
+    vi: "Hạt thô, trên 1 mm. Một ít mầm đã lấy hết đường."
 checks:
   - in: {tens: -3, seed: 0.05}
     out: {grams: 1, times: 10, width: 0.5, count: 9609.35505461, say: table}

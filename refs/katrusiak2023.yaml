@@ -1,0 +1,13 @@
+key: katrusiak2023
+type: article
+authors: [Andrzej Katrusiak, Michalina Rusek, Michal Dušek, Václav Petříček, Marek Szafrański]
+title: "Dipole-Moment Modulation in New Incommensurate Ferrocene"
+journal: The Journal of Physical Chemistry Letters
+year: 2023
+volume: "14"
+pages: "3111-3119"
+doi: 10.1021/acs.jpclett.3c00215
+open: true
+note: "CC BY 4.0. The part on earlier work was read at Europe PMC (PMC10084461)."
+uses:
+  I3/01: "The history of the turned rings: staggered in the first X-ray work, disordered in 1960, eclipsed in the gas, the barrier of 3.8(13) kJ/mol, and the cold form."

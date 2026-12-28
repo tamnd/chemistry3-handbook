@@ -1,0 +1,43 @@
+# Q2, chapter 9. The same ball in two quiet runs with two seeds, and the mean temperature of both boxes from the start up to the moment
+# (data/Q2/argon-108: paths.csv and quiet.csv). The still picture is figs/Q2/q2-09-two-seeds-two-runs.py.
+inputs:
+  - key: T
+    label: {en: "Time (ps)", vi: "Thời gian (ps)"}
+    min: 0
+    max: 20
+    step: 1
+    start: 20
+readout:
+  - key: far
+    label: {en: "Distance of the two balls in the picture", vi: "Khoảng cách hai quả cầu trong hình"}
+    unit: "nm"
+    digits: 3
+  - key: one
+    label: {en: "Mean temperature, seed 1", vi: "Nhiệt độ trung bình, mầm 1"}
+    unit: "K"
+    digits: 1
+  - key: two
+    label: {en: "Mean temperature, seed 2", vi: "Nhiệt độ trung bình, mầm 2"}
+    unit: "K"
+    digits: 1
+say:
+  start:
+    en: "Both ways begin at one point of the picture. The pushes at the start came from two seeds."
+    vi: "Hai đường đi bắt đầu từ cùng một điểm của hình. Các cú đẩy lúc đầu đến từ hai mầm khác nhau."
+  early:
+    en: "The ways have nothing in common, and the means still shake."
+    vi: "Hai đường đi không có gì chung, và các giá trị trung bình vẫn còn dao động."
+  late:
+    en: "The ways stay different. The means come to rest near each other: this is what a run can tell you."
+    vi: "Hai đường đi vẫn khác nhau. Các giá trị trung bình dừng gần nhau: đó là điều một lần chạy cho ta biết."
+checks:
+  - in: {T: 0}
+    out: {far: 0, one: 85.0, two: 85.0, say: start}
+  - in: {T: 1}
+    out: {far: 0.0964209520799, one: 86.58, two: 83.34, say: early}
+  - in: {T: 3}
+    out: {far: 0.184805302954, one: 86.91, two: 84.54, say: early}
+  - in: {T: 10}
+    out: {far: 0.26705991837, one: 86.59, two: 87.02, say: late}
+  - in: {T: 20}
+    out: {far: 0.186453747616, one: 86.41, two: 87.79, say: late}

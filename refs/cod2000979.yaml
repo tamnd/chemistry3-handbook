@@ -1,0 +1,12 @@
+key: cod2000979
+type: web
+title: "Crystallography Open Database, entry 2000979: bis(tri-tert-butylphosphine)palladium(0)"
+publisher: Crystallography Open Database
+year: 1992
+url: https://www.crystallography.net/cod/2000979.html
+accessed: 2026-12-28
+open: true
+note: "From M. Tanaka, Acta Crystallographica C 48, 1992, pages 739 to 740, doi 10.1107/S0108270191010491."
+uses:
+  I3/02: "Pd to P 228.5 pm, computed from the record; the drawing of the molecule."
+  I3/06: "Pd to P 228.5 pm with only two neighbours, the cone of the molecule in the crystal, the drawing."

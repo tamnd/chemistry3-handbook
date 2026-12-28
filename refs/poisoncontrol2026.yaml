@@ -8,7 +8,6 @@ accessed: 2026-12-22
 open: true
 note: First aid for the eyes, with at least 15 to 20 minutes of water. The page has no date, so the year is the year of reading.
 uses:
-  A3/00: "Rinse an eye with water for 15 to 20 minutes and call, on the kit page."
   A1/02: "First aid for sand or salt water in an eye, in the lab with salt and sand."
   A1/03: "First aid for the eye, in the lab with three saucers."
   A1/07: "First aid for the eye and the skin, on the supervised page."
@@ -18,6 +17,7 @@ uses:
   A1/11: "First aid for the eye, in the labs with food colour."
   A1/12: "First aid for an eye, on the supervised page: water, and a call while the water runs."
   A2/05: "Rinse the eye at once and for at least 15 to 20 minutes, in the lab with red water."
+  A3/00: "Rinse an eye with water for 15 to 20 minutes and call, on the kit page."
   B1/03: "First aid for vinegar in an eye, in the lab with milk."
   B1/05: "First aid for the eye, in the lab with glasses of egg white."
   B1/07: "First aid for vinegar in an eye, in the lab with an apple."
@@ -27,6 +27,7 @@ uses:
   E2/00: "First aid for something in an eye, on the kit page."
   E2/09: "First aid for vinegar in an eye, in the lab with milk."
   E3/04: "What to do when something is in an eye, in the lab with a dough."
+  E3/10: "How to rinse an eye, for the lab with mustard and oil."
   F5/00: "First aid for the eye, on the page with the rules."
   F5/03: "First aid for the eye, in the lab with ten glasses of blue water."
   F6/00: "Water in the eye for 15 to 20 minutes and a call, on the safety page."
@@ -35,6 +36,7 @@ uses:
   I1/06: First aid for the eye, in the lab with an eggshell.
   I1/10: "First aid for the eye, in the lab with the fizzy cabbage."
   I2/05: "First aid for a drop in an eye, in the lab with blue water."
+  M2/03: "First aid for salt in an eye, in the lab with a cup of salt."
   O2/12: "First aid for the eye, in the lab with fish and lemon."
   P3/02: "First aid for a grain in an eye, in the lab with sand."
   P4/11: "First aid for the eye, in the lab with yeast and peroxide."
@@ -44,6 +46,9 @@ uses:
   P7/07: "First aid for vinegar in an eye, in the home lab with seven resistors."
   P7/12: "First aid for the eye, in the lab with four clips."
   P7/13: "First aid for the liquid of a battery in an eye, in the lab with one AA cell."
+  P8/07: "First aid for quicklime from a drying bag in an eye."
+  P8/09: "First aid for a splash in the eye, in the lab with salt and washing-up liquid."
+  P8/10: "First aid for a splash in the eye, in the lab with starch and milk."
   S1/09: First aid for a grain in an eye, in the lab with closed jars.
   S14/10: First aid when oil gets into an eye.
   S14/12: What to do when a grain or a drop gets into an eye in the home lab.
@@ -53,4 +58,4 @@ uses:
   S15/07: "First aid for vinegar in an eye, in the lab with five cups."
   S15/08: "First aid for salt in an eye, in the lab with a plate of salt water."
   S15/09: "First aid for the eye, in the lab with six cups of food colour."
-  E3/10: "How to rinse an eye, for the lab with mustard and oil."
+  E3/00: "The first-aid lines of the kit page."

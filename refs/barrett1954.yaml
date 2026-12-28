@@ -1,0 +1,13 @@
+key: barrett1954
+type: article
+authors: [W. T. Barrett, W. E. Wallace]
+title: "Studies of NaCl-KCl Solid Solutions. I. Heats of Formation, Lattice Spacings, Densities, Schottky Defects and Mutual Solubilities"
+journal: "Journal of the American Chemical Society"
+volume: 76
+year: 1954
+pages: "366-369"
+doi: 10.1021/ja01631a014
+open: false
+note: "Only the title was read. The edges are taken from the records of walker2004, which carry the note b&w."
+uses:
+  M2/10: "Who measured the edges of mixed crystals of NaCl and KCl."

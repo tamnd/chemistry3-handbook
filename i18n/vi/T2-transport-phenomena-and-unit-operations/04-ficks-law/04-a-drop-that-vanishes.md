@@ -38,7 +38,7 @@ Giọt nước hết sau khoảng thời gian $d_0^2/b$.
 :::
 
 ::: derivation der:mfx-square-law (Từ chiếc áo đến bình phương) {for=thm:mfx-square-law lean="none: các bước là những cân bằng của một mô hình"}
-1. *Cái gì đi ra.* Giọt nước có bề mặt $\pi d^2$, và mật độ dòng là $2D(c_\mathrm{s}-c_\infty)/d$. Tích của chúng là lượng nước đi ra trong một giây, $2\pi D\,(c_\mathrm{s}-c_\infty)\,d$. Nó đi theo *bề ngang* của giọt, không đi theo bề mặt.
+1. *Cái gì đi ra.* Giọt nước có bề mặt $\pi d^2$, và mật độ dòng là $2D(c_\mathrm{s}-c_\infty)/d$. Tích của chúng là lượng nước đi ra trong một giây, $2\pi D\,(c_\mathrm{s}-c_\infty)\,d$. Nó tỉ lệ với *bề ngang* của giọt, không tỉ lệ với bề mặt.
 2. *Cái gì đang có.* Giọt nước chứa lượng chất $\rho\,\pi d^3/(6M)$.
 3. *Một lớp mỏng.* Cho đường kính co lại một chút $\Delta d$. Lượng chất giảm đi $\rho\,\pi d^2\,\Delta d/(2M)$. Đặt nó bằng lượng đi ra trong khoảng thời gian $\Delta t$:
 $$ \frac{\rho\,\pi d^2}{2M}\,\Delta d = 2\pi D\,(c_\mathrm{s}-c_\infty)\,d\,\Delta t . $$
@@ -51,7 +51,7 @@ $$ 2d\,\Delta d = \frac{8DM\,(c_\mathrm{s}-c_\infty)}{\rho}\,\Delta t . $$
 Cùng một giọt nước vẽ ba lần: đường kính, bình phương của đường kính và thể tích, theo thời gian. Bình phương giảm theo một đường thẳng. Thể tích lúc đầu giảm nhanh, về cuối giảm chậm, còn đường kính thì ngược lại.
 :::
 
-Hãy nhìn @fig:mfx-square-law và đoạn cuối của giọt nước. Đã qua một nửa thời gian, và bình phương còn một nửa. Đường kính vẫn còn 71 phần trăm, nhưng nước chỉ còn 35 phần trăm. Trong phần mười cuối của đời mình, giọt nước co từ một phần ba bề ngang xuống đến không. Đó là điều bạn thấy trên lá: rất lâu gần như không đổi, rồi biến mất.
+Hãy nhìn @fig:mfx-square-law và đoạn cuối của giọt nước. Đã qua một nửa thời gian, và bình phương còn một nửa. Đường kính vẫn còn 71 phần trăm, nhưng nước chỉ còn 35 phần trăm. Trong phần mười cuối của đời mình, giọt nước co từ một phần ba bề ngang cho đến khi không còn gì. Đó là điều bạn thấy trên lá: rất lâu gần như không đổi, rồi biến mất.
 
 ::: example ex:mfx-drop (Ba giọt nước ở nhiệt độ cố định)
 *Câu hỏi.* Các giọt 10 µm, 0,1 mm và 1 mm sống được bao lâu ở 20 °C và 50 phần trăm, nếu chúng luôn ở 20 °C?
@@ -96,7 +96,7 @@ Trong không khí chuyển động, giọt nước dừng lại ở 13,8 °C và
 Thời gian sống của một giọt nước ở 20 °C theo bề ngang ban đầu, cho ba độ ẩm. Cả hai thang chia theo bước gấp mười, và đường có độ dốc bằng hai. Các giọt lạnh đúng đến mức không khí đứng yên làm chúng lạnh. Trên màn hình, hai thanh trượt chỉnh kích thước và độ ẩm.
 :::
 
-Bây giờ câu hỏi mở đầu đã có câu trả lời. Hai giọt nước trên lá rộng 1 mm và 2 mm. Trong không khí đứng yên 20 °C với độ ẩm 50 phần trăm, giọt nhỏ sống nửa giờ, giọt lớn sống hai giờ. Nếu mặt trời sưởi ấm chiếc lá thì chúng mất nhanh hơn, có thể đến ba lần. Mà lúc mặt trời mọc thì không khí hầu như không khô đến thế. Với 90 phần trăm, giọt 2 mm sống 11 giờ, và với 100 phần trăm thì nó ở lại (@fig:mfx-life-of-a-drop).
+Bây giờ câu hỏi mở đầu đã có câu trả lời. Hai giọt nước trên lá rộng 1 mm và 2 mm. Trong không khí đứng yên 20 °C với độ ẩm 50 phần trăm, giọt nhỏ sống nửa giờ, giọt lớn sống hai giờ. Nếu mặt trời sưởi ấm chiếc lá thì chúng mất nhanh hơn, có thể đến ba lần. Mà lúc mặt trời mọc thì hầu như không bao giờ không khí khô đến thế. Với 90 phần trăm, giọt 2 mm sống 11 giờ, và với 100 phần trăm thì nó ở lại (@fig:mfx-life-of-a-drop).
 
 > **Giọt nước nằm trên lá.** Quả cầu của chúng ta treo tự do. Nửa quả cầu nằm trên một chiếc lá phẳng, lá không hút nước và không đưa nhiệt, cũng sống lâu đúng như thế. Lí do là một tấm gương. Chiếc lá cắt quả cầu cùng chiếc áo của nó thành hai nửa bằng nhau, và không có hơi nước nào qua chỗ cắt.
 
@@ -111,7 +111,7 @@ và 2 m mất khoảng 7 s. Thật ra là 8 s: ở đây Re bằng 2, và ở Re
 
 *Giọt nhỏ.* Kích thước bằng một phần mười thì tốc độ bằng một phần trăm: 3 mm/s, tức là 11 phút cho 2 m. Nó sống 0,2 s. Trong khoảng thời gian ấy nó rơi chưa đến một milimét.
 
-*Nhìn lại.* Thời gian rơi đi theo một chia cho bình phương của kích thước, còn thời gian sống đi theo chính bình phương ấy. Vậy hai đường cắt nhau rất dốc (@fig:mfx-fall-or-vanish). Ranh giới giữa "xuống đến nơi" và "không bao giờ xuống đến nơi" rất rõ, và nó nằm ở gần một phần mười milimét.
+*Nhìn lại.* Thời gian rơi tỉ lệ với một chia cho bình phương của kích thước, còn thời gian sống tỉ lệ với chính bình phương ấy. Vậy hai đường cắt nhau rất dốc (@fig:mfx-fall-or-vanish). Ranh giới giữa "xuống đến nơi" và "không bao giờ xuống đến nơi" rất rõ, và nó nằm ở gần một phần mười milimét.
 :::
 
 ::: figure fig:mfx-fall-or-vanish {fig=t2-04-fall-or-vanish width=1}

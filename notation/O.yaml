@@ -402,3 +402,21 @@ symbols:
     concept: effective-molarity
     volume: O3/12-catalysis-by-acids-bases-and-neighbours
     local: false
+  - latex: '\omega'
+    macro: ""
+    meaning: "angular frequency of a molecule that turns"
+    concept: ""
+    volume: O3/13-dynamics-beyond-the-hill
+    local: true
+  - latex: 'k_2'
+    macro: ""
+    meaning: "constant of the way with a catalyst, forward"
+    concept: ""
+    volume: O2/02-addition
+    local: true
+  - latex: 'k_2'
+    macro: ""
+    meaning: "rate constant of the loss of water, a second-order reaction, in L/(mol s)"
+    concept: ""
+    volume: O2/03-nitrogen-meets-carbonyl
+    local: true

@@ -41,7 +41,7 @@ No person has done @lab:ore-letters-on-a-bag or @lab:ore-reserves-that-grow. A p
 
 ## Where it goes
 
-Chapter 13 has a place where one works takes the gypsum of another, and Chapter 14 asks who measures the water below a heap. What phosphorus does in a lake is told in Volume E2, how a colour comes about in Volume P5, and how a metal is won from its ore in the volumes on materials.
+Chapter 13 has a place where one works takes the gypsum of another, and Chapter 14 asks what the neighbours of a works have the right to be told. What phosphorus does in a lake is told in Volume E2, how a colour comes about in Volume P5, and how a metal is won from its ore in the volumes on materials.
 
 ## Talk about it
 

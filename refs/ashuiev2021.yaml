@@ -1,0 +1,14 @@
+key: ashuiev2021
+type: article
+authors: [Anton Ashuiev, Florian Allouche, Nino Wili, Keith Searles, Daniel Klose, Christophe Copéret, Gunnar Jeschke]
+title: "Molecular and supported Ti(iii)-alkyls: efficient ethylene polymerization driven by the π-character of metal-carbon bonds and back donation from a singly occupied molecular orbital"
+journal: "Chemical Science"
+year: 2021
+volume: "12"
+number: "2"
+pages: "780-792"
+doi: "10.1039/d0sc04436a"
+open: true
+note: "Read in part."
+uses:
+  I3/12: "The C-H bond that gives into an empty d cloud, and that the working place of the solid catalysts is still under debate."

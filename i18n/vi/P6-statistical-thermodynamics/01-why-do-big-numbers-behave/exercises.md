@@ -169,7 +169,7 @@ Hai hàng, mỗi hàng mười hạt cườm. Hàng thứ nhất tuân theo quy 
 :::
 
 ::: exercise exr:thr-bag {level=3 kind=data}
-Một cái túi có 30 mảnh giấy, và các chấm được vẽ bằng mực dày. Hai mươi lần tung cho 16, 14, 18, 19, 21, 19, 15, 17, 23, 15, 17, 18, 22, 16, 16, 18, 21, 18, 13 và 24 chấm. (Các con số này là bịa ra, bằng số ngẫu nhiên của một chương trình.)
+Một cái túi có 30 mảnh giấy, và các chấm được vẽ bằng mực dày. Hai mươi lần tung cho 16, 14, 18, 19, 21, 19, 15, 17, 23, 15, 17, 18, 22, 16, 16, 18, 21, 18, 13 và 24 chấm. (Các con số này do chúng tôi đặt ra, bằng số ngẫu nhiên của một chương trình.)
 
 *(a)* Cái túi có cân đối không? Tính trung bình, và nói nó cách 15 bao nhiêu độ phân tán của trung bình.
 

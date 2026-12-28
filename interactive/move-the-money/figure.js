@@ -38,7 +38,9 @@ chbFigure("move-the-money", (function () {
       out += '<line stroke-width="5" x1="' + t.f2(here) + '" y1="' + Y0 + '" x2="' + t.f2(here) + '" y2="' + t.f2(py(saved)) + '" ' + ink("stroke", RED) + "/>";
       out += '<line stroke-width="5" x1="' + t.f2(here) + '" y1="' + t.f2(py(saved)) + '" x2="' + t.f2(here) + '" y2="' + t.f2(py(m.lives)) + '" ' + ink("stroke", BLUE) + "/>";
       out += '<circle r="4" cx="' + t.f2(here) + '" cy="' + t.f2(py(m.lives)) + '" ' + ink("fill", DARK) + "/>";
-      out += text("num", here + (left ? -9 : 9), py(m.lives) - 9, t.num(m.lives, 1), left ? "end" : "start");
+      /* The number stands above the highest point of the curve that lies over or under it, so the curve never runs through it. */
+      for (k = 0, a = py(m.lives); k <= 100; k++) if ((left ? here - px(k) : px(k) - here) >= 0 && Math.abs(px(k) - here) <= 40) a = Math.min(a, +high[k].split(",")[1]);
+      out += text("num", here + (left ? -9 : 9), a - 9, t.num(m.lives, 1), left ? "end" : "start");
       out += '<rect x="262" y="6" width="12" height="9" fill="' + RED + '" fill-opacity="0.6"/>' + text("num", 279, 15, vi ? "nhờ A" : "by A", "start");
       out += '<rect x="352" y="6" width="12" height="9" fill="' + BLUE + '" fill-opacity="0.6"/>' + text("num", 369, 15, vi ? "nhờ B" : "by B", "start");
       return out;

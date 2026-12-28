@@ -1,1 +1,0 @@
-- Fixed: T2 Chapter 3, after the second reading: the caption of the thin wire, the names of the cups in the second run, the surface of the cup in the model, and one word about a winter.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m2-01-three-views-salt from figs/M2/m2-01-three-views-salt.py, function f; fig:cub-three-views -->
-<metadata id="m3-figure">{"name": "m2-01-three-views-salt", "source": "figs/M2/m2-01-three-views-salt.py", "function": "f", "labels": ["fig:cub-three-views"], "sha256": "d2bf33380d7bb5a798266b06dd90ea162b57ec5af21ce03ae946ffd75ab89221", "kind": "three-views", "alt": "Three panels. Left: a grain of salt, a box with worn corners. Middle: a cube with 14 larger chloride balls on corners and faces and 13 smaller sodium balls on edges and in the centre. Right: the formula NaCl, the edge a = 564.01 pm and the number of formula units, 4."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-three-views-salt", "source": "figs/M2/m2-01-three-views-salt.py", "function": "f", "labels": ["fig:cub-three-views"], "sha256": "8d11258af36c218f747ec35d0c2ec702a7ef0f9b87b2f3dda85c513db6f93438", "kind": "three-views", "alt": "Three panels. Left: a grain of salt, a box with worn corners. Middle: a cube with 14 larger chloride balls on corners and faces and 13 smaller sodium balls on edges and in the centre. Right: the formula NaCl, the edge a = 564.01 pm and the number of formula units, 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

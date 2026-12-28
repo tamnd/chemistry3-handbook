@@ -10,4 +10,5 @@ doi: 10.1107/S0907444912014886
 open: false
 note: "The paper was not read. We read the header and the coordinates of the file 4DH3 in the Protein Data Bank."
 uses:
+  B2/00: "The tables of structures and data at the back."
   B2/03: "The shape of ATP with two magnesium ions in the crystal 4DH3."

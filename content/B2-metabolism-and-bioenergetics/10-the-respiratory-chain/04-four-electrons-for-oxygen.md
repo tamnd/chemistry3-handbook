@@ -4,7 +4,7 @@ title: Four Electrons for Oxygen
 
 ## A guest who is hard to please {#sec:rsp-slow-start}
 
-The air is full of oxygen, and yet the books in your shelf do not burn. Oxygen wants electrons, that is true: +0.82 V is the lowest rung of our ladder. But how does it take them? Look at the books of the way in halves.
+The air is full of oxygen, and yet the books in your shelf do not burn. Oxygen takes electrons, that is true: +0.82 V is the lowest rung of our ladder. But how does it take them? Look at the books of the way in halves.
 
 $$ \ce{O2 + 2 e- + 2 H+ -> H2O2}, \qquad E^{\circ\prime} = +0.30\ \mathrm{V} $$ {#eq:rsp-peroxide}
 

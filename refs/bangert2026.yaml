@@ -1,0 +1,15 @@
+key: bangert2026
+type: article
+authors: [Krys Bangert, Edward Browncross, Chalak Omar]
+title: "Modular Open-Source Stirred Tank Reactor (MOSTR), an Internet of Things (IoT) system for engineering education"
+journal: HardwareX
+year: 2026
+volume: 26
+doi: 10.1016/j.ohx.2026.e00776
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13196060/
+accessed: 2026-12-28
+open: true
+note: "Read as the text of Europe PMC, licence CC BY 4.0: the vessel, Section 6.4 on the flow meter, Section 7.5 with the tests of residence time and Tables 5 to 8. The authors read the salt that the probe did not see as a flow past the vessel."
+uses:
+  T6/07: "How the salt tests were done, what the flow meter can do, and how the authors read the missing salt."
+  T6/08: "The vessel of the milestone page: its outlet at the base, its meter and its probe."

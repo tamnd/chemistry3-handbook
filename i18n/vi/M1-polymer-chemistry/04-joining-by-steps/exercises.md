@@ -37,11 +37,11 @@ Một công thức có $s = 0{,}98$. Tính độ dài trung bình ở 98; 99; 99
 :::
 
 ::: exercise exr:stg-two-recipes {level=2 kind=data views=true}
-**Mẻ nào cân đối hơn?** @fig:stg-problem-two-recipes cho thấy độ dài trung bình của hai mẻ theo thời gian. Các con số là bịa ra. Đọc ba điểm trên mỗi đường cong và lập một bảng. Mẻ nào có các đầu bằng nhau, và bạn nhìn ra điều đó bằng cách nào? Ước lượng cái trần của mẻ kia, và từ đó tính độ cân đối của nó. Rồi vẽ cả hai mẻ thành số đầu tự do cho 100 đơn vị theo thời gian, trên một thang logarit nếu bạn có. Mẻ nào bạn sẽ dừng sau 6 giờ, và mẻ nào sau 24 giờ?
+**Mẻ nào cân đối hơn?** @fig:stg-problem-two-recipes cho thấy độ dài trung bình của hai mẻ theo thời gian. Các con số do chúng tôi đặt ra. Đọc ba điểm trên mỗi đường cong và lập một bảng. Mẻ nào có các đầu bằng nhau, và bạn nhìn ra điều đó bằng cách nào? Ước lượng cái trần của mẻ kia, và từ đó tính độ cân đối của nó. Rồi vẽ cả hai mẻ thành số đầu tự do cho 100 đơn vị theo thời gian, trên một thang logarit nếu bạn có. Mẻ nào bạn sẽ dừng sau 6 giờ, và mẻ nào sau 24 giờ?
 :::
 
 ::: figure fig:stg-problem-two-recipes {fig=m1-04-problem-two-recipes width=1}
-Độ dài trung bình của hai mẻ, G và H, theo thời gian. Bịa ra, tính từ hai định luật tốc độ.
+Độ dài trung bình của hai mẻ, G và H, theo thời gian. Các con số do chúng tôi đặt ra, tính từ hai định luật tốc độ.
 :::
 
 ::: exercise exr:stg-a-stopper {level=2 kind=computation}

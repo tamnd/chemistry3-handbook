@@ -1,0 +1,12 @@
+key: cod4102955
+type: web
+title: "Crystallography Open Database, entry 4102955: chlorotris(triphenylphosphine)iridium(I)"
+publisher: Crystallography Open Database
+year: 2010
+url: https://www.crystallography.net/cod/4102955.html
+accessed: 2026-12-28
+open: true
+note: "293 K. From J. Goodman and others, Journal of the American Chemical Society 132, 2010, pages 12013 to 12026, doi 10.1021/ja1039693. The file says that its data are in the public domain."
+uses:
+  I3/06: "Ir to P 221.9 to 231.8 pm, the angles round iridium and the cones of the three phosphines, computed from the record; the drawing of the molecule."
+  I3/10: "The places of the atoms in the drawing in space, and the distances from iridium to phosphorus and chlorine."

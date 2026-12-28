@@ -6,6 +6,7 @@ year: 2026
 url: https://en.wikipedia.org/wiki/Polycarbonate
 accessed: 2026-12-23
 open: true
-note: Read for the density, 1.20 to 1.22 g/cm³, and for the glass transition at about 147 °C.
+note: Read for the density, 1.20 to 1.22 g/cm³, and for the glass transition at about 147 °C. For M3 also the modulus, 2.0 to 2.4 GPa, and the tensile strength, 55 to 75 MPa.
 uses:
+  M3/05: "Density, modulus and strength of polycarbonate."
   S14/12: The density of the shell in a sum on a helmet.

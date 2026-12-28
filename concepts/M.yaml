@@ -270,7 +270,7 @@
   term:
     en: close packing
     vi: sự xếp chặt
-  home: M2/03-stacking-oranges
+  home: M2/03-stacking-oranges/02-the-third-layer
   prerequisites: [unit-cell]
 - id: crystal-basis
   term:
@@ -350,7 +350,7 @@
     vi: độ chặt khít
   forms:
     en: [packing fractions]
-  home: M2/03-stacking-oranges
+  home: M2/03-stacking-oranges/01-how-full-is-a-box
   prerequisites: [unit-cell]
 - id: stacking-sequence
   term:
@@ -358,7 +358,7 @@
     vi: thứ tự xếp lớp
   forms:
     en: [stacking sequences]
-  home: M2/03-stacking-oranges
+  home: M2/03-stacking-oranges/02-the-third-layer
   prerequisites: [close-packing]
 - id: polytype
   term:
@@ -366,7 +366,7 @@
     vi: dạng đa kiểu
   forms:
     en: [polytypes]
-  home: M2/03-stacking-oranges
+  home: M2/03-stacking-oranges/05-stacks-that-cannot-decide
   prerequisites: [stacking-sequence]
 - id: octahedral-hole
   term:
@@ -374,7 +374,7 @@
     vi: hốc bát diện
   forms:
     en: [octahedral holes]
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/01-two-kinds-of-holes
   prerequisites: [close-packing, coordination-number]
 - id: tetrahedral-hole
   term:
@@ -382,7 +382,7 @@
     vi: hốc tứ diện
   forms:
     en: [tetrahedral holes]
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/01-two-kinds-of-holes
   prerequisites: [close-packing, coordination-number]
 - id: structure-type
   term:
@@ -390,13 +390,13 @@
     vi: kiểu cấu trúc
   forms:
     en: [structure types]
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/02-ten-structures-from-one-table
   prerequisites: [octahedral-hole, tetrahedral-hole]
 - id: linked-polyhedra
   term:
     en: linked polyhedra
     vi: các đa diện nối nhau
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/04-polyhedra-that-share
   prerequisites: [coordination-number, structure-type]
 - id: powder-pattern
   term:
@@ -436,7 +436,7 @@
     vi: tổng mạng
   forms:
     en: [lattice sums]
-  home: M2/06-what-holds-salt-together
+  home: M2/06-what-holds-salt-together/02-sums-that-arrive
   prerequisites: [madelung-constant]
 - id: bulk-modulus
   term:
@@ -444,13 +444,13 @@
     vi: môđun nén khối
   forms:
     en: [bulk moduli]
-  home: M2/06-what-holds-salt-together
+  home: M2/06-what-holds-salt-together/03-the-push
   prerequisites: [lattice-enthalpy]
 - id: cleavage
   term:
     en: cleavage
     vi: sự tách lớp
-  home: M2/06-what-holds-salt-together
+  home: M2/06-what-holds-salt-together/05-why-salt-splits-flat
   prerequisites: [miller-indices, ionic-lattice]
 - id: energy-band
   term:
@@ -490,7 +490,7 @@
     vi: vùng hoá trị
   forms:
     en: [valence bands]
-  home: M2/08-metal-semiconductor-insulator
+  home: M2/08-metal-semiconductor-insulator/01-three-ways-to-fill
   prerequisites: [energy-band, band-gap]
 - id: conduction-band
   term:
@@ -498,7 +498,7 @@
     vi: vùng dẫn
   forms:
     en: [conduction bands]
-  home: M2/08-metal-semiconductor-insulator
+  home: M2/08-metal-semiconductor-insulator/01-three-ways-to-fill
   prerequisites: [energy-band, band-gap]
 - id: semiconductor
   term:
@@ -506,7 +506,7 @@
     vi: chất bán dẫn
   forms:
     en: [semiconductors]
-  home: M2/08-metal-semiconductor-insulator
+  home: M2/08-metal-semiconductor-insulator/01-three-ways-to-fill
   prerequisites: [valence-band, conduction-band]
 - id: electron-hole
   term:
@@ -514,7 +514,7 @@
     vi: lỗ trống
   forms:
     en: [electron holes]
-  home: M2/08-metal-semiconductor-insulator
+  home: M2/08-metal-semiconductor-insulator/02-a-few-electrons-and-their-places
   prerequisites: [valence-band, semiconductor]
 - id: absorption-edge
   term:
@@ -522,7 +522,7 @@
     vi: bờ hấp thụ
   forms:
     en: [absorption edges]
-  home: M2/08-metal-semiconductor-insulator
+  home: M2/08-metal-semiconductor-insulator/03-a-gap-has-a-colour
   prerequisites: [band-gap, complementary-colour]
 - id: point-defect
   term:
@@ -574,7 +574,7 @@
   term:
     en: nonstoichiometry
     vi: tính không hợp thức
-  home: M2/10-formulas-that-are-not-whole
+  home: M2/10-formulas-that-are-not-whole/01-a-label-that-is-wrong
   prerequisites: [vacancy, oxidation-number]
 - id: defect-equilibrium
   term:
@@ -582,7 +582,7 @@
     vi: cân bằng khuyết tật
   forms:
     en: [defect equilibria]
-  home: M2/10-formulas-that-are-not-whole
+  home: M2/10-formulas-that-are-not-whole/03-air-as-a-partner
   prerequisites: [kroger-vink-notation, equilibrium-constant]
 - id: solid-solution
   term:
@@ -590,7 +590,7 @@
     vi: dung dịch rắn
   forms:
     en: [solid solutions]
-  home: M2/10-formulas-that-are-not-whole
+  home: M2/10-formulas-that-are-not-whole/04-one-ion-for-another
   prerequisites: [structure-type, entropy]
 - id: fast-ion-conductor
   term:
@@ -598,13 +598,13 @@
     vi: chất dẫn ion nhanh
   forms:
     en: [fast ion conductors]
-  home: M2/11-ions-that-walk
+  home: M2/11-ions-that-walk/04-solids-that-flow-inside
   prerequisites: [ion-hopping]
 - id: ion-hopping
   term:
     en: hopping of ions
     vi: sự nhảy của ion
-  home: M2/11-ions-that-walk
+  home: M2/11-ions-that-walk/01-a-hill-between-two-places
   prerequisites: [vacancy, activation-energy, random-walk]
 - id: solid-state-reaction
   term:
@@ -612,7 +612,7 @@
     vi: phản ứng pha rắn
   forms:
     en: [reactions between solids]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/01-two-powders-side-by-side
   prerequisites: [diffusion-coefficient, ion-hopping]
 - id: sol-gel-process
   term:
@@ -620,7 +620,7 @@
     vi: phương pháp sol-gel
   forms:
     en: [sol-gel processes]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/03-mix-before-it-is-solid
   prerequisites: [solid-state-reaction]
 - id: topochemical-reaction
   term:
@@ -628,7 +628,7 @@
     vi: phản ứng giữ khung
   forms:
     en: [topochemical reactions]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/05-keep-the-frame
   prerequisites: [structure-type, solid-state-reaction]
 - id: perovskite-structure
   term:
@@ -636,7 +636,7 @@
     vi: cấu trúc perovskite
   forms:
     en: [perovskite structures]
-  home: M2/13-perovskite-and-spinel
+  home: M2/13-perovskite-and-spinel/01-corners-and-one-big-hole
   prerequisites: [linked-polyhedra, structure-type]
 - id: tolerance-factor
   term:
@@ -644,7 +644,7 @@
     vi: thừa số dung sai
   forms:
     en: [tolerance factors]
-  home: M2/13-perovskite-and-spinel
+  home: M2/13-perovskite-and-spinel/02-when-the-big-ion-is-too-small
   prerequisites: [perovskite-structure]
 - id: octahedral-tilt
   term:
@@ -652,19 +652,19 @@
     vi: sự nghiêng bát diện
   forms:
     en: [tilts of octahedra]
-  home: M2/13-perovskite-and-spinel
+  home: M2/13-perovskite-and-spinel/02-when-the-big-ion-is-too-small
   prerequisites: [perovskite-structure, tolerance-factor]
 - id: ferroelectricity
   term:
     en: ferroelectricity
     vi: tính sắt điện
-  home: M2/13-perovskite-and-spinel
+  home: M2/13-perovskite-and-spinel/03-titanium-off-centre
   prerequisites: [perovskite-structure, dipole-moment]
 - id: ferrimagnetism
   term:
     en: ferrimagnetism
     vi: tính feri từ
-  home: M2/13-perovskite-and-spinel
+  home: M2/13-perovskite-and-spinel/05-why-a-lodestone-pulls
   prerequisites: [spinel, high-spin, paramagnetism]
 - id: polymorph
   term:
@@ -672,7 +672,7 @@
     vi: dạng đa hình
   forms:
     en: [polymorphs]
-  home: M2/14-solids-that-change
+  home: M2/14-solids-that-change/01-one-formula-two-solids
   prerequisites: [phase, structure-type]
 - id: displacive-transition
   term:
@@ -680,7 +680,7 @@
     vi: chuyển pha dịch chuyển
   forms:
     en: [displacive transitions]
-  home: M2/14-solids-that-change
+  home: M2/14-solids-that-change/02-turn-or-break
   prerequisites: [polymorph, linked-polyhedra]
 - id: reconstructive-transition
   term:
@@ -688,11 +688,350 @@
     vi: chuyển pha tái cấu trúc
   forms:
     en: [reconstructive transitions]
-  home: M2/14-solids-that-change
+  home: M2/14-solids-that-change/02-turn-or-break
   prerequisites: [polymorph, activation-energy]
 - id: twinning
   term:
     en: twinning
     vi: song tinh
-  home: M2/14-solids-that-change
+  home: M2/14-solids-that-change/04-twins-and-a-soft-vibration
   prerequisites: [polymorph, symmetry-operation]
+# M3 Materials Chemistry
+- id: four-corners-of-materials
+  term:
+    en: process, structure, property and performance
+    vi: bốn góc của vật liệu
+  forms:
+    en: [four corners]
+  home: M3/01-a-phone-in-pieces
+  prerequisites: [material, structure-property-link]
+- id: microstructure
+  term:
+    en: microstructure
+    vi: cấu trúc tế vi
+  forms:
+    en: [microstructures]
+  home: M3/02-structure-at-six-scales/01-nine-steps-into-a-spoon
+  prerequisites: [phase, structure-property-link]
+- id: crystal-grain
+  term:
+    en: grain
+    vi: hạt tinh thể
+  forms:
+    en: [grains]
+  home: M3/02-structure-at-six-scales/02-a-crowd-of-crystals
+  prerequisites: [unit-cell, point-defect]
+- id: grain-boundary
+  term:
+    en: grain boundary
+    vi: biên giới hạt
+  forms:
+    en: [grain boundaries]
+  home: M3/02-structure-at-six-scales/03-borders
+  prerequisites: [crystal-grain]
+- id: porosity
+  term:
+    en: porosity
+    vi: độ xốp
+  home: M3/02-structure-at-six-scales/04-pores
+  prerequisites: [microstructure]
+- id: electron-microscope
+  term:
+    en: electron microscope
+    vi: kính hiển vi điện tử
+  forms:
+    en: [electron microscopes]
+  home: M3/03-how-to-look-inside/03-seeing-with-electrons
+  prerequisites: [microstructure]
+- id: thermogravimetry
+  term:
+    en: thermogravimetry
+    vi: phân tích nhiệt trọng lượng
+  home: M3/03-how-to-look-inside/04-a-balance-in-an-oven
+  prerequisites: [solid-state-reaction]
+- id: mechanical-stress
+  term:
+    en: stress
+    vi: ứng suất
+  forms:
+    en: [stresses]
+  home: M3/04-strong-stiff-and-tough/01-pull-on-a-wire
+  prerequisites: [material]
+- id: mechanical-strain
+  term:
+    en: strain
+    vi: biến dạng tương đối
+  forms:
+    en: [strains]
+  home: M3/04-strong-stiff-and-tough/01-pull-on-a-wire
+  prerequisites: [material]
+- id: young-modulus
+  term:
+    en: Young's modulus
+    vi: môđun Young
+  home: M3/04-strong-stiff-and-tough/01-pull-on-a-wire
+  prerequisites: [mechanical-stress, mechanical-strain]
+- id: yield-strength
+  term:
+    en: yield strength
+    vi: giới hạn chảy
+  forms:
+    en: [yield strengths]
+  home: M3/04-strong-stiff-and-tough/02-a-test-and-its-numbers
+  prerequisites: [young-modulus]
+- id: tensile-strength
+  term:
+    en: tensile strength
+    vi: độ bền kéo
+  forms:
+    en: [tensile strengths]
+  home: M3/04-strong-stiff-and-tough/02-a-test-and-its-numbers
+  prerequisites: [mechanical-stress]
+- id: hardness
+  term:
+    en: hardness
+    vi: độ cứng
+  home: M3/04-strong-stiff-and-tough/03-four-words
+  prerequisites: [yield-strength]
+- id: stress-concentration
+  term:
+    en: concentration of stress
+    vi: sự tập trung ứng suất
+  forms:
+    en: [concentrations of stress]
+  home: M3/04-strong-stiff-and-tough/04-where-the-stress-crowds
+  prerequisites: [mechanical-stress]
+- id: fracture-toughness
+  term:
+    en: fracture toughness
+    vi: độ dai phá huỷ
+  home: M3/04-strong-stiff-and-tough/05-the-crack-decides
+  prerequisites: [stress-concentration, surface-energy]
+- id: property-map
+  term:
+    en: property map
+    vi: bản đồ tính chất
+  forms:
+    en: [property maps]
+  home: M3/05-choosing-by-numbers/03-a-map-of-all-solids
+  prerequisites: [young-modulus]
+- id: performance-index
+  term:
+    en: performance index
+    vi: chỉ số hiệu năng
+  forms:
+    en: [performance indices]
+  home: M3/05-choosing-by-numbers/02-taking-out-the-free-size
+  prerequisites: [young-modulus]
+- id: dopant
+  term:
+    en: dopant
+    vi: chất pha tạp
+  forms:
+    en: [dopants]
+  home: M3/06-conductors-and-gaps
+  prerequisites: [semiconductor, electron-hole]
+- id: p-n-junction
+  term:
+    en: p-n junction
+    vi: lớp tiếp giáp p-n
+  forms:
+    en: [p-n junctions]
+  home: M3/06-conductors-and-gaps
+  prerequisites: [dopant, energy-band]
+- id: light-emitting-diode
+  term:
+    en: light-emitting diode
+    vi: điôt phát quang
+  forms:
+    en: [light-emitting diodes]
+  home: M3/06-conductors-and-gaps
+  prerequisites: [p-n-junction, band-gap]
+- id: dielectric
+  term:
+    en: dielectric
+    vi: chất điện môi
+  forms:
+    en: [dielectrics]
+  home: M3/07-materials-that-answer-to-a-field
+  prerequisites: [band-gap]
+- id: electric-polarization
+  term:
+    en: electric polarization
+    vi: độ phân cực điện
+  home: M3/07-materials-that-answer-to-a-field
+  prerequisites: [dielectric, polarizability]
+- id: dielectric-breakdown
+  term:
+    en: dielectric breakdown
+    vi: sự đánh thủng điện môi
+  home: M3/07-materials-that-answer-to-a-field
+  prerequisites: [dielectric]
+- id: ferromagnetism
+  term:
+    en: ferromagnetism
+    vi: tính sắt từ
+  home: M3/08-magnets
+  prerequisites: [paramagnetism, exchange-energy]
+- id: ferroic-domain
+  term:
+    en: domain
+    vi: đômen
+  forms:
+    en: [domains]
+  home: M3/08-magnets
+  prerequisites: [ferromagnetism, ferroelectricity]
+- id: hysteresis
+  term:
+    en: hysteresis
+    vi: hiện tượng trễ
+  home: M3/08-magnets
+  prerequisites: [ferroic-domain]
+- id: coercivity
+  term:
+    en: coercivity
+    vi: lực kháng từ
+  home: M3/08-magnets
+  prerequisites: [hysteresis]
+- id: energy-product
+  term:
+    en: energy product of a magnet
+    vi: tích năng lượng của nam châm
+  forms:
+    en: [energy products]
+  home: M3/08-magnets
+  prerequisites: [coercivity]
+- id: refractive-index
+  term:
+    en: refractive index
+    vi: chiết suất
+  forms:
+    en: [refractive indices]
+  home: M3/09-light-in-solids
+  prerequisites: [polarizability]
+- id: total-reflection
+  term:
+    en: total reflection
+    vi: phản xạ toàn phần
+  home: M3/09-light-in-solids
+  prerequisites: [refractive-index]
+- id: optical-fibre
+  term:
+    en: optical fibre
+    vi: sợi quang
+  forms:
+    en: [optical fibres]
+  home: M3/09-light-in-solids
+  prerequisites: [total-reflection]
+- id: transparent-conductor
+  term:
+    en: transparent conductor
+    vi: chất dẫn điện trong suốt
+  forms:
+    en: [transparent conductors]
+  home: M3/09-light-in-solids
+  prerequisites: [band-gap, dopant]
+- id: emissivity
+  term:
+    en: emissivity
+    vi: độ phát xạ
+  home: M3/09-light-in-solids
+  prerequisites: [thermal-radiation]
+- id: thermal-expansion
+  term:
+    en: thermal expansion
+    vi: sự nở nhiệt
+  home: M3/10-heat
+  prerequisites: [heat-capacity]
+- id: thermal-shock
+  term:
+    en: thermal shock
+    vi: sốc nhiệt
+  home: M3/10-heat
+  prerequisites: [thermal-expansion, thermal-conductivity, tensile-strength]
+- id: thermoelectric-effect
+  term:
+    en: thermoelectric effect
+    vi: hiệu ứng nhiệt điện
+  home: M3/10-heat
+  prerequisites: [thermal-conductivity, semiconductor]
+- id: thin-film
+  term:
+    en: thin film
+    vi: màng mỏng
+  forms:
+    en: [thin films]
+  home: M3/11-making-it
+  prerequisites: [nucleation]
+- id: sintering
+  term:
+    en: sintering
+    vi: sự thiêu kết
+  home: M3/11-making-it
+  prerequisites: [surface-energy, porosity]
+- id: additive-manufacturing
+  term:
+    en: printing in layers
+    vi: chế tạo đắp lớp
+  home: M3/11-making-it
+  prerequisites: [microstructure]
+- id: composite-material
+  term:
+    en: composite
+    vi: vật liệu compozit
+  forms:
+    en: [composites]
+  home: M3/12-joining-unlike-things
+  prerequisites: [microstructure]
+- id: rule-of-mixtures
+  term:
+    en: rule of mixtures
+    vi: quy tắc trộn
+  home: M3/12-joining-unlike-things
+  prerequisites: [composite-material, young-modulus]
+- id: critical-fibre-length
+  term:
+    en: critical length of a fibre
+    vi: chiều dài tới hạn của sợi
+  forms:
+    en: [critical lengths]
+  home: M3/12-joining-unlike-things
+  prerequisites: [rule-of-mixtures, shear-stress]
+- id: crack-bridging
+  term:
+    en: bridging of a crack
+    vi: sự bắc cầu qua vết nứt
+  home: M3/12-joining-unlike-things
+  prerequisites: [composite-material, fracture-toughness]
+- id: fatigue
+  term:
+    en: fatigue
+    vi: sự mỏi
+  home: M3/13-how-things-fail
+  prerequisites: [mechanical-stress, stress-concentration]
+- id: fatigue-curve
+  term:
+    en: fatigue curve
+    vi: đường cong mỏi
+  forms:
+    en: [fatigue curves]
+  home: M3/13-how-things-fail
+  prerequisites: [fatigue]
+- id: creep
+  term:
+    en: creep
+    vi: sự rão
+  home: M3/13-how-things-fail
+  prerequisites: [mechanical-stress, viscosity]
+- id: ageing-of-materials
+  term:
+    en: ageing
+    vi: sự lão hoá vật liệu
+  home: M3/13-how-things-fail
+  prerequisites: [activation-energy, corrosion]
+- id: embodied-energy
+  term:
+    en: embodied energy
+    vi: năng lượng hàm chứa
+  home: M3/14-the-whole-life
+  prerequisites: [life-cycle-assessment]

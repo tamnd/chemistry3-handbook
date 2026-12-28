@@ -1,1 +1,0 @@
-- Changed: The page budget of Q1 is counted in the draft of the whole volume: 738 pages, of which 646 are the fourteen chapters, 42 the front matter, the back matter and the index, and 50 the solutions.

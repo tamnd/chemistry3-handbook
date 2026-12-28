@@ -36,7 +36,7 @@ Nhiệt ở đây luôn là thứ *đi qua*. Trong một vật không có nhiệ
 
 ## Chương này dẫn đến đâu
 
-Chương 4 có cùng hàng nhiệt trở ấy, cho các phân tử bay hơi và hoà tan. Chương 5 tìm xem số 8 và số 25 từ đâu ra. Chương 7 cho hai dòng chảy vào hai phía của một bức tường và để chúng sưởi ấm nhau. Đồng hồ của nhiệt trở lại mỗi khi một bình phản ứng, một ổ bánh mì hay một bộ pin phải thoát nhiệt từ bên trong.
+Chương 4 cũng xếp các trở lực thành hàng như thế, cho các phân tử bay hơi và hoà tan. Chương 5 tìm xem số 8 và số 25 từ đâu ra. Chương 7 cho hai dòng chảy vào hai phía của một bức tường và để chúng truyền nhiệt cho nhau. Đồng hồ của nhiệt trở lại mỗi khi một bình phản ứng, một ổ bánh mì hay một bộ pin phải thoát nhiệt từ bên trong.
 
 ## Các sách khác
 

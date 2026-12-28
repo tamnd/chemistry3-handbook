@@ -54,7 +54,7 @@ Một nhóm ở Hi Lạp và Tunisia đã theo dõi việc này với một poly
 Trung bình số của PEF theo thời gian trong chất rắn nóng. Đo nhờ độ nhớt của một dung dịch; các đường chỉ nối các điểm. Dữ liệu: [@kasmi2017], một trong ba chất xúc tác.
 :::
 
-Các mẫu nóng hơn lớn nhanh hơn, đúng như bạn chờ đợi. Các đường có thẳng như @eq:stg-line muốn không? Không, chúng cong đi. Ở 205 °C, giờ đầu tiên thêm 35 đơn vị và giờ thứ hai thêm 21. Sau đó mỗi giờ thêm 7 đến 13. Các tác giả nói vì sao: có những đầu trong chất rắn nằm ở chỗ mà không bạn nào đến được [@kasmi2017]. Mô hình của chương này thì để cho mọi đầu gặp nhau.
+Các mẫu nóng hơn lớn nhanh hơn, đúng như bạn đoán. Các đường có thẳng như @eq:stg-line muốn không? Không, chúng cong đi. Ở 205 °C, giờ đầu tiên thêm 35 đơn vị và giờ thứ hai thêm 21. Sau đó mỗi giờ thêm 7 đến 13. Các tác giả nói vì sao: có những đầu trong chất rắn nằm ở chỗ mà không bạn nào đến được [@kasmi2017]. Mô hình của chương này thì để cho mọi đầu gặp nhau.
 
 ::: example ex:stg-solid-growth (Từ một khối lượng mol đến các đầu mạch)
 Ở 205 °C, trung bình số tăng từ 5152 lên 13 103 g/mol trong năm giờ. Mắt xích của PEF có 182,13 g/mol. Tính theo các đầu thì điều này nghĩa là gì?
@@ -75,7 +75,7 @@ Vẫn các điểm của 205 °C, bây giờ vẽ thành số liên kết nối 
 Hãy nhìn @fig:stg-same-data-as-conversion trước khi đi tiếp. Lúc đầu, cứ 1000 đơn vị thì thiếu 18 liên kết nối, và lúc cuối thiếu 7. Trong phần lớn các phản ứng, chẳng ai nhìn ra nổi bước này. Trong một polymer, nó là gấp hai lần rưỡi độ dài.
 
 ::: figure fig:stg-check-read-the-points {fig=m1-04-check-read-the-points width=0.9}
-Đầu tự do của ba mẻ theo thời gian, cho câu hỏi cuối. Các con số là bịa ra, chọn sao cho dễ đọc.
+Đầu tự do của ba mẻ theo thời gian, cho câu hỏi cuối. Các con số do chúng tôi đặt ra, chọn sao cho dễ đọc.
 :::
 
 ::: check chk:stg-the-man-with-two-ends

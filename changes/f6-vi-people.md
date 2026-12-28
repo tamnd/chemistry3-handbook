@@ -1,0 +1,1 @@
+- Fixed: F6 in Vietnamese, the list of people uses the same word for the petition of 1904 as Chapter 14, and the Vietnamese names of two metals.

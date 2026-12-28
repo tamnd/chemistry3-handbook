@@ -10,3 +10,5 @@ open: true
 note: "Average value of quicklime at the plant in the United States in 2024, an estimate, in dollars per metric ton."
 uses:
   T1/12: "One mark on the ruler of prices, an estimate for 2024."
+  T4/13: "The lime of the world in 2023."
+  T4/99: "The lime of the world, in the table of tonnes."

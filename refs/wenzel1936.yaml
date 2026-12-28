@@ -1,0 +1,14 @@
+key: wenzel1936
+type: article
+authors: [Robert N. Wenzel]
+title: "Resistance of Solid Surfaces to Wetting by Water"
+journal: "Industrial and Engineering Chemistry"
+volume: 28
+number: "8"
+year: 1936
+pages: "988-994"
+doi: 10.1021/ie50320a024
+open: false
+note: "Title and record only. The law is told after the review Barthlott et al. 2017."
+uses:
+  P8/03: "The paper with the law for a rough surface that is wet to the ground."

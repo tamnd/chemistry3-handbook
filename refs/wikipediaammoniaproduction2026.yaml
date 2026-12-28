@@ -9,3 +9,5 @@ open: true
 note: "Version 1391263037, read in passages. 240 million tonnes were made in 2023, 80 percent or more of it for fertilizer. The sources behind the page were not opened."
 uses:
   T4/04: "The ammonia of the world in 2023, and the share that becomes fertilizer."
+  T4/13: "The ammonia of the world in 2023."
+  T4/99: "The ammonia of the world, in the table of tonnes."

@@ -15,7 +15,7 @@ ROWS = (("cyclopentene", "cyclopentene", 5, f"{STRAIN[5]:.1f}", "strain", "yes, 
 def f(c):
     page(c, FULL, 3.58)
     top, step = 8.2, 1.34
-    for x, t in ((0.2, "ring"), (4.35, "atoms"), (5.9, "kJ/mol"), (8.5, "long chains at 1 mol/L?")):
+    for x, t in ((0.2, "ring"), (4.2, "atoms"), (5.95, "kJ/mol"), (8.5, "long chains at 1 mol/L?")):
         words(c, x, top + 0.6, r"\textbf{" + t + "}", pos="right")
     for k, (record, name, n, e, what, does, ok) in enumerate(ROWS):
         y = top - step * (k + 0.5) + 0.2
@@ -23,7 +23,7 @@ def f(c):
         shape(c, record, 1.0, y, bond=0.42)
         words(c, 2.05, y, name, pos="right")
         words(c, 4.85, y, str(n))
-        words(c, 6.5, y, e)
-        words(c, 7.35, y, what, GREY, "right")
-        (hook if ok else cross)(c, 8.75, y, colour=RIGHT if ok else WRONG)
-        words(c, 9.05, y, does, pos="right")
+        words(c, 6.35, y, e)
+        words(c, 7.12, y, what, GREY, "right")
+        (hook if ok else cross)(c, 8.8, y, colour=RIGHT if ok else WRONG)
+        words(c, 9.1, y, does, pos="right")

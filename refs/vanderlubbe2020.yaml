@@ -1,0 +1,16 @@
+key: vanderlubbe2020
+type: article
+authors: [Stephanie C. C. van der Lubbe, Pascal Vermeeren, Célia Fonseca Guerra, F. Matthias Bickelhaupt]
+title: "The Nature of Nonclassical Carbonyl Ligands Explained by Kohn-Sham Molecular Orbital Theory"
+journal: "Chemistry: A European Journal"
+year: 2020
+volume: "26"
+number: "67"
+pages: "15690-15699"
+doi: 10.1002/chem.202003768
+url: "https://europepmc.org/article/PMC/PMC7756819"
+accessed: 2026-12-28
+open: true
+note: "An open paper, CC BY 4.0. A computation on the five octahedra from titanium to iron. The book cites its answer in words and copies no picture."
+uses:
+  I3/03: "Why a band can stand above that of free carbon monoxide: the charge of the metal draws the bond shorter, and the taking makes it longer, and the two compete."

@@ -1,0 +1,16 @@
+key: berg2025
+type: article
+authors: [Willi R. Berg, Marc Reimann, Robin Sievers, Susanne M. Rupf, Johanna Schlögl, Kilian Weisser, Konstantin B. Krause, Christian Limberg, Martin Kaupp, Moritz Malischewski]
+title: "Solvent-Dependent Reactivity of Fe(CO)5 under Superacidic and Oxidative Conditions"
+journal: Journal of the American Chemical Society
+year: 2025
+volume: "147"
+number: "4"
+pages: "3039-3046"
+doi: 10.1021/jacs.4c09595
+url: "https://europepmc.org/article/PMC/PMC11783529"
+accessed: 2026-12-28
+open: true
+note: "An open paper, CC BY 4.0. It names the bands of iron with six CO and the charge 2+: 2204 per centimetre in the infrared, 2241 and 2220 in the Raman spectrum. Read for these numbers."
+uses:
+  I3/03: "The bands of iron(II) with six carbon monoxide, 2204 in the infrared, 2241 and 2220 in the Raman spectrum."

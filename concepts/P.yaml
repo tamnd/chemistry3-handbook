@@ -2055,7 +2055,7 @@
     vi: áp suất Laplace
   forms:
     en: [Laplace pressures]
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/01-who-pays-for-the-curve
   prerequisites: [surface-tension]
 - id: minimal-surface
   term:
@@ -2063,25 +2063,25 @@
     vi: mặt cực tiểu
   forms:
     en: [minimal surfaces]
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/02-two-radii
   prerequisites: [surface-energy, laplace-pressure]
 - id: kelvin-equation
   term:
     en: Kelvin equation
     vi: phương trình Kelvin
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/03-small-drops-dry-first
   prerequisites: [laplace-pressure, chemical-potential, vapour-pressure]
 - id: ostwald-ripening
   term:
     en: Ostwald ripening
     vi: sự chín Ostwald
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/04-small-die-big-grow
   prerequisites: [kelvin-equation]
 - id: nucleation
   term:
     en: nucleation
     vi: sự tạo mầm
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/05-how-a-cloud-begins
   prerequisites: [surface-energy, gibbs-energy]
 - id: critical-nucleus
   term:
@@ -2089,31 +2089,31 @@
     vi: mầm tới hạn
   forms:
     en: [critical nuclei]
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/05-how-a-cloud-begins
   prerequisites: [nucleation, kelvin-equation]
 - id: gibbs-thomson-effect
   term:
     en: Gibbs-Thomson effect
     vi: hiệu ứng Gibbs-Thomson
-  home: P8/02-curved-is-different
+  home: P8/02-curved-is-different/06-small-crystals-melt-early
   prerequisites: [kelvin-equation]
 - id: young-equation
   term:
     en: Young equation
     vi: phương trình Young
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/01-three-edges-meet
   prerequisites: [interfacial-tension]
 - id: wetting
   term:
     en: wetting
     vi: sự thấm ướt
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/01-three-edges-meet
   prerequisites: [young-equation, spreading-coefficient]
 - id: work-of-adhesion
   term:
     en: work of adhesion
     vi: công bám dính
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/02-the-price-of-parting
   prerequisites: [young-equation]
 - id: superhydrophobic-surface
   term:
@@ -2121,19 +2121,19 @@
     vi: bề mặt siêu kị nước
   forms:
     en: [superhydrophobic surfaces]
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/03-rough-can-be-dry
   prerequisites: [wetting]
 - id: contact-angle-hysteresis
   term:
     en: contact angle hysteresis
     vi: độ trễ góc tiếp xúc
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/04-a-drop-that-stays
   prerequisites: [wetting]
 - id: capillary-rise
   term:
     en: capillary rise
     vi: sự dâng mao dẫn
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/05-water-climbs
   prerequisites: [laplace-pressure, wetting]
 - id: monolayer
   term:
@@ -2141,13 +2141,13 @@
     vi: đơn lớp
   forms:
     en: [monolayers]
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/01-spoon-and-pond
   prerequisites: [surface-tension]
 - id: film-pressure
   term:
     en: film pressure
     vi: áp suất màng
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/02-a-trough-in-a-kitchen
   prerequisites: [monolayer]
 - id: surface-excess
   term:
@@ -2155,31 +2155,31 @@
     vi: lượng dư bề mặt
   forms:
     en: [surface excesses]
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/04-how-crowded-is-the-surface
   prerequisites: [surface-tension, chemical-potential]
 - id: marangoni-flow
   term:
     en: Marangoni flow
     vi: dòng Marangoni
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/06-pulled-by-a-difference
   prerequisites: [surface-tension, viscosity]
 - id: adsorption
   term:
     en: adsorption
     vi: sự hấp phụ
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/01-land-and-leave
   prerequisites: [intermolecular-force]
 - id: desorption
   term:
     en: desorption
     vi: sự giải hấp
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/01-land-and-leave
   prerequisites: [adsorption]
 - id: surface-coverage
   term:
     en: surface coverage
     vi: độ che phủ bề mặt
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/01-land-and-leave
   prerequisites: [adsorption]
 - id: langmuir-isotherm
   term:
@@ -2187,7 +2187,7 @@
     vi: đường đẳng nhiệt Langmuir
   forms:
     en: [Langmuir isotherms]
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/02-half-full-and-nearly-full
   prerequisites: [surface-coverage, chemical-equilibrium]
 - id: isosteric-heat
   term:
@@ -2195,13 +2195,13 @@
     vi: nhiệt hấp phụ đẳng lượng
   forms:
     en: [isosteric heats]
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/04-how-hot-is-a-seat
   prerequisites: [langmuir-isotherm, enthalpy]
 - id: competitive-adsorption
   term:
     en: competitive adsorption
     vi: hấp phụ cạnh tranh
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/05-two-for-one-seat
   prerequisites: [langmuir-isotherm]
 - id: freundlich-isotherm
   term:
@@ -2209,13 +2209,13 @@
     vi: đường đẳng nhiệt Freundlich
   forms:
     en: [Freundlich isotherms]
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/06-seats-that-differ
   prerequisites: [langmuir-isotherm]
 - id: multilayer-adsorption
   term:
     en: multilayer adsorption
     vi: hấp phụ đa lớp
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/02-stairs-of-molecules
   prerequisites: [adsorption]
 - id: bet-isotherm
   term:
@@ -2223,13 +2223,13 @@
     vi: đường đẳng nhiệt BET
   forms:
     en: [BET isotherms]
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/02-stairs-of-molecules
   prerequisites: [multilayer-adsorption, langmuir-isotherm]
 - id: monolayer-capacity
   term:
     en: monolayer capacity
     vi: dung lượng đơn lớp
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/02-stairs-of-molecules
   prerequisites: [bet-isotherm, monolayer]
 - id: bet-area
   term:
@@ -2237,7 +2237,7 @@
     vi: diện tích BET
   forms:
     en: [BET areas]
-  home: P8/06-layers-on-layers
+  home: P8/06-layers-on-layers/06-what-was-measured
   prerequisites: [monolayer-capacity]
 - id: micropore
   term:
@@ -2245,7 +2245,7 @@
     vi: vi mao quản
   forms:
     en: [micropores]
-  home: P8/07-holes
+  home: P8/07-holes/01-three-sizes
   prerequisites: [adsorption]
 - id: mesopore
   term:
@@ -2253,19 +2253,19 @@
     vi: mao quản trung bình
   forms:
     en: [mesopores]
-  home: P8/07-holes
+  home: P8/07-holes/01-three-sizes
   prerequisites: [adsorption]
 - id: capillary-condensation
   term:
     en: capillary condensation
     vi: ngưng tụ mao quản
-  home: P8/07-holes
+  home: P8/07-holes/03-liquid-before-its-time
   prerequisites: [kelvin-equation, mesopore]
 - id: adsorption-hysteresis
   term:
     en: adsorption hysteresis
     vi: trễ hấp phụ
-  home: P8/07-holes
+  home: P8/07-holes/04-late-to-leave
   prerequisites: [capillary-condensation]
 - id: pore-size-distribution
   term:
@@ -2273,13 +2273,13 @@
     vi: phân bố kích thước mao quản
   forms:
     en: [pore size distributions]
-  home: P8/07-holes
+  home: P8/07-holes/05-a-census-of-holes
   prerequisites: [capillary-condensation]
 - id: mercury-porosimetry
   term:
     en: mercury porosimetry
     vi: phép đo mao quản bằng thuỷ ngân
-  home: P8/07-holes
+  home: P8/07-holes/06-mercury-pushed-in
   prerequisites: [laplace-pressure, pore-size-distribution]
 - id: micelle
   term:
@@ -2287,7 +2287,7 @@
     vi: mixen
   forms:
     en: [micelles]
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/02-the-kink
   prerequisites: [monolayer]
 - id: critical-micelle-concentration
   term:
@@ -2295,7 +2295,7 @@
     vi: nồng độ mixen tới hạn
   forms:
     en: [cmc]
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/02-the-kink
   prerequisites: [micelle]
 - id: aggregation-number
   term:
@@ -2303,19 +2303,19 @@
     vi: số tập hợp
   forms:
     en: [aggregation numbers]
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/04-sixty-in-a-ball
   prerequisites: [micelle]
 - id: solubilization
   term:
     en: solubilization
     vi: sự hoà tan hoá trong mixen
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/06-what-a-ball-carries
   prerequisites: [micelle]
 - id: self-assembly
   term:
     en: self-assembly
     vi: sự tự sắp xếp
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/01-three-shapes-from-one-number
   prerequisites: [micelle, gibbs-energy]
 - id: wormlike-micelle
   term:
@@ -2323,7 +2323,7 @@
     vi: mixen dạng sợi
   forms:
     en: [wormlike micelles]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/02-worms
   prerequisites: [micelle, self-assembly]
 - id: lyotropic-liquid-crystal
   term:
@@ -2331,7 +2331,7 @@
     vi: tinh thể lỏng lyotropic
   forms:
     en: [lyotropic liquid crystals]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/03-crystals-that-flow
   prerequisites: [self-assembly]
 - id: vesicle
   term:
@@ -2339,13 +2339,13 @@
     vi: túi lipid
   forms:
     en: [vesicles]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/04-sheets-close
   prerequisites: [self-assembly]
 - id: bending-energy
   term:
     en: bending energy
     vi: năng lượng uốn
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/04-sheets-close
   prerequisites: [vesicle]
 - id: microemulsion
   term:
@@ -2353,7 +2353,7 @@
     vi: vi nhũ tương
   forms:
     en: [microemulsions]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/05-clear-and-for-ever
   prerequisites: [micelle, interfacial-tension]
 - id: colloid
   term:
@@ -2361,43 +2361,43 @@
     vi: hệ keo
   forms:
     en: [colloids]
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/01-neither-dissolved-nor-lying
   prerequisites: [surface-energy]
 - id: brownian-motion
   term:
     en: Brownian motion
     vi: chuyển động Brown
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/03-the-dance
   prerequisites: [random-walk, colloid]
 - id: gravitational-length
   term:
     en: gravitational length
     vi: độ dài trọng trường
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/04-a-thin-atmosphere
   prerequisites: [boltzmann-distribution, colloid]
 - id: tyndall-effect
   term:
     en: Tyndall effect
     vi: hiệu ứng Tyndall
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/05-light-that-turns-aside
   prerequisites: [colloid]
 - id: rayleigh-scattering
   term:
     en: Rayleigh scattering
     vi: tán xạ Rayleigh
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/05-light-that-turns-aside
   prerequisites: [tyndall-effect]
 - id: dynamic-light-scattering
   term:
     en: dynamic light scattering
     vi: tán xạ ánh sáng động
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/06-size-from-a-flicker
   prerequisites: [brownian-motion, rayleigh-scattering]
 - id: polydispersity
   term:
     en: polydispersity
     vi: độ đa phân tán
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/07-three-tools-three-sizes
   prerequisites: [colloid]
 - id: hamaker-constant
   term:
@@ -2405,7 +2405,7 @@
     vi: hằng số Hamaker
   forms:
     en: [Hamaker constants]
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/01-two-bodies-pull
   prerequisites: [dispersion-force, colloid]
 - id: zeta-potential
   term:
@@ -2413,25 +2413,25 @@
     vi: thế zeta
   forms:
     en: [zeta potentials]
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/02-charge-with-a-cloud
   prerequisites: [double-layer, colloid]
 - id: dlvo-theory
   term:
     en: DLVO theory
     vi: thuyết DLVO
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/03-add-the-two
   prerequisites: [hamaker-constant, debye-length]
 - id: critical-coagulation-concentration
   term:
     en: critical coagulation concentration
     vi: nồng độ keo tụ tới hạn
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/04-how-much-salt
   prerequisites: [dlvo-theory]
 - id: schulze-hardy-rule
   term:
     en: Schulze-Hardy rule
     vi: quy tắc Schulze-Hardy
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/05-three-charges-count-more
   prerequisites: [critical-coagulation-concentration]
 - id: stability-ratio
   term:
@@ -2439,7 +2439,7 @@
     vi: tỉ số bền
   forms:
     en: [stability ratios]
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/06-how-often-do-they-meet
   prerequisites: [dlvo-theory, brownian-motion]
 - id: steric-stabilization
   term:
@@ -2495,3 +2495,286 @@
     vi: tính xúc biến
   home: P8/12-foams-gels-and-guards
   prerequisites: [colloidal-gel]
+# P9 Photochemistry
+- id: photochemical-reaction
+  term:
+    en: photochemical reaction
+    vi: phản ứng quang hoá
+  forms:
+    en: [photochemical reactions]
+  home: P9/01-the-meal-of-light
+  prerequisites: [photon, chemical-reaction]
+- id: laws-of-photochemistry
+  term:
+    en: laws of photochemistry
+    vi: các định luật quang hoá
+  home: P9/01-the-meal-of-light
+  prerequisites: [photochemical-reaction, quantum-yield]
+- id: jablonski-diagram
+  term:
+    en: Jabłoński diagram
+    vi: giản đồ Jabłoński
+  forms:
+    en: [Jabłoński diagrams]
+  home: P9/02-a-map-after-the-flash
+  prerequisites: [photon, singlet-and-triplet, fluorescence]
+- id: internal-conversion
+  term:
+    en: internal conversion
+    vi: sự chuyển nội
+  home: P9/02-a-map-after-the-flash
+  prerequisites: [jablonski-diagram]
+- id: excited-state-lifetime
+  term:
+    en: lifetime of an excited state
+    vi: thời gian sống của trạng thái kích thích
+  forms:
+    en: [lifetimes of excited states]
+  home: P9/02-a-map-after-the-flash
+  prerequisites: [rate-constant, jablonski-diagram]
+- id: vibrational-relaxation
+  term:
+    en: vibrational relaxation
+    vi: sự hồi phục dao động
+  home: P9/02-a-map-after-the-flash
+  prerequisites: [jablonski-diagram]
+- id: stokes-shift
+  term:
+    en: Stokes shift
+    vi: độ dịch chuyển Stokes
+  forms:
+    en: [Stokes shifts]
+  home: P9/03-the-glow
+  prerequisites: [fluorescence, vibrational-relaxation]
+- id: mirror-image-rule
+  term:
+    en: mirror-image rule
+    vi: quy tắc đối xứng gương
+  forms:
+    en: [mirror image]
+  home: P9/03-the-glow
+  prerequisites: [fluorescence, franck-condon-principle]
+- id: kasha-rule
+  term:
+    en: Kasha's rule
+    vi: quy tắc Kasha
+  home: P9/03-the-glow
+  prerequisites: [fluorescence, internal-conversion]
+- id: intersystem-crossing
+  term:
+    en: intersystem crossing
+    vi: sự chuyển giữa các hệ
+  home: P9/04-forbidden-afterglow
+  prerequisites: [singlet-and-triplet, jablonski-diagram]
+- id: heavy-atom-effect
+  term:
+    en: heavy-atom effect
+    vi: hiệu ứng nguyên tử nặng
+  home: P9/04-forbidden-afterglow
+  prerequisites: [intersystem-crossing]
+- id: phosphorescence
+  term:
+    en: phosphorescence
+    vi: sự lân quang
+  home: P9/04-forbidden-afterglow
+  prerequisites: [intersystem-crossing, excited-state-lifetime]
+- id: singlet-oxygen
+  term:
+    en: singlet oxygen
+    vi: oxy đơn bội
+  home: P9/04-forbidden-afterglow
+  prerequisites: [singlet-and-triplet]
+- id: persistent-luminescence
+  term:
+    en: persistent luminescence
+    vi: sự phát quang kéo dài
+  forms:
+    en: [light from traps]
+  home: P9/04-forbidden-afterglow
+  prerequisites: [phosphorescence, activation-energy]
+- id: actinometer
+  term:
+    en: actinometer
+    vi: quang lượng kế hoá học
+  forms:
+    en: [actinometers]
+  home: P9/05-counting-photons
+  prerequisites: [quantum-yield]
+- id: stern-volmer-law
+  term:
+    en: Stern-Volmer law
+    vi: định luật Stern-Volmer
+  home: P9/06-putting-out-the-light
+  prerequisites: [quenching, excited-state-lifetime]
+- id: static-quenching
+  term:
+    en: static quenching
+    vi: sự dập tắt tĩnh
+  home: P9/06-putting-out-the-light
+  prerequisites: [stern-volmer-law, equilibrium-constant]
+- id: excimer
+  term:
+    en: excimer
+    vi: excime
+  forms:
+    en: [excimers, exciplex, exciplexes]
+  home: P9/06-putting-out-the-light
+  prerequisites: [fluorescence, quenching]
+- id: forster-transfer
+  term:
+    en: Förster energy transfer
+    vi: sự truyền năng lượng Förster
+  home: P9/07-energy-that-jumps
+  prerequisites: [quenching, excited-state-lifetime]
+- id: forster-radius
+  term:
+    en: Förster distance
+    vi: khoảng cách Förster
+  forms:
+    en: [Förster distances]
+  home: P9/07-energy-that-jumps
+  prerequisites: [forster-transfer]
+- id: dexter-exchange
+  term:
+    en: Dexter exchange
+    vi: sự trao đổi Dexter
+  home: P9/07-energy-that-jumps
+  prerequisites: [forster-transfer, singlet-and-triplet]
+- id: photosensitizer
+  term:
+    en: photosensitizer
+    vi: chất nhạy quang
+  forms:
+    en: [photosensitizers]
+  home: P9/07-energy-that-jumps
+  prerequisites: [intersystem-crossing, dexter-exchange]
+- id: photoacid
+  term:
+    en: photoacid
+    vi: axit quang
+  forms:
+    en: [photoacids]
+  home: P9/08-excited-molecules-are-new-molecules
+  prerequisites: [acid, jablonski-diagram]
+- id: forster-cycle
+  term:
+    en: Förster cycle
+    vi: chu trình Förster
+  home: P9/08-excited-molecules-are-new-molecules
+  prerequisites: [photoacid]
+- id: excited-state-redox
+  term:
+    en: redox of an excited state
+    vi: tính oxi hoá khử của trạng thái kích thích
+  home: P9/08-excited-molecules-are-new-molecules
+  prerequisites: [electrode-potential, jablonski-diagram]
+- id: photoisomerization
+  term:
+    en: photoisomerization
+    vi: sự đồng phân hoá quang
+  forms:
+    en: [photoisomerizations]
+  home: P9/09-bonds-that-turn
+  prerequisites: [cis-trans-isomers, photochemical-reaction]
+- id: photostationary-state
+  term:
+    en: photostationary state
+    vi: trạng thái quang dừng
+  forms:
+    en: [photostationary states]
+  home: P9/09-bonds-that-turn
+  prerequisites: [photoisomerization, quantum-yield]
+- id: conical-intersection
+  term:
+    en: conical intersection
+    vi: giao điểm nón
+  forms:
+    en: [conical intersections]
+  home: P9/09-bonds-that-turn
+  prerequisites: [potential-energy-surface, born-oppenheimer-approximation]
+- id: landau-zener-formula
+  term:
+    en: Landau-Zener formula
+    vi: công thức Landau-Zener
+  home: P9/09-bonds-that-turn
+  prerequisites: [conical-intersection]
+- id: norrish-reactions
+  term:
+    en: Norrish reactions
+    vi: phản ứng Norrish
+  forms:
+    en: [Norrish type I, Norrish type II]
+  home: P9/10-bonds-that-break
+  prerequisites: [photochemical-reaction, radical]
+- id: photodegradation
+  term:
+    en: photodegradation
+    vi: sự lão hoá do ánh sáng
+  forms:
+    en: [ageing in light]
+  home: P9/10-bonds-that-break
+  prerequisites: [autoxidation, chain-scission]
+- id: electrocyclic-reaction
+  term:
+    en: electrocyclic reaction
+    vi: phản ứng điện vòng
+  forms:
+    en: [electrocyclic reactions]
+  home: P9/11-rings-from-light
+  prerequisites: [conjugation, orbital]
+- id: photocycloaddition
+  term:
+    en: photocycloaddition
+    vi: phản ứng cộng vòng quang hoá
+  forms:
+    en: [photocycloadditions]
+  home: P9/11-rings-from-light
+  prerequisites: [orbital, photochemical-reaction]
+- id: excited-oxygen-atom
+  term:
+    en: excited oxygen atom
+    vi: nguyên tử oxy kích thích
+  forms:
+    en: [excited oxygen atoms]
+  home: P9/12-air-in-the-sun
+  prerequisites: [chapman-cycle, singlet-and-triplet]
+- id: latent-image
+  term:
+    en: latent image
+    vi: ảnh ẩn
+  forms:
+    en: [latent images]
+  home: P9/13-light-as-a-tool
+  prerequisites: [photochemical-reaction, band-gap]
+- id: photoresist
+  term:
+    en: photoresist
+    vi: chất cản quang
+  forms:
+    en: [photoresists]
+  home: P9/13-light-as-a-tool
+  prerequisites: [photochemical-reaction, polymer]
+- id: photoredox-catalyst
+  term:
+    en: photoredox catalyst
+    vi: xúc tác quang oxi hoá khử
+  forms:
+    en: [photoredox catalysts]
+  home: P9/13-light-as-a-tool
+  prerequisites: [excited-state-redox, catalyst]
+- id: solar-fuel
+  term:
+    en: solar fuel
+    vi: nhiên liệu mặt trời
+  forms:
+    en: [solar fuels]
+  home: P9/13-light-as-a-tool
+  prerequisites: [photochemical-reaction, band-gap]
+- id: quantum-requirement
+  term:
+    en: quantum requirement
+    vi: số photon cần cho một biến cố
+  forms:
+    en: [quantum requirements]
+  home: P9/14-the-green-machine
+  prerequisites: [quantum-yield, photosystem]

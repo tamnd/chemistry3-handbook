@@ -59,7 +59,7 @@ Here b is the salt water (brine) and s the salt. Full salt water takes $c_\mathr
 
 ::: example ex:qui-kitchen-salt (What we expect)
 Take 200 g of salt water at 22.0 °C and 100 g of salt at 5.0 °C. The measured heat of salt is 0.864 J/(g K) (@ex:qui-salt). So the water has 654 J for each degree and the salt 86 J. They meet at
-$$ T_3 = \frac{654\times22.0 + 86.4\times5.0}{654 + 86.4} = \qty{20.0}{°C}. $$
+$$ T_3 = \frac{654\times\qty{22.0}{} + \qty{86.4}{}\times\qty{5.0}{}}{654 + \qty{86.4}{}} = \qty{20.0}{°C}. $$
 The water gets colder by 2.0 K. Now the way back, with a reading of 20.0 °C:
 $$ c_\mathrm{s} = \frac{\qty{200}{g}\times\qty{3.27}{J/(g.K)}\times\qty{2.0}{K}}{\qty{100}{g}\times\qty{15.0}{K}} = \qty{0.87}{J/(g.K)}, $$
 and one mole, 58.44 g, takes 51 J/(K mol).
