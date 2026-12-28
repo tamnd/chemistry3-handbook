@@ -15,8 +15,8 @@ chbFigure("move-the-money", (function () {
       var x = v.money * v.share / 100, y = v.money - x, a = savedA(x), b = savedB(y);
       var nextA = savedA(x + 0.1) - a, nextB = savedB(y + 0.1) - b, slope = 40 / 3 * Math.exp(-x / 3) - 25 / 6 * Math.exp(-y / 6), say;
       if (Math.abs(slope) < 0.1) say = "top";
-      else if (slope > 0) say = v.share >= 100 ? "all" : "toA";
-      else say = "toB";
+      else if (slope > 0) say = v.share >= 100 ? "all" : "to-a";
+      else say = "to-b";
       return { lives: a + b, nextA: nextA, nextB: nextB, say: say };
     },
     draw: function (v, m, t) {

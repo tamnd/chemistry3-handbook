@@ -1,0 +1,2 @@
+- Fixed: T6 Chapter 4 says how far the gas of T4 Chapter 3 differs from its own, one point of the paper lab reads 0.993 in place of 0.994, and the best temperature at a conversion of 0.70 is given as more than 800 °C.
+- Fixed: Table F in the plan of T6 has the right end of the bed that is fed at 350 °C (463 °C) and the right carbon monoxide of the gas of T4.

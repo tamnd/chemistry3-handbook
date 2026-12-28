@@ -32,7 +32,7 @@ $$ \frac{\Delta p}{L} = \frac{3f}{4}\,\frac{1-\varepsilon}{\varepsilon^3}\,\frac
 :::
 
 The model gives the *form* of the law. It cannot give the numbers in front, because real ways are longer than straight ones, and they open and close. These two numbers have to be measured. Sabri Ergun, a chemical engineer, put them together in 1952 [@wikipediaergun2026]:
-$$ \frac{\Delta p}{L} = 150\,\frac{(1-\varepsilon)^2}{\varepsilon^3}\,\frac{\eta\,u_0}{d_\mathrm{p}^2} + 1.75\,\frac{1-\varepsilon}{\varepsilon^3}\,\frac{\rho\,u_0^2}{d_\mathrm{p}} . $$ {#eq:pum-ergun}
+$$ \frac{\Delta p}{L} = 150\,\frac{(1-\varepsilon)^2}{\varepsilon^3}\,\frac{\eta\,u_0}{d_\mathrm{p}^2} + \qty{1.75}{}\,\frac{1-\varepsilon}{\varepsilon^3}\,\frac{\rho\,u_0^2}{d_\mathrm{p}} . $$ {#eq:pum-ergun}
 
 This is a *correlation*. It is for beds of grains that are all about the same and nearly round, in a vessel that is many grains wide. We did not read the paper of 1952, so we cannot tell you its spread. Trust it as you trust the chart of rough pipes, to one tenth or worse, and less if $\varepsilon$ was guessed.
 
@@ -47,7 +47,7 @@ The two parts of @eq:pum-ergun for a bed of 1 mm grains and water. At small spee
 The first part has the viscosity in it and grows with the speed. It is the smooth flow of Chapter 2. The second part has the density in it and grows with the square of the speed. It is lumps of liquid that hit grains. In a pipe the change from one to the other comes with a jump. In a bed it is gentle, since not all ways change at the same time (@fig:pum-ergun-two-parts).
 
 Which part counts? Divide the second by the first, and a Reynolds number of the grain is left:
-$$ \frac{\text{second}}{\text{first}} = \frac{1.75}{150}\times\frac{\rho\,u_0 d_\mathrm{p}}{\eta(1-\varepsilon)} . $$ {#eq:pum-ratio}
+$$ \frac{\text{second}}{\text{first}} = \frac{\qty{1.75}{}}{150}\times\frac{\rho\,u_0 d_\mathrm{p}}{\eta(1-\varepsilon)} . $$ {#eq:pum-ratio}
 If $\rho u_0d_\mathrm{p}/\eta$ is less than about 1, only the first part counts. In the ground it is nearly always so. There the flow goes with the pressure, and this is why geologists have such a simple law for ground water.
 
 ::: example ex:pum-sand-filter (A filter of sand)

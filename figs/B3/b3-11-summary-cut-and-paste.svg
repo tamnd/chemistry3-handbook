@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-11-summary-cut-and-paste from figs/B3/b3-11-summary-cut-and-paste.py, function four; fig:gtl-summary -->
-<metadata id="m3-figure">{"name": "b3-11-summary-cut-and-paste", "source": "figs/B3/b3-11-summary-cut-and-paste.py", "function": "four", "labels": ["fig:gtl-summary"], "sha256": "fa60142bec66c2ff3decc9ae2b240842df71f37d6ef0580d8e5bf25eda6e54b4", "kind": "story", "alt": "Four fields. 1, does the word stand there: GAATTC in a double strand, one place in 4096. 2, do the ends fit: two pieces with free ends AATT and TTAA. 3, who closes the seam: OH and phosphate side by side, and a ligase. 4, can the reader read it: the words yes, the signs and the introns no."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-summary-cut-and-paste", "source": "figs/B3/b3-11-summary-cut-and-paste.py", "function": "four", "labels": ["fig:gtl-summary"], "sha256": "baf963c4c209bb66bd3894d64b9bfee54a6844e37c6b31b98c5b1bac57500037", "kind": "story", "alt": "Four fields. 1, does the word stand there: GAATTC in a double strand, one place in 4096. 2, do the ends fit: two pieces with free ends AATT and TTAA. 3, who closes the seam: OH and phosphate side by side, and a ligase. 4, can the reader read it: the words yes, the signs and the introns no."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

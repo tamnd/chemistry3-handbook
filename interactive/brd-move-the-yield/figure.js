@@ -33,7 +33,7 @@ chbFigure("brd-move-the-yield", (function () {
         out.push('<line class="axis" x1="' + t.f2(x(a)) + '" y1="' + Y0 + '" x2="' + t.f2(x(a)) + '" y2="' + (Y0 + 4) + '"/><text class="num" x="' + t.f2(x(a)) + '" y="' + (Y0 + 18) + '" text-anchor="middle">' + a + "</text>");
       });
       out.push('<line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '"/><line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X0 + '" y2="' + Y1 + '"/>');
-      words(8, 18, vi ? "triệu mẫu Anh" : "million acres");
+      words(8, 18, vi ? "triệu acre" : "million acres");
       out.push('<line x1="' + X0 + '" y1="' + t.f2(y(LAND)) + '" x2="' + X1 + '" y2="' + t.f2(y(LAND)) + '" stroke-width="2" stroke-dasharray="7 4" ' + ink("stroke", WHEAT) + "/>");
       curve(HIS, 'stroke-width="1.6" stroke-dasharray="3 3" ' + ink("stroke", GREY));
       curve(v.crop, 'stroke-width="2.8" ' + ink("stroke", BLUE));
@@ -46,7 +46,7 @@ chbFigure("brd-move-the-yield", (function () {
       words(166, 18, vi ? "cần, của bạn" : "need, yours");
       words(280, 18, vi ? "ở 12,7" : "at 12.7");
       out.push('<line x1="342" y1="14" x2="366" y2="14" stroke-width="2" stroke-dasharray="7 4" ' + ink("stroke", WHEAT) + "/>");
-      words(372, 18, vi ? "tất cả đất" : "all the land");
+      words(372, 18, vi ? "toàn bộ đất" : "all the land");
       words((X0 + X1) / 2, H - 10, vi ? "năm" : "year", 'text-anchor="middle"');
       return out.join("");
     },

@@ -1,4 +1,5 @@
-"""P1, Chapter 2, fig:mol-battery-setup. A battery, a meter, two pencils in water, and a tube that catches the hydrogen."""
+"""P1, Chapter 2, fig:mol-battery-setup. A battery, five resistors side by side with a meter
+across them, two pencils in water, and a tube that catches the hydrogen. 60 mA through 20 ohm is 1.20 V."""
 
 import math
 
@@ -7,6 +8,8 @@ from _p1_02 import EURO1, MARK, tint
 from chb.figlib import FULL, figure
 from chb.figlib import chem as ch
 
+GROUP = 100 / 5                               # ohm, five resistors of 100 ohm side by side
+assert abs(0.060 * GROUP - 1.20) < 1e-9 and abs(0.100 * GROUP - 2.00) < 1e-9
 GRAPHITE = tint("ink", 0.25)
 BORE = 0.75                                   # cm, the inner radius of a barrel for 10 mL
 PER_ML = 1 / (math.pi * BORE ** 2)            # cm of the scale for 1 mL
@@ -33,7 +36,8 @@ def pencil(c, tip, dry, side):
         alt="A wide bowl with water. The wet point of the pencil on the left, joined to the negative pole of a 9 volt "
             "battery, is under the open wide end of a syringe barrel that stands in the water with its closed tip up. "
             "Bubbles rise into the barrel, and gas fills its upper part down to 4.8 mL. The pencil on the right is far "
-            "from the barrel, its bubbles go into the air, and it is joined through a meter to the positive pole.")
+            "from the barrel, its bubbles go into the air, and it is joined through a group of five resistors, side by side, "
+            "to the positive pole. A meter is joined to the two ends of the group and shows 1.20 volts.")
 def battery_setup(c):
     left, right = 2.6, 21.0
     c.path([(left, 0.25), (right, 0.25), (right, LEVEL), (left, LEVEL)], color=None, closed=True, fill=tint("accent", 0.86))
@@ -68,20 +72,32 @@ def battery_setup(c):
     c.label((12.7, 10.15), "-", pos="center", gap=0)
     c.label((13.9, 10.15), "+", pos="center", gap=0)
     c.text((13.3, 8.7), "9 V")
-    c.rounded_rect(17.3, 7.2, 20.3, 10.8, 0.25, width=1.0, fill=tint("ink", 0.88))
-    c.rounded_rect(17.65, 9.1, 19.95, 10.4, 0.08, width=0.6, fill="white")
-    c.text((18.8, 9.75), "60.0")
-    c.text((18.8, 8.3), "mA")
+    c.rounded_rect(16.0, 7.2, 19.0, 10.8, 0.25, width=1.0, fill=tint("ink", 0.88))
+    c.rounded_rect(16.35, 9.1, 18.65, 10.4, 0.08, width=0.6, fill="white")
+    c.text((17.5, 9.75), f"{0.060 * GROUP:.2f}")
+    c.text((17.5, 8.3), "V")
+    # five resistors, side by side, between two clips
+    up, down, middle = 11.0, 7.0, 22.6
+    for i in range(5):
+        rx = middle + (i - 2) * 0.72
+        c.path([(middle, up), (rx, up - 0.55), (rx, down + 0.55), (middle, down)], width=0.7)
+        c.rounded_rect(rx - 0.24, 8.1, rx + 0.24, 9.9, 0.1, width=0.8, fill=tint(EURO1, 0.75))
+    for y in (up, down):
+        c.point((middle, y), r=2.4)
     # the wires
     c.path([(1.0, 5.6), (1.0, 12.1), (12.7, 12.1), (12.7, 10.95)], width=1.1)
-    c.path([(13.9, 10.95), (13.9, 12.1), (18.8, 12.1), (18.8, 10.8)], width=1.1)
-    c.path([(18.8, 7.2), (18.8, 6.5), (22.6, 6.5), (22.6, 5.6)], width=1.1)
+    c.path([(13.9, 10.95), (13.9, 12.1), (22.6, 12.1), (22.6, 11.0)], width=1.1)
+    c.path([(22.6, 7.0), (22.6, 5.6)], width=1.1)
+    c.path([(17.5, 10.8), (17.5, 11.35), (20.3, 11.35), (20.3, 11.0), (22.6, 11.0)], width=0.8, color=MARK)
+    c.path([(17.5, 7.2), (17.5, 6.6), (20.3, 6.6), (20.3, 7.0), (22.6, 7.0)], width=0.8, color=MARK)
     c.arrow((6.9, 12.5), (4.3, 12.5), color=MARK, width=1.3)
     c.text((6.9, 12.5), "electrons", pos="right", color=MARK)
     # the names
     c.text((1.0, 6.4), "negative pencil", pos="right", gap=5)
     c.text((22.6, 5.0), "positive", pos="right", gap=4)
     c.text((22.6, 4.1), "pencil", pos="right", gap=4)
+    c.text((24.4, 9.4), "five", pos="right", gap=4)
+    c.text((24.4, 8.5), "resistors", pos="right", gap=4)
     c.text((x + 0.42, TOP + 0.95), "clay", pos="right")
     c.text((x - BORE, 8.2), "hydrogen", pos="left")
     c.text((11.9, 2.4), "water with", pos="center")

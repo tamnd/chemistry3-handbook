@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure e2-08-bloom-and-rot from figs/E2/e2-08-green.py, function bloom; fig:bod-bloom -->
-<metadata id="m3-figure">{"name": "e2-08-bloom-and-rot", "source": "figs/E2/e2-08-green.py", "function": "bloom", "labels": ["fig:bod-bloom"], "sha256": "c1a25e1890a0c607ee0a71ef9421697cfad23bd27aefa304424fe2805a3bd8ca", "kind": "drawing", "sidecar": "32c1d7f0d2d113e0f3ae54859f28bf55e4d6e9af8a6ae9276dc0e45ecad5cf09", "alt": "A lake cut open. Above, a warm layer with light and many green algae, from which oxygen goes up to the air. Below, a dark cold layer with brown dead algae that sink. Between them a broken line, the border. An arrow of oxygen from above is stopped there by a cross. On the ground lies mud."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-bloom-and-rot", "source": "figs/E2/e2-08-green.py", "function": "bloom", "labels": ["fig:bod-bloom"], "sha256": "c1a25e1890a0c607ee0a71ef9421697cfad23bd27aefa304424fe2805a3bd8ca", "kind": "drawing", "sidecar": "f9592440fdf72c2377246127d11f429ddb8aba52cf1db064180795cb997b3c20", "alt": "A lake cut open. Above, a warm layer with light and many green algae, from which oxygen goes up to the air. Below, a dark cold layer with brown dead algae that sink. Between them a broken line, the border. An arrow of oxygen from above is stopped there by a cross. On the ground lies mud."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

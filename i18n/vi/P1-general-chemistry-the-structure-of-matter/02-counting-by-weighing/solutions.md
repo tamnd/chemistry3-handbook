@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/solutions.md
-source_hash: c9490abb
+source_hash: 3c6c7bab
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -212,7 +212,7 @@ $V_\mathrm{dry} = 5{,}4 \times 0{,}9683 = 5{,}23$ mL, tức $2{,}109\times10^{-4
 
 - *Không khí trong ống lúc đầu.* Một cái bọt dưới đầu bịt kín trông như chẳng có gì. Cách thử: đổ đầy ống, không bật dòng điện, và đọc sau mười phút. Hãy đọc thể tích lúc bắt đầu mỗi lần đo rồi trừ nó đi.
 - *Oxygen từ cây bút chì dương.* Cách thử: đặt hai cây bút chì xa nhau hơn, hoặc dựng một vách ngăn ở giữa, rồi đo lại. Nếu thể tích giảm xuống 4,8 mL thì đúng là nó.
-- *Đồng hồ đo chỉ dòng điện quá nhỏ.* Khi đó số electron đã đi qua nhiều hơn số bạn đếm. Cách thử: nối thêm đồng hồ thứ hai vào cùng vòng kín. Hai đồng hồ phải chỉ như nhau.
+- *Đồng hồ đo chỉ dòng điện quá nhỏ.* Khi đó số electron đã đi qua nhiều hơn số bạn đếm. Cách thử: đọc điện áp trên cùng nhóm điện trở ấy bằng một đồng hồ thứ hai. Hai đồng hồ phải chỉ như nhau.
 
 Pin ấm hay bàn tay ấm ở gần ống cũng đẩy về phía này, nhưng 2 K chỉ làm lệch 1,1 phần trăm. Muốn lệch 12 phần trăm thì khí phải ấm hơn chừng 20 K, và bạn sẽ sờ thấy ngay. Sai sót quen thuộc về phía kia là mất khí: bọt nổi bên cạnh ống, hoặc hydrogen tan vào nước. Nó làm kết quả quá *lớn*.
 :::

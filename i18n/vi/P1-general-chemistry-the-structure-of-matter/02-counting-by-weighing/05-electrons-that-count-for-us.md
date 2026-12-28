@@ -1,7 +1,7 @@
 ---
 title: Những electron đếm hộ ta
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/05-electrons-that-count-for-us.md
-source_hash: 7250ad4d
+source_hash: a3cf878d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -48,10 +48,10 @@ Hãy kiểm lại như người làm kế toán. Bên nào cũng có bốn nguy�
 Một vòng kín. Trong bất cứ khoảng thời gian nào, số electron đi vào ở bên trái cũng bằng số electron đi ra ở bên phải và qua đồng hồ. Trong nước thì các ion di chuyển, và chúng mang cùng điện tích ấy.
 :::
 
-@fig:mol-battery-setup vẽ tất cả trên mặt bàn. Một cái ống đứng trùm lên cây bút chì âm, miệng hở chìm dưới nước. Đó là vỏ của một ống tiêm nhựa. Hydrogen dâng lên trong ống và đẩy nước xuống, và vạch chia cho biết thể tích.
+@fig:mol-battery-setup vẽ tất cả trên mặt bàn. Ở đó đồng hồ đo không nằm ngay trong vòng. Trong vòng là năm điện trở mắc song song, gộp lại có 20 ôm, và đồng hồ đọc điện áp trên chúng. Chia điện áp ấy cho 20 ôm thì được dòng điện. Một cái ống đứng trùm lên cây bút chì âm, miệng hở chìm dưới nước. Đó là vỏ của một ống tiêm nhựa. Hydrogen dâng lên trong ống và đẩy nước xuống, và vạch chia cho biết thể tích.
 
 ::: figure fig:mol-battery-setup {fig=p1-02-battery-setup width=1}
-Một viên pin, một đồng hồ đo, một cái ống có vạch chia và hai cây bút chì trong nước. Chỉ cây bút chì âm nằm dưới ống. Oxygen của cây kia bay ra ngoài không khí.
+Một viên pin, năm điện trở với đồng hồ đo mắc hai đầu, một cái ống có vạch chia và hai cây bút chì trong nước. Chỉ cây bút chì âm nằm dưới ống. Oxygen của cây kia bay ra ngoài không khí.
 :::
 
 ::: remark rem:mol-battery-not-yet (Xin đừng lắp nó theo trang này)

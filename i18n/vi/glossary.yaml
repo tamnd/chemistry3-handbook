@@ -7901,6 +7901,11 @@ entries:
     home: F6
     source: choice of this project
     note: the sharp line of one element in the X-rays that it sends out, a word of history here. No school or university textbook was opened for this term yet
+  - en: macromolecular hypothesis
+    vi: giả thuyết đại phân tử
+    home: F6
+    source: choice of this project
+    note: the idea of Staudinger that rubber and cotton are long molecules held by ordinary bonds. No school or university textbook was opened for this term yet
   - en: phlogiston
     vi: phlogiston
     home: F6
@@ -8870,6 +8875,21 @@ entries:
     home: T2
     source: choice of this project
     note: "a fluid that runs more easily when it is pushed faster. No textbook was opened for this term yet"
+  - en: shear rate
+    vi: tốc độ cắt
+    home: T2
+    source: choice of this project
+    note: "the slope of the speed across a gap. No textbook was opened for this term yet"
+  - en: start stress
+    vi: ứng suất khởi đầu
+    home: T2
+    source: choice of this project
+    note: "the stress below which a liquid like ketchup does not run; other books: yield stress, giới hạn chảy. No textbook was opened for this term yet"
+  - en: drag
+    vi: lực cản
+    home: T2
+    source: choice of this project
+    note: "the force of a fluid against a thing that moves through it. No textbook was opened for this term yet"
   - en: heat flux
     vi: mật độ dòng nhiệt
     home: T2

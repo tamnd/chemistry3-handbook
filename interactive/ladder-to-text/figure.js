@@ -10,7 +10,7 @@ chbFigure("ladder-to-text", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var a = v.rung ? TEXT[v.rung - 1] : "";
-      return { read: v.rung, left: TEXT.length - v.rung, say: v.rung === 0 ? "start" : v.rung === TEXT.length ? "done" : a };
+      return { read: v.rung, left: TEXT.length - v.rung, say: v.rung === 0 ? "start" : v.rung === TEXT.length ? "done" : "lane-" + a.toLowerCase() };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';

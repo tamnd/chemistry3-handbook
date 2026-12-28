@@ -17,7 +17,7 @@ Four clips of plain steel lie in four open glasses for one week. Before you begi
 
 One more guess before you start. Which of A and B will have lost more iron after a week, and can the map tell you? ______
 
-::: lab lab:pou-four-clips (Four clips for a week) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 14 g, washing-soda 5 g 2.5 %, paper-clips 10 pieces, zinc-strip 1 piece, copper-strip 1 piece, ph-paper 4 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:pou-four-clips (Four clips for a week) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 14 g, washing-soda 5 g 2.5 %, paper-clips 10 pieces, zinc-strip 1 piece, copper-strip 1 piece, ph-paper 4 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 You need an hour on the first day and ten minutes on each of six other days. Read the safety box to its end first. The adult reads it, too.
 

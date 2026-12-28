@@ -76,5 +76,5 @@ Với mỗi lỗi, bạn nói được con số dời về phía nào, trước 
 :::
 
 ::: figure fig:gnt-check-ends {fig=m1-02-check-mass-from-ends width=1}
-Cho @chk:gnt-mass-from-ends. Các giá trị là bịa ra.
+Cho @chk:gnt-mass-from-ends. Các giá trị do chúng tôi đặt ra.
 :::

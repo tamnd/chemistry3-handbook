@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-09-check-sink from figs/E2/e2-09-graphs.py, function sink; fig:tap-check-sink -->
-<metadata id="m3-figure">{"name": "e2-09-check-sink", "source": "figs/E2/e2-09-graphs.py", "function": "sink", "labels": ["fig:tap-check-sink"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "a568938203ead1c2b0b15abe870a96784b7960b6b100b68505be40d94083bf92", "alt": "Days for 3 metres against the diameter in micrometres, both in powers of ten. A falling line with three dots. A lies at 1 micrometre and 39 days, B at 2.3 micrometres and 7 days, C at 16 micrometres and 0.15 days."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-check-sink", "source": "figs/E2/e2-09-graphs.py", "function": "sink", "labels": ["fig:tap-check-sink"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "c7ae66a76a137cbff721ade26739bf92dc043b827942944d3678a0780aa83031", "alt": "Days for 3 metres against the diameter in micrometres, both in powers of ten. A falling line with three dots. A lies at 1 micrometre and 39 days, B at 2.3 micrometres and 7 days, C at 16 micrometres and 0.15 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

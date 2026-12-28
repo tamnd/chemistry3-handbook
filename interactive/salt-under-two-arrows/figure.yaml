@@ -43,12 +43,13 @@ say:
     en: "More strands mean more meetings, so more pairs hold. But ten times the strands move the line less than ten times the salt."
     vi: "Nhiều mạch hơn thì gặp nhau nhiều hơn, nên nhiều cặp bám được hơn. Nhưng tăng mạch mười lần chỉ dời đường này ít hơn tăng muối mười lần."
 # Computed with melting() of figs/B3/_b3_numbers.py.
+# Computed a second time by an own program with thirty digits.
 checks:
   - in: {salt: -2, strands: 0}
-    out: {right: 49.5, left: 49.5, say: little}
+    out: {right: 49.45191553864, left: 49.52812549911, say: little}
   - in: {salt: 0, strands: 0}
-    out: {right: 72.7, left: 72.9, say: much}
+    out: {right: 72.7210921029, left: 72.94146886579, say: much}
   - in: {salt: -1, strands: -1}
-    out: {right: 57.4, left: 57.4, say: strands}
+    out: {right: 57.41119139586, left: 57.35370518564, say: strands}
   - in: {salt: -1.3, strands: 0}
-    out: {water: 0.05, say: page}
+    out: {water: 0.05011872336273, say: page}

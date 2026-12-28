@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure b3-14-check-is-it-exact from figs/B3/b3-14-check-is-it-exact.py, function is_it_exact; fig:cpr-check-exact -->
-<metadata id="m3-figure">{"name": "b3-14-check-is-it-exact", "source": "figs/B3/b3-14-check-is-it-exact.py", "function": "is_it_exact", "labels": ["fig:cpr-check-exact"], "sha256": "d812ea64188b391a344eaffa8746832143d1b170775e101b64576e1197344f7b", "kind": "graph", "alt": "A graph with five crosses for 0, 1, 2, 3 and 4 wrong letters. On a scale from 0.0001 to 10,000 the crosses rise: the first lies a little above 0.0001, the second a little above 0.01, the third just under 1, the fourth between 1 and 100, the fifth a little above 100."}</metadata>
+<metadata id="m3-figure">{"name": "b3-14-check-is-it-exact", "source": "figs/B3/b3-14-check-is-it-exact.py", "function": "is_it_exact", "labels": ["fig:cpr-check-exact"], "sha256": "472ee9fa723e09733f0dd73d7ddc84ba3fac9b63683aaf8f653e7ce4a85057ec", "kind": "graph", "alt": "A graph with five crosses for 0, 1, 2, 3 and 4 wrong letters. On a scale from 0.0001 to 10,000 the crosses rise: the first lies a little above 0.0001, the second a little above 0.01, the third just under 1, the fourth between 1 and 100, the fifth a little above 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

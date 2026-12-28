@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: note {for=history}
-*Số đồng phân.* Bài giảng in $10^{1270}$ cho một protein có mỗi loại 50 mẩu trong 20 amino acid. Chúng tôi tính ra $10^{1278}$ (@exr:gnt-count-the-isomers). Ý của bài giảng đứng vững như nhau với cả hai con số.
+*Số đồng phân.* Bài giảng in $10^{1270}$ cho một protein gồm 20 loại amino acid, mỗi loại 50 mẩu. Chúng tôi tính ra $10^{1278}$ (@exr:gnt-count-the-isomers). Ý của bài giảng đứng vững như nhau với cả hai con số.
 :::
 
 ## Ngày nay dùng ở đâu

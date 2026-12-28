@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-09-grains-push-apart from figs/E2/e2-09-grains.py, function push; fig:tap-grains-push-apart -->
-<metadata id="m3-figure">{"name": "e2-09-grains-push-apart", "source": "figs/E2/e2-09-grains.py", "function": "push", "labels": ["fig:tap-grains-push-apart"], "sha256": "2acb1d11aa66890ccb779f79f4708a4a0acc7c56394c8fc840c2c813b772d6d7", "kind": "drawing", "sidecar": "1c0ad81ea700bd3f93ede036966a51c024cfaba2897d59f5557d1e8b99c293cb", "alt": "Left, two brown grains with minus signs, each inside a pale cloud of small plus signs. The clouds touch, and two arrows point away from each other. Right, a curve of energy against distance: from the right it climbs a hill, and left of the hill it falls into a deep hole."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-grains-push-apart", "source": "figs/E2/e2-09-grains.py", "function": "push", "labels": ["fig:tap-grains-push-apart"], "sha256": "2acb1d11aa66890ccb779f79f4708a4a0acc7c56394c8fc840c2c813b772d6d7", "kind": "drawing", "sidecar": "ec192abd52fed0a82705129e906bf59fc15691c5af5816770c69e52877fec6e8", "alt": "Left, two brown grains with minus signs, each inside a pale cloud of small plus signs. The clouds touch, and two arrows point away from each other. Right, a curve of energy against distance: from the right it climbs a hill, and left of the hill it falls into a deep hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,7 +10,7 @@ A strip of zinc and a strip of copper stand in vinegar. You let the current grow
 
 Write your prediction before you start: from the first step to the last the current grows by a factor of ______. The voltage falls by a factor of ______, because ______.
 
-::: lab lab:btv-seven-resistors (Seven resistors) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="vinegar 200 mL 5 %, zinc-strip 1 piece, copper-strip 1 piece, resistor 5 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:btv-seven-resistors (Seven resistors) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="vinegar 200 mL 5 %, zinc-strip 1 piece, copper-strip 1 piece, resistor 5 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 You read one voltage fourteen times. The whole lab takes about an hour, and the strips are in the vinegar for about half of it. Read the safety box to its end before you touch the strips.
 

@@ -1,0 +1,48 @@
+# E3, chapter 14. Two groups by lot out of a crowd in which 3 in 10 smoke. Each draw number has other luck. The still picture is
+# figs/E3/e3-14-draw-a-lot (in e3-14-lots.py), with n = 20 and draw 1.
+inputs:
+  - key: n
+    label: {en: "People in each group", vi: "Số người trong mỗi nhóm"}
+    min: 5
+    max: 60
+    step: 5
+    start: 20
+  - key: draw
+    label: {en: "Number of the draw", vi: "Lần bốc thăm số"}
+    min: 1
+    max: 30
+    step: 1
+    start: 1
+readout:
+  - key: gap
+    label: {en: "Gap between the two shares of smokers, in points", vi: "Chênh lệch tỉ lệ hút thuốc giữa hai nhóm, điểm phần trăm"}
+    digits: 0
+  - key: typical
+    label: {en: "Typical gap for this size, in points", vi: "Chênh lệch thường gặp với cỡ nhóm này, điểm phần trăm"}
+    digits: 0
+say:
+  even:
+    en: "The gap is of the usual size or smaller. Nobody asked who smokes, and still it comes out about even."
+    vi: "Chênh lệch ở mức thường gặp hoặc nhỏ hơn. Không ai hỏi ai hút thuốc, vậy mà hai nhóm vẫn gần bằng nhau."
+  wide:
+    en: "The gap is wider than usual. Among many draws there are always some like this one."
+    vi: "Chênh lệch rộng hơn mức thường gặp. Trong nhiều lần bốc thăm luôn có vài lần như vậy."
+  odd:
+    en: "The lot went badly wrong this time. With larger groups the gap would be smaller."
+    vi: "Lần này lá thăm chia rất lệch. Với nhóm lớn hơn, chênh lệch sẽ nhỏ hơn."
+# The typical gap is 100 sqrt(0.42 / n). The draws are repeated in Python by figs/E3/_e3_14.py (drawn_groups).
+checks:
+  - in: {n: 20, draw: 1}
+    out: {a: 8, b: 4, gap: 20.0, typical: 14.491376746189438, say: wide}
+  - in: {n: 20, draw: 2}
+    out: {a: 6, b: 6, gap: 0.0, typical: 14.491376746189438, say: even}
+  - in: {n: 5, draw: 1}
+    out: {a: 1, b: 2, gap: 20.0, typical: 28.982753492378876, say: even}
+  - in: {n: 60, draw: 3}
+    out: {a: 23, b: 13, gap: 16.666666666666668, typical: 8.366600265340756, say: wide}
+  - in: {n: 20, draw: 30}
+    out: {a: 9, b: 3, gap: 30.0, typical: 14.491376746189438, say: odd}
+  - in: {n: 10, draw: 7}
+    out: {a: 4, b: 2, gap: 20.0, typical: 20.493901531919196, say: even}
+  - in: {n: 5, draw: 4}
+    out: {a: 2, b: 1, gap: 20.0, typical: 28.982753492378876, say: even}
