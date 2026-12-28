@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-04-two-gases-after-the-stop from figs/E2/e2-04-sky.py, function gases; fig:ozn-two-gases -->
-<metadata id="m3-figure">{"name": "e2-04-two-gases-after-the-stop", "source": "figs/E2/e2-04-sky.py", "function": "gases", "labels": ["fig:ozn-two-gases"], "sha256": "ffdc47c7ef2bd5e3ffe42019bc5afdf5a1dd7a13c573c36b183f018025064ef4", "kind": "graph", "sidecar": "9fabf78ddd2ec28a1b28bd67c429e39e9960887d0c0a0e2872cc9bafcbcf76dd", "alt": "Two gases in the air from 1979 to 2019. CFC-12 rises from 289 to 544 parts per trillion in 2002 and falls slowly to 505 in 2019. A dashed line shows it with the tap shut, at 461 in 2019. Trichloroethane rises from 77 to 130 in 1992 and falls to 1.6 in 2019."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-two-gases-after-the-stop", "source": "figs/E2/e2-04-sky.py", "function": "gases", "labels": ["fig:ozn-two-gases"], "sha256": "23b8eb2e6157758a40f5c9d5d3a537e7c252638d4a1d8e5913bd987bf7a2fa81", "kind": "graph", "sidecar": "a1b4f06346d734d08501ca05c89fdef57a1e4d7c83f9487a2ff2f6371b57d50d", "alt": "Two gases in the air from 1979 to 2019. CFC-12 rises from 289 to 544 parts per trillion in 2002 and falls slowly to 505 in 2019. A dashed line shows it with the tap shut, at 461 in 2019. Trichloroethane rises from 77 to 130 in 1992 and falls to 1.6 in 2019."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

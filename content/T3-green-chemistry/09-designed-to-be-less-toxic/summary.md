@@ -25,7 +25,7 @@ On the left, design: three gates, reach, uptake and act, and shutting any one of
 
 | Formula | Meaning | Where |
 | ------------------------------------------- | -------------------------------------------------- | --------------------- |
-| three gates: reach, uptake, act | shut any one and no harm follows | @sec:dlt-reach |
+| three gates: reach, uptake, act | shut any one and no harm inside the body follows | @sec:dlt-reach |
 | $\dfrac{fs}{fs+(1-c)(1-s)}$ | what a yes is worth, with finds $f$, clears $c$, harm share $s$ | @eq:dlt-value-of-a-yes |
 | $s^\star=\dfrac{1-c}{f+1-c}$ | the harm share below which a yes is worth less than a coin | @sec:dlt-worth |
 | finds $\times$ finds | share caught by two independent tests, both must flag | @fig:dlt-two-in-a-row |

@@ -1,0 +1,7 @@
+# Table 3 of the study, with the width of the beads from its text. Typed on 2026-12-28.
+quantity,value,unit
+rate_constant,0.0014,1/s
+effectiveness_factor,0.598,1
+thiele_modulus,1.215,1
+effective_diffusivity,0.0000027,cm2/s
+bead_width,3.2,mm

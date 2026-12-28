@@ -1,0 +1,4 @@
+"each row: one state of the spins": "mỗi hàng: một trạng thái spin"
+"each column: one state of the turning": "mỗi cột: một trạng thái quay"
+"odd $J$: three rows, even $J$: one row": "$J$ lẻ: ba hàng, $J$ chẵn: một hàng"
+"Chairs in rows. J = 0: one row of one chair, 1. J = 1: three rows of three chairs, 9. J = 2: one row of five chairs, 5. J = 3: three rows of seven chairs, 21.": "Những chiếc ghế xếp thành hàng. J = 0: một hàng một ghế, 1. J = 1: ba hàng, mỗi hàng ba ghế, 9. J = 2: một hàng năm ghế, 5. J = 3: ba hàng, mỗi hàng bảy ghế, 21."

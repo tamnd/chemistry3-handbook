@@ -1,0 +1,57 @@
+# P8, chapter 5. A board of 100 equal seats. theta = K p / (1 + K p), with K = 1 per bar at 25 °C and a hold of 30 kJ/mol (chosen numbers).
+# The slider of the pressure holds its logarithm. The still picture is figs/P8/p8-05-pictures.py (sliders). By hand at 25 °C and 1 bar: 1/2.
+inputs:
+  - key: lp
+    label: {en: "Pressure (logarithm of <var>p</var> in bar)", vi: "Áp suất (logarit của <var>p</var> theo bar)"}
+    min: -2
+    max: 1
+    step: 0.05
+    start: 0
+  - key: t
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: 0
+    max: 100
+    step: 5
+    start: 25
+  - key: m
+    label: {en: "Moment", vi: "Thời điểm"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: p
+    label: {en: "Pressure", vi: "Áp suất"}
+    unit: "bar"
+    digits: 2
+  - key: k
+    label: {en: "<var>K</var>", vi: "<var>K</var>"}
+    unit: "1/bar"
+    digits: 2
+  - key: share
+    label: {en: "Share of the seats that are taken", vi: "Tỉ lệ chỗ có phân tử"}
+    unit: "%"
+    digits: 0
+say:
+  few:
+    en: "Nearly empty. Twice the pressure gives nearly twice as many molecules."
+    vi: "Gần như trống. Áp suất tăng gấp đôi thì số phân tử cũng tăng gần gấp đôi."
+  middle:
+    en: "Move the moment. The number stays, and the seats change."
+    vi: "Hãy đổi thời điểm. Số phân tử giữ nguyên, nhưng chỗ ngồi thay đổi."
+  full:
+    en: "Nearly full. More pressure adds hardly anything, and still molecules come and go."
+    vi: "Gần đầy. Tăng áp suất gần như không thêm được gì, nhưng phân tử vẫn đến và đi."
+checks:
+  - in: {lp: 0, t: 25, m: 1}
+    out: {p: 1.000000000, k: 1.000000000, share: 50.000000000, say: middle}
+  - in: {lp: -2, t: 0, m: 1}
+    out: {p: 0.010000000, k: 3.027147299, share: 2.938203549, say: few}
+  - in: {lp: -2, t: 100, m: 20}
+    out: {p: 0.010000000, k: 0.087828218, share: 0.087751148, say: few}
+  - in: {lp: 1, t: 0, m: 3}
+    out: {p: 10.000000000, k: 3.027147299, share: 96.802197324, say: full}
+  - in: {lp: 1, t: 100, m: 2}
+    out: {p: 10.000000000, k: 0.087828218, share: 46.759863405, say: middle}
+  - in: {lp: 0.5, t: 50, m: 7}
+    out: {p: 3.162277660, k: 0.392098590, share: 55.355640301, say: middle}

@@ -1,0 +1,16 @@
+key: prince2010
+type: article
+authors: [Michael Prince, Margot Vigeant, Katharyn Nottis]
+title: "Assessing Misconceptions of Undergraduate Engineering Students in the Thermal Sciences"
+journal: International Journal of Engineering Education
+volume: 26
+issue: 4
+year: 2010
+pages: 880-890
+url: https://www.ijee.ie/articles/Vol26-4/14_Ijee2336.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the questions on rate and amount, and their results. The study is on heat, and not on reactors."
+uses:
+  T6/01: "Students of engineering who mix up what makes a change fast with what decides how far it goes."
+  T6/04: "Students of engineering who mix up speed and amount with heat, beside the wrong idea that hotter gives more."

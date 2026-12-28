@@ -9,3 +9,4 @@ open: true
 note: A collection of measured self-diffusion coefficients of water from nine papers, printed in µm²/ms. We use Table 2, twelve values from 0 to 100 °C measured with a diaphragm cell by A. J. Easteal, W. E. Price and L. A. Woolf, 1989, with an error of 0.2 percent. The page says that these values are calculated from the results for water with heavy oxygen, times 1.0105. The original paper was not read.
 uses:
   T2/01: "The diffusion coefficient of water in water from 0 to 50 °C."
+  T6/09: "The diffusion coefficient of water from 25 to 50 °C, for the size and the energy of diffusion in a liquid."

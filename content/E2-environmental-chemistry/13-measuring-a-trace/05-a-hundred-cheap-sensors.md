@@ -41,7 +41,7 @@ What the box says for each microgram of the station, on days of different humidi
 :::
 
 What a box does wrong in the same way each time, one can take away again. The group tried many formulas and chose a plain one:
-$$ c = 0.524\,c_\text{box} - 0.0862\,H + 5.75 . $$ {#eq:trc-correction}
+$$ c = \qty{0.524}{}\,c_\text{box} - \qty{0.0862}{}\,H + \qty{5.75}{} . $$ {#eq:trc-correction}
 Here $c$ and $c_\text{box}$ are in µg/m³, and $H$ is the relative humidity in percent, measured in the box. There is no theory in the numbers. They are the ones that fit the pairs best.
 
 ::: example ex:trc-correct (One humid evening)

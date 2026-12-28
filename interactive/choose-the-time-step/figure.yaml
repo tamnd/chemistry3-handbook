@@ -1,0 +1,43 @@
+# Q2, chapter 9. The total energy of the 108 balls, for each ball, minus that of the start, for five time steps (data/Q2/argon-108:
+# traces.csv). The still picture is figs/Q2/q2-09-choose-the-time-step.py. 1307 fs is the time of one swing of a pair of argon balls near the
+# lowest place of the pair curve. Values over 9 kJ/mol are written as 9.
+inputs:
+  - key: dt
+    label: {en: "Time step (fs)", vi: "Bước thời gian (fs)"}
+    min: 20
+    max: 100
+    step: 20
+    start: 40
+readout:
+  - key: part
+    label: {en: "Steps in one swing of a pair", vi: "Số bước trong một dao động của cặp"}
+    unit: ""
+    digits: 0
+  - key: top
+    label: {en: "Highest total energy over the start (9: or more)", vi: "Năng lượng toàn phần cao nhất so với lúc đầu (9: từ 9 trở lên)"}
+    unit: "kJ/mol"
+    digits: 3
+say:
+  flat:
+    en: "The line lies on zero. The error is there, but it is a few thousandths of a kilojoule per mole."
+    vi: "Đường nằm trên số không. Sai số vẫn có, nhưng chỉ vài phần nghìn kilôjun trên mol."
+  shakes:
+    en: "The energy shakes, but it comes back. This step can still be used for argon."
+    vi: "Năng lượng rung lên, nhưng quay trở lại. Bước này vẫn dùng được cho argon."
+  climbs:
+    en: "The energy goes away from the start and does not come back. This run is lost, also when it does not stop."
+    vi: "Năng lượng rời khỏi giá trị ban đầu và không quay lại. Lần chạy này đã hỏng, dù nó không dừng."
+  flies:
+    en: "The balls jump into each other and fly apart. The program does not know that this is wrong. You see it in the total energy."
+    vi: "Các quả cầu nhảy vào nhau rồi bay tung ra. Chương trình không biết đó là sai. Ta thấy điều đó ở năng lượng toàn phần."
+checks:
+  - in: {dt: 20}
+    out: {part: 65.35, top: 0.0026, say: flat}
+  - in: {dt: 40}
+    out: {part: 32.675, top: 0.013, say: shakes}
+  - in: {dt: 60}
+    out: {part: 21.7833333333, top: 0.0957, say: climbs}
+  - in: {dt: 80}
+    out: {part: 16.3375, top: 9, say: flies}
+  - in: {dt: 100}
+    out: {part: 13.07, top: 9, say: flies}

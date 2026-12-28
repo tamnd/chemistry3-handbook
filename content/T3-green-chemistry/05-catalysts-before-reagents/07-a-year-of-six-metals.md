@@ -6,7 +6,7 @@ title: A Year of Six Metals
 
 A catalyst can be perfect in a small flask and still be of no use for the world, because there is not enough of its metal. How soon does this happen? The US Geological Survey writes down each year how much of each metal the mines gave. We have put six rows of it into a small file.
 
-::: lab lab:cbr-how-much-metal (How much product can a year of metal serve?) {kind=data data=metals-in-a-year materials=none}
+::: lab lab:cbr-how-much-metal (How much product can a year of metal serve?) {kind=data data=T3/metals-in-a-year materials=none}
 
 The product weighs 100 g for a mole. The loading is 0.1 mol%, the catalyst is used once, and nothing comes back. You need about 40 minutes.
 

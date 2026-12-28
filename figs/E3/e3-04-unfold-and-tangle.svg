@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-04-unfold-and-tangle from figs/E3/e3-04-unfold-and-tangle.py, function unfold; fig:egg-unfold-and-tangle -->
-<metadata id="m3-figure">{"name": "e3-04-unfold-and-tangle", "source": "figs/E3/e3-04-unfold-and-tangle.py", "function": "unfold", "labels": ["fig:egg-unfold-and-tangle"], "sha256": "4f11494e321b4b057ff129062e64b4b3ba9def18e2e6bd4142e9fb7d32227e82", "kind": "story", "alt": "Three pictures of the same three protein chains, a plain line, a dashed line and a line with beads. First each is folded to a ball by itself. Then each is an open wavy line. Then the three lines cross and are tied to each other at four places marked with rings. Each chain has a dot at both ends, six dots in each picture."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-unfold-and-tangle", "source": "figs/E3/e3-04-unfold-and-tangle.py", "function": "unfold", "labels": ["fig:egg-unfold-and-tangle"], "sha256": "1ae3ab8024f1dd729bd633406ab90dc627489699ea2956297dbd5c86bd698ab9", "kind": "story", "alt": "Three pictures of the same three protein chains, a plain line, a dashed line and a line with beads. First each is folded to a ball by itself. Then each is an open wavy line. Then the three lines cross and are tied to each other at four places marked with rings. Each chain has a dot at both ends, six dots in each picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

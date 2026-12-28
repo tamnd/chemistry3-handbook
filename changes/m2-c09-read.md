@@ -1,0 +1,1 @@
+- Fixed: M2 Chapter 9: a figure in which two sodium ions seemed to go into the crystal and not out of it, how an empty place vanishes, one number, and three lines in the problems.

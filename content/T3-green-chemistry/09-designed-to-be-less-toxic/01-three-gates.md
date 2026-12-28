@@ -40,7 +40,7 @@ This is the gate that the warnings of the next section are about. Chemists have 
 
 A warning before the warnings: this book does not run the chain the other way. It does not tell you which change *opens* a gate or makes a molecule act more strongly. That knowledge exists, and it is kept where it belongs, with the people who need it to keep others safe. Here we only ever close gates.
 
-*One limit of the picture.* Some substances harm the wall itself. A strong acid or a strong base burns the skin, the eye and the gut, and it does not have to be taken up for this. For such a substance only the first gate helps. So "it is not taken up" never means "you may touch it or swallow it".
+*One limit of the picture.* Some substances harm the wall itself. A strong acid or a strong base burns the skin, the eye and the gut, and it does not have to be taken up for this. A fine dust can harm the lung in which it settles, however large its molecules are. For such a substance only the first gate helps. So "it is not taken up" never means "you may touch it or swallow it".
 
 ## Which gate did you close? {#sec:dlt-which-gate}
 

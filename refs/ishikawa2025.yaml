@@ -1,0 +1,14 @@
+key: ishikawa2025
+type: article
+authors: [Yoshihiro Ishikawa, Rachel Lennon, Federico Forneris, Johanna Myllyharju, Antti M. Salo]
+title: "Collagen IV biosynthesis: Intracellular choreography of post-translational modifications"
+journal: "Matrix Biology"
+volume: 140
+year: 2025
+pages: "59-77"
+doi: 10.1016/j.matbio.2025.07.002
+accessed: 2026-12-28
+open: true
+note: "CC BY. Read in parts. The enzyme works without ascorbate for a short time only; hydroxyproline makes the triple helix stable."
+uses:
+  E3/14: "Why collagen needs its OH groups, and the enzyme its vitamin."

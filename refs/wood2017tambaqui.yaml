@@ -10,3 +10,6 @@ pages: "135-151"
 doi: 10.1007/s00360-016-1027-8
 open: false
 note: "Abstract read through Europe PMC, the paper was not opened. A fish of the Amazon in poor water gives off 85 percent of its nitrogen as ammonia and 15 percent as urea, mainly over the gills. The table is in data/B2/nitrogen-of-animals."
+uses:
+  B2/00: "The tables of structures and data at the back."
+  B2/09: "The nitrogen of six animals, in the data lab."

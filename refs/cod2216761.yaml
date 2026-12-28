@@ -1,0 +1,11 @@
+key: cod2216761
+type: web
+title: "Crystallography Open Database, entry 2216761: di-mu-chlorido-bis[chlorido(ethene)platinum(II)]"
+publisher: Crystallography Open Database
+year: 2007
+url: https://www.crystallography.net/cod/2216761.html
+accessed: 2026-12-28
+open: true
+note: "293 K. From N. M. Boag and others, Acta Crystallographica E 63, 2007, page m3103, doi 10.1107/S1600536807059636."
+uses:
+  I3/02: "Platinum to chlorine 225.7 to 227.3 pm at the end and 232.4 to 237.6 pm in the bridge, computed from the record."

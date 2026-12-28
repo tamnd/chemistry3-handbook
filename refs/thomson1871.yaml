@@ -1,0 +1,16 @@
+key: thomson1871
+type: article
+authors: [William Thomson]
+title: "On the equilibrium of vapour at a curved surface of liquid"
+journal: The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science
+volume: 42
+number: 282
+pages: "448-452"
+year: 1871
+doi: 10.1080/14786447108640606
+url: https://doi.org/10.1080/14786447108640606
+accessed: 2026-12-28
+open: false
+note: "Only the title, the author and the date are used, from the record of Crossref. The paper was not read."
+uses:
+  P8/02: "The title and the year of the paper behind the Kelvin equation."

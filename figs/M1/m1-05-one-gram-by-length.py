@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("m1-05-one-gram-by-length", size=(FULL, 2.7), kind="drawing",
-        alt="A bar cut into ten equal parts of 0.1 gram, sorted from the shortest chains on the left to the longest on the right. The parts end at 26, 41, 54, 68, 83, 100, 121, 148 and 193 units. Below each part a bar shows its share of all chains: 41, 16, 10, 8, 7, 5, 5, 4, 3 and 2 percent.")
+        alt="A bar cut into ten equal parts of 0.1 gram, sorted from the shortest chains on the left to the longest on the right. The parts end at 26, 41, 54, 68, 83, 100, 121, 148 and 193 units. Below each part a bar shows its share of all chains: 41, 15, 10, 8, 7, 5, 5, 4, 3 and 2 percent.")
 def gram(c):
     page(c, FULL, 2.7)
     p, ends, shares, mass, n, x = 0.98, [], [], 0.0, 0.0, 0

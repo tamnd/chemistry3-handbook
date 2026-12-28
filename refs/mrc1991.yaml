@@ -1,0 +1,16 @@
+key: mrc1991
+type: article
+authors: [MRC Vitamin Study Research Group]
+last_names: [MRC Vitamin Study Research Group]
+title: "Prevention of neural tube defects: Results of the Medical Research Council Vitamin Study"
+journal: "The Lancet"
+volume: 338
+number: 8760
+year: 1991
+pages: "131-137"
+doi: 10.1016/0140-6736(91)90133-A
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read, at Europe PMC. 1195 completed pregnancies, 27 with a neural tube defect, 6 of them in the groups with folic acid and 21 in the others."
+uses:
+  E3/14: "A trial in which a vitamin did help, and a second mixture did not."
