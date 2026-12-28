@@ -7,7 +7,7 @@ from chb.figlib import figure
 
 @figure("q2-09-lab-marbles-on-paper", size=(FULL, 3.0), kind="drawing",
         alt="A sheet of squared paper. A scale of distance runs along the top from 0.30 to 0.50 nanometre. Each row is a moment. In the first three rows a dot stands at 0.450, "
-            "0.448 and 0.444 nanometre, and a short arrow points to the left. The other rows are empty. A tinted strip under 0.38 has the word push, "
+            "0.448 and 0.444 nanometre, and a short arrow points to the left. The other rows are empty. A tinted strip up to 0.39 has the word push, "
             "the rest the word pull.")
 def fig(c):
     page(c, FULL, 3.0)
@@ -31,5 +31,7 @@ def fig(c):
         c.circle((X(r), y), 0.13, color="ink", width=0.6, fill="ink", layer=MARK)
         if i:
             arrow(c, (X(r) - 0.2, y), (X(r) - 0.2 - 0.45 * i, y), width=1.2, layer=MARK)
+    for r, half, fill in ((0.345, 1.45, tint(FIELD, 0.88)), (0.445, 1.4, "white")):
+        c.path([(X(r) - half, 1.0), (X(r) + half, 1.0), (X(r) + half, 1.6), (X(r) - half, 1.6)], closed=True, color=None, fill=fill, layer=BACK)
     words(c, X(0.345), 1.3, "here they push", color=FIELD)
     words(c, X(0.445), 1.3, "here they pull")

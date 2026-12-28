@@ -64,13 +64,21 @@ One ball shows the shells, but no curve. A count of 6 can as well be 4 or 8 for 
 
 *Part 2.* The gaps are 101.5 and 198.9.
 
-| shell in pm | 300 | 350 | 400 | 450 | 500 | 550 | 600 | 650 | 700 | 750 | 800 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| seed 1 | 0.31 | 2.79 | 1.62 | 0.72 | 0.52 | 0.62 | 0.94 | 1.23 | 1.31 | 1.12 | 0.86 |
-| seed 2 | 0.34 | 2.81 | 1.53 | 0.73 | 0.55 | 0.64 | 0.95 | 1.22 | 1.29 | 1.10 | 0.87 |
-| measured | 0.57 | 2.67 | 1.40 | 0.71 | 0.58 | 0.72 | 1.00 | 1.24 | 1.23 | 1.04 | 0.86 |
+| shell in pm | seed 1 | seed 2 | measured |
+| --- | ---: | ---: | ---: |
+| 300 to 350 | 0.31 | 0.34 | 0.57 |
+| 350 to 400 | 2.79 | 2.81 | 2.67 |
+| 400 to 450 | 1.62 | 1.53 | 1.40 |
+| 450 to 500 | 0.72 | 0.73 | 0.71 |
+| 500 to 550 | 0.52 | 0.55 | 0.58 |
+| 550 to 600 | 0.62 | 0.64 | 0.72 |
+| 600 to 650 | 0.94 | 0.95 | 1.00 |
+| 650 to 700 | 1.23 | 1.22 | 1.24 |
+| 700 to 750 | 1.31 | 1.29 | 1.23 |
+| 750 to 800 | 1.12 | 1.10 | 1.04 |
+| 800 to 850 | 0.86 | 0.87 | 0.86 |
 
-Table: Pairs divided by chance. Each column has the lower end of its shell.
+Table: Pairs divided by chance.
 
 *Part 3.* The two seeds differ by 0.09 at most, and mostly by 0.03 or less. Box and liquid differ by up to 0.26, in the first shell. There the liquid has more pairs than both runs. A difference that is much larger than the one between the seeds cannot be chance. The balls of the model are too large.
 

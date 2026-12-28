@@ -16,17 +16,19 @@ You need squared paper, a pencil and a ruler of 20 cm. A pocket calculator helps
 
 **Units that save work.** Count the time in steps. The speed is then the number of millimetres that the dot moves in one step. The kick is what the pair adds to this speed in one step of 0.1 ps. It comes from @eq:spr-push, and you read it here:
 
-| $r$ in pm | 300 | 310 | 320 | 330 | 340 | 350 | 360 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| kick $a$ | 380 | 234 | 144 | 88 | 53 | 31 | 17.5 |
-| energy in kJ/mol | 14.12 | 8.11 | 4.40 | 2.12 | 0.74 | −0.09 | −0.57 |
+| $r$ in pm | kick $a$ | energy in kJ/mol | $r$ in pm | kick $a$ | energy in kJ/mol |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 300 | 380 | 14.12 | 390 | 0.3 | −0.98 |
+| 310 | 234 | 8.11 | 400 | −1.6 | −0.97 |
+| 320 | 144 | 4.40 | 410 | −2.7 | −0.92 |
+| 330 | 88 | 2.12 | 420 | −3.2 | −0.86 |
+| 340 | 53 | 0.74 | 430 | −3.4 | −0.80 |
+| 350 | 31 | −0.09 | 440 | −3.3 | −0.73 |
+| 360 | 17.5 | −0.57 | 450 | −3.2 | −0.66 |
+| 370 | 8.9 | −0.82 | 460 | −3.0 | −0.60 |
+| 380 | 3.6 | −0.94 | | | |
 
-| $r$ in pm | 370 | 380 | 390 | 400 | 410 | 420 | 430 | 440 | 450 | 460 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| kick $a$ | 8.9 | 3.6 | 0.3 | −1.6 | −2.7 | −3.2 | −3.4 | −3.3 | −3.2 | −3.0 |
-| energy in kJ/mol | −0.82 | −0.94 | −0.98 | −0.97 | −0.92 | −0.86 | −0.80 | −0.73 | −0.66 | −0.60 |
-
-Take the column that is nearest to your distance. If the balls fly far beyond the table, take zero.
+Take the line that is nearest to your distance. If the balls fly far beyond the table, take zero.
 
 **The short steps.**
 

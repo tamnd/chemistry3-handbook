@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-09-fitted-here-used-there from figs/Q2/q2-09-fitted-here-used-there.py, function fig; fig:spr-outside -->
-<metadata id="m3-figure">{"name": "q2-09-fitted-here-used-there", "source": "figs/Q2/q2-09-fitted-here-used-there.py", "function": "fig", "labels": ["fig:spr-outside"], "sha256": "bcb63d01888cde2101163cb0e2d7bce36b8275346f88f0bffe76e96485548f6f", "kind": "graph", "alt": "Energy of butane against the angle of twist. A coloured field covers 90 to 180 degrees, where seven rings of GFN2-xTB lie on the fitted curve. To the left of the field the fitted curve leaves the rings: at 60 degrees it is 0.7 and the ring 2.9, at 0 degrees it is 13.2 and the ring 20.7."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-fitted-here-used-there", "source": "figs/Q2/q2-09-fitted-here-used-there.py", "function": "fig", "labels": ["fig:spr-outside"], "sha256": "cd3e240ab3f3af386d4aa4a1a4dbd247719d5ae49f95df61d701f48f52053c09", "kind": "graph", "alt": "Energy of butane against the angle of twist. A coloured field covers 90 to 180 degrees, where seven rings of GFN2-xTB lie on the fitted curve. To the left of the field the fitted curve leaves the rings: at 60 degrees it is 0.7 and the ring 2.9, at 0 degrees it is 13.2 and the ring 20.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -307,38 +307,38 @@
 <use xlink:href="#glyph-1-23" x="166.821" y="15.917"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-24" x="248.394" y="41.734"/>
-<use xlink:href="#glyph-1-7" x="253.398" y="41.734"/>
-<use xlink:href="#glyph-1-7" x="256.221" y="41.734"/>
-<use xlink:href="#glyph-1-4" x="259.044" y="41.734"/>
+<use xlink:href="#glyph-1-24" x="248.394" y="56.931"/>
+<use xlink:href="#glyph-1-7" x="253.398" y="56.931"/>
+<use xlink:href="#glyph-1-7" x="256.221" y="56.931"/>
+<use xlink:href="#glyph-1-4" x="259.044" y="56.931"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-12" x="263.101" y="41.734"/>
+<use xlink:href="#glyph-1-12" x="263.101" y="56.931"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-17" x="269.855" y="41.734"/>
-<use xlink:href="#glyph-1-4" x="274.662" y="41.734"/>
-<use xlink:href="#glyph-1-13" x="278.656" y="41.734"/>
+<use xlink:href="#glyph-1-17" x="269.855" y="56.931"/>
+<use xlink:href="#glyph-1-4" x="274.662" y="56.931"/>
+<use xlink:href="#glyph-1-13" x="278.656" y="56.931"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-4" x="281.917" y="41.734"/>
+<use xlink:href="#glyph-1-4" x="281.917" y="56.931"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-25" x="116.673" y="41.734"/>
-<use xlink:href="#glyph-1-10" x="121.417" y="41.734"/>
-<use xlink:href="#glyph-1-4" x="124.902" y="41.734"/>
+<use xlink:href="#glyph-1-25" x="116.673" y="56.931"/>
+<use xlink:href="#glyph-1-10" x="121.417" y="56.931"/>
+<use xlink:href="#glyph-1-4" x="124.902" y="56.931"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-12" x="128.958" y="41.734"/>
+<use xlink:href="#glyph-1-12" x="128.958" y="56.931"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="135.713" y="41.734"/>
-<use xlink:href="#glyph-1-17" x="138.536" y="41.734"/>
-<use xlink:href="#glyph-1-4" x="143.343" y="41.734"/>
-<use xlink:href="#glyph-1-13" x="147.336" y="41.734"/>
+<use xlink:href="#glyph-1-7" x="135.713" y="56.931"/>
+<use xlink:href="#glyph-1-17" x="138.536" y="56.931"/>
+<use xlink:href="#glyph-1-4" x="143.343" y="56.931"/>
+<use xlink:href="#glyph-1-13" x="147.336" y="56.931"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="150.598" y="41.734"/>
+<use xlink:href="#glyph-1-4" x="150.598" y="56.931"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-26" x="49.785" y="69.238"/>

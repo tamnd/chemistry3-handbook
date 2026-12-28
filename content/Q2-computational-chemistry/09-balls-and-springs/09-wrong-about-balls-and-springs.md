@@ -17,7 +17,7 @@ Left: the model of a force field. Right: the hydrogen molecule, drawn as two pro
 :::
 
 ::: misconception mis:spr-shows-reactions (Wait long enough, and it reacts)
-Methane and oxygen burn. So put both into a box, make it hot, and let the balls move until something happens. Will the program show carbon dioxide?
+Methane burns in oxygen. So a program gets balls and springs for both in one box and a high temperature, and it runs until something happens. Will it show carbon dioxide?
 
 It will not, after any time. The list of bonds was written before the run. A CH bond is a spring, and a spring has no end. An oxygen atom that hits it is a far pair, and it bounces (@sec:spr-no-break). If you make the box too hot or the step too long, atoms do fly apart. This is a broken run, and no reaction. We found no study about this one.
 :::

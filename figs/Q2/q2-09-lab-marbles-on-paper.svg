@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-09-lab-marbles-on-paper from figs/Q2/q2-09-lab-marbles-on-paper.py, function fig; fig:spr-lab-sheet -->
-<metadata id="m3-figure">{"name": "q2-09-lab-marbles-on-paper", "source": "figs/Q2/q2-09-lab-marbles-on-paper.py", "function": "fig", "labels": ["fig:spr-lab-sheet"], "sha256": "3eaf3dff4df879a90a6213d15d74b3b2feb7ec746db7c15cf30a0cd333a6f696", "kind": "drawing", "alt": "A sheet of squared paper. A scale of distance runs along the top from 0.30 to 0.50 nanometre. Each row is a moment. In the first three rows a dot stands at 0.450, 0.448 and 0.444 nanometre, and a short arrow points to the left. The other rows are empty. A tinted strip under 0.38 has the word push, the rest the word pull."}</metadata>
+<metadata id="m3-figure">{"name": "q2-09-lab-marbles-on-paper", "source": "figs/Q2/q2-09-lab-marbles-on-paper.py", "function": "fig", "labels": ["fig:spr-lab-sheet"], "sha256": "ac6680e833ba91cdeaec67b9eb58c9fcd60c59db01c113379cc48287cc52fb7d", "kind": "drawing", "alt": "A sheet of squared paper. A scale of distance runs along the top from 0.30 to 0.50 nanometre. Each row is a moment. In the first three rows a dot stands at 0.450, 0.448 and 0.444 nanometre, and a short arrow points to the left. The other rows are empty. A tinted strip up to 0.39 has the word push, the rest the word pull."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,6 +141,8 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 62.05 -166.05 L 361.39 -166.05 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 62.05 -179.89 L 361.39 -179.89 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 62.05 -193.75 L 361.39 -193.75 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
+<path fill="#f8e8e2" d="M 84.87 182.25 L 163.59 182.25 L 163.59 165.96 L 84.87 165.96 Z M 84.87 182.25 "/>
+<path fill="#ffffff" d="M 235.52 182.25 L 311.53 182.25 L 311.53 165.96 L 235.52 165.96 Z M 235.52 182.25 "/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 290.1 -48.27 C 290.1 -46.32 288.51 -44.73 286.56 -44.73 C 284.6 -44.73 283.01 -46.32 283.01 -48.27 C 283.01 -50.23 284.6 -51.82 286.56 -51.82 C 288.51 -51.82 290.1 -50.23 290.1 -48.27 Z M 290.1 -48.27 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 287.72 -62.14 C 287.72 -60.18 286.13 -58.59 284.18 -58.59 C 282.22 -58.59 280.63 -60.18 280.63 -62.14 C 280.63 -64.09 282.22 -65.68 284.18 -65.68 C 286.13 -65.68 287.72 -64.09 287.72 -62.14 Z M 287.72 -62.14 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 278.73 -62.14 L 269.78 -62.14 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
