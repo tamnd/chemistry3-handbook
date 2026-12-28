@@ -11,3 +11,4 @@ uses:
   M2/01: "The edges of a box that is no cube, its density and the distances of its planes."
   M2/02: "The cell of rutile, its symbol and its two lines of atoms."
   M2/04: "The cell of rutile and the one number of its oxygen atoms."
+  M2/99: "The record of rutile that Appendix D reads line by line."

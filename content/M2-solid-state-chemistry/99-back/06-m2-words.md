@@ -67,6 +67,8 @@ Each line has the plain meaning of a word and the place that explains it. The wo
 | Schottky defect | empty places for both kinds of ions, in the ratio of the formula | @def:vac-schottky | khuyết tật Schottky |
 | Frenkel defect | an ion that left its place and sits between the others | @def:vac-frenkel | khuyết tật Frenkel |
 | Kröger-Vink notation | signs that say what is there, on whose place, and with which charge | @def:vac-kroger-vink | kí hiệu Kröger-Vink |
+| hopping of ions | an ion goes over a hill of energy to an empty place beside it | @def:hop-hopping | sự nhảy của ion |
+| fast ion conductor | a solid whose ions carry a current about as well as salt water does | @def:hop-fast-ion | chất dẫn ion nhanh |
 | colour centre | a fault that takes light of one colour | @def:vac-colour-centre | tâm màu |
 | nonstoichiometry | one crystal, and no whole numbers in its formula | @def:fex-nonstoichiometry | tính không hợp thức |
 | defect equilibrium | an equilibrium with faults among its partners | @def:fex-defect-equilibrium | cân bằng khuyết tật |

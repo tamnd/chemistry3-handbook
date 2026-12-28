@@ -18,8 +18,6 @@ TITLES = {1: "Cubes from a Salt Shaker", 2: "Which Patterns Can Repeat", 3: "Sta
           11: "Ions that Walk", 12: "Making Solids", 13: "Perovskite and Spinel", 14: "Solids that Change"}
 assert [n for _, chapters in PARTS for n in chapters] == list(range(1, 15)) == sorted(TITLES)
 for _n, _title in TITLES.items():        # the names are those of the chapters
-    if not list(CONTENT.glob(f"{_n:02d}-*/index.md")):
-        continue
     _text = next(CONTENT.glob(f"{_n:02d}-*/index.md")).read_text(encoding="utf-8")
     assert re.search(rf'^title: "?{re.escape(_title)}"?$', _text, re.MULTILINE), _title
 
