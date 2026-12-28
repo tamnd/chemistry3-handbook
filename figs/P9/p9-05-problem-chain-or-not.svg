@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-05-problem-chain-or-not from figs/P9/p9-05-problems.py, function chain; fig:qyd-problem-chain -->
-<metadata id="m3-figure">{"name": "p9-05-problem-chain-or-not", "source": "figs/P9/p9-05-problems.py", "function": "chain", "labels": ["fig:qyd-problem-chain"], "sha256": "f32fddd1056dff4f80f99eba6b11198e2fbb9d086cb63df10609ba94cb76ee56", "kind": "graph", "alt": "Product in a second against photons in a second, both axes with equal steps for equal factors. Reaction A runs from 0.60 to 9.6 on a steep line, reaction B from 200 to 800 on a line that is half as steep."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-problem-chain-or-not", "source": "figs/P9/p9-05-problems.py", "function": "chain", "labels": ["fig:qyd-problem-chain"], "sha256": "d8a5aa724f42f0e18f9b2167a1098562a639444eda3d99ee544aaa90cdce04bf", "kind": "graph", "alt": "Product in a second against photons in a second, both axes with equal steps for equal factors. Reaction A runs from 0.60 to 9.6 on a steep line, reaction B from 200 to 800 on a line that is half as steep."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

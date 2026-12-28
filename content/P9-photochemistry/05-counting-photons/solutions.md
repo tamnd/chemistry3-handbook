@@ -162,9 +162,11 @@ title: Answers and Solutions
 1. 0.346, 0.422 and 0.564. 2. It fails at 305.5 nm too. 3. 0.33 ± 0.02. 4. 0.43 to 0.73. 5. See the solution.
 :::
 
-::: solution exr:qyd-which-scale
-*Hint.* A yield at 248 nm is a yield at another colour divided by $r$.
+::: hint exr:qyd-which-scale
+A yield at 248 nm is a yield at another colour divided by $r$.
+:::
 
+::: solution exr:qyd-which-scale
 1. $1/2.89 = 0.346$, $1/2.37 = 0.422$ and $1/1.77 = 0.564$. The strictest one rules.
 2. With 0.45 the yield at 305.5 nm is 1.07, and its line has a doubt of about 1 percent. So this series would have to be bad too. The rest stays below one: 0.80 at 308 nm.
 3. $0.95/2.89 = 0.329$. The doubts are 5.3 percent and 1.9 percent, together 5.6 percent. So 0.33 ± 0.02.
@@ -176,9 +178,11 @@ title: Answers and Solutions
 1. A: 0.60 each time. B: 200, 142, 100, 67 and 50. 2. B. 3. $200\sqrt{I}$; 1000 nmol/s and a yield of 40. 5. The strength of the light.
 :::
 
-::: solution exr:qyd-chain-or-not
-*Hint.* On axes with equal steps for equal factors a power law is a straight line, and its slope is the power.
+::: hint exr:qyd-chain-or-not
+On axes with equal steps for equal factors a power law is a straight line, and its slope is the power.
+:::
 
+::: solution exr:qyd-chain-or-not
 1. For A 0.60 at each strength. For B 200, 142, 100, 67 and 50.
 2. B is a chain. Its yield is far above two, and it falls when the light gets stronger.
 3. Four times the light gives twice the rate, so the rate is $200\sqrt{I}$ with $I$ in nmol/s. For 25 it is 1000 nmol/s, and the yield is 40.
@@ -190,9 +194,11 @@ title: Answers and Solutions
 1. 0.75. 3. 0.94. 4. It makes the yield look too small.
 :::
 
-::: solution exr:qyd-white-ball
-*Hint.* First count what is gone, then what is new.
+::: hint exr:qyd-white-ball
+First count what is gone, then what is new.
+:::
 
+::: solution exr:qyd-white-ball
 1. 2,400 photons of the lamp are missing, and 1,800 of the glow are there. $1800/2400 = 0.75$.
 2. The missing photons *are* the ones that were taken. They are counted and need not be computed.
 3. $1800/0.80 = 2250$, and $2250/2400 = 0.94$.
@@ -204,9 +210,11 @@ title: Answers and Solutions
 1. About 31,000. 2. About 0.03 s. 3. About 16,000. 4. Something in the flask ends the chains.
 :::
 
-::: solution exr:qyd-length-of-a-chain
-*Hint.* How many chains start for each photon?
+::: hint exr:qyd-length-of-a-chain
+How many chains start for each photon?
+:::
 
+::: solution exr:qyd-length-of-a-chain
 1. $0.80 \times 2 = 1.6$ chains. $50{,}000/1.6 = 31{,}000$ turns.
 2. $31{,}000 \times 10^{-6}$ s, about 0.03 s.
 3. The yield falls to a half, and so does the length: about 16,000.
@@ -217,9 +225,11 @@ title: Answers and Solutions
 2. 0.006, and the reference adds 0.001. 3. The reader sees no difference, and that is wrong. 4. Hardly.
 :::
 
-::: solution exr:qyd-ten-yields
-*Hint.* Ask for each error whether it hits all ten at once.
+::: hint exr:qyd-ten-yields
+Ask for each error whether it hits all ten at once.
+:::
 
+::: solution exr:qyd-ten-yields
 1. $\Phi_i/\Phi_j = \Phi_\mathrm{ref}\,r_i/(\Phi_\mathrm{ref}\,r_j) = r_i/r_j$.
 2. The doubts are 0.0042 and 0.0040, together 0.006. The difference of 0.020 is more than three times as large. An error of 5 percent in the reference changes the difference by 5 percent, that is by 0.001.
 3. The reader gets $\sqrt{0.0214^2 + 0.0204^2} = 0.030$ for the doubt of the difference and says that 0.42 and 0.40 cannot be told apart. This is wrong, because an error of the reference moves both in the same direction. The two are not independent.

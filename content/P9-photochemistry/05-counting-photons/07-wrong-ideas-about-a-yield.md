@@ -7,7 +7,7 @@ We looked for studies that asked learners about quantum yields and found none. T
 ::: misconception mis:qyd-more-light-more-yield (More light always means a higher yield)
 "With a stronger lamp there is more product. So the quantum yield goes up."
 
-There is more product, yes. But the yield has the photons under the line, and they have grown too. If every excited molecule works for itself, the two grow together, and the yield stays (@fig:qyd-more-light, on the left). If chains end in pairs, the yield even falls (on the right).
+There is more product, yes. But the yield has the photons under the line, and they have grown too. If every excited molecule works for itself, the two grow together, and the yield stays (@fig:qyd-more-light, on the left). If chains end in pairs, the yield even falls (on the right). @sec:qyd-more-light shows why.
 
 There is something true in the idea. If you wait only a short time and look with your eyes, a strong lamp gives a result that you can see and a weak one does not. This is a matter of amounts. The yield is a price for each piece, and a price does not rise because you buy more.
 :::
@@ -23,7 +23,7 @@ And sometimes it *is* an error. If the event can happen only in the first step, 
 ::: misconception mis:qyd-yield-is-energy (A yield of 0.9 keeps 90 percent of the energy)
 "The quantum yield is 90 percent, so 10 percent of the energy is lost."
 
-A yield counts heads, and energy is something else. In @fig:qyd-no-efficiency nine of ten photons do their work, and still the product keeps between 29 and 68 percent of the energy, as the colour decides. For a glow it is the same: each photon that comes out is smaller than the one that went in.
+A yield counts heads, and energy is something else. In @fig:qyd-no-efficiency nine of ten photons do their work, and still the product keeps between 29 and 68 percent of the energy, as the colour decides (@sec:qyd-no-efficiency). For a glow it is the same: each photon that comes out is smaller than the one that went in.
 
 The percent sign makes this mistake easy. Write a yield as 0.90 and say "nine events for ten photons". Then nobody will take it for energy.
 :::

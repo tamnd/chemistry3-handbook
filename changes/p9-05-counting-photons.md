@@ -1,0 +1,3 @@
+- Added: P9 Chapter 5, Counting Photons, with six sections, a data lab on the yield of acetone, a paper lab with two invented reports, 15 problems and 30 figures, three of which move.
+- Added: three data folders of P9: acetone in helium, a reference that moved, and two invented reports.
+- Fixed: the plan of P9 says which event was counted at 248 nm, an acetyl radical that stays whole, and gives the published values of the reference with their wavelengths.
