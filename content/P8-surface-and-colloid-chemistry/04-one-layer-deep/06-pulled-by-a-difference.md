@@ -48,7 +48,7 @@ Wine in a glass, from the front and from the side. In the thin film the alcohol 
 
 Somebody has poured wine, and after a minute drops run down the inside of the glass, above the wine. More drops follow, and nobody moves the glass. Who lifts the wine?
 
-Wine is water with about a tenth of alcohol. Water with 11 percent of alcohol by mass has only 46.0 mN/m at 25 °C [@wikipediasurfacetension2026]. On the wet wall the wine is a thin film with much surface and little inside. Alcohol leaves it faster than water does, and what stays has more water and so a higher tension. In the glass the wine is deep, and there it stays as it was. So there is low tension below, high tension above, and the film runs *up*.
+Wine is water with about a tenth of alcohol. At 23 °C water has 72.4 mN/m. With 8 percent of alcohol by mass, 50.5 mN/m were measured, and with 18 percent 39.9 [@sykes2020]. A table for 25 °C has 48.1 for 10 percent by mass [@degoede2017]. On the wet wall the wine is a thin film with much surface and little inside. Alcohol leaves it faster than water does, and what stays has more water and so a higher tension. In the glass the wine is deep, and there it stays as it was. So there is low tension below, high tension above, and the film runs *up*.
 
 At a height of about one centimetre the film collects in a ridge. The ridge gets heavy, breaks up into drops, and they run down [@mathijssen2023]. The drying takes heat as well and cools the film, and a cold film has more tension. Measurements with a camera for heat show that this helps a good deal [@venerus2015].
 
@@ -59,7 +59,7 @@ The film is about 30 µm thick and 10 mm high [@venerus2015]. A litre of wine ha
 
 *The pull.* It acts on the same metre, so $\Delta\gamma = \qty{2.9}{mN/m}$ carries the whole film. A little less is enough, for the glass holds a part of it back.
 
-*Look back.* Pure water has 72.0 mN/m and the wine about 46. If all the alcohol left the film, the difference would be 26. So a small part of the alcohol has to go, and the wine climbs.
+*Look back.* Pure water has 72.0 mN/m and the wine about 48. If all the alcohol left the film, the difference would be 24. So a small part of the alcohol has to go, and the wine climbs.
 :::
 
 ::: remark

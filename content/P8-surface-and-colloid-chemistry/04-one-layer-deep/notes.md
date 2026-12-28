@@ -10,6 +10,10 @@ Franklin's letter was printed in the *Philosophical Transactions* of 1774. He te
 Of Gorter and Grendel's paper we have read the abstract, and the story of its errors in a later review [@gorter1925; @wang2013]. Of the paper of 1997 on the coffee ring we have seen only the title, and we tell its content from a review [@deegan1997; @mathijssen2023].
 :::
 
+## Two sources that disagree
+
+The paper on tears of wine from which we have the thickness of the film prints 55.4 mN/m for water with 10 percent of alcohol by mass at 25 °C [@venerus2015]. The two sources in @sec:lyr-tears-in-a-glass do not agree with it. One measured 58.0 mN/m at 4 percent and 50.5 at 8 percent [@sykes2020], so 55.4 would belong to 5 or 6 percent. The other has 48.1 at 10 percent [@degoede2017]. We use these two. The table of 1995 on which both lean was not open to us [@vazquez1995].
+
 ## What the simple story leaves out
 
 - *Tilted chains.* The chains in a solid layer do not always stand upright. In layers of fatty acids at a middle pressure they lean, and at a high pressure they stand up [@fazio1997]. The area at the first contact is then larger than the ground of the chain.
