@@ -70,8 +70,9 @@ def make():
     def far(places):
         return float(dftd4.DFTD4Dispersion(gto.M(atom=[("Ne", (0, 0, z)) for z in places], basis="sto-3g", verbose=0), xc="b3lyp").get_dispersion()["energy"])
 
-    rows = []
-    for r in NEON:
+    there = os.path.join(HERE, "extract", "neon.csv")                       # distances that are there are not computed again
+    rows = [list(x.values()) for x in table("neon")] if os.path.exists(there) else []
+    for r in NEON[len(rows):]:
         x = [(a - 2 * b) * KJ * 1000 for a, b in zip(neon(r, (0, 1)), neon(r, (0,)))]
         d4 = (far((0, r / 100)) - 2 * far((0,))) * KJ * 1000
         rows.append([r] + ["%.1f" % v for v in (x[0], x[1], x[1] + d4, x[2])])
