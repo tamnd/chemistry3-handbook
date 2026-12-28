@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.88pt" height="190.87pt" viewBox="0 0 376.88 190.87">
 <!-- figure b3-12-salt-under-two-arrows from figs/B3/b3-12-salt-under-two-arrows.py, function salt; fig:pcr-salt -->
-<metadata id="m3-figure">{"name": "b3-12-salt-under-two-arrows", "source": "figs/B3/b3-12-salt-under-two-arrows.py", "function": "salt", "labels": ["fig:pcr-salt"], "sha256": "d290ff7623cb888c26660c221a87913103633f009b59c1418a2d8a955c8bdf08", "kind": "graph", "alt": "Melting temperature against the salt from 0.01 to 1 mol/L on a log scale. Two lines lie almost on each other. They climb from 49.5 to 73 degrees C. At 0.05 mol/L both are at 57."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-salt-under-two-arrows", "source": "figs/B3/b3-12-salt-under-two-arrows.py", "function": "salt", "labels": ["fig:pcr-salt"], "sha256": "d91187ad99201332a43c0a1767faa65655b89ce77b91afd891949e47d95e6221", "kind": "graph", "alt": "Melting temperature against the salt from 0.01 to 1 mol/L on a log scale. Two lines lie almost on each other. They climb from 49.5 to 73 degrees C. At 0.05 mol/L both are at 57."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

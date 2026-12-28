@@ -28,7 +28,7 @@ Table: Three sweeteners [@usdafdc2025]. Such a table gives averages of samples, 
 
 *Honey* is a solution of glucose and fructose, as you saw in @sec:sta-honey-parts. It is less sugar for each gram, for one reason only: a sixth of it is water.
 
-What about the minerals? Brown sugar has 83 times as much calcium as white sugar. That sounds like much, and it is a quotient with a tiny number below. A level tablespoon of brown sugar, 13.8 g, has 11 mg of calcium. A slice of white bread of 29 g, which nobody praises for it, has 42 mg [@usdafdc2025]. *When somebody tells you "83 times as much", ask: of how much?*
+What about the minerals? Brown sugar has 83 times as much calcium as white sugar. That sounds like much, and it is a quotient with a tiny number below. A level tablespoon of brown sugar, pressed down, weighs 13.8 g and has 11 mg of calcium. A slice of white bread of 29 g, which nobody praises for it, has 42 mg [@usdafdc2025]. *When somebody tells you "83 times as much", ask: of how much?*
 
 ## Per spoon is another question {#sec:sta-per-spoon}
 

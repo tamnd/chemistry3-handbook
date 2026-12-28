@@ -55,7 +55,7 @@ The answers are these. In question 1 it goes into the solution, because 3 is les
 
 ## Where this chapter stands
 
-The separations of Chapters 8 and 11 use heat or a filter. This chapter has the two ways that need neither. It takes the still film from Chapter 4 and the coefficient $k$ from Chapter 5. The bed of grains has its own chapter for the flow (Chapter 6). What happens in the skin of a living cell is in Volume B1.
+The separations of Chapters 9 to 11 use heat, a second liquid or a filter for grains. This chapter has two other ways, a thin skin that lets one thing pass and a bed of grains that keeps one thing. It takes the still film from Chapter 4 and the coefficient $k$ from Chapter 5. The bed of grains has its own chapter for the flow (Chapter 6). What happens in the skin of a living cell is in Volume B1.
 
 ## Predict
 

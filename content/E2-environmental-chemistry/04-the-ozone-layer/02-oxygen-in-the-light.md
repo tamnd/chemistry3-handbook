@@ -14,7 +14,7 @@ The bond in $\ce{O2}$ needs 498.3 kJ/mol. Which light can break it?
 A guess first: visible light does not. The air in a sunny garden stays as it is.
 
 The sum. One mole of photons carries $119{,}627/\lambda$ kJ, with the wavelength $\lambda$ in nanometres (@eq:lin-photon). So the longest wave is
-$$ \lambda = \frac{119{,}627}{498.3} = 240\ \text{nm}. $$
+$$ \lambda = \frac{119{,}627}{\qty{498.3}{}} = 240\ \text{nm}. $$
 
 *What this means:* only the far end of the ultraviolet splits oxygen. This light never comes to the ground. So ozone is made high up, where that light still is.
 :::
@@ -103,7 +103,7 @@ What you need stands in the table. The constants $k_2$ and $k_4$ are measured in
 At 24 km the constants are $k_2 = 1.22\times 10^{-33}$ and $k_4 = 7.0\times 10^{-16}$, in cubic centimetres, molecules and seconds.
 
 The sum. The ratio is
-$$ \sqrt{\frac{2.03\times 10^{-13}\times 1.22\times 10^{-33}\times 9.76\times 10^{17}}{1.83\times 10^{-4}\times 7.03\times 10^{-16}}} = 4.3\times 10^{-5}. $$
+$$ \sqrt{\frac{\qty{2.03e-13}{}\times \qty{1.22e-33}{}\times \qty{9.76e17}{}}{\qty{1.83e-4}{}\times \qty{7.03e-16}{}}} = \qty{4.3e-5}{}. $$
 Oxygen is 0.2095 of the air, so $[\mathrm{O_2}] = 2.04\times 10^{17}$. Ozone is $4.3\times 10^{-5}$ of this, or $8.8\times 10^{12}$ in a cubic centimetre.
 
 *What this means:* four reactions, each measured in a glass vessel or with a lamp, give a layer in the sky. It has one hill, between 20 and 28 km (@fig:ozn-layer). Nobody put the height in.

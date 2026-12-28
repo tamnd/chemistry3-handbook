@@ -1,9 +1,9 @@
 /* E3, chapter 2: two strands of starch round each other, one ball for each unit of glucose; see figure.yaml. */
 chbFigure("turn-the-starch-pair", (function () {
-  var S = chbSpace, W = 420, H = 260, PITCH = 2.1, PER = 6, RADIUS = 0.36, FINE = 5, INK = ["#B45309", "#7C3A06"], EDGE = ["#7C2D12", "#431407"];
+  var S = chbSpace, W = 420, H = 300, PITCH = 2.1, PER = 6, RADIUS = 0.36, FINE = 5, INK = ["#B45309", "#7C3A06"], EDGE = ["#7C2D12", "#431407"];
   function spot(strand, k, n) {
     var a = 2 * Math.PI * k / PER + strand * Math.PI;
-    return [PITCH * (k - (n - 1) / 2) / PER, RADIUS * Math.cos(a), RADIUS * Math.sin(a)];
+    return [PITCH * (k - (n - 1) / 2) / PER, RADIUS * Math.cos(a), -RADIUS * Math.sin(a)];
   }
   return {
     view: "0 0 " + W + " " + H,
@@ -13,7 +13,7 @@ chbFigure("turn-the-starch-pair", (function () {
       return { "long": PITCH * n / PER, turns: n / PER, say: n < 9 ? "short" : "more" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 56 }, n = Math.round(v.n), parts = [], s, k, p, q;
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 46 }, n = Math.round(v.n), parts = [], s, k, p, q;
       for (s = 0; s < 2; s++) {
         for (k = 0; k < (n - 1) * FINE; k++) {
           p = S.place(spot(s, k / FINE, n), o, true);

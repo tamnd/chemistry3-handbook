@@ -1,0 +1,14 @@
+key: searchinger2008
+type: article
+authors: [Timothy Searchinger, Ralph Heimlich, R. A. Houghton, Fengxia Dong, Amani Elobeid, Jacinto Fabiosa, Simla Tokgoz, Dermot Hayes, Tun-Hsiang Yu]
+title: "Use of U.S. croplands for biofuels increases greenhouse gases through emissions from land-use change"
+journal: "Science"
+volume: 319
+number: 5867
+year: 2008
+pages: "1238-1240"
+doi: 10.1126/science.1151861
+open: false
+note: "Only the abstract was read. The 167 years come from a model of the farming of the world and not from a measurement."
+uses:
+  T3/07: "A field that is taken from food can cost a forest elsewhere: 167 years for ethanol from maize, by a model."

@@ -58,7 +58,7 @@ P1|General Chemistry: The Structure of Matter|undergraduate|1|808|S18|||65,78
 P2|General Chemistry: Reactions and Energy|undergraduate|1|853|P1|N1||65,68,69
 P3|Chemical Thermodynamics|undergraduate|2|772|P2,F1|N2|T1|68,69
 P4|Chemical Kinetics|undergraduate|2|751|P2,F1|N4||67
-P5|Molecular Spectroscopy|undergraduate|3|440|Q1,F7||E3|73
+P5|Molecular Spectroscopy|undergraduate|3|682|Q1,F7||E3|73
 P6|Statistical Thermodynamics|undergraduate|3|671|P3,Q1|P1|T2|69
 P7|Electrochemistry|undergraduate|3|653|P3,P4||E1|72
 P8|Surface and Colloid Chemistry|undergraduate|4|400|P7|||66
@@ -367,6 +367,7 @@ PAGES_FROM_DRAFTS = {
  "S13": "counted in the draft of the whole volume: 12 chapters 438, front matter 16, back matter with the index 22, solutions 38 (docs/plan/volumes/S13.md, section 2.4).",
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
+ "P5": "counted in the draft of the whole volume: 14 chapters 588, front matter 18, back matter 26, index 2, solutions 48 (docs/plan/volumes/P5.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
  "A3": "counted in the draft of the whole volume: 14 chapters 570, front matter 16, back matter 24, index 2, solutions 64 (docs/plan/volumes/A3.md, section 2.4).",

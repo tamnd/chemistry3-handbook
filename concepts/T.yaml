@@ -670,7 +670,7 @@
     vi: đánh giá vòng đời
   forms:
     en: [life cycle assessments]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/02-where-does-the-line-go
   prerequisites: []
 - id: green-chemistry
   term:
@@ -692,13 +692,13 @@
     vi: thương số nguy hại
   forms:
     en: [hazard quotients]
-  home: T3/02-hazard-and-exposure
+  home: T3/02-hazard-and-exposure/02-a-number-for-too-much
   prerequisites: [hazard, exposure]
 - id: inherent-safety
   term:
     en: inherent safety
     vi: an toàn từ bản chất
-  home: T3/02-hazard-and-exposure
+  home: T3/02-hazard-and-exposure/04-take-it-out-of-the-room
   prerequisites: [hazard, risk]
 - id: functional-substitution
   term:
@@ -706,7 +706,7 @@
     vi: thay thế theo chức năng
   forms:
     en: [functional substitutions]
-  home: T3/02-hazard-and-exposure
+  home: T3/02-hazard-and-exposure/05-what-is-it-for
   prerequisites: [hazard]
 - id: reaction-mass-efficiency
   term:
@@ -780,13 +780,13 @@
     vi: nguyên liệu sinh khối
   forms:
     en: [biomass feedstocks]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/01-old-carbon-young-carbon
   prerequisites: []
 - id: biogenic-carbon
   term:
     en: biogenic carbon
     vi: carbon có nguồn gốc sinh học
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/02-borrowed-from-the-air
   prerequisites: [biomass-feedstock, isotope]
 - id: platform-molecule
   term:
@@ -794,7 +794,7 @@
     vi: phân tử nền
   forms:
     en: [platform molecules]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/03-too-much-oxygen
   prerequisites: [biomass-feedstock]
 - id: land-use-change
   term:
@@ -802,7 +802,7 @@
     vi: thay đổi sử dụng đất
   forms:
     en: [land use changes]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/04-a-field-for-a-tonne
   prerequisites: [biomass-feedstock]
 - id: design-for-degradation
   term:
@@ -840,7 +840,7 @@
     vi: đơn vị chức năng
   forms:
     en: [functional units]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/01-for-what-service
   prerequisites: [life-cycle-assessment]
 - id: system-boundary
   term:
@@ -848,7 +848,7 @@
     vi: ranh giới hệ thống
   forms:
     en: [system boundaries]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/02-where-does-the-line-go
   prerequisites: [life-cycle-assessment, control-volume]
 - id: life-cycle-inventory
   term:
@@ -856,7 +856,7 @@
     vi: kiểm kê vòng đời
   forms:
     en: [life cycle inventories]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/03-a-table-of-flows
   prerequisites: [functional-unit, system-boundary]
 - id: characterisation-factor
   term:
@@ -864,7 +864,7 @@
     vi: hệ số đặc trưng
   forms:
     en: [characterisation factors]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/04-many-gases-one-number
   prerequisites: [life-cycle-inventory]
 - id: carbon-footprint
   term:
@@ -872,7 +872,7 @@
     vi: dấu chân carbon
   forms:
     en: [carbon footprints]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/04-many-gases-one-number
   prerequisites: [characterisation-factor]
 - id: sensitivity-analysis
   term:
@@ -880,7 +880,7 @@
     vi: phân tích độ nhạy
   forms:
     en: [sensitivity analyses]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/05-which-number-matters
   prerequisites: [life-cycle-inventory]
 - id: break-even-use
   term:
@@ -1054,25 +1054,25 @@
   term:
     en: contact process
     vi: quá trình tiếp xúc
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/02-three-steps-three-heats
   prerequisites: [chemical-equilibrium, catalyst]
 - id: interstage-absorption
   term:
     en: absorption between two beds
     vi: hấp thụ trung gian
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/05-taking-the-product-away
   prerequisites: [contact-process, gas-absorption]
 - id: heat-integration
   term:
     en: heat integration
     vi: tích hợp nhiệt
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/06-a-power-station-that-makes-acid
   prerequisites: [energy-balance, counter-current-flow]
 - id: chlor-alkali-process
   term:
     en: chlor-alkali process
     vi: quá trình điện phân xút-clo
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/01-three-products-in-a-fixed-ratio
   prerequisites: [electrolysis, co-product]
 - id: ion-exchange-membrane
   term:
@@ -1080,19 +1080,19 @@
     vi: màng trao đổi ion
   forms:
     en: [ion-exchange membranes]
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/02-a-wall-for-one-ion
   prerequisites: [electrolysis]
 - id: leblanc-process
   term:
     en: Leblanc process
     vi: quá trình Leblanc
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/04-the-soda-that-stank
   prerequisites: [co-product]
 - id: solvay-process
   term:
     en: Solvay process
     vi: quá trình Solvay
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/05-a-ring-for-ammonia
   prerequisites: [recycle, solubility-product]
 - id: superphosphate
   term:
@@ -1116,13 +1116,13 @@
   term:
     en: steam cracking
     vi: cracking hơi nước
-  home: T4/09-cracking
+  home: T4/09-cracking/01-a-chain-in-a-tube
   prerequisites: [radical, chain-reaction, feedstock]
 - id: quench
   term:
     en: quench
     vi: làm lạnh đột ngột
-  home: T4/09-cracking
+  home: T4/09-cracking/03-a-quarter-of-a-second
   prerequisites: [steam-cracking]
 - id: cracking-severity
   term:
@@ -1130,7 +1130,7 @@
     vi: độ khắc nghiệt của cracking
   forms:
     en: [cracking severity]
-  home: T4/09-cracking
+  home: T4/09-cracking/04-what-naphtha-gives
   prerequisites: [steam-cracking, selectivity]
 - id: wacker-process
   term:

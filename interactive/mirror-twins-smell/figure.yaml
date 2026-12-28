@@ -1,0 +1,54 @@
+# E3, chapter 9. The two hands of carvone: before a mirror, and one at a time before a pocket with four marks.
+# The still picture is figs/E3/e3-09-mirror-twins-smell.py. The marks stand where four groups of the spearmint hand are. A mark is
+# hit when its group is nearer than 0.8 Å. This is one shape of the molecule: turns about its single bonds are not tried.
+uses: space
+inputs:
+  - key: show
+    label: {en: "1 with a mirror, 2 spearmint at the pocket, 3 caraway at the pocket", vi: "1 có gương ở giữa, 2 bạc hà lục trước hốc, 3 caraway trước hốc"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: hits
+    label: {en: "Marks that are hit, of four", vi: "Số vị trí khớp, trên bốn"}
+    digits: 0
+  - key: far
+    label: {en: "Farthest group from its mark", vi: "Nhóm xa vị trí của nó nhất"}
+    unit: "Å"
+    digits: 1
+say:
+  mirror:
+    en: "Two hands of one molecule with a mirror between them. They turn in opposite ways, as you and your image do."
+    vi: "Hai dạng của một phân tử với chiếc gương ở giữa. Chúng xoay ngược chiều nhau, giống như bạn và ảnh của bạn trong gương."
+  seek:
+    en: "A model of a pocket with four marks. Turn the molecule until each of its four groups lies on its mark. It can be done."
+    vi: "Mô hình một hốc có bốn vị trí. Hãy xoay phân tử cho đến khi cả bốn nhóm nằm đúng vị trí. Việc này làm được."
+  sits:
+    en: "All four groups are at their marks. This hand sits in the pocket."
+    vi: "Cả bốn nhóm đều nằm đúng vị trí. Dạng này vừa với hốc."
+  never:
+    en: "The same pocket and the other hand. Turn it as you like: three marks can be hit, but never four."
+    vi: "Vẫn hốc đó, nhưng là dạng kia. Dù xoay thế nào cũng chỉ khớp được ba vị trí, không bao giờ khớp cả bốn."
+# The values come from numpy (the method of Kabsch for the place of the second hand), apart from the figure.
+checks:
+  - in: {show: 2, turn: 0, tilt: 0}
+    out: {hits: 0, far: 3.7444066096840816, say: seek}
+  - in: {show: 2, turn: 70, tilt: -25}
+    out: {hits: 4, far: 0.6644200318860344, say: sits}
+  - in: {show: 3, turn: 60, tilt: -30}
+    out: {hits: 2, far: 1.720970603521432, say: never}
+  - in: {show: 3, turn: -120, tilt: 40}
+    out: {hits: 0, far: 6.842247369128393, say: never}

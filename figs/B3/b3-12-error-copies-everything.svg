@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-12-error-copies-everything from figs/B3/b3-12-error-copies-everything.py, function error; fig:pcr-error -->
-<metadata id="m3-figure">{"name": "b3-12-error-copies-everything", "source": "figs/B3/b3-12-error-copies-everything.py", "function": "error", "labels": ["fig:pcr-error"], "sha256": "8e5eb791ad7c9a9c03fe43f5ed7afca230523989208b3fb07a688a6c9bfdd926", "kind": "story", "alt": "Two panels. On the left, with a red cross, a book of many pages becomes three whole books. On the right, with a green hook, one red page of a book becomes two pages, then four, then eight, while the book stays as it is."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-error-copies-everything", "source": "figs/B3/b3-12-error-copies-everything.py", "function": "error", "labels": ["fig:pcr-error"], "sha256": "5e84d327f2cc4c8498a312a0edfad7d8df31e31acfe925b348469635d31be73e", "kind": "story", "alt": "Two panels. On the left, with a red cross, a book of many pages becomes three whole books. On the right, with a green hook, one red page of a book becomes two pages, then four, then eight, while the book stays as it is."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

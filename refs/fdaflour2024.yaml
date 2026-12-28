@@ -7,3 +7,5 @@ url: https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-wh
 accessed: 2026-12-23
 open: true
 note: "Read for the rules for flour: it is a raw food, grinding does not kill bacteria, only cooking does, nobody eats or tastes raw dough, and hands and things are washed."
+uses:
+  E3/04: "The rules for raw flour, in the lab with a dough."

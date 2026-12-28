@@ -1,0 +1,14 @@
+key: czerny2008
+type: article
+authors: [Michael Czerny, Martin Christlbauer, Monika Christlbauer, Anja Fischer, Michael Granvogl, Michaela Hammer, Cornelia Hartl, Noelia Moran Hernandez, Peter Schieberle]
+title: "Re-investigation on odour thresholds of key food aroma compounds and development of an aroma language based on odour qualities of defined aqueous odorant solutions"
+journal: "European Food Research and Technology"
+volume: 228
+number: 2
+year: 2008
+pages: "265-273"
+doi: 10.1007/s00217-008-0931-x
+open: false
+note: "Only the abstract was read. It says that the thresholds of 84 substances were measured again with one method, because the values in the literature differ."
+uses:
+  E3/09: "That thresholds were measured again with one method for 84 substances."
