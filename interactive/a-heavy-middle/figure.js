@@ -26,9 +26,9 @@ chbFigure("a-heavy-middle", (function () {
       out += text("lab", cx, 30, vi ? "đậm màu hơn: đặc hơn" : "darker: denser");
       out += text("lab", cx, 240, vi ? "cỡ của lõi không đổi" : "the size of the core stays");
       for (s = 20; s <= 60; s += 10) out += line(px(s), py(0.25), px(s), py(0.41), "var(--rule, #9aa3af)") + text("num", px(s), 230, s);
-      for (k = 0; k < 4; k++) out += line(px(15), py(0.25 + 0.05 * k), px(61), py(0.25 + 0.05 * k), "var(--rule, #9aa3af)") + text("num", px(15) - 5, py(0.25 + 0.05 * k) + 4, (0.25 + 0.05 * k).toFixed(2), "end");
+      for (k = 0; k < 4; k++) out += line(px(15), py(0.25 + 0.05 * k), px(61), py(0.25 + 0.05 * k), "var(--rule, #9aa3af)") + text("num", px(15) - 5, py(0.25 + 0.05 * k) + 4, t.num(0.25 + 0.05 * k, 2), "end");
       out += text("lab", px(38), 250, vi ? "% khối lượng trong lõi" : "% of the mass in the core") + text("lab", px(15) - 34, 30, vi ? "số quay" : "turning number", "start");
-      out += line(px(15), py(TURN), px(61), py(TURN), ink(MELT), true) + text("lab", px(61), py(TURN) - 6, vi ? "Trái Đất 0.3307" : "Earth 0.3307", "end");
+      out += line(px(15), py(TURN), px(61), py(TURN), ink(MELT), true) + text("lab", px(61), py(TURN) - 6, vi ? "Trái Đất 0,3307" : "Earth 0.3307", "end");
       for (s = 17; s <= 60; s += 1) d += (s > 17 ? "L" : "M") + t.f2(px(s)) + " " + t.f2(py(turning(s / 100)));
       out += '<path d="' + d + '" style="fill:none;stroke:' + ink(IRON) + ';stroke-width:2.2"/>';
       return out + '<rect x="' + (px(v.share) - 5).toFixed(1) + '" y="' + (py(m.turning) - 5).toFixed(1) + '" width="10" height="10" style="fill:' + ink(IRON) + '"/>';

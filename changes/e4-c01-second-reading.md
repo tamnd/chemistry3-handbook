@@ -1,0 +1,2 @@
+- Fixed: in the figure of the two balls of E4 Chapter 1 the push now runs along the front of the ball. Before, it pointed at the axis, and such a push turns nothing.
+- Fixed: the three moving figures of E4 Chapter 1 write a decimal comma in Vietnamese, and one of them now says that a CI chondrite has about a tenth of the aluminium of the crust.
