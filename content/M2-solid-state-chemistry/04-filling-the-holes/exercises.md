@@ -58,7 +58,7 @@ Now for the other rooms. All balls have the radius $r$ and touch their neighbour
 - *(a)* Show that the largest guest between three balls in a plane has $0.155\,r$.
 - *(b)* Show that the middle of a cube of eight balls has room for $0.732\,r$.
 - *(c)* Six balls can also stand as a prism: three in a triangle and three *straight* above them. How large is the guest now?
-- *(d)* Compare *(c)* with the octahedron. Both guests have six neighbours. Why do ions choose the octahedron most of the time?
+- *(d)* Compare *(c)* with the octahedron. Both guests have six neighbours. Why are ions found in the octahedron most of the time?
 :::
 
 ::: exercise exr:hol-zinc-telluride {level=2 kind=computation}
@@ -124,7 +124,7 @@ The cell of salt has the edge 564.0 pm [@cod9003308]. Take 102 pm for sodium and
 - *(a)* Which share of the space do the chloride ions fill, and which the sodium ions?
 - *(b)* Compare the sum with 0.7405 and with 0.793, the number for a close packing with a fitting guest in each large hole.
 - *(c)* How wide is the gap between two chloride ions?
-- *(d)* "So salt is packed badly." Answer with one sentence about what an ion wants.
+- *(d)* "So salt is packed badly." Answer with one sentence about the neighbours that lower the energy of an ion.
 :::
 
 ::: exercise exr:hol-three-distances {level=3 kind=data}
