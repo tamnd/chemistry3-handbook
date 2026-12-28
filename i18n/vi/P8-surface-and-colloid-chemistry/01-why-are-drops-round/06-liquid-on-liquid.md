@@ -1,7 +1,7 @@
 ---
 title: Chất lỏng trên chất lỏng
 source: content/P8-surface-and-colloid-chemistry/01-why-are-drops-round/06-liquid-on-liquid.md
-source_hash: cac9c0d3
+source_hash: c23682a6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Hệ số lan của sáu cặp. Ở bên phải số 0, chất lỏng thứ nh�
 
 *Giọt đầu tiên làm nước thay đổi.* Hãy nhìn dầu ô liu hai lần. Trên nước sạch, $S$ là $+16{,}5$. Rayleigh thấy rằng màng dầu hạ sức căng của nước từ 74,0 xuống 41,0 [@maxwell1911]. Hãy đặt số ấy vào @eq:dro-spreading:
 
-$$ S = 41.0-36.9-20.6 = \qty{-16.5}{mN/m}. $$
+$$ S = \qty{41.0}{}-\qty{36.9}{}-\qty{20.6}{} = \qty{-16.5}{mN/m}. $$
 
 Vậy giọt nhỏ đầu tiên loang ra, còn giọt thứ hai vẫn là một thấu kính. Đó là lí do mỡ trên bát canh thành váng. Nước ở giữa các váng chỉ trông có vẻ sạch. Từ lâu nó đã bị phủ bởi một cái màng mà không ai thấy được. Một màng chỉ dày một lớp phân tử làm gì với cái giá của nước, đó là câu chuyện của Chương 4.
 

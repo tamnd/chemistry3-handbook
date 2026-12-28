@@ -24,7 +24,7 @@ say:
     vi: "Nước vẫn lỏng chỉ vì chính hơi của nó ép lên nó. Sức căng tiếp tục giảm."
   end:
     en: "Near the critical point at 374 °C, water and steam become alike. The price of the edge goes to zero."
-    vi: "Gần điểm tới hạn ở 374 °C, nước và hơi trở nên giống nhau. Cái giá của bề mặt tiến về không."
+    vi: "Gần điểm tới hạn ở 374 °C, nước và hơi trở nên giống nhau. Cái giá của bề mặt tiến về 0."
 # computed again in Python
 checks:
   - in: {t: 0}

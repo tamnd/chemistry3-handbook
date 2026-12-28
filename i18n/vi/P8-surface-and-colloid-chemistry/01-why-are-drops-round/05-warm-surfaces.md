@@ -1,7 +1,7 @@
 ---
 title: Bề mặt ấm thì rẻ hơn
 source: content/P8-surface-and-colloid-chemistry/01-why-are-drops-round/05-warm-surfaces.md
-source_hash: 6c379f51
+source_hash: 58b1fb8e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Sức căng bề mặt của nước từ 0 °C đến điểm tới hạn ở 3
 
 @fig:dro-tension-falls-with-heat cho thấy các phép đo trên cả quãng đời của nước lỏng. Trên 100 °C, nước chịu áp suất của chính hơi nó, nhờ thế nó vẫn lỏng. Ở vùng nhiệt độ trong bếp, từ 0 đến 100 °C, đường gần như thẳng. Nó kết thúc ở 0. Công thức chỉ có ba con số được khớp:
 
-$$ \gamma = \qty{235.8}{mN/m}\;\tau^{1.256}\,(1-0.625\,\tau) \qquad\text{với}\qquad \tau = 1-\frac{T}{\qty{647.096}{K}}. $$ {#eq:dro-iapws}
+$$ \gamma = \qty{235.8}{mN/m}\;\tau^{\qty{1.256}{}}\,(1-\qty{0.625}{}\,\tau) \qquad\text{với}\qquad \tau = 1-\frac{T}{\qty{647.096}{K}}. $$ {#eq:dro-iapws}
 
 | Nhiệt độ, °C | sức căng, mN/m | thay đổi khi tăng một kelvin, mN/m |
 | ------------------ | ------------------ | ------------------ |

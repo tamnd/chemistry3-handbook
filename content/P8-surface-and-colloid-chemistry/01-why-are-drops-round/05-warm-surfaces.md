@@ -12,7 +12,7 @@ The surface tension of water from 0 °C to the critical point at 374 °C. The po
 
 @fig:dro-tension-falls-with-heat shows measurements over the whole life of liquid water. Above 100 °C the water stands under the pressure of its own steam, so that it stays liquid. In the kitchen, from 0 to 100 °C, the line is nearly straight. It ends at zero. The formula has only three fitted numbers:
 
-$$ \gamma = \qty{235.8}{mN/m}\;\tau^{1.256}\,(1-0.625\,\tau) \qquad\text{with}\qquad \tau = 1-\frac{T}{\qty{647.096}{K}}. $$ {#eq:dro-iapws}
+$$ \gamma = \qty{235.8}{mN/m}\;\tau^{\qty{1.256}{}}\,(1-\qty{0.625}{}\,\tau) \qquad\text{with}\qquad \tau = 1-\frac{T}{\qty{647.096}{K}}. $$ {#eq:dro-iapws}
 
 | Temperature, °C | tension, mN/m | change for one kelvin, mN/m |
 | ------------------ | ------------------ | ------------------ |
