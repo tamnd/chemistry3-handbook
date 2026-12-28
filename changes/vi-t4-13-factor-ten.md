@@ -1,0 +1,1 @@
+- Fixed: T4 Chapter 13 in Vietnamese: the price of carbon dioxide moved by a factor of ten, not ten times over, and in Norway ammonia from water is the second best way.
