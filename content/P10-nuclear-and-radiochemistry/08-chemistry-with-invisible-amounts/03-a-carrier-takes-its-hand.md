@@ -34,9 +34,9 @@ This is right for a beaker at school, for there the amounts are far above the li
 
 ## The hand {#sec:inv-carrier}
 
-What now? The trace is too small to make a crystal. So let somebody else make the crystal, and let the trace go along. Dissolve 20 mg of plain barium in the same water, in the form of one of its salts. This is a speck that a balance feels well, and it does not decay. Now add sulfate, more than all the barium can use.
+What now? The trace is too small to make a crystal. So let somebody else make the crystal, and let the trace go along. Suppose that 20 mg of plain barium are in the same water too. This is a speck that a balance feels well, and it does not decay. And suppose that there is more sulfate than all the barium can use.
 
-There are $8.8 \times 10^{19}$ plain barium ions and $1.6 \times 10^{9}$ active ones, fifty thousand million to one. The limit is passed a million times, and the white cloud falls. Which ions does the crystal choose? *It cannot choose.* An active barium ion is a barium ion. It has the same charge, the same size and the same love of sulfate. Whatever share of the plain ions goes into the solid, the same share of the active ions goes with them.
+There are $8.8 \times 10^{19}$ plain barium ions and $1.6 \times 10^{9}$ active ones, fifty thousand million to one. The limit is passed a million times, and now the white cloud falls. Which ions does the crystal choose? *It cannot choose.* An active barium ion is a barium ion. It has the same charge, the same size and the same love of sulfate. Whatever share of the plain ions goes into the solid, the same share of the active ions goes with them.
 
 ::: figure fig:inv-crowd {fig=p10-08-a-crowd-takes-it-along width=1 interactive=a-crowd-takes-it-along}
 The marked ion and the crowd. On the left the marked ions are by themselves in the water, and nothing grows. On the right plain ions of the same element are there too. A crystal grows, and the marked ones sit in it like all the others.

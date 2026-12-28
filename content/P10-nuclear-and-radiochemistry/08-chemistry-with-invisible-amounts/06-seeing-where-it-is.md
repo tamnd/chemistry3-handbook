@@ -6,13 +6,13 @@ A counter tells you how much. It does not tell you where. Is the activity in the
 
 ## The leaf draws itself {#sec:inv-draws-itself}
 
-The oldest way is also how radioactivity was found. In 1896 a mineral lay on a wrapped plate, and the plate turned black under it. Do the same with a thin slice of a plant that has taken up a trace. Press it flat on a film, keep it dark and cold, and wait. Each decay that sends an electron into the film leaves a small mark there. Where many atoms decay, the film becomes black. The picture is called an *autoradiograph*: the thing has drawn itself. Today a plate that stores the energy and is read by a laser mostly takes the place of the film.
+The oldest way is also how radioactivity was found. In 1896 a mineral lay on a wrapped plate, and the plate turned black under it. Laboratories still do this with a thin slice of a plant that has taken up a trace. The slice lies flat on a film, in the dark, and time does the work. Each decay that sends an electron into the film leaves a small mark there. Where many atoms decay, the film becomes black. The picture is called an *autoradiograph*: the thing has drawn itself. Today a plate that stores the energy and is read by a laser mostly takes the place of the film.
 
 ::: figure fig:inv-black {fig=p10-08-black-where-it-decays width=1}
 A leaf, the plate under it, and the picture. The veins hold more of the trace, and so they are darker. The light of the room plays no part. An invented leaf.
 :::
 
-In 2026 a group in Japan published such pictures of grains of rice. The plants had received traces of ten elements, one for each plant. The frozen grains were cut into slices of 5 µm, and each point of the picture is 10 µm wide. Nickel was spread evenly through the young grain. Later it had gathered in the outer layers and in the germ. Manganese and iron did not do this [@hirose2026]. No chemical analysis of a whole grain could have said it, because the *amount* was not the news. The *place* was.
+In 2026 a group in Japan published such pictures of grains of rice. The plants had received traces of ten elements. The frozen grains were cut into slices of 5 µm, and each point of the picture is 10 µm wide. Nickel was spread evenly through the young grain. Later it had gathered in the outer layers and in the germ. Manganese and iron did not do this [@hirose2026]. No chemical analysis of a whole grain could have said it, because the *amount* was not the news. The *place* was.
 
 ## How black, after how long? {#sec:inv-how-black}
 
@@ -44,4 +44,4 @@ A leaf took up a sugar in which some carbon atoms are radioactive. After a day i
 3. Name a measurement that would answer question 1.
 :::
 
-This last "no" is a door. Take the black spot out, part its compounds, and ask which of them carries the mark. In this way chemists have followed carbon from the air into sugar, step by step. How a marked atom tells its way is the subject of Chapter 9.
+This last "no" is a door. Which compound in the black spot carries the mark? By asking this, chemists have followed carbon from the air into sugar, step by step. How a marked atom tells its way is the subject of Chapter 9.

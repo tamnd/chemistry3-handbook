@@ -49,7 +49,7 @@ A number such as $10^{13}$ says nothing until something stands beside it. So put
 A scale of small things, in atoms or pairs of ions, with one line for each power of ten thousand. Above it the grain of salt and the atoms in the tables of this section. Each sample has 1 MBq.
 :::
 
-With carbon-14, 1 MBq is less than half of a grain. With polonium-210 you would have to cut the grain into 35,000 pieces and take one. With technetium-99m you would have to cut it into twenty million. No balance feels these pieces, no eye sees them, and no tongue would taste them.
+With carbon-14, 1 MBq is less than half of a grain. With polonium-210 you would have to cut the grain into 35,000 pieces and take one. With technetium-99m you would have to cut it into twenty million. No balance feels these pieces, and no eye sees them.
 
 In her Nobel lecture of 1911 Marie Curie found a name for it. She spoke of "an entirely separate kind of chemistry for which the current tool we use is the electrometer, not the balance, and which we might well call the chemistry of the imponderable" [@curielecture1911]. *Imponderable* means that it cannot be weighed. For polonium she had the activity, and she had no gram of it.
 
