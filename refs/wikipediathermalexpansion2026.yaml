@@ -6,7 +6,8 @@ year: 2026
 url: https://en.wikipedia.org/wiki/Thermal_expansion
 accessed: 2026-12-23
 open: true
-note: Used only for the order of magnitude, about one thousandth per kelvin for organic liquids, and for the sentence that liquids expand more than solids. Read again on 2026-12-28 for the linear expansion, as steel 11.0 to 13.0, brass 19 and aluminium 23.1 millionths for each kelvin. The papers that the page cites were not opened.
+note: Used only for the order of magnitude, about one thousandth per kelvin for organic liquids, and for the sentence that liquids expand more than solids. Read again on 2026-12-28 for the linear expansion, as steel 11.0 to 13.0, brass 19 and aluminium 23.1 millionths for each kelvin. The papers that the page cites were not opened. Its table also gives concrete 12 and polypropylene 150 millionths for each kelvin.
 uses:
   M3/04: "The expansion of steel in the problem of the rail."
   M3/10: "An alloy of iron and nickel that grows ten times less than steel."
+  M3/12: "The expansion of concrete, steel and polypropylene."
