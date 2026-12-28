@@ -1,0 +1,8 @@
+"transfer units N": "số đơn vị truyền N"
+"exit of the cold water in °C": "nước lạnh ở cửa ra, °C"
+"hot water enters: 60 °C": "nước nóng vào: 60 °C"
+"counter-flow": "ngược chiều"
+"co-flow": "cùng chiều"
+"the middle is always the limit": "mức giữa luôn là giới hạn"
+"computed": "tính ra"
+"The temperature of the cold water at its exit against the transfer units from 0 to 10. In co-flow it stops at 40 degrees. In counter-flow it passes 40 at one unit and reaches 56 at nine. A line at 40 degrees with the words 'the middle is the limit' is crossed out.": "Nhiệt độ của nước lạnh ở cửa ra theo số đơn vị truyền từ 0 đến 10. Khi cùng chiều, nó dừng ở 40 độ. Khi ngược chiều, nó vượt qua 40 ở một đơn vị và đạt 56 ở chín đơn vị. Một đường ở 40 độ với dòng chữ nói rằng mức giữa là giới hạn đã bị gạch chéo."

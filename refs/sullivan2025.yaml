@@ -14,3 +14,4 @@ open: true
 note: Licence CC BY 4.0; the numbers have the MIT licence. We read the parts on argon (pages 11808 to 11810) and the file of results. The authors take the structure factor of liquid argon at 85 K that Yarnell and others measured with neutrons in 1973, and compute the pair distribution function again, with an error for each distance. They find nearly the same curve as the old paper.
 uses:
   P6/11: "The measured pair distribution function and structure factor of liquid argon at 85 K with their errors (data/P6/liquid-argon-85k), and that the old and the new way from the rings to the distances give nearly the same curve."
+  Q2/09: "The measured pair distribution function of liquid argon at 85 K, beside our box of 108 balls (data/P6/liquid-argon-85k)."

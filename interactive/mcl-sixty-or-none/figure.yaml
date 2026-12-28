@@ -1,0 +1,56 @@
+# P8, chapter 8. The share of the soap in balls when n molecules join in one step: a small group gives a soft bend, a large one a corner.
+# The still picture is figs/P8/p8-08-sixty-or-none.py.
+inputs:
+  - key: size
+    label: {en: "Molecules in one ball", vi: "Số phân tử trong một quả cầu"}
+    unit: ""
+    min: 2
+    max: 100
+    step: 1
+    start: 60
+  - key: total
+    label: {en: "All the soap", vi: "Tổng lượng xà phòng"}
+    unit: "mmol/L"
+    min: 0.5
+    max: 40
+    step: 0.5
+    start: 10
+readout:
+  - key: single
+    label: {en: "Single molecules, mmol/L", vi: "Phân tử đơn lẻ, mmol/L"}
+    digits: 1
+  - key: share
+    label: {en: "In balls, percent", vi: "Trong quả cầu, phần trăm"}
+    digits: 0
+say:
+  none:
+    en: "Nearly all molecules are single. Add soap, and watch where the line leaves the ground."
+    vi: "Gần như mọi phân tử đều đơn lẻ. Hãy thêm xà phòng và xem đường rời khỏi đáy ở đâu."
+  some:
+    en: "Some are in balls. With a small number in one ball the line has left the ground early and slowly. With a large number it has a corner."
+    vi: "Một phần đã vào quả cầu. Nếu mỗi quả cầu có ít phân tử, đường rời đáy sớm và chậm. Nếu có nhiều phân tử, đường có một góc gãy."
+  all:
+    en: "Half or more are in balls. With a large number in one ball, new soap makes new balls, and the single ones hardly get more."
+    vi: "Một nửa hoặc hơn đã ở trong quả cầu. Nếu mỗi quả cầu có nhiều phân tử, xà phòng thêm vào làm ra quả cầu mới, còn số đơn lẻ hầu như không tăng."
+# From the Python program of the still pictures (_p8_08.py). By hand: at 16 mmol/L with 8 single, 8 (8/8)^n = 8 are in balls for each n.
+checks:
+  - in: {size: 60, total: 10}
+    out: {single: 7.828034016351, share: 21.71965983649, say: some}
+  - in: {size: 60, total: 7}
+    out: {single: 6.997406320294, share: 0.03705256722236, say: none}
+  - in: {size: 60, total: 16}
+    out: {single: 8, share: 50, say: all}
+  - in: {size: 5, total: 4}
+    out: {single: 3.805221948317, share: 4.869451292079, say: none}
+  - in: {size: 5, total: 16}
+    out: {single: 8, share: 50, say: all}
+  - in: {size: 5, total: 40}
+    out: {single: 10.39322233752, share: 74.0169441562, say: all}
+  - in: {size: 20, total: 10}
+    out: {single: 7.541669572175, share: 24.58330427825, say: some}
+  - in: {size: 2, total: 8}
+    out: {single: 4.944271909999, share: 38.19660112501, say: some}
+  - in: {size: 100, total: 40}
+    out: {single: 8.111392980717, share: 79.72151754821, say: all}
+  - in: {size: 30, total: 8.5}
+    out: {single: 7.471306050012, share: 12.10228176457, say: some}

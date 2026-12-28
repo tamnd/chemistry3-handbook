@@ -1,0 +1,6 @@
+"The mean number of links against the generation from 0 to 30, on an axis in factors of ten from 0.001 to 1000. For 0.8 the line falls to about 0.001. For 1.0 it stays at 1. For 1.2 it climbs to about 240.": "Số liên kết nối trung bình theo thế hệ từ 0 đến 30, trên một trục theo hệ số mười từ 0,001 đến 1000. Với 0,8 đường thẳng xuống đến khoảng 0,001. Với 1,0 nó đứng ở 1. Với 1,2 nó lên đến khoảng 240."
+"generation": "thế hệ"
+"links in one generation, as a mean": "số liên kết nối trung bình trong một thế hệ"
+"one makes 1.2": "một tạo ra 1,2"
+"one makes 1.0": "một tạo ra 1,0"
+"one makes 0.8": "một tạo ra 0,8"

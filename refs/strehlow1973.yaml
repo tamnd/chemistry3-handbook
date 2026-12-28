@@ -13,3 +13,4 @@ open: true
 note: Measured band gaps of elements and compounds of two elements from the literature up to 1971, each with its method, temperature and paper, and a preferred value first.
 uses:
   M2/07: "The measured gap of silicon, 1.12 eV."
+  M2/08: "The measured gaps of the solids of the chapter, and the colours that the table has beside them."

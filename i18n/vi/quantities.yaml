@@ -1378,3 +1378,21 @@ surface between gas and liquid for each volume of the vessel: diện tích tiế
 Hatta number: số Hatta
 activity of a catalyst: hoạt độ của xúc tác
 dilution rate: tốc độ pha loãng
+distance of two charges: khoảng cách giữa hai điện tích trong nước
+Debye length: độ dài Debye
+angle between two directions of a thread: góc giữa hai hướng của một sợi
+binding constant of the right partner: hằng số liên kết của phân tử đúng
+binding constant of a wrong partner: hằng số liên kết của phân tử sai
+rate constant at a second temperature: hằng số tốc độ ở nhiệt độ thứ hai
+chance that a new cell has a change: xác suất một tế bào mới mang một thay đổi
+how many times faster a wrong partner falls off: số lần phân tử sai rời ra nhanh hơn phân tử đúng
+chance that a word is a stop word: xác suất một bộ ba là bộ ba kết thúc
+radius of a circle of the strand: bán kính một vòng của sợi
+rate constant at a first temperature: hằng số tốc độ ở nhiệt độ thứ nhất
+chance that a chain ends at a letter: xác suất một chuỗi dừng lại ở một chữ
+
+# I3 Organometallic Chemistry
+
+stiffness of a carbon-oxygen bond: độ cứng của liên kết carbon oxygen
+cone angle, or the angle between two neighbours: góc nón, hoặc góc giữa hai phối tử
+wavenumber of a band: số sóng của một dải hấp thụ

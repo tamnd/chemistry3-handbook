@@ -15,7 +15,7 @@ You need squared paper, a ruler and a pencil. The gas is the one of the chapter,
 <!-- chb:allow H003 one series: the points of one curve, for the pencil -->
 | °C | 180 | 220 | 260 | 300 | 340 | 380 | 420 | 460 | 480 |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| conversion | 0.999 | 0.997 | 0.994 | 0.988 | 0.980 | 0.969 | 0.955 | 0.939 | 0.930 |
+| conversion | 0.999 | 0.997 | 0.993 | 0.988 | 0.980 | 0.969 | 0.955 | 0.939 | 0.930 |
 
 **Guess first.** How warm may the gas be at the inlet of the second bed, if less than 1 percent of the CO is to be left? I say ______ °C.
 

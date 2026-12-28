@@ -1,0 +1,15 @@
+key: freedman2012
+type: article
+authors: [Neal D. Freedman, Yikyung Park, Christian C. Abnet, Albert R. Hollenbeck, Rashmi Sinha]
+title: "Association of Coffee Drinking with Total and Cause-Specific Mortality"
+journal: "New England Journal of Medicine"
+volume: 366
+number: 20
+year: 2012
+pages: "1891-1904"
+doi: 10.1056/NEJMoa1112010
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read, at Europe PMC. 229,119 men and 173,141 women; the sign of the result turned after smoking was taken into account."
+uses:
+  E3/14: "A real cohort in which smoking hid behind coffee."

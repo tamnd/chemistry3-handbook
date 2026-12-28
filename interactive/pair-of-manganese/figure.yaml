@@ -1,0 +1,43 @@
+# I3, chapter 2. The molecule Mn2(CO)10 from the crystal of record 2103865 of the Crystallography Open Database, to turn. The still picture is
+# figs/I3/i3-02-clusters.py, i3-02-pair-of-manganese.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the line of the two metals, degrees", vi: "Góc giữa hướng nhìn và đường nối hai kim loại, độ"}
+    unit: ""
+    digits: 0
+say:
+  side:
+    en: "From the side: the two manganese atoms are 290 pm apart, and no other atom stands between them."
+    vi: "Nhìn từ bên cạnh: hai nguyên tử manganese cách nhau 290 pm, và không có nguyên tử nào khác ở giữa."
+  end:
+    en: "Along the line of the metals: the four carbon monoxide of the near half stand over the gaps of the far half."
+    vi: "Nhìn dọc đường nối hai kim loại: bốn carbon monoxide của nửa gần nằm đúng trên các khe của nửa xa."
+  other:
+    en: "Turn until you look along the line of the two metals. How do the two halves stand to each other?"
+    vi: "Hãy xoay đến khi bạn nhìn dọc theo đường nối hai kim loại. Hai nửa đứng so với nhau thế nào?"
+# By hand: the two metals lie on x and the eye on z. The cosine of the angle is |sin(turn) cos(tilt)|.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, say: end}
+  - in: {turn: 30, tilt: 0}
+    out: {angle: 60, say: other}
+  - in: {turn: 90, tilt: 60}
+    out: {angle: 60, say: other}
+  - in: {turn: 20, tilt: 15}
+    out: {angle: 70.709002864, say: other}

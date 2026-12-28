@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.31pt" height="225.57pt" viewBox="0 0 369.31 225.57">
 <!-- figure p6-04-wavelength-table from figs/P6/p6-04-wavelength-table.py, function f; fig:mon-table -->
-<metadata id="m3-figure">{"name": "p6-04-wavelength-table", "source": "figs/P6/p6-04-wavelength-table.py", "function": "f", "labels": ["fig:mon-table"], "sha256": "21c1fb8b855f06b4de8bda3b4278bb47355dc8edd0f5b477c400c78444272f7a", "kind": "drawing", "sidecar": "70bd538f4de1123130194e77f5e3be4289d56e53d364bfbd53c4e51c0a3d58c6", "alt": "Bars for the thermal wavelength in picometres, first at 25 degrees Celsius and then at the boiling point. Hydrogen 71 and 272, helium 50.5 and 425, nitrogen 19.1 and 37.5, neon 22.5 and 74.7, argon 16.0 and 29.6, mercury 7.1 and 4.9. The states for each atom at the boiling point are 138, 7.5, 200 thousand, 8900, 460 thousand and 720 million."}</metadata>
+<metadata id="m3-figure">{"name": "p6-04-wavelength-table", "source": "figs/P6/p6-04-wavelength-table.py", "function": "f", "labels": ["fig:mon-table"], "sha256": "21c1fb8b855f06b4de8bda3b4278bb47355dc8edd0f5b477c400c78444272f7a", "kind": "drawing", "sidecar": "36cc8afc5863d12ece66840514a49e9e155d531e42dbc95d3ace3f1ca9c48565", "alt": "Bars for the thermal wavelength in picometres, first at 25 degrees Celsius and then at the boiling point. Hydrogen 71 and 272, helium 50.5 and 425, nitrogen 19.1 and 37.5, neon 22.5 and 74.7, argon 16.0 and 29.6, mercury 7.1 and 4.9. The states for each atom at the boiling point are 138, 7.5, 200 thousand, 8900, 460 thousand and 720 million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

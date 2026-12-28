@@ -1,0 +1,12 @@
+key: macdowellnoya2026a
+type: article
+authors: [Luis G. MacDowell, Eva G. Noya]
+title: "Sedimentation equilibrium and gravity dependent stiffness coefficients of colloidal hard spheres"
+publisher: arXiv
+year: 2026
+url: https://arxiv.org/abs/2607.06510
+accessed: 2026-12-28
+open: true
+note: "Read in parts, version 2: the set-up of the simulation, and that the lowest layers form a crystal while the liquid on top follows the law of one mixed crowd at each height."
+uses:
+  P8/10: "How the simulation of the hard balls was done."

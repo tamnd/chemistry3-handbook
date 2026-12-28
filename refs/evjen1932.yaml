@@ -1,0 +1,14 @@
+key: evjen1932
+type: article
+authors: [H. M. Evjen]
+title: "On the Stability of Certain Heteropolar Crystals"
+journal: "Physical Review"
+volume: 39
+number: "4"
+year: 1932
+pages: "675-687"
+doi: 10.1103/PhysRev.39.675
+open: false
+note: "Only the title was read."
+uses:
+  M2/06: "The name behind the sum over neutral blocks, in the history."

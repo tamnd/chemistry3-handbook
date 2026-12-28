@@ -1,0 +1,15 @@
+key: young1805
+type: article
+authors: [Thomas Young]
+title: "An essay on the cohesion of fluids"
+journal: "Philosophical Transactions of the Royal Society of London"
+volume: 95
+year: 1805
+pages: "65-87"
+doi: 10.1098/rstl.1805.0005
+url: https://archive.org/details/jstor-107159
+accessed: 2026-12-28
+open: true
+note: "Read in the copy of the Internet Archive. He says his law in words, without a formula. The numbers are in inches."
+uses:
+  P8/03: "His angle of contact, his 140 degrees for mercury, and the height of water in a tube."

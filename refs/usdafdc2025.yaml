@@ -13,3 +13,4 @@ uses:
   E3/01: "The water, sugar, fat, protein and sodium of foods in 100 g, from the table in data/E3/foods-composition."
   E3/07: "The fatty acids of olive, canola and sunflower oil, from the table in data/O1/fat-chains."
   E3/03: "The fatty acids of six fats, from the table in data/O1/fat-chains."
+  E3/14: "Vitamin C in a raw orange, from the table in data/E1/food-vitamin-c."

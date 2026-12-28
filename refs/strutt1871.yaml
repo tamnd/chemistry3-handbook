@@ -1,0 +1,15 @@
+key: strutt1871
+type: article
+authors: ["John William Strutt (Lord Rayleigh)"]
+last_names: [Rayleigh]
+title: "On the light from the sky, its polarization and colour"
+journal: Philosophical Magazine
+volume: 41
+year: 1871
+pages: 107-120
+url: "https://en.wikisource.org/wiki/On_the_Light_from_the_Sky,_its_Polarization_and_Colour"
+accessed: 2026-12-28
+open: true
+note: "The author became Lord Rayleigh in 1873. Read in parts, in the reprint on Wikisource: the intensity goes as the inverse fourth power of the wavelength, and the amplitude as the volume of the particle. A second part stands on pages 274 to 279."
+uses:
+  P8/10: "The inverse fourth power of the wavelength and the volume of the grain."

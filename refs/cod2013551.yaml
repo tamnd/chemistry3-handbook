@@ -1,0 +1,15 @@
+key: cod2013551
+type: article
+authors: [Michael A. Brogan, Alexander J. Blake, Claire Wilson, Duncan H. Gregory]
+title: "Magnesium diiodide, MgI2"
+journal: "Acta Crystallographica Section C"
+volume: 59
+number: "12"
+year: 2003
+pages: "i136-i138"
+doi: 10.1107/S0108270103025769
+url: https://www.crystallography.net/cod/2013551.html
+open: true
+note: "Read as record 2013551 of the Crystallography Open Database: P -3 m 1, a = 4.1537, c = 6.862 angstroms at 150 K, iodine at one third, two thirds and 0.7576."
+uses:
+  M2/06: "The layers of magnesium iodide."

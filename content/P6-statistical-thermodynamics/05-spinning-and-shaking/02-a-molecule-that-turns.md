@@ -21,7 +21,7 @@ $$ q_\mathrm{rot} = \sum_{J=0}^{\infty}(2J+1)\,\mathrm{e}^{-J(J+1)\theta_\mathrm
 
 ::: example ex:stp-co-cold (Carbon monoxide at 10 K)
 Here $\theta_\mathrm{r}/T = 0.2766$. The level $J = 1$ has the factor $\mathrm{e}^{-2\times0.2766} = 0.5751$ and three states, so its term is 1.7253. The level $J = 2$ has $5\times\mathrm{e}^{-6\times0.2766} = 0.9511$. And so on:
-$$ q_\mathrm{rot} = 1 + 1.7253 + 0.9511 + 0.2533 + 0.0356 + 0.0027 + 0.0001 = \qty{3.9681}{}. $$
+$$ q_\mathrm{rot} = 1 + \qty{1.7253}{} + \qty{0.9511}{} + \qty{0.2533}{} + \qty{0.0356}{} + \qty{0.0027}{} + \qty{0.0001}{} = \qty{3.9681}{}. $$
 The share of a level is its term divided by the sum. $J = 1$ holds $1.7253/3.9681 = 43.5$ %, and $J = 0$ holds only 25.2 %.
 
 *Look back.* A molecule of the cold cloud has about four states open to it. Is $J = 0$ the most common level? No. It has the most common *state*, but the level above it has three states.

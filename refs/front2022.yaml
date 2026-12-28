@@ -1,0 +1,13 @@
+key: front2022
+type: article
+authors: [Alexis Front, Djahid Oucheriah, Christine Mottet, Hakim Amara]
+title: "Melting properties of AgxPt1-x nanoparticles"
+publisher: arXiv
+number: "2205.15103"
+year: 2022
+url: https://arxiv.org/abs/2205.15103
+accessed: 2026-12-28
+open: true
+note: "Only for the sentence that Buffat and Borel found in the 1970s that very small grains of gold melt much earlier, because of the share of their surface."
+uses:
+  P8/02: "That very small grains of gold melt early, and who found it."

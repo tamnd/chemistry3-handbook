@@ -462,5 +462,214 @@
   term:
     en: 18-electron rule
     vi: quy tắc 18 electron
-  home: I3/02-counting-to-18
+  home: I3/02-counting-to-18/05-nine-clouds-and-their-exceptions
   prerequisites: [ligand, electron-configuration]
+- id: sandwich-complex
+  term:
+    en: sandwich complex
+    vi: phức kiểu bánh kẹp
+  forms:
+    en: [sandwich complexes]
+  home: I3/01-the-sandwich-that-nobody-ordered
+  prerequisites: [coordination-complex, pi-bond]
+- id: electron-count
+  term:
+    en: electron count
+    vi: số electron của phức
+  forms:
+    en: [electron counts]
+  home: I3/02-counting-to-18/02-count-with-neutral-pieces
+  prerequisites: [ligand, electron-configuration]
+- id: vacant-site
+  term:
+    en: empty place
+    vi: vị trí trống
+  forms:
+    en: [empty places]
+  home: I3/02-counting-to-18/05-nine-clouds-and-their-exceptions
+  prerequisites: [coordination-number, electron-count]
+- id: metal-carbonyl
+  term:
+    en: metal carbonyl
+    vi: carbonyl kim loại
+  forms:
+    en: [metal carbonyls]
+  home: I3/03-carbon-monoxide
+  prerequisites: [ligand, electron-count]
+- id: back-bonding
+  term:
+    en: back bonding
+    vi: liên kết cho ngược
+  home: I3/03-carbon-monoxide
+  prerequisites: [pi-acceptor-ligand, metal-carbonyl]
+- id: hapticity
+  term:
+    en: hapticity
+    vi: số hapto
+  forms:
+    en: [hapticities]
+  home: I3/04-alkenes-alkynes-and-rings
+  prerequisites: [ligand]
+- id: metal-hydride-complex
+  term:
+    en: hydride complex
+    vi: phức hydride
+  forms:
+    en: [hydride complexes]
+  home: I3/05-alkyls-carbenes-and-hydrides
+  prerequisites: [hydride, electron-count]
+- id: dihydrogen-complex
+  term:
+    en: dihydrogen complex
+    vi: phức dihydrogen
+  forms:
+    en: [dihydrogen complexes]
+  home: I3/05-alkyls-carbenes-and-hydrides
+  prerequisites: [metal-hydride-complex]
+- id: metal-carbene
+  term:
+    en: metal carbene
+    vi: phức carbene
+  forms:
+    en: [metal carbenes]
+  home: I3/05-alkyls-carbenes-and-hydrides
+  prerequisites: [electron-count]
+- id: agostic-interaction
+  term:
+    en: agostic interaction
+    vi: tương tác agostic
+  forms:
+    en: [agostic interactions]
+  home: I3/05-alkyls-carbenes-and-hydrides
+  prerequisites: [electron-count]
+- id: cone-angle
+  term:
+    en: cone angle
+    vi: góc nón
+  forms:
+    en: [cone angles]
+  home: I3/06-phosphines-and-carbenes
+  prerequisites: [ligand]
+- id: electronic-parameter
+  term:
+    en: electronic parameter
+    vi: thông số điện tử của phối tử
+  forms:
+    en: [electronic parameters]
+  home: I3/06-phosphines-and-carbenes
+  prerequisites: [back-bonding]
+- id: bite-angle
+  term:
+    en: bite angle
+    vi: góc càng
+  forms:
+    en: [bite angles]
+  home: I3/06-phosphines-and-carbenes
+  prerequisites: [chelate-effect]
+- id: n-heterocyclic-carbene
+  term:
+    en: N-heterocyclic carbene
+    vi: carbene dị vòng nitrogen
+  forms:
+    en: [N-heterocyclic carbenes]
+  home: I3/06-phosphines-and-carbenes
+  prerequisites: [ligand]
+- id: oxidative-addition
+  term:
+    en: oxidative addition
+    vi: cộng oxi hoá
+  forms:
+    en: [oxidative additions]
+  home: I3/07-oxidative-addition-and-reductive-elimination
+  prerequisites: [oxidation-number, vacant-site]
+- id: reductive-elimination
+  term:
+    en: reductive elimination
+    vi: tách khử
+  forms:
+    en: [reductive eliminations]
+  home: I3/07-oxidative-addition-and-reductive-elimination
+  prerequisites: [oxidative-addition]
+- id: migratory-insertion
+  term:
+    en: migratory insertion
+    vi: chèn di chuyển
+  forms:
+    en: [migratory insertions]
+  home: I3/08-insertion-and-elimination
+  prerequisites: [metal-carbonyl, vacant-site]
+- id: beta-hydride-elimination
+  term:
+    en: beta elimination
+    vi: tách β-hydride
+  forms:
+    en: [beta eliminations]
+  home: I3/08-insertion-and-elimination
+  prerequisites: [metal-hydride-complex, vacant-site]
+- id: schlenk-equilibrium
+  term:
+    en: Schlenk equilibrium
+    vi: cân bằng Schlenk
+  home: I3/09-polar-metals
+  prerequisites: [equilibrium-constant]
+- id: transmetalation
+  term:
+    en: transmetalation
+    vi: chuyển kim loại
+  forms:
+    en: [transmetalations]
+  home: I3/09-polar-metals
+  prerequisites: [electron-count]
+- id: catalytic-cycle
+  term:
+    en: catalytic cycle
+    vi: chu trình xúc tác
+  forms:
+    en: [catalytic cycles]
+  home: I3/10-hydrogenation
+  prerequisites: [oxidative-addition, reductive-elimination]
+- id: off-cycle-species
+  term:
+    en: species beside the cycle
+  forms:
+    en: [off-cycle species]
+  home: I3/10-hydrogenation
+  prerequisites: [catalytic-cycle]
+- id: metallocene-catalyst
+  term:
+    en: metallocene catalyst
+    vi: xúc tác metallocen
+  forms:
+    en: [metallocene catalysts]
+  home: I3/12-making-chains
+  prerequisites: [sandwich-complex, tacticity]
+- id: olefin-metathesis
+  term:
+    en: olefin metathesis
+    vi: hoán vị olefin
+  home: I3/13-exchange-of-partners
+  prerequisites: [metal-carbene]
+- id: cross-coupling
+  term:
+    en: cross-coupling
+    vi: ghép chéo
+  forms:
+    en: [cross-couplings]
+  home: I3/13-exchange-of-partners
+  prerequisites: [transmetalation, reductive-elimination]
+- id: metal-metal-bond
+  term:
+    en: metal-metal bond
+    vi: liên kết kim loại với kim loại
+  forms:
+    en: [metal-metal bonds, bond between metals, bonds between metals]
+  home: I3/14-in-nature-and-at-the-edge
+  prerequisites: [electron-count]
+- id: isolobal-analogy
+  term:
+    en: isolobal analogy
+    vi: tương đồng thuỳ
+  forms:
+    en: [isolobal analogies]
+  home: I3/14-in-nature-and-at-the-edge
+  prerequisites: [electron-count]
