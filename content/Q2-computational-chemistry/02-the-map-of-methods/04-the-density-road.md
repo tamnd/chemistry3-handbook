@@ -58,7 +58,7 @@ Two neon atoms attract each other weakly. The clouds do not have to touch: when 
 Two neon atoms by seven methods: how far the pair lies below two single atoms, in joules per mole, rounded to tens. Each method has the pair at a distance of its own. The set is aug-cc-pVTZ, and the bar of LDA goes far beyond the picture. From the energies in a table of others [@cccbdbenergy2022].
 :::
 
-HF gives almost nothing, 20 J/mol, and even this is borrowed: each atom uses the functions of the other one (@def:bas-bsse). B3LYP puts the pair *higher* than two single atoms. CCSD(T), MP2 and ωB97X-D hold the pair with 260 to 450 J/mol.
+HF gives almost nothing, 20 J/mol, and even this is borrowed: each atom uses the functions of the other one (@def:bas-bsse). B3LYP puts the pair *higher* than two single atoms. CCSD(T), MP2 and ωB97X-D hold the pair with 260 to 450 J/mol. A part of this is borrowed too, because the set is the same.
 
 Look at the recipe, and B3LYP is no surprise. LDA, PBE and B3LYP add up small boxes, and each box knows only what is in it and next to it. Two clouds that do not touch share no box. So nothing in the recipe can feel that they lean together.
 
@@ -72,14 +72,14 @@ One can add what is missing. For two atoms far apart the pull of leaning clouds 
 What the correction D4 adds: one line for each pair of atoms, strong where atoms are near and weak where they are far. Right, the energy of one pair: at short distances a brake keeps it from growing without end.
 :::
 
-The newest form in our table is D4. Its $C_6$ depend on the charge that an atom has in the molecule. For the constants of known pairs its mean error is 3.8 percent [@caldeweyher2019]. The correction costs almost no time, because it needs only the places of the atoms. Bursch and others say that one should always use one, and that it changes the density so little that nobody needs to do the rounds again [@bursch2022].
+The newest form that we name is D4. Its $C_6$ depend on the charge that an atom has in the molecule. For the constants of known pairs its mean error is 3.8 percent [@caldeweyher2019]. The correction costs almost no time, because it needs only the places of the atoms. Bursch and others say that one should always use one, and that it changes the density so little that nobody needs to do the rounds again [@bursch2022].
 
 The hyphen in "B3LYP-D4" is this correction. A paper that says only "B3LYP" for two molecules side by side has left out the pull that holds them.
 
 **Two roads differ in style.** The wave function road has a map: with more lifts and more functions it goes to the exact answer, and you can see how far you have come. The density road is much cheaper, and it has no such end. No one can say which functional is the next better one. You find out only by a test against known answers. This is why this volume measures errors all the time.
 
 ::: check chk:lev-pull
-1. @fig:lev-pull shows four curves for a pair of argon atoms, without names. Which two methods could not have a valley of this kind?
+1. @fig:lev-pull shows four curves for a pair of argon atoms, without names. Which two curves cannot belong to a method that knows the far pull?
 2. How much exchange from HF does B3LYP have? How much does PBE have?
 3. Why does the correction D4 cost so little?
 :::
