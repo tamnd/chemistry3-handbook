@@ -52,9 +52,9 @@ Here $M$ is the molar mass of the nuclide, as in P1. In Chapters 1, 2 and 10 of 
 
 ::: example ex:clk-caesium-gram (One gram of caesium-137)
 Caesium-137 has the half-life 30.08 years [@iaealivechart2026]. How many decays per second has one gram?
-$$ \lambda = \frac{0.6931}{30.08\times 365.25\times \qty{86400}{s}} = 7.30\times 10^{-10}\ \mathrm{s}^{-1} $$
-$$ N = \frac{\qty{1}{g}}{\qty{136.9}{g/mol}}\times 6.022\times 10^{23}\ \mathrm{mol}^{-1} = 4.40\times 10^{21} $$
-$$ \mathcal{A} = \lambda N = 3.2\times 10^{12}\ \mathrm{Bq}. $$
+$$ \lambda = \frac{\qty{0.6931}{}}{\qty{30.08}{}\times \qty{365.25}{}\times \qty{86400}{s}} = \qty{7.30e-10}{}\ \mathrm{s}^{-1} $$
+$$ N = \frac{\qty{1}{g}}{\qty{136.9}{g/mol}}\times \qty{6.022e23}{}\ \mathrm{mol}^{-1} = \qty{4.40e21}{} $$
+$$ \mathcal{A} = \lambda N = \qty{3.2e12}{}\ \mathrm{Bq}. $$
 
 *Check.* 1 Bq of it has $\tau = 1.37\times 10^{9}$ s and so $1.37\times 10^{9}$ atoms, in the mean one decay for each second of the mean life. A gram has $3.2\times 10^{12}$ times as many.
 

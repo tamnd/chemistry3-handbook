@@ -11,7 +11,7 @@ Throw a hundred dice and take away each 1. On average a sixth goes, and 83 are l
 ::: example ex:clk-dice (Half of the dice)
 After how many throws are half of the dice gone? We need the $n$ with
 <!-- chb:allow U003 n is a number of throws here -->
-$$ \left(\tfrac{5}{6}\right)^n = \tfrac{1}{2}, \qquad n = \frac{\ln 0.5}{\ln (5/6)} = \frac{-0.6931}{-0.1823} = 3.80. $$
+$$ \left(\tfrac{5}{6}\right)^n = \tfrac{1}{2}, \qquad n = \frac{\ln \qty{0.5}{}}{\ln (5/6)} = \frac{-\qty{0.6931}{}}{-\qty{0.1823}{}} = \qty{3.80}{}. $$
 After four throws 48 of a hundred are left, a little less than half. After ten it is 16.
 
 *Check.* Go step by step: 100, 83, 69, 58, 48. The answer to the prediction is 4. Whoever said 3 has perhaps taken a sixth of the first hundred each time. That way half is gone after three throws, and after six throws the table is empty. In truth 33 dice are still there after six.
@@ -64,7 +64,7 @@ The evidence is old. In 1900 Rutherford followed a gas from thorium for six minu
 
 When is half of the atoms left? Put $N = N_0/2$ into the law and take the logarithm:
 
-$$ t_{1/2} = \frac{\ln 2}{\lambda} = \frac{0.693}{\lambda}. $$ {#eq:clk-half-life}
+$$ t_{1/2} = \frac{\ln 2}{\lambda} = \frac{\qty{0.693}{}}{\lambda}. $$ {#eq:clk-half-life}
 
 The number at the start has dropped out. So it does not matter when you begin to look, as @fig:clk-half-again shows.
 
@@ -76,7 +76,7 @@ With $n$ half-lives the share is $(1/2)^n$. This is the same law with another ba
 
 ::: example ex:clk-radon-constant (Radon in a closed bottle)
 Radon-222 has the half-life 3.822 days [@iaealivechart2026]. How large is its decay constant, and how much is left after ten days?
-$$ \lambda = \frac{0.6931}{\qty{3.822}{d}} = \qty{0.1813}{1/d}, \qquad \frac{N}{N_0} = \mathrm{e}^{-0.1813\times 10} = 0.163. $$
+$$ \lambda = \frac{\qty{0.6931}{}}{\qty{3.822}{d}} = \qty{0.1813}{1/d}, \qquad \frac{N}{N_0} = \mathrm{e}^{-\qty{0.1813}{}\times 10} = \qty{0.163}{}. $$
 A day has 86,400 s, so $\lambda$ is also $2.10\times 10^{-6}$ s⁻¹. After ten days 16 percent is left.
 
 *Check.* Ten days are a bit more than two and a half half-lives. Two leave 25 percent, three leave 12.5. The 16 lies between them.
@@ -86,7 +86,7 @@ A day has 86,400 s, so $\lambda$ is also $2.10\times 10^{-6}$ s⁻¹. After ten 
 
 Nobody knows it for one atom. For the mean of many there is an answer, and F1 has found it as the area under the curve (@def:are-mean-life):
 
-$$ \tau = \frac{1}{\lambda} = \frac{t_{1/2}}{\ln 2} = 1.443\,t_{1/2}. $$ {#eq:clk-mean-life}
+$$ \tau = \frac{1}{\lambda} = \frac{t_{1/2}}{\ln 2} = \qty{1.443}{}\,t_{1/2}. $$ {#eq:clk-mean-life}
 
 For radon it is 5.51 days, longer than the half-life. Why longer? Half of the atoms go early, and none of these can live for less than zero days. The other half has no upper end. A few live for weeks, and they pull the mean up. @fig:clk-mean-and-half has both marks on one curve. After the mean life 37 percent of the atoms are left, the number $\mathrm{e}^{-1}$ again.
 
