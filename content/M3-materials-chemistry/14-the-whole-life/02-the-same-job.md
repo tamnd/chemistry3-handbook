@@ -57,7 +57,7 @@ $$
 $$ {#eq:las-energy-index}
 :::
 
-Look at what stands below the line: $\rho H_\mathrm{m}$. A mass for each litre, times an energy for each kilogram, is *an energy for each litre*. For steel it is $7.86 \times 20.1 = 158$ MJ/L, for aluminium 420, for titanium 3110, for pine 3.9. This is a new number of the material, and we can draw a map with it, as in @sec:idx-guide.
+Look at what stands below the line: $\rho H_\mathrm{m}$. A mass for each litre, times an energy for each kilogram, is *an energy for each litre*. For steel it is $7.86 \times 20.1 = 158$ MJ/L, for aluminium 420, for titanium 3110, for pine 3.9. This is a new number of the material, and we can draw a map with it, as in @fig:idx-guide.
 
 ::: figure fig:las-second-index {fig=m3-14-second-index-on-a-map width=1}
 Stiffness against the energy behind one litre, both on scales with powers of ten. The line has the slope 2 and belongs to a bent pole. A material on the line through steel gives a pole with the same bill as steel. Above and to the left of it, the bill is smaller. Computed from the values of Chapter 5 and the energies of this one.
@@ -106,7 +106,7 @@ $$ N_\ast = \frac{502}{0.49} \times 100~\text{km} \approx 102{,}000~\text{km} $$
 
 With half recycled metal the new part has 413 MJ. Now only 121 MJ must be paid, and this takes 25,000 km.
 
-*Look back.* Some cars drive 100,000 km in seven years, and others never. So the answer to "is aluminium better for the car?" is neither yes nor no. It is a distance. And the scrap in the metal changes this distance more than any trick with the shape.
+*Look back.* Our guess is that many cars drive so far in their life, and some never do. So the answer to "is aluminium better for the car?" is neither yes nor no. It is a distance. And the scrap in the metal changes this distance more than any trick with the shape.
 :::
 
 ::: figure fig:las-pay-back {fig=m3-14-light-part-pays-back width=1 interactive=light-part-pays-back}
