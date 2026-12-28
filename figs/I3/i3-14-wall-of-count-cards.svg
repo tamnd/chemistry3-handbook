@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i3-14-wall-of-count-cards from figs/I3/i3-14-open.py, function wall; fig:cbl-wall -->
-<metadata id="m3-figure">{"name": "i3-14-wall-of-count-cards", "source": "figs/I3/i3-14-open.py", "function": "wall", "labels": ["fig:cbl-wall"], "sha256": "1ca99650a504f0f51563f264f0f028fc43812b84ee332f8750a6d2b1129107a2", "kind": "story", "alt": "Eight count cards: ferrocene 18, Cr(CO)6 18, one half of Mn2(CO)10 18, the ion of Zeise 16, W(CH3)6 12, RhCl with three phosphines 16, the ion Rh(CO)2I2 minus 16, palladium with two phosphines 14."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-wall-of-count-cards", "source": "figs/I3/i3-14-open.py", "function": "wall", "labels": ["fig:cbl-wall"], "sha256": "e1a57dc87fda6a0dfa706466926910ac590b27b8cdce93d9e356d2fb959e62f1", "kind": "story", "alt": "Eight count cards: ferrocene 18, Cr(CO)6 18, one half of Mn2(CO)10 18, the ion of Zeise 16, W(CH3)6 12, RhCl with three phosphines 16, the ion Rh(CO)2I2 minus 16, palladium with two phosphines 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
