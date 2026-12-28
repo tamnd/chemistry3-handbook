@@ -1,0 +1,4 @@
+"A graph with the measured band across and the computed wave upward, both from 1000 to 3400. Three rows of six marks lie on three straight lines through zero, near the dashed line of equal numbers: triangles for Hartree-Fock highest, rings for B3LYP between, triangles for PBE nearest.": "Một đồ thị có dải đo được theo chiều ngang và sóng tính được theo chiều dọc, cả hai từ 1000 đến 3400. Ba hàng, mỗi hàng sáu dấu, nằm trên ba đường thẳng đi qua số không, gần đường nét đứt của các con số bằng nhau: tam giác của Hartree-Fock cao nhất, vòng tròn của B3LYP ở giữa, tam giác của PBE gần nhất."
+"measured band / cm$^{-1}$": "dải đo được / cm$^{-1}$"
+"computed wave / cm$^{-1}$": "sóng tính được / cm$^{-1}$"
+"equal": "bằng nhau"

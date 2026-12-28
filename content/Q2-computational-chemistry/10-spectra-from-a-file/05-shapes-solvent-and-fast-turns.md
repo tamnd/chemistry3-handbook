@@ -31,7 +31,7 @@ Take the shares as in Chapter 7: each shape counts $e^{-\Delta E/RT}$, and gauch
 *The shares.* $RT = 2.478$ kJ/mol. Each gauche shape counts $e^{-2/2.478} = 0.446$, and both together 0.892. So anti has the share $1/1.892 = 0.53$, and gauche has 0.47.
 
 *The mean.* Call the shifts of the two shapes $\delta_\mathrm a$ and $\delta_\mathrm g$. Then
-$$ \delta = 0.53\,\delta_\mathrm a + 0.47\,\delta_\mathrm g . $$ {#eq:irn-shape-mean}
+$$ \delta = \qty{0.53}{}\,\delta_\mathrm a + \qty{0.47}{}\,\delta_\mathrm g . $$ {#eq:irn-shape-mean}
 
 *Look back.* The line stands almost in the middle between the two. If both shapes had the same energy, gauche would have 2/3. So an error of 2 kJ/mol in the energy moves the line by $0.67-0.47 = 0.20$ of the distance between the two shifts.
 :::

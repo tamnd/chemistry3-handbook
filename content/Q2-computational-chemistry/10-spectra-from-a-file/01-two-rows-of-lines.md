@@ -46,7 +46,7 @@ The measured strength of the C=O band of formaldehyde is 74.0 km/mol. How high i
 <!-- chb:allow U003 the omega here is a computed wavenumber in 1/cm, the units are those of the text -->
 *Put it in.* At the top $\tilde\nu = \omega_k$, and the last fraction of @eq:irn-curve is 1. So
 <!-- chb:allow U003 43.43 carries the units, as the text says -->
-$$ \varepsilon_\mathrm{top} = 43.43\times\frac{2\times74.0}{\pi\times20} = 102 \text{ L/(mol cm)}. $$
+$$ \varepsilon_\mathrm{top} = \qty{43.43}{}\times\frac{2\times\qty{74.0}{}}{\pi\times20} = 102 \text{ L/(mol cm)}. $$
 
 *With twice the width* the height is half as large, 51 L/(mol cm).
 

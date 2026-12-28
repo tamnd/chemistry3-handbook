@@ -1,0 +1,4 @@
+"A scale from 0.88 to 1.00 with a pair of marks for each of four methods. HF 0.899 and 0.910, MP2 0.943 and 0.950, B3LYP 0.960 and 0.967, PBE 0.986 and 0.993. The first of each pair is for the set 6-31G*, the second for cc-pVTZ.": "Một thang từ 0,88 đến 1,00 với một cặp dấu cho mỗi phương pháp trong bốn phương pháp. HF 0,899 và 0,910, MP2 0,943 và 0,950, B3LYP 0,960 và 0,967, PBE 0,986 và 0,993. Số thứ nhất trong mỗi cặp là cho bộ 6-31G*, số thứ hai cho cc-pVTZ."
+"scale factor": "hệ số hiệu chỉnh"
+"with the set 6-31G*": "với bộ 6-31G*"
+"with cc-pVTZ": "với cc-pVTZ"
