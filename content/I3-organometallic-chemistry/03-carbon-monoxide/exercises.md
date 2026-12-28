@@ -110,7 +110,7 @@ One electron comes to a complex and the charge goes down by one: from $\ce{V(CO)
 
 1. By how much does the band fall in each case?
 2. Compare with the line of the charge.
-3. Both steps go from 17 to 18. If 18 were a magic number for the *bond* of carbon and oxygen, what would you expect to see at this step? Do you see it?
+3. Both steps go from 17 to 18. If the number 18 meant something special for the *bond* of carbon and oxygen, what would you expect to see at this step? Do you see it?
 4. How much softer does the spring get in each step, as a share of the free molecule?
 5. The new electron goes into a d cloud of the metal. Why does the band of carbon monoxide notice it?
 :::
