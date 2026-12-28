@@ -9,7 +9,7 @@ A cube of wire that comes out of soap water. The films do not follow the sides o
 :::
 
 ::: note {for=history}
-*A blind man and his films.* Joseph Plateau dipped frames of wire into a mixture of soap, water and glycerine and looked at the films that hung in them. It had begun in 1840 with oil that a servant spilled into a mixture of water and alcohol, where the drops became perfect balls. By 1843 Plateau was blind [@mactutorplateau2026]. He went on, and other people were his eyes. His two volumes on liquids came out in 1873 [@wikipediajosephplateau2026]. So the rules of @law:fom-plateau were found by a man who had to have each film *described* to him. Perhaps that is why they are so short.
+*A blind man and his films.* Joseph Plateau dipped frames of wire into a mixture of soap, water and glycerine and looked at the films that hung in them. It had begun in 1840 with oil that a servant spilled into a mixture of water and alcohol, where the drops became perfect balls. By 1843 Plateau was blind [@mactutorplateau2026]. He went on with his work. His two volumes on liquids came out thirty years later, in 1873 [@wikipediajosephplateau2026]. The pages that we read do not say how he worked with films that he could not see. We suppose that others looked and told him.
 :::
 
 ::: note {for=history}
@@ -46,7 +46,7 @@ Which foam has the least skin, if all bubbles have the same volume? For a flat f
 
 ## Where it goes
 
-This is the last chapter of the volume. Its guards return elsewhere. Milk, cream and jelly are eaten in *Food Chemistry*. Soap and hard water are in *Chemistry of the Home*. How liquids with threads flow is in *Transport*. The walls of cells are films of two layers with the tails *inside*, and Chapter 9 has shown how they close.
+This is the last chapter of the volume. Its guards return elsewhere. Milk, cream and jelly are eaten in *Food Chemistry*. Soap and hard water are in *Chemistry of Everyday Things*. How liquids with threads flow is in *Transport Phenomena*. The walls of cells are films of two layers with the tails *inside*, and Chapter 9 has shown how they close.
 
 ## Other books
 
