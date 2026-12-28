@@ -30,7 +30,7 @@ say:
 # d^2 / (4 * 1.4e-7) in minutes: 2.98, 11.90, 26.79 and 47.62. The middle has then gone 1 - (4/pi) exp(-pi^2/4) = 0.892 of the way from 5 to 60.
 checks:
   - in: {thick: 1}
-    out: {minutes: 2.97619048, middle: 54.06126256, say: half}
+    out: {minutes: 2.976190476190, middle: 54.06126256, say: half}
   - in: {thick: 2}
     out: {minutes: 11.90476190, middle: 54.06126256, say: start}
   - in: {thick: 3}
