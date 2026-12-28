@@ -28,7 +28,7 @@ Bạn phải chọn một chất hoạt động bề mặt để có quả cầu
 
 - *(a)* Cái đầu phải lớn bao nhiêu khi có một đuôi, và lớn bao nhiêu khi có hai đuôi?
 - *(b)* Trong hai loại, loại nào dễ tìm hơn? Hãy nghĩ đến cỡ của một nhóm sulfate, một nhóm phosphate hay một phân tử đường.
-- *(c)* Một lipid của màng tế bào mất một trong hai đuôi. Phần còn lại thích tạo thành gì, và vì sao nó làm tế bào gặp nguy hiểm?
+- *(c)* Một lipid của tường tế bào mất một trong hai đuôi. Phần còn lại thích tạo thành gì, và vì sao nó làm tế bào gặp nguy hiểm?
 - *(d)* Vì sao chiều dài của đuôi không có mặt ở đâu trong các câu trả lời của bạn?
 :::
 
@@ -131,7 +131,7 @@ Một quảng cáo viết: "Túi nanô bằng lipid. Vitamin của chúng tôi �
 ::: exercise exr:pck-worm-length {level=3 kind=derivation}
 Một sợi dài bao nhiêu? Gọi $X_N$ là phần của các *que có $N$ phân tử xà phòng* trong tất cả các phân tử của dung dịch, vậy số xà phòng trong đó là $N X_N$. Một que có $N$ thành viên có năng lượng $N\varepsilon + E$, với $\varepsilon$ cho mỗi chỗ ở phần giữa và $E$ cho hai cái chỏm của nó.
 
-- *(a)* Sự tác dụng khối lượng cho $X_N = X_1^N\,\mathrm{e}^{-(\ldots)}$. Hãy chứng tỏ rằng có thể viết $X_N = \mathrm{e}^{-E/k_\mathrm{B}T}\,s^N$ với cùng một số $s$ cho mọi $N$. Trong $s$ có gì?
+- *(a)* Định luật tác dụng khối lượng cho $X_N = X_1^N\,\mathrm{e}^{-(\ldots)}$. Hãy chứng tỏ rằng có thể viết $X_N = \mathrm{e}^{-E/k_\mathrm{B}T}\,s^N$ với cùng một số $s$ cho mọi $N$. Trong $s$ có gì?
 - *(b)* Vì sao $s$ phải nhỏ hơn một?
 - *(c)* Cộng tất cả xà phòng lại, với $\sum N s^N = s/(1-s)^2$. $1-s$ thành gì khi có nhiều xà phòng trong những que dài?
 - *(d)* Hãy chứng tỏ rằng số trung bình, $\sum N X_N/\sum X_N$, là $1/(1-s)$. Bây giờ bạn có @eq:pck-worm.
@@ -204,7 +204,7 @@ Dùng cho @exr:pck-time-to-forget. Các điểm, trên trục đứng mà mỗi 
 Ba tấm bản đồ đã mất tên (@fig:pck-problem-whose-map). Chúng thuộc về ba loại xà phòng trong bảng ở @sec:pck-two-tails-map: một đuôi 12 carbon, một đuôi 16 carbon, và hai đuôi 12 carbon.
 
 ::: figure fig:pck-problem-whose-map {fig=p8-09-problem-whose-map width=1}
-Dùng cho @exr:pck-whose-map. Vẽ lại từ một tệp mở [@phdat2025]. Chỉ có bốn loại đất được đánh dấu.
+Dùng cho @exr:pck-whose-map. Vẽ lại từ một tệp mở [@phdat2025]. Chỉ có bốn loại vùng được đánh dấu.
 :::
 
 - *(a)* Bản đồ nào thuộc về loại xà phòng nào? Hãy nêu hai lí do cho mỗi bản đồ.
