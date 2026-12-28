@@ -72,7 +72,7 @@ And it can do harm (@fig:scd-hard-skin). When the outside of a slice or of a pie
 Leave a wet cloth on the line for a week. Is it dry then? It is as dry as the *air* allows. Cloth, wood and grain always hold some water, and they trade it with the air. When as much comes as goes, the solid has its *equilibrium moisture* $X^*$. The wetter the air, the larger it is.
 
 ::: figure fig:scd-water-that-stays {fig=t2-11-water-that-stays width=1}
-What stays in a solid when it has waited long enough in air of 21 °C, against the relative humidity. The points for corn and wheat were measured, and the line for wood is a formula fitted to measurements [@wikipediaemc2026]. Table salt takes nothing until 75 percent, and then it melts away [@greenspan1977].
+What stays in a solid when it has waited long enough in air of 21 °C, against the relative humidity. The points for corn and wheat were measured, and the line for wood is a formula fitted to measurements [@wikipediaemc2026]. Table salt takes nothing until 75 percent, and then it takes so much water that it dissolves in it [@greenspan1977].
 :::
 
 Read @fig:scd-water-that-stays at 50 percent. Wood holds about 9 percent of its dry mass, and corn about 12 percent. In a rainy month with 80 percent wood holds 16 percent. The wood of a door takes this water, swells, and the door jams. Sand holds next to nothing, a fraction of a percent. So sand can get truly dry on your table, and a towel cannot.
