@@ -51,7 +51,7 @@ Hãy lấy cái bình của Chương 7 có dodecyl methacrylate (đođexyl metac
 
 *Lúc thức.* Mỗi mạch được hưởng $1/126\,000$ của thời gian này. Đó là 0,16 s.
 
-*Nhìn lại.* Một mạch nằm trong cái bình này gần sáu giờ. Nó thức một phần sáu giây, và trong thời gian ấy nó nhận một trăm đơn vị của mình. Trong Chương 7, một mạch của monomer này có chừng một phần năm giây, liền một mạch, rồi chết. Ở đây một khoảng thời gian gần như thế được cắt thành từng lát.
+*Nhìn lại.* Một mạch nằm trong cái bình này gần sáu giờ. Nó thức một phần sáu giây, và trong thời gian ấy nó nhận một trăm đơn vị của mình. Trong Chương 7, một mạch của monomer này có chừng một phần năm giây, liền một hơi, rồi chết. Ở đây một khoảng thời gian gần như thế được cắt thành từng lát.
 :::
 
 ::: figure fig:ctl-cap-energy {fig=m1-10-equilibrium-of-the-cap width=1}
