@@ -80,7 +80,7 @@ The hill in water as a sum of terms: the energy in the gas, the answer of the sm
 So far the shape has been the same in the gas and in water. For small stiff molecules that is no bad idea. Now take alanine, the amino acid with a methyl group. In B1 you read that in water it is a pair of charges: the proton of the $\ce{COOH}$ group sits on the nitrogen atom (@def:ami-zwitterion).
 
 ::: figure fig:sur-alanine {fig=q2-08-alanine-in-water width=1}
-Alanine without charges and with two charges, each at its best shape in a smooth water. B3LYP-D4/6-31+G\* with SMD. {{ALANCAP}}
+Alanine without charges and with two charges, each at its best shape in a smooth water, by GFN2-xTB with ALPB. The energies are from B3LYP-D4/6-31+G\* with SMD. {{ALANCAP}}
 :::
 
 {{ALANTEXT}}
