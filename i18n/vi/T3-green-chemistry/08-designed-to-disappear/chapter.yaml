@@ -1,0 +1,10 @@
+title: Thiết kế để biến mất
+budget: 40
+concepts: [design-for-degradation, ready-biodegradability]
+figures: [t3-08-two-tails, t3-08-look-here-first, t3-08-bite-by-bite, t3-08-check-which-tail, t3-08-what-changed-and-when, t3-08-jar-with-air, t3-08-twenty-eight-days, t3-08-where-the-carbon-goes, t3-08-failed-is-not-for-ever, t3-08-check-pass-or-fail, t3-08-stuck-thinned-changed-gone, t3-08-dgr-river-after-five-days, t3-08-one-bag-four-places, t3-08-daughter-that-stays, t3-08-dgr-store-that-grows, t3-08-check-which-jar, t3-08-signs-in-a-formula, t3-08-with-and-without, t3-08-rule-on-trial, t3-08-check-use-the-rule, t3-08-wanted-life, t3-08-weak-link-by-design, t3-08-three-hundred-cards, t3-08-error-biodegradable-anywhere, t3-08-error-small-pieces-are-gone, t3-08-problem-two-softeners, t3-08-opening-foam, t3-08-three-views-a-tail-is-eaten, t3-08-history-a-change-in-one-year, t3-08-summary-molecule-place-clock]
+data: [T3/ready-in-28-days]
+sources: [cierniak2020, epamtbe2007, eudetergents2004, eutestwords2011, hansard1958, hansard1960, hansard1964, hansard1970, kogawa2017, mansouri2013, napper2019, oecdbenzoates2001, oecdbht2002, oecdchloronitrobenzene2001, oecdglycerol2002, oecdlas2005, oecdmalonates2005, oecdneopentylglycol1999, oecdpentaerythritol1998, oecdterephthalate2001, oecdterephthalate2004, rounds2020, ucibiodeg2013, veziroglubicer2026, wikipediaalkylbenzenesulfonate2026, wikipediabiodegradation2026, wikipediafabricsoftener2026, wikipediahexachlorobenzene2026, wikipedialaundrydetergent2026, wikipediaquaternaryammonium2026, wikipediavasa2026]
+source: content/T3-green-chemistry/08-designed-to-disappear/chapter.yaml
+source_hash: 551bc657
+translator: agent:vi-2026-12
+reviewed_by: ""
