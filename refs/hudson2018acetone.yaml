@@ -1,0 +1,14 @@
+key: hudson2018acetone
+type: article
+authors: [Reggie L. Hudson, Perry A. Gerakines, Robert F. Ferrante]
+title: "IR spectra and properties of solid acetone, an interstellar and cometary molecule"
+journal: "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
+volume: 193
+pages: "33-39"
+year: 2018
+doi: 10.1016/j.saa.2017.11.055
+accessed: 2026-12-28
+open: false
+note: "The workbook with the measured curve was read, see data/Q2/frozen-films. The paper was not opened."
+uses:
+  Q2/10: "The curve of a frozen film of acetone, with the weak band near 3400 per centimetre."

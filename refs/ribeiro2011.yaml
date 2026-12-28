@@ -1,0 +1,16 @@
+key: ribeiro2011
+type: article
+authors: [Raphael F. Ribeiro, Aleksandr V. Marenich, Christopher J. Cramer, Donald G. Truhlar]
+title: "Use of Solution-Phase Vibrational Frequencies in Continuum Models for the Free Energy of Solvation"
+journal: "The Journal of Physical Chemistry B"
+volume: "115"
+number: "49"
+year: 2011
+pages: 14556-14562
+doi: 10.1021/jp205508z
+url: https://doi.org/10.1021/jp205508z
+accessed: 2026-12-28
+open: false
+note: "Only the summary was read, on the page of Europe PMC."
+uses:
+  Q2/06: "One quasi harmonic rule for all molecules, and 0.2 kcal/mol in the mean between waves in the gas and in a solvent."

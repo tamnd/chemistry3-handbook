@@ -453,7 +453,7 @@
   term:
     en: quasi harmonic correction
     vi: hiệu chỉnh giả điều hoà
-  home: Q2/06-from-one-molecule-to-a-mole
+  home: Q2/06-from-one-molecule-to-a-mole/05-the-soft-ones
   prerequisites: [partition-function, harmonic-oscillator]
 - id: conformer-search
   term:
@@ -517,13 +517,13 @@
     vi: hệ số hiệu chỉnh
   forms:
     en: [scale factors]
-  home: Q2/10-spectra-from-a-file
+  home: Q2/10-spectra-from-a-file/02-too-high-by-the-same-part
   prerequisites: [normal-mode, anharmonicity]
 - id: chemical-shielding
   term:
     en: chemical shielding
     vi: độ chắn từ
-  home: Q2/10-spectra-from-a-file
+  home: Q2/10-spectra-from-a-file/04-a-shift-from-a-shielding
   prerequisites: [chemical-shift]
 - id: atomic-charge
   term:

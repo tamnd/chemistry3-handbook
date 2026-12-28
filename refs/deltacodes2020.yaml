@@ -1,0 +1,12 @@
+key: deltacodes2020
+type: web
+authors: [Kurt Lejaeghere, and others]
+title: "DeltaCodesDFT"
+publisher: "GitHub, molmod"
+year: 2020
+url: https://github.com/molmod/DeltaCodesDFT
+accessed: 2026-12-28
+open: true
+note: "The repository with the energy curves behind the comparison (LGPL 2.1), state of 28 April 2020. The file history.tar.gz has 57 entries of 15 programs and the measured values."
+uses:
+  Q2/13: "The energy curves of up to 71 crystals by fifteen programs, and the measured ones."

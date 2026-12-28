@@ -12,4 +12,5 @@ accessed: 2026-12-23
 open: true
 note: "Research paper RP1634. Table 8 has the logarithms of the constants of formation and Table 11 the constants of eight reactions, from 298.16 to 1500 K. The numbers are computed from heats and spectra, not measured at balance. The tables contradict each other in three places, and data/P3/water-gas lists them."
 uses:
+  Q2/06: "Its constants of the shift reaction are 4.6 to 5.1 percent smaller than those of 1998, as data/P3/water-gas has it."
   P3/12: "The constant of CO + H2O = CO2 + H2 at 13 temperatures (Table 11), and the logarithms of Table 8."

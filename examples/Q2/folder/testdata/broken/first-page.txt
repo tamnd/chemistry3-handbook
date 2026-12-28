@@ -1,0 +1,8 @@
+How warm is a box of argon after its crystal has fallen apart?
+
+Question  108 balls of argon stand in the order of a crystal and get a push of 400 K.
+          Which temperature do they have between 5 and 10 ps later?
+Answer    207 K, the mean of three runs (table.txt)
+Files     input.txt, versions.txt, raw/ (what the program printed), table.txt, sums.txt
+Command   go run ./Q2/cmd/13-check-my-study FOLDER makes the table again from raw/
+Made by   the authors of Chemistry 3.0, December 2026

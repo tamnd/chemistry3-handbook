@@ -59,7 +59,7 @@ chbFigure("turn-the-pore", (function () {
       }
       for (k = 0; k < 9; k++) if (v.show !== 1 || k === 0 || k > 4) copy(k);
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all);
-      var rows = v.show === 2 ? [[HOLE, "Tyr 51"], ["#1E3A8A", "Asn 55"], ["#0F6868", "Phe 56"]] : [[HOLE, vi ? "nhánh bên quanh lỗ hẹp" : "side chains around the hole"]];
+      var rows = v.show === 2 ? [[HOLE, "Tyr 51"], ["#1E3A8A", "Asn 55"], ["#0F6868", "Phe 56"]] : [[HOLE, vi ? "mạch bên quanh lỗ hẹp" : "side chains around the hole"]];
       rows.forEach(function (e, i) {
         out += '<circle cx="18" cy="' + (20 + 21 * i) + '" r="6" fill="' + e[0] + '"/><text class="lab" x="30" y="' + (24 + 21 * i) + '">' + e[1] + "</text>";
       });

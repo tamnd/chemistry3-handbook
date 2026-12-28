@@ -92,7 +92,7 @@ def eight(c):
 
     x, y = mid[6]
     cup(c, x, y - 0.8, 1.35, 1.65, 0.6, tint(ANALYTE, 0.55))
-    field(c, x - 0.42, y - 0.35, x + 0.42, y + 0.15, "white", 0.8)
+    field(c, x - 0.5, y - 0.41, x + 0.5, y + 0.21, "white", 0.8)
     c.text((x, y - 0.1), STRUT + "LAB", size="small", gap=0)
 
     x, y = mid[7]

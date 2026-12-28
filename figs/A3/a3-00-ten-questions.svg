@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.51pt" height="241.27pt" viewBox="0 0 369.51 241.27">
-<!-- figure a3-00-ten-questions from figs/A3/a3-00-ten-questions.py, function ten_questions; no label -->
+<!-- figure a3-00-ten-questions from figs/A3/a3-00-ten-questions.py, function ten_questions; fig:a3-ten-questions -->
 <metadata id="m3-figure">{"name": "a3-00-ten-questions", "source": "figs/A3/a3-00-ten-questions.py", "function": "ten_questions", "labels": ["fig:a3-ten-questions"], "sha256": "6e5d41ae90290b405d27505add3ed35b8ff493ca0a65b52d5be42e6079cdd985", "kind": "drawing", "alt": "A sheet of paper on the left has an invented report on the caffeine of a green tea, in ten lines: who asked, the sample, the way, the blank, the instrument, the standards, the result with its error, another substance that was not found, a known sample, and a judgement. From each line a dashed way goes to a numbered question on the right."}</metadata>
 <defs>
 <g>

@@ -1,0 +1,15 @@
+key: scottradom1996
+type: article
+authors: [Anthony P. Scott, Leo Radom]
+title: "Harmonic Vibrational Frequencies: An Evaluation of Hartree-Fock, Møller-Plesset, Quadratic Configuration Interaction, Density Functional Theory, and Semiempirical Scale Factors"
+journal: The Journal of Physical Chemistry
+volume: 100
+number: 41
+pages: "16502-16513"
+year: 1996
+doi: 10.1021/jp960976r
+accessed: 2026-12-28
+open: false
+note: "Known only from the title and the record of the paper. It was not opened, and no number comes from it."
+uses:
+  Q2/10: "A list of scale factors to look into."
