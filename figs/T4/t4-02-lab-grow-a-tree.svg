@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t4-02-lab-grow-a-tree from figs/T4/t4-02-lab-grow-a-tree.py, function views; fig:fed-lab-grow-a-tree -->
-<metadata id="m3-figure">{"name": "t4-02-lab-grow-a-tree", "source": "figs/T4/t4-02-lab-grow-a-tree.py", "function": "views", "labels": ["fig:fed-lab-grow-a-tree"], "sha256": "5b521075f76141d98e06203e3384a165636669caecdfdd843427e20603a6e0c7", "kind": "drawing", "alt": "A sheet of paper with five strips glued side by side. Together they are as wide as the trunk. The strips are 61, 13, 10, 8 and 17 millimetres wide. A scale shows 5 millimetres for one million tonnes."}</metadata>
+<metadata id="m3-figure">{"name": "t4-02-lab-grow-a-tree", "source": "figs/T4/t4-02-lab-grow-a-tree.py", "function": "views", "labels": ["fig:fed-lab-grow-a-tree"], "sha256": "b3c7ccae5dbd1968d9d49e9011b0a0e4a52a714462bc162b4a09672c13b80153", "kind": "drawing", "alt": "A sheet of paper with five strips laid side by side. Together they are as wide as the trunk. The strips are 61, 13, 10, 8 and 17 millimetres wide. A scale shows 5 millimetres for one million tonnes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

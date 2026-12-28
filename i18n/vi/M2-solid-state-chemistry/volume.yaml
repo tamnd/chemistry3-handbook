@@ -12,7 +12,7 @@ phys3: []
 cas: [75, 78]
 units: SI
 lean_lib: M2
-status: draft                    # bản tiếng Việt đến lần lượt từng chương; chưa có người nào làm thử các thí nghiệm
+status: draft                    # bản tiếng Việt đã đủ mọi chương; chưa có người nào làm thử các thí nghiệm
 chapters:
   - 01-cubes-from-a-salt-shaker
   - 02-which-patterns-can-repeat

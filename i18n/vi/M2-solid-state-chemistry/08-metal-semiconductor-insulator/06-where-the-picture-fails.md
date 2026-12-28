@@ -35,7 +35,7 @@ Người ta tìm thấy một vùng cấm 3,7 eV, rộng hơn của sphalerite. 
 Chúng ta đã quên điều gì? Hãy xem dòng điện trong nickel oxide bắt đầu ra sao. Một electron phải rời ion của nó và sang ion bên cạnh. Trước đó, cả hai ion đều có tám electron d. Sau đó, một ion có bảy và ion kia có *chín* (@fig:mse-price).
 
 ::: figure fig:mse-price {fig=m2-08-two-electrons-on-one-site width=1}
-Một hàng ion, mỗi ion có một electron dời đi được. Nếu một electron sang nhà hàng xóm thì hai electron ngồi sát nhau và đẩy nhau. Việc này tốn cái giá $U$.
+Một hàng ion, mỗi ion có một electron dời đi được. Nếu một electron sang nhà hàng xóm thì hai electron ở sát nhau và đẩy nhau. Việc này tốn cái giá $U$.
 :::
 
 Hai electron bây giờ ở chung một ion đều mang điện âm, và chúng ở gần nhau. Chúng đẩy nhau. Vì vậy bước ấy tốn năng lượng. Chúng ta gọi cái giá này là $U$. Trong Chương 7 không có cái giá ấy, vì chúng ta giải bài toán của chuỗi cho *một* electron, rồi lấp lần lượt từng bậc, như thể không electron nào thấy các electron khác ở đâu.
@@ -58,7 +58,7 @@ Các orbital d của nickel trong oxide thì nhỏ và nằm sâu trong ion. M�
 
 *So với 5 eV.* Trong chuỗi thứ nhất, bề rộng lớn hơn gấp đôi cái giá: một kim loại, và các vùng là một hình ảnh khá tốt. Trong chuỗi cuối, cái giá lớn hơn mười lần bề rộng: một chất cách điện, mỗi nguyên tử có một electron ở nhà.
 
-*Chuỗi ở giữa.* Ở đây 4 đứng đối diện với 5. Không hình ảnh đơn giản nào đúng, và không ai trả lời được bằng một quy tắc áng chừng. Các chất rắn ở quãng giữa này thuộc loại khó nhất và được nghiên cứu nhiều nhất.
+*Chuỗi ở giữa.* Ở đây 4 so với 5. Không hình ảnh đơn giản nào đúng, và không ai trả lời được bằng một quy tắc áng chừng. Các chất rắn ở quãng giữa này thuộc loại khó nhất và được nghiên cứu nhiều nhất.
 
 *Nhìn lại.* Cả ba có cùng một phép đếm electron. Cách lấp đầy chỉ là một nửa câu trả lời. Nửa kia là độ lớn của các mối nối.
 :::

@@ -79,7 +79,7 @@ Hãy coi X là một muối gồm những ion. Y có hai dấu hiệu, lệch nh
 
 *(c)* Sau ba số hạng là 0,833, sau sáu là 0,950, sau chín là 0,996. Một nhóm −1, −1, +2 không mang điện. Nếu bạn dừng ở giữa một nhóm, đoạn hàng mà bạn đã cộng sẽ mang điện, và tổng lệch rất xa.
 
-*(d)* Còn thiếu 0,103, khoảng 9 %. Tổng này đi đến nơi rất chậm, như dãy số ở @sec:hld-order.
+*(d)* Còn thiếu 0,103, khoảng 9 %. Tổng này tiến rất chậm đến giá trị cuối, như dãy số ở @sec:hld-order.
 :::
 
 ::: solution exr:hld-two-rows
@@ -195,5 +195,5 @@ Lực hút lên một ion qua chỗ cắt là một con số cố định nhân 
 
 *(d)* $160/23{,}7 = 6{,}75$ và $(282{,}0/210{,}65)^4 = 3{,}21$. $z^2 = 2{,}1$, vậy $z = 1{,}45$.
 
-*(e)* Không. Hai cách cho gần như cùng một con số, và đó là một gợi ý mạnh rằng có gì đó không ổn với hai điện tích trọn vẹn cộng với lực đẩy của muối. Nhưng cả hai cách đều đem lực đẩy và các đám mây của muối sang cho magnesium oxide. Một ion oxide mềm có thể làm cả hai con số thấp đi theo cùng một hướng. "Mô hình đơn giản chạy tốt với 1,4 hơn là với 2" là một câu bạn được phép viết.
+*(e)* Không. Hai cách cho gần như cùng một con số, và đó là một gợi ý mạnh rằng có gì đó không ổn với hai điện tích trọn vẹn cộng với lực đẩy của muối. Nhưng cả hai cách đều đem lực đẩy và các đám mây của muối sang cho magnesium oxide. Một ion oxide mềm có thể làm cả hai con số thấp đi theo cùng một hướng. "Mô hình đơn giản khớp với 1,4 hơn là với 2" là một câu bạn được phép viết.
 :::

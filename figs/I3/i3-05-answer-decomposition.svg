@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.54pt" height="158.47pt" viewBox="0 0 376.54 158.47">
 <!-- figure i3-05-answer-decomposition from figs/I3/i3-05-tasks.py, function answer; fig:mca-answer-gases -->
-<metadata id="m3-figure">{"name": "i3-05-answer-decomposition", "source": "figs/I3/i3-05-tasks.py", "function": "answer", "labels": ["fig:mca-answer-gases"], "sha256": "9952b19c507d329a6a8223db6a494f62ab57feb1af3f26e30a8e12dc61139c12", "kind": "mechanism", "alt": "Three stages. A metal with two ethyl groups; the metal with a filled hydrogen atom and one ethyl group while ethene leaves; the bare metal while ethane leaves."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-answer-decomposition", "source": "figs/I3/i3-05-tasks.py", "function": "answer", "labels": ["fig:mca-answer-gases"], "sha256": "7ca8c5651e808eadbab99d160b8184ccc136df1d6ddc43524fb5ecf36e51a87e", "kind": "mechanism", "alt": "Three stages. A metal with two ethyl groups; the metal with a filled hydrogen atom and one ethyl group while ethene leaves; the bare metal while ethane leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

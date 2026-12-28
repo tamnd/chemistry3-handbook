@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-## Đám mây nào cũng hút đám mây nào {#sec:hld-clouds}
+## Các đám mây đều hút nhau {#sec:hld-clouds}
 
 Với muối nào trong số này, ước tính đơn giản cũng hụt vài phần trăm. Một sai lệch lúc nào cũng cùng dấu thì không phải là tình cờ. Còn thiếu một thứ gì đó biết hút.
 
@@ -36,7 +36,7 @@ Phần cuối cần đôi lời. Ngay cả ở độ không tuyệt đối, các
 Tổng hụt 2 % so với chiếc thang. Lỗi tại mô hình hay tại phép so sánh? Cả hai đều có phần: chiếc thang không ứng với 0 K, còn các hằng số thì mang theo sai số của những phép đo đứng sau chúng. Chúng ta để ngỏ 2 % ấy, không gạt nó đi.
 
 ::: figure fig:hld-coulomb {fig=m2-06-error-coulomb-is-all width=1}
-Hai bảng cân đối. Trong (a), lực hút của các điện tích được gọi là năng lượng mạng lưới, và nó sâu quá 9 %. Trong (b), nó có thêm bạn.
+Hai bảng cân đối. Trong (a), lực hút của các điện tích được gọi là năng lượng mạng lưới, và nó sâu quá 9 %. Trong (b), có thêm các phần khác đi cùng.
 :::
 
 > **Bạn ít tin phần nào nhất?** Không phải lực hút: đó là hình học cộng với một khoảng cách đo được. Không phải chuyển động: nó nhỏ và đã đo. Chỗ yếu là lực đẩy và các đám mây. Có thể làm phần này lớn lên nếu cũng làm phần kia lớn lên, và nhìn vào tổng thì hầu như không thấy.
@@ -49,7 +49,7 @@ Trong kiểu CsCl, các hàng xóm thứ hai ở gần, chỉ xa gấp 1,155 l�
 
 Với sodium chloride thì chừng ấy chưa đủ. Với các hằng số của nó, các đám mây sẽ cho −33 thay vì −24 kJ/mol, mà phần thiệt trong mô hình đơn giản của chúng ta là hơn 20. Nhưng ion caesium và ion iodide có những đám mây to và mềm với nhiều electron. Ở đó các đám mây hút mạnh hơn nhiều, và chúng làm cán cân nghiêng sang phía kia. Đó là cách Mayer giải thích kiểu của $\ce{CsCl}$, $\ce{CsBr}$ và $\ce{CsI}$ [@mayer1933].
 
-Vậy một phần chỉ bằng 3 % của năng lượng quyết định cả hình mẫu. Giống như trong một cuộc bầu cử: các đảng lớn ngang phiếu nhau, và đảng nhỏ chọn.
+Vậy một phần chỉ bằng 3 % của năng lượng quyết định cả hình mẫu. Giống như trong một cuộc bầu cử: các đảng lớn ngang phiếu nhau, và đảng nhỏ quyết định.
 
 Còn một cách thứ hai để làm nghiêng cán cân. Hãy nén. Ở khoảng 27 đến 30 GPa, muối ăn chuyển sang kiểu CsCl, và thể tích của nó giảm khoảng 5 % [@badin2021; @rastogi2022]. Áp suất trả công cho thể tích nhỏ. Bạn có thể tự ước tính áp suất này ở @exr:hld-squeeze-into-eight.
 

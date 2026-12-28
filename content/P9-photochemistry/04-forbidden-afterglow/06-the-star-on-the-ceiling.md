@@ -34,7 +34,7 @@ $$ t \approx \frac{1}{s}\, e^{E_\mathrm{trap}/k_\mathrm{B}T} . $$ {#eq:aft-trap}
 *Guess first.* The absolute temperature grows by only one tenth from the first to the last. Does the time get shorter by one tenth, by one half, or by more?
 
 *Work.* With $k_\mathrm{B} = 8.6173 \times 10^{-5}$ eV/K one has $k_\mathrm{B}T = 0.02397$ eV at 278.15 K. So
-$$ t = 10^{-12}\ \mathrm{s} \times e^{0.85/0.02397} = 10^{-12}\ \mathrm{s} \times e^{35.46} \approx 2500\ \mathrm{s} . $$
+$$ t = 10^{-12}\ \mathrm{s} \times e^{\qty{0.85}{}/\qty{0.02397}{}} = 10^{-12}\ \mathrm{s} \times e^{\qty{35.46}{}} \approx 2500\ \mathrm{s} . $$
 At 298.15 K the same line gives 230 s, and at 310.15 K it gives 65 s.
 
 *Look back.* From the cold room to the warm hand the time falls by a factor of nearly 40. The depth of the trap stands in an exponent, and there a small change of $T$ is a large one. The numbers belong to one invented trap. A real powder has traps of many depths, from 0.3 to more than 1 eV in the measurements on strontium aluminate [@eeckhout2010].

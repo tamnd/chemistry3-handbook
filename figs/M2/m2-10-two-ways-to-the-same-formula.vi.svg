@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure m2-10-two-ways-to-the-same-formula from figs/M2/m2-10-weigh-it.py, function two_ways; fig:fex-two-ways -->
-<metadata id="m3-figure">{"name": "m2-10-two-ways-to-the-same-formula", "source": "figs/M2/m2-10-weigh-it.py", "function": "two_ways", "labels": ["fig:fex-two-ways"], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "drawing", "sidecar": "a9843f8d8f8858769be881d7030ebed231c64d0993f0a5e3f39a856e80216fa8", "alt": "Two layers with the same 29 ions, 14 of iron and 15 of oxygen. Left, one of the 15 places for iron is empty and the layer has 30 places. Right, all 28 places are full, and one more oxide ion is squeezed in between them."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-two-ways-to-the-same-formula", "source": "figs/M2/m2-10-weigh-it.py", "function": "two_ways", "labels": ["fig:fex-two-ways"], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "drawing", "sidecar": "18f6e30b8540699867954a41d20329822dcaa9bd866f3a2beb4aa347b5d994c3", "alt": "Two layers with the same 29 ions, 14 of iron and 15 of oxygen. Left, one of the 15 places for iron is empty and the layer has 30 places. Right, all 28 places are full, and one more oxide ion is squeezed in between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

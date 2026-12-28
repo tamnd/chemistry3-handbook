@@ -37,7 +37,7 @@ Mọi chuỗi, mối nối và vùng cấm không ghi nguồn đều là mô hì
 Một chuỗi mô hình có $\alpha = -5{,}0$ eV và $\beta = -1{,}5$ eV. Các nguyên tử cách nhau 250 pm, và chuỗi dài 1,0 mm.
 
 1. Vùng rộng bao nhiêu? Đáy và đỉnh của nó ở đâu?
-2. Cho biết bề rộng tính bằng kJ/mol. So nó với một liên kết đơn chắc, khoảng 400 kJ/mol. Vì sao so như vậy là không công bằng?
+2. Cho biết bề rộng tính bằng kJ/mol. So nó với một liên kết đơn mạnh, khoảng 400 kJ/mol. Vì sao so như vậy là không công bằng?
 3. Trong vùng có bao nhiêu mức, và bước trung bình giữa hai mức là bao nhiêu?
 4. Chuỗi bị cắt làm đôi. Mỗi câu trong ba câu trả lời của bạn thay đổi thế nào?
 :::

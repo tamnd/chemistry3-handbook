@@ -40,7 +40,7 @@ $$ \ce{CH4(g) + H2O(g) <=> CO(g) + 3 H2(g)} $$
 *The numbers.* $\Delta H^\circ = 206.1$ kJ/mol $= 206{,}100$ J/mol, and $\Delta S^\circ = 214.6$ J/(K mol).
 
 *The division.*
-$$ T_1 = \frac{206{,}100}{214.6} \ \text{K} = \qty{960}{K} = \qty{687}{\degree C} . $$
+$$ T_1 = \frac{\qty{206100}{}}{\qty{214.6}{}} \ \text{K} = \qty{960}{K} = \qty{687}{\degree C} . $$
 
 *The other reaction.* The shift of the next section has $-41.2$ kJ/mol and $-42.1$ J/(K mol). This gives 979 K or 705 °C, and it wins *below* this temperature.
 
@@ -75,7 +75,7 @@ If your answer was "the same, because $K$ is the same", you were half right. $K$
 *The pressures* are the shares times 25 bar: 0.883 bar of methane, 8.418 of steam, 2.190 of carbon monoxide and 12.12 of hydrogen.
 
 *The law.*
-$$ \frac{2.190 \times 12.12^3}{0.883 \times 8.418} = 525 . $$
+$$ \frac{\qty{2.190}{} \times \qty{12.12}{}^3}{\qty{0.883}{} \times \qty{8.418}{}} = 525 . $$
 It fits.
 
 *Other temperatures.* The same sum gives 56 percent at 750 °C, 80 percent at 850 °C and 89 percent at 900 °C.

@@ -1,13 +1,13 @@
 # P8, chapter 4. The tension of sodium dodecyl sulfate at 25 °C (30 points, data E1/sds-cmc). A line of least squares through a window of points gives the slope s in mN/m for each step of 1 in ln c, and the area for each molecule is mRT/(N_A |s|). Still: figs/P8/p8-04-tension-against-ln-c.py.
 inputs:
   - key: i
-    label: {en: "First point of the window", vi: "Điểm đầu tiên được chọn"}
+    label: {en: "First point of the window", vi: "Điểm đầu tiên của cửa sổ"}
     min: 1
     max: 26
     step: 1
     start: 1
   - key: n
-    label: {en: "Number of points in the window", vi: "Số điểm được chọn"}
+    label: {en: "Number of points in the window", vi: "Số điểm trong cửa sổ"}
     min: 5
     max: 30
     step: 1
@@ -20,11 +20,11 @@ inputs:
     start: 2
 readout:
   - key: lo
-    label: {en: "The window begins at", vi: "Các điểm bắt đầu từ"}
+    label: {en: "The window begins at", vi: "Cửa sổ bắt đầu ở"}
     unit: "mmol/L"
     digits: 2
   - key: hi
-    label: {en: "The window ends at", vi: "Các điểm kết thúc ở"}
+    label: {en: "The window ends at", vi: "Cửa sổ kết thúc ở"}
     unit: "mmol/L"
     digits: 2
   - key: s
@@ -38,16 +38,16 @@ readout:
 say:
   line:
     en: "All points are below the kink, and they lie on one line. Move the window a little: the area hardly changes."
-    vi: "Mọi điểm đều nằm dưới chỗ gãy, và chúng nằm trên một đường thẳng. Hãy dịch vùng chọn một chút: diện tích gần như không đổi."
+    vi: "Mọi điểm đều nằm dưới chỗ gãy, và chúng nằm trên một đường thẳng. Hãy dịch cửa sổ một chút: diện tích gần như không đổi."
   narrow:
     en: "The points stand too close together. A small error in one of them turns the whole line, so do not trust this area."
     vi: "Các điểm nằm quá sát nhau. Một sai số nhỏ ở một điểm cũng làm xoay cả đường thẳng, nên đừng tin diện tích này."
   mixed:
     en: "The window reaches over the kink. The line fits neither part, and the area belongs to nothing."
-    vi: "Vùng chọn kéo qua chỗ gãy. Đường thẳng không khớp với phần nào, và diện tích này không ứng với gì cả."
+    vi: "Cửa sổ kéo qua chỗ gãy. Đường thẳng không khớp với phần nào, và diện tích này không ứng với gì cả."
   flat:
     en: "Above the kink the area looks many times too large. Did the surface get empty? No. New soap goes somewhere else in the water, and c is no longer the number that the law asks for. Chapter 8 tells where it goes."
-    vi: "Trên chỗ gãy, diện tích có vẻ lớn gấp nhiều lần. Bề mặt đã thưa đi chăng? Không. Xà phòng thêm vào đi tới chỗ khác trong nước, và c không còn là con số mà định luật cần. Chương 8 cho biết nó đi đâu."
+    vi: "Quá chỗ gãy, diện tích có vẻ lớn gấp nhiều lần. Bề mặt đã thưa đi chăng? Không. Xà phòng thêm vào đi tới chỗ khác trong nước, và c không còn là con số mà định luật cần. Chương 8 cho biết nó đi đâu."
 # computed again in Python
 checks:
   - in: {i: 1, n: 8, m: 2}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.5pt" height="178.74pt" viewBox="0 0 369.5 178.74">
 <!-- figure m2-06-opening-a-sum-that-jumps from figs/M2/m2-06-one-number.py, function opening; fig:hld-opening -->
-<metadata id="m3-figure">{"name": "m2-06-opening-a-sum-that-jumps", "source": "figs/M2/m2-06-one-number.py", "function": "opening", "labels": ["fig:hld-opening"], "sha256": "fd658c983c7350945e80952a7197bf5c6b475187f6732ea70c1c6e43da86bf02", "kind": "graph", "alt": "The sum over the shells of salt against the distance of the shell, up to seven steps. It jumps between about minus 9 and plus 11 and the jumps do not become smaller. A green line stands at 1.7476."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-opening-a-sum-that-jumps", "source": "figs/M2/m2-06-one-number.py", "function": "opening", "labels": ["fig:hld-opening"], "sha256": "700242ac6a5dea71f10f5d35d3f122a52ad650ef85a240d050522dd5756daa81", "kind": "graph", "alt": "The sum over the shells of salt against the distance of the shell, up to seven steps. It jumps between about minus 9 and plus 11 and the jumps do not become smaller. A green line stands at 1.7476."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Đáp số và lời giải
 source: content/M2-solid-state-chemistry/07-from-molecule-to-band/solutions.md
-source_hash: 5352b1a6
+source_hash: 55644c1d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
