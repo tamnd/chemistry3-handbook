@@ -1,0 +1,13 @@
+key: rummel2025
+type: article
+authors: [Felix Rummel, Patrick B. Warren, David J. Bray, Zeynep Sumer, Jonathan Booth, Ardita Shkurti, Richard L. Anderson]
+title: "A dataset for aqueous surfactant phase behavior as a function of temperature and composition"
+journal: "Scientific Data"
+volume: 12
+year: 2025
+pages: "2042"
+doi: 10.1038/s41597-025-06306-9
+open: true
+note: "CC BY. The paper to the data. It names the regions and says how the printed diagrams became tables."
+uses:
+  P8/9: "What the names of the regions in the maps mean."
