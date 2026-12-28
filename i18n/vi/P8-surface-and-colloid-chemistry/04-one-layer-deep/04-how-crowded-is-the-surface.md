@@ -1,7 +1,7 @@
 ---
 title: Bề mặt đông đến mức nào?
 source: content/P8-surface-and-colloid-chemistry/04-one-layer-deep/04-how-crowded-is-the-surface.md
-source_hash: a3a10fc6
+source_hash: 7dc59520
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Sức căng của sodium dodecyl sulfate theo logarit của nồng độ [@muker
 Đường thẳng qua tám điểm dưới 7,6 mmol/L giảm 16,9 mN/m khi $\ln c$ tăng một đơn vị ($R^2=0{,}9986$). Ở 25 °C, bề mặt đông đến mức nào?
 
 *Lượng dư.* Xà phòng này tách thành hai ion, nên $m=2$ và
-$$ \Gamma = \frac{0.0169}{2\times8.314\times298.15} = \qty{3.4e-6}{mol/m^2}. $$
+$$ \Gamma = \frac{\qty{0.0169}{}}{2\times\qty{8.314}{}\times\qty{298.15}{}} = \qty{3.4e-6}{mol/m^2}. $$
 
 *Diện tích.* $a = \dfrac{1}{\qty{3.4e-6}{mol/m^2}\times\qty{6.02e23}{mol^{-1}}} = \qty{4.9e-19}{m^2} = \qty{0.49}{nm^2}$.
 

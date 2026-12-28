@@ -1,7 +1,7 @@
 # P8, chapter 4. The film pressure of palmitic acid on water, read from two graphs of Langmuir's paper of 1917 (data P8/palmitic-layer-1917), with straight lines between the points and zero where nothing was read. The height is 0.45 nm³ divided by the area. The room in the layer counts 0.145 nm² for each standing molecule at 16 °C and 0.20 nm² at 45 °C; both are choices for the drawing and not measured. Still: figs/P8/p8-04-push-the-barrier.py.
 inputs:
   - key: a
-    label: {en: "Area for each molecule, in nm² (this moves the wall)", vi: "Diện tích cho mỗi phân tử, nm² (thanh này dịch vách)"}
+    label: {en: "Area for each molecule, in nm² (this moves the wall)", vi: "Diện tích cho mỗi phân tử, nm² (thanh trượt này dịch thanh chắn)"}
     min: 0.1
     max: 0.4
     step: 0.005
@@ -18,22 +18,22 @@ readout:
     unit: "mN/m"
     digits: 1
   - key: h
-    label: {en: "Height that one row would need", vi: "Chiều cao mà một lớp phân tử phải có"}
+    label: {en: "Height that one row would need", vi: "Chiều cao mà một lớp duy nhất phải có"}
     unit: "nm"
     digits: 1
 say:
   islands:
     en: "The molecules hold together in an island. The wall takes away empty water, and its push is too small to be measured."
-    vi: "Các phân tử bám vào nhau thành một đảo. Vách chỉ lấy đi mặt nước trống, và lực đẩy nhỏ đến mức không đo được."
+    vi: "Các phân tử bám vào nhau thành một đảo. Thanh chắn chỉ lấy đi mặt nước trống, và lực đẩy nhỏ đến mức không đo được."
   solid:
     en: "The islands have met. Chain stands next to chain, and each small step of the wall costs a large push. This is a flat solid."
-    vi: "Các đảo đã chạm nhau. Mạch đứng sát mạch, và mỗi bước nhỏ của vách cần thêm lực đẩy lớn. Đây là một chất rắn phẳng."
+    vi: "Các đảo đã chạm nhau. Mạch đứng sát mạch, và mỗi bước nhỏ của thanh chắn cần thêm lực đẩy lớn. Đây là một chất rắn phẳng."
   broken:
     en: "One row would have to be taller than the molecule is long. So the layer has broken, and some molecules have climbed on top of the others. They are not drawn."
     vi: "Nếu chỉ có một lớp thì lớp này phải cao hơn chiều dài của phân tử. Vậy đơn lớp đã vỡ, và một số phân tử đã trèo lên trên các phân tử khác. Hình không vẽ chúng."
   open:
     en: "The wall is farther out than the first point of the graph. The paper gives no push for so much room."
-    vi: "Vách ở xa hơn điểm đầu tiên của đồ thị. Bài báo không cho lực đẩy nào khi các phân tử có nhiều chỗ như vậy."
+    vi: "Thanh chắn ở xa hơn điểm đầu tiên của đồ thị. Bài báo không cho lực đẩy nào khi các phân tử có nhiều chỗ như vậy."
   liquid:
     en: "The chains swing and bend, and each needs more room than in the cold. The push grows slowly. This is a flat liquid."
     vi: "Các mạch đung đưa và uốn cong, và mỗi mạch cần nhiều chỗ hơn khi lạnh. Lực đẩy tăng chậm. Đây là một chất lỏng phẳng."

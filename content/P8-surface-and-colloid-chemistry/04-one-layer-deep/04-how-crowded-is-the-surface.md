@@ -62,7 +62,7 @@ The tension of sodium dodecyl sulfate against the logarithm of its concentration
 The line through the eight points below 7.6 mmol/L falls by 16.9 mN/m when $\ln c$ grows by one ($R^2=0.9986$). How crowded is the surface at 25 °C?
 
 *The excess.* The soap falls into two ions, so $m=2$ and
-$$ \Gamma = \frac{0.0169}{2\times8.314\times298.15} = \qty{3.4e-6}{mol/m^2}. $$
+$$ \Gamma = \frac{\qty{0.0169}{}}{2\times\qty{8.314}{}\times\qty{298.15}{}} = \qty{3.4e-6}{mol/m^2}. $$
 
 *The area.* $a = \dfrac{1}{\qty{3.4e-6}{mol/m^2}\times\qty{6.02e23}{mol^{-1}}} = \qty{4.9e-19}{m^2} = \qty{0.49}{nm^2}$.
 
