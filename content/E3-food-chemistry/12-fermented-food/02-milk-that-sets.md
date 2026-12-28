@@ -16,7 +16,7 @@ The heating has two reasons. It kills microbes that nobody wants, and it changes
 
 But acid is not a wall. Some harmful bacteria can stand it, and they have made people ill. Heat before and acid after are both needed, and one of them cannot replace the other [@wikipediayoghurt2026]. This is one reason why nobody makes yoghurt for this chapter.
 
-Milk of cows holds about 4.8 % of lactose [@wikipedialactose2026]. The bacteria take it in, cut it with water into glucose and galactose, and make lactic acid:
+Milk of cows holds about 4.8 % of lactose [@wikipedialactose2026]. Milk is not always the same. This chapter computes with 47 g in a litre, which is a little on the low side. The bacteria take it in, cut it with water into glucose and galactose, and make lactic acid:
 
 $$ \ce{C12H22O11 + H2O -> 4 C3H6O3} $$ {#eq:mbc-lactose}
 
@@ -24,7 +24,7 @@ $$ \ce{C12H22O11 + H2O -> 4 C3H6O3} $$ {#eq:mbc-lactose}
 The pH of milk with a starter culture, against the time. The filled dots are three published points for the milk of sheep [@carboni2026]. The line is a model: a smooth curve that we drew through them. In the grey band the milk sets. The circle at the right shows how much of the lactic acid is not split into ions at four hours. In the moving version you choose the time.
 :::
 
-Read @fig:mbc-ph-of-setting-milk from the left. For the first hour hardly anything happens. The bacteria are few, and they have to grow. Then the pH falls fast, at the most by 0.02 in each minute [@carboni2026]. After about five hours the curve bends and gets flat. The bacteria are now sitting in their own acid, and it slows them down.
+Read @fig:mbc-ph-of-setting-milk from the left. For the first hour hardly anything happens. The bacteria are few, and they have to grow. Then the pH falls fast. In the measurement it was at the most 0.02 in each minute [@carboni2026]. The drawn line knows only three points and is less steep. After about five hours the curve bends and gets flat. The bacteria are now sitting in their own acid, and it slows them down.
 
 The hours depend on the milk, the bacteria and the warmth. In another laboratory the milk of cows took 6 hours and 20 minutes to pH 4.6 at 42 °C, and the first curd was found after 2 hours and 47 minutes [@karwacka2024].
 

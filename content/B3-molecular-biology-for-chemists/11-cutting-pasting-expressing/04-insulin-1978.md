@@ -30,7 +30,7 @@ One letter of 51 is little. But glands are a poor source: one needs many animals
 *Compare.* The human gene has 1431 letters. The two short ones have 159 together, a ninth of it.
 :::
 
-Nobody had to look for these genes in a human cell. The table of the code tells which words mean which amino acid (Chapter 8). It does not tell which of them to take: there are three thousand million ways to write chain A. The chemists wrote one text for each chain. They built it letter by letter from bottles, without any living thing, in 29 short pieces of 10 to 15 letters. The pieces overlapped, so that they could pair in one order only, and a ligase closed the seams [@crea1978]. *There was no human DNA in this work, but a human text.*
+Nobody had to look for these genes in a human cell. The table of the code tells which words mean which amino acid (Chapter 8). It does not tell which of them to take: there are three thousand million ways to write chain A. The chemists wrote one text for each chain. They built it from bottles, in blocks of three letters and without any living thing. This gave 29 short pieces of 10 to 15 letters. The pieces overlapped, so that they could pair in one order only, and a ligase closed the seams [@crea1978]. *There was no human DNA in this work, but a human text.*
 
 ## Why apart? {#sec:gtl-why-apart}
 
@@ -60,4 +60,4 @@ Four ways to close three bridges. The numbers are those of the six cysteines.
 
 From 1982 on such insulin was sold [@wikipediainsulinmedication2026]. Today bacteria and yeast make it. A person who needs insulin asks a doctor, and not a book on DNA.
 
-Now the sentence "insulin is made of bacteria" is easy to test. Take the 51 amino acids, one by one. They are those of the human text, in its order, with its bridges. No atom of it tells who made it. It is made *by* bacteria, in the way a letter is written by a pen.
+Now the sentence "insulin is made of bacteria" is easy to test. Take the 51 amino acids, one by one. They are those of the human text, in its order, with its bridges. No letter of it tells who made it. It is made *by* bacteria, in the way a letter is written by a pen.

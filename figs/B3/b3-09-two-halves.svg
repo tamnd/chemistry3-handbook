@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.93pt" height="183.67pt" viewBox="0 0 364.93 183.67">
 <!-- figure b3-09-two-halves from figs/B3/b3-09-two-halves.py, function halves; fig:rbs-two-halves -->
-<metadata id="m3-figure">{"name": "b3-09-two-halves", "source": "figs/B3/b3-09-two-halves.py", "function": "halves", "labels": ["fig:rbs-two-halves"], "sha256": "8e3e08c5de2d6853cda9beab97d7c616cc045643f15f185702d8a11ba00afd92", "kind": "drawing", "alt": "Left: a large dome and a smaller flat part, drawn apart, with a line of 20 nanometres for the whole. Right: a list. The large half has two RNA chains with about 2900 and 120 letters and 31 proteins. The small half has one RNA chain with about 1540 letters and 21 proteins. A bar shows 65 percent RNA and 35 percent protein."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-two-halves", "source": "figs/B3/b3-09-two-halves.py", "function": "halves", "labels": ["fig:rbs-two-halves"], "sha256": "7166a3f68308aa182db7bb8e2c1c81037fede5aa5c997b4ad9d6652cab5a42e1", "kind": "drawing", "alt": "Left: a large dome and a smaller flat part, drawn apart, with a line of 20 nanometres for the whole. Right: a list. The large half has two RNA chains with about 2900 and 120 letters and 31 proteins. The small half has one RNA chain with about 1540 letters and 21 proteins. A bar shows 65 percent RNA and 35 percent protein."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

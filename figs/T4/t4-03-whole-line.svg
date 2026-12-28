@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.96pt" height="189.46pt" viewBox="0 0 366.96 189.46">
 <!-- figure t4-03-whole-line from figs/T4/t4-03-whole-line.py, function way; fig:rfm-whole-line -->
-<metadata id="m3-figure">{"name": "t4-03-whole-line", "source": "figs/T4/t4-03-whole-line.py", "function": "way", "labels": ["fig:rfm-whole-line"], "sha256": "bc83d76415aa5ca03b8df5c2e09ebcd5f258f287bea1b88abab418e33a4ef5bc", "kind": "drawing", "alt": "Six boxes in two rows. Upper row: take sulfur out, reforming in tubes with fire, shift in two beds. Lower row, from right to left: wash carbon dioxide out, turn the last traces of carbon monoxide back into methane, hydrogen. Smoke with carbon dioxide leaves the fire, and a second stream of carbon dioxide leaves the washing."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-whole-line", "source": "figs/T4/t4-03-whole-line.py", "function": "way", "labels": ["fig:rfm-whole-line"], "sha256": "3e5275470587650e326b508026d21b5b50ad56756aee91fda0f9ee771274fab2", "kind": "drawing", "alt": "Six boxes in two rows. Upper row: take sulfur out, reforming in tubes with fire, shift in two beds. Lower row, from right to left: wash carbon dioxide out, turn the last traces of carbon monoxide back into methane, hydrogen. Smoke with carbon dioxide leaves the fire, and a second stream of carbon dioxide leaves the washing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

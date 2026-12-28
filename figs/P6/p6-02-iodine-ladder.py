@@ -6,7 +6,7 @@ from chb.figlib import figure
 
 
 @figure("p6-02-iodine-ladder", size=(FULL, 2.7), kind="drawing",
-        alt="A ladder with six levels. From the lowest one up they have 64, 23, 8, 3, 1 and 1 dots, for 643, 230, "
+        alt="A ladder with six levels. From the lowest one up they have 64, 23, 8, 3, 1 and no dots, for 643, 230, "
             "82, 29, 10 and 4 molecules of a thousand. An arrow marks one step as 213.3 per centimetre or 307 "
             "kelvin.")
 def f(c):

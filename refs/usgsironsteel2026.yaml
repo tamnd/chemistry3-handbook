@@ -1,0 +1,12 @@
+key: usgsironsteel2026
+type: report
+authors: [Candice C. Tuck]
+title: "Mineral Commodity Summaries 2026: Iron and Steel"
+publisher: U.S. Geological Survey
+year: 2026
+url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel.pdf
+accessed: 2026-12-28
+open: true
+note: "Pig iron of the world: 1,280 million tonnes in 2024 and an estimated 1,300 in 2025."
+uses:
+  T3/05: "One row of the data lab on the production of a year."

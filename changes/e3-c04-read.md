@@ -1,0 +1,2 @@
+- Fixed: E3 Chapter 4 names the right chapters for starch and for the rising of a dough, and the answer on the two hurdles of an egg now holds only up to the temperature of boiling water.
+- Fixed: The check numbers of the moving figure on heat that goes into a slab (E3 Chapter 4) now have all their digits, so the check of the model passes.

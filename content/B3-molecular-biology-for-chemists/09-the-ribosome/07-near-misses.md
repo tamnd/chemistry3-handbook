@@ -20,7 +20,7 @@ These are measured shares of errors in living cells. Each time a transfer RNA sa
 | d | its rarest error | Glu | 3′-CUU-5′ | 1 in 1,000,000 [@joshi2018] |
 | e | the rarest that could be seen | several | several | 1 in 500,000 [@manickam2014] |
 
-Rows a and b are from *E. coli*. Rows c and d are from yeast.
+Rows a and b are from *E. coli*. Rows c and d are from yeast. The paper behind row b names the amino acid, but its summary does not name the word. We chose the two words that fit the anticodon best.
 
 **Your work.**
 

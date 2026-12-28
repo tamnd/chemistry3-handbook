@@ -1,0 +1,16 @@
+key: buckow2009
+type: article
+authors: [Roman Buckow, Ulrike Weiss, Dietrich Knorr]
+title: "Inactivation kinetics of apple polyphenol oxidase in different pressure-temperature domains"
+journal: "Innovative Food Science and Emerging Technologies"
+volume: "10"
+number: "4"
+year: 2009
+pages: "441-448"
+doi: "10.1016/j.ifset.2009.05.005"
+url: "https://doi.org/10.1016/j.ifset.2009.05.005"
+accessed: 2026-12-28
+open: false
+note: "The summary was read, the paper was not: 45 to 55 °C or 200 to 500 MPa raise the activity in cloudy apple juice by up to 65 percent."
+uses:
+  E3/06: "A pressure and a warmth that make the enzyme more active."

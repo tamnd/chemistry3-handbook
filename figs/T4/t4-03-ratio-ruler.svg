@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure t4-03-ratio-ruler from figs/T4/t4-03-ratio-ruler.py, function way; fig:rfm-ratio-ruler -->
-<metadata id="m3-figure">{"name": "t4-03-ratio-ruler", "source": "figs/T4/t4-03-ratio-ruler.py", "function": "way", "labels": ["fig:rfm-ratio-ruler"], "sha256": "fed203fbca824b50c0db22417e46319aede8b3d8a4b211de9a6bb3118e56e1ec", "kind": "drawing", "alt": "A ruler from 0 to 4 for the moles of hydrogen for one mole of carbon monoxide. Above stand the needs: aldehydes 1, methanol 2, long chains a little above 2, methane 3, and an arrow to the right for ammonia, which wants hydrogen without carbon monoxide. Below stand the sources: carbon with steam 1, methane with carbon dioxide 1, methane with oxygen 2, methane with steam 3. The shift moves a gas to the right."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-ratio-ruler", "source": "figs/T4/t4-03-ratio-ruler.py", "function": "way", "labels": ["fig:rfm-ratio-ruler"], "sha256": "2a2c23133e7244b884086d6a0acff8342b8e858dd9898b77658eb9607b9cf5b6", "kind": "drawing", "alt": "A ruler from 0 to 4 for the moles of hydrogen for one mole of carbon monoxide. Above stand the needs: aldehydes 1, methanol 2, long chains a little above 2, methane 3, and an arrow to the right for ammonia, which wants hydrogen without carbon monoxide. Below stand the sources: carbon with steam 1, methane with carbon dioxide 1, methane with oxygen 2, methane with steam 3. The shift moves a gas to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

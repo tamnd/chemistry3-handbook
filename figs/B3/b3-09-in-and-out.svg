@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-09-in-and-out from figs/B3/b3-09-in-and-out.py, function in_out; fig:rbs-in-and-out -->
-<metadata id="m3-figure">{"name": "b3-09-in-and-out", "source": "figs/B3/b3-09-in-and-out.py", "function": "in_out", "labels": ["fig:rbs-in-and-out"], "sha256": "d211388fa5c9ad301b556f5a0f5322f4d24456c9c879eeb94cf03f6aa1ea1706", "kind": "drawing", "alt": "Two rows of three boxes: outside, in place A, and in the chain. In the row for the right partner the arrow back is thin, 10 in a second. In the row for the nearly right one it is thick, 1000 in a second. The arrow onward is 1 in a second in both. One in 11 right ones and one in 1001 nearly right ones go on."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-in-and-out", "source": "figs/B3/b3-09-in-and-out.py", "function": "in_out", "labels": ["fig:rbs-in-and-out"], "sha256": "d1bb928d2ec62edf5f90b9f456bc83b1c1fb7b1c0f04f3071e147dcbe22052ca", "kind": "drawing", "alt": "Two rows of three boxes: outside, in place A, and in the chain. In the row for the right partner the arrow back is thin, 10 in a second. In the row for the nearly right one it is thick, 1000 in a second. The arrow onward is 1 in a second in both. One in 11 right ones and one in 1001 nearly right ones go on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

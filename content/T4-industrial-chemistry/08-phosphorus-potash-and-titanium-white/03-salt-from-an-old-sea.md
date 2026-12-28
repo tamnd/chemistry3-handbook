@@ -44,7 +44,7 @@ The other way uses *air*, and it needs no heat. The ground ore floats around in 
 A grain of each salt in the same water. Only one of them gets a coat, and only the coat holds on to the bubble. Drawn, with grains and molecules on different scales.
 :::
 
-This is a lovely piece of thinking. The two salts have the same charge, the same form and nearly the same taste. One tenth of the size of an ion is the only handle, and a molecule was found that feels it.
+This is a lovely piece of thinking. The two salts have the same charges and the same form of crystal. The only handle is that one ion is larger than the other, and a molecule was found that feels it.
 
 ## The other hill {#sec:ore-salt-hill}
 

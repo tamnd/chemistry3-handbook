@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure t4-08-reserve-over-use from figs/T4/t4-08-reserve-over-use.py, function f; fig:ore-price -->
-<metadata id="m3-figure">{"name": "t4-08-reserve-over-use", "source": "figs/T4/t4-08-reserve-over-use.py", "function": "f", "labels": ["fig:ore-price"], "sha256": "d5ce2939c81bd74b04544a5f4a8d14d97f7bab858b235e029c77cc3132fd0efe", "kind": "graph", "alt": "Price of the rock from 0 to 250 dollars a tonne to the right, billion tonnes of rock that pay upwards from 0 to 300. A curve that rises slowly, then fast, then slower. A filled dot at 100 dollars and 74 billion tonnes, today. A dashed line at 300: all rock that is known. At 150 dollars the curve stands at 157 billion tonnes, at 60 dollars at 20."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-reserve-over-use", "source": "figs/T4/t4-08-reserve-over-use.py", "function": "f", "labels": ["fig:ore-price"], "sha256": "11c05579646eac43a762d8aa469be4a14368ca2f7be213937fe5007ae933fc7f", "kind": "graph", "alt": "Price of the rock from 0 to 250 dollars a tonne to the right, billion tonnes of rock that pay upwards from 0 to 300. A curve that rises slowly, then fast, then slower. A filled dot at 100 dollars and 74 billion tonnes, today. A dashed line at 300: all rock that is known. At 150 dollars the curve stands at 157 billion tonnes, at 60 dollars at 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

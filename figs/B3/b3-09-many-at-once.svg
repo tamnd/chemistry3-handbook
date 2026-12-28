@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.83pt" height="165.67pt" viewBox="0 0 369.83 165.67">
 <!-- figure b3-09-many-at-once from figs/B3/b3-09-many-at-once.py, function many; fig:rbs-many -->
-<metadata id="m3-figure">{"name": "b3-09-many-at-once", "source": "figs/B3/b3-09-many-at-once.py", "function": "many", "labels": ["fig:rbs-many"], "sha256": "c1569b5693ee957fb31aa0fd01a0217a7023e9c7196391e17c57f4eea97739d8", "kind": "drawing", "alt": "A message from its 5 prime end at the left to its 3 prime end at the right, with five ribosomes on it. The chains get longer from left to right: 2, 5, 8, 11 and 14 balls."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-many-at-once", "source": "figs/B3/b3-09-many-at-once.py", "function": "many", "labels": ["fig:rbs-many"], "sha256": "3ebbbbcd2c36fa751d1e373c572f85acfb91c9a5d8b8b05aa5b3ef6d947c905a", "kind": "drawing", "alt": "A message from its 5 prime end at the left to its 3 prime end at the right, with five ribosomes on it. The chains get longer from left to right: 2, 5, 8, 11 and 14 balls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

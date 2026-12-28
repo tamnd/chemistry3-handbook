@@ -22,7 +22,7 @@ From alcohol to acetic acid in two steps. An enzyme takes two hydrogen atoms awa
 
 The carbon that carries the OH goes from −1 over +1 to +3. So it gives away four electrons. One molecule of $\ce{O2}$ takes four, and this is why the balance needs one of them.
 
-Now you see why this way does not fit with the biology of a cell without air. Nothing here gives electrons back to a piece of the food. They all go to the oxygen. In the kitchen it is called a fermentation, and in the strict sense it is none (@sec:mbc-two-meanings).
+In biology a fermentation is a way without oxygen: pieces of the food itself take the electrons back. Here they all go to the oxygen of the air. So vinegar is called a fermentation in the kitchen, and in the strict sense it is none (@sec:mbc-two-meanings).
 
 ## How much air does a litre need? {#sec:mbc-how-much-air}
 

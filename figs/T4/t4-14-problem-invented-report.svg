@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t4-14-problem-invented-report from figs/T4/t4-14-problem-invented-report.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-problem-invented-report", "source": "figs/T4/t4-14-problem-invented-report.py", "function": "views", "labels": [], "sha256": "bfb5065197a705fb7808c5278ef6c0ae6a0bc98bd0ea80a04d4f40eaaf1ed784", "kind": "drawing", "alt": "An invented report with dates. January: the second pump is sold. March: the siren is taken off its mast for a road. April: the insurer asks for a test of the wall and nobody answers. June: the leader of the shift retires and the post stays empty. 9 August: the pump stops at night, the tank for waste water runs over, the wall has a crack, and the water reaches the river. 10 August: the village downstream reads it in the newspaper."}</metadata>
+<!-- figure t4-14-problem-invented-report from figs/T4/t4-14-problem-invented-report.py, function views; fig:rtk-problem-report -->
+<metadata id="m3-figure">{"name": "t4-14-problem-invented-report", "source": "figs/T4/t4-14-problem-invented-report.py", "function": "views", "labels": ["fig:rtk-problem-report"], "sha256": "bfb5065197a705fb7808c5278ef6c0ae6a0bc98bd0ea80a04d4f40eaaf1ed784", "kind": "drawing", "alt": "An invented report with dates. January: the second pump is sold. March: the siren is taken off its mast for a road. April: the insurer asks for a test of the wall and nobody answers. June: the leader of the shift retires and the post stays empty. 9 August: the pump stops at night, the tank for waste water runs over, the wall has a crack, and the water reaches the river. 10 August: the village downstream reads it in the newspaper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
