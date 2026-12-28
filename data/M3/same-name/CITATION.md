@@ -18,7 +18,7 @@ Each pair has one name and two values. The bars of the class of 2025 are two fla
 | | `first_is`, `second_is` | which bar or state each value belongs to |
 | `two-histories.csv` | `yield_ksi`, `strength_ksi`, `modulus_mpsi` | the row "4130 soft" and the row "4130 hard" of Table II |
 
-The numbers of the two reports were typed from the scanned pages. The numbers of the class were computed. `fetch.py FOLDER` computes the four pairs of strengths again from `data/M3/tensile-class-bars/extract`.
+The numbers of the two reports were typed from the scanned pages. The numbers of the class were computed. `fetch.py FOLDER` computes the four pairs of strengths again from `data/M3/tensile-class-bars/extract`. `SHA256SUMS` has the checksums of the two scanned reports as we read them on 28 December 2026, and of the archive of the class, which is the one of `data/M3/tensile-class-bars`.
 
 ## Uncertainty
 
