@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-02-tub-and-jar from figs/B2/b2-02-flow.py, function both; fig:fre-tub-and-jar, fig:fre-tub-moves -->
-<metadata id="m3-figure">{"name": "b2-02-tub-and-jar", "source": "figs/B2/b2-02-flow.py", "function": "both", "labels": ["fig:fre-tub-and-jar", "fig:fre-tub-moves"], "sha256": "a651181dec89b1f832bafb2b20f5c01d9f2a1c1e1789ca720855ff1dba844c3f", "kind": "drawing", "sidecar": "a26ed278cf2efc53529fb72a336e936971024d20ccf8de1e67387f35d0949a19", "alt": "Left: a tub with an open tap, 6 litres per minute in, and an open drain, 6 litres per minute out. The level is at 12 centimetres. Right: a jar with a lid. Nothing goes in and nothing goes out."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-tub-and-jar", "source": "figs/B2/b2-02-flow.py", "function": "both", "labels": ["fig:fre-tub-and-jar", "fig:fre-tub-moves"], "sha256": "a651181dec89b1f832bafb2b20f5c01d9f2a1c1e1789ca720855ff1dba844c3f", "kind": "drawing", "sidecar": "2f20247f9d5b2aeb3c750ad09cdbf24a2885383edf5a468a1a1d7da3176f765c", "alt": "Left: a tub with an open tap, 6 litres per minute in, and an open drain, 6 litres per minute out. The level is at 12 centimetres. Right: a jar with a lid. Nothing goes in and nothing goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

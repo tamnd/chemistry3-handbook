@@ -23,7 +23,7 @@
 "invented": "tự đặt ra"
 "A graph of three levels against the time from 0 to 30 minutes, with a dashed line at 10. P stays at 4 all the time. Q stays at 6 until 10 minutes and then falls towards zero. R rises from 1 to 3 until 10 minutes and then falls.": "Đồ thị ba mực theo thời gian từ 0 đến 30 phút, có một đường nét đứt ở phút thứ 10. P đứng ở 4 suốt. Q đứng ở 6 cho đến phút thứ 10 rồi giảm dần về không. R tăng từ 1 lên 3 cho đến phút thứ 10 rồi giảm."
 "half": "một nửa"
-"a quarter": "\\raisebox{-6pt}{\\shortstack{một phần\\\\tư}}"
+"a quarter": "\\shortstack{\\rule{0pt}{8pt}\\\\một phần\\\\tư}"
 "6 new": "6 mảnh mới"
 "out": "ra"
 "of what lies in the box when the round begins": "tính theo số mảnh nằm trong ô khi vòng bắt đầu"
