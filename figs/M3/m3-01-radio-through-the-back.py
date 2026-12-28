@@ -1,4 +1,4 @@
-"""M3, Chapter 1, Section 2. A radio wave meets glass, plastic, metal and a metal frame with a gap."""
+"""M3, Chapter 1, Section 2. A radio wave meets glass, plastic, metal and a metal frame with an opening."""
 
 # names
 import math
@@ -12,7 +12,7 @@ H = 2.0
 
 
 @figure("m3-01-radio-through-the-back", size=(FULL, H), kind="drawing",
-        alt="Four fields. A wave runs through a wall of glass and through a wall of plastic. A wall of metal throws it back. In the last field a metal wall has a gap filled with plastic, and the wave gets out there.")
+        alt="Four fields. A wave runs through a wall of glass and through a wall of plastic. A wall of metal throws it back. In the last field a metal wall has an opening filled with plastic, and the wave gets out there.")
 def draw(c):
     page(c, FULL, H)
     s = 13.4 / 4
@@ -26,7 +26,7 @@ def draw(c):
             c.path([(x1, y), (x1 + e, y)], arrow="->", color=colour, width=width)
 
     for k, (name, what, colour, fill) in enumerate((("glass", "lets it through", CERAMIC, tint(CERAMIC, 0.75)), ("plastic", "lets it through", POLYMER, tint(POLYMER, 0.75)),
-                                                    ("metal", "throws it back", METAL, "#9CA3AF"), ("metal with a gap", "out through the gap", METAL, "#9CA3AF"))):
+                                                    ("metal", "throws it back", METAL, "#9CA3AF"), ("metal, opened", "out at the opening", METAL, "#9CA3AF"))):
         m = 0.1 + s * (k + 0.5)
         words(c, m, 4.7, rf"\textbf{{{name}}}")
         words(c, m, 1.0, what)

@@ -135,7 +135,7 @@ $R/T$ is added. A thousand faces let 2.0 percent pass; the simple count says $5 
 
 *Part 3.* For $N$ faces $(1 - T)/T = NR/(1 - R)$. Solve for $T$, and @eq:lum-stack stands there.
 
-*Part 4.* $1/(1 + 1000 \times 0.0503) = 0.0195$. The simple count gives $0.952^{1000} = 5 \times 10^{-22}$. A book of fifty sheets in front of a lamp is dark, but a little light can still be seen through a few sheets. The light fades like one over the number, and not like a power. The better count shows this, although a real book also takes some light.
+*Part 4.* $1/(1 + 1000 \times 0.0503) = 0.0195$. The simple count gives $0.9521^{1000} = 5 \times 10^{-22}$. A book of fifty sheets in front of a lamp is dark, but a little light can still be seen through a few sheets. The light fades like one over the number, and not like a power. The better count shows this, although a real book also takes some light.
 :::
 
 ::: answer exr:lum-greenhouse-pane

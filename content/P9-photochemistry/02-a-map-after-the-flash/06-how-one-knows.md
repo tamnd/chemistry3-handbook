@@ -50,9 +50,11 @@ The two methods help each other. Light tells about the states that glow. Colour 
 
 ## Two papers, two numbers {#sec:jab-two-papers}
 
-Now the honest part. We took 19.3 ns for quinine, from the report on a standard in dilute acid [@velapoldi1980]. In 2018 a group in Norway tested a microscope with quinine sulfate in stronger sulfuric acid, 1 mol/L. They found 2.3 ns [@kristoffersen2018]. The two numbers differ by a factor of eight.
+Now the honest part. We took 19.2 ns for quinine, from the report on a standard in dilute acid [@velapoldi1980]. In 2018 a group in Norway tested a microscope with quinine sulfate in stronger sulfuric acid, 1 mol/L. They found 2.3 ns [@kristoffersen2018]. The two numbers differ by a factor of eight.
 
-Who is right? We do not know, and we have found no paper that settles it. The group itself wrote that older papers had seen *two* lifetimes in quinine, and that it saw only one. And one thing can be checked with the tools of this chapter. The laser of the microscope sent a flash each 12.5 ns. A glow with a lifetime of 19.3 ns falls in that time only to $\mathrm{e}^{-12.5/19.3} = 0.52$. So when the next flash comes, half of the light of the last one is still there. A lifetime that is longer than the time between two flashes is hard to see with such a machine. The machine may have seen only a quicker part of the glow. It may also be that the two liquids are more different than we think.
+Is it the acid? No. The report on the standard has a table for this question. The amount of H⁺ in sulfuric acid goes there from 0.01 to 10 mol/L, and the lifetime stays between 19 and 22 ns. At 1 mol/L it is 20.2 ns. So the liquid is not the reason, and we must look at the measurement.
+
+One thing can be checked with the tools of this chapter. The laser of the microscope sent a flash each 12.5 ns. A glow with a lifetime of 19.2 ns falls in that time only to $\mathrm{e}^{-12.5/19.2} = 0.52$. So when the next flash comes, half of the light of the last one is still there. A lifetime that is longer than the time between two flashes is hard to see with such a machine. The machine may have seen only a quicker part of the glow. That is our guess. The group itself wrote that older papers had seen *two* lifetimes in quinine, and that it saw only one.
 
 Keep two habits from this. *A lifetime belongs to a molecule in a certain liquid, with a certain machine.* And before you trust a lifetime, ask how long the machine waited between two flashes.
 

@@ -18,11 +18,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 HEAD = ("wavelength_nm", "yield_of_iron", "doubt", "who", "kind", "read_in")
 PAPER, ABSTRACT = "10.1016/j.jphotochem.2011.05.017", "10.1063/1.1725147"
 ROWS = [
-    ("240", "1.45", "0.03", "Goldstein and Rabani before 2011", "measured", PAPER),
+    ("240", "1.45", "0.03", "Goldstein and Rabani 2008", "measured", PAPER),
     ("240", "1.42", "0.01", "Bolton and co-workers 2011", "measured", PAPER),
     ("253.0", "1.38", "0.03", "Bolton and co-workers 2011", "measured", PAPER),
     ("253.7", "1.25", "", "Hatchard and Parker 1956", "measured", PAPER),
-    ("253.7", "1.40", "0.03", "Goldstein and Rabani before 2011", "measured", PAPER),
+    ("253.7", "1.40", "0.03", "Goldstein and Rabani 2008", "measured", PAPER),
     ("255.3", "1.40", "0.02", "Bolton and co-workers 2011", "measured", PAPER),
     ("253.7", "1.39", "0.02", "Bolton and co-workers 2011", "recommended", PAPER),
     ("365.6", "1.26", "0.03", "Lee and Seliger 1964", "measured", ABSTRACT),

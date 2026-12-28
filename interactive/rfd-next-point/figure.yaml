@@ -15,7 +15,7 @@ readout:
     label: {en: "Second order says, mol/L", vi: "Bậc hai cho, mol/L"}
     digits: 3
   - key: gap
-    label: {en: "Gap, in errors of 0.01 mol/L", vi: "Khoảng cách, tính bằng số lần sai số 0.01 mol/L"}
+    label: {en: "Gap, in errors of 0.01 mol/L", vi: "Khoảng cách, tính bằng số lần sai số 0,01 mol/L"}
     digits: 1
 say:
   blind:

@@ -1,0 +1,50 @@
+# M3, chapter 12. Two solids, half and half, side by side and in a row, under the same pull. Everything is computed from the two rules of the section with the soft partner
+# as the unit; the stretch is drawn far too large. The still picture is figs/M3/m3-12-side-by-side-or-in-a-row.py.
+inputs:
+  - key: times
+    label: {en: "The grey partner is stiffer by the factor", vi: "Phần màu xám cứng hơn gấp"}
+    min: 1
+    max: 100
+    step: 1
+    start: 10
+readout:
+  - key: side
+    label: {en: "Side by side, against the soft one", vi: "Xếp cạnh nhau, so với phần mềm"}
+    unit: ""
+    digits: 1
+  - key: row
+    label: {en: "In a row, against the soft one", vi: "Xếp nối tiếp, so với phần mềm"}
+    unit: ""
+    digits: 2
+  - key: load
+    label: {en: "Load on the grey partner, side by side", vi: "Phần tải do phần xám chịu khi xếp cạnh nhau"}
+    unit: "%"
+    digits: 0
+say:
+  same:
+    en: "Both partners are alike. Then it does not matter how they lie."
+    vi: "Hai phần giống hệt nhau. Khi đó xếp kiểu nào cũng như nhau."
+  split:
+    en: "Side by side the grey partner takes over the load. In a row both feel the same stress, and the soft one stretches."
+    vi: "Khi xếp cạnh nhau, phần xám gánh gần hết tải. Khi xếp nối tiếp, cả hai chịu cùng ứng suất, và phần mềm dãn ra."
+  ceiling:
+    en: "In a row the pair has nearly reached its ceiling, the factor 2. Half of the length is still soft."
+    vi: "Khi xếp nối tiếp, cặp này gần chạm trần là gấp 2 lần. Một nửa chiều dài vẫn còn mềm."
+# A second calculation with fractions.
+checks:
+  - in: {times: 1}
+    out: {side: 1, row: 1, load: 50, say: same}
+  - in: {times: 2}
+    out: {side: 1.5, row: 1.33333333333, load: 66.6666666667, say: split}
+  - in: {times: 4}
+    out: {side: 2.5, row: 1.6, load: 80, say: split}
+  - in: {times: 10}
+    out: {side: 5.5, row: 1.81818181818, load: 90.9090909091, say: split}
+  - in: {times: 20}
+    out: {side: 10.5, row: 1.90476190476, load: 95.2380952381, say: split}
+  - in: {times: 21}
+    out: {side: 11, row: 1.90909090909, load: 95.4545454545, say: ceiling}
+  - in: {times: 50}
+    out: {side: 25.5, row: 1.96078431373, load: 98.0392156863, say: ceiling}
+  - in: {times: 100}
+    out: {side: 50.5, row: 1.9801980198, load: 99.0099009901, say: ceiling}

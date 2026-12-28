@@ -15,7 +15,7 @@ Read the line from the left. Each point has a molecule and a paper behind it, fo
 - *180 fs.* β-Carotene, the orange of carrots, goes from S₂ to S₁ without light [@shim2008].
 - *5 to 9 ps.* β-Carotene goes from S₁ to S₀ in 9 ps, also without light, and the hot molecule cools in about 5 ps [@shim2008]. Chlorophyll in alcohol needs about 6 ps to cool [@liu2024chlorophyll].
 - *2.6 ns.* The green protein glows, or it loses.
-- *19.3 ns.* Quinine does the same.
+- *19.2 ns.* Quinine does the same.
 - *650 ns.* The complex of ruthenium gives its red light.
 - *2 s.* A flat organic molecule with many rings still glows in a solid at room temperature [@bhattacharjee2021]. This is an afterglow from T₁.
 
@@ -43,7 +43,7 @@ From S₂ to S₁ a molecule needs a fraction of a picosecond. From S₁ to S₀
 
 The gap is larger. Between S₂ and S₁ there is little energy to pay away, between S₁ and S₀ there is a lot. The atoms can take the energy only as shaking, in steps of the size that their bonds have. A large sum in small coins is hard to pay in one moment, and it becomes harder with each further coin.
 
-This is no story only. In 2024 a group in Mainz measured it on dibenzoterrylene, a flat molecule of carbon and hydrogen that glows in the near infrared [@mishra2024]. They used three liquids, and each liquid moved the gap a little. Then they put heavy hydrogen, deuterium, into the place of all twenty hydrogen atoms and did it again.
+This is no story only. In 2024 a group in Mainz measured it on dibenzoterrylene, a flat molecule of carbon and hydrogen that glows in the near infrared [@mishra2024]. They used three liquids, and each liquid moved the gap a little. Then they put heavy hydrogen, deuterium, into the place of 18 to 20 of the twenty hydrogen atoms and did it again.
 
 ::: figure fig:jab-gap {fig=p9-02-small-gap-large-gap width=1}
 The loss without light in dibenzoterrylene against the size of the gap, in three liquids. The rate constants are on a scale of powers of ten. Filled dots: ordinary hydrogen. Filled squares: heavy hydrogen. Data from [@mishra2024].
@@ -62,13 +62,13 @@ One warning belongs to the figure. Three points in three different liquids can a
 ## Is it dark now? {#sec:jab-dark}
 
 ::: example ex:jab-when-is-it-dark (When is a quinine solution dark again?)
-*The question.* A flash hits quinine in acid. A counter switches itself on 444 ns later. How many of the excited molecules are still there?
+*The question.* A flash hits quinine in acid. A counter switches itself on 442 ns later. How many of the excited molecules are still there?
 
-*Guess first.* The lifetime is 19.3 ns. So 444 ns are 23 lifetimes. After each lifetime about a third is left.
+*Guess first.* The lifetime is 19.2 ns. So 442 ns are 23 lifetimes. After each lifetime about a third is left.
 
 *Work.* By @eq:jab-decay
 
-$$ \frac{N}{N_0} = \mathrm{e}^{-444/19.3} = \mathrm{e}^{-23.0} = 1.0 \times 10^{-10} . $$
+$$ \frac{N}{N_0} = \mathrm{e}^{-442/19.2} = \mathrm{e}^{-23.0} = 1.0 \times 10^{-10} . $$
 
 *Look back.* It is a ten-billionth. If the flash made a billion excited molecules, probably none of them is left. This is the way in which a slow glow is seen beside a quick one: you wait until the quick one is dead.
 :::

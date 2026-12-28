@@ -8,6 +8,9 @@ chbFigure("lca-milestone-turns", (function () {
   function newer(b) { return 2 * FEED_NEW + 12 * (1 - b / 100) * 4.4 + 45 * 0.07; }
   function px(b) { return L + (R - L) * b / 100; }
   function py(k) { return B - (B - T) * k / 150; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -25,7 +28,7 @@ chbFigure("lca-milestone-turns", (function () {
       out += '<path d="M' + L + " " + t.f2(ya) + "H" + R + "M" + L + " " + t.f2(yb) + "H" + R + '" style="fill:none;stroke:var(--ink, #1a1a1a);stroke-opacity:.35;stroke-dasharray:1 4"/>';
       out += '<circle cx="' + t.f2(xa) + '" cy="' + t.f2(ya) + '" r="6" style="fill:' + ink(GONE) + '"/><rect x="' + t.f2(xb - 5.5) + '" y="' + t.f2(yb - 5.5) + '" width="11" height="11" style="fill:' + ink(MASS) + '"/>';
       out += text(300, 60, (vi ? "đường cũ " : "older road ") + m.older.toFixed(1), "start", GONE) + text(300, 80, (vi ? "đường 1992 " : "road of 1992 ") + m.newer.toFixed(1), "start", MASS);
-      return out + text(L - 30, 292, vi ? "Số tròn của chúng tôi; chưa tính thêm nhiệt để thu hồi." : "Our round numbers; the extra heat for more solvent back is not counted.", "start");
+      return decimals(out + text(L - 30, 292, vi ? "Số tròn của chúng tôi; chưa tính thêm nhiệt để thu hồi." : "Our round numbers; the extra heat for more solvent back is not counted.", "start"), t);
     }
   };
 })());

@@ -1,0 +1,60 @@
+# P9, chapter 12. For each band the photons that are left at the height, times the shadow of ozone, times the yield of the excited atom at 298 K; the sum is J.
+# Bands of data/E2/ozone-light, yield of JPL 97-4, Sun straight above, nothing thrown aside. The still picture is figs/P9/p9-12-plots.py (three_curves).
+# The checks come from a second calculation with 40 digits. By hand at the ground: the six strips of the table in the text give 3.3 * 10^-5 per second.
+inputs:
+  - key: height
+    label: {en: "Height in km", vi: "Độ cao, tính bằng km"}
+    min: 0
+    max: 50
+    step: 5
+    start: 0
+  - key: ozone
+    label: {en: "Ozone in percent of a mean day", vi: "Ozone, tính theo phần trăm của một ngày trung bình"}
+    min: 50
+    max: 150
+    step: 10
+    start: 100
+readout:
+  - key: rate
+    label: {en: "Rate constant J of the excited atoms", vi: "Hằng số tốc độ J của nguyên tử bị kích thích"}
+    unit: "10⁻⁵ s⁻¹"
+    digits: 1
+  - key: strong
+    label: {en: "Strongest strip, middle", vi: "Dải mạnh nhất, điểm giữa"}
+    unit: "nm"
+    digits: 0
+say:
+  deep:
+    en: "Down here only a narrow strip works: at shorter waves the light is gone, at longer ones the yield."
+    vi: "Ở dưới này chỉ một dải hẹp có tác dụng: sóng ngắn hơn thì hết ánh sáng, sóng dài hơn thì hết hiệu suất."
+  middle:
+    en: "More of the shorter waves is left here, and the hill moves to them."
+    vi: "Ở đây còn nhiều sóng ngắn hơn, và ngọn đồi dịch về phía chúng."
+  high:
+    en: "Up here the light is nearly whole, and the hill stands where the shadow is large."
+    vi: "Trên này ánh sáng gần như còn nguyên, và ngọn đồi đứng ở nơi bóng lớn."
+checks:
+  - in: {height: 0, ozone: 50}
+    out: {rate: 8.684826529494, strong: 305.361000000000, say: deep}
+  - in: {height: 0, ozone: 90}
+    out: {rate: 3.854755282912, strong: 305.361000000000, say: deep}
+  - in: {height: 0, ozone: 100}
+    out: {rate: 3.287254186603, strong: 305.361000000000, say: deep}
+  - in: {height: 0, ozone: 150}
+    out: {rate: 1.693263119228, strong: 310.096000000000, say: deep}
+  - in: {height: 20, ozone: 100}
+    out: {rate: 6.532932579900, strong: 305.361000000000, say: deep}
+  - in: {height: 25, ozone: 100}
+    out: {rate: 12.814252509905, strong: 305.361000000000, say: deep}
+  - in: {height: 30, ozone: 50}
+    out: {rate: 57.441241576373, strong: 291.986500000000, say: middle}
+  - in: {height: 30, ozone: 100}
+    out: {rate: 28.666613435772, strong: 296.312500000000, say: middle}
+  - in: {height: 35, ozone: 100}
+    out: {rate: 64.489486246992, strong: 291.986500000000, say: middle}
+  - in: {height: 40, ozone: 100}
+    out: {rate: 168.720628670183, strong: 291.986500000000, say: middle}
+  - in: {height: 50, ozone: 50}
+    out: {rate: 663.108800077814, strong: 264.912500000000, say: high}
+  - in: {height: 50, ozone: 150}
+    out: {rate: 548.070847565750, strong: 264.912500000000, say: high}

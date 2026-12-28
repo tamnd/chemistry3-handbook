@@ -1,0 +1,56 @@
+# P9, chapter 9. Two curves of energy over the angle of one double bond, a model with chosen numbers: data/P9/crossing-model/extract/hinge.csv.
+# The still picture is figs/P9/p9-09-curves.py, p9-09-a-hinge-in-light.
+inputs:
+  - key: angle
+    label: {en: "Angle of the double bond, degrees", vi: "Góc của liên kết đôi, độ"}
+    min: 0
+    max: 180
+    step: 1
+    start: 0
+readout:
+  - key: excited
+    label: {en: "Excited curve", vi: "Đường kích thích"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: ground
+    label: {en: "Ground curve", vi: "Đường cơ bản"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: gap
+    label: {en: "Gap between them", vi: "Khoảng cách giữa hai đường"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  start:
+    en: "The photon has come. The molecule is still bent, and it sits at the top of the upper curve."
+    vi: "Photon đã đến. Phân tử vẫn còn cong, và nó ở trên đỉnh của đường phía trên."
+  slope:
+    en: "Downhill on the upper curve. The bond turns, and the gap becomes smaller."
+    vi: "Xuống dốc trên đường phía trên. Liên kết xoay, và khoảng cách nhỏ dần."
+  funnel:
+    en: "The narrow place. Here the molecule can change to the lower curve, and it can go to either side."
+    vi: "Chỗ hẹp. Ở đây phân tử có thể chuyển sang đường phía dưới, và nó có thể đi về một trong hai phía."
+  far:
+    en: "On the lower curve, on the side of the straight form. The gap grows again."
+    vi: "Trên đường phía dưới, ở phía của dạng thẳng. Khoảng cách lại tăng."
+  end:
+    en: "The straight form, in the lowest valley. The way back in the dark leads over the hill."
+    vi: "Dạng thẳng, trong thung lũng thấp nhất. Trong bóng tối, đường về đi qua ngọn đồi."
+# From ground(a) = 25 (1 + cos a) + K sin^2 a with K = 123.737 and excited(a) = 160 + 165 cos^2 a, in Python.
+checks:
+  - in: {angle: 0}
+    out: {excited: 325, ground: 50, gap: 275, say: start}
+  - in: {angle: 5}
+    out: {excited: 323.746639624, ground: 50.8447908352, gap: 272.901848788, say: start}
+  - in: {angle: 45}
+    out: {excited: 242.5, ground: 104.546291314, gap: 137.953708686, say: slope}
+  - in: {angle: 80}
+    out: {excited: 164.975358785, ground: 149.347313576, gap: 15.6280452093, say: funnel}
+  - in: {angle: 90}
+    out: {excited: 160, ground: 148.73724357, gap: 11.2627564304, say: funnel}
+  - in: {angle: 101}
+    out: {excited: 166.007331998, ground: 139.461984124, gap: 26.5453478747, say: far}
+  - in: {angle: 135}
+    out: {excited: 242.5, ground: 69.1909522551, gap: 173.309047745, say: far}
+  - in: {angle: 180}
+    out: {excited: 325, ground: 0, gap: 325, say: end}

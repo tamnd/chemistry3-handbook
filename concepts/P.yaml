@@ -2445,13 +2445,13 @@
   term:
     en: steric stabilization
     vi: sự làm bền không gian
-  home: P8/12-foams-gels-and-guards/01-a-coat-of-chains
+  home: P8/12-guards-films-and-foams/01-a-coat-of-chains
   prerequisites: [colloid]
 - id: depletion-attraction
   term:
     en: depletion attraction
     vi: lực hút do thiếu hụt
-  home: P8/12-foams-gels-and-guards/02-too-many-guards
+  home: P8/12-guards-films-and-foams/02-too-many-guards
   prerequisites: [osmotic-pressure, colloid]
 - id: disjoining-pressure
   term:
@@ -2459,19 +2459,19 @@
     vi: áp suất tách
   forms:
     en: [disjoining pressures]
-  home: P8/12-foams-gels-and-guards/03-a-film-between-two-bubbles
+  home: P8/12-guards-films-and-foams/03-a-film-between-two-bubbles
   prerequisites: [dlvo-theory]
 - id: foam-drainage
   term:
     en: foam drainage
     vi: sự rút nước của bọt
-  home: P8/12-foams-gels-and-guards/04-how-a-foam-dies
+  home: P8/12-guards-films-and-foams/04-how-a-foam-dies
   prerequisites: [laplace-pressure, viscosity]
 - id: foam-coarsening
   term:
     en: foam coarsening
     vi: sự thô hoá bọt
-  home: P8/12-foams-gels-and-guards/04-how-a-foam-dies
+  home: P8/12-guards-films-and-foams/04-how-a-foam-dies
   prerequisites: [laplace-pressure, ostwald-ripening]
 - id: pickering-emulsion
   term:
@@ -2479,7 +2479,7 @@
     vi: nhũ tương Pickering
   forms:
     en: [Pickering emulsions]
-  home: P8/12-foams-gels-and-guards/05-cream-and-dressing
+  home: P8/13-creams-and-gels/01-cream-and-dressing
   prerequisites: [young-equation, colloid]
 - id: colloidal-gel
   term:
@@ -2487,13 +2487,13 @@
     vi: gel keo
   forms:
     en: [colloidal gels]
-  home: P8/12-foams-gels-and-guards/06-nets-that-hold-water
+  home: P8/13-creams-and-gels/02-nets-that-hold-water
   prerequisites: [colloid]
 - id: thixotropy
   term:
     en: thixotropy
     vi: tính xúc biến
-  home: P8/12-foams-gels-and-guards/07-solid-until-you-push
+  home: P8/13-creams-and-gels/03-solid-until-you-push
   prerequisites: [colloidal-gel]
 # P9 Photochemistry
 - id: photochemical-reaction
@@ -2544,7 +2544,7 @@
     vi: độ dịch chuyển Stokes
   forms:
     en: [Stokes shifts]
-  home: P9/03-the-glow
+  home: P9/03-the-glow/01-always-a-little-redder
   prerequisites: [fluorescence, vibrational-relaxation]
 - id: mirror-image-rule
   term:
@@ -2552,37 +2552,37 @@
     vi: quy tắc đối xứng gương
   forms:
     en: [mirror image]
-  home: P9/03-the-glow
+  home: P9/03-the-glow/02-a-face-and-its-mirror
   prerequisites: [fluorescence, franck-condon-principle]
 - id: kasha-rule
   term:
     en: Kasha's rule
     vi: quy tắc Kasha
-  home: P9/03-the-glow
+  home: P9/03-the-glow/03-the-colour-that-does-not-matter
   prerequisites: [fluorescence, internal-conversion]
 - id: intersystem-crossing
   term:
     en: intersystem crossing
     vi: sự chuyển giữa các hệ
-  home: P9/04-forbidden-afterglow
+  home: P9/04-forbidden-afterglow/02-a-door-that-is-nearly-shut
   prerequisites: [singlet-and-triplet, jablonski-diagram]
 - id: heavy-atom-effect
   term:
     en: heavy-atom effect
     vi: hiệu ứng nguyên tử nặng
-  home: P9/04-forbidden-afterglow
+  home: P9/04-forbidden-afterglow/03-heavy-atoms-open-it
   prerequisites: [intersystem-crossing]
 - id: phosphorescence
   term:
     en: phosphorescence
     vi: sự lân quang
-  home: P9/04-forbidden-afterglow
+  home: P9/04-forbidden-afterglow/04-late-light
   prerequisites: [intersystem-crossing, excited-state-lifetime]
 - id: singlet-oxygen
   term:
     en: singlet oxygen
     vi: oxy đơn bội
-  home: P9/04-forbidden-afterglow
+  home: P9/04-forbidden-afterglow/05-the-gas-that-is-a-triplet
   prerequisites: [singlet-and-triplet]
 - id: persistent-luminescence
   term:
@@ -2590,7 +2590,7 @@
     vi: sự phát quang kéo dài
   forms:
     en: [light from traps]
-  home: P9/04-forbidden-afterglow
+  home: P9/04-forbidden-afterglow/06-the-star-on-the-ceiling
   prerequisites: [phosphorescence, activation-energy]
 - id: actinometer
   term:
@@ -2674,7 +2674,7 @@
     vi: sự đồng phân hoá quang
   forms:
     en: [photoisomerizations]
-  home: P9/09-bonds-that-turn
+  home: P9/09-bonds-that-turn/01-one-blink
   prerequisites: [cis-trans-isomers, photochemical-reaction]
 - id: photostationary-state
   term:
@@ -2682,7 +2682,7 @@
     vi: trạng thái quang dừng
   forms:
     en: [photostationary states]
-  home: P9/09-bonds-that-turn
+  home: P9/09-bonds-that-turn/03-where-a-switch-comes-to-rest
   prerequisites: [photoisomerization, quantum-yield]
 - id: conical-intersection
   term:
@@ -2690,13 +2690,13 @@
     vi: giao điểm nón
   forms:
     en: [conical intersections]
-  home: P9/09-bonds-that-turn
+  home: P9/09-bonds-that-turn/04-two-surfaces-that-touch
   prerequisites: [potential-energy-surface, born-oppenheimer-approximation]
 - id: landau-zener-formula
   term:
     en: Landau-Zener formula
     vi: công thức Landau-Zener
-  home: P9/09-bonds-that-turn
+  home: P9/09-bonds-that-turn/05-stay-or-change
   prerequisites: [conical-intersection]
 - id: norrish-reactions
   term:
@@ -2720,7 +2720,7 @@
     vi: phản ứng điện vòng
   forms:
     en: [electrocyclic reactions]
-  home: P9/11-rings-from-light
+  home: P9/11-rings-from-light/01-two-ways-to-close
   prerequisites: [conjugation, orbital]
 - id: photocycloaddition
   term:
@@ -2728,7 +2728,7 @@
     vi: phản ứng cộng vòng quang hoá
   forms:
     en: [photocycloadditions]
-  home: P9/11-rings-from-light
+  home: P9/11-rings-from-light/04-two-and-two
   prerequisites: [orbital, photochemical-reaction]
 - id: excited-oxygen-atom
   term:
@@ -2736,7 +2736,7 @@
     vi: nguyên tử oxy kích thích
   forms:
     en: [excited oxygen atoms]
-  home: P9/12-air-in-the-sun
+  home: P9/12-air-in-the-sun/04-an-atom-with-a-choice
   prerequisites: [chapman-cycle, singlet-and-triplet]
 - id: latent-image
   term:

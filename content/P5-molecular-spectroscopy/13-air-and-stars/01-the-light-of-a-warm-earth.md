@@ -49,7 +49,7 @@ Where do you find most light when you go along the spectrum of a body of 288 K?
 *First a guess.* The mean energy that heat gives is $kT$, and at 288 K this is 200 cm⁻¹. The factor $\tilde\nu^3$ moves the hill to larger packets. Perhaps to three times as much?
 
 *The sum.* You need the largest value of $x^3/(\mathrm{e}^x-1)$. Try some numbers: for $x$ = 2.5 it is 1.397, for 2.8 it is 1.421, for 3.0 it is 1.415. The top is at $x$ = 2.82. That is $\tilde\nu = 2.82\times200 = 565$ cm⁻¹. The rule for every body is
-$$ \tilde\nu_\text{top} = 1.961\ \mathrm{cm^{-1}\,K^{-1}}\times T. $$ {#eq:sky-top}
+$$ \tilde\nu_\text{top} = \qty{1.961}{}\ \mathrm{cm^{-1}\,K^{-1}}\times T. $$ {#eq:sky-top}
 
 *The trap.* Most books say that the hill of a body of 288 K has its top at 10.1 µm, and that is 994 cm⁻¹. Both are right. "Most light" needs a step. One step of the wavenumber is not always the same piece of wavelength. At the left end 1 cm⁻¹ is a wide piece of micrometres, and at the right end a narrow one. If you draw the light for each micrometre, the hill has another shape and its top is at
 $$ \lambda_\text{top} = \frac{2898\ \text{µm K}}{T}. $$ {#eq:sky-top-in-micrometres}
@@ -85,13 +85,13 @@ The **brightness temperature** of a piece of the spectrum is the temperature of 
 :::
 
 For a narrow strip with the middle $\tilde\nu$, the width $\Delta\tilde\nu$ and the light $F$, you put the numbers into @eq:sky-planck and solve for $T$. With wavenumbers in cm⁻¹ and $F$ in W/m² one gets
-$$ T = \frac{1.4388\,\tilde\nu}{\ln(1+q)} \quad\text{with}\quad q = \frac{3.742\times10^{-8}\;\tilde\nu^3\,\Delta\tilde\nu}{F}. $$ {#eq:sky-strip-to-temperature}
+$$ T = \frac{\qty{1.4388}{}\,\tilde\nu}{\ln(1+q)} \quad\text{with}\quad q = \frac{\qty{3.742e-8}{}\;\tilde\nu^3\,\Delta\tilde\nu}{F}. $$ {#eq:sky-strip-to-temperature}
 
 ::: example ex:sky-colder-in-the-bite (Colder in the bite)
 Two strips over the same place, in the same second. The strip from 658.4 to 697.1 cm⁻¹ sends 6.21 W/m². The one from 846.5 to 911.6 sends 19.17 W/m². Which temperature does each one show?
 
 *The bite.* The middle is 677.8 and the width 38.7 cm⁻¹. Then
-$$ q = \frac{3.742\times10^{-8}\times677.8^3\times38.7}{6.21} = 72.6 \quad\text{and}\quad T = \frac{1.4388\times677.8}{\ln 73.6} = 227\ \mathrm{K}. $$
+$$ q = \frac{\qty{3.742e-8}{}\times\qty{677.8}{}^3\times\qty{38.7}{}}{\qty{6.21}{}} = \qty{72.6}{} \quad\text{and}\quad T = \frac{\qty{1.4388}{}\times\qty{677.8}{}}{\ln \qty{73.6}{}} = 227\ \mathrm{K}. $$
 
 *The other one.* The middle is 879.1 and the width 65.1 cm⁻¹. So $q$ = 86.4, and $T$ = 283 K.
 

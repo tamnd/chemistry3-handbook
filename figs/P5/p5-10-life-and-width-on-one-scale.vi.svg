@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="212.47pt" viewBox="0 0 373.45 212.47">
 <!-- figure p5-10-life-and-width-on-one-scale from figs/P5/p5-10-life-and-width-on-one-scale.py, function draw; fig:wid-life-scale -->
-<metadata id="m3-figure">{"name": "p5-10-life-and-width-on-one-scale", "source": "figs/P5/p5-10-life-and-width-on-one-scale.py", "function": "draw", "labels": ["fig:wid-life-scale"], "sha256": "f6e05d4522c7a8909accbadf503bf81d50510702994c72f8e08f670c2a64c3dd", "kind": "graph", "sidecar": "c07821253f08cbac433b502d4f056cebd5e73334a5851628a60badea8b1980f1", "alt": "A falling straight line on logarithmic scales, from a life of 10 femtoseconds with 530 waves per centimetre down to 10 milliseconds with half of a billionth. Dots mark 1 picosecond with 5.3, 1 nanosecond with 0.0053, and an arrow points to 26 milliseconds beyond the right end. A grey band at 0.1 marks the window of a machine."}</metadata>
+<metadata id="m3-figure">{"name": "p5-10-life-and-width-on-one-scale", "source": "figs/P5/p5-10-life-and-width-on-one-scale.py", "function": "draw", "labels": ["fig:wid-life-scale"], "sha256": "f6e05d4522c7a8909accbadf503bf81d50510702994c72f8e08f670c2a64c3dd", "kind": "graph", "sidecar": "2f99089c2e5cec2c96227cd094609b88b360b03c45cd2401fd15f341cd4cb9c6", "alt": "A falling straight line on logarithmic scales, from a life of 10 femtoseconds with 530 waves per centimetre down to 10 milliseconds with half of a billionth. Dots mark 1 picosecond with 5.3, 1 nanosecond with 0.0053, and an arrow points to 26 milliseconds beyond the right end. A grey band at 0.1 marks the window of a machine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

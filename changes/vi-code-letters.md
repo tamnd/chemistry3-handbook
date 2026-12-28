@@ -1,0 +1,1 @@
+- Fixed: two remarks in the program of Q1 Chapter 13 in Vietnamese used letters that the font for code does not have, so the PDF had an empty box there.

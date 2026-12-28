@@ -35,9 +35,9 @@ A magnesium ion sits between the minus charges of ATP and helps to pull. We leav
 In a red blood cell there are 5.0 mmol/L of glucose, 1.85 of ATP, 0.083 of glucose 6-phosphate and 0.14 of ADP [@wikipediaglycolysis2026]. The standard value of step 1 is −16.7 kJ/mol. *How much Gibbs energy does the step give off in the cell?*
 
 *Solution.* First the quotient. Two substances stand above and two below, so the units cancel:
-$$ Q = \frac{0.083 \times 0.14}{5.0 \times 1.85} = 1.26 \times 10^{-3}. $$
+$$ Q = \frac{\qty{0.083}{} \times \qty{0.14}{}}{\qty{5.0}{} \times \qty{1.85}{}} = \qty{1.26}{} \times 10^{-3}. $$
 At 37 °C we have $RT$ = 8.314 J/(mol K) × 310.15 K = 2.579 kJ/mol. So
-$$ \Delta G = \Delta G'^\circ + RT \ln Q = -16.7 + 2.579 \times (-6.68) = \qty{-33.9}{kJ/mol}. $$
+$$ \Delta G = \Delta G'^\circ + RT \ln Q = -\qty{16.7}{} + \qty{2.579}{} \times (-\qty{6.68}{}) = \qty{-33.9}{kJ/mol}. $$
 
 *Check.* There is little product and much of what goes in. So the value in the cell must lie below the standard value, and it does. The step is far from rest. It will not run backwards.
 :::
@@ -76,7 +76,7 @@ Step 3 puts the second handle on carbon 1, with a second ATP. The arrows are tho
 Step 3 is fructose 6-phosphate + ATP → fructose 1,6-bisphosphate + ADP, with −14.2 kJ/mol. The red cell has 0.014 mmol/L of the first and 0.031 of the product. *What is the value in the cell?*
 
 *Solution.*
-$$ Q = \frac{0.031 \times 0.14}{0.014 \times 1.85} = 0.168, \qquad \Delta G = -14.2 + 2.579 \ln 0.168 = \qty{-18.8}{kJ/mol}. $$
+$$ Q = \frac{\qty{0.031}{} \times \qty{0.14}{}}{\qty{0.014}{} \times \qty{1.85}{}} = \qty{0.168}{}, \qquad \Delta G = -\qty{14.2}{} + \qty{2.579}{} \ln \qty{0.168}{} = \qty{-18.8}{kJ/mol}. $$
 
 *Check.* $\ln 0.168$ is $-1.79$, and $2.579 \times 1.79 = 4.6$. This step too goes far downhill, and it does not run back. After it the sugar has only one way to go, and in Chapter 13 you will see that a cell opens and closes the path just here.
 :::

@@ -99,7 +99,7 @@ NAMES = {-15: "1 fs", -12: "1 ps", -9: "1 ns", -6: "1 \\textmu s", -3: "1 ms", 0
 
 
 @figure("p9-02-fifteen-powers", size=(FULL, 3.4), aspect="auto", kind="graph",
-        alt="A line of time from one femtosecond to some seconds in powers of ten. Grey and orange dots on the left are steps without light: 40 femtoseconds for the spin of the ruthenium complex, 180 femtoseconds for beta-carotene from S2 to S1, and 5, 6 and 9 picoseconds for cooling and for beta-carotene from S1 to S0. After an empty gap come glows: 2.6 nanoseconds for EGFP, 19.3 for quinine, 650 for the ruthenium complex, and 2 seconds for an afterglow.")
+        alt="A line of time from one femtosecond to some seconds in powers of ten. Grey and orange dots on the left are steps without light: 40 femtoseconds for the spin of the ruthenium complex, 180 femtoseconds for beta-carotene from S2 to S1, and 5, 6 and 9 picoseconds for cooling and for beta-carotene from S1 to S0. After an empty gap come glows: 2.6 nanoseconds for EGFP, 19.2 for quinine, 650 for the ruthenium complex, and 2 seconds for an afterglow.")
 def fifteen(c):
     """P9, Chapter 2, fig:jab-fifteen. The sources stand in the text."""
     page(c, FULL, 3.4)
@@ -109,7 +109,7 @@ def fifteen(c):
     words(c, 0.2, y + 1.75, "one swing", pos="right", color=LIGHT)
     words(c, 0.2, y + 1.25, "of light", pos="right", color=LIGHT)
     for t, hue, h, lines in ((40e-15, SPIN, 5.1, ("40 fs: ruthenium", "complex turns a spin")), (180e-15, HEAT, 3.7, ("180 fs: $\\beta$-carotene,", "S$_2$ to S$_1$")), (5e-12, HEAT, 0, ()), (6e-12, HEAT, 2.0, ("5, 6, 9 ps:", "cooling, and", "S$_1$ to S$_0$")),
-                             (9e-12, HEAT, 0, ()), (2.6e-9, GLOW, 5.1, ("2.6 ns:", "EGFP")), (19.3e-9, GLOW, 3.4, ("19.3 ns:", "quinine")), (650e-9, SPIN, 2.0, ("650 ns: red light of", "the ruthenium complex")), (2.0, SPIN, 4.6, ("2 s: an afterglow", "from T$_1$"))):
+                             (9e-12, HEAT, 0, ()), (2.6e-9, GLOW, 5.1, ("2.6 ns:", "EGFP")), (19.2e-9, GLOW, 3.4, ("19.2 ns:", "quinine")), (650e-9, SPIN, 2.0, ("650 ns: red light of", "the ruthenium complex")), (2.0, SPIN, 4.6, ("2 s: an afterglow", "from T$_1$"))):
         x = at(math.log10(t))
         dot(c, x, y, color=hue, r=0.11)
         if not h:

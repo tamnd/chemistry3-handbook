@@ -50,7 +50,7 @@ Light with a *shorter* wavelength passes, and light with a *longer* one is throw
 *Back.* The two inputs 4 and 0.35 are our choice for this kind of oxide. A measured film of indium oxide with tin changes from clear to mirror at 1.26 µm [@polyanskiy2024]. So the size is right.
 :::
 
-Measurements on tin oxide with antimony show how sharp the change is. A film with $3.3 \times 10^{26}$ electrons in a cubic metre let 72 percent of the infrared between 1.4 and 2.5 µm pass. One with $1.0 \times 10^{27}$, which was somewhat thicker, let 1.3 percent pass. Of visible light the two let 78 and 65 percent through [@ramzan2026].
+Measurements on films of tin oxide show how sharp the change is. A film without any foreign atoms put in had $3.3 \times 10^{26}$ electrons in a cubic metre. It let 72 percent of the infrared between 1.4 and 2.5 µm pass. One with antimony had $1.0 \times 10^{27}$ and was somewhat thicker. It let 1.3 percent pass. Of visible light the two let 78 and 65 percent through [@ramzan2026].
 
 ::: figure fig:lum-edge {fig=m3-09-edge-of-the-mirror width=1 interactive=move-the-mirror-edge}
 A film of 150 nm on glass, computed with the model of @eq:lum-mirror-edge. What passes is drawn against the wavelength, for two numbers of electrons. The coloured band marks visible light.
