@@ -10,11 +10,11 @@ The first window is 10 cm wide and holds the spoon. The second is 1 cm wide and 
 
 At the fourth window something new begins. It is 0.1 mm wide, as wide as a sheet of paper is thick. On a cut that was polished and treated, a microscope shows a net of thin lines. Within one mesh of the net all is alike. The next window, 10 µm wide, shows a place where three meshes meet.
 
-::: figure fig:spo-nine-steps {fig=m3-02-nine-steps-into-a-spoon width=1}
+::: figure fig:spo-nine-steps {fig=m3-02-nine-steps-into-a-spoon interactive=spo-into-a-spoon width=1}
 Ten pictures of one spoon. The small square in each is the whole of the next one. Drawings and not photographs.
 :::
 
-Go on. The window of 1 µm lies inside one mesh and is nearly empty. Now and then there is a small round guest, a piece of another solid. At 100 nm one such guest fills a good part of the picture. At 10 nm you see rows of atoms at last, and with luck a line where the rows change their direction. At 1 nm you count some cells, and the last window holds one atom.
+Go on. The window of 1 µm lies inside one mesh and is nearly empty. Now and then there is a small round guest, a piece of another solid. At 100 nm one such guest fills a good part of the picture. At 10 nm you see rows of atoms at last, and with luck a line where the rows change their direction. At 1 nm you count some cells. The last window is 0.1 nm wide, and an atom of iron measures 0.25 nm. So this window lies inside one atom.
 
 Now look back at the ten pictures. The first three belong to the spoon, and the last two belong to the cell. The five in the middle belong to neither. No table of elements speaks of them, and no eye sees them. They have a name.
 

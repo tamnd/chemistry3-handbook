@@ -5,7 +5,7 @@ title: Summary
 Between a thing and its atoms lies a world of its own. It has grains, borders, pores and phases, and the job of a part is mostly decided there.
 
 ::: figure fig:spo-summary-scales {fig=m3-02-summary-scales width=1}
-Six scales from the part to the atom, each with its word, a length and an instrument that sees it.
+Six scales from the part to the cell of its atoms, each with its word, a length and an instrument that sees it.
 :::
 
 - *Microstructure* is all that lies between the unit cell and the shape of the part (@def:spo-microstructure).

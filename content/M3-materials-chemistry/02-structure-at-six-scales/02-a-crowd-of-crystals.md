@@ -8,7 +8,7 @@ What are the patches in the fourth window? Think of the day when the metal was l
 
 A liquid metal cools. At some places a few atoms find the pattern of the solid by chance, and the tiny crystal goes on growing. It does so at thousands of places at once, and none of them knows of the others. So each crystal has its own direction. One stands upright, the next one leans, a third lies on its side.
 
-::: figure fig:spo-many-starts {fig=m3-02-many-starts-one-solid width=1}
+::: figure fig:spo-many-starts {fig=m3-02-many-starts-one-solid interactive=spo-many-starts width=1}
 Crystals that grow from many starts. They grow until they touch. Where two of them meet, a border stays.
 :::
 

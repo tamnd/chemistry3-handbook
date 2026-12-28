@@ -24,12 +24,12 @@ def draw(c):
         return at(10**e, y)
     curve(c, put, exact, 0.0, 5.0, METAL, 2.2)
     curve(c, put, short, 0.2553, 5.0, CRACK, 1.4, dash="dashed")
-    for d, name, dx, dy in ((10, r"18\,\%", 0.65, 0.25), (1000, r"0.18\,\%", 0.75, 0.25), (50000, r"0.0036\,\%", 0.0, 0.6)):
+    for d, name, dx, dy in ((10, r"18\,\%", 0.8, 0.14), (1000, r"0.18\,\%", 0.75, 0.25), (50000, r"0.0036\,\%", 0.0, 0.6)):
         p = at(d, 300 * D / d)
         mark(c, *p)
         words(c, p[0] + dx, p[1] + dy, name)
     words(c, 2.55, 4.55, ["exact"], colour=METAL, pos="right")
     c.segment((2.95, 4.78), put(0.2, exact(0.2)), color=METAL, width=0.7)
-    words(c, 4.4, 5.85, r"short form $3\delta/d$", colour=CRACK, pos="right")
-    c.segment((4.4, 5.85), put(0.45, short(0.45)), color=CRACK, width=0.7)
+    words(c, 6.0, 5.82, r"short form $3\delta/d$", colour=CRACK, pos="right")
+    c.segment((6.0, 5.82), put(0.36, short(0.36)), color=CRACK, width=0.7)
     says(c, 13.35, 0.2, r"computed for cubes with a border of 0.6 nm")

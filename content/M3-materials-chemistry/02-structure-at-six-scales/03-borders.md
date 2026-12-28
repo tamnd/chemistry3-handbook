@@ -7,7 +7,7 @@ Two crystals meet. Their rows of atoms run in different directions, and somewher
 ## Atoms that fit neither side {#sec:spo-fit-neither}
 
 ::: figure fig:spo-border-with-atoms {fig=m3-02-border-with-atoms width=1}
-Two crystals that lean against each other. The marked atoms touch both sides and have the right number of neighbours on neither. A flat model of balls.
+Two crystals that lean against each other. The marked atoms do not have six neighbours of their own pattern. A flat model of balls.
 :::
 
 The atoms at the border touch those on the left and those on the right. But they sit at the right distance from only some of them. Here the balls lie a little too close, there a small room stays open. It is not empty, and it is not a crack. Atoms attract each other across it, and the two grains hold together.

@@ -38,7 +38,7 @@ def round_(x, y, r, n=72):
 
 
 # the place of the next window in each window, as its lower left corner in parts of the width
-NEXT = ((0.0, 0.45), (0.6, 0.42), (0.62, 0.30), (0.42, 0.45), (0.62, 0.66), (0.44, 0.40), (0.37, 0.767), (0.15, 0.55), (0.3115, 0.5485))
+NEXT = ((0.0, 0.45), (0.6, 0.42), (0.62, 0.30), (0.613, 0.309), (0.8, 0.52), (0.44, 0.40), (0.37, 0.767), (0.15, 0.55), (0.3115, 0.5985))
 
 
 def window(c, k, x0, y0, s, small=True):
@@ -94,12 +94,10 @@ def window(c, k, x0, y0, s, small=True):
         for i, p in enumerate(cells(starts(24, 1.0, 1.0, seed=8), 1.0, 1.0)):
             put(p, SHADES[i % 7], BORDER, 0.7)
     elif k == 4:
-        m = (0.42, 0.44)
-        ends = [(-0.3, 0.1), (0.62, -0.6), (0.5, 1.8)]
-        put([m, ends[0], (-1, -1), ends[1]], SHADES[0], BORDER, 1.0)
-        put([m, ends[1], (2, -1), (2, 2), ends[2]], SHADES[2], BORDER, 1.0)
-        put([m, ends[2], (-1, 2), ends[0]], SHADES[3], BORDER, 1.0)
-        for x, y, r in ((0.8, 0.3, 0.015), (0.2, 0.7, 0.015), (0.68, 0.71, 0.0075), (0.15, 0.12, 0.012)):
+        u, v = NEXT[3]
+        for i, p in enumerate(cells(starts(24, 1.0, 1.0, seed=8), 1.0, 1.0)):
+            put([(10 * (x - u), 10 * (y - v)) for x, y in p], SHADES[i % 7], BORDER, 1.0)
+        for x, y, r in ((0.8, 0.3, 0.012), (0.2, 0.75, 0.015), (0.855, 0.565, 0.0075), (0.15, 0.2, 0.012)):
             put(round_(x, y, r, 20), CEMENT, CERAMIC, 0.5)
     elif k == 5:
         put(square, SHADES[2])
@@ -123,7 +121,7 @@ def window(c, k, x0, y0, s, small=True):
         for deep in (1, 0):
             for i in range(-1, 5):
                 for j in range(-1, 5):
-                    x, y = 0.0745 + 0.287 * (i + deep / 2), 0.0245 + 0.287 * (j + deep / 2)
+                    x, y = 0.0745 + 0.287 * (i + deep / 2), 0.0745 + 0.287 * (j + deep / 2)
                     p = boxed(round_(x, y, 0.124, 40))
                     if len(p) > 2:
                         put(p, "#E1E4E9" if deep else "#AEB6C1", GREY, 0.6)

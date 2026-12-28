@@ -38,7 +38,7 @@ You need no microscope for this. You need a balance, a ruler and the density of 
 :::
 
 ::: figure fig:spo-density-to-pores {fig=m3-02-density-to-pores width=0.9}
-Porosity against density for alumina. It is a straight line from the full solid to nothing. The dot is the plate of the example.
+Porosity against density for alumina. It is a straight line from the full solid to nothing. The ring is the plate of the example.
 :::
 
 ::: example ex:spo-two-weighings (A tile before and after a bath)

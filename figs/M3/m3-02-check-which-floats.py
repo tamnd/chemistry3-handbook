@@ -9,7 +9,7 @@ from chb.figlib import FULL, figure, tint
 H = 1.9
 
 
-@figure("m3-02-check-which-floats", size=(FULL, H), kind="table",
+@figure("m3-02-check-which-floats", size=(FULL, H), kind="drawing",
         alt="A table with three drawn stones. P has 60 grams and 100 cubic centimetres. Q has 120 grams and 100 cubic centimetres. R has 300 grams and 120 cubic centimetres.")
 def draw(c):
     page(c, FULL, H)

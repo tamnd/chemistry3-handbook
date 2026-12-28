@@ -6,7 +6,7 @@ title: Structure at Six Scales
 A spoon and ten windows. Each window is ten times as narrow as the one before it. What is behind the closed ones?
 :::
 
-A steel spoon lies on the table. It is about 10 cm long. You know what it is made of: atoms, and one of them is about 0.1 nm wide. From the spoon to the atom are nine steps of ten. So you know the first picture and you know the last one. What would you see at the steps between?
+A steel spoon lies on the table. It is about 10 cm long. You know what it is made of: atoms, and each is a few tenths of a nanometre wide. Nine steps of ten lead from the spoon down to 0.1 nm. So you know the first picture and you know the last one. What would you see at the steps between?
 
 Most people say: at first a spoon, then a smooth grey wall, and the wall goes on and on until the atoms appear. It is a good guess, and it is wrong. Somewhere near a hundredth of a millimetre the grey wall falls into patches with sharp edges. Each patch is a crystal. The spoon is a crowd of many millions of them, pressed together without a gap, and no two neighbours point in the same direction.
 

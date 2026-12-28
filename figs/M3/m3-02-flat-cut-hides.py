@@ -17,7 +17,7 @@ def draw(c):
     page(c, FULL, H)
     R, Y = 0.72, 4.45
     words(c, 0.1, 5.75, "from the side", pos="right", colour="mutedtext")
-    words(c, 0.1, 2.75, "the cut from above", pos="right", colour="mutedtext")
+    words(c, 0.1, 0.62, "the cut from above", pos="right", colour="mutedtext")
     for k, h in enumerate((0.0, 0.42, -0.62, 0.68, -0.3, 0.95, 0.55)):
         x = 1.5 + 1.78 * k
         c.circle((x, Y + h), R, fill=tint(CERAMIC, 0.75), color=CERAMIC, width=1.1)

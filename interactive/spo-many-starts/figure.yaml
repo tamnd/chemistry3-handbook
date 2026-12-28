@@ -1,0 +1,52 @@
+# M3, chapter 2. A flat model: all crystals begin at one time and grow equally fast in all directions, 0.03 of the edge in each step of time, until a
+# neighbour is in the way. The width is the root of the mean area. The still picture is figs/M3/m3-02-many-starts-one-solid.py.
+inputs:
+  - key: starts
+    label: {en: "Number of starts", vi: "Số mầm"}
+    min: 4
+    max: 30
+    step: 1
+    start: 12
+  - key: time
+    label: {en: "Time, in steps", vi: "Thời gian, tính theo bước"}
+    min: 0
+    max: 20
+    step: 1
+    start: 4
+readout:
+  - key: solid
+    label: {en: "Share that is solid", vi: "Phần đã đông đặc"}
+    unit: "%"
+    digits: 0
+  - key: width
+    label: {en: "Mean width of a grain in the end", vi: "Bề rộng trung bình của một hạt khi đã đông hết"}
+    unit: "µm"
+    digits: 0
+say:
+  apart:
+    en: "Each crystal grows by itself. None of them knows the direction of the others."
+    vi: "Mỗi tinh thể lớn lên một mình. Không tinh thể nào biết hướng của tinh thể khác."
+  touch:
+    en: "Neighbours touch. Neither gives way, so a border stays where they meet."
+    vi: "Các tinh thể gần nhau đã chạm nhau. Không bên nào nhường, nên chỗ gặp nhau để lại một biên hạt."
+  solid:
+    en: "No liquid is left. Each start has become one grain, and its neighbours gave it its shape."
+    vi: "Không còn chất lỏng. Mỗi mầm đã thành một hạt, và hình dạng của hạt là do các hạt bên cạnh để lại."
+# A second calculation: the same areas from the Python program of figs/M3/_micro.py.
+checks:
+  - in: {starts: 12, time: 0}
+    out: {solid: 0, width: 288.675135, say: apart}
+  - in: {starts: 12, time: 4}
+    out: {solid: 50.8509712, width: 288.675135, say: touch}
+  - in: {starts: 12, time: 8}
+    out: {solid: 96.0575125, width: 288.675135, say: touch}
+  - in: {starts: 4, time: 8}
+    out: {solid: 63.0660073, width: 500, say: touch}
+  - in: {starts: 4, time: 20}
+    out: {solid: 100, width: 500, say: solid}
+  - in: {starts: 30, time: 4}
+    out: {solid: 86.0227851, width: 182.574186, say: touch}
+  - in: {starts: 30, time: 8}
+    out: {solid: 100, width: 182.574186, say: solid}
+  - in: {starts: 20, time: 20}
+    out: {solid: 100, width: 223.606798, say: solid}

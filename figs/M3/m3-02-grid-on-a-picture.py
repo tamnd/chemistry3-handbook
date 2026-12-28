@@ -17,9 +17,9 @@ H = 3.05
 def draw(c):
     page(c, FULL, H)
     S = 6.6
-    seeds = starts(45, 10, 10, 36)
+    seeds = starts(45, 10, 10, 1192)
     polys = cells(seeds, 10, 10)
-    order, rng, dark, full = list(range(45)), random.Random(36), set(), 0
+    order, rng, dark, full = list(range(45)), random.Random(1192), set(), 0
     rng.shuffle(order)
     for i in order:
         if full + area(polys[i]) < 28.6:

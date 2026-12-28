@@ -7,7 +7,7 @@ title: Answers
 ::: answer chk:nine-steps-into-a-spoon
 1. The arrow at 70 µm is the hair, the one at 20 µm is the grain, and the one at 0.29 nm is the cell. Hair and grain are neighbours on this line, and the cell is five steps away.
 2. The border and the hole. The bowl and the scratch belong to the form of the part. The edge of the cell is the lower end of the story and belongs to the crystal.
-3. The glass of the lens is not the limit. The light is. Its waves are a thousand times as long as an atom is wide.
+3. The glass of the lens is not the limit. The light is. Its waves are more than two thousand times as long as an atom is wide.
 :::
 
 ::: answer chk:a-crowd-of-crystals
@@ -42,12 +42,20 @@ title: Answers
 
 ## First steps
 
+::: answer exr:spo-grains-in-a-coin
+*(a)* About sixty million. *(b)* 80. *(c)* 0.075 m², more than a hundred times the two faces.
+:::
+
 ::: solution exr:spo-grains-in-a-coin
 *(a)* The coin has $\pi\,(\qty{10}{mm})^2\times\qty{1.6}{mm} = \qty{503}{mm^3}$. One grain has $(\qty{0.020}{mm})^3 = \qty{8e-6}{mm^3}$. So there are $6.3\times10^7$ grains, sixty million.
 
 *(b)* $1.6/0.020 = 80$ grains.
 
 *(c)* $3V/d = 3\times503/0.020 = \qty{75000}{mm^2} = \qty{0.075}{m^2}$. The two faces together have 6.3 cm², or 0.00063 m². The borders have more than a hundred times as much. It is a sheet of paper and a bit more, hidden in a coin.
+:::
+
+::: answer exr:spo-a-dry-and-a-wet-brick
+*(a)* 0.37. *(b)* Open 0.20, closed 0.17 of the volume. *(c)* Open pores that are nearly full of water.
 :::
 
 ::: solution exr:spo-a-dry-and-a-wet-brick
@@ -58,12 +66,20 @@ title: Answers
 *(c)* Open pores that are full of water. The ice needs 9 percent more room and presses on the walls. A pore that is less than about nine tenths full has this room, for $1/1.09 = 0.92$. Closed pores are dry and do no harm.
 :::
 
+::: answer exr:spo-ten-lengths
+*(a)* Spoon, fingernail, table salt, paper, grain in steel, red light, plate of cementite, sugar, border, cell. *(c)* The grain in steel, the border and the plate. *(d)* Between the plate and the molecule of sugar.
+:::
+
 ::: solution exr:spo-ten-lengths
 *(a) and (b)* Spoon 10 cm; fingernail 1 cm; grain of table salt 0.3 mm; sheet of paper 0.1 mm; grain in steel some 0.02 to 0.05 mm; red light 0.65 µm; plate of cementite about 0.1 µm; molecule of sugar 1 nm; border 0.6 nm; edge of the cell 0.29 nm.
 
 *(c)* The grain in steel, the border and the plate of cementite. The grain of table salt is a thing by itself.
 
 *(d)* Between the plate and the molecule. Two steps of ten lie there. In a real solid this room is not always empty: small guests of 10 nm are found in many strong alloys.
+:::
+
+::: answer exr:spo-atoms-along-a-grain
+*(a)* $7.0\times10^4$. *(b)* $6.8\times10^{14}$. *(c)* 63 nanograms. *(d)* A speck at best.
 :::
 
 ::: solution exr:spo-atoms-along-a-grain
@@ -78,6 +94,10 @@ title: Answers
 
 ## A little further
 
+::: answer exr:spo-half-the-width
+*(b)* Eight times the grains, twice the area, eight times the starts. *(c)* Half a percent. *(d)* 0.30 J and 300 J. The solid with the small grains.
+:::
+
 ::: solution exr:spo-half-the-width
 *(a)* There are $(L/d)^3$ cubes with six faces of the area $d^2$. Each face inside belongs to two cubes. So the area is $\tfrac12\times6d^2\times(L/d)^3 = 3L^3/d$.
 
@@ -86,6 +106,10 @@ title: Answers
 *(c)* The faces on the outside have the area $6L^2$, and we have counted half of them, $3L^2$, as borders. Compared with $3L^3/d$ this is $d/L$. For 50 µm in 1 cm it is half a percent.
 
 *(d)* At 50 µm there are 0.30 m² and 0.30 J. At 50 nm there is a thousand times as much, 300 m² and 300 J. The second solid gains much more when its grains grow. So it is the one that changes in the warmth, and small grains are hard to keep.
+:::
+
+::: answer exr:spo-three-counts-of-a-steel
+*(a)* $74\pm3$ percent. *(b)* Up to 9 percent away is no surprise. *(c)* 0.62 percent.
 :::
 
 ::: solution exr:spo-three-counts-of-a-steel
@@ -98,6 +122,10 @@ title: Answers
 *(d)* The picture shows only 54 µm, and it is one place of a gear. Its surface can have more carbon than its inside. The fields are long and lean to one side, so this cut is not the same as others. And the treatment of the cut can make bright edges broader than they are.
 :::
 
+::: answer exr:spo-sponge-brick-filter
+*(a)* Wide open pores; small closed pores; open pores below 0.2 mm; none, or closed ones. *(b)* The sponge and the filter fail when their pores close, the cup when its pores open.
+:::
+
 ::: solution exr:spo-sponge-brick-filter
 *(a)* (1) Open pores, from a tenth of a millimetre to some millimetres, to take up water and to give it back. (2) Pores that keep heat, best closed ones, small enough that air does not move in them. (3) Open pores, narrower than the sand, so below 0.2 mm. (4) None, or closed ones only.
 
@@ -106,6 +134,10 @@ title: Answers
 *(c)* Are they open or closed? How large a load does the brick carry with them? A third good one is: what happens in frost?
 
 *(d)* It holds the water well and gives it back badly, and it fills slowly. Narrow pores hold water strongly. And crumbs do not go in.
+:::
+
+::: answer exr:spo-two-tiles
+Water runs more easily through P, 16 times as much of it. Q has 16 tubes for each one of P, and four times as much wall. For the job take Q.
 :::
 
 ::: solution exr:spo-two-tiles
@@ -120,6 +152,10 @@ title: Answers
 *The job.* Q. The grains of 0.2 mm run straight through P. You pay with a flow that is 16 times as small, or you take a tile that is 16 times as large. Equal porosity, and two different jobs.
 :::
 
+::: answer exr:spo-size-from-a-line
+*(a)* 42 µm. *(b)* 47 mm² in each cubic millimetre. *(c)* 64 µm, and 3900 grains. *(d)* The grains look too wide.
+:::
+
 ::: solution exr:spo-size-from-a-line
 *(a)* The mean number of cuts is 11.8, so $\ell = 500/11.8 = 42$ µm.
 
@@ -128,6 +164,10 @@ title: Answers
 *(c)* $d = 3/S = \qty{0.064}{mm}$, or 64 µm. One cubic millimetre has $(1/0.0636)^3 = 3900$ of them.
 
 *(d)* Lines along the grains meet few borders. So $\ell$ is too long, $S$ too small, and the grains look too wide. The formula wants lines in all directions, in the picture and out of its plane. At least draw them in three directions of one cut, and take a second cut.
+:::
+
+::: answer exr:spo-pure-crystal
+*(a)* The steel is made of crystals, and it is not one crystal. *(b)* $1.5\times10^9$. *(c)* No. The empty room between the walls does it.
 :::
 
 ::: solution exr:spo-pure-crystal
@@ -142,6 +182,10 @@ title: Answers
 
 ## A long evening
 
+::: answer exr:spo-where-the-rule-fails
+*(a)* $-3u^2$. *(b)* Below 6.4 nm. *(c)* The share is the same for the ball.
+:::
+
 ::: hint exr:spo-where-the-rule-fails
 Write $u = \delta/d$ and multiply out.
 :::
@@ -154,6 +198,10 @@ Write $u = \delta/d$ and multiply out.
 *(c)* The inner ball has the share $(1-u)^3$, the same as for the cube. Balls do not fill the room, but the share of the shell is the same.
 
 *(d)* A border of the area $A$ and the width $\delta$ has the volume $A\delta$. In one unit of volume this is $S\delta$, whatever the form, as long as the layers do not overlap. For cubes $S = 3/d$, and the rule comes back. At corners and edges layers do overlap. That is what the term $-3u^2$ repairs.
+:::
+
+::: answer exr:spo-one-atom-in-ten
+17.4 nm from the exact form, 18 nm from the short one.
 :::
 
 ::: hint exr:spo-one-atom-in-ten
@@ -172,6 +220,10 @@ $(1-\delta/d)^3 = 0.9$.
 *In a warm place.* One gram has 0.127 cm³. Its borders have $3V/d = 22$ m². Each square metre costs energy, so the grains will grow as soon as atoms can move from one to the next.
 :::
 
+::: answer exr:spo-a-ball-is-cut
+*(b)* $0.785R$. *(c)* 44 percent and 13 percent. *(d)* 12 µm. *(e)* The large balls.
+:::
+
 ::: hint exr:spo-a-ball-is-cut
 What is the curve $r^2+h^2 = R^2$?
 :::
@@ -188,6 +240,10 @@ What is the curve $r^2+h^2 = R^2$?
 *(e)* The large ones. A plane hits a ball when it passes within $R$ of its middle. So a ball of twice the radius is hit twice as often. The count of circles shows too many large balls, and at the same time some of their circles are small and look like small balls.
 :::
 
+::: answer exr:spo-points-for-one-percent
+*(a)* 2100, and at most 2500. *(b)* 70 minutes. *(c)* 3 percent. *(d)* Few points on many pictures.
+:::
+
 ::: hint exr:spo-points-for-one-percent
 Solve @eq:spo-count-error for $n$.
 :::
@@ -202,6 +258,10 @@ Solve @eq:spo-count-error for $n$.
 *(d)* Few points on many pictures. One hour has 1800 points of two seconds. With 100 points on each of 18 pictures you see 3600 grains. The points give 1.1 percent and the grains 0.8 percent. Both together are about 1.3 percent, and the way from picture to picture costs some time as well. But the scatter from picture to picture shows you at once whether the piece is the same everywhere.
 
 *(e)* "31", and even this only for this picture. The program must decide from which grey on a point is dark. Move this border a little, and the number moves by some percent. On @fig:spo-pearlite our own program gave 71 to 77 percent, and only this border had been moved.
+:::
+
+::: answer exr:spo-too-dense
+*(a)* Nothing is fuller than full. *(c)* 4.20 g/cm³. *(d)* $3.2\pm0.5$ percent. *(e)* No. One number cannot tell two things.
 :::
 
 ::: hint exr:spo-too-dense

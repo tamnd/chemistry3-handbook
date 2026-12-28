@@ -32,5 +32,6 @@ def draw(c):
             c.segment((x0 + a[0] - 0.03, a[1]), (x0 + b[0] + 0.03, b[1]), color=WATER if wet else "#FFFFFF", width=2.4, layer=MAIN)
         c.segment((x0 + 5.7, 2.12), (x0 + 5.7, 2.53), color=WATER if wet else "#FFFFFF", width=2.4, layer=MAIN)
         words(c, x0 + 2.85, 5.1, name)
-    words(c, 6.7, 3.0, ["open"], colour="mutedtext")
+    words(c, 2.45, 4.35, "open")
+    words(c, 3.75, 3.35, "closed")
     says(c, 13.35, 0.35, "drawn, white is empty and blue is water")

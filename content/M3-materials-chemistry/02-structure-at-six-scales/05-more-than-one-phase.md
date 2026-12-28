@@ -17,7 +17,7 @@ You know the word for one kind of matter with one structure. It is a *phase* (@d
 - A *grain* is a piece: one crystal with one direction.
 - A *phase* is a kind: all matter with the same structure and the same composition, wherever it lies.
 
-::: figure fig:spo-grain-or-phase {fig=m3-02-grain-or-phase width=1}
+::: figure fig:spo-grain-or-phase {fig=m3-02-grain-or-phase interactive=spo-grain-or-phase width=1}
 One solid, coloured in two ways. On the left each direction has its own shade, and you count grains. On the right each kind has its own colour, and you count phases.
 :::
 

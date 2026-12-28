@@ -32,7 +32,8 @@ def draw(c):
                 put(round_(x, y, 0.39, 40), tint(CERAMIC, 0.62))
             for x in (0.75, 1.55, 2.35):
                 c.path([(x0 + x, y0 + S + 0.45), (x0 + x, y0 + S + 0.05)], arrow="->", color=PULL, width=1.6, layer=LABEL)
-                c.path([(x0 + x, y0 - 0.02), (x0 + x, y0 - 0.4)], arrow="->", color=PULL, width=1.6, layer=LABEL)
+                if x != 1.55:
+                    c.path([(x0 + x, y0 - 0.02), (x0 + x, y0 - 0.4)], arrow="->", color=PULL, width=1.6, layer=LABEL)
         elif k == 1:
             put([(0, 0), (S, 0), (S, S), (0, S)], tint(CERAMIC, 0.4))
             rng = random.Random(3)
