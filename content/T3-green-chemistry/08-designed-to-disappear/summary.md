@@ -11,8 +11,8 @@ Molecule, place and clock. A sentence about the end of a substance needs all thr
 - *A tail decided.* The same atoms, once with branches and once straight: one made rivers foam, the other one is eaten (@sec:dgr-why-a-branch).
 - *A weak place by design.* It holds in use and opens where the substance ends up (@def:dgr-design-for-degradation).
 - *28 days.* The common test counts the breath of microbes. The mark is 60 percent of the oxygen (@def:dgr-ready-biodegradability).
-- *A fail is no "never", and a pass is no "everywhere"* (@sec:dgr-fail, @sec:dgr-pass).
-- *Stuck, thinned, changed, gone.* Only a balance of the carbon tells them apart (@eq:dgr-carbon-balance).
+- *A fail is no "never", and a pass is no "everywhere"* (@sec:dgr-fail).
+- *Stuck, thinned, changed, gone.* Only the balance of the carbon in @eq:dgr-carbon-balance tells them apart.
 - *Half a number.* A half-life needs its place and its temperature (@rem:dgr-place-belongs-to-it).
 - *A steady input makes a store.* It is 1.44 times the input times the half-life (@thm:dgr-store-at-the-end).
 - *Signs help a little.* Our rule is right in 79 of 100 cases, and "never" in 66 (@ex:dgr-rule-on-trial).

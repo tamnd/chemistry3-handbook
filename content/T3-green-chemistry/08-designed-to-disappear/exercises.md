@@ -118,7 +118,7 @@ Prove @thm:dgr-store-at-the-end.
 - *(c)* Show that the distance $D = S_\infty - S$ obeys $\Delta D = -k D\, \Delta t$. What does this say about the time in which $D$ halves?
 - *(d)* Write $S(t)$ for an empty start, and show that after $n$ half-lives the share $1 - (1/2)^n$ is reached.
 - *(e)* The lake is not empty at the start. It holds twice the final store. What does the curve look like?
-- *(f)* Chapter 1 has $S = a/k$ with a leak of 3 percent a year (@eq:www-store). Which half-life is this?
+- *(f)* In Chapter 1, @eq:www-store has $S = a/k$ with a leak of 3 percent a year. Which half-life is this?
 :::
 
 ::: exercise exr:dgr-parent-and-daughter {level=3 kind=derivation}

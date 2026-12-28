@@ -34,13 +34,13 @@ A group in Milan collected the results of such tests from a Japanese institute a
 
 First the whole: 356 of 1055 were ready. That is 34 percent. So the common answer is *no*.
 
-| Sign in the formula | How many have it | Ready with it | Ready without it |
-| -------------------------------- | ---: | ---: | ---: |
-| a halogen atom | 232 | 6.0 percent | 41.6 percent |
-| a carbon with four carbon neighbours | 149 | 6.7 percent | 38.2 percent |
-| a nitro group on a ring | 63 | 3.2 percent | 35.7 percent |
-| an ester on a benzene ring | 30 | 73.3 percent | 32.6 percent |
-| no ring at all | 357 | 54.1 percent | 23.4 percent |
+| Sign in the formula | How many have it | Percent ready with it | Percent ready without it |
+| ------------------------------------ | ---------: | ---------------: | -----------------: |
+| a halogen atom | 232 | 6.0 | 41.6 |
+| a carbon with four carbon neighbours | 149 | 6.7 | 38.2 |
+| a nitro group on a ring | 63 | 3.2 | 35.7 |
+| an ester on a benzene ring | 30 | 73.3 | 32.6 |
+| no ring at all | 357 | 54.1 | 23.4 |
 
 ::: figure fig:dgr-with-and-without {fig=t3-08-with-and-without width=1}
 The table as bars. The line in the middle is the share of all 1055. A sign is worth something when its two bars lie far apart.

@@ -84,7 +84,7 @@ After 30 days nearly nothing of the parent in @fig:dgr-daughter is left, and nin
 
 Up to here we put something in once. A town washes every day. What happens then?
 
-Think of a tub with a hole. Each day the same amount runs in. The more is in the tub, the more runs out. At last as much runs out as in, and the level stands. Chapter 1 did this sum in steps of a year (@eq:www-store), and E2 said in words what follows for a substance that stays (@sec:pop-goes-on). With a half-life it becomes one short formula.
+Think of a tub with a hole. Each day the same amount runs in. The more is in the tub, the more runs out. At last as much runs out as in, and the level stands. Chapter 1 did this sum in steps of a year, in @eq:www-store, and E2 said in words what follows for a substance that stays (@sec:pop-goes-on). With a half-life it becomes one short formula.
 
 ::: theorem thm:dgr-store-at-the-end (The store in the end) {lean="none: a balance of one box; the limit is a short calculation"}
 A substance goes into a place at the steady rate $a$, and in this place it has the half-life $t_{1/2}$. Then the store rises to
