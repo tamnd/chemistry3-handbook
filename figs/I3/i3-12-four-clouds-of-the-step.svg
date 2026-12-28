@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-12-four-clouds-of-the-step from figs/I3/i3-12-clouds.py, function four; fig:zng-four-clouds -->
-<metadata id="m3-figure">{"name": "i3-12-four-clouds-of-the-step", "source": "figs/I3/i3-12-clouds.py", "function": "four", "labels": ["fig:zng-four-clouds"], "sha256": "77ba492d2fa90f1abe88f1429faa7cc4c49c9f004357e88b323780df5a8941b6", "kind": "orbital", "alt": "Three stations. First: at the zirconium a full cloud toward the chain and an empty cloud toward the ethene, at the ethene a full cloud between its carbon atoms and an empty one toward the chain. Second: two pairs are on their way in a ring of four. Third: the chain is longer, and the empty cloud is on the other side of the metal."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-four-clouds-of-the-step", "source": "figs/I3/i3-12-clouds.py", "function": "four", "labels": ["fig:zng-four-clouds"], "sha256": "32dcdc2843a000f1af7d57f08db70bfdd7ffaf698822d7fb81c4754c1cd1e6e2", "kind": "orbital", "alt": "Three stations. First: at the zirconium a full cloud toward the chain and an empty cloud toward the ethene, at the ethene a full cloud between its carbon atoms and an empty one toward the chain. Second: two pairs are on their way in a ring of four. Third: the chain is longer, and the empty cloud is on the other side of the metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

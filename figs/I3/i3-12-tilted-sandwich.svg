@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.03pt" height="190.87pt" viewBox="0 0 373.03 190.87">
 <!-- figure i3-12-tilted-sandwich from figs/I3/i3-12-rings.py, function tilted; fig:zng-tilted -->
-<metadata id="m3-figure">{"name": "i3-12-tilted-sandwich", "source": "figs/I3/i3-12-rings.py", "function": "tilted", "labels": ["fig:zng-tilted"], "sha256": "f238ce0fd31a9410cd6dc0305a4599461c22add212d90b2c9e42e48062f7ac98", "kind": "crystal", "alt": "Zirconocene dichloride. Left from the side: two rings of five carbon atoms lean apart like an open book, with 129.5 degrees between the lines to their middles, and the two chlorine atoms, one behind the other, stand in the opening. Right from the front: the rings above and below, chlorine left and right with 97 degrees between them."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-tilted-sandwich", "source": "figs/I3/i3-12-rings.py", "function": "tilted", "labels": ["fig:zng-tilted"], "sha256": "f6b7927c16c4bae390bb347f2484b9ff519ea5b749c87545d302b96b15ad69fc", "kind": "crystal", "alt": "Zirconocene dichloride. Left from the side: two rings of five carbon atoms lean apart like an open book, with 129.5 degrees between the lines to their middles, and the two chlorine atoms, one behind the other, stand in the opening. Right from the front: the rings above and below, chlorine left and right with 97 degrees between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.3pt" height="90.07pt" viewBox="0 0 313.3 90.07">
 <!-- figure i3-12-answer-unknown-plastic from figs/I3/i3-12-errors.py, function answer; fig:zng-unknown-answer -->
-<metadata id="m3-figure">{"name": "i3-12-answer-unknown-plastic", "source": "figs/I3/i3-12-errors.py", "function": "answer", "labels": ["fig:zng-unknown-answer"], "sha256": "c78160fbabfae225bda85fcfab6f331f1964107458b6cd4a3743cce9bec1ffef", "kind": "drawing", "alt": "Eight units. The fourth points down, all others up. The letters are m m r r m m m."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-answer-unknown-plastic", "source": "figs/I3/i3-12-errors.py", "function": "answer", "labels": ["fig:zng-unknown-answer"], "sha256": "6cb1449e713da7367a7c445e04c0aa1dd0d4521cefd4b045719be1d739f0c8d2", "kind": "drawing", "alt": "Eight units. The fourth points down, all others up. The letters are m m r r m m m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
