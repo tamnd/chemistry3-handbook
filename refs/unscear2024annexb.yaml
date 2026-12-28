@@ -1,0 +1,12 @@
+key: unscear2024annexb
+type: web
+title: "UNSCEAR 2024 Report, Annex B: Evaluation of public exposure to ionizing radiation"
+publisher: "United Nations"
+year: 2025
+url: https://www.unscear.org/unscear/uploads/documents/publications/UNSCEAR_2024_Annex-B.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in parts: paragraphs 239 and 284 and Table 15. All rights reserved: single numbers are cited."
+uses:
+  P10/13: "The natural dose of one year on the ladder of doses."
+  P10/06: "The mean dose from natural sources, its parts and its range, why the number rose, and that the body holds its potassium at a level."

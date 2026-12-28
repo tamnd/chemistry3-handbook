@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.1pt" height="183.87pt" viewBox="0 0 375.1 183.87">
-<!-- figure p10-13-check-why-does-it-shine from figs/P10/p10-13-sugar.py, function why_shine; no label -->
-<metadata id="m3-figure">{"name": "p10-13-check-why-does-it-shine", "source": "figs/P10/p10-13-sugar.py", "function": "why_shine", "labels": [], "sha256": "0d034cfd45378b62b011832e4007c5394e3e8c3a0720e4855fbccecd12ef4291", "kind": "drawing", "alt": "Three cards with invented cases. P: the whole brain is bright, and the person feels well. Q: both calves are bright, and the person ran for the bus. R: a spot in the lung is bright, and the person has had a fever for a week."}</metadata>
+<!-- figure p10-13-check-why-does-it-shine from figs/P10/p10-13-sugar.py, function why_shine; fig:pet-why-does-it-shine -->
+<metadata id="m3-figure">{"name": "p10-13-check-why-does-it-shine", "source": "figs/P10/p10-13-sugar.py", "function": "why_shine", "labels": ["fig:pet-why-does-it-shine"], "sha256": "499ff93689de3187bb6e02e984c6a4a1b94e5e64c6d79c17d1dfd953d951b111", "kind": "drawing", "alt": "Three cards with invented cases. P: the whole brain is bright, and the person feels well. Q: both calves are bright, and the person ran for the bus. R: a spot in the lung is bright, and the person has had a fever for a week."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
