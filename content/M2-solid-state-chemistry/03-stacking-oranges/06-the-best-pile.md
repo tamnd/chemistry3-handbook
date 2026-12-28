@@ -65,7 +65,7 @@ One more surprise. Press the balls flat, to the shape of chocolate sweets with a
 The opposite is true. Such sweets fill 68 to 71 percent, with no order at all, and other egg-like bodies come near 74 [@donev2004]. Why? A ball that turns stays where it is, and nothing is gained. A flat body can turn and slip into a gap. So it needs more neighbours before it is stuck: about 10 in place of 6 (@fig:ccp-sweets-fill-better).
 
 ::: figure fig:ccp-sweets-fill-better {fig=m2-03-sweets-fill-better width=1}
-Balls and flattened balls after shaking, as cuts drawn by us. The shares and the numbers of neighbours that touch are from the abstract of a paper of 2004 [@donev2004].
+Cuts through two piles that we simulated, of balls and of flattened balls. The shares and the numbers of neighbours that touch are from the abstract of a paper of 2004 [@donev2004].
 :::
 
 Now sort what this section gave you into three boxes. *Proved*: no pile of equal balls is fuller than 0.7405. *Measured*: poured and shaken balls stop at 0.6 to 0.64. *Not sharply defined*: the "random close packing". A sentence in a book can sound the same in all three cases.

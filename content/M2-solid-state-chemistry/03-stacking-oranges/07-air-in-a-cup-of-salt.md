@@ -12,7 +12,7 @@ The idea needs two numbers that you know. One millilitre of water weighs 1 g, so
 One cup and one mark: with water, with salt that was poured, and with salt that was tapped and filled up. The formula below turns three masses into a share.
 :::
 
-::: lab lab:ccp-air-in-a-cup-of-salt (Air in a cup of salt) {kind=home kit=kitchen,measuring adult=true materials="salt 125 g, water 80 mL, plastic-cup 1 piece, pocket-scale 1 piece, cloth 1 piece, safety-glasses 2 pieces"}
+::: lab lab:ccp-air-in-a-cup-of-salt (Air in a cup of salt) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="salt 125 g, water 80 mL, plastic-cup 1 piece, pocket-scale 1 piece, cloth 1 piece, safety-glasses 2 pieces"}
 
 Half an hour is enough. An adult is there the whole time. You need a light, clear plastic cup that holds about 150 mL, a scale that shows 0.1 g and carries 200 g, a pen for the mark, a dry cloth and a spoon of plastic.
 
