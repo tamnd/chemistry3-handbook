@@ -33,16 +33,28 @@ $$ E_\infty = \frac{(X+1)^3E_{X+1} - X^3E_X}{(X+1)^3 - X^3}. $$ {#eq:bas-two-run
 *Test.* If both rungs have the same energy $E$, the formula gives $E$. If $X$ is 3, it gives $(64E_4 - 27E_3)/37$, and the two factors have the difference one, as they must.
 :::
 
-::: example ex:bas-limit (Three rungs and one end)
-The correlation energy of a molecule is −0.2010 on the rung 2, −0.2580 on the rung 3 and −0.2760 on the rung 4, all in $E_\mathrm{h}$. The numbers are invented.
+::: figure fig:bas-two-rungs {fig=q2-03-two-rungs-one-limit width=1}
+What MP2 adds to the energy of water, against $1/X^3$, on two ladders. The end of a ladder is at the left edge, where $1/X^3$ is zero. Each line goes through the rungs 3 and 4, and its square is the estimate. The rung 2 is no part of the line, and it lies beside it. From the energies in a table of others [@cccbdbenergy2022].
+:::
+
+::: example ex:bas-limit (Water by MP2, three rungs and one end)
+The table has the energy of water on three rungs, in $E_\mathrm{h}$. It comes from a table of others, each number at the structure that the level found itself [@cccbdbenergy2022]. In these runs MP2 lifts only the eight outer electrons.
+
+| Set | $X$ | HF | MP2 | What MP2 adds |
+| --- | --- | --- | --- | --- |
+| cc-pVDZ | 2 | −76.02705 | −76.22867 | −0.20161 |
+| cc-pVTZ | 3 | −76.05777 | −76.31866 | −0.26089 |
+| cc-pVQZ | 4 | −76.06552 | −76.34764 | −0.28212 |
 
 *The end from the rungs 3 and 4.*
-$$ E_\infty = \frac{64 \times (-0.2760) + 27 \times 0.2580}{37} = -0.2891\ E_\mathrm{h}. $$
-This is 34 kJ/mol below the rung 4. The step from 3 to 4 was 47 kJ/mol. So even after the rung 4 a large part is missing.
+$$ E_\infty = \frac{64 \times (-0.28212) + 27 \times 0.26089}{37} = -0.2976\ E_\mathrm{h}. $$
+This is 41 kJ/mol below the rung 4. The step from 3 to 4 was 56 kJ/mol. So even after the rung 4 a large part is missing.
 
-*The test with the third rung.* With this end, $A = 27 \times (0.2891 - 0.2580) = 0.841\ E_\mathrm{h}$. On the rung 2 the rule then says $-0.2891 + 0.841/8 = -0.1841\ E_\mathrm{h}$. The table has −0.2010. The rule misses the rung 2 by 45 kJ/mol.
+*A test with a second ladder.* The sets with aug in front have the same numbers $X$. Their rungs 3 and 4 give −0.26779 and −0.28524 $E_\mathrm{h}$, and the end is −0.2980. The two ends lie within 1 kJ/mol, and the two rungs 4 are 8 kJ/mol apart.
 
-*Read it.* Two rungs always fit, because two points always lie on one line. Only a third rung can tell you whether the rule holds. Here it does not hold for the rung 2, so do not build an end on it.
+*A test with the rung 2.* With the first end, $A = 27 \times (0.2976 - 0.2609) = 0.99\ E_\mathrm{h}$. On the rung 2 the rule then says $-0.2976 + 0.99/8 = -0.174\ E_\mathrm{h}$. The table has −0.2016. The rule misses the rung 2 by 73 kJ/mol.
+
+*Read it.* Two rungs always fit, because two points always lie on one line. Only a further number can tell you whether the rule holds. Here the end from the rungs 3 and 4 passes one test. The rung 2 does not lie on the line, so do not build an end on it.
 :::
 
 Six lines of a program do the same.
@@ -77,10 +89,6 @@ Table: The rule of the cube on the HF energies of water. Computed here.
 
 All three estimates are too low, by 5 to 7 kJ/mol. They also agree with each other within 3 kJ/mol, and this makes the lie dangerous. Someone who sees only the three estimates would trust them. The steps give it away. By the rule of the cube the step from Q to 5 has 36 percent of the step from T to Q, or 7.2 kJ/mol. The real step is 5.9 kJ/mol. The missing part of HF falls faster than the cube says, so the formula adds something that is not there.
 
-::: remark rem:bas-mp2-to-come (Numbers that are still to come)
-The same picture for the MP2 part of water, where the rule should hold, needs a run on four rungs that has not ended yet. Until then you find no MP2 number of ours for water in this chapter.
-:::
-
 Three habits protect you.
 
 - Never use a rung with $X = 2$ if you can pay for $X = 3$ and 4, and test the rule with a third rung.
@@ -103,7 +111,7 @@ If the molecule is too large for one more rung, test a small relative of it. For
 
 **HF for water: the end is known well.** The last three steps of the ladder of Dunning are 79.7, 20.1 and 5.9 kJ/mol. Each is less than a third of the one before. Suppose that it goes on like this. Then all the steps that are still missing add up to at most half of the last one, because $\tfrac13 + \tfrac19 + \tfrac1{27} + \dots = \tfrac12$. So the end lies between −76.06705 and −76.06817 $E_\mathrm{h}$, and we write $-76.0676 \pm 0.0006\ E_\mathrm{h}$. The doubt is 1.5 kJ/mol. It rests on a supposition, and we say so.
 
-**A method with correlation: the end is far.** The part that such a method adds falls only with the cube. If the rule holds, 42 percent of the last step is still missing after cc-pVTZ, 73 percent after cc-pVQZ and 105 percent after cc-pV5Z. So for a total energy the last step is a fair measure of what is missing. In a difference most of it falls away, and this is why you test the difference.
+**A method with correlation: the end is far.** The part that such a method adds falls only with the cube. If the rule holds, 42 percent of the last step is still missing after cc-pVTZ, 73 percent after cc-pVQZ and 105 percent after cc-pV5Z. For water by MP2 the 73 percent are 41 kJ/mol (@ex:bas-limit). So for a total energy the last step is a fair measure of what is missing. In a difference most of it falls away, and this is why you test the difference.
 
 **The end is not the truth.** For HF the dipole moment settles at 1.98 D and the measured value is 1.855 D. The limit is the best answer of the method. How good the method is, was the question of Chapter 2.
 
