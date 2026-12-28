@@ -1470,3 +1470,34 @@ swing of the stress in one load: biên độ dao động của ứng suất tron
 temperature divided by the melting temperature: nhiệt độ chia cho nhiệt độ nóng chảy
 melting temperature of a solid: nhiệt độ nóng chảy của chất rắn
 embodied energy of one kilogram: năng lượng hàm chứa của một kilôgam
+
+# P9 Photochemistry
+
+photons that arrive in each second for each volume: số photon chiếu tới trong mỗi giây tính cho mỗi đơn vị thể tích
+photons absorbed in each second by each volume: số photon bị hấp thụ trong mỗi giây tính cho mỗi đơn vị thể tích
+lifetime of an excited state: thời gian sống của trạng thái kích thích
+rate constant of the glow: hằng số tốc độ của sự phát quang
+rate constant of the loss without light: hằng số tốc độ của sự chuyển nội
+rate constant of the change of spin: hằng số tốc độ của sự chuyển giữa các hệ
+rate constant of the afterglow: hằng số tốc độ của sự lân quang
+rate constant of a reaction of an excited molecule by itself: hằng số tốc độ của phản ứng riêng của phân tử kích thích
+sum of the rate constants of all ways that give no light: tổng các hằng số tốc độ của mọi con đường không phát sáng
+energy between the lowest levels of two states for one mole: năng lượng giữa hai mức thấp nhất của hai trạng thái, tính cho một mol
+size of the spin-orbit coupling as a wavenumber: độ lớn của tương tác spin-quỹ đạo, tính theo số sóng
+tries of a caught charge to leave its trap in each second: số lần điện tích bị bẫy thử thoát ra trong mỗi giây
+rate constant of quenching: hằng số tốc độ của sự dập tắt
+slope of a line of Stern and Volmer: độ dốc của đường thẳng Stern-Volmer
+equilibrium constant of a dark pair: hằng số cân bằng của cặp không phát sáng
+rate constant of the jump of energy: hằng số tốc độ của sự truyền năng lượng
+distance at which half of the energy jumps: khoảng cách mà tại đó một nửa năng lượng được truyền
+overlap of the glow of the giver with the absorption of the taker: độ chồng phủ giữa phổ phát xạ của chất cho và phổ hấp thụ của chất nhận
+factor of the directions of two molecules: thừa số định hướng của hai phân tử
+refractive index: chiết suất
+share of one form in a mixture: phần của một dạng trong hỗn hợp
+chance to stay on the same electronic character at a crossing: xác suất giữ nguyên đặc tính electron khi đi qua chỗ giao nhau
+half of the smallest distance of two surfaces: một nửa khoảng cách nhỏ nhất giữa hai mặt năng lượng
+speed of the nuclei at a crossing: tốc độ của các hạt nhân tại chỗ giao nhau
+slope of an energy surface: độ dốc của mặt năng lượng
+rate constant of a reaction with sunlight: hằng số tốc độ của phản ứng dưới ánh sáng mặt trời
+molecules of a gas above an area: số phân tử khí phía trên một đơn vị diện tích
+photons for each area, time and step of wavelength: số photon tính cho mỗi đơn vị diện tích, thời gian và bước sóng
