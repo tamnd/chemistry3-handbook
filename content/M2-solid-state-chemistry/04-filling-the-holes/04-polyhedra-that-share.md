@@ -34,11 +34,11 @@ Rutile is one form of titanium dioxide. The white powder in wall paint is often 
 In rutile oxide sits at $(x,x,0)$, and the paper gives $x = 0.3051$. (Here $x$ is a place in the cell, as a share of the edge $a$. It is not the radius of a guest, as in @sec:hol-two-triangles.) How far is oxide from titanium?
 
 *Titanium at the corner.* The distance is along the diagonal of the floor:
-$$ \sqrt2\cdot0.3051\cdot\qty{459.3}{pm} = \qty{198.2}{pm} . $$
+$$ \sqrt2\cdot\qty{0.3051}{}\cdot\qty{459.3}{pm} = \qty{198.2}{pm} . $$
 There are two of these, on opposite sides.
 
 *Titanium in the middle of the cell.* The differences are $(\frac12-x)\,a = 89.5$ pm twice and $\frac12c = 148.0$ pm:
-$$ \sqrt{2\cdot89.5^2+148.0^2}\ \text{pm} = \qty{194.7}{pm} . $$
+$$ \sqrt{2\cdot\qty{89.5}{}^2+\qty{148.0}{}^2}\ \text{pm} = \qty{194.7}{pm} . $$
 There are four of these.
 
 *Check.* The sum of the radii is $60.5+136 = 196.5$ pm, and the mean of the six distances is 195.9 pm. The cell holds two units TiO₂, so the density is
