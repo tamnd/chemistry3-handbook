@@ -5,8 +5,8 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:spr-electrons
-1. B, D, F and H need electrons. In B and F a bond breaks or forms, D asks for the energy of an electron, and H for light. The other four ask for shapes and places.
-2. Look for a verb: breaks, takes up, gives off, colours. If the electrons do something in the sentence, the force field cannot answer.
+1. For B, D, F and H. B asks for light, which moves an electron. In F and H a bond breaks. D asks for a kind of bond for which nobody has a constant, so somebody must compute it first. The other four ask for places and shapes.
+2. For example C: the twist must be fitted to a measured or computed curve of a chain, and the far pairs to something like the density of a liquid. For A the pair curve must come from argon, for E from water, and for G from chains of this kind.
 :::
 
 ::: answer chk:spr-which-term
@@ -132,7 +132,7 @@ title: Solutions
 ::: solution exr:spr-a-run-that-heats
 *(a)* Flat, with a small shaking.
 
-*(b)* For example: the step is too long. The rule for the step is a poor one, like the simple rule. The pair is cut without the small straight term, so the energy jumps at the cut. The forces do not fit the energies, because of a mistake in the program. (Here it was the simple rule with 2.5 fs.)
+*(b)* For example: the step is too long. The rule for the step is a poor one, like the simple rule of Section 5. The pair is cut without the small straight term, so the energy jumps at the cut. The forces do not fit the energies, because of a mistake in the program. (Here it was the simple rule with 2.5 fs.)
 
 *(c)* Half the step. If the climb gets smaller by a factor of two or four, the step or its rule is to blame. If it stays, look for the other faults.
 

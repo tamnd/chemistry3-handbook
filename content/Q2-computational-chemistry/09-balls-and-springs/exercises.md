@@ -65,7 +65,7 @@ At the start of a run all 108 balls have the same speed, 250 m/s, in directions 
 ::: exercise exr:spr-guess-three-errors {level=2 kind=estimation}
 **Guess the error first.** MMFF94 has no electrons. How wrong is it, in kJ/mol, for the hill of ethane, for the gauche valley of butane, and for the hill of butane at 0°? Write down three guesses. Then read on.
 
-*(a)* For ethane MMFF94 gives 13.45 kJ/mol, and the measured hill is 12.25. For butane look at the table in @sec:spr-trust. Were your guesses too kind or too hard?
+*(a)* For ethane MMFF94 gives 13.45 kJ/mol, and the hill from measurements is 12.25 (@fig:trn-ethane-curve). For butane look at the table in @sec:spr-trust. Were your guesses too kind or too hard?
 
 *(b)* At 298 K, which part of the molecules is gauche with 2.8 kJ/mol, and which with 3.3? There are two gauche shapes. Count only the energy.
 
