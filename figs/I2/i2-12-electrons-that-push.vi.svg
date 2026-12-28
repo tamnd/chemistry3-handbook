@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.23pt" height="180.07pt" viewBox="0 0 376.23 180.07">
 <!-- figure i2-12-electrons-that-push from figs/I2/i2-12-electrons.py, function push; fig:exg-push -->
-<metadata id="m3-figure">{"name": "i2-12-electrons-that-push", "source": "figs/I2/i2-12-electrons.py", "function": "push", "labels": ["fig:exg-push"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "orbital", "sidecar": "464cac4c33a610aeb5125f5af59cecc67068b82868e92b2f95ab05f783270088", "alt": "Left: a metal between four ligands, with an electron in an orbital that points at them. The bond to the right one is longer, with an arrow outwards. Right: an orbital that points between the ligands. A newcomer comes in from the corner between two of them."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-electrons-that-push", "source": "figs/I2/i2-12-electrons.py", "function": "push", "labels": ["fig:exg-push"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "orbital", "sidecar": "a2b2ce8dd9e4addd5827907e0fdcb27610ea6cc4cd59eb4a0879611313e19d4c", "alt": "Left: a metal between four ligands, with an electron in an orbital that points at them. The bond to the right one is longer, with an arrow outwards. Right: an orbital that points between the ligands. A newcomer comes in from the corner between two of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -221,29 +221,24 @@
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-20" x="152.109" y="76.665"/>
-<use xlink:href="#glyph-0-5" x="154.464" y="76.665"/>
-<use xlink:href="#glyph-0-17" x="158.541" y="76.665"/>
+<use xlink:href="#glyph-0-10" x="154.464" y="76.665"/>
+<use xlink:href="#glyph-0-26" x="156.882" y="76.665"/>
+<use xlink:href="#glyph-0-16" x="160.869" y="76.665"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-20" x="167.818" y="76.665"/>
-<use xlink:href="#glyph-0-10" x="170.173" y="76.665"/>
-<use xlink:href="#glyph-0-26" x="172.59" y="76.665"/>
-<use xlink:href="#glyph-0-16" x="176.578" y="76.665"/>
+<use xlink:href="#glyph-0-27" x="167.934" y="76.665"/>
+<use xlink:href="#glyph-0-28" x="172.501" y="76.665"/>
+<use xlink:href="#glyph-0-11" x="176.489" y="76.665"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-27" x="183.643" y="76.665"/>
-<use xlink:href="#glyph-0-28" x="188.21" y="76.665"/>
-<use xlink:href="#glyph-0-11" x="192.197" y="76.665"/>
+<use xlink:href="#glyph-0-20" x="181.537" y="76.665"/>
+<use xlink:href="#glyph-0-29" x="183.892" y="76.665"/>
+<use xlink:href="#glyph-0-16" x="188.388" y="76.665"/>
+<use xlink:href="#glyph-0-13" x="193.223" y="76.665"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-20" x="197.246" y="76.665"/>
-<use xlink:href="#glyph-0-29" x="199.601" y="76.665"/>
-<use xlink:href="#glyph-0-16" x="204.097" y="76.665"/>
-<use xlink:href="#glyph-0-13" x="208.932" y="76.665"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-21" x="215.622" y="76.665"/>
-<use xlink:href="#glyph-0-3" x="218.94" y="76.665"/>
+<use xlink:href="#glyph-0-21" x="199.913" y="76.665"/>
+<use xlink:href="#glyph-0-3" x="203.232" y="76.665"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-8" x="329.128" y="52.468"/>

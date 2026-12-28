@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.61pt" height="219.67pt" viewBox="0 0 369.61 219.67">
 <!-- figure i2-12-clock-of-fifteen-powers from figs/I2/i2-12-clock.py, function clock; fig:exg-clock -->
-<metadata id="m3-figure">{"name": "i2-12-clock-of-fifteen-powers", "source": "figs/I2/i2-12-clock.py", "function": "clock", "labels": ["fig:exg-clock"], "sha256": "28edfce003479ee5a6ec94c87737f2df9dbf641c4b4f961ffe2b41fda28fd3a4", "kind": "graph", "sidecar": "707ebc0b342800bfa107e55e97d789d4001756d8ba2f6c6b12bbb4494db946e5", "alt": "A line of times from 0.1 nanoseconds to 1000 years. From the left: copper(II), chromium(II) with an arrow to faster, manganese(II), iron(II), cobalt(II), nickel(II), vanadium(III), iron(III), vanadium(II), aluminium at one second, chromium(III) at 4.8 days, rhodium(III) at 15 years, iridium(III) at 300 years. Below the line known times, from light going 30 cm to a human life."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-clock-of-fifteen-powers", "source": "figs/I2/i2-12-clock.py", "function": "clock", "labels": ["fig:exg-clock"], "sha256": "28edfce003479ee5a6ec94c87737f2df9dbf641c4b4f961ffe2b41fda28fd3a4", "kind": "graph", "sidecar": "16fc0bcb65e5e8a8f61249563f9c91a6d663b83603181faaf07d5084bc58e998", "alt": "A line of times from 0.1 nanoseconds to 1000 years. From the left: copper(II), chromium(II) with an arrow to faster, manganese(II), iron(II), cobalt(II), nickel(II), vanadium(III), iron(III), vanadium(II), aluminium at one second, chromium(III) at 4.8 days, rhodium(III) at 15 years, iridium(III) at 300 years. Below the line known times, from light going 30 cm to a human life."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

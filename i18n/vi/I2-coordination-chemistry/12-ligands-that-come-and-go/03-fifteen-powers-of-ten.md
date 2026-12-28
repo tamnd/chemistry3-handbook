@@ -111,9 +111,9 @@ Rồi ý nghĩ ấy hỏng, hai lần. Chromium(III) có cùng điện tích v�
 
 V²⁺ và Cr³⁺ có gì chung? Hãy nhìn cột thứ hai của bảng.
 
-## Đo một nano giây bằng cách nào {#sec:exg-measure}
+## Đo một nanô giây bằng cách nào {#sec:exg-measure}
 
-Không ai lấy được một phức chất ra khỏi cốc trong một nano giây. Với chromium thì được: nước đánh dấu, thỉnh thoảng một mẫu, một cái cân cho các đồng vị. Dưới một phút thì cách này hết tác dụng.
+Không ai lấy được một phức chất ra khỏi cốc trong một nanô giây. Với chromium thì được: nước đánh dấu, thỉnh thoảng một mẫu, một cái cân cho các đồng vị. Dưới một phút thì cách này hết tác dụng.
 
 Khi đó phải nhờ đến nam châm. Trong máy đo phổ, oxygen-17 của một phân tử nước ngân lên một nốt, và nước bị giữ ngân một nốt hơi khác với nước tự do. Khi phân tử rời đi thì nốt ấy đứt ngang. Một nốt chỉ kéo dài trong chốc lát thì không có độ cao rõ ràng: vạch của nó có bề rộng
 

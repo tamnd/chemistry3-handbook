@@ -77,6 +77,7 @@ Góc kia cũng quan trọng không kém, vì thiếu nó thì Werner đã chẳn
 
 Hãy lấy một chloride trên hai ion có cùng điện tích. Trong nước không có ion nào khác, các hằng số là [@phreeqcminteq2024]
 
+<!-- chb:allow I001 1,48 và 0,11 là số thập phân có dấu phẩy, công thức giống hệt bản tiếng Anh -->
 $$\ce{Fe^3+ + Cl- <=> [FeCl]^2+} \qquad \log K = 1{,}48$$
 
 $$\ce{Cr^3+ + Cl- <=> [CrCl]^2+} \qquad \log K = 0{,}11$$

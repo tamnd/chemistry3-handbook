@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-12-how-a-nanosecond-is-measured from figs/I2/i2-12-clock.py, function nanosecond; fig:exg-nanosecond -->
-<metadata id="m3-figure">{"name": "i2-12-how-a-nanosecond-is-measured", "source": "figs/I2/i2-12-clock.py", "function": "nanosecond", "labels": ["fig:exg-nanosecond"], "sha256": "28edfce003479ee5a6ec94c87737f2df9dbf641c4b4f961ffe2b41fda28fd3a4", "kind": "spectrum", "sidecar": "707ebc0b342800bfa107e55e97d789d4001756d8ba2f6c6b12bbb4494db946e5", "alt": "Three lines on the same scale from minus 400 to 400 hertz, each with the same area. For 10 per second a needle 3.2 Hz wide that goes out of the picture, for 100 per second a line 32 Hz wide, for 1000 per second a flat hill 318 Hz wide."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-how-a-nanosecond-is-measured", "source": "figs/I2/i2-12-clock.py", "function": "nanosecond", "labels": ["fig:exg-nanosecond"], "sha256": "28edfce003479ee5a6ec94c87737f2df9dbf641c4b4f961ffe2b41fda28fd3a4", "kind": "spectrum", "sidecar": "16fc0bcb65e5e8a8f61249563f9c91a6d663b83603181faaf07d5084bc58e998", "alt": "Three lines on the same scale from minus 400 to 400 hertz, each with the same area. For 10 per second a needle 3.2 Hz wide that goes out of the picture, for 100 per second a line 32 Hz wide, for 1000 per second a flat hill 318 Hz wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,6 +12,8 @@ Hai kim loại bằng giấy nằm trên bàn, mỗi kim loại có sáu miếng
 
 *Phải chờ bao lâu bạn mới nhận ra rằng một kim loại chậm cũng đổi phối tử, và bạn sẽ nói gì nếu dừng lại quá sớm?*
 
+Trong trò chơi này, mỗi miếng giấy là một phân tử nước. Chữ W trên miếng giấy là chữ đầu của *water*, tiếng Anh nghĩa là nước.
+
 Hãy viết dự đoán trước khi tung. Sau 40 lượt, kim loại nhanh còn ______ trong sáu miếng đánh dấu, và kim loại chậm còn ______.
 
 ::: lab lab:exg-card-exchange (Những miếng giấy đổi chỗ) {kind=activity kit=kitchen materials="dice 2 pieces"}
@@ -34,10 +36,10 @@ Bạn cần hai tờ giấy, bút chì, hai con xúc xắc và khoảng 70 miế
 
 **Bước 2.** Viết chữ W lên một mặt của mọi miếng giấy. Trên mười hai miếng, chấm một chấm ở mặt sau.
 
-**Bước 3.** Đặt mười hai miếng có chấm lên mười hai ô, mặt W ở trên. Các miếng còn lại là nước trong cốc. Bây giờ mọi miếng trông như nhau.
+**Bước 3.** Đặt mười hai miếng có chấm lên mười hai ô, mặt W ở trên. Các miếng còn lại để riêng một đống, đống ấy là cái cốc. Bây giờ mọi miếng trông như nhau.
 
 ::: figure fig:exg-cards {fig=i2-12-card-exchange width=1}
-Hai tờ giấy lúc bắt đầu. Mọi miếng đều cho thấy chữ W, là nước. Các chấm nằm ở mặt dưới.
+Hai tờ giấy lúc bắt đầu. Mọi miếng đều cho thấy chữ W. Các chấm nằm ở mặt dưới.
 :::
 
 **Bước 4.** Một lượt gồm những việc sau. Tung một con xúc xắc cho F. Số hiện ra là số của ô, và miếng giấy trên ô ấy phải ra, dù có chấm hay không. Để nó sang một bên, mặt W ở trên, rồi lấy một miếng mới trong cốc đặt vào ô.
