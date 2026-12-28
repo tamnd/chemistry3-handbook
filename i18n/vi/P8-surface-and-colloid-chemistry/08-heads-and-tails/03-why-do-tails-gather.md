@@ -1,7 +1,7 @@
 ---
 title: Vì sao các đuôi tụ lại?
 source: content/P8-surface-and-colloid-chemistry/08-heads-and-tails/03-why-do-tails-gather.md
-source_hash: eb2b1c14
+source_hash: 622c3040
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ X_\mathrm{cmc} = \frac{\qty{0.0082}{mol/L}}{\qty{55.3}{mol/L}} = \qty{1.48e-4
 *Riêng xà phòng.* $RT \ln X_\mathrm{cmc} = \qty{2.479}{kJ/mol} \times (-8{,}82) = -21{,}9$ kJ/mol.
 
 *Natri.* Các đầu mang dấu trừ, và chúng kéo theo bạn đi kèm. Cứ một trăm ion natri thì khoảng 69 ion ở gần quả cầu đến mức đi cùng với nó. Chúng cũng bỏ chỗ rộng của mình, mà trước đó chúng có nhiều chỗ như xà phòng. Vậy bước này tốn $1{,}69$ phần tự do như thế, và chỗ trong quả cầu phải trả cho tất cả:
-$$ 1.69 \times (\qty{-21.9}{kJ/mol}) = \qty{-37}{kJ/mol} . $$
+$$ \qty{1.69}{} \times (\qty{-21.9}{kJ/mol}) = \qty{-37}{kJ/mol} . $$
 
 *Nhìn lại.* Con số này vào khoảng 15 lần $RT$, thước đo của sự xô đẩy trong nước ấm. Nó đủ để tụ xà phòng lại, và đủ nhỏ để mỗi phân tử lại đi được. Một liên kết giữa hai nguyên tử carbon đáng giá gấp khoảng mười lần thế, và ở 25 °C không ai lắc cho nó mở ra được.
 :::

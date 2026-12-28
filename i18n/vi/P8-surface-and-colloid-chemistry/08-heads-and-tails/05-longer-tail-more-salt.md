@@ -1,7 +1,7 @@
 ---
 title: Đuôi dài hơn, muối nhiều hơn
 source: content/P8-surface-and-colloid-chemistry/08-heads-and-tails/05-longer-tail-more-salt.md
-source_hash: 21ce4ba9
+source_hash: c341b5f8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Vì sao lại là một đường thẳng của *logarit*? Ở @sec:mcl-price b�
 *Thử lần đầu.* Hệ số 2 ứng với một năng lượng $RT\ln 2$. Ở 40 °C, với $RT = \qty{2.60}{kJ/mol}$, đó là 1,8 kJ/mol.
 
 *Nhưng một cái đầu có điện tích kéo theo bạn đi kèm.* Khi nó vào quả cầu, 0,69 ion natri đi cùng (@sec:mcl-price), và chúng cũng bỏ sự tự do của mình. Theo @thm:mcl-energy, cả bước này đáng giá gấp $(1 + 0{,}69)$ lần:
-$$ 1.69 \times \qty{1.80}{kJ/mol} = \qty{3.0}{kJ/mol} . $$
+$$ \qty{1.69}{} \times \qty{1.80}{kJ/mol} = \qty{3.0}{kJ/mol} . $$
 
 *Nhìn lại.* Mỗi mắt xích đáng giá 1,2 lần $RT$, không hơn sự xô đẩy của nước là mấy. Một mắt xích không giữ được ai trong quả cầu. Mười hai mắt xích mang lại khoảng 36 kJ/mol, và vì thế một cái đuôi phải dài thì chất hoạt động bề mặt mới thành xà phòng. (Chúng tôi dùng phần 0,69 của 25 °C cho 40 °C. Nó thay đổi ít.)
 :::
