@@ -72,7 +72,7 @@ A works with trained chemists, clean vessels and hundreds of new substances in b
 
 *A medicine.* In 1935 a red dye of the firm Bayer came to the doctors. It was the first medicine that could fight many kinds of bacteria inside the body. The part of the molecule that did the work was no dye at all. It was a small colourless piece, sulfanilamide, which a student in Vienna had made in 1908 [@wikipediaaniline2026]. For 27 years it had stood in the books, and nobody had asked what it does to bacteria.
 
-*A fertilizer.* In 1913 BASF made ammonia out of air in thousands of tonnes [@basfbosch2026]. It had the money of indigo, and it had engineers who were used to large vessels. Chapter 4 tells it.
+*A fertilizer.* In 1913 BASF made ammonia out of air in thousands of tonnes [@basfbosch2026]. It had the money of indigo, and it had engineers who were used to large vessels. @sec:hab-table-and-works tells it.
 
 *And the other side.* In 1925 the large German dye firms joined and became IG Farben. In the time of the Nazis this company used forced labourers and prisoners of concentration camps, and it built a large works at Auschwitz [@wikipediabasf2026; @wikipediabayerfirm2026]. The trained chemists were there, and the good laboratories too. Knowledge does not choose what it is used for.
 

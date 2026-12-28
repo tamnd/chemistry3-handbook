@@ -2011,3 +2011,487 @@
     en: [absolute electrode potentials]
   home: P7/14-the-absolute-question/02-a-round-trip-through-empty-space
   prerequisites: [electrode-potential]
+
+# P8 Surface and Colloid Chemistry. The home is the folder of the chapter until its text comes; the writer then moves it to the section.
+- id: surface-energy
+  term:
+    en: surface energy
+    vi: năng lượng bề mặt
+  home: P8/01-why-are-drops-round
+  prerequisites: [surface-tension]
+- id: capillary-length
+  term:
+    en: capillary length
+    vi: độ dài mao dẫn
+  forms:
+    en: [capillary lengths]
+  home: P8/01-why-are-drops-round
+  prerequisites: [surface-tension]
+- id: surface-entropy
+  term:
+    en: surface entropy
+    vi: entropy bề mặt
+  home: P8/01-why-are-drops-round
+  prerequisites: [surface-energy, entropy]
+- id: interfacial-tension
+  term:
+    en: interfacial tension
+    vi: sức căng liên diện
+  forms:
+    en: [interfacial tensions]
+  home: P8/01-why-are-drops-round
+  prerequisites: [surface-tension]
+- id: spreading-coefficient
+  term:
+    en: spreading coefficient
+    vi: hệ số lan
+  forms:
+    en: [spreading coefficients]
+  home: P8/01-why-are-drops-round
+  prerequisites: [interfacial-tension]
+- id: laplace-pressure
+  term:
+    en: Laplace pressure
+    vi: áp suất Laplace
+  forms:
+    en: [Laplace pressures]
+  home: P8/02-curved-is-different
+  prerequisites: [surface-tension]
+- id: minimal-surface
+  term:
+    en: minimal surface
+    vi: mặt cực tiểu
+  forms:
+    en: [minimal surfaces]
+  home: P8/02-curved-is-different
+  prerequisites: [surface-energy, laplace-pressure]
+- id: kelvin-equation
+  term:
+    en: Kelvin equation
+    vi: phương trình Kelvin
+  home: P8/02-curved-is-different
+  prerequisites: [laplace-pressure, chemical-potential, vapour-pressure]
+- id: ostwald-ripening
+  term:
+    en: Ostwald ripening
+    vi: sự chín Ostwald
+  home: P8/02-curved-is-different
+  prerequisites: [kelvin-equation]
+- id: nucleation
+  term:
+    en: nucleation
+    vi: sự tạo mầm
+  home: P8/02-curved-is-different
+  prerequisites: [surface-energy, gibbs-energy]
+- id: critical-nucleus
+  term:
+    en: critical nucleus
+    vi: mầm tới hạn
+  forms:
+    en: [critical nuclei]
+  home: P8/02-curved-is-different
+  prerequisites: [nucleation, kelvin-equation]
+- id: gibbs-thomson-effect
+  term:
+    en: Gibbs-Thomson effect
+    vi: hiệu ứng Gibbs-Thomson
+  home: P8/02-curved-is-different
+  prerequisites: [kelvin-equation]
+- id: young-equation
+  term:
+    en: Young equation
+    vi: phương trình Young
+  home: P8/03-wet-or-not-wet
+  prerequisites: [interfacial-tension]
+- id: wetting
+  term:
+    en: wetting
+    vi: sự thấm ướt
+  home: P8/03-wet-or-not-wet
+  prerequisites: [young-equation, spreading-coefficient]
+- id: work-of-adhesion
+  term:
+    en: work of adhesion
+    vi: công bám dính
+  home: P8/03-wet-or-not-wet
+  prerequisites: [young-equation]
+- id: superhydrophobic-surface
+  term:
+    en: superhydrophobic surface
+    vi: bề mặt siêu kị nước
+  forms:
+    en: [superhydrophobic surfaces]
+  home: P8/03-wet-or-not-wet
+  prerequisites: [wetting]
+- id: contact-angle-hysteresis
+  term:
+    en: contact angle hysteresis
+    vi: độ trễ góc tiếp xúc
+  home: P8/03-wet-or-not-wet
+  prerequisites: [wetting]
+- id: capillary-rise
+  term:
+    en: capillary rise
+    vi: sự dâng mao dẫn
+  home: P8/03-wet-or-not-wet
+  prerequisites: [laplace-pressure, wetting]
+- id: monolayer
+  term:
+    en: monolayer
+    vi: đơn lớp
+  forms:
+    en: [monolayers]
+  home: P8/04-one-layer-deep
+  prerequisites: [surface-tension]
+- id: film-pressure
+  term:
+    en: film pressure
+    vi: áp suất màng
+  home: P8/04-one-layer-deep
+  prerequisites: [monolayer]
+- id: surface-excess
+  term:
+    en: surface excess
+    vi: lượng dư bề mặt
+  forms:
+    en: [surface excesses]
+  home: P8/04-one-layer-deep
+  prerequisites: [surface-tension, chemical-potential]
+- id: marangoni-flow
+  term:
+    en: Marangoni flow
+    vi: dòng Marangoni
+  home: P8/04-one-layer-deep
+  prerequisites: [surface-tension, viscosity]
+- id: adsorption
+  term:
+    en: adsorption
+    vi: sự hấp phụ
+  home: P8/05-seats-for-molecules
+  prerequisites: [intermolecular-force]
+- id: desorption
+  term:
+    en: desorption
+    vi: sự giải hấp
+  home: P8/05-seats-for-molecules
+  prerequisites: [adsorption]
+- id: surface-coverage
+  term:
+    en: surface coverage
+    vi: độ che phủ bề mặt
+  home: P8/05-seats-for-molecules
+  prerequisites: [adsorption]
+- id: langmuir-isotherm
+  term:
+    en: Langmuir isotherm
+    vi: đường đẳng nhiệt Langmuir
+  forms:
+    en: [Langmuir isotherms]
+  home: P8/05-seats-for-molecules
+  prerequisites: [surface-coverage, chemical-equilibrium]
+- id: isosteric-heat
+  term:
+    en: isosteric heat of adsorption
+    vi: nhiệt hấp phụ đẳng lượng
+  forms:
+    en: [isosteric heats]
+  home: P8/05-seats-for-molecules
+  prerequisites: [langmuir-isotherm, enthalpy]
+- id: competitive-adsorption
+  term:
+    en: competitive adsorption
+    vi: hấp phụ cạnh tranh
+  home: P8/05-seats-for-molecules
+  prerequisites: [langmuir-isotherm]
+- id: freundlich-isotherm
+  term:
+    en: Freundlich isotherm
+    vi: đường đẳng nhiệt Freundlich
+  forms:
+    en: [Freundlich isotherms]
+  home: P8/05-seats-for-molecules
+  prerequisites: [langmuir-isotherm]
+- id: multilayer-adsorption
+  term:
+    en: multilayer adsorption
+    vi: hấp phụ đa lớp
+  home: P8/06-layers-on-layers
+  prerequisites: [adsorption]
+- id: bet-isotherm
+  term:
+    en: BET isotherm
+    vi: đường đẳng nhiệt BET
+  forms:
+    en: [BET isotherms]
+  home: P8/06-layers-on-layers
+  prerequisites: [multilayer-adsorption, langmuir-isotherm]
+- id: monolayer-capacity
+  term:
+    en: monolayer capacity
+    vi: dung lượng đơn lớp
+  home: P8/06-layers-on-layers
+  prerequisites: [bet-isotherm, monolayer]
+- id: bet-area
+  term:
+    en: BET area
+    vi: diện tích BET
+  forms:
+    en: [BET areas]
+  home: P8/06-layers-on-layers
+  prerequisites: [monolayer-capacity]
+- id: micropore
+  term:
+    en: micropore
+    vi: vi mao quản
+  forms:
+    en: [micropores]
+  home: P8/07-holes
+  prerequisites: [adsorption]
+- id: mesopore
+  term:
+    en: mesopore
+    vi: mao quản trung bình
+  forms:
+    en: [mesopores]
+  home: P8/07-holes
+  prerequisites: [adsorption]
+- id: capillary-condensation
+  term:
+    en: capillary condensation
+    vi: ngưng tụ mao quản
+  home: P8/07-holes
+  prerequisites: [kelvin-equation, mesopore]
+- id: adsorption-hysteresis
+  term:
+    en: adsorption hysteresis
+    vi: trễ hấp phụ
+  home: P8/07-holes
+  prerequisites: [capillary-condensation]
+- id: pore-size-distribution
+  term:
+    en: pore size distribution
+    vi: phân bố kích thước mao quản
+  forms:
+    en: [pore size distributions]
+  home: P8/07-holes
+  prerequisites: [capillary-condensation]
+- id: mercury-porosimetry
+  term:
+    en: mercury porosimetry
+    vi: phép đo mao quản bằng thuỷ ngân
+  home: P8/07-holes
+  prerequisites: [laplace-pressure, pore-size-distribution]
+- id: micelle
+  term:
+    en: micelle
+    vi: mixen
+  forms:
+    en: [micelles]
+  home: P8/08-heads-and-tails
+  prerequisites: [monolayer]
+- id: critical-micelle-concentration
+  term:
+    en: critical micelle concentration
+    vi: nồng độ mixen tới hạn
+  forms:
+    en: [cmc]
+  home: P8/08-heads-and-tails
+  prerequisites: [micelle]
+- id: aggregation-number
+  term:
+    en: aggregation number
+    vi: số tập hợp
+  forms:
+    en: [aggregation numbers]
+  home: P8/08-heads-and-tails
+  prerequisites: [micelle]
+- id: solubilization
+  term:
+    en: solubilization
+    vi: sự hoà tan hoá trong mixen
+  home: P8/08-heads-and-tails
+  prerequisites: [micelle]
+- id: self-assembly
+  term:
+    en: self-assembly
+    vi: sự tự sắp xếp
+  home: P8/09-shape-from-packing
+  prerequisites: [micelle, gibbs-energy]
+- id: wormlike-micelle
+  term:
+    en: wormlike micelle
+    vi: mixen dạng sợi
+  forms:
+    en: [wormlike micelles]
+  home: P8/09-shape-from-packing
+  prerequisites: [micelle, self-assembly]
+- id: lyotropic-liquid-crystal
+  term:
+    en: lyotropic liquid crystal
+    vi: tinh thể lỏng lyotropic
+  forms:
+    en: [lyotropic liquid crystals]
+  home: P8/09-shape-from-packing
+  prerequisites: [self-assembly]
+- id: vesicle
+  term:
+    en: vesicle
+    vi: túi lipid
+  forms:
+    en: [vesicles]
+  home: P8/09-shape-from-packing
+  prerequisites: [self-assembly]
+- id: bending-energy
+  term:
+    en: bending energy
+    vi: năng lượng uốn
+  home: P8/09-shape-from-packing
+  prerequisites: [vesicle]
+- id: microemulsion
+  term:
+    en: microemulsion
+    vi: vi nhũ tương
+  forms:
+    en: [microemulsions]
+  home: P8/09-shape-from-packing
+  prerequisites: [micelle, interfacial-tension]
+- id: colloid
+  term:
+    en: colloid
+    vi: hệ keo
+  forms:
+    en: [colloids]
+  home: P8/10-small-things-fall-slowly
+  prerequisites: [surface-energy]
+- id: brownian-motion
+  term:
+    en: Brownian motion
+    vi: chuyển động Brown
+  home: P8/10-small-things-fall-slowly
+  prerequisites: [random-walk, colloid]
+- id: gravitational-length
+  term:
+    en: gravitational length
+    vi: độ dài trọng trường
+  home: P8/10-small-things-fall-slowly
+  prerequisites: [boltzmann-distribution, colloid]
+- id: tyndall-effect
+  term:
+    en: Tyndall effect
+    vi: hiệu ứng Tyndall
+  home: P8/10-small-things-fall-slowly
+  prerequisites: [colloid]
+- id: rayleigh-scattering
+  term:
+    en: Rayleigh scattering
+    vi: tán xạ Rayleigh
+  home: P8/10-small-things-fall-slowly
+  prerequisites: [tyndall-effect]
+- id: dynamic-light-scattering
+  term:
+    en: dynamic light scattering
+    vi: tán xạ ánh sáng động
+  home: P8/10-small-things-fall-slowly
+  prerequisites: [brownian-motion, rayleigh-scattering]
+- id: polydispersity
+  term:
+    en: polydispersity
+    vi: độ đa phân tán
+  home: P8/10-small-things-fall-slowly
+  prerequisites: [colloid]
+- id: hamaker-constant
+  term:
+    en: Hamaker constant
+    vi: hằng số Hamaker
+  forms:
+    en: [Hamaker constants]
+  home: P8/11-friends-at-a-distance
+  prerequisites: [dispersion-force, colloid]
+- id: zeta-potential
+  term:
+    en: zeta potential
+    vi: thế zeta
+  forms:
+    en: [zeta potentials]
+  home: P8/11-friends-at-a-distance
+  prerequisites: [double-layer, colloid]
+- id: dlvo-theory
+  term:
+    en: DLVO theory
+    vi: thuyết DLVO
+  home: P8/11-friends-at-a-distance
+  prerequisites: [hamaker-constant, debye-length]
+- id: critical-coagulation-concentration
+  term:
+    en: critical coagulation concentration
+    vi: nồng độ keo tụ tới hạn
+  home: P8/11-friends-at-a-distance
+  prerequisites: [dlvo-theory]
+- id: schulze-hardy-rule
+  term:
+    en: Schulze-Hardy rule
+    vi: quy tắc Schulze-Hardy
+  home: P8/11-friends-at-a-distance
+  prerequisites: [critical-coagulation-concentration]
+- id: stability-ratio
+  term:
+    en: stability ratio
+    vi: tỉ số bền
+  forms:
+    en: [stability ratios]
+  home: P8/11-friends-at-a-distance
+  prerequisites: [dlvo-theory, brownian-motion]
+- id: steric-stabilization
+  term:
+    en: steric stabilization
+    vi: sự làm bền không gian
+  home: P8/12-foams-gels-and-guards
+  prerequisites: [colloid]
+- id: depletion-attraction
+  term:
+    en: depletion attraction
+    vi: lực hút do thiếu hụt
+  home: P8/12-foams-gels-and-guards
+  prerequisites: [osmotic-pressure, colloid]
+- id: disjoining-pressure
+  term:
+    en: disjoining pressure
+    vi: áp suất tách
+  forms:
+    en: [disjoining pressures]
+  home: P8/12-foams-gels-and-guards
+  prerequisites: [dlvo-theory]
+- id: foam-drainage
+  term:
+    en: foam drainage
+    vi: sự rút nước của bọt
+  home: P8/12-foams-gels-and-guards
+  prerequisites: [laplace-pressure, viscosity]
+- id: foam-coarsening
+  term:
+    en: foam coarsening
+    vi: sự thô hoá bọt
+  home: P8/12-foams-gels-and-guards
+  prerequisites: [laplace-pressure, ostwald-ripening]
+- id: pickering-emulsion
+  term:
+    en: Pickering emulsion
+    vi: nhũ tương Pickering
+  forms:
+    en: [Pickering emulsions]
+  home: P8/12-foams-gels-and-guards
+  prerequisites: [young-equation, colloid]
+- id: colloidal-gel
+  term:
+    en: colloidal gel
+    vi: gel keo
+  forms:
+    en: [colloidal gels]
+  home: P8/12-foams-gels-and-guards
+  prerequisites: [colloid]
+- id: thixotropy
+  term:
+    en: thixotropy
+    vi: tính xúc biến
+  home: P8/12-foams-gels-and-guards
+  prerequisites: [colloidal-gel]

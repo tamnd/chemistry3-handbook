@@ -1,0 +1,14 @@
+key: cheema2018
+type: article
+authors: [Izzat Iqbal Cheema, Ulrike Krewer]
+title: "Operating envelope of Haber-Bosch process design for power-to-ammonia"
+journal: RSC Advances
+volume: 8
+year: 2018
+pages: 34926-34936
+doi: 10.1039/c8ra06821f
+accessed: 2026-12-28
+open: true
+note: "An open paper, read in parts through Europe PMC. A model of a converter with three beds, 150 to 300 bar and 350 to 500 degrees Celsius, 25 to 35 percent of the gas that reacts in one pass, and a German converter that swung in 1989."
+uses:
+  T4/04: "The range of pressure and temperature, the share of one pass, and the converter that swung."

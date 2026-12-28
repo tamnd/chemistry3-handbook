@@ -30,7 +30,7 @@ PET without any order has 1.335 g/cm³. A perfect crystal of it would have 1.455
 A piece of PET has 1.38 g/cm³. What share of its volume is crystal?
 
 Let the share be $x$. One cubic centimetre then has $x$ cubic centimetres of crystal and $1 - x$ of tangle, and the masses add:
-$$ 1.455\,x + 1.335\,(1 - x) = 1.38. $$
+$$ \qty{1.455}{}\,x + \qty{1.335}{}\,(1 - x) = \qty{1.38}{}. $$
 So $0.120\,x = 0.045$, and $x = 0.375$. A little more than a third of the piece is in order.
 
 Do not trust the second digit. The result hangs on the small difference of two large numbers. With 1.375 it would be 33 percent, and with 1.385 it would be 42.
@@ -52,7 +52,7 @@ Polystyrene twice: a clear cup and a foam cup. The bars show how much of each vo
 
 A clear cup and a foam cup can both have a 6. The clear one is hard and sinks in water. The foam one is soft and white, and you can hardly push it under. Its density is 11 to 32 kg/m³ [@wikipediapolystyrene2026]. That is 0.011 to 0.032 g/cm³, and the plastic itself has 1.05. So of the foam
 
-$$ \frac{0.011}{1.05} = 0.010 \quad\text{to}\quad \frac{0.032}{1.05} = 0.030 $$
+$$ \frac{\qty{0.011}{}}{\qty{1.05}{}} = \qty{0.010}{} \quad\text{to}\quad \frac{\qty{0.032}{}}{\qty{1.05}{}} = \qty{0.030}{} $$
 
 is plastic, 1 to 3 percent of the room. The rest is air. When you hold such a cup, you hold air with thin walls.
 

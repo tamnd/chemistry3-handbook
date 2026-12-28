@@ -38,21 +38,22 @@ In many comparisons the same cloud lies over both numbers. Both cups are washed 
 Each point is one pair of draws, with the middle of B at 1.1 times the middle of A. Above the line B is larger. Left, the two have nothing in common. Right, four fifths of the variance is shared. A few points of the left graph lie outside the frame.
 :::
 
-On the left the points fill a round cloud. On the right they lie along the line. Neither account has become any better, and each number by itself is as unsure as before. But the *difference* is surer. B is now larger in 69 of 100 pairs, and not in 59.
+On the left the points fill a round cloud. On the right they lie along the line. Neither account has become any better, and each number by itself is as unsure as before. But the *difference* is surer. B is now larger in 69 of 100 pairs, and not in 59. (The 300 points of each graph give 67 and 55 of 100. So small a sample is off by a few.)
 
 This works in the other direction too. Take the number for A from one report and the number for B from another. Then nothing is shared, neither the table, nor the year, nor the line. The difference is worse than in any of the two reports. So compare inside one account when you can.
 
 ## A case with 20,000 draws {#sec:fpr-dryers}
 
-How does a real report do this? In 2011 a laboratory of a university in the United States compared seven ways to dry a pair of hands [@montalbo2011]. Two of them are electric dryers. Into the first one you put your hands, and under the second one you hold them. The number for one pair of dry hands is 4.6 g CO₂e for the first and 8.1 g for the second.
+How does a real report do this? In 2011 a laboratory of a university in the United States compared seven ways to dry a pair of hands [@montalbo2011]. We take two fast electric dryers from it. Into the first one you put your hands, and under the second one you hold them. The number for one pair of dry hands is 4.6 g CO₂e for the first and 8.1 g for the second.
 
-The authors let the computer draw the inputs 20,000 times: the current, the life of the machine, the number of users, the time for drying. The middle of the draws was 3.2 g for the first dryer and 5.7 g for the second, and both hills were wide. In a picture they overlap by a large part. How often did the second dryer come out below the first?
+The authors let the computer draw the inputs 20,000 times: the current, the pairs of hands in the life of each machine, the time for drying. The middle of the draws was 3.2 g for the first dryer and 5.7 g for the second, and both hills were wide. (The middles lie below 4.6 and 8.1, because many draws had a cleaner grid or a shorter time.) In a picture they overlap by a large part. How often did the second dryer come out below the first?
 
 - *With nothing in common* it would be in 21 of 100 pairs. This is our own sum, from the two hills.
-- *In the report*, in 1.3 of 100 pairs. In each draw both dryers stood in the same washroom, on the same grid, with the same number of users. Their drying times were tied together too.
-- *With free drying times*, in 14 of 100 pairs. The authors tried this as well.
+- *In the report*, in 1.3 of 100 pairs. In each draw both dryers stood in the same washroom, on the same grid. Their drying times were tied together too: when one took long, the other one took long.
+- *With free drying times*, in 4.5 of 100 pairs. The authors tried this as well.
+- *With people who go when they have had enough*, in 37 of 100 pairs. Here the time comes from the person and not from the dryer, and the two times are not tied.
 
-Three honest counts for one pair of machines, 21, 14 and 1.3. The report prints the last two with their conditions. Who quotes only one of them should quote its condition too.
+Four honest counts for one pair of machines: 21, 1.3, 4.5 and 37. The report prints the last three with their conditions, and a few more. Between 1.3 and 37 no machine has changed, only the picture of the people in front of it. Who quotes one of the counts should quote its condition too.
 
 ## The words for it {#sec:fpr-words}
 
