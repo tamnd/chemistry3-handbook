@@ -14,7 +14,7 @@ You need nothing but paper and a pencil. The *paper way* comes first, and it is 
 The sheet: nine circles with two seats each, and a waiting bench below. Copy it by hand onto a sheet of paper, as large as the sheet allows. On the right the bead way, with a tray on a cloth.
 :::
 
-::: lab lab:ctn-eighteen-seats (Nine double seats) {kind=home kit=kitchen materials="paper 3 piece, beads 24 piece, cloth 1 piece"}
+::: lab lab:ctn-eighteen-seats (Nine double seats) {kind=home kit=kitchen materials="paper 3 piece, beads 24 piece, tray 1 piece, cloth 1 piece"}
 
 ::: safety {}
 
