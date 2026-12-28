@@ -46,7 +46,7 @@ Bây giờ ta trả lời được câu hỏi của chương. Một nhà hoá h�
 
 Với những dụng cụ của chương này, nhà hoá học ấy còn nói được một nghiên cứu tốt đến đâu. Nhưng bước đi từ *phân tử này gây ra điều này trong một cái đĩa* đến *bạn sẽ sống lâu hơn* không phải là một bước trong hoá học. Bước ấy cần người, lá thăm, nhiều năm và những khoa học khác. Và sau mọi nghiên cứu vẫn còn một bước mà không nghiên cứu nào bước thay. Một kết quả về một nghìn người không phải là một kết quả về bạn. Bạn có một quá khứ, có thể có một bệnh hay một chứng dị ứng, có thể đang dùng thuốc. Bác sĩ hoặc chuyên gia dinh dưỡng hỏi những điều này trước tiên, còn một cuốn sách thì không hỏi được.
 
-Vậy khi có người nói "một nhà hoá học đã chứng tỏ thứ này tốt cho sức khoẻ", nhà hoá học ấy có thể rất giỏi. Chỉ có câu nói ấy là không thuộc phần việc của họ.
+Vậy khi có người nói "một nhà hoá học đã chứng tỏ thứ này tốt cho sức khoẻ", nhà hoá học ấy có thể rất giỏi. Chỉ có câu nói ấy là không thuộc phần việc của nhà hoá học.
 
 ::: check chk:trl-six
 1. "Nghiên cứu mới: hạt nho chặn đứng tế bào ung thư." Câu hỏi nào trong sáu câu lấy đi nhiều nhất của câu này?

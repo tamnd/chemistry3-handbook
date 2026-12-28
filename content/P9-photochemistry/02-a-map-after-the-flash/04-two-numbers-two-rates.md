@@ -27,7 +27,7 @@ Two measured numbers go in, and two rate constants come out.
 
 *Work.*
 
-$$ k_\mathrm{f} = \frac{0.546}{19.2 \times 10^{-9}\ \mathrm{s}} = 2.84 \times 10^{7}\ \mathrm{s^{-1}}, \qquad k_\mathrm{nr} = \frac{0.454}{19.2 \times 10^{-9}\ \mathrm{s}} = 2.36 \times 10^{7}\ \mathrm{s^{-1}} . $$
+$$ k_\mathrm{f} = \frac{\qty{0.546}{}}{\qty{19.2}{} \times 10^{-9}\ \mathrm{s}} = \qty{2.84}{} \times 10^{7}\ \mathrm{s^{-1}}, \qquad k_\mathrm{nr} = \frac{\qty{0.454}{}}{\qty{19.2}{} \times 10^{-9}\ \mathrm{s}} = \qty{2.36}{} \times 10^{7}\ \mathrm{s^{-1}} . $$
 
 *Look back.* The two are nearly the same, so about half the molecules should glow. They do. And how long would quinine live if it could only shine? Then $\tau$ would be $1/k_\mathrm{f} = 35.2$ ns.
 :::

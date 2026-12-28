@@ -1,0 +1,11 @@
+key: cccbdblevels2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: energies of the highest occupied orbital against ionization energies"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/koopman1x.asp
+accessed: 2026-12-28
+open: true
+note: "The energy of the highest occupied orbital by many methods beside the measured ionization energy, for small molecules. The gaps to the lowest empty orbital are on the page gap1x.asp."
+uses:
+  Q2/11: "The highest levels of ten molecules by HF and B3LYP with aug-cc-pVTZ, their measured ionization energies, the levels of water in nine sets, and the gaps of ethene, water and formaldehyde by five methods."

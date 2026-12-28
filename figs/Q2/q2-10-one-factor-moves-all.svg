@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.59pt" height="176.47pt" viewBox="0 0 370.59 176.47">
 <!-- figure q2-10-one-factor-moves-all from figs/Q2/q2-10-one-factor-moves-all.py, function fig; fig:irn-one-factor -->
-<metadata id="m3-figure">{"name": "q2-10-one-factor-moves-all", "source": "figs/Q2/q2-10-one-factor-moves-all.py", "function": "fig", "labels": ["fig:irn-one-factor"], "sha256": "77493a91799ab346f8af917fce20a6063fc874e2fe99aef3263b4e468cad36f0", "kind": "spectrum", "alt": "Three rows on one scale from 3300 to 1000 wavenumbers. Top: the six computed lines of B3LYP/6-31G*. Middle: the same lines after the factor, each moved to the right, the high ones farther than the low ones. Bottom: the six measured bands, nearly at the same places."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-one-factor-moves-all", "source": "figs/Q2/q2-10-one-factor-moves-all.py", "function": "fig", "labels": ["fig:irn-one-factor"], "sha256": "640a6f5c11d35a17a6d54e9806396b073ea09c8c0d9a9b36708785d2c0ca2991", "kind": "spectrum", "alt": "Three rows on one scale from 3300 to 1000 wavenumbers. Top: the six computed lines of B3LYP/6-31G*. Middle: the same lines after the factor, each moved to the right, the high ones farther than the low ones. Bottom: the six measured bands, nearly at the same places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

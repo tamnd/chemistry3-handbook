@@ -33,10 +33,28 @@ All five lines go down, but not side by side. The two rules that count every fun
 So the prediction from the start has a first answer. From 7 to 18 functions the five rules did not come closer. A larger set makes the *cloud* better. It does not make the *rules* agree, for they answer different questions.
 
 ::: remark rem:chg-sets-to-come (Numbers that are still to come)
-Our runs for water in the larger sets def2-TZVP and aug-cc-pVTZ have not ended yet, and neither have those for methanol and formaldehyde. When they have, this section will show which of the five lines become flat. Until then you find no number of ours for them. We leave the places open and put nothing into them.
+Our runs for water in the larger sets def2-TZVP and aug-cc-pVTZ have not ended yet, and neither have those for methanol and formaldehyde. When they have, this section will show which of the five lines become flat. Until then you find no number of ours for them. We leave the places open and put nothing into them. For two of the five rules others have such numbers, and the next section uses them.
 :::
 
-You can still think ahead. The set aug-cc-pVTZ adds wide functions to each atom. Their centres are at the nuclei, but most of their volume is over the neighbours. Now there are many ways to write nearly *the same cloud*, some with more functions of hydrogen and some with more functions of oxygen. The program takes the one with the lowest energy, by a hair. A rule that counts functions reads this hair as if it were chemistry. The end of this road is the case of Section 2, with all functions on one atom.
+You can think ahead. The set aug-cc-pVTZ adds wide functions to each atom. Their centres are at the nuclei, but most of their volume is over the neighbours. Now there are many ways to write nearly *the same cloud*, some with more functions of hydrogen and some with more functions of oxygen. The program takes the one with the lowest energy, by a hair. A rule that counts functions reads this hair as if it were chemistry. The end of this road is the case of Section 2, with all functions on one atom.
+
+## Better clouds, other charges {#sec:chg-better-clouds}
+
+Is the hair as large as chemistry? Others have run water in many sets, and a public collection has the results [@cccbdbcharges2022]. @fig:chg-better-clouds has nine of these sets. From left to right you read the dipole moment, which a measurement can judge. From bottom to top you read the charge by halves, which nothing can judge.
+
+::: figure fig:chg-better-clouds {fig=q2-11-better-cloud-other-charge width=1}
+Water in nine sets with B3LYP: the dipole moment of the cloud and the charge of oxygen by Mulliken's rule. Triangles: computed by others, each at the shape that its own set found [@cccbdbcharges2022]. The black line is the measured dipole moment [@cccbdbdipoles2022]. Lines join the sets of one ladder.
+:::
+
+Follow the three sets with "aug" in the name. Their dipole moments are 1.854, 1.847 and 1.846 D, and all three lie within 0.02 D of the measured value. This part of the cloud has come to rest. The charge has not. It goes −0.17, −0.36, −0.59, and each step puts about 0.2 more electrons on the oxygen atom. Nothing in the row tells you where it stops.
+
+Now look at the triangle at the top. It belongs to a set with the name Sadlej pVTZ, and this set has wide functions on hydrogen too [@bsesadlej2019]. Its dipole moment is 1.862 D, as good as the others. And the rule of halves gives the oxygen atom a charge of *plus* 0.62. Take this number by itself, and oxygen is the atom that gives electrons away.
+
+Nobody made a mistake here, and the program did what it was told. The likely reason is the hair from above. Wide functions with their centres at hydrogen describe a part of the cloud near oxygen, and the rule books this part to hydrogen. We have not tested this for the set at the top.
+
+A rule that looks at the cloud from outside is calmer. The same collection has the charge from the field in four sets: 6-31G\*, 6-31+G\*\*, 6-311G\* and cc-pVTZ. By halves the oxygen atom moves over 0.36 between these four, from −0.80 to −0.44. From the field it moves over 0.13, from −0.83 to −0.70.
+
+Two cautions. The collection lets each set find its own shape, and our runs keep one shape. Therefore the two do not agree in the second digit: in STO-3G oxygen has −0.30 there and −0.36 in our run. And this is one molecule. How far a charge runs away in another one, you can see only by trying.
 
 ## The dipole moment has a judge {#sec:chg-dipole-judge}
 

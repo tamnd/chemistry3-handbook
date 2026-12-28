@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.1pt" height="136.87pt" viewBox="0 0 364.1 136.87">
 <!-- figure q2-10-check-one-line-or-three from figs/Q2/q2-10-check-one-line-or-three.py, function fig; fig:irn-check-lines-one -->
-<metadata id="m3-figure">{"name": "q2-10-check-one-line-or-three", "source": "figs/Q2/q2-10-check-one-line-or-three.py", "function": "fig", "labels": ["fig:irn-check-lines-one"], "sha256": "d977ebf08c5ef8ddbbd86b0800d296b31ed9019fd3faa5754043d7a769035f80", "kind": "structure", "alt": "Three structure formulas with all atoms. Propane: three carbon atoms in a chain and eight hydrogen atoms. Propene: a CH3 group, a CH group and a CH2 group with a double bond between the last two. Acetic acid: a CH3 group on a carbon atom with a double bond to one oxygen atom and a single bond to an OH group."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-check-one-line-or-three", "source": "figs/Q2/q2-10-check-one-line-or-three.py", "function": "fig", "labels": ["fig:irn-check-lines-one"], "sha256": "8fe0e145a8a5c36ae5907e71678cc5ec391e8912245e70a72f36c6593704f44d", "kind": "structure", "alt": "Three structure formulas with all atoms. Propane: three carbon atoms in a chain and eight hydrogen atoms. Propene: a CH3 group, a CH group and a CH2 group with a double bond between the last two. Acetic acid: a CH3 group on a carbon atom with a double bond to one oxygen atom and a single bond to an OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

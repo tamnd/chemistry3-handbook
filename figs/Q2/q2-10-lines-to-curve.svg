@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.53pt" height="226.87pt" viewBox="0 0 374.53 226.87">
 <!-- figure q2-10-lines-to-curve from figs/Q2/q2-10-lines-to-curve.py, function fig; fig:irn-lines-to-curve -->
-<metadata id="m3-figure">{"name": "q2-10-lines-to-curve", "source": "figs/Q2/q2-10-lines-to-curve.py", "function": "fig", "labels": ["fig:irn-lines-to-curve"], "sha256": "d45013ab50ca2906a025d19f4e0c2a0c8f2fee1c61d17c3539263614b1105c03", "kind": "spectrum", "alt": "Six thin lines at 1198, 1278, 1562, 1852, 2917 and 2968 wavenumbers, their length is the strength. Above them the curve with a width of 10: each line has a narrow band. Below, the curve with a width of 100: the two lines near 2950 have one band, and the one at 1198 is a foot of its neighbour."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-lines-to-curve", "source": "figs/Q2/q2-10-lines-to-curve.py", "function": "fig", "labels": ["fig:irn-lines-to-curve"], "sha256": "a9e247a94c2038a86d5f11ac4ef4d378eb091c81afb144464f354bad67044863", "kind": "spectrum", "alt": "Six thin lines at 1198, 1278, 1562, 1852, 2917 and 2968 wavenumbers, their length is the strength. Above them the curve with a width of 10: each line has a narrow band. Below, the curve with a width of 100: the two lines near 2950 have one band, and the one at 1198 is a foot of its neighbour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

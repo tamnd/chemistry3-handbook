@@ -1,0 +1,11 @@
+key: cccbdbwaves2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: calculated vibrational frequencies"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/vibs1x.asp
+accessed: 2026-12-28
+open: true
+note: Harmonic waves with infrared strengths of small molecules by many methods in many basis sets, each at the structure that the method found itself. No scale factor is in them.
+uses:
+  Q2/10: "The waves and strengths of eleven small molecules with the set 6-31G* by Hartree-Fock, B3LYP and PBE, and the shapes of dimethyl ether and ethanol."

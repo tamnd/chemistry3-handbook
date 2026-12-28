@@ -1,0 +1,14 @@
+key: kaufhold2025
+type: article
+authors: ["Christine Kaufhold", "Matteo Willeit", "Bo Liu", "Andrey Ganopolski"]
+title: "Assessing the lifetime of anthropogenic CO2 and its sensitivity to different carbon cycle processes"
+journal: "Biogeosciences"
+volume: "22"
+pages: "2767-2801"
+year: 2025
+doi: "10.5194/bg-22-2767-2025"
+url: "https://bg.copernicus.org/articles/22/2767/2025/"
+open: true
+note: "Runs of a model of the Earth over 100,000 years. Read in parts on 2026-12-28. Licence CC BY 4.0."
+uses:
+  E4/09: "How long the weathering of silicate rock needs to take carbon dioxide out of the air, and the flows of carbon from rock before industry."

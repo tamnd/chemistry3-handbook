@@ -6,7 +6,7 @@ How long does it take to swallow a photon? The question sounds strange, for a ph
 
 For the light that quinine takes, one swing is the wavelength divided by the speed of light:
 
-$$ \frac{347.5 \times 10^{-9}\ \mathrm{m}}{2.998 \times 10^{8}\ \mathrm{m/s}} = 1.16 \times 10^{-15}\ \mathrm{s}. $$
+$$ \frac{\qty{347.5}{} \times 10^{-9}\ \mathrm{m}}{\qty{2.998}{} \times 10^{8}\ \mathrm{m/s}} = \qty{1.16}{} \times 10^{-15}\ \mathrm{s}. $$
 
 So we stand at about one femtosecond, 1 fs. This is the usual number for the act of absorption [@libretextsjablonski2023], and it is an order of magnitude and no exact time.
 
@@ -14,7 +14,7 @@ So we stand at about one femtosecond, 1 fs. This is the usual number for the act
 
 In this femtosecond the cloud of the electrons takes a new shape. That is what "excited" means. And the atoms? Look at the quickest thing that atoms do. The bond in hydrogen chloride swings with 2886 cm⁻¹ (@sec:shk-stiffness), and one swing takes
 
-$$ \frac{1}{(2.998 \times 10^{10}\ \mathrm{cm/s})(2886\ \mathrm{cm^{-1}})} = 1.16 \times 10^{-14}\ \mathrm{s} . $$
+$$ \frac{1}{(\qty{2.998}{} \times 10^{10}\ \mathrm{cm/s})(2886\ \mathrm{cm^{-1}})} = \qty{1.16}{} \times 10^{-14}\ \mathrm{s} . $$
 
 This is 11.6 fs, ten times longer than the swing of the light, although hydrogen is the lightest atom of all. Heavier atoms are slower. So the atoms have not gone anywhere.
 

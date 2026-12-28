@@ -9,7 +9,7 @@ inputs:
     step: 10
     start: 300
   - key: g
-    label: {en: "Gap of the semiconductor, in eV", vi: "Độ rộng vùng cấm của chất bán dẫn, tính bằng eV"}
+    label: {en: "Gap of the semiconductor, in eV", vi: "Vùng cấm của chất bán dẫn, tính bằng eV"}
     min: 0.2
     max: 1.2
     step: 0.1
@@ -19,7 +19,7 @@ readout:
     label: {en: "Conductivity of the metal, 1 at 300 K", vi: "Độ dẫn điện của kim loại, bằng 1 ở 300 K"}
     digits: 2
   - key: number
-    label: {en: "Number of carriers in the semiconductor, 1 at 300 K", vi: "Số hạt tải trong chất bán dẫn, bằng 1 ở 300 K"}
+    label: {en: "Number of carriers in the semiconductor, 1 at 300 K", vi: "Số hạt tải điện trong chất bán dẫn, bằng 1 ở 300 K"}
     digits: 4
   - key: semi
     label: {en: "Conductivity of the semiconductor, 1 at 300 K", vi: "Độ dẫn điện của chất bán dẫn, bằng 1 ở 300 K"}

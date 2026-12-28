@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure q2-11-sentences-that-stay-true from figs/Q2/q2-11-sentences-that-stay-true.py, function fig; fig:chg-sentences -->
-<metadata id="m3-figure">{"name": "q2-11-sentences-that-stay-true", "source": "figs/Q2/q2-11-sentences-that-stay-true.py", "function": "fig", "labels": ["fig:chg-sentences"], "sha256": "6a0f25993ddea3bda64f2b2706fec123e0b367cd63c992815bb3218092ef0c12", "kind": "drawing", "alt": "Four pairs of cards. Each poor sentence on the left, for example the oxygen atom has a charge, has a better one on the right that names the rule, the method and the set or gives a measured number."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-sentences-that-stay-true", "source": "figs/Q2/q2-11-sentences-that-stay-true.py", "function": "fig", "labels": ["fig:chg-sentences"], "sha256": "7fabc15b51fb045007ca36ec85177e92e63f51bcfdc25baae991e0f8058b40f0", "kind": "drawing", "alt": "Four pairs of cards. Each poor sentence on the left, for example the oxygen atom has a charge, has a better one on the right that names the rule, the method and the set or gives a measured number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

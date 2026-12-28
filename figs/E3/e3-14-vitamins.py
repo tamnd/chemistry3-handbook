@@ -45,7 +45,7 @@ def electrons(c):
 
 
 @figure("e3-14-collagen-needs-it", size=(FULL, 2.75), aspect="auto", kind="particles",
-        alt="Two rows. Above, an enzyme with an iron ion two plus and beside it three chains wound around each other, with many small red OH "
+        alt="Two rows. Above, an enzyme with an iron ion two plus and beside it three chains wound around each other, with many small blue OH "
             "marks; the rope is tight. Below, an enzyme with an iron ion three plus and a stop mark, and beside it three chains without "
             "marks that lie loose and apart.")
 def collagen(c):

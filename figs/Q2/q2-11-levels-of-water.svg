@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.06pt" height="143.17pt" viewBox="0 0 362.06 143.17">
 <!-- figure q2-11-levels-of-water from figs/Q2/q2-11-levels-of-water.py, function fig; fig:chg-levels -->
-<metadata id="m3-figure">{"name": "q2-11-levels-of-water", "source": "figs/Q2/q2-11-levels-of-water.py", "function": "fig", "labels": ["fig:chg-levels"], "sha256": "f78018397063dc4692ddd0aa516fd5d3a2e5aa98b425815c724ac7f075447f09", "kind": "orbital", "alt": "Four pictures of water in a row, from the lowest to the highest level. The first has one blue lobe over the whole molecule. The second has a blue and an orange lobe side by side, one on each bond. The third has a large lobe away from the hydrogen atoms and one of the other colour between them. The fourth has two equal lobes in front of the molecule and behind it. Their energies are minus 34.4, minus 16.6, minus 12.3 and minus 10.6 eV."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-levels-of-water", "source": "figs/Q2/q2-11-levels-of-water.py", "function": "fig", "labels": ["fig:chg-levels"], "sha256": "28e1ac47819d0512e9b338b37c2e471a6fed648ee418574ceba5eef1a5e6fb64", "kind": "orbital", "alt": "Four pictures of water in a row, from the lowest to the highest level. The first has one blue lobe over the whole molecule. The second has a blue and an orange lobe side by side, one on each bond. The third has a large lobe away from the hydrogen atoms and one of the other colour between them. The fourth has two equal lobes in front of the molecule and behind it. Their energies are minus 34.4, minus 16.6, minus 12.3 and minus 10.6 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

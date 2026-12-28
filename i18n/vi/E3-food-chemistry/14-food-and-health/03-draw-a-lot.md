@@ -48,7 +48,7 @@ Sai ở đâu? Không phải ở thử nghiệm. Nó đã làm đúng việc c�
 
 Hãy để ý việc bốc thăm đã trả lời loại câu hỏi nào. Đó là câu hỏi về *viên thuốc này*, ở *những người này*. Thử nghiệm không nói gì về cà rốt.
 
-Và việc bốc thăm không phải lúc nào cũng đem tin xấu. Một thử nghiệm ở Anh với những phụ nữ có nguy cơ cao cho một số người trong họ dùng folic acid (axit folic), một trong các vitamin B, trước và lúc bắt đầu thai kì. Trong 1195 thai kì đi đến cuối, có 27 trường hợp mang một dị tật nặng nhất định ở ống thần kinh của đứa trẻ. Sáu trường hợp nằm ở các nhóm có folic acid, và 21 ở các nhóm kia. Một hỗn hợp bảy vitamin khác không tạo ra khác biệt rõ rệt [@mrc1991]. Chỉ có so sánh mới phân biệt được chất này với những chất kia.
+Và việc bốc thăm không phải lúc nào cũng đem tin xấu. Một thử nghiệm ở Anh với những phụ nữ có nguy cơ cao cho một số người trong họ dùng folic acid (axit folic), một trong các vitamin B, trước và lúc bắt đầu thai kì. Trong 1195 thai kì đi đến cuối, có 27 trường hợp mang một loại dị tật nặng ở ống thần kinh của đứa trẻ. Sáu trường hợp nằm ở các nhóm có folic acid, và 21 ở các nhóm kia. Một hỗn hợp bảy vitamin khác không tạo ra khác biệt rõ rệt [@mrc1991]. Chỉ có so sánh mới phân biệt được chất này với những chất kia.
 
 ## Hai tuần và hai chế độ ăn {#sec:trl-two-weeks}
 

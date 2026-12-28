@@ -1,0 +1,13 @@
+key: arth1976
+type: article
+authors: ["Joseph G. Arth"]
+title: "Behavior of Trace Elements during Magmatic Processes: a Summary of Theoretical Models and Their Applications"
+journal: "Journal of Research of the U.S. Geological Survey"
+volume: "4"
+pages: "41-47"
+year: 1976
+url: "https://pubs.usgs.gov/journal/1976/vol4issue1/report.pdf"
+open: true
+note: "Read in parts on 2026-12-28, with Table 1 on the image of the page."
+uses:
+  E4/09: "How strongly six rare earths stay in olivine, in two pyroxenes and in garnet, in data/E4/partition-arth, for the milestone page."

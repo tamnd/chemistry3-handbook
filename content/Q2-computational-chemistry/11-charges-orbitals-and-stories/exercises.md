@@ -149,6 +149,25 @@ We invented this paragraph: "The carbon atom of formaldehyde has the charge +0.2
 *(d)* Write two sentences about formaldehyde and acetone that stay true.
 :::
 
+::: exercise exr:chg-judge-of-a-set {level=2 kind=data}
+Four runs for water with B3LYP, computed by others [@cccbdbcharges2022]. The charge is by halves.
+
+| Set | dipole moment in D | charge of oxygen |
+| ------------ | ---: | ---: |
+| cc-pVTZ | 1.919 | −0.436 |
+| aug-cc-pVTZ | 1.847 | −0.355 |
+| aug-cc-pVQZ | 1.846 | −0.588 |
+| Sadlej pVTZ | 1.862 | +0.623 |
+
+*(a)* The measured dipole moment is 1.857 D. Put the four sets in order, with the best first.
+
+*(b)* Put the *charges* on the nuclei. Oxygen stands 59 pm from the middle of the two hydrogen atoms. Which dipole moment does each row make, and to which side does it point?
+
+*(c)* A colleague takes aug-cc-pVQZ for her force field, because its charge makes the best dipole moment in (b). What do you say?
+
+*(d)* Which charge would oxygen need to make 1.857 D? Which rule of this chapter would you try first, to get near it?
+:::
+
 ::: exercise exr:chg-turn-and-keep {level=3 kind=derivation}
 Two filled orbitals $\varphi_1$ and $\varphi_2$ have the length 1 and stand at right angles. Turn them by @eq:chg-turn.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.8pt" height="168.42pt" viewBox="0 0 365.8 168.42">
 <!-- figure q2-11-one-potential-three-scales from figs/Q2/q2-11-one-potential-three-scales.py, function fig; fig:chg-scale -->
-<metadata id="m3-figure">{"name": "q2-11-one-potential-three-scales", "source": "figs/Q2/q2-11-one-potential-three-scales.py", "function": "fig", "labels": ["fig:chg-scale"], "sha256": "dd64910bb1f9b3a569f40fd76ccb8b97d3e44b30712ecf25c4acb0a671abb892", "kind": "three-views", "alt": "Three times the same map round water. Left nearly white, in the middle light red above oxygen and light blue on the hydrogen side, right strong red and strong blue. The scales under them end at 600, 150 and 40 kilojoule per mole."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-one-potential-three-scales", "source": "figs/Q2/q2-11-one-potential-three-scales.py", "function": "fig", "labels": ["fig:chg-scale"], "sha256": "f22472530d6b96c3cffb23792928b7301e208154a20060b4c5e56e34d13669aa", "kind": "three-views", "alt": "Three times the same map round water. Left nearly white, in the middle light red above oxygen and light blue on the hydrogen side, right strong red and strong blue. The scales under them end at 600, 150 and 40 kilojoule per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

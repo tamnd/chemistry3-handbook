@@ -1,0 +1,12 @@
+key: hertogen1985
+type: report
+authors: ["J. Hertogen", "Th. Sachtleben", "H.-U. Schmincke", "G. A. Jenner"]
+title: "Trace Element Geochemistry and Petrogenesis of Basalts from Deep Sea Drilling Project Sites 556-559 and 561-564"
+publisher: "Deep Sea Drilling Project"
+number: "Initial Reports, Volume 82, Chapter 22"
+year: 1985
+url: "http://deepseadrilling.org/82/volume/dsdp82_22.pdf"
+open: true
+note: "Read in parts on 2026-12-28. We saw no licence note, so single measured numbers are cited and no table is copied."
+uses:
+  E4/09: "Six rare earths in three basalts of the floor of the Atlantic, in data/E4/basalts-leg-82, for the milestone page."

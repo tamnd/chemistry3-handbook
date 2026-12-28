@@ -1,0 +1,4 @@
+structure,set,gap_PBE_eV,gap_B3LYP_eV,gap_PBE0_eV,gap_wB97X-D_eV,gap_HF_eV
+water,aug-cc-pVTZ,6.261,8.138,8.742,11.876,14.721
+ethene,aug-cc-pVTZ,5.672,7.382,7.895,10.763,11.256
+formaldehyde,aug-cc-pVTZ,3.556,5.921,6.467,10.292,12.710
