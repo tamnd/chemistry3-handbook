@@ -54,7 +54,7 @@ The answers are: only the hydrogen bonds, and the other weak holds with them; th
 
 Write your answers down before you read on. The first one is the most important, because many cooks and many books have an opinion on it.
 
-- Two steaks have the same weight. One is *seared* first: its outside goes brown on very hot metal. The other one is not. Then both are cooked until their middle has 60 °C. Which one weighs more at the end?
+- Two steaks have the same weight. One of them is *seared*: its outside goes brown on hot metal. The other one is not. Both are cooked until their middle has 60 °C. Which one weighs more at the end?
 - An egg lies for an hour in water of 65 °C. What do you find when you open it: a firm white and a soft yolk, or the other way round?
 - Somebody holds a ball of wheat dough in water and kneads it until the water stays clear. Is anything left in the hand?
 
