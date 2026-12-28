@@ -1,7 +1,7 @@
 ---
 title: Một ngọn đồi làm bằng tay
 source: content/P5-molecular-spectroscopy/03-the-spinning-stick/06-a-hill-by-hand.md
-source_hash: ba9fbffa
+source_hash: b7b70abf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Một công thức về đám đông thì dễ tin mà khó cảm thấy. Vậy bạn hãy tự làm ra đám đông ấy. Ở 100 K, phần lớn phân tử carbon monoxide ở trạng thái quay nào? Đó là −173 °C.
+Một công thức về đám đông thì dễ tin mà khó cảm thấy. Vậy bạn hãy tự làm ra đám đông ấy. Ở 100 K, tức −173 °C, trạng thái quay nào có nhiều phân tử carbon monoxide nhất?
 
 Hãy viết hai dự đoán trước khi bắt đầu. Đỉnh của ngọn đồi nằm ở $J$ = ______. Ở trạng thái thấp nhất, $J$ = 0, có ______ phần trăm số phân tử.
 

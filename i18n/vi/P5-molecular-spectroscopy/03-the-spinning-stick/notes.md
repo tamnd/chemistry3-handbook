@@ -22,7 +22,7 @@ Oxygen trong không khí chặn sóng vô tuyến ở gần 60 GHz. Với điệ
 
 ## Các con số của chúng tôi
 
-Các vạch của carbon monoxide, của các đồng vị hiếm của nó, của hydrogen chloride, hydrogen cyanide, ammonia, nước và oxygen lấy từ danh mục của Jet Propulsion Laboratory [@jplco2026; @jplcatalog2026; @jplwater2026]. Năm hằng số của carbonyl sulfide và lưỡng cực của nó lấy từ các bảng của National Institute of Standards and Technology [@nisttriatomic]. Các độ dài ở điểm thấp nhất của thung lũng lấy từ WebBook [@huberherzberg2026]. Một chương trình đã tính mọi độ dài, đám đông, độ mạnh và độ dời từ các con số này và từ các hằng số của tự nhiên. Chưa có người nào tính lại chúng trên giấy. Hai định luật của chiếc lược chỉ đến một phép thử ở một tập khác, với tám vạch đo được của carbon monoxide.
+Các vạch của carbon monoxide, của các đồng vị hiếm của nó, của hydrogen chloride, hydrogen cyanide, ammonia, nước và oxygen lấy từ danh mục của Jet Propulsion Laboratory [@jplco2026; @jplcatalog2026; @jplwater2026]. Năm hằng số của carbonyl sulfide và lưỡng cực của nó lấy từ các bảng của National Institute of Standards and Technology [@nisttriatomic]. Các độ dài ở điểm thấp nhất của thung lũng lấy từ WebBook [@huberherzberg2026]. Một chương trình đã tính mọi độ dài, đám đông, độ mạnh và độ dời từ các con số này và từ các hằng số của tự nhiên. Chưa có người nào tính lại chúng trên giấy. Hai định luật của chiếc lược dẫn bạn đến một phép thử ở một tập khác, với tám vạch đo được của carbon monoxide.
 
 Độ cao của các răng đúng cho một chất khí loãng đứng trước một ngọn đèn ấm, có kể cả phần ánh sáng quay trở lại. Trong một cái máy thật, độ cao còn tuỳ vào cái máy.
 
