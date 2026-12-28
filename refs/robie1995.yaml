@@ -10,6 +10,7 @@ open: true
 note: For S13, Chapters 8 to 11, the volume of a mole of 43 elements, which gives the density, and their melting and boiling points. The values are in data/S13/element-cards. For S14, Chapter 2, the melting points of six salts, in data/S14/eight-salts.
 uses:
   E4/01: "The volume of a mole of magnesium olivine and of iron, for their densities."
+  E4/09: "The volume of a mole of albite, of kaolinite and of other minerals of the chapter."
   E4/10: "The Gibbs energies of formation of iron, nickel, quartz, fayalite, magnetite, hematite, wuestite and nickel oxide from 298 K to 1800 K, in data/E4/mineral-energies. Read on 2026-12-28."
   F6/02: "The densities of gold, silver, copper, lead, mercury, iron, tin, nickel and tungsten, in data/S14/twenty-metals."
   I1/01: Melting points and densities of the metals of group 13.

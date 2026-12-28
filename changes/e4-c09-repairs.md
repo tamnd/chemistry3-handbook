@@ -1,0 +1,2 @@
+- Fixed: E4 Chapter 9 no longer reads from the chloride that little water dried up on its way to the springs, because the source says that clay can hold chloride back. It says where the high chloride of the long-lived springs comes from, that the third way of calcite goes with carbon dioxide, and that calcium goes over 2000 times more easily than aluminium into the long-lived springs.
+- Changed: six references of E4 Chapter 9 name the chapter under their uses.
