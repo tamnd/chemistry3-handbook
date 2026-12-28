@@ -1,0 +1,15 @@
+key: aulin2019
+type: article
+title: "Ultrafast Vibrational Cooling Inside of a Molecular Container"
+authors: [Y. V. Aulin, M. Liu, P. Piotrowiak]
+journal: "Journal of Physical Chemistry Letters"
+year: 2019
+volume: "10"
+issue: "10"
+pages: "2434-2438"
+doi: 10.1021/acs.jpclett.9b00406
+accessed: 2026-12-28
+open: false
+note: "Only the abstract read. Azulene in a cage: internal conversion within about 1.5 ps, and a hot molecule of about 1080 K."
+uses:
+  P9/02: "How hot one azulene molecule is after a flash."

@@ -6,7 +6,7 @@ A lamp sends its light to all sides, and after a hundred metres little is left o
 
 ## A ray that cannot leave {#sec:lum-cannot-leave}
 
-Go back to the law of refraction (@eq:lum-refraction), and send the ray the other way, from glass into air. Now it turns *away* from the upright line. At 30° in the glass it leaves at 49.6°. Tilt the ray more. The ray outside sinks towards the face, and at some angle it lies flat on it. What happens if you tilt it once more? The sine outside would have to be larger than 1, and there is no such angle. The ray does not leave. All of it goes back into the glass.
+Go back to the law of refraction @eq:lum-refraction, and send the ray the other way, from glass into air. Now it turns *away* from the upright line. At 30° in the glass it leaves at 49.6°. Tilt the ray more. The ray outside sinks towards the face, and at some angle it lies flat on it. What happens if you tilt it once more? The sine outside would have to be larger than 1, and there is no such angle. The ray does not leave. All of it goes back into the glass.
 
 ::: definition def:lum-total-reflection (Total reflection) {concept=total-reflection lean="none: a definition of a word, with nothing to prove"}
 **Total reflection** happens at the face from a solid with a larger index $n_1$ to one with a smaller index $n_2$. A ray whose angle from the upright line is larger than the *critical angle* $\theta_\mathrm{c}$ does not pass at all:

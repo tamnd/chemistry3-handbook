@@ -18,6 +18,9 @@ chbFigure("methane-3d", (function () {
     return { whole: Math.round(100 * whole) / 100, pairs: pairs, each: whole / pairs };
   }
   function name(s) { return s.replace(/(\d)/g, '<tspan dy="3" font-size="8">$1</tspan><tspan dy="-3">\u200b</tspan>'); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -36,7 +39,7 @@ chbFigure("methane-3d", (function () {
           '<text class="lab" x="' + x + '" y="212" text-anchor="middle"' + (on ? ' font-weight="bold"' : "") + ">" + name(k.name) + "</text>");
       });
       out.push('<line x1="226" y1="196" x2="418" y2="196" stroke="currentColor" stroke-width="1"/>');
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

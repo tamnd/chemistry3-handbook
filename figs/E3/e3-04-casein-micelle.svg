@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-04-casein-micelle from figs/E3/e3-04-casein-micelle.py, function ball; fig:egg-micelle -->
-<metadata id="m3-figure">{"name": "e3-04-casein-micelle", "source": "figs/E3/e3-04-casein-micelle.py", "function": "ball", "labels": ["fig:egg-micelle"], "sha256": "a6664c90f63bffb435031dcfdfb6c0de052283fe987a24a0c2caf4bf04d4d694", "kind": "drawing", "alt": "A large ball, cut open. Inside are many short wavy red chains and small violet squares, lumps of calcium phosphate. Around the ball stands a thin layer of dark hair, kappa-casein, with minus signs at its ends."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-casein-micelle", "source": "figs/E3/e3-04-casein-micelle.py", "function": "ball", "labels": ["fig:egg-micelle"], "sha256": "cace39382592074e5b4fe878a90ab88ee654c1e87b7aa4ed2de309d6a26fbc11", "kind": "drawing", "alt": "A large ball, cut open. Inside are many short wavy red chains and small violet squares, lumps of calcium phosphate. Around the ball stands a thin layer of dark hair, kappa-casein, with minus signs at its ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

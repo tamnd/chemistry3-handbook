@@ -13,6 +13,9 @@ chbFigure("area-under-push", (function () {
   }
   function line(c, x1, y1, x2, y2) { return '<line class="' + c + '" x1="' + x1.toFixed(1) + '" y1="' + y1.toFixed(1) + '" x2="' + x2.toFixed(1) + '" y2="' + y2.toFixed(1) + '"/>'; }
   function rect(x, y, w, h, hex, o) { return '<rect x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + h.toFixed(1) + '" fill="' + hex + '" fill-opacity="' + o + '"/>'; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -45,7 +48,7 @@ chbFigure("area-under-push", (function () {
       out.push(text("lab", X0 + 8, Y1 - 10, vi ? "áp suất bên ngoài (bar)" : "pressure outside (bar)", "start"));
       out.push(text("lab", X1 + 8, Y0 + 32, vi ? "thể tích (L)" : "volume (L)", "end"));
       out.push(text("lab", X(16), Y(0.35), m.work.toFixed(2) + " kJ"));
-      return out.join("");
+      return decimals(out.join(""), t);
     }
   };
 })());

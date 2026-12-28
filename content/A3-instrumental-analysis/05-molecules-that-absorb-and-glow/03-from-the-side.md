@@ -41,7 +41,7 @@ What a cell of clean water sends to the side, with light of 350 nm going in. A m
 The high line has the wavelength of the lamp. Dust, the walls and the water itself have turned the light without changing it. The second selector stops it, if you stay away from 350 nm.
 
 The low line is a more cunning one. The water has taken a small part of the photon to swing its own OH bonds, and it has sent the rest on. The part is always the same energy, 3,400 cm⁻¹ in the unit of A2. So the line is always as far from the lamp, on the scale of energy:
-$$ \frac{1}{\lambda_\text{out}} = \frac{1}{\lambda_\text{in}} - 3{,}400\ \mathrm{cm^{-1}} . $$ {#eq:glw-raman}
+$$ \frac{1}{\lambda_\text{out}} = \frac{1}{\lambda_\text{in}} - \qty{3400}{}\ \mathrm{cm^{-1}} . $$ {#eq:glw-raman}
 
 With 350 nm in, it lies at 397 nm. For a standard of quinine with 1 mg in a litre it was about 1 % of the whole signal [@velapoldi1980, page 13]. For a hundredth of this amount it would be as large as the glow itself.
 

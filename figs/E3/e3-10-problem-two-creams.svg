@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e3-10-problem-two-creams from figs/E3/e3-10-graphs.py, function two_creams; fig:yol-problem-two-creams -->
-<metadata id="m3-figure">{"name": "e3-10-problem-two-creams", "source": "figs/E3/e3-10-graphs.py", "function": "two_creams", "labels": ["fig:yol-problem-two-creams"], "sha256": "6a94a100edff739a68a64df5273c2af69debb4f1c7388c226baa44f7b5fb1815", "kind": "graph", "alt": "Two straight lines from zero. Across: the time from 0 to 7 days. Upward: the way of a drop from 0 to 18 centimetres. The upper line, A, reaches 16.6 centimetres after three days. The lower line, B, reaches 0.6 centimetres after seven days."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-problem-two-creams", "source": "figs/E3/e3-10-graphs.py", "function": "two_creams", "labels": ["fig:yol-problem-two-creams"], "sha256": "6a2ddf0a55ee332a0e38bf217a70cc0d907f8dc2e4c10683bf6d49a7933c5072", "kind": "graph", "alt": "Two straight lines from zero. Across: the time from 0 to 7 days. Upward: the way of a drop from 0 to 18 centimetres. The upper line, A, reaches 16.6 centimetres after three days. The lower line, B, reaches 0.6 centimetres after seven days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

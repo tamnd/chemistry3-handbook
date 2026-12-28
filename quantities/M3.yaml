@@ -304,6 +304,56 @@
   dim: M^-1 L^-1 T^3 I
   unit: m/V
   home: M3/07-materials-that-answer-to-a-field
+- symbol: g
+  name: pull of the earth on each kilogram
+  dim: L T^-2
+  unit: m/s^2
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: x
+  name: shift of a weight on a spring
+  dim: L
+  unit: m
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: f_0
+  name: number of free swings in a second
+  dim: T^-1
+  unit: Hz
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: K
+  name: stiffness of a spring
+  dim: M T^-2
+  unit: N/m
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: A
+  name: area of a plate
+  dim: L^2
+  unit: m^2
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: d
+  name: distance of two plates
+  dim: L
+  unit: m
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: Q
+  name: charge on a plate
+  dim: T I
+  unit: C
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: q
+  name: charge on one square metre of a plate
+  dim: L^-2 T I
+  unit: C/m^2
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: W
+  name: energy in a capacitor
+  dim: M L^2 T^-2
+  unit: J
+  home: M3/07-materials-that-answer-to-a-field
+- symbol: r
+  name: radius of a ball
+  dim: L
+  unit: m
+  home: M3/07-materials-that-answer-to-a-field
 - symbol: H
   name: magnetic field strength
   dim: L^-1 I

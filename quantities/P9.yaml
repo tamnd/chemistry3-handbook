@@ -179,6 +179,42 @@
   dim: L^-3 T^-1
   unit: 1/(m^3 s)
   home: P9/12-air-in-the-sun
+- symbol: \sigma
+  name: cross section of a molecule for light
+  dim: L^2
+  unit: m^2
+  home: P9/12-air-in-the-sun
+- symbol: n
+  name: molecules of a gas in a volume
+  dim: L^-3
+  unit: 1/m^3
+  home: P9/12-air-in-the-sun
+- symbol: H
+  name: height over which a gas gets thinner by a factor e
+  dim: L
+  unit: m
+  home: P9/12-air-in-the-sun
+- symbol: \tau_\mathrm{n}
+  name: natural lifetime, one divided by the rate constant of the glow
+  dim: T
+  unit: s
+  home: P9/02-a-map-after-the-flash
+  chapters: [P9/03-the-glow]
+- symbol: N
+  name: number of excited molecules
+  dim: 1
+  unit: 1
+  home: P9/02-a-map-after-the-flash
+- symbol: m
+  name: number of ways out of a state
+  dim: 1
+  unit: 1
+  home: P9/02-a-map-after-the-flash
+- symbol: K
+  name: sum of the rate constants of all ways out
+  dim: T^-1
+  unit: 1/s
+  home: P9/02-a-map-after-the-flash
 - symbol: N_0
   name: photons that reach a flask while it stands in the light
   dim: N

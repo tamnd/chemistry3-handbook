@@ -1,0 +1,38 @@
+# M3, Chapter 7. An atom, a pair of ions and a molecule of water in a field. The numbers are for polyethylene, relative permittivity 2.25: the lean is 1.25 eps0 E.
+# The still picture is figs/M3/m3-07-lean.py. The checks were computed in Python. All shifts are drawn far too large, and one molecule of water in the warmth would tumble.
+inputs:
+  - key: field
+    label: {en: "Field to the right, MV/m", vi: "Điện trường sang phải, MV/m"}
+    min: -10
+    max: 10
+    step: 0.5
+    start: 0
+readout:
+  - key: air
+    label: {en: "Charge on the plates in air, µC/m²", vi: "Điện tích trên bản khi có không khí, µC/m²"}
+    digits: 1
+  - key: lean
+    label: {en: "Added by polyethylene that leans, µC/m²", vi: "Phần thêm khi polyethylene nghiêng, µC/m²"}
+    digits: 1
+  - key: all
+    label: {en: "Charge with polyethylene, µC/m²", vi: "Điện tích khi có polyethylene, µC/m²"}
+    digits: 1
+say:
+  none:
+    en: "No field. The middle of the plus charge and the middle of the minus charge of the atom are at one place, and the water molecule can point anywhere."
+    vi: "Không có điện trường. Tâm điện tích dương và tâm điện tích âm của nguyên tử trùng nhau, và phân tử nước có thể chỉ theo hướng bất kỳ."
+  right:
+    en: "The field goes to the right. The plus charges lean to the right and the minus charges to the left. Nothing leaves its place for good."
+    vi: "Điện trường hướng sang phải. Điện tích dương nghiêng sang phải, điện tích âm nghiêng sang trái. Không gì rời hẳn chỗ của mình."
+  left:
+    en: "The field goes to the left, and everything leans the other way."
+    vi: "Điện trường hướng sang trái, và mọi thứ nghiêng theo chiều ngược lại."
+checks:
+  - in: {field: 0}
+    out: {air: 0.000000000, lean: 0.000000000, all: 0.000000000, say: none}
+  - in: {field: 1}
+    out: {air: 8.854000000, lean: 11.067500000, all: 19.921500000, say: right}
+  - in: {field: 10}
+    out: {air: 88.540000000, lean: 110.675000000, all: 199.215000000, say: right}
+  - in: {field: -2.500000000}
+    out: {air: -22.135000000, lean: -27.668750000, all: -49.803750000, say: left}

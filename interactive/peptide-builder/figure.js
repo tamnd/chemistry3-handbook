@@ -27,6 +27,9 @@ chbFigure("peptide-builder", (function () {
   function seg(c, a, b, d, e) {
     return '<line class="' + c + '" x1="' + X(a).toFixed(2) + '" y1="' + Y(b).toFixed(2) + '" x2="' + X(d).toFixed(2) + '" y2="' + Y(e).toFixed(2) + '"/>';
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -58,7 +61,7 @@ chbFigure("peptide-builder", (function () {
       out.push('<polyline fill="none" stroke="currentColor" stroke-width="2" points="' + pts.join(" ") + '"/>');
       out.push('<circle fill="none" stroke="currentColor" stroke-width="1.5" r="5" cx="' + t.f2(X(m.zero)) + '" cy="' + t.f2(Y(0)) + '"/>');
       out.push('<circle fill="currentColor" r="4" cx="' + t.f2(X(v.ph)) + '" cy="' + t.f2(Y(m.charge)) + '"/>');
-      return out.join("");
+      return decimals(out.join(""), t);
     }
   };
 })());

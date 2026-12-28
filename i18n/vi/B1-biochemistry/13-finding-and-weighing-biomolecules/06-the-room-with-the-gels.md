@@ -1,7 +1,7 @@
 ---
 title: Căn phòng có những tấm gel
 source: content/B1-biochemistry/13-finding-and-weighing-biomolecules/06-the-room-with-the-gels.md
-source_hash: e4a7eee1
+source_hash: 4d56b0b8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Những gì có trong phòng: 1 tấm gel, 2 dòng điện, 3 bể nhuộm, 4 b�
 - **Chất lỏng pha mẫu** chứa chất tẩy rửa SDS, dạng bột hoặc đã tan trong nước. Bụi của nó kích ứng mũi và phổi, nên một người đã được huấn luyện cân nó trong tủ hút, còn khách thì không cân.
 - **Chất thải.** Gel và chất màu đi vào các bình có ghi nhãn, không đi vào bồn rửa.
 - **Khi rời phòng:** tháo găng trước, rồi ai cũng rửa tay. Không ai ăn uống ở đó.
-- **Khi có chuyện không ổn:** người phụ trách ngắt dòng điện ở công tắc trên tường. Sau một cú điện giật, có người gọi số cấp cứu, khi dòng điện đã ngắt. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Sau khi bị bắn vào người, da hoặc mắt được giữ ngay dưới vòi nước chảy, và người ta gọi bác sĩ.
+- **Khi có chuyện không ổn:** người phụ trách ngắt dòng điện ở công tắc trên tường. Sau một cú điện giật, có người gọi số cấp cứu, khi dòng điện đã ngắt. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Nếu chất lỏng bắn vào da hoặc vào mắt thì đưa ngay chỗ ấy vào dưới vòi nước chảy. Trong lúc đó một người gọi trung tâm chống độc hoặc số cấp cứu, và nước cứ chảy cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026]. Sau đó đi khám bác sĩ.
 
 :::
 

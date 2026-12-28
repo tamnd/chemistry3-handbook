@@ -1,0 +1,4 @@
+"The floor of a cell three times, as a square with the edges a and b. In the first picture arrows go half of a and then half of b, in the second one half of b and then half of a, in the third one straight along the diagonal. All end in the middle of the square.": "Đáy của một ô mạng, vẽ ba lần thành hình vuông với các cạnh a và b. Ở hình thứ nhất, các mũi tên đi nửa a rồi nửa b, ở hình thứ hai nửa b rồi nửa a, ở hình thứ ba đi thẳng theo đường chéo. Lần nào cũng đến giữa hình vuông."
+"\\textbf{first $a$, then $b$}": "\\textbf{$a$ trước, $b$ sau}"
+"\\textbf{first $b$, then $a$}": "\\textbf{$b$ trước, $a$ sau}"
+"\\textbf{straight}": "\\textbf{đi thẳng}"

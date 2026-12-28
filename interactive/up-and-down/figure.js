@@ -15,6 +15,9 @@ chbFigure("up-and-down", (function () {
   function line(x1, y1, x2, y2, colour, wide) {
     return '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" style="stroke:' + colour + ";stroke-width:" + wide + '"/>';
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "t" },
@@ -39,7 +42,7 @@ chbFigure("up-and-down", (function () {
         out += '<path d="' + d + '" style="fill:none;stroke:' + colour + ';stroke-width:2"/><circle cx="' + px(v.t) + '" cy="' + py(r).toFixed(1) + '" r="5.5" style="fill:' + colour + ';stroke:#fff"/>';
         out += word(X0 + WIDE + 10, py(row(100)[j] / zero[j]) + 5, ["D", vi ? "độ nhớt" : "viscosity", vi ? "độ dài" : "length"][j] + " ×" + r.toFixed(2), colour, "start");
       });
-      return out;
+      return decimals(out, t);
     },
   };
 })());

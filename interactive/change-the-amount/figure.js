@@ -47,7 +47,7 @@ chbFigure("change-the-amount", (function () {
       for (n = 567; n <= 767; n += 50) out.push('<path class="tick" d="M' + t.f2(X(n)) + " " + Y0 + 'v4"/>', text("num", X(n), Y0 + 15, String(n)));
       for (n = 220; n <= 280; n += 20) out.push('<path class="tick" d="M' + X0 + " " + t.f2(Y(n)) + 'h-4"/>', text("num", X0 - 7, Y(n) + 4, String(n), "end"));
       out.push(text("lab", X1, Y0 + 32, vi ? "số sóng, cm⁻¹" : "wavenumber, cm⁻¹", "end"), text("lab", 8, Y0 + 48, vi ? "nét đứt: 280 ppm" : "dashed: 280 ppm", "start"));
-      out.push(text("lab", 8, 34, vi ? "nhiệt độ của chặng cuối, K" : "temperature of the last stop, K", "start"), text("lab", 8, 17, t.num(v.ppm, 0) + " ppm", "start", ' style="font-size:16px"'));
+      out.push(text("lab", 8, 34, vi ? "nhiệt độ của trạm cuối, K" : "temperature of the last stop, K", "start"), text("lab", 8, 17, t.num(v.ppm, 0) + " ppm", "start", ' style="font-size:16px"'));
       return out.join("");
     },
   };

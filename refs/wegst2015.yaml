@@ -1,0 +1,15 @@
+key: wegst2015
+type: article
+authors: ["Ulrike G. K. Wegst", "Hao Bai", "Eduardo Saiz", "Antoni P. Tomsia", "Robert O. Ritchie"]
+title: "Bioinspired structural materials"
+journal: "Nature Materials"
+volume: "14"
+pages: "23 to 36"
+year: 2015
+doi: 10.1038/nmat4089
+url: https://www2.lbl.gov/ritchie/Library/PDF/2014_Wegst_NatMat_Bioinspired.pdf
+accessed: 2026-12-28
+open: true
+note: "A review, read as the open copy at the laboratory of an author. It has no free licence; single numbers are cited. Read for the toughness of the pure mineral of a shell, about 0.25 MPa m^(1/2), and of mother of pearl, up to 10."
+uses:
+  M3/12: "Toughness of the mineral of a shell, beside the shell."
