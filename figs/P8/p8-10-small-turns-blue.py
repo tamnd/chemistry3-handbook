@@ -22,5 +22,5 @@ def small_turns_blue(c):
         q = p.at(w, (650 / w) ** 4)
         dot(c, q, "square", BLUE)
         c.text((q[0] + 0.2, q[1] + 0.25), STRUT + n, pos="right", gap=0)
-    words(c, 8.85, 0.65, "wavelength, nm", size="small")
+    words(c, 7.2, 0.18, "wavelength, nm", size="small")
     says(c, 13.2, 7.35, "computed for grains far smaller than the wave")

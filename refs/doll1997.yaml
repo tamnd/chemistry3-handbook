@@ -1,0 +1,14 @@
+key: doll1997
+type: article
+authors: [Klaus Doll, Hermann Stoll]
+title: "Cohesive properties of alkali halides"
+journal: "Physical Review B"
+volume: 56
+year: 1997
+pages: "10121"
+doi: 10.1103/PhysRevB.56.10121
+url: https://arxiv.org/abs/cond-mat/9707218
+open: true
+note: "Read in the copy cond-mat/9707218 of arXiv: Table III, the column of the experiments. Edges of the cells and bulk moduli at 4.2 K of LiF, NaF, KF, LiCl, NaCl and KCl. The table takes the moduli from other papers."
+uses:
+  M2/06: "Edges and bulk moduli of six salts at 4.2 K."

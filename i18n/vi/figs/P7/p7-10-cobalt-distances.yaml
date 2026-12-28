@@ -1,0 +1,4 @@
+"scan speed, V/s": "tốc độ quét, V/s"
+"distance of the peaks, mV": "khoảng cách hai đỉnh, mV"
+"a fast couple, 57.6 mV": "một cặp nhanh, 57,6 mV"
+"The distance of the peaks in millivolts against the scan speed. Six dots climb from 71 at 0.2 volt in a second to 96 at 2 volts in a second. A dashed level line stands at 57.6.": "Khoảng cách hai đỉnh tính bằng milivôn theo tốc độ quét. Sáu chấm leo từ 71 ở 0,2 vôn trong một giây lên 96 ở 2 vôn trong một giây. Một nét đứt nằm ngang ở 57,6."

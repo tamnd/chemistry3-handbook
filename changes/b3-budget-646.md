@@ -1,0 +1,1 @@
+- Changed: The page budget of B3 is counted in the draft of the whole volume: 646 pages, of which 538 are the fourteen chapters, 48 the front matter, the back matter and the index, and 60 the solutions.

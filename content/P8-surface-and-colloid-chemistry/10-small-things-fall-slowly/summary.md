@@ -19,7 +19,7 @@ The chapter in four pictures: fall, dance, height and light. Each has one power 
 - *The light.* A small grain turns light aside with $d^6/\lambda^4$. So the path is blue, and lumps make it cloudy (@law:stl-rayleigh).
 - *The flicker.* Small grains make the light tremble fast (@thm:stl-dls).
 - *Three tools, three sizes.* Each size is a mean, and light sees the large ones (@sec:stl-three-means).
-- *The bottle.* Gold of 10 nm would stand 4.4 cm high, as long as no grain sticks to another one (@sec:stl-back-to-the-bottle).
+- *The bottle.* Gold of 10 nm would stand 4.4 cm high. The 10 nm are our guess, and the sentence holds only as long as no grain sticks to another one (@sec:stl-back-to-the-bottle).
 
 ## The formulas and their limits
 
@@ -56,6 +56,9 @@ The chapter in four pictures: fall, dance, height and light. Each has one power 
 | $l_\mathrm{g}$ | gravitational length, m | @eq:stl-length |
 | $n(z)$ | grains in a volume at the height $z$, 1/m³ | @eq:stl-height |
 | $n$ | index of refraction, no unit, only in $q$ | @eq:stl-flicker |
+| $\theta$ | angle between the beam and the eye; here no share of seats | @eq:stl-flicker |
+| $\lambda$ | wavelength of the light, m | @eq:stl-rayleigh |
+| $\tau$, $\tau_\mathrm{c}$ | time between two looks, and the time of the dance over $1/q$, s | @eq:stl-time |
 | $q$ | how fast the wave turns with the way, 1/m; here no heat | @eq:stl-flicker |
 | $g(\tau)$ | likeness of the light with itself after $\tau$; here no pull of the Earth | @eq:stl-flicker |
 | $C$ | slip in a gas, no unit | @eq:stl-slip |

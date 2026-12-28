@@ -1,0 +1,14 @@
+key: hales2017
+type: article
+authors: [Thomas Hales, Mark Adams, Gertrud Bauer, Tat Dat Dang, John Harrison, Le Truong Hoang, Cezary Kaliszyk, Victor Magron, Sean McLaughlin, Tat Thang Nguyen, Quang Truong Nguyen, Tobias Nipkow, Steven Obua, Joseph Pleso, Jason Rute, Alexey Solovyev, Thi Hoai An Ta, Nam Trung Tran, Thi Diep Trieu, Josef Urban, Ky Vu, Roland Zumkeller]
+title: "A Formal Proof of the Kepler Conjecture"
+journal: Forum of Mathematics, Pi
+volume: 5
+year: 2017
+pages: e2
+doi: 10.1017/fmp.2017.1
+accessed: 2026-12-28
+open: true
+note: "We read the abstract. A formal proof of the Kepler conjecture on dense sphere packings, in a combination of the proof assistants HOL Light and Isabelle. The paper itself is free to read and was not opened."
+uses:
+  M2/03: "The proof of the best pile that a computer checked step by step."

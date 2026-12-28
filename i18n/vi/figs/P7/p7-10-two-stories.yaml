@@ -1,0 +1,7 @@
+"scan speed, V/s": "tốc độ quét, V/s"
+"distance, mV": "cách nhau, mV"
+"\\textbf{1 mmol/L}": "\\textbf{1 mmol/L}"
+"\\textbf{a tenth of it}": "\\textbf{0,1 mmol/L}"
+"slow electron": "electron chậm"
+"resistance": "điện trở"
+"Two graphs of the distance of the peaks in millivolts against the scan speed. Left: six measured dots from 71 to 96 and two computed lines, solid and dashed, that lie on each other and go through the dots. Right, for a tenth of the partner: the solid line, a slow electron, is the same as before; the dashed one, a resistance, is nearly flat near 60.": "Hai đồ thị của khoảng cách hai đỉnh tính bằng milivôn theo tốc độ quét. Bên trái: sáu chấm đo được từ 71 đến 96 và hai đường tính ra, nét liền và nét đứt, nằm trùng nhau và đi qua các chấm. Bên phải, với một phần mười chất phản ứng: đường nét liền, electron chậm, vẫn như trước; đường nét đứt, điện trở, gần như nằm ngang ở gần 60."

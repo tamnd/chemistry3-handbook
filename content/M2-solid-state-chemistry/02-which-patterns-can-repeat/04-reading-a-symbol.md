@@ -60,7 +60,7 @@ $$ \left(-x,\ \tfrac12-y-\tfrac12,\ \tfrac12-z+\tfrac12\right) = (-x,\,-y,\ 1-z)
 This is $(-x,-y,-z)$ and one step along $c$. So the inversion through the origin is in the set. Together with "do nothing" we have four moves, and any two of them give one of the four again, up to steps of the lattice.
 :::
 
-This also shows what the word "closed" is good for. A symbol names two or three moves, enough to make all the others. $Fm\bar 3m$ has six signs, and it stands for 192 moves in one cell.
+This also shows what the word "closed" is good for. A symbol names two or three moves, enough to make all the others. $Fm\bar 3m$ has one letter and three places, and it stands for 192 moves in one cell.
 
 ## Which ones do crystals use? {#sec:rpt-most-used}
 

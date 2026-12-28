@@ -24,7 +24,7 @@ chbFigure("stl-time-to-fall", (function () {
       ["10 nm", "100 nm", "1 µm", "10 µm", "100 µm"].forEach(function (n, k) { out += '<line class="axis" x1="' + X(k + 1) + '" y1="238" x2="' + X(k + 1) + '" y2="242"/>' + text(X(k + 1), 255, n, 'text-anchor="middle"'); });
       out += '<line class="axis" x1="74" y1="238" x2="426" y2="238"/><line class="axis" x1="74" y1="238" x2="74" y2="36"/>' + path(line(2.65), GREY, 1.5, 'stroke-dasharray="6 4"') + path(line(19.3), GOLD, 1.5, 'stroke-dasharray="2 4"') + path(line(v.rho), RED, 2.4);
       u = units.filter(function (a) { return s < a[0]; })[0];
-      out += '<circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="5" style="' + ink("fill", INK) + '"/>' + text(right ? x + 12 : x + 8, y - 10, t.num(s / u[1], s / u[1] < 10 ? 1 : 0) + " " + u[2], v.p > 4.3 ? 'text-anchor="middle"' : "", INK);
+      out += '<circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="5" style="' + ink("fill", INK) + '"/>' + text(right ? x + 12 : v.p > 4.3 ? Math.min(x + 34, 454) : x + 8, y - 10, t.num(s / u[1], s / u[1] < 10 ? 1 : 0) + " " + u[2], v.p > 4.3 ? 'text-anchor="end"' : "", INK);
       out += text(420, 50, vi ? "nét đứt: thạch anh" : "dashed: quartz", 'text-anchor="end"', GREY) + text(420, 66, vi ? "nét chấm: vàng" : "dotted: gold", 'text-anchor="end"', GOLD);
       return out + text(8, 18, vi ? "thời gian để rơi 10 cm trong nước yên" : "time for 10 cm of still water") + text(426, 273, vi ? "đường kính" : "diameter", 'text-anchor="end"');
     }
