@@ -64,7 +64,7 @@ Get your sheet from the Predict box. At once the glass turns from violet to blue
 
 In 1919 the botanist Keita Shibata wrote down the same thing. In an alkaline solution the pigment was blue at first and soon turned brown [@yoshida2024]. The change at once is a hydrogen ion that leaves, and this can be turned back with a little acid. The slow change is another reaction. The ring opens, oxygen from the air attacks the open piece, and the pigment falls apart. No acid brings it back.
 
-So the pH does two jobs. It chooses the *colour* in the first second, and it chooses the *speed* at which the colour dies. A drink with a purple corn colour shows how much this counts. In the dark of a shelf the half-life of the colour was 286 weeks at pH 2, 7.6 weeks at pH 4.5, and 2.6 weeks at pH 7 [@ali2026].
+So the pH does two jobs. It chooses the *colour* in the first second, and it chooses the *speed* at which the colour dies. A drink with a purple corn colour shows how much this counts. In the dark at room temperature the half-life of the colour was 286 weeks at pH 2, 7.6 weeks at pH 4.5, and 2.6 weeks at pH 7 [@ali2026]. The test itself lasted six to seven weeks. So the 286 weeks are a long look ahead, and nobody has waited for them.
 
 ## A metal makes it blue, and it stays {#sec:rgo-metal}
 
