@@ -144,7 +144,7 @@ Grey tin has the small gap. The factor at 280 K is 0.19, against $8 \times 10^{-
 1. Grey tin: a full band, a thin empty stretch, an empty band. White tin: bands that overlap. Its atoms have six neighbours in place of four. More links make wider bands, and there are more neighbours than electron pairs to serve them. So no set of bonds takes all the electrons, and no gap is left.
 2. 154 pm and 5.47 eV, 235 pm and 1.12 eV, 245 pm and 0.665 eV, 281 pm and 0.08 eV. The longer the bond, the weaker the link, and the smaller the gap.
 3. $2k_\mathrm{B}T = 0.04826$ eV at 280 K. $\mathrm{e}^{-0.08/0.04826} = \mathrm{e}^{-1.66} = 0.19$. For silicon $\mathrm{e}^{-1.12/0.04826} = \mathrm{e}^{-23.2} = 8 \times 10^{-11}$.
-4. Very many: the factor is about two thousand million times larger. The gap is only some three times $k_\mathrm{B}T$. Grey tin conducts worse than white tin, but beside silicon it is nearly a metal.
+4. Far more: the factor is about two thousand million times larger. The gap is only some three times $k_\mathrm{B}T$. Grey tin conducts worse than white tin, but beside silicon it is nearly a metal.
 5. White tin: a bright silver piece, an atom with four neighbours and two a little farther off. Grey tin: a grey powder, an atom in a tetrahedron.
 :::
 
@@ -237,5 +237,5 @@ $4.6 \times 10^{23}$ carbon atoms and about 8 µg of boron, less than a grain of
 3. $0.758 \times 10^{-6}$ mol of boron is $0.758 \times 10^{-6} \times 10.81$ g = 8.2 µg. A seventh of a grain of salt makes a stone of nine grams blue.
 4. An acceptor. It takes an electron, and an electron hole stays in the valence band.
 5. An electron of the full band needs little energy to reach a boron level or an empty seat. So the light is taken from the side of the *long* waves, from the infrared into the red. The red end goes first, and blue is left. This is the reverse of a gap.
-6. Yes. Its electron holes can move, and natural blue diamonds are in fact semiconductors [@wikipediadiamondtype2026].
+6. Yes. Its electron holes can move, and natural blue diamonds are in fact semiconductors [@wikipediadiamondtype2026; @wikipediadiamond2026].
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-08-hole-walks-the-other-way from figs/M2/m2-08-hole-walks-the-other-way.py, function walk; no label -->
-<metadata id="m3-figure">{"name": "m2-08-hole-walks-the-other-way", "source": "figs/M2/m2-08-hole-walks-the-other-way.py", "function": "walk", "labels": [], "sha256": "49b490f4d70c7f57e1bf543b0d8bfe801b96e91f54a9214e2322ad39218ecba5", "kind": "drawing", "alt": "Four rows of eight seats, one below the other. In the first row the first seat is empty. In each later row the electron at the right of the empty seat has moved one seat to the left, so that the empty seat is one place farther to the right. One electron is drawn full: it moves only once."}</metadata>
+<!-- figure m2-08-hole-walks-the-other-way from figs/M2/m2-08-hole-walks-the-other-way.py, function walk; fig:mse-hole -->
+<metadata id="m3-figure">{"name": "m2-08-hole-walks-the-other-way", "source": "figs/M2/m2-08-hole-walks-the-other-way.py", "function": "walk", "labels": ["fig:mse-hole"], "sha256": "ee7d02f0c88aa36463df01469096c8f82a27a2faca09f65141d5a44350814d76", "kind": "drawing", "alt": "Four rows of eight seats, one below the other. In the first row the first seat is empty. In each later row the electron at the right of the empty seat has moved one seat to the left, so that the empty seat is one place farther to the right. One electron is drawn full: it moves only once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

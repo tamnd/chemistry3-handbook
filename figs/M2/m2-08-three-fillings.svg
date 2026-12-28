@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
-<!-- figure m2-08-three-fillings from figs/M2/m2-08-three-fillings.py, function fillings; no label -->
-<metadata id="m3-figure">{"name": "m2-08-three-fillings", "source": "figs/M2/m2-08-three-fillings.py", "function": "fillings", "labels": [], "sha256": "6a4551e46af50fc01a3dc73a57b9a09b0296ccefa54d385102f104550ba35820", "kind": "graph", "alt": "Four pairs of bands. First: one band, half full. Second: a full band that reaches higher than the bottom of the next band, so that both are partly full. Third: a full band, a small gap and an empty band. Fourth: a full band, a large gap and an empty band. The first two are marked as conductors, the other two have a gap."}</metadata>
+<!-- figure m2-08-three-fillings from figs/M2/m2-08-three-fillings.py, function fillings; fig:mse-three-fillings -->
+<metadata id="m3-figure">{"name": "m2-08-three-fillings", "source": "figs/M2/m2-08-three-fillings.py", "function": "fillings", "labels": ["fig:mse-three-fillings"], "sha256": "9f96ac20e752731d31162c340f2da8fc8fda91552978c8a44d010094422b7eab", "kind": "graph", "alt": "Four pairs of bands. First: one band, half full. Second: a full band that reaches higher than the bottom of the next band, so that both are partly full. Third: a full band, a small gap and an empty band. Fourth: a full band, a large gap and an empty band. The first two are marked as conductors, the other two have a gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure m2-08-two-lines-that-cross from figs/M2/m2-08-two-lines-that-cross.py, function lines; no label -->
-<metadata id="m3-figure">{"name": "m2-08-two-lines-that-cross", "source": "figs/M2/m2-08-two-lines-that-cross.py", "function": "lines", "labels": [], "sha256": "eee7737f323fd9c0f43f1e8e0727395caee9da7bb37935876214f36d82b9f89c", "kind": "graph", "alt": "Two graphs against the temperature from 200 to 500 kelvin, with powers of ten upwards. Left, a metal: the number of carriers is flat, and the free path and the conductivity fall slowly. Right, germanium: the free path falls as slowly, the number rises by five powers of ten, and the conductivity goes with the number."}</metadata>
+<!-- figure m2-08-two-lines-that-cross from figs/M2/m2-08-two-lines-that-cross.py, function lines; fig:mse-two-lines -->
+<metadata id="m3-figure">{"name": "m2-08-two-lines-that-cross", "source": "figs/M2/m2-08-two-lines-that-cross.py", "function": "lines", "labels": ["fig:mse-two-lines"], "sha256": "678463e175b18af1a859d4d0ebcddbb27cf29db2175d823f6f5e29decac29472", "kind": "graph", "alt": "Two graphs against the temperature from 200 to 500 kelvin, with powers of ten upwards. Left, a metal: the number of carriers is flat, and the free path and the conductivity fall slowly. Right, germanium: the free path falls as slowly, the number rises by five powers of ten, and the conductivity goes with the number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
-<!-- figure m2-08-opening-row-of-stones from figs/M2/m2-08-opening-row-of-stones.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "m2-08-opening-row-of-stones", "source": "figs/M2/m2-08-opening-row-of-stones.py", "function": "opening", "labels": [], "sha256": "87c2ba6d3e86bf7bb2847ba85764c491311f5f3617140b3b3439b0d1bfd9e0f5", "kind": "drawing", "alt": "Four stones in a row with their names and looks: diamond, colourless; zinc blende, white as a powder; gallium phosphide, orange; silicon, grey like a metal. Under each one the same cube with the same net of atoms, each atom with four neighbours."}</metadata>
+<!-- figure m2-08-opening-row-of-stones from figs/M2/m2-08-opening-row-of-stones.py, function opening; fig:mse-opening -->
+<metadata id="m3-figure">{"name": "m2-08-opening-row-of-stones", "source": "figs/M2/m2-08-opening-row-of-stones.py", "function": "opening", "labels": ["fig:mse-opening"], "sha256": "f0d437027b2506719f96a18d97c61607e4344b7f071f1801b3ac603bb22c930b", "kind": "drawing", "alt": "Four stones in a row with their names and looks: diamond, colourless; zinc blende, white as a powder; gallium phosphide, orange; silicon, grey like a metal. Under each one the same cube with the same net of atoms, each atom with four neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

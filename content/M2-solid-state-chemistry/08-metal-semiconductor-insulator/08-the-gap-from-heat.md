@@ -34,7 +34,7 @@ Light says that germanium has a gap of 0.665 eV at room temperature [@strehlow19
 
 1. **Look.** Is it a metal? By which factor does the conductivity grow from 30 to 170 °C?
 2. **Change the axes.** For each line compute $1000/T$, with $T$ in kelvin, and $\ln \kappa$. (Add 273.15 to the Celsius temperature.)
-3. **Draw** $\ln \kappa$ against $1000/T$. Lay a ruler through the points, so that as many lie above it as below.
+3. *Draw* $\ln \kappa$ against $1000/T$. Lay a ruler through the points, so that as many lie above it as below.
 4. **The slope.** Take two places on your *line*, far apart, and not two points of the table. Compute the slope in kelvin.
 5. **The gap.** By @eq:mse-log the slope is $-E_\mathrm{g}/2k_\mathrm{B}$. Compute $E_\mathrm{g}$, with $k_\mathrm{B} = 8.617 \times 10^{-5}$ eV/K.
 6. **Doubt.** Do it once more with only the five coldest points. How far does the answer move?

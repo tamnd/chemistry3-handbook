@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-08-glass-of-water-half-full from figs/M2/m2-08-glass-of-water-half-full.py, function bottles; no label -->
-<metadata id="m3-figure">{"name": "m2-08-glass-of-water-half-full", "source": "figs/M2/m2-08-glass-of-water-half-full.py", "function": "bottles", "labels": [], "sha256": "0d2809c2b998f32bf400a23cd6cd657e857a296b9759ce9839e2c93dbd7fef1e", "kind": "drawing", "alt": "Three pairs of closed bottles, upright and tilted. The half full bottle: when it is tilted, the water moves to one side. The full bottle: it looks the same tilted. The full bottle with an empty one above it: a few drops in the upper one move, and a bubble in the lower one moves too."}</metadata>
+<!-- figure m2-08-glass-of-water-half-full from figs/M2/m2-08-glass-of-water-half-full.py, function bottles; fig:mse-bottle -->
+<metadata id="m3-figure">{"name": "m2-08-glass-of-water-half-full", "source": "figs/M2/m2-08-glass-of-water-half-full.py", "function": "bottles", "labels": ["fig:mse-bottle"], "sha256": "921ad3f9f21cd9b4d9ee6fddb82f67808e749ce77443e29295f37bf5f698a696", "kind": "drawing", "alt": "Three pairs of closed bottles, upright and tilted. The half full bottle: when it is tilted, the water moves to one side. The full bottle: it looks the same tilted. The full bottle with an empty one above it: a few drops in the upper one move, and a bubble in the lower one moves too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m2-08-three-views-silicon from figs/M2/m2-08-three-views-silicon.py, function views; fig:mse-three-views -->
-<metadata id="m3-figure">{"name": "m2-08-three-views-silicon", "source": "figs/M2/m2-08-three-views-silicon.py", "function": "views", "labels": ["fig:mse-three-views"], "sha256": "c34bc04edf43ed1e8d314a468dc3409b7eea658a307aad9a40145ac2b64efbf3", "kind": "three-views", "alt": "Three pictures of silicon. For the eye: a grey piece. The atoms: a cube with the net of silicon, where one electron has left a bond and an empty place stays behind. On paper: a filled band below, an empty band above, one electron in the upper band and one empty place in the lower band, with the gap between them."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-three-views-silicon", "source": "figs/M2/m2-08-three-views-silicon.py", "function": "views", "labels": ["fig:mse-three-views"], "sha256": "facf2c96d6e424c7def150f7cb009d310b2aec763d7e5213d6e57ed991d91ede", "kind": "three-views", "alt": "Three pictures of silicon. For the eye: a grey piece. The atoms: a cube with the net of silicon, where one electron has left a bond and an empty place stays behind. On paper: a filled band below, an empty band above, one electron in the upper band and one empty place in the lower band, with the gap between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

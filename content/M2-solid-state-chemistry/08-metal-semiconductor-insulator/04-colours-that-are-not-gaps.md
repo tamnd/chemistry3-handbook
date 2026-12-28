@@ -33,7 +33,7 @@ Salt can be yellow. Its gap is about 8.5 eV and has nothing to do with it. In ye
 (The table in @sec:mse-row gives 8.97 eV for salt, and here stands 8.5. Both are in print, from different measurements [@strehlow1973; @chen2010]. Both lie in the far ultraviolet, so for the colour it makes no difference.)
 
 ::: example ex:mse-step-test (Two yellow crystals)
-*A crystal of cadmium sulfide and a crystal of yellow salt look alike. How do you tell from the light alone which colour is a gap?*
+*A crystal of cadmium sulfide and a crystal of yellow salt look alike. How do you tell only from the light which colour is a gap?*
 
 *Ask the violet.* Cadmium sulfide stops everything with more than 2.42 eV. At 400 nm (3.1 eV) nothing gets through. In yellow salt the bite is deepest at 465 nm, that is $1240/465 = 2.67$ eV, and it ends again. Beyond it, in the near ultraviolet, the salt lets light pass.
 

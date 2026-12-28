@@ -63,7 +63,7 @@ The d orbitals of nickel in the oxide are small and lie deep in their ion. Their
 
 Which sentence of Chapter 7 broke? Not "orbitals overlap and make waves", and not "count the seats". It was the silent one: *each electron can be treated as if the others were a smooth cloud.* For wide bands it is a good sentence, for narrow ones it is false.
 
-This is how a good model ends. It does not fade away in a fog. It says clearly where it holds, and the place where it breaks tells you what was missing. There are other places too. In @sec:rtb-by-itself a chain that should be a metal opened a gap by moving its atoms. There the atoms were the reason, and here it is the electrons themselves.
+This is how a good model ends. It does not fade away in a fog. It says where it holds, and the place where it breaks tells you what was missing. There are other places too. In @sec:rtb-by-itself a chain that should be a metal opened a gap by moving its atoms. There the atoms were the reason, and here it is the electrons themselves.
 
 ::: check chk:mse-refuses
 1. Magnesium oxide has the same structure as nickel oxide and is an insulator too. Is it a Mott insulator?

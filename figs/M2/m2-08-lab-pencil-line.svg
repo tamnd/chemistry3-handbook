@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure m2-08-lab-pencil-line from figs/M2/m2-08-lab-pencil-line.py, function lab; fig:mse-lab-pencil -->
-<metadata id="m3-figure">{"name": "m2-08-lab-pencil-line", "source": "figs/M2/m2-08-lab-pencil-line.py", "function": "lab", "labels": ["fig:mse-lab-pencil"], "sha256": "017ce39aad7f92d7961219f09528602779570ebcb84224be679223b7a11dbeb6", "kind": "apparatus", "alt": "A sheet of paper with a grey bar and six marks from 0 to 10 centimetres. A red tip stands on the mark 0 and a black tip on the mark 6. Two cables lead to a multimeter above the paper. Its dial points to the sign for ohm."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-lab-pencil-line", "source": "figs/M2/m2-08-lab-pencil-line.py", "function": "lab", "labels": ["fig:mse-lab-pencil"], "sha256": "65f36e1631c16b97081a773b79138954f28df832e4508bcd1bb28ca40a183b48", "kind": "apparatus", "alt": "A sheet of paper with a grey bar and six marks from 0 to 10 centimetres. A red tip stands on the mark 0 and a black tip on the mark 6. Two cables lead to a multimeter above the paper. Its dial points to the sign for ohm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,12 +96,12 @@
 <path clip-rule="nonzero" d="M 0.56 24 L 136 24 L 136 191 L 0.56 191 Z M 0.56 24 "/>
 </clipPath>
 </defs>
+<path fill="#fbfbf7" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 21.74 -179.38 L 358.19 -179.38 L 358.19 -103.41 L 21.74 -103.41 Z M 21.74 -179.38 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 <path fill="#6b7280" stroke-width="0.797" stroke="#4b5563" stroke-miterlimit="10" d="M 54.31 -153.61 L 314.76 -153.61 L 314.76 -127.56 L 54.31 -127.56 Z M 54.31 -153.61 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 <path fill="#fde68a" d="M 215.11 83.89 L 216.16 83.75 L 217.14 83.32 L 217.99 82.7 L 218.61 81.86 L 219.04 80.87 L 219.18 79.82 L 219.18 17.72 L 219.04 16.68 L 218.61 15.69 L 217.99 14.84 L 217.14 14.2 L 216.16 13.8 L 215.11 13.66 L 147.59 13.66 L 146.55 13.8 L 145.56 14.2 L 144.75 14.84 L 144.1 15.69 L 143.7 16.68 L 143.56 17.72 L 143.56 79.82 L 143.7 80.87 L 144.1 81.86 L 144.75 82.7 L 145.56 83.32 L 146.55 83.75 L 147.59 83.89 Z M 215.11 83.89 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 221.16 -81.72 L 222.21 -81.58 L 223.2 -81.16 L 224.05 -80.53 L 224.68 -79.68 L 225.1 -78.69 L 225.24 -77.64 L 225.24 -15.25 L 225.1 -14.2 L 224.68 -13.21 L 224.05 -12.36 L 223.2 -11.71 L 222.21 -11.31 L 221.16 -11.17 L 153.33 -11.17 L 152.28 -11.31 L 151.29 -11.71 L 150.47 -12.36 L 149.81 -13.21 L 149.42 -14.2 L 149.27 -15.25 L 149.27 -77.64 L 149.42 -78.69 L 149.81 -79.68 L 150.47 -80.53 L 151.29 -81.16 L 152.28 -81.58 L 153.33 -81.72 Z M 221.16 -81.72 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 </g>
-<path fill="#fbfbf7" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 21.74 -179.38 L 358.19 -179.38 L 358.19 -103.41 L 21.74 -103.41 Z M 21.74 -179.38 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 54.31 -159.05 L 54.31 -153.61 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 106.38 -159.05 L 106.38 -153.61 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 158.49 -159.05 L 158.49 -153.61 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>

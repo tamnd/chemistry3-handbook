@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
-<!-- figure m2-08-twenty-five-powers from figs/M2/m2-08-twenty-five-powers.py, function powers; no label -->
-<metadata id="m3-figure">{"name": "m2-08-twenty-five-powers", "source": "figs/M2/m2-08-twenty-five-powers.py", "function": "powers", "labels": [], "sha256": "9e3506a3f35aa8b99b66923e43973bb5cae5f5494cf1b7c5c761940a6a8bc264", "kind": "graph", "alt": "A line of powers of ten from minus 18 to 8, for the conductivity in siemens per metre. From the left: fused quartz, sulfur, hard rubber, glass, diamond, a wide empty stretch, silicon, germanium, graphite across and along its sheets, nichrome, iron and silver."}</metadata>
+<!-- figure m2-08-twenty-five-powers from figs/M2/m2-08-twenty-five-powers.py, function powers; fig:mse-powers -->
+<metadata id="m3-figure">{"name": "m2-08-twenty-five-powers", "source": "figs/M2/m2-08-twenty-five-powers.py", "function": "powers", "labels": ["fig:mse-powers"], "sha256": "98030c9de37c54cc13e3ef177a974646b8bb9485de9e4d8074013d43a89f24f5", "kind": "graph", "alt": "A line of powers of ten from minus 18 to 8, for the conductivity in siemens per metre. From the left: fused quartz, sulfur, hard rubber, glass, diamond, a wide empty stretch, silicon, germanium, graphite across and along its sheets, nichrome, iron and silver."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

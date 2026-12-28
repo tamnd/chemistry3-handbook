@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-08-why-the-two from figs/M2/m2-08-why-the-two.py, function two; no label -->
-<metadata id="m3-figure">{"name": "m2-08-why-the-two", "source": "figs/M2/m2-08-why-the-two.py", "function": "two", "labels": [], "sha256": "dfeac5ad37a54a648e59c38e6d023f3e2954a6a3d4b25ae83b22bd13306cd65c", "kind": "graph", "alt": "Two pictures of a lower and an upper band. Left: an electron jumps up, and the text says that one jump costs the whole gap. Right: three electrons above and three electron holes below, one electron falls into an electron hole, and the text says that two have to meet, n times n."}</metadata>
+<!-- figure m2-08-why-the-two from figs/M2/m2-08-why-the-two.py, function two; fig:mse-why-two -->
+<metadata id="m3-figure">{"name": "m2-08-why-the-two", "source": "figs/M2/m2-08-why-the-two.py", "function": "two", "labels": ["fig:mse-why-two"], "sha256": "2913c3908261e64bfe6e37057cf42e53f1519ccddad9fc9ca070a79e8ecc0cc3", "kind": "graph", "alt": "Two pictures of a lower and an upper band. Left: an electron jumps up, and the text says that one jump costs the whole gap. Right: three electrons above and three electron holes below, one electron falls into an electron hole, and the text says that two have to meet, n times n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

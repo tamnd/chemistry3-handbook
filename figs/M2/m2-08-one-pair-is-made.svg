@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-08-one-pair-is-made from figs/M2/m2-08-one-pair-is-made.py, function pair; no label -->
-<metadata id="m3-figure">{"name": "m2-08-one-pair-is-made", "source": "figs/M2/m2-08-one-pair-is-made.py", "function": "pair", "labels": [], "sha256": "ffec69d942e25df62d456a7ffdd646981c93d821b9b2d0d325808c464ab1ab68", "kind": "graph", "alt": "Two pictures of a full band below and an empty band above. In the left one all rungs below are filled. In the right one an arrow leads from an empty ring in the lower band to a blue disc in the upper band. The ring is marked as electron hole, the disc as electron."}</metadata>
+<!-- figure m2-08-one-pair-is-made from figs/M2/m2-08-one-pair-is-made.py, function pair; fig:mse-pair -->
+<metadata id="m3-figure">{"name": "m2-08-one-pair-is-made", "source": "figs/M2/m2-08-one-pair-is-made.py", "function": "pair", "labels": ["fig:mse-pair"], "sha256": "b17d84a0e23313cfb3b3d71555d45b3eaa9075b6e627cd10de190a8b01ff55a0", "kind": "graph", "alt": "Two pictures of a full band below and an empty band above. In the left one all rungs below are filled. In the right one an arrow leads from an empty ring in the lower band to a blue disc in the upper band. The ring is marked as electron hole, the disc as electron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

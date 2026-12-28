@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
-<!-- figure m2-08-check-which-conducts from figs/M2/m2-08-check-which-conducts.py, function check; no label -->
-<metadata id="m3-figure">{"name": "m2-08-check-which-conducts", "source": "figs/M2/m2-08-check-which-conducts.py", "function": "check", "labels": [], "sha256": "98eebebcc02830b4b492b58c7aabc117a2639ab929c3e3ae5c4dc9fae773f119", "kind": "graph", "alt": "Four pictures of bands. a: a full band, a wide gap, an empty band. b: a band that is one quarter full. c: a full band and an empty band with a small gap. d: a full band, above it a gap, and a second band that is three quarters full."}</metadata>
+<!-- figure m2-08-check-which-conducts from figs/M2/m2-08-check-which-conducts.py, function check; fig:mse-check-conducts -->
+<metadata id="m3-figure">{"name": "m2-08-check-which-conducts", "source": "figs/M2/m2-08-check-which-conducts.py", "function": "check", "labels": ["fig:mse-check-conducts"], "sha256": "b5c024833f3ed6705eb7b44edea5dfc42262b6290b8e2073bc3efeb921a3dd10", "kind": "graph", "alt": "Four pictures of bands. a: a full band, a wide gap, an empty band. b: a band that is one quarter full. c: a full band and an empty band with a small gap. d: a full band, above it a gap, and a second band that is three quarters full."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

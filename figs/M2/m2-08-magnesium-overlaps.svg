@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.78pt" height="213.67pt" viewBox="0 0 367.78 213.67">
 <!-- figure m2-08-magnesium-overlaps from figs/M2/m2-08-magnesium-overlaps.py, function overlap; fig:mse-magnesium -->
-<metadata id="m3-figure">{"name": "m2-08-magnesium-overlaps", "source": "figs/M2/m2-08-magnesium-overlaps.py", "function": "overlap", "labels": ["fig:mse-magnesium"], "sha256": "78df7bb4cf233d10351a4f57115dc61bb59f20c4212696a5841af4379290aa54", "kind": "graph", "alt": "Energy over the distance of the atoms, from 700 pm at the right to 260 pm at the left. Two lines, 3s and 3p, open into two bands as the atoms come closer. At 382 pm the bands touch, and at the distance in the metal, 320 pm, they overlap by about 2.7 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-magnesium-overlaps", "source": "figs/M2/m2-08-magnesium-overlaps.py", "function": "overlap", "labels": ["fig:mse-magnesium"], "sha256": "fe3deccc1b0a7baafde231c76eb63607c3d340d4b99276bc3f4ce845dfb703f7", "kind": "graph", "alt": "Energy over the distance of the atoms, from 700 pm at the right to 260 pm at the left. Two lines, 3s and 3p, open into two bands as the atoms come closer. At 382 pm the bands touch, and at the distance in the metal, 320 pm, they overlap by about 2.7 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

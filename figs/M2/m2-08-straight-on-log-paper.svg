@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure m2-08-straight-on-log-paper from figs/M2/m2-08-straight-on-log-paper.py, function paper; no label -->
-<metadata id="m3-figure">{"name": "m2-08-straight-on-log-paper", "source": "figs/M2/m2-08-straight-on-log-paper.py", "function": "paper", "labels": [], "sha256": "047ebb10cfb84e9d54be32f483d213f13bd2723603e034a9b1ad148d5e665d4f", "kind": "graph", "alt": "Three straight lines that start together at the upper left and fall to the right, against one thousand over the temperature. Germanium falls least, to ten to the minus 6 at 300 kelvin, silicon to minus 9, diamond steeply to minus 46."}</metadata>
+<!-- figure m2-08-straight-on-log-paper from figs/M2/m2-08-straight-on-log-paper.py, function paper; fig:mse-log-paper -->
+<metadata id="m3-figure">{"name": "m2-08-straight-on-log-paper", "source": "figs/M2/m2-08-straight-on-log-paper.py", "function": "paper", "labels": ["fig:mse-log-paper"], "sha256": "1f61ee0e4bf8389dd985298aab14702e0a10a5cc312e1851b30a279c9bb92dd5", "kind": "graph", "alt": "Three straight lines that start together at the upper left and fall to the right, against one thousand over the temperature. Germanium falls least, to ten to the minus 6 at 300 kelvin, silicon to minus 9, diamond steeply to minus 46."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure m2-08-check-metal-or-not from figs/M2/m2-08-check-metal-or-not.py, function metal; no label -->
-<metadata id="m3-figure">{"name": "m2-08-check-metal-or-not", "source": "figs/M2/m2-08-check-metal-or-not.py", "function": "metal", "labels": [], "sha256": "cca1c92380efb4b450a39eb0204abafed39fe5f8c9fd9295bbf6bfce0cf2985f", "kind": "graph", "alt": "A graph of the conductivity against the temperature from 250 to 450 kelvin, each as a share of its value at 300 kelvin. Curve a falls slowly from 1.2 to 0.7. Curve b starts near zero, passes 1 at 300 kelvin and shoots up."}</metadata>
+<!-- figure m2-08-check-metal-or-not from figs/M2/m2-08-check-metal-or-not.py, function metal; fig:mse-check-metal -->
+<metadata id="m3-figure">{"name": "m2-08-check-metal-or-not", "source": "figs/M2/m2-08-check-metal-or-not.py", "function": "metal", "labels": ["fig:mse-check-metal"], "sha256": "08eb6afa452d7111d11470bfa752f9acf04f063e24c3b0b3c2edc54b9540b3c1", "kind": "graph", "alt": "A graph of the conductivity against the temperature from 250 to 450 kelvin, each as a share of its value at 300 kelvin. Curve a falls slowly from 1.2 to 0.7. Curve b starts near zero, passes 1 at 300 kelvin and shoots up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

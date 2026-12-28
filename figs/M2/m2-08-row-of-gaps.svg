@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.2pt" height="216.33pt" viewBox="0 0 366.2 216.33">
 <!-- figure m2-08-row-of-gaps from figs/M2/m2-08-row-of-gaps.py, function row; fig:mse-gaps -->
-<metadata id="m3-figure">{"name": "m2-08-row-of-gaps", "source": "figs/M2/m2-08-row-of-gaps.py", "function": "row", "labels": ["fig:mse-gaps"], "sha256": "a748287c0f16cf9b361c8473feef54b4c82c4994c9c1e647d77441053251448b", "kind": "graph", "alt": "Ten bars for the gaps of germanium, silicon, cadmium selenide, gallium phosphide, zinc telluride, cadmium sulfide, zinc selenide, gallium nitride, zinc sulfide and diamond, from 0.67 to 5.47 electronvolts. A belt from 1.8 to 3.1 electronvolts shows the visible light, red below and violet above. Squares under the bars go from black over orange and yellow to white."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-row-of-gaps", "source": "figs/M2/m2-08-row-of-gaps.py", "function": "row", "labels": ["fig:mse-gaps"], "sha256": "d409fd32994fd3bcb63d6fd7f060a09564b0347d37ea5af6b79c08b70df322f1", "kind": "graph", "alt": "Ten bars for the gaps of germanium, silicon, cadmium selenide, gallium phosphide, zinc telluride, cadmium sulfide, zinc selenide, gallium nitride, zinc sulfide and diamond, from 0.67 to 5.47 electronvolts. A belt from 1.8 to 3.1 electronvolts shows the visible light, red below and violet above. Squares under the bars go from black over orange and yellow to white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
