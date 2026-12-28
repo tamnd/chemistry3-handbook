@@ -72,15 +72,15 @@ Ba cách nhìn một cốc nước. Bên trái, điều bạn thấy: nước n�
 
 ## Cát không phải là cái sàng {#sec:tap-sand}
 
-Sau bể lắng còn lại một ít bông cặn nhỏ. Bây giờ nước đi qua một lớp cát dày từ 0,6 đến 1,2 m, với những hạt từ 0,5 đến 1 mm [@wikipediarapidsand2026]. Hãy nhìn một hạt 0,5 mm. Nếu ba hạt tròn chạm nhau, khe giữa chúng để lọt một quả cầu bằng 15 phần trăm kích thước của chúng. Như thế là 0,08 mm, tức là 80 µm. Một mầm bệnh dài khoảng 1 µm. Khe ấy rộng gấp tám mươi lần nó.
+Sau bể lắng còn lại một ít bông cặn nhỏ. Bây giờ nước đi qua một lớp cát dày từ 0,6 đến 1,2 m, với những hạt từ 0,5 đến 1 mm [@wikipediarapidsand2026]. Hãy nhìn một hạt 0,5 mm. Nếu ba hạt tròn chạm nhau, khe giữa chúng để lọt một quả cầu bằng 15 phần trăm kích thước của chúng. Như thế là 0,08 mm, tức là 80 µm. Một vi trùng dài khoảng 1 µm. Khe ấy rộng gấp tám mươi lần nó.
 
 Vậy cát không thể là một cái sàng. Thế mà nó vẫn làm được việc. *Vì sao?*
 
 ::: figure fig:tap-sand {fig=e2-09-sand-from-inside width=1}
-Bên trong một lớp cát. Khe thì rộng và đường đi thì dài. Ở mỗi hạt cát nước phải rẽ, và thứ ở trong nước chạm vào cát hết lần này đến lần khác. Thứ gì đã mất điện tích thì dính lại. Hình vẽ: mầm bệnh thật nhỏ hơn ở đây nhiều.
+Bên trong một lớp cát. Khe thì rộng và đường đi thì dài. Ở mỗi hạt cát nước phải rẽ, và thứ ở trong nước chạm vào cát hết lần này đến lần khác. Thứ gì đã mất điện tích thì dính lại. Hình vẽ: vi trùng thật nhỏ hơn ở đây nhiều.
 :::
 
-Đường đi thì dài. Trong một mét cát, nước đi qua chừng hai nghìn lớp hạt, và ở mỗi lớp nó lại rẽ. Một bông cặn hoặc một mầm bệnh chạm vào cát nhiều lần. Nếu nó có thể dính thì chỉ cần dính một lần. Điện tích lại quyết định. Cát cũng mang điện âm, nên hạt nào còn giữ điện tích của mình thì bị đẩy ra và chui ra ở phía dưới. Nếu muối hỏng việc thì cát cũng hỏng việc. Hai bước là một.
+Đường đi thì dài. Trong một mét cát, nước đi qua chừng hai nghìn lớp hạt, và ở mỗi lớp nó lại rẽ. Một bông cặn hoặc một vi trùng chạm vào cát nhiều lần. Nếu nó có thể dính thì chỉ cần dính một lần. Điện tích lại quyết định. Cát cũng mang điện âm, nên hạt nào còn giữ điện tích của mình thì bị đẩy ra và chui ra ở phía dưới. Nếu muối hỏng việc thì cát cũng hỏng việc. Hai bước là một.
 
 Sau vài giờ, lớp cát đã đầy. Khi ấy người ta cho nước đi qua từ phía dưới lên, nhanh đến mức cát nổi lơ lửng, và bùn trôi theo nước rửa. Nhiều nhà máy làm việc này vài lần một ngày [@wikipediarapidsand2026]. Tập T1 đi theo phần nước này trong bảng cân bằng của cả một nhà máy.
 
@@ -90,7 +90,7 @@ Sau vài giờ, lớp cát đã đầy. Khi ấy người ta cho nước đi qua
 1. Hạt nào cần khoảng một tuần? Hạt nào xuống đến đáy trong thời gian của cái bể tự nghĩ ra?
 2. Hai hạt cùng một loại đá có cỡ 2 µm và 6 µm. Hạt to nhanh hơn bao nhiêu lần?
 3. Nước lạnh sánh hơn nước ấm. Ở 5 °C, độ nhớt gấp khoảng 1,5 lần độ nhớt ở 20 °C. Mùa nào nhà máy cần bông cặn to hơn, hoặc cần nhiều thời gian hơn?
-4. Vì sao một lớp cát giữ được những mầm bệnh nhỏ hơn khe của nó tám mươi lần?
+4. Vì sao một lớp cát giữ được những vi trùng nhỏ hơn khe của nó tám mươi lần?
 :::
 
 ::: figure fig:tap-check-sink {fig=e2-09-check-sink width=1}

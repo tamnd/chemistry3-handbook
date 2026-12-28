@@ -9,16 +9,16 @@ reviewed_by: ""
 ## Các câu tự kiểm tra
 
 ::: answer chk:tap-step
-1. Trong @fig:tap-check-step thiếu lớp cát. Nước trở nên đục, vì những bông cặn nhỏ cuối cùng lọt qua. Người ta thấy điều đó trước khi nếm ra, và mầm bệnh đi cùng với bông cặn.
+1. Trong @fig:tap-check-step thiếu lớp cát. Nước trở nên đục, vì những bông cặn nhỏ cuối cùng lọt qua. Người ta thấy điều đó trước khi nếm ra, và vi trùng đi cùng với bông cặn.
 2. $1000 \times 0{,}1^3 = 1$. Trong một nghìn còn lại một, vậy ba bước 90 phần trăm làm được bằng một bước 99,9 phần trăm.
-3. Hãy hỏi lúc đầu có bao nhiêu, và thuộc loại nào. Trong một triệu mầm bệnh thì còn lại một nghìn. Và 99,9 phần trăm của một loại không nói gì về một loại khác, chẳng hạn một kí sinh trùng có vỏ.
+3. Hãy hỏi lúc đầu có bao nhiêu, và thuộc loại nào. Trong một triệu vi trùng thì còn lại một nghìn. Và 99,9 phần trăm của một loại không nói gì về một loại khác, chẳng hạn một kí sinh trùng có vỏ.
 :::
 
 ::: answer chk:tap-sink
 1. Hạt B, 2,3 µm, cần một tuần. Hạt C, 16 µm, xuống đến đáy trong 3,6 giờ. Hạt A, 1 µm, cần 39 ngày.
 2. Chín lần. Tốc độ đi theo bình phương của đường kính, và $3^2 = 9$.
 3. Vào mùa đông. Tốc độ chia cho độ nhớt, nên mọi thứ chìm chậm hơn 1,5 lần.
-4. Trên một con đường dài, nước chạm vào hết hạt này đến hạt khác. Một mầm bệnh đã mất điện tích, hoặc nằm trong bông cặn, sẽ dính vào một hạt nào đó. Cát là một bức tường để dính vào, chứ không phải một tấm lưới có lỗ.
+4. Trên một con đường dài, nước chạm vào hết hạt này đến hạt khác. Một vi trùng đã mất điện tích, hoặc nằm trong bông cặn, sẽ dính vào một hạt nào đó. Cát là một bức tường để dính vào, chứ không phải một tấm lưới có lỗ.
 :::
 
 ::: answer chk:tap-chlorine
@@ -100,10 +100,10 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tap-two-doors
-1. Trong $N$ mầm bệnh, $N p_1$ lọt qua cửa thứ nhất. Trong số này, phần $p_2$ lọt qua cửa thứ hai, tức là $N p_1 p_2$.
+1. Trong $N$ vi trùng, $N p_1$ lọt qua cửa thứ nhất. Trong số này, phần $p_2$ lọt qua cửa thứ hai, tức là $N p_1 p_2$.
 2. $-\log_{10}(p_1 p_2) = -\log_{10} p_1 - \log_{10} p_2 = L_1 + L_2$.
 3. Vào một ngày bình thường thì có: $0{,}01 \times 0{,}01 = 0{,}0001$. Nếu một bước không chạy, nhà máy thứ nhất vẫn chặn 99 phần trăm, còn nhà máy thứ hai không chặn được gì.
-4. Giả định là: ở cửa thứ hai mọi mầm bệnh đều có cùng cơ hội, bất kể chuyện gì đã xảy ra ở cửa thứ nhất. Mầm bệnh ở trong lòng một cục đất thì được che khỏi chlorine. Có lẽ những mầm bệnh đã lọt qua bước thứ nhất chính là những mầm bệnh nấp giỏi nhất. Khi ấy bước thứ hai làm được ít hơn con số của nó. Vì vậy bùn phải ra *trước khi* chlorine vào.
+4. Giả định là: ở cửa thứ hai mọi vi trùng đều có cùng cơ hội, bất kể chuyện gì đã xảy ra ở cửa thứ nhất. Vi trùng ở trong lòng một cục đất thì được che khỏi chlorine. Có lẽ những vi trùng đã lọt qua bước thứ nhất chính là những vi trùng nấp giỏi nhất. Khi ấy bước thứ hai làm được ít hơn con số của nó. Vì vậy bùn phải ra *trước khi* chlorine vào.
 :::
 
 ::: answer exr:tap-hot-stones
@@ -111,11 +111,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tap-hot-stones
-1. Cái lá và hạt cát. Đất sét và mầm bệnh nhỏ hơn cái khe một trăm lần.
+1. Cái lá và hạt cát. Đất sét và vi trùng nhỏ hơn cái khe một trăm lần.
 2. $200 \times 4186 \times 85 = 7{,}1\times 10^{7}$ J, tức là 20 kWh.
 3. 990 000 kWh trong một ngày. Tính cho mỗi người là 20 kWh, gấp đôi lượng điện mà cả một ngôi nhà dùng.
-4. Không có gì. Cái cốc bẩn kế tiếp mang mầm bệnh mới vào.
-5. Chẳng hạn: "Nó lấy mầm bệnh ra khỏi nước của tất cả mọi người, kể cả những người không có củi và không có thời gian, và nó canh cho nước trên đường đi."
+4. Không có gì. Cái cốc bẩn kế tiếp mang vi trùng mới vào.
+5. Chẳng hạn: "Nó lấy vi trùng ra khỏi nước của tất cả mọi người, kể cả những người không có củi và không có thời gian, và nó canh cho nước trên đường đi."
 :::
 
 ::: answer exr:tap-jug
@@ -147,7 +147,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tap-last-house
-1. Rất ít mầm bệnh còn sinh sôi được, và không có người canh. Ánh sáng đã ở lại cùng ngọn đèn.
+1. Rất ít vi trùng còn sinh sôi được, và không có người canh. Ánh sáng đã ở lại cùng ngọn đèn.
 2. Hai ngày là tám lần sáu giờ: $100 \times 2^8 = 25\,600$.
 3. Hai chu kì bán huỷ, tức là một phần tư: 0,10 mg/L.
 4. Có vài lí do. Nước sẽ có mùi, chlorine có giới hạn riêng, và nhiều chlorine hơn thì làm ra nhiều sản phẩm phụ hơn.

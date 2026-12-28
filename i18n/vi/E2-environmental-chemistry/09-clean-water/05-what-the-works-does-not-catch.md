@@ -41,7 +41,7 @@ Cái bình có bộ lọc trên bàn bếp cũng là thứ ấy ở cỡ nhỏ, 
 Có một cái cửa giữ được cả nitrate. Đó là một lớp màng mỏng bằng polymer, cho phân tử nước đi qua mà hầu như không cho ion nào đi qua. Các nhà máy dùng loại màng ấy để làm nước uống từ nước biển.
 
 ::: figure fig:tap-membrane {fig=e2-09-membrane width=1}
-Thứ gì đi qua bức tường nào. Từ trái sang phải, các khe nhỏ dần: cát, màng chặn mầm bệnh, màng chặn muối. Kích thước ghi theo luỹ thừa của mười ở bên dưới. Khe trong cát là phép tính của chúng tôi, hai khe kia lấy từ [@wikipediareverseosmosis2026]. Hình vẽ.
+Thứ gì đi qua bức tường nào. Từ trái sang phải, các khe nhỏ dần: cát, màng chặn vi trùng, màng chặn muối. Kích thước ghi theo luỹ thừa của mười ở bên dưới. Khe trong cát là phép tính của chúng tôi, hai khe kia lấy từ [@wikipediareverseosmosis2026]. Hình vẽ.
 :::
 
 Vì sao không phải nhà máy nào cũng dùng một bức tường này thay cho cả dãy cửa? Nước không tự đi qua. Không có gì giúp thì nó còn chảy sai hướng, từ bên sạch sang bên mặn, vì như thế hai bên hoà vào nhau (thẩm thấu, Tập P2). Với nước biển, trước hết máy bơm phải thắng một áp suất khoảng 27 bar, rồi còn phải đẩy mạnh hơn nữa. Một mét khối nước làm từ nước biển cần khoảng 3 đến 5,5 kWh điện [@wikipediareverseosmosis2026]. Và một phần nước mất đi, vì nó phải mang muối ra ngoài. Với một máy nhỏ trong nhà, phần mất là 20 đến 30 phần trăm lượng nước, và cơ quan thanh tra không thấy lí do gì để dùng nó trong một ngôi nhà bình thường [@dwifilters2026].

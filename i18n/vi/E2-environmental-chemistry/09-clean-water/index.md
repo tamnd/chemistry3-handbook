@@ -10,7 +10,7 @@ reviewed_by: ""
 Một con sông, một nhà máy và một bàn tay cầm cốc. Dấu hỏi chính là chương này: chuyện gì xảy ra trên đường đi? Hình vẽ, không theo tỉ lệ.
 :::
 
-Năm 1906, thành phố Cincinnati uống nước sông Ohio. Trong năm ấy, 231 người trong số 375 000 dân của nó chết vì thương hàn, một bệnh đến từ nước có mầm bệnh. Bốn năm sau, con số là 29. Trong khoảng giữa không ai tìm ra một thứ thuốc nào [@phillips2020].
+Năm 1906, thành phố Cincinnati uống nước sông Ohio. Trong năm ấy, 231 người trong số 375 000 dân của nó chết vì thương hàn, một bệnh đến từ nước có vi trùng. Bốn năm sau, con số là 29. Trong khoảng giữa không ai tìm ra một thứ thuốc nào [@phillips2020].
 
 Người dân vẫn uống cùng con sông ấy. Nhưng từ năm 1908, nước đi qua một nhà máy trước rồi mới vào đường ống. Trong nhà máy có cát, và về sau có thêm chlorine. Vậy sự thay đổi đến từ hoá học ở quy mô lớn, do những người mà hầu như chẳng ai trong thành phố biết tên.
 
@@ -21,7 +21,7 @@ Chương này đi theo dòng nước từ con sông đến cốc của bạn. Đ
 Điều ngạc nhiên thứ hai chờ ở cuối. Có thể bạn nghĩ nước sạch là nước không có gì bên trong. Trong cốc nước từ vòi có muối, có không khí, có một chút chlorine và dấu vết của những thứ mà nhà máy không giữ lại được. Chúng ta sẽ đặt một con số cho từng thứ. "Sạch" không có nghĩa là bằng 0. Nó nói rằng có người đã đo, và đã so với một giới hạn.
 
 ::: figure fig:tap-look-here {fig=e2-09-look-here-first width=1}
-Hãy nhìn vào đây trước. Năm cái hộp giữa một con sông và một cái vòi. Trước khi đọc tiếp: bạn nghĩ hộp nào lấy đi nhiều mầm bệnh nhất, và hộp nào cho thêm thứ gì đó vào? Hình vẽ.
+Hãy nhìn vào đây trước. Năm cái hộp giữa một con sông và một cái vòi. Trước khi đọc tiếp: bạn nghĩ hộp nào lấy đi nhiều vi trùng nhất, và hộp nào cho thêm thứ gì đó vào? Hình vẽ.
 :::
 
 ## Mục tiêu

@@ -56,21 +56,21 @@ Bể lắng của @ex:tap-residence sâu 3 m, và nước ở lại 3,6 giờ. C
 :::
 
 ::: exercise exr:tap-two-doors {level=2 kind=derivation}
-Một bước để lọt phần $p$ của số mầm bệnh.
+Một bước để lọt phần $p$ của số vi trùng.
 
 1. Hãy chứng tỏ rằng hai bước với $p_1$ và $p_2$ để lọt phần $p_1 p_2$.
 2. Người ở nhà máy đếm theo số mũ: một bước có $L = -\log_{10} p$. Hãy chứng tỏ rằng $L$ của các bước nối nhau thì cộng lại.
 3. Một nhà máy có hai bước 99 phần trăm. Một nhà máy khác có một bước 99,99 phần trăm. Vào một ngày bình thường, chúng có tốt như nhau không? Và vào một ngày mà một bước hoàn toàn không chạy?
-4. Trong câu 1 bạn đã dùng một giả định mà không nói ra. Hãy nghĩ đến những mầm bệnh đi trong lòng một cục đất sét. Bước thứ hai có cùng cơ hội như khi từng mầm bệnh bơi riêng một mình không?
+4. Trong câu 1 bạn đã dùng một giả định mà không nói ra. Hãy nghĩ đến những vi trùng đi trong lòng một cục đất sét. Bước thứ hai có cùng cơ hội như khi từng vi trùng bơi riêng một mình không?
 :::
 
 ::: exercise exr:tap-hot-stones {level=2 kind=context}
 Ngày xưa người ta cho nước chảy qua một tấm vải, và đun sôi nước, chẳng hạn bằng những hòn đá lấy từ đống lửa. Với một nồi nước, cách này làm được nhiều. Vì sao nó không chấm dứt được thương hàn ở các thành phố?
 
-1. Khe của một tấm vải khoảng 0,1 mm. Nó giữ được thứ nào trong những thứ sau: một cái lá, một hạt cát 0,5 mm, đất sét 1 µm, một mầm bệnh 1 µm?
+1. Khe của một tấm vải khoảng 0,1 mm. Nó giữ được thứ nào trong những thứ sau: một cái lá, một hạt cát 0,5 mm, đất sét 1 µm, một vi trùng 1 µm?
 2. Hãy đun sôi toàn bộ nước của một người trong một ngày, 200 lít từ 15 lên 100 °C. Cần bao nhiêu năng lượng, tính bằng kWh? Nước cần 4186 J cho mỗi kilôgam và mỗi độ.
 3. Hãy làm như vậy cho 50 000 người của thành phố tự nghĩ ra. So với một ngôi nhà dùng 10 kWh điện mỗi ngày.
-4. Nước đun sôi nguội đi và đứng trong một cái xô. Cái gì bảo vệ nó trước mầm bệnh kế tiếp?
+4. Nước đun sôi nguội đi và đứng trong một cái xô. Cái gì bảo vệ nó trước vi trùng kế tiếp?
 5. Trong một câu: nhà máy nước cho cái gì mà bếp lửa không cho?
 :::
 
@@ -95,10 +95,10 @@ Bạn rót đầy một cốc, và nước trắng như sữa loãng. Sau khoả
 :::
 
 ::: exercise exr:tap-last-house {level=2 kind=context}
-Một nhà máy chặn mầm bệnh bằng ánh sáng tử ngoại, và không dùng gì khác. Nước cần hai ngày để đến ngôi nhà cuối cùng.
+Một nhà máy chặn vi trùng bằng ánh sáng tử ngoại, và không dùng gì khác. Nước cần hai ngày để đến ngôi nhà cuối cùng.
 
 1. Khi rời nhà máy, trong nước có gì, và cái gì canh nó trên đường?
-2. Một chỗ nối ống để lọt vào một ít nước trong đất, có 100 mầm bệnh. Cứ sáu giờ chúng tăng gấp đôi. Sau hai ngày có bao nhiêu, nếu không có gì chặn chúng? Các con số là tự nghĩ ra.
+2. Một chỗ nối ống để lọt vào một ít nước trong đất, có 100 vi trùng. Cứ sáu giờ chúng tăng gấp đôi. Sau hai ngày có bao nhiêu, nếu không có gì chặn chúng? Các con số là tự nghĩ ra.
 3. Thay vào đó, nhà máy thêm một chút chlorine. Lúc đầu là 0,40 mg/L, và mỗi ngày dùng hết một nửa. Đến ngôi nhà cuối cùng còn bao nhiêu?
 4. Hãy nêu một lí do vì sao nhà máy không cứ thế mà bắt đầu với lượng nhiều gấp mười.
 5. Trong các cách ở @fig:tap-four-ways, bạn chọn cách nào cho một thành phố có đường ống dài, và mặt yếu của nó là gì?
@@ -122,8 +122,8 @@ Bạn đã thấy @eq:tap-share. Bây giờ hãy tự rút ra nó, và tìm xem 
 1. Viết $K_\mathrm{a}$ cho @eq:tap-hocl. Gọi phần của acid là $x$, và chứng tỏ rằng $x = 1/(1 + K_\mathrm{a}/[\ce{H3O+}])$.
 2. Thay $[\ce{H3O+}] = 10^{-\mathrm{pH}}$ vào để được @eq:tap-share.
 3. Tính $x$ ở một đơn vị dưới và một đơn vị trên p$K_\mathrm{a}$. Bạn nhận ra điều gì ở hai con số?
-4. Giả sử ion cũng chặn được mầm bệnh, nhưng chậm hơn một trăm lần. Số 100 là tự nghĩ ra. Hãy viết "sức mạnh" $s = x + (1 - x)/100$. Phần nào của sức mạnh đến từ ion ở pH 7,0, và phần nào ở pH 9,0?
-5. Khi một mầm bệnh lấy đi một ít HOCl thì ion làm gì? Điều đó nói gì về câu "ở pH 8, ba phần tư chlorine là vô dụng"?
+4. Giả sử ion cũng chặn được vi trùng, nhưng chậm hơn một trăm lần. Số 100 là tự nghĩ ra. Hãy viết "sức mạnh" $s = x + (1 - x)/100$. Phần nào của sức mạnh đến từ ion ở pH 7,0, và phần nào ở pH 9,0?
+5. Khi một vi trùng lấy đi một ít HOCl thì ion làm gì? Điều đó nói gì về câu "ở pH 8, ba phần tư chlorine là vô dụng"?
 :::
 
 ::: exercise exr:tap-size-of-a-tank {level=3 kind=estimation}

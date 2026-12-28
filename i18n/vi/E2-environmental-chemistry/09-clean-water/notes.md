@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Kí sinh trùng làm Milwaukee ngã bệnh năm 1993 đã gặp một thành phố có câu chuyện dài. Tập I1 vẽ đường thương hàn của nó: năm 1910 nơi này bắt đầu dùng chlorine và không có bộ lọc (@fig:hal-typhoid). Chlorine đã làm xong việc của mình với vi khuẩn. Tám mươi ba năm sau, bộ lọc của một nhà máy để lọt hạt suốt hai tuần, và một mầm bệnh mà chlorine hầu như không động đến đã tới. Một thành phố có thể an toàn trước mối nguy của thời ông bà mình mà vẫn bỏ ngỏ trước một mối nguy khác.
+Kí sinh trùng làm Milwaukee ngã bệnh năm 1993 đã gặp một thành phố có câu chuyện dài. Tập I1 vẽ đường thương hàn của nó: năm 1910 nơi này bắt đầu dùng chlorine và không có bộ lọc (@fig:hal-typhoid). Chlorine đã làm xong việc của mình với vi khuẩn. Tám mươi ba năm sau, bộ lọc của một nhà máy để lọt hạt suốt hai tuần, và một vi trùng mà chlorine hầu như không động đến đã tới. Một thành phố có thể an toàn trước mối nguy của thời ông bà mình mà vẫn bỏ ngỏ trước một mối nguy khác.
 :::
 
 ::: note {for=history}
@@ -28,7 +28,7 @@ Những người đầu tiên có chlorine trong nước máy đã có nó vì m
 - **Thương hàn.** Số người chết và số dân lấy từ các tệp của Phillips và các cộng sự. Trong những báo cáo cũ thiếu vài tuần, và các tác giả đã điền vào bằng một mô hình. Chúng tôi chỉ đếm các tuần không có người chết trong những năm mà mọi con số đều là số nguyên, tức là ở đó không có gì phải điền thêm. Các mốc năm lấy từ bảng của họ.
 - **Rennes.** Mọi con số đến từ dịch vụ Hub'Eau, đọc ngày 24 tháng 12 năm 2026. Về sau dịch vụ có thể sửa số liệu của mình.
 - **Hai mối nguy.** 43,4 là trung bình của các tỉ lệ hằng năm từ 1889 đến 1907. 1,6 là 6561 ca chia cho 404,7 triệu người trên 20 tuổi. Các tác giả đưa ra khoảng từ 3389 đến 9537, tức là từ 0,8 đến 2,4.
-- **Tác dụng của ozone và của chlorine với mầm bệnh.** Các con số đọc từ phần tóm tắt của một bài báo năm 1990 về một kí sinh trùng, cho mức 90 phần trăm. Các tích của nồng độ và thời gian là phép tính của chúng tôi. Định luật với tích đơn giản ấy là một quy tắc thô.
+- **Tác dụng của ozone và của chlorine với vi trùng.** Các con số đọc từ phần tóm tắt của một bài báo năm 1990 về một kí sinh trùng, cho mức 90 phần trăm. Các tích của nồng độ và thời gian là phép tính của chúng tôi. Định luật với tích đơn giản ấy là một quy tắc thô.
 - *Chúng tôi chỉ đọc phần tóm tắt* của các bài của Villanueva, Korich, Mac Kenzie, Cutler, Anderson và Bellar. Những bài khác chúng tôi đọc từng phần.
 
 ## Một câu hỏi còn mở
@@ -37,7 +37,7 @@ Bốn trihalomethane là dấu hiệu cho chừng sáu trăm chất khác. Phầ
 
 ## Từ đây đi tiếp
 
-Vì sao một hạt có điện tích, và đám mây ion quanh nó trông thế nào, là một chương của P8. E6 xây nhà máy: các lớp lọc, các tấm màng, và tốc độ chết của mầm bệnh. Chlorine và các acid của nó ở I1. Chương 10 chuyển sang những gì mà chính đường ống có thể nhả vào nước, các kim loại. Còn Chương 14 lại cân các mối nguy một lần nữa, và cặp này cũng có mặt ở đó.
+Vì sao một hạt có điện tích, và đám mây ion quanh nó trông thế nào, là một chương của P8. E6 xây nhà máy: các lớp lọc, các tấm màng, và tốc độ chết của vi trùng. Chlorine và các acid của nó ở I1. Chương 10 chuyển sang những gì mà chính đường ống có thể nhả vào nước, các kim loại. Còn Chương 14 lại cân các mối nguy một lần nữa, và cặp này cũng có mặt ở đó.
 
 ## Cùng trao đổi
 

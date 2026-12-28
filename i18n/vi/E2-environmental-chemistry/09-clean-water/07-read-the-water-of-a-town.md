@@ -54,7 +54,7 @@ Và đây là trung vị của nitrate trong từng tháng, tính bằng mg/L.
 2. *Gần đến đâu?* Với mỗi hàng có giới hạn hoặc giá trị tham chiếu, hãy chia giá trị cao nhất cho số ấy. Xếp các hàng theo tỉ số này.
 3. *Một hàng đã vượt ranh giới.* Hãy tìm nó. Ranh giới ấy là giới hạn hay giá trị tham chiếu? Bạn sẽ hỏi nhà máy điều gì?
 4. *Một năm.* Vẽ các trung vị của nitrate theo tháng, bằng các chấm. Mùa nào con sông mang đến nhiều nhất? Bây giờ hãy so với giá trị cao nhất của cả năm. Vì sao nó cao hơn trung vị của mọi tháng nhiều đến thế?
-5. *Một số 0 nói gì.* *E. coli* có 283 số 0, và arsenic cũng có vài số. Số "0" nghĩa là gì với một mầm bệnh được đếm, và nghĩa là gì với một chất mà phương pháp chỉ tìm thấy từ một lượng nhỏ nhất nào đó trở lên?
+5. *Một số 0 nói gì.* *E. coli* có 283 số 0, và arsenic cũng có vài số. Số "0" nghĩa là gì với một vi trùng được đếm, và nghĩa là gì với một chất mà phương pháp chỉ tìm thấy từ một lượng nhỏ nhất nào đó trở lên?
 6. *Kiểm tra cái bảng.* Hãy cộng điện tích của các trung vị: calcium 53,4, magnesium 4,21, natri 21,35 và kali 5,49 ở một bên, hydrogencarbonate 129,3, chloride 52,9, sulfate 14,4 và nitrate 17,4 ở bên kia, tất cả tính bằng mg/L. Dương và âm có khớp nhau không?
 
 :::

@@ -16,9 +16,9 @@ Bốn bước, mỗi bước lấy ra thứ gì, và cái giá của từng bư�
 - *Hãy đếm theo luỹ thừa của mười.* Hãy nhìn vào phần còn lại. Các phần lọt qua thì nhân với nhau, còn các số mũ thì cộng (@sec:tap-powers).
 - *Hạt nhỏ cứ lơ lửng,* vì tốc độ chìm đi theo bình phương của kích thước. Đất sét 1 µm chìm 8 cm trong một ngày (@eq:tap-stokes).
 - *Chúng không tự lớn lên,* vì hạt nào cũng mang điện âm. Một muối của nhôm hoặc của sắt lấy điện tích ấy đi, và bông cặn hình thành (@def:tap-flocculation).
-- *Cát không phải là cái sàng.* Khe của nó rộng hơn mầm bệnh nhiều. Nó giữ thứ gì dính lại (@sec:tap-sand).
+- *Cát không phải là cái sàng.* Khe của nó rộng hơn vi trùng nhiều. Nó giữ thứ gì dính lại (@sec:tap-sand).
 - *Chlorine trong nước là một acid và ion của nó,* và acid là dạng mạnh. Ở pH 7 nó chiếm 78 phần trăm, ở pH 8 chỉ còn 26 (@sec:tap-hocl).
-- *Chặn mầm bệnh cần thời gian.* Trong những quãng thời gian bằng nhau, những phần bằng nhau bị chặn, và các mầm bệnh khác nhau đến hàng luỹ thừa của mười (@sec:tap-time).
+- *Chặn vi trùng cần thời gian.* Trong những quãng thời gian bằng nhau, những phần bằng nhau bị chặn, và các vi trùng khác nhau đến hàng luỹ thừa của mười (@sec:tap-time).
 - *Đường ống cần một người canh.* Ánh sáng và ozone không để lại gì cho nó, chlorine và chloramine thì có (@sec:tap-residual, @sec:tap-four-ways).
 - *Chlorine có một cái giá.* Cùng với chất nâu của lá cũ, nó làm ra các sản phẩm phụ (@def:tap-by-product).
 - *Hai mối nguy được cân bằng con số,* và kèm một lời nói rõ mỗi số chắc đến đâu (@sec:tap-two-dangers).
@@ -31,7 +31,7 @@ Bốn bước, mỗi bước lấy ra thứ gì, và cái giá của từng bư�
 | ------------------------------ | ------------ | ------------------------------ |
 | $v = \Delta\varrho\, g\, d^2/(18\,\eta)$ | @eq:tap-stokes | một quả cầu chìm chậm, không có xoáy; trong nước, với đá thì dưới khoảng 0,1 mm |
 | $x = 1/(1 + 10^{\mathrm{pH} - \mathrm{p}K_\mathrm{a}})$ | @eq:tap-share | acid và ion đã cân bằng, và cân bằng ấy đến ngay |
-| phần còn lại $= p_1 p_2 p_3 \ldots$ | @ex:tap-powers | mỗi bước có cùng cơ hội với mọi mầm bệnh đến được nó |
+| phần còn lại $= p_1 p_2 p_3 \ldots$ | @ex:tap-powers | mỗi bước có cùng cơ hội với mọi vi trùng đến được nó |
 | nitrate $= \mathrm{N} \times 62{,}0/14{,}0$ | @eq:tap-nitrogen | luôn luôn; hãy hỏi con số nói về bên nào |
 
 ## Chỗ hay sai, và cách tránh
@@ -61,7 +61,7 @@ Bốn bước, mỗi bước lấy ra thứ gì, và cái giá của từng bư�
 Hãy gấp sách lại, và một ngày nữa hãy trả lời. Mục cần xem lại ghi trong ngoặc.
 
 1. Vì sao nước bùn cứ đục suốt một tuần? (@sec:tap-eight, @sec:tap-why-not)
-2. Cát giữ được một mầm bệnh nhỏ hơn khe của nó tám mươi lần bằng cách nào? (@sec:tap-sand)
+2. Cát giữ được một vi trùng nhỏ hơn khe của nó tám mươi lần bằng cách nào? (@sec:tap-sand)
 3. Hai nhà máy cho cùng một lượng chlorine. Vì sao ở một nơi nó mạnh gấp ba? (@sec:tap-hocl)
 4. Vì sao một nhà máy có ngọn đèn hoàn hảo vẫn cho thêm một chút chlorine? (@sec:tap-residual)
 5. Người ta biết gì về tác hại của các sản phẩm phụ, và chưa biết gì? (@sec:tap-ledger)

@@ -14,7 +14,7 @@ Năm 1974, báo chí Hoa Kỳ viết rằng trong nước uống có chloroform.
 Bên trái: một mẩu chất nâu của con sông. Những mẩu thật thì lớn hơn, và không có hai mẩu nào giống nhau. Bên phải: trichloromethane, một trong những đầu mút nhỏ mà chlorine cắt ra. Con đường ở giữa có nhiều bước. Vẽ làm ví dụ, không phải cấu trúc của một chất nhất định.
 :::
 
-Chlorine đã gặp gì? Màu nâu của con sông đến từ lá, gỗ và cỏ chết mà vi sinh vật đã xử lí suốt một thời gian dài [@wikipediahumicsubstance2026]. Đó là những phân tử lớn có nhiều vòng và nhiều nhóm $\ce{-OH}$, và chúng giàu electron. Chlorine thấy electron ở đâu thì lấy ở đó. Nó không hỏi electron ấy có phải của một mầm bệnh hay không. Một vài mảnh vỡ ra mang chlorine gắn trên carbon.
+Chlorine đã gặp gì? Màu nâu của con sông đến từ lá, gỗ và cỏ chết mà vi sinh vật đã xử lí suốt một thời gian dài [@wikipediahumicsubstance2026]. Đó là những phân tử lớn có nhiều vòng và nhiều nhóm $\ce{-OH}$, và chúng giàu electron. Chlorine thấy electron ở đâu thì lấy ở đó. Nó không hỏi electron ấy có phải của một vi trùng hay không. Một vài mảnh vỡ ra mang chlorine gắn trên carbon.
 
 ::: definition def:tap-by-product (Sản phẩm phụ của quá trình khử trùng) {lean="none: một định nghĩa"}
 **Sản phẩm phụ của quá trình khử trùng** là chất tạo thành khi một chất khử trùng, chẳng hạn chlorine hay ozone, phản ứng với những thứ khác trong nước. Bốn *trihalomethane*, $\ce{CHX3}$ với X = Cl hoặc Br, là những chất được đo nhiều nhất.
@@ -56,9 +56,9 @@ Phép tính. $10 \times 1{,}24 = 12{,}4$. Vậy thêm 2,4 người, trong 100 00
 *Điều này có nghĩa là:* "thêm một phần tư" của một số nhỏ là một số nhỏ. Có hai điều phải đi kèm một tỉ số: nó được nhân với cái gì, và mối liên hệ ấy có phải là *nguyên nhân* không. Một tỉ số rút ra từ việc so sánh người với người thì tự nó không nói được điều này.
 :::
 
-Bây giờ hãy đặt mầm bệnh ở bên cạnh. Đây là cái bảng duy nhất của chương mà bạn nên giữ lại.
+Bây giờ hãy đặt vi trùng ở bên cạnh. Đây là cái bảng duy nhất của chương mà bạn nên giữ lại.
 
-| | mầm bệnh, nước không xử lí | sản phẩm phụ, nước có chlorine |
+| | vi trùng, nước không xử lí | sản phẩm phụ, nước có chlorine |
 | --- | --- | --- |
 | đã đếm gì | số người chết vì thương hàn ở Cincinnati, trung bình của 1889 đến 1907 | số ca ung thư bàng quang ở 28 nước châu Âu có thể do chúng gây ra |
 | số trên 100 000 người trong một năm | 43 | 1,6 |
@@ -83,7 +83,7 @@ Vậy chuyện đã xong chưa? Chưa. Một giới hạn đặt ra một câu h
 
 Có một con đường không cần chờ cuộc tranh cãi kết thúc. Hãy lấy chất nâu ra *trước khi* chlorine đến. Bông cặn, cát và carbon làm việc ấy. Khi đó cần ít chlorine hơn, và nó cũng tìm được ít thứ hơn để làm ra sản phẩm phụ. Ở Rennes còn 1,1 mg carbon hữu cơ trong một lít, đó là trung vị của 45 mẫu [@hubeau2026].
 
-## Bốn cách chặn một mầm bệnh {#sec:tap-four-ways}
+## Bốn cách chặn một vi trùng {#sec:tap-four-ways}
 
 Nhà máy có thể dùng thứ khác không? Có thể, và mỗi cách có cái giá riêng.
 
@@ -94,7 +94,7 @@ Bốn cách, và mỗi cách để lại gì trong đường ống. Dấu đầy
 - *Chlorine* mạnh với vi khuẩn và yếu với kí sinh trùng có vỏ. Nó đi cùng với nước. Nó làm ra trihalomethane.
 - *Chloramine*, $\ce{NH2Cl}$, tạo thành khi nhà máy cho ammonia vào sau chlorine. Nó khử trùng yếu hơn, nhưng ở trong ống lâu hơn và làm ra ít trihalomethane hơn. Các thành phố ở Hoa Kỳ đã dùng nó từ những năm 1930, và cứ năm người Mỹ thì hơn một người uống nước như vậy [@epachloramine2026].
 - *Ozone*, $\ce{O3}$, mạnh hơn chlorine. Người ta dùng nó từ năm 1906, đầu tiên ở Nice, và nó chặn được cả kí sinh trùng. Nhưng chỉ sau một thời gian ngắn là nó hết, nên không có gì đi cùng với nước [@wikipediawaterpurification2026]. Và từ bromide nó làm ra bromate, chất này có giới hạn riêng.
-- *Ánh sáng tử ngoại* không cho gì vào nước. Nó làm hỏng bản chỉ dẫn của mầm bệnh, nên mầm bệnh không sinh sôi được. Nó có tác dụng với cả kí sinh trùng, nếu nước trong. Không có gì đi cùng với nước [@wikipediawaterpurification2026].
+- *Ánh sáng tử ngoại* không cho gì vào nước. Nó làm hỏng bản chỉ dẫn của vi trùng, nên vi trùng không sinh sôi được. Nó có tác dụng với cả kí sinh trùng, nếu nước trong. Không có gì đi cùng với nước [@wikipediawaterpurification2026].
 
 Hãy đọc danh sách này theo câu cuối của từng mục. Hai cách để lại thứ gì đó cho đường ống, và hai cách thì không. Vì vậy nhà máy thường dùng hai cách cùng lúc: ozone hoặc ánh sáng cho phần việc nặng, và một ít chlorine hoặc chloramine để đi đường.
 

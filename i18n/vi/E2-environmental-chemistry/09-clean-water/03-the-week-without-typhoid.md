@@ -26,15 +26,15 @@ Không có ngày nào là ngày thương hàn chấm dứt. Thay vào đó, hãy
 
 ## Dạng mạnh và dạng yếu {#sec:tap-hocl}
 
-Cát giữ được phần lớn mầm bệnh, nhưng không phải tất cả. Với phần còn lại, nhà máy cho thêm chlorine. Trong nước, nó không còn là chlorine nữa. Trong nước sạch, gần như toàn bộ biến thành chloride và *hypochlorous acid*, HOCl. Việc này xảy ra thế nào thì có trong Tập I1 (@sec:hal-in-the-water). Với chúng ta, chỉ một điều là quan trọng. HOCl là một acid yếu, và ở pH của nước máy, nó chia việc với ion của mình:
+Cát giữ được phần lớn vi trùng, nhưng không phải tất cả. Với phần còn lại, nhà máy cho thêm chlorine. Trong nước, nó không còn là chlorine nữa. Trong nước sạch, gần như toàn bộ biến thành chloride và *hypochlorous acid*, HOCl. Việc này xảy ra thế nào thì có trong Tập I1 (@sec:hal-in-the-water). Với chúng ta, chỉ một điều là quan trọng. HOCl là một acid yếu, và ở pH của nước máy, nó chia việc với ion của mình:
 $$ \ce{HOCl + H2O <=> H3O+ + OCl-}, \qquad \mathrm{p}K_\mathrm{a} = \qty{7.55}{}. $$ {#eq:tap-hocl}
 Giá trị này dành cho 25 °C, lấy từ bảng của Wagman và các cộng sự [@wagman1982].
 
 ::: figure fig:tap-hocl-model {fig=e2-09-hocl-model width=1}
-Hypochlorous acid và ion của nó. Acid không có điện tích và vào được bên trong mầm bệnh. Ion có điện tích, và mầm bệnh ngăn nó ở ngoài tốt hơn. Hình dạng của acid là số đo được [@cccbdbhocl2022]. Chúng tôi vẽ ion với cùng khoảng cách giữa hai nguyên tử.
+Hypochlorous acid và ion của nó. Acid không có điện tích và vào được bên trong vi trùng. Ion có điện tích, và vi trùng ngăn nó ở ngoài tốt hơn. Hình dạng của acid là số đo được [@cccbdbhocl2022]. Chúng tôi vẽ ion với cùng khoảng cách giữa hai nguyên tử.
 :::
 
-Hai dạng không giỏi như nhau. Acid là một phân tử nhỏ không có điện tích, hơi giống nước. Nó qua được lớp vỏ của mầm bệnh. Ion có điện tích âm và thường phải ở lại bên ngoài (@sec:mvl-charge). Vì vậy acid là dạng mạnh [@dwichlorine2026]. Vào bên trong, nó lấy electron ở nhiều chỗ cùng một lúc: từ protein, từ lưu huỳnh trong protein, từ những phân tử chuyên chở năng lượng [@wikipediahypochlorousacid2026]. Mầm bệnh có thể sửa một loại hư hại. Nó không thể sửa mọi thứ cùng lúc.
+Hai dạng không giỏi như nhau. Acid là một phân tử nhỏ không có điện tích, hơi giống nước. Nó qua được lớp vỏ của vi trùng. Ion có điện tích âm và thường phải ở lại bên ngoài (@sec:mvl-charge). Vì vậy acid là dạng mạnh [@dwichlorine2026]. Vào bên trong, nó lấy electron ở nhiều chỗ cùng một lúc: từ protein, từ lưu huỳnh trong protein, từ những phân tử chuyên chở năng lượng [@wikipediahypochlorousacid2026]. Vi trùng có thể sửa một loại hư hại. Nó không thể sửa mọi thứ cùng lúc.
 
 ::: example ex:tap-hocl (Bao nhiêu ở dạng mạnh?)
 Nước của một nhà máy có pH 7,0. Bao nhiêu phần chlorine là HOCl? Và ở pH 8,0 thì bao nhiêu?
@@ -56,12 +56,12 @@ Bây giờ hãy nhìn dải màu trong @fig:tap-hocl-against-ph. Thành phố Re
 
 ## Thời gian và liều lượng {#sec:tap-time}
 
-Mầm bệnh không chết ngay lúc gặp chlorine. Năm 1908, Harriette Chick tìm ra một định luật cho việc này, và đó là một định luật bạn đã biết [@wikipediaharriettechick2026]. Trong mỗi phút, cùng một phần của số mầm bệnh còn lại mất mạng. Đây là một phản ứng bậc nhất (@eq:fas-first-order). Nếu sau một quãng thời gian 90 phần trăm đã hết, thì sau hai quãng là 99 phần trăm, và sau ba quãng là 99,9 phần trăm.
+Vi trùng không chết ngay lúc gặp chlorine. Năm 1908, Harriette Chick tìm ra một định luật cho việc này, và đó là một định luật bạn đã biết [@wikipediaharriettechick2026]. Trong mỗi phút, cùng một phần của số vi trùng còn lại mất mạng. Đây là một phản ứng bậc nhất (@eq:fas-first-order). Nếu sau một quãng thời gian 90 phần trăm đã hết, thì sau hai quãng là 99 phần trăm, và sau ba quãng là 99,9 phần trăm.
 
-Vậy thời gian có ích. Nồng độ cao hơn cũng có ích, và với nhiều mầm bệnh thì chỉ tích của hai thứ là đáng kể, miligam trong một lít nhân với phút. Nhưng các mầm bệnh khác nhau, và chúng khác nhau đến hàng luỹ thừa của mười.
+Vậy thời gian có ích. Nồng độ cao hơn cũng có ích, và với nhiều vi trùng thì chỉ tích của hai thứ là đáng kể, miligam trong một lít nhân với phút. Nhưng các vi trùng khác nhau, và chúng khác nhau đến hàng luỹ thừa của mười.
 
 ::: figure fig:tap-time-and-dose {fig=e2-09-time-and-dose width=1}
-Bên trái: định luật của Chick. Sau mỗi quãng thời gian còn lại một phần mười. Tính ra, với một đơn vị thời gian tự nghĩ ra. Bên phải: cần bao nhiêu để chặn 90 phần trăm mầm bệnh *Cryptosporidium* trong phòng thí nghiệm, tính bằng nồng độ nhân với phút. Mỗi bậc của thang là mười lần. Số liệu: [@korich1990]. Đây là một phép đo cho các nhà máy, không phải một quy tắc cho gia đình.
+Bên trái: định luật của Chick. Sau mỗi quãng thời gian còn lại một phần mười. Tính ra, với một đơn vị thời gian tự nghĩ ra. Bên phải: cần bao nhiêu để chặn 90 phần trăm vi trùng *Cryptosporidium* trong phòng thí nghiệm, tính bằng nồng độ nhân với phút. Mỗi bậc của thang là mười lần. Số liệu: [@korich1990]. Đây là một phép đo cho các nhà máy, không phải một quy tắc cho gia đình.
 :::
 
 Bên phải của @fig:tap-time-and-dose cho thấy giới hạn của chlorine. *Cryptosporidium* là một kí sinh trùng đi lại trong một cái vỏ. Năm 1990, một phòng thí nghiệm đo xem thứ gì chặn được nó. Ozone cần 5 đơn vị nồng độ nhân phút, còn chlorine cần khoảng 7200. Các tác giả viết rằng, có lẽ chỉ trừ ozone, không nên nghĩ rằng riêng việc khử trùng sẽ chặn được nó trong nước uống [@korich1990].
@@ -72,7 +72,7 @@ Bạn có thấy vì sao một nhà máy nước là một dãy cửa không? Vi
 
 ## Một thứ để đi đường {#sec:tap-residual}
 
-Vì sao còn thêm chlorine khi cát và bể lắng đã làm xong việc? Có một lí do thứ hai, và nó nằm ở phía sau nhà máy. Bây giờ nước chảy nhiều giờ hoặc nhiều ngày qua nhiều kilômét đường ống. Ống có những chỗ nối, và trên thành ống có một lớp vi khuẩn mỏng đang sống. Một ngọn đèn tử ngoại trong nhà máy cũng chặn mầm bệnh, và chặn tốt. Nhưng ánh sáng ở lại trong nhà máy. Nó không để lại gì trong nước [@wikipediawaterpurification2026]. Một chút chlorine thì đi cùng đến ngôi nhà cuối cùng.
+Vì sao còn thêm chlorine khi cát và bể lắng đã làm xong việc? Có một lí do thứ hai, và nó nằm ở phía sau nhà máy. Bây giờ nước chảy nhiều giờ hoặc nhiều ngày qua nhiều kilômét đường ống. Ống có những chỗ nối, và trên thành ống có một lớp vi khuẩn mỏng đang sống. Một ngọn đèn tử ngoại trong nhà máy cũng chặn vi trùng, và chặn tốt. Nhưng ánh sáng ở lại trong nhà máy. Nó không để lại gì trong nước [@wikipediawaterpurification2026]. Một chút chlorine thì đi cùng đến ngôi nhà cuối cùng.
 
 Trên đường đi, nó ít dần. Nó lấy electron của lớp vi khuẩn, của sắt trong ống và của phần chất nâu còn sót. Ở Rennes, một nửa số mẫu của năm 2025 có hơn 0,19 mg chlorine tự do trong một lít, và một nửa có ít hơn. Mẫu cao nhất có 0,55 mg, và ở vài mẫu người ta không tìm thấy chút nào [@hubeau2026]. Vậy một số 0 ở vòi nước không nhất thiết nghĩa là chưa ai cho chlorine vào. Có thể chlorine đã dùng hết trên đường.
 
@@ -98,14 +98,14 @@ Năm 2022, Mark Anderson, Kerwin Charles và Daniel Rees làm lại phép tính,
 
 Hai nhóm *đồng ý* với nhau ở điều gì? Ở chỗ bộ lọc đã cứu trẻ nhỏ. Họ tranh cãi về chuyện cứu được bao nhiêu, và còn lại bao nhiêu cho chlorine. Riêng về thương hàn, bài báo cho chúng ta số liệu thấy một hướng rõ ràng: thành phố nào càng chi nhiều cho nước và cống thì ở đó thương hàn càng ít lan [@phillips2020].
 
-Hãy để riêng hai câu hỏi. "Chlorine có chặn được một mầm bệnh không, và nhanh đến đâu?" là câu hỏi cho một phòng thí nghiệm, và ở đó mỗi mầm bệnh có một câu trả lời. "Trong số những người được cứu từ 1900 đến 1940, bao nhiêu người được nước cứu?" là câu hỏi cho một nhà thống kê. Câu ấy còn để ngỏ.
+Hãy để riêng hai câu hỏi. "Chlorine có chặn được một vi trùng không, và nhanh đến đâu?" là câu hỏi cho một phòng thí nghiệm, và ở đó mỗi vi trùng có một câu trả lời. "Trong số những người được cứu từ 1900 đến 1940, bao nhiêu người được nước cứu?" là câu hỏi cho một nhà thống kê. Câu ấy còn để ngỏ.
 
 ::: check chk:tap-chlorine
 @fig:tap-check-chlorine vẽ hai nhà máy có cùng lượng chlorine trong mỗi lít.
 
 1. Nhà máy nào có nhiều dạng mạnh hơn, nhà máy có pH 7 hay nhà máy có pH 8? Nhiều hơn mấy lần?
 2. Nhà máy kia có thể làm gì, nếu nó muốn giữ pH của mình?
-3. Mười phút chặn 90 phần trăm một mầm bệnh. Mầm bệnh ấy theo định luật của Chick. Sau nửa giờ, bao nhiêu phần trăm bị chặn?
+3. Mười phút chặn 90 phần trăm một vi trùng. Vi trùng ấy theo định luật của Chick. Sau nửa giờ, bao nhiêu phần trăm bị chặn?
 4. Một thành phố có một ngọn đèn tử ngoại hoàn hảo, và không có chlorine. Bạn hỏi gì về đường ống của nó?
 :::
 
