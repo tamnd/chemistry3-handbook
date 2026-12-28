@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
-<!-- figure t3-11-summary-ask-the-comparison from figs/T3/t3-11-summary-ask-the-comparison.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-11-summary-ask-the-comparison", "source": "figs/T3/t3-11-summary-ask-the-comparison.py", "function": "fig", "labels": [], "sha256": "6844c06aea2899182715f3bd40f78758d4c509880ffd9bc5ed1501da12732e9f", "kind": "drawing", "alt": "Five rows, each with a word and a question. Job: do both do the same job, in full? Uses: where do the lines cross, and will it live so long? Sharing: who carries what is shared? Try a second rule. Spread: in how many of 100 draws does the loser win? Sponsor: who asked, and which row is missing? Below them the sentence: for this job, after so many uses, with this rule, A counts less than B, in so many of 100 draws."}</metadata>
+<!-- figure t3-11-summary-ask-the-comparison from figs/T3/t3-11-summary-ask-the-comparison.py, function fig; fig:fpr-summary -->
+<metadata id="m3-figure">{"name": "t3-11-summary-ask-the-comparison", "source": "figs/T3/t3-11-summary-ask-the-comparison.py", "function": "fig", "labels": ["fig:fpr-summary"], "sha256": "6844c06aea2899182715f3bd40f78758d4c509880ffd9bc5ed1501da12732e9f", "kind": "drawing", "alt": "Five rows, each with a word and a question. Job: do both do the same job, in full? Uses: where do the lines cross, and will it live so long? Sharing: who carries what is shared? Try a second rule. Spread: in how many of 100 draws does the loser win? Sponsor: who asked, and which row is missing? Below them the sentence: for this job, after so many uses, with this rule, A counts less than B, in so many of 100 draws."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

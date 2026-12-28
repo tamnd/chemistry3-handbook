@@ -113,8 +113,10 @@ title: Solutions
 
 ## A long way
 
-::: solution exr:fpr-derive-the-limit
-*Hint.* Add up one whole life first, and then divide.
+::: hint exr:fpr-derive-the-limit
+Add up one whole life first, and then divide.
+
+*Way and result.*
 
 - *(a)* One life counts $I_0 + L\,I_\mathrm{w}$ and gives $L$ uses. The quotient is $I_0/L + I_\mathrm{w}$.
 - *(b)* Ahead means $I_0/L + I_\mathrm{w} < I_1$, so $I_0/L < I_1 - I_\mathrm{w}$. If the right side is positive, this is the same as $L > I_0/(I_1 - I_\mathrm{w}) = n^*$. If it is not positive, no $L$ helps, and $n^*$ does not exist.
@@ -122,8 +124,10 @@ title: Solutions
 - *(d)* The second bag brings a second debt. After 200 trips two bags of 131 trips each have to be paid, and only 200 of the 262 trips are done. It goes on like this. A bag that tears after 100 trips is behind for ever.
 :::
 
-::: solution exr:fpr-errors-in-common
-*Hint.* Write each logarithm as a sum of a common piece and an own piece.
+::: hint exr:fpr-errors-in-common
+Write each logarithm as a sum of a common piece and an own piece.
+
+*Way and result.*
 
 - *(a)* The common piece has the variance $c\,s^2$, and each own piece has $(1-c)\,s^2$. In the difference of the two logarithms the common piece falls out. The two own pieces add as squares: $2(1-c)\,s^2$. The root is $s\sqrt{2(1-c)}$.
 - *(b)* $\ln 1.1 = 0.0953$. The spreads are 0.424, 0.300 and 0.190. In units of the spread the middle lies at 0.225, 0.318 and 0.502. So 59, 62 (62.5) and 69 of 100.
@@ -131,8 +135,10 @@ title: Solutions
 - *(d)* With two tables hardly anything is common. Then a difference of a tenth says nothing, whatever stands on the labels.
 :::
 
-::: solution exr:fpr-six-lines
-*Hint.* Look for the habit in the text that costs most.
+::: hint exr:fpr-six-lines
+Look for the habit in the text that costs most.
+
+*Way and result.*
 
 - *(a)* Unit: the dishes of 12 persons. Line: energy and water of the washing, without the machine itself, and nothing on the detergent. Sharing: not mentioned. Data: 20 volunteers in one kitchen, a full machine, no ranges. Year and place: 2009, no place. Sponsor: firms that make machines.
 - *(b)* For example the running hot water. With a bowl for washing and one for rinsing, the 2.5 kWh fall, and washing by hand gains. Or the full machine. Half full it takes 0.9 kWh for six persons, and by hand gains again.
@@ -140,8 +146,10 @@ title: Solutions
 - *(d)* For example: "For the dishes of 12 persons, a full machine in its eco programme took less water and energy than twenty people who mostly let the water run, without counting the machine."
 :::
 
-::: solution exr:fpr-one-dryer-two-reports
-*Hint.* Go in steps, and change one thing at a time.
+::: hint exr:fpr-one-dryer-two-reports
+Go in steps, and change one thing at a time.
+
+*Way and result.*
 
 - *(a)* $1500 \times 12 + 1125 + 429 = 19{,}554$ J, and this is 5.4 Wh.
 - *(b)* $8.77/5.43 = 1.6$ for the time, then $5.43/3.38 = 1.6$ for the shorter time and the lower power of 2023, and 1.5 for the rest. The product is $1.6 \times 1.6 \times 1.5 = 4.0$ with the digits that we have left out.
@@ -149,8 +157,10 @@ title: Solutions
 - *(d)* For example: "The number for one pair of hands is four times smaller. Most of this comes from shorter drying times, which each report measured or took in its own way, and from another table for the current. How much the machine itself has changed, the two reports do not tell."
 :::
 
-::: solution exr:fpr-lighter-bottle
-*Hint.* Thirty percent of what, and for which job?
+::: hint exr:fpr-lighter-bottle
+Thirty percent of what, and for which job?
+
+*Way and result.*
 
 - *(a)* Before 40 g for one litre, now $28/0.75 = 37.3$ g. So 7 percent, and not 30.
 - *(b)* The plastic of the bottle and its end fall by 30 percent. The cap, the label, the lemonade, the lorry and the cooling hardly change.
@@ -158,8 +168,10 @@ title: Solutions
 - *(d)* For example: Which size have you compared (unit)? Is the end inside (line)? Who has computed it, and in which year?
 :::
 
-::: solution exr:fpr-half-full
-*Hint.* What does one cup take when half of the places are empty?
+::: hint exr:fpr-half-full
+What does one cup take when half of the places are empty?
+
+*Way and result.*
 
 - *(a)* $30.9 \times 0.177 = 5.5$ g for a wash. $300/(30 - 5.5) = 12.2$, so after 13 uses. The number is right.
 - *(b)* One cup now takes 61.8 Wh, and this is 10.9 g. $300/(30 - 10.9) = 15.7$, so after 16 uses.

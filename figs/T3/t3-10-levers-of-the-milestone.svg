@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure t3-10-levers-of-the-milestone from figs/T3/t3-10-levers-of-the-milestone.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-levers-of-the-milestone", "source": "figs/T3/t3-10-levers-of-the-milestone.py", "function": "fig", "labels": [], "sha256": "5c9adbf99c78ae55591e3270ec9974cdc839e8d6fb5fd821980537a30bebbfbf", "kind": "graph", "alt": "Five bars, the longest first. 95 percent of the solvent back takes 19.8 kilograms away from 42.1, half the solvent 13.2, the atom economy of the newer road 4.5, half the heat 3.2, and 95 percent yield in each step 2.6."}</metadata>
+<!-- figure t3-10-levers-of-the-milestone from figs/T3/t3-10-levers-of-the-milestone.py, function fig; fig:lca-levers -->
+<metadata id="m3-figure">{"name": "t3-10-levers-of-the-milestone", "source": "figs/T3/t3-10-levers-of-the-milestone.py", "function": "fig", "labels": ["fig:lca-levers"], "sha256": "5c9adbf99c78ae55591e3270ec9974cdc839e8d6fb5fd821980537a30bebbfbf", "kind": "graph", "alt": "Five bars, the longest first. 95 percent of the solvent back takes 19.8 kilograms away from 42.1, half the solvent 13.2, the atom economy of the newer road 4.5, half the heat 3.2, and 95 percent yield in each step 2.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

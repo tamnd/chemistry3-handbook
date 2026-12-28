@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t3-11-problem-shared-farm from figs/T3/t3-11-problem-shared-farm.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-11-problem-shared-farm", "source": "figs/T3/t3-11-problem-shared-farm.py", "function": "fig", "labels": [], "sha256": "2bdf64493345e307c0b5a5bccff5bfb9232e31eda340cac904293a0e3641d33d", "kind": "drawing", "alt": "A box: the farm with its cows, 12 tonnes of carbon dioxide equivalent in a year. Two arrows leave it: 10 000 kilograms of milk and 200 kilograms of meat. Below a table. Price of one kilogram: milk 0.40, meat 6.00. Protein in one kilogram: milk 33 grams, meat 200 grams."}</metadata>
+<!-- figure t3-11-problem-shared-farm from figs/T3/t3-11-problem-shared-farm.py, function fig; fig:fpr-farm -->
+<metadata id="m3-figure">{"name": "t3-11-problem-shared-farm", "source": "figs/T3/t3-11-problem-shared-farm.py", "function": "fig", "labels": ["fig:fpr-farm"], "sha256": "2bdf64493345e307c0b5a5bccff5bfb9232e31eda340cac904293a0e3641d33d", "kind": "drawing", "alt": "A box: the farm with its cows, 12 tonnes of carbon dioxide equivalent in a year. Two arrows leave it: 10 000 kilograms of milk and 200 kilograms of meat. Below a table. Price of one kilogram: milk 0.40, meat 6.00. Protein in one kilogram: milk 33 grams, meat 200 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

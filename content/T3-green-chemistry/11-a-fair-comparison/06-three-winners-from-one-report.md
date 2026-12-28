@@ -10,7 +10,7 @@ So far you were the reader who stands at the doors. In this section you go throu
 
 **Not yet tested by a person.** This lab needs paper, a pencil and a pocket calculator. No class has tried it, and the forty minutes are our guess.
 
-**Question.** One table has three kinds of packing for apple juice. Which one wins, and who decides it?
+**Question.** One table has three kinds of packing for juice. Which one wins, and who decides it?
 
 **You need.** The table below. We invented all its numbers for this lab, and they describe no real bottle, carton or can.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
-<!-- figure t3-10-tree-of-a-shirt from figs/T3/t3-10-tree-of-a-shirt.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-tree-of-a-shirt", "source": "figs/T3/t3-10-tree-of-a-shirt.py", "function": "fig", "labels": [], "sha256": "7f6390b291309adff4faf93944a01c410571d54f08da3faacbd23208dd440693", "kind": "drawing", "alt": "At the top the shirt for 100 days. Under it three branches: cloth, 0.15 kilograms; washing, 0.9 kilowatt hours; dryer, 3.75 kilowatt hours. Under these: sewing, spinning, field; power station, water works; power station again. Under them small stubs with three dots. A dashed line below the third level says cut here. A violet arrow goes back from the lowest level to the power station."}</metadata>
+<!-- figure t3-10-tree-of-a-shirt from figs/T3/t3-10-tree-of-a-shirt.py, function fig; fig:lca-tree -->
+<metadata id="m3-figure">{"name": "t3-10-tree-of-a-shirt", "source": "figs/T3/t3-10-tree-of-a-shirt.py", "function": "fig", "labels": ["fig:lca-tree"], "sha256": "7f6390b291309adff4faf93944a01c410571d54f08da3faacbd23208dd440693", "kind": "drawing", "alt": "At the top the shirt for 100 days. Under it three branches: cloth, 0.15 kilograms; washing, 0.9 kilowatt hours; dryer, 3.75 kilowatt hours. Under these: sewing, spinning, field; power station, water works; power station again. Under them small stubs with three dots. A dashed line below the third level says cut here. A violet arrow goes back from the lowest level to the power station."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
