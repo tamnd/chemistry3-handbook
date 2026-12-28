@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure m3-12-where-plywood-is-weak from figs/M3/m3-12-where-plywood-is-weak.py, function weak; fig:ply-weak -->
-<metadata id="m3-figure">{"name": "m3-12-where-plywood-is-weak", "source": "figs/M3/m3-12-where-plywood-is-weak.py", "function": "weak", "labels": ["fig:ply-weak"], "sha256": "1017d8221dda6846b192c95870cbf5a0d821894a939440ef0239679023ff3cb1", "kind": "drawing", "alt": "Three blocks with an arrow for each of the three directions of space. One sheet of threads: strong along, weak across, weak through the thickness. Plywood with crossed sheets: good along, good across, weak through the thickness. Sheets turned by 45 degrees: good in all directions of the plane, weak through the thickness."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-where-plywood-is-weak", "source": "figs/M3/m3-12-where-plywood-is-weak.py", "function": "weak", "labels": ["fig:ply-weak"], "sha256": "5a76a709a9585145aca3312a8a1043ed2a466e152a6b7faaeec76700546eb077", "kind": "drawing", "alt": "Three blocks with an arrow for each of the three directions of space. One sheet of threads: strong along, weak across, weak through the thickness. Plywood with crossed sheets: good along, good across, weak through the thickness. Sheets turned by 45 degrees: good in all directions of the plane, weak through the thickness."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

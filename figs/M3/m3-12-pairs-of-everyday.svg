@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.67pt" viewBox="0 0 378.1 248.67">
 <!-- figure m3-12-pairs-of-everyday from figs/M3/m3-12-pairs-of-everyday.py, function pairs; fig:ply-pairs -->
-<metadata id="m3-figure">{"name": "m3-12-pairs-of-everyday", "source": "figs/M3/m3-12-pairs-of-everyday.py", "function": "pairs", "labels": ["fig:ply-pairs"], "sha256": "35d82e74273746c6596da874203fdfa3e513a6384c75fdf00c85262080b26fc5", "kind": "drawing", "alt": "A table with four rows and small pictures. Plywood: threads of wood along the board carry, the sheet across holds, and without it the board would split. Concrete with steel: steel carries the pull, concrete the push. Tyre: cords carry, rubber holds the air. Bone: plates of mineral carry, protein holds, and without the protein it would break like a tile."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-pairs-of-everyday", "source": "figs/M3/m3-12-pairs-of-everyday.py", "function": "pairs", "labels": ["fig:ply-pairs"], "sha256": "cf56870e1576d17e84818ce220a311e96e3ca255eb88f96eaa7f895528229da4", "kind": "drawing", "alt": "A table with four rows and small pictures. Plywood: threads of wood along the board carry, the sheet across holds, and without it the board would split. Concrete with steel: steel carries the pull, concrete the push. Tyre: cords carry, rubber holds the air. Bone: plates of mineral carry, protein holds, and without the protein it would break like a tile."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

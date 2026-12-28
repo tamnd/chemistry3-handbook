@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.87pt" viewBox="0 0 378.1 255.87">
 <!-- figure m3-12-real-ones-between from figs/M3/m3-12-real-ones-between.py, function real; fig:ply-real-ones -->
-<metadata id="m3-figure">{"name": "m3-12-real-ones-between", "source": "figs/M3/m3-12-real-ones-between.py", "function": "real", "labels": ["fig:ply-real-ones"], "sha256": "d7857ecad04cb3ef7a4fe9428b2313b71c24c2a9b29c2a2022ba0c9ca306d9ed", "kind": "graph", "alt": "Five level bars on an axis for the modulus with powers of ten, from the lower to the upper limit. Glass threads in one direction: from 7 to 42, dots at 8 and 40. Cloth of glass: from 5.7 to 36, dot at 25. Carbon threads in one direction: from 7.4 to 135, dots at 10 and 135. Cloth of carbon: from 5.9 to 113, dot at 70. Bone: from 0.5 to 33, dot at 14."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-real-ones-between", "source": "figs/M3/m3-12-real-ones-between.py", "function": "real", "labels": ["fig:ply-real-ones"], "sha256": "87adcd4d8d8d724085281a13b3cf8dfc31bad7ca42163972f8008af25d53328a", "kind": "graph", "alt": "Five level bars on an axis for the modulus with powers of ten, from the lower to the upper limit. Glass threads in one direction: from 7 to 42, dots at 8 and 40. Cloth of glass: from 5.7 to 36, dot at 25. Carbon threads in one direction: from 7.4 to 135, dots at 10 and 135. Cloth of carbon: from 5.9 to 113, dot at 70. Bone: from 0.5 to 33, dot at 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

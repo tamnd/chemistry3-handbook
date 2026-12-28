@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure m3-12-bone-through-scales from figs/M3/m3-12-bone-through-scales.py, function looks; fig:ply-bone-scales -->
-<metadata id="m3-figure">{"name": "m3-12-bone-through-scales", "source": "figs/M3/m3-12-bone-through-scales.py", "function": "looks", "labels": ["fig:ply-bone-scales"], "sha256": "14fda6642d57c76be90ea6f96e74889c904fde1be5d864aa34fc1e76253e0d2e", "kind": "drawing", "alt": "Four square windows with arrows from one to the next. First a long bone. Second its wall in a cut: round tubes with rings around a small channel. Third the wall of a tube: bundles of threads that lie in crossing layers. Fourth the inside of a thread: thin warm plates of mineral, one behind the other in rows, in green protein, 50 nanometres long and 1.5 to 4 nanometres thick."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-bone-through-scales", "source": "figs/M3/m3-12-bone-through-scales.py", "function": "looks", "labels": ["fig:ply-bone-scales"], "sha256": "872fd69b30be79ae50f9c804be532fed58e81343a1d56ded001ec6229c71e2d1", "kind": "drawing", "alt": "Four square windows with arrows from one to the next. First a long bone. Second its wall in a cut: round tubes with rings around a small channel. Third the wall of a tube: bundles of threads that lie in crossing layers. Fourth the inside of a thread: thin warm plates of mineral, one behind the other in rows, in green protein, 50 nanometres long and 1.5 to 4 nanometres thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

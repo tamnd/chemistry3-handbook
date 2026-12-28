@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m3-12-three-views-fibre-in-resin from figs/M3/m3-12-three-views-fibre-in-resin.py, function views; fig:ply-three-views-fibre -->
-<metadata id="m3-figure">{"name": "m3-12-three-views-fibre-in-resin", "source": "figs/M3/m3-12-three-views-fibre-in-resin.py", "function": "views", "labels": ["fig:ply-three-views-fibre"], "sha256": "28e1897d13157252637de8295dacb290c7195218a0e09a07001fb1c106fc4f56", "kind": "three-views", "alt": "Three columns. What you see: a paddle, dark and slim. What the microscope sees: round dark threads, cut across, close together in a pale resin, with a scale of 20 micrometres. What you write: the two limits of the modulus, side by side as a sum and in a row as a sum of quotients."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-three-views-fibre-in-resin", "source": "figs/M3/m3-12-three-views-fibre-in-resin.py", "function": "views", "labels": ["fig:ply-three-views-fibre"], "sha256": "8b3d7eff60d157e5e2bb1faa7ebc51fa0eca22049ab4475fb93e8558f573d7fc", "kind": "three-views", "alt": "Three columns. What you see: a paddle, dark and slim. What the microscope sees: round dark threads, cut across, close together in a pale resin, with a scale of 20 micrometres. What you write: the two limits of the modulus, side by side as a sum and in a row as a sum of quotients."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

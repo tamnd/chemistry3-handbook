@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.27pt" viewBox="0 0 378.1 234.27">
 <!-- figure m3-12-between-two-lines from figs/M3/m3-12-between-two-lines.py, function lines; fig:ply-between -->
-<metadata id="m3-figure">{"name": "m3-12-between-two-lines", "source": "figs/M3/m3-12-between-two-lines.py", "function": "lines", "labels": ["fig:ply-between"], "sha256": "8282479ad6595a24152140c63c7fd5301d9295991c22199d4365a3f2dd9b9260", "kind": "graph", "alt": "The modulus in gigapascals against the share of glass threads. The upper limit is a straight line from 3 to 68. The lower limit hangs below it, stays under 10 up to a share of 0.7, and then climbs steeply to 68. At a share of 0.6 two measured dots lie at 40, close to the upper line, and at 8, close to the lower one."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-between-two-lines", "source": "figs/M3/m3-12-between-two-lines.py", "function": "lines", "labels": ["fig:ply-between"], "sha256": "1970ffe346da01cbfa2fa55c0d422544ad47766f0b0ffa7c71a7bda50b2353bc", "kind": "graph", "alt": "The modulus in gigapascals against the share of glass threads. The upper limit is a straight line from 3 to 68. The lower limit hangs below it, stays under 10 up to a share of 0.7, and then climbs steeply to 68. At a share of 0.6 two measured dots lie at 40, close to the upper line, and at 8, close to the lower one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
