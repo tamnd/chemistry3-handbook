@@ -25,9 +25,9 @@ Với đường cong Morse, độ dời này tính ra trong một dòng.
 1. Với năng lượng $V$, khoảng rung kết thúc ở chỗ $1 - \mathrm{e}^{-ax} = \pm\sqrt{V/D}$.
 2. Vậy hai đầu là $x = -\dfrac{1}{a}\ln\!\big(1 \mp \sqrt{V/D}\big)$. Đầu phía ngoài có dấu trừ.
 3. Điểm giữa là một nửa tổng của chúng. Hai lôgarit nhập lại làm một, vì $(1-\sqrt{V/D})(1+\sqrt{V/D}) = 1 - V/D$:
-$$ x_\text{giữa} = -\frac{1}{2a}\ln\!\Big(1 - \frac{V}{D}\Big) \approx \frac{1}{2a}\,\frac{V}{D} . $$ {#eq:xpn-middle}
+$$ x_\mathrm{mid} = -\frac{1}{2a}\ln\!\Big(1 - \frac{V}{D}\Big) \approx \frac{1}{2a}\,\frac{V}{D} . $$ {#eq:xpn-middle}
 
-*Điều này nói gì.* Độ dời tăng đều theo năng lượng, và năng lượng tăng đều theo nhiệt độ. Vì vậy, cứ mỗi kelvin, chất rắn lại dài thêm cùng một phần chiều dài. Thung lũng sâu, với $D$ lớn, thì dời ít hơn.
+*Điều này nói gì.* Chỗ $x_\mathrm{mid}$ là điểm giữa. Độ dời tăng đều theo năng lượng, và năng lượng tăng đều theo nhiệt độ. Vì vậy, cứ mỗi kelvin, chất rắn lại dài thêm cùng một phần chiều dài. Thung lũng sâu, với $D$ lớn, thì dời ít hơn.
 :::
 
 ## Con số cho sự nở {#sec:xpn-growth}

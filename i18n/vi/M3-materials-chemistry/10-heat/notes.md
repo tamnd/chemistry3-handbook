@@ -36,7 +36,7 @@ Người học lẫn nhiệt độ với dòng nhiệt trong một thời gian d
 - *Giới hạn 43 °C* là chỗ một số đầu dây thần kinh bắt đầu đáp lại [@caterina1997]. Chúng tôi dùng nó làm giới hạn cho tay cầm. Một tiêu chuẩn cho sản phẩm thật có những con số khác, mỗi chất rắn một con số riêng.
 - *Công thức sốc nhiệt* lấy cách làm lạnh xấu nhất và một độ bền duy nhất. Thuỷ tinh không có một độ bền duy nhất, và @sec:tou-griffiths-threads nói vì sao.
 - *Độ nở và sự nóng chảy.* Con số 2 phần trăm là một quy tắc ước chừng. Chromium và thiếc chỉ có một nửa.
-- *Cái chân.* Phần lấy được tính chính xác là theo một công thức đã biết mà chúng tôi nêu ra chứ không dẫn ra: $\eta = \dfrac{\Delta T}{T_\text{ấm}}\cdot\dfrac{\sqrt{1+zT}-1}{\sqrt{1+zT}+T_\text{lạnh}/T_\text{ấm}}$, với đầu ấm ở $T_\text{ấm}$ và đầu lạnh ở $T_\text{lạnh}$, cả hai bằng kelvin.
+- *Cái chân.* Phần lấy được tính chính xác là theo một công thức đã biết mà chúng tôi nêu ra chứ không dẫn ra: $\eta = \dfrac{\Delta T}{T_\mathrm{w}}\cdot\dfrac{\sqrt{1+zT}-1}{\sqrt{1+zT}+T_\mathrm{c}/T_\mathrm{w}}$, với đầu ấm ở $T_\mathrm{w}$ và đầu lạnh ở $T_\mathrm{c}$, cả hai bằng kelvin.
 - *Tự nghĩ ra hoặc tự chọn* là các công việc và điều kiện của chúng, các số đọc trong @fig:xpn-problem-rod, các con số của cái chân, bề dày lớp phủ và dòng nhiệt qua nó, cùng mọi giá tiền.
 
 ## Các bài thực hành

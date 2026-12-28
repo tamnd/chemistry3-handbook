@@ -86,7 +86,7 @@ Một băng kép và đường biểu diễn của nó, cho bài 8. Băng dài 1
 ::: exercise exr:xpn-derive-decay {level=3 kind=derivation}
 Một thanh dài có tiết diện $A$ và chu vi $u$. Nó dẫn nhiệt với $\lambda_\mathrm{th}$ và mất $h$ oát từ mỗi mét vuông mặt bên cho mỗi kelvin cao hơn không khí. @fig:xpn-problem-slice cho thấy một lát.
 
-*(a)* Viết cân bằng nhiệt cho lát ấy. *(b)* Chứng tỏ rằng phần nhiệt độ cao hơn $\theta = T - T_\text{không khí}$ tuân theo $\theta'' = \theta/\ell^2$, và tìm $\ell$. *(c)* Nghiệm nào thuộc về một thanh dài? *(d)* Một thanh có đường kính gấp đôi: $\ell$ thay đổi bao nhiêu lần?
+*(a)* Viết cân bằng nhiệt cho lát ấy. *(b)* Chứng tỏ rằng phần nhiệt độ cao hơn $\theta = T - T_\mathrm{air}$ tuân theo $\theta'' = \theta/\ell^2$, và tìm $\ell$. *(c)* Nghiệm nào thuộc về một thanh dài? *(d)* Một thanh có đường kính gấp đôi: $\ell$ thay đổi bao nhiêu lần?
 :::
 
 ::: figure fig:xpn-problem-slice {fig=m3-10-problem-slice-of-a-rod width=1}

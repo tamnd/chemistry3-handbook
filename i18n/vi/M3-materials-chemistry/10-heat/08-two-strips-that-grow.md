@@ -14,9 +14,9 @@ reviewed_by: ""
 1. Tính xem mỗi dải sẽ dài thêm bao nhiêu khi ấm lên 100 K, nếu nó được tự do.
 2. Lấy hiệu hai số. Bạn có vẽ được độ chênh này bằng bút chì không?
 3. Tính độ cong $c$ của cặp dải theo @eq:xpn-strip. Mọi chiều dài tính bằng milimét.
-4. Bán kính của đường cong là $1/c$. Vòng tròn ấy có nằm vừa trên bàn của bạn không?
+4. Bán kính của chỗ cong là $1/c$. Vòng tròn ấy có nằm vừa trên bàn của bạn không?
 5. Tính độ lệch ở chỗ cách đầu bị giữ 25, 50, 75 và 100 mm, bằng $x^2c/2$.
-6. Vẽ một đường thẳng dài 100 mm. Đánh dấu bốn điểm ở bên cạnh nó rồi nối chúng bằng một đường cong trơn. Đó là cặp dải ở kích thước thật.
+6. Kẻ một nét thẳng dài 100 mm. Đánh dấu bốn điểm ở bên cạnh nó rồi nối chúng bằng một nét cong trơn. Đó là cặp dải ở kích thước thật.
 7. Ghi lên hình xem dải nào nằm phía ngoài.
 8. Bây giờ cặp dải dài gấp đôi, 200 mm. Đầu của nó dịch đi bao xa?
 :::

@@ -103,9 +103,9 @@ Hai điều kéo về hai phía. Thanh dẫn nhiệt đi tiếp, và điều nà
 $$ \ell = \sqrt{\frac{\lambda_\mathrm{th}A}{hu}} $$ {#eq:xpn-decay}
 
 Trong một thanh dài, phần nhiệt độ cao hơn không khí giảm xuống còn $1/\mathrm{e}$, tức 37 phần trăm, sau mỗi chiều dài $\ell$. Trong một thanh dài $L$ có đầu cuối nằm trong không khí thì
-$$ T(x) = T_\text{không khí} + (T_\text{chảo} - T_\text{không khí})\,\frac{\cosh\big((L-x)/\ell\big)}{\cosh(L/\ell)} . $$ {#eq:xpn-handle}
+$$ T(x) = T_\mathrm{air} + (T_\mathrm{pan} - T_\mathrm{air})\,\frac{\cosh\big((L-x)/\ell\big)}{\cosh(L/\ell)} . $$ {#eq:xpn-handle}
 
-Chữ *cosh* chỉ nói rằng rất ít nhiệt thoát ra qua cái đầu nhỏ ở cuối thanh.
+Ở đây $T_\mathrm{pan}$ là nhiệt độ của chảo và $T_\mathrm{air}$ là nhiệt độ của không khí. Chữ *cosh* chỉ nói rằng rất ít nhiệt thoát ra qua cái đầu nhỏ ở cuối thanh.
 
 ::: example ex:xpn-handle (Bốn cái tay cầm cùng một hình dạng)
 *Cho biết.* Một thanh có tiết diện 20 mm nhân 4 mm, dài 150 mm, gắn vào một cái chảo 180 °C. Không khí có 20 °C, và chúng tôi chọn $h = \qty{10}{W/(m^2 K)}$ cho không khí lặng trong bếp. Vậy $A = \qty{80}{mm^2}$ và $u = \qty{48}{mm}$.
