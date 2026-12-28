@@ -26,7 +26,7 @@ chbFigure("one-photon-at-a-time", (function () {
       if (step === 1) out += arrow(24, 122, y, HUE.light) + word(68, y - 14, vi ? "ch\u1edbp s\u00e1ng" : "flash", "middle", HUE.light);
       out += '<circle cx="144" cy="' + y + '" r="16" style="fill-opacity:0.3;stroke-width:1.6;' + ink("fill", up ? HUE.star : HUE.grey) + ";" + ink("stroke", up ? HUE.star : HUE.grey) + '"/>' + (up ? star(t, 144, y, 11) : "");
       if (step >= 3) out += arrow(166, 268, y, HUE.glow) + word(214, y - 14, "photon", "middle", HUE.glow);
-      out += '<rect x="272" y="' + (y - 20) + '" width="22" height="40" rx="3" style="fill-opacity:0.3;stroke-width:1.6;' + ink("fill", HUE.grey) + ";" + ink("stroke", HUE.grey) + '"/>' + word(283, y + 38, vi ? "m\u00e1y d\u00f2" : "detector");
+      out += '<rect x="272" y="' + (y - 20) + '" width="22" height="40" rx="3" style="fill-opacity:0.3;stroke-width:1.6;' + ink("fill", HUE.grey) + ";" + ink("stroke", HUE.grey) + '"/>' + word(283, y + 38, vi ? "\u0111\u1ea7u d\u00f2" : "detector");
       a = 2 * Math.PI * m.clock / END;
       out += '<circle cx="384" cy="' + y + '" r="28" style="fill:none;stroke-width:2;' + ink("stroke", "#334155") + '"/><line x1="384" y1="' + y + '" x2="' + t.f2(384 + 22 * Math.sin(a)) + '" y2="' + t.f2(y - 22 * Math.cos(a)) +
         '" style="stroke-width:3;' + ink("stroke", "#334155") + '"/>' + word(384, y + 48, t.num(m.clock, 2) + " ns");

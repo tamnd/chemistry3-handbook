@@ -35,7 +35,7 @@ say:
     vi: "Phân tử đang ở trạng thái kích thích. Đồng hồ chạy, và không ai biết trong bao lâu."
   stop:
     en: "The photon reaches the detector, and the clock stops."
-    vi: "Photon tới máy dò, và đồng hồ dừng."
+    vi: "Photon tới đầu dò, và đồng hồ dừng."
   mark:
     en: "One mark goes into the box of this time. Now comes the next flash."
     vi: "Một dấu được đặt vào ô của thời gian này. Rồi đến chớp sáng tiếp theo."
