@@ -26,9 +26,9 @@ The last moment before the fall. The dashed line is the place where the neck bre
 
 Two things are wrong with the first thought, and @fig:dro-half-stays-behind shows the larger one. The drop does not break at the end of the tube. It breaks at the neck, and the neck is lower. All the water between the tube and the neck stays behind. The scale never sees it.
 
-The other fault is inside. The water in a drop is under a small pressure, because the edge is curved and squeezes it (Chapter 2). At the end of the tube this pressure pushes down on the water below. So it helps the weight, and the drop falls earlier than @eq:dro-ideal-drop says. Lord Rayleigh wrote that the simple formula has "little justification" [@maxwell1911]. If the drop were a straight column below the tube, the pressure alone would take away half of the pull.
+The other fault is inside. The water in a drop is under a small pressure, because the edge is curved and squeezes it (Chapter 2). At the end of the tube this pressure pushes down on the water below. So it helps the weight, and the drop falls earlier than @eq:dro-ideal-drop says. Lord Rayleigh wrote that the simple formula has "little justification" [@maxwell1911]. If the drop were a straight column below the tube, the pressure would already take away half of the pull.
 
-Nobody can compute the right number with a pencil, because the end of the story is a quick motion. So Rayleigh weighed drops from tubes of many sizes. Here are his numbers, written as the share $f$ of the ideal weight that really falls.
+Nobody can compute the right number with a pencil, because the end of the story is a quick motion. So Rayleigh weighed drops from tubes of many sizes. Here are his numbers, written as the share $f$ of the ideal weight that falls.
 
 | $\gamma/(\rho g r^2)$ | radius for water, mm | share $f$ |
 | ---------------------- | ---------------------- | ---------------------- |

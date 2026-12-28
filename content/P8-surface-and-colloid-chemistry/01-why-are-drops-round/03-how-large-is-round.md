@@ -104,7 +104,7 @@ The capillary length of six liquids on Earth and of water on the Moon. Computed 
 
 Is this a special length of water? @fig:dro-capillary-length-ladder says that it is not. Nitrogen has 1.1 mm, the liquids that burn have about 1.7, mercury has 1.9. The tension of mercury is seven times that of water, but its density is more than thirteen times as large. The two nearly cancel, and a root makes the rest smaller still. *Liquids are round below a millimetre and flat above a centimetre, all of them.* On the Moon the weight is six times smaller, and water has 6.7 mm. A drop as large as a hazelnut would still be nearly round there.
 
-Now Plateau's ball makes sense. In the liquid around it the oil has no weight that counts. In @eq:dro-capillary-length the density $\rho$ is really the *difference* between inside and outside. For a drop in air you may forget the air. For the oil in its bath the difference goes to zero, and $l_\mathrm{c}$ becomes as long as you like. Then even a ball that fills your hand is a small one.
+Now Plateau's ball makes sense. In the liquid around it the oil has no weight that counts. In @eq:dro-capillary-length the density $\rho$ stands for the *difference* between inside and outside. For a drop in air you may forget the air. For the oil in its bath the difference goes to zero, and $l_\mathrm{c}$ becomes as long as you like. Then even a ball that fills your hand is a small one.
 
 ## What a falling drop looks like {#sec:dro-falling-drop}
 
