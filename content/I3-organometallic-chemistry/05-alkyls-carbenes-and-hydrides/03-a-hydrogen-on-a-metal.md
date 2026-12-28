@@ -10,7 +10,7 @@ Hydrogen is hard to see in a crystal with X-rays. X-rays are scattered by electr
 
 Neutrons are better. They are scattered by nuclei, and the nucleus of hydrogen does it well. The numbers of the next figure are from a crystal of 1969 [@cod4343805].
 
-One line before it: hydrides with carbon monoxide are poisons, and they can give off carbon monoxide.
+One line before it: hydrides with carbon monoxide are poisons, and they can give off carbon monoxide, a poisonous gas that nobody can smell.
 
 ::: figure fig:mca-hydride {fig=i3-05-hydride-in-space width=1 interactive=hydride-on-manganese}
 $\ce{HMn(CO)5}$ from a crystal [@cod4343805]. The hydrogen atom has its own place at 160.0 pm. The four carbon monoxide beside it lean towards it, for it needs little room.
@@ -108,7 +108,7 @@ How far apart are two hydrogen atoms at a metal? The names of the four fields an
 
 The borders are made by people. The distances themselves run without a gap from 74 pm to more than 160. The osmium complex has one distance of 148 pm, and the authors looked for a bond between these two hydrogen atoms and found none [@carter2022].
 
-There is a second witness, and it needs no crystal. Take $\ce{HD}$, with one light and one heavy hydrogen. In the spectrum each splits the line of the other, because they are bonded. The splitting is 43.2 Hz in free $\ce{HD}$ and 33.5 Hz in the tungsten complex [@wikipediadihydrogencomplex2024]. Two atoms that had parted would show a much smaller splitting. The stretch of the bond tells it too. It goes down from about 4300 to 2800 cm⁻¹, and it is still there.
+There is a second witness, and it needs no crystal. Take $\ce{HD}$, with one light and one heavy hydrogen. In the spectrum each splits the line of the other, because they are bonded. The splitting is 43.2 Hz in free $\ce{HD}$ and 33.5 Hz in the tungsten complex [@wikipediadihydrogencomplex2024]. Two atoms that had parted would show a much smaller splitting. The stretch of the bond tells it too. In free $\ce{H2}$ it is at about 4300 cm⁻¹, and in such complexes it goes down to around 2800.
 
 ::: figure fig:mca-check-sort {fig=i3-05-check-sort-hydrogens width=1}
 For @chk:mca-sort-hydrogens. Four compounds and what somebody measured. The compounds are invented, and the numbers are of a usual size.

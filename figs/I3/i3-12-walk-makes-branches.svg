@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i3-12-walk-makes-branches from figs/I3/i3-12-ends.py, function walk; fig:zng-walk-branches -->
-<metadata id="m3-figure">{"name": "i3-12-walk-makes-branches", "source": "figs/I3/i3-12-ends.py", "function": "walk", "labels": ["fig:zng-walk-branches"], "sha256": "843729c62259a5d1e80aba382d3cf7a7422abaf2c3ff087716deb2a42464850c", "kind": "drawing", "alt": "Two rows. Above, nickel sits on the last carbon atom of a chain; after the next ethene the chain is straight and two carbon atoms longer. Below, nickel sits on the second carbon atom; after the next ethene the old end of the chain hangs beside it as a methyl branch."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-walk-makes-branches", "source": "figs/I3/i3-12-ends.py", "function": "walk", "labels": ["fig:zng-walk-branches"], "sha256": "c1fb1f6c046ae04930429ef0497ee69a365b6bb5fa79f0abb341495b47a0e735", "kind": "drawing", "alt": "Two rows. Above, nickel sits on the last carbon atom of a chain; after the next ethene the chain is straight and two carbon atoms longer. Below, nickel sits on the second carbon atom; after the next ethene the old end of the chain hangs beside it as a methyl branch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

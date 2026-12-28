@@ -22,3 +22,5 @@ uses:
   Q1/14: "The heats of formation of the atoms and molecules, for the depths of eight bonds."
   P8/01: "The heat that mercury needs to become a gas at 25 °C, for the estimate of its surface tension."
   I3/07: "The bond of hydrogen, 436 kJ/mol, and its entropy, for the bill of the step."
+  P9/01: "The heat of formation of chlorine atoms, for the bond Cl-Cl."
+  P9/10: "The energy of the bond between two chlorine atoms, 243 kJ/mol, from the heat of formation of the atom."

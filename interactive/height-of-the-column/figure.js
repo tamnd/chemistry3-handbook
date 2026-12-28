@@ -5,7 +5,7 @@ chbFigure("height-of-the-column", (function () {
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 76%, var(--ink, #1a1a1a))"'; }
   function line(x1, y1, x2, y2, hex, wide, dash) { return '<line x1="' + x1.toFixed(1) + '" y1="' + y1.toFixed(1) + '" x2="' + x2.toFixed(1) + '" y2="' + y2.toFixed(1) + '" stroke-width="' + wide + '"' + (dash ? ' stroke-dasharray="4 3"' : "") + " " + ink("stroke", hex) + "/>"; }
   function words(x, y, s, side, bold) { return '<text class="lab" style="font-size:12px' + (bold ? ";font-weight:bold" : "") + '" text-anchor="' + side + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '">' + s + "</text>"; }
-  function whole(v, vi) { return String(Math.round(v)).replace(/(\d)(?=(\d{3})+$)/g, vi ? "$1." : "$1,"); }
+  function whole(v, vi) { return vi && v < 9999.5 ? String(Math.round(v)) : String(Math.round(v)).replace(/(\d)(?=(\d{3})+$)/g, vi ? "$1\u202f" : "$1,"); }
   function up(cm) { return Y0 - (Y0 - Y1) * (Math.log(cm) / Math.LN10 + 2) / 5.5; }
   function along(mass) { return X0 + (X1 - X0) * (Math.log(mass) / Math.LN10 - 2) / 4; }
   function push(v) { return v.grams * 1000 * 8.314462618 * 298.15 / MASS[v.sort - 1]; }
@@ -21,7 +21,7 @@ chbFigure("height-of-the-column", (function () {
         marks = vi ? ["1 mm", "1 cm", "10 cm", "1 m", "10 m"] : ["1 mm", "1 cm", "10 cm", "1 m", "10 m"], a = v.grams * 1000 * 8.314462618 * 298.15 / (997 * 9.80665) * 100;
       /* The graph. */
       for (i = 0; i < 5; i++) { y = up(Math.pow(10, i - 1)); out.push(line(X0, y, X1, y, GREY, 0.4), words(X0 - 6, y + 4, marks[i], "end")); }
-      for (i = 2; i <= 6; i++) { x = X0 + (X1 - X0) * (i - 2) / 4; out.push(line(x, Y0, x, Y0 + 4, GREY, 1), words(x, Y0 + 18, whole(Math.pow(10, i), vi), i === 6 ? "end" : "middle")); }
+      for (i = 2; i <= 6; i++) { x = X0 + (X1 - X0) * (i - 2) / 4; out.push(line(x, Y0, x, Y0 + 4, GREY, 1), words(x, Y0 + 18, vi && i === 6 ? "1 triệu" : whole(Math.pow(10, i), vi), i === 6 ? "end" : "middle")); }
       out.push(line(X0, Y0, X1, Y0, GREY, 1.4), line(X0, Y0, X0, Y1, GREY, 1.4), words(X0, 20, vi ? "chiều cao cột nước" : "height of the column", "start"), words(X1, 282, vi ? "khối lượng mol, g/mol" : "molar mass in g/mol", "end"));
       out.push(line(along(100), up(a / 100), along(1e6), up(a / 1e6), GREY, 1.6));
       for (i = 0; i < 9; i++) { out.push('<circle r="2.6" cx="' + along(MASS[i]).toFixed(1) + '" cy="' + up(a / MASS[i]).toFixed(1) + '" ' + ink("fill", GREY) + "/>"); }

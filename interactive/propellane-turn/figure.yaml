@@ -22,13 +22,13 @@ readout:
 say:
   along:
     en: "You look along the axis. One inside atom hides the other, and the three bridges are the blades of a propeller."
-    vi: "Bạn đang nhìn dọc theo trục. Một nguyên tử bên trong che nguyên tử kia, và ba cầu nối là ba cánh của chân vịt."
+    vi: "Bạn đang nhìn dọc theo trục. Một nguyên tử bên trong che nguyên tử kia, và ba chiếc cầu là ba cánh của chân vịt."
   side:
     en: "You look from the side. All bonds of an inside atom go to one side, and nothing is on its outside."
     vi: "Bạn đang nhìn từ bên cạnh. Mọi liên kết của nguyên tử bên trong đều hướng về một phía, phía ngoài không có gì."
   between:
     en: "The dashed line joins the two inside atoms, 160 pm apart. Is it a bond?"
-    vi: "Đường nét đứt nối hai nguyên tử bên trong, cách nhau 160 pm. Đó có phải là một liên kết không?"
+    vi: "Đường nét gạch nối hai nguyên tử bên trong, cách nhau 160 pm. Đó có phải là một liên kết không?"
 # By hand: without a turn the axis lies in the page, at 90 degrees to the line of sight. A turn of 90 puts it on the line of sight, and a turn of 25 leaves 65.
 checks:
   - in: {turn: 0, tilt: 0}

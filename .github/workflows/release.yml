@@ -13,6 +13,11 @@ on:
         description: "Branch or commit from which the release is made. Empty: main."
         required: false
         default: ""
+      dry:
+        description: "Only a test: say what the next release would be, and try the notes and the rights. It changes nothing."
+        type: boolean
+        required: false
+        default: false
 
 permissions: {}
 
@@ -24,7 +29,10 @@ jobs:
   patch:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 350 # it waits for CI and Site, and then for Books; GitHub stops each job after 360 minutes
+    timeout-minutes: 355 # it waits for CI and Site; GitHub stops each job after 360 minutes
+    outputs:
+      books: ${{ steps.release.outputs.books }}
+      version: ${{ steps.release.outputs.version }}
     permissions:
       contents: write # the commit of the release and its tag
       pull-requests: write # the pull request that brings the commit to main
@@ -35,10 +43,32 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
       RELEASE_BASE: ${{ inputs.base }}
+      DRY: ${{ inputs.dry && '--dry-run' || '' }} # empty in the run of the day
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0 # the version comes from the tags
           persist-credentials: true # it pushes the release
       - name: Release
-        run: scripts/patch-release.sh
+        id: release
+        run: scripts/patch-release.sh ${DRY:+"$DRY"}
+
+  # A job of its own, with its own 360 minutes: CI, Site and Books one after the other can take longer than one job may.
+  books:
+    needs: patch
+    if: needs.patch.outputs.books != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    permissions:
+      contents: read # the files of the release
+      actions: read # the state of the run
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN: ${{ needs.patch.outputs.books }}
+      VERSION: ${{ needs.patch.outputs.version }}
+    steps:
+      - name: Wait for the workflow Books and list the files
+        run: |
+          gh run watch "$RUN" --exit-status --interval 60 >/dev/null
+          gh release view "v$VERSION" --json url,assets --jq '.url, (.assets[] | "- " + .name)' | tee -a "$GITHUB_STEP_SUMMARY"

@@ -50,7 +50,7 @@ chbFigure("cnt-build-the-stairs", (function () {
       });
       out.push('<path class="ref" d="' + back + '"/><path class="path" d="' + up + '"/>');
       out.push('<circle class="dot" r="5" cx="' + t.f2(px(s[3][2])) + '" cy="' + t.f2(py(s[3][3])) + '"/>');
-      out.push('<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hóa, %" : "conversion, %") + "</text>");
+      out.push('<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hoá, %" : "conversion, %") + "</text>");
       out.push('<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 36) + '" text-anchor="middle">' + (vi ? "nhiệt độ, °C" : "temperature, °C") + "</text>");
       out.push('<text class="lab" x="326" y="62" text-anchor="start">' + (vi ? "tầng" : "bed") + '</text><text class="lab" x="390" y="62" text-anchor="end">' + (vi ? "ra, °C" : "out, °C") + '</text><text class="lab" x="432" y="62" text-anchor="end">%</text>');
       s.forEach(function (b, n) {

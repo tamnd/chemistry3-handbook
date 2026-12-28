@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: shift
-    label: {en: "Shift of titanium, pm", vi: "Độ dịch của titan, pm"}
+    label: {en: "Shift of titanium, pm", vi: "Độ dịch của titanium, pm"}
     min: -20
     max: 20
     step: 0.1
@@ -22,18 +22,18 @@ inputs:
     start: 15
 readout:
   - key: up
-    label: {en: "To the upper oxide ion, pm", vi: "Đến ion oxit phía trên, pm"}
+    label: {en: "To the upper oxide ion, pm", vi: "Đến ion oxide phía trên, pm"}
     digits: 1
   - key: side
     label: {en: "To the four at the sides, pm", vi: "Đến bốn ion ở bên, pm"}
     digits: 1
   - key: down
-    label: {en: "To the lower oxide ion, pm", vi: "Đến ion oxit phía dưới, pm"}
+    label: {en: "To the lower oxide ion, pm", vi: "Đến ion oxide phía dưới, pm"}
     digits: 1
 say:
   middle:
     en: "Titanium is in the middle. The octahedron has a centre and no moment."
-    vi: "Titan ở chính giữa. Khối tám mặt có tâm và không có momen."
+    vi: "Titanium ở chính giữa. Khối tám mặt có tâm và không có momen."
   above:
     en: "The plus charge has moved up. The four distances to the sides hardly change. At 13.7 pm you have the measured crystal."
     vi: "Điện tích dương đã dịch lên. Bốn khoảng cách sang bên hầu như không đổi. Ở 13,7 pm, bạn có tinh thể đo được."

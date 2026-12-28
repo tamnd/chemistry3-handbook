@@ -32,7 +32,7 @@ Light of 21.218 eV falls into nitrogen. Three strong lines have electrons with 5
 *Estimate.* The photon has about 21 eV, and the fastest electron took about 6 of it with it. So the first price is about 15 eV, and the last one is near 19 eV.
 
 *Solution.*
-$$ 21.218 - 5.64 = 15.58, \qquad 21.218 - 4.52 = 16.70, \qquad 21.218 - 2.47 = 18.75 \quad\text{(all in eV)}. $$
+$$ \qty{21.218}{} - \qty{5.64}{} = \qty{15.58}{}, \qquad \qty{21.218}{} - \qty{4.52}{} = \qty{16.70}{}, \qquad \qty{21.218}{} - \qty{2.47}{} = \qty{18.75}{} \quad\text{(all in eV)}. $$
 
 *Check.* The first number is the ionization energy of nitrogen in the tables, 15.581 eV [@linstrom2026]. The two others are the heights of two more states of the ion, which are known from the light that the ion gives off [@huberherzberg2026].
 
@@ -61,7 +61,7 @@ How fast does an electron with 5.64 eV fly?
 *Estimate.* One electronvolt belongs to an electron with about 600 km/s. The energy grows with the square of the speed, so six times the energy is about 2.4 times the speed, about 1400 km/s.
 
 *Solution.* From $E_\mathrm{kin} = \tfrac12m_\mathrm{e}v^2$ follows
-$$ v = \sqrt{\frac{2 \times 5.64 \times \qty{1.602e-19}{J}}{\qty{9.109e-31}{kg}}} = \qty{1.41e6}{m/s} = 1410\ \text{km/s}. $$
+$$ v = \sqrt{\frac{2 \times \qty{5.64}{} \times \qty{1.602e-19}{J}}{\qty{9.109e-31}{kg}}} = \qty{1.41e6}{m/s} = 1410\ \text{km/s}. $$
 
 *Check.* This is half a percent of the speed of light, so the formula without relativity is good enough.
 

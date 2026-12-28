@@ -1,0 +1,14 @@
+key: ariaseveso
+type: report
+authors: [BARPI]
+title: "Accident of 10 July 1976 at Meda, Italy: sheet of the ARIA register"
+publisher: "Bureau for Analysis of Industrial Risks and Pollution (BARPI), Ministry of the Environment of France"
+number: "ARIA 5620"
+year: 2008
+url: "https://www.aria.developpement-durable.gouv.fr/fiche_detaillee/5620_en/"
+accessed: 2026-12-28
+open: true
+note: "Read for the causes in the organisation and for what the neighbours were told. Nothing on the process is taken from the sheet. Two numbers are: the ten days until the firm spoke in public, and the year of the directive."
+uses:
+  T6/06: "What was missing at Seveso: a watch, an alarm, a cooling that starts by itself, and people outside who knew."
+  T6/99: "The six layers at Seveso, in the table of three reports."

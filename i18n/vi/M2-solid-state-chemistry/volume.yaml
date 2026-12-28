@@ -1,0 +1,34 @@
+code: M2
+title: Hoá học chất rắn
+description: >-
+  Rắc một ít muối lên giấy sẫm màu rồi nhìn qua kính lúp. Phần lớn các hạt là những chiếc hộp nhỏ, vì các ion bên trong đứng theo cùng một hình mẫu, lặp lại hàng trăm nghìn lần dọc theo mỗi cạnh. Trong tập này, bạn bắt đầu từ một chiếc hộp nhỏ của hình mẫu ấy và đi đến những điều đo được: tinh thể nặng bao nhiêu, các vạch của nó nằm ở đâu trong ảnh tia X, bao nhiêu năng lượng giữ nó lại với nhau, và nó chặn màu nào. Bạn xếp những quả bóng, lấp các hốc ở giữa chúng, và phần lớn các chất rắn đơn giản hiện ra. Bạn nối các orbital thành hàng cho đến khi các mức năng lượng của chúng thành một vùng, và bạn thấy vì sao đồng dẫn điện, silicon dẫn một chút, còn muối thì không. Rồi bạn đi tìm thứ còn thiếu. Tinh thể thật nào cũng có những chỗ trống, và chúng cho ion đi lại, làm đổi công thức của một oxide sắt và cho muối trong suốt một màu sắc. Ở cuối tập, bạn biết vì sao chất rắn khó điều chế, và làm sao vài chất rắn biến thành một chất rắn khác mà không mất một nguyên tử nào.
+slug: solid-state-chemistry
+level: undergraduate
+year: 4
+budget: 692
+prerequisites: [I2, P3]
+math3: [A3]
+phys3: []
+cas: [75, 78]
+units: SI
+lean_lib: M2
+status: draft                    # bản tiếng Việt đến lần lượt từng chương; chưa có người nào làm thử các thí nghiệm
+chapters:
+  - 01-cubes-from-a-salt-shaker
+  - 02-which-patterns-can-repeat
+  - 03-stacking-oranges
+  - 04-filling-the-holes
+  - 05-reading-a-structure
+  - 06-what-holds-salt-together
+  - 07-from-molecule-to-band
+  - 08-metal-semiconductor-insulator
+  - 09-empty-places
+  - 10-formulas-that-are-not-whole
+  - 11-ions-that-walk
+  - 12-making-solids
+  - 13-perovskite-and-spinel
+  - 14-solids-that-change
+source: content/M2-solid-state-chemistry/volume.yaml
+source_hash: c1bfbdb0
+translator: agent:vi-2026-12
+reviewed_by: ""

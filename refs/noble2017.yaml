@@ -1,0 +1,15 @@
+key: noble2017
+type: article
+authors: [Elizabeth Noble, Sunil Kumar, Frederik G. Görlitz, Chris Stain, Chris Dunsby, Paul M. W. French]
+title: "In vivo label-free mapping of the effect of a photosystem II inhibiting herbicide in plants using chlorophyll fluorescence lifetime"
+journal: "Plant Methods"
+volume: 13
+year: 2017
+pages: "48"
+doi: 10.1186/s13007-017-0201-7
+url: https://doi.org/10.1186/s13007-017-0201-7
+accessed: 2026-12-28
+open: true
+note: "Read in the archive Europe PMC. Licence CC BY 4.0."
+uses:
+  P9/14: "The lifetime of chlorophyll in a leaf at work and in a leaf with its traps blocked."

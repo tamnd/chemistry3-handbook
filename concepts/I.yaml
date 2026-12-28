@@ -675,7 +675,7 @@
   term:
     en: olefin metathesis
     vi: hoán vị olefin
-  home: I3/13-exchange-of-partners
+  home: I3/13-exchange-of-partners/01-halves-that-change-places
   prerequisites: [metal-carbene]
 - id: cross-coupling
   term:
@@ -683,7 +683,7 @@
     vi: ghép chéo
   forms:
     en: [cross-couplings]
-  home: I3/13-exchange-of-partners
+  home: I3/13-exchange-of-partners/05-two-different-partners
   prerequisites: [transmetalation, reductive-elimination]
 - id: metal-metal-bond
   term:
@@ -691,7 +691,7 @@
     vi: liên kết kim loại với kim loại
   forms:
     en: [metal-metal bonds, bond between metals, bonds between metals]
-  home: I3/14-in-nature-and-at-the-edge
+  home: I3/14-in-nature-and-at-the-edge/03-metals-that-hold-each-other
   prerequisites: [electron-count]
 - id: isolobal-analogy
   term:
@@ -699,5 +699,5 @@
     vi: tương đồng thuỳ
   forms:
     en: [isolobal analogies]
-  home: I3/14-in-nature-and-at-the-edge
+  home: I3/14-in-nature-and-at-the-edge/04-pieces-that-look-alike
   prerequisites: [electron-count]

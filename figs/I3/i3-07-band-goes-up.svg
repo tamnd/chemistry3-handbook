@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure i3-07-band-goes-up from figs/I3/i3-07-number.py, function bands; fig:oxa-band -->
-<metadata id="m3-figure">{"name": "i3-07-band-goes-up", "source": "figs/I3/i3-07-number.py", "function": "bands", "labels": ["fig:oxa-band"], "sha256": "7d310fc6591ff0b86b8e35b134050cff18524d52fd769cec591ecf492279b2dd", "kind": "graph", "alt": "A dot for the band of carbon monoxide in each complex, on an axis from 1920 to 2160 per centimetre. Vaska's complex 1967. With another carbon monoxide 1934 and 1988, the middle 1961. With oxygen 2015, heavy hydrogen 2034, hydrogen chloride 2046, iodomethane 2047, chlorine 2075. Free carbon monoxide 2143."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-band-goes-up", "source": "figs/I3/i3-07-number.py", "function": "bands", "labels": ["fig:oxa-band"], "sha256": "f937001fdfccba7ae8bf0f3213601ca266cf5051be769069376436574b786768", "kind": "graph", "alt": "A dot for the band of carbon monoxide in each complex, on an axis from 1920 to 2160 per centimetre. Vaska's complex 1967. With another carbon monoxide 1934 and 1988, the middle 1961. With oxygen 2015, heavy hydrogen 2034, hydrogen chloride 2046, iodomethane 2047, chlorine 2075. Free carbon monoxide 2143."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

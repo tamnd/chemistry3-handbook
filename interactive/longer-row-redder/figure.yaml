@@ -10,11 +10,11 @@ inputs:
     start: 5
 readout:
   - key: wave
-    label: {en: "Wavelength of the band, box with a gap", vi: "Bước sóng của dải, hộp có khe"}
+    label: {en: "Wavelength of the band, box with a gap", vi: "Bước sóng của dải, hộp có khoảng cách"}
     unit: "nm"
     digits: 0
   - key: photon
-    label: {en: "Photon that is taken", vi: "Photon bị hấp thụ"}
+    label: {en: "Photon that is taken", vi: "Photon bị lấy"}
     unit: "eV"
     digits: 2
   - key: free
@@ -24,19 +24,19 @@ readout:
 say:
   none:
     en: "The band is in the ultraviolet. No visible light is missing, or nearly none, and the solution has no colour."
-    vi: "Dải nằm ở vùng tử ngoại. Ánh sáng nhìn thấy không mất gì, hoặc gần như không mất gì, và dung dịch không có màu."
+    vi: "Dải nằm trong vùng tử ngoại. Ánh sáng khả kiến không thiếu gì, hoặc gần như không thiếu gì, và dung dịch không có màu."
   pale:
     en: "The foot of the band reaches the violet. The solution is pale yellow."
-    vi: "Chân của dải chạm tới vùng tím. Dung dịch có màu vàng nhạt."
+    vi: "Cái chân của dải với tới vùng tím. Dung dịch có màu vàng nhạt."
   yellow:
     en: "The band has come into the violet and blue. The solution is yellow."
-    vi: "Dải đã đi vào vùng tím và lam. Dung dịch có màu vàng."
+    vi: "Dải đã vào vùng tím và xanh lam. Dung dịch có màu vàng."
   orange:
     en: "The band is in the blue and blue-green. The solution turns to orange. Each new double bond moves the band less than the one before."
-    vi: "Dải nằm ở vùng lam và lam lục. Dung dịch ngả sang màu cam. Mỗi liên kết đôi thêm vào dời dải ít hơn liên kết trước đó."
+    vi: "Dải nằm trong vùng xanh lam và lục lam. Dung dịch ngả sang màu cam. Mỗi liên kết đôi mới dời dải ít hơn liên kết trước nó."
   red:
     en: "The band reaches the green. Violet comes back on its other side, and our bell with one hump makes a pink. A real band is wider, with several humps."
-    vi: "Dải chạm tới vùng lục. Ánh sáng tím trở lại ở phía bên kia, và đường chuông một đỉnh của ta cho màu hồng. Dải thật rộng hơn và có nhiều đỉnh."
+    vi: "Dải với tới vùng lục. Màu tím trở lại ở phía bên kia, và hình chuông có một cái bướu của chúng tôi cho màu hồng. Một dải thật thì rộng hơn và có nhiều bướu."
 checks:
   - in: {row: 5}
     out: {wave: 341.215874064, photon: 3.6336, free: 367.321450417, say: none}

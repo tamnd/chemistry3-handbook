@@ -127,7 +127,7 @@ Hơi natri phần lớn gồm các nguyên tử riêng lẻ, mỗi nguyên tử 
 
 *(a)* Tính hai số đầu từ các khối lượng. (Thuỷ ngân có 200,59 u.)
 
-*(b)* Hai trong ba số có độ không chắc chắn rất nhỏ, còn một số có độ không chắc chắn lớn. Bạn đoán mỗi số đã được tìm ra bằng cách nào?
+*(b)* Hai trong ba số có độ không đảm bảo rất nhỏ, còn một số có độ không đảm bảo lớn. Bạn đoán mỗi số đã được tìm ra bằng cách nào?
 
 *(c)* Số nào trong ba số có thể làm nhân chứng cho công thức Sackur và Tetrode, và để làm việc đó bạn cần thêm gì?
 

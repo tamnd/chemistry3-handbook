@@ -1,0 +1,11 @@
+key: wikipediaaccelerometer2026
+type: web
+title: "Accelerometer"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Accelerometer"
+accessed: 2026-12-28
+open: true
+note: "The page was read for what the device shows at rest and in free fall, its use to turn a picture, the Simputer of 2004 and the inner ear. The works that it cites were not opened."
+uses:
+  M3/07: "What an accelerometer shows at rest and in free fall, and where it was first used to turn a picture."

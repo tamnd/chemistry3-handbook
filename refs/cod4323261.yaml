@@ -1,0 +1,11 @@
+key: cod4323261
+type: web
+title: "Crystallography Open Database, entry 4323261: a pair of tungsten(II) atoms with four phosphines"
+publisher: Crystallography Open Database
+year: 1998
+url: "https://www.crystallography.net/cod/4323261.html"
+accessed: 2026-12-28
+open: true
+note: "Read from a mirror of the database. From K. D. John and others, Inorganic Chemistry 37, 1998, pages 6858 to 6873, doi 10.1021/ic980866u. 208 K. In the public domain."
+uses:
+  I3/14: "W to W 227.4 and 227.8 pm, computed from the record."

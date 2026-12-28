@@ -1,0 +1,14 @@
+key: somnitz2005
+type: article
+authors: [H. Somnitz, M. Fida, T. Ufer, R. Zellner]
+title: "Pressure dependence for the CO quantum yield in the photolysis of acetone at 248 nm: A combined experimental and theoretical study"
+journal: "Physical Chemistry Chemical Physics"
+year: 2005
+volume: "7"
+number: "18"
+pages: "3342"
+doi: "10.1039/b506738c"
+open: false
+note: "Read as an abstract only. The value 0.45 is taken from the archive of link2025."
+uses:
+  P9/05: "The yield of carbon monoxide from acetone in light of 248 nm, and the scale 0.45."

@@ -1,0 +1,59 @@
+# P9, chapter 1. As many molecules are excited as photons are taken. The energy of each is h c / wavelength, for a mole of them N_A h c / wavelength. The sum of all is n times 198.6446 aJ nm / wavelength.
+# The still picture is figs/P9/p9-01-pictures.py (one_one). By hand for 10 photons of 450 nm: 119,627 / 450 = 265.8 kJ/mol, and 10 * 198.64 / 450 = 4.41 aJ.
+inputs:
+  - key: n
+    label: {en: "Photons that are taken", vi: "Số photon được nhận"}
+    min: 0
+    max: 30
+    step: 1
+    start: 10
+  - key: nm
+    label: {en: "Wavelength in nm", vi: "Bước sóng, tính bằng nm"}
+    min: 400
+    max: 700
+    step: 10
+    start: 450
+readout:
+  - key: stars
+    label: {en: "Excited molecules", vi: "Số phân tử bị kích thích"}
+    digits: 0
+  - key: each
+    label: {en: "Energy of each one, for a mole", vi: "Năng lượng của mỗi phân tử, tính cho một mol"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: sum
+    label: {en: "Energy of all photons in the picture", vi: "Năng lượng của mọi photon trong hình"}
+    unit: "aJ"
+    digits: 2
+say:
+  dark:
+    en: "No photon, no star."
+    vi: "Không có photon thì không có ngôi sao."
+  large:
+    en: "One star for each photon. Each star is rich, because the packets are large."
+    vi: "Mỗi photon cho một ngôi sao. Mỗi ngôi sao có nhiều năng lượng, vì các gói lớn."
+  middle:
+    en: "One star for each photon. The colour changes the energy of a star and not the count."
+    vi: "Mỗi photon cho một ngôi sao. Màu làm đổi năng lượng của ngôi sao, không đổi số lượng."
+  small:
+    en: "Still one star for each photon. Each star has less, because the packets are small."
+    vi: "Vẫn là mỗi photon cho một ngôi sao. Mỗi ngôi sao có ít hơn, vì các gói nhỏ."
+checks:
+  - in: {n: 0, nm: 400}
+    out: {stars: 0, each: 299.066414096743, sum: 0.000000000000, say: dark}
+  - in: {n: 0, nm: 700}
+    out: {stars: 0, each: 170.895093769567, sum: 0.000000000000, say: dark}
+  - in: {n: 1, nm: 550}
+    out: {stars: 1, each: 217.502846615813, sum: 0.361171974027, say: middle}
+  - in: {n: 10, nm: 450}
+    out: {stars: 10, each: 265.836812530438, sum: 4.414324126998, say: large}
+  - in: {n: 10, nm: 700}
+    out: {stars: 10, each: 170.895093769567, sum: 2.837779795927, say: small}
+  - in: {n: 12, nm: 500}
+    out: {stars: 12, each: 239.253131277394, sum: 4.767470057157, say: middle}
+  - in: {n: 12, nm: 600}
+    out: {stars: 12, each: 199.377609397828, sum: 3.972891714298, say: middle}
+  - in: {n: 30, nm: 400}
+    out: {stars: 30, each: 299.066414096743, sum: 14.898343928617, say: large}
+  - in: {n: 30, nm: 700}
+    out: {stars: 30, each: 170.895093769567, sum: 8.513339387781, say: small}

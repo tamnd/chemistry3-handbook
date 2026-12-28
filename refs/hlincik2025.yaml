@@ -1,0 +1,14 @@
+key: hlincik2025
+type: article
+authors: [Andrej Hlinčík, Michal Malček, Karol Lušpai, Jozef Kožíšek, Lukas Bucinsky]
+title: "Cr(I)-Cr(I) Terphenyl Bridged Complexes: A Broken-Symmetry DFT and Multideterminant CASSCF/NEVPT2 Handshake"
+journal: "ACS Omega"
+year: 2025
+volume: "10"
+number: "41"
+pages: "48652-48661"
+doi: "10.1021/acsomega.5c06364"
+open: true
+note: "Read in part. CC BY 4.0. The length of 183.5 pm is from a paper of 2005 that it cites and that we have not opened."
+uses:
+  I3/14: "The chromium pair with five pairs of electrons: its length, its computed bond order, and the lengths and energies of the pairs of chromium and of copper in the gas."

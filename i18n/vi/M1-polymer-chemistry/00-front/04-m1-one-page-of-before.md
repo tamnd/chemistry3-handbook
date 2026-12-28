@@ -28,7 +28,7 @@ Những chiếc vòng của Chương 12 vẫn là câu chuyện ấy một lần
 
 $$ \Delta G = \Delta H - T\Delta S . $$
 
-Khi những phân tử nhỏ nối thành một mạch, nhiệt toả ra: $\Delta H$ âm, và điều này giúp nó. Nhưng một phân tử trước đó bơi tự do thì nay bị buộc vào hai láng giềng. Nó đã mất tự do, nên $\Delta S$ cũng âm, và $-T\Delta S$ là một số dương lớn dần theo nhiệt độ. Một trong hai số hạng thắng khi trời lạnh, số hạng kia thắng khi nóng. Ở giữa là nhiệt độ mà tại đó $\Delta G$ bằng không:
+Khi những phân tử nhỏ nối thành một mạch, nhiệt toả ra: $\Delta H$ âm, và điều này giúp nó. Nhưng một phân tử trước đó bơi tự do thì nay bị buộc vào hai láng giềng. Nó đã mất tự do, nên $\Delta S$ cũng âm, và $-T\Delta S$ là một số dương lớn dần theo nhiệt độ. Một trong hai số hạng thắng khi lạnh, số hạng kia thắng khi nóng. Ở giữa là nhiệt độ mà tại đó $\Delta G$ bằng không:
 
 $$ T = \frac{\Delta H}{\Delta S} . $$
 

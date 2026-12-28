@@ -47,7 +47,7 @@ Why the last phosphate pays so well (standard values, with water as the taker). 
 Phosphoenolpyruvate + water → pyruvate + $\mathrm{P_i}$ has −61.9 kJ/mol [@bettendorff2026]. *Which part of it is the turn from enol to ketone? Does this agree with what one knows of other enols?*
 
 *Solution.* Split the reaction in two. First water takes the phosphate and leaves a free enol. If this seat is an ordinary one, it gives 13.8 kJ/mol. The rest is the turn:
-$$ -61.9 + 13.8 = \qty{-48.1}{kJ/mol}. $$
+$$ -\qty{61.9}{} + \qty{13.8}{} = \qty{-48.1}{kJ/mol}. $$
 Now compare. At 25 °C a turn worth 48.1 kJ/mol means $K = \mathrm{e}^{48.1/2.479} = 3 \times 10^8$. So in a mixture at rest there would be one enol in 300 million molecules. For phenylethanone it is one in 100 million (see @sec:alp-how-much), that is 45.7 kJ/mol.
 
 *Check.* The two sizes agree within a few kJ/mol. The seat on an enol is a little better than an ordinary one, so our 13.8 is a guess, and the true share of the turn is a little smaller.

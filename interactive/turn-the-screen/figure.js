@@ -28,7 +28,7 @@ chbFigure("turn-the-screen", (function () {
       out.push('<line x1="' + CX + '" x2="' + CX + '" y1="' + (CY - 24) + '" y2="' + (CY + 24) + '" stroke-width="4" style="' + ink("stroke", GOLD) + '"/>');
       out.push('<g transform="translate(' + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + (-m.angle) + ')"><rect x="0" y="-13" width="5" height="26" style="' + ink("fill", SCREEN) + '"/><rect x="5" y="-7" width="20" height="14" style="' + ink("fill", INK, 60) + '"/></g>');
       out.push('<text class="lab" x="8" y="222" text-anchor="start">' + words[0] + '</text><text class="lab" x="284" y="222" text-anchor="end">' + words[1] + "</text>");
-      for (i = 1; i <= 5; i++) out.push('<line class="grid" x1="346" x2="392" y1="' + Y(Math.pow(10, i)) + '" y2="' + Y(Math.pow(10, i)) + '"/><text class="lab" x="342" y="' + (Y(Math.pow(10, i)) + 4) + '" text-anchor="end">' + ["", "10", "100", "1000", "10,000", "100,000"][i] + "</text>");
+      for (i = 1; i <= 5; i++) out.push('<line class="grid" x1="346" x2="392" y1="' + Y(Math.pow(10, i)) + '" y2="' + Y(Math.pow(10, i)) + '"/><text class="lab" x="342" y="' + (Y(Math.pow(10, i)) + 4) + '" text-anchor="end">' + ["", "10", "100", "1000", t.lang === "vi" ? "10\u202f000" : "10,000", t.lang === "vi" ? "100\u202f000" : "100,000"][i] + "</text>");
       out.push('<rect x="354" y="' + Y(COUNT[ANGLE.indexOf(m.angle)]).toFixed(1) + '" width="30" height="' + (200 - Y(COUNT[ANGLE.indexOf(m.angle)])).toFixed(1) + '" style="' + ink("fill", back ? BACK : INK, 60) + '"/>');
       out.push('<text class="lab" x="369" y="18" text-anchor="middle">' + words[2] + "</text>");
       return out.join("");

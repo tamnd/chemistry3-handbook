@@ -26,7 +26,7 @@ What is spread in what? Three states for the pieces and three for the stuff arou
 What is in what. In the rows the stuff of the pieces, in the columns the stuff around them.
 :::
 
-Milk is on this map twice. It has drops of fat, and it has balls of a protein called casein, about a tenth of a micrometre wide [@wikipediamilk2026]. Paint is grains in a liquid, until it dries. Then it is grains in a solid. And jam? There the solid is not in pieces. Long threads go through the whole glass and hold the water. We put it on the map as "liquid in solid", and Chapter 12 has more on such nets.
+Milk is on this map twice. It has drops of fat, and it has balls of a protein called casein, about a tenth of a micrometre wide [@wikipediamilk2026]. Paint is grains in a liquid, until it dries. Then it is grains in a solid. And jam? There the solid is not in pieces. Long threads go through the whole glass and hold the water. We put it on the map as "liquid in solid", and Chapter 13 has more on such nets.
 
 The map orders the kitchen, but it explains nothing. For that one needs a number.
 

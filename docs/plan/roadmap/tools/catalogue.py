@@ -61,8 +61,8 @@ P4|Chemical Kinetics|undergraduate|2|751|P2,F1|N4||67
 P5|Molecular Spectroscopy|undergraduate|3|682|Q1,F7||E3|73
 P6|Statistical Thermodynamics|undergraduate|3|671|P3,Q1|P1|T2|69
 P7|Electrochemistry|undergraduate|3|653|P3,P4||E1|72
-P8|Surface and Colloid Chemistry|undergraduate|4|400|P7|||66
-P9|Photochemistry|undergraduate|4|400|P4,P5|||74
+P8|Surface and Colloid Chemistry|undergraduate|4|668|P7|||66
+P9|Photochemistry|undergraduate|4|654|P4,P5|||74
 P10|Nuclear and Radiochemistry|undergraduate|4|400|P4,A1||H1|70,8
 P11|Solutions, Electrolytes and Ionic Liquids|graduate||420|P6,P7||T3|68
 P12|Electrode Kinetics and Electrochemical Methods|graduate||450|P7|N9||72
@@ -179,7 +179,7 @@ B26|Peptide Hormones, Metabolism and Obesity Medicines|research||400|B9,B11,B13|
 B27|The Chemistry of Venoms, Oceans and Unusual Life|research||380|B14,B15,O10|||12,26,4
 M1|Polymer Chemistry|undergraduate|3|624|O2,P3,P4|||35
 M2|Solid State Chemistry|undergraduate|4|692|I2,P3|A3||75,78
-M3|Materials Chemistry|undergraduate|4|460|M1,M2|||76,57,66
+M3|Materials Chemistry|undergraduate|4|734|M1,M2|||76,57,66
 M4|Physical Chemistry of Polymers|graduate||460|M1,P6||C4|35,36
 M5|Nanochemistry|graduate||440|M3,P8|||66,76
 M6|Soft Matter, Liquid Crystals and Self-Assembly|graduate||420|M1,P8|||75,66
@@ -226,7 +226,7 @@ T2|Transport Phenomena and Unit Operations|undergraduate|3|606|T1,P3|N4||48,47
 T3|Green Chemistry|undergraduate|3|556|O2,P3,E2|||60,21
 T4|Industrial Chemistry|undergraduate|3|706|T1,I1,O2|||45,49
 T5|Catalysis|undergraduate|4|420|I2,O3|||67
-T6|Chemical Reaction Engineering|undergraduate|4|640|T2,P4|C1||48,67
+T6|Chemical Reaction Engineering|undergraduate|4|626|T2,P4|C1||48,67
 T7|Heterogeneous Catalysis|graduate||460|T5,P8|||67,66
 T8|Process Design, Control and Safety|graduate||460|T4,T6|C24||48,47
 T9|Fuels, Refining and Combustion|graduate||440|T4,T6|||51
@@ -364,12 +364,15 @@ PAGES_FROM_DRAFTS = {
  "Q1": "counted in the draft of the whole volume: 14 chapters 646, front matter 18, back matter with the index 24, solutions 50 (docs/plan/volumes/Q1.md, section 2.3).",
  "P6": "counted in the draft of the whole volume: 14 chapters 590, front matter 16, back matter with the index 21, solutions 44 (docs/plan/volumes/P6.md, section 2.3).",
  "P7": "counted in the draft of the whole volume: 14 chapters 568, front matter 18, back matter with the index 25, solutions 42 (docs/plan/volumes/P7.md, section 2.3).",
+ "P8": "counted in the draft of the whole volume: 13 chapters 580, front matter 14, back matter 22, solutions 50, index 2 (docs/plan/volumes/P8.md, section 2.3).",
+ "P9": "from twelve built chapters: Chapters 1 to 12 have 470 pages where the plan had 477, so 14 chapters 548, front matter 18, back matter 26, solutions 59 from the words of these twelve, index 3; to be counted once more in the draft of the whole volume (docs/plan/volumes/P9.md, section 2.3).",
  "S13": "counted in the draft of the whole volume: 12 chapters 438, front matter 16, back matter with the index 22, solutions 38 (docs/plan/volumes/S13.md, section 2.4).",
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
  "P5": "counted in the draft of the whole volume: 14 chapters 588, front matter 18, back matter 26, index 2, solutions 48 (docs/plan/volumes/P5.md, section 2.3).",
  "T4": "counted in the draft of the whole volume: 14 chapters 594, front matter 16, back matter 30, index 2, solutions 64 (docs/plan/volumes/T4.md, section 2.3).",
  "M2": "counted in the draft of the whole volume: 14 chapters 590, front matter 16, back matter 30, index 2, solutions 54 (docs/plan/volumes/M2.md, section 2.3).",
+ "M3": "counted in the draft of the whole volume: 14 chapters 622, front matter 16, back matter 38, index 2, solutions 56 (docs/plan/volumes/M3.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
  "A3": "counted in the draft of the whole volume: 14 chapters 570, front matter 16, back matter 24, index 2, solutions 64 (docs/plan/volumes/A3.md, section 2.4).",
@@ -378,7 +381,7 @@ PAGES_FROM_DRAFTS = {
  "S14": "counted in the draft of the whole volume: 12 chapters 442, front matter 16, back matter with the index 24, solutions 52 (docs/plan/volumes/S14.md, section 2.4).",
  "T2": "counted in the draft of the whole volume: 12 chapters 514, front matter 14, back matter 22, solutions 54, index 2 (docs/plan/volumes/T2.md, section 2.3).",
  "S15": "counted in the draft of the whole volume: 12 chapters 388, front matter 16, back matter with the index 19, solutions 42 (docs/plan/volumes/S15.md, section 2.4).",
- "T6": "from four built chapters: Chapters 1, 4, 7 and 9 have 164 pages where the plan had 168, so 13 chapters 540, front matter 16, back matter 22, solutions 59 from the words of these four, index 3; to be counted once more in the draft of the whole volume (docs/plan/volumes/T6.md, section 2.3).",
+ "T6": "counted in the draft of the whole volume: 13 chapters 532, front matter 16, back matter 24, solutions 52, index 2 (docs/plan/volumes/T6.md, section 2.3).",
  "T3": "counted in the draft of the whole volume: 12 chapters 470, front matter 16, back matter 22, solutions 46, index 2 (docs/plan/volumes/T3.md, section 2.3).",
  "T1": "counted in the draft of the whole volume: 12 chapters 540, front matter 16, back matter with the index 22, solutions 56 (docs/plan/volumes/T1.md, section 2.3).",
  "E2": "counted in the draft of the whole volume: 14 chapters 654, front matter 14, back matter with the index 25, solutions 70 (docs/plan/volumes/E2.md, section 2.3).",

@@ -1,0 +1,49 @@
+# I3, chapter 13. Pent-2-ene and cyclopentene: the shares of the chains with 9, 10 and 11 carbon atoms, for the path half by half (25, 50, 25) and for the path pair
+# by pair, when every double bond is equally easy to open. Computed, not measured. The still picture is figs/I3/i3-13-curves.py, i3-13-first-minutes-decide.
+inputs:
+  - key: changed
+    label: {en: "Share of the pentene that has changed, %", vi: "Phần pentene đã đổi, %"}
+    min: 0
+    max: 50
+    step: 1
+    start: 24
+readout:
+  - key: pairs
+    label: {en: "Middle chain, pair by pair", vi: "Mạch giữa, trao đổi từng cặp"}
+    unit: "%"
+    digits: 1
+  - key: halves
+    label: {en: "Middle chain, half by half", vi: "Mạch giữa, trao đổi từng nửa"}
+    unit: "%"
+    digits: 1
+  - key: gap
+    label: {en: "Difference between the two paths", vi: "Khác nhau giữa hai con đường"}
+    unit: "%"
+    digits: 1
+say:
+  first:
+    en: "The first chains. Pair by pair there is only the middle one. Half by half all three are there from the start."
+    vi: "Những mạch đầu tiên. Trao đổi từng cặp thì chỉ có mạch giữa. Trao đổi từng nửa thì cả ba mạch có mặt ngay từ đầu."
+  early:
+    en: "Early. The two paths foretell different bars, and a measurement can decide. Chauvin's sample of 7 minutes stands at 24, with 52 in the middle."
+    vi: "Còn sớm. Hai con đường dự đoán các cột khác nhau, nên phép đo quyết định được. Mẫu 7 phút của Chauvin nằm ở 24, với mạch giữa là 52."
+  late:
+    en: "Late. The two sets of bars come close to each other. A measurement must be good now to tell them apart."
+    vi: "Đã muộn. Hai nhóm cột tiến lại gần nhau. Bây giờ phép đo phải tốt mới phân biệt được chúng."
+  mixed:
+    en: "Mixed to the end. Both paths give nearly the same bars, and no measurement can decide."
+    vi: "Đã trộn đến cùng. Hai con đường cho các cột gần như nhau, và không phép đo nào quyết định được."
+# A second calculation: the mean over all chains with the integral of exp(-s) exp(-2(t - s)) over s from 0 to t = -ln(1 - 2x), by Simpson's rule with 2000 steps.
+checks:
+  - in: {changed: 0}
+    out: {pairs: 100, halves: 50, gap: 50, say: first}
+  - in: {changed: 5}
+    out: {pairs: 92.7104971146, halves: 50, gap: 42.71049711463, say: early}
+  - in: {changed: 24}
+    out: {pairs: 69.0847146002, halves: 50, gap: 19.08471460024, say: early}
+  - in: {changed: 40}
+    out: {pairs: 54.9706794765, halves: 50, gap: 4.97067947648, say: late}
+  - in: {changed: 49}
+    out: {pairs: 50.2505097743, halves: 50, gap: 0.25050977426, say: mixed}
+  - in: {changed: 50}
+    out: {pairs: 50, halves: 50, gap: 0, say: mixed}

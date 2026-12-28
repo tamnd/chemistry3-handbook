@@ -1,0 +1,1 @@
+- Safety: P9 Chapter 3: the table of hazards says that hexane catches fire easily, as Section 5 does.

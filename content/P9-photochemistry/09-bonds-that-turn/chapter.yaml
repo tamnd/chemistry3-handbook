@@ -1,0 +1,7 @@
+title: Bonds That Turn
+budget: 36
+concepts: [photoisomerization, photostationary-state, conical-intersection, landau-zener-formula]
+figures: [p9-09-opening-a-blink, p9-09-three-views-retinal, p9-09-bent-and-straight, p9-09-what-the-protein-holds, p9-09-check-which-bond, p9-09-boxes-of-a-double-bond, p9-09-a-hinge-in-light, p9-09-barrier-in-the-dark, p9-09-check-place-the-photon, p9-09-switch-with-two-colours, p9-09-spectra-of-both-forms, p9-09-two-streams-at-rest, p9-09-mixture-against-time, p9-09-equilibrium-or-standstill, p9-09-check-compute-the-mixture, p9-09-funnel-between-surfaces, p9-09-check-touch-or-avoid, p9-09-ball-through-the-funnel, p9-09-where-the-old-rule-fails, p9-09-crossing-in-one-dimension, p9-09-chance-against-coupling, p9-09-faster-is-straighter, p9-09-check-more-coupling, p9-09-error-light-pushes-over, p9-09-summary-hinge-and-funnel, p9-09-problem-three-shapes, p9-09-problem-three-colours, p9-09-problem-two-curves, p9-09-problem-lamp-strength]
+sources: [ashmore1982, baylor1980, boveegeurts2017, chung2010, douglas1955, kim2001, kim2003, ladanyi2017, levine2007, luo2011, merino2012, pdb1u19, polli2010, schoenlein1991, shimanouchi1972, smitienko2014, tian2017, wikipediaazobenzene2026, wikipediaconicalintersection2026, wikipedialandauzenerformula2026, wikipedialux2026, wikipediasyntheticmolecularmotor2026]
+sims: []
+data: [crossing-model, switch-model]

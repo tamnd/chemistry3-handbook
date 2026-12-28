@@ -1,0 +1,11 @@
+key: wikipediapiezospeaker2026
+type: web
+title: "Piezoelectric speaker"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Piezoelectric_speaker"
+accessed: 2026-12-28
+open: true
+note: "The page was read for the range of tones, about 1 to 5 kHz, and the use in watches. The works that it cites were not opened."
+uses:
+  M3/07: "The range of tones of a disc that bends."

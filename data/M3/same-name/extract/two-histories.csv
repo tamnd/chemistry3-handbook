@@ -1,0 +1,4 @@
+# Steel 4130 of one melt after two treatments, from Table II of the report of 1963. Each value is the mean of three bars.
+state,yield_ksi,strength_ksi,modulus_mpsi
+soft,113,130,32
+hard,197,207,29

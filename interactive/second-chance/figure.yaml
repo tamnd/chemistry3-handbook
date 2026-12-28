@@ -28,7 +28,7 @@ readout:
 say:
   s1:
     en: "Of each kind 10,000 come. Nothing is tested yet. How many errors will be left after two tests?"
-    vi: "Mỗi loại có 10.000 RNA đến. Chưa có gì được thử. Sau hai lần thử sẽ còn bao nhiêu lỗi?"
+    vi: "Mỗi loại có 10 000 RNA đến. Chưa có gì được thử. Sau hai lần thử sẽ còn bao nhiêu lỗi?"
   s2:
     en: "First test. A nearly right one falls off 100 times as fast, so few of them are left."
     vi: "Lần thử thứ nhất. RNA gần đúng rơi ra nhanh gấp 100 lần, nên chỉ còn lại ít."
@@ -40,7 +40,7 @@ say:
     vi: "Lần thử thứ hai. Ba cặp chữ ấy được thử lại, và hai tỉ lệ nhân với nhau. Số nhỏ hơn 1 là số trung bình."
   s5:
     en: "The bill. Now move the second slider: a patient machine loses more right ones and makes fewer errors, and it pays more."
-    vi: "Hóa đơn. Giờ hãy kéo thanh trượt thứ hai: máy kiên nhẫn mất nhiều RNA đúng hơn, mắc ít lỗi hơn và phải trả nhiều hơn."
+    vi: "Hoá đơn. Giờ hãy kéo thanh trượt thứ hai: máy kiên nhẫn mất nhiều RNA đúng hơn, mắc ít lỗi hơn và phải trả nhiều hơn."
 # From a second program (Python): shares p = (10 - s)/10 and q = (10 - s)/(10 - s + 100 s) of 10,000.
 checks:
   - in: {step: 1, fall: 5}

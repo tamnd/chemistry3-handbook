@@ -1,0 +1,46 @@
+# M3, chapter 9. A film of 150 nm of a clear conductor on glass, index 1.5. The free electrons follow the model of Drude.
+# Chosen: 4 for the bound electrons, 0.35 for the mass, 0.0030 m2/(V s) for the mobility. The dashed curve has 1 x 10^26 electrons.
+# The still picture is figs/M3/m3-09-edge-of-the-mirror.py.
+inputs:
+  - key: many
+    label: {en: "Free electrons in a cubic metre, in units of 10<sup>26</sup>", vi: "Số electron tự do trong một mét khối, đơn vị 10<sup>26</sup>"}
+    min: 1
+    max: 100
+    step: 1
+    start: 10
+readout:
+  - key: edge
+    label: {en: "Edge of the mirror", vi: "Mép của gương"}
+    unit: "µm"
+    digits: 2
+  - key: green
+    label: {en: "Green light that passes, 0.55 µm", vi: "Ánh sáng lục đi qua, 0,55 µm"}
+    unit: "%"
+    digits: 0
+  - key: warm
+    label: {en: "Infrared that passes, 2 µm", vi: "Hồng ngoại đi qua, 2 µm"}
+    unit: "%"
+    digits: 0
+say:
+  few:
+    en: "Few electrons. The film is clear far into the infrared, but it conducts poorly."
+    vi: "Ít electron. Màng trong suốt cả với phần lớn hồng ngoại, nhưng dẫn điện kém."
+  good:
+    en: "Clear for the eye, and a mirror not far beyond. This is where the films of screens stand."
+    vi: "Trong suốt với mắt, và là gương ngay phía bên kia vùng nhìn thấy. Màng của màn hình nằm ở đây."
+  red:
+    en: "The edge comes into the red. The film conducts better, and red light gets weaker."
+    vi: "Mép gương tiến vào vùng đỏ. Màng dẫn điện tốt hơn, và ánh sáng đỏ yếu đi."
+  metal:
+    en: "Now it is a metal for the eye too. It conducts well, and little light passes."
+    vi: "Bây giờ với mắt nó cũng là kim loại. Nó dẫn điện tốt, và rất ít ánh sáng đi qua."
+# The numbers of the checks were computed in Python with complex numbers, by the program of the still picture.
+checks:
+  - in: {many: 1}
+    out: {edge: 3.95069095524, green: 94.4760475571, warm: 86.9418963, say: few}
+  - in: {many: 10}
+    out: {edge: 1.249318175, green: 92.412275752, warm: 17.6885677332, say: good}
+  - in: {many: 30}
+    out: {edge: 0.721294184639, green: 84.7394319235, warm: 0.601158620878, say: red}
+  - in: {many: 100}
+    out: {edge: 0.395069095524, green: 0.380480187876, warm: 0.00221459353772, say: metal}

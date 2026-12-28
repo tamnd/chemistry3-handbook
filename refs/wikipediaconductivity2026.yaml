@@ -7,3 +7,5 @@ url: "https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity"
 accessed: 2026-12-23
 open: true
 note: "A table of resistivities and conductivities at 20 degrees, from silver to fused quartz. Graphite has one value along its layers and one across them. The papers that the page cites were not opened."
+uses:
+  M3/01: "The resistance of diamond, graphite and carbon without order."

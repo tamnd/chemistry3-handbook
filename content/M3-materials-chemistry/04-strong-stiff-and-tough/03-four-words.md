@@ -42,9 +42,9 @@ This part comes back when the load goes. The rest does not. It has moved rows of
 
 *The strips.* Cut the curve of @fig:tou-three-words into strips that are 5 percent wide. Read the stress in the middle of each one. We read 404, 445, 452, 450, 442, 419 and 368 MPa. The sum is 2,980 MPa.
 
-*The area.* Each strip is 0.05 wide, so the sum is $2\,980\times0.05 = \qty{149}{MJ/m^3}$. The last strip is not full, for the curve ends at 34 percent and not at 35. This takes away about 4. We get 145 MJ/m³. A computer that uses all readings finds 144.
+*The area.* Each strip is 0.05 wide, so the sum is $2980\times0.05 = \qty{149}{MJ/m^3}$. The last strip is not full, for the curve ends at 34 percent and not at 35. This takes away about 4. We get 145 MJ/m³. A computer that uses all readings finds 144.
 
-*The spring part.* With $E = \qty{200}{GPa}$ and the yield strength of 337 MPa, @eq:tou-spring-energy gives $337^2/(2\times200\,000) = \qty{0.28}{MJ/m^3}$.
+*The spring part.* With $E = \qty{200}{GPa}$ and the yield strength of 337 MPa, @eq:tou-spring-energy gives $337^2/(2\times200{,}000) = \qty{0.28}{MJ/m^3}$.
 
 *Look back.* The spring holds a five-hundredth of the whole. A steel that is only allowed to be a spring takes nearly no energy. A steel that may bend takes a lot of it. This is why the front of a car is made to fold.
 :::
@@ -52,7 +52,7 @@ This part comes back when the load goes. The rest does not. It has moved rows of
 ## Four materials side by side {#sec:tou-four-materials}
 
 ::: figure fig:tou-four-materials {fig=m3-04-four-materials width=1}
-Four solids, each on its own axes. Look at the numbers on the axes before you compare. The numbers in the areas are the work before the end of the curve. Data from [@schuster2026; @holthusen2026; @su2026]; the line of the glass is a model with a modulus of 70 GPa and a strength of 41 MPa.
+Four solids, each on its own axes. Look at the numbers on the axes before you compare. The numbers in the areas are the work before the end of the curve. Data from [@schuster2026; @holthusen2026; @su2026]; the line of the glass is a model with a modulus of 70 GPa and a strength of 41 MPa, two values from tables that serve as an orientation [@wikipediayoungsmodulus2026; @wikipediatensilestrength2026].
 :::
 
 If you drew all four on the axes of the steel, the rubber would be a line on the floor and the glass a line on the wall. So read @fig:tou-four-materials with care.

@@ -15,7 +15,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Four hills and hollows: height, and the numbers a, b, c, x0, y0 of A exp(a (x-x0)^2 + b (x-x0)(y-y0) + c (y-y0)^2)
 TERMS = ((-200, -1, 0, -10, 1, 0), (-100, -1, 0, -10, 0, 0.5), (-170, -6.5, 11, -6.5, -0.5, 1.5), (15, 0.7, 0.6, 0.7, -1, 1))
-NEAR = {"deep valley": (-0.55, 1.4), "right valley": (0.6, 0.03), "middle valley": (-0.05, 0.47), "high pass": (-0.82, 0.62), "low pass": (0.21, 0.29)}
+NEAR = {"left valley": (-0.55, 1.4), "right valley": (0.6, 0.03), "middle valley": (-0.05, 0.47), "high pass": (-0.82, 0.62), "low pass": (0.21, 0.29)}
 END = 1e-3                              # a walk stops when the slope is smaller than this
 FACTORS = (0.0001, 0.0002, 0.0003, 0.0004, 0.00045, 0.0005, 0.0006, 0.0008)
 STARTS = ((-1.0, 0.8), (-0.75, 0.55), (0.0, 1.5), (0.5, 0.5), (1.0, 1.0))
@@ -133,7 +133,7 @@ def tables():
     for i, (a, b, d) in enumerate(learned(-1.0, 0.8)[2]):
         det = a * d - b * b
         out["guesses"].append([i, "%.1f" % (d / det), "%.1f" % (-b / det), "%.1f" % (a / det)])
-    # Every place of a grid is a start: letters D, M and R name the valley where the learned walk ends
+    # Every place of a grid is a start: letters L, M and R name the valley where the learned walk ends
     out["basins"] = [["y"] + ["%.2f" % (-1.5 + 0.05 * i) for i in range(55)]]
     for j in range(45):
         y = -0.2 + 0.05 * j
@@ -142,7 +142,39 @@ def tables():
             path, done, _ = learned(-1.5 + 0.05 * i, y)
             row.append(valley(*path[-1])[0].upper() if done else "-")
         out["basins"].append(["%.2f" % y] + row)
+    # The sheet of the paper lab: height, slope to the right (column), slope downwards (row), and the walk of a careful walker from each field
+    out["lab-fields"] = [["field", "height", "slope_to_the_right", "slope_downwards", "end_of_walk", "questions"]]
+    for r in range(20):
+        for c in range(20):
+            e, gx, gy, *_ = surface(*field(c, r))
+            a, b, n = questions(c, r)
+            out["lab-fields"].append([label(c, r), "%.0f" % e, "%.1f" % gy, "%.1f" % gx, label(a, b), n])
     return out
+
+
+def field(column, row):
+    """The paper lab walks on a sheet of 20 columns, A to T, and 20 rows. The columns go with y and the rows with x, so the land looks new."""
+    return -1.45 + 0.125 * row, -0.10 + 0.10 * column
+
+
+def questions(column, row):
+    """A walker on the sheet goes one field along the arrow. If it is not lower there, she asks the other neighbours, the nearest to the arrow first."""
+    known = {(column, row): surface(*field(column, row))[0]}
+    while True:
+        _, gx, gy, *_ = surface(*field(column, row))
+        near = [(c, r) for c in (column - 1, column, column + 1) for r in (row - 1, row, row + 1) if (c, r) != (column, row) and 0 <= c < 20 and 0 <= r < 20]
+        near.sort(key=lambda q: ((q[0] - column) * gy + (q[1] - row) * gx) / math.dist(q, (column, row)))
+        for q in near:
+            known.setdefault(q, surface(*field(*q))[0])
+            if known[q] < known[column, row]:
+                column, row = q
+                break
+        else:
+            return column, row, len(known)
+
+
+def label(column, row):
+    return chr(65 + column) + str(row + 1)
 
 
 def text(rows):
@@ -159,7 +191,7 @@ def check(out):
         assert len(old) == len(new), name
         for a, b in zip(old, new):
             for p, q in zip(a, b):
-                assert p == q or abs(float(p) - float(q)) <= 2 * 10.0 ** -len(p.partition(".")[2]), (name, a, b)
+                assert p == q or abs(float(p) - float(q)) <= 2 * 10.0 ** -len(p.partition(".")[2]) * ("." in p), (name, a, b)
     # The slopes and the curvatures against differences of heights
     h = 1e-5
     for x, y in STARTS:
@@ -170,6 +202,11 @@ def check(out):
     for row in out["basins"][1:]:
         for c in row[1:]:
             count[c] = count.get(c, 0) + 1
+    ends = {}
+    for r in out["lab-fields"][1:]:
+        ends.setdefault(r[4], []).append(r[5])
+    for end, n in sorted(ends.items()):
+        print("lab: %d of 400 walks end at %s, %.1f questions in the mean, %d to %d" % (len(n), end, sum(n) / len(n), min(n), max(n)))
     print("muller-brown: all tables right; ends of the grid", count)
 
 

@@ -1,0 +1,15 @@
+key: blitz2006
+type: article
+authors: [Mark A. Blitz, Dwayne E. Heard, Michael J. Pilling]
+title: "Study of Acetone Photodissociation over the Wavelength Range 248-330 nm: Evidence of a Mechanism Involving Both the Singlet and Triplet Excited States"
+journal: "The Journal of Physical Chemistry A"
+year: 2006
+volume: "110"
+number: "21"
+pages: "6742-6756"
+doi: "10.1021/jp056276g"
+open: false
+note: "Read as an abstract only. The measured points are in the open archive of link2025."
+uses:
+  P9/05: "The measurements of acetone between 248 and 330 nm that the archive holds, and the scale 0.37."
+  P9/10: "The measured points, that acetone breaks from two excited states at long waves, and that the temperature matters only above about 300 nm."

@@ -1,0 +1,15 @@
+key: sedira2026
+type: article
+authors: [Naim Sedira, "João Castro-Gomes", Jorge Pinto, Pengkou Hou, Sandra Pereira]
+title: "Nacre and nacre-inspired materials: historical background, definition, fabrication techniques and gaps"
+journal: "Biomimetics"
+volume: "11"
+pages: "148"
+year: 2026
+doi: 10.3390/biomimetics11020148
+url: https://doi.org/10.3390/biomimetics11020148
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. A review. Read for the composition of mother of pearl, 95 percent mineral and 5 percent organic by volume, the thickness of the soft layers, about 20 nm, its fracture toughness of 3.7 to 7 MPa m^(1/2) and its work of fracture of 1.24 to 1.65 kJ/m2, about 3,000 times that of the mineral. The papers that it cites were not opened."
+uses:
+  M3/12: "Toughness and work of fracture of mother of pearl."

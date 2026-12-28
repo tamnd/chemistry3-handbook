@@ -13,7 +13,7 @@
   dim: N L^-3 T^-1
   unit: mol/(m^3 s)
   home: P9/01-the-meal-of-light
-  chapters: [P9/05-counting-photons, P9/06-putting-out-the-light, P9/10-bonds-that-break, P9/14-the-green-machine]
+  chapters: [P9/05-counting-the-photons, P9/06-putting-out-the-light, P9/10-bonds-that-break, P9/14-the-green-machine]
 - symbol: I_\mathrm{a}
   name: photons absorbed in each second by each volume
   dim: N L^-3 T^-1
@@ -79,7 +79,7 @@
   dim: 1
   unit: 1
   home: P9/06-putting-out-the-light
-  chapters: [P9/02-a-map-after-the-flash, P9/03-the-glow, P9/05-counting-photons, P9/07-energy-that-jumps]
+  chapters: [P9/02-a-map-after-the-flash, P9/03-the-glow, P9/05-counting-the-photons, P9/07-energy-that-jumps]
 - symbol: k_\mathrm{q}
   name: rate constant of quenching
   dim: L^3 N^-1 T^-1
@@ -179,3 +179,64 @@
   dim: L^-3 T^-1
   unit: 1/(m^3 s)
   home: P9/12-air-in-the-sun
+- symbol: \sigma
+  name: cross section of a molecule for light
+  dim: L^2
+  unit: m^2
+  home: P9/12-air-in-the-sun
+- symbol: n
+  name: molecules of a gas in a volume
+  dim: L^-3
+  unit: 1/m^3
+  home: P9/12-air-in-the-sun
+- symbol: H
+  name: height over which a gas gets thinner by a factor e
+  dim: L
+  unit: m
+  home: P9/12-air-in-the-sun
+- symbol: \tau_\mathrm{n}
+  name: natural lifetime, one divided by the rate constant of the glow
+  dim: T
+  unit: s
+  home: P9/02-a-map-after-the-flash
+  chapters: [P9/03-the-glow]
+- symbol: N
+  name: number of excited molecules
+  dim: 1
+  unit: 1
+  home: P9/02-a-map-after-the-flash
+- symbol: m
+  name: number of ways out of a state
+  dim: 1
+  unit: 1
+  home: P9/02-a-map-after-the-flash
+- symbol: K
+  name: sum of the rate constants of all ways out
+  dim: T^-1
+  unit: 1/s
+  home: P9/02-a-map-after-the-flash
+- symbol: N_0
+  name: photons that reach a flask while it stands in the light
+  dim: N
+  unit: mol
+  home: P9/05-counting-the-photons
+- symbol: n
+  name: events that are counted in a flask
+  dim: N
+  unit: mol
+  home: P9/05-counting-the-photons
+- symbol: R
+  name: share of the light that a surface throws back
+  dim: 1
+  unit: 1
+  home: P9/05-counting-the-photons
+- symbol: x
+  name: share of the acetyl radicals that break again
+  dim: 1
+  unit: 1
+  home: P9/05-counting-the-photons
+- symbol: s
+  name: yield at the wavelength with which the others are compared
+  dim: 1
+  unit: 1
+  home: P9/05-counting-the-photons

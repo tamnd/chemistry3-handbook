@@ -1,0 +1,11 @@
+key: cod1507140
+type: web
+title: "Crystallography Open Database, entry 1507140: dodecacarbonyltriruthenium"
+publisher: Crystallography Open Database
+year: 2012
+url: "https://www.crystallography.net/cod/1507140.html"
+accessed: 2026-12-28
+open: true
+note: "Read from a mirror of the database. From L. J. Farrugia and H. M. Senn, The Journal of Physical Chemistry A 116, 2012, pages 738 to 746, doi 10.1021/jp2100039. 100 K. In the public domain."
+uses:
+  I3/14: "Ru to Ru 284.7 to 285.9 pm, computed from the record."

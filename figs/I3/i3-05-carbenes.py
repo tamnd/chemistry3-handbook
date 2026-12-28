@@ -114,8 +114,8 @@ def base(c):
 
 
 @figure("i3-05-schrock-carbene", size=(FULL, 2.35), aspect="auto", kind="structure",
-        alt="A tantalum atom with Cp in front and behind, a single line to CH3 with 237 pm and a double line to CH2 with 204 pm. Beside it two bars for the lengths, and the "
-            "difference of 33 pm.")
+        alt="A tantalum atom with Cp in front and behind, a single line to CH3 with 224 pm and a double line to CH2 with 203 pm. Beside it two bars for the lengths, and the "
+            "difference of 21 pm.")
 def schrock(c):
     page(c, FULL, 2.35)
     m = (2.6, 3.0)
@@ -131,13 +131,13 @@ def schrock(c):
     carbon(c, p)
     carbon(c, q)
     metal(c, m, "Ta", r=0.45)
-    k = 5.0 / 237
-    for y, v, name, n in ((4.3, 237, "CH_3", 1), (2.6, 204, "CH_2", 2)):
+    k = 5.0 / 224
+    for y, v, name, n in ((4.3, 224, "CH_3", 1), (2.6, 203, "CH_2", 2)):
         line(c, (7.0, y), (7.0 + k * v, y), n)
         metal(c, (7.0, y), "Ta", r=0.33, size="footnotesize")
         group(c, (7.0 + k * v + 0.15, y), name)
         say(c, 7.0 + k * v / 2, y + 0.4, f"{v} pm")
-    say(c, 9.5, 1.3, "33 pm shorter, in one and the same molecule")
+    say(c, 9.5, 1.3, "21 pm shorter, in one and the same molecule")
 
 
 @figure("i3-05-two-families", size=(FULL, 2.95), aspect="auto", kind="drawing",

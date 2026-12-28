@@ -11,6 +11,9 @@ chbFigure("heat-goes-in", (function () {
     return BATH - (BATH - START) * s;
   }
   function time(cm) { return Math.pow(cm / 100, 2) / (4 * ALPHA) / 60; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + HIGH,
@@ -46,7 +49,7 @@ chbFigure("heat-goes-in", (function () {
       line(x(m.minutes), D, x(m.minutes), y(m.middle), 'style="stroke-dasharray:3 3"');
       out.push('<circle cx="' + t.f2(x(m.minutes)) + '" cy="' + t.f2(y(m.middle)) + '" r="5" ' + ink("fill", RED) + "/>");
       words(x(m.minutes) + (m.minutes > 40 ? -6 : 6), D - 10, "t = " + m.minutes.toFixed(1), ink("fill", RED, "font-size:12px"), m.minutes > 40 ? "end" : "start");
-      return out.join("");
+      return decimals(out.join(""), t);
     }
   };
 })());

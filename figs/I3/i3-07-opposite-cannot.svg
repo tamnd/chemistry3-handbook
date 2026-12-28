@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-07-opposite-cannot from figs/I3/i3-07-way-back.py, function opposite; fig:oxa-opposite -->
-<metadata id="m3-figure">{"name": "i3-07-opposite-cannot", "source": "figs/I3/i3-07-way-back.py", "function": "opposite", "labels": ["fig:oxa-opposite"], "sha256": "b90957428c1172f9d60794174ffb84931feda87131795e5c17aed34c219c6844", "kind": "structure", "alt": "Left a square with the two methyl groups opposite each other, 410 picometres apart, with a cross on the way to ethane. An arrow leads to the square with the two side by side, 290 picometres apart. From there ethane, with about 150 picometres, can leave."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-opposite-cannot", "source": "figs/I3/i3-07-way-back.py", "function": "opposite", "labels": ["fig:oxa-opposite"], "sha256": "e161e8bc03fdf2858a7e61739e440540c7bcb06eb21f258b2292b3d725ab7cc3", "kind": "structure", "alt": "Left a square with the two methyl groups opposite each other, 410 picometres apart, with a cross on the way to ethane. An arrow leads to the square with the two side by side, 290 picometres apart. From there ethane, with about 150 picometres, can leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

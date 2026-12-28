@@ -9,3 +9,4 @@ open: true
 note: Equation 7 of the attachment, after Benson and Krause, gives 8.26 mg/L for fresh water at 25 C and 1 atm, which is 0.258 mmol/L.
 uses:
   P7/09: "The solubility of oxygen of the air in fresh water at 5, 25 and 35 °C."
+  P9/06: "The oxygen in water at 25 °C, in a problem."

@@ -5,7 +5,7 @@ description: >-
 slug: photochemistry
 level: undergraduate
 year: 4
-budget: 400                      # the number of the catalogue; the plan guesses 585 and gets a new number from the built Chapters 2 and 5 (plan, Section 2.3)
+budget: 654                      # from the built Chapters 1 to 12; the parts stand in the plan, Section 2.3
 prerequisites: [P4, P5]
 math3: []
 phys3: []
@@ -19,7 +19,7 @@ chapters:
   - 02-a-map-after-the-flash
   - 03-the-glow
   - 04-forbidden-afterglow
-  - 05-counting-photons
+  - 05-counting-the-photons
   - 06-putting-out-the-light
   - 07-energy-that-jumps
   - 08-excited-molecules-are-new-molecules

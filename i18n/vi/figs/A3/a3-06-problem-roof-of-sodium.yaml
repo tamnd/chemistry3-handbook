@@ -1,0 +1,4 @@
+"sodium, mg/L": "natri, mg/L"
+"reading": "số đọc"
+"model": "mô hình"
+"Reading against sodium in milligrams in a litre. The points are 3 at 0, 183 at 20, 291 at 40, 414 at 80, 527 at 160, 609 at 320. The curve through them rises fast at first and is nearly flat at the end.": "Số đọc theo lượng natri tính bằng miligam trong một lít. Các điểm là 3 ở 0; 183 ở 20; 291 ở 40; 414 ở 80; 527 ở 160; 609 ở 320. Đường cong đi qua chúng lúc đầu lên nhanh, cuối cùng gần như nằm ngang."

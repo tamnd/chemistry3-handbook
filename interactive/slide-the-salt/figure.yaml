@@ -3,7 +3,7 @@
 # The dashed curves are those of 0.01 and of 1 mol/L. The still picture is figs/B3/b3-02-melting-and-salt.py.
 inputs:
   - key: p
-    label: {en: "Salt as a power of ten: −2 is 0.01 mol/L, 0 is 1 mol/L", vi: "Muối theo lũy thừa của mười: −2 là 0,01 mol/L, 0 là 1 mol/L"}
+    label: {en: "Salt as a power of ten: −2 is 0.01 mol/L, 0 is 1 mol/L", vi: "Muối theo luỹ thừa của mười: −2 là 0,01 mol/L, 0 là 1 mol/L"}
     min: -2
     max: 0
     step: 0.05

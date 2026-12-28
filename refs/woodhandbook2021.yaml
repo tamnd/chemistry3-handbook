@@ -1,0 +1,16 @@
+key: woodhandbook2021
+type: report
+authors: [Forest Products Laboratory]
+last_names: [Forest Products Laboratory]
+title: "Wood Handbook: Wood as an Engineering Material, General Technical Report FPL-GTR-282"
+publisher: "U.S. Department of Agriculture, Forest Service, Forest Products Laboratory, Madison"
+year: 2021
+url: https://archive.org/details/wood-handbook-fpl-gtr-282-2021_202612
+accessed: 2026-12-28
+open: true
+note: "Read for the specific gravity, the modulus and the strength in bending of three woods with 12 percent of water: Table 5-3a for lodgepole pine (page 5-7) and white oak (page 5-6), Table 5-5a for balsa (page 5-18). The values are means of small clear pieces. Equations 4-13 and 4-14 give the density from the specific gravity. Table 5-1 (page 5-2) gives the moduli across the grain as shares of the one along it, for yellow birch 0.050 and 0.078."
+uses:
+  M3/14: "density, modulus and strength of pine in the table of the milestone"
+  M3/05: "Density, modulus and strength in bending of lodgepole pine, white oak and balsa."
+  M3/12: "How much softer wood is across its grain."
+  M3/99: "Woods of Table B, the map."

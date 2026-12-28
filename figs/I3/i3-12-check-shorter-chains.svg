@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.9pt" height="122.47pt" viewBox="0 0 298.9 122.47">
 <!-- figure i3-12-check-shorter-chains from figs/I3/i3-12-chance.py, function shorter; fig:zng-check-shorter -->
-<metadata id="m3-figure">{"name": "i3-12-check-shorter-chains", "source": "figs/I3/i3-12-chance.py", "function": "shorter", "labels": ["fig:zng-check-shorter"], "sha256": "d7c9c85effc8258673a5424087cf9ee2aac52d48c5d2a0184078e64322b80e7b", "kind": "drawing", "alt": "A table of four metals with units in a second and ends in a second. A 1000 and 0.2, B 4000 and 4, C 1000 and 2, D 2000 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-check-shorter-chains", "source": "figs/I3/i3-12-chance.py", "function": "shorter", "labels": ["fig:zng-check-shorter"], "sha256": "91560550d75c47e76399b0d7ca028e50606252a7353dd807ce12710418753a44", "kind": "drawing", "alt": "A table of four metals with units in a second and ends in a second. A 1000 and 0.2, B 4000 and 4, C 1000 and 2, D 2000 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

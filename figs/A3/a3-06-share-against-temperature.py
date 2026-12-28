@@ -20,7 +20,7 @@ assert f"{share(CALCIUM, 2500):.1e}" == "3.7e-06" and f"{share(ZINC, 2500):.0e}"
 def curves(c):
     page(c, FULL, H)
     f = ph.Frame(c, (1500, 8000), (-14, 0), box=(1.7, 1.1, 11.4, 6.3))
-    f.axes("", "", "", "", xticks=(2000, 3000, 4000, 5000, 6000, 7000, 8000), xticklabels=("2,000", "3,000", "4,000", "5,000", "6,000", "7,000", "8,000"),
+    f.axes("", "", "", "", xticks=(2000, 3000, 4000, 5000, 6000, 7000, 8000), xticklabels=("2{,}000", "3{,}000", "4{,}000", "5{,}000", "6{,}000", "7{,}000", "8{,}000"),
            yticks=range(-14, 1, 2), yticklabels=[f"10^{{{k}}}" if k else "1" for k in range(-14, 1, 2)], grid=True)
     for name, nm, ink, dash in LINES:
         g = lambda t, nm=nm: math.log10(share(nm, t))

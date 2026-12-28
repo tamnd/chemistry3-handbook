@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và các quy tắc
 source: content/Q1-quantum-chemistry/00-front/03-q1-kit.md
-source_hash: bd6ffb21
+source_hash: 06b3dd24
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Các quy tắc trong mười bức hình.
 - **Gọi số cấp cứu ngay** nếu có người khó thở hoặc gọi không tỉnh. Cũng gọi ngay nếu có người đã nuốt, hoặc có thể đã nuốt, một viên pin, một đèn LED hay một điện trở. Đừng chờ dấu hiệu, và đừng gây nôn [@poisoncontrolfirstaid2026].
 - **Dây chun bắn trúng mắt:** phải đi khám bác sĩ ngay trong ngày, kể cả khi mắt không đau.
 - **Mắt vẫn còn thấy các đốm** sau bài đèn vài phút: phải đi khám bác sĩ.
-- **Muối vào mắt:** rửa ngay bằng thật nhiều nước đang chảy, và tháo kính áp tròng nếu tháo được dễ dàng. Gọi trung tâm chống độc trong lúc nước vẫn chảy [@poisoncontrol2026].
+- **Muối vào mắt:** rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026].
 - **Trong mạch có gì ấm lên hoặc có mùi:** lấy pin ra khỏi hộp.
 - **Nếu bạn không chắc, cứ gọi.**
 
