@@ -9,7 +9,7 @@ In 1913 William Lawrence Bragg published the structure of rock salt and of its r
 
 The rule for the width has the name of Paul Scherrer. In 1939 A. L. Patterson wrote a paper about the rule and its constant [@patterson1939].
 
-The tables that this chapter uses came from the National Bureau of Standards in Washington. For each solid its people collected all older patterns, measured their own and printed them side by side. You can see there how two good laboratories differ. For the line 222 of copper one old list has the strength 56 and the Bureau has 5 [@swanson1953a].
+The tables that this chapter uses came from the National Bureau of Standards in Washington. For each solid its people collected all older patterns, measured their own and printed them side by side. You can see there how two good laboratories differ. For the line 222 of copper a list of 1925, taken with rays of molybdenum, has the strength 56. The Bureau, with rays of copper, has 5 [@swanson1953a]. The wavelength explains a part of this and not all of it.
 :::
 
 ## For teachers

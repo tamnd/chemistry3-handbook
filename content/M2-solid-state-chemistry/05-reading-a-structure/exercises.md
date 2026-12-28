@@ -96,7 +96,7 @@ In fluorite, $\ce{CaF2}$, four $\ce{Ca^2+}$ sit at the corners and in the middle
 ## A long evening
 
 ::: exercise exr:pdr-diamond {level=3 kind=derivation}
-Silicon has the lattice of diamond: a face-centred lattice with *two* equal atoms at each point. Choose the corner of the cell half way between the two. Then they sit at $(\tfrac18,\tfrac18,\tfrac18)$ and $(-\tfrac18,-\tfrac18,-\tfrac18)$.
+Silicon has the structure of diamond: a face-centred lattice with *two* equal atoms at each point. Choose the corner of the cell half way between the two. Then they sit at $(\tfrac18,\tfrac18,\tfrac18)$ and $(-\tfrac18,-\tfrac18,-\tfrac18)$.
 
 - *(a)* Show that for unmixed numbers $F_{hkl} = 8f\cos\bigl(2\pi\,\tfrac{h+k+l}{8}\bigr)$.
 - *(b)* Find the three cases: $h+k+l$ odd, $h+k+l = 4n$, and $h+k+l = 4n+2$.
