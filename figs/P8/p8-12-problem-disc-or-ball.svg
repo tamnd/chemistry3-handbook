@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure p8-12-problem-disc-or-ball from figs/P8/p8-12-emulsions.py, function disc_ball; fig:fom-problem-disc -->
-<metadata id="m3-figure">{"name": "p8-12-problem-disc-or-ball", "source": "figs/P8/p8-12-emulsions.py", "function": "disc_ball", "labels": ["fig:fom-problem-disc"], "sha256": "c87ecf63dad6064a4cd84ddfb2146afcc2c402db2b44077aa7e8c252c157e560", "kind": "drawing", "alt": "The skin between oil above and water below, seen from the side. A ball with the radius 10 nm sits half in each. Next to it a flat disc with the radius 36.5 nm and the thickness 1 nm lies in the skin."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-problem-disc-or-ball", "source": "figs/P8/p8-12-emulsions.py", "function": "disc_ball", "labels": ["fig:fom-problem-disc"], "sha256": "68a1be3aaaafcf9d88daa2c22134ef4f2eebcf46a88c4fd8f191cddeb5d428dc", "kind": "drawing", "alt": "The skin between oil above and water below, seen from the side. A ball with the radius 10 nm sits half in each. Next to it a flat disc with the radius 36.5 nm and the thickness 1 nm lies in the skin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

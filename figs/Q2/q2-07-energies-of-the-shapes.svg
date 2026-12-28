@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure q2-07-energies-of-the-shapes from figs/Q2/q2-07-energies-of-the-shapes.py, function energies; fig:cnf-energies -->
-<metadata id="m3-figure">{"name": "q2-07-energies-of-the-shapes", "source": "figs/Q2/q2-07-energies-of-the-shapes.py", "function": "energies", "labels": ["fig:cnf-energies"], "sha256": "3e2121a1fef1f446a3bfa392870ff43e28b67e819ee806e80233e60931be4b3e", "kind": "graph", "alt": "For each of nine shapes of alanine the energy above shape I, by MMFF94 as an orange square and by GFN2-xTB as a teal circle, with a black triangle for the study of 2023 where it has the same shape. For III and I′ the circles and the triangles lie together near 5 kJ/mol. For II and IIa the squares lie at −17, the circles at 10 and 13, and the triangles near zero."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-energies-of-the-shapes", "source": "figs/Q2/q2-07-energies-of-the-shapes.py", "function": "energies", "labels": ["fig:cnf-energies"], "sha256": "502f0c8659060c8ef4392d166c12782eb940a7d8114d6216ba9a7c3dedeeb0a1", "kind": "graph", "alt": "For each of nine shapes of alanine the energy above shape I, by MMFF94 as an orange square and by GFN2-xTB as a teal circle, with a black triangle for the study of 2023 where it has the same shape. For III and I′ the circles and the triangles lie together near 5 kJ/mol. For II and IIa the squares lie at −17, the circles at 10 and 13, and the triangles near zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

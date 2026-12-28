@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure t3-11-error-cotton-is-better from figs/T3/t3-11-error-cotton-is-better.py, function fig; fig:fpr-wrong-cotton -->
-<metadata id="m3-figure">{"name": "t3-11-error-cotton-is-better", "source": "figs/T3/t3-11-error-cotton-is-better.py", "function": "fig", "labels": ["fig:fpr-wrong-cotton"], "sha256": "d9d8f4090958ff391899a6b98a63a0bba9bf4b9716e7f0a243f908df71148c4a", "kind": "graph", "alt": "Straight falling lines on axes in steps of ten. To the right the trips of each bag from 1 to 1000, upwards the kilograms of carbon dioxide equivalent of one month from 1 to 300. A dotted level line at 2.08: thin bags for one trip. The line for paper meets it after 3 trips, the one for woven plastic after 11, the one for cotton after 131."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-error-cotton-is-better", "source": "figs/T3/t3-11-error-cotton-is-better.py", "function": "fig", "labels": ["fig:fpr-wrong-cotton"], "sha256": "cffd878290c253cc6ccb1002b0a7a66c61f12f53909e037f02a2648107ad4249", "kind": "graph", "alt": "Straight falling lines on axes in steps of ten. To the right the trips of each bag from 1 to 1000, upwards the kilograms of carbon dioxide equivalent of one month from 1 to 300. A dotted level line at 2.08: thin bags for one trip. The line for paper meets it after 3 trips, the one for woven plastic after 11, the one for cotton after 131."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

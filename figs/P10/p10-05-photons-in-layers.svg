@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p10-05-photons-in-layers from figs/P10/p10-05-layers.py, function hundred; fig:rys-hundred -->
-<metadata id="m3-figure">{"name": "p10-05-photons-in-layers", "source": "figs/P10/p10-05-layers.py", "function": "hundred", "labels": ["fig:rys-hundred"], "sha256": "19b111c3e079a35b3b65fb0581d2b6c1470e3f0c928856c81ece2cab02f5b5c3", "kind": "drawing", "alt": "A hundred thin lines enter from the left and meet four equal layers. In each layer about half of the lines that are left end at a dot. Behind the layers 51, 27, 11 and 5 lines are left."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-photons-in-layers", "source": "figs/P10/p10-05-layers.py", "function": "hundred", "labels": ["fig:rys-hundred"], "sha256": "f7578bd1786f09b2cd8fb7ff1cde79f441fd67017f6548c0384a82a04f039a7c", "kind": "drawing", "alt": "A hundred thin lines enter from the left and meet four equal layers. In each layer about half of the lines that are left end at a dot. Behind the layers 51, 27, 11 and 5 lines are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

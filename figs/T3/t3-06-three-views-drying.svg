@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t3-06-three-views-drying from figs/T3/t3-06-three-views-drying.py, function views; fig:nrj-three-views-drying -->
-<metadata id="m3-figure">{"name": "t3-06-three-views-drying", "source": "figs/T3/t3-06-three-views-drying.py", "function": "views", "labels": ["fig:nrj-three-views-drying"], "sha256": "d2395937d84b15374d1d88674bd8fe62f46786f52f50a82be49236a3a96e21df", "kind": "three-views", "alt": "Three pictures. Left, what you see: a grey heap in a flat dish, with a little steam above it. In the middle, the particles: molecules of water, a red ball with two white ones, close together below, and four of them flying away above. Right, the symbols: a short bar for the warming of one kilogram of water, 0.33 megajoules, and a long bar for the boiling, 2.26 megajoules."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-three-views-drying", "source": "figs/T3/t3-06-three-views-drying.py", "function": "views", "labels": ["fig:nrj-three-views-drying"], "sha256": "a17049a751880a555e4de5dc29a74ad52d794a34550c833e1593188cb17b6efe", "kind": "three-views", "alt": "Three pictures. Left, what you see: a grey heap in a flat dish, with a little steam above it. In the middle, the particles: molecules of water, a red ball with two white ones, close together below, and four of them flying away above. Right, the symbols: a short bar for the warming of one kilogram of water, 0.33 megajoules, and a long bar for the boiling, 2.26 megajoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

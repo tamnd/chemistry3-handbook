@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-07-overlap-of-two-proteins from figs/P9/p9-07-spectra.py, function both; fig:rul-overlap -->
-<metadata id="m3-figure">{"name": "p9-07-overlap-of-two-proteins", "source": "figs/P9/p9-07-spectra.py", "function": "both", "labels": ["fig:rul-overlap"], "sha256": "dd21764cb65dcb8c6ca15afa5a1b4ed7ef69f88596e6896cb879c3fff4181b11", "kind": "graph", "alt": "The glow of mTurquoise2, a blue hill with its top at 474 nanometres and a shoulder at 500, and the band of mVenus, an ochre hill with its top at 515. The region under both curves, from about 460 to 540 nanometres, is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-overlap-of-two-proteins", "source": "figs/P9/p9-07-spectra.py", "function": "both", "labels": ["fig:rul-overlap"], "sha256": "61a84222b0b9e19c222e50fab129b9f987211e7094453994a12244cc3b119b09", "kind": "graph", "alt": "The glow of mTurquoise2, a blue hill with its top at 474 nanometres and a shoulder at 500, and the band of mVenus, an ochre hill with its top at 515. The region under both curves, from about 460 to 540 nanometres, is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

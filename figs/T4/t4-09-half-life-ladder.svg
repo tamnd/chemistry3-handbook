@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.14pt" height="241.27pt" viewBox="0 0 377.14 241.27">
 <!-- figure t4-09-half-life-ladder from figs/T4/t4-09-half-life-ladder.py, function views; fig:crk-half-life-ladder -->
-<metadata id="m3-figure">{"name": "t4-09-half-life-ladder", "source": "figs/T4/t4-09-half-life-ladder.py", "function": "views", "labels": ["fig:crk-half-life-ladder"], "sha256": "77bc0ab2731c8ed57f8ffb0c2c2db124704c275aced16ea5ee50d1129894c32e", "kind": "graph", "alt": "A falling, nearly straight line of the half-life of ethane against the temperature, on a scale of powers of ten: nearly five minutes at 600 degrees, 6 seconds at 700, 0.27 seconds at 800, 0.07 at 850 and 0.02 seconds at 900. Bands show minutes, one breath and one blink of an eye."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-half-life-ladder", "source": "figs/T4/t4-09-half-life-ladder.py", "function": "views", "labels": ["fig:crk-half-life-ladder"], "sha256": "693fad68267e63e02aa69cdd7ecd8e04bd3ea2b97f9ff8784e245916c3f41f02", "kind": "graph", "alt": "A falling, nearly straight line of the half-life of ethane against the temperature, on a scale of powers of ten: nearly five minutes at 600 degrees, 6 seconds at 700, 0.27 seconds at 800, 0.07 at 850 and 0.02 seconds at 900. Bands show minutes, one breath and one blink of an eye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

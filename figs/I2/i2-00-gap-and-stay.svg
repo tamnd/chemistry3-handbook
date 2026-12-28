@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.22pt" height="219.67pt" viewBox="0 0 375.22 219.67">
 <!-- figure i2-00-gap-and-stay from figs/I2/i2-00-front.py, function gap_and_stay; fig:i2-gap-and-stay -->
-<metadata id="m3-figure">{"name": "i2-00-gap-and-stay", "source": "figs/I2/i2-00-front.py", "function": "gap_and_stay", "labels": ["fig:i2-gap-and-stay"], "sha256": "2a84f260b4349f86ccdff544254f7410c7bf444d6b46e9abaf4c7197bbaade2a", "kind": "graph", "alt": "Ten ions with six water. To the right the gap from 8,000 to 20,000 per centimetre, upwards the mean stay of one water on a scale with a factor of 1000 for each line. Chromium(III) stands alone at the top with days. Vanadium(II), vanadium(III) and iron(III) are near milliseconds. Copper(II) is at the bottom, below one nanosecond, straight under vanadium(II). A line joins the two and says 60 million times."}</metadata>
+<metadata id="m3-figure">{"name": "i2-00-gap-and-stay", "source": "figs/I2/i2-00-front.py", "function": "gap_and_stay", "labels": ["fig:i2-gap-and-stay"], "sha256": "28f48e00fb741871858a4b2df8fa0e7e8d731e21a928bbe242c9ee3c33180492", "kind": "graph", "alt": "Ten ions with six water. To the right the gap from 8,000 to 20,000 per centimetre, upwards the mean stay of one water on a scale with a factor of 1000 for each line. Chromium(III) stands alone at the top with days. Vanadium(II), vanadium(III) and iron(III) are near milliseconds. Copper(II) is at the bottom, below one nanosecond, straight under vanadium(II). A line joins the two and says 60 million times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

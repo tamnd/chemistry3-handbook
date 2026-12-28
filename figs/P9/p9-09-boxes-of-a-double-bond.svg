@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-09-boxes-of-a-double-bond from figs/P9/p9-09-curves.py, function boxes; fig:ret-boxes -->
-<metadata id="m3-figure">{"name": "p9-09-boxes-of-a-double-bond", "source": "figs/P9/p9-09-curves.py", "function": "boxes", "labels": ["fig:ret-boxes"], "sha256": "e18d73869e35c5d6bb7d09c92249943159a1f1510eede57f811b67042c909ae3", "kind": "drawing", "alt": "Three columns with two boxes each. Flat and in the dark: two electrons in the low box, none in the high one. Flat after a photon: one electron in each. Turned by 90 degrees: the two boxes have met in the middle, with one electron each. Above the columns a double bond from the side, flat, flat and turned."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-boxes-of-a-double-bond", "source": "figs/P9/p9-09-curves.py", "function": "boxes", "labels": ["fig:ret-boxes"], "sha256": "26ca3d70823bd9c2f2fe41af12cb3a094cef82555044f4ca51956212657cfab4", "kind": "drawing", "alt": "Three columns with two boxes each. Flat and in the dark: two electrons in the low box, none in the high one. Flat after a photon: one electron in each. Turned by 90 degrees: the two boxes have met in the middle, with one electron each. Above the columns a double bond from the side, flat, flat and turned."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

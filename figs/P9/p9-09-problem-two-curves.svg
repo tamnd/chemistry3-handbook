@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p9-09-problem-two-curves from figs/P9/p9-09-curves.py, function bump; fig:ret-problem-curves -->
-<metadata id="m3-figure">{"name": "p9-09-problem-two-curves", "source": "figs/P9/p9-09-curves.py", "function": "bump", "labels": ["fig:ret-problem-curves"], "sha256": "e18d73869e35c5d6bb7d09c92249943159a1f1510eede57f811b67042c909ae3", "kind": "graph", "alt": "Two curves over the angle. The lower one has a hill near 90 degrees. The upper one falls from the left into a small dip near 25 degrees, then has a small bump near 45 degrees, and then falls to its lowest point at 90 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-problem-two-curves", "source": "figs/P9/p9-09-curves.py", "function": "bump", "labels": ["fig:ret-problem-curves"], "sha256": "26ca3d70823bd9c2f2fe41af12cb3a094cef82555044f4ca51956212657cfab4", "kind": "graph", "alt": "Two curves over the angle. The lower one has a hill near 90 degrees. The upper one falls from the left into a small dip near 25 degrees, then has a small bump near 45 degrees, and then falls to its lowest point at 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

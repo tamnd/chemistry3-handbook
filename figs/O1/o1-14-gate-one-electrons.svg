@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.9pt" height="154.87pt" viewBox="0 0 334.9 154.87">
 <!-- figure o1-14-gate-one-electrons from figs/O1/o1-14-gate-one-electrons.py, function electrons; fig:map-unknown-charges -->
-<metadata id="m3-figure">{"name": "o1-14-gate-one-electrons", "source": "figs/O1/o1-14-gate-one-electrons.py", "function": "electrons", "labels": ["fig:map-unknown-charges"], "sha256": "0ab644574a4f021a23999386be3f91643c7ade32f3b156753d2963c445c27fa5", "kind": "drawing", "alt": "The chain of 4-bromobutan-1-ol with its O-H group drawn out. Red areas with a minus lie on oxygen and bromine. Blue areas with a plus lie on the hydrogen atom of the O-H group, number 1, and on the carbon atom beside bromine, number 2. A small blue area lies on a hydrogen atom one carbon farther in, number 3."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-gate-one-electrons", "source": "figs/O1/o1-14-gate-one-electrons.py", "function": "electrons", "labels": ["fig:map-unknown-charges"], "sha256": "28190a19c04b77eb5eee03300a56719b0f949af186e2eb76580852eb3c13935c", "kind": "drawing", "alt": "The chain of 4-bromobutan-1-ol with its O-H group drawn out. Red areas with a minus lie on oxygen and bromine. Blue areas with a plus lie on the hydrogen atom of the O-H group, number 1, and on the carbon atom beside bromine, number 2. A small blue area lies on a hydrogen atom one carbon farther in, number 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

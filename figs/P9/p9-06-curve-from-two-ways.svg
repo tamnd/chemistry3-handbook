@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-06-curve-from-two-ways from figs/P9/p9-06-pairs.py, function curve; fig:qch-curve -->
-<metadata id="m3-figure">{"name": "p9-06-curve-from-two-ways", "source": "figs/P9/p9-06-pairs.py", "function": "curve", "labels": ["fig:qch-curve"], "sha256": "b3dba20a196f10552a70075cb9cebc343cb8df910cc33f6c32ac5bbfc5a294e7", "kind": "graph", "alt": "Against the partner from 0 to 50 millimoles in a litre the old glow divided by the new one bends upwards from 1 through 2.4 at 10 to 12 at 50. Below it a straight line for the lifetimes rises from 1 through 2 to 6. A bracket names the gap as the work of the pairs."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-curve-from-two-ways", "source": "figs/P9/p9-06-pairs.py", "function": "curve", "labels": ["fig:qch-curve"], "sha256": "8f02c819ca2ab095b4e380d67aad3046c1f0c9819026c7d0f5f205e7d4308939", "kind": "graph", "alt": "Against the partner from 0 to 50 millimoles in a litre the old glow divided by the new one bends upwards from 1 through 2.4 at 10 to 12 at 50. Below it a straight line for the lifetimes rises from 1 through 2 to 6. A bracket names the gap as the work of the pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

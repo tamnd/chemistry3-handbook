@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t3-06-error-room-temperature from figs/T3/t3-06-error-room-temperature.py, function views; fig:nrj-error-room-temperature -->
-<metadata id="m3-figure">{"name": "t3-06-error-room-temperature", "source": "figs/T3/t3-06-error-room-temperature.py", "function": "views", "labels": ["fig:nrj-error-room-temperature"], "sha256": "51605bb2069dd7bc324146f68910c6e17733d2beeb8d70e89a5e89ac913d0c79", "kind": "drawing", "alt": "Left a place for a bar with the word heating and the number 0. Right two bars: 8.6 megajoules for the stirrer and, far higher, 127 for the drying."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-error-room-temperature", "source": "figs/T3/t3-06-error-room-temperature.py", "function": "views", "labels": ["fig:nrj-error-room-temperature"], "sha256": "2253b14ce6652e30876762bc196a257172731836f1ff4d9a086b027e07249bcb", "kind": "drawing", "alt": "Left a place for a bar with the word heating and the number 0. Right two bars: 8.6 megajoules for the stirrer and, far higher, 127 for the drying."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

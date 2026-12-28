@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.95pt" height="119.95pt" viewBox="0 0 345.95 119.95">
 <!-- figure b2-05-aldolase-lysine from figs/B2/b2-05-arrows.py, function lysine; fig:gly-lysine -->
-<metadata id="m3-figure">{"name": "b2-05-aldolase-lysine", "source": "figs/B2/b2-05-arrows.py", "function": "lysine", "labels": ["fig:gly-lysine"], "sha256": "3ccdd6530b610ab398a6864b5e620911ad301563ce011adbf801ce29677f1444", "kind": "mechanism", "sidecar": "8462896519e1e755779b10286c4f4025f589b864bdef418525f2652b7f3a504b", "alt": "Twice the same move on carbon 2, 3 and 4. Left with a C=O on carbon 2: after the move the O has a minus charge. Right with C=N and a plus charge on carbon 2, bound to the enzyme: after the move N has no charge."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-aldolase-lysine", "source": "figs/B2/b2-05-arrows.py", "function": "lysine", "labels": ["fig:gly-lysine"], "sha256": "9766dbf32a2d01f846b0f84d957eebd0812c106c8b05800f6d6af4bbcc977d7b", "kind": "mechanism", "sidecar": "8462896519e1e755779b10286c4f4025f589b864bdef418525f2652b7f3a504b", "alt": "Twice the same move on carbon 2, 3 and 4. Left with a C=O on carbon 2: after the move the O has a minus charge. Right with C=N and a plus charge on carbon 2, bound to the enzyme: after the move N has no charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -100,7 +100,7 @@
 </clipPath>
 </defs>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 18.51 -45.07 L 18.51 -59.3 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 18.51 -83.82 L 18.51 -69.62 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 18.51 -69.62 L 18.51 -83.82 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 23.67 -89.01 L 38.67 -89.01 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 23.67 -41.22 L 38.67 -41.22 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 23.67 -38.64 L 38.67 -38.64 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
@@ -127,7 +127,7 @@
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 58.57 -64.46 L 78.52 -64.46 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(1, 0, 0, -1, 74.616, 66.992)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 183.86 -45.07 L 183.86 -59.3 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 183.86 -83.82 L 183.86 -69.62 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 183.86 -69.62 L 183.86 -83.82 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 189.01 -89.01 L 203.98 -89.01 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 189.01 -41.22 L 203.98 -41.22 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 189.01 -38.64 L 203.98 -38.64 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
@@ -142,7 +142,7 @@
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 276.84 -92.86 L 291.83 -92.86 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 276.84 -39.91 L 291.83 -39.91 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 311.73 -25.71 L 299.46 -36.93 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 299.88 -42.35 L 308.07 -47.82 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 308.07 -47.82 L 299.88 -42.35 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="#ffffff" stroke-width="0.996" stroke="#1f2937" stroke-miterlimit="10" d="M 276.84 -39.91 C 276.84 -37.06 274.53 -34.75 271.67 -34.75 C 268.83 -34.75 266.52 -37.06 266.52 -39.91 C 266.52 -42.76 268.83 -45.07 271.67 -45.07 C 274.53 -45.07 276.84 -42.76 276.84 -39.91 Z M 276.84 -39.91 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="#ffffff" stroke-width="0.996" stroke="#1f2937" stroke-miterlimit="10" d="M 276.84 -64.46 C 276.84 -61.61 274.53 -59.3 271.67 -59.3 C 268.83 -59.3 266.52 -61.61 266.52 -64.46 C 266.52 -67.31 268.83 -69.62 271.67 -69.62 C 274.53 -69.62 276.84 -67.31 276.84 -64.46 Z M 276.84 -64.46 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>
 <path fill="#e5e7eb" stroke-width="0.996" stroke="#1f2937" stroke-miterlimit="10" d="M 276.84 -94.17 C 276.84 -91.32 274.53 -89.01 271.67 -89.01 C 268.83 -89.01 266.52 -91.32 266.52 -94.17 C 266.52 -97.02 268.83 -99.33 271.67 -99.33 C 274.53 -99.33 276.84 -97.02 276.84 -94.17 Z M 276.84 -94.17 " transform="matrix(1, 0, 0, -1, -1.701, 2.558)"/>

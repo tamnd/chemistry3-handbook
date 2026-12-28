@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-07-problem-two-curves from figs/P9/p9-07-spectra.py, function columns; fig:rul-problem-curves -->
-<metadata id="m3-figure">{"name": "p9-07-problem-two-curves", "source": "figs/P9/p9-07-spectra.py", "function": "columns", "labels": ["fig:rul-problem-curves"], "sha256": "dd21764cb65dcb8c6ca15afa5a1b4ed7ef69f88596e6896cb879c3fff4181b11", "kind": "graph", "alt": "Two rows of five columns at 500, 520, 540, 560 and 580 nanometres. The glow of the giver is 0.2, 1.0, 0.7, 0.3 and 0.1. The coefficient of the taker in units of ten thousand is 1.0, 3.0, 8.0, 4.0 and 0."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-problem-two-curves", "source": "figs/P9/p9-07-spectra.py", "function": "columns", "labels": ["fig:rul-problem-curves"], "sha256": "61a84222b0b9e19c222e50fab129b9f987211e7094453994a12244cc3b119b09", "kind": "graph", "alt": "Two rows of five columns at 500, 520, 540, 560 and 580 nanometres. The glow of the giver is 0.2, 1.0, 0.7, 0.3 and 0.1. The coefficient of the taker in units of ten thousand is 1.0, 3.0, 8.0, 4.0 and 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

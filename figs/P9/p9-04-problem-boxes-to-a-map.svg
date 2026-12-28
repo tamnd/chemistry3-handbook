@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p9-04-problem-boxes-to-a-map from figs/P9/p9-04-spins.py, function boxes; fig:aft-problem-boxes -->
-<metadata id="m3-figure">{"name": "p9-04-problem-boxes-to-a-map", "source": "figs/P9/p9-04-spins.py", "function": "boxes", "labels": ["fig:aft-problem-boxes"], "sha256": "daab64706ac787f02d466fa4e6ce7ee91e793c184bcd92ca57862f31f00bed01", "kind": "drawing", "alt": "Three pictures with an upper and a lower box. P: one arrow up in the lower box and one arrow down in the upper box. Q: one arrow up and one arrow down in the lower box. R: one arrow up in each box. Below stand three energies without a place: 0, 2.10 and 2.55 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-problem-boxes-to-a-map", "source": "figs/P9/p9-04-spins.py", "function": "boxes", "labels": ["fig:aft-problem-boxes"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "drawing", "alt": "Three pictures with an upper and a lower box. P: one arrow up in the lower box and one arrow down in the upper box. Q: one arrow up and one arrow down in the lower box. R: one arrow up in each box. Below stand three energies without a place: 0, 2.10 and 2.55 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

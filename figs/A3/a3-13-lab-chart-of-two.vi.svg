@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.77pt" height="248.47pt" viewBox="0 0 336.77 248.47">
 <!-- figure a3-13-lab-chart-of-two from figs/A3/a3-13-groups.py, function empty; fig:vad-lab-chart -->
-<metadata id="m3-figure">{"name": "a3-13-lab-chart-of-two", "source": "figs/A3/a3-13-groups.py", "function": "empty", "labels": ["fig:vad-lab-chart"], "sha256": "e830858eaaa313087d4d3cd259070137ab4cf7471daddfcb2fb3308134c14bdf", "kind": "graph", "sidecar": "7bbd6879d107da61b06a9010f6e8bf3123ae88b3ed5de8ad1fa57978e37418a0", "alt": "An empty square chart with squared paper. Both axes go from 58 to 72 milligrams in a litre, to the right for drink A and upwards for drink B."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-lab-chart-of-two", "source": "figs/A3/a3-13-groups.py", "function": "empty", "labels": ["fig:vad-lab-chart"], "sha256": "e830858eaaa313087d4d3cd259070137ab4cf7471daddfcb2fb3308134c14bdf", "kind": "graph", "sidecar": "b38e7950c2d144c18e36804f21619a3d3f3e9cb11e14539134b63ff96f7606fe", "alt": "An empty square chart with squared paper. Both axes go from 58 to 72 milligrams in a litre, to the right for drink A and upwards for drink B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

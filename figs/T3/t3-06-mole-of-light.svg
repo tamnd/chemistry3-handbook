@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t3-06-mole-of-light from figs/T3/t3-06-mole-of-light.py, function views; fig:nrj-mole-of-light -->
-<metadata id="m3-figure">{"name": "t3-06-mole-of-light", "source": "figs/T3/t3-06-mole-of-light.py", "function": "views", "labels": ["fig:nrj-mole-of-light"], "sha256": "15f8a9fb635f33646b9492aa2153555af89833e41fdec6c5b307500a34dc4ccf", "kind": "spectrum", "alt": "A falling line from 299 kilojoules at 400 nanometres to 171 at 700. Under it a band with the colours from violet to red. A point at 450 nanometres stands at 266 kilojoules."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-mole-of-light", "source": "figs/T3/t3-06-mole-of-light.py", "function": "views", "labels": ["fig:nrj-mole-of-light"], "sha256": "a7ef287c1dd84ddefa1818ca48a60027a93ed4d4a111178715db11843643a0ab", "kind": "spectrum", "alt": "A falling line from 299 kilojoules at 400 nanometres to 171 at 700. Under it a band with the colours from violet to red. A point at 450 nanometres stands at 266 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

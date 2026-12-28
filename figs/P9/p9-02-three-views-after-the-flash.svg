@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-02-three-views-after-the-flash from figs/P9/p9-02-maps.py, function views; fig:jab-three-views -->
-<metadata id="m3-figure">{"name": "p9-02-three-views-after-the-flash", "source": "figs/P9/p9-02-maps.py", "function": "views", "labels": ["fig:jab-three-views"], "sha256": "17f21fd34f8cc2acf57ca57a1911f7a860e38db6f9ced30c9c42d0806d09e700", "kind": "three-views", "alt": "Three fields. In the glass: many grey molecules and two with a star. In one molecule: a flat ring whose cloud has a new shape. On the map: a dot has gone from S0 up to a high rung of S1."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-three-views-after-the-flash", "source": "figs/P9/p9-02-maps.py", "function": "views", "labels": ["fig:jab-three-views"], "sha256": "1a31f3f68bb639c0d337806c63f9f491f5f7baef8f953ea34f19f9adf7f8438d", "kind": "three-views", "alt": "Three fields. In the glass: many grey molecules and two with a star. In one molecule: a flat ring whose cloud has a new shape. On the map: a dot has gone from S0 up to a high rung of S1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

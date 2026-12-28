@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o3-01-mass-spectrum-of-the-answer from figs/O3/o3-01-mass-spectrum-of-the-answer.py, function mass_spectrum_of_the_answer; fig:evi-mass-spectrum-of-the-answer -->
-<metadata id="m3-figure">{"name": "o3-01-mass-spectrum-of-the-answer", "source": "figs/O3/o3-01-mass-spectrum-of-the-answer.py", "function": "mass_spectrum_of_the_answer", "labels": ["fig:evi-mass-spectrum-of-the-answer"], "sha256": "82546ad83155dcf99b406b1745d4b9a387435e13cd1b7b830ff8533842bbeb38", "kind": "spectrum", "sidecar": "e712c16169be56a10c7d72c2a02a17e14686e8d7887ffd5df8fffffef524b448", "alt": "Two computed spectra with the peaks of whole molecules. Model A: ethanol at 46 with the height 100, ethanoic acid at 60 and at 62 with the height 50 each. Model B: ethanol at 46 and at 48 with the height 50 each, ethanoic acid at 60 with the height 100."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-mass-spectrum-of-the-answer", "source": "figs/O3/o3-01-mass-spectrum-of-the-answer.py", "function": "mass_spectrum_of_the_answer", "labels": ["fig:evi-mass-spectrum-of-the-answer"], "sha256": "4b8332cc1b154ee28647195bd21d34b1aed41d234459b405d897425bfc0c00d3", "kind": "spectrum", "sidecar": "e712c16169be56a10c7d72c2a02a17e14686e8d7887ffd5df8fffffef524b448", "alt": "Two computed spectra with the peaks of whole molecules. Model A: ethanol at 46 with the height 100, ethanoic acid at 60 and at 62 with the height 50 each. Model B: ethanol at 46 and at 48 with the height 50 each, ethanoic acid at 60 with the height 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

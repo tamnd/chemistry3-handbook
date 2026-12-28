@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.5pt" height="248.47pt" viewBox="0 0 371.5 248.47">
 <!-- figure p9-02-dice-sheet from figs/P9/p9-02-times.py, function sheet; fig:jab-dice-sheet -->
-<metadata id="m3-figure">{"name": "p9-02-dice-sheet", "source": "figs/P9/p9-02-times.py", "function": "sheet", "labels": ["fig:jab-dice-sheet"], "sha256": "88535dee187a8b1a88ade8a27b53b4da1ed2498e88ab9dede2d271afbed18fd2", "kind": "drawing", "alt": "A sheet with 120 empty squares in eight rows of fifteen. Below stand empty lines for the sums of L, H, T and N and for all throws. At the top is a line for the name of the run."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-dice-sheet", "source": "figs/P9/p9-02-times.py", "function": "sheet", "labels": ["fig:jab-dice-sheet"], "sha256": "6d2306438dfe99d08f7fc5f8c7a5e2d8a371658c1d90cd0c38c1f5eb0b39abff", "kind": "drawing", "alt": "A sheet with 120 empty squares in eight rows of fifteen. Below stand empty lines for the sums of L, H, T and N and for all throws. At the top is a line for the name of the run."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

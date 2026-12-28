@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-06-ten-degrees from figs/T3/t3-06-ten-degrees.py, function views; fig:nrj-ten-degrees -->
-<metadata id="m3-figure">{"name": "t3-06-ten-degrees", "source": "figs/T3/t3-06-ten-degrees.py", "function": "views", "labels": ["fig:nrj-ten-degrees"], "sha256": "e0b2809ace9e907bfcc16d60304dabffc040d093ecfd0c3334c3151b8be996ed", "kind": "graph", "alt": "Left a graph with the temperature from 20 to 80 °C and the time in steps of ten. Both lines begin at 48 hours. The line for the low hill of 50 kilojoules falls to 1.5 hours, the one for the high hill of 80 kilojoules to 11 minutes. Right two bars: 48 hours of stirring 0.17 megajoules, one warming by 30 degrees 0.13."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-ten-degrees", "source": "figs/T3/t3-06-ten-degrees.py", "function": "views", "labels": ["fig:nrj-ten-degrees"], "sha256": "875748fbbe414ed4ba36bb8228e7184229aaddec1c3e026dcbace869283cd2ca", "kind": "graph", "alt": "Left a graph with the temperature from 20 to 80 °C and the time in steps of ten. Both lines begin at 48 hours. The line for the low hill of 50 kilojoules falls to 1.5 hours, the one for the high hill of 80 kilojoules to 11 minutes. Right two bars: 48 hours of stirring 0.17 megajoules, one warming by 30 degrees 0.13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

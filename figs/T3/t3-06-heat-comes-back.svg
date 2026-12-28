@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t3-06-heat-comes-back from figs/T3/t3-06-heat-comes-back.py, function views; fig:nrj-heat-comes-back -->
-<metadata id="m3-figure">{"name": "t3-06-heat-comes-back", "source": "figs/T3/t3-06-heat-comes-back.py", "function": "views", "labels": ["fig:nrj-heat-comes-back"], "sha256": "a49fdcef00812b2ae27faa7af54c9c9d34d74f5a44f9912861c12e6e80a2dca1", "kind": "apparatus", "alt": "Two long channels with a thick wall between them. In the upper one the hot mixture runs to the left and cools from 150 to 46 °C. In the lower one the cold mixture runs to the right and warms from 20 to 124 °C. Four violet arrows cross the wall downwards. A red wavy arrow brings the last 26 degrees to the lower stream."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-heat-comes-back", "source": "figs/T3/t3-06-heat-comes-back.py", "function": "views", "labels": ["fig:nrj-heat-comes-back"], "sha256": "ba11c4567c54a44e5ae47517fe3fc0d949deec5f352ee248f06fab542cc0e1e2", "kind": "apparatus", "alt": "Two long channels with a thick wall between them. In the upper one the hot mixture runs to the left and cools from 150 to 46 °C. In the lower one the cold mixture runs to the right and warms from 20 to 124 °C. Four violet arrows cross the wall downwards. A red wavy arrow brings the last 26 degrees to the lower stream."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

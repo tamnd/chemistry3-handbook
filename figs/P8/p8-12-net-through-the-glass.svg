@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-12-net-through-the-glass from figs/P8/p8-12-gels.py, function through; fig:fom-net -->
-<metadata id="m3-figure">{"name": "p8-12-net-through-the-glass", "source": "figs/P8/p8-12-gels.py", "function": "through", "labels": ["fig:fom-net"], "sha256": "a0391a9c203ab69c35ebe64a3e577fdeb2bd55d01bd9c5e7140b6dfbb24d7e39", "kind": "drawing", "alt": "Three glasses with green threads in water. Left, short single threads. Middle, a few pieces of net that do not touch one another. Right, one net that goes from wall to wall and from the floor to the top."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-net-through-the-glass", "source": "figs/P8/p8-12-gels.py", "function": "through", "labels": ["fig:fom-net"], "sha256": "578761e24fdaf5dfe21e4402b1595d9d2285a500642ca6797ad5460ed4f8a1ac", "kind": "drawing", "alt": "Three glasses with green threads in water. Left, short single threads. Middle, a few pieces of net that do not touch one another. Right, one net that goes from wall to wall and from the floor to the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

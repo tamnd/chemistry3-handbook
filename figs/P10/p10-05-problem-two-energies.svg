@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p10-05-problem-two-energies from figs/P10/p10-05-problems.py, function energies; fig:rys-problem-water -->
-<metadata id="m3-figure">{"name": "p10-05-problem-two-energies", "source": "figs/P10/p10-05-problems.py", "function": "energies", "labels": ["fig:rys-problem-water"], "sha256": "3362efcdcfa947de5e80bf0bb44171efa70190bd7b1827d210533b671a48b213", "kind": "graph", "alt": "Two straight lines over 0 to 60 centimetres of water, on an upright scale in steps of ten from 100 percent to 0.1 percent. The line for 662 keV falls to 0.6 percent at 60 centimetres. The line for 140.5 keV falls to 0.1 percent at 45 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-problem-two-energies", "source": "figs/P10/p10-05-problems.py", "function": "energies", "labels": ["fig:rys-problem-water"], "sha256": "25cf7348a59fe8ccb9a41ada9109313c7667d87ca7d40922e587be69f7e3fa46", "kind": "graph", "alt": "Two straight lines over 0 to 60 centimetres of water, on an upright scale in steps of ten from 100 percent to 0.1 percent. The line for 662 keV falls to 0.6 percent at 60 centimetres. The line for 140.5 keV falls to 0.1 percent at 45 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure p5-03-from-gap-to-length from figs/P5/p5-03-from-gap-to-length.py, function draw; fig:rgd-from-gap-to-length -->
-<metadata id="m3-figure">{"name": "p5-03-from-gap-to-length", "source": "figs/P5/p5-03-from-gap-to-length.py", "function": "draw", "labels": ["fig:rgd-from-gap-to-length"], "sha256": "ee6d7a330208059ad824e8c6ac9f8841dd799a3884a0525047b05a217dd95433", "kind": "map", "sidecar": "4e9e15310a64a52d16b240db4f0e463999d9e4c5db9e4ea22bd066a6b0960a03", "alt": "Four boxes in a row with arrows between them. The distance of two teeth, 3.845 waves in a centimetre; halved, it is the rotational constant, 1.9225; 168,576 divided by it is the moment of inertia, 87,685; divided by the reduced mass, 6.8562, and with the root taken, it is the length, 113.09 picometres."}</metadata>
+<metadata id="m3-figure">{"name": "p5-03-from-gap-to-length", "source": "figs/P5/p5-03-from-gap-to-length.py", "function": "draw", "labels": ["fig:rgd-from-gap-to-length"], "sha256": "ee6d7a330208059ad824e8c6ac9f8841dd799a3884a0525047b05a217dd95433", "kind": "map", "sidecar": "de51519e8cf7b347de2446505f632a086cbfe1e3767621585b54aae46d80abb2", "alt": "Four boxes in a row with arrows between them. The distance of two teeth, 3.845 waves in a centimetre; halved, it is the rotational constant, 1.9225; 168,576 divided by it is the moment of inertia, 87,685; divided by the reduced mass, 6.8562, and with the root taken, it is the length, 113.09 picometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p8-12-problem-cross-or-two-forks from figs/P8/p8-12-foam.py, function cross_or_forks; fig:fom-problem-frame -->
-<metadata id="m3-figure">{"name": "p8-12-problem-cross-or-two-forks", "source": "figs/P8/p8-12-foam.py", "function": "cross_or_forks", "labels": ["fig:fom-problem-frame"], "sha256": "a3214753c85c540fe9a5d5054784d79c63e50d08ba699cb1037781bc12916422", "kind": "drawing", "alt": "Two squares with a dot at each corner and the side s. Left, two diagonals form a cross. Right, a short line in the middle has a fork of two lines at each end that reach the four corners; the angles are 120 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-problem-cross-or-two-forks", "source": "figs/P8/p8-12-foam.py", "function": "cross_or_forks", "labels": ["fig:fom-problem-frame"], "sha256": "bf8514fcfb098c9d5d229a018da99827c15daa1dfa55b58caa0cf3b1d3730b6f", "kind": "drawing", "alt": "Two squares with a dot at each corner and the side s. Left, two diagonals form a cross. Right, a short line in the middle has a fork of two lines at each end that reach the four corners; the angles are 120 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

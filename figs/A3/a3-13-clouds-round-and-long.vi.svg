@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure a3-13-clouds-round-and-long from figs/A3/a3-13-groups.py, function clouds; fig:vad-clouds -->
-<metadata id="m3-figure">{"name": "a3-13-clouds-round-and-long", "source": "figs/A3/a3-13-groups.py", "function": "clouds", "labels": ["fig:vad-clouds"], "sha256": "e830858eaaa313087d4d3cd259070137ab4cf7471daddfcb2fb3308134c14bdf", "kind": "graph", "sidecar": "7bbd6879d107da61b06a9010f6e8bf3123ae88b3ed5de8ad1fa57978e37418a0", "alt": "Three square charts with 40 dots each and a slanted line. On the left the dots make a round cloud. In the middle the cloud is somewhat longer along the slanted line. On the right the dots lie close to the slanted line in a long, thin cloud."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-clouds-round-and-long", "source": "figs/A3/a3-13-groups.py", "function": "clouds", "labels": ["fig:vad-clouds"], "sha256": "e830858eaaa313087d4d3cd259070137ab4cf7471daddfcb2fb3308134c14bdf", "kind": "graph", "sidecar": "b38e7950c2d144c18e36804f21619a3d3f3e9cb11e14539134b63ff96f7606fe", "alt": "Three square charts with 40 dots each and a slanted line. On the left the dots make a round cloud. In the middle the cloud is somewhat longer along the slanted line. On the right the dots lie close to the slanted line in a long, thin cloud."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

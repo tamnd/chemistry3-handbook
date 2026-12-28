@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure o2-07-error-wrong-carbon from figs/O2/o2-07-error-wrong-carbon.py, function draw; fig:ald-wrong-carbon -->
-<metadata id="m3-figure">{"name": "o2-07-error-wrong-carbon", "source": "figs/O2/o2-07-error-wrong-carbon.py", "function": "draw", "labels": ["fig:ald-wrong-carbon"], "sha256": "a6c44d1cc51466ac6867a7df1e035d76be2b64aa5c9afeebc85828b930220220", "kind": "structure", "alt": "Two fields, each with an aldol of six carbon atoms. Left, with a cross: 3-hydroxy-4-methylpentanal, whose methyl branch sits on the blue side of the taker. Right, with a hook: 3-hydroxy-2-methylpentanal, whose methyl branch sits on the orange alpha carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-error-wrong-carbon", "source": "figs/O2/o2-07-error-wrong-carbon.py", "function": "draw", "labels": ["fig:ald-wrong-carbon"], "sha256": "166f22e7f2e5da2a9f9adcd352da0e826e788194d54a46202e33c5d65bba9cbe", "kind": "structure", "alt": "Two fields, each with an aldol of six carbon atoms. Left, with a cross: 3-hydroxy-4-methylpentanal, whose methyl branch sits on the blue side of the taker. Right, with a hook: 3-hydroxy-2-methylpentanal, whose methyl branch sits on the orange alpha carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p10-03-chance-in-one-throw from figs/P10/p10-03-atoms.py, function one_throw; fig:clk-one-throw -->
-<metadata id="m3-figure">{"name": "p10-03-chance-in-one-throw", "source": "figs/P10/p10-03-atoms.py", "function": "one_throw", "labels": ["fig:clk-one-throw"], "sha256": "f3dce0e50ae3bb61789838b25f178998834a094c5b1387f4f6e235f2534fa80b", "kind": "mechanism", "alt": "Two equal rows of six dice, for the first throw and for the eleventh throw. In each row the die with one pip is red, with the word decays. The five dice from two to six are dark, with the words lives on."}</metadata>
+<metadata id="m3-figure">{"name": "p10-03-chance-in-one-throw", "source": "figs/P10/p10-03-atoms.py", "function": "one_throw", "labels": ["fig:clk-one-throw"], "sha256": "354b29131fddd169519fe125bf12fe62fc65b00438641e47ec53a9a3c1017309", "kind": "mechanism", "alt": "Two equal rows of six dice, for the first throw and for the eleventh throw. In each row the die with one pip is red, with the word decays. The five dice from two to six are dark, with the words lives on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

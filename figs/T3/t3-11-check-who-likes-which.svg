@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure t3-11-check-who-likes-which from figs/T3/t3-11-check-who-likes-which.py, function fig; fig:fpr-check-likes -->
-<metadata id="m3-figure">{"name": "t3-11-check-who-likes-which", "source": "figs/T3/t3-11-check-who-likes-which.py", "function": "fig", "labels": ["fig:fpr-check-likes"], "sha256": "6e9fdb1cb183f22bfe2a6842a3b092d6d8c32f9b1ba46f44eaf7e8fd739fa115", "kind": "drawing", "alt": "A table with the kilograms of carbon dioxide equivalent for one kilogram of oil and of cake. By mass: 2.00 and 2.00. By money, 3.00 and 0.50 euros a kilogram: 4.00 and 0.67. By the heat of burning, 37 and 17 megajoules for a kilogram: 2.96 and 1.36."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-check-who-likes-which", "source": "figs/T3/t3-11-check-who-likes-which.py", "function": "fig", "labels": ["fig:fpr-check-likes"], "sha256": "1b6ec53e8ff75ed2fe5a0af65bc3bb21896f17064cbf58d900b8bc892102e04e", "kind": "drawing", "alt": "A table with the kilograms of carbon dioxide equivalent for one kilogram of oil and of cake. By mass: 2.00 and 2.00. By money, 3.00 and 0.50 euros a kilogram: 4.00 and 0.67. By the heat of burning, 37 and 17 megajoules for a kilogram: 2.96 and 1.36."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

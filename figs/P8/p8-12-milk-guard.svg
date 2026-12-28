@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-12-milk-guard from figs/P8/p8-12-coats.py, function milk_guard; fig:fom-milk-guard -->
-<metadata id="m3-figure">{"name": "p8-12-milk-guard", "source": "figs/P8/p8-12-coats.py", "function": "milk_guard", "labels": ["fig:fom-milk-guard"], "sha256": "f9b6b0d388fff1a476c566e118d2657b532c8e28ae475c30aee9528f3cc723ae", "kind": "particles", "alt": "Left, the edge of a ball of casein with green hairs seven times as long as the pale red band of ions at the edge. Right, small scissors for the enzyme cut the hairs near the ball, and two balls without hairs touch."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-milk-guard", "source": "figs/P8/p8-12-coats.py", "function": "milk_guard", "labels": ["fig:fom-milk-guard"], "sha256": "0354c10060e6ce3270d3cdb4ce62ea6999d1b373ef484f66b66246ba59ec5a79", "kind": "particles", "alt": "Left, the edge of a ball of casein with green hairs seven times as long as the pale red band of ions at the edge. Right, small scissors for the enzyme cut the hairs near the ball, and two balls without hairs touch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

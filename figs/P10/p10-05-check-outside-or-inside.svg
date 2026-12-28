@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure p10-05-check-outside-or-inside from figs/P10/p10-05-heavy.py, function check; fig:rys-check-places -->
-<metadata id="m3-figure">{"name": "p10-05-check-outside-or-inside", "source": "figs/P10/p10-05-heavy.py", "function": "check", "labels": ["fig:rys-check-places"], "sha256": "f560e17763ba2cd76f518ed55f1148f018ba4b7269f37d6be08305a2331bde35", "kind": "drawing", "alt": "Three panels with the same source. First, the source and a sheet of paper, with the question whether one comes through. Second, the source and ten centimetres of air before a hand, with the question whether one arrives. Third, a person who breathes, with the source as dust in the air, and the question which layer stops them."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-check-outside-or-inside", "source": "figs/P10/p10-05-heavy.py", "function": "check", "labels": ["fig:rys-check-places"], "sha256": "5f5a5a3e822d485de03a81a294b9803efe42a900f128fd81096935159d6409b4", "kind": "drawing", "alt": "Three panels with the same source. First, the source and a sheet of paper, with the question whether one comes through. Second, the source and ten centimetres of air before a hand, with the question whether one arrives. Third, a person who breathes, with the source as dust in the air, and the question which layer stops them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p8-12-film-heals from figs/P8/p8-12-films.py, function heals; fig:fom-heals -->
-<metadata id="m3-figure">{"name": "p8-12-film-heals", "source": "figs/P8/p8-12-films.py", "function": "heals", "labels": ["fig:fom-heals"], "sha256": "fbbc8023e0a7d526d5ed44ac11982d33cd5a6d91f5bbd519ccf23152b007e9b6", "kind": "particles", "alt": "A film of water from left to right with a thin place in the middle. The heads of the soap stand close together at both ends and far apart in the thin place. Orange arrows on both faces point to the thin place, and blue arrows in the water, too."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-film-heals", "source": "figs/P8/p8-12-films.py", "function": "heals", "labels": ["fig:fom-heals"], "sha256": "133def22bf4ed8bbe301139984206c721c930a15bce72efa3a5e9583e2b450e2", "kind": "particles", "alt": "A film of water from left to right with a thin place in the middle. The heads of the soap stand close together at both ends and far apart in the thin place. Orange arrows on both faces point to the thin place, and blue arrows in the water, too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

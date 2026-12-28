@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.27pt" viewBox="0 0 378.1 198.27">
 <!-- figure p10-03-opening-jar-of-atoms from figs/P10/p10-03-atoms.py, function opening; fig:clk-opening -->
-<metadata id="m3-figure">{"name": "p10-03-opening-jar-of-atoms", "source": "figs/P10/p10-03-atoms.py", "function": "opening", "labels": ["fig:clk-opening"], "sha256": "f3dce0e50ae3bb61789838b25f178998834a094c5b1387f4f6e235f2534fa80b", "kind": "mechanism", "alt": "Left a glass jar with ten rows of ten discs. All are full, only the last place in the sixth row is an empty ring. Right a pocket watch with two hands, a crown to wind it and a spiral spring inside."}</metadata>
+<metadata id="m3-figure">{"name": "p10-03-opening-jar-of-atoms", "source": "figs/P10/p10-03-atoms.py", "function": "opening", "labels": ["fig:clk-opening"], "sha256": "354b29131fddd169519fe125bf12fe62fc65b00438641e47ec53a9a3c1017309", "kind": "mechanism", "alt": "Left a glass jar with ten rows of ten discs. All are full, only the last place in the sixth row is an empty ring. Right a pocket watch with two hands, a crown to wind it and a spiral spring inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

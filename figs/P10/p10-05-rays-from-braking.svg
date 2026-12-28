@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p10-05-rays-from-braking from figs/P10/p10-05-light.py, function braking; fig:rys-braking -->
-<metadata id="m3-figure">{"name": "p10-05-rays-from-braking", "source": "figs/P10/p10-05-light.py", "function": "braking", "labels": ["fig:rys-braking"], "sha256": "08bfecc4bef1ffea48604a08f8f534a6d2655ea37dfdc89e9645ad02c1381ecc", "kind": "drawing", "alt": "A fast electron comes from the left with a long arrow, passes close to a nucleus with the charge plus 82 and is pulled round it. It goes on to the lower right with a short arrow. From the place where it turns a photon flies off to the upper right."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-rays-from-braking", "source": "figs/P10/p10-05-light.py", "function": "braking", "labels": ["fig:rys-braking"], "sha256": "8ec0aeb4caedbe4f7ab664f855f4d86e695e4a59abbbefe7c674f9876a51ae18", "kind": "drawing", "alt": "A fast electron comes from the left with a long arrow, passes close to a nucleus with the charge plus 82 and is pulled round it. It goes on to the lower right with a short arrow. From the place where it turns a photon flies off to the upper right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

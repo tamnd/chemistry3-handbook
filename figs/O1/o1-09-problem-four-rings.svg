@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure o1-09-problem-four-rings from figs/O1/o1-09-problem-four-rings.py, function four_rings; fig:eli-problem-rings -->
-<metadata id="m3-figure">{"name": "o1-09-problem-four-rings", "source": "figs/O1/o1-09-problem-four-rings.py", "function": "four_rings", "labels": ["fig:eli-problem-rings"], "sha256": "13a880f09683100ce17afbc0ccfdc7c050fde914c4d9fa677d6f0e843b31a25f", "kind": "structure", "alt": "Four rings of six carbon atoms, A to D, each with Br on a bond to the front. The tert-butyl group is two places away with a bond to the front in A and to the back in B. It is on the next carbon atom with a bond to the back in C and to the front in D."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-problem-four-rings", "source": "figs/O1/o1-09-problem-four-rings.py", "function": "four_rings", "labels": ["fig:eli-problem-rings"], "sha256": "e0abaaf7cddbcba176e9b346513abd4d5aae4c93c06882765833a4980f34b265", "kind": "structure", "alt": "Four rings of six carbon atoms, A to D, each with Br on a bond to the front. The tert-butyl group is two places away with a bond to the front in A and to the back in B. It is on the next carbon atom with a bond to the back in C and to the front in D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

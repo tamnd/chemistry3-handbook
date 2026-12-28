@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p8-12-grains-as-guards from figs/P8/p8-12-emulsions.py, function guards; fig:fom-grains -->
-<metadata id="m3-figure">{"name": "p8-12-grains-as-guards", "source": "figs/P8/p8-12-emulsions.py", "function": "guards", "labels": ["fig:fom-grains"], "sha256": "c87ecf63dad6064a4cd84ddfb2146afcc2c402db2b44077aa7e8c252c157e560", "kind": "drawing", "alt": "Left, a large drop of oil in water with a closed ring of brown grains on its skin. Right, two smaller coated drops touch, grain on grain, and a layer of water stays between the oil of both."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-grains-as-guards", "source": "figs/P8/p8-12-emulsions.py", "function": "guards", "labels": ["fig:fom-grains"], "sha256": "68a1be3aaaafcf9d88daa2c22134ef4f2eebcf46a88c4fd8f191cddeb5d428dc", "kind": "drawing", "alt": "Left, a large drop of oil in water with a closed ring of brown grains on its skin. Right, two smaller coated drops touch, grain on grain, and a layer of water stays between the oil of both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

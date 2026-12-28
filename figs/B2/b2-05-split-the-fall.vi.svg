@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-05-split-the-fall from figs/B2/b2-05-energy.py, function split; fig:gly-split-fall -->
-<metadata id="m3-figure">{"name": "b2-05-split-the-fall", "source": "figs/B2/b2-05-energy.py", "function": "split", "labels": ["fig:gly-split-fall"], "sha256": "6a9edf627b37397de287a043e416851602452720df2b03c0b36a41f5975a62c3", "kind": "energy-profile", "sidecar": "35b090a48324fdd1c9e1b60d917180bcadf1e8b3cbcba0afc9ad9f77a258eaa7", "alt": "Three levels. At the left the aldehyde at zero. Grey: down by 43.1 kilojoules per mole to the plain acid, then up by 49.4 to the acid with a phosphate at plus 6.3. Green: from the aldehyde to a dashed line for the thioester, somewhere between, and from there to the same end."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-split-the-fall", "source": "figs/B2/b2-05-energy.py", "function": "split", "labels": ["fig:gly-split-fall"], "sha256": "607e78b9bbb71598cb669daa6aa47b22e5712d76ac588ff1a7f11b7bdd392a95", "kind": "energy-profile", "sidecar": "35b090a48324fdd1c9e1b60d917180bcadf1e8b3cbcba0afc9ad9f77a258eaa7", "alt": "Three levels. At the left the aldehyde at zero. Grey: down by 43.1 kilojoules per mole to the plain acid, then up by 49.4 to the acid with a phosphate at plus 6.3. Green: from the aldehyde to a dashed line for the thioester, somewhere between, and from there to the same end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

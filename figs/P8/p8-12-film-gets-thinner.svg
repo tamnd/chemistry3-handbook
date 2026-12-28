@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p8-12-film-gets-thinner from figs/P8/p8-12-foam.py, function film_thinner; fig:fom-film-thinner -->
-<metadata id="m3-figure">{"name": "p8-12-film-gets-thinner", "source": "figs/P8/p8-12-foam.py", "function": "film_thinner", "labels": ["fig:fom-film-thinner"], "sha256": "a3214753c85c540fe9a5d5054784d79c63e50d08ba699cb1037781bc12916422", "kind": "graph", "alt": "A graph with both scales in steps of ten. 23 measured points fall from 3.8 micrometres at 9 s to 0.7 micrometres at 530 s. A computed line goes through them and is flat at early times."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-film-gets-thinner", "source": "figs/P8/p8-12-foam.py", "function": "film_thinner", "labels": ["fig:fom-film-thinner"], "sha256": "bf8514fcfb098c9d5d229a018da99827c15daa1dfa55b58caa0cf3b1d3730b6f", "kind": "graph", "alt": "A graph with both scales in steps of ten. 23 measured points fall from 3.8 micrometres at 9 s to 0.7 micrometres at 530 s. A computed line goes through them and is flat at early times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

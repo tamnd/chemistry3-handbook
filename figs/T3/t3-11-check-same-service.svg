@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure t3-11-check-same-service from figs/T3/t3-11-check-same-service.py, function fig; fig:fpr-check-service -->
-<metadata id="m3-figure">{"name": "t3-11-check-same-service", "source": "figs/T3/t3-11-check-same-service.py", "function": "fig", "labels": ["fig:fpr-check-service"], "sha256": "3fe7dabaf4010005597c2467cb86b56ff91127303905a3af0623788d4550f92f", "kind": "drawing", "alt": "A table with four pairs. A: one litre of wall paint, 2.4 kilograms, and one litre of another wall paint, 2.1 kilograms. B: 1000 hours of light of 800 lumens, 1.6 kilograms, and the same light with 9.0 kilograms. C: a bicycle for ten years, 120 kilograms, and a bus ticket, 0.8 kilograms. D: a warm coat, 18 kilograms, and a rain jacket, 12 kilograms."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-check-same-service", "source": "figs/T3/t3-11-check-same-service.py", "function": "fig", "labels": ["fig:fpr-check-service"], "sha256": "3c8671edd3cfbe67f2b5a998982c10f8ea30730a9d66ac7c592eb504a1e6e822", "kind": "drawing", "alt": "A table with four pairs. A: one litre of wall paint, 2.4 kilograms, and one litre of another wall paint, 2.1 kilograms. B: 1000 hours of light of 800 lumens, 1.6 kilograms, and the same light with 9.0 kilograms. C: a bicycle for ten years, 120 kilograms, and a bus ticket, 0.8 kilograms. D: a warm coat, 18 kilograms, and a rain jacket, 12 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

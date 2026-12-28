@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o1-13-opening-label from figs/O1/o1-13-opening-label.py, function opening_label; fig:oxy-opening -->
-<metadata id="m3-figure">{"name": "o1-13-opening-label", "source": "figs/O1/o1-13-opening-label.py", "function": "opening_label", "labels": ["fig:oxy-opening"], "sha256": "81745a7c26887eb916c32b2d4e9d0ef37d2d77c8b84ac4ed2e7260a6123e3051", "kind": "drawing", "alt": "Three bottles on a shelf. The one on the right is of brown glass. Its label is drawn large beside it: Ether, highly flammable. Received March. Opened June. Test or throw away before December. The last line has a red frame."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-opening-label", "source": "figs/O1/o1-13-opening-label.py", "function": "opening_label", "labels": ["fig:oxy-opening"], "sha256": "de19de018397c0df94d4ab031a9e2cd175f872253ecd361f88bc0f6ebcb7cf44", "kind": "drawing", "alt": "Three bottles on a shelf. The one on the right is of brown glass. Its label is drawn large beside it: Ether, highly flammable. Received March. Opened June. Test or throw away before December. The last line has a red frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

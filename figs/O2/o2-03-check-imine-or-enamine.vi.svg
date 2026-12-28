@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure o2-03-check-imine-or-enamine from figs/O2/o2-03-check-imine-or-enamine.py, function amines; fig:imi-check-amines -->
-<metadata id="m3-figure">{"name": "o2-03-check-imine-or-enamine", "source": "figs/O2/o2-03-check-imine-or-enamine.py", "function": "amines", "labels": ["fig:imi-check-amines"], "sha256": "f6c1342249978c001c8984eb85eeca369a1e4a6212716184a7f96e539cb09c77", "kind": "structure", "sidecar": "6cec171b5d08ea6c8edacd18617c3a9ef78cfb13f8e5e3febf60048d9145b79e", "alt": "Four skeletal formulas with the letters A to D. A: a chain of three carbon atoms with NH2. B: a ring of six atoms with an oxygen atom and an NH. C: a nitrogen atom with three groups of two carbon atoms. D: a benzene ring with NH2."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-check-imine-or-enamine", "source": "figs/O2/o2-03-check-imine-or-enamine.py", "function": "amines", "labels": ["fig:imi-check-amines"], "sha256": "0923d06b7795103773869988eb5bd97e7ecad5e9195bccded8daa79d5b15d786", "kind": "structure", "sidecar": "6cec171b5d08ea6c8edacd18617c3a9ef78cfb13f8e5e3febf60048d9145b79e", "alt": "Four skeletal formulas with the letters A to D. A: a chain of three carbon atoms with NH2. B: a ring of six atoms with an oxygen atom and an NH. C: a nitrogen atom with three groups of two carbon atoms. D: a benzene ring with NH2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

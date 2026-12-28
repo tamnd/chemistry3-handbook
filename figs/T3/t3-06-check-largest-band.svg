@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t3-06-check-largest-band from figs/T3/t3-06-check-largest-band.py, function views; fig:nrj-check-largest-band -->
-<metadata id="m3-figure">{"name": "t3-06-check-largest-band", "source": "figs/T3/t3-06-check-largest-band.py", "function": "views", "labels": ["fig:nrj-check-largest-band"], "sha256": "b8f8ab7c4a2c99aa916eb6cbddee358df6961a0aa90f775a1eb81377f567dd5b", "kind": "drawing", "alt": "Three groups of four lying bars: warm, stir, part, dry. In plant A the bar for warm is the longest, in plant B stir, in plant C part. The longest bar of C is longer than all bars of A together, and longer than all bars of B together."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-check-largest-band", "source": "figs/T3/t3-06-check-largest-band.py", "function": "views", "labels": ["fig:nrj-check-largest-band"], "sha256": "2f3d0527591861e344d44124af78ad660f278111f1252a5435472b23eaa0fece", "kind": "drawing", "alt": "Three groups of four lying bars: warm, stir, part, dry. In plant A the bar for warm is the longest, in plant B stir, in plant C part. The longest bar of C is longer than all bars of A together, and longer than all bars of B together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

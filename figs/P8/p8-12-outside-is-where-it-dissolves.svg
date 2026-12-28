@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p8-12-outside-is-where-it-dissolves from figs/P8/p8-12-emulsions.py, function outside; fig:fom-outside -->
-<metadata id="m3-figure">{"name": "p8-12-outside-is-where-it-dissolves", "source": "figs/P8/p8-12-emulsions.py", "function": "outside", "labels": ["fig:fom-outside"], "sha256": "c87ecf63dad6064a4cd84ddfb2146afcc2c402db2b44077aa7e8c252c157e560", "kind": "drawing", "alt": "Two rows, each with two drops that nearly touch. Above, drops of oil in water: the space between them is full of soaps, some on the drops and some free. Below, drops of water in oil: free soaps swim inside the drops, and there is nothing in the oil between them."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-outside-is-where-it-dissolves", "source": "figs/P8/p8-12-emulsions.py", "function": "outside", "labels": ["fig:fom-outside"], "sha256": "68a1be3aaaafcf9d88daa2c22134ef4f2eebcf46a88c4fd8f191cddeb5d428dc", "kind": "drawing", "alt": "Two rows, each with two drops that nearly touch. Above, drops of oil in water: the space between them is full of soaps, some on the drops and some free. Below, drops of water in oil: free soaps swim inside the drops, and there is nothing in the oil between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

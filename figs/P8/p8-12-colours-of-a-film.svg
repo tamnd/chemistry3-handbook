@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure p8-12-colours-of-a-film from figs/P8/p8-12-films-in-colour.py, function colours; fig:fom-colours -->
-<metadata id="m3-figure">{"name": "p8-12-colours-of-a-film", "source": "figs/P8/p8-12-films-in-colour.py", "function": "colours", "labels": ["fig:fom-colours"], "sha256": "b00fcaa51fe0b6f5c55c035f1037835ab1eec730614f0a07144acbdc8a3231e8", "kind": "graph", "alt": "A band of colours over a scale of thickness from 0 to 600 nm: black, grey, white near 100, straw yellow, brown, purple near 195, blue, green, yellow, pink near 375, blue, green near 490, pink. Below, three waves for blue, green and red light, each zero at zero thickness and with its first top at 84, 103 and 122 nm."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-colours-of-a-film", "source": "figs/P8/p8-12-films-in-colour.py", "function": "colours", "labels": ["fig:fom-colours"], "sha256": "5412070431d62aa8fbf2bbe0a479fcf9319a4c52cb5f827b2aea0dec3d88e743", "kind": "graph", "alt": "A band of colours over a scale of thickness from 0 to 600 nm: black, grey, white near 100, straw yellow, brown, purple near 195, blue, green, yellow, pink near 375, blue, green near 490, pink. Below, three waves for blue, green and red light, each zero at zero thickness and with its first top at 84, 103 and 122 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

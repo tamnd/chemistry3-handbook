@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-04-check-dark-or-stray from figs/A3/a3-04-astray.py, function floor; fig:grt-check-dark -->
-<metadata id="m3-figure">{"name": "a3-04-check-dark-or-stray", "source": "figs/A3/a3-04-astray.py", "function": "floor", "labels": ["fig:grt-check-dark"], "sha256": "2fc56b20083c6cba5db8abdcf4169910dd3916bb6226101b48c01d5ad62f9cd6", "kind": "graph", "sidecar": "b9e9f595070f10b3e51b46b43e53d88c9d9c1d2091d2fe0fa077f59f11b833ea", "alt": "Two curves of the light that passes, in percent, against the wavelength from 440 to 660 nanometres. The curve of cup A falls to a round lowest point of 8 percent at 505 nanometres. The curve of cup B falls steeply and lies flat at 2 percent from 485 to 525 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-check-dark-or-stray", "source": "figs/A3/a3-04-astray.py", "function": "floor", "labels": ["fig:grt-check-dark"], "sha256": "2fc56b20083c6cba5db8abdcf4169910dd3916bb6226101b48c01d5ad62f9cd6", "kind": "graph", "sidecar": "3a34f01fbcfc3e04b7d262a0f9b101bbb159a230072bb12802241f41a9cd5f0a", "alt": "Two curves of the light that passes, in percent, against the wavelength from 440 to 660 nanometres. The curve of cup A falls to a round lowest point of 8 percent at 505 nanometres. The curve of cup B falls steeply and lies flat at 2 percent from 485 to 525 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

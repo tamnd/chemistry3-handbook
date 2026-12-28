@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-12-wet-to-dry-foam from figs/P8/p8-12-foam.py, function wet_dry; fig:fom-wet-dry -->
-<metadata id="m3-figure">{"name": "p8-12-wet-to-dry-foam", "source": "figs/P8/p8-12-foam.py", "function": "wet_dry", "labels": ["fig:fom-wet-dry"], "sha256": "a3214753c85c540fe9a5d5054784d79c63e50d08ba699cb1037781bc12916422", "kind": "drawing", "alt": "A glass with foam. At the bottom the bubbles are round balls with much blue liquid between them, and towards the top they become boxes with straight thin walls. Two larger pictures show boxes with blue corners above, and balls that swim in liquid below."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-wet-to-dry-foam", "source": "figs/P8/p8-12-foam.py", "function": "wet_dry", "labels": ["fig:fom-wet-dry"], "sha256": "bf8514fcfb098c9d5d229a018da99827c15daa1dfa55b58caa0cf3b1d3730b6f", "kind": "drawing", "alt": "A glass with foam. At the bottom the bubbles are round balls with much blue liquid between them, and towards the top they become boxes with straight thin walls. Two larger pictures show boxes with blue corners above, and balls that swim in liquid below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

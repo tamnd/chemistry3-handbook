@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360pt" height="178.77pt" viewBox="0 0 360 178.77">
 <!-- figure p8-12-film-cut-open from figs/P8/p8-12-films.py, function cut_open; fig:fom-film-cut -->
-<metadata id="m3-figure">{"name": "p8-12-film-cut-open", "source": "figs/P8/p8-12-films.py", "function": "cut_open", "labels": ["fig:fom-film-cut"], "sha256": "fbbc8023e0a7d526d5ed44ac11982d33cd5a6d91f5bbd519ccf23152b007e9b6", "kind": "particles", "alt": "A strip of water from left to right. On its upper and on its lower face stands a row of soap molecules, the round heads in the water and the tails out in the air. Small ions with a plus swim in the water."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-film-cut-open", "source": "figs/P8/p8-12-films.py", "function": "cut_open", "labels": ["fig:fom-film-cut"], "sha256": "133def22bf4ed8bbe301139984206c721c930a15bce72efa3a5e9583e2b450e2", "kind": "particles", "alt": "A strip of water from left to right. On its upper and on its lower face stands a row of soap molecules, the round heads in the water and the tails out in the air. Small ions with a plus swim in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

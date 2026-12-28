@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure p10-05-problem-sixteen-centimetres from figs/P10/p10-05-problems.py, function sixteen; fig:rys-problem-sixteen -->
-<metadata id="m3-figure">{"name": "p10-05-problem-sixteen-centimetres", "source": "figs/P10/p10-05-problems.py", "function": "sixteen", "labels": ["fig:rys-problem-sixteen"], "sha256": "3362efcdcfa947de5e80bf0bb44171efa70190bd7b1827d210533b671a48b213", "kind": "drawing", "alt": "A beam of 1,000 photons meets two blocks of water, each 8.1 centimetres thick. Between the blocks and behind the second one there is an empty box for the number."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-problem-sixteen-centimetres", "source": "figs/P10/p10-05-problems.py", "function": "sixteen", "labels": ["fig:rys-problem-sixteen"], "sha256": "25cf7348a59fe8ccb9a41ada9109313c7667d87ca7d40922e587be69f7e3fa46", "kind": "drawing", "alt": "A beam of 1,000 photons meets two blocks of water, each 8.1 centimetres thick. Between the blocks and behind the second one there is an empty box for the number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

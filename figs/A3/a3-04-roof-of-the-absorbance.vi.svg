@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a3-04-roof-of-the-absorbance from figs/A3/a3-04-astray.py, function roof; fig:grt-roof -->
-<metadata id="m3-figure">{"name": "a3-04-roof-of-the-absorbance", "source": "figs/A3/a3-04-astray.py", "function": "roof", "labels": ["fig:grt-roof"], "sha256": "2fc56b20083c6cba5db8abdcf4169910dd3916bb6226101b48c01d5ad62f9cd6", "kind": "graph", "sidecar": "b9e9f595070f10b3e51b46b43e53d88c9d9c1d2091d2fe0fa077f59f11b833ea", "alt": "The absorbance shown against the true absorbance from 0 to 4. A thin straight line shows an instrument without stray light. With 0.1 percent of stray light the curve bends near 2 and stays under 3. With 1 percent it bends near 1 and stays under 2. With 5 percent it stays under 1.3."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-roof-of-the-absorbance", "source": "figs/A3/a3-04-astray.py", "function": "roof", "labels": ["fig:grt-roof"], "sha256": "2fc56b20083c6cba5db8abdcf4169910dd3916bb6226101b48c01d5ad62f9cd6", "kind": "graph", "sidecar": "3a34f01fbcfc3e04b7d262a0f9b101bbb159a230072bb12802241f41a9cd5f0a", "alt": "The absorbance shown against the true absorbance from 0 to 4. A thin straight line shows an instrument without stray light. With 0.1 percent of stray light the curve bends near 2 and stays under 3. With 1 percent it bends near 1 and stays under 2. With 5 percent it stays under 1.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-08-medicine-that-holds-on from figs/O2/o2-08-medicine-that-holds-on.py, function medicine; fig:mic-medicine -->
-<metadata id="m3-figure">{"name": "o2-08-medicine-that-holds-on", "source": "figs/O2/o2-08-medicine-that-holds-on.py", "function": "medicine", "labels": ["fig:mic-medicine"], "sha256": "c6498232ce277763404c720b39dd6f181dee248b2de0a4d25e2643bcab3a8289", "kind": "drawing", "sidecar": "727f2a6c341225ae5367819a2e73e072c51dd3d3ac7f94fc36b2e4043a20cb33", "alt": "Two fields. Left: a large protein with one deep pocket. A molecule with the same outline lies in the pocket, and its end is bound with a thick line to a sulfur atom at the bottom of the pocket. Right: one small molecule in the middle and four proteins round it, each with an SH group, and arrows from the small molecule to all of them."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-medicine-that-holds-on", "source": "figs/O2/o2-08-medicine-that-holds-on.py", "function": "medicine", "labels": ["fig:mic-medicine"], "sha256": "6e77930a6b4bc992275b5f9988e61430806c2f5e9b05b113d8f56e76310f9b19", "kind": "drawing", "sidecar": "727f2a6c341225ae5367819a2e73e072c51dd3d3ac7f94fc36b2e4043a20cb33", "alt": "Two fields. Left: a large protein with one deep pocket. A molecule with the same outline lies in the pocket, and its end is bound with a thick line to a sulfur atom at the bottom of the pocket. Right: one small molecule in the middle and four proteins round it, each with an SH group, and arrows from the small molecule to all of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

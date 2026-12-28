@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure p9-07-check-is-it-a-jump from figs/P9/p9-07-pictures.py, function flasks; fig:rul-check-jump -->
-<metadata id="m3-figure">{"name": "p9-07-check-is-it-a-jump", "source": "figs/P9/p9-07-pictures.py", "function": "flasks", "labels": ["fig:rul-check-jump"], "sha256": "87e2ce9edbbb4ffdafa481d344cedf5dc25693c32551cb47f3a97e40f4220889", "kind": "story", "alt": "A table with three flasks. The giver by itself has the brightness 100 and the lifetime 4.0 nanoseconds. Flask A: 60, 4.0 nanoseconds, the second substance glows. Flask B: 60, 2.4 nanoseconds, it glows. Flask C: 60, 2.4 nanoseconds, it does not glow."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-check-is-it-a-jump", "source": "figs/P9/p9-07-pictures.py", "function": "flasks", "labels": ["fig:rul-check-jump"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "alt": "A table with three flasks. The giver by itself has the brightness 100 and the lifetime 4.0 nanoseconds. Flask A: 60, 4.0 nanoseconds, the second substance glows. Flask B: 60, 2.4 nanoseconds, it glows. Flask C: 60, 2.4 nanoseconds, it does not glow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

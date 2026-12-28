@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p8-12-four-ends-of-an-emulsion from figs/P8/p8-12-emulsions.py, function ends; fig:fom-four-ends -->
-<metadata id="m3-figure">{"name": "p8-12-four-ends-of-an-emulsion", "source": "figs/P8/p8-12-emulsions.py", "function": "ends", "labels": ["fig:fom-four-ends"], "sha256": "c87ecf63dad6064a4cd84ddfb2146afcc2c402db2b44077aa7e8c252c157e560", "kind": "drawing", "alt": "Four glasses with drops of oil in water. Rise: the drops lie together at the top. Stick: the drops hang together in loose groups. Join: a few large drops and a layer of oil. Feed: large drops grow, and small ones shrink. Under the first two: a stir brings it back. Under the last two: only new work."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-four-ends-of-an-emulsion", "source": "figs/P8/p8-12-emulsions.py", "function": "ends", "labels": ["fig:fom-four-ends"], "sha256": "68a1be3aaaafcf9d88daa2c22134ef4f2eebcf46a88c4fd8f191cddeb5d428dc", "kind": "drawing", "alt": "Four glasses with drops of oil in water. Rise: the drops lie together at the top. Stick: the drops hang together in loose groups. Join: a few large drops and a layer of oil. Feed: large drops grow, and small ones shrink. Under the first two: a stir brings it back. Under the last two: only new work."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

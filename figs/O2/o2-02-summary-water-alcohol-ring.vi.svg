@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure o2-02-summary-water-alcohol-ring from figs/O2/o2-02-summary-water-alcohol-ring.py, function summary; fig:add-summary -->
-<metadata id="m3-figure">{"name": "o2-02-summary-water-alcohol-ring", "source": "figs/O2/o2-02-summary-water-alcohol-ring.py", "function": "summary", "labels": ["fig:add-summary"], "sha256": "64d9e9fe872a06245965ce27f7774271f43de5adb3879dcba1735eb75d478d4e", "kind": "structure", "sidecar": "be76434767174ea099d5fb543f920117550599296feb3b38d8a2fd13600334ab", "alt": "Three rows. Water: ethanal is in balance with its hydrate by move A, constant 1.2, 55 %. An alcohol inside: open glucose is in balance with its ring by move A, 99.997 % closed. Two alcohol molecules: ethanal is in balance with its acetal by the moves A, L, A, constant 1.1, only with an acid."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-summary-water-alcohol-ring", "source": "figs/O2/o2-02-summary-water-alcohol-ring.py", "function": "summary", "labels": ["fig:add-summary"], "sha256": "2af954215128ec67ba505c2dc09e9eeb570d4009a4cf8b34b198bad1d760ff88", "kind": "structure", "sidecar": "be76434767174ea099d5fb543f920117550599296feb3b38d8a2fd13600334ab", "alt": "Three rows. Water: ethanal is in balance with its hydrate by move A, constant 1.2, 55 %. An alcohol inside: open glucose is in balance with its ring by move A, 99.997 % closed. Two alcohol molecules: ethanal is in balance with its acetal by the moves A, L, A, constant 1.1, only with an acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p9-06-error-dimmer-means-fewer from figs/P9/p9-06-pairs.py, function lamps; fig:qch-lamps -->
-<metadata id="m3-figure">{"name": "p9-06-error-dimmer-means-fewer", "source": "figs/P9/p9-06-pairs.py", "function": "lamps", "labels": ["fig:qch-lamps"], "sha256": "b3dba20a196f10552a70075cb9cebc343cb8df910cc33f6c32ac5bbfc5a294e7", "kind": "drawing", "alt": "Two rows of eight street lamps with a time line below each lamp. In the upper row four lamps are dark and four have a long yellow bar on their time line. In the lower row all eight lamps shine and each has a yellow bar of half the length."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-error-dimmer-means-fewer", "source": "figs/P9/p9-06-pairs.py", "function": "lamps", "labels": ["fig:qch-lamps"], "sha256": "8f02c819ca2ab095b4e380d67aad3046c1f0c9819026c7d0f5f205e7d4308939", "kind": "drawing", "alt": "Two rows of eight street lamps with a time line below each lamp. In the upper row four lamps are dark and four have a long yellow bar on their time line. In the lower row all eight lamps shine and each has a yellow bar of half the length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

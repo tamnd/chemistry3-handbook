@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o2-14-check-who-holds-it-now from figs/O2/o2-14-check-who-holds-it-now.py, function stations; fig:ser-check-holder -->
-<metadata id="m3-figure">{"name": "o2-14-check-who-holds-it-now", "source": "figs/O2/o2-14-check-who-holds-it-now.py", "function": "stations", "labels": ["fig:ser-check-holder"], "sha256": "3226dfdf8b0d00923f33c58e140d22e27ae886c343d7a0f5ad2c40b3b7b2bebf", "kind": "structure", "sidecar": "276b119ea308584d0660cda98cf9557227fdc21475e8371dc8e05d3b6a6fd588", "alt": "Four numbered stations with the same teal carbon atom. 1: aspirin. 2: an acetyl group on the oxygen atom of serine 530, on a violet floor. 3: acetic acid. 4: the acetyl group on serine 530 again, with a small calendar."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-check-who-holds-it-now", "source": "figs/O2/o2-14-check-who-holds-it-now.py", "function": "stations", "labels": ["fig:ser-check-holder"], "sha256": "14dcfa124a42fe952cc4d1a60014d24eee6af882ad762ec522605b91d46f947f", "kind": "structure", "sidecar": "276b119ea308584d0660cda98cf9557227fdc21475e8371dc8e05d3b6a6fd588", "alt": "Four numbered stations with the same teal carbon atom. 1: aspirin. 2: an acetyl group on the oxygen atom of serine 530, on a violet floor. 3: acetic acid. 4: the acetyl group on serine 530 again, with a small calendar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

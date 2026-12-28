@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure p9-07-opening-two-dyes-on-a-string from figs/P9/p9-07-strings.py, function opening; fig:rul-opening -->
-<metadata id="m3-figure">{"name": "p9-07-opening-two-dyes-on-a-string", "source": "figs/P9/p9-07-strings.py", "function": "opening", "labels": ["fig:rul-opening"], "sha256": "a3c94dafd2250eb7c1c290b4d2bd30ba609a5ed4bdb902c19b0aed9afee8d871", "kind": "drawing", "alt": "Two strings of DNA drawn to the same scale, each with a blue giver below and an ochre taker above. On the upper string 23 base pairs lie between them, they are 8.3 nanometres apart, and 15 of 100 portions of energy arrive. On the lower string there are 15 base pairs and 6.0 nanometres, and 56 of 100 arrive."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-opening-two-dyes-on-a-string", "source": "figs/P9/p9-07-strings.py", "function": "opening", "labels": ["fig:rul-opening"], "sha256": "cb4c7b6aa6514f5580f5557647d3361a24ab58a3d3d50ea14a9b2233642a5c67", "kind": "drawing", "alt": "Two strings of DNA drawn to the same scale, each with a blue giver below and an ochre taker above. On the upper string 23 base pairs lie between them, they are 8.3 nanometres apart, and 15 of 100 portions of energy arrive. On the lower string there are 15 base pairs and 6.0 nanometres, and 56 of 100 arrive."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

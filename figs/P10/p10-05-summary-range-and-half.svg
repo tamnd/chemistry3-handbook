@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure p10-05-summary-range-and-half from figs/P10/p10-05-distance.py, function summary; fig:rys-summary -->
-<metadata id="m3-figure">{"name": "p10-05-summary-range-and-half", "source": "figs/P10/p10-05-distance.py", "function": "summary", "labels": ["fig:rys-summary"], "sha256": "1021d072521b9ab5cc1be442eba378d7d8f3badc6676ac4665ec9957113e64e3", "kind": "drawing", "alt": "Three rows. Above, a heavy ball ends at a wall, and beside it a curve falls by half in each of four equal layers. In the middle, a photon at three small atoms: one electron takes all, one takes a part, a pair. Below, a person far from a source, a clock with a short time, and a layer between source and person."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-summary-range-and-half", "source": "figs/P10/p10-05-distance.py", "function": "summary", "labels": ["fig:rys-summary"], "sha256": "4e1db29e1eca9674ddd09f6ea92175893127dfe0062f1c1cf3ba89db5843dacd", "kind": "drawing", "alt": "Three rows. Above, a heavy ball ends at a wall, and beside it a curve falls by half in each of four equal layers. In the middle, a photon at three small atoms: one electron takes all, one takes a part, a pair. Below, a person far from a source, a clock with a short time, and a layer between source and person."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

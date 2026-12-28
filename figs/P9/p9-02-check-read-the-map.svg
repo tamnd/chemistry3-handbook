@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-02-check-read-the-map from figs/P9/p9-02-maps.py, function nameless; fig:jab-check-map -->
-<metadata id="m3-figure">{"name": "p9-02-check-read-the-map", "source": "figs/P9/p9-02-maps.py", "function": "nameless", "labels": ["fig:jab-check-map"], "sha256": "17f21fd34f8cc2acf57ca57a1911f7a860e38db6f9ced30c9c42d0806d09e700", "kind": "drawing", "alt": "An energy map with S0, S1 and S2. Arrow A is straight and goes up from S0 to S2. Arrow B is wavy and goes sideways from S2 to a high rung of S1. Arrow C is wavy and goes down to the lowest rung of S1. Arrow D is straight and goes down to S0."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-check-read-the-map", "source": "figs/P9/p9-02-maps.py", "function": "nameless", "labels": ["fig:jab-check-map"], "sha256": "1a31f3f68bb639c0d337806c63f9f491f5f7baef8f953ea34f19f9adf7f8438d", "kind": "drawing", "alt": "An energy map with S0, S1 and S2. Arrow A is straight and goes up from S0 to S2. Arrow B is wavy and goes sideways from S2 to a high rung of S1. Arrow C is wavy and goes down to the lowest rung of S1. Arrow D is straight and goes down to S0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

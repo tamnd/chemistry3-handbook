@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-12-grains-in-a-chain from figs/P8/p8-12-gels.py, function chain; fig:fom-chain-net -->
-<metadata id="m3-figure">{"name": "p8-12-grains-in-a-chain", "source": "figs/P8/p8-12-gels.py", "function": "chain", "labels": ["fig:fom-chain-net"], "sha256": "a0391a9c203ab69c35ebe64a3e577fdeb2bd55d01bd9c5e7140b6dfbb24d7e39", "kind": "particles", "alt": "Two squares with brown grains in water. Left, few grains: several branched lumps lie on the floor and clear water is over them. Right, more grains: one net with holes goes from wall to wall and from the floor to the top."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-grains-in-a-chain", "source": "figs/P8/p8-12-gels.py", "function": "chain", "labels": ["fig:fom-chain-net"], "sha256": "578761e24fdaf5dfe21e4402b1595d9d2285a500642ca6797ad5460ed4f8a1ac", "kind": "particles", "alt": "Two squares with brown grains in water. Left, few grains: several branched lumps lie on the floor and clear water is over them. Right, more grains: one net with holes goes from wall to wall and from the floor to the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

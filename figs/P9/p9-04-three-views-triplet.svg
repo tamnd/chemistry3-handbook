@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-04-three-views-triplet from figs/P9/p9-04-spins.py, function views; fig:aft-three-views -->
-<metadata id="m3-figure">{"name": "p9-04-three-views-triplet", "source": "figs/P9/p9-04-spins.py", "function": "views", "labels": ["fig:aft-three-views"], "sha256": "daab64706ac787f02d466fa4e6ce7ee91e793c184bcd92ca57862f31f00bed01", "kind": "three-views", "alt": "Three fields. What you see: a tube of clear hard glass that shines blue-green in a dark room. In one molecule: an excited molecule with a star, its grey neighbours stand in rows around it. On paper: two boxes above one another, one arrow in each, and both arrows point up."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-three-views-triplet", "source": "figs/P9/p9-04-spins.py", "function": "views", "labels": ["fig:aft-three-views"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "three-views", "alt": "Three fields. What you see: a tube of clear hard glass that shines blue-green in a dark room. In one molecule: an excited molecule with a star, its grey neighbours stand in rows around it. On paper: two boxes above one another, one arrow in each, and both arrows point up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

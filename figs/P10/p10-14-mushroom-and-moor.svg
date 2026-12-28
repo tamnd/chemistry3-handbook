@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p10-14-mushroom-and-moor from figs/P10/p10-14-field.py, function forest; fig:fal-mushroom -->
-<metadata id="m3-figure">{"name": "p10-14-mushroom-and-moor", "source": "figs/P10/p10-14-field.py", "function": "forest", "labels": ["fig:fal-mushroom"], "sha256": "a50aee2e2cc262155eb99aff4f45a957c53045ace7dde276a928233bd8063a97", "kind": "drawing", "alt": "Left: a field of grain over soil with clay; an arrow leads caesium down into the clay, and there it ends. Right: a forest with a mushroom over a dark layer of leaves; arrows go in a circle from the litter to the mushroom and the tree and back with the falling leaves."}</metadata>
+<metadata id="m3-figure">{"name": "p10-14-mushroom-and-moor", "source": "figs/P10/p10-14-field.py", "function": "forest", "labels": ["fig:fal-mushroom"], "sha256": "692208249f5cf1e9a085bdc5b4152d2095b5d201bee820295320b120226c3ea7", "kind": "drawing", "alt": "Left: a field of grain over soil with clay; an arrow leads caesium down into the clay, and there it ends. Right: a forest with a mushroom over a dark layer of leaves; arrows go in a circle from the litter to the mushroom and the tree and back with the falling leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

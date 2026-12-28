@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-07-twenty-laboratories from figs/P9/p9-07-strings.py, function twenty; fig:rul-twenty -->
-<metadata id="m3-figure">{"name": "p9-07-twenty-laboratories", "source": "figs/P9/p9-07-strings.py", "function": "twenty", "labels": ["fig:rul-twenty"], "sha256": "a3c94dafd2250eb7c1c290b4d2bd30ba609a5ed4bdb902c19b0aed9afee8d871", "kind": "drawing", "alt": "On the left one laboratory with a note that it knows the places of the dyes. An arrow with tubes goes to a group of nineteen small laboratories in the middle, each with a tube and a question mark. From them an arrow goes to a list of shares on the right."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-twenty-laboratories", "source": "figs/P9/p9-07-strings.py", "function": "twenty", "labels": ["fig:rul-twenty"], "sha256": "cb4c7b6aa6514f5580f5557647d3361a24ab58a3d3d50ea14a9b2233642a5c67", "kind": "drawing", "alt": "On the left one laboratory with a note that it knows the places of the dyes. An arrow with tubes goes to a group of nineteen small laboratories in the middle, each with a tube and a question mark. From them an arrow goes to a list of shares on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

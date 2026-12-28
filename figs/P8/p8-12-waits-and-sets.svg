@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-12-waits-and-sets from figs/P8/p8-12-gels.py, function waits; fig:fom-waits -->
-<metadata id="m3-figure">{"name": "p8-12-waits-and-sets", "source": "figs/P8/p8-12-gels.py", "function": "waits", "labels": ["fig:fom-waits"], "sha256": "a0391a9c203ab69c35ebe64a3e577fdeb2bd55d01bd9c5e7140b6dfbb24d7e39", "kind": "graph", "alt": "Two graphs over one time from 0 to 120 seconds. Above, the shear rate is 10 per second between 20 and 40 s and zero else. Below, the share of hands that hold falls at once from 100 percent; the blue line is back at 100 percent within 10 s of rest, and the red line is still under 40 percent at the end."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-waits-and-sets", "source": "figs/P8/p8-12-gels.py", "function": "waits", "labels": ["fig:fom-waits"], "sha256": "578761e24fdaf5dfe21e4402b1595d9d2285a500642ca6797ad5460ed4f8a1ac", "kind": "graph", "alt": "Two graphs over one time from 0 to 120 seconds. Above, the shear rate is 10 per second between 20 and 40 s and zero else. Below, the share of hands that hold falls at once from 100 percent; the blue line is back at 100 percent within 10 s of rest, and the red line is still under 40 percent at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

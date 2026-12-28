@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-11-errors-in-common from figs/T3/t3-11-errors-in-common.py, function fig; fig:fpr-common -->
-<metadata id="m3-figure">{"name": "t3-11-errors-in-common", "source": "figs/T3/t3-11-errors-in-common.py", "function": "fig", "labels": ["fig:fpr-common"], "sha256": "1d8fc3652afba186295f863a6b4e82eda97fa25e5c3f9fcd74248503007b542e", "kind": "graph", "alt": "Two square graphs with 300 points each, the result of A to the right and of B upwards, from 0 to 2.5. An oblique line marks equal results. Left, nothing in common: a round cloud, a little more than half of it above the line. Right, four fifths of the variance in common: the points lie close to the line, about 69 of 100 above it."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-errors-in-common", "source": "figs/T3/t3-11-errors-in-common.py", "function": "fig", "labels": ["fig:fpr-common"], "sha256": "64aa750bfb1827c2845c6700dc33e57be9a9c76da2447591edad7bbf03b8fe68", "kind": "graph", "alt": "Two square graphs with 300 points each, the result of A to the right and of B upwards, from 0 to 2.5. An oblique line marks equal results. Left, nothing in common: a round cloud, a little more than half of it above the line. Right, four fifths of the variance in common: the points lie close to the line, about 69 of 100 above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

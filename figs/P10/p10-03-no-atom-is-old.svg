@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure p10-03-no-atom-is-old from figs/P10/p10-03-atoms.py, function no_age; fig:clk-no-age -->
-<metadata id="m3-figure">{"name": "p10-03-no-atom-is-old", "source": "figs/P10/p10-03-atoms.py", "function": "no_age", "labels": ["fig:clk-no-age"], "sha256": "f3dce0e50ae3bb61789838b25f178998834a094c5b1387f4f6e235f2534fa80b", "kind": "mechanism", "alt": "Two cards. In the left one a new group of 64 atoms becomes a group with 32 full and 32 empty places after one half-life. In the right one a group of 64 atoms that has waited ten half-lives does the same."}</metadata>
+<metadata id="m3-figure">{"name": "p10-03-no-atom-is-old", "source": "figs/P10/p10-03-atoms.py", "function": "no_age", "labels": ["fig:clk-no-age"], "sha256": "354b29131fddd169519fe125bf12fe62fc65b00438641e47ec53a9a3c1017309", "kind": "mechanism", "alt": "Two cards. In the left one a new group of 64 atoms becomes a group with 32 full and 32 empty places after one half-life. In the right one a group of 64 atoms that has waited ten half-lives does the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-05-why-lead from figs/P10/p10-05-endings.py, function lead; fig:rys-why-lead -->
-<metadata id="m3-figure">{"name": "p10-05-why-lead", "source": "figs/P10/p10-05-endings.py", "function": "lead", "labels": ["fig:rys-why-lead"], "sha256": "66c4f7876611c2f780928dff5b13cd1b36a8d5a043c141db0a6a9fdd8c7f71c1", "kind": "graph", "alt": "Nine elements from carbon to lead over the number of protons. The upright scale goes in steps of ten. The points for 600 keV lie nearly level, from 0.08 for carbon to 0.12 for lead. The points for 100 keV rise from 0.15 for carbon to 5.5 for lead."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-why-lead", "source": "figs/P10/p10-05-endings.py", "function": "lead", "labels": ["fig:rys-why-lead"], "sha256": "64550ec85a5a7c4ce72486a7568fd9084f09d3e17d9bd69bbd447a46252f5885", "kind": "graph", "alt": "Nine elements from carbon to lead over the number of protons. The upright scale goes in steps of ten. The points for 600 keV lie nearly level, from 0.08 for carbon to 0.12 for lead. The points for 100 keV rise from 0.15 for carbon to 5.5 for lead."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

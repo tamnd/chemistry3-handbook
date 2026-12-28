@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.12pt" height="236.09pt" viewBox="0 0 359.12 236.09">
 <!-- figure t4-09-cold-train from figs/T4/t4-09-cold-train.py, function views; fig:crk-cold-train -->
-<metadata id="m3-figure">{"name": "t4-09-cold-train", "source": "figs/T4/t4-09-cold-train.py", "function": "views", "labels": ["fig:crk-cold-train"], "sha256": "b7a456f83436152fc6ceb8cd2b0b47b4b410c6a0ba1bdad1c28a995f9ef68398", "kind": "drawing", "alt": "Four columns in a row and two above them. Column 1 sends hydrogen and methane to the top. Column 2 sends the molecules with two carbon atoms up to column 3, which parts ethene from ethane. Column 4 sends those with three up to column 5, which parts propene from propane. Column 6 parts four carbon atoms from five and more."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-cold-train", "source": "figs/T4/t4-09-cold-train.py", "function": "views", "labels": ["fig:crk-cold-train"], "sha256": "9bafa3bbb50ab778631b32065ac033084de23977eeb9a6f1b04336a6a0d45690", "kind": "drawing", "alt": "Four columns in a row and two above them. Column 1 sends hydrogen and methane to the top. Column 2 sends the molecules with two carbon atoms up to column 3, which parts ethene from ethane. Column 4 sends those with three up to column 5, which parts propene from propane. Column 6 parts four carbon atoms from five and more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

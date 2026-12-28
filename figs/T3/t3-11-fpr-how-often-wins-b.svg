@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t3-11-fpr-how-often-wins-b from figs/T3/t3-11-fpr-how-often-wins-b.py, function fig; fig:fpr-wins -->
-<metadata id="m3-figure">{"name": "t3-11-fpr-how-often-wins-b", "source": "figs/T3/t3-11-fpr-how-often-wins-b.py", "function": "fig", "labels": ["fig:fpr-wins"], "sha256": "9547f35f1b303b41021850841936670a275e26672d09d2922d3e08f8972a95d7", "kind": "graph", "alt": "Two smooth hills over the result from 0 to 6. A has its middle at 1, B has its middle at 1.5 and is wider and lower. Above them the words: B is larger in 83 of 100 pairs."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-fpr-how-often-wins-b", "source": "figs/T3/t3-11-fpr-how-often-wins-b.py", "function": "fig", "labels": ["fig:fpr-wins"], "sha256": "fd501d575c77328a2bfe8c9e99e84efe717dc25bf9136acf450cd87f138cb525", "kind": "graph", "alt": "Two smooth hills over the result from 0 to 6. A has its middle at 1, B has its middle at 1.5 and is wider and lower. Above them the words: B is larger in 83 of 100 pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

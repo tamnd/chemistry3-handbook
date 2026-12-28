@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-12-left-out-room from figs/P8/p8-12-coats.py, function left_out; fig:fom-left-out -->
-<metadata id="m3-figure">{"name": "p8-12-left-out-room", "source": "figs/P8/p8-12-coats.py", "function": "left_out", "labels": ["fig:fom-left-out"], "sha256": "f9b6b0d388fff1a476c566e118d2657b532c8e28ae475c30aee9528f3cc723ae", "kind": "particles", "alt": "Two large grey grains with a pale rim around each, in water with many green coils. The two rims overlap in a lens between the grains. The middles of all coils lie outside the rims, and arrows from both sides push the grains together."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-left-out-room", "source": "figs/P8/p8-12-coats.py", "function": "left_out", "labels": ["fig:fom-left-out"], "sha256": "0354c10060e6ce3270d3cdb4ce62ea6999d1b373ef484f66b66246ba59ec5a79", "kind": "particles", "alt": "Two large grey grains with a pale rim around each, in water with many green coils. The two rims overlap in a lens between the grains. The middles of all coils lie outside the rims, and arrows from both sides push the grains together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
