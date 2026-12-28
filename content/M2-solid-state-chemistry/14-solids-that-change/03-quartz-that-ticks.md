@@ -34,7 +34,7 @@ The hot form has a sixfold axis along the crystal. Three steps of 60 degrees are
 *A push along the main axis.* It gave nothing in the cold, for a reason that is still true (@ex:fbd-quartz-numbers).
 :::
 
-So a lean of the tetrahedra by a few degrees makes the voltage, and it goes when the lean goes. Is the hot form quite dead? No. It still has no centre. A push that goes askew, and slides one layer over the next, may still make an arrow. But the plate that worked in the cold is silent.
+So a lean of the tetrahedra by a few degrees makes the voltage, and it goes when the lean goes. So is each push on hot quartz without effect? No. It still has no centre. A push that goes askew, and slides one layer over the next, may still make an arrow. But the plate that worked in the cold is silent.
 
 This is a fine example of what one learns from symmetry. We did not use one number about silicon or oxygen. And we also got no number. *That* a voltage is allowed comes from the moves. *How large* it is, somebody has to measure.
 

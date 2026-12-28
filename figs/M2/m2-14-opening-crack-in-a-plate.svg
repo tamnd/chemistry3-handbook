@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure m2-14-opening-crack-in-a-plate from figs/M2/m2-14-opening-crack-in-a-plate.py, function plate; no label -->
-<metadata id="m3-figure">{"name": "m2-14-opening-crack-in-a-plate", "source": "figs/M2/m2-14-opening-crack-in-a-plate.py", "function": "plate", "labels": [], "sha256": "d5a3f5de6592fbe21f75680274877d3fb603a33077a125fbce26412260c92a20", "kind": "drawing", "alt": "At the left a clay plate with a jagged crack from one edge to the other. At the right a curve of the temperature in the kiln that falls with time, and one marked place on the way down with the word ping."}</metadata>
+<!-- figure m2-14-opening-crack-in-a-plate from figs/M2/m2-14-opening-crack-in-a-plate.py, function plate; fig:flp-opening -->
+<metadata id="m3-figure">{"name": "m2-14-opening-crack-in-a-plate", "source": "figs/M2/m2-14-opening-crack-in-a-plate.py", "function": "plate", "labels": ["fig:flp-opening"], "sha256": "e1b39281211f1f1ec2ee2e36f47da54656c9e3a13763e04e8dfcf6de32ecc068", "kind": "drawing", "alt": "At the left a clay plate with a jagged crack from one edge to the other. At the right a curve of the temperature in the kiln that falls with time, and one marked place on the way down with the word ping."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

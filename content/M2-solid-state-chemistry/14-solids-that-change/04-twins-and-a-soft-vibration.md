@@ -55,7 +55,7 @@ How do you know a twin from two crystals that only grew side by side by chance? 
 The *shared plane* is the place where the two parts fit. In the simplest twins it is a mirror. Look along the rows of atoms: the shared row is the one on which the slant changes its direction.
 
 ::: check chk:flp-find-the-plane
-::: figure fig:flp-check-plane {fig=m2-14-check-find-the-plane width=0.85}
+::: figure fig:flp-check-plane {fig=m2-14-check-find-the-plane width=1}
 Atoms of a twin, and four lines.
 :::
 
@@ -71,7 +71,7 @@ One question is left. How does a net know that it has to lean?
 
 It does not know. It *tries* all the time. In a warm crystal nothing stands still. In the hot form the tetrahedra swing about their straight position, to the left, to the right, and back. This is one of the vibrations of the crystal. It has a frequency, as a swing in a garden has one, and the frequency says how strongly the crystal pulls the tetrahedra back to the middle.
 
-Now cool the crystal. In many solids this pull gets weaker and weaker as the change comes near. The swing gets slow. When nothing pulls back any more, the net goes to one side and does not return. This is called a *soft mode*, and the change is a vibration that stopped half way [@dove1997]. People have watched it. In lead titanate, a relative of barium titanate, neutrons and scattered light both show the vibration that gets slow, and its atoms move along the same lines on which they stand in the cold form.
+Now cool the crystal. In many solids this pull gets weaker and weaker as the change comes near. The swing gets slow. When nothing pulls back any more, the net goes to one side and does not return. This is called a *soft mode*, and the change is a vibration that stopped half way [@dove1997]. People have watched it. In strontium titanate, a relative of barium titanate, neutrons and scattered light both show a vibration that gets slow. In it the octahedra of oxygen swing from side to side, and in the cold they stand turned, on the same way on which they swung.
 
 ::: figure fig:flp-soft {fig=m2-14-vibration-gets-slow width=1}
 Left, the simplest model, in which the pull is proportional to the distance from the change. The frequency at 100 degrees above it is called 100 percent. Right, the lean of the tetrahedra in quartz, computed from measured places [@codkihara2026].

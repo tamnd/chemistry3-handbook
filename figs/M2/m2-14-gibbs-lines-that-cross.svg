@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-14-gibbs-lines-that-cross from figs/M2/m2-14-gibbs-lines-that-cross.py, function lines; no label -->
-<metadata id="m3-figure">{"name": "m2-14-gibbs-lines-that-cross", "source": "figs/M2/m2-14-gibbs-lines-that-cross.py", "function": "lines", "labels": [], "sha256": "8ea84998fea25576d9db088fb8734137a72c6e5ed20a200e310896d3c57b5265", "kind": "graph", "alt": "Left: two lines that fall with the temperature and cross. The line of the hot form is steeper. The lower line is drawn full, the upper one dashed. Right: the same for zirconia in numbers. The hot form lies 6.45 kilojoules per mole above the cold one at 25 degrees, and at 1205 degrees the difference is zero."}</metadata>
+<!-- figure m2-14-gibbs-lines-that-cross from figs/M2/m2-14-gibbs-lines-that-cross.py, function lines; fig:flp-gibbs -->
+<metadata id="m3-figure">{"name": "m2-14-gibbs-lines-that-cross", "source": "figs/M2/m2-14-gibbs-lines-that-cross.py", "function": "lines", "labels": ["fig:flp-gibbs"], "sha256": "589a151dc06294a2bf848a448bc78f9ef83bdaf1ded4256e31ccd98f29a0cff1", "kind": "graph", "alt": "Left: two lines that fall with the temperature and cross. The line of the hot form is steeper. The lower line is drawn full, the upper one dashed. Right: the same for zirconia in numbers. The hot form lies 6.45 kilojoules per mole above the cold one at 25 degrees, and at 1205 degrees the difference is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
