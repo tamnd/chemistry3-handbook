@@ -40,6 +40,9 @@ conventions:
   - "In P5 a line of a band has the number of its lower state: R(2) goes from J = 2 to 3, and P(2) from J = 2 to 1."
   - "In P5 the tilde says \"divided by hc\" and is never left out. A number in 1/cm is a wavenumber, and the word energy stands beside it only with the word wavenumber."
   - "In P5 a place of a line is measured, with its source, or calculated from constants with their source. A calculated band has the words \"calculated from\" in its caption and is never called a measured spectrum."
+  - "In P8 a tension is in mN/m, an uptake in mmol/g, an area in m²/g and the energy of one grain or one pair in units of kT, which is 4.1 × 10⁻²¹ J at 25 °C. The film pressure is \\Pi_\\mathrm{f} and the disjoining pressure \\Pi_\\mathrm{d}; \\Pi with no index stays the osmotic pressure."
+  - "In P8 a grain is a small solid piece, a drop is liquid and a bubble is gas. A place on a surface that takes one molecule is a seat, with the word site beside it at its first use."
+  - "In P8 water is blue, oil and tails are yellow, heads are red, grains are grey, and molecules on seats are green. An attraction is drawn below the line in blue and a repulsion above it in orange. A colour never carries a fact alone."
   - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants/."
 
 symbols:
@@ -1971,3 +1974,227 @@ symbols:
     concept: ""
     volume: P7/14-the-absolute-question
     local: true
+
+  # P8 Surface and Colloid Chemistry
+  - latex: \gamma
+    macro: ""
+    meaning: surface tension, the energy of one square metre of surface; two indices name the two sides
+    concept: surface-tension
+    volume: P8
+    local: false
+  - latex: A
+    macro: ""
+    meaning: area
+    concept: ""
+    volume: P8
+    local: false
+  - latex: l_\mathrm{c}
+    macro: ""
+    meaning: capillary length
+    concept: capillary-length
+    volume: P8/01-why-are-drops-round
+    local: false
+  - latex: \Delta p
+    macro: ""
+    meaning: pressure inside minus pressure outside
+    concept: laplace-pressure
+    volume: P8/02-curved-is-different
+    local: false
+  - latex: r
+    macro: ""
+    meaning: radius of a drop, a hole or a grain; never a rate in P8
+    concept: ""
+    volume: P8
+    local: false
+  - latex: p_0
+    macro: ""
+    meaning: vapour pressure of the flat liquid at the same temperature
+    concept: vapour-pressure
+    volume: P8
+    local: false
+  - latex: x
+    macro: ""
+    meaning: relative pressure, p divided by p_0; no mole fraction has this letter in P8
+    concept: ""
+    volume: P8
+    local: false
+  - latex: \theta_\mathrm{c}
+    macro: ""
+    meaning: contact angle, measured in the liquid
+    concept: contact-angle
+    volume: P8/03-wet-or-not-wet
+    local: false
+  - latex: W_\mathrm{a}
+    macro: ""
+    meaning: work of adhesion for one square metre
+    concept: work-of-adhesion
+    volume: P8/03-wet-or-not-wet
+    local: false
+  - latex: h
+    macro: ""
+    meaning: height of a drop, or of a liquid in a tube
+    concept: ""
+    volume: P8/03-wet-or-not-wet
+    local: true
+  - latex: \Pi_\mathrm{f}
+    macro: ""
+    meaning: film pressure, the tension that a layer takes away
+    concept: film-pressure
+    volume: P8/04-one-layer-deep
+    local: false
+  - latex: a
+    macro: ""
+    meaning: area for one molecule or one head
+    concept: ""
+    volume: P8
+    local: false
+  - latex: \Gamma
+    macro: ""
+    meaning: surface excess
+    concept: surface-excess
+    volume: P8/04-one-layer-deep
+    local: false
+  - latex: \theta
+    macro: ""
+    meaning: share of the seats of a surface that are taken; the contact angle always has the index c
+    concept: surface-coverage
+    volume: P8/05-seats-for-molecules
+    local: false
+  - latex: n
+    macro: ""
+    meaning: amount that one gram of a solid holds
+    concept: adsorption
+    volume: P8/05-seats-for-molecules
+    local: false
+  - latex: n_\mathrm{m}
+    macro: ""
+    meaning: uptake of one full layer
+    concept: monolayer-capacity
+    volume: P8/06-layers-on-layers
+    local: false
+  - latex: K
+    macro: ""
+    meaning: constant of Langmuir; at the pressure 1/K half of the seats are taken
+    concept: langmuir-isotherm
+    volume: P8/05-seats-for-molecules
+    local: true
+  - latex: q_\mathrm{st}
+    macro: ""
+    meaning: heat that is set free at a fixed uptake, printed as a positive number
+    concept: isosteric-heat
+    volume: P8/05-seats-for-molecules
+    local: false
+  - latex: C
+    macro: ""
+    meaning: constant of the BET equation
+    concept: bet-isotherm
+    volume: P8/06-layers-on-layers
+    local: false
+  - latex: A_\mathrm{s}
+    macro: ""
+    meaning: area of one gram of a solid
+    concept: bet-area
+    volume: P8/06-layers-on-layers
+    local: false
+  - latex: v_\mathrm{p}
+    macro: ""
+    meaning: volume of the holes in one gram
+    concept: pore-size-distribution
+    volume: P8/07-holes
+    local: false
+  - latex: c_\mathrm{cmc}
+    macro: ""
+    meaning: critical micelle concentration
+    concept: critical-micelle-concentration
+    volume: P8/08-heads-and-tails
+    local: false
+  - latex: N_\mathrm{agg}
+    macro: ""
+    meaning: number of molecules in one micelle
+    concept: aggregation-number
+    volume: P8/08-heads-and-tails
+    local: false
+  - latex: v
+    macro: ""
+    meaning: volume of one tail
+    concept: ""
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: l
+    macro: ""
+    meaning: length of one tail
+    concept: ""
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: p
+    macro: ""
+    meaning: packing number v/(a l); no pressure occurs in that section
+    concept: self-assembly
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: \kappa_\mathrm{b}
+    macro: ""
+    meaning: bending stiffness of a sheet
+    concept: bending-energy
+    volume: P8/09-shape-from-packing
+    local: false
+  - latex: \eta
+    macro: ""
+    meaning: viscosity; the overpotential of P7 does not occur in P8
+    concept: viscosity
+    volume: P8/10-small-things-fall-slowly
+    local: false
+  - latex: D
+    macro: ""
+    meaning: diffusion coefficient
+    concept: diffusion-coefficient
+    volume: P8/10-small-things-fall-slowly
+    local: false
+  - latex: l_\mathrm{g}
+    macro: ""
+    meaning: height over which the number of grains falls by the factor e
+    concept: gravitational-length
+    volume: P8/10-small-things-fall-slowly
+    local: false
+  - latex: \phi
+    macro: ""
+    meaning: share of the volume; \varphi is the electric potential
+    concept: ""
+    volume: P8/10-small-things-fall-slowly
+    local: false
+  - latex: h
+    macro: ""
+    meaning: gap between two surfaces
+    concept: ""
+    volume: P8/11-friends-at-a-distance
+    local: false
+  - latex: V
+    macro: ""
+    meaning: energy of two grains at the gap h; the word is energy and never potential
+    concept: dlvo-theory
+    volume: P8/11-friends-at-a-distance
+    local: true
+  - latex: A_\mathrm{H}
+    macro: ""
+    meaning: Hamaker constant
+    concept: hamaker-constant
+    volume: P8/11-friends-at-a-distance
+    local: false
+  - latex: \zeta
+    macro: ""
+    meaning: zeta potential
+    concept: zeta-potential
+    volume: P8/11-friends-at-a-distance
+    local: false
+  - latex: W
+    macro: ""
+    meaning: stability ratio, how many times slower grains join than they would when each meeting counts
+    concept: stability-ratio
+    volume: P8/11-friends-at-a-distance
+    local: true
+  - latex: \Pi_\mathrm{d}
+    macro: ""
+    meaning: disjoining pressure of a thin film
+    concept: disjoining-pressure
+    volume: P8/12-foams-gels-and-guards
+    local: false
