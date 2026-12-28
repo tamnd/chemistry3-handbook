@@ -14,3 +14,4 @@ open: true
 note: "CC BY 4.0. Two breads of one bakery, ten days, four ways to keep them, three loaves each. Loss of water, firmness and firming rate are in data/E3/staling. The bags were opened each day for a slice."
 uses:
   E3/02: "Water lost and firming rate of two breads in four places."
+  E3/00: "The credit page: the data of a figure."
