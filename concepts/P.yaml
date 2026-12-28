@@ -2101,19 +2101,19 @@
   term:
     en: Young equation
     vi: phương trình Young
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/01-three-edges-meet
   prerequisites: [interfacial-tension]
 - id: wetting
   term:
     en: wetting
     vi: sự thấm ướt
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/01-three-edges-meet
   prerequisites: [young-equation, spreading-coefficient]
 - id: work-of-adhesion
   term:
     en: work of adhesion
     vi: công bám dính
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/02-the-price-of-parting
   prerequisites: [young-equation]
 - id: superhydrophobic-surface
   term:
@@ -2121,19 +2121,19 @@
     vi: bề mặt siêu kị nước
   forms:
     en: [superhydrophobic surfaces]
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/03-rough-can-be-dry
   prerequisites: [wetting]
 - id: contact-angle-hysteresis
   term:
     en: contact angle hysteresis
     vi: độ trễ góc tiếp xúc
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/04-a-drop-that-stays
   prerequisites: [wetting]
 - id: capillary-rise
   term:
     en: capillary rise
     vi: sự dâng mao dẫn
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/05-water-climbs
   prerequisites: [laplace-pressure, wetting]
 - id: monolayer
   term:
