@@ -27,7 +27,7 @@ Cường độ của một vạch không chỉ chứa số phân tử. Tài li�
 
 - *Ánh sáng.* Vạch từ $J$ lên $J+1$ có gói $2(J+1)\,k\theta_\mathrm{r}$. Gói lớn hơn thì lấy nhiều năng lượng hơn từ chùm sáng. Phần này cho một thừa số $J+1$.
 - *Độ bám.* Ánh sáng có thể nâng phân tử lên từ mỗi trạng thái trong $2J+1$ trạng thái của mức, nhưng không phải từ trạng thái nào cũng dễ như nhau. Cộng tất cả lại, một phân tử cứng cho thừa số $J+1$ thứ hai.
-- *Cả hai chiều.* Ánh sáng cũng đẩy phân tử từ $J+1$ xuống $J$, và nhận lại năng lượng. Điều đáng kể là hiệu của hai tỉ lệ. Chừng nào gói còn nhỏ so với $kT$, phần này cho thừa số $J+1$ thứ ba.
+- *Cả hai chiều.* Ánh sáng cũng đẩy phân tử từ $J+1$ xuống $J$, và nhận lại năng lượng. Điều đáng kể là hiệu của hai phần ấy. Chừng nào gói còn nhỏ so với $kT$, phần này cho thừa số $J+1$ thứ ba.
 
 Cái còn lại là thừa số Boltzmann, cho một năng lượng nằm giữa hai mức. Năng lượng ấy là $(J+1)^2\,k\theta_\mathrm{r}$. Vậy cường độ là một con số cố định nhân với
 $$ (J+1)^3\;\mathrm{e}^{-(J+1)^2\,\theta_\mathrm{r}/T}. $$ {#eq:stp-line-strength}

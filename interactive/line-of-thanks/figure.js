@@ -2,8 +2,8 @@
    did it. The still picture is f6-14-line-of-thanks. */
 chbFigure("line-of-thanks", (function () {
   var BLUE = "#1D4ED8", ORANGE = "#B45309", GREY = "#6B7280";
-  var TASKS = [["find the mould, keep it", "tìm ra nấm và giữ nó"], ["lead the group", "dẫn dắt nhóm"], ["get the substance out", "tách chất ra"], ["make the vessels", "nghĩ ra bình nuôi nấm"], ["watch the mice at night", "canh chuột ban đêm"],
-    ["test on animals", "thử trên động vật"], ["treat patients", "chữa cho bệnh nhân"], ["grow the mould", "nuôi nấm"], ["burn the pots", "nung bình gốm"]];
+  var TASKS = [["find the mould, keep it", "tìm ra nấm mốc, giữ nó"], ["lead the group", "dẫn dắt nhóm"], ["get the substance out", "tách chất ấy ra"], ["make the vessels", "làm ra các bình"], ["watch the mice at night", "canh chuột ban đêm"],
+    ["test on animals", "thử trên động vật"], ["treat patients", "chữa cho bệnh nhân"], ["grow the mould", "nuôi nấm mốc"], ["burn the pots", "nung các bình"]];
   // the short name on the tile, the tasks, and how many people with a name it brings
   var HANDS = [["Fleming", [0], 1], ["Howard Florey", [1], 1], ["Chain", [2], 1], ["Heatley", [2, 3, 4], 1], ["Jennings", [5], 1], ["M. E. Florey", [6], 1], ["six women", [7], 6], ["", [8], 0]];
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + " 76%, var(--ink, #1a1a1a))" + '"'; }

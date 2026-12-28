@@ -12,7 +12,7 @@ Hãy đặt một lít argon lên cân. Khí ở 25 °C, dưới áp suất 1 ba
 Một lít argon ở 25 °C và 1 bar. Cân cho biết khối lượng. Bên cạnh là câu hỏi của cả chương.
 :::
 
-Trong P3, tìm một entropy là việc nặng nhọc. Có người làm lạnh một tinh thể xuống gần không, làm ấm từng bước một, và đo nhiệt ở mỗi bước. Rồi người ấy cộng các diện tích và các bước nhảy lại. Với argon, @fig:mon-opening chỉ có một cái cân. Câu trả lời của chương này là 6,246 J/K cho một lít, và bạn sẽ tìm ra bằng bút chì.
+Trong P3, tìm một entropy là việc nặng nhọc. Có người làm lạnh một tinh thể xuống gần 0 K, làm ấm từng bước một, và đo nhiệt ở mỗi bước. Rồi người ấy cộng các diện tích và các bước nhảy lại. Với argon, @fig:mon-opening chỉ có một cái cân. Câu trả lời của chương này là 6,246 J/K cho một lít, và bạn sẽ tìm ra bằng bút chì.
 
 ::: figure fig:mon-three-views {fig=p6-04-three-views-vapour width=1}
 Thuỷ ngân nhìn theo ba cách. Trái: một nhiệt kế ở −39 °C, kim loại trong đó vừa đủ lỏng. Giữa: các nguyên tử riêng lẻ ở phía trên kim loại, cách nhau rất xa. Phải: hai phép cộng cho entropy của kim loại, một từ dưới lên và một từ trên xuống.

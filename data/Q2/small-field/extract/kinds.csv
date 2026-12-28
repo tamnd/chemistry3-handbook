@@ -1,0 +1,105 @@
+molecule,atom,element,kind,charge
+ethane,0,C,1,0.0
+ethane,1,C,1,0.0
+ethane,2,H,5,0.0
+ethane,3,H,5,0.0
+ethane,4,H,5,0.0
+ethane,5,H,5,0.0
+ethane,6,H,5,0.0
+ethane,7,H,5,0.0
+ethene,0,C,2,-0.3
+ethene,1,C,2,-0.3
+ethene,2,H,5,0.15
+ethene,3,H,5,0.15
+ethene,4,H,5,0.15
+ethene,5,H,5,0.15
+ethyne,0,C,4,-0.177
+ethyne,1,C,4,-0.177
+ethyne,2,H,5,0.177
+ethyne,3,H,5,0.177
+formaldehyde,0,C,3,0.45
+formaldehyde,1,O,7,-0.57
+formaldehyde,2,H,5,0.06
+formaldehyde,3,H,5,0.06
+benzene,0,C,37,-0.15
+benzene,1,C,37,-0.15
+benzene,2,C,37,-0.15
+benzene,3,C,37,-0.15
+benzene,4,C,37,-0.15
+benzene,5,C,37,-0.15
+benzene,6,H,5,0.15
+benzene,7,H,5,0.15
+benzene,8,H,5,0.15
+benzene,9,H,5,0.15
+benzene,10,H,5,0.15
+benzene,11,H,5,0.15
+butane,0,C,1,0.0
+butane,1,C,1,0.0
+butane,2,C,1,0.0
+butane,3,C,1,0.0
+butane,4,H,5,0.0
+butane,5,H,5,0.0
+butane,6,H,5,0.0
+butane,7,H,5,0.0
+butane,8,H,5,0.0
+butane,9,H,5,0.0
+butane,10,H,5,0.0
+butane,11,H,5,0.0
+butane,12,H,5,0.0
+butane,13,H,5,0.0
+cyclohexane,0,C,1,0.0
+cyclohexane,1,C,1,0.0
+cyclohexane,2,C,1,0.0
+cyclohexane,3,C,1,0.0
+cyclohexane,4,C,1,0.0
+cyclohexane,5,C,1,0.0
+cyclohexane,6,H,5,0.0
+cyclohexane,7,H,5,0.0
+cyclohexane,8,H,5,0.0
+cyclohexane,9,H,5,0.0
+cyclohexane,10,H,5,0.0
+cyclohexane,11,H,5,0.0
+cyclohexane,12,H,5,0.0
+cyclohexane,13,H,5,0.0
+cyclohexane,14,H,5,0.0
+cyclohexane,15,H,5,0.0
+cyclohexane,16,H,5,0.0
+cyclohexane,17,H,5,0.0
+acetone,0,C,1,0.061
+acetone,1,C,3,0.44799999999999995
+acetone,2,C,1,0.061
+acetone,3,O,7,-0.57
+acetone,4,H,5,0.0
+acetone,5,H,5,0.0
+acetone,6,H,5,0.0
+acetone,7,H,5,0.0
+acetone,8,H,5,0.0
+acetone,9,H,5,0.0
+ethanol,0,C,1,0.0
+ethanol,1,C,1,0.28
+ethanol,2,O,6,-0.68
+ethanol,3,H,5,0.0
+ethanol,4,H,5,0.0
+ethanol,5,H,5,0.0
+ethanol,6,H,5,0.0
+ethanol,7,H,5,0.0
+ethanol,8,H,21,0.4
+acetic acid,0,C,1,0.061
+acetic acid,1,C,3,0.6589999999999999
+acetic acid,2,O,7,-0.57
+acetic acid,3,O,6,-0.65
+acetic acid,4,H,5,0.0
+acetic acid,5,H,5,0.0
+acetic acid,6,H,5,0.0
+acetic acid,7,H,24,0.5
+water,0,O,70,-0.86
+water,1,H,31,0.43
+water,2,H,31,0.43
+methane,0,C,1,0.0
+methane,1,H,5,0.0
+methane,2,H,5,0.0
+methane,3,H,5,0.0
+methane,4,H,5,0.0
+carbon dioxide,0,O,32,-0.782
+carbon dioxide,1,C,4,0.5640000000000001
+carbon dioxide,2,O,32,-0.782

@@ -1,0 +1,6 @@
+"potential against ferrocene, V": "điện thế so với ferrocene, V"
+"current, µA": "dòng điện, µA"
+"measured": "đo được"
+"computed, fast": "tính, nhanh"
+"computed, not so fast": "tính, không nhanh lắm"
+"The current in microamperes against the potential. Dots: the measured curve at 0.2 volt in a second, with a first peak of minus 17.8 at minus 1.312 volt. The dashed computed curve has its peaks a little too near to each other. The solid one goes nearly through the dots at both peaks. On the way there, before the peak and after it, the dots lie a little lower than both lines.": "Dòng điện tính bằng micrôampe theo điện thế. Các chấm: đường cong đo được ở 0,2 vôn trong một giây, có đỉnh thứ nhất trừ 17,8 ở trừ 1,312 vôn. Đường tính ra nét đứt có hai đỉnh hơi gần nhau quá. Đường nét liền đi gần như đúng qua các chấm ở cả hai đỉnh. Trên lượt đi, trước đỉnh và sau đỉnh, các chấm nằm thấp hơn hai đường một chút."

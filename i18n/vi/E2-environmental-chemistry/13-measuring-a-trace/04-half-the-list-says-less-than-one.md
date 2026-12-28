@@ -52,14 +52,14 @@ Hai vòng và ba quy tắc cho các giá trị dưới giới hạn. Với số 
 
 Hãy nhìn độ lớn của từng phần. Trong hàng nửa giới hạn, con số 10,3 của vòng đầu là $20/2$, cộng thêm một chút. Đó không phải là trung bình của nước. Đó là cái giới hạn mặc áo cải trang. Và nó giảm vì *giới hạn* đã giảm.
 
-Vậy được phép làm gì? Các nhà thống kê về nước của Cục Khảo sát Địa chất Hoa Kỳ đưa ra một cách trung thực mà ai cũng dùng được. Hãy đọc cả hai vòng bằng cây thước *kém hơn*. Mọi thứ dưới 20 ng/L đều tính là "dưới 20", ở cả hai vòng. Bạn mất nhiều. Nhưng một xu hướng còn lại sau đó thì tin được [@usgsstatistics2020]. Ở vòng đầu, 1,07 phần trăm kết quả bằng 20 ng/L trở lên, và ở vòng thứ hai là 0,25 phần trăm. Vậy những giá trị cao đã hiếm hơn. Về những giá trị thấp, vòng đầu không nói gì, và không ai bắt nó nói được.
+Vậy được phép làm gì? Các nhà thống kê về nước của Cục Khảo sát Địa chất Hoa Kỳ đưa ra một cách trung thực mà ai cũng dùng được. Hãy đọc cả hai vòng bằng cây thước *kém hơn*. Mọi thứ dưới 20 ng/L đều tính là "dưới 20", ở cả hai vòng. Bạn mất đi nhiều thông tin. Nhưng một xu hướng còn lại sau đó thì tin được [@usgsstatistics2020]. Ở vòng đầu, 1,07 phần trăm kết quả bằng 20 ng/L trở lên, và ở vòng thứ hai là 0,25 phần trăm. Vậy những giá trị cao đã hiếm hơn. Về những giá trị thấp, vòng đầu không nói gì, và không ai bắt nó nói được.
 
 ## Những gì bạn được phép nói {#sec:trc-allowed}
 
 Khi danh sách có chỗ trống, vẫn còn nhiều điều bạn nói được mà không phải bịa ra con số nào.
 
 - *Một khoảng cho trung bình.* Tính hai lần, một lần với số 0 và một lần với giới hạn. Đưa ra cả hai.
-- *Trung vị.* Sắp xếp danh sách. Nếu chưa tới một nửa số giá trị nằm dưới giới hạn, thì giá trị ở giữa là một con số, và nó đúng dù những giá trị ẩn là gì. Nếu hơn một nửa bị ẩn, trung vị là "dưới giới hạn", và điều đó cũng đúng.
+- *Trung vị.* Sắp xếp danh sách. Nếu chưa tới một nửa số giá trị nằm dưới giới hạn, thì giá trị ở giữa là một con số, và nó đúng dù những giá trị ẩn là bao nhiêu. Nếu hơn một nửa bị ẩn, trung vị là "dưới giới hạn", và điều đó cũng đúng.
 - *Tỉ lệ nằm trên một vạch.* "Hai trong mười chai có từ 5 µg/L trở lên." Vạch ấy phải nằm ở giới hạn hoặc cao hơn.
 - *Giá trị cao nhất.* Danh sách nào có ít nhất một con số thì đều có nó.
 

@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 1
   - key: go
-    label: {en: "Turn about the corner, degrees", vi: "Quay quanh đỉnh, độ"}
+    label: {en: "Turn about the corner, degrees", vi: "Quay quanh trục qua đỉnh, độ"}
     min: 0
     max: 360
     step: 10
@@ -39,10 +39,10 @@ say:
     vi: "Đây không phải là phép của hình lập phương. Hãy quay tiếp đến 120, 240 hoặc 360 độ."
   next:
     en: "The clover leaf now stands as another one of the three. Nothing of the old one is left, so the number is 0."
-    vi: "Hình cỏ bốn lá bây giờ nằm như một hình khác trong ba hình. Không còn gì của hình cũ, nên con số là 0."
+    vi: "Bây giờ lá cỏ trùng với một lá khác trong bộ ba. Không còn gì của lá cũ, nên con số là 0."
   mix:
     en: "The turned orbital is a mixture of x² − y² and z². It holds minus one half of the old one."
-    vi: "Orbital đã quay là một hỗn hợp của x² − y² và z². Nó chứa trừ một nửa của orbital cũ."
+    vi: "Orbital đã quay là một hỗn hợp của x² − y² và z². Phần của orbital cũ trong nó là trừ một nửa."
   home:
     en: "After three turns the orbital is back."
     vi: "Sau ba lần quay, orbital trở về như cũ."

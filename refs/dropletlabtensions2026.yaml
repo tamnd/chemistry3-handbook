@@ -1,0 +1,12 @@
+key: dropletlabtensions2026
+type: web
+authors: [Gurdeep Singh Saini]
+title: "Surface Tension of Common Liquids: Reference Values"
+publisher: "Droplet Lab"
+year: 2026
+url: https://dropletlab.com/validation/dataset/surface-tension-of-common-liquids/
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. A table of values from older tables and papers, each with its source. The older sources were not opened."
+uses:
+  P8/03: "The tensions of glycerol, ethylene glycol and mercury at 20 °C."

@@ -7,19 +7,19 @@ A DNA at rest has 10.5 pairs in a turn, and a pair is 0.332 nm long. At 25 °C $
 ## First steps
 
 ::: exercise exr:pkg-three-rings {level=1 kind=computation}
-Three closed rings lie in salt water. Ring A has 2100 pairs and $Lk = 188$. Ring B has 3150 pairs and $Lk = 300$. Ring C has 4200 pairs and $Lk = 404$.
+Three closed rings lie in salt water. Ring A has 2100 pairs and $\mathrm{Lk} = 188$. Ring B has 3150 pairs and $\mathrm{Lk} = 300$. Ring C has 4200 pairs and $\mathrm{Lk} = 404$.
 
 1. How many turns would each ring have at rest?
 2. How many are missing or too many, and what share is this?
-3. All the difference goes into the coil. What is $Wr$ of each ring?
-4. An enzyme of type II works once on ring A and takes strain away. What is $Lk$ now?
+3. All the difference goes into the coil. What is $\mathrm{Wr}$ of each ring?
+4. An enzyme of type II works once on ring A and takes strain away. What is $\mathrm{Lk}$ now?
 :::
 
 ::: exercise exr:pkg-draw-crossings {level=1 kind=context views=true}
 You need two colours.
 
-1. Draw two rings that hang in each other like two links of a chain. At each crossing leave a gap in the lower line. Give both rings an arrow and find the signs. What is $Lk$?
-2. Turn the arrow of one ring round. What happens to the signs and to $Lk$?
+1. Draw two rings that hang in each other like two links of a chain. At each crossing leave a gap in the lower line. Give both rings an arrow and find the signs. What is $\mathrm{Lk}$?
+2. Turn the arrow of one ring round. What happens to the signs and to $\mathrm{Lk}$?
 3. Now draw the rings again, and pull a loop of one ring over the edge of the other one. Which signs do the two new crossings have?
 4. In DNA one strand runs from 5′ to 3′ and the other one the opposite way. Which rule do we need so that a right-handed helix always counts positive?
 :::
@@ -66,9 +66,9 @@ Think of many cells that all divide once in 20 hours. The stage with short rods 
 ::: exercise exr:pkg-one-cut {level=2 kind=context views=true}
 A ring of 3150 pairs has three missing turns and lies coiled.
 
-1. Draw it with one line for the helix. What are $Lk$, $Tw$ and $Wr$, if all three turns are in the coil?
+1. Draw it with one line for the helix. What are $\mathrm{Lk}$, $\mathrm{Tw}$ and $\mathrm{Wr}$, if all three turns are in the coil?
 2. Somebody cuts *one* strand at one place. Draw the ring a moment later. What happened at the cut?
-3. The cut is closed again. What is $Lk$ now?
+3. The cut is closed again. What is $\mathrm{Lk}$ now?
 4. Now a second ring like the first is held at two places far apart, and one strand is cut between them. Which part of the ring becomes calm, and which part does not?
 :::
 
@@ -76,7 +76,7 @@ A ring of 3150 pairs has three missing turns and lies coiled.
 In warm water the helix at rest is wound a little less: for 1000 pairs its twist falls by about 11 degrees of angle for each degree Celsius [@kriegel2018].
 
 1. A ring of 5000 pairs was closed at 20 °C and was calm there. By how many turns does its twist at rest fall when it is warmed to 37 °C?
-2. What happens to $Lk$?
+2. What happens to $\mathrm{Lk}$?
 3. So is the ring now wound too much or too little? Which way does it coil?
 4. Say in one sentence why warmth should unwind a stack of plates a little.
 5. A bacterium moves from cool to warm water. What must its enzymes do to keep 6 percent of its turns missing?
@@ -90,10 +90,10 @@ Three samples of the same ring of 4200 pairs in one gel. The height shows how fa
 Sample 1 came straight from the cell. Sample 2 was with an enzyme of type I for a short time, sample 3 for a long time. The slowest band is the ring without coils.
 
 1. How many turns does this ring have at rest?
-2. How many bands does sample 2 show, and by how much does $Lk$ change from one to the next?
+2. How many bands does sample 2 show, and by how much does $\mathrm{Lk}$ change from one to the next?
 3. Why is there nothing between two bands?
 4. Why does sample 1 show only one band, although its rings may differ by a few turns?
-5. An enzyme of type II starts from rings that all have $Lk = 394$. Which bands can appear?
+5. An enzyme of type II starts from rings that all have $\mathrm{Lk} = 394$. Which bands can appear?
 :::
 
 ::: exercise exr:pkg-salt-takes-it-apart {level=2 kind=context}
@@ -152,6 +152,6 @@ You close a strip with $h$ half turns and look at its two edges.
 1. Follow one edge once round. On which edge do you arrive for $h = 1$, 2 and 3?
 2. Show: for even $h$ there are two closed edges, and for odd $h$ there is only one.
 3. Now give the edges the arrows of DNA, one from 5′ to 3′ and the other one the opposite way. Which ends meet at the tape for odd $h$?
-4. Conclude that $Lk$ of a closed ring of DNA is a whole number.
-5. For even $h$, how is $Lk$ connected with $h$?
+4. Conclude that $\mathrm{Lk}$ of a closed ring of DNA is a whole number.
+5. For even $h$, how is $\mathrm{Lk}$ connected with $h$?
 :::

@@ -59,7 +59,7 @@ The five measured curves, and the two ways to read their first peak. From zero (
 **The distance.** It is 79 to 97 mV, and the mark is 57. By the ruler of this chapter the couple is not fast here. A rate or a resistance could do it, as in @sec:duk-tell-apart. The page of the data set names only 1 mmol/L of extra salt, less than the partner itself. If this is not a slip of the pen, a resistance is likely, and the field in the liquid pulls the ions too.
 
 **The area.** $D = \qty{7.26e-10}{m^2/s}$, $c^* = 4$ mol/m³ and $T = 294$ K give
-$$ j_\mathrm{p} = 0.4463\times96{,}485\times4\times\sqrt{\frac{96{,}485\times0.10\times7.26\times10^{-10}}{8.314\times294}} = \qty{9.22}{A/m^2}, $$
+$$ j_\mathrm{p} = \qty{0.4463}{}\times\qty{96485}{}\times4\times\sqrt{\frac{\qty{96485}{}\times\qty{0.10}{}\times\qty{7.26}{}\times10^{-10}}{\qty{8.314}{}\times294}} = \qty{9.22}{A/m^2}, $$
 which is 0.92 mA/cm². With 85.9 µA the area is 0.093 cm². The other rows give 0.093 to 0.097 cm².
 
 ## How sure can we be?

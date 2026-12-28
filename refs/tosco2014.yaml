@@ -1,0 +1,15 @@
+key: tosco2014
+type: article
+authors: [Paolo Tosco, Nikolaus Stiefl, Gregory Landrum]
+title: 'Bringing the MMFF force field to the RDKit: implementation and validation'
+journal: Journal of Cheminformatics
+volume: 6
+year: 2014
+pages: "37"
+doi: 10.1186/s13321-014-0037-3
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4116604/
+accessed: 2026-12-28
+open: true
+note: We read the introduction and the part on the method. MMFF94 was made by Halgren at Merck and is described in five papers that we did not open. Its energy has seven sums. It sorts atoms into 216 kinds by name and 95 by number.
+uses:
+  Q2/09: "How RDKit computes MMFF94, its seven sums, and that it has 95 numbered kinds of atoms."

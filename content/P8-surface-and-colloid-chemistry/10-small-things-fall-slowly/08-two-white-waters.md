@@ -87,11 +87,11 @@ $$ d = \sqrt{\frac{18 \times 1.00\times10^{-3} \times 0.030}{502 \times 9.81 \ti
 
 **Errors that a repeat does not show.** Stirring too short leaves lumps, and lumps fall like large grains, each time. Warm hands or a sunny window make a current that lifts fine grains again.
 
-**It did not work?** These are causes that we expect, because nobody has sent a result yet. *S stays white for the whole hour:* the grains are fine, as those of rice are, or the cup stands in a warm draught. *S is clear after three minutes:* it is starch from potatoes, with grains of 25 to 70 µm. *M gets a darker lower part:* the milk was not from a shop, and its cream rises.
+**It did not work?** These are causes that we expect, because nobody has sent a result yet. *S stays white for the whole hour:* the grains are finer than those in our numbers, or the cup stands in a warm draught. *S is clear after three minutes:* it is starch from potatoes, with grains of 25 to 70 µm. *M gets a darker lower part:* the milk was not from a shop, and its cream rises.
 
 ## Change one thing {#sec:stl-lab-change}
 
 The whole safety box holds again, and the hour as well.
 
-- *The other starch.* Do S with starch from potatoes beside starch from maize. By the measured sizes the potato should be about seven times as fast.
+- *The other starch.* Do S with starch from potatoes beside starch from maize. By the measured sizes the potato should be seven to eight times as fast.
 - *Cold water.* Take water from the fridge for one of two cups with the same starch. Its viscosity is about 1.6 times as large. Which cup is behind, and by how much?

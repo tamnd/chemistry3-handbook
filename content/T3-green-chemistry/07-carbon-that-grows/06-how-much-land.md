@@ -6,7 +6,7 @@ title: How Much Land?
 
 **The data.** Our World in Data has a page with the harvests of many crops, country by country, for each year since 1961 [@owidcropyields2026]. The numbers come from the Food and Agriculture Organization of the United Nations. The folder `data/T3/crop-yields` holds a small part of them as one table: cane, beet and maize, each in three countries and in the world.
 
-::: lab lab:cgr-how-much-land (How much land for a million tonnes?) {kind=data data=crop-yields materials=none}
+::: lab lab:cgr-how-much-land (How much land for a million tonnes?) {kind=data data=T3/crop-yields materials=none}
 
 One million tonnes of ethene is the work of one large plant in a year. Which area has to grow its sugar? Use @eq:cgr-hectares with $Y = 0.85$. For the product of $s$, $w$ and $Y$ take 0.0390 for cane, 0.0502 for beet and 0.1765 for maize. You need about 40 minutes.
 

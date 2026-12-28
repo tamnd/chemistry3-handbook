@@ -87,13 +87,13 @@ Total: 11 volumes, 7,484 pages.
 | 8 | P5 Molecular Spectroscopy | 682 | 33 | Q1, F7 |
 | 9 | B2 Metabolism and Bioenergetics | 640 | 23 | B1, P3 |
 | 10 | A3 Instrumental Analysis | 676 | 22 | A1, A2 |
-| 11 | B3 Molecular Biology for Chemists | 420 | 22 | B1 |
+| 11 | B3 Molecular Biology for Chemists | 646 | 22 | B1 |
 | 12 | T2 Transport Phenomena and Unit Operations | 606 | 15 | T1, P3 |
 | 13 | T4 Industrial Chemistry | 440 | 15 | T1, I1, O2 |
 | 14 | E3 Food Chemistry | 420 | 3 | B1 |
-| 15 | T3 Green Chemistry | 380 | 0 | O2, P3, E2 |
+| 15 | T3 Green Chemistry | 556 | 0 | O2, P3, E2 |
 
-Total: 15 volumes, 8,731 pages.
+Total: 15 volumes, 9,133 pages.
 
 ### Phase 6: year 4
 
