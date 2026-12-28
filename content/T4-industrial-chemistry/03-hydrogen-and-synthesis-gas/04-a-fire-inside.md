@@ -41,7 +41,7 @@ The two heats and their sum, for one mole of methane. Where the sum crosses zero
 
 What does it cost? Burned methane gives no hydrogen of its own. Follow the account to the end, with all the carbon monoxide shifted: one mole of methane with steam can give 4 mol of hydrogen, and each mole of oxygen takes two of them away, because it turns them into water. With 0.409 mol of oxygen 3.18 mol are left.
 
-And yet this is hardly worse than the tubes in the fire. *There*, too, about a sixth of the methane burns, only in another place. The two ways differ in other things. The tubes need steel that can bear the heat. The fire inside needs oxygen, and somebody has to take it out of the air first. In return all the carbon dioxide leaves in *one* pipe, and not half in a chimney. We come back to this in Section 3.5.
+And yet this is hardly worse than the tubes in the fire. *There*, too, about a sixth of the methane burns, only in another place. The two ways differ in other things. The tubes need steel that can bear the heat. The fire inside needs oxygen, and somebody has to take it out of the air first. In return all the carbon dioxide leaves in *one* pipe, and no part of it goes up a chimney. We come back to this in Section 3.5.
 
 The ratio changes as well. Tubes give a gas with a ratio of 3 and more. With oxygen and steam it is about 2.5, and with oxygen and carbon dioxide about 1 [@wikipediasteamreforming2026]. Look at the ruler in @fig:rfm-ratio-ruler: that is closer to methanol and to the long chains.
 

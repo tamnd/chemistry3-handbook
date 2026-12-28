@@ -16,26 +16,26 @@ One carbon atom gives two molecules of hydrogen there, and not four. So for the 
 
 Why does anybody take coal? Because it is there. In 2021 about seven tenths of the hydrogen from plants built for it came from gas and most of the rest from coal, and nearly all of that in China [@wikipediahydrogeneconomy2026].
 
-Besides that there is hydrogen that nobody wanted to make. A coke oven gives a gas that is three fifths hydrogen [@wikipediahydrogenproduction2026]. The cell of Chapter 9 makes hydrogen beside its chlorine, and the furnace of Chapter 9 makes it beside its ethene. About a sixth of all hydrogen comes in this way [@wikipediahydrogeneconomy2026]. If it is burned, somebody burns a raw material.
+Besides that there is hydrogen that nobody wanted to make. A coke oven gives a gas that is three fifths hydrogen [@wikipediahydrogenproduction2026]. The cell of Chapter 7 makes hydrogen beside its chlorine, and the furnace of Chapter 9 makes it beside its ethene. About a sixth of all hydrogen comes in this way [@wikipediahydrogeneconomy2026]. If it is burned, somebody burns a raw material.
 
 ## Water and electricity {#sec:rfm-water}
 
 The fourth line has no carbon at all. An electric current takes water apart into hydrogen and oxygen. How the cell does this is the subject of volume P7. Here we ask only about the bill.
 
-One tonne of hydrogen by this way takes about 50 MWh of electricity [@schueth2026]. That is 180 GJ, half as much again as the 120 GJ which the hydrogen gives back when it burns. A household that uses 3.5 MWh in a year would live on it for fourteen years.
+One tonne of hydrogen by this way takes about 50 MWh of electricity [@schueth2026]. That is 180 GJ, half as much again as the 120 GJ which the hydrogen gives back when it burns. Suppose a household uses 3.5 MWh in a year. It could live on this one tonne for fourteen years.
 
 So the equation has no carbon, and the question moves: *which power plant ran for it?*
 
 ::: example ex:rfm-which-current (Electricity from where?)
 *The question.* From which value on is hydrogen from water better for the air than hydrogen from gas?
 
-*The gas.* A good real plant gives about 9.3 t of carbon dioxide for one tonne. That is the upper end of the range of the encyclopedia, and so it is kind to the current.
+*The gas.* We take 9.3 t of carbon dioxide for one tonne. That is the worst plant in the range of the encyclopedia [@wikipediahydrogenproduction2026], so our answer is kind to the electricity.
 
 *The electricity.* 50 MWh are 50 000 kWh. If each kWh stands for $g$ kilograms of carbon dioxide, there are $50\,000\,g$ kg.
 
 *Equal.* $50\,000\,g = 9300$, so $g = 0.19$ kg for a kWh.
 
-*Compare.* A power plant that burns gas gives roughly twice this, and one that burns coal four to five times. Wind, sun, water and nuclear power give far less.
+*Compare.* One mole of methane gives 802.3 kJ and 44.01 g of carbon dioxide. That is 0.20 kg for a kWh of *heat*. Suppose the power plant turns half of the heat into electricity. Then it is 0.39 kg for a kWh, twice too much. With coal, counted as carbon with 393.5 kJ, and two fifths of the heat, it is 1.0 kg, five times too much. Wind, sun and running water burn nothing.
 
 *Look back.* With current from a gas plant one would burn methane to make electricity and then use it to make hydrogen, and hydrogen could have been made from that methane at once. That way is the longer one. *Water and electricity pay when the electricity has no smoke.*
 :::
@@ -52,7 +52,7 @@ Four names, and one question for each.
 
 Hydrogen has no colour, and a molecule of it does not know its origin. The names say where it came from (@fig:rfm-names-of-colours). They are names of trade, and different people draw the borders at different places. So read behind them. *How many tonnes of carbon dioxide for one tonne of hydrogen, counted from where to where?* If somebody can answer this, you need no colour any more.
 
-With blue hydrogen there are two questions. One is how much is caught. The other one looks backwards: methane itself warms the air, far more strongly than carbon dioxide, and what leaks on the way from the well never reaches the plant and stands in no bill of the plant.
+With blue hydrogen there are two questions. One is how much is caught. The other one looks backwards: methane itself warms the air, molecule for molecule about 30 times as much as carbon dioxide (@sec:ghg-others), and what leaks on the way from the well never reaches the plant and stands in no bill of the plant.
 
 And one sentence for every colour: hydrogen that leaks makes an explosive mixture with air, it has no smell, and its flame is hard to see [@wikipediahydrogensafety2026]. So a plant with hydrogen belongs in the hands of people who learned it, and there is no experiment with hydrogen in this chapter.
 
