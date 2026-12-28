@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure m3-08-opening-four-rivals from figs/M3/m3-08-atoms.py, function opening; fig:dom-opening-four-rivals -->
-<metadata id="m3-figure">{"name": "m3-08-opening-four-rivals", "source": "figs/M3/m3-08-atoms.py", "function": "opening", "labels": ["fig:dom-opening-four-rivals"], "sha256": "3f240fd0257e74da6bf02ebef0b7a2304d9a2a6b737adf0fb8f1581d516b771f", "kind": "drawing", "alt": "Four cubes stand in a row: iron with 2.15 tesla, a ferrite with 0.47, samarium cobalt with 1.07 and neodymium iron boron with 1.61. Beside them stands a small speaker, cut in the middle, and the place of its magnet is empty, with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-opening-four-rivals", "source": "figs/M3/m3-08-atoms.py", "function": "opening", "labels": ["fig:dom-opening-four-rivals"], "sha256": "47f44137840e180a32dc35c682811250bac10c075b0e61d8fb75048bd97d7104", "kind": "drawing", "alt": "Four cubes stand in a row: iron with 2.15 tesla, a ferrite with 0.47, samarium cobalt with 1.07 and neodymium iron boron with 1.61. Beside them stands a small speaker, cut in the middle, and the place of its magnet is empty, with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

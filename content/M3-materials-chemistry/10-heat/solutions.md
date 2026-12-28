@@ -117,7 +117,7 @@ About 77 °C.
 ::: solution exr:xpn-rod-with-gap
 1. The rod wants to grow by $\alpha_\mathrm{L}L\Delta T$. The first part $g$ of it is free.
 2. The rest is pushed back. As a strain it is $(\alpha_\mathrm{L}L\Delta T - g)/L = \alpha_\mathrm{L}\Delta T - g/L$. Times $E$ it is the stress.
-3. The growth of the long rod is 0.94 mm, more than the gap. The stress is $200\,000 \times (4.68 - 2.50) \times 10^{-4} = \qty{44}{MPa}$.
+3. The growth of the long rod is 0.94 mm, more than the gap. The stress is $200{,}000 \times (4.68 - 2.50) \times 10^{-4} = \qty{44}{MPa}$.
 4. The short rod grows by 0.23 mm. The gap stays open, and there is no stress.
 5. The same gap helps a short rod more. So long things need wide gaps or many of them.
 :::

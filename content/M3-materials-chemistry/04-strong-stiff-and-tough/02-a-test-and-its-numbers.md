@@ -46,7 +46,7 @@ The **tensile strength** $\sigma_\mathrm{m}$ is the largest stress of the test, 
 
 For our bar it is 486 MPa. After the top the curve falls, although the machine still pulls the bar longer. Does the steel get weaker?
 
-It does not. Look at how we compute the stress: we go on dividing by 43.2 mm², the area before the test. But the neck is thinner. After the test the class measured 29.7 mm² there. The last force was 15,600 N, so the steel in the neck held $15\,600/29.7 = \qty{525}{MPa}$ in its last moment. That is *more* than at the top. The metal got stronger to the end, and the bar got weaker because there was less and less of it.
+It does not. Look at how we compute the stress: we go on dividing by 43.2 mm², the area before the test. But the neck is thinner. After the test the class measured 29.7 mm² there. The last force was 15,600 N, so the steel in the neck held $15{,}600/29.7 = \qty{525}{MPa}$ in its last moment. That is *more* than at the top. The metal got stronger to the end, and the bar got weaker because there was less and less of it.
 
 This is also the reason for the neck. As long as the metal gains strength faster than the bar loses area, each weak place is healed: it stretches a little, becomes stronger, and hands the stretch to its neighbours. At the top the two are equal. After it the thinnest place loses more than it gains, and all the rest is left to it.
 
@@ -74,7 +74,7 @@ The slope at the start of the eleven curves, each one read three times over anot
 
 @fig:tou-wandering-modulus is an uncomfortable picture. The first bar of steel 4130 gives 199, 247 or 327 GPa. It depends on the piece of the curve that you trust. Its twin gives 138 to 164 GPa. All steels have a modulus near 200 GPa, so none of these bars can be right by more than luck. Only aluminium behaves.
 
-Nobody made a careless mistake here. The trouble is the size of what has to be measured. Do the sum. At 200 MPa a steel bar has the strain $200/200\,000 = 0.001$. On 50 mm that is 50 µm, less than the thickness of a hair. The gauge on the second bar read 66 µm and the one on the first 44 µm. An error of 16 µm is nothing for a hand and everything for a modulus.
+Nobody made a careless mistake here. The trouble is the size of what has to be measured. Do the sum. At 200 MPa a steel bar has the strain $200/200{,}000 = 0.001$. On 50 mm that is 50 µm, less than the thickness of a hair. The gauge on the second bar read 66 µm and the one on the first 44 µm. An error of 16 µm is nothing for a hand and everything for a modulus.
 
 Where can such an error come from?
 

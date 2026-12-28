@@ -47,7 +47,7 @@ Eight is a floor, and no mean of these plants reaches it. The leaf pays about on
 
 *Compute.* $8/9.43 = 0.85$. So 85 of 100 absorbed photons end where they should.
 
-*Look back.* There is a second way to see this, and it uses no oxygen at all. In a rested leaf the glow tells what the centres of photosystem II do. The mean of the same plants was 0.832 ± 0.004 [@bjorkman1987]: 83 of 100 photons that arrive there move an electron. Two methods, one with a chamber of gas and one with a lamp and a detector, give nearly the same share.
+*Look back.* There is a second way to see this, and it uses no oxygen at all. In a rested leaf the glow tells what the centres of photosystem II do. In the same work the mean of 44 kinds of plants was 0.832 ± 0.004 [@bjorkman1987]: 83 of 100 photons that arrive there move an electron. Two methods, one with a chamber of gas and one with a lamp and a detector, give nearly the same share.
 :::
 
 ## Two bills for one leaf {#sec:gma-two-bills}

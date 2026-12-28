@@ -18,10 +18,10 @@ for _n, _title in TITLES.items():        # the names are those of the chapters
     assert re.search(rf'^title: "?{re.escape(_title)}"?$', _text, re.MULTILINE), _title
 
 # docs/plan/volumes/P8.md, Section 3: what a chapter uses, and the ways through the volume.
-USES = {2: (1,), 3: (2,), 4: (3,), 6: (5,), 7: (2, 6), 8: (4,), 9: (8,), 10: (1,), 11: (10,), 12: (2, 8, 11), 13: (3, 10, 12)}
-PATHS = [("all", set(range(1, 14))), ("powders", {1, 2, 5, 6, 7, 13}), ("creams", {1, 2, 3, 4, 8, 9, 10, 11, 12, 13})]
-PARTLY = {("powders", 1), ("powders", 2), ("powders", 13), ("creams", 3), ("creams", 4), ("creams", 13)}
-SKIPS = {("powders", 13, 3), ("powders", 13, 10), ("powders", 13, 12)}   # only the first half of the milestone, which needs Chapter 6
+USES = {2: (1,), 3: (2,), 4: (3,), 6: (5,), 7: (2, 3, 6), 8: (4,), 9: (8,), 10: (1,), 11: (10,), 12: (2, 4, 8, 11), 13: (3, 10, 12)}
+PATHS = [("all", set(range(1, 14))), ("powders", {1, 2, 3, 5, 6, 7, 13}), ("creams", {1, 2, 3, 4, 8, 9, 10, 11, 12, 13})]
+PARTLY = {("powders", 1), ("powders", 2), ("powders", 3), ("powders", 13), ("creams", 3), ("creams", 4), ("creams", 13)}
+SKIPS = {("powders", 13, 10), ("powders", 13, 12)}   # only the first half of the milestone, which needs Chapter 6
 for _name, _path in PATHS:
     for _n in _path:
         for _u in USES.get(_n, ()):

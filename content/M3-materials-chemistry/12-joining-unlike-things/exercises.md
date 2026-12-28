@@ -128,7 +128,7 @@ A pile that is bent, loose on the left and joined on the right. Look at the free
 In Chapter 5 you chose a solid for a light, stiff pole. Now the *share of threads* is a free size as well.
 
 1. Write the density $\rho(V)$ and the modulus $E(V)$ along the threads, for carbon threads with 257 GPa and 1.75 g/cm³ in a resin with 3.0 GPa and 1.28 g/cm³.
-2. Put both into the index $M_2 = \sqrt{E}/\rho$ (@eq:idx-m2). Compute it for $V = 0$, 0.6, 0.7 and 1.
+2. Put both into the index $M_2 = \sqrt{E}/\rho$ @eq:idx-m2. Compute it for $V = 0$, 0.6, 0.7 and 1.
 3. From which share on is the pole better than one of aluminium alloy, with $M_2 = 3.05$? Try a few values.
 4. The index still grows at $V = 1$. Why does nobody build a pole of threads with no resin at all? Give two reasons from this chapter.
 :::

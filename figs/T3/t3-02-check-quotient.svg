@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t3-02-check-quotient from figs/T3/t3-02-check-quotient.py, function views; fig:hzx-check-quotient -->
-<metadata id="m3-figure">{"name": "t3-02-check-quotient", "source": "figs/T3/t3-02-check-quotient.py", "function": "views", "labels": ["fig:hzx-check-quotient"], "sha256": "9d3aa17fb6192f72fc27b500d07eb64eedfd688a5802efefd2abe2919b2fb3e6", "kind": "graph", "alt": "Three small graphs over eight hours, each with a broken line for the limit. In room P the value stays at a third of the limit. In room Q it is low all day and jumps to twice the limit for half an hour after the fifth hour. In room R it climbs slowly to nine tenths of the limit."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-check-quotient", "source": "figs/T3/t3-02-check-quotient.py", "function": "views", "labels": ["fig:hzx-check-quotient"], "sha256": "5a67e18af95f6632a9cdcee23cc262e78bb4f8d457b5d53bfe3d541a6583ec16", "kind": "graph", "alt": "Three small graphs over eight hours, each with a broken line for the limit. In room P the value stays at a third of the limit. In room Q it is low all day and jumps to twice the limit for half an hour after the fifth hour. In room R it climbs slowly to nine tenths of the limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

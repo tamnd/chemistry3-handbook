@@ -4,7 +4,7 @@ title: Problems
 
 One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. Nobody needs an instrument, a powder or an oven for them. All curves and cards were made for this book, and where we took a measured number, the source stands beside it.
 
-What you need again and again: copper rays of 154.06 pm, $\lambda = 1226.4\ \mathrm{pm}/\sqrt{U(1 + U/1\,022\,000)}$ with $U$ in volts, $E_\mathrm{ph} \approx \qty{10.2}{eV}\,(Z-1)^2$, and the density of alumina, 3.99 g/cm³.
+What you need again and again: copper rays of 154.06 pm, $\lambda = 1226.4\ \mathrm{pm}/\sqrt{U(1 + U/1{,}022{,}000)}$ with $U$ in volts, $E_\mathrm{ph} \approx \qty{10.2}{eV}\,(Z-1)^2$, and the density of alumina, 3.99 g/cm³.
 
 ## First steps
 

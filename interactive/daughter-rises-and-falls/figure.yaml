@@ -1,0 +1,60 @@
+# P10, chapter 3. 1000 mothers with the half-life T1, no daughter at the start, daughters with T2, and a stable nuclide after them (the equation of Bateman
+# for one daughter). Chosen numbers, no real nuclide. At the top as many daughters come as go: N1/T1 = N2/T2. The checks come from this balance with 40 digits.
+# By hand for 6 h and 3 h: the top is at 6 h with 500 mothers and 250 daughters. For two equal half-lives the top is at T/ln 2 with 1000/e = 368 of each.
+inputs:
+  - key: mother
+    label: {en: "Half-life of the mother in hours", vi: "Chu kì bán rã của hạt nhân mẹ, tính bằng giờ"}
+    min: 1
+    max: 24
+    step: 1
+    start: 6
+  - key: daughter
+    label: {en: "Half-life of the daughter in hours", vi: "Chu kì bán rã của hạt nhân con, tính bằng giờ"}
+    min: 1
+    max: 24
+    step: 1
+    start: 3
+readout:
+  - key: top
+    label: {en: "Most daughters after", vi: "Hạt nhân con nhiều nhất sau"}
+    unit: "h"
+    digits: 1
+  - key: high
+    label: {en: "Daughters at that time", vi: "Số hạt nhân con lúc đó"}
+  - key: left
+    label: {en: "Mothers at that time", vi: "Số hạt nhân mẹ lúc đó"}
+say:
+  mother-slower:
+    en: "The mother is the slower one. In the end the daughter falls with the half-life of the mother."
+    vi: "Hạt nhân mẹ phân rã chậm hơn. Về sau, số hạt nhân con giảm theo chu kì bán rã của mẹ."
+  daughter-slower:
+    en: "The daughter is the slower one. The mother is soon gone, and the daughter falls by her own clock."
+    vi: "Hạt nhân con phân rã chậm hơn. Mẹ hết sớm, và số hạt nhân con giảm theo chiếc đồng hồ của chính nó."
+  same:
+    en: "Both half-lives are equal. At the top there are as many daughters as mothers, 37 percent of the first thousand."
+    vi: "Hai chu kì bán rã bằng nhau. Ở đỉnh, số hạt nhân con bằng số hạt nhân mẹ, 37 phần trăm của một nghìn ban đầu."
+checks:
+  - in: {mother: 6, daughter: 3}
+    out: {top: 6.000000000000, high: 250.000000000000, left: 500.000000000000, say: mother-slower}
+  - in: {mother: 24, daughter: 3}
+    out: {top: 10.285714285714, high: 92.874643071059, left: 742.997144568474, say: mother-slower}
+  - in: {mother: 24, daughter: 1}
+    out: {top: 4.784308696405, high: 36.289382128665, left: 870.945171087965, say: mother-slower}
+  - in: {mother: 3, daughter: 24}
+    out: {top: 10.285714285714, high: 742.997144568474, left: 92.874643071059, say: daughter-slower}
+  - in: {mother: 1, daughter: 24}
+    out: {top: 4.784308696405, high: 870.945171087965, left: 36.289382128665, say: daughter-slower}
+  - in: {mother: 3, daughter: 6}
+    out: {top: 6.000000000000, high: 500.000000000000, left: 250.000000000000, say: daughter-slower}
+  - in: {mother: 6, daughter: 6}
+    out: {top: 8.656170245334, high: 367.879441171442, left: 367.879441171442, say: same}
+  - in: {mother: 24, daughter: 24}
+    out: {top: 34.624680981335, high: 367.879441171442, left: 367.879441171442, say: same}
+  - in: {mother: 1, daughter: 1}
+    out: {top: 1.442695040889, high: 367.879441171442, left: 367.879441171442, say: same}
+  - in: {mother: 12, daughter: 11}
+    out: {top: 16.570076435069, high: 351.995628014137, left: 383.995230560877, say: mother-slower}
+  - in: {mother: 23, daughter: 24}
+    out: {top: 33.893100654607, high: 375.735014906632, left: 360.079389285522, say: daughter-slower}
+  - in: {mother: 1, daughter: 2}
+    out: {top: 2.000000000000, high: 500.000000000000, left: 250.000000000000, say: daughter-slower}

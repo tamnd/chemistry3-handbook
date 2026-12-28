@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure m3-08-check-size-of-a-magnet from figs/M3/m3-08-energy.py, function size; fig:dom-check-size-of-a-magnet -->
-<metadata id="m3-figure">{"name": "m3-08-check-size-of-a-magnet", "source": "figs/M3/m3-08-energy.py", "function": "size", "labels": ["fig:dom-check-size-of-a-magnet"], "sha256": "4da1d3162ac71b8f817d6bfb4df6a13739a7b43f10f93b0e6a3c20aafc71b4e0", "kind": "drawing", "alt": "Left a block of a magnet with 280 kilojoule for each cubic metre, 1 centimetre long. Right a block of another magnet with 35 kilojoule for each cubic metre and the same cross section. Its length is not given: its end is open and has a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-check-size-of-a-magnet", "source": "figs/M3/m3-08-energy.py", "function": "size", "labels": ["fig:dom-check-size-of-a-magnet"], "sha256": "96f701b1f77078b089347a0d298c9e09ed0ade2776d8724b85685d5353599554", "kind": "drawing", "alt": "Left a block of a magnet with 280 kilojoule for each cubic metre, 1 centimetre long. Right a block of another magnet with 35 kilojoule for each cubic metre and the same cross section. Its length is not given: its end is open and has a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

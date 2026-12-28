@@ -1,0 +1,15 @@
+key: parklines2025
+type: article
+title: "Unraveling the relative impact of material and optical stochastic effects on EUV LWR"
+authors: [Ji Young Park, Yongbeom Seo, Dong-Hun Shin, Hyunwoo Chae, Yunsu Jang, Won-Joon Son, Seungmin Lee, Heeyoung Go, ChangMin Park, Dae Sin Kim, Myung Mo Sung, Chawon Koh]
+journal: "Scientific Reports"
+year: 2025
+volume: "15"
+issue: "1"
+pages: "43476"
+doi: 10.1038/s41598-025-29021-2
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. A computer model of lines 36 nm apart, written by light of 13.5 nm, for four doses. The numbers are computed by the authors, not measured on a chip."
+uses:
+  P9/13: "How rough a line becomes when the dose is halved."

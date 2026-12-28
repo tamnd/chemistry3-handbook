@@ -38,7 +38,7 @@ And Complex II? From succinate (+0.03 V) to Q (+0.07 V) the fall is only 0.04 V.
 The invented person of Chapter 1 uses 21.7 mol of $\ce{O2}$ in a day. How large is the current of electrons to it, and what power comes with 1.14 V?
 
 *Solution.* Each $\ce{O2}$ takes four electrons, and a mole of electrons has the charge $F$ = 96,485 C. A day has 86,400 s.
-$$ I = \frac{21.7 \times 4 \times 96{,}485}{86{,}400} = 97\ \mathrm{A}, \qquad P = 97\ \mathrm{A} \times 1.14\ \mathrm{V} = 110\ \mathrm{W} . $$
+$$ I = \frac{\qty{21.7}{} \times 4 \times 96{,}485}{86{,}400} = 97\ \mathrm{A}, \qquad P = 97\ \mathrm{A} \times \qty{1.14}{}\ \mathrm{V} = 110\ \mathrm{W} . $$
 
 *Check.* From the food, Chapter 1 found 116 W for the same person. The two numbers were made in different ways, one with a table of foods and one with a voltage. They differ by 5 percent. The 116 W count heat. The 110 W count Gibbs energy, and only on the part of the way behind NADH. We also said that all electrons come over NADH, and some enter at Q.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m3-12-problem-ski from figs/M3/m3-12-problem-ski.py, function ski; fig:ply-problem-ski -->
-<metadata id="m3-figure">{"name": "m3-12-problem-ski", "source": "figs/M3/m3-12-problem-ski.py", "function": "ski", "labels": ["fig:ply-problem-ski"], "sha256": "0b2c1356b2d9e6c8c563a92e0e39bc1f030bf3f468b98ec829214f6a096f70ee", "kind": "drawing", "alt": "A cut through a ski, wide and flat. A thin stiff layer lies on the top and another one below. Between them is a thick core of light wood. A small square edge of steel sits in each lower corner, and a smooth sole lies between the two edges."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-problem-ski", "source": "figs/M3/m3-12-problem-ski.py", "function": "ski", "labels": ["fig:ply-problem-ski"], "sha256": "0e1ba7f76b62dac49ba7a672e33214785112bd61162df6842e30c5acfcb7f34b", "kind": "drawing", "alt": "A cut through a ski, wide and flat. A thin stiff layer lies on the top and another one below. Between them is a thick core of light wood. A small square edge of steel sits in each lower corner, and a smooth sole lies between the two edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
