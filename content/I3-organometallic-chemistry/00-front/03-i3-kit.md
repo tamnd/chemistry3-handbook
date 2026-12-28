@@ -31,7 +31,7 @@ Thirteen chapters have a lab with things on the table. Chapter 7 has only a tabl
 - **The beads** are whole ones of glass or plastic, 5 to 8 mm wide. Never magnetic balls, beads that swell in water, beads that glow, or shot of a metal.
 - **The die** is at least 12 mm wide, with no magnet and no battery in it.
 - **The clips** are plain ones of wire. No magnets of any kind.
-- **The mirror** is flat and does not break, with tape on all its edges. No mirror of glass takes its place.
+- **The mirror** is flat and of plastic, with tape on all its edges. No mirror of glass takes its place.
 - **The clay** was bought for modelling. It is no food.
 - **The safety glasses** close at the sides. Glasses for reading are no replacement.
 
