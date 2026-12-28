@@ -1,0 +1,1 @@
+- Fixed: Five wordings in the Vietnamese texts of Q1 Chapter 14 and the kit page of Q1.
