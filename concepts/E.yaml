@@ -586,7 +586,7 @@
   term:
     en: Maillard reaction
     vi: phản ứng Maillard
-  home: E3/05-browning
+  home: E3/05-browning/01-two-dull-powders
   prerequisites: [imine]
 - id: amadori-product
   term:
@@ -594,7 +594,7 @@
     vi: sản phẩm Amadori
   forms:
     en: [Amadori products]
-  home: E3/05-browning
+  home: E3/05-browning/02-from-imine-to-amadori
   prerequisites: [maillard-reaction]
 - id: caramelization
   term:
@@ -602,7 +602,7 @@
     vi: sự caramel hoá
   forms:
     en: [caramelisation]
-  home: E3/05-browning
+  home: E3/05-browning/05-caramel
 - id: enzymatic-browning
   term:
     en: enzymatic browning

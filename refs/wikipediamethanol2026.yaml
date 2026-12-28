@@ -1,0 +1,11 @@
+key: wikipediamethanol2026
+type: web
+title: "Methanol"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Methanol
+accessed: 2026-12-28
+open: true
+note: "Read in parts: history, production, uses and safety. The process of 1923 worked at 300 to 400 °C and 250 to 350 atm with zinc and chromium oxide, the one of 1966 at 250 °C and 50 to 100 atm with copper."
+uses:
+  T4/12: "The processes of 1923 and 1966, fuels from methanol, and what the body makes of it."

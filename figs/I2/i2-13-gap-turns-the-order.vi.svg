@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure i2-13-gap-turns-the-order from figs/I2/i2-13-oil.py, function order; fig:wrk-gap-decides -->
-<metadata id="m3-figure">{"name": "i2-13-gap-turns-the-order", "source": "figs/I2/i2-13-oil.py", "function": "order", "labels": ["fig:wrk-gap-decides"], "sha256": "9c9d634c8d04b561386cd7b8c9ef705d1628d0b321424ae0391c86da7d7e73b3", "kind": "graph", "sidecar": "039e06475be8b4f04a07213e7b9744b3d0fa07dc49478d185106efd50eb0b825", "alt": "A line of gaps from 11,000 to 16,000 per centimetre with three marks for copper: B 11,600, water 12,400, C 15,200. From water an arrow goes to the left with the word loses, another to the right with the word gains."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-gap-turns-the-order", "source": "figs/I2/i2-13-oil.py", "function": "order", "labels": ["fig:wrk-gap-decides"], "sha256": "9c9d634c8d04b561386cd7b8c9ef705d1628d0b321424ae0391c86da7d7e73b3", "kind": "graph", "sidecar": "fe1c23a171e727db064f8b7eb9f5fce00abb5564b48643a9b45267bc87408523", "alt": "A line of gaps from 11,000 to 16,000 per centimetre with three marks for copper: B 11,600, water 12,400, C 15,200. From water an arrow goes to the left with the word loses, another to the right with the word gains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

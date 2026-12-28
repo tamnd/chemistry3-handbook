@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Chúng tôi đã tìm các nghiên cứu về việc người học tin gì về *lịch sử* của bảng tuần hoàn, và không tìm thấy nghiên cứu nào. Vì vậy những ý nghĩ dưới đây là những ý mà chúng tôi *chờ đợi* sẽ gặp. Chúng tôi đã gặp chúng trong phim, trong sách giáo khoa và trong chính mình.
+Chúng tôi đã tìm các nghiên cứu về việc người học tin gì về *lịch sử* của bảng tuần hoàn, và không tìm thấy nghiên cứu nào. Vì vậy những ý nghĩ dưới đây là những ý mà chúng tôi *nghĩ sẽ* gặp. Chúng tôi đã gặp chúng trong phim, trong sách giáo khoa và trong chính mình.
 
 ::: misconception mis:crd-dream (Cái bảng đến trong một giấc mơ)
 "Mendeleev ngủ gục trên các lá bài, và trong mơ ông thấy cái bảng hoàn chỉnh." Nếu đúng thế thì cái bảng trong giấc mơ có gì sai không?

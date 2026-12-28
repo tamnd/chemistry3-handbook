@@ -33,7 +33,7 @@ Chỉ có K. Cứ 10 phút trôi qua thì chỗ còn lại giảm một nửa. C
 :::
 
 ::: answer chk:exg-which-way
-P theo cách một ra trước: đường của nó nằm ngang. Q theo cách một vào trước: đường của nó bắt đầu từ số không rồi đi lên. Ở R, hai cách chạy song song. Phần không cần phối tử mới là độ cao ở chỗ bắt đầu, còn phần kia tăng theo nồng độ.
+P theo cách một ra trước: đường của nó nằm ngang. Q theo cách một vào trước: đường của nó bắt đầu từ số 0 rồi đi lên. Ở R, hai cách chạy song song. Phần không cần phối tử mới là độ cao ở chỗ bắt đầu, còn phần kia tăng theo nồng độ.
 :::
 
 ## Những bước đầu tiên
@@ -129,7 +129,7 @@ Dành cho @exr:exg-two-bottles. Vẫn các đường cong ấy, trong thời gia
 :::
 
 ::: solution exr:exg-low-spin-loss
-1. Các electron xếp vào −4,57, −4,57 và −0,86.
+1. Các electron xếp vào −4,57; −4,57 và −0,86.
 
 | | Với sáu | Với năm | Phần thiệt, $\Delta/10$ |
 | --- | --- | --- | --- |

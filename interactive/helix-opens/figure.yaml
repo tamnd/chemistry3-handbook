@@ -1,0 +1,61 @@
+# B3, chapter 14. n letters of the DNA have changed their partner, counted from the fixed letters GG. A wrong letter sits at the place wrong, and 0 means that all letters fit.
+# The figure shows the order of the steps and no speeds. That a wrong letter near GG weighs more is measured (Hsu 2013, Sternberg 2014); the change of the words at ten letters is
+# ours, for in the measurements the effect falls little by little.
+inputs:
+  - key: n
+    label: {en: "Letters that have changed their partner", vi: "Số chữ đã đổi bạn cặp"}
+    min: 0
+    max: 20
+    step: 1
+    start: 9
+  - key: wrong
+    label: {en: "Wrong letter at this place from GG, 0 for none", vi: "Chữ sai ở vị trí này tính từ GG, 0 là không có"}
+    min: 0
+    max: 20
+    step: 1
+    start: 0
+readout:
+  - key: good
+    label: {en: "Good pairs with the RNA", vi: "Số cặp đúng với RNA"}
+    digits: 0
+  - key: wrong
+    label: {en: "Wrong pairs", vi: "Số cặp sai"}
+    digits: 0
+  - key: still
+    label: {en: "Letters still to come", vi: "Số chữ còn lại"}
+    digits: 0
+say:
+  shut:
+    en: "The helix is shut. The protein feels GG and loosens the pairs beside it."
+    vi: "Chuỗi xoắn còn khép. Protein chạm thấy GG và nới lỏng các cặp bên cạnh."
+  first:
+    en: "The first steps are the dear ones. The RNA has little to hold on to, and the helix often shuts again."
+    vi: "Những bước đầu là khó nhất. RNA chưa có gì nhiều để bám, và chuỗi xoắn thường khép lại."
+  run:
+    en: "One pair of DNA opens, one pair with RNA closes. Each step costs little, and the way back gets longer."
+    vi: "Một cặp DNA mở ra, một cặp với RNA khép lại. Mỗi bước tốn rất ít, và đường quay lại dài thêm."
+  near:
+    en: "A wrong letter near GG. Few good pairs hold the RNA there, and most often the strand goes back to its old partner."
+    vi: "Một chữ sai ở gần GG. Ở đó ít cặp đúng giữ RNA, và thường thì mạch quay về với bạn cũ."
+  far:
+    en: "A wrong letter far from GG. Many good pairs hold already, and the opening can often go on."
+    vi: "Một chữ sai ở xa GG. Đã có nhiều cặp đúng giữ rồi, và chuỗi xoắn thường mở tiếp được."
+  all:
+    en: "All twenty letters fit. Only now does the protein cut, once in each strand."
+    vi: "Cả hai mươi chữ đều khớp. Chỉ lúc này protein mới cắt, mỗi mạch một lần."
+# Counted by hand.
+checks:
+  - in: {n: 9, wrong: 0}
+    out: {good: 9.0, wrong: 0.0, still: 11.0, say: run}
+  - in: {n: 0, wrong: 5}
+    out: {good: 0.0, wrong: 0.0, still: 20.0, say: shut}
+  - in: {n: 2, wrong: 0}
+    out: {good: 2.0, wrong: 0.0, still: 18.0, say: first}
+  - in: {n: 20, wrong: 0}
+    out: {good: 20.0, wrong: 0.0, still: 0.0, say: all}
+  - in: {n: 6, wrong: 3}
+    out: {good: 5.0, wrong: 1.0, still: 14.0, say: near}
+  - in: {n: 19, wrong: 18}
+    out: {good: 18.0, wrong: 1.0, still: 1.0, say: far}
+  - in: {n: 4, wrong: 12}
+    out: {good: 4.0, wrong: 0.0, still: 16.0, say: run}

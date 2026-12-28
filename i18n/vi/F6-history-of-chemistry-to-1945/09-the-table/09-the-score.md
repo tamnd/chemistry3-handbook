@@ -65,7 +65,7 @@ Các trọng lượng ngày nay lấy từ [@ciaaw2026]. Một nguyên tố khô
 
 **Quy tắc A.** Trong mười lời dự báo trơ trọi có bảy lần trúng: 140, 146, 170, 175, 190, 212 và 220. Trong mười lần tung có chín lần trúng. Chỉ 235 trượt. *Xúc xắc đã thắng Mendeleev.*
 
-Bạn có chờ đợi điều này không? Từ 100 đến 235, cứ khoảng ba số nguyên thì có một số là trọng lượng của một nguyên tố nào đó, khi đã làm tròn. Những số lệch không quá 1 phần trăm so với một nguyên tố chiếm 80 phần trăm cả đoạn, và những số lệch không quá 3 phần trăm thì chiếm hết. Với quy tắc A, bạn đo xem các nguyên tố đứng sát nhau đến đâu, và không đo được gì về người đã dự báo.
+Bạn có nghĩ đến điều này không? Từ 100 đến 235, cứ khoảng ba số nguyên thì có một số là trọng lượng của một nguyên tố nào đó, khi đã làm tròn. Những số lệch không quá 1 phần trăm so với một nguyên tố chiếm 80 phần trăm cả đoạn, và những số lệch không quá 3 phần trăm thì chiếm hết. Với quy tắc A, bạn đo xem các nguyên tố đứng sát nhau đến đâu, và không đo được gì về người đã dự báo.
 
 **Quy tắc B.** Ba lời dự báo có mô tả là ba lần trúng. Trong mười lời trơ trọi có bốn lần: 190 với +2,0 phần trăm, 212 với +1,4, 220 với −1,3 và 235 với +1,7. Technetium cũng được thêm vào nếu bạn cho nó vào. Trong mười lần tung có một lần: 221 với actinium, −2,6 phần trăm. Chúng tôi cũng đã tính xem với quy tắc này, trung bình xúc xắc được bao nhiêu. Đó là khoảng một lần trúng trong mười lần tung. Vậy với một quy tắc có đòi hỏi, ông vượt xa xúc xắc.
 

@@ -30,7 +30,7 @@ Trang LibreTexts về năng lượng bền hoá bởi trường tinh thể có m
 
 ## Hãy trò chuyện
 
-1. Chúng ta kẻ đường qua ba điểm mà lí thuyết không chờ đợi bướu nào, rồi lại thấy lí thuyết khớp. Đó có phải là đi vòng tròn không? Cái gì cứu được nó, nếu có?
+1. Chúng ta kẻ đường qua ba điểm mà lí thuyết không dự đoán bướu nào, rồi lại thấy lí thuyết khớp. Đó có phải là đi vòng tròn không? Cái gì cứu được nó, nếu có?
 2. Một quy tắc sai "trong chừng một nửa số trường hợp". Nó có nên nằm trong sách cho người học không?
 3. Nhiều sách có hình vẽ đồng(II) với sáu phân tử nước. Một bài báo năm 2018 nói nên bỏ nó. Khi nào thì một cuốn sách nên đổi một hình vẽ?
 

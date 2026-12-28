@@ -7,3 +7,5 @@ url: https://www.hse.gov.uk/coshh/basics/carbondioxide.htm
 accessed: 2026-12-23
 open: true
 note: "The page has no date. Carbon dioxide has no colour and no smell. It is heavier than air, and people have died of it when it came into tanks, sumps and cellars at a high concentration and pushed the oxygen out."
+uses:
+  T3/04: "Carbon dioxide has no colour and no smell, and people have died of it in cellars and tanks."

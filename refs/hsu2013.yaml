@@ -1,0 +1,14 @@
+key: hsu2013
+type: article
+authors: ["Patrick D Hsu", "David A Scott", "Joshua A Weinstein", "F Ann Ran", "Silvana Konermann", "Vineeta Agarwala", "Yinqing Li", "Eli J Fine", "Xuebing Wu", "Ophir Shalem", "Thomas J Cradick", "Luciano A Marraffini", "Gang Bao", "Feng Zhang"]
+title: "DNA targeting specificity of RNA-guided Cas9 nucleases"
+journal: "Nature Biotechnology"
+volume: "31"
+issue: "9"
+year: 2013
+pages: "827-832"
+doi: 10.1038/nbt.2647
+open: false
+note: "Only the summary was read, not the article."
+uses:
+  B3/14: "Wrong letters are borne in some places better than in others."

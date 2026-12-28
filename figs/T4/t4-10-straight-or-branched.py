@@ -23,7 +23,7 @@ def views(c):
     c.circle(at["n"], 0.36, n=40, color=NEW, width=1.0, fill=tint(NEW, 0.88), layer=1)
     words(c, 9.8, 6.35, "butanal: straight", colour=GOOD)
     at = molecule(c, 9.6, 1.75, {"2": ("CH", 0, -0.2), "1": ("CH3", -1.1, -0.75), "3": ("CH3", 1.1, -0.75), "n": ("CH", 0, 0.95), "o": ("O", 1.0, 1.35)},
-                  [("2", "1", 1), ("2", "3", 1), ("2", "n", 1), ("n", "o", 2)], ink={"n": NEW, "o": NEW}, s=1.0, gap=0.3)
+                  [("2", "1", 1), ("2", "3", 1), ("2", "n", 1), ("n", "o", 2)], ink={"n": NEW, "o": NEW}, s=1.0, gap=0.36)
     c.circle(at["n"], 0.36, n=40, color=NEW, width=1.0, fill=tint(NEW, 0.88), layer=1)
     words(c, 9.6, 0.4, "2-methylpropanal: branched", colour=GOOD)
     words(c, 9.1, 2.7, "the new carbon", pos="left", colour=NEW)

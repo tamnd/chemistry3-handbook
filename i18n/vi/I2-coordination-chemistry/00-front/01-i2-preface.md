@@ -39,7 +39,7 @@ Bài thử của tập này nằm ở ba trang, và cả ba chỉ cần giấy v
 
 ## Bạn cần gì
 
-Bạn cần Tập I1 cho các ion và nhiệt của chúng, cùng hai Tập P1 và P2 nằm dưới nó. Từ Tập F7, bạn cần vài hình vẽ và bảy cái bảng nhỏ. Tất cả đều có trong sách này, ở @sec:i2-one-page-of-symmetry và @sec:i2-tables, nên bạn có thể bắt đầu mà chưa đọc F7, nếu tạm tin chúng đã. @sec:i2-are-you-ready có mười hai câu hỏi, và câu nào cũng chỉ ra trang giúp được bạn. Phần toán chỉ có căn bậc hai, logarit và phép cộng. Có một lần, ở Chương 10, bạn tìm chỗ một hàm số bằng không bằng cách chia đôi mãi.
+Bạn cần Tập I1 cho các ion và nhiệt của chúng, cùng hai Tập P1 và P2 nằm dưới nó. Từ Tập F7, bạn cần vài hình vẽ và bảy cái bảng nhỏ. Tất cả đều có trong sách này, ở @sec:i2-one-page-of-symmetry và @sec:i2-tables, nên bạn có thể bắt đầu mà chưa đọc F7, nếu tạm tin chúng đã. @sec:i2-are-you-ready có mười hai câu hỏi, và câu nào cũng chỉ ra trang giúp được bạn. Phần toán chỉ có căn bậc hai, logarit và phép cộng. Có một lần, ở Chương 10, bạn tìm chỗ một hàm số bằng 0 bằng cách chia đôi mãi.
 
 ## Những gì bị bỏ ra ngoài, và vì sao
 

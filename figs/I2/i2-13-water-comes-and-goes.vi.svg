@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.87pt" viewBox="0 0 378.1 147.87">
 <!-- figure i2-13-water-comes-and-goes from figs/I2/i2-13-cage.py, function comes; fig:wrk-water-changes -->
-<metadata id="m3-figure">{"name": "i2-13-water-comes-and-goes", "source": "figs/I2/i2-13-cage.py", "function": "comes", "labels": ["fig:wrk-water-changes"], "sha256": "c0e9a0ac6f4117a666a4a9f6bad01ed5e2c5b498a1a7ac078804bc1a90cfddc9", "kind": "particles", "sidecar": "3bfc28c86ce0a6473faa4c13d09783b433d336252613be0f7d5d87d61e4fbddd", "alt": "Three pictures of the same gadolinium in its cage, 108 nanoseconds apart. In each, another molecule of water sits in the open place, and the one before swims away."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-water-comes-and-goes", "source": "figs/I2/i2-13-cage.py", "function": "comes", "labels": ["fig:wrk-water-changes"], "sha256": "c0e9a0ac6f4117a666a4a9f6bad01ed5e2c5b498a1a7ac078804bc1a90cfddc9", "kind": "particles", "sidecar": "20eec540d56fde1ef975b64d40632fc89e1cf6e473047ead0985e8127633748d", "alt": "Three pictures of the same gadolinium in its cage, 108 nanoseconds apart. In each, another molecule of water sits in the open place, and the one before swims away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Chúng tôi đã tìm các nghiên cứu về việc người học nghĩ thế nào về các phát hiện trong hoá học, và không tìm thấy nghiên cứu nào dùng được. Vì vậy hai ý nghĩ dưới đây là những ý mà chúng tôi *chờ đợi* sẽ gặp. Chúng tôi đã gặp cả hai trong sách giáo khoa.
+Chúng tôi đã tìm các nghiên cứu về việc người học nghĩ thế nào về các phát hiện trong hoá học, và không tìm thấy nghiên cứu nào dùng được. Vì vậy hai ý nghĩ dưới đây là những ý mà chúng tôi *nghĩ sẽ* gặp. Chúng tôi đã gặp cả hai trong sách giáo khoa.
 
 ::: misconception mis:tpo-one-discoverer (Một phát hiện có một ngày và một cái tên)
 "Joseph Priestley phát hiện ra oxygen ngày 1 tháng 8 năm 1774." Câu này có trong nhiều cuốn sách, nó ngắn, và có thể học thuộc lòng. Nó sai ở chỗ nào?

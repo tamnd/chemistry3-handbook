@@ -1,0 +1,16 @@
+key: kemp2026
+type: article
+title: "Expansion of a paints and coatings solvent guide. Combining solvent guides and Hansen solubility parameters for greener solvent and solvent mixture selection"
+authors: [Erica Kemp, Harry Maslen, Helen F. Sneddon]
+journal: RSC Sustainability
+year: 2026
+volume: 4
+number: 10
+pages: "3774-3796"
+doi: 10.1039/d6su00271d
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13644779/
+accessed: 2026-12-28
+open: true
+note: "Read in full without its extra tables, licence CC BY 3.0. Two guides for the solvents of paint, one for factories and one for paint at home. The guide for paint at home leaves out the mark for recycling, because the solvent goes into the air."
+uses:
+  T3/04: "Why one liquid gets two marks in two guides of the same group, and the warning about one overall colour."

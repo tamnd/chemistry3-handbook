@@ -74,7 +74,7 @@ reviewed_by: ""
 1. Barium và sắt. Với 137 và 56, chúng không thể đứng giữa 9,4 và 12 hay đứng sau 16. Phải là boron, 11, và fluorine, 19.
 2. Tác giả khi viết hoặc đọc to nó lên, người dịch, và người xếp chữ. Phải mở bài báo năm 1869 bằng tiếng Nga, tờ tạp chí đã in bài nói năm 1889, và bản tiếng Nga của cuốn sách. Chúng tôi mới chỉ xem cuốn sách tiếng Anh năm 1897, và chỗ nhầm có trong bản chụp của nó.
 3. Nó sẽ sai nếu không có gì xuất hiện giữa 65 và 75, hoặc nếu thứ xuất hiện không giống nhôm và silicon. Gallium đến với 69,8 và germanium với 72,3, và cả hai đều có sự giống nhau ấy.
-4. Không có một câu trả lời đúng duy nhất. Điều ủng hộ ông là Brauner đã đo được 125. Một người nói cẩn thận hẳn sẽ nói: "Tôi vẫn chờ đợi điều đó, và nó vẫn còn để ngỏ."
+4. Không có một câu trả lời đúng duy nhất. Điều ủng hộ ông là Brauner đã đo được 125. Một người nói cẩn thận hẳn sẽ nói: "Tôi vẫn nghĩ sẽ gặp điều đó, và nó vẫn còn để ngỏ."
 :::
 
 ::: solution exr:crd-july-1868
