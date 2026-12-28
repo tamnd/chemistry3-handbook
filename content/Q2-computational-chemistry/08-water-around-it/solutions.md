@@ -16,11 +16,11 @@ title: Solutions
 2. Zero for ethanol, because the molecule has no charge as a whole. Around a sodium ion it is $-(1 - 1/78.4) = -0.987$ elementary charges.
 3. Half of the pull, −32 kJ/mol. The other half was spent to make the answer of the wall.
 4. Both need a hole, and the pull at short distance does not pay for all of it. This stands in the first-layer part.
-5. With $\varepsilon_\mathrm{r} = 1$ the electric part is zero. So the molecules hardly change whose electric part was small already: methane and butane.
+5. With $\varepsilon_\mathrm{r} = 1$ the electric part is zero. So the sum hardly changes for molecules whose electric part was small already, such as methane and butane.
 :::
 
 ::: answer chk:ten-molecules-in-water
-1. {{SIDEANS}}
+1. Propane and hexane have no partner, butan-2-one takes hydrogen bonds on one side only, and propan-1-ol takes and gives. The alcohol deserves the least trust: both alcohols of the table came out 6.7 kJ/mol too high.
 2. Neither. The table begins with a gas at 1 bar: $-20.9 + 7.96 = -13.0$. The word "solvation" without a standard state is what is wrong.
 3. The same concentration in the water and in the air.
 4. Differences between alcohols. The four errors differ by only 2 kJ/mol, so a difference is good to about that. You may also take off the mean error of 6 from a fifth alcohol, and say that you did.
@@ -63,7 +63,7 @@ title: Solutions
 :::
 
 ::: solution exr:sur-no-dipole
-*(a)* No. {{BENZENE}}
+*(a)* No. The dipole moment is one number for the whole molecule. The wall answers place by place, as (b) shows, and each answer lowers the energy.
 
 *(b)* Above and below the ring the molecule is negative, so the wall is positive there. At the rim it is the other way round.
 
@@ -118,8 +118,14 @@ The authors of the best known model give 2.5 to 4 kJ/mol for small neutral molec
 *(d)* It depends on whether the two errors are alike. The same molecule is on both sides, so a part of the error may cancel. But water and oil differ most in the first layer, the part that is fitted, and there the errors need not go the same way.
 :::
 
-::: solution exr:sur-alanine-two-media
-{{SOLALA}}
+::: solution exr:sur-two-forms
+*(a)* $\mathrm{e}^{-30.4/2.479} = 4.7\times10^{-6}$. About one molecule in 210,000.
+
+*(b)* He is off by 8.4 kJ/mol, and $\mathrm{e}^{8.4/2.479} = 30$. His share is 30 times too large. An error of 8 kJ/mol lies between the bar for a neutral molecule (2.5 to 4) and that for an ion (17). That is no surprise, for the molecule is neutral as a whole and has two places with a whole charge.
+
+*(c)* $80 + 30.4 = \qty{110.4}{kJ/mol}$ more.
+
+*(d)* The program did what it was told. It followed the slope, and the slope led to the other form. So at the shape where he began there was no valley for the two charges in the gas. This does not show that no such valley exists anywhere. For that he would have to search more shapes.
 :::
 
 ::: solution exr:sur-three-or-smooth

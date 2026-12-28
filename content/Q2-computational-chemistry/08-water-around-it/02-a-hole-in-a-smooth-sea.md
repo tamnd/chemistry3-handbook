@@ -36,10 +36,6 @@ You also meet the names *implicit solvent* and *PCM*, for polarizable continuum 
 
 A smooth body fills all space outside. How can a program store that? It does not have to. Far from the wall, each small piece of the body has as much plus as minus. Only at the wall does one kind stick out. In front of the oxygen atom of ethanol, where the molecule is negative, the wall gets a positive charge. In front of the hydrogen atom of the O-H group it gets a negative one. Physics says that these charges on the wall act on the molecule in the same way as the whole body does.
 
-::: figure fig:sur-charges-on-the-wall {fig=q2-08-charges-on-the-wall width=1}
-The wall around ethanol with the charge that a smooth water puts there, computed with B3LYP/6-31G\* and the model PCM. {{WALLREAD}}
-:::
-
 So the program covers the wall with points and gives each point a charge. PySCF begins with 302 points on each ball [@sun2026]. For ethanol that makes 2718, and the points that lie inside a neighbour are thrown away. About a thousand are left, and a thousand numbers are cheap.
 
 ::: example ex:sur-wall (The wall around a ball)
@@ -72,23 +68,19 @@ Each round of a normal calculation has steps like these already, and the wall is
 
 What does the cloud do? Look at acetone, with its $\ce{C=O}$ double bond. (Acetone is a liquid that catches fire easily [@pubchemacetone2026].)
 
-::: figure fig:sur-density-answers {fig=q2-08-density-answers width=1}
-Acetone, and what a smooth water does to its cloud: the cloud in the body minus the cloud in the gas, in the plane of the four heavy atoms. B3LYP/6-31G\*, model PCM. {{DENREAD}}
-:::
-
 The oxygen atom had a small surplus of electrons in the gas. The wall in front of it turned positive, and that draws more electrons to the oxygen atom. So the molecule is more polar in water than in the gas. The body is more strongly polarized by the more polar molecule, and both together settle at a new balance.
 
-::: figure fig:sur-dipole-grows {fig=q2-08-dipole-grows width=1}
-Computed dipole moments of six molecules, in the gas and in a smooth water. B3LYP/6-31G\*, model PCM. {{DIPREAD}}
-:::
+How much more polar? That is a question for a run, and ours is not done.
 
-{{DIPTEXT}}
+::: remark rem:sur-to-come (Numbers that are still to come)
+Our own runs for this chapter have not ended yet. They will give the charges on the wall around ethanol, the change of the cloud of acetone, the dipole moments of six molecules in both places, and the two parts of the energy for ten molecules. For the ions they will give the clusters of @sec:sur-clusters and both curves of @sec:sur-two-curves, and for alanine the energies of @sec:sur-alanine. Until then you find no number of ours at these places. We leave them open and put nothing into them. All numbers of others in this chapter have their source beside them.
+:::
 
 This is why a table of charges for a molecule in a gas is not a table for the same molecule in water. Chapter 9 needs that, because a force field has *one* set of charges for all places.
 
 ## What the wall leaves out {#sec:sur-first-layer}
 
-Now take methane. (It is a gas that burns [@ukhsamethane2026].) It has no dipole moment, and its electrons are spread almost evenly. The wall finds next to nothing to answer to, so the electric part of its energy is almost zero: {{METHELEC}}. But the measured value is not zero. It is +8.4 kJ/mol [@freesolvfile2017]. Methane does not like to be in water, and the electric model does not know why.
+Now take methane. (It is a gas that burns [@ukhsamethane2026].) It has no dipole moment, and its electrons are spread almost evenly. The wall finds next to nothing to answer to, so the electric part of its energy must be close to zero. But the measured value is not zero. It is +8.4 kJ/mol [@freesolvfile2017]. Methane does not like to be in water, and the electric model does not know why.
 
 Three things are missing, and none of them is about $\varepsilon_\mathrm{r}$.
 
@@ -101,16 +93,6 @@ All three happen at the wall or close to it. So a model adds them up in the chea
 ::: law law:sur-two-parts (Two parts of one sum) {lean="none: it says how the models are built"}
 A computed energy of hydration has two parts. The *electric part* comes from the charges of the molecule and the answer of a smooth body. The *first-layer part* stands for the hole, the pull at short distance and the order of the nearest molecules. The first is computed from the cloud, the second is fitted to measured values.
 :::
-
-::: figure fig:sur-two-parts-of-the-sum {fig=q2-08-two-parts-of-the-sum width=1}
-The two parts for ten molecules with SMD and B3LYP/6-31G\*. {{TWOREAD}}
-:::
-
-| Molecule | Electric part | First-layer part | Sum |
-| --- | --- | --- | --- |
-{{TWOROWS}}
-
-The numbers are in kJ/mol, with SMD and B3LYP/6-31G\*. {{TWOTEXT}}
 
 The second part has a price that you should know. SMD was fitted to 2821 measured values, and 2346 of them belong to 318 neutral molecules [@marenich2009]. So when it hits the measured value of a small alcohol, it may have met that alcohol before. That is a good reason to use it for another alcohol. It is no test of the physics.
 
@@ -132,6 +114,6 @@ Six sentences about a molecule in water. Each one belongs to the electric part, 
 1. Sort the six sentences of @fig:sur-check-name-the-part.
 2. What is the sum of all charges on the wall around ethanol? And around a sodium ion?
 3. A program finds a pull of −64 kJ/mol between a molecule and its wall. How large is the electric part of the gain, if the cloud did not move?
-4. Methane and butane both have an electric part near zero. Why is the measured value positive for both?
-5. A friend sets $\varepsilon_\mathrm{r} = 1$ in the electric part and leaves the first-layer part as it is. Which molecules of @fig:sur-two-parts-of-the-sum hardly change?
+4. For methane and butane the electric part is close to zero. Why is the measured value positive for both?
+5. A friend sets $\varepsilon_\mathrm{r} = 1$ in the electric part and leaves the first-layer part as it is. For which kind of molecule does the sum hardly change?
 :::

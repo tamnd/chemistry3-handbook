@@ -4,7 +4,9 @@ title: Notes
 
 ## Sources and numbers
 
-The measured Gibbs energies of hydration are from FreeSolv, a collection with an open licence [@freesolvfile2017; @mobley2014]. The computed ones are our own, made with PySCF 2.15.1 [@sun2026]. The folder `hydration-12` of Q2 holds the shapes, the energies and the program. The folder `ion-and-waters` holds the clusters of a chloride ion, `chloride-exchange` the seven places on the way of the reaction, and `alanine-in-water` the two forms of alanine.
+The measured Gibbs energies of hydration are from FreeSolv, a collection with an open licence [@freesolvfile2017; @mobley2014]. The computed ones in @sec:sur-table are from the same file. It names the force field GAFF for them, and the box is full of moving water. The folder `hydration-12` of Q2 holds the 24 numbers that we took, in kJ/mol. Our own runs with PySCF [@sun2026] for smooth bodies, clusters, the reaction and alanine have not ended, and @rem:sur-to-come says what will come from them. The radii of SMD and the number of points on a ball are read from the source text of this program.
+
+The file does not name the standard state of its energies. We found it with the row of benzene and a constant from another collection [@sander2023], as the text shows.
 
 The published values for ions come from one paper that prints two collections side by side [@joung2008]. We did not have the two collections themselves. Radii of ions are those of Shannon, from a file that goes with an open program [@shannon1976; @shannonpymatgen2023].
 

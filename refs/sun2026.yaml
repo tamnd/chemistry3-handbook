@@ -11,4 +11,4 @@ open: false
 note: The paper that the program PySCF asks its users to cite. The paper itself was not opened. The charge maps of O1 are calculated with version 2.15.1 of the program (Apache License 2.0).
 uses:
   O3/03: "The program of our own computation of ethane while it turns."
-  Q2/08: "The program for the quantum calculations."
+  Q2/08: "The radii of the model SMD and the number of points on each ball."

@@ -25,9 +25,9 @@ You look for a liquid that holds ions nearly as well as water does, because wate
 :::
 
 ::: exercise exr:sur-no-dipole {level=1 kind=data}
-Benzene has no dipole moment. A friend says, "So a smooth body does not feel it, and its electric part is zero." Look at benzene in @fig:sur-two-parts-of-the-sum.
+Benzene has no dipole moment. A friend says, "So a smooth body does not feel it, and its electric part is zero."
 
-- *(a)* Is he right? Read the electric part of benzene and compare it with that of butane.
+- *(a)* Is he right? Answer before you read (b), and once more after it.
 - *(b)* The electrons of the ring sit above and below the flat of the ring, and the hydrogen atoms at the rim are a little positive. Which sign has the wall above the ring, and which at the rim?
 - *(c)* Add up all the charges on the wall. What do you get?
 - *(d)* Carbon dioxide has no dipole moment either. What do you expect for it?
@@ -72,17 +72,13 @@ The two collections give −500.8 and −464.8 kJ/mol for the fluoride ion, and 
 - *(d)* The same program is asked for the ratio of the ketone between water and *oil*. Will the error be smaller or larger? Say what it depends on.
 :::
 
-::: exercise exr:sur-alanine-two-media {level=2 kind=data}
-Our folder `alanine-in-water` holds four energies for alanine, all by B3LYP-D4/6-31+G\*, in kJ/mol above the form without charges in the same medium.
+::: exercise exr:sur-two-forms {level=2 kind=computation}
+In water the form of glycine with two charges lies 30.4 kJ/mol below the form without charges [@zwitterion2005].
 
-| The form with two charges | in the gas | in a smooth water (SMD) |
-| --- | ---: | ---: |
-{{ALAEXROWS}}
-
-- *(a)* Which form is lower in the gas, and which in water?
-- *(b)* How much more than the other form does the form with two charges gain in water?
-- *(c)* Set the form with two charges free in the gas, at the shape that it had in water. {{ALAEXJUMP}} What does the picture of the walk tell you about a minimum in the gas?
-- *(d)* A measured value for glycine, the smallest amino acid, is −30.4 kJ/mol in water [@zwitterion2005]. Compare. Which error bar of @sec:sur-trust would you give to this kind of question?
+- *(a)* Which share of the molecules has no charges at 25 °C?
+- *(b)* A friend uses a smooth body and finds 22 kJ/mol. By which factor is his share wrong? Compare his error with the error bars of @sec:sur-trust.
+- *(c)* How much more than the other form must the one with two charges gain in water, if in the gas it lay 80 kJ/mol *above* the other? (The 80 is invented.)
+- *(d)* He sets the form with two charges free in the gas, and at the end of the run both charges are gone. Is his program broken? What does this say about a valley in the gas?
 :::
 
 ::: exercise exr:sur-three-or-smooth {level=2 kind=context views=true}

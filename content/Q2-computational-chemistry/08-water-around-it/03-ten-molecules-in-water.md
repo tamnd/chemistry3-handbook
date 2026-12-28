@@ -41,25 +41,32 @@ What does a program print? Look back at @alg:sur-circle. The molecule stands sti
 
 ## The table {#sec:sur-table}
 
-Our data folder has twelve small molecules. Two of them, ethane and acetic acid, are kept back for the lab. The other ten are here. Several of them are dangerous to handle, and here we use only their names and numbers. Benzene causes leukemia [@ncibenzene2024], and methanol can make a person blind [@njmethanol2016]. The vapour of toluene acts on the nerves [@njtoluene2016]. Butane and dimethyl ether are gases that burn easily [@cameobutane2026; @cameodimethylether2026]. Ethanal burns easily too, and like acetamide it is suspected of causing cancer [@wikipediaacetaldehyde2026; @wikipediaacetamide2026].
+Our data folder `hydration-12` has twelve small molecules. Two of them, ethane and acetic acid, are kept back for the lab. The other ten are here. Several of them are dangerous to handle, and here we use only their names and numbers. Benzene causes leukemia [@ncibenzene2024], and methanol can make a person blind [@njmethanol2016]. The vapour of toluene acts on the nerves [@njtoluene2016]. Butane and dimethyl ether are gases that burn easily [@cameobutane2026; @cameodimethylether2026]. Ethanal burns easily too, and like acetamide it is suspected of causing cancer [@wikipediaacetaldehyde2026; @wikipediaacetamide2026].
 
-| Molecule | Measured | PCM, electric part only | SMD | Error of SMD |
-| --- | --- | --- | --- | --- |
-{{HYDROWS}}
+The computed values are not from a smooth body. They come from the most expensive way of @sec:sur-three-ways, the full box: water molecules that move, and a force field with a fixed charge on each atom. The collection FreeSolv prints them beside the measured ones [@freesolvfile2017; @mobley2014]. The values of the smooth body for the same ten will get a place here when our runs have ended (@rem:sur-to-come).
 
-All numbers are $\Delta G_\mathrm{hyd}$ in kJ/mol at 25 °C, from 1 mol/L to 1 mol/L. The measured values are from the collection FreeSolv [@freesolvfile2017; @mobley2014]. The computed ones are ours, with B3LYP/6-31G\*, at shapes from GFN2-xTB [@bannwarth2019]. The measured values have error bars too: 0.8 kJ/mol for methane, butane, benzene and toluene. For the others the file gives 2.5 kJ/mol, and it says that this was put in where nobody had stated an error.
+| Molecule | Measured | Full box | Error |
+| --- | ---: | ---: | ---: |
+| Methane | 8.4 | 10.2 | +1.9 |
+| Butane | 8.8 | 10.8 | +2.0 |
+| Benzene | −3.8 | −3.4 | +0.4 |
+| Toluene | −3.8 | −3.3 | +0.5 |
+| Dimethyl ether | −8.0 | −3.6 | +4.4 |
+| Ethanal | −14.6 | −14.1 | +0.5 |
+| Acetone | −15.9 | −14.7 | +1.2 |
+| Methanol | −21.3 | −14.6 | +6.7 |
+| Ethanol | −20.9 | −14.2 | +6.7 |
+| Acetamide | −40.6 | −36.9 | +3.7 |
+
+All numbers are $\Delta G_\mathrm{hyd}$ in kJ/mol. The error is computed minus measured. The measured values have error bars too: 0.8 kJ/mol for methane, butane, benzene and toluene. For the others the file gives 2.5 kJ/mol, and it says that this was put in where nobody had stated an error.
+
+But from which litre to which? The file does not say, and you have learned to ask. So test one row. Another collection gives $1.8\times10^{-3}$ mol/(m³ Pa) for benzene, the concentration in water over the pressure of the gas at 25 °C [@sander2023]. Times $RT = \qty{2479}{J/mol}$ it is the ratio of the two concentrations, 4.5. Our row gives $\mathrm{e}^{3.77/2.479} = 4.6$. With 1 bar for the gas it would have been 25 times less. So the table goes from 1 mol/L to 1 mol/L.
 
 ::: figure fig:sur-computed-against-measured {fig=q2-08-computed-against-measured width=1}
-Computed against measured Gibbs energies of hydration for ten molecules. On the line the two would be equal. {{CAMREAD}}
+Computed against measured Gibbs energies of hydration for ten molecules. On the line the two would be equal. At the top right the full box is right to about 2 kJ/mol, and lower down both alcohols lie far above the line.
 :::
 
-::: example ex:sur-three-molecules (Three molecules, two models)
-*Take methane, acetone and methanol. How far is the electric part from the measured value, and what does the first-layer part repair?*
-
-{{THREEMOL}}
-:::
-
-{{TABLEREAD}}
+Ten times out of ten the error is positive. The mean error is +2.8 kJ/mol, and the mean size of the error is 2.8 as well. So this program holds each molecule too weakly. That is good news: an error with one sign can be repaired. But look before you subtract 2.8 everywhere. For ethanal that would be too much, and for ethanol far too little.
 
 ## Three kinds of molecule {#sec:sur-kinds}
 
@@ -70,18 +77,18 @@ Do not stop at the mean error. Ask first whether the errors have a pattern. Sort
 - *Both sides.* Methanol, ethanol, acetamide. They take and give.
 
 ::: figure fig:sur-errors-by-kind {fig=q2-08-errors-by-kind width=1}
-The errors of @fig:sur-computed-against-measured, sorted by kind. A point above zero is a molecule that the model holds too weakly. {{KINDREAD}}
+The errors of @fig:sur-computed-against-measured, sorted by kind. A point above zero is a molecule that the model holds too weakly.
 :::
 
-{{KINDTEXT}}
+The mean errors of the three kinds are +1.2, +2.1 and +5.7 kJ/mol. The four without a partner lie close together. Both alcohols are wrong by the same 6.7. Our guess is this: an O-H group holds water by a strong bond with a direction, and fixed charges make this bond too weak. The lab @lab:sur-ten-molecules tests the guess. And dimethyl ether is off by 4.4 and ethanal by only 0.5, although both stand in the same group. So three kinds are a first sorting and no law. Chapter 12 has more molecules of each kind.
 
 ::: figure fig:sur-acetamide {fig=q2-08-acetamide-stands-out width=1}
-Measured and computed Gibbs energies of hydration against the number of hydrogen bonds that a molecule can take or give in water. {{ACETREAD}}
+Gibbs energies of hydration, measured and from the full box, against the number of hydrogen bonds that a molecule can take or give in water. We count two for each oxygen atom and one for each H on an oxygen or a nitrogen atom.
 :::
 
-Acetamide has the largest gain of the ten, 40.6 kJ/mol. Its oxygen atom can take two hydrogen bonds, and its $\ce{NH2}$ group can give two. {{ACETTEXT}}
+Acetamide has the largest gain of the ten, 40.6 kJ/mol. Its oxygen atom can take two hydrogen bonds, and its $\ce{NH2}$ group can give two. @fig:sur-acetamide puts the ten in a row by this count. Each hydrogen bond is worth something near 10 kJ/mol, but the spread within one column is almost as large. For a first guess without a computer that is not bad.
 
-How good is this? For the ten molecules the mean size of the error of SMD is {{SMDMEAN}} kJ/mol. The authors give 2.5 to 4 kJ/mol (0.6 to 1.0 kcal/mol) for neutral molecules [@marenich2009]. Four kJ/mol is a factor of five in a concentration. That is good enough to say that acetone goes into water and butane does not. It is not good enough to choose between two medicines that differ by a factor of three.
+How good is a smooth body? For SMD the authors give 2.5 to 4 kJ/mol (0.6 to 1.0 kcal/mol) for neutral molecules [@marenich2009]. That is as good as the full box on our ten, for a small part of the work. Four kJ/mol is a factor of five in a concentration. That is good enough to say that acetone goes into water and butane does not. It is not good enough to choose between two medicines that differ by a factor of three.
 
 ## Why ions are hard {#sec:sur-ions-hard}
 
@@ -114,12 +121,8 @@ $$ \Delta G_\mathrm{hyd}(\ce{H+}) + \Delta G_\mathrm{hyd}(\ce{CH3O-}) = 88 - 158
 
 What can you do? Compare. Take an acid of the same kind with a known p$K_\mathrm{a}$, compute both in the same way, and use only the difference. The proton drops out, and the error of an $\ce{O-}$ group in water is nearly the same for both. This is @law:pln-difference once more, the oldest trick of this book. It fails when the two ions are not of one kind.
 
-::: figure fig:sur-check-which-side {fig=q2-08-check-which-side width=1}
-Four molecules with their measured values. For each one, a model with the electric part only gives a value above or below.
-:::
-
 ::: check chk:ten-molecules-in-water
-1. For each molecule in @fig:sur-check-which-side, does the electric part by itself come out too high or too low? Give the reason in one clause.
+1. Sort these into the three kinds of @sec:sur-kinds: propane, butan-2-one, propan-1-ol, and hexane. Which one would you trust least in the full box?
 2. A table says "Gibbs energy of solvation of ethanol: −13.0 kJ/mol". Our table says −20.9. Who is wrong?
 3. A substance has $\Delta G_\mathrm{hyd} = 0$. What do you find in a closed bottle that is half water and half air?
 4. A model gives errors of +6, +5, +7 and +6 kJ/mol for four alcohols. Which use of the model is still safe?
