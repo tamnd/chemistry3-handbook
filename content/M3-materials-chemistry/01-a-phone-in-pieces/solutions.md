@@ -37,7 +37,7 @@ title: Answers
 ::: answer chk:why-it-takes-so-long
 1. The third one, *make much*, if others have already made the film as well. If not, the second one comes first.
 2. Begin at 1972, when the work began at the firm, and not at 1976, when the cell was shown. That gives 19 years.
-3. It is one story, and it was chosen because it ended well. Its maker also had works, money and a clear job. And 1935 was not the start: the work on long chains in this group had begun in 1927.
+3. It is one story, and it was chosen because it ended well. Its maker also had works, money and a clear job. And 1935 was not the start: the work on long chains in this group had begun in 1927 [@wikipedianylon2026].
 :::
 
 ## The problems
@@ -57,7 +57,7 @@ One answer of many.
 
 *(b)* A child may hang on it. Say 30 kg, so 300 N at the end of the handle.
 
-*(c)* A new limit comes in: it is wiped many times a day with cleaning liquids, and it must stand this. Smooth, without a gap. The function stays.
+*(c)* A new limit comes in: it is wiped many times a day with cleaning liquids, and it must stand this. Smooth, without a groove. The function stays.
 
 *(d)* Rubber is out because of the limit, for it bends. Gold is out only because of the aim, it is too dear. Chalk would be out by the first limit, too.
 :::
@@ -91,7 +91,7 @@ One answer of many.
 ::: solution exr:phn-two-cups
 *(a)* For cup B. The same force sits on a much smaller area.
 
-*(b)* $F = 0.250 \times 9.81 \times 1.0/0.00020 = \qty{12.3}{kN}$. On the foot this gives $12\,300/400 = \qty{31}{MPa}$, and on the rim $12\,300/2.0 = \qty{6100}{MPa}$. No cup bears 6100 MPa. So the rim breaks long before the force gets so high, and the result only says: here it goes.
+*(b)* $F = 0.250 \times 9.81 \times 1.0/0.00020 = \qty{12.3}{kN}$. On the foot this gives $12{,}300/400 = \qty{31}{MPa}$, and on the rim $12{,}300/2.0 = \qty{6100}{MPa}$. No cup bears 6100 MPa. So the rim breaks long before the force gets so high, and the result only says: here it goes.
 
 *(c)* The rim gets a dent. The metal gives way, so the area grows, the way grows, and the stress stops near the yield strength.
 
@@ -211,7 +211,7 @@ Do force first and area second. For (e) compare the energies, and then look agai
 ::: solution exr:phn-mass-and-harm
 *(a)* Light: $0.150 \times 9.81 \times 1.0/0.00050 = \qty{2.9}{kN}$. Heavy: $0.230 \times 9.81 \times 1.0/0.00050 = \qty{4.5}{kN}$.
 
-*(b)* Light: $2940/10 = \qty{294}{MPa}$. Heavy: $4510/10\,000 = \qty{0.45}{MPa}$. The light phone gets about 650 times more. The place where it lands counts for far more than the mass.
+*(b)* Light: $2940/10 = \qty{294}{MPa}$. Heavy: $4510/10{,}000 = \qty{0.45}{MPa}$. The light phone gets about 650 times more. The place where it lands counts for far more than the mass.
 
 *(c)* Yes, 294 is above 241.
 

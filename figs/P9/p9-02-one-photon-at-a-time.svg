@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-02-one-photon-at-a-time from figs/P9/p9-02-times.py, function photon; fig:jab-one-photon -->
-<metadata id="m3-figure">{"name": "p9-02-one-photon-at-a-time", "source": "figs/P9/p9-02-times.py", "function": "photon", "labels": ["fig:jab-one-photon"], "sha256": "cc38d4c3c1a0b8757f2b78912812a31d233eaa96872e5ae0a1d2d4553645f71d", "kind": "drawing", "alt": "Four fields. 1, flash: a violet arrow hits a molecule, and the clock shows zero. 2, wait: the molecule has a star, and the hand of the clock runs. 3, stop: a blue photon reaches the detector, and the clock shows 1.7 nanoseconds. 4, mark: one new square stands in the fourth of the boxes from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-one-photon-at-a-time", "source": "figs/P9/p9-02-times.py", "function": "photon", "labels": ["fig:jab-one-photon"], "sha256": "93d31c633bbf378f30e7af986f859e1d248b9ba3f54e4c57c851aa5ea083d93c", "kind": "drawing", "alt": "Four fields. 1, flash: a violet arrow hits a molecule, and the clock shows zero. 2, wait: the molecule has a star, and the hand of the clock runs. 3, stop: a blue photon reaches the detector, and the clock shows 1.7 nanoseconds. 4, mark: one new square stands in the fourth of the boxes from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

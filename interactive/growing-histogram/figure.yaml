@@ -26,7 +26,7 @@ say:
     vi: "{n} kết quả: một đống gồ ghề, có chỗ nhô, chỗ trống. Chỗ nào sẽ còn lại?"
   hill:
     en: "{n} results: one hill, with its top from 0.067 to 0.069 percent."
-    vi: "{n} kết quả: một ngọn đồi, đỉnh ở khoảng từ 0.067 đến 0.069 phần trăm."
+    vi: "{n} kết quả: một ngọn đồi, đỉnh ở khoảng từ 0,067 đến 0,069 phần trăm."
 # By hand: the first ten results are 76, 67, 71, 66, 70, 65, 67, 66, 71 and 65 thousandths. Their sum is 684, so the mean is
 # 0.0684. The sum of all 100 is 6776 thousandths, so the last mean is 0.06776.
 checks:

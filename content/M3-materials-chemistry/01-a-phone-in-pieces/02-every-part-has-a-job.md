@@ -61,7 +61,7 @@ Why does a phone not have a back of metal, all in one piece? A metal back would 
 Think of the function of the whole thing. It is a radio. Waves must come in and go out. A radio wave shakes electrons. In glass and plastic each electron is held at its place, and the wave runs through. In a metal the electrons are free. They swing with the wave and throw it back. At 10 GHz a wave gets only 0.8 µm into aluminium before it is much weaker [@wikipediaskineffect2026]. At 2.4 GHz, where many home networks work, this depth is twice as large, 1.7 µm. A back that is only half a millimetre thick is already 300 times thicker.
 
 ::: figure fig:phn-radio {fig=m3-01-radio-through-the-back width=1}
-A radio wave meets three backs. Glass and plastic let it through, and metal throws it back. A phone with a metal frame has gaps with plastic in them, and there the wave gets out. Drawn as an idea.
+A radio wave meets three backs. Glass and plastic let it through, and metal throws it back. A phone with a metal frame has openings filled with plastic, and there the wave gets out. Drawn as an idea.
 :::
 
 Here a better metal does not help. *Every* metal has free electrons, and that is what makes it a metal. So this one limit throws out a whole family. It is good to look for such limits first, for they save the most work.

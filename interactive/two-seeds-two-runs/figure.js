@@ -43,6 +43,9 @@ chbFigure("two-seeds-two-runs", (function () {
   function V(y) { return 130 - 85 * y / 300; }
   function S(i) { return 280 + 165 * i / 200; }                   // right: 20 ps, 75 to 100 K
   function K(m) { return 215 - 170 * (m / 100 - 75) / 25; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -67,7 +70,7 @@ chbFigure("two-seeds-two-runs", (function () {
       out += path(S, function (i) { return K(M1[i]); }, ONE) + path(S, function (i) { return K(M2[i]); }, TWO);
       out += '<path class="axis" d="M40 45V215H210M280 45V215H445" style="fill:none"/>';
       out += text("lab", 40, 22, vi ? "đường đi, nm" : "way, nm", "start") + text("lab", 250, 22, vi ? "nhiệt độ trung bình, K" : "mean temperature, K", "start") + text("lab", 362, 256, vi ? "thời gian, ps" : "time, ps");
-      return out + text("lab", 90, 256, vi ? "mầm 1" : "seed 1", "middle", ONE) + text("lab", 165, 256, vi ? "mầm 2" : "seed 2", "middle", TWO);
+      return decimals(out + text("lab", 90, 256, vi ? "mầm 1" : "seed 1", "middle", ONE) + text("lab", 165, 256, vi ? "mầm 2" : "seed 2", "middle", TWO), t);
     }
   };
 })());

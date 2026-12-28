@@ -1,0 +1,11 @@
+# NASA TP-1082 (1978), Tables I and III: carbon fibre in resin, all fibres in one direction, pulled at an angle to them. Strain from the gauge in the middle.
+angle_deg,break_stress_1000_n_per_cm2,break_stress_ksi,break_strain_percent
+0,56.3,81.7,0.231
+5,38.1,55.2,0.188
+10,34.3,49.8,0.287
+15,19.8,28.7,0.284
+30,8.7,12.6,0.365
+45,5.2,7.5,0.390
+60,3.9,5.7,0.414
+75,3.1,4.5,0.385
+90,2.8,4.0,0.364

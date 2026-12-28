@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p9-02-check-order-of-events from figs/P9/p9-02-times.py, function order; fig:jab-check-order -->
-<metadata id="m3-figure">{"name": "p9-02-check-order-of-events", "source": "figs/P9/p9-02-times.py", "function": "order", "labels": ["fig:jab-check-order"], "sha256": "cc38d4c3c1a0b8757f2b78912812a31d233eaa96872e5ae0a1d2d4553645f71d", "kind": "drawing", "alt": "Five cards in no order: light comes out, the cloud takes its new shape, the liquid takes up the first heat, S2 becomes S1, you blink. Below them stands an empty line of time from one femtosecond to one second in powers of ten."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-check-order-of-events", "source": "figs/P9/p9-02-times.py", "function": "order", "labels": ["fig:jab-check-order"], "sha256": "93d31c633bbf378f30e7af986f859e1d248b9ba3f54e4c57c851aa5ea083d93c", "kind": "drawing", "alt": "Five cards in no order: light comes out, the cloud takes its new shape, the liquid takes up the first heat, S2 becomes S1, you blink. Below them stands an empty line of time from one femtosecond to one second in powers of ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

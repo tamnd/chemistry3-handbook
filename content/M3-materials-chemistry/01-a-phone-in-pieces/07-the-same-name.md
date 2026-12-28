@@ -28,7 +28,7 @@ Table: Nine pairs with one name each. Pairs 1, 2, 3, 8 and 9 are our evaluation 
 
 1. *Guess first.* Cover the numbers. Which pair will lie furthest apart, and which one closest together?
 2. Divide the larger number of each pair by the smaller one. Write the nine quotients in a row, from the smallest to the largest.
-3. Choose for each pair *one* reason for the gap: T for the test, B for two bars that differ a little, D for direction, R for the route, the history of the bar.
+3. Choose for each pair *one* reason for the difference: T for the test, B for two bars that differ a little, D for direction, R for the route, the history of the bar.
 4. Behind each letter write a second sign: a tick if the source *says* it, and a question mark if you only think it.
 5. Which quotient would you still call "the same material"? Draw a line in your row and defend it.
 6. In pairs 6 and 7 the same bars stand twice. Why is the one quotient so much larger than the other?

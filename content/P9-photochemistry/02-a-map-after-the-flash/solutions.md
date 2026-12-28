@@ -144,7 +144,7 @@ Ten million. About 90 %. About a second or a few.
 :::
 
 ::: solution exr:jab-clock-of-the-hand
-1. $0.2/(19.3 \times 10^{-9}) = 1.0 \times 10^{7}$ lifetimes. After 23 of them only a ten-billionth was left (@ex:jab-when-is-it-dark). For the hand quinine goes dark in the same moment as the flash.
+1. $0.2/(19.2 \times 10^{-9}) = 1.0 \times 10^{7}$ lifetimes. After 23 of them only a ten-billionth was left (@ex:jab-when-is-it-dark). For the hand quinine goes dark in the same moment as the flash.
 
 2. $\mathrm{e}^{-0.2/2} = 0.90$.
 

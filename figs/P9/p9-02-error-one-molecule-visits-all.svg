@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-02-error-one-molecule-visits-all from figs/P9/p9-02-maps.py, function story; fig:jab-story-or-set -->
-<metadata id="m3-figure">{"name": "p9-02-error-one-molecule-visits-all", "source": "figs/P9/p9-02-maps.py", "function": "story", "labels": ["fig:jab-story-or-set"], "sha256": "73c1c66eb1e3e0bef4b9aca992f2719486dcaac7c793ed7de5071e8fc1b52dc8", "kind": "drawing", "alt": "Left, crossed out: one numbered path that goes from S0 up to S2, down to S1, down to S0 as a glow and then on to T1. Right: three arrows that leave S1, the one for heat thick, the one for the glow a little thinner, the one to T1 a hair."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-error-one-molecule-visits-all", "source": "figs/P9/p9-02-maps.py", "function": "story", "labels": ["fig:jab-story-or-set"], "sha256": "a267e387d1d100d77c66e832a4b2fa0080bb544343f47e77dcd6d40b6ba4a462", "kind": "drawing", "alt": "Left, crossed out: one numbered path that goes from S0 up to S2, down to S1, down to S0 as a glow and then on to T1. Right: three arrows that leave S1, the one for heat thick, the one for the glow a little thinner, the one to T1 a hair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

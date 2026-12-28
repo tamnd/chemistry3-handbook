@@ -9,6 +9,9 @@ chbFigure("hydrate-balance", (function () {
   function text(c, x, y, s, anchor) {
     return '<text class="' + c + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (anchor || "middle") + '">' + s + "</text>";
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -35,7 +38,7 @@ chbFigure("hydrate-balance", (function () {
       }
       out.push(text("lab", X0, 142, (vi ? "Trên cân: " : "On the balance: ") + t.f2(m.left) + " g", "start"));
       out.push(text("lab", end, 142, (vi ? "đã mất: " : "gone: ") + t.f2(START - m.left) + " g", "end"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

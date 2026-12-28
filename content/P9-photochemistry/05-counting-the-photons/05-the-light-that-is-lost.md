@@ -40,7 +40,7 @@ of the photons, and the product takes the others.
 *Look back.* Your number falls with time, though no molecule has changed its habits. That is the sign to look for. Measure at several times, and draw the yield back to the start.
 :::
 
-This happens to the best people. In the paper of 2011 a second counter was tried, one with iodide. Its product takes light of the same colour. The authors saw the yield fall at higher doses and gave this as the reason [@bolton2011].
+This happens to the best people. In the paper of 2011 a second counter was tried, one with iodide. Its product takes light of the same colour. The authors saw the yield fall when the laser was stronger. Then much product stands at the front face, and they named this as the probable reason [@bolton2011].
 
 The cure is to stop early. This is why photochemists like to turn the lamp off when a few percent have reacted, and why they need such good instruments to find so little product.
 

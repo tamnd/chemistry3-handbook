@@ -8,11 +8,11 @@ inputs:
     start: 420
 readout:
   - key: wide
-    label: {en: "Width of the bite", vi: "Độ rộng của vết khuyết"}
+    label: {en: "Width of the bite", vi: "Bề rộng của vết cắn"}
     unit: "cm⁻¹"
     digits: 0
   - key: high
-    label: {en: "Last stop at 667", vi: "Chặng cuối ở 667"}
+    label: {en: "Last stop at 667", vi: "Trạm cuối ở 667"}
     unit: "km"
     digits: 1
   - key: bottom
@@ -20,19 +20,19 @@ readout:
     unit: "K"
     digits: 0
   - key: flank
-    label: {en: "Temperature of the last stop at 727", vi: "Nhiệt độ của chặng cuối ở 727"}
+    label: {en: "Temperature of the last stop at 727", vi: "Nhiệt độ của trạm cuối ở 727"}
     unit: "K"
     digits: 0
 say:
   little:
     en: "Little gas, and the middle is black already. The bite is narrow. Each doubling makes it 16 cm⁻¹ wider, 8 on each side."
-    vi: "Ít khí mà ở giữa đã đen rồi. Vết khuyết còn hẹp. Mỗi lần lượng khí tăng gấp đôi, nó rộng thêm 16 cm⁻¹, mỗi bên 8."
+    vi: "Ít khí mà ở giữa đã đen rồi. Vết cắn còn hẹp. Mỗi lần lượng khí tăng gấp đôi, nó rộng thêm 16 cm⁻¹, mỗi bên 8."
   now:
     en: "The bottom does not get deeper, the bite gets wider. Each doubling adds 8 cm⁻¹ on each side."
-    vi: "Đáy không sâu thêm, vết khuyết chỉ rộng ra. Mỗi lần tăng gấp đôi thêm 8 cm⁻¹ ở mỗi bên."
+    vi: "Đáy không sâu thêm, vết cắn chỉ rộng ra. Mỗi lần tăng gấp đôi thêm 8 cm⁻¹ ở mỗi bên."
   much:
     en: "Much gas, and still the same step of 8 cm⁻¹ on each side for a doubling. The tip in the middle gets a little warmer: so high up the air is warmer again."
-    vi: "Nhiều khí, và mỗi lần tăng gấp đôi vẫn thêm 8 cm⁻¹ ở mỗi bên. Đỉnh nhỏ ở giữa ấm lên một chút: ở độ cao ấy không khí lại ấm dần."
+    vi: "Nhiều khí, và mỗi lần tăng gấp đôi vẫn thêm 8 cm⁻¹ ở mỗi bên. Chóp nhỏ ở giữa ấm lên một chút: ở độ cao ấy không khí lại ấm dần."
 # From a second program in Python that looks for the height by halving.
 checks:
   - in: {ppm: 35}

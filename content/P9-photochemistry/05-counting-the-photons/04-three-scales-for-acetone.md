@@ -10,10 +10,12 @@ M. A. Blitz, D. E. Heard and M. J. Pilling sent light of many colours into aceto
 
 But how many is "more"? They compared every colour with one of them. The measurement at 248 nm was the reference [@blitz2006]. So the file does not hold yields. It holds how many *times* better the light of 248 nm was than the light of another colour.
 
-Helium spoils the reaction. An excited molecule that hits a helium atom can lose its energy before it breaks. The more helium, the smaller the yield. For most colours the numbers lie near a straight line, and the line can be drawn back to no helium at all. (Chapter 6 is about such lines.) What we want is the yield of a molecule that nobody disturbs.
+Helium spoils the reaction. An excited molecule that hits a helium atom can lose its energy before it breaks. The more helium, the smaller the yield. What we want is the yield of a molecule that nobody disturbs. So we lay a straight line through the points of each colour and draw it back to no helium at all. (Chapter 6 is about such lines.)
+
+A straight line is a rough tool here. Blitz and his colleagues saw the points bend for light above 300 nm, and all our colours lie there. They take the bend as a sign that acetone can break from two excited states [@blitz2006]. Keep this in mind for the table below.
 
 ::: figure fig:qyd-against-colour {fig=p9-05-acetone-against-colour width=1}
-Acetone at 295 K, drawn back to no helium. The yield at 248 nm is set to 1. Each dot is our own fit of a straight line through the points of one colour, and the doubt of the fit is smaller than the dot [@link2025]. A photon of 302 nm is about ten times as good as one of 320 nm.
+Acetone at 295 K, drawn back to no helium. The yield at 248 nm is set to 1. Each dot is our own fit of a straight line through the points of one colour, and the doubt of the fit is smaller than the dot [@link2025]. On these lines a photon of 302 nm is about ten times as good as one of 320 nm.
 :::
 
 Look at the scale in @fig:qyd-against-colour. At 302 nm the yield is 2.89 times that at 248 nm. This is no contradiction. At 248 nm a photon brings so much energy that many acetyl radicals fall apart again. At 302 nm it brings 86 kJ/mol less, and nearly all acetyl radicals stay whole. So you count more of them.
@@ -58,9 +60,9 @@ The same points on three scales. The axis has equal steps for equal factors, so 
 | 325 | 0.211 ± 0.005 | 0.078 | 0.095 | 0.113 |
 | 327.5 | 0.133 ± 0.006 | 0.049 | 0.060 | 0.071 |
 
-Table: Yields of whole acetyl radicals at 295 K without helium, on three scales. The doubts are only those of our lines. At several colours the points scatter more than their own errors allow, so the true doubts are larger.
+Table: Yields of whole acetyl radicals at 295 K without helium, on three scales. The doubts are only those of our straight lines, and the true ones are larger, because the points bend. If only the points with little helium count, below 4 × 10¹⁷ atoms in a cubic centimetre, the value for 302 nm stays within 3 percent. The values from 308 to 325 nm grow by 20 to 50 percent.
 
-Which sentences can you defend, whatever the scale is? "Light of 302 nm is about ten times as good as light of 320 nm." This is a *ratio*, and the scale drops out: $2.89/0.299 = 9.7$. Which sentences hang on the scale? "Every photon of 302 nm breaks a molecule." On one scale this may be so, and on the others the sentence is nonsense, as you will see now.
+Which sentences can you defend, whatever the scale is? "Light of 302 nm is about ten times as good as light of 320 nm." This is a *ratio*, and the scale drops out: $2.89/0.299 = 9.7$. (With only the points of little helium it would be about 7. That is a doubt of the shape, and no scale can mend it.) Which sentences hang on the scale? "Every photon of 302 nm breaks a molecule." On one scale this may be so, and on the others the sentence is nonsense, as you will see now.
 
 So a measured curve has a shape and a height, and they come from different experiments. The people who measured the shape are not to blame for the height.
 
@@ -88,7 +90,7 @@ All three published values are above this: 0.37 by a little, 0.45 by a third, 0.
 *Look back.* For the scales 0.45 and 0.535 the first way does not help, because the lowest point itself is at 1.24 and 1.47.
 :::
 
-Then is 0.37 the winner? It would be easy to say so. But go back to the example in Section 1. A laboratory that counted methyl found $x = 0.42$, so 0.58 whole acetyl radicals at 248 nm. Two papers that counted carbon monoxide leave 0.5 to 0.55 in thin gas. These people did not look at 302 nm at all. For them 0.37 is low, though the methyl count has a wide doubt.
+Then is 0.37 the winner? It would be easy to say so. But go back to the example in Section 1. A laboratory that counted methyl found $x = 0.42$, so 0.58 whole acetyl radicals at 248 nm. Two papers that counted carbon monoxide leave 0.5 to 0.55 in thin gas, and for the first of them the archive has 0.45 [@link2025]. These people did not look at 302 nm at all. For them 0.37 is low, though the methyl count has a wide doubt.
 
 So one kind of experiment asks for a reference of at most 0.35, and another kind asks for 0.45 to 0.58. Both cannot be right as they stand, and no arithmetic in this book will tell you which. Somewhere there is an error that nobody has found yet. What helps then is a measurement that does not use the 248 nm at all. There is one. In 2013 V. Khamaganov and J. Crowley measured at 300 and 308 nm and used chlorine as their counter of photons. Their yields agreed with the formula that Blitz and colleagues had made for theirs [@khamaganov2013]. This speaks for the *height* of the Blitz curve near 300 nm. About 248 nm it says nothing.
 

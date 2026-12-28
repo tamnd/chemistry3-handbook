@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p9-02-map-drawn-step-by-step from figs/P9/p9-02-maps.py, function whole; fig:jab-map -->
-<metadata id="m3-figure">{"name": "p9-02-map-drawn-step-by-step", "source": "figs/P9/p9-02-maps.py", "function": "whole", "labels": ["fig:jab-map"], "sha256": "73c1c66eb1e3e0bef4b9aca992f2719486dcaac7c793ed7de5071e8fc1b52dc8", "kind": "drawing", "alt": "An energy map with three heavy lines above one another, S0, S1 and S2, and T1 at the side below S1. Thin rungs stand above each line. A straight arrow goes up to S2. A wavy arrow goes sideways to a high rung of S1, another one down to its lowest rung. From there go a straight arrow down for the glow, a wavy arrow down for heat, and a dashed arrow to the side to T1."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-map-drawn-step-by-step", "source": "figs/P9/p9-02-maps.py", "function": "whole", "labels": ["fig:jab-map"], "sha256": "a267e387d1d100d77c66e832a4b2fa0080bb544343f47e77dcd6d40b6ba4a462", "kind": "drawing", "alt": "An energy map with three heavy lines above one another, S0, S1 and S2, and T1 at the side below S1. Thin rungs stand above each line. A straight arrow goes up to S2. A wavy arrow goes sideways to a high rung of S1, another one down to its lowest rung. From there go a straight arrow down for the glow, a wavy arrow down for heat, and a dashed arrow to the side to T1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="169.27pt" viewBox="0 0 359 169.27">
 <!-- figure p9-02-check-which-dye from figs/P9/p9-02-graphs.py, function which; fig:jab-check-dyes -->
-<metadata id="m3-figure">{"name": "p9-02-check-which-dye", "source": "figs/P9/p9-02-graphs.py", "function": "which", "labels": ["fig:jab-check-dyes"], "sha256": "ca29d38b0468b6ac3c500afd8740d0e547e66420952ea35100004ac9d6e080b6", "kind": "graph", "alt": "Bars for two invented dyes, in units of ten to the eighth per second. Dye A: light 4, loss 1. Dye B: light 6, loss 6."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-check-which-dye", "source": "figs/P9/p9-02-graphs.py", "function": "which", "labels": ["fig:jab-check-dyes"], "sha256": "e1949543b93a4ad9572f6a7f6eaa615d02a430a6aaadb096db2aa4762ba0001b", "kind": "graph", "alt": "Bars for two invented dyes, in units of ten to the eighth per second. Dye A: light 4, loss 1. Dye B: light 6, loss 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
