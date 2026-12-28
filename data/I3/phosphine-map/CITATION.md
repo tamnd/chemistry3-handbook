@@ -32,7 +32,7 @@
 
 ## Uncertainty
 
-- No person has compared the typed tables with their sources a second time.
+- An AI agent compared the typed tables with their sources a second time on 28 December 2026 and read the six heats a second time from the plot. No person has done it.
 - One source gives 179 degrees for tricyclohexylphosphine, three give 170. We use 170.
 - The angles of P(OMe)3, PH3 and others were read from models in the hand. A computation of 2019 finds much larger ones for P(OMe)3, 153 to 169 degrees.
 - Hydrogen atoms in a crystal from X-rays stand a little too near to their carbon atom, or were put there by a rule. So a cone from a crystal is good to a few degrees.

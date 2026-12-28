@@ -26,7 +26,7 @@ The three numbers of this chapter: how you get each of them, what it does, and w
 | --- | --- | --- |
 | "high number, strong giver" | the order is turned round | say "low number, rich metal" |
 | "$\ce{PF3}$ gives nothing" | a sum read as one part | say what the metal has, not who did it |
-| a share of 35 percent for 72° | the half angle halved again | put $\theta/2$ into the cosine, once |
+| a share of 35 percent for a cone of 72° | the whole angle stands in the cosine | put $\theta/2$ into the cosine; 72° cover 10 percent |
 | the cones say no, the crystal says yes | the groups mesh | use cones to compare, and not to count to the last percent |
 | two tables, two angles for one phosphine | another distance, or another way to place the groups | look how it was measured |
 | "the larger one gives more" | only one family was looked at | put fluorine on the map |

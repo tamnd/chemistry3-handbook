@@ -649,8 +649,28 @@
     vi: xúc tác metallocen
   forms:
     en: [metallocene catalysts]
-  home: I3/12-making-chains
+  home: I3/12-making-chains/03-two-tilted-rings
   prerequisites: [sandwich-complex, tacticity]
+- id: single-site-catalyst
+  term:
+    en: single-site catalyst
+    vi: xúc tác một loại tâm
+  forms:
+    en: [single-site catalysts]
+  home: I3/12-making-chains/03-two-tilted-rings
+  prerequisites: [metallocene-catalyst]
+- id: site-control
+  term:
+    en: site control
+    vi: điều khiển bởi tâm xúc tác
+  home: I3/12-making-chains/03-two-tilted-rings
+  prerequisites: [tacticity]
+- id: chain-end-control
+  term:
+    en: chain-end control
+    vi: điều khiển bởi đầu mạch
+  home: I3/12-making-chains/03-two-tilted-rings
+  prerequisites: [tacticity]
 - id: olefin-metathesis
   term:
     en: olefin metathesis

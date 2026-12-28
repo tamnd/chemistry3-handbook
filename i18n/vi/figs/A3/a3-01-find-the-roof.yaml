@@ -1,0 +1,7 @@
+"Two graphs of a signal with a roof at 1 volt. Left, with the gain 1: the large peak is 0.5 volts high, and at the place of the small one there is hardly more than the noise. Right, with the gain 20: the small peak is clear, 0.4 volts high, and the large one is cut off flat at the roof. A model.": "Hai đồ thị của một tín hiệu có trần ở 1 vôn. Trái, hệ số khuếch đại 1: pic lớn cao 0,5 vôn, còn ở chỗ của pic nhỏ hầu như chỉ có nhiễu. Phải, hệ số khuếch đại 20: pic nhỏ hiện rõ, cao 0,4 vôn, còn pic lớn bị trần cắt phẳng. Một mô hình."
+"voltage, V": "điện áp, V"
+"time": "thời gian"
+"gain 1": "khuếch đại 1 lần"
+"roof": "trần"
+"gain 20": "khuếch đại 20 lần"
+"model": "mô hình"

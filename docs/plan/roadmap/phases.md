@@ -100,7 +100,7 @@ Total: 15 volumes, 9,399 pages.
 | Order | Volume | Pages | Dependents | Prerequisites |
 | --- | --- | --- | --- | --- |
 | 1 | P8 Surface and Colloid Chemistry | 400 | 27 | P7 |
-| 2 | M2 Solid State Chemistry | 440 | 26 | I2, P3 |
+| 2 | M2 Solid State Chemistry | 692 | 26 | I2, P3 |
 | 3 | O4 Organic Synthesis | 480 | 24 | O3, A2 |
 | 4 | Q2 Computational Chemistry | 440 | 23 | P6, F5 |
 | 5 | M3 Materials Chemistry | 460 | 23 | M1, M2 |
@@ -114,7 +114,7 @@ Total: 15 volumes, 9,399 pages.
 | 13 | T5 Catalysis | 420 | 8 | I2, O3 |
 | 14 | O5 Heterocyclic Chemistry | 420 | 6 | O3 |
 
-Total: 14 volumes, 6,260 pages.
+Total: 14 volumes, 6,512 pages.
 
 ### Phase 7: graduate
 

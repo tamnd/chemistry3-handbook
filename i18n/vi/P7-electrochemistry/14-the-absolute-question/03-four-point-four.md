@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Hai nguồn cẩn thận, hai con số, và một khoảng cách 0,17 V. Đó là 16 kJ/mol, và một chữ số sai không giải thích nổi. Phải chăng chúng trả lời hai câu hỏi khác nhau?
 
-## Có da hay không có da? {#sec:abs-skin-in-or-out}
+## Tính lớp da hay không? {#sec:abs-skin-in-or-out}
 
 Hãy nhìn xem hai nguồn đến được với proton bằng cách nào. Qua cánh cửa thuỷ ngân, dung dịch là một chất lỏng thật có mặt thật. Electron chờ ở bên ngoài mặt ấy. Vậy đường vào hay đường ra đều đi qua lớp da, và bậc của lớp da nằm trong con số.
 
@@ -71,7 +71,7 @@ Hãy so bạc với bạc. *Cặp* bạc có mức −5,24 eV. *Kim loại* bạ
 Một kim loại và một cặp chất. Bên trái: khi còn rời nhau, mỗi bên có mức riêng. Bên phải: sau khi chạm nhau. Một ít electron đã đi xuống phía cặp chất, kim loại thành dương, và mọi mức của nó cùng dịch chuyển cho đến khi hai bên bằng nhau. Một cặp do chúng tôi đặt ra.
 :::
 
-## Một chất rắn bên cạnh một cặp {#sec:abs-a-solid-beside}
+## Chất rắn cạnh một cặp chất {#sec:abs-a-solid-beside}
 
 Trong kim loại, các mức được lấp đầy đến một cái mép, và ngay trên mép ấy là các mức trống. Trong một [chất bán dẫn]{.idx} như silicon thì có một khe giữa các mức đầy và các mức trống. Đỉnh của các mức đầy và đáy của các mức trống là hai mép của khe. Tập P19 sẽ nói cho bạn vì sao. Ở đây ta lấy hai con số từ một bảng: trong silicon, các mức trống bắt đầu ở 4,05 eV dưới khoảng trống không [@wikipediaworkfunction2026], và khe rộng 1,12 eV [@wikipediasilicon2026].
 

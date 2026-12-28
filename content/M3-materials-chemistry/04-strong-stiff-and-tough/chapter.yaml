@@ -1,0 +1,41 @@
+title: Strong, Stiff and Tough
+budget: 46
+concepts: [mechanical-stress, mechanical-strain, young-modulus, yield-strength, tensile-strength, hardness, stress-concentration, fracture-toughness]
+figures:
+  - m3-04-opening-eleven-bars
+  - m3-04-three-views-a-bar
+  - m3-04-force-to-stress
+  - m3-04-springs-between-atoms
+  - m3-04-ladder-of-moduli
+  - m3-04-check-which-wire
+  - m3-04-real-curve-of-steel
+  - m3-04-build-the-curve
+  - m3-04-offset-of-two-in-a-thousand
+  - m3-04-eleven-strengths
+  - m3-04-one-modulus-that-wanders
+  - m3-04-why-the-modulus-is-wrong
+  - m3-04-check-read-the-curve
+  - m3-04-three-words-on-one-curve
+  - m3-04-four-materials
+  - m3-04-hard-is-not-strong
+  - m3-04-check-right-word
+  - m3-04-lines-of-force-round-a-hole
+  - m3-04-three-at-a-hole
+  - m3-04-sharp-end-high-stress
+  - m3-04-round-corner-of-a-window
+  - m3-04-check-where-it-tears
+  - m3-04-energy-of-a-crack
+  - m3-04-crack-against-stress
+  - m3-04-griffiths-fibres
+  - m3-04-thin-means-short-cracks
+  - m3-04-check-which-crack
+  - m3-04-four-ways-to-be-tough
+  - m3-04-glass-under-pressure
+  - m3-04-lab-cut-or-hole
+  - m3-04-lab-first-place
+  - m3-04-error-strong-means-hard
+  - m3-04-problem-lid-of-a-bag
+  - m3-04-summary-tou
+sims: []
+data: [M3/tensile-class-bars, M3/griffith-fibres, M3/soft-solids]
+sources: [griffith1921, holthusen2026, katz2000, schuster2026, su2026, wikipediafracturemechanics2026, wikipediafracturetoughness2026, wikipediamohs2026, wikipedianacre2026, wikipediastressconcentration2026, wikipediatemperedglass2026, wikipediatensilestrength2026, wikipediathermalexpansion2026, wikipediayoungsmodulus2026]

@@ -10,3 +10,4 @@ open: true
 note: "NASA TM X-71546. The abstract and the results were read."
 uses:
   M2/11: "The conductivity of a crystal of sodium beta-alumina and the hill of 3.65 kcal/mol."
+  M2/99: "The hill in beta-alumina, in the table of ions that walk."
