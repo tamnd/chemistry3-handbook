@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-12-three-seas from figs/T2/t2-12-three-seas.py, function views; fig:mbr-three-seas -->
-<metadata id="m3-figure">{"name": "t2-12-three-seas", "source": "figs/T2/t2-12-three-seas.py", "function": "views", "labels": ["fig:mbr-three-seas"], "sha256": "5201c97378f6f30ffbd683541d7b23d4416d6e27666fcc90f327ba522da2358c", "kind": "graph", "sidecar": "ffa7917f8f64d0f5fc76374c9fe056958f114dbbbba0fd61848d1b98e8f03719", "alt": "The osmotic pressure against the salt from 0 to 45 grams in a kilogram. A dashed line rises to 37 bar, a solid line a tenth lower. Three dots lie on the solid line: Baltic Sea at 7 grams and 5.0 bar, ocean at 35 grams and 25.8 bar, Red Sea at 40 grams and 29.5 bar."}</metadata>
+<metadata id="m3-figure">{"name": "t2-12-three-seas", "source": "figs/T2/t2-12-three-seas.py", "function": "views", "labels": ["fig:mbr-three-seas"], "sha256": "5201c97378f6f30ffbd683541d7b23d4416d6e27666fcc90f327ba522da2358c", "kind": "graph", "sidecar": "ad01674c7b7082b24911aff94f29c053647081c69ff741d0f2ec91897caf3d79", "alt": "The osmotic pressure against the salt from 0 to 45 grams in a kilogram. A dashed line rises to 37 bar, a solid line a tenth lower. Three dots lie on the solid line: Baltic Sea at 7 grams and 5.0 bar, ocean at 35 grams and 25.8 bar, Red Sea at 40 grams and 29.5 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

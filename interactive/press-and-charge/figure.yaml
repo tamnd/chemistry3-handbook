@@ -1,0 +1,40 @@
+# M2, Chapter 14. A plate of cold quartz pressed from two sides. A part of it is a twin, in which plus and minus change places. The still picture is
+# figs/M2/m2-14-press-and-charge.py. The checks: with a share s of twin the charge is 1 - 2 s of that of a plate without a twin.
+inputs:
+  - key: twin
+    label: {en: "Rows of the twin, of 10", vi: "Số hàng của song tinh, trên 10"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: charge
+    label: {en: "Charge on the right side, percent of a plate without a twin", vi: "Điện tích ở mặt phải, phần trăm so với tấm không có song tinh"}
+    digits: 0
+say:
+  one:
+    en: "One crystal, one lean. All arrows point to the right, and they add up."
+    vi: "Một tinh thể, nghiêng một chiều. Mọi mũi tên chỉ sang phải và cộng lại với nhau."
+  part:
+    en: "The twin works against the rest. A part of the charge is lost."
+    vi: "Phần song tinh làm ngược lại phần kia. Một phần điện tích mất đi."
+  none:
+    en: "Half and half. Each arrow has a partner that takes it back, and the plate is silent."
+    vi: "Mỗi bên một nửa. Mũi tên nào cũng có một mũi tên khác xóa nó đi, và tấm tinh thể im lặng."
+  less:
+    en: "Now the twin is the larger part, and the right side becomes negative."
+    vi: "Bây giờ song tinh là phần lớn hơn, và mặt phải trở thành âm."
+  other:
+    en: "One crystal again, with the other lean. The voltage is as large as at the start, with the other sign."
+    vi: "Lại là một tinh thể, nghiêng theo chiều kia. Điện áp lớn như lúc đầu, nhưng ngược dấu."
+checks:
+  - in: {twin: 0}
+    out: {charge: 100, say: one}
+  - in: {twin: 3}
+    out: {charge: 40, say: part}
+  - in: {twin: 5}
+    out: {charge: 0, say: none}
+  - in: {twin: 8}
+    out: {charge: -60, say: less}
+  - in: {twin: 10}
+    out: {charge: -100, say: other}

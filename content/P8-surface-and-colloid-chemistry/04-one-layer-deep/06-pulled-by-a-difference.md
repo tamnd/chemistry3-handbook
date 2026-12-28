@@ -29,9 +29,9 @@ Now we can go back to the pond. Why does a layer of 2.5 nm stop a wave? Franklin
 A wave does more than lift the water. It also stretches the surface in one place and squeezes it in another. On clean water this does not matter. New molecules come up from inside, or go down, and the tension stays the same everywhere. A layer that cannot dissolve does not have this way out. Where the wave stretches it, there are fewer molecules on each patch, and the tension goes up. Where the wave squeezes it, the tension goes down. So there is a difference, and it pulls the surface back, against the wave [@mathijssen2023].
 
 ::: example ex:lyr-stiff-layer (How stiff is a layer?)
-Take palmitic acid at 16 °C. Between 0.20 and 0.15 nm² for each molecule the film pressure goes from 6 to 49 mN/m. A wave stretches the surface by one percent. How much does the tension change?
+Take palmitic acid at 16 °C. Between 0.20 and 0.15 nm² for each molecule the film pressure goes from 8 to 53 mN/m. A wave stretches the surface by one percent. How much does the tension change?
 
-*Stretching in small steps.* The share by which the area shrinks from 0.20 to 0.15 is $\ln(0.20/0.15) = 0.29$ when we add up all small steps. For this the tension changes by 43 mN/m. One percent gives $0.01\times43/0.29 = \qty{1.5}{mN/m}$.
+*Stretching in small steps.* The share by which the area shrinks from 0.20 to 0.15 is $\ln(0.20/0.15) = 0.29$ when we add up all small steps. For this the tension changes by 45 mN/m. One percent gives $0.01\times45/0.29 = \qty{1.6}{mN/m}$.
 
 *Look back.* On clean water the same stretch gives nothing. Now take a ripple 10 cm long. From its stretched to its squeezed place it is 5 cm, and the tension differs by about 3 mN/m. The pull is $0.003/0.05 = \qty{0.06}{Pa}$, back and forth with each wave. The surface can hardly move to the side any more. It becomes a wall, and the water rubs against it.
 :::
@@ -48,18 +48,18 @@ Wine in a glass, from the front and from the side. In the thin film the alcohol 
 
 Somebody has poured wine, and after a minute drops run down the inside of the glass, above the wine. More drops follow, and nobody moves the glass. Who lifts the wine?
 
-Wine is water with about a tenth of alcohol. Water with 10 percent of alcohol by mass has only 55.4 mN/m [@venerus2015]. On the wet wall the wine is a thin film with much surface and little inside. Alcohol leaves it faster than water does, and what stays has more water and so a higher tension. In the glass the wine is deep, and there it stays as it was. So there is low tension below, high tension above, and the film runs *up*.
+Wine is water with about a tenth of alcohol. At 23 °C water has 72.4 mN/m. With 8 percent of alcohol by mass, 50.5 mN/m were measured, and with 18 percent 39.9 [@sykes2020]. A table for 25 °C has 48.1 for 10 percent by mass [@degoede2017]. On the wet wall the wine is a thin film with much surface and little inside. Alcohol leaves it faster than water does, and what stays has more water and so a higher tension. In the glass the wine is deep, and there it stays as it was. So there is low tension below, high tension above, and the film runs *up*.
 
 At a height of about one centimetre the film collects in a ridge. The ridge gets heavy, breaks up into drops, and they run down [@mathijssen2023]. The drying takes heat as well and cools the film, and a cold film has more tension. Measurements with a camera for heat show that this helps a good deal [@venerus2015].
 
 ::: example ex:lyr-tears (Is the pull strong enough?)
-The film is about 30 µm thick and 10 mm high [@venerus2015]. Wine has 973 kg/m³. Which difference of tension carries the film?
+The film is about 30 µm thick and 10 mm high [@venerus2015]. A litre of wine has a mass of about one kilogram. Which difference of tension carries the film?
 
-*The weight.* One metre of width holds $30\times10^{-6}\times0.010 = \qty{3.0e-7}{m^3}$. Its weight is $3.0\times10^{-7}\times973\times9.81 = \qty{2.9e-3}{N}$.
+*The weight.* One metre of width holds $30\times10^{-6}\times0.010 = \qty{3.0e-7}{m^3}$. Its weight is $3.0\times10^{-7}\times1000\times9.81 = \qty{2.9e-3}{N}$.
 
 *The pull.* It acts on the same metre, so $\Delta\gamma = \qty{2.9}{mN/m}$ carries the whole film. A little less is enough, for the glass holds a part of it back.
 
-*Look back.* Pure water has 72.0 mN/m and the wine 55.4. If all the alcohol left the film, the difference would be 16.6. So a small part of the alcohol has to go, and the wine climbs.
+*Look back.* Pure water has 72.0 mN/m and the wine about 48. If all the alcohol left the film, the difference would be 24. So a small part of the alcohol has to go, and the wine climbs.
 :::
 
 ::: remark

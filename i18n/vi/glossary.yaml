@@ -10917,3 +10917,244 @@ entries:
     home: I3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  # M3 Materials Chemistry
+  - en: process, structure, property and performance
+    vi: bốn góc của vật liệu
+    home: M3
+    source: choice of this project
+    note: "process, structure, property and performance: gia công, cấu trúc, tính chất, hiệu năng; no textbook was opened for this term yet"
+  - en: microstructure
+    vi: cấu trúc tế vi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: grain
+    vi: hạt tinh thể
+    home: M3
+    source: choice of this project
+    note: "a block of a solid with one direction of its lattice, not a grain of sand; no textbook was opened for this term yet"
+  - en: grain boundary
+    vi: biên giới hạt
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: porosity
+    vi: độ xốp
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electron microscope
+    vi: kính hiển vi điện tử
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermogravimetry
+    vi: phân tích nhiệt trọng lượng
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: stress
+    vi: ứng suất
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: strain
+    vi: biến dạng tương đối
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Young's modulus
+    vi: môđun Young
+    home: M3
+    source: choice of this project
+    note: "môđun đàn hồi is also in use; no textbook was opened for this term yet"
+  - en: yield strength
+    vi: giới hạn chảy
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tensile strength
+    vi: độ bền kéo
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hardness
+    vi: độ cứng
+    home: M3
+    source: choice of this project
+    note: "the resistance to a scratch or a dent; the stiffness of a spring has the same Vietnamese word in F1, so M3 says môđun for the stiffness of a material; no textbook was opened for this term yet"
+  - en: concentration of stress
+    vi: sự tập trung ứng suất
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fracture toughness
+    vi: độ dai phá huỷ
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: property map
+    vi: bản đồ tính chất
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: performance index
+    vi: chỉ số hiệu năng
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dopant
+    vi: chất pha tạp
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: p-n junction
+    vi: lớp tiếp giáp p-n
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: light-emitting diode
+    vi: điôt phát quang
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dielectric
+    vi: chất điện môi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electric polarization
+    vi: độ phân cực điện
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dielectric breakdown
+    vi: sự đánh thủng điện môi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ferromagnetism
+    vi: tính sắt từ
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: domain
+    vi: đômen
+    home: M3
+    source: choice of this project
+    note: "miền is also in use; a block of a ferroelectric or of a magnet with one direction; no textbook was opened for this term yet"
+  - en: hysteresis
+    vi: hiện tượng trễ
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: coercivity
+    vi: lực kháng từ
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: energy product of a magnet
+    vi: tích năng lượng của nam châm
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: refractive index
+    vi: chiết suất
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: total reflection
+    vi: phản xạ toàn phần
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: optical fibre
+    vi: sợi quang
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: transparent conductor
+    vi: chất dẫn điện trong suốt
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: emissivity
+    vi: độ phát xạ
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermal expansion
+    vi: sự nở nhiệt
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermal shock
+    vi: sốc nhiệt
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermoelectric effect
+    vi: hiệu ứng nhiệt điện
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thin film
+    vi: màng mỏng
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sintering
+    vi: sự thiêu kết
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: printing in layers
+    vi: chế tạo đắp lớp
+    home: M3
+    source: choice of this project
+    note: "in 3D is the everyday name; no textbook was opened for this term yet"
+  - en: composite
+    vi: vật liệu compozit
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: rule of mixtures
+    vi: quy tắc trộn
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: critical length of a fibre
+    vi: chiều dài tới hạn của sợi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: bridging of a crack
+    vi: sự bắc cầu qua vết nứt
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fatigue
+    vi: sự mỏi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fatigue curve
+    vi: đường cong mỏi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: creep
+    vi: sự rão
+    home: M3
+    source: choice of this project
+    note: "từ biến is also in use; no textbook was opened for this term yet"
+  - en: ageing
+    vi: sự lão hoá vật liệu
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: embodied energy
+    vi: năng lượng hàm chứa
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"

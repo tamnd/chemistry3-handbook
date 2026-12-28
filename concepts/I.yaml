@@ -494,13 +494,13 @@
     vi: carbonyl kim loại
   forms:
     en: [metal carbonyls]
-  home: I3/03-carbon-monoxide
+  home: I3/03-carbon-monoxide/01-nickel-as-a-gas
   prerequisites: [ligand, electron-count]
 - id: back-bonding
   term:
     en: back bonding
     vi: liên kết cho ngược
-  home: I3/03-carbon-monoxide
+  home: I3/03-carbon-monoxide/02-giving-and-taking
   prerequisites: [pi-acceptor-ligand, metal-carbonyl]
 - id: hapticity
   term:

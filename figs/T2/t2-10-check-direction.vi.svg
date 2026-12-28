@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-10-check-direction from figs/T2/t2-10-check-direction.py, function views; fig:abx-check-direction -->
-<metadata id="m3-figure">{"name": "t2-10-check-direction", "source": "figs/T2/t2-10-check-direction.py", "function": "views", "labels": ["fig:abx-check-direction"], "sha256": "dbf84b35aa3347f0f324ded70176678bff849a85ce4e3201a22b4e0b6aacb95e", "kind": "graph", "sidecar": "cf1d228cf89880f9a77ab4058bd19cea576d7131252586688a1b238595b68bf8", "alt": "A graph with a rising curve of the agreement and four points. Point A lies far above the curve, B below it, C on it, and D above it."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-check-direction", "source": "figs/T2/t2-10-check-direction.py", "function": "views", "labels": ["fig:abx-check-direction"], "sha256": "dbf84b35aa3347f0f324ded70176678bff849a85ce4e3201a22b4e0b6aacb95e", "kind": "graph", "sidecar": "409429f84cbd280e12b17d18688de377a2dc671e73fd4ae8c0fe41d4bb1c2edc", "alt": "A graph with a rising curve of the agreement and four points. Point A lies far above the curve, B below it, C on it, and D above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

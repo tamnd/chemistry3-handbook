@@ -141,7 +141,7 @@ Và một lời cảnh báo cho phép thử của tâm. Nó không nhìn thấy 
 
 ::: check chk:tac-decides (Ai quyết định?)
 ::: figure fig:tac-check-decides {fig=m1-11-check-who-decides width=1}
-Ba mẫu với các phần của chúng. Bịa ra cho phần tự kiểm tra này.
+Ba mẫu với các phần của chúng. Do chúng tôi đặt ra cho phần tự kiểm tra này.
 :::
 
 1. Hãy làm cả hai phép thử cho A, B và C.

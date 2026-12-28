@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t2-12-thin-things-cost-more from figs/T2/t2-12-thin-things-cost-more.py, function views; fig:mbr-thin-things-cost-more -->
-<metadata id="m3-figure">{"name": "t2-12-thin-things-cost-more", "source": "figs/T2/t2-12-thin-things-cost-more.py", "function": "views", "labels": ["fig:mbr-thin-things-cost-more"], "sha256": "d8836a94b61fc5ee50c794342605d09c591860d15efce50f73213e740cc37f21", "kind": "graph", "sidecar": "2852301582311104510c87ed699c79257bca1bd4ef43b67e42115937ab6e7881", "alt": "A straight line that falls from 34 kJ at a share of one millionth to zero at a pure substance. Three points lie on it: carbon dioxide in air at 19.2 kJ, carbon dioxide in the gas of a chimney at 5.3 kJ and oxygen in air at 3.9 kJ."}</metadata>
+<metadata id="m3-figure">{"name": "t2-12-thin-things-cost-more", "source": "figs/T2/t2-12-thin-things-cost-more.py", "function": "views", "labels": ["fig:mbr-thin-things-cost-more"], "sha256": "d8836a94b61fc5ee50c794342605d09c591860d15efce50f73213e740cc37f21", "kind": "graph", "sidecar": "d1b75b28233b74030abd607061d807f39883ff3f610b7ae9daf97af04d43f885", "alt": "A straight line that falls from 34 kJ at a share of one millionth to zero at a pure substance. Three points lie on it: carbon dioxide in air at 19.2 kJ, carbon dioxide in the gas of a chimney at 5.3 kJ and oxygen in air at 3.9 kJ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

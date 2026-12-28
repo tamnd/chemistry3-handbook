@@ -1,0 +1,4 @@
+co_sits_on,example,band_per_cm,range_from,range_to,stiffness_n_per_m,share_of_free_co
+one metal,[CpFe(CO)2]2,2018,1850,2120,1645,0.887
+two metals,[CpFe(CO)2]2,1826,1700,1850,1347,0.726
+three metals,Cp4Fe4(CO)4,1620,1620,1730,1060,0.571

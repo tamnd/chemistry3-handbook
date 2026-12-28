@@ -10,6 +10,10 @@ Franklin's letter was printed in the *Philosophical Transactions* of 1774. He te
 Of Gorter and Grendel's paper we have read the abstract, and the story of its errors in a later review [@gorter1925; @wang2013]. Of the paper of 1997 on the coffee ring we have seen only the title, and we tell its content from a review [@deegan1997; @mathijssen2023].
 :::
 
+## Two sources that disagree
+
+The paper on tears of wine from which we have the thickness of the film prints 55.4 mN/m for water with 10 percent of alcohol by mass at 25 °C [@venerus2015]. The two sources in @sec:lyr-tears-in-a-glass do not agree with it. One measured 58.0 mN/m at 4 percent and 50.5 at 8 percent [@sykes2020], so 55.4 would belong to 5 or 6 percent. The other has 48.1 at 10 percent [@degoede2017]. We use these two. The table of 1995 on which both lean was not open to us [@vazquez1995].
+
 ## What the simple story leaves out
 
 - *Tilted chains.* The chains in a solid layer do not always stand upright. In layers of fatty acids at a middle pressure they lean, and at a high pressure they stand up [@fazio1997]. The area at the first contact is then larger than the ground of the chain.
@@ -25,7 +29,7 @@ Of Gorter and Grendel's paper we have read the abstract, and the story of its er
 
 @lab:lyr-slope-of-sds uses a table that a national institute put together from the best measurements up to 1971. Several laboratories stand behind it, and yet the points lie within 0.3 mN/m of one line. This is rare.
 
-The points in @fig:lyr-push-the-barrier were read by a program from the printed graphs of 1917. No second person has read them again. We expect an error of about 0.5 mN/m and 0.003 nm².
+The points in @fig:lyr-push-the-barrier were read by a program from the printed graphs of 1917. A second AI agent compared about ten of them by eye with the scan, and they agreed. No person has read them again. We expect an error of about 0.5 mN/m and 0.003 nm².
 
 ## For teachers
 
@@ -45,7 +49,7 @@ The film pressure is also called *surface pressure* and is often written $\pi$. 
 
 ## Where it goes on
 
-Chapter 5 asks how much a solid surface takes from a gas, one layer deep and again with a price for each seat. Chapter 8 starts where our straight line ends, at the kink. In Chapter 13 a layer that pulls back keeps the wall of a foam from breaking. Two layers with their tails together are the wall of a cell in B1, Chapter 11. The layer that spreads at a rim is also at work in washing (@sec:wtn-washing).
+Chapter 5 asks how much a solid surface takes from a gas, one layer deep and again with a price for each seat. Chapter 8 starts where our straight line ends, at the kink. In Chapter 12 a layer that pulls back keeps the wall of a foam from breaking. Two layers with their tails together are the wall of a cell in B1, Chapter 11. The layer that spreads at a rim is also at work in washing (@sec:wtn-washing).
 
 ## Talk about it
 

@@ -1,0 +1,11 @@
+key: cod9012005
+type: web
+title: "Crystallography Open Database, entry 9012005: white tin"
+publisher: Crystallography Open Database
+year: 1949
+url: https://www.crystallography.net/cod/9012005.html
+accessed: 2026-12-28
+open: true
+note: "I 41/a m d, a = 5.83146 Å, c = 3.18129 Å, 298.15 K. The entry takes them from M. E. Straumanis, Journal of Applied Physics 20, 1949, pages 726 to 734. The file may be used if the paper is named."
+uses:
+  M2/14: "The cell of white tin."

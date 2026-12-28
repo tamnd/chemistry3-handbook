@@ -110,8 +110,8 @@ and divided by 76.8 this is 0.63. The $\mathrm{Pe}$ that belongs to it is 1.6.
 
 *The fast run.* The mean is 2.54 h, the spread 0.70, and $\mathrm{Pe}$ is 1.2.
 
-*Both are nearer to a tank than to a tube.* In a plant with grains of one size you would call it a bad bed. In a mine nobody can choose, for the rock comes as it breaks. Is the difference between 1.6 and 1.2 real? We would not bet on it. In @sec:bds-real-column the slow run had 1.3, with all readings in place of 13, and other choices for the zero moved it up to 2.0.
+*Both are nearer to a tank than to a tube.* In a plant with grains of one size you would call it a bad bed. In a mine nobody can choose, for the rock comes as it breaks. Is the difference between 1.6 and 1.2 real? We would not bet on it. In @sec:bds-real-column the slow run had 1.3, with all readings in place of 13, and a cut at three mean times moved it up to 2.2. With another zero no $\mathrm{Pe}$ fitted at all.
 
-*The liquid.* The tracer was salt, and the liquid was water. Water divided by flow gives 9.4 h and 3.4 h. The means are 0.94 and 0.74 of that. In the fast run a quarter of the water seems not to take part. Where is it? It stands in corners, and its salt comes so slowly that we lost it in the last points of the curve.
+*The liquid.* The tracer was salt, and the liquid was water. Water divided by flow gives 9.4 h and 3.4 h. The means are 0.94 and 0.74 of that. In the fast run a quarter of the water seems not to take part. It may stand in corners, and its salt may come so slowly that we lost it in the last points of the curve. But look at the zero first. With the level before the salt as zero, the means are 10.0 h and 3.0 h, and most of the missing water is back. From this curve nobody can tell the two stories apart.
 
 *It did not work?* If your spread came out above 1, look at the second row again. Its first value is 0, because the hour is 0. If your mean is near 9.4, you computed the space time and not the area.

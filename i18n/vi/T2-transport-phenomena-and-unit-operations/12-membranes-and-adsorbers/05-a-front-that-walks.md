@@ -50,7 +50,7 @@ Trong một nghiên cứu truy cập mở, một tầng zeolite 13X dài 273 mm,
 *Có phải công thức sai không?* Không. 3,6 giờ là của điểm giữa ranh giới. Chân của nó đến sớm hơn, vài phút hoặc nửa giờ.
 :::
 
-Cũng trong nghiên cứu ấy, có những nhiệt kế nằm trong tầng hạt. Lúc đầu chúng chỉ 21 °C, và khi ranh giới đi qua, chúng chỉ 51 đến 55 °C. Một phân tử đậu xuống mặt thì toả nhiệt. Tầng hạt ấm giữ được ít hơn, nên ranh giới trong một tầng hạt thật rộng hơn một ranh giới không có nhiệt này.
+Cũng trong nghiên cứu ấy, có những nhiệt kế nằm trong tầng hạt. Lúc đầu tầng hạt ở 21 °C, và khi ranh giới đi qua, số chỉ của chúng lên 51 đến 55 °C. Một phân tử đậu xuống mặt thì toả nhiệt. Tầng hạt ấm giữ được ít hơn, nên ranh giới trong một tầng hạt thật rộng hơn một ranh giới không có nhiệt này.
 
 ## Vì sao có ranh giới vẫn gọn {#sec:mbr-sharp-fronts}
 
@@ -81,7 +81,7 @@ Hãy lấy một tầng hạt 2 m và một ranh giới dài 0,4 m, đi 0,18 m m
 
 Phần mất là của *ranh giới*, không phải của tầng hạt. Trong một tầng dài gấp đôi, vẫn chỉ mất 0,2 m, và như thế chỉ là 5 phần trăm. Vậy tầng hạt dài dùng chất rắn tốt hơn. Nhưng bơm phải trả cho độ dài, như Chương 6 đã chỉ ra.
 
-Và lối ra không báo trước điều gì cho đến khi chân ranh giới tới nơi. Ngày tốt cuối cùng, khí vẫn sạch như ngày đầu. Vì thế không ai tin một tầng hạt chỉ vì hôm qua nó còn làm việc.
+Và lối ra không báo trước điều gì cho đến khi chân ranh giới tới nơi. Ngày tốt cuối cùng, khí vẫn sạch như ngày đầu. Vì thế không ai tin một tầng hạt chỉ vì hôm qua nó còn chạy tốt.
 
 ::: check chk:a-front-that-walks
 @fig:mbr-check-change-over cho thấy đường cong thoát của hai tầng hạt dài như nhau và cùng một chất rắn.

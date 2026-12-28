@@ -35,7 +35,7 @@ Mô hình hoà tan và khuếch tán chỉ là một mô hình. Người ta đã
 
 Ở đây chữ $q$ là một lượng cho mỗi kilôgam. Ở Chương 3, $J_q$ là mật độ dòng nhiệt. Chữ $A$ là hệ số của một cái màng, không phải diện tích. Hãy để cả lớp đọc đơn vị mỗi lần.
 
-Ranh giới trong chương này giữ nguyên hình dạng. Với một đường lượng giữ thẳng thì không như thế, và tầng hạt làm việc như một cột sắc kí. Tập A3 có mặt kia của cùng cân bằng ấy.
+Ranh giới trong chương này giữ nguyên hình dạng. Với một đường lượng giữ thẳng thì không như thế, và tầng hạt làm việc như một cột sắc kí. Tập A3 trình bày mặt kia của chính cân bằng ấy.
 :::
 
 ## Chương này dẫn đến đâu

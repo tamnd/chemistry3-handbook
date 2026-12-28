@@ -41,7 +41,7 @@ Three vessels had salt in them and are washed with plain water. The curves show 
 
 ## A real column {#sec:bds-real-column}
 
-So much for round grains and a gas. In Cape Town, Evgeniy Cherkaev filled columns with *broken ore*: lumps from dust up to 26.5 mm, as they come from the crusher [@cherkaev2019]. The columns were 30 cm high and 20 cm wide. Water dripped onto the middle of the top and ran down through the rock, with air in the other gaps. In a mine such rock lies in heaps 6 to 30 metres high, and the liquid that trickles through them dissolves the metal. The question of the study was: does the liquid get everywhere?
+So much for round grains and a gas. In Cape Town, Alexey Cherkaev filled columns with *broken ore*: lumps from dust up to 26.5 mm, as they come from the crusher [@cherkaev2019]. The columns were 30 cm high and 20 cm wide. Water dripped onto the middle of the top and ran down through the rock, with air in the other gaps. In a mine such rock lies in heaps 6 to 30 metres high, and the liquid that trickles through them dissolves the metal. The question of the study was: does the liquid get everywhere?
 
 First the water had salt in it, for so long that the whole column was salty. Then, at one stroke, plain water came. From then on the salt had to leave, and a cell at the outlet read how much was still on its way.
 
@@ -59,7 +59,7 @@ $$ \sigma^2 = 2\int_0^\infty t\,S(t)\,\mathrm{d}t - \bar t^{\,2} . $$ {#eq:bds-s
 
 *What we expect.* Water divided by flow gives $0.89/0.0950 = \qty{9.4}{h}$.
 
-*The mean.* The area below the slow curve of @fig:bds-cape-town-pulse is 8.6 h. That is 8 percent less than expected.
+*The mean.* The area below the slow curve of @fig:bds-cape-town-pulse is 8.6 h. That is 8 percent less than expected. We shall see below that such a difference is too small to mean anything here.
 
 *The spread.* The second integral gives $\sigma^2 = 0.68\,\bar t^{\,2}$.
 
@@ -68,7 +68,7 @@ $$ \sigma^2 = 2\int_0^\infty t\,S(t)\,\mathrm{d}t - \bar t^{\,2} . $$ {#eq:bds-s
 *Look back.* A column 30 cm high with lumps of 1 to 2 cm should be some 20 cups in a row, with $\mathrm{Pe} \approx 40$. We found a number close to one. This bed is nearer to a stirred tank than to a tube!
 :::
 
-Nobody stirs in there. So what happened? Try the model line in @fig:bds-cape-town-fit. A wait of 1.5 hours and then *one* tank of 7.1 hours goes through all points, never more than 0.06 away. The fit is close, and it is wrong as a story. There is no tank in the column.
+Nobody stirs in there. So what happened? Try the model line in @fig:bds-cape-town-fit. A wait of 1.5 hours and then *one* tank of 7.1 hours goes through all points, never more than 0.07 away. The fit is close, and it is wrong as a story. There is no tank in the column.
 
 ::: figure fig:bds-cape-town-fit {fig=t6-11-cape-town-fit width=1}
 The slow run again, with a model line. The line fits well. What it tells about the column is another matter.
@@ -76,7 +76,13 @@ The slow run again, with a model line. The line fits well. What it tells about t
 
 Look at what the liquid does. It drips onto one place. It wets some channels, and some of them are short and wide, and others long and thin. It fills only a tenth of the room, and between lumps it stands still in corners. Water that takes the short way is out after two hours, and water in a corner waits for a day. *Many ways of different length, side by side, look like one stirred tank.* Cherkaev himself warns of this trap. The curve tells you how long the parts stay. It does not tell you why (@sec:rtd-short-cut, @sec:rtd-dead).
 
-And how sure is the number? We tried. If you take the level just before the salt as the zero, and not the last value, the spread is 1.02 and not 0.68. If you cut the curve at three mean times, $\mathrm{Pe}$ becomes 1.6 to 2.0. So the honest answer is "about one, within a factor of two". For a question like *tube or tank?* this is good enough.
+And how sure is the number? We tried three things with the same data.
+
+- *Cut the end off.* If the curve stops after three mean times, $\mathrm{Pe}$ is 2.2 and not 1.3.
+- *Take another zero.* We called the last reading zero. If you take the level just before the salt, the mean is 10.0 h and not 8.6 h, and the spread is 1.02. Then no $\mathrm{Pe}$ fits, because @eq:bds-spread-and-peclet never gives more than 1.
+- *Take another column.* The study has a second one with rock. Its spread, with the last reading as zero, is 1.11 in the slow run and 0.85 in the fast one. For the first of them no $\mathrm{Pe}$ fits, and for the second it is 0.5.
+
+So the honest answer is "somewhere between 0 and 3, and far from 40". For a question like *tube or tank?* this is good enough. It is not good enough for a second digit, and not for a comparison of two columns.
 
 ::: check chk:bds-ways-through-a-bed
 1. Give each curve in @fig:bds-check-which-column its vessel: a column 100 grains high, a column 6 grains high, a stirred tank.

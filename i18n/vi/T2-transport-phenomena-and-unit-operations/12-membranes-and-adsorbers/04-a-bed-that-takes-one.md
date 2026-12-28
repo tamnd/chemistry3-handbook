@@ -11,10 +11,10 @@ Hãy đổ đầy một ống thuỷ tinh bằng những viên trắng nhỏ. Tr
 ## Những căn phòng có cửa cùng một cỡ {#sec:mbr-rooms}
 
 ::: figure fig:mbr-zeolite-cage {fig=t2-12-zeolite-cage width=1}
-Một căn phòng của loại zeolite trong mục này. Mỗi góc là một nguyên tử silicon hoặc aluminium (nhôm); các nguyên tử oxygen ở giữa không được vẽ. Vẽ theo hình dạng lí tưởng, không phải theo một cấu trúc đo được.
+Một căn phòng của loại zeolite trong mục này. Mỗi góc là một nguyên tử silicon hoặc nhôm; các nguyên tử oxygen ở giữa không được vẽ. Vẽ theo hình dạng lí tưởng, không phải theo một cấu trúc đo được.
 :::
 
-Khí ở bên trong. Những viên ấy làm bằng *zeolite*, một loại tinh thể có phòng ở trong. Ở loại bán ra với tên 13X, mỗi phòng rộng 12 Å, và bốn cửa tròn dẫn sang các phòng bên cạnh. Mỗi cửa rộng 7,4 Å [@wikipediafaujasite2026]. Một phân tử carbon dioxide hay nitrogen (nitơ) chỉ rộng chừng nửa cái cửa, nên cả hai đều vào được.
+Khí ở bên trong. Những viên ấy làm bằng *zeolite*, một loại tinh thể có phòng ở trong. Ở loại bán ra với tên 13X, mỗi phòng rộng 12 Å, và bốn cửa tròn dẫn sang các phòng bên cạnh. Mỗi cửa rộng 7,4 Å [@wikipediafaujasite2026]. Một phân tử carbon dioxide hay nitơ chỉ rộng chừng nửa cái cửa, nên cả hai đều vào được.
 
 Vậy kích thước không chọn gì cả. Thế cái gì chọn? Trong phòng có các ion natri, và chúng để lộ ra ngoài. Phân tử carbon dioxide có phần giữa mang điện dương và hai đầu mang điện âm, nên bám vào một ion như thế chặt hơn nitơ nhiều. Đậu lên một mặt theo kiểu này gọi là *hấp phụ*, và chất rắn ấy là *chất hấp phụ*.
 
@@ -77,7 +77,7 @@ Hai tầng hạt đổi việc cho nhau. Chỉ có các van là chuyển động
 Phút nào ai làm việc gì. Các khoảng thời gian là số tròn của chúng tôi cho cách đổi áp suất.
 :::
 
-Áp suất đổi được trong vài giây, nên cách đổi áp suất có những lượt ngắn, và một tầng hạt nhỏ làm được nhiều việc. Còn làm ấm một tấn viên thì mất hàng giờ, vì nhiệt đi chậm qua tầng hạt (Chương 3 có các khoảng thời gian ấy). Vì thế, cách đổi nhiệt độ có những lượt dài và những tầng hạt lớn. Cách này hợp khi chỉ cần lấy đi một vết nhỏ và tầng hạt dùng được cả ngày.
+Áp suất đổi được trong vài giây, nên cách đổi áp suất có những lượt ngắn, và một tầng hạt nhỏ làm được nhiều việc. Còn làm ấm một tấn viên thì mất hàng giờ, vì nhiệt đi chậm qua tầng hạt (Chương 3 có các khoảng thời gian ấy). Vì thế, cách đổi nhiệt độ có những lượt dài và những tầng hạt lớn. Cách này hợp khi chỉ cần lấy đi một lượng rất nhỏ và tầng hạt dùng được cả ngày.
 
 Cỗ máy trong phòng một người bệnh cần thêm oxygen chạy theo cách này. Zeolite giữ nitơ của không khí lại, phần còn lại đi tiếp đến người bệnh. Chúng tôi chỉ nêu ra làm ví dụ cho cách đổi. Chỉnh một cỗ máy như thế ra sao là việc của bác sĩ.
 

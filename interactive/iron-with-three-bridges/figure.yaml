@@ -1,0 +1,43 @@
+# I3, chapter 3. The molecule Fe2(CO)9 from the crystal of record 1010480 of the Crystallography Open Database, to turn. The still picture is
+# figs/I3/i3-03-bridges.py, i3-03-iron-with-three-bridges.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the line of the two iron atoms, degrees", vi: "Góc giữa hướng nhìn và đường nối hai nguyên tử sắt, độ"}
+    unit: ""
+    digits: 0
+say:
+  side:
+    en: "From the side: three carbon monoxide stand between the two iron atoms (red sticks), and three more at each end."
+    vi: "Nhìn từ bên cạnh: ba carbon monoxide đứng giữa hai nguyên tử sắt (que màu đỏ), và mỗi đầu còn ba phân tử nữa."
+  end:
+    en: "Along the line of the two iron atoms: the three bridges stand round the middle like the blades of a propeller."
+    vi: "Nhìn dọc đường nối hai nguyên tử sắt: ba cầu nối đứng quanh phần giữa như ba cánh của một chong chóng."
+  other:
+    en: "Turn until you look along the line of the two iron atoms. Where do the three bridges stand?"
+    vi: "Hãy xoay đến khi bạn nhìn dọc theo đường nối hai nguyên tử sắt. Ba cầu nối đứng ở đâu?"
+# By hand: the two iron atoms lie on x and the eye on z. The cosine of the angle is |sin(turn) cos(tilt)|.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, say: end}
+  - in: {turn: 30, tilt: 0}
+    out: {angle: 60, say: other}
+  - in: {turn: 90, tilt: 60}
+    out: {angle: 60, say: other}
+  - in: {turn: 20, tilt: 15}
+    out: {angle: 70.709002864, say: other}

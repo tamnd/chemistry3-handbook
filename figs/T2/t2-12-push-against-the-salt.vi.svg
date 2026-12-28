@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-12-push-against-the-salt from figs/T2/t2-12-push-against-the-salt.py, function views; fig:mbr-push-against-the-salt -->
-<metadata id="m3-figure">{"name": "t2-12-push-against-the-salt", "source": "figs/T2/t2-12-push-against-the-salt.py", "function": "views", "labels": ["fig:mbr-push-against-the-salt"], "sha256": "af3e127da19fd2a3d3c17f18b57f6f786acdce4ea4f6b8db3cded6ac21c2b9ae", "kind": "graph", "sidecar": "4af7cc59345cfca43185c7e725be43328b5f5ddcb7288d881099d8b3e4e26a33", "alt": "Two parallel lines of the flow against the pressure from 0 to 70 bar. The line of the sea crosses zero at 26 bar and the line of a salty well at 3 bar. Below zero the water goes to the salt."}</metadata>
+<metadata id="m3-figure">{"name": "t2-12-push-against-the-salt", "source": "figs/T2/t2-12-push-against-the-salt.py", "function": "views", "labels": ["fig:mbr-push-against-the-salt"], "sha256": "af3e127da19fd2a3d3c17f18b57f6f786acdce4ea4f6b8db3cded6ac21c2b9ae", "kind": "graph", "sidecar": "66a31f36367a309430e3399b2a5f0c64da1535c10c98afde53b5d2634eb7648b", "alt": "Two parallel lines of the flow against the pressure from 0 to 70 bar. The line of the sea crosses zero at 26 bar and the line of a salty well at 3 bar. Below zero the water goes to the salt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

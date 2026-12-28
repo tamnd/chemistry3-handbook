@@ -9,3 +9,4 @@ open: true
 note: "From K. Meisel, Zeitschrift für anorganische und allgemeine Chemie 207, 1932, pages 121 to 128. A cube of 373.4 pm with one formula unit."
 uses:
   M2/04: "The cube of octahedra that share all corners."
+  M2/13: "The empty frame without the large ion: the edge and the density."

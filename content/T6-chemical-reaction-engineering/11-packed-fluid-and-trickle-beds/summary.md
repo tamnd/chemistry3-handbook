@@ -15,7 +15,7 @@ The chapter in one sketch: three beds, what each of them gives, and what it cost
 - *Fine grains fly* when the push is as large as their weight (@sec:bds-it-lifts). Then the pressure stops growing, and the bed has one temperature (@sec:bds-one-temperature).
 - *The gas in the bubbles goes past.* A flying bed is a stirred tank for grains and heat, and not for the gas (@sec:bds-bubbles).
 - *A catalyst that dies in seconds* goes round through a fire, and brings heat back (@sec:bds-circle).
-- *The hot spot.* In a cooled tube the heat of the reaction grows as an exponential and the cooling as a straight line (@def:bds-hot-spot). Five degrees at the wall can be 78 in the bed (@ex:bds-five-degrees).
+- *The hot spot.* In a cooled tube the heat of the reaction grows as an exponential and the cooling as a straight line (@def:bds-hot-spot). Five degrees more at the wall can make the top of the hill 83 degrees warmer (@ex:bds-five-degrees).
 - *Thin tubes* hold the hill down, for the middle gets hotter with the square of the radius (@eq:bds-middle-of-a-tube).
 - *A trickle bed* brings a gas and a liquid to grains at rest (@def:bds-trickle-bed). Thin films are good and dry places are bad (@sec:bds-dry).
 

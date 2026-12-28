@@ -15,7 +15,7 @@ Chúng tôi đã tìm một nghiên cứu thử năm quan niệm này với ngư
 
 **Sai ở đâu.** Một ion natri không to hơn một phân tử nước. Cái giữ nó lại là lớp nước quanh nó, mà nó phải bỏ lại nếu muốn đi vào (@fig:mbr-error-sieve). Lớp da không có lỗ nào tồn tại lâu dài. Nước hoà tan vào nó rồi đi (@sec:mbr-dissolve-and-walk).
 
-**Một phép thử.** Cái rây thì áp suất nhỏ cũng cho một ít nước. Màng đặc giữa nước biển và nước ngọt không cho gì ở 20 bar. Nước còn đi ngược chiều.
+**Một phép thử.** Cái rây thì áp suất nhỏ cũng cho một ít nước. Màng đặc giữa nước biển và nước ngọt thì ở 20 bar không cho giọt nào. Nước còn đi ngược chiều.
 :::
 
 ::: figure fig:mbr-error-sieve {fig=t2-12-error-sieve width=1}
@@ -29,7 +29,7 @@ Bên trái là quan niệm sai, một bức vách có những lỗ quá nhỏ đ
 
 **Sai ở đâu.** Dòng nước tính theo $\Delta p - \Delta\Pi$. Khi ép 10 bar lên biển, hiệu ấy bớt đi 10 bar so với trước, và nước vẫn chảy vào biển (@sec:mbr-three-ways).
 
-**Một phép thử.** Hãy nhìn @fig:mbr-push-against-the-salt. Ở 10 bar, đường thẳng nằm trên hay dưới số không?
+**Một phép thử.** Hãy nhìn @fig:mbr-push-against-the-salt. Ở 10 bar, đường thẳng nằm phía trên hay phía dưới mức 0?
 :::
 
 ::: misconception mis:mbr-twice-twice (Áp suất gấp đôi, nước gấp đôi)
@@ -37,7 +37,7 @@ Bên trái là quan niệm sai, một bức vách có những lỗ quá nhỏ đ
 
 **Vì sao nghe có lí.** Với một cái lọc, và với một ống có dòng chảy chậm, điều này đúng.
 
-**Sai ở đâu.** Đường thẳng không bắt đầu từ gốc. Với cái màng của chúng ta, dòng nước đi từ 4 lên 34 L/(m² h), tức 8,5 lần (@sec:mbr-purer). Và ở áp suất cao, chỗ dồn ở mặt màng lại lấy mất một phần (@sec:mbr-gain-less).
+**Sai ở đâu.** Đường thẳng không bắt đầu từ gốc toạ độ. Với cái màng của chúng ta, dòng nước đi từ 4 lên 34 L/(m² h), tức 8,5 lần (@sec:mbr-purer). Và ở áp suất cao, chỗ dồn ở mặt màng lại lấy mất một phần (@sec:mbr-gain-less).
 
 **Một phép thử.** Hãy vẽ đường thẳng qua hai điểm của bạn rồi xem nó gặp trục ở đâu.
 :::

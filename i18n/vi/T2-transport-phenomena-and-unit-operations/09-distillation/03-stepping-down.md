@@ -21,7 +21,7 @@ Hãy đặt ngón tay lên một góc trong @fig:dst-one-corner-one-tray và nó
 - *Góc trên đường cong* là một bậc. Nó cho bạn $x_n$ và $y_n$, hai thứ ra khỏi cùng một tầng và đồng ý với nhau.
 - *Góc trên đường thẳng* là một khoảng giữa hai tầng. Nó cho bạn $x_n$ và $y_{n+1}$, hai thứ đi qua nhau và tuân theo phép cân bằng.
 - *Đoạn nằm ngang* nói trên tầng này chất lỏng nghèo A đi bao nhiêu.
-- *Đoạn thẳng đứng* nói lần hơi sau nghèo hơn bao nhiêu.
+- *Đoạn thẳng đứng* nói hơi của tầng kế tiếp nghèo A hơn bao nhiêu.
 
 Vậy hãy đếm các góc trên *đường cong*. Ngoài ra không có gì là một bậc.
 

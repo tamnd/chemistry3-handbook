@@ -44,7 +44,7 @@ Blodgett used the yellow light of sodium with a wavelength of 589.3 nm. Her laye
 
 Our formula says 41 layers for the first dark coat, and she found 39. So the start is off by two layers, and the step is right. This is why one measures the step and not the start. What goes wrong at the ends of the pile is the same for the first dark coat and for the second, and it drops out when you subtract.
 
-She also changed the acid. Chains of 16, 18 and 20 carbon atoms gave 2.15, 2.44 and 2.74 nm. Two more carbon atoms make the layer 0.30 nm thicker, that is 0.15 nm for each CH₂. A stretched tail has 1.67 nm with 12 carbon atoms and 2.17 nm with 16, that is 0.13 nm for each (B1, Chapter 11). So the chains in the pile stand upright, or nearly so. She read this off with a yellow lamp and much patience.
+She also changed the acid. Chains of 16, 18 and 20 carbon atoms gave 2.15, 2.44 and 2.74 nm. Two more carbon atoms make the layer 0.30 nm thicker, that is 0.15 nm for each CH₂. A stretched tail has 1.67 nm with 12 carbon atoms and 2.17 nm with 16, that is 0.13 nm for each (B1, Chapter 11). The pile gives a little more than a stretched chain can have, so the last digit is not safe. But a chain that leans over would give less. So the chains in the pile stand upright, or nearly so. She read this off with a yellow lamp and much patience.
 
 There was a use in it as well. A coat of a quarter wave takes light away from the reflection, and what does not come back goes through. The coat on the lens of a camera works in this way. Today it is not made of fat but often of magnesium fluoride, because that is hard and does not rub off [@wikipediaantireflective2026].
 
