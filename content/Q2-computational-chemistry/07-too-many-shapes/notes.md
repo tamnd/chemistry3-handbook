@@ -28,7 +28,7 @@ Let the class guess the 60 percent of butane before any formula. Many different 
 
 ## One open question
 
-How does one know that a list of shapes is complete, if the chain is long? There is no proof for it, only better ways to search. For a molecule with two or three flexible bonds the grid gives certainty. For one with twenty nobody has it, and two programs can return two different lists.
+How does one know that a list of shapes is complete, if the chain is long? There is no proof for it, only better ways to search. For a molecule with two or three flexible bonds a fine grid comes near to certainty. For one with twenty nobody has it, and two programs can return two different lists.
 
 ## Where to read on
 
