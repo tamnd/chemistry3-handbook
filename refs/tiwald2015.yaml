@@ -1,0 +1,13 @@
+key: tiwald2015
+type: article
+authors: ["P. Tiwald", "F. Karsai", "R. Laskowski", "S. Gräfe", "P. Blaha", "J. Burgdörfer", "L. Wirtz"]
+title: "Ab initio perspective on the Mollwo-Ivey relation for F centers in alkali halides"
+journal: "Physical Review B"
+volume: "92 (14)"
+year: 2015
+pages: "144107"
+doi: "10.1103/PhysRevB.92.144107"
+url: "https://arxiv.org/abs/1507.02209"
+note: "Read in the form of arXiv 1507.02209. The measured energies were read from Figure 10a by eye, to about 0.03 eV; they come from an older paper of 1969 that we did not open."
+uses:
+  M2/09: "Measured energies of the F centres in alkali halides, and the power of the distance."

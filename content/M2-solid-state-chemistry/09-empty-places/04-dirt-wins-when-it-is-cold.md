@@ -54,7 +54,7 @@ How can you *see* this? Not by counting. But an empty place is a door for the ne
 The conductivity of salt in the model, times $T$ (Chapter 11 says why). Dashed: a pure crystal. In the moving figure you choose the foreign ions, and the bend walks.
 :::
 
-This is how such numbers are found. In 1950 two physicists measured salt with and without foreign ions. For their "pure" crystal they computed $1.0 \times 10^{17}$ empty places in a cubic centimetre, and the number did not change below 550 °C [@etzel1950]. A cubic centimetre of salt has $2.2 \times 10^{22}$ places for sodium. So their crystal had 4.5 foreign ions in a million, and it was not quite as pure as its name. Now test our numbers. For 4.5 in a million the bend should lie at 798 K, which is 525 °C. The two physicists saw it at 550 °C.
+This is how such numbers are found. In 1950 two physicists measured salt with and without foreign ions. For their "pure" crystal they computed $1.0 \times 10^{17}$ empty places in a cubic centimetre, and the number did not change below 550 °C [@etzel1950]. A cubic centimetre of salt has $2.2 \times 10^{22}$ places for sodium. So their crystal had 4.5 foreign ions in a million, and it was not as pure as its name. Now test our numbers. For 4.5 in a million the bend should lie at 798 K, which is 525 °C. The two physicists saw it at 550 °C.
 
 Real lines have still more bends. In the cold a calcium ion and an empty place attract each other, for one counts as plus and the other as minus. They sit down side by side, and such a pair does not carry a current. Still colder, the foreign ions leave the crystal and build small grains of their own [@dreyfus1962b]. Our model with two slopes knows nothing of this.
 
