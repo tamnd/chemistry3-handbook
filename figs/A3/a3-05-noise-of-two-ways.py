@@ -27,7 +27,7 @@ def fig(c):
 
 
     f = graph(c, (1.9, 1.35, 12.9, 6.9), (-3, 1.7), (-2, 4), (-3, -2, -1, 0, 1), (-2, -1, 0, 1, 2, 3, 4), "quinine / (mg/L)", "error of one reading / \\%",
-              xticklabels=("0.001", "0.01", "0.1", "1", "10"), yticklabels=("0.01", "0.1", "1", "10", "100", "1,000", "10,000"))
+              xticklabels=("0.001", "0.01", "0.1", "1", "10"), yticklabels=("0.01", "0.1", "1", "10", "100", "1{,}000", "10{,}000"))
     f.curve(colour, color=GREY, width=2.0)
     f.curve(glow, color=GLOW, width=2.0)
     words(c, *f(-1.6, 2.35), "as a colour", pos="right", color="mutedtext")

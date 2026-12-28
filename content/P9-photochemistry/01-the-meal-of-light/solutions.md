@@ -252,7 +252,7 @@ Watts minus what is stored gives the heat. A solution of 50 mL needs 50 × 4.18 
 
 *(d)* The warmer the glass, the more heat it loses to the room. In the last two minutes it gains only 0.75 K in a minute.
 
-*(e)* In ten minutes the glass gets some ten kelvin warmer, and this by itself makes an ordinary reaction faster. A chemist would take two glasses, keep both at 25 °C in one bath of water, and wrap one of them so that no light comes in. If the two stay equal, it was the warmth.
+*(e)* In six minutes the glass got more than five kelvin warmer, and this by itself makes an ordinary reaction faster. A chemist would take two glasses, keep both at 25 °C in one bath of water, and wrap one of them so that no light comes in. If the two stay equal, it was the warmth.
 :::
 
 ::: hint exr:mea-warm-leaf

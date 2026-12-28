@@ -35,6 +35,9 @@ chbFigure("turn-any-angle", (function () {
   }
   function clean(x) { return Math.abs(x) < 1e-12 ? 0 : x; }
   function at(a) { a *= Math.PI / 180; return [0.9377 * Math.cos(a), -0.3816, -0.9377 * Math.sin(a)]; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -47,7 +50,7 @@ chbFigure("turn-any-angle", (function () {
       var o = { turn: 0, tilt: 90, cx: 130, cy: 135, scale: 92 }, pieces = above(v.by, o);
       [0, 120, 240].forEach(function (a) { pieces.push(ring(at(a), 0.36, o, t, 'fill="none" stroke="#6B7280" stroke-width="1.6" stroke-dasharray="5 4"')); });
       pieces.push(ring(at(v.by).map(function (x) { return 1.34 * x; }), 0.07, o, t, 'fill="#BE123C"'));
-      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(pieces) + numbers(345, 135, [[m.c, clean(-m.s)], [m.s, m.c]], ["x", "y"], COLOUR, 56, 44, t);
+      return decimals('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(pieces) + numbers(345, 135, [[m.c, clean(-m.s)], [m.s, m.c]], ["x", "y"], COLOUR, 56, 44, t), t);
     },
   };
 })());

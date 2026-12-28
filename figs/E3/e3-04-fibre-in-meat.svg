@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e3-04-fibre-in-meat from figs/E3/e3-04-fibre-in-meat.py, function fibre; fig:egg-fibre -->
-<metadata id="m3-figure">{"name": "e3-04-fibre-in-meat", "source": "figs/E3/e3-04-fibre-in-meat.py", "function": "fibre", "labels": ["fig:egg-fibre"], "sha256": "9c0b76d3d304ef4e270f23224218bddf9545c36b01fc083fbfb4dca8cdc47563", "kind": "drawing", "alt": "Four pictures, each a part of the one before. A steak with bundles of fibres. A bundle, seen from the end, with round fibres in a grey skin of collagen. One fibre 0.1 millimetres thick, full of threads of 1 micrometre. One thread with thick red rods of myosin and thin green rods of actin side by side and blue water between them."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-fibre-in-meat", "source": "figs/E3/e3-04-fibre-in-meat.py", "function": "fibre", "labels": ["fig:egg-fibre"], "sha256": "f8812969d4e4d25748e1c9242dcec8f20ed026e032052e9b06ab92c75d20f9e3", "kind": "drawing", "alt": "Four pictures, each a part of the one before. A steak with bundles of fibres. A bundle, seen from the end, with round fibres in a grey skin of collagen. One fibre 0.1 millimetres thick, full of threads of 1 micrometre. One thread with thick red rods of myosin and thin green rods of actin side by side and blue water between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

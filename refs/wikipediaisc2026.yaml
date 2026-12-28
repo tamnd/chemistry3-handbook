@@ -1,0 +1,12 @@
+key: wikipediaisc2026
+type: web
+title: "Intersystem crossing"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Intersystem_crossing
+accessed: 2026-12-28
+open: true
+note: "Read for the work of Gilbert Lewis and his group on the triplet in the 1940s."
+uses:
+  P9/02: "Who found that the lower level is the triplet."
+  P9/04: "Jabłoński in 1933, and the work of Lewis and his group with the magnet."

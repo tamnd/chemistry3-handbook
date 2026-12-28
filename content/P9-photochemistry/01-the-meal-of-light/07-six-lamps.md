@@ -36,7 +36,7 @@ title: Six Lamps in Two Rows
 - *(c)* A reaction takes only light below 500 nm and does the same with each photon. Which lamps are left? Which of them is the best?
 - *(d)* How long does the best lamp of the second row need for one mole of photons?
 
-*What we found with a program.* The powers of the light are 3.0, 2.8, 2.1, 2.4, 1.8 and 2.0 W for A to F. So the first row is A, B, D, C, F, E. The photons are 11.3, 15.4, 9.1, 12.4, 8.9 and 6.7 µmol in each second. So the second row is B, D, A, C, E, F. *(a)* A loses two places, more than any other, because its packets are large. *(b)* It is last in the first row and last but one in the second, because most of its power is warmth. *(c)* A and F are left, and A is the better one. The best lamp for one reaction can be useless for another. *(d)* $1/(15.4 \times 10^{-6})$ s is about 18 hours.
+*What we found with a program.* The powers of the light are 3.0, 2.8, 2.1, 2.4, 1.8 and 2.0 W for A to F. So the first row is A, B, D, C, F, E. The photons are 11.3, 15.4, 9.1, 12.4, 8.9 and 6.7 µmol in each second. So the second row is B, D, A, C, E, F. Three pairs of lines cross: A with B, A with D, and F with E. *(a)* A loses two places, more than any other, because its packets are large. *(b)* It is last in the first row and last but one in the second, because most of its power is warmth. *(c)* A and F are left, and A is the better one. The best lamp for one reaction can be useless for another. *(d)* $1/(15.4 \times 10^{-6})$ s is about 18 hours.
 
 *What it does not show.* A real lamp makes a whole band of colours. Then one goes through the band line by line, as we did with the Sun.
 :::

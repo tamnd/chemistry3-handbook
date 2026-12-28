@@ -1,0 +1,59 @@
+# P9, chapter 4. A triplet meets oxygen, eq:aft-exchange. The step needs 94.3 kJ/mol, the energy of singlet oxygen above the oxygen of the air.
+# The still picture is figs/P9/p9-04-spins.py, p9-04-spins-change-partners.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: energy
+    label: {en: "Energy of T₁ above S₀, in kJ/mol", vi: "Năng lượng của T₁ so với S₀, tính bằng kJ/mol"}
+    min: 60
+    max: 250
+    step: 5
+    start: 180
+readout:
+  - key: up
+    label: {en: "Arrows up, both molecules", vi: "Mũi tên lên, cả hai phân tử"}
+    unit: ""
+    digits: 0
+  - key: down
+    label: {en: "Arrows down, both molecules", vi: "Mũi tên xuống, cả hai phân tử"}
+    unit: ""
+    digits: 0
+  - key: heat
+    label: {en: "Heat at once", vi: "Nhiệt tỏa ra ngay"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  meet:
+    en: "Step 1: two triplets come near. In one molecule both arrows point up, in the other both point down."
+    vi: "Bước 1: hai triplet lại gần nhau. Ở phân tử này cả hai mũi tên hướng lên, ở phân tử kia cả hai hướng xuống."
+  cross:
+    en: "Step 2: they touch, and two electrons change places. No arrow turns over."
+    vi: "Bước 2: chúng chạm nhau, và hai electron đổi chỗ. Không mũi tên nào lật lại."
+  done:
+    en: "Step 3: each arrow has its partner. The oxygen has 94.3 kJ/mol, and the rest is heat."
+    vi: "Bước 3: mỗi mũi tên đã có cặp. Oxygen nhận 94,3 kJ/mol, phần còn lại là nhiệt."
+  poor:
+    en: "The triplet has less than 94.3 kJ/mol. It cannot make singlet oxygen in this way."
+    vi: "Triplet có ít hơn 94,3 kJ/mol. Nó không thể tạo ra oxy đơn bội (oxygen singlet) theo cách này."
+# Counted by hand; the heat is the energy minus 94.3.
+checks:
+  - in: {step: 1, energy: 180}
+    out: {up: 2, down: 2, heat: 0, say: meet}
+  - in: {step: 2, energy: 180}
+    out: {up: 2, down: 2, heat: 0, say: cross}
+  - in: {step: 3, energy: 180}
+    out: {up: 2, down: 2, heat: 85.7, say: done}
+  - in: {step: 2, energy: 90}
+    out: {up: 2, down: 2, heat: 0, say: poor}
+  - in: {step: 3, energy: 90}
+    out: {up: 2, down: 2, heat: 0, say: poor}
+  - in: {step: 3, energy: 95}
+    out: {up: 2, down: 2, heat: 0.7, say: done}
+  - in: {step: 3, energy: 250}
+    out: {up: 2, down: 2, heat: 155.7, say: done}
+  - in: {step: 1, energy: 60}
+    out: {up: 2, down: 2, heat: 0, say: meet}

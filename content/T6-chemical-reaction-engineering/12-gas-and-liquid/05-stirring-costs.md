@@ -44,7 +44,7 @@ Some tanks have living cells in them, and they need oxygen. A cell of an animal 
 Cells hang on a bubble and ride up with it. At the surface the skin tears, and they are pulled along. A drawing, far from true scale.
 :::
 
-So the smallest bubbles are not the best ones here, and neither is the strongest stirrer. One has to find the least that keeps the guests alive. Chapter 13 takes this up, and Volume T18 builds on it. *A tank is not good because it takes up much oxygen. It is good when it takes up enough and does no harm.*
+So the smallest bubbles are not the best ones here, and neither is the strongest stirrer. One has to find the least that keeps the guests alive. Chapter 13 takes this up, and Volume T13 builds on it. *A tank is not good because it takes up much oxygen. It is good when it takes up enough and does no harm.*
 
 ::: check chk:stirring-costs
 1. A tank gets 32 times the power, all else the same. How many times larger is $k_\mathrm{m}a$ by @eq:bub-power?

@@ -8,7 +8,7 @@ The numbers of `extract/amidine.csv` come from six files of the record: `Fig1a_A
 
 An experiment. Round grains of polystyrene with amidine groups on their surface carry a plus charge. They were put into salt water of pH 4.0, and the authors measured how fast they walk in an electric field and how fast they clump. All points are in `extract/amidine.csv`.
 
-A second kind of grains has sulfate groups and carries a minus charge, so its mobility is negative. It was measured in NaCl only. Its points are in `extract/sulfate.csv`, with the same columns. The milestone of the volume (Chapter 12) uses both tables.
+A second kind of grains has sulfate groups and carries a minus charge, so its mobility is negative. It was measured in NaCl only. Its points are in `extract/sulfate.csv`, with the same columns. The milestone of the volume (Chapter 13) uses both tables.
 
 | Column | Meaning |
 | --- | --- |

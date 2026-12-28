@@ -184,7 +184,7 @@ trong đó $K$ chứa quãng đường, nhiệt độ và độ mạnh của v�
 :::
 
 ::: hint exr:wid-area-of-a-black-line
-Hãy lấy lôgarit của một nửa.
+Hãy lấy logarit của một nửa.
 :::
 
 ::: answer exr:wid-area-of-a-black-line

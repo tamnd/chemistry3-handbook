@@ -19,6 +19,7 @@ You mix the soda cup two times and the peroxide cup once. For each cup you read 
 An adult stays at the table from the first bag to the last rinse.
 
 - **Wear:** safety glasses for everybody at the table, the whole time, and an old shirt. The powder of citric acid stings in the eye. That is what the exclamation mark (GHS07) on it says. Keep the peroxide out of the eyes too. It takes the colour out of cloth. Baking soda and dry yeast carry no warning, but do not breathe their dust.
+- **Allergy:** ask everybody first. A person with an allergy to yeast or to moulds does not do this lab and is not in the room, and this holds for the adult too. If lips, face or tongue swell, or if somebody struggles to breathe, call the emergency number at once [@nhsanaphylaxis2026].
 - **Keep every cup open.** Both reactions make a gas, 1 litre in the peroxide cup and more than 2 litres in the soda cup. Never do this in a bottle, a bag or a jar with a lid. A closed vessel can burst.
 - **Work in the sink or on a tray.** Take cups of half a litre, and fill them to less than a third. The foam needs the rest. Do not put your face over a cup, and open a window.
 - **Do not mix:** the peroxide stays away from vinegar, bleach and every cleaning product. Take peroxide of 3 percent and no stronger.

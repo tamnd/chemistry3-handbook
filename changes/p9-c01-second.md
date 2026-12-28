@@ -1,0 +1,1 @@
+- Fixed: P9 Chapter 1 says that green light is too small for a bond of water, gives the words of the table of Leary for 360 nm, names the earlier study on intensity and frequency, and counts the lines that cross in the lab of the six lamps.

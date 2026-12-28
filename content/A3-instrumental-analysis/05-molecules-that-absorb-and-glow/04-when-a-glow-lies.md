@@ -10,7 +10,7 @@ First the good news. Why should the glow grow with the concentration at all?
 
 ::: law law:glw-little (The glow of a little) {evidence=xp:glw-five-lines lean="none: a rule with limits; its mathematics is der:glw-from-share"}
 When the absorbance is small, about 0.02 or less, the glow is proportional to the concentration:
-$$ F = 2.303\,k\,\Phi\,P_0\,\varepsilon c l . $$ {#eq:glw-little}
+$$ F = \qty{2.303}{}\,k\,\Phi\,P_0\,\varepsilon c l . $$ {#eq:glw-little}
 Here $k$ is the share of the glow that reaches the detector.
 :::
 
@@ -24,7 +24,7 @@ $$ F = k\,\Phi\,P_0\,\bigl(1 - 10^{-A}\bigr) . $$ {#eq:glw-full}
 Look at $P_0$ in the formula. *A lamp of twice the strength gives twice the glow.* An absorbance does not do this, for it is a ratio. So more light always gives more glow to count. For a colour more light helps only until the lamp trembles more than the count (@fig:glw-noise-two-ways). But there is a price. The number on the display depends on this lamp, this cell and this detector. A glow has no scale of its own. Without standards of the same day it says nothing.
 
 How long is "a little"? The straight line promises $2.303\,A$, and the cup gives $1 - 10^{-A}$. The next term of the series tells the difference. The glow falls short of the line by nearly
-$$ \frac{\text{line} - \text{glow}}{\text{line}} \approx \frac{2.303\,A}{2} = 1.15\,A . $$ {#eq:glw-short}
+$$ \frac{\text{line} - \text{glow}}{\text{line}} \approx \frac{\qty{2.303}{}\,A}{2} = \qty{1.15}{}\,A . $$ {#eq:glw-short}
 
 ::: example ex:glw-falls-short (By how much does the line promise too much?)
 By how much does the glow fall short at the absorbances 0.02, 0.05 and 0.1?

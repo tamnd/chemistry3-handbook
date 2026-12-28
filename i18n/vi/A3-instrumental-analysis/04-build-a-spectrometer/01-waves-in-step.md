@@ -110,7 +110,7 @@ Giờ hãy lấy năm mươi khe, và đi lệch một chút khỏi hướng sá
 Thêm khe vào và xem cái vạch. Trên bản in, bạn thấy 2, 4, 10 và 30 khe ở gần bậc một của ánh sáng lục. Trên bản web, bạn chọn số khe, và chọn một màu thứ hai ở bên cạnh màu thứ nhất.
 :::
 
-Vậy hướng thì giữ nguyên, còn vạch thì hẹp lại (@fig:grt-dozen). Từ đó có chỗ khác nhau nhỏ nhất giữa hai bước sóng mà một cách tử còn cho thấy được thành hai vạch.
+Vậy hướng thì giữ nguyên, còn vạch thì hẹp lại (@fig:grt-dozen). Từ đó có hiệu nhỏ nhất giữa hai bước sóng mà một cách tử còn cho thấy được thành hai vạch.
 
 ::: law law:grt-slits-in-light (Số khe được chiếu sáng quyết định) {lean="none: một quy tắc để làm việc, nói rằng hai vạch được tách ra khi vạch này nằm ở hướng tối đầu tiên của vạch kia; phép tính nằm ở exr:grt-derive-smallest"}
 Cho $N$ khe của một cách tử được chiếu sáng. Ở bậc $m$, hai màu phân biệt được với nhau nếu bước sóng của chúng khác nhau ít nhất chừng
@@ -121,7 +121,7 @@ $$ \Delta\lambda = \frac{\lambda}{m\,N} . $$ {#eq:grt-smallest}
 Hãy xem quy tắc này có gì và thiếu gì. Khoảng cách khe $d$ không có trong đó. Điều quan trọng là bao nhiêu khe nhận được ánh sáng, chứ không phải chúng nằm sát nhau đến đâu.
 
 ::: example ex:grt-ten-thousand (Một phần hai mươi nanômét)
-Một miếng phim rộng 20 mm, có 500 khe trong một milimét, và cả miếng được chiếu sáng. Chỗ khác nhau nhỏ nhất gần 546 nm ở bậc một là bao nhiêu?
+Một miếng phim rộng 20 mm, có 500 khe trong một milimét, và cả miếng được chiếu sáng. Hiệu nhỏ nhất gần 546 nm ở bậc một là bao nhiêu?
 
 $N = 20 \times 500 = 10\,000$ khe. Vậy $\Delta\lambda = 546/10\,000 = 0{,}055$ nm.
 
@@ -131,5 +131,5 @@ $N = 20 \times 500 = 10\,000$ khe. Vậy $\Delta\lambda = 546/10\,000 = 0{,}055$
 Đây là phần đầu của câu trả lời cho câu hỏi của chương. Tấm phim rẻ tiền có thể làm tốt hơn chừng năm mươi lần so với cái hộp chứa nó. Thứ đầu tiên cần thay không phải là tấm phim.
 
 ::: check chk:grt-half-the-film
-Bạn che một nửa tấm phim bằng băng dính sẫm màu, nên chỉ một nửa số khe nhận được ánh sáng. Hướng của ánh sáng lục thay đổi thế nào? Chỗ khác nhau nhỏ nhất và độ sáng thì sao?
+Bạn che một nửa tấm phim bằng băng dính sẫm màu, nên chỉ một nửa số khe nhận được ánh sáng. Hướng của ánh sáng lục thay đổi thế nào? Hiệu nhỏ nhất và độ sáng thì sao?
 :::

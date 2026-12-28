@@ -1106,6 +1106,36 @@ symbols:
     concept: emissivity
     volume: M3/09-light-in-solids
     local: false
+  - latex: 'R_\square'
+    macro: ""
+    meaning: "resistance of a square of film, in ohm; it does not depend on the size of the square"
+    concept: transparent-conductor
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: '\lambda_\mathrm{m}'
+    macro: ""
+    meaning: "wavelength at which a clear conductor turns into a mirror"
+    concept: ""
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: 'h_\mathrm{r}'
+    macro: ""
+    meaning: "heat carried by radiation for each area and kelvin, in W/(m² K)"
+    concept: ""
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: 'U_\mathrm{w}'
+    macro: ""
+    meaning: "loss of heat of a window for each area and kelvin, in W/(m² K)"
+    concept: ""
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "loss of a fibre, in dB/km; only in Chapter 9, in Chapter 3 the width of a line"
+    concept: optical-fibre
+    volume: M3/09-light-in-solids
+    local: true
   - latex: '\lambda_\mathrm{th}'
     macro: ""
     meaning: "thermal conductivity, in W/(m K); T2 writes it without the index"
@@ -1170,6 +1200,18 @@ symbols:
     macro: ""
     meaning: "strength of the fibre"
     concept: critical-fibre-length
+    volume: M3/12-joining-unlike-things
+    local: true
+  - latex: 'E_\parallel'
+    macro: ""
+    meaning: "modulus of a composite when both partners stretch alike, the upper limit"
+    concept: rule-of-mixtures
+    volume: M3/12-joining-unlike-things
+    local: true
+  - latex: 'E_\perp'
+    macro: ""
+    meaning: "modulus of a composite when both partners feel the same stress, the lower limit"
+    concept: rule-of-mixtures
     volume: M3/12-joining-unlike-things
     local: true
   - latex: N

@@ -32,7 +32,7 @@ say:
     vi: "Với những con số này, đường cũ cần ít hơn. Câu trả lời đã đảo ngược."
   tie:
     en: "Both roads need the same, within 0.3 kg."
-    vi: "Hai đường cần như nhau, chênh dưới 0.3 kg."
+    vi: "Hai đường cần như nhau, chênh dưới 0,3 kg."
 # From Python, twice: with the masses step by step, and from the straight lines through the two ends.
 checks:
   - in: {old: 80, recent: 80}

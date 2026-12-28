@@ -34,27 +34,27 @@ inputs:
     start: 20
 readout:
   - key: d
-    label: {en: "From one plane to the next in salt, pm", vi: "Từ một mặt đến mặt kế tiếp trong muối, pm"}
+    label: {en: "From one plane to the next in salt, pm", vi: "Từ một mặt phẳng đến mặt phẳng kế tiếp trong muối, pm"}
     digits: 1
   - key: sets
-    label: {en: "Steps from the marked corner to the far corner", vi: "Số bước từ góc được đánh dấu đến góc xa nhất"}
+    label: {en: "Steps from the marked corner to the far corner", vi: "Số bước từ đỉnh được đánh dấu đến đỉnh xa nhất"}
     digits: 0
 say:
   none:
     en: "Three zeros name no plane."
-    vi: "Ba số không thì không gọi tên mặt nào."
+    vi: "Ba số không thì không gọi tên mặt phẳng nào."
   two:
     en: "Two zeros: the plane runs along two edges. This is a face of the cube."
-    vi: "Hai số không: mặt này chạy dọc theo hai cạnh. Đây là một mặt của hình lập phương."
+    vi: "Hai số không: mặt phẳng chạy dọc theo hai cạnh. Đây là một mặt của khối lập phương."
   one:
     en: "One zero: the plane runs along one edge and cuts the other two."
-    vi: "Một số không: mặt này chạy dọc theo một cạnh và cắt hai cạnh kia."
+    vi: "Một số không: mặt phẳng chạy dọc theo một cạnh và cắt hai cạnh kia."
   zero:
     en: "No zero: the plane cuts all three edges, each at one divided by its index."
-    vi: "Không có số không nào: mặt này cắt cả ba cạnh, mỗi cạnh ở chỗ một chia cho chỉ số của nó."
+    vi: "Không có số không nào: mặt phẳng cắt cả ba cạnh, mỗi cạnh ở chỗ một chia cho chỉ số của nó."
   common:
     en: "The three numbers have a common factor. The planes look the same way as those with the smaller numbers, but they lie closer together."
-    vi: "Ba số có một ước chung. Các mặt này quay về cùng một hướng như các mặt có số nhỏ hơn, nhưng chúng nằm sát nhau hơn."
+    vi: "Ba số có một ước chung. Các mặt phẳng này quay về cùng một hướng như các mặt phẳng có số nhỏ hơn, nhưng chúng nằm sát nhau hơn."
 checks:
   - in: {h: 2, k: 1, l: 1, turn: 30, tilt: 20}
     out: {d: 230.256118305, sets: 4, say: zero}

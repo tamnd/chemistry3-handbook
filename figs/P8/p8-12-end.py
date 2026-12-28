@@ -1,4 +1,4 @@
-"""P8, Chapter 12: two wrong ideas, the milestone, the first problem and the summary."""
+"""P8, Chapters 12 and 13: two wrong ideas, the milestone, the first problem and the summary of Chapter 13."""
 
 from _p8_12 import (BACK, BLUE, COAT, EDGE, FILL, FULL, GREY, MAIN, MARK, MUD, OIL, OILEDGE, ORANGE, RED, SOOT, WATER, Paper, arrow, bubble, cells, cross, dot, figure, foam, grain, hairs,
                     hook, math, page, polar, random, scatter, smooth, soap, tint, tumbler, words)

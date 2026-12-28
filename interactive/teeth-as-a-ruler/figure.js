@@ -34,7 +34,7 @@ chbFigure("teeth-as-a-ruler", (function () {
       out.push('<path class="axis" d="M' + X0 + " 196H" + X1 + '"/>');
       for (n = 2080; n <= 2140; n += 10) out.push('<path class="tick" d="M' + t.f2(X(n)) + ' 196v4"/>', text("num", X(n), 212, String(n)));
       out.push(text("lab", X1, 236, vi ? "số sóng, cm⁻¹" : "wavenumber, cm⁻¹", "end"));
-      out.push(text("lab", X0, 20, (vi ? "cứ " : "a mark each ") + t.num(v.step, 2) + (vi ? " cm⁻¹ một vạch" : " cm⁻¹"), "start", colour));
+      out.push(text("lab", X0, 20, (vi ? "cứ " : "a mark each ") + t.num(v.step, 2) + (vi ? " cm⁻¹ một dấu" : " cm⁻¹"), "start", colour));
       return out.join("");
     },
   };

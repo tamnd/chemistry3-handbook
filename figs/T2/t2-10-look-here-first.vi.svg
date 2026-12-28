@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t2-10-look-here-first from figs/T2/t2-10-look-here-first.py, function views; fig:abx-look-here-first -->
-<metadata id="m3-figure">{"name": "t2-10-look-here-first", "source": "figs/T2/t2-10-look-here-first.py", "function": "views", "labels": ["fig:abx-look-here-first"], "sha256": "bbd571842c920c07b4dde250a5052446384e24db49b2631eee53a171718beb89", "kind": "drawing", "sidecar": "3b95128b8a278af9c26168f5ad52e557f2b73138110c891d88111ade549abac5", "alt": "A tall box with four arrows. The gas goes in below, rich, and out above, clean. The liquid goes in above, clean, and out below, rich."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-look-here-first", "source": "figs/T2/t2-10-look-here-first.py", "function": "views", "labels": ["fig:abx-look-here-first"], "sha256": "bbd571842c920c07b4dde250a5052446384e24db49b2631eee53a171718beb89", "kind": "drawing", "sidecar": "de0b00687c290bfd07a5112006c8f5e27da3309cfe148c94699c3f7dda0d6536", "alt": "A tall box with four arrows. The gas goes in below, rich, and out above, clean. The liquid goes in above, clean, and out below, rich."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

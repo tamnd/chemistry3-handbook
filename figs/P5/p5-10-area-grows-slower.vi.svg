@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.97pt" height="190.36pt" viewBox="0 0 348.97 190.36">
 <!-- figure p5-10-area-grows-slower from figs/P5/p5-10-area-grows-slower.py, function draw; fig:wid-growth -->
-<metadata id="m3-figure">{"name": "p5-10-area-grows-slower", "source": "figs/P5/p5-10-area-grows-slower.py", "function": "draw", "labels": ["fig:wid-growth"], "sha256": "7b0459fcd26b449ce960b2284f5ab1e6833f1690157d4fa96b7d6dbb3b3e70b3", "kind": "graph", "sidecar": "9c3a1938129128d586d4cca3455f1066cf749d5de6f8943e269a42fa85ae0925", "alt": "Two curves on logarithmic scales. Both start on a straight line where twice the amount takes twice the light. From about 1 on they bend. The curve for Lorentz goes on with half of the slope, so four times the amount gives twice the light. The curve for Gauss becomes nearly level."}</metadata>
+<metadata id="m3-figure">{"name": "p5-10-area-grows-slower", "source": "figs/P5/p5-10-area-grows-slower.py", "function": "draw", "labels": ["fig:wid-growth"], "sha256": "7b0459fcd26b449ce960b2284f5ab1e6833f1690157d4fa96b7d6dbb3b3e70b3", "kind": "graph", "sidecar": "a1bce024dea0434dff30dbe090cabe75ace1fa9deab07edf14b967c73d3875b5", "alt": "Two curves on logarithmic scales. Both start on a straight line where twice the amount takes twice the light. From about 1 on they bend. The curve for Lorentz goes on with half of the slope, so four times the amount gives twice the light. The curve for Gauss becomes nearly level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
