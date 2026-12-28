@@ -15,6 +15,6 @@ The source counts the burning of the fuel in large power stations, the electrici
 
 ## Uncertainty
 
-The page gives none. It calls all values "indicative", and what it calls "actual" is an estimate made after the half hour, from the output of the power stations and one factor for each fuel.
+The page gives none. It calls all values "indicative", and what it calls "actual" is an estimate made after the half hour.
 
 An AI agent of this project made the tables with the program. No person has compared them with the source.

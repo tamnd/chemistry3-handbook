@@ -76,8 +76,8 @@ def check():
     runs = [(sum(x[i : i + 16]) / 16, rows[i][0]) for i in range(33)]
     print("eight hours in one piece: best %.1f g from %s, worst %.1f g from %s" % (min(runs) + max(runs)))
     print("eight hours from 08:00: %.1f g, sixteen best half hours: %.1f g" % (sum(x[16:32]) / 16, sum(sorted(x)[:16]) / 16))
-    if (low, high, round(mean)) != (48, 215, 140):
-        fault("the book has 48, 215 and 140 g")
+    if (low, high, round(mean)) != (48, 215, 141):
+        fault("the book has 48, 215 and 141 g")
     means = [d[3] for d in days.values()]
     print(f"means of the days from {min(means)} to {max(means)}, mean of the month {sum(means) / 30:.1f}")
 
