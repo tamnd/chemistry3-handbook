@@ -3,7 +3,7 @@
 # marked ions go with the same share. The still picture is figs/P10/p10-08-carrier.py, p10-08-a-crowd-takes-it-along.
 inputs:
   - key: p
-    label: {en: "Mass of plain barium in grams, as a power of ten", vi: "Khối lượng barium thường tính bằng gam, viết theo lũy thừa của mười"}
+    label: {en: "Mass of plain barium in grams, as a power of ten", vi: "Khối lượng barium thường tính bằng gam, viết theo luỹ thừa của mười"}
     unit: ""
     min: -10
     max: -2
@@ -15,16 +15,16 @@ readout:
     unit: "%"
     digits: 1
   - key: marked
-    label: {en: "Share of the marked barium in the solid", vi: "Phần barium đánh dấu nằm trong chất rắn"}
+    label: {en: "Share of the marked barium in the solid", vi: "Phần barium có dấu nằm trong chất rắn"}
     unit: "%"
     digits: 1
 say:
   clear:
     en: "Below the limit. All barium stays in the water, plain and marked."
-    vi: "Dưới giới hạn. Toàn bộ barium ở lại trong nước, cả loại thường lẫn loại đánh dấu."
+    vi: "Dưới giới hạn. Toàn bộ barium ở lại trong nước, cả loại thường lẫn loại có dấu."
   unseen:
     en: "A solid forms, and the marked ions go with the same share as the plain ones. But it is less than a tenth of a milligram, too little to collect."
-    vi: "Chất rắn hình thành, và ion đánh dấu đi theo với cùng một phần như ion thường. Nhưng nó chưa tới một phần mười miligam, quá ít để gom lại."
+    vi: "Chất rắn hình thành, và ion có dấu đi theo với cùng một phần như ion thường. Nhưng nó chưa tới một phần mười miligam, quá ít để gom lại."
   crowd:
     en: "Now a balance feels the solid. The crowd has taken the trace along."
     vi: "Bây giờ cân đã nhận ra chất rắn. Đám đông đã mang lượng vết đi cùng."

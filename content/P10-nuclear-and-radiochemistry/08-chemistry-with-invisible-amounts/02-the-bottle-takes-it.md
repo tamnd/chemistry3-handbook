@@ -10,7 +10,7 @@ The surface of glass is no smooth sheet. At its outside many silicon atoms carry
 
 This number has a second road. Glass of silica weighs 2.2 g in each cubic centimetre. From this follow $6.6 \times 10^{22}$ atoms in the cube, and so about $1.6 \times 10^{15}$ in the uppermost layer of one square centimetre. One of three atoms at the outside carries a seat. That fits. For a guess on the back of an envelope both roads give the same order:
 
-$$ N_\mathrm{places} \approx a \times 10^{15}\ \mathrm{cm^{-2}}, $$ {#eq:inv-places}
+$$ N_\text{places} \approx a \times 10^{15}\ \mathrm{cm^{-2}}, $$ {#eq:inv-places}
 
 with the area $a$ in square centimetres. When we compute more closely we take the counted value, $4.9 \times 10^{14}$.
 
@@ -24,7 +24,7 @@ Seats and guests. The drawing shows one piece of the wall and the ions in the wa
 *Guess first.* One megabecquerel sounds like much. Will a tenth of the atoms find a seat? A half?
 
 *Work.* The table of the last section has the atoms, $3.5 \times 10^{11}$. The seats are
-$$ 50\ \mathrm{cm^2} \times 4.9 \times 10^{14}\ \mathrm{cm^{-2}} = 2.5 \times 10^{16}. $$
+$$ 50\ \mathrm{cm^2} \times \qty{4.9}{} \times 10^{14}\ \mathrm{cm^{-2}} = \qty{2.5}{} \times 10^{16}. $$
 The quotient is $3.5 \times 10^{11} / 2.5 \times 10^{16} = 1.4 \times 10^{-5}$.
 
 *Look back.* If all of the indium went to the wall, fourteen seats of a million would be taken. The wall would not even notice. *A trace can go to the wall as a whole.* This says that it can. Whether it does is a question of binding, and it comes next.

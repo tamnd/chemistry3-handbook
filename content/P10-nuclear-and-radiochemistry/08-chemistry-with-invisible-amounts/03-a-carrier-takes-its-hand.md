@@ -14,7 +14,7 @@ A solid can only form when the product of the two concentrations is larger than 
 *Guess first.* You have done this already.
 
 *Work.* With this much sulfate the water can hold
-$$ [\ce{Ba^{2+}}]_\mathrm{max} = \frac{1.1 \times 10^{-10}}{0.01}\ \mathrm{mol/L} = 1.1 \times 10^{-8}\ \mathrm{mol/L}. $$
+$$ [\ce{Ba^{2+}}]_\text{max} = \frac{\qty{1.1}{} \times 10^{-10}}{\qty{0.01}{}}\ \mathrm{mol/L} = \qty{1.1}{} \times 10^{-8}\ \mathrm{mol/L}. $$
 This is the limit. Compare it with what is there: $1.1 \times 10^{-8} / 2.6 \times 10^{-13} \approx 40\,000$.
 
 *Look back.* The water could hold forty thousand times as much barium and still be clear. Nothing falls, neither at once nor slowly. *Not at all.* Without the extra sulfate the limit is the root of the solubility product, $1.0 \times 10^{-5}$ mol/L, and the trace is forty million times below it.
@@ -54,7 +54,7 @@ The carrier does three jobs at one time. It passes the limit. It takes the seats
 *Guess first.* More than 900 or fewer?
 
 *Work.* The share of the plain barium that arrived is $15/20 = 0.75$. The active barium has gone the same way, so its share is the same. The beginning was
-$$ \frac{900\ \mathrm{min^{-1}}}{0.75} = 1200\ \mathrm{min^{-1}}. $$
+$$ \frac{900\ \mathrm{min^{-1}}}{\qty{0.75}{}} = 1200\ \mathrm{min^{-1}}. $$
 
 *Look back.* A quarter was lost, on the filter, in the washing water, on the glass. We do not know where, and we do not need to. *The balance has seen a loss that the counter could never have told from a weak sample.* Chemists call the 75 percent the chemical yield.
 :::

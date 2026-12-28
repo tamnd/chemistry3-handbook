@@ -63,9 +63,9 @@ Now put the atoms into water. This is where a trace begins to behave in its own 
 *Guess first.* A school solution has about 0.1 mol/L. Is this one a thousand times weaker? A million times?
 
 *Work.* The half-life is $12.751 \times 86\,400\ \mathrm{s} = 1.102 \times 10^{6}\ \mathrm{s}$. With @eq:inv-atoms
-$$ N = 1000\ \mathrm{s^{-1}} \times \frac{1.102 \times 10^{6}\ \mathrm{s}}{0.6931} = 1.6 \times 10^{9}. $$
+$$ N = 1000\ \mathrm{s^{-1}} \times \frac{\qty{1.102}{} \times 10^{6}\ \mathrm{s}}{\qty{0.6931}{}} = \qty{1.6}{} \times 10^{9}. $$
 Divide by the number of Avogadro, and you have $2.6 \times 10^{-15}$ mol. In 10 mL this gives
-$$ c = \frac{2.6 \times 10^{-15}\ \mathrm{mol}}{0.010\ \mathrm{L}} = 2.6 \times 10^{-13}\ \mathrm{mol/L}. $$
+$$ c = \frac{\qty{2.6}{} \times 10^{-15}\ \mathrm{mol}}{\qty{0.010}{}\ \mathrm{L}} = \qty{2.6}{} \times 10^{-13}\ \mathrm{mol/L}. $$
 
 *Look back.* This is almost a million million times weaker than the school solution. The counter hears a thousand atoms per second, and yet the bottle is, for all purposes of a balance, a bottle of water.
 :::
