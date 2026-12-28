@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-## Một dấu hiệu đã đổi mũi tên
+## Một kí hiệu đã đổi mũi tên
 
 ::: note {for=history}
 Bộ mã năm 1988 do Hiệp hội Công nghiệp Nhựa (Society of the Plastics Industry) ở Hoa Kỳ đặt ra. Từ năm 2008, tiêu chuẩn này thuộc về ASTM International. Trang Wikipedia mà chúng tôi đọc viết rằng mã "không cho biết một sản phẩm có tái chế được hay không", và rằng năm 2013 các mũi tên được thay bằng một hình tam giác trơn để điều này rõ hơn [@wikipediaresincode2026]. Chúng tôi không mở chính tiêu chuẩn ấy.
@@ -19,7 +19,7 @@ Bộ mã năm 1988 do Hiệp hội Công nghiệp Nhựa (Society of the Plastic
 - *PVC ở cửa hàng.* PVC mềm chứa chất hoá dẻo và nhẹ hơn 1,4. Nó vẫn chìm trong nước máy.
 - *Hai cách tính phần.* Phần tinh thể trong @ex:btl-how-much-crystal là phần của thể tích. Các bài báo thường cho phần của khối lượng. Hai số chênh nhau một chút, vì tinh thể có khối lượng riêng lớn hơn.
 - *Những hàng gấp.* Hình vẽ các mạch gấp lại và nằm thành hàng là một mô hình. Chương 13 có các phép đo đứng sau nó, và Tập M4 có các lí do.
-- *Mắt xích của polyethylene.* Một số sách phân biệt mẩu nhỏ nhất lặp lại về cấu tạo với mẩu đến từ monomer. Với polyethylene, mẩu thứ nhất là $\ce{-CH2}{-}$ và mẩu thứ hai là $\ce{-CH2-CH2}{-}$. Chúng tôi dùng mẩu thứ hai và nói rõ như thế.
+- *Mắt xích của polyethylene.* Một số sách tiếng Anh gọi mẩu nhỏ nhất là *constitutional repeating unit*, tức đơn vị cấu tạo lặp lại, và gọi mẩu đến từ monomer là *monomer unit*, tức đơn vị monomer. Với polyethylene, mẩu thứ nhất là $\ce{-CH2}{-}$ và mẩu thứ hai là $\ce{-CH2-CH2}{-}$. Chúng tôi dùng mẩu thứ hai và nói rõ như thế.
 - *Mạch thẳng của polyethylene không phải là không có nhánh nào.* Chúng có ít nhánh. "Thẳng" và "phân nhánh" là hai đầu của một thang đo.
 
 ## Bài thực hành
