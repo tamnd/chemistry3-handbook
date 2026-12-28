@@ -19,14 +19,14 @@ You need squared paper, a pencil and a ruler of 20 cm. A pocket calculator helps
 | $r$ in pm | 300 | 310 | 320 | 330 | 340 | 350 | 360 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | kick $a$ | 380 | 234 | 144 | 88 | 53 | 31 | 17.5 |
-| energy in kJ/mol | 14.1 | 8.1 | 4.4 | 2.1 | 0.7 | −0.1 | −0.6 |
+| energy in kJ/mol | 14.12 | 8.11 | 4.40 | 2.12 | 0.74 | −0.09 | −0.57 |
 
-| $r$ in pm | 370 | 380 | 390 | 400 | 410 | 420 | 430 | 440 | 450 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| kick $a$ | 8.9 | 3.6 | 0.3 | −1.6 | −2.7 | −3.2 | −3.4 | −3.3 | −3.2 |
-| energy in kJ/mol | −0.8 | −0.9 | −1.0 | −1.0 | −0.9 | −0.9 | −0.8 | −0.7 | −0.7 |
+| $r$ in pm | 370 | 380 | 390 | 400 | 410 | 420 | 430 | 440 | 450 | 460 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| kick $a$ | 8.9 | 3.6 | 0.3 | −1.6 | −2.7 | −3.2 | −3.4 | −3.3 | −3.2 | −3.0 |
+| energy in kJ/mol | −0.82 | −0.94 | −0.98 | −0.97 | −0.92 | −0.86 | −0.80 | −0.73 | −0.66 | −0.60 |
 
-Take the column that is nearest to your distance. Farther out than 500 pm take zero.
+Take the column that is nearest to your distance. If the balls fly far beyond the table, take zero.
 
 **The short steps.**
 
@@ -59,12 +59,12 @@ Table: The short steps, rounded to whole numbers. With another rounding you may 
 
 The dots move slowly at first, then faster. Between 0.8 and 0.9 ps the balls turn round. At the end the motion has $15^2/1000 = 0.22$ kJ/mol, and the pair has −0.94. The sum is −0.72, and at the start it was −0.66. The miss comes mostly from your table, which has one kick for each 10 pm. With the exact kick the sum ends at −0.68.
 
-*The long steps.* The first step goes from 450 to 410 pm. This looks good. The second one goes to about 302 pm. No ball with this energy could ever get there: at 300 pm the pair has +14 kJ/mol, and we started with −0.7. The table shows a kick of $25\times380 = 9500$. The third step ends near 9700 pm. On your paper this dot lies 9.4 metres to the right of the start line, on the other side of a wall. The energy of the motion is about 3500 kJ/mol.
+*The long steps.* The first step goes from 450 to 410 pm. This looks good. The second one goes to about 302 pm. No ball with this energy could ever get there: at 300 pm the pair has +14 kJ/mol, and we started with −0.66. The table shows a kick of $25\times380 = 9500$. The third step ends near 9700 pm. On your paper this dot lies 9.4 metres from the left end of the line, on the other side of a wall. The energy of the motion is about 3500 kJ/mol.
 
 Nothing in the rule was changed, only the step. The balls went *through* the steep part of the wall in a single step, because nobody looked at the push on the way. This is what happened to the box in Section 5 (@sec:spr-break).
 
 ## Change one thing
 
-- Go on with the short steps to 1.8 ps. The balls should come back to 450 pm and rest there for a moment. How near do you come?
+- Go on with the short steps to 1.8 ps. The balls should come back to 450 pm and rest there for a moment. How near do you come? We found 440 pm at 1.6 ps with the table, and nearly 450 with the exact kick.
 - Take a step of 0.2 ps, so each kick is four times as large. Do the balls bounce? How far do they come back? We found 456 pm.
 - Turn the time round. In the last row of the short steps change the sign of $v$, and go on. After ten more steps you should be back at the start. @exr:spr-time-runs-back asks why.

@@ -117,7 +117,7 @@ Table: The box and the liquid, both near 85 K. The run has shells of 0.01 nm.
 
 A rule with two numbers has made the two shells of a real liquid (@fig:spr-beside). The peaks lie 2 to 3 % too far out. Is the box too small? P6 had a box of 500 balls with the same pair curve, and its first peak is at 0.376 nm (@sec:rdf-model-test). So the size of the box is not the reason. The pair curve is.
 
-And now the cold shower. *The agreement of a peak is a weak test.* Balls that never pull at all have a first peak too. P6 found it by counting hard rods on a line (@fig:rdf-fuller). The peak says that the balls have a size and stand close together. It says little about the pull. A stronger test needs a number that depends on the pull, such as the heat of boiling (@sec:rdf-energy).
+And now the cold shower. *The agreement of a peak is a weak test.* Balls that never pull at all have a first peak too. P6 found it by counting hard rods on a line (@fig:rdf-fuller). The peak says that the balls have a size and stand close together. It says little about the pull. A stronger test needs a number that depends on the pull, such as the heat of boiling (@sec:rdf-energy). P6 made this test with its 500 balls, and there the balls bind each other 8 to 10 % too strongly.
 
 ## What a small box leaves out {#sec:spr-small}
 

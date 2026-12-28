@@ -52,7 +52,7 @@ Parts 1 and 2 take half an hour, and you can stop there. Part 3 takes another ha
 7. How large is the difference between the seeds, and how large is it between the box and the liquid? Which of them is a fault of the model?
 8. Write two sentences. One begins with "The run shows that", and one with "The run does not show that".
 
-*If you have Go,* run `go run ./Q2/cmd/09-first-run 7 10 quiet` in the folder `examples`, with a number of your own in place of 7. It takes a few minutes at most. Compare your shells with the ones of Section 6.
+*If you have Go,* run `go run ./Q2/cmd/09-first-run 7 10 quiet` in the folder `examples`, with a number of your own in place of 7. It takes less than a minute. Compare your shells with the ones of Section 6.
 
 :::
 
@@ -76,4 +76,4 @@ Table: Pairs divided by chance. Each column has the lower end of its shell.
 
 **What the result rules out.** "In a liquid the atoms are anywhere." Six against 1.9, for a single ball.
 
-**What it does not say.** It does not say that the pair curve is right. The next lab book page could hold balls of the same size with half the pull, and you would need a sharp eye to tell the two apart.
+**What it does not say.** It does not say that the pair curve is right. The first shell tells you that it is not quite right. And it does not say anything about a box at another temperature, for we have looked at one only.
