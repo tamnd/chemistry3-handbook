@@ -374,7 +374,7 @@ def bars(c, x, y, rows, unit, h=0.5, hues=None, digits=1, thick=0.3):
         at = y - (k + 0.5) * h
         hue = hues.get(name, CHAIN) if hues else CHAIN
         say(c, x - 0.12, at, " $+$ ".join(f"${w}$" for w in name.split("+")), pos="left", size="footnotesize")
-        c.rect(x, at - thick / 2, x + max(v * unit, 0.02), at + thick / 2, fill=hue, color=None)
+        c.rounded_rect(x, at - thick / 2, x + max(v * unit, 0.03), at + thick / 2, 0.01, fill=hue, color=None)
         say(c, x + v * unit + 0.1, at, f"{v:.{digits}f}", pos="right", size="footnotesize")
     c.segment((x, y), (x, y - h * len(rows)), color=SHORE, width=1.0)
 
