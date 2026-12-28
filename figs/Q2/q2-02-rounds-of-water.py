@@ -10,7 +10,7 @@ START = -73.285796          # round 0, printed by examples/Q2/cmd/02-water
 def rounds(c):
     page(c, FULL, 3.0)
     r = table("water-ladder", "rounds")
-    key = [k for k in r[0] if k.startswith("energy")][0]
+    key = next(k for k in r[0] if k.startswith("energy"))
     e = [START] + [float(x[key]) for x in r]
     rest = [(x - e[-1]) * KJ for x in e]
     assert abs(rest[0] - 4348.57) < 0.02 and abs(rest[1] - 299.19) < 0.01 and abs(rest[5] - 0.0627) < 0.0002

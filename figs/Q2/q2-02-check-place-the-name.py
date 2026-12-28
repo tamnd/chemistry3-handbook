@@ -1,5 +1,5 @@
 """Q2, Chapter 2, fig:lev-place. Six names and an empty map with six places."""
-from _q2_02 import BACK, FULL, INK, STRUT, card, figure, page, tint
+from _q2_02 import BACK, INK, STRUT, card, figure, page, tint
 
 NAMES = ("CCSD(T)/cc-pVDZ", "HF/cc-pVQZ", "MP2/cc-pVQZ", "HF/STO-3G", "CCSD(T)/STO-3G", "MP2/cc-pVDZ")
 PLACES = {"A": (0, 0), "B": (2, 0), "C": (1, 1), "D": (2, 1), "E": (0, 2), "F": (1, 2)}
