@@ -42,7 +42,7 @@ Một số trung bình như thế có ích cho những người lập kế hoạ
 
 Các quy tắc bảo vệ đòi hai bước [@fdamedicalxray2026]. Trước hết, một người đã qua đào tạo xét xem *bức hình này* có cần cho *người này* không. Bước này gọi là *biện minh*. Sau đó liều được giảm xuống nhỏ đến mức câu trả lời còn cho phép, và điều này gọi là *tối ưu hoá*. Liều quá nhỏ cho một bức hình kém, và khi ấy cả liều là vô ích.
 
-Còn những bức hình trong quá khứ? Giả sử năm ngoái có người đã chụp ba lần và cần lần thứ tư. Tổng ấy có phải là lí do để không chụp không? Theo đường thẳng của Chương 6, lần thứ tư thêm vào cùng một nguy cơ nhỏ như thế, dù trước đó đã có gì. Không lấy lại được các liều trong quá khứ. Trong một cuộc khảo sát các bệnh viện châu Âu, một số chuyên gia viết đúng điều này: mỗi lần chụp phải được xét riêng, và hoãn hoặc từ chối một lần chụp vì một lần trước đó có thể nguy hiểm [@frija2021].
+Còn những bức hình trong quá khứ? Giả sử năm ngoái có người đã chụp ba lần và cần lần thứ tư. Tổng ấy có phải là lí do để không chụp không? Theo đường thẳng của Chương 6, lần thứ tư thêm vào cùng một nguy cơ nhỏ như thế, dù trước đó đã có gì. Không lấy lại được các liều trong quá khứ. Trong một cuộc khảo sát các bệnh viện châu Âu, một số chuyên gia viết đúng điều này: mỗi lần chụp phải được xét riêng, và có thể nguy hiểm nếu hoãn hoặc từ chối một lần chụp vì trước đó đã từng chụp [@frija2021].
 
 Một bức hình cũ vẫn có thể đáng kể theo một cách khác. Nếu nó đã có câu trả lời thì không cần chụp hình mới. Vì thế các bác sĩ hỏi xin những bức hình trước đây.
 
