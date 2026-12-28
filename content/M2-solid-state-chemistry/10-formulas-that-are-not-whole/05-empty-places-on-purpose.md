@@ -34,7 +34,7 @@ The makers of this solid count in mole percent of $\ce{Y2O3}$. A chemist who ask
 
 *Empty places.* There are 216 places and 208 ions. So 8 of 216 are empty, or 3.7 percent.
 
-*Look back.* Eight units of the guest gave eight empty places. This follows from @eq:fex-yttria, and it is a good check. The formula alloys two things, and the formula of the *crystal* has only one line for oxygen.
+*Look back.* Eight units of the guest gave eight empty places. This follows from @eq:fex-yttria, and it is a good check. The recipe has two lines, and the crystal has one kind of place for all its oxygen.
 :::
 
 With $m$ for the share of $\ce{Y2O3}$ among the units, the same count gives

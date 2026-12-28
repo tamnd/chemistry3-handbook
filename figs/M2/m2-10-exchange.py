@@ -89,7 +89,7 @@ def problem(c):
 
 
 @figure("m2-10-lab-layer-of-36", size=(FULL, 3.2), aspect="auto", kind="drawing",
-        alt="A printed layer of 36 ions with 18 sodium and 18 chloride ions. Columns have the numbers 1 to 6 below, rows the numbers 1 to 6 at the left. At the right four empty lines for the count: ions with two charges, crossed out, sum of charges, formula.")
+        alt="A printed layer of 36 ions with 18 sodium and 18 chloride ions. Columns have the numbers 1 to 6 below, rows the numbers 1 to 6 at the left. At the right four empty lines for the count: ions with two charges, crossed out, sum of the charges, ions in the layer.")
 def lab(c):
     page(c, FULL, 3.2)
     s = 1.13

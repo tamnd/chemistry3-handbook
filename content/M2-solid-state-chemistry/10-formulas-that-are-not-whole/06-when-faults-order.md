@@ -16,7 +16,7 @@ Count the charge in @fig:fex-four-gaps. The four empty places give $4 \times (-2
 
 Look at the count of iron, too. Four ions left, and one came back in. So this cluster stands for *three* missing ions. An analysis cannot see this, and neither can the density. Only the lines of X-rays and neutrons can, because they tell where the ions are.
 
-In 1969 F. Koch and J. B. Cohen found larger groups in $\mathrm{Fe_{0.902}O}$, with 13 empty places and 4 ions in small holes [@koch1969]. These groups stand in rows, about three cells from one to the next. But a review of 2018 says that the exact form of the clusters is still far from being settled [@gavarri2018]. One of the simplest formulas in chemistry, with two elements, and people argue about its crystal to this day.
+In 1969 F. Koch and J. B. Cohen found larger groups in $\mathrm{Fe_{0.902}O}$, with 13 empty places and 4 ions in small holes [@koch1969]. These groups stand in rows, about three cells from one to the next. But a review of 2019 says that the exact form of the clusters is still far from being settled [@gavarri2018]. One of the simplest formulas in chemistry, with two elements, and people argue about its crystal to this day.
 
 ## From faults to a new compound {#sec:fex-new-compound}
 
@@ -32,7 +32,7 @@ If gaps go into rows, the rows can become perfect. Then the gaps are no faults a
 A net of octahedra, drawn as squares. Along the red line one half has shifted. The octahedra there share edges, and so they need less oxygen.
 :::
 
-In @fig:fex-planes one half of the crystal has shifted by a step. The octahedra along the line then share an edge in place of a corner. An oxide ion on a shared edge or corner serves more than one metal ion, and so fewer of them are needed (@sec:hol-corner-edge-face). Each row across the line loses one oxygen. If such a plane comes after each ninth layer, always, there is a compound with whole numbers: $\ce{Ti9O17}$. It is one of a family with $\ce{Ti6O11}$, $\ce{Ti7O13}$ and $\ce{Ti8O15}$ [@cod1008198].
+In @fig:fex-planes one half of the crystal has shifted by a step. The octahedra along the line then share an edge in place of a corner. An oxide ion on a shared edge or corner serves more than one metal ion, and so fewer of them are needed (@sec:hol-corner-edge-face). Each row across the line loses one oxygen. The net in the picture is the simplest one. In titanium dioxide the octahedra share edges already (@sec:hol-rutile), but there too a step can come after a certain number of layers. If it comes after each ninth layer, always, there is a compound with whole numbers: $\ce{Ti9O17}$. It is one of a family with $\ce{Ti6O11}$, $\ce{Ti7O13}$ and $\ce{Ti8O15}$ [@cod1008198].
 
 So the story turns round. Before people had good X-ray pictures, $\mathrm{TiO_{1.89}}$ would have looked like a solid with a letter $x$. It is $\ce{Ti9O17}$, for $17/9 = 1.889$. The numbers are whole, but they are not small. Proust would have been pleased.
 
