@@ -15,18 +15,18 @@ readout:
     label: {en: "From the lowest to the highest, in |β|", vi: "Từ mức thấp nhất đến mức cao nhất, theo |β|"}
     digits: 2
   - key: step
-    label: {en: "A step in the middle, in |β|", vi: "Một bậc ở giữa, theo |β|"}
+    label: {en: "A step in the middle, in |β|", vi: "Khoảng cách hai mức ở giữa, theo |β|"}
     digits: 2
 say:
   few:
     en: "You can count the levels at a glance."
-    vi: "Nhìn qua là đếm được số mức."
+    vi: "Nhìn qua là bạn đếm được các mức."
   some:
     en: "Each new atom adds one level. The dashed lines hold them all."
-    vi: "Mỗi nguyên tử mới thêm một mức. Tất cả đều nằm giữa hai đường nét đứt."
+    vi: "Mỗi nguyên tử mới thêm một mức. Hai đường đứt nét giữ tất cả ở bên trong."
   many:
     en: "It looks like a band now. It is still a ladder, with one level for each atom."
-    vi: "Bây giờ nó trông như một vùng. Nó vẫn là một cái thang, mỗi nguyên tử một mức."
+    vi: "Bây giờ nó trông như một vùng. Nó vẫn là một chiếc thang, mỗi nguyên tử một mức."
 # From the formula of the open chain in Python (chain() in figs/M2/_m2_bands.py, tested there against the matrix).
 checks:
   - in: {n: 2}
