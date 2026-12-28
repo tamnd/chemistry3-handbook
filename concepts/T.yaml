@@ -758,7 +758,7 @@
     vi: tác nhân dùng theo tỉ lệ mol
   forms:
     en: [stoichiometric reagents]
-  home: T3/05-catalysts-before-reagents
+  home: T3/05-catalysts-before-reagents/01-used-up-by-design
   prerequisites: [chemical-equation]
 - id: catalyst-loading
   term:
@@ -766,7 +766,7 @@
     vi: lượng xúc tác
   forms:
     en: [catalyst loadings]
-  home: T3/05-catalysts-before-reagents
+  home: T3/05-catalysts-before-reagents/03-a-crumb-with-a-heap-behind-it
   prerequisites: [catalyst, turnover-number]
 - id: process-energy
   term:
@@ -990,7 +990,7 @@
   term:
     en: Haber-Bosch process
     vi: quá trình Haber-Bosch
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/01-bread-from-air
   prerequisites: [chemical-equilibrium, synthesis-gas]
 - id: operating-window
   term:
@@ -998,7 +998,7 @@
     vi: cửa sổ vận hành
   forms:
     en: [operating windows]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/03-the-window
   prerequisites: [haber-bosch-process, activation-energy]
 - id: catalyst-promoter
   term:
@@ -1006,7 +1006,7 @@
     vi: chất trợ xúc tác
   forms:
     en: [promoters of a catalyst]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/04-iron-with-helpers
   prerequisites: [catalyst]
 - id: synthesis-loop
   term:
@@ -1014,7 +1014,7 @@
     vi: vòng tổng hợp
   forms:
     en: [synthesis loops]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/05-around-and-around
   prerequisites: [recycle, purge, single-pass-conversion]
 - id: optimum-temperature-line
   term:
@@ -1022,7 +1022,7 @@
     vi: đường nhiệt độ tối ưu
   forms:
     en: [best temperature line]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/06-beds-with-cooling-between
   prerequisites: [operating-window, conversion]
 - id: ostwald-process
   term:

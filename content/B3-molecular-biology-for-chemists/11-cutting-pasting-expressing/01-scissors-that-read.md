@@ -40,7 +40,7 @@ One side chain and two letters. In the helix the letters lie one above the other
 
 In all, about 15 to 20 such bonds run from an enzyme of this kind to the letters of its word [@pingoud2001]. A wrong letter costs at least one of them. And there is a second test: the enzyme bends the DNA of its word while it grips, and only the right word gives in at the right place. Only then do the cutting groups come together. *It reads first and cuts later, and a wrong word gets no cut.*
 
-And how does it find the word among millions of others? It binds to any DNA, loosely, and slides along it. In one visit it can look at about a million pairs [@pingoud2001]. You have met this kind of search with the repressor in Chapter 10.
+And how does it find the word among millions of others? It binds to any DNA, loosely, and slides along it. At its best it takes about a million steps in one visit. But it steps back as often as forward, so it gets only some 1000 pairs away from where it landed [@pingoud2001]. You have met this kind of search with the repressor in Chapter 10.
 
 ## How often? {#sec:gtl-how-often}
 

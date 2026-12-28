@@ -1,0 +1,12 @@
+key: usgscobalt2026
+type: report
+authors: [Samantha M. Ewing]
+title: "Mineral Commodity Summaries 2026: Cobalt"
+publisher: U.S. Geological Survey
+year: 2026
+url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf
+accessed: 2026-12-28
+open: true
+note: "Mine production of the world: 302,000 tonnes in 2024 and an estimated 310,000 in 2025, cobalt content."
+uses:
+  T3/05: "One row of the data lab on the production of a year."
