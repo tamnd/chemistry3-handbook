@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.05pt" height="176.47pt" viewBox="0 0 373.05 176.47">
 <!-- figure p9-05-one-photon-long-chain from figs/P9/p9-05-lost-light.py, function chain; fig:qyd-long-chain -->
-<metadata id="m3-figure">{"name": "p9-05-one-photon-long-chain", "source": "figs/P9/p9-05-lost-light.py", "function": "chain", "labels": ["fig:qyd-long-chain"], "sha256": "e021b1279bb94beebbe8301820021a201f8448ae1bca89810257a9dbb3fd33bf", "kind": "mechanism", "alt": "A violet arrow meets a molecule, which breaks into two green carriers. From each carrier a row of curved plain arrows runs from carrier to carrier, and at each step a square of product falls out. Only the first arrow is violet."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-one-photon-long-chain", "source": "figs/P9/p9-05-lost-light.py", "function": "chain", "labels": ["fig:qyd-long-chain"], "sha256": "b2e700fdd6f58520b3c92786a9dd8771d9a4a52d72b7584624a4d7fb3c97cb9f", "kind": "mechanism", "alt": "A violet arrow meets a molecule, which breaks into two green carriers. From each carrier a row of curved plain arrows runs from carrier to carrier, and at each step a square of product falls out. Only the first arrow is violet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

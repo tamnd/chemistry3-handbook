@@ -8,7 +8,7 @@ You are reading this line. While you do it, molecules in your eyes turn, one aft
 Every sight begins with a bond that turns. Of a hundred photons that the dye of the eye takes, about 65 turn it, and each turn is over after 200 fs [@schoenlein1991; @kim2003]. The drawing is ours, and neither the eye nor the dye is to scale.
 :::
 
-And in the dark? Put one of these molecules into a black box and wait for it to turn without light. Half of such molecules would still be waiting after some hundred years. People who listened to the eyes of fish in the dark came to 3700 years [@ashmore1982]. Others came to 420 [@tian2017].
+And in the dark? Put one of these molecules into a black box and wait for it to turn without light. Half of such molecules would still be waiting after several hundred years. People who listened to the eyes of fish in the dark came to 3700 years [@ashmore1982]. Others came to 420 [@tian2017].
 
 So light makes this bond faster by a factor with 22 zeros. It does not push harder. It does not heat the molecule in the way a flame would. *What does light do to a double bond?*
 

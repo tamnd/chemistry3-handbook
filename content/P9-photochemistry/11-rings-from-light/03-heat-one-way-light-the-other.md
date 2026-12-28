@@ -78,7 +78,11 @@ Somebody has watched. The molecule was a ring of six, cyclohexa-1,3-diene. It op
 
 It is the same ring in both cases, and it opens to the same chain. Only the wave that decides is another one.
 
-And where does the rule end? It holds when both ends move in one step. Many reactions in light do it in two steps: first one bond grows, and there is a pause with two single electrons. In the pause the ends can turn freely, and the marks no longer tell anything [@wikipediawoodwardhoffmann2026]. A molecule can also be so crowded that the good turn has no room. So use the rule as you use a map. It shows the roads, and it does not show each fallen tree.
+And where does the rule end? It holds when both ends move in one step. Many reactions in light do it in two steps: first one bond grows, and there is a pause with two single electrons. In the pause the ends can turn freely, and the marks no longer tell anything [@wikipediawoodwardhoffmann2026]. A molecule can also be so crowded that the good turn has no room.
+
+*In light the ring of four is the best known case where it bends.* When a photon closes the chain of four, the ends do turn against each other, as the rule says. When a photon opens the ring of four, the marks often come out both ways, and with some kinds of star only the wrong way. It depends on which star the photon makes and on how stiff the rest of the molecule is [@fuss2026]. In the dark the rule holds for both roads.
+
+So use the rule as you use a map. It shows the roads, and it does not show each fallen tree.
 
 ::: check chk:rcl-which-ring
 ::: figure fig:rcl-check-ring {fig=p9-11-check-which-ring width=1}

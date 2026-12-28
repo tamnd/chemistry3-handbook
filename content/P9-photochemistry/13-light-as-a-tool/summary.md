@@ -17,7 +17,7 @@ A photon, a first step, a gain, a limit. The first step is small in each of the 
 - *Bleaching* has a tiny yield, because a good dye comes back almost every time. Take a dark strip with you, for the dark fades too.
 - *Photoredox catalyst.* It takes a photon, gives an electron, gets one back, and is the same as before (@def:lgt-photoredox). The photon pays once.
 - *In the body* the first steps are heat, a turned spin with oxygen, a ring that closes and a ring that opens.
-- *Solar fuel.* The light must fill the store by itself (@def:lgt-solar-fuel). A share of photons and a share of energy are two different numbers (@eq:lgt-sth).
+- *Solar fuel.* The light must fill the store by itself (@def:lgt-solar-fuel). A share of photons and a share of energy are two different numbers (@ex:lgt-two-shares).
 
 ## What goes wrong, and what helps
 

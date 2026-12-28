@@ -9,7 +9,7 @@ title: One Blink
 The dye is called *retinal*. Your body makes it from vitamin A. It has a ring at one end, and then a chain in which single and double bonds take turns. In the dark the chain has a bend at one place, between the carbon atoms 11 and 12. So the dark form has the name 11-*cis*. The straight form is all-*trans*. Both have the formula $\ce{C20H28O}$.
 
 ::: figure fig:ret-three-views {fig=p9-09-three-views-retinal width=1}
-Three views of one step. Left, an eye that reads. In the middle, the chain of the dye before and after the turn. Right, two formulas and an arrow with the sign of light, $h\nu$, above it. Only the bond between C11 and C12 has turned.
+Three views of one step. Left, an eye that reads. In the middle, the chain of the dye before and after the turn. Right, two formulas and an arrow with the sign of light, $h\nu$, beside it. Only the bond between C11 and C12 has turned.
 :::
 
 In the eye the dye does not swim about. It sits in a pocket of a large protein and is tied to it at its end, and the two together have the name *rhodopsin*. How the protein holds its dye is told in @sec:imi-turn. Here you need three facts from there:

@@ -69,7 +69,7 @@ The photon lends 2.10 V. The two jumps spend 0.60 V, and this becomes heat. The 
 The same change from the left to the right. Without light it climbs by 1.50 V. With the catalyst and a photon the way leads over two steps down.
 :::
 
-But A⁻ and D⁺ stand 1.50 V above the start. If they meet, the electron goes home, and the photon has warmed the flask. This is the way back that Chapter 8 warns of. A chemist needs an A⁻ that does not wait. It must fall apart in a moment, for example into a radical and a small ion. Then nobody is there to take the electron back, and the radical goes on to make a new bond. *The art of the field is to choose partners that burn the bridge behind them.*
+But A⁻ and D⁺ stand 1.50 V above the start. If they meet, the electron goes home, and the photon has warmed the flask. This is the way back of @sec:nap-way-back. A chemist needs an A⁻ that does not wait. It must fall apart in a moment, for example into a radical and a small ion. Then nobody is there to take the electron back, and the radical goes on to make a new bond. *The art of the field is to choose partners that burn the bridge behind them.*
 
 ::: figure fig:lgt-check-pays {fig=p9-13-check-where-it-pays width=1}
 For @chk:lgt-pays. The heights of four stations for another catalyst with another pair of partners. All numbers are invented.

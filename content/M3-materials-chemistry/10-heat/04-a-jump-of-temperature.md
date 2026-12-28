@@ -37,7 +37,7 @@ A strong solid stands more. A *stiff* one stands less, because it answers the sa
 | borosilicate glass | 63 | 0.20 | 3.3 | 173 K |
 | fused silica | 73 | 0.16 | 0.52 | about 1000 K |
 
-*Compute the first one.* $45 \times 0.78/(72\,000 \times 9.0 \times 10^{-6}) = \qty{54}{K}$.
+*Compute the first one.* $45 \times 0.78/(72{,}000 \times 9.0 \times 10^{-6}) = \qty{54}{K}$.
 
 *Look back.* The strengths are the same, and the moduli are nearly the same. The jumps differ by a factor of eighteen. The expansion does this, and nothing else.
 :::

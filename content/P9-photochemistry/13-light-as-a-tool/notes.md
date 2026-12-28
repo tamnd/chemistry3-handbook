@@ -22,14 +22,14 @@ Film is rare now. But the thinking behind it is alive: a small mark, and then so
 
 ## Where it goes
 
-Chapter 14 puts a leaf beside the panel. The leaf also asks for red light and has no single colour that does it all.
+In @sec:gma-leaf-beside-panel a leaf stands beside the panel. The leaf also asks for red light and has no single colour that does it all.
 
 What you can build with a photoredox catalyst is O18. How a chip is made is T27. Dyes and pigments are M9, solar cells M14 and solar fuel T22. Medicines belong to B5 and B11. Sun filters as a product are E11.
 
 ## Three small prints
 
 - *Four atoms.* The number is a rule of thumb. It depends on the film and on the bath, and some grains need more.
-- *The loan.* We took the loan of 2.10 V from the potentials of one paper [@bock1979]. Chapter 8 finds such a loan from the colours of a dye. The two ways need not agree to the last hundredth of a volt.
+- *The loan.* We took the loan of 2.10 V from the potentials of one paper [@bock1979]. In @sec:nap-ruthenium-square the glow of the ion gives 2.00 V. The 0.10 V between them is no fault: the strongest glow does not end on the lowest rung.
 - *Yield, inside or outside.* 96 percent is a share of the photons that *fall* on the powder. Some of them are thrown back. The share of the photons that are *taken* is a little larger still.
 
 ## Other books

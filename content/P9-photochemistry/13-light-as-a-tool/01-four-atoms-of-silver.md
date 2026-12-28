@@ -14,7 +14,7 @@ A grain has two properties that belong together. First, it has a band gap of 2.5
 A film in three views. What you see: a pale layer. What the particles do: an electron sits in a trap, and a silver ion comes. What the levels show: the photon lifts an electron over the gap, and the electron falls into the trap.
 :::
 
-Somewhere on the surface of the grain is a place where the crystal is not perfect, a corner or a foreign atom. An electron that comes by falls in and stays there for a while. This is a *trap* (@eq:aft-trap has the same idea for a toy that glows). Now the place is negative, and it pulls a silver ion. The ion takes the electron:
+Somewhere on the surface of the grain is a place where the crystal is not perfect, a corner or a foreign atom. An electron that comes by falls in and stays there for a while. This is a *trap*, like the one in a toy that glows (@ex:aft-trap). Now the place is negative, and it pulls a silver ion. The ion takes the electron:
 
 $$ \ce{Ag+ + e- -> Ag} $$ {#eq:lgt-silver-atom}
 
@@ -75,7 +75,7 @@ The gap of 2.5 eV has another side. A grain takes blue, violet and ultraviolet l
 
 In 1873 Hermann Wilhelm Vogel found that a plate with a dye in it also saw the colour that the dye takes [@wikipediahwvogel2026]. How can a dye give its colour to a crystal?
 
-Follow the electron. The dye sits on the surface of the grain. It takes a green photon, for example of 550 nm, which is 2.25 eV. This is too little for the gap of the crystal. But the dye is another molecule with other levels. Its lower level lies higher than the full band of the crystal, and its upper level lies a little above the empty band. So the excited dye can hand its electron over (@fig:lgt-dyes). It is a giver in the sense of Chapter 8. After that the electron is in the crystal, and everything goes on as before: trap, ion, atom.
+Follow the electron. The dye sits on the surface of the grain. It takes a green photon, for example of 550 nm, which is 2.25 eV. This is too little for the gap of the crystal. But the dye is another molecule with other levels. Its lower level lies higher than the full band of the crystal, and its upper level lies a little above the empty band. So the excited dye can hand its electron over (@fig:lgt-dyes). It is a giver in the sense of @sec:nap-loan. After that the electron is in the crystal, and everything goes on as before: trap, ion, atom.
 
 ::: figure fig:lgt-dyes {fig=p9-13-dyes-that-lend-colour width=1}
 A crystal, and the same crystal with a dye on it. The green photon is too small for the gap. The dye takes it and hands its excited electron to the empty band. The levels of the dye are a sketch.

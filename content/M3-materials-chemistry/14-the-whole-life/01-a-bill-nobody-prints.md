@@ -69,6 +69,8 @@ Before you trust one, ask three questions.
 2. *What is in the mix?* The 155 MJ/kg in our bill belong to aluminium with a third of recycled metal in it [@wikipediaembodiedenergy2026]. All new metal has more in the same count.
 3. *Which year and which country?* In 1948 a typical cell took about 19 kWh for one kilogram. In 1999 it was about 13 [@doe2007].
 
+The number for scrap has its doubt too. The study of 63 metals has 8.3 MJ/kg for aluminium from clean cuttings of factories and 23.8 for aluminium from old things [@nuss2014]. So scrap is not one thing. Ask which scrap.
+
 The answers move the result by a factor of almost two. And still the numbers are of use. The factor between aluminium and steel is larger than the doubt, and so is the one between steel and wood. *A number with a doubt of 50 percent can decide between things that differ by a factor of ten.* It cannot decide between things that differ by ten percent, and somebody who tries this fools himself or you.
 
 ::: pitfall pit:las-two-lists (Two lists in one sum)

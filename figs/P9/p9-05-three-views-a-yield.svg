@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p9-05-three-views-a-yield from figs/P9/p9-05-fraction.py, function views; fig:qyd-three-views -->
-<metadata id="m3-figure">{"name": "p9-05-three-views-a-yield", "source": "figs/P9/p9-05-fraction.py", "function": "views", "labels": ["fig:qyd-three-views"], "sha256": "890faf453faf93e02648fd0ec2e4d49221faa403ffa6746ef3b1abc7f1b3c9cc", "kind": "three-views", "alt": "Three panels. What you see: a violet ray enters a flask and a thinner one leaves it. What is there: ten discs, four have taken a photon and two of these have become green squares; one photon passes through. What we write: the yield is 2 divided by 4, which is 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-three-views-a-yield", "source": "figs/P9/p9-05-fraction.py", "function": "views", "labels": ["fig:qyd-three-views"], "sha256": "30206998c194b42ad03726b7b756d129eb0421e3dc9ad0d1f7efb0f7807fc1da", "kind": "three-views", "alt": "Three panels. What you see: a violet ray enters a flask and a thinner one leaves it. What is there: ten discs, four have taken a photon and two of these have become green squares; one photon passes through. What we write: the yield is 2 divided by 4, which is 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

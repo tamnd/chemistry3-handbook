@@ -9,6 +9,8 @@ year: 1951
 url: "https://ntrs.nasa.gov/citations/19930083007"
 accessed: 2026-12-28
 open: true
-note: "The table of the static tests was read: a sheet of steel 4130 has 117 000 psi along the direction of rolling and 120 000 psi across it."
+note: "The table of the static tests was read: a sheet of steel 4130 has 117 000 psi along the direction of rolling and 120 000 psi across it. Read, with the page pictures of Tables 2, 4, 5, 8 and 15: the bars are smooth sheet, and only breaks in the middle section are plotted there."
 uses:
   M3/01: "The strength of one sheet of steel 4130 in two directions."
+  M3/13: "The lives of the bars, their scatter and the two stresses in a row; the data set M3/fatigue-naca."
+  M3/99: "The lives of the bars of Table C, and a line in the list of the data."

@@ -197,7 +197,7 @@ def lend(c):
     words(c, 2.4, 3.6, "2.25 eV", pos="right", color=hue(550))
     c.arrow((0.55, low), (0.55, up), color=ION, width=1.0)
     c.arrow((0.55, up), (0.55, low), color=ION, width=1.0)
-    words(c, 0.7, 2.75, "2.5", pos="right", color=ION, size=FINE)
+    words(c, 0.7, 2.75, "2.5 eV", pos="right", color=ION, size=FINE)
     d = low + 0.42 * one
     for y in (d, d + 2.254 * one):
         c.segment((6.5, y), (8.5, y), color=CABBAGE, width=2.6)

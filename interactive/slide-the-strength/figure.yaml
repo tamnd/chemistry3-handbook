@@ -10,7 +10,7 @@ inputs:
     start: 131
 readout:
   - key: log
-    label: {en: "Power of ten of the half-life in seconds", vi: "Lũy thừa của mười của chu kì bán rã tính bằng giây"}
+    label: {en: "Power of ten of the half-life in seconds", vi: "Luỹ thừa của mười của chu kì bán rã tính bằng giây"}
     unit: ""
     digits: 1
   - key: wave

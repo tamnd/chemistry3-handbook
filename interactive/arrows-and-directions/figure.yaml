@@ -1,0 +1,58 @@
+# P9, chapter 7. The factor of the directions, eq:rul-kappa, for two arrows in one plane, and the Förster distance of a pair that has 5.85 nm at
+# kappa^2 = 2/3. The still picture is p9-07-arrows-and-directions in figs/P9/p9-07-pictures.py.
+inputs:
+  - key: g
+    label: {en: "Arrow of the giver, against the line", vi: "Mũi tên của chất cho, so với đường nối"}
+    unit: "°"
+    min: 0
+    max: 180
+    step: 5
+    start: 90
+  - key: t
+    label: {en: "Arrow of the taker, against the line", vi: "Mũi tên của chất nhận, so với đường nối"}
+    unit: "°"
+    min: 0
+    max: 180
+    step: 5
+    start: 90
+readout:
+  - key: k
+    label: {en: "Factor of the directions, κ²", vi: "Hệ số hướng, κ²"}
+    unit: ""
+    digits: 2
+  - key: r0
+    label: {en: "Förster distance, 5.85 for free turning", vi: "Khoảng cách Förster, 5,85 khi quay tự do"}
+    unit: "nm"
+    digits: 2
+say:
+  more:
+    en: "These directions are better than the mean of all directions, 2/3. The reach grows, but slowly."
+    vi: "Hai hướng này tốt hơn trung bình của mọi hướng, 2/3. Tầm với tăng, nhưng tăng chậm."
+  less:
+    en: "These directions are worse than the mean of all directions, 2/3. The reach shrinks a little."
+    vi: "Hai hướng này kém hơn trung bình của mọi hướng, 2/3. Tầm với giảm một chút."
+  none:
+    en: "The field of the giver pushes almost across the arrow of the taker, and the reach is less than half of 5.85 nm. Exactly across, the reach is zero."
+    vi: "Trường của chất cho đẩy gần như ngang mũi tên của chất nhận, và tầm với chưa bằng nửa 5,85 nm. Khi đẩy đúng ngang, tầm với bằng không."
+# From the same formula in Python.
+checks:
+  - in: {g: 90, t: 90}
+    out: {k: 1.0, r0: 6.25899218451, say: more}
+  - in: {g: 0, t: 0}
+    out: {k: 4.0, r0: 7.88583600439, say: more}
+  - in: {g: 45, t: 45}
+    out: {k: 0.25, r0: 4.96776538898, say: less}
+  - in: {g: 0, t: 180}
+    out: {k: 4.0, r0: 7.88583600439, say: more}
+  - in: {g: 60, t: 30}
+    out: {k: 0.1875, r0: 4.73519594007, say: less}
+  - in: {g: 30, t: 45}
+    out: {k: 0.758974596216, r0: 5.97781241348, say: more}
+  - in: {g: 180, t: 180}
+    out: {k: 4.0, r0: 7.88583600439, say: more}
+  - in: {g: 55, t: 35}
+    out: {k: 0.22075555539, r0: 4.86582347735, say: less}
+  - in: {g: 120, t: 60}
+    out: {k: 1.5625, r0: 6.74229494348, say: more}
+  - in: {g: 35, t: 70}
+    out: {k: 0.000455713813233, r0: 1.7362800481, say: none}

@@ -94,4 +94,4 @@ Read the four headlines in @fig:lgt-check-number.
 4. What would you ask the writer of the second headline?
 :::
 
-*Who takes the photon?* A grain of a powder. *The first step?* An electron and a hole. *What makes it large?* Nothing. One photon, one electron, two photons for a molecule of hydrogen. A fuel must hold the energy, so there can be no gain. In a film the bath pays for the gain, in a chip the acid does it. Here the photons themselves *are* the goods. Chapter 14 puts a leaf beside this panel, and you will see that the leaf has the same trouble and another answer.
+*Who takes the photon?* A grain of a powder. *The first step?* An electron and a hole. *What makes it large?* Nothing. One photon, one electron, two photons for a molecule of hydrogen. A fuel must hold the energy, so there can be no gain. In a film the bath pays for the gain, in a chip the acid does it. Here the photons themselves *are* the goods. In @sec:gma-leaf-beside-panel a leaf stands beside this panel, and you will see that the leaf has the same trouble and another answer.

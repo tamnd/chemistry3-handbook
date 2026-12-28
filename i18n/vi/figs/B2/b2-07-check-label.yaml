@@ -1,0 +1,3 @@
+"turns": "lượt"
+"percent still in the circle": "phần trăm còn trong vòng"
+"Three curves of the share in percent against the number of turns from 0 to 10. A is at 100 at turn 0 and at 0 from turn 1. B is at 100 up to turn 1 and at 0 from turn 2. C is at 100 up to turn 2 and then falls to one half in each turn, to less than 1 at turn 9.": "Ba đường cong của phần còn lại theo phần trăm, theo số lượt từ 0 đến 10. A ở 100 tại lượt 0 và ở 0 từ lượt 1. B ở 100 đến lượt 1 và ở 0 từ lượt 2. C ở 100 đến lượt 2 rồi mỗi lượt giảm một nửa, đến dưới 1 ở lượt 9."

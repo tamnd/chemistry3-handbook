@@ -163,5 +163,5 @@ def sort(c):
     c.segment((x[0], 5.75), (x[-1], 5.75), color=SHORE, width=0.8)
     for k, words in enumerate((["lines of", "a powder"], ["elements"], ["picture"], ["balance", "in an oven"])):
         rows(c, (x[k + 1] + x[k + 2]) / 2, 5.12 + 0.2 * (len(words) - 1), words, step=0.4)
-    for k, words in enumerate(("1. Quartz, or ground glass?", "2. Is there iron in the grey specks?", "3. Larger grains at the edge?", "4. How much water leaves this clay?", "5. Does it hold 20 000 volts?")):
+    for k, words in enumerate(("1. Quartz, or ground glass?", "2. Is there iron in the grey specks?", "3. Larger grains at the edge?", "4. How much water leaves this clay?", "5. Does it hold 20,000 volts?")):
         say(c, 0.2, y[5 - k] - 0.44, words, pos="right")

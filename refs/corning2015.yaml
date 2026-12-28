@@ -9,3 +9,4 @@ open: true
 note: "The tables of properties were read."
 uses:
   M3/10: "Heat, conductivity, expansion, modulus and softening point of fused silica."
+  M3/99: "Solids and heat, Table G."

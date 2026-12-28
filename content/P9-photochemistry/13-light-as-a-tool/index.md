@@ -42,7 +42,7 @@ After this chapter you can:
 
 You need four things.
 
-*Givers and takers.* An excited molecule gives an electron away more easily than the same molecule in the dark, and it also takes one more easily. The photon lends it the energy for both. Chapter 8 has this in full. We recall it in Section 4.
+*Givers and takers.* An excited molecule gives an electron away more easily than the same molecule in the dark, and it also takes one more easily. The photon lends it the energy for both. You find this in full in @sec:nap-loan, and we recall it in Section 4.
 
 *Yields and chains.* A quantum yield is the number of events for each photon that was taken. A first step cannot have more than one. If you find more, a chain or a catalyst works behind it (@sec:qyd-three-ways).
 

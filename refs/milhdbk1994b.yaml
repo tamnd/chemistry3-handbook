@@ -10,3 +10,4 @@ open: true
 note: "Read for the modulus, the density and the design strengths of the titanium alloy Ti-6Al-4V, Table 5.4.1.0(b) on page 5-53. The values stand in pounds and inches. We read them from the picture of the page."
 uses:
   M3/05: "Modulus, density and yield strength of the titanium alloy."
+  M3/99: "Metals of Table B, the map."

@@ -31,7 +31,7 @@ title: Photons on a Spot
 | 36 08 02 49 20 | 86 43 70 91 35 | 88 09 75 39 08 | 63 80 15 27 52 |
 | 53 49 14 22 29 | 10 82 98 07 56 | 99 79 86 17 84 | 56 13 56 91 76 |
 
-: Two hundred photons, invented. The file `photons.csv` in `data/P9/photons-on-a-spot` has them too.
+: Two hundred photons, invented (file `photons.csv`).
 
 *What you do.*
 

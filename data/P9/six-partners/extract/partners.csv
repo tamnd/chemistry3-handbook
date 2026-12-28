@@ -1,0 +1,8 @@
+# invented: six partners for the paper ladders of Chapter 8; a pair is written as (taker/giver), in V on one scale
+partner,pair,volts
+A,A/A-,-0.40
+B,B/B-,-0.95
+C,C/C-,-1.60
+D,D+/D,0.45
+E,E+/E,0.80
+G,G+/G,1.40

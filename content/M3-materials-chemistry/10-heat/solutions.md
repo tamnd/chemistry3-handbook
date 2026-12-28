@@ -117,7 +117,7 @@ About 77 °C.
 ::: solution exr:xpn-rod-with-gap
 1. The rod wants to grow by $\alpha_\mathrm{L}L\Delta T$. The first part $g$ of it is free.
 2. The rest is pushed back. As a strain it is $(\alpha_\mathrm{L}L\Delta T - g)/L = \alpha_\mathrm{L}\Delta T - g/L$. Times $E$ it is the stress.
-3. The growth of the long rod is 0.94 mm, more than the gap. The stress is $200\,000 \times (4.68 - 2.50) \times 10^{-4} = \qty{44}{MPa}$.
+3. The growth of the long rod is 0.94 mm, more than the gap. The stress is $200{,}000 \times (4.68 - 2.50) \times 10^{-4} = \qty{44}{MPa}$.
 4. The short rod grows by 0.23 mm. The gap stays open, and there is no stress.
 5. The same gap helps a short rod more. So long things need wide gaps or many of them.
 :::
@@ -182,8 +182,8 @@ Write $s = C - \ln n$. Then $n = \mathrm{e}^{C-s}$, and you look for the largest
 ::: solution exr:xpn-best-carriers
 1. $\alpha_\mathrm{S}^2\kappa$ goes with $s^2\,\mathrm{e}^{-s}$. Its slope is $(2s - s^2)\,\mathrm{e}^{-s}$, and it is zero at $s = 2$.
 2. So $\alpha_\mathrm{S} = 2k_\mathrm{B}/e = 2 \times 86.2 = \qty{172}{µV/K}$, whatever the solid is.
-3. The measured solids have 160 and 170 µV/K [@goldsmid2014]. For such a simple model this is close.
-4. $zT$ also has the conductivity for heat below the line, and a part of it grows with $n$. So fewer carriers are better for $zT$ than for $\alpha_\mathrm{S}^2\kappa$, and fewer carriers mean a higher voltage. In the model of the figure the best place is at 257 µV/K.
+3. The two samples have 160 and −170 µV/K [@goldsmid2014]. For such a simple model this is close.
+4. $zT$ also has the conductivity for heat below the line, and a part of it grows with $n$. So fewer carriers are better for $zT$ than for $\alpha_\mathrm{S}^2\kappa$, and fewer carriers mean a higher voltage. In the model of the figure the best place is at 257 µV/K. The model of [@goldsmid2014] puts it near 216.
 5. A metal has so many carriers that each one brings hardly any voltage, and they lead the heat away. An insulator has a voltage and no current.
 :::
 

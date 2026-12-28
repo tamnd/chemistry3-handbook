@@ -70,7 +70,7 @@ title: Answers and Solutions
 
 ::: solution exr:ply-ski
 1. The ski gets a curve with its middle down. The lower layer is stretched and the upper one pressed. The core near the middle is stretched and pressed little.
-2. The two layers come together, or they slide on each other. In both cases the stiffness falls to a small part. The core keeps the layers far from the middle, and the stiffness grows with that distance (@eq:idx-plate).
+2. The two layers come together, or they slide on each other. In both cases the stiffness falls to a small part. The core keeps the layers far from the middle, and the stiffness grows with that distance @eq:idx-plate.
 3. It must stop the sliding. All that the upper layer hands to the lower one goes through the glue and through the core.
 4. It must bite into ice and stay sharp. For this it has to be *hard*, and wood is worn away.
 :::
@@ -100,7 +100,7 @@ title: Answers and Solutions
 1. $1240/248 = 5.0$. The factor of the strength is right, along the threads.
 2. The modulus is $181/200 = 0.9$ of that of steel. With a fifth of the wall, the tube has only 18 percent of the stiffness. It holds, and it stretches five times as much.
 3. The strength holds for a pull *along* the threads. Straight across, the bars of @sec:ply-turn broke at a twentieth. A frame is pulled, bent and twisted in many directions, and it needs sheets for each of them.
-4. For example: "Along its threads our tube is five times as strong as steel and as stiff as steel, with a fifth of the mass. We lay the sheets where the frame needs them."
+4. For example: "Along its threads our tube is five times as strong as a steel tube of the same size and nearly as stiff, and it has a fifth of the mass. We lay the sheets where the frame needs them." The mass comes from the densities, 1.58 against about 7.9 g/cm³ [@wikipediaspecificstrength2026].
 :::
 
 ## An evening each

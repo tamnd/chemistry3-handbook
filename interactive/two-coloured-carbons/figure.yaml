@@ -1,7 +1,7 @@
 # B2, chapter 7. One labelled carbon atom of an acetyl group in the citric acid cycle, turn by turn. The still picture is figs/B2/b2-07-two-coloured-carbons.py.
 inputs:
   - key: turns
-    label: {en: "Turns", vi: "Số vòng"}
+    label: {en: "Turns", vi: "Số lượt"}
     min: 1
     max: 8
     step: 1
@@ -20,7 +20,7 @@ inputs:
     start: 1
 readout:
   - key: left
-    label: {en: "Still in the circle", vi: "Còn trong chu trình"}
+    label: {en: "Still in the circle", vi: "Còn trong vòng"}
     unit: "%"
     digits: 1
   - key: inner
@@ -28,16 +28,16 @@ readout:
     unit: "%"
     digits: 1
   - key: now
-    label: {en: "Left as CO₂ in this turn", vi: "Ra dưới dạng CO₂ trong vòng này"}
+    label: {en: "Left as CO₂ in this turn", vi: "Ra dưới dạng CO₂ trong lượt này"}
     unit: "%"
     digits: 1
 say:
   one:
     en: "One turn is over, and the labelled atom is still there. The two atoms that left came from oxaloacetate."
-    vi: "Một vòng đã xong, và nguyên tử đánh dấu vẫn còn. Hai nguyên tử vừa ra là của oxaloacetate."
+    vi: "Một lượt đã xong, và nguyên tử đánh dấu vẫn còn. Hai nguyên tử vừa ra là của oxaloacetate."
   still:
     en: "The atom sat at an inner place, so it stays for the whole second turn. Now it is spread over all four places."
-    vi: "Nguyên tử ở vị trí giữa, nên nó ở lại trọn vòng thứ hai. Bây giờ nó trải ra cả bốn vị trí."
+    vi: "Nguyên tử ở vị trí giữa, nên nó ở lại trọn lượt thứ hai. Bây giờ nó trải ra cả bốn vị trí."
   half:
     en: "The half at the two outer places left. What is left is mixed again by the two like ends of succinate."
     vi: "Nửa ở hai vị trí ngoài đã ra. Phần còn lại được hai đầu như nhau của succinate trộn lại."

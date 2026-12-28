@@ -1,0 +1,16 @@
+key: falcioni2026
+type: article
+authors: [Renan Falcioni, Werner Camargos Antunes, Marcelo Luiz Chicati, José Alexandre M. Demattê, Marcos Rafael Nanni]
+title: "Chloroplast-Thylakoid Organisation Is More Important than Carotenoid Accumulation for Optimum Photosynthetic Quantum Yield and Carbon Gain in Variegated Epipremnum aureum"
+journal: "Cells"
+volume: 15
+number: 6
+year: 2026
+pages: "514"
+doi: 10.3390/cells15060514
+url: https://doi.org/10.3390/cells15060514
+accessed: 2026-12-28
+open: true
+note: "Read in the archive Europe PMC. Licence CC BY 4.0. Table 1 is typed in data/P9/leaf-account."
+uses:
+  P9/14: "The carbon and the fates of light in three forms of a house plant, in weak and in strong light."

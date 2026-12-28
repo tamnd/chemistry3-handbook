@@ -36,11 +36,13 @@ uses:
   M2/04: "Whom to call when a child has swallowed clay."
   M3/09: "When to call the emergency number at once, in the lab with oily paper."
   M3/11: "What to do when salt was swallowed."
+  M3/13: "When to call the emergency number and when the poison centre, in the lab with the clay that sags."
   O3/11: "An eye with paprika is rinsed for 15 to 20 minutes, and when to call the emergency number, in the lab with a drop of colour."
   P4/11: "Nobody is made to throw up after a swallow, in the lab with yeast and peroxide."
   P5/00: "When to call the emergency number at once, and no vomiting after something was swallowed, on the kit page."
   P5/11: "What to do if a person chokes, on the page of the lab with small cards."
   P7/00: "When to call the emergency number at once, on the page with the kit and the rules."
+  P8/00: "When to call the emergency number, in the rules for all labs."
   P8/02: "No vomiting after washing-up liquid, and when to call the emergency number, in the lab with films on a wire."
   P8/04: "When to call the emergency number, in the lab with a boat of paper."
   P8/05: "No vomiting after something was swallowed, for the coins of the game."
@@ -49,6 +51,8 @@ uses:
   P8/12: "When to call the emergency number, in the home lab."
   P8/13: "When to call the emergency number, in the home lab."
   P9/02: "When to call the emergency number at once, and no vomiting, in the lab with one die."
+  P9/06: "When to call the emergency number at once, in the lab with dice."
+  P9/14: "When to call which number, and no vomiting, in the lab with cress."
   S1/09: Nobody makes a child vomit after salt, in the lab with closed jars.
   S1/10: A child who chokes needs the emergency number at once, in the lab with clothes.
   S15/05: "What to do when washing soda is swallowed, and when to call the emergency number."
@@ -78,3 +82,4 @@ uses:
   T4/13: "When to call which number, in the lab with two customers."
   T6/00: "When to call which number, on the kit page."
   T6/06: "A child who chokes needs the emergency number at once, in the lab with six cards."
+  M3/00: "First help, in the rules of the kit."

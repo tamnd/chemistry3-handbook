@@ -1,15 +1,17 @@
 key: nishiyama2021
 type: article
-title: "Photocatalytic solar hydrogen production from water on a 100-m2 scale"
 authors: [Hiroshi Nishiyama, Taro Yamada, Mamiko Nakabayashi, Yoshiki Maehara, Masaharu Yamaguchi, Yasuko Kuromiya, Yoshie Nagatsuma, Hiromasa Tokudome, Seiji Akiyama, Tomoaki Watanabe, Ryoichi Narushima, Sayuri Okunaka, Naoya Shibata, Tsuyoshi Takata, Takashi Hisatomi, Kazunari Domen]
+title: "Photocatalytic solar hydrogen production from water on a 100-m2 scale"
 journal: "Nature"
+volume: 598
+number: 7880
 year: 2021
-volume: "598"
-issue: "7880"
 pages: "304-307"
 doi: 10.1038/s41586-021-03907-3
+url: https://doi.org/10.1038/s41586-021-03907-3
 accessed: 2026-12-28
 open: false
-note: "We read the abstract: a field of 100 square metres for several months, a highest solar-to-hydrogen efficiency of 0.76 percent, and the words that the system is inefficient and energy negative overall."
+note: "We read only the abstract: a field of 100 square metres for several months, a highest solar-to-hydrogen efficiency of 0.76 percent, and the words that the system is inefficient and energy negative overall."
 uses:
   P9/13: "The field of panels and the share 0.76 percent."
+  P9/14: "The largest share of sunlight that the panels of 100 square metres turned into hydrogen."

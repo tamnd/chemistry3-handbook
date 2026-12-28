@@ -52,7 +52,7 @@ Glass and ceramics follow the direction of the rule and not its number. Fused si
 A steel rod lies between two walls that do not move. It gets 40 K warmer. It wants to grow by the part $\alpha_\mathrm{L}\Delta T$, and it may not. So it is as if somebody had let it grow and then pushed it back by the same strain. The stress is the modulus times this strain:
 $$ \sigma = E\,\alpha_\mathrm{L}\,\Delta T . $$ {#eq:xpn-walls}
 
-With 200 GPa this is $200\,000 \times 11.7 \times 10^{-6} \times 40 = \qty{94}{MPa}$. Look at what is missing in the formula. The *length* is not there. A short rod between walls has the same stress as a long one.
+With 200 GPa this is $200{,}000 \times 11.7 \times 10^{-6} \times 40 = \qty{94}{MPa}$. Look at what is missing in the formula. The *length* is not there. A short rod between walls has the same stress as a long one.
 
 The cure is cheap. Give the thing room.
 
@@ -72,7 +72,7 @@ Now back to the copper on the silicon. No wall holds them. Each one holds the ot
 *Look back.* That is a tenth of a hair, and it sounds like nothing. As a strain it is 1.2 thousandths. The layer between the two has to take this up, each time the chip gets warm and cold again. Many small times can add up to a crack (Chapter 13).
 :::
 
-That is why the plate under a chip is asked two questions. It has to lead heat, and it has to grow like silicon. Copper wins the first and loses the second. Aluminium nitride and alumina are nearer to silicon in the second.
+That is why the plate under a chip is asked two questions. It has to lead heat, and it has to grow like silicon. Copper wins the first and loses the second. Alumina is much nearer to silicon in the second, with 4.6.
 
 If the two strips are thin, they find another way out. They bow.
 

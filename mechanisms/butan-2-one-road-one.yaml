@@ -1,0 +1,17 @@
+# Norrish type I of butan-2-one on the side of the ethyl group. The photon has been taken; the last arrows are the loss of carbon monoxide.
+id: butan-2-one-road-one
+name: butan-2-one opens beside its C=O group and loses carbon monoxide
+states:
+  - smiles: "[CH3:1][C:2](=[O:3])[CH2:4][CH3:5]"
+    xy: {1: [0, 0], 2: [0.87, 0.5], 3: [0.87, 1.5], 4: [1.85, 0], 5: [2.75, 0.5]}
+    arrows:
+      - {from: 2-4, to: 2, electrons: 1}
+      - {from: 2-4, to: 4, electrons: 1}
+  - smiles: "[CH3:1][C:2]=[O:3].[CH2:4][CH3:5]"
+    xy: {1: [0, 0], 2: [1.0, 0.5], 3: [1.0, 1.5], 4: [2.6, 0], 5: [3.5, 0.5]}
+    arrows:
+      - {from: 1-2, to: 1, electrons: 1}
+      - {from: 1-2, to: 2, electrons: 1}
+      - {from: 3, to: 2-3}
+  - smiles: "[CH3:1].[C-:2]#[O+:3].[CH2:4][CH3:5]"
+    xy: {1: [0, 0], 2: [1.35, 0.3], 3: [1.35, 1.4], 4: [2.6, 0], 5: [3.5, 0.5]}
