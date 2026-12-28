@@ -1,0 +1,14 @@
+key: fiedler2024
+type: article
+authors: [Saskia Fiedler, Florian Frenzel, Christian Würth, Isabella Tavernaro, Michelle Grüne, Stefan Schweizer, Axel Engel, Ute Resch-Genger]
+title: "Interlaboratory Comparison on Absolute Photoluminescence Quantum Yield Measurements of Solid Light Converting Phosphors with Three Commercial Integrating Sphere Setups"
+journal: "Analytical Chemistry"
+year: 2024
+volume: "96"
+number: "17"
+pages: "6730-6737"
+doi: "10.1021/acs.analchem.4c00372"
+open: true
+note: "Read as an abstract only."
+uses:
+  P9/05: "Three laboratories with hollow balls: good agreement for liquids, and more than 20 percent of doubt for cloudy ceramics."

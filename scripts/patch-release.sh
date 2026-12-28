@@ -182,5 +182,9 @@ git push --quiet origin "v$version"
 # The website of the release, for a deploy with no build. Nothing here waits for it, and the books do not need it.
 gh workflow run site.yml --ref "v$version" || say "The workflow Site did not start at v$version. Start it by hand: gh workflow run site.yml --ref v$version"
 start_run books.yml "v$version" "$commit"
+if [ -n "${GITHUB_OUTPUT:-}" ]; then # the next job of the workflow Release waits for the books
+  printf 'books=%s\nversion=%s\n' "$run_id" "$version" >>"$GITHUB_OUTPUT"
+  exit 0
+fi
 wait_run "$run_id"
 gh release view "v$version" --json url,assets --jq '.url, (.assets[] | "- " + .name)' | while read -r line; do say "$line"; done

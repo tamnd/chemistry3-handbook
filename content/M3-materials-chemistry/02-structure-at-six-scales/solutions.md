@@ -183,7 +183,7 @@ Water runs more easily through P, 16 times as much of it. Q has 16 tubes for eac
 ## A long evening
 
 ::: answer exr:spo-where-the-rule-fails
-*(a)* $-3u^2$. *(b)* Below 6.4 nm. *(c)* The share is the same for the ball.
+*(a)* $-3u^2$. *(b)* From 6.4 nm on. *(c)* The share is the same for the ball.
 :::
 
 ::: hint exr:spo-where-the-rule-fails

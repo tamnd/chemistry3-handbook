@@ -8,7 +8,7 @@ inputs:
     step: 10
     start: 300
   - key: lines
-    label: {en: "Slits in 1 mm of film", vi: "Số khe trong 1 mm màng"}
+    label: {en: "Slits in 1 mm of film", vi: "Số khe trong 1 mm phim"}
     min: 300
     max: 1000
     step: 100
@@ -29,13 +29,13 @@ readout:
 say:
   fits:
     en: "Blue and red both stand on the scale."
-    vi: "Màu xanh lam và màu đỏ đều nằm trên thước."
+    vi: "Màu xanh lam và màu đỏ đều nằm trên thang đo."
   part:
     en: "Blue stands on the scale, but the red falls beside it."
-    vi: "Màu xanh lam nằm trên thước, nhưng màu đỏ rơi ra ngoài."
+    vi: "Màu xanh lam nằm trên thang đo, nhưng màu đỏ rơi ra ngoài."
   none:
     en: "Blue and red both fall beside the scale. Take a shorter box or a film with fewer slits."
-    vi: "Màu xanh lam và màu đỏ đều rơi ra ngoài thước. Hãy chọn hộp ngắn hơn hoặc màng có ít khe hơn."
+    vi: "Màu xanh lam và màu đỏ đều rơi ra ngoài thang đo. Hãy chọn hộp ngắn hơn hoặc tấm phim có ít khe hơn."
 checks:
   - in: {length: 300, lines: 500}
     out: {blue: 69.27633078176, red: 103.0967061434, worth: 5.924900043658, say: fits}

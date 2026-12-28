@@ -1,0 +1,71 @@
+# M3, chapter 1. The four corners for steel 4130 of the report NASA TN D-1574: one melt, two treatments. The still picture is figs/M3/m3-01-four-corners.py.
+# Means of three bars: yield strength 113 and 197 ksi, tensile strength 130 and 207 ksi; 1 ksi is 6.894757 MPa. The rod of 1 cm² and the 9.81 N for each kilogram are ours.
+inputs:
+  - key: bar
+    label: {en: "1 the soft bars, 2 the hard bars", vi: "1 thanh mềm, 2 thanh cứng"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: corner
+    label: {en: "Corner, from process to performance", vi: "Góc, từ quá trình tới công dụng"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: yield
+    label: {en: "Stays bent from", vi: "Biến dạng mãi từ"}
+    unit: "MPa"
+    digits: 0
+  - key: strength
+    label: {en: "Breaks at", vi: "Đứt ở"}
+    unit: "MPa"
+    digits: 0
+  - key: mass
+    label: {en: "A rod of 1 cm² can hold", vi: "Thanh 1 cm² treo được"}
+    unit: "t"
+    digits: 1
+say:
+  process1:
+    en: "Process, what was done. One melt of steel 4130. These bars were heated and cooled in the way that makes them soft."
+    vi: "Quá trình, tức là việc đã làm. Một mẻ thép 4130. Các thanh này được nung và làm nguội theo cách làm chúng mềm."
+  process2:
+    en: "Process, what was done. The same melt of steel 4130. These bars were heated and cooled in the way that makes them hard."
+    vi: "Quá trình, tức là việc đã làm. Cùng một mẻ thép 4130. Các thanh này được nung và làm nguội theo cách làm chúng cứng."
+  structure1:
+    en: "Structure, what sits where. The carbon sits with iron in grains of a hard compound. They are coarser and lie further apart."
+    vi: "Cấu trúc, tức là cái gì nằm ở đâu. Cacbon cùng sắt nằm trong các hạt của một hợp chất cứng. Các hạt to hơn và cách xa nhau hơn."
+  structure2:
+    en: "Structure, what sits where. The same carbon, but in many small grains close together. A gliding row of atoms soon gets stuck."
+    vi: "Cấu trúc, tức là cái gì nằm ở đâu. Vẫn lượng cacbon ấy, nhưng trong nhiều hạt nhỏ sát nhau. Một hàng nguyên tử đang trượt sớm bị chặn lại."
+  property1:
+    en: "Property, a number and a state. In the test these bars stay bent from 779 MPa and break at 896 MPa."
+    vi: "Tính chất, tức là một con số và một trạng thái. Khi thử, các thanh này biến dạng mãi từ 779 MPa và đứt ở 896 MPa."
+  property2:
+    en: "Property, a number and a state. In the test these bars stay bent from 1358 MPa and break at 1427 MPa."
+    vi: "Tính chất, tức là một con số và một trạng thái. Khi thử, các thanh này biến dạng mãi từ 1358 MPa và đứt ở 1427 MPa."
+  performance1:
+    en: "Performance, the job. On paper a rod of one square centimetre holds 7.9 tonnes before it stays long. A real part gets far less."
+    vi: "Công dụng, tức là việc phải làm. Trên giấy, thanh có tiết diện một xentimét vuông treo được 7,9 tấn trước khi dài ra mãi. Chi tiết thật chỉ được chịu ít hơn nhiều."
+  performance2:
+    en: "Performance, the job. On paper a rod of one square centimetre holds 13.8 tonnes before it stays long. A real part gets far less."
+    vi: "Công dụng, tức là việc phải làm. Trên giấy, thanh có tiết diện một xentimét vuông treo được 13,8 tấn trước khi dài ra mãi. Chi tiết thật chỉ được chịu ít hơn nhiều."
+# A second calculation: pounds of force on a square inch, 4.4482216 N and 2.54 cm, and the mass in kilograms first.
+checks:
+  - in: {bar: 1, corner: 1}
+    out: {yield: 779.10757413, strength: 896.31844811, mass: 7.9419732327, say: process1}
+  - in: {bar: 1, corner: 2}
+    out: {yield: 779.10757413, strength: 896.31844811, mass: 7.9419732327, say: structure1}
+  - in: {bar: 1, corner: 3}
+    out: {yield: 779.10757413, strength: 896.31844811, mass: 7.9419732327, say: property1}
+  - in: {bar: 1, corner: 4}
+    out: {yield: 779.10757413, strength: 896.31844811, mass: 7.9419732327, say: performance1}
+  - in: {bar: 2, corner: 1}
+    out: {yield: 1358.26718675, strength: 1427.21475969, mass: 13.8457409455, say: process2}
+  - in: {bar: 2, corner: 2}
+    out: {yield: 1358.26718675, strength: 1427.21475969, mass: 13.8457409455, say: structure2}
+  - in: {bar: 2, corner: 3}
+    out: {yield: 1358.26718675, strength: 1427.21475969, mass: 13.8457409455, say: property2}
+  - in: {bar: 2, corner: 4}
+    out: {yield: 1358.26718675, strength: 1427.21475969, mass: 13.8457409455, say: performance2}

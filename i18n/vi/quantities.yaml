@@ -1529,3 +1529,8 @@ natural lifetime, one divided by the rate constant of the glow: thời gian số
 number of excited molecules: số phân tử ở trạng thái kích thích
 number of ways out of a state: số lối thoát khỏi một trạng thái
 sum of the rate constants of all ways out: tổng các hằng số tốc độ của mọi lối thoát
+photons that reach a flask while it stands in the light: số photon chiếu tới bình trong thời gian bình được chiếu sáng
+events that are counted in a flask: số sự kiện đếm được trong một bình
+share of the light that a surface throws back: tỉ lệ ánh sáng bị một bề mặt phản xạ
+share of the acetyl radicals that break again: tỉ lệ gốc axetyl bị vỡ tiếp
+yield at the wavelength with which the others are compared: hiệu suất ở bước sóng dùng làm mốc so sánh

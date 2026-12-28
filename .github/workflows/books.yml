@@ -23,7 +23,7 @@ jobs:
   books:
     if: github.ref_type == 'tag' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 180 # 26 minutes for v0.1.12, with less than a third of the text of v0.1.14
+    timeout-minutes: 350 # 86 minutes for v0.1.16, more for each volume that comes; GitHub stops each job after 360 minutes
     permissions:
       contents: write # the release and its files
       issues: read # the open doubts in the notes

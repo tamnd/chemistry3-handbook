@@ -47,7 +47,7 @@ Hãy theo các bước trong @fig:lef-step-by-step. Một phân tử có bốn �
 Các cách của một tinh thể thì *nhân* với nhau. Một cách rưỡi cho mỗi phân tử nghe thật ít. Nhưng với một tinh thể tuyết có $10^{18}$ phân tử, nặng 0,03 mg, đó là một con số có $1{,}8\times10^{17}$ chữ số.
 
 ::: figure fig:lef-gap-meets-count {fig=p6-09-gap-meets-count width=1}
-Entropy dư nhìn từ ba phía, tính bằng J/(K mol): khoảng hụt giữa hai cuốn sổ của chúng ta, phép đo năm 1974 kèm độ không chắc chắn, và các phép đếm với $w$ cách cho mỗi phân tử. Con số năm 1974 lấy từ [@feistel2006].
+Entropy dư nhìn từ ba phía, tính bằng J/(K mol): khoảng hụt giữa hai cuốn sổ của chúng ta, phép đo năm 1974 kèm độ không đảm bảo, và các phép đếm với $w$ cách cho mỗi phân tử. Con số năm 1974 lấy từ [@feistel2006].
 :::
 
 @fig:lef-gap-meets-count đặt phép đếm cạnh khoảng hụt. Đây có phải là một phép thử không? Có. Khoảng hụt đến từ dây đốt, áp kế và ánh sáng. Phép đếm đến từ bốn đường nối và một cây bút chì, và nó không biết nhiệt độ là gì. Hai bên không có gì chung ngoài tinh thể ấy.

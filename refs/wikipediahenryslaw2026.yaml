@@ -1,0 +1,11 @@
+key: wikipediahenryslaw2026
+type: web
+title: "Henry's law"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Henry%27s_law"
+accessed: 2026-12-28
+open: true
+note: "The table for 25 °C: 3.4e-2 mol/(L atm) for carbon dioxide and 6.1e-4 for nitrogen. We read the page, not the papers that it names."
+uses:
+  P8/12: "How much better carbon dioxide dissolves than nitrogen."
