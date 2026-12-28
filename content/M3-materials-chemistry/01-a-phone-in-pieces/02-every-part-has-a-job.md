@@ -29,7 +29,7 @@ An *aim* has no number that is enough. The thinner the glass, the lighter the ph
 ## Five parts, five jobs {#sec:phn-five-jobs}
 
 ::: figure fig:phn-in-layers {fig=m3-01-phone-in-layers width=1 interactive=phone-in-layers}
-A phone lifted into its layers, in a drawing. The sizes and places are ours. What each part is made of comes from a sheet of the U.S. Geological Survey [@usgsphone2016]. On the web you can slide the layers apart.
+A phone lifted into its layers, in a drawing. The sizes, the places and the choice of the frame and the back are ours. What film, lamps, board, cell, speaker and motor are made of comes from a sheet of the U.S. Geological Survey [@usgsphone2016]. On the web you can slide the layers apart.
 :::
 
 @fig:phn-in-layers shows parts that you never see. Let us take five and write their lines.

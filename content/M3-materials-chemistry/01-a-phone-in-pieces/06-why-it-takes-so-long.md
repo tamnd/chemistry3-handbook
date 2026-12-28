@@ -15,7 +15,7 @@ Usually not. A solid that does something for the first time is a beginning. How 
 **A thread.** Nylon was first made in February 1935 (@sec:stg-two-polymers). In 1938 it was in the brush for your teeth, and in 1940 as stockings in the shops [@wikipedianylon2026].
 
 ::: figure fig:phn-years {fig=m3-01-years-of-two-ideas width=1}
-Three ways from the first solid to the shop. A dot is a year from the source, and an open end stands for "about". Data from [@nobelchemistry2019; @nobelphysics2014background; @wikipedianylon2026].
+Three ways from the first solid to the shop. A dot is a year from the source, and a pale bar behind a dot stands for "about". Data from [@nobelchemistry2019; @nobelphysics2014background; @wikipedianylon2026].
 :::
 
 ::: example ex:phn-years (How long is the way?)

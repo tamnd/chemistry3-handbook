@@ -8,7 +8,7 @@ In this lab you work with numbers that other people measured. You need a sheet o
 
 You buy a bar of metal, and a paper with a name comes with it. How much does the name promise? Each pair below has *one* name. Some pairs are twins, some have two histories, some were pulled in two directions, and one is not a pair of bars at all but a pair of tests that went wrong.
 
-::: lab lab:phn-same-name (The same name) {kind=data data=same-name}
+::: lab lab:phn-same-name (The same name) {kind=data data=M3/same-name}
 
 The table has nine pairs. All values are in MPa, except in pair 8, which has GPa.
 

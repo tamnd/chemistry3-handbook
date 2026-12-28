@@ -56,7 +56,7 @@ The difference sits at some thousandths of a millimetre here. You need no other 
 The bag at the market and a rope that holds a ship can both be polyethylene, $\ce{(CH2)_n}$.
 
 ::: figure fig:phn-one-chain {fig=m3-01-one-chain-two-films width=1}
-Polyethylene in a bag and in a fibre. The chains of the fibre lie along the thread and are much longer. The bars show the strength. Data from [@wikipediatensilestrength2026; @wikipediauhmwpe2026].
+Polyethylene in a bucket and in a fibre. The chains of the fibre lie along the thread and are much longer. The bars show the strength. Data from [@wikipediatensilestrength2026; @wikipediauhmwpe2026].
 :::
 
 Stiff polyethylene, as in a bucket, breaks at 37 MPa. A fibre of the same unit bears 2300 to 3500 MPa. That is about 60 to 95 times more, and it is more than the hard steel of @sec:phn-two-bars. Volume M1 gave the reason: along the chain you pull at real bonds, and across it only at the weak pull between neighbours (@sec:btl-same-chain). In the fibre over 95 percent of the chains lie along the thread [@wikipediauhmwpe2026].
