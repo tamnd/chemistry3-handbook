@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.01pt" height="176.47pt" viewBox="0 0 363.01 176.47">
 <!-- figure e3-04-three-proteins-three-temperatures from figs/E3/e3-04-three-proteins-three-temperatures.py, function three; fig:egg-three-temperatures -->
-<metadata id="m3-figure">{"name": "e3-04-three-proteins-three-temperatures", "source": "figs/E3/e3-04-three-proteins-three-temperatures.py", "function": "three", "labels": ["fig:egg-three-temperatures"], "sha256": "3cffed3a44e2c863b961038acdb402e489e2537247947d3b2e793753f86af1e9", "kind": "graph", "alt": "A line of temperatures from 50 to 90 degrees Celsius. Three dots: ovotransferrin at 61, ovalbumin at 77 and, as an open ring, ovalbumin of an old egg at 83.5. Below them two bars. The white goes from liquid to firm between 59 and 82 degrees, the yolk between 65 and 70 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-three-proteins-three-temperatures", "source": "figs/E3/e3-04-three-proteins-three-temperatures.py", "function": "three", "labels": ["fig:egg-three-temperatures"], "sha256": "35d2b64dd7e8b71520764b99d78b1d7988c651f0a25779ae1179d30dc89920b2", "kind": "graph", "alt": "A line of temperatures from 50 to 90 degrees Celsius. Three dots: ovotransferrin at 61, ovalbumin at 77 and, as an open ring, ovalbumin of an old egg at 83.5. Below them two bars. The white goes from liquid to firm between 59 and 82 degrees, the yolk between 65 and 70 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

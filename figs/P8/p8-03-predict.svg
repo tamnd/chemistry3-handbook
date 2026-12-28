@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.01pt" height="122.47pt" viewBox="0 0 325.01 122.47">
 <!-- figure p8-03-predict from figs/P8/p8-03-predict.py, function predict; fig:wtn-predict -->
-<metadata id="m3-figure">{"name": "p8-03-predict", "source": "figs/P8/p8-03-predict.py", "function": "predict", "labels": ["fig:wtn-predict"], "sha256": "2eb91e85a3c1aaf35110a2992dd6eec1b0032eea900144af11f7f5dd6564c9a6", "kind": "drawing", "alt": "Three empty floors from the side, a glass plate, baking paper and a cabbage leaf. Above each hangs the same drop of water in the air. On each floor stands a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-predict", "source": "figs/P8/p8-03-predict.py", "function": "predict", "labels": ["fig:wtn-predict"], "sha256": "dfac4b2aee18820a10e5e176fbf3bb183fdbd71979d79205e46d11e92e768da8", "kind": "drawing", "alt": "Three empty floors from the side, a glass plate, baking paper and a cabbage leaf. Above each hangs the same drop of water in the air. On each floor stands a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

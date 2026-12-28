@@ -1,0 +1,42 @@
+title: Reactors that Forget
+budget: 42
+concepts: [catalyst-deactivation, catalyst-poison, chemostat, washout]
+figures:
+  - t6-13-opening-first-week-and-day-hundred
+  - t6-13-three-views-old-catalyst
+  - t6-13-two-clocks
+  - t6-13-fall-of-x
+  - t6-13-half-life-slide
+  - t6-13-check-same-half-life
+  - t6-13-coke
+  - t6-13-poison
+  - t6-13-sintering
+  - t6-13-poison-front
+  - t6-13-profile-tells
+  - t6-13-check-which-death
+  - t6-13-warmer-and-warmer
+  - t6-13-two-beds-in-turn
+  - t6-13-ways-by-life
+  - t6-13-tank-of-cells
+  - t6-13-growth-and-dilution
+  - t6-13-cells-against-flow
+  - t6-13-turn-up-the-flow
+  - t6-13-most-stands-at-the-edge
+  - t6-13-check-stay-or-go
+  - t6-13-chains-in-a-batch-and-a-tank
+  - t6-13-two-spreads
+  - t6-13-light-in-a-layer
+  - t6-13-depth-slide
+  - t6-13-lamp-in-the-middle
+  - t6-13-check-larger-pot-of-light
+  - t6-13-lab-counters-washed-out
+  - t6-13-lab-invented-plant
+  - t6-13-error-steady-for-ever
+  - t6-13-problem-read-a-depth
+  - t6-13-problem-plant-with-a-jump
+  - t6-13-problem-washout-line
+  - t6-13-problem-which-bead
+  - t6-13-summary-it-changes
+sims: []
+data: []
+sources: [argyle2015, kirk2013, knowles2012, walsh2020, wikipediacatalystpoisoning2026, wikipediachemostat2026, wikipediamonodequation2026, yin2021, yoon2026]

@@ -7,6 +7,9 @@ chbFigure("flat-tile", (function () {
   function p(t, v) { return R * t / v; }
   function flat(t, v) { return P0 + (R / 20) * (t - 300) - (P0 / 20) * (v - 20); }
   function mix(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + part + "%, var(--ink, #1a1a1a))"; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -38,7 +41,7 @@ chbFigure("flat-tile", (function () {
       out += '<circle class="dot-a" r="4.5" cx="' + t.f2(start.x) + '" cy="' + t.f2(start.y) + '"/>' + word(start, "300 K, 20 L", -10);
       out += '<text class="lab" x="8" y="18" style="' + mix("fill", SURF, 82) + '">' + (vi ? "mặt cong" : "sheet") + '</text><text class="lab" x="8" y="36" style="' + mix("fill", TILE, 82) + '">' + (vi ? "miếng phẳng" : "flat tile") + "</text>";
       out += word({ x: W / 2, y: H - 10 }, "+" + 10 * v.s + " K, +" + v.s + " L", 0);
-      return out;
+      return decimals(out, t);
     }
   };
 })());

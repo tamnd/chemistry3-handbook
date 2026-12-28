@@ -9,6 +9,9 @@ chbFigure("distance-slider", (function () {
       '<rect x="' + (X0 - 20) + '" y="' + y + '" width="' + (FULL * left / 100).toFixed(2) + '" height="26" style="' + ink("fill", hex) + '"/>' +
       word(X0 + FULL - 6, y + 19, left.toFixed(1), ink("fill", hex) + ";font-weight:bold");
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -18,11 +21,11 @@ chbFigure("distance-slider", (function () {
     },
     draw: function (v, m, t) {
       var b = X0 + K * v.r, vi = t.lang === "vi";
-      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' +
+      return decimals('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' +
         '<line x1="' + (X0 + 24) + '" y1="58" x2="' + (b - 24).toFixed(1) + '" y2="58" style="stroke:#6B7280;stroke-width:2.4;stroke-dasharray:3 4"/>' +
         ball(X0) + ball(b) + word((X0 + b) / 2, 34, v.r.toFixed(1) + " Å", "", "middle") +
         bar(140, m.effect, EFFECT, vi ? "Hiệu ứng, 1/r⁶" : "The effect, 1/r⁶") +
-        bar(222, m.lamp, LAMP, vi ? "Ánh sáng của ngọn đèn, 1/r²" : "The light of a lamp, 1/r²");
+        bar(222, m.lamp, LAMP, vi ? "Ánh sáng của ngọn đèn, 1/r²" : "The light of a lamp, 1/r²"), t);
     }
   };
 })());

@@ -40,7 +40,7 @@ readout:
 say:
   over:
     en: "Corner over corner, the lowest form in the gas. All ten distances to iron are 206.4 pm."
-    vi: "Đỉnh nằm trên đỉnh, dạng thấp nhất trong pha khí. Cả mười khoảng cách đến sắt đều là 206.4 pm."
+    vi: "Đỉnh nằm trên đỉnh, dạng thấp nhất trong pha khí. Cả mười khoảng cách đến sắt đều là 206,4 pm."
   gap:
     en: "Corner over gap, the top of the small hill. The ten distances to iron have not changed."
     vi: "Đỉnh nằm trên khe, đỉnh của quả đồi nhỏ. Mười khoảng cách đến sắt không đổi."

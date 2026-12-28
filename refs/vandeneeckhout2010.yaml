@@ -1,0 +1,16 @@
+key: vandeneeckhout2010
+type: article
+authors: [Koen Van den Eeckhout, Philippe F. Smet, Dirk Poelman]
+title: "Persistent Luminescence in Eu2+-Doped Compounds: A Review"
+journal: Materials
+volume: 3
+number: 4
+year: 2010
+pages: 2536-2566
+doi: 10.3390/ma3042536
+url: https://doi.org/10.3390/ma3042536
+accessed: 2026-12-28
+open: true
+note: "CC BY 3.0. A review of powders that glow for hours: their history from 1602, strontium aluminate of 1996, and the depth of the traps."
+uses:
+  M3/09: "Powders that glow in the dark, their traps and their history."

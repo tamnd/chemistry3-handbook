@@ -14,6 +14,9 @@ chbFigure("rfd-next-point", (function () {
     for (k = 0; k <= T; k += 3) d += (k ? "L" : "M") + sx(k).toFixed(2) + " " + s(f(k)).toFixed(2);
     return d;
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -45,7 +48,7 @@ chbFigure("rfd-next-point", (function () {
       out += '<line x1="' + t.f2(x) + '" y1="' + t.f2(sy(m.one)) + '" x2="' + t.f2(x) + '" y2="' + t.f2(sy(m.two)) + '" style="stroke:var(--ink, #1a1a1a);stroke-width:2.4"/>';
       out += '<circle cx="' + t.f2(x) + '" cy="' + t.f2(sy(m.one)) + '" r="4" style="fill:' + ink(ONE) + '"/><circle cx="' + t.f2(x) + '" cy="' + t.f2(sy(m.two)) + '" r="4" style="fill:' + ink(TWO) + '"/>';
       out += '<circle cx="' + t.f2(x) + '" cy="' + t.f2(sr(m.gap)) + '" r="4.5" style="fill:var(--ink, #1a1a1a)"/>';
-      return out;
+      return decimals(out, t);
     }
   };
 })());

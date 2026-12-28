@@ -53,7 +53,7 @@ The word "nearly" has to earn its place, so let us make a bill and look at the b
 *What heat of formation do the groups give? The measured value is −153.7 kJ/mol [@linstrom2026].*
 
 *Solution.* @fig:str-cut has three ends, one $\ce{CH2}$ and one branch:
-$$ 3 \times (-42.17) + (-20.71) + (-7.95) = \qty{-155.2}{kJ/mol}. $$
+$$ 3 \times (\qty{-42.17}{}) + (\qty{-20.71}{}) + (\qty{-7.95}{}) = \qty{-155.2}{kJ/mol}. $$
 
 *Check.* The sum is 1.5 kJ/mol below the measured heat. Another set of prices, made from only four small molecules, is −10.01, −4.99, −2.03 and −0.12 kcal/mol [@wikipediabenson2026]. It gives −37.05 kcal/mol, or −155.0 kJ/mol. So the bill does not hang on the taste of one author.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure p8-09-disc-becomes-bag from figs/P8/p8-09-disc-becomes-bag.py, function bag; fig:pck-disc-becomes-bag -->
-<metadata id="m3-figure">{"name": "p8-09-disc-becomes-bag", "source": "figs/P8/p8-09-disc-becomes-bag.py", "function": "bag", "labels": ["fig:pck-disc-becomes-bag"], "sha256": "aa2c950dfc33d93d36d01d063b894e4b8d4e7f8016938517a62cd36514ea6a84", "kind": "drawing", "alt": "Four cuts through a sheet of two layers of molecules. First it is flat, with the tails open to the water at both ends. Then it bends to a dish, and then to a cup with a narrow mouth. Last it is a closed ring with water inside and without an end."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-disc-becomes-bag", "source": "figs/P8/p8-09-disc-becomes-bag.py", "function": "bag", "labels": ["fig:pck-disc-becomes-bag"], "sha256": "76c6a8978b314458f2e8e0ba127255259885144e658c9ff23453228c1916f2e7", "kind": "drawing", "alt": "Four cuts through a sheet of two layers of molecules. First it is flat, with the tails open to the water at both ends. Then it bends to a dish, and then to a cup with a narrow mouth. Last it is a closed ring with water inside and without an end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

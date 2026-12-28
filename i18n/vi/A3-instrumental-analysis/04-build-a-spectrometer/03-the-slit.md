@@ -17,7 +17,7 @@ Vậy *một vạch trong phổ là một tấm ảnh của cái khe.* Mỗi mà
 Điều này trả lời câu hỏi của trang đầu. Hãy làm khe hẹp còn một nửa, và tấm ảnh hẹp còn một nửa (@fig:grt-slit-line).
 
 ::: figure fig:grt-slit-line {fig=a3-04-slit-makes-the-line width=1}
-Vạch lục ở 546 nm trong một cái hộp 300 mm, qua ba cái khe. Vạch là ảnh của khe, nên bề rộng của nó tính bằng nanômét đi theo khe. Chiều cao là ánh sáng trong mỗi bước 1 nm. Một mô hình với tấm phim không có lỗi nào.
+Vạch lục ở 546 nm trong một cái hộp 300 mm, qua ba cái khe. Vạch là ảnh của khe, nên bề rộng của nó tính bằng nanômét thay đổi theo bề rộng khe. Chiều cao là ánh sáng trong mỗi bước 1 nm. Một mô hình với tấm phim không có lỗi nào.
 :::
 
 Tính bằng nanômét thì rộng bao nhiêu? Bạn đã có con số rồi. Ở gần màu lục, một milimét của thang đo ứng với 5,9 nm, vậy một khe 0,5 mm cho $0{,}5 \times 5{,}9 = 3{,}0$ nm.
@@ -84,7 +84,7 @@ Bảng sau cho biết ở đỉnh còn lại bao nhiêu của độ hấp thụ 
 | 20 nm | 0,999 | 0,995 | 0,971 | 0,883 | 0,614 |
 | 100 nm | 1,000 | 1,000 | 0,999 | 0,995 | 0,981 |
 
-Hãy nhìn theo các đường chéo. Những con số ấy lặp lại. Một dải 20 nm với khe 5 nm cũng là câu hỏi như một dải 100 nm với khe 25 nm. Chỉ tỉ số của hai bề rộng là quan trọng. Với tỉ số một phần mười, đỉnh mất nửa phần trăm, và đó là quy tắc ngón tay cái từ A1 (@sec:bee-slit): *bề rộng dải phổ không nên quá một phần mười bề rộng dải của chất.*
+Hãy nhìn theo các đường chéo. Những con số ấy lặp lại. Một dải 20 nm với khe 5 nm cũng là cùng một câu hỏi với một dải 100 nm với khe 25 nm. Chỉ tỉ số của hai bề rộng là quan trọng. Với tỉ số một phần mười, đỉnh mất nửa phần trăm, và đó là quy tắc ngón tay cái từ A1 (@sec:bee-slit): *bề rộng dải phổ không nên quá một phần mười bề rộng dải của chất.*
 
 Vậy bạn có thể chọn khe theo dải. Màu thực phẩm có dải rộng 50 đến 100 nm. Một phần mười là 5 đến 10 nm, và cái hộp của bạn với 3 nm là đủ tốt. Chất khí trong một ngọn lửa, với các nguyên tử của nó, có những vạch hẹp hơn thế cả nghìn lần. Ở đó không khe nào của chương này dùng được, và Chương 6 cần một ý tưởng khác.
 

@@ -7,7 +7,7 @@ chbFigure("mix-two-samples", (function () {
   function path(points, hex, wide, dash) { return '<path fill="none" d="M' + points.map(function (q) { return q[0].toFixed(1) + " " + q[1].toFixed(1); }).join("L") + '" stroke-width="' + wide + '"' + (dash ? ' stroke-dasharray="4 3"' : "") + " " + ink("stroke", hex) + "/>"; }
   function disc(x, y) { return '<circle r="5" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" ' + ink("fill", BLUE) + "/>"; }
   function diamond(x, y) { return '<path class="bg" stroke-width="2" d="M' + (x - 6).toFixed(1) + " " + y.toFixed(1) + 'l6 -6l6 6l-6 6z" ' + ink("stroke", ORANGE) + "/>"; }
-  function number(v, vi) { return String(Math.round(v / 100) * 100).replace(/(\d)(?=(\d{3})+$)/g, vi ? "$1." : "$1,"); }
+  function number(v, vi) { return String(Math.round(v / 100) * 100).replace(/(\d)(?=(\d{3})+$)/g, vi ? "$1\u202f" : "$1,"); }
   function mn(p) { return 1 / (p / 100 / 10000 + (1 - p / 100) / 100000); }
   function mw(p) { return p / 100 * 10000 + (1 - p / 100) * 100000; }
   function x(p) { return X0 + (X1 - X0) * p / 100; }
@@ -22,7 +22,7 @@ chbFigure("mix-two-samples", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="540" height="290"/>'], a = [], b = [], p, k;
       for (k = 0; k <= 5; k++) {
         out.push(line(X0, y(20000 * k), X1, y(20000 * k), GREY, 0.4));
-        out.push(words(X0 - 8, y(20000 * k) + 4, k ? 20 * k + (vi ? ".000" : ",000") : "0", "end"));
+        out.push(words(X0 - 8, y(20000 * k) + 4, k ? 20 * k + (vi ? "\u202f000" : ",000") : "0", "end"));
         out.push(line(x(20 * k), Y0, x(20 * k), Y0 + 5, GREY, 1.2));
         out.push(words(x(20 * k), Y0 + 19, String(20 * k), "middle"));
       }

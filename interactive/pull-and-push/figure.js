@@ -16,6 +16,9 @@ chbFigure("pull-and-push", (function () {
     return line(x1, y, x2 - d * s, y, hex, w.toFixed(1)) + '<path d="M ' + f1(x2) + " " + f1(y) + " L " + f1(x2 - d * s * 1.5) + " " + f1(y - s * 0.8) + " L " + f1(x2 - d * s * 1.5) + " " + f1(y + s * 0.8) + ' Z" ' + ink("fill", hex) + "/>";
   }
   function Y(c) { return Y0 - (Math.log(c) / Math.LN10 + 2) / 6 * (Y0 - Y1); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -36,7 +39,7 @@ chbFigure("pull-and-push", (function () {
       out += arrow(264, 101, 316, 5, DARK);
       if (j < 0.995) out += arrow(316, 121, 264, Math.max(5 * (1 - j), 0.4), GREY);
       if (j > 0.0005) out += arrow(359, 110, 411, Math.max(5 * j, 0.4), DARK);
-      return out + text(337, 170, vi ? "độ dày mũi tên: lượng đi qua" : "width of an arrow: how much goes");
+      return decimals(out + text(337, 170, vi ? "độ dày mũi tên: lượng đi qua" : "width of an arrow: how much goes"), t);
     },
   };
 })());

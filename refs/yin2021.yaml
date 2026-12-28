@@ -1,0 +1,14 @@
+key: yin2021
+type: article
+authors: [Peng Yin, Sulei Hu, Kun Qian, Zeyue Wei, Le-Le Zhang, Yue Lin, Weixin Huang, Haifeng Xiong, Wei-Xue Li, Hai-Wei Liang]
+title: "Quantification of critical particle distance for mitigating catalyst sintering"
+journal: Nature Communications
+volume: 12
+year: 2021
+pages: "4865"
+doi: 10.1038/s41467-021-25116-2
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read as the text of Europe PMC (PMC8358017), in parts: the two ways in which pieces grow, the distance that keeps them apart, and the test at 500 degrees Celsius. The way the samples were made is not used."
+uses:
+  T6/13: "Pieces of platinum far apart and close together: how much activity each sample lost in 500 minutes."

@@ -7,6 +7,9 @@ chbFigure("waste-bottle-fills", (function () {
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }
   /* A round step for the axis of the days: 1, 2, 5, 10, 20 ... with at most eight marks. */
   function step(top) { var s = 1, k = 0; while (top / s > 8) { s *= [2, 2.5, 2][k % 3]; k += 1; } return s; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -34,7 +37,7 @@ chbFigure("waste-bottle-fills", (function () {
       out.push('<rect x="300" y="' + Y(v.bottle) + '" width="72" height="' + (y0 - Y(v.bottle)).toFixed(1) + '" fill="none" stroke-width="1.6" style="' + ink("stroke", INK) + '"/>');
       out.push('<rect x="322" y="' + (+Y(v.bottle) - 12).toFixed(1) + '" width="28" height="12" style="' + ink("fill", INK) + '"/>');
       out.push('<text class="lab" x="336" y="' + (y0 + 16) + '" text-anchor="middle">' + v.bottle + " L</text>");
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

@@ -22,7 +22,7 @@ The levels of a turning stick stand at $hc\tilde BJ(J+1)$, and each has $2J+1$ s
 How many molecules sit in $J$ = 1 for each one in $J$ = 0, at 10 K and at 20 K?
 
 *The sum.* The level has three states and stands 5.53 K high. So
-$$ \frac{N_1}{N_0} = 3\,\mathrm{e}^{-5.53/10} = 1.7 \quad\text{and}\quad 3\,\mathrm{e}^{-5.53/20} = 2.3 . $$
+$$ \frac{N_1}{N_0} = 3\,\mathrm{e}^{-\qty{5.53}{}/10} = \qty{1.7}{} \quad\text{and}\quad 3\,\mathrm{e}^{-\qty{5.53}{}/20} = \qty{2.3}{} . $$
 
 *What this means:* even at 10 degrees above the lowest temperature that there is, more molecules turn than rest. Only the three states of the upper floor make this possible.
 :::
@@ -35,7 +35,7 @@ One hundred molecules of carbon monoxide on their levels at 10, 20, 50 and 300 K
 
 ::: example ex:sky-warm-gas-shows-high-lines (Warm gas shows high lines)
 Compare the floors $J$ = 6 and $J$ = 1. They have 13 and 3 states, and they lie 110.6 K apart. For each molecule in $J$ = 1 there are
-$$ \frac{13}{3}\,\mathrm{e}^{-110.6/T} $$
+$$ \frac{13}{3}\,\mathrm{e}^{-\qty{110.6}{}/T} $$
 in $J$ = 6. At 10 K this is 0.00007, at 20 K 0.02, and at 50 K 0.5.
 
 *What this means:* between 10 and 50 K the crowd in $J$ = 1 falls from 43 to 15 of one hundred molecules, and the one in $J$ = 6 grows from almost nothing to 7. If a telescope sees the line from $J$ = 6 to 5 at all, the gas is not cold.
@@ -44,7 +44,7 @@ in $J$ = 6. At 10 K this is 0.00007, at 20 K 0.02, and at 50 K 0.5.
 To get a number, you need two lines and the strength of each. A line that starts at $J$ carries the more light, the more molecules sit in $J$, the faster they fall, and the larger the packet is. For a turning stick these things together give a simple rule. The light $F_J$ of the line from $J$ to $J-1$ goes with
 $$ F_J \;\propto\; \nu_J^4\;J\;\mathrm{e}^{-E_J/kT} . $$ {#eq:sky-line-light}
 The speed of the fall goes with $\nu^3$ and with $J/(2J+1)$ (Chapter 2), the packet brings one more $\nu$, and the $2J+1$ of the crowd cancels against the one below the line. For the first two lines the front factors are $2^4\times2 = 32$, and
-$$ \frac{F_2}{F_1} = 32\;\mathrm{e}^{-11.06\ \mathrm{K}/T} . $$ {#eq:sky-ratio-to-temperature}
+$$ \frac{F_2}{F_1} = 32\;\mathrm{e}^{-\qty{11.06}{}\ \mathrm{K}/T} . $$ {#eq:sky-ratio-to-temperature}
 
 Two lines from one cloud, one division, one logarithm, and you have the temperature of a place that no thermometer will ever reach. A third line tells you if you may believe it: the lines 1, 2 and 3 must give the same temperature (@fig:sky-three-lines).
 
@@ -72,7 +72,7 @@ In 1938 Herbert Ives and G. R. Stilwell sent fast hydrogen particles through a t
 A galaxy turns. We see it from the edge. On one side the gas comes with 200 km/s, on the other side it goes with 200 km/s. How far is the line of 115.27 GHz moved?
 
 *The sum.* Light runs 299,792 km in a second. So
-$$ \Delta\nu = 115.27\ \mathrm{GHz}\times\frac{200}{299{,}792} = 0.0769\ \mathrm{GHz} = 77\ \mathrm{MHz}. $$
+$$ \Delta\nu = \qty{115.27}{}\ \mathrm{GHz}\times\frac{200}{\qty{299792}{}} = \qty{0.0769}{}\ \mathrm{GHz} = 77\ \mathrm{MHz}. $$
 The light of one side stands 77 MHz higher, the light of the other side 77 MHz lower.
 
 *What this means:* 77 of 115,271 parts sound like nothing. But a radio receiver separates lines that are a thousand times closer. A shift is the easiest thing to measure in all of this chapter.
