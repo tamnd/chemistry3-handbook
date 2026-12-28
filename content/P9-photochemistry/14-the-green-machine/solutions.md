@@ -148,7 +148,7 @@ Light pays, about nine and a half photons for each $\ce{O2}$. And the oxygen sta
 ## Longer ones
 
 ::: hint exr:gma-why-two
-Write the four stretches below each other: from the hole to water, from water to NADPH, and from the first carrier to the excited pigment. One of them is no fall. Then count photons above a limit in the table.
+Write the three stretches below each other: from the hole to water, from water to NADPH, and from the first carrier to the excited pigment. One of them is no fall. Then count photons above a limit in the table.
 :::
 
 ::: answer exr:gma-why-two
@@ -196,13 +196,13 @@ Sugar is light times the share that works. The brightness of the glow is light t
 :::
 
 ::: answer exr:gma-noon-graph
-Sugar 75, 150 and 50. Yield of the glow as 25 to 23 to 17. Brightness as 25 to 273 to 17.
+Sugar 75, 150 and 50. Yield of the glow as 25 to 22.5 to 17. Brightness as 25 to 270 to 17.
 :::
 
 ::: solution exr:gma-noon-graph
-1. Sugar: $100 \times 0.75 = 75$, $1200 \times 0.125 = 150$, $100 \times 0.50 = 50$. The yield of the glow goes as the ordinary losses: 25, 22.7 and 16.7. The first curve has a hill at noon. The second one goes down all day.
+1. Sugar: $100 \times 0.75 = 75$, $1200 \times 0.125 = 150$, $100 \times 0.50 = 50$. The yield of the glow goes as the ordinary losses: 25, 22.5 and 16.7. The first curve has a hill at noon. The second one goes down all day.
 2. In the late afternoon the valve is still open and takes a third of the energy. The traps would be ready.
-3. Brightness: $100 \times 25 = 2500$, $1200 \times 22.7 = 27{,}200$, $100 \times 16.7 = 1670$ in the same units. The bright glow of noon looks like "much is lost by glow". But each photon has a *smaller* chance to come out as glow at noon than in the morning. The lamp is stronger, that is all.
+3. Brightness: $100 \times 25 = 2500$, $1200 \times 22.5 = 27{,}000$, $100 \times 16.7 = 1670$ in the same units. The bright glow of noon looks like "much is lost by glow". But each photon has a *smaller* chance to come out as glow at noon than in the morning. The lamp is stronger, that is all.
 4. Without the valve the ways are 3 (traps) and 1 (ordinary losses), as in the morning. The share is 0.75, and the sugar would be 75. The slow valve costs a third of the income of that hour. *Check:* the streams of the late afternoon are as 3 to 2 to 1, so without the 2 there are three of four.
 :::
 
