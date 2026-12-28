@@ -176,7 +176,7 @@ Compare the loan with a number that does not grow with the chain, for example wi
 :::
 
 ::: hint exr:bas-another-method
-In HF each electron feels only the mean cloud of the others. What do two electrons do in a method that lets them avoid each other? Chapter 2 has a picture of this.
+In HF each electron feels only the mean cloud of the others. What do two electrons do in a method that lets them avoid each other? Look at @fig:lev-mean-cloud.
 :::
 
 ::: solution exr:bas-another-method

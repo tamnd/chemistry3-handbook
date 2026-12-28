@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.5pt" height="115.27pt" viewBox="0 0 270.5 115.27">
 <!-- figure q2-03-problem-label from figs/Q2/q2-03-problem-label.py, function label; fig:bas-problem-label -->
-<metadata id="m3-figure">{"name": "q2-03-problem-label", "source": "figs/Q2/q2-03-problem-label.py", "function": "label", "labels": ["fig:bas-problem-label"], "sha256": "0765c3a07ee223ef22c7e85172f67f0ac09d1c466a46968d28fbbcea684781d2", "kind": "drawing", "alt": "A table with the lines of a set for hydrogen. Function 1, kind s: exponents 18.7311, 2.82539 and 0.640122 with the weights 0.0335, 0.2347 and 0.8138. Function 2, kind s: exponent 0.161278 with the weight 1."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-problem-label", "source": "figs/Q2/q2-03-problem-label.py", "function": "label", "labels": ["fig:bas-problem-label"], "sha256": "aa807e78c563a3160c1c270e7663c4d5a84286dcd2cdbe0f94356d09c89a90d0", "kind": "drawing", "alt": "A table with the lines of a set for hydrogen. Function 1, kind s: exponents 18.7311, 2.82539 and 0.640122 with the weights 0.0335, 0.2347 and 0.8138. Function 2, kind s: exponent 0.161278 with the weight 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

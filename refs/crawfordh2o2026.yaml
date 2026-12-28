@@ -10,3 +10,4 @@ open: true
 note: "A teaching project in C++ with test outputs. The last line of the rounds gives the total energy -74.942079928192 hartree for a water molecule of a given shape. The page gives no licence, so only single numbers are cited."
 uses:
   Q2/01: "One energy of water from a second program, which agrees with our own in twelve decimals."
+  Q2/02: "The energy of water in STO-3G from a second program."

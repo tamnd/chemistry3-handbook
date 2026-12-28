@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure q2-03-pair-of-waters from figs/Q2/q2-03-pair-of-waters.py, function waters; fig:bas-pair -->
-<metadata id="m3-figure">{"name": "q2-03-pair-of-waters", "source": "figs/Q2/q2-03-pair-of-waters.py", "function": "waters", "labels": ["fig:bas-pair"], "sha256": "c7f787b18abdf8112e787e00f4511bf1606509eee2b28642624fb9d577c63dfe", "kind": "molecule-3d", "alt": "Two water molecules side by side. A hydrogen atom of the left one points at the oxygen atom of the right one, with a dashed line between them. The oxygen atoms are 291 pm apart."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-pair-of-waters", "source": "figs/Q2/q2-03-pair-of-waters.py", "function": "waters", "labels": ["fig:bas-pair"], "sha256": "55944483006a9f1792879b30811a5edc60bdd101fd0ad50687e6875afebe804d", "kind": "molecule-3d", "alt": "Two water molecules side by side. A hydrogen atom of the left one points at the oxygen atom of the right one, with a dashed line between them. The oxygen atoms are 291 pm apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

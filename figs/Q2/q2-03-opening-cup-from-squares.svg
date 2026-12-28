@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.99pt" height="126.27pt" viewBox="0 0 352.99 126.27">
 <!-- figure q2-03-opening-cup-from-squares from figs/Q2/q2-03-opening-cup-from-squares.py, function opening; fig:bas-opening -->
-<metadata id="m3-figure">{"name": "q2-03-opening-cup-from-squares", "source": "figs/Q2/q2-03-opening-cup-from-squares.py", "function": "opening", "labels": ["fig:bas-opening"], "sha256": "71d2c96801f4b0fe3200d1bf58b06a98d6fccd33998fc6f3bd7e67e8ec8c97f4", "kind": "story", "alt": "The same cup four times, made from 7, 24, 58 and 115 squares in shades of grey. With 7 squares there is only a dark patch, with 58 a cup with a handle. A word on it cannot be read in any of them. Under them stand the energies of water, from minus 74.96303 to minus 76.06479 hartree, and the dipole moments 1.73, 2.06, 2.03 and 2.01 debye."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-opening-cup-from-squares", "source": "figs/Q2/q2-03-opening-cup-from-squares.py", "function": "opening", "labels": ["fig:bas-opening"], "sha256": "ebe6e44d1a3240834174335c7b07cb69fff714963dd27877fc61eb1eee50e084", "kind": "story", "alt": "The same cup four times, made from 7, 24, 58 and 115 squares in shades of grey. With 7 squares there is only a dark patch, with 58 a cup with a handle. A word on it cannot be read in any of them. Under them stand the energies of water, from minus 74.96303 to minus 76.06479 hartree, and the dipole moments 1.73, 2.06, 2.03 and 2.01 debye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

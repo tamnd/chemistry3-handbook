@@ -26,4 +26,4 @@ def slide(c):
     pts = [f(a, d[a] + 0.95) for a in (-165, -150, -135, -120, -105, -90, -75, -60, -45)]
     c.path(pts, color=EXACT, width=1.6)
     arrow(c, pts[-2], pts[-1], color=EXACT, width=1.6)
-    lines(c, *f(-105, 8.9), "over a pass of 2.0", color=EXACT)
+    lines(c, *f(-105, 8.9), "over a pass of 2.1", color=EXACT)

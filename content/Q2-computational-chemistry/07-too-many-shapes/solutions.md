@@ -73,7 +73,7 @@ title: Solutions
 :::
 
 ::: solution exr:cnf-energy-or-gibbs
-(a) $1/(1 + \mathrm e^{-1.5/2.479}) = 65$ percent. (b) $1/(1 + \mathrm e^{+1.0/2.479}) = 40$ percent. (c) The one with the Gibbs energies. (d) *Motion.* In the ring the parts are held and can swing only a little. In the open shape they swing far, so there are more places for the same energy. *Waves.* Holding makes a bond that turns stiffer. Its wavenumber goes up, its steps grow, and fewer of them are filled at 298 K. (e) At 20 K the entropy counts little, and the energy decides. In equilibrium nearly all molecules have shape A.
+(a) $1/(1 + \mathrm e^{-1.5/2.479}) = 65$ percent. (b) $1/(1 + \mathrm e^{+1.0/2.479}) = 40$ percent. (c) The one with the Gibbs energies. (d) *Motion.* In the ring the parts are held and can swing only a little. In the open shape they swing far, so there are more places for the same energy. *Waves.* Holding makes a bond that turns stiffer. Its wavenumber goes up, its steps grow, and fewer of them are filled at 298 K. (e) At 20 K the entropy counts little, and the energy decides, with the smallest motion of the parts counted in. The stiffer ring has more of this motion. If it does not use up the 1.5 kJ/mol, nearly all molecules have shape A in equilibrium.
 :::
 
 ::: solution exr:cnf-crystal-shape
