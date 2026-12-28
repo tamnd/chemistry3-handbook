@@ -20,7 +20,7 @@ Cả chương trong sáu hình.
 - *Không khí.* Oxygen tham gia vào cân bằng. Khi chỗ trống ít và mang hai điện tích, tỉ lệ của chúng tăng theo $p^{1/6}$, và số mũ nói ra điện tích (@der:fex-sixth-root).
 - *Ion này thay cho ion kia.* Trong một dung dịch rắn, cạnh đi gần như theo một đường thẳng. Đường thẳng ấy là một quy tắc rút ra từ kinh nghiệm, và nó có ngoại lệ (@law:fex-vegard).
 - *Theo ý mình.* Mỗi cặp ion yttrium trong zirconia làm trống một chỗ của oxygen, và khi lạnh chỗ ấy vẫn trống @eq:fex-yttria.
-- *Thứ tự.* Nhiều chỗ trống thì không đứng riêng lẻ. Chúng thành nhóm, thành hàng, và cuối cùng thành những hợp chất mới với các số nguyên lớn (@sec:fex-new-compound).
+- *Trật tự.* Nhiều chỗ trống thì không đứng riêng lẻ. Chúng thành nhóm, thành hàng, và cuối cùng thành những hợp chất mới với các số nguyên lớn (@sec:fex-new-compound).
 
 ## Sai ở đâu, và làm sao cho đúng
 

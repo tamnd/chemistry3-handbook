@@ -33,7 +33,7 @@ $$ [\mathrm{Fe_{Fe}^{\bullet}}] = 2\,[\mathrm{V_{Fe}^{\prime\prime}}] . $$ {#eq:
 
 Như ở Chương 9, dấu ngoặc vuông chỉ tỉ lệ trong số các chỗ cùng loại.
 
-Bây giờ bạn chấm được dự đoán của mình. Câu thứ ba đúng. Câu thứ nhất quên rằng điện tích mạnh đến đâu: cứ hai mươi ion mà có một ion không có bạn bù thì điện tích ấy khổng lồ. Câu thứ hai nghe hay, vì trong muối các ion bỏ đi theo cặp thật. Nhưng khi ấy công thức vẫn tròn số. Một tinh thể có sắt *ít hơn* oxygen thì cần một ion đổi được điện tích. Vì vậy những khoảng rộng thuộc về các kim loại như sắt, titanium và cerium (xeri), những kim loại có hơn một loại điện tích. Natri và magnesium (magie) thì không.
+Bây giờ bạn chấm được dự đoán của mình. Câu thứ ba đúng. Câu thứ nhất quên rằng điện tích mạnh đến đâu: cứ hai mươi ion mà có một ion không có bạn bù thì điện tích ấy khổng lồ. Câu thứ hai nghe hay, vì trong muối các ion bỏ đi theo cặp thật. Nhưng khi ấy công thức vẫn tròn số. Một tinh thể có sắt *ít hơn* oxygen thì cần một ion đổi được điện tích. Vì vậy những khoảng rộng thuộc về các kim loại như sắt, titanium và cerium (xeri), những kim loại có hơn một loại điện tích. Sodium (natri) và magnesium (magie) thì không.
 
 ::: example ex:fex-charges (Mọi con số của một công thức)
 *Trong $\mathrm{Fe_{0.95}O}$ có gì?* Hãy lấy 100 ion oxide.
@@ -71,7 +71,7 @@ Thể tích của ô mạng là $a^3$, đo bằng tia X, và nó như nhau trong
 
 *Quyết định.* Giá trị đo được thấp hơn con số thứ nhất 0,4 phần trăm, và thấp hơn con số thứ hai 6 phần trăm. Các chỗ của sắt trống.
 
-*Nhìn lại.* Quyết định này không treo vào chữ số cuối cùng. Một khối lượng riêng chỉ đúng đến 2 phần trăm cũng đủ.
+*Nhìn lại.* Quyết định này không treo vào chữ số cuối cùng. Một khối lượng riêng có sai số 2 phần trăm cũng đủ.
 :::
 
 ::: figure fig:fex-two-densities {fig=m2-10-two-densities width=1}

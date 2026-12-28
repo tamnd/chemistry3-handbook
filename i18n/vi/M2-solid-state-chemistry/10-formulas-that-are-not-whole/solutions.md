@@ -236,13 +236,13 @@ Trước hết hãy cân bằng điện tích cho một ion kim loại. Rồi h�
 :::
 
 ::: answer exr:fex-half-an-oxygen
-Xem lời giải; $\ce{M2O3}$ chỉ với $\ce{M^3+}$; 25 phần trăm, 6 hàng xóm; có thêm vạch khi có thứ tự; trong tinh thể không có thứ tự.
+Xem lời giải; $\ce{M2O3}$ chỉ với $\ce{M^3+}$; 25 phần trăm, 6 hàng xóm; có thêm vạch khi có trật tự; trong tinh thể không có trật tự.
 :::
 
 ::: solution exr:fex-half-an-oxygen
 1. Gọi tỉ lệ của $\ce{M^3+}$ là $s$. Kim loại cho $4 - s$ điện tích, và oxygen có $2(2 - \delta) = 4 - 2\delta$. Vậy $s = 2\delta$.
 2. Tại $\delta = 0{,}5$, tỉ lệ ấy là 1. Công thức là $\mathrm{MO_{1.5}}$, tức $\ce{M2O3}$. Không còn ion $+4$ nào để nhận thêm electron, nên đường đi kết thúc ở đây.
 3. Một phần tư số chỗ trống, vì $0{,}5/2 = 0{,}25$. Mỗi ion kim loại có trung bình $8 \times 0{,}75 = 6$ hàng xóm.
-4. Khi có thứ tự, hình mẫu chỉ lặp lại sau một bước dài hơn, và ô mạng lớn hơn. Ô mạng lớn hơn cho thêm vạch. Khi không có thứ tự, các vạch ấy vắng mặt.
-5. Trong tinh thể không có thứ tự. Trong tinh thể có thứ tự, các chỗ trống thuộc về hình mẫu, giống như những khối lập phương trống trong fluorite. Ở đó không thiếu gì, vì ở đó vốn không có gì.
+4. Khi có trật tự, hình mẫu chỉ lặp lại sau một bước dài hơn, và ô mạng lớn hơn. Ô mạng lớn hơn cho thêm vạch. Khi không có trật tự, các vạch ấy vắng mặt.
+5. Trong tinh thể không có trật tự. Trong tinh thể có trật tự, các chỗ trống thuộc về hình mẫu, giống như những khối lập phương trống trong fluorite. Ở đó không thiếu gì, vì ở đó vốn không có gì.
 :::

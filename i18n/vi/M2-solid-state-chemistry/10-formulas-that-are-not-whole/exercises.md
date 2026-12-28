@@ -65,7 +65,7 @@ Một loại gốm dai được làm từ 97 đơn vị $\ce{ZrO2}$ cho 3 đơn 
 @fig:fex-problem-mixed cho cạnh của potassium chloride và của rubidium chloride, cùng với cạnh của một tinh thể hỗn hợp.
 
 1. Tính tỉ lệ của rubidium bằng quy tắc Vegard.
-2. Cạnh được biết đến 0,1 pm. Điều này làm tỉ lệ đổi bao nhiêu?
+2. Cạnh được biết với sai số 0,1 pm. Điều này làm tỉ lệ đổi bao nhiêu?
 3. Tệp của tinh thể này nói 0,70 [@cod9009741]. Sai số nào lớn hơn, của cạnh hay của quy tắc?
 4. Một tinh thể hỗn hợp của $\ce{NaCl}$ và $\ce{KCl}$ có cạnh 611,6 pm. Hãy đọc tỉ lệ của potassium bằng đường thẳng. Rồi sửa nó cho tốt hơn bằng phần bên phải của @fig:fex-edges.
 :::
@@ -149,7 +149,7 @@ Magnetite, $\ce{Fe3O4}$, có ba chỗ cho sắt ứng với bốn ion oxide. Mag
 :::
 
 ::: exercise exr:fex-wrong-mean {level=3 kind=context}
-Các tinh thể hỗn hợp của $\ce{NaCl}$ và $\ce{KCl}$ trong @fig:fex-edges nằm trên đường thẳng.
+Các tinh thể hỗn hợp của $\ce{NaCl}$ và $\ce{KCl}$ trong @fig:fex-edges nằm cao hơn đường thẳng.
 
 1. Đọc khoảng cách lớn nhất đến đường thẳng cho sodium và potassium, và khoảng cách cho potassium và rubidium.
 2. Có người nói: "Hãy lấy trung bình của các *thể tích*, đừng lấy của các cạnh." Hãy tính như thế cạnh của tinh thể nửa này nửa kia, với 564,0 và 628,8 pm. Bao nhiêu trong số 2,6 pm được giải thích?
@@ -164,6 +164,6 @@ Một oxide $\mathrm{MO}_{2-\delta}$ có hình mẫu của fluorite. Kim loại 
 1. Chứng tỏ rằng tỉ lệ của $\ce{M^3+}$ là $2\delta$.
 2. Ở cuối, chất ấy có công thức nào và các điện tích nào? Vì sao theo cách này $\delta$ không đi xa hơn được?
 3. Ở cuối, bao nhiêu phần trăm số chỗ của oxygen trống? Trong fluorite mỗi ion kim loại có tám hàng xóm. Ở cuối nó có trung bình bao nhiêu?
-4. Hai tinh thể cùng có công thức ở cuối. Trong một tinh thể, các chỗ trống không theo thứ tự nào, trong tinh thể kia, chúng xếp thứ tự hoàn hảo. Giản đồ tia X phân biệt chúng thế nào?
+4. Hai tinh thể cùng có công thức ở cuối. Trong một tinh thể, các chỗ trống không theo trật tự nào, trong tinh thể kia, chúng xếp theo một trật tự hoàn hảo. Giản đồ tia X phân biệt chúng thế nào?
 5. Trong tinh thể nào bạn vẫn viết $\mathrm{V_{O}^{\bullet\bullet}}$?
 :::
