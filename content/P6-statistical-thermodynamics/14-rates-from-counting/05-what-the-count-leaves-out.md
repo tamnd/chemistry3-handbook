@@ -63,7 +63,7 @@ The lowest shake of $\ce{H2}$ costs 26.0 kJ/mol and that of $\ce{D2}$ 18.5 kJ/mo
 
 Suppose that at the top the bond is gone and nothing takes the place of its shake. Then $\ce{H2}$ has already climbed 7.5 kJ/mol more than $\ce{D2}$, before it starts. The hill is lower for it by this amount, and at 298 K
 
-$$ \mathrm{e}^{7.51/2.479} = 21. $$
+$$ \mathrm{e}^{\qty{7.51}{}/\qty{2.479}{}} = 21. $$
 
 *Look back.* This is a limit. At a real top new shakes appear, and they also cost more for the light atom. If half of the difference survives, the factor is the root, 4.5. At 1000 K the full factor is only 2.5.
 :::

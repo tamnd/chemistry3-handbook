@@ -69,7 +69,7 @@ Three sentences follow, and none of them needs a new number.
 Now comes the best part. Hydrogen goes in, and hydrogen comes out. But it need not be *the same* hydrogen atom.
 
 ::: figure fig:mig-walks {fig=i3-08-metal-walks width=1 interactive=metal-walks}
-Hex-1-ene and a metal with a hydrogen atom. In frame 2 the metal sits on carbon atom 2 and has beta hydrogen atoms on *both* sides of it, on 1 and on 3. In the moving form you decide which one goes.
+Hex-1-ene and a metal with a hydrogen atom. In frame 2 the metal sits on carbon atom 2 and has beta hydrogen atoms on *both* sides of it, on 1 and on 3. In the moving form you take the metal along the whole chain, step by step.
 :::
 
 Put a hydrogen atom on carbon atom 1 of hex-1-ene. The metal is on 2. Now the way back has a choice. If it takes a hydrogen atom from 1, everything is as before. If it takes one from 3, the double bond lies between 2 and 3. It has moved by one place. Let the hydrogen atom go in again, this time on 2, and the metal is on 3. And so on.

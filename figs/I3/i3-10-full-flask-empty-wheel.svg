@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure i3-10-full-flask-empty-wheel from figs/I3/i3-10-tables.py, function hundred; fig:hyg-hundred -->
-<metadata id="m3-figure">{"name": "i3-10-full-flask-empty-wheel", "source": "figs/I3/i3-10-tables.py", "function": "hundred", "labels": ["fig:hyg-hundred"], "sha256": "eb9ea59302cfb0a2be7b9ed273c8ba19c841eeb7c4617b0e152894ee2c510dd1", "kind": "particles", "alt": "A hundred rhodium atoms as dots in four boxes: 58 as RhH2ClL3, 20 as RhClL3, 12 as RhCl(S)L2 and 10 in five pairs. Beside them stands the wheel as a ring, and it holds none."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-full-flask-empty-wheel", "source": "figs/I3/i3-10-tables.py", "function": "hundred", "labels": ["fig:hyg-hundred"], "sha256": "b96b46391ff2cfd827238e5075afd15db3b8fa67bc835a3b8b5d59609faf0b57", "kind": "particles", "alt": "A hundred rhodium atoms as dots in four boxes: 58 as RhH2ClL3, 20 as RhClL3, 12 as RhCl(S)L2 and 10 in five pairs. Beside them stands the wheel as a ring, and it holds none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

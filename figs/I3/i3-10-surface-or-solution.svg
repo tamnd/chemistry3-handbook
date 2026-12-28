@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.48pt" height="190.87pt" viewBox="0 0 377.48 190.87">
 <!-- figure i3-10-surface-or-solution from figs/I3/i3-10-tables.py, function surface; fig:hyg-surface -->
-<metadata id="m3-figure">{"name": "i3-10-surface-or-solution", "source": "figs/I3/i3-10-tables.py", "function": "surface", "labels": ["fig:hyg-surface"], "sha256": "eb9ea59302cfb0a2be7b9ed273c8ba19c841eeb7c4617b0e152894ee2c510dd1", "kind": "drawing", "alt": "A table that compares a grain of metal with a dissolved complex. Atoms that work: only those on the surface, and each one that is on the wheel. Places: many kinds, and one kind. Taking it out: by a filter, and hard. A hand: rarely, and with a phosphine that has one. How one reads it: by the surface, and by the count and the orders."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-surface-or-solution", "source": "figs/I3/i3-10-tables.py", "function": "surface", "labels": ["fig:hyg-surface"], "sha256": "b96b46391ff2cfd827238e5075afd15db3b8fa67bc835a3b8b5d59609faf0b57", "kind": "drawing", "alt": "A table that compares a grain of metal with a dissolved complex. Atoms that work: only those on the surface, and each one that is on the wheel. Places: many kinds, and one kind. Taking it out: by a filter, and hard. A hand: rarely, and with a phosphine that has one. How one reads it: by the surface, and by the count and the orders."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

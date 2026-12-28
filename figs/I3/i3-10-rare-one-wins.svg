@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.85pt" height="187.27pt" viewBox="0 0 377.85 187.27">
 <!-- figure i3-10-rare-one-wins from figs/I3/i3-10-hills.py, function rare; fig:hyg-rare -->
-<metadata id="m3-figure">{"name": "i3-10-rare-one-wins", "source": "figs/I3/i3-10-hills.py", "function": "rare", "labels": ["fig:hyg-rare"], "sha256": "035b8ef4f8236e7fca74dc40a578a34ed9af3a6c217f8c80442edfba17db50fc", "kind": "energy-profile", "alt": "Two valleys in the middle with a low hill between them. The left valley is 5.7 kJ per mol deeper. The pass on the right is 11.4 kJ per mol lower than the pass on the left."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-rare-one-wins", "source": "figs/I3/i3-10-hills.py", "function": "rare", "labels": ["fig:hyg-rare"], "sha256": "d068d105bac430b1512889f14998e8a2987f8e17d8cd41f70ab4d68f06030cc4", "kind": "energy-profile", "alt": "Two valleys in the middle with a low hill between them. The left valley is 5.7 kJ per mol deeper. The pass on the right is 11.4 kJ per mol lower than the pass on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -88,7 +88,7 @@
 <path fill="#be123c" stroke-width="0.825" stroke="#be123c" stroke-miterlimit="10" d="M 3.68 0 L 1.37 0.85 L 2.15 0 L 1.37 -0.84 Z M 3.68 0 " transform="matrix(0, -0.996, -0.996, 0, 301.078, 45.708)"/>
 <path fill="none" stroke-width="0.897" stroke="#be123c" stroke-miterlimit="10" d="M 303.59 -47.54 L 303.59 -53.69 " transform="matrix(0.996, 0, 0, -0.996, -1.338, 2.546)"/>
 <path fill="#be123c" stroke-width="0.825" stroke="#be123c" stroke-miterlimit="10" d="M 3.67 0 L 1.37 0.84 L 2.14 0 L 1.37 -0.85 Z M 3.67 0 " transform="matrix(0, 0.996, 0.996, 0, 301.078, 54.091)"/>
-<path fill="none" stroke-width="0.897" stroke="#94a3b8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 154.06 -145.62 L 214.98 -145.62 " transform="matrix(0.996, 0, 0, -0.996, -1.338, 2.546)"/>
+<path fill="none" stroke-width="0.897" stroke="#94a3b8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 154.06 -145.62 L 201.15 -145.62 " transform="matrix(0.996, 0, 0, -0.996, -1.338, 2.546)"/>
 <path fill="none" stroke-width="0.897" stroke="#94a3b8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 209.46 -135.41 L 228.82 -135.41 " transform="matrix(0.996, 0, 0, -0.996, -1.338, 2.546)"/>
 <g fill="#7c3aed">
 <use xlink:href="#glyph-0-0" x="113.256" y="159.213"/>

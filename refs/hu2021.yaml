@@ -1,0 +1,11 @@
+key: hu2021
+type: article
+authors: [Hao Hu, Hiroki Ichiryu, Kiyohiko Nakajima, Masamichi Ogasawara]
+title: "Estimating Effective Steric and Electronic Impacts of a Ferrocenyl Group in Organophosphines"
+journal: ACS Omega
+year: 2021
+doi: 10.1021/acsomega.1c00307
+open: true
+note: "CC BY-NC-ND 4.0. Read at Europe PMC (PMC7931422). We take single numbers and no picture."
+uses:
+  I3/06: "The share of a sphere that seven phosphines fill on gold chloride, their cones in the crystals, the band 2062.7 and the angle 204 degrees of triferrocenylphosphine, and the radius 100 pm for hydrogen."

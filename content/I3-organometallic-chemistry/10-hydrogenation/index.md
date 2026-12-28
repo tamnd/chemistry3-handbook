@@ -31,7 +31,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-*Three small steps.* Chapters 7 and 8 have the whole story of these steps. Here is what you need. Hydrogen, $\ce{H2}$, can open and sit down on a metal as two hydrogen atoms. The count of the metal rises by 2, and so does its oxidation number. This is *oxidative addition*. A hydrogen atom on a metal can move over to an alkene that lies beside it. The alkene becomes an alkyl group, the count falls by 2, and the oxidation number stays. This is a *migratory insertion*. Two groups that sit side by side on a metal can join and leave together. The count and the oxidation number both fall by 2. This is a *reductive elimination*.
+*Three small steps.* Chapters 7 and 8 have the whole story of these steps. Here is what you need. Hydrogen, $\ce{H2}$, can open and sit down on a metal as two hydrogen atoms. The count of the metal rises by 2, and so does its oxidation number. This is *oxidative addition* (@def:oxa-oxidative-addition). A hydrogen atom on a metal can move over to an alkene that lies beside it. The alkene becomes an alkyl group, the count falls by 2, and the oxidation number stays. This is a *migratory insertion* (@def:mig-migratory-insertion). Two groups that sit side by side on a metal can join and leave together. The count and the oxidation number both fall by 2. This is a *reductive elimination* (@def:oxa-reductive-elimination).
 
 *The count.* A rhodium atom brings 9 electrons, a phosphine 2, a chlorine 1, a hydrogen atom 1, an alkyl group 1 and an alkene 2 (@def:ctn-covalent-count). The oxidation number counts chlorine, hydrogen and alkyl as 1− each (@def:ctn-ionic-count).
 
