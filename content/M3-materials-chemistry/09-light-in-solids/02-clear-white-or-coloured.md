@@ -31,9 +31,9 @@ What is left behind a stack of faces, by @eq:lum-stack, a model. The index of th
 ::: example ex:lum-paper (A stack of fibres with air, water and oil)
 *Paper is made of cellulose, with a mean index of about 1.56 [@yang2022cellulose]. What passes twenty faces when air, water or oil lies between the fibres?*
 
-*One face.* Against air the share thrown back is $(0.56/2.56)^2 = 4.8$ percent. Against water, 1.333, it is 0.61 percent. An oil from olives has an index of 1.47 [@chahdoura2023]. Then it is 0.088 percent.
+*One face.* Against air the share thrown back is $(0.56/2.56)^2 = 4.8$ percent. Against water, 1.333, it is 0.62 percent. An oil from olives has an index of 1.47 [@chahdoura2023]. Then it is 0.088 percent.
 
-*Twenty faces, the simple way.* Air: $0.952^{20} = 0.37$. Water: 0.88. Oil: 0.98.
+*Twenty faces, the simple way.* Air: $0.9521^{20} = 0.37$. Water: 0.88. Oil: 0.98.
 
 *Twenty faces, to and fro.* Air: $1/(1 + 20 \times 0.0479/0.9521) = 0.50$. Water: 0.89. Oil: 0.98.
 

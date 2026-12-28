@@ -60,6 +60,6 @@ $$n^2 - 1 = \frac{B_1\lambda^2}{\lambda^2 - C_1^2} + \frac{B_2\lambda^2}{\lambda
 
 ## What these numbers cannot do {#sec:lum-table-limits}
 
-The formula holds from 0.21 to 3.7 µm, because there it was measured. A later study found that it can be trusted up to 6.7 µm, as the note in the collection says [@polyanskiy2024]. At 9 µm it would give a number, and the number would be nonsense.
+The formula holds from 0.21 to 3.7 µm, because there it was measured. A later study found that it can be trusted up to 6.7 µm, as the note in the collection says [@polyanskiy2024]. At 9 µm it gives $n^2 = -2.2$, and no index has a negative square. So the formula itself shows that it has left its range.
 
 The constants are also not the true places of the steps in the glass. The gap of silica is no single line, and three terms are a short way to write a broad edge. They describe, and they do not explain by themselves. And they belong to fused silica. Window glass holds sodium and calcium as well, and its index is 0.065 higher. Its difference between violet and red is 0.0125, a little larger too.

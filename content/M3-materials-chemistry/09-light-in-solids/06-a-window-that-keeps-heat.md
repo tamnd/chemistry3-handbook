@@ -54,7 +54,7 @@ Two panes with 16 mm of still air, bare on the left, with a film of silver on th
 *Back.* The film takes away half of the loss. What is left goes through the air, and the film can do nothing about that.
 :::
 
-Do real windows agree? A group in Zurich measured old and new windows that were still in their houses. A window of 1967 with 12 mm of gap and no film had 2.57 W/(m² K). A window of 1995 with a film and 18 mm of gap had 1.16 [@mayrhofer2026]. In such modern windows the gap may hold argon instead of air. It carries less heat, and with 0.017 W/(m K) our window comes down from 1.33 to 1.02.
+Do real windows agree? A group in Zurich measured old and new windows that were still in their houses. A window of 1967 with 12 mm of gap and no film had 2.57 W/(m² K). A window of 1995 with a film and 18 mm of gap had 1.16 [@mayrhofer2026]. In such modern windows the gap may hold argon instead of air. It carries less heat, and with 0.017 W/(m K) our window comes down from 1.33 to 1.01.
 
 ## A film that one cannot see {#sec:lum-silver}
 
