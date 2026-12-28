@@ -28,7 +28,7 @@ The chapter on one page.
 | $1/E_\perp = V_\mathrm{f}/E_\mathrm{f} + (1 - V_\mathrm{f})/E_\mathrm{m}$ | in a row, the lower limit | @eq:ply-across |
 | $\ell_\mathrm{c} = \sigma_\mathrm{f}d/(2\tau)$ | critical length of a fibre | @eq:ply-critical |
 | $1 - \ell_\mathrm{c}/(2\ell)$ | mean stress in a long fibre, against the full one | @sec:ply-through-the-side |
-| $G = V_\mathrm{f}\tau\ell^2/(6d)$ | price of a crack when all threads slip out | @eq:ply-pull-out |
+| $G_\mathrm{c} = V_\mathrm{f}\tau\ell^2/(6d)$ | price of a crack when all threads slip out | @eq:ply-pull-out |
 | $n^2$ | how much stiffer $n$ joined strips are than $n$ loose ones | @eq:ply-joined |
 
 ## Five questions for tomorrow

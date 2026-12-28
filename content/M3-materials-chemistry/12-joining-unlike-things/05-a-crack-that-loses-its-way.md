@@ -14,7 +14,7 @@ A crack in a resin with threads. It has passed the threads, and they still hold 
 In the **bridging of a crack** threads or plates behind its tip still join the two faces and pull them together. To open the crack further they must be drawn out or broken, and this costs energy.
 :::
 
-You met this in @sec:tou-in-front-behind with the hairs at the edge of torn paper. Now we can compute it. When a thread is drawn out of its hole, it rubs all the way. The face gives the force, the length gives the way, and force times way is energy.
+You met this in @sec:tou-in-front-behind with the hairs at the edge of torn paper. Now we can compute it. When a thread is drawn out of its hole, it rubs all the way. The face gives the force, the length gives the way, and force times way is energy [@wikipediafiberpullout2026].
 
 ::: example ex:ply-pull-out (What does it cost to draw out a million threads?)
 *The question.* Threads of glass, 16.8 µm thick and 0.53 mm long, just the critical length, fill half of the volume. They all lie across the crack. The face bears 50 MPa and goes on rubbing with that stress. What does one square metre of crack cost?
@@ -22,7 +22,7 @@ You met this in @sec:tou-in-front-behind with the hairs at the edge of torn pape
 *One thread.* A piece $x$ sticks in the matrix. The force is $\tau \pi d x$ at the start and falls to zero, so the work is $\tau \pi d x^2/2$.
 
 *All threads.* The crack meets each thread at some place. The shorter piece has any length from 0 to $\ell/2$, and the mean of $x^2$ is then $\ell^2/12$. In a square metre there are $V_\mathrm{f}/(\pi d^2/4)$ threads. Together:
-$$ G = \frac{V_\mathrm{f}}{\pi d^2/4} \cdot \frac{\tau \pi d\, \ell^2}{24} = \frac{V_\mathrm{f}\,\tau\,\ell^2}{6d} . $$ {#eq:ply-pull-out}
+$$ G_\mathrm{c} = \frac{V_\mathrm{f}}{\pi d^2/4} \cdot \frac{\tau \pi d\, \ell^2}{24} = \frac{V_\mathrm{f}\,\tau\,\ell^2}{6d} . $$ {#eq:ply-pull-out}
 With our numbers $0.5 \times 50\times10^6 \times (0.53\times10^{-3})^2/(6 \times 16.8\times10^{-6}) = \qty{7.0e4}{J/m^2}$.
 
 *Look back.* A crack in window glass costs 8 J/m² (@ex:tou-energy). Here it is about 9,000 times as much, and the threads are glass, too. No new bond was needed. It is *friction* that pays. A real part pays less. Some threads break early, some lie the wrong way, and the rubbing gets weaker as the thread slides. So this is a ceiling and not a value for a table.
@@ -58,7 +58,7 @@ Fracture toughness of six solids, on an axis with powers of ten. Data: [@wegst20
 
 Then look at the two rows of bone. If the crack has to go across the long threads and tubes, the toughness climbs up to 25. If it may run along them, it gets only to 2.5 [@katsamenis2013]. It is one bone, and the way of the crack changes the number tenfold. A bone in a leg is built so that the bad direction is the one that is seldom asked.
 
-People have copied the shell. A ceramic of small plates of alumina, stacked like bricks, starts at 6 MPa m$^{1/2}$ and reaches about 22 while the crack grows. Common alumina has 3.5 [@bouville2015]. There is not even anything soft in it. The faces do all the work.
+People have copied the shell. A ceramic of small plates of alumina, stacked like bricks, as in a shell [@wikipedianacre2026], starts at 6 MPa m$^{1/2}$ and reaches about 22 while the crack grows. Common alumina has 3.5 [@bouville2015]. There is not even anything soft in it. The faces do all the work.
 
 ## One part in a hundred {#sec:ply-one-part}
 
