@@ -32,7 +32,7 @@ Below 727 K the foreign ions win, and above it the heat does. With 10 foreign io
 *Look back.* One in a million is a purity of 99.9999 percent. Even such a salt owes its empty places to dirt when it is 400 °C hot.
 :::
 
-What about the salt on your table? A group in Italy measured the minerals in table salts, and found between 1.9 and 3.8 g of calcium in a kilogram of most of its samples. It quotes other studies with as little as 0.09 g [@disalvo2023]. If all of this were in the crystal, 130 to 5600 places in a million would have a calcium ion. In truth a large part of it lies beside the crystals, as salts of its own. But even one percent of the smallest value is fifty thousand million times more than the 3 in $10^{17}$ of the heat. At room temperature dirt wins, always.
+What about the salt on your table? A group in Italy measured the minerals in table salts, and found between 1.9 and 3.8 g of calcium in a kilogram of most of its samples. It quotes other studies with as little as 0.09 g [@disalvo2023]. If all of this were in the crystal, 130 to 5500 places in a million would have a calcium ion. In truth a large part of it lies beside the crystals, as salts of its own. But even one percent of the smallest value is fifty thousand million times more than the 3 in $10^{17}$ of the heat. At room temperature dirt wins, always.
 
 The other kind of place notices it too. At 800 K a pure crystal has 4.7 empty places in a million of each kind. With 10 foreign ions in a million there are 11.8 for sodium, by @eq:vac-with-dirt. The product must not change, and so only 1.8 are left for chloride. In a solubility product this is the effect of a common ion. Here the "common ion" is an empty place.
 
