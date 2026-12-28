@@ -11,7 +11,7 @@ A pipe that is closed at the top and has nothing inside but water and its vapour
 :::
 
 A pump cannot pull water. Water in a pipe has no handle. All that a pump can do on its inlet side is to take pressure away. Then the *air* outside, which presses on the open water with 101 kPa, pushes the water up the pipe. The best that any pump can do is to take all pressure away. Then the air holds up the height
-$$ \frac{p_\mathrm{air}}{\rho g} = \frac{101{,}000}{998\times9.81}\ \text{m} = \qty{10.3}{m} . $$
+$$ \frac{p_\mathrm{air}}{\rho g} = \frac{\qty{1.01}{}\times10^5}{998\times\qty{9.81}{}}\ \text{m} = \qty{10.3}{m} . $$
 
 People who built pumps for wells knew this limit long before they knew the reason. Around 1640 the suction pumps gave up at about ten metres, and Galileo thought of a force of the empty space. Evangelista Torricelli had the idea that we live at the bottom of a sea of air, and that its weight does the work. In 1643 he took mercury, which is thirteen times heavier than water, and got a column of 76 cm [@wikipediatorricelli2026]. So he needed a tube of one metre and not a house.
 
