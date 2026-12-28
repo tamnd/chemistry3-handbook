@@ -76,9 +76,9 @@ Here is what we expect, and why. For the modulus of paper we chose 3 GPa, a valu
 
 *Flat.* We computed how far the strip sags under its own weight. The result was more than 5 cm, so it lies on the table before the first coin comes. We expect 0.
 
-*Waves.* When the waves are 1 cm along the slope and stand at 45°, they are 7 mm high. The factor is then $(7/0.1)^2 = 4900$. Twenty coins of 6 g weigh 1.2 N, and the bridge would bend by about 2 mm. So the stiffness alone says 20+. It is not the only thing that counts: the waves can open, or one of their thin walls can fold in, and then the number is smaller. We cannot compute when.
+*Waves.* When the waves are 1 cm along the slope and stand at 45°, they are 7 mm high. The factor is then $(7/0.1)^2 = 4900$. Twenty coins of 6 g weigh 1.2 N, and the bridge would bend by about 2 mm. So by its stiffness the bridge says 20+. It is not the only thing that counts: the waves can open, or one of their thin walls can fold in, and then the number is smaller. We cannot compute when.
 
-*Two folds.* Here the stiffness alone gives a wrong hope. The edges stand 2 cm high, so the formula makes the gutter even stiffer than the waves. But they are wide thin walls with a free upper edge, and such a wall steps aside early (@sec:idx-wall). We expect that the gutter carries more than the flat strip and less than the waves.
+*Two folds.* Here the stiffness gives a wrong hope. The edges stand 2 cm high, so the formula makes the gutter even stiffer than the waves. But they are wide thin walls with a free upper edge, and such a wall steps aside early (@sec:idx-wall). We expect that the gutter carries more than the flat strip and less than the waves.
 
 1. How large is the difference between your three tries of one form? Is the difference between the forms larger than that?
 2. How did the gutter end? Did it bend slowly, or did it fold in all at once? Look for the place where it began.

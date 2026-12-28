@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure m3-05-three-slopes-on-a-map from figs/M3/m3-05-three-slopes-on-a-map.py, function three; fig:idx-three-lines -->
-<metadata id="m3-figure">{"name": "m3-05-three-slopes-on-a-map", "source": "figs/M3/m3-05-three-slopes-on-a-map.py", "function": "three", "labels": ["fig:idx-three-lines"], "sha256": "8b71e961d72be502e498694b85de8c01d41323359ad8a19137965250b5f6037f", "kind": "graph", "alt": "The same part of the map with three lines through the dot of steel. The line of slope 1 runs flat, and the alloys of aluminium, titanium and magnesium lie on it. Below the line of slope 2 lie copper, polyethylene, polycarbonate and nylon. The line of slope 3 is the steepest, and all solids except copper lie on its left side."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-three-slopes-on-a-map", "source": "figs/M3/m3-05-three-slopes-on-a-map.py", "function": "three", "labels": ["fig:idx-three-lines"], "sha256": "318abf3ff224b0d43df37899074cf77b8d6ea86c2f9853d4509cb04f51b85367", "kind": "graph", "alt": "The same part of the map with three lines through the dot of steel. The line of slope 1 runs flat, and the alloys of aluminium, titanium and magnesium lie on it. Below the line of slope 2 lie copper, polyethylene, polycarbonate and nylon. The line of slope 3 is the steepest, and all solids except copper lie on its left side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -330,12 +330,12 @@
 <use xlink:href="#glyph-0-30" x="163.488" y="203.563"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-19" x="193.519" y="188.854"/>
-<use xlink:href="#glyph-0-25" x="198.359" y="188.854"/>
+<use xlink:href="#glyph-0-19" x="182.558" y="199.972"/>
+<use xlink:href="#glyph-0-25" x="187.399" y="199.972"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-31" x="179.553" y="171.004"/>
-<use xlink:href="#glyph-0-9" x="185.807" y="171.004"/>
+<use xlink:href="#glyph-0-31" x="190.634" y="182.151"/>
+<use xlink:href="#glyph-0-9" x="196.888" y="182.151"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-6" x="56.075" y="121.929"/>

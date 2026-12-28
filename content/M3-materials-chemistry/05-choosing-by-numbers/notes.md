@@ -23,7 +23,7 @@ Lodgepole pine has its name from the lodges of people of the Rocky Mountains, wh
 
 ## The data
 
-The values for the 22 solids are in the folder `data/M3/map-of-solids`, with their source line by line. Two of the sources are handbooks for aircraft from 1994. The values for the metals are the ones a designer may count on, and a piece from the shop can be stronger. Copper, glass, concrete, the plastics, the foams and the fibres in resin come from tables of the encyclopedia, and we found no second source for them. We typed the handbook values twice and compared them.
+The values for the 22 solids are in the folder `data/M3/map-of-solids`, with their source line by line. Two of the sources are handbooks for aircraft from 1994. The values for the metals are the ones a designer may count on, and a piece from the shop can be stronger. Copper, glass, concrete, the plastics, the foams and the fibres in resin come from tables of the encyclopedia, among them the strength of the fibres [@wikipediaspecificstrength2026] and the values for polycarbonate [@wikipediapolycarbonate2026]. We found no second source for them. We typed the handbook values twice and compared them.
 
 ## The labs
 

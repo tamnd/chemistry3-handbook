@@ -15,7 +15,7 @@ from _propmap import (
     solids,
 )
 
-SIDES = {"Mg": "left", "Ti": "left", "Ny": "above", "St": "below", "Al": "right", "Gl": "above", "CF": "above", "Pi": "left", "Ba": "above", "GF": "below", "PE": "left"}
+SIDES = {"Mg": "left", "Ti": "right", "Ny": "right", "PC": "below", "St": "below", "Al": "right", "Gl": "above", "CF": "above", "Pi": "below", "Ba": "above", "GF": "below", "PE": "left"}
 
 
 @figure("m3-05-pole-on-a-map", size=(FULL, 3.5), kind="graph",

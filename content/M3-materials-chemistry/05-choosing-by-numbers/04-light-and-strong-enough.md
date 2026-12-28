@@ -91,7 +91,7 @@ The two masses for six materials. The longer bar is the true mass of the pole.
 
 For steel the strength asks for a diameter of 8.0 mm and a mass of 198 g, and the stiffness only for 159 g. So the true pole of steel has 198 g. For the five others the stiffness is the hungrier one, and nothing changes. The bet has become even clearer: pine has 22 percent of the mass of steel.
 
-One warning. We compute to the very edge, so that a pole of 198 g just does not yield. Nobody builds like this. A load can come with a jerk, a stick can have a knot, and a table can be wrong. Engineers keep a distance from each limit, and they write it down. In this chapter all masses are masses at the edge.
+One warning. We compute right up to the edge, so that a pole of 198 g just does not yield. Nobody builds like this. A load can come with a jerk, a stick can have a knot, and a table can be wrong. Engineers keep a distance from each limit, and they write it down. In this chapter all masses are masses at the edge.
 
 ## When the load grows {#sec:idx-load}
 

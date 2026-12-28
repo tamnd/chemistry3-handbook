@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.65pt" height="248.47pt" viewBox="0 0 373.65 248.47">
 <!-- figure m3-05-pole-on-a-map from figs/M3/m3-05-pole-on-a-map.py, function moved; fig:idx-guide -->
-<metadata id="m3-figure">{"name": "m3-05-pole-on-a-map", "source": "figs/M3/m3-05-pole-on-a-map.py", "function": "moved", "labels": ["fig:idx-guide"], "sha256": "dc5f085f1e3558833e6ff73425a7ca30c34526dd4e580aaad9601dd713e5b092", "kind": "graph", "alt": "The upper right part of the map, with three parallel lines of the slope 2. The lowest goes through steel, the next through the aluminium alloy, the highest through pine. Carbon fibre in resin, balsa and diamond still lie above the highest line. An arrow shows the way that the line is moved, up and to the left."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-pole-on-a-map", "source": "figs/M3/m3-05-pole-on-a-map.py", "function": "moved", "labels": ["fig:idx-guide"], "sha256": "bf627e671b90f571cea534488ab94ff838f93a84b940dafd24914577ffa2c51d", "kind": "graph", "alt": "The upper right part of the map, with three parallel lines of the slope 2. The lowest goes through steel, the next through the aluminium alloy, the highest through pine. Carbon fibre in resin, balsa and diamond still lie above the highest line. An arrow shows the way that the line is moved, up and to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -289,8 +289,8 @@
 <use xlink:href="#glyph-0-17" x="245.52" y="109.596"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-23" x="248.069" y="98.62"/>
-<use xlink:href="#glyph-0-7" x="253.41" y="98.62"/>
+<use xlink:href="#glyph-0-23" x="267.164" y="98.62"/>
+<use xlink:href="#glyph-0-7" x="272.505" y="98.62"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-24" x="191.807" y="119.298"/>
@@ -315,8 +315,8 @@
 <use xlink:href="#glyph-0-7" x="260.565" y="43.179"/>
 </g>
 <g fill="#0369a1">
-<use xlink:href="#glyph-0-19" x="120.121" y="155.788"/>
-<use xlink:href="#glyph-0-7" x="124.961" y="155.788"/>
+<use xlink:href="#glyph-0-19" x="129.404" y="166.934"/>
+<use xlink:href="#glyph-0-7" x="134.244" y="166.934"/>
 </g>
 <g fill="#0369a1">
 <use xlink:href="#glyph-0-27" x="167.171" y="149.084"/>
@@ -339,12 +339,12 @@
 <use xlink:href="#glyph-0-30" x="163.503" y="203.563"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-19" x="193.562" y="188.854"/>
-<use xlink:href="#glyph-0-25" x="198.403" y="188.854"/>
+<use xlink:href="#glyph-0-19" x="182.573" y="199.972"/>
+<use xlink:href="#glyph-0-25" x="187.414" y="199.972"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-31" x="179.568" y="171.004"/>
-<use xlink:href="#glyph-0-9" x="185.822" y="171.004"/>
+<use xlink:href="#glyph-0-31" x="190.677" y="182.151"/>
+<use xlink:href="#glyph-0-9" x="196.931" y="182.151"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-2" x="350.689" y="41.793"/>

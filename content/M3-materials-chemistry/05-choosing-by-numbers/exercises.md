@@ -141,10 +141,10 @@ A full round pole must be stiff (a load $F$ bends it by $\delta$ at most) and st
 A panel has two sheets of the aluminium alloy, each 0.50 mm thick, and between them 10 mm of the foam of polystyrene F2, with 0.048 g/cm³ and a modulus of 0.0052 GPa. It is 100 mm wide. The three layers are glued.
 
 1. Draw the section. Where is the mass, and where is the stiffness?
-2. The middle of each sheet lies 5.25 mm from the middle of the panel. Estimate $EI$ of the panel from the two sheets alone.
+2. The middle of each sheet lies 5.25 mm from the middle of the panel. Estimate $EI$ of the panel from the two sheets only.
 3. How large is the share of the foam? Its section has $I = bc^3/12$ with $c = 10$ mm.
 4. What is the mass of one metre?
-5. A plate of the alloy alone shall have the same $EI$ at the same width. How thick and how heavy is it?
+5. A full plate of the alloy shall have the same $EI$ at the same width. How thick and how heavy is it?
 6. What does the foam do, if it is not stiff? What happens to the panel when the glue lets go?
 :::
 

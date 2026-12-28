@@ -15,7 +15,7 @@ from _propmap import (
     solids,
 )
 
-SIDES = {"Gl": "above", "CF": "above", "Pi": "below", "Oa": "below", "Ba": "right", "GF": "below", "PE": "left", "Mg": "above", "Ti": "above", "Al": "below", "St": "above", "Ny": "above"}
+SIDES = {"Gl": "above", "CF": "above", "Pi": "below", "Oa": "below", "Ba": "right", "GF": "below", "PE": "left", "Mg": "above", "Ti": "above", "Al": "below", "St": "above", "Ny": "right", "PC": "below"}
 
 
 @figure("m3-05-three-slopes-on-a-map", size=(FULL, 3.5), kind="graph",

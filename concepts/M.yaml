@@ -813,7 +813,7 @@
     vi: bản đồ tính chất
   forms:
     en: [property maps]
-  home: M3/05-choosing-by-numbers
+  home: M3/05-choosing-by-numbers/03-a-map-of-all-solids
   prerequisites: [young-modulus]
 - id: performance-index
   term:
@@ -821,7 +821,7 @@
     vi: chỉ số hiệu năng
   forms:
     en: [performance indices]
-  home: M3/05-choosing-by-numbers
+  home: M3/05-choosing-by-numbers/02-taking-out-the-free-size
   prerequisites: [young-modulus]
 - id: dopant
   term:
