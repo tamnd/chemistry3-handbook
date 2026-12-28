@@ -1,0 +1,14 @@
+key: somnitz2009
+type: article
+authors: [H. Somnitz, T. Ufer, R. Zellner]
+title: "Acetone photolysis at 248 nm revisited: pressure dependence of the CO and CO2 quantum yields"
+journal: "Physical Chemistry Chemical Physics"
+year: 2009
+volume: "11"
+number: "38"
+pages: "8522"
+doi: "10.1039/b906751e"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/05: "The yield of carbon monoxide from acetone, measured again."

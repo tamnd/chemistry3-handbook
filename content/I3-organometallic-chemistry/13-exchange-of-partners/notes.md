@@ -9,12 +9,12 @@ The exchange was found several times in the industry before it had a name. In 19
 
 Yves Chauvin put three papers together that seemed to have nothing to do with each other: a carbene on tungsten by Fischer, a ring that opens to a chain by Natta, and propene that becomes ethene and but-2-ene by Banks and Bailey [@nobelchemistry2005background]. The paper with Jean-Louis Hérisson came out in 1971. In 2005 the prize went to Chauvin, Robert Grubbs and Richard Schrock. A simple picture of the dance is on the page for the public [@nobelchemistry2005popular].
 
-The couplings have a longer list of names than any prize can hold. The background paper of 2010 names Heck, Fitton, Yamamoto, Kumada, Tamao, Corriu, Murahashi, Negishi, Migita, Stille and Suzuki, and it says who had which step [@nobelchemistry2010background].
+The couplings have a longer list of names than any prize can hold. The background paper of 2010 names Heck, Fitton, Mizoroki, Yamamoto, Kumada, Tamao, Corriu, Murahashi, Negishi, Migita, Stille and Suzuki, and it says who had which step [@nobelchemistry2010background].
 :::
 
 ## Where the picture is not settled
 
-Which species waits in the flask? With a phosphine it is often the form with $\ce{=CH2}$ and a phosphine. But it need not be. In 2024 a group in Bergen let a computer look for better neighbours for ruthenium. It took this form as the one that waits. The best proposal was made in the laboratory, and it was *slower* than a known catalyst. The reason that they give: here the square itself is what waits [@foscato2024]. That is the lesson of Chapter 10 at a new place: ask who waits before you make the wheel faster.
+Which species waits in the flask? With a phosphine it is often the form with $\ce{=CH2}$ and a phosphine. But it need not be. In 2024 a group in Bergen let a computer look for better neighbours for ruthenium. It took this form as the one that waits. The best proposal could not be made with a phosphine. It was made with pyridine in that place, and it was *slower* than a known catalyst of the same kind. The reason that they give: here the square itself is what waits [@foscato2024]. That is the lesson of Chapter 10 at a new place: ask who waits before you make the wheel faster.
 
 Nor is the comparison of the ruthenium catalysts finished. The heights of @fig:mts-door come from older measurements, and we have not opened the first papers [@jawiczuk2018].
 

@@ -10,7 +10,7 @@ chbFigure("second-chance", (function () {
     var s = n >= 99.5 ? String(Math.round(n)) : n >= 9.95 ? n.toFixed(0) : n.toPrecision(2);
     if (n < 0.095) s = n.toFixed(3);
     s = s.replace(/\B(?=(\d{3})+(?!\d)(?!.*\.))/g, ",");
-    return vi ? s.replace(",", "_").replace(".", ",").replace("_", ".") : s;
+    return vi ? s.replace(/^(\d),/, "$1").replace(",", "\u202f").replace(".", ",") : s;
   }
   function dots(x, y, n, hex) {
     var o = "", k, many = n > 0 && n < 100 ? 1 : Math.round(n / 100), r = n < 100 ? Math.max(0.9, 3.4 * Math.sqrt(n / 100)) : 3.4;

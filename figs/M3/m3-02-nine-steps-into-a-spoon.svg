@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.96pt" height="209.07pt" viewBox="0 0 370.96 209.07">
 <!-- figure m3-02-nine-steps-into-a-spoon from figs/M3/m3-02-nine-steps-into-a-spoon.py, function draw; fig:spo-nine-steps -->
-<metadata id="m3-figure">{"name": "m3-02-nine-steps-into-a-spoon", "source": "figs/M3/m3-02-nine-steps-into-a-spoon.py", "function": "draw", "labels": ["fig:spo-nine-steps"], "sha256": "cadae071791e311e8869b64e9f48d69633f5a077995bf6d28aad9082e8474f5a", "kind": "drawing", "alt": "Ten square windows in two rows. A spoon, its edge, scratches, a net of grains, a place where three grains meet, a small round guest, a part of the guest, rows of atoms at its edge, cells of iron and the inside of one atom. A small red square in each is the whole of the next one."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-nine-steps-into-a-spoon", "source": "figs/M3/m3-02-nine-steps-into-a-spoon.py", "function": "draw", "labels": ["fig:spo-nine-steps"], "sha256": "48c91771a5aaf6b92fb38975f4cbd413948236b5d12594636d74fbbec0328e5d", "kind": "drawing", "alt": "Ten square windows in two rows. A spoon, its edge, scratches, a net of grains, a place where three grains meet, a small round guest, a part of the guest, rows of atoms at its edge, cells of iron and the inside of one atom. A small red square in each is the whole of the next one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

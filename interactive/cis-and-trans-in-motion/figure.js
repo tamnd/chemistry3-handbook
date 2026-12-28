@@ -22,6 +22,9 @@ chbFigure("cis-and-trans-in-motion", (function () {
     return [0, 1, 2].map(function (i) { return WAYS.reduce(function (s, w) { return s + (swing[w[0]] || 0) * w[1][i]; }, 0); });
   }
   function flat(p) { return [p[1] - 0.6 * p[0], -p[2] + 0.5 * p[0]]; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -63,7 +66,7 @@ chbFigure("cis-and-trans-in-motion", (function () {
       if (m.strength === 0 || v.swing === 0) out.push('<circle cx="390" cy="150" r="4" style="fill:' + RED + '"/>');
       word(390, 250, m.strength > 0 ? (vi ? "vạch ở " : "band at ") + Math.round(m.band) : (vi ? "không có vạch" : "no band"), "font-weight:700;fill:" + BLUE);
       word(390, 272, (vi ? "cường độ " : "strength ") + f(m.strength));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

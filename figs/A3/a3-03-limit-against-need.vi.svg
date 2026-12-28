@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-03-limit-against-need from figs/A3/a3-03-lower.py, function need; fig:det-need -->
-<metadata id="m3-figure">{"name": "a3-03-limit-against-need", "source": "figs/A3/a3-03-lower.py", "function": "need", "labels": ["fig:det-need"], "sha256": "8616065d1d3bc3b3c02d79aedc4bac50cf9badd9f8e1b759932fa90c31486436", "kind": "graph", "sidecar": "7a9581c564f07b2d8a2460019331843f6845fa7bf035225855dd92c1ef1e065f", "alt": "Three rows on a scale with steps of ten from 0.1 to 10000 micrograms in a litre. Manganese: limit of the instrument 1.4, of the whole method 1, guide value 50. Iron: 6.2, 30 and 300. Copper: 5.4, 3 and 1000."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-limit-against-need", "source": "figs/A3/a3-03-lower.py", "function": "need", "labels": ["fig:det-need"], "sha256": "8616065d1d3bc3b3c02d79aedc4bac50cf9badd9f8e1b759932fa90c31486436", "kind": "graph", "sidecar": "26689fddf15642de0e3569351d8aab7f2b0654992e6e567e7035f14192acd0a8", "alt": "Three rows on a scale with steps of ten from 0.1 to 10000 micrograms in a litre. Manganese: limit of the instrument 1.4, of the whole method 1, guide value 50. Iron: 6.2, 30 and 300. Copper: 5.4, 3 and 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

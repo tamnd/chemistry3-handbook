@@ -1,0 +1,12 @@
+key: fpbaseegfp2026
+type: web
+title: "EGFP at FPbase"
+publisher: "FPbase"
+year: 2026
+url: https://www.fpbase.org/protein/egfp/
+accessed: 2026-12-28
+open: true
+note: "Read through the interface for programs: the two wavelengths, the absorption coefficient, the yield and the lifetime. The paper that the entry names was not opened."
+uses:
+  P9/02: "The row of EGFP in the table of five substances."
+  P9/03: "The two wavelengths and the values of the proteins in the examples on the shift, the heat and the speed of the glow."

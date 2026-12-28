@@ -1,0 +1,15 @@
+key: rodricks2022
+type: article
+authors: [Carol Winnifred Rodricks, Israel Greenfeld, Bodo Fiedler, Hanoch Daniel Wagner]
+title: "Fragmentation of beaded fibres in a composite"
+journal: "Materials"
+volume: "15"
+pages: "890"
+year: 2022
+doi: 10.3390/ma15030890
+url: https://doi.org/10.3390/ma15030890
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read for a glass fibre of 16.8 micrometres in a resin: modulus 68.2 GPa, critical length 0.54 mm (0.52 in the table), shear strength of the face 50.7 MPa, strength at the critical length 3,179 MPa and at 30 mm 1,344 MPa, and for the sentence that good bonding gives strong but brittle and weak bonding tough but weak composites."
+uses:
+  M3/12: "The critical length of a real glass fibre."

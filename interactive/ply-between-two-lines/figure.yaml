@@ -1,0 +1,59 @@
+# M3, chapter 12. The two limits of the modulus against the share of the threads, for threads in a resin with 3 GPa. Everything is computed from the two rules of the section.
+# The densest packing of round threads that lie side by side is 91 percent, so the slider ends at 90. The still picture is figs/M3/m3-12-between-two-lines.py.
+inputs:
+  - key: share
+    label: {en: "Share of the threads / %", vi: "Phần thể tích của sợi / %"}
+    min: 0
+    max: 90
+    step: 5
+    start: 60
+  - key: fibre
+    label: {en: "Modulus of the threads / GPa", vi: "Môđun của sợi / GPa"}
+    min: 10
+    max: 400
+    step: 2
+    start: 68
+readout:
+  - key: up
+    label: {en: "Pulled along the threads, upper limit", vi: "Kéo dọc theo sợi, giới hạn trên"}
+    unit: "GPa"
+    digits: 1
+  - key: low
+    label: {en: "Pulled across them, lower limit", vi: "Kéo ngang sợi, giới hạn dưới"}
+    unit: "GPa"
+    digits: 1
+  - key: load
+    label: {en: "Load on the threads, pulled along", vi: "Phần tải do sợi chịu khi kéo dọc"}
+    unit: "%"
+    digits: 1
+say:
+  bare:
+    en: "There is only resin, and both limits are 3 GPa."
+    vi: "Ở đây chỉ có nhựa, và cả hai giới hạn đều là 3 GPa."
+  close:
+    en: "The two limits lie close together. The partners are not different enough, or one of them is rare."
+    vi: "Hai giới hạn nằm gần nhau. Hai phần chưa khác nhau đủ nhiều, hoặc một phần có quá ít."
+  apart:
+    en: "The limits lie far apart. Whoever names one modulus here must also say how the threads lie."
+    vi: "Hai giới hạn cách xa nhau. Ai nêu một giá trị môđun ở đây thì phải nói thêm sợi nằm thế nào."
+  packed:
+    en: "Round threads this dense nearly touch each other. Little room is left for the resin that joins them."
+    vi: "Sợi tròn xếp dày như thế này gần như chạm nhau. Chỉ còn rất ít chỗ cho nhựa nối chúng lại."
+# A second calculation with fractions.
+checks:
+  - in: {share: 0, fibre: 68}
+    out: {up: 3, low: 3, load: 0, say: bare}
+  - in: {share: 5, fibre: 68}
+    out: {up: 6.25, low: 3.15057915058, load: 54.4, say: close}
+  - in: {share: 60, fibre: 68}
+    out: {up: 42, low: 7.03448275862, load: 97.1428571429, say: apart}
+  - in: {share: 60, fibre: 136}
+    out: {up: 82.8, low: 7.25978647687, load: 98.5507246377, say: apart}
+  - in: {share: 50, fibre: 222}
+    out: {up: 112.5, low: 5.92, load: 98.6666666667, say: apart}
+  - in: {share: 30, fibre: 10}
+    out: {up: 5.1, low: 3.79746835443, load: 58.8235294118, say: close}
+  - in: {share: 80, fibre: 68}
+    out: {up: 55, low: 12.75, load: 98.9090909091, say: packed}
+  - in: {share: 90, fibre: 400}
+    out: {up: 360.3, low: 28.1030444965, load: 99.9167360533, say: packed}

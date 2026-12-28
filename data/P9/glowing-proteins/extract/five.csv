@@ -1,0 +1,7 @@
+# Yields and lifetimes as printed by the sources in source; the rate constants are not in this file, fetch.py computes them.
+name,takes_nm,gives_nm,epsilon_l_per_mol_cm,yield,lifetime_ns,source
+quinine in acid,347.5,450,,0.546,19.2,velapoldi1980
+EGFP,488,507,55900,0.60,2.6,fpbaseegfp2026
+mTurquoise2,434,474,30000,0.93,4.0,fpbasemturquoise2026
+mVenus,515,527,104000,0.64,2.7,fpbasemvenus2026
+Ru(bpy)3 in water,452,620,14600,0.028,650,wikipediarubpy2026

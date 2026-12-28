@@ -1,0 +1,15 @@
+key: furtado2024
+type: article
+authors: [Carolina Furtado, Reed Kopp, Xinchen Ni, Carlos Sarrado, Estelle Kalfon-Cohen, Brian L. Wardle, Pedro P. Camanho]
+title: "J-integral experimental reduction reveals fracture toughness improvements in thin-ply carbon fiber laminates with aligned carbon nanotube interlaminar reinforcement"
+journal: "ACS Applied Materials and Interfaces"
+volume: "16"
+pages: "20980"
+year: 2024
+doi: 10.1021/acsami.3c17333
+url: https://doi.org/10.1021/acsami.3c17333
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read through Europe PMC for forests of carbon nanotubes, 20 micrometres tall and about 1 percent by volume, between the sheets of a laminate: 34 percent more toughness when the sheets are pulled apart and 62 percent more when they slide."
+uses:
+  M3/12: "How little is needed between two sheets."

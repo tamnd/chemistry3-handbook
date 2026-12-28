@@ -21,12 +21,13 @@ The kit of the home labs. A dot means that the lab of this chapter uses the thin
 
 The prices are our estimates for the whole kit, and nobody has checked them in a shop yet. For Chapters 1 to 10 and 13 the first three kits are enough. Each lab has its own list with the exact amounts, and that list counts.
 
-Four notes for the shop:
+Five notes for the shop:
 
 - **Baking soda and washing soda** are two substances with two jobs. Baking *powder* is a third thing, and it spoils the lab.
 - **Peroxide** gets weaker in an open bottle. Buy a small new one.
 - **pH paper** should cover 1 to 14. Strips for a swimming pool cover too little.
 - **Iodine tincture** is for Chapters 5 and 6 only. A person with an allergy to iodine does not do these two labs and does not sit at their table. The tincture is a poison when swallowed: keep it closed and out of the reach of children.
+- **Dry yeast** is for Chapters 3 and 7 only. A person with an allergy to yeast or to moulds does not do these two labs and is not in the room.
 
 ## Safety in every home lab
 
@@ -62,7 +63,7 @@ Everything in these labs leaves by the kitchen sink or the waste bin, on the day
 
 ## If something goes wrong
 
-- **Call the emergency number at once** if somebody does not wake up, has trouble breathing or has a fit, or has swallowed a button battery. For the rest, call the poison centre.
+- **Call the emergency number at once** if somebody does not wake up, has trouble breathing or has a fit, or has swallowed a button battery. Call it also when lips, face or tongue swell [@nhsanaphylaxis2026]. For the rest, call the poison centre.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026]. With a splinter of steel in the eye, do not rub, and see a doctor.
 - **It smells like a swimming pool:** this is chlorine. Take the battery off if you can do it without bending over the cup, leave the room and let the air change.
 - **Swallowed:** call the poison centre at once, and do not make the person throw up [@kasilo1991].

@@ -25,6 +25,9 @@ chbFigure("turn-the-working-place", (function () {
     [49, 50], [50, 51], [51, 52], [52, 53], [52, 54], [52, 55], [55, 56], [56, 57], [56, 58], [56, 59], [59, 60], [60, 61], [60, 62], [60, 63]];
   var IONS = [
     [8, 35], [22, 34], [23, 35], [27, 35], [28, 34], [33, 35], [34, 53], [34, 58], [34, 63], [35, 53]];
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -52,7 +55,7 @@ chbFigure("turn-the-working-place", (function () {
         out += '<circle cx="18" cy="' + (22 + 22 * k) + '" r="7" fill="' + INK[e[0]] + '" stroke="#1F2937" stroke-width="0.8"/><text class="lab" x="32" y="' + (26 + 22 * k) + '">' + e[1] + "</text>";
       });
       out += '<line x1="9" y1="132" x2="28" y2="132" stroke="#E11D48" stroke-width="2.4" stroke-dasharray="4 3"/><text class="lab" x="34" y="136">3.4 Å</text>';
-      return out + '<line class="axis" x1="12" y1="322" x2="' + f2(12 + 5 * o.scale) + '" y2="322"/><text class="lab" x="12" y="340">5 Å</text>';
+      return decimals(out + '<line class="axis" x1="12" y1="322" x2="' + f2(12 + 5 * o.scale) + '" y2="322"/><text class="lab" x="12" y="340">5 Å</text>', t);
     },
   };
 })());

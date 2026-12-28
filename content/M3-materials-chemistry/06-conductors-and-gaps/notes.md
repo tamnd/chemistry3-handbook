@@ -19,8 +19,8 @@ In the summer of 1962 light from junctions of gallium arsenide was reported, in 
 - *The gap of a crystal changes with warmth.* A lamp that gets hot shines at slightly longer waves. We left this out.
 - *The peak of the light is not exactly the gap.* Warm carriers put it a little above. In indium gallium nitride the inner field and spots with more indium put it below.
 - *The straight part of a curve* that a school class draws is the resistance of the crystal and the wires. It has its own start, and this is one more reason why the shift depends on the rule.
-- *The bend of the gap.* Sources do not agree on its size for indium gallium nitride. We print the value of one study and say where it fails [@talwar2025].
-- *Lamps in @fig:jnc-green* differ in size, current and age. The survey put them together from many papers [@gorczyca2026], and we did not open each of them.
+- *The bend of the gap.* Sources do not agree on its size for indium gallium nitride. We print the value of one study [@talwar2025]. The gap that the same study reads for half indium asks for a much smaller bend, about 0.5 eV.
+- *Lamps in @fig:jnc-green* differ in size, current and age. The survey put them together from many papers [@gorczyca2026], and we did not open each of them. For the best blue lamp its table has 435 nm and its text 430 nm. We use the table.
 
 ## The labs
 

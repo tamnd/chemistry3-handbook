@@ -46,7 +46,7 @@ $$
 w = \sqrt{\frac{4\,\varepsilon_\mathrm{r}\varepsilon_0\,U_\mathrm{b}}{e N}} ,
 $$ {#eq:jnc-width}
 
-and you can derive it yourself in @exr:jnc-thinner. Here $\varepsilon_\mathrm{r}$ is the relative permittivity, which is 11.7 for silicon [@wikipediarelativepermittivity2026].
+and you can derive it yourself in @exr:jnc-thinner. Here $\varepsilon_\mathrm{r}$ is the relative permittivity, which is 11.7 for silicon [@wikipediapermittivity2026].
 
 ::: example ex:jnc-empty-zone (How thin is the empty zone?)
 *A silicon crystal has $10^{17}$ donors in a cubic centimetre on the left and as many acceptors on the right. How high is the step at 300 K, and how wide is the zone?*

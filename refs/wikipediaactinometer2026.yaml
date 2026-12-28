@@ -1,0 +1,11 @@
+key: wikipediaactinometer2026
+type: web
+title: "Actinometer"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Actinometer"
+accessed: 2026-12-28
+open: true
+note: "John Herschel and the first use of the word."
+uses:
+  P9/05: "John Herschel and the first use of the word."

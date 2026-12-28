@@ -13,7 +13,7 @@ All cards are made by a program. The lines on them have measured places and heig
 | Candidate | Peaks of the elements | Loss up to 1000 °C | First strong lines |
 | --- | --- | ---: | --- |
 | alumina, $\ce{Al2O3}$ | O, Al | 0 % | 25.6°, 35.1°, 43.4° |
-| aluminium oxide hydroxide, $\ce{AlO(OH)}$ | O, Al | 15.0 % | 22.3°, 39.0°, 42.4° |
+| aluminium oxide hydroxide, $\ce{AlO(OH)}$ | O, Al | 15.0 % | 22.3°, 38.8°, 42.4° |
 | aluminium hydroxide, $\ce{Al(OH)3}$ | O, Al | 34.6 % | 18.4°, 20.4° |
 | quartz, $\ce{SiO2}$ | O, Si | 0 % | 20.8°, 26.6°, 50.2° |
 | silica glass, $\ce{SiO2}$ | O, Si | 0 % | a hill round 21.6° |
@@ -21,7 +21,7 @@ All cards are made by a program. The lines on them have measured places and heig
 | aragonite, $\ce{CaCO3}$ | C, O, Ca | 44.0 % | 26.2°, 27.2°, 45.9° |
 | magnesium hydroxide, $\ce{Mg(OH)2}$ | O, Mg | 30.9 % | 18.6°, 38.0°, 50.9° |
 
-Table: Eight candidates. Losses from the formulas, lines for copper rays from [@swanson1960; @swanson1953; @swanson1954; @swanson1956; @yang2025; @benmore2021].
+Table: Eight candidates. Losses from the formulas, lines for copper rays from [@swanson1960; @swanson1953; @swanson1954; @swanson1956; @yang2025; @benmore2021]. For $\ce{AlO(OH)}$ they are the lines of the mineral diaspore. A second crystal with this formula has other lines.
 
 ::: figure fig:lok-letters {fig=m3-03-lab-four-letters width=1}
 The cards. One row for each solid, and one column for each kind of card. All of them come from a program.

@@ -53,7 +53,7 @@ The answers are: $8 + 2 + 4 + 2 = 16$; 14; 16; in half of the throws, for there 
 A catalyst cuts double bonds in the middle and joins the halves again as it likes. It gets propene, $\ce{CH3-CH=CH2}$, and nothing else.
 
 1. Which two new alkenes can come out? (One of them has two forms. Count them as one here.)
-2. All halves are equally happy with each other. When nothing changes any more, how much of the propene is left?
+2. No half fits better to one partner than to another. When nothing changes any more, how much of the propene is left?
 3. Now one of the two new alkenes is a gas, and it is taken away as fast as it forms. How much propene is left in the end?
 
 Write three short answers and keep the paper. You will correct it in Section 4.

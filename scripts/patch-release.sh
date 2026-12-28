@@ -2,7 +2,8 @@
 # The patch release of the day. The workflow Release runs this script on GitHub (.github/workflows/release.yml, docs/releasing.md).
 #
 # Usage: scripts/patch-release.sh [--dry-run]
-#   --dry-run   say what it would release, and change nothing
+#   --dry-run   say what it would release, and change nothing. It joins the change notes in a folder that it throws away, asks GitHub whether it
+#               may push the branch of the release, and looks that the workflows are switched on. The workflow Release has it as the input `dry`.
 #
 # RELEASE_BASE is a branch or a commit on GitHub from which the release is made. Without it the release is made from main. It is for a day when CI
 # stops at one fault and main has moved on: the branch then holds the tested commit of main and the repair, and nothing else that is new.
@@ -103,6 +104,22 @@ if [ "${1:-}" = "--dry-run" ]; then
   say "The next release is v$version, from $(git rev-parse --short "$base")."
   join_with_main "$base"
   say_files "$both" "$conflicts"
+  try="$(mktemp -d)"
+  trap 'rm -rf "$try"' EXIT
+  git archive "$base" CHANGELOG.md changes tools | tar -x -C "$try"
+  python3 "$try/tools/changes.py" join "$version"
+  notes="$(git ls-tree --name-only "$base" changes/ | grep -vc '/README.md$')"
+  left="$(find "$try/changes" -type f ! -name README.md | wc -l | tr -d ' ')"
+  say "The change notes join: $notes notes, $left left over, $(diff <(git show "$base:CHANGELOG.md") "$try/CHANGELOG.md" | grep -c '^>') new lines in CHANGELOG.md."
+  git push --quiet --dry-run origin "$base:refs/heads/release-$version"
+  for name in ci site books; do
+    state="$(gh api "repos/$GH_REPO/actions/workflows/$name.yml" --jq .state)"
+    if [ "$state" != active ]; then
+      say "The workflow $name.yml is $state."
+      exit 1
+    fi
+  done
+  say "This run may push the branch release-$version, and the workflows CI, Site and Books are active. Nothing was changed."
   exit 0
 fi
 
@@ -182,5 +199,9 @@ git push --quiet origin "v$version"
 # The website of the release, for a deploy with no build. Nothing here waits for it, and the books do not need it.
 gh workflow run site.yml --ref "v$version" || say "The workflow Site did not start at v$version. Start it by hand: gh workflow run site.yml --ref v$version"
 start_run books.yml "v$version" "$commit"
+if [ -n "${GITHUB_OUTPUT:-}" ]; then # the next job of the workflow Release waits for the books
+  printf 'books=%s\nversion=%s\n' "$run_id" "$version" >>"$GITHUB_OUTPUT"
+  exit 0
+fi
 wait_run "$run_id"
 gh release view "v$version" --json url,assets --jq '.url, (.assets[] | "- " + .name)' | while read -r line; do say "$line"; done

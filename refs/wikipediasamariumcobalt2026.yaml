@@ -1,0 +1,11 @@
+key: wikipediasamariumcobalt2026
+type: web
+title: "Samarium-cobalt magnet"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Samarium%E2%80%93cobalt_magnet"
+accessed: 2026-12-28
+open: true
+note: "The Curie temperature lies at 700 to 800 degrees Celsius, and these magnets need no coat against rust."
+uses:
+  M3/08: "Heat and rust of magnets with cobalt."

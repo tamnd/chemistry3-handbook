@@ -703,7 +703,7 @@
     vi: bốn góc của vật liệu
   forms:
     en: [four corners]
-  home: M3/01-a-phone-in-pieces
+  home: M3/01-a-phone-in-pieces/03-corners-of-a-solid
   prerequisites: [material, structure-property-link]
 - id: microstructure
   term:
@@ -871,7 +871,7 @@
   term:
     en: ferromagnetism
     vi: tính sắt từ
-  home: M3/08-magnets
+  home: M3/08-magnets/02-neighbours-that-agree
   prerequisites: [paramagnetism, exchange-energy]
 - id: ferroic-domain
   term:
@@ -879,19 +879,19 @@
     vi: đômen
   forms:
     en: [domains]
-  home: M3/08-magnets
+  home: M3/08-magnets/03-blocks-with-one-direction
   prerequisites: [ferromagnetism, ferroelectricity]
 - id: hysteresis
   term:
     en: hysteresis
     vi: hiện tượng trễ
-  home: M3/08-magnets
+  home: M3/08-magnets/04-a-loop-that-remembers
   prerequisites: [ferroic-domain]
 - id: coercivity
   term:
     en: coercivity
     vi: lực kháng từ
-  home: M3/08-magnets
+  home: M3/08-magnets/04-a-loop-that-remembers
   prerequisites: [hysteresis]
 - id: energy-product
   term:
@@ -899,7 +899,7 @@
     vi: tích năng lượng của nam châm
   forms:
     en: [energy products]
-  home: M3/08-magnets
+  home: M3/08-magnets/05-the-energy-of-a-magnet
   prerequisites: [coercivity]
 - id: refractive-index
   term:
@@ -907,13 +907,13 @@
     vi: chiết suất
   forms:
     en: [refractive indices]
-  home: M3/09-light-in-solids
+  home: M3/09-light-in-solids/01-light-gets-slower
   prerequisites: [polarizability]
 - id: total-reflection
   term:
     en: total reflection
     vi: phản xạ toàn phần
-  home: M3/09-light-in-solids
+  home: M3/09-light-in-solids/03-light-in-a-thread
   prerequisites: [refractive-index]
 - id: optical-fibre
   term:
@@ -921,7 +921,7 @@
     vi: sợi quang
   forms:
     en: [optical fibres]
-  home: M3/09-light-in-solids
+  home: M3/09-light-in-solids/03-light-in-a-thread
   prerequisites: [total-reflection]
 - id: transparent-conductor
   term:
@@ -929,13 +929,13 @@
     vi: chất dẫn điện trong suốt
   forms:
     en: [transparent conductors]
-  home: M3/09-light-in-solids
+  home: M3/09-light-in-solids/04-clear-and-yet-a-wire
   prerequisites: [band-gap, dopant]
 - id: emissivity
   term:
     en: emissivity
     vi: độ phát xạ
-  home: M3/09-light-in-solids
+  home: M3/09-light-in-solids/06-a-window-that-keeps-heat
   prerequisites: [thermal-radiation]
 - id: thermal-expansion
   term:
@@ -981,13 +981,13 @@
     vi: vật liệu compozit
   forms:
     en: [composites]
-  home: M3/12-joining-unlike-things
+  home: M3/12-joining-unlike-things/01-a-bone-is-a-pair
   prerequisites: [microstructure]
 - id: rule-of-mixtures
   term:
     en: rule of mixtures
     vi: quy tắc trộn
-  home: M3/12-joining-unlike-things
+  home: M3/12-joining-unlike-things/02-two-limits
   prerequisites: [composite-material, young-modulus]
 - id: critical-fibre-length
   term:
@@ -995,13 +995,13 @@
     vi: chiều dài tới hạn của sợi
   forms:
     en: [critical lengths]
-  home: M3/12-joining-unlike-things
+  home: M3/12-joining-unlike-things/04-the-face-between
   prerequisites: [rule-of-mixtures, shear-stress]
 - id: crack-bridging
   term:
     en: bridging of a crack
     vi: sự bắc cầu qua vết nứt
-  home: M3/12-joining-unlike-things
+  home: M3/12-joining-unlike-things/05-a-crack-that-loses-its-way
   prerequisites: [composite-material, fracture-toughness]
 - id: fatigue
   term:

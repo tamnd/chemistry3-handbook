@@ -1,0 +1,2 @@
+- Changed: P8, Chapter 12 was 64 pages long and is now two chapters: Chapter 12, "Guards, Films and Foams", and Chapter 13, "Creams and Gels", with the milestone of the volume at its end. Names of labels and figures stay, and the two home labs stand word for word as before.
+- Added: P8, Chapter 13, has an opening of its own, a part on a crowd of drops that stands, three new problems for the two chapters, and four figures.

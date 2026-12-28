@@ -1,0 +1,14 @@
+key: rajakumar2008
+type: article
+authors: [B. Rajakumar, Tomasz Gierczak, Jonathan E. Flad, A.R. Ravishankara, James B. Burkholder]
+title: "The CH3CO quantum yield in the 248 nm photolysis of acetone, methyl ethyl ketone, and biacetyl"
+journal: "Journal of Photochemistry and Photobiology A: Chemistry"
+year: 2008
+volume: "199"
+number: "2-3"
+pages: "336-344"
+doi: "10.1016/j.jphotochem.2008.06.015"
+open: false
+note: "Only the record of the paper was read. The value 0.535 is taken from the archive of link2025."
+uses:
+  P9/05: "The scale 0.535 for acetone in light of 248 nm."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure a3-06-limits-of-eight-metals from figs/A3/a3-06-limits-of-eight-metals.py, function limits; fig:flm-limits -->
-<metadata id="m3-figure">{"name": "a3-06-limits-of-eight-metals", "source": "figs/A3/a3-06-limits-of-eight-metals.py", "function": "limits", "labels": ["fig:flm-limits"], "sha256": "c5236b0ab36c4c6b0deaa2d90ccad3963fd1a49e6724c26d9df824414db7b6da", "kind": "graph", "alt": "Eight rows on a scale by powers of ten, in micrograms in a litre. The points for the limits go from 1.4 for manganese to 30 for calcium and magnesium. Guide values stand as short lines at 50 for manganese, 5,000 for zinc, 1,000 for copper and 300 for iron."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-limits-of-eight-metals", "source": "figs/A3/a3-06-limits-of-eight-metals.py", "function": "limits", "labels": ["fig:flm-limits"], "sha256": "4a1fc386df6130804964897b1e55740e8ff74bb25636cd203406ac9fc6257adc", "kind": "graph", "alt": "Eight rows on a scale by powers of ten, in micrograms in a litre. The points for the limits go from 1.4 for manganese to 30 for calcium and magnesium. Guide values stand as short lines at 50 for manganese, 5,000 for zinc, 1,000 for copper and 300 for iron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -159,23 +159,19 @@
 <use xlink:href="#glyph-0-1" x="215.848" y="195.916"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="274.861" y="195.916"/>
-<use xlink:href="#glyph-0-2" x="278.558" y="195.916"/>
+<use xlink:href="#glyph-0-0" x="275.524" y="195.916"/>
+<use xlink:href="#glyph-0-2" x="279.221" y="195.916"/>
+<use xlink:href="#glyph-0-1" x="280.97" y="195.916"/>
+<use xlink:href="#glyph-0-1" x="284.667" y="195.916"/>
+<use xlink:href="#glyph-0-1" x="288.365" y="195.916"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="281.627" y="195.916"/>
-<use xlink:href="#glyph-0-1" x="285.325" y="195.916"/>
-<use xlink:href="#glyph-0-1" x="289.022" y="195.916"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="342.806" y="195.916"/>
-<use xlink:href="#glyph-0-1" x="346.503" y="195.916"/>
-<use xlink:href="#glyph-0-2" x="350.201" y="195.916"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="353.27" y="195.916"/>
-<use xlink:href="#glyph-0-1" x="356.967" y="195.916"/>
-<use xlink:href="#glyph-0-1" x="360.664" y="195.916"/>
+<use xlink:href="#glyph-0-0" x="343.469" y="195.916"/>
+<use xlink:href="#glyph-0-1" x="347.166" y="195.916"/>
+<use xlink:href="#glyph-0-2" x="350.863" y="195.916"/>
+<use xlink:href="#glyph-0-1" x="352.613" y="195.916"/>
+<use xlink:href="#glyph-0-1" x="356.31" y="195.916"/>
+<use xlink:href="#glyph-0-1" x="360.007" y="195.916"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="26.31" y="41.172"/>

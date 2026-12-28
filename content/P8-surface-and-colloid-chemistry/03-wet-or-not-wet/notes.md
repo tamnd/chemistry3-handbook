@@ -41,7 +41,7 @@ Engineers of oil fields speak of the *wettability* of a rock. Biologists call th
 
 ## Where it goes on
 
-Chapter 4 looks at the layer one molecule thick that changes the prices. In Chapter 7 the height in a tube comes back as a pressure at which vapour turns to liquid, Chapter 8 follows the oil after it has left the plate, and in Chapter 12 a grain sits at an edge with its own angle. In E1, Chapter 6, there is the drop in the pan (@sec:pan-read-a-drop). Volume T12 has coats and paints, and A3, Chapter 8, has the plates on which substances walk at different speeds.
+Chapter 4 looks at the layer one molecule thick that changes the prices. In Chapter 7 the height in a tube comes back as a pressure at which vapour turns to liquid, Chapter 8 follows the oil after it has left the plate, and in Chapter 13 a grain sits at an edge with its own angle. In E1, Chapter 6, there is the drop in the pan (@sec:pan-read-a-drop). Volume T12 has coats and paints, and A3, Chapter 8, has the plates on which substances walk at different speeds.
 
 ## Talk about it
 

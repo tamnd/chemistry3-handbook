@@ -29,6 +29,9 @@ chbFigure("mirror-at-an-angle", (function () {
       (dash ? ' stroke-dasharray="5 4"' : "") + '/><path d="M' + t.f2(q[0]) + " " + t.f2(q[1]) + "L" + back(0.42) + "L" + back(-0.42) + 'Z" fill="' + colour + '"/>';
   }
   function clean(x) { return Math.abs(x) < 1e-12 ? 0 : x; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -46,7 +49,7 @@ chbFigure("mirror-at-an-angle", (function () {
       out.push(arrow([X, Y], tip(m.s, -m.c, 1), COLOUR[1], 3, false, t), arrow([X, Y], tip(m.c, m.s, 1), COLOUR[0], 3, false, t));
       out.push(word(tip(m.c, m.s, 1.17), "x\u2032", COLOUR[0]), word(tip(m.s, -m.c, 1.17), "y\u2032", COLOUR[1]));
       out.push(numbers(345, Y, [[m.c, m.s], [m.s, clean(-m.c)]], ["x", "y"], COLOUR, 56, 44, t));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());
