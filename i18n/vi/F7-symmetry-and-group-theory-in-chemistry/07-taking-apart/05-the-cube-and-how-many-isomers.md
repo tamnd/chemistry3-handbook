@@ -49,7 +49,7 @@ Bây giờ đến những quả bóng màu. Hình bát diện có hai đỉnh đ
 Với hai bóng đỏ thì bạn nhìn ra được. Hoặc chúng đứng đối diện nhau, hoặc chúng ở cạnh nhau. Dễ như thế là vì các con số còn nhỏ. Với hai bóng đỏ, hai bóng xanh dương và hai bóng xanh lá, có 90 hình vẽ, và không ai liếc qua mà thấy ngay các nhóm.
 
 ::: figure fig:apt-two-red {fig=f7-07-two-red-balls width=1 interactive=two-red-balls}
-Mười lăm hình vẽ của hai bóng đỏ. Ba hình trong số đó là một thứ, nhìn từ ba phía. Mười hai hình kia là thứ thứ hai.
+Mười lăm hình vẽ của hai bóng đỏ. Ba hình trong số đó là một thứ, nhìn từ ba phía. Mười hai hình kia là một thứ khác.
 :::
 
 Đây là điều bất ngờ: câu hỏi này là câu hỏi về hàng thứ nhất của cái bảng. Hãy cho mỗi hình vẽ một hướng riêng. Với mười lăm hình vẽ thì đó là một không gian có mười lăm hướng, và mỗi phép quay đổi chỗ chúng, giống như các phép quay của ammonia đổi chỗ ba nguyên tử của nó. Một hình mẫu đặt một con số lên mỗi hình vẽ. Những hình mẫu nào được mọi phép quay để yên?
@@ -124,7 +124,7 @@ Bốn kết quả là 3; 3; 6 và 10, đúng như ở F4 (@fig:rin-counts).
 
 Cách đếm bằng trung bình hay được gọi là *bổ đề Burnside*, theo tên William Burnside, người đã chứng minh nó trong một cuốn sách năm 1897. Ông ghi rằng người tìm ra nó là Georg Frobenius, trong một công trình năm 1887, còn Augustin-Louis Cauchy thì đã biết nó từ năm 1845. Vì thế, một bài viết năm 1979 có nhan đề "Một bổ đề không phải của Burnside" [@wikipediaburnsideslemma2026]. Frobenius chính là người đã tìm ra các đặc biểu. Chúng tôi chưa mở những cuốn sách cũ ấy.
 
-Còn trong hoá học? Alfred Werner đã dùng cách đếm như vậy để tìm ra một hình dạng mà không ai nhìn thấy được. Với sáu phối tử quanh một kim loại, có ba hình dạng được đặt ra: hình lục giác phẳng, hình lăng trụ và hình bát diện. Trong bài diễn văn Nobel, ông nói rằng với một phức chất có bốn phối tử loại này và hai phối tử loại kia, hình phẳng và hình lăng trụ đòi ba dạng, còn hình bát diện đòi hai. Nhóm của ông đã xem xét nhiều dãy hợp chất cobalt, và không bao giờ tìm thấy quá hai dạng [@nobel1913]. Bạn có thể kiểm tra các con số của ông ở @exr:apt-werner.
+Còn trong hoá học? Alfred Werner đã dùng cách đếm như vậy để tìm ra một hình dạng mà không ai nhìn thấy được. Với sáu phối tử quanh một kim loại, có ba hình dạng được đặt ra: hình lục giác phẳng, hình lăng trụ và hình bát diện. Trong bài diễn văn Nobel, ông nói rằng với một phức chất có bốn phối tử loại này và hai phối tử loại kia, hình phẳng và hình lăng trụ đòi hỏi ba dạng, còn hình bát diện chỉ đòi hỏi hai. Nhóm của ông đã xem xét nhiều dãy hợp chất cobalt, và không bao giờ tìm thấy quá hai dạng [@nobel1913]. Bạn có thể kiểm tra các con số của ông ở @exr:apt-werner.
 
 ::: misconception mis:apt-drawings (Có bao nhiêu hình vẽ thì có bấy nhiêu chất)
 **Ý nghĩ ấy:** "Tôi đặt được hai bóng đỏ lên sáu đỉnh theo mười lăm cách, vậy có mười lăm chất."

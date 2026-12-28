@@ -1,1 +1,0 @@
-- Fixed: B3 Chapters 2 and 12: the helix of 19 pairs melts at 57.4 °C in 0.05 mol/L of salt, and the text of Chapter 2 names the second open place of the gene at 86 °C.

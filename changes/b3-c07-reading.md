@@ -1,1 +1,0 @@
-- Fixed: B3 Chapter 7, the distance of the two magnesium ions in the entry 4R0D is 3.6 Å and not 3.7, and a wrong seam in the insulin gene changes 48 of the 110 amino acids.

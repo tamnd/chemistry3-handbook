@@ -17,7 +17,7 @@ One step and its way back. Say the three numbers first, and the name afterwards.
 - *Iodomethane* is attacked from behind: first order in both partners, the hand turns over, an entropy of −165 J/(mol K).
 - *Single electrons* are the third way: the hand is lost, and a trace of a catcher stops the wheel.
 - *The way back* needs the two partners side by side. A poor metal, a small metal, a hydrogen atom and a crowd help, as a rule.
-- *One slip in an exponent* can be found with the other numbers on the same page.
+- *A number that does not fit* can be found with the other numbers on the same page. Why it does not fit is a question for the people who wrote it.
 
 This chapter looked at one kind of step. How neighbours come to a metal and leave it in general is a subject of its own.
 

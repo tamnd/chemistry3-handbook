@@ -18,7 +18,7 @@ We tell this as history and as structure. There is no recipe here, and the solid
 
 ## Did the honeycomb wait? {#sec:pck-who-came-first}
 
-A mould is there before the cast. So one would think that the soap made a honeycomb first and the silica filled its gaps. Look at the map: the soap of MCM-41 is the one with 16 carbons, and in water it makes a honeycomb from 25 percent on, and none below 30 °C (@sec:pck-two-tails-map). *But the solid also forms in water with far less soap than that,* as the paper on its structure shows [@karczmarska2025]. There can have been no honeycomb waiting.
+A mould is there before the cast. So one would think that the soap made a honeycomb first and the silica filled its gaps. Look at the map: the soap of MCM-41 is the one with 16 carbons, and in water it makes a honeycomb from 25 percent on (@sec:pck-two-tails-map), and none below 30 °C (one of the three maps in @fig:pck-problem-whose-map shows it). *But the solid also forms in water with far less soap than that,* as the paper on its structure shows [@karczmarska2025]. There can have been no honeycomb waiting.
 
 So the wall is not a guest in a finished house. Silica in such water carries a minus, and the heads of this soap carry a plus. The minus of the silica sits down between the heads. That hides their push, $a$ gets smaller, balls become rods, and the rods with their coat of silica lie down together. *Soap and silica build each other.* That is how we read the two numbers. The map rules out the simple story, and it does not prove the second one. Which steps come one after the other in the first seconds has been debated for long.
 

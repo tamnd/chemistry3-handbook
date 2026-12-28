@@ -33,11 +33,11 @@ Hãy vẽ một mạch dài đi qua tấm thứ nhất bốn lần, băng qua đ
 ## Mỗi bài hai ý {#sec:hrd-two-ideas}
 
 ::: exercise exr:hrd-unknown-curve {level=2 kind=data}
-@fig:hrd-problem-unknown-curve là đường cong dòng nhiệt của một polyester bịa ra. Một gam tinh thể thuần của nó cần 100 J để nóng chảy. Hãy đọc cả hai nhiệt độ. Lúc đầu trong mẫu có bao nhiêu tinh thể, và ngay trước khi nóng chảy thì bao nhiêu? Mẫu có cứng trong căn phòng không? Một mẩu thứ hai được giữ ở 105 °C trong một giờ rồi làm nguội trở lại. Đường cong của nó sẽ trông thế nào?
+@fig:hrd-problem-unknown-curve là đường cong dòng nhiệt của một polyester do chúng tôi đặt ra. Một gam tinh thể thuần của nó cần 100 J để nóng chảy. Hãy đọc cả hai nhiệt độ. Lúc đầu trong mẫu có bao nhiêu tinh thể, và ngay trước khi nóng chảy thì bao nhiêu? Mẫu có cứng trong căn phòng không? Một mẩu thứ hai được giữ ở 105 °C trong một giờ rồi làm nguội trở lại. Đường cong của nó sẽ trông thế nào?
 :::
 
 ::: figure fig:hrd-problem-unknown-curve {fig=m1-13-problem-unknown-curve width=1}
-Đường cong dòng nhiệt của một chất dẻo chưa biết. Nhiệt đi vào mẫu thì hướng lên trên. Các con số ở các đỉnh là diện tích của chúng. Giá trị bịa ra.
+Đường cong dòng nhiệt của một chất dẻo chưa biết. Nhiệt đi vào mẫu thì hướng lên trên. Các con số ở các đỉnh là diện tích của chúng. Các giá trị do chúng tôi đặt ra.
 :::
 
 ::: exercise exr:hrd-two-bottles {level=2 kind=data}
@@ -45,7 +45,7 @@ Hai mẩu PET không màu được cân trong không khí và trong nước (@fi
 :::
 
 ::: figure fig:hrd-problem-two-bottles {fig=m1-13-problem-two-bottles width=0.95}
-Số chỉ của cái cân với hai mẩu A và B. Trong nước, một mẩu có vẻ nhẹ đi đúng bằng khối lượng phần nước mà nó đẩy ra. Số đọc bịa ra.
+Số chỉ của cái cân với hai mẩu A và B. Trong nước, một mẩu có vẻ nhẹ đi đúng bằng khối lượng phần nước mà nó đẩy ra. Các số đọc do chúng tôi đặt ra.
 :::
 
 ::: exercise exr:hrd-raincoat {level=2 kind=context}

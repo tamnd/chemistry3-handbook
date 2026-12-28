@@ -54,6 +54,6 @@ The substances of this chapter are formulas and drawings. You need none of them,
 
 - *No photographs.* All pictures of this chapter are drawn. The colours in @fig:oxa-opening are ours, and no sample was measured for them.
 - *The crystal* of Vaska's complex is entry 4123289 of the Crystallography Open Database [@cod4123289], whose data are in the public domain, as the file says. The paper is by E. P. K. Olsen, T. Singh, P. Harris, P. G. Andersson and R. Madsen, Journal of the American Chemical Society 137, 2015, 834.
-- *The other shapes* are drawn with typical distances. They are models and no measured structures. That is true also of the way in @fig:oxa-comes-in.
+- *The other shapes* are drawn with typical distances. They are models and no measured structures. That is true also of the ways in @fig:oxa-comes-in and @fig:oxa-behind.
 - *The numbers* on rates, barriers and bands are in the data folder `rhodium-rates`, each with its source, and with a program that computes what follows from them. The six points in @fig:oxa-line were read by eye from a picture.
-- *The fault* that the lab is about stands on the page as we read it on 28 December 2026. We have marked it and not corrected it, and we have not asked the authors.
+- *The number* that the lab is about stands on the poster as we read it on 28 December 2026. We print it unchanged. That it is a slip in printing is our reading, and the authors have not confirmed it. We have not asked them.
