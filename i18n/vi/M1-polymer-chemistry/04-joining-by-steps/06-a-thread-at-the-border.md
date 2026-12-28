@@ -1,7 +1,7 @@
 ---
 title: Một sợi ở ranh giới
 source: content/M1-polymer-chemistry/04-joining-by-steps/06-a-thread-at-the-border.md
-source_hash: a52a5502
+source_hash: 123dfef6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 - **Mối nguy hiểm:** một acid chloride (clorua axit) trong một dung môi. Nó ăn mòn, và với nước nó tạo thành một acid. Dung môi có thể bắt lửa hoặc gây hại.
 - **Mối nguy hiểm:** chính sợi ấy. Nó mang theo cả hai chất lỏng.
 - **Đeo:** kính bảo hộ cho mọi người trong phòng, còn người làm ở tủ hút thì đeo thêm loại găng mà phòng thí nghiệm quy định, và mặc áo choàng.
-- **Dính vào mắt hoặc vào da:** theo quy định của phòng thí nghiệm, và mọi người biết các quy định ấy trước khi bắt đầu. Rửa ngay bằng thật nhiều nước, và gọi trợ giúp y tế.
+- **Dính vào mắt hoặc vào da:** theo quy định của phòng thí nghiệm, và mọi người biết các quy định ấy trước khi bắt đầu. Rửa ngay bằng thật nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026]. Sau đó đi khám bác sĩ. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Chất thải:** phòng thí nghiệm thu lại các chất lỏng và sợi. Không ai mang một mẩu nào về nhà.
 
 :::
