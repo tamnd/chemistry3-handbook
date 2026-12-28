@@ -462,7 +462,7 @@
   term:
     en: 18-electron rule
     vi: quy tắc 18 electron
-  home: I3/02-counting-to-18
+  home: I3/02-counting-to-18/05-nine-clouds-and-their-exceptions
   prerequisites: [ligand, electron-configuration]
 - id: sandwich-complex
   term:
@@ -478,7 +478,7 @@
     vi: số electron của phức
   forms:
     en: [electron counts]
-  home: I3/02-counting-to-18
+  home: I3/02-counting-to-18/02-count-with-neutral-pieces
   prerequisites: [ligand, electron-configuration]
 - id: vacant-site
   term:
@@ -486,7 +486,7 @@
     vi: vị trí trống
   forms:
     en: [empty places]
-  home: I3/02-counting-to-18
+  home: I3/02-counting-to-18/05-nine-clouds-and-their-exceptions
   prerequisites: [coordination-number, electron-count]
 - id: metal-carbonyl
   term:

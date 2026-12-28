@@ -9,12 +9,12 @@ The number 18 is older than most of the molecules in this chapter. Gilbert Newto
 
 Think of the date. In 1921 nobody spoke of orbitals. The nine clouds of our last section came years later, and they explained a rule that had been found by counting.
 
-Lawrence Dahl and his students measured many of the clusters of Section 4 with X-rays. Two of their titles say in one line what had happened: "... and their identities with previously reported ..." [@coreydahl1961; @coreydahlbeck1963]. The old solids were the right ones. The formulas had been wrong.
+E. R. Corey, L. F. Dahl and W. Beck measured two of the clusters of Section 4 at the beginning of the 1960s. The titles of their papers say in one line what had happened: "... and their identities with previously reported ..." [@coreydahl1961; @coreydahlbeck1963]. The old solids were the right ones. The formulas had been wrong.
 :::
 
 ## Where it is used today
 
-Whoever draws a wheel of a catalyst counts each station. If one of them has 20 electrons with carbon monoxide round it, there is an error in the drawing, or a discovery. Data bases of crystals can be searched for formulas with an odd count, to find errors in a structure. And the rule is a good question to ask in the first minute with a new formula: it takes no computer.
+Whoever draws a wheel of a catalyst counts each station. If one of them has 20 electrons with carbon monoxide round it, there is an error in the drawing, or a discovery. And the rule is a good question to ask in the first minute with a new formula: it takes no computer.
 
 What it cannot do, you have seen. It does not know who is a neighbour of whom. It does not know the energy. People who compute the levels of these molecules use the count as a check and not as a result.
 
