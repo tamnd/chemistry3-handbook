@@ -109,12 +109,12 @@ Total: 15 volumes, 9,666 pages.
 | 8 | P10 Nuclear and Radiochemistry | 400 | 10 | P4, A1 |
 | 9 | B4 Chemical Biology | 440 | 10 | B3, O2 |
 | 10 | E4 Geochemistry | 420 | 10 | I1, P3 |
-| 11 | P9 Photochemistry | 654 | 9 | P4, P5 |
+| 11 | P9 Photochemistry | 645 | 9 | P4, P5 |
 | 12 | B5 Medicinal Chemistry | 460 | 8 | B2, O3 |
 | 13 | T5 Catalysis | 420 | 8 | I2, O3 |
 | 14 | O5 Heterocyclic Chemistry | 420 | 6 | O3 |
 
-Total: 14 volumes, 7,583 pages.
+Total: 14 volumes, 7,574 pages.
 
 ### Phase 7: graduate
 

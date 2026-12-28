@@ -10,6 +10,7 @@ accessed: 2026-12-28
 open: true
 note: "CC BY 4.0. The archive was opened: the sheets of the measurements at eleven colours and the table of scales. It belongs to the paper Constraining the Acetone Photolysis Quantum Yield: Current Insights and Atmospheric Chemistry Implications, 10.1029/2024jd042216, Journal of Geophysical Research: Atmospheres 130 (2), 2025, which was read as an abstract only."
 uses:
+  P9/99: "Numbers in the tables at the end."
   P9/05: "The measured yields of acetone against helium at eleven colours, relative to 248 nm, and the scales 0.37, 0.45, 0.5, 0.535 and 0.58."
   P9/06: "The thirteen points at 302 nm, those at five other colours, and the helium that takes one half."
   P9/10: "The yields of whole acetyl radicals at eleven colours without gas, and the points with helium at 302 and 325 nm."

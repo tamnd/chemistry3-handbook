@@ -12,5 +12,6 @@ url: "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=904114"
 open: true
 note: "Read in the copy of the National Institute of Standards and Technology."
 uses:
+  P9/99: "Numbers in the tables at the end."
   P9/05: "The value 1.25 of 1956 at 254 nm and how it was used, the new values at 240, 253.0, 253.7 and 255.3 nm, the light that a cell throws back, and the iodide counter whose yield falls."
   P9/14: "The old value 1.25 and the new value 1.39 near 254 nm, in the milestone."
