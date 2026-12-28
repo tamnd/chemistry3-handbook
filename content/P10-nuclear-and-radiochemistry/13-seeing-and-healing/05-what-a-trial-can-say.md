@@ -45,7 +45,7 @@ The authors also give the rate of deaths in one group over that in the other, a 
 ::: example ex:pet-range-of-a-ratio (A number and its range)
 The summary says "0.62, with a 95 percent interval from 0.52 to 0.74". Could the treatment have done nothing, and chance have made the difference?
 
-*If it did nothing*, the ratio would be 1. Chance alone moves it a little up or down. The interval holds the values that fit the data well.
+*If it did nothing*, the ratio would be 1. Chance by itself moves it a little up or down. The interval holds the values that fit the data well.
 
 *Is 1 in it?* No. It ends at 0.74, and 1 lies far outside. So chance is a poor explanation.
 
