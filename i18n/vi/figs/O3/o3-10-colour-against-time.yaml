@@ -1,0 +1,8 @@
+"model": "mô hình"
+"time in s": "thời gian, s"
+"colour that is left, in percent": "phần màu còn lại, phần trăm"
+"half after 0.13 s": "một nửa sau 0.13 s"
+"a quarter after 0.26 s": "một phần tư sau 0.26 s"
+"one run": "một lần chạy"
+"$k_\\mathrm{obs} = 5.3\\ \\mathrm{s^{-1}}$": "$k_\\mathrm{obs} = 5.3\\ \\mathrm{s^{-1}}$"
+"A curve that falls from 100 percent of the colour to nearly nothing in one second, with small noise. Steps mark 50 percent after 0.13 s, 25 percent after 0.26 s and 12.5 percent after 0.39 s.": "Một đường cong giảm từ 100 phần trăm màu xuống gần như không còn gì trong một giây, có chút nhiễu nhỏ. Các bậc đánh dấu 50 phần trăm sau 0,13 s, 25 phần trăm sau 0,26 s và 12,5 phần trăm sau 0,39 s."

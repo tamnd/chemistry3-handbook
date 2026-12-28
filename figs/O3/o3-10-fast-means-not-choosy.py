@@ -17,7 +17,7 @@ def times(e):
 
 
 @figure("o3-10-fast-means-not-choosy", size=(FULL, H), kind="graph",
-        alt="A curve that starts near 190 for the calmest cation, falls slowly to 64 at E = 0, and then falls fast: 22 at 3.63, 4.0 at 5.47 and nearly 1 at 8.")
+        alt="A curve that starts near 190 for the calmest cation, falls slowly to 63 at E = 0, and then falls fast: 22 at 3.63, 4.0 at 5.47 and nearly 1 at 8.")
 def choosy(c):
     page(c, FULL, H)
     f = plot(c, (1.4, 1.25, 12.4, 6.2), (-10, 10), (0, 2.5), range(-10, 11, 2), (0, 1, 2), y="4-methylphenoxide against chloride: how many times as fast", ylabels=("1", "10", "100"))

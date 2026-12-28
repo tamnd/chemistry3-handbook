@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure o3-10-fast-means-not-choosy from figs/O3/o3-10-fast-means-not-choosy.py, function choosy; fig:may-choosy -->
-<metadata id="m3-figure">{"name": "o3-10-fast-means-not-choosy", "source": "figs/O3/o3-10-fast-means-not-choosy.py", "function": "choosy", "labels": ["fig:may-choosy"], "sha256": "f8fca49a5543930df36fbf5fcbd6d1c4c39863500f044b83530fddb89a7810c1", "kind": "graph", "alt": "A curve that starts near 190 for the calmest cation, falls slowly to 64 at E = 0, and then falls fast: 22 at 3.63, 4.0 at 5.47 and nearly 1 at 8."}</metadata>
+<metadata id="m3-figure">{"name": "o3-10-fast-means-not-choosy", "source": "figs/O3/o3-10-fast-means-not-choosy.py", "function": "choosy", "labels": ["fig:may-choosy"], "sha256": "cdde1da0a95636d27faffb6839fbacc3acdfde8aca4cb1ce63457eced4616558", "kind": "graph", "alt": "A curve that starts near 190 for the calmest cation, falls slowly to 63 at E = 0, and then falls fast: 22 at 3.63, 4.0 at 5.47 and nearly 1 at 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
