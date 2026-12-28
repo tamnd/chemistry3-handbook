@@ -1,0 +1,40 @@
+# E3, chapter 7. One radical goes round the wheel, one step at a time. The still picture is figs/E3/e3-07-wheel-of-the-chain.py.
+inputs:
+  - key: step
+    label: {en: "Steps so far", vi: "Số bước đã qua"}
+    min: 0
+    max: 12
+    step: 1
+    start: 1
+readout:
+  - key: oxygen
+    label: {en: "Molecules of oxygen used", vi: "Số phân tử oxygen đã dùng"}
+    digits: 0
+  - key: chains
+    label: {en: "Oil chains that gave a hydrogen atom", vi: "Số mạch dầu đã cho một nguyên tử hydrogen"}
+    digits: 0
+  - key: products
+    label: {en: "Hydroperoxides made", vi: "Số hydroperoxide đã tạo ra"}
+    digits: 0
+  - key: radicals
+    label: {en: "Radicals in the wheel", vi: "Số gốc tự do trong bánh xe"}
+    digits: 0
+say:
+  carbon:
+    en: "The radical is R•. Oxygen joins it at once."
+    vi: "Gốc tự do là R•. Oxygen gắn vào nó ngay lập tức."
+  peroxyl:
+    en: "The radical is ROO•. It must pull a hydrogen atom from the next chain, and this is the slow step."
+    vi: "Gốc tự do là ROO•. Nó phải lấy một nguyên tử hydrogen của mạch kế tiếp, và đây là bước chậm."
+# Counted by hand: the odd steps take up oxygen, the even steps take a hydrogen atom and give a hydroperoxide.
+checks:
+  - in: {step: 0}
+    out: {oxygen: 0, chains: 0, products: 0, radicals: 1, say: carbon}
+  - in: {step: 1}
+    out: {oxygen: 1, chains: 0, products: 0, radicals: 1, say: peroxyl}
+  - in: {step: 2}
+    out: {oxygen: 1, chains: 1, products: 1, radicals: 1, say: carbon}
+  - in: {step: 11}
+    out: {oxygen: 6, chains: 5, products: 5, radicals: 1, say: peroxyl}
+  - in: {step: 12}
+    out: {oxygen: 6, chains: 6, products: 6, radicals: 1, say: carbon}
