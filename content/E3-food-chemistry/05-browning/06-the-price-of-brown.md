@@ -34,7 +34,7 @@ Acrylamide from the flour of five varieties, grown at Doncaster and stored for t
 *What it means.* A factor of 14 lies between two potatoes from the same field, in the same oven. A cook cannot see it. Two varieties taken by chance differ much less: half of all pairs in the table differ by less than a factor of 1.8.
 :::
 
-What makes the difference? Mostly the sugar. A potato in the cold turns some of its starch into sugar, and this can happen within days: at 4 °C glucose and fructose rose from the fifth day on, and at 20 °C they stayed low [@cui2025]. The sweet potato from the cold cellar browns fast in the pan, and it makes more acrylamide.
+What makes the difference? Mostly the sugar. A potato in the cold turns some of its starch into sugar, and this can happen within days: at 4 °C glucose and fructose rose from the fifth day on, and at 20 °C they stayed low [@cui2025]. So a potato from a cold cellar has more sugar, browns fast in the pan and makes more acrylamide.
 
 ::: figure fig:mad-cold-store {fig=e3-05-cold-store-makes-sugar width=1}
 A potato in two stores. In the cold it breaks down starch, and glucose and fructose pile up. In the pan the one from the cold gets darker, and more acrylamide forms. Drawn as an idea.
