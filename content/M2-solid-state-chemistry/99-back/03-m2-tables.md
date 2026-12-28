@@ -2,7 +2,7 @@
 title: Tables
 ---
 
-Seven tables that several chapters share. The numbers are those of the chapters, and each table says where it comes from. A cell from a record has as many digits as the record prints. That is not always how well it is known.
+Eight tables that several chapters share. The numbers are those of the chapters, and each table says where it comes from. A cell from a record has as many digits as the record prints. That is not always how well it is known.
 
 ## A. Cells {#sec:m2-table-cells}
 
@@ -133,3 +133,25 @@ Above its Curie temperature a spinel no longer pulls like a magnet. These four n
 | silica | quartz | tridymite | 870 | a break, and it waits very long |
 
 The sources and the exact words are in @sec:flp-two-solids and in the sections of Chapter 14 on each solid. The numbers for one solid can differ by some tens of degrees from book to book, because impure samples and slow changes shift them.
+
+## H. Ions that walk {#sec:m2-table-walk}
+
+The hill is the energy that an ion needs for one hop. The number of hops is computed for 300 K, with $10^{13}$ tries in a second (@eq:hop-rate).
+
+| Solid | Who walks | Hill, eV | Hops in 1 s | From |
+| :------------------- | :------------------ | --------: | -----------: | :------------------------ |
+| salt | an empty sodium place | 0.80 | 0.36 | [@dreyfus1962] |
+| zirconia, between two Zr | an empty oxide place | 0.71 | 12 | computed [@good2011] |
+| beta-alumina | $\ce{Na+}$ | 0.16 | 2 × 10¹⁰ | [@fielder1974] |
+| a rubidium silver iodide | $\ce{Ag+}$ | 0.11 | 1.4 × 10¹¹ | [@arzigian1980] |
+
+| Solid or liquid | At | Conductivity, S/m |
+| :------------------------------ | :------------- | ------------------: |
+| salt with few foreign ions, computed | 1000 K | 0.016 |
+| zirconia with yttrium, computed | 1000 K | 0.5 |
+| beta-alumina, along its layers | 25 °C | 2 |
+| sea water | in a room | 5 |
+| silver iodide, hot form | 420 K | 100 |
+| silver, the metal | 20 °C | 6.3 × 10⁷ |
+
+A hill and a conductivity are two things. In salt few places are empty, and so it conducts badly even when each empty place hops often. The sources of the second table are at @fig:hop-ruler.

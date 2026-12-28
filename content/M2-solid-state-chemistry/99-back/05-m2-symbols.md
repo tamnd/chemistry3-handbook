@@ -70,6 +70,9 @@ The chapters share one alphabet. The list has the jobs in the text of the chapte
 | $\alpha$, $\beta$, $\gamma$ | the angles of a cell | Chapters 1, 2, 14 |
 | $\alpha$, $\beta$ | the energy of one orbital, and the link between two | Chapters 7 and 8 |
 | $\beta$ | the width of a line | Chapter 5 |
+| $D$ | the diffusion coefficient | Chapters 11 and 12 |
+| $E$ | an energy, often with a small letter that says which | Chapters 6 to 12 |
+| | an electric field, or the voltage of a sensor | Chapter 11 |
 | $h$ | the first Miller index | Chapters 1, 5, 6 |
 | | the number of moves that hold a point fast | Chapter 2 |
 | | the height of one layer over the next | Chapter 3 |
@@ -80,16 +83,18 @@ The chapters share one alphabet. The list has the jobs in the text of the chapte
 | $n$ | the Born exponent | Chapter 6 |
 | | the order of an axis | Chapter 2 |
 | | electrons in a volume; $p$ is the same for electron holes | Chapter 8 |
+| | ions that walk, in a volume | Chapter 11 |
 | | moves that a cold form keeps | Chapter 14 |
 | $N$ | atoms in a chain | Chapter 7 |
 | | places for one kind of ion | Chapter 9 |
+| | hops of a walk | Chapter 11 |
 | | moves of a cell or of a hot form | Chapters 2 and 14 |
 | | the sum $h^2 + k^2 + l^2$ | Chapter 5 |
 | $P$ | the pressure; with a small $p$, that of one gas in Chapter 10 | Chapters 6 and 10 |
 | | the electric moment of one cubic metre | Chapter 13 |
 | $R$ | the gas constant, always beside a temperature | Chapters 9 to 14 |
 | $r$ | the radius of a ball; with a sign, of an ion | Chapters 3, 4, 6, 13 |
-| $t$ | the time | Chapter 12 |
+| $t$ | the time | Chapters 11 and 12 |
 | $t_\mathrm{G}$ | the tolerance factor | Chapter 13 |
 | $u$ | the place of the oxygen in a spinel | Chapter 13 |
 | $V$ | the volume of a cell or of a mole | everywhere |
