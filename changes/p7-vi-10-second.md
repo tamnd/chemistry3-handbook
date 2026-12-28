@@ -1,0 +1,1 @@
+- Fixed: P7 in Vietnamese, Chapter 10, The Curve With Two Peaks: two unclear sentences are clear, the moving figure of the unfolded curve uses the words of the text for the two halves of the scan, and a label no longer touches a number in the picture of the five points.
