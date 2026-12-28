@@ -17,11 +17,11 @@ Two packed layers from above, and the two rooms between them. The balls are draw
 Join the middles of the four balls. You get a body with four faces, a tetrahedron. Join the middles of the six. You get a body with eight faces, an octahedron. The holes take their names from these bodies.
 
 ::: definition def:hol-tetrahedral (Tetrahedral hole) {lean="none: a definition, with nothing to prove"}
-A [[tetrahedral-hole]] of a close packing is the room between four balls that all touch each other. Its middle is equally far from the four middles, which are the corners of a **tetrahedron**.
+A [[tetrahedral-hole]] of a close packing is the room between four balls that all touch each other. Its middle is equally far from the four middles, which are the corners of a *tetrahedron*.
 :::
 
 ::: definition def:hol-octahedral (Octahedral hole) {lean="none: a definition, with nothing to prove"}
-An [[octahedral-hole]] of a close packing is the room between six balls, three of one layer and three of the next. Its middle is equally far from the six middles, which are the corners of an **octahedron**.
+An [[octahedral-hole]] of a close packing is the room between six balls, three of one layer and three of the next. Its middle is equally far from the six middles, which are the corners of an *octahedron*.
 :::
 
 Be careful with the names. A **tetrahedral hole** has four walls of balls, and an **octahedral hole** has only six, not eight. The eight are the faces. Because the names are long, we also say *small hole* and *large hole*. In all figures of this chapter the small one is orange and the large one is green.

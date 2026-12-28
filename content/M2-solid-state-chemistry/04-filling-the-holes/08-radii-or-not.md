@@ -75,7 +75,7 @@ Cover this part until your drawing stands. A script of ours made the same table.
 | NaCl | 283 | −0.4 | | | |
 
 ::: figure fig:hol-lab-line-of-radii {fig=m2-04-lab-line-of-radii width=1}
-Fifteen distances against the sums of the radii. Ten lie on the line within 3 percent. Five lie clearly below it.
+Fifteen distances against the sums of the radii. Ten lie on the line within 3 percent. Five lie below it, by 3.4 to 12 percent.
 :::
 
 *Step 4.* The five are ZnS, CdS, AgBr, AgI and CdI₂. The metals are zinc, cadmium and silver. All five distances are too *short*, and none is too long.

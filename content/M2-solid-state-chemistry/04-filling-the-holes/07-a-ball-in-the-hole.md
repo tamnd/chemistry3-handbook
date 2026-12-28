@@ -19,7 +19,7 @@ One hour is enough. An adult is there the whole time. You need modelling clay fr
 ::: safety
 
 - **Small balls are a danger for small children.** A ball of clay of this size can stop the breath of a child. So no child under six years and no animal is in the room. Count the small balls before you begin and at the end. There are five of them.
-- **If somebody chokes** and cannot breathe, call the emergency number of your country at once. If a child has swallowed clay, call the poison centre [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______
+- If somebody chokes and cannot breathe, call the emergency number of your country at once. If a child has swallowed clay, call the poison centre [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______
 - **Wheat.** Some modelling clay is made of flour. A person with an allergy to wheat does not touch it. Read the pack. If it does not say what is inside, that person does not take part.
 - **Nobody tastes.** Clay is not food, and there is no eating at this table.
 - **The scale** runs on its battery and never on a cable. Some pocket scales have a button battery. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.

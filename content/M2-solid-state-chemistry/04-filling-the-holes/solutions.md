@@ -158,6 +158,10 @@ title: Solutions
 
 ## A longer way
 
+::: hint exr:hol-how-full-is-salt
+The cell has four ions of each kind. Two chloride ions are nearest along the diagonal of a face.
+:::
+
 ::: solution exr:hol-how-full-is-salt
 *(a)* Chloride: $4\cdot\frac43\pi\cdot181^3/564.0^3 = 0.554$. Sodium: 0.099.
 
@@ -166,6 +170,10 @@ title: Solutions
 *(c)* $564.0/\sqrt2-2\cdot181 = 36.8$ pm.
 
 *(d)* A chloride ion wants to touch sodium and to stay away from other chloride ions. A looser stack gives it both, and a full one would not.
+:::
+
+::: hint exr:hol-three-distances
+Write the three distances of each type as parts of the edge first. The ratio does not depend on the edge.
 :::
 
 ::: solution exr:hol-three-distances
@@ -185,6 +193,10 @@ title: Solutions
 *(d)* It is fluorite, MX₂. The small distance is now between two X. In number 2 it is between two M. So the ratios tell which partner makes the stack.
 :::
 
+::: hint exr:hol-who-goes-between
+For *(a)* use @eq:hol-large. For *(c)* count the charges of one MS₂ before and after.
+:::
+
 ::: solution exr:hol-who-goes-between
 *(a)* $0.414\cdot184 = 76$ pm.
 
@@ -195,6 +207,10 @@ title: Solutions
 *(d)* Lithium, because the crystal changes its size least. A good first measurement is the thickness of a layer before and after, from the X-ray pattern. If it changes much, the crystal may crack in the long run. Other answers are possible, for example the time that a guest needs to go in.
 :::
 
+::: hint exr:hol-fullest
+Count the holes for one ball (@der:hol-two-and-one). A volume goes with the third power of the radius.
+:::
+
 ::: solution exr:hol-fullest
 *(a)* A guess is a guess.
 
@@ -203,6 +219,10 @@ title: Solutions
 *(c)* And two with 0.01135: $0.7405\cdot(1+0.0711+0.0227) = 0.810$.
 
 *(d)* The share goes on growing, each step by less. In principle it can come as near to 1 as you like, because each gap has room for a smaller ball. Atoms cannot do this, since there are no atoms as small as you like. The holes of a crystal end after one or two steps.
+:::
+
+::: hint exr:hol-two-of-three
+For *(b)* imagine 100 metal ions and let both rules guess.
 :::
 
 ::: solution exr:hol-two-of-three

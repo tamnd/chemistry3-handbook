@@ -62,7 +62,7 @@ Now exchange the parts. Let the *positive* ion make the stack. Calcium sits on t
 The same places with the parts exchanged. In fluorite the positive ions make the stack, in lithium oxide the negative ones. Some books call the right one the antifluorite type.
 :::
 
-Is calcium really "a packed ball" in fluorite? No. Calcium ions are not large, and they do not touch each other. They lie 386 pm apart. What stays is the *pattern* of the stack. This is true for nearly all structures of this chapter, and it is worth a line of its own:
+Is calcium "a packed ball" in fluorite? No. Calcium ions are not large, and they do not touch each other. They lie 386 pm apart. What stays is the *pattern* of the stack. This is true for nearly all structures of this chapter, and it is worth a line of its own:
 
 > **Stack means pattern.** "Fluorite is a cubic stack of calcium" says where the ions are. It does not say that they touch.
 
@@ -116,7 +116,7 @@ Why no close packing? Left: the cell. Middle: a caesium ion over a large hole of
 
 Caesium ions are nearly as large as chloride ions. A large hole is much too small for them (@fig:hol-caesium-is-too-big). If you push the six neighbours apart until the guest fits, the stack has become so loose that another pattern is better, one with more neighbours for everyone.
 
-So the table is not a law of nature. It is a good way to sort. It works well as long as one kind of ion is clearly larger than the other.
+So the table is not a law of nature. It is a good way to sort. It works well as long as one kind of ion is much larger than the other.
 
 ::: figure fig:hol-check-name-the-type {fig=m2-04-check-name-the-type width=1}
 For the check: four stacks from the side.
