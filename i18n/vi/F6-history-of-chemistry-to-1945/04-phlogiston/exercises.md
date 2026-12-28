@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-history-of-chemistry-to-1945/04-phlogiston/exercises.md
-source_hash: 2f9751aa
+source_hash: 25dd4e22
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
