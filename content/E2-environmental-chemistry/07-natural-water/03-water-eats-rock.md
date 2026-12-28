@@ -97,7 +97,7 @@ How many grams of ions does each river take from a square metre of its land in a
 A guess first. The Mississippi has eight times as much in a litre. Does it take eight times as much from its land?
 
 The sum. A year has $3.156\times 10^{7}$ s. The water that leaves a square metre in a year is
-$$ \frac{16{,}790 \times 3.156\times 10^{7}}{2.98\times 10^{12}} = 0.178\ \mathrm{m} \quad\text{and}\quad \frac{188{,}000 \times 3.156\times 10^{7}}{4.7\times 10^{12}} = 1.26\ \mathrm{m}. $$
+$$ \frac{16{,}790 \times \qty{3.156e7}{}}{\qty{2.98e12}{}} = \qty{0.178}{}\ \mathrm{m} \quad\text{and}\quad \frac{188{,}000 \times \qty{3.156e7}{}}{\qty{4.7e12}{}} = \qty{1.26}{}\ \mathrm{m}. $$
 A cubic metre holds 262 g or 31.4 g. So the Mississippi takes $0.178 \times 262 = 47$ g from a square metre, and the Amazon $1.26 \times 31.4 = 40$ g.
 
 *What this means:* the two lands give nearly the same. The Amazon is thin because seven times as much water carries it. For the Amazon we have a single sample, so do not lean on the difference between 40 and 47.
