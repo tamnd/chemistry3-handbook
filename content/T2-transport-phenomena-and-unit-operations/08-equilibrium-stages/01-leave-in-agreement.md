@@ -39,7 +39,7 @@ Two questions are enough for any stage, and they are different in kind.
 A feed of 100 mol has 50 mol of A. In a stage 50 mol of it become vapour and 50 mol stay liquid. What is in the two?
 
 The balance of A is $50 = 50x + 50y$, so $x + y = 1$. For this pair the curve is $y = 2.5x/(1 + 1.5x)$, as you will see in the next section. Put it in and multiply by $1 + 1.5x$:
-$$ 1.5x^2 + 2x - 1 = 0, \qquad x = \frac{-2 + \sqrt{4 + 6}}{3} = 0.387, \qquad y = 0.613 . $$
+$$ \qty{1.5}{}x^2 + 2x - 1 = 0, \qquad x = \frac{-2 + \sqrt{4 + 6}}{3} = \qty{0.387}{}, \qquad y = \qty{0.613}{} . $$
 
 *Look back.* The vapour has 30.6 mol of A and the liquid 19.4 mol, together 50. The ratio of A to B is 1.58 in the vapour and 0.632 in the liquid. The first is 2.5 times the second, as it should be. One stage has turned 50 percent into 61 percent. That is not much.
 :::

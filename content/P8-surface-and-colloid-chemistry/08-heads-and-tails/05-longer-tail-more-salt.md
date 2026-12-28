@@ -14,12 +14,12 @@ The five round points in @fig:mcl-half-for-each-link are sulfates with 8, 10, 12
 
 ::: law law:mcl-chain (The line of the tails) {evidence=lab:mcl-one-link-more lean="none: a law of nature, found in measurements"}
 In a family of surfactants with one head and straight tails, the logarithm of the cmc falls along a straight line when the tail grows:
-$$ \log_{10}\frac{c_\mathrm{cmc}}{\qty{1}{mol/L}} = A - B\,n_\mathrm C . $$ {#eq:mcl-chain}
-$n_\mathrm C$ is the number of carbons in the tail. $A$ belongs to the head, and $B$ tells what one more carbon does. The line holds for tails from about 8 to 16 carbons.
+$$ \log_{10}\frac{c_\mathrm{cmc}}{\qty{1}{mol/L}} = L_0 - B\,n_\mathrm C . $$ {#eq:mcl-chain}
+$n_\mathrm C$ is the number of carbons in the tail. $L_0$ belongs to the head: it is the logarithm for a tail of no carbon, which exists on paper only. $B$ tells what one more carbon does. The line holds for tails from about 8 to 16 carbons.
 :::
 
 ::: example ex:mcl-chain (From five points to a guess)
-*The question.* For the sulfates at 40 °C the best line has $A = 1.54$ and $B = 0.301$. What does one more carbon do? What cmc do you expect for a tail of 13?
+*The question.* For the sulfates at 40 °C the best line has $L_0 = 1.54$ and $B = 0.301$. What does one more carbon do? What cmc do you expect for a tail of 13?
 
 *One carbon.* $10^{-0.301} = 0.500$. Each carbon halves the cmc. That is easy to keep in mind, and it is the reason for the factor of four for two carbons.
 

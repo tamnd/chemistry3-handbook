@@ -99,7 +99,7 @@ Một bản báo cáo dùng được nói sáu điều: đã tìm chất gì, gi
 
 1. Mẫu nào nhận một con số, mẫu nào nhận chữ "tìm thấy", và mẫu nào nhận chữ "dưới"?
 2. Với mẫu P, hãy viết câu đầy đủ.
-3. Một phương pháp có giới hạn phát hiện 0,3 µg/L. Trong một mẫu có đúng 0,3 µg/L. Phương pháp sẽ bỏ sót nó bao nhiêu lần?
+3. Một phương pháp có giới hạn phát hiện 0,3 µg/L. Trong một mẫu có đúng 0,3 µg/L. Phương pháp sẽ bỏ sót nó thường đến mức nào?
 4. Một thiết bị mới cho tín hiệu gấp đôi với mọi thứ, kể cả với mẫu trắng. Giới hạn phát hiện thay đổi thế nào?
 :::
 

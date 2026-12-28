@@ -100,7 +100,7 @@ A reaction has the rate $k_n c^n$. It runs in a large bead, where only a skin wo
 :::
 
 ::: exercise exr:pel-lowest-energy {level=2 kind=context}
-A firm writes: "Our pellets have the lowest activation energy on the market, 39 kJ/mol. So they are the best catalyst." You grind some of them to a fine powder and measure again (@fig:pel-problem-low-energy).
+A firm writes: "Our pellets have the lowest activation energy on the market, 39 kJ/mol. So they are the best catalyst." A laboratory grinds some of them to a fine powder and measures again (@fig:pel-problem-low-energy).
 
 - *(a)* Read the figure. How many times more does the powder do at $1000/T = 2.85$, at 3.05 and at 3.25?
 - *(b)* What does the slope of the pellets tell you?
