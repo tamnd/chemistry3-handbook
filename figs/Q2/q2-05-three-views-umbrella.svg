@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure q2-05-three-views-umbrella from figs/Q2/q2-05-three-views-umbrella.py, function views; fig:sad-three-views -->
-<metadata id="m3-figure">{"name": "q2-05-three-views-umbrella", "source": "figs/Q2/q2-05-three-views-umbrella.py", "function": "views", "labels": ["fig:sad-three-views"], "sha256": "0a0b824c88418418bd199507541ad27fb67f7bc229246bfa4880b9f7e5037a51", "kind": "three-views", "alt": "Three pictures side by side. Left, a closed glass tube that looks empty. Middle, an ammonia molecule with its nitrogen atom above the three hydrogen atoms, below it the flat molecule, and below that the molecule with the nitrogen atom underneath. Right, a curve with two valleys and a hill between them, and a ball in the left valley."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-three-views-umbrella", "source": "figs/Q2/q2-05-three-views-umbrella.py", "function": "views", "labels": ["fig:sad-three-views"], "sha256": "33fb352f520ae331dba4170a47c941e0c6a99dcb08bf3ea079b65e29e157e95f", "kind": "three-views", "alt": "Three pictures side by side. Left, a closed glass tube that looks empty. Middle, an ammonia molecule with its nitrogen atom above the three hydrogen atoms, below it the flat molecule, and below that the molecule with the nitrogen atom underneath. Right, a curve with two valleys and a hill between them, and a ball in the left valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

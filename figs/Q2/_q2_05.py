@@ -103,7 +103,8 @@ def umbrella(c, at, h=38.0, scale=0.012, turn=0.0, tilt=14.0, bond=101.0, rn=0.3
     The middle of the mass is at `at`; `turn` turns the whole picture. `arrows` gives the length in cm of an arrow at each atom for the umbrella motion."""
     d, a, t = math.sqrt(bond ** 2 - h ** 2), math.radians(tilt), math.radians(turn)
     back = 3 * mass[1] * h / (mass[0] + 3 * mass[1])       # the nitrogen atom is this far from the middle of the mass
-    xyz = [np.array([0.0, 0.0, back])] + [np.array([d * math.cos(math.radians(spin + 120 * i)), d * math.sin(math.radians(spin + 120 * i)), back - h]) for i in range(3)]
+    turns = [math.radians(spin + 120 * i) for i in range(3)]
+    xyz = [np.array([0.0, 0.0, back])] + [np.array([d * math.cos(a), d * math.sin(a), back - h]) for a in turns]
 
     def place(q):
         x, y = q[0], q[2] * math.cos(a) + q[1] * math.sin(a)
@@ -144,7 +145,23 @@ def patch(c, camera, f, at, k=1.25, n=18, color="#3B82F6", light=lambda z: 0.62 
     return place
 
 
-__all__ = ["AMMONIA", "BACK", "BAD", "BOHR", "Camera", "FORCE", "FULL", "GOOD", "HF", "HIGH", "HYBRID", "INK", "KJ", "LEFT", "LOW", "MAIN", "MARK", "MB",
-           "MEASURED", "MIDDLE", "PASS", "RIGHT", "SLOPE", "STRUT", "VALLEYS", "VALLEY_COLOR", "WAVE", "ball", "bar", "bead", "box", "by_others", "card", "climb",
-           "computed", "down", "end_of", "figure", "frame", "functools", "height", "hessian", "inside", "land", "lines", "math", "measured", "np", "num",
-           "page", "patch", "pl", "roll", "rows", "slope", "split", "table", "tint", "track", "umbrella", "uphill"]
+# The invented land of the paper lab: a bowl with three hollows and a hill in the middle. Units: one field, one metre
+HOLLOWS = ((-64, 2.0, 6.7, 3.2), (-56, 6.9, 6.4, 3.8), (-50, 5.0, 1.8, 3.8), (26, 4.1, 5.0, 1.6), (9, 2.3, 3.7, 2.0))
+SHEET = {"P": (2.12, 6.61), "Q": (6.73, 6.26), "R": (4.97, 2.02)}
+SHEET_PASSES = {"PQ": (4.42, 6.76), "QR": (5.98, 4.05), "PR": (2.96, 4.08)}
+SHEET_PEAK = (4.04, 4.85)
+
+
+def sheet(x, y):
+    """The height of the land of the lab at (x, y), each from 0 to 9."""
+    z = 62 + 1.15 * ((x - 4.5) ** 2 + (y - 4.5) ** 2)
+    for w, a, b, s in HOLLOWS:
+        z = z + w * np.exp(-((x - a) ** 2 + (y - b) ** 2) / s)
+    return z
+
+
+__all__ = ["AMMONIA", "BACK", "BAD", "BOHR", "Camera", "FORCE", "FULL", "GOOD", "HF", "HIGH", "HYBRID", "INK", "KJ", "LEFT", "LOW", "MAIN", "MARK",
+           "MB", "MEASURED", "MIDDLE", "PASS", "RIGHT", "SHEET", "SHEET_PASSES", "SHEET_PEAK", "SLOPE", "STRUT", "VALLEYS", "VALLEY_COLOR", "WAVE",
+           "ball", "bar", "bead", "box", "by_others", "card", "climb", "computed", "down", "end_of", "figure", "frame", "functools", "height",
+           "hessian", "inside", "land", "lines", "math", "measured", "np", "num", "page", "patch", "pl", "roll", "rows", "sheet", "slope", "split",
+           "table", "tint", "track", "umbrella", "uphill"]
