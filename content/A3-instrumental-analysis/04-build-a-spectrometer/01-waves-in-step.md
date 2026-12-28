@@ -73,7 +73,7 @@ How many orders has blue light of 450 nm behind a film with 500 slits in a milli
 
 *With 1,000 slits in a millimetre* the spacing is 1,000 nm. Blue has $1000/450 = 2.2$, so 2 orders. Red has $1000/650 = 1.5$, so one.
 
-*Is it sensible?* Look at the angles. The second order of blue at 26.7° still lies beyond the first order of red at 19.0°. But the third order of blue at 42.5° has gone past the second order of red at 40.5°. From the second order on, the fans lie on each other (@fig:grt-orders). This will be a trouble later.
+*Is it sensible?* Look at the angles. The second order of blue at 26.7° still lies beyond the first order of red at 19.0°. But the fourth order of blue at 64.2° comes before the third order of red at 77.2°. With violet light of 400 nm this happens one order earlier: its third order at 36.9° comes before the second order of red at 40.5°. From the second order on, the fans lie on each other (@fig:grt-orders). This will be a trouble later.
 :::
 
 ::: figure fig:grt-orders {fig=a3-04-orders-of-blue-and-red width=1}

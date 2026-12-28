@@ -78,7 +78,7 @@ Bạn có thấy thứ tự ở đây không giống trong @fig:ins-five-boxes k
 
 ::: figure fig:ins-turn {fig=a3-01-turn-the-box interactive=turn-the-box width=1}
 
-Các bộ phận của một máy quang phổ nhỏ trong không gian. Trên trang web, bạn xoay chúng. Hãy xoay đến khi đầu dò che khuất cái cốc: lúc ấy bạn nhìn dọc theo tia sáng xanh lục, ngược chiều nó đi.
+Các bộ phận của một máy đo phổ nhỏ trong không gian. Trên trang web, bạn xoay chúng. Hãy xoay đến khi đầu dò che khuất cái cốc: lúc ấy bạn nhìn dọc theo tia sáng xanh lục, ngược chiều nó đi.
 
 :::
 
