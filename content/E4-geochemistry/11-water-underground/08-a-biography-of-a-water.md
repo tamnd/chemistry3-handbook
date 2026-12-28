@@ -53,7 +53,7 @@ Table: What we got.
 
 All three sheets pass. Both springs are far from full. In A the ion product is less than a thousandth of the constant. There is hardly any calcite in this granite, so nothing pushed the index up. The gas is 20 to 30 times that of the air. This comes from the soil, if the pH from the laboratory can be trusted. It cannot be fully trusted, and an error of 0.3 would double or halve the gas.
 
-*Silica* leads the sheets of the springs and not that of the river. In water B there are 0.259 mmol/L of sodium and only 0.030 of chloride. So at most one ninth of its sodium came with chloride, as salt from sea air. The rest came from feldspar.
+*Silica* leads the sheets of the springs and not that of the river. In water B there are 0.259 mmol/L of sodium and only 0.030 of chloride. So at most 12 percent of its sodium came with chloride, as salt from sea air. The rest came from feldspar.
 
 *One biography of B, with numbers.* It fell as snow and rain with next to nothing in it. In the soil it took up gas, to about 0.009 bar. The gas ate feldspar, and 0.26 mmol/L of sodium and as much calcium went into the water, with 0.41 mmol/L of silica. It had more time than water A, for it carries 2.2 times the dissolved matter, but the sheet does not say how many years. It came out hungry for calcite, with an index of −1.68, so no curtain grows at its door.
 

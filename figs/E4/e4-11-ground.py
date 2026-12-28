@@ -167,6 +167,6 @@ def three_wells(c):
             rect(c, x - 0.13, y(m) + 0.03, x + 0.13, y(5), color=None, fill=tint(WATER, 0.3))
         bold(c, x, 6.85, f"well {name}: {m} m")
     words(c, 12.9, (y(25) + y(32)) / 2, "clay", pos="left", color="white")
-    words(c, 13.05, y(2.5), "the water table is at 5 m", pos="left", color=WATER)
+    words(c, 13.05, y(2.5), "water table at 5 m", pos="left", color=WATER)
     words(c, 12.9, y(14), "sand", pos="left")
     words(c, 12.9, y(45), "sand", pos="left")

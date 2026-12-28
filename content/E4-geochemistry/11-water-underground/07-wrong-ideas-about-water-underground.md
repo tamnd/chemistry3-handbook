@@ -2,7 +2,7 @@
 title: Three Wrong Ideas about Water Underground
 ---
 
-We found no study on what learners think about water in the ground and the salt of the sea. The three ideas on this page are our own reading of labels in show caves, of old books and of our own first thoughts. If you teach, tell us which ones you meet.
+The lake of the third idea has been counted. Researchers in Austria asked 177 pupils of about 13 years to draw ground water, and 15 percent of them drew a lake. Another 47 percent drew a river, and 3 percent drew the right answer [@unterbruner2016]. For the first two ideas we found no study. They are our own reading of labels in show caves, of old books and of our own first thoughts. If you teach, tell us which ones you meet.
 
 ::: misconception mis:gwt-only-drying (Only drying makes stone)
 "A drop hangs from the roof of a cave, the water dries up, and the chalk stays behind. It is the same as in a kettle or in a puddle."
