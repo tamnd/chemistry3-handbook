@@ -1,0 +1,11 @@
+key: cod5000216
+type: web
+title: "Crystallography Open Database, entry 5000216: copper"
+publisher: Crystallography Open Database
+year: 1953
+url: https://www.crystallography.net/cod/5000216.html
+accessed: 2026-12-28
+open: true
+note: "F m -3 m, a = 3.615 Å. The entry takes it from H. E. Swanson and E. Tatge, Circular 539 of the National Bureau of Standards, 1953."
+uses:
+  M2/03: "The cell of copper."
