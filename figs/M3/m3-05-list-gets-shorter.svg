@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.68pt" height="213.03pt" viewBox="0 0 358.68 213.03">
-<!-- figure m3-05-list-gets-shorter from figs/M3/m3-05-list-gets-shorter.py, function shorter; no label -->
-<metadata id="m3-figure">{"name": "m3-05-list-gets-shorter", "source": "figs/M3/m3-05-list-gets-shorter.py", "function": "shorter", "labels": [], "sha256": "3d27e7dbfca873f061d09e015d141e0674254ea02605b76e3a33d28b1751dedd", "kind": "drawing", "alt": "Four rows of letters. All nine: Al, Mg, CF, Ti, St, Cu, Oa, Pi, Ba. After the limit of 12 millimetres for the sleeve, Cu, Oa, Pi and Ba are out. After the limit of 150 grams, St is out. After the limit of 2.50 coins, Ti is out. Al, Mg and CF remain."}</metadata>
+<!-- figure m3-05-list-gets-shorter from figs/M3/m3-05-list-gets-shorter.py, function shorter; fig:idx-shorter -->
+<metadata id="m3-figure">{"name": "m3-05-list-gets-shorter", "source": "figs/M3/m3-05-list-gets-shorter.py", "function": "shorter", "labels": ["fig:idx-shorter"], "sha256": "3d27e7dbfca873f061d09e015d141e0674254ea02605b76e3a33d28b1751dedd", "kind": "drawing", "alt": "Four rows of letters. All nine: Al, Mg, CF, Ti, St, Cu, Oa, Pi, Ba. After the limit of 12 millimetres for the sleeve, Cu, Oa, Pi and Ba are out. After the limit of 150 grams, St is out. After the limit of 2.50 coins, Ti is out. Al, Mg and CF remain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

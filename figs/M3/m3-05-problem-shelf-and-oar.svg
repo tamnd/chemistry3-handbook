@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure m3-05-problem-shelf-and-oar from figs/M3/m3-05-problem-shelf-and-oar.py, function two; no label -->
-<metadata id="m3-figure">{"name": "m3-05-problem-shelf-and-oar", "source": "figs/M3/m3-05-problem-shelf-and-oar.py", "function": "two", "labels": [], "sha256": "4e8ff8070908d166749879266df5e4f533c8997c30398dd2e7606bddc0a680a5", "kind": "drawing", "alt": "Above, a shelf on two supports with a load in the middle, and its section, a flat rectangle whose width is fixed. Below, an oar: a long round shaft with a blade at the left and a hand at the right, held near the right end, and its section, a circle."}</metadata>
+<!-- figure m3-05-problem-shelf-and-oar from figs/M3/m3-05-problem-shelf-and-oar.py, function two; fig:idx-problem-oar -->
+<metadata id="m3-figure">{"name": "m3-05-problem-shelf-and-oar", "source": "figs/M3/m3-05-problem-shelf-and-oar.py", "function": "two", "labels": ["fig:idx-problem-oar"], "sha256": "4e8ff8070908d166749879266df5e4f533c8997c30398dd2e7606bddc0a680a5", "kind": "drawing", "alt": "Above, a shelf on two supports with a load in the middle, and its section, a flat rectangle whose width is fixed. Below, an oar: a long round shaft with a blade at the left and a hand at the right, held near the right end, and its section, a circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

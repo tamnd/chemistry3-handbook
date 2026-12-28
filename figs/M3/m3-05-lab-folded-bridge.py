@@ -18,7 +18,7 @@ from _propmap import (
 
 
 @figure("m3-05-lab-folded-bridge", size=(FULL, 3.4), kind="drawing",
-        alt="Above, two equal stacks of books, at most 5 centimetres high, 20 centimetres apart. A strip of paper lies across the gap, a tray of paper stands on its middle, and coins lie in it. Below, the strip seen from its end in three forms: flat, with two folds, and in waves of 1 centimetre.")
+        alt="Above, two equal stacks of books, at most 5 centimetres high, 20 centimetres apart. A strip of paper lies across the opening, a tray of paper stands on its middle, and coins lie in it. Below, the strip seen from its end in three forms: flat, with two folds, and in waves of 1 centimetre.")
 def bridge(c):
     page(c, FULL, 3.4)
     c.segment((0.6, 4.2), (12.9, 4.2), color="ink", width=1.2)
@@ -33,7 +33,7 @@ def bridge(c):
         for j in range(n):
             c.rounded_rect(6.05 + 0.5 * i, 6.08 + 0.13 * j, 6.5 + 0.5 * i, 6.2 + 0.13 * j, 0.04, color="ink", width=0.6, fill=tint("#B45309", 0.6), layer=MARK)
     arrow(c, (3.95, 4.95), (9.55, 4.95), "ink", 0.9, both=True)
-    say(c, 6.75, 4.62, "gap 20 cm")
+    say(c, 6.75, 4.62, "opening 20 cm")
     arrow(c, (12.85, 4.25), (12.85, 5.68), "ink", 0.9, both=True)
     say(c, 11.6, 6.3, "5 cm at most", pos="right")
     say(c, 6.75, 7.4, "tray of paper with coins, one by one", color=LOAD)

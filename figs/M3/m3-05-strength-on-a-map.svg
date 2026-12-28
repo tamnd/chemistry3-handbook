@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
-<!-- figure m3-05-strength-on-a-map from figs/M3/m3-05-strength-on-a-map.py, function strength; no label -->
-<metadata id="m3-figure">{"name": "m3-05-strength-on-a-map", "source": "figs/M3/m3-05-strength-on-a-map.py", "function": "strength", "labels": [], "sha256": "897e94f860254c71b7f7589226ed5b9daab9d2600ef3c0485296d7ea8a7b34fd", "kind": "graph", "alt": "Strength against density with powers of ten on both sides. Carbon fibre in resin and the titanium alloy stand highest. Steel and the aluminium alloy stand at one height, steel far to the right. Woods are at the left. A line of the slope 1.5 through steel leaves copper and concrete below it. Window glass lies on it, and all others above it."}</metadata>
+<!-- figure m3-05-strength-on-a-map from figs/M3/m3-05-strength-on-a-map.py, function strength; fig:idx-strength-map -->
+<metadata id="m3-figure">{"name": "m3-05-strength-on-a-map", "source": "figs/M3/m3-05-strength-on-a-map.py", "function": "strength", "labels": ["fig:idx-strength-map"], "sha256": "897e94f860254c71b7f7589226ed5b9daab9d2600ef3c0485296d7ea8a7b34fd", "kind": "graph", "alt": "Strength against density with powers of ten on both sides. Carbon fibre in resin and the titanium alloy stand highest. Steel and the aluminium alloy stand at one height, steel far to the right. Woods are at the left. A line of the slope 1.5 through steel leaves copper and concrete below it. Window glass lies on it, and all others above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

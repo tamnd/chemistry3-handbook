@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure m3-05-error-stiffest-is-lightest from figs/M3/m3-05-error-stiffest-is-lightest.py, function error; no label -->
-<metadata id="m3-figure">{"name": "m3-05-error-stiffest-is-lightest", "source": "figs/M3/m3-05-error-stiffest-is-lightest.py", "function": "error", "labels": [], "sha256": "621e06d5e45fe4167477f864895f1f28813601a151876e52cc668933b937427e", "kind": "graph", "alt": "Mass of a pole against the modulus of its material. A dashed red line that falls to the right shows the wrong idea, the stiffer the lighter. The six dots do not follow it: pine with 9.2 gigapascals has 43 grams, magnesium alloy 76, aluminium alloy 94, titanium alloy 121, steel 159, and only carbon fibre in resin with 181 gigapascals is lighter, 34 grams."}</metadata>
+<!-- figure m3-05-error-stiffest-is-lightest from figs/M3/m3-05-error-stiffest-is-lightest.py, function error; fig:idx-error -->
+<metadata id="m3-figure">{"name": "m3-05-error-stiffest-is-lightest", "source": "figs/M3/m3-05-error-stiffest-is-lightest.py", "function": "error", "labels": ["fig:idx-error"], "sha256": "621e06d5e45fe4167477f864895f1f28813601a151876e52cc668933b937427e", "kind": "graph", "alt": "Mass of a pole against the modulus of its material. A dashed red line that falls to the right shows the wrong idea, the stiffer the lighter. The six dots do not follow it: pine with 9.2 gigapascals has 43 grams, magnesium alloy 76, aluminium alloy 94, titanium alloy 121, steel 159, and only carbon fibre in resin with 181 gigapascals is lighter, 34 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

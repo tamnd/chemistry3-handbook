@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure m3-05-check-same-mass from figs/M3/m3-05-check-same-mass.py, function same; no label -->
-<metadata id="m3-figure">{"name": "m3-05-check-same-mass", "source": "figs/M3/m3-05-check-same-mass.py", "function": "same", "labels": [], "sha256": "f784d23d28d9ba955fdb54b0c3384cfa149e29c25c08345e706a30abe83c9498", "kind": "drawing", "alt": "Three sections of one area under a load from above. A is a full round rod. B is a tube, wider and hollow. C is a flat strip that lies on its broad side."}</metadata>
+<!-- figure m3-05-check-same-mass from figs/M3/m3-05-check-same-mass.py, function same; fig:idx-check-mass -->
+<metadata id="m3-figure">{"name": "m3-05-check-same-mass", "source": "figs/M3/m3-05-check-same-mass.py", "function": "same", "labels": ["fig:idx-check-mass"], "sha256": "f784d23d28d9ba955fdb54b0c3384cfa149e29c25c08345e706a30abe83c9498", "kind": "drawing", "alt": "Three sections of one area under a load from above. A is a full round rod. B is a tube, wider and hollow. C is a flat strip that lies on its broad side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure m3-05-what-no-map-shows from figs/M3/m3-05-what-no-map-shows.py, function cards; no label -->
-<metadata id="m3-figure">{"name": "m3-05-what-no-map-shows", "source": "figs/M3/m3-05-what-no-map-shows.py", "function": "cards", "labels": [], "sha256": "1c40d89fee40c5094fac039591b3e397b1b0a986c44e97eb02a2b4d75a568901", "kind": "drawing", "alt": "Five cards. How do two pieces hold together: two rods and a gap. Who can mend it: a broken rod with a ring round it. Can I get it: an empty box. What do people know: a wooden lodge. How does it feel: a hand round a pole."}</metadata>
+<!-- figure m3-05-what-no-map-shows from figs/M3/m3-05-what-no-map-shows.py, function cards; fig:idx-no-map -->
+<metadata id="m3-figure">{"name": "m3-05-what-no-map-shows", "source": "figs/M3/m3-05-what-no-map-shows.py", "function": "cards", "labels": ["fig:idx-no-map"], "sha256": "be5dd73a56168f9f2e916419fcca14256ea4a76fcaaf272bb8e6e0702c3fc7f3", "kind": "drawing", "alt": "Five cards. How do two pieces hold together: two rods with a space between them. Who can mend it: a broken rod with a ring round it. Can I get it: an empty box. What do people know: a wooden lodge. How does it feel: a hand round a pole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

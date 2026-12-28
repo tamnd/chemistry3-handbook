@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="212.67pt" viewBox="0 0 370.05 212.67">
-<!-- figure m3-05-two-limits from figs/M3/m3-05-two-limits.py, function two; no label -->
-<metadata id="m3-figure">{"name": "m3-05-two-limits", "source": "figs/M3/m3-05-two-limits.py", "function": "two", "labels": [], "sha256": "7654c4d12cc04dbf6e0ac8ddc9e27aad52751849b1eee38608b25b62a5d22993", "kind": "graph", "alt": "Six pairs of bars, the mass that a stiff pole needs and the mass that a strong pole needs, in grams. Steel 159 and 198, aluminium alloy 94 and 68, titanium alloy 121 and 50, magnesium alloy 76 and 51, pine 43 and 28, carbon fibre in resin 34 and 14. Only for steel is the second bar the longer one."}</metadata>
+<!-- figure m3-05-two-limits from figs/M3/m3-05-two-limits.py, function two; fig:idx-two-limits -->
+<metadata id="m3-figure">{"name": "m3-05-two-limits", "source": "figs/M3/m3-05-two-limits.py", "function": "two", "labels": ["fig:idx-two-limits"], "sha256": "7654c4d12cc04dbf6e0ac8ddc9e27aad52751849b1eee38608b25b62a5d22993", "kind": "graph", "alt": "Six pairs of bars, the mass that a stiff pole needs and the mass that a strong pole needs, in grams. Steel 159 and 198, aluminium alloy 94 and 68, titanium alloy 121 and 50, magnesium alloy 76 and 51, pine 43 and 28, carbon fibre in resin 34 and 14. Only for steel is the second bar the longer one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

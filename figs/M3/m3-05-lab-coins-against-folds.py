@@ -14,7 +14,7 @@ def sheet(c):
             say(c, 1.45, y(n), str(n), pos="left")
     c.path([(1.6, 1.5), (1.6, 6.85)], color="ink", width=0.9, arrow="->")
     c.segment((1.6, 1.5), (12.9, 1.5), color="ink", width=0.9)
-    say(c, 0.5, 7.1, "coins when the bridge touches the table", pos="right")
+    say(c, 0.5, 7.1, "coins on the bridge just before it touches the table", pos="right")
     for i, form in enumerate(("flat", "two folds", "waves of 1 cm")):
         for k in range(3):
             x = 2.4 + 3.77 * i + 1.1 * k

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m3-05-wall-that-folds from figs/M3/m3-05-wall-that-folds.py, function wall; no label -->
-<metadata id="m3-figure">{"name": "m3-05-wall-that-folds", "source": "figs/M3/m3-05-wall-that-folds.py", "function": "wall", "labels": [], "sha256": "81208e2b83e46670310ece9201fe2972b96aeb10abab9f6580faee891bde75b2", "kind": "drawing", "alt": "Left, a bent tube with a thicker wall: a smooth curve, and its section in the middle is still a round ring. Right, a wide tube with a thin wall: the upper side has folded in at the middle, and the section there is flat."}</metadata>
+<!-- figure m3-05-wall-that-folds from figs/M3/m3-05-wall-that-folds.py, function wall; fig:idx-wall -->
+<metadata id="m3-figure">{"name": "m3-05-wall-that-folds", "source": "figs/M3/m3-05-wall-that-folds.py", "function": "wall", "labels": ["fig:idx-wall"], "sha256": "81208e2b83e46670310ece9201fe2972b96aeb10abab9f6580faee891bde75b2", "kind": "drawing", "alt": "Left, a bent tube with a thicker wall: a smooth curve, and its section in the middle is still a round ring. Right, a wide tube with a thin wall: the upper side has folded in at the middle, and the section there is flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

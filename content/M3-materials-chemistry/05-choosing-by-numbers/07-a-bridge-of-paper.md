@@ -28,7 +28,7 @@ You need a helper and about 40 minutes. The time is our guess. Read the safety b
 
 **On the table.** @fig:idx-lab-bridge shows it.
 
-- Three strips of office paper, 10 cm by 29 cm. An adult cuts them from sheets before the lab.
+- Four strips of office paper, 10 cm by 29 cm. An adult cuts them from sheets before the lab. The fourth one is for "Change one thing".
 - A small tray of paper: a piece of 6 cm by 6 cm, cut by the adult, with its four edges folded up by 1 cm.
 - Two equal stacks of books, at most 5 cm high.
 - Twenty coins of one kind, and not more. A ruler, a pencil and this page.
@@ -39,14 +39,14 @@ Above: the bridge from the side. Below: the three forms of the strip, seen from 
 
 **Part 1: get ready.**
 
-1. Put the stacks so that the gap between them is 20 cm wide. Measure it. The strip then lies on each stack with about 4.5 cm.
+1. Put the stacks so that the opening between them is 20 cm wide. Measure it. The strip then lies on each stack with about 4.5 cm.
 2. Leave the first strip flat.
 3. Fold the second strip along its length, 2 cm from each long edge, and turn both edges up. It looks like a gutter.
 4. Fold the third strip along its length into waves, with a fold every 1 cm, one up and one down. Press the folds with a fingernail, then let the waves open until the strip is about 7 cm wide.
 
 **Part 2: load it.**
 
-5. Lay the flat strip over the gap. Does it touch the table with no coin on it? Then write 0.
+5. Lay the flat strip over the opening. Does it touch the table with no coin on it? Then write 0.
 6. If it does not, put the tray on the middle, and lay the coins into it one by one. Wait three seconds after each coin.
 7. Stop when the bridge touches the table, or slips, or when the 20 coins are used. Write down the number of coins that lay on it just *before*. If all 20 are on it, write "20+".
 8. Take everything off, lay the strip again, and do it a second and a third time.
@@ -89,7 +89,7 @@ Here is what we expect, and why. For the modulus of paper we chose 3 GPa, a valu
 
 These are the causes that we expect. No reader has sent a result yet.
 
-- **The flat strip does not sag to the table.** Perhaps your paper is thicker, or the strip leans against the books. Measure the gap once more.
+- **The flat strip does not sag to the table.** Perhaps your paper is thicker, or the strip leans against the books. Measure the opening once more.
 - **The waves slip off the books.** They lie on few points. Lay the strip so that it reaches 4 to 5 cm onto each stack.
 - **The waves open wide and go flat.** The folds are too soft. Fold them once more, and press harder.
 - **The coins roll or the tray leans.** Put the coins in two flat piles, side by side.
@@ -97,6 +97,6 @@ These are the causes that we expect. No reader has sent a result yet.
 
 ## Change one thing {#sec:idx-bridge-change}
 
-- Take waves of 2 cm instead of 1 cm, with a new strip. The factor of the height would be four times as large. Does the bridge get better, or does something else end it?
-- Leave the waves, and make the gap 25 cm. @exr:idx-longer-bridge computes what to expect.
+- Take waves of 2 cm instead of 1 cm, with the fourth strip. The factor of the height would be four times as large. Does the bridge get better, or does something else end it?
+- Leave the waves, and make the opening 25 cm wide. The strip then lies on each stack with 2 cm only, so it slips sooner. Coins that fall, fall 5 cm at most. @exr:idx-longer-bridge computes what to expect.
 - Turn the gutter round, with the edges down. Is it the same bridge?

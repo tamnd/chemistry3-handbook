@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
-<!-- figure m3-05-price-and-mass from figs/M3/m3-05-price-and-mass.py, function price; no label -->
-<metadata id="m3-figure">{"name": "m3-05-price-and-mass", "source": "figs/M3/m3-05-price-and-mass.py", "function": "price", "labels": [], "sha256": "1e009df36c32f86fe257f931a54660dfe885d04110a619310565ba56b9484cde", "kind": "graph", "alt": "Price in invented coins against mass in grams, with powers of ten. Steel 198 grams and 0.20 coins, aluminium alloy 94 and 0.28, magnesium alloy 76 and 0.45, carbon fibre in resin 34 and 2.0: a line joins these four, the edge of the good choices. The titanium alloy, 121 and 3.0, lies above the line, dearer and heavier than others. Pine, 43 and 0.09, lies far below the line and is crossed out because it is too thick."}</metadata>
+<!-- figure m3-05-price-and-mass from figs/M3/m3-05-price-and-mass.py, function price; fig:idx-price -->
+<metadata id="m3-figure">{"name": "m3-05-price-and-mass", "source": "figs/M3/m3-05-price-and-mass.py", "function": "price", "labels": ["fig:idx-price"], "sha256": "1e009df36c32f86fe257f931a54660dfe885d04110a619310565ba56b9484cde", "kind": "graph", "alt": "Price in invented coins against mass in grams, with powers of ten. Steel 198 grams and 0.20 coins, aluminium alloy 94 and 0.28, magnesium alloy 76 and 0.45, carbon fibre in resin 34 and 2.0: a line joins these four, the edge of the good choices. The titanium alloy, 121 and 3.0, lies above the line, dearer and heavier than others. Pine, 43 and 0.09, lies far below the line and is crossed out because it is too thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

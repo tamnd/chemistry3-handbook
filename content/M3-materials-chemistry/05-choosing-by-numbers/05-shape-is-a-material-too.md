@@ -58,7 +58,7 @@ Our formulas know nothing of it, because they take the section for granted. So w
 
 ## A fold {#sec:idx-fold}
 
-A sheet of office paper cannot carry itself across a gap of 20 cm. It hangs down like a cloth. Fold it into waves, and it stands like a board. You have added nothing. What has happened?
+A sheet of office paper cannot carry itself across an opening of 20 cm. It hangs down like a cloth. Fold it into waves, and it stands like a board. You have added nothing. What has happened?
 
 ::: example ex:idx-fold (Ten thousand times)
 *A strip of paper is $b = 100$ mm wide and $t = 0.1$ mm thick. It is folded into waves of the height $h = 10$ mm. By which factor does it get stiffer when it is bent along the folds?*

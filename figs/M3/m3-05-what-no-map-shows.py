@@ -4,7 +4,7 @@ from _propmap import FULL, METAL, WOOD, WRONG, card, figure, page, say, tint
 
 
 @figure("m3-05-what-no-map-shows", size=(FULL, 2.3), kind="drawing",
-        alt="Five cards. How do two pieces hold together: two rods and a gap. Who can mend it: a broken rod with a ring round it. Can I get it: an empty box. What do people know: a wooden lodge. How does it feel: a hand round a pole.")
+        alt="Five cards. How do two pieces hold together: two rods with a space between them. Who can mend it: a broken rod with a ring round it. Can I get it: an empty box. What do people know: a wooden lodge. How does it feel: a hand round a pole.")
 def cards(c):
     page(c, FULL, 2.3)
     names = (("How do I", "join it?"), ("Who can", "mend it?"), ("Can I", "get it?"), ("What do", "people know?"), ("How does", "it feel?"))

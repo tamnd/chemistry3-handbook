@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="191.07pt" viewBox="0 0 368.18 191.07">
-<!-- figure m3-05-rod-and-tube from figs/M3/m3-05-rod-and-tube.py, function both; no label -->
-<metadata id="m3-figure">{"name": "m3-05-rod-and-tube", "source": "figs/M3/m3-05-rod-and-tube.py", "function": "both", "labels": [], "sha256": "2e284b1638ea5f63d95c94e67e118005c28e30a07b3797dcdd75633d02cd6219", "kind": "drawing", "alt": "Left, a full round section 9.4 millimetres wide. Right, a ring 12.3 millimetres wide with a wall of 0.6 millimetres. Below them two bars for the mass of half a metre, 94 grams and 30 grams. Both are equally stiff."}</metadata>
+<!-- figure m3-05-rod-and-tube from figs/M3/m3-05-rod-and-tube.py, function both; fig:idx-rod-and-tube -->
+<metadata id="m3-figure">{"name": "m3-05-rod-and-tube", "source": "figs/M3/m3-05-rod-and-tube.py", "function": "both", "labels": ["fig:idx-rod-and-tube"], "sha256": "2e284b1638ea5f63d95c94e67e118005c28e30a07b3797dcdd75633d02cd6219", "kind": "drawing", "alt": "Left, a full round section 9.4 millimetres wide. Right, a ring 12.3 millimetres wide with a wall of 0.6 millimetres. Below them two bars for the mass of half a metre, 94 grams and 30 grams. Both are equally stiff."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

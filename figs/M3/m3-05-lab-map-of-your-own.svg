@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
-<!-- figure m3-05-lab-map-of-your-own from figs/M3/m3-05-lab-map-of-your-own.py, function sheet; no label -->
-<metadata id="m3-figure">{"name": "m3-05-lab-map-of-your-own", "source": "figs/M3/m3-05-lab-map-of-your-own.py", "function": "sheet", "labels": [], "sha256": "db6aca7c2adf4c5483a0c04c8af4fe9fd09bc5ee7f4b02d7ab7d0c50c62170e2", "kind": "graph", "alt": "Empty paper with powers of ten on both sides, the density from 0.1 to 20 grams per cubic centimetre and the modulus from 0.5 to 1000 gigapascals. Only the dot of steel is there, at 7.86 and 200."}</metadata>
+<!-- figure m3-05-lab-map-of-your-own from figs/M3/m3-05-lab-map-of-your-own.py, function sheet; fig:idx-lab-paper -->
+<metadata id="m3-figure">{"name": "m3-05-lab-map-of-your-own", "source": "figs/M3/m3-05-lab-map-of-your-own.py", "function": "sheet", "labels": ["fig:idx-lab-paper"], "sha256": "db6aca7c2adf4c5483a0c04c8af4fe9fd09bc5ee7f4b02d7ab7d0c50c62170e2", "kind": "graph", "alt": "Empty paper with powers of ten on both sides, the density from 0.1 to 20 grams per cubic centimetre and the modulus from 0.5 to 1000 gigapascals. Only the dot of steel is there, at 7.86 and 200."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

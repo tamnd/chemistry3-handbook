@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m3-05-where-the-pole-works from figs/M3/m3-05-where-the-pole-works.py, function across; no label -->
-<metadata id="m3-figure">{"name": "m3-05-where-the-pole-works", "source": "figs/M3/m3-05-where-the-pole-works.py", "function": "across", "labels": [], "sha256": "8e578915f65fc2fcc2f2bfdb79c63bf7474c94172429d9be795685c787020f8c", "kind": "drawing", "alt": "Left, a piece of a bent pole from the side with arrows across it. At the top they press inward and are long, at the middle they are gone, at the bottom they pull outward and are long. Right, the round section, dark at the top and at the bottom and pale in the middle. A dashed ring marks the outer tenth of the radius: 19 percent of the mass and 34 percent of the stiffness."}</metadata>
+<!-- figure m3-05-where-the-pole-works from figs/M3/m3-05-where-the-pole-works.py, function across; fig:idx-stress-across -->
+<metadata id="m3-figure">{"name": "m3-05-where-the-pole-works", "source": "figs/M3/m3-05-where-the-pole-works.py", "function": "across", "labels": ["fig:idx-stress-across"], "sha256": "8e578915f65fc2fcc2f2bfdb79c63bf7474c94172429d9be795685c787020f8c", "kind": "drawing", "alt": "Left, a piece of a bent pole from the side with arrows across it. At the top they press inward and are long, at the middle they are gone, at the bottom they pull outward and are long. Right, the round section, dark at the top and at the bottom and pale in the middle. A dashed ring marks the outer tenth of the radius: 19 percent of the mass and 34 percent of the stiffness."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

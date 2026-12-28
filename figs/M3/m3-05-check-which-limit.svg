@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
-<!-- figure m3-05-check-which-limit from figs/M3/m3-05-check-which-limit.py, function limits; no label -->
-<metadata id="m3-figure">{"name": "m3-05-check-which-limit", "source": "figs/M3/m3-05-check-which-limit.py", "function": "limits", "labels": [], "sha256": "90ce6e3b35eafc996d9b7ee8fa149cdcd7312c0e8ba4b4f88666f5b324dfa6c9", "kind": "drawing", "alt": "A table with four parts and what happens when they are a little too weak or too soft. A shelf that sags so that books slide. A hook for a heavy lamp. The arm of a telescope. A rope for a boat. The column for the limit holds question marks."}</metadata>
+<!-- figure m3-05-check-which-limit from figs/M3/m3-05-check-which-limit.py, function limits; fig:idx-check-limit -->
+<metadata id="m3-figure">{"name": "m3-05-check-which-limit", "source": "figs/M3/m3-05-check-which-limit.py", "function": "limits", "labels": ["fig:idx-check-limit"], "sha256": "90ce6e3b35eafc996d9b7ee8fa149cdcd7312c0e8ba4b4f88666f5b324dfa6c9", "kind": "drawing", "alt": "A table with four parts and what happens when they are a little too weak or too soft. A shelf that sags so that books slide. A hook for a heavy lamp. The arm of a telescope. A rope for a boat. The column for the limit holds question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

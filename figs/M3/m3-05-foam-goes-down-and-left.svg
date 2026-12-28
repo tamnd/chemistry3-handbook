@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure m3-05-foam-goes-down-and-left from figs/M3/m3-05-foam-goes-down-and-left.py, function foam; no label -->
-<metadata id="m3-figure">{"name": "m3-05-foam-goes-down-and-left", "source": "figs/M3/m3-05-foam-goes-down-and-left.py", "function": "foam", "labels": [], "sha256": "baf380850cf930400bc33b5ecd84cc5ae398c5075fd8c18b5d7d373337465d68", "kind": "graph", "alt": "The map for light solids. From solid polystyrene a line of the slope 2 runs down to the left. The denser foam lies a little below it and the lighter foam a little above it. A second line runs down from the aluminium alloy, and the foam of aluminium lies clearly below it."}</metadata>
+<!-- figure m3-05-foam-goes-down-and-left from figs/M3/m3-05-foam-goes-down-and-left.py, function foam; fig:idx-foam-map -->
+<metadata id="m3-figure">{"name": "m3-05-foam-goes-down-and-left", "source": "figs/M3/m3-05-foam-goes-down-and-left.py", "function": "foam", "labels": ["fig:idx-foam-map"], "sha256": "baf380850cf930400bc33b5ecd84cc5ae398c5075fd8c18b5d7d373337465d68", "kind": "graph", "alt": "The map for light solids. From solid polystyrene a line of the slope 2 runs down to the left. The denser foam lies a little below it and the lighter foam a little above it. A second line runs down from the aluminium alloy, and the foam of aluminium lies clearly below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

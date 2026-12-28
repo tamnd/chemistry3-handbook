@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
-<!-- figure m3-05-summary-choosing from figs/M3/m3-05-summary-choosing.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "m3-05-summary-choosing", "source": "figs/M3/m3-05-summary-choosing.py", "function": "summary", "labels": [], "sha256": "c46914b9b767f18e2f186ff6945f54b55ccd8be4485608b4fa6dfbc29445227e", "kind": "drawing", "alt": "Six small pictures. The job in four lines: function, limit, aim, free. The index: the free size is taken out and the root of the modulus over the density stays. The map with a line that moves up to the left. The second limit: two bars, the longer one counts. The shape: a full rod and a wider tube. The choice: a reason, a doubt."}</metadata>
+<!-- figure m3-05-summary-choosing from figs/M3/m3-05-summary-choosing.py, function summary; fig:idx-summary -->
+<metadata id="m3-figure">{"name": "m3-05-summary-choosing", "source": "figs/M3/m3-05-summary-choosing.py", "function": "summary", "labels": ["fig:idx-summary"], "sha256": "c46914b9b767f18e2f186ff6945f54b55ccd8be4485608b4fa6dfbc29445227e", "kind": "drawing", "alt": "Six small pictures. The job in four lines: function, limit, aim, free. The index: the free size is taken out and the root of the modulus over the density stays. The map with a line that moves up to the left. The second limit: two bars, the longer one counts. The shape: a full rod and a wider tube. The choice: a reason, a doubt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
