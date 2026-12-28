@@ -45,4 +45,4 @@ def f(c):
     solid(c, "ethane", 11.2, 4.4, scale=0.75, turn=12, tilt=10)
     words(c, 11.2, 2.75, "one end turns", size=SMALL)
     words(c, 11.2, 2.37, "against the other", size=SMALL)
-    words(c, 6.73, 0.45, "ethane at 298.15 K and 1 bar, from measured constants and bands", size=SMALL, color=GREY)
+    words(c, 6.73, 0.45, "ethane at 298.15 K and 1 bar, three constants from a structure, bands measured", size=SMALL, color=GREY)
