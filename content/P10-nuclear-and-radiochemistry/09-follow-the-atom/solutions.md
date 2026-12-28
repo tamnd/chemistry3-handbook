@@ -92,7 +92,7 @@ title: Solutions
 :::
 
 ::: solution exr:fol-three-columns
-*(a)* From 88.5 at 5 s to 95.2 at 2 s: $6.7/3 = 2.2$ for each second. Two seconds more give $95.2 + 4.5 = 99.7$, so 100 percent. *(b)* *W*: $4.6/2 = 2.3$ and $10.3/5 = 2.1$ percent in a second. *U*: $0.2/2 = 0.1$ and $1.2/5 = 0.24$. For *W* it hardly changes. For *U* it has more than doubled. *(c)* *W* gets its mark from the start at a steady rate, so it is made from *V*. *U* starts flat and gets faster while *W* fills. It stands behind *W*. *(d)* $V \to W \to U$. After 40 seconds *U* has overtaken *W*, and somebody with only this row would call *U* the older of the two.
+*(a)* From 88.5 at 5 s to 95.2 at 2 s: $6.7/3 = 2.2$ for each second. Two seconds more give $95.2 + 4.5 = 99.7$, so 100 percent. *(b)* *W*: $4.6/2 = 2.3$ and $10.3/5 = 2.1$ percent in a second. *U*: $0.2/2 = 0.1$ and $1.2/5 = 0.24$. For *W* it hardly changes. For *U* it has more than doubled. *(c)* *W* gets its mark from the start at a steady rate, so it is made from *V*. *U* starts flat and gets faster while *W* fills. It stands behind *W*. *(d)* $V \to W \to U$. After 40 seconds *U* has overtaken *W*, and somebody with only this row would think that *U* comes before *W*.
 :::
 
 ::: answer exr:fol-five-grams
@@ -168,7 +168,7 @@ The share that is found goes with the net count divided by the time.
 :::
 
 ::: solution exr:fol-smallest-share
-*(a)* 10 mg of carbon are $0.0100/12.011 = 8.33 \times 10^{-4}$ mol, or $5.0 \times 10^{20}$ atoms. The share is $3.0 \times 10^9/(5.0 \times 10^{20}) = 6.0 \times 10^{-12}$. *(b)* For 1000 minutes $2.71 + 4.65\sqrt{2000} = 211$ counts, for 4000 minutes $2.71 + 4.65\sqrt{8000} = 419$. In a minute that is 0.211 and 0.105. So half. *(c)* Without the small 2.71 the share goes with $1/\sqrt{t}$. A tenth needs a hundred times as long: $100\,000$ minutes, which is 69 days. *(d)* $2.71 + 4.65\sqrt{1000} = 150$ in place of 211, a factor of 0.71. Twice the time gives $(2.71 + 4.65\sqrt{4000})/2 = 148$, the same. A thick wall of lead costs less than a second counter that works for weeks. *(e)* In 69 days only 23 of a billion atoms of carbon-14 decay. All the others are there and say nothing. Who weighs the atoms one by one need not wait for them (Chapter 7).
+*(a)* 10 mg of carbon are $0.0100/12.011 = 8.33 \times 10^{-4}$ mol, or $5.0 \times 10^{20}$ atoms. The share is $3.0 \times 10^9/(5.0 \times 10^{20}) = 6.0 \times 10^{-12}$. *(b)* For 1000 minutes $2.71 + 4.65\sqrt{2000} = 211$ counts, for 4000 minutes $2.71 + 4.65\sqrt{8000} = 419$. In a minute that is 0.211 and 0.105. So half. *(c)* Without the small 2.71 the share goes with $1/\sqrt{t}$. A tenth needs a hundred times as long: $100\,000$ minutes, which is 69 days. *(d)* $2.71 + 4.65\sqrt{1000} = 150$ in place of 211, a factor of 0.71. Twice the time gives $(2.71 + 4.65\sqrt{4000})/2 = 148$, the same. A thick wall of lead costs less than a second counter that works for weeks. *(e)* In 69 days only 23 of a million atoms of carbon-14 decay. All the others are there and say nothing. Who weighs the atoms one by one need not wait for them (Chapter 7).
 :::
 
 ::: hint exr:fol-your-calcium
