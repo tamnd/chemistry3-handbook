@@ -2,7 +2,7 @@
 
 from _q2_06 import FULL, GREY, SMALL, TURN, figure, page, words
 
-H = 2.9
+H = 2.55
 
 
 @figure("q2-06-two-become-one", size=(FULL, H), kind="energy-profile",
@@ -27,5 +27,5 @@ def f(c):
     words(c, 3.15, up + 0.4, "A + B, each at 1 mol/L", color=TURN)
     words(c, 9.85, b - 0.4, "AB at 1 bar")
     words(c, 9.85, down + 0.4, "AB at 1 mol/L", color=TURN)
-    words(c, 0.6, 6.9, r"$G$ in kJ/mol", pos="right")
+    words(c, 0.6, 5.95, r"$G$ in kJ/mol", pos="right")
     words(c, 6.73, 0.35, "the step from A + B to AB is an example, and only the shifts are to scale", size=SMALL, color=GREY)

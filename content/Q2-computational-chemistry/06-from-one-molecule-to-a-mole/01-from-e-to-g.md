@@ -15,7 +15,7 @@ The steps from $E$ to $G$ for one mole of water vapour, to scale. The numbers co
 ::: remark rem:ens-to-come (Numbers that are still to come)
 We planned to climb this staircase with molecules that we computed. Our runs have not ended. They are the four gases of @sec:ens-four-gases with three methods and two sets of functions, and a second group, among them acetone, butane and a pair of water molecules. So you find no energy, no structure and no wave here that comes from a run of ours.
 
-These places are open. In @sec:ens-two-staircases a computed $\Delta E$ will stand beside each $\Delta H$, and a pair of water molecules as a third case. In @sec:ens-two-gaps the waves of the methods will stand beside the measured ones. @sec:ens-misfit will show how far the constant of each method lies from the table. In @sec:ens-soft acetone will show the noise of a loose stop, and in @sec:ens-the-row butane will get its row. We put nothing into these places until then.
+These places are open. In @sec:ens-two-staircases a computed $\Delta E$ will stand beside each $\Delta H$, and a pair of water molecules as a third case. In @sec:ens-two-gaps the waves of the methods will stand beside the measured ones. @sec:ens-misfit will show how far the constant of each method lies from the table. In @sec:ens-soft acetone will show the noise of a loose stop, and butane will get its row there. We put nothing into these places until then.
 
 The numbers that you do find are of two kinds. Other people measured them, and the source stands beside them. Or they are sums of this chapter, made from such measured numbers.
 :::

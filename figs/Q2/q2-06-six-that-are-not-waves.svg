@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure q2-06-six-that-are-not-waves from figs/Q2/q2-06-six-that-are-not-waves.py, function f; fig:ens-six-not-waves -->
-<metadata id="m3-figure">{"name": "q2-06-six-that-are-not-waves", "source": "figs/Q2/q2-06-six-that-are-not-waves.py", "function": "f", "labels": ["fig:ens-six-not-waves"], "sha256": "f8ee79d24b503ecfdab4f63aaa0325f1a4f481c5a2ff0a63aadfea88ca887beb", "kind": "molecule-3d", "alt": "Six pictures of one water molecule. In the upper row an arrow shows the whole molecule flying to the side, upwards and to the front. In the lower row a round arrow shows it turning about the same three directions. No distance between two atoms changes in any of the six."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-six-that-are-not-waves", "source": "figs/Q2/q2-06-six-that-are-not-waves.py", "function": "f", "labels": ["fig:ens-six-not-waves"], "sha256": "a15896401c1ff80d435803f9dc368ea18e0ba21b2c87814613fbe4d1cf990384", "kind": "molecule-3d", "alt": "Six pictures of one water molecule. In the upper row an arrow shows the whole molecule flying to the side, upwards and to the front. In the lower row a round arrow shows it turning about the same three directions. No distance between two atoms changes in any of the six."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

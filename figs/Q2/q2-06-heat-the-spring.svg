@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-06-heat-the-spring from figs/Q2/q2-06-heat-the-spring.py, function f; fig:ens-heat-the-spring -->
-<metadata id="m3-figure">{"name": "q2-06-heat-the-spring", "source": "figs/Q2/q2-06-heat-the-spring.py", "function": "f", "labels": ["fig:ens-heat-the-spring"], "sha256": "79aa43e4c7ee6ddb1ae068c4861252813f2e188afb602a826613dd485d657e41", "kind": "graph", "alt": "Left: a ladder with equal steps of 200 per centimetre, with bars for the shares of the levels at 298.15 kelvin: 62, 24, 9, 3 and 1 percent. Right: four bars in kilojoules per mole: zero point 1.20, heat 1.47, minus TS minus 2.66, and together 0.01."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-heat-the-spring", "source": "figs/Q2/q2-06-heat-the-spring.py", "function": "f", "labels": ["fig:ens-heat-the-spring"], "sha256": "ecc50be1b7dac6c2f88f23cf2b7473e1a5a13c6c9d16da737b0b399b28f1d8f2", "kind": "graph", "alt": "Left: a ladder with equal steps of 200 per centimetre, with bars for the shares of the levels at 298.15 kelvin: 62, 24, 9, 3 and 1 percent. Right: four bars in kilojoules per mole: zero point 1.20, heat 1.47, minus TS minus 2.66, and together 0.01."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

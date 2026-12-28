@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-06-lab-measured-entropies from figs/Q2/q2-06-lab-measured-entropies.py, function f; fig:ens-lab-measured -->
-<metadata id="m3-figure">{"name": "q2-06-lab-measured-entropies", "source": "figs/Q2/q2-06-lab-measured-entropies.py", "function": "f", "labels": ["fig:ens-lab-measured"], "sha256": "6f7fa428fe15030e71c5aa3b01b45cd08b52a5d8a536642fc4f886fcfaa23193", "kind": "graph", "alt": "An empty graph for the reader. Six gases stand along the bottom with the entropy of the table in joules per kelvin and mole: water 188.84, methane 186.37, nitrogen 191.61, carbon monoxide 197.66, carbon dioxide 213.79 and ethane 229.16. The upright axis is your sum minus this value, from minus 1.5 to plus 1, with a line at zero."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-lab-measured-entropies", "source": "figs/Q2/q2-06-lab-measured-entropies.py", "function": "f", "labels": ["fig:ens-lab-measured"], "sha256": "42bf0c35f68462c919f7951a44a197b970ff0af6e86ef188f8b655d9a4457f40", "kind": "graph", "alt": "An empty graph for the reader. Six gases stand along the bottom with the entropy of the table in joules per kelvin and mole: water 188.84, methane 186.37, nitrogen 191.61, carbon monoxide 197.66, carbon dioxide 213.79 and ethane 229.16. The upright axis is your sum minus this value, from minus 1.5 to plus 1, with a line at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

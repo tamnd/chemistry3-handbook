@@ -83,7 +83,7 @@ Someone copies the nine waves of methane from a table by hand and writes, in cm�
 - *(c)* What does it do to $TS$? Use @eq:ens-shake.
 - *(d)* Together with the heat of the wave, which is 1.8 kJ/mol, how wrong is $G$? Would a constant for a reaction of methane still be of use?
 
-The right waves are those of @cccbdbfundamentals2022.
+The right waves stand in the table of measured bands [@cccbdbfundamentals2022].
 :::
 
 ::: figure fig:ens-problem-heavy {fig=q2-06-problem-heavy-hydrogen width=1}
@@ -100,13 +100,7 @@ The harmonic wave of $\ce{H2}$ is 4401.2 cm⁻¹. The atoms have the masses 1.00
 :::
 
 ::: exercise exr:ens-guess-the-error {level=2 kind=estimation}
-Five students compute $G$ of nitrogen at 298.15 K and 1 bar, and each makes one slip.
-
-- A forgets the number $s = 2$.
-- B forgets the step $pV$.
-- C types the wave 30 cm⁻¹ too high.
-- D takes 1 atm in place of 1 bar.
-- E forgets the zero-point energy.
+Five students compute $G$ of nitrogen at 298.15 K and 1 bar, and each makes one slip. A forgets the number $s = 2$. B forgets the step $pV$. C types the wave 30 cm⁻¹ too high. D takes 1 atm in place of 1 bar. E forgets the zero-point energy.
 
 - *(a)* Guess first. Put the five slips in the order of their size, without a calculator.
 - *(b)* Compute each error of $G$ in kJ/mol, with its sign.

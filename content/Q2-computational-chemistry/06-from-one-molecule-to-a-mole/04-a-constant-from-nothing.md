@@ -4,7 +4,7 @@ title: A constant from sums
 
 Here comes the moment for which all this was built. We take four molecules and climb the staircase of each. At the end stands an equilibrium constant. Then we open the book.
 
-One step will not be ours yet. $\Delta E$ must come from a program, and our runs for it have not ended (@rem:ens-to-come). So we lend one heat from the calorimeter and do all the rest by sums. This has a good side, too. It tells us what the sums are worth before a program adds its own mistake.
+One step will not be ours yet. $\Delta E$ must come from a program, and our runs for it have not ended (@rem:ens-to-come). So we borrow one heat from the calorimeter and do all the rest by sums. This has a good side, too. It tells us what the sums are worth before a program adds its own mistake.
 
 ## Four gases {#sec:ens-four-gases}
 

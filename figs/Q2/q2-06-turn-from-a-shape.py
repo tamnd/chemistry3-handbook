@@ -1,4 +1,4 @@
-"""Q2, Chapter 6, fig:ens-turn. Four molecules at one scale with the constants of their turning and the entropy that comes out."""
+"""Q2, Chapter 6, fig:ens-turn. Three molecules at one scale with the constants of their turning and the entropy that comes out."""
 
 from _q2_06 import FULL, GREY, SMALL, TURN, figure, num, page, solid, words
 

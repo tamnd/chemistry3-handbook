@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure q2-06-opening-one-row-is-wrong from figs/Q2/q2-06-opening-one-row-is-wrong.py, function f; fig:ens-opening -->
-<metadata id="m3-figure">{"name": "q2-06-opening-one-row-is-wrong", "source": "figs/Q2/q2-06-opening-one-row-is-wrong.py", "function": "f", "labels": ["fig:ens-opening"], "sha256": "fd1dec4f290c040f39373199e7c6faf59f06c23b3c62a65722430f535c53caf8", "kind": "drawing", "alt": "A table with six gases, the number of their waves, the entropy from our sums and the entropy of the tables, in joules per kelvin and mole. Water: 3 waves, 188.72 and 188.84. Methane: 9 waves, 186.32 and 186.37. Nitrogen: 1 wave, 191.60 and 191.61. Carbon monoxide: 1 wave, 197.65 and 197.66. Carbon dioxide: 4 waves, 213.79 and 213.79. Ethane: 18 waves, 228.41 and 229.16."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-opening-one-row-is-wrong", "source": "figs/Q2/q2-06-opening-one-row-is-wrong.py", "function": "f", "labels": ["fig:ens-opening"], "sha256": "a30a8b33bd8ef1043b46ff487a6f66bdf57c4d4af2948c278415b8538eac6373", "kind": "drawing", "alt": "A table with six gases, the number of their waves, the entropy from our sums and the entropy of the tables, in joules per kelvin and mole. Water: 3 waves, 188.72 and 188.84. Methane: 9 waves, 186.32 and 186.37. Nitrogen: 1 wave, 191.60 and 191.61. Carbon monoxide: 1 wave, 197.65 and 197.66. Carbon dioxide: 4 waves, 213.79 and 213.79. Ethane: 18 waves, 228.41 and 229.16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

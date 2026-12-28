@@ -6,7 +6,7 @@ Your program has printed a $G$. For how much gas in how much room? This last ste
 
 ## A mole in two rooms {#sec:ens-two-rooms}
 
-The entropy of flight has the pressure in it (@eq:ens-fly). Programs for gases take 1 bar, and several take 1 atm. A chemist with a solution counts in moles per litre. So which room does a mole get?
+The entropy of flight has the pressure in it, as you see in @eq:ens-fly. Programs for gases take 1 bar, and several take 1 atm. A chemist with a solution counts in moles per litre. So which room does a mole get?
 
 ::: figure fig:ens-a-mole-in-two-rooms {fig=q2-06-a-mole-in-two-rooms width=1}
 The same number of molecules in two rooms at 298.15 K. At 1 bar a mole of gas fills 24.79 litres. At 1 mol/L it has one litre. In the smaller room each molecule has fewer places, so the entropy is lower and $G$ is higher.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure q2-06-shares-of-entropy from figs/Q2/q2-06-shares-of-entropy.py, function f; fig:ens-shares-of-entropy -->
-<metadata id="m3-figure">{"name": "q2-06-shares-of-entropy", "source": "figs/Q2/q2-06-shares-of-entropy.py", "function": "f", "labels": ["fig:ens-shares-of-entropy"], "sha256": "9a01557d1c5e71ce1a67a68e7eaa31f0b291a3a4d27072590e254e4751651590", "kind": "graph", "alt": "Six bars in three parts, flight, turning and shaking, in joules per kelvin and mole. Water 145, 44 and almost nothing. Methane 143, 42 and 0.4. Nitrogen 150, 41 and nothing. Carbon monoxide 150, 47 and nothing. Carbon dioxide 156, 55 and 3. Ethane 151, 68 and 9."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-shares-of-entropy", "source": "figs/Q2/q2-06-shares-of-entropy.py", "function": "f", "labels": ["fig:ens-shares-of-entropy"], "sha256": "50acfc40a8157f4e806d9f28b8c2f5125d9299c227621496a7a3f9e3c10b360b", "kind": "graph", "alt": "Six bars in three parts, flight, turning and shaking, in joules per kelvin and mole. Water 145, 44 and almost nothing. Methane 143, 42 and 0.4. Nitrogen 150, 41 and nothing. Carbon monoxide 150, 47 and nothing. Carbon dioxide 156, 55 and 3. Ethane 151, 68 and 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

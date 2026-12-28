@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure q2-06-gases-of-the-shift from figs/Q2/q2-06-gases-of-the-shift.py, function f; fig:ens-gases-of-the-shift -->
-<metadata id="m3-figure">{"name": "q2-06-gases-of-the-shift", "source": "figs/Q2/q2-06-gases-of-the-shift.py", "function": "f", "labels": ["fig:ens-gases-of-the-shift"], "sha256": "41be3fd0d8c0f3d32de899df73763d844a6e0823a2b8f3d9f8a73f5dccbb6aa0", "kind": "molecule-3d", "alt": "Four molecules at one scale: carbon monoxide plus water gives carbon dioxide plus hydrogen. Under them stand the mass, the number of equal turns and the number of waves: 28.01 u, 1 and 1; 18.02 u, 2 and 3; 44.01 u, 2 and 4; 2.02 u, 2 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-gases-of-the-shift", "source": "figs/Q2/q2-06-gases-of-the-shift.py", "function": "f", "labels": ["fig:ens-gases-of-the-shift"], "sha256": "893ec0f43c8e842e438468f38d2e1dbf112f390c04271b99a9d4ed085997ed80", "kind": "molecule-3d", "alt": "Four molecules at one scale: carbon monoxide plus water gives carbon dioxide plus hydrogen. Under them stand the mass, the number of equal turns and the number of waves: 28.01 u, 1 and 1; 18.02 u, 2 and 3; 44.01 u, 2 and 4; 2.02 u, 2 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

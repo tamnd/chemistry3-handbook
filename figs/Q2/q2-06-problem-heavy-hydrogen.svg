@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure q2-06-problem-heavy-hydrogen from figs/Q2/q2-06-problem-heavy-hydrogen.py, function f; fig:ens-problem-heavy -->
-<metadata id="m3-figure">{"name": "q2-06-problem-heavy-hydrogen", "source": "figs/Q2/q2-06-problem-heavy-hydrogen.py", "function": "f", "labels": ["fig:ens-problem-heavy"], "sha256": "ae22c1b667be35df20a2e466ae96098486475e297d0b2a4dee29f14e247aa704", "kind": "energy-profile", "alt": "A valley for the distance of the two atoms, from 50 to 100 picometres, drawn as a parabola. Two horizontal lines are the lowest levels. The upper line belongs to light hydrogen, 26.3 kilojoules per mole above the bottom. The lower line belongs to heavy hydrogen, and its height is asked."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-problem-heavy-hydrogen", "source": "figs/Q2/q2-06-problem-heavy-hydrogen.py", "function": "f", "labels": ["fig:ens-problem-heavy"], "sha256": "a392985a93f7bf6baa15352a46c5c17ab1655f01dbde841b21e3928d422762fa", "kind": "energy-profile", "alt": "A valley for the distance of the two atoms, from 50 to 100 picometres, drawn as a parabola. Two horizontal lines are the lowest levels. The upper line belongs to light hydrogen, 26.3 kilojoules per mole above the bottom. The lower line belongs to heavy hydrogen, and its height is asked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

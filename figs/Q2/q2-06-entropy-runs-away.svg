@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure q2-06-entropy-runs-away from figs/Q2/q2-06-entropy-runs-away.py, function f; fig:ens-entropy-runs-away -->
-<metadata id="m3-figure">{"name": "q2-06-entropy-runs-away", "source": "figs/Q2/q2-06-entropy-runs-away.py", "function": "f", "labels": ["fig:ens-entropy-runs-away"], "sha256": "b88ad387c1558777729d593b9905e455982f41abe740718b90fc51f789059c86", "kind": "graph", "alt": "Three curves of T times S against the wavenumber on an axis with equal factors from 5 to 400 per centimetre. The spring rises without limit to the left: 4.3 kilojoules per mole at 100, 8.3 at 20, 10.0 at 10. The free turn rises more slowly. The mix follows the spring on the right of 100 and the free turn on the left: 5.6 at 20 and 6.4 at 10."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-entropy-runs-away", "source": "figs/Q2/q2-06-entropy-runs-away.py", "function": "f", "labels": ["fig:ens-entropy-runs-away"], "sha256": "ed4a023aa725761fca5c843f125895740aedc690589094f5f000b3eb771e60b1", "kind": "graph", "alt": "Three curves of T times S against the wavenumber on an axis with equal factors from 5 to 400 per centimetre. The spring rises without limit to the left: 4.3 kilojoules per mole at 100, 8.3 at 20, 10.0 at 10. The free turn rises more slowly. The mix follows the spring on the right of 100 and the free turn on the left: 5.6 at 20 and 6.4 at 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

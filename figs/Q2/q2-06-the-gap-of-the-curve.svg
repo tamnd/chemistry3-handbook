@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-06-the-gap-of-the-curve from figs/Q2/q2-06-the-gap-of-the-curve.py, function f; fig:ens-too-high-and-why -->
-<metadata id="m3-figure">{"name": "q2-06-the-gap-of-the-curve", "source": "figs/Q2/q2-06-the-gap-of-the-curve.py", "function": "f", "labels": ["fig:ens-too-high-and-why"], "sha256": "0e9e2824dda89100462b50051de47c9a077974f71cc9dc449c4ae10739b606da", "kind": "graph", "alt": "Three lines, one for each wave of water, with a filled circle at the band and a ring at the wave of the curvature. Bend: 1595 and 1649 per centimetre, a gap of 54. Stretch in step: 3657 and 3832, a gap of 175. Stretch against: 3756 and 3943, a gap of 187."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-the-gap-of-the-curve", "source": "figs/Q2/q2-06-the-gap-of-the-curve.py", "function": "f", "labels": ["fig:ens-too-high-and-why"], "sha256": "a4e41f60a42e076dfe3d25e34354e3f0100887dfce0b234e15189f6ce896f1f2", "kind": "graph", "alt": "Three lines, one for each wave of water, with a filled circle at the band and a ring at the wave of the curvature. Bend: 1595 and 1649 per centimetre, a gap of 54. Stretch in step: 3657 and 3832, a gap of 175. Stretch against: 3756 and 3943, a gap of 187."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

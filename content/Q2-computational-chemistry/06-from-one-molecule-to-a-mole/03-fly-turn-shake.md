@@ -70,7 +70,7 @@ The energy is zero because we count from the bottom of the valley. The last line
 ## The shape of the body {#sec:ens-shape}
 
 ::: figure fig:ens-turn-from-a-shape {fig=q2-06-turn-from-a-shape width=1}
-A water molecule and its three axes, with the constant of turning of each [@cccbdb2022]. The axis with atoms far away from it has the small constant. Small constants mean narrow steps, many states and more entropy.
+Three molecules at one scale with their constants of turning [@cccbdb2022; @huberherzberg2026] and the entropy that they give. A line of atoms has one constant, and water has three. An axis with heavy atoms far away from it has a small constant. Small constants mean narrow steps, many states and more entropy.
 :::
 
 A program gets the constants of turning from the places of the atoms and their masses. So an error of a bond length goes into them. How much does it matter? $B$ goes with $1/r^2$. If a bond is 1 % too long, $B$ of $\ce{N2}$ is 2 % too small, and the entropy grows by $R\times0.02 = 0.17$ J/(mol K). That is 0.05 kJ/mol in $TS$. *A usual error of a structure does not hurt an entropy.*

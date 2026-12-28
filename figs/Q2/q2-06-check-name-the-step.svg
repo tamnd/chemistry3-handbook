@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure q2-06-check-name-the-step from figs/Q2/q2-06-check-name-the-step.py, function f; fig:ens-check-name-the-step -->
-<metadata id="m3-figure">{"name": "q2-06-check-name-the-step", "source": "figs/Q2/q2-06-check-name-the-step.py", "function": "f", "labels": ["fig:ens-check-name-the-step"], "sha256": "dbf2a59a6c9e75d3a2815d2db3e696fdd71e76ad0a60527fb366db5b210eeb8f", "kind": "drawing", "alt": "A table with five numbers in kilojoules per mole and an empty column for the name of the step. A 2.5, B minus 55.6, C 113.4, D 67.9, E 7.5."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-check-name-the-step", "source": "figs/Q2/q2-06-check-name-the-step.py", "function": "f", "labels": ["fig:ens-check-name-the-step"], "sha256": "7ddef8357b72cf734d41cfba8984b5a071d9d00484c8df085de5d12e2005eba6", "kind": "drawing", "alt": "A table with five numbers in kilojoules per mole and an empty column for the name of the step. A 2.5, B minus 55.6, C 113.4, D 67.9, E 7.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

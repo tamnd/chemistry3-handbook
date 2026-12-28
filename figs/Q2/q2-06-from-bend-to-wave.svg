@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure q2-06-from-bend-to-wave from figs/Q2/q2-06-from-bend-to-wave.py, function f; fig:ens-from-bend-to-wave -->
-<metadata id="m3-figure">{"name": "q2-06-from-bend-to-wave", "source": "figs/Q2/q2-06-from-bend-to-wave.py", "function": "f", "labels": ["fig:ens-from-bend-to-wave"], "sha256": "039a8f79d038dab412e9bb34fb80e3e3a23772fbb067b90961751860fda466d4", "kind": "drawing", "alt": "Three boxes with arrows between them. The first has a steep valley, the bend of the surface, 2295 newton per metre for nitrogen. The second has two atoms on a spring, with the moving mass 7.00 u. The third has a wave, 2359 per centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-from-bend-to-wave", "source": "figs/Q2/q2-06-from-bend-to-wave.py", "function": "f", "labels": ["fig:ens-from-bend-to-wave"], "sha256": "876fa8c0b29621331fb332437ac3d7200cf6e6ef1e57bddd5b8ce626c098e95b", "kind": "drawing", "alt": "Three boxes with arrows between them. The first has a steep valley, the bend of the surface, 2295 newton per metre for nitrogen. The second has two atoms on a spring, with the moving mass 7.00 u. The third has a wave, 2359 per centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

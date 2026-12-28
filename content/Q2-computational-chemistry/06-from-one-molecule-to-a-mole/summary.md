@@ -13,7 +13,7 @@ The staircase from $E$ to $G$. On each step stands what it adds, and under it wh
 - *207 cm⁻¹ is the measure of a warm day.* A wave far above it gives no entropy, and a wave far below it gives much (@sec:ens-three-sums).
 - *Two gaps* lie between a computed harmonic wave and a band: the method, and the curve that is no parabola (@sec:ens-two-gaps).
 - *Only at a place without slope,* and with the same method for the structure and the waves (@law:ens-minimum-only).
-- *A tilted line is the entropy, a flat one is the energy.* So you can split the misfit of a constant (@eq:ens-misfit).
+- *A tilted line is the entropy, a flat one is the energy.* So you can split the misfit of a constant with @eq:ens-misfit.
 - *The entropy of a soft spring has no roof.* The entropy of a real twist has one (@law:ens-low-wave).
 - *A repair is a choice.* Name the rule and its limit (@def:ens-quasi-harmonic).
 - *1 bar or 1 mol/L* is 7.96 kJ/mol for each mole of gas, and in a reaction $\Delta n$ times this (@law:ens-change-of-state).
