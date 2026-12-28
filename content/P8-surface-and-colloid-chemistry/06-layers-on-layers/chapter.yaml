@@ -1,0 +1,7 @@
+title: "Layers on Layers"
+budget: 42
+concepts: [multilayer-adsorption, monolayer-capacity, bet-isotherm, bet-area]
+figures: [p8-06-opening-spoon-and-house, p8-06-three-views-layers, p8-06-cold-tube, p8-06-silica-points, p8-06-look-here-first, p8-06-knee-close, p8-06-check-no-knee, p8-06-stairs, p8-06-balance-of-each-layer, p8-06-sum-of-the-row, p8-06-what-c-does, p8-06-strong-floor-weak-stairs, p8-06-equation-and-silica, p8-06-straight-form, p8-06-size-of-one-nitrogen, p8-06-molecules-to-metres, p8-06-sum-in-four-lines, p8-06-check-units, p8-06-choose-the-window, p8-06-negative-c, p8-06-rouquerol-curve, p8-06-four-rules, p8-06-windows-of-four-solids, p8-06-areas-of-61, p8-06-one-case-far-apart, p8-06-what-to-write-down, p8-06-hole-with-room-for-two, p8-06-rough-line-longer, p8-06-other-gases, p8-06-water-in-food, p8-06-lab-ten-windows, p8-06-lab-mcm41, p8-06-error-true-area, p8-06-summary-bet, p8-06-problem-three-knees, p8-06-problem-line, p8-06-problem-product, p8-06-problem-tablet, p8-06-problem-two-labs, p8-06-history-1938]
+sims: []
+data: [P8/nitrogen-on-silica, P8/nitrogen-on-nay, P8/nitrogen-on-carbon, P8/nitrogen-on-mcm41, P8/betsi-isotherms]
+sources: [betsi2026, bobbin2024, osterrieth2022, osuemmett2026, pygaps2026, rossini1952]

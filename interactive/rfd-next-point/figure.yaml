@@ -1,0 +1,40 @@
+# T6, chapter 2. The two fits of the opening table, and one more reading (figs/T6/t6-02-next-point.py). The constants are the rounded ones of
+# the example: 0.0175 per minute for the first order, and 0.0205 per minute for the second order.
+inputs:
+  - key: time
+    label: {en: "Time of the next reading, in minutes", vi: "Thời điểm của lần đo tiếp theo, tính bằng phút"}
+    min: 6
+    max: 300
+    step: 6
+    start: 30
+readout:
+  - key: one
+    label: {en: "First order says, mol/L", vi: "Bậc một cho, mol/L"}
+    digits: 3
+  - key: two
+    label: {en: "Second order says, mol/L", vi: "Bậc hai cho, mol/L"}
+    digits: 3
+  - key: gap
+    label: {en: "Gap, in errors of 0.01 mol/L", vi: "Khoảng cách, tính bằng số lần sai số 0.01 mol/L"}
+    digits: 1
+say:
+  blind:
+    en: "Both laws say nearly the same here. This reading cannot choose."
+    vi: "Ở đây hai định luật nói gần như nhau. Lần đo này không chọn được."
+  hint:
+    en: "The laws part. One reading gives a hint, and a repeat would help."
+    vi: "Hai định luật tách nhau. Một lần đo cho gợi ý, và đo lặp lại sẽ có ích."
+  clear:
+    en: "The gap is several errors wide. One reading can tell the two laws apart."
+    vi: "Khoảng cách rộng bằng nhiều lần sai số. Một lần đo phân biệt được hai định luật."
+checks:
+  - in: {time: 6}
+    out: {one: 0.9003245226, two: 0.8904719501, gap: 0.9852572452, say: blind}
+  - in: {time: 24}
+    out: {one: 0.6570468198, two: 0.6702412869, gap: 1.3194467048, say: blind}
+  - in: {time: 60}
+    out: {one: 0.3499377491, two: 0.4484304933, gap: 9.8492744162, say: clear}
+  - in: {time: 150}
+    out: {one: 0.0724397570, two: 0.2453987730, gap: 17.2959015972, say: clear}
+  - in: {time: 300}
+    out: {one: 0.0052475184, two: 0.1398601399, gap: 13.4612621461, say: clear}

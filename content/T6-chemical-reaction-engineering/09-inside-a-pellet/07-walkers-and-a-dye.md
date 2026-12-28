@@ -59,7 +59,7 @@ Cover this part until you have your strokes.
 | :-- | --: | --: | --: | --: | --: |
 | react, of 30 | 10.0 | 13.6 | 14.7 | 14.9 | 15.0 |
 
-Two groups of three will often be 2 or 3 strokes away from these numbers. If you have a class, add all sheets, and the chance gets quieter.
+With 30 walkers in the long pore, about seven of ten groups land not more than 3 strokes from the mean, and three of ten land further away. If you have a class, add all sheets, and the chance gets quieter.
 
 *Four times the pore, and half more work.* The second cell adds 3.6 walkers, the third 1.1, the fourth 0.2. All four cells after that add a tenth of a walker. In the long pore each cell catches about half as many as the one before it. This is the curve of @fig:pel-four-profiles, made by you.
 
