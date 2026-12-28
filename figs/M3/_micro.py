@@ -6,7 +6,7 @@
     rows(c, polys[3], 1.0, 1.0, 25, 0.12)                 lines at 25 degrees in one grain, for the direction of its rows of atoms
     area(polys[3]), at(seeds, x, y), cuts(seeds, y, 0, 6) the area of a grain, the grain of a point, the cuts of a line with borders
 
-The upper part draws nothing and needs no library, so the program of data/M3/grains-model uses it too. The borders are straight and
+The upper part draws nothing and needs no library. The program of data/M3/grains-model has a copy of five of its functions. The borders are straight and
 the cut is flat: this is a pattern and no picture of a real metal.
 """
 

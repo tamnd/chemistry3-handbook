@@ -13,19 +13,67 @@ Date of the first run: 2026-12-28.
 
 import csv
 import io
+import math
 import random
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[2] / "figs" / "M3"))
-from _micro import area, at, cells, starts  # noqa: E402
-
 SIDE, GRAINS, SEED, LIMIT = 20.0, 60, 3, 0.315
 NETS = {"first": (1.0, 1.0), "second": (0.3, 1.6), "third": (1.7, 0.5)}      # the lower left point of the net of 10 x 10 points, 2 steps apart
 FULL = 3.987                                                                 # g/cm3, alumina without pores (wikipediaaluminiumoxide2026)
 BLOCKS = {"A": (7.90, 20, 20, 5, 0.00), "B": (8.64, 30, 20, 4, 0.20), "C": (12.00, 25, 25, 8, 1.95),
           "D": (15.15, 40, 10, 10, 0.02), "E": (22.60, 50, 50, 2, 0.01), "F": (6.73, 15, 15, 15, 0.10)}      # g, mm, mm, mm, g of water
+
+
+# The five functions below are the same as in figs/M3/_micro.py, so this folder stands without the figures.
+def clip(poly, a, b, c):
+    """The part of a polygon with a x + b y <= c."""
+    out = []
+    for i, p in enumerate(poly):
+        q = poly[(i + 1) % len(poly)]
+        u, v = a * p[0] + b * p[1] - c, a * q[0] + b * q[1] - c
+        if u <= 0:
+            out.append(p)
+        if u * v < 0:
+            t = u / (u - v)
+            out.append((p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])))
+    return out
+
+
+def cells(seeds, w, h):
+    """The Voronoi cell of each seed in the box from 0 to w and 0 to h."""
+    res = []
+    for i, (x, y) in enumerate(seeds):
+        poly = [(0, 0), (w, 0), (w, h), (0, h)]
+        for d, j in sorted((math.dist((x, y), s), j) for j, s in enumerate(seeds) if j != i):
+            if not poly or d / 2 > max(math.dist((x, y), p) for p in poly):
+                break
+            u, v = seeds[j]
+            poly = clip(poly, u - x, v - y, (u * u + v * v - x * x - y * y) / 2)
+        res.append(poly)
+    return res
+
+
+def area(poly):
+    return abs(sum(p[0] * q[1] - q[0] * p[1] for p, q in zip(poly, poly[1:] + poly[:1]))) / 2
+
+
+def starts(n, w, h, seed, near=0.7):
+    """n seeds that keep a distance: near = 1 would be nearly a regular pattern."""
+    r, res, gap = random.Random(seed), [], near * math.sqrt(w * h / n)
+    while len(res) < n:
+        p = (r.uniform(0, w), r.uniform(0, h))
+        if all(math.dist(p, s) > gap for s in res):
+            res.append(p)
+        else:
+            gap *= 0.9995
+    return res
+
+
+def at(seeds, x, y):
+    """The number of the grain in which a point lies."""
+    return min(range(len(seeds)), key=lambda i: (seeds[i][0] - x) ** 2 + (seeds[i][1] - y) ** 2)
 
 
 def pattern():
