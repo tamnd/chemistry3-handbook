@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và các quy tắc
 source: content/P6-statistical-thermodynamics/00-front/03-p6-kit.md
-source_hash: 96ce3d9c
+source_hash: b1a06966
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Không bài nào của tập này có lửa, bếp điện, khí hay dây cao su
 - **Gọi số cấp cứu ngay lập tức** nếu có người khó thở, gọi không tỉnh hoặc co giật. Cũng làm như vậy nếu có thể có người đã nuốt phải pin cúc áo. Không đợi đến khi có dấu hiệu, và không gây nôn cho người ấy [@poisoncontrolfirstaid2026].
 - **Có người đã nuốt một viên nam châm, một hạt cườm hay một đồng xu, hoặc có vật như thế mắc trong mũi hay trong tai:** đi khám bác sĩ ngay, và đừng cố kéo nó ra.
 - **Có người đã uống nước muối của bài thực hành:** gọi trung tâm chống độc ngay.
-- **Nước muối vào mắt:** rửa mắt dưới dòng nước sạch đang chảy. Nếu rửa xong mà mắt vẫn đau, hãy hỏi bác sĩ.
+- **Nước muối vào mắt:** rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026]. Nếu rửa xong mà mắt vẫn đau, hãy hỏi bác sĩ.
 - **Nếu không chắc, cứ gọi.**
 
 ## Những chất khí bạn chỉ đọc tên {#sec:p6-only-names}

@@ -49,7 +49,7 @@ The rules in ten pictures.
 - **Call the emergency number at once** if somebody has trouble breathing or does not wake up. Do the same if somebody has swallowed, or may have swallowed, a battery, an LED or a resistor. Do not wait for signs, and do not make the person vomit [@poisoncontrolfirstaid2026].
 - **A band has hit an eye:** a doctor must look at it on the same day, also when it does not hurt.
 - **An eye still sees spots** some minutes after the lamps: a doctor must look at it.
-- **Salt in an eye:** rinse at once with much running water, and take contact lenses out if this is easy. Call the poison centre while the water runs [@poisoncontrol2026].
+- **Salt in an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Something gets warm or smells** in the circuit: take the batteries out of the holder.
 - **If you are not sure, call.**
 
