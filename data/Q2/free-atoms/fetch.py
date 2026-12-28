@@ -14,8 +14,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FILE = os.path.join(HERE, "extract", "energies.csv")
 HEAD = ["method", "set", "atom", "functions", "energy_Eh"]
 SPIN = {"H": 1, "C": 2, "N": 3, "O": 2}                   # unpaired electrons of the atom in its lowest state
-METHODS = [("HF", "sto-3g"), ("HF", "def2-tzvp"), ("LDA", "def2-tzvp"), ("PBE", "def2-tzvp"), ("B3LYP", "6-31g*"), ("B3LYP", "def2-tzvp"),
-           ("B3LYP-D4", "def2-tzvp"), ("PBE0", "def2-tzvp"), ("wB97X-V", "def2-tzvp"), ("MP2", "cc-pvtz"), ("CCSD(T)", "cc-pvtz")]
+METHODS = [("HF", "sto-3g"), ("HF", "def2-tzvp"), ("PBE", "def2-tzvp"), ("B3LYP", "6-31g*"), ("B3LYP", "def2-tzvp"),
+           ("B3LYP-D4", "def2-tzvp"), ("wB97X-V", "def2-tzvp"), ("MP2", "cc-pvtz"), ("CCSD(T)", "cc-pvtz")]
 
 
 def table():
@@ -52,7 +52,7 @@ def energy(atom, method, basis):
         c = cc.UCCSD(f, frozen=1).run()
         return m.nao, c.e_tot + c.ccsd_t()
     k = dft.UKS(m)
-    k.xc = {"LDA": "LDA,VWN", "B3LYP-D4": "B3LYP"}.get(method, method)
+    k.xc = {"B3LYP-D4": "B3LYP"}.get(method, method)
     k.grids.level = 4
     if method.endswith("-D4"):
         k.disp = "d4"
