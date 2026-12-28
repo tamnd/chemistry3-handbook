@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure q2-06-flight-from-a-mass from figs/Q2/q2-06-flight-from-a-mass.py, function f; fig:ens-flight-from-a-mass -->
-<metadata id="m3-figure">{"name": "q2-06-flight-from-a-mass", "source": "figs/Q2/q2-06-flight-from-a-mass.py", "function": "f", "labels": ["fig:ens-flight-from-a-mass"], "sha256": "e3c2d7bc45a5c07c01ba521bc60763787d0723b191405debbe75d565e12124e0", "kind": "graph", "alt": "A straight line on a mass axis with equal factors from 2 to 64 u. Hydrogen has 117.6, helium 126.2, methane 143.5, neon 146.3, nitrogen 150.4, argon 154.8 and butane 159.5 joules per kelvin and mole. Each doubling of the mass adds 8.6."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-flight-from-a-mass", "source": "figs/Q2/q2-06-flight-from-a-mass.py", "function": "f", "labels": ["fig:ens-flight-from-a-mass"], "sha256": "eb210aced6b0cf8b925e7f6f8766e1fbaadae076e1bd6802beee171ddc76c5f6", "kind": "graph", "alt": "A straight line on a mass axis with equal factors from 2 to 64 u. Hydrogen has 117.6, helium 126.2, methane 143.5, neon 146.3, nitrogen 150.4, argon 154.8 and butane 159.5 joules per kelvin and mole. Each doubling of the mass adds 8.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

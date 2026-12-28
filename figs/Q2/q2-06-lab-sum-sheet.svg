@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure q2-06-lab-sum-sheet from figs/Q2/q2-06-lab-sum-sheet.py, function f; fig:ens-lab-sheet -->
-<metadata id="m3-figure">{"name": "q2-06-lab-sum-sheet", "source": "figs/Q2/q2-06-lab-sum-sheet.py", "function": "f", "labels": ["fig:ens-lab-sheet"], "sha256": "972e742f72b569cdbdf6cb63e6c425caa6b8372bc2b33f5dc3ebb024570e7927", "kind": "drawing", "alt": "An empty sheet with seven lines for nitrogen and for carbon monoxide. 1: logarithm of the mass. 2: 12.472 times line 1 plus 108.86. 3: 207.22 divided by s times B. 4: 8.3145 times the logarithm of line 3 plus 1. 5: the wave divided by 207.22. 6: the shaking from line 5. 7: the sum of lines 2, 4 and 6. The spaces for the numbers are empty."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-lab-sum-sheet", "source": "figs/Q2/q2-06-lab-sum-sheet.py", "function": "f", "labels": ["fig:ens-lab-sheet"], "sha256": "3c8d3fadbd9b4304df253e3177755a4b65d8a0e7b66fa34f0b8b08a6a15aa89a", "kind": "drawing", "alt": "An empty sheet with seven lines for nitrogen and for carbon monoxide. 1: logarithm of the mass. 2: 12.472 times line 1 plus 108.86. 3: 207.22 divided by s times B. 4: 8.3145 times the logarithm of line 3 plus 1. 5: the wave divided by 207.22. 6: the shaking from line 5. 7: the sum of lines 2, 4 and 6. The spaces for the numbers are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

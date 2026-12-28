@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure q2-06-sum-for-water from figs/Q2/q2-06-sum-for-water.py, function f; fig:ens-sum-for-water -->
-<metadata id="m3-figure">{"name": "q2-06-sum-for-water", "source": "figs/Q2/q2-06-sum-for-water.py", "function": "f", "labels": ["fig:ens-sum-for-water"], "sha256": "6e6265689cf16925626d5c20ba8ac84b0234a77f3764d0761259f36aedaa8500", "kind": "drawing", "alt": "A table with four lines. Flight: from the mass 18.0106 u, 144.91. Turn: from the constants 27.877, 14.512 and 9.285 per centimetre and s = 2, 43.77. Shaking: from the waves 3657, 1595 and 3756 per centimetre, 0.03. Together 188.7, and measured 188.84 joules per kelvin and mole."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-sum-for-water", "source": "figs/Q2/q2-06-sum-for-water.py", "function": "f", "labels": ["fig:ens-sum-for-water"], "sha256": "4bbd4f0b988d8e29363950af5732e8fade7326b69b75909f62d058c2165b0d98", "kind": "drawing", "alt": "A table with four lines. Flight: from the mass 18.0106 u, 144.91. Turn: from the constants 27.877, 14.512 and 9.285 per centimetre and s = 2, 43.77. Shaking: from the waves 3657, 1595 and 3756 per centimetre, 0.03. Together 188.7, and measured 188.84 joules per kelvin and mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

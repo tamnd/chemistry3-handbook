@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure q2-06-summary-staircase from figs/Q2/q2-06-summary-staircase.py, function f; fig:ens-summary -->
-<metadata id="m3-figure">{"name": "q2-06-summary-staircase", "source": "figs/Q2/q2-06-summary-staircase.py", "function": "f", "labels": ["fig:ens-summary"], "sha256": "7694f539d887fce5429967a4184502653761c5f8d79c01ee4ae55790501f5f47", "kind": "drawing", "alt": "Stairs from left to right. From E a step goes up by the zero-point energy to E0, a step up by the heat, a step up by RT to H, and a long step down by T times S to G. Under the stairs stands what each step needs: the waves, the waves and the temperature, the temperature, and mass, shape and waves."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-summary-staircase", "source": "figs/Q2/q2-06-summary-staircase.py", "function": "f", "labels": ["fig:ens-summary"], "sha256": "7772bf410bcc9bee313f309fb2e4fecdea4aefdab0c1d18739af49c67b945249", "kind": "drawing", "alt": "Stairs from left to right. From E a step goes up by the zero-point energy to E0, a step up by the heat, a step up by RT to H, and a long step down by T times S to G. Under the stairs stands what each step needs: the waves, the waves and the temperature, the temperature, and mass, shape and waves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -235,7 +235,7 @@
 <use xlink:href="#glyph-1-9" x="235.045" y="33.885"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="306.195" y="168.221"/>
+<use xlink:href="#glyph-1-10" x="311.625" y="147.885"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-2-10" x="17.283" y="175.175"/>

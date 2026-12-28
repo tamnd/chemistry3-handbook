@@ -15,6 +15,7 @@ K_B, H, N_A, U, LIGHT = 1.380649e-23, 6.62607015e-34, 6.02214076e23, 1.660539068
 R, ROOM, BAR = K_B * N_A, 298.15, 1e5
 HC_K = H * LIGHT / K_B                  # 1.4388 K for one 1/cm
 WAVE = H * LIGHT * N_A / 1000           # kJ/mol of one 1/cm
+RUNS = os.path.join(HERE, "..", "..", "data", "Q2")
 KJ = 2625.4996                          # kJ/mol of one hartree
 MASS = {"H": 1.008, "C": 12.011, "N": 14.007, "O": 15.999, "Ne": 20.180, "Ar": 39.95, "He": 4.0026}
 
@@ -85,5 +86,5 @@ def in_a_well(wave_high, b, fold=3, size=60, levels=False, t=ROOM):
 
 
 def table(folder, name):
-    with open(os.path.join(HERE, "..", "..", "data", "Q2", folder, "extract", name + ".csv"), encoding="utf-8", newline="") as f:
+    with open(os.path.join(RUNS, folder, "extract", name + ".csv"), encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))

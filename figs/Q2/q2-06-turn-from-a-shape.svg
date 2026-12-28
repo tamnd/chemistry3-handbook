@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure q2-06-turn-from-a-shape from figs/Q2/q2-06-turn-from-a-shape.py, function f; fig:ens-turn-from-a-shape -->
-<metadata id="m3-figure">{"name": "q2-06-turn-from-a-shape", "source": "figs/Q2/q2-06-turn-from-a-shape.py", "function": "f", "labels": ["fig:ens-turn-from-a-shape"], "sha256": "ba58e73d1cd895516b6f684bcbcb35846325943114a4942212d62396fff88078", "kind": "molecule-3d", "alt": "Three molecules at one scale. Carbon monoxide has the constant 1.92 per centimetre and an entropy of turning of 47.2 joules per kelvin and mole. Water has three large constants, 27.9, 14.5 and 9.3, and 43.8. Carbon dioxide is long, its constant is 0.39, and it has 54.7."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-turn-from-a-shape", "source": "figs/Q2/q2-06-turn-from-a-shape.py", "function": "f", "labels": ["fig:ens-turn-from-a-shape"], "sha256": "9fe9f5cc66d7d397912454b89749622d24507b6c8647f5da865ca153e5aa6870", "kind": "molecule-3d", "alt": "Three molecules at one scale. Carbon monoxide has the constant 1.92 per centimetre and an entropy of turning of 47.2 joules per kelvin and mole. Water has three large constants, 27.9, 14.5 and 9.3, and 43.8. Carbon dioxide is long, its constant is 0.39, and it has 54.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
