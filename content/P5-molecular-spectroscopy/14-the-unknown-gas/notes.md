@@ -24,7 +24,7 @@ Bottle E and strip 6 come from a plate that Franco Rasetti took in 1929, one yea
 
 *The noise* in the figures is made by a program with a fixed start, so that everybody gets the same picture. The numbers 7, 50 and 100 of a hundred are from the formula for normal scatter.
 
-*What we did not find.* We looked for studies on how learners put names on infrared spectra of gases, and could read none. So the three wrong ideas of this chapter come from no study, and the pages say so.
+*What we did not find.* We looked for studies on how learners put names on infrared spectra of gases, and could read none. One paper of 2025 asks how students learn the infrared light of organic chemistry [@baxter2025], and we know no more of it than its title. So the three wrong ideas of this chapter come from no study, and the pages say so.
 
 A program computed each printed number a second time. No person has worked them out again on paper, and no person has done the two labs.
 
