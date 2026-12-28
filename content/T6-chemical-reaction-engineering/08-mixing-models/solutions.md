@@ -17,7 +17,7 @@ title: Answers
 :::
 
 ::: answer chk:a-tube-that-smears
-1. The long straight one, the long one with bends, the one of middle length, the short thick one.
+1. C, D, B, A: the long straight one, the long one with bends, the one of middle length, the short thick one.
 2. $\mathrm{Pe}$ doubles, so $\sigma^2/\bar t^{\,2}$ is halved. The mean doubles, so $\sigma^2$ itself doubles, and $\sigma$ grows by the factor 1.4.
 3. $N = 25$ and $\mathrm{Pe}\approx50$.
 :::
