@@ -1,0 +1,1 @@
+- Fixed: the plan of T4 after its second reading. All tables and worked examples were computed again; the share of ammonia at 191 °C, the mean number of deadly accidents with ammonium nitrate and a few small numbers are right now.
