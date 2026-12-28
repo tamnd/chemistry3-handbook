@@ -2,7 +2,7 @@
 title: Two clocks in one crystal
 ---
 
-Radiocarbon is silent after 50,000 years. A granite is a hundred thousand times older. What can you use there? You need a mother that decays slowly enough. You need something that began to hold it at a definite moment. And you need a way to know whether it has lost anything. One small, hard crystal offers all three.
+Radiocarbon is silent after 50,000 years. A granite can be ten thousand times older. What can you use there? You need a mother that decays slowly enough. You need something that began to hold it at a definite moment. And you need a way to know whether it has lost anything. One small, hard crystal offers all three.
 
 ## A guest list with one name on it {#sec:old-guest-list}
 

@@ -36,7 +36,7 @@ title: Answers
 :::
 
 ::: answer chk:gas-in-a-lava
-1. $0.020/0.107 = 0.187$, and times 1,800 this is about 340 million years. The formula gives $1800\ln 1.187 = 308$ million years. Proportion is too large, because some of the mother has gone.
+1. $0.020/0.107 = 0.187$, and times 1,800 this is about 340 million years. The formula gives $1800\ln 1.187 = 309$ million years. Proportion is too large, because some of the mother has gone.
 2. The argon from the air is a fixed small amount. On the left there is hardly any argon from decay, and the fixed amount is most of what one counts. On the right it is lost in the crowd.
 3. $70{,}000{,}000/5700$ is more than 12,000 half-lives. Not one of its own atoms of carbon-14 is left. A laboratory would still find a little, some thousandths, as in a piece of coal. It comes from soil water, from rootlets and from the treatment.
 :::
@@ -63,15 +63,15 @@ title: Answers
 :::
 
 ::: solution exr:old-from-count-to-curve
-- *(a)* The rates 46.8, 48.6 and 51.2 against 60.0 give shares of 0.780, 0.809 and 0.854. The ages are close to 2,000, 1,700 and 1,270 BP.
-- *(b)* The line at 2,000 BP meets the curve around the turn of the era, in one piece: 46 BC to AD 78. The line at 1,700 BP falls on a hump: AD 258 to 281 or AD 328 to 415. The line at 1,270 BP crosses a stretch from AD 669 to 774. All at 95 percent.
-- *(c)* No count is better than the others, all have 25 years. The widths are about 125, 110 in two pieces, and 105 years. The shape of the curve decides, and nobody in the laboratory can change it.
+- *(a)* The rates 46.8, 48.6 and 51.2 against 60.0 give shares of 0.780, 0.810 and 0.853. The ages are close to 2,000, 1,700 and 1,270 BP.
+- *(b)* The line at 2,000 BP meets the curve around the turn of the era, in one piece: 46 BC to AD 78. The line at 1,700 BP falls on a hump: AD 258 to 281 or AD 328 to 415. The line at 1,270 BP crosses a stretch from AD 669 to 774, and two small pieces around AD 800 and 815 hold a few percent more. All at 95 percent.
+- *(c)* No count is better than the others, all have 25 years. The widths are about 125, 110 in two pieces, and 105 years in the main piece. The shape of the curve decides, and nobody in the laboratory can change it.
 :::
 
 ::: solution exr:old-a-letter-of-1850
 - *(a)* It writes 124 BP. Somebody who takes this for a time computes $1950-124 = 1826$. That is 24 years off, and for this century it is not even the worst case.
-- *(b)* No. It is in agreement with the date and proves nothing. With a doubt of 25 years for the count and 10 for the curve, all rings from 1830 to 1930 are within two doubts, and so are many before. The count excludes only a paper made after the bombs, with $F$ above 1.
-- *(c)* Coal has no carbon-14. Its smoke thinned the carbon-14 of the air, and a ring of 1950 looks older than one of 1900. From $103 = -8033\ln(1-p)$ follows $p = 1.3$ percent.
+- *(b)* No. It is in agreement with the date and proves nothing. With a doubt of 25 years for the count and 10 for the curve, all rings from 1830 to 1940 are within two doubts, and so are many before them, back to about 1680. The count excludes a ring of 1950, the years before about 1680, parts of the 18th century, and a paper made after the bombs, with $F$ above 1.
+- *(c)* Coal has no carbon-14. Its smoke thinned the carbon-14 of the air, and a ring of 1950 looks older than one of 1900. With the same air it would look 50 years *younger*, because it has decayed for 50 years less. So the dead carbon makes up for $103+50 = 153$ years. From $153 = -8033\ln(1-p)$ follows $p = 1.9$ percent.
 :::
 
 ::: solution exr:old-mammoth
@@ -101,12 +101,12 @@ title: Answers
 ::: solution exr:old-check-a-sentence
 - *(a)* The laboratory gave an age BP and no year. One year stands there in place of ranges, and without a probability. And it is not said what was dated: not the cloth but the growth of the flax.
 - *(b)* The year 300 BC lies in the younger range, but near its edge. The curve has 2,209 there, 41 years below the count. The years around 370 and around 260 BC fit better.
-- *(c)* For example: "The flax for this cloth grew between 390 and 350 BC or, more likely, between 310 and 205 BC. A laboratory found this from the carbon in a thread." These are 28 words.
+- *(c)* For example: "The flax for this cloth grew between 390 and 350 BC or, more likely, between 310 and 205 BC. A laboratory found this from the carbon in a thread." These are 29 words.
 :::
 
 ::: solution exr:old-three-ranges
 - *(a)* It must cross the same height three times: down, up and down again, with a wave that is higher than the band of the count. For one range it must run through the band once and steeply.
-- *(b)* With a program that uses each tenth year, single counts of ± 20 years get three or more pieces at 68 percent for ages near 0 to 220, 280 to 340, 600 to 640, 1,040 to 1,330, 1,950 to 2,140 and 2,440 to 2,550 BP, and at a few more. Your eye should have found the last 300 years, the waves around 2,100 BP and the flat part around 2,500 BP.
+- *(b)* With a program that uses each tenth year, single counts of ± 20 years get three or more pieces at 68 percent for many ages in these stretches: 0 to 220, 280 to 340, 600 to 640, 900 to 1,000, 1,070 to 1,330, 1,550 to 1,650, 1,950 to 2,280 and 2,430 to 2,540 BP. Some ages between them give only one piece or two, and the list changes a little with the step of the years. Your eye should have found the last 300 years, the waves around 2,200 BP and the flat part around 2,500 BP.
 - *(c)* It is the flat part of the curve (@sec:old-flat-part). All grains from these 350 years have nearly the same share. Look for wood with many rings, for layers in a known order, for pottery of a known style or for coins, or for grains from just before 750 BC, where the curve is steep.
 :::
 

@@ -8,7 +8,7 @@ One strip of linen, one careful count, and two dates about a hundred years apart
 
 A museum sends a small strip of old linen to a laboratory. Three weeks later the answer comes. The flax for this cloth was cut between 390 and 350 BC, *or* between 310 and 205 BC. The laboratory adds a line: the measurement went well, and there is no mistake in it (@fig:old-opening-linen-with-two-dates).
 
-The strip is invented. The answer is not strange, though. Laboratories write such answers every week. In 2024 two archaeologists published the date of a burial in Denmark, and it falls between 350 and 305 BC or between 208 and 156 BC. They looked at everything else that lay there, and had to leave it open [@rosemeadows2024].
+The strip is invented. The answer is not strange, though. Laboratories write such answers every week. In 2024 two archaeologists published the date of a burial in Denmark, and with 68 percent it falls between 350 and 305 BC or between 208 and 156 BC. They looked at everything else that lay there, and had to leave it open [@rosemeadows2024].
 
 *A plant dies once. How can it have two dates?*
 
