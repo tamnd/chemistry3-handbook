@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.04pt" height="234.07pt" viewBox="0 0 357.04 234.07">
 <!-- figure e3-14-problem-forest from figs/E3/e3-14-problems.py, function forest; fig:trl-problem-forest -->
-<metadata id="m3-figure">{"name": "e3-14-problem-forest", "source": "figs/E3/e3-14-problems.py", "function": "forest", "labels": ["fig:trl-problem-forest"], "sha256": "fc7ac6f3befddcc156cfa850ec04e81f78539dd6972dafcf42d17a901c3bf866", "kind": "graph", "alt": "Eight lines with a mark on a scale of ratios from 0.2 to 16 with equal steps for equal factors, and a ninth at the bottom. Studies 1 to 4 and 7 touch the dashed line at 1. Study 5 stands at 4.07, from 1.21 to 13.69, right of 1. Study 8 has the shortest line, study 6 the next. All together: 1.06, from 0.94 to 1.19."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-problem-forest", "source": "figs/E3/e3-14-problems.py", "function": "forest", "labels": ["fig:trl-problem-forest"], "sha256": "603faee6e36fff272716c2c888584dafc4a45a1ab1739d2d5ec8e607d4d8891c", "kind": "graph", "alt": "Eight lines with a mark on a scale of ratios from 0.2 to 16 with equal steps for equal factors, and a ninth at the bottom. Studies 1 to 4 and 7 touch the dashed line at 1. Study 5 stands at 4.07, from 1.21 to 13.69, right of 1. Study 8 has the shortest line, study 6 the next. All together: 1.06, from 0.94 to 1.19."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
