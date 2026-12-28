@@ -2,7 +2,7 @@
 title: An Optimum Is a Race
 ---
 
-Books say that an enzyme has a *best temperature*. For the PPO of an apple from Turkey it is 18 °C [@oktay1995]. For that of a banana it is 30 °C [@unal2007], and for bromelain it is 50 °C [@martins2014] or about 60 °C [@efsa2026bromelain], depending on who measured. Two laboratories, one kind of enzyme, two best temperatures? *Is the best temperature a property of the enzyme at all?*
+Books say that an enzyme has a *best temperature*. For the PPO of the Amasya apple it is 18 °C [@oktay1995]. For that of a banana it is 30 °C [@unal2007], and for bromelain it is 50 °C [@martins2014] or about 60 °C [@efsa2026bromelain], depending on who measured. Two laboratories, one kind of enzyme, two best temperatures? *Is the best temperature a property of the enzyme at all?*
 
 ## Two things go faster at once {#sec:cut-hill}
 

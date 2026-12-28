@@ -21,7 +21,7 @@ Four cases, and only one of them gets brown. The idea "only air" says three time
 ::: misconception mis:cut-lemon-bleaches (Lemon juice bleaches)
 *"The slice with lemon stayed white, so lemon juice makes things white."*
 
-Put the juice on a slice that is brown already. It gets a little paler at best, and it stays brown (@fig:cut-check-lemon). The juice turns back the *quinones*, which come before the brown. It cannot take the large brown molecules apart. And its acid stops the enzyme (@sec:cut-acid). Both of this helps before the brown is there, and hardly after it.
+Put the juice on a slice that is brown already. It gets a little paler at best, and it stays brown (@fig:cut-check-lemon). The juice turns back the *quinones*, which come before the brown. It cannot take the large brown molecules apart. And its acid stops the enzyme (@sec:cut-acid). Both help before the brown is there, and hardly after it.
 
 *A better sentence.* Lemon juice does not remove the brown. It keeps it from being made, and only until its vitamin C is used up or its acid is washed away.
 :::

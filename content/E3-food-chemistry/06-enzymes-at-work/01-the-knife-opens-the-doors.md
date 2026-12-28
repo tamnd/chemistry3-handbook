@@ -12,7 +12,7 @@ So air by itself does not do it. Something else must change when the knife comes
 
 ## A house with rooms {#sec:cut-rooms}
 
-A plant cell is a house with rooms, and each room has a wall of lipid (@def:lip-bilayer). The largest room is the *vacuole*, a bag of water with sugar, acid and other things in it. Among them are *phenols*. A phenol has an OH group on a ring of benzene (@def:arh-phenol). In smaller rooms, the *plastids*, sits an enzyme with the name *polyphenol oxidase* [@wikipediapolyphenoloxidase2026]. This chapter uses the short form PPO. The enzyme takes phenols as its substrate, and the wall between the rooms keeps the two apart.
+A plant cell is a house with rooms, and each room has a wall of lipid (@def:lip-bilayer). The largest room is the *vacuole*, a bag of water with sugar, acid and other things in it. Among them are *phenols*. A phenol has an OH group on a ring of benzene (@sec:whe-phenol). In smaller rooms, the *plastids*, sits an enzyme with the name *polyphenol oxidase* [@wikipediapolyphenoloxidase2026]. This chapter uses the short form PPO. The enzyme takes phenols as its substrate, and the wall between the rooms keeps the two apart.
 
 ::: figure fig:cut-story {fig=e3-06-cut-and-uncut width=1}
 The same two cells three times. *Whole:* the enzyme (red) and the phenols (ochre) are in different rooms, and oxygen (blue) comes from the spaces between the cells. *The knife:* it tears the walls. *A minute later:* all three are in one puddle. Drawn as an idea. The rooms are not to scale.
