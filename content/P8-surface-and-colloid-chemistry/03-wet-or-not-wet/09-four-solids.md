@@ -14,14 +14,14 @@ Six drops with the needle still in them. Below each foot you see the mirror imag
 
 ::: lab lab:wtn-four-solids (A ruler against a machine) {kind=data data=P8/four-solids materials=none}
 
-The first table has the angles of three liquids on four solids. Each number is the mean of two or three pictures at 22 °C. "In front" means that liquid was running into the drop, and "behind" means that it was drawn out.
+The first table has the angles of three liquids on four solids. Each number is the mean of two or three pictures at 22 °C. "In front" means that liquid was running into the drop, and "behind" means that it was drawn out. Where the table says "none", we took no such number from the data.
 
 | Solid | water, in front | behind | glycerol, in front | behind | ethylene glycol, in front | behind |
 | -------------- | -------- | -------- | -------- | -------- | -------- | -------- |
 | Teflon | 107.2° | 87.6° | 102.0° | 80.0° | 81.8° | 56.6° |
-| nylon | 91.0° | 52.5° | 75.2° | – | 57.0° | – |
+| nylon | 91.0° | 52.5° | 75.2° | none | 57.0° | none |
 | acrylic glass | 77.6° | 60.7° | 77.8° | 55.3° | 54.9° | 37.1° |
-| glass | 43.7° | – | 53.1° | – | 27.7° | – |
+| glass | 43.7° | none | 53.1° | none | 27.7° | none |
 
 The tensions are 72.5 mN/m for water, 63.4 for glycerol and 48.4 for ethylene glycol [@dropletlabtensions2026].
 

@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-Take 72.7 mN/m, 998 kg/m³ and 1.00 mPa s for water at 20 °C, and $g = \qty{9.81}{m/s^2}$. For all short tubes of water in this chapter you can use $h\,r = \qty{14.9}{mm^2}$. Each problem has a full solution in the next part.
+Take 72.7 mN/m, 998 kg/m³ and 1.00 mPa s for water at 20 °C [@iapws2014; @iapws2011], and $g = \qty{9.81}{m/s^2}$. For all short tubes of water in this chapter you can use $h\,r = \qty{14.9}{mm^2}$. Each problem has a full solution in the next part.
 
 ## Short ones {#sec:wtn-short-ones}
 
@@ -75,7 +75,7 @@ Which of the four drops in @fig:wtn-problem-four-panes run down? The number $k$ 
 :::
 
 ::: figure fig:wtn-problem-mercury {fig=p8-03-problem-mercury width=0.6}
-A glass tube in mercury, as a model on paper. Nobody handles mercury for this problem, because its vapour is poisonous.
+A glass tube in mercury, as a model on paper. Nobody handles mercury for this problem, because its vapour is poisonous [@epamercuryhealth2026].
 :::
 
 ::: exercise exr:wtn-mercury-down {level=2 kind=derivation}

@@ -28,6 +28,7 @@ Read this first. The lab uses a teaspoon of tap water. The dangers are a squirt,
 - **Eyes:** both wear safety glasses while the syringe is in use, because a hard push makes it squirt. It points down at the floor of the drop. Nobody bends over it.
 - **The syringe:** it is new and never had a needle. A small cap on its tip goes into the bin at once, because a small child can choke on it. Write "lab" on the syringe. It never goes back to food or medicine.
 - **The phone:** it lies on two books, an arm's length from the cup of water, and it is not plugged in. A cable and water must stay apart.
+- **The lamp:** only a cool LED lamp. It stands at least a hand's width from the white sheet and from every paper, and an arm's length from the cup of water.
 - **The cup under the drop:** it is of plastic, not of glass, because it stands upside down and may fall.
 - **The leaf:** it is lab material as soon as it lies on the table. Nobody eats it, and it does not go back to the rest of the cabbage.
 - **Drink:** write "lab, do not drink" on the cup of water before the water goes in.
@@ -36,11 +37,11 @@ Read this first. The lab uses a teaspoon of tap water. The dangers are a squirt,
 
 :::
 
-**On the table.** A new plastic syringe of 5 mL. A cup with a teaspoon of tap water. The five floors: a flat plastic dish turned over, a clear plastic cup turned over, a strip of baking paper, a strip of writing paper, and a flat piece of the outer side of a cabbage leaf. A ruler. A phone with a camera, two books, a lamp or a window, a sheet of white paper as a background, a dry cloth.
+**On the table.** A new plastic syringe of 5 mL. A cup with a teaspoon of tap water. The five floors: a flat plastic dish turned over, a clear plastic cup turned over, a strip of baking paper, a strip of writing paper, and a flat piece of the outer side of a cabbage leaf. A ruler. A phone with a camera, two books, a cool LED lamp or a window, a sheet of white paper as a background, a dry cloth.
 
 1. Wash the dish and the cup with water and let them dry. Do not touch the places where the drops will lie. Do not wipe the leaf.
 2. Put the first floor on the table near its edge. Stand the white sheet behind it. Lay the phone on the books, on its long side, so that the lens is at the height of the floor. It should look along the floor and not down on it.
-3. Fill the syringe and push the air out. Push until a small drop hangs at the tip. Bring it down until it touches the floor, and lift the tip away. The drop should be 3 to 5 mm wide.
+3. Fill the syringe. Hold the tip over the cup of water, away from both faces, and push the air out slowly. Then push until a small drop hangs at the tip. Bring it down until it touches the floor, and lift the tip away. The drop should be 3 to 5 mm wide.
 4. Hold the ruler beside the drop, at the same distance from the phone. Take a picture at once.
 5. Take the next drop on a dry place. Set five drops on each floor. On the leaf the drop may roll away or go up again with the syringe. Write this down, too. It is a result.
 6. On a computer or on a print, measure the height $h$ and the width $w$ of the foot, in the same unit. Any unit is good, for only the ratio counts. Measure to one fiftieth of the width.
@@ -78,7 +79,7 @@ We print no angle for your dish, your cup or your papers, because we have no mea
 ## What decides the result {#sec:wtn-what-decides}
 
 - **The height of the lens.** If the phone looks down on the drop, the front of the foot hides the edge, and the drop seems flatter or rounder than it is. Look for the mirror image of the drop in a shiny floor. The rim is where drop and mirror image meet.
-- **The foot of a round drop.** Above 90° the foot is narrower than the drop. It lies in the shadow. A lamp behind the white sheet helps.
+- **The foot of a round drop.** Above 90° the foot is narrower than the drop. It lies in the shadow. A cool LED lamp behind the white sheet, a hand's width away, helps.
 - **Dirt.** One touch of a finger changes the outermost molecules, and the drop sees nothing else.
 - **The way the drop came.** A drop that has just run out shows the large angle, and a drop that dries shows a smaller one (@def:wtn-hysteresis).
 

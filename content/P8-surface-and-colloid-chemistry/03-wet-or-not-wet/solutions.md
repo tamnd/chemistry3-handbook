@@ -82,7 +82,7 @@ The place of the greasy plate is the least certain one. The angle depends on how
 :::
 
 ::: solution exr:wtn-one-square
-(a) Teflon: $72.7\times(1+\cos 107.2°) = \qty{51}{mJ/m^2}$. For 1 cm² this is $51\times10^{-3}\times10^{-4} = \qty{5.1}{\mu J}$. Glass: $72.7\times(1+\cos 43.7°) = \qty{125}{mJ/m^2}$, so 12.5 µJ.
+(a) Teflon: $72.7\times(1+\cos 107.2°) = \qty{51}{mJ/m^2}$. For 1 cm² this is $51\times10^{-3}\times10^{-4} = \qty{5.1e-6}{J}$, or 5.1 µJ. Glass: $72.7\times(1+\cos 43.7°) = \qty{125}{mJ/m^2}$, so 12.5 µJ.
 
 (b) The drop weighs $50\times10^{-9}\times998\times9.81 = \qty{4.9e-4}{N}$. So $h = 5.1\times10^{-6}/4.9\times10^{-4} = \qty{0.010}{m}$, one centimetre.
 
@@ -260,9 +260,9 @@ Put the height of 1 m and the pull of 1.5 MPa into the same formula, $\Delta p =
 :::
 
 ::: solution exr:wtn-soil
-(a) $r < 14.9\times10^{-6}/1 = \qty{15}{\mu m}$.
+(a) $r < 14.9\times10^{-6}/1 = \qty{1.5e-5}{m}$, or 15 µm.
 
-(b) $r > 2\times0.0727/(1.5\times10^{6}) = \qty{0.10}{\mu m}$.
+(b) $r > 2\times0.0727/(1.5\times10^{6}) = \qty{1.0e-7}{m}$, or 0.10 µm.
 
 (c) The gap is a tenth of the grain, so the grains have between 1 µm and 150 µm.
 
