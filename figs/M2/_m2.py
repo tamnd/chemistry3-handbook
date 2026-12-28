@@ -106,6 +106,7 @@ class Scene:
         self.up = math.sin(b) * away + math.cos(b) * np.array([0.0, 0.0, 1.0])
         self.eye = -math.cos(b) * away + math.sin(b) * np.array([0.0, 0.0, 1.0])
         self.middle, self.parts = np.asarray(middle, float) @ self.cell, []
+        self.rods, self.rooms = [], []                      # the lines before the cut, and the balls as (middle, radius) in space
 
     def on(self, p):
         """The point p of the cell on the page, in centimetres."""
@@ -116,6 +117,7 @@ class Scene:
         return float((np.asarray(p, float) @ self.cell - self.middle) @ self.eye)
 
     def ball(self, p, symbol, r=0.13, charge=0, show="symbol", pale=False):
+        self.rooms.append((np.asarray(p, float) @ self.cell, r))
         self.parts.append((self.deep(p), 2, ("ball", self.on(p), symbol, r * self.k, charge, show, pale)))
 
     def point(self, p, r=0.09, colour="ink"):
@@ -125,11 +127,32 @@ class Scene:
         self.parts.append((self.deep(p), 2, ("ring", self.on(p), r * self.k)))
 
     def line(self, p, q, colour="ink", width=0.8, dash="solid", n=6):
-        p, q = np.asarray(p, float), np.asarray(q, float)
-        n = 1 if dash != "solid" else n
-        for i in range(n):
-            a, b = p + (q - p) * i / n, p + (q - p) * (i + 1) / n
-            self.parts.append((self.deep((a + b) / 2) - 1e-3, 1, ("line", self.on(a), self.on(b), colour, width, dash)))
+        self.rods.append((np.asarray(p, float), np.asarray(q, float), colour, width, dash, 1 if dash != "solid" else n))
+
+    def free(self, p, q):
+        """The parts of the line from p to q that lie outside all balls, as pairs of shares from 0 to 1."""
+        a, d = p @ self.cell, (q - p) @ self.cell
+        hidden = []
+        for m, r in self.rooms:
+            half, square = (a - m) @ d / (d @ d), ((a - m) @ (a - m) - r * r) / (d @ d)
+            if half * half > square:
+                w = math.sqrt(half * half - square)
+                hidden.append((-half - w, -half + w))
+        out, at = [], 0.0
+        for u, v in sorted(hidden):
+            if min(u, 1.0) > at:
+                out.append((at, min(u, 1.0)))
+            at = max(at, v)
+        return [*out, (at, 1.0)] if at < 1 else out
+
+    def cut(self):
+        """Put the free parts of all lines among the other parts, in short pieces, so that each piece has its own depth."""
+        for p, q, colour, width, dash, n in self.rods:
+            for u, v in self.free(p, q):
+                for i in range(n):
+                    a, b = (p + (q - p) * (u + (v - u) * j / n) for j in (i - 0.02 * (i > 0), i + 1))
+                    self.parts.append((self.deep((a + b) / 2) - 1e-3, 1, ("line", self.on(a), self.on(b), colour, width, dash)))
+        self.rods, self.rooms = [], []
 
     def arrow(self, p, q, colour="ink", width=1.4):
         self.parts.append((self.deep(q) + 0.05, 4, ("arrow", self.on(p), self.on(q), colour, width)))
@@ -149,6 +172,7 @@ class Scene:
 
     def paint(self):
         c = self.c
+        self.cut()
         done = sorted(self.parts, key=lambda t: t[:2])
         balls = [(k, d[1], d[3]) for k, (_, _, d) in enumerate(done) if d[0] == "ball"]
         for k, (_, _, d) in enumerate(done):

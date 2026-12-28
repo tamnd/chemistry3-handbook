@@ -23,7 +23,7 @@ Two rules make the lists short.
 **You may begin anywhere.** Add the same three numbers to all places of the list, and you have the same crystal with another corner. In one book chloride sits at $(0, 0, 0)$, in the next one it is sodium. Both are right.
 
 ::: figure fig:cub-coordinates {fig=m2-01-coordinates-of-salt width=1}
-The eight ions of the cube of salt. The four rows are the four points of the lattice F. In each row sodium has the $x$ of its chloride plus $\tfrac12$, and a 1 becomes a 0. This is the pair of the last section, written in numbers.
+The eight ions of the cube of salt, in full colour. The pale balls are copies of them. The four rows are the four points of the lattice F. In each row sodium has the $x$ of its chloride plus $\tfrac12$, and a 1 becomes a 0. This is the pair of the last section, written in numbers.
 :::
 
 ## Distances from a list {#sec:cub-distances}

@@ -25,6 +25,7 @@ def f(c):
         words(c, o[0] + 0.75 * k, o[1] - 0.32, "$a$")
         words(c, o[0] - 0.27, o[1] + 0.75 * k, "$b$")
         for p, q in zip(walk, walk[1:], strict=False):
+            q = tuple(a - 0.055 * (a > b) if q == (0.5, 0.5) else a for a, b in zip(q, p, strict=True))        # the head stops before the mark
             c.arrow((o[0] + k * p[0], o[1] + k * p[1]), (o[0] + k * q[0], o[1] + k * q[1]), color=ONE if p == (0, 0) else TWO, width=2.0)
-        mark(c, (o[0] + k / 2 + 0.14, o[1] + k / 2 + 0.14), 0.09)
-        c.text((o[0] + k / 2 + 0.3, o[1] + k / 2 + 0.45), r"$(\tfrac12, \tfrac12, 0)$", gap=0)
+        mark(c, (o[0] + k / 2, o[1] + k / 2), 0.09)
+        c.text((o[0] + k / 2 + 0.2, o[1] + k / 2 + 0.42), r"$(\tfrac12, \tfrac12, 0)$", gap=0)

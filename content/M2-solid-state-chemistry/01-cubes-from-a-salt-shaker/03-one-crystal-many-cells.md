@@ -29,7 +29,7 @@ A cell with one lattice point is a **primitive cell**. It has the smallest volum
 :::
 
 ::: figure fig:cub-three-lattices {fig=m2-01-three-cubic-lattices width=1}
-The three cubic lattices: P with points at the corners only, I with one more in the centre, F with one more on each face. Below each stands the number of points in the cube. The balls are points of the lattice, and no atoms.
+The three cubic lattices: P with points at the corners only, I with one more in the centre, F with one more on each face. Below each stands the number of points in the cube. The dark and the orange marks are points of the lattice, and no atoms.
 :::
 
 The letters are P for primitive, I for the German *innenzentriert*, with a point inside, and F for face-centred. F7 found that space has fourteen lattices in all (@sec:wlp-fourteen). Three of them are cubic, and these three carry most of the solids in this chapter. Salt and copper have F. Caesium chloride has P, and iron at room temperature has I.

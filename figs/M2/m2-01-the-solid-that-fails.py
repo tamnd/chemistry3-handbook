@@ -18,7 +18,7 @@ def f(c):
     def at(v):
         return x0 + (v - 0.98) / 0.08 * (x1 - x0)
 
-    c.rect(at(0.99), base, at(1.01), top, fill=tint(THREE, 0.85), color="none")
+    c.polygon([(at(0.99), base), (at(1.01), base), (at(1.01), top), (at(0.99), top)], fill=tint(THREE, 0.85), color="none")
     for k in range(9):
         v = 0.98 + 0.01 * k
         c.segment((at(v), base), (at(v), top), color="muted" if k != 2 else "ink", width=0.3 if k != 2 else 1.1)

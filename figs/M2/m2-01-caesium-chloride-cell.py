@@ -27,9 +27,9 @@ def f(c):
         s.paint()
         if n == 0:
             q = s.on((0.25, 0.25, 0.75))
-            c.text((q[0] + 0.35, q[1] + 0.32), rf"\strut {HALF:.0f} pm", color=TWO, gap=0)
+            words(c, q[0] + 0.22, q[1] + 0.12, f"{HALF:.0f} pm", TWO, pos="right")
             c.arrow(s.on((0, 0, 0)) + (0, -0.5), s.on((1, 0, 0)) + (0, -0.5), both=True, color="muted", width=0.8)
-            words(c, m - 1.0, 0.55, f"{EDGE:.0f} pm", GREY)
+            words(c, m + 1.0, 0.5, f"{EDGE:.0f} pm", GREY)
         else:
             a, b = s.on((0, 0, 1)), s.on((0.5, 0.5, 0.5))
             d = (b - a) / math.dist(a, b)
