@@ -16,7 +16,7 @@ How many decays? How much energy in each kilogram? What does it mean for the lat
 - *Ten times less dose needs a hundred times more people* (@der:dse-people-needed). So the counts end somewhere.
 - *The straight line to zero is a careful rule* (@def:dse-straight-line). It is no measurement and no promise.
 - *A mean over a country is nobody's dose.* The world has 3.0 mSv in a year from natural sources, and single places have from 1 to 14 (@sec:dse-where-a-year).
-- *The lamp stays, the paint comes along* (@sec:dse-outside-inside). What only got rays gives no dose to others.
+- *The lamp stays, the paint comes along* (@sec:dse-outside-inside). What only got rays does not pass them on.
 - *Two ways out are faster than one* (@eq:dse-two-ways).
 - *A limit says when somebody has to act* (@sec:dse-limit). It is no edge of a cliff.
 

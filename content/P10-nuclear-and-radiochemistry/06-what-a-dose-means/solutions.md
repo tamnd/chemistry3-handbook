@@ -22,7 +22,7 @@ title: Answers
 1. "Half the dose is half the chance": rule. "In groups with much dose there were more cancers": count. "This small dose gave your uncle his cancer": neither. "It is proved that nothing happens below 1 mSv": neither.
 2. $4\times0.39\times0.61/0.005^2 = 38{,}000$ people.
 3. No. In 2000 people the share jumps by 1.1 percent, and the rule expects 0.05 percent. The study could not have seen the effect. "We found nothing" and "there is nothing" are two sentences.
-4. The rule is for planning, and at 1 mSv nobody can test it. And people come as whole people: in this town most likely nobody has a cancer from the dose, while about 20 of the 50 have one in the course of their lives anyway. The number says only that the town has no reason to worry, and one can say it in this way.
+4. The rule is for planning, and at 1 mSv nobody can test it. And people come as whole people: in this town most likely nobody has a cancer from the dose, while about 20 of the 50 have one in the course of their lives anyway. What one can say is this: beside about 20 cases the rule puts 0.005 more, far less than one, and no count can find it.
 :::
 
 ::: answer chk:a-ladder-of-doses
@@ -33,7 +33,7 @@ title: Answers
 :::
 
 ::: answer chk:outside-inside-and-on-the-sleeve
-1. *Lamp*: distance, because the rays spread out. *Dust on a glove*: washing, or the glove stays behind, for a half-life of 30 years is too long to wait. *Spot with a half-life of two hours*: waiting behind a closed door, for the next morning nearly nothing is left. *Crate after the beam*: nothing at all, for it carries no source.
+1. *Lamp*: distance, because the rays spread out. *Dust on a glove*: washing, or the glove stays behind, for a half-life of 30 years is too long to wait. *Spot with a half-life of two hours*: waiting behind a closed door, for the next morning nearly nothing is left. *Crate after the beam*: nothing at all, for the beam left no source in it.
 2. The first one. For the second the rays are $3^2 = 9$ times weaker, and 60 minutes at a ninth are as much as 6.7 minutes at 1 m. The first had 10.
 3. Two equal ways make it twice as fast: half after 3 hours, a quarter after 6.
 4. "The box was in the light of a lamp, and the lamp is off. No radioactive dust is on it." If the friend still does not want it, eat it yourself.
@@ -286,7 +286,7 @@ Compare the result of (a) with the play of chance in (b).
 
 *(c)* The sum takes a rule that is good for planning, and uses it a thousand times below the place where the counts end. Then it multiplies this unknown number by a million, and it looks like a count of real people. The large factor hides that the small one is not known.
 
-*(d)* The sum is 10 mSv for the first plan and 20 for the second. The dose of the single worker is 2 against 1. Both are far below the ladder's rungs of medicine, so the smaller sum speaks for the first plan. If five times 2 were five times 200, nobody would argue in this way: then the dose of the single person decides. A sum compares ways of doing the *same* work. It is no list of victims.
+*(d)* The sum is 10 mSv for the first plan and 20 for the second. The dose of the single worker is 2 against 1. Both are below the 9 mSv of one typical scan, and they lie close together, so the smaller sum speaks for the first plan. If five times 2 were five times 200, nobody would argue in this way: then the dose of the single person decides. A sum compares ways of doing the *same* work. It is no list of victims.
 
 *(e)* For example a wall of a thousand by a thousand dots, 390 rows of them grey. The one dot of (a) is not marked, for nobody knows where it is, or whether it is there at all.
 :::

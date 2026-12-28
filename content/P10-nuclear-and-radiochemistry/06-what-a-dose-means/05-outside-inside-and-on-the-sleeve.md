@@ -55,7 +55,7 @@ The box passes through the beam. No radioactive substance touches the fruit, and
 It is the lamp and not the paint. The fruit gets a dose, and bonds are broken in the germs and also in the fruit. But no radioactive atom comes along, and the usual beams do not make new ones. The authority for food of the United States says it in one sentence: irradiation does not make foods radioactive [@fdafood2026].
 
 ::: remark (Ask for the material)
-The word "irradiated" sounds as if something were left. Ask one question: *is there radioactive material on it or in it?* If not, there is no source, and the thing gives no dose to anybody.
+The word "irradiated" sounds as if something were left. Ask one question: *is there radioactive material on it or in it?* If the answer is no, the beam left no source behind. The potassium-40 that is in every food was there before, and it has not changed.
 :::
 
 ::: figure fig:dse-check-wash {fig=p10-06-check-wash-or-wait width=1}

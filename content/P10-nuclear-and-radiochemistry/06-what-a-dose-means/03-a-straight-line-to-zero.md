@@ -10,7 +10,7 @@ Two large counts carry most of what is known.
 
 *The people of Hiroshima and Nagasaki.* Researchers have followed 105,444 people, most of them survivors of the bombs of 1945. Between 1958 and 2009 they counted 22,538 first cancers. They estimate that 992 of them, about four of a hundred, go back to the radiation [@grant2017]. These people got their dose in an instant, and for each of them somebody computed it from the place where the person stood.
 
-*Workers in three countries.* In France, the United Kingdom and the United States 309,932 people in the nuclear industry wore a small badge that recorded their dose, for years. The mean sum was about 20 mGy over all the working years. By the end 28,089 of them had died of a solid cancer. The rate of these deaths went up with the dose, by 52 percent for each gray. The range from 27 to 77 percent holds the true value with a chance of 90 percent [@richardson2023].
+*Workers in three countries.* In France, the United Kingdom and the United States 309,932 people in the nuclear industry wore a small badge that recorded their dose, for years. The mean sum was about 20 mGy over all the working years. By the end 28,089 of them had died of a solid cancer. The rate of these deaths went up with the dose, by 52 percent for each gray. The 90 percent confidence interval goes from 27 to 77 percent [@richardson2023]. Ranges that are made in this way hold the true value in about 90 of 100 studies.
 
 Try to feel how hard that is. At a mean dose of 20 mGy, 52 percent for each gray means about *one* percent more. About 300 of the 28,089 deaths would go with the radiation. The square root of 28,089 is 168. So even in a group of 300,000 people the effect is only about twice as large as the play of chance in the total. The researchers get further, because they compare workers with much dose and workers with little.
 
@@ -40,7 +40,7 @@ Now go down with the dose. In @fig:dse-dots-and-line seven groups have different
 Seven groups with 10,000 people each. The straight line is the rule by which the cases were thrown, and the bars are two standard uncertainties long on each side. In the grey part the effect is smaller than the bar. Simulated, with invented groups.
 :::
 
-At the right all is well. The points climb, and the line follows them. At the left you see points above and below, and you could draw almost anything through them. More people help: the bars get shorter with the square root of their number. But the grey part never goes away. It only gets narrower.
+At the right all is well. The points climb, and the line follows them. In the grey part of the printed picture both points lie below the line without the dose. Whoever trusted these two would say that a small dose protects, and yet the cases were thrown with the opposite rule. It is the play of chance, and with other throws the points lie above. More people help: the bars get shorter with the square root of their number. But the grey part never goes away. It only gets narrower.
 
 How many people are enough? Say that the effect must be as large as two standard uncertainties.
 
@@ -69,7 +69,7 @@ Four ways to get from the first good points down to zero. Model lines through in
 
 *A*, a straight line. *B*, a curve that begins flat and gets steeper. *C*, a threshold: below a certain dose nothing happens at all. *D*, a curve that lies above the straight line at small doses. Some people also claim a fifth form, a dip below zero: a little radiation would then be good for you.
 
-What do the large counts say? The workers fit a straight line, also when only doses below 100 mGy are used [@richardson2023]. In the two cities the numbers for women fit a straight line, and the numbers for men bend upwards. The writers say themselves that the form is uncertain [@grant2017]. So the counts do not decide it. The people who make rules had to decide.
+What do the large counts say? For the workers a straight line fits the whole range well enough. But when only the doses up to 100 mGy are used, the line gets about twice as steep: 112 percent for each gray, with an interval from 45 to 180 percent [@richardson2023]. This leans towards *D*. In the two cities the numbers for women fit a straight line, and the numbers for men bend upwards, which leans towards *B*. The writers say themselves that the form is uncertain [@grant2017]. So the counts do not decide it. The people who make rules had to decide.
 
 ::: definition def:dse-straight-line (The straight line as a rule) {concept=linear-no-threshold lean="none: a rule for planning, with nothing to prove"}
 The **linear no-threshold model** says that the extra chance of a cancer grows in proportion to the dose, down to zero, and that no dose is so small that its chance is exactly zero. Half the dose is half the chance.
