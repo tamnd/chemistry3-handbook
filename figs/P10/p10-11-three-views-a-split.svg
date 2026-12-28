@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-11-three-views-a-split from figs/P10/p10-11-people.py, function three; fig:spt-three-views -->
-<metadata id="m3-figure">{"name": "p10-11-three-views-a-split", "source": "figs/P10/p10-11-people.py", "function": "three", "labels": ["fig:spt-three-views"], "sha256": "67e655aae3d1a5e0b57d3f5285d2dfaf610fde9e5b96f310a9fcd348f9aff19a", "kind": "three-views", "alt": "Three panels. Left, what the chemist sees: five dishes of crystals with bars of equal height. Middle, what the particles do: a drop with a waist becomes two pieces and three free neutrons. Right, what the masses say: a balance whose left pan, with uranium-235 and a neutron, 236.053 u, hangs lower than the right one with the pieces, 235.867 u."}</metadata>
+<metadata id="m3-figure">{"name": "p10-11-three-views-a-split", "source": "figs/P10/p10-11-people.py", "function": "three", "labels": ["fig:spt-three-views"], "sha256": "7fc47fccaaba82e569bffae4082abf59b9b8799908a933607b82d07223e80091", "kind": "three-views", "alt": "Three panels. Left, what the chemist sees: five dishes of crystals with bars of equal height. Middle, what the particles do: a drop with a waist becomes two pieces and three free neutrons. Right, what the masses say: a balance whose left pan, with uranium-235 and a neutron, 236.053 u, hangs lower than the right one with the pieces, 235.867 u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

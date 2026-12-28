@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-11-follows-to-the-end from figs/P10/p10-11-people.py, function follows; fig:spt-follows -->
-<metadata id="m3-figure">{"name": "p10-11-follows-to-the-end", "source": "figs/P10/p10-11-people.py", "function": "follows", "labels": ["fig:spt-follows"], "sha256": "67e655aae3d1a5e0b57d3f5285d2dfaf610fde9e5b96f310a9fcd348f9aff19a", "kind": "graph", "alt": "Two graphs with five bars each, the activity for each gram of barium in the first to the fifth portion of crystals. Left, known radium: the bars fall from 1.75 to 0.35. Right, the new activity: all five have the height 1. A dashed line marks an even spread. The heights are invented."}</metadata>
+<metadata id="m3-figure">{"name": "p10-11-follows-to-the-end", "source": "figs/P10/p10-11-people.py", "function": "follows", "labels": ["fig:spt-follows"], "sha256": "7fc47fccaaba82e569bffae4082abf59b9b8799908a933607b82d07223e80091", "kind": "graph", "alt": "Two graphs with five bars each, the activity for each gram of barium in the first to the fifth portion of crystals. Left, known radium: the bars fall from 1.75 to 0.35. Right, the new activity: all five have the height 1. A dashed line marks an even spread. The heights are invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

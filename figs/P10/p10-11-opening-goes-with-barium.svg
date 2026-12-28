@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-11-opening-goes-with-barium from figs/P10/p10-11-people.py, function opening; fig:spt-opening -->
-<metadata id="m3-figure">{"name": "p10-11-opening-goes-with-barium", "source": "figs/P10/p10-11-people.py", "function": "opening", "labels": ["fig:spt-opening"], "sha256": "67e655aae3d1a5e0b57d3f5285d2dfaf610fde9e5b96f310a9fcd348f9aff19a", "kind": "story", "alt": "Two people stand at a table, each with a speech bubble. The left one says: the chemistry says it is barium. The right one says: the physics says that cannot be. On the table between them stand five small dishes with white crystals, and above each dish a bar of the same height, the activity of this portion."}</metadata>
+<metadata id="m3-figure">{"name": "p10-11-opening-goes-with-barium", "source": "figs/P10/p10-11-people.py", "function": "opening", "labels": ["fig:spt-opening"], "sha256": "7fc47fccaaba82e569bffae4082abf59b9b8799908a933607b82d07223e80091", "kind": "story", "alt": "Two people stand at a table, each with a speech bubble. The left one says: the chemistry says it is barium. The right one says: the physics says that cannot be. On the table between them stand five small dishes with white crystals, and above each dish a bar of the same height, the activity of this portion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

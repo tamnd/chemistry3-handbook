@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p10-11-error-hard-hit from figs/P10/p10-11-people.py, function error; fig:spt-error -->
-<metadata id="m3-figure">{"name": "p10-11-error-hard-hit", "source": "figs/P10/p10-11-people.py", "function": "error", "labels": ["fig:spt-error"], "sha256": "67e655aae3d1a5e0b57d3f5285d2dfaf610fde9e5b96f310a9fcd348f9aff19a", "kind": "drawing", "alt": "Left, with a red cross: a hammer comes down on a nut that breaks. Right: a small neutron has joined a large drop, and dashed lines show how the drop swings long and round."}</metadata>
+<metadata id="m3-figure">{"name": "p10-11-error-hard-hit", "source": "figs/P10/p10-11-people.py", "function": "error", "labels": ["fig:spt-error"], "sha256": "7fc47fccaaba82e569bffae4082abf59b9b8799908a933607b82d07223e80091", "kind": "drawing", "alt": "Left, with a red cross: a hammer comes down on a nut that breaks. Right: a small neutron has joined a large drop, and dashed lines show how the drop swings long and round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

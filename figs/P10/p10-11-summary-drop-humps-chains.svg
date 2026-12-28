@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-11-summary-drop-humps-chains from figs/P10/p10-11-people.py, function summary; fig:spt-summary -->
-<metadata id="m3-figure">{"name": "p10-11-summary-drop-humps-chains", "source": "figs/P10/p10-11-people.py", "function": "summary", "labels": ["fig:spt-summary"], "sha256": "67e655aae3d1a5e0b57d3f5285d2dfaf610fde9e5b96f310a9fcd348f9aff19a", "kind": "map", "alt": "Four cards joined by arrows. Evidence: five bars of equal height, it stays with barium. Energy: a drop with a waist, about 200 MeV for one split. Yields: a curve with two humps, near 95 and 139. Chains: three curves that fall one after the other, the slowest step leads."}</metadata>
+<metadata id="m3-figure">{"name": "p10-11-summary-drop-humps-chains", "source": "figs/P10/p10-11-people.py", "function": "summary", "labels": ["fig:spt-summary"], "sha256": "7fc47fccaaba82e569bffae4082abf59b9b8799908a933607b82d07223e80091", "kind": "map", "alt": "Four cards joined by arrows. Evidence: five bars of equal height, it stays with barium. Energy: a drop with a waist, about 200 MeV for one split. Yields: a curve with two humps, near 95 and 139. Chains: three curves that fall one after the other, the slowest step leads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

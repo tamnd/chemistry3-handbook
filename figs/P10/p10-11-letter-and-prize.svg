@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-11-letter-and-prize from figs/P10/p10-11-people.py, function prize; fig:spt-letter-prize -->
-<metadata id="m3-figure">{"name": "p10-11-letter-and-prize", "source": "figs/P10/p10-11-people.py", "function": "prize", "labels": ["fig:spt-letter-prize"], "sha256": "67e655aae3d1a5e0b57d3f5285d2dfaf610fde9e5b96f310a9fcd348f9aff19a", "kind": "map", "alt": "A line of time from July 1938 to 1945. Above it, Berlin: December 1938, Hahn and Strassmann test the crystals; 6 January 1939, their paper; 1945, the prize for Hahn. Below it, Sweden and Copenhagen: July 1938, Meitner flees; Christmas 1938, Meitner and Frisch compute; 11 February 1939, their paper; 1945, Meitner and Frisch are not named. An arrow for the letter of 19 December leads from Berlin to Sweden."}</metadata>
+<metadata id="m3-figure">{"name": "p10-11-letter-and-prize", "source": "figs/P10/p10-11-people.py", "function": "prize", "labels": ["fig:spt-letter-prize"], "sha256": "7fc47fccaaba82e569bffae4082abf59b9b8799908a933607b82d07223e80091", "kind": "map", "alt": "A line of time from July 1938 to 1945. Above it, Berlin: December 1938, Hahn and Strassmann test the crystals; 6 January 1939, their paper; 1945, the prize for Hahn. Below it, Sweden and Copenhagen: July 1938, Meitner flees; Christmas 1938, Meitner and Frisch compute; 11 February 1939, their paper; 1945, Meitner and Frisch are not named. An arrow for the letter of 19 December leads from Berlin to Sweden."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

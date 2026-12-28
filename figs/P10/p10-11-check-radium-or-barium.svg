@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-11-check-radium-or-barium from figs/P10/p10-11-people.py, function tests; fig:spt-check-radium -->
-<metadata id="m3-figure">{"name": "p10-11-check-radium-or-barium", "source": "figs/P10/p10-11-people.py", "function": "tests", "labels": ["fig:spt-check-radium"], "sha256": "67e655aae3d1a5e0b57d3f5285d2dfaf610fde9e5b96f310a9fcd348f9aff19a", "kind": "drawing", "alt": "A table with five tests. Forms a salt that hardly dissolves: radium yes, barium yes. Charge of the ion: 2+ and 2+. Goes with added barium: yes and yes. Crystals in several portions: radium has more in the first ones, barium the same in all. Atomic weight, for an amount that can be weighed: 226 and 137."}</metadata>
+<metadata id="m3-figure">{"name": "p10-11-check-radium-or-barium", "source": "figs/P10/p10-11-people.py", "function": "tests", "labels": ["fig:spt-check-radium"], "sha256": "7fc47fccaaba82e569bffae4082abf59b9b8799908a933607b82d07223e80091", "kind": "drawing", "alt": "A table with five tests. Forms a salt that hardly dissolves: radium yes, barium yes. Charge of the ion: 2+ and 2+. Goes with added barium: yes and yes. Crystals in several portions: radium has more in the first ones, barium the same in all. Atomic weight, for an amount that can be weighed: 226 and 137."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

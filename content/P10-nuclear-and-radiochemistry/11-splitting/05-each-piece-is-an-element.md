@@ -24,9 +24,10 @@ A nucleus with too many neutrons turns one of them into a proton and sends out a
 
 ## Down the stairs {#sec:spt-walk}
 
-Follow the mass number 137. Here are its last four stairs.
+Follow the mass number 137. Here are its last four stairs. At each step down one electron leaves, and we do not write it.
 
-$$\ce{^{137}_{53}I ->[24.5 s] ^{137}_{54}Xe ->[3.8 min] ^{137}_{55}Cs ->[30 a] ^{137}_{56}Ba}$$
+<!-- chb:allow Q003 a staircase of beta decays; the text says that the electrons are not written -->
+$$\ce{^{137}_{53}I ->[\text{24.5 s}] ^{137}_{54}Xe ->[\text{3.8 min}] ^{137}_{55}Cs ->[\text{30 a}] ^{137}_{56}Ba}$$
 
 An iodine becomes a gas, the gas becomes a soft metal, and in the end there is plain barium that lasts for ever. Four elements, and each one is another sort of chemistry.
 

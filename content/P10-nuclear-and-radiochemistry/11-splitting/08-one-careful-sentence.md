@@ -6,7 +6,7 @@ Two chemists had a row of numbers and one sentence to write. Here is a row of nu
 
 **Not yet tested by a person.** A program made the counts with a fixed seed, and it hid one trap.
 
-::: lab lab:spt-radium-or-barium (One careful sentence) {kind=data materials=none}
+::: lab lab:spt-radium-or-barium (One careful sentence) {kind=data data=P10/ten-portions materials=none}
 
 *The question.* A new activity X goes with the plain element B. Does it belong to B, or to a relative of B that only travels with it?
 

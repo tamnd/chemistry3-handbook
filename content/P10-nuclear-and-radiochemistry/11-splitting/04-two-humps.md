@@ -60,6 +60,7 @@ And do you see how the numbers go up and down? Elements with an even number of p
 
 Perhaps equal halves give less energy? Compute it. Two palladium-117 and two free neutrons would give 186 MeV. That is *more* than the 173 MeV of barium and krypton. Energy does not forbid the middle.
 
+<!-- chb:allow W002 the name of the concept -->
 It is again the hill that decides, and not the depth of the valley behind it. While the drop gets long, it can take several ways, and they are not equally high. Remember the magic numbers of @sec:nls-magic: with 50 protons or 82 neutrons a nucleus is bound more tightly than a smooth drop would be. If one end of the stretched drop already looks like such a nucleus, this way is lower. The heavy piece then keeps nearly the same size, whatever the light one gets.
 
 For a long time people gave all the credit to tin-132, with its 50 protons and 82 neutrons. But the table above does not agree. The heavy piece has 54 protons in the mean, not 50. In 2018 Guillaume Scamps and Cédric Simenel offered an answer from a large computation. The pieces are not round when they part, they are shaped like *pears*, and for pears the good numbers are 52 to 56 [@scamps2018]. The first thing that was found about this split was barium, with 56.

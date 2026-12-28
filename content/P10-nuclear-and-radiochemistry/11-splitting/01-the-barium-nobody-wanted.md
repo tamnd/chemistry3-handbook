@@ -59,6 +59,7 @@ Look at @fig:spt-check-radium.
 
 They sent their paper off on 22 December 1938, and it was printed on 6 January 1939 [@wikipediadiscoveryfission2026]. Read how it ends.
 
+<!-- chb:allow W002 a quotation, word for word -->
 > As chemists we really ought to revise the decay scheme given above and insert the symbols Ba, La, Ce, in place of Ra, Ac, Th. However as "nuclear chemists," working very close to the field of physics, we cannot bring ourselves yet to take such a drastic step which goes against all previous experience in nuclear physics.
 >
 > [@hahnstrassmann1939]
