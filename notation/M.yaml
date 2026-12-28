@@ -1078,7 +1078,7 @@ symbols:
     local: true
   - latex: 'H_\mathrm{c}'
     macro: ""
-    meaning: "coercivity: the field against the magnet that brings its flux density to zero"
+    meaning: "coercivity: the field against the magnet that brings its magnetization to zero"
     concept: coercivity
     volume: M3/08-magnets
     local: true

@@ -1,0 +1,16 @@
+key: coey2020
+type: article
+authors: [J. M. D. Coey]
+title: "Perspective and Prospects for Rare Earth Permanent Magnets"
+journal: Engineering
+volume: 6
+number: 2
+year: 2020
+pages: "119-131"
+doi: 10.1016/j.eng.2018.11.034
+url: https://www.engineering.org.cn/engi/EN/10.1016/j.eng.2018.11.034
+accessed: 2026-12-28
+open: true
+note: "An open review: what the energy product is, its limit for each family, tonnes made in a year, the price of cobalt and of the rare earths, and why real magnets stay far below the anisotropy field. The energy in the field is not diminished by use."
+uses:
+  M3/08: "The limits, the tonnes, the history, and the sentence about a grain of rice."
