@@ -18,7 +18,7 @@ Now count. One gram of the basalt has 22.6 µg of cerium. With 140.1 g/mol that 
 *Question.* Among how many atoms of the basalt is one cerium?
 
 *Work.*
-$$ \frac{0.0457}{1.61\times10^{-7}} = 2.8\times10^{5} . $$
+$$ \frac{\qty{0.0457}{}}{\qty{1.61e-7}{}} = \qty{2.8e5}{} . $$
 So one atom in about 280,000 is cerium. Put these atoms into a cube. It has 66 atoms along each edge, because $66^3 = 287{,}000$.
 
 *Check.* By mass, cerium is one part in 44,000. A cerium atom weighs 6.4 times as much as the mean atom, so by number it must be 6.4 times as rare: $44{,}000\times6.4 = 282{,}000$. This fits.
