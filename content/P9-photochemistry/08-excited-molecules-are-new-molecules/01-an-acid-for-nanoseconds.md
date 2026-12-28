@@ -43,7 +43,7 @@ For 2-naphthol the excited molecule has p$K_\mathrm{a}^*$ = 2.8 [@hurley2021]. A
 *Guess first.* The difference is 6.7 units, and each unit is a factor of ten. So the factor lies between a million and ten million.
 
 *Work.* The factor is $10^{9.5 - 2.8} = 10^{6.7} = 5.0 \times 10^{6}$. One unit of p$K_\mathrm{a}$ is worth $RT\ln 10$ = 5.708 kJ/mol at 25 °C, so the change is $6.7 \times 5.708$ = 38 kJ/mol. For the shares take @eq:buf-ratio. In the dark
-$$ \frac{[\ce{ArO-}]}{[\ce{ArOH}]} = 10^{6 - 9.5} = 3.2 \times 10^{-4}, $$
+$$ \frac{[\ce{ArO-}]}{[\ce{ArOH}]} = 10^{6 - \qty{9.5}{}} = \qty{3.2}{} \times 10^{-4}, $$
 which is 0.03 %. In light it is $10^{6 - 2.8} = 1600$, which is 99.9 %.
 
 *Look back.* An acid with 2.8 is as strong as the sour acids of a kitchen, or a little stronger. And 38 kJ/mol is a small part of what the photon brought: at 329 nm it was 364 kJ for a mole.
