@@ -132,38 +132,48 @@ def glass(c, x0, y0, x1, y1, level, light=0.84):
     c.path([(x0, y1), (x0, y0), (x1, y0), (x1, y1)], color="#57606B", width=1.6, layer=MAIN)
 
 
-def random_ball(n=60, seed=8, inner=1.67, outer=2.05):
+def wriggle(rnd, p, goal, steps, step, mid, far, noise=0.75):
+    """A chain of equal steps from p that turns by chance, drifts towards the point goal and stays nearer to mid than far. Works in
+    the plane and in space. Gives steps + 1 points."""
+    way, go = [tuple(p)], [0.0] * len(p)
+    for k in range(steps):
+        q, left = way[-1], (steps - k) * step
+        for _ in range(200):
+            turn = [(g - a) / left + 0.35 * v + rnd.gauss(0, noise / math.sqrt(len(p))) for a, g, v in zip(q, goal, go, strict=True)]
+            d = math.sqrt(sum(v * v for v in turn)) or 1.0
+            turn = [v / d for v in turn]
+            nxt = tuple(a + step * v for a, v in zip(q, turn, strict=True))
+            if math.dist(nxt, mid) < far:
+                break
+        way.append(nxt)
+        go = turn
+    return way
+
+
+def random_ball(n=60, seed=5, inner=1.67, outer=2.05):
     """Heads and tails of a model of a ball in nanometres: the heads evenly round the outside with a little disorder, and each
-    tail a chain of 12 steps that turns by chance and stays inside. Invented with random numbers, not measured.
-    Gives a list of (head, [the 13 points of the tail])."""
+    tail a chain of 12 steps that turns by chance and stays inside. The ends lie in the whole inside, so that no hole stays in the
+    middle. Invented with random numbers, not measured. Gives a list of (head, [the 13 points of the tail])."""
     rnd = random.Random(seed)
     gold = math.pi * (3 - math.sqrt(5))
     out = []
     for k in range(n):
         z = 1 - 2 * (k + 0.5) / n
         s, a = math.sqrt(1 - z * z), gold * k
-        u = [s * math.cos(a), s * math.sin(a), z]
-        u = [v + rnd.gauss(0, 0.07) for v in u]
+        u = [v + rnd.gauss(0, 0.07) for v in (s * math.cos(a), s * math.sin(a), z)]
         d = math.sqrt(sum(v * v for v in u))
         u = [v / d for v in u]
-        # half of the ball is a little flat: the third axis is short
         far = outer + rnd.uniform(-0.12, 0.12)
-        at = [far * v for v in u]
-        way, q = [], [inner * v for v in u]
-        go = [-v for v in u]
-        for _ in range(13):
-            way.append(tuple(q))
-            for _ in range(60):
-                turn = [g + rnd.gauss(0, 0.55) for g in go]
-                d = math.sqrt(sum(v * v for v in turn))
-                turn = [v / d for v in turn]
-                nxt = [a + 0.127 * b for a, b in zip(q, turn, strict=True)]
-                if math.sqrt(sum(v * v for v in nxt)) < inner:
-                    break
-            q, go = nxt, turn
-        out.append((tuple(at), way))
+        start = [inner * 0.98 * v for v in u]
+        while True:                          # an end on the side of the head; the power 0.6 fills the inside evenly (tried out)
+            goal = [rnd.gauss(0, 1) for _ in range(3)]
+            size = 0.95 * inner * rnd.random() ** 0.6 / math.hypot(*goal)
+            goal = [size * v for v in goal]
+            if math.dist(goal, start) < 1.5:
+                break
+        out.append((tuple(far * v for v in u), wriggle(rnd, start, goal, 12, 0.127, (0, 0, 0), inner, 0.5)))
     return out
 
 
 __all__ = ["DRY", "LABEL", "WET", "bend_of", "chain", "coat", "cut", "glass", "head", "oil_drop", "polar", "pool", "random_ball", "sign", "soap",
-           "sodium", "surface", "tail"]
+           "sodium", "surface", "tail", "wriggle"]
