@@ -1,4 +1,4 @@
-/* T3, chapter 11: two hills of results, and how often the one with the larger middle is really larger. See figure.yaml. */
+/* T3, chapter 11: two hills of results, and how often the one with the larger middle is the larger one. See figure.yaml. */
 chbFigure("fpr-how-often-wins-b", (function () {
   var W = 460, H = 280, L = 20, R = 440, TOP = 62, FOOT = 226, MOST = 6, MASS = "#465B73", PAPER = "#8F5B00";
   function ink(hex) { return "color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }

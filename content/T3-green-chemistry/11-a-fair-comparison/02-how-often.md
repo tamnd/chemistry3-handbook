@@ -87,7 +87,7 @@ The second life is worth so much because it replaces something. A bin liner of t
 
 ## The tie has to fit into the life {#sec:fpr-fits}
 
-A tie after 173 uses says nothing about your bag. It becomes useful when you ask how long 173 uses take. With one trip a week they take 3.3 years, and 393 take 7.6 years. One of the experts who checked the report wrote that 173 times seems very ambitious.
+A tie after 173 uses says nothing about your bag. It becomes useful when you ask how long 173 uses take. With one trip a week they take 3.3 years, and 393 take 7.6 years. One of the experts who checked the report wrote that 173 times seems ambitious.
 
 Two more numbers belong to the picture. The first one is your washing machine. Suppose the cotton bag is washed after *every* trip, with 0.12 kWh for each kilogram, as in Chapter 10. This is 3.9 g CO₂e for each trip. The thin bags for the load of one cotton bag count 45.6 g. The tie moves from 131 to 143 uses. If the bag goes into the dryer each time too, it moves to 234. The report says nothing about washing.
 

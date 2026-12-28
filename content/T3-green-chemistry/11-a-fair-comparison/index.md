@@ -21,7 +21,7 @@ After this chapter you can:
 - say what two things do, and find a unit that favours one of them;
 - compute after how many uses a lasting thing has caught up with a thing for one use, and say when it never will;
 - share one burden between several products in three ways, and say who likes which;
-- say how often the loser of a comparison is really the winner;
+- say how often the loser of a comparison would win in truth;
 - turn a comparison over, and write six lines about a report that somebody has paid for.
 
 ## Are you ready?

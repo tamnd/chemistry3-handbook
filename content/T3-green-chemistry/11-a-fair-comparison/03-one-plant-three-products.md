@@ -6,7 +6,7 @@ A cow gives milk and meat. A refinery gives petrol, diesel and tar. Who asks for
 
 ## Salt, water and current {#sec:fpr-three-products}
 
-There is a plant where the cut is very hard to find. Salt and water go in, and electric current. Three products come out, and all three are sold: chlorine, sodium hydroxide and hydrogen. You cannot get one of them without the others. How such a plant works belongs to volume T4. Here we need only its account.
+There is a plant where the cut is harder to find. Salt and water go in, and electric current. Three products come out, and all three are sold: chlorine, sodium hydroxide and hydrogen. You cannot get one of them without the others. How such a plant works belongs to volume T4. Here we need only its account.
 
 ::: figure fig:fpr-three-products {fig=t3-11-three-products-one-current width=1}
 One arrow of current goes in, and three products come out. The masses belong to one kilogram of chlorine.
@@ -49,7 +49,7 @@ Share the 2.5 kWh for one kilogram of chlorine in the three ways. For the years 
 
 *One entry in full.* By money, the sum is $16.5 + 25.3 + 4.7 = 46.4$ cents. Chlorine has $16.5/46.4 = 0.355$ of it, and $0.355 \times 2.5 = 0.89$ kWh.
 
-*Look back.* For chlorine the largest number is not quite twice the smallest one. For hydrogen it is nineteen times. The small product feels the rule most.
+*Look back.* For chlorine the largest number is not quite twice the smallest one. For hydrogen it is nineteen times. The small product feels the rule most. The shares are rounded, so a row need not add up to 100 on the page.
 :::
 
 ::: figure fig:fpr-three-ways {fig=t3-11-three-ways-to-share width=1}
@@ -66,7 +66,7 @@ Sharing by money has a property that one should know. Suppose the price of chlor
 Shares by money when only the price of chlorine changes. The middle row has the mean prices of 2010 to 2020.
 :::
 
-So a firm can print "our footprint for one kilogram has fallen by 38 percent" without having changed a screw. Sharing by mass has the opposite weakness. It knows no difference between a product and a by-product that hardly anybody wants. When a saw mill sells boards and gives away its dust, the dust would have to carry as much for a kilogram as the boards do.
+So a firm can print "our footprint for one kilogram has fallen by 39 percent" without having changed a screw. Sharing by mass has the opposite weakness. It knows no difference between a product and a by-product that hardly anybody wants. When a saw mill sells boards and gives away its dust, the dust would have to carry as much for a kilogram as the boards do.
 
 Is there a right way, then? No instrument can find it, for the same reason as in Chapter 3, where a salt suddenly had a price (@sec:cta-same-salt). The carbon dioxide left through one chimney, and it carries no names. But there are *wrong* ways. The shares must add up to one, and the same rule must hold on both sides of a comparison.
 
