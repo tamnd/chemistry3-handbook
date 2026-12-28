@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure m2-05-ring-to-line from figs/M2/m2-05-a-powder-has-every-direction.py, function ring_to_line; no label -->
-<metadata id="m3-figure">{"name": "m2-05-ring-to-line", "source": "figs/M2/m2-05-a-powder-has-every-direction.py", "function": "ring_to_line", "labels": [], "sha256": "b3e567b0b40adafbbde7e181cefb822576d1de7ac66f56bad3a25b10b678ce4d", "kind": "drawing", "alt": "From above: a ray runs from the left to a powder. Beams leave at five angles. A detector walks along an arc from the straight direction to 90 degrees. Below, the count of the detector against the angle, with a peak for each beam."}</metadata>
+<!-- figure m2-05-ring-to-line from figs/M2/m2-05-a-powder-has-every-direction.py, function ring_to_line; fig:pdr-ring-to-line -->
+<metadata id="m3-figure">{"name": "m2-05-ring-to-line", "source": "figs/M2/m2-05-a-powder-has-every-direction.py", "function": "ring_to_line", "labels": ["fig:pdr-ring-to-line"], "sha256": "b3e567b0b40adafbbde7e181cefb822576d1de7ac66f56bad3a25b10b678ce4d", "kind": "drawing", "alt": "From above: a ray runs from the left to a powder. Beams leave at five angles. A detector walks along an arc from the straight direction to 90 degrees. Below, the count of the detector against the angle, with a peak for each beam."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

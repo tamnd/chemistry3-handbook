@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-05-opening-two-white-powders from figs/M2/m2-05-a-powder-has-every-direction.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "m2-05-opening-two-white-powders", "source": "figs/M2/m2-05-a-powder-has-every-direction.py", "function": "opening", "labels": [], "sha256": "b3e567b0b40adafbbde7e181cefb822576d1de7ac66f56bad3a25b10b678ce4d", "kind": "graph", "alt": "Two patterns one above the other, from 20 to 60 degrees. The first powder has peaks at 27.4, 31.7, 45.4, 53.9 and 56.5 degrees. The second has four peaks at 28.3, 40.5, 50.2 and 58.6 degrees and dashed rings at two empty places."}</metadata>
+<!-- figure m2-05-opening-two-white-powders from figs/M2/m2-05-a-powder-has-every-direction.py, function opening; fig:pdr-opening -->
+<metadata id="m3-figure">{"name": "m2-05-opening-two-white-powders", "source": "figs/M2/m2-05-a-powder-has-every-direction.py", "function": "opening", "labels": ["fig:pdr-opening"], "sha256": "b3e567b0b40adafbbde7e181cefb822576d1de7ac66f56bad3a25b10b678ce4d", "kind": "graph", "alt": "Two patterns one above the other, from 20 to 60 degrees. The first powder has peaks at 27.4, 31.7, 45.4, 53.9 and 56.5 degrees. The second has four peaks at 28.3, 40.5, 50.2 and 58.6 degrees and dashed rings at two empty places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

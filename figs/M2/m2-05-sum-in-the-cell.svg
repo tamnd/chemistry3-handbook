@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure m2-05-sum-in-the-cell from figs/M2/m2-05-lines-that-are-missing.py, function cell_sum; no label -->
-<metadata id="m3-figure">{"name": "m2-05-sum-in-the-cell", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "cell_sum", "labels": [], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "drawing", "alt": "Three rows of arrows. Sodium chloride 200: four arrows of 18 and four of 10 in one direction, sum 112. Sodium chloride 111: four of 18 to the right and four of 10 back, sum 32. Potassium chloride 111: four of 18 to the right and four of 18 back, sum 0."}</metadata>
+<!-- figure m2-05-sum-in-the-cell from figs/M2/m2-05-lines-that-are-missing.py, function cell_sum; fig:pdr-sum-in-the-cell -->
+<metadata id="m3-figure">{"name": "m2-05-sum-in-the-cell", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "cell_sum", "labels": ["fig:pdr-sum-in-the-cell"], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "drawing", "alt": "Three rows of arrows. Sodium chloride 200: four arrows of 18 and four of 10 in one direction, sum 112. Sodium chloride 111: four of 18 to the right and four of 10 back, sum 32. Potassium chloride 111: four of 18 to the right and four of 18 back, sum 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

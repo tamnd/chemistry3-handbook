@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="110.59pt" viewBox="0 0 378.07 110.59">
-<!-- figure m2-05-check-which-axis from figs/M2/m2-05-a-powder-has-every-direction.py, function which; no label -->
-<metadata id="m3-figure">{"name": "m2-05-check-which-axis", "source": "figs/M2/m2-05-a-powder-has-every-direction.py", "function": "which", "labels": [], "sha256": "b3e567b0b40adafbbde7e181cefb822576d1de7ac66f56bad3a25b10b678ce4d", "kind": "graph", "alt": "Three graphs with peaks. The axis of the first is the time in minutes, of the second the angle in degrees from 20 to 60, of the third the wavelength in nanometres from 400 to 700."}</metadata>
+<!-- figure m2-05-check-which-axis from figs/M2/m2-05-a-powder-has-every-direction.py, function which; fig:pdr-check-which-axis -->
+<metadata id="m3-figure">{"name": "m2-05-check-which-axis", "source": "figs/M2/m2-05-a-powder-has-every-direction.py", "function": "which", "labels": ["fig:pdr-check-which-axis"], "sha256": "b3e567b0b40adafbbde7e181cefb822576d1de7ac66f56bad3a25b10b678ce4d", "kind": "graph", "alt": "Three graphs with peaks. The axis of the first is the time in minutes, of the second the angle in degrees from 20 to 60, of the third the wavelength in nanometres from 400 to 700."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

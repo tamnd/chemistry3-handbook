@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.66pt" height="233.96pt" viewBox="0 0 372.66 233.96">
-<!-- figure m2-05-salt-against-potash from figs/M2/m2-05-lines-that-are-missing.py, function both; no label -->
-<metadata id="m3-figure">{"name": "m2-05-salt-against-potash", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "both", "labels": [], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "graph", "alt": "Computed patterns of sodium chloride above and potassium chloride below, from 20 to 80 degrees, with a dot for each measured strength. The dots lie near the peaks at small angles and under them at large ones. Potassium chloride has no dot for an odd line."}</metadata>
+<!-- figure m2-05-salt-against-potash from figs/M2/m2-05-lines-that-are-missing.py, function both; fig:pdr-salt-against-potash -->
+<metadata id="m3-figure">{"name": "m2-05-salt-against-potash", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "both", "labels": ["fig:pdr-salt-against-potash"], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "graph", "alt": "Computed patterns of sodium chloride above and potassium chloride below, from 20 to 80 degrees, with a dot for each measured strength. The dots lie near the peaks at small angles and under them at large ones. Potassium chloride has no dot for an odd line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

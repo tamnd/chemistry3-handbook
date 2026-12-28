@@ -120,6 +120,10 @@ The wrong word is "spectrum". The axis is an angle and the wavelength is fixed, 
 
 ## A long evening
 
+::: hint exr:pdr-diamond
+The four points of the face-centred lattice give the factor 4, and the pair gives $2f$ times one cosine. For an odd sum the angle is 45° or 135° and so on. For (d) ask whether a ray can be thrown back twice in one crystal.
+:::
+
 ::: solution exr:pdr-diamond
 *(a)* The four points of the lattice give 4 for unmixed numbers. The pair gives $f\cos(2\pi s/8) + f\cos(-2\pi s/8) = 2f\cos(2\pi s/8)$ with $s = h+k+l$. Together it is $8f\cos(2\pi s/8)$.
 
@@ -128,6 +132,10 @@ The wrong word is "spectrum". The axis is an angle and the wavelength is fixed, 
 *(c)* 200, 222 and 420 go out. There remain 3, 8, 11, 16, 19, 24, 27. The 4 and the 12 are gone.
 
 *(d)* $543.0/156 = 3.48$, and its square is 12.1. It is the line 222. The structure can still be right. A ray can be thrown back by one stack of planes and then by a second one, and the two together point to where 222 would be. The authors of the table of 1953 give this detour as the reason [@swanson1953]. Rules for a sum of single waves say nothing about double ones.
+:::
+
+::: hint exr:pdr-two-edges-and-a-third
+For $l = 0$ the sums $h^2+k^2$ are 1, 2, 4, 5, 8. The pair 1 and 2 and the pair 2 and 4 both have the ratio 1 to 2. Only one of them fits the fifth line. For the second line try the smallest numbers with $l = 1$.
 :::
 
 ::: solution exr:pdr-two-edges-and-a-third
@@ -140,6 +148,10 @@ The wrong word is "spectrum". The axis is an angle and the wavelength is fixed, 
 *(d)* The volume is $459.4^2 \times 296.2 = 6.25 \times 10^7\ \mathrm{pm^3}$. Two units weigh $2.653 \times 10^{-22}$ g. The density is 4.24 g/cm³.
 :::
 
+::: hint exr:pdr-third-digit
+Halve the error first, because the axis has $2\theta$, and turn it into radians: 1° is 0.01745. In (c) think of a curve that comes down from one side.
+:::
+
 ::: solution exr:pdr-third-digit
 *(a)* $\Delta\theta = (0.5/361.5)\tan\theta$. For 43.3° the tangent of 21.65° is 0.397, and the error in $2\theta$ may be 0.06°. For 144.7° the tangent of 72.35° is 3.14, and it may be 0.5°.
 
@@ -150,6 +162,10 @@ The wrong word is "spectrum". The axis is an angle and the wavelength is fixed, 
 *(d)* The better line. It is eight times more patient, and it costs nothing.
 :::
 
+::: hint exr:pdr-r-of-thirty
+Count three edges and nine places at least. The edges come from the *angles* of the lines, and the places come from their *strengths*. These two can be good and bad independently of each other.
+:::
+
 ::: solution exr:pdr-r-of-thirty
 *(a)* At least twelve numbers were found from 22 lines, and in a powder some of these lines lie on top of each other. That is less than two lines for each number. A program can bend a wrong structure until it fits.
 
@@ -158,6 +174,10 @@ The wrong word is "spectrum". The axis is an angle and the wavelength is fixed, 
 *(c)* The cell, with care, because it comes from the angles and not from the strengths. It is good for a comparison with a card or for a first density. The places of the atoms and all bond lengths from them are not good for use.
 
 *(d)* For example: Did you test other arrangements, and what $R$ did they give? Which error do the edges have, and at which temperature? Does the measured density fit to the number of atoms in the cell?
+:::
+
+::: hint exr:pdr-two-caesium-salts
+Compute $10^6/d^2$ and divide by the first number of each list. In (d) go from one ion to the middle of the cube. Do you find the same ion there?
 :::
 
 ::: solution exr:pdr-two-caesium-salts

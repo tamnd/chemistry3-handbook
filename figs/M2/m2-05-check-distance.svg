@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.25pt" height="164.53pt" viewBox="0 0 298.25 164.53">
-<!-- figure m2-05-check-distance from figs/M2/m2-05-from-angle-to-distance.py, function check; no label -->
-<metadata id="m3-figure">{"name": "m2-05-check-distance", "source": "figs/M2/m2-05-from-angle-to-distance.py", "function": "check", "labels": [], "sha256": "fc8630c16e98470c54539a7335501bd428822a1bb89f143dbf0b6bc67086496d", "kind": "graph", "alt": "The curve of the distance against the angle between 30 and 50 degrees, with a grid of 10 pm and 2 degrees. A dashed line goes up from 40 degrees to the curve."}</metadata>
+<!-- figure m2-05-check-distance from figs/M2/m2-05-from-angle-to-distance.py, function check; fig:pdr-check-distance -->
+<metadata id="m3-figure">{"name": "m2-05-check-distance", "source": "figs/M2/m2-05-from-angle-to-distance.py", "function": "check", "labels": ["fig:pdr-check-distance"], "sha256": "fc8630c16e98470c54539a7335501bd428822a1bb89f143dbf0b6bc67086496d", "kind": "graph", "alt": "The curve of the distance against the angle between 30 and 50 degrees, with a grid of 10 pm and 2 degrees. A dashed line goes up from 40 degrees to the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.36pt" height="67.03pt" viewBox="0 0 352.36 67.03">
-<!-- figure m2-05-summary-reading from figs/M2/m2-05-width-mixture-glass.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "m2-05-summary-reading", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "summary", "labels": [], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "drawing", "alt": "Six boxes in a chain: angle, distance, numbers, cell, strength, doubt. Under each box stands what the reader does there."}</metadata>
+<!-- figure m2-05-summary-reading from figs/M2/m2-05-width-mixture-glass.py, function summary; fig:pdr-summary -->
+<metadata id="m3-figure">{"name": "m2-05-summary-reading", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "summary", "labels": ["fig:pdr-summary"], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "drawing", "alt": "Six boxes in a chain: angle, distance, numbers, cell, strength, doubt. Under each box stands what the reader does there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
-<!-- figure m2-05-check-index from figs/M2/m2-05-index-a-cube.py, function four; no label -->
-<metadata id="m3-figure">{"name": "m2-05-check-index", "source": "figs/M2/m2-05-index-a-cube.py", "function": "four", "labels": [], "sha256": "87e3375bffe84afff5cdfd8ce08c8f02d18aadfc38dc496bf6991649d96aaf61", "kind": "graph", "alt": "A computed pattern of a cubic metal with four peaks at 38.1, 44.3, 64.4 and 77.5 degrees, without numbers."}</metadata>
+<!-- figure m2-05-check-index from figs/M2/m2-05-index-a-cube.py, function four; fig:pdr-check-index -->
+<metadata id="m3-figure">{"name": "m2-05-check-index", "source": "figs/M2/m2-05-index-a-cube.py", "function": "four", "labels": ["fig:pdr-check-index"], "sha256": "d9a2a186d16edcb8e3fbfeb85f46680436561c0c11976ebd2fa26202581e1166", "kind": "graph", "alt": "A computed pattern of a cubic metal with four peaks at 38.1, 44.3, 64.4 and 77.5 degrees, without numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

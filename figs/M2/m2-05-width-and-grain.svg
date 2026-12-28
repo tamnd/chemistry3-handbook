@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.92pt" height="172.35pt" viewBox="0 0 298.92 172.35">
-<!-- figure m2-05-width-and-grain from figs/M2/m2-05-width-mixture-glass.py, function grain; no label -->
-<metadata id="m3-figure">{"name": "m2-05-width-and-grain", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "grain", "labels": [], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "graph", "alt": "One line at 31.7 degrees drawn three times at the same height. For grains of 100 nm it is a needle, for 20 nm it is 0.41 degrees wide at half its height, and for 10 nm 0.83 degrees."}</metadata>
+<!-- figure m2-05-width-and-grain from figs/M2/m2-05-width-mixture-glass.py, function grain; fig:pdr-width-and-grain -->
+<metadata id="m3-figure">{"name": "m2-05-width-and-grain", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "grain", "labels": ["fig:pdr-width-and-grain"], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "graph", "alt": "One line at 31.7 degrees drawn three times at the same height. For grains of 100 nm it is a needle, for 20 nm it is 0.41 degrees wide at half its height, and for 10 nm 0.83 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

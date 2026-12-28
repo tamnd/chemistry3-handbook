@@ -19,7 +19,7 @@ One curve, two names. The question under the left one has no good answer.
 ::: misconception mis:pdr-a-photograph (X-rays take a photograph of the atoms)
 Where in the pattern of salt is the picture of a chloride ion?
 
-Nowhere, and everywhere. Each line is a sum over all ions of the cell (@def:pdr-structure-factor). Nobody sees the ions. One guesses a structure, computes the lines and compares. In @mis:brg-photo-of-atoms you met the same idea for spots.
+Nowhere, and everywhere. Each line is a sum over all ions of the cell (@sec:pdr-two-arrows). Nobody sees the ions. One guesses a structure, computes the lines and compares. In @mis:brg-photo-of-atoms you met the same idea for spots.
 :::
 
 ::: misconception mis:pdr-no-line-no-substance (No line means no substance)

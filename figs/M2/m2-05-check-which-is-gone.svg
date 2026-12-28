@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.6pt" height="57.21pt" viewBox="0 0 229.6 57.21">
-<!-- figure m2-05-check-which-is-gone from figs/M2/m2-05-lines-that-are-missing.py, function gone; no label -->
-<metadata id="m3-figure">{"name": "m2-05-check-which-is-gone", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "gone", "labels": [], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "drawing", "alt": "A table for iron with six columns, 100, 110, 111, 200, 210 and 211. The first row has the sums of the numbers, 1, 2, 3, 2, 3 and 4. The second row has question marks."}</metadata>
+<!-- figure m2-05-check-which-is-gone from figs/M2/m2-05-lines-that-are-missing.py, function gone; fig:pdr-check-which-is-gone -->
+<metadata id="m3-figure">{"name": "m2-05-check-which-is-gone", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "gone", "labels": ["fig:pdr-check-which-is-gone"], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "drawing", "alt": "A table for iron with six columns, 100, 110, 111, 200, 210 and 211. The first row has the sums of the numbers, 1, 2, 3, 2, 3 and 4. The second row has question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.68pt" height="178.94pt" viewBox="0 0 298.68 178.94">
-<!-- figure m2-05-fall-with-angle from figs/M2/m2-05-lines-that-are-missing.py, function fall; no label -->
-<metadata id="m3-figure">{"name": "m2-05-fall-with-angle", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "fall", "labels": [], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "graph", "alt": "Three falling curves of the electrons that an ion seems to have against the angle from 0 to 120 degrees. The chloride ion falls from 18 to about 7, the potassium ion from 18 to about 8, the sodium ion from 10 to about 4. Potassium stays above chloride."}</metadata>
+<!-- figure m2-05-fall-with-angle from figs/M2/m2-05-lines-that-are-missing.py, function fall; fig:pdr-fall-with-angle -->
+<metadata id="m3-figure">{"name": "m2-05-fall-with-angle", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "fall", "labels": ["fig:pdr-fall-with-angle"], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "graph", "alt": "Three falling curves of the electrons that an ion seems to have against the angle from 0 to 120 degrees. The chloride ion falls from 18 to about 7, the potassium ion from 18 to about 8, the sodium ion from 10 to about 4. Potassium stays above chloride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

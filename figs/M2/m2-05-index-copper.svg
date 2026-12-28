@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure m2-05-index-copper from figs/M2/m2-05-index-a-cube.py, function copper; no label -->
-<metadata id="m3-figure">{"name": "m2-05-index-copper", "source": "figs/M2/m2-05-index-a-cube.py", "function": "copper", "labels": [], "sha256": "87e3375bffe84afff5cdfd8ce08c8f02d18aadfc38dc496bf6991649d96aaf61", "kind": "graph", "alt": "The measured lines of copper from 40 to 100 degrees: 111 at 43.3, 200 at 50.5, 220 at 74.1, 311 at 89.9 and 222 at 95.2 degrees. Under the axis stand the sums 3, 4, 8, 11 and 12."}</metadata>
+<!-- figure m2-05-index-copper from figs/M2/m2-05-index-a-cube.py, function copper; fig:pdr-index-copper -->
+<metadata id="m3-figure">{"name": "m2-05-index-copper", "source": "figs/M2/m2-05-index-a-cube.py", "function": "copper", "labels": ["fig:pdr-index-copper"], "sha256": "d9a2a186d16edcb8e3fbfeb85f46680436561c0c11976ebd2fa26202581e1166", "kind": "graph", "alt": "The measured lines of copper from 40 to 100 degrees: 111 at 43.3, 200 at 50.4, 220 at 74.1, 311 at 89.9 and 222 at 95.1 degrees. Under the axis stand the sums 3, 4, 8, 11 and 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

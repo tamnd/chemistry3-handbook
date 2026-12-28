@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure m2-05-path-between-planes from figs/M2/m2-05-from-angle-to-distance.py, function path; no label -->
-<metadata id="m3-figure">{"name": "m2-05-path-between-planes", "source": "figs/M2/m2-05-from-angle-to-distance.py", "function": "path", "labels": [], "sha256": "fc8630c16e98470c54539a7335501bd428822a1bb89f143dbf0b6bc67086496d", "kind": "drawing", "alt": "Two rows of atoms at the distance d. Two rays come from the left and leave to the right at the same angle theta. The lower ray has a longer way, marked by two thick pieces, each d times the sine of theta long."}</metadata>
+<!-- figure m2-05-path-between-planes from figs/M2/m2-05-from-angle-to-distance.py, function path; fig:pdr-path-between-planes -->
+<metadata id="m3-figure">{"name": "m2-05-path-between-planes", "source": "figs/M2/m2-05-from-angle-to-distance.py", "function": "path", "labels": ["fig:pdr-path-between-planes"], "sha256": "fc8630c16e98470c54539a7335501bd428822a1bb89f143dbf0b6bc67086496d", "kind": "drawing", "alt": "Two rows of atoms at the distance d. Two rays come from the left and leave to the right at the same angle theta. The lower ray has a longer way, marked by two thick pieces, each d times the sine of theta long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

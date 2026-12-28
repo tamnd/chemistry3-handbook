@@ -102,10 +102,6 @@ Silicon has the lattice of diamond: a face-centred lattice with *two* equal atom
 - *(b)* Find the three cases: $h+k+l$ odd, $h+k+l = 4n$, and $h+k+l = 4n+2$.
 - *(c)* Write the first seven sums $N$ of the lines that are left, and compare with 3, 4, 8, 11, 12, 16.
 - *(d)* A pattern of silicon from 1924 has a faint line at 156 pm. The edge is 543.0 pm. Which forbidden line is it? Can the structure still be right?
-
-::: hint
-The four points of the face-centred lattice give the factor 4, and the pair gives $2f$ times one cosine. For an odd sum the angle is 45° or 135° and so on. For (d) ask whether a ray can be thrown back twice in one crystal.
-:::
 :::
 
 ::: exercise exr:pdr-two-edges-and-a-third {level=3 kind=data}
@@ -117,10 +113,6 @@ Its first five lines stand at 27.46°, 36.05°, 39.19°, 41.22° and 44.05° [@s
 - *(b)* The first and the third number stand like 1 to 2. Which planes with $l = 0$ could they be? Test your guess with the fifth line.
 - *(c)* Now find $c$ from the second line and test it with the fourth.
 - *(d)* Two formula units of $\ce{TiO2}$, 79.87 g/mol, are in the cell. Compute the density.
-
-::: hint
-For $l = 0$ the sums $h^2+k^2$ are 1, 2, 4, 5, 8. The pair 1 and 2 and the pair 2 and 4 both have the ratio 1 to 2. Only one of them fits the fifth line. For the second line try the smallest numbers with $l = 1$.
-:::
 :::
 
 ::: exercise exr:pdr-third-digit {level=3 kind=estimation}
@@ -130,10 +122,6 @@ Somebody wants the edge of copper, 361.5 pm, right in its third digit. So the er
 - *(b)* The sample lies a little too low in the instrument, and all lines are shifted by 0.10°. How far off is the edge from each of the two lines?
 - *(c)* How could you see from the list of edges that a shift is there, and that it is not a random error? Look at @fig:pdr-edge-from-each-line.
 - *(d)* Do you need the better instrument or the better line?
-
-::: hint
-Halve the error first, because the axis has $2\theta$, and turn it into radians: 1° is 0.01745. In (c) think of a curve that comes down from one side.
-:::
 :::
 
 ::: exercise exr:pdr-r-of-thirty {level=3 kind=context}
@@ -143,10 +131,6 @@ A record that we made up gives a new solid. It was solved from a powder with 22 
 - *(b)* What does $R = 0.30$ say? Compare with the two pictures of salt in @ex:pdr-r-value.
 - *(c)* Which parts of the record would you still use, and for what?
 - *(d)* Write three questions to the authors, the most important one first.
-
-::: hint
-Count three edges and nine places at least. The edges come from the *angles* of the lines, and the places come from their *strengths*. These two can be good and bad independently of each other.
-:::
 :::
 
 ::: exercise exr:pdr-two-caesium-salts {level=3 kind=data views=true}
@@ -161,8 +145,4 @@ Work on it from three sides.
 - *(b)* *The symbols.* Compute $F$ for an even and an odd sum $h+k+l$ for both salts.
 - *(c)* *The particles.* Draw the cell of both as X-rays see it. Which of the two looks body-centred? Is it?
 - *(d)* What is the lattice of $\ce{CsI}$, if you ask the ions and not the X-rays?
-
-::: hint
-Compute $10^6/d^2$ and divide by the first number of each list. In (d) go from one ion to the middle of the cube. Do you find the same ion there?
-:::
 :::

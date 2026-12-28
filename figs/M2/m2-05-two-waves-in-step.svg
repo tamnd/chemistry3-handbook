@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.26pt" height="212.75pt" viewBox="0 0 369.26 212.75">
-<!-- figure m2-05-two-waves-in-step from figs/M2/m2-05-lines-that-are-missing.py, function two_waves; no label -->
-<metadata id="m3-figure">{"name": "m2-05-two-waves-in-step", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "two_waves", "labels": [], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "drawing", "alt": "Two panels. For the numbers 200 each plane holds sodium and chloride ions, the two waves go up together, and their sum is large. For 111 planes of chloride and planes of sodium take turns, the waves are opposite, and the sum is small."}</metadata>
+<!-- figure m2-05-two-waves-in-step from figs/M2/m2-05-lines-that-are-missing.py, function two_waves; fig:pdr-two-waves-in-step -->
+<metadata id="m3-figure">{"name": "m2-05-two-waves-in-step", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "two_waves", "labels": ["fig:pdr-two-waves-in-step"], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "drawing", "alt": "Two panels. For the numbers 200 each plane holds sodium and chloride ions, the two waves go up together, and their sum is large. For 111 planes of chloride and planes of sodium take turns, the waves are opposite, and the sum is small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

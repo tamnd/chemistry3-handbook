@@ -34,9 +34,7 @@ People say "line", because the rings on a narrow strip of film looked like lines
 
 > **How our patterns are drawn.** A line with the strength 4 stands beside one with 100 like a blade of grass beside a tree. So the height of a peak goes with the *square root* of its strength: a line of strength 25 is drawn half as high as one of 100. When a figure uses the strength itself, its caption says so.
 
-::: safety {}
-X-rays harm living tissue, and nobody feels it at the time. The instruments that measured these lines stand in closed housings, and trained people use them. This chapter reads their results. It says nothing about how such rays are made.
-:::
+> **A warning.** X-rays harm living tissue, and nobody feels it at the time. The instruments that measured these lines stand in closed housings, and trained people use them. This chapter reads their results. It says nothing about how such rays are made.
 
 ## Not a spectrum {#sec:pdr-not-a-spectrum}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.94pt" height="174.27pt" viewBox="0 0 300.94 174.27">
-<!-- figure m2-05-slide-the-second-ion from figs/M2/m2-05-lines-that-are-missing.py, function slide; no label -->
-<metadata id="m3-figure">{"name": "m2-05-slide-the-second-ion", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "slide", "labels": [], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "graph", "alt": "The strength of an odd plane in percent of an even one against the electrons of the positive ion. It falls from 8 percent at 10 for sodium to zero at 18 for potassium and rises to 11 percent at 36 for rubidium."}</metadata>
+<!-- figure m2-05-slide-the-second-ion from figs/M2/m2-05-lines-that-are-missing.py, function slide; fig:pdr-slide-the-second-ion -->
+<metadata id="m3-figure">{"name": "m2-05-slide-the-second-ion", "source": "figs/M2/m2-05-lines-that-are-missing.py", "function": "slide", "labels": ["fig:pdr-slide-the-second-ion"], "sha256": "5a48658642ce756fa2e3b1067e28aa8edba1dcc8004a32960f40f2d6562132cd", "kind": "graph", "alt": "The strength of an odd plane in percent of an even one against the electrons of the positive ion. It falls from 8 percent at 10 for sodium to zero at 18 for potassium and rises to 11 percent at 36 for rubidium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

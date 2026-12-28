@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure m2-05-two-in-one-powder from figs/M2/m2-05-width-mixture-glass.py, function two; no label -->
-<metadata id="m3-figure">{"name": "m2-05-two-in-one-powder", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "two", "labels": [], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "graph", "alt": "Above, a pattern with nine peaks from 20 to 60 degrees. Below, two cards with upright lines. The card of sodium chloride explains five of the peaks and the card of potassium chloride the other four."}</metadata>
+<!-- figure m2-05-two-in-one-powder from figs/M2/m2-05-width-mixture-glass.py, function two; fig:pdr-two-in-one-powder -->
+<metadata id="m3-figure">{"name": "m2-05-two-in-one-powder", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "two", "labels": ["fig:pdr-two-in-one-powder"], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "graph", "alt": "Above, a pattern with nine peaks from 20 to 60 degrees. Below, two cards with upright lines. The card of sodium chloride explains five of the peaks and the card of potassium chloride the other four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

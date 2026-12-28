@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.87pt" viewBox="0 0 378.07 131.87">
-<!-- figure m2-05-spots-become-rings from figs/M2/m2-05-a-powder-has-every-direction.py, function rings; no label -->
-<metadata id="m3-figure">{"name": "m2-05-spots-become-rings", "source": "figs/M2/m2-05-a-powder-has-every-direction.py", "function": "rings", "labels": [], "sha256": "b3e567b0b40adafbbde7e181cefb822576d1de7ac66f56bad3a25b10b678ce4d", "kind": "drawing", "alt": "Three square screens. One crystal gives a few spots. Ten crystals give many spots at five distances from the middle. A thousand crystals fill five rings round the middle."}</metadata>
+<!-- figure m2-05-spots-become-rings from figs/M2/m2-05-a-powder-has-every-direction.py, function rings; fig:pdr-spots-become-rings -->
+<metadata id="m3-figure">{"name": "m2-05-spots-become-rings", "source": "figs/M2/m2-05-a-powder-has-every-direction.py", "function": "rings", "labels": ["fig:pdr-spots-become-rings"], "sha256": "b3e567b0b40adafbbde7e181cefb822576d1de7ac66f56bad3a25b10b678ce4d", "kind": "drawing", "alt": "Three square screens. One crystal gives a few spots. Ten crystals give many spots at five distances from the middle. A thousand crystals fill five rings round the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.25pt" height="186.17pt" viewBox="0 0 298.25 186.17">
-<!-- figure m2-05-angle-against-distance from figs/M2/m2-05-from-angle-to-distance.py, function curve; no label -->
-<metadata id="m3-figure">{"name": "m2-05-angle-against-distance", "source": "figs/M2/m2-05-from-angle-to-distance.py", "function": "curve", "labels": [], "sha256": "fc8630c16e98470c54539a7335501bd428822a1bb89f143dbf0b6bc67086496d", "kind": "graph", "alt": "A falling curve of the distance in pm against the angle from 15 to 90 degrees. Five dots of sodium chloride lie on it, from 326 pm at 27.4 degrees to 163 pm at 56.5 degrees. The end of the curve at 180 degrees would be 77 pm."}</metadata>
+<!-- figure m2-05-angle-against-distance from figs/M2/m2-05-from-angle-to-distance.py, function curve; fig:pdr-angle-against-distance -->
+<metadata id="m3-figure">{"name": "m2-05-angle-against-distance", "source": "figs/M2/m2-05-from-angle-to-distance.py", "function": "curve", "labels": ["fig:pdr-angle-against-distance"], "sha256": "fc8630c16e98470c54539a7335501bd428822a1bb89f143dbf0b6bc67086496d", "kind": "graph", "alt": "A falling curve of the distance in pm against the angle from 15 to 90 degrees. Five dots of sodium chloride lie on it, from 326 pm at 27.4 degrees to 163 pm at 56.5 degrees. The end of the curve at 180 degrees would be 77 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

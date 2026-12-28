@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.4pt" height="178.93pt" viewBox="0 0 295.4 178.93">
-<!-- figure m2-05-edge-from-each-line from figs/M2/m2-05-index-a-cube.py, function edges; no label -->
-<metadata id="m3-figure">{"name": "m2-05-edge-from-each-line", "source": "figs/M2/m2-05-index-a-cube.py", "function": "edges", "labels": [], "sha256": "87e3375bffe84afff5cdfd8ce08c8f02d18aadfc38dc496bf6991649d96aaf61", "kind": "graph", "alt": "The edge of copper from each of eight lines against the angle. The dots lie between 361.4 and 361.7 pm. Dashed curves show what a shift of 0.02 degrees does: 0.17 pm at 43 degrees and 0.03 pm at 145 degrees."}</metadata>
+<!-- figure m2-05-edge-from-each-line from figs/M2/m2-05-index-a-cube.py, function edges; fig:pdr-edge-from-each-line -->
+<metadata id="m3-figure">{"name": "m2-05-edge-from-each-line", "source": "figs/M2/m2-05-index-a-cube.py", "function": "edges", "labels": ["fig:pdr-edge-from-each-line"], "sha256": "d9a2a186d16edcb8e3fbfeb85f46680436561c0c11976ebd2fa26202581e1166", "kind": "graph", "alt": "The edge of copper from each of eight lines against the angle. The dots lie between 361.4 and 361.7 pm. Dashed curves show what a shift of 0.02 degrees does: 0.17 pm at 43 degrees and 0.03 pm at 145 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

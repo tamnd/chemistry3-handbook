@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure m2-05-problem-mixture from figs/M2/m2-05-width-mixture-glass.py, function mixture; no label -->
-<metadata id="m3-figure">{"name": "m2-05-problem-mixture", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "mixture", "labels": [], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "graph", "alt": "A pattern with peaks at 23.3, 27.0, 28.3, 38.6, 45.5, 47.0, 47.7, 55.5 and 55.8 degrees."}</metadata>
+<!-- figure m2-05-problem-mixture from figs/M2/m2-05-width-mixture-glass.py, function mixture; fig:pdr-problem-mixture -->
+<metadata id="m3-figure">{"name": "m2-05-problem-mixture", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "mixture", "labels": ["fig:pdr-problem-mixture"], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "graph", "alt": "A pattern with peaks at 23.3, 27.0, 28.3, 38.6, 45.5, 47.0, 47.7, 55.5 and 55.8 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
