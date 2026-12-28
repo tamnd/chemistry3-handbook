@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure b3-08-three-views-a-word from figs/B3/b3-08-three-views-a-word.py, function three_views; fig:cdn-three-views -->
-<metadata id="m3-figure">{"name": "b3-08-three-views-a-word", "source": "figs/B3/b3-08-three-views-a-word.py", "function": "three_views", "labels": ["fig:cdn-three-views"], "sha256": "e67d707458b84d95f4af6a05732015d409e0776c5723cc775e9d4ac72b1f403e", "kind": "three-views", "alt": "Three panels. A small tube with a clear drop. Three letters UUU of a message below three letters AAG of a transfer RNA. A field of 64 small squares with one of them marked, and beside it: UUU, Phe."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-three-views-a-word", "source": "figs/B3/b3-08-three-views-a-word.py", "function": "three_views", "labels": ["fig:cdn-three-views"], "sha256": "9e72021222e2a5009e67e6dfd05ad390ecb1dcf495cd1aaa9fc3940a01123053", "kind": "three-views", "alt": "Three panels. A small tube with a clear drop. Three letters UUU of a message below three letters AAG of a transfer RNA. A field of 64 small squares with one of them marked, and beside it: UUU, Phe."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

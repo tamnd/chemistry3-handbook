@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure b3-08-mixture-and-shares from figs/B3/b3-08-mixture-and-shares.py, function mixture; fig:cdn-mixture -->
-<metadata id="m3-figure">{"name": "b3-08-mixture-and-shares", "source": "figs/B3/b3-08-mixture-and-shares.py", "function": "mixture", "labels": ["fig:cdn-mixture"], "sha256": "c90909a445ec2d3daef52ba1718aede5e71f2e6a88d2a1cd1848f308079b5758", "kind": "graph", "alt": "Left: bars for eight words. UUU has 42.2 percent; UUG, UGU and GUU have 14.1 each; UGG, GUG and GGU 4.7 each; GGG 1.6. Right: bars for the amino acids: Phe 42, Val 19, Leu 14, Cys 14, Gly 6 and Trp 5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-mixture-and-shares", "source": "figs/B3/b3-08-mixture-and-shares.py", "function": "mixture", "labels": ["fig:cdn-mixture"], "sha256": "e0edbdd796a05d16af5900009a18bf0a273c451420c5315925549bfb9dbfe5c1", "kind": "graph", "alt": "Left: bars for eight words. UUU has 42.2 percent; UUG, UGU and GUU have 14.1 each; UGG, GUG and GGU 4.7 each; GGG 1.6. Right: bars for the amino acids: Phe 42, Val 19, Leu 14, Cys 14, Gly 6 and Trp 5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

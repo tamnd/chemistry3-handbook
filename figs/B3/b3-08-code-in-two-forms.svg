@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure b3-08-code-in-two-forms from figs/B3/b3-08-code-in-two-forms.py, function code_in_two_forms; fig:cdn-two-forms -->
-<metadata id="m3-figure">{"name": "b3-08-code-in-two-forms", "source": "figs/B3/b3-08-code-in-two-forms.py", "function": "code_in_two_forms", "labels": ["fig:cdn-two-forms"], "sha256": "2005566fa65374a1d3f5526964596ad9e8a3ea731eb6a9280d5d4c8aee39e574", "kind": "drawing", "alt": "At the left a square with 16 blocks of four words and the name of the amino acid beside them. At the right a wheel with the first letter in the middle, the second and the third letter in two rings, and the names at the edge. All words with U in the middle have the colour of oily side chains. UAA, UAG and UGA are stop words."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-code-in-two-forms", "source": "figs/B3/b3-08-code-in-two-forms.py", "function": "code_in_two_forms", "labels": ["fig:cdn-two-forms"], "sha256": "27f613ea9bc1e805ae38b0ba2d337aebef4609486c98a2023820edd0c1e9cc8c", "kind": "drawing", "alt": "At the left a square with 16 blocks of four words and the name of the amino acid beside them. At the right a wheel with the first letter in the middle, the second and the third letter in two rings, and the names at the edge. All words with U in the middle have the colour of oily side chains. UAA, UAG and UGA are stop words."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

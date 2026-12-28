@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure b3-08-one-two-three-in from figs/B3/b3-08-one-two-three-in.py, function one_two_three; fig:cdn-letters-in -->
-<metadata id="m3-figure">{"name": "b3-08-one-two-three-in", "source": "figs/B3/b3-08-one-two-three-in.py", "function": "one_two_three", "labels": ["fig:cdn-letters-in"], "sha256": "cdb7887c813d85980cb1c8d2450d815f43528647758e6a5a4f8f235d5a2c0ff0", "kind": "drawing", "alt": "Four rows. The message without a new letter gives M A L W M R L L. With one letter in, all words after it change: M G P V D A P P. With two in: M G P S G C A S. With three in, five beads stand at the start, M G P S G, and then M R L L comes back."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-one-two-three-in", "source": "figs/B3/b3-08-one-two-three-in.py", "function": "one_two_three", "labels": ["fig:cdn-letters-in"], "sha256": "8816d908e93e8c8023b22ca3983b408b8e7c3b5ee05736fa1152626f95b0823c", "kind": "drawing", "alt": "Four rows. The message without a new letter gives M A L W M R L L. With one letter in, all words after it change: M G P V D A P P. With two in: M G P S G C A S. With three in, five beads stand at the start, M G P S G, and then M R L L comes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

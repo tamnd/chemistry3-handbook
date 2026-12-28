@@ -23,7 +23,7 @@ After this chapter you can:
 - show that a word needs three letters, and that the text has no commas;
 - read a table of words, as a square and as a wheel;
 - solve a word from a mixture of letters;
-- say what a transfer RNA joins, and which molecule really knows the code;
+- say what a transfer RNA joins, and which molecule knows the code;
 - say what the order in the table does to errors.
 
 ## Are you ready?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-08-check-solve-a-word from figs/B3/b3-08-check-solve-a-word.py, function solve; fig:cdn-check-solve -->
-<metadata id="m3-figure">{"name": "b3-08-check-solve-a-word", "source": "figs/B3/b3-08-check-solve-a-word.py", "function": "solve", "labels": ["fig:cdn-check-solve"], "sha256": "b448b3c23abbdbdbdfcf458b3c7383fcf23109c57b2300ba75c25881a98d5879", "kind": "drawing", "alt": "Message 1 repeats A and C: ACACACACACAC. It gives one chain with threonine and histidine in turn. Message 2 repeats CAA: CAACAACAACAA. It gives three different chains: only glutamine, only asparagine and only threonine."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-check-solve-a-word", "source": "figs/B3/b3-08-check-solve-a-word.py", "function": "solve", "labels": ["fig:cdn-check-solve"], "sha256": "673a8ba7546aea180c8e294a64dee56f674b90145abaf88751f7c6653cc36038", "kind": "drawing", "alt": "Message 1 repeats A and C: ACACACACACAC. It gives one chain with threonine and histidine in turn. Message 2 repeats CAA: CAACAACAACAA. It gives three different chains: only glutamine, only asparagine and only threonine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

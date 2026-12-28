@@ -53,11 +53,11 @@ def changes():
                 yield k, word, amino, CODE[word[:k] + a + word[k + 1:]]
 
 
-def runs(two):
+def runs(two, code=CODE):
     """The words of a block as runs of the same meaning: [(first, last, amino acid)]."""
     out = []
     for k, a in enumerate(UCAG):
-        amino = CODE[two + a]
+        amino = code[two + a]
         if out and out[-1][2] == amino:
             out[-1][1] = k
         else:
@@ -65,9 +65,10 @@ def runs(two):
     return out
 
 
-def block(c, x, y, two, w=1.5, line=0.42, hot=(), blank=()):
-    """The four words of a block with its upper left corner at (x, y). hot are words with a thick frame; blank ones have no name."""
-    for i, j, amino in runs(two):
+def block(c, x, y, two, w=1.5, line=0.42, hot=(), blank=(), code=CODE, each=False):
+    """The four words of a block with its upper left corner at (x, y). hot are words with a thick frame; blank ones have no name.
+    each=True writes the name beside each word."""
+    for i, j, amino in [(k, k, code[two + a]) for k, a in enumerate(UCAG)] if each else runs(two, code):
         top, low = y - i * line, y - (j + 1) * line
         c.polygon([(x, low), (x + w, low), (x + w, top), (x, top)], fill=pale(amino), color="white", width=1.0)
         words(c, x + 0.73 * w, (top + low) / 2, "?" if any(two + UCAG[k] in blank for k in range(i, j + 1)) else SHORT[amino], colour=ink(amino))

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-08-loading-with-atp from figs/B3/b3-08-loading-with-atp.py, function loading; fig:cdn-loading -->
-<metadata id="m3-figure">{"name": "b3-08-loading-with-atp", "source": "figs/B3/b3-08-loading-with-atp.py", "function": "loading", "labels": ["fig:cdn-loading"], "sha256": "fa451797f48610146e3987939277edc1f7ef2674e2969b67cde592842929d22f", "kind": "mechanism", "alt": "Two panels. In the first one the oxygen of the acid group attacks the first phosphorus atom of ATP, and two phosphates leave. In the second one the oxygen at the 3 prime end of the transfer RNA attacks the carbon of the acid group, and AMP leaves."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-loading-with-atp", "source": "figs/B3/b3-08-loading-with-atp.py", "function": "loading", "labels": ["fig:cdn-loading"], "sha256": "90685aec211bbc3383c748b9fdee40169665d790f1225499f032945679f149dc", "kind": "mechanism", "alt": "Two panels. In the first one the oxygen of the acid group attacks the first phosphorus atom of ATP, and two phosphates leave. In the second one the oxygen at the 3 prime end of the transfer RNA attacks the carbon of the acid group, and AMP leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

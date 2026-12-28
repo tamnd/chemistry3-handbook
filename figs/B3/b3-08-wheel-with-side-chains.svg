@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.56pt" height="248.47pt" viewBox="0 0 379.56 248.47">
 <!-- figure b3-08-wheel-with-side-chains from figs/B3/b3-08-wheel-with-side-chains.py, function wheel_with_side_chains; fig:cdn-wheel -->
-<metadata id="m3-figure">{"name": "b3-08-wheel-with-side-chains", "source": "figs/B3/b3-08-wheel-with-side-chains.py", "function": "wheel_with_side_chains", "labels": ["fig:cdn-wheel"], "sha256": "99a05bceccb08179a848edf0de12b2c09fbe93a7bf2ef409d2a7758960e2309b", "kind": "drawing", "alt": "The wheel of the genetic code at the left, and at the right the side chains of nine amino acids: phenylalanine, leucine and valine, which have U in the middle of their words; serine, proline and glutamine; lysine, aspartate and tryptophan."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-wheel-with-side-chains", "source": "figs/B3/b3-08-wheel-with-side-chains.py", "function": "wheel_with_side_chains", "labels": ["fig:cdn-wheel"], "sha256": "706814e2428dbfe1e407deb8781ef6e63e0ba34ffe2d6002fa8d9c4f69477422", "kind": "drawing", "alt": "The wheel of the genetic code at the left, and at the right the side chains of nine amino acids: phenylalanine, leucine and valine, which have U in the middle of their words; serine, proline and glutamine; lysine, aspartate and tryptophan."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
