@@ -73,7 +73,7 @@ title: Solutions
 :::
 
 ::: solution exr:fom-borders-and-angles
-*(a)* The cross is two diagonals. In the forks each of the four arms spans half a side of the square, $s/2$, and leans by 30° against the line that is not covered by the middle film. So each arm is $\frac{s/2}{\cos30°} = s/\sqrt3$ long, and it reaches $\frac s2\tan30° = 0.289\,s$ inwards. The middle film has the rest, $s - 0.577s = 0.423\,s$. The sum is $4\times0.577s + 0.423s = 2.73\,s$. *(b)* $1 - 2.732/2.828 = 0.034$. *(c)* It parts at once into two forks, up and down or left and right. Which one, a small push decides. *(d)* The two strong pulls must balance the weak one: $2\cos(\alpha/2) = 0.90$, so $\alpha = 126.5°$. The other two angles are 116.7° each.
+*(a)* The cross is two diagonals. In the forks each of the four arms starts at a corner and leans by 30° away from the side of the square. At the end of the arm it is half way up this side. So each arm is $\frac{s/2}{\cos30°} = s/\sqrt3$ long, and it reaches $\frac s2\tan30° = 0.289\,s$ inwards. The middle film has the rest, $s - 0.577s = 0.423\,s$. The sum is $4\times0.577s + 0.423s = 2.73\,s$. *(b)* $1 - 2.732/2.828 = 0.034$. *(c)* It parts at once into two forks, up and down or left and right. Which one, a small push decides. *(d)* The two strong pulls must balance the weak one: $2\cos(\alpha/2) = 0.90$, so $\alpha = 126.5°$. The other two angles are 116.7° each.
 :::
 
 ::: answer exr:fom-jar-of-cream
@@ -213,7 +213,7 @@ For (b) look at how fast $1/h^2$ changes. For (e) compute by which factor $h\sqr
 :::
 
 ::: answer exr:fom-film-against-root
-*(a)* 11.6, 13.2, 15.5, 18.0, 17.8 and 16.1 µm s^1/2^. *(c)* $h_0 = \qty{5.4}{µm}$, $t_0 = \qty{10.9}{s}$, $B = 17.9$ µm s^1/2^. *(e)* No.
+*(a)* 11.6, 13.2, 15.5, 18.0, 17.8 and 16.1, with µm and s. *(c)* $h_0 = \qty{5.4}{µm}$, $t_0 = \qty{10.9}{s}$, $B = 17.9$. *(e)* No.
 :::
 
 ::: solution exr:fom-film-against-root
@@ -221,7 +221,7 @@ For (b) look at how fast $1/h^2$ changes. For (e) compute by which factor $h\sqr
 :::
 
 ::: hint exr:fom-plan-a-paint
-Each part has its own section: the start stress in @sec:vsc-start-stress and @ex:fom-wall, the guard in @sec:fom-coats, free chain in @sec:fom-little-much.
+Each part has its own section: the start stress in @sec:fom-curve-with-a-start, the time to heal in @sec:fom-waits-and-sets, the guard in @sec:fom-no-salt, free chain in @sec:fom-left-out.
 :::
 
 ::: answer exr:fom-plan-a-paint
