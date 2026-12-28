@@ -6,7 +6,7 @@ title: Caps of Paper
 
 ## The question {#sec:cbl-caps-question}
 
-*Which molecules can you foretell from a few pieces, and which of them does the world really have?*
+*Which molecules can you foretell from a few pieces, and which of them does the world have?*
 
 A cap of paper stands for a piece of a molecule. Each folded corner is a hand, which means one empty place with one electron. You join the caps until no hand is free. Then you look up what is known.
 

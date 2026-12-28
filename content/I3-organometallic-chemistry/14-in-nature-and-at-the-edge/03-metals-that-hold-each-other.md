@@ -7,7 +7,7 @@ Until now a metal in this volume held carbon. Can it hold another metal in the s
 ## A ladder of lengths {#sec:cbl-ladder}
 
 ::: definition def:cbl-metal-metal-bond (Bond between metals) {lean="none: a definition, with nothing to prove"}
-Two metal atoms have a *metal-metal bond* when electrons that belong to both of them hold them together. A short distance is a sign of it. It is no proof.
+Two metal atoms have a **metal-metal bond** when electrons that belong to both of them hold them together. A short distance is a sign of it. It is no proof.
 :::
 
 You know one already. In $\ce{Mn2(CO)10}$ each half has 17 electrons, and no bridge holds the two halves (@sec:ctn-manganese-pair). Still they stay together, 290 pm apart [@cod2103865]. The only thing between them is one pair of electrons.
@@ -72,7 +72,7 @@ Can one go further? In a quadruple bond the fifth d orbital of each metal is bus
 
 So there it is, a quintuple bond. Is it five times a bond?
 
-An answer of 2025: a large computation counts how many electrons are really in the clouds that bind, and how many in those that loosen. It gives an effective bond order of 3.4 and not 5 [@hlincik2025]. The electrons in the weak δ clouds do not stay where the simple picture puts them. A part of them is in the clouds that loosen.
+An answer of 2025: a large computation counts how many electrons are in the clouds that bind, and how many in those that loosen. It gives an effective bond order of 3.4 and not 5 [@hlincik2025]. The electrons in the weak δ clouds do not stay where the simple picture puts them. A part of them is in the clouds that loosen.
 
 Nobody is wrong here. "Five" is a count of pairs in a simple picture. "3.4" is a result of a better one. "183.5 pm" is a measurement. *Three sentences of three kinds.* Whoever says "quintuple bond" should know which of the three he means.
 

@@ -14,7 +14,7 @@ X-rays go through a crystal, and spots fall on a film. The place of the spots te
 
 Cobalt was the way in. It has 27 electrons, more than any other atom in the molecule, and so it can be found first. Then one *pretends* that the cobalt atom is the whole molecule, computes how the waves would swing, and draws a map with that. The map is poor, but some atoms show in it that nobody had put in. They go into the next computation, and the next map is better. Hodgkin spoke of "stages of confused half knowledge" through which her group went [@hodgkinlecture1964].
 
-Such a round needs an enormous amount of arithmetic. On a summer day a visitor from California, Kenneth Trueblood, walked into the laboratory in Oxford and offered to do it on a fast computer at home, "free and for nothing and with beautiful accuracy" [@hodgkinlecture1964]. So a map of 1955 was made by people in two countries and by one of the first computers that did chemistry.
+Such a round needs an enormous amount of arithmetic. On a summer day a visitor from California, Kenneth Trueblood, walked into the laboratory in Oxford and offered to do it on a fast computer at home, "free and for nothing" [@hodgkinlecture1964]. So a map of 1955 was made by people in two countries and by one of the first computers that did chemistry.
 
 The structure of the vitamin was printed in 1955 and 1956, and in 1964 Hodgkin got the Nobel Prize [@wikipediavitaminb122026; @wikipediahodgkin2026]. The crystals of the form from living cells came from other hands. H. A. Barker had found the substance, and Galen Lenhert grew its crystals in 1960. Now the known atoms were put in first, and the map was drawn for the part that nobody knew. In that part lay the bond from cobalt to carbon [@hodgkinlecture1964].
 

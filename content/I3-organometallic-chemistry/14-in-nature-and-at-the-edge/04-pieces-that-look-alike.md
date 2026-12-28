@@ -15,7 +15,7 @@ $\ce{CH3}$ has 7 electrons round the carbon atom. It lacks 1 for 8. $\ce{Mn(CO)5
 So they should do similar things, and they do. A methyl radical takes a second one and gives ethane. $\ce{Mn(CO)5}$ takes a second one and gives $\ce{Mn2(CO)10}$. And one of each gives $\ce{CH3Mn(CO)5}$, the molecule in which a methyl group went for a walk in Chapter 8. Three molecules, one family.
 
 ::: definition def:cbl-isolobal (Isolobal) {lean="none: a definition, with nothing to prove"}
-Two pieces of molecules are *isolobal* when their outer clouds agree in four points: how many there are, which symmetry they have, roughly which energy and shape, and how many electrons are in them. One says that they follow the *isolobal analogy*.
+Two pieces of molecules are *isolobal* when their outer clouds agree in four points: how many there are, which symmetry they have, roughly which energy and shape, and how many electrons are in them. One says that they follow the **isolobal analogy**.
 :::
 
 "Similar, not identical, but similar," said Roald Hoffmann, who gave this idea its form and spoke about it when he got the Nobel Prize in 1981 [@hoffmannlecture1981]. *Lobe* is the word for one swelling of a cloud. So isolobal means "with the same lobes".

@@ -72,7 +72,7 @@ Here are five metals that hold a neighbour with one pair and without a bridge. T
 | $\ce{Ru3(CO)12}$ | Ru | 284.7 | 146 |
 
 1. Divide each length by twice the radius. In which range do the five results lie?
-2. All five have the same number of pairs. What does the width of the range tell about reading a number of pairs from a length?
+2. All five have the same number of pairs. What does the width of the range tell about reading pairs from a length?
 3. Chromium and manganese have the same radius in the table. Look at what else sits on the metal, and suggest a reason for the difference of 34 pm.
 4. Look into the last table of @sec:cbl-order-compare. Does any pair of metals with more than one pair of electrons fall into your range? Does every single bond fall into it?
 :::

@@ -145,7 +145,7 @@ F has five neighbours and one empty place, and this place holds no electron. So 
 :::
 
 ::: answer exr:cbl-strongest-bond
-1. "Five" is a count, "strongest" needs an energy. 2. Cr–Cr 148 kJ/mol with six pairs, Cu–Cu 201 with one.
+1. "Five" is a count, "strongest" needs an energy. 2. Cr−Cr 148 kJ/mol with six pairs, Cu−Cu 201 with one.
 :::
 
 ::: solution exr:cbl-strongest-bond
@@ -182,7 +182,7 @@ Tungsten stands in group 6. A pair has the electrons of both metals. Fill σ, th
 :::
 
 ::: answer exr:cbl-tungsten-pairs
-1. 2, 6 and 8. 2. 1, 3 and 4. 3. By the order 256.1, 227.4 and 223.4; the pair with three pairs is really the shortest. 4. In one case a binding cloud is free, in the other only loosening ones.
+1. 2, 6 and 8. 2. 1, 3 and 4. 3. By the order 256.1, 227.4 and 223.4; the pair with three pairs is the shortest. 4. In one case a binding cloud is free, in the other only loosening ones.
 :::
 
 ::: solution exr:cbl-tungsten-pairs

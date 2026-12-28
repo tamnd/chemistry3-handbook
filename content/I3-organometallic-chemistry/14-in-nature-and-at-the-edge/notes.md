@@ -11,7 +11,7 @@ title: Notes
 
 *1960 and 1961.* Galen Lenhert grows crystals of the form that works in cells. The map shows cobalt tied to carbon. Lenhert and Hodgkin print it in 1961. We know their paper only from Hodgkin's lecture.
 
-*1964.* Hodgkin gets the Nobel Prize in Chemistry. In 1969 she has the structure of insulin, on which she had worked for more than thirty years [@wikipediahodgkin2026].
+*1964.* Hodgkin gets the Nobel Prize in Chemistry. In 1969 she has the structure of insulin, on which she had worked for 35 years [@wikipediahodgkin2026].
 
 *1965.* Albert Cotton and Charles Harris print a new measurement of the pair of rhenium atoms and write of a quadruple bond. Chemists in the Soviet Union had measured such a pair before. And in 1844 E. Peligot had described a substance that has such a bond, and nobody knew it for more than a century [@wikipediaquadruplebond2026].
 

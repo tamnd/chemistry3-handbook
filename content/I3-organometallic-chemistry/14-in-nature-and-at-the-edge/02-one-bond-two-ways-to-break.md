@@ -46,7 +46,7 @@ and the half-life is about 1.1 years.
 *What we may say.* Years. Not hours, and not a million years. The factor of nearly forty between the two results is the price for one number that we do not know.
 :::
 
-If you wrote "years", you were right. If you wrote "hours", you are in good company, for "a third of a C−C bond" sounds like very little. But the speed goes with the exponent, and 131 is fifty times the $RT$ of the body. (And at 100 °C the first way of counting gives 2.2 days.)
+If you wrote "years", you were right. If you wrote "hours", you are in good company, for "a third of a C−C bond" sounds like little. But the speed goes with the exponent, and 131 is fifty times the $RT$ of the body. (And at 100 °C the first way of counting gives 2.2 days.)
 
 ::: figure fig:cbl-slide {fig=i3-14-slide-the-strength width=1 interactive=slide-the-strength}
 Half-life at 37 °C against the strength of the bond, when the strength is taken as the free energy of activation. The axis on the left goes up by powers of ten. On the screen you move the strength and read the half-life and the longest wave of light that has enough energy.
