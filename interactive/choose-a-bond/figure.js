@@ -9,6 +9,9 @@ chbFigure("choose-a-bond", (function () {
   function text(t, x, y, s, extra) {
     return '<text class="lab" text-anchor="middle" x="' + t.f2(x) + '" y="' + t.f2(y) + '" ' + (extra || "") + ">" + s + "</text>";
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -48,7 +51,7 @@ chbFigure("choose-a-bond", (function () {
         out += text(t, x, base + (z[1] < 0 ? -13 : 24), z[0][0] + " " + t.f2(z[0][1]));
       });
       out += text(t, W / 2, 222, t.lang === "vi" ? "độ âm điện" : "electronegativity");
-      return out;
+      return decimals(out, t);
     },
   };
 })());

@@ -1,7 +1,7 @@
 # Citation
 
 - Three proteins: FPbase, the open data base of fluorescent proteins, the entries EGFP (R9NL8), mTurquoise2 (7AV5G) and mVenus (WCSN6), https://www.fpbase.org, read through its interface for programs on 2026-12-28. The book references are `fpbaseegfp2026`, `fpbasemturquoise2026` and `fpbasemvenus2026`.
-- Quinine in dilute sulfuric acid: a report of the National Bureau of Standards on a standard, the book reference is `velapoldi1980`. The numbers are the ones that Volume A3, Chapter 5 uses.
+- Quinine in dilute sulfuric acid: a report of the National Bureau of Standards on a standard, the book reference is `velapoldi1980`. The yield is for sulfuric acid of 0.5 mol/L. The lifetime, 19.2 ± 0.1 ns, stands in Table 4 for sulfuric acid of 0.05 mol/L and in the certificate at the end for 0.5 mol/L. Table 11 has 0.55 and 20.2 ns for one acid with 1 mol/L of H⁺. Read again on 2026-12-28.
 - The complex of ruthenium: the Wikipedia page "Tris(bipyridine)ruthenium(II) chloride", the book reference is `wikipediarubpy2026`.
 
 ## What it is

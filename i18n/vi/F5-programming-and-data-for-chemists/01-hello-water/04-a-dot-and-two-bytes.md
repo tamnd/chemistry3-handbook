@@ -85,7 +85,7 @@ Cùng một dòng chữ, viết hai lần. Ở trên, mỗi kí tự một ô. �
 
 Vì sao lại là hai? Trên thế giới có nhiều kí tự hơn con số 256 rất xa, nên phần lớn chúng cần hơn một byte. Cách viết mà hầu như mọi văn bản ngày nay đều dùng tên là UTF-8. Một văn bản tiếng Anh cũ vẫn giữ nguyên như trước, mỗi chữ cái một byte. Với mọi kí tự khác, byte đầu tiên là 194 hoặc lớn hơn, và nó cũng cho biết bao nhiêu byte đi liền với nhau. Ken Thompson nghĩ ra cách này trong một buổi tối tháng 9 năm 1992, trên tấm giấy lót đĩa ở một quán ăn tại New Jersey, và Rob Pike ngồi cùng bàn với ông [@wikipediautf82026]. Về sau, cả hai đều có mặt trong ba người thiết kế nên Go [@wikipediagolanguage2026].
 
-Vậy Go có hai cách nhìn một dòng chữ. `len(text)` đếm byte. `len([]rune(text))` đếm kí tự [@pike2013]. Với `H2O`, cả hai đều cho 3, và bạn có thể làm việc nhiều năm mà không nhận ra chúng khác nhau. Rồi một hôm xuất hiện một dấu chấm, một chữ µ hay một dấu °. Người Việt thì gặp chuyện này từ ngày đầu tiên: chữ `ố` trong "số" là một kí tự và chiếm ba byte.
+Vậy Go có hai cách nhìn một dòng chữ. `len(text)` đếm byte. `len([]rune(text))` đếm kí tự [@pike2013]. Với `H2O`, cả hai đều cho 3, và bạn có thể làm việc nhiều năm mà không nhận ra chúng khác nhau. Rồi một hôm xuất hiện một dấu chấm, một chữ µ hay một dấu °. Người Việt thì gặp chuyện này từ ngày đầu tiên: chữ "ố" trong "số" là một kí tự và chiếm ba byte.
 
 ::: pitfall pit:hlo-bytes-for-characters (Một chữ lạ trước dấu chấm)
 <!-- chb:allow S014 the strange letter is the subject of this pitfall -->

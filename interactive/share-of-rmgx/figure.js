@@ -6,6 +6,9 @@ chbFigure("share-of-rmgx", (function () {
   function sub(s) { return s.replace("2", '<tspan dy="4" font-size="80%">2</tspan>').replace("</tspan>Mg", '</tspan><tspan dy="-4">Mg</tspan>'); }
   function px(power) { return LEFT + WIDE * (power + 4) / 6; }
   function py(s) { return BASE - HIGH * s / 100; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -32,7 +35,7 @@ chbFigure("share-of-rmgx", (function () {
       for (k = 0; k <= 60; k += 1) d.push((k ? "L" : "M") + t.f2(px(-4 + k / 10)) + " " + t.f2(py(share(-4 + k / 10))));
       out.push('<path d="' + d.join("") + '" style="fill:none;stroke:' + LINE + ';stroke-width:2.5"/>');
       out.push('<circle cx="' + t.f2(px(v.power)) + '" cy="' + t.f2(py(m.own)) + '" r="6" style="fill:' + LINE + ';stroke:' + LINE + '"/>');
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

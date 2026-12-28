@@ -13,7 +13,7 @@ cas: [48, 67]
 units: SI
 lean_lib: T6
 thermo: nbs270
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all chapters, the front matter and the back matter are here; no person has read the volume
 chapters:
   - 01-tank-or-tube
   - 02-rate-from-data

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:evi-opening-three-books {fig=o3-01-opening-three-books width=1}
-Một cái bàn, ba cuốn sách mở, một phản ứng. Các mũi tên khác nhau. Phương trình tốc độ và sản phẩm thì giống nhau ở cả ba trang. Ba cuốn sách này được bịa ra cho bức vẽ.
+Một cái bàn, ba cuốn sách mở, một phản ứng. Các mũi tên khác nhau. Phương trình tốc độ và sản phẩm thì giống nhau ở cả ba trang. Ba cuốn sách này do chúng tôi đặt ra cho bức vẽ.
 :::
 
 Ba cuốn sách giáo khoa nằm mở ra ở cùng một phản ứng. Một ester gặp ion hydroxide trong nước, và cuối cùng có ion của một acid và một alcohol. Cuốn nào cũng có một hàng mũi tên cong ngay ngắn, vậy mà ba hàng ấy không giống nhau (@fig:evi-opening-three-books).

@@ -77,7 +77,7 @@ Vậy ta có bốn lí do:
 | điện tích | bốn điện tích trên một chuỗi ngắn | trên hai ion bơi xa nhau |
 | electron | oxygen ở chỗ nối phục vụ hai nguyên tử phosphorus | mỗi nhóm phosphate có oxygen của riêng mình |
 | nước | một lớp vỏ cho tất cả | hai lớp vỏ, nhiều chỗ để giữ hơn |
-| H⁺ | bị giữ trong nước | thả tự do vào một cái biển ở pH 7 |
+| H⁺ | gắn trong phân tử nước | thả tự do vào một cái biển ở pH 7 |
 
 *Trong bốn lí do, cái nào nặng nhất?* Chưa có câu trả lời mà mọi người cùng nhận. Các tác giả của một bài tổng quan năm 2026 viết rằng câu hỏi này còn đang được tranh luận. Họ nêu ba lí do đầu và thêm những lí do khác [@bettendorff2026]. Hãy nghi ngờ cuốn sách nào chỉ cho bạn đúng một lí do. Hãy nghi ngờ hơn nữa cuốn sách không nêu lí do nào mà nói "liên kết năng lượng cao".
 

@@ -53,6 +53,9 @@ chbFigure("p3-phase-map", (function () {
     var d = Math.hypot(b[0] - a[0], b[1] - a[1]), u = [(b[0] - a[0]) / d, (b[1] - a[1]) / d];
     return path([a, b], FREE, 2.2) + area([b, [b[0] - 8 * u[0] - 4 * u[1], b[1] - 8 * u[1] + 4 * u[0]], [b[0] - 8 * u[0] + 4 * u[1], b[1] - 8 * u[1] - 4 * u[0]]], FREE, 1);
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 476 250",
     model: function (v) { return state(v.T, v.q); },
@@ -75,7 +78,7 @@ chbFigure("p3-phase-map", (function () {
       }
       out += dot(P, 6, "#BE123C") + text(8, 13, vi ? "áp suất, bar" : "pressure in bar") + text(212, 246, vi ? "nhiệt độ, K" : "temperature in K", 'text-anchor="middle"') + text(422, 44, vi ? "còn tự do" : "still free", 'text-anchor="middle"');
       [0, 1].forEach(function (i) { out += '<circle cx="' + (404 + 36 * i) + '" cy="72" r="13" stroke-width="1.6" fill="' + FREE + '" fill-opacity="' + (i < m.F ? 0.6 : 0) + '" style="' + ink("stroke", i < m.F ? FREE : "#6B7280") + '"/>'; });
-      return out + '<text x="422" y="128" text-anchor="middle" style="font-size:26px;' + ink("fill", FREE) + '">' + m.F + "</text>";
+      return decimals(out + '<text x="422" y="128" text-anchor="middle" style="font-size:26px;' + ink("fill", FREE) + '">' + m.F + "</text>", t);
     }
   };
 })());

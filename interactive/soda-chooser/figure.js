@@ -18,6 +18,9 @@ chbFigure("soda-chooser", (function () {
       '<line stroke-width="1.4" stroke-dasharray="4 3" ' + ink("stroke", hex) + ' x1="' + mark.toFixed(1) + '" y1="' + (y - 4) + '" x2="' + mark.toFixed(1) + '" y2="' + (y + TH + 4) + '"/>' +
       text("lab", X0 + 6, y + 22, t.f2(value) + " g", "start");
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -27,10 +30,10 @@ chbFigure("soda-chooser", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi";
-      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' +
+      return decimals('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' +
         row(34, m.sodium, 5 / BAKING * NA, vi ? "natri bên trong" : "sodium inside", MARK, t) +
         row(110, m.gas, 5 / BAKING * GAS, vi ? "khí khi đủ acid" : "gas with enough acid", BAND, t) +
-        text("lab", X0, 182, vi ? "nét đứt: 5,0 g baking soda" : "dashed: 5.0 g of baking soda", "start");
+        text("lab", X0, 182, vi ? "nét đứt: 5,0 g baking soda" : "dashed: 5.0 g of baking soda", "start"), t);
     },
   };
 })());

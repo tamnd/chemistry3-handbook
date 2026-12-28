@@ -9,4 +9,6 @@ accessed: 2026-12-28
 open: true
 note: "Read for the modulus, the density and the design strengths of three metals: Table 2.2.1.0(b) for the steel AISI 1025 (page 2-7), Table 3.6.2.0(b1) for the aluminium alloy 6061-T6 (page 3-244) and Table 4.2.1.0(b) for the magnesium alloy AZ31B (page 4-8). The values stand in pounds and inches. We read them from the pictures of the pages."
 uses:
+  M3/14: "density, modulus and yield stress of the metals in the table of the milestone"
   M3/05: "Modulus, density and yield strength of the steel, the aluminium alloy and the magnesium alloy."
+  M3/12: "Modulus and yield strength of the steel, in a problem about an advertisement."

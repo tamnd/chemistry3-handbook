@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure o3-02-propellane-turn from figs/O3/o3-02-propellane-turn.py, function propellane_turn; fig:str-propellane -->
-<metadata id="m3-figure">{"name": "o3-02-propellane-turn", "source": "figs/O3/o3-02-propellane-turn.py", "function": "propellane_turn", "labels": ["fig:str-propellane"], "sha256": "b0e939af519ad717afe7b7cdea74f4efddbc58a9c94368460b94ff67595cfe1a", "kind": "molecule-3d", "sidecar": "a9895e779759d262f1ac807af9c044e629a6f755a0d10f96abe4a193484fa366", "alt": "[1.1.1]Propellane as balls and sticks in three positions. The two inside carbon atoms have a ring round them and a dashed line between them. From the side, turned, and along the axis, where one inside atom hides the other and the three bridges stand like the blades of a propeller."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-propellane-turn", "source": "figs/O3/o3-02-propellane-turn.py", "function": "propellane_turn", "labels": ["fig:str-propellane"], "sha256": "b0e939af519ad717afe7b7cdea74f4efddbc58a9c94368460b94ff67595cfe1a", "kind": "molecule-3d", "sidecar": "50a5277e2767679f45144d7b16f49c57b0fd8e1179187197398195c5e0932874", "alt": "[1.1.1]Propellane as balls and sticks in three positions. The two inside carbon atoms have a ring round them and a dashed line between them. From the side, turned, and along the axis, where one inside atom hides the other and the three bridges stand like the blades of a propeller."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -16,6 +16,9 @@ chbFigure("pick-two-rungs", (function () {
     return '<line x1="' + x1 + '" y1="' + y1.toFixed(1) + '" x2="' + x2 + '" y2="' + y2.toFixed(1) + '" stroke="' + colour + '" stroke-width="' + w + '" stroke-opacity="' + (o || 1) + '"/>';
   }
   function volts(e) { return (e < 0 ? "\u2212" : "+") + Math.abs(e).toFixed(2) + " V"; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -39,7 +42,7 @@ chbFigure("pick-two-rungs", (function () {
       }
       [0, 14].forEach(function (d) { out.push('<circle cx="' + (X0 + 44 - d) + '" cy="' + (ya - 8).toFixed(1) + '" r="5.4" fill="' + BLUE + '"/>', line(X0 + 41 - d, ya - 8, X0 + 47 - d, ya - 8, "#fff", 1.3)); });
       out.push(text("lab", 6, 14, vi ? "chất cho" : "gives", "start"), text("lab", W - 6, 14, vi ? "chất nhận" : "takes", "end"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

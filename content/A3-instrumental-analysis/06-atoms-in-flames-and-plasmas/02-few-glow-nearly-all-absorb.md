@@ -91,7 +91,7 @@ A flame flickers. A little more gas, a draught from the door, and its temperatur
 Take sodium at 2,500 K and at 2,510 K.
 
 *The glow* grows with $N^*$. The exponent goes from 9.766 to 9.727, so
-$$ \frac{N^*(\qty{2510}{K})}{N^*(\qty{2500}{K})} = \mathrm e^{9.766-9.727} = \mathrm e^{0.039} = 1.040 . $$
+$$ \frac{N^*(\qty{2510}{K})}{N^*(\qty{2500}{K})} = \mathrm e^{\qty{9.766}{}-\qty{9.727}{}} = \mathrm e^{\qty{0.039}{}} = \qty{1.040}{} . $$
 There are 4 percent more bright atoms.
 
 *The absorption* comes from $N_0$. Of a million atoms 172 were up before and 179 are up now. So 7 have left the lower level, and this is 0.0007 percent of it.

@@ -33,6 +33,9 @@ chbFigure("rfd-choose-the-order", (function () {
   function sx(t) { return X0 + (X1 - X0) * t / T; }
   function sy(c) { return Y0 - (Y0 - Y1) * c; }
   function sr(d) { return (R0 + R1) / 2 - (R0 - R1) / 2 * d / TOP; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -74,7 +77,7 @@ chbFigure("rfd-choose-the-order", (function () {
           out += '<path d="M' + t.f2(x) + " " + t.f2(sr(0)) + "V" + r + "M" + t.f2(x - 4) + " " + (r === R1 ? r + 6 : r - 6) + "L" + t.f2(x) + " " + r + "L" + t.f2(x + 4) + " " + (r === R1 ? r + 6 : r - 6) + '" style="fill:none;stroke:' + blue + ';stroke-width:1.4;opacity:.45"/>';
         }
       }
-      return out;
+      return decimals(out, t);
     }
   };
 })());

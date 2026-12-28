@@ -61,6 +61,9 @@ chbFigure("choose-two-wavelengths", (function () {
   function X(u) { return 50 + (u - 355) * 266 / 225; }
   function Y(v) { return 236 - (v - 210) * 200 / 190; }
   function bell(x, mid, s) { return Math.exp(-0.5 * Math.pow((x - mid) / s, 2)); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -86,7 +89,7 @@ chbFigure("choose-two-wavelengths", (function () {
         out += '<rect x="' + (b[3] - 14) + '" y="' + t.f2(236 - 1.8 * b[1]) + '" width="28" height="' + t.f2(1.8 * b[1]) + '" style="fill:' + b[2] + ';fill-opacity:0.6"/>';
         out += text("lab", b[3], 253, b[0]) + text("num", b[3], 50, b[1].toFixed(b[1] < 10 ? 1 : 0) + " %");
       });
-      return out;
+      return decimals(out, t);
     }
   };
 })());

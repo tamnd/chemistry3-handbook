@@ -48,8 +48,8 @@ chbFigure("turning-galaxy", (function () {
       out.push('<path fill="none" stroke="' + RED + '" stroke-width="2.2" stroke-dasharray="6 3.5" d="' + a + '"/>', '<path fill="none" stroke="' + BLUE + '" stroke-width="2.2" d="' + b + '"/>');
       out.push('<path stroke="#6B7280" stroke-width="1" stroke-dasharray="1.5 3" d="M' + t.f2(X(0)) + " " + Y0 + "V" + (YT - 8) + '"/>', '<path class="axis" d="M' + X0 + " " + Y0 + "H" + X1 + '"/>');
       for (k = -100; k <= 100; k += 50) out.push('<path class="tick" d="M' + t.f2(X(k)) + " " + Y0 + 'v4"/>', text("num", X(k), Y0 + 15, String(k).replace("-", "−")));
-      out.push(text("lab", X1, Y0 + 32, vi ? "độ dịch, MHz" : "shift, MHz", "end"), text("lab", 10, 20, vi ? "vòng khí" : "the ring", "start"), text("lab", X0, 20, vi ? "vạch của nó" : "its line", "start"));
-      if (moves) out.push(text("lab", 10, 236, vi ? "nét liền: đi tới" : "solid: comes", "start", ' style="fill:' + BLUE + '"'), text("lab", 10, 254, vi ? "nét đứt: đi xa" : "dashed: goes", "start", ' style="fill:' + RED + '"'));
+      out.push(text("lab", X1, Y0 + 32, vi ? "độ dời, MHz" : "shift, MHz", "end"), text("lab", 10, 20, vi ? "vòng khí" : "the ring", "start"), text("lab", X0, 20, vi ? "vạch của nó" : "its line", "start"));
+      if (moves) out.push(text("lab", 10, 236, vi ? "nét liền: đến" : "solid: comes", "start", ' style="fill:' + BLUE + '"'), text("lab", 10, 254, vi ? "nét đứt: đi" : "dashed: goes", "start", ' style="fill:' + RED + '"'));
       return out.join("");
     },
   };

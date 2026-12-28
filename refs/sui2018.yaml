@@ -1,0 +1,15 @@
+key: sui2018
+type: article
+authors: [Tan Sui, "Jiří Dluhoš", Tao Li, Kaiyang Zeng, Adrian Cernescu, Gabriel Landini, Alexander M. Korsunsky]
+title: "Structure-function correlative microscopy of peritubular and intertubular dentine"
+journal: "Materials"
+volume: "11"
+pages: "1493"
+year: 2018
+doi: 10.3390/ma11091493
+url: https://doi.org/10.3390/ma11091493
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read for the moduli that it takes for the fibres of collagen, 0.3 GPa, and for the mineral."
+uses:
+  M3/12: "The modulus of the soft partner in a bone."
