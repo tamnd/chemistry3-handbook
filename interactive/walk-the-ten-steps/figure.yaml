@@ -52,7 +52,7 @@ say:
     vi: "Phosphate cuối cùng của mỗi nửa chuyển lên một vị trí trên mạch. Chỉ có sổ năng lượng Gibbs thay đổi."
   after-9:
     en: "Water left. The phosphate now sits on a molecule that is locked in a form with a double bond."
-    vi: "Nước đã rời đi. Phosphate bây giờ ở trên một phân tử bị khóa trong dạng có liên kết đôi."
+    vi: "Nước đã rời đi. Phosphate bây giờ ở trên một phân tử bị khoá trong dạng có liên kết đôi."
   after-10:
     en: "Two more ATP. Run twice, this step has the deepest fall of all. For one glucose: 2 pyruvate, 2 NADH, and 2 ATP more than were paid."
     vi: "Thêm hai ATP. Vì chạy hai lần, bước này xuống dốc nhiều nhất. Với một glucose: 2 pyruvate, 2 NADH, và 2 ATP nhiều hơn số đã trả."

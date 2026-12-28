@@ -98,7 +98,7 @@ chbFigure("turn-the-hot-enzyme", (function () {
       if (!close) rows.push([TWO, vi ? "mạch khuôn" : "pattern"]);
       if (v.show === 0) rows.push([PROTEIN, "enzyme"]);
       if (close) rows.push(["#FFA621", "phosphorus"]);
-      rows.push(["#22C55E", vi ? "hai ion magie" : "magnesium"]);
+      rows.push(["#22C55E", vi ? "hai ion magnesium" : "magnesium"]);
       rows.forEach(function (e, i) {
         out += '<circle cx="18" cy="' + (20 + 21 * i) + '" r="6" fill="' + e[0] + '"/><text class="lab" x="30" y="' + (24 + 21 * i) + '">' + e[1] + "</text>";
       });

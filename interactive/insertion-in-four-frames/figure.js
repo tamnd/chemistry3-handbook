@@ -35,8 +35,8 @@ chbFigure("insertion-in-four-frames", (function () {
       if (s === 1) out += hole(RIGHT);
       if (s === 4) out += hole(LEFT);
       out += '<circle cx="' + M[0] + '" cy="' + M[1] + '" r="21" ' + ink("fill", METAL) + "/>" + text(M[0], 264, vi ? "kim loại" : "metal");
-      out += text(18, 26, s + ". " + (vi ? ["Monome tới", "Nằm vào chỗ", "Chen vào", "Lại trống"] : ["It comes", "It lies down", "It goes in", "Free again"])[s - 1], "start");
-      if (s === 1) out += text(320, 177, vi ? "chỗ trống" : "empty place", "start") + text(328, 66, vi ? "monome" : "monomer", "start");
+      out += text(18, 26, s + ". " + (vi ? ["Monomer tới", "Nằm vào chỗ", "Chen vào", "Lại trống"] : ["It comes", "It lies down", "It goes in", "Free again"])[s - 1], "start");
+      if (s === 1) out += text(320, 177, vi ? "chỗ trống" : "empty place", "start") + text(328, 66, vi ? "monomer" : "monomer", "start");
       if (s === 4) out += text(142, 177, vi ? "chỗ trống" : "empty place", "end");
       out += text(s === 4 ? 270 : 130, s === 4 ? 60 : 86, vi ? "mạch" : "chain", s === 4 ? "start" : "end");
       return out;

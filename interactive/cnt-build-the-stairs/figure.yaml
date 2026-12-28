@@ -29,7 +29,7 @@ inputs:
     start: 480
 readout:
   - key: end
-    label: {en: "Conversion at the end in percent", vi: "Độ chuyển hóa ở cuối, %"}
+    label: {en: "Conversion at the end in percent", vi: "Độ chuyển hoá ở cuối, %"}
     digits: 1
   - key: left
     label: {en: "Left over in percent", vi: "Còn lại, %"}

@@ -51,7 +51,7 @@ chbFigure("wrm-start-colder", (function () {
         a += (i ? "L" : "M") + t.f2(px(c)) + " " + t.f2(py(far(c)));
       }
       out.push('<path class="line" d="' + a + '"/>');
-      out.push('<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hóa" : "conversion") + "</text>");
+      out.push('<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hoá" : "conversion") + "</text>");
       out.push('<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 36) + '" text-anchor="middle">' + (vi ? "nhiệt độ, °C" : "temperature, °C") + "</text>");
       out.push('<path class="ref" d="M' + t.f2(px(v.u)) + " " + FOOT + "L" + t.f2(px(v.u + 1.2 * m.end)) + " " + t.f2(py(m.end / 100)) + '"/>');
       out.push('<path class="path" d="M' + t.f2(px(v.u)) + " " + FOOT + "L" + t.f2(px(m.out)) + " " + t.f2(py(m.x / 100)) + '"/>');

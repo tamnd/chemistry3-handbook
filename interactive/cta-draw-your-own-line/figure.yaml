@@ -41,7 +41,7 @@ say:
     vi: "Tính nước, không tính dung môi. Hãy ghi điều đó cạnh con số."
   both:
     en: "Everything counts. Now the water hides most of what the chemist can change."
-    vi: "Tính tất cả. Bây giờ nước che khuất phần lớn những gì nhà hóa học có thể thay đổi."
+    vi: "Tính tất cả. Bây giờ nước che khuất phần lớn những gì nhà hoá học có thể thay đổi."
 # From Python, twice: as a sum of the waste, and as all that goes in for good minus the product.
 checks:
   - in: {back: 90, solvent: 1, water: 1}

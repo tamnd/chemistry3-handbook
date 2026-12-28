@@ -46,7 +46,7 @@ say:
     vi: "Một từ và một nghĩa. Giờ hãy chỉ đổi chữ thứ ba. Nghĩa có đổi không?"
   stop:
     en: "This is a stop word. No amino acid belongs to it, and the chain ends."
-    vi: "Đây là một từ dừng. Không có axit amin nào ứng với nó, và chuỗi kết thúc."
+    vi: "Đây là một từ dừng. Không có amino acid nào ứng với nó, và chuỗi kết thúc."
 # Counted by hand in the square of the chapter.
 checks:
   - in: {first: 0, second: 0, third: 0}
