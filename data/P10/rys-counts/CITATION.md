@@ -1,6 +1,6 @@
 # Citation
 
-**Invented.** Nobody counted anything, and there was no source. `fetch.py` computes a true rate and adds chance with a fixed seed. Cite the set as "invented counts, Chemistry 3.0, data set rys-counts". Do not use it as evidence about a real counter or a real shield.
+**Invented.** Nobody counted anything, and there was no source. The set was made for this book, <https://github.com/tamnd/chemistry3-handbook>, and `fetch.py` computes a true rate and adds chance with a fixed seed. Cite the set as "invented counts, Chemistry 3.0, data set rys-counts". Do not use it as evidence about a real counter or a real shield.
 
 ## What it is
 
@@ -8,7 +8,7 @@ Four small tables for Chapter 5 of P10. `background.csv`: the empty room, 60 min
 
 ## Numbers that go in
 
-The attenuation coefficients 0.1102 cm²/g for lead and 0.0960 cm²/g for water are single values from the database XCOM of the National Institute of Standards and Technology (`nistxcom2026` in `refs/`), and the density of lead is 11.35 g/cm³ (`hubbell2004`).
+The attenuation coefficients 0.1102 cm²/g for lead and 0.0960 cm²/g for water are single values from the database XCOM of the National Institute of Standards and Technology (<https://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html>, `nistxcom2026` in `refs/`), and the density of lead is 11.35 g/cm³ (`hubbell2004`).
 
 ## Uncertainty
 
