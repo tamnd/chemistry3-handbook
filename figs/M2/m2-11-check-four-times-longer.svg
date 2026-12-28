@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="162.07pt" viewBox="0 0 302.5 162.07">
 <!-- figure m2-11-check-four-times-longer from figs/M2/m2-11-steps.py, function four_times; fig:hop-check-far -->
-<metadata id="m3-figure">{"name": "m2-11-check-four-times-longer", "source": "figs/M2/m2-11-steps.py", "function": "four_times", "labels": ["fig:hop-check-far"], "sha256": "d8665a30ddd1686c094aa30eec1ccf719ade33ac086cc5c19e4d8cc25e235b05", "kind": "graph", "alt": "Distance from the start against time in hours. A dot shows 20 micrometres after one hour. At four hours three open rings: A at 80, B at 40 and C at 20 micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-check-four-times-longer", "source": "figs/M2/m2-11-steps.py", "function": "four_times", "labels": ["fig:hop-check-far"], "sha256": "55ed9277ca6eff7e56b9cf38c2ff2fa7f8d853b73a1f3cf6c06a74efdde3db22", "kind": "graph", "alt": "Distance from the start against time in hours. A dot shows 20 micrometres after one hour. At four hours three open rings: A at 80, B at 40 and C at 20 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
