@@ -21,7 +21,7 @@ But the material is only the start of the account. In the report of 2011 a paper
 ## Bought by the winner {#sec:fpr-bought}
 
 ::: figure fig:fpr-wrong-science {fig=t3-11-error-science-is-for-sale width=1}
-Two accounts of the same bottle and the same carton, made with one table. The left one ends in the shop, and the right one goes on to the end. The numbers are the invented ones of the lab @lab:fpr-recount-the-report.
+Two accounts of the same bottle and the same carton, made with one table. The left one ends in the shop, and the right one goes on to the end. The numbers are the invented ones of the @lab:fpr-recount-the-report.
 :::
 
 ::: misconception mis:fpr-sponsor (The study with the sponsor lies)

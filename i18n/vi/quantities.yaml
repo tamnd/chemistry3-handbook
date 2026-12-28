@@ -1161,8 +1161,39 @@ area that gives one tonne in each year: diện tích đất cho mỗi tấn sả
 exposure divided by its limit: tỉ số giữa mức phơi nhiễm và giới hạn
 share of the harmful substances that a test finds: tỉ lệ chất có hại mà phép thử tìm ra
 share of the harmless substances that a test clears: tỉ lệ chất không có hại mà phép thử loại ra đúng
-mass of a substance that leaves: khối lượng của một chất thoát ra
-factor of a substance for one kind of harm: hệ số của một chất đối với một loại tác hại
+share of harmful substances among all that are tested: tỉ lệ chất có hại trong tất cả các chất được thử
+mass of a gas that leaves for one functional unit: khối lượng khí thoát ra tính cho một đơn vị chức năng
+factor of a gas for one kind of harm: hệ số của một chất khí đối với một loại tác hại
+unfriendliness of a waste: mức gây hại của chất thải
+kilograms of work that one kilogram of solvent does: số kilôgam dung môi mà một kilôgam dung môi thay được
+share of the product in a solution by mass: tỉ lệ khối lượng của sản phẩm trong dung dịch
+moles of catalyst for one mole of the starting material: số mol xúc tác cho một mol chất đầu
+mass of catalyst for one kilogram of product: khối lượng xúc tác cho mỗi kilôgam sản phẩm
+share of what reacts that becomes the product: tỉ lệ chất đã phản ứng trở thành sản phẩm
+waste behind one kilogram of a catalyst: lượng chất thải khi làm ra một kilôgam xúc tác
+share of the carbon atoms that are young: tỉ lệ nguyên tử carbon trẻ
+best yield for one kilogram of raw material: lượng sản phẩm lớn nhất từ một kilôgam nguyên liệu
+harvest of an area in one year: sản lượng thu hoạch của một diện tích trong một năm
+share of sugar or starch in a harvest: tỉ lệ đường hoặc tinh bột trong sản lượng thu hoạch
+debt of carbon of an area: món nợ carbon của một diện tích
+carbon dioxide that an area saves in one year: lượng carbon dioxide mà một diện tích tiết kiệm trong một năm
+steady input into a store: lượng đưa vào đều đặn của một kho chứa
+rate constant of a substance that disappears: hằng số tốc độ của một chất đang mất đi
+burden that several products share: gánh nặng chung của nhiều sản phẩm
+distance of two liquids on the map, in its own unit: khoảng cách giữa hai chất lỏng trên bản đồ, tính bằng đơn vị riêng của bản đồ
+radius of the area around a plant: bán kính của vùng đất quanh một nhà máy
+share of the harmless substances that a quick test clears: tỉ lệ chất vô hại mà một phép thử nhanh loại ra đúng
+weight of a product in a rule of sharing: trọng số của một sản phẩm trong quy tắc phân bổ
+units of a second process that one unit of the first asks for: số đơn vị của quá trình thứ hai mà một đơn vị của quá trình thứ nhất cần
+share of the solvent that comes back on the newer road: tỉ lệ dung môi quay lại trên con đường mới hơn
+kilograms of steel that a table of flows asks for: số kilôgam thép mà một bảng dòng cần
+kilowatt-hours that one kilogram of steel asks for: số kilôoát giờ mà một kilôgam thép cần
+share of the heat that is used again: tỉ lệ nhiệt được dùng lại
+share of the days on which somebody forgets: tỉ lệ số ngày mà ai đó quên
+number of a step, of a gas or of a product: số thứ tự của một bước, một chất khí hoặc một sản phẩm
+waste of one step for each kilogram of its product: lượng chất thải của một bước cho mỗi kilôgam sản phẩm của bước đó
+waste of the last step for each kilogram of its product: lượng chất thải của bước cuối cho mỗi kilôgam sản phẩm của bước đó
+share of its work that a solvent keeps after one turn: tỉ lệ công việc mà dung môi còn làm được sau một vòng
 impact on the climate as a mass of carbon dioxide: tác động đến khí hậu tính bằng khối lượng carbon dioxide
 number of uses: số lần sử dụng
 break-even number of uses: số lần dùng hoà vốn
@@ -1230,7 +1261,6 @@ share of product in a mixture by mass: phần sản phẩm trong hỗn hợp the
 heat to dry one kilogram of product: nhiệt để sấy một kilôgam sản phẩm
 number of electrons for one molecule of product: số electron cho một phân tử sản phẩm
 voltage of a whole cell: điện áp của cả bình điện phân
-voltage at which current and reagent burn the same fuel: điện áp mà tại đó dòng điện và chất phản ứng đốt cùng lượng nhiên liệu
 share of a current that does the job: phần dòng điện làm được việc
 best depth of a vessel for light: độ sâu tốt nhất của bình chiếu sáng
 energy of fuel behind one mole of electrons from a reagent: năng lượng nhiên liệu đứng sau một mol electron của chất phản ứng
