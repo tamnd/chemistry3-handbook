@@ -42,7 +42,7 @@ How long does bromelain last? An encyclopedia gives 83 percent after an hour at 
 *Work.* At 50 °C: $k_\mathrm{d} = -\ln 0.83/(1\ \mathrm{h}) = 0.186$ per hour, and $t_{1/2} = 3.7$ h. At 60 °C: $k_\mathrm{d} = -\ln 0.60/(0.5\ \mathrm{h}) = 1.02$ per hour, and $t_{1/2} = 0.68$ h = 41 min. The factor is $1.02/0.186 = 5.5$.
 
 *Check.* A factor of 5.5 for ten degrees belongs to
-$$E_\mathrm{d} = \frac{8.314 \times 323.15 \times 333.15 \times \ln 5.5}{10}\ \mathrm{J/mol} = 152\,000\ \mathrm{J/mol}.$$
+$$E_\mathrm{d} = \frac{\qty{8.314}{} \times \qty{323.15}{} \times \qty{333.15}{} \times \ln \qty{5.5}{}}{10}\ \mathrm{J/mol} = 152\,000\ \mathrm{J/mol}.$$
 That is 152 kJ/mol. It is three times the energy of a common reaction, and it is what one finds for the loss of a fold.
 
 *What it means.* A step that goes slowly at 50 °C is over in a moment at 90 °C. With this energy the half-life there is $41\ \mathrm{min}/93 = 26$ s. But take the numbers with care. They come from two preparations and two laboratories, and each half-life stands on one pair of numbers. The table is a rough guide for an enzyme in water, and in a piece of fruit it can be different.
