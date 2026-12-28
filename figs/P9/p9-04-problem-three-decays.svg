@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="198.07pt" viewBox="0 0 373.66 198.07">
 <!-- figure p9-04-problem-three-decays from figs/P9/p9-04-graphs.py, function decays; fig:aft-problem-decays -->
-<metadata id="m3-figure">{"name": "p9-04-problem-three-decays", "source": "figs/P9/p9-04-graphs.py", "function": "decays", "labels": ["fig:aft-problem-decays"], "sha256": "98233be428dff218cb85e856db2d0e7a3de4ad519680c24df8cf12a2e16a4a04", "kind": "graph", "alt": "Three graphs of light against time. A, cold: the light falls from 100 to 37 after 1.6 seconds, on a plain scale to 6 seconds. B, warm: it falls from 100 to 37 after 0.25 seconds, on a plain scale to 1 second. C: on a scale of powers of ten from 10 to 1000 the light falls steeply in the first 200 seconds and then in a straight line with a smaller slope to 13.5 at 2400 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-problem-three-decays", "source": "figs/P9/p9-04-graphs.py", "function": "decays", "labels": ["fig:aft-problem-decays"], "sha256": "f92e8a6bc8fb5d0aed6afb97a97c8e6eb537e0cb41d38fb84b7bb4c6a720e11e", "kind": "graph", "alt": "Three graphs of light against time. A, cold: the light falls from 100 to 37 after 1.6 seconds, on a plain scale to 6 seconds. B, warm: it falls from 100 to 37 after 0.25 seconds, on a plain scale to 1 second. C: on a scale of powers of ten from 10 to 1000 the light falls steeply in the first 200 seconds and then in a straight line with a smaller slope to 13.5 at 2400 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

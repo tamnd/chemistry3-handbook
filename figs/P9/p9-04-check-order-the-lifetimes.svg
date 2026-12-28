@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="126.07pt" viewBox="0 0 378.1 126.07">
 <!-- figure p9-04-check-order-the-lifetimes from figs/P9/p9-04-graphs.py, function order; fig:aft-check-order -->
-<metadata id="m3-figure">{"name": "p9-04-check-order-the-lifetimes", "source": "figs/P9/p9-04-graphs.py", "function": "order", "labels": ["fig:aft-check-order"], "sha256": "2e73e2ed82e1e54b817deff74041dab5550e4ed0e132b7496711496b3af0363b", "kind": "structure", "alt": "Three molecules of two fused rings of carbon, alike except for the atom at the edge. A carries bromine, B chlorine, C iodine."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-check-order-the-lifetimes", "source": "figs/P9/p9-04-graphs.py", "function": "order", "labels": ["fig:aft-check-order"], "sha256": "f92e8a6bc8fb5d0aed6afb97a97c8e6eb537e0cb41d38fb84b7bb4c6a720e11e", "kind": "structure", "alt": "Three molecules of two fused rings of carbon, alike except for the atom at the edge. A carries bromine, B chlorine, C iodine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="140.47pt" viewBox="0 0 339.92 140.47">
 <!-- figure p9-02-check-two-ways-out from figs/P9/p9-02-streams.py, function two; fig:jab-check-two-ways -->
-<metadata id="m3-figure">{"name": "p9-02-check-two-ways-out", "source": "figs/P9/p9-02-streams.py", "function": "two", "labels": ["fig:jab-check-two-ways"], "sha256": "293463242c775364f3e9530f4f621270a02e7bac9ebfcd20d036f49dd5e45de4", "kind": "drawing", "alt": "A stream comes from the left and parts into two. The upper one, light, is three times as wide as the lower one, heat."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-check-two-ways-out", "source": "figs/P9/p9-02-streams.py", "function": "two", "labels": ["fig:jab-check-two-ways"], "sha256": "aeb2088dd57c715efc7558aaadc9228c937c6d70b9e891e5e4b22185c0427805", "kind": "drawing", "alt": "A stream comes from the left and parts into two. The upper one, light, is three times as wide as the lower one, heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

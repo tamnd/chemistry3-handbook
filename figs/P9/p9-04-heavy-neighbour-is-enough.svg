@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-04-heavy-neighbour-is-enough from figs/P9/p9-04-graphs.py, function neighbour; fig:aft-neighbour -->
-<metadata id="m3-figure">{"name": "p9-04-heavy-neighbour-is-enough", "source": "figs/P9/p9-04-graphs.py", "function": "neighbour", "labels": ["fig:aft-neighbour"], "sha256": "98233be428dff218cb85e856db2d0e7a3de4ad519680c24df8cf12a2e16a4a04", "kind": "drawing", "alt": "Two fields. The same excited molecule sits among chains of a plastic. Left: plain chains, and the bar below says 400 milliseconds. Right: each ring of the chains carries a dark ball, a bromine atom, and the bar says 108 milliseconds."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-heavy-neighbour-is-enough", "source": "figs/P9/p9-04-graphs.py", "function": "neighbour", "labels": ["fig:aft-neighbour"], "sha256": "f92e8a6bc8fb5d0aed6afb97a97c8e6eb537e0cb41d38fb84b7bb4c6a720e11e", "kind": "drawing", "alt": "Two fields. The same excited molecule sits among chains of a plastic. Left: plain chains, and the bar below says 400 milliseconds. Right: each ring of the chains carries a dark ball, a bromine atom, and the bar says 108 milliseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

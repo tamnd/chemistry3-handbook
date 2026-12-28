@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-04-problem-map-with-mistakes from figs/P9/p9-04-maps.py, function wrong; fig:aft-problem-wrong -->
-<metadata id="m3-figure">{"name": "p9-04-problem-map-with-mistakes", "source": "figs/P9/p9-04-maps.py", "function": "wrong", "labels": ["fig:aft-problem-wrong"], "sha256": "6f001d7657f2fa5a3f0822017742ea6154ac9844c164a849ede6aa7e0aabfc5f", "kind": "energy-profile", "alt": "A map with S0 at the bottom, S1 at the left and T1 at the right, which stands higher than S1. A straight arrow goes up from S0 to S1 and is called light. A wavy arrow goes down from S1 to S0 and is called glow. A straight thick arrow goes from S1 to T1 and is called change of spin. A straight arrow goes down from T1 to S0 and is called late light."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-problem-map-with-mistakes", "source": "figs/P9/p9-04-maps.py", "function": "wrong", "labels": ["fig:aft-problem-wrong"], "sha256": "3f283d4ea419ee094d3c31d6e08481c699dedeff02de8a16467e320b2e391141", "kind": "energy-profile", "alt": "A map with S0 at the bottom, S1 at the left and T1 at the right, which stands higher than S1. A straight arrow goes up from S0 to S1 and is called light. A wavy arrow goes down from S1 to S0 and is called glow. A straight thick arrow goes from S1 to T1 and is called change of spin. A straight arrow goes down from T1 to S0 and is called late light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

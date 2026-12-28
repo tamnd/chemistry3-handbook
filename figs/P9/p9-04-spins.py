@@ -152,7 +152,7 @@ def molecule(c, x, y, boxes, name, hue, wide=1.9, tall=2.9):
 def partners(c):
     """P9, Chapter 4, fig:aft-partners."""
     page(c, FULL, 3.0)
-    steps = (("1. They come near", (("u", "u"), ("d", "d")), ("$^3$M$^*$", "$^3$O$_2$"), SPIN), ("2. Two electrons cross", (("u", "u"), ("d", "d")), ("M", "O$_2$"), GREY), ("3. Everyone has a partner", (("ud", ""), ("ud", "")), ("$^1$M", "$^1$O$_2$"), GLOW))
+    steps = (("1. They come near", (("u", "u"), ("d", "d")), ("$^3$M$^*$", "$^3$O$_2$"), SPIN), ("2. Two electrons cross", (("u", "u"), ("d", "d")), ("M", "O$_2$"), GREY), ("3. Everyone has a partner", (("ud", ""), ("", "ud")), ("$^1$M", "$^1$O$_2$"), GLOW))
     for k, (head, (m, o), names, hue) in enumerate(steps):
         x = 0.1 + 4.45 * k
         card(c, x, 0.1, x + 4.3, 7.5)

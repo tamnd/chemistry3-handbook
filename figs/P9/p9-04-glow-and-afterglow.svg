@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-04-glow-and-afterglow from figs/P9/p9-04-graphs.py, function both; fig:aft-two-bands -->
-<metadata id="m3-figure">{"name": "p9-04-glow-and-afterglow", "source": "figs/P9/p9-04-graphs.py", "function": "both", "labels": ["fig:aft-two-bands"], "sha256": "98233be428dff218cb85e856db2d0e7a3de4ad519680c24df8cf12a2e16a4a04", "kind": "graph", "alt": "Left: a sketch of a spectrum with a blue band near the violet end and an orange band to the red of it. Right: the light that is left against time on a scale from a tenth of a nanosecond to ten seconds. The blue curve falls at about 2 nanoseconds, the orange one at about 1 second."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-glow-and-afterglow", "source": "figs/P9/p9-04-graphs.py", "function": "both", "labels": ["fig:aft-two-bands"], "sha256": "f92e8a6bc8fb5d0aed6afb97a97c8e6eb537e0cb41d38fb84b7bb4c6a720e11e", "kind": "graph", "alt": "Left: a sketch of a spectrum with a blue band near the violet end and an orange band to the red of it. Right: the light that is left against time on a scale from a tenth of a nanosecond to ten seconds. The blue curve falls at about 2 nanoseconds, the orange one at about 1 second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

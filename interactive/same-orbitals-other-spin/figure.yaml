@@ -1,0 +1,47 @@
+# P9, chapter 4. Two electrons in two orbitals. The first one stays in the lower box with its spin up, and the reader places the second one.
+# The still picture is figs/P9/p9-04-spins.py, p9-04-same-orbitals-other-spin.
+inputs:
+  - key: place
+    label: {en: "Box of the second electron: 1 lower, 2 upper", vi: "Ô của electron thứ hai: 1 dưới, 2 trên"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: spin
+    label: {en: "Its spin: 1 opposite, 2 equal", vi: "Spin của nó: 1 ngược, 2 cùng chiều"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: up
+    label: {en: "Arrows up", vi: "Mũi tên lên"}
+    unit: ""
+    digits: 0
+  - key: down
+    label: {en: "Arrows down", vi: "Mũi tên xuống"}
+    unit: ""
+    digits: 0
+say:
+  ground:
+    en: "S₀, the ground state. Both electrons are in the lower box, and their spins are opposite."
+    vi: "S₀, trạng thái cơ bản. Cả hai electron ở ô dưới, và spin của chúng ngược nhau."
+  never:
+    en: "This state does not exist. Two electrons in one box must have opposite spins."
+    vi: "Trạng thái này không tồn tại. Hai electron trong một ô phải có spin ngược nhau."
+  singlet:
+    en: "S₁, an excited singlet. One electron is in the upper box, and the spins are opposite."
+    vi: "S₁, một singlet kích thích. Một electron ở ô trên, và hai spin ngược nhau."
+  triplet:
+    en: "T₁, the triplet. The boxes are the same as in S₁, the spins are equal, and the energy is lower."
+    vi: "T₁, triplet. Các ô giống như ở S₁, hai spin cùng chiều, và năng lượng thấp hơn."
+# Counted by hand.
+checks:
+  - in: {place: 1, spin: 1}
+    out: {up: 1, down: 1, say: ground}
+  - in: {place: 1, spin: 2}
+    out: {up: 2, down: 0, say: never}
+  - in: {place: 2, spin: 1}
+    out: {up: 1, down: 1, say: singlet}
+  - in: {place: 2, spin: 2}
+    out: {up: 2, down: 0, say: triplet}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-04-spins-change-partners from figs/P9/p9-04-spins.py, function partners; fig:aft-partners -->
-<metadata id="m3-figure">{"name": "p9-04-spins-change-partners", "source": "figs/P9/p9-04-spins.py", "function": "partners", "labels": ["fig:aft-partners"], "sha256": "0886596dab169fd5537213a1a65069417cff32dfa339c42b1daa140ad9904e2e", "kind": "mechanism", "alt": "Three steps. Step 1: a molecule with one arrow up in each of two boxes above one another, and an oxygen molecule with one arrow down in each of two boxes side by side. Step 2: the upper arrow of the molecule goes to the oxygen, and one arrow of the oxygen goes to the lower box of the molecule. Step 3: the molecule has an up and a down arrow in its lower box, and the oxygen has an up and a down arrow in one box. In each step two arrows point up and two down."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-spins-change-partners", "source": "figs/P9/p9-04-spins.py", "function": "partners", "labels": ["fig:aft-partners"], "sha256": "daab64706ac787f02d466fa4e6ce7ee91e793c184bcd92ca57862f31f00bed01", "kind": "mechanism", "alt": "Three steps. Step 1: a molecule with one arrow up in each of two boxes above one another, and an oxygen molecule with one arrow down in each of two boxes side by side. Step 2: the upper arrow of the molecule goes to the oxygen, and one arrow of the oxygen goes to the lower box of the molecule. Step 3: the molecule has an up and a down arrow in its lower box, and the oxygen has an up and a down arrow in one box. In each step two arrows point up and two down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -216,10 +216,10 @@
 <path fill="#1f2328" stroke-width="1.113" stroke="#1f2328" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.95 0 " transform="matrix(0, -0.998, -0.998, 0, 274.196, 118.982)"/>
 <path fill="none" stroke-width="1.793" stroke="#1f2328" stroke-miterlimit="10" d="M 286.13 -110.13 L 286.13 -121 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="#1f2328" stroke-width="1.113" stroke="#1f2328" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.95 0 " transform="matrix(0, 0.998, 0.998, 0, 283.697, 120.641)"/>
-<path fill="none" stroke-width="1.793" stroke="#1f2328" stroke-miterlimit="10" d="M 326.76 -105.93 L 326.76 -95.06 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
-<path fill="#1f2328" stroke-width="1.113" stroke="#1f2328" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.95 0 " transform="matrix(0, -0.998, -0.998, 0, 324.217, 99.98)"/>
-<path fill="none" stroke-width="1.793" stroke="#1f2328" stroke-miterlimit="10" d="M 336.28 -91.08 L 336.28 -101.95 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
-<path fill="#1f2328" stroke-width="1.113" stroke="#1f2328" stroke-miterlimit="10" d="M 4.96 0 L 1.85 1.14 L 2.89 0 L 1.85 -1.14 Z M 4.96 0 " transform="matrix(0, 0.998, 0.998, 0, 333.718, 101.639)"/>
+<path fill="none" stroke-width="1.793" stroke="#1f2328" stroke-miterlimit="10" d="M 348.36 -105.93 L 348.36 -95.06 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
+<path fill="#1f2328" stroke-width="1.113" stroke="#1f2328" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.95 0 " transform="matrix(0, -0.998, -0.998, 0, 345.764, 99.98)"/>
+<path fill="none" stroke-width="1.793" stroke="#1f2328" stroke-miterlimit="10" d="M 357.91 -91.08 L 357.91 -101.95 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
+<path fill="#1f2328" stroke-width="1.113" stroke="#1f2328" stroke-miterlimit="10" d="M 4.96 0 L 1.85 1.14 L 2.89 0 L 1.85 -1.14 Z M 4.96 0 " transform="matrix(0, 0.998, 0.998, 0, 355.293, 101.639)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="27.446" y="20.203"/>
 <use xlink:href="#glyph-0-1" x="32.044" y="20.203"/>

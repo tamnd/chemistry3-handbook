@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.2pt" height="212.47pt" viewBox="0 0 369.2 212.47">
 <!-- figure p9-04-sideways-arrow from figs/P9/p9-04-maps.py, function sideways; fig:aft-sideways -->
-<metadata id="m3-figure">{"name": "p9-04-sideways-arrow", "source": "figs/P9/p9-04-maps.py", "function": "sideways", "labels": ["fig:aft-sideways"], "sha256": "6f001d7657f2fa5a3f0822017742ea6154ac9844c164a849ede6aa7e0aabfc5f", "kind": "energy-profile", "alt": "A map with S0 at the bottom, S1 at the left above and T1 at the right, lower than S1. T1 has a ladder of thin rungs above it up to the height of S1. A dashed arrow goes level from S1 to the highest rung, and short wavy arrows lead down the rungs to T1."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-sideways-arrow", "source": "figs/P9/p9-04-maps.py", "function": "sideways", "labels": ["fig:aft-sideways"], "sha256": "3f283d4ea419ee094d3c31d6e08481c699dedeff02de8a16467e320b2e391141", "kind": "energy-profile", "alt": "A map with S0 at the bottom, S1 at the left above and T1 at the right, lower than S1. T1 has a ladder of thin rungs above it up to the height of S1. A dashed arrow goes level from S1 to the highest rung, and short wavy arrows lead down the rungs to T1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

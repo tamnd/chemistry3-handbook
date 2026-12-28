@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.58pt" height="241.27pt" viewBox="0 0 375.58 241.27">
 <!-- figure p9-04-check-which-light from figs/P9/p9-04-traps.py, function stories; fig:aft-check-light -->
-<metadata id="m3-figure">{"name": "p9-04-check-which-light", "source": "figs/P9/p9-04-traps.py", "function": "stories", "labels": ["fig:aft-check-light"], "sha256": "556f8f167274dfe280e3ffa9e91696a841584f9ba440e0ca2b856344ba901aef", "kind": "story", "alt": "Four fields with a small picture and words. 1: a grain of rock on a warm plate, dark for years, shines when it is warmed. 2: a tube with a solution, shines for some milliseconds without air and not at all with air. 3: a plastic stick that was bent, shines for hours although no lamp has shone on it. 4: a sticker on a wall, brighter in the warm room than in the cold one."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-check-which-light", "source": "figs/P9/p9-04-traps.py", "function": "stories", "labels": ["fig:aft-check-light"], "sha256": "8ef99912bccf3064169109202f63b49e22511cfdbc8b8e6277f6de9291df382a", "kind": "story", "alt": "Four fields with a small picture and words. 1: a grain of rock on a warm plate, dark for years, shines when it is warmed. 2: a tube with a solution, shines for some milliseconds without air and not at all with air. 3: a plastic stick that was bent, shines for hours although no lamp has shone on it. 4: a sticker on a wall, brighter in the warm room than in the cold one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-02-two-holes-in-a-bucket from figs/P9/p9-02-streams.py, function bucket; fig:jab-bucket -->
-<metadata id="m3-figure">{"name": "p9-02-two-holes-in-a-bucket", "source": "figs/P9/p9-02-streams.py", "function": "bucket", "labels": ["fig:jab-bucket"], "sha256": "293463242c775364f3e9530f4f621270a02e7bac9ebfcd20d036f49dd5e45de4", "kind": "drawing", "alt": "Three buckets at the same moment. The first has a hole on the left and is still more than half full. The second has an equal hole on the right and is as full. The third has both holes, and little water is left in it. A dashed line shows the start of each."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-two-holes-in-a-bucket", "source": "figs/P9/p9-02-streams.py", "function": "bucket", "labels": ["fig:jab-bucket"], "sha256": "aeb2088dd57c715efc7558aaadc9228c937c6d70b9e891e5e4b22185c0427805", "kind": "drawing", "alt": "Three buckets at the same moment. The first has a hole on the left and is still more than half full. The second has an equal hole on the right and is as full. The third has both holes, and little water is left in it. A dashed line shows the start of each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

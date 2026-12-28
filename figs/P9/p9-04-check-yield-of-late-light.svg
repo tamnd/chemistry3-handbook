@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="183.67pt" viewBox="0 0 369.77 183.67">
 <!-- figure p9-04-check-yield-of-late-light from figs/P9/p9-04-maps.py, function late; fig:aft-check-yield -->
-<metadata id="m3-figure">{"name": "p9-04-check-yield-of-late-light", "source": "figs/P9/p9-04-maps.py", "function": "late", "labels": ["fig:aft-check-yield"], "sha256": "6f001d7657f2fa5a3f0822017742ea6154ac9844c164a849ede6aa7e0aabfc5f", "kind": "drawing", "alt": "A stream of 100 molecules in S1 parts into 40 that take other ways and 60 that go to T1. The stream of T1 parts into one part with light and three parts without light. The number of photons is not given."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-check-yield-of-late-light", "source": "figs/P9/p9-04-maps.py", "function": "late", "labels": ["fig:aft-check-yield"], "sha256": "3f283d4ea419ee094d3c31d6e08481c699dedeff02de8a16467e320b2e391141", "kind": "drawing", "alt": "A stream of 100 molecules in S1 parts into 40 that take other ways and 60 that go to T1. The stream of T1 parts into one part with light and three parts without light. The number of photons is not given."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
