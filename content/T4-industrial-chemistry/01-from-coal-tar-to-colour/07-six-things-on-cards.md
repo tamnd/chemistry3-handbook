@@ -4,9 +4,10 @@ title: Twelve cards and six things
 
 **Not yet tested by a person.** The cards were written from the sources that they name. If you do this lab, tell us which card made you argue.
 
-You need twelve slips of paper, a pen, and if you can one more person who disagrees with you. There is no substance in this lab.
+You need two sheets of paper cut into twelve slips, a pen, and if you can one more person who disagrees with you. There is no substance in this lab.
 
-::: lab lab:tar-six-things (Which finding became an industry?) {kind=activity materials=none}
+<!-- chb:allow H003 benzene is named here only in the text of a card; the lab uses slips of paper and no substance -->
+::: lab lab:tar-six-things (Which finding became an industry?) {kind=activity kit=kitchen materials="paper 2 pieces"}
 
 **Copy the cards.** Write a letter and a few words of each card on a slip. The year is the year of the finding.
 
@@ -20,7 +21,7 @@ You need twelve slips of paper, a pen, and if you can one more person who disagr
 - **H, 1908.** A student makes a new colourless substance for his degree. It becomes a piece from which dyes are built. Nobody asks what it does to bacteria [@wikipediabayer2026; @wikipediaaniline2026].
 - **I, 1909.** A professor shows that nitrogen and hydrogen can become ammonia under high pressure. Fields need nitrogen. A dye firm has engineers, money and coal [@wikipediahaberprocess2026; @basfbosch2026].
 - **J, 1935.** A firm tries its dyes on infections, year after year. One red dye helps. Hospitals are full of people with infections [@wikipediaaniline2026; @wikipediabayer2026].
-- **K, 1976.** Researchers of an oil firm show a light battery that can be charged again. Its material is dear and hard to make, and some cells take fire [@wikipedialiionhistory2026].
+- **K, 1976.** Researchers of a firm that lives from petrol show a light battery that can be charged again. Its material is dear and hard to make, and some cells take fire [@wikipedialiionhistory2026].
 - **L, 1991.** Two firms sell a battery with lithium in which no lithium metal is left. Many machines that people carry need a light battery, and chemists have worked on this one in several countries for fifteen years [@wikipedialiionhistory2026].
 
 **Make two piles.** Which of the twelve were sold in large amounts within about ten years? Put them on the left. Put the others on the right. Do not look anything up. Write down how sure you are, from "a guess" to "I would bet".

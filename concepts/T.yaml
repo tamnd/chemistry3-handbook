@@ -916,7 +916,7 @@
   term:
     en: coal tar
     vi: nhựa than đá
-  home: T4/01-from-coal-tar-to-colour
+  home: T4/01-from-coal-tar-to-colour/01-the-waste-of-the-gasworks
   prerequisites: [distillation]
 - id: patent
   term:
@@ -924,7 +924,7 @@
     vi: bằng sáng chế
   forms:
     en: [patents]
-  home: T4/01-from-coal-tar-to-colour
+  home: T4/01-from-coal-tar-to-colour/05-what-a-patent-buys
   prerequisites: [research-laboratory]
 - id: feedstock
   term:

@@ -29,7 +29,7 @@ These numbers are from different works, and they do not agree with each other. T
 How do you find order in a black mud? You heat it slowly and catch what leaves, one piece after the other. This is a distillation, and each piece is called a *fraction*. The first fraction that leaves is thin and light. Then come heavier oils. At the end a *pitch* stays in the still that is hard when it is cold. It can keep the water out of a roof or a ship.
 
 ::: figure fig:tar-tar-sorted-by-heat {fig=t4-01-tar-sorted-by-heat width=1}
-Above: six substances of tar on the scale of their boiling points. Below: what a works of the 1870s got from 100 tons of tar, in the order in which it left the still. The numbers of the fractions are from the same lecture [@gardner1915, page 47].
+Above: six substances of tar on the scale of their boiling points. Below: what a works of the 1870s got from 100 tons of tar, in the order in which it left the still. The numbers of the fractions are from the same lecture [@gardner1915, page 47]. The boiling points are from the pages of the substances [@wikipediabenzene2026; @wikipediatoluene2026; @wikipediaphenol2026; @wikipediaaniline2026; @wikipedianaphthalene2026; @wikipediaanthracene2026].
 :::
 
 @fig:tar-tar-sorted-by-heat has a disappointment in it. The light fraction, in which the valuable things are, has only 3 tons in 100. Half of the tar is pitch. So a works must handle a large amount of black stuff for a small bottle of clear liquid.

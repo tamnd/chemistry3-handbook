@@ -23,6 +23,7 @@ Is the flask not on the list? It is there. It stands under the formula, and it i
 
 ## Two countries {#sec:tar-two-countries}
 
+<!-- chb:allow W002 a quotation, word for word -->
 The first dye was English, the coal was English, and the cotton mills of Lancashire stood next door. In 1862 the new industry was still "essentially English and French" [@gardner1915, page 254]. Look what it was only sixteen years later.
 
 ::: figure fig:tar-two-countries {fig=t4-01-two-countries width=1}

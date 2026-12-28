@@ -212,9 +212,11 @@ Sentence 1 is right, 2 and 4 are wrong, 3 and 5 are half right at best.
 *(a)* From unit 18 on. *(b)* 252. *(c)* At unit 52. *(d)* From unit 415 on, with a loss of about 2930, and earned back at about unit 1220.
 :::
 
-::: solution exr:tar-second-plant
-*Hint.* The cost of unit $n$ is $100\,n^{-0.322}$. For the sums make a table, let a program add, or use the area under the curve from $\tfrac12$ to $n+\tfrac12$.
+::: hint exr:tar-second-plant
+The cost of unit $n$ is $100\,n^{-0.322}$. For the sums make a table, let a program add, or use the area under the curve from $\tfrac12$ to $n+\tfrac12$.
+:::
 
+::: solution exr:tar-second-plant
 *(a)* $100\,n^{-0.322} = 40$ gives $n = 0.4^{-1/0.322} = 17.2$. Unit 17 costs 40.2, and unit 18 costs 39.4.
 
 *(b)* Add $C_n - 40$ for the first 17 units. The sum is 252. Until then each unit made the loss larger.
@@ -234,9 +236,11 @@ and the income is $52\times40 = 2080$. At unit 51 it was not enough.
 Your drawing is right if you can defend each box. In 1976 the material was dear, and the battery was not safe. In 1991 both boxes were filled.
 :::
 
-::: solution exr:tar-six-things-battery
-*Hint.* Take one box at a time and ask which sentence of a card fills it. If there is none, it gets a question mark.
+::: hint exr:tar-six-things-battery
+Take one box at a time and ask which sentence of a card fills it. If there is none, it gets a question mark.
+:::
 
+::: solution exr:tar-six-things-battery
 *(a)* This is our drawing for 1976. Cheap material: empty, card K says that it was dear and hard to make. Way to think: filled, chemists had an idea how lithium goes into a layered solid. Buyer: a question mark, because the cards do not name one. Tools: empty, the cells were hard to make. Money: half, a large oil firm paid and then stopped. People: filled. For 1991: all six filled, with the buyer first, because many small machines wanted a light battery.
 
 *(b)* The material and the battery itself. No lithium metal was left in it, and this took away the worst fire. From the cards we know this and the fifteen years of work in several countries. We guess that the buyers grew because telephones and cameras got smaller.
@@ -252,9 +256,11 @@ Your drawing is right if you can defend each box. In 1976 the material was dear,
 *(a)* 186,000 and 147,000 acres. *(b)* 5.3 times. *(c)* Both ideas say "rises". *(d)* For example the price of the powder before it vanished, the land in the first years of peace, and the buyers in the lists of the ports.
 :::
 
-::: solution exr:tar-test-the-cause
-*Hint.* Two ideas can be told apart only at a place where they say different things. Look for such places before you look for numbers.
+::: hint exr:tar-test-the-cause
+Two ideas can be told apart only at a place where they say different things. Look for such places before you look for numbers.
+:::
 
+::: solution exr:tar-test-the-cause
 *(a)* Three years after 1911-12: $266{,}900\times0.887^3 = 186{,}000$. Five years after: $266{,}900\times0.887^5 = 147{,}000$ acres.
 
 *(b)* The records have 148,400 for 1914-15, a fifth *below* the line. For 1916-17 they have 770,000, which is $770/147 = 5.3$ times the line.
@@ -276,9 +282,11 @@ Your drawing is right if you can defend each box. In 1976 the material was dear,
 *(a)* 27. *(b)* 7, and $3\times7 = 21$. *(c)* For example 000, 011, 101, 110 and 222.
 :::
 
-::: solution exr:tar-fence
-*Hint.* Think of a cube of $3\times3\times3$ small boxes. A patent covers its box and all boxes that lie on the same three straight lines.
+::: hint exr:tar-fence
+Think of a cube of $3\times3\times3$ small boxes. A patent covers its box and all boxes that lie on the same three straight lines.
+:::
 
+::: solution exr:tar-fence
 *(a)* $3\times3\times3 = 27$.
 
 *(b)* The cousin itself, and two others for each of the three places: $1 + 3\times2 = 7$. Three patents cover at most 21, and 27 are needed.
@@ -296,9 +304,11 @@ Your drawing is right if you can defend each box. In 1976 the material was dear,
 About 1200 t of tar in a year. The pit holds about 1100 m³, and there are about 10 t of benzene in it.
 :::
 
-::: solution exr:tar-town-lamps
-*Hint.* Begin with one lamp and one year. How many tons of coal does it need?
+::: hint exr:tar-town-lamps
+Begin with one lamp and one year. How many tons of coal does it need?
+:::
 
+::: solution exr:tar-town-lamps
 *(a)* The night takes half of the year on average, about 4400 hours. With the hours of dusk left out we say 4000.
 
 *(b)* One lamp: $0.14\times4000 = 560$ m³ of gas, or two tons of coal. All the lamps: 20,000 tons of coal. The tar is 6.2 percent of it (@ex:tar-coal-for-benzene), about 1240 t.
