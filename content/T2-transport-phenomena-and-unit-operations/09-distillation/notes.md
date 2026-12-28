@@ -10,11 +10,11 @@ The temperatures come from the vapour pressures of a public collection [@nistben
 
 These numbers are ours, and no source has them: 60 percent for a tray, 5 cm of liquid on it, 800 kg/m³ for the liquid, the factor $k$ of the highest speed, and all prices. A real design takes them from measurements and from the maker of the trays.
 
-The points of ethanol and water are new, from 2026 [@susialbadajoz2026]. The group gives an uncertainty of 0.003 for each mole fraction. So the last points near the crossing are close to the limit of what they can tell apart (@exr:dst-two-percents). The tables of Zawidzki were read from his paper and typed twice for this project [@zawidzki1900].
+The points of ethanol and water are new, from 2026 [@susialbadajoz2026]. The group gives an uncertainty of 0.003 for each mole fraction. So the last points near the crossing are close to the limit of what they can tell apart (@exr:dst-two-percents). They measured the crossing at 0.899. Their formula for other pressures gives 0.893 at the same pressure. For this reason the text has 90 percent in one place and 89 in another. The tables of Zawidzki were read from his paper and typed twice for this project [@zawidzki1900].
 
 ## What we did not open
 
-We know the papers of McCabe and Thiele [@mccabethiele1925], of Fenske [@fenske1932] and of Underwood [@underwood1949] only from an index with their titles, years and pages. The proofs in this chapter are written for it and not copied from them. For the highest speed, for the pressure that moves an azeotrope, and for the order of the products in a refinery we used general articles [@wikipediasoudersbrown2026; @wikipediaazeotrope2026; @wikipediapetroleumrefining2026].
+We know the papers of McCabe and Thiele [@mccabethiele1925], of Fenske [@fenske1932] and of Underwood [@underwood1949] only from an index with their titles, years and pages. The proofs in this chapter are written for it and not copied from them. One point rests only on an encyclopedia page: that one takes half of the factor $k$ when there is no mesh [@wikipediasoudersbrown2026]. The page does not count as proof, and so we call our $k$ a guess.
 
 People like to print how much of the world's energy goes into distillation. We could not open the paper that is mostly named for it. So the number is not in this chapter.
 

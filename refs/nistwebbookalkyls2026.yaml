@@ -1,0 +1,11 @@
+key: nistwebbookalkyls2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: gas phase thermochemistry data of dimethylzinc, dimethylmercury and tetramethyllead"
+publisher: "National Institute of Standards and Technology"
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C544978&Units=SI&Mask=3
+accessed: 2026-12-28
+open: true
+note: "Read: heats of formation in the gas of dimethylzinc (52.9 kJ/mol), dimethylmercury (94.4), tetramethyllead (136.1), the methyl radical (147) and the atoms of zinc (130.40), mercury (61.38) and lead (195.2), and heats of burning of the liquids: 2020.0 kJ/mol for dimethylzinc and 3711.2 for tetramethyllead."
+uses:
+  I3/09: "The mean energies of the bonds from methyl to zinc, mercury and lead, computed from these values."
