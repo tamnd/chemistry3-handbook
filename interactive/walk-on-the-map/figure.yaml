@@ -1,0 +1,54 @@
+# I3, chapter 6. Ten phosphines on the map of the cone angle and the parameter, and one to four of the chosen one on a metal. The still picture is
+# figs/I3/i3-06-map.py, i3-06-walk-on-the-map. The numbers are those of data/I3/phosphine-map.
+inputs:
+  - key: which
+    label: {en: "Phosphine, from the smallest cone (1) to the largest (10)", vi: "Phosphine, từ nón nhỏ nhất (1) đến nón lớn nhất (10)"}
+    min: 1
+    max: 10
+    step: 1
+    start: 3
+  - key: count
+    label: {en: "How many on the metal", vi: "Số phân tử trên kim loại"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: cone
+    label: {en: "Cone angle", vi: "Góc nón"}
+    unit: "°"
+    digits: 0
+  - key: band
+    label: {en: "Electronic parameter", vi: "Tham số điện tử"}
+    unit: "cm⁻¹"
+    digits: 1
+  - key: part
+    label: {en: "Part of the sphere that the cones cover", vi: "Phần mặt cầu mà các nón che"}
+    unit: "%"
+    digits: 0
+say:
+  room:
+    en: "There is room. The metal can take one more neighbour."
+    vi: "Còn chỗ. Kim loại có thể nhận thêm một phối tử."
+  full:
+    en: "About one full sphere. This is the count at which platinum stops for three phosphines of this chapter."
+    vi: "Khoảng một mặt cầu đầy. Với ba phosphine trong chương này, platinum dừng ở mức đó."
+  over:
+    en: "More than the sphere has. The model says: one of them lets go."
+    vi: "Nhiều hơn cả mặt cầu. Mô hình nói: một phân tử phải rời đi."
+# The part is count times (1 - cos(angle/2))/2. The words change at 80 and at 110 percent, which is our choice.
+checks:
+  - in: {which: 3, count: 1}
+    out: {cone: 118, band: 2064.1, part: 24.2480962545, say: room}
+  - in: {which: 3, count: 4}
+    out: {cone: 118, band: 2064.1, part: 96.992385018, say: full}
+  - in: {which: 5, count: 3}
+    out: {cone: 145, band: 2068.9, part: 104.894130074, say: full}
+  - in: {which: 8, count: 2}
+    out: {cone: 182, band: 2056.1, part: 101.745240644, say: full}
+  - in: {which: 8, count: 3}
+    out: {cone: 182, band: 2056.1, part: 152.617860966, say: over}
+  - in: {which: 1, count: 4}
+    out: {cone: 104, band: 2110.8, part: 76.8677049349, say: room}
+  - in: {which: 10, count: 4}
+    out: {cone: 194, band: 2066.6, part: 224.373868681, say: over}

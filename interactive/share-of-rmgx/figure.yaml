@@ -31,8 +31,8 @@ say:
     en: "About one half, as if the groups were dealt by chance. Bromides in THF are near here."
     vi: "Khoảng một nửa, như khi chia bài ngẫu nhiên. Các bromide trong THF ở gần đây."
   few:
-    en: "RMgX is the smaller part. We know of no measured constant this large in our table."
-    vi: "RMgX chỉ còn là phần nhỏ. Trong bảng của chương không có hằng số đo được nào lớn đến thế."
+    en: "RMgX is the smaller part. No bromide in the table of the chapter has a constant this large."
+    vi: "RMgX chỉ còn là phần nhỏ. Trong bảng của chương không bromide nào có hằng số lớn đến thế."
 # 1/(1 + 2 sqrt K) and half of the rest, computed with Python.
 checks:
   - in: {power: -4}

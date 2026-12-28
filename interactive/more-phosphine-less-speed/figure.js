@@ -24,10 +24,10 @@ chbFigure("more-phosphine-less-speed", (function () {
       out.push(word(14, 26, vi ? "tốc độ, %, tính ra" : "speed in %, computed"), word((X0 + X1) / 2, Y0 + 44, vi ? "phosphine tự do, tính bằng số lần K" : "free phosphine, in multiples of K", "middle"));
       for (k = 0; k <= 100; k += 1) d.push(t.f2(X(k / 5)) + "," + t.f2(Y(speed(k / 5))));
       out.push('<polyline points="' + d.join(" ") + '" style="fill:none;stroke:' + CURVE + ';stroke-width:2.4"/>');
-      out.push('<line x1="' + t.f2(X(v.phosphine)) + '" y1="' + Y0 + '" x2="' + t.f2(X(v.phosphine)) + '" y2="' + t.f2(Y(m.works)) + '" style="stroke:var(--ink);stroke-width:1;stroke-dasharray:4 3"/>');
+      out.push('<line x1="' + t.f2(X(v.phosphine)) + '" y1="' + Y0 + '" x2="' + t.f2(X(v.phosphine)) + '" y2="' + t.f2(Y(m.works)) + '" style="stroke:var(--ink, #1a1a1a);stroke-width:1;stroke-dasharray:4 3"/>');
       out.push('<circle cx="' + t.f2(X(v.phosphine)) + '" cy="' + t.f2(Y(m.works)) + '" r="6" style="fill:' + CURVE + ";stroke:" + CURVE + '"/>');
       [[338, m.waits, vi ? "đang chờ" : "waits", WAIT], [416, m.works, vi ? "làm việc" : "works", WORK]].forEach(function (b) {
-        out.push('<rect x="' + (b[0] - 20) + '" y="' + Y1 + '" width="40" height="' + (Y0 - Y1) + '" style="fill:none;stroke:var(--ink);stroke-width:1"/>');
+        out.push('<rect x="' + (b[0] - 20) + '" y="' + Y1 + '" width="40" height="' + (Y0 - Y1) + '" style="fill:none;stroke:var(--ink, #1a1a1a);stroke-width:1"/>');
         out.push('<rect x="' + (b[0] - 20) + '" y="' + t.f2(Y(b[1])) + '" width="40" height="' + t.f2(Y0 - Y(b[1])) + '" style="fill:' + b[3] + ';fill-opacity:0.55;stroke:' + b[3] + ';stroke-width:1.6"/>');
         out.push(word(b[0], Y0 + 20, b[2], "middle"));
       });
