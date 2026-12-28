@@ -1,0 +1,48 @@
+# E4, Chapter 13. Two times on one clock: 70 years, in which people add as much carbon as the air holds in the table of stores (720 / 10.3), and 100,000 years, the time of the slow brake.
+# The still picture is figs/E4/e4-13-hand.py.
+inputs:
+  - key: power
+    label: {en: "Time, as a power of ten of years", vi: "Thời gian, lũy thừa mười của năm"}
+    min: 1
+    max: 6
+    step: 0.1
+    start: 3
+readout:
+  - key: years
+    label: {en: "Years", vi: "Số năm"}
+    digits: 0
+  - key: fast
+    label: {en: "Rounds of the hand of people", vi: "Số vòng của kim con người"}
+    digits: 1
+  - key: slow
+    label: {en: "Rounds of the hand of the rocks", vi: "Số vòng của kim của đá"}
+    digits: 4
+say:
+  a-life:
+    en: "The time of one person. Can you see the thick hand move?"
+    vi: "Thời gian của một đời người. Bạn có thấy kim dày nhúc nhích không?"
+  stands-still:
+    en: "The thin hand runs round and round. The thick hand stands nearly still."
+    vi: "Kim mảnh chạy hết vòng này đến vòng khác. Kim dày gần như đứng yên."
+  it-moves:
+    en: "Now you can see the thick hand move. The thin one is a blur."
+    vi: "Bây giờ bạn thấy kim dày chuyển động. Kim mảnh chỉ còn là một vệt mờ."
+  full-round:
+    en: "The rocks have been once round, or more often."
+    vi: "Đá đã đi hết một vòng, hoặc hơn."
+# The numbers come from a second program, which takes the powers of ten as tenth roots found by halving.
+checks:
+  - in: {power: 1}
+    out: {years: 10, fast: 0.142857142857, slow: 0.0001, say: a-life}
+  - in: {power: 2}
+    out: {years: 100, fast: 1.428571428571, slow: 0.001, say: a-life}
+  - in: {power: 3}
+    out: {years: 1000, fast: 14.285714285714, slow: 0.01, say: stands-still}
+  - in: {power: 3.5}
+    out: {years: 3162.277660168379, fast: 45.175395145263, slow: 0.031622776602, say: stands-still}
+  - in: {power: 4.3}
+    out: {years: 19952.623149688796, fast: 285.037473566983, slow: 0.199526231497, say: it-moves}
+  - in: {power: 5}
+    out: {years: 100000, fast: 1428.571428571429, slow: 1, say: full-round}
+  - in: {power: 6}
+    out: {years: 1000000, fast: 14285.714285714286, slow: 10, say: full-round}
