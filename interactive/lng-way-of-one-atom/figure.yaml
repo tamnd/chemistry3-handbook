@@ -1,0 +1,60 @@
+# E4, Chapter 13. One possible round of a carbon atom on the slow wheel. The times are typical ones, rounded by us: 5 years in the air, 100,000 years in the sea, 100 million years on the sea floor, 500 km of sinking at 5 cm a year.
+# Nobody has followed one atom. The still picture is figs/E4/e4-13-wheel.py. The checks are sums of the eight times, done by hand.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+readout:
+  - key: here
+    label: {en: "Time at this place", vi: "Thời gian ở nơi này"}
+    unit: {en: "years", vi: "năm"}
+    digits: 0
+  - key: since
+    label: {en: "Time since the start", vi: "Thời gian từ lúc bắt đầu"}
+    unit: {en: "years", vi: "năm"}
+    digits: 0
+say:
+  step-1:
+    en: "In the air, in a molecule of carbon dioxide."
+    vi: "Trong không khí, trong một phân tử carbon dioxide."
+  step-2:
+    en: "Rain brings it to the ground, and it eats at a silicate rock."
+    vi: "Mưa đưa nó xuống đất, và nó ăn mòn đá silicate."
+  step-3:
+    en: "As hydrogencarbonate it goes down the river."
+    vi: "Ở dạng hydrogencarbonate, nó trôi theo sông."
+  step-4:
+    en: "In the sea it waits a hundred thousand years."
+    vi: "Trong biển nó chờ một trăm nghìn năm."
+  step-5:
+    en: "A small living thing builds it into a shell."
+    vi: "Một sinh vật nhỏ đưa nó vào vỏ."
+  step-6:
+    en: "The shell becomes limestone and rides on the sea floor. This is the longest wait."
+    vi: "Vỏ thành đá vôi và đi cùng đáy biển. Đây là lần chờ lâu nhất."
+  step-7:
+    en: "The plate sinks under the land. In the heat, limestone and silica give carbon dioxide."
+    vi: "Mảng chìm dưới đất liền. Trong nóng, đá vôi và silica cho ra carbon dioxide."
+  step-8:
+    en: "A volcano brings it back to the air. The round is closed."
+    vi: "Núi lửa đưa nó về không khí. Vòng đã khép."
+checks:
+  - in: {step: 1}
+    out: {here: 5, since: 5, say: step-1}
+  - in: {step: 2}
+    out: {here: 1, since: 6, say: step-2}
+  - in: {step: 3}
+    out: {here: 1, since: 7, say: step-3}
+  - in: {step: 4}
+    out: {here: 100000, since: 100007, say: step-4}
+  - in: {step: 5}
+    out: {here: 1, since: 100008, say: step-5}
+  - in: {step: 6}
+    out: {here: 100000000, since: 100100008, say: step-6}
+  - in: {step: 7}
+    out: {here: 10000000, since: 110100008, say: step-7}
+  - in: {step: 8}
+    out: {here: 1, since: 110100009, say: step-8}
