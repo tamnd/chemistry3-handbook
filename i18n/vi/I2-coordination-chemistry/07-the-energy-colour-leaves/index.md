@@ -20,7 +20,7 @@ Người ấy chấm điểm đầu tiên, calcium, thấp ở bên trái. Rồi
 
 Không phải màu của kim loại, cũng không phải chỗ của chúng trong nhà bạn. Nhưng bạn đã gặp cả ba cùng nhau rồi. Dung dịch muối kẽm không màu. Dung dịch muối calcium cũng thế. Còn dung dịch manganese(II) thì nhạt đến mức phải nhìn hai lần mới thấy. Những ion khác thì tím, lục, hồng và xanh lam.
 
-Màu và nhiệt có thể dính dáng gì đến nhau không? Màu thì cần một ngọn đèn và một con mắt, nhiệt thì cần nhiệt kế. Nếu chúng có dính dáng, thì phải làm được việc này: nhìn một dung dịch màu lục, làm một phép nhân nhỏ, rồi nói nhiệt kế sẽ tìm thấy bao nhiêu kilojun. Chúng ta sẽ thử làm đúng việc ấy.
+Màu và nhiệt có thể dính dáng gì đến nhau không? Màu thì cần một ngọn đèn và một con mắt, nhiệt thì cần nhiệt kế. Nếu chúng có dính dáng, thì phải làm được việc này: nhìn một dung dịch màu lục, làm một phép nhân nhỏ, rồi nói nhiệt kế sẽ tìm thấy bao nhiêu kilôjun. Chúng ta sẽ thử làm đúng việc ấy.
 
 Chương này có một cái bẫy, và nên biết nó trước khi bắt đầu. Các bướu thì nhỏ, và chúng nằm trên một thứ rất lớn. Ai chỉ nhìn cái lớn thì bỏ sót chúng. Ai đã thấy chúng một lần thì lại tưởng chúng là tất cả. Ở đây bạn cần cả hai mắt.
 

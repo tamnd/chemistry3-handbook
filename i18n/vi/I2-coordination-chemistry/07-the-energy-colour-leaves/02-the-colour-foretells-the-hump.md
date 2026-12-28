@@ -20,6 +20,7 @@ Trong @fig:hmp-even-seats, sáu electron mỗi electron được lợi 0,4, còn
 
 ::: definition def:hmp-stabilization (Năng lượng bền hoá bởi trường tinh thể) {lean="none: a sum of measured gaps with counted electrons"}
 **Năng lượng bền hoá bởi trường tinh thể** là phần năng lượng mà các electron d của một ion nằm thấp hơn khi ở trên hai kệ, so với khi ở trên năm chỗ ngang nhau tại mức trung bình. Với hình bát diện có $a$ electron ở dưới và $b$ electron ở trên, nó bằng
+<!-- chb:allow I001 các số trong công thức là số thập phân có dấu phẩy, công thức giống hệt bản tiếng Anh -->
 $$(0{,}4\,a - 0{,}6\,b)\,\Delta_\mathrm{o}.$$
 :::
 
