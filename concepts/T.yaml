@@ -604,13 +604,13 @@
   term:
     en: absorption of a gas
     vi: sự hấp thụ khí
-  home: T2/10-absorption-and-extraction
+  home: T2/10-absorption-and-extraction/01-wash-a-gas
   prerequisites: [henry-law, equilibrium-stage]
 - id: flooding
   term:
     en: flooding
     vi: sự sặc
-  home: T2/10-absorption-and-extraction
+  home: T2/10-absorption-and-extraction/06-too-much-gas
   prerequisites: [packed-bed, gas-absorption]
 - id: filter-cake
   term:
