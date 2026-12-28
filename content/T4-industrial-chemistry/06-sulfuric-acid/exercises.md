@@ -139,7 +139,7 @@ A car battery has plates of lead and dilute sulfuric acid. At the end of its lif
 
 - *(a)* The lead of old batteries is melted and becomes plates again. Why is this loop closed nearly everywhere?
 - *(b)* Name three ways that the acid could go: back into a battery, to a salt that is sold, or to a plant that burns spent acid to sulfur dioxide. What does each need, and what does it leave?
-- *(c)* In the United States some acid plants burned spent acid and hydrogen sulfide, about 8 percent of all plants in the 1990s [@epaap421995]. Most of this acid came from refineries and not from batteries. Give two reasons that you find likely, and mark them as guesses.
+- *(c)* In the United States some acid plants burned spent acid and hydrogen sulfide, about 8 percent of all plants in the 1990s [@epaap421995]. Most of this acid came from refineries and not from batteries. Give two reasons that you find likely, and mark them as guesses. Hydrogen sulfide is a poisonous gas that can stop the breathing, and the nose soon tires of its smell [@nioshh2s]. In such a plant it stays in closed pipes until it burns.
 :::
 
 ::: exercise exr:cnt-never-crosses {level=3 kind=derivation}
