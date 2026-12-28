@@ -35,7 +35,7 @@ Chapter 14 uses more of the other chapters than any other. Leave it for the end.
 - **Safety** stands in each home lab. It is the one box that you never skip.
 - **Where it often goes wrong** marks a step where many people slip.
 
-A word in bold is new at that place. @sec:p5-words has all of them, and @sec:p5-table-laws has all the laws on a few pages.
+A word in bold is new at that place. @sec:p5-words has the words of this volume, and @sec:p5-table-laws has all the laws on a few pages.
 
 ## Four questions for every line
 
