@@ -1,0 +1,2 @@
+- Added: the frame of Volume E4, Geochemistry, with fourteen chapters, 40 concepts, the signs and the quantities.
+- Added: Vietnamese terms for the concepts and the quantities of E4. They are choices of this project.

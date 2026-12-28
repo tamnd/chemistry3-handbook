@@ -1,0 +1,116 @@
+# The quantities of volume E4, Geochemistry.
+#
+# The signs are those of docs/plan/volumes/E4.md, Section 1. A letter with one meaning in the whole volume has the home E4. A letter with a meaning in some chapters has its home in the chapter that explains it, with the others behind it: F is the melted share there, and the Faraday constant of P7 has its index.
+#
+# The unit is the SI unit. The text writes a share in percent, in ppm (mg/kg) or in g/t, a pressure in GPa, a temperature in °C, an age in Ma or Ga and a decay constant in 1/year. A standard uncertainty u has the unit of its number, so it has no entry. The energies and the volumes of a reaction have the signs of P3. The writer of a chapter adds the signs that only this chapter has.
+
+- symbol: w
+  name: mass fraction
+  dim: 1
+  unit: 1
+  home: E4
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
+  home: E4
+- symbol: P
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: E4
+- symbol: \tau
+  name: residence time
+  dim: T
+  unit: s
+  home: E4
+- symbol: \mathcal{F}
+  name: enrichment factor
+  dim: 1
+  unit: 1
+  home: E4/02-goldschmidts-rules
+  chapters: [E4/12-ores]
+- symbol: r
+  name: radius of an ion
+  dim: L
+  unit: m
+  home: E4/03-minerals-as-structures
+  chapters: [E4/05-trace-elements]
+- symbol: F
+  name: melted share of a rock
+  dim: 1
+  unit: 1
+  home: E4/04-melting
+  chapters: [E4/05-trace-elements, E4/09-weathering]
+- symbol: C
+  name: share of a trace element in the melt
+  dim: 1
+  unit: 1
+  home: E4/05-trace-elements
+  chapters: [E4/04-melting, E4/09-weathering]
+- symbol: D
+  name: bulk partition coefficient of crystals over melt
+  dim: 1
+  unit: 1
+  home: E4/05-trace-elements
+  chapters: [E4/04-melting, E4/09-weathering]
+- symbol: \lambda
+  name: decay constant
+  dim: T^-1
+  unit: s^-1
+  home: E4/07-radioactive-clocks
+  chapters: [E4/09-weathering]
+- symbol: t_{1/2}
+  name: radioactive half-life
+  dim: T
+  unit: s
+  home: E4/07-radioactive-clocks
+  chapters: [E4/09-weathering]
+- symbol: t
+  name: time since a system closed
+  dim: T
+  unit: s
+  home: E4/07-radioactive-clocks
+  chapters: [E4/09-weathering]
+- symbol: s
+  name: slope of an isochron
+  dim: 1
+  unit: 1
+  home: E4/07-radioactive-clocks
+  chapters: [E4/09-weathering]
+- symbol: \delta
+  name: isotope delta
+  dim: 1
+  unit: 1
+  home: E4/08-stable-isotopes
+- symbol: \alpha
+  name: ratio of the isotope ratios of two substances
+  dim: 1
+  unit: 1
+  home: E4/08-stable-isotopes
+- symbol: k_\mathrm{r}
+  name: amount that dissolves from each area in each second
+  dim: N L^-2 T^-1
+  unit: mol/(m^2 s)
+  home: E4/09-weathering
+  chapters: [E4/13-the-long-cycles]
+- symbol: f_{\mathrm{O}_2}
+  name: oxygen fugacity divided by one bar
+  dim: 1
+  unit: 1
+  home: E4/10-redox-in-the-earth
+- symbol: E_\mathrm{h}
+  name: potential against the hydrogen electrode
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E4/10-redox-in-the-earth
+- symbol: \mathrm{SI}
+  name: saturation index
+  dim: 1
+  unit: 1
+  home: E4/11-water-underground
+- symbol: Q
+  name: reaction quotient
+  dim: 1
+  unit: 1
+  home: E4/11-water-underground
