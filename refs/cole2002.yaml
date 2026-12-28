@@ -1,0 +1,14 @@
+key: cole2002
+type: article
+authors: [A. G. Cole, L. M. Yoder, J. J. Shiang, N. A. Anderson, L. A. Walker II, M. M. Banaszak Holl, R. J. Sension]
+title: "Time-resolved spectroscopic studies of B12 coenzymes: a comparison of the primary photolysis mechanism in methyl-, ethyl-, n-propyl-, and 5'-deoxyadenosylcobalamin"
+journal: "Journal of the American Chemical Society"
+year: 2002
+volume: "124"
+number: "3"
+pages: "434-441"
+doi: "10.1021/ja011628s"
+open: false
+note: "Only the abstract was read, in Europe PMC."
+uses:
+  I3/14: "What a green flash first makes of methylcobalamin: a state in which the methyl group is still bound."

@@ -28,7 +28,7 @@ From the electrons to the product in four steps. The upper row is the dark, and 
 | 2 + 2, two molecules | does not go in one step | ring of four |
 | 4 + 2, two molecules | ring of six | does not go in one step |
 
-These rules hold when all bonds change in one step. They fail when single electrons stand between the start and the end, or when a crowded molecule has no room for the turn (@sec:rcl-how-sure). They never say how fast, and they never say how many of a hundred photons did it.
+These rules hold when all bonds change in one step. They fail when single electrons stand between the start and the end, or when a crowded molecule has no room for the turn (@sec:rcl-how-sure). In light the ring of four closes by the rule and often opens against it. The rules never say how fast, and they never say how many of a hundred photons did it.
 
 ## What goes wrong, and what helps
 

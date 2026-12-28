@@ -1,0 +1,44 @@
+# P9, chapter 9. Two surfaces of energy that touch in one point, E = + and - sqrt((ax)^2 + (by)^2), with a = b = 50 kJ/mol for each angstrom, chosen.
+# A cut at the distance d from the tip has the least gap 2 x 50 x d. The still picture is figs/P9/p9-09-surfaces.py, p9-09-funnel-between-surfaces.
+inputs:
+  - key: side
+    label: {en: "Distance of the cut from the tip, Å", vi: "Khoảng cách từ lát cắt đến đỉnh, Å"}
+    min: 0
+    max: 0.8
+    step: 0.05
+    start: 0
+  - key: turn
+    label: {en: "Turn the picture, degrees", vi: "Xoay hình, độ"}
+    min: 0
+    max: 180
+    step: 5
+    start: 35
+readout:
+  - key: gap
+    label: {en: "Smallest gap on the cut", vi: "Khoảng cách nhỏ nhất trên lát cắt"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  touch:
+    en: "The cut goes through the tip. Two lines cross, and there is no gap."
+    vi: "Lát cắt đi qua đỉnh. Hai đường cắt nhau, và không có khoảng cách nào."
+  near:
+    en: "The cut goes close to the tip. Two curves come near and turn away again."
+    vi: "Lát cắt đi gần đỉnh. Hai đường cong lại gần nhau rồi rời xa nhau."
+  far:
+    en: "The cut is far from the tip. The gap is wide all the way."
+    vi: "Lát cắt ở xa đỉnh. Khoảng cách rộng trên suốt đường đi."
+# By hand: 2 x 50 x the distance.
+checks:
+  - in: {side: 0, turn: 35}
+    out: {gap: 0, say: touch}
+  - in: {side: 0, turn: 180}
+    out: {gap: 0, say: touch}
+  - in: {side: 0.05, turn: 0}
+    out: {gap: 5, say: near}
+  - in: {side: 0.3, turn: 90}
+    out: {gap: 30, say: near}
+  - in: {side: 0.35, turn: 35}
+    out: {gap: 35, say: far}
+  - in: {side: 0.8, turn: 35}
+    out: {gap: 80, say: far}
