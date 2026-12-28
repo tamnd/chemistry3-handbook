@@ -10,15 +10,15 @@ Light leaves many traces, and each one answers its own question. This page has t
 | :-------------------------- | :--------------------------- | :---------------------------------------- |
 | Did light do it, or warmth? | the same sample in the dark, just as warm (@sec:mea-light-or-warmth) | which colour did it |
 | Which colour does it? | the same number of photons in several colours | what happens inside the molecule |
-| How many photons were taken? | what goes in and what comes out, with and without the sample (@eq:mea-photons-absorbed) | which molecule took them, when several are there |
-| How many of a hundred did it? | events divided by photons taken (@eq:qyd-yield) | why the others failed |
+| How many photons were taken? | what goes in and what comes out, with and without the sample, as in @eq:mea-photons-absorbed | which molecule took them, when several are there |
+| How many of a hundred did it? | events divided by photons taken, as in @eq:qyd-yield | why the others failed |
 | How quickly does the star end? | the glow after a short flash (@sec:jab-line) | which way out took most of them |
 | How quick is one way out? | a yield **and** a lifetime (@sec:jab-two-papers) | the ways that you did not name |
 | Is this the glow or the afterglow? | the delay, and the gas around it: take the oxygen away (@sec:aft-two-tests) | which triplet it was, in a mixture |
 | Does a partner come later, or was it there before? | the lifetime beside the strength of the glow (@sec:qch-clock-decides) | what the partner does with the energy |
-| How far apart are two dyes? | the share that jumps (@eq:rul-distance) | a distance below half or above twice $R_0$ |
+| How far apart are two dyes? | the share that jumps, then @eq:rul-distance | a distance below half or above twice $R_0$ |
 | Does the energy jump, or must the two touch? | the rate at several known distances (@sec:rul-two-reaches) | much, when only one distance is known |
-| How strong is an acid in light? | colours of acid and base (@eq:nap-forster), or the glow at many pH values | whether the proton has time to leave |
+| How strong is an acid in light? | colours of acid and base with @eq:nap-forster, or the glow at many pH values | whether the proton has time to leave |
 | Do bonds break, or do pairs join again? | two kinds of ends in one sample, and a count of the pairs (@sec:ktn-two-names) | how quick the first step was |
 | How much energy is kept? | the energy stored, divided by the energy that fell in | how good each photon was (@sec:lgt-two-shares) |
 

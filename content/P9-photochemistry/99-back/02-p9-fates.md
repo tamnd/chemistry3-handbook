@@ -2,12 +2,12 @@
 title: All the ways out
 ---
 
-A star has a handful of ways to end, and each one has a chapter. The table puts them on one page. The numbers are examples from the chapters, with their sources there. They are not limits, and a new molecule can lie outside.
+A star has a handful of ways to end, and each one has a chapter. The table puts them side by side. The numbers are examples from the chapters, with their sources there. They are not limits, and a new molecule can lie outside.
 
 ## The table of fates {#sec:p9-fates-table}
 
 | Way out | What you find afterwards | How quick, with an example | How one sees it | Read |
-| :---------------- | :---------------------- | :-------------------------- | :-------------------------- | :------------- |
+| :---------------- | :------------------- | :------------------------ | :----------------------- | :----------------- |
 | shaking off the extra heat | the same state, cooler | about 5 ps in β-carotene, 6 ps in chlorophyll | the glow is redder than the light that went in | @def:jab-vibrational-relaxation |
 | internal conversion from S₂ | S₁, and heat | 180 fs in β-carotene | the glow does not ask which colour went in | @law:glo-kasha |
 | internal conversion from S₁ | S₀, and heat | 9 ps in β-carotene; 1 to 9 ns in a dye with a small gap | the yield is below 1; heavy hydrogen helps | @sec:jab-two-papers |
@@ -29,7 +29,7 @@ Read the third column again. It runs from 40 fs to a second, and this is a facto
 
 ## Four rules for the race {#sec:p9-fates-rules}
 
-*The rates add, and the shares follow.* A share is the rate of one way divided by the sum of all rates (@eq:jab-shares). To make a yield larger you can make its own way quicker, or slow the others down. The second is done more often.
+*The rates add, and the shares follow.* A share is the rate of one way divided by the sum of all rates, as in @eq:jab-shares. To make a yield larger you can make its own way quicker, or slow the others down. The second is done more often.
 
 *One clock for all.* Every way out ends the same star. Watch the glow, the late light or the loss of the partner: the time constant is that of the sum (@sec:jab-one-clock).
 

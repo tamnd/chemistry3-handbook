@@ -25,7 +25,7 @@ Computed from the constants of the SI. The short way is $119{,}627$ divided by t
 The proteins are from FPbase [@fpbaseegfp2026; @fpbasemturquoise2026; @fpbasemvenus2026], quinine is from a report on a standard [@velapoldi1980], and the ruthenium complex is from Wikipedia [@wikipediarubpy2026]. The yield counts photons out for each photon taken. The two rate constants are computed: $k_\mathrm{f} = \Phi_\mathrm{f}/\tau$, and $k_\mathrm{nr}$ is all the rest.
 
 | Molecule | Takes and gives most at, nm | $\Phi_\mathrm{f}$ | $\tau$ in ns | $k_\mathrm{f}$ in s⁻¹ | $k_\mathrm{nr}$ in s⁻¹ |
-| :------------------- | ---: | ---: | ---: | ---: | ---: |
+| :----------------------- | ----------------: | --------: | --------: | --------------: | --------------: |
 | quinine in sulfuric acid | 347.5 and 450 | 0.546 | 19.2 | 2.84 × 10⁷ | 2.36 × 10⁷ |
 | EGFP | 488 and 507 | 0.60 | 2.6 | 2.3 × 10⁸ | 1.5 × 10⁸ |
 | mTurquoise2 | 434 and 474 | 0.93 | 4.0 | 2.3 × 10⁸ | 1.8 × 10⁷ |
@@ -57,7 +57,7 @@ The event is "one acetyl radical". M. A. Blitz, D. E. Heard and M. J. Pilling me
 The yield of iron(II) from one salt of iron in light, by which half a century of other yields was measured. All values are published, and the book does not say how the measurement is done (@def:qyd-actinometer).
 
 | Wavelength in nm | Yield of iron(II) | Who and when |
-| ---: | ---: | :------------------------------ |
+| ---------------: | -----------------: | :------------------------------- |
 | 240 | 1.45 ± 0.03 | Goldstein and Rabani 2008 |
 | 240 | 1.42 ± 0.01 | Bolton and co-workers 2011 |
 | 253.0 | 1.38 ± 0.03 | Bolton and co-workers 2011 |
@@ -80,7 +80,7 @@ The share of the energy that jumps, computed from @eq:rul-share:
 How well does one know a Förster distance? Twenty laboratories worked on one string and gave this account [@hellenkamp2018].
 
 | What adds doubt | Its part of the doubt of $R_0$ |
-| :---------------------------------- | ---: |
+| :--------------------------------- | -----------------------: |
 | the directions, $\kappa^2$ | 5 percent |
 | the refractive index, $n$ | less than 4 percent |
 | the overlap, $J_\mathrm{ov}$ | 2.5 percent |
@@ -137,7 +137,7 @@ The share of broken ozone molecules that give an excited oxygen atom, at 298 K [
 One mole of oxygen from a leaf goes with 480 kJ stored in sugar and oxygen together. The machine needs 8 photons by its steps. A leaf in good order needs 9.43, and this is $1/0.106$ [@bjorkman1987].
 
 | Light | Energy of a mole of photons in kJ | Stored with 8 photons | Stored with 9.43 photons |
-| :---------------------------- | ---: | ---: | ---: |
+| :------------------------- | ---------------------: | ---------------: | -----------------: |
 | red, 680 nm | 175.9 | 34.1 % | 28.9 % |
 | red, 660 nm | 181.3 | 33.1 % | 28.1 % |
 | sunlight, 400 to 700 nm | 217.3 | 27.6 % | 23.4 % |
