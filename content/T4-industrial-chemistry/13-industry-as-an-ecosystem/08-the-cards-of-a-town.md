@@ -6,7 +6,7 @@ title: The cards of a town
 
 You found out in the last lab how to use one stream well. Now you are the office that plans a whole town. You need paper, a pencil and scissors.
 
-::: lab lab:twn-cards-of-a-town (Build a town, then close a door) {kind=activity materials=none}
+::: lab lab:twn-cards-of-a-town (Build a town, then close a door) {kind=activity kit=kitchen,models adult=true materials="paper 2 pieces, scissors 1 piece"}
 
 **Before you start.** This game is for people of six years and more. A child cuts beside an adult. Count the cards before and after the game, so that none stays on the floor for somebody smaller.
 
