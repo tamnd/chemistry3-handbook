@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-food-chemistry/04-proteins/exercises.md
-source_hash: 05241474
+source_hash: "05241474"
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
