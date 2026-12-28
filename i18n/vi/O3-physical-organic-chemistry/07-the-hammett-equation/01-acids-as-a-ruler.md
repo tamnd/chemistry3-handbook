@@ -43,12 +43,12 @@ $$\sigma = \lg\frac{K_\mathrm{a}(\text{benzoic acid có khách})}{K_\mathrm{a}(\
 
 Vị khách kéo electron có σ dương. Vị khách đẩy electron có σ âm. Dấu ở đây là dấu của *độ mạnh acid*, nên hãy nhớ câu "cộng nghĩa là acid mạnh hơn", và bạn sẽ không nhầm.
 
-Trong bộ sách này, chữ σ còn hai việc khác. Nó là tên của một loại liên kết, và ở Tập F3 nó là độ tản mát của một bộ số đo. Trong chương này nó luôn là con số của một vị khách. Sai số thì được viết với dấu ±.
+Trong bộ sách này, chữ σ còn hai việc khác. Nó là tên của một loại liên kết, và ở Tập F3 nó là độ phân tán của một bộ số đo. Trong chương này nó luôn là con số của một vị khách. Sai số thì được viết với dấu ±.
 
 ::: example ex:ham-sigma-nitro
 **Nhóm nitro.** *Benzoic acid có $10^5 K_\mathrm{a} = 6{,}27$, còn 4-nitrobenzoic acid có 37,0. $\sigma_p$ của nhóm nitro bằng bao nhiêu? Tính ra năng lượng thì tác dụng này lớn đến đâu?*
 
-*Lời giải.* $\sigma_p = \lg(37{,}0/6{,}27) = \lg 5{,}90 = 0{,}77$. Ở 25 °C, một đơn vị của logarit ứng với $RT\ln 10 = 5{,}71$ kJ/mol, nên dấu trừ của acid nằm thấp hơn khi không có khách $0{,}77 \times 5{,}71 = 4{,}4$ kJ/mol.
+*Lời giải.* $\sigma_p = \lg(37{,}0/6{,}27) = \lg 5{,}90 = 0{,}77$. Ở 25 °C, một đơn vị của logarit ứng với $RT\ln 10 = 5{,}71$ kJ/mol, nên dấu trừ của acid nằm thấp hơn so với khi không có khách, và khoảng cách là $0{,}77 \times 5{,}71 = 4{,}4$ kJ/mol.
 
 *Kiểm tra.* Nhóm nitro kéo, nên dấu phải là cộng. Còn 4,4 kJ/mol là khoảng một phần năm của một liên kết hydrogen trong nước. Những năng lượng nhỏ như thế làm một cân bằng dời đi sáu lần.
 :::
