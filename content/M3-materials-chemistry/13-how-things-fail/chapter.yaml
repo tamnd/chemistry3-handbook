@@ -1,0 +1,41 @@
+title: How Things Fail
+budget: 44
+concepts: [fatigue, fatigue-curve, creep, ageing-of-materials]
+figures:
+  - m3-13-opening-log-book
+  - m3-13-three-views-tired-metal
+  - m3-13-broken-crank
+  - m3-13-faces-of-a-break
+  - m3-13-five-families
+  - m3-13-check-which-family
+  - m3-13-swing-of-a-load
+  - m3-13-measured-curve-of-two-alloys
+  - m3-13-load-and-life
+  - m3-13-four-equal-bars
+  - m3-13-some-have-a-floor
+  - m3-13-check-read-a-life
+  - m3-13-each-load-one-step
+  - m3-13-rings-on-a-face
+  - m3-13-slow-then-fast
+  - m3-13-corner-round-or-square
+  - m3-13-eye-dye-ultrasound
+  - m3-13-check-when-to-look
+  - m3-13-three-stages-of-creep
+  - m3-13-how-hot-is-hot
+  - m3-13-atoms-walk-round-a-grain
+  - m3-13-blade-without-borders
+  - m3-13-one-number-for-heat-and-time
+  - m3-13-check-lead-on-a-roof
+  - m3-13-chain-that-gets-cut
+  - m3-13-fast-test-and-its-trap
+  - m3-13-check-oven-test
+  - m3-13-second-path-for-the-load
+  - m3-13-failing-by-year
+  - m3-13-lab-clay-bar
+  - m3-13-error-it-held-yesterday
+  - m3-13-problem-bicycle-crank
+  - m3-13-problem-two-faces
+  - m3-13-summary-failing
+sims: []
+data: [M3/fatigue-naca]
+sources: [faafirstjet2026, grover1951, hudson1969, hukins2008, manson1959, nasastd5009c2023, neurath1951, oh2026, wikipediacreep2026, wikipediadamagetolerance2026, wikipediafatigue2026, wikipediafatiguelimit2026, wikipediaglacier2026, wikipedialarsonmiller2026, wikipediameltingpoints2026, wikipediaozonecracking2026, wikipediaparislaw2026, wikipediapolymerdegradation2026, wikipediasafelife2026, wikipediaturbineblade2026, wikipediaversaillesaccident2026]

@@ -6,7 +6,7 @@ title: Parts that warn
 
 Every part fails if one only waits long enough. So the question for a designer is not "will it fail?" but "what happens on that day?". There are three answers.
 
-[Safe life]{.idx}: take it out while it is still good. The part gets a number of loads or hours, far below the shortest life in the tests. Then it goes, even if it looks new. This is the rule for parts in which a crack would grow too fast to be found in time, such as the blades of a helicopter [@wikipediadamagetolerance2026]. It costs good parts, and it trusts that somebody counts the loads honestly [@wikipediasafelife2026].
+[Safe life]{.idx}: take it out while it is still good. The part gets a count of loads or hours, far below the shortest life in the tests. Then it goes, even if it looks new. This is the rule for parts in which a crack would grow too fast to be found in time, such as the blades of a helicopter [@wikipediadamagetolerance2026]. It costs good parts, and it trusts that somebody counts the loads honestly [@wikipediasafelife2026].
 
 [Safe crack]{.idx}: assume from the first day that there is a crack, as long as the longest one that your inspectors might miss. Then compute how long it takes to grow, and look several times on the way (@sec:tir-when-to-look). This works when the crack grows slowly, when the metal is tough, and when a person can get there with a lamp and a coil.
 

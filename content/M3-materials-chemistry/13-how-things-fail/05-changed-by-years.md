@@ -14,9 +14,9 @@ Three visitors do most of this work: oxygen, light and water. In a metal they st
 
 ## A chain that gets cut {#sec:tir-chain}
 
-A plastic is tough because its chains are long. They are wound into each other like cooked noodles, and one must pull each of them out over a long way. Cut each chain only two or three times, and almost nothing has changed for a scale or for an eye. But short chains slip out easily. The plastic becomes brittle.
+A plastic is tough because its chains are long. They are wound into each other like cooked noodles, and one must pull each of them out over a long way. Cut each chain only two or three times, and you will find it neither with a scale nor with your eye. But short chains slip out easily. The plastic becomes brittle.
 
-Sunlight can break a bond at a weak place of the chain. What remains is a radical, and with oxygen from the air it starts a chain of reactions (Volume O1, @sec:rad-oxygen). In the end some of the long molecules are in two parts. Water does the same to plastics that have ester or amide groups, only very slowly in the cold [@wikipediapolymerdegradation2026].
+Sunlight can break a bond at a weak place of the chain. What remains is a radical, and with oxygen from the air it starts a chain of reactions (Volume O1, @sec:rad-oxygen). In the end some of the long molecules are in two parts. Water does the same to plastics that have ester or amide groups, though slowly in the cold [@wikipediapolymerdegradation2026].
 
 ::: figure fig:tir-chain-that-gets-cut {fig=m3-13-chain-that-gets-cut width=1}
 The same eight chains before and after three cuts each. The mass is nearly the same. The hold is not. The number of cuts is invented.
