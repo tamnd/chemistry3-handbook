@@ -28,7 +28,7 @@ Bạn cần giấy kẻ ô, bút chì nhọn, thước và máy tính bỏ túi.
 **Bạn nộp gì.** Một hình vẽ cái tháp với năm dòng của nó, một giản đồ, và sáu con số có đơn vị. Rồi một câu trả lời câu hỏi này: *trong các con số của bạn, số nào bạn phải bỏ tiền ra mua, và số nào là bức tường?*
 
 ::: figure fig:dst-milestone-sheet {fig=t2-09-milestone-sheet width=1}
-Tờ giấy trống, với hai thang đo và đường chéo. Hãy chép lại với cạnh 20 cm, vì trên hình vuông nhỏ này, các bước ở gần hai góc quá hẹp.
+Tờ giấy trống, với hai thang đo và nét chéo nối hai góc. Hãy chép lại với cạnh 20 cm, vì trên hình vuông nhỏ này, các bước ở gần hai góc quá hẹp.
 :::
 
 :::
