@@ -85,11 +85,11 @@ Both curves of @fig:rys-wall start at one hundred percent. The first stays there
 Two notices behind the same wall of ten half layers. Only the lower one is true.
 :::
 
-This is the thought of a wall and a ball. For alpha it is right. For photons ask *which share* comes through, and then *whether so little matters*. If the background brings a hundred counts in the same time, one more is lost among them. That is a good reason to stop building. "Zero" is none.
+This is the thought of a wall and a ball. For alpha it is right (@sec:rys-wall-or-lottery). For photons ask *which share* comes through, and then *whether so little matters*. If the background brings a hundred counts in the same time, one more is lost among them. That is a good reason to stop building. "Zero" is none.
 ::::
 
 ::: misconception mis:rys-strong-one (What stops the strong one stops the weak one)
-*"Paper stops the ray with 5.49 MeV, so it will stop one with 0.66 MeV for sure."* Energy says how much a ray *has*. It does not say how fast it is *spent*. An alpha particle pays about 0.9 MeV for its first centimetre of air. A photon of 662 keV has a chance of 1 in 11,000 to pay anything there. Before you compare two rays, ask first whether they have a charge.
+*"Paper stops the ray with 5.49 MeV, so it will stop one with 0.66 MeV for sure."* Energy says how much a ray *has*. It does not say how fast it is *spent*. An alpha particle pays about 0.9 MeV for its first centimetre of air. A photon of 662 keV has a chance of 1 in 11,000 to pay anything there. Before you compare two rays, ask first whether they have a charge (@sec:rys-and-the-photon).
 :::
 
 ## Narrow and broad {#sec:rys-narrow-and-broad}

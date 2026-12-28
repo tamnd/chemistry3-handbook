@@ -10,7 +10,7 @@ Two rays and what stands in their way. The alpha particle ends inside the paper.
 
 The word "strong" has misled us. A ray does not push its way through a wall like a drill. It meets atoms, one after the other, and what counts is how often it pays and how much. The alpha particle pays a little at *each* atom on its way, and after a hundred thousand payments it has nothing left. The photon pays nothing at all, for a long way, and then much at once. Where this happens is chance.
 
-So there are two kinds of ending in this chapter. A particle with a charge has a *range*: behind it there is nothing. A beam of photons has none. It gets weaker, by the same share in each equal layer, and it never quite ends. The clock of Chapter 3 comes back here, with centimetres in place of years.
+So there are two kinds of ending in this chapter. A particle with a charge has a *range*: behind it there is nothing. A beam of photons has none. It gets weaker, by the same share in each equal layer, and it never ends. The clock of Chapter 3 comes back here, with centimetres in place of years.
 
 ::: figure fig:rys-three-views {fig=p10-05-three-views-a-shield width=1}
 Three views of one shield. Left, a source, a layer and a counter. In the middle, a few atoms of the layer, with an alpha that slows down and photons that pass or end. Right, how much of each beam is left at each depth.

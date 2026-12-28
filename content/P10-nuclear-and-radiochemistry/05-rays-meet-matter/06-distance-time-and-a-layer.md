@@ -52,7 +52,7 @@ You see why people at work think of all three, and in this order. Going away is 
 Behind the wall is the person, and the wall itself has stopped millions of photons. Is it dangerous now?
 
 ::: misconception mis:rys-wall-remembers (What stopped the rays is radioactive now)
-*"The lead apron has taken up so many rays, it must be full of them."* A photon that ended in lead has pushed an electron. The electron has come to rest, and some warmth is left. No nucleus of the lead has changed, and nothing waits inside to come out later. Students of 16 years in a British study often mixed up what was reached by rays with what carries the material [@millar1996]. The question that helps is the one of *Atoms and the Periodic Table*: is there material *on* it or *in* it (@mis:dec-near-is-radioactive)? Rays that can change a nucleus exist, and Chapter 10 is about them. The photons of the nuclides in this chapter cannot.
+*"The lead apron has taken up so many rays, it must be full of them."* A photon that ended in lead has pushed an electron. The electron has come to rest, and some warmth is left. No nucleus of the lead has changed (@sec:rys-heat), and nothing waits inside to come out later. Students of 16 years in a British study often mixed up what was reached by rays with what carries the material [@millar1996]. The question that helps is the one of *Atoms and the Periodic Table*: is there material *on* it or *in* it (@mis:dec-near-is-radioactive)? Rays that can change a nucleus exist, and Chapter 10 is about them. The photons of the nuclides in this chapter cannot.
 :::
 
 ::: check chk:rys-three-ways
