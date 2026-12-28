@@ -122,7 +122,7 @@ The metal goes through the stone once, all together, or in two halves, one after
 $$ \ell = \frac{1}{1 + D\,\dfrac{x}{1-x}} . $$
 
 - *(b)* How large must $x$ be to take out 99 percent, for $D = 100$, $1000$ and $10^4$?
-- *(c)* The core has 0.325 of the mass of the Earth. The rock has 1860 ppm of nickel and the core 5.37 percent. Compute $D$ and the part of the nickel that is left. Could this metal ever have taken 99 percent?
+- *(c)* The core has 0.325 of the mass of the Earth. The rock has 1860 ppm of nickel and the core 5.37 percent. (The 5.8 percent of @ex:gds-nickel-at-1000 give all the nickel of the Earth to the core. Here the nickel of the rock is taken off first.) Compute $D$ and the part of the nickel that is left. Could this metal ever have taken 99 percent?
 - *(d)* Now you may use the metal in two halves: first one, let it run off, then the other. How much metal in all, for one part of stone, do you need for 99 percent? Compare it with *(b)*.
 - *(e)* Do *(b)* once more for $D = 10^4$, but by thinking of 100 atoms of gold. Which way do you find easier?
 :::

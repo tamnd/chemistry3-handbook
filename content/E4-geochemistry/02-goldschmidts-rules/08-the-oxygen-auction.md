@@ -2,7 +2,7 @@
 title: The Oxygen Auction
 ---
 
-**Not yet tested by a person.** This is a game with paper cards for two to six people. You need 24 slips of paper, a pencil and half an hour. The time is a guess. A program has played it, and its results are below.
+**Not yet tested by a person.** This is a game with paper cards for two to six people. You need 28 slips of paper, a pencil and half an hour. The time is a guess. A program has played it, and its results are below.
 
 @sec:gds-too-little-oxygen has told you that the strong metals get the oxygen, and iron gets the rest. But no planet has an auctioneer. Atoms meet by chance, and nobody sees the whole list. *Does the right order still come out?* Try it.
 
@@ -32,7 +32,7 @@ title: The Oxygen Auction
 5. Go on until no such trade is possible any more. Count the trades.
 6. Lay all metals without oxygen in a heap. This is your core.
 7. Mix again and play a second time. Is the core the same?
-8. Play a planet with only *seven* oxygen cards, and one with *fourteen*.
+8. Play a planet with only *seven* oxygen cards, and one with *fourteen*. For the second one you write four more cards with the letter O.
 
 *Questions.*
 
