@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure t4-12-error-joined-by-life from figs/T4/t4-12-error-joined-by-life.py, function way; fig:mtl-error-joined-by-life -->
-<metadata id="m3-figure">{"name": "t4-12-error-joined-by-life", "source": "figs/T4/t4-12-error-joined-by-life.py", "function": "way", "labels": ["fig:mtl-error-joined-by-life"], "sha256": "be4ac989ab0b36438f2063b8f2a4b8ed3ad393742d4a9e2abb7cfe3cdd04169b", "kind": "drawing", "alt": "Left, with a cross: a round microbe makes one acid and a tower another one, and a sign between the two says that they are not equal. Right, with a hook: a methyl group and a carbon monoxide sit side by side on a metal, an orange bond joins them, and one molecule of acetic acid comes out."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-error-joined-by-life", "source": "figs/T4/t4-12-error-joined-by-life.py", "function": "way", "labels": ["fig:mtl-error-joined-by-life"], "sha256": "933d731881e4fe271009536805efbef8a68ee7ad3b4f8705f726b74a9794ca5b", "kind": "drawing", "alt": "Left, with a cross: a round microbe makes one acid and a tower another one, and a sign between the two says that they are not equal. Right, with a hook: a methyl group and a carbon monoxide sit side by side on a metal, an orange bond joins them, the methyl group lets go of the metal, and one molecule of acetic acid comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -133,7 +133,7 @@
 <path fill="none" stroke-width="1.793" stroke="#0f6868" stroke-miterlimit="10" d="M 198.06 -14.71 L 202.08 -19.02 L 208.83 -9.86 " transform="matrix(0.996, 0, 0, -0.996, -3.672, 2.545)"/>
 </g>
 <path fill="#c2c8cf" stroke-width="1.196" stroke="#9aa3af" stroke-miterlimit="10" d="M 203.44 -121.07 L 281.54 -121.07 L 281.54 -102.22 L 203.44 -102.22 Z M 203.44 -121.07 " transform="matrix(0.996, 0, 0, -0.996, -3.672, 2.545)"/>
-<path fill="none" stroke-width="1.793" stroke="#1f2328" stroke-miterlimit="10" d="M 226.32 -102.22 L 226.32 -84.7 " transform="matrix(0.996, 0, 0, -0.996, -3.672, 2.545)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 226.32 -102.22 L 226.32 -84.7 " transform="matrix(0.996, 0, 0, -0.996, -3.672, 2.545)"/>
 <path fill="none" stroke-width="1.793" stroke="#1f2328" stroke-miterlimit="10" d="M 254.61 -102.22 L 254.61 -84.7 " transform="matrix(0.996, 0, 0, -0.996, -3.672, 2.545)"/>
 <path fill="none" stroke-width="3.985" stroke="#e8710a" stroke-miterlimit="10" d="M 226.32 -84.7 L 254.61 -84.7 " transform="matrix(0.996, 0, 0, -0.996, -3.672, 2.545)"/>
 <path fill="none" stroke-width="2.989" stroke="#0f6868" stroke-miterlimit="10" d="M 254.61 -84.7 L 266.72 -68.57 " transform="matrix(0.996, 0, 0, -0.996, -3.672, 2.545)"/>
