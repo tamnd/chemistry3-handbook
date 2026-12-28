@@ -63,9 +63,9 @@ Hai chiếc răng kề nhau trong chiếc lược của carbon monoxide đứng 
 :::
 
 ::: exercise exr:wid-count-the-molecules {level=2 kind=data}
-Ở sau một chất khí, một cái máy vẽ ra vạch ở 6377,4 cm⁻¹. Diện tích của vạch trong [[absorbance|độ hấp thụ]] là 0,0100 cm⁻¹. Một phân tử trong mỗi xentimét vuông của chùm sáng sẽ tạo ra một diện tích $2{,}043\times10^{-23}$ cm⁻¹ [@exomolco]. Con số này dành cho lôgarit cơ số e.
+Ở sau một chất khí, một cái máy vẽ ra vạch ở 6377,4 cm⁻¹. Diện tích của vạch trong [[absorbance|độ hấp thụ]] là 0,0100 cm⁻¹. Một phân tử trong mỗi xentimét vuông của chùm sáng sẽ tạo ra một diện tích $2{,}043\times10^{-23}$ cm⁻¹ [@exomolco]. Con số này dành cho logarit cơ số e.
 
-- *(a)* Độ hấp thụ dùng lôgarit cơ số 10. Hãy đổi diện tích sang loại kia.
+- *(a)* Độ hấp thụ dùng logarit cơ số 10. Hãy đổi diện tích sang loại kia.
 - *(b)* Có bao nhiêu phân tử đứng chắn đường của mỗi xentimét vuông ánh sáng?
 - *(c)* Quãng đường dài 80 cm. Có bao nhiêu phân tử trong một xentimét khối?
 - *(d)* Bước nào trong những bước này sẽ sai nếu vạch đen ở giữa?
