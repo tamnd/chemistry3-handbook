@@ -28,7 +28,7 @@ The curve belongs to one vessel on one day. What may change before the reaction 
 
 *Another liquid.* The test ran with water and salt. The reaction may run in something thick. And salt water is heavier than water and sinks where nobody stirs. The tracer must move like the thing it stands for.
 
-*Another place.* The curve does not say *where* a corner is. Two vessels with one curve can look quite different inside (@sec:mdl-tank-and-tube-again).
+*Another place.* The curve does not say *where* a corner is. Two vessels with one curve can look different inside (@sec:mdl-tank-and-tube-again).
 
 ## A range in place of a number {#sec:mdl-a-range}
 

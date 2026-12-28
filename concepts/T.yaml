@@ -1336,13 +1336,13 @@
   term:
     en: axial dispersion
     vi: phân tán dọc trục
-  home: T6/08-mixing-models
+  home: T6/08-mixing-models/03-a-tube-that-smears
   prerequisites: [residence-time-distribution, diffusion-coefficient]
 - id: segregated-flow
   term:
     en: segregated flow
     vi: dòng phân tách
-  home: T6/08-mixing-models
+  home: T6/08-mixing-models/01-small-bags
   prerequisites: [residence-time-distribution, batch-reactor]
 - id: effective-diffusivity
   term:

@@ -70,7 +70,7 @@ We have no measured numbers. What follows is a model: a bed that holds 60 mL of 
 What the model says for the seven portions. Put your own points into the picture.
 :::
 
-::: example ex:mdl-seven-portions (From seven portions to a number of tanks)
+::: example ex:mdl-seven-portions (From seven portions to the number of tanks)
 *What the model gives.* The seven colours are 0, 0.15, 0.43, 0.30, 0.09, 0.02 and 0.
 
 *Did all of it come out?* The portions are all of one size, and so was the pulse. So the seven numbers should add up to 1. Here they give 0.99.
@@ -90,7 +90,7 @@ The bed holds 2.4 portions, or 60 mL of water. It is the water between the grain
 
 A tracer should run with the water and touch nothing. Food colour is a dye, and dyes like some surfaces. Three signs would show that the sand or the paper holds it back:
 
-- the seven numbers add up to clearly less than 1;
+- the seven numbers add up to 0.8 or less;
 - the last portions stay a little coloured and do not get clear;
 - the filter or the sand is tinted when you throw it away.
 

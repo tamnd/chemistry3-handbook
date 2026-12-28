@@ -23,7 +23,7 @@ In Chapter 7 you made the curve of a crowd. Here the crowd meets a reaction.
 After this chapter you can:
 
 - compute a conversion from a measured curve, with no picture of the vessel;
-- turn the spread of a curve into a number of tanks, and into a Péclet number;
+- turn the spread of a curve into the number of tanks, and into a Péclet number;
 - say how close a tube comes to an ideal one, and what brings it closer;
 - build a vessel from ideal pieces, and compute what the pieces do together;
 - say for which reactions the curve is enough, and give two limits when it is not;

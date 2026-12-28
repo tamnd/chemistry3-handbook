@@ -131,7 +131,7 @@ title: Answers
 
 *(c)* $1-\mathrm{e}^{-1.86} = 0.844$.
 
-*(d)* The mean square is $0.3\times4+0.7\times64 = 46$, and $46-38.4 = 7.6$. $N = 38.4/7.6 = 5.1$. The curve of five tanks has *one* hill, with its top near 5 minutes. Just there the measured curve is nearly zero. The row gives 0.796, which is not even far off. But whoever builds on it looks for five rooms and not for a wall.
+*(d)* The mean square is $0.3\times4+0.7\times64 = 46$, and $46-38.4 = 7.6$. $N = 38.4/7.6 = 5.1$. The curve of five tanks has *one* hill, with its top near 5 minutes. Just there the measured curve is nearly zero. The row gives 0.795, which is not even far off. But whoever builds on it looks for five rooms and not for a wall.
 
 *(e)* The volume is stream times time: $3\times2 = 6$ L and $7\times8 = 56$ L.
 
@@ -195,7 +195,7 @@ title: Answers
 ::: solution exr:mdl-one-tank-and-a-bit
 *(a)* The spread is as large as that of a row with 1.6 tanks. No part of the vessel is called "a bit".
 
-*(b)* Two unequal tanks: $(3+1)^2/(9+1) = 1.6$. A row of three tanks past which 18 percent of the stream runs has the same number. For ten chances the first gives about 0.96. The second cannot come above 0.82, and one good tank gives 0.91.
+*(b)* Two unequal tanks: $(3+1)^2/(9+1) = 1.6$. A row of three tanks past which 18 percent of the stream runs has the same number. For ten chances the first gives about 0.97. The second cannot come above 0.82, and one good tank gives 0.91.
 
 *(c)* How much of the tracer was found, whether the mean agrees with the space time, when the record ended, and what was called zero.
 

@@ -101,7 +101,7 @@ Somebody recorded the pulse of ten rows and stopped after five minutes. He does 
 ::: exercise exr:mdl-one-tank-and-a-bit {level=2 kind=context}
 In a report stands: "We measured 1.60 tanks, so the vessel consists of one tank and a bit. We recommend to remove the bit."
 
-- *(a)* What does $N = 1.60$ really say?
+- *(a)* What does $N = 1.60$ say, and what does it not say?
 - *(b)* Name two vessels, built from pieces, that could have about this number. One of them is worse than one tank for a fast reaction.
 - *(c)* What would you ask about the test before you talk about the vessel?
 - *(d)* Write the sentence anew, so that you could sign it.

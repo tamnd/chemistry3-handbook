@@ -24,7 +24,7 @@ A tank before a tube, and a tank behind a tube. The curve at the outlet is the s
 *Look back.* One curve and two conversions! The difference is small, 0.016, but it is no error of measurement. The right answer of the opening question is the second one. The size of the vessels has nothing to do with it.
 :::
 
-Why is the tube better as the first? The rate goes with the *square* of the concentration. At the inlet A is dense, and there a second-order reaction is fast. A tube leaves the dense liquid alone, and it reacts at full speed. A tank thins it at once with liquid that has reacted already, and the rate falls to a quarter when the concentration halves. A textbook does the same with a tank four times as large as the tube, and it finds two different outlets as well [@davis2003].
+Why is the tube better as the first? The rate goes with the *square* of the concentration. At the inlet A is dense, and there a second-order reaction is fast. In a tube the liquid stays dense at first, and it reacts at full speed. A tank thins it at once with liquid that has reacted already, and the rate falls to a quarter when the concentration halves. A textbook does the same with a tank four times as large as the tube, and it finds two different outlets as well [@davis2003].
 
 ## Who meets whom {#sec:mdl-who-meets-whom}
 

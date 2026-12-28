@@ -80,7 +80,7 @@ The whole record of test 3.1 in g/L, with its mean and with the space time by th
 
 *Points:* one each for the drawing, the area (within 3 percent), $E$ with its unit, and the half.
 
-**Part 2.** The flow is 3.33 mL/s. Multiplied by the area this makes 4.4 g, or **68 percent** of the salt. The space time is **292 s**. The mean of the curve is **185 s**, less than two thirds of it. In a steady closed vessel that keeps nothing back, all the salt comes out and the two times are equal. Here neither is true. So something in the account is wrong.
+**Part 2.** The flow is 3.33 mL/s. Multiplied by the area this makes 4.4 g, or 68 percent of the salt. The space time is 292 s. The mean of the curve is 185 s, less than two thirds of it. In a steady closed vessel that keeps nothing back, all the salt comes out and the two times are equal. Here neither is true. So something in the account is wrong.
 
 *Points:* two for the salt, two for the two times.
 
@@ -103,7 +103,7 @@ The two do not agree, and it is not the fault of the row. The sum used the times
 
 *And (b)?* It is the only one that repairs both faults with a single number. The authors write themselves that their meter is probably wrong by a factor [@bangert2026]. That makes it likely. It does not prove it.
 
-So the honest answer is **between 0.60 and 0.74**. The ideal tank, 0.667, lies in the middle of it.
+So the honest answer is *between 0.60 and 0.74*. The ideal tank, 0.667, lies in the middle of it.
 
 *Points:* two for the reasons, two for two calculations, one for the range. A single number with four digits gets no point for the range.
 
@@ -113,7 +113,7 @@ All predictions for the vessel of test 3.1 on one axis, and the ideal vessels. T
 
 **The sentence.** Here is ours. "At 0.20 L/min and with $k\tau = 2$, between 60 and 74 percent will react, about as much as in an ideal stirred tank and less than in a tube. The largest doubt is the clock: a third of the salt is missing, and the mean is a third too short. Before the next pulse, measure the flow with a jug and a watch, read the probe in clear water before and after, and use a tracer that is not heavier than water."
 
-*Points:* one for the range together with the doubt, one for a measurement that could really decide between the reasons.
+*Points:* one for the range together with the doubt, one for a measurement that could decide between the reasons.
 
 ## What do your points say? {#sec:mdl-milestone-points}
 

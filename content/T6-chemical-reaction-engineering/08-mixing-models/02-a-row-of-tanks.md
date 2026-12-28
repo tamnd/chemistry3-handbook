@@ -2,11 +2,11 @@
 title: A row of tanks as a ruler
 ---
 
-A shoe shop measures your foot, and out comes one number: 41. No foot is a number, and two feet of size 41 can differ in many ways. But the number helps the shop, and the shoe fits most of the time. Engineers do the same with the curve of a vessel. Their number is $N$, a number of tanks.
+A shoe shop measures your foot, and out comes one number: 41. No foot is a number, and two feet of size 41 can differ in many ways. But the number helps the shop, and the shoe fits most of the time. Engineers do the same with the curve of a vessel. Their number is $N$, and it counts tanks.
 
 ## From the spread to the number {#sec:mdl-from-spread-to-n}
 
-Think of $N$ equal tanks in a row, all with the same volume, and together with the mean $\bar t$. With one tank the curve falls from the start. With more tanks the hill gets narrower and moves towards the mean (@fig:mdl-spread-to-tanks). So each width belongs to a number of tanks.
+Think of $N$ equal tanks in a row, all with the same volume, and together with the mean $\bar t$. With one tank the curve falls from the start. With more tanks the hill gets narrower and moves towards the mean (@fig:mdl-spread-to-tanks). So each width belongs to one value of $N$.
 
 ::: figure fig:mdl-spread-to-tanks {fig=t6-08-spread-to-tanks width=1}
 One, two, four and ten tanks, all with the same mean. The more tanks, the narrower the crowd.
