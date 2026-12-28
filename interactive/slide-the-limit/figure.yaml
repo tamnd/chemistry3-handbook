@@ -1,0 +1,55 @@
+# E3, chapter 13. Intake of a sweetener for each kilogram of the body, against the European limit for aspartame (40 mg/kg in a day)
+# and the highest dose without an effect in animals (4000 mg/kg in a day, jecfaaspartame1981). A glass holds 250 mL.
+# The still picture is figs/E3/e3-13-limits.py (limit-is-not-a-cliff). The amounts are for thinking; the figure gives no advice.
+inputs:
+  - key: conc
+    label: {en: "Sweetener in the drink, mg/L", vi: "Chất tạo ngọt trong đồ uống, mg/L"}
+    min: 50
+    max: 1000
+    step: 50
+    start: 500
+  - key: glasses
+    label: {en: "Glasses of 250 mL in a day", vi: "Số cốc 250 mL mỗi ngày"}
+    min: 1
+    max: 10
+    step: 1
+    start: 2
+  - key: mass
+    label: {en: "Mass of the body, kg", vi: "Khối lượng cơ thể, kg"}
+    min: 10
+    max: 100
+    step: 5
+    start: 60
+readout:
+  - key: intake
+    label: {en: "Intake in a day", vi: "Lượng ăn vào mỗi ngày"}
+    unit: "mg/kg"
+    digits: 1
+  - key: share
+    label: {en: "Share of the limit", vi: "Tỉ lệ so với giới hạn"}
+    unit: "%"
+    digits: 0
+say:
+  under:
+    en: "The intake is not over the limit. This says nothing about the rest of the drink, and the limit does not hold for people with phenylketonuria."
+    vi: "Lượng ăn vào không vượt giới hạn. Điều này không nói gì về phần còn lại của đồ uống, và giới hạn không áp dụng cho người mắc phenylketon niệu."
+  over:
+    en: "The intake is over the limit. The limit is made for each day of a whole life. It is no edge at which people fall ill, and no goal."
+    vi: "Lượng ăn vào vượt giới hạn. Giới hạn được đặt cho mỗi ngày trong cả cuộc đời. Nó không phải mép vực nơi người ta đổ bệnh, cũng không phải mục tiêu."
+checks:
+  - in: {conc: 500, glasses: 2, mass: 60}
+    out: {intake: 4.1666666667, share: 10.4166666667, say: under}
+  - in: {conc: 500, glasses: 1, mass: 20}
+    out: {intake: 6.25, share: 15.625, say: under}
+  - in: {conc: 800, glasses: 10, mass: 50}
+    out: {intake: 40, share: 100, say: under}
+  - in: {conc: 850, glasses: 10, mass: 50}
+    out: {intake: 42.5, share: 106.25, say: over}
+  - in: {conc: 50, glasses: 1, mass: 100}
+    out: {intake: 0.125, share: 0.3125, say: under}
+  - in: {conc: 1000, glasses: 10, mass: 10}
+    out: {intake: 250, share: 625, say: over}
+  - in: {conc: 1000, glasses: 10, mass: 100}
+    out: {intake: 25, share: 62.5, say: under}
+  - in: {conc: 50, glasses: 10, mass: 10}
+    out: {intake: 12.5, share: 31.25, say: under}

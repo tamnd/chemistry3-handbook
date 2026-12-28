@@ -1,0 +1,11 @@
+key: euregulation315
+type: web
+title: "Council Regulation (EEC) No 315/93 laying down Community procedures for contaminants in food"
+publisher: "European Union"
+year: 1993
+url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:31993R0315"
+accessed: 2026-12-28
+open: true
+note: "The first text. Read for the meaning of contaminant and for the rule that levels are kept as low as can reasonably be reached. Later changes were not read."
+uses:
+  E3/13: "What the law calls a contaminant."

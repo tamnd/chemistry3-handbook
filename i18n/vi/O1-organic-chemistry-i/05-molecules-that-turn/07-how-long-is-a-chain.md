@@ -1,7 +1,7 @@
 ---
 title: Một mạch dài bao nhiêu?
 source: content/O1-organic-chemistry-i/05-molecules-that-turn/07-how-long-is-a-chain.md
-source_hash: ca6dfa94
+source_hash: cd617598
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mô hình decane trong sách là một nét gấp khúc thẳng. Ở @ex:trn-dec
 
 Một sợi kẽm nhung trả lời được câu này, nếu ta để cho sự tình cờ bẻ nó. Hãy viết lời đoán của bạn trước khi bắt đầu. Mạch duỗi thẳng của bài này đo được 14,7 cm từ đầu này đến đầu kia. Trung bình của mười mạch do sự tình cờ bẻ là ______ cm.
 
-::: lab lab:trn-wire-chain (Một mạch do sự tình cờ bẻ) {kind=home kit=models,pharmacy adult=true materials="pipe-cleaner 2 pieces, safety-glasses 2 pieces"}
+::: lab lab:trn-wire-chain (Một mạch do sự tình cờ bẻ) {kind=home kit=models,pharmacy adult=true materials="pipe-cleaner 2 pieces, safety-glasses 2 pieces, scissors 1 piece"}
 
 Bạn cần hai sợi kẽm nhung dài từ 20 cm trở lên, băng dính, một cây bút mực, một cây thước, một thước đo góc cho các đỉnh, kéo đầu tù để cắt phiếu, một cái cốc và hai tờ giấy. Bạn và người lớn, mỗi người cần một chiếc kính bảo hộ. Bài này mất khoảng 45 phút. Sợi kẽm thứ hai để dành khi sợi thứ nhất gãy.
 

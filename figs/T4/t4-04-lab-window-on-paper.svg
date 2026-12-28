@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-04-lab-window-on-paper from figs/T4/t4-04-lab-window-on-paper.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-lab-window-on-paper", "source": "figs/T4/t4-04-lab-window-on-paper.py", "function": "way", "labels": [], "sha256": "40d8fa52b9ecbb381f2ca1c659965a1b2e4db4b1a2e6662da5409d88ec7336d1", "kind": "drawing", "alt": "Three sheets of paper. The first has rising curved lines of equal ammonia for 15, 20 and 30 percent, the second has upright lines of equal speed. In the third picture the two sheets lie one over the other against the light of a window, and the field between the lines is shaded."}</metadata>
+<!-- figure t4-04-lab-window-on-paper from figs/T4/t4-04-lab-window-on-paper.py, function way; fig:hab-lab-window -->
+<metadata id="m3-figure">{"name": "t4-04-lab-window-on-paper", "source": "figs/T4/t4-04-lab-window-on-paper.py", "function": "way", "labels": ["fig:hab-lab-window"], "sha256": "c316dc45f9b429de79982bd79522bd97a5b6f27d10f0e0b8f649fc162714280a", "kind": "drawing", "alt": "Three sheets of paper. The first has rising curved lines of equal ammonia for 15, 20 and 30 percent, the second has upright lines of equal speed. In the third picture the two sheets lie one over the other against the light of a window, and the field between the lines is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

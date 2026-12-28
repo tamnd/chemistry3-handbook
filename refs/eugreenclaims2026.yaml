@@ -1,0 +1,11 @@
+key: eugreenclaims2026
+type: "web"
+title: "Green claims"
+publisher: "European Commission"
+year: 2026
+url: "https://environment.ec.europa.eu/topics/circular-economy/green-claims_en"
+accessed: 2026-12-28
+open: true
+note: "The page gives 53 percent and 40 percent for claims in the European Union. It names no year for the counting, and we did not open the study itself."
+uses:
+  T3/12: "How many claims were vague or had no evidence."

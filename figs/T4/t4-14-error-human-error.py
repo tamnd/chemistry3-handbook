@@ -18,7 +18,7 @@ def views(c):
     peg(c, 1.2, 2.6, 1.3, GREY)
     c.path([(1.9, 3.3), (3.4, 3.3)], color="ink", width=1.6, arrow="->")
     bang(4.2, 3.3)
-    words(c, 2.6, 1.2, ["\"He made a mistake.\"", "The story ends here."])
+    words(c, 2.6, 1.2, ["“He made a mistake.”", "The story ends here."])
     end = (12.6, 3.3)
     bang(*end)
     for i, t in enumerate(("the alarm was off", "nobody had been trained", "the part was old", "no plan for the town")):

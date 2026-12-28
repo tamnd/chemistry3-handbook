@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t4-08-summary-what-stays from figs/T4/t4-08-summary-what-stays.py, function f; fig:ore-summary -->
-<metadata id="m3-figure">{"name": "t4-08-summary-what-stays", "source": "figs/T4/t4-08-summary-what-stays.py", "function": "f", "labels": ["fig:ore-summary"], "sha256": "a37befab331e745791997d43d29fda45d5dcefca517c4c4dac4900749d7bf33f", "kind": "drawing", "alt": "Four columns, each with a product above and a heap below. Phosphorus fertilizer: a heap of gypsum. Potash: a heap of table salt. White by the sulfate way: iron salt and thin acid. White by the chloride way: a small heap of iron chloride."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-summary-what-stays", "source": "figs/T4/t4-08-summary-what-stays.py", "function": "f", "labels": ["fig:ore-summary"], "sha256": "e08df5abc2d40b6f342fdc6e9db88a1a06dae51af0e0471533030cd6db910804", "kind": "drawing", "alt": "Four columns, each with a product above and a heap below. Phosphorus fertilizer: a heap of gypsum. Potash: a heap of table salt. White by the sulfate way: iron salt and thin acid. White by the chloride way: a small heap of iron chloride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

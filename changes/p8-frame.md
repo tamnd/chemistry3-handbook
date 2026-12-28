@@ -1,0 +1,2 @@
+- Added: the frame of Volume P8, Surface and Colloid Chemistry, with twelve chapters, 70 concepts, the signs and the quantities.
+- Added: Vietnamese terms for the concepts and the quantities of P8. They are choices of this project.

@@ -25,7 +25,7 @@ Two promoters won by 1911, alumina and potassium (@fig:hab-trials). They are sti
 What does the iron do? It breaks the molecules in pieces, and it holds the pieces until the right ones meet.
 
 ::: figure fig:hab-steps {fig=t4-04-steps-on-iron width=1}
-Six pictures of one place on the iron. The second step decides about the speed of all the others.
+Six pictures of one place on the iron. The second step decides about the speed of all the others. More hydrogen lands all the time, and we did not draw it.
 :::
 
 Follow @fig:hab-steps. (1) Nitrogen and hydrogen land on the iron. (2) The nitrogen molecule comes apart, and each atom sits by itself on the metal. (3) The hydrogen comes apart too. (4) A hydrogen atom walks over to a nitrogen atom and binds. (5) A second and a third one come. (6) The ammonia flies off, and the place is free again.
@@ -48,7 +48,7 @@ Two helpers and two poisons, and what each of them does on the iron.
 
 ## What puts it to sleep {#sec:hab-poisons}
 
-A *poison* of a catalyst has nothing to do with poison for people. It is a substance that sits on the good places and does not leave (@fig:hab-helpers-poisons).
+A *poison* of a catalyst is not the same as a poison for people. It is a substance that sits on the good places and does not leave (@fig:hab-helpers-poisons). Some substances are both. Carbon monoxide (@sec:rfm-tool) and hydrogen sulfide (@sec:rfm-line) stop the iron, and they kill people too.
 
 Sulfur is the bad one. It holds on to iron for good, and one atom blocks a place for ever. Oxygen is milder. It comes from water, from carbon monoxide and from carbon dioxide, and when the gas is clean again, hydrogen carries it off. Encyclopedias call the first kind *permanent* and the second kind *temporary* [@wikipediahaberprocess2026].
 

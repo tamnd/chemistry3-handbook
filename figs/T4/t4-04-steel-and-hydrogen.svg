@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t4-04-steel-and-hydrogen from figs/T4/t4-04-steel-and-hydrogen.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-steel-and-hydrogen", "source": "figs/T4/t4-04-steel-and-hydrogen.py", "function": "way", "labels": [], "sha256": "258182ea0540be172ef619bb43547365caa23da28e68e26f8e1c02bc72f5d42d", "kind": "drawing", "alt": "Two pieces of a wall in section. Left, one wall of steel with carbon: hydrogen goes in from the hot side, the carbon is gone near the gas, methane forms and a crack opens. Right, the double wall: a thin lining of soft steel without carbon faces the gas, hydrogen that comes through it leaves by small holes in the thick outer wall, whose carbon stays."}</metadata>
+<!-- figure t4-04-steel-and-hydrogen from figs/T4/t4-04-steel-and-hydrogen.py, function way; fig:hab-steel -->
+<metadata id="m3-figure">{"name": "t4-04-steel-and-hydrogen", "source": "figs/T4/t4-04-steel-and-hydrogen.py", "function": "way", "labels": ["fig:hab-steel"], "sha256": "87ce1fd7f5e35af646eea14599c33f808f8b42131a6b182ac536aad92c162bfd", "kind": "drawing", "alt": "Two pieces of a wall in section. Left, one wall of steel with carbon: hydrogen goes in from the hot side, the carbon is gone near the gas, methane forms and a crack opens. Right, the double wall: a thin lining of soft steel without carbon faces the gas, hydrogen that comes through it leaves by small holes in the thick outer wall, whose carbon stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

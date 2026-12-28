@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure t4-06-check-which-step from figs/T4/t4-06-check-which-step.py, function way; fig:cnt-check-which-step -->
-<metadata id="m3-figure">{"name": "t4-06-check-which-step", "source": "figs/T4/t4-06-check-which-step.py", "function": "way", "labels": ["fig:cnt-check-which-step"], "sha256": "755f22b1588ac566ab571908001184a4e4bff1626a9e4cb01ee8cca161924c36", "kind": "graph", "alt": "Three pots of the same size, filled to different heights with heat. Pot A holds 1.35 gigajoules, pot B 3.0 and pot C 1.0 for one tonne of acid."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-check-which-step", "source": "figs/T4/t4-06-check-which-step.py", "function": "way", "labels": ["fig:cnt-check-which-step"], "sha256": "6a9dc55ccbfc2813408a333a58dcde99475e39b8f3eab51766b8470ac3be0bc9", "kind": "graph", "alt": "Three pots of the same size, filled to different heights with heat. Pot A holds 1.35 gigajoules, pot B 3.0 and pot C 1.0 for one tonne of acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

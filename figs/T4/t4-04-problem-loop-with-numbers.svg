@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t4-04-problem-loop-with-numbers from figs/T4/t4-04-problem-loop-with-numbers.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-problem-loop-with-numbers", "source": "figs/T4/t4-04-problem-loop-with-numbers.py", "function": "way", "labels": [], "sha256": "9e6ea8c785606ee1d59244d2f371bf8174e5f3d3185579ed105a977fe0040f0c", "kind": "drawing", "alt": "A loop. Fresh gas, 100 moles in a second, joins stream d. The sum, a, enters the converter, where 20 percent of the gas reacts. In the separator ammonia leaves as stream b. The gas that did not react goes up. 3 percent of it leaves as the purge c, and the rest is stream d, which goes back."}</metadata>
+<!-- figure t4-04-problem-loop-with-numbers from figs/T4/t4-04-problem-loop-with-numbers.py, function way; fig:hab-problem-loop -->
+<metadata id="m3-figure">{"name": "t4-04-problem-loop-with-numbers", "source": "figs/T4/t4-04-problem-loop-with-numbers.py", "function": "way", "labels": ["fig:hab-problem-loop"], "sha256": "77de595e59a690831a9ce75c00783406dd5d279131a95b278c12f0380035e1cd", "kind": "drawing", "alt": "A loop. Fresh gas, 100 moles in a second, joins stream d. The sum, a, enters the converter, where 20 percent of the gas reacts. In the separator ammonia leaves as stream b. The gas that did not react goes up. 3 percent of it leaves as the purge c, and the rest is stream d, which goes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

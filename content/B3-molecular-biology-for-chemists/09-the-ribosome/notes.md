@@ -26,7 +26,7 @@ No person has done @lab:rbs-two-chances or @lab:rbs-near-misses yet. The expecte
 
 ## Where it goes
 
-Chapter 10 asks which messages are made at all, and when. In Chapter 11 the ribosome of a bacterium reads a gene from another living thing, and for this the message needs the right piece in front of its first word. What the new chain does when it leaves the machine is the matter of Volume B9, and the medicines that sit in a ribosome belong to Volume B10. The time before the first ribosome comes in *The Origins of Life* (X1).
+Chapter 10 asks which messages are made at all, and when. In Chapter 11 the ribosome of a bacterium reads a gene from another living thing, and for this the message needs the right piece in front of its first word. What the new chain does when it leaves the machine is the matter of Volume B9, and the medicines that sit in a ribosome belong to Volume B25. The time before the first ribosome comes in *The Origins of Life* (X1).
 
 ## Other books
 

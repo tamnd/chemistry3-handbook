@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure t4-10-why-it-was-closed from figs/T4/t4-10-why-it-was-closed.py, function views; fig:ole-why-it-was-closed -->
-<metadata id="m3-figure">{"name": "t4-10-why-it-was-closed", "source": "figs/T4/t4-10-why-it-was-closed.py", "function": "views", "labels": ["fig:ole-why-it-was-closed"], "sha256": "cff3bb31fdcb761b4ca90ce5404c34ef14fb2f9390e7755b6cf1a81d42dbe02b", "kind": "graph", "alt": "A table of dots with the columns price, atoms and danger. Ethylene oxide over chlorine: atoms full, price and danger open. Ethanal from acetylene: price and danger full. Butanal with cobalt: atoms full, price open. Vinyl acetate from acetylene: price full, danger open. Vinyl chloride from acetylene: price and danger full."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-why-it-was-closed", "source": "figs/T4/t4-10-why-it-was-closed.py", "function": "views", "labels": ["fig:ole-why-it-was-closed"], "sha256": "eb728a4441b47fa3942a79182df9215f8b69e06b63c0d6ce8e91edb246b21c1e", "kind": "graph", "alt": "A table of dots with the columns price, atoms and danger. Ethylene oxide over chlorine: atoms full, price and danger open. Ethanal from acetylene: price and danger full. Butanal with cobalt: atoms full, price open. Vinyl acetate from acetylene: price full, danger open. Vinyl chloride from acetylene: price and danger full."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

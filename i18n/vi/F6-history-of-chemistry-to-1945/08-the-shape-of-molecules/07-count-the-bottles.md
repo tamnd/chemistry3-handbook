@@ -44,7 +44,7 @@ Bạn cần khoảng 50 phút, ba tờ giấy dày khổ A4, một cái kéo đ�
 :::
 
 ::: figure fig:smo-lab-net {fig=f6-08-lab-paper-tetrahedra width=1}
-Hình trải phẳng, lúc đang gấp và hình tứ diện đã xong. Ba đỉnh nhọn cùng một màu, vì chúng trở thành một đỉnh.
+Hình trải phẳng, lúc đang gấp và hình tứ diện đã xong. Ba đỉnh nhọn cùng một màu, vì chúng trở thành một đỉnh. R là đỏ, B là xanh lam, G là xanh lục, Y là vàng (chữ đầu của từ tiếng Anh).
 :::
 
 ## So sánh {#sec:smo-count-compare}

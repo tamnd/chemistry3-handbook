@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure t4-07-wall-with-charges from figs/T4/t4-07-wall-with-charges.py, function f; fig:brn-charges -->
-<metadata id="m3-figure">{"name": "t4-07-wall-with-charges", "source": "figs/T4/t4-07-wall-with-charges.py", "function": "f", "labels": ["fig:brn-charges"], "sha256": "35cac10f24b1e8579bf3442da6849ffeeb6117f6023fc1e63af51c867edcd67b", "kind": "particles", "alt": "A piece of the membrane. Two chains run along the top and the bottom, side chains hang from them and each ends in a minus sign. Between them sodium ions step from one minus to the next, from left to right. A chloride ion stands at the door on the left and turns back."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-wall-with-charges", "source": "figs/T4/t4-07-wall-with-charges.py", "function": "f", "labels": ["fig:brn-charges"], "sha256": "3be78d1954505cacaeaf4b980937bb74fc2023f0c5c4c1aaa83ebc41e5e60f4d", "kind": "particles", "alt": "A piece of the membrane. Two chains run along the top and the bottom, side chains hang from them and each ends in a minus sign. Between them sodium ions step from one minus to the next, from left to right. A chloride ion stands at the door on the left and turns back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,1 @@
+- Added: Chapter 7 of E2, "Natural Water", in Vietnamese ("Nước trong thiên nhiên"), with its figures.

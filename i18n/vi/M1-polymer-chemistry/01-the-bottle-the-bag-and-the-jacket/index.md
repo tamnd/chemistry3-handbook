@@ -24,7 +24,7 @@ Một cái túi nhìn theo ba cách: chính cái túi, một đoạn của một
 
 ## Mục tiêu
 
-Sau chương này bạn có thể:
+Sau chương này, bạn có thể:
 
 - dùng hai cái bát để kẹp khối lượng riêng của một mẩu nhựa vào giữa hai giới hạn;
 - tìm phần lặp lại trong một mạch dài, và đặt nó vào giữa hai dấu ngoặc;
@@ -40,7 +40,7 @@ Sau chương này bạn có thể:
 3. Một acid (axit) và một alcohol (ancol, rượu) nối với nhau, và nước tách ra. Nhóm mới tên là gì? Xem @sec:grp-ester-name.
 4. Trong 0,10 mol có bao nhiêu phân tử?
 
-Đáp án là: (1) Hai. (2) 0,90 g/cm³, và nó nổi. (3) Một ester (este). (4) $6{,}0 \times 10^{22}$.
+Các câu trả lời là: (1) Hai. (2) 0,90 g/cm³, và nó nổi. (3) Một ester (este). (4) $6{,}0 \times 10^{22}$.
 
 ## Dự đoán
 

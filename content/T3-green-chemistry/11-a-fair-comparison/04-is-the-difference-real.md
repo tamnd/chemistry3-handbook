@@ -48,7 +48,7 @@ How does a real report do this? In 2011 a laboratory of a university in the Unit
 
 The authors let the computer draw the inputs 20,000 times: the current, the pairs of hands in the life of each machine, the time for drying. The middle of the draws was 3.2 g for the first dryer and 5.7 g for the second, and both hills were wide. (The middles lie below 4.6 and 8.1, because many draws had a cleaner grid or a shorter time.) In a picture they overlap by a large part. How often did the second dryer come out below the first?
 
-- *With nothing in common* it would be in 21 of 100 pairs. This is our own sum, from the two hills.
+- *With nothing in common* it would be in 21 of 100 pairs. This is our own sum, from two smooth hills with the same middles and the same spreads. The true hills are not so smooth. When we draw the inputs of the report again, each dryer on a grid of its own, we get 26.
 - *In the report*, in 1.3 of 100 pairs. In each draw both dryers stood in the same washroom, on the same grid. Their drying times were tied together too: when one took long, the other one took long.
 - *With free drying times*, in 4.5 of 100 pairs. The authors tried this as well.
 - *With people who go when they have had enough*, in 37 of 100 pairs. Here the time comes from the person and not from the dryer, and the two times are not tied.

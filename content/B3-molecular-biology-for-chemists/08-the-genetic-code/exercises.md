@@ -152,11 +152,11 @@ On another planet the proteins have 30 amino acids, and the messages have 6 lett
 :::
 
 ::: exercise exr:cdn-better-than-most {level=3 kind=context}
-Somebody tells you: "I made a million tables by chance, and only 3210 are as good as ours. So the genetic code was made by selection."
+Somebody tells you: "I made a million tables by chance, and only 3011 are as good as ours. So the genetic code was made by selection."
 
 1. What exactly did he compute? Name three choices that he had to make.
-2. The number 3210 scatters by about its square root. Is that the largest doubt?
-3. With the square of the change in place of the change itself the number is 7966. What does this tell you?
+2. The number 3011 scatters by about its square root. Is that the largest doubt?
+3. With the square of the change in place of the change itself the number is 7739. What does this tell you?
 4. Name another way in which neighbours in the table could have become similar.
 5. Think of an observation that would speak for one of the two stories and against the other. You need not know whether it was made.
 :::

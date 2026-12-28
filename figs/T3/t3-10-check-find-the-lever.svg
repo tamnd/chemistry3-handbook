@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure t3-10-check-find-the-lever from figs/T3/t3-10-check-find-the-lever.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-check-find-the-lever", "source": "figs/T3/t3-10-check-find-the-lever.py", "function": "fig", "labels": [], "sha256": "24e852e9adf2d68864f29dd428ce423f16c17284bc93f1832dc79c54f2244c54", "kind": "graph", "alt": "Four bars in kilograms of carbon dioxide equivalent. P 6.0, known to 5 percent. Q 2.0, known to 60 percent. R 1.5, known to 10 percent. S 0.5, known to 50 percent."}</metadata>
+<!-- figure t3-10-check-find-the-lever from figs/T3/t3-10-check-find-the-lever.py, function fig; fig:lca-check-lever -->
+<metadata id="m3-figure">{"name": "t3-10-check-find-the-lever", "source": "figs/T3/t3-10-check-find-the-lever.py", "function": "fig", "labels": ["fig:lca-check-lever"], "sha256": "24e852e9adf2d68864f29dd428ce423f16c17284bc93f1832dc79c54f2244c54", "kind": "graph", "alt": "Four bars in kilograms of carbon dioxide equivalent. P 6.0, known to 5 percent. Q 2.0, known to 60 percent. R 1.5, known to 10 percent. S 0.5, known to 50 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

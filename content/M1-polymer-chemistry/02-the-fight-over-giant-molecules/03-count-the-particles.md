@@ -88,9 +88,9 @@ The ends are counted by a chemical reaction. It finds each *molecule*, whether i
 ::: example ex:gnt-two-methods (How many molecules in a particle?)
 For the longest sample of the table the pressure gives 15,800 g/mol and the ends give 15,100 g/mol. How many molecules are in one particle?
 
-$$ \frac{\qty{15800}{g/mol}}{\qty{15100}{g/mol}} = 1.05 $$
+$$ \frac{\qty{15800}{g/mol}}{\qty{15100}{g/mol}} = \qty{1.05}{} $$
 
-One. The two numbers are 4 percent apart. For the five samples the ratios are 0.97, 1.00, 0.91, 1.06 and 1.05. The mean is 1.00.
+One. The two numbers are less than 5 percent apart. For the five samples the ratios are 0.97, 1.00, 0.91, 1.06 and 1.05. The mean is 1.00.
 
 *Check:* a clump of two molecules would give 2. No ratio comes near it.
 :::

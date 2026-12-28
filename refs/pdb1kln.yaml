@@ -8,4 +8,5 @@ accessed: 2026-12-27
 open: true
 note: "The structure file of L. S. Beese, V. Derbyshire and T. A. Steitz, 1993. We computed one distance. Data files of the archive are free of copyright, CC0 1.0."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/04: "The distance from the place that adds to the place that cuts."

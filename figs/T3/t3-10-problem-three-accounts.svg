@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
-<!-- figure t3-10-problem-three-accounts from figs/T3/t3-10-problem-three-accounts.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-problem-three-accounts", "source": "figs/T3/t3-10-problem-three-accounts.py", "function": "fig", "labels": [], "sha256": "e671a657a78c42c63f95c200e5ce0c0b239db64414f0623f89ec0eb35434b148", "kind": "graph", "alt": "A chain of six boxes for a jar of jam with kilograms of carbon dioxide equivalent: fruit 0.4, cooking 0.3, glass 0.5, shop 0.2, fridge 0.6, end 0.1. Under it three bars from three firms: A 1.2, B 2.1, C 0.8."}</metadata>
+<!-- figure t3-10-problem-three-accounts from figs/T3/t3-10-problem-three-accounts.py, function fig; fig:lca-three-accounts -->
+<metadata id="m3-figure">{"name": "t3-10-problem-three-accounts", "source": "figs/T3/t3-10-problem-three-accounts.py", "function": "fig", "labels": ["fig:lca-three-accounts"], "sha256": "e671a657a78c42c63f95c200e5ce0c0b239db64414f0623f89ec0eb35434b148", "kind": "graph", "alt": "A chain of six boxes for a jar of jam with kilograms of carbon dioxide equivalent: fruit 0.4, cooking 0.3, glass 0.5, shop 0.2, fridge 0.6, end 0.1. Under it three bars from three firms: A 1.2, B 2.1, C 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

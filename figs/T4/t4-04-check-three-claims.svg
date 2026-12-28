@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
-<!-- figure t4-04-check-three-claims from figs/T4/t4-04-check-three-claims.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-check-three-claims", "source": "figs/T4/t4-04-check-three-claims.py", "function": "way", "labels": [], "sha256": "41cea2c3945825aca9b3d5394df7501e50c2be7c0c6779e887ea49e78389a307", "kind": "drawing", "alt": "Three cards with invented advertisements. A: at 450 degrees and 200 bar it is twice as fast as yours. B: at 450 degrees and 200 bar it ends at 40 percent of ammonia, not at 23. C: it is as fast at 400 degrees as yours at 450, so you end with more ammonia."}</metadata>
+<!-- figure t4-04-check-three-claims from figs/T4/t4-04-check-three-claims.py, function way; fig:hab-check-claims -->
+<metadata id="m3-figure">{"name": "t4-04-check-three-claims", "source": "figs/T4/t4-04-check-three-claims.py", "function": "way", "labels": ["fig:hab-check-claims"], "sha256": "e919792df809e98e6726e2af0600244080a4ab37d0ff14d1fc2295d3b592ce7d", "kind": "drawing", "alt": "Three cards with invented advertisements. A: at 450 degrees and 200 bar it is twice as fast as yours. B: at 450 degrees and 200 bar it ends at 40 percent of ammonia, not at 23. C: it is as fast at 400 degrees as yours at 450, so you end with more ammonia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

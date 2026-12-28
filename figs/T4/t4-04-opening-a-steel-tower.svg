@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
-<!-- figure t4-04-opening-a-steel-tower from figs/T4/t4-04-opening-a-steel-tower.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-opening-a-steel-tower", "source": "figs/T4/t4-04-opening-a-steel-tower.py", "function": "way", "labels": [], "sha256": "fced60c11087f2ed24338fd5e63049f04553c16840f519eaa655caeb699fd57c", "kind": "photograph", "alt": "An old photograph of a works hall. A steel column, many times as tall as a man and as thick as a thick tree, hangs upright from a crane. Its lid has a ring of heavy bolts. A small man stands on the floor beside its foot. To the right of the photograph a nitrogen molecule and three hydrogen molecules become two molecules of ammonia, with the words: cold is better, hot is faster."}</metadata>
+<!-- figure t4-04-opening-a-steel-tower from figs/T4/t4-04-opening-a-steel-tower.py, function way; fig:hab-opening -->
+<metadata id="m3-figure">{"name": "t4-04-opening-a-steel-tower", "source": "figs/T4/t4-04-opening-a-steel-tower.py", "function": "way", "labels": ["fig:hab-opening"], "sha256": "dc9f6ee71506c7a8acdfd027c48c416b0e5ac6d495f6442bc720b15fb58a28c8", "kind": "photograph", "alt": "An old photograph of a works hall. A steel column, many times as tall as a man and as thick as a thick tree, hangs upright from a crane. Its lid has a ring of heavy bolts. A small man stands on the floor beside its foot. To the right of the photograph a nitrogen molecule and three hydrogen molecules become two molecules of ammonia, with the words: cold is better, hot is faster."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure t3-10-per-day-of-wearing from figs/T3/t3-10-per-day-of-wearing.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-per-day-of-wearing", "source": "figs/T3/t3-10-per-day-of-wearing.py", "function": "fig", "labels": [], "sha256": "1c09394a4265a5d1552674715c3d22b6b4749e47abe922b348b7e4df8fffc910", "kind": "graph", "alt": "Two curves that fall steeply and then flatten, against the number of days of wearing from 9 to 100. With the dryer: 0.35 kilograms for each day after 10 days, 0.077 after 50, 0.043 after 100. With a line in place of the dryer the curve lies a little lower."}</metadata>
+<!-- figure t3-10-per-day-of-wearing from figs/T3/t3-10-per-day-of-wearing.py, function fig; fig:lca-per-day -->
+<metadata id="m3-figure">{"name": "t3-10-per-day-of-wearing", "source": "figs/T3/t3-10-per-day-of-wearing.py", "function": "fig", "labels": ["fig:lca-per-day"], "sha256": "1c09394a4265a5d1552674715c3d22b6b4749e47abe922b348b7e4df8fffc910", "kind": "graph", "alt": "Two curves that fall steeply and then flatten, against the number of days of wearing from 9 to 100. With the dryer: 0.35 kilograms for each day after 10 days, 0.077 after 50, 0.043 after 100. With a line in place of the dryer the curve lies a little lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

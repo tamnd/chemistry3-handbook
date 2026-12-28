@@ -9,4 +9,5 @@ accessed: 2026-12-27
 open: true
 note: "The entry was read, and lengths were computed from the file. CC0."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/07: "The places of an intron with its branch."

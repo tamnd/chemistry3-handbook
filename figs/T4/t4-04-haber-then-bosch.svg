@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure t4-04-haber-then-bosch from figs/T4/t4-04-haber-then-bosch.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-haber-then-bosch", "source": "figs/T4/t4-04-haber-then-bosch.py", "function": "way", "labels": [], "sha256": "fd0ce1d8250fbc2982bed4d7184e3246c961e400e7c5acfd2b369ff4b12103ae", "kind": "drawing", "alt": "A line of time with four marks. 1909: a table in Karlsruhe, 8 percent of ammonia, a few drops. 1913: a works at Oppau, built for 30 tonnes a day. 1920: Haber speaks in Stockholm with the prize of 1918. 1932: Bosch speaks in Stockholm with the prize of 1931."}</metadata>
+<!-- figure t4-04-haber-then-bosch from figs/T4/t4-04-haber-then-bosch.py, function way; fig:hab-haber-then-bosch -->
+<metadata id="m3-figure">{"name": "t4-04-haber-then-bosch", "source": "figs/T4/t4-04-haber-then-bosch.py", "function": "way", "labels": ["fig:hab-haber-then-bosch"], "sha256": "9c5345975a9baeea6e7b85a7f7060b0f3857ef37047e33dbad5a407d464c9db0", "kind": "drawing", "alt": "A line of time with four marks. 1909: a table in Karlsruhe, 8 percent of ammonia, a few drops. 1913: a works at Oppau, built for 30 tonnes a day. 1920: Haber speaks in Stockholm with the prize of 1918. 1932: Bosch speaks in Stockholm with the prize of 1931."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

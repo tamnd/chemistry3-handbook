@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("b3-08-error-key-and-lock", size=(FULL, 2.35), aspect="auto", kind="drawing",
-        alt="Left, crossed out: a message with the word UUU in a hollow, and phenylalanine sits in the hollow like a key in a lock. Right: a transfer RNA holds the word with the three letters AAA, and phenylalanine hangs at the other end, far away from the message.")
+        alt="Left, crossed out: a message with the word UUU in a hollow, and phenylalanine sits in the hollow like a key in a lock. Right: a transfer RNA holds the word with the three letters AAG, and phenylalanine hangs at the other end, far away from the message.")
 def key_and_lock(c):
     page(c, FULL, 2.35)
     word_strip(c, 0.5, 1.5, "GCAUUUGGC", w=0.5, h=0.55, frames=False)
@@ -17,7 +17,7 @@ def key_and_lock(c):
     words(c, 0.5, 4.6, "a key in its lock", "right")
     c.segment((6.3, 0.4), (6.3, 5.6), color="#D5D9DE", width=0.8)
     word_strip(c, 7.0, 1.1, "GCAUUUGGC", w=0.5, h=0.55, frames=False)
-    out = carrier(c, 9.25, 1.86, "AAA", "F", s=1.05)
+    out = carrier(c, 9.25, 1.86, "AAG", "F", s=1.05)
     lines(c, 7.0, 4.6, ("a carrier with", "two ends"), "right")
     words(c, out[0] + 0.45, out[1], "7 nm away", "right", "mutedtext")
     hook(c, 13.0, 5.2, 0.24)

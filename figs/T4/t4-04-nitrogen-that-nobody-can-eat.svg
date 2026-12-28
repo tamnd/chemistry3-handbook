@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t4-04-nitrogen-that-nobody-can-eat from figs/T4/t4-04-nitrogen-that-nobody-can-eat.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-nitrogen-that-nobody-can-eat", "source": "figs/T4/t4-04-nitrogen-that-nobody-can-eat.py", "function": "way", "labels": [], "sha256": "dbe5adda74e16277d965ef3f0e0e618c82d60ea08ac9b9ac6a0dffd284b41a09", "kind": "particles", "alt": "Left, a box of air with 39 nitrogen molecules, 10 oxygen molecules and one argon atom. Right, the three bonds between the two atoms of nitrogen beside the three single bonds of ammonia. A root can take up the nitrogen of ammonia and of its salts, and not that of the air."}</metadata>
+<!-- figure t4-04-nitrogen-that-nobody-can-eat from figs/T4/t4-04-nitrogen-that-nobody-can-eat.py, function way; fig:hab-nobody-can-eat -->
+<metadata id="m3-figure">{"name": "t4-04-nitrogen-that-nobody-can-eat", "source": "figs/T4/t4-04-nitrogen-that-nobody-can-eat.py", "function": "way", "labels": ["fig:hab-nobody-can-eat"], "sha256": "d6d52d5b3293780477f7c0f6ccc3def1b0a2cf5358aff7e9d23bcb4f8acc993e", "kind": "particles", "alt": "Left, a box of air with 39 nitrogen molecules, 10 oxygen molecules and one argon atom. Right, the three bonds between the two atoms of nitrogen beside the three single bonds of ammonia. A root can take up the nitrogen of ammonia and of its salts, and not that of the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

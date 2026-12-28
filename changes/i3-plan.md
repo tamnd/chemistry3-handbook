@@ -1,0 +1,3 @@
+- Added: The detailed plan of I3, "Organometallic Chemistry": 14 chapters with their sections, worked numbers, figures, labs, data sets and sources. Eleven chapters can start at once. The labs use paper, clay, beads and data, and no chemical.
+- Changed: The entry of I3 in the roadmap has no laboratory with a teacher, no tablet and no medicine any more, and it links the plan.
+- Fixed: M1 Chapter 12 points to Chapter 13 of I3 for the exchange of double bonds, and the plan of E3 no longer names a source whose DOI was wrong.

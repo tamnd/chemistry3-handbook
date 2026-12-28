@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t4-12-methanol-at-equilibrium from figs/T4/t4-12-methanol-at-equilibrium.py, function way; fig:mtl-methanol-at-equilibrium -->
-<metadata id="m3-figure">{"name": "t4-12-methanol-at-equilibrium", "source": "figs/T4/t4-12-methanol-at-equilibrium.py", "function": "way", "labels": ["fig:mtl-methanol-at-equilibrium"], "sha256": "2dbfe4d5df41f106751171c907990fdb4c0b39a0726ad931eed1c59cea9bc4ee", "kind": "graph", "alt": "A graph of the share of carbon in methanol at equilibrium in percent against the temperature from 150 to 350 degrees Celsius. Four falling curves for 10, 50, 100 and 300 bar, each one above the one before. At 250 degrees they stand at 7, 52, 71 and 87 percent. At 150 degrees the curve for 10 bar stands at 78 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-methanol-at-equilibrium", "source": "figs/T4/t4-12-methanol-at-equilibrium.py", "function": "way", "labels": ["fig:mtl-methanol-at-equilibrium"], "sha256": "287bf6a483be11c070596b3baa6b66c5172298f0c3d825da4507457a4e1634dc", "kind": "graph", "alt": "A graph of the share of carbon in methanol at equilibrium in percent against the temperature from 150 to 350 degrees Celsius. Four falling curves for 10, 50, 100 and 300 bar, each one above the one before. At 250 degrees they stand at 7, 52, 71 and 87 percent. At 150 degrees the curve for 10 bar stands at 78 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t4-10-water-keeps-the-metal from figs/T4/t4-10-water-keeps-the-metal.py, function views; fig:ole-water-keeps-the-metal -->
-<metadata id="m3-figure">{"name": "t4-10-water-keeps-the-metal", "source": "figs/T4/t4-10-water-keeps-the-metal.py", "function": "views", "labels": ["fig:ole-water-keeps-the-metal"], "sha256": "3f762522da17fb351f5cd6a90cd4ee39cc00fd99ab19f4287b76ce0f599d9744", "kind": "drawing", "alt": "A vessel with two layers. In the lower layer, water, float four metal atoms, each with three helpers that end in a charge. The upper layer is butanal. Propene, carbon monoxide and hydrogen come in from below, and butanal is drawn off from the upper layer."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-water-keeps-the-metal", "source": "figs/T4/t4-10-water-keeps-the-metal.py", "function": "views", "labels": ["fig:ole-water-keeps-the-metal"], "sha256": "a61a095c06e629fda8cb9852165329d69eb5df4a949a4d0a5a1d9c04ddd62e0c", "kind": "drawing", "alt": "A vessel with two layers. In the lower layer, water, float four metal atoms, each with three helpers that end in a charge. The upper layer is butanal. Propene, carbon monoxide and hydrogen come in from below, and butanal is drawn off from the upper layer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

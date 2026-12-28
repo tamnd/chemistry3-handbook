@@ -1,0 +1,12 @@
+key: betsi2026
+type: web
+title: "BETSI: BET surface identification"
+authors: ["Adsorption and Advanced Materials Laboratory, University of Cambridge"]
+publisher: "GitHub, repository nakulrampal/betsi-gui"
+year: 2026
+url: https://github.com/nakulrampal/betsi-gui/tree/e68e3def588ef46116ce32677cdf51401f261701
+accessed: 2026-12-28
+open: true
+note: "MIT licence. The 19 example isotherms are in data/P8/betsi-isotherms. The page of the repository and the part of the program with the rules were read; the program was not run."
+uses:
+  P8/06: "One of the isotherms that 61 laboratories got, and the rules as the program uses them."
