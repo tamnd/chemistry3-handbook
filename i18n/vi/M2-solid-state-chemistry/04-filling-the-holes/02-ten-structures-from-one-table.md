@@ -15,7 +15,7 @@ Hãy gọi các ion của chồng là X và các vị khách là M. Lấp mọi 
 Bạn không cần đến ô mạng. Công thức suy ra từ phần được lấp, vì các hốc được đếm theo từng quả bóng (@der:hol-two-and-one).
 
 ::: definition def:hol-structure-type (Kiểu cấu trúc) {lean="none: một định nghĩa, không có gì để chứng minh"}
-[[structure-type>|Kiểu cấu trúc]] là một hình mẫu các chỗ mà nhiều hợp chất cùng có. Từ hợp chất này sang hợp chất khác, các nguyên tử và các cạnh của ô mạng thay đổi, nhưng các chỗ, các hàng xóm và tính đối xứng thì như nhau. Mỗi **kiểu cấu trúc** mang tên một thành viên quen thuộc, ví dụ muối mỏ.
+[[structure-type|Kiểu cấu trúc]] là một hình mẫu các chỗ mà nhiều hợp chất cùng có. Từ hợp chất này sang hợp chất khác, các nguyên tử và các cạnh của ô mạng thay đổi, nhưng các chỗ, các hàng xóm và tính đối xứng thì như nhau. Mỗi **kiểu cấu trúc** mang tên một thành viên quen thuộc, ví dụ muối mỏ.
 :::
 
 Vậy "magnesium oxide (magie oxit) có kiểu muối mỏ" là một câu ngắn mà chứa rất nhiều điều. Trong magnesium oxide không có sodium và cũng không có chloride. Câu ấy nói về hình mẫu.

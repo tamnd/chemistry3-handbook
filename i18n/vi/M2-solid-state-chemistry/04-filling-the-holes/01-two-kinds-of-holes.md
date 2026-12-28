@@ -21,11 +21,11 @@ Hai lớp khít nhìn từ trên xuống, và hai căn phòng giữa chúng. Cá
 Hãy nối tâm của bốn quả bóng. Bạn được một khối có bốn mặt, là hình tứ diện. Hãy nối tâm của sáu quả. Bạn được một khối có tám mặt, là hình bát diện. Tên của các hốc lấy từ hai khối này.
 
 ::: definition def:hol-tetrahedral (Hốc tứ diện) {lean="none: một định nghĩa, không có gì để chứng minh"}
-[[tetrahedral-hole>|Hốc tứ diện]] của một sự xếp chặt là căn phòng giữa bốn quả bóng đều chạm vào nhau. Tâm của nó cách đều tâm của bốn quả, và bốn tâm ấy là các đỉnh của một *hình tứ diện*.
+[[tetrahedral-hole|Hốc tứ diện]] của một sự xếp chặt là căn phòng giữa bốn quả bóng đều chạm vào nhau. Tâm của nó cách đều tâm của bốn quả, và bốn tâm ấy là các đỉnh của một *hình tứ diện*.
 :::
 
 ::: definition def:hol-octahedral (Hốc bát diện) {lean="none: một định nghĩa, không có gì để chứng minh"}
-[[octahedral-hole>|Hốc bát diện]] của một sự xếp chặt là căn phòng giữa sáu quả bóng, ba quả của một lớp và ba quả của lớp tiếp theo. Tâm của nó cách đều tâm của sáu quả, và sáu tâm ấy là các đỉnh của một *hình bát diện*.
+[[octahedral-hole|Hốc bát diện]] của một sự xếp chặt là căn phòng giữa sáu quả bóng, ba quả của một lớp và ba quả của lớp tiếp theo. Tâm của nó cách đều tâm của sáu quả, và sáu tâm ấy là các đỉnh của một *hình bát diện*.
 :::
 
 Hãy cẩn thận với các tên gọi. **Hốc tứ diện** có bốn quả bóng làm vách, còn **hốc bát diện** chỉ có sáu, không phải tám. Số tám là số mặt. Vì hai tên ấy dài, chúng tôi cũng nói *hốc nhỏ* và *hốc lớn*. Trong mọi hình của chương này, hốc nhỏ có màu cam và hốc lớn có màu xanh lục.
