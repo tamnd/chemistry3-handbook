@@ -1,7 +1,7 @@
 ---
 title: Một chỗ ngồi nóng đến mức nào?
 source: content/P8-surface-and-colloid-chemistry/05-seats-for-molecules/04-how-hot-is-a-seat.md
-source_hash: c77165c8
+source_hash: 6d5b4280
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Con số $q_\mathrm{st}$ là **nhiệt hấp phụ đẳng lượng**, tức là
 *Kế hoạch.* Trước hết lấy hai trong ba điểm và tính tay. Rồi kẻ đường thẳng qua cả ba.
 
 *Lời giải.* Từ 298 đến 348 K:
-$$ q_\mathrm{st} = R\,\frac{\ln(p_2/p_1)}{1/T_1 - 1/T_2} = 8.314\times\frac{\ln(0.317/0.0505)}{1/298 - 1/348}\ \mathrm{J/mol} = 31.7\ \mathrm{kJ/mol}. $$
+$$ q_\mathrm{st} = R\,\frac{\ln(p_2/p_1)}{1/T_1 - 1/T_2} = \qty{8.314}{}\times\frac{\ln(\qty{0.317}{}/\qty{0.0505}{})}{1/298 - 1/348}\ \mathrm{J/mol} = \qty{31.7}{}\ \mathrm{kJ/mol}. $$
 Đường thẳng qua cả ba điểm cho 31,6 kJ/mol. Làm tương tự cho những lượng khác:
 
 | Lượng giữ được, mmol/g | 3 | 4 | 5 | 6 | 7 | 8 |

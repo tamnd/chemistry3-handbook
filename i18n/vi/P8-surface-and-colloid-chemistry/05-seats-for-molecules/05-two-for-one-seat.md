@@ -1,7 +1,7 @@
 ---
 title: Hai khách cho một chỗ ngồi
 source: content/P8-surface-and-colloid-chemistry/05-seats-for-molecules/05-two-for-one-seat.md
-source_hash: 7456ef97
+source_hash: 7476ac4a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bề mặt nhân tỉ số trong chất khí với một con số cố định, 
 *Câu hỏi.* Một hỗn hợp có 80 phần trăm A và 20 phần trăm B, áp suất của nó là 1 bar. $K_\mathrm{A} = 1$ và $K_\mathrm{B} = 5$ trên một bar. Ai ngồi trên các chỗ?
 
 *Lời giải.* $K_\mathrm{A}p_\mathrm{A} = 0{,}8$ và $K_\mathrm{B}p_\mathrm{B} = 5\times0{,}2 = 1{,}0$. Vậy $1 + 0{,}8 + 1{,}0 = 2{,}8$, và
-$$ \theta_\mathrm{A} = 0.8/2.8 = 0.29, \qquad \theta_\mathrm{B} = 1.0/2.8 = 0.36, \qquad \theta_0 = 0.36. $$
+$$ \theta_\mathrm{A} = \qty{0.8}{}/\qty{2.8}{} = \qty{0.29}{}, \qquad \theta_\mathrm{B} = \qty{1.0}{}/\qty{2.8}{} = \qty{0.36}{}, \qquad \theta_0 = \qty{0.36}{}. $$
 
 *Kiểm tra.* Ba phần cộng lại bằng 1. Tỉ số trên bề mặt là 1,25 và trong chất khí là 0,25, tức là gấp 5, đúng như @eq:sts-selectivity nói.
 

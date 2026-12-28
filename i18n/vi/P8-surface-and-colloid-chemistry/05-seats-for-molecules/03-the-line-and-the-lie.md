@@ -1,7 +1,7 @@
 ---
 title: Đường thẳng và lời nói dối
 source: content/P8-surface-and-colloid-chemistry/05-seats-for-molecules/03-the-line-and-the-lie.md
-source_hash: 70d9273f
+source_hash: 3cabdc1b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Vậy $p/n$ theo $p$ là một đường thẳng. Độ dốc của nó là $1/n
 *Kế hoạch.* Lấy mọi điểm trên 0,05 bar, vì chính tệp số liệu có một ghi chú về sai số ở áp suất thấp. Kẻ một đường thẳng qua $p/n$ theo $p$.
 
 *Lời giải.* Ở 298 K, độ dốc là 0,0585 g/mmol và tung độ gốc là 0,0216 bar g/mmol. Vậy
-$$ n_\mathrm{m} = \frac{1}{0.0585} = 17.1\ \mathrm{mmol/g}, \qquad K = \frac{0.0585}{0.0216} = 2.71\ \text{trên một bar}. $$
+$$ n_\mathrm{m} = \frac{1}{\qty{0.0585}{}} = \qty{17.1}{}\ \mathrm{mmol/g}, \qquad K = \frac{\qty{0.0585}{}}{\qty{0.0216}{}} = \qty{2.71}{}\ \text{trên một bar}. $$
 
 | Nhiệt độ, K | $n_\mathrm{m}$, mmol/g | $K$, trên một bar | $R^2$ |
 | ---: | ---: | ---: | ---: |
@@ -80,7 +80,7 @@ $R^2$ chỉ hỏi một câu: đường thẳng theo được bao nhiêu phần 
 
 *Một $R^2$ cao cho bạn biết rằng một thứ tăng cùng một thứ khác. Nó không cho biết định luật của bạn là lí do.* Vì vậy, lần nào cũng hãy nhìn phần dư. Việc ấy mất một phút, và là phép thử rẻ nhất có được.
 
-Định luật không phải là công cốc. Nó cho biết phải nghĩ sẽ thấy gì ở một chất rắn có những chỗ ngồi như nhau. Than khác với điều đó theo một cách rõ ràng: quá nhiều ở áp suất thấp, và không có điểm kết ở áp suất cao. Đó là dấu của giả thiết thứ hai. *Những chỗ ngồi này không giống nhau.* Chúng ta lần theo dấu vết ấy trong @sec:sts-strong-first.
+Định luật không vì thế mà vô ích. Nó cho biết ta sẽ phải thấy gì ở một chất rắn có những chỗ ngồi như nhau. Than khác với điều đó theo một cách rõ ràng: quá nhiều ở áp suất thấp, và không có điểm kết ở áp suất cao. Đó là dấu của giả thiết thứ hai. *Những chỗ ngồi này không giống nhau.* Chúng ta lần theo dấu vết ấy trong @sec:sts-strong-first.
 
 Ở 298 K, có một nghi can thứ hai cho đoạn cuối của đường cong. Từ nhiệt độ sôi và nhiệt hoá hơi của butane (@sec:sts-same-amount), chúng tôi tính ra áp suất hơi khoảng 2,4 bar ở nhiệt độ này. Vậy những điểm cuối nằm ngay dưới áp suất mà butane hoá lỏng, và các phân tử có thể bắt đầu ngồi lên nhau. Ở 348 K, áp suất hơi lớn hơn 8 bar, rất xa các điểm đo. Vậy mà ở đó phần dư vẫn cười. Cho nên nghi can thứ nhất ở lại, và ở 298 K, nghi can thứ hai có thể tiếp tay.
 

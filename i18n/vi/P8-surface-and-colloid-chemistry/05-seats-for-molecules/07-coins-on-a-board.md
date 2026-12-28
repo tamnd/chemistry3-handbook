@@ -65,7 +65,7 @@ Hãy vẽ số đồng xu theo số vòng. Rồi tính trung bình của các v�
 
 :::
 
-## Định luật nghĩ sẽ thấy gì {#sec:sts-lab-expects}
+## Định luật dự đoán gì {#sec:sts-lab-expects}
 
 Hãy chơi ván của bạn trước, rồi mới đọc phần này.
 

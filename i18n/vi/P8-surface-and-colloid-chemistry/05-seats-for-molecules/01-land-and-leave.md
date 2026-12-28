@@ -1,7 +1,7 @@
 ---
 title: Đáp xuống và rời đi
 source: content/P8-surface-and-colloid-chemistry/05-seats-for-molecules/01-land-and-leave.md
-source_hash: d92d186d
+source_hash: e1428b54
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $$ \text{số cú đập trên một diện tích trong một thời gian} = \fr
 *Kế hoạch.* Tính số cú đập trên một mét vuông, rồi nhân với diện tích của một chỗ ngồi.
 
 *Lời giải.* Một phân tử có khối lượng $m = 0{,}02801/(6{,}022\times10^{23}) = 4{,}65\times10^{-26}$ kg, và $kT = 4{,}12\times10^{-21}$ J. Vậy
-$$ \frac{10^{5}}{\sqrt{2\pi\times4.65\times10^{-26}\times4.12\times10^{-21}}} = 2.9\times10^{27}\ \text{cú đập trên một m}^2\text{ trong một giây}. $$
+$$ \frac{10^{5}}{\sqrt{2\pi\times\qty{4.65}{}\times10^{-26}\times\qty{4.12}{}\times10^{-21}}} = \qty{2.9}{}\times10^{27}\ \text{cú đập trên một m}^2\text{ trong một giây}. $$
 Một chỗ ngồi rộng $10^{-19}\ \mathrm{m^2}$, nên trong một giây nó bị đập $2{,}9\times10^{8}$ lần. Nghĩa là cứ 3,5 ns một lần.
 
 Ở $10^{-7}$ Pa, áp suất chỉ còn một phần $10^{12}$. Chỗ ngồi phải chờ $3{,}5\times10^{-9}\times10^{12} = 3500$ s, khoảng một giờ.

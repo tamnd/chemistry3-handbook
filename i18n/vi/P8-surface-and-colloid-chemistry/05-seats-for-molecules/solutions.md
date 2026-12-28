@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P8-surface-and-colloid-chemistry/05-seats-for-molecules/solutions.md
-source_hash: 6a9131bc
+source_hash: daa72594
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -150,7 +150,7 @@ Riêng sự giữ hay riêng nhiệt độ thì không quyết định. Tỉ s�
 *(a)* Bốn giờ là 14 400 s. Nếu trong thời gian ấy một trăm chỗ mới có một chỗ bị đập, thì một chỗ phải đợi cú đập của nó lâu gấp 100 lần, $1{,}44 \times 10^6$ s. Trong @ex:sts-hits, nó đợi 3,47 ns ở $10^5$ Pa. Thời gian đợi tỉ lệ với $1/p$, nên
 
 $$
-p = 10^5\ \mathrm{Pa} \times \frac{3.47 \times 10^{-9}}{1.44 \times 10^{6}} = 2.4 \times 10^{-10}\ \mathrm{Pa}.
+p = 10^5\ \mathrm{Pa} \times \frac{\qty{3.47}{} \times 10^{-9}}{\qty{1.44}{} \times 10^{6}} = \qty{2.4}{} \times 10^{-10}\ \mathrm{Pa}.
 $$
 
 *(b)* Gấp một trăm lần, $2{,}4 \times 10^{-8}$ Pa.
