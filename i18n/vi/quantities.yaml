@@ -624,7 +624,7 @@ what one round of the loop makes of a guess: kết quả của một vòng lặp
 
 number of ways: số cách
 number of molecules in level i: số phân tử ở mức i
-share of level i: tỉ phần của mức i
+share of level i: tỉ lệ của mức i
 energy of a level of one molecule: năng lượng của một mức của một phân tử
 number of states with one energy: số trạng thái có cùng năng lượng
 Boltzmann constant: hằng số Boltzmann
@@ -640,22 +640,22 @@ wave number of a vibration: số sóng của dao động
 energy of a pair of molecules: thế năng của một cặp phân tử
 number of molecules in one unit of volume: số phân tử trong một đơn vị thể tích
 standard deviation of a count: độ lệch chuẩn của một số đếm
-price of a pair of neighbours: năng lượng của một cặp lân cận
-mean mark of a grid: giá trị trung bình của các dấu trên lưới
+price of a pair of neighbours: cái giá của một cặp láng giềng
+mean mark of a grid: điểm trung bình của các ô trên lưới
 length of a link: chiều dài một mắt xích
 force on a chain: lực kéo chuỗi
 work on the sample: công thực hiện lên mẫu
 diameter of a hard ball: đường kính quả cầu cứng
 molar gas constant: hằng số khí
 lowest level for one mole: mức thấp nhất tính cho một mol
-share of level n: tỉ phần của mức n
+share of level n: tỉ lệ của mức n
 number of molecules in level n: số phân tử ở mức n
 speed of light: tốc độ ánh sáng
 standard deviation of the energy: độ lệch chuẩn của năng lượng
 sum over the states of one molecule for one unit of volume: tổng thống kê của một phân tử tính cho một đơn vị thể tích
 rate constant for one pair of molecules: hằng số tốc độ cho một cặp phân tử
-sum over the places of all atoms, for one atom: tổng trên các vị trí của mọi nguyên tử, tính cho một nguyên tử
-factor of a place less one: thừa số của một vị trí trừ đi một
+sum over the places of all atoms, for one atom: tổng theo các chỗ của mọi nguyên tử, tính cho một nguyên tử
+factor of a place less one: thừa số của một chỗ trừ một
 extra room of a pair: phần chỗ dôi ra của một cặp
 room that one ball closes to the centre of another: phần chỗ một quả cầu chặn tâm của quả cầu khác
 reach of a valley over the diameter: tầm với của thung lũng so với đường kính
@@ -665,8 +665,8 @@ volume of one mole: thể tích của một mol
 depth of the smooth pair curve: độ sâu của đường cong cặp trơn
 distance where the smooth pair curve is zero: khoảng cách mà đường cong cặp trơn bằng không
 distance of two centres: khoảng cách giữa hai tâm
-gap between a share and one half: độ lệch giữa một tỉ phần và một nửa
-traffic through one unit of area in one second: lưu lượng qua một đơn vị diện tích trong một giây
+gap between a share and one half: độ lệch của một tỉ lệ so với một nửa
+traffic through one unit of area in one second: dòng qua một đơn vị diện tích trong một giây
 # I2 Coordination Chemistry
 
 molar conductivity: độ dẫn điện mol
@@ -695,20 +695,20 @@ yield of one step: hiệu suất của một bước
 number of steps: số bước
 length of a bond: độ dài liên kết
 charge at one end of a dipole: điện tích ở một đầu lưỡng cực
-sum over the states of one molecule in the room of its gas at one bar, for one mole: tổng trên các trạng thái của một phân tử trong thể tích khí ở một bar, tính cho một mol
+sum over the states of one molecule in the room of its gas at one bar, for one mole: tổng theo các trạng thái của một phân tử trong thể tích khí ở một bar, tính cho một mol
 mean energy of one mole above its lowest level: năng lượng trung bình của một mol tính từ mức thấp nhất
-share of the molecules that have changed: tỉ phần phân tử đã biến đổi
+share of the molecules that have changed: phần phân tử đã biến đổi
 temperature of the one step of a crystal: nhiệt độ ứng với bậc duy nhất của tinh thể
 highest frequency of the count: tần số cao nhất trong phép đếm
-number of the tones up to a frequency: số dao động riêng tính đến một tần số
+number of the tones up to a frequency: số nốt tính đến một tần số
 mean speed of sound in a crystal: tốc độ âm trung bình trong tinh thể
 factor of the heat of the electrons: hệ số nhiệt dung của electron
 number of half waves along one edge: số nửa sóng dọc theo một cạnh
 heat capacity of one gram of the salt water: nhiệt dung của một gam nước muối
 heat capacity of one gram of the salt: nhiệt dung của một gam muối
-sum over the levels with even J: tổng trên các mức có J chẵn
-sum over the levels with odd J: tổng trên các mức có J lẻ
-share of the para molecules: tỉ phần phân tử para
+sum over the levels with even J: tổng theo các mức có J chẵn
+sum over the levels with odd J: tổng theo các mức có J lẻ
+share of the para molecules: phần phân tử para
 spin of a nucleus: spin của hạt nhân
 ways for each molecule of a crystal: số cách cho mỗi phân tử trong tinh thể
 
@@ -835,7 +835,7 @@ number of rings in a molecular graph: số vòng trong một đồ thị phân t
 pair distribution function: hàm phân bố cặp
 size of the change of a wave at an atom: độ lớn của sự đổi sóng tại một nguyên tử
 structure factor of a liquid: thừa số cấu trúc của chất lỏng
-number of neighbours up to the distance R: số phân tử lân cận trong khoảng cách R
+number of neighbours up to the distance R: số láng giềng cho đến khoảng cách R
 energy of all pairs of a liquid: năng lượng của mọi cặp trong chất lỏng
 potential of mean force: thế của lực trung bình
 
@@ -864,15 +864,15 @@ rate constant of the loss of all shapes together: hằng số tốc độ mất 
 
 # P6 Chapter 13
 
-price of a pair of neighbours in units of kT: giá của một cặp láng giềng tính theo kT
-temperature of the change of a grid: nhiệt độ chuyển của mạng
+price of a pair of neighbours in units of kT: cái giá của một cặp láng giềng tính theo kT
+temperature of the change of a grid: nhiệt độ của bước chuyển trên lưới
 factor of a full place: thừa số của một chỗ đầy
 bonus of a pair of full neighbours: phần thưởng của một cặp láng giềng đầy
 factor for the start of a wound piece: thừa số cho chỗ bắt đầu một đoạn xoắn
-factor for one more wound link: thừa số cho thêm một mắt xoắn
-links in a wound piece: số mắt trong một đoạn xoắn
-links of a thread that can wind up: số mắt của sợi có thể xoắn
-number of squares of a grid: số ô của mạng
+factor for one more wound link: thừa số cho thêm một mắt xích xoắn
+links in a wound piece: số mắt xích trong một đoạn xoắn
+links of a thread that can wind up: số mắt xích xoắn được của một sợi
+number of squares of a grid: số ô của lưới
 
 # M1 Polymer Chemistry
 
