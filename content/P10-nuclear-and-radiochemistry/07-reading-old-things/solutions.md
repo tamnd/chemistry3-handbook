@@ -29,7 +29,7 @@ title: Answers
 3. Dead carbon thins the carbon-14 of the sample by one percent, and it takes the same time for each sample to lose one percent of what it has. New carbon *adds* a fixed amount. This is little beside the full share of a young sample and much beside the rest in an old one.
 :::
 
-::: answer chk:two-clocks
+::: answer chk:clocks-in-a-crystal
 1. W and X lie on the curve. You can trust them, with 2,000 and 1,000 million years. Y lies below the curve and has lost lead. The line from the corner through Y meets the curve at 2,000 million years. Z lies *above* the curve. Lost lead would move it down toward the corner, not up. If uranium had gone out, both ratios would have grown by the same factor, and Z would have moved away from the corner. The line through Z meets the curve at about 1,410 million years, so half of its uranium could be gone. Or somebody made a mistake in the measurement.
 2. As many daughters as mothers means one half-life, 4,468 million years. That is nearly the age of the Earth itself. Before you believe it, ask the second clock. It should show $2^{4468/704}-1 = 80$ atoms of lead-207 for each atom of uranium-235.
 3. Two clocks behind one door are opened by the same crack. A mica loses argon already when it gets warm, and a zircon keeps its lead. If both agree, the rock cooled fast and stayed cold. If the mica is younger, it tells when the granite cooled down or was warmed again.

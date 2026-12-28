@@ -29,7 +29,7 @@ The paper on IntCal20 we know from its abstract and its file. The rules of the l
 :::
 
 ::: note {for=history}
-Libby and his group used the radiocarbon of the air as it was in their own days. They tested the method first with things of known age, and only then with others. Libby received the Nobel Prize in Chemistry in 1960. In his lecture he wondered whether the half-life or something else made his old points lie high [@nobellibby1960]. In 1967 Hans Suess published a curve from the rings of very old pines in California. He drew its waves by hand, and for some time nobody was sure that they were real. They are [@wikipediaradiocarboncalibration2026].
+Libby and his group used the radiocarbon of the air as it was in their own days. They tested the method first with things of known age, and only then with others. Libby received the Nobel Prize in Chemistry in 1960. In his lecture he wondered whether the half-life or something else made his old points lie high [@nobellibby1960]. In 1967 Hans Suess published a curve from the rings of pines thousands of years old in California. He drew its waves by hand, and for some time nobody was sure that they were real. They are [@wikipediaradiocarboncalibration2026].
 :::
 
 ## Where it goes

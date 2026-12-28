@@ -23,7 +23,7 @@ def draw(c):
         words(c, (x0 + x1) / 2, 0.95, n if k else "std.")
     at = plot(c, (6.4, 1.3, 13.0, 6.5), (-100, 900), (1100, 2150), (1, 200, 400, 600, 800), (1200, 1400, 1600, 1800, 2000), "year AD", "radiocarbon age BP", grid=True, ytick=lambda v: f"{v:,}")
     draw_curve(c, at, -100, 900, step=4)
-    says(c, 13.35, 0.2, "invented rates, real curve")
+    says(c, 0.1, 0.2, "invented rates, real curve", pos="right")
 
 
 HELD = [ranges(a, 25, -800, 1500) for a in AGES]

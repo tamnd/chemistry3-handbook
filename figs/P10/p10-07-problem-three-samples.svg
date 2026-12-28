@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.13pt" height="227.07pt" viewBox="0 0 371.13 227.07">
 <!-- figure p10-07-problem-three-samples from figs/P10/p10-07-problem-three-samples.py, function draw; fig:old-problem-three-samples -->
-<metadata id="m3-figure">{"name": "p10-07-problem-three-samples", "source": "figs/P10/p10-07-problem-three-samples.py", "function": "draw", "labels": ["fig:old-problem-three-samples"], "sha256": "82a02ec5ae087f515b4841201d155830861c50c38cf0d4be078412bfe047f425", "kind": "graph", "alt": "Left, four bars of net rates in counts per minute: the standard 60.0 and three samples with 46.8, 48.6 and 51.2. Right, the curve IntCal20 from 100 BC to AD 900. It falls from about 2,080 to 1,130 with waves near AD 300 and a steep step near AD 600 and AD 770."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-problem-three-samples", "source": "figs/P10/p10-07-problem-three-samples.py", "function": "draw", "labels": ["fig:old-problem-three-samples"], "sha256": "25490976bc614baf1f5cc347973b7c76390832fa3d3e74dd8f400091629f084b", "kind": "graph", "alt": "Left, four bars of net rates in counts per minute: the standard 60.0 and three samples with 46.8, 48.6 and 51.2. Right, the curve IntCal20 from 100 BC to AD 900. It falls from about 2,080 to 1,130 with waves near AD 300 and a steep step near AD 600 and AD 770."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -334,44 +334,44 @@
 <use xlink:href="#glyph-0-30" x="237.31" y="35.276"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-14" x="270.413" y="219.4"/>
-<use xlink:href="#glyph-0-7" x="272.833" y="219.4"/>
-<use xlink:href="#glyph-0-31" x="277.673" y="219.4"/>
+<use xlink:href="#glyph-0-14" x="7.27" y="219.4"/>
+<use xlink:href="#glyph-0-7" x="9.69" y="219.4"/>
+<use xlink:href="#glyph-0-31" x="14.53" y="219.4"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="282.049" y="219.4"/>
-<use xlink:href="#glyph-0-7" x="286.041" y="219.4"/>
-<use xlink:href="#glyph-0-8" x="290.881" y="219.4"/>
-<use xlink:href="#glyph-0-11" x="293.702" y="219.4"/>
+<use xlink:href="#glyph-0-11" x="18.905" y="219.4"/>
+<use xlink:href="#glyph-0-7" x="22.897" y="219.4"/>
+<use xlink:href="#glyph-0-8" x="27.737" y="219.4"/>
+<use xlink:href="#glyph-0-11" x="30.559" y="219.4"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-16" x="297.748" y="219.4"/>
+<use xlink:href="#glyph-0-16" x="34.604" y="219.4"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="304.498" y="219.4"/>
-<use xlink:href="#glyph-0-25" x="307.82" y="219.4"/>
-<use xlink:href="#glyph-0-8" x="311.901" y="219.4"/>
-<use xlink:href="#glyph-0-11" x="314.723" y="219.4"/>
-<use xlink:href="#glyph-0-9" x="318.715" y="219.4"/>
-<use xlink:href="#glyph-0-23" x="322.197" y="219.4"/>
+<use xlink:href="#glyph-0-12" x="41.355" y="219.4"/>
+<use xlink:href="#glyph-0-25" x="44.677" y="219.4"/>
+<use xlink:href="#glyph-0-8" x="48.758" y="219.4"/>
+<use xlink:href="#glyph-0-11" x="51.579" y="219.4"/>
+<use xlink:href="#glyph-0-9" x="55.571" y="219.4"/>
+<use xlink:href="#glyph-0-23" x="59.054" y="219.4"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="326.394" y="219.4"/>
+<use xlink:href="#glyph-0-12" x="63.251" y="219.4"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="329.654" y="219.4"/>
-<use xlink:href="#glyph-0-25" x="333.645" y="219.4"/>
-<use xlink:href="#glyph-0-32" x="337.726" y="219.4"/>
+<use xlink:href="#glyph-0-11" x="66.51" y="219.4"/>
+<use xlink:href="#glyph-0-25" x="70.502" y="219.4"/>
+<use xlink:href="#glyph-0-32" x="74.583" y="219.4"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="342.307" y="219.4"/>
-<use xlink:href="#glyph-0-6" x="346.129" y="219.4"/>
-<use xlink:href="#glyph-0-12" x="350.871" y="219.4"/>
+<use xlink:href="#glyph-0-4" x="79.164" y="219.4"/>
+<use xlink:href="#glyph-0-6" x="82.985" y="219.4"/>
+<use xlink:href="#glyph-0-12" x="87.727" y="219.4"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-31" x="354.327" y="219.4"/>
+<use xlink:href="#glyph-0-31" x="91.183" y="219.4"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="358.702" y="219.4"/>
+<use xlink:href="#glyph-0-11" x="95.559" y="219.4"/>
 </g>
 </svg>

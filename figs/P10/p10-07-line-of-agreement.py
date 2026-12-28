@@ -20,12 +20,12 @@ assert abs(place(OLD)[0] - 12.11) < 0.01
 
 
 @figure("p10-07-line-of-agreement", size=(FULL, H), kind="graph",
-        alt="A curve through the points of equal ages, from the corner at zero to 3 thousand million years, with marks at 0.5, 1, 1.5, 2, 2.5 and 3. An open point on it at 2.61 slides along a straight dashed line toward the corner when a third of the lead is lost, and a second open point lies there below the curve.")
+        alt="A curve through the points of equal ages, from the corner at zero to 3 thousand million years, with marks at 1, 1.5, 2 and 2.5. An open point on it at 2.61 slides along a straight dashed line toward the corner when a third of the lead is lost, and a second open point lies there below the curve.")
 def draw(c):
     page(c, FULL, H)
     at = plot(c, (1.6, 1.15, 12.8, 7.8), (0, 18), (0, 0.6), (0, 3, 6, 9, 12, 15, 18), (0, 0.2, 0.4, 0.6), "lead-207 for each uranium-235", "lead-206 for each uranium-238", grid=True)
     curve(c, lambda t, _: at(*place(t)), lambda t: t, 0, 2.95, colour=CURVE, width=2.0)
-    for t in (0.5, 1.0, 1.5, 2.0, 2.5):
+    for t in (1.0, 1.5, 2.0, 2.5):
         x, y = at(*place(t))
         dot(c, x, y, CURVE, 0.06)
         words(c, x - 0.3, y + 0.33, f"{t:.1f}", colour=CURVE)

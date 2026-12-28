@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.49pt" height="248.67pt" viewBox="0 0 372.49 248.67">
 <!-- figure p10-07-line-of-agreement from figs/P10/p10-07-line-of-agreement.py, function draw; fig:old-line-of-agreement -->
-<metadata id="m3-figure">{"name": "p10-07-line-of-agreement", "source": "figs/P10/p10-07-line-of-agreement.py", "function": "draw", "labels": ["fig:old-line-of-agreement"], "sha256": "fcb269f1db598c92b14eef16d496ce07de008e0e8a35fc19187998e9e91c05de", "kind": "graph", "alt": "A curve through the points of equal ages, from the corner at zero to 3 thousand million years, with marks at 0.5, 1, 1.5, 2, 2.5 and 3. An open point on it at 2.61 slides along a straight dashed line toward the corner when a third of the lead is lost, and a second open point lies there below the curve."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-line-of-agreement", "source": "figs/P10/p10-07-line-of-agreement.py", "function": "draw", "labels": ["fig:old-line-of-agreement"], "sha256": "ee4e3bd25ac23cc9413a98edaca7f70998381359b7bd113bc6cfb889f43706d4", "kind": "graph", "alt": "A curve through the points of equal ages, from the corner at zero to 3 thousand million years, with marks at 1, 1.5, 2 and 2.5. An open point on it at 2.61 slides along a straight dashed line toward the corner when a third of the lead is lost, and a second open point lies there below the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,7 +132,6 @@
 <path fill="none" stroke-width="0.996" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 50.77 -211.24 L 256.48 -59.95 " transform="matrix(0.999, 0, 0, -0.999, -4.549, 2.559)"/>
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 250.3 -64.49 L 197.61 -103.25 " transform="matrix(0.999, 0, 0, -0.999, -4.549, 2.559)"/>
 <path fill="#1f2328" stroke-width="0.985" stroke="#1f2328" stroke-miterlimit="10" d="M 4.38 0 L 1.63 1.01 L 2.56 0 L 1.63 -1.01 Z M 4.38 0 " transform="matrix(-0.804, 0.592, 0.592, 0.804, 194.652, 104.297)"/>
-<path fill="#c2410c" stroke-width="0.598" stroke="#c2410c" stroke-miterlimit="10" d="M 63.21 -186.83 C 63.21 -185.93 62.48 -185.19 61.57 -185.19 C 60.66 -185.19 59.92 -185.93 59.92 -186.83 C 59.92 -187.74 60.66 -188.48 61.57 -188.48 C 62.48 -188.48 63.21 -187.74 63.21 -186.83 Z M 63.21 -186.83 " transform="matrix(0.999, 0, 0, -0.999, -4.549, 2.559)"/>
 <path fill="#c2410c" stroke-width="0.598" stroke="#c2410c" stroke-miterlimit="10" d="M 80.87 -160.47 C 80.87 -159.56 80.14 -158.83 79.23 -158.83 C 78.32 -158.83 77.59 -159.56 77.59 -160.47 C 77.59 -161.38 78.32 -162.12 79.23 -162.12 C 80.14 -162.12 80.87 -161.38 80.87 -160.47 Z M 80.87 -160.47 " transform="matrix(0.999, 0, 0, -0.999, -4.549, 2.559)"/>
 <path fill="#c2410c" stroke-width="0.598" stroke="#c2410c" stroke-miterlimit="10" d="M 109.79 -131.98 C 109.79 -131.07 109.05 -130.34 108.14 -130.34 C 107.24 -130.34 106.5 -131.07 106.5 -131.98 C 106.5 -132.89 107.24 -133.63 108.14 -133.63 C 109.05 -133.63 109.79 -132.89 109.79 -131.98 Z M 109.79 -131.98 " transform="matrix(0.999, 0, 0, -0.999, -4.549, 2.559)"/>
 <path fill="#c2410c" stroke-width="0.598" stroke="#c2410c" stroke-miterlimit="10" d="M 157.1 -101.2 C 157.1 -100.29 156.36 -99.55 155.45 -99.55 C 154.55 -99.55 153.81 -100.29 153.81 -101.2 C 153.81 -102.1 154.55 -102.84 155.45 -102.84 C 156.36 -102.84 157.1 -102.1 157.1 -101.2 Z M 157.1 -101.2 " transform="matrix(0.999, 0, 0, -0.999, -4.549, 2.559)"/>
@@ -248,11 +247,6 @@
 <use xlink:href="#glyph-0-2" x="139.918" y="20.827"/>
 <use xlink:href="#glyph-0-5" x="144.081" y="20.827"/>
 <use xlink:href="#glyph-0-9" x="148.245" y="20.827"/>
-</g>
-<g fill="#c2410c">
-<use xlink:href="#glyph-0-0" x="43.606" y="182.324"/>
-<use xlink:href="#glyph-0-1" x="47.77" y="182.324"/>
-<use xlink:href="#glyph-0-8" x="49.739" y="182.324"/>
 </g>
 <g fill="#c2410c">
 <use xlink:href="#glyph-0-7" x="61.27" y="155.997"/>

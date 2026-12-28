@@ -75,7 +75,7 @@ This gives you a gift. *The direction of the straight line is not changed by the
 
 A chemist can also help the crystal beforehand. The damaged parts dissolve more easily than the sound ones. So the laboratory takes away the bad skin and measures only what is left. A piece that has kept its lead gives two clocks that agree.
 
-::: check chk:two-clocks
+::: check chk:clocks-in-a-crystal
 1. Four crystals are drawn in @fig:old-check-agree-or-not. Which of them can you trust, and what are their ages? Which lost lead? One does something that a loss of lead cannot explain. Which one, and what could have happened?
 2. In a zircon the ratio of lead-206 to uranium-238 is 1. How old is it by this clock? Why do you know at once that something is wrong?
 3. Why do two clocks with two *different* doors, for example uranium in a zircon and potassium in a mica of the same granite, tell even more than two in one crystal?
