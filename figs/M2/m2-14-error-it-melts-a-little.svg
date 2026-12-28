@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-14-error-it-melts-a-little from figs/M2/m2-14-error-it-melts-a-little.py, function error; no label -->
-<metadata id="m3-figure">{"name": "m2-14-error-it-melts-a-little", "source": "figs/M2/m2-14-error-it-melts-a-little.py", "function": "error", "labels": [], "sha256": "6421a2e2b5675ad7ada27e0d0806d04df387d459e82aaebbc973719bf72c9fa2", "kind": "drawing", "alt": "Left, crossed out: a net of tilted squares, then the same squares lying apart without any order in a pale liquid, then a net of straight squares. Right: a net of tilted squares and a net of straight squares, linked at all corners in both."}</metadata>
+<!-- figure m2-14-error-it-melts-a-little from figs/M2/m2-14-error-it-melts-a-little.py, function error; fig:flp-error -->
+<metadata id="m3-figure">{"name": "m2-14-error-it-melts-a-little", "source": "figs/M2/m2-14-error-it-melts-a-little.py", "function": "error", "labels": ["fig:flp-error"], "sha256": "6421a2e2b5675ad7ada27e0d0806d04df387d459e82aaebbc973719bf72c9fa2", "kind": "drawing", "alt": "Left, crossed out: a net of tilted squares, then the same squares lying apart without any order in a pale liquid, then a net of straight squares. Right: a net of tilted squares and a net of straight squares, linked at all corners in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

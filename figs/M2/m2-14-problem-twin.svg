@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.15pt" height="135.96pt" viewBox="0 0 352.15 135.96">
-<!-- figure m2-14-problem-twin from figs/M2/m2-14-problem-twin.py, function twins; no label -->
-<metadata id="m3-figure">{"name": "m2-14-problem-twin", "source": "figs/M2/m2-14-problem-twin.py", "function": "twins", "labels": [], "sha256": "f2ffb59ac481885d3ee970524479627af387eaef3c59b466ece3a4e3d57e1a3f", "kind": "drawing", "alt": "Three fields of equal dots, P, Q and R. In P the columns of dots lean to one side below a middle row and to the other side above it, and the middle row belongs to both. In Q all columns lean to the same side, and the upper edge has a step. In R the upper part is turned by an odd angle and its rows do not meet those of the lower part."}</metadata>
+<!-- figure m2-14-problem-twin from figs/M2/m2-14-problem-twin.py, function twins; fig:flp-problem-twin -->
+<metadata id="m3-figure">{"name": "m2-14-problem-twin", "source": "figs/M2/m2-14-problem-twin.py", "function": "twins", "labels": ["fig:flp-problem-twin"], "sha256": "f2ffb59ac481885d3ee970524479627af387eaef3c59b466ece3a4e3d57e1a3f", "kind": "drawing", "alt": "Three fields of equal dots, P, Q and R. In P the columns of dots lean to one side below a middle row and to the other side above it, and the middle row belongs to both. In Q all columns lean to the same side, and the upper edge has a step. In R the upper part is turned by an odd angle and its rows do not meet those of the lower part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

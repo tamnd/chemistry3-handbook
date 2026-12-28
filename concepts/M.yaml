@@ -672,7 +672,7 @@
     vi: dạng đa hình
   forms:
     en: [polymorphs]
-  home: M2/14-solids-that-change
+  home: M2/14-solids-that-change/01-one-formula-two-solids
   prerequisites: [phase, structure-type]
 - id: displacive-transition
   term:
@@ -680,7 +680,7 @@
     vi: chuyển pha dịch chuyển
   forms:
     en: [displacive transitions]
-  home: M2/14-solids-that-change
+  home: M2/14-solids-that-change/02-turn-or-break
   prerequisites: [polymorph, linked-polyhedra]
 - id: reconstructive-transition
   term:
@@ -688,11 +688,11 @@
     vi: chuyển pha tái cấu trúc
   forms:
     en: [reconstructive transitions]
-  home: M2/14-solids-that-change
+  home: M2/14-solids-that-change/02-turn-or-break
   prerequisites: [polymorph, activation-energy]
 - id: twinning
   term:
     en: twinning
     vi: song tinh
-  home: M2/14-solids-that-change
+  home: M2/14-solids-that-change/04-twins-and-a-soft-vibration
   prerequisites: [polymorph, symmetry-operation]

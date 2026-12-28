@@ -21,17 +21,17 @@ Now watch the volume.
 ::: example ex:flp-zirconia (The room for one unit)
 *How much does a grain of zirconia grow when it goes from the middle form to the cold one? And how much smaller is the cube that yttrium keeps?*
 
-*What you know.* The leaning cell: $a = \num{514.77}$, $b = \num{520.96}$, $c = \num{531.64}$ pm and an angle of 99.215° between $a$ and $c$, with 4 units. The middle one: $a = \num{359.61}$ and $c = \num{517.7}$ pm, with 2 units. The cube: $a = \num{514.34}$ pm, with 4 units.
+*What you know.* The leaning cell: $a = 514.77$, $b = 520.96$, $c = 531.64$ pm and an angle of 99.215° between $a$ and $c$, with 4 units. The middle one: $a = 359.61$ and $c = 517.7$ pm, with 2 units. The cube: $a = 514.34$ pm, with 4 units.
 
 *Plan.* Volume of the cell through the number of units. A leaning box has the volume $abc\,\sin\beta$, for its height is $c\,\sin\beta$.
 
 *Do.*
 
-$$ V_\text{cold} = \frac{\num{514.77}\times\num{520.96}\times\num{531.64}\times\num{0.9871}}{4} = \num{35.2}\times10^6\ \text{pm}^3 $$
+$$ V_\text{cold} = \frac{514.77\times520.96\times531.64\times0.9871}{4} = 35.2\times10^6\ \text{pm}^3 $$
 
-$$ V_\text{middle} = \frac{\num{359.61}^2\times\num{517.7}}{2} = \num{33.5}\times10^6\ \text{pm}^3,\qquad V_\text{cube} = \frac{\num{514.34}^3}{4} = \num{34.0}\times10^6\ \text{pm}^3 $$
+$$ V_\text{middle} = \frac{359.61^2\times517.7}{2} = 33.5\times10^6\ \text{pm}^3,\qquad V_\text{cube} = \frac{514.34^3}{4} = 34.0\times10^6\ \text{pm}^3 $$
 
-So a grain grows by $\num{35.18}/\num{33.47} = \num{1.051}$, that is 5.1 percent in volume and 1.7 percent in length. The cube with yttrium needs 3.3 percent less than the cold form.
+So a grain grows by $35.18/33.47 = 1.051$, that is 5.1 percent in volume and 1.7 percent in length. The cube with yttrium needs 3.3 percent less than the cold form.
 
 *Back.* Here the *cold* form is the larger one. That is the same way round as ice and grey tin, and the other way round than quartz. The step is three times as large as the one of quartz at 573 °C.
 :::

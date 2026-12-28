@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure m2-14-twins-in-minerals from figs/M2/m2-14-twins-in-minerals.py, function minerals; no label -->
-<metadata id="m3-figure">{"name": "m2-14-twins-in-minerals", "source": "figs/M2/m2-14-twins-in-minerals.py", "function": "minerals", "labels": [], "sha256": "b6585439f4a89de48a32d72aefa3989a07aad572b9ef30a46a166b6fa97c08cd", "kind": "drawing", "alt": "Left a flat crystal with a corner that goes inward at the top, like the tail of a swallow; a dashed line runs down its middle. In the middle a cube with corners of a second, turned cube coming out of its faces. Right a six-sided column with a point, with irregular patches of a second colour."}</metadata>
+<!-- figure m2-14-twins-in-minerals from figs/M2/m2-14-twins-in-minerals.py, function minerals; fig:flp-minerals -->
+<metadata id="m3-figure">{"name": "m2-14-twins-in-minerals", "source": "figs/M2/m2-14-twins-in-minerals.py", "function": "minerals", "labels": ["fig:flp-minerals"], "sha256": "b6585439f4a89de48a32d72aefa3989a07aad572b9ef30a46a166b6fa97c08cd", "kind": "drawing", "alt": "Left a flat crystal with a corner that goes inward at the top, like the tail of a swallow; a dashed line runs down its middle. In the middle a cube with corners of a second, turned cube coming out of its faces. Right a six-sided column with a point, with irregular patches of a second colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

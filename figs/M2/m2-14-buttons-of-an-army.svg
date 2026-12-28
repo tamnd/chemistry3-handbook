@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-14-buttons-of-an-army from figs/M2/m2-14-buttons-of-an-army.py, function buttons; no label -->
-<metadata id="m3-figure">{"name": "m2-14-buttons-of-an-army", "source": "figs/M2/m2-14-buttons-of-an-army.py", "function": "buttons", "labels": [], "sha256": "22a92a94096e4969005967a2c837db3df17974494abf2ab13545a53b703e4bbd", "kind": "drawing", "alt": "Left, the tale: a coat with four buttons, one of them falling to grey powder. In the middle three buttons: bone for most men, brass for officers, tin in some regiments. Right two bars of time: the campaign of 1812 lasted less than 9 months, and pure tin in the cold needed about 18 months."}</metadata>
+<!-- figure m2-14-buttons-of-an-army from figs/M2/m2-14-buttons-of-an-army.py, function buttons; fig:flp-buttons -->
+<metadata id="m3-figure">{"name": "m2-14-buttons-of-an-army", "source": "figs/M2/m2-14-buttons-of-an-army.py", "function": "buttons", "labels": ["fig:flp-buttons"], "sha256": "22a92a94096e4969005967a2c837db3df17974494abf2ab13545a53b703e4bbd", "kind": "drawing", "alt": "Left, the tale: a coat with four buttons, one of them falling to grey powder. In the middle three buttons: bone for most men, brass for officers, tin in some regiments. Right two bars of time: the campaign of 1812 lasted less than 9 months, and pure tin in the cold needed about 18 months."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

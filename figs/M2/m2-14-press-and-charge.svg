@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-14-press-and-charge from figs/M2/m2-14-press-and-charge.py, function press; no label -->
-<metadata id="m3-figure">{"name": "m2-14-press-and-charge", "source": "figs/M2/m2-14-press-and-charge.py", "function": "press", "labels": [], "sha256": "64b4eee038d5c8ee1831e1b5b89821fbe7005c211195567d11c98884456d24b3", "kind": "drawing", "alt": "Three plates pressed from the left and the right. In the first all ten arrows point to the right. In the second three of the ten belong to a twin and point to the left. In the third five point to each side. The sums are 100, 40 and 0 percent."}</metadata>
+<!-- figure m2-14-press-and-charge from figs/M2/m2-14-press-and-charge.py, function press; fig:flp-press -->
+<metadata id="m3-figure">{"name": "m2-14-press-and-charge", "source": "figs/M2/m2-14-press-and-charge.py", "function": "press", "labels": ["fig:flp-press"], "sha256": "64b4eee038d5c8ee1831e1b5b89821fbe7005c211195567d11c98884456d24b3", "kind": "drawing", "alt": "Three plates pressed from the left and the right. In the first all ten arrows point to the right. In the second three of the ten belong to a twin and point to the left. In the third five point to each side. The sums are 100, 40 and 0 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

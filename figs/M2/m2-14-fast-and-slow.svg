@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure m2-14-fast-and-slow from figs/M2/m2-14-fast-and-slow.py, function speed; no label -->
-<metadata id="m3-figure">{"name": "m2-14-fast-and-slow", "source": "figs/M2/m2-14-fast-and-slow.py", "function": "speed", "labels": [], "sha256": "8ef57ec4c7d5fbcaf28f7817a73556c8a2538089fdae14dc071d5e8274cfc45e", "kind": "graph", "alt": "A line of times from a tenth of a nanosecond to ten to the ten years. Sound through a small grain of zirconia needs less than a nanosecond, through a grain of quartz of one millimetre less than a microsecond, heat into this grain about a third of a second. Tin with a seed needs weeks, pure tin more than a year, and diamonds have waited for more than a billion years."}</metadata>
+<!-- figure m2-14-fast-and-slow from figs/M2/m2-14-fast-and-slow.py, function speed; fig:flp-speed -->
+<metadata id="m3-figure">{"name": "m2-14-fast-and-slow", "source": "figs/M2/m2-14-fast-and-slow.py", "function": "speed", "labels": ["fig:flp-speed"], "sha256": "8ef57ec4c7d5fbcaf28f7817a73556c8a2538089fdae14dc071d5e8274cfc45e", "kind": "graph", "alt": "A line of times from a tenth of a nanosecond to ten to the ten years. Sound through a small grain of zirconia needs less than a nanosecond, through a grain of quartz of one millimetre less than a microsecond, heat into this grain about a third of a second. Tin with a seed needs weeks, pure tin more than a year, and diamonds have waited for more than a billion years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

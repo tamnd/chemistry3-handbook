@@ -14,7 +14,7 @@ This page closes the volume. It has two solids. One is in your kitchen. The othe
 | units in the cell, for salt and for wüstite | 4 |
 | molar mass of $\ce{NaCl}$ | 58.44 g/mol |
 | molar masses of iron and oxygen | 55.845 and 15.999 g/mol |
-| Avogadro constant | $\num{6.022}\times10^{23}$ /mol |
+| Avogadro constant | $6.022\times10^{23}$ /mol |
 | wavelength of the X-rays | 154.06 pm |
 | pull of one mole of pairs, times their distance | 138,935 kJ pm/mol |
 | Madelung constant of the pattern of salt | 1.7476 |
@@ -26,7 +26,7 @@ The last edge is read from the line through the samples of 1933 [@jette1933] (@f
 
 ::: lab lab:flp-salt-and-rust (Salt and rust on one page) {kind=activity materials="paper 2 pieces" kit=kitchen}
 
-**Part 1. What does the number 564.0 pm say about salt?**
+**Part 1. What does the number 564.0 pm say about sodium chloride?**
 
 1. How many ions of each kind are in the cell? What do they weigh together? How large is the cell in cm³?
 2. Compute the density.
@@ -65,11 +65,11 @@ Read your five sentences once more, slowly, as if you were the friend.
 
 Fold the page here until you are ready.
 
-*Part 1.* Four sodium ions and four chloride ions weigh $4\times\num{58.44}/(\num{6.022}\times10^{23}) = \num{3.882}\times10^{-22}$ g. The cell has $(\num{5.640}\times10^{-8})^3 = \num{1.794}\times10^{-22}$ cm³. So the density is 2.164 g/cm³ (@ex:cub-density-of-salt). The shortest distance is half of the edge, 282.0 pm. For (200) the distance of the planes is also 282.0 pm, so $\sin\theta = \num{154.06}/\num{564.0}$, and $2\theta = \num{31.70}$° (@eq:pdr-bragg-indices). With an edge that is one percent too large, the distance grows by 1 percent and the angle falls to 31.38°, also 1 percent. The density falls to 2.10 g/cm³, and this is 3 percent. The density shows it first, because the edge goes into it three times.
+*Part 1.* Four sodium ions and four chloride ions weigh $4\times58.44/(6.022\times10^{23}) = 3.882\times10^{-22}$ g. The cell has $(5.640\times10^{-8})^3 = 1.794\times10^{-22}$ cm³. So the density is 2.164 g/cm³ (@ex:cub-density-of-salt). The shortest distance is half of the edge, 282.0 pm. For (200) the distance of the planes is also 282.0 pm, so $\sin\theta = 154.06/564.0$, and $2\theta = 31.70$° (@eq:pdr-bragg-indices). With an edge that is one percent too large, the distance grows by 1 percent and the angle falls to 31.38°, also 1 percent. The density falls to 2.10 g/cm³, and this is 3 percent. The density shows it first, because the edge goes into it three times.
 
-*Part 2.* The pull is $\num{1.7476}\times\num{138935}/\num{282.0} = 861$ kJ/mol. An eighth goes away for the push, and 753 are left. The ladder of heats has 787. The gap is 34 kJ/mol, or 4 percent. Left out were the weak pull between clouds of electrons, which makes the crystal firmer by about 24, and the motion that never stops, which makes it looser by about 6 (@sec:hld-balance). The two together close half of the gap. For the other half there is the exponent, which was borrowed, and the errors that Chapter 6 leaves open.
+*Part 2.* The pull is $1.7476\times138{,}935/282.0 = 861$ kJ/mol. An eighth goes away for the push, and 753 are left. The ladder of heats has 787. The gap is 34 kJ/mol, or 4 percent. Left out were the weak pull between clouds of electrons, which makes the crystal firmer by about 24, and the motion that never stops, which makes it looser by about 6 (@sec:hld-balance). The two together close half of the gap. For the other half there is the exponent, which was borrowed, and the errors that Chapter 6 leaves open.
 
-*Part 3.* Five of 100 places for iron are empty. The 95 iron ions must bring 200 positive charges, so ten of them have three. That is 10 of 95, or 10.5 percent. With an edge of 430.4 pm the cell has $\num{7.973}\times10^{-23}$ cm³. Empty places give 5.75 g/cm³, added oxygen 6.06 g/cm³. A balance and a liquid decide it. The equation is @eq:fex-iron: an atom of oxygen takes one electron each from two iron ions, builds on at the surface, and one more place for iron stays empty. With a thousand times less oxygen the share of empty places falls by $1000^{1/6} = \num{3.2}$. It gets smaller and never zero.
+*Part 3.* Five of 100 places for iron are empty. The 95 iron ions must bring 200 positive charges, so ten of them have three. That is 10 of 95, or 10.5 percent. With an edge of 430.4 pm the cell has $7.973\times10^{-23}$ cm³. Empty places give 5.75 g/cm³, added oxygen 6.06 g/cm³. A balance and a liquid decide it. The equation is @eq:fex-iron: an atom of oxygen takes one electron each from two iron ions, builds on at the surface, and one more place for iron stays empty. With a thousand times less oxygen the share of empty places falls by $1000^{1/6} = 3.2$. It gets smaller and never zero.
 
 *The limit of part 3.* The sixth root holds when the empty places are so few that they do not feel each other. In real wüstite one place in twenty is empty, and they do feel each other (@sec:fex-not-lonely). So take the root as a guide for the direction and not as a number for wüstite.
 

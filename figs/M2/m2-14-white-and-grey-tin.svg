@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure m2-14-white-and-grey-tin from figs/M2/m2-14-white-and-grey-tin.py, function tins; no label -->
-<metadata id="m3-figure">{"name": "m2-14-white-and-grey-tin", "source": "figs/M2/m2-14-white-and-grey-tin.py", "function": "tins", "labels": [], "sha256": "045f3b0068f51a7c591f83ff51ec743758364ccb480056a55ac0a8a1dceec648", "kind": "crystal", "alt": "Two cells of tin at one scale, each with four atoms in it. White tin has a wide, flat cell, 583 picometres wide and 318 high. Grey tin has a slim, high one, 459 wide and 649 high, with its atoms at the same shares of the edges. At the right two cubes show the room of one atom: 300 picometres wide for white tin and 325 for grey."}</metadata>
+<!-- figure m2-14-white-and-grey-tin from figs/M2/m2-14-white-and-grey-tin.py, function tins; fig:flp-two-tins -->
+<metadata id="m3-figure">{"name": "m2-14-white-and-grey-tin", "source": "figs/M2/m2-14-white-and-grey-tin.py", "function": "tins", "labels": ["fig:flp-two-tins"], "sha256": "045f3b0068f51a7c591f83ff51ec743758364ccb480056a55ac0a8a1dceec648", "kind": "crystal", "alt": "Two cells of tin at one scale, each with four atoms in it. White tin has a wide, flat cell, 583 picometres wide and 318 high. Grey tin has a slim, high one, 459 wide and 649 high, with its atoms at the same shares of the edges. At the right two cubes show the room of one atom: 300 picometres wide for white tin and 325 for grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

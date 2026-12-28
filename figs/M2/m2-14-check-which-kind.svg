@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
-<!-- figure m2-14-check-which-kind from figs/M2/m2-14-check-which-kind.py, function which; no label -->
-<metadata id="m3-figure">{"name": "m2-14-check-which-kind", "source": "figs/M2/m2-14-check-which-kind.py", "function": "which", "labels": [], "sha256": "8c6de0d65104a0862a48b8d74c81efa1b2f07893f721dd7ecbbcd19ce4e5beab", "kind": "drawing", "alt": "A table of three changes. K: volume plus 0.4 percent, over at once at each heating and cooling, some lines split in two. L: volume minus 14 percent, days with a finely ground powder, all lines new. M: volume plus 2 percent, stopped when the piece is cooled quickly, all lines new."}</metadata>
+<!-- figure m2-14-check-which-kind from figs/M2/m2-14-check-which-kind.py, function which; fig:flp-check-kind -->
+<metadata id="m3-figure">{"name": "m2-14-check-which-kind", "source": "figs/M2/m2-14-check-which-kind.py", "function": "which", "labels": ["fig:flp-check-kind"], "sha256": "8c6de0d65104a0862a48b8d74c81efa1b2f07893f721dd7ecbbcd19ce4e5beab", "kind": "drawing", "alt": "A table of three changes. K: volume plus 0.4 percent, over at once at each heating and cooling, some lines split in two. L: volume minus 14 percent, days with a finely ground powder, all lines new. M: volume plus 2 percent, stopped when the piece is cooled quickly, all lines new."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure m2-14-crack-that-is-stopped from figs/M2/m2-14-crack-that-is-stopped.py, function stopped; no label -->
-<metadata id="m3-figure">{"name": "m2-14-crack-that-is-stopped", "source": "figs/M2/m2-14-crack-that-is-stopped.py", "function": "stopped", "labels": [], "sha256": "f795fadbca6d18f869d5203c35560dbe45866e91720283e34aa7bb3379233cd1", "kind": "drawing", "alt": "A plate of many grains. A crack comes in from the left and ends in the middle. The grains around its tip and along both its sides have another colour, and arrows show that they press on the crack from above and below. At the right one grain before and after the change: it has grown and pushes at its neighbours."}</metadata>
+<!-- figure m2-14-crack-that-is-stopped from figs/M2/m2-14-crack-that-is-stopped.py, function stopped; fig:flp-stopped -->
+<metadata id="m3-figure">{"name": "m2-14-crack-that-is-stopped", "source": "figs/M2/m2-14-crack-that-is-stopped.py", "function": "stopped", "labels": ["fig:flp-stopped"], "sha256": "f795fadbca6d18f869d5203c35560dbe45866e91720283e34aa7bb3379233cd1", "kind": "drawing", "alt": "A plate of many grains. A crack comes in from the left and ends in the middle. The grains around its tip and along both its sides have another colour, and arrows show that they press on the crack from above and below. At the right one grain before and after the change: it has grown and pushes at its neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

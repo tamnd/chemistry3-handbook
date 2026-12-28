@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
-<!-- figure m2-14-summary-change from figs/M2/m2-14-summary-change.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "m2-14-summary-change", "source": "figs/M2/m2-14-summary-change.py", "function": "summary", "labels": [], "sha256": "a5ea591264ea3e9e33b3bb064797969bc8d5388517182dac0b8c13becee67751", "kind": "drawing", "alt": "Six small pictures. Two forms: two Gibbs lines that cross. Turn: tilted squares become straight. Break: a net of squares becomes a net of six-rings. Voltage: a pressed plate with plus and minus. Twin: two nets that lean to opposite sides of a red row. Tough: a crack that ends between grown grains."}</metadata>
+<!-- figure m2-14-summary-change from figs/M2/m2-14-summary-change.py, function summary; fig:flp-summary -->
+<metadata id="m3-figure">{"name": "m2-14-summary-change", "source": "figs/M2/m2-14-summary-change.py", "function": "summary", "labels": ["fig:flp-summary"], "sha256": "a5ea591264ea3e9e33b3bb064797969bc8d5388517182dac0b8c13becee67751", "kind": "drawing", "alt": "Six small pictures. Two forms: two Gibbs lines that cross. Turn: tilted squares become straight. Break: a net of squares becomes a net of six-rings. Voltage: a pressed plate with plus and minus. Twin: two nets that lean to opposite sides of a red row. Tough: a crack that ends between grown grains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Use $N_\mathrm{A} = \num{6.022}\times10^{23}$ /mol, and 1 pm³ = 10⁻³⁰ cm³. Solids with a single letter for a name are invented for this page. All problems are for paper. Nothing has to be heated, cooled, pressed or ground.
+Use $N_\mathrm{A} = 6.022\times10^{23}$ /mol, and 1 pm³ = 10⁻³⁰ cm³. Solids with a single letter for a name are invented for this page. All problems are for paper. Nothing has to be heated, cooled, pressed or ground.
 
 ## First steps
 
@@ -120,8 +120,6 @@ You measure the heat of a change and the volumes of both forms. You want the bor
 2. Zirconia needs 8.08 kJ/mol at 1478 K [@robie1995]. Take the volumes of one unit from @ex:flp-zirconia. Compute the slope in MPa/K.
 3. By how much do 1000 bar move the change?
 4. Follow the straight border down to 298 K. Which pressure do you get? Give two reasons why you should not believe this number.
-
-*Hint.* For small steps $\mathrm{d}G_\mathrm{m} = V_\mathrm{m}\,\mathrm{d}p - S_\mathrm{m}\,\mathrm{d}T$. One pm³ for each unit is $\num{6.022}\times10^{-7}$ cm³ for each mole.
 :::
 
 ::: exercise exr:flp-ways-of-a-cube {level=3 kind=derivation}
@@ -131,8 +129,6 @@ A cube has 48 moves that leave it as it is, rotations and mirrors together. A bo
 2. In barium titanate the small ion also goes *up* or *down* along the long edge. Which moves of the box are lost? How many are left, and how many ways are there now?
 3. A cube that gets longer along a diagonal keeps 12 moves. How many ways? And how many if an ion also shifts along this diagonal?
 4. Two neighbouring parts of barium titanate have their ions shifted in opposite directions. Would a powder pattern show that there are two parts? Would a push show it?
-
-*Hint.* For part 2 take the box in your hand and paint its top. Which moves keep the paint on the top?
 :::
 
 ::: exercise exr:flp-price-of-a-crack {level=3 kind=estimation}
@@ -142,8 +138,6 @@ A crack runs through a ceramic with grains that can change. The changed zone rea
 2. By how many cm³ do they grow together?
 3. The neighbours do not make room for nothing. Suppose they press on the grains with 1 GPa, a guess of ours. How much work does the growth cost?
 4. A usual ceramic takes 45 to 80 J for the square metre. How much tougher does your ceramic get? Compare with the factor 1.4 of the theory, and say what your estimate left out.
-
-*Hint.* Work is pressure times change of volume, and 1 GPa × 1 cm³ = 1000 J. The toughness goes with the square root of the energy.
 :::
 
 ::: exercise exr:flp-frozen-soldiers {level=3 kind=context}
@@ -153,8 +147,6 @@ A digger finds a grave from the winter of 1812. Beside one body lie seven small 
 2. Which *one* measurement separates grey tin from a crust of tin and oxygen? What exactly would you look for?
 3. Suppose that it *is* grey tin. Which part of the story is then shown, and which part is not?
 4. Two hundred winters have gone over the grave. Why does this matter? Which button would you like to have for a comparison?
-
-*Hint.* The story has three parts: the buttons were of tin, they fell apart, and they did it *during the march*.
 :::
 
 ::: exercise exr:flp-ten-temperatures {level=3 kind=data}
@@ -178,6 +170,4 @@ Solid W was measured with X-rays at ten temperatures. In the cold its cell is a 
 3. Compute the volume for 300, 380, 400, 420 and 480 K. Does it jump at the change?
 4. Compare with quartz in @lab:flp-quartz-by-temperature. In which of the two solids would you expect a crack, and why?
 5. A colleague measured only at 300 and 480 K. He draws a straight line for $a$ between them. What does he miss?
-
-*Hint.* Do not look for the change in the table. Lay a ruler through the six points of part 1 and see where it meets zero.
 :::

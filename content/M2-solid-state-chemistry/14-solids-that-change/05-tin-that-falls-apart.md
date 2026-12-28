@@ -8,7 +8,7 @@ Volume I1 tells how the powder comes and why a coat of tin on electric parts can
 
 ## A pipe that needs a quarter more room {#sec:flp-more-room}
 
-Put the two cells side by side. White tin has the shape of a flat box, 583.1 pm wide and 318.1 pm high, with four atoms [@cod9008568]. Grey tin is the cube of diamond with an edge of 649.1 pm and eight atoms [@cod9012005]. You can cut the same net into a slimmer cell with four atoms. Its side is $\num{649.1}/\sqrt{2} = \num{459.0}$ pm.
+Put the two cells side by side. White tin has the shape of a flat box, 583.1 pm wide and 318.1 pm high, with four atoms [@cod9008568]. Grey tin is the cube of diamond with an edge of 649.1 pm and eight atoms [@cod9012005]. You can cut the same net into a slimmer cell with four atoms. Its side is $649.1/\sqrt{2} = 459.0$ pm.
 
 ::: figure fig:flp-two-tins {fig=m2-14-white-and-grey-tin width=1}
 Both cells at one scale. The green lines join each atom to its four nearest ones, at 302 pm in white tin and at 281 pm in grey. The two cubes show the room that one atom has.
@@ -23,17 +23,17 @@ So why did we call this a change that breaks? Because of what happens to the nei
 
 *What is asked.* A difference of two molar volumes, from two cells.
 
-*What you know.* White: $\num{583.146}^2 \times \num{318.129}$ pm³ with 4 atoms. Grey: $\num{649.12}^3$ pm³ with 8 atoms. The molar mass is 118.71 g/mol.
+*What you know.* White: $583.146^2 \times 318.129$ pm³ with 4 atoms. Grey: $649.12^3$ pm³ with 8 atoms. The molar mass is 118.71 g/mol.
 
 *The room of one atom.*
 
-$$ V_\text{white} = \frac{\num{108.18}\times10^6}{4} = \num{27.05}\times10^6\ \text{pm}^3, \qquad V_\text{grey} = \frac{\num{273.51}\times10^6}{8} = \num{34.19}\times10^6\ \text{pm}^3 $$
+$$ V_\text{white} = \frac{108.18\times10^6}{4} = 27.05\times10^6\ \text{pm}^3, \qquad V_\text{grey} = \frac{273.51\times10^6}{8} = 34.19\times10^6\ \text{pm}^3 $$
 
-*One mole.* Times $\num{6.022}\times10^{23}$, with 1 pm³ = 10⁻³⁰ cm³:
+*One mole.* Times $6.022\times10^{23}$, with 1 pm³ = 10⁻³⁰ cm³:
 
-$$ \num{16.29}\ \text{cm}^3 \quad\text{and}\quad \num{20.59}\ \text{cm}^3 $$
+$$ 16.29\ \text{cm}^3 \quad\text{and}\quad 20.59\ \text{cm}^3 $$
 
-Grey tin needs 4.30 cm³ more for each mole, and this is 26.4 percent. The densities are $\num{118.71}/\num{16.29} = \num{7.29}$ g/cm³ and $\num{118.71}/\num{20.59} = \num{5.77}$ g/cm³.
+Grey tin needs 4.30 cm³ more for each mole, and this is 26.4 percent. The densities are $118.71/16.29 = 7.29$ g/cm³ and $118.71/20.59 = 5.77$ g/cm³.
 
 *Back.* A growth of 26.4 percent in volume is 8.1 percent in each direction. A pipe of one metre would become 81 mm longer. White tin is a metal and gives way when it is pushed. Grey tin is no metal and does not. It breaks into grains.
 :::
@@ -49,9 +49,9 @@ And the temperature? @ex:sil-tin finds it from the heat and the entropy.
 
 *Do.*
 
-$$ T = \frac{2092}{\num{7.406}} = \num{282.5}\ \text{K} = 9\ \text{°C} $$
+$$ T = \frac{2092}{7.406} = 282.5\ \text{K} = 9\ \text{°C} $$
 
-At 13.2 °C, that is 286.35 K, the heat would be $\num{286.35} \times \num{7.406} = 2121$ J/mol.
+At 13.2 °C, that is 286.35 K, the heat would be $286.35 \times 7.406 = 2121$ J/mol.
 
 *Back.* The two heats differ by 29 J/mol, and this is 1.4 percent. The table gives the heat as 0.50 kcal/mol, with two digits. An error of 1 in the last digit would be 2 percent. So both numbers say the same thing. When two lines cross at a small angle, a small error moves the crossing far. That is why people find such a point by watching the solids and not from a table.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-14-quartz-turns from figs/M2/m2-14-quartz-turns.py, function turns; no label -->
-<metadata id="m3-figure">{"name": "m2-14-quartz-turns", "source": "figs/M2/m2-14-quartz-turns.py", "function": "turns", "labels": [], "sha256": "f2b41b5d9aedcafc4b31934e1d6f63b7edecb540c08ae0b2626b80c35f3e2ed2", "kind": "crystal", "alt": "Three pieces of quartz seen along the main axis, at 25, 565 and 575 degrees Celsius. Rings of six tetrahedra. In the cold the tetrahedra lean by 16 degrees, just below the change by 8, and above it they stand straight."}</metadata>
+<!-- figure m2-14-quartz-turns from figs/M2/m2-14-quartz-turns.py, function turns; fig:flp-quartz-turns -->
+<metadata id="m3-figure">{"name": "m2-14-quartz-turns", "source": "figs/M2/m2-14-quartz-turns.py", "function": "turns", "labels": ["fig:flp-quartz-turns"], "sha256": "f2b41b5d9aedcafc4b31934e1d6f63b7edecb540c08ae0b2626b80c35f3e2ed2", "kind": "crystal", "alt": "Three pieces of quartz seen along the main axis, at 25, 565 and 575 degrees Celsius. Rings of six tetrahedra. In the cold the tetrahedra lean by 16 degrees, just below the change by 8, and above it they stand straight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

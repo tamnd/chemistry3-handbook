@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-14-line-splits-in-two from figs/M2/m2-14-line-splits-in-two.py, function splits; no label -->
-<metadata id="m3-figure">{"name": "m2-14-line-splits-in-two", "source": "figs/M2/m2-14-line-splits-in-two.py", "function": "splits", "labels": [], "sha256": "4ab8dfe6dd195bedc5ae7d569ec6bb467ccd3bbaa4260a925a329489aa940a1c", "kind": "graph", "alt": "A piece of a powder pattern between 44.4 and 46 degrees, above and below. Above, the cube at 140 degrees Celsius has one line at 45.19 degrees. Below, at 25 degrees Celsius, there are two lines, a small one at 44.86 for the long edge and one of twice the height at 45.40 for the two short edges. At the right a cube and a box that is a little higher."}</metadata>
+<!-- figure m2-14-line-splits-in-two from figs/M2/m2-14-line-splits-in-two.py, function splits; fig:flp-splits -->
+<metadata id="m3-figure">{"name": "m2-14-line-splits-in-two", "source": "figs/M2/m2-14-line-splits-in-two.py", "function": "splits", "labels": ["fig:flp-splits"], "sha256": "4ab8dfe6dd195bedc5ae7d569ec6bb467ccd3bbaa4260a925a329489aa940a1c", "kind": "graph", "alt": "A piece of a powder pattern between 44.4 and 46 degrees, above and below. Above, the cube at 140 degrees Celsius has one line at 45.19 degrees. Below, at 25 degrees Celsius, there are two lines, a small one at 44.86 for the long edge and one of twice the height at 45.40 for the two short edges. At the right a cube and a box that is a little higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

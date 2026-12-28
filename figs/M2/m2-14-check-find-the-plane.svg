@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure m2-14-check-find-the-plane from figs/M2/m2-14-check-find-the-plane.py, function plane; no label -->
-<metadata id="m3-figure">{"name": "m2-14-check-find-the-plane", "source": "figs/M2/m2-14-check-find-the-plane.py", "function": "plane", "labels": [], "sha256": "e905e788b25e8e7fafab0b441267453115aba807abf49abafa282694384a3f6e", "kind": "drawing", "alt": "A field of equal dots in rows that rise a little to the right. Four dashed lines with the letters K, L, M and N run through it. Along one of them the slanting columns of dots change their direction."}</metadata>
+<!-- figure m2-14-check-find-the-plane from figs/M2/m2-14-check-find-the-plane.py, function plane; fig:flp-check-plane -->
+<metadata id="m3-figure">{"name": "m2-14-check-find-the-plane", "source": "figs/M2/m2-14-check-find-the-plane.py", "function": "plane", "labels": ["fig:flp-check-plane"], "sha256": "e905e788b25e8e7fafab0b441267453115aba807abf49abafa282694384a3f6e", "kind": "drawing", "alt": "A field of equal dots in rows that rise a little to the right. Four dashed lines with the letters K, L, M and N run through it. Along one of them the slanting columns of dots change their direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

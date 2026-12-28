@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure m2-14-problem-two-forms from figs/M2/m2-14-problem-two-forms.py, function forms; no label -->
-<metadata id="m3-figure">{"name": "m2-14-problem-two-forms", "source": "figs/M2/m2-14-problem-two-forms.py", "function": "forms", "labels": [], "sha256": "c9277d9b3859a8900d7c1d48dd0370c0da8b82f1e73f84aca6ee48e112655361", "kind": "graph", "alt": "Two falling lines on a sheet with squares, from 200 to 600 kelvin. The line K goes from minus 6 to minus 18 kilojoules per mole, the line L from minus 4 to minus 20."}</metadata>
+<!-- figure m2-14-problem-two-forms from figs/M2/m2-14-problem-two-forms.py, function forms; fig:flp-problem-forms -->
+<metadata id="m3-figure">{"name": "m2-14-problem-two-forms", "source": "figs/M2/m2-14-problem-two-forms.py", "function": "forms", "labels": ["fig:flp-problem-forms"], "sha256": "c9277d9b3859a8900d7c1d48dd0370c0da8b82f1e73f84aca6ee48e112655361", "kind": "graph", "alt": "Two falling lines on a sheet with squares, from 200 to 600 kelvin. The line K goes from minus 6 to minus 18 kilojoules per mole, the line L from minus 4 to minus 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

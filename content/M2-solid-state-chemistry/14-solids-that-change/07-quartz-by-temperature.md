@@ -31,7 +31,7 @@ You know the end of the story: quartz grows, and at 573 °C it jumps. But *how m
 **Your work.**
 
 1. **Look.** Read down the column of $a$ without a calculator. Where does it hurry, and where does it stop?
-2. **Three volumes.** The base of the cell is a rhombus, so $V = \num{0.86603}\,a^2c$. Fill the three gaps. Keep five digits.
+2. **Three volumes.** The base of the cell is a rhombus, so $V = 0.86603\,a^2c$. Fill the three gaps. Keep five digits.
 3. **Change the scale.** Divide each value of a column by the first one in it, and multiply by 100. Now $a$, $c$ and $V$ fit on one sheet.
 4. *Draw* all three against the temperature, on the sheet of @fig:flp-lab-sheet or on your own. Lay a smooth curve through each row of points.
 5. **Mark.** Draw a line straight up where the cold form ends. Between which two records does it lie? Can you say more exactly?

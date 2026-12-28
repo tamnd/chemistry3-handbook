@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure m2-14-two-ways-to-lean from figs/M2/m2-14-two-ways-to-lean.py, function ways; no label -->
-<metadata id="m3-figure">{"name": "m2-14-two-ways-to-lean", "source": "figs/M2/m2-14-two-ways-to-lean.py", "function": "ways", "labels": [], "sha256": "c96534d5c7e133c819f57fc449552ea63e67101eb38a87a465c82b8c6e0bd30b", "kind": "drawing", "alt": "Left a net of upright squares, the hot form. An arrow leads to the right, where the same net is cold: above a red line all cells lean to the right, below it they lean the other way, and both parts share the row of atoms on the line."}</metadata>
+<!-- figure m2-14-two-ways-to-lean from figs/M2/m2-14-two-ways-to-lean.py, function ways; fig:flp-two-ways -->
+<metadata id="m3-figure">{"name": "m2-14-two-ways-to-lean", "source": "figs/M2/m2-14-two-ways-to-lean.py", "function": "ways", "labels": ["fig:flp-two-ways"], "sha256": "c96534d5c7e133c819f57fc449552ea63e67101eb38a87a465c82b8c6e0bd30b", "kind": "drawing", "alt": "Left a net of upright squares, the hot form. An arrow leads to the right, where the same net is cold: above a red line all cells lean to the right, below it they lean the other way, and both parts share the row of atoms on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

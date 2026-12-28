@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-14-grey-spreads from figs/M2/m2-14-grey-spreads.py, function spreads; no label -->
-<metadata id="m3-figure">{"name": "m2-14-grey-spreads", "source": "figs/M2/m2-14-grey-spreads.py", "function": "spreads", "labels": [], "sha256": "db14bfe505788c47c8fbc5f8ea535708e98db73f7d417123d97b1eefe4338af0", "kind": "graph", "alt": "Left, the share of grey tin against time in weeks. Each curve is flat at first, then steep, then flat again at 100 percent. With a tenth of the seed the same curve comes 1.2 weeks later, with a hundredth 2.3 weeks later. Right, a plate with a few grey spots after three weeks, half grey after four and a half, and all grey after six."}</metadata>
+<!-- figure m2-14-grey-spreads from figs/M2/m2-14-grey-spreads.py, function spreads; fig:flp-spreads -->
+<metadata id="m3-figure">{"name": "m2-14-grey-spreads", "source": "figs/M2/m2-14-grey-spreads.py", "function": "spreads", "labels": ["fig:flp-spreads"], "sha256": "db14bfe505788c47c8fbc5f8ea535708e98db73f7d417123d97b1eefe4338af0", "kind": "graph", "alt": "Left, the share of grey tin against time in weeks. Each curve is flat at first, then steep, then flat again at 100 percent. With a tenth of the seed the same curve comes 1.2 weeks later, with a hundredth 2.3 weeks later. Right, a plate with a few grey spots after three weeks, half grey after four and a half, and all grey after six."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

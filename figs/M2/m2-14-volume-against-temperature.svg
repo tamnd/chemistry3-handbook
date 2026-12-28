@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.98pt" height="191.07pt" viewBox="0 0 357.98 191.07">
-<!-- figure m2-14-volume-against-temperature from figs/M2/m2-14-volume-against-temperature.py, function volume; no label -->
-<metadata id="m3-figure">{"name": "m2-14-volume-against-temperature", "source": "figs/M2/m2-14-volume-against-temperature.py", "function": "volume", "labels": [], "sha256": "b8bc8e92cbf3f1d0cb0477347f607d705cc566bdcd7a37abde506839a92d2fcc", "kind": "graph", "alt": "Two graphs with one scale of volume from 98 to 130 percent. Left, quartz: the points rise slowly from 100 at room temperature to 104 near 573 degrees, with a small step, and then run flat. Right, tin: the volume falls from 126 percent to 100 in one large step at 13 degrees."}</metadata>
+<!-- figure m2-14-volume-against-temperature from figs/M2/m2-14-volume-against-temperature.py, function volume; fig:flp-volume -->
+<metadata id="m3-figure">{"name": "m2-14-volume-against-temperature", "source": "figs/M2/m2-14-volume-against-temperature.py", "function": "volume", "labels": ["fig:flp-volume"], "sha256": "b8bc8e92cbf3f1d0cb0477347f607d705cc566bdcd7a37abde506839a92d2fcc", "kind": "graph", "alt": "Two graphs with one scale of volume from 98 to 130 percent. Left, quartz: the points rise slowly from 100 at room temperature to 104 near 573 degrees, with a small step, and then run flat. Right, tin: the volume falls from 126 percent to 100 in one large step at 13 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

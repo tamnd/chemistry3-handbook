@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure m2-14-vibration-gets-slow from figs/M2/m2-14-vibration-gets-slow.py, function soft; no label -->
-<metadata id="m3-figure">{"name": "m2-14-vibration-gets-slow", "source": "figs/M2/m2-14-vibration-gets-slow.py", "function": "soft", "labels": [], "sha256": "a42e2d48c18d9ce76bbb26137aa89d25d1eec34b9e792335ddcb70950a3651a4", "kind": "graph", "alt": "Left, a model: the frequency of a vibration against the distance in temperature from the change. It is 100 percent at 100 degrees above, 50 percent at 25 degrees and zero at the change. Right, measured: the turn of the tetrahedra in quartz falls from 16 degrees at 25 degrees Celsius to 8 degrees at 565 and then jumps to zero."}</metadata>
+<!-- figure m2-14-vibration-gets-slow from figs/M2/m2-14-vibration-gets-slow.py, function soft; fig:flp-soft -->
+<metadata id="m3-figure">{"name": "m2-14-vibration-gets-slow", "source": "figs/M2/m2-14-vibration-gets-slow.py", "function": "soft", "labels": ["fig:flp-soft"], "sha256": "a42e2d48c18d9ce76bbb26137aa89d25d1eec34b9e792335ddcb70950a3651a4", "kind": "graph", "alt": "Left, a model: the frequency of a vibration against the distance in temperature from the change. It is 100 percent at 100 degrees above, 50 percent at 25 degrees and zero at the change. Right, measured: the turn of the tetrahedra in quartz falls from 16 degrees at 25 degrees Celsius to 8 degrees at 565 and then jumps to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
