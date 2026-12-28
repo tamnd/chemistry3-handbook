@@ -39,7 +39,7 @@ The **embodied energy** $H_\mathrm{m}$ of a material is the energy from fuels an
 $$ Q_\mathrm{make} = m\,H_\mathrm{m} . $$ {#eq:las-bill}
 :::
 
-The name is a little misleading. Nothing of this energy can be taken out of the rod again. It is like the hours that a teacher has put into you. They are gone, and still they are behind everything that you can do.
+The name is a little misleading. Most of this energy can never be taken out of the rod again (@mis:las-still-inside). It is like the hours that a teacher has put into you. They are gone, and still they are behind everything that you can do.
 
 ::: figure fig:las-energy-of-a-kilogram {fig=m3-14-energy-of-a-kilogram width=1}
 The energy behind one kilogram of eleven materials, on a scale with powers of ten. The dots are for the materials as they are sold or made new, computed or counted in the sources [@wikipediaembodiedenergy2026; @nuss2014; @eslamifarsani2026; @epawarmconstruction2023].

@@ -32,7 +32,7 @@ You know this kind of falling from the half-life in Volume P4, and from the can 
 
 Is the circle worth it, then? Yes, and here is a better way to see it. Ask how often an atom serves before it is lost. It serves once for sure, a second time with the chance 0.855, a third time with $0.855^2$. The sum of all is
 
-$$ 1 + 0.855 + 0.855^2 + \ldots = \frac{1}{1 - 0.855} = 6.9 . $$
+$$ 1 + 0.855 + 0.855^2 + \cdots = \frac{1}{1 - 0.855} = 6.9 . $$
 
 One digging gives almost seven uses. With half of the metal collected it would be only $1/(1 - 0.475) = 1.9$. @fig:las-left-after-rounds shows how much the collecting decides.
 
@@ -101,7 +101,7 @@ What one gets back from four bins. The energies and the share that is kept in on
 - **Paper.** The fibres of wood are used again, not their molecules. Each round breaks some of them, and the short ones are washed away. Of old office paper only 60 percent come back as paper.
 - **Plastic.** Each hot screw cuts some chains (@sec:lif-screw). A net of bonds, as in a rubber tyre or in the resin around carbon fibres, does not melt at all (@sec:lif-nets).
 
-The last word hurts a champion. The rod of carbon fibre was the lightest pole and had a small bill. What happens at its end? One can grind it, and gets short bits that still carry some resin and are much weaker than the fibre was. There are chemical ways that free the long fibre and keep most of its strength, but few plants use them so far [@eslamifarsani2026]. The dust of such fibres itches on the skin and does harm to the lungs, so nobody cuts or grinds them at home. When you choose a material for the bridge between two seats of a plane, its end stands in the bill too.
+The last word hurts a champion. The rod of carbon fibre was the lightest pole and had a small bill. What happens at its end? One can grind it, and gets short bits that still carry some resin and are much weaker than the fibre was. There are chemical ways that free the long fibre and keep most of its strength, but to do it in large plants is still hard and dear [@eslamifarsani2026]. The dust of such fibres itches on the skin and does harm to the lungs, so nobody cuts or grinds them at home. When you choose a material for the bridge between two seats of a plane, its end stands in the bill too.
 
 ::: check chk:las-back
 1. @fig:las-check-guest shows two melts, each with one guest. In which one can oxygen take the guest away?

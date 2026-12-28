@@ -51,7 +51,7 @@ For one kilogram this is $22.8/0.1148 = \qty{199}{kJ}$, or 0.20 MJ. The real bil
 The least work for one mole against the share $x$ of the guest, a straight line on this axis. From one atom in a hundred to one in a million it only becomes three times larger. A model of an ideal mixture at 25 °C.
 :::
 
-So why is the gram dear? Because nobody can call the indium atoms by name. A plant must move *everything* that is in the heap, in order to reach a few atoms. Say an average atom of the heap weighs 50 g/mol. Then there are $10^4 \times 50/114.8 = 4400$ g of heap for each gram of indium. Spread the 1720 MJ of one kilogram over these 4.4 t, and it is 0.4 MJ for each kilogram that was moved. That is little. It is less than the energy that melts a kilogram of aluminium from scrap.
+So why is the gram dear? Because nobody can call the indium atoms by name. A plant must move *everything* that is in the heap to reach a few atoms. Say an average atom of the heap weighs 50 g/mol. Then there are $10^4 \times 50/114.8 = 4400$ g of heap for each gram of indium. Spread the 1720 MJ of one kilogram over these 4.4 t, and it is 0.4 MJ for each kilogram that was moved. That is little. It is less than the energy that melts a kilogram of aluminium from scrap.
 
 There you have it. *Nature asks for the logarithm of the thinness, and the plant pays for the thinness itself.* A guest that is ten times rarer needs ten times as much heap for each gram, and only 5.7 kJ/mol more of least work. How metals are really taken out of old devices is work for plants with filters and trained people, and we leave it there. It makes dust and vapours that are poisons.
 
