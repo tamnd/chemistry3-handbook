@@ -16,7 +16,7 @@ Nó không lấy giá trị nào cả. Hãy coi mặt ngoài của chiếc kẹp
 
 Bây giờ giả sử sắt nhường nhanh hơn oxygen nhận. Khi ấy electron dồn lại, và điện thế của kim loại giảm. Từ Chương 7 bạn biết việc ấy dẫn đến đâu: điện thế thấp hơn làm mọi sự nhường chậm lại và mọi sự nhận nhanh lên. Giả sử ngược lại thì kim loại cạn dần electron, điện thế của nó tăng, và sự nhường nhanh lên. Trong cả hai trường hợp, điện thế đi tới điểm mà hai luồng bằng nhau. Nó dừng ở đó.
 
-Việc này mất bao lâu? Mặt ngoài của kim loại giữ vài chục microculông trên một xentimét vuông cho mỗi vôn (Chương 4). Một dòng vài micrôampe mang đủ số ấy trong vài giây. Vì thế một chiếc kẹp mới tìm được điện thế của mình rất nhanh, và sau đó chỉ còn nhích chậm, trong lúc nước và mặt kim loại thay đổi.
+Việc này mất bao lâu? Mặt ngoài của kim loại giữ vài chục micrôculông trên một xentimét vuông cho mỗi vôn (Chương 4). Một dòng vài micrôampe mang đủ số ấy trong vài giây. Vì thế một chiếc kẹp mới tìm được điện thế của mình rất nhanh, và sau đó chỉ còn nhích chậm, trong lúc nước và mặt kim loại thay đổi.
 
 ::: definition def:pou-mixed-potential (Thế hỗn hợp) {lean="none: một định nghĩa"}
 **Thế hỗn hợp** của một kim loại là điện thế mà ở đó dòng điện của mọi phản ứng trên mặt nó cộng lại bằng không, dù không phản ứng nào trong số đó đang nghỉ.

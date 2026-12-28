@@ -1,7 +1,7 @@
 ---
 title: Bốn chiếc kẹp trong một tuần
 source: content/P7-electrochemistry/12-rust-and-its-map/07-four-clips.md
-source_hash: db68c508
+source_hash: 4bdd869f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
