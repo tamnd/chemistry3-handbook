@@ -1,0 +1,15 @@
+key: omenn1996
+type: article
+authors: [Gilbert S. Omenn, Gary E. Goodman, Mark D. Thornquist, John Balmes, Mark R. Cullen, Andrew Glass, James P. Keogh, Frank L. Meyskens, Barbara Valanis, James H. Williams, Scott Barnhart, Samuel Hammar]
+title: "Effects of a Combination of Beta Carotene and Vitamin A on Lung Cancer and Cardiovascular Disease"
+journal: "New England Journal of Medicine"
+volume: 334
+number: 18
+year: 1996
+pages: "1150-1155"
+doi: 10.1056/NEJM199605023341802
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read, at Europe PMC. 18,314 people, 388 new lung cancers in 73,135 person-years, relative risk 1.28 (1.04 to 1.57). Stopped 21 months early."
+uses:
+  E3/14: "A pill that was hoped to protect and did harm."
