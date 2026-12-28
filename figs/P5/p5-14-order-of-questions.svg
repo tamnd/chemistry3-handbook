@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.54pt" height="244.53pt" viewBox="0 0 362.54 244.53">
-<!-- figure p5-14-order-of-questions from figs/P5/p5-14-order-of-questions.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-order-of-questions", "source": "figs/P5/p5-14-order-of-questions.py", "function": "draw", "labels": [], "sha256": "95715309095279e5db894be8630105571d1a075f96f5335399bd33fd4a4ee7dc", "kind": "map", "alt": "Six boxes in a column with arrows down. Is it a good spectrum, which jobs, teeth and how far apart, a needle, what is missing, and at the end the names. Beside each box stands what it tells you. From the first box an arrow goes to the words measure again."}</metadata>
+<!-- figure p5-14-order-of-questions from figs/P5/p5-14-order-of-questions.py, function draw; fig:unk-order -->
+<metadata id="m3-figure">{"name": "p5-14-order-of-questions", "source": "figs/P5/p5-14-order-of-questions.py", "function": "draw", "labels": ["fig:unk-order"], "sha256": "f82cb1fd5eb1ac2ea1f891e7724617f015c72de07262ceab70f3f05eeb06334a", "kind": "map", "alt": "Six boxes in a column with arrows down. Is it a good spectrum, which jobs, teeth and how far apart, a needle, what is missing, and at the end the names. Beside each box stands what it tells you. From the first box an arrow goes to the words measure again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

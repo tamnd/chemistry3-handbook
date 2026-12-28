@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure p5-14-floor-that-bends from figs/P5/p5-14-floor-that-bends.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-floor-that-bends", "source": "figs/P5/p5-14-floor-that-bends.py", "function": "draw", "labels": [], "sha256": "16885c19a58611d65f91095fefd67bf24af2a0cd0c03f7a668499a7e57170145", "kind": "graph", "alt": "Left: a curve from 1900 to 2700 that sinks to a wide valley near 2380, with a comb of fine teeth near 2143 on its flank. A dashed curve goes along its upper edge. Right: the same curve divided by the dashed one. It is flat, and only the teeth are left."}</metadata>
+<!-- figure p5-14-floor-that-bends from figs/P5/p5-14-floor-that-bends.py, function draw; fig:unk-floor -->
+<metadata id="m3-figure">{"name": "p5-14-floor-that-bends", "source": "figs/P5/p5-14-floor-that-bends.py", "function": "draw", "labels": ["fig:unk-floor"], "sha256": "069ed07efe24e7966dc4c3b0730aba8474d6a448089101b7f4220d0b1605e366", "kind": "graph", "alt": "Left: a curve from 1900 to 2700 that sinks to a wide valley near 2380, with a comb of fine teeth near 2143 on its flank. A dashed curve goes along its upper edge. Right: the same curve divided by the dashed one. It is flat, and only the teeth are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.65pt" height="255.87pt" viewBox="0 0 369.65 255.87">
-<!-- figure p5-14-data-blind-five from figs/P5/p5-14-data-blind-five.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-data-blind-five", "source": "figs/P5/p5-14-data-blind-five.py", "function": "draw", "labels": [], "sha256": "1c7dff8f2e5336ea441c8d7f9448423158013fa6d124a449479630b1cc70181f", "kind": "graph", "alt": "Six strips with the numbers 1 to 6. Strip 1 is deep near 730 with fine teeth at both sides. Strip 2 has large pairs of teeth from 2660 to 3060 with a hole near 2886. Strip 3 has very fine teeth with a hole near 2562. Strip 4 has lines without order. Strip 5 has large teeth from 2390 to 2790 with a hole near 2558. Strip 6 is a plate with teeth on both sides of a lamp."}</metadata>
+<!-- figure p5-14-data-blind-five from figs/P5/p5-14-data-blind-five.py, function draw; fig:unk-blind -->
+<metadata id="m3-figure">{"name": "p5-14-data-blind-five", "source": "figs/P5/p5-14-data-blind-five.py", "function": "draw", "labels": ["fig:unk-blind"], "sha256": "1c7dff8f2e5336ea441c8d7f9448423158013fa6d124a449479630b1cc70181f", "kind": "graph", "alt": "Six strips with the numbers 1 to 6. Strip 1 is deep near 730 with fine teeth at both sides. Strip 2 has large pairs of teeth from 2660 to 3060 with a hole near 2886. Strip 3 has very fine teeth with a hole near 2562. Strip 4 has lines without order. Strip 5 has large teeth from 2390 to 2790 with a hole near 2558. Strip 6 is a plate with teeth on both sides of a lamp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

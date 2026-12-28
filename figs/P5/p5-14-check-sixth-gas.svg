@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure p5-14-check-sixth-gas from figs/P5/p5-14-check-sixth-gas.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-check-sixth-gas", "source": "figs/P5/p5-14-check-sixth-gas.py", "function": "draw", "labels": [], "sha256": "510b134d98161c5eb35e18d7077e8b7d8ce6e588cb920d46b8ead75e152160a9", "kind": "graph", "alt": "Two rows over one axis from 500 to 3000. Above, Raman light: two lines at 1285 and 1388. Below, infrared light: two gaps at 668 and 2349."}</metadata>
+<!-- figure p5-14-check-sixth-gas from figs/P5/p5-14-check-sixth-gas.py, function draw; fig:unk-check-sixth -->
+<metadata id="m3-figure">{"name": "p5-14-check-sixth-gas", "source": "figs/P5/p5-14-check-sixth-gas.py", "function": "draw", "labels": ["fig:unk-check-sixth"], "sha256": "a8321ed7e0b52fefb8a5a2e8a995f11f4fdb479a0c2e857bc99d3c06d9acf839", "kind": "graph", "alt": "Two rows over one axis from 500 to 3000. Above, Raman light: two lines at 1285 and 1388. Below, infrared light: two gaps at 668 and 2349."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

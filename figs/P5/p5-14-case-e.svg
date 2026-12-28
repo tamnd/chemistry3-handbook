@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure p5-14-case-e from figs/P5/p5-14-case-e.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-case-e", "source": "figs/P5/p5-14-case-e.py", "function": "draw", "labels": [], "sha256": "cabdd646f66d55f26e9ef536fcdd8ace6caa6d9e3cd21890981f80bf2b0aa298", "kind": "graph", "alt": "The darkness of a photographic plate against the Raman shift, from minus 170 to 170. A broad dark place in the middle is the lamp. On both sides stand teeth in turn strong and weak. Marks show five strong teeth on each side, at 59, 75, 91, 107 and 122."}</metadata>
+<!-- figure p5-14-case-e from figs/P5/p5-14-case-e.py, function draw; fig:unk-case-e -->
+<metadata id="m3-figure">{"name": "p5-14-case-e", "source": "figs/P5/p5-14-case-e.py", "function": "draw", "labels": ["fig:unk-case-e"], "sha256": "4fe3db0a3abbefd2735a399c6a6c6fd554992f69b1d6cb85e7acff885a81c5f6", "kind": "graph", "alt": "The darkness of a photographic plate against the Raman shift, from minus 170 to 170. A broad dark place in the middle is the lamp. On both sides stand teeth in turn strong and weak. Marks show five strong teeth on each side, at 59, 75, 91, 107 and 122."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

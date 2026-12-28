@@ -12,11 +12,11 @@ def best(gas):
 
 
 ROWS = [best(g) for g in ("HCl", "CO", "NH3", "C2H2", "HBr")]
-assert [r[2] for r in ROWS] == ["0.42", "0.23", "0.14", "0.04", "0.01"], ROWS
+assert [r[2] for r in ROWS] == ["0.42", "0.23", "0.14", "0.01", "0.01"], ROWS
 
 
 @figure("p5-14-library-always-answers", size=(FULL, H), kind="drawing",
-        alt="A table with three columns: the gas in the tube, the best name of a library that does not have this gas, and the match number. Hydrogen chloride is called methane with 0.42, carbon monoxide is called nitrous oxide with 0.23, ammonia is called water with 0.14, acetylene is called methane with 0.04, hydrogen bromide is called carbon dioxide with 0.01.")
+        alt="A table with three columns: the gas in the tube, the best name of a library that does not have this gas, and the match number. Hydrogen chloride is called methane with 0.42, carbon monoxide is called nitrous oxide with 0.23, ammonia is called water with 0.14, acetylene is called carbon dioxide with 0.01, hydrogen bromide is called carbon dioxide with 0.01.")
 def draw(c):
     page(c, FULL, H)
     table(c, (0.4, 5.0, 10.0), 4.95, ("in the tube", "first name on the list", "match number"), ROWS, step=0.7)

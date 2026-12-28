@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure p5-14-area-to-amount from figs/P5/p5-14-area-to-amount.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-area-to-amount", "source": "figs/P5/p5-14-area-to-amount.py", "function": "draw", "labels": [], "sha256": "ca84800d0f3d05dabee62e979578d65e46e18ca524b2be06cd70f091f8e57b9c", "kind": "graph", "alt": "The area of a line against the amount of the gas. Five open rings at 2, 4, 6, 8 and 10 units lie on a straight line through zero. A dashed way goes from the area 0.264 on the left to the line and down to 5.3 units."}</metadata>
+<!-- figure p5-14-area-to-amount from figs/P5/p5-14-area-to-amount.py, function draw; fig:unk-area -->
+<metadata id="m3-figure">{"name": "p5-14-area-to-amount", "source": "figs/P5/p5-14-area-to-amount.py", "function": "draw", "labels": ["fig:unk-area"], "sha256": "b59b4d238519f6049a5f68b5b8ce63699597cec7dbda761b2fbaa7868d0d6a11", "kind": "graph", "alt": "The area of a line against the amount of the gas. Five open rings at 2, 4, 6, 8 and 10 units lie on a straight line through zero. A dashed way goes from the area 0.264 on the left to the line and down to 5.3 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

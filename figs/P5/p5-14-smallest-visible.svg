@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure p5-14-smallest-visible from figs/P5/p5-14-smallest-visible.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-smallest-visible", "source": "figs/P5/p5-14-smallest-visible.py", "function": "draw", "labels": [], "sha256": "47df1f8c8b051d4450ed465bdc9da90f5d054b6b7b6db6b697d80f33872461ce", "kind": "graph", "alt": "Three curves with the same noise. A line in the middle is 1.5, 3 and 6 times as high as the noise. A dashed line stands at three times the noise. Below stand the words found in 7, in 50 and in 100 of 100 tries."}</metadata>
+<!-- figure p5-14-smallest-visible from figs/P5/p5-14-smallest-visible.py, function draw; fig:unk-smallest -->
+<metadata id="m3-figure">{"name": "p5-14-smallest-visible", "source": "figs/P5/p5-14-smallest-visible.py", "function": "draw", "labels": ["fig:unk-smallest"], "sha256": "47df1f8c8b051d4450ed465bdc9da90f5d054b6b7b6db6b697d80f33872461ce", "kind": "graph", "alt": "Three curves with the same noise. A line in the middle is 1.5, 3 and 6 times as high as the noise. A dashed line stands at three times the noise. Below stand the words found in 7, in 50 and in 100 of 100 tries."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

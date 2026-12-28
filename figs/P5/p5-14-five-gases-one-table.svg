@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.88pt" height="154.87pt" viewBox="0 0 365.88 154.87">
-<!-- figure p5-14-five-gases-one-table from figs/P5/p5-14-five-gases-one-table.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-five-gases-one-table", "source": "figs/P5/p5-14-five-gases-one-table.py", "function": "draw", "labels": [], "sha256": "1d5e16f14e91228ae8aa0f7d7dc12338b0c1e6ab9318b562385ce03350b1ab4c", "kind": "drawing", "alt": "A table with five rows. A: place 2143, teeth 3.8, no needle, carbon monoxide. B: 931 and 966, teeth about 19, two needles, ammonia. C: 668 and 2349, teeth 1.6, a needle at 668, carbon dioxide. D: 1306 and 3017, teeth 9 to 11, two needles, methane. E: nothing in infrared light, 2330 in Raman light, strong teeth 15.8, nitrogen."}</metadata>
+<!-- figure p5-14-five-gases-one-table from figs/P5/p5-14-five-gases-one-table.py, function draw; fig:unk-five-table -->
+<metadata id="m3-figure">{"name": "p5-14-five-gases-one-table", "source": "figs/P5/p5-14-five-gases-one-table.py", "function": "draw", "labels": ["fig:unk-five-table"], "sha256": "796f31fb7b313bd2a34ff09cd9003b3dcf969027847c49b33f7ba0d35c87c067", "kind": "drawing", "alt": "A table with five rows. A: place 2143, teeth 3.8, no needle, carbon monoxide. B: 931 and 966, teeth about 19, two needles, ammonia. C: 668 and 2349, teeth 1.6, a needle at 668, carbon dioxide. D: 1306 and 3017, teeth 9 to 11, two needles, methane. E: nothing in infrared light, 2330 in Raman light, strong teeth 15.8, nitrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.04pt" height="242.15pt" viewBox="0 0 364.04 242.15">
-<!-- figure p5-14-report-on-one-page from figs/P5/p5-14-report-on-one-page.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-report-on-one-page", "source": "figs/P5/p5-14-report-on-one-page.py", "function": "draw", "labels": [], "sha256": "2ea305002291c9f8fc0e75511601d3f9f924a0662b08c920f268995a0247336a", "kind": "drawing", "alt": "A page with seven rows. What was measured, is it good, what I saw, the suspects, two witnesses, what it is not, what I do not know. Beside each stands a short text for bottle A."}</metadata>
+<!-- figure p5-14-report-on-one-page from figs/P5/p5-14-report-on-one-page.py, function draw; fig:unk-report -->
+<metadata id="m3-figure">{"name": "p5-14-report-on-one-page", "source": "figs/P5/p5-14-report-on-one-page.py", "function": "draw", "labels": ["fig:unk-report"], "sha256": "218de2d58c870c4036f578776b7af309a52ae9f2595855bfbb00fc1bcefcc88a", "kind": "drawing", "alt": "A page with seven rows. What was measured, is it good, what I saw, the suspects, two witnesses, what it is not, what I do not know. Beside each stands a short text for bottle A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
