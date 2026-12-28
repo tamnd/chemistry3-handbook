@@ -1,0 +1,52 @@
+# T4, chapter 8. A model of the rock of the world, sorted by its cost: rock that pays = (300 + new finds) p^3 / (p^3 + 145.1^3), in billion tonnes, p in dollars a tonne.
+# Only two points have a source: 74 billion tonnes at about 100 dollars, and more than 300 billion in all (usgsphosphate2025). A year uses 0.24 billion tonnes.
+# The still picture is figs/T4/t4-08-reserve-over-use.py.
+inputs:
+  - key: price
+    label: {en: "Price of the rock, dollars a tonne", vi: "Giá quặng, đô la mỗi tấn"}
+    min: 20
+    max: 250
+    step: 5
+    start: 100
+  - key: found
+    label: {en: "Rock that is found new, billion tonnes", vi: "Quặng mới tìm thấy, tỉ tấn"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+readout:
+  - key: reserve
+    label: {en: "Reserve", vi: "Trữ lượng"}
+    unit: {en: "billion tonnes", vi: "tỉ tấn"}
+    digits: 0
+  - key: years
+    label: {en: "Reserve divided by the use of 2024", vi: "Trữ lượng chia cho lượng dùng năm 2024"}
+    unit: {en: "years", vi: "năm"}
+    digits: 0
+  - key: rest
+    label: {en: "Known, but it does not pay", vi: "Đã biết, nhưng không có lãi"}
+    unit: {en: "billion tonnes", vi: "tỉ tấn"}
+    digits: 0
+say:
+  low:
+    en: "The price fell, and the reserve fell with it. No stone has left the ground."
+    vi: "Giá giảm, và trữ lượng giảm theo. Không hòn đá nào rời khỏi lòng đất."
+  today:
+    en: "The world of 2024 in this model. Move the price first, and then the finds."
+    vi: "Thế giới năm 2024 trong mô hình này. Hãy đổi giá trước, rồi đến lượng mới tìm thấy."
+  high:
+    en: "A higher price, and rock that was too dear to dig is a reserve now. Nobody has found anything."
+    vi: "Giá cao hơn, và quặng từng quá đắt để đào nay thành trữ lượng. Không ai tìm thấy gì mới."
+  found:
+    en: "New rock at the old cost. Most of a find does not pay at once, so it does not count as a reserve."
+    vi: "Quặng mới với chi phí như cũ. Phần lớn chưa có lãi ngay, nên không được tính là trữ lượng."
+# By hand: 100^3 / (100^3 + 145.1^3) = 1 / 4.054936 = 0.246613, times 300 = 73.98, divided by 0.24 = 308.
+checks:
+  - in: {price: 100, found: 0}
+    out: {reserve: 73.98388952, years: 308.26620634, rest: 226.01611048, say: today}
+  - in: {price: 60, found: 0}
+    out: {reserve: 19.81083798, years: 82.54515825, say: low}
+  - in: {price: 150, found: 0}
+    out: {reserve: 157.46655425, years: 656.11064273, say: high}
+  - in: {price: 200, found: 100}
+    out: {reserve: 289.463435488601, years: 1206.09764787, rest: 110.536564511399, say: found}
