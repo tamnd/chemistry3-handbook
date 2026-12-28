@@ -72,7 +72,7 @@ $$ a_\mathrm{w} = \qty{0.911}{}\,\mathrm{e}^{-\qty{6.78}{} \times \qty{0.089}{}^
 Mứt thật được nấu với trái cây chua, và acid tách một phần sucrose thành glucose và fructose. Giả sử một nửa đã bị tách. Mỗi lần tách dùng một phân tử nước và biến một phân tử đường thành hai. Bây giờ có 0,285 mol đường và 1,848 mol nước, và $x_\mathrm{w}$ giảm còn 0,866, chưa kể phần hiệu chỉnh nào. Số gam không đổi. Chỉ là có nhiều phân tử hơn, nên nước rời đi khó hơn. Đàn ong cũng biết mẹo này: mật ong gần như chỉ có glucose và fructose, và hầu như không có sucrose.
 
 ::: example ex:jam-salt (Nước đã no muối)
-100 g nước ở 25 °C hoà tan được 35,9 g muối ăn, không hơn. Hoạt độ bên trên thứ nước ấy là bao nhiêu?
+100 g nước ở 25 °C hoà tan được 35,9 g muối ăn, không hơn. Hoạt độ bên trên thứ nước ấy, dung dịch muối bão hoà, là bao nhiêu?
 
 Đoán trước đã: một đơn vị muối nhẹ hơn một phân tử đường và lại tách thành hai ion. Vậy muối phải thắng mứt, với một nửa khối lượng.
 

@@ -31,8 +31,8 @@ Hãy viết ra trước khi bắt đầu: trong mười hai thứ ấy, bao nhi�
 
 | Vi sinh vật | $a_\mathrm{w}$ thấp nhất | Vi sinh vật | $a_\mathrm{w}$ thấp nhất |
 | --- | ---: | --- | ---: |
-| *Campylobacter jejuni* | 0,987 | *Clostridium botulinum*, type A | 0,935 |
-| *Clostridium botulinum*, type E | 0,97 | *Listeria monocytogenes* | 0,92 |
+| *Campylobacter jejuni* | 0,987 | *Clostridium botulinum*, loại A | 0,935 |
+| *Clostridium botulinum*, loại E | 0,97 | *Listeria monocytogenes* | 0,92 |
 | *Shigella* | 0,96 | *Staphylococcus aureus* | 0,83 |
 | *Escherichia coli* | 0,95 | phần lớn nấm mốc | 0,80 |
 | *Salmonella* | 0,94 | *Aspergillus penicillioides* | 0,585 |
