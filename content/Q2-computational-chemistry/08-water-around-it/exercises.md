@@ -145,7 +145,7 @@ For @exr:sur-first-layer. The layer between two spheres around a chloride ion, d
 :::
 
 ::: exercise exr:sur-same-on-both-sides {level=3 kind=data}
-Another model of water is a box full of molecules with fixed charges. The collection FreeSolv holds such computed values beside the measured ones [@freesolvfile2017; @mobley2014], here in kJ/mol.
+Here are ethanol from the full box of @sec:sur-table and three more molecules from the same collection [@freesolvfile2017; @mobley2014], in kJ/mol.
 
 | Molecule | Measured | Computed |
 | --- | ---: | ---: |
