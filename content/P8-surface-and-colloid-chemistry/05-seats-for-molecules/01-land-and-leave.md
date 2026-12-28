@@ -39,7 +39,7 @@ $$ \text{hits per area and time} = \frac{p}{\sqrt{2\pi m k T}}. $$
 *Plan.* Hits per square metre, then times the area of a seat.
 
 *Work.* One molecule has the mass $m = 0.02801/(6.022\times10^{23}) = 4.65\times10^{-26}$ kg, and $kT = 4.12\times10^{-21}$ J. So
-$$ \frac{10^{5}}{\sqrt{2\pi\times4.65\times10^{-26}\times4.12\times10^{-21}}} = 2.9\times10^{27}\ \text{hits per m}^2\text{ and second}. $$
+$$ \frac{10^{5}}{\sqrt{2\pi\times\qty{4.65}{}\times10^{-26}\times\qty{4.12}{}\times10^{-21}}} = \qty{2.9}{}\times10^{27}\ \text{hits per m}^2\text{ and second}. $$
 A seat has $10^{-19}\ \mathrm{m^2}$, so it is hit $2.9\times10^{8}$ times in a second. That is once in 3.5 ns.
 
 At $10^{-7}$ Pa the pressure is $10^{12}$ times lower. The seat waits $3.5\times10^{-9}\times10^{12} = 3500$ s, about an hour.
