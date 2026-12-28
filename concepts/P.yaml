@@ -2624,7 +2624,7 @@
   term:
     en: Förster energy transfer
     vi: sự truyền năng lượng Förster
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/02-the-sixth-power
   prerequisites: [quenching, excited-state-lifetime]
 - id: forster-radius
   term:
@@ -2632,13 +2632,13 @@
     vi: khoảng cách Förster
   forms:
     en: [Förster distances]
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/02-the-sixth-power
   prerequisites: [forster-transfer]
 - id: dexter-exchange
   term:
     en: Dexter exchange
     vi: sự trao đổi Dexter
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/06-when-they-must-touch
   prerequisites: [forster-transfer, singlet-and-triplet]
 - id: photosensitizer
   term:
@@ -2646,7 +2646,7 @@
     vi: chất nhạy quang
   forms:
     en: [photosensitizers]
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/06-when-they-must-touch
   prerequisites: [intersystem-crossing, dexter-exchange]
 - id: photoacid
   term:
