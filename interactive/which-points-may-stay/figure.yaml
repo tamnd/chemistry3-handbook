@@ -46,18 +46,18 @@ say:
     vi: "Đường thẳng cho C âm, điều đó không có nghĩa. Diện tích này bỏ đi."
 checks:
   - in: {a: 0.05, w: 0.25}
-    out: {q: 9, c: 20.7954, area: 216.5677, r2: 0.99976157, grows: 1, plus: 1, inside: 1, near: 1, say: all}
+    out: {q: 9, c: 20.7954327393686, area: 216.567696764084, r2: 0.999761570881099, grows: 1, plus: 1, inside: 1, near: 1, say: all}
   - in: {a: 0.02, w: 0.23}
-    out: {q: 10, c: 25.4145, area: 209.2353, r2: 0.99680082, grows: 1, plus: 1, inside: 1, near: 1, say: all}
+    out: {q: 10, c: 25.4145373351563, area: 209.235335070639, r2: 0.996800820493661, grows: 1, plus: 1, inside: 1, near: 1, say: all}
   - in: {a: 0.01, w: 0.1}
-    out: {q: 5, c: 62.7295, area: 164.1420, r2: 0.99066965, grows: 1, plus: 1, inside: 0, near: 1, say: some}
+    out: {q: 5, c: 62.7294882011766, area: 164.141999509728, r2: 0.990669646457947, grows: 1, plus: 1, inside: 0, near: 1, say: some}
   - in: {a: 0.05, w: 0.35}
-    out: {q: 11, c: 23.5030, area: 210.9361, r2: 0.99908808, grows: 0, plus: 1, inside: 1, near: 1, say: some}
+    out: {q: 11, c: 23.5030369760986, area: 210.936071859991, r2: 0.999088075107438, grows: 0, plus: 1, inside: 1, near: 1, say: some}
   - in: {a: 0.35, w: 0.35}
-    out: {q: 7, c: -5.7910, area: 148.7024, r2: 0.98734980, grows: 0, plus: 0, inside: 0, near: 0, say: minus}
+    out: {q: 7, c: -5.7910173696162, area: 148.702385266981, r2: 0.987349803079337, grows: 0, plus: 0, inside: 0, near: 0, say: minus}
   - in: {a: 0.35, w: 0.1}
-    out: {q: 2, c: -23.0941, area: 180.8629, r2: 1.00000000, grows: 0, plus: 0, inside: 0, near: 0, say: two}
+    out: {q: 2, c: -23.0940722989732, area: 180.862878975505, r2: 1, grows: 0, plus: 0, inside: 0, near: 0, say: two}
   - in: {a: 0.01, w: 0.35}
-    out: {q: 13, c: 28.6795, area: 207.0644, r2: 0.99589423, grows: 1, plus: 1, inside: 1, near: 1, say: all}
+    out: {q: 13, c: 28.6794745596815, area: 207.064390405765, r2: 0.995894234135135, grows: 1, plus: 1, inside: 1, near: 1, say: all}
   - in: {a: 0.06, w: 0.1}
-    out: {q: 5, c: 22.7772, area: 210.9042, r2: 0.99943617, grows: 1, plus: 1, inside: 0, near: 1, say: some}
+    out: {q: 5, c: 22.7772475016284, area: 210.90416810712, r2: 0.999436167374518, grows: 1, plus: 1, inside: 0, near: 1, say: some}
