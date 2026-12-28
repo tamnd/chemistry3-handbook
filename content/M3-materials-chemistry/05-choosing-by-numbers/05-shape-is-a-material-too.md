@@ -69,7 +69,7 @@ A sheet of office paper cannot carry itself across an opening of 20 cm. It hangs
 
 *Do.*
 
-$$I_\text{flat} = \frac{100 \times 0.1^3}{12} = \qty{0.0083}{mm^4}, \qquad I_\text{waves} = (100 \times 0.1)\,\frac{10^2}{12} = \qty{83}{mm^4}$$
+$$I_\text{flat} = \frac{100 \times \qty{0.1}{}^3}{12} = \qty{0.0083}{mm^4}, \qquad I_\text{waves} = (100 \times \qty{0.1}{})\,\frac{10^2}{12} = \qty{83}{mm^4}$$
 
 The factor is $(h/t)^2 = (10/0.1)^2 = 10{,}000$.
 

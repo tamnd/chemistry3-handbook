@@ -1,0 +1,6 @@
+"limit": "điều kiện"
+"aim": "mục đích"
+"$r$ leaves": "$r$ biến mất"
+"only the job": "chỉ có công việc"
+"only the material": "chỉ có vật liệu"
+"Upper left, the limit: S is 12 pi E r to the fourth over L cubed. Upper right, the aim: m is density times pi r squared L. Arrows lead from both to one equation below: the mass is a bracket that holds only length and stiffness, the job, times density over the root of the modulus, the material.": "Trên bên trái là điều kiện: S bằng 12 pi E r mũ bốn chia cho L lập phương. Trên bên phải là mục đích: m bằng khối lượng riêng nhân pi r bình phương nhân L. Từ cả hai, mũi tên dẫn đến một phương trình ở dưới: khối lượng bằng một dấu ngoặc chỉ chứa chiều dài và độ cứng vững, tức là công việc, nhân với khối lượng riêng chia cho căn của môđun, tức là vật liệu."

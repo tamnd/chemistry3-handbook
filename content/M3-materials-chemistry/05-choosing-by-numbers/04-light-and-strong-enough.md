@@ -27,7 +27,7 @@ Check the unit: $\unit{N}\times\unit{m}/\unit{m^3} = \unit{N/m^2}$. And now put 
 
 *Do.*
 
-$$\sigma = \frac{100 \times 0.50}{\pi \times (3.59\times10^{-3})^3}\ \unit{N/m^2} = \qty{344}{MPa}$$
+$$\sigma = \frac{100 \times \qty{0.50}{}}{\pi \times (\qty{3.59e-3}{})^3}\ \unit{N/m^2} = \qty{344}{MPa}$$
 
 This is far above 248 MPa. The skin yields, and the pole stays bent.
 

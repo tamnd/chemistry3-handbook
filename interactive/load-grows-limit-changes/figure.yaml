@@ -2,28 +2,28 @@
 # m = rho pi L (4 F L^3 / (48 d E pi))^(1/2) for the stiffness and rho pi L (F L / (pi s))^(2/3) for the strength. Values of data/M3/map-of-solids. The still picture is figs/M3/m3-05-load-grows-limit-changes.py.
 inputs:
   - key: metal
-    label: {en: "Metal: 1 steel, 2 aluminium, 3 magnesium, 4 titanium alloy", vi: "Kim loại: 1 thép, 2 nhôm, 3 magie, 4 hợp kim titan"}
+    label: {en: "Metal: 1 steel, 2 aluminium, 3 magnesium, 4 titanium alloy", vi: "Kim loại: 1 thép, 2 nhôm, 3 magnesium, 4 titanium (hợp kim)"}
     min: 1
     max: 4
     step: 1
     start: 2
   - key: power
-    label: {en: "Load in newtons, power of ten", vi: "Tải trọng tính bằng niutơn, lũy thừa của 10"}
+    label: {en: "Load in newtons, power of ten", vi: "Tải tính bằng niutơn, luỹ thừa của 10"}
     min: 1
     max: 4
     step: 0.1
     start: 2
 readout:
   - key: load
-    label: {en: "Load", vi: "Tải trọng"}
+    label: {en: "Load", vi: "Tải"}
     unit: "N"
     digits: 0
   - key: stiff
-    label: {en: "Mass that the stiffness needs", vi: "Khối lượng mà độ cứng đòi hỏi"}
+    label: {en: "Mass that the stiffness needs", vi: "Khối lượng mà độ cứng vững cần"}
     unit: "g"
     digits: 0
   - key: strong
-    label: {en: "Mass that the strength needs", vi: "Khối lượng mà độ bền đòi hỏi"}
+    label: {en: "Mass that the strength needs", vi: "Khối lượng mà độ bền cần"}
     unit: "g"
     digits: 0
   - key: mass
@@ -33,7 +33,7 @@ readout:
 say:
   stiffness:
     en: "The stiffness rules. A stronger alloy would not make this pole lighter."
-    vi: "Độ cứng quyết định. Một hợp kim bền hơn không làm cây sào này nhẹ đi."
+    vi: "Độ cứng vững quyết định. Một hợp kim bền hơn không làm cây sào này nhẹ đi."
   strength:
     en: "The strength rules. Now a stronger alloy pays."
     vi: "Độ bền quyết định. Lúc này hợp kim bền hơn mới có ích."
