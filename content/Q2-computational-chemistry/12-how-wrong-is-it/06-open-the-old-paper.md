@@ -85,7 +85,9 @@ In the gas alanine has several shapes, and we want the energy of each one above 
 
 The work has four steps. Compute the gaps of the few shapes with both methods, for the same structures (@law:err-same-thing). Subtract, and you have a short list of errors of *gaps*, in which the shared part of each error is gone already. Take the mean and the scatter of this list. Then @law:err-next gives the range for the next shape, and with so few cases Student's factor makes it wide.
 
-The runs with the better method have not ended yet (@rem:err-to-come). So this page has the recipe and no bar, and until the runs are done nobody should quote our energies of the shapes with one.
+::: remark rem:err-to-come (A number that is still to come)
+Our runs with the better method have not ended yet. When they have, this page will get the bar. Until then it has the recipe and no number, and nobody should quote our energies of the shapes with an error bar.
+:::
 
 One more thing will go on the page. The bar is the distance to a better *calculation*. The better one has an error as well, and the waves and the temperature bring theirs. So the bar holds only what we have tested, and the last page of the study must say what we have not.
 
