@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p8-11-tubes-in-a-row from figs/P8/p8-11-tubes-in-a-row.py, function tubes_in_a_row; fig:dlv-tubes -->
-<metadata id="m3-figure">{"name": "p8-11-tubes-in-a-row", "source": "figs/P8/p8-11-tubes-in-a-row.py", "function": "tubes_in_a_row", "labels": ["fig:dlv-tubes"], "sha256": "d3bf93039dcf335f32faac868850a91e682f0bdb9863d286e1f83cdac3f60099", "kind": "drawing", "alt": "Six tubes in a row with 1, 10, 50, 100, 200 and 300 millimoles of salt in a litre. The first three are brown. The fourth is a little clearer at its top. The last two are clear, with mud at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-tubes-in-a-row", "source": "figs/P8/p8-11-tubes-in-a-row.py", "function": "tubes_in_a_row", "labels": ["fig:dlv-tubes"], "sha256": "6e17bbcbf59d13b3d184d557f6c8ddaa01aafc04168fced641252d64025be131", "kind": "drawing", "alt": "Six tubes in a row with 1, 10, 50, 100, 200 and 300 millimoles of salt in a litre. The first three are brown. The fourth is a little clearer at its top. The last two are clear, with mud at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

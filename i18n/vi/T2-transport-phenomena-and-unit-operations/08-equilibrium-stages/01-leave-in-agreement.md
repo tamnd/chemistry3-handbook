@@ -10,7 +10,7 @@ Một cái áo ướt vào chậu. Bạn bóp nó, lật nó, rồi lại bóp. 
 
 ## Một bậc làm gì {#sec:eqs-what-a-stage-does}
 
-Xà phòng đi cả hai chiều. Lúc đầu, trong vải có nhiều mà trong chậu không có gì, nên đi ra nhiều hơn quay về. Khi hai bên đậm xà phòng như nhau, ra bao nhiêu thì về bấy nhiêu. Đó là cân bằng của mọi người đi ở @sec:stw-who-crosses. Cái áo và cái chậu bây giờ *đồng ý* với nhau.
+Xà phòng đi cả hai chiều. Lúc đầu, trong vải có nhiều mà trong chậu không có gì, nên đi ra nhiều hơn quay về. Khi hai bên đậm xà phòng như nhau, ra bao nhiêu thì về bấy nhiêu. Đó là cân bằng của những người đi ở @sec:stw-who-crosses. Cái áo và cái chậu bây giờ *đồng ý* với nhau.
 
 Rồi bạn tách chúng ra. Cái áo đi, mang theo phần nước của nó, còn lại thì ở trong chậu. Chỉ có thế. Bạn đã trộn hai thứ, chờ cho đến khi chúng đồng ý, rồi chia chúng ra.
 

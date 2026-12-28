@@ -9,13 +9,13 @@ reviewed_by: ""
 Có bốn quan niệm gây cản trở cho chương này. Với quan niệm cuối, đã có một bài kiểm tra trên 408 sinh viên [@fisher2011]. Với ba quan niệm đầu, chúng tôi không có số đếm nào, và chúng tôi ghi lại vì các con số của chương này nói ngược lại chúng.
 
 ::: misconception mis:mfx-same-share (Mỗi giây giọt nước mất cùng một phần của nó)
-**Quan niệm.** Giọt nước mất nước theo đúng thể tích của nó. Sống được nửa đời thì nước còn một nửa.
+**Quan niệm.** Lượng nước mất tỉ lệ với thể tích của giọt. Sống được nửa đời thì nước còn một nửa.
 
 **Vì sao nghe có lí.** Nhiều thứ mất dần theo cách ấy, ví dụ một loại thuốc trong máu. Và đúng là mỗi giây giọt lớn mất nhiều hơn giọt nhỏ.
 
-**Sai ở đâu.** Lượng nước mất đi theo *bề ngang* của giọt, vì giọt nhỏ mặc chiếc áo mỏng hơn (@sec:mfx-square-law). Sống được nửa đời thì chỉ còn 35 phần trăm nước (@fig:mfx-error-volume-law). Mà nếu mỗi giây mất cùng một phần thì giọt nước không bao giờ hết.
+**Sai ở đâu.** Lượng nước mất tỉ lệ với *bề ngang* của giọt, vì giọt nhỏ mặc chiếc áo mỏng hơn (@sec:mfx-square-law). Sống được nửa đời thì chỉ còn 35 phần trăm nước (@fig:mfx-error-volume-law). Mà nếu mỗi giây mất cùng một phần thì giọt nước không bao giờ hết.
 
-**Một phép thử.** Hãy nhìn hexane ở @lab:mfx-drops. Cứ mười giây, bình phương của nó giảm cùng một *lượng*, và nó xuống đến không.
+**Một phép thử.** Hãy nhìn hexane ở @lab:mfx-drops. Cứ mười giây, bình phương của nó giảm cùng một *lượng*, và nó xuống đến 0.
 :::
 
 ::: figure fig:mfx-error-volume-law {fig=t2-04-error-volume-law width=1}

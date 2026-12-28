@@ -10,11 +10,11 @@ inputs:
 readout:
   - key: push
     label: {en: "Water that the strip pushes away", vi: "Lượng nước bị dải chiếm chỗ"}
-    unit: "grains"
+    unit: {en: "grains", vi: "grain"}
     digits: 1
   - key: added
     label: {en: "To add on the side with the strip", vi: "Phải thêm vào phía có dải"}
-    unit: "grains"
+    unit: {en: "grains", vi: "grain"}
     digits: 1
 say:
   light:

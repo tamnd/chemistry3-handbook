@@ -1081,3 +1081,15 @@ symbols:
     concept: plane-lattice
     volume: F7/13-crystals
     local: false
+  - latex: 'K'
+    macro: ""
+    meaning: "equilibrium constant"
+    concept: ""
+    volume: F5/09-equilibrium-by-computer
+    local: true
+  - latex: 'H'
+    macro: ""
+    meaning: "molar enthalpy"
+    concept: ""
+    volume: F5/12-databases
+    local: true

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-08-problem-two-pressures from figs/P8/p8-08-problem-two-pressures.py, function two; fig:mcl-problem-pressures -->
-<metadata id="m3-figure">{"name": "p8-08-problem-two-pressures", "source": "figs/P8/p8-08-problem-two-pressures.py", "function": "two", "labels": ["fig:mcl-problem-pressures"], "sha256": "e5321ffd38a8ccb81e3349c4e2129d8464685aaeba747d56b042679d91a0c28a", "kind": "particles", "alt": "Two boxes with the same twelve soap molecules and twelve sodium ions. Left: all twenty-four swim singly. Right: nine of the soaps are one ball with seven sodium ions close to it. Three single soaps and five sodium ions swim beside it."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-problem-two-pressures", "source": "figs/P8/p8-08-problem-two-pressures.py", "function": "two", "labels": ["fig:mcl-problem-pressures"], "sha256": "ae45ac9c9acec728d26a78db296c2ba4fada25f41876bab4e479b8999c3d3bd9", "kind": "particles", "alt": "Two boxes with the same twelve soap molecules and twelve sodium ions. Left: all twenty-four swim singly. Right: nine of the soaps are one ball with seven sodium ions close to it. Three single soaps and five sodium ions swim beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -19,7 +19,7 @@ You need about 45 minutes. Before the lab an adult cuts two squares of about 15 
 - **Eyes:** everybody at the table wears safety glasses, because blue water splashes when you rinse. If it gets into an eye, rinse with much water from the tap and call the poison centre.
 - **Only this.** Only food colour from a food shop, at most five drops, and water from the tap. No other dye, no cleaning product, nothing warm and nothing heated. No cloth that somebody still wants to wear.
 - **Allergy:** a person who does not tolerate food colours does not do this lab.
-- **Not for food.** Nobody drinks from a lab, and nobody eats at the table. Write "LAB, do not drink" on the bowls and the jug. They do not go back to the kitchen.
+- **Not for food.** Nobody drinks from a lab, and nobody eats at the table. Write "LAB, do not drink" on the bowls and the jug. The bowls, the jug, the spoon and the tray do not go back to the kitchen.
 - **Stains:** the colour stains cloth, skin and wood. Wear an old shirt and work on the tray.
 - **Small children and pets:** no child under six years and no pet is in the room until all is put away.
 - **Cutting:** the adult cuts the squares before you start and puts the scissors away.

@@ -19,7 +19,7 @@ Da ở bên trái và thép ở bên phải, 0,1 s; 1 s và 5 s sau khi chạm n
 Phần ra khỏi da thì đi vào thép. Vậy mật độ dòng ở hai phía của mặt tiếp xúc bằng nhau. Một phía mang được nhiều nhiệt nếu nó dẫn nhiệt tốt, và cả khi nó nhận được nhiều nhiệt mà không ấm lên. Cả hai điều gộp lại thành một con số.
 
 ::: model mod:cdc-touch (Hai vật chạm nhau) {lean="none: một mô hình về nhiệt trong hai vật dày"}
-Hai vật dày có nhiệt độ $T_1$ và $T_2$ chạm nhau ở thời điểm không, giữa chúng không có khe hở. Khi ấy mặt tiếp xúc có ngay nhiệt độ
+Hai vật dày có nhiệt độ $T_1$ và $T_2$ chạm nhau ở thời điểm 0, giữa chúng không có khe hở. Khi ấy mặt tiếp xúc có ngay nhiệt độ
 $$ T_\mathrm{b} = \frac{e_1T_1 + e_2T_2}{e_1 + e_2} , \qquad e = \sqrt{\lambda\rho c_p} , $$ {#eq:cdc-touch}
 và giữ nhiệt độ này chừng nào cả hai vật còn dày so với quãng đường của đồng hồ.
 :::
@@ -65,7 +65,7 @@ Bây giờ hãy lật ngược lại. Trong phòng xông hơi khô, không khí,
 Gỗ và thép, cả hai ở 80 °C. Theo mô hình, mặt tiếp xúc của da với gỗ là 49 °C, còn của da với thép là 75 °C. Vì thế đinh ở loại ghế này nằm sâu trong gỗ. Không ai lấy tay để thử điều này.
 :::
 
-Cũng công thức ấy cho 49 °C với gỗ và 75 °C với thép (@fig:cdc-metal-in-a-sauna). Thép làm bỏng da ngay. Gỗ 80 °C thì cho đi phần nhiệt ở bề mặt, một lúc lâu không nhận được nhiệt mới từ bên trong, và nguội đi dưới người bạn. Kim loại không nóng hơn. Nó cho nhanh hơn.
+Vẫn công thức ấy cho 49 °C với gỗ và 75 °C với thép (@fig:cdc-metal-in-a-sauna). Thép làm bỏng da ngay. Gỗ 80 °C thì cho đi phần nhiệt ở bề mặt, trong một lúc không nhận được nhiệt mới từ bên trong, và nguội đi dưới người bạn. Kim loại không nóng hơn. Nó cho nhanh hơn.
 
 Mô hình có giới hạn, và bạn nên biết chúng. Tờ giấy nhôm mỏng thì không dày. Chỉ sau một lát, nó có nhiệt độ của da, dù $e$ của nó là bao nhiêu. Các vật nhám chỉ chạm nhau ở vài điểm, và không khí ở giữa giữ nhiệt lại. Mô hình cũng chỉ tính cho vài giây đầu. Sau đó, máu mang nhiệt mới đến cho da.
 

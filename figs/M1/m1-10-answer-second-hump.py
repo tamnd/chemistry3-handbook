@@ -24,7 +24,7 @@ def answer(c):
     tail = (bell * dead).sum(axis=1) * (xs[1] - xs[0]) / (20 / (s * math.sqrt(2 * math.pi)))
     for k, what in enumerate(("joined", "a hydrogen atom handed over")):
         x0 = 0.7 + 6.6 * k
-        f = graph(c, (3.3, 4.6), (0, 1.1), (x0, 1.2, x0 + 5.8, 4.8), tuple(math.log10(m) for m in marks), (), "mass of the chains in g/mol", "mass" if k == 0 else "", up=0.12, xl=tuple(f"{m:,}" if m > 9999 else str(m) for m in marks))
+        f = graph(c, (3.3, 4.6), (0, 1.1), (x0, 1.2, x0 + 5.8, 4.8), tuple(math.log10(m) for m in marks), (), "mass of the chains in g/mol", "mass" if k == 0 else "", up=0.12, xl=tuple(f"{m:,}".replace(",", "{,}") if m > 9999 else str(m) for m in marks))
         words(c, x0 + 2.9, 5.55, what)
         ys = np.array([peak(x, 10000, 1) + (peak(x, 20000, 0.1) if k == 0 else 0) for x in xs]) + (tail if k else 0)
         c.path([f(x, y) for x, y in zip(xs, ys, strict=True) if 3.3 <= x <= 4.6], color=ONE, width=1.9)

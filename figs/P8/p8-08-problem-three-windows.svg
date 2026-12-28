@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.48pt" height="205.47pt" viewBox="0 0 369.48 205.47">
 <!-- figure p8-08-problem-three-windows from figs/P8/p8-08-problem-three-windows.py, function windows; fig:mcl-problem-windows -->
-<metadata id="m3-figure">{"name": "p8-08-problem-three-windows", "source": "figs/P8/p8-08-problem-three-windows.py", "function": "windows", "labels": ["fig:mcl-problem-windows"], "sha256": "9777249f16cfc39d1771a7cde7bcbca40f9cc00ad512643c30e00dfad9013219", "kind": "graph", "alt": "Three graphs. Ann: the tension against the soap; a full line from 4.9 to 7.8 millimoles per litre goes on dashed to 1, where it reads 75.9. Ben: the cmc against the salt; a full line from 30 to 400 goes on dashed to 1, where it reads 24. Chi: the cmc against the number of carbons; a full line from 8 to 16, and she reads it at 11."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-problem-three-windows", "source": "figs/P8/p8-08-problem-three-windows.py", "function": "windows", "labels": ["fig:mcl-problem-windows"], "sha256": "e7ddb91476a6b26272f0bb1598a3b48c8db7b83b0393fd7e52c6e6c87f5dd416", "kind": "graph", "alt": "Three graphs. Ann: the tension against the soap; a full line from 4.9 to 7.8 millimoles per litre goes on dashed to 1, where it reads 75.9. Ben: the cmc against the salt; a full line from 30 to 400 goes on dashed to 1, where it reads 24. Chi: the cmc against the number of carbons; a full line from 8 to 16, and she reads it at 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

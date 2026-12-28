@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p8-08-problem-shampoo from figs/P8/p8-08-problem-shampoo.py, function shampoo; fig:mcl-problem-shampoo -->
-<metadata id="m3-figure">{"name": "p8-08-problem-shampoo", "source": "figs/P8/p8-08-problem-shampoo.py", "function": "shampoo", "labels": ["fig:mcl-problem-shampoo"], "sha256": "5aa2a2a6321c9fae440de6e1919dffb9518c56892d2be37e9315d89f68078e68", "kind": "graph", "alt": "The cmc of the mixture, on a scale of factors, against the share of the second soap from 0 to 100 percent. It starts at 8.2 millimoles per litre, falls very steeply to 1.6 at 10 percent, and then slowly to 0.19 at 100 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-problem-shampoo", "source": "figs/P8/p8-08-problem-shampoo.py", "function": "shampoo", "labels": ["fig:mcl-problem-shampoo"], "sha256": "abbc4e82c3cd1d700e72828cdead53975bf1937f6db63b1e5a4d7ecb545e5fa1", "kind": "graph", "alt": "The cmc of the mixture, on a scale of factors, against the share of the second soap from 0 to 100 percent. It starts at 8.2 millimoles per litre, falls very steeply to 1.6 at 10 percent, and then slowly to 0.19 at 100 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

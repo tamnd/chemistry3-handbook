@@ -1,0 +1,1 @@
+- Fixed: Chapter 11 of P8 names the right points for the slope of the falling part, compares the amounts of two salts correctly, and shows minus signs on the axes of its graphs.

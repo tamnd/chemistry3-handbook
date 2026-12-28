@@ -24,7 +24,7 @@ Làm sao mạch lớn nhanh đến thế mà chất lỏng lại biến đổi c
 Polystyrene theo ba cách nhìn: một chiếc cốc trong suốt, một đoạn mạch cứ hai nguyên tử carbon lại có một vòng, và công thức ngắn với dấu ngoặc. Hình vẽ.
 :::
 
-Có thể bạn đã đoán ra câu trả lời: chắc hẳn có rất ít gốc tự do. Chương này đếm chúng. Muốn đếm, ta cần ba hằng số của một bài báo năm 2024 và một ý của Tập P4, trạng thái dừng. Từ đó ta có số mạch đang sống, thời gian sống của một mạch, và độ dài của nó. Ba con số này giải thích gần hết phần còn lại: vì sao nhiều chất khơi mào hơn thì mạch lại *ngắn* hơn, vì sao hơi nóng cũng làm như vậy, vì sao một vết của một chất không đúng có thể làm cả một nồi phản ứng đứng yên, và vì sao người ta lại cố ý cho vào một vết của một chất khác.
+Có thể bạn đã đoán ra câu trả lời: chắc hẳn có rất ít gốc tự do. Chương này đếm chúng. Muốn đếm, ta cần ba hằng số của một bài báo năm 2024 và một ý của Tập P4, trạng thái dừng. Từ đó ta có số mạch đang sống, thời gian sống của một mạch, và độ dài của nó. Ba con số này giải thích gần hết phần còn lại: vì sao nhiều chất khơi mào hơn thì mạch lại *ngắn* hơn, vì sao đun nóng cũng làm như vậy, vì sao một vết của một chất không đúng có thể làm cả một nồi phản ứng đứng yên, và vì sao người ta lại cố ý cho vào một vết của một chất khác.
 
 Một quy tắc đi cùng chúng ta, như trong cả tập này. **Hãy hỏi có bao nhiêu mạch, và cái gì làm một mạch bắt đầu, cái gì làm nó kết thúc.**
 
@@ -36,7 +36,7 @@ Sau chương này bạn có thể:
 
 - vẽ bốn bước của sự polymer hoá dây chuyền bằng mũi tên nửa đầu;
 - từ ba hằng số tốc độ, tính xem có bao nhiêu mạch đang sống, một mạch sống bao lâu, và nó dài đến đâu;
-- nói nhiều chất khơi mào hơn và nhiều hơi nóng hơn làm gì với tốc độ và với độ dài;
+- nói xem thêm chất khơi mào và đun nóng hơn thì làm gì với tốc độ và với độ dài;
 - nói điều gì xảy ra khi electron chuyển sang một phân tử khác;
 - nhìn đồ thị của độ dài theo độ chuyển hoá mà nói được các mạch đã lớn lên theo cách nào.
 

@@ -19,7 +19,7 @@ def falls(c):
     f = current(c, (1.6, 1.2, 6.5, 6.5), xr=(-0.7, 0.5), yr=(-2, 2), xt=(-0.6, -0.2, 0.2), yt=(-2, -1, 0, 1, 2))
     f.curve(c, nose, -0.7, 0.5, color=OXIDIZED, width=1.9)
     say(c, f.at(-0.5, 60), "invented", pos="right", gap=0, color="mutedtext")
-    say(c, f.at(-0.44, 2.2), "active", pos="left", gap=0)
+    say(c, f.at(-0.59, 0.035), "active", pos="right", gap=3)
     say(c, f.at(0.12, 0.12), "passive", pos="above", gap=3)
     g = current(c, (8.2, 1.2, 13.1, 6.5), xr=(0.2, 1.4), yr=(-2, 2), xt=(0.2, 0.6, 1.0, 1.4), yt=(-2, -1, 0, 1, 2), names=False)
     pts = [g.at(e, j) for e, j in CURVE if j >= 0.01]

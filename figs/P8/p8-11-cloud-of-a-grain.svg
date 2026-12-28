@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-11-cloud-of-a-grain from figs/P8/p8-11-cloud-of-a-grain.py, function cloud_of_a_grain; fig:dlv-cloud-of-a-grain -->
-<metadata id="m3-figure">{"name": "p8-11-cloud-of-a-grain", "source": "figs/P8/p8-11-cloud-of-a-grain.py", "function": "cloud_of_a_grain", "labels": ["fig:dlv-cloud-of-a-grain"], "sha256": "750b3f963609aed36c2f7bafe81e7047ed96ab0cccdc00ce8fc5901fe62b8636", "kind": "particles", "alt": "Two boxes with a grey wall at the left that carries minus signs. In thin salt water plus ions are spread over a wide layer before the wall. In strong salt water the same surplus of plus ions sits within a thin layer, and farther out there are as many plus as minus ions."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-cloud-of-a-grain", "source": "figs/P8/p8-11-cloud-of-a-grain.py", "function": "cloud_of_a_grain", "labels": ["fig:dlv-cloud-of-a-grain"], "sha256": "0906e8abc57b5fdab032f0dda59414bf70e27521ec203284b38366e317485ced", "kind": "particles", "alt": "Two boxes with a grey wall at the left that carries minus signs. In thin salt water plus ions are spread over a wide layer before the wall. In strong salt water the same surplus of plus ions sits within a thin layer, and farther out there are as many plus as minus ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

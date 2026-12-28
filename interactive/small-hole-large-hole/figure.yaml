@@ -1,0 +1,52 @@
+# M2, Chapter 4. A small and a large hole between two layers. The still picture is figs/M2/m2-04-holes.py.
+# The checks: 4 and 6 balls, and the radii sqrt(3/2) - 1 and sqrt(2) - 1 in units of the radius of a ball.
+uses: space
+inputs:
+  - key: which
+    label: {en: "Hole: 1 small, 2 large", vi: "Hốc: 1 nhỏ, 2 lớn"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: lift
+    label: {en: "Lift the upper layer", vi: "Nâng lớp trên lên"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 35
+readout:
+  - key: balls
+    label: {en: "Balls round the hole", vi: "Số quả cầu quanh hốc"}
+    digits: 0
+  - key: room
+    label: {en: "Largest guest, in radii of a ball", vi: "Khách lớn nhất, theo bán kính quả cầu"}
+    digits: 3
+say:
+  small:
+    en: "Four balls stand round the small hole: three of one layer and one of the other."
+    vi: "Bốn quả cầu đứng quanh hốc nhỏ: ba quả của một lớp và một quả của lớp kia."
+  large:
+    en: "Six balls stand round the large hole: three of each layer, and the two triangles point in opposite directions."
+    vi: "Sáu quả cầu đứng quanh hốc lớn: mỗi lớp ba quả, và hai tam giác quay ngược hướng nhau."
+  lifted:
+    en: "The upper layer is lifted so that you can look in. The number and the size are for the layers that touch."
+    vi: "Lớp trên được nâng lên để bạn nhìn vào trong. Số quả cầu và kích thước là của hai lớp chạm nhau."
+checks:
+  - in: {which: 1, lift: 0, turn: 20, tilt: 35}
+    out: {balls: 4, room: 0.224744871392, say: small}
+  - in: {which: 2, lift: 0, turn: 20, tilt: 35}
+    out: {balls: 6, room: 0.414213562373, say: large}
+  - in: {which: 2, lift: 0.5, turn: 90, tilt: 0}
+    out: {balls: 6, room: 0.414213562373, say: lifted}

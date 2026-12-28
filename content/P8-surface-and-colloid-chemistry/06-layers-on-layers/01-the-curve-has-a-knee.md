@@ -42,7 +42,7 @@ The way back is nearly the way up. In many solids gas that went into holes comes
 
 ## Where is the knee? {#sec:bet-knee}
 
-Now to the question of Emmett. If the steep part is the first layer and the slope is all that comes later, then the first layer is full where the one goes over into the other. People call this place the *knee*. Emmett and his colleagues tried several places on their curves and called the one that they liked best *point B* [@osuemmett2026].
+Now to the question of Emmett. If the steep part is the first layer and the slope is all that comes later, then the first layer is full where the one goes over into the other. People call this place the *knee*. Emmett and his colleagues chose one place on their curves by eye and called it *point B* [@osuemmett2026].
 
 ::: figure fig:bet-knee-close {fig=p8-06-knee-close width=1}
 The first part of the silica curve, with three places that one could call the knee. They give 1.6, 1.9 and 2.3 mmol/g.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-11-summary-dlvo from figs/P8/p8-11-summary-dlvo.py, function summary_dlvo; fig:dlv-summary -->
-<metadata id="m3-figure">{"name": "p8-11-summary-dlvo", "source": "figs/P8/p8-11-summary-dlvo.py", "function": "summary_dlvo", "labels": ["fig:dlv-summary"], "sha256": "329e66530107ebf81d89f2821952c0642e2068bf478c60ac31fe4eb2f55cc553", "kind": "drawing", "alt": "Five small pictures in a row. Pull: two grains with blue arrows towards each other. Push: two grains with overlapping clouds and orange arrows apart. Hill: a curve with a high hill. Salt: the same axes with a high, a low and no hill. Time: a clock."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-summary-dlvo", "source": "figs/P8/p8-11-summary-dlvo.py", "function": "summary_dlvo", "labels": ["fig:dlv-summary"], "sha256": "677112fd08538f8a2a46901ef7581b0148cd7e03a4a1f55263573ebee57694c3", "kind": "drawing", "alt": "Five small pictures in a row. Pull: two grains with blue arrows towards each other. Push: two grains with overlapping clouds and orange arrows apart. Hill: a curve with a high hill. Salt: the same axes with a high, a low and no hill. Time: a clock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

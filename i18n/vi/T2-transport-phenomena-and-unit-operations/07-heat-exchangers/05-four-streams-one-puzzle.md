@@ -10,7 +10,7 @@ Một nhà máy có hai dòng cần làm nguội và hai dòng cần làm ấm. 
 
 ## Bảng các dòng {#sec:hxr-table}
 
-Đây là một nhà máy bịa ra. Với mỗi dòng, bạn biết nó bắt đầu ở đâu và phải kết thúc ở đâu. Cột $C$ là dòng nhiệt của một độ.
+Đây là một nhà máy bịa ra. Với mỗi dòng, bạn biết nó bắt đầu ở đâu và phải kết thúc ở đâu. Cột $C$ là dòng nhiệt ứng với một độ.
 
 | Dòng | Từ, °C | Đến, °C | $C$, kW/K | Nhiệt, kW |
 | --- | ---: | ---: | ---: | ---: |
@@ -20,10 +20,10 @@ Một nhà máy có hai dòng cần làm nguội và hai dòng cần làm ấm. 
 | C2, lạnh | 80 | 140 | 4,0 | cần 240 |
 
 ::: figure fig:hxr-four-streams {fig=t2-07-four-streams width=1}
-Bốn dòng trên cùng một thang nhiệt độ. Mũi tên chỉ xuống là dòng có nhiệt để cho, mũi tên chỉ lên là dòng cần nhiệt. Bề rộng của mũi tên thay cho $C$.
+Bốn dòng trên cùng một thang nhiệt độ. Mũi tên chỉ xuống là dòng có nhiệt để cho, mũi tên chỉ lên là dòng cần nhiệt. Bề rộng của mũi tên cho biết $C$.
 :::
 
-Khi không có thiết bị trao đổi nhiệt, nhà máy mua 470 kW nhiệt và 540 kW lạnh. Các dòng nóng có 540 kW để cho, các dòng lạnh cần 470. Vậy trên giấy thì có thừa, và nhà máy không nên phải mua chút nhiệt nào. Nhưng nhiệt chỉ chạy xuống dốc, và nó cần độ chênh. Ta đòi rằng độ chênh không ở đâu nhỏ hơn 20 K.
+Khi không có thiết bị trao đổi nhiệt, nhà máy mua 470 kW nhiệt và 540 kW lạnh. Các dòng nóng có 540 kW để cho, các dòng lạnh cần 470. Vậy trên giấy thì có thừa, và đáng lẽ nhà máy chẳng phải mua chút nhiệt nào. Nhưng nhiệt chỉ chạy xuống dốc, và nó cần độ chênh. Ta đòi rằng độ chênh không ở đâu nhỏ hơn 20 K.
 
 Bạn có thể bắt đầu bằng cách thử từng cặp: H1 với C2, H2 với C1, và cứ thế. Có rất nhiều cách, và bạn không bao giờ biết còn cách nào tốt hơn không. Khôn ngoan hơn là hỏi trước xem cách tốt nhất tốt đến đâu. Để biết điều đó, bạn không cần cặp nào cả.
 
@@ -72,22 +72,22 @@ Hãy tìm lượng nhiệt ít nhất và lượng lạnh ít nhất cho bốn d
 | 60 đến 40 | 1,5 − 2 = −0,5 | −10 | 55 |
 | 40 đến 30 | 1,5 | 15 | 70 |
 
-*Đọc bảng.* Phần thừa của khúc này rơi xuống khúc sau. Tổng −35 có nghĩa là nhiệt phải chạy ngược dốc, mà nó thì không. Vậy phải có 35 kW đi vào từ trên cùng. Khi ấy mọi tổng đều tăng 35. Tổng thấp nhất là 0, và ở dưới cùng có 105 kW đi ra.
+*Đọc bảng.* Phần thừa của khúc này rơi xuống khúc sau. Tổng −35 có nghĩa là nhiệt phải chạy ngược dốc, mà nhiệt không bao giờ làm thế. Vậy phải có 35 kW đi vào từ trên cùng. Khi ấy mọi tổng đều tăng 35. Tổng thấp nhất là 0, và ở dưới cùng có 105 kW đi ra.
 
-*Nhìn lại.* Nhà máy phải mua 35 kW nhiệt và 105 kW lạnh, trong khi lúc đầu là 470 và 540. Số không nằm ở 100 °C, và đó là điểm thắt. Hiệu giữa lạnh và nhiệt là 70 kW, trước cũng thế và sau cũng thế. Đó là phần mà các dòng nóng có nhiều hơn các dòng lạnh cần.
+*Nhìn lại.* Nhà máy phải mua 35 kW nhiệt và 105 kW lạnh, trong khi lúc đầu là 470 và 540. Số 0 nằm ở 100 °C, và đó là điểm thắt. Hiệu giữa lạnh và nhiệt là 70 kW, trước cũng thế và sau cũng thế. Đó là phần mà các dòng nóng có nhiều hơn các dòng lạnh cần.
 :::
 
 Độ chênh quyết định hoá đơn. Với 10 K thay cho 20 K, nhà máy này không phải mua chút nhiệt nào. Với 30 K, nó mua 80 kW, và với 40 K thì mua 125 kW. Độ chênh nhỏ hơn cần vách lớn hơn. Vậy đây lại là câu hỏi ở @sec:hxr-last-kelvin, lần này cho cả một nhà máy.
 
 ## Đừng vượt qua {#sec:hxr-across}
 
-Ở điểm thắt, tổng bằng không. Vậy không có gì đi qua nhiệt độ này từ trên xuống dưới. Nhà máy bị cắt thành hai nửa. Nửa trên chỉ cần nhiệt, nửa dưới chỉ có nhiệt để cho đi.
+Ở điểm thắt, tổng bằng 0. Vậy không có gì đi qua nhiệt độ này từ trên xuống dưới. Nhà máy bị cắt thành hai nửa. Nửa trên chỉ cần nhiệt, nửa dưới chỉ có nhiệt để cho đi.
 
 ::: figure fig:hxr-heat-across-the-pinch {fig=t2-07-heat-across-the-pinch width=1}
 Trái: nhà máy lúc tốt nhất, không có gì đi qua điểm thắt. Phải: có người để 10 kW lọt qua. Khi ấy nửa trên phải mua thêm 10 kW, và nửa dưới phải làm lạnh thêm 10 kW. Bạn trả tiền hai lần.
 :::
 
-Hãy cho 10 kW đi từ một dòng nóng ở trên điểm thắt sang một dòng lạnh ở dưới. Nửa trên thiếu chúng, nên bộ đun phải cho thêm 10 kW. Nửa dưới nhận chúng, mà trước đó nó đã quá thừa. Vậy bộ làm lạnh phải lấy đi thêm 10 kW (@fig:hxr-heat-across-the-pinch). *Mỗi kilôoát đi qua điểm thắt phải trả tiền hai lần.* Từ đó có ba quy tắc:
+Hãy cho 10 kW đi từ một dòng nóng ở trên điểm thắt sang một dòng lạnh ở dưới. Nửa trên thiếu mất phần ấy, nên bộ đun phải cho thêm 10 kW. Nửa dưới nhận phần ấy, mà trước đó đã thừa nhiệt rồi. Vậy bộ làm lạnh phải lấy đi thêm 10 kW (@fig:hxr-heat-across-the-pinch). *Mỗi kilôoát đi qua điểm thắt phải trả tiền hai lần.* Từ đó có ba quy tắc:
 
 - Đừng để nhiệt đi từ dòng này sang dòng kia qua điểm thắt.
 - Đừng đặt bộ đun ở dưới điểm thắt.
@@ -109,7 +109,7 @@ Nếu bỏ đi một thiết bị, cái từ H2 sang C1, thì nhà máy mua 110 
 Ý này đi vào các nhà máy như thế nào, theo lời kể của trang về phép phân tích điểm thắt. Các năm lấy từ trang ấy [@wikipediapinch2026].
 :::
 
-Năm 1971, một luận án của Edward Hohmann đã cho thấy rằng lượng nhiệt ít nhất tìm được trước khi có mạng. Năm 1977, Bodo Linnhoff làm luận án tiến sĩ ở Leeds với John Flower, và nhận ra rằng một nhà máy bị cắt đôi ở một nhiệt độ. Khi ấy dầu đắt, và một công ti hoá chất lớn đã thử ý này trên các nhà máy của mình [@wikipediapinch2026]. Một bài báo năm 1983 có tên của phương pháp trong đầu đề [@linnhoffhindmarsh1983]. Chúng tôi chỉ mở được trang đầu đề của nó.
+Năm 1971, một luận án của Edward Hohmann đã cho thấy rằng lượng nhiệt ít nhất tìm được trước khi có mạng. Năm 1977, Bodo Linnhoff làm luận án tiến sĩ ở Leeds với John Flower, và nhận ra rằng một nhà máy bị cắt đôi ở một nhiệt độ. Khi ấy dầu đắt, và một công ty hoá chất lớn đã thử ý này trên các nhà máy của mình [@wikipediapinch2026]. Một bài báo năm 1983 có tên của phương pháp trong đầu đề [@linnhoffhindmarsh1983]. Chúng tôi chỉ mở được trang đầu đề của nó.
 
 Độ chênh nhỏ cũng có cái giá của nó, và chính trang ấy nói ra. Nếu hai đường cong đi gần nhau trên một đoạn dài của vách thì nhà máy cần rất nhiều thép. Tập T8 thiết kế cả nhà máy, và ở đó bạn sẽ gặp lại các mạng.
 

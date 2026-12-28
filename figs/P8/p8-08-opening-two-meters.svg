@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.94pt" height="254.96pt" viewBox="0 0 372.94 254.96">
 <!-- figure p8-08-opening-two-meters from figs/P8/p8-08-opening-two-meters.py, function meters; fig:mcl-opening -->
-<metadata id="m3-figure">{"name": "p8-08-opening-two-meters", "source": "figs/P8/p8-08-opening-two-meters.py", "function": "meters", "labels": ["fig:mcl-opening"], "sha256": "6d49d21f781bdb6293868cd36e5c0655616c6427aa2f6044eb76370759c0a575", "kind": "apparatus", "alt": "A glass of clear soap water with 40 millimoles in a litre stands between two instruments. On the left two metal plates in the water lead to a dial whose needle stands far to the right: the water carries current well. On the right a wall that lets only water through leads to a column for the pressure. A dashed mark at 198 kilopascals shows what 80 millimoles of particles would give. The column reaches only 66."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-opening-two-meters", "source": "figs/P8/p8-08-opening-two-meters.py", "function": "meters", "labels": ["fig:mcl-opening"], "sha256": "fcd83abc85cca5294468610f48ef2ef124fe866d0b58314ed33195b07bd6cc0c", "kind": "apparatus", "alt": "A glass of clear soap water with 40 millimoles in a litre stands between two instruments. On the left two metal plates in the water lead to a dial whose needle stands far to the right: the water carries current well. On the right a wall that lets only water through leads to a column for the pressure. A dashed mark at 198 kilopascals shows what 80 millimoles of particles would give. The column reaches only 66."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

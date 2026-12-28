@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure m2-12-ladder-of-distances from figs/M2/m2-12-ladder-of-distances.py, function ladder; fig:mks-ladder -->
-<metadata id="m3-figure">{"name": "m2-12-ladder-of-distances", "source": "figs/M2/m2-12-ladder-of-distances.py", "function": "ladder", "labels": ["fig:mks-ladder"], "sha256": "8483029663e410385631f810425c528958cf2a9f93d8a385792ff50d13ada04c", "kind": "graph", "alt": "Six rows with a bar on an axis with powers of ten. Two crystals side by side: 1 millimetre, 16 years. Two powders, ground by hand: 10 micrometres, 14 hours. Ground in a mill: 1 micrometre, 8 minutes. Fallen out of one solution: 100 nanometres, 5 seconds. A gel: 10 nanometres, 0.05 seconds. Exchange in the frame: one cell, 0.4 nanometres, 0.08 milliseconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-ladder-of-distances", "source": "figs/M2/m2-12-ladder-of-distances.py", "function": "ladder", "labels": ["fig:mks-ladder"], "sha256": "dc2bdc1d0b437bd689617130346fff8070c32836206d6fe451668a545c649242", "kind": "graph", "alt": "Six rows with a bar on an axis with powers of ten. Two crystals side by side: 1 millimetre, 16 years. Two powders, ground by hand: 10 micrometres, 14 hours. Ground in a mill: 1 micrometre, 8 minutes. Fallen out of one solution: 100 nanometres, 5 seconds. A gel: 10 nanometres, 0.05 seconds. Exchange in the frame: one cell, 0.4 nanometres, 0.08 milliseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

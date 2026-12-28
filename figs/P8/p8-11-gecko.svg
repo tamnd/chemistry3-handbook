@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.67pt" height="164.11pt" viewBox="0 0 363.67 164.11">
 <!-- figure p8-11-gecko from figs/P8/p8-11-gecko.py, function gecko; fig:dlv-gecko -->
-<metadata id="m3-figure">{"name": "p8-11-gecko", "source": "figs/P8/p8-11-gecko.py", "function": "gecko", "labels": ["fig:dlv-gecko"], "sha256": "e5d562050fe82fe9d5a8ceb69764659e39187539f2e74608b69c5a777c9aad57", "kind": "story", "alt": "Three pictures from left to right. A toe with fine hairs on its lower side. One hair that splits into many thin tips on a wall, with a force of 40 micronewtons. Two flat square patches with sides of 0.45 micrometres and a gap of 0.3 nanometres that would hold with the same force."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-gecko", "source": "figs/P8/p8-11-gecko.py", "function": "gecko", "labels": ["fig:dlv-gecko"], "sha256": "d5ca815609559ff31a3907188e5a35e9b5c313ca0d5982c932b13c981a8ffcf1", "kind": "story", "alt": "Three pictures from left to right. A toe with fine hairs on its lower side. One hair that splits into many thin tips on a wall, with a force of 40 micronewtons. Two flat square patches with sides of 0.45 micrometres and a gap of 0.3 nanometres that would hold with the same force."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

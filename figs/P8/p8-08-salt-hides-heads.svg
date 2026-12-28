@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.6pt" height="230.47pt" viewBox="0 0 372.6 230.47">
 <!-- figure p8-08-salt-hides-heads from figs/P8/p8-08-salt-hides-heads.py, function hide; fig:mcl-salt-hides-heads -->
-<metadata id="m3-figure">{"name": "p8-08-salt-hides-heads", "source": "figs/P8/p8-08-salt-hides-heads.py", "function": "hide", "labels": ["fig:mcl-salt-hides-heads"], "sha256": "d16a9077d86ad77c89c4e8f611c13f009f6cdeb2edfef63bd8c282db754dd225", "kind": "particles", "alt": "Two pieces of the outside of a ball. Left, without salt: five heads with a minus stand far apart, and their sodium ions are spread over a cloud 3.4 nanometres thick. Right, with 100 millimoles of salt in a litre: eight heads stand on the same width, and the sodium ions lie close to them in a cloud of 0.96 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-salt-hides-heads", "source": "figs/P8/p8-08-salt-hides-heads.py", "function": "hide", "labels": ["fig:mcl-salt-hides-heads"], "sha256": "2a1ae543d002b783c2405900a843dc8368065fef762f6efde32d2c7e103c85ef", "kind": "particles", "alt": "Two pieces of the outside of a ball. Left, without salt: five heads with a minus stand far apart, and their sodium ions are spread over a cloud 3.4 nanometres thick. Right, with 100 millimoles of salt in a litre: eight heads stand on the same width, and the sodium ions lie close to them in a cloud of 0.96 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p8-08-problem-rinse from figs/P8/p8-08-problem-rinse.py, function rinse; fig:mcl-problem-rinse -->
-<metadata id="m3-figure">{"name": "p8-08-problem-rinse", "source": "figs/P8/p8-08-problem-rinse.py", "function": "rinse", "labels": ["fig:mcl-problem-rinse"], "sha256": "71366d9c623513193016f1b271d1155c65bc603d2273b32f59897e1f54c5f284", "kind": "graph", "alt": "Four bars for the total of soap in the cup: 40 millimoles per litre at the start, 20 after one round, 10 after two and 5 after three. A dashed line stands at 8.2, the cmc. Only the last bar is below it."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-problem-rinse", "source": "figs/P8/p8-08-problem-rinse.py", "function": "rinse", "labels": ["fig:mcl-problem-rinse"], "sha256": "22cc9c9e3321eccb91d50ea1aa1bb2f075b1862e6c62f0a973dd7e12e9a1f697", "kind": "graph", "alt": "Four bars for the total of soap in the cup: 40 millimoles per litre at the start, 20 after one round, 10 after two and 5 after three. A dashed line stands at 8.2, the cmc. Only the last bar is below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

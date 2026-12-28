@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p6-08-colour-of-the-step from figs/P6/p6-08-colour-of-the-step.py, function f; fig:qui-colours -->
-<metadata id="m3-figure">{"name": "p6-08-colour-of-the-step", "source": "figs/P6/p6-08-colour-of-the-step.py", "function": "f", "labels": ["fig:qui-colours"], "sha256": "d0cd49add760965aa25bf2e7cdf55d98183aba17735ad60f881ba9fb4e11fae8", "kind": "graph", "sidecar": "4452cb341fb03c85cf624a842f3e2cc3fed9af0dc8b064441fe1df9b40af0816", "alt": "A scale of wavelengths from 0.3 to 300 micrometres, with the light that we see from 0.4 to 0.7. Above: calcite at 6.7, 11.4 and 29.4, fluorite at 24 and 31.6, rock salt at 51.2, potassium chloride at 61.2. Below: the steps of diamond at 11, silicon at 35, copper at 61 and lead at 287."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-colour-of-the-step", "source": "figs/P6/p6-08-colour-of-the-step.py", "function": "f", "labels": ["fig:qui-colours"], "sha256": "d0cd49add760965aa25bf2e7cdf55d98183aba17735ad60f881ba9fb4e11fae8", "kind": "graph", "sidecar": "6b4cc42e18fa2081fe31810708a677d7a36b81153e7a38e2e19ce960888596d1", "alt": "A scale of wavelengths from 0.3 to 300 micrometres, with the light that we see from 0.4 to 0.7. Above: calcite at 6.7, 11.4 and 29.4, fluorite at 24 and 31.6, rock salt at 51.2, potassium chloride at 61.2. Below: the steps of diamond at 11, silicon at 35, copper at 61 and lead at 287."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,10 +15,10 @@ Một giọt nước rời tấm khăn ướt và thành hơi. Hãy đi theo m�
 Nhưng nó không bay thẳng. Cứ khoảng 0,13 µm nó lại va vào một phân tử không khí và rẽ sang hướng khác. Mỗi giây chuyện ấy xảy ra gần năm nghìn triệu lần. Ta sẽ tìm ra các con số này ở @sec:stw-gas. Đường đi thì dài và ngoằn ngoèo, như một sợi chỉ nửa kilômét rối thành một búi.
 
 ::: figure fig:stw-fast-and-going-nowhere {fig=t2-01-fast-and-going-nowhere width=1}
-Đường đi của một phân tử hơi nước trong không khí, qua 400 lần bay, tức là trong khoảng một phần mười micrôgiây. Mô phỏng với một hạt giống cố định. Đường đi dài 50 µm, còn điểm cuối cách điểm đầu vài micrômét.
+Đường đi của một phân tử hơi nước trong không khí, qua 400 lần bay, tức là trong khoảng một phần mười micrô giây. Mô phỏng với một hạt giống cố định. Đường đi dài 50 µm, còn điểm cuối cách điểm đầu vài micrômét.
 :::
 
-Sau đúng một giây thì điểm cuối cách điểm đầu bao xa? Câu trả lời của mục này là: khoảng 7 mm theo hướng bạn đang quan tâm. Từ 592 m còn lại 7 mm (@fig:stw-fast-and-going-nowhere). Muốn hiểu vì sao, ta cần một đồng xu và một hành lang dài.
+Sau đúng một giây thì điểm cuối cách điểm đầu bao xa? Câu trả lời của mục này là: khoảng 7 mm theo hướng bạn đang quan tâm. 592 m đường chỉ còn lại 7 mm (@fig:stw-fast-and-going-nowhere). Muốn hiểu vì sao, ta cần một đồng xu và một hành lang dài.
 
 ## Một đồng xu, một bước {#sec:stw-one-coin}
 
@@ -34,7 +34,7 @@ Mười người đi với mười đồng xu, mỗi người 20 bước, vẽ c
 
 Hãy nhìn mười chuyến đi ở @fig:stw-coin-walk. Bạn có nói được một người sẽ ở đâu sau 20 bước không? Không ai nói được. Có người dừng ở bên trái, có người ở bên phải, một hai người ở gần chỗ xuất phát. Nhưng nói về cả mười người thì có được không? Được, và nói được hai điều. Chỗ giữa của đám đông vẫn ở nguyên, vì trái và phải ngang nhau. Và đám đông rộng dần ra.
 
-Bước một bước sang phải không làm cho bước sau dễ rơi vào bên trái hơn. Đồng xu không biết là nó đang nợ bạn một mặt sấp. Nhiều người chờ đợi một sự bù trừ như vậy. Với đồng xu thì điều đó sai, và với phân tử cũng sai.
+Bước một bước sang phải không làm cho bước sau dễ rơi vào bên trái hơn. Đồng xu không biết là nó đang nợ bạn một mặt sấp. Nhiều người tin là có sự bù trừ như vậy. Với đồng xu thì điều đó sai, và với phân tử cũng sai.
 
 ## Đám đông rộng dần ra {#sec:stw-crowd}
 
@@ -51,7 +51,7 @@ Ta cần một con số cho bề rộng. Lấy trung bình của các vị trí 
 ## Vì sao lại là căn bậc hai? {#sec:stw-squares}
 
 ::: theorem thm:stw-square-root (Căn của số bước) {lean="none: bài chứng minh điều này bằng cách cộng các bình phương; phát biểu hình thức sẽ có trong tệp Lean của tập"}
-Những người đi bước $N$ bước, mỗi bước dài $\ell$, và ở mỗi bước, trái với phải có cơ hội như nhau. Khi ấy trung bình của các vị trí bằng không, còn trung bình của các bình phương là
+Mỗi người đi $N$ bước, mỗi bước dài $\ell$, và ở mỗi bước, trái với phải có cơ hội như nhau. Khi ấy trung bình của các vị trí bằng không, còn trung bình của các bình phương là
 $$ \langle x^2\rangle = N\ell^2 . $$ {#eq:stw-mean-square}
 Vậy khoảng cách điển hình đến chỗ xuất phát là $\sqrt{\langle x^2\rangle} = \sqrt N\,\ell$.
 :::

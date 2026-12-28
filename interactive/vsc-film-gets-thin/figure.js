@@ -34,7 +34,7 @@ chbFigure("vsc-film-gets-thin", (function () {
       out.push('<circle class="dot" r="6" cx="' + t.f2(px(v.minutes)) + '" cy="' + t.f2(py(m.mean)) + '"/>');
       out.push('<text class="lab" x="' + RIGHT + '" y="24" text-anchor="end">' + (vi ? "màng trung bình, µm" : "mean film in µm") + "</text>");
       out.push('<text class="lab" x="' + ((LEFT + RIGHT) / 2) + '" y="' + (FOOT + 40) + '" text-anchor="middle">' + (vi ? "thời gian, phút" : "time in minutes") + "</text>");
-      out.push('<text class="lab" x="12" y="' + (FOOT + 40) + '" text-anchor="start">' + (v.liquid ? (vi ? "nước" : "water") : (vi ? "xi-rô" : "syrup")) + "</text>");
+      out.push('<text class="lab" x="12" y="' + (FOOT + 40) + '" text-anchor="start">' + (v.liquid ? (vi ? "nước" : "water") : (vi ? "si-rô" : "syrup")) + "</text>");
       return out.join("");
     },
   };

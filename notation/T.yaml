@@ -1026,6 +1026,42 @@ symbols:
     concept: tanks-in-series
     volume: T6/03-many-tanks-many-reactions
     local: true
+  - latex: R_\mathrm{b}
+    macro: ""
+    meaning: "share that goes back in a loop: litres that go back for each litre that leaves; not the gas constant"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: k_1
+    macro: ""
+    meaning: "rate constant of the first of two steps in a row, or of the road to B side by side"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: k_2
+    macro: ""
+    meaning: "rate constant of the second step, B to C, or of the road to C side by side"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: t_\mathrm{top}
+    macro: ""
+    meaning: "time at which B is highest in a tube or a batch"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: n_\mathrm{B}
+    macro: ""
+    meaning: "order of the reaction to B in A; it has no dot and is no flow"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: q
+    macro: ""
+    meaning: "price of parting one mole of the outlet, as a share of the price of one mole of A"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
   - latex: D_\mathrm{ax}
     macro: ""
     meaning: "dispersion coefficient along a vessel"
@@ -1121,4 +1157,76 @@ symbols:
     meaning: "dilution rate, $1/\\tau$; books write $D$"
     concept: chemostat
     volume: T6/13-reactors-that-forget
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: "area"
+    concept: ""
+    volume: T2/01-why-stir
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: "shear, with a dot the shear rate"
+    concept: ""
+    volume: T2/02-viscosity-and-momentum
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: "shear stress, with the index 0 the start stress"
+    concept: ""
+    volume: T2/02-viscosity-and-momentum
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "width of a slit"
+    concept: ""
+    volume: T2/02-viscosity-and-momentum
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "osmotic coefficient"
+    concept: ""
+    volume: T2/12-membranes-and-adsorbers
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: "area that a flow crosses"
+    concept: ""
+    volume: T2
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "end of an interval on an axis, or a number in a sum of costs"
+    concept: ""
+    volume: T2
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: "time constant of a decay, here of a difference in temperature"
+    concept: ""
+    volume: T2/03-conduction-and-heat-flux
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "constant of an equation for a balance, or a number of rounds"
+    concept: ""
+    volume: T1
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "number or share that the text names at its place; no rate of a reaction"
+    concept: ""
+    volume: T1
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "distance from a centre"
+    concept: ""
+    volume: T2
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "factor of shape in the mass of a crystal"
+    concept: ""
+    volume: T2/11-crystals-filters-and-dryers
     local: true

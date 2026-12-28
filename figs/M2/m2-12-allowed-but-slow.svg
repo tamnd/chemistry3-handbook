@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m2-12-allowed-but-slow from figs/M2/m2-12-allowed-but-slow.py, function slow; fig:mks-allowed -->
-<metadata id="m3-figure">{"name": "m2-12-allowed-but-slow", "source": "figs/M2/m2-12-allowed-but-slow.py", "function": "slow", "labels": ["fig:mks-allowed"], "sha256": "2d3faed8415c69b054e24065cbe365c12f50b7722d7415d8d0b8543ad886ae02", "kind": "energy-profile", "alt": "Two levels of the Gibbs energy. On the left one mole of magnesium oxide and one mole of aluminium oxide. On the right one mole of spinel, 25.0 kilojoules lower. Between them runs a long line with many small hills of the same height, which slowly goes down."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-allowed-but-slow", "source": "figs/M2/m2-12-allowed-but-slow.py", "function": "slow", "labels": ["fig:mks-allowed"], "sha256": "4876f670e80d20465163d76b7a28e6709d5fca2e0697463b999fbf2706989e7b", "kind": "energy-profile", "alt": "Two levels of the Gibbs energy. On the left one mole of magnesium oxide and one mole of aluminium oxide. On the right one mole of spinel, 25.0 kilojoules lower. Between them runs a long line with many small hills of the same height, which slowly goes down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

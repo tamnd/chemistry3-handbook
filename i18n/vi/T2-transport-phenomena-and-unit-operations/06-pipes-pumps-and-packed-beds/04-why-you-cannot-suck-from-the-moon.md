@@ -11,13 +11,13 @@ Một đứa trẻ uống nước bằng ống hút. Hãy làm ống hút dài t
 ## Không khí đẩy {#sec:pum-air-pushes}
 
 ::: figure fig:pum-straw-of-ten-metres {fig=t2-06-straw-of-ten-metres width=1}
-Một cái ống bịt kín đầu trên, bên trong chỉ có nước và hơi của nó. Không khí đè lên mặt nước để hở ở dưới. Nó đỡ được 10 m nước và không hơn một mét nào nữa.
+Một cái ống bịt kín đầu trên, bên trong chỉ có nước và hơi của nó. Không khí đè lên mặt nước để hở ở dưới. Nó đỡ được 10 m nước, không thêm được mét nào nữa.
 :::
 
 Bơm không kéo được nước. Nước trong ống chẳng có tay cầm. Tất cả những gì bơm làm được ở phía hút là lấy bớt áp suất đi. Khi ấy *không khí* bên ngoài, đang đè lên mặt nước với 101 kPa, đẩy nước lên theo ống. Bơm giỏi nhất cũng chỉ lấy đi được hết áp suất là cùng. Khi ấy không khí đỡ được độ cao
 $$ \frac{p_\mathrm{air}}{\rho g} = \frac{\qty{1.01}{}\times10^5}{998\times\qty{9.81}{}}\ \text{m} = \qty{10.3}{m} . $$
 
-Những người làm bơm cho giếng biết giới hạn này từ lâu, trước khi họ biết lí do. Khoảng năm 1640, các bơm hút chịu thua ở chừng mười mét, và Galileo nghĩ đến một lực của khoảng trống. Evangelista Torricelli có ý rằng chúng ta sống dưới đáy một biển không khí, và chính trọng lượng của biển ấy làm việc này. Năm 1643, ông lấy thuỷ ngân, nặng gấp mười ba lần nước, và được một cột cao 76 cm [@wikipediatorricelli2026]. Nhờ vậy ông chỉ cần một cái ống dài một mét chứ không cần cả một ngôi nhà.
+Những người làm bơm cho giếng biết giới hạn này từ lâu, trước khi họ biết lí do. Khoảng năm 1640, các bơm hút chịu thua ở chừng mười mét, và Galileo nghĩ đến một lực của khoảng trống. Evangelista Torricelli nảy ra ý rằng chúng ta sống dưới đáy một biển không khí, và chính trọng lượng của biển ấy làm việc này. Năm 1643, ông lấy thuỷ ngân, nặng gấp mười ba lần nước, và được một cột cao 76 cm [@wikipediatorricelli2026]. Nhờ vậy ông chỉ cần một cái ống dài một mét chứ không cần cả một ngôi nhà.
 
 Trên Mặt Trăng không có không khí. Ở đó, ống hút tốt nhất cũng không đưa được gì lên, dù chỉ một xentimét. Còn một ống hút từ đây lên Mặt Trăng thì sẽ có mười mét nước ở đầu dưới, và phía trên không có gì.
 
@@ -27,7 +27,7 @@ Khoảng trống phía trên cột nước không hề trống. Nước bay hơi
 $$ z_\mathrm{max} = \frac{p_\mathrm{air} - p_\mathrm{vap}}{\rho g} . $$ {#eq:pum-suction}
 
 ::: figure fig:pum-suction-with-temperature {fig=t2-06-suction-with-temperature width=1}
-Độ cao hút lớn nhất theo nhiệt độ của nước, ở áp suất thường của không khí. Tính bằng áp suất hơi của nước. Bên dưới là độ cao còn lại khi bơm cần 2,5 m và ống lấy 1 m.
+Độ cao hút lớn nhất theo nhiệt độ của nước, khi không khí có áp suất bình thường. Tính bằng áp suất hơi của nước. Bên dưới là độ cao còn lại khi bơm cần 2,5 m và ống lấy 1 m.
 :::
 
 ::: example ex:pum-suction (Bơm được đứng cao đến đâu?)

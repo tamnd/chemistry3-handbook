@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m2-01-three-cubic-lattices from figs/M2/m2-01-three-cubic-lattices.py, function f; fig:cub-three-lattices -->
-<metadata id="m3-figure">{"name": "m2-01-three-cubic-lattices", "source": "figs/M2/m2-01-three-cubic-lattices.py", "function": "f", "labels": ["fig:cub-three-lattices"], "sha256": "5158700c7bd781e1fdad53fc040677f4e44f4444dcb2202c25dd526977164d64", "kind": "crystal", "alt": "Three cubes with dark points on the eight corners. P has no other point, I has one more in the centre, and F has one more in the middle of each of the six faces. Below stand 1 point, 2 points and 4 points."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-three-cubic-lattices", "source": "figs/M2/m2-01-three-cubic-lattices.py", "function": "f", "labels": ["fig:cub-three-lattices"], "sha256": "5d7c339fa9fee6c9f68f42e5b44cb4c900da960288db67d9500d8bc1211bba5d", "kind": "crystal", "alt": "Three cubes with dark points on the eight corners. P has no other point, I has one more in the centre, and F has one more in the middle of each of the six faces. Below stand 1 point, 2 points and 4 points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

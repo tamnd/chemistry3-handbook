@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p8-08-why-a-switch from figs/P8/p8-08-why-a-switch.py, function switch; fig:mcl-why-a-switch -->
-<metadata id="m3-figure">{"name": "p8-08-why-a-switch", "source": "figs/P8/p8-08-why-a-switch.py", "function": "switch", "labels": ["fig:mcl-why-a-switch"], "sha256": "0328745879eae8bf96c9999e127227c259d6cab1a65f532678507a6a87db9aff", "kind": "particles", "alt": "Three groups in water, cut open. Two tails side by side: nearly the whole length is blue, which means wet. Ten in a loose ring: more than half of each tail is blue. A large ball for sixty: only the first piece beside the head is blue, and the inside is dry."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-why-a-switch", "source": "figs/P8/p8-08-why-a-switch.py", "function": "switch", "labels": ["fig:mcl-why-a-switch"], "sha256": "42fe8d35cdabc243f7331dc46f105c0708ad280c851ae4f25e74eb240b5af200", "kind": "particles", "alt": "Three groups in water, cut open. Two tails side by side: nearly the whole length is blue, which means wet. Ten in a loose ring: more than half of each tail is blue. A large ball for sixty: only the first piece beside the head is blue, and the inside is dry."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

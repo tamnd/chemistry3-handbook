@@ -59,7 +59,7 @@ $$ J = \frac{D_\mathrm{g}}{\delta_\mathrm{g}}(c_\mathrm{g} - c_\mathrm{g}') = \f
 2. Hai lớp chạm nhau đã cân bằng: $c_\mathrm{w}' = s\,c_\mathrm{g}'$.
 3. Đọc mỗi màng như một độ chênh:
 $$ c_\mathrm{g} - c_\mathrm{g}' = J\,\frac{\delta_\mathrm{g}}{D_\mathrm{g}} , \qquad c_\mathrm{g}' - \frac{c_\mathrm{w}}{s} = J\,\frac{\delta_\mathrm{w}}{s\,D_\mathrm{w}} . $$
-Ở vế thứ hai chúng ta đã chia cho $s$. Phép chia ấy đổi nước thành "nồng độ mà không khí sẽ có, nếu nó cân bằng với nước này".
+Ở đẳng thức thứ hai, chúng ta đã chia cho $s$. Phép chia ấy đổi nước thành "nồng độ mà không khí sẽ có, nếu nó cân bằng với nước này".
 4. Cộng hai dòng lại. Nồng độ ở mặt phân cách biến mất.
 :::
 
@@ -84,12 +84,12 @@ tức là một gam carbon dioxide cho mỗi mét vuông trong một ngày.
 :::
 
 ::: figure fig:mfx-who-holds-back {fig=t2-04-who-holds-back width=1}
-Phần của mỗi màng trong cả trở lực, cho 1 mm không khí và 0,1 mm nước ở 25 °C. Với oxygen và carbon dioxide thì nước quyết định. Với ammonia thì cả hai đều đáng kể.
+Phần của mỗi màng trong toàn bộ trở lực, cho 1 mm không khí và 0,1 mm nước ở 25 °C. Với oxygen và carbon dioxide thì nước quyết định. Với ammonia thì cả hai đều quan trọng.
 :::
 
 Bước nhảy làm nên sự khác nhau (@fig:mfx-who-holds-back). Chất khí mà nước hầu như không nhận, như oxygen, có $s$ nhỏ, và màng nước là một bức tường cao. Với ammonia thì $s$ lớn. Một chút ammonia trong không khí có thể cho nước rất nhiều, nên màng nước không còn là trở ngại. Với những chất khí còn dễ tan hơn thì không khí quyết định.
 
-Còn chính nước, khi nó khô đi? Nó không cần đi xuyên qua nước, vì chỗ nào cũng là nước rồi. Vậy cả trở lực nằm trong không khí. Đó là lí do gió làm khô quần áo.
+Còn chính nước, khi nó khô đi? Nó không cần đi xuyên qua nước, vì chỗ nào cũng là nước rồi. Vậy toàn bộ trở lực nằm trong không khí. Đó là lí do gió làm khô quần áo.
 
 *Trước khi khuấy, hãy hỏi phía nào giữ lại.* Hỏi thì không mất tiền. Một cái máy khuấy nhầm phía thì ngày nào cũng tốn tiền.
 

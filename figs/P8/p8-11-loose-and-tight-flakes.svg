@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p8-11-loose-and-tight-flakes from figs/P8/p8-11-loose-and-tight-flakes.py, function loose_and_tight_flakes; fig:dlv-loose-and-tight -->
-<metadata id="m3-figure">{"name": "p8-11-loose-and-tight-flakes", "source": "figs/P8/p8-11-loose-and-tight-flakes.py", "function": "loose_and_tight_flakes", "labels": ["fig:dlv-loose-and-tight"], "sha256": "5d51922790af5b1272c06b33865018133af2e7a636f4f400ead1033aea598363", "kind": "particles", "alt": "Two simulated lumps with 220 grains each. The left one, where every touch holds, has long thin arms with much water between them. The right one, where one touch in a hundred holds, is a round and dense patch with a rough rim."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-loose-and-tight-flakes", "source": "figs/P8/p8-11-loose-and-tight-flakes.py", "function": "loose_and_tight_flakes", "labels": ["fig:dlv-loose-and-tight"], "sha256": "850a1790b294d956a3b650868378fe1f89d6790d6e2e380cf25e3906869bcc73", "kind": "particles", "alt": "Two simulated lumps with 220 grains each. The left one, where every touch holds, has long thin arms with much water between them. The right one, where one touch in a hundred holds, is a round and dense patch with a rough rim."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
