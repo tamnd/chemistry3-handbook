@@ -7,7 +7,7 @@ from chb.figlib import figure
 
 @figure("p6-11-problem-two-liquids", size=(NARROW, 2.5), kind="graph",
         alt="Two curves against the distance from 0.2 to 1.2 nanometres. Curve A, solid, has a first peak of 2.9, a valley of "
-            "0.6 and a second hill of 1.26. Curve B, dashed, has a first peak of 2.3 at nearly the same distance, and its "
+            "0.6 and a second hill of 1.26. Curve B, dashed, has a first peak of 2.1 at nearly the same distance, and its "
             "later hills are weaker.")
 def fig(c):
     page(c, NARROW, 2.5)

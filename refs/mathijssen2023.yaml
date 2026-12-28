@@ -1,0 +1,14 @@
+key: mathijssen2023
+type: article
+authors: ["Arnold J. T. M. Mathijssen", Maciej Lisicki, Vivek N. Prakash, "Endre J. L. Mossige"]
+title: "Culinary fluid mechanics and other currents in food science"
+journal: Reviews of Modern Physics
+volume: 95
+year: 2023
+pages: "025004"
+doi: 10.1103/RevModPhys.95.025004
+url: https://arxiv.org/abs/2201.12128
+open: true
+note: "Read in the version at arXiv: the parts on flow along a surface, on tears of wine, on the ring of coffee, and on oil that calms waves."
+uses:
+  P8/04: "Why a stretched layer calms waves, the tears in a covered glass, and the pinned rim of a drying drop."
