@@ -2,14 +2,14 @@
 # i3-10-turn-the-hydrogen-wheel, at step 3. By hand: count = 9 of rhodium + 2 for each L and S + 1 for each H, Cl and R.
 inputs:
   - key: step
-    label: {en: "Step, from 0 before the wheel to 5 after one turn", vi: "Bước, từ 0 trước vòng quay đến 5 sau một vòng"}
+    label: {en: "Step, from 0 before the wheel to 5 after one turn", vi: "Giai đoạn, từ 0 trước bánh xe đến 5 sau một vòng"}
     min: 0
     max: 5
     step: 1
     start: 3
 readout:
   - key: count
-    label: {en: "Electron count", vi: "Tổng số electron"}
+    label: {en: "Electron count", vi: "Số đếm electron"}
     unit: ""
     digits: 0
   - key: state
@@ -19,22 +19,22 @@ readout:
 say:
   door:
     en: "Before the wheel. The complex has three phosphines and 16 electrons. One phosphine has to leave."
-    vi: "Trước vòng quay. Phức có ba phosphine và 16 electron. Một phosphine phải rời đi."
+    vi: "Trước bánh xe. Phức có ba phosphine và 16 electron. Một phosphine phải rời đi."
   open:
     en: "Step 1: a phosphine has left. With 14 electrons the complex stands at the first station."
-    vi: "Bước 1: một phosphine đã rời đi. Với 14 electron, phức đứng ở trạm thứ nhất."
+    vi: "Giai đoạn 1: một phosphine đã rời đi. Với 14 electron, phức đứng ở trạm thứ nhất."
   hydrogen:
     en: "Step 2: hydrogen has come and opened. There are two more bonds, 16 electrons, and rhodium is at three."
-    vi: "Bước 2: hydrogen đã đến và mở ra. Có thêm hai liên kết, 16 electron, và rhodium ở số oxi hoá ba."
+    vi: "Giai đoạn 2: hydrogen đã đến và mở ra. Có thêm hai liên kết, 16 electron, và rhodium ở số oxi hoá ba."
   full:
     en: "Step 3: the alkene sits down. With 18 electrons the metal is full."
-    vi: "Bước 3: alkene ngồi vào chỗ. Với 18 electron, kim loại đã đầy."
+    vi: "Giai đoạn 3: alkene bám vào. Với 18 electron, kim loại đã đầy."
   over:
     en: "Step 4: one hydrogen atom has gone over. The alkene is an alkyl group now, and a place is free."
-    vi: "Bước 4: một nguyên tử hydrogen đã chuyển sang. Alkene giờ là một nhóm alkyl, và một chỗ được trống."
+    vi: "Giai đoạn 4: một nguyên tử hydrogen đã bước sang. Alkene giờ là một nhóm alkyl, và một chỗ được để trống."
   again:
     en: "Step 5: the alkyl group and the second hydrogen atom have left as the alkane. You are at the first station again."
-    vi: "Bước 5: nhóm alkyl và nguyên tử hydrogen thứ hai đã rời đi thành alkane. Bạn lại ở trạm thứ nhất."
+    vi: "Giai đoạn 5: nhóm alkyl và nguyên tử hydrogen thứ hai đã nối với nhau và rời đi thành alkane. Bạn lại ở trạm thứ nhất."
 checks:
   - in: {step: 0}
     out: {count: 16, state: 1, say: door}

@@ -2,14 +2,14 @@
 # picture is figs/I3/i3-10-curves.py, i3-10-more-phosphine-less-speed, at four times K.
 inputs:
   - key: phosphine
-    label: {en: "Free phosphine, in multiples of K", vi: "Phosphine tự do, tính bằng số lần K"}
+    label: {en: "Free phosphine, in multiples of K", vi: "Phosphine tự do, theo bội số của K"}
     min: 0
     max: 20
     step: 0.5
     start: 4
 readout:
   - key: works
-    label: {en: "Speed, and share that works", vi: "Tốc độ, cũng là phần đang làm việc"}
+    label: {en: "Speed, and share that works", vi: "Tốc độ, cũng là phần làm việc"}
     unit: "%"
     digits: 1
   - key: waits
