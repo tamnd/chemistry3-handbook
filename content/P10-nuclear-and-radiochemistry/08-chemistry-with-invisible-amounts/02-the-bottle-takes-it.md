@@ -49,7 +49,7 @@ So a kitchen never sees this, and the laboratory of a chemist who weighs hardly 
 ::: misconception mis:inv-less-of-the-same (A small amount does the same as a large one, only less of it)
 "I know what barium does in a beaker. A trace of barium is the same with fewer atoms, so it does the same."
 
-@fig:inv-error-less shows both. The ions are the same, and each of them meets the same glass. But the glass has a number of seats, and the crowd compares itself with this number. In a gram most ions never find a free seat. In a trace each ion finds thousands. A chemist who has learned barium from a beaker has learned what the *many* do. Go back to @sec:inv-seats and count both sides before you say "the same".
+@fig:inv-error-less shows both. The ions are the same, and each of them meets the same glass. But the seats of the glass can be counted, and the crowd has to be compared with this count. In a gram most ions never find a free seat. In a trace each ion finds thousands. A chemist who has learned barium from a beaker has learned what the *many* do. Go back to @sec:inv-seats and count both sides before you say "the same".
 :::
 
 ::: figure fig:inv-error-less {fig=p10-08-error-less-of-the-same width=1}
@@ -86,7 +86,7 @@ If the trouble is a free seat, then there are three ways to help. All of them ma
 Three walls with the same trace. On the left all seats are free. In the middle the plain element has taken the seats before. On the right the metal ion wears a coat, a large molecule around it.
 :::
 
-The second way is the most powerful of the three, for it works against every loss and not only against the wall. It has a name and a price, and the next section is about both. Our three ways are ideas. How a laboratory does it, with which acid and how much, belongs to its own rules and to people who are trained.
+The second way reaches further than the others, for it works against every loss and not only against the wall. It has a name and a price, and the next section is about both. Our three ways are ideas. How a laboratory does it, with which acid and how much, belongs to its own rules and to people who are trained.
 
 ::: check chk:inv-where-is-the-loss
 @fig:inv-check-loss shows what the counter found after a solution had gone through a bottle, a filter and a pipette. The numbers are invented and are corrected for decay.

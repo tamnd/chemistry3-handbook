@@ -73,6 +73,7 @@ Barium with barium, and radium with barium. On the left the crystal cannot tell 
 
 @fig:inv-same-or-relative shows a difference that made history twice. With the same element the shares are *equal*, in each step. With a relative they are only *similar*, and by many repeats one can pull the two apart. This is how the Curies got their radium away from the barium in the end (@sec:irb-the-work).
 
+<!-- chb:allow W002 the words of the paper of 1939 in quotation marks -->
 In December 1938 Otto Hahn and Fritz Strassmann had a new activity from uranium that had met neutrons. "Barium was of course always used as a carrier", they write, and they took the new thing for radium. Then they made the old test. They tried to pull it away from the barium. With true radium it worked. With the new activity it did not, for it was spread evenly over all portions [@hahnstrassmann1939]. An equal share in each portion means the *same element*. It was barium, and uranium had split (@sec:irb-fragments).
 
 ::: remark rem:inv-cannot-part

@@ -23,7 +23,7 @@ Chapter 9 follows a marked atom through a reaction. Chapter 10 needs a daughter 
 - The number of seats, 4.9 on each square nanometre, was found for silica that has been in water [@marchioro2019]. We have found no number for the glass of a bottle, which holds other oxides too. Its surface is rough, and so our count is a lower guess.
 - Of two papers we have read only the abstract: the one on the plastic balls [@park2008] and the one on iron-59 and glass [@smith1969].
 - Our model of the wall has one kind of seat and an equilibrium. Real losses go on for days and depend on the acid, on the age of the glass and on the form of the ion. The curve of @fig:inv-gram shows an idea and no real bottle.
-- We use concentrations where the exact law of solubility has activities. With 0.01 mol/L of sulfate the true limit for barium is some tens of percent higher. The factor of forty thousand does not feel it.
+- We use concentrations where the exact law of solubility has activities. With 0.01 mol/L of sulfate each ion counts only about half, and the true limit for barium is about four times higher (@eq:sto-ksp). So the trace is even further below it than our sum says.
 - Paper films are nearly gone from the laboratories. We say "film" because the idea is easier to see.
 - We have found no study that asks learners what they think about traces. The three wrong ideas of this chapter are our own guess at what goes wrong.
 
@@ -51,7 +51,7 @@ Keep the two "shares" apart from the first day: the share of the *ions* on the w
 
 ## The substances
 
-This chapter gives numbers and ideas, and no way to work with a radioactive substance. Such work belongs to laboratories with a licence and to people who are trained. How a separation is really done, with which liquids and how much, we have left out on purpose. Of the plain substances the barium salts that dissolve are poisonous: barium chloride is toxic if swallowed [@pubchem2026]. You need none of them, and nothing here is a reason to buy or make one. A substance without a warning here is not harmless.
+This chapter gives numbers and ideas, and no way to work with a radioactive substance. Such work belongs to laboratories with a licence and to people who are trained. How a separation is done in practice, with which liquids and how much, we have left out on purpose. Of the plain substances the barium salts that dissolve are poisonous: barium chloride is toxic if swallowed [@pubchem2026]. You need none of them, and nothing here is a reason to buy or make one. A substance without a warning here is not harmless.
 
 ## Credits {#sec:inv-credits}
 

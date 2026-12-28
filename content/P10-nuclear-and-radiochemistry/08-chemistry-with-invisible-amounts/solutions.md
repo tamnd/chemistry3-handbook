@@ -7,7 +7,7 @@ title: Answers and Solutions
 ::: answer chk:inv-less
 1. The one with the shortest half-life holds the fewest atoms, and the one with the longest holds the most. That is A, then B, then C. The size of the bottles does not matter.
 2. No. The order comes from the activity and the half-life. A poor counter sees fewer clicks from each bottle in the same way.
-3. Which nuclide it is. One microgram of carbon-14 is quiet, and one microgram of technetium-99m would be very loud.
+3. Which nuclide it is. One microgram of carbon-14 is quiet, and one microgram of technetium-99m would be louder than any counter can follow.
 :::
 
 ::: answer chk:inv-where-is-the-loss
