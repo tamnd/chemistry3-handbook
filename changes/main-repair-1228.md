@@ -1,0 +1,1 @@
+- Fixed: the moving figure of iodomethane at a rhodium complex (I3, chapter 7) is a little higher, so that the iodine atom stays inside the picture in every position.

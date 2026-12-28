@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-12-problem-judge-three from figs/I3/i3-12-ends.py, function judge; fig:zng-judge -->
-<metadata id="m3-figure">{"name": "i3-12-problem-judge-three", "source": "figs/I3/i3-12-ends.py", "function": "judge", "labels": ["fig:zng-judge"], "sha256": "843729c62259a5d1e80aba382d3cf7a7422abaf2c3ff087716deb2a42464850c", "kind": "drawing", "alt": "Three drawings. A: zirconium(IV) and ethene with one arrow from ethene to the metal and one back. B: zirconium between two tilted rings, the chain on the closed side and ethene on the open side, opposite each other. C: a chain with three strokes up and then five down, with the words: the rings decide."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-problem-judge-three", "source": "figs/I3/i3-12-ends.py", "function": "judge", "labels": ["fig:zng-judge"], "sha256": "c1fb1f6c046ae04930429ef0497ee69a365b6bb5fa79f0abb341495b47a0e735", "kind": "drawing", "alt": "Three drawings. A: zirconium(IV) and ethene with one arrow from ethene to the metal and one back. B: zirconium between two tilted rings, the chain on the closed side and ethene on the open side, opposite each other. C: a chain with three strokes up and then five down, with the words: the rings decide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,1 @@
+- Changed: M3 Chapter 6, "Conductors and Gaps", takes the relative permittivity of silicon from the source that other volumes use already, and its summary says of the solar cell what happens there, without a word that has two meanings.

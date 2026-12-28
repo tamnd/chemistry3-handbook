@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.9pt" height="122.47pt" viewBox="0 0 298.9 122.47">
 <!-- figure i3-12-problem-unknown-plastic from figs/I3/i3-12-errors.py, function unknown; fig:zng-unknown -->
-<metadata id="m3-figure">{"name": "i3-12-problem-unknown-plastic", "source": "figs/I3/i3-12-errors.py", "function": "unknown", "labels": ["fig:zng-unknown"], "sha256": "c78160fbabfae225bda85fcfab6f331f1964107458b6cd4a3743cce9bec1ffef", "kind": "graph", "alt": "Five bars in percent. mmmm 52.8, mmmr 14.4, mmrr 14.4, mrrm 7.2, mmrm with rmrr 2.2."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-problem-unknown-plastic", "source": "figs/I3/i3-12-errors.py", "function": "unknown", "labels": ["fig:zng-unknown"], "sha256": "6cb1449e713da7367a7c445e04c0aa1dd0d4521cefd4b045719be1d739f0c8d2", "kind": "graph", "alt": "Five bars in percent. mmmm 52.8, mmmr 14.4, mmrr 14.4, mrrm 7.2, mmrm with rmrr 4.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -51,7 +51,7 @@ chbFigure("add-more-blanks", (function () {
       out += line("", X0, py(ENDLESS), X1, py(ENDLESS), ' stroke-width="2" stroke-dasharray="6 4" ' + ink("stroke", ORANGE));
       for (k = 0; k < SETS; k += 1) out += '<circle r="3" ' + ink("fill", BLUE) + ' cx="' + t.f2(X0 + (X1 - X0) * (k + 1) / (SETS + 1)) + '" cy="' + t.f2(py(all[k])) + '"/>';
       out += text("num", X0, 18, vi ? "giới hạn phát hiện, µg/L" : "detection limit, µg/L", "start");
-      return out + text("num", X0, 244, vi ? "mỗi chấm: một bộ mẫu trắng của riêng nó" : "each dot: one set of blanks", "start") + text("num", X0, 262, vi ? "nét đứt cam: với vô số mẫu trắng" : "orange, broken: with endless blanks", "start");
+      return out + text("num", X0, 244, vi ? "mỗi chấm: một bộ mẫu trắng" : "each dot: one set of blanks", "start") + text("num", X0, 262, vi ? "nét đứt cam: với vô số mẫu trắng" : "orange, broken: with endless blanks", "start");
     },
   };
 })());

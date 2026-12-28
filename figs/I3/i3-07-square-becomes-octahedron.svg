@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i3-07-square-becomes-octahedron from figs/I3/i3-07-squares.py, function square; fig:oxa-square -->
-<metadata id="m3-figure">{"name": "i3-07-square-becomes-octahedron", "source": "figs/I3/i3-07-squares.py", "function": "square", "labels": ["fig:oxa-square"], "sha256": "9f24f1603b800be3cc6172950903700e9404c0c731d4c5d8cf493f8bd66b36f9", "kind": "structure", "alt": "Left a metal with four in a square, chlorine opposite carbon monoxide. Right a metal with six neighbours at the corners of an octahedron. The two new ones, both hydrogen, stand side by side, and the two phosphines are still opposite each other."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-square-becomes-octahedron", "source": "figs/I3/i3-07-squares.py", "function": "square", "labels": ["fig:oxa-square"], "sha256": "f3cf3d938a13e194034b3054cf8b78d8f160368bca86be0b1866163c2ae08f2c", "kind": "structure", "alt": "Left a metal with four in a square, chlorine opposite carbon monoxide. Right a metal with six neighbours at the corners of an octahedron. The two new ones, both hydrogen, stand side by side, and the two phosphines are still opposite each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

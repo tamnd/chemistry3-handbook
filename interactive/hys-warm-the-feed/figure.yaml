@@ -21,7 +21,7 @@ readout:
 say:
   three:
     en: "Three circles. The tank stays at one of the two full ones, and its past says which. The open one does not last."
-    vi: "Có ba vòng tròn. Bình đứng ở một trong hai vòng tô đậm, vòng nào thì tùy quá khứ của nó. Vòng rỗng không bền."
+    vi: "Có ba vòng tròn. Bình đứng ở một trong hai vòng tô đậm, vòng nào thì tuỳ quá khứ của nó. Vòng rỗng không bền."
   cold:
     en: "One circle is left, the cold one. A hot tank goes out here."
     vi: "Chỉ còn một vòng, vòng lạnh. Bình đang nóng tới đây thì tắt."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.7pt" height="194.47pt" viewBox="0 0 327.7 194.47">
 <!-- figure i3-12-energy-of-a-choice from figs/I3/i3-12-chance.py, function energy; fig:zng-energy -->
-<metadata id="m3-figure">{"name": "i3-12-energy-of-a-choice", "source": "figs/I3/i3-12-chance.py", "function": "energy", "labels": ["fig:zng-energy"], "sha256": "d7c9c85effc8258673a5424087cf9ee2aac52d48c5d2a0184078e64322b80e7b", "kind": "graph", "alt": "The share of right units against the difference of the two passes from 0 to 16 kilojoules for each mole. Both curves begin at 50 percent and rise to near 100. At 25 degrees, 95 percent needs 7.3 and 99 percent needs 11.4. The curve for 70 degrees lies a little lower."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-energy-of-a-choice", "source": "figs/I3/i3-12-chance.py", "function": "energy", "labels": ["fig:zng-energy"], "sha256": "91560550d75c47e76399b0d7ca028e50606252a7353dd807ce12710418753a44", "kind": "graph", "alt": "The share of right units against the difference of the two passes from 0 to 16 kilojoules for each mole. Both curves begin at 50 percent and rise to near 100. At 25 degrees, 95 percent needs 7.3 and 99 percent needs 11.4. The curve for 70 degrees lies a little lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

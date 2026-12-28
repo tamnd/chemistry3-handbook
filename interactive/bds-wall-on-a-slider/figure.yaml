@@ -23,7 +23,7 @@ readout:
     unit: "s"
     digits: 1
   - key: done
-    label: {en: "Conversion after 100 s", vi: "Độ chuyển hóa sau 100 s"}
+    label: {en: "Conversion after 100 s", vi: "Độ chuyển hoá sau 100 s"}
     unit: "%"
     digits: 0
 say:

@@ -4,7 +4,7 @@
 # Still picture: figs/A3/a3-06-two-lines-on-one-place.py.
 inputs:
   - key: neighbour
-    label: {en: "Neighbour (1 copper, 2 nickel, 3 iron)", vi: "Vạch bên cạnh (1 đồng, 2 niken, 3 sắt)"}
+    label: {en: "Neighbour (1 copper, 2 nickel, 3 iron)", vi: "Vạch bên cạnh (1 đồng, 2 nickel, 3 sắt)"}
     min: 1
     max: 3
     step: 1

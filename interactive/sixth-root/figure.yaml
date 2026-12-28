@@ -1,7 +1,7 @@
 # M2, chapter 10. A model with few faults that do not meet. The still picture is figs/M2/m2-10-air.py.
 inputs:
   - key: p
-    label: {en: "Pressure of oxygen, power of ten (bar)", vi: "Áp suất oxi, số mũ của 10 (bar)"}
+    label: {en: "Pressure of oxygen, power of ten (bar)", vi: "Áp suất oxygen, số mũ của 10 (bar)"}
     min: -10
     max: -2
     step: 0.1

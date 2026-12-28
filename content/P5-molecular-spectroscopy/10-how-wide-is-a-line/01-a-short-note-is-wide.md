@@ -56,7 +56,7 @@ The life of the energy and the width that belongs to it, from 10 fs to 10 ms. Bo
 A molecule falls apart about 1 ps after the light has lifted it. An excited molecule in a solution shines and lives 1 ns. A molecule of hydrogen chloride that shakes in empty space keeps its energy for about 26 ms, as you can compute from the numbers of Chapter 2. How wide are the lines?
 
 **Solution.** With $c = 2.998\times10^{10}$ cm/s and $\tau = 10^{-12}$ s:
-$$ \Gamma = \frac{1}{2\pi\times 2.998\times10^{10}\ \mathrm{cm/s}\times 10^{-12}\ \mathrm s} = 5.3\ \mathrm{cm^{-1}}. $$
+$$ \Gamma = \frac{1}{2\pi\times \qty{2.998e10}{}\ \mathrm{cm/s}\times 10^{-12}\ \mathrm s} = \qty{5.3}{}\ \mathrm{cm^{-1}}. $$
 You need this only once. A thousand times the life gives a thousandth of the width: 0.0053 cm⁻¹ for 1 ns. And 26 ms is $2.6\times10^{10}$ times 1 ps, so the width is $2\times10^{-10}$ cm⁻¹.
 
 *Look at the last number.* The line stands at 2886 cm⁻¹. It is as sharp as if you knew the way around the Earth to within a few micrometres. No line in this book is ever seen as sharp as that. So something else must make them wide, and we have three more suspects.

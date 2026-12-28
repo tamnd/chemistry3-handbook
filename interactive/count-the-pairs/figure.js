@@ -41,8 +41,8 @@ chbFigure("count-the-pairs", (function () {
           out.push(pair(43, y, 9, GREEN) + pair(397, y, 6, GREY));
         }
       }
-      out.push(word(43, 62, vi ? "clo" : "chlorine", GREEN) + word(397, 62, vi ? "hydro" : "hydrogen", GREY));
-      out.push(word(150, 246, vi ? "phía clo" : "side of the chlorine", GREEN) + word(290, 246, vi ? "phía xút" : "side of the soda", RED));
+      out.push(word(43, 62, vi ? "chlorine" : "chlorine", GREEN) + word(397, 62, vi ? "hydrogen" : "hydrogen", GREY));
+      out.push(word(150, 246, vi ? "phía chlorine" : "side of the chlorine", GREEN) + word(290, 246, vi ? "phía xút" : "side of the soda", RED));
       out.push(word(220, 14, vi ? "electron trong dây" : "electrons in the wire", FIRE));
       return out.join("");
     },
