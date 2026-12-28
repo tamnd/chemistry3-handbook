@@ -1,0 +1,1 @@
+- Fixed: the page budget of B2 is counted in a built draft of the whole volume, 640 pages in place of the 440 of the roadmap, and the table of its symbols calls $i$ the number of a step.
