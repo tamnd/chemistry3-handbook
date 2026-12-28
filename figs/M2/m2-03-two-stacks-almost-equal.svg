@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m2-03-two-stacks-almost-equal from figs/M2/m2-03-piles.py, function energies; fig:ccp-two-stacks-almost-equal -->
-<metadata id="m3-figure">{"name": "m2-03-two-stacks-almost-equal", "source": "figs/M2/m2-03-piles.py", "function": "energies", "labels": ["fig:ccp-two-stacks-almost-equal"], "sha256": "67bb0277344ba07ebcbf42437bc21971fa0f7be06251bd8559655913fcdc6d67", "kind": "energy-profile", "alt": "A sketch of energies for two metals, copper and magnesium. At the top a level for the free atoms. Deep below it two levels that lie close to each other, and a lens shows their small distance. For copper the stack A B C is a little lower, for magnesium the stack A B."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-two-stacks-almost-equal", "source": "figs/M2/m2-03-piles.py", "function": "energies", "labels": ["fig:ccp-two-stacks-almost-equal"], "sha256": "1353605b019fc4ceed0a7bc51bd4d73c0b3d23439173a7f4debe66078f04349a", "kind": "energy-profile", "alt": "A sketch of energies for two metals, copper and magnesium. At the top a level for the free atoms. Deep below it two levels that lie close to each other, and a lens shows their small distance. For copper the stack A B C is a little lower, for magnesium the stack A B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

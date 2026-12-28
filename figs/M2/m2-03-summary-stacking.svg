@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure m2-03-summary-stacking from figs/M2/m2-03-piles.py, function summary; fig:ccp-summary-stacking -->
-<metadata id="m3-figure">{"name": "m2-03-summary-stacking", "source": "figs/M2/m2-03-piles.py", "function": "summary", "labels": ["fig:ccp-summary-stacking"], "sha256": "67bb0277344ba07ebcbf42437bc21971fa0f7be06251bd8559655913fcdc6d67", "kind": "drawing", "alt": "Five small pictures joined by arrows: a packed layer from above, a stack from the side with the letters A B C A, a cube with balls in its faces, a bar filled to 0.74, and a row of dark and light boxes with the words real metals: about one percent."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-summary-stacking", "source": "figs/M2/m2-03-piles.py", "function": "summary", "labels": ["fig:ccp-summary-stacking"], "sha256": "1353605b019fc4ceed0a7bc51bd4d73c0b3d23439173a7f4debe66078f04349a", "kind": "drawing", "alt": "Five small pictures joined by arrows: a packed layer from above, a stack from the side with the letters A B C A, a cube with balls in its faces, a bar filled to 0.74, and a row of dark and light boxes with the words real metals: about one percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -227,8 +227,8 @@
 <path fill="#c6d9ec" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 313.46 -43.17 L 337.35 -43.17 L 337.35 -36.79 L 313.46 -36.79 Z M 313.46 -43.17 " transform="matrix(0.995, 0, 0, -0.995, -8.637, 2.542)"/>
 <path fill="#c6d9ec" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 313.46 -36.79 L 337.35 -36.79 L 337.35 -30.42 L 313.46 -30.42 Z M 313.46 -36.79 " transform="matrix(0.995, 0, 0, -0.995, -8.637, 2.542)"/>
 <path fill="#c6d9ec" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 313.46 -30.42 L 337.35 -30.42 L 337.35 -24.07 L 313.46 -24.07 Z M 313.46 -30.42 " transform="matrix(0.995, 0, 0, -0.995, -8.637, 2.542)"/>
-<path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-miterlimit="10" d="M 76.31 -49.8 L 84.21 -49.8 " transform="matrix(0.995, 0, 0, -0.995, -8.637, 2.542)"/>
-<path fill="#6b7280" stroke-width="0.985" stroke="#6b7280" stroke-miterlimit="10" d="M 4.38 0 L 1.63 1.01 L 2.56 0 L 1.63 -1.01 Z M 4.38 0 " transform="matrix(0.995, 0, 0, -0.995, 72.812, 52.076)"/>
+<path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-miterlimit="10" d="M 78.97 -49.8 L 85.54 -49.8 " transform="matrix(0.995, 0, 0, -0.995, -8.637, 2.542)"/>
+<path fill="#6b7280" stroke-width="0.985" stroke="#6b7280" stroke-miterlimit="10" d="M 4.38 0 L 1.63 1.01 L 2.56 0 L 1.63 -1.01 Z M 4.38 0 " transform="matrix(0.995, 0, 0, -0.995, 74.137, 52.076)"/>
 <path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-miterlimit="10" d="M 143.49 -49.8 L 154.6 -49.8 " transform="matrix(0.995, 0, 0, -0.995, -8.637, 2.542)"/>
 <path fill="#6b7280" stroke-width="0.985" stroke="#6b7280" stroke-miterlimit="10" d="M 4.38 0 L 1.63 1.01 L 2.56 0 L 1.63 -1.01 Z M 4.38 0 " transform="matrix(0.995, 0, 0, -0.995, 142.814, 52.076)"/>
 <path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-miterlimit="10" d="M 225.84 -49.8 L 236.91 -49.8 " transform="matrix(0.995, 0, 0, -0.995, -8.637, 2.542)"/>

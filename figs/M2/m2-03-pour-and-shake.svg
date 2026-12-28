@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure m2-03-pour-and-shake from figs/M2/m2-03-piles.py, function pour; fig:ccp-pour-and-shake -->
-<metadata id="m3-figure">{"name": "m2-03-pour-and-shake", "source": "figs/M2/m2-03-piles.py", "function": "pour", "labels": ["fig:ccp-pour-and-shake"], "sha256": "67bb0277344ba07ebcbf42437bc21971fa0f7be06251bd8559655913fcdc6d67", "kind": "graph", "alt": "A line of the filled share from 0.50 to 0.76. Four bars, one below the other: sunk slowly at 0.56, laid in loosely by hand 0.59 to 0.60, poured 0.609 to 0.625, shaken 0.625 to 0.641. Dashed lines mark the two ends of a theory, 0.536 and 0.634. Far to the right stands the best pile, 0.7405."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-pour-and-shake", "source": "figs/M2/m2-03-piles.py", "function": "pour", "labels": ["fig:ccp-pour-and-shake"], "sha256": "1353605b019fc4ceed0a7bc51bd4d73c0b3d23439173a7f4debe66078f04349a", "kind": "graph", "alt": "A line of the filled share from 0.50 to 0.76. Four bars, one below the other: sunk slowly at 0.56, laid in loosely by hand 0.59 to 0.60, poured 0.609 to 0.625, shaken 0.625 to 0.641. Dashed lines mark the two ends of a theory, 0.536 and 0.634. Far to the right stands the best pile, 0.7405."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -278,20 +278,20 @@
 <use xlink:href="#glyph-0-8" x="105.209" y="75.41"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="150.438" y="75.41"/>
-<use xlink:href="#glyph-0-1" x="154.596" y="75.41"/>
-<use xlink:href="#glyph-0-2" x="156.563" y="75.41"/>
-<use xlink:href="#glyph-0-26" x="160.721" y="75.41"/>
+<use xlink:href="#glyph-0-0" x="249.01" y="75.41"/>
+<use xlink:href="#glyph-0-1" x="253.168" y="75.41"/>
+<use xlink:href="#glyph-0-2" x="255.136" y="75.41"/>
+<use xlink:href="#glyph-0-26" x="259.294" y="75.41"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="167.115" y="75.41"/>
-<use xlink:href="#glyph-0-17" x="169.941" y="75.41"/>
+<use xlink:href="#glyph-0-15" x="265.688" y="75.41"/>
+<use xlink:href="#glyph-0-17" x="268.514" y="75.41"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="176.683" y="75.41"/>
-<use xlink:href="#glyph-0-1" x="180.842" y="75.41"/>
-<use xlink:href="#glyph-0-3" x="182.809" y="75.41"/>
-<use xlink:href="#glyph-0-0" x="186.967" y="75.41"/>
+<use xlink:href="#glyph-0-0" x="275.256" y="75.41"/>
+<use xlink:href="#glyph-0-1" x="279.414" y="75.41"/>
+<use xlink:href="#glyph-0-3" x="281.382" y="75.41"/>
+<use xlink:href="#glyph-0-0" x="285.54" y="75.41"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-22" x="83.935" y="102.295"/>

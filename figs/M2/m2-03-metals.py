@@ -102,11 +102,16 @@ def density(c):
     ax = Axes(c, (1.7, 1.15, 9.3, 8.2), (lo, hi), (lo, hi), log=True)
     ax.ticks(xs=(2, 5, 10, 20), ys=(2, 5, 10, 20))
     c.segment(ax(lo, lo), ax(hi, hi), color=GREY, width=1.0)
+    high = {-1: 0.0, 1: 0.0}                                      # the height of the last name on the left and on the right
     for k, (s, stack, x, y) in enumerate(sorted(rows, key=lambda r: r[2])):
         p = ax(x, y)
+        way = 1 if k % 2 == 0 else -1
+        up = max(high[way] + 0.36, p[1] - 0.3 * way)
+        high[way] = up
+        end = (up - 1.15) / (8.2 - 1.15) * (9.3 - 1.7) + 1.7 + 0.55 * way      # beside the line, at the height of the name
+        c.segment(p, (end, up), color=GREY, width=0.4)
         c.circle(p, 0.1, fill={"hcp": FILL["hcp"], "fcc": FILL["ccp"], "bcc": FILL["bcc"]}[stack], color="ink", width=0.6)
-        left = k % 2 == 0
-        words(c, p[0] + (-0.2 if left else 0.2), p[1] + (0.16 if left else -0.16), s, pos="left" if left else "right", gap=0, size="footnotesize")
+        words(c, end + 0.05 * way, up, s, pos="right" if way == 1 else "left", gap=0, size="footnotesize")
     words(c, 5.5, 0.35, "density from distance, mass and pattern, in g/cm³")
     words(c, 1.85, 8.55, "density in the table, in g/cm³", pos="right", gap=0)
     for i, k in enumerate(("hcp", "ccp", "bcc")):

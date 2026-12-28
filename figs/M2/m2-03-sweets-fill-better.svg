@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure m2-03-sweets-fill-better from figs/M2/m2-03-piles.py, function sweets; fig:ccp-sweets-fill-better -->
-<metadata id="m3-figure">{"name": "m2-03-sweets-fill-better", "source": "figs/M2/m2-03-piles.py", "function": "sweets", "labels": ["fig:ccp-sweets-fill-better"], "sha256": "67bb0277344ba07ebcbf42437bc21971fa0f7be06251bd8559655913fcdc6d67", "kind": "particles", "alt": "Two square cuts through simulated piles. Left discs of different size, the sections of equal balls, with much space between them. Right ellipses in all directions, the sections of flattened balls, with less space. Below: balls, 0.64, about 6 neighbours that touch. Flattened balls, 0.68 to 0.71, about 10."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-sweets-fill-better", "source": "figs/M2/m2-03-piles.py", "function": "sweets", "labels": ["fig:ccp-sweets-fill-better"], "sha256": "1353605b019fc4ceed0a7bc51bd4d73c0b3d23439173a7f4debe66078f04349a", "kind": "particles", "alt": "Two square cuts through simulated piles. Left discs of different size, the sections of equal balls, with much space between them. Right ellipses in all directions, the sections of flattened balls, with less space. Below: balls, 0.64, about 6 neighbours that touch. Flattened balls, 0.68 to 0.71, about 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

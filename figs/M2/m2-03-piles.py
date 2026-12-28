@@ -112,8 +112,7 @@ def pour(c):
             c.circle(ax(a, y), 0.14, fill=FIRST, color="ink", width=0.6)
         else:
             box(c, *p, q[0] - p[0], q[1] - p[1], FIRST)
-        left = k == 1                                             # the dashed line would run through the words
-        words(c, ax(a, y)[0] - 0.2 if left else ax(max(b, 0.638) if k == 2 else b, y)[0] + 0.24, ax(b, y)[1], say, pos="left" if left else "right", gap=0, size="small")
+        words(c, ax(max(b, 0.638) if k in (1, 2) else b, y)[0] + 0.24, ax(b, y)[1], say, pos="right", gap=0, size="small")
 
 
 @figure("m2-03-order-against-fill", size=(FULL, 2.75), kind="phase-map",
@@ -268,7 +267,7 @@ def summary(c):
     box(c, 9.05, y - 0.95, 0.55, 1.9 * BEST, FIRST)
     for i, m in enumerate("cchccccc"):
         box(c, 11.35, y - 0.95 + 0.24 * i, 0.9, 0.24, H[m])
-    for a, b in ((2.42, 2.85), (4.95, 5.5), (8.05, 8.6), (10.1, 10.65)):
+    for a, b in ((2.52, 2.9), (4.95, 5.5), (8.05, 8.6), (10.1, 10.65)):
         c.path([(a, y), (b, y)], color=GREY, width=1.4, arrow="->")
     for x, lines in ((1.3, ["a packed", "layer"]), (4.0, ["a row", "of letters"]), (6.75, ["the cube", "inside"]), (9.33, ["share", "0.7405"]), (11.8, ["a real metal:", "faults, c/a"])):
         words(c, x, 0.75, lines)

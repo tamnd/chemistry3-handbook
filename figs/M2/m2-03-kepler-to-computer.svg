@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure m2-03-kepler-to-computer from figs/M2/m2-03-piles.py, function story; fig:ccp-kepler-to-computer -->
-<metadata id="m3-figure">{"name": "m2-03-kepler-to-computer", "source": "figs/M2/m2-03-piles.py", "function": "story", "labels": ["fig:ccp-kepler-to-computer"], "sha256": "67bb0277344ba07ebcbf42437bc21971fa0f7be06251bd8559655913fcdc6d67", "kind": "story", "alt": "Two lines of time. The upper one runs from 1580 to 2020 with marks at 1587, Raleigh asks Harriot, 1606 and 1611, letters and a small book of Kepler, and 1831, Gauss proves the case with order. The end of the line is drawn larger below, from 1950 to 2020: 1953 a plan, 1998 a proof, 2003 the referees are 99 percent certain, 2014 the last step is checked, 2017 the paper."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-kepler-to-computer", "source": "figs/M2/m2-03-piles.py", "function": "story", "labels": ["fig:ccp-kepler-to-computer"], "sha256": "1353605b019fc4ceed0a7bc51bd4d73c0b3d23439173a7f4debe66078f04349a", "kind": "story", "alt": "Two lines of time. The upper one runs from 1580 to 2020 with marks at 1587, Raleigh asks Harriot, 1606 and 1611, letters and a small book of Kepler, and 1831, Gauss proves the case with order. The end of the line is drawn larger below, from 1950 to 2020: 1953 a plan, 1998 a proof, 2003 the referees are 99 percent certain, 2014 the last step is checked, 2017 the paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

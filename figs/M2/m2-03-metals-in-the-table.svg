@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.58pt" height="219.87pt" viewBox="0 0 371.58 219.87">
 <!-- figure m2-03-metals-in-the-table from figs/M2/m2-03-metals.py, function table; fig:ccp-metals-in-the-table -->
-<metadata id="m3-figure">{"name": "m2-03-metals-in-the-table", "source": "figs/M2/m2-03-metals.py", "function": "table", "labels": ["fig:ccp-metals-in-the-table"], "sha256": "76dac84fa64c94d24b274474156361da5e84523414e821e6c48337556f1e3222", "kind": "periodic-table", "alt": "The periodic table with the stacks of the metals as colours. Body-centred cubic metals fill the first group and the groups 5 and 6. Hexagonal metals stand in the groups 3, 4, 7 and 8 and in the row of the lanthanides. Cubic close-packed metals stand in the groups 9 to 11. Aluminium, lead, calcium and strontium are cubic close-packed too."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-metals-in-the-table", "source": "figs/M2/m2-03-metals.py", "function": "table", "labels": ["fig:ccp-metals-in-the-table"], "sha256": "1628f7fb956389d121c318700b74f3f68e22207f84928e88d2e08607ad1e47fe", "kind": "periodic-table", "alt": "The periodic table with the stacks of the metals as colours. Body-centred cubic metals fill the first group and the groups 5 and 6. Hexagonal metals stand in the groups 3, 4, 7 and 8 and in the row of the lanthanides. Cubic close-packed metals stand in the groups 9 to 11. Aluminium, lead, calcium and strontium are cubic close-packed too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

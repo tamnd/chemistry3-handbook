@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure m2-03-lab-cup-of-salt from figs/M2/m2-03-piles.py, function cups; fig:ccp-lab-cup-of-salt -->
-<metadata id="m3-figure">{"name": "m2-03-lab-cup-of-salt", "source": "figs/M2/m2-03-piles.py", "function": "cups", "labels": ["fig:ccp-lab-cup-of-salt"], "sha256": "67bb0277344ba07ebcbf42437bc21971fa0f7be06251bd8559655913fcdc6d67", "kind": "apparatus", "alt": "The same clear cup four times, with a mark at the same height. First empty, m0. Then with water up to the mark, m1. Then with loosely poured grains up to the mark, m2. Then with grains that lie closer, on a folded cloth, m3."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-lab-cup-of-salt", "source": "figs/M2/m2-03-piles.py", "function": "cups", "labels": ["fig:ccp-lab-cup-of-salt"], "sha256": "1353605b019fc4ceed0a7bc51bd4d73c0b3d23439173a7f4debe66078f04349a", "kind": "apparatus", "alt": "The same clear cup four times, with a mark at the same height. First empty, m0. Then with water up to the mark, m1. Then with loosely poured grains up to the mark, m2. Then with grains that lie closer, on a folded cloth, m3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
