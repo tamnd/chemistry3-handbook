@@ -34,7 +34,7 @@ Một cái van, hai chất khí. Hình vẽ là của chúng tôi và cho thấy
 
 Là bạn thì bạn đã làm gì? Nhiều người chắc đã đặt mua một cái van tốt hơn. Mond hỏi giữa bộ dụng cụ nhỏ và bộ lớn có gì khác nhau. Đó là chất khí dùng để thổi sạch các ống. Trong phòng thí nghiệm, đó là carbon dioxide tinh khiết. Trong nhà máy, nó đến từ một cái lò nung đá vôi, và trong đó có một ít carbon monoxide. Chẳng ai nghĩ đến phần nhỏ ấy.
 
-Vì thế ông cùng hai người giúp việc, Carl Langer và Friedrich Quincke, bắt đầu nghiên cứu xem carbon monoxide làm gì với nickel. Cái họ có ở cuối con đường không phải là một lớp vỏ đen. Đó là một chất khí có nickel ở trong. Họ công bố nó năm 1890 [@mond1890], và đó là phân tử đầu tiên được biết đến mà trong đó một kim loại không giữ gì ngoài carbon monoxide [@schmitt2021].
+Vì thế ông cùng hai trợ lí, Carl Langer và Friedrich Quincke, bắt đầu nghiên cứu xem carbon monoxide làm gì với nickel. Cái họ có ở cuối con đường không phải là một lớp vỏ đen. Đó là một chất khí có nickel ở trong. Họ công bố nó năm 1890 [@mond1890], và đó là phân tử đầu tiên được biết đến mà trong đó một kim loại không giữ gì ngoài carbon monoxide [@schmitt2021].
 
 Hãy nhìn lại chỗ ngoặt của câu chuyện này một lần nữa. Có một thứ bị hỏng. Nó chỉ hỏng ở cỡ lớn. Và có một người không quét lớp vỏ đi. Ông hỏi nó từ đâu đến.
 
@@ -57,7 +57,7 @@ Nickel ba lần: là một lớp gương kim loại mỏng mà bạn có thể n
 Hãy đếm các hạt trong @eq:cbo-mond. Nickel ở bên trái là chất rắn. Trong chất khí, bên trái có bốn hạt và bên phải có một.
 
 ::: figure fig:cbo-equilibrium {fig=i3-03-equilibrium-of-four-to-one width=1}
-Bên trái là bốn hạt khí và một nguyên tử kim loại, bên phải là một hạt khí. Một cân bằng như thế nghiêng về phía nào bao nhiêu là tuỳ các điều kiện, như với mọi cân bằng.
+Bên trái là bốn hạt khí và một nguyên tử kim loại, bên phải là một hạt khí. Một cân bằng như thế nghiêng về phía nào và nghiêng bao nhiêu là tuỳ các điều kiện, như với mọi cân bằng.
 :::
 
 ::: definition def:cbo-metal-carbonyl (Carbonyl kim loại) {lean="none: tên của một họ phân tử, không có gì để chứng minh"}

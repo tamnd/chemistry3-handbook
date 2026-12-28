@@ -86,7 +86,7 @@ Những ngọn đồi của ethane và propane mà các nhà hoá học đã bá
 
 Hãy bỏ ra một giá trị chỉ ghi "lớn hơn" và một giá trị tính ra. Với propane còn lại mười một giá trị, từ 12,3 đến 15,4 kJ/mol. Báo cáo chọn 13,8. Con số 14,3 của ta nằm giữa đám đông, chỉ cao hơn nửa đơn vị. Bảng giá đã qua một phép thử mà nó có thể thua.
 
-Nhưng hãy xem các điểm trong @fig:eth-years cách xa nhau đến đâu! Hai giá trị của cùng một năm, 1970, chênh nhau 3 kJ/mol. Vậy câu nói trung thực là: bảng giá phù hợp với propane *trong khoảng tản mát của các phép đo*. Một bảng tốt hơn cũng sẽ không ai nhận ra ở đây.
+Nhưng hãy xem các điểm trong @fig:eth-years cách xa nhau đến đâu! Hai giá trị của cùng một năm, 1970, chênh nhau 3 kJ/mol. Vậy câu nói trung thực là: bảng giá phù hợp với propane *trong khoảng phân tán của các phép đo*. Một bảng tốt hơn cũng sẽ không ai nhận ra ở đây.
 
 ## Trước khi bạn đi tiếp {#sec:eth-check-one}
 

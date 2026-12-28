@@ -92,7 +92,7 @@ $$ \frac{1}{k_\mathrm{obs}} = \frac{1}{k} + \frac{1}{kK}\cdot\frac{1}{[\ce{B}]}.
 Tung độ gốc là $1/k$, còn độ dốc chia cho tung độ gốc cho ta $1/K$. Trông như một món quà. Ta hãy thử nó trên một phản ứng mà người ta đã đo. Một enzyme của vi khuẩn mở một vòng trong một phẩm màu vàng. Enzyme là A, phẩm màu là B, và B dư rất nhiều. Mười tám lần chạy với năm lượng phẩm màu được để mở cho mọi người [@frere2023], và Tập P4 có dùng chúng. Chúng tôi lấy chín giây đầu của mỗi lần chạy.
 
 ::: figure fig:hid-straightened {fig=o3-05-straightened-with-care width=1}
-Tốc độ đầu của một enzyme với năm lượng phẩm màu, lấy từ dữ liệu mở [@frere2023]. Các vạch sai số cho thấy độ tản mát của những lần chạy giống nhau. Bên trái: các tốc độ như chúng vốn có, với đường cong khớp nhất. Bên phải: các nghịch đảo với đường thẳng của chúng. Vạch sai số của lượng nhỏ nhất đã thành vạch dài nhất.
+Tốc độ đầu của một enzyme với năm lượng phẩm màu, lấy từ dữ liệu mở [@frere2023]. Các vạch sai số cho thấy độ phân tán của những lần chạy giống nhau. Bên trái: các tốc độ như chúng vốn có, với đường cong khớp nhất. Bên phải: các nghịch đảo với đường thẳng của chúng. Vạch sai số của lượng nhỏ nhất đã thành vạch dài nhất.
 :::
 
 | Cách khớp | Trần, µmol/(L min) | Điểm nửa, µmol/L |

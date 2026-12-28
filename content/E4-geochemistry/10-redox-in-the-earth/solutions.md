@@ -7,7 +7,7 @@ title: Answers and Solutions
 ::: answer chk:rbd-clear-or-red
 1. A: $\ce{Fe^2+}$ in the water, which is clear. B: $\ce{Fe2O3}$, red. C: $\ce{Fe3O4}$, black.
 2. At $0.658 - 0.1775 \times 5 + 0.0592 \times 6 = \qty{+0.13}{V}$. Above this the red solid falls out.
-3. The potential falls. At pH 7.5 the border for $10^{-6}$ mol/L lies at −0.32 V. Below it the red skin begins to dissolve. If more iron is in the water already, the border lies lower.
+3. The potential falls. At pH 7.5 the first border under B is the one to magnetite, and on the map it lies at about −0.23 V. Below it the red solid can turn black. Without magnetite the line of $\ce{Fe2O3}$ goes on (@eq:rbd-iron-line), and for $10^{-6}$ mol/L the red skin begins to dissolve at −0.32 V. If more iron is in the water already, that line lies lower.
 :::
 
 ::: answer chk:rbd-which-pair
@@ -36,7 +36,7 @@ Only in the third sea, without oxygen and without sulfide. In the first one the 
 :::
 
 ::: answer chk:rbd-orange-brook
-1. The colour comes from @eq:rbd-red. (What falls first is a loose mud with more water in it.) The acid of the first step comes from @eq:rbd-pyrite-one.
+1. The colour comes from @eq:rbd-red. (What falls first is a loose mud with more water in it.) The first half of the acid comes from @eq:rbd-pyrite-one, and the other half comes with the colour.
 2. Limestone catches $\ce{H+}$, so the pH stays higher and the iron falls out sooner, nearer to the heap. The amount of iron and of sulfate that the stone gives can be the same.
 3. The pH of both brooks above and below the heap.
 :::
@@ -48,7 +48,7 @@ Only in the third sea, without oxygen and without sulfide. In the first one the 
 :::
 
 ::: solution exr:rbd-three-waters
-1. A has pH 6.5 and −0.25 V. The border there lies at $0.658 - 1.154 + 0.355 = \qty{-0.14}{V}$, so A is below it. B has pH 8.0 and +0.40 V, and the border lies at −0.41 V. C has pH 1.0 and +0.95 V. It is left of the upright line at pH 1.4 and above the line of $\ce{Fe^3+}$ and $\ce{Fe^2+}$ at 0.77 V.
+1. A has pH 6.5 and −0.25 V. The border there lies at $0.658 - 1.154 + 0.355 = \qty{-0.14}{V}$, so A is below it. B has pH 8.0 and +0.40 V. The same line lies there at −0.41 V, and the border to magnetite at about −0.26 V, so B is far above both. C has pH 1.0 and +0.95 V. It is left of the upright line at pH 1.4 and above the line of $\ce{Fe^3+}$ and $\ce{Fe^2+}$ at 0.77 V.
 2. In B. The iron of A and C is dissolved.
 3. A has the lowest potential. Oxygen takes electrons, so the point goes up. The reaction also frees $\ce{H+}$ (@eq:rbd-red), so the point moves a little to the left. When it crosses the border, the solid falls out.
 :::
@@ -161,11 +161,11 @@ One mole of carbon for one mole of $\ce{O2}$. For the last part use the rule of 
 :::
 
 ::: answer exr:rbd-buried-leaves
-1. $4.5 \times 10^{17}$ kg; 870 kg for each square metre. 2. 36 m. 3. Thicker. 4. After 2.3 million years.
+1. $4.4 \times 10^{17}$ kg; 870 kg for each square metre. 2. 36 m. 3. Thicker. 4. After 2.3 million years.
 :::
 
 ::: solution exr:rbd-buried-leaves
-1. $3.7 \times 10^{19} \times \qty{0.012}{kg} = 4.5 \times 10^{17}$ kg. Divided by $5.1 \times 10^{14}\ \text{m}^2$ it is 870 kg.
+1. $3.7 \times 10^{19} \times \qty{0.012}{kg} = 4.4 \times 10^{17}$ kg. Divided by $5.1 \times 10^{14}\ \text{m}^2$ it is 870 kg.
 2. With 1 percent carbon this needs 87,000 kg of shale, and $87{,}000/2400 = 36$ m.
 3. Thicker. The oxygen in red beds and sulfate was made in the same way, and its carbon had to be buried too. But not all of it must be: some of the iron may have given its electron directly to carbon or to hydrogen.
 4. $0.693/0.0003 = 2300$ steps of a thousand years, so 2.3 million years. That is short for the Earth. So oxygen in the air is a flow that goes on, and no stock from old times. The rate is our guess, and the answer stands and falls with it.
@@ -196,7 +196,7 @@ Count iron and oxygen: $0.947a = 3b$ and $a + 2 = 4b$.
 
 ::: solution exr:rbd-own-pair
 1. From the second equation $a = 4b - 2$. Put it into the first: $3.788b - 1.894 = 3b$, so $b = 2.4036$ and $a = 7.6142$.
-2. At 1300 K: $2.4036 \times (-700.4) - 7.6142 \times (-179.3) = \qty{-318.3}{kJ}$, and $-318.2/24.89 = -12.8$. At 1400 K: $-1611.8 + 1315.7 = \qty{-296.1}{kJ}$, and $-296.1/26.80 = -11.0$.
+2. At 1300 K: $2.4036 \times (-700.4) - 7.6142 \times (-179.3) = \qty{-318.3}{kJ}$, and $-318.3/24.89 = -12.8$. At 1400 K: $-1611.8 + 1315.7 = \qty{-296.1}{kJ}$, and $-296.1/26.80 = -11.0$.
 3. At 1300 K the neighbours are −10.6 and −14.4.
 4. The energy of wüstite counts 7.6 times, so the error is 7.6 kJ, and $7.6/24.89 = 0.31$. For nickel oxide it counts twice, which gives 0.08. A small difference between large numbers carries their errors along.
 :::

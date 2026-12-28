@@ -54,7 +54,7 @@ Why does S₂ not glow? It could. The arrow from S₂ to S₀ is allowed, and it
 
 Count the fates, as in Chapter 2. Suppose that S₂ would shine with the rate constant $5 \times 10^{8}\ \mathrm{s^{-1}}$, which is a good speed for a dye. And suppose that it slides over to S₁ within one picosecond, with $1 \times 10^{12}\ \mathrm{s^{-1}}$. Then the share that shines from S₂ is
 
-$$ \frac{5 \times 10^{8}}{5 \times 10^{8} + 1 \times 10^{12}} = 0.0005 . $$
+$$ \frac{5 \times 10^{8}}{5 \times 10^{8} + 1 \times 10^{12}} = \qty{0.0005}{} . $$
 
 Five photons for ten thousand molecules. The rest arrives in S₁. There the same race has another end, for the gap down to S₀ is wide, and to cross it without light is slow. Now the glow has its nanoseconds.
 

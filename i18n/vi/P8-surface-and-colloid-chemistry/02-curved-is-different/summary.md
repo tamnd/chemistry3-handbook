@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P8-surface-and-colloid-chemistry/02-curved-is-different/summary.md
-source_hash: 7a5c24ce
+source_hash: aa78301e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

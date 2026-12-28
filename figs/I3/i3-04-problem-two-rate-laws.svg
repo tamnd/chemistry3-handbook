@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-04-problem-two-rate-laws from figs/I3/i3-04-tasks.py, function laws; fig:hap-rate-laws -->
-<metadata id="m3-figure">{"name": "i3-04-problem-two-rate-laws", "source": "figs/I3/i3-04-tasks.py", "function": "laws", "labels": ["fig:hap-rate-laws"], "sha256": "a37c9a62eab427fc3d470bad20a26f02322d59e3bb931a198e2f5dfc00cf4d7a", "kind": "graph", "alt": "The rate against the amount of L. Path A rises and becomes level, and with more carbon monoxide it is lower. Paths B and C are one straight line through zero."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-problem-two-rate-laws", "source": "figs/I3/i3-04-tasks.py", "function": "laws", "labels": ["fig:hap-rate-laws"], "sha256": "b0edaa5ccca7514eba56bc80bfa258fc7bd8cb1f82da81d8eeab5cbc2bc70f71", "kind": "graph", "alt": "The rate against the amount of L. Path A rises and becomes level, and with more carbon monoxide it is lower. Paths B and C are one straight line through zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+title: Những công thức không tròn số
+budget: 40
+concepts: [nonstoichiometry, defect-equilibrium, solid-solution]
+figures: [m2-10-opening-label-in-a-museum, m2-10-three-views-wustite, m2-10-range-of-one-phase, m2-10-proust-and-berthollet, m2-10-check-read-the-x, m2-10-two-ways-to-the-same-formula, m2-10-iron-with-three-charges, m2-10-two-densities, m2-10-edge-against-x, m2-10-check-which-model, m2-10-oxygen-builds-a-layer, m2-10-equation-with-three-balances, m2-10-sixth-root, m2-10-slopes-tell-the-charge, m2-10-check-slope, m2-10-ion-by-ion, m2-10-edge-follows-mixture, m2-10-who-can-replace-whom, m2-10-check-composition, m2-10-zirconia-with-gaps, m2-10-gaps-against-yttria, m2-10-four-gaps-together, m2-10-planes-that-shift, m2-10-one-phase-or-two, m2-10-lab-weigh-the-model, m2-10-lab-layer-of-36, m2-10-error-extra-oxygen, m2-10-summary-not-whole, m2-10-problem-drawn-layer, m2-10-problem-mixed-crystal, m2-10-problem-loss-of-mass]
+sources: [barrett1954, cod1008198, cod1538639, cod2105681, cod9003112, cod9003308, cod9009741, cod9009767, denton1991, fisher1966, gavarri2018, hed1967, ingel1986, jette1933, koch1969, kroger1956, ntpnickel2021, proust1799, reed1972, roth1960, stoklosa2012, vegard1921, walker2004, wikipediaceria2026, wikipediahumerothery2026, wikipediaionicradius2026, wikipedialabradorite2026, wikipediamaghemite2026, wikipedianonstoichiometric2026, wikipediaproportions2026, wikipediapyrrhotite2026, wikipediasolidsolution2026, wikipediatitaniumii2026, wikipediavanadiumii2026, wikipediazirconia2026]
+sims: []
+data: [M2/mixed-salt, M2/wustite-cells]
+source: content/M2-solid-state-chemistry/10-formulas-that-are-not-whole/chapter.yaml
+source_hash: adc4fae8
+translator: agent:vi-2026-12
+reviewed_by: ""

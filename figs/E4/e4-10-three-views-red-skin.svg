@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-10-three-views-red-skin from figs/E4/e4-10-colours.py, function three_views; fig:rbd-three-views -->
-<metadata id="m3-figure">{"name": "e4-10-three-views-red-skin", "source": "figs/E4/e4-10-colours.py", "function": "three_views", "labels": ["fig:rbd-three-views"], "sha256": "d9c1ef26c9d01369c8785370f8b132b746f43453b10e974fa04b645443d50f0f", "kind": "three-views", "alt": "Three panels. What you see: red sand grains that lie close together. What the particles do: on the quartz lies a skin in which iron ions with charge three plus stand between oxide ions. What you write: four iron ions with charge two plus, one oxygen molecule and four water molecules give two units of iron oxide Fe2O3 and eight hydrogen ions."}</metadata>
+<metadata id="m3-figure">{"name": "e4-10-three-views-red-skin", "source": "figs/E4/e4-10-colours.py", "function": "three_views", "labels": ["fig:rbd-three-views"], "sha256": "e3e943ab5b2920f3b5ab65c1ab614f723ccf0569797378e0f470646e250e4645", "kind": "three-views", "alt": "Three panels. What you see: red sand grains that lie close together. What the particles do: on the quartz lies a skin in which iron ions with charge three plus stand between oxide ions. What you write: four iron ions with charge two plus, one oxygen molecule and four water molecules give two units of iron oxide Fe2O3 and eight hydrogen ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

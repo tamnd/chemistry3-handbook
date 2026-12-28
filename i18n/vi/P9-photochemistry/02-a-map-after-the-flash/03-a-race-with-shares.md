@@ -8,11 +8,11 @@ reviewed_by: ""
 
 Một con số tốc độ phải có một ý nghĩa thì mới dùng được. Lấy $k_\mathrm{f} = 2 \times 10^{8}\ \mathrm{s^{-1}}$, tốc độ mà một phân tử nào đó phát ra ánh sáng của mình. Nó nói gì về *một* phân tử?
 
-Nó nói cơ hội lớn đến đâu. Trong một khoảng thời gian đủ ngắn, cơ hội phát sáng bằng tốc độ nhân với thời gian. Trong một phần mười nanô giây, cơ hội ấy là
+Nó nói xác suất lớn đến đâu. Trong một khoảng thời gian đủ ngắn, xác suất phát sáng bằng tốc độ nhân với thời gian. Trong một phần mười nanô giây, xác suất ấy là
 
 $$ (2 \times 10^{8}\ \mathrm{s^{-1}})(1 \times 10^{-10}\ \mathrm{s}) = \qty{0.02}{} . $$
 
-Trong một trăm phân tử, hai phân tử phát sáng trong một phần mười nanô giây kế tiếp. Những phân tử khác chờ, và trong một phần mười sau đó, cơ hội lại là hai trên một trăm. Một phân tử không mệt đi, và nó không nhớ mình đã chờ bao lâu. Bạn đã biết quy tắc này. Đó là quy tắc của phản ứng bậc nhất (@eq:fas-first-order).
+Trong một trăm phân tử, hai phân tử phát sáng trong một phần mười nanô giây kế tiếp. Những phân tử khác chờ, và trong một phần mười sau đó, xác suất lại là hai trên một trăm. Một phân tử không mệt đi, và nó không nhớ mình đã chờ bao lâu. Bạn đã biết quy tắc này. Đó là quy tắc của phản ứng bậc nhất (@eq:fas-first-order).
 
 ## Một căn phòng có ba cánh cửa {#sec:jab-three-doors}
 
@@ -28,12 +28,12 @@ Bây giờ hãy cho phân tử mọi lối ra khỏi bậc thấp nhất của S
 Các hằng số tốc độ vẽ thành độ rộng của ba dòng chảy rời S₁. Các độ rộng cộng lại bằng độ rộng của dòng đi vào. Trên trang web, bạn thay đổi từng dòng và đọc các phần và thời gian sống.
 :::
 
-Còn hai câu hỏi. Phần nào đi ra qua cánh cửa nào? Và mất bao lâu thì căn phòng trống?
+Còn hai câu hỏi. Bao nhiêu phần đi ra qua mỗi cánh cửa? Và mất bao lâu thì căn phòng trống?
 
 ::: derivation der:jab-shares (Các phần và thời gian, từ các hằng số tốc độ) {lean="none: nghiệm của một định luật bậc nhất và hai phép chia"}
-**Ta muốn gì.** $N$ phân tử nằm ở bậc thấp nhất của S₁. Mỗi phân tử có thể rời đi theo nhiều lối với các hằng số tốc độ $k_1, k_2, k_3, \dots$ Phần nào đi theo lối $i$, và $N$ giảm như thế nào?
+**Ta muốn gì.** $N$ phân tử nằm ở bậc thấp nhất của S₁. Mỗi phân tử có thể rời đi theo nhiều lối với các hằng số tốc độ $k_1, k_2, k_3, \dots$ Phần đi theo lối $i$ là bao nhiêu, và $N$ giảm như thế nào?
 
-**Bước 1. Các cơ hội cộng lại.** Trong một khoảng thời gian ngắn $\mathrm{d}t$, cơ hội đi theo lối 1 là $k_1\,\mathrm{d}t$, cơ hội đi theo lối 2 là $k_2\,\mathrm{d}t$, và cứ thế. Một phân tử chỉ đi được theo một lối. Vậy cơ hội rời đi nói chung là tổng ấy, và
+**Bước 1. Các xác suất cộng lại.** Trong một khoảng thời gian ngắn $\mathrm{d}t$, xác suất đi theo lối 1 là $k_1\,\mathrm{d}t$, xác suất đi theo lối 2 là $k_2\,\mathrm{d}t$, và cứ thế. Một phân tử chỉ đi được theo một lối. Vậy xác suất rời đi, theo bất kì lối nào, là tổng của chúng, và
 $$ \frac{\mathrm{d}N}{\mathrm{d}t} = -(k_1 + k_2 + k_3 + \dots)\,N . $$ {#eq:jab-all-ways}
 
 **Bước 2. Một sự suy giảm.** Đây là một định luật bậc nhất với *một* hằng số, là tổng ấy. Nghiệm của nó là
@@ -74,7 +74,7 @@ Thời gian sống là $1/(5{,}1 \times 10^{8}\ \mathrm{s^{-1}}) = 1{,}96 \times
 Hãy nhìn lại bước 2, vì nó có một hệ quả làm phần lớn mọi người ngạc nhiên. Ba sản phẩm *không* xuất hiện với ba tốc độ khác nhau. Chỉ có một $\tau$. Ánh sáng, nhiệt và các triplet đều tăng theo cùng một đồng hồ. Chúng chỉ khác nhau ở chỗ dừng lại.
 
 ::: figure fig:jab-decay {fig=p9-02-decay-with-three-ways width=1}
-Chất màu của @ex:jab-three-ways sau một ánh chớp, một mô hình. Các phân tử kích thích giảm với 1,96 ns. Ba sản phẩm tăng cũng với 1,96 ns ấy và dừng ở 0,39; 0,59 và 0,02.
+Chất màu của @ex:jab-three-ways sau một ánh chớp, một mô hình. Các phân tử kích thích giảm với thời gian sống 1,96 ns. Ba sản phẩm tăng cũng theo 1,96 ns ấy và dừng ở 0,39; 0,59 và 0,02.
 :::
 
 Điều này rất có ích. Một nhà hoá học muốn biết S₁ sống bao lâu chỉ cần canh một cánh cửa. Ánh sáng là cánh cửa dễ canh nhất.
@@ -89,12 +89,12 @@ Bốn bộ hằng số tốc độ và các phần của chúng. Trong mỗi tha
 
 ## Hai lỗ trong một cái xô {#sec:jab-two-holes}
 
-Bây giờ hãy lấy dự đoán của bạn ở đầu chương ra. Hai lối ra, mỗi lối riêng nó là 10 ns. Với cả hai lối, phân tử sống bao lâu?
+Bây giờ hãy lấy dự đoán của bạn ở đầu chương ra. Hai lối ra, mỗi lối nếu mở một mình là 10 ns. Với cả hai lối, phân tử sống bao lâu?
 
 Mỗi lối có $k = 1/(10\ \mathrm{ns}) = 0{,}1\ \mathrm{ns^{-1}}$. Tổng là $0{,}2\ \mathrm{ns^{-1}}$, và $\tau$ là 5 ns.
 
 ::: misconception mis:jab-two-ways-double (Hai lối ra cho phân tử nhiều thời gian gấp đôi)
-*Vì sao người ta nghĩ vậy.* Ta cộng những gì ta thấy, và ở đây ta thấy hai lần 10 ns.
+*Vì sao người ta nghĩ vậy.* Ta cộng những gì ta thấy, và ở đây ta thấy hai khoảng thời gian 10 ns.
 
 *Sai ở đâu* (@sec:jab-two-holes). Các thời gian không cộng lại. Các tốc độ cộng lại. Một lỗ thứ hai trong cái xô không bao giờ làm nước ở lại lâu hơn.
 
@@ -111,7 +111,7 @@ Trong đó có một quy tắc mà bạn dùng được không cần máy tính.
 @fig:jab-check-two-ways cho thấy một trạng thái có hai lối ra. Một dòng rộng gấp ba lần dòng kia. Dòng rộng là sự phát sáng.
 
 1. Hai phần là bao nhiêu?
-2. Lối hẹp riêng nó có thời gian là 12 ns. Thời gian sống của trạng thái là bao nhiêu?
+2. Nếu mở một mình, lối hẹp có thời gian là 12 ns. Thời gian sống của trạng thái là bao nhiêu?
 3. Có người làm dòng rộng rộng gấp đôi. Trong khoảnh khắc đầu tiên, *số phân tử mỗi giây* đi theo lối hẹp có thay đổi không? Phần của lối hẹp có thay đổi không?
 :::
 

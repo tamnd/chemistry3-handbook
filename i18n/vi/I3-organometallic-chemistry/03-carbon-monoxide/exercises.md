@@ -53,12 +53,12 @@ Một trong năm phổ trông như một cầu nối mà không thể là cầu 
 :::
 
 ::: exercise exr:cbo-one-percent {level=1 kind=estimation}
-Các phổ như thế này được đọc đến khoảng 1 cm⁻¹.
+Các phổ như thế này được đọc với sai số khoảng 1 cm⁻¹.
 
 1. Lò xo cứng thêm một phần trăm. Một dải gần 2000 chuyển đi khoảng bao nhiêu cm⁻¹? Trước hết hãy tính nhẩm.
 2. Vậy bạn thấy được một thay đổi độ cứng nhỏ đến đâu?
 3. Từ phân tử tự do đến $\ce{Cr(CO)6}$, liên kết của carbon và oxygen dài thêm 1,2 pm so với 112,8, và dải giảm 143. Mỗi pm làm dải giảm bao nhiêu cm⁻¹?
-4. Một tinh thể tốt cho một khoảng cách đến 0,3 pm. Phép đo nào trong hai phép đo thấy được thay đổi nhỏ hơn, và nhỏ hơn bao nhiêu lần?
+4. Một tinh thể tốt cho một khoảng cách với sai số 0,3 pm. Phép đo nào trong hai phép đo thấy được thay đổi nhỏ hơn, và nhỏ hơn bao nhiêu lần?
 :::
 
 ## Hai ý cùng một lúc
@@ -125,7 +125,7 @@ Một electron đến với một phức và điện tích giảm đi một: t�
 1. Tính trung bình của mỗi độ dài cho hai phân tử đối diện với phosphorus và cho hai phân tử đối diện nhau.
 2. Hai độ dài đi theo chiều nào? Điều đó có khớp với câu chuyện về việc nhận không?
 3. Trong $\ce{CpMn(CO)3}$, khoảng cách từ kim loại đến carbon là 179,2 đến 180,2 pm, và từ carbon đến oxygen là 115,1 đến 115,3 [@cod1516366]. Trong $\ce{Cr(CO)6}$, chúng là 191,5 và 114,2. Ở chất nào trong hai chất, carbon monoxide nhận nhiều hơn, nếu tin được cả hai độ dài?
-4. Hai kim loại không phải là một. Trong phép so sánh này, bạn tin độ dài nào trong hai độ dài hơn, và vì sao?
+4. Hai kim loại không phải là một. Trong phép so sánh này, bạn tin độ dài nào hơn trong hai độ dài, và vì sao?
 5. Phép đo nào sẽ phân xử câu 3 trong một phút?
 :::
 

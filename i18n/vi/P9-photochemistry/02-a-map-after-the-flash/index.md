@@ -12,7 +12,7 @@ Một chiếc đồng hồ mà mỗi vạch muộn gấp mười lần vạch tr
 
 Đâu đó trong một cái cốc, một phân tử vừa nhận một photon. Một chiếc đồng hồ bắt đầu chạy.
 
-Bạn không dùng đồng hồ đeo tay cho việc này được. Một cái chớp mắt mất vài phần mười giây, và trong khoảng ấy câu chuyện đã kết thúc từ lâu. Vậy ta hãy làm chậm nó lại. Cho mỗi femtô giây, tức một phần triệu của một phần tỉ giây, kéo dài trọn một giây. Trong thế giới chậm này, ánh sáng cần khoảng một giây cho một dao động của chính sóng của nó. Hai nguyên tử dao động ở hai đầu một liên kết cần chừng mười giây cho một lượt đi và về.
+Bạn không dùng đồng hồ đeo tay cho việc này được. Một cái chớp mắt mất vài phần mười giây, và trong khoảng ấy câu chuyện đã kết thúc từ lâu. Vậy ta hãy làm chậm nó lại. Cho mỗi femtô giây, tức một phần triệu của một phần tỉ giây, kéo dài trọn một giây. Trong thế giới chậm này, sóng của ánh sáng cần khoảng một giây để dao động một lần. Hai nguyên tử dao động ở hai đầu một liên kết cần chừng mười giây cho một lượt đi và về.
 
 Bây giờ hãy chờ. Sau mười lăm phút, phân tử vẫn còn rung vì cú va. Sau vài giờ nó đã yên. Rồi nhiều ngày liền dường như không có gì xảy ra. Sau một tháng, nếu đó là protein màu lục của một con sứa, nó cho một ánh chớp. Một phân tử quinine chờ bảy tháng. Một phức chất kim loại mà bạn sẽ gặp trong chương này chờ hai mươi năm. Có những phân tử phát sáng sau sáu mươi triệu năm.
 
@@ -37,11 +37,11 @@ Sau chương này bạn có thể:
 
 Bạn cần có: đường cong của một phản ứng bậc nhất (@eq:fas-first-order), hiệu suất của sự phát sáng (@def:glw-quantum-yield), ánh sáng mà một phân tử tự mình phát ra (@def:wlt-spontaneous-emission), và hai từ singlet và triplet (@def:spi-singlet-triplet).
 
-1. Một chất mất dần với $k = 0{,}10\ \mathrm{s^{-1}}$. Sau 10 s còn lại phần nào?
+1. Một chất mất dần với $k = 0{,}10\ \mathrm{s^{-1}}$. Sau 10 s, phần còn lại là bao nhiêu?
 2. Một dung dịch nhận 1000 photon và phát ra 550. Hiệu suất lượng tử của nó là bao nhiêu?
 3. Hai electron trong một phân tử có spin ngược chiều nhau. Đó là singlet hay triplet?
 
-Các câu trả lời là: $\mathrm{e}^{-1} = 0{,}37$. Là 0,55. Singlet.
+Các câu trả lời là: $\mathrm{e}^{-1} = 0{,}37$; 0,55; singlet.
 
 ## Dự đoán
 
