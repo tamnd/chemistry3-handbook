@@ -1,7 +1,7 @@
 title: "CRISPR"
 budget: 36
 concepts: [crispr, cas9, genome-editing]
-figures: [b3-14-opening-five-times-the-same, b3-14-three-views-cas9, b3-14-repeats-and-texts, b3-14-three-explanations, b3-14-check-what-would-show-it, b3-14-list-of-old-enemies, b3-14-chain-of-observations, b3-14-turn-cas9, b3-14-two-letters-first, b3-14-helix-opens, b3-14-why-not-its-own-list, b3-14-one-cut-in-each-strand, b3-14-check-who-does-what, b3-14-one-in-sixteen, b3-14-near-matches, b3-14-wrong-letter-near-or-far, b3-14-check-is-it-exact, b3-14-cut-is-not-the-edit, b3-14-two-ways-to-mend, b3-14-frame-after-the-cut, b3-14-check-frame]
-sources: [barrangou2007, brinkman2018, guzman2021, hsu2013, ishino1987, ishino2018, jinek2012, liu2021cuts, mojica2005, nishimasu2014, nobelchemistry2020, shen2018, sternberg2014, vanoverbeek2016, wikipediacas92026, wikipediacrispr2026]
+figures: [b3-14-opening-five-times-the-same, b3-14-three-views-cas9, b3-14-repeats-and-texts, b3-14-three-explanations, b3-14-check-what-would-show-it, b3-14-list-of-old-enemies, b3-14-chain-of-observations, b3-14-turn-cas9, b3-14-two-letters-first, b3-14-helix-opens, b3-14-why-not-its-own-list, b3-14-one-cut-in-each-strand, b3-14-check-who-does-what, b3-14-one-in-sixteen, b3-14-near-matches, b3-14-wrong-letter-near-or-far, b3-14-check-is-it-exact, b3-14-cut-is-not-the-edit, b3-14-two-ways-to-mend, b3-14-frame-after-the-cut, b3-14-check-frame, b3-14-body-cell-or-germ-line, b3-14-fact-or-value, b3-14-list-game, b3-14-data-statements, b3-14-error-rewrites-a-gene]
+sources: [barrangou2007, baylis2020, brinkman2018, brokowski2018, fdacrispr2023, guzman2021, haskelittah2020, hsu2013, ishino1987, ishino2018, jinek2012, liu2021cuts, mojica2005, nishimasu2014, nobelchemistry2020, shen2018, sternberg2014, vanoverbeek2016, wedow2026, wikipediacas92026, wikipediacrispr2026, yengo2022]
 sims: []
-data: []
+data: [sixty-one-statements]
