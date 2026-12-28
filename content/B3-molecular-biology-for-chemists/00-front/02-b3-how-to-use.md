@@ -18,7 +18,7 @@ Two kinds of problems belong to this book.
 There are many enzymes in this book, and their names are easy to forget. The questions stay the same (@fig:b3-three-questions). Keep a sheet of paper with these columns in the book and fill it in as you go. Your list will be better than ours, because you made it.
 
 ::: figure fig:b3-three-questions {fig=b3-00-three-questions width=1}
-Six machines and three questions. The number behind a name is the chapter. The numbers for copying, reading and the ribosome are those of *E. coli*, and the copying has all its tests behind it. A word is three letters.
+Six jobs and three questions. The number behind a job is the chapter. The numbers for copying a genome, for reading a gene and for the ribosome are those of *E. coli*, and the copying has all its tests behind it. The number for splicing is the best case. A word is three letters.
 :::
 
 Look at the last column from the top to the bottom. The best worker errs once in five billion letters, and the worst a few times in a hundred. They all do their job. Why one needs so much more care than another is worth a thought before you read Chapter 9.
