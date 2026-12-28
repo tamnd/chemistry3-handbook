@@ -16,6 +16,7 @@ The cell that makes aluminium has the same chemistry as in its first years, but 
 
 - *Energy is one line of many.* Water, land, poison and the work of people are not in this chapter, and carbon dioxide is there only for the phone. Two materials with the same energy can have a different climate bill, since current from falling water and current from coal are not the same. How one counts all of it is the subject of Volume T3.
 - *Two lists.* The poles use the list as sold, and the car uses the list of the EPA. Within one example we stayed in one list. The step to scrap in @lab:las-what-a-pole-costs is the one place where we did not, and the page says so.
+- *Not only new metal.* The numbers for gold, silver and palladium are for the world's supply of 2008, with old metal in it. For new gold from gold ore the same study has 245,000 MJ/kg [@nuss2014]. Neodymium stands in our list as the oxide.
 - *Shaping is left out.* The bills of the poles are for the metal as it is sold. Pressing a rod costs about 5.5 MJ/kg more [@doe2007], which is 0.5 MJ for our rod. A thin tube may cost more, and we found no number.
 - *The fibre in the resin.* We took two thirds of the mass as fibre and gave the resin nothing. The real bill of the pole is larger than 5.2 MJ.
 - *A real scrap yard* does not work with one share $c$ and one loss $s$. Some things stay in use for a week and some for a lifetime, and a beam from today comes back in sixty years. Our circle counts rounds and not years.

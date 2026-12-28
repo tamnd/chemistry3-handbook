@@ -1,0 +1,67 @@
+title: The Green Machine
+budget: 40
+concepts: [quantum-requirement, non-photochemical-quenching]
+figures:
+  - p9-14-opening-a-bill
+  - p9-14-three-views-a-leaf
+  - p9-14-leaf-with-chapter-numbers
+  - p9-14-check-which-chapter
+  - p9-14-two-photons-one-electron
+  - p9-14-eight-for-one
+  - p9-14-one-value-many-leaves
+  - p9-14-two-bills
+  - p9-14-check-red-or-blue
+  - p9-14-antenna-to-trap
+  - p9-14-glow-in-a-tube-and-in-a-leaf
+  - p9-14-glow-tells-the-traffic
+  - p9-14-check-why-so-dark
+  - p9-14-light-against-sugar
+  - p9-14-carotene-puts-it-out
+  - p9-14-valve-for-heat
+  - p9-14-check-noon
+  - p9-14-colours-it-cannot-use
+  - p9-14-chain-of-losses
+  - p9-14-wrong-gas
+  - p9-14-error-green-light-is-useless
+  - p9-14-leaf-beside-panel
+  - p9-14-check-fair-comparison
+  - p9-14-light-and-dark-cress
+  - p9-14-milestone-sheet
+  - p9-14-problem-three-leaves
+  - p9-14-problem-closing-traps
+  - p9-14-problem-day-of-a-field
+  - p9-14-problem-two-colours
+  - p9-14-problem-one-lift-or-two
+  - p9-14-problem-noon-streams
+  - p9-14-summary-count-the-photons
+sources:
+  - bjorkman1987
+  - blankenship2011
+  - bolton2011
+  - croce2024
+  - falcioni2026
+  - johnson2016photosynthesis
+  - li2002leaf
+  - link2025
+  - nishiyama2021
+  - noble2017
+  - omlcchlorophylla2026
+  - poisoncontrolfirstaid2026
+  - pubchem2026
+  - pvlibspectrum2026
+  - terashima2009
+  - velapoldi1980
+  - wikipediaepipremnum2026
+  - wikipediaetiolation2026
+  - wikipedianpq2026
+  - wikipediaphotosyntheticefficiency2026
+  - zaks2013
+  - zhen2020
+  - zhenbugbee2026
+  - zhu2008
+  - zuo2022
+sims: []
+data:
+  - leaf-account
+  - acetone-helium
+  - reference-that-moved

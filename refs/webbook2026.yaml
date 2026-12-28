@@ -10,5 +10,6 @@ uses:
   P3/05: "Temperature and heat of boiling at 1.01325 bar of eleven liquids."
   P6/04: "The boiling points of six gases, and the density of helium at its boiling point."
   P6/05: "The heat capacity of cold hydrogen at constant volume, at 54 K."
-  S14/10: The surface tension of water and of hexane at 25 °C.
   P8/01: "Tension, density and heat of boiling of nitrogen, hexane, benzene, methanol and water."
+  P8/99: "The tensions of four liquids, in the tables."
+  S14/10: The surface tension of water and of hexane at 25 °C.

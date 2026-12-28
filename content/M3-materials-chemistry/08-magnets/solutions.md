@@ -77,7 +77,7 @@ title: Answers
 
 *(c)* $B = 1.2 - 0.126 = 1.074$ T, and the box is 107 kJ/m³.
 
-*(d)* In (b) less than 3 percent is lost, because near the best point the box hardly changes. In (c) 63 percent is lost. So a coercivity a little below the limit does no harm, and one far below it does much. A real magnet wants a reserve anyway, for heat and for other fields.
+*(d)* In (b) less than 3 percent is lost, because near the best point the box hardly changes. In (c) 63 percent is lost. So a coercivity a little below the limit does no harm, and one far below it does much. A real magnet needs a reserve anyway, for heat and for other fields.
 :::
 
 ::: answer exr:dom-magnets-at-home

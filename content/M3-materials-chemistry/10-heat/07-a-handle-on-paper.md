@@ -46,9 +46,9 @@ The sheet for the pan. The curve of copper is drawn, and yours are missing.
 
 | Solid | Pan | Tea pot | Oven door |
 | --- | ---: | ---: | ---: |
-| aluminium | 112 | 85 | 77 |
-| carbon steel | 65 | 78 | 64 |
-| stainless steel | 39 | 71 | 53 |
+| aluminium | 112 | 84 | 77 |
+| carbon steel | 66 | 78 | 64 |
+| stainless steel | 39 | 71 | 52 |
 | borosilicate glass | 20 | 42 | 24 |
 | wood | 20 | 23 | 20 |
 
@@ -56,7 +56,7 @@ The sheet for the pan. The curve of copper is drawn, and yours are missing.
 
 *The tea pot.* The way is short, so steel is too hot. Glass passes by one kelvin, and wood passes easily. Many tea pots have a handle of cane or wood, or a ring of cork between pot and grip.
 
-*The door.* Stainless steel has 53 °C, and glass and wood fail in the last row. So nothing passes. But the solid is not the only thing that is free. Let the hand begin at 90 mm and not at 60, and stainless steel has 42 °C. Then the job is done. A thinner bar helps as well, as long as it carries the pull.
+*The door.* Stainless steel has 52 °C, and glass and wood fail in the last row. So nothing passes. But the solid is not the only thing that is free. Let the hand begin at 90 mm and not at 60, and stainless steel has 42 °C. Then the job is done. A thinner bar helps as well, as long as it carries the pull.
 
 One solid did not serve all three. And in the third job a change of *shape* did what no change of the solid could do.
 

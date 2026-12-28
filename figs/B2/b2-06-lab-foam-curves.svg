@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-06-lab-foam-curves from figs/B2/b2-06-labs.py, function empty; fig:fer-lab-foam -->
-<metadata id="m3-figure">{"name": "b2-06-lab-foam-curves", "source": "figs/B2/b2-06-labs.py", "function": "empty", "labels": ["fig:fer-lab-foam"], "sha256": "455561e401f7e71db351651c84a2f42a40e8277a08328140f5a05dc8b8292c47", "kind": "graph", "alt": "Left: an empty graph with the height of the foam in centimetres against the time from 0 to 60 minutes. Right: an empty bar for the loss of mass with a line at 5.1 grams, the most that 10 grams of sugar can give."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-lab-foam-curves", "source": "figs/B2/b2-06-labs.py", "function": "empty", "labels": ["fig:fer-lab-foam"], "sha256": "04b5bc2de93ee6bdeddb512f6bc3d5e9ad9d95c0f7cd4d4fdfac326bd37deb1b", "kind": "graph", "alt": "Left: an empty graph with the height of the foam in centimetres against the time from 0 to 60 minutes. Right: an empty bar for the loss of mass with a line at 5.1 grams, the most that 10 grams of sugar can give."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,66 @@
+# P9, chapter 14. One electron on its way from water to NADPH, with the account of its energy. The potentials are those of volume B2, chapter 12: water +0.82 V,
+# the hole of photosystem II +1.25 V, plastocyanin +0.37 V, the lifted photosystem I -1.2 V, ferredoxin -0.42 V and NADPH -0.32 V are read, and the end of the first lift (-0.57 V)
+# and the hole of photosystem I (+0.57 V) are computed with photons of 680 and 700 nm. "Paid" is the sum of the lifts, "kept" is the height above water.
+# The still picture is figs/P9/p9-14-way.py, p9-14-two-photons-one-electron.
+inputs:
+  - key: n
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 7
+    step: 1
+    start: 0
+readout:
+  - key: photons
+    label: {en: "Photons used", vi: "Số photon đã dùng"}
+    digits: 0
+  - key: paid
+    label: {en: "Energy paid", vi: "Năng lượng đã trả"}
+    unit: "eV"
+    digits: 2
+  - key: kept
+    label: {en: "Energy kept, counted from water", vi: "Năng lượng còn giữ, tính từ nước"}
+    unit: "eV"
+    digits: 2
+say:
+  water:
+    en: "The electron is in water. Nothing is paid and nothing is won."
+    vi: "Electron còn ở trong nước. Chưa trả gì và cũng chưa được gì."
+  hole2:
+    en: "It falls into the hole of photosystem II. It stands lower than in water."
+    vi: "Nó rơi vào lỗ trống của hệ quang hoá II. Nó ở thấp hơn khi còn trong nước."
+  lift1:
+    en: "The first photon lifts it by 1.82 V. High enough, but the hole is next to it."
+    vi: "Photon thứ nhất nâng nó lên 1,82 V. Đủ cao, nhưng lỗ trống còn ở ngay bên cạnh."
+  copper:
+    en: "It runs away from the hole and downhill. It pays with energy for the distance."
+    vi: "Nó chạy xa lỗ trống và xuống dốc. Nó lấy năng lượng để đổi lấy khoảng cách."
+  hole1:
+    en: "Only 0.25 eV are left above water. It needs a second photon."
+    vi: "So với nước chỉ còn 0,25 eV. Nó cần photon thứ hai."
+  lift2:
+    en: "The second photon lifts it by 1.77 V, to the highest place."
+    vi: "Photon thứ hai nâng nó lên 1,77 V, tới chỗ cao nhất."
+  ferredoxin:
+    en: "Downhill again, and away from the second hole."
+    vi: "Lại xuống dốc, và rời xa lỗ trống thứ hai."
+  nadph:
+    en: "It has arrived. 3.59 eV were paid, and 1.14 eV are kept in the carrier NADPH."
+    vi: "Nó đã đến nơi. Đã trả 3,59 eV, và chất mang NADPH giữ 1,14 eV."
+# From the same sums in Python.
+checks:
+  - in: {n: 0}
+    out: {photons: 0, paid: 0, kept: 0, say: water}
+  - in: {n: 1}
+    out: {photons: 0, paid: 0, kept: -0.43, say: hole2}
+  - in: {n: 2}
+    out: {photons: 1, paid: 1.82, kept: 1.39, say: lift1}
+  - in: {n: 3}
+    out: {photons: 1, paid: 1.82, kept: 0.45, say: copper}
+  - in: {n: 4}
+    out: {photons: 1, paid: 1.82, kept: 0.25, say: hole1}
+  - in: {n: 5}
+    out: {photons: 2, paid: 3.59, kept: 2.02, say: lift2}
+  - in: {n: 6}
+    out: {photons: 2, paid: 3.59, kept: 1.24, say: ferredoxin}
+  - in: {n: 7}
+    out: {photons: 2, paid: 3.59, kept: 1.14, say: nadph}

@@ -28,7 +28,7 @@ chbFigure("mirror-by-hand", (function () {
       for (k = 0; k <= 10; k += 2) out += line("tick", X0 + 20 + 29 * k, 52, X0 + 20 + 29 * k, 56) + text(X0 + 20 + 29 * k, 69, t.num(k, 0));
       out += line("", X0, 32, at, 32, ' stroke-width="1.6" ' + ink("stroke", BEAM)) + box(at, 14, 7, 36, "#475569", 0.8);
       out += text(X0 + 322, 56, vi ? "µm" : "µm", "start");
-      out += text(X1, 90, vi ? "từ gương đứng yên" : "from the mirror that stands", "end") + text(X1, 172, vi ? "từ gương chuyển động" : "from the mirror that moves", "end");
+      out += text(X1, 90, vi ? "từ tấm gương đứng yên" : "from the mirror that stands", "end") + text(X1, 172, vi ? "từ tấm gương chạy" : "from the mirror that moves", "end");
       out += line("grid", X0, 122, X1, 122) + line("grid", X0, 204, X1, 204);
       out += curve(ONE, 1.8, path(function (x) { return [X0 + s * x, 122 - 24 * Math.cos(2 * Math.PI * x / v.wave)]; }, 0, 30, 240, t));
       out += curve(TWO, 1.8, path(function (x) { return [X0 + s * x, 204 - 24 * Math.cos(2 * Math.PI * (x - m.path) / v.wave)]; }, 0, 30, 240, t));

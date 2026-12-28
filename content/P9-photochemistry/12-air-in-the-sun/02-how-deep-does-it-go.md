@@ -119,7 +119,7 @@ At 60° the factor is 2. For the exponent this is the same as twice the ozone. T
 1. Which curve is which?
 2. At which angle is the light of the lower curve down to a quarter of its value at $\theta = 0$?
 3. The ozone falls by 5 percent. For which angle does the light of 305 nm grow more, for 0° or for 60°?
-4. At 10 in the morning and at 2 in the afternoon the Sun is equally high. What does @eq:chp-share say about the two times?
+4. Two hours before the Sun stands highest and two hours after it, the Sun is equally high. What does @eq:chp-share say about the two times?
 
 ::: figure fig:chp-check-low {fig=p9-12-check-low-sun width=1}
 Two colours and the angle of the Sun. Computed for 348 Dobson units.

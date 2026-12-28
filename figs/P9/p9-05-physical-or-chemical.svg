@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure p9-05-physical-or-chemical from figs/P9/p9-05-reference.py, function ways; fig:qyd-physical-chemical -->
-<metadata id="m3-figure">{"name": "p9-05-physical-or-chemical", "source": "figs/P9/p9-05-reference.py", "function": "ways", "labels": ["fig:qyd-physical-chemical"], "sha256": "b64a60443bd97438594dbfd78f15d2fbc4b97ef82a8076169d8143ede29b39ce", "kind": "drawing", "alt": "A table with two columns. A detector: gives a number at once; sees only a flat spot; must be compared with a standard. A reaction with a known yield: fills the same flask; adds up all light; hangs on the yield that somebody measured."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-physical-or-chemical", "source": "figs/P9/p9-05-reference.py", "function": "ways", "labels": ["fig:qyd-physical-chemical"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "drawing", "alt": "A table with two columns. A detector: gives a number at once; sees only a flat spot; must be compared with a standard. A reaction with a known yield: fills the same flask; adds up all light; hangs on the yield that somebody measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

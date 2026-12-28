@@ -1,0 +1,11 @@
+key: wikipedialarsonmiller2026
+type: web
+title: "Larson-Miller relation"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Larson%E2%80%93Miller_relation
+accessed: 2026-12-28
+open: true
+note: "Read. The constant is given for degrees Rankine and hours as 20 to 22. The constant is the same for kelvin, because the unit of the degree only changes the scale of the product."
+uses:
+  M3/13: "The number for heat and time."

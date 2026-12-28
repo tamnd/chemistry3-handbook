@@ -10,3 +10,4 @@ open: true
 note: "MIT licence. The 19 example isotherms are in data/P8/betsi-isotherms. The page of the repository and the part of the program with the rules were read; the program was not run."
 uses:
   P8/06: "One of the isotherms that 61 laboratories got, and the rules as the program uses them."
+  P8/99: "The source of data/P8/betsi-isotherms, on the page with the data."

@@ -26,7 +26,7 @@ chbFigure("change-hands", (function () {
       var vi = t.lang === "vi", s = Math.round(v.step), out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       var state = s <= 4 ? s : 8 - s, second = s > 4;                     // the second half runs through the same pictures backwards
       var name = !second ? (s === 4 ? "pyruvate" : "alanine") : (s === 8 ? "glutamate" : "2-oxoglutarate");
-      out.push(text("lab", CA, 26, name), text("lab", 385, 26, vi ? "phân tử trợ giúp" : "the helper"));
+      out.push(text("lab", CA, 26, name), text("lab", 385, 26, vi ? "phụ tá" : "the helper"));
       // the partner: its carbon atom with the acid group and the rest
       out.push(bond(CA, Y, CA, Y + 44), text("lab", CA + 5, Y + 60, ACID));
       out.push(bond(CA, Y, 80, Y), text("lab", second ? 46 : 60, Y + 5, second ? "R\u2032" : "CH\u2083"));
@@ -50,7 +50,7 @@ chbFigure("change-hands", (function () {
       var water = vi ? "nước rời đi" : "water leaves", cut = vi ? "nước đã vào" : "water has come in";
       var note = { 1: water, 2: vi ? "một proton ở ngoài" : "a proton is away", 3: vi ? "proton đã quay lại" : "the proton is back", 4: cut, 5: water, 6: vi ? "một proton ở ngoài" : "a proton is away", 7: vi ? "proton đã quay lại" : "the proton is back", 8: cut }[s];
       if (note) out.push(text("lab", 221, 62, note));
-      out.push(text("lab", 221, H - 14, s <= 4 ? (vi ? "nửa thứ nhất" : "first half") : (vi ? "nửa thứ hai" : "second half")));
+      out.push(text("lab", 221, H - 14, s <= 4 ? (vi ? "nửa đầu" : "first half") : (vi ? "nửa sau" : "second half")));
       return out.join("");
     },
   };
