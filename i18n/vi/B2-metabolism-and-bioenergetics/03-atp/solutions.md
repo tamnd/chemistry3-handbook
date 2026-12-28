@@ -49,7 +49,7 @@ reviewed_by: ""
 
 ::: solution exr:adp-four-reasons
 1. @fig:adp-four-charges cho thấy các điện tích, @fig:adp-phosphate-shares cho thấy electron và @fig:adp-water-around cho thấy nước.
-2. Một hình tốt cho thấy một H⁺ đi từ phản ứng vào một căn phòng rộng gần như không có H⁺ nào khác. Hình nên có cả hai bên: trước đó, hydrogen còn bị giữ trong nước.
+2. Một hình tốt cho thấy một H⁺ đi từ phản ứng vào một căn phòng rộng gần như không có H⁺ nào khác. Hình nên có cả hai bên: trước đó, hydrogen còn gắn trong phân tử nước.
 3. Cả bốn đều đúng. Các điện tích ngồi trên một chuỗi ngắn, một nguyên tử oxygen ở chỗ nối phục vụ hai nguyên tử phosphorus, một lớp vỏ nước thành hai, và có thể có một H⁺ thoát ra. Trong glucose 6-phosphate, oxygen ở chỗ nối nằm giữa phosphorus và carbon, nên hai lí do đầu yếu. Bài tổng quan ghi −33,0 kJ/mol cho pyrophosphate [@bettendorff2026], gần với ATP. Các tác giả nói thêm rằng có những số liệu cho cú rơi nhỏ hơn ở điều kiện của tế bào.
 :::
 
