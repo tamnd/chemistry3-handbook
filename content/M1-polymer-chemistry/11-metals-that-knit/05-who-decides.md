@@ -75,7 +75,7 @@ How can one count pieces of three in a plastic? With a magnet. The carbon atom o
 Three groups of lines for the methyl carbon atom. Above a chain by the coin, below a sample with 87 % of $mm$. The places are from a paper [@wang2023], the heights follow the shares, and the shapes are drawn.
 :::
 
-The areas under the three groups are the three shares (@law:shi-area-counts in Volume A2). So the four numbers of our title are three areas and one more, the area of the line for $mmmm$.
+The areas under the three groups are the three shares (@law:shi-area-counts in Volume A2). So the four numbers that this chapter promised are three areas and one more, the area of the line for $mmmm$.
 
 ::: example ex:tac-test (Who decides in the box?)
 A paper of 2023 has a polypropylene made at one kind of metal site [@barranco2023]. It gives $mm = 87.0\,\%$, $mr = 8.5\,\%$ and $rr = 4.4\,\%$.
