@@ -35,11 +35,11 @@ say:
 # A second calculation: the same areas from the Python program of figs/M3/_micro.py.
 checks:
   - in: {starts: 12, time: 0}
-    out: {solid: 0, width: 288.675135, say: apart}
+    out: {solid: 0, width: 288.6751345948129, say: apart}
   - in: {starts: 12, time: 4}
-    out: {solid: 50.8509712, width: 288.675135, say: touch}
+    out: {solid: 50.8509712, width: 288.6751345948129, say: touch}
   - in: {starts: 12, time: 8}
-    out: {solid: 96.0575125, width: 288.675135, say: touch}
+    out: {solid: 96.0575125, width: 288.6751345948129, say: touch}
   - in: {starts: 4, time: 8}
     out: {solid: 63.0660073, width: 500, say: touch}
   - in: {starts: 4, time: 20}
@@ -49,4 +49,4 @@ checks:
   - in: {starts: 30, time: 8}
     out: {solid: 100, width: 182.574186, say: solid}
   - in: {starts: 20, time: 20}
-    out: {solid: 100, width: 223.606798, say: solid}
+    out: {solid: 100, width: 223.60679774997897, say: solid}

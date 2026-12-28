@@ -79,7 +79,7 @@ Four parts have a job: (1) a sponge for the table, (2) a brick for the outer wal
 - *The job:* the tiles are to hold back grains of 0.2 mm. Which one do you take, and what do you pay for it?
 :::
 
-::: figure fig:spo-problem-two-tiles {fig=m3-02-problem-two-tiles width=0.9}
+::: figure fig:spo-problem-two-tiles {fig=m3-02-problem-two-tiles}
 Two tiles from above. White is empty. The white parts have the same area on both.
 :::
 

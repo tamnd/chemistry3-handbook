@@ -37,7 +37,7 @@ You need no microscope for this. You need a balance, a ruler and the density of 
 *Look back.* The small difference of two large numbers is always uncertain. For a piece that is nearly full, a ruler is not enough. Then one weighs it in water, as Archimedes would have done.
 :::
 
-::: figure fig:spo-density-to-pores {fig=m3-02-density-to-pores width=0.9}
+::: figure fig:spo-density-to-pores {fig=m3-02-density-to-pores}
 Porosity against density for alumina. It is a straight line from the full solid to nothing. The ring is the plate of the example.
 :::
 
@@ -67,7 +67,7 @@ For some jobs even one percent is too much. The lamp tube of an old yellow stree
 
 So write down three things about pores and not one: how many percent, open or closed, and how large.
 
-::: figure fig:spo-check-which-floats {fig=m3-02-check-which-floats kind=table width=0.9}
+::: figure fig:spo-check-which-floats {fig=m3-02-check-which-floats kind=table}
 For the first question below. Three stones, all of the same solid with 2.50 g/cm³. Invented numbers.
 :::
 

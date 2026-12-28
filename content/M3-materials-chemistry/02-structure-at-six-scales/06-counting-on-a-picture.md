@@ -40,7 +40,7 @@ $$ s = \sqrt{\frac{P(1-P)}{n}} . $$ {#eq:spo-count-error}
 *Look back.* The first ten minutes teach you most. After that each digit costs a hundred times as much as the one before it.
 :::
 
-::: figure fig:spo-error-shrinks {fig=m3-02-error-shrinks-with-points width=0.9}
+::: figure fig:spo-error-shrinks {fig=m3-02-error-shrinks-with-points}
 The error of a share of 28 percent against the number of points, computed. Both axes go in powers of ten.
 :::
 
