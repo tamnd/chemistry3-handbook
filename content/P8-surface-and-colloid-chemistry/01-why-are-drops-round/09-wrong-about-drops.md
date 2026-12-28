@@ -16,7 +16,7 @@ A balloon and a soap film, both stretched to twice the area. The rubber gets thi
 
 The picture of the skin has a good side: it reminds you that the edge pulls along itself. Keep that part. Throw away the part with the stuff. One test tells the two apart. Pull, and see whether the force grows with the length. For the film on the wire it does not (@fig:dro-sliding-wire).
 
-One warning. Water can carry a layer of another stuff, for example of soap or of the proteins of milk. Then there *is* something at the edge, and it can be stretched like a skin. That is Chapter 3, and it is not the tension of clean water.
+One warning. Water can carry a layer of another stuff, for example of soap or of the proteins of milk. Then there *is* something at the edge, and it can be stretched like a skin. That is Chapter 4, and it is not the tension of clean water.
 
 ## The tail {#sec:dro-wrong-tail}
 

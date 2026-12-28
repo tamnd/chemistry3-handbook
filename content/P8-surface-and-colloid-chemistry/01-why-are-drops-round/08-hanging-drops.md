@@ -66,7 +66,7 @@ The second group lies between 20 °C and 5 °C, close to the value for 5 °C. Bu
 
 **A small error of length.** Suppose the water had 20 °C. Then 74.8 is too high by 2.8 %. The tension goes with the square of the length, so the scale of the picture is wrong by the root, $\sqrt{1.028} = 1.014$. An error of 1.4 % is 0.03 mm in the 2.11 mm of the needle. That is easily done. It is a guess that fits, and not a proof.
 
-**The drop with the tails.** The tension falls from 48.6 to 44.9 in half an hour, and each step is a little smaller than the one before: 0.7, 0.7, 0.6, 0.5, 0.5, 0.4, 0.3. It is still falling at the end. So an honest report gives the value and the time, "44.9 mN/m after 46 minutes", and no final value. What the molecules do in this half hour is the story of Chapter 3.
+**The drop with the tails.** The tension falls from 48.6 to 44.9 in half an hour, and each step is a little smaller than the one before: 0.7, 0.7, 0.6, 0.5, 0.5, 0.4, 0.3. It is still falling at the end. So an honest report gives the value and the time, "44.9 mN/m after 46 minutes", and no final value. What the molecules do in this half hour is the story of Chapter 4.
 
 ## If your numbers are strange
 

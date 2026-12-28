@@ -93,7 +93,7 @@ A falling drop, the molecules at its edge, and the sentence in symbols. All thre
 In this volume you will move between these three views all the time. You see a round drop. You think of molecules at the edge that lack neighbours. You write $\gamma A$ and look for the way in which the system makes it small.
 
 ::: figure fig:dro-check-corner {fig=p8-01-check-corner width=0.8}
-A small cube of 27 balls for the question below. Four of them have a letter.
+A small cube of 27 balls for the question below. Three of them have a letter.
 :::
 
 ::: check chk:missing-neighbours
