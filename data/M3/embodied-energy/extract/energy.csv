@@ -34,8 +34,16 @@ glass,mix,15,,,,MJ/kg,wikipediaembodiedenergy2026,table of materials
 PVC,mix,77.2,,,,MJ/kg,wikipediaembodiedenergy2026,table of materials
 aluminium,new,194,,158,246,MJ/kg,nuss2014,Table S38 of the supplement
 magnesium,new,265,,194,363,MJ/kg,nuss2014,Table S38 of the supplement
+aluminium from new scrap,scrap,8.3,,6.6,10.7,MJ/kg,nuss2014,Table S38 of the supplement
+aluminium from old scrap,scrap,23.8,,18.6,31.1,MJ/kg,nuss2014,Table S38 of the supplement
+pig iron,new,23.1,,20.9,25.5,MJ/kg,nuss2014,Table S38 of the supplement
 titanium,new,703,,503,956,MJ/kg,nuss2014,Table S38 of the supplement
-indium,mix,1720,,1170,2520,MJ/kg,nuss2014,Table S38 of the supplement
+indium,new,1720,,1170,2520,MJ/kg,nuss2014,Table S38 of the supplement
 gold,mix,208000,,165000,263000,MJ/kg,nuss2014,Table S38 of the supplement
-neodymium,mix,344,,267,437,MJ/kg,nuss2014,Table S38 of the supplement
+gold from gold ore,new,245000,,199000,315000,MJ/kg,nuss2014,Table S38 of the supplement
+gold from scrap,scrap,8120,,3690,17800,MJ/kg,nuss2014,Table S38 of the supplement
+silver,mix,3280,,2740,3950,MJ/kg,nuss2014,Table S38 of the supplement
+palladium,mix,72700,,55500,95500,MJ/kg,nuss2014,Table S38 of the supplement
+cobalt,new,128,,93.2,179,MJ/kg,nuss2014,Table S38 of the supplement
+neodymium oxide,new,344,,267,437,MJ/kg,nuss2014,Table S38 of the supplement
 carbon fibre,new,229,,,,MJ/kg,eslamifarsani2026,text

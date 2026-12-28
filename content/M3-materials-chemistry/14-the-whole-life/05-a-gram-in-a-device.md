@@ -6,7 +6,7 @@ A can is almost pure metal, and you see what it is. Now take an old phone. Its m
 
 ## Little mass, large bill {#sec:las-gram}
 
-A German study counted the scarce metals in a phone of about 2010 [@buchert2012]. We multiply each mass with the energy that one kilogram of the new metal stands for [@nuss2014]. The indium is our own estimate, from the 700 mg that the study gives for one square metre of screen and from a screen of 98 cm².
+A German study estimated the scarce metals in a phone of about 2010, mostly from the values of older phones [@buchert2012]. We multiply each mass with the energy behind one kilogram of the metal as it is sold [@nuss2014]. The numbers for gold, silver and palladium have some old metal in them, and for gold it is a third. For neodymium the source has only the oxide. The metal itself needs more. The indium is our own estimate, from the 700 mg that the study gives for one square metre of screen and from a screen of 98 cm².
 
 | Metal | Where it is | Mass in one phone | $H_\mathrm{m}$ / MJ kg⁻¹ | Energy |
 | --- | --- | ---: | ---: | ---: |
@@ -14,10 +14,10 @@ A German study counted the scarce metals in a phone of about 2010 [@buchert2012]
 | silver | on the board | 0.305 g | 3280 | 1.0 MJ |
 | palladium | on the board | 0.011 g | 72,700 | 0.80 MJ |
 | gold | on contacts and in the chips | 0.030 g | 208,000 | 6.2 MJ |
-| neodymium | in the magnets of speaker and motor | 0.050 g | 344 | 17 kJ |
+| neodymium | in the magnets of the speakers | 0.050 g | 344 | 17 kJ |
 | indium | in the clear film on the screen | 0.007 g | 1720 | 12 kJ |
 
-Thirty milligrams of gold are a crumb that you would lose on a table. They stand for more energy than a tent pole of steel. The neodymium has more mass than the gold and stands for almost nothing.
+Thirty milligrams of gold are a crumb that you would lose on a table. They stand for more energy than a tent pole of steel. The neodymium has more mass than the gold and stands for almost nothing. This stays true if the metal needs ten times as much as its oxide.
 
 ::: figure fig:las-gram {fig=m3-14-gram-in-a-device width=1}
 Where six scarce metals sit in a phone, and how much of each. The phone is drawn as an idea, and nobody needs to open one to see this. The masses are those of a study of 2012 [@buchert2012], and the indium is our estimate.
@@ -25,7 +25,9 @@ Where six scarce metals sit in a phone, and how much of each. The phone is drawn
 
 You met both of the last two in this volume. The indium makes a film that is clear *and* conducts (@def:lum-clear-conductor). The neodymium makes the strongest magnets, so the speaker can be small (@sec:dom-what-a-speaker-asks). For both jobs people look for something else, and it is hard to find.
 
-What comes back? In the whole world more than half of the gold, the silver, the palladium and the cobalt is won again at the end of its use. Of indium, gallium, tantalum and the rare earths, neodymium among them, it is less than 1 percent. This is how the same study sums up the state of 2011 [@buchert2012]. Who looks at the last column of the table can guess the reason. But is it a law of nature?
+What comes back? Take the whole world and *all* uses, from old rings to the catalysts of factories. Then more than half of the gold, the silver, the palladium and the cobalt is won again at the end of its use. Of indium, gallium, tantalum and the rare earths, neodymium among them, it is less than 1 percent. This is how the same study sums up the state of 2011 [@buchert2012]. Who looks at the last column of the table can guess the reason. But is it a law of nature?
+
+An old phone does far worse than that. In 2007 only about 5 of 100 old phones in Germany came to an official collecting point. The plant is not the hole. From the phones that reach it, it can win back about 95 percent of the gold, the silver and the palladium [@buchert2012]. This is the circle of @sec:las-rounds with a tiny $c$.
 
 ## What nature asks {#sec:las-unmixing}
 
@@ -59,7 +61,7 @@ There you have it. *Nature asks for the logarithm of the thinness, and the plant
 
 What helps, then, is to have the heap *thick*. A phone without its cell weighs about 110 g, and it has 0.030 g of gold. That makes 270 g of gold in a tonne of phones. Is that much? In an ore of gold a tonne often has only some grams. @fig:las-check-mine puts an invented ore with 5 g beside the phones.
 
-And still most phones do not come. They lie in a drawer, "just in case". A phone in a drawer is the best ore of gold that you will ever own, and it does nothing there but get old. Its cell gets old as well.
+And still most phones do not come. Many lie in a drawer, "just in case". A phone in a drawer is the best ore of gold that you will ever own, and it does nothing there but get old. Its cell gets old as well.
 
 - *Take a quiet old device to a collecting point, whole.* Many shops and each town with a waste office can tell you where. Nobody opens it and nobody takes a part out. If it is thick, warm or smells, read @pit:las-swollen-cell first.
 - *An old lithium battery never goes into the household waste.* A single one gets tape over its ends, or a small plastic bag of its own, and then it goes to the collecting point too [@epabattery2026]. In the press of a waste truck it can start a fire.
@@ -72,7 +74,7 @@ Use @fig:las-check-mine.
 
 1. How many tonnes of the ore does one kilogram of gold need, and how many tonnes of phones? How many phones is that?
 2. A town has 100,000 people, and in each second drawer lies one old phone. How much gold is it, if one drawer belongs to each person?
-3. A phone has more neodymium than gold. Give two reasons why the gold comes back and the neodymium does not.
+3. A phone has more neodymium than gold. Say it has reached the plant. Give two reasons why the gold comes back and the neodymium does not.
 :::
 
 ::: figure fig:las-check-mine {fig=m3-14-check-mine-or-drawer width=1}
