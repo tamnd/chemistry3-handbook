@@ -86,7 +86,7 @@ The second reason has a number. For the smell of heptane the strength grows with
 There is one pair of molecules in which everything is equal that we have used so far. The two have the same formula, the same vapour pressure and the same $K_\mathrm{aw}$. One is found in spearmint and smells of it. The other one is found in caraway and smells of that. They are the two hands of carvone (@fig:nos-twins), and the difference has been checked with care, also by turning one into the other [@friedman1971].
 
 ::: figure fig:nos-twins {fig=e3-09-mirror-twins-smell width=1 interactive=mirror-twins-smell}
-The two carvones with a mirror between them. Left the hand of spearmint, right the hand of caraway. On the screen you can turn both and look for a view in which they are the same. There is none.
+The two carvones with a mirror between them. Left the hand of spearmint, right the hand of caraway. On the screen each of them can be turned in front of a model of a pocket with four marks. One hand reaches all four, the other one never does.
 :::
 
 How can the nose know? Because its receptors are proteins, and a protein is a hand too. The left hand does not fit into the right glove, and one of the two carvones does not fit well into a pocket that takes the other one. One human receptor for carvone has been studied down to the shape of its pocket, and it answers to one hand much better than to the other [@geithe2017].

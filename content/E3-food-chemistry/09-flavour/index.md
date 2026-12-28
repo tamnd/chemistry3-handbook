@@ -15,7 +15,7 @@ The answer is one of the odd facts of daily life. We say "it tastes of apple", a
 This chapter follows the molecules. A few of them stay in the water of the mouth and are tasted. A few fly, and those are smelled. A few do neither and open a channel in a nerve that was made for heat or cold. When you know which molecule does what, you can answer questions that sound like riddles. Why does a coffee with hundreds of volatile substances get its smell from about thirty? Why does the most abundant one hardly count? Why does milk smell weaker than water with the same amount of a flavour in it? And why does garlic smell only after it has been cut?
 
 ::: figure fig:nos-three-views {fig=e3-09-three-views-a-smell width=1}
-A smell in three views. Left, what you notice. In the middle, what the molecules do. Right, how we write it, with a number for the least amount that people notice.
+A smell in three views. Left, what you notice. In the middle, what the molecules do. Right, how we write it, with a published number for the least amount in water that people notice [@sun2024peanut].
 :::
 
 One rule holds for the whole chapter. Nobody tastes or smells anything for it, at home or in a laboratory. A cup that is smelled is soon a cup that is tasted, and an allergy is not written on a face. The experiment in this chapter is made of printed answers, and all its tasters are invented.
