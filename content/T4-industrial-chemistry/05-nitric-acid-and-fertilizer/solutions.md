@@ -127,7 +127,7 @@ title: Answers
 
 *(d)* $5150/4.274 = 1204$ kg for each tonne of acid. A fifth of it is 241 kg.
 
-*Look back.* The 35 kg of nitrogen cost the plant money. The 12 kg cost it hardly anything, and they do the harm. So nobody closes this leak for the money alone.
+*Look back.* The 35 kg of nitrogen cost the plant money. The 12 kg cost it hardly anything, and they do the harm. So nobody closes this leak to save money.
 :::
 
 ::: answer exr:ost-well

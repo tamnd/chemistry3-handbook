@@ -70,10 +70,10 @@ Here is the solution of the question at the beginning of the chapter.
 
 *Together.* 17.0 kg, about a third of the bag.
 
-*Look back.* If you took 22.5 kg, you counted 5.5 kg of oxygen that is not there. But then what *is* the rest, the other 33 kg? Look at @fig:ost-four-salts again. No ion travels alone. The ammonium came with sulfate or nitrate, the phosphorus with its four oxygen atoms, the potassium perhaps with chloride. The rest is mostly their company, and it is not a swindle.
+*Look back.* If you took 22.5 kg, you counted 5.5 kg of oxygen that is not there. But then what *is* the rest, the other 33 kg? Look at @fig:ost-four-salts again. No ion travels without a partner. The ammonium came with sulfate or nitrate, the phosphorus with its four oxygen atoms, the potassium perhaps with chloride. The rest is mostly their company, and it is not a swindle.
 :::
 
-Can a bag say 40-40-40? The three numbers alone would be 120 percent. And 30-30-30? It adds up to 90, and yet it does not fit. Try it: 30 percent of nitrogen as urea takes 64 percent of the bag, and only 36 percent are left for two times 30 percent of oxides. *The label has a ceiling, and the formula sets it.*
+Can a bag say 40-40-40? The three numbers together would be 120 percent. And 30-30-30? It adds up to 90, and yet it does not fit. Try it: 30 percent of nitrogen as urea takes 64 percent of the bag, and only 36 percent are left for two times 30 percent of oxides. *The label has a ceiling, and the formula sets it.*
 
 ## Which bag is cheap? {#sec:ost-which-bag}
 

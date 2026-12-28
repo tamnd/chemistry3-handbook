@@ -63,7 +63,7 @@ Smoke from a store of fertilizer is no sight to watch. People who see it go away
 ::: check chk:a-salt-with-a-law
 1. Name three rules for a store of ammonium nitrate, and for each of them a town in which it was missing.
 2. A dealer says: "My shed is clean and cool, and I tell nobody about it, so that nobody is afraid." Which rule is broken, and who is in danger because of it?
-3. "We have had this store for fifty years and nothing has happened, so it is safe." What do the numbers of @sin2026 say to this?
+3. "We have had this store for fifty years and nothing has happened, so it is safe." What does the count of a century say to this [@sin2026]?
 :::
 
 You have now followed the nitrogen from the net to the plate, and into all the places where nobody wanted it. The next pages are for you, with a pencil: first a walk of a hundred atoms, and then a sum about eight thousand million people.

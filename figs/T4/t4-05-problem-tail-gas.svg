@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t4-05-problem-tail-gas from figs/T4/t4-05-problem-tail-gas.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-05-problem-tail-gas", "source": "figs/T4/t4-05-problem-tail-gas.py", "function": "f", "labels": [], "sha256": "ed0f3564651a81b23b918832f2b8d5211b9de1774c0a29e0481c897ca0923ab7", "kind": "apparatus", "alt": "A line of account around the net and the tower of an acid plant. 1000 kg of nitrogen go in as ammonia. 950 leave in the acid. In the tail gas are 12 kg of nitrogen as nitrous oxide, 3 as nitrogen oxides, and an unknown amount as nitrogen."}</metadata>
+<!-- figure t4-05-problem-tail-gas from figs/T4/t4-05-problem-tail-gas.py, function f; fig:ost-problem-tail-gas -->
+<metadata id="m3-figure">{"name": "t4-05-problem-tail-gas", "source": "figs/T4/t4-05-problem-tail-gas.py", "function": "f", "labels": ["fig:ost-problem-tail-gas"], "sha256": "ed0f3564651a81b23b918832f2b8d5211b9de1774c0a29e0481c897ca0923ab7", "kind": "apparatus", "alt": "A line of account around the net and the tower of an acid plant. 1000 kg of nitrogen go in as ammonia. 950 leave in the acid. In the tail gas are 12 kg of nitrogen as nitrous oxide, 3 as nitrogen oxides, and an unknown amount as nitrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

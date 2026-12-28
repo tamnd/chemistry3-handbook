@@ -33,7 +33,7 @@ How long is the gas on it? Let us take round numbers of our own. If the pack of 
 $$ \frac{0.001\ \text{m}}{1\ \text{m/s}} = 0.001\ \text{s} , $$
 a thousandth of a second. A published design has thicker nets and faster gas, 2.3 mm and 10 m a second, and comes to 0.2 thousandths [@alhasan2024]. Whichever you take, a blink of your eye lasts more than a hundred times as long.
 
-Why such a hurry? On the wires NO is made very fast. But NO is not the end of the road. If it stays on the hot platinum, or if it meets ammonia that has not burned yet, nitrogen forms:
+Why such a hurry? On the wires NO is made fast. But NO is not the end of the road. If it stays on the hot platinum, or if it meets ammonia that has not burned yet, nitrogen forms:
 $$ \ce{4NH3 + 6NO -> 5N2 + 6H2O} $$ {#eq:ost-spoil}
 Here the good product eats up the raw material, and both are lost.
 

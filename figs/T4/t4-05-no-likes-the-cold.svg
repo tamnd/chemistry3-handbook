@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure t4-05-no-likes-the-cold from figs/T4/t4-05-no-likes-the-cold.py, function f; fig:ost-cold -->
-<metadata id="m3-figure">{"name": "t4-05-no-likes-the-cold", "source": "figs/T4/t4-05-no-likes-the-cold.py", "function": "f", "labels": ["fig:ost-cold"], "sha256": "8c906c75a2668cf1ae2ec32a68d91d85214961f2f3d16797ca31530da8b4518a", "kind": "graph", "alt": "The share of nitrogen monoxide that can be nitrogen dioxide against the temperature. At 1 bar it is 97 percent at 200 degrees, 79 at 300, 45 at 400, 19 at 506 and 1 percent at 900 degrees. At 8 bar the curve lies further to the right."}</metadata>
+<metadata id="m3-figure">{"name": "t4-05-no-likes-the-cold", "source": "figs/T4/t4-05-no-likes-the-cold.py", "function": "f", "labels": ["fig:ost-cold"], "sha256": "82147fd9c4d2ec2bdc460f521177fa41efc208ccbcde87206ad2eb13594a7913", "kind": "graph", "alt": "The share of nitrogen monoxide that can be nitrogen dioxide against the temperature. At 1 bar it is 97 percent at 200 degrees, 79 at 300, 45 at 400, 19 at 506 and 1 percent at 900 degrees. At 8 bar the curve lies further to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

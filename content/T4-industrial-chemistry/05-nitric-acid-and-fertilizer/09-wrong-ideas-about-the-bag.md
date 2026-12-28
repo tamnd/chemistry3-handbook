@@ -23,7 +23,7 @@ The idea has one arrow. The model on the right has four, with the numbers of @la
 
 **Why it feels right.** The letters N, P and K are the signs of the elements, and for the first number it is true.
 
-**What is wrong.** The second and the third number count oxides that are not in the bag. 15 means 6.5 percent of phosphorus and 12.5 percent of potassium (@def:ost-grade, @ex:ost-bag).
+**What is wrong.** The second and the third number count oxides that are not in the bag. 15 means 6.5 percent of phosphorus and 12.5 percent of potassium (@sec:ost-bag, @def:ost-grade, @ex:ost-bag).
 
 **A test.** One bag says "P₂O₅ 20" and another one "P 10". Which one has more phosphorus?
 :::

@@ -10,10 +10,10 @@ NO has one electron without a partner (@sec:pho-odd-electron), and it takes up o
 $$ \ce{2NO + O2 -> 2NO2} $$ {#eq:ost-to-brown}
 Nitrogen dioxide, NO₂, is the brown one. The oxygen for it is what the net has left over. But on the hot side of the pipe there is oxygen too, and nothing gets brown there. So look at the two old friends, heat and order.
 
-::: example ex:ost-turning-of-no (Where does the answer turn?)
+::: example ex:ost-turning-of-no (Where does the answer turn?) {assume="constant-H-S"}
 *The question.* Below which temperature does NO₂ win?
 
-*The heat.* For two molecules of NO₂ the tables give $\Delta H^\circ = 2 \times 33.18 - 2 \times 90.25 = -114.1$ kJ/mol. Heat comes out.
+*The heat.* The reaction is $\ce{2NO(g) + O2(g) -> 2NO2(g)}$. For it the tables give $\Delta H^\circ = 2 \times 33.18 - 2 \times 90.25 = -114.1$ kJ/mol. Heat comes out.
 
 *The order.* Three molecules of gas become two, so the entropy falls: $\Delta S^\circ = -146.5$ J/(K mol).
 

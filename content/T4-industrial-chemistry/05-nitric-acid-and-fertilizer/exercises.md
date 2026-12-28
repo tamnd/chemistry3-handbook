@@ -59,7 +59,7 @@ The nitrogen of an acid plant, with a line of account around the net and the tow
 ::: exercise exr:ost-tail-gas {level=2 kind=computation}
 Look at @fig:ost-problem-tail-gas.
 
-- *(a)* How much nitrogen leaves as $\ce{N2}$? Which two reactions of @sec:ost-net and @sec:ost-fast can have made it?
+- *(a)* How much nitrogen leaves as $\ce{N2}$? Which two reactions of @sec:ost-net can have made it?
 - *(b)* How many tonnes of pure $\ce{HNO3}$ hold the 950 kg?
 - *(c)* How many kilograms of $\ce{N2O}$ leave, and how much carbon dioxide warms as much?
 - *(d)* A catalyst in the tail gas takes away four fifths of the $\ce{N2O}$. How much carbon dioxide is this like for each tonne of acid, before and after?

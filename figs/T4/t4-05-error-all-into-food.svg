@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.11pt" height="190.39pt" viewBox="0 0 349.11 190.39">
-<!-- figure t4-05-error-all-into-food from figs/T4/t4-05-error-all-into-food.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-05-error-all-into-food", "source": "figs/T4/t4-05-error-all-into-food.py", "function": "f", "labels": [], "sha256": "758a6e33d68c3378e6b8dd459027806636789ae47df152dc4c365678150a36b6", "kind": "drawing", "alt": "On the left the wrong idea: a hundred atoms go from the bag to the plate in one arrow. On the right a count: 20 get to the plate, 14 are lost in the animal, 11 in mill, shop and kitchen, and 55 are in the soil, in water or in the air."}</metadata>
+<!-- figure t4-05-error-all-into-food from figs/T4/t4-05-error-all-into-food.py, function f; fig:ost-error-food -->
+<metadata id="m3-figure">{"name": "t4-05-error-all-into-food", "source": "figs/T4/t4-05-error-all-into-food.py", "function": "f", "labels": ["fig:ost-error-food"], "sha256": "758a6e33d68c3378e6b8dd459027806636789ae47df152dc4c365678150a36b6", "kind": "drawing", "alt": "On the left the wrong idea: a hundred atoms go from the bag to the plate in one arrow. On the right a count: 20 get to the plate, 14 are lost in the animal, 11 in mill, shop and kitchen, and 55 are in the soil, in water or in the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

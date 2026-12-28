@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
-<!-- figure t4-05-four-towns from figs/T4/t4-05-four-towns.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-05-four-towns", "source": "figs/T4/t4-05-four-towns.py", "function": "f", "labels": [], "sha256": "1cb1b154e0f452312b2c2a63e5f6ccd6c6156ccdd6e2e82798b67836e3baa817", "kind": "map", "alt": "A map of the Atlantic with America, Europe and Africa and four dots: West in 2013 with 14 or 15 dead, Texas City in 1947 with 567 to 581, Oppau in 1921 with more than 560, and Beirut in 2020 with 218 to 220."}</metadata>
+<!-- figure t4-05-four-towns from figs/T4/t4-05-four-towns.py, function f; fig:ost-four-towns -->
+<metadata id="m3-figure">{"name": "t4-05-four-towns", "source": "figs/T4/t4-05-four-towns.py", "function": "f", "labels": ["fig:ost-four-towns"], "sha256": "1cb1b154e0f452312b2c2a63e5f6ccd6c6156ccdd6e2e82798b67836e3baa817", "kind": "map", "alt": "A map of the Atlantic with America, Europe and Africa and four dots: West in 2013 with 14 or 15 dead, Texas City in 1947 with 567 to 581, Oppau in 1921 with more than 560, and Beirut in 2020 with 218 to 220."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

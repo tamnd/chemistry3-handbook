@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure t4-05-lab-hundred-atoms from figs/T4/t4-05-lab-hundred-atoms.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-05-lab-hundred-atoms", "source": "figs/T4/t4-05-lab-hundred-atoms.py", "function": "f", "labels": [], "sha256": "96d9c3200ed3ab8d1699f896c19ce00ba8e0ed1d0f5c6e7cdd8c5ae9cfa18d2b", "kind": "drawing", "alt": "A sheet with six fields: given, harvest, kitchen door, plate, animal and left the way. After the first step 45 dots lie in the harvest and 55 have left the way."}</metadata>
+<!-- figure t4-05-lab-hundred-atoms from figs/T4/t4-05-lab-hundred-atoms.py, function f; fig:ost-lab-hundred -->
+<metadata id="m3-figure">{"name": "t4-05-lab-hundred-atoms", "source": "figs/T4/t4-05-lab-hundred-atoms.py", "function": "f", "labels": ["fig:ost-lab-hundred"], "sha256": "96d9c3200ed3ab8d1699f896c19ce00ba8e0ed1d0f5c6e7cdd8c5ae9cfa18d2b", "kind": "drawing", "alt": "A sheet with six fields: given, harvest, kitchen door, plate, animal and left the way. After the first step 45 dots lie in the harvest and 55 have left the way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

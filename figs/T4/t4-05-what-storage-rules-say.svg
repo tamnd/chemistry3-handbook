@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
-<!-- figure t4-05-what-storage-rules-say from figs/T4/t4-05-what-storage-rules-say.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-05-what-storage-rules-say", "source": "figs/T4/t4-05-what-storage-rules-say.py", "function": "f", "labels": [], "sha256": "8aff09134860ee1e0012f407a74477e3e4d3b6b1f3368478c1e1e79889753dcf", "kind": "drawing", "alt": "Four panels. Apart: a building of its own with one storey. Clean: walls, floors and equipment. Cool: fresh air, and far from heat and fire. Known: the fire service knows that it is there."}</metadata>
+<!-- figure t4-05-what-storage-rules-say from figs/T4/t4-05-what-storage-rules-say.py, function f; fig:ost-rules -->
+<metadata id="m3-figure">{"name": "t4-05-what-storage-rules-say", "source": "figs/T4/t4-05-what-storage-rules-say.py", "function": "f", "labels": ["fig:ost-rules"], "sha256": "8aff09134860ee1e0012f407a74477e3e4d3b6b1f3368478c1e1e79889753dcf", "kind": "drawing", "alt": "Four panels. Apart: a building of its own with one storey. Clean: walls, floors and equipment. Cool: fresh air, and far from heat and fire. Known: the fire service knows that it is there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

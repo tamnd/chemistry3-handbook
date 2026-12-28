@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.27pt" viewBox="0 0 378.1 180.27">
-<!-- figure t4-05-problem-two-fields from figs/T4/t4-05-problem-two-fields.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-05-problem-two-fields", "source": "figs/T4/t4-05-problem-two-fields.py", "function": "f", "labels": [], "sha256": "0471bf4eda523a5e8db82ebf11dd574fffd78a8ae560a0d0df381788d772399c", "kind": "graph", "alt": "Two pairs of bars. Field A got 120 kg of nitrogen for each hectare and field B 225. Both have 90 kg in the harvest."}</metadata>
+<!-- figure t4-05-problem-two-fields from figs/T4/t4-05-problem-two-fields.py, function f; fig:ost-problem-two-fields -->
+<metadata id="m3-figure">{"name": "t4-05-problem-two-fields", "source": "figs/T4/t4-05-problem-two-fields.py", "function": "f", "labels": ["fig:ost-problem-two-fields"], "sha256": "0471bf4eda523a5e8db82ebf11dd574fffd78a8ae560a0d0df381788d772399c", "kind": "graph", "alt": "Two pairs of bars. Field A got 120 kg of nitrogen for each hectare and field B 225. Both have 90 kg in the harvest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
