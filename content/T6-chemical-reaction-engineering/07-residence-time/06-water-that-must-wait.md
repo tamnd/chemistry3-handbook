@@ -9,7 +9,7 @@ Most vessels in this volume are judged by their mean. There is one that every to
 A tank holds 200 m³, and 50 m³ run through it in an hour. The space time is four hours. That sounds like plenty. But if the inlet lies opposite the outlet and nothing stands in between, some of the water is across in a few minutes (@fig:rtd-tank-of-drinking-water). A germ in *this* water has met the chlorine for a few minutes, and it does not help that other litres stand in the corners since yesterday.
 
 ::: figure fig:rtd-tank-of-drinking-water {fig=t6-07-tank-of-drinking-water width=1}
-Two basins of one size, seen from above. In the empty one a part of the water runs straight across. In the other one six walls send all of it on a long way.
+Two basins of one size, seen from above. In the empty one a part of the water runs straight across. In the other one five walls send all of it on a long way.
 :::
 
 One would like to know the time of the fastest molecule. This cannot be measured, since there is always a faster one. So the authority for the environment in the United States chose a time that can be read off a curve: the time $t_{10}$ at which the first tenth has left [@epadisinfection2020]. Nine tenths of the water stay for longer than this. With our curve it is the place where $F(t)$ reaches 0.1 (@fig:rtd-first-tenth).
