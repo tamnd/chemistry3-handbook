@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-06-gas-to-water-arrow from figs/Q2/q2-06-gas-to-water-arrow.py, function f; fig:ens-gas-to-water-arrow -->
-<metadata id="m3-figure">{"name": "q2-06-gas-to-water-arrow", "source": "figs/Q2/q2-06-gas-to-water-arrow.py", "function": "f", "labels": ["fig:ens-gas-to-water-arrow"], "sha256": "ba86cfee1f4772a18f1e500fc9cee936fef416a3b6752a8b720315fea818c1c4", "kind": "drawing", "alt": "Three rows. Above, A and B go to AB in the gas at 1 bar. An arrow leads down to the gas at 1 mole per litre: 7.96 kilojoules per mole for each gas. From there an arrow leads down to water at 1 mole per litre: the energy of solvation of each. Below, A and B go to AB in water."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-gas-to-water-arrow", "source": "figs/Q2/q2-06-gas-to-water-arrow.py", "function": "f", "labels": ["fig:ens-gas-to-water-arrow"], "sha256": "cfc95ef3aa8b5adb6c6b50bfbc81c746398aa11f464e34343635ba2f217674b7", "kind": "drawing", "alt": "Three rows. Above, A and B go to AB in the gas at 1 bar. An arrow leads down to the gas at 1 mole per litre: 7.96 kilojoules per mole for each gas. From there an arrow leads down to water at 1 mole per litre: the energy of solvation of each. Below, A and B go to AB in water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure q2-13-lab-swap-the-folders from figs/Q2/q2-13-lab-swap-the-folders.py, function chart; fig:aga-lab-sheet -->
-<metadata id="m3-figure">{"name": "q2-13-lab-swap-the-folders", "source": "figs/Q2/q2-13-lab-swap-the-folders.py", "function": "chart", "labels": ["fig:aga-lab-sheet"], "sha256": "037d6a796bf53df77995e357540f311e18d2851fd739fa5dbe4ec822330b82b5", "kind": "drawing", "alt": "A sheet with three columns: what I had to guess, what I took, where it should stand. Two lines are filled in as examples. When do I round, at the end, versions. Which way round is the error, computed minus measured, input. Below them are empty lines, and at the bottom places for: my number, the number in the table, number of questions."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-lab-swap-the-folders", "source": "figs/Q2/q2-13-lab-swap-the-folders.py", "function": "chart", "labels": ["fig:aga-lab-sheet"], "sha256": "dc1012a8cb02100231fc6e70cdb658cc597fa39c1c048ba96b223ad9f9af26fe", "kind": "drawing", "alt": "A sheet with three columns: what I had to guess, what I took, where it should stand. Two lines are filled in as examples. When do I round, at the end, versions. Which way round is the error, computed minus measured, input. Below them are empty lines, and at the bottom places for: my number, the number in the table, number of questions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

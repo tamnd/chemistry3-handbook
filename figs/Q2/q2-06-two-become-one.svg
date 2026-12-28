@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure q2-06-two-become-one from figs/Q2/q2-06-two-become-one.py, function f; fig:ens-two-become-one -->
-<metadata id="m3-figure">{"name": "q2-06-two-become-one", "source": "figs/Q2/q2-06-two-become-one.py", "function": "f", "labels": ["fig:ens-two-become-one"], "sha256": "94a6f790947754dd1a8711fc719add12797406c748dc3a489f2bba166c7a9c03", "kind": "energy-profile", "alt": "Two levels on the left, two on the right. On the left stand A and B, and with 1 mole per litre they lie 15.9 kilojoules per mole higher than at 1 bar, two times 7.96. On the right stands AB, and it lies 7.96 higher. So the step from A and B to AB is 7.96 lower with 1 mole per litre."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-two-become-one", "source": "figs/Q2/q2-06-two-become-one.py", "function": "f", "labels": ["fig:ens-two-become-one"], "sha256": "6d15c3adf7cb935bef9de284add54f37d46fc44759d85a58405407b584aba4ad", "kind": "energy-profile", "alt": "Two levels on the left, two on the right. On the left stand A and B, and with 1 mole per litre they lie 15.9 kilojoules per mole higher than at 1 bar, two times 7.96. On the right stands AB, and it lies 7.96 higher. So the step from A and B to AB is 7.96 lower with 1 mole per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

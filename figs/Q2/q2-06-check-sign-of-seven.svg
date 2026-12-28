@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure q2-06-check-sign-of-seven from figs/Q2/q2-06-check-sign-of-seven.py, function f; fig:ens-check-sign-of-seven -->
-<metadata id="m3-figure">{"name": "q2-06-check-sign-of-seven", "source": "figs/Q2/q2-06-check-sign-of-seven.py", "function": "f", "labels": ["fig:ens-check-sign-of-seven"], "sha256": "36dbc27bc3568075079d1cea028b2095ba35d979e10a0206f42fc89ac900d92f", "kind": "drawing", "alt": "Three reactions. A: the straight butane molecule turns into the bent one. B: two water molecules become a pair. C: ethane gives ethene and hydrogen. Behind each stands an empty line for the change from 1 bar to 1 mole per litre."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-check-sign-of-seven", "source": "figs/Q2/q2-06-check-sign-of-seven.py", "function": "f", "labels": ["fig:ens-check-sign-of-seven"], "sha256": "c74e2f0520e84f7e5344b19809def9e0e4f98ba601e5f227a6acd677b86da03d", "kind": "drawing", "alt": "Three reactions. A: the straight butane molecule turns into the bent one. B: two water molecules become a pair. C: ethane gives ethene and hydrogen. Behind each stands an empty line for the change from 1 bar to 1 mole per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

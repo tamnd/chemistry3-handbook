@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-13-one-word-two-functionals from figs/Q2/q2-13-one-word-two-functionals.py, function chart; fig:aga-one-word -->
-<metadata id="m3-figure">{"name": "q2-13-one-word-two-functionals", "source": "figs/Q2/q2-13-one-word-two-functionals.py", "function": "chart", "labels": ["fig:aga-one-word"], "sha256": "e17a1ae95e87353bb428e21dc12cb1da5797f4453cefc2216153ed0418bb80ca", "kind": "graph", "alt": "The distance between the two functionals with the name B3LYP against the number of electrons. Three filled points: helium with 2 electrons at 0.0071 hartree, the ion of water with 9 at 0.0334, water with 10 at 0.0371. A dashed line with the same step for each electron goes on to an open point for alanine with 48 electrons at about 0.18 hartree, which is expected and not computed."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-one-word-two-functionals", "source": "figs/Q2/q2-13-one-word-two-functionals.py", "function": "chart", "labels": ["fig:aga-one-word"], "sha256": "ffd1c3baf4206ce855bc77f2a7803611a8bc104fd70f70bb75dc740abefc6d92", "kind": "graph", "alt": "The distance between the two functionals with the name B3LYP against the number of electrons. Three filled points: helium with 2 electrons at 0.0071 hartree, the ion of water with 9 at 0.0334, water with 10 at 0.0371. A dashed line with the same step for each electron goes on to an open point for alanine with 48 electrons at about 0.18 hartree, which is expected and not computed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

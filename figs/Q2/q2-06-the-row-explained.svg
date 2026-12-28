@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure q2-06-the-row-explained from figs/Q2/q2-06-the-row-explained.py, function f; fig:ens-the-row-explained -->
-<metadata id="m3-figure">{"name": "q2-06-the-row-explained", "source": "figs/Q2/q2-06-the-row-explained.py", "function": "f", "labels": ["fig:ens-the-row-explained"], "sha256": "c8ba2c745a88890a4f4784f890228fa4093245f39bc70d75cdfb55329b1e6ab8", "kind": "graph", "alt": "Three bars for our sum for ethane minus the table, in joules per kelvin and mole. With the twist as a spring of 289 per centimetre minus 0.75. With the mixing rule minus 0.73. With the levels in the true curve minus 0.02. Beside the bars an ethane molecule with an arrow that turns one end."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-the-row-explained", "source": "figs/Q2/q2-06-the-row-explained.py", "function": "f", "labels": ["fig:ens-the-row-explained"], "sha256": "bfdfa3c43dde6f6cc7375c2bee801f1748efa2e7aca2b0a619976358f95799e6", "kind": "graph", "alt": "Three bars for our sum for ethane minus the table, in joules per kelvin and mole. With the twist as a spring of 289 per centimetre minus 0.75. With the mixing rule minus 0.73. With the levels in the true curve minus 0.02. Beside the bars an ethane molecule with an arrow that turns one end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

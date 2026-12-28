@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure q2-13-digits-you-may-print from figs/Q2/q2-13-digits-you-may-print.py, function chart; fig:aga-digits -->
-<metadata id="m3-figure">{"name": "q2-13-digits-you-may-print", "source": "figs/Q2/q2-13-digits-you-may-print.py", "function": "chart", "labels": ["fig:aga-digits"], "sha256": "324797107de5b2003d8bd5be9bd9cb05ad0dbc786e390ca2e8f832e6c5eea89e", "kind": "drawing", "alt": "The energy minus 76.46290355576 hartree with one box for each digit. The digits before the point and the first five decimals are green: print them. The other six are red. An arrow with the words another version points at the second decimal. An arrow with the words another program points at the seventh."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-digits-you-may-print", "source": "figs/Q2/q2-13-digits-you-may-print.py", "function": "chart", "labels": ["fig:aga-digits"], "sha256": "9f98382ee121244af748593b7454050acd413e9fc8f9fe9b703fbce75b40f2e1", "kind": "drawing", "alt": "The energy minus 76.46290355576 hartree with one box for each digit. The digits before the point and the first five decimals are green: print them. The other six are red. An arrow with the words another version points at the second decimal. An arrow with the words another program points at the seventh."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

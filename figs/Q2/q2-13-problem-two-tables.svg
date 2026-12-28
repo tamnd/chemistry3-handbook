@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure q2-13-problem-two-tables from figs/Q2/q2-13-problem-two-tables.py, function chart; fig:aga-problem-tables -->
-<metadata id="m3-figure">{"name": "q2-13-problem-two-tables", "source": "figs/Q2/q2-13-problem-two-tables.py", "function": "chart", "labels": ["fig:aga-problem-tables"], "sha256": "25f79936c593c17d471547603d31c030a60c5941e566bd1377f7d47225ce754b", "kind": "drawing", "alt": "Three sheets. Raw output, energies in hartree: a minus 323.41346, b minus 323.41300, c minus 323.41140, d minus 323.41114, e minus 323.40971. Table of the paper, gaps in kJ/mol: 0.0, 1.2, 5.4, 6.1, 9.8. Table in the folder: 0.0, 1.2, 4.5, 1.5, 9.9."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-problem-two-tables", "source": "figs/Q2/q2-13-problem-two-tables.py", "function": "chart", "labels": ["fig:aga-problem-tables"], "sha256": "6c9ad5000d9e50677595d02c06e6b57cb9f973cc79dbbbf3511f72254c29511f", "kind": "drawing", "alt": "Three sheets. Raw output, energies in hartree: a minus 323.41346, b minus 323.41300, c minus 323.41140, d minus 323.41114, e minus 323.40971. Table of the paper, gaps in kJ/mol: 0.0, 1.2, 5.4, 6.1, 9.8. Table in the folder: 0.0, 1.2, 4.5, 1.5, 9.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

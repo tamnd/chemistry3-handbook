@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-06-shake-from-a-wave from figs/Q2/q2-06-shake-from-a-wave.py, function f; fig:ens-shake-from-a-wave -->
-<metadata id="m3-figure">{"name": "q2-06-shake-from-a-wave", "source": "figs/Q2/q2-06-shake-from-a-wave.py", "function": "f", "labels": ["fig:ens-shake-from-a-wave"], "sha256": "2c52176a7e9a70ea83e95daeb329a22c364279a5a4e27363e626f9688e2a4fa6", "kind": "graph", "alt": "A curve that falls from more than 30 joules per kelvin and mole at 15 per centimetre to 14.5 at 100, 8.9 at 200, 2.8 at 500 and 0.4 at 1000. The part left of 100 is shaded: soft. The part right of 1500 is shaded: stiff, nearly nothing."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-shake-from-a-wave", "source": "figs/Q2/q2-06-shake-from-a-wave.py", "function": "f", "labels": ["fig:ens-shake-from-a-wave"], "sha256": "ea3dcf966cc41b5e40c9917057f8ecdcc9e3e8a81df3c25b0620e535b57bd93c", "kind": "graph", "alt": "A curve that falls from more than 30 joules per kelvin and mole at 15 per centimetre to 14.5 at 100, 8.9 at 200, 2.8 at 500 and 0.4 at 1000. The part left of 100 is shaded: soft. The part right of 1500 is shaded: stiff, nearly nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-13-sum-of-a-file from figs/Q2/q2-13-sum-of-a-file.py, function chart; fig:aga-sum -->
-<metadata id="m3-figure">{"name": "q2-13-sum-of-a-file", "source": "figs/Q2/q2-13-sum-of-a-file.py", "function": "chart", "labels": ["fig:aga-sum"], "sha256": "aa721e4f125c2ecd8651076e9310fadb69c0a1791978b2cb28f9d0cc74d8ea3e", "kind": "drawing", "alt": "Two cards. The upper one has the line for 7.0 ps of the good file with the temperature 213, and its sum of 64 signs that begins with 31f361e5. The lower one has the same line with 231, and a sum that begins with 806187c9. The few signs that are equal at the same place are blue."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-sum-of-a-file", "source": "figs/Q2/q2-13-sum-of-a-file.py", "function": "chart", "labels": ["fig:aga-sum"], "sha256": "b0920f6065063d528919e5cd1aac55aea543721b56e7ddb29af08e8ce55bb89a", "kind": "drawing", "alt": "Two cards. The upper one has the line for 7.0 ps of the good file with the temperature 213, and its sum of 64 signs that begins with 31f361e5. The lower one has the same line with 231, and a sum that begins with 806187c9. The few signs that are equal at the same place are blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
