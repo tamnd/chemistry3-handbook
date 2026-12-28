@@ -9,13 +9,13 @@ inputs:
     start: 4
 readout:
   - key: glucose
-    label: {en: "Glucose in the cell", vi: "Glucozơ trong tế bào"}
+    label: {en: "Glucose in the cell", vi: "Glucose trong tế bào"}
     digits: 0
   - key: used
-    label: {en: "Glucose used by the cell", vi: "Glucozơ tế bào đã dùng"}
+    label: {en: "Glucose used by the cell", vi: "Glucose tế bào đã dùng"}
     digits: 0
   - key: double
-    label: {en: "Doubles in the cell", vi: "Phân tử thay thế trong tế bào"}
+    label: {en: "Doubles in the cell", vi: "Người đóng thế trong tế bào"}
     digits: 0
 say:
   none:
@@ -23,10 +23,10 @@ say:
     vi: "Chưa có gì đi vào. Tế bào còn tối."
   same:
     en: "Up to now both do the same. The door and the first enzyme see no difference."
-    vi: "Đến lúc này cả hai giống nhau. Cánh cửa và enzim đầu tiên không thấy khác biệt."
+    vi: "Đến lúc này cả hai giống nhau. Cánh cửa và enzyme đầu tiên không thấy khác biệt."
   apart:
     en: "Now glucose leaves by the next enzyme as fast as it comes. The double finds no way on and no way back."
-    vi: "Bây giờ glucozơ đi tiếp qua enzim kế sau nhanh như lúc đi vào. Phân tử thay thế không có đường tiến cũng không có đường lùi."
+    vi: "Bây giờ glucose đi tiếp qua enzyme kế sau nhanh như lúc đi vào. Người đóng thế không có đường tiến cũng không có đường lùi."
   bright:
     en: "The store grows with each step. Its size tells how much sugar the cell has taken in."
     vi: "Kho dự trữ lớn lên sau mỗi bước. Độ lớn của nó cho biết tế bào đã lấy vào bao nhiêu đường."

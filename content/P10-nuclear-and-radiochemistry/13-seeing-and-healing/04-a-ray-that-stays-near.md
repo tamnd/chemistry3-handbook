@@ -73,7 +73,7 @@ The half-life of lutetium-177 is 6.64 days. What share is left after one week an
 *Decay only.* After 7 days it is $2^{-7/6.64} = 0.48$, and after 28 days $2^{-28/6.64} = 0.054$. So 48 percent and 5 percent are left.
 
 *The body.* Read @eq:pet-two-ways-of-loss backwards. In hours, 6.64 days are 159:
-$$ \frac{1}{t_\mathrm{b}} = \frac{1}{55} - \frac{1}{159} = 0.0119\ \mathrm{h^{-1}},\qquad t_\mathrm{b} = \qty{84}{h} = 3.5\ \text{days}. $$
+$$ \frac{1}{t_\mathrm{b}} = \frac{1}{55} - \frac{1}{159} = \qty{0.0119}{}\ \mathrm{h^{-1}},\qquad t_\mathrm{b} = \qty{84}{h} = \qty{3.5}{}\ \text{days}. $$
 
 *After a week in the kidneys.* A week has 168 hours, and $2^{-168/55} = 0.12$.
 

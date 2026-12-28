@@ -9,33 +9,33 @@ inputs:
     start: 9
 readout:
   - key: c
-    label: {en: "Carbon-11 left, percent", vi: "Cacbon-11 còn lại, phần trăm"}
+    label: {en: "Carbon-11 left, percent", vi: "Carbon-11 còn lại, phần trăm"}
     digits: 1
   - key: g
-    label: {en: "Gallium-68 left, percent", vi: "Gali-68 còn lại, phần trăm"}
+    label: {en: "Gallium-68 left, percent", vi: "Gallium-68 còn lại, phần trăm"}
     digits: 1
   - key: f
-    label: {en: "Fluorine-18 left, percent", vi: "Flo-18 còn lại, phần trăm"}
+    label: {en: "Fluorine-18 left, percent", vi: "Fluorine-18 còn lại, phần trăm"}
     digits: 1
   - key: t
-    label: {en: "Technetium-99m left, percent", vi: "Tecneti-99m còn lại, phần trăm"}
+    label: {en: "Technetium-99m left, percent", vi: "Technetium-99m còn lại, phần trăm"}
     digits: 1
   - key: parts
-    label: {en: "Parts of fluorine-18 at six for one part now", vi: "Số phần flo-18 lúc sáu giờ để bây giờ còn một phần"}
+    label: {en: "Parts of fluorine-18 at six for one part now", vi: "Số phần fluorine-18 lúc sáu giờ để bây giờ còn một phần"}
     digits: 2
 say:
   start:
     en: "Six o'clock. All four portions are full."
-    vi: "Sáu giờ. Cả bốn phần đều còn nguyên."
+    vi: "Sáu giờ. Cả bốn suất đều còn nguyên."
   early:
     en: "More than half of the fluorine-18 is still there. Carbon-11 is already going fast."
-    vi: "Hơn một nửa flo-18 vẫn còn. Cacbon-11 thì đã giảm nhanh."
+    vi: "Hơn một nửa fluorine-18 vẫn còn. Carbon-11 thì đã giảm nhanh."
   morning:
     en: "Between a half and a tenth of the fluorine-18 is left. Each new hour takes the same share, about a third."
-    vi: "Flo-18 còn từ một nửa đến một phần mười. Mỗi giờ mới lại lấy đi cùng một tỉ lệ, khoảng một phần ba."
+    vi: "Fluorine-18 còn từ một nửa đến một phần mười. Mỗi giờ mới lại lấy đi cùng một tỉ lệ, khoảng một phần ba."
   late:
     en: "Less than a tenth of the fluorine-18 is left. Of technetium-99m there is still much."
-    vi: "Flo-18 còn chưa đến một phần mười. Tecneti-99m vẫn còn nhiều."
+    vi: "Fluorine-18 còn chưa đến một phần mười. Technetium-99m vẫn còn nhiều."
 checks:
   - in: {hour: 6}
     out: {c: 100.000000000000, g: 100.000000000000, f: 100.000000000000, t: 100.000000000000, parts: 1.000000000000, say: start}

@@ -26,7 +26,7 @@ Before, the pair is at rest. Its momentum is zero, and its energy is $2m_\mathrm
 *Could it be one photon?* It would have a momentum of $2m_\mathrm{e}c$, and this is not zero. So no.
 
 *Two photons* have the momentum zero if they are equal and opposite: $E_1/c = E_2/c$. So $E_1 = E_2$, and each one gets half of $2m_\mathrm{e}c^2$:
-$$ E = 9.109\times 10^{-31}\ \mathrm{kg}\times (2.998\times 10^{8}\ \mathrm{m/s})^2 = 8.19\times 10^{-14}\ \mathrm{J} = \qty{511}{keV}. $$
+$$ E = \qty{9.109e-31}{}\ \mathrm{kg}\times (\qty{2.998e8}{}\ \mathrm{m/s})^2 = \qty{8.19e-14}{}\ \mathrm{J} = \qty{511}{keV}. $$
 
 *Check, from the table of masses.* The electron has 0.00054858 of an atomic mass unit, and such a unit is worth 931.494 MeV. The product is 0.5110 MeV.
 :::
@@ -57,9 +57,9 @@ The photons have to pass the body, and not all of them do. Water lets half of th
 A line runs through 20 cm of tissue. We take the tissue as water, with $\mu = 0.096\ \mathrm{cm}^{-1}$ for this energy [@nistwaterattenuation2026]. What share of the pairs gets out on both sides, if the spot is in the middle? And if it is 5 cm below the skin?
 
 *In the middle* each photon has 10 cm to go:
-$$ \mathrm{e}^{-0.096\times 10}\times \mathrm{e}^{-0.096\times 10} = 0.383\times 0.383 = 0.147. $$
+$$ \mathrm{e}^{-\qty{0.096}{}\times 10}\times \mathrm{e}^{-\qty{0.096}{}\times 10} = \qty{0.383}{}\times \qty{0.383}{} = \qty{0.147}{}. $$
 *Near the skin* one has 5 cm and the other 15 cm:
-$$ \mathrm{e}^{-0.096\times 5}\times \mathrm{e}^{-0.096\times 15} = 0.619\times 0.237 = 0.147. $$
+$$ \mathrm{e}^{-\qty{0.096}{}\times 5}\times \mathrm{e}^{-\qty{0.096}{}\times 15} = \qty{0.619}{}\times \qty{0.237}{} = \qty{0.147}{}. $$
 
 *What it means.* It is 15 percent both times, and that is no accident. For a spot at the depth $a$ on a line of the length $L$ the two factors are $\mathrm{e}^{-\mu a}$ and $\mathrm{e}^{-\mu(L-a)}$. Their product is $\mathrm{e}^{-\mu L}$, and $a$ has gone.
 :::
@@ -74,7 +74,7 @@ If the spot is not in the middle of the line, one photon has a shorter way and a
 A spot lies 1 cm to the right of the middle. By how much is the right photon earlier?
 
 Its way is 1 cm shorter, and the way of the other photon is 1 cm longer. So the difference is 2 cm of the way of light:
-$$ \Delta t = \frac{2x}{c} = \frac{\qty{0.02}{m}}{2.998\times 10^{8}\ \mathrm{m/s}} = 6.7\times 10^{-11}\ \mathrm{s} = \qty{67}{ps}. $$ {#eq:pet-which-came-first}
+$$ \Delta t = \frac{2x}{c} = \frac{\qty{0.02}{m}}{\qty{2.998e8}{}\ \mathrm{m/s}} = \qty{6.7e-11}{}\ \mathrm{s} = \qty{67}{ps}. $$ {#eq:pet-which-came-first}
 
 *Check.* Light needs 3.3 ns for one metre, and so 33 ps for one centimetre. Twice that is 67 ps.
 :::
