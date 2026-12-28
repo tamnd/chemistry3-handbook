@@ -31,8 +31,10 @@ def against(c):
         c.segment(f(1, y), f(6.2, y), color=GREY, width=0.8, dash="dashed")
         c.text(f(6.2, y), f"$10^{{-{n}}}$", pos="right", gap=4, color=GREY)
     c.text(f(6.2, 215), STRUT + "share", pos="right", gap=4, color=GREY)
-    for x, pos in ((2, "above right"), (3, "above right"), (4, "above right"), (5, "above right")):
+    for x, pos in ((2, "above right"), (3, "above right"), (4, "above right"), (5, "")):
         dot(c, f(x, hill(x)), EDGE, 0.1)
-        c.text(f(x, hill(x)), f"{hill(x):.0f}" if x != 4 else "45", pos=pos, gap=4)
+        if pos:
+            c.text(f(x, hill(x)), f"{hill(x):.0f}" if x != 4 else "45", pos=pos, gap=4)
+    c.text(f(5.3, 39.5), "34")
     c.text(f(3.6, 0) - (0, 0.95), STRUT + "relative pressure $x$")
     c.text(f(1, 215) + (0, 0.35), STRUT + "height of the hill, $kT$", pos="right", gap=0)

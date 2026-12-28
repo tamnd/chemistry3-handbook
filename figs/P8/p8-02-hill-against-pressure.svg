@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p8-02-hill-against-pressure from figs/P8/p8-02-hill-against-pressure.py, function against; fig:crv-hill-against-pressure -->
-<metadata id="m3-figure">{"name": "p8-02-hill-against-pressure", "source": "figs/P8/p8-02-hill-against-pressure.py", "function": "against", "labels": ["fig:crv-hill-against-pressure"], "sha256": "7e75bdb74fda7e8e73fb9779eea5e48134c842567bef4f6f587c55372933a653", "kind": "graph", "alt": "Height of the hill in kT against the relative pressure from 1 to 6. The line falls from above 200 near 1.9 to 182 at 2, 72 at 3, 45 at 4 and 34 at 5. Dashed lines at 23, 46, 92 and 184 kT are marked with the shares 10 to the minus 10, minus 20, minus 40 and minus 80."}</metadata>
+<metadata id="m3-figure">{"name": "p8-02-hill-against-pressure", "source": "figs/P8/p8-02-hill-against-pressure.py", "function": "against", "labels": ["fig:crv-hill-against-pressure"], "sha256": "b4e8e3c9263a3ce9c0dd5327a0fa08596a630657689af705cb7444f35236428f", "kind": "graph", "alt": "Height of the hill in kT against the relative pressure from 1 to 6. The line falls from above 200 near 1.9 to 182 at 2, 72 at 3, 45 at 4 and 34 at 5. Dashed lines at 23, 46, 92 and 184 kT are marked with the shares 10 to the minus 10, minus 20, minus 40 and minus 80."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -265,8 +265,8 @@
 <use xlink:href="#glyph-3-10" x="211.959" y="142.369"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-11" x="260.13" y="150.926"/>
-<use xlink:href="#glyph-3-9" x="264.293" y="150.926"/>
+<use xlink:href="#glyph-3-11" x="267.154" y="154.006"/>
+<use xlink:href="#glyph-3-9" x="271.318" y="154.006"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-3" x="148.568" y="208.079"/>
