@@ -30,7 +30,7 @@ The sentences on the right are longer, and they claim less. The last one speaks 
 ## How a chapter goes {#sec:e3-how-a-chapter-goes}
 
 1. **The opening** has something that you have seen in a kitchen, and one question. After it come a few questions to see if you are ready, and a prediction. Write your prediction down. You need it later, and nobody else will see it.
-2. **The sections** ask first and then give the tool. Each one ends with questions to check yourself, and with a short look at a world in which the thing were missing.
+2. **The sections** ask first and then give the tool. Nearly every one has questions to check yourself. Some end with a short look back, and some with a look at a world in which the thing is missing.
 3. **The labs.** Eight are for a table at home, with food that nobody eats afterwards. Eighteen need paper, or a file with numbers that somebody measured. One more page is the milestone.
 4. **The wrong ideas** are sentences that many people say. The page tells you where the book settles each one.
 5. **The notes** say where the numbers come from, what we did not find, and one question that is still open. **The summary** has the formulas, and beside each one the case in which it holds.
