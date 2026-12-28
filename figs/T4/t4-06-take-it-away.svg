@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t4-06-take-it-away from figs/T4/t4-06-take-it-away.py, function way; fig:cnt-take-it-away -->
-<metadata id="m3-figure">{"name": "t4-06-take-it-away", "source": "figs/T4/t4-06-take-it-away.py", "function": "way", "labels": ["fig:cnt-take-it-away"], "sha256": "ef3fcf9fdf186e43c5dbeec198ccffe2d8e3edd88be4d6df577a4e5c763fb12e", "kind": "particles", "alt": "Two boxes with molecules. On the left, at equilibrium, many molecules of sulfur trioxide with two of sulfur dioxide and three of oxygen, and two arrows of the same length, there and back. On the right only the two molecules of sulfur dioxide and the three of oxygen are left, with one long arrow there. An arrow between the boxes says that strong acid takes the trioxide out."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-take-it-away", "source": "figs/T4/t4-06-take-it-away.py", "function": "way", "labels": ["fig:cnt-take-it-away"], "sha256": "7919325235b0cc5d48703ada55d1ce1be12568a7212280a9e248537cc8ed2cdc", "kind": "particles", "alt": "Two boxes with molecules. On the left, at equilibrium, many molecules of sulfur trioxide with two of sulfur dioxide and three of oxygen, and two arrows of the same length, there and back. On the right only the two molecules of sulfur dioxide and the three of oxygen are left, with one long arrow there. An arrow between the boxes says that strong acid takes the trioxide out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

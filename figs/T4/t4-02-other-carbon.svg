@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t4-02-other-carbon from figs/T4/t4-02-other-carbon.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-other-carbon", "source": "figs/T4/t4-02-other-carbon.py", "function": "views", "labels": [], "sha256": "3f3be0d42bc5a5f94354eb1bca1db9e3fe139b23faba9d662fcf3f30405e589b", "kind": "drawing", "alt": "Three boxes: plants, waste plastic, and carbon dioxide with hydrogen. Under each stands what it needs: land and fertilizer; collecting, sorting and heat; very much electricity without coal. All three lead to the same seven carriers."}</metadata>
+<!-- figure t4-02-other-carbon from figs/T4/t4-02-other-carbon.py, function views; fig:fed-other-carbon -->
+<metadata id="m3-figure">{"name": "t4-02-other-carbon", "source": "figs/T4/t4-02-other-carbon.py", "function": "views", "labels": ["fig:fed-other-carbon"], "sha256": "ebb51662ac8128a6c1840e88a3d48750a1d54a3cb4ef5c38144739ebd4aadb3a", "kind": "drawing", "alt": "Three boxes: plants, waste plastic, and carbon dioxide with hydrogen. Under each stands what it needs: land and fertilizer; collecting, sorting and heat; very much electricity without coal. All three lead to the same seven carriers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

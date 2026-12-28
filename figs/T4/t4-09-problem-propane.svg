@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="198.27pt" viewBox="0 0 339.92 198.27">
 <!-- figure t4-09-problem-propane from figs/T4/t4-09-problem-propane.py, function views; fig:crk-problem-propane -->
-<metadata id="m3-figure">{"name": "t4-09-problem-propane", "source": "figs/T4/t4-09-problem-propane.py", "function": "views", "labels": ["fig:crk-problem-propane"], "sha256": "aa9c81202232d375c241f6bc6ef84f6c9a0b43afc2b289aa1c9b2b228466899a", "kind": "graph", "alt": "Two parallel falling lines of the Gibbs energy between 200 and 900 degrees. Line 1 is the upper one and crosses zero at about 690 degrees. Line 2 is the lower one and crosses zero at about 360 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-problem-propane", "source": "figs/T4/t4-09-problem-propane.py", "function": "views", "labels": ["fig:crk-problem-propane"], "sha256": "778db66998fffd62072b719c1dc840ce84de3dbfb4f1467745d06e798f2595a8", "kind": "graph", "alt": "Two parallel falling lines of the Gibbs energy between 200 and 900 degrees. Line 1 is the upper one and crosses zero at about 690 degrees. Line 2 is the lower one and crosses zero at about 360 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

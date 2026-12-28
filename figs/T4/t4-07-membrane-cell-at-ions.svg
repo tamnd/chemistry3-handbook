@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t4-07-membrane-cell-at-ions from figs/T4/t4-07-membrane-cell-at-ions.py, function f; fig:brn-membrane -->
-<metadata id="m3-figure">{"name": "t4-07-membrane-cell-at-ions", "source": "figs/T4/t4-07-membrane-cell-at-ions.py", "function": "f", "labels": ["fig:brn-membrane"], "sha256": "ed70b68c437ccc04028e907d0ade1d62b813cd4107419013c2125cf78f1d9178", "kind": "particles", "alt": "A cell in two halves with a wall between. Sodium ions cross the wall from left to right. Chloride ions stay on the left, hydroxide ions stay on the right. Strong salt water enters on the left and spent salt water leaves; water enters on the right and caustic soda leaves. Chlorine rises on the left, hydrogen on the right."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-membrane-cell-at-ions", "source": "figs/T4/t4-07-membrane-cell-at-ions.py", "function": "f", "labels": ["fig:brn-membrane"], "sha256": "1812c570d58631ad9bd39be28efad9c55ec5ad56aeae2b7ad7314f9c70f52fab", "kind": "particles", "alt": "A cell in two halves with a wall between. Sodium ions cross the wall from left to right. Chloride ions stay on the left, hydroxide ions stay on the right. Strong salt water enters on the left and spent salt water leaves; water enters on the right and caustic soda leaves. Chlorine rises on the left, hydrogen on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

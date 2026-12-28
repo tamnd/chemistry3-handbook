@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t4-06-three-steps from figs/T4/t4-06-three-steps.py, function way; fig:cnt-three-steps -->
-<metadata id="m3-figure">{"name": "t4-06-three-steps", "source": "figs/T4/t4-06-three-steps.py", "function": "way", "labels": ["fig:cnt-three-steps"], "sha256": "5ab7b22afaf86af711dc7cc29ed28fa160c4819ea932a624e7639774d59a7e18", "kind": "apparatus", "alt": "A flow sheet with three boxes in a row: burn, turn on the catalyst, take up in acid. Sulfur and air go into the first box. Sulfur dioxide goes to the second and sulfur trioxide to the third. Water goes into the third box and acid comes out of it. A gas that is nearly clean leaves for good. From the three boxes come 297, 99 and 132 kilojoules of heat for one mole of sulfur."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-three-steps", "source": "figs/T4/t4-06-three-steps.py", "function": "way", "labels": ["fig:cnt-three-steps"], "sha256": "2771bd81e0d87c390ee4989678e5e005291d754699fc7308ca2204e8d2753fad", "kind": "apparatus", "alt": "A flow sheet with three boxes in a row: burn, turn on the catalyst, take up in acid. Sulfur and air go into the first box. Sulfur dioxide goes to the second and sulfur trioxide to the third. Water goes into the third box and acid comes out of it. A gas that is nearly clean leaves for good. From the three boxes come 297, 99 and 132 kilojoules of heat for one mole of sulfur."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

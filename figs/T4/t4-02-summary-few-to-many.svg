@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t4-02-summary-few-to-many from figs/T4/t4-02-summary-few-to-many.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-summary-few-to-many", "source": "figs/T4/t4-02-summary-few-to-many.py", "function": "views", "labels": [], "sha256": "64a687568602a326c27924aa511966abdd8063f203ac66a8ebf210e9d2c9eda3", "kind": "drawing", "alt": "Four columns of points that get more numerous from left to right: ten raw materials, seven carriers, the branches, and tens of thousands of substances. Thin lines join each column to the next."}</metadata>
+<!-- figure t4-02-summary-few-to-many from figs/T4/t4-02-summary-few-to-many.py, function views; fig:fed-summary-few-to-many -->
+<metadata id="m3-figure">{"name": "t4-02-summary-few-to-many", "source": "figs/T4/t4-02-summary-few-to-many.py", "function": "views", "labels": ["fig:fed-summary-few-to-many"], "sha256": "1a3fd377463fb4fddeabd0a2be1d8ea2f7bc2cb6b14895ef3499f06084344b19", "kind": "drawing", "alt": "Four columns of points that get more numerous from left to right: ten raw materials, seven carriers, the branches, and tens of thousands of substances. Thin lines join each column to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

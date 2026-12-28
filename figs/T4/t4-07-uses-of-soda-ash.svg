@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure t4-07-uses-of-soda-ash from figs/T4/t4-07-uses-of-soda-ash.py, function f; fig:brn-uses -->
-<metadata id="m3-figure">{"name": "t4-07-uses-of-soda-ash", "source": "figs/T4/t4-07-uses-of-soda-ash.py", "function": "f", "labels": ["fig:brn-uses"], "sha256": "6f135c87977cef79b2bb760f41409a49cef4a0021bc2d926d7e03db2e81c46cb", "kind": "graph", "alt": "Eight lying bars in percent: glass 45, chemicals 29, other uses 9, dealers 7, soap and detergents 5, cleaning of flue gas 3, paper 1, water 1."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-uses-of-soda-ash", "source": "figs/T4/t4-07-uses-of-soda-ash.py", "function": "f", "labels": ["fig:brn-uses"], "sha256": "6cac1f9094045b57d4f5d212a7719d5f60b38c6b46e0d7aa6755e4bcd86a07a0", "kind": "graph", "alt": "Eight lying bars in percent: glass 45, chemicals 29, other uses 9, dealers 7, soap and detergents 5, cleaning of flue gas 3, paper 1, water 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

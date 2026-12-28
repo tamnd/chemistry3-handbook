@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t4-06-one-bed from figs/T4/t4-06-one-bed.py, function way; fig:cnt-one-bed -->
-<metadata id="m3-figure">{"name": "t4-06-one-bed", "source": "figs/T4/t4-06-one-bed.py", "function": "way", "labels": ["fig:cnt-one-bed"], "sha256": "880abc44f62ace24fe049afb670246c447460bd47e5dab0a33e7ad97a003c435", "kind": "graph", "alt": "The map of conversion against temperature from 400 to 700 degrees Celsius. The curve of equilibrium falls from 99 to 38 percent. A straight line starts at 420 degrees and 0 percent, leans to the right and meets the curve at 615 degrees and 65 percent. A dotted line straight up from the start shows that the curve is at 98.7 percent at 420 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-one-bed", "source": "figs/T4/t4-06-one-bed.py", "function": "way", "labels": ["fig:cnt-one-bed"], "sha256": "8c3ab2c54de83f7df391650602eac0b0dd67a362222f4eb208ca20f133f49cf8", "kind": "graph", "alt": "The map of conversion against temperature from 400 to 700 degrees Celsius. The curve of equilibrium falls from 99 to 38 percent. A straight line starts at 420 degrees and 0 percent, leans to the right and meets the curve at 615 degrees and 65 percent. A dotted line straight up from the start shows that the curve is at 98.7 percent at 420 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

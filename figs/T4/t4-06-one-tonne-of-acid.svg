@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure t4-06-one-tonne-of-acid from figs/T4/t4-06-one-tonne-of-acid.py, function way; fig:cnt-one-tonne-of-acid -->
-<metadata id="m3-figure">{"name": "t4-06-one-tonne-of-acid", "source": "figs/T4/t4-06-one-tonne-of-acid.py", "function": "way", "labels": ["fig:cnt-one-tonne-of-acid"], "sha256": "822ad2b41f931efbae918c0e19949b7d8beda22a2151c6273e29e8a6ebf473eb", "kind": "graph", "alt": "A box with the account of one tonne of sulfuric acid. In: 0.33 tonnes of sulfur, 0.49 tonnes of oxygen from the air, 0.18 tonnes of water. Out with it: 1.3 kilograms of sulfur dioxide. Heat: 5.4 gigajoules are set free."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-one-tonne-of-acid", "source": "figs/T4/t4-06-one-tonne-of-acid.py", "function": "way", "labels": ["fig:cnt-one-tonne-of-acid"], "sha256": "af56e47d51519ea57216d5d95e34e22aebd307f7cb8a4321f3fa1638ce8abf1f", "kind": "graph", "alt": "A box with the account of one tonne of sulfuric acid. In: 0.33 tonnes of sulfur, 0.49 tonnes of oxygen from the air, 0.18 tonnes of water. Out with it: 1.3 kilograms of sulfur dioxide. Heat: 5.4 gigajoules are set free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

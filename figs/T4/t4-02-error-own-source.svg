@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-02-error-own-source from figs/T4/t4-02-error-own-source.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-error-own-source", "source": "figs/T4/t4-02-error-own-source.py", "function": "views", "labels": [], "sha256": "27c1bfdecd00f0aa997ee1c590b60ea0e461715c17a8bc2946772edb8d1467db", "kind": "drawing", "alt": "On the left, with a red cross, four things with four boxes, one for each. On the right, with a green hook, the same four things hang on one trunk of ethene that comes from oil or gas."}</metadata>
+<!-- figure t4-02-error-own-source from figs/T4/t4-02-error-own-source.py, function views; fig:fed-error-own-source -->
+<metadata id="m3-figure">{"name": "t4-02-error-own-source", "source": "figs/T4/t4-02-error-own-source.py", "function": "views", "labels": ["fig:fed-error-own-source"], "sha256": "90808ec9c78813cec8bfe2039471cadac814f1ccd18af678a3e3c4ecf5d4e91f", "kind": "drawing", "alt": "On the left, with a red cross, four things with four boxes, one for each. On the right, with a green hook, the same four things hang on one trunk of ethene that comes from oil or gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

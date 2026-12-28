@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-02-lab-one-tonne-of-things from figs/T4/t4-02-lab-one-tonne-of-things.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-lab-one-tonne-of-things", "source": "figs/T4/t4-02-lab-one-tonne-of-things.py", "function": "views", "labels": [], "sha256": "97d8a5d1adafc82849c77711712c676c68263a15d9512fecf5750c14ab12aae0", "kind": "drawing", "alt": "Six drawn label cards. A bottle with the letters PET. A bag with PE. A T-shirt with 100 percent cotton. A sponge with polyurethane. A bag of flour with wheat flour. Baking soda with E 500."}</metadata>
+<!-- figure t4-02-lab-one-tonne-of-things from figs/T4/t4-02-lab-one-tonne-of-things.py, function views; fig:fed-lab-one-tonne-of-things -->
+<metadata id="m3-figure">{"name": "t4-02-lab-one-tonne-of-things", "source": "figs/T4/t4-02-lab-one-tonne-of-things.py", "function": "views", "labels": ["fig:fed-lab-one-tonne-of-things"], "sha256": "97853b426593ab05be62fca57f1a8db86c8ce41e4cec4d4ba5dc1913bbb7ecde", "kind": "drawing", "alt": "Six drawn label cards. A bottle with the letters PET. A bag with PE. A T-shirt with 100 percent cotton. A sponge with polyurethane. A bag of flour with wheat flour. Baking soda with E 500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

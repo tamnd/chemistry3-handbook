@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
-<!-- figure t4-02-ten-raw-materials from figs/T4/t4-02-ten-raw-materials.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-ten-raw-materials", "source": "figs/T4/t4-02-ten-raw-materials.py", "function": "views", "labels": [], "sha256": "0c5eeb027d13bb9b3cb1704b5cde31341198caf3c6034ca78826035fc83e409d", "kind": "drawing", "alt": "Ten boxes in two rows. Oil: C, H. Natural gas: H, C. Coal: C, H. Wood and crops: C, H, O. Air: N, O. Water: H, O. Salt: Na, Cl. Sulfur: S. Phosphate rock: P. Ores and stones: metals, Si, Ca. Each box names an example."}</metadata>
+<!-- figure t4-02-ten-raw-materials from figs/T4/t4-02-ten-raw-materials.py, function views; fig:fed-ten-raw-materials -->
+<metadata id="m3-figure">{"name": "t4-02-ten-raw-materials", "source": "figs/T4/t4-02-ten-raw-materials.py", "function": "views", "labels": ["fig:fed-ten-raw-materials"], "sha256": "92d99e36ac08ee30cdf56ed5902ccd57ddc6df62356bd11129d29d9876c8c8cd", "kind": "drawing", "alt": "Ten boxes in two rows. Oil: C, H. Natural gas: H, C. Coal: C, H. Wood and crops: C, H, O. Air: N, O. Water: H, O. Salt: Na, Cl. Sulfur: S. Phosphate rock: P. Ores and stones: metals, Si, Ca. Each box names an example."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

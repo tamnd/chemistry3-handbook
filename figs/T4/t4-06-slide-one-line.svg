@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t4-06-slide-one-line from figs/T4/t4-06-slide-one-line.py, function way; fig:cnt-slide-one-line -->
-<metadata id="m3-figure">{"name": "t4-06-slide-one-line", "source": "figs/T4/t4-06-slide-one-line.py", "function": "way", "labels": ["fig:cnt-slide-one-line"], "sha256": "d10d8082bb9727ca055dda8bc8320113e3f247770b67271be960336898bb24fb", "kind": "graph", "alt": "A graph of temperature against heat in megawatts with two lines. The hot line rises from 70 to 100 degrees Celsius over 4.4 megawatts, jumps to 200 degrees and climbs to 924 degrees at 12.4 megawatts. The cold line starts at 30 degrees, rises to 250 degrees and then runs level while water boils. The two lines come nearest where the acid ends. Left of the start of the cold line the heat goes to cooling water."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-slide-one-line", "source": "figs/T4/t4-06-slide-one-line.py", "function": "way", "labels": ["fig:cnt-slide-one-line"], "sha256": "26f30f68242a136dc6bd15b04d129550f394dbf2b4ea83e9b4e7bccc4bea3e6d", "kind": "graph", "alt": "A graph of temperature against heat in megawatts with two lines. The hot line rises from 70 to 100 degrees Celsius over 4.4 megawatts, jumps to 200 degrees and climbs to 924 degrees at 12.4 megawatts. The cold line starts at 30 degrees, rises to 250 degrees and then runs level while water boils. The two lines come nearest where the acid ends. Left of the start of the cold line the heat goes to cooling water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

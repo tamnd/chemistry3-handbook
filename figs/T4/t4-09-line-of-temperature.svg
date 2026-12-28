@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure t4-09-line-of-temperature from figs/T4/t4-09-line-of-temperature.py, function views; fig:crk-line-of-temperature -->
-<metadata id="m3-figure">{"name": "t4-09-line-of-temperature", "source": "figs/T4/t4-09-line-of-temperature.py", "function": "views", "labels": ["fig:crk-line-of-temperature"], "sha256": "528032a32491e2123aa215f1744cb0e519a0ebfb9c7fb4f8d8bd9d8bf8a1954d", "kind": "graph", "alt": "The temperature of the gas against the time. It enters the furnace at 600 degrees, climbs to 850 degrees in a quarter of a second, and falls in some hundredths of a second below 400 degrees in the cooler."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-line-of-temperature", "source": "figs/T4/t4-09-line-of-temperature.py", "function": "views", "labels": ["fig:crk-line-of-temperature"], "sha256": "29ba44de7d7bd93da6199b55d8d4bbce45215d53555301fc5b1ae63b7958205c", "kind": "graph", "alt": "The temperature of the gas against the time. It enters the furnace at 600 degrees, climbs to 850 degrees in a quarter of a second, and falls in some hundredths of a second below 400 degrees in the cooler."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

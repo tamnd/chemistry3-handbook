@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t4-09-thin-gas-breaks-better from figs/T4/t4-09-thin-gas-breaks-better.py, function views; fig:crk-thin-gas-breaks-better -->
-<metadata id="m3-figure">{"name": "t4-09-thin-gas-breaks-better", "source": "figs/T4/t4-09-thin-gas-breaks-better.py", "function": "views", "labels": ["fig:crk-thin-gas-breaks-better"], "sha256": "3a187dedcb94d9f83df0f5f35dbdb248e6f4e36e6bce18347f0e91cb862ae7c2", "kind": "drawing", "alt": "Three boxes. In the small box 7 of 12 ethane molecules have become ethene and hydrogen. In a box four times as large 10 of 12 have. In the same large box with many steam molecules between them it is 10 of 12 again."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-thin-gas-breaks-better", "source": "figs/T4/t4-09-thin-gas-breaks-better.py", "function": "views", "labels": ["fig:crk-thin-gas-breaks-better"], "sha256": "64a3196b7094839c43dbba651be7b329c1a36c39a4a8d076d85e2a05656d2a76", "kind": "drawing", "alt": "Three boxes. In the small box 7 of 12 ethane molecules have become ethene and hydrogen. In a box four times as large 10 of 12 have. In the same large box with many steam molecules between them it is 10 of 12 again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

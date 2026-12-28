@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure t4-06-lead-platinum-vanadium from figs/T4/t4-06-lead-platinum-vanadium.py, function way; fig:cnt-lead-platinum-vanadium -->
-<metadata id="m3-figure">{"name": "t4-06-lead-platinum-vanadium", "source": "figs/T4/t4-06-lead-platinum-vanadium.py", "function": "way", "labels": ["fig:cnt-lead-platinum-vanadium"], "sha256": "abf6b56f7274f822c48f60ee8117355f334f246cc8f261514bf421b7534707c2", "kind": "story", "alt": "A line of time from 1740 to 1940 with three points. 1746, rooms of lead: cheap, but the acid is thin. 1831, platinum: strong acid, but the metal is dear and is poisoned. 1901 and the 1920s, vanadium oxide: cheap and hard to poison, but it needs 420 degrees Celsius. What was better stands below the line and what was worse above it."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-lead-platinum-vanadium", "source": "figs/T4/t4-06-lead-platinum-vanadium.py", "function": "way", "labels": ["fig:cnt-lead-platinum-vanadium"], "sha256": "1effe2a91f167e2ab43ea669fd64ad1e91ee676c10bb12d0b6fc93d63635addc", "kind": "story", "alt": "A line of time from 1740 to 1940 with three points. 1746, rooms of lead: cheap, but the acid is thin. 1831, platinum: strong acid, but the metal is dear and is poisoned. 1901 and the 1920s, vanadium oxide: cheap and hard to poison, but it needs 420 degrees Celsius. What was better stands below the line and what was worse above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

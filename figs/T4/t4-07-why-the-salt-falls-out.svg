@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.86pt" height="190.87pt" viewBox="0 0 368.86 190.87">
 <!-- figure t4-07-why-the-salt-falls-out from figs/T4/t4-07-why-the-salt-falls-out.py, function f; fig:brn-solubility -->
-<metadata id="m3-figure">{"name": "t4-07-why-the-salt-falls-out", "source": "figs/T4/t4-07-why-the-salt-falls-out.py", "function": "f", "labels": ["fig:brn-solubility"], "sha256": "716cf0baf71d96ee2ea744e1edec5dead0bf10888317a353ec0ab3db6b52398c", "kind": "graph", "alt": "Temperature from 0 to 60 degrees Celsius to the right, grams that dissolve in 100 g of water from 0 to 60 upwards. Ammonium chloride from 29 to 55, ammonium hydrogencarbonate from 12 to 59, sodium chloride nearly level at 36, sodium hydrogencarbonate at the bottom from 7 to 16. Filled dots are measured."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-why-the-salt-falls-out", "source": "figs/T4/t4-07-why-the-salt-falls-out.py", "function": "f", "labels": ["fig:brn-solubility"], "sha256": "b40de032d8759e99fc6c3644e04f0203878a42cc0b2c5fae0970b56bef71afa1", "kind": "graph", "alt": "Temperature from 0 to 60 degrees Celsius to the right, grams that dissolve in 100 g of water from 0 to 60 upwards. Ammonium chloride from 29 to 55, ammonium hydrogencarbonate from 12 to 59, sodium chloride nearly level at 36, sodium hydrogencarbonate at the bottom from 7 to 16. Filled dots are measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

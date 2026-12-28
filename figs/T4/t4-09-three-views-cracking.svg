@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure t4-09-three-views-cracking from figs/T4/t4-09-three-views-cracking.py, function views; fig:crk-three-views-cracking -->
-<metadata id="m3-figure">{"name": "t4-09-three-views-cracking", "source": "figs/T4/t4-09-three-views-cracking.py", "function": "views", "labels": ["fig:crk-three-views-cracking"], "sha256": "869dfb073dbaefb46eb674d284e0a9c4a46ea2c26051f8c7a7a40e288a3741bc", "kind": "drawing", "alt": "Three panels. What you see: a glowing tube in a fire. What the molecules do: one ethane becomes one ethene and one hydrogen, in a gas with steam. What we write: the equation from ethane to ethene and hydrogen, with 136.9 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-three-views-cracking", "source": "figs/T4/t4-09-three-views-cracking.py", "function": "views", "labels": ["fig:crk-three-views-cracking"], "sha256": "5ded494e740cab022a6a263242851c00a472029796f3ae5488f923e480787f25", "kind": "drawing", "alt": "Three panels. What you see: a glowing tube in a fire. What the molecules do: one ethane becomes one ethene and one hydrogen, in a gas with steam. What we write: the equation from ethane to ethene and hydrogen, with 136.9 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

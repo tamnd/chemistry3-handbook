@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure t4-09-how-far-ethane-goes from figs/T4/t4-09-how-far-ethane-goes.py, function views; fig:crk-how-far-ethane-goes -->
-<metadata id="m3-figure">{"name": "t4-09-how-far-ethane-goes", "source": "figs/T4/t4-09-how-far-ethane-goes.py", "function": "views", "labels": ["fig:crk-how-far-ethane-goes"], "sha256": "7a473d70ae63b1ce7f6d464fd6cc18b57a90847bbb185ad6c78637134110be86", "kind": "graph", "alt": "Two rising curves of the share of ethane that can become ethene at 2 bar, from 500 to 1000 degrees. Without steam the curve starts near 3 percent and is at 80 percent at 850 degrees. With one steam for each ethane it is a little higher, 85 percent at 850 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-how-far-ethane-goes", "source": "figs/T4/t4-09-how-far-ethane-goes.py", "function": "views", "labels": ["fig:crk-how-far-ethane-goes"], "sha256": "b03714f2991e292cc96500a4696fe0565c9eb044f2c667a8323b7f508c0b1a17", "kind": "graph", "alt": "Two rising curves of the share of ethane that can become ethene at 2 bar, from 500 to 1000 degrees. Without steam the curve starts near 3 percent and is at 80 percent at 850 degrees. With one steam for each ethane it is a little higher, 85 percent at 850 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

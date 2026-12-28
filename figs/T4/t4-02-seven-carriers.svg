@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.46pt" height="189.48pt" viewBox="0 0 346.46 189.48">
-<!-- figure t4-02-seven-carriers from figs/T4/t4-02-seven-carriers.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-seven-carriers", "source": "figs/T4/t4-02-seven-carriers.py", "function": "views", "labels": [], "sha256": "0ba741b7b04167be79ae1d2012c5e7d0616179d6f8fc6c47aa00b87da80209ef", "kind": "graph", "alt": "Seven bars in million tonnes for 2020: ammonia 185, ethene 162, propene 113, methanol 102, xylenes 46, benzene 42, toluene 27. Beside each bar stand two uses, for example food tubs and ropes for propene."}</metadata>
+<!-- figure t4-02-seven-carriers from figs/T4/t4-02-seven-carriers.py, function views; fig:fed-seven-carriers -->
+<metadata id="m3-figure">{"name": "t4-02-seven-carriers", "source": "figs/T4/t4-02-seven-carriers.py", "function": "views", "labels": ["fig:fed-seven-carriers"], "sha256": "99f88d44e13605a72c192f3149ab362e73599bb4bdea7ad5f7cbc6f2f3ede9c2", "kind": "graph", "alt": "Seven bars in million tonnes for 2020: ammonia 185, ethene 162, propene 113, methanol 102, xylenes 46, benzene 42, toluene 27. Beside each bar stand two uses, for example food tubs and ropes for propene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

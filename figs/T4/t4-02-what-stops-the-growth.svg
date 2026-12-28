@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t4-02-what-stops-the-growth from figs/T4/t4-02-what-stops-the-growth.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-what-stops-the-growth", "source": "figs/T4/t4-02-what-stops-the-growth.py", "function": "views", "labels": [], "sha256": "eabf2ea18f7d5f8159c527f89df9273a35c57ee9dd5395e2bc4d9169cc0a5ab9", "kind": "drawing", "alt": "Four panels. The road: a wide vessel on a truck is too high for a bridge. The crane: a hook with a load. The buyer: one large pile and few trucks. The risk: one plant stops, and everything stops."}</metadata>
+<!-- figure t4-02-what-stops-the-growth from figs/T4/t4-02-what-stops-the-growth.py, function views; fig:fed-what-stops -->
+<metadata id="m3-figure">{"name": "t4-02-what-stops-the-growth", "source": "figs/T4/t4-02-what-stops-the-growth.py", "function": "views", "labels": ["fig:fed-what-stops"], "sha256": "6fd81b9cecfeb8228af6ca796fde942be36af565f9533b53224944679e4c5c20", "kind": "drawing", "alt": "Four panels. The road: a wide vessel on a truck is too high for a bridge. The crane: a hook with a load. The buyer: one large pile and few trucks. The risk: one plant stops, and everything stops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

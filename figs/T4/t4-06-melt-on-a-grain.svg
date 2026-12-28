@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure t4-06-melt-on-a-grain from figs/T4/t4-06-melt-on-a-grain.py, function way; fig:cnt-melt-on-a-grain -->
-<metadata id="m3-figure">{"name": "t4-06-melt-on-a-grain", "source": "figs/T4/t4-06-melt-on-a-grain.py", "function": "way", "labels": ["fig:cnt-melt-on-a-grain"], "sha256": "142d4903ff5283d0161fc950dbab4b9e34f1470b0fc3e1e6bfe364e3178c3a0b", "kind": "particles", "alt": "Three pictures from large to small, joined by lines that open. First a layer of grains. Then one grain, cut open, with crooked pores. Then the wall of a pore with a thin film of melt on it. Sulfur dioxide and oxygen go into the film, where vanadium is drawn as V, and sulfur trioxide leaves."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-melt-on-a-grain", "source": "figs/T4/t4-06-melt-on-a-grain.py", "function": "way", "labels": ["fig:cnt-melt-on-a-grain"], "sha256": "6929fcc42201d0dccb5ce72521713761e8aec8ab564e4475360ddbba5dcd059c", "kind": "particles", "alt": "Three pictures from large to small, joined by lines that open. First a layer of grains. Then one grain, cut open, with crooked pores. Then the wall of a pore with a thin film of melt on it. Sulfur dioxide and oxygen go into the film, where vanadium is drawn as V, and sulfur trioxide leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

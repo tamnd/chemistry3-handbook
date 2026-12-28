@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t4-09-soot-in-a-tube from figs/T4/t4-09-soot-in-a-tube.py, function views; fig:crk-soot-in-a-tube -->
-<metadata id="m3-figure">{"name": "t4-09-soot-in-a-tube", "source": "figs/T4/t4-09-soot-in-a-tube.py", "function": "views", "labels": ["fig:crk-soot-in-a-tube"], "sha256": "e7b2e3429a534f0785f7ef56a64f0ef741cc28afa3c29eb96cabd4ec2a4007dc", "kind": "drawing", "alt": "Two rings, a tube cut across. On the first day the gas fills the whole inside, and heat comes in through the steel. After some weeks a black layer lies inside the steel, the room for the gas is smaller, and less heat gets through."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-soot-in-a-tube", "source": "figs/T4/t4-09-soot-in-a-tube.py", "function": "views", "labels": ["fig:crk-soot-in-a-tube"], "sha256": "d50f6775ca9d05bb7d1709cc2f81d7fffb728f412786217c9f549902673c7e0c", "kind": "drawing", "alt": "Two rings, a tube cut across. On the first day the gas fills the whole inside, and heat comes in through the steel. After some weeks a black layer lies inside the steel, the room for the gas is smaller, and less heat gets through."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

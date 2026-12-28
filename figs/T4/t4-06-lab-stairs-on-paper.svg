@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t4-06-lab-stairs-on-paper from figs/T4/t4-06-lab-stairs-on-paper.py, function way; fig:cnt-lab-stairs-on-paper -->
-<metadata id="m3-figure">{"name": "t4-06-lab-stairs-on-paper", "source": "figs/T4/t4-06-lab-stairs-on-paper.py", "function": "way", "labels": ["fig:cnt-lab-stairs-on-paper"], "sha256": "ca585a7b33cfb2fda7520d702bdf1e8fb23d9bdc0c9fe4dd45c3aa74f766b0da", "kind": "graph", "alt": "The empty map of the lab from 400 to 620 degrees Celsius with the curve of equilibrium, and the first bed drawn from 420 degrees at 0 percent to 615 degrees at 65 percent. Beside it lies a strip of paper whose edge has the slope of the bed: 30 kelvin to the right for 10 percent up."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-lab-stairs-on-paper", "source": "figs/T4/t4-06-lab-stairs-on-paper.py", "function": "way", "labels": ["fig:cnt-lab-stairs-on-paper"], "sha256": "14e54354b6f40c1312f50f305bd41a3bd295a252c751831bc55a01d345cb5a7d", "kind": "graph", "alt": "The empty map of the lab from 400 to 620 degrees Celsius with the curve of equilibrium, and the first bed drawn from 420 degrees at 0 percent to 615 degrees at 65 percent. Beside it lies a strip of paper whose edge has the slope of the bed: 30 kelvin to the right for 10 percent up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

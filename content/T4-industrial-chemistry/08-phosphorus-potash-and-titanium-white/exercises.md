@@ -53,7 +53,7 @@ The chloride way with a loss of 3 percent. The share is invented.
 :::
 
 ::: exercise exr:ore-crystal-to-formula {level=2 kind=derivation views=true}
-**From the crystal to the formula.** @fig:ore-from-above shows one box of apatite from above. The numbers beside the ions say at which height they sit, as a part of the height of the box. An ion on an edge belongs to four boxes, and one on the floor or the ceiling belongs to two. Count the calcium ions, the phosphate groups and the fluoride ions of one box. Write the formula. Test it with the charges. Then compute the density from the box: its floor is a rhombus with sides of 0.939 nm and an angle of 60°, and it is 0.689 nm high.
+**From the crystal to the formula.** @fig:ore-from-above shows one box of apatite from above. The numbers at the ions say at which height they sit, as a part of the height of the box. An ion on an edge belongs to four boxes, and one on the floor or the ceiling belongs to two. Count the calcium ions, the phosphate groups and the fluoride ions of one box. Write the formula. Test it with the charges. Then compute the density from the box: its floor is a rhombus with sides of 0.939 nm and an angle of 60°, and it is 0.689 nm high.
 :::
 
 ::: figure fig:ore-from-above {fig=t4-08-problem-box-from-above width=1}

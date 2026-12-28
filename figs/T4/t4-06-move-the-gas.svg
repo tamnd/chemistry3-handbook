@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t4-06-move-the-gas from figs/T4/t4-06-move-the-gas.py, function way; fig:cnt-move-the-gas -->
-<metadata id="m3-figure">{"name": "t4-06-move-the-gas", "source": "figs/T4/t4-06-move-the-gas.py", "function": "way", "labels": ["fig:cnt-move-the-gas"], "sha256": "43224d1b5b4ec1e8c2983349a3bec9929edb35a099131005c85115a81c1542ff", "kind": "graph", "alt": "A graph of the conversion at equilibrium in percent against the temperature from 400 to 700 degrees Celsius for three gases at 1 bar. With 5 percent of sulfur dioxide and 16 percent of oxygen the curve is highest and stands at 76 percent at 600 degrees. With 10 and 11 percent it stands at 70, and with 12 and 9 percent at 66 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-move-the-gas", "source": "figs/T4/t4-06-move-the-gas.py", "function": "way", "labels": ["fig:cnt-move-the-gas"], "sha256": "acf465cf6846ea9966a41e4d76d8742389980d109dae2f292c56e6274b9c2b28", "kind": "graph", "alt": "A graph of the conversion at equilibrium in percent against the temperature from 400 to 700 degrees Celsius for three gases at 1 bar. With 5 percent of sulfur dioxide and 16 percent of oxygen the curve is highest and stands at 76 percent at 600 degrees. With 10 and 11 percent it stands at 70, and with 12 and 9 percent at 66 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

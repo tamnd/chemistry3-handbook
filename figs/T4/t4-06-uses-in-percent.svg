@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure t4-06-uses-in-percent from figs/T4/t4-06-uses-in-percent.py, function way; fig:cnt-uses-in-percent -->
-<metadata id="m3-figure">{"name": "t4-06-uses-in-percent", "source": "figs/T4/t4-06-uses-in-percent.py", "function": "way", "labels": ["fig:cnt-uses-in-percent"], "sha256": "7227f9410d99de9f8e920677fa4d137e0b5602785d0850e653751e1348c2dadd", "kind": "graph", "alt": "A bar graph of the uses of sulfur in the United States in 2000 in percent: phosphate fertilizers 58, refineries 16, other uses on fields 11, metals out of their ores 6, all the rest 10."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-uses-in-percent", "source": "figs/T4/t4-06-uses-in-percent.py", "function": "way", "labels": ["fig:cnt-uses-in-percent"], "sha256": "76b7104dd8137d3085919f37675e51668e601c6335ad427202a8cb963330b187", "kind": "graph", "alt": "A bar graph of the uses of sulfur in the United States in 2000 in percent: phosphate fertilizers 58, refineries 16, other uses on fields 11, metals out of their ores 6, all the rest 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

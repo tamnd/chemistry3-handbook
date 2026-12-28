@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure t4-07-two-prices from figs/T4/t4-07-two-prices.py, function f; fig:brn-prices -->
-<metadata id="m3-figure">{"name": "t4-07-two-prices", "source": "figs/T4/t4-07-two-prices.py", "function": "f", "labels": ["fig:brn-prices"], "sha256": "d31afd8dbd461f8fea92773cb3f6e930bb31b0f21de2acbde5ce400e190224ed", "kind": "graph", "alt": "Price of chlorine to the right from minus 100 to 600 euros, price of caustic soda upwards from 0 to 700 euros. A falling straight line: all pairs that bring 600 euros. Point A at 300 and 266 euros, point B at 100 and 443 euros. Below the line the works loses money. To the left of zero the works pays somebody to take the chlorine."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-two-prices", "source": "figs/T4/t4-07-two-prices.py", "function": "f", "labels": ["fig:brn-prices"], "sha256": "9d31045f1e5e3c0322ff4bc91c9f9694d1a7f7e9d44a36801dd5c825cda942f2", "kind": "graph", "alt": "Price of chlorine to the right from minus 100 to 600 euros, price of caustic soda upwards from 0 to 700 euros. A falling straight line: all pairs that bring 600 euros. Point A at 300 and 266 euros, point B at 100 and 443 euros. Below the line the works loses money. To the left of zero the works pays somebody to take the chlorine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

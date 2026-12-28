@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t4-06-build-the-stairs from figs/T4/t4-06-build-the-stairs.py, function way; fig:cnt-build-the-stairs -->
-<metadata id="m3-figure">{"name": "t4-06-build-the-stairs", "source": "figs/T4/t4-06-build-the-stairs.py", "function": "way", "labels": ["fig:cnt-build-the-stairs"], "sha256": "b7d7fbfe0f80d07c828765b72b25f5a5d7544ed1419c995108682a9d120e8508", "kind": "graph", "alt": "The map of conversion against temperature with a staircase whose coolers end at 480 degrees Celsius. Bed 1 starts at 420 degrees and ends at 615 degrees and 65.1 percent. The next beds end at 85.6 percent, at 92.7 percent and at 94.6 percent, each step shorter than the one before."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-build-the-stairs", "source": "figs/T4/t4-06-build-the-stairs.py", "function": "way", "labels": ["fig:cnt-build-the-stairs"], "sha256": "b0377fde3e2290d12872c0bd87d6fb7a99894af6b210c8166e9a96b15769925b", "kind": "graph", "alt": "The map of conversion against temperature with a staircase whose coolers end at 480 degrees Celsius. Bed 1 starts at 420 degrees and ends at 615 degrees and 65.1 percent. The next beds end at 85.6 percent, at 92.7 percent and at 94.6 percent, each step shorter than the one before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

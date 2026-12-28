@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t4-07-tower-of-solvay from figs/T4/t4-07-tower-of-solvay.py, function f; fig:brn-tower -->
-<metadata id="m3-figure">{"name": "t4-07-tower-of-solvay", "source": "figs/T4/t4-07-tower-of-solvay.py", "function": "f", "labels": ["fig:brn-tower"], "sha256": "ca84a9a7c187085690cd304f55d983fe4b930943ee6fbebb9b1bb2d8c67b66df", "kind": "apparatus", "alt": "A tall closed tower with five plates. Salt water with ammonia enters at the top and runs down from plate to plate. Carbon dioxide enters at the bottom and bubbles up. At the bottom water with white powder leaves. A curve beside it shows: fresh liquid at the top, spent liquid at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-tower-of-solvay", "source": "figs/T4/t4-07-tower-of-solvay.py", "function": "f", "labels": ["fig:brn-tower"], "sha256": "20416574de2eb018fec7a29cd08873e98609177f51d28aad574f2085d45451e7", "kind": "apparatus", "alt": "A tall closed tower with five plates. Salt water with ammonia enters at the top and runs down from plate to plate. Carbon dioxide enters at the bottom and bubbles up. At the bottom water with white powder leaves. A curve beside it shows: fresh liquid at the top, spent liquid at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

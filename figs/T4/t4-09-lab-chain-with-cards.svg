@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t4-09-lab-chain-with-cards from figs/T4/t4-09-lab-chain-with-cards.py, function views; fig:crk-lab-chain-with-cards -->
-<metadata id="m3-figure">{"name": "t4-09-lab-chain-with-cards", "source": "figs/T4/t4-09-lab-chain-with-cards.py", "function": "views", "labels": ["fig:crk-lab-chain-with-cards"], "sha256": "34a23f7b392f51665c38b8e1b92d19f540f055e5a51f6e605cb5c11fc2ccdc19", "kind": "drawing", "alt": "Sixteen cards in three rows: ten ethane, two methyl radicals, two ethyl radicals and two hydrogen atoms. The cards of the radicals have a dot."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-lab-chain-with-cards", "source": "figs/T4/t4-09-lab-chain-with-cards.py", "function": "views", "labels": ["fig:crk-lab-chain-with-cards"], "sha256": "2169932cb8facd8fecd52fb22ffb8d79cdcb4c70c3e7822698f87a7039918389", "kind": "drawing", "alt": "Sixteen cards in three rows: ten ethane, two methyl radicals, two ethyl radicals and two hydrogen atoms. The cards of the radicals have a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure t4-09-error-most-stable from figs/T4/t4-09-error-most-stable.py, function views; fig:crk-error-most-stable -->
-<metadata id="m3-figure">{"name": "t4-09-error-most-stable", "source": "figs/T4/t4-09-error-most-stable.py", "function": "views", "labels": ["fig:crk-error-most-stable"], "sha256": "ec42c18244fdbac60d22a03283952a81f074f15ab5fa1acf6b5e0a5d10f8d7a8", "kind": "graph", "alt": "A curve with three valleys at 850 degrees. Ethane at 0 and ethene with hydrogen at about 1 kilojoule per mole lie at nearly the same height. Soot with hydrogen lies about 110 lower. A hill stands before each step, and the hill before the soot is crossed slowly."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-error-most-stable", "source": "figs/T4/t4-09-error-most-stable.py", "function": "views", "labels": ["fig:crk-error-most-stable"], "sha256": "aaa34e0ca78558cd54a9cc99f1af82ea899386adc3128be92f481a6710448f6d", "kind": "graph", "alt": "A curve with three valleys at 850 degrees. Ethane at 0 and ethene with hydrogen at about 1 kilojoule per mole lie at nearly the same height. Soot with hydrogen lies about 110 lower. A hill stands before each step, and the hill before the soot is crossed slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
