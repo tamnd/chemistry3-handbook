@@ -46,11 +46,11 @@ How do we know that @fig:tar-same-atoms-other-shape is complete? We count in an 
 
 Perkin repeated the reaction with a simpler substance, aniline. Now the mud was black, and there was something purple in it. We do not tell how it was done, because the substances are poisonous and the way teaches nothing about our question. Our question is why a wrong result was worth something.
 
-First, *the colour stayed*. The violets of the old dyers faded in the light within days. This one did not (@sec:dye-violet-thread).
+First, *the colour stayed*. The violet from lichens, which dyers had used before, ran away in the light. This one did not (@sec:dye-violet-thread).
 
 Second, *it was strong*. A gram of a good dye colours a large piece of silk. So the price of a gram may be high, and a small works can live from it.
 
-Third, *somebody wanted it*. Perkin sent a piece of silk to a dyer in Scotland before he did anything else, and the dyer answered.
+Third, *somebody wanted it*. Perkin sent pieces of silk to a dyer in Scotland, and the dyer wrote back that this could be a valuable thing. He asked his buyer before he built his works.
 
 There is a fourth reason that nobody knew then. The colour is not one substance. In the best known part of it each molecule has 26 carbon atoms and four nitrogen atoms. Two pieces of it come from aniline and two from toluidine, which is an aniline with one more $\ce{CH3}$ [@wikipediamauveine2026]. Count the carbon: $6 + 6 + 7 + 7 = 26$. But Perkin had put in no toluidine. He had bad aniline.
 
