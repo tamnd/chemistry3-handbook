@@ -6,7 +6,7 @@ We have a claim: element 114 is a lead that behaves like a noble gas. We have at
 
 ## Warm at the start, cold at the end {#sec:edg-channel}
 
-You let the atom choose its own place. The channel is flat, a few centimetres wide, and coated with gold. Its first half has the temperature of a room. In the second half it gets colder and colder, down to far below −100 °C. A slow stream of gas pushes everything from the warm end to the cold one.
+You let the atom choose its own place. The channel is a flat slit, about 1 cm wide and less than 1 mm deep, and it is coated with gold. Each half is about 32 cm long [@yakushev2026]. The first half has the temperature of a room. In the second half it gets colder and colder, down to far below −100 °C. A slow stream of gas pushes everything from the warm end to the cold one.
 
 An atom that holds on to gold strongly stops at once, at the entrance. One that holds on weakly touches the gold and leaves it, again and again, and travels on with the gas. But the further it comes, the colder the wall. On a cold wall even a weak hold is enough. So each kind of atom has its own place to stop, and the place says how strong the hold is.
 
@@ -75,11 +75,13 @@ For the warm half the temperature does not change, and the distance does the tal
 
 *What we assume.* The gas needs 0.4 s for the 32 counters. That is 80 counters in a second. The mean life of the five atoms is about 2 s. (Three had a half-life of 0.64 s, two had 2.4 s, and the mean life is 1.44 times the half-life.)
 
-*Work.* The atoms came 8 counters far in 2 s, so 4 in a second. The gas is 20 times as fast. The brake is 20, and $\tau_\mathrm{w} = 19\,\tau_\mathrm{g} = 19 \times 1.4 \times 10^{-5} = 2.6 \times 10^{-4}$ s. Then
+*Work.* The atoms came 8 counters far in 2 s, so 4 in a second. The gas is 20 times as fast. The brake is 20, and $\tau_\mathrm{w} = 19\,\tau_\mathrm{g} = 19 \times 1.4 \times 10^{-5} = 2.7 \times 10^{-4}$ s. Then
 
-$$ -\Delta_\mathrm{ads}H = RT \ln\frac{\tau_\mathrm{w}}{\tau_0} = 2.446 \times \ln\frac{2.6 \times 10^{-4}}{10^{-13}} = 2.446 \times 21.7 = 53\ \mathrm{kJ/mol}. $$
+$$ -\Delta_\mathrm{ads}H = RT \ln\frac{\tau_\mathrm{w}}{\tau_0} = 2.446 \times \ln\frac{2.7 \times 10^{-4}}{10^{-13}} = 2.446 \times 21.7 = 53\ \mathrm{kJ/mol}. $$
 
 *How sure is it?* If our time for the gas is wrong by a factor of 3, the hold moves by $2.446 \times \ln 3 = 2.7$ kJ/mol. This is the kindness of a logarithm. A rough time gives a fair energy.
+
+*And with the real sizes?* A channel of this kind is 32 cm long, 1 cm wide and 0.6 mm deep [@yakushev2026], and 33 cm³ of gas went through in a second [@yakushev2022]. So the real gas needs only about 0.06 s, seven times less than ours. With this time and this gap the same steps give 57 kJ/mol. We keep 0.4 s and 53 for our model, because they are easy to follow by hand.
 
 *Compare.* The first two atoms were reported in 2014, with a hold of more than 48 kJ/mol [@yakushev2014]. Our hand-made number fits.
 :::

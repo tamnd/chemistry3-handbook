@@ -23,7 +23,9 @@ The second news is odd. If all atoms of flerovium are alike and all gold is alik
 
 *And with a weak hold?* The authors computed the whole channel by computer. A hold of 30 kJ/mol puts atoms where the three cold ones were. But then only about 2 of 100 decay in the warm half [@yakushev2022]. For five of eight this gives $56 \times 0.02^5$, about two cases in ten million. (In @fig:edg-where-they-stop we chose a slower gas, and 11 of 100 decay in the warm half. Then it is $56 \times 0.11^5$, one case in 1100.)
 
-*Answer.* No. With this model neither one works, and nothing between them does.
+*And a hold between them?* In our model a hold of 50 kJ/mol lets about half of the atoms through the warm half. But they stop where the gold begins to get cold, near −7 °C, and none of them reaches the ice.
+
+*Answer.* No. With this model neither end explains the other, and nothing between them explains both.
 :::
 
 When a model fails like this, there are three ways out. The atoms may not all be alike: a trace of oxygen in the gas could have made a compound of some of them. The gold may not be alike: a layer of gold has flat parts, edges and holes, and an atom that finds a hole is held better. Or our picture of the hold is too poor. The authors think that uneven gold is the best explanation, and that a compound is unlikely but not excluded [@yakushev2022]. Notice what they do *not* write: that they know it.
