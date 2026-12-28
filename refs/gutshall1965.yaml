@@ -1,0 +1,14 @@
+key: gutshall1965
+type: article
+authors: [Paul L. Gutshall, Gordon E. Gross]
+title: "Cleavage Surface Energy of NaCl and MgO in Vacuum"
+journal: "Journal of Applied Physics"
+volume: 36
+number: "8"
+year: 1965
+pages: "2459-2460"
+doi: 10.1063/1.1714511
+open: false
+note: "Only the abstract was read. NaCl 283 erg/cm² in vacuum at 77 K and 317 in liquid nitrogen, MgO 1300 erg/cm². One erg/cm² is 0.001 J/m²."
+uses:
+  M2/06: "The measured cost of splitting salt and magnesia."
