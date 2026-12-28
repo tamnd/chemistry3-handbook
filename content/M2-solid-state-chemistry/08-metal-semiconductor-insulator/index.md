@@ -18,7 +18,7 @@ Learners often explain all this with two words, "free electrons". A metal has th
 Silicon in three views. For the eye, a grey piece with a shine. The atoms, with one electron that has left its bond. On paper, a full band, an empty one, and a gap between them.
 :::
 
-And here is the idea that this chapter wants to take from you: *solids conduct better when they are hot, because then everything moves faster.* For copper it is wrong, and for silicon it is right for another reason.
+And here is the idea that this chapter takes away from you: *solids conduct better when they are hot, because then everything moves faster.* For copper it is wrong, and for silicon it is right for another reason.
 
 ## Goals
 

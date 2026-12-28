@@ -1,13 +1,11 @@
 """M2, Chapter 8, fig:mse-ruby. A hundred places for metal ions: all aluminium, or one with chromium."""
 
-from _m2_08 import FILL, FULL, MAIN, MARK, figure, look, np, page, say, stone, table
+from _m2_08 import FULL, MAIN, MARK, WAVES, figure, look, np, page, say, stone, table
 
 ROWS = [(float(r["wavelength_nm"]), 10 ** -(float(r["absorbance"]) - 0.233)) for r in table("I2/chromium-stones", "spectra.csv") if r["stone"] == "ruby"]
 
 
 def ruby():
-    from _m2_08 import WAVES
-
     w, v = np.array(sorted(ROWS)).T
     return look(np.clip(np.interp(WAVES, w, v), 0, 1))
 
@@ -27,4 +25,3 @@ def pair(c):
         stone(c, x0 + 4.75, 3.05, 1.7, ink)
         say(c, x0 + 1.7, 5.4, words)
     say(c, 6.7, 0.5, "100 places for metal ions, seen flat")
-    assert FILL

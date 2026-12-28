@@ -19,7 +19,7 @@ So this is the test. *A step is a gap. A bite, with light on both sides of it, i
 The clear part of a ruby is aluminium oxide. Its gap is so wide that it stops no visible light, and without foreign ions it is as colourless as glass. In a ruby about one of a hundred aluminium ions is replaced by a chromium ion [@wikipediaruby2026].
 
 ::: figure fig:mse-ruby {fig=m2-08-ruby-and-its-host width=1}
-A hundred places for metal ions, seen flat. In the left piece all hold aluminium. In the right one a single place holds chromium, and the whole stone is red.
+A hundred places for metal ions, seen flat. In the left piece all hold aluminium. In the right one a single place holds chromium, and the whole stone is red. The colour is computed from the spectrum of a thin slice, so it is pale.
 :::
 
 The chromium ion has three d electrons, and its six oxygen neighbours split its d orbitals into two groups (@sec:hue-windows). Between these groups there are jumps of 2.2 and 3.0 eV, at 560 and 414 nm. These levels belong to the *ion*. They do not run through the crystal, for the next chromium ion is several places away. So they are no band. They are two bites in a colourless stone.

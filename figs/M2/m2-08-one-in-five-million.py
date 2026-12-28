@@ -23,7 +23,7 @@ def book(c):
     p = s / N
     for j in range(N):
         y = y0 + p * (j + 0.5)
-        c.path([(x0 + p * 0.5, y), (x0 + s - p * 0.25, y)], color="#9CA3AF", width=0.45, dash=(0.45, 0.4837), layer=MAIN)
+        c.path([(x0 + p * 0.5, y), (x0 + s - p * 0.25, y)], color="#9CA3AF", width=0.35, layer=MAIN)
     at = (x0 + p * 118.5, y0 + p * 101.5)
     c.circle(at, 0.05, color="#DC2626", width=0.5, fill="#DC2626", layer=MARK)
     u, v, r = 9.9, 4.2, 1.6

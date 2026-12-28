@@ -20,7 +20,7 @@ assert abs(electrons(1e-14) / OWN - 1) < 0.03
             "five million, with ten to the sixteenth electrons.")
 def curve(c):
     page(c, FULL, 3.0)
-    f = pl.Frame(c, (-15, -6), (9, 18), box=(2.0, 1.4, 12.6, 6.9))
+    f = pl.Frame(c, (-15, -6), (9, 18), box=(2.0, 1.4, 12.6, 6.6))
     f.axes(x="", y="", xticks=[-15, -13, -11, -9, -7], xticklabels=[rf"$10^{{{k}}}$" for k in (-15, -13, -11, -9, -7)],
            yticks=[10, 12, 14, 16, 18], yticklabels=[rf"$10^{{{k}}}$" for k in (10, 12, 14, 16, 18)])
     xs = np.linspace(-15, -6, 200)

@@ -27,7 +27,7 @@ def both(c):
                                 c.circle(p, 0.08, color=ATOM, width=0.5, fill=ATOM, layer=MARK)
                 here = (i, j) == (1, 1)
                 c.circle((x, y), 0.36, color=ATOM, width=1.4 if here else 0.7, fill="#FDE68A" if here else "#E5E7EB", layer=FILL)
-                c.text((x, y), mid if here else "Si", layer=MARK)
+                c.text((x, y), mid if here else "Si")
         say(c, x0 + STEP, 0.5, words)
     dot(c, 1.8 + 1.5 * STEP, 1.55 + 1.5 * STEP, ELECTRON, r=0.15)
     say(c, 6.75, 5.9, "drawn flat, with two electrons on each bond", color="mutedtext")
