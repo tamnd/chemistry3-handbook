@@ -12,7 +12,7 @@ For a while that sounded impossible. If a molecule is small enough to dissolve i
 
 We do not know whether any drink has such a colour today, and this book does not tell you to make one. But the idea under it is the idea of the whole chapter. The colour did its job in the glass and never reached the place where it could do anything else. Its maker had not made its poison weaker. He had made it less harmful by keeping it out.
 
-So here is the question. Harm needs three things to happen: the molecule must *reach* a person, it must be *taken up* into the body, and it must *act* on something there. Take any one of the three away, and the harm is gone, even when the molecule is the same old molecule. Can a designer take one away on purpose? And once a molecule is drawn on paper, before anybody has made a gram of it, can a test say whether it will be harmful, or whether it will be quiet?
+So here is the question. Harm needs three things to happen: the molecule must *reach* a person, it must be *taken up* into the body, and it must *act* on something there. Take any one of the three away, and that harm is gone, even when the molecule is the same old molecule. (A burn on the skin is another matter, because it needs no uptake. The next section comes back to it.) Can a designer take one away on purpose? And once a molecule is drawn on paper, before anybody has made a gram of it, can a test say whether it will be harmful, or whether it will be quiet?
 
 This chapter is about those two questions, and about how badly the second one can mislead you. A synthesis here is an account of what goes in and what comes out. We count, we draw and we test. We never give a recipe for a harm, and we name no substance as a strong one.
 

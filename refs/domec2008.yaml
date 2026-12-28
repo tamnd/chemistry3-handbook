@@ -1,0 +1,14 @@
+key: domec2008
+type: article
+authors: [Jean-Christophe Domec, Barbara Lachenbruch, Frederick C. Meinzer, David R. Woodruff, Jeffrey M. Warren, Katherine A. McCulloh]
+title: "Maximum height in a conifer is associated with conflicting requirements for xylem design"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 105
+number: "33"
+year: 2008
+pages: "12069-12074"
+doi: 10.1073/pnas.0710418105
+open: true
+note: "Read in PubMed Central, PMC2575339."
+uses:
+  P8/03: "How tall a Douglas-fir can be, and what stops the water."

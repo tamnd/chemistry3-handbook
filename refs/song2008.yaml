@@ -1,0 +1,15 @@
+key: song2008
+type: article
+authors: [Chaoming Song, Ping Wang, Hernán A. Makse]
+title: "A phase diagram for jammed matter"
+journal: Nature
+volume: 453
+number: 7195
+year: 2008
+pages: 629-632
+doi: 10.1038/nature06981
+accessed: 2026-12-28
+open: false
+note: "We read the abstract at arxiv.org/abs/0808.2196. Balls that jam at random fill between about 55 percent and 63 to 64 percent in experiments. The theory of the paper gives 53.6 and 63.4 percent."
+uses:
+  M2/03: "The loosest and the densest fill of balls in disorder."

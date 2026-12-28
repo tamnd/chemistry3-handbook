@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-13-out-of-step from figs/B3/b3-13-out-of-step.py, function out_of_step; fig:sqc-out-of-step -->
-<metadata id="m3-figure">{"name": "b3-13-out-of-step", "source": "figs/B3/b3-13-out-of-step.py", "function": "out_of_step", "labels": ["fig:sqc-out-of-step"], "sha256": "fef72b190345a4fdbcdf0c8f7c2b0ffcb3370404d3eba232c6ae7a6908eafefe", "kind": "graph", "alt": "Three falling curves of the share of strands in step against the round from 0 to 300. For one strand in 500 that falls out in each round the curve ends at 55 percent. For one in 200 it goes through 78 percent at round 50, 47 at round 150 and 22 at round 300. For one in 100 it ends at 5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-out-of-step", "source": "figs/B3/b3-13-out-of-step.py", "function": "out_of_step", "labels": ["fig:sqc-out-of-step"], "sha256": "806e1662ed1213bec9e402103a52d2b5d27cbf65dd7974afceae7102887b48a1", "kind": "graph", "alt": "Three falling curves of the share of strands in step against the round from 0 to 300. For one strand in 500 that falls out in each round the curve ends at 55 percent. For one in 200 it goes through 78 percent at round 50, 47 at round 150 and 22 at round 300. For one in 100 it ends at 5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

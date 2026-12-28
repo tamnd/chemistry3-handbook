@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure e2-04-where-the-chlorine-sleeps from figs/E2/e2-04-rounds.py, function sleeps; fig:ozn-sleeps -->
-<metadata id="m3-figure">{"name": "e2-04-where-the-chlorine-sleeps", "source": "figs/E2/e2-04-rounds.py", "function": "sleeps", "labels": ["fig:ozn-sleeps"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "structure", "sidecar": "e67ab8e75f90395e3e87fc085afd99d8ab7f95743c489988ecd47138296942f8", "alt": "Left, on a dark ground, two molecules in which chlorine sleeps, with all electrons in pairs: hydrogen chloride and chlorine nitrate. Right, on a pale ground, the two awake forms: a chlorine atom with one electron alone, and chlorine monoxide with one electron alone."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-where-the-chlorine-sleeps", "source": "figs/E2/e2-04-rounds.py", "function": "sleeps", "labels": ["fig:ozn-sleeps"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "structure", "sidecar": "2388cc7ecac9ee105a646e1ebb6dce7155a8905c11b2ef00295f9380745b8d16", "alt": "Left, on a dark ground, two molecules in which chlorine sleeps, with all electrons in pairs: hydrogen chloride and chlorine nitrate. Right, on a pale ground, the two awake forms: a chlorine atom with one electron alone, and chlorine monoxide with one electron alone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

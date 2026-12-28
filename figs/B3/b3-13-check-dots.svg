@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.1pt" height="133.27pt" viewBox="0 0 375.1 133.27">
 <!-- figure b3-13-check-dots from figs/B3/b3-13-check-dots.py, function check_dots; fig:sqc-check-dots -->
-<metadata id="m3-figure">{"name": "b3-13-check-dots", "source": "figs/B3/b3-13-check-dots.py", "function": "check_dots", "labels": ["fig:sqc-check-dots"], "sha256": "98b6b115858342e46a0c2575111dc1c3a303460782d091e10bd7061e6301b9d1", "kind": "particles", "alt": "Five dark squares for the rounds 1 to 5, each with three dots with the numbers 1, 2 and 3. Dot 1 is yellow, green, red, red, blue. Dot 2 is blue, blue, yellow, green, red. Dot 3 is red in the first round. From the second round on one half of it has one colour and the other half has another one."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-check-dots", "source": "figs/B3/b3-13-check-dots.py", "function": "check_dots", "labels": ["fig:sqc-check-dots"], "sha256": "23f5af4b00c771d12661f2044222fd94ed5982a0d155dab79da75393aba47991", "kind": "particles", "alt": "Five dark squares for the rounds 1 to 5, each with three dots with the numbers 1, 2 and 3. Dot 1 is yellow, green, red, red, blue. Dot 2 is blue, blue, yellow, green, red. Dot 3 is red in the first round. From the second round on one half of it has one colour and the other half has another one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

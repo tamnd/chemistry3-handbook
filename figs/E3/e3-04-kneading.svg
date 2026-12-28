@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-04-kneading from figs/E3/e3-04-kneading.py, function knead; fig:egg-kneading -->
-<metadata id="m3-figure">{"name": "e3-04-kneading", "source": "figs/E3/e3-04-kneading.py", "function": "knead", "labels": ["fig:egg-kneading"], "sha256": "72e5206a04105feeadc0a9279730affc26f3183aad217523ced3a302d6c9af8f", "kind": "story", "alt": "Four pictures with pale round grains of starch and red protein. Mixed: separate red lumps. A few minutes later: the lumps touch and form short strings. Kneaded: long red threads lie side by side with the grains between them. Kneaded too long: the threads are torn to short pieces."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-kneading", "source": "figs/E3/e3-04-kneading.py", "function": "knead", "labels": ["fig:egg-kneading"], "sha256": "0b4bcc4617fac645301b6886dfda6831545fbd0ec5007b4953d88e69f58eb0be", "kind": "story", "alt": "Four pictures with pale round grains of starch and red protein. Mixed: separate red lumps. A few minutes later: the lumps touch and form short strings. Kneaded: long red threads lie side by side with the grains between them. Kneaded too long: the threads are torn to short pieces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

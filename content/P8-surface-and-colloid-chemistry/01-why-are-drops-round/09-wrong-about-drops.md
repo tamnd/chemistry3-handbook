@@ -21,7 +21,7 @@ One warning. Water can carry a layer of another stuff, for example of soap or of
 ## The tail {#sec:dro-wrong-tail}
 
 ::: misconception mis:dro-drop-tail (A falling drop has a tail)
-*"A drop is round below and pointed above, as on the weather map."* A tail is much edge for little water. The tension closes it within a few thousandths of a second. What falls is a ball that shakes, and later a bun that is flat below (@sec:dro-falling-drop).
+*"A drop is round below and pointed above, as on the weather map."* A tail is much edge for little water. The tension closes it in about a hundredth of a second (@sec:dro-falling-drop).
 :::
 
 ::: figure fig:dro-error-drop-tail {fig=p8-01-error-drop-tail width=1}

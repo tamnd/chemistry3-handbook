@@ -14,3 +14,4 @@ open: true
 note: "Licence CC BY 4.0. Read in part. At 20 °C clean water has 72.5 ± 0.2 mN/m, and the edge between water and an oil of fats with middle-sized chains has 25.4 ± 0.2 mN/m."
 uses:
   P8/01: "The tension of the edge between an oil and clean water."
+  P8/03: "The two tensions of an oil, for the angle of the oil under water."

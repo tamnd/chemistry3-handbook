@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: axis
-    label: {en: "Axis (1 to 3 through faces, 4 to 7 through corners, 8 to 13 through edges)", vi: "Trục (1 đến 3 qua mặt, 4 đến 7 qua đỉnh, 8 đến 13 qua cạnh)"}
+    label: {en: "Axis (1 to 3 through faces, 4 to 7 through corners, 8 to 13 through edges)", vi: "Trục (1 đến 3 qua các mặt, 4 đến 7 qua các đỉnh, 8 đến 13 qua các cạnh)"}
     min: 1
     max: 13
     step: 1

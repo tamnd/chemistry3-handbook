@@ -60,7 +60,7 @@ A test is worth something only when it can fail. Here are three solids. For each
 | ---------------- | ------------ | ------------ | ------------ |
 | copper | 8.94 | 8.95 | −0.2 % |
 | rutile | 4.25 | 4.23 | +0.4 % |
-| an invented oxide MO | 6.02 | 5.78 | +4.1 % |
+| an invented oxide MO | 6.02 | 5.78 | +4.2 % |
 
 ::: figure fig:cub-fails {fig=m2-01-the-solid-that-fails width=1}
 The density from the cell divided by the measured one. Copper and rutile lie on the line at 1. The oxide MO is invented, and its cell is four percent too heavy.

@@ -15,7 +15,6 @@ The two ways to the tension, Young's and Laplace's, were a quarrel for a long ti
 - *A sharp edge.* We draw the edge as a line. In real water the density falls from liquid to vapour over a few tenths of a nanometre, and waves make the edge rough. Near the critical point the edge becomes wide.
 - *Clean water.* The number 72 is for water without a trace of fat. Water from a tap or in a cup is often lower, because a layer that is one molecule deep is enough to change it. Chapter 4 looks at such layers.
 - *Neighbours as money.* The rule of one sixth counts pairs. It does well for molecules that are nearly balls. It fails for water in one direction and for mercury in the other (@exr:dro-why-mercury).
-- *Free energy and energy.* In @sec:dro-cut-a-block we compare an energy with $\gamma$, which is a Gibbs energy. @sec:dro-two-parts shows the size of the gap. Compared with $U_A = 118$ mJ/m², the estimate for water looks much better than with 72. This is partly an accident.
 - *The share* $f$. We took it from Rayleigh's table, which has seven rows. Today there are longer tables. Our numbers for the lab are good to a few parts in a hundred.
 
 ## The two labs

@@ -312,25 +312,25 @@ symbols:
     concept: base-mismatch
     volume: B3/02-the-double-helix-as-a-material
     local: false
-  - latex: 'Lk'
+  - latex: '\mathrm{Lk}'
     macro: ""
     meaning: "linking number: how often the two strands of a closed ring go round each other, a whole number"
     concept: linking-number
     volume: B3/03-packing-two-metres
     local: false
-  - latex: 'Tw'
+  - latex: '\mathrm{Tw}'
     macro: ""
     meaning: "twist: turns of the two strands around the axis of the helix"
     concept: dna-supercoiling
     volume: B3/03-packing-two-metres
     local: false
-  - latex: 'Wr'
+  - latex: '\mathrm{Wr}'
     macro: ""
     meaning: "writhe: turns of the axis in space"
     concept: dna-supercoiling
     volume: B3/03-packing-two-metres
     local: false
-  - latex: '\Delta Lk/Lk_0'
+  - latex: '\Delta \mathrm{Lk}/\mathrm{Lk}_0'
     macro: ""
     meaning: "share of missing turns (negative) or of turns too many (positive); most papers call it σ"
     concept: dna-supercoiling

@@ -47,7 +47,7 @@ A scan starts 200 mV before the middle, with 0.1 V/s. When does the peak come? H
 *A first guess.* In this time a particle walks about $\sqrt{Dt} = \sqrt{7\times10^{-10}\times2.3} = 4.0\times10^{-5}$ m, so 40 µm.
 
 *From the current.* The peak has 0.225 mA/cm², or $\qty{2.25}{A/m^2}$. @eq:duk-share with 28.5 mV gives $s = 0.75$. So
-$$ \delta = \frac{zFDc^*s}{j} = \frac{96{,}485\times7\times10^{-10}\times1\times0.75}{2.25} = 2.3\times10^{-5}\ \text{m} = 23\ \text{µm}. $$
+$$ \delta = \frac{zFDc^*s}{j} = \frac{\qty{96485}{}\times7\times10^{-10}\times1\times\qty{0.75}{}}{\qty{2.25}{}} = \qty{2.3}{}\times10^{-5}\ \text{m} = 23\ \text{µm}. $$
 
 *Compare.* The layer is thinner than the guess. Most of the lack was made in the last half second and not at the start of the scan.
 :::

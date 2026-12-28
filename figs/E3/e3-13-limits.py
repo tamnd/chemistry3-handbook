@@ -68,7 +68,7 @@ def hundred(c):
 
 
 @figure("e3-13-limit-is-not-a-cliff", size=(FULL, 2.6), aspect="auto", kind="graph",
-        alt="One scale from 0.1 to 10 000 milligrams for each kilogram and day, each step a factor of ten. A person of 60 kilograms who drinks "
+        alt="One scale from 0.1 to 10,000 milligrams for each kilogram and day, each step a factor of ten. A person of 60 kilograms who drinks "
             "two glasses with 125 milligrams each stands at 4.2, a tenth of the limit. The limit stands at 40. The highest dose at "
             "which no effect was found in animals stands at 4000. The colour changes slowly and has no edge at the limit.")
 def cliff(c):
@@ -86,7 +86,7 @@ def cliff(c):
     for k in range(-1, 5):
         v = 10.0**k
         c.segment((at(v), y - 0.1), (at(v), y), color=INK, width=0.8)
-        words(c, at(v), y - 0.4, {-1: "0.1", 4: "10 000"}.get(k, str(int(v)) if k >= 0 else ""), size=SMALL)
+        words(c, at(v), y - 0.4, {-1: "0.1", 4: "10,000"}.get(k, str(int(v)) if k >= 0 else ""), size=SMALL)
     words(c, (x0 + x1) / 2, y - 1.0, "mg for each kg of the body and each day")
     intake = 2 * 125 / 60
     for v, text, color in ((intake, ["the intake", "4.2"], COMPUTED), (LIMIT, ["the limit", "40"], GUARD), (NOTHING_FOUND, ["no effect found", "in animals, 4000"], HEAT)):

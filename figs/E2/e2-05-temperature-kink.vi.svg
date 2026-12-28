@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure e2-05-temperature-kink from figs/E2/e2-05-air.py, function kink; fig:smg-kink -->
-<metadata id="m3-figure">{"name": "e2-05-temperature-kink", "source": "figs/E2/e2-05-air.py", "function": "kink", "labels": ["fig:smg-kink"], "sha256": "cbdc3ebcff9085f8fe698b3d907e5f2a6d787647c0b1b06434aab6c60df31d4d", "kind": "graph", "sidecar": "7238613573d71e74aef090b5836ee0cbc86fc3bf1df86d52232b9421dc846979", "alt": "Two graphs of height over the ground, to 1.8 km, against temperature. 6 December: the line begins at minus 5.3 degrees, jumps to plus 2 within 300 m and stays between 0 and 4 degrees. A parcel that starts 3 degrees warmer meets the line below 100 m. 10 December: the line falls from minus 0.2 to minus 15 degrees, and the parcel stays to the right of it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-temperature-kink", "source": "figs/E2/e2-05-air.py", "function": "kink", "labels": ["fig:smg-kink"], "sha256": "cbdc3ebcff9085f8fe698b3d907e5f2a6d787647c0b1b06434aab6c60df31d4d", "kind": "graph", "sidecar": "441ce20d7677ea1266d61de52e4bdcef626dc57ef653863f61ac929908781cbb", "alt": "Two graphs of height over the ground, to 1.8 km, against temperature. 6 December: the line begins at minus 5.3 degrees, jumps to plus 2 within 300 m and stays between 0 and 4 degrees. A parcel that starts 3 degrees warmer meets the line below 100 m. 10 December: the line falls from minus 0.2 to minus 15 degrees, and the parcel stays to the right of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,1 @@
+- Fixed: F6 in Vietnamese, Chapters 12 and 13: five sentences read better, and two labels on the time line of the rubber quarrel stand clear of each other.

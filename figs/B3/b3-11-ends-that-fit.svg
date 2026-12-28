@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.76pt" height="241.27pt" viewBox="0 0 376.76 241.27">
 <!-- figure b3-11-ends-that-fit from figs/B3/b3-11-ends-that-fit.py, function fit; fig:gtl-ends-that-fit -->
-<metadata id="m3-figure">{"name": "b3-11-ends-that-fit", "source": "figs/B3/b3-11-ends-that-fit.py", "function": "fit", "labels": ["fig:gtl-ends-that-fit"], "sha256": "198d9dd9a427e9cc2294d0925a43236c7605014535a50fe0111b25f411a91abe", "kind": "drawing", "alt": "Three ends on the left and three on the right, with arrows between the pairs that fit. The ends of GAATTC and of CAATTG on the left both fit the end of GAATTC on the right. The two ends of CTGCAG fit each other. The end of GGATCC with the letters GATC fits none of them."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-ends-that-fit", "source": "figs/B3/b3-11-ends-that-fit.py", "function": "fit", "labels": ["fig:gtl-ends-that-fit"], "sha256": "f09e42223442e7d936ad0d65b566ff94010b6207b167f70ab1f331bfe9ecba7a", "kind": "drawing", "alt": "Three ends on the left and three on the right, with arrows between the pairs that fit. The ends of GAATTC and of CAATTG on the left both fit the end of GAATTC on the right. The two ends of CTGCAG fit each other. The end of GGATCC with the letters GATC fits none of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

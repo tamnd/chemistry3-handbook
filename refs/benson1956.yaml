@@ -1,0 +1,14 @@
+key: benson1956
+type: article
+authors: [G. C. Benson]
+title: "A Simple Formula for Evaluating the Madelung Constant of a NaCl-Type Crystal"
+journal: "Canadian Journal of Physics"
+volume: 34
+number: "8"
+year: 1956
+pages: "888-890"
+doi: 10.1139/p56-095
+open: false
+note: "Only the title was read. The formula itself stands on the open page of MathWorld, and its numbers are computed in this chapter."
+uses:
+  M2/06: "Who gave the short formula for the constant of the NaCl type."

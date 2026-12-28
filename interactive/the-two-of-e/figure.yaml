@@ -33,13 +33,13 @@ readout:
 say:
   meet:
     en: "Each ball stands before a lobe with its own sign. These two are partners."
-    vi: "Mỗi quả cầu nằm trước một thùy cùng dấu với nó. Hai đám mây này là một cặp."
+    vi: "Mỗi quả cầu đứng trước một thuỳ cùng dấu với nó. Hai bên là bạn của nhau."
   twin:
     en: "Both belong to the row E, but they are different members of the pair. The parts add up to zero."
-    vi: "Cả hai thuộc hàng E, nhưng là hai thành viên khác nhau của cặp. Các phần cộng lại bằng không."
+    vi: "Cả hai cùng thuộc hàng E, nhưng là hai thành viên khác nhau của cặp. Các phần cộng lại bằng 0."
   zero:
     en: "This orbital belongs to T₂g. Each ball meets as much plus as minus."
-    vi: "Orbital này thuộc T₂g. Mỗi quả cầu gặp phần dương và phần âm bằng nhau."
+    vi: "Orbital này thuộc T₂g. Mỗi quả cầu gặp phần cộng và phần trừ bằng nhau."
 checks:
   - in: {pattern: 1, shape: 1, turn: 0, tilt: 0}
     out: {overlap: 0, say: zero}

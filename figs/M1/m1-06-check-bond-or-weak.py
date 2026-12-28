@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("m1-06-check-bond-or-weak", size=(FULL, 2.8), kind="graph",
-        alt="How stiff a sample is, in factors of a thousand, against the temperature from 0 to 250 degrees. K is stiff, falls a little and drops to the bottom near 200 degrees. L is stiff, falls near 120 degrees to a flat part and stays there. M is soft and drops to the bottom at about 35 degrees. N is flat at a middle height from left to right.")
+        alt="How stiff a sample is, in factors of ten, against the temperature from 0 to 250 degrees. K is stiff, falls a little and drops to the bottom near 200 degrees. L is stiff, falls near 120 degrees to a flat part and stays there. M is soft and drops to the bottom at about 35 degrees. N is flat at a middle height from left to right.")
 def check_bond_or_weak(c):
     page(c, FULL, 2.8)
     f = graph(c, (0, 250), (0, 10), (1.5, 1.25, 12.9, 6.3), range(0, 251, 50), [], "temperature, °C", "how stiff (factors of ten)", grid=False)

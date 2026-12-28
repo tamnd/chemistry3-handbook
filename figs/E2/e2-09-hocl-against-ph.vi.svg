@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-09-hocl-against-ph from figs/E2/e2-09-graphs.py, function shares; fig:tap-hocl-against-ph -->
-<metadata id="m3-figure">{"name": "e2-09-hocl-against-ph", "source": "figs/E2/e2-09-graphs.py", "function": "shares", "labels": ["fig:tap-hocl-against-ph"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "a568938203ead1c2b0b15abe870a96784b7960b6b100b68505be40d94083bf92", "alt": "Share in percent against the pH from 5 to 10. The line of HOCl falls from 100 to 0, the line of the ion rises, and they cross at 50 percent and pH 7.55. A pale band goes from pH 7.3 to 8.3. Dots mark 78 percent at pH 7 and 26 percent at pH 8."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-hocl-against-ph", "source": "figs/E2/e2-09-graphs.py", "function": "shares", "labels": ["fig:tap-hocl-against-ph"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "c7ae66a76a137cbff721ade26739bf92dc043b827942944d3678a0780aa83031", "alt": "Share in percent against the pH from 5 to 10. The line of HOCl falls from 100 to 0, the line of the ion rises, and they cross at 50 percent and pH 7.55. A pale band goes from pH 7.3 to 8.3. Dots mark 78 percent at pH 7 and 26 percent at pH 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
