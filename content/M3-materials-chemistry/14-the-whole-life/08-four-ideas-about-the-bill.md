@@ -35,7 +35,7 @@ Ask two things: how much power does the old one need in a year, and what has gon
 ::: misconception mis:las-still-inside (The energy is still inside the metal)
 *224 MJ were spent for one kilogram of new aluminium. Somebody says: "So the metal is a store of energy, and one could get the 224 MJ back." Is he right?*
 
-He is right about a part of it. Aluminium would rather be an oxide. When it takes its oxygen back, each kilogram gives 31 MJ (@ex:bor-energy-of-a-kilogram). This part was really put into the bonds, or better: into the *absence* of the bonds with oxygen.
+He is right about a part of it. Aluminium would rather be an oxide. When it takes its oxygen back, each kilogram gives 31 MJ (@ex:bor-energy-of-a-kilogram). This part was truly put into the bonds, or better: into the *absence* of the bonds with oxygen.
 
 The other 193 MJ are gone. They warmed the cell, the air around it and the rivers beside the power plants. Nobody can collect them again. This is why the saving with scrap is so large: you do not get the old energy back, but you need not pay a second time for taking off the oxygen (@sec:las-from-ore).
 :::

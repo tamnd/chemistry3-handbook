@@ -42,7 +42,7 @@ The sheet for one part, still empty. Draw it three times, once on each page, and
 7. **Write** the five lines. The aim is no small mass this time. What is it?
 8. **Compute** for each solid the length $\ell$ over which the heat dies away (@eq:xpn-decay).
 9. **Compute** the temperature at the end with @eq:xpn-handle. If your calculator has no cosh: $\cosh y = (\mathrm{e}^{y} + \mathrm{e}^{-y})/2$.
-10. **Compare** with 43 °C, where pain begins, and ask what else a handle must stand. Choose.
+10. **Compare** with 43 °C, where heat begins to hurt [@caterina1997], and ask what else a handle must stand. Choose.
 
 **Part 3. The film on a window.** Two panes stand 12 mm apart with still air between them. The window has 1.2 m², and it is 25 K colder outside. The mean temperature in the opening is 283 K. The outer faces together resist with 0.17 m² K/W, and still air has 0.025 W/(m K). One inner face is bare glass with $\epsilon = 0.83$. The other is bare too, or it has a clear conductor with 0.15, or a film of silver with 0.03.
 
