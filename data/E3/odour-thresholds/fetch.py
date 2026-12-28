@@ -25,16 +25,20 @@ def table(name):
 
 
 def words(folder):
-    request = urllib.request.Request(PAPER, headers={"User-Agent": "Mozilla/5.0 (compatible; reader/1.0)"})
+    request = urllib.request.Request(PAPER, headers={"User-Agent": "handbook-check/1.0"})
     with urllib.request.urlopen(request, timeout=90) as page:
         text = page.read().decode("utf-8")
     text = re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", text)))
-    with open(os.path.join(folder, "coffee.txt"), "w", encoding="utf-8") as f:
-        f.write(text)
+    seen = []
     for row in table("coffee"):
         w = f"{row['amount']}±{row['sd']}"
         if w not in text:
             faults.append(f"coffee: {w} is not in the text")
+        else:
+            seen.append(text.index(w))
+    # The page around the paper changes from day to day, so only the part with the numbers is kept, and its checksum is steady.
+    with open(os.path.join(folder, "coffee.txt"), "w", encoding="utf-8") as f:
+        f.write(text[min(seen, default=0) : max(seen, default=0) + 40])
 
 
 def check():

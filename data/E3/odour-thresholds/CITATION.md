@@ -14,8 +14,8 @@
 - `extract/air-water.csv`: Henry's constant at 298.15 K in mol/(m³ Pa), and the constant for the temperature in K. We took a value with the mark L (a review) where there is one, else a measured one (M). `log_kow` is from PubChem.
 - `extract/vapour-pressure.csv`: vapour pressure in mmHg at 25 °C. 1 mmHg is 133.32 Pa. The value of caffeine is extrapolated by its source.
 
-`python3 -I fetch.py DIR` gets the coffee paper and looks for its numbers. The other tables were typed by hand from the pages above and not compared by a program. No second person has read them.
+`python3 -I fetch.py DIR` gets the coffee paper, looks for its numbers and keeps the part of the text with the table as `coffee.txt`. The other tables were typed by hand from the pages above and not compared by a program. No second person has read them.
 
-## What to know before you use them
+## Uncertainty
 
 The amounts are for dry powder and the thresholds for water. The two do not belong to the same medium. A threshold depends on the people, the question and the medium, and two lists can differ by a factor of ten or more.
