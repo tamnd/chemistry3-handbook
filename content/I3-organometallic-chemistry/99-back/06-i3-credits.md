@@ -20,9 +20,9 @@ The data labs and many figures use measurements of other people. Each set stands
 | `distances` | crystals of sandwiches, and their moments | five records of the Crystallography Open Database, [@polarmetallocenes2019; @nistwebbookmetallocenes2026] |
 | `metal-carbon-bonds` | metals of the main groups and their carbon | five records of the same collection, [@cascella2025; @winokur1969] |
 | `metal-pairs` | lengths of bonds between metals, and cobalt with carbon | fourteen records, [@hlincik2025; @tsybizova2023; @marsh2012; @cordero2008] |
-| `phosphine-map` | room and riches of phosphines and carbenes | eleven records, [@jovercirera2019; @eliasmetalcarbonyls; @gudimetla2022; @hu2021; @libretextsphosphines2026] |
+| `phosphine-map` | how much room phosphines and carbenes take, and how rich they leave a metal | eleven records, [@jovercirera2019; @eliasmetalcarbonyls; @gudimetla2022; @hu2021; @libretextsphosphines2026] |
 | `rhodium-rates` | iodomethane and hydrogen on rhodium and iridium | [@haynesectoc3; @ivko2022; @ferreira2022; @procacci2016; @cottonvaska2013] |
-| `pentads` | five units in a row, in two kinds of polypropylene | [@li2026pentads; @boggioni2017] |
+| `pentads` | five units in a row of polypropylene, from two papers | [@li2026pentads; @boggioni2017] |
 | `chauvin-peaks` | the peaks that told how alkenes change partners | [@chauvinlecture2005] |
 | `fifty-complexes` | the sums on the wall of cards | counted by a program of ours |
 | `f7-band-counts` | how many bands a shape allows | computed for this book |
@@ -33,7 +33,7 @@ The data labs and many figures use measurements of other people. Each set stands
 
 A set with the word "computed" was never in a flask. It has its truth inside, so you can test a method on it. You cannot learn from it what a metal does.
 
-One paper on the rates of hydrogen is under CC BY-NC, and three sources name no licence: the slides on carbonyls, the page on Vaska's compound and the lecture of 2005. From these we took single numbers, and no picture and no text. Read the file `LICENSE.md` in a folder before you use its numbers elsewhere.
+One paper on the rates of hydrogen is under CC BY-NC, and some sources name no licence: the slides on carbonyls, the poster on iodomethane, the page on Vaska's compound and the lecture of 2005. From these we took single numbers, and no picture and no text. Read the file `LICENSE.md` in a folder before you use its numbers elsewhere.
 
 Some drawings, moving figures and data sets of this volume have the places of atoms from a record of the Crystallography Open Database. These places come under the terms of their records and not under the licence of this book. Many of the records are in the public domain. The others are the ones in the table, and each of their files says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
 
@@ -58,7 +58,7 @@ Some drawings, moving figures and data sets of this volume have the places of at
 
 ## The words
 
-Each chapter ends with its own notes, where a claim or a story has its source, and with the list of the works that it cites. Where we read only the summary of a paper, the notes say so. For the wrong ideas in the boxes we looked for studies with learners, chapter by chapter, and we found none. So they are guesses, and each page says this.
+Each chapter ends with its own notes, where a claim or a story has its source, and with the list of the works that it cites. Where we read only the summary of a paper, the notes say so. For the wrong ideas in the boxes we looked for studies with learners, chapter by chapter, and we found none. For Chapter 2 we have the word of teachers. The rest are our guesses, and each page says so.
 
 ## Where to go next
 

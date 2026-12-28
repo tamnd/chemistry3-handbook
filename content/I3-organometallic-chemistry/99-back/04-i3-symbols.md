@@ -112,4 +112,4 @@ The people who chose these letters worked on bands, on rates and on plastics, an
 | species beside the cycle | off-cycle species, reservoir |
 | station of the wheel | catalytic intermediate |
 | helper of a metallocene | cocatalyst, activator |
-| olefin | alkene |
+| alkene | olefin, as in "olefin metathesis" |
