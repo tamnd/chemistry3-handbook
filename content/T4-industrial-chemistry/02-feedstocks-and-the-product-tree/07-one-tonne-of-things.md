@@ -8,9 +8,9 @@ title: Ten things and one tree
 
 *How many trunks do ten things from a home hang on?* You need a pencil, paper and ten things with a label. You measure nothing and you open nothing. The answer is in small print.
 
-:::: lab lab:fed-one-tonne-of-things (Ten things and one tree) {kind=home kit=kitchen materials="flour 1 kg, salt 500 g, baking-soda 100 g"}
+:::: lab lab:fed-one-tonne-of-things (Ten things and one tree) {kind=home kit=kitchen materials=none}
 
-The lab takes about half an hour. Take ten things from this list, no others: a drink bottle, a juice bottle, a freezer bag, a kitchen sponge, a T-shirt, a jumper, a towel, a bag of flour, a pack of salt, a pack of baking soda.
+The lab takes about half an hour. Take ten things from this list, no others: a drink bottle, a juice bottle, a freezer bag, a shopping bag, a food tub with its lid, a kitchen sponge, a T-shirt, a jumper, a towel, an umbrella.
 
 ::: safety
 
@@ -25,7 +25,7 @@ The lab takes about half an hour. Take ten things from this list, no others: a d
 :::
 
 1. **Guess first.** On how many of the seven carriers do your ten things hang? Write down a number.
-2. **Copy the words.** Write down for each thing the word on the label that says what it is made of: PET, PE, PP, cotton, polyester, polyurethane, wheat, salt, an E number.
+2. **Copy the words.** Write down for each thing the word on the label that says what it is made of: PET, PE, PP, PVC, cotton, wool, polyester, nylon, acrylic, polyurethane.
 3. **Find the branch.** Look for each word in the trees of @sec:fed-tree-of-ethene and @sec:fed-two-more-trees. Write the trunk beside it.
 4. **Go to the root.** Write one or two of the ten raw materials beside each trunk (@fig:fed-ten-raw-materials).
 5. **Count.** How many different trunks do you have? How many things did not hang on any trunk?
@@ -33,7 +33,7 @@ The lab takes about half an hour. Take ten things from this list, no others: a d
 ::::
 
 ::: figure fig:fed-lab-one-tonne-of-things {fig=t4-02-lab-one-tonne-of-things width=1}
-Six labels, invented, with words that you may find. For practice: write a trunk or a raw material beside each of them before you read on.
+Six invented labels for practice. The last two are from the food shelf and not from your list. Write a trunk or a raw material beside each of them before you read on.
 :::
 
 ## What we would write {#sec:fed-walk-answers}
