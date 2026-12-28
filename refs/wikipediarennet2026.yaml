@@ -9,3 +9,4 @@ open: true
 note: "Read for chymosin, which cuts kappa-casein, and for cheese that is set with acid only."
 uses:
   E3/04: "What the enzyme cuts off."
+  E3/12: "Curd by an enzyme."

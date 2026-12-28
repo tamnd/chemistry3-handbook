@@ -723,13 +723,13 @@
     vi: giống khởi động
   forms:
     en: [starter cultures]
-  home: E3/12-fermentation
+  home: E3/12-fermentation/02-milk-that-sets
   prerequisites: [fermentation]
 - id: microbial-succession
   term:
     en: succession of microbes
     vi: sự kế tiếp của vi sinh vật
-  home: E3/12-fermentation
+  home: E3/12-fermentation/06-who-comes-after-whom
   prerequisites: [fermentation]
 - id: food-additive
   term:
