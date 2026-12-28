@@ -67,7 +67,7 @@ title: Solutions
 ::: solution exr:mtc-dead-ends
 **True or false?**
 
-- *(a)* False. The voltage alone is a force, too, and in our mitochondria it is the larger part.
+- *(a)* False. The voltage by itself is a force, too, and in our mitochondria it is the larger part.
 - *(b)* False. It leaves the ring on the inner side. ATP is made more than 10 nm away, and only a shaft joins the two.
 - *(c)* False. The food burns faster, and less ATP comes out.
 - *(d)* True. With a weak push and much ATP it runs backwards and pumps H⁺ out.
@@ -157,7 +157,7 @@ title: Solutions
 
 - *(a)* One negative charge goes out in the sum. $96.485 \times 0.150 = 14.5$ kJ/mol.
 - *(b)* One H⁺ goes in without a charge. $96.485 \times 0.0615 \times 0.5 = 2.97$ kJ/mol.
-- *(c)* 17.4 kJ/mol, just the worth of one H⁺ that goes in alone. The two parts of the force have been paid on two doors.
+- *(c)* 17.4 kJ/mol, just the worth of one H⁺ that goes in by itself. The two parts of the force have been paid on two doors.
 - *(d)* $40 + 17.4 = 57$ kJ/mol.
 - *(e)* $e^{17.44/2.579} = 865$ times.
 

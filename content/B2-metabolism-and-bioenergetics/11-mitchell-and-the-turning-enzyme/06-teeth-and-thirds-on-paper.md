@@ -28,12 +28,12 @@ The track with its three thirds, and the three strips. Each strip is one ring, c
 :::
 
 1. **Draw the track.** Take the long side of the first sheet. Draw a line of 24 cm. Mark it at 8, 16 and 24 cm. Write "ATP" on each of the three marks. A third of a turn is 8 cm, so 1 cm is 15°.
-2. **Draw three strips** on the second sheet, each 24 cm long and 2 cm wide. Divide the first one into 8 equal fields of 3.0 cm. Divide the second one into 10 fields of 2.4 cm. Divide the third one into 14 fields of 1.7 cm; the last one gets the rest. Each field is one tooth.
+2. **Draw three strips.** Take the second sheet. Each strip is 24 cm long and 2 cm wide. Divide the first one into 8 equal fields of 3.0 cm. Divide the second one into 10 fields of 2.4 cm. Divide the third one into 14 fields of 1.7 cm; the last one gets the rest. Each field is one tooth.
 3. **Cut out the strips.** Lay the first one along the track, end to end.
 4. **Let H⁺ come.** Put a finger on the left end. For each H⁺ move it one tooth to the right, and count aloud. When the finger stands on an "ATP" or has *passed* it, write down how many teeth this ATP has cost.
 5. **Measure the spring.** At this moment, how far is the finger past the mark? Write it down in centimetres and make degrees of it.
 6. **Go to the end of the strip.** Add up the teeth of the three ATP. What is their mean?
-7. **Do the same** with the ring of ten teeth and with the ring of fourteen.
+7. **Do the same.** Take the ring of ten teeth, and then the ring of fourteen.
 8. **Put all away,** and count the sheet and the strips.
 
 ::::

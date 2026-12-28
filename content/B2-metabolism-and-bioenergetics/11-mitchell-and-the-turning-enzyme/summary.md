@@ -15,7 +15,7 @@ A wall, a crowd, a wheel. The chain lifts H⁺, the H⁺ turns the ring, and the
 - *Three pockets,* open, loose, tight. Each third of a turn lets one ATP go. The work is paid when the ATP *leaves* (@sec:mtc-easy).
 - *Teeth over thirds.* Eight teeth and three pockets make 2.67 H⁺ for one ATP. The carriers take one more, 3.67 (@sec:mtc-is-it-enough).
 - *A tray is worth* 2.73 ATP for NADH and 1.64 for $\ce{QH2}$ at the limit. About 2.5 and 1.5 are measured (@sec:mtc-tray).
-- *One glucose* gives 34.5 ATP at the very limit and about 30 in a cell. The number is not fixed, and 38 was never measured (@sec:mtc-why-38).
+- *One glucose* gives 34.5 ATP at the limit and about 30 in a cell. The number is not fixed, and 38 was never measured (@sec:mtc-why-38).
 - *A leak* lets H⁺ back beside the wheel. The food burns faster, the ATP is missing, and heat remains. In brown fat this has a gate and a purpose (@sec:mtc-gate).
 
 ## The laws and their limits

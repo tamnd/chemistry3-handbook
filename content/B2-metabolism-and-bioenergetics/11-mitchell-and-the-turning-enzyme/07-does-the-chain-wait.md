@@ -43,7 +43,7 @@ An empty graph for the table: ATP upwards, oxygen to the right. Put in two point
 
 **The second way.** The extra oxygen is 8.9, 11.3 and 14.1. That gives 1.53, 1.45 and 1.47, near to the limit. The paper finds the same with more points, from the slope of a line: 1.53 ± 0.13, 1.47 ± 0.07 and 1.47 ± 0.11.
 
-**Which is right?** The two answer different questions. The first one asks what the toad *gets*. The second one asks what the *wheel* does, if the leak were always as large as at rest. But at work the crowd outside is smaller, so less leaks. The second way subtracts too much, and the ratio of wheel and carriers alone lies a little lower than 1.5. Between the two numbers lies the answer, and not on either of them.
+**Which is right?** The two answer different questions. The first one asks what the toad *gets*. The second one asks what the *wheel* does, if the leak were always as large as at rest. But at work the crowd outside is smaller, so less leaks. The second way subtracts too much, and the ratio of wheel and carriers without a leak lies a little lower than 1.5. Between the two numbers lies the answer, and not on either of them.
 
 **Warm and cold.** Oxygen without ADP grows 1.8 times, with ADP 1.65 times, and the ATP 1.5 times. The leak grows the most. A warm toad pays more for the same ATP. Can you say so from the three slopes, too? No: 1.53 ± 0.13 and 1.47 ± 0.11 cannot be told apart.
 

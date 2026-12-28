@@ -41,7 +41,7 @@ Who lifts it? There are two doors in the inner wall (@fig:mtc-carrier).
 - One of them exchanges: one ADP goes in, one ATP goes out [@wikipediatranslocator2026]. ADP has three negative charges here, and ATP has four. So one negative charge goes out in the sum. The inside is negative, and it is glad to push it out. That costs one charge of the voltage.
 - The other one lets a phosphate in together with one H⁺. The two charges cancel. It costs the *crowd* one H⁺, and no voltage.
 
-Now add the two. One charge comes from the voltage, one H⁺ from the crowd. That is just what *one H⁺* pays when it goes in alone. So each ATP in the cell costs one H⁺ more than at the ring:
+Now add the two. One charge comes from the voltage, one H⁺ from the crowd. That is just what *one H⁺* pays when it goes in by itself. So each ATP in the cell costs one H⁺ more than at the ring:
 
 $$ \frac{8}{3} + 1 = \frac{11}{3} = 3.67 . $$
 

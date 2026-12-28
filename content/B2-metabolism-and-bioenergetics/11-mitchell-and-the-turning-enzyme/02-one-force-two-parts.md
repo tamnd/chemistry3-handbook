@@ -54,7 +54,7 @@ $$ F\Delta p = 96.485 \times 0.1808 = 17.4\ \text{kJ/mol} . $$
 *Check.* Do it a second way, without volts. The crowd is $10^{0.5} = 3.16$ times larger outside, and $RT\ln 3.16 = 2.579 \times 1.151 = 2.97$ kJ/mol. The charge is worth $96.485 \times 0.150 = 14.47$ kJ/mol. The sum is 17.4 kJ/mol.
 :::
 
-There it is, the 17.4 that you had to take on trust in Chapter 10. The 150 mV and the half unit are round values that we chose, and they are not one measurement. They lie in the right place. A general article gives 170 mV for the voltage alone, and it computes with a force of 173.5 mV for an animal [@wikipediachemiosmosis2026].
+There it is, the 17.4 that you had to take on trust in Chapter 10. The 150 mV and the half unit are round values that we chose, and they are not one measurement. They lie in the right place. A general article gives 170 mV for the voltage by itself, and it computes with a force of 173.5 mV for an animal [@wikipediachemiosmosis2026].
 
 ::: figure fig:mtc-one-force {fig=b2-11-one-force-two-parts width=1 interactive=mix-the-two-parts}
 Two parts on one axis, for a mitochondrion, for the acid bath and for a leaf in the light. The numbers for the leaf are a model. On the site you move the voltage and the two pH values yourself, and the worth of a mole of H⁺ follows.

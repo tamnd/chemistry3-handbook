@@ -34,7 +34,7 @@ Every real wall leaks a little. That is one reason why measured P/O ratios lie b
 
 When you are cold, you shiver. Muscles split ATP and make heat. Newborn babies need heat, too. They are small, so they have much skin for little body, and they cool down fast. They have something that makes heat without shivering: *brown fat*. In a newborn it is about five percent of the body, on the back and at the shoulders [@wikipediabrownfat2026].
 
-Why brown? White fat has one large drop of fat in each cell. Brown fat has many small drops, and between them very many mitochondria. You know the colour. It is the iron of the cytochromes [@wikipediabrownfat2026].
+Why brown? White fat has one large drop of fat in each cell. Brown fat has many small drops, and between them a crowd of mitochondria. You know the colour. It is the iron of the cytochromes [@wikipediabrownfat2026].
 
 In the 1960s people found something odd in this tissue. It burned food as if somebody had made a short circuit. In the 1970s three of them, David Nicholls, Vibeke Bernson and Gillian Heaton, found the reason: a protein in the inner wall that lets H⁺ back in [@wikipediathermogenin2026]. It is called *thermogenin*, the maker of heat, or UCP1.
 
