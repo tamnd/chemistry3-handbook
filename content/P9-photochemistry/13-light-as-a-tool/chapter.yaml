@@ -2,6 +2,6 @@ title: Light as a Tool
 budget: 40
 concepts: [latent-image, photoresist, photoredox-catalyst, solar-fuel]
 figures: []
-sources: [nishiyama2021, takata2020, nicewicz2008, maclaughlin1982, akita2025, bock1979, parklines2025, hututui2026, aebisher2024, whittock2022, dalfen2022, pvlibspectrum2026, eusunscreen2006, wikipedialatentimage2026, wikipediasilverbromide2026, wikipediahwvogel2026, wikipediaboulevard2026, wikipediaphotoresist2026, wikipediaeuv2026, wikipediavirus2026, wikipediaanthotype2026, wikipediarubpy2026, wikipediapsoralen2026, wikipediapdt2026, wikipediaprevitamind2026, wikipediastrontiumtitanate2026, wikipediawatersplitting2026, pubchem2026]
+sources: [nishiyama2021, takata2020, nicewicz2008, maclaughlin1982, akita2025, bock1979, parklines2025, hututui2026, aebisher2024, whittock2022, dalfen2022, pvlibspectrum2026, eusunscreen2006, wikipedialatentimage2026, wikipediasilverbromide2026, wikipediahwvogel2026, wikipediaboulevard2026, wikipediaphotoresist2026, wikipediaeuv2026, wikipediavirus2026, wikipediaanthotype2026, wikipediarubpy2026, wikipediapsoralen2026, wikipediapdt2026, wikipediaprevitamind2026, wikipediastrontiumtitanate2026, wikipediawatersplitting2026, pubchem2026, poisoncontrol2026]
 sims: []
-data: [sun-for-water]
+data: [sun-for-water, photons-on-a-spot]

@@ -33,7 +33,7 @@ Six tools and three questions. In the last column stands what multiplies the fir
 After this chapter you can:
 
 - explain how four silver atoms keep a picture, and what a gain of a billion means;
-- say why a very small pattern gets rough, and compute how rough;
+- say why a tiny pattern gets rough, and compute how rough;
 - write down the yield of a dye that fades, and say why it is so small;
 - follow a catalyst around its cycle, and say where the photon pays;
 - read a number for a solar fuel together with its small print.

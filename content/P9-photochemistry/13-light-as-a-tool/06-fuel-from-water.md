@@ -76,7 +76,7 @@ of the 1000 W, or 1.1 percent.
 :::
 
 ::: figure fig:lgt-two-shares {fig=p9-13-two-shares-side-by-side width=1 interactive=two-shares-side-by-side}
-Two shares for one gap. Dashed: the share of the photons with enough energy that work, set to 100 percent. Solid: the share of the energy of sunlight that hydrogen can keep at best. The farther the gap goes to the red, the more sunlight counts. Computed from the standard spectrum [@pvlibspectrum2026].
+Two shares for one gap. Dashed: the share of the photons with enough energy that work, set to 100 percent. Solid: the share of the energy of sunlight that hydrogen can keep at best. Filled dot: the field of panels. The farther the gap goes to the red, the more sunlight counts. Computed from the standard spectrum [@pvlibspectrum2026].
 :::
 
 @fig:lgt-two-shares shows the way out. A powder that takes light up to 500 nm could keep 7.9 percent, and one that goes to 600 nm 16 percent. That is why people look for powders with a colour. But then each photon brings less, and at the same time it must still pay 1.23 V and the push. So far the yields of the coloured powders are smaller. *A photon that is not taken pays nothing, and a photon that is too small pays nothing either.*

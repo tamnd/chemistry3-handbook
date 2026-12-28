@@ -2744,7 +2744,7 @@
     vi: ảnh ẩn
   forms:
     en: [latent images]
-  home: P9/13-light-as-a-tool
+  home: P9/13-light-as-a-tool/01-four-atoms-of-silver
   prerequisites: [photochemical-reaction, band-gap]
 - id: photoresist
   term:
@@ -2752,7 +2752,7 @@
     vi: chất cản quang
   forms:
     en: [photoresists]
-  home: P9/13-light-as-a-tool
+  home: P9/13-light-as-a-tool/02-lines-thinner-than-a-virus
   prerequisites: [photochemical-reaction, polymer]
 - id: photoredox-catalyst
   term:
@@ -2760,7 +2760,7 @@
     vi: xúc tác quang oxi hoá khử
   forms:
     en: [photoredox catalysts]
-  home: P9/13-light-as-a-tool
+  home: P9/13-light-as-a-tool/04-a-catalyst-that-runs-on-light
   prerequisites: [excited-state-redox, catalyst]
 - id: solar-fuel
   term:
@@ -2768,7 +2768,7 @@
     vi: nhiên liệu mặt trời
   forms:
     en: [solar fuels]
-  home: P9/13-light-as-a-tool
+  home: P9/13-light-as-a-tool/06-fuel-from-water
   prerequisites: [photochemical-reaction, band-gap]
 - id: quantum-requirement
   term:

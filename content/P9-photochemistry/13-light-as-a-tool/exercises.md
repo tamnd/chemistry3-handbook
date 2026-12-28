@@ -137,7 +137,7 @@ For @exr:lgt-dose-for-five-percent. The dose for a scatter of 5 percent against 
 1. Compute the loan of the photon and the heat of each jump from the potentials.
 2. Compute the height of the last station in two ways: along the round, and from A and D by themselves.
 3. Which height in the drawing is wrong?
-4. A friend says: "Perhaps the product really has 1.50 V, and the catalyst has added something." Answer the friend.
+4. A friend says: "Perhaps the product has 1.50 V, and the catalyst has added something." Answer the friend.
 5. Say the rule behind your answer in words, in symbols, and in the language of the drawing.
 :::
 
@@ -156,7 +156,7 @@ For @exr:lgt-broken-cycle. The drawing of the student. One of the heights does n
 :::
 
 ::: exercise exr:lgt-filter-in-a-paint {level=3 kind=context}
-**A filter that is too busy.** A maker of paint has a white powder that takes all ultraviolet light. Under it the wood is dark, and this is good. But of 1,000 photons that the powder takes, one makes a radical.
+**A filter that is too busy.** A maker of paint has a white powder that takes all ultraviolet light. Under it the wood is dark, and this is good. But of 1,000 photons that the powder takes, one makes a radical. This problem is about paint on wood. It says nothing about a sun cream.
 
 1. What happens to the other 999?
 2. The paint layer gets $2 \times 10^{-5}$ mol of ultraviolet photons on each square centimetre in a day. How many moles of radicals come in 100 days?

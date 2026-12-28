@@ -26,7 +26,7 @@ A grain takes one photon after the other. Each electron falls into the trap, and
 
 And the hole? The electron has left a bromide ion that is short of one. If the electron meets this hole again, everything is as before, and the photon was in vain. A good film has something in its grains that catches the holes.
 
-There is also a race against time. One silver atom by itself does not last. It gives its electron away again, and the ion wanders off. In very weak light the second photon comes too late, and the first one has done nothing. So a film needs more light in the dark than its simple rule says.
+There is also a race against time. One silver atom by itself does not last. It gives its electron away again, and the ion wanders off. In weak light the second photon comes too late, and the first one has done nothing. So a film needs more light in the dark than its simple rule says.
 
 ::: definition def:lgt-latent-image (Latent image) {lean="none: a definition, with nothing to prove"}
 A **latent image** is a picture that is in a material and cannot be seen yet. In a film it consists of specks of a few silver atoms on some of the grains. A grain needs a speck of about four atoms or more to be developed [@wikipedialatentimage2026].

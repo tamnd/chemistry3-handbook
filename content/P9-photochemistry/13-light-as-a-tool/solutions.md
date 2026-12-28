@@ -154,7 +154,7 @@ By itself the ion leaves with $1/(650 \times 10^{-9}\ \mathrm s) = 1.54 \times 1
 
 ::: solution exr:lgt-window-that-splits
 1. "Of the photons", and one more thing is missing: between 350 and 360 nm.
-2. Yes. Our eyes see nothing there, so a window that takes just this light looks clear. In this the sentence fits together, and in a way it betrays itself. A window that you can look through leaves the visible light alone, and most of the energy goes through.
+2. Yes. Our eyes see nothing there, so a window that takes just this light looks clear. In this the sentence fits together, and in a way it betrays itself. A window that you can look through lets the visible light pass, and most of the energy goes through.
 3. About 1.1 percent (@ex:lgt-two-shares).
 4. For example: "Of the ultraviolet photons between 350 and 360 nm this window uses 96 percent to split water, and it lets the visible light through. So it can keep at most about one percent of the energy of sunlight."
 :::

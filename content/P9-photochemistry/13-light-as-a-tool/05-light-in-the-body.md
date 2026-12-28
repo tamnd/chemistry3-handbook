@@ -47,7 +47,7 @@ Doctors have used this first step against some illnesses since the early 20th ce
 
 *A ring that opens.* In the skin light opens a ring of 7-dehydrocholesterol, and previtamin D₃ is born. What follows needs warmth and no light. The map of this is in @sec:rcl-ring-opens. For us only one question is left: does twice the light make twice the previtamin?
 
-In 1982 a team put pieces of human skin into light of single colours and into the light of a lamp that imitates the sun [@maclaughlin1982]. Light of 295 to 300 nm worked best. At 295 nm up to 65 percent of the starting substance became previtamin. In the imitated sunlight it was never more than about 20 percent. For the previtamin takes light too, and other forms are made of it. The product drinks from the same glass as the starting substance. This is a photostationary state (@def:ret-photostationary), and no longer light moves it.
+In 1982 a team put pieces of human skin into light of single colours and into the light of a lamp that imitates the sun [@maclaughlin1982]. Light of 295 to 300 nm worked best. At 295 nm up to 65 percent of the starting substance became previtamin. In the imitated sunlight it was never more than about 20 percent. For the previtamin takes light too, and other forms are made of it. The product drinks from the same glass as the starting substance. This is a photostationary state (@def:ret-photostationary), and no longer light moves it. These were pieces of skin in a laboratory. The numbers say nothing about how long a person should be in the sun or under a lamp.
 
 ::: figure fig:lgt-check-first {fig=p9-13-check-first-step width=1}
 For @chk:lgt-first. Four first steps and four stories, in the wrong order.

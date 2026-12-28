@@ -14,7 +14,7 @@ title: Two Shares of a Panel
 
 *Text A.* "Sunlight to hydrogen with 96 percent! In a powder with a new coat almost every light particle does its work. The researchers call it a milestone. Soon every garage will fill its own tank."
 
-*Text B.* "A field of 100 square metres made hydrogen from water for months. But only 0.76 percent of the sunlight ended up in the gas. Critics call it a waste of space."
+*Text B.* "A field of 100 square metres made hydrogen with sunlight for months. But only 0.76 percent of the sunlight ended up in the gas. Critics call it a waste of space."
 
 Both texts are invented. The two numbers are real. One is from a paper of 2020 [@takata2020] and one is from a paper of 2021 [@nishiyama2021].
 

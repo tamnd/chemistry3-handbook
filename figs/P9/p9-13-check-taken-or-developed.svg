@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure p9-13-check-taken-or-developed from figs/P9/p9-13-silver.py, function taken; fig:lgt-check-taken -->
-<metadata id="m3-figure">{"name": "p9-13-check-taken-or-developed", "source": "figs/P9/p9-13-silver.py", "function": "taken", "labels": ["fig:lgt-check-taken"], "sha256": "f9b42cc7795dcae0f38f89ab88083556f0876dd63253cf1374bfc48634c564cd", "kind": "drawing", "alt": "A table of four films. A: the lens was open, no bath yet. B: the lens stayed closed, then the bath. C: the lens was open, then the bath. D: the film lay in daylight before the bath, then the bath. A last column has empty fields for what one sees."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-check-taken-or-developed", "source": "figs/P9/p9-13-silver.py", "function": "taken", "labels": ["fig:lgt-check-taken"], "sha256": "8e3cf35c35697119c0424feaf79648fc2ac601e03cfeb25bb358ba67f741e20c", "kind": "drawing", "alt": "A table of four films. A: the lens was open, no bath yet. B: the lens stayed closed, then the bath. C: the lens was open, then the bath. D: the film lay in daylight before the bath, then the bath. A last column has empty fields for what one sees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

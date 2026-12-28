@@ -24,12 +24,12 @@ No chemical is used here, so there is no pictogram. Read this box to its end bef
 - **Not for eating or drinking.** Write NOT A DRINK on the dish. Nobody tastes the juice, and nobody eats the pieces of cabbage that were in the lab.
 - **Stains.** The juice colours cloth and wood. Wear an old shirt, and lay old newspaper under everything. Wipe up a spill on the floor at once, because it is slippery.
 - **Small children and pets:** no child under six years and no pet is in the room while you work with the juice.
-- **The plastic sheet.** It never goes over a face. The adult cuts its corners round, lays it down and tapes it along all four sides, out of the reach of small children. After the lab the adult takes it away. **In a home with a child under six it does not stay on the sill.** Leave the plastic out there, or do the form on paper at the end of this page.
+- **The plastic sheet.** It never goes over a face. The adult cuts its corners round, lays it down and tapes it along all four sides, out of the reach of small children. After the lab the adult takes it away and puts it into the bin, or keeps it where no small child can reach it. **In a home with a child under six it does not stay on the sill.** Leave the plastic out there, or do the form on paper at the end of this page.
 - **The window** stays closed. Choose a sill that you reach with both feet on the floor. Nobody climbs, and no chair stands below it.
 - **Nobody looks at the Sun,** not through the window, not through the plastic and not through the paper. Set up the pack and look at it when the Sun does not shine into this window. Daylight is the only light of this lab. No lamp.
-- **On the same day** the rest of the juice goes into the sink and the cabbage into the bin. The juice waits for no second day. The dish does not hold food again. Wash the bowl, the spoon and the scissors with soap, and then your hands.
+- **Throw away:** on the same day the rest of the juice goes into the sink and the cabbage into the waste bin. The juice waits for no second day. The dish does not hold food again. Wash the bowl, the spoon and the scissors with soap, and then your hands.
 - **Mould.** Paper goes to the window only when it is dry. If you see mould, do not open the pack. The adult puts it into a bag, closes the bag and throws it away.
-- **If something goes wrong:** for a cut, press a clean cloth on it. For an eye, rinse with much running water at once, and somebody calls the poison centre [@poisoncontrol2026]. If somebody cannot breathe or cannot be awakened, call the emergency number. Write both numbers here before you start: ______ and ______
+- **If something goes wrong:** for a cut, press a clean cloth on it. For an eye, rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026]. If somebody cannot breathe or cannot be awakened, call the emergency number. Write both numbers here before you start: ______ and ______
 
 :::
 
@@ -37,13 +37,13 @@ No chemical is used here, so there is no pictogram. Read this box to its end bef
 
 **The juice.**
 
-1. Spread the newspaper. The adult cuts the cabbage into very small pieces, puts them into the bowl with four spoons of cold water, and crushes them with the spoon for five minutes.
+1. Spread the newspaper. The adult cuts the cabbage into small pieces, puts them into the bowl with four spoons of cold water, and crushes them with the spoon for five minutes.
 2. The adult lays a coffee filter over the dish, puts the wet cabbage on it, folds it, and presses with the spoon. Some spoons of dark juice are enough.
 
 **The paper.**
 
 3. Fold the second filter to a pad. Dip it into the juice, and wipe two sheets of paper with it, evenly, on one side.
-4. Lay the sheets flat into the box and close it. Leave them there until they are dry, one night at least.
+4. Lay the sheets flat into the box and close it. The box stands out of the reach of small children and pets. Leave the sheets there until they are dry, one night at least.
 5. Clean up as the safety box says.
 
 **The pack.**
@@ -94,7 +94,7 @@ These are causes that we expect. Nobody has sent us a result yet.
 
 ## Change one thing
 
-- *A second layer.* Wipe one half of the sheet once more when it is dry, on the same day and with the same juice. Which half looks paler after a week? In a thick layer the front takes the light and the back stays in the shade.
+- *A second layer.* Wipe one half of the sheet a second time on the first day, right after the first wipe and before it goes into the box. Which half looks paler after a week? In a thick layer the front takes the light and the back stays in the shade.
 - *Another window.* Lay two packs from one sheet on two sills. What do you have to write down besides the number?
 - *A cloudy week and a sunny week.* Count the days and not only their number.
 

@@ -113,8 +113,8 @@ def views(c):
     c.arrow((6.7, 4.6), (7.72, 5.0), color=ELECTRON, width=1.4)
     c.circle((7.98, 5.12), 0.24, color=STAR, dash="dashed", width=1.3)
     words(c, 8.2, 5.65, "trap", color=STAR, size=FINE)
-    disc(c, 7.98, 3.35, 0.15, ION, "", k=0.1)
-    c.arrow((7.98, 3.58), (7.98, 4.8), color=ION, width=1.4)
+    disc(c, 8.62, 3.3, 0.15, ION, "", k=0.1)
+    c.arrow((8.58, 3.52), (8.1, 4.82), color=ION, width=1.4)
     words(c, 6.72, 1.25, "blue: an electron")
     words(c, 6.72, 0.7, "dark: a silver ion, loose")
     for y0, y1, k, s in ((1.5, 2.5, 0.35, "full band"), (5.3, 6.3, 0.85, "empty band")):
@@ -165,7 +165,7 @@ def gain(c):
     for k in range(4):
         c.point(f.at(0.7 + 0.8 * k, np.log10(k + 1)), color=hue(440), r=2.6)
     t = np.linspace(4.9, 10, 160)
-    f.points(t, np.log10(4 + (whole - 4) / (1 + np.exp(-(t - 7.6) * 7.0))), color=INK, width=2.0)
+    f.points(t, np.log10(whole / (1 + (whole / 4 - 1) * np.exp(-(t - 4.9) * 7.0))), color=INK, width=2.0)
     f.points([3.1, 4.9], [np.log10(4)] * 2, color=GREY, width=1.2, dash="dashed")
     words(c, 3.7, 5.75, "light: four photons", color=hue(440))
     words(c, 6.05, 0.55, "one after the other")
