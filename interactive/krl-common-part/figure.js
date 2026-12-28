@@ -5,10 +5,10 @@ chbFigure("krl-common-part", (function () {
   var ROWS = [
     ["chlorine, the free gas", "khí chlorine tự do", 71],
     ["hydrogen chloride", "hydrogen chloride", 35.5],
-    ["mercury(II) chloride", "thủy ngân(II) chloride", 71],
+    ["mercury(II) chloride", "mercury(II) chloride", 71],
     ["arsenic(III) chloride", "arsenic(III) chloride", 106.5],
-    ["tin(IV) chloride", "thiếc(IV) chloride", 142],
-    ["iron(III) chloride", "sắt(III) chloride", 213]
+    ["tin(IV) chloride", "tin(IV) chloride", 142],
+    ["iron(III) chloride", "iron(III) chloride", 213]
   ];
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }

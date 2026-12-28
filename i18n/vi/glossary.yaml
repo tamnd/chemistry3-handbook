@@ -7841,6 +7841,11 @@ entries:
     home: F6
     source: choice of this project
     note: the rule of Dalton that one known compound of two elements has one atom of each. No school or university textbook was opened for this term yet
+  - en: vapour density method
+    vi: phương pháp tỉ khối hơi
+    home: F6
+    source: choice of this project
+    note: the weight of a molecule from the density of its vapour. No school or university textbook was opened for this term yet
   - en: phlogiston
     vi: phlogiston
     home: F6
