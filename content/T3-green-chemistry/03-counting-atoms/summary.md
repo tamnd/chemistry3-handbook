@@ -23,8 +23,8 @@ Five questions, five numbers. The last line has no number, and it is the reason 
 | Formula | Number | It holds when |
 | ------------------------------------ | ------------ | ------------------------------ |
 | $\mathrm{AE} = n_\mathrm{P} M_\mathrm{P}/\sum_i n_i M_i$ | @eq:cta-atom-economy | the equation is balanced; for a road add the equations first |
-| $\mathrm{RME} = \frac{m_\mathrm{eq}}{m_\mathrm{in}} \times \mathrm{AE} \times Y$ | @eq:cta-three-factors | solvent and water are not counted |
-| $E = m_\mathrm{waste}/m_\mathrm{P}$ | @eq:cta-e-factor | always; it is a definition, with its words |
+| $\mathrm{RME} = \frac{m_\mathrm{eq}}{m_\text{in}} \times \mathrm{AE} \times Y$ | @eq:cta-three-factors | solvent and water are not counted |
+| $E = m_\text{waste}/m_\mathrm{P}$ | @eq:cta-e-factor | always; it is a definition, with its words |
 | $E = 1/\mathrm{RME} - 1$ | @eq:cta-e-and-rme | one step, reagents only |
 | $\mathrm{PMI} = E + 1$ | @eq:cta-pmi-e | both count the same things |
 | $E = E_1 m_1 + \ldots + E_k m_k$ | @eq:cta-steps-add | each $m_i$ belongs to one kilogram of the last product |

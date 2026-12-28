@@ -47,7 +47,7 @@ What is the atom economy, and how much calcium chloride comes with each kilogram
 A guess first. Both products are salts with similar formulas. So perhaps a half.
 
 *The sum.* Two NaCl weigh $2 \times 58.44 = 116.9$ g, one CaCO₃ weighs 100.1 g, together 217.0 g. The soda weighs 106.0 g.
-$$ \mathrm{AE} = \frac{106.0}{217.0} = 0.489. $$
+$$ \mathrm{AE} = \frac{\qty{106.0}{}}{\qty{217.0}{}} = \qty{0.489}{}. $$
 The calcium chloride weighs 111.0 g, so $111.0/106.0 = 1.05$ kg of it come with each kilogram of soda.
 
 *Look back.* The two masses 106.0 and 111.0 add up to 217.0, as they must. More of the other salt is made than of the soda. Is it waste? This depends on a question that no formula answers: does anybody buy it? Keep this in mind until @sec:cta-same-salt. (Salt and limestone do not do this by themselves. The real way goes round several corners, and T4 tells it. The sum of formulas does not care for corners.)
