@@ -1,2 +1,3 @@
 # Volumes that are translated and stay out of the Vietnamese books of the next release (scripts/hold-translations.sh, docs/releasing.md).
 # One code on a line, with the reason after #.
+E3 # about 200 open repairs of the wording in #3742, it comes with the next release after they are read
