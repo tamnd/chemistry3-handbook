@@ -14,7 +14,7 @@ Carbon threads in resin, all in one direction. The line is the formula for the m
 
 The dots lie 5 to 24 percent above the line. They come from bars that were pulled until they broke, with one bar for each angle. The curve of such a bar bends a little, so this is no fault of the formula.
 
-The strength falls even deeper. The bar with the pull along its threads broke at 563 MPa, the one at 15 degrees at 198 MPa, and the one straight across at 28 MPa [@chamis1978]. That is a twentieth. *A bundle of the best threads has the strength of its glue as soon as you pull from the side.*
+The strength falls even deeper. In @sec:phn-mixtures we said that the strength of a composite hangs on the direction, and we promised to count it out. Here is the count. The bar with the pull along its threads broke at 563 MPa, the one at 15 degrees at 198 MPa, and the one straight across at 28 MPa [@chamis1978]. That is a twentieth. *A bundle of the best threads has the strength of its glue as soon as you pull from the side.*
 
 Trees know this. In yellow birch the modulus across the grain and along the rings is one twentieth of that along the grain [@woodhandbook2021]. A log splits along and never across.
 
