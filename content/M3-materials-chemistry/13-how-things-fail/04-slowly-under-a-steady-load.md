@@ -4,7 +4,7 @@ title: Slowly, under a steady load
 
 ## A load that only hangs {#sec:tir-a-load-that-stays}
 
-Not every part is shaken. Some loads only hang there, day and night, always the same. With Chapter 4 you would say: the stress is far below the yield strength, so the part stretches a little and stays so. For a steel hook in a cool room this is right. For a sheet of lead on a steep roof it is not. It sinks, slower than any clock hand, and after many years it has folds and tears.
+Not every part is shaken. Some loads only hang there, day and night, always the same. With Chapter 4 you would say: the stress is far below the yield strength, so the part stretches a little and stays so. For a steel hook in a cool room this is right. For a sheet of lead on a steep roof it is not. It sinks, slower than any clock hand, and after many years it has folds and tears. (Lead is poisonous, for children most of all [@atsdrlead2020]. Nobody touches or scrapes such a sheet.)
 
 ::: definition def:tir-creep (Creep) {lean="none: a word for a behaviour"}
 **Creep** is the slow, lasting change of shape of a solid under a steady load that lies below its yield strength. Its speed grows steeply with the temperature and with the stress.

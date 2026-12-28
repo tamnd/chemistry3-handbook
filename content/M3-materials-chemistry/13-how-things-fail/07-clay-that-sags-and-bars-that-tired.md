@@ -23,17 +23,18 @@ Read this first. The lab uses only soft modelling clay and paper. The dangers ar
 - **Clay only:** never hang a load on metal, glass, hard plastic or a shelf to see whether it bends. Such things fail without a sign, and they hurt people who stand below.
 - **Read the pack:** some clay contains wheat. Whoever must avoid wheat does not touch it. Nobody eats any clay.
 - **Who:** no child under six and no pet is in the room while clay lies there, also in the night. If you cannot make sure of that, take the form on paper below.
-- **The book:** it lies flat and wholly on the table, a hand's breadth from the edge.
+- **The book:** take a light paperback. It lies flat, its edge level with the edge of the table and never over it. Nobody walks or plays at this table until the lab is over.
+- **The floor:** tape the sheet on the floor down, or somebody slips on it. A piece of clay that falls is picked up at once.
 - **Eyes:** safety glasses are not needed, for nothing breaks and nothing flies.
 - **Throw away:** the clay goes back into its box for the next lab. Dry crumbs go into the waste bin, never into the sink. The paper goes into the paper recycling. Wipe the table, and wash your hands.
-- **If something goes wrong:** when somebody chokes or cannot breathe, call the emergency number at once. Write it here before you start: ______.
+- **If something goes wrong:** when somebody chokes or cannot breathe, call the emergency number at once. If a child has swallowed clay, call the poison centre [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______
 
 :::
 
 You also need a ruler, a pencil, a book, a clock and a strip of sticky tape.
 
 1. Draw lines across a sheet of paper, 5 mm apart, and number them. Tape it to the leg of a chair or to a box beside the table edge, so that the lines are level with the table top and below it.
-2. Lay a second sheet on the floor below the edge.
+2. Tape a second sheet to the floor below the edge.
 3. Roll and press the clay to a bar 12 cm long, 1 cm wide and 1 cm high. It should be as even as you can make it.
 4. Lay the bar flat on the table. Let 8 cm stick out over the edge. Lay the book on the other 4 cm.
 5. Hold the free end level with one finger. Take the finger away and start the clock.
