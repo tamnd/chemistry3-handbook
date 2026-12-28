@@ -1,0 +1,15 @@
+key: pingoud2001
+type: article
+authors: ["Alfred Pingoud", "Albert Jeltsch"]
+title: "Structure and function of type II restriction endonucleases"
+journal: "Nucleic Acids Research"
+volume: "29"
+number: "18"
+year: 2001
+pages: "3705-3727"
+doi: 10.1093/nar/29.18.3705
+accessed: 2026-12-28
+open: true
+note: "Read in parts on PubMed Central: the twins, the hydrogen bonds to the letters, the search along the DNA, the cut."
+uses:
+  B3/11: "How a protein reads a word, and what the cut leaves."

@@ -42,18 +42,18 @@ say:
     vi: "Ống kết thúc quá muộn. Ethene đã tạo ra lại biến thành muội."
 checks:
   - in: {c: 850, t: 0.25}
-    out: {ethane: 20.48654749, ethene: 68.79170815, soot: 10.72174435, best: 0.226, say: good}
+    out: {ethane: 25.75181444, ethene: 63.99968225, soot: 10.24850331, best: 0.2085, say: good}
   - in: {c: 850, t: 0.5}
-    out: {ethane: 17.45366325, ethene: 58.96543014, soot: 23.58090661, best: 0.226, say: late}
+    out: {ethane: 23.77394969, ethene: 54.12940413, soot: 22.09664617, best: 0.2085, say: late}
   - in: {c: 850, t: 0.05}
-    out: {ethane: 61.22605941, ethene: 37.93743131, soot: 0.8365092787, best: 0.226, say: early}
-  - in: {c: 800, t: 0.7}
-    out: {ethane: 32.95441369, ethene: 58.05144676, soot: 8.994139548, best: 0.685, say: good}
+    out: {ethane: 61.6661486, ethene: 37.50240658, soot: 0.8314448127, best: 0.2085, say: early}
+  - in: {c: 800, t: 0.6}
+    out: {ethane: 39.86126165, ethene: 53.19835503, soot: 6.940383318, best: 0.6185, say: good}
   - in: {c: 900, t: 0.08}
-    out: {ethane: 13.45223909, ethene: 77.10909144, soot: 9.438669467, best: 0.078, say: good}
+    out: {ethane: 17.3583891, ethene: 73.48240127, soot: 9.159209635, best: 0.074, say: good}
   - in: {c: 950, t: 1}
-    out: {ethane: 0.1945941674, ethene: 1.482792686, soot: 98.32261315, best: 0.0285, say: late}
+    out: {ethane: 0.4011776111, ethene: 1.800059653, soot: 97.79876274, best: 0.0275, say: late}
   - in: {c: 750, t: 1}
-    out: {ethane: 60.84739954, ethene: 36.98827829, soot: 2.164322166, best: 1, say: slow}
+    out: {ethane: 62.65386175, ethene: 35.23785887, soot: 2.108279377, best: 1, say: slow}
   - in: {c: 800, t: 0.2}
-    out: {ethane: 61.34457811, ethene: 37.41631843, soot: 1.239103458, best: 0.685, say: early}
+    out: {ethane: 62.17749123, ethene: 36.5978317, soot: 1.224677068, best: 0.6185, say: early}

@@ -8,5 +8,6 @@ accessed: 2026-12-27
 open: true
 note: "Last changed on 20 May 2026. Rates at the power stations for the year 2023. Our table is in data/T3/grid-factors."
 uses:
+  T3/06: "Three regions of the grid of the United States for the same five kilowatt hours."
   T3/10: "The electricity of other regions, for the shirt in the dryer."
   T3/11: "The grid of Puerto Rico, for a wash and for a warm-air dryer."
