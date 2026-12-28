@@ -76,9 +76,9 @@ There is one more trick, and you can test it with a cup. A hot stream has two cu
 
 *Both at once.* Water needs 4.19 J for each gram and degree. The end is the mean, weighted with the masses:
 $$ \frac{200 \times 50 + 400 \times 20}{600} = 30\ ^\circ\mathrm{C} . $$
-The cup has cooled by 20 degrees. It gave $200 \times 4.19 \times 20 = 16.7$ kJ.
+The cup has cooled by 20 degrees. It gave $200 \times 4.19 \times 20 = 16.8$ kJ.
 
-*One after the other.* In the first bowl both end at 35 °C, and the cup gives 12.6 kJ. In the second bowl it starts at 35 °C and ends at 27.5 °C. It gives another 6.3 kJ. Together these are 18.8 kJ.
+*One after the other.* In the first bowl both end at 35 °C, and the cup gives 12.6 kJ. In the second bowl it starts at 35 °C and ends at 27.5 °C. It gives another 6.3 kJ. Together these are 18.9 kJ.
 
 *What it means.* The same warm cup and the same cold water, and the row gives an eighth more heat. In the row the cup always has somebody before it who is still cold.
 
