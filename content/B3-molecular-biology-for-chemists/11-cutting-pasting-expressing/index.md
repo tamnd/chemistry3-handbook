@@ -4,7 +4,7 @@ title: Cutting, Pasting, Expressing
 
 There are bacteria with a protein that cuts DNA in two. It does not cut anywhere. It looks for six letters, GAATTC, and it cuts there and nowhere else. This is a good weapon against a virus, for a virus that comes in is nothing but a long thread of DNA.
 
-But the bacterium is full of DNA, too. Its own text has 4.6 million letters. Six letters in a row are not much, and by chance alone GAATTC should stand in it about a thousand times. Each of these places is a place to cut. *Why does the bacterium not cut itself to pieces?*
+But the bacterium is full of DNA, too. Its own text has 4.6 million letters. Six letters in a row are not much, and by chance GAATTC should stand in it about a thousand times. Each of these places is a place to cut. *Why does the bacterium not cut itself to pieces?*
 
 ::: figure fig:gtl-opening {fig=b3-11-opening-a-thousand-places width=1}
 The ring of DNA of a bacterium, with marks where the six letters stand. The scissors are in the same cell, day and night.

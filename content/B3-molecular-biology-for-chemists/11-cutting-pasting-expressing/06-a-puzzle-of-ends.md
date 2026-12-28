@@ -56,7 +56,7 @@ Strips 1, 4 and 7, and what half a turn does to strip 4. The letters are the fre
 
 *Step 4.* Two ways, one with both arrows in the same direction and one with the arrows against each other. The ends allow both.
 
-*Step 5.* One way with the arrows in the same direction: 4 and then 7. The other one needs a turned 7, and this is a strip 4 at its ends. Behind the right end of 4 it does not fit. *So two different ends fix the direction.* But the two arrows of 4 and 7 point the same way only because we drew them so. What the ends really fix is that each strip has one place.
+*Step 5.* One way with the arrows in the same direction: 4 and then 7. The other one needs a turned 7, and this is a strip 4 at its ends. Behind the right end of 4 it does not fit. *So two different ends fix the direction.* But the two arrows of 4 and 7 point the same way only because we drew them so. What the ends do fix is that each strip has one place.
 
 *Step 6.* Strip 10 closes with itself, and it fits each other blunt end, either way round. A blunt end asks for nothing.
 

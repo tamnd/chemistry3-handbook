@@ -174,7 +174,7 @@ $1/p = 4^k$; 13.5 percent; $2/p$, and 12,500 pairs for lambda.
 1. Start at a cut. The next place must not come at the first $m - 1$ positions, each time with the chance $1 - p$. At position $m$ it comes, with the chance $p$. The product is $p(1 - p)^{m-1}$.
 2. $\bar L = \sum_{m=1}^{\infty} m\,p\,(1 - p)^{m-1} = p/p^2 = 1/p = 4^k$.
 3. A piece is longer than $L$ when nothing comes at $L$ positions: $(1 - p)^L \approx \mathrm{e}^{-pL}$. For $L = 2/p$ this is $\mathrm{e}^{-2} = 0.135$, about one piece in seven.
-4. A long piece has more letters, so a letter picked by chance lies more often in a long one. From the chosen letter one waits $1/p$ to the right and $1/p$ to the left. Together this is $2/p$. For lambda $\sum L^2/\sum L = \num{6.07e8}/48{,}502 = 12{,}500$ pairs. The mean length is 8084, so the factor is 1.5 and not 2. With six pieces one cannot expect more.
+4. A long piece has more letters, so a letter picked by chance lies more often in a long one. From the chosen letter one waits $1/p$ to the right and $1/p$ to the left. Together this is $2/p$. For lambda $\sum L^2/\sum L = 6.07 \times 10^8/48{,}502 = 12{,}500$ pairs. The mean length is 8084, so the factor is 1.5 and not 2. With six pieces one cannot expect more.
 :::
 
 ::: hint exr:gtl-share-of-ends

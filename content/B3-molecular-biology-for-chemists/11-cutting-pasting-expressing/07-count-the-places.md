@@ -21,7 +21,7 @@ These places were counted in the open text of lambda [@enalambda2026]. A place h
 
 **Your work.**
 
-1. **Expect.** How many places does @eq:gtl-expected-places foretell for one word? By chance alone a count scatters by about the root of the expected number. Compute this root, too.
+1. **Expect.** How many places does @eq:gtl-expected-places foretell for one word? When only chance is at work, a count scatters by about the root of the expected number. Compute this root, too.
 2. **Compare.** How many of these scatters is each count away from the expected number?
 3. **Cut.** GAATTC is cut behind its first letter. The DNA in the particle of the virus is a thread with two ends. Compute the lengths of the six pieces. Add them, and see whether nothing got lost.
 4. **Draw.** Draw the six pieces as strips, sorted by length, 1 cm for 2000 pairs. What is the mean length?

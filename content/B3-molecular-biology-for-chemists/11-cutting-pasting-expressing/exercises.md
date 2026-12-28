@@ -112,10 +112,15 @@ There are three ways to get a text for a human protein: cut the gene out of huma
 Here are six questions that one could have asked in 1975.
 
 (a) Can a new ring of DNA still be copied after a week outside a cell?
+
 (b) Is a risk that nobody can measure a reason to wait?
+
 (c) Do ends of human DNA and of bacterial DNA fit each other?
+
 (d) Who should decide which experiments are done?
+
 (e) Can a changed *E. coli* live in the bowel of a person beside the others?
+
 (f) How much energy does it take to break one bond of the backbone?
 
 1. Sort them into three groups: chemistry already had the answer, an experiment could give it, or no experiment can.
