@@ -1,0 +1,11 @@
+title: Dập tắt ánh sáng
+budget: 40
+concepts: [stern-volmer-law, static-quenching, excimer]
+figures: [p9-06-opening-a-pinch-of-salt, p9-06-three-views-quenching, p9-06-one-more-stream, p9-06-what-partners-do, p9-06-check-new-share, p9-06-glow-falls-line-rises, p9-06-line-of-acetone, p9-06-what-the-ends-mean, p9-06-line-at-four-colours, p9-06-where-the-line-bends, p9-06-check-read-the-slope, p9-06-slope-is-a-product, p9-06-partner-on-its-way, p9-06-under-the-speed-limit, p9-06-check-faster-than-allowed, p9-06-pairs-before-the-light, p9-06-same-glow-other-clock, p9-06-error-dimmer-means-fewer, p9-06-warm-tells-too, p9-06-curve-from-two-ways, p9-06-decision-in-three-questions, p9-06-check-collision-or-pair, p9-06-two-molecules-one-glow, p9-06-second-band-grows, p9-06-check-new-band, p9-06-fibre-with-a-clock, p9-06-lifetime-against-oxygen, p9-06-same-time-two-pressures, p9-06-lab-grid, p9-06-summary-line-rate-judge, p9-06-problem-three-partners, p9-06-problem-unknown-quencher, p9-06-problem-three-glasses]
+sources: [brandt2010, gong2026, gutow2005, li2025pyrene, link2025, poisoncontrolfirstaid2026, stokes1852, tonet2024, usgs2011, velapoldi1980, wikipediaexcimer2026, wikipediamaxvolmer2026, wikipediaquenching2026, wikipediasternvolmer2026, witthauer2023]
+sims: []
+data: [acetone-helium, oxygen-fibre, quench-model]
+source: content/P9-photochemistry/06-putting-out-the-light/chapter.yaml
+source_hash: 81f2bac7
+translator: agent:vi-2026-12
+reviewed_by: ""

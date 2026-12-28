@@ -24,7 +24,7 @@ Here $[\mathrm{Q}]$ is the concentration of the partner, in mol/L. The partner i
 
 For chloride and quinine $k_\mathrm{q}$ was measured with short flashes. It is $5.2 \times 10^{9}$ L/(mol s) [@gutow2005]. In the glass with the pinch of salt there are 10 mmol of chloride in each litre. So the new way has the speed
 
-$$ (5.2 \times 10^{9}\ \mathrm{L/(mol\,s)})(0.010\ \mathrm{mol/L}) = 5.2 \times 10^{7}\ \mathrm{s^{-1}} . $$
+$$ (\qty{5.2}{} \times 10^{9}\ \mathrm{L/(mol\,s)})(\qty{0.010}{}\ \mathrm{mol/L}) = \qty{5.2}{} \times 10^{7}\ \mathrm{s^{-1}} . $$
 
 Look at this number, and look at the sum above. *The new way is as quick as the two old ones together.*
 
@@ -39,7 +39,7 @@ The ways out of excited quinine as streams. Above without salt, below with 10 mm
 
 *Work.* The sum of all three is $(2.83 + 2.35 + 5.20) \times 10^{7} = 10.38 \times 10^{7}\ \mathrm{s^{-1}}$. The shares are
 
-$$ \frac{2.83}{10.38} = 0.27, \qquad \frac{2.35}{10.38} = 0.23, \qquad \frac{5.20}{10.38} = 0.50, $$
+$$ \frac{\qty{2.83}{}}{\qty{10.38}{}} = \qty{0.27}{}, \qquad \frac{\qty{2.35}{}}{\qty{10.38}{}} = \qty{0.23}{}, \qquad \frac{\qty{5.20}{}}{\qty{10.38}{}} = \qty{0.50}{}, $$
 
 and the lifetime is $1/(1.038 \times 10^{8}\ \mathrm{s^{-1}}) = 9.6$ ns.
 
