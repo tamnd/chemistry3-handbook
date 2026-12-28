@@ -19,7 +19,7 @@ Two motions have a **vibrational coupling** when a displacement of one of them c
 In a molecule there are two ways to be coupled. The first one needs no extra spring. The two O-H bonds of water share the oxygen atom. When the left bond gets longer, the oxygen moves a little to the left, and this changes the right bond as well. The second way goes through the electrons. When one bond is stretched, the electrons arrange themselves anew, and the other bond becomes a little stronger or weaker.
 
 How fast does the energy change its place in water? The two dances of the stretching are 99 cm⁻¹ apart. A bond that has been pulled is a sum of these two dances. After a time $1/(2c\,\Delta\tilde\nu)$ one of them is half a swing ahead, and the sum stands in the other bond:
-$$ t = \frac{1}{2 \cdot (2.998 \times 10^{10}\ \text{cm/s}) \cdot 99.14\ \text{cm}^{-1}} = 1.68 \times 10^{-13}\ \text{s} = 168\ \text{fs}. $$
+$$ t = \frac{1}{2 \cdot (\qty{2.998}{} \times 10^{10}\ \text{cm/s}) \cdot \qty{99.14}{}\ \text{cm}^{-1}} = \qty{1.68}{} \times 10^{-13}\ \text{s} = 168\ \text{fs}. $$
 One swing takes 9 fs. So the left bond gives its energy to the right one within 19 swings.
 
 ## Two tables {#sec:nmd-tables}
@@ -51,7 +51,7 @@ In words: find the motions for which the springs give each atom just the force t
 In F1 you divided by the roots of the masses first. Then one matrix is left, and its eigenvalues are $\omega^2$ (@der:eig-co2). This is the same thing. Here we keep two tables, because in the next section we change one of them and leave the other as it is.
 
 To get a wavenumber in cm⁻¹ from springs in N/m and masses in u, use one number for all molecules:
-$$ \tilde\nu = 130.28\ \text{cm}^{-1} \cdot \sqrt{\lambda}, \qquad \lambda = \omega^2 \ \text{in (N/m)/u}. $$ {#eq:nmd-units}
+$$ \tilde\nu = \qty{130.28}{}\ \text{cm}^{-1} \cdot \sqrt{\lambda}, \qquad \lambda = \omega^2 \ \text{in (N/m)/u}. $$ {#eq:nmd-units}
 
 ## Let a computer do the last step {#sec:nmd-computer}
 
@@ -75,7 +75,7 @@ A guess first. In which of the two dances does the carbon atom move, and what do
 The sum. The two dances are known from their shape.
 $$ \text{in step:}\ \ \lambda = \frac{k + k_{12}}{m_\ce{O}}, \qquad \text{against each other:}\ \ \lambda = (k - k_{12})\left(\frac1{m_\ce{O}} + \frac2{m_\ce{C}}\right). $$ {#eq:nmd-co2}
 Set $k_{12} = 0$ first. Then the spring falls out of the ratio:
-$$ \frac{\tilde\nu_\text{against}}{\tilde\nu_\text{in step}} = \sqrt{1 + \frac{2m_\ce{O}}{m_\ce{C}}} = \sqrt{1 + \frac{2 \cdot 15.995}{12.000}} = 1.915 . $$
+$$ \frac{\tilde\nu_\text{against}}{\tilde\nu_\text{in step}} = \sqrt{1 + \frac{2m_\ce{O}}{m_\ce{C}}} = \sqrt{1 + \frac{2 \cdot \qty{15.995}{}}{\qty{12.000}{}}} = \qty{1.915}{} . $$
 The measured ratio is $2349/1337 = 1.757$. *No* spring can repair this. The model is too simple.
 
 Now let the bonds feel each other. The first line gives $k + k_{12} = 1684$ N/m, and the second gives $k - k_{12} = 1419$ N/m. So $k = 1551$ N/m and $k_{12} = 133$ N/m.
