@@ -9,14 +9,14 @@ inputs:
     step: 0.5
     start: 1
   - key: liquid
-    label: {en: "0 = syrup, 1 = water", vi: "0 = xi-rô, 1 = nước"}
+    label: {en: "0 = syrup, 1 = water", vi: "0 = si-rô, 1 = nước"}
     min: 0
     max: 1
     step: 1
     start: 0
 readout:
   - key: mean
-    label: {en: "Mean film in micrometres", vi: "Màng trung bình, tính bằng micromét"}
+    label: {en: "Mean film in micrometres", vi: "Màng trung bình, tính bằng micrômét"}
     digits: 1
   - key: mass
     label: {en: "Liquid on the sheet in grams", vi: "Chất lỏng trên tấm nhựa, tính bằng gam"}

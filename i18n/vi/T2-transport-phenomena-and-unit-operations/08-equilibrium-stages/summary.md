@@ -14,7 +14,7 @@ Cả chương trong bốn hình: bậc, tấm bản đồ, chuỗi, và đườn
 
 - *Vào thế nào cũng được, ra thì đồng ý với nhau* (@def:eqs-equilibrium-stage).
 - *Hai câu hỏi cho mỗi bậc:* phép cân bằng và đường cong (@sec:eqs-in-and-out).
-- *Hỗn hợp sôi ở giữa hai điểm sôi của chất tinh khiết,* và hơi của nó giàu hơn về chất nào rời đi thường hơn (@sec:eqs-two-pressures).
+- *Hỗn hợp sôi ở giữa hai điểm sôi của chất tinh khiết,* và hơi của nó giàu hơn về chất nào hay rời đi hơn (@sec:eqs-two-pressures).
 - *Một đoạn nằm ngang trong thấu kính là một điểm trong hình vuông* (@sec:eqs-square).
 - *Với hai chất lỏng giống nhau, một con số làm nên cả đường cong:* $\alpha$, tỉ số giữa hai áp suất hơi của chất tinh khiết (@eq:eqs-curve).
 - *Một bậc nhân tỉ số lên, chứ không cộng thêm vào phần trăm* (@sec:eqs-chain-of-boilings).

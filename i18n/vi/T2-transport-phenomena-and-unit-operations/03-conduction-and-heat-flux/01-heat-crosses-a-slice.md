@@ -18,7 +18,7 @@ Một hàng nguyên tử trong chất rắn. Nguyên tử bên trái rung mạnh
 
 Kim loại còn có cách thứ hai. Các electron tự do của nó chạy khắp cả miếng và mang năng lượng theo. Vì thế cái thìa kim loại trong bát canh nóng thì ấm đến tận cán, còn thìa gỗ thì không.
 
-Trong chất khí, không có nguyên tử nào xếp hàng cạnh nhau cả. Các phân tử bay, gặp nhau rồi chia nhau năng lượng. Mỗi xentimét khối chỉ có ít phân tử, nên khí đứng yên là con đường tồi cho nhiệt.
+Trong chất khí, không có nguyên tử nào xếp hàng cạnh nhau cả. Các phân tử bay, gặp nhau rồi chia nhau năng lượng. Mỗi xentimét khối chỉ có ít phân tử, nên khí đứng yên dẫn nhiệt rất kém.
 
 Hãy đếm phần đi qua. **Mật độ dòng nhiệt** $J_q$ là lượng nhiệt đi qua một mét vuông trong một giây. Đơn vị của nó là W/m², vì một oát là một jun trong mỗi giây. Đây là cùng một loại số với mật độ dòng của đường ở Chương 1 (@def:stw-molar-flux), chỉ thay mol bằng jun.
 
@@ -27,9 +27,9 @@ Hãy đếm phần đi qua. **Mật độ dòng nhiệt** $J_q$ là lượng nhi
 Cái gì quyết định mật độ dòng này lớn hay nhỏ? Hãy thử với một tấm phẳng trong đầu.
 
 - Cho mặt nóng hơn mặt lạnh gấp đôi số độ. Khi ấy mỗi nguyên tử truyền đi gấp đôi.
-- Làm tấm dày gấp đôi. Khi ấy cũng độ giảm ấy phải chia cho số nguyên tử gấp đôi, và mỗi nguyên tử chỉ truyền đi một nửa.
+- Làm tấm dày gấp đôi. Khi ấy vẫn độ giảm ấy phải chia cho số nguyên tử gấp đôi, và mỗi nguyên tử chỉ truyền đi một nửa.
 
-Vậy chỉ có *độ dốc* của nhiệt độ là đáng kể, tức là độ giảm trên mỗi mét. Đó là điều Joseph Fourier đã viết ra.
+Vậy chỉ có *độ dốc* của nhiệt độ là quan trọng, tức là độ giảm trên mỗi mét. Đó là điều Joseph Fourier đã viết ra.
 
 ::: law law:cdc-fourier (Định luật Fourier) {lean="none: một định luật của tự nhiên"}
 Trong một vật đứng yên, mật độ dòng nhiệt đi xuống dốc nhiệt độ:
@@ -64,7 +64,7 @@ Hãy nhìn ba tấm thẻ trong @fig:cdc-three-laws-second-card. Định luật 
 Chúng tôi làm tròn các con số này cho cuốn sách, từ một bảng có nhiều giá trị đo được [@wikipediathermalconductivities2026]. Gỗ này với gỗ kia khác nhau đến ba lần, gạch cũng vậy. Vậy hãy dùng chữ số thứ nhất và đừng tin chữ số thứ hai.
 
 ::: figure fig:cdc-ladder-of-conductivity {fig=t2-03-ladder-of-conductivity width=1}
-Cũng bảng ấy, xếp thành cái thang theo luỹ thừa của mười. Không khí ở dưới cùng, đồng ở trên cùng. Bông, vải và gỗ đứng gần không khí, vì trong chúng đầy không khí.
+Vẫn bảng ấy, xếp thành cái thang theo luỹ thừa của mười. Không khí ở dưới cùng, đồng ở trên cùng. Bông, vải và gỗ đứng gần không khí, vì trong chúng đầy không khí.
 :::
 
 Hãy đọc cái thang từ dưới lên (@fig:cdc-ladder-of-conductivity). Không khí đứng yên là thứ tốt nhất để bọc một ngôi nhà, mà lại chẳng tốn tiền. Khổ nỗi là không khí không chịu đứng yên. Chỗ ấm thì nó bay lên, chỗ lạnh thì nó chìm xuống, và nó mang nhiệt theo. Vì thế người ta cho vào không khí một thứ để giữ nó lại: sợi thuỷ tinh, len, lông vũ, bọt trong miếng xốp. *Lớp cách nhiệt là không khí không chạy đi được.* Chính các sợi chỉ làm nó kém đi một chút, 0,04 thay cho 0,026.

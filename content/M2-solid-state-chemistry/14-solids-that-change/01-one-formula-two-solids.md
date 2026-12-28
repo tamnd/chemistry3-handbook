@@ -21,7 +21,7 @@ What must be equal? The substance itself. Melt both, and you have the same liqui
 Two near neighbours do *not* belong here. Glass has the formula of quartz, but it has no pattern that repeats. And a crystal that holds water in its cell has another formula.
 
 ::: figure fig:flp-two-lives {fig=m2-14-solids-with-two-lives width=1}
-Five solids on one scale of temperature. The colour changes where the form changes. A bar ends where the solid melts or where another solid takes over. Temperatures from [@wikipediabariumtitanate2026; @wikipediatinpest2026; @robie1995; @wikipediaquartzinversion2026; @wikipediazirconia2026].
+Five solids on one scale of temperature. The colour changes where the form changes. A bar ends where the solid melts or where another solid takes over. Temperatures from [@wikipediabariumtitanate2026; @wikipediatinpest2026; @robie1995; @wikipediaquartzinversion2026; @pathak2022].
 :::
 
 ::: check chk:flp-same-or-not
@@ -50,7 +50,7 @@ $$ T_0 = \frac{\Delta H}{\Delta S}. $$ {#eq:flp-crossing}
 
 Take zirconia, a white ceramic that you will meet again at the end of this chapter. Its change into the hot form needs $\Delta H = 8.08$ kJ/mol and happens at 1478 K, that is 1205 °C [@robie1995]. So the entropy grows by $8080/1478 = 5.47$ J/(mol K). At room temperature the hot form then lies $8.08 - 298 \times 0.00547 = 6.45$ kJ/mol too high. It has no business there. Keep this in mind, because there *are* knife blades and crowns for teeth of it.
 
-(An encyclopedia has 1170 °C for the same change [@wikipediazirconia2026]. This is not a slip of the pen. Such a change can come late on the way up and late on the way down, so two careful people can find two numbers. We come back to this waiting in @sec:flp-speed.)
+(Other books have 1170 °C for the same change [@pathak2022]. This is not a slip of the pen. Such a change can come late on the way up and late on the way down, so two careful people can find two numbers. We come back to this waiting in @sec:flp-speed.)
 
 ## What pressure does {#sec:flp-pressure}
 

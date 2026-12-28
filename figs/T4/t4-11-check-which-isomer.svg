@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t4-11-check-which-isomer from figs/T4/t4-11-check-which-isomer.py, function draw; fig:btx-check-which-isomer -->
-<metadata id="m3-figure">{"name": "t4-11-check-which-isomer", "source": "figs/T4/t4-11-check-which-isomer.py", "function": "draw", "labels": ["fig:btx-check-which-isomer"], "sha256": "9410fb92b724d3a9a1139519bd86946297b4a672dbf54fe63bec6d954151f0fb", "kind": "drawing", "alt": "Mixture A: benzene, melts at 5.5 and boils at 80.1 degrees, and ortho-xylene, melts at minus 25.4 and boils at 143.9. Mixture B: phenanthrene, three rings in a bent row, melts at 99 and boils at 336, and anthracene, three rings in a straight row, melts at 216 and boils at 340."}</metadata>
+<metadata id="m3-figure">{"name": "t4-11-check-which-isomer", "source": "figs/T4/t4-11-check-which-isomer.py", "function": "draw", "labels": ["fig:btx-check-which-isomer"], "sha256": "2eb3aeb4505a157d88a9dbf3fa68703e8f885b87949a4f7f147cc2a11e0a4bbc", "kind": "drawing", "alt": "Mixture A: benzene, melts at 5.5 and boils at 80.1 degrees, and ortho-xylene, melts at minus 25.4 and boils at 143.9. Mixture B: phenanthrene, three rings in a bent row, melts at 99 and boils at 336, and anthracene, three rings in a straight row, melts at 216 and boils at 340."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -150,8 +150,7 @@
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 217.99 -71.66 L 217.99 -79.31 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 227.54 -84.84 L 234.17 -81.01 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 258.27 -69.39 L 247.7 -63.3 L 237.12 -69.39 L 237.12 -81.58 L 247.7 -87.7 L 258.27 -81.58 Z M 258.27 -69.39 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 246.7 -66.16 L 240.1 -69.96 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 256.28 -79.31 L 256.28 -71.66 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 248.66 -84.84 L 255.29 -81.01 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 268.81 -51.11 L 258.27 -44.99 L 247.7 -51.11 L 247.7 -63.3 L 258.27 -69.39 L 268.81 -63.3 Z M 268.81 -51.11 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 265.87 -51.68 L 259.23 -47.85 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 249.68 -53.38 L 249.68 -61.03 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
@@ -161,12 +160,11 @@
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 295.23 -64.88 L 295.23 -72.54 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 304.81 -78.07 L 311.42 -74.24 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 335.51 -62.62 L 324.94 -56.52 L 314.39 -62.62 L 314.39 -74.81 L 324.94 -80.93 L 335.51 -74.81 Z M 335.51 -62.62 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 323.98 -59.39 L 317.34 -63.18 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 332.56 -63.18 L 325.93 -59.39 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 325.93 -78.07 L 332.56 -74.24 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 356.66 -62.62 L 346.08 -56.52 L 335.51 -62.62 L 335.51 -74.81 L 346.08 -80.93 L 356.66 -74.81 Z M 356.66 -62.62 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 345.09 -59.39 L 338.49 -63.18 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 338.49 -74.24 L 345.09 -78.07 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 354.67 -72.54 L 354.67 -64.88 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 353.68 -63.18 L 347.08 -59.39 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 347.08 -78.07 L 353.68 -74.24 " transform="matrix(0.997, 0, 0, -0.997, -5.73, 2.549)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="75.914" y="19.181"/>
 <use xlink:href="#glyph-0-1" x="82.978" y="19.181"/>

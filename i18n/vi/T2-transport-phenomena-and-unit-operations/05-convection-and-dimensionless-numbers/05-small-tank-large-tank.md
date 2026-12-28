@@ -82,7 +82,7 @@ Một nhà hoá học muốn biết công thức của mình có chạy được
 Ba cái bể. Bể bên trái được khuấy tốt và không cho biết gì về nhà máy. Bể ở giữa được khuấy chậm, để thời gian trộn của nó bằng của bể lớn. Nếu công thức hỏng trong bể ở giữa thì nó cũng sẽ hỏng trong bể bên phải.
 :::
 
-Theo @eq:cnv-mixing-time, muốn thế cái bình phải quay 2,2 vòng trong một giây chứ không phải 10. Nếu sản phẩm ra vẫn như cũ thì với công thức này, việc trộn không quan trọng. Nếu nó kém đi, bạn biết trước khi có ai dựng bể. Một phép thử nhỏ tốt không phải là bản sao nhỏ của cỗ máy lớn. Nó giữ một thứ quan trọng, và để mặc những thứ khác.
+Theo @eq:cnv-mixing-time, muốn thế cánh khuấy trong bình phải quay 2,2 vòng trong một giây chứ không phải 10. Nếu sản phẩm ra vẫn như cũ thì với công thức này, việc trộn không quan trọng. Nếu nó kém đi, bạn biết trước khi có ai dựng bể. Một phép thử nhỏ tốt không phải là bản sao nhỏ của cỗ máy lớn. Nó giữ đúng một thứ quan trọng, và để mặc những thứ khác.
 
 Vậy trước hết hãy tìm xem *cái gì* quan trọng. Đó là thời gian trộn, là phần vách cho mỗi lít, là cỡ của những xoáy nhỏ nhất, hay là đầu cánh có thể chém vỡ tinh thể? Bạn tìm ra theo cách của tập sách này. Hãy ghi các khoảng thời gian ra, tìm bước chậm nhất, và giữ lấy bước ấy.
 

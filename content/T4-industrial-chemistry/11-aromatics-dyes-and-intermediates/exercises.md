@@ -123,7 +123,7 @@ A deposit brings the loss of bottle material down to 20 percent in each round.
 :::
 
 ::: exercise exr:btx-why-para {level=3 kind=data}
-A student writes: "Para-xylene melts highest because it is the most symmetrical one." Test the sentence with measured numbers [@linstrom2026]. The heat of melting is 17.1 kJ/mol for para and 11.4 kJ/mol for meta. The gain in disorder is 59.8 and 52.1 J/(mol K).
+A student writes: "Para-xylene melts highest because it is the most symmetrical one." Test the sentence with measured numbers [@linstrom2026]. The heat of melting is 17.1 kJ/mol for para and 11.6 kJ/mol for meta. The gain in disorder is 59.8 and 51.4 J/(mol K).
 
 - *(a)* Compute both melting points with @eq:btx-melting.
 - *(b)* Give meta the heat of para and keep its own gain in disorder. Where would it melt? Then give it the gain of para and keep its own heat.

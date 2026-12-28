@@ -2,13 +2,13 @@
 title: Tough by changing
 ---
 
-Take a white kitchen knife in your hand, or look at a new crown on a tooth. Both can be made of zirconia, $\ce{ZrO2}$ [@wikipediaytz2026]. It is a ceramic, like a plate. A plate falls on the floor and is gone. A blade of zirconia is no toy either, but it takes much more before a crack runs through it. What does it have that a plate does not have?
+Take a white kitchen knife in your hand, or look at a new crown on a tooth. Both can be made of zirconia, $\ce{ZrO2}$ [@wikipediazirconia2026]. It is a ceramic, like a plate. A plate falls on the floor and is gone. A blade of zirconia is no toy either, but it takes much more before a crack runs through it. What does it have that a plate does not have?
 
 It has grains that change their form.
 
 ## A solid that breaks itself {#sec:flp-breaks-itself}
 
-Zirconia has three forms (@fig:flp-zirconias). Hot, it is the cube of fluorite, which you know from Chapter 4: each zirconium has eight oxygens, all at 223 pm. Below 2370 °C the cube gets a little higher than wide. And below 1170 °C the box leans over by nine degrees [@wikipediazirconia2026].
+Zirconia has three forms (@fig:flp-zirconias). Hot, it is the cube of fluorite, which you know from Chapter 4: each zirconium has eight oxygens, all at 223 pm. Below 2370 °C the cube gets a little higher than wide. And below 1170 °C the box leans over by nine degrees [@pathak2022].
 
 ::: figure fig:flp-zirconias {fig=m2-14-three-forms-of-zirconia width=1}
 The three forms at one scale. Only zirconium is drawn, the oxygens are left out. Each cell holds four units of $\ce{ZrO2}$. Edges from [@cod2300296; @cod2300612; @cod2101234]; the middle one is a cell of small grains at room temperature.
@@ -44,7 +44,7 @@ In @sec:flp-speed you learned that a fast change cannot be frozen in. Zirconia c
 
 There are two ways, and one uses both.
 
-**Foreign atoms.** Put yttrium in some of the zirconium places. Its ion is larger, and it has the charge +3 instead of +4. So for each two yttriums one oxygen place stays empty: $2\,\text{Y}'_\text{Zr} + \text{V}_\text{O}^{\bullet\bullet}$, in the signs of @def:vac-kroger-vink. This crystal has another composition and with it other Gibbs energies. With some yttrium the lines cross at a much lower temperature. With enough of it, about 8 units of $\ce{Y2O3}$ in 100, the cube stays [@wikipediaytz2026]. Then there is no change left, and no crack. Jewellers sell this cube as a stone that looks like diamond.
+**Foreign atoms.** Put yttrium in some of the zirconium places. Its ion is larger, and it has the charge +3 instead of +4. So for each two yttriums one oxygen place stays empty (@eq:fex-yttria). This crystal has another composition and with it other Gibbs energies. With some yttrium the lines cross at a much lower temperature. With enough of it, about 8 units of $\ce{Y2O3}$ in 100, the cube stays [@wikipediazirconia2026]. Then there is no change left, and no crack (@sec:fex-zirconia). Jewellers sell this cube as a stone that looks like diamond.
 
 **Small grains with neighbours.** With only a little yttrium, the leaning form would still win at room temperature. But look at one grain in the middle of a hard solid. To change, it must grow by five percent, and all around it are neighbours that do not give way. It would have to push them, and pushing costs energy. As long as this cost is larger than the gain, the grain stays as it is. It is a solid that *waits*, as diamond does (@sec:flp-who-waits). But it waits for another reason. Diamond waits because its bonds must break. This grain waits because it has no room.
 

@@ -39,7 +39,7 @@ reviewed_by: ""
 ::: answer chk:how-to-read-a-spectrum
 1. Bên dưới ghi bước sóng tính bằng micrômét, nên photon giàu nằm bên trái. Các vạch treo xuống, và độ cao là một tỉ lệ. Nó được so với một ống rỗng, nếu không thì đường cong sẽ có ngọn đồi của đèn. Ánh sáng gần 4,7 µm, khoảng 2140 cm⁻¹, làm phân tử dao động, và các răng nói rằng nó cũng quay. Một chiếc lược có lỗ trống gần 4,67 µm là carbon monoxide.
 2. $10^{-0{,}5} = 0{,}32$ và $10^{-1{,}0} = 0{,}10$, vậy 32 và 10 phần trăm. Đỉnh thứ hai cần số phân tử trong chùm sáng nhiều gấp đôi.
-3. Các vạch của hơi nước. Không khí buổi trưa lấy nhiều ánh sáng hơn không khí của lần chạy không, và phép chia không sửa được điều này.
+3. Các vạch của hơi nước. Không khí buổi trưa lấy nhiều ánh sáng hơn không khí của lần chạy không có mẫu, và phép chia không sửa được điều này.
 4. Dải thứ nhất. 200 và 210 nm là 50 000 và 47 619 cm⁻¹, vậy nó rộng 2381 cm⁻¹. 800 và 850 nm là 12 500 và 11 765 cm⁻¹, chỉ cách nhau 735 cm⁻¹.
 :::
 
@@ -63,7 +63,7 @@ reviewed_by: ""
     | electron đầu tiên được nâng lên của CO | 64 770 | 23,2 | electron |
     | electron bị mất của CO | 113 000 | 24,2 | electron |
 
-2. 10,0 cm, tức là hai phần rưỡi của dải. Hệ số là $10^{10{,}0/4} \approx 316$. Chính hai con số cho $64\,770/207 = 313$, và cây thước đọc được gần đến thế.
+2. 10,0 cm, tức là hai phần rưỡi của dải. Hệ số là $10^{10{,}0/4} \approx 316$. Chính hai con số cho $64\,770/207 = 313$, và đọc trên thước thì gần đúng được đến thế.
 3. Một photon đỏ mang năng lượng gần bằng năng lượng mà một liên kết của iodine cần, thậm chí nhiều hơn một chút. Điều đó không nói rằng iodine lấy ánh sáng đỏ, và không nói rằng liên kết đứt khi một photon đã bị lấy.
 :::
 
@@ -124,7 +124,7 @@ $207{,}1 \times 310{,}15/298 = 215{,}6$ cm⁻¹, lớn hơn 8,4 cm⁻¹. Đỉnh
 ::: solution exr:wlt-called-equals-free
 Nhiều như nhau nghĩa là $1/(\mathrm{e}^x - 1) = 1$. Vậy $\mathrm{e}^x = 2$ và $x = \ln2$. Với $x = hc\tilde\nu/kT$, ta được $T = hc\tilde\nu/(k\ln2)$.
 
-Các con số là 1385 K cho dao động uốn, 8,0 K cho bậc quay và 37 700 K cho ánh sáng xanh lục. Không ngọn đèn dây tóc nào nóng bằng con số cuối, vậy ánh sáng khả kiến của một ngọn đèn như thế gần như toàn là ánh sáng tự đến.
+Các con số là 1385 K cho dao động uốn, 8,0 K cho bậc quay và 37 700 K cho ánh sáng xanh lục. Không ngọn đèn dây tóc nào nóng bằng con số cuối, vậy ánh sáng khả kiến của một ngọn đèn như thế gần như toàn là ánh sáng tự phát ra.
 :::
 
 ::: hint exr:wlt-turn-it-over
@@ -132,9 +132,9 @@ $-\log_{10}$ của một nửa, một phần mười và một phần trăm là 
 :::
 
 ::: solution exr:wlt-turn-it-over
-Theo độ hấp thụ, các vạch đứng lên, với độ cao 0,30, 1 và 2.
+Theo độ hấp thụ, các vạch đứng lên, với độ cao 0,30; 1 và 2.
 
-Với số phân tử gấp ba, các độ cao là 0,90, 3 và 6, mỗi vạch cao gấp ba. Phần đi qua là 12,5; 0,1 và 0,0001 phần trăm. Trên đường cong này, vạch thứ hai và vạch thứ ba đều chạm đáy và trông giống nhau, còn vạch thứ nhất đã lớn lên nhiều hơn hẳn hai vạch kia. Vậy đường cong của độ hấp thụ cho thấy ngay rằng chỉ có lượng chất đã thay đổi.
+Với số phân tử gấp ba, các độ cao là 0,90; 3 và 6, mỗi vạch cao gấp ba. Phần đi qua là 12,5; 0,1 và 0,0001 phần trăm. Trên đường cong này, vạch thứ hai và vạch thứ ba đều chạm đáy và trông giống nhau, còn vạch thứ nhất đã lớn lên nhiều hơn hẳn hai vạch kia. Vậy đường cong của độ hấp thụ cho thấy ngay rằng chỉ có lượng chất đã thay đổi.
 
 *Trên một chiếc máy thật,* vạch thứ ba sẽ không lên đến 6. Ánh sáng đi lạc giữ đỉnh của nó ở gần 3 hoặc thấp hơn.
 :::

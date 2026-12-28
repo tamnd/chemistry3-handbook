@@ -76,7 +76,7 @@ Suppose that all flakes went back into bottles. A share of 40 percent comes back
 How much of the first material is still in the bottles after each round, for a loss of 14 and of 60 percent per round.
 :::
 
-The new material that has to be added in each round is exactly what is lost. With a loss of 60 percent, six of ten bottles are new from oil. With a loss of 14 percent it would be one or two of ten. Countries with a deposit on the bottle collect 86 percent on average [@wikipediapetrecycling2026]. So the best machine for recycling in this story is a coin.
+The new material that has to be added in each round is exactly what is lost. With a loss of 60 percent, six of ten bottles are new from oil. Countries with a deposit on the bottle collect 86 percent on average [@wikipediapetrecycling2026]. If nothing more were lost after that, one or two of ten would be new. So the best machine for recycling in this story is a coin.
 
 ::: check chk:btx-acid
 1. A bottle for a litre weighed 50 g in the first years and weighs 25 g now. (These two numbers are ours.) How much *p*-xylene is saved for each bottle?

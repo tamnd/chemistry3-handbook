@@ -8,4 +8,5 @@ accessed: 2026-12-24
 open: true
 note: "The measured lengths and angles of ethene, each with its source."
 uses:
+  I3/04: "The C=C bond of free ethene, 1.339 angstrom."
   O2/01: "The C=C bond of ethene, 1.339 angstrom."

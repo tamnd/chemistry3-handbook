@@ -28,7 +28,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:the-fourth-power
-1. Không đổi. Chỉ có $\Delta p/L$ là đáng kể.
+1. Không đổi. Chỉ có $\Delta p/L$ là quan trọng.
 2. $1{,}2^4 = 2{,}07$. Nó lớn gấp đôi.
 3. Khi dòng chậm đã đầy ống, nó lại thành một sợi thẳng.
 4. $\mathrm{Re} = 1286\times0{,}10\times0{,}010/0{,}0585 = 22$. Số này nhỏ hơn 2300 rất nhiều, nên dòng chảy êm.
@@ -78,7 +78,7 @@ reviewed_by: ""
 
 *Đường cong.* Cả hai là parabol, bằng không ở thành ống của mình. Parabol hẹp có thành ở 0,8 bán kính, và cao bằng $0{,}8^2 = 0{,}64$ parabol kia. Gần trục, cả hai cong như nhau, vì áp suất cho mỗi mét là như nhau.
 
-*Các hạt.* Vạch màu biến thành một parabol chĩa theo chiều dòng chảy. Hai đầu của nó ở lại thành ống. Trong ống hẹp, đỉnh của nó chỉ đi được bằng 0,64 lần.
+*Các hạt.* Vạch màu biến thành một parabol chĩa theo chiều dòng chảy. Hai đầu của nó ở lại thành ống. Trong ống hẹp, đỉnh của nó chỉ đi xa bằng 0,64 lần.
 :::
 
 ::: answer exr:vsc-unit-of-eta
@@ -146,8 +146,8 @@ reviewed_by: ""
 ::: solution exr:vsc-four-weights
 - *(a)* Chẳng hạn $26\times0{,}67^2\times4 = 47$. Trung bình là 45, và bảng trong bài ghi 44 mPa s cho 25 °C.
 - *(b)* Độ nhớt thật không tăng lên trong lúc ta đợi. Vậy trong các khối lượng có thứ gì đó không theo định luật của màng.
-- *(c)* Màng giảm về không ở $1/\sqrt t = 0$, sau một thời gian vô tận. Thứ còn lại ở đó không phải là màng.
-- *(d)* Cả hai đường có độ dốc 1,33 g cho mỗi căn của một phút, và $26\times1{,}33^2 = 46$. Độ dốc không bị ảnh hưởng bởi một lỗi lặp lại y như nhau lần nào cũng thế. Vì vậy bốn thời điểm tốt hơn một.
+- *(c)* Màng giảm về 0 ở $1/\sqrt t = 0$, sau một thời gian vô tận. Thứ còn lại ở đó không phải là màng.
+- *(d)* Cả hai đường có độ dốc 1,33 g cho mỗi căn của một phút, và $26\times1{,}33^2 = 46$. Một lỗi lần nào cũng lặp lại y như nhau thì không làm sai độ dốc. Vì vậy bốn thời điểm tốt hơn một.
 :::
 
 ::: answer exr:vsc-two-moving-plates
@@ -159,7 +159,7 @@ Trong cả hai trường hợp, tốc độ cắt là 100, tính bằng 1/s, và
 
 *Đường cong.* Hai đường thẳng song song. Đường thứ hai dời sang trái 0,20 m/s.
 
-*Các hạt.* Nhìn từ tấm dưới, trong cả hai trường hợp, nước cạnh bạn đứng yên và tấm trên đi sang phải với 0,20 m/s. Với độ nhớt, chỉ hiệu của các tốc độ là đáng kể.
+*Các hạt.* Nhìn từ tấm dưới, trong cả hai trường hợp, nước cạnh bạn đứng yên và tấm trên đi sang phải với 0,20 m/s. Với độ nhớt, chỉ hiệu của các tốc độ là quan trọng.
 :::
 
 ::: answer exr:vsc-two-layers
@@ -168,7 +168,7 @@ Trong cả hai trường hợp, tốc độ cắt là 100, tính bằng 1/s, và
 
 ::: solution exr:vsc-two-layers
 - *(a)* Thứ gì ra khỏi lớp này thì vào lớp kia.
-- *(b)* Qua mỗi lớp, tốc độ có một bước $\tau_\mathrm{s}d/\eta$. Các bước cộng lại là 0,10 m/s. Với nước $d/\eta = 0{,}0010/0{,}0010 = 1{,}0$ và với dầu $0{,}0010/0{,}056 = 0{,}018$, cả hai tính bằng m/(Pa s). Vậy $\tau_\mathrm{s} = 0{,}10/1{,}018 = 0{,}098$ Pa.
+- *(b)* Qua mỗi lớp, tốc độ tăng một bước $\tau_\mathrm{s}d/\eta$. Các bước cộng lại là 0,10 m/s. Với nước $d/\eta = 0{,}0010/0{,}0010 = 1{,}0$ và với dầu $0{,}0010/0{,}056 = 0{,}018$, cả hai tính bằng m/(Pa s). Vậy $\tau_\mathrm{s} = 0{,}10/1{,}018 = 0{,}098$ Pa.
 - *(c)* $0{,}098\times0{,}018 = 0{,}0018$ m/s. Đường phân bố gần như phẳng trong dầu và dốc trong nước, với một chỗ gãy nơi hai lớp chạm nhau.
 - *(d)* Trong ống, ứng suất lớn nhất ở thành. Khi ở đó là nước, thành ống hầu như không giữ dầu lại.
 :::
@@ -196,7 +196,7 @@ Tấm có hai mặt bên, mỗi mặt có diện tích $bL$, và hai đầu, m�
 :::
 
 ::: answer exr:vsc-ring-in-ring
-(a) Lực cản lên một vành là $2\pi L\,\mathrm d(r\tau_\mathrm{s})$, và áp suất cho $2\pi r\,\mathrm dr\,\Delta p$. Vậy $\mathrm d(r\tau_\mathrm{s})/\mathrm dr = r\,\Delta p/L$, và lấy tích phân thì được điều phải chứng tỏ. (b) $u = \dfrac{\Delta p}{4\eta L}\left[R^2 - r^2 - (R^2 - a^2)\,\dfrac{\ln(R/r)}{\ln(R/a)}\right]$. Hãy thử lại: nó bằng không tại $r = R$ và tại $r = a$. (c) Tại $r^2 = (R^2 - a^2)/(2\ln(R/a))$. Với $a = R/10$ thì đó là $r = 0{,}46\,R$. (d) Cây que bằng một phần mười để lại 57 % dòng chảy, nên nó làm mất 43 %. Cây que bằng một phần trăm làm mất 22 %. (e) Nó đứng đúng chỗ chất lỏng từng chảy nhanh nhất, và chất lỏng bám vào nó. Nó không chỉ chiếm chỗ. Nó dựng thêm một bức thành ở giữa.
+(a) Lực cản lên một vành là $2\pi L\,\mathrm d(r\tau_\mathrm{s})$, và áp suất cho $2\pi r\,\mathrm dr\,\Delta p$. Vậy $\mathrm d(r\tau_\mathrm{s})/\mathrm dr = r\,\Delta p/L$, và lấy tích phân thì được điều phải chứng tỏ. (b) $u = \dfrac{\Delta p}{4\eta L}\left[R^2 - r^2 - (R^2 - a^2)\,\dfrac{\ln(R/r)}{\ln(R/a)}\right]$. Hãy thử lại: nó bằng không tại $r = R$ và tại $r = a$. (c) Tại $r^2 = (R^2 - a^2)/(2\ln(R/a))$. Với $a = R/10$ thì đó là $r = 0{,}46\,R$. (d) Cây que bằng một phần mười để lại 57 % dòng chảy, nên nó làm mất 43 %. Cây que bằng một phần trăm làm mất 22 %. (e) Nó đứng đúng chỗ chất lỏng từng chảy nhanh nhất, và chất lỏng bám vào nó. Nó không chỉ chiếm chỗ. Nó dựng thêm một mặt thành ở giữa.
 :::
 
 ::: hint exr:vsc-ketchup

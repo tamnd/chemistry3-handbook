@@ -3,7 +3,7 @@
 from _t4_11 import FULL, META, NITRO, f, figure, page, rect, tint, words
 
 H = 3.6
-FAMILIES = (("xylenes", (417, 412, 411), (248, 220, 286)), ("pentanes", (309, 301, 283), (143, 113, 257)), ("butanes", (273, 262), (135, 114)), ("two octanes", (399, 380), (216, 374)), ("but-2-enes", (277, 274), (134, 168)),
+FAMILIES = (("xylenes", (417, 412, 411), (248, 225, 286)), ("pentanes", (309, 301, 283), (143, 113, 257)), ("butanes", (273, 262), (135, 114)), ("two octanes", (399, 380), (216, 374)), ("but-2-enes", (277, 274), (134, 168)),
             ("butanols", (391, 372, 355), (184, 185, 299)), ("trimethylbenzenes", (449, 442, 438), (248, 229, 228)), ("phenanthrene, anthracene", (609, 613), (372, 489)), ("hexanes", (342, 323, 331), (178, 174, 145)), ("decalins", (466, 460), (230, 243)))
 GAPS = [(max(b) - min(b), max(m) - min(m)) for _, b, m in FAMILIES]
 assert all(m > b for b, m in GAPS)
