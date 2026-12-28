@@ -22,7 +22,7 @@ Một sợi dây trần sẽ làm việc được một giờ. Chất bẩn bám
 Mặt cắt của một cảm biến oxygen, vẽ dày hơn thật rất nhiều. Oxygen đi qua lớp màng, và sợi dây dùng hết nó ngay lập tức. Vậy dòng điện cho biết oxygen đi qua nhanh đến đâu, và điều này tỉ lệ với oxygen ở bên ngoài.
 :::
 
-Hãy xem lớp màng làm gì. Nó là *bộ chọn*, vì nó giữ các chất khác ở ngoài. Và nó là bước chậm nhất. Ngay sát sợi dây không còn oxygen, còn ở bên ngoài thì có toàn bộ. Vậy dòng chảy qua lớp màng tỉ lệ với lượng ở bên ngoài (@law:way-fick-one). Tăng điện áp không giúp gì, vì sợi dây đã lấy hết những gì đi đến (@def:way-limiting-current).
+Hãy xem lớp màng làm gì. Nó là *bộ chọn*, vì nó giữ các chất khác ở ngoài. Và nó là bước chậm nhất. Ngay sát sợi dây không còn oxygen, còn ở bên ngoài thì oxygen vẫn đủ. Vậy dòng chảy qua lớp màng tỉ lệ với lượng ở bên ngoài (@law:way-fick-one). Tăng điện áp không giúp gì, vì sợi dây đã lấy hết những gì đi đến (@def:way-limiting-current).
 
 Bây giờ cái hộp nguồn lại có mặt. *Nguồn* là điện áp cố định mà máy đặt vào sợi dây.
 
@@ -72,7 +72,7 @@ Dòng điện của một que thử theo lượng đường, tính bằng địn
 
 Vậy thang đo của một que thử như thế là một đường cong, và nó chỉ tốt ở phần thấp. Nhà sản xuất có thể nắn cho nó thẳng bằng một lớp màng thứ hai cho đường đi vào chậm. Khi ấy lớp màng quyết định nhịp độ, như trong cảm biến oxygen, và enzyme luôn còn chỗ trống.
 
-> **Người ta dùng những que thử như thế cho sức khoẻ của mình.** Chương này chỉ giải thích cái máy đo. Nó không nêu giá trị máu của ai và không đưa ra lời khuyên nào. Những câu hỏi như thế là việc của bác sĩ.
+> **Người ta dùng những que thử như thế cho sức khoẻ của mình.** Chương này chỉ giải thích cái máy đo. Nó không nêu số đo máu của bất cứ ai và không đưa ra lời khuyên nào. Những câu hỏi như thế là việc của bác sĩ.
 
 ## Vôn hay ampe {#sec:sen-volts-or-amperes}
 
@@ -80,9 +80,9 @@ Vậy thang đo của một que thử như thế là một đường cong, và n
 Hai họ cảm biến đặt cạnh nhau. Việc mà họ này làm giỏi thì họ kia thấy khó.
 :::
 
-Một cảm biến đo *điện áp* thì so sánh. Nó không lấy gì từ mẫu, và nó trải qua mười luỹ thừa của mười trên một thang đo. Cái giá của nó là logarit: một milivôn là bốn phần trăm, ở bất cứ chỗ nào. Nó không có mức 0.
+Một cảm biến đo *điện áp* thì so sánh. Nó không lấy gì từ mẫu, và một thang đo của nó bao được mười bậc luỹ thừa của mười. Cái giá của nó là logarit: một milivôn là bốn phần trăm, ở bất cứ chỗ nào. Nó không có mức 0.
 
-Một cảm biến đo *dòng điện* thì đếm những gì đi đến. Lượng gấp đôi là dòng điện gấp đôi. Vậy một phần trăm của dòng điện là một phần trăm của lượng chất, và đây là nửa thứ hai của câu dự đoán. Nó có một mức 0 mà bạn đo được. Cái giá của nó: nó ăn, nó cần nước chuyển động, và lớp màng của nó già đi. Một lớp màng bị phủ rêu nhớt cho ít oxygen đi qua hơn, và khi có nắng thì chính lớp rêu ấy lại tạo ra một ít oxygen.
+Một cảm biến đo *dòng điện* thì đếm những gì đi đến. Lượng gấp đôi thì dòng điện gấp đôi. Vậy một phần trăm của dòng điện là một phần trăm của lượng chất, và đây là nửa thứ hai của câu dự đoán. Nó có một mức 0 mà bạn đo được. Cái giá của nó: nó ăn, nó cần nước chuyển động, và lớp màng của nó già đi. Một lớp màng bị phủ rêu nhớt cho ít oxygen đi qua hơn, và khi có nắng thì chính lớp rêu ấy lại tạo ra một ít oxygen.
 
 ::: figure fig:sen-river-for-a-day {fig=a3-11-river-for-a-day width=1}
 Oxygen trong một con sông chảy chậm từ sáng hôm trước đến sáng hôm sau, một mô hình. Ban ngày cây xanh tạo ra oxygen, và ban đêm mọi sinh vật dùng nó. Đường nét đứt là điều mà một cảm biến có màng bẩn ghi lại. Các chấm là những mẫu mà có người đã chuẩn độ.

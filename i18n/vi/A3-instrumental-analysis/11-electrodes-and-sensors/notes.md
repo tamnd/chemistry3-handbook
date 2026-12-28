@@ -46,6 +46,6 @@ Chương 12 xem con đường của một mẫu trước khi nó đến với b�
 
 ## Hãy trò chuyện
 
-1. Một que đo pH không đắt, và cứ vài năm lại cần một cái mới. Ai nên quyết định rằng một cái que già vẫn còn đủ tốt, và quyết định bằng phép thử nào?
+1. Một que đo pH không đắt, và cứ vài năm lại cần một cái mới. Ai nên quyết định rằng một cái que cũ vẫn còn đủ tốt, và quyết định bằng phép thử nào?
 2. Một con sông có một cảm biến gửi về một con số cứ sau mười phút. Hai tháng nay chưa ai làm sạch nó. Bạn có đưa các con số của nó lên một trang công khai không?
 3. Một cảm biến dùng trong nhà chỉ thêm một chữ số so với mức mà nó có thể biết. Có nên cho phép nhà sản xuất in chữ số ấy không?

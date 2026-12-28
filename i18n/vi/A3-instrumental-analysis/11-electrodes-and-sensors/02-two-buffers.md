@@ -26,7 +26,7 @@ Hai dung dịch đệm, một đường thẳng và một cốc, một mô hình
 
 ## Đường thẳng rộng bao nhiêu? {#sec:sen-width-of-the-line}
 
-Số đọc nào cũng run. Giả sử mỗi số đọc trong ba số đọc có độ không đảm bảo đo chuẩn là 1 mV. pH không đảm bảo đến mức nào?
+Số đọc nào cũng dao động một chút. Giả sử mỗi số đọc trong ba số đọc có độ không đảm bảo đo chuẩn là 1 mV. pH không đảm bảo đến mức nào?
 
 Có ba thứ cộng lại: số đọc trong cốc, số đọc trong dung dịch đệm thứ nhất và số đọc trong dung dịch đệm thứ hai. Gọi $t$ là vị trí của cái cốc giữa hai dung dịch đệm. Nó bằng 0 ở dung dịch thứ nhất, bằng 1 ở dung dịch thứ hai và bằng một nửa ở chính giữa. Tại vị trí $t$, đường thẳng gồm $(1-t)$ phần của số đọc thứ nhất và $t$ phần của số đọc thứ hai. Các độ không đảm bảo độc lập thì cộng theo bình phương, nên
 $$ u(\text{pH}) = \frac{u}{S}\sqrt{1 + (1-t)^2 + t^2} . $$ {#eq:sen-width}
@@ -44,7 +44,7 @@ $$ u(\text{pH}) = \frac{u}{S}\sqrt{1 + (1-t)^2 + t^2} . $$ {#eq:sen-width}
 
 Dung dịch đệm thứ ba còn làm thêm một việc, và việc này đáng giá hơn một đường thẳng hẹp. Hai điểm *lúc nào* cũng nằm trên một đường thẳng. Ba điểm thì có thể nói không.
 
-## Thuỷ tinh già {#sec:sen-old-glass}
+## Thuỷ tinh cũ {#sec:sen-old-glass}
 
 Một cái que mới có độ dốc gần như hoàn hảo. Theo năm tháng, nó mất dần một phần: lớp da khô đi, hoặc mỡ và protein bám lên đó.
 
@@ -52,9 +52,9 @@ Một cái que mới có độ dốc gần như hoàn hảo. Theo năm tháng, n
 Ba cái que có độ dốc 100, 95 và 85 phần trăm, một mô hình. Cả ba đã được chỉnh trong dung dịch đệm pH 7,00. Trong nước chanh, chúng khác nhau đến nửa đơn vị nếu máy không được cho biết độ dốc.
 :::
 
-Hãy lấy cái que 85 phần trăm. Nếu bạn chỉ chỉnh nó bằng một dung dịch đệm thì máy tin vào 59,16 mV. Khi ấy, trong nước chanh nó chỉ $7{,}00 - 0{,}85 \times 3{,}90 = 3{,}69$ chứ không phải 3,10. Với hai dung dịch đệm, đường thẳng lại đúng, kể cả với cái que già. Một độ dốc kém mà *đã biết* thì ít gây hại. Nó làm $S$ trong @eq:sen-width nhỏ đi, và do đó sai số lớn thêm một chút.
+Hãy lấy cái que 85 phần trăm. Nếu bạn chỉ chỉnh nó bằng một dung dịch đệm thì máy tin vào 59,16 mV. Khi ấy, trong nước chanh nó chỉ $7{,}00 - 0{,}85 \times 3{,}90 = 3{,}69$ chứ không phải 3,10. Với hai dung dịch đệm, đường thẳng lại đúng, kể cả với cái que cũ. Một độ dốc kém mà *đã biết* thì ít gây hại. Nó làm $S$ trong @eq:sen-width nhỏ đi, và do đó sai số lớn thêm một chút.
 
-Điều này lặp lại trong suốt tập sách. Một máy đo không cần phải hoàn hảo. Bạn cần phải hiểu nó.
+Điều này lặp lại trong suốt tập sách. Một máy đo không cần phải hoàn hảo. Nhưng bạn phải biết rõ nó.
 
 ## Ấm và lạnh {#sec:sen-warm-cup}
 
@@ -74,7 +74,7 @@ Một cái máy được chỉnh ở 25 °C. Một cốc ở 37 °C cho 177,5 mV
 
 ## Đường về là một luỹ thừa {#sec:sen-back}
 
-Đến giờ ta vẫn ở lại với pH, và một sai số 0,02 nghe thật nhỏ. Với các ion khác thì không ai muốn một logarit. Nhãn trên chai ghi 48 miligam calcium, không ghi "pCa 2,9". Vậy bạn phải đi ngược từ điện áp về lượng chất, và ở đó logarit gửi hoá đơn đến.
+Đến giờ ta vẫn ở lại với pH, và một sai số 0,02 nghe thật nhỏ. Với các ion khác thì không ai muốn một logarit. Nhãn trên chai ghi 48 miligam calcium, không ghi "pCa 2,9". Vậy bạn phải đi ngược từ điện áp về lượng chất, và ở đó ta phải trả giá cho logarit.
 
 ::: derivation der:sen-four-percent (Vì sao một milivôn tốn bốn phần trăm) {lean="none: một logarit và độ dốc của nó"}
 *Lật ngược định luật.* Từ @eq:sen-slope suy ra $\ln a = zF(E - K)/RT$.
@@ -82,7 +82,7 @@ Một cái máy được chỉnh ở 25 °C. Một cốc ở 37 °C cho 177,5 mV
 *Một thay đổi nhỏ.* Khi $E$ thay đổi $\delta E$ thì $\ln a$ thay đổi $zF\,\delta E/RT$. Với những thay đổi nhỏ, thay đổi của $\ln a$ là thay đổi *tương đối* của $a$:
 $$ \frac{\delta a}{a} = \frac{zF}{RT}\,\delta E = z \times \frac{\delta E}{\qty{25.7}{mV}} \quad\text{ở 25 °C.} $$
 
-*Điều này nói gì.* Một milivôn là $1/25{,}7 = 3{,}9$ phần trăm cho mỗi điện tích. Chính lượng chất đã biến mất khỏi công thức. Nước biển hay nước mưa đều nhận cùng một hoá đơn.
+*Điều này nói gì.* Một milivôn là $1/25{,}7 = 3{,}9$ phần trăm cho mỗi điện tích. Chính lượng chất đã biến mất khỏi công thức. Nước biển hay nước mưa đều phải trả cùng một giá.
 :::
 
 ::: example ex:sen-one-millivolt (Một milivôn)
@@ -97,7 +97,7 @@ Dùng @fig:sen-check-which-buffers. Một cốc được đọc bằng thang đo
 1. Theo thang đo, cái cốc thế nào? pH là bao nhiêu?
 2. Vì sao con số này yếu hơn một con số ở pH 5?
 3. Bạn sẽ lấy dung dịch đệm thứ ba nào, và nó cho bạn biết hai điều gì?
-4. Cái que đã già và chỉ còn 90 phần trăm độ dốc. Con số của cái cốc có sai không?
+4. Cái que đã cũ và chỉ còn 90 phần trăm độ dốc. Con số của cái cốc có sai không?
 :::
 
 ::: figure fig:sen-check-which-buffers {fig=a3-11-check-which-buffers width=1}

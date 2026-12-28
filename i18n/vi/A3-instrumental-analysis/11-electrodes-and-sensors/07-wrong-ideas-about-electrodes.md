@@ -17,7 +17,7 @@ Hai máy đo. Cái cổng đếm từng người khách đi vào. Cái cân so s
 
 Hãy thử. Nhúng que vào 50 mL dung dịch đệm, rồi vào 500 mL của chính dung dịch ấy. Cốc thứ hai có số ion gấp mười. Con số vẫn giữ nguyên. Bây giờ cho *cùng một* dung dịch vào cả hai bên màng. Có rất nhiều ion, và điện áp bằng 0. Trong cả hai trường hợp, một máy đếm sẽ chỉ một con số lớn.
 
-Thuỷ tinh so sánh hai mặt của nó (@sec:sen-two-faces). Nó trả lời cho một tỉ số, và trả lời bằng một logarit. Vì thế nó làm việc được từ pH 1 đến pH 12 trên một thang đo, và vì thế nó không bao giờ chỉ một mức 0.
+Thuỷ tinh so sánh hai mặt của nó (@sec:sen-two-faces). Nó chỉ đáp lại một tỉ số, và đáp lại bằng một logarit. Vì thế nó làm việc được từ pH 1 đến pH 12 trên một thang đo, và vì thế nó không bao giờ chỉ một mức 0.
 :::
 
 ::: misconception mis:sen-digits-are-truth (Mọi chữ số trên màn hình đều đúng)

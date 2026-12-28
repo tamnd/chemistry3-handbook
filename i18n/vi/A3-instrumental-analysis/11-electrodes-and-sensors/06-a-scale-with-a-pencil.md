@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn cần một cây bút chì, một cái thước và giấy. Máy đo pH và các dung dịch đệm của nó không phải là đồ trong bếp, nên chúng tôi cho bạn các số đọc. Chúng là một mô hình: chúng tôi tự đặt ra, với một cái que đã hơi già. **Chưa có người nào làm thử.**
+Bạn cần một cây bút chì, một cái thước và giấy. Máy đo pH và các dung dịch đệm của nó không phải là đồ trong bếp, nên chúng tôi cho bạn các số đọc. Chúng là một mô hình: chúng tôi tự đặt ra, với một cái que đã hơi cũ. **Chưa có người nào làm thử.**
 
 ## Hai dung dịch đệm và ba cốc {#sec:sen-pencil}
 

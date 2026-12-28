@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Chỗ ngồi cho một vị khách nhầm {#sec:sen-wrong-guest}
 
-Lớp da của thuỷ tinh có những chỗ dành cho ion hydrogen. Một ion natri (sodium) cũng ngồi vừa vào đó, nhưng không vừa lắm. Trong nước chanh, điều này chẳng bao giờ quan trọng, vì ở đó có rất nhiều ion hydrogen. Trong một base mạnh thì hầu như không có. Bây giờ ion natri ngồi vào chỗ mà không ai khác đến (@sec:wal-glass-errors).
+Lớp da của thuỷ tinh có những chỗ dành cho ion hydrogen. Một ion natri (sodium) cũng ngồi được vào đó, nhưng không vừa lắm. Trong nước chanh, điều này chẳng bao giờ quan trọng, vì ở đó có rất nhiều ion hydrogen. Trong một base mạnh thì hầu như không có. Bây giờ ion natri ngồi vào chỗ mà không ai khác đến (@sec:wal-glass-errors).
 
 ::: figure fig:sen-other-ion-at-the-wall {fig=a3-11-other-ion-at-the-wall width=1}
 Lớp da của thuỷ tinh, hình phác. Các ion hydrogen ngồi ở phần lớn các chỗ. Ở một chỗ có một ion natri, và thuỷ tinh không thể nói cho máy biết ion nào trong hai loại đã tạo ra điện áp.
@@ -19,7 +19,7 @@ Lớp da của thuỷ tinh, hình phác. Các ion hydrogen ngồi ở phần l�
 Ở đây, vị khách nhầm có một con số.
 
 ::: definition def:sen-selectivity-coefficient (Hệ số chọn lọc) {lean="none: một định nghĩa"}
-**Hệ số chọn lọc** $K_{ij}$ của một điện cực dành cho ion $i$ cho biết nó trả lời ion kia, ion $j$, mạnh đến đâu. Với $K_{ij} = 0{,}01$, một ion $j$ có cùng điện tích được tính như một phần trăm của một ion $i$. Con số càng nhỏ thì điện cực càng tốt.
+**Hệ số chọn lọc** $K_{ij}$ của một điện cực dành cho ion $i$ cho biết nó đáp ứng với ion kia, ion $j$, mạnh đến đâu. Với $K_{ij} = 0{,}01$, một ion $j$ có cùng điện tích được tính như một phần trăm của một ion $i$. Con số càng nhỏ thì điện cực càng tốt.
 :::
 
 Trong các tập nói về phản ứng, từ *độ chọn lọc* chỉ phần của một sản phẩm. Ở đây nó là câu trả lời dành cho một ion cạnh tranh, và con số nhỏ là tốt.
@@ -29,7 +29,7 @@ Một điện cực dành cho ion $i$ có số điện tích $z_i$, đứng tron
 $$ a_i + K_{ij}\,a_j^{\,z_i/z_j} . $$ {#eq:sen-other-ion}
 :::
 
-Số mũ trông lạ, và phần lớn các lần nó bằng 1. Nó có mặt để dùng cho các ion có điện tích khác nhau. Với một điện cực calcium và ion cạnh tranh là natri, nó bằng $2/1$: natri nhiều gấp mười thì gây nhiễu gấp một trăm.
+Số mũ trông lạ, và trong phần lớn trường hợp nó bằng 1. Nó có mặt để dùng cho các ion có điện tích khác nhau. Với một điện cực calcium và ion cạnh tranh là natri, nó bằng $2/1$: natri nhiều gấp mười thì gây nhiễu gấp một trăm.
 
 P7 có một lí do cho quy tắc này ở thuỷ tinh, với các chỗ ngồi hoàn toàn như nhau (@law:wal-selectivity). Với các màng thật, đây là một quy tắc chỉ khớp gần đúng. Các con số trong bảng được tìm ra bằng cách đo, và David Harvey nhắc rằng điện cực của chính bạn có thể có một con số khác [@harveyacpotentiometry2026].
 
@@ -58,7 +58,7 @@ Hãy đọc cái thang ở @fig:sen-selectivity-ladder từ dưới lên. Thuỷ
 Còn ở trên cùng là những điện cực thích ion cạnh tranh hơn cả ion của chính mình. Một điện cực chloride trả lời iodide mạnh gấp một triệu lần. Nó vô dụng ư? Trong một cốc nước muối không có iodide, nó làm việc tốt. Con số ấy không nói "tốt" hay "xấu". Nó cho biết trong mẫu của bạn *không được* có gì.
 
 ::: example ex:sen-magnesium-in-hard-water (Magnesium trong một số đọc calcium)
-Một điện cực calcium có $K = 0{,}032$ đối với magnesium. Nó đọc quá cao bao nhiêu?
+Một điện cực calcium có $K = 0{,}032$ đối với magnesium. Số đọc của nó cao hơn mức đúng bao nhiêu?
 
 *Nước cứng:* 1,0 mmol/L calcium và 0,5 mmol/L magnesium. Ion cạnh tranh cộng thêm $0{,}032 \times 0{,}5 = 0{,}016$ mmol/L, tức là 1,6 phần trăm. Như thế chưa bằng sai số của nửa milivôn.
 
@@ -73,7 +73,7 @@ Vẫn là điện cực ấy. Chính *mẫu* đã làm nó thành kém.
 
 Với một cái cân, câu trả lời là số 0. Với một điện cực thì không bao giờ là số 0. Hãy bỏ calcium đi, và magnesium vẫn tạo ra một điện áp. Máy chỉ một con số, và con số ấy trông như mọi con số khác.
 
-Vậy hãy lấy một mẫu *có* ion kia và *không có* ion thứ nhất. Điều mà điện cực chỉ ở đó là mặt sàn của nó. Mọi số đọc gần mặt sàn này thuộc về ion cạnh tranh. Một cốc nước tinh khiết không giúp được việc này, vì trong nước tinh khiết cũng thiếu cả ion cạnh tranh.
+Vậy hãy lấy một mẫu *có* ion kia và *không có* ion thứ nhất. Số đọc của điện cực ở đó là mặt sàn của nó. Mọi số đọc gần mặt sàn này thuộc về ion cạnh tranh. Một cốc nước tinh khiết không giúp được việc này, vì trong nước tinh khiết cũng thiếu cả ion cạnh tranh.
 
 ::: check chk:sen-where-it-lies
 Dùng @fig:sen-check-where-it-lies. Một que đo pH có $K = 10^{-12}$ đối với natri đã được nhúng vào bốn cốc.

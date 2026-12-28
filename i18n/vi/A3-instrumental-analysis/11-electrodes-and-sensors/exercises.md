@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một sao là bước đầu. Hai sao cần hai ý, hoặc một ý và số liệu. Ba sao có thể mất cả một buổi tối, và mỗi bài ba sao có một gợi ý trong phần lời giải. *Nếu không có chất ấy:* nói xem con số sẽ là bao nhiêu khi thiếu chất. *Hộp nào?* Tìm phần của máy đã gây ra lỗi. *Bạn sẽ trả tiền cho điều gì?* Chọn kèm lí do, và nói bạn chịu mất gì. Mọi số đọc là một mô hình, do chúng tôi đặt ra cho bài tập. Nhiệt độ là 25 °C nếu đề bài không nói gì khác.
+Một sao là bước đầu. Hai sao cần hai ý, hoặc một ý và số liệu. Ba sao có thể mất cả một buổi tối, và mỗi bài ba sao có một gợi ý trong phần lời giải. *Nếu không có chất ấy:* nói xem con số sẽ là bao nhiêu khi không có chất cần đo. *Hộp nào?* Tìm phần của máy đã gây ra lỗi. *Bạn sẽ trả tiền cho điều gì?* Chọn kèm lí do, và nói bạn chịu mất gì. Mọi số đọc là một mô hình, do chúng tôi đặt ra cho bài tập. Nhiệt độ là 25 °C nếu đề bài không nói gì khác.
 
 ## Những bước đầu
 
@@ -47,7 +47,7 @@ Dùng @fig:sen-volts-or-amperes. Bạn sẽ lấy loại cảm biến nào, lo�
 ## Hai ý
 
 ::: exercise exr:sen-pool {level=2 kind=data}
-Cái que ở một bể bơi đã năm tuổi. @fig:sen-problem-swimming-pool có các số đọc của nó: −12 mV trong dung dịch đệm pH 7,00, 138 mV trong dung dịch đệm pH 4,00, và −32 mV trong bể bơi.
+Cái que ở một bể bơi đã dùng được năm năm. @fig:sen-problem-swimming-pool có các số đọc của nó: −12 mV trong dung dịch đệm pH 7,00, 138 mV trong dung dịch đệm pH 4,00, và −32 mV trong bể bơi.
 
 - *(a)* Tìm độ dốc theo phần trăm của độ dốc hoàn hảo.
 - *(b)* Tìm pH của bể bơi.
@@ -140,8 +140,8 @@ Một loại thuỷ tinh có hệ số chọn lọc $K$ đối với natri, và 
 ::: exercise exr:sen-stick-or-buffer {level=3 kind=context}
 *Bạn sẽ trả tiền cho điều gì?* Một phòng thí nghiệm đo nước hồ có pH từ 8,3 đến 9,2. Ở đó có hai dung dịch đệm 7 và 4, và mỗi số đọc đúng đến 1 mV. Tiền chỉ đủ cho một thứ:
 
-- *Lời chào A:* một cái que tốt hơn kèm một cái máy ít nhiễu hơn, đúng đến 0,3 mV.
-- *Lời chào B:* một chai dung dịch đệm pH 10, với một phần hai mươi giá tiền ấy.
+- *Phương án A:* một cái que tốt hơn kèm một cái máy ít nhiễu hơn, đúng đến 0,3 mV.
+- *Phương án B:* một chai dung dịch đệm pH 10, với một phần hai mươi giá tiền ấy.
 
 Các kết quả phải đúng đến 0,05.
 
