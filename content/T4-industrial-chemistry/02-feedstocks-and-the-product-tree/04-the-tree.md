@@ -76,7 +76,7 @@ But the PVC twig had a second parent. Its chlorine was made from salt, in a plan
 
 And the other way round? Suppose the *trunk* fails, since one large cracker stops. Then all twigs get less at the same time: bags, pipes, coolant, cups. They have nothing to do with each other in a shop. In the tree they are sisters.
 
-::: figure fig:fed-check-cut-a-twig {fig=t4-02-check-cut-a-twig width=0.92}
+::: figure fig:fed-check-cut-a-twig {fig=t4-02-check-cut-a-twig width=0.96}
 For the check. The tree of an invented substance X, with one cut. The numbers are million tonnes of X.
 :::
 

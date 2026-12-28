@@ -56,7 +56,7 @@ Three other sources of carbon. All of them can lead to the same carriers. So the
 
 *Carbon dioxide.* This is carbon that has lost all its energy. To make fuel or ethene of it, somebody has to put the energy back in, mostly as hydrogen. The same review has a number for all the carriers: about 200 million tonnes of hydrogen a year. With water and electricity this takes 10,000 terawatt-hours, about 40 percent of the electricity of the world.
 
-Notice what does *not* change in @fig:fed-other-carbon. The trunk can come from another root, and the branches do not care. An ethene molecule from wood is the same as one from oil. That is good news, for nobody has to invent ten thousand products again. It is also a warning. The new root has to be very large.
+Notice what does *not* change in @fig:fed-other-carbon. The trunk can come from another root, and the branches do not care. An ethene molecule from wood is the same as one from oil. That is good news, for nobody has to invent ten thousand products again. It is also a warning. The new root has to be as large as the tree.
 
 ::: check chk:carbon-as-stuff-and-as-fuel
 1. All plastic of the world is given up. Which share of the oil, gas and coal would still be used, at least?

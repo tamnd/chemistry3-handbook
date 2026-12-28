@@ -932,7 +932,7 @@
     vi: nguyên liệu đầu vào
   forms:
     en: [feedstocks]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/01-ten-things-from-the-earth
   prerequisites: [mass-balance]
 - id: platform-chemical
   term:
@@ -940,7 +940,7 @@
     vi: hoá chất nền
   forms:
     en: [platform chemicals]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/03-seven-substances-carry-the-rest
   prerequisites: [feedstock]
 - id: product-tree
   term:
@@ -948,7 +948,7 @@
     vi: cây sản phẩm
   forms:
     en: [product trees]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/04-the-tree
   prerequisites: [feedstock, platform-chemical]
 - id: co-product
   term:
@@ -956,7 +956,7 @@
     vi: sản phẩm đồng hành
   forms:
     en: [co-products]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/05-nobody-makes-one-thing
   prerequisites: [mass-balance, atom-economy]
 - id: synthesis-gas
   term:

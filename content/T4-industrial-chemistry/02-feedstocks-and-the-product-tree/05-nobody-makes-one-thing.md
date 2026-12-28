@@ -70,7 +70,7 @@ This is why the price of a chemical can jump for a reason that has nothing to do
 
 > **Read the whole right side.** Before you say what a product costs, read all that stands on the right side of its equation. Then ask for each of these: who takes it, and at which price?
 
-::: figure fig:fed-check-who-pays {fig=t4-02-check-who-pays width=0.95}
+::: figure fig:fed-check-who-pays {fig=t4-02-check-who-pays width=0.97}
 For the check. Two processes for the same product A. P makes much of B beside it, and Q makes little. The numbers are invented.
 :::
 
