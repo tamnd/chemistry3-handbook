@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i3-12-helix-of-three-units from figs/I3/i3-12-screw.py, function helix; fig:zng-helix -->
-<metadata id="m3-figure">{"name": "i3-12-helix-of-three-units", "source": "figs/I3/i3-12-screw.py", "function": "helix", "labels": ["fig:zng-helix"], "sha256": "d0d177b855bc8b7df56bad913c06486179708e12df3a3a3ac9ff8436c536322f", "kind": "molecule-3d", "alt": "Left the screw from the side with nine units. Right the same screw from its end: the methyl groups stand at the corners of a triangle."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-helix-of-three-units", "source": "figs/I3/i3-12-screw.py", "function": "helix", "labels": ["fig:zng-helix"], "sha256": "7757286f54f4f3f6d45d1aed54f9f1055b63b0c313ac55c0ae0a2f918c65c33e", "kind": "molecule-3d", "alt": "Left the screw from the side with nine units. Right the same screw from its end: the methyl groups stand at the corners of a triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

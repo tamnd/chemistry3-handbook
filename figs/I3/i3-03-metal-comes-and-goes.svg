@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-03-metal-comes-and-goes from figs/I3/i3-03-nickel.py, function travel; fig:cbo-travel -->
-<metadata id="m3-figure">{"name": "i3-03-metal-comes-and-goes", "source": "figs/I3/i3-03-nickel.py", "function": "travel", "labels": ["fig:cbo-travel"], "sha256": "722be7c6317007563d969ae5864901f6bc6965d58f36c3ff13882032ff9832df", "kind": "drawing", "alt": "Left a heap with nickel and other metals, right a clean piece of nickel. Above, nickel carbonyl travels as a gas from left to right. Below, carbon monoxide goes back from right to left. The other metals stay in the heap."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-metal-comes-and-goes", "source": "figs/I3/i3-03-nickel.py", "function": "travel", "labels": ["fig:cbo-travel"], "sha256": "0caaf8f3c301e018cbb3d4af6f576da0b927024691df0d07ea5da8d2a1e70a9e", "kind": "drawing", "alt": "Left a heap with nickel and other metals, right a clean piece of nickel. Above, nickel carbonyl travels as a gas from left to right. Below, carbon monoxide goes back from right to left. The other metals stay in the heap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

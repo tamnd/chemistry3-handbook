@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.3pt" height="154.87pt" viewBox="0 0 313.3 154.87">
 <!-- figure i3-12-weak-is-good from figs/I3/i3-12-clouds.py, function weak; fig:zng-weak -->
-<metadata id="m3-figure">{"name": "i3-12-weak-is-good", "source": "figs/I3/i3-12-clouds.py", "function": "weak", "labels": ["fig:zng-weak"], "sha256": "77ba492d2fa90f1abe88f1429faa7cc4c49c9f004357e88b323780df5a8941b6", "kind": "graph", "alt": "A curve like a hill. To the left the metal holds the alkene hardly at all and few units go in, to the right it holds it too strongly and few units go in. In the middle is the top."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-weak-is-good", "source": "figs/I3/i3-12-clouds.py", "function": "weak", "labels": ["fig:zng-weak"], "sha256": "32dcdc2843a000f1af7d57f08db70bfdd7ffaf698822d7fb81c4754c1cd1e6e2", "kind": "graph", "alt": "A curve like a hill. To the left the metal holds the alkene hardly at all and few units go in, to the right it holds it too strongly and few units go in. In the middle is the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i3-07-mixed-label-test from figs/I3/i3-07-way-back.py, function mixed; fig:oxa-mixed -->
-<metadata id="m3-figure">{"name": "i3-07-mixed-label-test", "source": "figs/I3/i3-07-way-back.py", "function": "mixed", "labels": ["fig:oxa-mixed"], "sha256": "b90957428c1172f9d60794174ffb84931feda87131795e5c17aed34c219c6844", "kind": "drawing", "alt": "Two complexes in one flask, one with two light methyl groups, one with two heavy ones. If each metal gives its own pair away, only light and heavy ethane form, 50 and 50. If the methyl groups mix first, light, mixed and heavy ethane form as 25, 50 and 25."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-mixed-label-test", "source": "figs/I3/i3-07-way-back.py", "function": "mixed", "labels": ["fig:oxa-mixed"], "sha256": "e161e8bc03fdf2858a7e61739e440540c7bcb06eb21f258b2292b3d725ab7cc3", "kind": "drawing", "alt": "Two complexes in one flask, one with two light methyl groups, one with two heavy ones. If each metal gives its own pair away, only light and heavy ethane form, 50 and 50. If the methyl groups mix first, light, mixed and heavy ethane form as 25, 50 and 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
