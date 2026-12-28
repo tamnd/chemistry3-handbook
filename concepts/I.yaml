@@ -508,8 +508,16 @@
     vi: số hapto
   forms:
     en: [hapticities]
-  home: I3/04-alkenes-alkynes-and-rings
+  home: I3/04-alkenes-alkynes-and-rings/03-how-many-atoms-hold
   prerequisites: [ligand]
+- id: ring-slip
+  term:
+    en: ring slip
+    vi: sự trượt vòng
+  forms:
+    en: [ring slips]
+  home: I3/04-alkenes-alkynes-and-rings/04-rings-that-slip-and-walk
+  prerequisites: [hapticity]
 - id: metal-hydride-complex
   term:
     en: hydride complex
