@@ -59,5 +59,5 @@ Năm ý cứ trở đi trở lại. Ý nào cũng có chỗ đúng của nó.
 
 **Sai ở đâu.** Bao giờ một đống cũng có thể đầy hơn một chút bằng cách đều đặn hơn một chút. Vậy con số ấy tuỳ vào chuyện bạn còn gọi bao nhiêu trật tự là "ngẫu nhiên" [@torquato2000]. Có thể đặt một câu hỏi rõ ràng hơn (@sec:ccp-no-sharp), và muốn trả lời nó thì phải có cách đo trật tự.
 
-**Tự thử.** Trong ba con số này, một con số có chứng minh: 0,74, 0,64, 0,56. Số nào?
+**Tự thử.** Trong ba con số này, một con số có chứng minh: 0,74; 0,64; 0,56. Số nào?
 :::
