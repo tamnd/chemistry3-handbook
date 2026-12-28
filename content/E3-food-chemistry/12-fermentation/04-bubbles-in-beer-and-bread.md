@@ -1,5 +1,5 @@
 ---
-title: Bubbles in beer and bread
+title: Bubbles in Beer and Bread
 ---
 
 Beer and bread begin with the same two things, grain and yeast. One ends as a drink with alcohol in it, the other as a loaf that children eat. The yeast has done the same work in both. Where did the alcohol of the bread go?

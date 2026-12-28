@@ -1,5 +1,5 @@
 ---
-title: One sugar, three ways
+title: One Sugar, Three Ways
 ---
 
 A cell of yeast and a cell of a milk bacterium meet the same molecule: glucose. Both are hungry. An hour later there is alcohol and gas around the yeast, and acid around the bacterium. The food was the same. What was different?
@@ -75,7 +75,7 @@ A fermentation can only move electrons from one piece of the food to another one
 Two ATP for each glucose is little. With oxygen a cell gets about 30 (@sec:fer-the-price).
 
 ::: figure fig:mbc-energy {fig=e3-12-energy-of-three-ways width=1}
-What happens to the energy of one mole of glucose, 2883 kJ. The dark part is caught in ATP. The light part leaves as heat. The part with the outline is still in the lactic acid or the alcohol. Computed for the free energy under standard conditions.
+What happens to the energy of one mole of glucose, 2883 kJ. The dark part is caught in ATP. The light part is spent, and the cell did not catch it. The part with the outline is still in the lactic acid or the alcohol. Computed with free energies under standard conditions, and with 30.5 kJ for each mole of ATP.
 :::
 
 In @fig:mbc-energy the first two bars look poor. More than nine tenths of the energy go out of the cell again, inside the acid or the alcohol. Such a cell must take in about fifteen times as much sugar for the same work (@ex:fer-fifteen-times).

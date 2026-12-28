@@ -1,5 +1,5 @@
 ---
-title: Beans and a mould
+title: Beans and a Mould
 ---
 
 Soy sauce smells of roast meat and tastes of broth. There was never any meat in it. There were soybeans, wheat, salt and water. Where does the smell come from?

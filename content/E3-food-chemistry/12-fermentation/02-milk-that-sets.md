@@ -1,5 +1,5 @@
 ---
-title: Milk that sets
+title: Milk That Sets
 ---
 
 In the evening the milk runs like water. In the morning a spoon can stand in it. Nobody has thickened it with starch, and no water has gone. How can an acid turn a litre of liquid into something that you can cut?

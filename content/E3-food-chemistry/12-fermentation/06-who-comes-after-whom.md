@@ -1,5 +1,5 @@
 ---
-title: Who comes after whom
+title: Who Comes after Whom
 ---
 
 Cut cabbage, a little salt and a closed vat. Nobody adds a starter. Four weeks later there is sauerkraut, sour and firm, and a certain bacterium rules in it. On the first day it could hardly be found. How did it win?

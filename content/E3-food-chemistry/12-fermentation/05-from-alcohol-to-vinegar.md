@@ -1,5 +1,5 @@
 ---
-title: From alcohol to vinegar
+title: From Alcohol to Vinegar
 ---
 
 A bottle of wine was forgotten open. Weeks later it smells sharp, and a thin grey skin floats on it. The closed bottle beside it is still wine. What came in through the neck?
