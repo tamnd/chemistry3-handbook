@@ -66,7 +66,7 @@ $\ce{AgCl}$ và $\ce{MgO}$ có hai nguyên tử, nên sáu dao động và 49,9 
 *(c)* Nhôm. Những chất rắn nằm dưới vạch của quy tắc là những chất cứng, và silicon là một trong số đó. Đây là một lập luận chứ không phải một chứng minh: lò xo của một dao động nhỏ không phải là lực làm vỡ một tinh thể.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:qui-at-the-step
 *(a)* 0,921 và 0,724.

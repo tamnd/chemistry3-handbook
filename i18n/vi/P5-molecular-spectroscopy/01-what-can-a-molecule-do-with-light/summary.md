@@ -35,7 +35,7 @@ Từ một chỗ khuyết trong ánh sáng đến bốn việc. Mỗi ô có c�
 | $N_\mathrm{upper}/N_\mathrm{lower} = \mathrm{e}^{-hc\tilde\nu/kT}$ | @eq:wlt-factor | hai trạng thái đơn lẻ, một nhiệt độ |
 | gọi ra/tự phát $= 1/(\mathrm{e}^{x}-1)$ | @eq:wlt-called-over-free | $x = h\nu/kT$, và chỉ có ánh sáng của nhiệt độ $T$ |
 | $A = -\log_{10}(I/I_0)$ | @eq:wlt-absorbance | một định nghĩa; dùng được đến khoảng 3 |
-| $I = I_0\,\mathrm{e}^{-n\sigma l}$ | @eq:wlt-cross-section | ánh sáng có một số sóng, không mạnh đến mức làm trống trạng thái dưới |
+| $I = I_0\,\mathrm{e}^{-n\sigma l}$ | @eq:wlt-cross-section | ánh sáng có đúng một giá trị số sóng, không mạnh đến mức làm trống trạng thái dưới |
 | $\sigma = 3{,}82\times10^{-21}\,\varepsilon$ | @eq:wlt-shadow | $\sigma$ tính bằng cm² cho mỗi phân tử, $\varepsilon$ tính bằng L/(mol cm) |
 
 ## Kí hiệu

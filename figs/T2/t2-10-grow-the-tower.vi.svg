@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t2-10-grow-the-tower from figs/T2/t2-10-grow-the-tower.py, function views; fig:abx-grow-the-tower -->
-<metadata id="m3-figure">{"name": "t2-10-grow-the-tower", "source": "figs/T2/t2-10-grow-the-tower.py", "function": "views", "labels": ["fig:abx-grow-the-tower"], "sha256": "967803a8d15726ce1c56a8513f48f01eb117516cd71359c0622a9138a85fb57f", "kind": "graph", "sidecar": "0687f142681b0c1c923b6cc5eb4df01f5e0d52151b816f35d29c9872f95e7589", "alt": "A graph of the share against the height of a tower. The share in the gas falls from 2 percent at the bottom to 0.1 percent at the top at 3.8 metres. The dashed line of the share that agrees with the water runs below it and ends at zero at the top."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-grow-the-tower", "source": "figs/T2/t2-10-grow-the-tower.py", "function": "views", "labels": ["fig:abx-grow-the-tower"], "sha256": "967803a8d15726ce1c56a8513f48f01eb117516cd71359c0622a9138a85fb57f", "kind": "graph", "sidecar": "136f6cd9bf16ae7b274fbbd4d276976dbb96a68a239a35191c1c3f4048dae371", "alt": "A graph of the share against the height of a tower. The share in the gas falls from 2 percent at the bottom to 0.1 percent at the top at 3.8 metres. The dashed line of the share that agrees with the water runs below it and ends at zero at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

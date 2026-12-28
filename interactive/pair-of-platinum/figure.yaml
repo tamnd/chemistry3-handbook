@@ -1,0 +1,43 @@
+# I3, chapter 4. The molecule Pt2Cl4(C2H4)2 from the crystal of record 2216761 of the Crystallography Open Database, to turn. The still picture is
+# figs/I3/i3-04-salt.py, i3-04-two-platinum-with-ethene.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -50
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the plane of the squares, degrees", vi: "Góc giữa hướng nhìn và mặt phẳng của các hình vuông, độ"}
+    unit: ""
+    digits: 0
+say:
+  top:
+    en: "From above: two squares share the edge with the two bridging chlorides. Of each ethene you see mostly the upper carbon atom."
+    vi: "Nhìn từ trên xuống: hai hình vuông có chung cạnh chứa hai chloride bắc cầu. Ở mỗi ethene bạn thấy chủ yếu nguyên tử carbon phía trên."
+  plane:
+    en: "Along the plane: platinum and chloride lie in one line. Each ethene stands across it, with one carbon atom on each side."
+    vi: "Nhìn dọc theo mặt phẳng: platinum và chloride nằm trên một đường. Mỗi ethene đứng ngang qua đường đó, mỗi bên có một nguyên tử carbon."
+  other:
+    en: "Turn until the angle is near 0. How does each ethene stand to the plane of the squares?"
+    vi: "Hãy xoay đến khi góc gần bằng 0. Mỗi ethene đứng thế nào so với mặt phẳng của các hình vuông?"
+# By hand: the squares lie in the plane of x and y and the eye is on z. The sine of the angle is |cos(turn) cos(tilt)|.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: top}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, say: plane}
+  - in: {turn: 0, tilt: -90}
+    out: {angle: 0, say: plane}
+  - in: {turn: 60, tilt: 0}
+    out: {angle: 30, say: other}
+  - in: {turn: 25, tilt: -50}
+    out: {angle: 35.6310423868, say: other}

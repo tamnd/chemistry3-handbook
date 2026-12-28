@@ -230,7 +230,7 @@ Draw two boxes round the top. One is cut above the side pipe and the other below
 :::
 
 ::: answer exr:dst-side-stream
-(a) 50 mol with 11 percent. (b) 90 and 70 mol each second. (c) The lower one of the two.
+(a) 50 mol with 11 percent. (b) 90 and 70 mol each second. (c) The one below the side pipe.
 :::
 
 ::: solution exr:dst-side-stream

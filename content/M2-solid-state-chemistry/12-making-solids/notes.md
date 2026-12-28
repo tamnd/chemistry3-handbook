@@ -25,7 +25,7 @@ When learners ask for a recipe, give them the four questions. This chapter has n
 ## Loose ends
 
 - *The value* $D_\mathrm{eff} = \qty{1e-15}{m^2/s}$ is chosen by us. All times in this chapter are a model. Real values go over many powers of ten.
-- *One part to three.* That a quarter of the spinel lies on one side of the old border follows from the charges. We did not find a free paper with a measured value.
+- *One part to three.* That a quarter of the spinel lies on one side of the old border follows from the charges. The paper on the layers of spinel gives about 25 and 75 percent for its thick layers.
 - *What we read.* The paper on the layers of spinel and the one on the titanate were read in full. Of the paper on the coat of spinel round corundum we read the abstract. Its authors think that there the reaction at the faces set the pace, so the coat in the rock is not an example of the root law. For the history of crystals we read pages of Wikipedia and not the old papers.
 - *The year of the pen in the tin* is 1915 on one page of Wikipedia and 1916 on another one.
 - *Spinel from the table.* The heats of formation of spinel have an uncertainty of about 2 kJ/mol. For the sign of −25 kJ/mol this does not matter.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t2-09-real-steps from figs/T2/t2-09-real-steps.py, function views; fig:dst-real-steps -->
-<metadata id="m3-figure">{"name": "t2-09-real-steps", "source": "figs/T2/t2-09-real-steps.py", "function": "views", "labels": ["fig:dst-real-steps"], "sha256": "a2137f0bb8ad502cea340c17761ef9ef0b1cc0105408798787cbe5aaefd8eb14", "kind": "graph", "sidecar": "91bd6aeb42df108788faab9c34804437865f565c77376bbca87bf130279e9a5d", "alt": "The square with the curve, both operating lines and a broken curve that lies 60 percent of the way from the lines to the curve. Small steps go between the lines and the broken curve. The lowest step is larger and reaches the full curve."}</metadata>
+<metadata id="m3-figure">{"name": "t2-09-real-steps", "source": "figs/T2/t2-09-real-steps.py", "function": "views", "labels": ["fig:dst-real-steps"], "sha256": "a2137f0bb8ad502cea340c17761ef9ef0b1cc0105408798787cbe5aaefd8eb14", "kind": "graph", "sidecar": "a00ecf0309318a18dbee3cd0ab01ba575234b3f56d1bb680a9f820ca706d1402", "alt": "The square with the curve, both operating lines and a broken curve that lies 60 percent of the way from the lines to the curve. Small steps go between the lines and the broken curve. The lowest step is larger and reaches the full curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

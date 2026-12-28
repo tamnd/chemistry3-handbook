@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy phóng to một răng của chiếc lược. Hai bên răng, dải vẫn sáng. Ở giữa thì tối hơn, và chỗ chuyển từ sáng sang tối chỉ rộng bằng sợi tóc. Đâu đó trên đường đi qua ống, ánh sáng đã biến mất, nhưng chỉ ánh sáng của đúng một loại.
+Hãy phóng to một răng của chiếc lược. Hai bên răng, dải vẫn sáng. Ở giữa thì tối hơn, và chỗ chuyển từ sáng sang tối chỉ rộng bằng sợi tóc. Đâu đó trên đường đi qua ống, ánh sáng đã biến mất, nhưng chỉ mất đúng một loại ánh sáng.
 
 Năng lượng không tự biến mất. Vậy bây giờ ai đang giữ nó?
 
@@ -40,7 +40,7 @@ Trước đó phân tử phải ở trạng thái dưới.
 
 Đây là định luật của những ngọn đèn trong Tập P1 (@eq:lin-jump), đọc từ phía bên kia. Ở đó nguyên tử rơi xuống và cho ra một photon. Ở đây phân tử leo lên và lấy một photon.
 
-Câu cuối của định luật trông vô hại, nhưng nó làm được rất nhiều việc. Một trạng thái không có phân tử nào ở thì không cho vạch nào, dù ánh sáng là gì. Vậy các chỗ khuyết cho bạn biết các phân tử ở trạng thái nào *trước khi* ánh sáng đến. Trong Chương 13, điều này biến một phổ thành nhiệt kế.
+Câu cuối của định luật trông vô hại, nhưng nó làm được rất nhiều việc. Một trạng thái không có phân tử nào ở thì không cho vạch nào, dù ánh sáng có thế nào. Vậy các chỗ khuyết cho bạn biết các phân tử ở trạng thái nào *trước khi* ánh sáng đến. Trong Chương 13, điều này biến một phổ thành nhiệt kế.
 
 Và định luật hứa ít hơn ta tưởng. Nó nói "chỉ khi". Một photon có thể khớp hoàn toàn mà vẫn đi qua, vì ánh sáng còn hỏi phân tử một câu thứ hai. Câu hỏi ấy là Chương 2.
 
@@ -76,13 +76,13 @@ Năm 1960, bốn người ở Cục Tiêu chuẩn Quốc gia (National Bureau of
 Carbon monoxide, đo thật. Đường cong ở trên là một trong bốn dải do ngòi bút của máy vẽ, được đồ lại từ trang in. Chỗ nào thiếu ánh sáng thì ngòi bút đi xuống. Các vạch dấu màu cam ở dưới là đủ 48 vạch của bảng. Chín vạch dấu màu xám là những răng mà bảng bỏ qua, và vị trí của chúng là tính ra. Bản báo cáo không in thang cho độ sâu, vì vậy chỉ đọc vị trí thôi. Số liệu: [@plyler1960].
 :::
 
-Hãy dành một phút yên tĩnh cho @fig:wlt-co-line-by-line. Các chỗ khuyết cách nhau gần đều, khoảng 4. *Gần* đều thôi: bên trái chúng hơi xa nhau hơn bên phải. Ở giữa, gần 2143, thiếu một răng. Có chỗ khuyết sâu, có chỗ nông, và những chỗ sâu nhất không nằm ở giữa. Giữa những răng lớn của dải, bạn thấy những răng nhỏ, và chúng có chiếc lược riêng.
+Hãy dành một phút yên tĩnh cho @fig:wlt-co-line-by-line. Các chỗ khuyết cách nhau gần đều, khoảng 4. *Gần* đều thôi: bên trái chúng cách nhau xa hơn bên phải một chút. Ở giữa, gần 2143, thiếu một răng. Có chỗ khuyết sâu, có chỗ nông, và những chỗ sâu nhất không nằm ở giữa. Giữa những răng lớn của dải, bạn thấy những răng nhỏ, và chúng có chiếc lược riêng.
 
-Không điều nào trong số này là nhiễu. Khoảng cách giữa các răng là độ dài của liên kết, và Chương 3 đọc nó. Cái răng bị thiếu và sự thay đổi chậm của khoảng cách là chuyện của Chương 5. Độ sâu kể về nhiệt độ. Chiếc lược nhỏ đến từ những phân tử có một nguyên tử nặng hơn một chút. Cả một tập sách nằm trong một dải này.
+Không điều nào trong số này là nhiễu. Khoảng cách giữa các răng cho biết độ dài của liên kết, và Chương 3 đọc nó. Cái răng bị thiếu và sự thay đổi chậm của khoảng cách là chuyện của Chương 5. Độ sâu kể về nhiệt độ. Chiếc lược nhỏ đến từ những phân tử có một nguyên tử nặng hơn một chút. Cả một tập sách nằm trong một dải này.
 
 ::: check chk:a-gap-in-the-light
 1. Trong bốn mũi tên của @fig:wlt-check-which-arrow, mũi tên nào cho vạch tối ở 2000? Có phải chỉ một mũi tên không?
 2. Có người nói: "Phân tử có một mức ở 2172,76." Câu này sai ở đâu, và vạch ấy nói gì?
-3. Một chất khí chỉ có ba trạng thái. Nó có nhiều nhất bao nhiêu vạch hấp thụ? Vì lí do gì mà bạn có thể thấy ít hơn?
+3. Một chất khí chỉ có ba trạng thái. Nó có thể có nhiều nhất bao nhiêu vạch hấp thụ? Vì lí do gì mà bạn có thể thấy ít hơn?
 4. Trong một chất khí lạnh, vài vạch mà khí ấm có thì không thấy đâu. Định luật @law:wlt-energy-must-fit có một câu nói vì sao. Câu nào?
 :::

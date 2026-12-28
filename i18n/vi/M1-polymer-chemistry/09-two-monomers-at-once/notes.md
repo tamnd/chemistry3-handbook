@@ -26,7 +26,7 @@ Cao su của lốp xe, đế giày, gạch đồ chơi, chai trong suốt: nhi�
 - *Styrene và methyl methacrylate.* Các tỉ số của năm 2026 đến từ một lần chạy trong một ống mảnh có máy tính đứng sau. Giấy phép của bài báo không cho phép các bản sao đã sửa đổi, nên chúng tôi vẽ các đường cong của riêng mình từ các con số của nó.
 - *Chỉ đơn vị cuối cùng.* Chúng tôi chỉ tính đến đơn vị ấy, trừ ở @sec:cop-one-unit-back. Những cặp mà như thế là chưa đủ thì không hiếm.
 - *Những thứ chúng tôi chưa mở.* Chúng tôi không tìm thấy hồ sơ nào về các mối nguy hiểm của dibutyl itaconate và của pentafluorostyrene, và chúng tôi không viết ra mối nguy hiểm nào. Điều này không có nghĩa là chúng vô hại.
-- *Cặp mô hình* có 4 và 1/4 là bịa ra, và các cặp trong phần tự kiểm tra và bài tập cũng thế, ở những chỗ chúng tôi không nêu tên.
+- *Cặp mô hình* có 4 và 1/4 là do chúng tôi đặt ra, và các cặp trong phần tự kiểm tra và bài tập cũng thế, ở những chỗ chúng tôi không nêu tên.
 
 ## Bài thực hành với dữ liệu
 

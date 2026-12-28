@@ -1,0 +1,11 @@
+key: cod9006864
+type: web
+title: "Crystallography Open Database, entry 9006864: tausonite, strontium titanate, SrTiO3"
+publisher: "Crystallography Open Database"
+year: 2000
+url: "https://www.crystallography.net/cod/9006864.html"
+accessed: 2026-12-28
+open: true
+note: "From R. H. Mitchell, A. R. Chakhmouradian and P. M. Woodward, Physics and Chemistry of Minerals 27, 2000, pages 583 to 589. P m -3 m, a = 390.53 pm, one formula unit."
+uses:
+  M2/13: "The straight cube of the chapter: edge, distances and density computed from the record."

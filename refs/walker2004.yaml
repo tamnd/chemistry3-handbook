@@ -1,0 +1,13 @@
+key: walker2004
+type: article
+authors: [D. Walker, P. K. Verma, L. M. D. Cranswick, R. L. Jones, S. M. Clark, S. Buhre]
+title: "Halite-sylvite thermoelasticity"
+journal: "American Mineralogist"
+volume: 89
+year: 2004
+pages: "204-210"
+url: https://www.crystallography.net/cod/9003216.html
+open: false
+note: "Only the entries 9003308 to 9003112 of the Crystallography Open Database were read, with the edges of NaCl, KCl and nine mixed crystals. The mixed crystals carry the note Sample: b&w."
+uses:
+  M2/10: "Edges of eleven crystals from NaCl to KCl."

@@ -1,7 +1,7 @@
 ---
 title: Lượng nước ít nhất
 source: content/T2-transport-phenomena-and-unit-operations/10-absorption-and-extraction/02-the-least-water.md
-source_hash: 9aef84c5
+source_hash: f58ab075
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nước tốn tiền. Một cái bơm phải đưa nó lên đỉnh, và sau đ�
 
 ## Đường thẳng chạm vào đường cong {#sec:abx-touch}
 
-Hai phần của khí đã định trước: 2 phần trăm đi vào, và chỉ được phép ra 0,1 phần trăm. Hãy vặn nhỏ vòi. Đường của @eq:abx-line giữ nguyên đầu ở đỉnh tháp, và nó nằm ngang dần, vì độ dốc của nó là $\dot n_\mathrm{L}/\dot n_\mathrm{G}$. Ở đáy tháp, nước đi ra mang theo ngày càng nhiều.
+Hai phần mol của khí đã định trước: 2 phần trăm đi vào, và chỉ được phép ra 0,1 phần trăm. Hãy vặn nhỏ vòi. Đường của @eq:abx-line giữ nguyên đầu ở đỉnh tháp, và nó nằm ngang dần, vì độ dốc của nó là $\dot n_\mathrm{L}/\dot n_\mathrm{G}$. Ở đáy tháp, nước đi ra mang theo ngày càng nhiều.
 
 ::: figure fig:abx-line-that-touches {fig=t2-10-line-that-touches width=1}
 Bốn phép rửa với cùng một dòng khí và ngày càng ít nước. Đường thẳng quay quanh đầu trái của nó. Với 1,14 mol nước cho mỗi mol khí, nó chạm vào đường cong. Ít hơn nữa thì nó cắt qua. Do tính ra.
@@ -24,12 +24,12 @@ $$ \left(\frac{\dot n_\mathrm{L}}{\dot n_\mathrm{G}}\right)_\mathrm{min} = \frac
 :::
 
 ::: derivation der:abx-least-solvent (Nước đầy đến hết mức) {for=thm:abx-least-solvent lean="none: các bước là những cân bằng của một mô hình"}
-1. Chất lỏng đi ra ở đáy, nơi khí đi vào. Tốt nhất là nó đồng ý với khí này: $x_\mathrm{out} = y_\mathrm{in}/K$. Nó không giữ được nhiều hơn.
+1. Chất lỏng đi ra ở đáy, nơi khí đi vào. Nhiều nhất là nó cân bằng với khí này: $x_\mathrm{out} = y_\mathrm{in}/K$. Nó không giữ được nhiều hơn.
 2. Cân bằng của cả tháp: khí mất bao nhiêu thì chất lỏng được bấy nhiêu. Vậy $\dot n_\mathrm{G}\,(y_\mathrm{in} - y_\mathrm{out}) = \dot n_\mathrm{L}\,(x_\mathrm{out} - x_\mathrm{in})$.
 3. Đặt $x_\mathrm{out}$ lớn nhất vào phép cân bằng rồi chia. Ít chất lỏng hơn thì nó phải giữ nhiều hơn sức của nó.
 :::
 
-Đây cũng là giới hạn như hồi lưu nhỏ nhất ở Chương 8. Ở đó, đường thẳng chạm vào đường cong nghĩa là một cái tháp cao vô tận, và ở đây cũng thế. Hãy để ý một chữ trong định lí: đường cân bằng phải thẳng. Nếu nó cong thì đường làm việc có thể chạm vào nó ở giữa tháp, và khi ấy bạn phải nhìn hình.
+Đây cũng là giới hạn như hồi lưu nhỏ nhất ở Chương 9. Ở đó, đường thẳng chạm vào đường cong nghĩa là một cái tháp cao vô tận, và ở đây cũng thế. Hãy để ý một chữ trong định lí: đường cân bằng phải thẳng. Nếu nó cong thì đường làm việc có thể chạm vào nó ở giữa tháp, và khi ấy bạn phải nhìn hình.
 
 ## Đếm số bậc {#sec:abx-stages}
 
