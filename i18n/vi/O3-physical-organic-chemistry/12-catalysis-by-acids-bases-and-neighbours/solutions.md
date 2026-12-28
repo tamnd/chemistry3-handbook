@@ -73,7 +73,7 @@ reviewed_by: ""
 
 ::: solution exr:nbr-curve-with-bend
 1. Đa số người ta quên nhánh thứ hai, hoặc để đường cong đi lên mãi không dừng. Số hạng của nhóm lân cận là $k_\mathrm{n}K_\mathrm{a}/(K_\mathrm{a} + [\mathrm{H}^+])$. Nó chỉ tăng chừng nào còn proton để mất.
-2. Độ dốc là −1 cho đến khoảng pH 2,5, với H⁺ là kẻ mang. Giữa pH 3 và pH 4, đường cong uốn lên, về phía độ dốc +1, vì ngày càng nhiều phân tử đã mất proton. Từ 5 đến 8 nó nằm ngang, vì tất cả đã mất. Trên 9 độ dốc là +1, với OH⁻.
+2. Độ dốc là −1 cho đến khoảng pH 2,5, với H⁺ là kẻ mang. Giữa pH 3 và pH 4, đường cong uốn lên, về phía độ dốc +1, vì ngày càng nhiều phân tử đã mất proton. Từ 5 đến 8 nó nằm ngang, vì tất cả đã mất. Khi pH cao hơn 9, độ dốc là +1, với OH⁻.
 3. Là 4,0. Ở đó số hạng của nhóm lân cận bằng một nửa độ cao trọn vẹn của nó.
 4. $9{,}9 \times 10^{-6}$ so với $1{,}1 \times 10^{-7}$ trên giây, tức là 89 lần.
 :::
