@@ -26,7 +26,7 @@ A green stone is the best-known case. Olivine is $\mathrm{(Mg_{1-x}Fe_x)_2SiO_4}
 
 A potassium ion is larger than a sodium ion. The cell has to make room, and with each ion a little more. In 1921 Lars Vegard compared the edges of mixed crystals with their composition [@vegard1921]. The rule that has his name says that the edge moves along a straight line.
 
-::: law law:fex-vegard (Vegard's rule) {evidence=fig:fex-edges lean="none: an experience with exceptions, not a theorem"}
+::: law law:fex-vegard (Vegard's rule) {lean="none: an experience with exceptions, not a theorem"}
 The edge of a solid solution of A and B with the same pattern is close to the mean of the two edges, by composition:
 $$ a(x) = (1-x)\,a_\mathrm{A} + x\,a_\mathrm{B} . $$ {#eq:fex-vegard}
 Here $x$ is the share of B among the places. This is a rule from experience. Real edges can lie above or below the line.

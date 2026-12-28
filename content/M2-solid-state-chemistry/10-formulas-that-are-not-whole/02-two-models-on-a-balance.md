@@ -1,5 +1,5 @@
 ---
-title: Weigh it
+title: Two models on a balance
 ---
 
 A formula like $\mathrm{Fe_{0.95}O}$ says that there is less iron than oxygen. It does not say how this came about. Did iron leave, or did oxygen come in? In the formula both look alike.

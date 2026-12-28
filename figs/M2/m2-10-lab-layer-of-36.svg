@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
-<!-- figure m2-10-lab-layer-of-36 from figs/M2/m2-10-exchange.py, function lab; no label -->
-<metadata id="m3-figure">{"name": "m2-10-lab-layer-of-36", "source": "figs/M2/m2-10-exchange.py", "function": "lab", "labels": [], "sha256": "a3d1a9b4a882015a80fbb40e35d4f882851dd568b18dd71e2159af5afe55b9d7", "kind": "drawing", "alt": "A printed layer of 36 ions with 18 sodium and 18 chloride ions. Columns have the numbers 1 to 6 below, rows the numbers 1 to 6 at the left. At the right four empty lines for the count: ions with two charges, crossed out, sum of charges, formula."}</metadata>
+<!-- figure m2-10-lab-layer-of-36 from figs/M2/m2-10-exchange.py, function lab; fig:fex-lab-layer -->
+<metadata id="m3-figure">{"name": "m2-10-lab-layer-of-36", "source": "figs/M2/m2-10-exchange.py", "function": "lab", "labels": ["fig:fex-lab-layer"], "sha256": "7a613147e274e5a99eaa5e12d296eae4a6379f4fd3c37eec933f2ae571759b28", "kind": "drawing", "alt": "A printed layer of 36 ions with 18 sodium and 18 chloride ions. Columns have the numbers 1 to 6 below, rows the numbers 1 to 6 at the left. At the right four empty lines for the count: ions with two charges, crossed out, sum of the charges, ions in the layer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

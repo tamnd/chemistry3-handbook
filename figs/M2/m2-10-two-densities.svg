@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure m2-10-two-densities from figs/M2/m2-10-weigh-it.py, function two_densities; no label -->
-<metadata id="m3-figure">{"name": "m2-10-two-densities", "source": "figs/M2/m2-10-weigh-it.py", "function": "two_densities", "labels": [], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "graph", "alt": "Density against x from 0 to 0.1. Both lines start at 5.87 grams per cubic centimetre. The line for added oxygen rises to 6.24. The line for empty places falls to 5.64. Six measured points lie just below the falling line, between 5.61 and 5.73."}</metadata>
+<!-- figure m2-10-two-densities from figs/M2/m2-10-weigh-it.py, function two_densities; fig:fex-two-densities -->
+<metadata id="m3-figure">{"name": "m2-10-two-densities", "source": "figs/M2/m2-10-weigh-it.py", "function": "two_densities", "labels": ["fig:fex-two-densities"], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "graph", "alt": "Density against x from 0 to 0.1. Both lines start at 5.87 grams per cubic centimetre. The line for added oxygen rises to 6.24. The line for empty places falls to 5.64. Six measured points lie just below the falling line, between 5.61 and 5.73."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

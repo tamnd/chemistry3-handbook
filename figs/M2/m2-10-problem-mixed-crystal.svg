@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="172.87pt" viewBox="0 0 302.5 172.87">
-<!-- figure m2-10-problem-mixed-crystal from figs/M2/m2-10-exchange.py, function problem; no label -->
-<metadata id="m3-figure">{"name": "m2-10-problem-mixed-crystal", "source": "figs/M2/m2-10-exchange.py", "function": "problem", "labels": [], "sha256": "a3d1a9b4a882015a80fbb40e35d4f882851dd568b18dd71e2159af5afe55b9d7", "kind": "graph", "alt": "Edge against the share of rubidium. Two filled points at the ends: 628.8 picometres for potassium chloride and 657.9 picometres for rubidium chloride. A broken line at 649.6 picometres stands for a mixed crystal."}</metadata>
+<!-- figure m2-10-problem-mixed-crystal from figs/M2/m2-10-exchange.py, function problem; fig:fex-problem-mixed -->
+<metadata id="m3-figure">{"name": "m2-10-problem-mixed-crystal", "source": "figs/M2/m2-10-exchange.py", "function": "problem", "labels": ["fig:fex-problem-mixed"], "sha256": "7a613147e274e5a99eaa5e12d296eae4a6379f4fd3c37eec933f2ae571759b28", "kind": "graph", "alt": "Edge against the share of rubidium. Two filled points at the ends: 628.8 picometres for potassium chloride and 657.9 picometres for rubidium chloride. A broken line at 649.6 picometres stands for a mixed crystal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure m2-10-sixth-root from figs/M2/m2-10-air.py, function sixth; no label -->
-<metadata id="m3-figure">{"name": "m2-10-sixth-root", "source": "figs/M2/m2-10-air.py", "function": "sixth", "labels": [], "sha256": "8051df3be500e030acebbc6a9a9e508e1c0f810886376ecec87087baeafd18da", "kind": "graph", "alt": "Share of empty places for iron against the pressure of oxygen, both on a scale of powers of ten. The line for the empty places goes from two in ten thousand at ten to the minus ten bar to nearly five in a thousand at ten to the minus two bar. A second line, two times higher, stands for iron with three charges. Two marked points: 64 times the pressure gives 2 times the empty places."}</metadata>
+<!-- figure m2-10-sixth-root from figs/M2/m2-10-air.py, function sixth; fig:fex-root -->
+<metadata id="m3-figure">{"name": "m2-10-sixth-root", "source": "figs/M2/m2-10-air.py", "function": "sixth", "labels": ["fig:fex-root"], "sha256": "8051df3be500e030acebbc6a9a9e508e1c0f810886376ecec87087baeafd18da", "kind": "graph", "alt": "Share of empty places for iron against the pressure of oxygen, both on a scale of powers of ten. The line for the empty places goes from two in ten thousand at ten to the minus ten bar to nearly five in a thousand at ten to the minus two bar. A second line, two times higher, stands for iron with three charges. Two marked points: 64 times the pressure gives 2 times the empty places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

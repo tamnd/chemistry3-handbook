@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
-<!-- figure m2-10-oxygen-builds-a-layer from figs/M2/m2-10-air.py, function builds; no label -->
-<metadata id="m3-figure">{"name": "m2-10-oxygen-builds-a-layer", "source": "figs/M2/m2-10-air.py", "function": "builds", "labels": [], "sha256": "8051df3be500e030acebbc6a9a9e508e1c0f810886376ecec87087baeafd18da", "kind": "drawing", "alt": "Three panels of a layer of iron and oxide ions. First an oxygen atom without a charge lands on the top row. Then it is an oxide ion, and two iron ions have three charges. At last an iron ion from the inside sits beside it on the top row, and its place inside is empty."}</metadata>
+<!-- figure m2-10-oxygen-builds-a-layer from figs/M2/m2-10-air.py, function builds; fig:fex-layer -->
+<metadata id="m3-figure">{"name": "m2-10-oxygen-builds-a-layer", "source": "figs/M2/m2-10-air.py", "function": "builds", "labels": ["fig:fex-layer"], "sha256": "8051df3be500e030acebbc6a9a9e508e1c0f810886376ecec87087baeafd18da", "kind": "drawing", "alt": "Three panels of a layer of iron and oxide ions. First an oxygen atom without a charge lands on the top row. Then it is an oxide ion, and two iron ions have three charges. At last an iron ion from the inside sits beside it on the top row, and its place inside is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

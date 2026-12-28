@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="169.27pt" viewBox="0 0 302.5 169.27">
-<!-- figure m2-10-problem-drawn-layer from figs/M2/m2-10-weigh-it.py, function drawn; no label -->
-<metadata id="m3-figure">{"name": "m2-10-problem-drawn-layer", "source": "figs/M2/m2-10-weigh-it.py", "function": "drawn", "labels": [], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "drawing", "alt": "A layer with 8 columns and 5 rows of places. Of the 20 places for positive ions three are empty. All 20 places for oxide ions are full. The charges of the positive ions are not written."}</metadata>
+<!-- figure m2-10-problem-drawn-layer from figs/M2/m2-10-weigh-it.py, function drawn; fig:fex-problem-layer -->
+<metadata id="m3-figure">{"name": "m2-10-problem-drawn-layer", "source": "figs/M2/m2-10-weigh-it.py", "function": "drawn", "labels": ["fig:fex-problem-layer"], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "drawing", "alt": "A layer with 8 columns and 5 rows of places. Of the 20 places for positive ions three are empty. All 20 places for oxide ions are full. The charges of the positive ions are not written."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

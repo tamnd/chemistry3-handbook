@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.27pt" viewBox="0 0 378.1 162.27">
-<!-- figure m2-10-three-views-wustite from figs/M2/m2-10-the-formula.py, function views; no label -->
-<metadata id="m3-figure">{"name": "m2-10-three-views-wustite", "source": "figs/M2/m2-10-the-formula.py", "function": "views", "labels": [], "sha256": "703ad72bcbfdf94cb3bf1acd0afcdaf751563e0254ec2fd281e915c27aadf017", "kind": "three-views", "alt": "Three panels. For the eye: a black grain. For the ions: a layer of iron and oxide ions in which two places for iron are empty and four ions of iron carry three charges. On paper: the formula Fe with the index one minus x, and O, with x near 0.05 or more."}</metadata>
+<!-- figure m2-10-three-views-wustite from figs/M2/m2-10-the-formula.py, function views; fig:fex-three-views -->
+<metadata id="m3-figure">{"name": "m2-10-three-views-wustite", "source": "figs/M2/m2-10-the-formula.py", "function": "views", "labels": ["fig:fex-three-views"], "sha256": "703ad72bcbfdf94cb3bf1acd0afcdaf751563e0254ec2fd281e915c27aadf017", "kind": "three-views", "alt": "Three panels. For the eye: a black grain. For the ions: a layer of iron and oxide ions in which two places for iron are empty and four ions of iron carry three charges. On paper: the formula Fe with the index one minus x, and O, with x near 0.05 or more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

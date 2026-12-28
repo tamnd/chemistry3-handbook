@@ -6,7 +6,7 @@ In Chapter 9 the crystal chose the number of its empty places, or the dirt did. 
 
 ## The oxide that breaks itself {#sec:fex-zirconia}
 
-Zirconium dioxide, $\ce{ZrO2}$, melts only at a very high temperature. It could be a fine material for hot things, if it did not break itself. On cooling its pattern changes twice, from a cubic one to a tetragonal one and then to a monoclinic one. At the last change the volume jumps by about 5 percent [@wikipediazirconia2026]. Something hard that suddenly becomes larger gets cracks.
+Zirconium dioxide, $\ce{ZrO2}$, melts only when it is white-hot. It could be a fine material for hot things, if it did not break itself. On cooling its pattern changes twice, from a cubic one to a tetragonal one and then to a monoclinic one. At the last change the volume jumps by about 5 percent [@wikipediazirconia2026]. Something hard that suddenly becomes larger gets cracks.
 
 Now some of the zirconium ions, $\ce{Zr^4+}$, are replaced by yttrium ions, $\ce{Y^3+}$. With enough of them the cubic pattern stays down to room temperature, and there is no jump any more. It is the pattern of fluorite (@sec:hol-all-small), with the metal ions as a stack and the oxide ions in all the small holes.
 
@@ -61,7 +61,7 @@ $$ 2\,\mathrm{Ce_{Ce}^{\times}} + \mathrm{O_{O}^{\times}} \rightarrow 2\,\mathrm
 
 The formula is $\mathrm{CeO_{2-x}}$, and $x$ can go up to 0.28 [@wikipediaceria2026]. When there is more oxygen again, the solid takes it back. It works like a bank for oxygen, and for this it is used in the catalysts of cars, where the gas changes from moment to moment [@wikipediaceria2026].
 
-Compare the two. Zirconia with yttrium has a number of gaps that people fixed once and for all. In ceria the gas fixes it, minute by minute.
+Compare the two. In zirconia with yttrium people fixed the share of gaps once and for all. In ceria the gas fixes it, minute by minute.
 
 ::: check chk:fex-gaps
 1. How many percent of the oxygen places are empty with 4 mole percent of $\ce{Y2O3}$?

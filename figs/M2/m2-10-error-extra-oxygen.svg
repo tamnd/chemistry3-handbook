@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
-<!-- figure m2-10-error-extra-oxygen from figs/M2/m2-10-weigh-it.py, function error; no label -->
-<metadata id="m3-figure">{"name": "m2-10-error-extra-oxygen", "source": "figs/M2/m2-10-weigh-it.py", "function": "error", "labels": [], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "drawing", "alt": "Left, a layer in which an additional oxide ion pushes its neighbours apart, with a cross and the density 6.04. Right, a layer with an empty place for iron and two iron ions with three charges, with a hook and the density 5.74. Below: six measured crystals lie 6 to 10 percent under the first number and about 1 percent under the second."}</metadata>
+<!-- figure m2-10-error-extra-oxygen from figs/M2/m2-10-weigh-it.py, function error; fig:fex-error -->
+<metadata id="m3-figure">{"name": "m2-10-error-extra-oxygen", "source": "figs/M2/m2-10-weigh-it.py", "function": "error", "labels": ["fig:fex-error"], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "drawing", "alt": "Left, a layer in which an additional oxide ion pushes its neighbours apart, with a cross and the density 6.04. Right, a layer with an empty place for iron and two iron ions with three charges, with a hook and the density 5.74. Below: six measured crystals lie 6 to 10 percent under the first number and about 1 percent under the second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

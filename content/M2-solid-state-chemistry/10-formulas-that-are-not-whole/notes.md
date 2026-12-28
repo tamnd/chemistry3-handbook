@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The argument between Proust and Berthollet is told as a victory in most books, and for good reasons. Proust's work of 1799 is on copper [@proust1799]. That his analyses were not sharp enough to show a range is the judgement of an encyclopedia [@wikipediaproportions2026], and we did not check it in his papers.
+The argument between Proust and Berthollet is often told as a victory, and for good reasons. Proust's work of 1799 is on copper [@proust1799]. That his analyses were not sharp enough to show a range is the judgement of an encyclopedia [@wikipediaproportions2026], and we did not check it in his papers.
 
 The two names of Kurnakov say it well: a *daltonide* has whole numbers, and a *berthollide* has a range. So the loser of 1800 has a class of solids with his name [@wikipedianonstoichiometric2026].
 
@@ -15,7 +15,7 @@ In 1933 Eric Jette and Frank Foote measured the edges, the iron and the densitie
 ## For teachers
 
 ::: note {for=teachers}
-Begin with the label. Let the class vote: is the label wrong, or the law? Most votes will change in @sec:fex-molecules, when it is clear that a crystal has no molecules.
+Begin with the label. Let the class vote: is the label wrong, or the law? Vote again after @sec:fex-molecules, when it is clear that a crystal has no molecules.
 
 The heart is @fig:fex-two-ways. Give it to pairs and ask for the number of places before you say anything about density. Who has counted 30 and 28 will not need the formula.
 

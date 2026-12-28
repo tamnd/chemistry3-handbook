@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="169.27pt" viewBox="0 0 302.5 169.27">
-<!-- figure m2-10-check-composition from figs/M2/m2-10-exchange.py, function check; no label -->
-<metadata id="m3-figure">{"name": "m2-10-check-composition", "source": "figs/M2/m2-10-exchange.py", "function": "check", "labels": [], "sha256": "a3d1a9b4a882015a80fbb40e35d4f882851dd568b18dd71e2159af5afe55b9d7", "kind": "graph", "alt": "A straight line from 500 picometres for pure AX to 560 picometres for pure BX. A broken line at the height of 545 picometres stands for a measured mixed crystal."}</metadata>
+<!-- figure m2-10-check-composition from figs/M2/m2-10-exchange.py, function check; fig:fex-check-composition -->
+<metadata id="m3-figure">{"name": "m2-10-check-composition", "source": "figs/M2/m2-10-exchange.py", "function": "check", "labels": ["fig:fex-check-composition"], "sha256": "7a613147e274e5a99eaa5e12d296eae4a6379f4fd3c37eec933f2ae571759b28", "kind": "graph", "alt": "A straight line from 500 picometres for pure AX to 560 picometres for pure BX. A broken line at the height of 545 picometres stands for a measured mixed crystal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
-<!-- figure m2-10-equation-with-three-balances from figs/M2/m2-10-air.py, function balances; no label -->
-<metadata id="m3-figure">{"name": "m2-10-equation-with-three-balances", "source": "figs/M2/m2-10-air.py", "function": "balances", "labels": [], "sha256": "8051df3be500e030acebbc6a9a9e508e1c0f810886376ecec87087baeafd18da", "kind": "drawing", "alt": "The equation: two irons on their places and half an oxygen molecule become two irons with one more charge, one empty place for iron and one oxide ion on its place. The table counts places, atoms and charge before and after. Places: 2 for iron, then 3 for iron and 1 for oxygen, one more of each kind. Atoms: 2 Fe and 1 O on both sides. Charge: 0 and 2 minus 2, equal to 0."}</metadata>
+<!-- figure m2-10-equation-with-three-balances from figs/M2/m2-10-air.py, function balances; fig:fex-equation -->
+<metadata id="m3-figure">{"name": "m2-10-equation-with-three-balances", "source": "figs/M2/m2-10-air.py", "function": "balances", "labels": ["fig:fex-equation"], "sha256": "8051df3be500e030acebbc6a9a9e508e1c0f810886376ecec87087baeafd18da", "kind": "drawing", "alt": "The equation: two irons on their places and half an oxygen molecule become two irons with one more charge, one empty place for iron and one oxide ion on its place. The table counts places, atoms and charge before and after. Places: 2 for iron, then 3 for iron and 1 for oxygen, one more of each kind. Atoms: 2 Fe and 1 O on both sides. Charge: 0 and 2 minus 2, equal to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

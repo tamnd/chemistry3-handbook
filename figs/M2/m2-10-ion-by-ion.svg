@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
-<!-- figure m2-10-ion-by-ion from figs/M2/m2-10-exchange.py, function by_ion; no label -->
-<metadata id="m3-figure">{"name": "m2-10-ion-by-ion", "source": "figs/M2/m2-10-exchange.py", "function": "by_ion", "labels": [], "sha256": "a3d1a9b4a882015a80fbb40e35d4f882851dd568b18dd71e2159af5afe55b9d7", "kind": "drawing", "alt": "Three layers with 36 ions each. The first has 18 sodium ions, the second 9 sodium and 9 potassium ions at random places, the third 18 potassium ions. The layers get wider: edges of 564, 596 and 629 picometres by a straight line."}</metadata>
+<!-- figure m2-10-ion-by-ion from figs/M2/m2-10-exchange.py, function by_ion; fig:fex-ion-by-ion -->
+<metadata id="m3-figure">{"name": "m2-10-ion-by-ion", "source": "figs/M2/m2-10-exchange.py", "function": "by_ion", "labels": ["fig:fex-ion-by-ion"], "sha256": "7a613147e274e5a99eaa5e12d296eae4a6379f4fd3c37eec933f2ae571759b28", "kind": "drawing", "alt": "Three layers with 36 ions each. The first has 18 sodium ions, the second 9 sodium and 9 potassium ions at random places, the third 18 potassium ions. The layers get wider: edges of 564, 596 and 629 picometres by a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

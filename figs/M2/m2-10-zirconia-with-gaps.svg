@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure m2-10-zirconia-with-gaps from figs/M2/m2-10-order.py, function zirconia; no label -->
-<metadata id="m3-figure">{"name": "m2-10-zirconia-with-gaps", "source": "figs/M2/m2-10-order.py", "function": "zirconia", "labels": [], "sha256": "c6de45f7670c02336933d39185f54360158d9cd20b22b87dac047322466a7572", "kind": "structure", "alt": "A cube with metal ions at its corners and in the middle of its faces, and eight places for oxygen inside. Two of the zirconium ions with four charges are exchanged for yttrium ions with three charges, and one of the eight oxygen places is empty."}</metadata>
+<!-- figure m2-10-zirconia-with-gaps from figs/M2/m2-10-order.py, function zirconia; fig:fex-zirconia -->
+<metadata id="m3-figure">{"name": "m2-10-zirconia-with-gaps", "source": "figs/M2/m2-10-order.py", "function": "zirconia", "labels": ["fig:fex-zirconia"], "sha256": "af3be796981f872500207d41a12ef21959ced694eb0f0287912e9a1e3fc2c0ab", "kind": "structure", "alt": "A cube with metal ions at its corners and in the middle of its faces, and eight places for oxygen inside. Two of the zirconium ions with four charges are exchanged for yttrium ions with three charges, and one of the eight oxygen places is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure m2-10-one-phase-or-two from figs/M2/m2-10-order.py, function phase; no label -->
-<metadata id="m3-figure">{"name": "m2-10-one-phase-or-two", "source": "figs/M2/m2-10-order.py", "function": "phase", "labels": [], "sha256": "c6de45f7670c02336933d39185f54360158d9cd20b22b87dac047322466a7572", "kind": "graph", "alt": "Edge against the share of the guest. From 0 to 0.3 the edge rises along a straight line. Beyond 0.3 it stays the same, and a second edge appears at the top, which also stays the same up to 0.8. Beyond 0.8 only the upper line is left, and it rises again."}</metadata>
+<!-- figure m2-10-one-phase-or-two from figs/M2/m2-10-order.py, function phase; fig:fex-one-or-two -->
+<metadata id="m3-figure">{"name": "m2-10-one-phase-or-two", "source": "figs/M2/m2-10-order.py", "function": "phase", "labels": ["fig:fex-one-or-two"], "sha256": "af3be796981f872500207d41a12ef21959ced694eb0f0287912e9a1e3fc2c0ab", "kind": "graph", "alt": "Edge against the share of the guest. From 0 to 0.3 the edge rises along a straight line. Beyond 0.3 it stays the same, and a second edge appears at the top, which also stays the same up to 0.8. Beyond 0.8 only the upper line is left, and it rises again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

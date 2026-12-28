@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="169.27pt" viewBox="0 0 302.5 169.27">
-<!-- figure m2-10-problem-loss-of-mass from figs/M2/m2-10-order.py, function loss; no label -->
-<metadata id="m3-figure">{"name": "m2-10-problem-loss-of-mass", "source": "figs/M2/m2-10-order.py", "function": "loss", "labels": [], "sha256": "c6de45f7670c02336933d39185f54360158d9cd20b22b87dac047322466a7572", "kind": "graph", "alt": "A mass against time. It stays at 250.0 milligrams, falls while the gas around the sample has little oxygen, and stays at 249.0 milligrams."}</metadata>
+<!-- figure m2-10-problem-loss-of-mass from figs/M2/m2-10-order.py, function loss; fig:fex-problem-mass -->
+<metadata id="m3-figure">{"name": "m2-10-problem-loss-of-mass", "source": "figs/M2/m2-10-order.py", "function": "loss", "labels": ["fig:fex-problem-mass"], "sha256": "af3be796981f872500207d41a12ef21959ced694eb0f0287912e9a1e3fc2c0ab", "kind": "graph", "alt": "A mass against time. It stays at 250.0 milligrams, falls while the gas around the sample has little oxygen, and stays at 249.0 milligrams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

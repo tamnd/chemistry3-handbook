@@ -45,7 +45,7 @@ These are small steps in the percent and large steps in $x$. An error of 0.1 in 
 
 ## Who was right? {#sec:fex-proust}
 
-Around 1800 two chemists fought about this. Joseph Louis Proust said that a compound has fixed proportions. He wrote it after work on the oxides of iron and on a carbonate of copper [@proust1799]. Claude Louis Berthollet did not believe it, and held that the proportions can shift with the way in which a compound forms [@wikipediaproportions2026]. Proust won. A few years later John Dalton gave the reason: compounds are made of whole atoms.
+Around 1800 two chemists fought about this. Joseph Louis Proust said that a compound has fixed proportions. He wrote it after work on the oxides of iron and on a carbonate of copper [@proust1799; @wikipediaproportions2026]. Claude Louis Berthollet did not believe it, and held that the proportions can shift with the way in which a compound forms [@wikipediaproportions2026]. Proust won. A few years later John Dalton gave the reason: compounds are made of whole atoms.
 
 ::: figure fig:fex-timeline {fig=m2-10-proust-and-berthollet width=1}
 A long argument. The names "daltonide" and "berthollide" come from N. S. Kurnakov, for compounds with whole numbers and for compounds with a range [@wikipedianonstoichiometric2026].
