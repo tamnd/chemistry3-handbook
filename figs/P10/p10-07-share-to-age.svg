@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.09pt" height="241.47pt" viewBox="0 0 372.09 241.47">
 <!-- figure p10-07-share-to-age from figs/P10/p10-07-share-to-age.py, function draw; fig:old-share-to-age -->
-<metadata id="m3-figure">{"name": "p10-07-share-to-age", "source": "figs/P10/p10-07-share-to-age.py", "function": "draw", "labels": ["fig:old-share-to-age"], "sha256": "c341cadb813327c08de4a410829d2a651ec014afc0fe909af80df6db6d37a962", "kind": "graph", "alt": "The radiocarbon age against the share. The curve begins at zero for the share 1, passes 5,568 at one half and climbs ever more steeply to 24,000 at 0.05. A band of the same width in the share gives plus or minus 27 years at 0.90, 48 years at 0.50 and 241 years at 0.10."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-share-to-age", "source": "figs/P10/p10-07-share-to-age.py", "function": "draw", "labels": ["fig:old-share-to-age"], "sha256": "e7a398bdfad5a5845a7a3ba1978a4b3711d1ae83deaeb46a0fe9d03f00972d00", "kind": "graph", "alt": "The radiocarbon age against the share. The curve begins at zero for the share 1, passes 5,568 at one half and climbs ever more steeply to 24,000 at 0.05. A band of the same width in the share gives plus or minus 27 years at 0.90, 48 years at 0.50 and 241 years at 0.10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

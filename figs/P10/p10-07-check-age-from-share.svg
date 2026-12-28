@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.44pt" height="183.87pt" viewBox="0 0 367.44 183.87">
 <!-- figure p10-07-check-age-from-share from figs/P10/p10-07-check-age-from-share.py, function draw; fig:old-check-age-from-share -->
-<metadata id="m3-figure">{"name": "p10-07-check-age-from-share", "source": "figs/P10/p10-07-check-age-from-share.py", "function": "draw", "labels": ["fig:old-check-age-from-share"], "sha256": "c56c5b267a92d04250cb417c7609359712841e43209646bdce3bd2e1a41d9a56", "kind": "graph", "alt": "Five bars of net rates in counts per minute: the standard 60.0, sample A 51.0, sample B 45.0, sample C 27.0 and sample D 7.2."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-check-age-from-share", "source": "figs/P10/p10-07-check-age-from-share.py", "function": "draw", "labels": ["fig:old-check-age-from-share"], "sha256": "78047182cb5072aa583ff098e1a0f892d4dddac4a13eda25f578a38271b29fad", "kind": "graph", "alt": "Five bars of net rates in counts per minute: the standard 60.0, sample A 51.0, sample B 45.0, sample C 27.0 and sample D 7.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

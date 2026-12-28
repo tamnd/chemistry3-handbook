@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.62pt" height="219.87pt" viewBox="0 0 370.62 219.87">
 <!-- figure p10-07-better-count-still-two from figs/P10/p10-07-better-count-still-two.py, function draw; fig:old-better-count-still-two -->
-<metadata id="m3-figure">{"name": "p10-07-better-count-still-two", "source": "figs/P10/p10-07-better-count-still-two.py", "function": "draw", "labels": ["fig:old-better-count-still-two"], "sha256": "b8fd15dbfe1925cb90bcfc2541cefe5f7f5aebfc385a22c5f5036b9cf344be28", "kind": "graph", "alt": "Three rows for the radiocarbon age 2,250. With a doubt of 100 years the chance is one long low hill, mainly from 546 to 40 BC. With 25 years there are two hills with a gap between them. With 12 years the two groups are a little narrower and still two."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-better-count-still-two", "source": "figs/P10/p10-07-better-count-still-two.py", "function": "draw", "labels": ["fig:old-better-count-still-two"], "sha256": "68b7640f5539fd333044b9c7d98e1d773db2e8f6c2f605c9199a1b814b579dfc", "kind": "graph", "alt": "Three rows for the radiocarbon age 2,250. With a doubt of 100 years the chance is one long low hill, mainly from 546 to 40 BC. With 25 years there are two hills with a gap between them. With 12 years the two groups are a little narrower and still two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

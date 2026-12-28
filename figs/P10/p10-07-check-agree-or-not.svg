@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.13pt" height="227.07pt" viewBox="0 0 371.13 227.07">
 <!-- figure p10-07-check-agree-or-not from figs/P10/p10-07-check-agree-or-not.py, function draw; fig:old-check-agree-or-not -->
-<metadata id="m3-figure">{"name": "p10-07-check-agree-or-not", "source": "figs/P10/p10-07-check-agree-or-not.py", "function": "draw", "labels": ["fig:old-check-agree-or-not"], "sha256": "6ed80e8e125d61a52534b070810e427ef4f85206ad81ec7dfd1d0cdb8b3dc63b", "kind": "graph", "alt": "The line of agreement with marks at 0.5, 1.0, 1.5, 2.0 and 2.5 thousand million years, and four crystals. X lies on it at 1.0 and W at 2.0. Y lies below it, on the straight line from the corner to W. Z lies well above it, straight over W."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-check-agree-or-not", "source": "figs/P10/p10-07-check-agree-or-not.py", "function": "draw", "labels": ["fig:old-check-agree-or-not"], "sha256": "fbfd30aa82c3ae8379dbefd4a78389a1770e61755ebd6e79d1c65d734035448c", "kind": "graph", "alt": "The line of agreement with marks at 0.5, 1.0, 1.5, 2.0 and 2.5 thousand million years, and four crystals. X lies on it at 1.0 and W at 2.0. Y lies below it, on the straight line from the corner to W. Z lies well above it, straight over W."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

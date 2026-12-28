@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.82pt" height="247.51pt" viewBox="0 0 374.82 247.51">
 <!-- figure p10-07-problem-last-3000-years from figs/P10/p10-07-problem-last-3000-years.py, function draw; fig:old-problem-last-3000-years -->
-<metadata id="m3-figure">{"name": "p10-07-problem-last-3000-years", "source": "figs/P10/p10-07-problem-last-3000-years.py", "function": "draw", "labels": ["fig:old-problem-last-3000-years"], "sha256": "68cf31a23714ff6496625878d76e63cf8e20a86bde3eb6da0a88953672a9e358", "kind": "graph", "alt": "The curve IntCal20 from 1000 BC to AD 1950. It falls from 2,830 to about 200 with many waves. It is level from 750 to 420 BC near 2,450 and wavy from AD 1650 to 1950 between 90 and 260."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-problem-last-3000-years", "source": "figs/P10/p10-07-problem-last-3000-years.py", "function": "draw", "labels": ["fig:old-problem-last-3000-years"], "sha256": "0286d6fe9d93cfd1b4f363c650ce6b3b9f0fd32e13094b096743ad8a94066daf", "kind": "graph", "alt": "The curve IntCal20 from 1000 BC to AD 1950. It falls from 2,830 to about 200 with many waves. It is level from 750 to 420 BC near 2,450 and wavy from AD 1650 to 1950 between 90 and 260."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

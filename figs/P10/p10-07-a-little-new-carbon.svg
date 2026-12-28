@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.64pt" height="234.27pt" viewBox="0 0 371.64 234.27">
 <!-- figure p10-07-a-little-new-carbon from figs/P10/p10-07-a-little-new-carbon.py, function draw; fig:old-a-little-new-carbon -->
-<metadata id="m3-figure">{"name": "p10-07-a-little-new-carbon", "source": "figs/P10/p10-07-a-little-new-carbon.py", "function": "draw", "labels": ["fig:old-a-little-new-carbon"], "sha256": "b208794ea4def42998c044dc03618363cbdb860624807465c018bd15a5af71cc", "kind": "graph", "alt": "The age that is read against the age of a clean sample, both to 60 thousand years. The dashed line is the clean sample. With a thousandth of new carbon the curve bends away after 35 thousand years and levels near 55 thousand. With one percent it levels at 37 thousand, and with five percent at 24 thousand."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-a-little-new-carbon", "source": "figs/P10/p10-07-a-little-new-carbon.py", "function": "draw", "labels": ["fig:old-a-little-new-carbon"], "sha256": "ae8aaa4dffe86c12ea2d9f133b1cc92d180a4a5418e52793cf9dfdc775a7c548", "kind": "graph", "alt": "The age that is read against the age of a clean sample, both to 60 thousand years. The dashed line is the clean sample. With a thousandth of new carbon the curve bends away after 35 thousand years and levels near 55 thousand. With one percent it levels at 37 thousand, and with five percent at 24 thousand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

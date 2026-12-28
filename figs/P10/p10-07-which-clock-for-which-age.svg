@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="191.07pt" viewBox="0 0 368.18 191.07">
 <!-- figure p10-07-which-clock-for-which-age from figs/P10/p10-07-which-clock-for-which-age.py, function draw; fig:old-which-clock-for-which-age -->
-<metadata id="m3-figure">{"name": "p10-07-which-clock-for-which-age", "source": "figs/P10/p10-07-which-clock-for-which-age.py", "function": "draw", "labels": ["fig:old-which-clock-for-which-age"], "sha256": "abcded843671c7b00e41a706dac61a5c9c9de247cf6ca990d8fb8e32e0f94946", "kind": "graph", "alt": "Five bars on an axis of powers of ten years. Written years reach back about 5 thousand and tree rings about 14 thousand. Radiocarbon goes from a few hundred to 50 thousand, potassium-argon from several thousand to 4.5 thousand million, and uranium-lead from about a million to 4.5 thousand million."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-which-clock-for-which-age", "source": "figs/P10/p10-07-which-clock-for-which-age.py", "function": "draw", "labels": ["fig:old-which-clock-for-which-age"], "sha256": "31ebe52fd2ba2ae77946523188b5dff2fc07ce161f5707d196c02e5f31d82379", "kind": "graph", "alt": "Five bars on an axis of powers of ten years. Written years reach back about 5 thousand and tree rings about 14 thousand. Radiocarbon goes from a few hundred to 50 thousand, potassium-argon from several thousand to 4.5 thousand million, and uranium-lead from about a million to 4.5 thousand million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

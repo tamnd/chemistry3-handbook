@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.49pt" height="248.67pt" viewBox="0 0 372.49 248.67">
 <!-- figure p10-07-known-ages-of-1949 from figs/P10/p10-07-known-ages-of-1949.py, function draw; fig:old-known-ages-of-1949 -->
-<metadata id="m3-figure">{"name": "p10-07-known-ages-of-1949", "source": "figs/P10/p10-07-known-ages-of-1949.py", "function": "draw", "labels": ["fig:old-known-ages-of-1949"], "sha256": "350778dee20473bcfbe18736ea7a7d4b3d22ef7e58bb7b6018e520741ef1b968", "kind": "graph", "alt": "The share of radiocarbon against the known age for fourteen measurements, from tree rings of 860 years with 0.89 to planks of royal tombs of 4,980 years with 0.55 to 0.58. The points follow the falling curve for a half-life of 5,568 years, some above it and some below it."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-known-ages-of-1949", "source": "figs/P10/p10-07-known-ages-of-1949.py", "function": "draw", "labels": ["fig:old-known-ages-of-1949"], "sha256": "dbbf31f2fd7c326be2368f145c347c456e3d21a8dd20102c0c5b266ee60c0706", "kind": "graph", "alt": "The share of radiocarbon against the known age for fourteen measurements, from tree rings of 860 years with 0.89 to planks of royal tombs of 4,980 years with 0.55 to 0.58. The points follow the falling curve for a half-life of 5,568 years, some above it and some below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

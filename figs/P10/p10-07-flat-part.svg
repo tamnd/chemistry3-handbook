@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.49pt" height="248.67pt" viewBox="0 0 372.49 248.67">
 <!-- figure p10-07-flat-part from figs/P10/p10-07-flat-part.py, function draw; fig:old-flat-part -->
-<metadata id="m3-figure">{"name": "p10-07-flat-part", "source": "figs/P10/p10-07-flat-part.py", "function": "draw", "labels": ["fig:old-flat-part"], "sha256": "0039d103435ee32c883960a7485256bfd647703ebb465efc5e965f80ff52f940", "kind": "graph", "alt": "The curve IntCal20 from 900 to 350 BC. It drops steeply near 800 BC and is then nearly level around 2,450 until 420 BC. A band at 2,600 gives one narrow hill of years, 808 to 774 BC. A band at 2,450 gives four pieces spread over more than three centuries."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-flat-part", "source": "figs/P10/p10-07-flat-part.py", "function": "draw", "labels": ["fig:old-flat-part"], "sha256": "25d5ad73aa25756b32ee5258fa8b84025eec23ce7909bbbce1939758c33904f7", "kind": "graph", "alt": "The curve IntCal20 from 900 to 350 BC. It drops steeply near 800 BC and is then nearly level around 2,450 until 420 BC. A band at 2,600 gives one narrow hill of years, 808 to 774 BC. A band at 2,450 gives four pieces spread over more than three centuries."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

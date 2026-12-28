@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p10-07-three-half-lives from figs/P10/p10-07-three-half-lives.py, function draw; fig:old-three-half-lives -->
-<metadata id="m3-figure">{"name": "p10-07-three-half-lives", "source": "figs/P10/p10-07-three-half-lives.py", "function": "draw", "labels": ["fig:old-three-half-lives"], "sha256": "30b483daffbce3db2738bc3c2513728f5428cfff8ee094e44df0a2a8445e2213", "kind": "drawing", "alt": "Three cards. 5,568 years, from 1950, is the rule for every radiocarbon age. 5,730 years, from the 1960s, stands in older books. 5,700 plus or minus 30 years, from today, says how fast the atoms decay. Below, the three values stand with their doubts on one line."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-three-half-lives", "source": "figs/P10/p10-07-three-half-lives.py", "function": "draw", "labels": ["fig:old-three-half-lives"], "sha256": "421d98e26d2c25996f3ab513a50f7a805d2339721f2170bc63ce03d8d82f2546", "kind": "drawing", "alt": "Three cards. 5,568 years, from 1950, is the rule for every radiocarbon age. 5,730 years, from the 1960s, stands in older books. 5,700 plus or minus 30 years, from today, says how fast the atoms decay. Below, the three values stand with their doubts on one line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

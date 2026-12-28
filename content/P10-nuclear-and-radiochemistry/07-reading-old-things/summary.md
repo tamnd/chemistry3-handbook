@@ -10,9 +10,9 @@ From the thing to the date: an event closes the clock, a laboratory counts, a cu
 
 - *The event is the end of the exchange*, not the beginning of the decay (@def:old-dating-by-decay). Say what a date is the date of (@sec:old-date-of-what).
 - *A radiocarbon age is a share in another form* (@def:old-radiocarbon-age). Its half-life is a rule, and the curve puts it right (@sec:old-share-to-age).
-- *One percent of doubt in the share is 80 years* (@eq:old-doubt).
+- *One percent of doubt in the share is 80 years*, by @eq:old-doubt.
 - *The curve is not a straight line.* One height can belong to one, two or many ranges of years (@sec:old-same-height-twice), and a better count does not change that (@sec:old-better-count).
-- *New carbon makes younger, dead carbon makes older.* One percent of new carbon takes 7,200 years from 40,000, one percent of dead carbon adds 81 years everywhere (@sec:old-a-little-dirt, @sec:old-old-carbon).
+- *New carbon makes younger, dead carbon makes older.* One percent of new carbon takes 7,200 years from 40,000, one percent of dead carbon adds 81 years everywhere (@sec:old-a-little-dirt).
 - *The daughter remembers the start.* Uranium and lead in a zircon need no history of the air (@der:old-daughter-to-mother).
 - *Two clocks with one door show a loss that one clock hides* (@sec:old-two-clocks-one-door).
 - *Lava sets the potassium clock to zero.* The first check is the argon of the air (@sec:old-argon-from-the-air).

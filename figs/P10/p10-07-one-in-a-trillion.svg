@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.29pt" height="165.87pt" viewBox="0 0 365.29 165.87">
 <!-- figure p10-07-one-in-a-trillion from figs/P10/p10-07-one-in-a-trillion.py, function draw; fig:old-one-in-a-trillion -->
-<metadata id="m3-figure">{"name": "p10-07-one-in-a-trillion", "source": "figs/P10/p10-07-one-in-a-trillion.py", "function": "draw", "labels": ["fig:old-one-in-a-trillion"], "sha256": "67d6b48e6cae72b067eab90dfcf7d6041472b4d828a54a37b3b9594995ecdd4a", "kind": "graph", "alt": "Three bars on an axis of powers of ten. Carbon-12 has 5 times ten to the 22 atoms, carbon-13 has 5 times ten to the 20, and carbon-14 has 6 times ten to the 10. Between carbon-13 and carbon-14 lie almost ten steps of ten."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-one-in-a-trillion", "source": "figs/P10/p10-07-one-in-a-trillion.py", "function": "draw", "labels": ["fig:old-one-in-a-trillion"], "sha256": "891370b247a7c67495f225e1a58226525193f0be2daef118d7af39fe341b1d50", "kind": "graph", "alt": "Three bars on an axis of powers of ten. Carbon-12 has 5 times ten to the 22 atoms, carbon-13 has 5 times ten to the 20, and carbon-14 has 6 times ten to the 10. Between carbon-13 and carbon-14 lie almost ten steps of ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

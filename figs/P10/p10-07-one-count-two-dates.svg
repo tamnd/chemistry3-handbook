@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.94pt" height="252.27pt" viewBox="0 0 373.94 252.27">
 <!-- figure p10-07-one-count-two-dates from figs/P10/p10-07-one-count-two-dates.py, function draw; fig:old-one-count-two-dates -->
-<metadata id="m3-figure">{"name": "p10-07-one-count-two-dates", "source": "figs/P10/p10-07-one-count-two-dates.py", "function": "draw", "labels": ["fig:old-one-count-two-dates"], "sha256": "17a656ea372041faa47b5d08eb6b9a06b4dae3addb370c9c798e70f42e85e6ff", "kind": "graph", "alt": "The curve IntCal20 from 500 to 100 BC with a level blue band at 2,250 plus or minus 25. On the left a bell stands on its side at this height. The band meets the falling curve near 370 BC and its next crest near 260 BC. Below, the chance of each year has two hills, 389 to 350 BC with 31 percent and 311 to 207 BC with 64 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-one-count-two-dates", "source": "figs/P10/p10-07-one-count-two-dates.py", "function": "draw", "labels": ["fig:old-one-count-two-dates"], "sha256": "7214057de35b343c6163d3e3ecf75a5b91ed22330f404139cb16e03c7831725e", "kind": "graph", "alt": "The curve IntCal20 from 500 to 100 BC with a level blue band at 2,250 plus or minus 25. On the left a bell stands on its side at this height. The band meets the falling curve near 370 BC and its next crest near 260 BC. Below, the chance of each year has two hills, 389 to 350 BC with 31 percent and 311 to 207 BC with 64 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

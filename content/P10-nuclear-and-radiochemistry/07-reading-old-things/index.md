@@ -41,7 +41,7 @@ After this chapter you can:
 
 Compare. In question 1 a quarter is left, and then $2^{-0.5} = 0.71$. In question 2 the net rate is 30 counts per minute. The doubts of the counts are 20 and 10. Together they make $\sqrt{500} = 22$ counts, so the rate has a doubt of 2.2 counts per minute. In question 3 it is about 60. The boxes help where a question was hard.
 
-> **The law of decay.** In each second each nucleus has the same chance $\lambda$ to decay. From $N_0$ nuclei $N = N_0\,\mathrm e^{-\lambda t}$ are left after the time $t$. The half-life is $t_{1/2} = \ln 2/\lambda$ (@eq:clk-half-life). After one mean life (@def:are-mean-life), $\tau = 1/\lambda$, a share of 0.37 is left. @sec:clk-one-chance-to-curve finds this law from single atoms that know nothing about time.
+> **The law of decay.** In each second each nucleus has the same chance $\lambda$ to decay. From $N_0$ nuclei $N = N_0\,\mathrm e^{-\lambda t}$ are left after the time $t$. The half-life is $t_{1/2} = \ln 2/\lambda$, as in @eq:clk-half-life. After one mean life (@def:are-mean-life), $\tau = 1/\lambda$, a share of 0.37 is left. @sec:clk-one-chance-to-curve finds this law from single atoms that know nothing about time.
 
 > **The doubt of a count.** A count of $n$ random events has a standard uncertainty of $\sqrt n$. The background is counted as well and taken off, and both doubts add as squares (@law:prp-squares). In relative terms, 10,000 counts are known to one percent. @law:sur-square-root gives the rule and its reason, and @eq:sur-net the doubt of a net rate.
 

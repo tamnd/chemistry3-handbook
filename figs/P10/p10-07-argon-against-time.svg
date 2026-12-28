@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.64pt" height="234.27pt" viewBox="0 0 371.64 234.27">
 <!-- figure p10-07-argon-against-time from figs/P10/p10-07-argon-against-time.py, function draw; fig:old-argon-against-time -->
-<metadata id="m3-figure">{"name": "p10-07-argon-against-time", "source": "figs/P10/p10-07-argon-against-time.py", "function": "draw", "labels": ["fig:old-argon-against-time"], "sha256": "3c095af112766e9040cbf3e6746ba32be92c51b7e44899696e24d646d2fa7db1", "kind": "graph", "alt": "Argon-40 for each potassium-40 against the age, both on powers of ten from ten thousand years to 4.5 thousand million. The clean lava gives a straight line that bends up at the end. The lava with a little argon from the air starts level at one ten-thousandth and joins the line beyond a hundred million years. A dot marks 64 million years and 0.0039."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-argon-against-time", "source": "figs/P10/p10-07-argon-against-time.py", "function": "draw", "labels": ["fig:old-argon-against-time"], "sha256": "82b2719ba26ebc57a3de05fad55c572f49641c9f3e78cab49a67d9dbca8f4b03", "kind": "graph", "alt": "Argon-40 for each potassium-40 against the age, both on powers of ten from ten thousand years to 4.5 thousand million. The clean lava gives a straight line that bends up at the end. The lava with a little argon from the air starts level at one ten-thousandth and joins the line beyond a hundred million years. A dot marks 64 million years and 0.0039."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
