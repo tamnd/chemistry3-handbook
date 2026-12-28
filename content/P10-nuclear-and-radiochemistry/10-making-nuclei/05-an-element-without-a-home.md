@@ -6,7 +6,7 @@ Look at a periodic table of 1930. Between molybdenum and ruthenium there is an e
 
 ## The empty square {#sec:mkn-empty-square}
 
-In 1937 Emilio Segrè, in Palermo, got a letter with a piece of metal from Berkeley: a plate of molybdenum from a machine that speeds up particles. It was radioactive. With the chemist Carlo Perrier he asked the question of 1934 again: *which element is it?* The activity went neither with the molybdenum nor with its other neighbours. It behaved like nothing that was known, and most like rhenium, the element below the empty box. Number 43 had been found, and it had been made [@segre1959; @wikipediatechnetium2026]. The name came ten years later, from the Greek word for "artificial".
+In 1937 Emilio Segrè, in Palermo, got a letter with a piece of metal from Berkeley: a plate of molybdenum from a machine that speeds up particles. It was radioactive. With the chemist Carlo Perrier he asked the question of 1934 again: *which element is it?* They compared its chemistry with that of the known elements, and it was none of them. Technetium is most like rhenium, the element below the empty box. Number 43 had been found, and it had been made [@segre1959; @wikipediatechnetium2026]. The name came ten years later, from the Greek word for "artificial".
 
 ::: figure fig:mkn-empty-square {fig=p10-10-empty-square-43 width=1}
 The box that stayed empty until 1937, and the reason. For each mass number from 94 to 102 there is a stable nucleus of molybdenum or of ruthenium, and technetium has none.

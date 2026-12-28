@@ -207,7 +207,7 @@ Divide the equation of the daughter by $\mathcal{A}_1(0)\,\mathrm{e}^{-\lambda_1
 ::: solution exr:mkn-the-ratio
 *(a)* With $f = 1$ divide @eq:mkn-daughter by $\mathcal{A}_1 = \mathcal{A}_1(0)\,\mathrm{e}^{-\lambda_1 t}$. In the bracket stays $1 - \mathrm{e}^{-\lambda_2 t}/\mathrm{e}^{-\lambda_1 t} = 1 - \mathrm{e}^{-(\lambda_2-\lambda_1)t}$.
 
-*(b)* The exponential dies out, and $\lambda_2/(\lambda_2-\lambda_1) = 0.115386/0.104872 = 1.10$ is left. The daughters that decay now were born some hours ago, from a mother who was more active then. So the daughter always shows the mother of yesterday.
+*(b)* The exponential dies out, and $\lambda_2/(\lambda_2-\lambda_1) = 0.115386/0.104872 = 1.10$ is left. The daughters that decay now were born some hours ago, from a mother who was more active then. So the daughter always shows the mother as she was some hours ago.
 
 *(c)* Half of the way is done after $\ln 2/(\lambda_2-\lambda_1) = 0.6931/0.104872 = 6.6$ h. This is a little more than the 6.0 h of the daughter. After 24 hours 92 percent of the way is done.
 
