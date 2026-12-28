@@ -89,9 +89,9 @@ The step of MCM-41, up and down. The points of the way down are hollow. Above th
 
 *Width.* At the middle $r = 0.953/0.942 = \qty{1.01}{nm}$ and $t = \qty{0.62}{nm}$, so $d = \qty{3.3}{nm}$. The two ends of the step give 3.0 and 3.7 nm.
 
-*Volume.* Just above the step, at $x = 0.45$, there are 9.0 mmol in one gram, and now they are liquid. A millimole of liquid nitrogen has 0.0346 mL. So the holes with their layer have $9.0\times0.0346 = \qty{0.31}{mL/g}$.
+*Volume.* Just above the step, at $x = 0.48$, there are 9.0 mmol in one gram, and now they are liquid. A millimole of liquid nitrogen has 0.0346 mL. So the holes with their layer have $9.0\times0.0346 = \qty{0.31}{mL/g}$.
 
-*Second way.* Use the walls. In Chapter 6 a fit gives the layer of this solid as 3.70 mmol/g, so its area is 361 m²/g. With @eq:por-room-and-walls the width is $4\times0.31\times10^{-6}/361 = \qty{3.5e-9}{m}$, or 3.5 nm. This way used no Kelvin equation at all.
+*Second way.* Use the walls. The fit of @sec:bet-make-it-straight, done by us on the nine points from $x = 0.05$ to 0.25, gives a layer of 3.70 mmol/g. So the area is 361 m²/g. (The MCM-41 of @sec:bet-let-a-program is another batch, with about 994 m²/g.) With @eq:por-room-and-walls the width is $4\times0.31\times10^{-6}/361 = \qty{3.5e-9}{m}$, or 3.5 nm. This way used no Kelvin equation at all.
 
 *What it means.* The holes are about 3.3 to 3.5 nm wide. Nobody should print more digits.
 :::

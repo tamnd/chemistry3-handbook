@@ -1,0 +1,2 @@
+- Safety: P8, Chapter 7, "Holes": the section on drying bags now says that some bags hold quicklime, which gets hot with water and burns mouth and eyes, so nobody opens or wets one.
+- Fixed: P8, Chapter 7, "Holes": the MCM-41 of this chapter is another batch than the one of Chapter 6, and the text now says where its area of 361 m²/g comes from and at which pressure it holds 9.0 mmol/g.
