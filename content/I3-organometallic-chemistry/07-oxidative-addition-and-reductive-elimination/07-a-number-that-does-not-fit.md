@@ -34,13 +34,16 @@ Write a guess first. I think that the number is ______, because ______.
 | the slope of the points, by eye | $1.1 \times 10^{-3}$ |
 | the words "40 times larger" | $1.1 \times 10^{-3}$ |
 | the barrier, 41 and −166 | $8.7 \times 10^{-4}$ |
+| a second graph of the poster, read by eye | $1.0 \times 10^{-3}$ |
 | a printed paper of the same group, "30 to 50" times | 0.8 to $1.4 \times 10^{-3}$ |
 
-Table: Five ways to one constant. Four go together, and one is eight to ten times smaller.
+Table: Six ways to one constant. Five go together, and one is eight to ten times smaller.
 
 *At 185 °C all is well.* The barriers give 0.046 and 0.43, and that is what stands on the page. So the barriers go with these two.
 
 *At 25 °C three ways on the sheet lead to about $1 \times 10^{-3}$, and the printed value is $1.1 \times 10^{-4}$.* The barrier gives $8.7 \times 10^{-4}$ and not exactly $1.1 \times 10^{-3}$. Is that a second number that does not fit? No. The barrier has errors of 1 kJ/mol and 4 J/(mol K). If both go the bad way, the constant changes by a factor of 2.4. A difference of 1.3 lies well inside. A difference of 8 or 10 does not.
+
+*And the second graph?* The poster also draws the points from which the barrier was found, as the logarithm of $k/T$ against $1/T$. It is not on our sheet, but you can look it up. At 25 °C the points stand near −12.6, and that makes $k$ about $1.0 \times 10^{-3}$. This is no new witness, because the barrier comes from the same points. It shows that nothing was lost between the points and the barrier.
 
 *What does the paper say?* The same group wrote about this complex in a journal in 2002. We have read only the summary. It says that dppms and two similar holders make the step between 30 and 50 times faster than in the ion [@gonsalvi2002]. It gives no temperature and no single constant. With the constant of the ion at 25 °C this makes 0.8 to $1.4 \times 10^{-3}$. The printed $1.1 \times 10^{-4}$ is 4 times the constant of the ion.
 

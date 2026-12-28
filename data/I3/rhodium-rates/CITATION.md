@@ -23,7 +23,7 @@ Single values from five pages and papers, typed by us, and what follows from the
 
 ## Uncertainty
 
-- The poster prints 1.1 × 10⁻⁴ L/(mol s) for the slope of its line. Its own barrier gives 8.7 × 10⁻⁴, its own graph about 1.1 × 10⁻³, and "about 40 times" the other complex is again 1.1 × 10⁻³. A slip in printing, by one in the exponent, is the simplest reading. The authors have not confirmed it, and we have not asked them. The printed number is kept as it stands.
+- The poster prints 1.1 × 10⁻⁴ L/(mol s) for the slope of its line. Its own barrier gives 8.7 × 10⁻⁴, its own graph about 1.1 × 10⁻³, and "about 40 times" the other complex is again 1.1 × 10⁻³. The second graph of the poster, ln(k/T) against 1/T, stands near −12.6 at 25 °C, that is 1.0 × 10⁻³. A slip in printing, by one in the exponent, is the simplest reading. The authors have not confirmed it, and we have not asked them. The printed number is kept as it stands.
 - We read the six points from a small picture by eye. The error is about 0.05 mol/L and 1 × 10⁻⁴ per second.
 - An error of 1 kJ/mol and 4 J/(mol K) in the barrier changes a constant at 25 °C by a factor of about 2.4. The ratio of two constants from one laboratory is better than each of them.
 - The constant at 185 °C is no measurement. The barriers were measured between 10 and 35 °C and carried on to 185 °C.
