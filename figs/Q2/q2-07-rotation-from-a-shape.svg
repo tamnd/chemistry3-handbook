@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure q2-07-rotation-from-a-shape from figs/Q2/q2-07-rotation-from-a-shape.py, function rotation; fig:cnf-rotation -->
-<metadata id="m3-figure">{"name": "q2-07-rotation-from-a-shape", "source": "figs/Q2/q2-07-rotation-from-a-shape.py", "function": "rotation", "labels": ["fig:cnf-rotation"], "sha256": "0b9a27dc4b1fdf8997db6f5e6d6f6043073903254909669449850f4ed462c126", "kind": "drawing", "alt": "A table of three rotational constants in MHz for shape I and shape IIa. For each shape there are three rows: measured, study of 2023, and computed here. The last column has the largest error in percent. For the study it is −1.0 and −1.1 percent. For GFN2-xTB, computed here, it is 1.5 percent for shape I and 3.6 for shape IIa."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-rotation-from-a-shape", "source": "figs/Q2/q2-07-rotation-from-a-shape.py", "function": "rotation", "labels": ["fig:cnf-rotation"], "sha256": "1b77c637fb66c255ef541e9b117e2244fe46729a43604a4eb5d393812fa617e7", "kind": "drawing", "alt": "A table of three rotational constants in MHz for shape I and shape IIa. For each shape there are three rows: measured, study of 2023, and computed here. The last column has the largest error in percent. For the study it is −1.0 and −1.1 percent. For GFN2-xTB, computed here, it is 1.5 percent for shape I and 3.6 for shape IIa."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
