@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.33pt" height="209.07pt" viewBox="0 0 367.33 209.07">
 <!-- figure m3-14-left-after-rounds from figs/M3/m3-14-left-after-rounds.py, function left; fig:las-left-after-rounds -->
-<metadata id="m3-figure">{"name": "m3-14-left-after-rounds", "source": "figs/M3/m3-14-left-after-rounds.py", "function": "left", "labels": ["fig:las-left-after-rounds"], "sha256": "39b2517dab6871b4eae1a47df92fe4c593db0c6a448a18d17709a8dd7810122d", "kind": "graph", "alt": "Share left in percent against rounds from 0 to 10. With 90 percent collected it falls to 46 after five rounds and 21 after ten. With 75 percent it falls to 18 after five. With 50 percent it falls to 23 after two and to 2 after five."}</metadata>
+<metadata id="m3-figure">{"name": "m3-14-left-after-rounds", "source": "figs/M3/m3-14-left-after-rounds.py", "function": "left", "labels": ["fig:las-left-after-rounds"], "sha256": "2082594c328af8ae54159374721abb9a9e858e506cb8454bc0265083aa0da5ac", "kind": "graph", "alt": "Share left in percent against rounds from 0 to 10. With 90 percent collected it falls to 46 after five rounds and 21 after ten. With 75 percent it falls to 18 after five. With 50 percent it falls to 23 after two and to 2 after five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -316,11 +316,11 @@
 <use xlink:href="#glyph-0-14" x="180.227" y="79.825"/>
 </g>
 <g fill="#0f766e">
-<use xlink:href="#glyph-0-7" x="87.91" y="76.127"/>
-<use xlink:href="#glyph-0-1" x="92.061" y="76.127"/>
+<use xlink:href="#glyph-0-7" x="122.792" y="108.779"/>
+<use xlink:href="#glyph-0-1" x="126.943" y="108.779"/>
 </g>
 <g fill="#0f766e">
-<use xlink:href="#glyph-0-30" x="98.444" y="76.127"/>
+<use xlink:href="#glyph-0-30" x="133.325" y="108.779"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-0-1" x="49.861" y="110.078"/>

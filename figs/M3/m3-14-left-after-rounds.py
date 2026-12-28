@@ -29,7 +29,7 @@ def left(c):
         c.path(pts, color=ink, width=1.3)
         for p in pts:
             mark(c, *p, colour=ink, r=0.075)
-    for k, share, ink, word in ((3.2, 0.90, PULL, r"90 \% collected"), (1.35, 0.75, SCRAP, r"75 \%"), (0.9, 0.50, WRONG, r"50 \%")):
+    for k, share, ink, word in ((3.2, 0.90, PULL, r"90 \% collected"), (2.75, 0.75, SCRAP, r"75 \%"), (0.9, 0.50, WRONG, r"50 \%")):
         x, y = at(k, 100 * (share * 0.95) ** k)
         if share == 0.50:
             words(c, x - 0.12, y - 0.35, word, pos="left", gap=0, colour=ink)
