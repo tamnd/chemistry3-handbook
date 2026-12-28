@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.22pt" height="172.87pt" viewBox="0 0 377.22 172.87">
 <!-- figure b3-03-opening-thread-in-a-ball from figs/B3/b3-03-opening-thread-in-a-ball.py, function opening; fig:pkg-opening -->
-<metadata id="m3-figure">{"name": "b3-03-opening-thread-in-a-ball", "source": "figs/B3/b3-03-opening-thread-in-a-ball.py", "function": "opening", "labels": ["fig:pkg-opening"], "sha256": "dd0e5a42886c9d7b644481958dbd6d05130f170f03dcd9158352f945c328b6e4", "kind": "story", "alt": "Left: a ball of 22 centimetres, full of a tangled thin thread. One end of the thread comes out and runs over a flat land to a small town at the right, 45 kilometres away."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-opening-thread-in-a-ball", "source": "figs/B3/b3-03-opening-thread-in-a-ball.py", "function": "opening", "labels": ["fig:pkg-opening"], "sha256": "35b6e0cc0eadaf9a5a16750db15db90a892c09950ec351e1eb9754416d749db6", "kind": "story", "alt": "Left: a ball of 22 centimetres, full of a tangled thin thread. One end of the thread comes out and runs over a flat land to a small town at the right, 45 kilometres away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

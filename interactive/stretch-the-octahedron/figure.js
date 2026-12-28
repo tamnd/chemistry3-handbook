@@ -45,14 +45,14 @@ chbFigure("stretch-the-octahedron", (function () {
         if (!front) out.push("");
       });
       out.push('<circle cx="' + cx + '" cy="' + cy + '" r="13" style="fill:#CBD5E1;stroke:' + INK + ';stroke-width:1.5"/>');
-      out.push(word(cx, 24, vi ? "hai cái ra xa" : "two go away", "middle"), word(cx, 330, vi ? "bốn cái lại gần" : "four come near", "middle"));
+      out.push(word(cx, 24, vi ? "hai láng giềng lùi ra" : "two go away", "middle"), word(cx, 330, vi ? "bốn láng giềng lại gần" : "four come near", "middle"));
       out.push('<path d="M196 ' + ZERO + "H" + (W - 10) + '" style="stroke:#8A94A3;stroke-width:1;stroke-dasharray:4 3"/>');
       LEVEL.forEach(function (q, k) {
         var x = 224 + 53 * k, y = ZERO - UNIT * h[k], hue = k > 2 ? AIMS : BETWEEN, c = seats[k];
         out.push('<path d="M' + (x - 21) + " " + y.toFixed(1) + "H" + (x + 21) + '" style="stroke:' + hue + ';stroke-width:3.5"/>');
         out.push(arrow(c > 1 ? x - 6 : x, y - 14, true), c > 1 ? arrow(x + 6, y - 14, false) : "", '<rect class="bg" x="' + (x - 21) + '" y="' + (y + 4).toFixed(1) + '" width="42" height="17"/>', word(x, y + 17, q[0], "middle", lit(hue)));
       });
-      out.push(word(330, 330, vi ? "độ cao so với trung bình của năm mức" : "height about the mean of the five", "middle"));
+      out.push(word(330, 330, vi ? "độ cao so với trung bình của năm chỗ" : "height about the mean of the five", "middle"));
       return out.join("");
     },
   };

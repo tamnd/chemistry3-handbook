@@ -1,0 +1,11 @@
+key: fdacrispr2023
+type: web
+title: "FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease"
+publisher: "U.S. Food and Drug Administration"
+year: 2023
+url: https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease
+accessed: 2026-12-28
+open: true
+note: "Press release of 8 December 2023. Read."
+uses:
+  B3/14: "The year in which a first treatment with this method was approved in the United States."

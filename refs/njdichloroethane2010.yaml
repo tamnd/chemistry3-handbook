@@ -1,0 +1,11 @@
+key: njdichloroethane2010
+type: web
+title: "Hazardous Substance Fact Sheet: 1,2-Dichloroethane"
+publisher: "New Jersey Department of Health"
+year: 2010
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/0652.pdf
+accessed: 2026-12-28
+open: true
+note: "Revision of March 2010. A liquid that burns. It should be handled as a cause of cancer, and it may damage the liver and the kidneys. Only the first page was read."
+uses:
+  T4/02: "Dichloroethane may cause cancer."

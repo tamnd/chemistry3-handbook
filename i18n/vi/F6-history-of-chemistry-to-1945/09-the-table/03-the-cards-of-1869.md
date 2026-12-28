@@ -112,14 +112,14 @@ Còn tellurium? Lá bài ghi 128, iodine ghi 127, và iodine phải đứng sau 
 Đây đúng là cùng một lí lẽ như với indium, và cũng táo bạo như thế. Vì vậy người ta cân tellurium lại. Ở Áo, Bohuslav Brauner tìm được 125, và Mendeleev in con số ấy vào sách của mình [@mendeleev1897, page 17].
 
 ::: figure fig:crd-tellurium {fig=f6-09-tellurium-doubt width=1}
-Tellurium từ năm 1869 đến nay. Dải màu xám là khoảng mà Mendeleev chờ đợi trọng lượng ấy. Giá trị ngày nay nằm ngoài dải, trên iodine.
+Tellurium từ năm 1869 đến nay. Dải màu xám là khoảng mà Mendeleev nghĩ trọng lượng ấy sẽ rơi vào. Giá trị ngày nay nằm ngoài dải, trên iodine.
 :::
 
 ::: remark rem:crd-today-tellurium (Điều chúng ta biết ngày nay)
 Tellurium có nguyên tử khối 127,6, còn iodine có 126,9 [@ciaaw2026]. Con số cũ gần như đúng, và lần nghi ngờ ấy sai. Dù vậy *chỗ ngồi* vẫn đúng. Thứ tự các nguyên tố đến từ số proton trong hạt nhân, 52 với tellurium và 53 với iodine, và trọng lượng chỉ đi theo con số ấy trong phần lớn các trường hợp. Bạn tìm thấy điều này ở Tập S13, Chương 9. Năm 1869 không ai biết được điều đó.
 :::
 
-Vậy cùng một nước đi đã thắng với indium và thua với tellurium. Điều đó nên làm bạn cẩn thận. Một định luật cho bạn quyền nghi ngờ, chứ không cho bạn quyền nói đúng. @fig:crd-tellurium còn cho thấy mối nguy thứ hai: khi mọi người đều chờ đợi 125 thì có thể sẽ có một cái cân nói 125.
+Vậy cùng một nước đi đã thắng với indium và thua với tellurium. Điều đó nên làm bạn cẩn thận. Một định luật cho bạn quyền nghi ngờ, chứ không cho bạn quyền nói đúng. @fig:crd-tellurium còn cho thấy mối nguy thứ hai: khi mọi người đều nghĩ sẽ gặp 125 thì có thể sẽ có một cái cân nói 125.
 
 ## Mười một dấu hỏi {#sec:crd-eleven-marks}
 

@@ -9,3 +9,4 @@ open: true
 note: The first message has the number of people in the world in 2024, 8.2 billion.
 uses:
   S15/01: "The number of people in the world in 2024, 8.2 billion."
+  T4/02: "The number of people for the tonnes of one person."

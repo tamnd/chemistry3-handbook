@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="93.67pt" viewBox="0 0 378.1 93.67">
 <!-- figure b3-03-check-half-a-mark from figs/B3/b3-03-check-half-a-mark.py, function half; fig:pkg-check-half -->
-<metadata id="m3-figure">{"name": "b3-03-check-half-a-mark", "source": "figs/B3/b3-03-check-half-a-mark.py", "function": "half", "labels": ["fig:pkg-check-half"], "sha256": "9d67d1e96491cff7f1223b96511aaa1d1b96b63fa683f2abadf683d34bbf8264", "kind": "drawing", "alt": "Four short double strands. A has the letters ACGC with a dot on the C before G on both strands. B has GCGG with a dot on the upper strand only. C has CCGA without a dot. D has ACAG with a dot on the upper C, which stands before an A."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-check-half-a-mark", "source": "figs/B3/b3-03-check-half-a-mark.py", "function": "half", "labels": ["fig:pkg-check-half"], "sha256": "1c23e6aabe56cbeb641eceb04affd5b4812f0775fb5dfdcc8392d8848616c2b9", "kind": "drawing", "alt": "Four short double strands. A has the letters ACGC with a dot on the C before G on both strands. B has GCGG with a dot on the upper strand only. C has CCGA without a dot. D has ACAG with a dot on the upper C, which stands before an A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

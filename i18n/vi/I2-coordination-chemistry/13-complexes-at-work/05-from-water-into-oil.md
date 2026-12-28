@@ -58,7 +58,7 @@ Năm 2005, Leszek Gotfryd đo pH ở điểm giữa của bốn kim loại với
 | B, một acid phosphoric | 1,8 | 3,1 | 3,6 | 4,2 |
 
 ::: figure fig:wrk-hands {fig=i2-13-oily-hands width=1}
-Ba chất chiết. Ở A và B, một oxygen mang H và một oxygen nối đôi cùng nằm trên một phosphorus. C, một oxime, giữ bằng một oxygen và một nitrogen. Những cái đuôi dài được vẽ màu xám.
+Ba chất chiết. Ở A và B, một oxygen mang H và một oxygen nối đôi cùng nằm trên một phosphorus. C, một oxime, giữ bằng một oxygen và một nitơ. Những cái đuôi dài được vẽ màu xám.
 :::
 
 ::: example ex:wrk-cobalt-from-nickel (Cobalt lên, nickel ở lại)
@@ -90,9 +90,9 @@ Một bài báo năm 2026 đo các khe của kim loại trong dầu và trong n�
 <!-- chb:allow I001 1,2 là số thập phân có dấu phẩy, công thức giống hệt bản tiếng Anh -->
 $$1{,}2 \times (8500 - 8140) = \qty{432}{cm^-1} = \qty{5.2}{kJ/mol}$$
 
-Kẽm có mười electron d. Phần lợi của nó bằng không trong nước và cũng bằng không trong dầu. Nó chẳng có gì để mất, nên đi trước.
+Kẽm có mười electron d. Phần lợi của nó bằng 0 trong nước và cũng bằng 0 trong dầu. Nó chẳng có gì để mất, nên đi trước.
 
-Còn nếu phối tử có khe *rộng hơn* nước? Khi đó mọi thứ phải đảo lại. Chất chiết C giữ bằng một nitrogen và một oxygen. Với đồng, khe của nó là 15 200, so với 12 400 trong nước và 11 600 với B. Và với loại phối tử này, thứ tự là đồng, nickel, cobalt, kẽm [@raiguel2026]: lại là dãy Irving-Williams. Trong phép đo của Gotfryd, kẽm cần pH 6,1 với nó, thay vì 1,8 với B [@gotfryd2005].
+Còn nếu phối tử có khe *rộng hơn* nước? Khi đó mọi thứ phải đảo lại. Chất chiết C giữ bằng một nitơ và một oxygen. Với đồng, khe của nó là 15 200, so với 12 400 trong nước và 11 600 với B. Và với loại phối tử này, thứ tự là đồng, nickel, cobalt, kẽm [@raiguel2026]: lại là dãy Irving-Williams. Trong phép đo của Gotfryd, kẽm cần pH 6,1 với nó, thay vì 1,8 với B [@gotfryd2005].
 
 ::: figure fig:wrk-gap-decides {fig=i2-13-gap-turns-the-order width=1}
 Khe của đồng(II) với chất chiết B, với nước, và với chất chiết C [@raiguel2026]. Ở bên trái nước, kim loại có phần lợi d bị mất trên đường vào dầu. Ở bên phải nước, nó được thêm.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-10-two-sugars-one-curve from figs/B3/b3-10-two-sugars-one-curve.py, function two_sugars; fig:swi-two-sugars -->
-<metadata id="m3-figure">{"name": "b3-10-two-sugars-one-curve", "source": "figs/B3/b3-10-two-sugars-one-curve.py", "function": "two_sugars", "labels": ["fig:swi-two-sugars"], "sha256": "40191b92261fbea79240653a5f7a87f6121d33280e3d22584a0fcd7416da6907", "kind": "graph", "alt": "The number of cells against time. The curve rises steeply for 160 minutes on grape sugar, is flat for 40 minutes, and then rises less steeply on milk sugar."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-two-sugars-one-curve", "source": "figs/B3/b3-10-two-sugars-one-curve.py", "function": "two_sugars", "labels": ["fig:swi-two-sugars"], "sha256": "b20b1e262b2efe49db4f0a42586b98e19e545072df0b596c670586c9f4acddf0", "kind": "graph", "alt": "The number of cells against time. The curve rises steeply for 160 minutes on grape sugar, is flat for 40 minutes, and then rises less steeply on milk sugar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

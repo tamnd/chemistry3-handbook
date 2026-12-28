@@ -1,0 +1,14 @@
+key: brinkman2018
+type: article
+authors: ["Eva K. Brinkman", "Tao Chen", "Marcel de Haas", "Hanna A. Holland", "Waseem Akhtar", "Bas van Steensel"]
+title: "Kinetics and Fidelity of the Repair of Cas9-Induced Double-Strand DNA Breaks"
+journal: "Molecular Cell"
+volume: "70"
+issue: "5"
+year: 2018
+pages: "801-813.e6"
+doi: 10.1016/j.molcel.2018.04.016
+open: true
+note: "Read in parts: the rates of cutting and of mending, and the share of perfect repair."
+uses:
+  B3/14: "The mending takes hours, and a perfectly mended place can be cut again."

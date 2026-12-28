@@ -45,7 +45,7 @@ Bạn cần khoảng 40 phút, giấy và một cây bút chì.
 
 ## So sánh {#sec:tpo-draw-compare}
 
-Chúng tôi chờ đợi điều gì? Đường đi của nước sẽ đúng, còn đường đi của không khí sẽ sai. Phần lớn mọi người hoàn toàn không biết rằng không khí có đường đi, cho đến khi họ vẽ ra một cái ấm không rót được. Trong cuốn *Traité*, chính vì đường đi của chất khí mà người ta làm ra các bản khắc.
+Chúng tôi dự đoán điều gì? Đường đi của nước sẽ đúng, còn đường đi của không khí sẽ sai. Phần lớn mọi người hoàn toàn không biết rằng không khí có đường đi, cho đến khi họ vẽ ra một cái ấm không rót được. Trong cuốn *Traité*, chính vì đường đi của chất khí mà người ta làm ra các bản khắc.
 
 *Điều gì khó thấy.* Một bản vẽ không cho thấy thời gian: việc nào đến trước. Nó không cho thấy một vật lớn đến đâu, trừ khi bạn vẽ thêm một thước tỉ lệ hoặc một bàn tay bên cạnh. Và nó không cho thấy bạn chắc đến đâu. Nếu bạn không nhìn bên trong cái còi mà vẽ theo trí nhớ, thì nét ấy vẫn đen như mọi nét khác. Hãy đánh một dấu hỏi nhỏ cạnh nét như thế. Không bản khắc nào của năm 1789 có dấu ấy.
 

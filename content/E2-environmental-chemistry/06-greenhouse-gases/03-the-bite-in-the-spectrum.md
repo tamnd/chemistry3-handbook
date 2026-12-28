@@ -78,7 +78,7 @@ $$ C\, e^{-\Delta/l} = \text{a fixed number}. $$
 Take the logarithm. When $C$ becomes $2C$, the edge moves out by $\Delta_2 - \Delta_1 = l \ln 2 = 8.0$ per centimetre. When $C$ is multiplied by any factor $f$, it moves out by $l \ln f$.
 
 In the new strip the light no longer comes from the ground at 288 K but from cold air near 217 K. Near 667 per centimetre the ground sends 412 mW and the cold air 134 mW, from each square metre and for each step of 1/cm. The loss is 278 mW for each step. With two strips of 8.0 steps this is
-$$ 2 \times 8.0 \times 0.278 = 4.4\ \mathrm{W/m^2} . $$ {#eq:ghg-strip}
+$$ 2 \times \qty{8.0}{} \times \qty{0.278}{} = \qty{4.4}{}\ \mathrm{W/m^2} . $$ {#eq:ghg-strip}
 The sum has left out water and clouds, which cover a part of the strip already, so it must be too large. The full calculations of @sec:ghg-forcing give 3.7 to 4.0. For a sum on one page this is not bad.
 :::
 

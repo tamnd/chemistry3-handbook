@@ -142,7 +142,7 @@ Người ta đo ba sự trao đổi với cùng một nồng độ phức chất
 :::
 
 ::: exercise exr:exg-low-spin-loss {level=2 kind=data}
-Hãy dùng các mức của @ex:exg-loss-of-field: với sáu láng giềng là −4, −4, −4, +6, +6, và với năm là −4,57, −4,57, −0,86, +0,86, +9,14, đơn vị là $\Delta/10$. Mọi ion ở đây đều có spin thấp. Số electron độc thân giữ nguyên dọc đường đi, và hai orbital cao nhất của ion có sáu láng giềng luôn trống.
+Hãy dùng các mức của @ex:exg-loss-of-field: với sáu láng giềng là −4, −4, −4, +6, +6, và với năm là −4,57; −4,57; −0,86; +0,86; +9,14, đơn vị là $\Delta/10$. Mọi ion ở đây đều có spin thấp. Số electron độc thân giữ nguyên dọc đường đi, và hai orbital cao nhất của ion có sáu láng giềng luôn trống.
 
 1. Hãy tính phần thiệt cho d³, d⁴, d⁵ và d⁶.
 2. Với cyanide đánh dấu trên các phức chất có sáu cyanide, người ta thấy sự trao đổi "nhanh nhưng đo được" ở manganese(III), và "không đáng kể" ở chromium(III), sắt(III) và sắt(II) [@begun1959]. Hãy đếm electron d của bốn ion này.

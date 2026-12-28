@@ -1,0 +1,14 @@
+key: yengo2022
+type: article
+authors: ["Loïc Yengo", "Sailaja Vedantam", "Eirini Marouli", "others"]
+title: "A saturated map of common genetic variants associated with human height"
+journal: "Nature"
+volume: "610"
+issue: "7933"
+year: 2022
+pages: "704-712"
+doi: 10.1038/s41586-022-05275-y
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/14: "How many places in the genome go into the height of a person, and how much they explain."

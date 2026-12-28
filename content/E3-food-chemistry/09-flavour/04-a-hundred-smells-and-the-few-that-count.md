@@ -25,7 +25,7 @@ One millilitre is about 1 g, so it holds $\qty{3e-12}{g}$. This is $3\times10^{-
 
 $$ 1.2 \times 10^{10} \text{ molecules.} $$
 
-*Check.* Twelve billion is a lot, although 3 ng in a kilogram is three parts in a million million. Few molecules by weight are still many by number. And only a small part of them ever leaves the water and gets to the patch in the nose.
+*Check.* Twelve billion is a lot, although 3 ng in a kilogram is three parts in a million million. A tiny mass is still many molecules. And only a small part of them ever leaves the water and gets to the patch in the nose.
 :::
 
 Now a warning. Two thresholds of one substance can differ by far more than you would accept for a boiling point. One list stands in a coffee paper and another one in a paper on peanut oil. Both are for water, and both papers name the same handbook. For 2,3,5-trimethylpyrazine, a smell of roasted nuts, one says 0.022 mg/kg and the other one 1.5 mg/L [@chen2025coffee; @sun2024peanut]. This is a factor of 68. A review on tea looked at the published thresholds of 560 substances. For 203 of them the highest was more than ten times the lowest, and for linalool the two were apart by a factor of 260,000 [@xie2026tea].
@@ -62,7 +62,7 @@ The least abundant of the four leads the list. Furaneol smells of caramel, and p
 :::
 
 ::: figure fig:nos-amount {fig=e3-09-amount-is-not-smell width=1}
-Six substances of the same coffee twice. Left, the amounts. Right, the odour activity values. The order is nearly turned round. Amounts and thresholds from one paper [@chen2025coffee], the values computed by us, powder against water as there.
+Six substances of the same coffee twice. Left, the amounts. Right, the odour activity values. The order is nearly turned round. Amounts and thresholds from one paper [@chen2025coffee], the values computed by us from the unrounded amounts, powder against water as there. So furaneol has 176 here and 180 in the example.
 :::
 
 ## Thirty that carry the smell {#sec:nos-key-odorants}
@@ -89,9 +89,9 @@ There is one pair of molecules in which everything is equal that we have used so
 The two carvones with a mirror between them. Left the hand of spearmint, right the hand of caraway. On the screen each of them can be turned in front of a model of a pocket with four marks. One hand reaches all four, the other one never does.
 :::
 
-How can the nose know? Because its receptors are proteins, and a protein is a hand too. The left hand does not fit into the right glove, and one of the two carvones does not fit well into a pocket that takes the other one. One human receptor for carvone has been studied down to the shape of its pocket, and it answers to one hand much better than to the other [@geithe2017].
+How can the nose know? Because its receptors are proteins, and a protein is a hand too. The left hand does not fit into the right glove, and one of the two carvones does not fit well into a pocket that takes the other one. One human receptor for carvone has been studied with a computed model of its pocket and with receptors that were changed at single places. It answers to one hand much better than to the other [@geithe2017].
 
-This proves something about smell that no graph of vapour pressures can show. A smell is not a property of the molecule. It is a meeting of the molecule and a receptor. It is also no law that two hands always smell different. In one test twenty people got ten such pairs. As a group they could tell only three pairs apart, and carvone was one of them [@laska1999]. And sometimes only the threshold differs. Geosmin, the smell of wet soil and of beetroot, has one hand that people notice from 9.5 ng/L on, and for the other one they need 78 ng/L [@wikipediageosmin2026].
+This shows something about smell that no graph of vapour pressures can show. A smell is not a property of the molecule. It is a meeting of the molecule and a receptor. It is also no law that two hands always smell different. In one test twenty people got ten such pairs. As a group they could tell only three pairs apart, and carvone was one of them [@laska1999]. And sometimes only the threshold differs. Geosmin, the smell of wet soil and of beetroot, has one hand that people notice from 9.5 ng/L on, and for the other one they need 78 ng/L [@wikipediageosmin2026].
 
 ::: figure fig:nos-check-four {fig=e3-09-check-order-four width=1}
 Four invented substances with their amounts and thresholds, for the check questions.

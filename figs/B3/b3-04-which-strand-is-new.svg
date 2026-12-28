@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-04-which-strand-is-new from figs/B3/b3-04-which-strand-is-new.py, function which_strand; fig:rpl-which-strand -->
-<metadata id="m3-figure">{"name": "b3-04-which-strand-is-new", "source": "figs/B3/b3-04-which-strand-is-new.py", "function": "which_strand", "labels": ["fig:rpl-which-strand"], "sha256": "f04ba40b89bca691c7d1f0aec1262106329ff42ec25c7906fe0a880aa8ae0125", "kind": "structure", "alt": "A helix with sixteen pairs as letter blocks. The upper strand has a small flag at the A of each word GATC. The lower one has no flags. In the middle G stands opposite T in a red field. Scissors point at the lower strand, and a bracket shows the piece of it that goes out."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-which-strand-is-new", "source": "figs/B3/b3-04-which-strand-is-new.py", "function": "which_strand", "labels": ["fig:rpl-which-strand"], "sha256": "e6f56ebf0780be9d3509c84b300b0c460a9286521b2e9dd3f812f548a3bf2f36", "kind": "structure", "alt": "A helix with sixteen pairs as letter blocks. The upper strand has a small flag at the A of each word GATC. The lower one has no flags. In the middle G stands opposite T in a red field. Scissors point at the lower strand, and a bracket shows the piece of it that goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

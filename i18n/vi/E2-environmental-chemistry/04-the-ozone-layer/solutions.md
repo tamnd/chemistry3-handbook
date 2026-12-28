@@ -87,7 +87,7 @@ Cả ba đều là kết luận tồi.
 ::: solution exr:ozn-longest-cut
 1. $119\,627/334 = 358$ nm.
 2. Có. Đó là UV-A, và ozone cho 99 phần trăm của nó đi qua.
-3. Có đủ năng lượng thôi thì chưa đủ. Phân tử phải thu nhận photon ấy. CFC-12, cũng như CFC-11, chỉ thu nhận ánh sáng dưới 240 nm rất xa, và loại ấy không xuống tới mặt đất chút nào.
+3. Có đủ năng lượng thôi thì chưa đủ. Phân tử phải thu nhận photon ấy. CFC-12, cũng như CFC-11, chỉ thu nhận ánh sáng có bước sóng ngắn hơn 240 nm nhiều, và loại ấy không xuống tới mặt đất chút nào.
 4. Ánh sáng này bị oxygen và ozone chặn lại. Vậy phân tử phải ở phía trên phần lớn của cả hai. Nó sống lâu hơn CFC-11, nên nó phải lên cao hơn, hoặc chờ ở đó lâu hơn.
 
 *Điều này có nghĩa là:* năng lượng của một liên kết cho bạn biết ánh sáng nào *không thể* cắt nó. Ánh sáng nào *thật sự* cắt nó thì chỉ tiết diện đã đo mới nói được.

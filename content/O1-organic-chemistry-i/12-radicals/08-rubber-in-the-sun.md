@@ -16,7 +16,7 @@ Four places for four bands each. The first two lie side by side, so they have th
 
 Before you start, write down an order. Which place changes the bands most, and which one least? And one more guess: will an aged band stretch further with the same load, or less far?
 
-::: lab lab:rad-rubber-in-the-sun (Four places for sixteen bands) {kind=home kit=kitchen,pharmacy adult=true materials="rubber-band 16 pieces, paper-bag 1 piece, safety-glasses 2 pieces"}
+::: lab lab:rad-rubber-in-the-sun (Four places for sixteen bands) {kind=home kit=kitchen,pharmacy adult=true materials="rubber-band 16 pieces, paper-bag 1 piece, plastic-jar 1 piece, safety-glasses 2 pieces"}
 
 The lab takes eight weeks, but you work on three days only, about 40 minutes each time. An adult is with you on these days. It works best in the sunny half of the year.
 

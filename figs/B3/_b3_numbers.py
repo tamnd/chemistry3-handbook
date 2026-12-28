@@ -39,7 +39,7 @@ ERRORS = {"fit in the pocket": 1e-5, "after the second look": 1e-7, "after the r
           "a child of two parents": 1.2e-8, "a message in E. coli": 4.6e-5}
 RIBOSOME = (1e-4, 1e-3)
 
-# Table F: letters or amino acids in a second, all OPEN
+# Table F: letters or amino acids in a second. Transcription: 40 to 80, Milo and Phillips 2015; the pore is OPEN
 SPEEDS = {"copying in E. coli": 1000, "copying in a human cell": 50, "transcription in E. coli": 50, "ribosome of E. coli": 20, "strand through a pore": 400}
 
 # Table H: the only two primers of the volume, and their place in the gene

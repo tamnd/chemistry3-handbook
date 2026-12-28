@@ -1,0 +1,14 @@
+key: filippini2022
+type: article
+authors: [Tommaso Filippini, Thorhallur I. Halldorsson, Carolina Capitão, Raquel Martins, Konstantinos Giannakou, Janneke Hogervorst, Marco Vinceti, Agneta Åkesson, Karin Leander, Andromachi Katsonouri, Osvaldo Santos, Ana Virgolino, Federica Laguzzi]
+title: "Dietary Acrylamide Exposure and Risk of Site-Specific Cancer: A Systematic Review and Dose-Response Meta-Analysis of Epidemiological Studies"
+journal: "Frontiers in Nutrition"
+volume: 9
+pages: "875607"
+year: 2022
+doi: 10.3389/fnut.2022.875607
+url: https://doi.org/10.3389/fnut.2022.875607
+open: true
+note: "Puts together 31 papers from 16 studies with 1,151,189 people. The amounts of acrylamide come from questionnaires about food. Read as the open full text of Europe PMC on 2026-12-28."
+uses:
+  E3/05: "What the studies with people found."

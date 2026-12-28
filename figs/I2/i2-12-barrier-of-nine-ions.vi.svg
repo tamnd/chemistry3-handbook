@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-12-barrier-of-nine-ions from figs/I2/i2-12-clock.py, function barriers; fig:exg-barriers -->
-<metadata id="m3-figure">{"name": "i2-12-barrier-of-nine-ions", "source": "figs/I2/i2-12-clock.py", "function": "barriers", "labels": ["fig:exg-barriers"], "sha256": "28edfce003479ee5a6ec94c87737f2df9dbf641c4b4f961ffe2b41fda28fd3a4", "kind": "graph", "sidecar": "707ebc0b342800bfa107e55e97d789d4001756d8ba2f6c6b12bbb4494db946e5", "alt": "Nine bars for the height of the barrier in kJ/mol. Copper(II) 17, manganese(II) 31, iron(II) 35, cobalt(II) 36, nickel(II) 47, vanadium(III) 58, iron(III) 60, vanadium(II) 62, chromium(III) 105."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-barrier-of-nine-ions", "source": "figs/I2/i2-12-clock.py", "function": "barriers", "labels": ["fig:exg-barriers"], "sha256": "28edfce003479ee5a6ec94c87737f2df9dbf641c4b4f961ffe2b41fda28fd3a4", "kind": "graph", "sidecar": "16fc0bcb65e5e8a8f61249563f9c91a6d663b83603181faaf07d5084bc58e998", "alt": "Nine bars for the height of the barrier in kJ/mol. Copper(II) 17, manganese(II) 31, iron(II) 35, cobalt(II) 36, nickel(II) 47, vanadium(III) 58, iron(III) 60, vanadium(II) 62, chromium(III) 105."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

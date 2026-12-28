@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-13-trans-reaches-other-places from figs/I2/i2-13-platinum.py, function reach; fig:wrk-reach -->
-<metadata id="m3-figure">{"name": "i2-13-trans-reaches-other-places", "source": "figs/I2/i2-13-platinum.py", "function": "reach", "labels": ["fig:wrk-reach"], "sha256": "66b0791d08266ca9978782c88fa190184cb32f73b60e7cb3482cb86ca36da793", "kind": "structure", "sidecar": "522b9e7ffdb56c45d7ed4bad2af0f280419140e0f8e7c8ba3b26e226a13ef9b2", "alt": "Two squares with platinum. In the cis form the two free places are on neighbouring corners, 289 pm apart, and two neighbouring guanines on one strand fit. In the trans form they are on opposite corners, 409 pm apart, and the two guanines do not fit."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-trans-reaches-other-places", "source": "figs/I2/i2-13-platinum.py", "function": "reach", "labels": ["fig:wrk-reach"], "sha256": "66b0791d08266ca9978782c88fa190184cb32f73b60e7cb3482cb86ca36da793", "kind": "structure", "sidecar": "baf5481baffc0a612bb241e0320838859f683380d3097576dbb906cfd8350996", "alt": "Two squares with platinum. In the cis form the two free places are on neighbouring corners, 289 pm apart, and two neighbouring guanines on one strand fit. In the trans form they are on opposite corners, 409 pm apart, and the two guanines do not fit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1079,7 +1079,7 @@ plastic-jar:
   note: "Of 0.5 L at most, and never a jar that held a cleaning product, a medicine or a garden product. It holds cold tap water, table salt and washed sand. It stays open. A jar that stands for more than one hour has a label \"lab, do not drink\" and stands where no child and no animal can reach it, because salt water looks like water. It is not used for food or drink again."
 plastic-dish:
   name: {en: "wide plastic dish", vi: "đĩa nhựa rộng"}
-  words: {en: ["plastic dish", "plastic dishes", "wide dish", "wide dishes"], vi: ["đĩa nhựa"]}
+  words: {en: ["plastic dish", "plastic dishes", "wide dish", "wide dishes"], vi: ["đĩa nhựa rộng"]}
   kit: kitchen
   limits:
     high: {amount: 1 piece}

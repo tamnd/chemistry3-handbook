@@ -1,0 +1,11 @@
+key: nistsolvents2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: phase change data of eleven solvents and of carbon dioxide"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/chemistry/
+accessed: 2026-12-28
+open: true
+note: "Read on the pages of ethanol, 2-propanol, 1-butanol, acetone, ethyl acetate, butyl acetate, toluene, heptane, hexane, limonene, dichloromethane and carbon dioxide. Heats of boiling at the boiling point, most of them from the collection of Majer and Svoboda of 1985. For limonene the page has 40.9 kJ/mol at 430 K and 37.9 kJ/mol at 470 K, and we read 39.4 kJ/mol between them. Heat capacity of liquid ethanol 112.4 J/(mol K). Critical point of carbon dioxide 304.18 K and 73.80 bar, triple point 216.58 K and 5.185 bar. The year is the year of reading."
+uses:
+  T3/04: "The heat of boiling of the liquids, the heat to warm ethanol, and the two marked points in the map of carbon dioxide."

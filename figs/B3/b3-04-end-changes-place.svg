@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-04-end-changes-place from figs/B3/b3-04-end-changes-place.py, function end_changes_place; fig:rpl-end-changes-place -->
-<metadata id="m3-figure">{"name": "b3-04-end-changes-place", "source": "figs/B3/b3-04-end-changes-place.py", "function": "end_changes_place", "labels": ["fig:rpl-end-changes-place"], "sha256": "bace1749be574ab43b17f1e11b6db43fd2c9408835450e6c65d6884f158d9579", "kind": "mechanism", "alt": "Two drawings of the same enzyme with two hollows. On the left the end of the pale new strand lies on the dark template and reaches into the hollow that adds. On the right the last letters have come off the template, and the end lies in the lower hollow, beside scissors."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-end-changes-place", "source": "figs/B3/b3-04-end-changes-place.py", "function": "end_changes_place", "labels": ["fig:rpl-end-changes-place"], "sha256": "4f6f6a8e159bd297b14b61f55f84228efef4cdc315991adf327ec4dd16b3c7ec", "kind": "mechanism", "alt": "Two drawings of the same enzyme with two hollows. On the left the end of the pale new strand lies on the dark template and reaches into the hollow that adds. On the right the last letters have come off the template, and the end lies in the lower hollow, beside scissors."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
