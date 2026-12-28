@@ -1,0 +1,14 @@
+key: swanson1960
+type: report
+authors: [Howard E. Swanson, Marlene I. Cook, Thelma Isaacs, Eloise H. Evans]
+title: "Standard X-ray Diffraction Powder Patterns, Volume 9"
+publisher: National Bureau of Standards, Washington, D.C.
+number: Circular 539, volume 9
+year: 1960
+doi: 10.6028/NBS.CIRC.539v9
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v9.pdf
+accessed: 2026-12-28
+open: true
+note: "Page 3 has alpha aluminium oxide: the cell, 4.758 and 12.991 angstroms at 26 degrees Celsius, the density 3.987 grams per cubic centimetre, and 45 lines with their strengths."
+uses:
+  M3/03: "The lines and the cell of alumina, in data/M3/alumina-pattern."

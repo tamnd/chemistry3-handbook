@@ -1,0 +1,38 @@
+# M3, chapter 3. Two ways to a picture with electrons: 11 rows of 11 points one after the other, or all of it at once. A drawing, not to scale.
+# The still picture is figs/M3/m3-03-electrons.py, m3-03-scan-or-shine-through. By hand: points = 11 x rows, of 121.
+inputs:
+  - key: step
+    label: {en: "Steps of time", vi: "Bước thời gian"}
+    min: 0
+    max: 11
+    step: 1
+    start: 6
+readout:
+  - key: left
+    label: {en: "Points of the scan that are known", vi: "Số điểm quét đã biết"}
+    digits: 0
+  - key: right
+    label: {en: "Points of the shadow that are known", vi: "Số điểm của bóng đã biết"}
+    digits: 0
+say:
+  nothing:
+    en: "No beam yet, and two empty fields."
+    vi: "Chưa có chùm tia, và hai ô trống."
+  first:
+    en: "After one step the scan has one row. The shadow is there as a whole, but it is weak: few electrons have come."
+    vi: "Sau một bước, phép quét có một hàng. Bóng đã hiện ra cả, nhưng còn yếu: mới có ít electron đến."
+  growing:
+    en: "The scan fills row by row. The shadow gets no larger, it gets clearer with each electron."
+    vi: "Phép quét đầy dần từng hàng. Bóng không lớn thêm, nó rõ hơn với mỗi electron."
+  done:
+    en: "Both are done. On the left grains and their borders on a surface. On the right rows of ions, seen from their ends."
+    vi: "Cả hai đã xong. Bên trái là các hạt và ranh giới của chúng trên một bề mặt. Bên phải là các hàng ion, nhìn từ đầu hàng."
+checks:
+  - in: {step: 0}
+    out: {left: 0, right: 0, say: nothing}
+  - in: {step: 1}
+    out: {left: 11, right: 121, say: first}
+  - in: {step: 6}
+    out: {left: 66, right: 121, say: growing}
+  - in: {step: 11}
+    out: {left: 121, right: 121, say: done}

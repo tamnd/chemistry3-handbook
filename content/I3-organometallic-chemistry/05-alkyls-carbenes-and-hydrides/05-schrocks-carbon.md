@@ -15,13 +15,13 @@ Here is the second exit, the one of @sec:mca-no-beta. Two large alkyls stand clo
 Count: $5 + 3 + 2 = 10$. It is far from 18, and it lasts. The large groups keep a second molecule away. The next one has 18 and does not last. Two rings, a methyl group and a $\ce{CH2}$ sit on one tantalum.
 
 ::: figure fig:mca-schrock {fig=i3-05-schrock-carbene width=1}
-One tantalum with two kinds of carbon. The lengths are from a crystal [@wikipediacarbenecomplex2026]. Two rings of five, one in front and one behind the paper, are written as Cp.
+One tantalum with two kinds of carbon. The lengths are from a crystal, as a lecture gives them [@zazybin2009]. Two rings of five, one in front and one behind the paper, are written as Cp.
 :::
 
 ::: example ex:mca-one-metal-two-carbons (One metal, two carbons)
-*The question.* The tantalum of @fig:mca-schrock has a bond of 237 pm to $\ce{CH3}$ and one of 204 pm to $\ce{CH2}$. What does the comparison tell, and what is the count?
+*The question.* The tantalum of @fig:mca-schrock has a bond of 224 pm to $\ce{CH3}$ and one of 203 pm to $\ce{CH2}$. What does the comparison tell, and what is the count?
 
-*The lengths.* $237 - 204 = 33$ pm. That is a large difference. Carbon to carbon it is only 20 pm between a single and a double bond. And because both bonds are in one molecule, everything else is equal: the metal, its charge, the rings, the crystal.
+*The lengths.* $224 - 203 = 21$ pm. From carbon to carbon it is 20 pm between a single and a double bond, so this is as much as one more bond is worth there. And because both bonds are in one molecule, everything else is equal: the metal, its charge, the rings, the crystal.
 
 *The count, neutral pieces.* $5 + 2 \times 5 + 1 + 2 = 18$.
 

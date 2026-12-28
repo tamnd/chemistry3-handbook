@@ -1,0 +1,11 @@
+key: geometricdocs2026
+type: web
+title: "geomeTRIC 1.1 documentation: how it works, coordinate systems, options"
+publisher: "geomeTRIC, by Lee-Ping Wang and others"
+year: 2026
+url: https://geometric.readthedocs.io/en/latest/how-it-works.html
+accessed: 2026-12-28
+open: true
+note: "The manual of a program that walks to a minimum and gets energy and slopes from another program. It says which bonds, angles and twists the program takes, how the guess of the curvature is made and mended, how the length of a step is limited, and which five marks end a walk."
+uses:
+  Q2/04: "The coordinates of the program, its first guess, the limit of a step and the marks at which it stops."
