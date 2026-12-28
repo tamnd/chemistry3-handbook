@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="162.07pt" viewBox="0 0 302.5 162.07">
 <!-- figure o1-05-problem-read-a-curve from figs/O1/o1-05-problem-read-a-curve.py, function read_a_curve; fig:trn-problem-curve -->
-<metadata id="m3-figure">{"name": "o1-05-problem-read-a-curve", "source": "figs/O1/o1-05-problem-read-a-curve.py", "function": "read_a_curve", "labels": ["fig:trn-problem-curve"], "sha256": "67a9f74e8ec7ae82d61c8ec704c25d03f3a8e19ef85c29ac9d24a430dad22809", "kind": "graph", "alt": "A curve of energy against turn angle. Hills: 20 kilojoules per mole at 0 degrees, 12 at 120 and 15 at 240. Valleys: 2 at 60 degrees, 0 at 180 and 5 at 300."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-problem-read-a-curve", "source": "figs/O1/o1-05-problem-read-a-curve.py", "function": "read_a_curve", "labels": ["fig:trn-problem-curve"], "sha256": "9a0ef541c644fbea14193f900ae00baa7c35990045c4a3998b28181d35190b97", "kind": "graph", "alt": "A curve of energy against turn angle. Hills: 20 kilojoules per mole at 0 degrees, 12 at 120 and 15 at 240. Valleys: 2 at 60 degrees, 0 at 180 and 5 at 300."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

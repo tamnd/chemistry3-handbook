@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="210.32pt" viewBox="0 0 386.72 210.32">
 <!-- figure i2-03-nitro-measured from figs/I2/i2-03-nitro-measured.py, function nitro_measured; fig:cis-nitro-measured -->
-<metadata id="m3-figure">{"name": "i2-03-nitro-measured", "source": "figs/I2/i2-03-nitro-measured.py", "function": "nitro_measured", "labels": ["fig:cis-nitro-measured"], "sha256": "620861a4a7986f4fbad22ce516d93381d15c72c774098e1be6e6becd12111af3", "kind": "molecule-3d", "sidecar": "aae5e531fa1a48ad7fad64c87be16f2d024d24e94a027efdf0e007d673d3b3f1", "alt": "On the left the ion as balls and sticks: cobalt in the middle, five nitrogen atoms of ammonia, and above it a nitrogen with two oxygen atoms. On the right a table: cobalt to the N of the nitrite 192.5, to the four N beside it 195.7 and 195.9, to the N across 198.9, N to O 123.1 picometres, and the angle Co to N to O 120.2 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-nitro-measured", "source": "figs/I2/i2-03-nitro-measured.py", "function": "nitro_measured", "labels": ["fig:cis-nitro-measured"], "sha256": "93d91151a45a2688c4659b1216ed961194370717037882d9412cea58929ccc18", "kind": "molecule-3d", "sidecar": "aae5e531fa1a48ad7fad64c87be16f2d024d24e94a027efdf0e007d673d3b3f1", "alt": "On the left the ion as balls and sticks: cobalt in the middle, five nitrogen atoms of ammonia, and above it a nitrogen with two oxygen atoms. On the right a table: cobalt to the N of the nitrite 192.5, to the four N beside it 195.7 and 195.9, to the N across 198.9, N to O 123.1 picometres, and the angle Co to N to O 120.2 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

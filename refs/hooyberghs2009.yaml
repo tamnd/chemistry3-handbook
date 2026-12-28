@@ -1,0 +1,14 @@
+key: hooyberghs2009
+type: article
+authors: ["Jef Hooyberghs", "Paul Van Hummelen", "Enrico Carlon"]
+title: "The effects of mismatches on hybridization in DNA microarrays: determination of nearest neighbor parameters"
+journal: "Nucleic Acids Research"
+volume: "37"
+issue: "7"
+year: 2009
+pages: "e53"
+doi: 10.1093/nar/gkp109
+open: true
+note: "Read on PubMed Central: Table 5 with the cost of single mismatches in solution at 65 degrees C, and the sentence with 2.5 kcal/mol as a typical value."
+uses:
+  B3/02: "A typical price of a wrong pair."

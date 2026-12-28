@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure a3-01-lab-stripes-card from figs/A3/a3-01-lab-stripes-card.py, function card; fig:ins-lab-card -->
-<metadata id="m3-figure">{"name": "a3-01-lab-stripes-card", "source": "figs/A3/a3-01-lab-stripes-card.py", "function": "card", "labels": ["fig:ins-lab-card"], "sha256": "fe0eb6e1a5b824e4b13db4f1f97208fd7310230da04af69d2441e7cf62e04c5b", "kind": "drawing", "alt": "A card with eight square fields in two rows. The upper row has the white shares 1, one quarter, five eighths and 0, and the lower row has three eighths, three quarters, one eighth and one half. Each field with stripes has eight black and eight white stripes, and a black and a white one together are 4 millimetres wide."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-lab-stripes-card", "source": "figs/A3/a3-01-lab-stripes-card.py", "function": "card", "labels": ["fig:ins-lab-card"], "sha256": "f4c0147b4f1091b892acb52d32592a74e620833d7f40b9aad79882dc4f04c08b", "kind": "drawing", "alt": "A card with eight square fields in two rows. The upper row has the white shares 1, one quarter, five eighths and 0, and the lower row has three eighths, three quarters, one eighth and one half. Each field with stripes has eight black and eight white stripes, and a black and a white one together are 4 millimetres wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

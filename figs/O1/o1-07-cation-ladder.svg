@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.09pt" height="240.54pt" viewBox="0 0 372.09 240.54">
 <!-- figure o1-07-cation-ladder from figs/O1/o1-07-cation-ladder.py, function ladder; fig:hil-cation-ladder -->
-<metadata id="m3-figure">{"name": "o1-07-cation-ladder", "source": "figs/O1/o1-07-cation-ladder.py", "function": "ladder", "labels": ["fig:hil-cation-ladder"], "sha256": "507f396d406bed2816bf6903caa00894c8e90efb262b1bbc274a237c39224dad", "kind": "energy-profile", "alt": "Six levels on an axis from 1000 to 1400 kilojoule per mole. Left: methyl 1388, primary 1206, secondary 1124, tertiary 1050. Right: allyl 1156 and benzyl 1075."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-cation-ladder", "source": "figs/O1/o1-07-cation-ladder.py", "function": "ladder", "labels": ["fig:hil-cation-ladder"], "sha256": "6b1005ce60bfec7f07134343194da3cb5fbd338b008a82b36dd54d7dfae3944d", "kind": "energy-profile", "alt": "Six levels on an axis from 1000 to 1400 kilojoule per mole. Left: methyl 1388, primary 1206, secondary 1124, tertiary 1050. Right: allyl 1156 and benzyl 1075."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

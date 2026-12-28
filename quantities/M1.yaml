@@ -52,7 +52,7 @@
   dim: 1
   unit: 1
   home: M1/03-counting-chains
-- symbol: Đ
+- symbol: \text{Đ}
   name: dispersity
   dim: 1
   unit: 1

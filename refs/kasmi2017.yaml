@@ -14,3 +14,4 @@ open: true
 note: "CC BY 4.0. Table 1 has the number average of a furan polyester after 0 to 5 hours in the hot solid, computed from a viscosity. The numbers are in data/M1/polyester-in-the-solid."
 uses:
   M1/04: "Table 1: measured chain lengths against time, and the reason why the line bends."
+  M1/99: "The list of the data at the end of the volume."

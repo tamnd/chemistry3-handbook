@@ -26,7 +26,7 @@ MASS = {"the whole chain": 11981.0, "proinsulin": 9388.5, "chain B": 3429.9, "ch
 
 # Table B
 RISE, TURN, WIDTH, PAIR_MASS = 0.332, 10.5, 2.0, 617.0           # nm, pairs in a turn, nm, g/mol
-STIFF = 50.0                                                      # nm, OPEN
+STIFF = 50.0                                                      # nm; Geggier 2011 has 47.7 to 48.5 at 25 degrees C
 LETTERS = {"E. coli": 4.64e6, "human, one set": 3.055e9, "human, two sets": 6.2e9, "phage lambda": 48502, "phage phiX174": 5386}
 
 # Table C: enthalpy in kcal/mol and entropy in cal/(mol K) of the ten steps, SantaLucia 1998, as in B1 Chapter 12; 1 mol/L of salt

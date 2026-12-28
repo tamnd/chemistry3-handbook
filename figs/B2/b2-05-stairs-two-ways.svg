@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure b2-05-stairs-two-ways from figs/B2/b2-05-energy.py, function two_ways; fig:gly-climb, fig:gly-stairs -->
-<metadata id="m3-figure">{"name": "b2-05-stairs-two-ways", "source": "figs/B2/b2-05-energy.py", "function": "two_ways", "labels": ["fig:gly-climb", "fig:gly-stairs"], "sha256": "fadc61e57063d644e81c4228f7c36fd05ac9f63695cc51f3d3fb11d93ede8922", "kind": "energy-profile", "alt": "Two stairways of ten steps from the same start, Gibbs energy in kilojoules for one mole of glucose. The grey one, standard values, falls to minus 29, climbs in steps 4 to 6 to plus 15, and ends at minus 74. The green one, in the red cell, falls at steps 1, 3 and 10, is flat in between, and ends at minus 98."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-stairs-two-ways", "source": "figs/B2/b2-05-energy.py", "function": "two_ways", "labels": ["fig:gly-climb", "fig:gly-stairs"], "sha256": "6a9edf627b37397de287a043e416851602452720df2b03c0b36a41f5975a62c3", "kind": "energy-profile", "alt": "Two stairways of ten steps from the same start, Gibbs energy in kilojoules for one mole of glucose. The grey one, standard values, falls to minus 29, climbs in steps 4 to 6 to plus 15, and ends at minus 74. The green one, in the red cell, falls at steps 1, 3 and 10, is flat in between, and ends at minus 98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

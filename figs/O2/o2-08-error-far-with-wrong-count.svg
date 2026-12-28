@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o2-08-error-far-with-wrong-count from figs/O2/o2-08-error-far-with-wrong-count.py, function wrong; fig:mic-wrong-count -->
-<metadata id="m3-figure">{"name": "o2-08-error-far-with-wrong-count", "source": "figs/O2/o2-08-error-far-with-wrong-count.py", "function": "wrong", "labels": ["fig:mic-wrong-count"], "sha256": "7af7579b29ad5710ab59cf597cd00b29bce14920a9af36eacf24bc9565a1b042", "kind": "mechanism", "alt": "Two fields. Left, struck out with a red cross: RS is bound to the alpha carbon, and a pair with a minus stands on the beta carbon, two bonds away from the C=O. Right, with a green hook: RS is bound to the beta carbon, a C=C stands between the alpha carbon and the C-O carbon, and the minus is on oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-error-far-with-wrong-count", "source": "figs/O2/o2-08-error-far-with-wrong-count.py", "function": "wrong", "labels": ["fig:mic-wrong-count"], "sha256": "290a4be31ea667a4a98bf2170c8f49bd1b86b342328a71e4cfa0eff1d90c74f8", "kind": "mechanism", "alt": "Two fields. Left, struck out with a red cross: RS is bound to the alpha carbon, and a pair with a minus stands on the beta carbon, two bonds away from the C=O. Right, with a green hook: RS is bound to the beta carbon, a C=C stands between the alpha carbon and the C-O carbon, and the minus is on oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

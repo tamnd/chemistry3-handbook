@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure o3-04-check-the-cycle from figs/O3/o3-04-check-the-cycle.py, function cycle; fig:sup-check-cycle -->
-<metadata id="m3-figure">{"name": "o3-04-check-the-cycle", "source": "figs/O3/o3-04-check-the-cycle.py", "function": "cycle", "labels": ["fig:sup-check-cycle"], "sha256": "5d95580228a7698aeb2269d1e2a67254a75d9daa3e2124ca939f94dec2b1447f", "kind": "graph", "alt": "A square for the exchange of a proton between two acids, 1 and 2. In the gas it costs +30 kJ/mol. In the liquid it costs -12 kJ/mol. The help of the solvent, on the way down, has a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-check-the-cycle", "source": "figs/O3/o3-04-check-the-cycle.py", "function": "cycle", "labels": ["fig:sup-check-cycle"], "sha256": "97bd14e11171e3f3ba1285eb0003fb5bddccefd362c707368a17cf07a2ca6203", "kind": "graph", "alt": "A square for the exchange of a proton between two acids, 1 and 2. In the gas it costs +30 kJ/mol. In the liquid it costs -12 kJ/mol. The help of the solvent, on the way down, has a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
