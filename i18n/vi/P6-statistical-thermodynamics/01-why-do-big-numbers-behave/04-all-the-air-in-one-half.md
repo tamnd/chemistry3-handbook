@@ -57,7 +57,7 @@ Một mol khí lí tưởng có chỗ rộng gấp đôi. Trái: entropy tính t
 
 Một ống dài kín hai đầu. Một tấm vách trượt không ma sát chia ống làm hai phần. Bên trái có 30 nguyên tử, bên phải có 10, tất cả ở cùng một nhiệt độ. Vách sẽ đứng ở đâu?
 
-Theo P3, bạn chờ đợi rằng nó đứng ở chỗ hai áp suất bằng nhau. Nhưng ở đây ta không muốn dùng áp suất. Ta chỉ muốn đếm. Cho ống dài $L$ và vách đứng ở $x$. Các nguyên tử bên trái có khoảng rộng tỉ lệ với $x$, các nguyên tử bên phải có khoảng rộng tỉ lệ với $L-x$. Vậy
+Theo P3, bạn dự đoán rằng nó đứng ở chỗ hai áp suất bằng nhau. Nhưng ở đây ta không muốn dùng áp suất. Ta chỉ muốn đếm. Cho ống dài $L$ và vách đứng ở $x$. Các nguyên tử bên trái có khoảng rộng tỉ lệ với $x$, các nguyên tử bên phải có khoảng rộng tỉ lệ với $L-x$. Vậy
 $$ W(x) \propto x^{30}\,(L-x)^{10}. $$ {#eq:thr-wall}
 
 Nếu vách ở tận bên trái thì 30 nguyên tử hầu như không có chỗ, và thừa số thứ nhất bé tí. Nếu nó ở tận bên phải thì thừa số thứ hai bé tí. Tích lớn nhất nằm giữa hai chỗ ấy.

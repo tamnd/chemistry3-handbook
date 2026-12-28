@@ -37,7 +37,7 @@ $$ E(m) - E(\qty{0.001}{}) = -\frac{2RT}{F}\left[\ln\frac{m}{\qty{0.001}{}} + \l
 2. Lấy $a = \qty{0.50}{nm}$. Tính $\ln\gamma_\pm$ cho 0,001; 0,002; 0,005; 0,01; 0,02; 0,05; 0,07 và 0,1 mol/kg.
 3. Dự đoán bảy điện áp của mỗi nhiệt độ. Viết chúng ra với hai chữ số thập phân của milivôn.
 4. Tính cả $E^\circ$ cho các nhiệt độ của bạn.
-5. Trước khi xem kết quả, hãy nói bạn chờ đợi chỗ sai lớn nhất ở góc nào của trang, và nó mang dấu gì.
+5. Trước khi xem kết quả, hãy nói bạn dự đoán chỗ sai lớn nhất ở góc nào của trang, và nó mang dấu gì.
 6. Bây giờ sang mục sau và làm phép trừ. Đếm những chỗ sai dưới 1 mV. Tính độ lớn trung bình của các chỗ sai.
 7. Làm lại bước 3 với $a = 0$, và với một cỡ ion do bạn chọn. Với acid này, bạn sẽ lấy cỡ nào?
 :::
@@ -121,23 +121,23 @@ Hai muối kim loại ở thể rắn mang những kí hiệu này. Chúng làm 
 
 Cái pin gồm đồng trong ion của nó và kẽm trong ion của nó, có một cây cầu nối. Từ cốc này sang cốc khác, chỉ tỉ số $Q_\mathrm{r} = a(\ce{Zn^2+})/a(\ce{Cu^2+})$ thay đổi.
 
-1. Trước lần đọc đầu tiên, hãy viết ra điều bạn chờ đợi cho mỗi tỉ số. Lấy $E^\circ = \qty{1.1015}{V}$ và hai electron.
+1. Trước lần đọc đầu tiên, hãy viết ra điều bạn dự đoán cho mỗi tỉ số. Lấy $E^\circ = \qty{1.1015}{V}$ và hai electron.
 2. Chép lại bảng và điền số mà đồng hồ chỉ.
 3. Vẽ cả hai hàng theo $\lg Q_\mathrm{r}$. Đọc độ dốc của mỗi hàng.
 4. Đánh dấu mỗi số là "đã thấy" hay "tính ra".
 
 | $\lg Q_\mathrm{r}$ | −3 | −2 | −1 | 0 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| chờ đợi, V | | | | | | | |
+| dự đoán, V | | | | | | | |
 | đã thấy, V | | | | | | | |
 
 :::
 
 ::: figure fig:nst-seven-ratios {fig=p7-05-seven-ratios width=1}
-Điều định luật chờ đợi ở đồng và kẽm tại 25 °C. Độ dốc là $-29{,}6$ mV cho mỗi hệ số mười, bằng một nửa so với khi có một electron. Các điểm được tính từ năng lượng Gibbs [@wagman1968]. Chúng không phải là số đo.
+Điều định luật dự đoán cho đồng và kẽm tại 25 °C. Độ dốc là $-29{,}6$ mV cho mỗi hệ số mười, bằng một nửa so với khi có một electron. Các điểm được tính từ năng lượng Gibbs [@wagman1968]. Chúng không phải là số đo.
 :::
 
-Định luật chờ đợi 1,190; 1,161; 1,131; 1,102; 1,072; 1,042 và 1,013 V. Một dãy cốc thật cho một đường thoải hơn hoặc bị dời đi. Có ba lí do chắc chắn. Các ion có hai điện tích, nên đám mây của chúng dày đặc. Các lượng ghi trên nhãn là nồng độ, còn định luật đòi hoạt độ. Và cây cầu cộng thêm vài milivôn của riêng nó (@sec:sit-two-waters). Đừng sửa các số đọc được. Hãy hỏi lí do nào có đúng dấu và đúng độ lớn.
+Định luật dự đoán 1,190; 1,161; 1,131; 1,102; 1,072; 1,042 và 1,013 V. Một dãy cốc thật cho một đường thoải hơn hoặc bị dời đi. Có ba lí do chắc chắn. Các ion có hai điện tích, nên đám mây của chúng dày đặc. Các lượng ghi trên nhãn là nồng độ, còn định luật đòi hoạt độ. Và cây cầu cộng thêm vài milivôn của riêng nó (@sec:sit-two-waters). Đừng sửa các số đọc được. Hãy hỏi lí do nào có đúng dấu và đúng độ lớn.
 
 ## Thay đổi một điều {#sec:nst-change-one-thing}
 

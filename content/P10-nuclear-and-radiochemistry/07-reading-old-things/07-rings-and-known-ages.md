@@ -43,7 +43,7 @@ Did you trust your eye? A computer slid each pair of strips over each other in a
 
 ## Libby and the things of known age {#sec:old-lab-knowns}
 
-How did anybody dare to believe the first radiocarbon ages? Libby's group measured things whose age was known: wood with counted rings, a beam from a palace, planks from the tombs of kings. In his lecture of 1960 he showed them in one figure, against the curve that decay demands [@nobellibby1960].
+How did anybody dare to believe the first radiocarbon ages? Libby's group measured things whose age was known: wood with counted rings, wood from the floor of a palace, wood from Egyptian tombs. In his lecture of 1960 he showed them in one figure, against the curve that decay demands [@nobellibby1960].
 
 ::: figure fig:old-known-ages-of-1949 {fig=p10-07-known-ages-of-1949 width=1}
 Fourteen measurements of things with a known age, read by us from the printed figure of the lecture, and the curve for a half-life of 5,568 years. The bars are the arrows of the figure.
@@ -51,7 +51,7 @@ Fourteen measurements of things with a known age, read by us from the printed fi
 
 ::: lab lab:old-libby-and-the-knowns (Which point tests what?) {kind=data data=P10/curve-of-knowns}
 
-We read the points from a printed graph with a ruler. An AI program did it, twice, and both readings agree to 0.002. The known ages count from about 1950. The lecture says that its errors are errors of counting only.
+We read the points from a printed graph with a ruler. An AI program did it, twice, and both readings agree to 0.002. We count the known ages from about 1950; the lecture does not say it. Its errors are those of the counting only. The known ages have a doubt too: the lecture gives 200 years for the oldest tombs, and that moves the share by 0.014.
 
 | Sample | Laboratory | Known age, years | Share |
 | :--- | :--- | ---: | ---: |
@@ -75,7 +75,7 @@ We read the points from a printed graph with a ruler. An AI program did it, twic
 
 **What you should find.** For 5,568 years you get 0.898, 0.693 and, for Hemaka, 0.538. With 5,700 years it is 0.901, 0.699 and 0.546. *The young ring cannot feel the change at all.* Its share moves by 0.003, and its arrow is 0.016. Even in a tomb the change is only 0.008, less than one arrow.
 
-Step 3 gives 5,120 for ring A, 6,070 for the redwood, and for the four tomb values 5,440 to 6,430. All fourteen points together ask for about 6,000 years. Now comes the step for which the laboratory value is needed. *The half-life is known from elsewhere, and it is not 6,000.* So something else must be different: the start. The air of the third millennium BC held more carbon-14 than Libby's rule assumes. The points were asking not for another clock but for a curve. With the IntCal20 of today, the values from Pennsylvania agree within two arrows.
+Step 3 gives 5,120 for ring A, 6,070 for the redwood, and for the four tomb values 5,440 to 6,430. All fourteen points together ask for about 6,000 years. Now comes the step for which the laboratory value is needed. *The half-life is known from elsewhere, and it is not 6,000.* So something else must be different: the start. The air of the third millennium BC held more carbon-14 than Libby's rule assumes. The points were asking not for another clock but for a curve. With the IntCal20 of today, the values from Pennsylvania agree within two arrows. Two of the early ones from Chicago still miss by more than three. Their arrows hold the counting only.
 
 Libby saw that his points lay a little high. He said that "a slightly longer half-life might be permissible", and he added that there were other possible explanations. He was right to leave it open. His figure could not tell the two apart. Trees could.
 

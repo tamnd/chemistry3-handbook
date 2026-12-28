@@ -43,7 +43,7 @@ $$ k = \frac{k_\mathrm{B}T}{h}\,\mathrm{e}^{-E/RT} = \qty{6.21}{} \times 10^{12}
 
 Trung bình một lần vượt qua mất $1/k = 25$ ps. Ở 100 K, $RT$ là 0,831 kJ/mol. Thừa số tụt xuống $3{,}0 \times 10^{-7}$ và tốc độ xuống $6{,}2 \times 10^{5}$ trong một giây.
 
-*Kiểm tra.* Dòng thứ ba của phần dự đoán đã đúng: bốn mươi nghìn triệu. Kết quả này còn thô, vì hai lí do. Phân tử có hai lối ra khỏi mỗi thung lũng, mỗi bên một lối, mà ta chỉ đếm một. Và công thức của ta không nói gì về độ rộng của thung lũng. Lệch hai lần thì chẳng ai ngạc nhiên, lệch một trăm lần thì có.
+*Kiểm tra.* Dòng thứ ba của phần dự đoán đã đúng: bốn mươi tỉ. Kết quả này còn thô, vì hai lí do. Phân tử có hai lối ra khỏi mỗi thung lũng, mỗi bên một lối, mà ta chỉ đếm một. Và công thức của ta không nói gì về độ rộng của thung lũng. Lệch hai lần thì chẳng ai ngạc nhiên, lệch một trăm lần thì có.
 :::
 
 Hãy nhìn lại phía lạnh. Nếu một phân tử chỉ có phần năng lượng ứng với −173 °C, nó vẫn vượt qua sáu trăm nghìn lần trong một giây. Nói "đông cứng" là sai. Muốn mỗi giây chỉ còn một lần vượt qua, bạn phải xuống đến khoảng 55 K.
@@ -52,7 +52,7 @@ Hãy nhìn lại phía lạnh. Nếu một phân tử chỉ có phần năng lư
 Số lần vượt qua trong một giây theo nhiệt độ, với ngọn đồi cao 12,5 kJ/mol. Mỗi nấc đi lên là gấp một trăm lần. Đường cong được tính bằng công thức ở @ex:eth-share-and-speed.
 :::
 
-Vì thế không ai có thể cho ethane vào hai cái bình, một bình đựng các phân tử xen kẽ và một bình đựng phần còn lại. Trong lúc bạn đọc xong câu này, mỗi phân tử đã đổi chỗ khoảng vài trăm nghìn triệu lần.
+Vì thế không ai có thể cho ethane vào hai cái bình, một bình đựng các phân tử xen kẽ và một bình đựng phần còn lại. Trong lúc bạn đọc xong câu này, mỗi phân tử đã đổi chỗ khoảng một trăm tỉ lần.
 
 ## Làm sao đo một ngọn đồi không có ai đứng trên đó? {#sec:eth-found}
 
@@ -84,7 +84,7 @@ Nhiệt và ánh sáng không có gì chung để có thể gây ra cùng một 
 Những ngọn đồi của ethane và propane mà các nhà hoá học đã báo cáo từ năm 1932 đến 1970, tất cả lấy từ một báo cáo [@chao1973]. Hai điểm rỗng là tính ra từ các electron, không phải đo được. Mũi tên nghĩa là "ít nhất bằng chừng này". Các đường kẻ là những giá trị mà báo cáo đã chọn.
 :::
 
-Hãy bỏ ra một giá trị chỉ ghi "lớn hơn" và một giá trị tính ra. Với propane còn lại mười một giá trị, từ 12,3 đến 15,4 kJ/mol. Báo cáo chọn 13,8. Con số 14,3 của ta nằm giữa đám đông, cao quá nửa đơn vị. Bảng giá đã qua một phép thử mà nó có thể thua.
+Hãy bỏ ra một giá trị chỉ ghi "lớn hơn" và một giá trị tính ra. Với propane còn lại mười một giá trị, từ 12,3 đến 15,4 kJ/mol. Báo cáo chọn 13,8. Con số 14,3 của ta nằm giữa đám đông, chỉ cao hơn nửa đơn vị. Bảng giá đã qua một phép thử mà nó có thể thua.
 
 Nhưng hãy xem các điểm trong @fig:eth-years cách xa nhau đến đâu! Hai giá trị của cùng một năm, 1970, chênh nhau 3 kJ/mol. Vậy câu nói trung thực là: bảng giá phù hợp với propane *trong khoảng tản mát của các phép đo*. Một bảng tốt hơn cũng sẽ không ai nhận ra ở đây.
 

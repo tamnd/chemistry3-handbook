@@ -6,13 +6,13 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Câu trả lời thứ nhất đi tìm điều làm cho đỉnh đồi *xấu*. Hãy lật ngược câu hỏi. Có thể nào có một điều làm cho khoảng trống *tốt* không?
+Câu trả lời thứ nhất đi tìm điều làm cho đỉnh đồi *xấu*. Hãy lật ngược câu hỏi. Có thể nào có một điều làm cho dạng xen kẽ *tốt* không?
 
-Nghe như chơi chữ. Nếu A nằm trên B thì B nằm dưới A, khác gì nhau? Nhưng hãy tìm *nguyên nhân*, và khi ấy thì khác. Trong câu trả lời thứ nhất, có gì đó xô đẩy khi các liên kết gặp nhau. Trong câu trả lời thứ hai, có gì đó níu giữ khi chúng không gặp nhau.
+Nghe như chơi chữ. Nếu A cao hơn B thì B thấp hơn A, khác gì nhau? Nhưng hãy tìm *nguyên nhân*, và khi ấy thì khác. Trong câu trả lời thứ nhất, có gì đó xô đẩy khi các liên kết gặp nhau. Trong câu trả lời thứ hai, có gì đó níu giữ khi chúng không gặp nhau.
 
 ## Một chỗ đầy và một chỗ trống {#sec:eth-empty}
 
-Liên kết nào cũng có một cái bóng. Khi hai orbital cộng lại thành σ liên kết, một orbital thứ hai ra đời cùng lúc, là σ* phản liên kết. Trong ethane chẳng có ai sống ở đó. Cả bảy orbital σ* đều trống, nằm cao trên các orbital đầy. Bạn có thể coi chúng chỉ là toán học.
+Liên kết nào cũng có một cái bóng. Khi hai orbital cộng lại thành σ liên kết, một orbital thứ hai ra đời cùng lúc, là σ* phản liên kết. Trong ethane chẳng có ai sống ở đó. Cả bảy orbital σ* đều trống, và nằm cao hơn hẳn các orbital đầy. Bạn có thể coi chúng chỉ là toán học.
 
 Nhưng một orbital trống là một chỗ ở, và electron đi đến nơi chúng tìm được năng lượng thấp hơn. Nếu một orbital đầy và một orbital trống xen phủ nhau, orbital đầy có thể lan một chút sang orbital trống. Bạn đã gặp điều này ở carbocation, và nó có tên là siêu liên hợp (@def:hil-hyperconjugation). Ở đó chỗ trống là một orbital p, rộng mở và nằm thấp. Ở đây chỉ là σ* của một liên kết bên cạnh. Phần cho mượn nhỏ hơn. Nhưng nó có đó.
 
@@ -46,7 +46,7 @@ Khác nhau bao nhiêu? Ta có thể tính bằng những orbital mô hình đơn
 Độ xen phủ của một liên kết C−H đầy với một orbital σ* trống ở đầu kia, theo góc giữa hai liên kết. Một chương trình của cuốn sách này đã tính nó từ các orbital mô hình và hình dạng đo được. Trên màn hình, bạn xoay đầu phía sau.
 :::
 
-Ở 180° độ xen phủ là −0,081, còn ở 0° là +0,026. Dấu không có ý nghĩa gì, vì bạn có thể vẽ mỗi orbital với các dấu đổi cho nhau. Độ lớn mới đáng kể, và ở vị trí anti thì nó lớn gấp ba. Ở giữa, vào khoảng 67°, độ xen phủ đi qua giá trị 0. Ở đó một phần dương triệt tiêu đúng một phần âm, dù hai orbital ở rất gần nhau.
+Ở 180° độ xen phủ là −0,081, còn ở 0° là +0,026. Dấu không có ý nghĩa gì, vì bạn có thể vẽ mỗi orbital với các dấu đổi cho nhau. Độ lớn mới là điều quan trọng, và ở vị trí anti thì nó lớn gấp ba. Ở giữa, vào khoảng 67°, độ xen phủ đi qua giá trị 0. Ở đó một phần dương triệt tiêu đúng một phần âm, dù hai orbital ở rất gần nhau.
 
 ::: definition def:eth-stereoelectronic-effect (Hiệu ứng lập thể electron) {lean="none: tên gọi của một nhóm hiệu ứng"}
 Nếu năng lượng hay tốc độ của một phân tử tuỳ thuộc vào việc một orbital đầy và một orbital trống *nằm* khớp với nhau trong không gian đến đâu, ta gọi đó là một **hiệu ứng lập thể electron**.
@@ -64,13 +64,13 @@ Sáu cặp của dạng xen kẽ, nhìn từ một đầu. Trong mỗi hình nh�
 
 Frank Weinhold là một trong những người bênh vực bức tranh này. Ông đã gắn con số cho nó bằng một chương trình lấy một phân tử đã tính xong rồi cắt nó thành các liên kết và các phần cho mượn. Theo cách cắt của ông, một phần cho mượn ở vị trí anti đáng giá 10,7 kJ/mol, còn một phần giữa hai liên kết che nhau là 4,1 [@weinhold2023].
 
-Sáu phần cho mượn, mỗi phần 10,7, là 64 kJ/mol. Trên đỉnh, sáu phần 4,1 là 25. Dạng xen kẽ được lợi hơn 39 kJ/mol!
+Sáu phần cho mượn, mỗi phần 10,7, là 64 kJ/mol. Trên đỉnh, sáu phần 4,1 là 25. Phần lợi của dạng xen kẽ lớn hơn, và lớn hơn những 39 kJ/mol!
 
 Khoan đã. Cả ngọn đồi chỉ có 12,5 kJ/mol. Phần cho mượn giải thích *nhiều gấp ba lần mức cần*. Bức tranh sai chăng? Không, nhưng nó chưa phải là cả hoá đơn. Phải có một thứ khác tốn khoảng 27 kJ/mol ở dạng xen kẽ, hoặc bị thiếu trong tổng của ta. Một thứ như thế bạn tự tìm được. Mỗi liên kết không phải có một bạn ở đầu kia mà có ba. Trên đỉnh, hai bạn còn lại đứng ở 120°, và @fig:eth-by-angle cho thấy ở đó chúng vẫn cho mượn, mà không tồi. Ta mới chỉ đếm cặp tốt nhất.
 
 Vậy ta đã nhận được từ bức tranh này một con số, và kèm theo là một lời cảnh báo. Hễ bạn nêu tên một phần của năng lượng, bạn phải hỏi đến tất cả các phần còn lại.
 
-Weinhold còn làm một phép thử khác, và đó là một phép thử mạnh. Ông bảo chương trình tính ethane *không có phần cho mượn nào*, ở trên đỉnh và ở khoảng trống. Khi ấy ngọn đồi chỉ còn lại 0,4 kJ/mol, hoặc ít hơn [@weinhold2023]. Bỏ các phần cho mượn đi thì lí do để đứng ở khoảng trống cũng mất.
+Weinhold còn làm một phép thử khác, và đó là một phép thử mạnh. Ông bảo chương trình tính ethane *không có phần cho mượn nào*, ở trên đỉnh và ở dạng xen kẽ. Khi ấy ngọn đồi chỉ còn lại 0,4 kJ/mol, hoặc ít hơn [@weinhold2023]. Bỏ các phần cho mượn đi thì lí do để đứng ở dạng xen kẽ cũng mất.
 
 ::: remark rem:eth-fair-loan (Nói sao cho người theo nó gật đầu)
 Dạng nghiêm túc của câu trả lời thứ hai là thế này. *Mỗi liên kết đầy có thể lan sang orbital trống của một liên kết ở đầu kia. Nó lan tốt nhất khi hai liên kết đứng anti. Chỉ dạng xen kẽ mới có các cặp anti, và có sáu cặp. Vì vậy phân tử nghỉ ở đó.* Ai đáp lại "nhưng có ai sống trong σ* đâu" thì chưa đụng đến câu này. Trong phân tử thật, sự cho mượn đặt một chút xíu electron vào đó.

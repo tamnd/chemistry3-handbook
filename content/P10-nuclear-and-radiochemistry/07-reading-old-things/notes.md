@@ -8,7 +8,7 @@ title: Notes
 
 *Real.* The curve is the file of IntCal20 with 9,501 rows [@reimer2020]. All dates in this chapter come from this file and a program of our own. It gives each year from the file the weight of @eq:old-chance-for-a-year. To test it we took three samples of two published studies and got their ranges back within five years [@bruins2025; @rosemeadows2024]. Laboratories use other programs, and these can differ by a year or two at the edges.
 
-*Read from a picture.* The fourteen points of @fig:old-known-ages-of-1949 stand in the lecture of 1960 only as a graph [@nobellibby1960]. We measured them on the page. The lecture does not say what its arrows mean, and we took them as one standard uncertainty.
+*Read from a picture.* The fourteen points of @fig:old-known-ages-of-1949 stand in the lecture of 1960 only as a graph [@nobellibby1960]. We measured them on the page. The lecture gives its errors as standard deviations of the counting only, and we took the arrows so.
 
 *Computed.* All other curves are the formulas of the text. The half-lives are those of the table of the atomic energy agency [@iaealivechart2026].
 

@@ -25,7 +25,7 @@ Cách gỡ: hãy nói "liên kết" ở chỗ bạn định nói "nguyên tử h
 ::: misconception mis:eth-other-molecule (Gauche và anti là hai chất khác nhau)
 "Butane có ba dạng. Vậy một bình butane là hỗn hợp của ba chất, và người ta có thể tách chúng ra."
 
-Một phân tử butane đổi dạng nhiều nghìn triệu lần trong một giây. Trong lúc bạn đi tìm cái bình thứ hai, mỗi phân tử đã ghé cả ba thung lũng (@sec:eth-butane). Các dạng là những nơi phân tử dừng lại trong chốc lát. Một nghiên cứu về ý nghĩ này được kể ở @mis:trn-two-bottles.
+Một phân tử butane đổi dạng nhiều tỉ lần trong một giây. Trong lúc bạn đi tìm cái bình thứ hai, mỗi phân tử đã ghé cả ba thung lũng (@sec:eth-butane). Các dạng là những nơi phân tử dừng lại trong chốc lát. Một nghiên cứu về ý nghĩ này được kể ở @mis:trn-two-bottles.
 
 Cách gỡ: hãy ghi một thời gian bên cạnh mỗi ngọn đồi. Với 12,5 kJ/mol là 25 ps, còn với một ngọn đồi 100 kJ/mol là khoảng nửa ngày ở 298 K. Chỉ ngọn đồi cao mới tạo ra được hai bình.
 :::

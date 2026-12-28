@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:sup-dmso
 1. A và C được phép: A lấy cả hai con số từ DMSO, C lấy cả hai từ nước. B trộn hai thang. Trong DMSO, phenol có 18,0, nên số mũ là $29{,}0 - 18{,}0 = 11{,}0$ chứ không phải 19. D cũng trộn, và ở đó đến cả chiều cũng sai. Trong DMSO, acetate có 12,6 so với 10,3, nên số mũ là +2,3, và acetate lấy proton của benzenethiol.
 2. Của 2-propanol. Anion của nó có cả dấu trừ trên một nguyên tử oxygen, như methoxide, và mất khoảng 13 đơn vị. Trong 4-cyanophenol, cái vòng và nhóm cyano chia nhau dấu trừ, nên độ dời của nó phải gần với 4-nitrophenol và thấp hơn hẳn con số 8 của phenol.
-3. Khoảng 11. Đó là một cation để lại một phân tử trung hoà, như ion ammonium với +1,3 và ion anilinium với −0,8. Vậy con số của nó phải ở lại trong khoảng một hoặc hai đơn vị.
+3. Khoảng 11. Đó là một cation để lại một phân tử trung hoà, như ion ammonium với +1,3 và ion anilinium với −0,8. Vậy con số của nó chỉ nên lệch đi nhiều nhất một hoặc hai đơn vị.
 4. Phenol, với 10,0 so với 15. Nước giữ nguyên tử oxygen của phenoxide bằng các liên kết hydrogen, còn ở anion kia nó chỉ tìm thấy các nguyên tử carbon. Không có sự giúp đỡ ấy thì hai acid ngang nhau.
 :::
 
@@ -26,7 +26,7 @@ reviewed_by: ""
 1. Hãy tìm nước. Ở thang 1, nước đứng trên cùng, cao hơn methanol: đó là pha khí. Ở thang 2, nó đứng thấp hơn methanol: đó là nước. Ở thang 3, nó đứng giữa methanol và *tert*-butanol: đó là DMSO. Ở thang 1, hai alcohol cũng đã đổi chỗ.
 2. Trong pha khí, con số lớn là cái giá lớn, nên là một acid yếu. Methane yếu hơn mọi acid trong bảng.
 3. Giữa ethanol và *tert*-butanol, tức là giữa 1587 và 1568 kJ/mol. Nó có nhiều nhóm mềm hơn ethanol, nhưng ở gần dấu trừ thì không nhiều bằng *tert*-butanol.
-4. Theo hai bài báo đầu, hiệu là $11 \pm 13$, và không ai xếp thứ tự được cho hai acid. Bài thứ ba có $11 \pm 1$, nên giờ thứ tự đã chắc. Hai giá trị tuyệt đối thì vẫn không chắc như trước.
+4. Theo hai bài báo đầu, hiệu là $11 \pm 13$, và không ai xếp thứ tự được cho hai acid. Bài thứ ba có $11 \pm 1$, nên giờ thứ tự đã chắc. Độ không chắc của hai giá trị tuyệt đối thì vẫn y như trước.
 :::
 
 ::: answer chk:sup-cycle
@@ -68,7 +68,7 @@ reviewed_by: ""
 
 *(b)* Acetate: $10^{2{,}3}$, tức là 200. Phenoxide: $10^{7{,}7}$. Methoxide: $10^{18{,}7}$. Hydroxide: $10^{21{,}1}$. Cả bốn đều đủ mạnh.
 
-*(c)* Từ bảng cho nước, bạn ấy được $10^{4{,}76-6{,}6} = 10^{-1{,}8}$, một trong 70. Trong một cái bình chứa nước thì bạn ấy đúng. Trong DMSO khô, chính base ấy thắng với thừa số 200.
+*(c)* Từ bảng cho nước, bạn ấy được $10^{4{,}76-6{,}6} = 10^{-1{,}8}$, một trong 70. Trong một cái bình chứa nước thì bạn ấy đúng. Trong DMSO khô, chính base ấy thắng, với tỉ số 200 trên 1.
 :::
 
 ::: solution exr:sup-read-a-ladder
@@ -88,7 +88,7 @@ reviewed_by: ""
 
 *(c)* Acetonitrile và triphenylmethane. Trong nước acetonitrile dẫn trước 7 đơn vị, trong DMSO triphenylmethane dẫn trước 0,7. Anion nhỏ của acetonitrile có dấu trừ trên một nguyên tử carbon và ở nguyên tử nitrogen cuối phân tử, nơi nước dễ tìm thấy nó. Anion to thì trải dấu trừ trên ba cái vòng. Một phần của bảy đơn vị ấy có thể là sai số của các con số trong nước. Nhưng sai đến 3 đơn vị cũng không xoá được chuyện đổi chỗ.
 
-*(d)* *Điều ta thấy:* cả hai lần đều là một chất lỏng trong. *Các hạt:* trong nước, ion có các phân tử nước quanh nguyên tử oxygen của nó, mỗi phân tử quay một nguyên tử hydrogen về phía nó. Phần lớn các ion đã lấy lại một proton của nước. Trong DMSO, không liên kết hydrogen nào giữ nguyên tử oxygen, và các nhóm methyl của dung môi nằm lỏng lẻo quanh ion. *Kí hiệu:* $\ce{CH3COCH2^-(aq)}$ và $\ce{CH3COCH2^-(DMSO)}$. Nếu hai hình của bạn chỉ khác nhau ở tên các phân tử, hãy nhìn lại xem đầu nào của dung môi chĩa về phía ion.
+*(d)* *Điều ta thấy:* cả hai lần đều là một chất lỏng trong suốt. *Các hạt:* trong nước, ion có các phân tử nước quanh nguyên tử oxygen của nó, mỗi phân tử quay một nguyên tử hydrogen về phía nó. Phần lớn các ion đã lấy lại một proton của nước. Trong DMSO, không liên kết hydrogen nào giữ nguyên tử oxygen, và các nhóm methyl của dung môi nằm lỏng lẻo quanh ion. *Kí hiệu:* $\ce{CH3COCH2^-(aq)}$ và $\ce{CH3COCH2^-(DMSO)}$. Nếu hai hình của bạn chỉ khác nhau ở tên các phân tử, hãy nhìn lại xem đầu nào của dung môi chĩa về phía ion.
 :::
 
 :::: solution exr:sup-missing-side
@@ -96,12 +96,12 @@ reviewed_by: ""
 
 *(b)* $5{,}71 \times (-9{,}8) = -56{,}0$, và $-56{,}0 - 1331{,}8 = -1387{,}8$ kJ/mol.
 
-*(c)* Tốt hơn $1414{,}5 - 1387{,}8 = 27$ kJ/mol. Proton đã triệt tiêu. Ta đã bỏ qua hiệu giữa các phân tử nguyên vẹn HCl và HBr trong nước. Cả hai trung hoà và nhỏ, nên hiệu ấy nhiều nhất chỉ vài kJ/mol. Còn −7,3 và −9,8 thì không phải đo trong nước, nên một đơn vị nghi ngờ thêm vào 6 kJ/mol.
+*(c)* Tốt hơn $1414{,}5 - 1387{,}8 = 27$ kJ/mol. Proton đã triệt tiêu. Ta đã bỏ qua hiệu giữa các phân tử nguyên vẹn HCl và HBr trong nước. Cả hai trung hoà và nhỏ, nên hiệu ấy nhiều nhất chỉ vài kJ/mol. Còn −7,3 và −9,8 thì không phải đo trong nước, nên cứ lệch một đơn vị thì sai thêm 6 kJ/mol.
 
 *(d)* Không kết quả nào. Hai kết quả đầu chứa cả proton lẫn anion. Kết quả thứ ba là hiệu của hai ion. Nó có thể đứng trong một bảng có tên "chloride so với bromide". Chu trình đã điền xong là @fig:sup-answer-missing.
 
 ::: figure fig:sup-answer-missing {fig=o3-04-answer-missing-side width=1}
-Chu trình của hydrogen chloride với đủ các con số. Hãy đi một vòng quanh nó: tổng bằng không.
+Chu trình của hydrogen chloride với đủ các con số. Hãy đi một vòng quanh nó: tổng bằng 0.
 :::
 ::::
 
@@ -136,11 +136,11 @@ Chu trình của hydrogen chloride với đủ các con số. Hãy đi một vò
 ## Cho một buổi tối dài
 
 ::: hint exr:sup-overlap
-Hãy viết $\lg([\ce{BH+}]/[\ce{B}])$ cho 1 và cho 99 phần trăm. Với *(c)*, hãy vẽ các cửa sổ thành những thanh nằm dưới nhau.
+Hãy viết $\lg([\ce{BH+}]/[\ce{B}])$ cho 1 và cho 99 phần trăm. Với *(c)*, hãy vẽ các cửa sổ thành những thanh, thanh này nằm dưới thanh kia.
 :::
 
 ::: solution exr:sup-overlap
-*(a)* Từ @eq:sup-h-zero, $H_0 = \mathrm{p}K_{\ce{BH+}} - \lg([\ce{BH+}]/[\ce{B}])$. Ở 99 phần trăm, tỉ số là 99, và ở 1 phần trăm, nó là 1/99. Logarit là +2,0 và −2,0. Vậy cửa sổ đi từ hai đơn vị trên con số của phẩm màu đến hai đơn vị dưới nó, tất cả là bốn.
+*(a)* Từ @eq:sup-h-zero, $H_0 = \mathrm{p}K_{\ce{BH+}} - \lg([\ce{BH+}]/[\ce{B}])$. Ở 99 phần trăm, tỉ số là 99, và ở 1 phần trăm, nó là 1/99. Logarit là +2,0 và −2,0. Vậy cửa sổ đi từ chỗ cao hơn con số của phẩm màu hai đơn vị đến chỗ thấp hơn nó hai đơn vị, tất cả là bốn đơn vị.
 
 *(b)* Cửa sổ thứ nhất kết thúc ở $\mathrm{p}K_1 - 2$. Cửa sổ thứ hai bắt đầu ở $\mathrm{p}K_2 + 2 = \mathrm{p}K_1 - d + 2$. Đoạn chung rộng $4 - d$. Với $d \ge 4$ thì chuỗi đứt.
 
@@ -154,13 +154,13 @@ Với *(b)*: quả cầu thứ hai phải được lợi bao nhiêu, nếu quả
 :::
 
 ::: solution exr:sup-point-charge
-*(a)* Dấu ngoặc là $1 - 1/78 = 0{,}987$. Vậy là −457, −343 và −229 kJ/mol.
+*(a)* Biểu thức trong ngoặc là $1 - 1/78 = 0{,}987$. Vậy là −457, −343 và −229 kJ/mol.
 
 *(b)* Nó được lợi $343 - 47 = 296$ kJ/mol, nên $r = 695 \times 0{,}987/296 = 2{,}3$ Å. Ba phần mười ångström là đủ.
 
 *(c)* $(1 - 1/5)/0{,}987 = 0{,}81$, tức là bốn phần năm. Cái lợi không tăng đều theo hằng số điện môi. Phần đầu của nó đến sớm.
 
-*(d)* Với 47 của DMSO thì dấu ngoặc là 0,979, và một quả cầu 2,0 Å được lợi 340 kJ/mol. Như vậy là ít hơn trong nước 3. Độ dời đo được của methanol là 77 kJ/mol. Mô hình chỉ biết dung môi qua một con số. Trong nó không có phân tử, nên không có liên kết hydrogen. Nó tốt cho độ lớn của ion và kém cho bàn tay của dung môi.
+*(d)* Với 47 của DMSO thì biểu thức trong ngoặc là 0,979, và một quả cầu 2,0 Å được lợi 340 kJ/mol. Như vậy chỉ ít hơn trong nước 3 kJ/mol. Độ dời đo được của methanol là 77 kJ/mol. Mô hình chỉ biết dung môi qua một con số. Trong nó không có phân tử, nên không có liên kết hydrogen. Nó tả tốt kích thước của ion, nhưng tả kém bàn tay của dung môi.
 :::
 
 ::: hint exr:sup-constant-shift
@@ -184,7 +184,7 @@ Sai số của một hiệu là $\sqrt{e_1^2 + e_2^2}$ nếu hai sai số độc
 ::: solution exr:sup-word-stronger
 *(a)* Benzoic acid dẫn trước acetic acid 34 ± 11 kJ/mol, *tert*-butanol dẫn trước ethanol 19 ± 6 và dẫn trước 2-propanol 1 ± 6. Phenol dẫn trước cyclopentadiene 19 ± 13, và methanol dẫn trước toluene 3 ± 8.
 
-*(b)* Hai cặp đầu. Ở đó hiệu gấp khoảng ba lần sai số. Phenol và cyclopentadiene hơn kém nhau cũng nhiều như hai alcohol, nhưng chúng được đo kém hơn.
+*(b)* Hai cặp đầu. Ở đó hiệu gấp khoảng ba lần sai số. Phenol và cyclopentadiene hơn kém nhau cũng nhiều như hai alcohol, nhưng phép đo chúng kém chính xác hơn.
 
 *(c)* Sai số trong bảng phần lớn là sai số của cái bậc được buộc, và nó như nhau cho cả hai acid. Trong hiệu, nó triệt tiêu. Cái còn lại là sai số của một lần so, nhỏ hơn nhiều.
 

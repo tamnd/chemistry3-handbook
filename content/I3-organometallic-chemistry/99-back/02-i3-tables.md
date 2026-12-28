@@ -162,7 +162,7 @@ Table: The Schlenk equilibrium (@def:slk-schlenk-equilibrium), constants [@casce
 
 ## Nine steps and what they do to the count {#sec:i3-table-steps}
 
-The three numbers tell most of the steps apart. Two pairs of rows agree. A neighbour that leaves counts like a migratory insertion, and a neighbour that comes counts like a beta elimination. There the numbers do not decide, and you must look at which atoms are still on the metal.
+The three numbers tell most of the steps apart. Two pairs of rows agree. A neighbour that leaves counts like a migratory insertion, and a neighbour that comes counts like a beta elimination. There the numbers do not decide, and you must count the atoms of the whole complex before and after. When a neighbour leaves or comes, their number changes. In an insertion or a beta elimination it stays the same.
 
 | Step | Neighbours | Total | Oxidation number | Read |
 | :---------------------------------------------------------------------------------------- | ---------------------------------: | ------------------: | -------------------------------------------------------------------: | :----------------------------------------------- |

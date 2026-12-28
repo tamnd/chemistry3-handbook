@@ -2937,7 +2937,7 @@
     vi: quãng chạy
   forms:
     en: [ranges of charged particles]
-  home: P10/05-rays-meet-matter
+  home: P10/05-rays-meet-matter/02-heavy-and-short
   prerequisites: [ionizing-radiation]
 - id: half-value-layer
   term:
@@ -2945,19 +2945,19 @@
     vi: bề dày giảm một nửa
   forms:
     en: [half-value layers]
-  home: P10/05-rays-meet-matter
+  home: P10/05-rays-meet-matter/04-never-quite-finished
   prerequisites: [ionizing-radiation]
 - id: photoelectric-effect
   term:
     en: photoelectric effect
     vi: hiệu ứng quang điện
-  home: P10/05-rays-meet-matter
+  home: P10/05-rays-meet-matter/05-three-ways-a-photon-ends
   prerequisites: [photon, ionizing-radiation]
 - id: compton-scattering
   term:
     en: Compton scattering
     vi: tán xạ Compton
-  home: P10/05-rays-meet-matter
+  home: P10/05-rays-meet-matter/05-three-ways-a-photon-ends
   prerequisites: [photon, ionizing-radiation]
 - id: absorbed-dose
   term:
@@ -3035,7 +3035,7 @@
     vi: phản ứng hạt nhân
   forms:
     en: [nuclear reactions]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/01-the-first-new-nuclei
   prerequisites: [nuclide, nuclear-binding-energy]
 - id: nuclear-cross-section
   term:
@@ -3043,7 +3043,7 @@
     vi: tiết diện hạt nhân
   forms:
     en: [nuclear cross-sections]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/02-hits-are-rare
   prerequisites: [nuclear-reaction]
 - id: nuclear-isomer
   term:
@@ -3051,7 +3051,7 @@
     vi: đồng phân hạt nhân
   forms:
     en: [nuclear isomers]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/04-a-cow-for-technetium
   prerequisites: [nuclide]
 - id: radionuclide-generator
   term:
@@ -3059,7 +3059,7 @@
     vi: máy phát nuclit phóng xạ
   forms:
     en: [radionuclide generators]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/04-a-cow-for-technetium
   prerequisites: [decay-chain, nuclear-isomer]
 - id: nuclear-fission
   term:
@@ -3089,11 +3089,11 @@
     vi: dược chất phóng xạ
   forms:
     en: [radiopharmaceuticals]
-  home: P10/13-seeing-and-healing
+  home: P10/13-seeing-and-healing/01-a-sugar-that-stays
   prerequisites: [radioactive-tracer]
 - id: positron-emission-tomography
   term:
     en: positron emission tomography
     vi: chụp cắt lớp phát xạ positron
-  home: P10/13-seeing-and-healing
+  home: P10/13-seeing-and-healing/02-two-photons-one-line
   prerequisites: [beta-decay, radiopharmaceutical]

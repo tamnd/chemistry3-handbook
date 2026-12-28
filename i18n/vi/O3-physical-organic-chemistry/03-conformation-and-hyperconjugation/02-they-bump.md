@@ -23,10 +23,10 @@ Ethane với các quả cầu bán kính 1,20 Å đặt lên các nguyên tử h
 Ở dạng xen kẽ, hai nguyên tử gần nhất cách nhau 2,53 Å. Ở dạng che khuất là 2,32 Å. Vậy các quả cầu của @fig:eth-touch không vướng gì ở dạng xen kẽ, còn ở dạng che khuất thì ba cặp lấn vào nhau, mỗi cặp chưa đến một phần mười ångström. Bức tranh đã qua được phép thử. Vừa đủ điểm!
 
 ::: figure fig:eth-distance {fig=o3-03-distance-of-hydrogens width=1}
-Khoảng cách ngắn nhất giữa các nguyên tử hydrogen ở hai đầu theo góc xoay, tính từ hình dạng đo được. Các đường nét gạch là hai lần bán kính của hydrogen, một lần với 1,20 Å và một lần với giá trị mới hơn là 1,09 Å [@wikipediavdwradius2026].
+Khoảng cách ngắn nhất giữa các nguyên tử hydrogen ở hai đầu theo góc xoay, tính từ hình dạng đo được. Các đường nét đứt là hai lần bán kính của hydrogen, một lần với 1,20 Å và một lần với giá trị mới hơn là 1,09 Å [@wikipediavdwradius2026].
 :::
 
-Bây giờ hãy nhìn đường nét gạch thứ hai trong @fig:eth-distance. Con số 1,20 Å có từ năm 1964. Năm 1996, hai tác giả xem xét một bộ sưu tập lớn các tinh thể và tìm được 1,09 Å [@wikipediavdwradius2026]. Với bán kính này, các nguyên tử hydrogen của ethane không bao giờ chạm nhau, ở góc nào cũng không. Vậy mà ngọn đồi vẫn ở đó, dù bán kính là bao nhiêu.
+Bây giờ hãy nhìn đường nét đứt thứ hai trong @fig:eth-distance. Con số 1,20 Å có từ năm 1964. Năm 1996, hai tác giả xem xét một bộ sưu tập lớn các tinh thể và tìm được 1,09 Å [@wikipediavdwradius2026]. Với bán kính này, các nguyên tử hydrogen của ethane không bao giờ chạm nhau, ở góc nào cũng không. Vậy mà ngọn đồi vẫn ở đó, dù bán kính là bao nhiêu.
 
 Bạn có thể nói: thế thì bán kính năm 1996 sai. Nhưng hãy nghĩ xem bạn vừa làm gì. Bạn đã dùng ngọn đồi để chọn bán kính. Sau đó thì bán kính không giải thích được ngọn đồi nữa.
 
@@ -50,7 +50,7 @@ Năm phân tử, xếp theo mức lấn vào nhau của các quả cầu ở d�
 
 Các khoảng cách suy ra từ những hình dạng đo được [@nistgeometry2022]. Các bán kính là 1,20 Å cho hydrogen và 1,47 Å cho fluorine [@henary2024], và 1,75 Å cho chlorine [@pubchem2026].
 
-Hãy đọc cột cuối từ trên xuống. Nó lên, xuống, lên rồi lại xuống. Methanol là trường hợp tệ nhất. Liên kết ở giữa của nó ngắn, nên các nguyên tử hydrogen của nó đến gần nhau hơn trong ethane, mà ngọn đồi của nó chỉ cao bằng một phần ba. Các quả cầu không dự đoán được thứ tự.
+Hãy đọc cột cuối từ trên xuống. Nó lên, xuống, lên rồi lại xuống. Methanol là trường hợp tệ nhất. Liên kết ở giữa của nó ngắn, nên các nguyên tử hydrogen của nó đến gần nhau hơn trong ethane, mà ngọn đồi của nó chỉ cao bằng một phần ba của ethane. Các quả cầu không dự đoán được thứ tự.
 
 Có một điều chúng nói đúng. Nếu bạn so sánh các phân tử có *cùng* số liên kết ở hai đầu và để riêng chất rắn ra, thì nguyên tử lớn có ngọn đồi cao hơn. Đừng vứt điều này đi. Ta sẽ trở lại với nó ở butane.
 

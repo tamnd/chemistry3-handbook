@@ -1,0 +1,12 @@
+key: encinabaranda2026
+type: preprint
+authors: [Nerea Encina-Baranda, Robert J. Paneque-Yunta, Javier Lopez-Rodriguez, Edwin C. Pratt, Trong Nghia Nguyen, Jan Grimm, Alejandro Lopez-Montes, Joaquin L. Herraiz]
+title: "A tissue-informed deep learning-based method for positron range correction in preclinical 68Ga PET imaging"
+publisher: "arXiv"
+year: 2026
+url: "https://arxiv.org/abs/2504.19175"
+accessed: 2026-12-28
+open: true
+note: "Read in part: Table 1, the energies and the ways of the positrons of fluorine-18, carbon-11 and gallium-68 in lung, water and bone, which the authors take from an older work. The number of the preprint is 2504.19175, version 2."
+uses:
+  P10/05: "How far a positron gets in water."

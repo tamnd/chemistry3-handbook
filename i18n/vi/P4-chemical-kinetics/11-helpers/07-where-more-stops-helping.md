@@ -118,7 +118,7 @@ Chúng tôi không có giá trị nào đã công bố cho thứ men này trong 
 
 ## Không thành công?
 
-Đây là những nguyên nhân mà chúng tôi chờ đợi. Chưa có bạn đọc nào gửi kết quả.
+Đây là những nguyên nhân mà chúng tôi dự đoán. Chưa có bạn đọc nào gửi kết quả.
 
 - **Con số nhảy lên.** Nước men có khối lượng 10 g, và lúc rót nó còn đẩy xuống. Hãy bắt đầu từ giây 10.
 - **Cốc 4 gần như không nhúc nhích.** Trong cả thời gian ấy nó mất 0,04 g. Hãy quay phim nó ba phút, và lấy độ dốc trên đoạn dài hơn.

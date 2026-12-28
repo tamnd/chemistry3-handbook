@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure o3-04-how-the-gas-ladder-is-built from figs/O3/o3-04-how-the-gas-ladder-is-built.py, function build; fig:sup-build -->
-<metadata id="m3-figure">{"name": "o3-04-how-the-gas-ladder-is-built", "source": "figs/O3/o3-04-how-the-gas-ladder-is-built.py", "function": "build", "labels": ["fig:sup-build"], "sha256": "0fe12324319fb12ff50794e9a5bcc410f4d26be5c589b431988c273fccc52992", "kind": "graph", "sidecar": "41b24db84783046de6c51aa63d0cd603a3797b27fe989394a822003c00c897d2", "alt": "Three steps. In a trap an anion A and an acid HB pass a proton back and forth. Two bars show how much of each anion is there in the end. A chain of rungs with arrows from pair to pair ends in a rung that is fastened: HCl, 1395 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-how-the-gas-ladder-is-built", "source": "figs/O3/o3-04-how-the-gas-ladder-is-built.py", "function": "build", "labels": ["fig:sup-build"], "sha256": "0fe12324319fb12ff50794e9a5bcc410f4d26be5c589b431988c273fccc52992", "kind": "graph", "sidecar": "2e37075b31c89df25889109118d6bfe09fd676cd5d043897cff488aae951b4d4", "alt": "Three steps. In a trap an anion A and an acid HB pass a proton back and forth. Two bars show how much of each anion is there in the end. A chain of rungs with arrows from pair to pair ends in a rung that is fastened: HCl, 1395 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -144,9 +144,6 @@
 </g>
 <g id="glyph-0-46">
 <path d="M 3.45 -0.83 C 3.12 -0.48 2.86 -0.34 2.34 -0.34 C 2.02 -0.34 1.64 -0.53 1.38 -0.98 C 1.19 -1.28 1.08 -1.7 1.08 -2.22 L 3.45 -2.2 C 3.56 -2.2 3.62 -2.25 3.62 -2.34 C 3.62 -3.09 3.36 -3.91 2.12 -3.91 C 1.34 -3.91 0.33 -3.16 0.33 -1.81 C 0.33 -1.31 0.45 -0.83 0.75 -0.48 C 1.05 -0.12 1.47 0.09 2.12 0.09 C 2.8 0.09 3.28 -0.22 3.64 -0.69 C 3.61 -0.78 3.56 -0.83 3.45 -0.83 Z M 1.11 -2.52 C 1.28 -3.53 1.91 -3.61 2.12 -3.61 C 2.45 -3.61 2.86 -3.42 2.86 -2.67 C 2.86 -2.59 2.83 -2.55 2.72 -2.55 Z M 2.19 -5.91 C 2.08 -5.92 2 -5.92 1.89 -5.91 C 1.64 -5.48 1.22 -5 0.91 -4.64 C 0.95 -4.56 1.02 -4.52 1.09 -4.5 C 1.45 -4.69 1.75 -4.95 2.03 -5.23 C 2.3 -4.95 2.61 -4.7 2.95 -4.5 C 3.03 -4.52 3.11 -4.58 3.16 -4.64 C 2.83 -5 2.44 -5.48 2.19 -5.91 Z M 1.59 1.39 C 1.59 1.62 1.81 1.86 2.02 1.86 C 2.27 1.86 2.48 1.62 2.48 1.44 C 2.48 1.22 2.3 0.97 2.06 0.97 C 1.84 0.97 1.59 1.19 1.59 1.39 Z M 1.59 1.39 "/>
-</g>
-<g id="glyph-0-47">
-<path d="M 3.45 -0.83 C 3.12 -0.48 2.86 -0.34 2.34 -0.34 C 2.02 -0.34 1.64 -0.53 1.38 -0.98 C 1.19 -1.28 1.08 -1.7 1.08 -2.22 L 3.45 -2.2 C 3.56 -2.2 3.62 -2.25 3.62 -2.34 C 3.62 -3.09 3.36 -3.91 2.12 -3.91 C 1.34 -3.91 0.33 -3.16 0.33 -1.81 C 0.33 -1.31 0.45 -0.83 0.75 -0.48 C 1.05 -0.12 1.47 0.09 2.12 0.09 C 2.8 0.09 3.28 -0.22 3.64 -0.69 C 3.61 -0.78 3.56 -0.83 3.45 -0.83 Z M 1.11 -2.52 C 1.28 -3.53 1.91 -3.61 2.12 -3.61 C 2.45 -3.61 2.86 -3.42 2.86 -2.67 C 2.86 -2.59 2.83 -2.55 2.72 -2.55 Z M 1.11 -2.52 "/>
 </g>
 <g id="glyph-1-0">
 <path d="M 2.67 0.05 C 2.78 0.16 3.02 0.16 3.12 0.05 L 3.12 -2.09 L 5.27 -2.09 C 5.38 -2.2 5.38 -2.44 5.27 -2.55 L 3.12 -2.55 L 3.12 -4.69 C 3.02 -4.8 2.78 -4.8 2.67 -4.69 L 2.67 -2.55 L 0.53 -2.55 C 0.42 -2.44 0.42 -2.2 0.53 -2.09 L 2.67 -2.09 Z M 2.67 0.05 "/>
@@ -421,17 +418,14 @@
 <use xlink:href="#glyph-0-17" x="318.343" y="73.261"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="307.112" y="85.445"/>
-<use xlink:href="#glyph-0-28" x="309.937" y="85.445"/>
-<use xlink:href="#glyph-0-47" x="314.748" y="85.445"/>
+<use xlink:href="#glyph-0-15" x="307.112" y="85.445"/>
+<use xlink:href="#glyph-0-18" x="311.958" y="85.445"/>
+<use xlink:href="#glyph-0-7" x="316.465" y="85.445"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-14" x="318.808" y="85.445"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-28" x="325.55" y="85.445"/>
-<use xlink:href="#glyph-0-7" x="330.361" y="85.445"/>
-<use xlink:href="#glyph-0-46" x="332.784" y="85.445"/>
-<use xlink:href="#glyph-0-17" x="336.781" y="85.445"/>
+<use xlink:href="#glyph-0-28" x="321.124" y="85.445"/>
+<use xlink:href="#glyph-0-7" x="325.935" y="85.445"/>
+<use xlink:href="#glyph-0-46" x="328.358" y="85.445"/>
+<use xlink:href="#glyph-0-17" x="332.355" y="85.445"/>
 </g>
 </svg>

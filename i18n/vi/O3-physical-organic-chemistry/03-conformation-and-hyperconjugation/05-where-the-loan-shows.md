@@ -10,7 +10,7 @@ Bạn không đo được một phần của năng lượng. Nhưng sự cho mư
 
 ## Một độ dài đi ngược chiều {#sec:eth-lengths}
 
-Hãy bắt đầu với chính ethane. Trên đỉnh, liên kết C−C dài hơn ở khoảng trống. Điều này chẳng giúp được ai. Người theo sự xô đẩy nói: "Hai đầu đẩy nhau ra xa." Người theo sự cho mượn nói: "Ở dạng xen kẽ có một đám mây electron nhỏ đứng giữa hai nguyên tử carbon, như đi được một đoạn trên đường tới liên kết đôi. Trên đỉnh thì đám mây ấy mất, và liên kết dài ra." Cả hai dự đoán như nhau.
+Hãy bắt đầu với chính ethane. Trên đỉnh, liên kết C−C dài hơn so với ở dạng xen kẽ. Điều này chẳng giúp được ai. Người theo sự xô đẩy nói: "Hai đầu đẩy nhau ra xa." Người theo sự cho mượn nói: "Ở dạng xen kẽ có một đám mây electron nhỏ đứng giữa hai nguyên tử carbon, như đi được một đoạn trên đường tới liên kết đôi. Trên đỉnh thì đám mây ấy mất, và liên kết dài ra." Cả hai dự đoán như nhau.
 
 Bây giờ đến các liên kết C−H. Theo bức tranh cho mượn, ở dạng xen kẽ mỗi liên kết C−H cho đi một chút cặp electron của mình, và nhận vào σ* của mình một chút cặp electron của liên kết bên cạnh, nơi chút ấy gây hại. Cả hai điều đều làm nó yếu đi. Vậy ở dạng xen kẽ, nơi phân tử thoải mái nhất, các liên kết C−H phải *dài hơn*. Sự xô đẩy không có lí do gì để nói như thế.
 
@@ -18,7 +18,7 @@ Bây giờ đến các liên kết C−H. Theo bức tranh cho mượn, ở dạ
 Độ dài của hai loại liên kết trong ethane theo góc xoay, do một chương trình của cuốn sách này tính. Liên kết C−C dài nhất ở trên đỉnh, các liên kết C−H dài nhất ở dạng xen kẽ. Hai thang đo khác nhau.
 :::
 
-Phép tính của chúng tôi phù hợp với sự cho mượn: 108,48 pm ở dạng xen kẽ và 108,36 trên đỉnh. Bốn tác giả của một nhóm khác tìm thấy cùng một chiều và gần đúng cùng một độ lớn bằng những phương pháp khác [@quijano2012]. Đó là một phần nghìn của độ dài. Đừng cười. Ở đây dấu mới là điều đáng kể, và nó đã có thể ra ngược lại.
+Phép tính của chúng tôi phù hợp với sự cho mượn: 108,48 pm ở dạng xen kẽ và 108,36 trên đỉnh. Bốn tác giả của một nhóm khác tìm thấy cùng một chiều và gần đúng cùng một độ lớn bằng những phương pháp khác [@quijano2012]. Đó là một phần nghìn của độ dài. Đừng cười. Ở đây dấu mới là điều quan trọng, và nó đã có thể ra ngược lại.
 
 Vậy vụ án đã khép lại chưa? Đến giờ bạn biết câu trả lời rồi. Có một sự thật phù hợp với bức tranh này, và chỉ riêng sự xô đẩy thì đã không dự đoán được nó. Một bức tranh tốt là để làm việc ấy. Còn chuyện bao nhiêu kJ/mol của ngọn đồi là phần cho mượn thì sự thật này không nói gì.
 
@@ -38,7 +38,7 @@ Và ở đây quy tắc đếm của @ex:eth-three-pairs lại xuất hiện, k�
 
 ## Butane: ở đây sự xô đẩy lên tiếng {#sec:eth-butane}
 
-Đừng nghĩ rằng sự xô đẩy chỉ là ý nghĩ của người mới học. Hãy xoay butane, một chất khí cực kì dễ cháy [@pubchem2026], quanh liên kết ở giữa của nó. Ở cả hai loại thung lũng, anti và gauche, mọi liên kết đều đứng ở khoảng trống. Cả hai đều không có cặp che nhau nào. Vậy mà gauche nằm cao hơn (@sec:trn-butane). Hai nhóm methyl ở đó đứng quá gần nhau, quá mức nửa ångström (@sec:trn-steric).
+Đừng nghĩ rằng sự xô đẩy chỉ là ý nghĩ của người mới học. Hãy xoay butane, một chất khí cực kì dễ cháy [@pubchem2026], quanh liên kết ở giữa của nó. Ở cả hai loại thung lũng, anti và gauche, mọi liên kết đều đứng xen kẽ nhau. Cả hai đều không có cặp che nhau nào. Vậy mà gauche nằm cao hơn (@sec:trn-butane). Ở đó, hai nhóm methyl đứng gần nhau hơn mức vừa đủ chỗ, thiếu mất nửa ångström (@sec:trn-steric).
 
 ::: figure fig:eth-butane {fig=o3-03-butane-forms-turn width=1 interactive=butane-forms-turn}
 Butane nhìn từ một đầu của liên kết ở giữa: anti, hai nhóm methyl cách nhau 180°, và gauche, cách nhau 62°. Đường cong bên dưới là đường mà các nhà hoá học đã khớp với các phép đo trên chất khí [@cccbdbrotation2022]. Trên màn hình, bạn xoay đầu phía sau.

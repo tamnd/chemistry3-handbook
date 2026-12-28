@@ -1,0 +1,54 @@
+# P10, chapter 10. A steady rate of making and a decay: N/N_lim = 1 - 2^(-t), with t in half-lives. The stream lost is in proportion to the stock, so in percent
+# of the stream made it is the same number. If nothing decayed, the stock would be ln 2 times t. The checks are computed with 40 digits from exp and ln.
+# By hand: 50, 75, 87.5 and 93.75 percent after 1, 2, 3 and 4 half-lives.
+inputs:
+  - key: time
+    label: {en: "Time in half-lives", vi: "Thời gian, tính bằng chu kì bán rã"}
+    min: 0
+    max: 6
+    step: 0.25
+    start: 1
+readout:
+  - key: stock
+    label: {en: "Stock, and the stream that is lost", vi: "Lượng có, và dòng mất đi"}
+    unit: "%"
+    digits: 1
+  - key: never
+    label: {en: "Stock if nothing decayed", vi: "Lượng có nếu không phân rã"}
+    unit: "%"
+    digits: 1
+  - key: more
+    label: {en: "Still missing from the limit", vi: "Còn thiếu so với giới hạn"}
+    unit: "%"
+    digits: 1
+say:
+  empty:
+    en: "Nothing is there, so nothing is lost. The stock grows at the full rate."
+    vi: "Chưa có gì nên chưa mất gì. Lượng có tăng với tốc độ lớn nhất."
+  climbs:
+    en: "More is made than is lost. With each half-life the part that is missing becomes half as large."
+    vi: "Tạo ra nhiều hơn mất đi. Sau mỗi chu kì bán rã, phần còn thiếu giảm một nửa."
+  near:
+    en: "The two streams are almost equal. More time brings hardly anything."
+    vi: "Hai dòng gần bằng nhau. Thêm thời gian hầu như không thêm được gì."
+checks:
+  - in: {time: 0}
+    out: {stock: 0.000000000000, never: 0.000000000000, more: 100.000000000000, say: empty}
+  - in: {time: 0.25}
+    out: {stock: 15.910358474629, never: 17.328679513999, more: 84.089641525371, say: climbs}
+  - in: {time: 1}
+    out: {stock: 50.000000000000, never: 69.314718055995, more: 50.000000000000, say: climbs}
+  - in: {time: 1.5}
+    out: {stock: 64.644660940673, never: 103.972077083992, more: 35.355339059327, say: climbs}
+  - in: {time: 2}
+    out: {stock: 75.000000000000, never: 138.629436111989, more: 25.000000000000, say: climbs}
+  - in: {time: 3}
+    out: {stock: 87.500000000000, never: 207.944154167984, more: 12.500000000000, say: climbs}
+  - in: {time: 3.25}
+    out: {stock: 89.488794809329, never: 225.272833681982, more: 10.511205190671, say: climbs}
+  - in: {time: 3.5}
+    out: {stock: 91.161165235168, never: 242.601513195981, more: 8.838834764832, say: near}
+  - in: {time: 4}
+    out: {stock: 93.750000000000, never: 277.258872223978, more: 6.250000000000, say: near}
+  - in: {time: 6}
+    out: {stock: 98.437500000000, never: 415.888308335967, more: 1.562500000000, say: near}

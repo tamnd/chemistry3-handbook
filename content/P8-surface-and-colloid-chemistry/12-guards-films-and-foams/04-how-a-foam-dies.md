@@ -104,7 +104,7 @@ They help each other. Drainage makes thin walls, and gas goes faster through thi
 
 ## Which one rules here? {#sec:fom-which-rules}
 
-*Beer.* The bubbles are large and the liquid is thin, so it drains in the first minute or two. The gas is carbon dioxide, so it coarsens at the same time. The protein from the malt holds the walls [@wikipediabeerhead2026]. The head goes down from the top, and where the glass has a trace of fat it is gone much sooner. One drop of oil that touches both faces of a wall has no soap at its rim that could hold it.
+*Beer.* The bubbles are large and the liquid is thin, so it drains in the first minute or two. The gas is carbon dioxide, so it coarsens at the same time. The protein from the malt holds the walls [@wikipediabeerhead2026]. The head goes down from the top, and where the glass has a trace of fat it is gone much sooner. One drop of oil that touches both faces of a wall can be enough to open it.
 
 *Shaving foam.* It stands for an hour in the hand. The bubbles are tiny, so the pipes are narrow, and there is little gas in each. For such a foam @eq:fom-border-speed gives almost no flow. What is left is coarsening, and slowly the foam gets larger bubbles without a drop of water below it. We have found no open table with the sizes of its bubbles, so this is an argument and no measurement.
 

@@ -94,7 +94,7 @@ Vậy con số 0,15 g của nửa phút đầu có đúng đến chữ số th�
 
 ## Không thành công?
 
-Đây là những nguyên nhân chúng tôi chờ đợi. Chưa có bạn đọc nào gửi kết quả về.
+Đây là những nguyên nhân chúng tôi dự đoán. Chưa có bạn đọc nào gửi kết quả về.
 
 - **Cân tự ngủ.** Nhiều cân nhỏ tự tắt sau một hai phút. Hãy tìm trong tờ hướng dẫn cách giữ cho nó thức. Nếu không có cách nào, chỉ quay phim phút đầu và đọc số cuối sau khi bật cân lại. Khi đó bạn cần biết cả khối lượng của đĩa và cốc rỗng.
 - **Con số giảm cả khi chỉ có nước.** Vài phần trăm gam trong năm phút là bình thường. Hãy trừ chúng đi.

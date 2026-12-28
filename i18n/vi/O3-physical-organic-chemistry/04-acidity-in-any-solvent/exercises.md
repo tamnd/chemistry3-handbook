@@ -36,7 +36,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một đồ th�
 :::
 
 ::: exercise exr:sup-read-a-ladder {level=1 kind=data}
-**Trước khi nhìn.** Hãy lấy cái thang của @fig:sup-gas-ladder và che cái bảng ở trên nó. Hình vẽ thiếu bốn acid: 2-propanol, benzenethiol, 2,2,2-trifluoroethanol và nước.
+**Trước khi nhìn.** Hãy lấy cái thang của @fig:sup-gas-ladder và che cái bảng ở phía trên nó. Hình vẽ thiếu bốn acid: 2-propanol, benzenethiol, 2,2,2-trifluoroethanol và nước.
 
 - *(a)* Với mỗi acid, hãy viết ra bạn nghĩ nó sẽ nằm giữa hai bậc nào, kèm một lí do.
 - *(b)* Với mỗi acid, hãy viết ra bạn sẽ nghĩ gì nếu nó đứng ở chỗ khác.
@@ -46,7 +46,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một đồ th�
 ## Hai ý cùng lúc
 
 ::: exercise exr:sup-carbon-acids {level=2 kind=data views=true}
-**Các acid có liên kết C−H.** Bảng có sáu acid như thế [@reich2024]. Cyclopentadiene và toluene thì bạn đã biết. Các con số trên 16 trong nước đến bằng một đường dài hơn và có thể lệch một đơn vị hoặc hơn. (Acetone và acetonitrile dễ bắt cháy, và acetonitrile có hại khi nuốt phải, hít phải hay để dính trên da [@pubchem2026].)
+**Các acid có liên kết C−H.** Bảng có sáu acid như thế [@reich2024]. Cyclopentadiene và toluene thì bạn đã biết. Các con số lớn hơn 16 trong nước đến bằng một đường dài hơn và có thể lệch một đơn vị hoặc hơn. (Acetone và acetonitrile dễ bắt cháy, và acetonitrile có hại khi nuốt phải, hít phải hay để dính trên da [@pubchem2026].)
 
 | Acid | p$K_\mathrm{a}$ | p$K_\mathrm{a}$(DMSO) |
 | ------------------------ | ------------ | ------------ |
@@ -57,7 +57,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một đồ th�
 | triphenylmethane, $\ce{(C6H5)3CH}$ | 32 | 30,6 |
 | toluene | khoảng 41 | khoảng 43 |
 
-- *(a)* Tính các độ dời và xếp sáu acid theo độ dời. Trong @fig:sup-problem-carbon, độ dời là khoảng cao trên đường mảnh.
+- *(a)* Tính các độ dời và xếp sáu acid theo độ dời. Trong @fig:sup-problem-carbon, độ dời là độ cao phía trên đường mảnh.
 - *(b)* Anion của acetone mất 7 đơn vị, gần bằng phenoxide. Phần lớn dấu trừ của nó nằm trên nguyên tử nào?
 - *(c)* Cặp nào đổi chỗ? Hãy giải thích.
 - *(d)* Vẽ anion của acetone theo ba cách nhìn, trong nước và trong DMSO: điều ta thấy, điều các hạt làm, và kí hiệu có ghi tên dung môi.
@@ -81,7 +81,7 @@ Chu trình của hydrogen chloride với một ẩn số, cho @exr:sup-missing-s
 :::
 
 ::: exercise exr:sup-mixed-sum {level=2 kind=context}
-**Nó không nói điều gì?** Trong một bản báo cáo bạn đọc thấy: "Acetic acid có 4,76 và fluorene có 22,6. Vậy fluorene yếu hơn 17,8 luỹ thừa của mười."
+**Câu này không cho biết điều gì?** Trong một bản báo cáo bạn đọc thấy: "Acetic acid có 4,76 và fluorene có 22,6. Vậy fluorene yếu hơn 17,8 luỹ thừa của mười."
 
 - *(a)* Mỗi con số lấy từ chất lỏng nào?
 - *(b)* Hãy sửa câu ấy bằng một con số trong chương này.

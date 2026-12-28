@@ -127,7 +127,7 @@ Người thứ nhất ghi 18,3; 18,4; 18,3; 18,3 và 18,4. Trung bình là 18,34
 :::
 
 ::: answer exr:rep-draw-the-crowd
-Điểm giữa thay đổi từ hàng này sang hàng khác, và độ dài cũng vậy. Đường kẻ của giá trị thật không bao giờ dời. Trung bình cứ 20 khoảng thì 1 khoảng trượt, nên trong mười hàng bạn chờ đợi không hoặc một khoảng trượt.
+Điểm giữa thay đổi từ hàng này sang hàng khác, và độ dài cũng vậy. Đường kẻ của giá trị thật không bao giờ dời. Trung bình cứ 20 khoảng thì 1 khoảng trượt, nên trong mười hàng bạn dự đoán không có khoảng nào trượt, hoặc có một khoảng.
 :::
 
 ::: solution exr:rep-draw-the-crowd

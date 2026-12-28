@@ -143,5 +143,5 @@ Một chương trình đã làm ra các con số này. Chúng là mô phỏng, v
 ## Thay đổi một điều
 
 - Dời hai lá từ cách nhau 3 cm ra 6 cm. Con số nào trong hai con số phải đổi, con số nào không?
-- Nhấc hai lá lên đến khi chúng chỉ còn ngập một nửa. Bạn chờ đợi gì ở $b$, và gì ở $R_\ell$?
+- Nhấc hai lá lên đến khi chúng chỉ còn ngập một nửa. Bạn dự đoán gì về $b$, và gì về $R_\ell$?
 - Đổi lá đồng lấy một lá thứ hai chưa được chà. So $U$ ở 5000 ôm. Bạn đang so hai dòng trao đổi, dù bạn không gọi ra được con số của chúng.

@@ -61,7 +61,7 @@ Số hạng ở giữa, 1312 kJ/mol, thì với acid nào trên đời cũng nh�
 | HBr | 366 | −325 | 1354 | 1354 | −9,8 |
 | HI | 298 | −295 | 1315 | 1315 | −10,3 |
 
-Trừ cột cuối, mọi con số đều tính bằng kJ/mol. Các tổng và các giá trị đo được khớp nhau trong khoảng 1 kJ/mol. Nhờ thế mà cái thang của Mục 4.3 đứng được chân xuống đất.
+Trừ cột cuối, mọi con số đều tính bằng kJ/mol. Các tổng và các giá trị đo được khớp nhau trong khoảng 1 kJ/mol. Nhờ thế mà cái thang của Mục 4.3 đứng vững được trên mặt đất.
 
 ::: figure fig:sup-costs {fig=o3-04-three-costs-of-an-acid width=1}
 Ba cái giá của bốn acid, đều tính từ hydrogen iodide. Liên kết làm cho HF yếu. Electron giúp nó một chút. Nước giúp nó nhiều hơn hẳn, mà vẫn chưa đủ. Ba cột của HF cộng lại được 80 kJ/mol chứ không phải 77, vì hai cột đầu là nhiệt còn cột thứ ba là năng lượng Gibbs.
@@ -74,7 +74,7 @@ Nhiều người nói HF yếu *vì fluorine giữ quá chặt*, hoặc HF đán
 Giữa pha khí và chất lỏng có một vùng đất không người, và ta có thể đi vào đó từng bước một. Hãy để một phân tử nước đến với một ion trong pha khí và đo nhiệt. Rồi để phân tử tiếp theo đến.
 
 ::: figure fig:sup-half {fig=o3-04-half-solvated width=1}
-Nhiệt mà mỗi phân tử nước mới toả ra khi đến với một ion trong pha khí [@linstrom2026]. Đường nét gạch là nhiệt mà một phân tử toả ra khi nhập vào nước lỏng.
+Nhiệt mà mỗi phân tử nước mới toả ra khi đến với một ion trong pha khí [@linstrom2026]. Đường nét đứt là nhiệt mà một phân tử toả ra khi nhập vào nước lỏng.
 :::
 
 Phân tử nước đầu tiên đến với hydroxide toả ra 113 kJ/mol, hơn bốn lần một liên kết hydrogen trong nước đá. Với methoxide là khoảng 100, và với ion chloride to hơn là khoảng 60. Rồi các con số giảm. Những phân tử đến trước đã chiếm các chỗ tốt nhất, và chúng đẩy nhau. Đến khi nào thì chúng không còn đặc biệt nữa? Một phân tử nhập vào nước lỏng toả ra 44,0 kJ/mol (@ex:sti-surface-molecule). Chloride chạm đến đường này ở phân tử nước thứ tư, methoxide ngay sau phân tử thứ tư, còn hydroxide ở phân tử thứ bảy. Từ đó trở đi, phân tử tiếp theo được lợi từ ion không hơn gì từ bất cứ phân tử nước nào khác.

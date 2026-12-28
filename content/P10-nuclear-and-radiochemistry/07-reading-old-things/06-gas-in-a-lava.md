@@ -51,7 +51,7 @@ There is a second check, and it is about the start. Did all the gas leave the me
 A clock is useful when neither the mother nor the daughter is too rare to count. For a clock that counts the mother that is left, about ten half-lives are the end: $2^{-10}$ is a thousandth. For a clock that counts the daughter, the *beginning* is the difficult part, because a few daughters are lost among those from outside. The daughters are there for ever.
 
 ::: figure fig:old-which-clock-for-which-age {fig=p10-07-which-clock-for-which-age width=1}
-What reaches how far. Two of the five need no decay at all. Each step of the axis is a factor of ten.
+What reaches how far. Two of the five need no decay at all. Each step of the axis is a factor of 1,000.
 :::
 
 @fig:old-which-clock-for-which-age shows the five that you have met. They overlap, and that is the best thing about them. Wood with counted rings tests radiocarbon. Radiocarbon tests a young ash. Potassium and uranium test each other in one rock. *We trust the ages of old things because clocks that know nothing of each other agree, and because we know what it means when they do not.*

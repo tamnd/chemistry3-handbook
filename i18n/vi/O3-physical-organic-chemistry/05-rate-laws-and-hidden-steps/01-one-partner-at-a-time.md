@@ -32,7 +32,7 @@ Khi làm thật, bạn mất ít hơn. Bạn theo dõi một lần chạy trong 
 :::
 
 ::: figure fig:hid-five-percent {fig=o3-05-five-percent-of-the-partner width=1}
-Chất tham gia có dư mất bao nhiêu khi hết một lần chạy, vẽ theo lượng dư. Cả hai trục đi theo luỹ thừa của mười, và đường này là tính ra.
+Chất tham gia có dư mất bao nhiêu khi hết một lần chạy, vẽ theo lượng dư. Cả hai trục đi theo luỹ thừa của mười, và đường này có được nhờ tính toán.
 :::
 
 Sao không lấy luôn gấp một nghìn lần? Có ba điều cản lại. Có thể B không tan nhiều đến thế. Phản ứng có thể trở nên quá nhanh so với đồng hồ của bạn. Và một lượng lớn như thế của một chất thứ hai làm đổi chính chất lỏng: muối và alcohol làm dời tốc độ mà chẳng cần tham gia vào phản ứng. Chương 11 có nhiều chuyện để nói về điều này.

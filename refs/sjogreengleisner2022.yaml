@@ -1,0 +1,15 @@
+key: sjogreengleisner2022
+type: article
+authors: [Katarina Sjögreen Gleisner, Nicolas Chouin, Pablo Minguez Gabina, Francesco Cicone, Silvano Gnesin, Caroline Stokke, Mark Konijnenberg, Marta Cremonesi, Frederik A. Verburg, Peter Bernhardt, Uta Eberlein, Jonathan Gear]
+title: "EANM dosimetry committee recommendations for dosimetry of 177Lu-labelled somatostatin-receptor- and PSMA-targeting ligands"
+journal: "European Journal of Nuclear Medicine and Molecular Imaging"
+year: 2022
+volume: 49
+number: 6
+pages: "1778-1809"
+doi: 10.1007/s00259-022-05727-7
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0, read in parts. Range of the electrons of lutetium-177 in soft tissue: 0.28 mm for the mean energy and 1.8 mm for the largest one. The effective half-time in the kidneys is about 50 to 60 hours, with large differences between people. The doses in it are not printed in the book."
+uses:
+  P10/13: "How far the electrons of lutetium-177 go, and how fast it leaves the kidneys."

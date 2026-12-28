@@ -62,7 +62,7 @@ In flerovium the step is large. It takes more than 3 eV to lift an electron from
 The outer levels of lead and of flerovium, as a sketch. In both the p shell has split. In lead the gap can be paid with bonds. In flerovium it is so wide that the lower p pair acts like a full shell. The heights are not to scale.
 :::
 
-In 1975 the chemist Kenneth Pitzer went through this argument with the computers of his time. His result: copernicium and flerovium should be like noble gases, or liquids that boil away easily. This was more than twenty years before anybody had an atom of flerovium. A lead that behaves like a noble gas: that is a claim which one would like to test.
+In 1975 the chemist Kenneth Pitzer worked this argument out. His result: copernicium and flerovium should be like noble gases, or liquids that boil away easily. This was more than twenty years before anybody had an atom of flerovium. A lead that behaves like a noble gas: that is a claim which one would like to test.
 
 Relativity can also weaken a bond where you would not look for it. In 2026 a group reported on seaborgium, element 106, with carbon monoxide around it. In the column chromium, molybdenum, tungsten this kind of bond gets stronger from row to row. So seaborgium should have the strongest one. The measured bond is *weaker* than the one of tungsten, by 4 kJ/mol with a doubt of 2 [@yakushev2026]. The authors see the looser d electrons at work. The result rests on three atoms.
 
@@ -70,7 +70,7 @@ Relativity can also weaken a bond where you would not look for it. In 2026 a gro
 
 You have learned to trust the columns of the table, and you should. With a column you can foretell the boiling point of xenon from those of argon and krypton. But the table is a list of patterns, and a pattern holds as long as its cause holds.
 
-The boiling points of argon, krypton and xenon are −186, −153 and −108 °C [@rossini1952]. A ruler through these three points reaches about −32 °C for element 118. A calculation that includes relativity gives 177 °C for boiling and 52 °C for melting [@smits2020]. If this is right, oganesson, in the column of the noble gases, is a solid on a summer's day. Its p shell has split, and its upper four electrons lie loose. So the element *before* the end of the row, flerovium, behaves more like a noble gas than the one *at* the end.
+The boiling points of argon, krypton and xenon are −186, −153 and −108 °C [@rossini1952]. A ruler through these three points reaches about −32 °C for element 118. A calculation that includes relativity gives 177 °C for boiling and 52 °C for melting [@smits2020]. If this is right, oganesson, in the column of the noble gases, is a solid on a summer's day. Its p shell has split, and its upper four electrons lie loose. So flerovium, four places *before* the end of the row, behaves more like a noble gas than the element *at* the end.
 
 ::: check chk:edg-fast
 1. @fig:edg-check-trend shows two ways to go on. Which one would you choose if nobody had told you about fast electrons? What do you need to know before you choose?

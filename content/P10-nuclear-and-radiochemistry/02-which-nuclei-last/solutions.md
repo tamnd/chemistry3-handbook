@@ -205,7 +205,7 @@ Compare a nuclide with its neighbours at $Z+1$ and $Z-1$, and subtract.
 :::
 
 ::: answer exr:nls-two-of-one-mass
-(b) $|x| < \frac12 + \delta/a$. (c) $\delta/a \ge 1.5$. (d) $a = 1.37$ MeV, $\delta = 1.25$ MeV, $Z_0 = 28.80$. (e) $\delta/a < \frac12$.
+(b) $|x| < \frac12 + \delta/a$. (c) $\delta/a > 1.5$. (d) $a = 1.37$ MeV, $\delta = 1.25$ MeV, $Z_0 = 28.80$. (e) $\delta/a < \frac12$.
 :::
 
 ::: solution exr:nls-two-of-one-mass
@@ -213,7 +213,7 @@ Compare a nuclide with its neighbours at $Z+1$ and $Z-1$, and subtract.
 
 *(b)* The neighbours have two odd numbers. $a(x\pm1)^2 + \delta > a x^2 - \delta$ gives $1 \pm 2x + 2\delta/a > 0$, or $|x| < \frac12 + \delta/a$.
 
-*(c)* Even numbers are 2 apart. The allowed stretch has the length $1 + 2\delta/a$. It holds two of them for sure if it is 4 long, so $\delta/a \ge 1.5$.
+*(c)* Even numbers are 2 apart. The allowed stretch has the length $1 + 2\delta/a$. Its two ends do not belong to it. So it holds two even numbers for sure only if it is longer than 4, and $\delta/a > 1.5$.
 
 *(d)* Four values and four unknown numbers (with a constant): $a = 1.37$ MeV, $\delta = 1.25$ MeV, $Z_0 = 28.80$. So $\frac12 + \delta/a = 1.41$. Nickel has $x = -0.80$ and zinc $x = 1.20$. Both are smaller than 1.41 in size, and both last. The next even ones would be 26 and 32, and they lie outside. It agrees. But four numbers always fit four unknowns, so this is no test of the parabola itself.
 
