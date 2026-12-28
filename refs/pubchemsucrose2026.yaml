@@ -9,3 +9,4 @@ open: true
 note: "The density of the solid, 1.59 g/cm³ at 20 °C, and the solubility in water, 2.12 kg/L at 25 °C."
 uses:
   T2/11: "The density of solid sugar."
+  T6/10: "The density of solid sugar, for the surface of a lump and of grains."

@@ -1374,7 +1374,7 @@
     vi: giới hạn do truyền khối
   forms:
     en: [transport limitations]
-  home: T6/10-outside-a-pellet
+  home: T6/10-outside-a-pellet/03-film-pore-and-reaction
   prerequisites: [effectiveness-factor, mass-transfer-coefficient]
 - id: hot-spot
   term:

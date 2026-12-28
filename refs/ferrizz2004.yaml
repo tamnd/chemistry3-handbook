@@ -1,0 +1,13 @@
+key: ferrizz2004
+type: report
+authors: [Robert M. Ferrizz, John N. Stuecker, Joseph Cesarano III, James E. Miller]
+title: "Monolithic Supports with Unique Geometries and Enhanced Mass Transfer"
+publisher: Sandia National Laboratories
+number: SAND2004-0152
+year: 2004
+url: https://www.osti.gov/servlets/purl/918328
+accessed: 2026-12-28
+open: true
+note: "Read in parts: carbon monoxide in air over platinum in the straight channels of a ceramic honeycomb with 400 cells for each square inch, the two slopes in the plot of Arrhenius, the level of the conversion at two flows, and the limit of the Sherwood number for a square channel. No figure is copied, and the way to the catalyst is not told in the handbook."
+uses:
+  T6/10: "Reaction in charge below 250 °C and film in charge above 280 °C in a honeycomb, and what a larger flow does to the level."
