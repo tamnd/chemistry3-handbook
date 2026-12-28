@@ -56,7 +56,7 @@ That sounds odd, and you may own a lamp that does it. In a halogen lamp a little
 
 ## Quartz for watches {#sec:mks-quartz}
 
-In a quartz watch a small fork of quartz swings 32,768 times each second [@wikipediaquartzclock2026]. Quartz cannot be pulled from its melt, because the melt becomes a glass when it cools, and other forms of silica lie between them. In cold water it hardly dissolves. In water far above 100 °C it does. But such water boils away, unless it is held in a closed vessel under pressure.
+In a quartz watch a small fork of quartz swings 32,768 times each second [@wikipediaquartzclock2026]. Quartz cannot be pulled from its melt, because the melt becomes a glass when it cools, and other forms of silica lie between them. In cold water it hardly dissolves. In water much hotter than in a kettle it does. But such water boils away, unless it is held in a closed vessel under pressure.
 
 In 1845 Karl von Schafhäutl got microscopic crystals of quartz in this way. In 1905 Giorgio Spezia reported large ones, and in 1959 there was a plant for them in the United States [@wikipediahydrothermal2026].
 
