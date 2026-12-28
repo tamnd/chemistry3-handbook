@@ -55,7 +55,7 @@ Mỗi dòng cho nghĩa đơn giản của một từ và mục giải thích t�
 | năng lượng ghép đôi | cái giá của việc đặt hai electron vào một orbital | @sec:spn-what-a-pair-costs | pairing energy |
 | spin cao | có nhiều electron độc thân nhất có thể | @sec:spn-two-shops | high spin |
 | spin thấp | kệ dưới đầy trước, bằng những cặp electron | @sec:spn-two-shops | low spin |
-| momen chỉ do spin | nam châm mà các electron độc thân tạo ra, không kể phần của orbital | @sec:spn-staircase | spin-only moment |
+| moment chỉ do spin | nam châm mà các electron độc thân tạo ra, không kể phần của orbital | @sec:spn-staircase | spin-only moment |
 | sự chuyển spin | cùng một chất rắn, khi lạnh thì spin thấp, khi ấm thì spin cao | @sec:spn-white-and-purple | spin crossover |
 | năng lượng bền hoá bởi trường tinh thể | phần mà các electron được lợi khi ngồi trên các kệ chứ không ở mức trung bình | @sec:hmp-count | crystal field stabilization energy |
 | spinel | một oxide có các kim loại nằm trong hai loại hốc | @sec:hmp-holes | spinel |

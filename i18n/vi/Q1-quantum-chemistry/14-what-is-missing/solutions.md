@@ -100,7 +100,7 @@ reviewed_by: ""
 ::: solution exr:mis-three-shares
 *(a)* 0,013; 0,32 và 0,4998.
 
-*(b)* Một nửa, và không. Đó là hai đầu của @fig:mis-two-natural-shares.
+*(b)* Một nửa, và 0. Đó là hai đầu của @fig:mis-two-natural-shares.
 
 *(c)* Năng lượng tính theo *tích* của hai hệ số, không theo phần đóng góp. Hai hệ số là 0,994 và 0,113. Sự ghép mang lại $2 \times 0{,}994 \times 0{,}113 \times 0{,}1813 = 0{,}0406\ E_\mathrm{h}$. Cấu hình thứ hai tốn phần đóng góp của nó nhân với khoảng cách, $0{,}0127 \times 1{,}577 = 0{,}0200\ E_\mathrm{h}$. Hiệu số là $0{,}0206$, tức 0,56 eV.
 :::

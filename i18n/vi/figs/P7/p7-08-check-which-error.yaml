@@ -1,0 +1,8 @@
+"\\textbf{true pH}": "\\textbf{pH thật}"
+"\\textbf{$\\mathrm{Na^+}$, mol/L}": "\\textbf{$\\mathrm{Na^+}$, mol/L}"
+"\\textbf{sample}": "\\textbf{mẫu}"
+"\\textbf{meter}": "\\textbf{máy đo}"
+"good, set for 25 °C": "tốt, chỉnh cho 25 °C"
+"simple, only 10 megohm": "đơn giản, chỉ 10 megaôm"
+"The bulb itself has 100 megohm. A good meter has far more.": "Riêng cái bầu đã có 100 megaôm. Máy đo tốt có nhiều hơn thế rất xa."
+"A table with four rows. A: true pH 13, 1 mole per litre of sodium, 25 degrees, a good meter. B: pH 3, 0.1 of sodium, 25 degrees, a good meter. C: pH 4, 0.1, 5 degrees, a good meter that is set for 25 degrees. D: pH 4, 0.1, 25 degrees, a simple meter with a resistance of 10 megohms.": "Một bảng có bốn hàng. A: pH thật 13, sodium 1 mol trên lít, 25 độ, máy tốt. B: pH 3, sodium 0,1, 25 độ, máy tốt. C: pH 4, sodium 0,1, 5 độ, máy tốt chỉnh cho 25 độ. D: pH 4, sodium 0,1, 25 độ, máy đơn giản có điện trở 10 megaôm."

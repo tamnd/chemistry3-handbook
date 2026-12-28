@@ -81,7 +81,7 @@ Mỗi chương kết thúc bằng phần ghi chú riêng, nơi các khẳng đ�
 
 - *Vì sao lại là hai và ba, mà không bao giờ là kiểu khác?* Tập F7, Đối xứng và lí thuyết nhóm trong hoá học. Cái bảng nhỏ ở phần đầu sách có lí do của nó ở đó.
 - *Nếu kim loại giữ carbon thì sao?* Tập I3. Carbon monoxide đứng cuối hàng của chúng ta, còn ở đó nó mở đầu cho cả một ngành hoá học.
-- *Vì sao nhiều ion có ba dải chứ không phải một?* Tập I6 có phổ và từ tính của những ion nhiều electron d, và phần mà orbital góp thêm vào momen.
+- *Vì sao nhiều ion có ba dải chứ không phải một?* Tập I6 có phổ và từ tính của những ion nhiều electron d, và phần mà orbital góp thêm vào moment.
 - *Một phối tử tìm đường vào bằng cách nào?* Tập I7 đi tiếp từ chỗ Chương 12 dừng lại. Tập P4, Động hoá học, có những định luật tốc độ nằm bên dưới.
 - *Trong người tôi, những kim loại như thế ở đâu?* Tập I4 có sắt của máu và kẽm của các enzyme.
 - *Chuẩn độ một kim loại bằng EDTA như thế nào?* Tập A1, Phân tích định lượng, nơi những phần chia của Chương 10 trở thành một công cụ.

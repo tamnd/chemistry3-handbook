@@ -52,7 +52,7 @@ Phần của các ion mang 0 đến 6 ammonia, theo lượng ammonia tự do. Tr
 Năm lát cắt qua các đường cong của nickel. Từ trái sang phải, mỗi lần ammonia tự do tăng chừng ba lần. Ở lát cắt nào cũng có ba hoặc bốn loại ion thường gặp.
 :::
 
-Hãy đọc bức hình từ trái sang phải. Ion chỉ có nước dần biến mất. Hết quả đồi này đến quả đồi khác nhô lên rồi hạ xuống. Chỗ nào các quả đồi cũng chồm lên nhau. Còn ở đầu bên phải, ammonia thứ sáu đến rất chậm. Ở 1 mol/L ammonia tự do, chỉ 47 phần trăm số ion nickel có đủ sáu, và 44 phần trăm có năm.
+Hãy đọc bức hình từ trái sang phải. Ion chỉ có nước dần biến mất. Hết quả đồi này đến quả đồi khác nhô lên rồi hạ xuống. Chỗ nào các quả đồi cũng chồng lên nhau. Còn ở đầu bên phải, ammonia thứ sáu đến rất chậm. Ở 1 mol/L ammonia tự do, chỉ 47 phần trăm số ion nickel có đủ sáu, và 44 phần trăm có năm.
 
 ## Con số trung bình {#sec:stb-mean}
 
@@ -103,7 +103,7 @@ Vậy không có dung dịch nào mà mọi ion nickel đều mang ba ammonia. �
 Hai bức vẽ mười ion nickel với ba mươi ammonia. Bức bên trái là bức mà phần lớn chúng ta vẽ đầu tiên. Bức bên phải theo đúng các phần.
 :::
 
-Nếu các bước cách nhau xa hơn thì sao? Với en, các hằng số của nickel là 7,66, 6,40 và 4,55. Lúc này ion có hai en lên đến 81 phần trăm, và các quả đồi đứng gần như tách khỏi nhau.
+Nếu các bước cách nhau xa hơn thì sao? Với en, các hằng số của nickel là 7,66; 6,40 và 4,55. Lúc này ion có hai en lên đến 81 phần trăm, và các quả đồi đứng gần như tách khỏi nhau.
 
 ::: figure fig:stb-strong-steps {fig=i2-10-strong-steps-look-different width=1}
 Nickel(II) với en, trong 1 mol/L muối kali ở 30 °C [@bjerrum1945]. Các hằng số càng cách xa nhau thì một ion ở giữa càng có thể gần tinh khiết. Hãy nhìn trục dưới: chuyện này xảy ra ở những nồng độ nhỏ hơn với ammonia rất nhiều.

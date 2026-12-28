@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-06-orbit-adds-something from figs/I2/i2-06-orbit-adds-something.py, function orbit_adds_something; fig:spn-orbit -->
-<metadata id="m3-figure">{"name": "i2-06-orbit-adds-something", "source": "figs/I2/i2-06-orbit-adds-something.py", "function": "orbit_adds_something", "labels": ["fig:spn-orbit"], "sha256": "07d7e10f61611119ebdfe8efc8885e760f1d299c5a00dac20466c7b6a96c8299", "kind": "graph", "sidecar": "a2c37e8823c76aa7f430e6f96809522708476a900e3f6aa4dedaf8d0b31e0eff", "alt": "Bars of the measured moment minus the spin-only moment: chromium(III) minus 0.11, manganese(II) minus 0.03, iron(II) plus 0.59, cobalt(II) plus 1.01, nickel(II) plus 0.35 and copper(II) plus 0.20."}</metadata>
+<metadata id="m3-figure">{"name": "i2-06-orbit-adds-something", "source": "figs/I2/i2-06-orbit-adds-something.py", "function": "orbit_adds_something", "labels": ["fig:spn-orbit"], "sha256": "07d7e10f61611119ebdfe8efc8885e760f1d299c5a00dac20466c7b6a96c8299", "kind": "graph", "sidecar": "4fe9ca0569252d0ef39455bdb1885201ac5ef8fc12cf0df60e1b77945daddfe4", "alt": "Bars of the measured moment minus the spin-only moment: chromium(III) minus 0.11, manganese(II) minus 0.03, iron(II) plus 0.59, cobalt(II) plus 1.01, nickel(II) plus 0.35 and copper(II) plus 0.20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

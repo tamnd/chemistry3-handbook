@@ -111,7 +111,7 @@ From the pair that closes behind; for the first bubble nothing closes; far fewer
 ::: solution exr:trx-who-pays
 1. Behind the bubble a pair closes. In a long piece with much G and C this pair is as firm as the one in front, so the sum is zero. It is only at the border of such a piece that the machine must climb.
 2. Nothing closes yet. The bubble grows from nothing, and the binding of sigma must pay for it.
-3. Fewer. The machine sits there as often as before, but it must pay some 26 kJ/mol more to open this piece. Most of the time it falls off again before it has opened.
+3. Fewer. The machine sits there as often as before, but it must pay about 26.5 kJ/mol more to open this piece. Most of the time it falls off again before it has opened.
 4. The three phosphates push the new bond of the strand forwards. Diphosphate leaves, and it is cut soon after, so the step does not run back.
 :::
 

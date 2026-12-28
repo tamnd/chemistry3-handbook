@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-12-nickel-humps-again from figs/I2/i2-12-electrons.py, function nickel; fig:exg-nickel -->
-<metadata id="m3-figure">{"name": "i2-12-nickel-humps-again", "source": "figs/I2/i2-12-electrons.py", "function": "nickel", "labels": ["fig:exg-nickel"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "graph", "sidecar": "c768c8d8b6be62ff452cdffa17f6b4269a372123067d33f5ca2e177f6973683d", "alt": "Two graphs for manganese to copper. Left the barrier of the exchange of water: 31, 35, 36, 47 and 17 kJ/mol, highest at nickel and lowest at copper. Right the logarithm of the constant for the first en: 2.74, 4.26, 5.5, 7.32 and 10.5, highest at copper."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-nickel-humps-again", "source": "figs/I2/i2-12-electrons.py", "function": "nickel", "labels": ["fig:exg-nickel"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "graph", "sidecar": "b52e4b42b67f8a22d6d32f14659b66ac3dd4a0267adace3ef1d9d4b21754e277", "alt": "Two graphs for manganese to copper. Left the barrier of the exchange of water: 31, 35, 36, 47 and 17 kJ/mol, highest at nickel and lowest at copper. Right the logarithm of the constant for the first en: 2.74, 4.26, 5.5, 7.32 and 10.5, highest at copper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

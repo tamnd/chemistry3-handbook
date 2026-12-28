@@ -1,0 +1,14 @@
+key: sternberg2014
+type: article
+authors: ["Samuel H. Sternberg", "Sy Redding", "Martin Jinek", "Eric C. Greene", "Jennifer A. Doudna"]
+title: "DNA interrogation by the CRISPR RNA-guided endonuclease Cas9"
+journal: "Nature"
+volume: "507"
+issue: "7490"
+year: 2014
+pages: "62-67"
+doi: 10.1038/nature13011
+open: true
+note: "Read in parts: the search, the two life times, the opening of the helix and what happens after the cut."
+uses:
+  B3/14: "The protein finds its place by chance hits, looks for the fixed letters first, opens the helix from there, and uses no ATP."

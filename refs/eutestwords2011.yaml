@@ -1,0 +1,11 @@
+key: eutestwords2011
+type: web
+title: "Commission Regulation (EU) No 286/2011 of 10 March 2011 amending Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures"
+publisher: "European Union"
+year: 2011
+url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011R0286"
+accessed: 2026-12-28
+open: true
+note: "Read: Annex, points 4.1.2.9.1 to 4.1.2.9.5, on rapid degradability."
+uses:
+  T3/08: "The pass marks 60 and 70 percent, the window of ten days, and the sentence that a fail does not mean that a substance lasts."

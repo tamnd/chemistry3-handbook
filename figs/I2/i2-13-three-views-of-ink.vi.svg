@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-13-three-views-of-ink from figs/I2/i2-13-ink.py, function views; fig:wrk-three-views -->
-<metadata id="m3-figure">{"name": "i2-13-three-views-of-ink", "source": "figs/I2/i2-13-ink.py", "function": "views", "labels": ["fig:wrk-three-views"], "sha256": "8534d33e94d1a702b6e68a8bb2d019298503583abf2bb3d46b7e859c0698a5d7", "kind": "three-views", "sidecar": "8afb487904acdfbbd23aff5d022099445356027f21afa995af56074ae11e9174", "alt": "Three panels. Left: a dark line of ink on paper. Middle: an iron ion with the charge 3+ between two flat rings that hold it with two oxygen atoms each, and two more places with a question mark. Right: a wave of light, and an arrow for an electron from the ligand to the iron."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-three-views-of-ink", "source": "figs/I2/i2-13-ink.py", "function": "views", "labels": ["fig:wrk-three-views"], "sha256": "8534d33e94d1a702b6e68a8bb2d019298503583abf2bb3d46b7e859c0698a5d7", "kind": "three-views", "sidecar": "cb8f98948b6b2c21c6e09ec794ed77c8251e9390e9780dd632f3ea3fdae0b306", "alt": "Three panels. Left: a dark line of ink on paper. Middle: an iron ion with the charge 3+ between two flat rings that hold it with two oxygen atoms each, and two more places with a question mark. Right: a wave of light, and an arrow for an electron from the ligand to the iron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

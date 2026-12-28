@@ -13,5 +13,7 @@ accessed: 2026-12-23
 open: true
 note: "Public domain in the United States. Table 6.2-2 has the solubility of oxygen in fresh water, computed with equations of Benson and Krause."
 uses:
-  E2/08: "The oxygen that clean water can hold, by temperature and pressure."
   A3/11: "9.09 mg/L of oxygen in clean water at 20 °C."
+  E2/08: "The oxygen that clean water can hold, by temperature and pressure."
+  E3/12: "8.26 mg/L of oxygen in clean water at 25 °C, against the oxygen that a litre of vinegar needs."
+  T3/08: "9.09 mg/L of oxygen in clean water at 20 °C."

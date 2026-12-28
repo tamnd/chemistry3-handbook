@@ -30,7 +30,7 @@ The second mark sits on the tails. An enzyme takes the acetyl group of acetyl-Co
 
 What does the loss of a plus do? The first 20 units of H4 have eight plus charges. Three acetyl groups leave five. The tail holds the DNA next door less well, and the heap becomes looser. The bead itself stays: most of its hold comes from the folded middle and not from the tails [@fenley2010]. The second effect is as important. Some proteins have a pocket that fits an acetylated lysine, and they come and bring others with them. So the mark is a change of charge *and* a sign to read.
 
-Do not take the marks for a second code that decides all. Often it is open whether a mark opens a page, or whether it is left there because the page was open. Acetyl groups are put on and taken off all the time. Chapter 6 says who reads.
+Do not take the marks for a second code that decides all. Often it is open whether a mark opens a page, or whether it is left there because the page was open. Acetyl groups are put on and taken off all the time. Chapter 6 shows what the reading needs.
 
 ## A mark that is copied {#sec:pkg-copied}
 

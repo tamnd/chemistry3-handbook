@@ -1,0 +1,1 @@
+- Safety: washing-up liquid for washing by hand is a material of home labs now, only in the labs of volume P8, from the level undergraduate on, with at most 30 mL for one run. All other cleaning products stay forbidden, and no person with training in safety has reviewed the row.

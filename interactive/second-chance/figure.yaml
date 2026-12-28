@@ -1,0 +1,55 @@
+# B3, chapter 9. Computed: a nearly right partner falls off 100 times as fast as a right one, and both go on equally fast. The rates are invented. The still picture is figs/B3/b3-09-second-chance.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: fall
+    label: {en: "Right ones that fall off in each test, of 10", vi: "Số RNA đúng rơi ra trong mỗi lần thử, trên 10"}
+    min: 1
+    max: 9
+    step: 1
+    start: 5
+readout:
+  - key: right
+    label: {en: "Right ones left", vi: "Số RNA đúng còn lại"}
+    digits: 0
+  - key: near
+    label: {en: "Nearly right ones left", vi: "Số RNA gần đúng còn lại"}
+    digits: 2
+  - key: one
+    label: {en: "Right ones for each nearly right one", vi: "Số RNA đúng ứng với mỗi RNA gần đúng"}
+    digits: 0
+  - key: gtp
+    label: {en: "GTP paid so far", vi: "Số GTP đã trả"}
+    digits: 0
+say:
+  s1:
+    en: "Of each kind 10,000 come. Nothing is tested yet. How many errors will be left after two tests?"
+    vi: "Mỗi loại có 10.000 RNA đến. Chưa có gì được thử. Sau hai lần thử sẽ còn bao nhiêu lỗi?"
+  s2:
+    en: "First test. A nearly right one falls off 100 times as fast, so few of them are left."
+    vi: "Lần thử thứ nhất. RNA gần đúng rơi ra nhanh gấp 100 lần, nên chỉ còn lại ít."
+  s3:
+    en: "Payment. Each one that is still there costs a GTP, right or not. Now there is no way back into the first room."
+    vi: "Trả giá. Mỗi RNA còn lại tốn một GTP, dù đúng hay không. Giờ không còn đường quay lại phòng thứ nhất."
+  s4:
+    en: "Second test. The same three pairs are tested once more, and the two shares are multiplied. A number below 1 is a mean."
+    vi: "Lần thử thứ hai. Ba cặp chữ ấy được thử lại, và hai tỉ lệ nhân với nhau. Số nhỏ hơn 1 là số trung bình."
+  s5:
+    en: "The bill. Now move the second slider: a patient machine loses more right ones and makes fewer errors, and it pays more."
+    vi: "Hóa đơn. Giờ hãy kéo thanh trượt thứ hai: máy kiên nhẫn mất nhiều RNA đúng hơn, mắc ít lỗi hơn và phải trả nhiều hơn."
+# From a second program (Python): shares p = (10 - s)/10 and q = (10 - s)/(10 - s + 100 s) of 10,000.
+checks:
+  - in: {step: 1, fall: 5}
+    out: {right: 10000, near: 10000, one: 1, gtp: 0, say: s1}
+  - in: {step: 2, fall: 5}
+    out: {right: 5000, near: 99.009901, one: 50.5, gtp: 0, say: s2}
+  - in: {step: 3, fall: 2}
+    out: {right: 8000, near: 384.6153846154, one: 20.8, gtp: 8384.6153846154, say: s3}
+  - in: {step: 5, fall: 5}
+    out: {right: 2500, near: 0.98029605, one: 2550.25, gtp: 5099.0099, say: s5}
+  - in: {step: 5, fall: 9}
+    out: {right: 100, near: 0.01231829, one: 8118.01, gtp: 1011.0987791343, say: s5}

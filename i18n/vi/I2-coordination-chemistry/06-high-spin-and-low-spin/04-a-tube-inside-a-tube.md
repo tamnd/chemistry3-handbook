@@ -48,18 +48,18 @@ của tần số $f$ của máy, với $c$ tính bằng $\unit{mol/cm^3}$ và $\
 *Độ cảm từ.* Theo định luật,
 $$\chi_\mathrm{m} = \frac{3}{4\pi} \times \frac{\qty{0.370e-6}{}}{\qty{2.0e-5}{}} = \qty{4.42e-3}{}\ \unit{cm^3/mol}.$$
 
-*Momen.* $2{,}828 \times \sqrt{0{,}00442 \times 287} = 3{,}18$. Đó là giá trị của nickel(II) với hai electron độc thân, như trong @ex:spn-nickel-too-high.
+*Moment.* $2{,}828 \times \sqrt{0{,}00442 \times 287} = 3{,}18$. Đó là giá trị của nickel(II) với hai electron độc thân, như trong @ex:spn-nickel-too-high.
 
-*Con số ấy nói gì.* Các số trong ví dụ này không đọc từ một phổ nào. Chúng tôi đi ngược lại, tính độ dời từ số đo trên bột năm 1929. Độ dời thật cũng cỡ như vậy: trong một bài báo năm 2025, ba phức của nickel, sắt và manganese làm vạch dời 0,07, 0,17 và 0,30 ppm, và từ đó các tác giả tìm ra momen 3,1, 5,0 và 5,9 [@skavenborg2025].
+*Con số ấy nói gì.* Các số trong ví dụ này không đọc từ một phổ nào. Chúng tôi đi ngược lại, tính độ dời từ số đo trên bột năm 1929. Độ dời thật cũng cỡ như vậy: trong một bài báo năm 2025, ba phức của nickel, sắt và manganese làm vạch dời 0,07, 0,17 và 0,30 ppm, và từ đó các tác giả tìm ra moment 3,1, 5,0 và 5,9 [@skavenborg2025].
 :::
 
-Ba momen trong bài báo ấy nói gì? Hai electron độc thân, bốn và năm. Cả ba ion hoặc có spin cao, hoặc không có gì để chọn.
+Ba moment trong bài báo ấy nói gì? Hai electron độc thân, bốn và năm. Cả ba ion hoặc có spin cao, hoặc không có gì để chọn.
 
 ::: remark
-**Sai số nằm ở đâu.** Momen tỉ lệ với căn bậc hai của độ dời, nên nồng độ sai 4 % thì momen chỉ sai 2 %. Ở đây các lớp đầy cũng đẩy ra, và ta hiệu chỉnh chúng như trước. Đáng ngại hơn là một phức tan rã trong dung dịch. Khi đó các vạch vẫn báo cáo trung thực, nhưng về một thứ không còn là chất trong lọ nữa.
+**Sai số nằm ở đâu.** Moment tỉ lệ với căn bậc hai của độ dời, nên nồng độ sai 4 % thì moment chỉ sai 2 %. Ở đây các lớp đầy cũng đẩy ra, và ta hiệu chỉnh chúng như trước. Đáng ngại hơn là một phức tan rã trong dung dịch. Khi đó các vạch vẫn báo cáo trung thực, nhưng về một thứ không còn là chất trong lọ nữa.
 :::
 
-Còn một cách dùng nữa. Nếu đã biết kim loại và momen của nó, ta có thể dùng định luật theo chiều ngược lại để tìm *nồng độ* từ độ dời. Người ta đã làm như vậy với ion của các lanthanide trong mẫu mô [@hingorani2013].
+Còn một cách dùng nữa. Nếu đã biết kim loại và moment của nó, ta có thể dùng định luật theo chiều ngược lại để tìm *nồng độ* từ độ dời. Người ta đã làm như vậy với ion của các lanthanide trong mẫu mô [@hingorani2013].
 
 ::: figure fig:spn-check-shift {fig=i2-06-check-read-the-shift width=1}
 Hai dung dịch, đều có 20 mmol/L và ở cùng nhiệt độ. Vạch nhỏ là của ống trong, vạch cao là của ống ngoài. Một dung dịch chứa nickel(II), dung dịch kia chứa manganese(II).

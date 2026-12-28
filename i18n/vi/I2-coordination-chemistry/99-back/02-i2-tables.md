@@ -69,11 +69,11 @@ Khe tính bằng cm⁻¹ và bằng kJ/mol, cùng bước sóng tương ứng. �
 | $\ce{[CoBr4]^2-}$ | tứ diện | 2 900 | 35 | 3 448 |
 | $\ce{[CoI4]^2-}$ | tứ diện | 2 700 | 32 | 3 704 |
 
-## Momen từ {#sec:i2-table-moments}
+## Moment từ {#sec:i2-table-moments}
 
-Tính từ lực hút lên một chất bột, theo một bảng năm 1929 [@ict1929]. Các momen ghi bằng magneton Bohr, và chúng tôi tự tính chúng. Cột cuối là giá trị mà các spin sẽ cho nếu chỉ có chúng góp phần (@law:spn-spin-only).
+Tính từ lực hút lên một chất bột, theo một bảng năm 1929 [@ict1929]. Các moment ghi bằng magneton Bohr, và chúng tôi tự tính chúng. Cột cuối là giá trị mà các spin sẽ cho nếu chỉ có chúng góp phần (@law:spn-spin-only).
 
-| Muối | Electron độc thân | Momen | Chỉ do spin |
+| Muối | Electron độc thân | Moment | Chỉ do spin |
 | --- | --- | --- | --- |
 | $\ce{(NH4)2[Mn(H2O)6](SO4)2}$ | 5 | 5,94 ở 14,9 K; 5,89 ở 289,8 K | 5,92 |
 | $\ce{(NH4)2[Fe(H2O)6](SO4)2}$ | 4 | 5,00 ở 14,6 K; 5,49 ở 290,4 K | 4,90 |
@@ -86,7 +86,7 @@ Tính từ lực hút lên một chất bột, theo một bảng năm 1929 [@ict
 
 ## Nhiệt của các ion trong nước {#sec:i2-table-heats}
 
-Nhiệt mà một mol ion ở thể khí toả ra khi đi vào nước, tính bằng kJ/mol, trên một thang mà bước ấy của $\ce{H+}$ bằng không [@wagman1968; @wagman1969; @parker1971]. Bướu là khoảng cách từ giá trị ấy đến các đường thẳng đi qua calcium, manganese và kẽm (@sec:hmp-eight).
+Nhiệt mà một mol ion ở thể khí toả ra khi đi vào nước, tính bằng kJ/mol, trên một thang mà bước ấy của $\ce{H+}$ bằng 0 [@wagman1968; @wagman1969; @parker1971]. Bướu là khoảng cách từ giá trị ấy đến các đường thẳng đi qua calcium, manganese và kẽm (@sec:hmp-eight).
 
 | Ion | Electron d | Nhiệt | Bướu |
 | --- | --- | --- | --- |
@@ -295,7 +295,7 @@ Mỗi dòng có một ý nghe như đúng, điều thật sự đúng, và cái 
 | Có từ tính nghĩa là giống cái đinh. | Lực hút yếu hơn nhiều, và nó mất khi lấy nam châm đi. | @mis:spn-like-iron-metal |
 | Phối tử mạnh ghép cặp hết mọi thứ. | Với ba electron thì không có gì để ghép cặp. | @mis:spn-strong-pairs-all |
 | Bướu là độ mạnh của liên kết. | Nó là một phần nhỏ nằm trên một lượng nhiệt lớn. | @mis:hmp-hump-holds |
-| Năng lượng bền hoá bằng không nghĩa là không có khe. | Phần được và phần mất triệt tiêu nhau, còn khe thì vẫn ở đó. | @mis:hmp-zero-no-gap |
+| Năng lượng bền hoá bằng 0 nghĩa là không có khe. | Phần được và phần mất triệt tiêu nhau, còn khe thì vẫn ở đó. | @mis:hmp-zero-no-gap |
 | Đồng có bốn láng giềng là do điện tích. | Nó có sáu, trong đó hai láng giềng ở xa hơn. | @mis:hmp-four-from-charge |
 | Trường tinh thể là sai. | Nó đếm giỏi và giải thích kém. Hãy dùng nó để đếm. | @mis:mlo-forget-the-crystal-field |
 | Số oxi hoá là điện tích trên kim loại. | Nó là kết quả đếm theo một quy tắc. | @mis:mlo-number-is-charge |

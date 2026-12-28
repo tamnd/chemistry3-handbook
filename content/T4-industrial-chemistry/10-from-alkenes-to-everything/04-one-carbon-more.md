@@ -42,7 +42,7 @@ Propene has two different ends (@fig:ole-straight-or-branched). When the $\ce{CH
 One propene, two aldehydes. The new carbon atom is marked. Both products are $\ce{C4H8O}$.
 :::
 
-Does nature prefer one? The branched one lies a little deeper, by about 9 kJ/mol in the tables [@linstrom2026]. But the straight one is worth more, because the usual softeners are built from it. So once more the plant wants the product that is *not* the most stable, and once more the catalyst has to do it.
+Does nature prefer one? The branched one lies a little deeper, by 4 to 11 kJ/mol in the tables, for the measurements do not agree well [@linstrom2026]. But the straight one is worth more, because the usual softeners are built from it. So once more the plant wants the product that is *not* the most stable, and once more the catalyst has to do it.
 
 The number that the trade watches is the *ratio of straight to branched*. If the ratio is $r$, the straight share is
 
@@ -68,7 +68,7 @@ Five stations around one rhodium atom, for the straight product. L stands for th
 4. A hydrogen molecule comes. It splits, and its two atoms bind to the metal.
 5. One of them goes to the chain. The aldehyde leaves, and the other one stays. The metal has its hydrogen atom again.
 
-Steps 2 and 3 are the same idea twice: a guest slips into a bond that the metal holds. You know it from the plastics. At the metal of a Ziegler catalyst an ethene slips in, again and again (@sec:tac-four-frames). Here a hydrogen slips, then a carbon monoxide, and then hydrogen ends the game. Two chemists, Richard Heck and David Breslow, wrote this cycle down in the early 1960s for cobalt [@wikipediahydroformylation2026]. A later volume, I3, counts the electrons at each station and shows why five is the right number.
+Steps 2 and 3 are the same idea twice: a guest slips into a bond that the metal holds. You know it from the plastics. At the metal of a Ziegler catalyst an ethene slips in, again and again (@sec:tac-four-frames). Here a hydrogen slips, then a carbon monoxide, and then hydrogen ends the game. Two chemists, Richard Heck and David Breslow, wrote this cycle down in the early 1960s for cobalt [@wikipediahydroformylation2026]. A later volume, I3, counts the electrons at each station.
 
 ## Large helpers {#sec:ole-bulky}
 
@@ -95,7 +95,7 @@ One rhodium atom goes round millions of times. How often, is its *turnover numbe
 
 *The numbers.* One part in a million: 1 g, or 150 dollars for each tonne of butanal. One part in a hundred million: 0.01 g, or 1.50 dollars.
 
-*And how many turns is that?* One tonne of butanal is $10^6/72.11 = 13\,900$ mol, and 1 g of rhodium is $1/102.9 = 0.0097$ mol. So with a loss of one part in a million each atom has made 1.4 million molecules before it got lost. With one in a hundred million it made 140 million.
+*And how many turns is that?* One tonne of butanal is $10^6/72.11 = 13{,}900$ mol, and 1 g of rhodium is $1/102.9 = 0.0097$ mol. So with a loss of one part in a million each atom has made 1.4 million molecules before it got lost. With one in a hundred million it made 140 million.
 
 *Look back.* A catalyst that turns a million times sounds wonderful, and it is still too dear. The number to watch is not the metal in the tank. It is the metal in the product.
 :::
@@ -109,7 +109,7 @@ The cost of the lost metal for one tonne of product. Both scales go in steps of 
 How do you keep a dissolved metal at home, when the product is a liquid too? You can boil the product off and leave the metal behind. For butanal this works. Or you use a trick that everybody knows from the kitchen: oil and water.
 
 ::: figure fig:ole-water-keeps-the-metal {fig=t4-10-water-keeps-the-metal width=1}
-Two layers. The helpers carry groups that love water, so the metal stays in the water. The product floats on top and can be drawn off. Drawn as beads, not to scale.
+Two layers. The helpers carry charged groups that dissolve in water, so the metal stays in the water. The product floats on top and can be drawn off. Drawn as beads, not to scale.
 :::
 
 Give the helpers groups with a charge, and the metal with its helpers dissolves in *water*. Propene comes in, meets the metal, and butanal goes out into its own layer (@fig:ole-water-keeps-the-metal). In 1984 a plant in Oberhausen began to work like that. It was enlarged up to 500,000 t a year, its ratio is near 96 to 4, and less than one part in a thousand million of rhodium gets lost [@wikipediahydroformylation2026]. In our example this is 15 cents for a tonne.

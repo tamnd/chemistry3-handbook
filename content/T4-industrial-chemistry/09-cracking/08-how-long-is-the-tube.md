@@ -23,7 +23,7 @@ How long must the tube of a cracker be? That sounds like a question for an engin
 
 ## What the line says {#sec:crk-line-says}
 
-The points are $1000/T$ = 1.028, 0.977, 0.932, 0.890 and 0.852, with $\ln k$ = −2.18, −0.54, 0.95, 2.31 and 3.55. The line falls by 5.73 while $1000/T$ grows by 0.175. So the slope is $-32.7$ in thousands of kelvin, and $E_\mathrm{a} = 32\,700\times8.314 = 272$ kJ/mol. That has to come out, because the model was made with it.
+The points are $1000/T$ = 1.028, 0.977, 0.932, 0.890 and 0.852, with $\ln k$ = −2.18, −0.54, 0.95, 2.31 and 3.55. The line falls by 5.73 while $1000/T$ grows by 0.175. So the slope is $-32.7$ in thousands of kelvin, and $E_\mathrm{a} = 32{,}700\times8.314 = 272$ kJ/mol. That has to come out, because the model was made with it.
 
 60 percent reacted means 40 percent left. So $kt = \ln(1/0.4) = 0.916$.
 
@@ -37,6 +37,6 @@ A house, a bus and a car. A hundred degrees make the tube more than ten times sh
 
 ## What the line does not say {#sec:crk-line-does-not-say}
 
-At 800 °C and 2 bar the equilibrium stands at 67 percent. 60 percent is close below it, and there the way back is strong. So the tube has to be longer than 35 m. How much longer? @eq:crk-first-order cannot tell you. The moving picture @fig:crk-stop-in-time can: at 800 °C it needs about 0.46 s, with its steam and its soot.
+At 800 °C and 2 bar the equilibrium without steam stands at 59 percent. So dry ethane never gets to 60 percent there, however long the tube is. With half a molecule of steam for each ethane it can go to 65 percent. That is close above 60, and there the way back is strong. So the tube has to be longer than 35 m. How much longer? @eq:crk-first-order cannot tell you. The moving picture @fig:crk-stop-in-time can: at 800 °C it needs about 0.59 s, with its steam and its soot. That is 59 m.
 
 And one more doubt. Did the gas run at 850 °C all the way? It came in at 600. It got hot on the way, and the reaction ate a good part of the heat. An engineer cuts the tube into short pieces and computes one after the other. The idea is the same as yours, with more paper.

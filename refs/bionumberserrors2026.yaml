@@ -1,0 +1,11 @@
+key: bionumberserrors2026
+type: web
+title: "Cell Biology by the Numbers: What is the error rate in transcription and translation?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-is-the-error-rate-in-transcription-and-translation/
+accessed: 2026-12-28
+open: true
+note: "Ranges of error rates, and a count of wrong amino acids for a protein of usual length."
+uses:
+  B3/09: "The ladder of errors, from the copy to the word."

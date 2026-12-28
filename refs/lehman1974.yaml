@@ -1,0 +1,15 @@
+key: lehman1974
+type: article
+authors: ["I. R. Lehman"]
+title: "DNA ligase: structure, mechanism, and function"
+journal: "Science"
+volume: "186"
+number: "4166"
+year: 1974
+pages: "790-797"
+doi: 10.1126/science.186.4166.790
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/11: "The three steps of a ligase, and what they cost."

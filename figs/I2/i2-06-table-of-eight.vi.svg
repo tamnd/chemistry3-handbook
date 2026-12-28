@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure i2-06-table-of-eight from figs/I2/i2-06-table-of-eight.py, function table_of_eight; fig:spn-table -->
-<metadata id="m3-figure">{"name": "i2-06-table-of-eight", "source": "figs/I2/i2-06-table-of-eight.py", "function": "table_of_eight", "labels": ["fig:spn-table"], "sha256": "0709bf504d44a9162865d4658c3d388471bd99e96ab4468570040805c23fc154", "kind": "drawing", "sidecar": "d0eb081107daa4da662635943f61a392e3113fb6d6d4453cebe4844b20371e17", "alt": "A table with eight salts, the metal, its d electrons, the single electrons, the spin-only moment and the measured moment: copper sulfate 1.73 and 1.93, nickel 2.83 and 3.18, chromium 3.87 and 3.76, cobalt 3.87 and 4.88, iron(II) 4.90 and 5.20, manganese 5.92 and 5.89, iron(III) alum 5.92 and 5.89, iron(III) with cyanide 1.73 and 2.40."}</metadata>
+<metadata id="m3-figure">{"name": "i2-06-table-of-eight", "source": "figs/I2/i2-06-table-of-eight.py", "function": "table_of_eight", "labels": ["fig:spn-table"], "sha256": "0709bf504d44a9162865d4658c3d388471bd99e96ab4468570040805c23fc154", "kind": "drawing", "sidecar": "4701e21d43b2f1b700a616183d59d5b09a781aa8fa36c56c513adf3bc903a900", "alt": "A table with eight salts, the metal, its d electrons, the single electrons, the spin-only moment and the measured moment: copper sulfate 1.73 and 1.93, nickel 2.83 and 3.18, chromium 3.87 and 3.76, cobalt 3.87 and 4.88, iron(II) 4.90 and 5.20, manganese 5.92 and 5.89, iron(III) alum 5.92 and 5.89, iron(III) with cyanide 1.73 and 2.40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

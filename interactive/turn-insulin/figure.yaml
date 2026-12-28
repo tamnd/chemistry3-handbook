@@ -1,0 +1,49 @@
+# B3, chapter 11. The insulin of a pig, entry 4INS: the atoms CA of chain A (21) and chain B (30), and the six sulfur atoms of the three bridges, from
+# data/B3/scissors-and-insulin/extract/insulin.csv. The still picture with the letters is figs/B3/b3-11-pig-ox-human.py. The distance is that of the nearest of the three places in front of the middle.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: front
+    label: {en: "The nearest of the three stands in front of the middle by", vi: "Chỗ gần nhất trong ba chỗ đứng trước điểm giữa"}
+    unit: "Å"
+    digits: 1
+say:
+  a8:
+    en: "Nearest to you is place 8 of chain A. People and pigs have threonine there, and cattle have alanine."
+    vi: "Gần bạn nhất là vị trí 8 của chuỗi A. Ở người và lợn đó là threonine, ở bò là alanine."
+  a10:
+    en: "Nearest to you is place 10 of chain A. People and pigs have isoleucine there, and cattle have valine."
+    vi: "Gần bạn nhất là vị trí 10 của chuỗi A. Ở người và lợn đó là isoleucine, ở bò là valine."
+  b30:
+    en: "Nearest to you is place 30 of chain B, the last one. People have threonine there, and pigs and cattle have alanine."
+    vi: "Gần bạn nhất là vị trí 30 của chuỗi B, vị trí cuối cùng. Ở người đó là threonine, ở lợn và bò là alanine."
+# The place in front is the one with the largest z after the turn and the tilt. Computed again in Python.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {front: 4.9, say: a8}
+  - in: {turn: 90, tilt: 0}
+    out: {front: 4.0, say: a10}
+  - in: {turn: -90, tilt: 0}
+    out: {front: 14.9, say: b30}
+  - in: {turn: 180, tilt: 0}
+    out: {front: -0.10000000000000182, say: b30}
+  - in: {turn: 30, tilt: 40}
+    out: {front: 10.211786074616754, say: a8}
+  - in: {turn: 0, tilt: 90}
+    out: {front: 12.2, say: a8}
+  - in: {turn: -60, tilt: -45}
+    out: {front: 6.048434793705858, say: b30}
+  - in: {turn: 0, tilt: -90}
+    out: {front: -4.4, say: b30}

@@ -291,7 +291,7 @@ ionization energy of one molecule: năng lượng ion hoá của một phân t�
 energy of motion of an electron that leaves: động năng của electron bay ra
 difference of the two ways in the machine: hiệu hai quãng đường ánh sáng trong máy
 optical depth at one wavenumber: độ sâu quang học tại một số sóng
-debye, the unit of a dipole: debye, đơn vị của momen lưỡng cực
+debye, the unit of a dipole: debye, đơn vị của moment lưỡng cực
 place of a spring, counted in its own width: vị trí của lò xo, tính theo bề rộng riêng của nó
 stretching constant of a turning molecule, as a frequency: hằng số giãn của phân tử đang quay, viết dưới dạng tần số
 strength of the cubic part of a valley: hệ số của phần bậc ba trong giếng thế
@@ -1224,3 +1224,60 @@ changes of air in one hour: số lần thay không khí trong một giờ
 mass of vapour in a volume of air: khối lượng hơi trong một thể tích không khí
 vapour pressure of a liquid: áp suất hơi của một chất lỏng
 pressure of the air: áp suất của không khí
+chance of a chain to grow: xác suất mạch dài thêm
+share of the mass in chains of one length: phần khối lượng của các mạch cùng độ dài
+share of product in a mixture by mass: phần sản phẩm trong hỗn hợp theo khối lượng
+heat to dry one kilogram of product: nhiệt để sấy một kilôgam sản phẩm
+number of electrons for one molecule of product: số electron cho một phân tử sản phẩm
+voltage of a whole cell: điện áp của cả bình điện phân
+voltage at which current and reagent burn the same fuel: điện áp mà tại đó dòng điện và chất phản ứng đốt cùng lượng nhiên liệu
+share of a current that does the job: phần dòng điện làm được việc
+best depth of a vessel for light: độ sâu tốt nhất của bình chiếu sáng
+energy of fuel behind one mole of electrons from a reagent: năng lượng nhiên liệu đứng sau một mol electron của chất phản ứng
+
+# M2 Solid State Chemistry
+
+edge of the cell: cạnh của ô mạng
+second edge of the cell: cạnh thứ hai của ô mạng
+third edge of the cell: cạnh thứ ba của ô mạng
+angle of the cell between b and c: góc của ô mạng giữa b và c
+angle of the cell between a and c: góc của ô mạng giữa a và c
+angle of the cell between a and b: góc của ô mạng giữa a và b
+place along the first edge as a share of it: vị trí dọc cạnh thứ nhất, tính theo phần của cạnh
+place along the second edge as a share of it: vị trí dọc cạnh thứ hai, tính theo phần của cạnh
+place along the third edge as a share of it: vị trí dọc cạnh thứ ba, tính theo phần của cạnh
+number of formula units in one cell: số đơn vị công thức trong một ô mạng
+volume of the cell: thể tích ô mạng
+density of a crystal: khối lượng riêng của tinh thể
+first Miller index: chỉ số Miller thứ nhất
+second Miller index: chỉ số Miller thứ hai
+third Miller index: chỉ số Miller thứ ba
+distance between neighbouring planes of a set: khoảng cách giữa hai mặt kề nhau của một họ mặt
+packing fraction: độ chặt khít
+radius of a positive ion: bán kính của ion dương
+radius of a negative ion: bán kính của ion âm
+structure factor, counted in electrons: thừa số cấu trúc, tính theo số electron
+strength with which an atom scatters, counted in electrons: độ mạnh tán xạ của một nguyên tử, tính theo số electron
+nearest distance of two ions in a crystal: khoảng cách gần nhất giữa hai ion trong tinh thể
+electrostatic energy of one mole of pairs of charges times their distance: năng lượng tĩnh điện của một mol cặp điện tích nhân với khoảng cách
+length over which the push of two ions falls by the factor e: độ dài mà trên đó lực đẩy của hai ion giảm e lần
+bulk modulus: môđun nén khối
+energy of one orbital in a chain: năng lượng của một orbital trong chuỗi
+link between two neighbours in a chain: độ ghép giữa hai orbital kề nhau trong chuỗi
+counter of the waves in a chain: số đếm sóng trong chuỗi
+width of a band: bề rộng của vùng năng lượng
+band gap: vùng cấm
+density of states: mật độ trạng thái
+electric conductivity of a solid: độ dẫn điện của chất rắn
+share of the sites that are empty: phần vị trí bị trống
+enthalpy of one mole of Schottky pairs: enthalpy của một mol cặp Schottky
+enthalpy of one mole of Frenkel pairs: enthalpy của một mol cặp Frenkel
+what is missing or too much in a formula: phần thiếu hoặc thừa trong công thức
+share in a formula that is not whole: phần trong công thức không nguyên
+diffusion coefficient in a solid: hệ số khuếch tán trong chất rắn
+tries of an ion to hop in one second: số lần ion thử nhảy trong một giây
+hops of an ion in one second: số lần ion nhảy trong một giây
+height of the hill between two sites: độ cao của rào giữa hai vị trí
+tolerance factor of Goldschmidt: thừa số dung sai Goldschmidt
+place of the oxygen in a spinel: vị trí của oxygen trong spinel
+temperature at which a solid changes into another: nhiệt độ mà tại đó chất rắn chuyển sang dạng khác

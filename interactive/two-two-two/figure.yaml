@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 5
   - key: quarter
-    label: {en: "Quarter turns of the right body, the mirror image", vi: "Số lần quay góc vuông của khối bên phải, ảnh gương"}
+    label: {en: "Quarter turns of the right body, the mirror image", vi: "Số lần quay một phần tư vòng của khối bên phải, là ảnh trong gương"}
     min: 0
     max: 3
     step: 1
@@ -36,10 +36,10 @@ readout:
 say:
   same:
     en: "Each corner has the same colour as at the left. Form and mirror image are one and the same thing."
-    vi: "Mỗi đỉnh có cùng màu với khối bên trái. Dạng này và ảnh gương của nó là cùng một vật."
+    vi: "Mỗi đỉnh có cùng màu với khối bên trái. Dạng này và ảnh trong gương của nó là cùng một thứ."
   more:
     en: "Some corners differ. Turn the right body by one more quarter."
-    vi: "Một vài đỉnh còn khác nhau. Hãy quay khối bên phải thêm một góc vuông."
+    vi: "Một vài đỉnh còn khác nhau. Hãy quay khối bên phải thêm một phần tư vòng."
   hand:
     en: "Some corners differ, and no turn makes the two bodies equal. They are a left and a right hand."
     vi: "Một vài đỉnh khác nhau, và không phép quay nào làm cho hai khối giống nhau. Chúng như tay trái và tay phải."

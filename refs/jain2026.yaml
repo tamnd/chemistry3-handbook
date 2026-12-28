@@ -1,0 +1,13 @@
+key: jain2026
+type: article
+authors: ["Miten Jain", "Robin Abu-Shumays", "Hugh E. Olsen", "Mark Akeson"]
+title: "Development and Application of Nanopore Direct RNA Sequencing"
+journal: "Chemical Reviews"
+volume: "126"
+year: 2026
+pages: "13124-13173"
+doi: "10.1021/acs.chemrev.6c00374"
+open: true
+note: "Read in parts, as PMC13857512."
+uses:
+  B3/13: "The changed CsgG pore, the motor protein, the current and the number of pores."

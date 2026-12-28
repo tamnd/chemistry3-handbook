@@ -16,7 +16,7 @@ Trong ảnh bên trái, nước của phần não lành và nước của chỗ 
 
 ## Vì sao là kim loại này? {#sec:wrk-why-gadolinium}
 
-Gadolinium(III) không thuộc khối d. Nó có bảy electron trong bảy orbital f, mỗi orbital một electron, tất cả cùng spin. Không ion nào có được nhiều hơn thế. Theo quy tắc của Chương 6 (@law:spn-spin-only), momen từ của nó là
+Gadolinium(III) không thuộc khối d. Nó có bảy electron trong bảy orbital f, mỗi orbital một electron, tất cả cùng spin. Không ion nào có được nhiều hơn thế. Theo quy tắc của Chương 6 (@law:spn-spin-only), moment từ của nó là
 
 <!-- chb:allow I001 7,94 là số thập phân có dấu phẩy, công thức giống hệt bản tiếng Anh -->
 $$\sqrt{7 \times 9} = \sqrt{63} = 7{,}94$$
@@ -30,10 +30,10 @@ Nhưng gadolinium(III) ở dạng ion tự do thì gây hại. Nó to gần bằ
 ## Tám tay và một cửa sổ mở {#sec:wrk-window}
 
 ::: figure fig:wrk-cage {fig=i2-13-seven-spins-and-one-water width=1 interactive=nine-neighbours-turn}
-Gadolinium(III) với một phối tử vòng, từ một tinh thể đã đo [@janicki2019]. Bên dưới là bốn nitrogen của vòng, bên trên là bốn oxygen của các cánh tay, và trên cùng là một phân tử nước. Các con số là khoảng cách tính bằng picômét. Hãy quay nó và tìm cửa sổ.
+Gadolinium(III) với một phối tử vòng, từ một tinh thể đã đo [@janicki2019]. Bên dưới là bốn nitơ của vòng, bên trên là bốn oxygen của các cánh tay, và trên cùng là một phân tử nước. Các con số là khoảng cách tính bằng picômét. Hãy quay nó và tìm cửa sổ.
 :::
 
-Ion này to và có chỗ cho chín láng giềng. Phối tử chiếm tám chỗ: bốn nitrogen của một vòng, ở 265 đến 268 pm, và bốn oxygen ở đầu bốn cánh tay, ở 236 đến 238 pm. Đó là điều bạn đã biết từ Chương 11, vòng và càng gộp làm một.
+Ion này to và có chỗ cho chín láng giềng. Phối tử chiếm tám chỗ: bốn nitơ của một vòng, ở 265 đến 268 pm, và bốn oxygen ở đầu bốn cánh tay, ở 236 đến 238 pm. Đó là điều bạn đã biết từ Chương 11, vòng và càng gộp làm một.
 
 Sao không phải là chín? Vì khi đó nước không chạm được vào kim loại, và nó chẳng giúp gì cho bức ảnh. Chỗ thứ chín là một cửa sổ. Một phân tử nước ngồi ở đó, cách 246 pm.
 
@@ -80,7 +80,7 @@ Hãy nhìn dấu căn. Hằng số lớn hơn một triệu lần chỉ làm kim
 :::
 
 ::: example ex:wrk-free-gadolinium (Ba cái lồng)
-Ba phức chất có thật có $\log K$ = 24,7, 22,46 và 16,85 ở 25 °C [@do2022]. Mỗi chất được hoà tan ở 1,0 mmol/L.
+Ba phức chất có thật có $\log K$ = 24,7; 22,46 và 16,85 ở 25 °C [@do2022]. Mỗi chất được hoà tan ở 1,0 mmol/L.
 
 $$x = \sqrt{\frac{1{,}0 \times 10^{-3}}{10^{24{,}7}}} = 1{,}4 \times 10^{-14}\ \text{mol/L}$$
 
@@ -88,7 +88,7 @@ Cũng vậy, 1,9 × 10⁻¹³ mol/L cho chất thứ hai và 1,2 × 10⁻¹⁰ m
 
 *Nói bằng lời.* Với chất thứ nhất, đó là tám triệu rưỡi ion tự do trong một mililít, giữa sáu trăm nghìn triệu triệu ion bị giữ.
 
-*Điều chưa tính đến.* Máu không phải là nước. H⁺ lấy phối tử. Calcium, kẽm và đồng cũng muốn phối tử, còn phosphate muốn kim loại. Tất cả đều làm phần tự do lớn lên. Vậy những con số này là mức ít nhất phải chờ đợi, và chỉ thứ tự của chúng là có nghĩa. Các hằng số cũng được đo ở những lực ion hơi khác nhau.
+*Điều chưa tính đến.* Máu không phải là nước. H⁺ lấy phối tử. Calcium, kẽm và đồng cũng muốn phối tử, còn phosphate muốn kim loại. Tất cả đều làm phần tự do lớn lên. Vậy những con số này là mức ít nhất có thể có, và chỉ thứ tự của chúng là có nghĩa. Các hằng số cũng được đo ở những lực ion hơi khác nhau.
 :::
 
 ::: figure fig:wrk-free-from-k {fig=i2-13-free-metal-from-k width=1}
@@ -107,7 +107,7 @@ Phức chất thứ hai, với $\log K = 22{,}46$, có phối tử là một *m�
 Bảy phức chất gadolinium trên bản đồ của Chương 12. Sang phải là bền hơn, lên trên là chậm hơn. Phối tử hở (C, mạch) và phối tử khép kín (R, vòng) có hằng số gần như nhau. Thời gian thì khác nhau nhiều luỹ thừa của mười. Nhưng các mạch hở được đo trong acid có pH 1, còn các vòng ở pH 5,3.
 :::
 
-Hãy cẩn thận: phép so sánh này không công bằng. Hai môi trường acid không như nhau, và nhiều acid hơn thì nhanh hơn. Có làm cho công bằng được không? Với vòng có $\log K$ = 24,7, có ba số đo: 37 năm ở pH 5,3 (tại 37 °C), 85 ngày ở pH 2, và khoảng 25 giờ trong acid 1 mol/L, tức pH 0 [@do2022]. Từ pH 2 đến pH 0, H⁺ nhiều lên một trăm lần, và thời gian giảm còn 1/82. Vậy nó đi gần đúng theo acid, và ở pH 1 ta có thể chờ đợi khoảng 8,5 ngày. Đặt số này cạnh mạch hở trong acid pH 1 của nó:
+Hãy cẩn thận: phép so sánh này không công bằng. Hai môi trường acid không như nhau, và nhiều acid hơn thì nhanh hơn. Có làm cho công bằng được không? Với vòng có $\log K$ = 24,7, có ba số đo: 37 năm ở pH 5,3 (tại 37 °C), 85 ngày ở pH 2, và khoảng 25 giờ trong acid 1 mol/L, tức pH 0 [@do2022]. Từ pH 2 đến pH 0, H⁺ nhiều lên một trăm lần, và thời gian giảm còn 1/82. Vậy nó đi gần đúng theo acid, và ở pH 1 ta có thể đoán là khoảng 8,5 ngày. Đặt số này cạnh mạch hở trong acid pH 1 của nó:
 
 $$\frac{8{,}5\ \text{ngày}}{7{,}9\ \text{ms}} = \frac{7{,}3 \times 10^{5}\ \text{s}}{7{,}9 \times 10^{-3}\ \text{s}} \approx 10^{8}$$
 
@@ -151,9 +151,9 @@ Hãy đọc lại đường ấy một lần nữa với con mắt nhà hoá h�
 | Câu hỏi | Trả lời |
 | --- | --- |
 | Kim loại | gadolinium(III), bảy electron f |
-| Láng giềng | bốn nitrogen, 265 đến 268 pm; bốn oxygen, 236 đến 238 pm; một nước, 246 pm |
+| Láng giềng | bốn nitơ, 265 đến 268 pm; bốn oxygen, 236 đến 238 pm; một nước, 246 pm |
 | Khe | rất nhỏ, và không có vai trò gì |
-| Spin | bảy electron độc thân, momen 7,94 |
+| Spin | bảy electron độc thân, moment 7,94 |
 | Độ bền và thời gian | $\log K$ = 24,7; mất kim loại: hàng năm; mất nước: 108 ns |
 | **Công việc phụ thuộc vào** | **spin, và thời gian theo hai nghĩa** |
 | Cái gì hỏng | mạch hở thì buông, dù hằng số lớn đến đâu |

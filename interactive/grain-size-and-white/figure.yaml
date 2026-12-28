@@ -1,0 +1,57 @@
+# T4, chapter 8. How much light one volume of round grains turns back, against the size of the grains and their refractive index. A model: single balls in a binder of
+# index 1.50, the series of Mie, 1.5 Q (1 - g) / size, as the mean of eleven waves from 0.50 to 0.60 micrometres. Index of rutile 2.609, of zinc oxide 2.02.
+# The film at the right holds 0.6 micrometres of pigment (3 micrometres of paint, a fifth of it pigment), so its share is s x / (1 + s x) with s x = 0.6 times the number of the curve.
+# The still picture is figs/T4/t4-08-grain-size-and-white.py.
+inputs:
+  - key: size
+    label: {en: "Size of the grains, µm", vi: "Cỡ hạt, µm"}
+    min: 0.02
+    max: 1
+    step: 0.01
+    start: 0.21
+  - key: index
+    label: {en: "Refractive index of the pigment", vi: "Chiết suất của bột màu"}
+    min: 1.5
+    max: 2.7
+    step: 0.01
+    start: 2.61
+readout:
+  - key: back
+    label: {en: "Light turned back by the same mass", vi: "Ánh sáng bị hắt lại bởi cùng khối lượng"}
+    digits: 2
+  - key: part
+    label: {en: "Compared with rutile of the best size", vi: "So với rutile ở cỡ hạt tốt nhất"}
+    unit: "%"
+    digits: 0
+  - key: grains
+    label: {en: "Grains in the same mass, if 100 is a grain of 0.21 µm", vi: "Số hạt trong cùng khối lượng, lấy cỡ 0,21 µm là 100"}
+    digits: 0
+say:
+  same:
+    en: "The pigment bends light almost like the binder. Then light sees no faces, and the film is clear."
+    vi: "Bột màu bẻ ánh sáng gần như chất kết dính. Ánh sáng không thấy mặt nào, và màng trong suốt."
+  fine:
+    en: "Many grains, but each one is much smaller than the wave. The film is nearly clear, as in a sun cream."
+    vi: "Nhiều hạt, nhưng mỗi hạt nhỏ hơn bước sóng nhiều. Màng gần như trong suốt, như trong kem chống nắng."
+  coarse:
+    en: "Large grains are few, and what lies inside of them does no work."
+    vi: "Hạt lớn thì ít, và phần nằm bên trong chúng không làm gì cả."
+  good:
+    en: "Near half of the wave length in the binder a grain does the most. Now change the index."
+    vi: "Khi cỡ hạt gần một nửa bước sóng trong chất kết dính, mỗi hạt làm được nhiều nhất. Giờ hãy đổi chiết suất."
+# From a second program, in Python with complex numbers.
+checks:
+  - in: {size: 0.21, index: 2.61}
+    out: {back: 9.84211264, part: 100.19285525, grains: 100.00000000, say: good}
+  - in: {size: 0.05, index: 2.61}
+    out: {back: 0.452644806568, part: 4.607930965243, grains: 7408.80000000, say: fine}
+  - in: {size: 0.28, index: 2.02}
+    out: {back: 2.032698365628, part: 20.69290005, grains: 42.18750000, say: good}
+  - in: {size: 1, index: 2.7}
+    out: {back: 1.382633474794, part: 14.07522965, grains: 0.92610000, say: coarse}
+  - in: {size: 0.02, index: 2.7}
+    out: {back: 0.032627146871, part: 0.332144847774, grains: 115762.50000000, say: fine}
+  - in: {size: 0.7, index: 2.61}
+    out: {back: 2.32863706, part: 23.70556042, grains: 2.70000000, say: coarse}
+  - in: {size: 0.3, index: 1.55}
+    out: {back: 0.013984462589, part: 0.14236204, grains: 34.30000000, say: same}
