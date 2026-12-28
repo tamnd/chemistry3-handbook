@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure e3-13-aflatoxin-molecule from figs/E3/e3-13-molecules.py, function aflatoxin; fig:enm-aflatoxin -->
-<metadata id="m3-figure">{"name": "e3-13-aflatoxin-molecule", "source": "figs/E3/e3-13-molecules.py", "function": "aflatoxin", "labels": ["fig:enm-aflatoxin"], "sha256": "e74cedd8f6841e0a5843b233bc6c4faf603adb33520d8b90066b38c61b5972f1", "kind": "structure", "alt": "The skeletal formula of aflatoxin B1: two rings of five with one oxygen each on the right, a benzene ring in the middle, a ring of six with an oxygen atom and a C=O group, and a ring of five with a C=O group on the left. A coloured field marks the C=C double bond of the outer ring on the right."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-aflatoxin-molecule", "source": "figs/E3/e3-13-molecules.py", "function": "aflatoxin", "labels": ["fig:enm-aflatoxin"], "sha256": "25bb99ef5602800b2b1c85416e6e4d0740d257afdd74f0755f38be0711a603b0", "kind": "structure", "alt": "The skeletal formula of aflatoxin B1: two rings of five with one oxygen each on the right, a benzene ring in the middle, a ring of six with an oxygen atom and a C=O group, and a ring of five with a C=O group on the left. A coloured field marks the C=C double bond of the outer ring on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

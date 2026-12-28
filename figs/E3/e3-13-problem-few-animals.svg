@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure e3-13-problem-few-animals from figs/E3/e3-13-limits.py, function few; fig:enm-problem-few -->
-<metadata id="m3-figure">{"name": "e3-13-problem-few-animals", "source": "figs/E3/e3-13-limits.py", "function": "few", "labels": ["fig:enm-problem-few"], "sha256": "4cb649dfe5a1a9e218a7de22b0aff6c9a49cd4a305e4cc1f13bb6736654c4d05", "kind": "graph", "alt": "The chance in percent that no animal of a group shows the harm, against the share of animals that would be harmed, from 0 to 50 percent. The curve for a group of 10 falls slowly: 35 percent at a share of 10 percent, and 5 percent at a share of 26. The curve for a group of 50 falls fast and is at half a percent at a share of 10. A dashed line marks 5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-problem-few-animals", "source": "figs/E3/e3-13-limits.py", "function": "few", "labels": ["fig:enm-problem-few"], "sha256": "b70ac5f4e71059601c0bfa87ebd480fb63eec91eb494cbad462ca3fa1b7fd39b", "kind": "graph", "alt": "The chance in percent that no animal of a group shows the harm, against the share of animals that would be harmed, from 0 to 50 percent. The curve for a group of 10 falls slowly: 35 percent at a share of 10 percent, and 5 percent at a share of 26. The curve for a group of 50 falls fast and is at half a percent at a share of 10. A dashed line marks 5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

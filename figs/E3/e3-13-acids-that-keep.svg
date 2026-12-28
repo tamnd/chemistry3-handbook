@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure e3-13-acids-that-keep from figs/E3/e3-13-molecules.py, function acids; fig:enm-acids -->
-<metadata id="m3-figure">{"name": "e3-13-acids-that-keep", "source": "figs/E3/e3-13-molecules.py", "function": "acids", "labels": ["fig:enm-acids"], "sha256": "e74cedd8f6841e0a5843b233bc6c4faf603adb33520d8b90066b38c61b5972f1", "kind": "structure", "alt": "Three skeletal formulas. Benzoic acid, a ring of six with an acid group, pKa 4.20. Sorbic acid, a chain with two double bonds and an acid group, pKa 4.76. Propionic acid, a chain of three with an acid group, pKa 4.88. The acid groups are marked in one colour, and the rest is named loves oil."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-acids-that-keep", "source": "figs/E3/e3-13-molecules.py", "function": "acids", "labels": ["fig:enm-acids"], "sha256": "25bb99ef5602800b2b1c85416e6e4d0740d257afdd74f0755f38be0711a603b0", "kind": "structure", "alt": "Three skeletal formulas. Benzoic acid, a ring of six with an acid group, pKa 4.20. Sorbic acid, a chain with two double bonds and an acid group, pKa 4.76. Propionic acid, a chain of three with an acid group, pKa 4.88. The acid groups are marked in one colour, and the rest is named loves oil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

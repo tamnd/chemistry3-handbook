@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure e3-13-three-views-citric-acid from figs/E3/e3-13-front-door.py, function three_views; fig:enm-three-views -->
-<metadata id="m3-figure">{"name": "e3-13-three-views-citric-acid", "source": "figs/E3/e3-13-front-door.py", "function": "three_views", "labels": ["fig:enm-three-views"], "sha256": "3804b087883438e75f2cdec0434718b29958c56c81cbd2a4b0a65264f38358a2", "kind": "three-views", "alt": "Three panels. Left, a lemon and a heap of white powder beside a bag. In the middle, one skeletal formula of citric acid with three acid groups and one OH group. Right, the formula C6H8O7, the number E330 and the job, acid."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-three-views-citric-acid", "source": "figs/E3/e3-13-front-door.py", "function": "three_views", "labels": ["fig:enm-three-views"], "sha256": "86c05db4fcc978be8addba91a0ae1ae3a5df98ccc1842ea63c918fe206021695", "kind": "three-views", "alt": "Three panels. Left, a lemon and a heap of white powder beside a bag. In the middle, one skeletal formula of citric acid with three acid groups and one OH group. Right, the formula C6H8O7, the number E330 and the job, acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

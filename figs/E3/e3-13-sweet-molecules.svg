@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="249.92pt" viewBox="0 0 386.72 249.92">
 <!-- figure e3-13-sweet-molecules from figs/E3/e3-13-molecules.py, function sweet; fig:enm-sweet-molecules -->
-<metadata id="m3-figure">{"name": "e3-13-sweet-molecules", "source": "figs/E3/e3-13-molecules.py", "function": "sweet", "labels": ["fig:enm-sweet-molecules"], "sha256": "19dde6fbb07e23fdd55cea72898eb9d51f62e9051e8bbcb5298be6d8045afed2", "kind": "structure", "alt": "Four skeletal formulas in two rows. Sucrose, two rings joined by an oxygen, with eight OH groups. Sucralose, the same skeleton with three chlorine atoms, each in a ring of colour. Aspartame, a ring of six and a chain with two amino acids, an ester and an acid. The ion of acesulfame K, one small ring with nitrogen and sulfur, beside a potassium ion."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-sweet-molecules", "source": "figs/E3/e3-13-molecules.py", "function": "sweet", "labels": ["fig:enm-sweet-molecules"], "sha256": "25bb99ef5602800b2b1c85416e6e4d0740d257afdd74f0755f38be0711a603b0", "kind": "structure", "alt": "Four skeletal formulas in two rows. Sucrose, two rings joined by an oxygen, with eight OH groups. Sucralose, the same skeleton with three chlorine atoms, each in a ring of colour. Aspartame, a ring of six and a chain with two amino acids, an ester and an acid. The ion of acesulfame K, one small ring with nitrogen and sulfur, beside a potassium ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

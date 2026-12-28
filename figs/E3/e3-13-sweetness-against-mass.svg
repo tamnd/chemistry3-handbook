@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure e3-13-sweetness-against-mass from figs/E3/e3-13-molecules.py, function mass; fig:enm-sweet-mass -->
-<metadata id="m3-figure">{"name": "e3-13-sweetness-against-mass", "source": "figs/E3/e3-13-molecules.py", "function": "mass", "labels": ["fig:enm-sweet-mass"], "sha256": "19dde6fbb07e23fdd55cea72898eb9d51f62e9051e8bbcb5298be6d8045afed2", "kind": "graph", "alt": "A scale of mass from 0.1 milligram to 100 gram, with equal steps for factors of ten. Sugar stands at 10 gram. Steviol glycosides 25 to 50 milligram, aspartame and acesulfame K 50, saccharin 14 to 50, sucralose 17, thaumatin 3.3 to 5, neotame 0.8 to 1.4, advantame 0.5 milligram."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-sweetness-against-mass", "source": "figs/E3/e3-13-molecules.py", "function": "mass", "labels": ["fig:enm-sweet-mass"], "sha256": "25bb99ef5602800b2b1c85416e6e4d0740d257afdd74f0755f38be0711a603b0", "kind": "graph", "alt": "A scale of mass from 0.1 milligram to 100 gram, with equal steps for factors of ten. Sugar stands at 10 gram. Steviol glycosides 25 to 50 milligram, aspartame and acesulfame K 50, saccharin 14 to 50, sucralose 17, thaumatin 3.3 to 5, neotame 0.8 to 1.4, advantame 0.5 milligram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

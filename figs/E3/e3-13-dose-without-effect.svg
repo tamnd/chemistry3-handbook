@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="212.47pt" viewBox="0 0 377.96 212.47">
 <!-- figure e3-13-dose-without-effect from figs/E3/e3-13-limits.py, function dose; fig:enm-dose-effect -->
-<metadata id="m3-figure">{"name": "e3-13-dose-without-effect", "source": "figs/E3/e3-13-limits.py", "function": "dose", "labels": ["fig:enm-dose-effect"], "sha256": "4cb649dfe5a1a9e218a7de22b0aff6c9a49cd4a305e4cc1f13bb6736654c4d05", "kind": "graph", "alt": "The share of animals with a finding, in percent, for six groups with the invented doses 0, 1, 2, 3, 4 and 5 steps. The first four points lie at 2 to 3 percent. The fourth has a ring and the words last dose without an effect. The fifth is at 12 and the sixth at 42 percent. A model curve is flat first and then rises."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-dose-without-effect", "source": "figs/E3/e3-13-limits.py", "function": "dose", "labels": ["fig:enm-dose-effect"], "sha256": "b70ac5f4e71059601c0bfa87ebd480fb63eec91eb494cbad462ca3fa1b7fd39b", "kind": "graph", "alt": "The share of animals with a finding, in percent, for six groups with the invented doses 0, 1, 2, 3, 4 and 5 steps. The first four points lie at 2 to 3 percent. The fourth has a ring and the words last dose without an effect. The fifth is at 12 and the sixth at 42 percent. A model curve is flat first and then rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

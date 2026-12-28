@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-13-arsenic-in-rice from figs/E3/e3-13-ways.py, function rice; fig:enm-rice -->
-<metadata id="m3-figure">{"name": "e3-13-arsenic-in-rice", "source": "figs/E3/e3-13-ways.py", "function": "rice", "labels": ["fig:enm-rice"], "sha256": "dfc5ee3ab27817888c84bc456f0354c69075103f9ed6c1c3bb65ab152f312064", "kind": "graph", "alt": "Three dots with bars on a scale of inorganic arsenic from 0 to 200 microgram for each kilogram. Rice grown in Saudi Arabia 43 plus or minus 5. Rice brought into Saudi Arabia 73 plus or minus 8. Fifty samples from Myanmar 86, the middle half from 58 to 113. A dashed line at 150 is the limit of the European Union for white rice."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-arsenic-in-rice", "source": "figs/E3/e3-13-ways.py", "function": "rice", "labels": ["fig:enm-rice"], "sha256": "29a7657ffb2fdcd342d861904377a84ed6dd4a4a70dee0c3d5a2405f22df4667", "kind": "graph", "alt": "Three dots with bars on a scale of inorganic arsenic from 0 to 200 microgram for each kilogram. Rice grown in Saudi Arabia 43 plus or minus 5. Rice brought into Saudi Arabia 73 plus or minus 8. Fifty samples from Myanmar 86, the middle half from 58 to 113. A dashed line at 150 is the limit of the European Union for white rice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

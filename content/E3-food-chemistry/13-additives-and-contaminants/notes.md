@@ -12,7 +12,7 @@ The dose without an effect is a young idea. In 1961 a committee of the Council o
 
 - **The limits** are those that we read in December 2026, some of them in the first text of a law and not in its latest form. Look up the present one before you use it.
 - **The pair 4000 and 40** for aspartame is from a report of 1981. Later offices looked at many more studies and kept the 40. We have not read their full opinions.
-- **How sweet** a sweetener is, depends on the drink, the temperature and the tongue. One factor for each of them is a round number. For some the food office of the United States gives a wide range.
+- **How sweet is a sweetener?** This depends on the drink, the temperature and the tongue. One factor for each of them is a round number. For some the food office of the United States gives a wide range.
 - **The honeys.** We typed the values from a table of the paper. In one line, jar 27, the printed difference has another sign than its two values, so we computed all differences again. In jar 13 the two values give a share of 6.1 percent, and the paper prints 7.0. The verdicts stay the same. The formula treats the deltas as if they added up exactly. For values this close the error is far below the uncertainty of the machine.
 - **Rice.** We read only the abstracts of the two papers. Three groups cannot stand for three countries.
 - **The sack** in @fig:enm-ten-samples and in the lab is invented. In a real one the poison is not shared out evenly among the bad grains.

@@ -4,11 +4,7 @@ title: Ten Labels
 
 A label is a small text with a strict grammar. In this lab you read ten of them, and you find out what each strange word is there for. All ten foods are invented, so nobody can say that we praise or blame a real one.
 
-::: lab lab:enm-ten-labels (Ten labels and their jobs) {kind=activity}
-
-**The question.** How many of the ten foods hold an additive, and which food would change most without it?
-
-You need this page and a pencil. It takes about 30 minutes. This lab is only reading. Nothing is opened, mixed, tasted or eaten for it.
+These are the ten labels.
 
 | Food | What the label says |
 | ------------------ | ------------------------------------------------------ |
@@ -22,6 +18,12 @@ You need this page and a pencil. It takes about 30 minutes. This lab is only rea
 | H, chocolate bar | cocoa mass, sugar, cocoa butter, emulsifier: soya lecithin |
 | I, soup from a packet | vegetables, starch, salt, yeast extract, thickener E415, flavour enhancer E621, colour E160d |
 | J, maize flour | maize |
+
+::: lab lab:enm-ten-labels (Ten labels and their jobs) {kind=activity kit=kitchen materials="paper 1 piece"}
+
+**The question.** How many of the ten foods hold an additive, and which food would change most without it?
+
+You need the ten labels, a sheet of paper and a pencil. It takes about 30 minutes. This lab is only reading. Nothing is opened, mixed, tasted or eaten for it.
 
 1. **Find.** Underline each additive. Do not let yourself be fooled: some of them come without a number.
 2. **Sort.** Write a table with the columns job, number, name and food. For the names use @fig:enm-classes and the pages of this chapter. For those that you do not find, write down what the *job* tells you.

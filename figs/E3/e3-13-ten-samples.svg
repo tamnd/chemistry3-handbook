@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.06pt" height="205.27pt" viewBox="0 0 365.06 205.27">
 <!-- figure e3-13-ten-samples from figs/E3/e3-13-grains.py, function ten; fig:enm-ten-samples -->
-<metadata id="m3-figure">{"name": "e3-13-ten-samples", "source": "figs/E3/e3-13-grains.py", "function": "ten", "labels": ["fig:enm-ten-samples"], "sha256": "24892c1248f0589307e591849884c7a7bc04b1c6dfa51cd8f4f1469a1a97b600", "kind": "graph", "alt": "Ten samples of 20 grains. Eight of them lie at 0, and the samples 6 and 10 lie at 100 microgram for each kilogram. A dashed line at 20 is the mean of the sack, and a dotted line at 4 is the limit. No sample lies near the dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-ten-samples", "source": "figs/E3/e3-13-grains.py", "function": "ten", "labels": ["fig:enm-ten-samples"], "sha256": "92ac83709d164ce05652c216e738a50035a79142e2d5289d13cb743d0d6fe8de", "kind": "graph", "alt": "Ten samples of 20 grains. Eight of them lie at 0, and the samples 6 and 10 lie at 100 microgram for each kilogram. A dashed line at 20 is the mean of the sack, and a dotted line at 4 is the limit. No sample lies near the dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
