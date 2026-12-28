@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e4-09-warmer-is-faster from figs/E4/e4-09-brake.py, function warmer; fig:wea-warmer -->
-<metadata id="m3-figure">{"name": "e4-09-warmer-is-faster", "source": "figs/E4/e4-09-brake.py", "function": "warmer", "labels": ["fig:wea-warmer"], "sha256": "c4954c4a3c09fd14cce3633e2ba8553deb00b5c45289cb70aa399c5450198e59", "kind": "graph", "alt": "Three curves from 0 to 30 degrees Celsius, all equal to 1 at 15 degrees. At 30 degrees quartz is at 6.4, andesine at 3.3 and anorthite at 1.4."}</metadata>
+<metadata id="m3-figure">{"name": "e4-09-warmer-is-faster", "source": "figs/E4/e4-09-brake.py", "function": "warmer", "labels": ["fig:wea-warmer"], "sha256": "0ffb3979c99b4b9e13be924bc3b65bad7a93e8eeee4eaab0ba8f0cb93432911a", "kind": "graph", "alt": "Three curves from 0 to 30 degrees Celsius, all equal to 1 at 15 degrees. At 30 degrees quartz is at 6.4, andesine at 3.3 and anorthite at 1.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

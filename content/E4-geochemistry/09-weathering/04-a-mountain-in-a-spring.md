@@ -46,7 +46,7 @@ Sodium and calcium come from the plagioclase. That makes $111.8+67.6 = \qty{179.
 Magnesium comes from the biotite, three for each formula: $21.8/3 = \qty{7.3}{\micro mol}$. This brings 7.3 of potassium along. The rest of the potassium, 12.4, comes from potassium feldspar.
 
 Now the silica. In the sodium part of a plagioclase, two silica go into the water for each sodium (@eq:wea-albite), and in the calcium part none (@eq:wea-anorthite). Biotite and potassium feldspar give two for each formula:
-$$ 2\times111.8 + 2\times7.3 + 2\times12.4 = 263 . $$
+$$ 2\times\qty{111.8}{} + 2\times\qty{7.3}{} + 2\times\qty{12.4}{} = 263 . $$
 
 *Check.* We did not use the silica to find the three amounts. So it is free to disagree. The litre gained 270.3 µmol of silica, and we expect 263. That is a difference of 3 percent.
 
@@ -73,7 +73,7 @@ Now look at the acid. For each positive charge one hydrogencarbonate should have
 *Question.* How much carbon dioxide has the first spring taken up in its rock, for each litre?
 
 *Work.* The gain of positive charge is
-$$ 111.8 + 19.7 + 2\times67.6 + 2\times21.8 = \qty{310}{\micro mol} , $$
+$$ \qty{111.8}{} + \qty{19.7}{} + 2\times\qty{67.6}{} + 2\times\qty{21.8}{} = \qty{310}{\micro mol} , $$
 and that is 310 µmol of carbon dioxide. With 44.0 g/mol it is 13.7 mg.
 
 *Check.* The measured gain of hydrogencarbonate is 281 µmol, ten percent less. The analysis of the snow has 20 µmol more negative charge than positive, and its authors say that the hydrogencarbonate of snow is hard to measure. This is a gap of the right size and sign.

@@ -1,7 +1,7 @@
 /* E4, Chapter 9: three grains in the beaker, their diameter against time, and the grains themselves. See figure.yaml. */
 chbFigure("wea-a-grain-gets-smaller", (function () {
   var X0 = 48, X1 = 450, Y0 = 200, Y1 = 40, TOP = 500, GREY = "#6B7280", MARK = "#B45309";
-  var MINERALS = [["andesine", 34158.989602886584, "#5B8DB8", "andesine", "andesin"], ["albite", 339529.7618737341, "#1E5B8A", "albite", "albit"], ["muscovite", 2802422.6515155276, "#7A7A52", "muscovite", "muscovit"]];
+  var MINERALS = [["andesine", 34158.989602886584, "#5B8DB8", "andesine", "andesine"], ["albite", 339529.7618737341, "#1E5B8A", "albite", "albite"], ["muscovite", 2802422.6515155276, "#7A7A52", "muscovite", "muscovite"]];
   function ink(kind, hex) { return kind + ":color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }
   function f1(x) { return x.toFixed(1); }
   function text(x, y, words, more) { return '<text class="num" x="' + f1(x) + '" y="' + f1(y) + '" ' + (more || "") + ">" + words + "</text>"; }

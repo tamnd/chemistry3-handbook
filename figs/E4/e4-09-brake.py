@@ -88,7 +88,7 @@ def loop(c):
 
 
 @figure("e4-09-two-time-scales", size=(FULL, 2.3), aspect="auto", kind="graph",
-        alt="A line with powers of ten from 1 year to 10 million years. An election at 4 years, a house at 80 years and this century lie at the left. The sea takes up most in 200 to 1800 years. The thermostat takes 80,000 to 400,000 years.")
+        alt="A line with powers of ten from 1 year to 1 million years. What people plan, 1 to 100 years, lies at the left. The sea takes up three quarters in 200 to 1800 years. The thermostat takes about 80,000 to 105,000 years in a model of 2025, and 200,000 to 400,000 years in older models.")
 def scales(c):
     page(c, FULL, 2.3)
     x0, x1, y = 0.9, W - 0.9, 1.6
