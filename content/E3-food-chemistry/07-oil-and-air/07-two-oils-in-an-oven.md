@@ -8,7 +8,7 @@ A law should be tried on numbers that nobody made for it. Here are two cottonsee
 
 **What was done.** He and others put 31 g of oil into a tube of 50 mL. They closed the tube with a cap, wrapped it in foil against the light, and kept it at 60 °C [@he2026oil]. After 0, 5, 10, 20, 30 and 45 days they opened three tubes of each oil.
 
-**The numbers.** The peroxide values are from their table. The tocopherols are read by eye from their Figure 3, so take them as good to about 10 mg/kg. The first number in each pair is for the crude oil, the second for the refined one.
+**The numbers.** The peroxide values are from their table. The tocopherols of day 0 are in their text. All later ones are read by eye from their Figure 3, so take them as good to about 5 mg/kg for the crude oil and 0.3 mg/kg for the refined one. The first number in each pair is for the crude oil, the second for the refined one.
 
 | Day | alpha-tocopherol, mg/kg | gamma-tocopherol, mg/kg | peroxide value, meq/kg | anisidine value |
 | ------ | ------------ | ------------ | ------------ | ------------ |
@@ -49,7 +49,7 @@ Do your own work first. These are our numbers.
 
 Why not? The straight line of the gamma-tocopherol looks as the law wants it: a steady stream of radicals, and a guard that takes them. In the refined oil this stream must have been hundreds of times weaker. If all radicals had gone to the tocopherol there, it would have been used up on the second day. So the *starts* were not equal, and this was the silent condition of step 1. A crude oil has pigments, traces of metals and other things from the seed that make radicals. Refining takes out the guard, and it takes out many of the attackers as well.
 
-Then look at step 5. The air of a tight tube could raise the peroxide value by 9, and the three samples of one day differ by more than that. So even a strong oxidation could not show itself in this number. We do not know how tight the caps were. The paper does not say it.
+Then look at step 5. The air of a tight tube could raise the peroxide value by 9, and the three samples of one day often differ by more than that. So even a strong oxidation could not show itself in this number. We do not know how tight the caps were. The paper does not say it.
 
 **What the data rule out.** That the amount of antioxidant decides by itself which of two different oils holds longer.
 

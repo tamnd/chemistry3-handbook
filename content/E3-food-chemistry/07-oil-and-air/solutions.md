@@ -87,7 +87,7 @@ C has two double bonds, but they are neighbours, and no $\ce{CH2}$ group stands 
 ::: solution exr:oil-half-the-guard
 By @law:oil-lag the lag goes with the amount and against the starts. Half the amount gives 18 days. Half the amount and two times the starts give 9 days. A hundred times the amount would give 3600 days, nearly ten years.
 
-There the law has left its home. With so much antioxidant its quiet radical seldom meets a partner, and it begins to carry the chain (@sec:oil-law-breaks). In the walnut oil such large amounts made the lag shorter. And no other thing in the oil stays the same for ten years.
+There the law has left its home. With so much antioxidant its quiet radical seldom meets a partner, and it begins to carry the chain (@sec:oil-law-breaks). In the walnut oil 0.2 percent of added vitamin E made the lag shorter and not longer. And no other thing in the oil stays the same for ten years.
 :::
 
 ::: answer exr:oil-crisps
@@ -109,7 +109,7 @@ After about 830 days at 4 °C and about 89 days at 30 °C.
 ::: solution exr:oil-fridge
 From 4 to 20 °C the factor is 4.1, so $200 \times 4.14 = 828$ days. From 20 to 30 °C it is 2.25, so $200/2.25 = 89$ days.
 
-What is left out? One activation energy stands for many steps, and the starts by light have hardly any. In a lit fridge or on a bright shelf the light may decide. And more oxygen dissolves in the oil when it is cold. So 830 days is a number for the order of size, and no promise and no date.
+What is left out? One activation energy stands for many steps, and the starts by light have hardly any. In a lit fridge or on a bright shelf the light may decide. And the amount of oxygen that dissolves in the oil need not be the same at each temperature. So 830 days is a number for the order of size, and no promise and no date.
 :::
 
 ::: answer exr:oil-brown-and-clear
