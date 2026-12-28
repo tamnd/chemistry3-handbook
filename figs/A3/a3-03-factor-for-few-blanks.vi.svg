@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-03-factor-for-few-blanks from figs/A3/a3-03-amount.py, function factor; fig:det-factor -->
-<metadata id="m3-figure">{"name": "a3-03-factor-for-few-blanks", "source": "figs/A3/a3-03-amount.py", "function": "factor", "labels": ["fig:det-factor"], "sha256": "ce4927e47999d666c16953e74f8135f30b2ba80953443b26ddc652e7225c6b5e", "kind": "graph", "sidecar": "4cb3fba61e19de3462baaba8b76589bff5d5bfe81b992c0047185f8260e49964", "alt": "Two falling curves over the number of blanks from 3 to 30. The upper one, for 1 percent, falls from 7 over 3.14 at seven blanks to 2.46 and nears a broken line at 2.33. The lower one, for 5 percent, falls from 2.9 over 1.94 at seven blanks to 1.70 and nears a broken line at 1.64. Eight filled points lie on the upper curve."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-factor-for-few-blanks", "source": "figs/A3/a3-03-amount.py", "function": "factor", "labels": ["fig:det-factor"], "sha256": "ce4927e47999d666c16953e74f8135f30b2ba80953443b26ddc652e7225c6b5e", "kind": "graph", "sidecar": "62a7fe008afdd5884c7f09ab0ad963b2b684ee5cb1497b1d946aeb22b910a195", "alt": "Two falling curves over the number of blanks from 3 to 30. The upper one, for 1 percent, falls from 7 over 3.14 at seven blanks to 2.46 and nears a broken line at 2.33. The lower one, for 5 percent, falls from 2.9 over 1.94 at seven blanks to 1.70 and nears a broken line at 1.64. Eight filled points lie on the upper curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

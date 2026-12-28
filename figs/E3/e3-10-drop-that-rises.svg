@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-10-drop-that-rises from figs/E3/e3-10-graphs.py, function drop_rises; fig:yol-drop-rises -->
-<metadata id="m3-figure">{"name": "e3-10-drop-that-rises", "source": "figs/E3/e3-10-graphs.py", "function": "drop_rises", "labels": ["fig:yol-drop-rises"], "sha256": "6a94a100edff739a68a64df5273c2af69debb4f1c7388c226baa44f7b5fb1815", "kind": "graph", "alt": "Three straight lines from zero. Across: the time from 0 to 24 hours. Upward: the height of a drop from 0 to 8 centimetres, which is the top of the glass. The drop of 10 micrometres is at the top after 5.1 hours, the one of 5 micrometres after 20 hours, and the one of 1 micrometre has risen 0.4 centimetres after a day."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-drop-that-rises", "source": "figs/E3/e3-10-graphs.py", "function": "drop_rises", "labels": ["fig:yol-drop-rises"], "sha256": "6a2ddf0a55ee332a0e38bf217a70cc0d907f8dc2e4c10683bf6d49a7933c5072", "kind": "graph", "alt": "Three straight lines from zero. Across: the time from 0 to 24 hours. Upward: the height of a drop from 0 to 8 centimetres, which is the top of the glass. The drop of 10 micrometres is at the top after 5.1 hours, the one of 5 micrometres after 20 hours, and the one of 1 micrometre has risen 0.4 centimetres after a day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

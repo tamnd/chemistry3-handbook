@@ -29,7 +29,7 @@ At rest $\Delta G = 0$, and the quotient $[\text{ADP}][\text{P}_\mathrm{i}]/[\te
 
 *Solution.* $K' = e^{30.5/2.579} = 1.4 \times 10^5$. The unit is mol/L, because two concentrations stand above and one below. In the bacterium there are 9.6 mmol/L of ATP, 0.56 of ADP and 20 of phosphate:
 
-$$ Q = \frac{(0.56 \times 10^{-3})(20 \times 10^{-3})}{9.6 \times 10^{-3}} = 1.17 \times 10^{-3} . $$
+$$ Q = \frac{(\qty{0.56}{} \times 10^{-3})(20 \times 10^{-3})}{\qty{9.6}{} \times 10^{-3}} = \qty{1.17}{} \times 10^{-3} . $$
 
 The distance is $K'/Q = 1.4 \times 10^5 / 1.17 \times 10^{-3} = 1.2 \times 10^8$.
 
@@ -65,7 +65,7 @@ Compute $\Delta G$ of ATP + H₂O → ADP + P$_\mathrm{i}$ in each cell. For the
 
 *Solution.* For the red blood cell: $Q = (0.14 \times 10^{-3})(1.0 \times 10^{-3})/(1.85 \times 10^{-3}) = 7.6 \times 10^{-5}$. Then $2.579 \times \ln(7.6 \times 10^{-5}) = -24.5$, and
 
-$$ \Delta G = -30.5 - 24.5 = -55.0\ \text{kJ/mol}. $$
+$$ \Delta G = \qty{-30.5}{} - \qty{24.5}{} = \qty{-55.0}{kJ/mol}. $$
 
 In the same way *E. coli* has $-30.5 - 17.4 = -47.9$ kJ/mol, and the tired cell has $-30.5 - 13.7 = -44.2$ kJ/mol.
 

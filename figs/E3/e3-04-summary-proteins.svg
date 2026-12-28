@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure e3-04-summary-proteins from figs/E3/e3-04-summary-proteins.py, function summary; fig:egg-summary -->
-<metadata id="m3-figure">{"name": "e3-04-summary-proteins", "source": "figs/E3/e3-04-summary-proteins.py", "function": "summary", "labels": ["fig:egg-summary"], "sha256": "cb487a61af9e881179abe7a3f5a1443ba6c00a1f1322041fc69644b8f1704baf", "kind": "drawing", "alt": "Four rows. Egg: folded balls, heat, a net with water. Meat: threads with folded heads, heat, a narrow net from which some water has gone. Milk: balls with hair, acid or enzyme, a net of balls with water. Dough: separate dry chains, water and hands, a net of long threads."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-summary-proteins", "source": "figs/E3/e3-04-summary-proteins.py", "function": "summary", "labels": ["fig:egg-summary"], "sha256": "fba0dba1aeb7bdfeac41c98b4ffdb6df592b3a4e297322845a1309cc9652f055", "kind": "drawing", "alt": "Four rows. Egg: folded balls, heat, a net with water. Meat: threads with folded heads, heat, a narrow net from which some water has gone. Milk: balls with hair, acid or enzyme, a net of balls with water. Dough: separate dry chains, water and hands, a net of long threads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

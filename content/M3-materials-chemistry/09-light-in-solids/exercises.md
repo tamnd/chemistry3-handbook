@@ -11,7 +11,7 @@ A window has four panes of glass with an index of 1.523, one behind the other, w
 
 1. How many faces does the light cross?
 2. How much light passes by the simple count of @eq:lum-simple-stack?
-3. How much passes when the light that goes to and fro is counted (@eq:lum-stack)?
+3. How much passes when the light that goes to and fro is counted @eq:lum-stack?
 4. Why is the second answer larger?
 5. At how many panes does half of the light turn back? Use the better count.
 :::
@@ -33,7 +33,7 @@ Six things lie on a table: an ice cube, a heap of table salt, a red ruby, a new 
 :::
 
 ::: exercise exr:lum-faces-in-a-sheet {level=1 kind=estimation}
-A sheet of paper is about 0.1 mm thick. In one study the fibres of wood pulp were 19 µm wide on average [@chen2015paper]. They lie flat on each other, with air between them.
+A sheet of paper is about 0.1 mm thick. In one study the fibres of wood pulp were 26 µm wide on average [@chen2015paper]. They lie flat on each other, with air between them.
 
 1. A fibre is flattened when the sheet is pressed. Take a thickness of 10 µm for it. About how many fibres lie on each other?
 2. How many faces are there on the way through?

@@ -1,7 +1,7 @@
 ---
 title: Trong giấm có bao nhiêu acid?
 source: content/P2-general-chemistry-reactions-and-energy/02-a-kitchen-of-solutions/08-vinegar.md
-source_hash: 92d4e1fe
+source_hash: 32f7fc1f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ reviewed_by: ""
 - **Mối nguy hiểm:** phenolphthalein. Phần lớn các công ty khai báo chất này ở EU ghi nhãn chất tinh khiết là H350 (có thể gây ung thư), H341 (nghi ngờ gây ra các khuyết tật di truyền) và H361 (nghi ngờ gây tổn hại đến khả năng sinh sản hoặc thai nhi) [@pubchem2026]. Hình đồ của nó là nguy hại cho sức khoẻ (GHS08). Bạn chỉ dùng vài giọt dung dịch loãng. Đừng để nó dính lên da, và đừng nếm nó. Dung dịch này có cồn, mà cồn thì cháy, nên hãy để lọ xa ngọn lửa.
 - **Mặc và đeo:** kính bảo hộ suốt buổi, và loại găng tay mà phòng thí nghiệm của bạn quy định. Khi rót vào burette, hãy hạ nó xuống thấp hơn tầm mắt và dùng phễu.
 - **Dùng quả bóp pipette.** Không ai hút pipette bằng miệng.
-- **Vào mắt:** rửa ngay với thật nhiều nước, tháo kính áp tròng nếu tháo được dễ dàng, và gọi bác sĩ [@pubchem2026]. **Lên da:** cởi quần áo bị ướt và rửa ít nhất 15 phút [@pubchem2026].
+- **Vào mắt:** rửa ngay bằng thật nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026]. Sau đó đi khám bác sĩ [@pubchem2026]. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. **Lên da:** cởi quần áo bị ướt và rửa ít nhất 15 phút [@pubchem2026].
 - **Đổ bỏ:** phòng thí nghiệm thu gom chất thải. Không đổ thứ gì có phenolphthalein xuống bồn rửa.
 
 :::

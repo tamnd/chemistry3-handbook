@@ -8,7 +8,7 @@ Usually not. A solid that does something for the first time is a beginning. How 
 
 ## Two ideas and a thread {#sec:phn-three-stories}
 
-**The cell in the phone.** In the 1970s Stanley Whittingham built a cell in which lithium ions move into the gaps of a solid. It gave more than 2 V, and sometimes one of them caught fire. In 1980 John Goodenough took another solid for the one side and got 4 V. In 1985 Akira Yoshino replaced the dangerous metal on the other side by carbon with room for the ions. In 1991 the cell came into the shops [@nobelchemistry2019]. The three got a Nobel Prize in 2019.
+**The cell in the phone.** In the 1970s Stanley Whittingham built a cell in which lithium ions move into the empty places of a solid. It gave more than 2 V, and sometimes one of them caught fire. In 1980 John Goodenough took another solid for the one side and got 4 V. In 1985 Akira Yoshino replaced the dangerous metal on the other side by carbon with room for the ions. In 1991 the cell came into the shops [@nobelchemistry2019]. The three got a Nobel Prize in 2019.
 
 **The blue light.** The gap of gallium nitride was known at the end of the 1950s, and it promised blue light. But one had only a powder. At the end of the 1960s there were small crystals. The diode would not work, because one of its two halves could not be made, and nobody knew why. In the 1970s most laboratories gave up. Isamu Akasaki began in 1974, and later Hiroshi Amano worked with him, and Shuji Nakamura in another place. Good crystals came in 1986, the missing half at the end of the 1980s, bright lamps in the early 1990s [@nobelphysics2014background].
 

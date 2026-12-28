@@ -40,7 +40,7 @@ Does the 1.26 disturb you? More than one iron ion for one photon! The books can 
 
 At 366 nm the number has stood well. At the short end it has not.
 
-For many years everybody who worked with light of 254 nm took 1.25 for the ferrioxalate counter [@bolton2011]. Then S. Goldstein and J. Rabani measured it again and found 1.40 ± 0.03. In 2011 J. R. Bolton and co-workers did it a third time at the National Institute of Standards and Technology in the United States. They had a laser with a colour that can be chosen, and a detector whose power was known to a tenth of a percent.
+For many years everybody who worked with light of 254 nm took 1.25 for the ferrioxalate counter [@bolton2011]. Then in 2008 S. Goldstein and J. Rabani published a new measurement and found 1.40 ± 0.03. In 2011 J. R. Bolton and co-workers did it a third time at the National Institute of Standards and Technology in the United States. They had a laser with a colour that can be chosen, and a detector whose power was known to a tenth of a percent.
 
 ::: figure fig:qyd-ruler-moves {fig=p9-05-ruler-moves width=1}
 Yields of iron(II) from the ferrioxalate counter, as published. Two results at one wavelength stand side by side. The value of 1956 stands below all later ones near 254 nm. The point at 366 nm of 1964 is far away in colour and is not touched by the change.
@@ -48,11 +48,11 @@ Yields of iron(II) from the ferrioxalate counter, as published. Two results at o
 
 | Wavelength in nm | Yield of iron(II) | Who and when |
 | ---: | --- | --- |
-| 240 | 1.45 ± 0.03 | Goldstein and Rabani, before 2011 |
+| 240 | 1.45 ± 0.03 | Goldstein and Rabani 2008 |
 | 240 | 1.42 ± 0.01 | Bolton and co-workers 2011 |
 | 253.0 | 1.38 ± 0.03 | Bolton and co-workers 2011 |
 | 253.7 | 1.25 | Hatchard and Parker 1956 |
-| 253.7 | 1.40 ± 0.03 | Goldstein and Rabani, before 2011 |
+| 253.7 | 1.40 ± 0.03 | Goldstein and Rabani 2008 |
 | 255.3 | 1.40 ± 0.02 | Bolton and co-workers 2011 |
 | 253.7 | 1.39 ± 0.02 | recommended in 2011 |
 | 365.6 | 1.26 ± 0.03 | Lee and Seliger 1964 |

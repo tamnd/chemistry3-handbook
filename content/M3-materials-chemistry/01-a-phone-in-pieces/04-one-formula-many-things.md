@@ -29,7 +29,7 @@ What are the jobs? Diamond cuts. Graphite writes, and it is the one side of the 
 
 $\ce{SiO2}$ has one bond pattern in all of its usual forms: each silicon atom holds four oxygen atoms, and each oxygen joins two silicon atoms. So the difference must sit at a larger size.
 
-*Quartz.* The pattern comes back again and again through the whole crystal. A crystal has directions, and when quartz is bent it gets a voltage. So a small fork of quartz keeps the time in a watch, with 32 768 swings each second [@wikipediaquartzclock2026]. Glass of the same formula could not do it.
+*Quartz.* The pattern comes back again and again through the whole crystal. A crystal has directions, and when quartz is bent it gets a voltage. So a small fork of quartz keeps the time in a watch, with 32,768 swings each second [@wikipediaquartzclock2026]. Glass of the same formula could not do it.
 
 *Silica glass.* The partners are the same, but after a few atoms the order is lost (@sec:sil-no-order). There is no direction that is better than another. Light goes through, and the glass takes any shape. The front of your phone is a relative of it, with other metal ions in the net.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.8pt" height="154.87pt" viewBox="0 0 311.8 154.87">
 <!-- figure p8-03-check-second-hour from figs/P8/p8-03-check-second-hour.py, function second; fig:wtn-check-second-hour -->
-<metadata id="m3-figure">{"name": "p8-03-check-second-hour", "source": "figs/P8/p8-03-check-second-hour.py", "function": "second", "labels": ["fig:wtn-check-second-hour"], "sha256": "b1a7667ee5275be0d969331bea2d27c3e28c7904c0765737a889b964b13a9611", "kind": "graph", "alt": "Height of the front in millimetres against the time in minutes. Points lie at 0 and 0, at 4 minutes and 30 millimetres, and at 9 minutes and 45 millimetres. A dashed line with a question mark stands at 36 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-check-second-hour", "source": "figs/P8/p8-03-check-second-hour.py", "function": "second", "labels": ["fig:wtn-check-second-hour"], "sha256": "53b3998821a2be9574914ab4c7cdc2138786a847058b7752c2c8e3e14e110d78", "kind": "graph", "alt": "Height of the front in millimetres against the time in minutes. Points lie at 0 and 0, at 4 minutes and 30 millimetres, and at 9 minutes and 45 millimetres. A dashed line with a question mark stands at 36 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

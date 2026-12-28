@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure p8-03-problem-four-panes from figs/P8/p8-03-problem-four-panes.py, function panes; fig:wtn-problem-four-panes -->
-<metadata id="m3-figure">{"name": "p8-03-problem-four-panes", "source": "figs/P8/p8-03-problem-four-panes.py", "function": "panes", "labels": ["fig:wtn-problem-four-panes"], "sha256": "51fbc493d5a07962b0600a5ba0a3cdba4fe6c96c25856ef7a506d0fdc74ba904", "kind": "drawing", "alt": "Four vertical panes with one drop each, from the side. A is 3 millimetres wide, 4 cubic millimetres, 80 degrees below and 50 above. B is 8 wide, 44 cubic millimetres, 60 and 30. C is 4 wide, 25 cubic millimetres, 110 and 100. D is 7 wide, 18 cubic millimetres, 50 and 10."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-problem-four-panes", "source": "figs/P8/p8-03-problem-four-panes.py", "function": "panes", "labels": ["fig:wtn-problem-four-panes"], "sha256": "9e39a8e7e3653baa84cfb3e17cbc47b8de4bda10ed0f952a3aa0e417a1cf631f", "kind": "drawing", "alt": "Four vertical panes with one drop each, from the side. A is 3 millimetres wide, 4 cubic millimetres, 80 degrees below and 50 above. B is 8 wide, 44 cubic millimetres, 60 and 30. C is 4 wide, 25 cubic millimetres, 110 and 100. D is 7 wide, 18 cubic millimetres, 50 and 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

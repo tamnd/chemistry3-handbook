@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure e3-10-three-views-mayonnaise from figs/E3/e3-10-drops.py, function three_views; fig:yol-three-views -->
-<metadata id="m3-figure">{"name": "e3-10-three-views-mayonnaise", "source": "figs/E3/e3-10-drops.py", "function": "three_views", "labels": ["fig:yol-three-views"], "sha256": "62d4eafb947211e9dbc6e812d003d4ebd6e690dbb836ebf7f37518b972ad641d", "kind": "three-views", "alt": "Three cards. What you see: a bowl with a pale mass and a spoon that stands in it. What the particles do: yellow drops, each with a red skin, pressed flat against each other with thin blue films between. What one writes down: A equals 3 V over r, with 200 millilitres and 1.5 micrometres this is 400 square metres."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-three-views-mayonnaise", "source": "figs/E3/e3-10-drops.py", "function": "three_views", "labels": ["fig:yol-three-views"], "sha256": "c1ba7b9961d261e67409df3edbf15668a6fdc4ba23441b5dd5b203ded5bb34a4", "kind": "three-views", "alt": "Three cards. What you see: a bowl with a pale mass and a spoon that stands in it. What the particles do: yellow drops, each with a red skin, pressed flat against each other with thin blue films between. What one writes down: A equals 3 V over r, with 200 millilitres and 1.5 micrometres this is 400 square metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

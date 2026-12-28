@@ -14,7 +14,7 @@ The **mass action ratio** $Q$ of a step is its reaction quotient, computed with 
 
 Why these two are left out is the subject of the next section. Take glucose 6-phosphate and fructose 6-phosphate. In a red blood cell there is 0.083 mmol/L of the first and 0.014 mmol/L of the second [@wikipediaglycolysis2026]. So
 
-$$ Q = \frac{[\text{fructose 6-phosphate}]}{[\text{glucose 6-phosphate}]} = \frac{0.014}{0.083} = 0.17. $$
+$$ Q = \frac{[\text{fructose 6-phosphate}]}{[\text{glucose 6-phosphate}]} = \frac{\qty{0.014}{}}{\qty{0.083}{}} = \qty{0.17}{}. $$
 
 And where would the mixture rest? The table has +1.67 kJ/mol, and @eq:far-gibbs-constant turns this into a constant of 0.51. The two numbers are drawn in @fig:fre-where-is-it. The mixture stands on the left of its resting place. So it moves to the right, and that means: forward.
 
@@ -46,7 +46,7 @@ The step from glucose 6-phosphate to fructose 6-phosphate has $\Delta G^{\circ\p
 *In the flask.* $RT = 2.479$ kJ/mol, so the constant is $e^{-1.67/2.479} = 0.51$. With $x$ for the share of the product, $x/(1-x) = 0.51$, and this gives $x = 0.51/1.51 = 0.34$. It is one third.
 
 *In the cell.* $RT = 2.579$ kJ/mol at 37 °C, and
-$$ \Delta G = 1.67 + 2.579 \times \ln 0.169 = 1.67 - 4.59 = -2.9\ \text{kJ/mol}. $$
+$$ \Delta G = \qty{1.67}{} + \qty{2.579}{} \times \ln \qty{0.169}{} = \qty{1.67}{} - \qty{4.59}{} = \qty{-2.9}{kJ/mol}. $$
 The step runs forward. The share of the product is $0.014/0.097 = 0.14$, which is one seventh.
 
 *How sure?* We used a standard value of 25 °C at 37 °C, as almost everybody does. And the concentrations have a doubt that nobody has printed. @sec:fre-true-numbers comes back to this.
