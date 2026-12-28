@@ -19,14 +19,14 @@ An adult handles the sand, mixes and pours, or stands beside you all the time. P
 - **Small children and pets:** no child under six years and no pet is in the room until all is empty and put away. The bottle of colour stands where no small child can reach it.
 - **Allergy:** a person who does not tolerate food colours does not do this lab.
 - **Wear:** safety glasses, everybody at the table, because grains and coloured water can splash. The colour stains cloth, skin and wood, so wear an old shirt and work on the tray.
-- **The sand is never dry.** Its dust is bad for the lungs. An adult wets it inside its bag, and it is moved only when it is damp. Nobody blows at it. What stays in the bag stays damp and closed, away from small children.
+- **The sand is never dry.** Its dust is bad for the lungs. An adult wets it inside its bag, and it is moved only when it is damp. Nobody blows at it. What stays in the bag stays damp and closed, away from small children. It is wetted again in the same way before a later use, or it goes into the waste bin.
 - **The floor:** wipe up water and sand at once, because both are slippery.
 - **In an eye:** do not rub. Rinse at once with running water. Take contact lenses out after that, and rinse on for 15 to 20 minutes [@poisoncontrol2026]. Somebody calls the poison centre while you rinse.
 - **Throw away:** the sand goes into the waste bin with its filter, and never into the sink, because it blocks the pipe. The coloured water goes into the sink straight after the lab, with water after it. Broken cups and used tape go into the waste bin. Wash the measuring jug and the spoon with soap before food goes in again. Wash your hands with soap.
 - **If something goes wrong,** call the poison centre of your country. If somebody collapses, has a seizure, cannot breathe or cannot be woken, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 :::
 
-**On the table.** @fig:mdl-lab-sand-column shows it. You need eight clear plastic cups of one kind, a plastic holder for a coffee filter that stands safely on such a cup, one filter, a plastic measuring jug, a large spoon, a tray, white paper, sticky tape and a pencil.
+**On the table.** @fig:mdl-lab-sand-column shows it. You need eight clear plastic cups of one kind, a plastic holder for a coffee filter that stands safely on such a cup, one filter, a plastic measuring jug, a large spoon, a tray, white paper, sticky tape, a pencil, and safety glasses, one pair for each person.
 
 ::: figure fig:mdl-lab-sand-column {fig=t6-08-lab-sand-column width=1}
 The bed of sand stands on a cup. Four cups on white paper hold the full colour, a half, a quarter and an eighth of it, for comparing.
@@ -36,7 +36,7 @@ The bed of sand stands on a cup. Four cups on white paper hold the full colour, 
 
 **The bed.**
 
-1. An adult puts on glasses, opens the bag of sand on the tray, pours half a cup of cold water in and kneads the bag from outside until all the sand is damp.
+1. Take a small bag of sand, because a large one does not get wet through. An adult puts on glasses, cuts a small opening into the bag on the tray, keeps the face away from it, and pours cold water in slowly before anybody moves the sand. Then the adult closes the opening with the hand and kneads the bag from outside. If dry sand is left, more water goes in. Go on only when all of it is damp.
 2. Put the filter into the holder and the holder on a cup. Bring in ten level large spoons of damp sand, in three parts, and press each part flat with the back of the spoon. This is about 150 mL and at most 250 g.
 3. Rinse the bed with three portions of clear water, one after the other. Wait each time until the water has gone down to the sand and hardly a drop falls. Pour away what ran through, and rinse the cup.
 
@@ -51,7 +51,7 @@ Four cups are now for comparing, one is the measure, and one holds the pulse. Tw
 **The run.**
 
 7. Set the bed on a free cup. Pour the pulse slowly over the whole face of the sand. Wait until hardly a drop falls. In the cup is portion 1.
-8. Move the bed to the other free cup. Pour one portion of clear water in, as slowly as before, and wait. This gives portion 2.
+8. Move the bed to the other free cup. One hand holds the holder and the other the cup below it, because wet sand makes the two top-heavy. Pour one portion of clear water in, as slowly as before, and wait. This gives portion 2.
 9. While you wait, set the cup with the last portion on the white paper between the four others, and look from above. Is it equal to one of them, or in between? Write a number. Between *1/8* and *1/4* write 0.19, between *1/4* and *1/2* write 0.35, between *1/2* and *1* write 0.70. Weaker than *1/8* is 0.05, and clear is 0. Then empty the cup and rinse it. It is free again.
 10. Go on until portion 7.
 
@@ -100,7 +100,7 @@ Then the mean is too long, and it no longer tells how much water the bed holds. 
 
 ## Change one thing {#sec:mdl-lab-change}
 
-- *Half the bed.* Lift half of the wet sand out with the spoon, straight into the waste bin. Where does the hill stand now? Compute it before you pour.
+- *Half the bed.* Lift half of the wet sand out with the spoon over the tray, and throw it into the waste bin. Where does the hill stand now? Compute it before you pour.
 - *A pulse in two halves.* Pour half a portion of colour, then half a portion of clear water, and go on as before. Does the hill change?
 - *A pause.* Wait for ten minutes after portion 3. Is portion 4 different from the first run? What spreads while nothing flows?
 
