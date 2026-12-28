@@ -12,7 +12,7 @@ Write down your guess before you start: of 32.0 g I get ______ g back, and most 
 
 @fig:rsk-ramp-lab in Chapter 1 has the sheet with the four questions for this lab. Copy it, and put in your own names, your own room and your own reasons to stop.
 
-::: lab lab:cry-three-parts (The bowl on your table) {kind=home kit=kitchen,pharmacy,measuring materials="water, sand 20 g, salt 10 g, paper-clips 6 pieces, magnet 1 piece, coffee-filter 1 piece, measuring-jug 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:cry-three-parts (The bowl on your table) {kind=home kit=kitchen,pharmacy,measuring materials="water, sand 20 g, salt 10 g, paper-clips 6 pieces, magnet 1 piece, coffee-filter 1 piece, measuring-jug 1 piece, plastic-dish 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 You take the mixture apart with a magnet, water, paper and air, and you weigh at the start and at the end. The work takes about an hour, and then the parts dry for some days. @fig:cry-lab-steps shows the way.
 

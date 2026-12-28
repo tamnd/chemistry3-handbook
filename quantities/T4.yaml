@@ -17,12 +17,6 @@
   dim: 1
   unit: 1
   home: T4/02-feedstocks-and-the-product-tree
-- symbol: p^\circ
-  name: standard pressure
-  dim: M L^-1 T^-2
-  unit: Pa
-  home: T4/03-hydrogen-and-synthesis-gas
-  chapters: [T4/06-sulfuric-acid]
 - symbol: K
   name: equilibrium constant
   dim: 1
