@@ -6,7 +6,6 @@ from _e4_gwt import (
     FULL,
     GREY,
     INK,
-    LEAF,
     MARK,
     MELT,
     PALE,
@@ -21,7 +20,6 @@ from _e4_gwt import (
     page,
     rect,
     tint,
-    way,
     words,
 )
 

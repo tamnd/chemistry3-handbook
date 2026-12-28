@@ -10,7 +10,6 @@ from _e4_gwt import (
     INK,
     LEAF,
     MARK,
-    ROCK,
     SOIL,
     WATER,
     W,

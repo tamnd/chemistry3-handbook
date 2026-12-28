@@ -15,7 +15,6 @@ from _e4_gwt import (
     SULFUR,
     WATER,
     Plot,
-    W,
     ball,
     bold,
     card,
