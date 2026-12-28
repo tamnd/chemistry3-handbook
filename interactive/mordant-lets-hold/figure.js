@@ -15,7 +15,7 @@ chbFigure("mordant-lets-hold", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="540" height="270"/>'], stay = Math.round(N * m.left / 100), i, n, x, y, on, px, py;
       function text(x, y, words, side, bold) { out.push('<text class="lab" style="font-size:12px' + (bold ? ";font-weight:bold" : "") + '" text-anchor="' + side + '" x="' + t.f2(x) + '" y="' + t.f2(y) + '">' + words + "</text>"); }
       function line(x, y, x2, y2, faint) { out.push('<line class="line" style="stroke-width:1"' + (faint ? ' opacity="0.22"' : "") + ' x1="' + t.f2(x) + '" y1="' + t.f2(y) + '" x2="' + t.f2(x2) + '" y2="' + t.f2(y2) + '"/>'); }
-      text(118, 18, vi ? "40 chiếc kẹp trên sợi" : "40 clamps on the fibre", "middle", true);
+      text(118, 18, vi ? "40 cái kẹp trên sợi" : "40 clamps on the fibre", "middle", true);
       for (i = 0; i < 5; i++) {
         y = 36 + 47 * i;
         out.push('<rect x="10" y="' + y + '" width="216" height="15" rx="4" fill="#C8A874" fill-opacity="0.4" stroke-width="1" ' + ink("stroke", "#8A6D3B") + "/>");

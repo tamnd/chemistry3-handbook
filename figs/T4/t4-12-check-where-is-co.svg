@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure t4-12-check-where-is-co from figs/T4/t4-12-check-where-is-co.py, function way; fig:mtl-check-where-is-co -->
-<metadata id="m3-figure">{"name": "t4-12-check-where-is-co", "source": "figs/T4/t4-12-check-where-is-co.py", "function": "way", "labels": ["fig:mtl-check-where-is-co"], "sha256": "24f7e2529997c2014bb4b196973fea3da17155fef8866369fd01865eed178fff", "kind": "drawing", "alt": "Four walls in a row, each with one door, seen from above. The first door is narrow and has a time of 8 seconds, and many dots wait in front of it. The next three doors are wide, with 0.5, 0.2 and 1 second, and few dots are between them."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-check-where-is-co", "source": "figs/T4/t4-12-check-where-is-co.py", "function": "way", "labels": ["fig:mtl-check-where-is-co"], "sha256": "27d74b96d1c79a43f9e82198362e552fab2418b4b69d5295ec6dd49c8d7d4d39", "kind": "drawing", "alt": "Four walls in a row, each with one door, seen from above. The first door is narrow and has a time of 8 seconds, and many dots wait in front of it. The next three doors are wide, with 0.5, 0.2 and 1 second, and few dots are between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

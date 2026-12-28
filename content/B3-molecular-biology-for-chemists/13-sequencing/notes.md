@@ -38,7 +38,7 @@ No person has done @lab:sqc-heap-of-snips or @lab:sqc-a-pore-that-stammers yet. 
 
 ## Where it goes
 
-The lamps, the cameras and the current amplifiers belong to Volume A13. Whole sets of messages, read as DNA and counted, are a matter of Volume B12. How one finds a word in a database of many texts stands in Volume T13. Chapter 14 begins with a pattern of repeats that somebody saw in a text and could not explain.
+The lamps, the cameras and the current amplifiers belong to Volume A13. Whole sets of messages, read as DNA and counted, are a matter of the same volume. How one finds a word in a database of many texts is told in books on bioinformatics. Chapter 14 begins with a pattern of repeats that somebody saw in a text and could not explain.
 
 ## Other books
 

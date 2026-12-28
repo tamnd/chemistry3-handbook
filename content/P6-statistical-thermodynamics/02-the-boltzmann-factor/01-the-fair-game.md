@@ -64,7 +64,7 @@ The rule is fair to the *ways*. It never promised to be fair to the players at e
 
 ::: example ex:bol-ten-players (Ten players)
 In how many of the 211,915,132 ways does one chosen player have nothing? Then nine others share all 30 squares, which gives $38!/(30!\,8!) = 48{,}903{,}492$ ways. The share is
-$$ \frac{48{,}903{,}492}{211{,}915{,}132} = \qty{0.231}{}, $$
+$$ \frac{\qty{48903492}{}}{\qty{211915132}{}} = \qty{0.231}{}, $$
 and with ten players this means 2.31 players without a square, on average. The same count for one, two and more squares gives
 
 | Squares in hand | 0 | 1 | 2 | 3 | 4 | 5 and more |

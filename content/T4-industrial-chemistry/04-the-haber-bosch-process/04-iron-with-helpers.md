@@ -48,7 +48,7 @@ Two helpers and two poisons, and what each of them does on the iron.
 
 ## What puts it to sleep {#sec:hab-poisons}
 
-A *poison* of a catalyst has nothing to do with poison for people. It is a substance that sits on the good places and does not leave (@fig:hab-helpers-poisons).
+A *poison* of a catalyst is not the same as a poison for people. It is a substance that sits on the good places and does not leave (@fig:hab-helpers-poisons). Some substances are both. Carbon monoxide (@sec:rfm-tool) and hydrogen sulfide (@sec:rfm-line) stop the iron, and they kill people too.
 
 Sulfur is the bad one. It holds on to iron for good, and one atom blocks a place for ever. Oxygen is milder. It comes from water, from carbon monoxide and from carbon dioxide, and when the gas is clean again, hydrogen carries it off. Encyclopedias call the first kind *permanent* and the second kind *temporary* [@wikipediahaberprocess2026].
 

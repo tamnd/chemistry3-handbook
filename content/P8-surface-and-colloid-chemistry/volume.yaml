@@ -1,0 +1,29 @@
+code: P8
+title: Surface and Colloid Chemistry
+description: >-
+  Rain draws no corners, and nobody rounds the drops. The edge of a liquid has a price, about seven hundredths of a joule for each square metre of water, and much of what you see in a kitchen, in soil and in a tube of paint is the hunt for a cheaper edge. This volume begins with one drop and its price. It shows what a curve does to it, why some leaves stay dry, and how a layer that is one molecule deep can stop a paper boat. Then it turns to powders: a gram of some solids has more surface than a tennis court, and you measure it yourself from the numbers of a real experiment, and learn why sixty-one laboratories did not agree on it. The second half asks why milk stays white and mud settles. You follow soap as it makes balls, grains that fall and dance, and a pinch of salt that lets a cloudy liquid clear. At the end you can say what holds a foam, a cream or a jelly together, and what ends it.
+slug: surface-and-colloid-chemistry
+level: undergraduate
+year: 4
+budget: 400                      # the number of the catalogue; the plan needs more and gets a new number from the built Chapters 1 and 8 (plan, Section 2.3)
+prerequisites: [P7]
+math3: []
+phys3: []
+cas: [66]
+units: SI
+lean_lib: P8
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-why-are-drops-round
+  - 02-curved-is-different
+  - 03-wet-or-not-wet
+  - 04-one-layer-deep
+  - 05-seats-for-molecules
+  - 06-layers-on-layers
+  - 07-holes
+  - 08-heads-and-tails
+  - 09-shape-from-packing
+  - 10-small-things-fall-slowly
+  - 11-friends-at-a-distance
+  - 12-foams-gels-and-guards

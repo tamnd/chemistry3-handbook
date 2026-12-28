@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure t4-03-two-beds-in-a-row from figs/T4/t4-03-two-beds-in-a-row.py, function way; fig:rfm-two-beds -->
-<metadata id="m3-figure">{"name": "t4-03-two-beds-in-a-row", "source": "figs/T4/t4-03-two-beds-in-a-row.py", "function": "way", "labels": ["fig:rfm-two-beds"], "sha256": "7cc88da4d45a4116e8cc09c98f0ff5a3969cdea488c902e4e8d9c8df7808e3e7", "kind": "drawing", "alt": "Gas with 13.2 percent carbon monoxide goes at 350 degrees Celsius into a hot bed and leaves at 421 degrees with 3.3 percent. A cooler takes heat out. The gas goes at 200 degrees into a cool bed and leaves at 226 degrees with 0.3 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-two-beds-in-a-row", "source": "figs/T4/t4-03-two-beds-in-a-row.py", "function": "way", "labels": ["fig:rfm-two-beds"], "sha256": "c675b2521b6bf87ebeb2dd1d6b6594dd514487b7b68591b2e096d8c6680a6a6e", "kind": "drawing", "alt": "Gas with 13.2 percent carbon monoxide goes at 350 degrees Celsius into a hot bed and leaves at 421 degrees with 3.3 percent. A cooler takes heat out. The gas goes at 200 degrees into a cool bed and leaves at 226 degrees with 0.3 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

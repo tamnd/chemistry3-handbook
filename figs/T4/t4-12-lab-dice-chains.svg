@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure t4-12-lab-dice-chains from figs/T4/t4-12-lab-dice-chains.py, function way; fig:mtl-lab-dice-chains -->
-<metadata id="m3-figure">{"name": "t4-12-lab-dice-chains", "source": "figs/T4/t4-12-lab-dice-chains.py", "function": "way", "labels": ["fig:mtl-lab-dice-chains"], "sha256": "4968bb0eb11a74cfc1e09e45ce3b99cb7053ce8db53de2d6c762369788186234", "kind": "drawing", "alt": "Left the rule: a die with 1 to 5 gives one more square, a die with 6 means stop. Right three rows. The throw 6 gives a chain of one square. The throws 3, 6 give a chain of two squares. The throws 1, 4, 2, 5, 6 give a chain of five squares."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-lab-dice-chains", "source": "figs/T4/t4-12-lab-dice-chains.py", "function": "way", "labels": ["fig:mtl-lab-dice-chains"], "sha256": "aa8f5e445e61ec3825dfcdd265488bd565eba828c0a20b612c64ca9c6fb54df1", "kind": "drawing", "alt": "Left the rule: a die with 1 to 5 gives one more square, a die with 6 means stop. Right three rows. The throw 6 gives a chain of one square. The throws 3, 6 give a chain of two squares. The throws 1, 4, 2, 5, 6 give a chain of five squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.43pt" height="215.87pt" viewBox="0 0 365.43 215.87">
 <!-- figure t4-12-tree-of-methanol from figs/T4/t4-12-tree-of-methanol.py, function way; fig:mtl-tree-of-methanol -->
-<metadata id="m3-figure">{"name": "t4-12-tree-of-methanol", "source": "figs/T4/t4-12-tree-of-methanol.py", "function": "way", "labels": ["fig:mtl-tree-of-methanol"], "sha256": "90442b2e8f4779d8668781fdb2ef4231f587132638df11cb95c3087086965366", "kind": "graph", "alt": "A picture of bands whose width is the mass. From the left come 97 million tonnes of methanol. They split into formaldehyde for glue and resins 24, acetic acid 10, other substances 15, fuel, heat and ships 29, and alkenes for plastics 19 million tonnes."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-tree-of-methanol", "source": "figs/T4/t4-12-tree-of-methanol.py", "function": "way", "labels": ["fig:mtl-tree-of-methanol"], "sha256": "0c0c441f4661a620fc0228ff396e760e397371ffaa6b42f56cce9bfa6fdeec24", "kind": "graph", "alt": "A picture of bands whose width is the mass. From the left come 97 million tonnes of methanol. They split into formaldehyde for glue and resins 24, acetic acid 10, other substances 15, fuel, heat and ships 29, and alkenes for plastics 19 million tonnes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t4-04-hill-with-and-without from figs/T4/t4-04-hill-with-and-without.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-hill-with-and-without", "source": "figs/T4/t4-04-hill-with-and-without.py", "function": "way", "labels": [], "sha256": "a24e5ecfa128e5827344ccfb9b7a2647be7d0c9efe10b323b9cf89852df07f5b", "kind": "energy-profile", "alt": "An energy profile. The gases start on the left, and ammonia lies lower on the right. A dashed line goes over a very high hill without a catalyst. A solid line on iron goes over a low hill. Both lines begin and end at the same two heights, and the 46 kilojoules between the ends are the same."}</metadata>
+<!-- figure t4-04-hill-with-and-without from figs/T4/t4-04-hill-with-and-without.py, function way; fig:hab-hills -->
+<metadata id="m3-figure">{"name": "t4-04-hill-with-and-without", "source": "figs/T4/t4-04-hill-with-and-without.py", "function": "way", "labels": ["fig:hab-hills"], "sha256": "f6afb108359b235f9b18b181cfda1abdb352488729379ee6fd1fa5b65af46a61", "kind": "energy-profile", "alt": "An energy profile. The gases start on the left, and ammonia lies lower on the right. A dashed line goes over a very high hill without a catalyst. A solid line on iron goes over a low hill. Both lines begin and end at the same two heights, and the 46 kilojoules between the ends are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

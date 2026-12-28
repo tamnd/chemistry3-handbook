@@ -1,0 +1,14 @@
+key: steven2025
+type: article
+authors: [Alan Steven]
+title: "How to develop a sustainable palladium-catalyzed cross-coupling reactions for active ingredient manufacture"
+journal: Frontiers in Catalysis
+year: 2025
+volume: 5
+pages: "1635370"
+doi: 10.3389/fctls.2025.1635370
+accessed: 2026-12-28
+open: true
+note: "The view of a chemist who works for a maker of medicines, and no measurement. Read in parts: at most 0.1 mol of catalyst for 100 mol counts as a high turnover, a used catalyst is hard to use again in a medicine, the metal is sent back and credited, and the ligand is lost."
+uses:
+  T3/05: "What counts as a small loading, and what happens to the metal after the batch."

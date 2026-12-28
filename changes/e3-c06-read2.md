@@ -1,0 +1,1 @@
+- Fixed: E3 Chapter 6, the answer for the slice at 90 °C says how far the model of the race can be trusted there.

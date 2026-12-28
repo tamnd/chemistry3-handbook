@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-04-argon-builds-up from figs/T4/t4-04-argon-builds-up.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-argon-builds-up", "source": "figs/T4/t4-04-argon-builds-up.py", "function": "way", "labels": [], "sha256": "c497a326a4857784f4237b4e248cd57d158bd0252fca35559f4a5ad10af9f76c", "kind": "graph", "alt": "A graph of the argon before the converter in percent against the number of rounds from 0 to 100. Without a purge the line climbs from 1 percent to 13 and goes on. With a purge of 2 percent it bends and stays below 8. With 5 percent it stays below 4."}</metadata>
+<!-- figure t4-04-argon-builds-up from figs/T4/t4-04-argon-builds-up.py, function way; fig:hab-argon-builds-up -->
+<metadata id="m3-figure">{"name": "t4-04-argon-builds-up", "source": "figs/T4/t4-04-argon-builds-up.py", "function": "way", "labels": ["fig:hab-argon-builds-up"], "sha256": "db75b774bd8b3953a2dba7bca40999a69b7866b1aef8c697978d37f1062d3852", "kind": "graph", "alt": "A graph of the argon before the converter in percent against the number of rounds from 0 to 100. Without a purge the line climbs from 1 percent to 13 and goes on. With a purge of 2 percent it bends and stays below 8. With 5 percent it stays below 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

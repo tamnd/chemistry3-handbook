@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t4-04-three-views-of-the-synthesis from figs/T4/t4-04-three-views-of-the-synthesis.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-three-views-of-the-synthesis", "source": "figs/T4/t4-04-three-views-of-the-synthesis.py", "function": "way", "labels": [], "sha256": "55682342c6f648d30b04514ecbc44d461642b3a7f5e87d0d9324e641c96814ca", "kind": "three-views", "alt": "Three views of the synthesis. What you see: a steel tower as tall as a house, with gas in at the top and out below. What the molecules do: one nitrogen and three hydrogen on iron become two ammonia. What the account says: half a mole of nitrogen and one and a half of hydrogen become one mole of ammonia, two moles become one, and 46 kilojoules come out."}</metadata>
+<!-- figure t4-04-three-views-of-the-synthesis from figs/T4/t4-04-three-views-of-the-synthesis.py, function way; fig:hab-three-views -->
+<metadata id="m3-figure">{"name": "t4-04-three-views-of-the-synthesis", "source": "figs/T4/t4-04-three-views-of-the-synthesis.py", "function": "way", "labels": ["fig:hab-three-views"], "sha256": "9d3c2e6ffa4e612d61659d08375ad10efe6ddced2581af9443fa0a773f5a9ad1", "kind": "three-views", "alt": "Three views of the synthesis. What you see: a steel tower as tall as a house, with gas in at the top and out below. What the molecules do: one nitrogen and three hydrogen on iron become two ammonia. What the account says: half a mole of nitrogen and one and a half of hydrogen become one mole of ammonia, two moles become one, and 46 kilojoules come out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure t4-12-poison-in-the-body from figs/T4/t4-12-poison-in-the-body.py, function way; fig:mtl-poison-in-the-body -->
-<metadata id="m3-figure">{"name": "t4-12-poison-in-the-body", "source": "figs/T4/t4-12-poison-in-the-body.py", "function": "way", "labels": ["fig:mtl-poison-in-the-body"], "sha256": "408ca9b63c78c8c16fd6754e5d0ceda047f4fed6de29a2ed271822b414a465b6", "kind": "drawing", "alt": "A row of three molecules with arrows: methanol, then formaldehyde, then formic acid. A frame around them says: in the liver. A last arrow leads to two boxes: cells cannot use oxygen, and the nerve of the eye suffers first."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-poison-in-the-body", "source": "figs/T4/t4-12-poison-in-the-body.py", "function": "way", "labels": ["fig:mtl-poison-in-the-body"], "sha256": "5fcf35e97a0c7c75c5ff9a3b3de8bf43870d588035c123f3b5deaed81f764087", "kind": "drawing", "alt": "A row of three molecules with arrows: methanol, then formaldehyde, then formic acid. A frame around them says: in the liver. A last arrow leads to two boxes: cells cannot use oxygen, and the nerve of the eye suffers first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

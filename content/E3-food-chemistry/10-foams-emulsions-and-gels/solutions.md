@@ -220,7 +220,7 @@ A single drop needs 3.6 days. A cluster of about ten drops would be fast enough.
 
 *The cluster.* To be up in 18 hours it must be $87/18 = 4.8$ times as fast, so $\sqrt{4.8} = 2.2$ times as large. A ball that is 2.2 times as large has $2.2^3 = 11$ times the volume. With 12 hours you get 19 drops, and with 24 hours 7. So "about ten".
 
-*A million.* It would be 100 times as large and 10,000 times as fast, and it would need 87 hours / 10,000, which is 31 seconds. Such a thing is 0.4 mm wide, and Stokes' formula is at its end there. A real cluster is loose, with milk between its drops, so it is lighter against the milk by less, and slower. But even so it would need minutes.
+*A million.* It would be 100 times as large and 10,000 times as fast, and it would need 87 hours / 10,000, which is 31 seconds. Such a thing is 0.4 mm wide, and Stokes' formula is at its end there. A real cluster is loose, with milk between its drops, so its density differs less from that of the milk, and it is slower. But even so it would need minutes.
 
 *What to make of it.* The two numbers do not contradict each other. A cluster does not exist from the start. Drops must meet first, and this takes time. So the hours are probably the time for *growing*, and the way up is short. Our estimate says only how large a cluster must be *at least*.
 :::

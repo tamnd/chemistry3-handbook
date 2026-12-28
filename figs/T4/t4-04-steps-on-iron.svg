@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure t4-04-steps-on-iron from figs/T4/t4-04-steps-on-iron.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-steps-on-iron", "source": "figs/T4/t4-04-steps-on-iron.py", "function": "way", "labels": [], "sha256": "812be86832bc0a54af1b3787a4b76f69d0d5041b5df69993497aa3a68f35c862", "kind": "particles", "alt": "Six pictures of the same iron surface. One: nitrogen and hydrogen land. Two, marked as the slow step: the two nitrogen atoms come apart and sit on the iron. Three: hydrogen comes apart. Four: a hydrogen atom joins a nitrogen atom. Five: the third hydrogen atom joins. Six: ammonia flies off, and the iron is as it was."}</metadata>
+<!-- figure t4-04-steps-on-iron from figs/T4/t4-04-steps-on-iron.py, function way; fig:hab-steps -->
+<metadata id="m3-figure">{"name": "t4-04-steps-on-iron", "source": "figs/T4/t4-04-steps-on-iron.py", "function": "way", "labels": ["fig:hab-steps"], "sha256": "9ffc591253d70e3d1341b055f0a4bdc3e3f3daffbb972aa23fbd725fcf836b9b", "kind": "particles", "alt": "Six pictures of the same iron surface. One: nitrogen and hydrogen land. Two, marked as the slow step: the two nitrogen atoms come apart and sit on the iron. Three: hydrogen comes apart. Four: a hydrogen atom joins a nitrogen atom. Five: the third hydrogen atom joins. Six: ammonia flies off, and the iron is as it was."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-04-summary-window-loop-stairs from figs/T4/t4-04-summary-window-loop-stairs.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-summary-window-loop-stairs", "source": "figs/T4/t4-04-summary-window-loop-stairs.py", "function": "way", "labels": [], "sha256": "c8d46dfcb040dfab08086e0a3cb4e0b2e29bf8ef959399bde7ead0b7e5fe2d7d", "kind": "drawing", "alt": "Three cards. The window: not too cold, not too hot, not too much pressure, about 400 to 530 degrees and 100 to 300 bar. The loop: a small part reacts in one pass, and the rest goes round, 15 percent become 95. The stairs: warm in the bed, cool between the beds, 3 to 18 percent in three beds."}</metadata>
+<!-- figure t4-04-summary-window-loop-stairs from figs/T4/t4-04-summary-window-loop-stairs.py, function way; fig:hab-summary -->
+<metadata id="m3-figure">{"name": "t4-04-summary-window-loop-stairs", "source": "figs/T4/t4-04-summary-window-loop-stairs.py", "function": "way", "labels": ["fig:hab-summary"], "sha256": "d3319ddd6e4526ab24e0a5af4591b5ebd05bd31c655896484d5969631650cc62", "kind": "drawing", "alt": "Three cards. The window: not too cold, not too hot, not too much pressure, about 400 to 530 degrees and 100 to 300 bar. The loop: a small part reacts in one pass, and the rest goes round, 15 percent become 95. The stairs: warm in the bed, cool between the beds, 3 to 18 percent in three beds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

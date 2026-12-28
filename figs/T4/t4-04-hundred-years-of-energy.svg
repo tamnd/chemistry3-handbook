@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t4-04-hundred-years-of-energy from figs/T4/t4-04-hundred-years-of-energy.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-hundred-years-of-energy", "source": "figs/T4/t4-04-hundred-years-of-energy.py", "function": "way", "labels": [], "sha256": "c3b4090eebf3365a065ed73f23fe6c1db1424302f5c9de2ca8daff8009a9d2d7", "kind": "graph", "alt": "A graph of the energy for one tonne of ammonia in gigajoules against the year from 1920 to 2021. Plants with coal or coke needed 95 to 100 in the 1920s and 88 in 1940. Plants with natural gas went from 55 about 1950 to 40 in the 1960s, 28 in 1991 and 26 now. Plants with electrolysis of water went from 48 to 50 in the 1920s to 36 in the 1980s and 33 now. A level line at 20.6 is the methane of the equation."}</metadata>
+<!-- figure t4-04-hundred-years-of-energy from figs/T4/t4-04-hundred-years-of-energy.py, function way; fig:hab-hundred-years -->
+<metadata id="m3-figure">{"name": "t4-04-hundred-years-of-energy", "source": "figs/T4/t4-04-hundred-years-of-energy.py", "function": "way", "labels": ["fig:hab-hundred-years"], "sha256": "a64d84e8eca4fa46fd3f41a827e1119608ab1a9c36ef393fb89e79a501bba435", "kind": "graph", "alt": "A graph of the energy for one tonne of ammonia in gigajoules against the year from 1920 to 2021. Plants with coal or coke needed 95 to 100 in the 1920s and 88 in 1940. Plants with natural gas went from 55 about 1950 to 40 in the 1960s, 28 in 1991 and 26 now. Plants with electrolysis of water went from 48 to 50 in the 1920s to 36 in the 1980s and 33 now. A level line at 20.6 is the methane of the equation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
