@@ -18,7 +18,7 @@ These six numbers are all that a record needs to tell the size and the form of t
 Six boxes on one flat lattice. A to E have points at all their corners, and copies of each of them cover the page. F fails: two of its corners lie between the points, so a copy of F beside it finds another surrounding.
 :::
 
-A, B and C in @fig:cub-many-cells look very different, and all of them have the same area. No accident: each holds one point. D and E hold more.
+A, B and C in @fig:cub-many-cells look different, and all of them have the same area. No accident: each holds one point. D and E hold more.
 
 ## How many points in a cell? {#sec:cub-how-many-points}
 

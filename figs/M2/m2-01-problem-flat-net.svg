@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure m2-01-problem-flat-net from figs/M2/m2-01-problem-flat-net.py, function f; fig:cub-problem-net -->
-<metadata id="m3-figure">{"name": "m2-01-problem-flat-net", "source": "figs/M2/m2-01-problem-flat-net.py", "function": "f", "labels": ["fig:cub-problem-net"], "sha256": "3e435116de78983a7989e0faebd05ce934bce9e661fb9bfd5a770e0072c565ad", "kind": "drawing", "alt": "Four rows of circles on a square net. In the middle of each four circles stands a triangle. The triangles of the first column point up, those of the second column down, and so on in turn."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-problem-flat-net", "source": "figs/M2/m2-01-problem-flat-net.py", "function": "f", "labels": ["fig:cub-problem-net"], "sha256": "d1c65c77fb4f2d8607475a28b037b7889ae763a122993a59148bc12e11379174", "kind": "drawing", "alt": "Four rows of circles on a square net. In the middle of each four circles stands a triangle. The triangles of the first column point up, those of the second column down, and so on in turn."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.42 89 L 38 89 L 38 127.36 L 2.42 127.36 Z M 2.42 89 "/>

@@ -25,7 +25,7 @@ The lecture that W. L. Bragg gave in 1922 is free to read and needs no more than
 ## Talk about it
 
 1. Somebody says: "The cell does not exist, so it is not science." What do you answer? Think of the lines of latitude on a globe.
-2. In the data lab one record was alone against two other numbers. Is the majority a proof? What would you need to call the record wrong?
+2. In the data lab one record stood against two other numbers. Is the majority a proof? What would you need to call the record wrong?
 3. Haüy's bricks do not exist, and they led him to the right rule for the faces. Do you know another idea that was wrong and useful?
 
 And one thing to show: take a sheet of squared paper and draw a pattern of circles and crosses that repeats. Ask somebody to mark all points that are like the first circle. Then ask for the smallest box, and for another box that is just as small. Nothing is needed but the paper and a pencil.

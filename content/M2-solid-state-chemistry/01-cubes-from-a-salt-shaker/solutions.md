@@ -116,7 +116,7 @@ The content of a cell has 287.6 g for one mole of cells. This is two $\ce{Cu2O}$
 ::: solution exr:cub-find-the-formula
 Turn @eq:cub-density round:
 $$ Z_\mathrm{f}M = \rho N_\mathrm{A}a^3 = 6.14 \times 6.022 \times 10^{23} \times (4.2685 \times 10^{-8})^3 = \qty{287.6}{g/mol}. $$
-Divide by the two molar masses. With $\ce{Cu2O}$, 143.09 g/mol, the result is 2.01. With $\ce{CuO}$, 79.55 g/mol, it is 3.62. A number of formula units has to be whole, so it is $\ce{Cu2O}$ with two.
+Divide by the two molar masses. With $\ce{Cu2O}$, 143.09 g/mol, the result is 2.01. With $\ce{CuO}$, 79.55 g/mol, it is 3.62. The count of formula units has to be whole, so it is $\ce{Cu2O}$ with two.
 
 For four $\ce{CuO}$ the density would have to be 6.79 g/cm³, eleven percent more. A usual balance does not make such an error, but a block with many holes could. This is why the red colour is a welcome second witness: $\ce{CuO}$ is black.
 :::
@@ -159,7 +159,7 @@ The cube of eight ions has the edge $a/2 = \qty{282.0}{pm}$. This is half a step
 
 At a corner of the free cube three edges meet, so each ion has three neighbours. In a grain it has six. The outer ions of a grain have fewer than six as well, but in a grain of 0.30 mm only about six ions in a million lie on a face. In the cube of eight all of them do. So such a cluster would be another thing, with other distances and other properties.
 
-You can take a grain apart into smaller and smaller pieces. Nowhere is there a line at which salt ends. The properties change slowly, and only with very few ions they change a lot. The formula NaCl tells a ratio and no piece.
+You can take a grain apart into smaller and smaller pieces. Nowhere is there a line at which salt ends. The properties change slowly, and only with a few ions they change a lot. The formula NaCl tells a ratio and no piece.
 :::
 
 ::: answer exr:cub-two-metals
@@ -185,7 +185,7 @@ For salt $e = 0.05/564.01 = 8.9 \times 10^{-5}$, and three times this is $2.7 \t
 
 For sodium fluoride the old edge is longer by $e = 0.0315$. The quick rule says 9.5 percent. The exact ratio is $1/1.0315^3 = 0.911$, so 8.9 percent less than with the new edge. For errors of a few percent the rule already bends.
 
-2.55 against 2.79 is far too much for a balance. Whoever knows @eq:cub-density sees in a minute that one of the two records is not usable. The date alone would not have told it: many old edges are excellent.
+2.55 against 2.79 is far too much for a balance. Whoever knows @eq:cub-density sees in a minute that one of the two records is not usable. The date would not have told it: many old edges are excellent.
 :::
 
 ::: answer exr:cub-a-quarter
@@ -244,5 +244,5 @@ The ratio is 0.100.
 
 *Two tests.* First, crush the block to a fine powder and press it in a small form. The density must rise a lot, and the cell must stay. Second, let the holes fill with a liquid that does not dissolve salt, and weigh how much goes in. With all holes open to the outside, a cubic centimetre of the block takes up 0.90 cm³ of it. If it takes up less, some holes are closed.
 
-*What the X-rays leave open.* The lines tell only about the crystals. The holes can be large or small, round or long, and the picture of the cell is the same. Very small crystals would make the lines broader, and these lines are sharp. So the walls between the holes are many cells thick. Fresh snow and a loaf of bread are built in this way as well: a light body made of a heavier solid and much air.
+*What the X-rays leave open.* The lines tell only about the crystals. The holes can be large or small, round or long, and the picture of the cell is the same. Tiny crystals would make the lines broader, and these lines are sharp. So the walls between the holes are many cells thick. Fresh snow and a loaf of bread are built in this way as well: a light body made of a heavier solid and much air.
 :::

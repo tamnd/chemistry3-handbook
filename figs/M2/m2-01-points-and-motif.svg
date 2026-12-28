@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure m2-01-points-and-motif from figs/M2/m2-01-points-and-motif.py, function f; fig:cub-points-and-motif -->
-<metadata id="m3-figure">{"name": "m2-01-points-and-motif", "source": "figs/M2/m2-01-points-and-motif.py", "function": "f", "labels": ["fig:cub-points-and-motif"], "sha256": "2873f194654cdf47db6b4a524b10eb9252a1b527069d71d2dd43c2e2bd7243b7", "kind": "crystal", "alt": "Left: thirteen points on a net. Middle: the basis, one chloride ion on a point and one sodium ion to the right of it. Right: the pair on every point gives a chessboard of ions."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-points-and-motif", "source": "figs/M2/m2-01-points-and-motif.py", "function": "f", "labels": ["fig:cub-points-and-motif"], "sha256": "147aaea0fc45127accf54065d3d706a8bee04192106547f445ee5f34b9a08703", "kind": "crystal", "alt": "Left: thirteen points on a net. Middle: the basis, one chloride ion on a point and one sodium ion to the right of it. Right: the pair on every point gives a chessboard of ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

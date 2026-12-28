@@ -34,30 +34,32 @@ W. L. Bragg went over this bridge in the other direction. In 1913 nobody knew th
 
 Here are the cells that you will meet again and again. In the records the edges stand in ångström, a unit that is as old as the first cells and is still in use. One ångström, 1 Å, is 100 pm or 0.1 nm. In this volume all lengths stand in picometres. Only this table has both.
 
-| Solid | Edge in Å, as in the record | Edge in pm | $Z_\mathrm{f}$ | Density from the cell, g/cm³ |
-| ---------------- | ------------ | ------------ | ----- | ------------ |
-| NaCl [@cod9003308] | 5.6401 | 564.01 | 4 | 2.164 |
-| KCl [@cod9003112] | 6.2879 | 628.79 | 4 | 1.992 |
-| CsCl [@cod9008789] | 4.123 | 412.3 | 1 | 3.989 |
-| CaF₂ [@cod2300449] | 5.4632 | 546.32 | 4 | 3.180 |
-| ZnS, sphalerite [@cod9000107] | 5.4093 | 540.93 | 4 | 4.089 |
-| TiO₂, rutile [@cod9004141] | 4.593; 2.959 | 459.3; 295.9 | 2 | 4.249 |
-| Cu [@cod5000216] | 3.615 | 361.5 | 4 | 8.935 |
-| Si [@cod9011998] | 5.4309 | 543.09 | 8 | 2.329 |
-| C, diamond [@cod9011997] | 3.5670 | 356.70 | 8 | 3.516 |
+| Solid | Record | Edge in Å, as in the record | Edge in pm | $Z_\mathrm{f}$ | Density from the cell, g/cm³ |
+| ---------------- | ---------- | ------------ | ------------ | ----- | ------------ |
+| NaCl | 9003308 | 5.6401 | 564.01 | 4 | 2.164 |
+| KCl | 9003112 | 6.2879 | 628.79 | 4 | 1.992 |
+| CsCl | 9008789 | 4.123 | 412.3 | 1 | 3.989 |
+| CaF₂ | 2300449 | 5.4632 | 546.32 | 4 | 3.180 |
+| ZnS, sphalerite | 9000107 | 5.4093 | 540.93 | 4 | 4.089 |
+| TiO₂, rutile | 9004141 | 4.593; 2.959 | 459.3; 295.9 | 2 | 4.249 |
+| Cu | 5000216 | 3.615 | 361.5 | 4 | 8.935 |
+| Si | 9011998 | 5.4309 | 543.09 | 8 | 2.329 |
+| C, diamond | 9011997 | 3.5670 | 356.70 | 8 | 3.516 |
+
+The records are open to everybody in the Crystallography Open Database, under the numbers of the table [@cod9003308; @cod9003112; @cod9008789; @cod2300449; @cod9000107; @cod9004141; @cod5000216; @cod9011998; @cod9011997].
 
 Rutile is no cube. Its box has a square base with $a = b$, and a shorter height $c$, so $V = a^2c$. A cell of this form is called *tetragonal*.
 
-Look at sodium chloride and potassium chloride. K⁺ is heavier than Na⁺, and yet potassium chloride is the lighter solid. The larger ion makes the box larger, and the box has the third power of the edge. This happens often, and a table of molar masses alone does not tell you.
+Look at sodium chloride and potassium chloride. K⁺ is heavier than Na⁺, and yet potassium chloride is the lighter solid. The larger ion makes the box larger, and the box has the third power of the edge. This happens often, and a table of molar masses does not tell you.
 
 ## When the two do not agree {#sec:cub-do-not-agree}
 
-A test is worth something only when it can fail. Here are three solids. For each of them one person computed the density from the cell and another one measured it.
+A test is worth something only when it can fail. Here are three solids. For each of them one person computed the density from the cell and another one measured it. The measured densities are from the Handbook of Mineralogy [@handbookcopper; @handbookrutile].
 
 | Solid | From the cell, g/cm³ | Measured, g/cm³ | Cell against scale |
 | ---------------- | ------------ | ------------ | ------------ |
-| copper | 8.94 | 8.95 [@handbookcopper] | −0.2 % |
-| rutile | 4.25 | 4.23 [@handbookrutile] | +0.4 % |
+| copper | 8.94 | 8.95 | −0.2 % |
+| rutile | 4.25 | 4.23 | +0.4 % |
 | an invented oxide MO | 6.02 | 5.78 | +4.1 % |
 
 ::: figure fig:cub-fails {fig=m2-01-the-solid-that-fails width=1}
@@ -74,7 +76,7 @@ Copper and rutile pass. For the oxide something is wrong, and now you are a dete
 
 *The cell is not full.* Perhaps one ion out of twenty is missing, here and there, without a pattern. X-rays look at billions of cells at once, so they show the mean of all cells and hide the gap. The scale does not hide it.
 
-The last one sounds like an excuse. It is a real case, and an important one. There is an oxide of iron whose crystals always lack some of their iron, so its formula is not quite FeO. You will find the missing ions in Chapters 9 and 10. There a density with three good figures will tell you more than a picture.
+The last one sounds like an excuse. It is a real case, and an important one. There is an oxide of iron whose crystals always lack some of their iron, so its formula is not exactly FeO. You will find the missing ions in Chapters 9 and 10. There a density with three good figures will tell you more than a picture.
 
 ::: check chk:from-the-cell-to-the-scale
 1. Which of the four would you test first for the invented oxide, and how?

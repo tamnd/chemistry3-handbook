@@ -42,7 +42,7 @@ half of the diagonal through the inside of the cube. The differences can be $+\t
 
 The list has two lines, one Cs⁺ and one Cl⁻. So the cell holds one formula unit.
 
-*Check.* The next distance is one edge, 412.3 pm, between two ions of the same kind. It is longer than 357.1 pm, so the eight are really the nearest.
+*Check.* The next distance is one edge, 412.3 pm, between two ions of the same kind. It is longer than 357.1 pm, so the eight are the nearest.
 :::
 
 ::: figure fig:cub-caesium {fig=m2-01-caesium-chloride-cell width=1}

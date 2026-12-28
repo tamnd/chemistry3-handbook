@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m2-01-problem-tetragonal-cell from figs/M2/m2-01-problem-tetragonal-cell.py, function f; fig:cub-problem-rutile -->
-<metadata id="m3-figure">{"name": "m2-01-problem-tetragonal-cell", "source": "figs/M2/m2-01-problem-tetragonal-cell.py", "function": "f", "labels": ["fig:cub-problem-rutile"], "sha256": "d5e6ebfd20991147889c5fe4251db1b0a60c77af76b9bd371f833677ea0cb1ce", "kind": "drawing", "alt": "Left: a square with two sides of 459.3 pm and a line from one end of the side a to the end of the side b, named (110). Right: a rectangle, 459.3 pm wide and 295.9 pm high, with a line from the end of a to the end of c, named (101)."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-problem-tetragonal-cell", "source": "figs/M2/m2-01-problem-tetragonal-cell.py", "function": "f", "labels": ["fig:cub-problem-rutile"], "sha256": "bd0e3e8082d47628c268678a1cfbe5ae4efa8e62dbf33bf23d905d83e3d583e8", "kind": "drawing", "alt": "Left: a square with two sides of 459.3 pm and a line from one end of the side a to the end of the side b, named (110). Right: a rectangle, 459.3 pm wide and 295.9 pm high, with a line from the end of a to the end of c, named (101)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

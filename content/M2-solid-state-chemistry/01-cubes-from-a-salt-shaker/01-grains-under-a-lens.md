@@ -20,19 +20,17 @@ Why should this be so? Think of a stack of paper. If you push a side of the stac
 
 ## What breaks along a plane {#sec:cub-what-breaks}
 
-Now break a grain. The pieces of a salt crystal are boxes again, with new faces as flat as the old ones. The books on minerals write "cleavage perfect" for it [@handbookhalite]. A bead of glass gives pieces with curved, sharp edges, and no two of them are alike.
+Now think of a grain that breaks. The pieces of a salt crystal are boxes again, with new faces as flat as the old ones. The books on minerals write "cleavage perfect" for it [@handbookhalite]. A bead of glass gives pieces with curved, sharp edges, and no two of them are alike.
 
 ::: figure fig:cub-break {fig=m2-01-a-break-along-a-plane width=1}
 Left, a box of salt breaks into boxes. Right, a bead of glass breaks into pieces with curved sides. Drawn as an idea.
 :::
 
-::: caution
 Do this on paper only. Splinters of glass and of crystals cut, and they fly into eyes.
-:::
 
 The break finds planes that were there before. Glass has none, for its atoms have no pattern that repeats (@def:brg-crystal). Haüy went one step further. If each piece of calcite breaks into smaller pieces with the same angles, then perhaps this goes on, down to a brick that does not break any more. A crystal would be a wall of such bricks.
 
-With bricks he could explain slanted faces. Take away one row of bricks more in each layer, and the wall gets a stair. When the bricks are very small, the stair looks like a smooth slope. And because one can leave out one row or two rows, but not 1.37 rows, only certain slopes are possible. Simple whole numbers stand behind the faces of a crystal. You will use them in @sec:planes-with-three-numbers.
+With bricks he could explain slanted faces. Take away one row of bricks more in each layer, and the wall gets a stair. When the bricks are small enough, the stair looks like a smooth slope. And because one can leave out one row or two rows, but not 1.37 rows, only certain slopes are possible. Simple whole numbers stand behind the faces of a crystal. You will use them in @sec:planes-with-three-numbers.
 
 Two things in this picture have not survived. Nothing in salt stops a break at a last brick. And the bricks touch without a gap, while the inside of a crystal is made of ions with a lot of electrons between them. What has survived is the best part: *something repeats, by whole steps, and it is far too small for a lens.*
 

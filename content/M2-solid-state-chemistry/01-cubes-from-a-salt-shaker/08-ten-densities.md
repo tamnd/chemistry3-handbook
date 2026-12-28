@@ -12,16 +12,18 @@ You have ten cells from a database, and ten measured densities from a handbook. 
 
 | Solid | Record | Cell, pm | $Z_\mathrm{f}$ | $M$, g/mol | Measured, g/cm³ |
 | ------------ | ------------ | ------------ | ----- | ------- | ------------ |
-| NaCl | [@cod9003308] | 564.01 | 4 | 58.44 | 2.168 [@handbookhalite] |
-| TiO₂ | [@cod9004141] | 459.3; 459.3; 295.9 | 2 | 79.87 | 4.23 [@handbookrutile] |
-| NaF | [@cod9007457] | 463.40 | 4 | 41.99 | 2.79 [@handbookvilliaumite] |
-| Cu₂O | [@cod9007497] | 426.85 | 2 | 143.09 | 6.14 [@handbookcuprite] |
-| AgCl | [@cod9008597] | 547 | 4 | 143.32 | 5.556 [@handbookchlorargyrite] |
-| Ag | [@cod9008459] | 408.62 | 4 | 107.87 | 10.5 [@handbooksilver] |
-| Au | [@cod9008463] | 407.83 | 4 | 196.97 | 19.3 [@handbookgold] |
-| FeS₂ | [@cod5000115] | 541.79 | 4 | 119.97 | 5.018 [@handbookpyrite] |
-| Fe₃O₄ | [@cod9000926] | 839.58 | 8 | 231.53 | 5.175 [@handbookmagnetite] |
-| PbS | [@cod9008694] | 593.62 | 4 | 239.26 | 7.58 [@handbookgalena] |
+| NaCl | 9003308 | 564.01 | 4 | 58.44 | 2.168 |
+| TiO₂ | 9004141 | 459.3; 459.3; 295.9 | 2 | 79.87 | 4.23 |
+| NaF | 9007457 | 463.40 | 4 | 41.99 | 2.79 |
+| Cu₂O | 9007497 | 426.85 | 2 | 143.09 | 6.14 |
+| AgCl | 9008597 | 547 | 4 | 143.32 | 5.556 |
+| Ag | 9008459 | 408.62 | 4 | 107.87 | 10.5 |
+| Au | 9008463 | 407.83 | 4 | 196.97 | 19.3 |
+| FeS₂ | 5000115 | 541.79 | 4 | 119.97 | 5.018 |
+| Fe₃O₄ | 9000926 | 839.58 | 8 | 231.53 | 5.175 |
+| PbS | 9008694 | 593.62 | 4 | 239.26 | 7.58 |
+
+The sources, in the order of the table: the records [@cod9003308; @cod9004141; @cod9007457; @cod9007497; @cod9008597; @cod9008459; @cod9008463; @cod5000115; @cod9000926; @cod9008694], and the pages of the handbook [@handbookhalite; @handbookrutile; @handbookvilliaumite; @handbookcuprite; @handbookchlorargyrite; @handbooksilver; @handbookgold; @handbookpyrite; @handbookmagnetite; @handbookgalena].
 
 The last solid, lead sulfide, is a mineral that nobody should handle for fun, because lead is poisonous, above all for children. Here you work with its numbers only.
 
@@ -51,7 +53,7 @@ The density from the cell divided by the measured one, for the ten solids of the
 - **Turn it round.** From 5.556 g/cm³ follows
 $$ a = \left(\frac{4 \times 143.32}{6.022 \times 10^{23} \times 5.556}\right)^{1/3} \text{cm} = 555.4\ \text{pm}. $$
 The record has 547 pm. That is 1.5 percent less, and with the third power it makes the 4.7 percent.
-- **Judge.** We know that this record and this measured density cannot both describe the same silver chloride. We looked further. The page of the handbook has a cell of its own, with 5.554 Å, and this is just the edge that the measured density asks for [@handbookchlorargyrite]. So the balance and one X-ray measurement are on one side, and the record is alone on the other. The record goes back to a large collection of 1963. Why its edge is shorter we do not know, and the record does not say it.
+- **Judge.** We know that this record and this measured density cannot both describe the same silver chloride. We looked further. The page of the handbook has a cell of its own, with 5.554 Å, and this is just the edge that the measured density asks for [@handbookchlorargyrite]. So the balance and one X-ray measurement are on one side, and the record is by itself on the other. The record goes back to a large collection of 1963. Why its edge is shorter we do not know, and the record does not say it.
 
 **What the data rule out.** That every number in a database is right because it is in a database.
 
