@@ -9,5 +9,6 @@ open: true
 note: A bulb with a glowing wire gives about 16 lm/W, about 4 percent of the energy; a fluorescent tube 70 lm/W; white diodes more than 300 lm/W, more than 50 percent. Gap of gallium nitride 3.4 eV; alloys with indium for blue.
 uses:
   I1/14: "The gap of gallium nitride, and indium that makes it smaller for blue light."
-  M3/09: "Lumens for each watt of a glowing wire and of a white diode."
+  M3/01: "The years of the blue diode and the step that held it up."
   M3/06: "The history of light from junctions, the gaps of gallium arsenide, phosphide and nitride, and the share of phosphorus up to which a mixture has a direct gap."
+  M3/09: "Lumens for each watt of a glowing wire and of a white diode."

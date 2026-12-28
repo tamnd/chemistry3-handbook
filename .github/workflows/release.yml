@@ -24,7 +24,10 @@ jobs:
   patch:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 350 # it waits for CI and Site, and then for Books; GitHub stops each job after 360 minutes
+    timeout-minutes: 355 # it waits for CI and Site; GitHub stops each job after 360 minutes
+    outputs:
+      books: ${{ steps.release.outputs.books }}
+      version: ${{ steps.release.outputs.version }}
     permissions:
       contents: write # the commit of the release and its tag
       pull-requests: write # the pull request that brings the commit to main
@@ -41,4 +44,25 @@ jobs:
           fetch-depth: 0 # the version comes from the tags
           persist-credentials: true # it pushes the release
       - name: Release
+        id: release
         run: scripts/patch-release.sh
+
+  # A job of its own, with its own 360 minutes: CI, Site and Books one after the other can take longer than one job may.
+  books:
+    needs: patch
+    if: needs.patch.outputs.books != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    permissions:
+      contents: read # the files of the release
+      actions: read # the state of the run
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN: ${{ needs.patch.outputs.books }}
+      VERSION: ${{ needs.patch.outputs.version }}
+    steps:
+      - name: Wait for the workflow Books and list the files
+        run: |
+          gh run watch "$RUN" --exit-status --interval 60 >/dev/null
+          gh release view "v$VERSION" --json url,assets --jq '.url, (.assets[] | "- " + .name)' | tee -a "$GITHUB_STEP_SUMMARY"

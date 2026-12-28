@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m3-02-pores-by-design from figs/M3/m3-02-pores-by-design.py, function draw; fig:spo-pores-by-design -->
-<metadata id="m3-figure">{"name": "m3-02-pores-by-design", "source": "figs/M3/m3-02-pores-by-design.py", "function": "draw", "labels": ["fig:spo-pores-by-design"], "sha256": "5e98985e320832e7e86f177aa2ec48988f9cde54e385d65fa9eabcb5dc78c0b3", "kind": "drawing", "alt": "Four squares. A filter of round pieces with open ways between them and blue arrows of water. A brick with single holes in a warm solid. A bone with a dense shell and thin beams inside. A green foam of closed cells with thin walls."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-pores-by-design", "source": "figs/M3/m3-02-pores-by-design.py", "function": "draw", "labels": ["fig:spo-pores-by-design"], "sha256": "2cb02db8932f43d0f00d422ed96ba8e7dd9f952bee7bf46745a9fbb61f8120fd", "kind": "drawing", "alt": "Four squares. A filter of round pieces with open ways between them and blue arrows of water. A brick with single holes in a warm solid. A bone with a dense shell and thin beams inside. A green foam of closed cells with thin walls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

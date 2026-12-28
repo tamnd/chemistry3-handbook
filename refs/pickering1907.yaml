@@ -1,0 +1,15 @@
+key: pickering1907
+type: article
+authors: [Spencer Umfreville Pickering]
+title: "Emulsions"
+journal: "Journal of the Chemical Society, Transactions"
+volume: 91
+year: 1907
+pages: "2001-2021"
+doi: 10.1039/ct9079102001
+url: "https://doi.org/10.1039/ct9079102001"
+accessed: 2026-12-28
+open: false
+note: "Not read. We know it from an encyclopedia page."
+uses:
+  P8/12: "Emulsions that are held by grains."

@@ -1,0 +1,14 @@
+key: zhang2026droplet
+type: article
+authors: [Xu Zhang, Padraig E. Meehan, Jamie W. Knight, Andrew J. Orr-Ewing, Michael I. Cotterell]
+title: "Photobleaching of Imidazole Brown Carbon in Single Levitated Aerosol Particles"
+journal: "The Journal of Physical Chemistry A"
+year: 2026
+volume: "130"
+number: "23"
+pages: "4401-4410"
+doi: "10.1021/acs.jpca.6c01327"
+open: true
+note: "Read as an abstract only."
+uses:
+  P9/05: "The yield 0.000096 for the bleaching of a brown substance in single droplets."

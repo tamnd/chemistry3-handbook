@@ -1,0 +1,15 @@
+key: bai2019
+type: article
+authors: [Shao-Tao Bai, Vivek Sinha, Alexander M. Kluwer, Pim R. Linnebank, Zohar Abiri, Paweł Dydio, Martin Lutz, Bas de Bruin, Joost N. H. Reek]
+title: "Effector responsive hydroformylation catalysis"
+journal: "Chemical Science"
+volume: 10
+number: 31
+year: 2019
+pages: "7389-7398"
+doi: 10.1039/c9sc02558h
+accessed: 2026-12-28
+open: true
+note: "Read in PMC6713872. Only the ratios of straight and branched aldehyde are cited."
+uses:
+  I3/11: "Ratios of straight and branched aldehyde from oct-1-ene."

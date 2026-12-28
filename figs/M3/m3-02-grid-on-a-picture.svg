@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure m3-02-grid-on-a-picture from figs/M3/m3-02-grid-on-a-picture.py, function draw; fig:spo-grid-on-a-picture -->
-<metadata id="m3-figure">{"name": "m3-02-grid-on-a-picture", "source": "figs/M3/m3-02-grid-on-a-picture.py", "function": "draw", "labels": ["fig:spo-grid-on-a-picture"], "sha256": "9507ad5e60b97aef3e21e4874db962126fa079c5b7e5f27b0ccdab3cd328f5cf", "kind": "drawing", "alt": "A square pattern of grey and orange patches with ten rows of ten points. The points on orange have a ring. Beside each row stands the number of its rings, and the sum of the ten numbers is 28."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-grid-on-a-picture", "source": "figs/M3/m3-02-grid-on-a-picture.py", "function": "draw", "labels": ["fig:spo-grid-on-a-picture"], "sha256": "8cce1431521504d4bc5fa77599d647238f6774393a5af08c26a1f15906c66383", "kind": "drawing", "alt": "A square pattern of grey and orange patches with ten rows of ten points. The points on orange have a ring. Beside each row stands the number of its rings, and the sum of the ten numbers is 28."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

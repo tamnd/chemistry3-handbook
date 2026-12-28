@@ -1,0 +1,15 @@
+key: berta2016
+type: article
+authors: [Marco Berta, Johan Wiklund, Reinhardt Kotzé, Mats Stading]
+title: "Correlation between in-line measurements of tomato ketchup shear viscosity and extensional viscosity"
+journal: "Journal of Food Engineering"
+volume: 173
+year: 2016
+pages: "8-14"
+doi: 10.1016/j.jfoodeng.2015.10.028
+url: "http://www.diva-portal.org/smash/get/diva2:942286/FULLTEXT01.pdf"
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the start stress of a ketchup, 13.0 with a scatter of 2.2 Pa."
+uses:
+  P8/12: "The start stress of a second ketchup."

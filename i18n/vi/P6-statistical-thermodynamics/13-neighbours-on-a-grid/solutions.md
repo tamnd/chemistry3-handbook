@@ -157,7 +157,7 @@ reviewed_by: ""
 
 *(c)* "Không phải 1/2" là chắc. Qua cả bảng, hiệu ấy nhỏ đi 8 lần, còn một căn bậc hai cần 20 lần. Không lỗi nhỏ nào của một phương trình gây ra được điều đó. Các chữ số của 0,350 thì phụ thuộc vào dạng của phương trình.
 
-*(d)* Ví dụ: đo cả hai khối lượng riêng ở mười nhiệt độ trong khoảng một phần mười độ dưới đỉnh, tìm đỉnh từ chính các điểm ấy, và khớp số mũ mà không đặt sẵn con số nào. Nếu ra 0,40 với độ không chắc chắn 0,01 thì 0,325 sai với chất lưu này.
+*(d)* Ví dụ: đo cả hai khối lượng riêng ở mười nhiệt độ trong khoảng một phần mười độ dưới đỉnh, tìm đỉnh từ chính các điểm ấy, và khớp số mũ mà không đặt sẵn con số nào. Nếu ra 0,40 với độ không đảm bảo 0,01 thì 0,325 sai với chất lưu này.
 :::
 
 ## Cho một buổi tối dài

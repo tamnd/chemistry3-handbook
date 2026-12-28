@@ -1,0 +1,14 @@
+key: rabani2021
+type: article
+authors: [Joseph Rabani, Hadas Mamane, Dana Pousty, James R. Bolton]
+title: "Practical Chemical Actinometry: A Review"
+journal: "Photochemistry and Photobiology"
+year: 2021
+volume: "97"
+number: "5"
+pages: "873-902"
+doi: "10.1111/php.13429"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/05: "A review of chemical counters of photons."
