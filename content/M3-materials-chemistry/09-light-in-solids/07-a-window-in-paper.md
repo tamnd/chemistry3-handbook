@@ -29,7 +29,7 @@ One sheet with two spots and a dry place between them. Left in front of a window
 
 1. Draw two circles on the sheet with the pencil, each as large as a big coin, a hand's width apart. Write W under one and O under the other.
 2. Lay the sheet on the plate. Let water fall into W, drop by drop, until the circle is wet. Do the same with oil in O.
-3. Wait two minutes. Wipe off with paper what stands on the surface.
+3. Wait two minutes. Wipe off with paper what stands on the surface. The paper from O goes into the bag, wet.
 4. Hold the sheet up in front of the window. Compare each spot with the dry paper beside it, and write *brighter* or *darker*.
 5. Lay the sheet on the dark table and do the same.
 6. Put the sheet back on the plate and wait one hour. No heater, and no sun on it.
