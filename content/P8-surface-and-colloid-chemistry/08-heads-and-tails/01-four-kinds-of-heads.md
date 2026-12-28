@@ -51,7 +51,7 @@ What can you read out of it?
 - *Nothing is said about the tails.* You learn the family from the pack and the length only from the long list on the website of the maker, if at all.
 - *No cationic one is there.* That is no accident. A big plus and a big minus find each other in water, both lose their charge, and the pair falls out as a solid. So shampoo and conditioner stand in two bottles (@def:hai-cationic-surfactant).
 
-::: example ex:mcl-label (From a range to a number of moles)
+::: example ex:mcl-label (From a range on the pack to moles)
 *The question.* A washing-up liquid has "15 percent or over but less than 30 percent" of anionic surfactants. Somebody puts 5 mL into a sink with 5 L of water. How much surfactant is in the water, in mmol/L?
 
 *Grams.* 5 mL weigh about 5 g. The anionic part is between 0.75 g and 1.5 g, and in 5 L this is 0.15 to 0.30 g/L.

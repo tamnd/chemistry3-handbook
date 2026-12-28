@@ -12,7 +12,7 @@ Where the balls begin, against the number of carbons in the tail. On the left sc
 
 The five round points in @fig:mcl-half-for-each-link are sulfates with 8, 10, 12, 14 and 16 carbons, all at 40 °C [@mukerjee1971]. They have the same head and the same sodium. From the first to the last point the cmc falls from 136 to 0.52 mmol/L, a factor of 260. And yet the points stand in a line, so straight that you can lay a ruler on them.
 
-::: law law:mcl-chain (The line of the tails) {evidence=mukerjee1971 lean="none: a law of nature, found in measurements"}
+::: law law:mcl-chain (The line of the tails) {evidence=lab:mcl-one-link-more lean="none: a law of nature, found in measurements"}
 In a family of surfactants with one head and straight tails, the logarithm of the cmc falls along a straight line when the tail grows:
 $$ \log_{10}\frac{c_\mathrm{cmc}}{\qty{1}{mol/L}} = A - B\,n_\mathrm C . $$ {#eq:mcl-chain}
 $n_\mathrm C$ is the number of carbons in the tail. $A$ belongs to the head, and $B$ tells what one more carbon does. The line holds for tails from about 8 to 16 carbons.

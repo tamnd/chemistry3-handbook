@@ -26,7 +26,7 @@ You have met this ball in @def:soa-micelle. New is the second sentence, and the 
 The **critical micelle concentration**, or *cmc*, is the small range of concentration in which micelles begin to form in number. Below it nearly all the surfactant is single. Above it nearly all that you add goes into micelles.
 :::
 
-Mark the words *small range*. A table prints one number, and nature has a bend that is a little round. The people who collected the values for the Bureau of Standards say it clearly: a jump without any width is excluded [@mukerjee1971].
+Mark the words *small range*. A table prints one number, and nature has a bend that is a little round. The people who collected the values for the Bureau of Standards say it without a doubt: a jump without any width is excluded [@mukerjee1971].
 
 ## Three rooms, one place {#sec:mcl-three-rooms}
 
@@ -66,7 +66,7 @@ The pull of the surface against the amount of soap, on a scale where each step t
 The way is always the same.
 
 1. Plot against the logarithm of the amount, if you measure the tension. Then both sides are nearly straight.
-2. Choose the points that are clearly on the left and those that are clearly on the right. Leave out the round part in the middle.
+2. Choose the points that lie well to the left and those that lie well to the right. Leave out the round part in the middle.
 3. Lay a line through each group. Where they meet is the cmc.
 4. *Choose again, a little differently.* What moves is your error.
 

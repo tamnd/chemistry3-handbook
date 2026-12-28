@@ -1,5 +1,5 @@
 ---
-title: Count the drops
+title: Seven cups
 ---
 
 **Not yet tested by a person.** We planned this lab from the numbers of the chapter. Nobody has counted these drops yet, and no person with training in safety has reviewed the page. Each count that we print here is invented.
@@ -40,7 +40,7 @@ Seven cups in a row, from no liquid to 32 drops of it, and one syringe held low 
 
 1. **The cups.** Write 0, 1, 2, 4, 8, 16 and 32 on them, and LAB, DO NOT DRINK. Pour 100 mL of tap water into each.
 2. **The liquid.** Let drops of washing-up liquid fall from the bottle into the cups, as many as the number says. If the bottle gives no single drops, let them run from the tip of the teaspoon.
-3. **Stir** each cup slowly for a minute, without foam, and always from cup 0 to cup 32. Wait ten minutes.
+3. **The stirring.** Stir each cup slowly for a minute, without foam, and always from cup 0 to cup 32. Wait ten minutes.
 4. **Begin with cup 0.** Draw up some water, let it out into the sink, and draw up a little more than 2 mL. No bubble may stay in the syringe.
 5. **Count.** Hold the syringe upright, a finger's width over the glass. Press so slowly that each drop hangs for about two seconds before it falls. Count the drops from one mark to the mark 2 mL lower.
 6. **Again.** Do this three times for each cup, and write the numbers down before you look at the ones before.
@@ -74,7 +74,7 @@ In our runs that is $36.7/86.7 = 0.42$, and $0.42 \times 72 = 30$ mN/m for the l
 
 **You see:** the row climbs and then stays. **The particles:** at first each new portion of the liquid goes to the surface, too. Later the surface is full, and what you add makes balls in the water. **The signs:** the pull $\gamma$ follows the single molecules, and their number $c_1$ hardly grows any more.
 
-**Lay two lines** through the two parts, as in @sec:mcl-find. In our runs they meet at about 4 to 5 drops in 100 mL.
+*Two lines.* Lay them through the two parts, as in @sec:mcl-find. In our runs they meet at about 4 to 5 drops in 100 mL.
 
 **Why this is *not* the cmc of a soap.** You may not write "cmc" beside your bend, for three reasons.
 

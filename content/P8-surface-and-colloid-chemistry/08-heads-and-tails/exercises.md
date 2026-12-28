@@ -149,7 +149,7 @@ For @exr:mcl-which-window. Full: the piece with measured points. Dashed: the lin
 ::: exercise exr:mcl-ball-that-needs-no-soap {level=2 kind=context}
 A shop sells a plastic ball for the washing machine. The pack says: "Changes the structure of the water. Washes without surfactants."
 
-- *(a)* If the ball really gave the water what a surfactant gives, which number would have to change? How would you measure it?
+- *(a)* If the ball gave the water what a surfactant gives, which number would have to change? How would you measure it?
 - *(b)* A buyer washes a shirt with the ball, and the shirt is cleaner. Why does that prove nothing? Name the test that is missing.
 - *(c)* Plan a test with twelve pieces of the same dirty cloth. Which groups do you make, and who judges the result?
 - *(d)* What would you have to see to change your mind?

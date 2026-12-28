@@ -113,7 +113,7 @@ title: Answers
 :::
 
 ::: solution exr:mcl-hot-and-long
-*(a)* At 25 °C 3 is above 2.05, so 2 are single and 1 is in balls. At 75 °C 3 is below 3.50, and there are no balls. *Heat alone has taken them apart.*
+*(a)* At 25 °C 3 is above 2.05, so 2 are single and 1 is in balls. At 75 °C 3 is below 3.50, and there are no balls. *Heat has taken them apart, and nothing else.*
 
 *(b)* In cold water the water at the wall of the tail gives up many ways to turn. In hot water its bonds are loose already, and it has less to win back.
 
@@ -233,7 +233,7 @@ title: Answers
 
 *(c)* Three groups of four pieces: water, water with the ball, water with a normal dose. All have the same time, the same temperature and the same cloth, and chance decides which piece goes into which group. Somebody judges who does not know the groups.
 
-*(d)* The pieces with the ball are clearly better than those with water, and again when somebody else repeats it. If they are as good as water and worse than soap, the ball does nothing.
+*(d)* The pieces with the ball are better than those with water, by more than the pieces of one group differ, and again when somebody else repeats it. If they are as good as water and worse than soap, the ball does nothing.
 :::
 
 ## A long evening

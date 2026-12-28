@@ -21,7 +21,7 @@ $$ X_\mathrm{cmc} = \frac{\qty{0.0082}{mol/L}}{\qty{55.4}{mol/L}} = \qty{1.48e-4
 *The soap by itself.* $RT \ln X_\mathrm{cmc} = \qty{2.479}{kJ/mol} \times (-8.82) = -21.9$ kJ/mol.
 
 *The sodium.* The heads carry a minus, and they bring company. Of each hundred sodium ions, about 69 stay so close to the ball that they travel with it. They give up their room too, and they had as much of it as the soap. So the step costs $1.69$ such pieces of freedom, and the place in the ball must pay for all of them:
-$$ \Delta G^\circ = 1.69 \times (\qty{-21.9}{kJ/mol}) = \qty{-37}{kJ/mol} . $$
+$$ 1.69 \times (\qty{-21.9}{kJ/mol}) = \qty{-37}{kJ/mol} . $$
 
 *Look back.* That is about 15 times $RT$, the measure of the jostling in warm water. It is enough to gather the soap, and it is small enough to let each molecule go again. A bond between two carbon atoms is worth some ten times as much, and nobody shakes it open at 25 °C.
 :::
