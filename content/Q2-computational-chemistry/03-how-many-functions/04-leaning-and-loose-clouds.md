@@ -20,7 +20,7 @@ In a molecule every atom sits in a field, the field of its neighbours. A functio
 The density of a water molecule in its own plane, by HF. Left: in 6-31G. Middle: in 6-31G\*\*. Right: the second minus the first. Red places have more of the cloud when the functions can lean, and blue places have less. Computed here.
 :::
 
-{{STARTEXT}}
+The first two maps look nearly the same. The difference shows what the stars do. The cloud goes from the outer sides of the hydrogen atoms and from the far side of the oxygen into the space between oxygen and hydrogen. There it lies between two nuclei, and both of them pull at it. The change is small: the darkest patches stand for 1.6 hundredths of an electron per cubic bohr or more. The energy falls all the same, by 39 thousandths of a hartree.
 
 Do not think of the d functions as d orbitals of the oxygen atom that take part in the bond. They are tools for leaning. The program could reach the same thing with more functions of the kinds s and p beside the nucleus.
 
@@ -67,14 +67,16 @@ Without wide functions the gain is far too small, and it creeps upward from set 
 The same holds for every number that lives at the edge of the cloud. The dipole moment is one: a small charge far out counts as much as a large one near the middle. This is why 6-31G has 2.63 D and the sets with wide functions give 1.98 to 2.00 D. The answer of a molecule to a field is another one. And the third is the pull between two molecules, which touch with their outer parts.
 
 ::: figure fig:bas-field {fig=q2-03-field-pulls-a-cloud width=1}
-How the cloud of water moves in a field along its axis, by HF in 6-31G and in aug-cc-pVTZ. The field pulls the electrons {{FIELDWORD}}. Red places gain, and blue places lose. Computed here, for the same field.
+How the cloud of water moves in a field along its axis, by HF in 6-31G and in aug-cc-pVTZ. The field pulls the electrons downward, away from the hydrogen atoms. Red places gain, and blue places lose. Computed here, for the same field.
 :::
 
 ::: figure fig:bas-polarizability {fig=q2-03-polarizability-needs-width width=1}
 The polarizability of water along its axis, by HF in nine sets. Orange: sets with wide functions. The black line is the measured mean over all directions, 1.50 Å³. Computed here.
 :::
 
-{{POLTEXT}}
+The set with wide functions lets the cloud move farther out, below the oxygen in @fig:bas-field. Measured in one number, the difference is large. Go through @fig:bas-polarizability from the top. The star gives 0.07 Å³ more, and the way from cc-pVDZ with 24 functions to cc-pVQZ with 115 gives 0.35. But 17 wide functions on cc-pVDZ give 0.44. So aug-cc-pVDZ with 41 functions is better here than cc-pVQZ with 115.
+
+The best set stays 16 percent below the black line. Two things are mixed in this gap. The black line is a mean over all directions, and our numbers are for one. And HF is a method with an error of its own. No set repairs that.
 
 ## Too wide is trouble {#sec:bas-too-wide}
 
