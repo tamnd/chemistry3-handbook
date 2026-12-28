@@ -1,0 +1,13 @@
+key: bouadloun1983
+type: article
+authors: ["F. Bouadloun", "D. Donner", "C. G. Kurland"]
+title: "Codon-specific missense errors in vivo"
+journal: "The EMBO Journal"
+volume: "2"
+year: 1983
+pages: "1351-1356"
+doi: 10.1002/j.1460-2075.1983.tb01591.x
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "Two words of E. coli that were read wrong once in 1000 and 3 to 4 times in 1000."

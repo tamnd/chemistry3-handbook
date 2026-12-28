@@ -1,0 +1,12 @@
+key: prober1987
+type: article
+authors: ["James M. Prober", "George L. Trainor", "Rudy J. Dam", "others"]
+title: "A System for Rapid DNA Sequencing with Fluorescent Chain-Terminating Dideoxynucleotides"
+journal: "Science"
+volume: "238"
+year: 1987
+pages: "336-341"
+doi: "10.1126/science.2443975"
+note: "The abstract was read."
+uses:
+  B3/13: "Four stoppers with four dyes in one lane."

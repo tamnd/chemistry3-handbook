@@ -1,7 +1,7 @@
 /* F6, chapter 8: the type of water with two places, and one of four pieces in each. See figure.yaml. */
 chbFigure("replace-a-letter", (function () {
   var W = 440, H = 210, BLUE = "#1D4ED8", PIECES = [["H", 0, 1], ["CH3", 1, 3], ["C2H5", 2, 5], ["C2H3O", 2, 3]];
-  var NAMES = { water: ["water", "nước"], alcohol: ["alcohol", "alcohol"], acid: ["acid", "acid"], ether: ["ether", "ether"], ester: ["ester", "ester"], anhydride: ["anhydride", "anhydride"] };
+  var NAMES = { water: ["water", "nước"], alcohol: ["alcohol", "rượu"], acid: ["acid", "acid"], ether: ["ether", "ether"], ester: ["ester", "ester"], anhydride: ["anhydride", "acid anhydride"] };
 
   function family(a, b) {
     var low = Math.min(a, b), high = Math.max(a, b);

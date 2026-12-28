@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: at
-    label: {en: "Neighbour: 1 the water, 2 to 5 oxygen, 6 to 9 nitrogen", vi: "Láng giềng: 1 là nước, 2 đến 5 là oxygen, 6 đến 9 là nitrogen"}
+    label: {en: "Neighbour: 1 the water, 2 to 5 oxygen, 6 to 9 nitrogen", vi: "Láng giềng: 1 là nước, 2 đến 5 là oxygen, 6 đến 9 là nitơ"}
     min: 1
     max: 9
     step: 1
@@ -38,7 +38,7 @@ say:
     vi: "Một oxygen ở đầu một cánh tay. Bốn oxygen như vậy đứng quanh cửa sổ và là những láng giềng gần nhất."
   ring:
     en: "A nitrogen of the ring. The four of them close the other side, away from the water."
-    vi: "Một nitrogen của vòng. Bốn nitrogen như vậy đóng kín phía bên kia, đối diện với nước."
+    vi: "Một nitơ của vòng. Bốn nitơ như vậy đóng kín phía bên kia, đối diện với nước."
 checks:
   - in: {at: 1, turn: 20, tilt: 15}
     out: {far: 245.51, angle: 0.0, say: water}

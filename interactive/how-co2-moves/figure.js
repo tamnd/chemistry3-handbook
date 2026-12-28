@@ -4,7 +4,7 @@ chbFigure("how-co2-moves", (function () {
   var W = 460, H = 280, CX = 230, CY = 122, BOND = 92, OX = "#C30503", CA = "#44474D", NI = "#0554CC", BLUE = "#1D4ED8", RED = "#C2410C", GREY = "#6B7280";
   var NAMES = {
     en: ["nitrogen: longer and shorter", "both O go out, both go in", "C bends out of the line", "one O goes out, the other goes in"],
-    vi: ["nitrogen: dài ra rồi ngắn lại", "cả hai O ra, rồi cả hai O vào", "C lệch khỏi đường thẳng", "một O đi ra, O kia đi vào"]
+    vi: ["nitơ: dài ra rồi ngắn lại", "cả hai O ra, rồi cả hai O vào", "C lệch khỏi đường thẳng", "một O đi ra, O kia đi vào"]
   };
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
   function text(x, y, s) { return '<text class="num" x="' + x + '" y="' + y + '" text-anchor="middle">' + s + "</text>"; }

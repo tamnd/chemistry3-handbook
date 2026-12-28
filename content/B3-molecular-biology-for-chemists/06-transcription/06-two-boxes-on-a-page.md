@@ -10,7 +10,7 @@ title: Two boxes on a page
 
 ::: safety
 - *Paper has sharp edges.* Do not pull a strip through your fingers.
-- *No child under three years and no pet* is at the table, for small pieces of paper can block the breath.
+- *No child under six years and no animal* is in the room, for small pieces of paper can block the breath.
 - *Good light and a break.* The letters are small. Stop when your eyes get tired, the page will wait.
 - *Afterwards* the paper goes into the paper bin.
 - *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______

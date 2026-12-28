@@ -105,7 +105,7 @@ Hãy đọc hai công thức sau. Trong cả hai, mọi chromium và mọi cobal
 :::
 
 ::: exercise exr:lig-three-drawings {level=2 kind=context views=true}
-**Hãy phán xét ba hình vẽ.** @fig:lig-three-drawings vẽ cobalt(III) với en, do ba người J, K và L vẽ.
+**Chấm ba hình vẽ.** @fig:lig-three-drawings vẽ cobalt(III) với en, do ba người J, K và L vẽ.
 
 1. *Nhìn.* Trong mỗi hình, có bao nhiêu nguyên tử nitơ chạm vào mỗi cobalt?
 2. *Tưởng tượng.* Trong hình K, kiểu sắp xếp này còn đi tiếp về mọi phía. Cứ một cobalt thì có bao nhiêu en?
@@ -119,7 +119,7 @@ Dùng cho @exr:lig-three-drawings. Cùng một bộ các phần, vẽ theo ba c�
 :::
 
 ::: exercise exr:lig-which-experiment {level=2 kind=context}
-**Thí nghiệm nào quyết định?** Có hai hình vẽ cho một muối đỏ gồm một cobalt(III), bốn ammonia, một carbonate, một bromide và một nước. Ở hình thứ nhất, carbonate giữ bằng hai nguyên tử oxygen, và nước nằm đâu đó trong tinh thể. Ở hình thứ hai, carbonate giữ bằng một, và nước ngồi ở cobalt.
+**Thí nghiệm nào phân xử được?** Có hai hình vẽ cho một muối đỏ gồm một cobalt(III), bốn ammonia, một carbonate, một bromide và một nước. Ở hình thứ nhất, carbonate giữ bằng hai nguyên tử oxygen, và nước nằm đâu đó trong tinh thể. Ở hình thứ hai, carbonate giữ bằng một, và nước ngồi ở cobalt.
 
 Có người đề nghị bốn thí nghiệm.
 
@@ -195,6 +195,6 @@ Trong @fig:lig-bite-graph, các điểm đi xuống chậm hơn đường vẽ. 
 1. Gọi $d$ là khoảng cách từ kim loại đến nitơ, $D$ là khoảng cách giữa hai nguyên tử nitơ, và $\theta$ là góc cắn. Hãy chứng minh $\theta = 2\arcsin\left(\dfrac{D}{2d}\right)$.
 2. Với thay đổi nhỏ, hãy chứng tỏ $\Delta\theta \approx 2\tan\dfrac{\theta}{2}\left(\dfrac{\Delta D}{D} - \dfrac{\Delta d}{d}\right)$, trong đó góc tính bằng radian.
 3. Đi từ nickel(II) sang manganese(II) với các con số trong bảng. Hai chân dài ra lấy đi bao nhiêu độ, và sợi chỉ dài ra trả lại bao nhiêu độ?
-4. So tổng ấy với các tinh thể. Độ lệch có lớn hơn mức bạn chờ đợi, do nhiệt độ khác nhau và do phép tính gần đúng, hay không?
+4. So tổng ấy với các tinh thể. Độ lệch có lớn hơn mức bạn dự đoán, do nhiệt độ khác nhau và do phép tính gần đúng, hay không?
 5. Khi nào thì góc cắn không thay đổi chút nào?
 :::

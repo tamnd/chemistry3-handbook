@@ -1,0 +1,11 @@
+key: wikipediareleasefactor2026
+type: web
+title: "Release factor"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Release_factor"
+accessed: 2026-12-28
+open: true
+note: "Proteins that read the stop words, and how the chain is cut off with water."
+uses:
+  B3/09: "How a chain comes off at a stop word."

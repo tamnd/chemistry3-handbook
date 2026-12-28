@@ -1,0 +1,13 @@
+key: ninio1975
+type: article
+authors: ["J. Ninio"]
+title: "Kinetic amplification of enzyme discrimination"
+journal: "Biochimie"
+volume: "57"
+year: 1975
+pages: "587-595"
+doi: 10.1016/S0300-9084(75)80139-8
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "The same idea, found on another way: a delay in one step."

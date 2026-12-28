@@ -1,0 +1,14 @@
+key: baylis2020
+type: article
+authors: ["Françoise Baylis", "Marcy Darnovsky", "Katie Hasson", "Timothy M. Krahn"]
+title: "Human Germline and Heritable Genome Editing: The Global Policy Landscape"
+journal: "The CRISPR Journal"
+volume: "3"
+issue: "5"
+year: 2020
+pages: "365-377"
+doi: 10.1089/crispr.2020.0082
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/14: "What the rules of 106 countries say about changes that are passed on."

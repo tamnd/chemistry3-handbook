@@ -55,7 +55,7 @@ Bốn spinel: $\ce{MgV2O4}$, $\ce{NiAl2O4}$, $\ce{ZnFe2O4}$ và $\ce{MgFe2O4}$. 
 :::
 
 ::: exercise exr:hmp-judge {level=1 kind=context}
-**Phân xử ba hình vẽ.** @fig:hmp-three-drawings có ba hình vẽ cùng một tiêu đề: "Bảy electron d, so với những chỗ ngang nhau". Đường đứt nét là độ cao của những chỗ ngang nhau.
+**Chấm ba hình vẽ.** @fig:hmp-three-drawings có ba hình vẽ cùng một tiêu đề: "Bảy electron d, so với những chỗ ngang nhau". Đường đứt nét là độ cao của những chỗ ngang nhau.
 
 1. Ở hình nào đường đứt nét nằm đúng độ cao? Làm sao bạn biết?
 2. Với mỗi đường trong ba đường ấy thì năng lượng bền hoá sẽ là bao nhiêu khe? Hãy đếm phần lợi của các electron so với đường đó.
@@ -71,7 +71,7 @@ Dành cho @exr:hmp-judge.
 ::: exercise exr:hmp-low-spin-hump {level=2 kind=derivation}
 Mọi phức trong chương này đều có spin cao. Bây giờ hãy lấy sáu phối tử có khe rộng, để kệ dưới đầy trước.
 
-1. Tính năng lượng bền hoá theo khe cho từ không đến mười electron d với spin thấp.
+1. Tính năng lượng bền hoá theo khe cho từ 0 đến 10 electron d với spin thấp.
 2. Vẽ thành đồ thị. Có mấy bướu, và đỉnh ở đâu?
 3. Với những số electron nào thì nó giống như khi spin cao?
 4. Sắt(II) có khe $\qty{32800}{cm^-1}$ với sáu ion cyanide. Tính năng lượng bền hoá theo kJ/mol. Vì sao khi so với spin cao thì con số này chưa phải là tất cả?

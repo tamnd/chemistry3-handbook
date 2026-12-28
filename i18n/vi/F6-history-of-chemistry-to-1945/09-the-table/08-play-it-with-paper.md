@@ -56,7 +56,7 @@ Bạn cần khoảng một giờ, hai đến bốn người, một bản chép c
 Ba lượt đầu. Bên trái: một hàng. Ở giữa: chỗ ngắt đầu tiên, khi natri đến dưới lithium. Bên phải: hàng dài đầu tiên, trong đó sau calcium là những lá bài không có bạn ở phía trên.
 :::
 
-*Lúc đầu.* Chúng tôi chờ đợi rằng 16 lá đầu sẽ đi nhanh. Hãy nhìn các oxide: một hàng chạy $\ce{Li2O}$, $\ce{BeO}$, $\ce{B2O3}$, $\ce{CO2}$, $\ce{N2O5}$, và hàng sau chạy $\ce{Na2O}$, $\ce{MgO}$, $\ce{Al2O3}$, $\ce{SiO2}$, $\ce{P2O5}$, $\ce{SO3}$, $\ce{Cl2O7}$. Mỗi bước, oxygen leo thêm nửa nguyên tử. Từ carbon trở đi, hydrogen cùng lúc đi xuống: 4, 3, 2, 1. Ai thấy điều này thì đã tìm được một người dẫn đường mạnh hơn trọng lượng.
+*Lúc đầu.* Chúng tôi dự đoán rằng 16 lá đầu sẽ đi nhanh. Hãy nhìn các oxide: một hàng chạy $\ce{Li2O}$, $\ce{BeO}$, $\ce{B2O3}$, $\ce{CO2}$, $\ce{N2O5}$, và hàng sau chạy $\ce{Na2O}$, $\ce{MgO}$, $\ce{Al2O3}$, $\ce{SiO2}$, $\ce{P2O5}$, $\ce{SO3}$, $\ce{Cl2O7}$. Mỗi bước, oxygen leo thêm nửa nguyên tử. Từ carbon trở đi, hydrogen cùng lúc đi xuống: 4, 3, 2, 1. Ai thấy điều này thì đã tìm được một người dẫn đường mạnh hơn trọng lượng.
 
 *Ở giữa.* Sau calcium, bạn phải quyết định. Bạn có thể để mười một lá từ titanium đến kẽm, trong đó có erbium và yttrium, đứng dưới không ai cả, hoặc bạn có thể ép chúng vào. Cả hai cách đều đã được in. Bảng tuần hoàn ngày nay làm theo cách thứ nhất.
 

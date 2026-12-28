@@ -1,7 +1,7 @@
 ---
 title: Khối lập phương trong đĩa, và một tinh thể bằng hạt đậu
 source: content/I1-main-group-chemistry/02-why-salts-have-their-formulas/07-cubes-and-beans.md
-source_hash: bf40e822
+source_hash: 15def659
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trước hết hãy viết lời đoán của bạn: trong mười tinh thể, _
 Cái đĩa dưới mái giấy, và ba góc giấy bên cạnh một tinh thể, nhìn từ trên xuống. Đây là hình vẽ. Tinh thể của bạn sẽ nhỏ hơn và kém đều hơn.
 :::
 
-::: lab lab:cyc-salt-cubes (Mười tinh thể và ba góc giấy) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="salt 40 g, warm-water 100 mL, water 1 L, paper 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:cyc-salt-cubes (Mười tinh thể và ba góc giấy) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="salt 40 g, warm-water 100 mL, water 1 L, paper 2 pieces, plastic-dish 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 Bạn cần 40 g muối ăn, 100 mL nước ấm lấy từ vòi, hai cái cốc và một cái thìa, và một cái đĩa nhựa rộng, đáy phẳng, tốt nhất là màu sẫm. Bạn cũng cần hai tờ giấy, thước kẻ và bút chì. Muối thì cân bằng cân bỏ túi. Một cái điện thoại chụp ảnh được sẽ giúp nhiều. Làm nửa giờ, đợi vài ngày, rồi quan sát thêm nửa giờ.
 

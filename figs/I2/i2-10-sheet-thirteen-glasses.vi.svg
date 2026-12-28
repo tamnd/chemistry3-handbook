@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure i2-10-sheet-thirteen-glasses from figs/I2/i2-10-sheet-thirteen-glasses.py, function sheet; fig:stb-sheet -->
-<metadata id="m3-figure">{"name": "i2-10-sheet-thirteen-glasses", "source": "figs/I2/i2-10-sheet-thirteen-glasses.py", "function": "sheet", "labels": ["fig:stb-sheet"], "sha256": "54cf180d2faf5ba5a06c50ed1e18709f963826b9682719ed09c5976d1cee196c", "kind": "graph", "sidecar": "69e760d809ff868a020df88dc695396692c337297048db3eac96ff1e3ca7d951", "alt": "An empty grid. The lower axis goes from minus 5 to minus 1, the left axis from 0 to 4. Four dashed lines lie at 0.5, 1.5, 2.5 and 3.5."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-sheet-thirteen-glasses", "source": "figs/I2/i2-10-sheet-thirteen-glasses.py", "function": "sheet", "labels": ["fig:stb-sheet"], "sha256": "54cf180d2faf5ba5a06c50ed1e18709f963826b9682719ed09c5976d1cee196c", "kind": "graph", "sidecar": "8dbc92ab8d668f86ad910f68087551205e6a04c0472dd036c45d14d22256a7ee", "alt": "An empty grid. The lower axis goes from minus 5 to minus 1, the left axis from 0 to 4. Four dashed lines lie at 0.5, 1.5, 2.5 and 3.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

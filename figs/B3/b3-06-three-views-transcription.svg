@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure b3-06-three-views-transcription from figs/B3/b3-06-three-views-transcription.py, function three_views; fig:trx-three-views -->
-<metadata id="m3-figure">{"name": "b3-06-three-views-transcription", "source": "figs/B3/b3-06-three-views-transcription.py", "function": "three_views", "labels": ["fig:trx-three-views"], "sha256": "b8acdf31bef6aac08e6068ee2f41b786efc91fc08ca06da7cbacfe1f4d82dd8c", "kind": "three-views", "alt": "Three panels. For the eye: a dark field with a cell, and in the cell some dots of light. The molecules: two strands of DNA that part in the middle, a machine around the open part, and a purple thread that comes out of it. On paper: 1431 letters divided by 50 letters in a second make 29 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-three-views-transcription", "source": "figs/B3/b3-06-three-views-transcription.py", "function": "three_views", "labels": ["fig:trx-three-views"], "sha256": "c879d3ee2a815c8e64bdf7de73efc87c4d080bfb0cac477b1df9342e3066f23a", "kind": "three-views", "alt": "Three panels. For the eye: a dark field with a cell, and in the cell some dots of light. The molecules: two strands of DNA that part in the middle, a machine around the open part, and a purple thread that comes out of it. On paper: 1431 letters divided by 50 letters in a second make 29 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -333,30 +333,31 @@
 <use xlink:href="#glyph-0-11" x="339.866" y="95.782"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="285.16" y="150.764"/>
-<use xlink:href="#glyph-0-12" x="289.66" y="150.764"/>
-<use xlink:href="#glyph-0-5" x="294.498" y="150.764"/>
+<use xlink:href="#glyph-0-1" x="278.634" y="150.764"/>
+<use xlink:href="#glyph-0-12" x="283.133" y="150.764"/>
+<use xlink:href="#glyph-0-5" x="287.972" y="150.764"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="300.721" y="150.764"/>
-<use xlink:href="#glyph-0-5" x="305.185" y="150.764"/>
-<use xlink:href="#glyph-0-12" x="309.176" y="150.764"/>
-<use xlink:href="#glyph-0-5" x="314.015" y="150.764"/>
+<use xlink:href="#glyph-0-16" x="294.195" y="150.764"/>
+<use xlink:href="#glyph-0-5" x="298.659" y="150.764"/>
+<use xlink:href="#glyph-0-12" x="302.649" y="150.764"/>
+<use xlink:href="#glyph-0-5" x="307.488" y="150.764"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-29" x="317.925" y="150.764"/>
+<use xlink:href="#glyph-0-29" x="311.399" y="150.764"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="322.112" y="150.764"/>
-<use xlink:href="#glyph-0-12" x="326.612" y="150.764"/>
-<use xlink:href="#glyph-0-5" x="331.451" y="150.764"/>
+<use xlink:href="#glyph-0-1" x="315.586" y="150.764"/>
+<use xlink:href="#glyph-0-12" x="320.086" y="150.764"/>
+<use xlink:href="#glyph-0-5" x="324.925" y="150.764"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="337.674" y="150.764"/>
-<use xlink:href="#glyph-0-1" x="341.495" y="150.764"/>
-<use xlink:href="#glyph-0-13" x="345.994" y="150.764"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="350.574" y="150.764"/>
+<use xlink:href="#glyph-0-7" x="331.147" y="150.764"/>
+<use xlink:href="#glyph-0-5" x="338.2" y="150.764"/>
+<use xlink:href="#glyph-0-11" x="342.191" y="150.764"/>
+<use xlink:href="#glyph-0-11" x="345.673" y="150.764"/>
+<use xlink:href="#glyph-0-14" x="349.155" y="150.764"/>
+<use xlink:href="#glyph-0-16" x="353.235" y="150.764"/>
+<use xlink:href="#glyph-0-5" x="357.699" y="150.764"/>
 </g>
 </svg>

@@ -1,0 +1,59 @@
+# B2, chapter 14. Three payers at one pace: exp(-t/first), what is left, and 1 - exp(-t/second), eq:bdy-three-shares.
+# The still picture is figs/B2/b2-14-who-pays-on-a-run.py. The two times are chosen and not measured.
+inputs:
+  - key: first
+    label: {en: "Time of phosphocreatine, s", vi: "Thời gian của phosphocreatine, s"}
+    min: 5
+    max: 20
+    step: 1
+    start: 10
+  - key: second
+    label: {en: "Time of oxygen, s", vi: "Thời gian của oxygen, s"}
+    min: 25
+    max: 90
+    step: 1
+    start: 40
+  - key: time
+    label: {en: "Look at, s", vi: "Nhìn vào lúc, s"}
+    min: 1
+    max: 300
+    step: 1
+    start: 18
+readout:
+  - key: p
+    label: {en: "Phosphocreatine", vi: "Phosphocreatine"}
+    unit: "%"
+    digits: 0
+  - key: q
+    label: {en: "Lactate", vi: "Lactate"}
+    unit: "%"
+    digits: 0
+  - key: r
+    label: {en: "Oxygen", vi: "Oxygen"}
+    unit: "%"
+    digits: 0
+say:
+  stock:
+    en: "Now phosphocreatine pays the largest share. A model with chosen times, no measurement."
+    vi: "Lúc này phosphocreatine trả phần lớn nhất. Đây là mô hình với thời gian tự chọn, không phải phép đo."
+  lactate:
+    en: "Now glycogen that ends as lactate pays the largest share. A model with chosen times, no measurement."
+    vi: "Lúc này glycogen kết thúc thành lactate trả phần lớn nhất. Đây là mô hình với thời gian tự chọn, không phải phép đo."
+  oxygen:
+    en: "Now oxygen pays the largest share. A model with chosen times, no measurement."
+    vi: "Lúc này oxygen trả phần lớn nhất. Đây là mô hình với thời gian tự chọn, không phải phép đo."
+checks:
+  - in: {first: 10, second: 40, time: 1}
+    out: {p: 90.483741804, q: 7.047249399, r: 2.469008797, say: stock}
+  - in: {first: 10, second: 40, time: 18}
+    out: {p: 16.529888822, q: 47.232926340, r: 36.237184838, say: lactate}
+  - in: {first: 10, second: 40, time: 60}
+    out: {p: 0.247875218, q: 22.065140797, r: 77.686983985, say: oxygen}
+  - in: {first: 5, second: 90, time: 30}
+    out: {p: 0.247875218, q: 71.405255840, r: 28.346868943, say: lactate}
+  - in: {first: 20, second: 25, time: 20}
+    out: {p: 36.787944117, q: 8.144952295, r: 55.067103588, say: oxygen}
+  - in: {first: 20, second: 90, time: 300}
+    out: {p: 0.000030590, q: 3.567368744, r: 96.432600665, say: oxygen}
+  - in: {first: 5, second: 25, time: 1}
+    out: {p: 81.873075308, q: 14.205868607, r: 3.921056085, say: stock}

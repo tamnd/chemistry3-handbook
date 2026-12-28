@@ -1,0 +1,16 @@
+key: pei2023
+type: article
+authors: [Yaqiong Pei, Yanqiu Zhang, Hui Ding, Bin Li, Jun Yang]
+title: "Stability and Rheological Behavior of Mayonnaise-like Emulsion Co-Emulsified by Konjac Glucomannan and Whey Protein"
+journal: Foods
+volume: 12
+number: 15
+pages: "2907"
+year: 2023
+doi: 10.3390/foods12152907
+url: https://doi.org/10.3390/foods12152907
+accessed: 2026-12-28
+open: true
+note: "Read in the open text. An emulsion with 70 % oil; 1 % of whey protein was enough to cover the drops, and more of it did not make them smaller."
+uses:
+  E3/10: "More emulsifier than the drops need does not make them smaller."

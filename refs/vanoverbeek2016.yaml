@@ -1,0 +1,14 @@
+key: vanoverbeek2016
+type: article
+authors: ["Megan van Overbeek", "Daniel Capurso", "Matthew M. Carter", "Matthew S. Thompson", "Elizabeth Frias", "Carsten Russ", "John S. Reece-Hoyes", "Christopher Nye", "Scott Gradia", "Bastien Vidal", "Jiashun Zheng", "Gregory R. Hoffman", "Christopher K. Fuller", "Andrew P. May"]
+title: "DNA Repair Profiling Reveals Nonrandom Outcomes at Cas9-Mediated Breaks"
+journal: "Molecular Cell"
+volume: "63"
+issue: "4"
+year: 2016
+pages: "633-646"
+doi: 10.1016/j.molcel.2016.06.037
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/14: "At one place the mending gives the same mixture of results again and again."

@@ -1,0 +1,58 @@
+# T4, chapter 1. The rule of a learning curve: after each doubling of the total number, the part r of the cost is left. The first unit costs 100.
+# The still picture is figs/T4/t4-01-learning-curve.py.
+inputs:
+  - key: ratio
+    label: {en: "Learning ratio, in percent", vi: "Tỉ lệ học, theo phần trăm"}
+    unit: "%"
+    min: 70
+    max: 100
+    step: 1
+    start: 80
+  - key: doublings
+    label: {en: "How often the number has doubled", vi: "Số lần số lượng tăng gấp đôi"}
+    min: 0
+    max: 12
+    step: 1
+    start: 6
+readout:
+  - key: units
+    label: {en: "Units made so far", vi: "Số đơn vị đã làm"}
+    digits: 0
+  - key: cost
+    label: {en: "Cost of this unit, when the first costs 100", vi: "Giá của đơn vị này, khi đơn vị đầu có giá 100"}
+    digits: 1
+  - key: times
+    label: {en: "The first unit costs this many times as much", vi: "Đơn vị đầu đắt gấp bao nhiêu lần"}
+    digits: 1
+say:
+  none:
+    en: "Nobody learns here: each unit costs as much as the first."
+    vi: "Ở đây không ai học được gì: đơn vị nào cũng có giá như đơn vị đầu."
+  first:
+    en: "This is the first unit. Nothing has been learned yet."
+    vi: "Đây là đơn vị đầu tiên. Chưa ai học được gì."
+  slow:
+    en: "The cost has fallen, but it is still more than half of the first."
+    vi: "Giá đã giảm, nhưng vẫn hơn một nửa giá của đơn vị đầu."
+  half:
+    en: "The cost is half of the first or less."
+    vi: "Giá chỉ còn một nửa giá của đơn vị đầu, hoặc ít hơn."
+  tenth:
+    en: "The cost is a tenth of the first or less. A new firm must begin at 100."
+    vi: "Giá chỉ còn một phần mười giá của đơn vị đầu, hoặc ít hơn. Một hãng mới phải bắt đầu từ 100."
+# By another way: exact fractions in Python, multiplied once for each doubling.
+checks:
+  - in: {ratio: 80, doublings: 6}
+    out: {units: 64, cost: 26.2144, times: 3.814697265625, say: half}
+  - in: {ratio: 80, doublings: 0}
+    out: {units: 1, cost: 100.0, times: 1.0, say: first}
+  - in: {ratio: 100, doublings: 9}
+    out: {units: 512, cost: 100.0, times: 1.0, say: none}
+  - in: {ratio: 90, doublings: 3}
+    out: {units: 8, cost: 72.9, times: 1.3717421124828533, say: slow}
+  - in: {ratio: 70, doublings: 12}
+    out: {units: 4096, cost: 1.3841287201, times: 72.24761580900889, say: tenth}
+  - in: {ratio: 80, doublings: 10}
+    out: {units: 1024, cost: 10.73741824, times: 9.313225746154785, say: half}
+  - in: {ratio: 82, doublings: 11}
+    out: {units: 2048, cost: 11.270738569548769, times: 8.872533009520739, say: half}

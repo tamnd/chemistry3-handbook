@@ -10,7 +10,7 @@ title: A strip with a turn
 
 ::: safety
 - *Scissors* cut. A child cuts only beside an adult. Cut on a table and away from the other hand, and do not walk with open scissors.
-- *No child under six years and no pet* is in the room, for a small piece of paper or tape can choke them. Count the four strips at the start and put every cut-off piece into the paper bin at once.
+- *No child under six years and no animal* is in the room, for a small piece of paper or tape can choke them. Count the four strips at the start and put every cut-off piece into the paper bin at once.
 - *The strips and rings* never go around a neck, a wrist or a finger. Do not hang them up.
 - *Nothing long* stays on the floor, for people slip on paper. At the end cut each ring through and put all of it into the paper bin on the same day.
 - *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______

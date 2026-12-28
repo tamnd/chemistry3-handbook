@@ -1,0 +1,15 @@
+key: cohen1973
+type: article
+authors: ["Stanley N. Cohen", "Annie C. Y. Chang", "Herbert W. Boyer", "Robert B. Helling"]
+title: "Construction of biologically functional bacterial plasmids in vitro"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "70"
+number: "11"
+year: 1973
+pages: "3240-3244"
+doi: 10.1073/pnas.70.11.3240
+accessed: 2026-12-28
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/11: "Two rings cut with one enzyme, joined, and copied in a bacterium."

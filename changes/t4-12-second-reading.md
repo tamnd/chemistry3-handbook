@@ -1,0 +1,1 @@
+- Fixed: T4 Chapter 12 compares the electricity for methanol with the 31,000 TWh that the world made in 2024 (3 percent), says where the heat of the way without a gas field leaves, counts two breaths of the rhodium for one molecule, and draws the methyl carbon with four bonds.

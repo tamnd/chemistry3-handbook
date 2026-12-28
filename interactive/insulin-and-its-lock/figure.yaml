@@ -1,0 +1,49 @@
+# B2, chapter 14. Insulin on two pieces of its receptor (4OGA), to turn. The still picture is figs/B2/b2-14-insulin-and-its-lock.py.
+# The distances go from an alpha carbon of insulin to the nearest alpha carbon of the piece.
+uses: space
+inputs:
+  - key: pieces
+    label: {en: "1 insulin, 2 and the short piece, 3 all", vi: "1 insulin, 2 thêm mảnh ngắn, 3 tất cả"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: small
+    label: {en: "From insulin to the short piece", vi: "Từ insulin đến mảnh ngắn"}
+    unit: "Å"
+    digits: 1
+  - key: large
+    label: {en: "From insulin to the large piece", vi: "Từ insulin đến mảnh lớn"}
+    unit: "Å"
+    digits: 1
+say:
+  one:
+    en: "Insulin alone: two chains, tied by three bonds between sulfur atoms. Two of them join the chains, one is a loop in chain A."
+    vi: "Chỉ có insulin: hai chuỗi được buộc bằng ba liên kết giữa các nguyên tử lưu huỳnh. Hai liên kết nối hai chuỗi, một liên kết tạo vòng trong chuỗi A."
+  two:
+    en: "A short piece of the receptor lies along insulin."
+    vi: "Một mảnh ngắn của thụ thể nằm dọc theo insulin."
+  all:
+    en: "Two pieces of the receptor hold insulin at one end. The whole receptor is larger than this."
+    vi: "Hai mảnh của thụ thể giữ insulin ở một đầu. Cả thụ thể còn lớn hơn thế này."
+# From a second program (Python with numpy) with the same places in tenths of an angstrom.
+checks:
+  - in: {pieces: 3, turn: 0, tilt: 0}
+    out: {small: 4.25440947723653, large: 5.801723881744114, say: all}
+  - in: {pieces: 2, turn: 90, tilt: 30}
+    out: {small: 4.25440947723653, large: 5.801723881744114, say: two}
+  - in: {pieces: 1, turn: -180, tilt: -90}
+    out: {small: 4.25440947723653, large: 5.801723881744114, say: one}

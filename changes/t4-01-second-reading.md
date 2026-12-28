@@ -1,0 +1,2 @@
+- Fixed: Volume T4 Chapter 1 gives the right year of Mansfield's accident, 1855, and cites the page of the firm Bayer, where it had cited the page of the Bayer process.
+- Fixed: Volume T4 Chapter 1 says of the film maker only what its source says, calls the madder red of 1878 a paste, and corrects one yield of indigo in the data lab.

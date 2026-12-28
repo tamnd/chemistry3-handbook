@@ -1,0 +1,8 @@
+# MADE UP: labels of six bags of 25 kg. No shop sells them, and the prices are invented.
+bag,N_percent,P2O5_percent,K2O_percent,S_percent,price_euro,name
+A,46,0,0,0,17.00,urea
+B,0,18,0,12,10.50,superphosphate
+C,0,45,0,0,19.50,triple superphosphate
+D,0,0,60,0,14.00,potassium chloride
+E,15,15,15,0,21.00,mixed
+F,0,0,50,18,19.00,potassium sulfate

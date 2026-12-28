@@ -77,7 +77,7 @@ Phối tử cho: iodide, hydroxide. Phối tử nhận: cyanide, carbon monoxide
 ::: solution exr:mlo-donor-or-acceptor
 *Hai câu hỏi.* Bên cạnh liên kết có đám mây đầy nào nằm không quá sâu không? Có đám mây trống nào nằm không quá cao không? Với ammonia và en, cả hai câu trả lời đều là không, vì mọi đám mây ngoài cùng của nguyên tử nitơ đã dùng cho liên kết.
 
-*Nitơ.* Orbital trống của nó có phần nhỏ hơn ở nguyên tử chạm vào kim loại. Vậy độ xen phủ nhỏ hơn, và ta chờ đợi nó là phối tử nhận kém hơn. Bạn cũng có thể lí luận bằng độ cao: nitơ giữ electron chặt hơn carbon, nên các mức cũng khác. Độ lớn ở nguyên tử chạm vào kim loại là lí do đơn giản hơn, và đề chỉ hỏi một lí do.
+*Nitơ.* Orbital trống của nó có phần nhỏ hơn ở nguyên tử chạm vào kim loại. Vậy độ xen phủ nhỏ hơn, và ta dự đoán nó là phối tử nhận kém hơn. Bạn cũng có thể lí luận bằng độ cao: nitơ giữ electron chặt hơn carbon, nên các mức cũng khác. Độ lớn ở nguyên tử chạm vào kim loại là lí do đơn giản hơn, và đề chỉ hỏi một lí do.
 :::
 
 ::: answer exr:mlo-the-lost-level
@@ -158,7 +158,7 @@ Sáu, hình bát diện; +3; 3; 26 600 và 318 kJ/mol; 376 nm, ở ranh giới c
 :::
 
 ::: solution exr:mlo-passport
-1. Sáu ion cyanide là 6−, cả ion là 3−, nên chromium có +3 và $6 - 3 = 3$ electron d. $26{,}6 \times 11{,}96 = 318$ kJ/mol. $10^7/26600 = 376$ nm. Đỉnh của dải nằm ngay ngoài vùng ánh sáng ta nhìn thấy, và chân dải lấy đi một ít tím. Vậy ta chờ đợi một màu vàng nhạt. Có ba electron độc thân, mỗi orbital của $\mathrm{t_{2g}}$ một electron.
+1. Sáu ion cyanide là 6−, cả ion là 3−, nên chromium có +3 và $6 - 3 = 3$ electron d. $26{,}6 \times 11{,}96 = 318$ kJ/mol. $10^7/26600 = 376$ nm. Đỉnh của dải nằm ngay ngoài vùng ánh sáng ta nhìn thấy, và chân dải lấy đi một ít tím. Vậy ta dự đoán một màu vàng nhạt. Có ba electron độc thân, mỗi orbital của $\mathrm{t_{2g}}$ một electron.
 2. $12 + 3 = 15$, và 12 trong số đó ở tầng dưới.
 3. Hình dạng, số oxi hoá, số electron d và số electron độc thân. Khe và bước sóng thì thay đổi.
 4. Khe. Ion cyanide đứng xa hơn ion fluoride có cùng điện tích, nên khe của nó đáng ra phải nhỏ hơn, thế mà lại lớn hơn, gấp 1,66 lần.
@@ -239,7 +239,7 @@ Q và R quyết định được. P thì không, vì một con số không tách
 :::
 
 ::: solution exr:mlo-which-experiment
-1. *P:* cả hai chờ đợi cùng một con số, 26 600 với nhiều chữ số hơn. *Q:* Ada chờ đợi rằng khi có nhiều electron hơn trên kệ dưới thì C−N dài ra và dao động chậm lại, vì các electron ấy đi một phần vào orbital có nút giữa C và N. Ben không chờ đợi mối liên hệ nào như thế. *R:* kệ dưới tách thành hai mức nếu hai loại phối tử đẩy nó khác nhau. Ada chờ đợi sự tách này, với dấu của một phối tử nhận. Ben thì không, vì theo Ben không phối tử nào đẩy kệ dưới. *S:* không ai chờ đợi gì.
+1. *P:* cả hai dự đoán cùng một con số, 26 600 với nhiều chữ số hơn. *Q:* Ada dự đoán rằng khi có nhiều electron hơn trên kệ dưới thì C−N dài ra và dao động chậm lại, vì các electron ấy đi một phần vào orbital có nút giữa C và N. Ben không dự đoán mối liên hệ nào như thế. *R:* kệ dưới tách thành hai mức nếu hai loại phối tử đẩy nó khác nhau. Ada dự đoán sự tách này, với dấu của một phối tử nhận. Ben thì không, vì theo Ben không phối tử nào đẩy kệ dưới. *S:* không ai dự đoán gì.
 2. Q và R. Với Q phải cẩn thận, vì điện tích của kim loại cũng thay đổi. Các tinh thể trong @fig:mlo-lengths đi theo hướng của Ada, với một giá trị lạ.
 3. P. Khe 26 600 khớp với $e_\sigma = 8867$ và $e_\pi = 0$, và cũng khớp với $e_\sigma = 7530$ và $e_\pi = -1000$. Thêm chữ số không thay đổi được điều đó.
 4. Có. Trong bảng, $3e_\sigma$ cho 22 590 và phần π cho 3720. Sáu phần bảy của khe đến từ lí do của Ben. Nhưng phần mà cyanide *vượt* ammonia là $26310 - 21540 = 4770$, trong đó 3720 là phần của Ada và 1050 là phần của Ben. Vậy câu trả lời tuỳ vào câu hỏi: vì sao có khe, hay vì sao khe lớn hơn khe của ammonia? Có thể có lí do tốt để cân nhắc chuyện này theo cách khác. Có người sẽ nói rằng việc chia thành hai phần là của mô hình, không phải của ion.

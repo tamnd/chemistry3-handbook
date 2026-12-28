@@ -1,0 +1,11 @@
+key: uniprotmtecori2026
+type: dataset
+title: "Modification methylase EcoRI (P00472)"
+publisher: "UniProt"
+year: 2026
+url: https://rest.uniprot.org/uniprotkb/P00472.txt
+accessed: 2026-12-28
+open: true
+note: "The enzyme puts a methyl group on the second A of GAATTC on both strands. CC BY 4.0."
+uses:
+  B3/11: "Why the bacterium does not cut its own DNA."

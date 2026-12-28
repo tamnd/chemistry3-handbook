@@ -1,0 +1,13 @@
+key: ishino2018
+type: article
+authors: ["Yoshizumi Ishino", "Mart Krupovic", "Patrick Forterre"]
+title: "History of CRISPR-Cas from Encounter with a Mysterious Repeated Sequence to Genome Editing Technology"
+journal: "Journal of Bacteriology"
+volume: "200"
+issue: "7"
+year: 2018
+doi: 10.1128/jb.00580-17
+open: true
+note: "Read in parts: how the repeats were found, and what later genomes showed."
+uses:
+  B3/14: "The same piece five times with 32 other letters between, the archaeon of 1993, and the order of the discovery."

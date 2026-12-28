@@ -1,0 +1,11 @@
+key: wikipediamayonnaise2026
+type: web
+title: "Mayonnaise"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Mayonnaise
+accessed: 2026-12-28
+open: true
+note: "We read the page, not the papers that it names: oil added slowly to a yolk, lecithin and protein as emulsifier, mustard as a help, about 80 % of oil in many products, and at least 70 % oil and 5 % yolk in a European guideline."
+uses:
+  E3/10: "What is in mayonnaise, and its history."

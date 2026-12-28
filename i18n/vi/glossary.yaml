@@ -7876,6 +7876,16 @@ entries:
     home: F6
     source: choice of this project
     note: the weight of a molecule from the density of its vapour. No school or university textbook was opened for this term yet
+  - en: theory of types
+    vi: thuyết kiểu
+    home: F6
+    source: choice of this project
+    note: the order of substances by water and other simple types, about 1850. No school or university textbook was opened for this term yet
+  - en: isomer counting
+    vi: phép đếm đồng phân
+    home: F6
+    source: choice of this project
+    note: testing a shape by the number of isomers that it allows. No school or university textbook was opened for this term yet
   - en: phlogiston
     vi: phlogiston
     home: F6
@@ -9737,3 +9747,283 @@ entries:
     home: T4
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: basis of a crystal
+    vi: gốc của tinh thể
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; also seen: mô típ"
+  - en: primitive cell
+    vi: ô nguyên thuỷ
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fractional coordinate
+    vi: toạ độ phân số
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Miller indices
+    vi: chỉ số Miller
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Bravais lattice
+    vi: mạng Bravais
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: screw axis
+    vi: trục xoắn
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: glide plane
+    vi: mặt trượt
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: space group
+    vi: nhóm không gian
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: asymmetric unit
+    vi: đơn vị bất đối xứng
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: packing fraction
+    vi: độ chặt khít
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; also seen: hệ số lấp đầy"
+  - en: stacking sequence
+    vi: thứ tự xếp lớp
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: polytype
+    vi: dạng đa kiểu
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; also seen: polytyp"
+  - en: octahedral hole
+    vi: hốc bát diện
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tetrahedral hole
+    vi: hốc tứ diện
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: structure type
+    vi: kiểu cấu trúc
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: linked polyhedra
+    vi: các đa diện nối nhau
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: powder pattern
+    vi: giản đồ nhiễu xạ bột
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: structure factor
+    vi: thừa số cấu trúc
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: systematic absence
+    vi: sự tắt hệ thống
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: record of a crystal structure
+    vi: tệp thông tin tinh thể học
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: lattice sum
+    vi: tổng mạng
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: bulk modulus
+    vi: môđun nén khối
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: cleavage
+    vi: sự tách lớp
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; also seen: cát khai"
+  - en: energy band
+    vi: vùng năng lượng
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: density of states
+    vi: mật độ trạng thái
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: band gap
+    vi: vùng cấm
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Peierls distortion
+    vi: biến dạng Peierls
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: valence band
+    vi: vùng hoá trị
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: conduction band
+    vi: vùng dẫn
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: semiconductor
+    vi: chất bán dẫn
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electron hole
+    vi: lỗ trống
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: absorption edge
+    vi: bờ hấp thụ
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: point defect
+    vi: khuyết tật điểm
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: vacancy
+    vi: nút khuyết
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Schottky defect
+    vi: khuyết tật Schottky
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Frenkel defect
+    vi: khuyết tật Frenkel
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Kröger-Vink notation
+    vi: kí hiệu Kröger-Vink
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: colour centre
+    vi: tâm màu
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nonstoichiometry
+    vi: tính không hợp thức
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: defect equilibrium
+    vi: cân bằng khuyết tật
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: solid solution
+    vi: dung dịch rắn
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fast ion conductor
+    vi: chất dẫn ion nhanh
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hopping of ions
+    vi: sự nhảy của ion
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: reaction between solids
+    vi: phản ứng pha rắn
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sol-gel process
+    vi: phương pháp sol-gel
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: topochemical reaction
+    vi: phản ứng giữ khung
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: perovskite structure
+    vi: cấu trúc perovskite
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tolerance factor
+    vi: thừa số dung sai
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tilt of octahedra
+    vi: sự nghiêng bát diện
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ferroelectricity
+    vi: tính sắt điện
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ferrimagnetism
+    vi: tính feri từ
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: polymorph
+    vi: dạng đa hình
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: displacive transition
+    vi: chuyển pha dịch chuyển
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: reconstructive transition
+    vi: chuyển pha tái cấu trúc
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: twinning
+    vi: song tinh
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: close packing
+    vi: sự xếp chặt
+    home: M2
+    source: choice of this project
+    note: "no textbook was opened for this term yet; also seen: xếp cầu chặt nhất"

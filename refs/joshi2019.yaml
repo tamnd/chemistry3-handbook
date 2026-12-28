@@ -1,0 +1,13 @@
+key: joshi2019
+type: article
+authors: ["K. Joshi", "L. Cao", "P. J. Farabaugh"]
+title: "The problem of genetic code misreading during protein synthesis"
+journal: "Yeast"
+volume: "36"
+year: 2019
+pages: "35-42"
+doi: 10.1002/yea.3374
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "Errors come in two classes, a few frequent ones and many rare ones, and not as one mean."

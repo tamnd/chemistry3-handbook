@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Werner đã tìm ra hàng ấy. Đó là hàng có ba en.
 
-Ba phân tử en có sáu nguyên tử nitơ, và cả sáu đều như nhau. Vậy chẳng có gì để là cis hay trans. Trong lục giác phẳng, ba en chỉ có thể nằm quanh kim loại như ba miếng bánh, theo một cách duy nhất. Bạn sẽ chờ đợi muối chán nhất trên cả cái kệ. Bây giờ hãy đặt chúng lên một hình bát diện.
+Ba phân tử en có sáu nguyên tử nitơ, và cả sáu đều như nhau. Vậy chẳng có gì để là cis hay trans. Trong lục giác phẳng, ba en chỉ có thể nằm quanh kim loại như ba miếng bánh, theo một cách duy nhất. Bạn sẽ nghĩ đây là muối chán nhất trên cả cái kệ. Bây giờ hãy đặt chúng lên một hình bát diện.
 
 ## Ba cái cánh {#sec:cis-blades}
 

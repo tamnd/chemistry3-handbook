@@ -46,7 +46,7 @@ There is a way to *see* the open places, one molecule at a time. In 1966 Ross In
 
 A cell cannot use heat. Its DNA lies at 37 °C, or at the temperature of the sea, and it must open all the same, each time a text is copied. So a cell opens its DNA with machines that spend ATP. But where should a machine begin? It costs less where the helix is weak.
 
-In *E. coli* the copying begins at one place of about 260 letters. One part of it is rich in A and T, and there the two strands come apart first [@wikipediaoriginreplication2026]. Chapter 4 follows what happens next. And in front of many genes of animals and plants, some 30 letters before the start of the copying into RNA, stands a short text of the kind TATAAAA. A protein sits down on it and bends the helix strongly [@wikipediatatabox2026]. Chapter 7 tells more. Look at the steps in this text: TA, AT, TA, AA, AA, AA. They are the three weakest of the ten.
+In *E. coli* the copying begins at one place of about 260 letters. One part of it is rich in A and T, and there the two strands come apart first [@wikipediaoriginreplication2026]. Chapter 4 follows what happens next. And in front of many genes of animals and plants, some 30 letters before the start of the copying into RNA, stands a short text of the kind TATAAAA. A protein sits down on it and bends the helix strongly [@wikipediatatabox2026]. Chapter 6 tells more. Look at the steps in this text: TA, AT, TA, AA, AA, AA. They are the three weakest of the ten.
 
 It is tempting to say that these texts *are* there because they are weak. Say it with care. A protein also has to recognize the place by its shape and its edges. The weakness helps with the opening. The letters are the address.
 

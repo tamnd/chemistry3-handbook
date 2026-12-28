@@ -1,0 +1,13 @@
+key: eurochlor2022
+type: report
+title: "An Eco-profile and Environmental Product Declaration of the European Chlor-Alkali industry: Chlorine (the chlor-alkali process)"
+authors:
+  - "Institut für Energie- und Umweltforschung Heidelberg"
+publisher: "Euro Chlor, Brussels"
+year: 2022
+url: https://eurochlor.org/wp-content/uploads/2022/02/2022-Euro-Chlor-Eco-profile.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in the parts on the electricity, on the sharing and on the prices."
+uses:
+  T3/11: "The electricity for one kilogram of chlorine, three ways to share it, and the mean prices of 2010 to 2020."

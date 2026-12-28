@@ -1,0 +1,15 @@
+key: larsen2021
+type: article
+title: "A tool for identifying green solvents for printed electronics"
+authors: [Christian Larsen, Petter Lundberg, Shi Tang, Joan Ràfols-Ribé, Andreas Sandström, E. Mattias Lindh, Jia Wang, Ludvig Edman]
+journal: Nature Communications
+year: 2021
+volume: 12
+pages: "4510"
+doi: 10.1038/s41467-021-24761-x
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8302666/
+accessed: 2026-12-28
+open: true
+note: "Read in full with its table of 132 liquids, licence CC BY 4.0. The table has the three Hansen parameters, the marks for waste, health, safety and environment, and the hazard statements of each liquid. The authors collected the parameters and marks from other works, and the hazard statements are those of their sources in 2021. The mark for the whole is the fourth root of the product of the four marks."
+uses:
+  T3/04: "The places of the liquids on the map, their marks, and the search for a neighbour of chlorobenzene."
