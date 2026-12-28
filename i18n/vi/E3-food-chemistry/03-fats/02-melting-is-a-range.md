@@ -55,7 +55,7 @@ Mỡ bò có phần rắn cao ở nhiệt độ phòng. Vì vậy phết lên b�
 Chuyện gì xảy ra với một chất béo cứng ở trong một chất béo lỏng? Hãy lấy mô hình đơn giản nhất. Một chất béo tinh khiết nóng chảy ở 40 °C. Ta trộn nó với dầu, và ở mỗi nhiệt độ, dầu giữ được một lượng nhất định của nó trong dung dịch. Lúc lạnh, dầu giữ được ít, còn ở gần 40 °C thì bao nhiêu cũng giữ được.
 
 ::: figure fig:snp-hard {fig=e3-03-hard-fat-in-oil width=1 interactive=warm-the-fat}
-Phần rắn của một hỗn hợp gồm dầu và một chất béo cứng. Đây là mô hình của một dung dịch lí tưởng, với một chất béo tự nghĩ ra, nóng chảy ở 40 °C và nhận 120 kJ/mol. Đường màu đen là chất béo cứng khi không có dầu.
+Phần rắn của một hỗn hợp gồm dầu và một chất béo cứng. Đây là mô hình của một dung dịch lí tưởng, với một chất béo tự nghĩ ra, nóng chảy ở 40 °C và khi nóng chảy thì nhận 120 kJ/mol. Đường màu đen là chất béo cứng khi không có dầu.
 :::
 
 Hãy đi theo đường của 30 phần trăm. Ở 5 °C, gần như toàn bộ chất béo cứng là rắn. Ở 20 °C, phần rắn là 27 phần trăm của cả khối, ít hơn một chút so với 30 phần trăm đã cho vào. Ở 30 °C, nó là 10 phần trăm. Tinh thể cuối cùng biến mất ở gần 32 °C, *dưới* nhiệt độ nóng chảy của chất béo cứng 8 độ. Trong hỗn hợp, không có gì nóng chảy ở 32 °C cả. Chất béo cứng hoà tan.
@@ -72,5 +72,5 @@ Trộn cũng là một công cụ. Chất béo quá cứng thì mềm đi nhờ 
 :::
 
 ::: figure fig:snp-check-butter {fig=e3-03-check-butter width=1}
-Cho câu tự kiểm tra 1. Phần rắn của ba chất béo từ cọ, hạt mỡ và các cây khác, lấy từ phiếu dữ liệu của nhà sản xuất [@fiore2025]. Các đường chỉ để nối các điểm.
+Cho câu tự kiểm tra 1. Phần rắn của ba chất béo từ cọ, cây hạt mỡ (shea) và các cây khác, lấy từ phiếu dữ liệu của nhà sản xuất [@fiore2025]. Các đường chỉ để nối các điểm.
 :::
