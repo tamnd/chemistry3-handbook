@@ -1,0 +1,68 @@
+# M3, chapter 1. Diamond and graphite, the same atom in two nets that can be turned. The still picture is figs/M3/m3-01-carbon-three-ways.py, which shows soot as well.
+# Graphite: the edges of the cell, 0.2464 and 0.6711 nm, are from the Handbook of Mineralogy. Diamond: the edge of the cube comes from the computed density 3.515 g/cm³ of the same book.
+uses: space
+inputs:
+  - key: net
+    label: {en: "1 diamond, 2 graphite", vi: "1 kim cương, 2 than chì"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: partners
+    label: {en: "Near partners of each atom", vi: "Số nguyên tử kề của mỗi nguyên tử"}
+    digits: 0
+  - key: near
+    label: {en: "Way to a near partner", vi: "Khoảng cách tới nguyên tử kề"}
+    unit: "nm"
+    digits: 3
+  - key: density
+    label: {en: "Density", vi: "Khối lượng riêng"}
+    unit: "g/cm³"
+    digits: 2
+say:
+  net:
+    en: "Diamond. The red atom has four partners, and they point to all sides. Turn the net: you find no sheet that lies loose."
+    vi: "Kim cương. Nguyên tử đỏ có bốn nguyên tử kề, chỉ ra mọi phía. Hãy xoay mạng: bạn không thấy lớp nào nằm rời."
+  channels:
+    en: "Diamond. From this side you look through long channels with six corners. There is still no loose sheet, because bonds go across everywhere."
+    vi: "Kim cương. Từ phía này bạn nhìn xuyên qua những kênh dài có sáu góc. Vẫn không có lớp nào rời, vì ở đâu cũng có liên kết nối ngang."
+  sheets:
+    en: "Graphite, seen from the side. Three flat sheets, 0.336 nm apart, and no bond goes from one to the next."
+    vi: "Than chì, nhìn từ bên cạnh. Ba lớp phẳng, cách nhau 0,336 nm, và không có liên kết nào nối lớp này với lớp kia."
+  rings:
+    en: "Graphite, seen from above. The rings have six corners, and each atom has three partners in its own sheet."
+    vi: "Than chì, nhìn từ trên xuống. Các vòng có sáu góc, và mỗi nguyên tử có ba nguyên tử kề trong lớp của nó."
+  slant:
+    en: "Graphite. The red atom has three partners, all in its own sheet. Go down to 0 degrees and you look between the sheets."
+    vi: "Than chì. Nguyên tử đỏ có ba nguyên tử kề, đều nằm trong lớp của nó. Hãy hạ xuống 0 độ, bạn sẽ nhìn vào khe giữa các lớp."
+checks:
+# A second calculation: the edge of the cube from the volume of one mole, the bond of graphite as the edge over the root of 3, and its density from the volume of four atoms.
+  - in: {net: 1, turn: 20, tilt: 10}
+    out: {partners: 4, near: 0.1544655411, density: 3.51500000, say: net}
+  - in: {net: 1, turn: 45, tilt: 0}
+    out: {partners: 4, near: 0.1544655411, density: 3.51500000, say: channels}
+  - in: {net: 1, turn: -135, tilt: 5}
+    out: {partners: 4, near: 0.1544655411, density: 3.51500000, say: channels}
+  - in: {net: 1, turn: 45, tilt: 30}
+    out: {partners: 4, near: 0.1544655411, density: 3.51500000, say: net}
+  - in: {net: 2, turn: 20, tilt: 10}
+    out: {partners: 3, near: 0.1422591063, density: 2.2609396932, say: sheets}
+  - in: {net: 2, turn: 0, tilt: 90}
+    out: {partners: 3, near: 0.1422591063, density: 2.2609396932, say: rings}
+  - in: {net: 2, turn: 50, tilt: -60}
+    out: {partners: 3, near: 0.1422591063, density: 2.2609396932, say: rings}
+  - in: {net: 2, turn: -180, tilt: 30}
+    out: {partners: 3, near: 0.1422591063, density: 2.2609396932, say: slant}
