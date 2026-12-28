@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure b1-14-check-follow-the-map from figs/B1/b1-14-map.py, function follow; fig:nrg-check-map -->
-<metadata id="m3-figure">{"name": "b1-14-check-follow-the-map", "source": "figs/B1/b1-14-map.py", "function": "follow", "labels": ["fig:nrg-check-map"], "sha256": "493c964ccf9d862b5d61210db06eaa1f6108412163ff7bb35fa802c384b09923", "kind": "map", "sidecar": "05b036c61acea206e3523156b67cf74efefa83d46ddbe7bfcda440e8c5ca3179", "alt": "The same map in grey. Only the line of the fat, from fat to long acids to acetyl-CoA, has its colour."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-check-follow-the-map", "source": "figs/B1/b1-14-map.py", "function": "follow", "labels": ["fig:nrg-check-map"], "sha256": "493c964ccf9d862b5d61210db06eaa1f6108412163ff7bb35fa802c384b09923", "kind": "map", "sidecar": "2228011635ac41376741d06259461ea40321011646b47d2d0fd13110e7371b28", "alt": "The same map in grey. Only the line of the fat, from fat to long acids to acetyl-CoA, has its colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

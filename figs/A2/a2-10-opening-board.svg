@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a2-10-opening-board from figs/A2/a2-10-opening-board.py, function opening; fig:crs-opening -->
-<metadata id="m3-figure">{"name": "a2-10-opening-board", "source": "figs/A2/a2-10-opening-board.py", "function": "opening", "labels": ["fig:crs-opening"], "sha256": "0af2ed713342d0c107a1929f6972f51e79b39b369750e15a748ef1f8ea79cfe2", "kind": "drawing", "alt": "A board of cork with four cards. CH2=CH has one free end, C with CH3 and OH has two, CH2-CH2 has two, and CH=C with two CH3 has one. No thread joins them. A slip in the middle says: C10H18O, 154 u, two double bonds, who stands beside whom?"}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-opening-board", "source": "figs/A2/a2-10-opening-board.py", "function": "opening", "labels": ["fig:crs-opening"], "sha256": "b7082b18b1eaa4b3aea9a24b9fdc4ada6403647cfd070af10b7e82fb9bc1b572", "kind": "drawing", "alt": "A board of cork with four cards. CH2=CH has one free end, C with CH3 and OH has two, CH2-CH2 has two, and CH=C with two CH3 has one. No thread joins them. A slip in the middle says: C10H18O, 154 u, two double bonds, who stands beside whom?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

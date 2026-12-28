@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-01-summary-what-would-kill-it from figs/O3/o3-01-summary-what-would-kill-it.py, function summary_what_would_kill_it; fig:evi-summary-what-would-kill-it -->
-<metadata id="m3-figure">{"name": "o3-01-summary-what-would-kill-it", "source": "figs/O3/o3-01-summary-what-would-kill-it.py", "function": "summary_what_would_kill_it", "labels": ["fig:evi-summary-what-would-kill-it"], "sha256": "3ee7d3c7cd5fd208523ca304bdc8de63c2ea97f3e27080f58048ace4b5582631", "kind": "drawing", "alt": "A card with the title What would kill it, and six questions. 1: What does my model forbid? 2: Can my test fail? 3: Which other model foretells the same? 4: Does the mark stay quiet? 5: How many errors away is it? 6: Does the way back use the same pass?"}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-summary-what-would-kill-it", "source": "figs/O3/o3-01-summary-what-would-kill-it.py", "function": "summary_what_would_kill_it", "labels": ["fig:evi-summary-what-would-kill-it"], "sha256": "5c64a84bb0509bc6f5904c839296a9611bde0e3381f56d6a09b7c81cfb96086b", "kind": "drawing", "alt": "A card with the title What would kill it, and six questions. 1: What does my model forbid? 2: Can my test fail? 3: Which other model foretells the same? 4: Does the mark stay quiet? 5: How many errors away is it? 6: Does the way back use the same pass?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

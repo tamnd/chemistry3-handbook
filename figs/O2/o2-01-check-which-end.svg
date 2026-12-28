@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="79.27pt" viewBox="0 0 378.1 79.27">
 <!-- figure o2-01-check-which-end from figs/O2/o2-01-check-which-end.py, function ends; fig:mov-check-end -->
-<metadata id="m3-figure">{"name": "o2-01-check-which-end", "source": "figs/O2/o2-01-check-which-end.py", "function": "ends", "labels": ["fig:mov-check-end"], "sha256": "964ae1e5c783e1edc9f13922ba4310ec07afe4d3883122a6d5cabd6845237669", "kind": "mechanism", "alt": "A sodium ion with a plus and a chloride ion with a minus stand on the left. On the right is a molecule of methanal with an empty place with a question mark on each side of it."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-check-which-end", "source": "figs/O2/o2-01-check-which-end.py", "function": "ends", "labels": ["fig:mov-check-end"], "sha256": "f78529fd6d5f376705da817a493f928f563d9e8c63273688448879b0b3406819", "kind": "mechanism", "alt": "A sodium ion with a plus and a chloride ion with a minus stand on the left. On the right is a molecule of methanal with an empty place with a question mark on each side of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
