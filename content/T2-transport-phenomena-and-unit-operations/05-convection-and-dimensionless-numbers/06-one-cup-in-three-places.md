@@ -55,7 +55,7 @@ You need about an hour. A plastic bowl of 2 L, a spoon and a clock come from the
 
 Cover this part until you have your own three times.
 
-In the model $\tau$ is 62 minutes in air, 5.8 minutes in still water and 4.2 minutes in moved water. From air to water it falls ten times. From still to moved it falls by less than a third, although the spoon works hard.
+In the model $\tau$ is 62 minutes in air, 5.9 minutes in still water and 4.2 minutes in moved water. From air to water it falls ten times. From still to moved it falls by less than a third, although the spoon works hard.
 
 Three resistances stand in a row, as the table shows: the film inside, the plastic wall and the film outside.
 
