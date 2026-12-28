@@ -47,7 +47,7 @@ Twins do not only come from a change of form. There are three ways to them [@wik
 - *A push from the side.* Rows of atoms shift one after the other, until a part of the crystal leans the other way. Calcite does this in stones that were pressed in the mountains.
 
 ::: figure fig:flp-minerals {fig=m2-14-twins-in-minerals width=1}
-Three drawings of twins. In gypsum two crystals share a plane, and at the top they leave a notch like the tail of a swallow [@wikipediagypsum2026]. In fluorite two cubes go through each other. In quartz the parts can be hidden inside one column.
+Three drawings of twins. In gypsum two crystals share a plane, and at the top they leave a notch like the tail of a swallow [@wikipediacrystaltwinning2026]. In fluorite two cubes go through each other. In quartz the parts can be hidden inside one column.
 :::
 
 How do you know a twin from two crystals that only grew side by side by chance? Look for the notch. A single crystal that grows freely has flat faces and corners that point outward. A corner that points *inward* says that two parts meet there. Then measure the angle between the parts. By chance it could be anything. In a twin it is always the same angle, in each piece from each country, because it comes from the structure.
@@ -71,7 +71,7 @@ One question is left. How does a net know that it has to lean?
 
 It does not know. It *tries* all the time. In a warm crystal nothing stands still. In the hot form the tetrahedra swing about their straight position, to the left, to the right, and back. This is one of the vibrations of the crystal. It has a frequency, as a swing in a garden has one, and the frequency says how strongly the crystal pulls the tetrahedra back to the middle.
 
-Now cool the crystal. In many solids this pull gets weaker and weaker as the change comes near. The swing gets slow. When nothing pulls back any more, the net goes to one side and does not return. This is called a *soft mode*, and the change is a vibration that stopped half way [@wikipediasoftmode2026].
+Now cool the crystal. In many solids this pull gets weaker and weaker as the change comes near. The swing gets slow. When nothing pulls back any more, the net goes to one side and does not return. This is called a *soft mode*, and the change is a vibration that stopped half way [@dove1997]. People have watched it. In lead titanate, a relative of barium titanate, neutrons and scattered light both show the vibration that gets slow, and its atoms move along the same lines on which they stand in the cold form.
 
 ::: figure fig:flp-soft {fig=m2-14-vibration-gets-slow width=1}
 Left, the simplest model, in which the pull is proportional to the distance from the change. The frequency at 100 degrees above it is called 100 percent. Right, the lean of the tetrahedra in quartz, computed from measured places [@codkihara2026].
@@ -81,6 +81,6 @@ The simplest model needs one line. For a swing the frequency is proportional to 
 
 $$ \nu \propto \sqrt{T-T_0}. $$ {#eq:flp-soft}
 
-So at a quarter of the distance the frequency is one half, and at a hundredth of it one tenth. The curve runs steeply into zero.
+So at a quarter of the distance the frequency is one half, and at a hundredth of it one tenth. The curve runs steeply into zero. In many measurements the frequency does follow this root [@dove1997].
 
 Is quartz like this? Only in part, and the right picture shows it. If the change were a perfect case of the model, the lean would grow from zero, slowly, without any jump. In the data it is 16 degrees, then 10, then 8, and then suddenly nothing. The net does not wait until the pull has gone to zero. It jumps a little before. So quartz has something of both: a long approach, in which it straightens up by itself, and a jump at the end, with heat and with a step in the volume. The step is what breaks the plate.
