@@ -692,13 +692,13 @@
     vi: thương số nguy hại
   forms:
     en: [hazard quotients]
-  home: T3/02-hazard-and-exposure
+  home: T3/02-hazard-and-exposure/02-a-number-for-too-much
   prerequisites: [hazard, exposure]
 - id: inherent-safety
   term:
     en: inherent safety
     vi: an toàn từ bản chất
-  home: T3/02-hazard-and-exposure
+  home: T3/02-hazard-and-exposure/04-take-it-out-of-the-room
   prerequisites: [hazard, risk]
 - id: functional-substitution
   term:
@@ -706,7 +706,7 @@
     vi: thay thế theo chức năng
   forms:
     en: [functional substitutions]
-  home: T3/02-hazard-and-exposure
+  home: T3/02-hazard-and-exposure/05-what-is-it-for
   prerequisites: [hazard]
 - id: reaction-mass-efficiency
   term:

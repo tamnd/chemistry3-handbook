@@ -15,7 +15,7 @@ Five steps for one can. The first step is wide, because it carries everybody at 
 1. *Leave it out.* The part is made so that it needs no degreasing.
 2. *Take another, or take less.* Soapy water in place of the solvent, or a wipe with a gram on it and not an open tub.
 3. *Close it in, or suck it off.* A lid, a closed machine, a hood over the tub.
-4. *Make a rule.* Only two hours a day, never alone, door open.
+4. *Make a rule.* Only two hours a day, never without a second person, door open.
 5. *Wear something.* A mask, gloves, glasses.
 
 In the European Union this order is the law for work with chemicals [@eu1998agents]. It is not an order by price. The mask costs a few coins and the closed machine a fortune. Then why does the law want the dear one first?
