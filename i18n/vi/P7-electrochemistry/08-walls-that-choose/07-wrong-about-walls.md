@@ -44,7 +44,7 @@ Một phép thử: hãy tắt cái bơm trong đầu bạn. Nếu chính cái b�
 
 ## Hai cái bẫy nhỏ hơn
 
-- *"Âm 70 mV thì nhỏ hơn âm 60."* Hãy nói "âm hơn" hoặc "xa số không hơn". Với một điện áp có dấu, "lớn hơn" và "nhỏ hơn" dễ gây lẫn.
+- *"Âm 70 mV thì nhỏ hơn âm 60."* Hãy nói "âm hơn" hoặc "xa số 0 hơn". Với một điện áp có dấu, "lớn hơn" và "nhỏ hơn" dễ gây lẫn.
 - *"Thuỷ tinh đo xem nước có tính acid đến đâu."* Nó đo một điện áp đi theo hoạt độ của $\ce{H+}$. Trong một base mạnh, đó có thể là hoạt độ của ion sodium.
 
 ::: check chk:wrong-about-walls

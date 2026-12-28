@@ -97,7 +97,7 @@ The line for @exr:gnt-four-pressures and the place where it starts.
 :::
 
 ::: answer exr:gnt-letter-of-1925
-Each argument has something right in it. The first is answered by the change of solvent, the second by the two methods, the third by the box that repeats. The fourth has no answer in this chapter.
+Each argument has something right in it. The first is answered by the change of solvent, the second by the two methods, the third by the box that repeats. The fourth had no answer in 1925.
 :::
 
 ::: solution exr:gnt-letter-of-1925

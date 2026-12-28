@@ -1,0 +1,12 @@
+key: usgsnickel2026
+type: report
+authors: [Andrew A. Stewart]
+title: "Mineral Commodity Summaries 2026: Nickel"
+publisher: U.S. Geological Survey
+year: 2026
+url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf
+accessed: 2026-12-28
+open: true
+note: "Mine production of the world: 3.71 million tonnes in 2024 and an estimated 3.90 in 2025, nickel content."
+uses:
+  T3/05: "One row of the data lab on the production of a year."

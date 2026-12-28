@@ -45,7 +45,7 @@ A small lake on granite has a buffer of 40 µmol/L. A river from a limestone lan
 A guess first. Rain of pH 4.3 is thin. A litre of vinegar has more than ten thousand times as much acid. Can it matter at all?
 
 The sum. The rain brings $10^{-4.3} = 50\times 10^{-6}$ mol, or 50 µmol. The lake can catch 40. So 10 µmol of hydrogen ions stay, in 2 litres:
-$$ [\ce{H+}] = \frac{10\ \text{µmol}}{2\ \mathrm{L}} = 5\ \text{µmol/L}, \qquad \mathrm{pH}\ 5.3 . $$
+$$ [\ce{H+}] = \frac{10\ \text{µmol}}{2\ \mathrm{L}} = 5\ \text{µmol/L}, \qquad \mathrm{pH}\ \qty{5.3}{} . $$
 The carbon dioxide of the air adds a little acid, and with it the pH is 5.2. The river has 1800 of its 1850 µmol left. In the 2 litres that is 900 µmol/L, and its pH stays above 8.
 
 *What this means:* twenty times as much acid as in clean rain is nothing for a river from limestone and the end for a lake on granite. The harm does not lie in the rain by itself. It lies in the rain and in what it meets.

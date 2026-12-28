@@ -1,0 +1,1 @@
+- Fixed: E3 Chapter 12 says in which hour of the yoghurt record the most acid came, shows why glucose cannot become ethanal and carbon dioxide and nothing else, and tells plainly who died in the tank and why vinegar is no fermentation in the strict sense.

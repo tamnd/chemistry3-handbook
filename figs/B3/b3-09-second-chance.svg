@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-09-second-chance from figs/B3/b3-09-second-chance.py, function second; fig:rbs-second-chance -->
-<metadata id="m3-figure">{"name": "b3-09-second-chance", "source": "figs/B3/b3-09-second-chance.py", "function": "second", "labels": ["fig:rbs-second-chance"], "sha256": "314c17f7004f1dbe117bc5d32c28567beb38928e4fdf5840e71555f054156efb", "kind": "drawing", "alt": "Three rooms in a row. In the first are 10,000 right and 10,000 nearly right partners. After the first test 5000 and 99 are left. Each of them pays one GTP at a gate. After the second test 2500 and 1 are left."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-second-chance", "source": "figs/B3/b3-09-second-chance.py", "function": "second", "labels": ["fig:rbs-second-chance"], "sha256": "5b73c20f4ebe802edc4aeccdb4d7cdf1da19c2ca04c20e5a350131c4c211c402", "kind": "drawing", "alt": "Three rooms in a row. In the first are 10,000 right and 10,000 nearly right partners. After the first test 5000 and 99 are left. Each of them pays one GTP at a gate. After the second test 2500 and 1 are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

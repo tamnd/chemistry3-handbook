@@ -6,6 +6,7 @@ year: 2013
 url: https://www.crystallography.net/cod/3500015.html
 accessed: 2026-12-28
 open: true
-note: "From L. Russo, S. Grazulis and G. Bagdziunas, a personal communication to the database, 2013, measured at 293 K. The box has 778.9, 874.3 and 1088.3 pm with one slanted angle of 102.76 degrees, and two molecules."
+note: "P 1 21 1, a = 7.789 Å, b = 8.743 Å, c = 10.883 Å, beta = 102.76°, 293 K, 45 lines of atoms. A structure that L. Russo, S. Gražulis and G. Bagdziunas gave to the database as a personal communication."
 uses:
   M2/01: "The slanted angle of the cell of sugar, and the molecules in a grain."
+  M2/02: "The cell of sucrose and the places of its 45 atoms."

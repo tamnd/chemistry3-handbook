@@ -3,17 +3,17 @@
 # The still picture is figs/F6/f6-10-blue-of-1897.py.
 inputs:
   - key: year
-    label: {en: "Year in which the season begins", vi: "Năm bắt đầu vụ"}
+    label: {en: "Year in which the season begins", vi: "Năm bắt đầu niên vụ"}
     min: 1894
     max: 1914
     step: 1
     start: 1896
 readout:
   - key: land
-    label: {en: "Land in thousand acres", vi: "Đất, nghìn acre"}
+    label: {en: "Land in thousand acres", vi: "Diện tích, nghìn acre"}
     digits: 0
   - key: crop
-    label: {en: "Crop in hundredweight", vi: "Thu hoạch, hundredweight"}
+    label: {en: "Crop in hundredweight", vi: "Sản lượng, hundredweight"}
     digits: 0
   - key: yield
     label: {en: "Dye from one acre in pounds", vi: "Thuốc nhuộm từ một acre, pound"}
@@ -24,28 +24,28 @@ readout:
 say:
   first:
     en: "The first season of our table. The other seasons are compared with this one."
-    vi: "Vụ đầu tiên trong bảng của chúng ta. Các vụ khác được so với vụ này."
+    vi: "Niên vụ đầu tiên trong bảng của chúng ta. Các niên vụ khác đều so với niên vụ này."
   before:
     en: "The works has nothing to sell yet, and the land still falls. Indigo went up and down before anybody was afraid."
-    vi: "Nhà máy chưa có gì để bán mà đất trồng vẫn giảm. Indigo đã lên xuống từ trước khi có ai lo sợ."
+    vi: "Nhà máy chưa có gì để bán mà diện tích vẫn giảm. Cây chàm đã lên xuống từ trước khi có ai lo sợ."
   poor:
     en: "More land and less dye than the year before. The weather is in this number, and no chemist."
-    vi: "Nhiều đất hơn mà ít thuốc nhuộm hơn năm trước. Trong con số này có thời tiết, không có nhà hóa học nào."
+    vi: "Diện tích lớn hơn mà thuốc nhuộm ít hơn năm trước. Trong con số này có thời tiết, không có nhà hoá học nào."
   works:
     en: "In this year the works sells its indigo. The plants of this season stood in the field already."
-    vi: "Năm nay nhà máy bán indigo của mình. Cây của vụ này đã đứng sẵn ngoài đồng."
+    vi: "Năm nay nhà máy bán chàm của mình. Cây của niên vụ này đã đứng sẵn ngoài đồng."
   season:
     en: "The land grows a little and the crop falls by a fifth. A bad season is not a chemist."
-    vi: "Đất tăng một chút mà thu hoạch giảm một phần năm. Năm mất mùa không phải do nhà hóa học."
+    vi: "Diện tích tăng một chút mà sản lượng giảm một phần năm. Năm mất mùa không phải do nhà hoá học."
   hill:
     en: "The land goes up. A planter could read hope in it. Compare this hill with the one before it."
-    vi: "Đất trồng tăng lên. Chủ đồn điền có thể thấy hy vọng ở đó. Hãy so đỉnh này với đỉnh trước."
+    vi: "Diện tích tăng lên. Chủ đồn điền có thể thấy hi vọng ở đó. Hãy so đỉnh này với đỉnh trước."
   down:
     en: "The land falls. Look also at the dye from one acre, which has its own ups and downs."
-    vi: "Đất trồng giảm. Hãy nhìn cả lượng thuốc nhuộm từ một acre, nó lên xuống theo cách riêng."
+    vi: "Diện tích giảm. Hãy nhìn cả lượng thuốc nhuộm từ một acre, con số ấy lên xuống theo cách riêng."
   last:
     en: "Nine acres of a hundred are left, and about eleven parts of a hundred of the blue. In this season a war begins."
-    vi: "Cứ một trăm acre chỉ còn chín, và lượng màu xanh chỉ còn khoảng mười một phần trăm. Trong vụ này một cuộc chiến bắt đầu."
+    vi: "Cứ một trăm acre chỉ còn chín, và lượng màu xanh chỉ còn khoảng mười một phần trăm. Trong niên vụ này một cuộc chiến bắt đầu."
 # From a program in Python with fractions that reads the table of the data folder.
 checks:
   - in: {year: 1894}

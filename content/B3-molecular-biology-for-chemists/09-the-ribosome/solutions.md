@@ -99,13 +99,13 @@ C is right.
 :::
 
 ::: answer exr:rbs-bad-copies
-900,000 or 90,000 wrong ones, in 780,000 or 89,000 chains. One error of the copy in about 900 divisions.
+900,000 or 90,000 wrong ones, in 780,000 or 89,000 chains. One error of the copy in about 950 divisions.
 :::
 
 ::: solution exr:rbs-bad-copies
 1. There are $3 \times 10^6 \times 300 = 9 \times 10^8$ words. This gives $9 \times 10^5$ or $9 \times 10^4$ wrong amino acids.
 2. At $10^{-3}$ the share with a fault is $1 - 0.741 = 0.259$, so 780,000 chains. At $10^{-4}$ it is 0.030, so 89,000.
-3. $5 \times 10^6 \times 2.2 \times 10^{-10} = 0.0011$ errors for one copy, or one in about 900 divisions.
+3. $5 \times 10^6 \times 2.1 \times 10^{-10} = 0.00105$ errors for one copy, or one in about 950 divisions.
 4. One possible answer: a cookbook is printed with great care, because each cook uses it for years. A single meal may have a little too much salt, for tomorrow there is another one.
 :::
 
@@ -194,7 +194,7 @@ $$ \frac{1}{f} - \frac{1}{f + f_0} = n , \qquad \frac{f_0}{f\,(f + f_0)} = n , \
 The positive solution is
 $$ f = \tfrac{1}{2}\left( -f_0 + \sqrt{f_0^2 + 4 f_0/n} \right) . $$
 4. For $n = 300$ it is $5.3 \times 10^{-4}$, or 1 in 1900. For $n = 1000$ it is $2.7 \times 10^{-4}$, or 1 in 3700. Longer proteins ask for better ribosomes.
-5. At the best place 0.72, at $10^{-3}$ 0.67, at $10^{-4}$ 0.49. The top is flat on the side of the larger errors. A machine with twice the best error loses only 6 percent. So one should not expect that real ribosomes sit exactly on a best number.
+5. At the best place 0.72, at $10^{-3}$ 0.67, at $10^{-4}$ 0.49. The top is flat on the side of the larger errors. A machine with twice the best error loses only 7 percent. So one should not expect that real ribosomes sit exactly on a best number.
 6. For example: many wrong amino acids do no harm, so a chain with a fault is not worthless. Care also costs GTP and not only time. A bad protein can do harm to others. The words are not all equal. And $f_0$ was invented, so the good agreement with measured numbers proves nothing.
 :::
 

@@ -18,11 +18,11 @@ title: The kit and the rules
 | 6 | Can you find the two true places in 600 letters? | the printed page, two sheets of paper, a pencil |
 | 7 | What does a cut do that is one millimetre wrong? | a paper strip, a ruler, scissors, tape |
 | 8 | How few questions open a table? | paper, a pencil |
-| 9 | What does a second chance to fall off cost? | sixty cards, two dice, counters |
+| 9 | What does a second chance to fall off cost? | four sheets of paper, scissors, a pencil, one die |
 | 10 | For how long is a place taken? | thirty-nine slips of paper, a bag of cloth or an envelope |
-| 11 | Do the ends say in which order the pieces go? | twelve pieces of paper, scissors |
+| 11 | Do the ends say in which order the pieces go? | one sheet of paper, scissors, a ruler, a pencil |
 | 12 | When do the short copies come? | paper strips, coloured pencils, a coin |
-| 13 | Can you put a torn text together again? | a printed text, scissors, dice |
+| 13 | Can you put a torn text together again? | three sheets of squared paper, scissors, a pencil, one die |
 | 14 | When are two texts "the same"? | paper strips, scissors, a pencil |
 
 Each lab has its own list with the exact numbers, and that list counts. The cards are of thick card. A lab with data needs a computer or only a printed table, and it says which.

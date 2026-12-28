@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure t4-03-check-which-ratio from figs/T4/t4-03-check-which-ratio.py, function way; fig:rfm-check-which-ratio -->
-<metadata id="m3-figure">{"name": "t4-03-check-which-ratio", "source": "figs/T4/t4-03-check-which-ratio.py", "function": "way", "labels": ["fig:rfm-check-which-ratio"], "sha256": "ce2314635ec355a475632b837fb2498e5a3f379efb131fc18a5bce60f0601b0f", "kind": "particles", "alt": "Three boxes with molecules, invented. Box A has four carbon monoxide and four hydrogen. Box B has three carbon monoxide and six hydrogen. Box C has two carbon monoxide and six hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-check-which-ratio", "source": "figs/T4/t4-03-check-which-ratio.py", "function": "way", "labels": ["fig:rfm-check-which-ratio"], "sha256": "a9d1426c2bf40a1159fe6aabc76ec6087b9821a82953aa09880c5fe556a37a49", "kind": "particles", "alt": "Three boxes with molecules, invented. Box A has four carbon monoxide and four hydrogen. Box B has three carbon monoxide and six hydrogen. Box C has two carbon monoxide and six hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

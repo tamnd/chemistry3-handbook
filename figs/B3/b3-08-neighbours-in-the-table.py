@@ -5,12 +5,12 @@ from _b3_01 import lines, plot, words
 from _b3_08 import WATER_INDEX, changes
 from chb.figlib import FULL, figure
 
-FIRST, STEP = 1.60, 0.05
-CHANCE = [1, 1, 3, 17, 54, 194, 504, 1145, 2442, 4670, 8335, 14436, 21869, 32479, 44671, 58443, 72314, 84207, 92876, 96866, 94912, 89015, 77989, 64823, 48615, 35587, 23692, 14588, 8242, 4059, 1902, 734, 230, 72, 13]
+FIRST, STEP = 1.65, 0.05
+CHANCE = [1, 2, 23, 55, 160, 459, 1006, 2415, 4628, 8424, 13675, 22123, 32140, 45164, 58203, 72570, 84008, 93082, 96743, 96201, 87929, 78235, 64026, 49735, 35006, 23842, 14725, 8363, 4102, 1911, 724, 234, 70, 13, 2, 1]
 
 
 @figure("b3-08-neighbours-in-the-table", size=(FULL, 3.1), aspect="auto", kind="graph",
-        alt="Left: three bars for the mean change of the hydropathy index: 1.65 for the first letter, 4.02 for the second and 0.41 for the third. Right: a hill of a million tables of chance between 1.6 and 3.4 with its top at 2.6. Our table stands at 2.03, at the left foot of the hill.")
+        alt="Left: three bars for the mean change of the hydropathy index: 1.65 for the first letter, 4.02 for the second and 0.41 for the third. Right: a hill of a million tables of chance between 1.7 and 3.4 with its top at 2.6. Our table stands at 2.03, at the left foot of the hill.")
 def neighbours(c):
     page(c, FULL, 3.1)
     size = {k: [abs(WATER_INDEX[a] - WATER_INDEX[b]) for j, _, a, b in changes() if j == k and b != "*"] for k in range(3)}

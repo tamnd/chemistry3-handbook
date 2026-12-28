@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t4-12-check-step-of-the-ladder from figs/T4/t4-12-check-step-of-the-ladder.py, function way; fig:mtl-check-step-of-the-ladder -->
-<metadata id="m3-figure">{"name": "t4-12-check-step-of-the-ladder", "source": "figs/T4/t4-12-check-step-of-the-ladder.py", "function": "way", "labels": ["fig:mtl-check-step-of-the-ladder"], "sha256": "df9edf1ed9a50cbbef1f9beaaf21f837b90f979496df94aa10b3bf83cffe3bd5", "kind": "drawing", "alt": "The ladder of five molecules with one carbon atom, from methane at the bottom over methanol, formaldehyde and carbon monoxide to carbon dioxide at the top. Three arrows beside it: A goes from carbon dioxide down to methanol, B from carbon monoxide down to methanol, C from methane up to carbon monoxide."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-check-step-of-the-ladder", "source": "figs/T4/t4-12-check-step-of-the-ladder.py", "function": "way", "labels": ["fig:mtl-check-step-of-the-ladder"], "sha256": "09dd609b56fa5a5ff17f856378cf90dc6545fb636b3da0d1e431dae8ec3e8311", "kind": "drawing", "alt": "The ladder of five molecules with one carbon atom, from methane at the bottom over methanol, formaldehyde and carbon monoxide to carbon dioxide at the top. Three arrows beside it: A goes from carbon dioxide down to methanol, B from carbon monoxide down to methanol, C from methane up to carbon monoxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

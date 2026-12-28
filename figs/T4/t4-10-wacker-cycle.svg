@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure t4-10-wacker-cycle from figs/T4/t4-10-wacker-cycle.py, function views; fig:ole-wacker-cycle -->
-<metadata id="m3-figure">{"name": "t4-10-wacker-cycle", "source": "figs/T4/t4-10-wacker-cycle.py", "function": "views", "labels": ["fig:ole-wacker-cycle"], "sha256": "b753a318d25c1b42ba80962aa67ca76bda26311f622640d4e7ba7530d32e5159", "kind": "drawing", "alt": "A large ring with four stations: palladium with charge 2 plus, palladium with ethene, palladium bound to a chain with OH, and palladium with charge 0. Ethene and water come in, ethanal leaves. On the last step a small ring of copper touches the large one, takes two electrons, and gives them to oxygen, which leaves as water."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-wacker-cycle", "source": "figs/T4/t4-10-wacker-cycle.py", "function": "views", "labels": ["fig:ole-wacker-cycle"], "sha256": "f718bf8a7100291043fb62ae2784e7a674a1b7c4e56cc16ca900f0b53d4b0f80", "kind": "drawing", "alt": "A large ring with four stations: palladium with charge 2 plus, palladium with ethene, palladium bound to a chain with OH, and palladium with charge 0. Ethene and water come in, ethanal leaves. On the last step a small ring of copper touches the large one, takes two electrons, and gives them to oxygen, which leaves as water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

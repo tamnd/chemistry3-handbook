@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure b3-09-start-in-the-right-frame from figs/B3/b3-09-start-in-the-right-frame.py, function start; fig:rbs-start -->
-<metadata id="m3-figure">{"name": "b3-09-start-in-the-right-frame", "source": "figs/B3/b3-09-start-in-the-right-frame.py", "function": "start", "labels": ["fig:rbs-start"], "sha256": "b12211daaf3c9a5e95c07376a881f740c5da3ad7b67564a2938ecc0dbe7b43d3", "kind": "drawing", "alt": "Above, a bacterium: a piece of the RNA of the small half pairs with the letters A G G A G G of the message, and then the word A U G stands in place P under the first transfer RNA. Below, an animal: the small half sits at the 5 prime end and walks along the message to the first A U G."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-start-in-the-right-frame", "source": "figs/B3/b3-09-start-in-the-right-frame.py", "function": "start", "labels": ["fig:rbs-start"], "sha256": "a9cf36562ed7ebf9951d793e3292958cffd149d4a850f755d1c8ed56295d55b4", "kind": "drawing", "alt": "Above, a bacterium: a piece of the RNA of the small half pairs with the letters A G G A G G of the message, and then the word A U G stands in place P under the first transfer RNA. Below, an animal: the small half sits at the 5 prime end and walks along the message to the first A U G."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -51,7 +51,7 @@ Two states lie 1 kJ/mol apart, and $T = \qty{300}{K}$. We want the energy of a m
 *From the shares.* The upper share is 0.4011, so $U = 0.4011\times\qty{1000}{J/mol} = \qty{401.1}{J/mol}$.
 
 *From the strip.* At 299 K the logarithm of $q$ is 0.512 113, and at 301 K it is 0.513 185. The slope is
-$$ \frac{0.513185 - 0.512113}{\qty{2}{K}} = \qty{0.000536}{1/K}, $$
+$$ \frac{\qty{0.513185}{} - \qty{0.512113}{}}{\qty{2}{K}} = \qty{0.000536}{1/K}, $$
 and $U = \qty{8.3145}{J/(mol.K)}\times(\qty{300}{K})^2\times\qty{0.000536}{1/K} = \qty{401}{J/mol}$.
 
 *From the derivative.* With $x = \varepsilon/(kT) = 0.4009$ the formula of the next example gives $\qty{1000}{J/mol}/(\mathrm{e}^{0.4009}+1) = \qty{401.1}{J/mol}$.

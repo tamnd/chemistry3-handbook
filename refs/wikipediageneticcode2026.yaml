@@ -8,4 +8,5 @@ accessed: 2026-12-27
 open: true
 note: "Read in parts: the history, the start and stop words, the other tables and the use of words in human genes."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/08: "The table, its history and its few exceptions."

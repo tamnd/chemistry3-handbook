@@ -12,7 +12,7 @@
 #
 # The amounts and the concentrations are decisions of this project, on the safe side. They are not values from a source. No person has reviewed them yet: the author does it before the first home lab is released.
 #
-# Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
+# Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, except washing-up liquid for washing by hand, only in the labs of P8; drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
 #
 # Fruit, flour, the tea candle, the coin, the dice, the beads, the dry beans, the foil, the tea bag, the balloon, the plastic mirror, the paper straw, rain water and cress seeds are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
 
@@ -444,6 +444,17 @@ soap:
   buy: {en: "a food shop, among the things for the body", vi: "cửa hàng tạp hóa, quầy đồ vệ sinh cá nhân"}
   disposal: {en: "the sink, with much water", vi: "đổ vào bồn rửa, xả nhiều nước"}
   note: "A plain bar for the hands and nothing else: no soap powder, no liquid soap, no dish soap, no soap for floors or clothes, for those are cleaning products or mixtures with other surfactants. Flakes are cut from the bar, and the water for them has at most 50 °C and cools before the lab goes on. No pictogram does not mean harmless: soap stings in the eye, so safety glasses for everybody, and nobody swallows it. A jar with soap water is never closed with vinegar, baking soda, yeast or another acid in it. The vessel of the lab does not go back to the food."
+# The Vietnamese words are the long name on purpose: the short "nước rửa bát" stands in seven old labs that only wash up with it or warn against it. A Vietnamese lab of P8 uses the long name in its list of things.
+washing-up-liquid:
+  name: {en: "washing-up liquid for washing by hand", vi: "nước rửa bát loại rửa bằng tay"}
+  words: {en: ["washing-up liquid"], vi: ["nước rửa bát loại rửa bằng tay"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 30 mL}
+  adult: true
+  buy: {en: "the bottle beside the sink, or a food shop: only liquid for washing dishes by hand", vi: "chai cạnh bồn rửa, hoặc cửa hàng tạp hóa: chỉ loại dùng để rửa bát bằng tay"}
+  disposal: {en: "the sink, with much water, and no other cleaner in the sink", vi: "đổ vào bồn rửa, xả nhiều nước, trong bồn không có chất tẩy rửa nào khác"}
+  note: "An exception for the labs of volume P8 and for no other volume, decided on 2026-12-28. No person with training in safety has reviewed it. Only liquid for washing dishes by hand: never tablets, powder, liquid or capsules for a dishwasher, never laundry liquid, never a cleaner for glass, floors or toilets. A bottle with the sign for corrosion, or with the word bleach or chlorine, is not used, and the label of the bottle goes before this row. The liquid meets water, table salt and sugar in the amounts of the page and nothing else: no other cleaner, no bleach, no vinegar, no citric acid or other acid, no soda (poisoncontroldishsoap2026: mixing can give dangerous fumes). No bleach and no other cleaner stands on the table or in the sink when the cups are poured out. Safety glasses for everybody at the table, because it irritates the eye. Not on broken skin, and a reader whose skin reacts to it leaves the lab out; hands are washed after it. No spray, no straw, no blowing, no foam towards a face, no shaking in a closed vessel. Nobody tastes anything. Each cup has the label 'lab, do not drink'. Cups and syringe of the lab do not go back to food or medicine, and a dish of the kitchen is washed before food goes into it. In an eye: rinse at once with water. Swallowed: rinse the mouth, take small sips of water, and call the poison centre (poisoncontroldishsoap2026)."
 toothpaste:
   name: {en: "toothpaste", vi: "kem đánh răng"}
   kit: kitchen
@@ -734,7 +745,7 @@ resistor:
     high: {amount: 5 pieces}
   buy: {en: "a shop for electronic parts", vi: "cửa hàng linh kiện điện tử"}
   disposal: {en: "the collection of old electric things", vi: "điểm thu gom đồ điện tử cũ"}
-  note: "Only with the 1.5 V batteries of this kit, at most two in a row, or with the weak cups with zinc and copper that a lab builds itself. A small part: keep it away from small children."
+  note: "Only with the 1.5 V batteries of this kit, at most two in a row, or with the weak cups with zinc and copper that a lab builds itself. One lab uses the 9 V battery: five of 100 ohm side by side, in a loop with water and washing soda, at most 100 mA. Never a resistor alone across a 9 V battery, because it gets hot. A small part: keep it away from small children."
 pencil-lead:
   name: {en: "pencil lead", vi: "ruột bút chì"}
   words: {en: ["pencil lead", "pencil leads"], vi: ["ruột bút chì", "ruột chì"]}
@@ -1096,3 +1107,44 @@ clean-packs:
   buy: {en: "none: the packs of the home", vi: "không mua: bao bì có sẵn trong nhà"}
   disposal: {en: "the collections for paper, plastic and glass on the same day", vi: "bỏ vào nơi thu gom giấy, nhựa và thuỷ tinh ngay trong ngày"}
   note: "The packs of one week, 40 at most. Of food and paper goods only, washed and dry, for weighing. Metal, sharp edges, broken glass, spray cans and packs of cleaning products, medicines, paints and garden products stay out and are only counted. An adult puts whole glass on the scale. No plastic bag lies within reach of a small child, because a bag over the face stops the breath. Nobody cuts, presses or opens a pack for the lab."
+
+# Four things of many labs: a meter, a tray, scissors and tape (safety reading of the lab list of M2, #2788). The words of the last three are the long name on purpose: a tray, scissors or tape that a text only speaks of stands in more than a hundred labs, and those labs stay as they are.
+
+multimeter:
+  name: {en: "multimeter for direct voltage and resistance", vi: "đồng hồ vạn năng để đo điện áp một chiều và điện trở"}
+  words: {en: ["multimeter", "multimeters"], vi: ["đồng hồ vạn năng"]}
+  kit: electric
+  limits:
+    high: {amount: 1 piece}
+  adult: true
+  buy: {en: "a shop for electronic parts or for tools", vi: "cửa hàng linh kiện điện tử hoặc cửa hàng dụng cụ"}
+  disposal: {en: "keep it for the next lab; its batteries go to the collection of old batteries", vi: "giữ lại cho lần sau; pin cũ đem đến điểm thu gom pin"}
+  note: "Only on parts that have no mains voltage: a battery of the kit up to 9 V, the weak cups with zinc and copper that a lab builds itself, or paper and a resistor with no battery at all. The range is direct voltage up to 20 V, or resistance. Never the range for current, because the meter is then like a bare wire. Never a wall socket, a cable, a lamp or a device of the house, never the battery of a phone, a lithium cell or a car battery, and never on the skin. The lid of its own battery is closed with a screw. A meter with a cracked case, or with a cable that shows metal, is not used. The tips are pointed. An adult puts it away after the lab."
+tray:
+  name: {en: "flat tray with an edge", vi: "khay phẳng có thành"}
+  words: {en: ["flat tray with an edge", "flat trays with an edge"], vi: ["khay phẳng có thành"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 1 piece}
+  buy: {en: "a shop for kitchen things", vi: "cửa hàng đồ nhà bếp"}
+  disposal: {en: "wash it and keep it for the next lab, not for food", vi: "rửa sạch rồi giữ lại cho lần sau, không dùng cho đồ ăn nữa"}
+  note: "Of plastic or metal, never of glass, with an edge of 2 cm or more. It stands flat on a table. After a lab it does not go back to food."
+scissors:
+  name: {en: "scissors with blunt ends", vi: "kéo đầu tù"}
+  words: {en: ["scissors with blunt ends"], vi: ["kéo đầu tù"]}
+  kit: models
+  limits:
+    elementary: {amount: 1 piece}
+  adult: true
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "keep them for the next lab", vi: "giữ lại cho lần sau"}
+  note: "For paper, card, tape, string and foil only. They lie closed on the table when nobody cuts, and nobody walks with them open. An adult cuts for a child under six years and for everybody who asks."
+sticky-tape:
+  name: {en: "roll of sticky tape", vi: "cuộn băng dính"}
+  words: {en: ["roll of sticky tape", "rolls of sticky tape"], vi: ["cuộn băng dính"]}
+  kit: models
+  limits:
+    elementary: {amount: 1 piece}
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "the waste bin, loose bits as well", vi: "thùng rác, cả những mẩu vụn"}
+  note: "One roll counts as one piece. Paper tape or clear tape from a shop for school things. Never on the skin, the hair or an animal, never on a plug or a cable, and it never closes a vessel. On a battery only in two cases: over the poles of an old one on its way to the collection, and to hold the two wires on one 1.5 V battery, by an adult, when a lab says so. Loose bits go into the bin."

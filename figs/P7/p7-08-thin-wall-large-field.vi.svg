@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.85pt" height="184.58pt" viewBox="0 0 344.85 184.58">
 <!-- figure p7-08-thin-wall-large-field from figs/P7/p7-08-thin-wall-large-field.py, function field; fig:wal-thin-wall-large-field -->
-<metadata id="m3-figure">{"name": "p7-08-thin-wall-large-field", "source": "figs/P7/p7-08-thin-wall-large-field.py", "function": "field", "labels": ["fig:wal-thin-wall-large-field"], "sha256": "38af44ee39d70d8812eca4548f80fb2522c5301ee75fe763a96dee306a35cd9d", "kind": "graph", "sidecar": "22c9bd69546f099f6d5a52f9bc42d4ef36d7a91456838a5b08bd39bba45387cf", "alt": "The potential against the place, from 5 nanometres inside the wall to 10 nanometres outside. It is flat at minus 90 millivolts, rises in a straight steep line to zero over the 5 nanometres of the wall, and is flat again. A dashed line from the same start, for air, rises by only 15 millivolts over the wall."}</metadata>
+<metadata id="m3-figure">{"name": "p7-08-thin-wall-large-field", "source": "figs/P7/p7-08-thin-wall-large-field.py", "function": "field", "labels": ["fig:wal-thin-wall-large-field"], "sha256": "38af44ee39d70d8812eca4548f80fb2522c5301ee75fe763a96dee306a35cd9d", "kind": "graph", "sidecar": "78ea8684d6b0ba970302ebb9e1bcf161eef1080348908df7842074d2f403b3fa", "alt": "The potential against the place, from 5 nanometres inside the wall to 10 nanometres outside. It is flat at minus 90 millivolts, rises in a straight steep line to zero over the 5 nanometres of the wall, and is flat again. A dashed line from the same start, for air, rises by only 15 millivolts over the wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

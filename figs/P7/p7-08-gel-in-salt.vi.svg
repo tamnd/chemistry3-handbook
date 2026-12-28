@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p7-08-gel-in-salt from figs/P7/p7-08-gel-in-salt.py, function gel; fig:wal-gel-in-salt -->
-<metadata id="m3-figure">{"name": "p7-08-gel-in-salt", "source": "figs/P7/p7-08-gel-in-salt.py", "function": "gel", "labels": ["fig:wal-gel-in-salt"], "sha256": "59a40c8ec245e969a97c2a428b51eda1d3cfa5929031ab008cfdb1876bf96b09", "kind": "drawing", "sidecar": "ca8ea1ba09b59fa5f3cb4ee7f993089fc15755e40aadcc74257b1b3d47190ff1", "alt": "Left a gel: four long threads carry eight squares with a minus. Between them are thirteen plus ions and five minus ions. Right, without a wall between, salt water with eight plus ions and eight minus ions. The sum of the charges is zero on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "p7-08-gel-in-salt", "source": "figs/P7/p7-08-gel-in-salt.py", "function": "gel", "labels": ["fig:wal-gel-in-salt"], "sha256": "59a40c8ec245e969a97c2a428b51eda1d3cfa5929031ab008cfdb1876bf96b09", "kind": "drawing", "sidecar": "0cb0373370b923ca940c88929945ba19ac3e270905f1408c0f9a5f07060600c5", "alt": "Left a gel: four long threads carry eight squares with a minus. Between them are thirteen plus ions and five minus ions. Right, without a wall between, salt water with eight plus ions and eight minus ions. The sum of the charges is zero on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

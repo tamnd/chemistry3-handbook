@@ -6,7 +6,7 @@ STEP = 1.16
 
 
 @figure("m1-02-x-rays-see-the-unit", size=(FULL, 2.1), aspect="auto", kind="crystal",
-        alt="Four long parallel chains cross a grid of eleven small boxes in a row. One box is outlined in orange. Each chain goes through all boxes and on beyond both sides of the picture.")
+        alt="Four long parallel chains cross a grid of small boxes, two rows with eleven in each. One box is outlined in orange. Each chain goes through all boxes of its row and on beyond both sides of the picture.")
 def small_box(c):
     page(c, FULL, 2.1)
     x0, y0, high = 0.35, 1.35, 1.5

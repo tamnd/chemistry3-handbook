@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
 <!-- figure t4-06-stairs-with-a-jump from figs/T4/t4-06-stairs-with-a-jump.py, function way; fig:cnt-stairs-with-a-jump -->
-<metadata id="m3-figure">{"name": "t4-06-stairs-with-a-jump", "source": "figs/T4/t4-06-stairs-with-a-jump.py", "function": "way", "labels": ["fig:cnt-stairs-with-a-jump"], "sha256": "14012e6e9250755c0faeae4bd8c275cae20af3a76a7894869764d2c7beafd2c6", "kind": "graph", "alt": "The top of the map from 95 to 100 percent and from 420 to 480 degrees Celsius. Bed 3 ends on the curve of equilibrium at 459 degrees and 96.8 percent. The gas is cooled to 430 degrees. In grey, bed 4 without washing goes up to the old curve at 434 degrees and 98.2 percent. In colour, bed 4 after the washing goes up to a new curve near the top and ends at 441 degrees and 99.94 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-stairs-with-a-jump", "source": "figs/T4/t4-06-stairs-with-a-jump.py", "function": "way", "labels": ["fig:cnt-stairs-with-a-jump"], "sha256": "d7f839984acf525fc139ca0263ad588f20af520b0995cea42131400888fa1c8f", "kind": "graph", "alt": "The top of the map from 95 to 100 percent and from 420 to 480 degrees Celsius. Bed 3 ends on the curve of equilibrium at 459 degrees and 96.8 percent. The gas is cooled to 430 degrees. In grey, bed 4 without washing goes up to the old curve at 434 degrees and 98.2 percent. In colour, bed 4 after the washing goes up to a new curve near the top and ends at 441 degrees and 99.94 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

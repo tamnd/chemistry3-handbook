@@ -35,7 +35,7 @@ readout:
 say:
   rest:
     en: "The stone, with a step on its surface. The ions at the edge of the step have the fewest neighbours."
-    vi: "Đá vôi, với một bậc trên bề mặt. Các ion ở mép bậc có ít ion láng giềng nhất."
+    vi: "Đá vôi, với một bậc trên bề mặt. Các ion ở mép bậc có ít ion bên cạnh nhất."
   come:
     en: "One molecule of carbon dioxide and one of water come near the edge."
     vi: "Một phân tử carbon dioxide và một phân tử nước đến gần mép bậc."
@@ -44,7 +44,7 @@ say:
     vi: "Carbon dioxide đã lấy nhóm OH của nước. Proton của nước giờ nằm trên một ion carbonate của đá. Có hai ion hydrogencarbonate: một đến từ khí, một vẫn còn ở chỗ của nó trên mép bậc."
   gone:
     en: "A calcium ion and two hydrogencarbonate ions swim in the water, and the edge has a gap. Go back with the slider: the gas leaves, and the stone grows. This is what happens in a cave and in a kettle."
-    vi: "Một ion calcium và hai ion hydrogencarbonate bơi trong nước, và mép bậc có một chỗ trống. Kéo thanh trượt ngược lại: khí thoát ra và đá lớn lên. Đó là điều xảy ra trong hang động và trong ấm đun nước."
+    vi: "Một ion calcium và hai ion hydrogencarbonate bơi trong nước, và mép bậc có một chỗ trống. Kéo thanh trượt ngược lại: khí đi ra và đá mọc thêm. Đó là điều xảy ra trong hang động và trong ấm đun nước."
 checks:
   - in: {s: 0, turn: 20, tilt: 16}
     out: {ca: 0, hco3: 0, sum: 0, say: rest}

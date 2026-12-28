@@ -17,7 +17,7 @@ The kit of the home labs. A dot means that the lab of this chapter uses the thin
 | Kitchen | 20 coins of one kind, baking soda, table salt, sugar, cooking oil, a tea candle, paper bags, books, clear cups, a bowl, a kitchen scale | it is there |
 | Pharmacy | pure washing soda, citric acid, Epsom salt, rubbing alcohol with 70 percent, gloves, safety glasses for everybody at the table | 15 US dollars |
 | Measuring | a pocket scale with steps of 0.01 g, new plastic syringes of 10 mL and smaller with no needle, a thermometer without mercury, a phone with a camera and a stopwatch | 25 US dollars |
-| Electric, for Chapters 2 and 9 | a multimeter, three wires with clips, one 9 V battery, two cells of 1.5 V that are not rechargeable, three strips of copper, one red LED, one resistor of 100 ohm | 20 US dollars |
+| Electric, for Chapters 2 and 9 | a multimeter, three wires with clips, one 9 V battery, two cells of 1.5 V that are not rechargeable, three strips of copper, one red LED, five resistors of 100 ohm with a tolerance of 1 percent | 20 US dollars |
 | Light, for Chapter 5 | a film with 500 slits in a millimetre, thin card, dark tape | 10 US dollars |
 | Models | modelling clay, toothpicks, balloons | a few dollars |
 

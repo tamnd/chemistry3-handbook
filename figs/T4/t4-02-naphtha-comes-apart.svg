@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t4-02-naphtha-comes-apart from figs/T4/t4-02-naphtha-comes-apart.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-naphtha-comes-apart", "source": "figs/T4/t4-02-naphtha-comes-apart.py", "function": "views", "labels": [], "sha256": "8b2f9812ebad4f50c22d2cd46b555b795d0dc0fb33a77519972f302d97bb555d", "kind": "drawing", "alt": "A trunk of 1000 kilograms of naphtha comes apart into ethene 310, propene 160, molecules with four carbon atoms 90, methane 170, hydrogen 20 and liquids with benzene 250. Behind each stands what becomes of it."}</metadata>
+<!-- figure t4-02-naphtha-comes-apart from figs/T4/t4-02-naphtha-comes-apart.py, function views; fig:fed-naphtha-comes-apart -->
+<metadata id="m3-figure">{"name": "t4-02-naphtha-comes-apart", "source": "figs/T4/t4-02-naphtha-comes-apart.py", "function": "views", "labels": ["fig:fed-naphtha-comes-apart"], "sha256": "7df500a9f293dba08d1e8d88a26dc76926aa17e263bf430c3502291c20be6bfb", "kind": "drawing", "alt": "A trunk of 1000 kilograms of naphtha comes apart into ethene 310, propene 160, molecules with four carbon atoms 90, methane 170, hydrogen 20 and liquids with benzene 250. Behind each stands what becomes of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

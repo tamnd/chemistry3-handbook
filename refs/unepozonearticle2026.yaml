@@ -1,0 +1,11 @@
+key: unepozonearticle2026
+type: "web"
+title: "Montreal Protocol, Article 3: Calculation of control levels"
+publisher: "Ozone Secretariat, UN Environment Programme"
+year: 2026
+url: "https://ozone.unep.org/treaties/montreal-protocol/articles/article-3-calculation-control-levels"
+accessed: 2026-12-28
+open: true
+note: "Consumption is production plus imports minus exports. Destroyed gas is explained on the page of Our World in Data."
+uses:
+  T3/12: "How the treaty counts use."

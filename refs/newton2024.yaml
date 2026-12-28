@@ -1,0 +1,16 @@
+key: newton2024
+type: article
+authors: [Oliver J. Newton, Matthew J. Takle, Jeffery Richardson, Klaus Hellgardt, King Kuok Mimi Hii]
+title: "Deconvoluting Substrates, Support, and Temperature Effects on Leaching and Deactivation of Pd Catalysts: An In Situ Study in Flow"
+journal: ACS Catalysis
+year: 2024
+volume: 14
+number: 13
+pages: "9678-9686"
+doi: 10.1021/acscatal.4c02028
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11232010/
+accessed: 2026-12-28
+open: true
+note: "Read in full (CC BY), without the extra file. A mixture for the Heck reaction in DMF ran through three catalysts with 4 mg of palladium each. Palladium in the liquid at 90 and 30 degrees: 455 and 194 ppm (PdEnCat 30), 735 and 547 ppm (FibreCat FC-1001), 96 and 6 ppm (on aluminium oxide). At 90 degrees the palladium in the liquid worked on as a catalyst in all three."
+uses:
+  T3/05: "A solid catalyst can lose metal to the liquid that runs through it."

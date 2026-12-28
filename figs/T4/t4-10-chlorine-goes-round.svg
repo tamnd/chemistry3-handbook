@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
 <!-- figure t4-10-chlorine-goes-round from figs/T4/t4-10-chlorine-goes-round.py, function views; fig:ole-chlorine-goes-round -->
-<metadata id="m3-figure">{"name": "t4-10-chlorine-goes-round", "source": "figs/T4/t4-10-chlorine-goes-round.py", "function": "views", "labels": ["fig:ole-chlorine-goes-round"], "sha256": "286aca05b4dab651816831b38b4b40815eb32ba7f20959f7c51107e39438e4db", "kind": "drawing", "alt": "A flow sheet. Ethene splits into two halves of 0.22 tonnes. The upper half meets 0.57 tonnes of chlorine, the lower half meets oxygen and the hydrogen chloride that comes back. Both give dichloroethane, which splits into 1 tonne of vinyl chloride and 0.58 tonnes of hydrogen chloride. Water leaves, 0.14 tonnes."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-chlorine-goes-round", "source": "figs/T4/t4-10-chlorine-goes-round.py", "function": "views", "labels": ["fig:ole-chlorine-goes-round"], "sha256": "cab5180cba86ed66b6cc96d663f77cb512f195843d4463e0c1d95642d4c6b8b7", "kind": "drawing", "alt": "A flow sheet. Ethene splits into two halves of 0.22 tonnes. The upper half meets 0.57 tonnes of chlorine, the lower half meets oxygen and the hydrogen chloride that comes back. Both give dichloroethane, which splits into 1 tonne of vinyl chloride and 0.58 tonnes of hydrogen chloride. Water leaves, 0.14 tonnes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

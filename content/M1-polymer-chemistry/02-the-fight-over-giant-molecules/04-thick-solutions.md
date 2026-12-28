@@ -52,7 +52,7 @@ The constants $K_\mathrm{m}$, $K$ and $a$ belong to one polymer in one solvent a
 Take the shortest and the longest of the eight samples. They have 79 units with 52.8 mL/g and 780 units with 521 mL/g. What is the power $a$?
 
 The number of units grows by $780/79 = 9.87$, the viscosity number by $521/52.8 = 9.87$. The two factors are equal, so
-$$ a = \frac{\log 9.87}{\log 9.87} = 1.00 . $$
+$$ a = \frac{\log \qty{9.87}{}}{\log \qty{9.87}{}} = \qty{1.00}{} . $$
 
 And the constant is $K_\mathrm{m} = \qty{521}{mL/g}/780 = \qty{0.67}{mL/g}$ for each unit.
 

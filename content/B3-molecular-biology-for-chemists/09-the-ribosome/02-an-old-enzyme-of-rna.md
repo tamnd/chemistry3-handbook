@@ -30,7 +30,7 @@ The **peptidyl transferase centre** is the place in the large half of the riboso
 
 An enzyme has an active site, and side chains of amino acids stand around it (@def:enz-active-site). So one would look for the protein of the ribosome that joins the amino acids. There are 31 in the large half, so there are many to test.
 
-In 1992 Harry Noller and two colleagues tried the opposite. They took the large half of a ribosome and pulled the proteins out with harsh means. More than 80 % of the activity was still there. When they cut the RNA instead, it was gone [@noller1992]. A little protein was left in their tubes, and so the doubt was left too. You know this doubt from the pond creature in @sec:rnp-tube-1982.
+In 1992 Harry Noller and two colleagues tried the opposite. They took the ribosomes of a bacterium from hot springs and attacked the proteins with an enzyme, soap and phenol. More than 80 % of the activity was still there. When they cut the RNA instead, it was gone. The ribosomes of *E. coli* did not stand the phenol. So the authors wrote with care: the findings support the idea that the RNA takes part [@noller1992]. Was all protein gone from the tube? You know this doubt from the pond creature in @sec:rnp-tube-1982.
 
 Then came the structure of 2000. With two small molecules in the places of the partners one could see where the bond forms. Only RNA touched them. The nearest side chain of a protein was about 18 Å away, as long as six water molecules in a row [@nissen2000]. No side chain can work over such a distance. So the ribosome is a ribozyme (@def:rnp-ribozyme).
 
@@ -40,12 +40,12 @@ We counted the atoms in the entry of @fig:rbs-turn for ourselves.
 Who stands near the new bond? RNA is purple and protein is green. Left the inner 30 Å, with each dot at a chance place in its ring. Right the share of the protein in shells of 5 Å. Counted by us in one entry [@pdb4y4p].
 :::
 
-Of 1260 atoms within 20 Å, 96 % belong to RNA. Farther out the proteins come in. They sit on the surface and reach into the RNA with long tails, as nails hold a wall of clay.
+The ribosome itself has 1260 atoms within 20 Å, and 96 % of them belong to its RNA. The message and the transfer RNAs are not counted. Farther out the proteins come in. They sit on the surface and reach into the RNA with long tails, as nails hold a wall of clay.
 
 Now an honest detail. In our entry the nearest atom of a protein is not at 18 Å but at 9 Å. It belongs to the tail of a protein with the name L27. The ribosome of 2000 came from another living thing, *Haloarcula marismortui*, and ours is from a bacterium. Is it perhaps this tail that does the work? In 2015 this was tested. Ribosomes with and without L27 were compared, and the bond formed equally fast [@maracci2015]. So the tail may help to hold, but it does not make the bond.
 
 ::: note {for=teachers}
-"No protein within 18 Å" is often taught as a fact about all ribosomes. It is a measured distance in one species, and it speaks of side chains. The strong statement has two legs: the structure, and the test of what happens without a protein.
+"No protein within 18 Å" is easily taken for a fact about all ribosomes. It is a measured distance in one species, and it speaks of side chains. The strong statement has two legs: the structure, and the test of what happens without a protein.
 :::
 
 ## How good is it? {#sec:rbs-ten-million}

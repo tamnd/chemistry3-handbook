@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure b3-09-held-in-place from figs/B3/b3-09-held-in-place.py, function held; fig:rbs-held -->
-<metadata id="m3-figure">{"name": "b3-09-held-in-place", "source": "figs/B3/b3-09-held-in-place.py", "function": "held", "labels": ["fig:rbs-held"], "sha256": "11777908cc6e2d6f7256a1009ff5fb0b1462c0e9629ecf660d985186ebc8d34a", "kind": "drawing", "alt": "Left many pairs of molecules in water with their ends in all directions, and one pair in a pocket where the ends meet. Right two bars for the hill. The part for heat is about the same in both, and the part for order is large in water and small on the ribosome."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-held-in-place", "source": "figs/B3/b3-09-held-in-place.py", "function": "held", "labels": ["fig:rbs-held"], "sha256": "e81b993714c571612af5c6efd363369e2373fb7efcfaad0f446fcba8ac2dfd37", "kind": "drawing", "alt": "Left many pairs of molecules in water with their ends in all directions, and one pair in a pocket where the ends meet. Right two bars for the hill. The part for heat is about the same in both, and the part for order is large in water and small on the ribosome."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

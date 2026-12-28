@@ -29,7 +29,7 @@ The entropy has two parts. The store gave the energy $U$ at the temperature $T$,
 
 ::: example ex:prt-entropy-300 (The entropy of two states)
 Again one mole, $1$ kJ/mol, 300 K. The energy is $U = \qty{401.1}{J/mol}$ and $q = 1.6697$.
-$$ \frac{\qty{401.1}{J/mol}}{\qty{300}{K}} = \qty{1.337}{J/(mol.K)}, \qquad \qty{8.3145}{J/(mol.K)}\times\ln1.6697 = \qty{4.262}{J/(mol.K)}. $$
+$$ \frac{\qty{401.1}{J/mol}}{\qty{300}{K}} = \qty{1.337}{J/(mol.K)}, \qquad \qty{8.3145}{J/(mol.K)}\times\ln\qty{1.6697}{} = \qty{4.262}{J/(mol.K)}. $$
 Together these are 5.60 J/(K mol). The same for other temperatures:
 
 | Temperature in K | 50 | 100 | 200 | 300 | 1000 |
@@ -66,7 +66,7 @@ $$ A = -NkT\ln q. $$ {#eq:prt-helmholtz}
 No sum is left, no share, no slope. Of all quantities of P3 this one stands nearest to the count. All others come from it. Its slope against $T$ gives $-S$ (@eq:gib-slopes).
 
 ::: example ex:prt-a-300 (A mole at 300 K)
-$$ A = -\qty{8.3145}{J/(mol.K)}\times\qty{300}{K}\times\ln1.6697 = \qty{-1279}{J/mol}. $$
+$$ A = -\qty{8.3145}{J/(mol.K)}\times\qty{300}{K}\times\ln\qty{1.6697}{} = \qty{-1279}{J/mol}. $$
 From the other side: $U - TS = 401.1 - 300\times5.599 = -1279$ J/mol.
 
 *Look back.* $A$ is negative at each temperature above zero. A second door can only help. It never makes $q$ smaller than one.
@@ -100,7 +100,7 @@ All ways of sample and store together. Each state of the sample gets a block, as
 
 ::: example ex:prt-count-together (A count with a small store)
 **Count it first.** The store has 100 places and 100 packets. Its number of ways is a number $W$ with 59 digits. The sample is one molecule with two states, one packet apart. If it takes the packet, the store keeps 0.5025 of its ways (@ex:bol-small-and-large-store). Together there are
-$$ 1 + 0.5025 = \qty{1.5025}{} $$
+$$ 1 + \qty{0.5025}{} = \qty{1.5025}{} $$
 times $W$ ways. The formula for a large store, with one half for each packet, gives $q = 1.5$.
 
 *Look back.* With one door more the world has half as many ways again. This is what the number on the strip is made of.

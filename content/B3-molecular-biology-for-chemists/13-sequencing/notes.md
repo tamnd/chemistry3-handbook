@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Frederick Sanger had already read a protein letter by letter, and it was insulin. For this he had the Nobel Prize in Chemistry of 1958 [@wikipediasanger2026]. In the 1970s he turned to DNA. The method with chains that stop came out in 1977 [@sanger1977], and in the same year the text of the phage ΦX174 with approximately 5375 letters [@sanger1977phix]. That text was read with an earlier and more laborious method of the same laboratory, which its authors called "plus and minus". For reading DNA he shared the chemistry prize of 1980 with Walter Gilbert and Paul Berg [@wikipediasanger2026].
+Frederick Sanger had already read a protein letter by letter, and it was insulin. For this he had the Nobel Prize in Chemistry of 1958 [@wikipediasanger2026]. In the 1970s he turned to DNA. The method with chains that stop came out in 1977 [@sanger1977], and in the same year the text of the phage ΦX174 with approximately 5375 letters [@sanger1977phix]. That text was read with an earlier method of the same laboratory, which its authors called "plus and minus". For reading DNA he shared the chemistry prize of 1980 with Walter Gilbert and Paul Berg [@wikipediasanger2026].
 
 Ten years after the ladder came the four colours [@prober1987]. In 1997 the text of *E. coli* with its 4.6 million pairs was complete [@blattner1997], and in 2001 there was a draft of the human one [@ihgsc2001]. The dots were shown on a human text in 2008 [@bentley2008].
 
@@ -38,7 +38,7 @@ No person has done @lab:sqc-heap-of-snips or @lab:sqc-a-pore-that-stammers yet. 
 
 ## Where it goes
 
-The lamps, the cameras and the current amplifiers belong to Volume A13. Whole sets of messages, read as DNA and counted, are a matter of Volume B12. How one finds a word in a database of many texts stands in Volume T13. Chapter 14 begins with a pattern of repeats that somebody saw in a text and could not explain.
+The lamps, the cameras and the current amplifiers belong to Volume A13. Whole sets of messages, read as DNA and counted, are a matter of the same volume. How one finds a word in a database of many texts is told in books on bioinformatics. Chapter 14 begins with a pattern of repeats that somebody saw in a text and could not explain.
 
 ## Other books
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure t4-12-one-tonne-of-methanol from figs/T4/t4-12-one-tonne-of-methanol.py, function way; fig:mtl-one-tonne-of-methanol -->
-<metadata id="m3-figure">{"name": "t4-12-one-tonne-of-methanol", "source": "figs/T4/t4-12-one-tonne-of-methanol.py", "function": "way", "labels": ["fig:mtl-one-tonne-of-methanol"], "sha256": "b19ff3d7a59002409fb03b26a95746b4ebd612a06ac79bea8fb65d1038b6609e", "kind": "drawing", "alt": "Two boxes, each for one tonne of methanol. From natural gas: 0.50 tonnes of methane with 25 gigajoules and 0.50 tonnes of oxygen go in. From carbon dioxide: 1.37 tonnes of carbon dioxide, 0.189 tonnes of hydrogen and for it 9.4 megawatt hours or 34 gigajoules of electricity go in, and 0.56 tonnes of water come out."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-one-tonne-of-methanol", "source": "figs/T4/t4-12-one-tonne-of-methanol.py", "function": "way", "labels": ["fig:mtl-one-tonne-of-methanol"], "sha256": "3cd922874825c79ff9827ac5bd2bfaef07fd1a7c167119ef6e8c9130b901d40a", "kind": "drawing", "alt": "Two boxes, each for one tonne of methanol. From natural gas: 0.50 tonnes of methane with 25 gigajoules and 0.50 tonnes of oxygen go in. From carbon dioxide: 1.37 tonnes of carbon dioxide, 0.189 tonnes of hydrogen and for it 9.4 megawatt hours or 34 gigajoules of electricity go in, and 0.56 tonnes of water come out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

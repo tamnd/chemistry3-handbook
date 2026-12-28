@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t4-12-cage-that-makes-alkenes from figs/T4/t4-12-cage-that-makes-alkenes.py, function way; fig:mtl-cage-that-makes-alkenes -->
-<metadata id="m3-figure">{"name": "t4-12-cage-that-makes-alkenes", "source": "figs/T4/t4-12-cage-that-makes-alkenes.py", "function": "way", "labels": ["fig:mtl-cage-that-makes-alkenes"], "sha256": "df3e1d4f8e7c2e3d523e374868743bd06ff70d205cb15c1aa8330c4a837b7444", "kind": "drawing", "alt": "A round cage in a grey solid with a narrow window on the left and one on the right. Three molecules of methanol come from the left. Ethene and propene leave to the right. Inside the cage is a ring of six carbon atoms with two side arms. It is wider than the window."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-cage-that-makes-alkenes", "source": "figs/T4/t4-12-cage-that-makes-alkenes.py", "function": "way", "labels": ["fig:mtl-cage-that-makes-alkenes"], "sha256": "36a7b45323fc48a9f1139bec8f31816ef701c399e7b343cbd48ca3b1a7a637f4", "kind": "drawing", "alt": "A round cage in a grey solid with a narrow window on the left and one on the right. Three molecules of methanol come from the left. Ethene and propene leave to the right. Inside the cage is a ring of six carbon atoms with two side arms. It is wider than the window."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
