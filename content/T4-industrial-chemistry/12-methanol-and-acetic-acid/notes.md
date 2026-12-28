@@ -6,7 +6,7 @@ title: Notes
 
 All curves of equilibrium were computed from enthalpies, entropies and heat capacities of the gases at 25 °C. We take the gases as ideal. At 100 bar and more this is rough, and the numbers for 300 bar say only where the trend goes. The curve for carbon dioxide leaves out the second reaction, in which some of it goes back to carbon monoxide. With it the share of methanol at 250 °C and 50 bar is 16 percent and not 21, and 8 percent of the carbon are monoxide. @exr:mtl-tenth-of-dioxide works with both reactions.
 
-The boxes for 1923 and 1966 in @fig:mtl-two-windows use the pressures and temperatures of one encyclopedia. Another article gives 250 to 300 atm and 360 to 380 °C for the first plant. The heat of combustion is counted with water as a gas. The 10 K for one percent hold for one part of carbon monoxide and two of hydrogen. Real gases have more hydrogen in them, which takes a part of the heat.
+The boxes for 1923 and 1966 in @fig:mtl-two-windows use the pressures and temperatures of one encyclopedia. Another article gives 250 to 300 atm and 360 to 380 °C for the first plant. The heat of combustion is counted with water as a gas, and the value for formaldehyde comes from an encyclopedia [@wikipediaformaldehyde2026]. The 10 K for one percent hold for one part of carbon monoxide and two of hydrogen. Real gases have more hydrogen in them, which takes a part of the heat.
 
 The branches in @fig:mtl-tree-of-methanol come from the report of a firm that sells methanol [@methanex2024]. It gives them in words such as "over 30 percent". We drew 25, 10, 15, 30 and 20, which add up to 100.
 

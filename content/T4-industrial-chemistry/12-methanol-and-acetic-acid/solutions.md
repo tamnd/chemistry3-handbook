@@ -236,17 +236,17 @@ Count carbon atoms for *(a)*. For *(b)* look for the oxygen atoms: which molecul
 :::
 
 ::: answer exr:mtl-tenth-of-dioxide
-*(a)* 0, 9.7, 59.7 and 75.0. *(c)* Nearly nothing. *(d)* 0.006 and 1.5. *(e)* One.
+*(a)* 0, 9.7, 59.9 and 75.4. *(c)* Nearly nothing. *(d)* 0.006 and 1.5. *(e)* One.
 :::
 
 ::: solution exr:mtl-tenth-of-dioxide
-*(a)* $100 - 51.9 - 48.1 = 0$. Then $100 - 49.8 - 40.5 = 9.7$, then 59.7 and 75.0.
+*(a)* $100 - 51.9 - 48.1 = 0$. Then $100 - 49.8 - 40.5 = 9.7$, then 59.9 and 75.4.
 
-*(b)* $10 - 9.7 = 0.3$, $70 - 59.7 = 10.3$ and $100 - 75.0 = 25.0$. These are the numbers for the water, up to the last digit. Methanol and monoxide have one oxygen atom for each carbon atom, and the dioxide has two. Whenever a dioxide becomes one of the others, one oxygen atom is left over, and only water can take it.
+*(b)* $10 - 9.7 = 0.3$, $70 - 59.9 = 10.1$ and $100 - 75.4 = 24.6$. These are the numbers for the water. Methanol and monoxide have one oxygen atom for each carbon atom, and the dioxide has two. Whenever a dioxide becomes one of the others, one oxygen atom is left over, and only water can take it.
 
 *(c)* 9.7 of the 10 went through and came out as they were. The share of methanol fell by 2 points. In the account the dioxide is mostly a passenger. But the account knows only the beginning and the end. Perhaps methanol was made from dioxide all the time, and monoxide with water made new dioxide.
 
-*(d)* $0.3/49.8 = 0.006$ and $24.9/16.5 = 1.5$. With dioxide alone the copper stands in gas with 250 times as much water for each methanol. This is what makes it old.
+*(d)* $0.3/49.8 = 0.006$ and $24.6/16.3 = 1.5$. With dioxide alone the copper stands in gas with 250 times as much water for each methanol. This is what makes it old.
 
 *(e)* One. The monoxide goes round until it is methanol, too. Then the sum is @eq:mtl-from-dioxide, with one water for each methanol.
 

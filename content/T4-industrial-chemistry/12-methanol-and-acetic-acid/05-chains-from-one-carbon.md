@@ -42,7 +42,7 @@ Petrol has chains of about 5 to 11 carbon atoms, and wax those of more than 20. 
 :::
 
 ::: figure fig:mtl-one-number-decides {fig=t4-12-one-number-decides width=1 interactive=mtl-one-number-decides}
-Four groups against the chance to grow. One number moves all of them at once. On screen you slide it and see the chains one by one. Computed from the formula.
+Five groups against the chance to grow. One number moves all of them at once. On screen you slide it and see the chains one by one. Computed from the formula.
 :::
 
 ::: figure fig:mtl-forty-eight-percent {fig=t4-12-forty-eight-percent width=1}

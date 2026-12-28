@@ -119,8 +119,8 @@ In a real gas a part of the carbon is dioxide. Two reactions run then, @eq:mtl-f
 | --: | --: | --: | --: |
 | 0 | 51.9 | 48.1 | 0 |
 | 10 | 49.8 | 40.5 | 0.3 |
-| 70 | 26.4 | 13.9 | 10.3 |
-| 100 | 16.5 | 8.5 | 24.9 |
+| 70 | 26.3 | 13.8 | 10.1 |
+| 100 | 16.3 | 8.3 | 24.6 |
 
 - *(a)* How many of the 100 carbon atoms are dioxide at the end? Do it for each row.
 - *(b)* Show that the water counts the dioxide that has reacted. Why must it be so?
