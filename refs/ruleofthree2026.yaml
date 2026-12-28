@@ -1,0 +1,9 @@
+key: ruleofthree2026
+type: web
+title: "Rule of three (statistics), Wikipedia"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Rule_of_three_(statistics)
+accessed: 2026-12-28
+open: true
+note: "The page states the rule: if an event did not occur in a sample of n, then 0 to 3/n is a 95 percent confidence interval for its rate, a good approximation when n is above 30, derived from the Poisson or binomial. Used for the derivation on the page and the worked example."

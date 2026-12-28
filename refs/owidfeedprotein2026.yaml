@@ -1,0 +1,11 @@
+key: owidfeedprotein2026
+type: web
+title: "Protein efficiency of meat and dairy production"
+publisher: "Our World in Data"
+year: 2026
+url: "https://ourworldindata.org/grapher/protein-efficiency-of-meat-and-dairy-production"
+accessed: 2026-12-28
+open: true
+note: "Numbers of Alexander and others, 2016: of the protein in the feed, beef keeps 3.8 percent, pork 8.5, poultry 19.6, milk 24 and eggs 25. The paper was not opened."
+uses:
+  T4/05: "How much of the protein of the feed gets into meat, milk and eggs."

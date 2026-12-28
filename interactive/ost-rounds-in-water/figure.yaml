@@ -1,0 +1,40 @@
+# T4, chapter 5. A hundred nitrogen atoms as brown gas; each round in water turns two thirds into acid and gives one third back as NO.
+# left = 100 / 3^n, brought = what the last round added. The still picture is figs/T4/t4-05-rounds-in-water.
+inputs:
+  - key: n
+    label: {en: "Rounds in the tower", vi: "Số vòng trong tháp"}
+    min: 0
+    max: 8
+    step: 1
+    start: 1
+readout:
+  - key: acid
+    label: {en: "Acid, of 100 atoms", vi: "Thành acid, trên 100 nguyên tử"}
+    digits: 2
+  - key: left
+    label: {en: "Still gas", vi: "Vẫn là khí"}
+    digits: 2
+  - key: brought
+    label: {en: "Brought by the last round", vi: "Vòng cuối mang lại"}
+    digits: 2
+say:
+  none:
+    en: "No water yet. All hundred atoms are brown gas."
+    vi: "Chưa có nước. Cả một trăm nguyên tử còn là khí nâu."
+  much:
+    en: "Each round brings a good piece. One more is worth its floor."
+    vi: "Mỗi vòng mang lại một phần đáng kể. Thêm một vòng nữa vẫn đáng công."
+  little:
+    en: "The last round brought less than three atoms, and it cost as much as the first."
+    vi: "Vòng cuối mang lại chưa đến ba nguyên tử, mà vẫn tốn như vòng đầu."
+checks:
+  - in: {n: 0}
+    out: {acid: 0.0, left: 100.0, brought: 0, say: none}
+  - in: {n: 1}
+    out: {acid: 66.66666666666666, left: 33.333333333333336, brought: 66.66666666666667, say: much}
+  - in: {n: 3}
+    out: {acid: 96.29629629629629, left: 3.7037037037037037, brought: 7.407407407407407, say: much}
+  - in: {n: 4}
+    out: {acid: 98.76543209876543, left: 1.2345679012345678, brought: 2.4691358024691357, say: little}
+  - in: {n: 8}
+    out: {acid: 99.98475842097241, left: 0.015241579027587259, brought: 0.030483158055174518, say: little}

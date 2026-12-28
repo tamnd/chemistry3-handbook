@@ -36,18 +36,19 @@ say:
   line:
     en: "Two equal slopes give no bend. From this plot nobody could see that there are two."
     vi: "Hai độ dốc bằng nhau không tạo ra chỗ cong. Từ đồ thị này không ai thấy được là có hai."
+# Computed a second time by an own program with thirty digits.
 checks:
   - in: {one: -2, two: 1, row: 0}
-    out: {left: -1.953195, right: 0.953195, say: up}
+    out: {left: -1.953195013275, right: 0.9531950132745, say: up}
   - in: {one: 2, two: -1, row: 1}
-    out: {left: 1.953195, right: -0.953195, say: down}
+    out: {left: 1.953195013275, right: -0.9531950132745, say: down}
   - in: {one: 1, two: 1, row: 0}
-    out: {left: 1.000000, right: 1.000000, say: line}
+    out: {left: 1.0, right: 1.0, say: line}
   - in: {one: -3, two: -3, row: 1}
-    out: {left: -3.000000, right: -3.000000, say: line}
+    out: {left: -3.0, right: -3.0, say: line}
   - in: {one: -4, two: 4, row: 0}
-    out: {left: -3.999873, right: 3.999873, say: up}
+    out: {left: -3.999873210554, right: 3.999873210554, say: up}
   - in: {one: 4, two: -4, row: 1}
-    out: {left: 3.999873, right: -3.999873, say: down}
+    out: {left: 3.999873210554, right: -3.999873210554, say: down}
   - in: {one: 3, two: 0.5, row: 1}
-    out: {left: 2.923366, right: 0.576634, say: down}
+    out: {left: 2.923366424921, right: 0.5766335750793, say: down}

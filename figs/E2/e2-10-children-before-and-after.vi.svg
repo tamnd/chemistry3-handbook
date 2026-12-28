@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-10-children-before-and-after from figs/E2/e2-10-graphs.py, function children; fig:hgm-children -->
-<metadata id="m3-figure">{"name": "e2-10-children-before-and-after", "source": "figs/E2/e2-10-graphs.py", "function": "children", "labels": ["fig:hgm-children"], "sha256": "375ef769c0c239c5b67c5b905f6c6b21cd7d6e4be0db149b3500b49337d5c398", "kind": "graph", "sidecar": "2ed1277b580899b9a505db429e0113406a06aa1f3404567543d173dc19ccb2d2", "alt": "Bars in percent for three groups of children, before and after the switch. All of Flint 2.4 and 4.9, the wards with much lead in the water 4.0 and 10.6, outside of Flint 0.7 and 1.2."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-children-before-and-after", "source": "figs/E2/e2-10-graphs.py", "function": "children", "labels": ["fig:hgm-children"], "sha256": "375ef769c0c239c5b67c5b905f6c6b21cd7d6e4be0db149b3500b49337d5c398", "kind": "graph", "sidecar": "510be466629debded17ba26e880a334bad96c0d6c7b8467cfd32a315c046ca9a", "alt": "Bars in percent for three groups of children, before and after the switch. All of Flint 2.4 and 4.9, the wards with much lead in the water 4.0 and 10.6, outside of Flint 0.7 and 1.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

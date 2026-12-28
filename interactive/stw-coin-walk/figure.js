@@ -23,7 +23,7 @@ chbFigure("stw-coin-walk", (function () {
       var ends = walks(v.crowd, v.throws).map(function (w) { return w[w.length - 1]; }), sq = 0, sum = 0, out;
       ends.forEach(function (x) { sq += x * x; sum += x; });
       out = { typical: Math.sqrt(sq / 10), root: Math.sqrt(v.throws), middle: sum / 10 };
-      out.say = v.throws === 0 ? "start" : Math.abs(out.typical / out.root - 1) <= 0.25 ? "near" : "off";
+      out.say = v.throws === 0 ? "start" : Math.abs(out.typical / out.root - 1) <= 0.25 ? "near" : "apart";
       return out;
     },
     draw: function (v, m, t) {

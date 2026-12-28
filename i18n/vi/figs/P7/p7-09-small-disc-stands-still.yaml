@@ -1,0 +1,8 @@
+"time, s": "thời gian, s"
+"current density, mA/cm$^2$": "mật độ dòng điện, mA/cm$^2$"
+"tiny disc,": "đĩa tí hon,"
+"5 µm": "5 µm"
+"large disc,": "đĩa lớn,"
+"0.5 mm": "0,5 mm"
+"only the root": "chỉ căn bậc hai"
+"The current density against the time from 0.001 to 1000 seconds, both axes with powers of ten. The large disc follows a dashed falling line for about a second and is at 0.02 milliamperes for each square centimetre at the end. The tiny disc leaves the line near a hundredth of a second and stays at 1.7.": "Mật độ dòng điện theo thời gian từ 0,001 đến 1000 giây, hai trục chia theo luỹ thừa của mười. Đĩa lớn đi theo một đường nét đứt dốc xuống trong khoảng một giây và cuối cùng ở 0,02 miliampe trên mỗi xentimét vuông. Đĩa tí hon rời đường ấy ở gần một phần trăm giây và đứng lại ở 1,7."

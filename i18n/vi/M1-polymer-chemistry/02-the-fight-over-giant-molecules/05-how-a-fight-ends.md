@@ -38,7 +38,7 @@ Hãy nhìn một tấm giấy dán tường. Cứ hai mươi xentimét lại có
 Một mạch chạy qua nhiều cái hộp nhỏ. Cái hộp được viền lại. Nó chứa một đoạn của mạch và không nói gì về độ dài của mạch. Hình vẽ.
 :::
 
-Vậy lí lẽ ấy không phải là lí lẽ. Ở Düsseldorf năm 1926, Herman Mark, người hiểu những bức ảnh này hơn phần lớn mọi người, nói chúng cho thấy được gì: rằng có thể có những phân tử khổng lồ, chứ không phải chắc chắn là có. Hết ngày hôm ấy vẫn không có sự đồng ý [@shistaudinger2026]. Về sau, ông và Kurt Meyer vẽ những mạch dài vào trong hộp. Trong bức tranh của họ, các bó mạch tạo thành hạt [@staudinger1953, page 404]. Đó là một nửa của cụm và phần lớn của mạch.
+Vậy lí lẽ ấy không phải là lí lẽ. Ở Düsseldorf năm 1926, Herman Mark, người hiểu những bức ảnh này hơn phần lớn mọi người, nói chúng cho thấy được gì: rằng có thể có những phân tử khổng lồ, chứ không phải chắc chắn là có. Hết ngày hôm ấy, cuộc cãi nhau vẫn chưa ngã ngũ [@shistaudinger2026]. Về sau, ông và Kurt Meyer vẽ những mạch dài vào trong hộp. Trong bức tranh của họ, các bó mạch tạo thành hạt [@staudinger1953, page 404]. Đó là một nửa của cụm và phần lớn của mạch.
 
 ## Dựng một cái {#sec:gnt-build-one}
 

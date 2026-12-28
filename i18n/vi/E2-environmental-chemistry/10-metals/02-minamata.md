@@ -81,7 +81,7 @@ Minamata có một ống thải. Những cái hồ trong rừng thì có cả th
 Streets và cộng sự đã cộng lại những gì con người thả ra từ lúc bắt đầu khai mỏ cho đến năm 2010: 1540 nghìn tấn. Ba phần tư số ấy đến sau năm 1850 [@streets2017]. Những phần lớn nhất hoàn toàn không đến từ ống khói (@fig:hgm-uses). Đứng đầu là chính việc làm ra thuỷ ngân, và thứ hai là bạc. Để lấy bạc, người ta đã dùng thuỷ ngân suốt nhiều thế kỉ.
 
 ::: figure fig:hgm-uses {fig=e2-10-mercury-through-the-years width=1}
-Con người đang làm gì với thuỷ ngân khi thả nó ra, từ lúc bắt đầu đến năm 2010, tính bằng nghìn tấn. Bảy cách dùng, với 1353 trong 1540 nghìn tấn. Bên dưới: trước tiên nó đi đâu. Số liệu: [@streets2017], các giá trị in trong bài báo. Đó là ước tính từ sổ sách về mỏ và nhà máy, không phải phép đo.
+Con người đã làm gì với thuỷ ngân khi thả nó ra, từ lúc bắt đầu đến năm 2010, tính bằng nghìn tấn. Bảy cách dùng, với 1353 trong 1540 nghìn tấn. Bên dưới: trước tiên nó đi đâu. Số liệu: [@streets2017], các giá trị in trong bài báo. Đó là ước tính từ sổ sách về mỏ và nhà máy, không phải phép đo.
 :::
 
 ::: example ex:hgm-mercury-air (Bao nhiêu thuỷ ngân trong không khí là của chúng ta?)

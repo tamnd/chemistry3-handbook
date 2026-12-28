@@ -1,0 +1,11 @@
+key: efsaaspartame2026
+type: web
+title: "Aspartame"
+publisher: "European Food Safety Authority"
+year: 2026
+url: "https://www.efsa.europa.eu/en/topics/topic/aspartame"
+accessed: 2026-12-28
+open: true
+note: "The page on the topic. The opinion of 2013 itself was closed to us (error 403)."
+uses:
+  E3/13: "The limit of 40 mg, whom it does not cover, and the new limit of 2025 for acesulfame K."

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-polymer-chemistry/02-the-fight-over-giant-molecules/solutions.md
-source_hash: d9090b92
+source_hash: 9a1248ef
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -179,7 +179,7 @@ $10^{1278}$. Con số in ra nhỏ hơn khoảng $10^8$ lần.
 :::
 
 ::: hint exr:gnt-against-yourself
-Cụm và mạch đồng ý với nhau về sự đặc sánh, về tinh thể và về tia X. Chúng không đồng ý ở chỗ nào?
+Cụm và mạch nói giống nhau về sự đặc sánh, về tinh thể và về tia X. Chúng nói khác nhau ở chỗ nào?
 :::
 
 ::: answer exr:gnt-against-yourself
