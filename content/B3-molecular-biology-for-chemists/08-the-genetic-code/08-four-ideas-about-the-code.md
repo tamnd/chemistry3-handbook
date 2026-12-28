@@ -21,7 +21,7 @@ George Gamow thought of holes for amino acids, and the thought was a good start.
 :::
 
 ::: figure fig:cdn-error {fig=b3-08-error-key-and-lock width=1}
-Above the idea that is wrong: an amino acid sits on its word. Below what is there: a transfer RNA with one end for the word and the other for the amino acid.
+Left the idea that is wrong: an amino acid sits on its word. Right what is there: a transfer RNA with one end for the word and the other for the amino acid.
 :::
 
 ::: misconception mis:cdn-longer-only (A letter put in makes the protein longer)

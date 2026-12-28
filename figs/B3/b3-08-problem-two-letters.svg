@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure b3-08-problem-two-letters from figs/B3/b3-08-problem-two-letters.py, function two_letters; no label -->
-<metadata id="m3-figure">{"name": "b3-08-problem-two-letters", "source": "figs/B3/b3-08-problem-two-letters.py", "function": "two_letters", "labels": [], "sha256": "5e76b4d562b51278078c0ef9399ed4eb90dbc2e1dec221bd62d2d54c4bfc085d", "kind": "graph", "alt": "Bars for the amino acids from a mixture of three parts A and one part C: lysine 42.2 percent, threonine 18.8, asparagine 14.1, glutamine 14.1, proline 6.2 and histidine 4.7 percent."}</metadata>
+<!-- figure b3-08-problem-two-letters from figs/B3/b3-08-problem-two-letters.py, function two_letters; fig:cdn-problem-two-letters -->
+<metadata id="m3-figure">{"name": "b3-08-problem-two-letters", "source": "figs/B3/b3-08-problem-two-letters.py", "function": "two_letters", "labels": ["fig:cdn-problem-two-letters"], "sha256": "5e76b4d562b51278078c0ef9399ed4eb90dbc2e1dec221bd62d2d54c4bfc085d", "kind": "graph", "alt": "Bars for the amino acids from a mixture of three parts A and one part C: lysine 42.2 percent, threonine 18.8, asparagine 14.1, glutamine 14.1, proline 6.2 and histidine 4.7 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

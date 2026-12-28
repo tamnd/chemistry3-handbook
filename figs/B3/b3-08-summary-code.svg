@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
-<!-- figure b3-08-summary-code from figs/B3/b3-08-summary-code.py, function summary_code; no label -->
-<metadata id="m3-figure">{"name": "b3-08-summary-code", "source": "figs/B3/b3-08-summary-code.py", "function": "summary_code", "labels": [], "sha256": "81082cbe96b99b8fba0718aca60c3906940831bfb6b0f5de434120c03be076c0", "kind": "drawing", "alt": "Four frames. Three: the numbers 4, 16 and 64, and 64 is enough. No commas: a line of letters with frames, and one letter in red that shifts them. Two names: a transfer RNA with its word and its amino acid. Good neighbours: the four words of leucine that begin with CU."}</metadata>
+<!-- figure b3-08-summary-code from figs/B3/b3-08-summary-code.py, function summary_code; fig:cdn-summary -->
+<metadata id="m3-figure">{"name": "b3-08-summary-code", "source": "figs/B3/b3-08-summary-code.py", "function": "summary_code", "labels": ["fig:cdn-summary"], "sha256": "81082cbe96b99b8fba0718aca60c3906940831bfb6b0f5de434120c03be076c0", "kind": "drawing", "alt": "Four frames. Three: the numbers 4, 16 and 64, and 64 is enough. No commas: a line of letters with frames, and one letter in red that shifts them. Two names: a transfer RNA with its word and its amino acid. Good neighbours: the four words of leucine that begin with CU."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
