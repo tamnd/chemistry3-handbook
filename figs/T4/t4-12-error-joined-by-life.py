@@ -2,13 +2,30 @@
 
 import math
 
-from _t4_12 import CO_INK, FULL, METAL, NEWBOND, RIGHT, WRONG, cross, elements, figure, hook, mol, page, panel, says, tint, words
+from _t4_12 import (
+    CO_INK,
+    FULL,
+    METAL,
+    NEWBOND,
+    RIGHT,
+    WRONG,
+    cross,
+    elements,
+    figure,
+    hook,
+    mol,
+    page,
+    panel,
+    says,
+    tint,
+    words,
+)
 
 H = 2.4
 
 
 @figure("t4-12-error-joined-by-life", size=(FULL, H), kind="drawing",
-        alt="Left, with a cross: a round microbe makes one acid and a tower another one, and a sign between the two says that they are not equal. Right, with a hook: a methyl group and a carbon monoxide sit side by side on a metal, an orange bond joins them, and one molecule of acetic acid comes out.")
+        alt="Left, with a cross: a round microbe makes one acid and a tower another one, and a sign between the two says that they are not equal. Right, with a hook: a methyl group and a carbon monoxide sit side by side on a metal, an orange bond joins them, the methyl group lets go of the metal, and one molecule of acetic acid comes out.")
 def way(c):
     page(c, FULL, H)
     panel(c, 0.1, 0.55, 6.55, 5.95, "only life can join carbon", WRONG)
@@ -28,8 +45,8 @@ def way(c):
     c.path([(7.3, 1.6), (10.2, 1.6), (10.2, 2.3), (7.3, 2.3)], closed=True, color=METAL, width=1.2, fill=tint(METAL, 0.4))
     words(c, 8.75, 1.95, "metal")
     p, q = (8.15, 2.95), (9.2, 2.95)
-    for a in (p, q):
-        c.segment((a[0], 2.3), (a[0], a[1]), width=1.8)
+    c.segment((p[0], 2.3), p, width=1.2, dash="dotted")
+    c.segment((q[0], 2.3), q, width=1.8)
     c.segment(p, q, color=NEWBOND, width=4.0)
     c.segment(q, (9.65, 3.55), width=3.0, color=CO_INK)
     for d in ((-0.4, -0.1), (-0.25, 0.38), (0.2, 0.42)):
