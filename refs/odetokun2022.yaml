@@ -1,0 +1,15 @@
+key: odetokun2022
+type: article
+authors: [Ismail A. Odetokun, Zainab Mercy Afolaranmi, Aliyu A. Nuhu, Baasim O. Borokinni, Ibraheem Ghali-Mohammed, Hama Cisse, Nma Bida Alhaji]
+title: "Knowledge and self-reported food safety practices among meat consumers in Ilorin, Nigeria"
+journal: Dialogues in Health
+volume: 1
+pages: "100039"
+year: 2022
+doi: 10.1016/j.dialog.2022.100039
+url: https://europepmc.org/article/PMC/PMC10953869
+accessed: 2026-12-28
+open: true
+note: "A survey of 869 people who buy meat, with a sentence on freezing and microbes."
+uses:
+  E3/11: "How many buyers of meat took freezing for a way to kill microbes."

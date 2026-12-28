@@ -1,0 +1,16 @@
+key: donkor2025
+type: article
+authors: [Eric S. Donkor, Famous K. Sosah, Alex Odoom, Bernard T. Odai, Angela Parry-Hanson Kunadu]
+title: "How Long Do Microorganisms Survive and Persist in Food? A Systematic Review"
+journal: Microorganisms
+volume: 13
+number: 4
+pages: "901"
+year: 2025
+doi: 10.3390/microorganisms13040901
+url: https://europepmc.org/article/PMC/PMC12029915
+accessed: 2026-12-28
+open: true
+note: "CC BY. Collects studies on microbes that stay alive in foods, also in frozen ones. Read in parts."
+uses:
+  E3/11: "How long Listeria was found alive on frozen vegetables."
