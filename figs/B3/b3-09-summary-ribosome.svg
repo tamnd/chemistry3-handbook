@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-09-summary-ribosome from figs/B3/b3-09-summary-ribosome.py, function summary; fig:rbs-summary -->
-<metadata id="m3-figure">{"name": "b3-09-summary-ribosome", "source": "figs/B3/b3-09-summary-ribosome.py", "function": "summary", "labels": ["fig:rbs-summary"], "sha256": "640f39e7086263974ad21f44f3ce1f95ad13551e741a2b1cf0a62049e5331921", "kind": "drawing", "alt": "Four frames. Three places: a small ribosome with E, P and A. A heart of RNA: a purple disc with green spots only at its rim. Two chances: two doors with a GTP between them. Four bonds: four discs with a P for one amino acid."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-summary-ribosome", "source": "figs/B3/b3-09-summary-ribosome.py", "function": "summary", "labels": ["fig:rbs-summary"], "sha256": "931198fd3ff11d0a1c5b8d5b4ffd6636349cf1257df027fcec99631dbcadec71", "kind": "drawing", "alt": "Four frames. Three places: a small ribosome with E, P and A. A heart of RNA: a purple disc with green spots only at its rim. Two chances: two doors with a GTP between them. Four bonds: four discs with a P for one amino acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-09-right-wrong-nearly from figs/B3/b3-09-right-wrong-nearly.py, function nearly; fig:rbs-nearly -->
-<metadata id="m3-figure">{"name": "b3-09-right-wrong-nearly", "source": "figs/B3/b3-09-right-wrong-nearly.py", "function": "nearly", "labels": ["fig:rbs-nearly"], "sha256": "428f5c3ba8ae71ddcd6adb1dda079cccf342edfeee91a7b3ca4c762a99e91939", "kind": "structure", "alt": "The word U U C with three transfer RNAs. The right one makes three pairs. The nearly right one makes two pairs and has a G against the first U, and this pair has two hydrogen bonds and is a little shifted. The wrong one makes only one pair."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-right-wrong-nearly", "source": "figs/B3/b3-09-right-wrong-nearly.py", "function": "nearly", "labels": ["fig:rbs-nearly"], "sha256": "0751edd46f78f477362b15b6f74ab6a778ee428c38f1615631f7d8d8b17f98e1", "kind": "structure", "alt": "The word U U C with three transfer RNAs. The right one makes three pairs. The nearly right one makes two pairs and has a G against the first U, and this pair has two hydrogen bonds and is a little shifted. The wrong one makes only one pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -390,28 +390,25 @@
 <use xlink:href="#glyph-0-13" x="340.928" y="88.048"/>
 </g>
 <g fill="#0353c9">
+<use xlink:href="#glyph-0-22" x="62.741" y="166.747"/>
+</g>
+<g fill="#0353c9">
 <use xlink:href="#glyph-0-22" x="16.675" y="173.869"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-22" x="58.332" y="140.662"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-22" x="23.656" y="148.999"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-22" x="62.741" y="166.747"/>
-</g>
-<g fill="#0353c9">
 <use xlink:href="#glyph-0-22" x="42.337" y="185.654"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-22" x="58.332" y="140.662"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-23" x="69.922" y="138.938"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-23" x="50.818" y="131.477"/>
-</g>
-<g fill="#c30503">
-<use xlink:href="#glyph-0-24" x="99.157" y="188.395"/>
 </g>
 <g fill="#c30503">
 <use xlink:href="#glyph-0-24" x="93.476" y="136.875"/>
@@ -422,8 +419,17 @@
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-22" x="96.853" y="162.508"/>
 </g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-24" x="99.157" y="188.395"/>
+</g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-23" x="85.438" y="163.695"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-22" x="202.183" y="177.684"/>
+</g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-24" x="198.467" y="151.938"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-22" x="207.976" y="203.458"/>
@@ -433,12 +439,6 @@
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-22" x="163.549" y="159.71"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-22" x="202.183" y="177.684"/>
-</g>
-<g fill="#c30503">
-<use xlink:href="#glyph-0-24" x="198.467" y="151.938"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-22" x="182.23" y="196.478"/>
@@ -453,9 +453,6 @@
 <use xlink:href="#glyph-0-23" x="204.757" y="214.848"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-24" x="234.641" y="177.797"/>
-</g>
-<g fill="#c30503">
 <use xlink:href="#glyph-0-24" x="228.961" y="126.277"/>
 </g>
 <g fill="#0353c9">
@@ -463,6 +460,9 @@
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-22" x="232.338" y="151.938"/>
+</g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-24" x="234.641" y="177.797"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-23" x="220.951" y="153.125"/>

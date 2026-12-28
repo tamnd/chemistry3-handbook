@@ -1,0 +1,1 @@
+- Fixed: B3 Chapter 9 after its second reading: what the experiments of 1974, 1976, 1977 and 1992 showed is told as their summaries tell it, the share of protein in the figure of the new bond belongs to the ribosome that is drawn, and the error of the copy is the same as in Chapters 4 and 6.

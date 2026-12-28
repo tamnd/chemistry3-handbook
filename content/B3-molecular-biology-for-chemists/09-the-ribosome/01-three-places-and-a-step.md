@@ -44,7 +44,7 @@ Take your time with @fig:rbs-turn. We measured some distances in it.
 |---|---|---|
 | yellow end in A | yellow end in P | 0.6 nm |
 | yellow end in P | yellow end in E | 5.0 nm |
-| the word in A | the yellow end in A | 8.5 nm |
+| the three letters of the transfer RNA in A | its yellow end | 8.5 nm |
 
 The two ends in A and P nearly touch, and there the new bond forms. The transfer RNA in E is bent away by 5 nm, too far to take part in anything. And the word is far from the bond. We come back to this at the end of the page.
 
@@ -68,7 +68,7 @@ Look at frame 3 once more. Most people expect that the new amino acid jumps onto
 
 It also tells you in which direction a protein grows. The first amino acid keeps its free amino group to the end. Each new one is added at the acid side. So the 5′ end of the message is the amino end of the protein.
 
-How fast is one round? In bacteria that grow well, 12 to 17 amino acids in a second were measured in 1976 [@youngbremer1976], and other collections say about 20 [@bionumbersrates2026].
+How fast is one round? In 1976 it was measured in *E. coli*: 17 amino acids in a second in cells that grow fast, and 12 in cells that grow slowly [@youngbremer1976]. Other collections say about 20 [@bionumbersrates2026].
 
 ::: example ex:rbs-how-long (How long for one chain?)
 The message of insulin has 110 words with an amino acid. How long does a ribosome need for the chain, at 20 words in a second?

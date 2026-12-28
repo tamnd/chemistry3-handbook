@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure b3-09-problem-follow-one from figs/B3/b3-09-problem-follow-one.py, function follow; fig:rbs-problem-follow -->
-<metadata id="m3-figure">{"name": "b3-09-problem-follow-one", "source": "figs/B3/b3-09-problem-follow-one.py", "function": "follow", "labels": ["fig:rbs-problem-follow"], "sha256": "b8c3b775936b9338800099f03a6606e11ff3ffe1e1a4706ec2df57129b52dd37", "kind": "drawing", "alt": "Four small ribosomes. A: the orange transfer RNA stands in the middle place with a chain, and the right place is empty. B: it stands in the left place without a load, and a green one in the middle holds the chain. C: it stands in the right place with one amino acid, and a blue one in the middle holds the chain. D: it stands in the right place with the chain, and the blue one in the middle is empty."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-problem-follow-one", "source": "figs/B3/b3-09-problem-follow-one.py", "function": "follow", "labels": ["fig:rbs-problem-follow"], "sha256": "d75db79aad15a9f9aa96da88beb744f51c5440e599197a97e19d434949d9484e", "kind": "drawing", "alt": "Four small ribosomes. A: the orange transfer RNA stands in the middle place with a chain, and the right place is empty. B: it stands in the left place without a load, and a green one in the middle holds the chain. C: it stands in the right place with one amino acid, and a blue one in the middle holds the chain. D: it stands in the right place with the chain, and the blue one in the middle is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
