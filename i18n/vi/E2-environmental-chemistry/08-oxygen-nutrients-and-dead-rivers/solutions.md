@@ -16,14 +16,14 @@ reviewed_by: ""
 
 ::: answer chk:bod-demand
 1. Nước 1. Nó đi từ 9 xuống 3 mg/L trong năm ngày, vậy BOD₅ của nó là 6 mg/L.
-2. Số 2. Đồ thị của nó hầu như không giảm trong mười hai ngày. Hoặc trong đó không có thức ăn, hoặc vi sinh vật đã chết. Hãy thêm một ít đường vào một chai thứ hai của cũng nước ấy, và xem đường có bị dùng không.
+2. Số 2. Đồ thị của nó hầu như không giảm trong mười hai ngày. Hoặc trong đó không có thức ăn, hoặc vi sinh vật đã chết. Hãy thêm một ít đường vào một chai thứ hai của chính nước ấy, và xem đường có bị dùng không.
 3. Trong chai 3, những vi sinh vật oxi hoá ammonia đã bắt đầu. Chúng sinh sôi chậm, nên việc dùng của chúng bắt đầu muộn.
 :::
 
 ::: answer chk:bod-sag
 1. Sông 2. Phần thiếu của nó nhỏ hơn, và hết sớm hơn.
 2. Sông 1 sâu và chậm, sông 2 nông và đầy đá.
-3. Bạn ấy đã lấy *chỗ võng sâu* làm *sự phân huỷ nhanh*. Sự phân huỷ như nhau. Trong sông 1 có ít oxygen mới đi vào hơn, nên cũng mức dùng ấy tạo ra phần thiếu lớn hơn.
+3. Bạn ấy đã lấy *chỗ võng sâu* làm *sự phân huỷ nhanh*. Sự phân huỷ như nhau. Trong sông 1 có ít oxygen mới đi vào hơn, nên cùng một mức dùng lại tạo ra phần thiếu lớn hơn.
 :::
 
 ::: answer chk:bod-limit
@@ -101,7 +101,7 @@ Câu 1 đọc từ một máy đo. Câu 3 và câu 6 là những việc mà có 
 1. Không khí, vì không có trao đổi nào qua lớp băng. Và ánh sáng, vì tuyết không trong suốt, nên không sinh vật màu lục nào nhả oxygen.
 2. Dưới một mét vuông có 1,5 m³. $0{,}30/1{,}5 = 0{,}20$ g trong một mét khối, tức là 0,20 mg/L mỗi ngày. Từ 13 đến 3 mất $10/0{,}20 = 50$ ngày.
 3. $0{,}30/6{,}0 = 0{,}050$ mg/L mỗi ngày, và 200 ngày. Mùa đông hết trước đó.
-4. Cái kho đã đóng cửa 120 ngày, và vịnh chỉ có một lớp nước mỏng trên cũng thứ bùn ấy. Điều quyết định là mức dùng chia cho độ sâu.
+4. Cái kho đã đóng cửa 120 ngày, và vịnh chỉ có một lớp nước mỏng trên cùng thứ bùn như ở chỗ sâu. Điều quyết định là mức dùng chia cho độ sâu.
 5. Độ sâu của vịnh, và trong bóng tối oxygen giảm nhanh bao nhiêu cho mỗi mét vuông đáy. Với hai số này và độ dài của mùa đông, bạn làm được câu 2 ngay từ tháng 10.
 :::
 

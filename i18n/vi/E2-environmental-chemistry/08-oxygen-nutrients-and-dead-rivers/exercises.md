@@ -63,7 +63,7 @@ Một đường ống mỗi giây mang đến 0,50 m³ nước thải, có nhu c
 :::
 
 ::: exercise exr:bod-cooler-river {level=2 kind=data views=true}
-Cũng chất thải ấy đi vào cũng con sông ấy, một lần vào tháng 1 ở 5 °C và một lần trong một tuần nóng ở 30 °C. Cả hai lần $L_0$ là 20 mg/L và $D_0$ là 1 mg/L. Chúng tôi đã tính oxygen sẵn cho bạn, bằng mg/L.
+Cùng một lượng chất thải đi vào cùng một con sông, một lần vào tháng 1 ở 5 °C và một lần trong một tuần nóng ở 30 °C. Cả hai lần $L_0$ là 20 mg/L và $D_0$ là 1 mg/L. Chúng tôi đã tính oxygen sẵn cho bạn, bằng mg/L.
 
 | Ngày | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -104,7 +104,7 @@ Một nhà máy viết trong báo cáo: "BOD₅ của nước thải chúng tôi
 | --- | ---: | ---: |
 | 1, nước sông sạch và một ít đường | 8,9 | 5,6 |
 | 2, nước thải của nhà máy | 8,9 | 8,6 |
-| 3, nước thải của nhà máy và cũng lượng đường ấy | 8,9 | 8,5 |
+| 3, nước thải của nhà máy và cùng lượng đường như chai 1 | 8,9 | 8,5 |
 
 1. Mỗi chai cho BOD₅ bằng bao nhiêu?
 2. Riêng câu nói của nhà máy về con số có đúng không?

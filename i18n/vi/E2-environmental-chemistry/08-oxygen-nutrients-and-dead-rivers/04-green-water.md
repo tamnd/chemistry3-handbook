@@ -55,7 +55,7 @@ Với 1 g phosphorus, sự mục rữa cần bao nhiêu oxygen?
 
 Trước hết hãy đoán: có một nguyên tử phosphorus cho hơn một trăm nguyên tử carbon, vậy sẽ nhiều, có lẽ 100 g.
 
-Phép tính. 1 mol phosphorus có 30,97 g. 138 mol oxygen có $138 \times 32{,}0 = 4416$ g. Vậy 1 g phosphorus làm ra lượng tảo cần $4416/30{,}97 = 143$ g oxygen. Bản thân số tảo ấy có khối lượng khô 115 g. Cũng phép tính ấy cho 1 g nitơ thì được 20 g oxygen.
+Phép tính. 1 mol phosphorus có 30,97 g. 138 mol oxygen có $138 \times 32{,}0 = 4416$ g. Vậy 1 g phosphorus làm ra lượng tảo cần $4416/30{,}97 = 143$ g oxygen. Bản thân số tảo ấy có khối lượng khô 115 g. Tính như thế cho 1 g nitơ thì được 20 g oxygen.
 
 *Điều này có nghĩa là:* mỗi ngày một người đưa khoảng 2,7 g phosphorus vào nước thải (Hoa Kỳ, một cuốn sổ tay năm 2002) [@lusk2011]. Trong một cái hồ mà thanh ngắn nhất là phosphorus, lượng này có thể mọc thành 310 g tảo, và chúng cần 385 g oxygen khi mục rữa. Chính chất thải của người ấy thì cần khoảng 100 g. Một nhà máy lấy thức ăn ra mà để phosphorus lại thì mới làm được nửa nhỏ hơn của công việc.
 :::
