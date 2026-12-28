@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-08-plain-element-first from figs/P10/p10-08-walls.py, function first; fig:inv-plain-first -->
-<metadata id="m3-figure">{"name": "p10-08-plain-element-first", "source": "figs/P10/p10-08-walls.py", "function": "first", "labels": ["fig:inv-plain-first"], "sha256": "ef6f516c1cb65da27dfb49702bc4732f73240f50e2648564b1c6ccd3a84f98f0", "kind": "particles", "alt": "Three pieces of a wall, each with six hollows and the same three orange ions. Left: the hollows were free, and the orange ions sit in them. Middle: grey ions of the plain element fill all hollows, and the orange ones float in the water. Right: each orange ion has a violet coat around it, floats, and all hollows stay free."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-plain-element-first", "source": "figs/P10/p10-08-walls.py", "function": "first", "labels": ["fig:inv-plain-first"], "sha256": "0141df3a65f51e62e6ce1a2af6f208abae585a4eb87db93660a767ca3b2099ca", "kind": "particles", "alt": "Three pieces of a wall, each with six hollows and the same three orange ions. Left: the hollows were free, and the orange ions sit in them. Middle: grey ions of the plain element fill all hollows, and the orange ones float in the water. Right: each orange ion has a violet coat around it, floats, and all hollows stay free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

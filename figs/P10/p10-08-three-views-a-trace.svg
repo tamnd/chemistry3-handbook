@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="177.02pt" viewBox="0 0 378.07 177.02">
 <!-- figure p10-08-three-views-a-trace from figs/P10/p10-08-amounts.py, function three; fig:inv-three-views -->
-<metadata id="m3-figure">{"name": "p10-08-three-views-a-trace", "source": "figs/P10/p10-08-amounts.py", "function": "three", "labels": ["fig:inv-three-views"], "sha256": "5b3e9e2d0a285cf7bac6d380ff25a220695ae8816efd249adf1c2bc83a0f12bf", "kind": "three-views", "alt": "Three fields. What you see: a clear drop. What is there: water with five orange atoms, two of them on the wall and three in the water, not to scale. What we write: 40 percent on the glass, 60 percent in the water."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-three-views-a-trace", "source": "figs/P10/p10-08-amounts.py", "function": "three", "labels": ["fig:inv-three-views"], "sha256": "9f292db8261422960a3cfec054c5a9ee5122d5dc9f251073bb02ab286f148638", "kind": "three-views", "alt": "Three fields. What you see: a clear drop. What is there: water with five orange atoms, two of them on the wall and three in the water, not to scale. What we write: 40 percent on the glass, 60 percent in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

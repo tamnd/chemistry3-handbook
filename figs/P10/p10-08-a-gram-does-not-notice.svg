@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-08-a-gram-does-not-notice from figs/P10/p10-08-walls.py, function gram; fig:inv-gram -->
-<metadata id="m3-figure">{"name": "p10-08-a-gram-does-not-notice", "source": "figs/P10/p10-08-walls.py", "function": "gram", "labels": ["fig:inv-gram"], "sha256": "ef6f516c1cb65da27dfb49702bc4732f73240f50e2648564b1c6ccd3a84f98f0", "kind": "graph", "alt": "A curve of the share on the wall, in percent, against the number of ions from ten to the 12 to ten to the 20. It is flat at 50 percent up to about ten to the 15, falls through 38 percent at the vertical line of 2.45 times ten to the 16 seats, and is near 2 percent at ten to the 18. The words say that it is a model."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-a-gram-does-not-notice", "source": "figs/P10/p10-08-walls.py", "function": "gram", "labels": ["fig:inv-gram"], "sha256": "0141df3a65f51e62e6ce1a2af6f208abae585a4eb87db93660a767ca3b2099ca", "kind": "graph", "alt": "A curve of the share on the wall, in percent, against the number of ions from ten to the 12 to ten to the 20. It is flat at 50 percent up to about ten to the 15, falls through 38 percent at the vertical line of 2.45 times ten to the 16 seats, and is near 2 percent at ten to the 18. The words say that it is a model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-08-opening-empty-by-morning from figs/P10/p10-08-amounts.py, function opening; fig:inv-opening -->
-<metadata id="m3-figure">{"name": "p10-08-opening-empty-by-morning", "source": "figs/P10/p10-08-amounts.py", "function": "opening", "labels": ["fig:inv-opening"], "sha256": "5b3e9e2d0a285cf7bac6d380ff25a220695ae8816efd249adf1c2bc83a0f12bf", "kind": "story", "alt": "The same closed bottle twice, on a shelf. In the evening twelve orange dots float in the water, and a counter shows 1000. In the morning six of them float and six sit on the inner side of the glass, and the counter shows 500."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-opening-empty-by-morning", "source": "figs/P10/p10-08-amounts.py", "function": "opening", "labels": ["fig:inv-opening"], "sha256": "9f292db8261422960a3cfec054c5a9ee5122d5dc9f251073bb02ab286f148638", "kind": "story", "alt": "The same closed bottle twice, on a shelf. In the evening twelve orange dots float in the water, and a counter shows 1000. In the morning six of them float and six sit on the inner side of the glass, and the counter shows 500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

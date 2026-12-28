@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-08-check-which-is-less from figs/P10/p10-08-amounts.py, function less; fig:inv-check-less -->
-<metadata id="m3-figure">{"name": "p10-08-check-which-is-less", "source": "figs/P10/p10-08-amounts.py", "function": "less", "labels": ["fig:inv-check-less"], "sha256": "bc8095bdcb7c8186ca7af68acf2fa13a0b7d9dde6f51f26aaa55eda1c395e324", "kind": "drawing", "alt": "Three bottles with the same label, 1 megabecquerel. Bottle A is the largest and its nuclide has a half-life of 2 hours. Bottle B is small, half-life 60 days. Bottle C has a middle size, half-life 30 years."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-check-which-is-less", "source": "figs/P10/p10-08-amounts.py", "function": "less", "labels": ["fig:inv-check-less"], "sha256": "9f292db8261422960a3cfec054c5a9ee5122d5dc9f251073bb02ab286f148638", "kind": "drawing", "alt": "Three bottles with the same label, 1 megabecquerel. Bottle A is the largest and its nuclide has a half-life of 2 hours. Bottle B is small, half-life 60 days. Bottle C has a middle size, half-life 30 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,12 +82,12 @@
 </clipPath>
 </defs>
 <path fill="#e3f0fa" d="M 21.93 68.8 L 21.93 135.97 L 30.49 144.31 L 99.02 144.31 L 107.58 135.97 L 107.58 68.8 Z M 21.93 68.8 "/>
-<path fill="#e3f0fa" d="M 167.03 102.04 L 167.03 140.01 L 171.44 144.31 L 206.82 144.31 L 211.23 140.01 L 211.23 102.04 Z M 167.03 102.04 "/>
-<path fill="#e3f0fa" d="M 284.47 85.41 L 284.47 138.12 L 290.84 144.31 L 341.71 144.31 L 348.04 138.12 L 348.04 85.41 Z M 284.47 85.41 "/>
 <path fill="#979ca6" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 45.18 -20.38 L 88.13 -20.38 L 88.13 -6.86 L 45.18 -6.86 Z M 45.18 -20.38 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 <path fill="#ffffff" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 102.39 -111.23 L 103.41 -111.09 L 104.34 -110.72 L 105.14 -110.13 L 105.76 -109.33 L 106.13 -108.43 L 106.27 -107.43 L 106.27 -95.56 L 106.13 -94.57 L 105.76 -93.66 L 105.14 -92.86 L 104.34 -92.27 L 103.41 -91.9 L 102.39 -91.76 L 30.93 -91.76 L 29.91 -91.9 L 28.97 -92.27 L 28.18 -92.86 L 27.55 -93.66 L 27.16 -94.57 L 27.04 -95.56 L 27.04 -107.43 L 27.16 -108.43 L 27.55 -109.33 L 28.18 -110.13 L 28.97 -110.72 L 29.91 -111.09 L 30.93 -111.23 Z M 102.39 -111.23 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
+<path fill="#e3f0fa" d="M 167.03 102.04 L 167.03 140.01 L 171.44 144.31 L 206.82 144.31 L 211.23 140.01 L 211.23 102.04 Z M 167.03 102.04 "/>
 <path fill="#979ca6" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 180.26 -73.93 L 202.43 -73.93 L 202.43 -66.36 L 180.26 -66.36 Z M 180.26 -73.93 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 <path fill="#ffffff" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 206.28 -129.06 L 207.3 -128.95 L 208.24 -128.58 L 209.03 -127.96 L 209.65 -127.19 L 210.05 -126.25 L 210.16 -125.29 L 210.16 -113.39 L 210.05 -112.43 L 209.65 -111.49 L 209.03 -110.72 L 208.24 -110.13 L 207.3 -109.73 L 206.28 -109.62 L 176.37 -109.62 L 175.35 -109.73 L 174.42 -110.13 L 173.62 -110.72 L 173 -111.49 L 172.63 -112.43 L 172.49 -113.39 L 172.49 -125.29 L 172.63 -126.25 L 173 -127.19 L 173.62 -127.96 L 174.42 -128.58 L 175.35 -128.95 L 176.37 -129.06 Z M 206.28 -129.06 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
+<path fill="#e3f0fa" d="M 284.47 85.41 L 284.47 138.12 L 290.84 144.31 L 341.71 144.31 L 348.04 138.12 L 348.04 85.41 Z M 284.47 85.41 "/>
 <path fill="#979ca6" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 302.83 -47.14 L 334.69 -47.14 L 334.69 -36.6 L 302.83 -36.6 Z M 302.83 -47.14 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 <path fill="#ffffff" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 343.42 -120.16 L 344.44 -120.02 L 345.38 -119.65 L 346.17 -119.06 L 346.8 -118.26 L 347.16 -117.35 L 347.3 -116.36 L 347.3 -104.46 L 347.16 -103.49 L 346.8 -102.59 L 346.17 -101.79 L 345.38 -101.2 L 344.44 -100.8 L 343.42 -100.69 L 294.13 -100.69 L 293.11 -100.8 L 292.17 -101.2 L 291.38 -101.79 L 290.75 -102.59 L 290.36 -103.49 L 290.24 -104.46 L 290.24 -116.36 L 290.36 -117.35 L 290.75 -118.26 L 291.38 -119.06 L 292.17 -119.65 L 293.11 -120.02 L 294.13 -120.16 Z M 343.42 -120.16 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 <path fill="none" stroke-width="0.697" stroke="#1d4ed8" stroke-miterlimit="10" d="M 23.73 -66.36 L 109.59 -66.36 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>

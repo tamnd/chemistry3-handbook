@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p10-08-a-crowd-takes-it-along from figs/P10/p10-08-carrier.py, function crowd; fig:inv-crowd -->
-<metadata id="m3-figure">{"name": "p10-08-a-crowd-takes-it-along", "source": "figs/P10/p10-08-carrier.py", "function": "crowd", "labels": ["fig:inv-crowd"], "sha256": "6f2a306fcf0f30aad3213fc78bf3e7178ffefea607d70050e7485be2e4ccfc20", "kind": "particles", "alt": "Two fields of water. Left: three orange marked barium ions far from each other among yellow sulfate ions, and nothing grows. Right: a crystal at the bottom from grey barium ions and sulfate in turn, with three orange ions at places of the grey ones, and one orange ion and four grey ones still in the water."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-a-crowd-takes-it-along", "source": "figs/P10/p10-08-carrier.py", "function": "crowd", "labels": ["fig:inv-crowd"], "sha256": "b2abeade5f61d13566b7f758149b9b1b6fa1f22547c16518dbc772af3a3a6b57", "kind": "particles", "alt": "Two fields of water. Left: three orange marked barium ions far from each other among yellow sulfate ions, and nothing grows. Right: a crystal at the bottom from grey barium ions and sulfate in turn, with three orange ions at places of the grey ones, and one orange ion and four grey ones still in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

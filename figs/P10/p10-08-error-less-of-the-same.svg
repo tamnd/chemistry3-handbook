@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p10-08-error-less-of-the-same from figs/P10/p10-08-walls.py, function same; fig:inv-error-less -->
-<metadata id="m3-figure">{"name": "p10-08-error-less-of-the-same", "source": "figs/P10/p10-08-walls.py", "function": "same", "labels": ["fig:inv-error-less"], "sha256": "ef6f516c1cb65da27dfb49702bc4732f73240f50e2648564b1c6ccd3a84f98f0", "kind": "particles", "alt": "The same row of nine hollows twice. Upper row: a crowd of 40 grey ions in the water, all hollows are full, and the crowd looks as before. Lower row: three orange ions, all three sit in hollows, six hollows are free, and the water is empty."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-error-less-of-the-same", "source": "figs/P10/p10-08-walls.py", "function": "same", "labels": ["fig:inv-error-less"], "sha256": "0141df3a65f51e62e6ce1a2af6f208abae585a4eb87db93660a767ca3b2099ca", "kind": "particles", "alt": "The same row of nine hollows twice. Upper row: a crowd of 40 grey ions in the water, all hollows are full, and the crowd looks as before. Lower row: three orange ions, all three sit in hollows, six hollows are free, and the water is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

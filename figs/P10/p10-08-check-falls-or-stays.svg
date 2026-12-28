@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.76pt" height="198.07pt" viewBox="0 0 373.76 198.07">
 <!-- figure p10-08-check-falls-or-stays from figs/P10/p10-08-carrier.py, function falls; fig:inv-check-falls -->
-<metadata id="m3-figure">{"name": "p10-08-check-falls-or-stays", "source": "figs/P10/p10-08-carrier.py", "function": "falls", "labels": ["fig:inv-check-falls"], "sha256": "6f2a306fcf0f30aad3213fc78bf3e7178ffefea607d70050e7485be2e4ccfc20", "kind": "drawing", "alt": "Four beakers of water with a list above each. A: trace of barium-140 and much sulfate. B: trace, 20 milligrams of plain barium, and much sulfate. C: trace and 20 milligrams of plain barium, no sulfate. D: trace, much sulfate, and a solid of silver chloride. The drawing does not show what happens to the trace."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-check-falls-or-stays", "source": "figs/P10/p10-08-carrier.py", "function": "falls", "labels": ["fig:inv-check-falls"], "sha256": "b2abeade5f61d13566b7f758149b9b1b6fa1f22547c16518dbc772af3a3a6b57", "kind": "drawing", "alt": "Four beakers of water with a list above each. A: trace of barium-140 and much sulfate. B: trace, 20 milligrams of plain barium, and much sulfate. C: trace and 20 milligrams of plain barium, no sulfate. D: trace, much sulfate, and a solid of silver chloride. The drawing does not show what happens to the trace."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

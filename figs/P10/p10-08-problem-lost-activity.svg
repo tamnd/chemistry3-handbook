@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p10-08-problem-lost-activity from figs/P10/p10-08-steps.py, function lost_activity; fig:inv-problem-activity -->
-<metadata id="m3-figure">{"name": "p10-08-problem-lost-activity", "source": "figs/P10/p10-08-steps.py", "function": "lost_activity", "labels": ["fig:inv-problem-activity"], "sha256": "78b7b26989f0fe267810fe08b5d4e5719c5f612409c87f4cbe3493514a73e918", "kind": "graph", "alt": "Counts per minute against time from 0 to 72 hours, on a scale with factors of ten. Open rings, the whole bottle: 1000, 950, 902, 814, 662, 538, 438 and 290. Full discs, the water: 1000, 801, 664, 498, 347, 272, 220 and 145. The hours are 0, 3, 6, 12, 24, 36, 48 and 72."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-problem-lost-activity", "source": "figs/P10/p10-08-steps.py", "function": "lost_activity", "labels": ["fig:inv-problem-activity"], "sha256": "adbc12e0da7c29e0591851b3b4f63065dfc213ba44b2195624a913d899fab96d", "kind": "graph", "alt": "Counts per minute against time from 0 to 72 hours, on a scale with factors of ten. Open rings, the whole bottle: 1000, 950, 902, 814, 662, 538, 438 and 290. Full discs, the water: 1000, 801, 664, 498, 347, 272, 220 and 145. The hours are 0, 3, 6, 12, 24, 36, 48 and 72."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p10-08-loss-does-not-matter from figs/P10/p10-08-dilution.py, function flat; fig:inv-loss -->
-<metadata id="m3-figure">{"name": "p10-08-loss-does-not-matter", "source": "figs/P10/p10-08-dilution.py", "function": "flat", "labels": ["fig:inv-loss"], "sha256": "99139ca74e47f873d792b9fc5697187b95c691b3eef6e439ebfbf58a9240de20", "kind": "graph", "alt": "Mass found in milligrams against the share that was lost, from 0 to 90 percent. Full discs, from the dilution, stay at 30. Open rings, from the balance, fall in a straight row from 30 to 3."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-loss-does-not-matter", "source": "figs/P10/p10-08-dilution.py", "function": "flat", "labels": ["fig:inv-loss"], "sha256": "802d8b6219721b12dad24e72050bb8af363d2f88e9b5145256ac9d7147e321df", "kind": "graph", "alt": "Mass found in milligrams against the share that was lost, from 0 to 90 percent. Full discs, from the dilution, stay at 30. Open rings, from the balance, fall in a straight row from 30 to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

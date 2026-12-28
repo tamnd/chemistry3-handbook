@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p10-08-problem-three-walls from figs/P10/p10-08-walls.py, function vessels; fig:inv-problem-vessels -->
-<metadata id="m3-figure">{"name": "p10-08-problem-three-walls", "source": "figs/P10/p10-08-walls.py", "function": "vessels", "labels": ["fig:inv-problem-vessels"], "sha256": "ef6f516c1cb65da27dfb49702bc4732f73240f50e2648564b1c6ccd3a84f98f0", "kind": "drawing", "alt": "Three things with the surface that is wet: a small tube with 8 square centimetres, a bottle with 50 square centimetres, and a round filter with 500 square centimetres of fibre."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-problem-three-walls", "source": "figs/P10/p10-08-walls.py", "function": "vessels", "labels": ["fig:inv-problem-vessels"], "sha256": "0141df3a65f51e62e6ce1a2af6f208abae585a4eb87db93660a767ca3b2099ca", "kind": "drawing", "alt": "Three things with the surface that is wet: a small tube with 8 square centimetres, a bottle with 50 square centimetres, and a round filter with 500 square centimetres of fibre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

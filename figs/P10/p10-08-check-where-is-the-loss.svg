@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.69pt" height="162.07pt" viewBox="0 0 366.69 162.07">
 <!-- figure p10-08-check-where-is-the-loss from figs/P10/p10-08-walls.py, function loss; fig:inv-check-loss -->
-<metadata id="m3-figure">{"name": "p10-08-check-where-is-the-loss", "source": "figs/P10/p10-08-walls.py", "function": "loss", "labels": ["fig:inv-check-loss"], "sha256": "ef6f516c1cb65da27dfb49702bc4732f73240f50e2648564b1c6ccd3a84f98f0", "kind": "drawing", "alt": "Four things in a row with arrows between them and a number of counts per minute below each. At the start 2000 in the solution. On the wall of the bottle 560, on the filter 340, in the pipette 90, and in the water at the end 1000."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-check-where-is-the-loss", "source": "figs/P10/p10-08-walls.py", "function": "loss", "labels": ["fig:inv-check-loss"], "sha256": "0141df3a65f51e62e6ce1a2af6f208abae585a4eb87db93660a767ca3b2099ca", "kind": "drawing", "alt": "Four things in a row with arrows between them and a number of counts per minute below each. At the start 2000 in the solution. On the wall of the bottle 560, on the filter 340, in the pipette 90, and in the water at the end 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

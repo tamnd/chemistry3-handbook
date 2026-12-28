@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p10-08-what-a-spot-proves from figs/P10/p10-08-place.py, function spot; fig:inv-spot -->
-<metadata id="m3-figure">{"name": "p10-08-what-a-spot-proves", "source": "figs/P10/p10-08-place.py", "function": "spot", "labels": ["fig:inv-spot"], "sha256": "7d2d7b97f1e3411093c33e524be4b456cfb0b215d04235c414ba1733c8a99071", "kind": "drawing", "alt": "A black spot in the middle and four fields with a question round it. Where do atoms decay? Yes, the spot shows it. How many? Yes, if half-life, time on the plate and seen share are known. Which element? Not by itself. Which molecule? No."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-what-a-spot-proves", "source": "figs/P10/p10-08-place.py", "function": "spot", "labels": ["fig:inv-spot"], "sha256": "3d1405b5a79b523da0178987e90daff8cbc001e4073ddf337aceccb4d2b429b0", "kind": "drawing", "alt": "A black spot in the middle and four fields with a question round it. Where do atoms decay? Yes, the spot shows it. How many? Yes, if half-life, time on the plate and seen share are known. Which element? Not by itself. Which molecule? No."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

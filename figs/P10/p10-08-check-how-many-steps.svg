@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p10-08-check-how-many-steps from figs/P10/p10-08-steps.py, function many; fig:inv-check-steps -->
-<metadata id="m3-figure">{"name": "p10-08-check-how-many-steps", "source": "figs/P10/p10-08-steps.py", "function": "many", "labels": ["fig:inv-check-steps"], "sha256": "78b7b26989f0fe267810fe08b5d4e5719c5f612409c87f4cbe3493514a73e918", "kind": "graph", "alt": "Share of the companion that is left against the number of steps from 0 to 5, on a scale of powers of ten from 1 to ten to the minus 6. Open rings of way A lie at one tenth after one step and lose a factor of ten in each step. Open rings of way B lie at one hundredth after one step and lose a factor of a hundred in each step, to ten to the minus 6 after three."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-check-how-many-steps", "source": "figs/P10/p10-08-steps.py", "function": "many", "labels": ["fig:inv-check-steps"], "sha256": "adbc12e0da7c29e0591851b3b4f63065dfc213ba44b2195624a913d899fab96d", "kind": "graph", "alt": "Share of the companion that is left against the number of steps from 0 to 5, on a scale of powers of ten from 1 to ten to the minus 6. Open rings of way A lie at one tenth after one step and lose a factor of ten in each step. Open rings of way B lie at one hundredth after one step and lose a factor of a hundred in each step, to ten to the minus 6 after three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

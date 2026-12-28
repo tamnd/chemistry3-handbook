@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p10-08-share-that-goes-over from figs/P10/p10-08-steps.py, function over; fig:inv-goes-over -->
-<metadata id="m3-figure">{"name": "p10-08-share-that-goes-over", "source": "figs/P10/p10-08-steps.py", "function": "over", "labels": ["fig:inv-goes-over"], "sha256": "78b7b26989f0fe267810fe08b5d4e5719c5f612409c87f4cbe3493514a73e918", "kind": "particles", "alt": "A square jar with two liquids that do not mix. Before the shaking 100 blue and 100 yellow dots lie in the lower one. After it 90 blue dots and 1 yellow dot are in the upper liquid, and 10 blue and 99 yellow dots are in the lower one."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-share-that-goes-over", "source": "figs/P10/p10-08-steps.py", "function": "over", "labels": ["fig:inv-goes-over"], "sha256": "adbc12e0da7c29e0591851b3b4f63065dfc213ba44b2195624a913d899fab96d", "kind": "particles", "alt": "A square jar with two liquids that do not mix. Before the shaking 100 blue and 100 yellow dots lie in the lower one. After it 90 blue dots and 1 yellow dot are in the upper liquid, and 10 blue and 99 yellow dots are in the lower one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

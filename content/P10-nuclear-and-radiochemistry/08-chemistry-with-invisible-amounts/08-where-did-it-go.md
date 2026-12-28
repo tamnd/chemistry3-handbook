@@ -8,7 +8,7 @@ The bottle of the opening page has come back, four times over. Somebody has coun
 
 ::: lab lab:inv-where-did-it-go (Where did it go?) {kind=data data=P10/four-bottles materials=none}
 
-*The story.* Four equal bottles were filled with one pipette from the same clear liquid, which held a trace of lanthanum-140. Bottle 0 was opened at once, and the others after one, two and three days. Each time the liquid was poured through a filter. Then four things were counted: the liquid, the emptied bottle, the filter and the pipette. Each bottle had received 10,000 counts per minute at the beginning. All this is **invented**, and so are the counts.
+*The story.* Four equal bottles were filled with one pipette from the same clear liquid, which held a trace of lanthanum-140. Bottle 0 was opened at once, and the others after one, two and three days. Each time the liquid was poured through a filter. Then four things were counted: the liquid, the emptied bottle, the filter and the pipette. Each bottle had received 10,000 counts per minute at the beginning. All this is *invented*, and so are the counts.
 
 *Before you start.* After three days the liquid shows about an eighth of what it had. How much of this is decay, and how much is loss? My guess: ______.
 

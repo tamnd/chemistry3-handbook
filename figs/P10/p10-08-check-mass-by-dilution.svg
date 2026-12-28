@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p10-08-check-mass-by-dilution from figs/P10/p10-08-dilution.py, function gaps; fig:inv-check-dilution -->
-<metadata id="m3-figure">{"name": "p10-08-check-mass-by-dilution", "source": "figs/P10/p10-08-dilution.py", "function": "gaps", "labels": ["fig:inv-check-dilution"], "sha256": "99139ca74e47f873d792b9fc5697187b95c691b3eef6e439ebfbf58a9240de20", "kind": "drawing", "alt": "Four rows with four quantities each: the marked portion in milligrams, its counts per minute in one milligram, the same after the mixing, and the mass in the sample. A: 10, 500, 100, unknown. B: 20, 1000, 800, unknown. C: 5, 1000, unknown, 20 milligrams. D: unknown, 900, 300, 4.0 milligrams."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-check-mass-by-dilution", "source": "figs/P10/p10-08-dilution.py", "function": "gaps", "labels": ["fig:inv-check-dilution"], "sha256": "802d8b6219721b12dad24e72050bb8af363d2f88e9b5145256ac9d7147e321df", "kind": "drawing", "alt": "Four rows with four quantities each: the marked portion in milligrams, its counts per minute in one milligram, the same after the mixing, and the mass in the sample. A: 10, 500, 100, unknown. B: 20, 1000, 800, unknown. C: 5, 1000, unknown, 20 milligrams. D: unknown, 900, 300, 4.0 milligrams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
