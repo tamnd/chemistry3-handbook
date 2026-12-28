@@ -1,0 +1,14 @@
+key: riniker2015
+type: article
+authors: [Sereina Riniker, Gregory A. Landrum]
+title: "Better Informed Distance Geometry: Using What We Know To Improve Conformation Generation"
+journal: Journal of Chemical Information and Modeling
+volume: 55
+number: "12"
+pages: "2562-2574"
+year: 2015
+doi: "10.1021/acs.jcim.5b00654"
+open: false
+note: "Only the abstract was read."
+uses:
+  Q2/07: "How RDKit makes a first shape by chance and corrects it with what is known about turns."
