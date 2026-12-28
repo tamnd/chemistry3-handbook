@@ -99,9 +99,9 @@ The first one says how much a gas shrinks if you pack its molecules tightly, as 
 
 *How we do it.*
 
-$$8 \times 0.000866 \times \qty{0.000140}{mm} = \qty{0.00000097}{mm}$$
+$$8 \times \qty{0.000866}{} \times \qty{0.000140}{mm} = \qty{0.00000097}{mm}$$
 
-$$8 \times 0.000866 \times \qty{0.000062}{mm} = \qty{0.00000043}{mm}$$
+$$8 \times \qty{0.000866}{} \times \qty{0.000062}{mm} = \qty{0.00000043}{mm}$$
 
 *What it means.* About a millionth of a millimetre. A million of them side by side make one millimetre.
 
