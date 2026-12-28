@@ -54,7 +54,7 @@ Silicon và nhôm đứng cạnh nhau trong bảng các nguyên tố. Nguyên t�
 *(c)* Nếu phải lấy một cái đinh mà cào lên một trong hai chất, bạn chọn chất nào? Hãy xem lại @fig:qui-ten-solids để tìm một lập luận.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: exercise exr:qui-at-the-step {level=2 kind=computation}
 *(a)* Với một bậc, tinh thể có bao nhiêu phần của $3R$ ở $T = \theta_\mathrm{E}$ và ở $\theta_\mathrm{E}/2$?
