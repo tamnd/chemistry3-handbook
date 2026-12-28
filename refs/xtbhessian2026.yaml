@@ -1,0 +1,12 @@
+key: xtbhessian2026
+type: web
+authors: [Grimme group]
+title: "xtb documentation: Properties, Hessian and thermochemistry"
+publisher: Read the Docs
+year: 2026
+url: https://xtb-docs.readthedocs.io/en/latest/hessian.html
+accessed: 2026-12-28
+open: true
+note: "The page prints an output with 15 waves. We took the limit of the low waves, the line with the number of equal turns and the wave of 40.69 per centimetre with its three values of TS."
+uses:
+  Q2/06: "A limit of 50 per centimetre for the mix of spring and free turn, one worked line, and the automatic number of equal turns."
