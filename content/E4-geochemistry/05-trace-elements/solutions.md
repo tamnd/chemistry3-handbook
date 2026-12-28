@@ -41,7 +41,7 @@ title: Answers
 
 ::: answer chk:ppm-two-basalts
 1. In percent the misses are +100 and −50, and their mean is +25. In logarithms they are +0.69 and −0.69, and the mean is 0. The logarithm is fairer, because twice and half are the same factor.
-2. No. The model misses this point by 17 percent, and the measurement is good to 3. A better instrument would move the dot by a hair. The miss belongs to the model.
+2. No. The model misses this point by 16 percent, and the measurement is good to 3. A better instrument would move the dot by a hair. The miss belongs to the model.
 3. For example *garnet* that stayed behind, or a *smaller* share. At 2.4 percent our rock gives 60 and 18. A rock with a steep start would do as well.
 4. The start $C_0$ from another witness, such as a piece of the mantle rock, or the share $F$ from something that is no trace, such as the main elements.
 :::
@@ -134,13 +134,13 @@ $$ F = \frac{C_0/C - D}{1-D} . $$
 :::
 
 ::: answer exr:ppm-nickel-leaves
-(a) 12 and 28.5 ppm. (b) 970 ppm. (c) 116 and 22.2 ppm.
+(a) 12 and 28.5 ppm. (b) 972 ppm. (c) 116 and 22.2 ppm.
 :::
 
 ::: solution exr:ppm-nickel-leaves
 *(a)* $F = 0.7$. Nickel: $300\times0.7^{9} = 12$ ppm. Cerium: $20\times0.7^{-0.993} = 28.5$ ppm.
 
-*(b)* The balance: $(300-0.7\times12.1)/0.3 = 970$ ppm.
+*(b)* The balance: $(300-0.7\times12.1)/0.3 = 972$ ppm.
 
 *(c)* Nickel: $300\times0.9^{9} = 116$ ppm. Cerium: 22.2 ppm.
 
@@ -279,7 +279,7 @@ You know the melted share, so each row has a balance that must close: @eq:ppm-ba
 ::: solution exr:ppm-one-wrong-number
 *(a)* Compute $0.08\times\text{melt}+0.92\times\text{crystals}$ for each row: P 199.8, Q 12.0, R 83.1, S 30.0, T 2000. Row R does not give its 50. The mistake must be in this row.
 
-*(b)* If rock and melt are right, the crystals have $(50-0.08\times189)/0.92 = 37.9$. So somebody typed 73.9 for 37.9 and swapped two digits. To be exact, the balance alone does not say which of the three numbers of R is wrong. Look at the other two ways: a melt of $-225$ is impossible, and a rock of 83 would need another kind of slip. The swapped digits decide it.
+*(b)* If rock and melt are right, the crystals have $(50-0.08\times189)/0.92 = 37.9$. So somebody typed 73.9 for 37.9 and swapped two digits. To be exact, the balance by itself does not say which of the three numbers of R is wrong. Look at the other two ways: a melt of $-225$ is impossible, and a rock of 83 would need another kind of slip. The swapped digits decide it.
 
 *(c)* P 0.010, Q 0.05, R 0.20, S 1.5 and T 8.0. The first three are incompatible.
 

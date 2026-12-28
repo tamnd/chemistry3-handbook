@@ -58,7 +58,7 @@ The Moon shows two colours to the naked eye, bright highlands and dark plains. A
 Two rocks of the Moon. The dark basalt of Apollo 11 has a deep notch, and the bright anorthosite 15415 has a hill that is about fifty times as high as its neighbours. Data as compiled in [@anderson1972; @lodders2025].
 :::
 
-The bright stone 15415 is an *anorthosite*, a rock of nearly pure plagioclase. It has little of all rare earths, half of the chondrite or less. But europium has 13.5, and $\mathrm{Eu/Eu^{*}}$ is about 49. The dark basalt of Apollo 11 has 70 to 100 times the chondrite, and europium has 33. Its anomaly is 0.35. A hill here and a notch there: the two fit together like two pieces of a torn sheet.
+The bright stone 15415 is an *anorthosite*, a rock of nearly pure plagioclase. It has little of all rare earths, about half of the chondrite or less. But europium has 13.5, and $\mathrm{Eu/Eu^{*}}$ is about 49. The dark basalt of Apollo 11 has 70 to 100 times the chondrite, and europium has 33. Its anomaly is 0.35. A hill here and a notch there: the two fit together like two pieces of a torn sheet.
 
 ::: figure fig:ppm-an-ocean-of-melt {fig=e4-05-an-ocean-of-melt width=1}
 The story in three steps, as a model. A deep layer of melt cools. Dark crystals sink, and plagioclase is lighter and floats. Later the dark layer melts again and gives basalts with a notch. The picture is drawn and not to scale.

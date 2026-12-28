@@ -4,7 +4,7 @@ title: Fourteen brothers
 
 A detective with one witness has a story. With fourteen witnesses who all saw the same thing from places a little apart, he has a proof or a contradiction. Which elements are such witnesses?
 
-## Almost the same, but not quite {#sec:ppm-almost-the-same}
+## Almost the same {#sec:ppm-almost-the-same}
 
 In the long row below barium stand the elements from lanthanum, number 57, to lutetium, number 71. In a rock nearly all of them have three charges. The only thing that changes along the row is the size: the ion shrinks at each step, from 116 pm to 97.7 (eight neighbours). Volume I8 tells why. The whole way is 16 percent, and one step is little more than one percent.
 

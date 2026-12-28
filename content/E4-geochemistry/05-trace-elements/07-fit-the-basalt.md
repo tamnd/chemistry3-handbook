@@ -25,7 +25,7 @@ All contents are over the chondrite. The rock is our mantle rock with 57 percent
 Table: Your sheet. Basalt from [@hertogen1985; @lodders2025], $D$ computed from [@arth1976].
 
 1. **Choose three shares.** Take one that you think is too small, one that you like and one that is too large.
-2. **Compute the melt** for each element and each share: $C = 2.7/(D + F(1-D))$. Those are 18 numbers. For a share of 5 percent, $F$ is 0.05.
+2. **Compute.** Work out the melt for each element and each share: $C = 2.7/(D + F(1-D))$. Those are 18 numbers. For a share of 5 percent, $F$ is 0.05.
 3. **Draw them.** @fig:ppm-lab-paper has the basalt on it. Put your three models beside it, each with its own sign, and join the points of one model with straight lines.
 4. **Judge by eye.** Which line lies best on the stone? Write it down before the next step.
 5. **Judge by number.** For each model compute $\ln(\text{model}/\text{basalt})$ six times. Square each, take the mean of the six, and take the root.

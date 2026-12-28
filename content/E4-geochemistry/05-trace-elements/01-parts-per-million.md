@@ -9,7 +9,7 @@ Take one gram of the basalt from the opening. It is a black crumb, as large as a
 Eight elements make up 99 percent of the crust. They build the minerals, and if you take one of them away, you have another rock. Below them come a few with some tenths of a percent, such as titanium. They are the *minor* elements. All others together fit into less than a percent, and this is most of the periodic table.
 
 ::: figure fig:ppm-main-minor-trace {fig=e4-05-main-minor-trace width=1}
-Twenty elements of the crust on a line of powers of ten. From oxygen to gold it is a factor of a hundred million. Data after Taylor, from [@parker1967].
+Nineteen elements of the crust on a line of powers of ten. From oxygen to gold it is a factor of a hundred million. Data after Taylor, from [@parker1967].
 :::
 
 Now count. One gram of the basalt has 22.6 µg of cerium. With 140.1 g/mol that is $1.6\times10^{-7}$ mol. The gram has about 0.046 mol of atoms of all kinds, because the mean atom of a basalt weighs about 22 g/mol.
