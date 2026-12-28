@@ -65,7 +65,7 @@ Calcite is one of the quick ones. But it too likes a start. A surface that alrea
 Four ways in which a water with a good index can fool you.
 :::
 
-And on the other side of zero? A grain of calcite that has a coat of rust or clay does not feel that the water outside is hungry. So the index has two safe uses. When it is clearly *below* zero, this mineral cannot be growing here now. When it is clearly *above* zero, the mineral cannot be dissolving. Between about −0.3 and +0.3 we say "near full" and nothing more. The next section shows why.
+And on the other side of zero? A grain of calcite that has a coat of rust or clay does not feel that the water outside is hungry. So the index has two safe uses. When it lies well *below* zero, this mineral cannot be growing here now. When it lies well *above* zero, the mineral cannot be dissolving. Between about −0.3 and +0.3 we say "near full" and nothing more. The next section shows why.
 
 ::: check chk:gwt-will-it-fall
 @fig:gwt-check-fall gives the logarithm of the ion product of gypsum, $\ce{CaSO4 * 2H2O}$, for three waters. The logarithm of the solubility product is −4.58 [@ball1991].

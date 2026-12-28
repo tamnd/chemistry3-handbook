@@ -54,7 +54,7 @@ So a spring is not one water. It is a mixture of ways, short and long (@fig:gwt-
 - *What it met.* Calcium with hydrogencarbonate points to limestone. Calcium with sulfate points to gypsum. Sodium, silica and little of anything else point to feldspar, as in Chapter 9. Sodium with chloride can come from salt, from the sea, or from people.
 - *How long it had.* In a wide crack of a limestone, water runs through in days or weeks. It commonly comes out before it is full. Water that seeps through fine gaps for months comes out nearly full [@hem1985].
 
-The last point needs a word that we do not have yet. What is "full", for a water with ten things in it? The next section makes a number of it.
+The last point needs a word that we do not have yet. What is "full", for a water with ten things in it? The next section turns the word into one number.
 
 ::: check chk:gwt-where-from
 @fig:gwt-check-where lists three wells in one valley. A layer of clay lies 25 m below the ground.

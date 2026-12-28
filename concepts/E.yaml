@@ -1045,14 +1045,14 @@
     vi: tầng chứa nước
   forms:
     en: [aquifers]
-  home: E4/11-water-underground
+  home: E4/11-water-underground/01-a-stone-full-of-water
 - id: saturation-index
   term:
     en: saturation index
     vi: chỉ số bão hoà
   forms:
     en: [saturation indices]
-  home: E4/11-water-underground
+  home: E4/11-water-underground/02-enough-or-too-much
   prerequisites: [solubility-product]
 - id: ore-deposit
   term:

@@ -52,7 +52,7 @@ Table: Computed with concentrations in the place of activities. Real waters hold
 
 Now to your letter. A hundred times the pressure of the open air is 0.042 bar. There the water holds 224 mg of calcite in a litre, and in the open air 49. That is 4.6 times as much, so B was right.
 
-Why so little? Each step of the reaction makes one $\ce{Ca^2+}$ and two $\ce{HCO3-}$. When the water gets fuller, *both* get in the way of the next step. For the gas alone to balance that, it has to grow as the third power. Written out, with $P$ for the pressure of the gas,
+Why so little? Each step of the reaction makes one $\ce{Ca^2+}$ and two $\ce{HCO3-}$. When the water gets fuller, *both* get in the way of the next step. If only the gas can balance that, it has to grow as the third power. Written out, with $P$ for the pressure of the gas,
 $$ [\ce{Ca^2+}] = \sqrt[3]{\frac{K\,P}{4}} , \qquad \text{in mg/L about } 258\,\sqrt[3]{P/\qty{1}{bar}} . $$ {#eq:gwt-calcite-with-gas}
 This is @eq:sto-cube again. It holds for water that has met calcite and the gas and nothing else.
 

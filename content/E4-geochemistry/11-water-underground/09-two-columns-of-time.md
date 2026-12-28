@@ -42,7 +42,7 @@ Table: Sea and river from [@hem1985], Tables 2 and 3. The last column is that of
 5. *The second column.* Mark the five times of the older table *under* the line.
 6. *Measure.* For sodium, magnesium, potassium, calcium and silica measure how far the mark below the line lies from the slip above it, in centimetres, and to which side.
 7. *One fault?* Suppose that we took a wrong flow for the rivers of the Earth. How would all the slips move then? Can such a move bring all five to their marks?
-8. *Many faults.* Now leave the flow as it is, and change the river instead. How much sodium, magnesium, potassium and calcium would a litre of river water need to have, to give the older times?
+8. *Many faults.* Now leave the flow as it is, and change the river instead. How much sodium, magnesium, potassium and calcium would a litre of the river need to have, to give the older times?
 
 :::
 
