@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
-<!-- figure t3-10-check-solve-a-loop from figs/T3/t3-10-check-solve-a-loop.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-check-solve-a-loop", "source": "figs/T3/t3-10-check-solve-a-loop.py", "function": "fig", "labels": [], "sha256": "9368db366a8435cdb401b04d55c9af7921e9aadd4e0d2fe5aa22ffb8c6598b81", "kind": "drawing", "alt": "A power station and a water works. One kilowatt hour needs 0.2 cubic metres of water. One cubic metre of water needs 0.5 kilowatt hours. A town takes 9 kilowatt hours and no water."}</metadata>
+<!-- figure t3-10-check-solve-a-loop from figs/T3/t3-10-check-solve-a-loop.py, function fig; fig:lca-check-loop -->
+<metadata id="m3-figure">{"name": "t3-10-check-solve-a-loop", "source": "figs/T3/t3-10-check-solve-a-loop.py", "function": "fig", "labels": ["fig:lca-check-loop"], "sha256": "9368db366a8435cdb401b04d55c9af7921e9aadd4e0d2fe5aa22ffb8c6598b81", "kind": "drawing", "alt": "A power station and a water works. One kilowatt hour needs 0.2 cubic metres of water. One cubic metre of water needs 0.5 kilowatt hours. A town takes 9 kilowatt hours and no water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t4-03-three-views-a-reformer from figs/T4/t4-03-three-views-a-reformer.py, function way; fig:rfm-three-views -->
-<metadata id="m3-figure">{"name": "t4-03-three-views-a-reformer", "source": "figs/T4/t4-03-three-views-a-reformer.py", "function": "way", "labels": ["fig:rfm-three-views"], "sha256": "f9132b6392977b5d88c2431ae7dcba932e0bb94b57b36f0842f0d50fa00e6bd7", "kind": "three-views", "alt": "Three views of a reformer. What you see: a furnace with flames between upright tubes, gas and steam go in at the top, hot gas comes out below. What the molecules do: one methane and one water at a nickel surface become one carbon monoxide and three hydrogen. What the account says: two moles become four, and 206 kilojoules go in for each mole of methane."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-three-views-a-reformer", "source": "figs/T4/t4-03-three-views-a-reformer.py", "function": "way", "labels": ["fig:rfm-three-views"], "sha256": "86d3c5f4efe923fb519f2cf147041fc82e6dda82e413afd4e6b58a95cfd47ade", "kind": "three-views", "alt": "Three views of a reformer. What you see: a furnace with flames between upright tubes, gas and steam go in at the top, hot gas comes out below. What the molecules do: one methane and one water at a nickel surface become one carbon monoxide and three hydrogen. What the account says: two moles become four, and 206 kilojoules go in for each mole of methane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t4-02-a-vessel-and-its-skin from figs/T4/t4-02-a-vessel-and-its-skin.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-a-vessel-and-its-skin", "source": "figs/T4/t4-02-a-vessel-and-its-skin.py", "function": "views", "labels": [], "sha256": "9b57d1d15697d20a960967b7307ee1a0a8ce0fc33d105c760e8d945b51751a31", "kind": "drawing", "alt": "On the left eight small tanks, on the right one tank that is twice as wide and twice as high. Both hold the same volume. A bar below shows the wall: 8 parts for the small tanks and 4 parts for the large one."}</metadata>
+<!-- figure t4-02-a-vessel-and-its-skin from figs/T4/t4-02-a-vessel-and-its-skin.py, function views; fig:fed-vessel-and-skin -->
+<metadata id="m3-figure">{"name": "t4-02-a-vessel-and-its-skin", "source": "figs/T4/t4-02-a-vessel-and-its-skin.py", "function": "views", "labels": ["fig:fed-vessel-and-skin"], "sha256": "b5cf4b577accfb43c5809c1f26ab960b19b22e850e40e45351722ac48908fa5e", "kind": "drawing", "alt": "On the left eight small tanks, on the right one tank that is twice as wide and twice as high. Both hold the same volume. A bar below shows the wall: 8 parts for the small tanks and 4 parts for the large one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

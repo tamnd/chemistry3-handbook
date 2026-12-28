@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t4-04-synthesis-loop from figs/T4/t4-04-synthesis-loop.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-synthesis-loop", "source": "figs/T4/t4-04-synthesis-loop.py", "function": "way", "labels": [], "sha256": "7f7467dc276a4e4dfa3c5c3f1862e703088fa1cded8ca8af59663f6eb5bdc2c3", "kind": "drawing", "alt": "A flow sheet of the loop. Fresh gas goes through a compressor and joins the gas that comes back. Both enter the converter, where 15 percent of the gas reacts. After the converter come the cooler, which takes heat out, and the separator, from which liquid ammonia leaves below. The rest of the gas goes back above, through a fan, and a small purge leaves."}</metadata>
+<!-- figure t4-04-synthesis-loop from figs/T4/t4-04-synthesis-loop.py, function way; fig:hab-loop -->
+<metadata id="m3-figure">{"name": "t4-04-synthesis-loop", "source": "figs/T4/t4-04-synthesis-loop.py", "function": "way", "labels": ["fig:hab-loop"], "sha256": "7c6ae62a40dda648440d3e707af27fe15c2930300770508153ec2a7cdd515de8", "kind": "drawing", "alt": "A flow sheet of the loop. Fresh gas goes through a compressor and joins the gas that comes back. Both enter the converter, where 15 percent of the gas reacts. After the converter come the cooler, which takes heat out, and the separator, from which liquid ammonia leaves below. The rest of the gas goes back above, through a fan, and a small purge leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

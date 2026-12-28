@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-04-one-bed-too-hot from figs/T4/t4-04-one-bed-too-hot.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-one-bed-too-hot", "source": "figs/T4/t4-04-one-bed-too-hot.py", "function": "way", "labels": [], "sha256": "d522f29e17c877db87c3cd02eae5f4cf9e681f954561c5cb1d595585516d2a16", "kind": "graph", "alt": "A graph of the ammonia in percent against the temperature. The gas starts at 400 degrees Celsius with 3 percent of ammonia and warms itself along a rising line. At 535 degrees and 11.5 percent the line meets the falling line of equilibrium, and there it stops, however long the bed is."}</metadata>
+<!-- figure t4-04-one-bed-too-hot from figs/T4/t4-04-one-bed-too-hot.py, function way; fig:hab-one-bed -->
+<metadata id="m3-figure">{"name": "t4-04-one-bed-too-hot", "source": "figs/T4/t4-04-one-bed-too-hot.py", "function": "way", "labels": ["fig:hab-one-bed"], "sha256": "5feae3cc1862a442ace5fb318226b6cb99f802045929fac659ab404696526334", "kind": "graph", "alt": "A graph of the ammonia in percent against the temperature. The gas starts at 400 degrees Celsius with 3 percent of ammonia and warms itself along a rising line. At 535 degrees and 11.5 percent the line meets the falling line of equilibrium, and there it stops, however long the bed is."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure t4-10-error-most-stable-product from figs/T4/t4-10-error-most-stable-product.py, function views; fig:ole-error-most-stable-product -->
-<metadata id="m3-figure">{"name": "t4-10-error-most-stable-product", "source": "figs/T4/t4-10-error-most-stable-product.py", "function": "views", "labels": ["fig:ole-error-most-stable-product"], "sha256": "d34c4bd1bd4f2778cc54b449f7fd462d2f9338c00d4e27b3dc0cbd946ba65570", "kind": "graph", "alt": "Two panels. Left one smooth slope from ethene and oxygen down to carbon dioxide and water. Right a low hill leads to a first valley at minus 105 kilojoules per mole, the ring, from which an arrow takes the ring out. A higher hill stands before the deep valley at minus 1323."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-error-most-stable-product", "source": "figs/T4/t4-10-error-most-stable-product.py", "function": "views", "labels": ["fig:ole-error-most-stable-product"], "sha256": "f10527b51f7523732bfe9305f9d373ada624621e1145159d2496b865b91eac42", "kind": "graph", "alt": "Two panels. Left one smooth slope from ethene and oxygen down to carbon dioxide and water. Right a low hill leads to a first valley at minus 105 kilojoules per mole, the ring, from which an arrow takes the ring out. A higher hill stands before the deep valley at minus 1323."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

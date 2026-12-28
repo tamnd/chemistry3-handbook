@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure t4-04-error-heat-gives-more from figs/T4/t4-04-error-heat-gives-more.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-error-heat-gives-more", "source": "figs/T4/t4-04-error-heat-gives-more.py", "function": "way", "labels": [], "sha256": "bcf6225d101ce782cc73edbd2ff24da8214e1b6d719c020861f10cec3b54b983", "kind": "graph", "alt": "Two small graphs of ammonia against temperature. Left, crossed out: a curve that rises with heat. Right: the ammonia at equilibrium at 200 bar, which falls from 61 percent at 300 degrees Celsius to 7 percent at 600."}</metadata>
+<!-- figure t4-04-error-heat-gives-more from figs/T4/t4-04-error-heat-gives-more.py, function way; fig:hab-error-heat -->
+<metadata id="m3-figure">{"name": "t4-04-error-heat-gives-more", "source": "figs/T4/t4-04-error-heat-gives-more.py", "function": "way", "labels": ["fig:hab-error-heat"], "sha256": "cfcca05f6a12dffd71665c8e17e6cd97f518593f7299d573917471fd6077ef5a", "kind": "graph", "alt": "Two small graphs of ammonia against temperature. Left, crossed out: a curve that rises with heat. Right: the ammonia at equilibrium at 200 bar, which falls from 61 percent at 300 degrees Celsius to 7 percent at 600."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

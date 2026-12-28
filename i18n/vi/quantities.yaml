@@ -1315,3 +1315,34 @@ Hamaker constant: hằng số Hamaker
 zeta potential: thế zeta
 stability ratio: tỉ số bền
 disjoining pressure of a thin film: áp suất tách của một màng mỏng
+
+# Q2 Computational Chemistry
+energy of a molecule with its nuclei at rest: năng lượng của phân tử khi các hạt nhân đứng yên
+hartree for one mole of molecules: hartree, tính cho một mol phân tử
+energy with the zero-point energy: năng lượng kể cả năng lượng điểm không
+height of a pass above the start: độ cao của đèo so với điểm đầu
+number of atoms of a molecule: số nguyên tử của một phân tử
+number of functions of a basis set: số hàm của một bộ hàm cơ sở
+equilibrium constant with pressures in bar: hằng số cân bằng theo áp suất
+slope of the energy along one coordinate: độ dốc của năng lượng theo một toạ độ
+second derivative of the energy: đạo hàm bậc hai của năng lượng
+length of a step along one coordinate: độ dài một bước theo một toạ độ
+wavenumber of a vibration: số sóng của một dao động
+imaginary wavenumber at a pass: số sóng ảo tại một đèo
+share of one shape of a molecule: tỉ phần của một cấu dạng
+relative permittivity of a solvent: hằng số điện môi tương đối của dung môi
+Gibbs energy of hydration: năng lượng Gibbs hiđrat hoá
+constant of a stretch in a force field: hằng số dãn liên kết trong trường lực
+constant of a bend in a force field: hằng số uốn góc trong trường lực
+constant of a twist in a force field: hằng số xoắn trong trường lực
+height of one part of a twist: độ cao của một thành phần xoắn
+depth of the pair potential: độ sâu của thế cặp
+size of a ball in the pair potential: kích thước quả cầu trong thế cặp
+time step of a simulation: bước thời gian của mô phỏng
+charge that a rule gives to an atom: điện tích mà một quy tắc gán cho nguyên tử
+shielding of a nucleus: độ chắn từ của một hạt nhân
+scale factor of a wavenumber: hệ số hiệu chỉnh số sóng
+computed value minus reference: giá trị tính trừ giá trị tham chiếu
+mean error: sai số trung bình
+mean absolute error: sai số tuyệt đối trung bình
+root of the mean square of the errors: căn của trung bình bình phương sai số

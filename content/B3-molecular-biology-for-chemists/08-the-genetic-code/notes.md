@@ -13,7 +13,7 @@ Before the experiments there was a club. George Gamow founded it in 1954. It had
 ## Loose ends
 
 - *What we read.* Of the paper on the filter and of the studies on the order of the table we read the abstracts and not the whole texts [@nirenbergleder1964; @haighurst1991; @freeland1998]. The same is true for the enzyme with two pockets [@nureki1998] and for the paper on the entry 1EHZ [@shimoore2000]. The two papers of 1961 we know by their titles only. Their story comes from Nirenberg's lecture and from encyclopaedia pages, as does the rest of the history.
-- *A million tables.* The numbers 2.03, 2.58 and 3210 come from our own program, and no second person has checked them. Another property of the side chains gives another count. With the square of each step we got 7966 in place of 3210.
+- *A million tables.* The numbers 2.03, 2.58 and 3011 come from our own program. A second program, written without a look at the first, dealt out 20 million tables. It found 2.03 and 2.58 too, and 3080 good tables in each million. No person has checked the two. Another property of the side chains gives another count. With the square of each step we got 7739 in place of 3011.
 - *The 7 nm.* We measured them ourselves in the entry 1EHZ [@pdb1ehz]. A transfer RNA in water moves, and so its ends do too.
 - *The name of the second look.* When a cell pays energy for a second chance to throw out what is wrong, one speaks of *kinetic proofreading* [@wikipediaproofreading2026]. It comes with its sums in Chapter 9.
 - *One for all.* We show one transfer RNA, the one for phenylalanine in yeast. It has 76 units, and others have up to about 90 [@wikipediatrna2026]. The form of an L is common to them, and the details are not.

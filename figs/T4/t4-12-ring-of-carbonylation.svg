@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.51pt" height="240.39pt" viewBox="0 0 365.51 240.39">
 <!-- figure t4-12-ring-of-carbonylation from figs/T4/t4-12-ring-of-carbonylation.py, function way; fig:mtl-ring-of-carbonylation -->
-<metadata id="m3-figure">{"name": "t4-12-ring-of-carbonylation", "source": "figs/T4/t4-12-ring-of-carbonylation.py", "function": "way", "labels": ["fig:mtl-ring-of-carbonylation"], "sha256": "a1786aeea49b0c89980d2da3236bd7d0da4102ddaa6bbcd7e4f0c009958dd5b6", "kind": "mechanism", "alt": "Two rings. The large ring has four states of the rhodium with the numbers 16, 18, 16 and 18 in circles. Step 1: methyl iodide comes in. Step 2: the methyl group moves over. Step 3: carbon monoxide comes in. Step 4: acetyl iodide leaves. The small ring on the left is the iodine: acetyl iodide with water gives acetic acid and hydrogen iodide, and hydrogen iodide with methanol gives methyl iodide and water."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-ring-of-carbonylation", "source": "figs/T4/t4-12-ring-of-carbonylation.py", "function": "way", "labels": ["fig:mtl-ring-of-carbonylation"], "sha256": "e12a7470f9c5929c7618b44f18e316c3d9fc4ce2a06cbe316b24b51daa23b5f7", "kind": "mechanism", "alt": "Two rings. The large ring has four states of the rhodium with the numbers 16, 18, 16 and 18 in circles. Step 1: methyl iodide comes in. Step 2: the methyl group moves over. Step 3: carbon monoxide comes in. Step 4: acetyl iodide leaves. The small ring on the left is the iodine: acetyl iodide with water gives acetic acid and hydrogen iodide, and hydrogen iodide with methanol gives methyl iodide and water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t4-12-bed-with-cold-gas from figs/T4/t4-12-bed-with-cold-gas.py, function way; fig:mtl-bed-with-cold-gas -->
-<metadata id="m3-figure">{"name": "t4-12-bed-with-cold-gas", "source": "figs/T4/t4-12-bed-with-cold-gas.py", "function": "way", "labels": ["fig:mtl-bed-with-cold-gas"], "sha256": "2012d4014e6e615509285e397d4127ba515e42f912f415247557bcc7083452c6", "kind": "apparatus", "alt": "Two reactors as an idea. Left a tower with four layers of grains. Warm gas goes in at the top, cold gas is let in between the layers, and gas with methanol leaves below. Right a wide vessel with upright tubes full of grains. Gas goes down through the tubes. Water stands around them, bubbles rise in it, and steam leaves at the side near the top."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-bed-with-cold-gas", "source": "figs/T4/t4-12-bed-with-cold-gas.py", "function": "way", "labels": ["fig:mtl-bed-with-cold-gas"], "sha256": "33f4543dc09dea087539ab1b8ac40c974a9a910b19815d695efb8fde28007131", "kind": "apparatus", "alt": "Two reactors as an idea. Left a tower with four layers of grains. Warm gas goes in at the top, cold gas is let in between the layers, and gas with methanol leaves below. Right a wide vessel with upright tubes full of grains. Gas goes down through the tubes. Water stands around them, bubbles rise in it, and steam leaves at the side near the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

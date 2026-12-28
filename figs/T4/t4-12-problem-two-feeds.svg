@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t4-12-problem-two-feeds from figs/T4/t4-12-problem-two-feeds.py, function way; fig:mtl-problem-two-feeds -->
-<metadata id="m3-figure">{"name": "t4-12-problem-two-feeds", "source": "figs/T4/t4-12-problem-two-feeds.py", "function": "way", "labels": ["fig:mtl-problem-two-feeds"], "sha256": "0e8e6a57657f6757d5826e96f983a3a94c63e017b53e82394fbfbd27c8166e33", "kind": "graph", "alt": "Four columns of the same height for 100 carbon atoms, with 0, 10, 70 and 100 percent of carbon dioxide in the feed. The part that is methanol at the end shrinks from 52 to 50, 26 and 16. The part that is monoxide is 48, 41, 14 and 8. The rest is dioxide: 0, 10, 60 and 75."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-problem-two-feeds", "source": "figs/T4/t4-12-problem-two-feeds.py", "function": "way", "labels": ["fig:mtl-problem-two-feeds"], "sha256": "b51675fdfe86a22052ed5c0d7b81c7b61da8598c0fd7769647c9972c6ca334ef", "kind": "graph", "alt": "Four columns of the same height for 100 carbon atoms, with 0, 10, 70 and 100 percent of carbon dioxide in the feed. The part that is methanol at the end shrinks from 52 to 50, 26 and 16. The part that is monoxide is 48, 41, 14 and 8. The rest is dioxide: 0, 10, 60 and 75."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

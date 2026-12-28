@@ -31,7 +31,7 @@ Each card is one balanced sum. Eight cards have a reagent that is used up, and e
 
 You know most of the products. Sorbitol and xylitol sweeten chewing gum, menthol smells of mint, vanillin of vanilla, acetic acid makes vinegar sour, gluconic acid is in honey, and cyclohexanol is a step on the road to nylon.
 
-*What the labels say.* The reagents of the cards are no kitchen goods [@pubchemghs2026]. Manganese dioxide, MnO₂, is harmful when one swallows or breathes it. Manganese sulfate, MnSO₄, can harm the body over a long time, and it is toxic to life in water. Sodium borohydride, NaBH₄, gives off a burning gas with water and is toxic. Sulfuric acid and sodium hydroxide, NaOH, burn the skin. Hydrogen burns easily, and oxygen makes every fire worse.
+*What the labels say.* The reagents of the cards are no kitchen goods [@pubchemghs2026]. Manganese dioxide, MnO₂, is harmful when one swallows or breathes it. Manganese sulfate, MnSO₄, can harm the body over a long time, and it is toxic to life in water. Sodium borohydride, NaBH₄, gives off a burning gas with water and is toxic. Sulfuric acid and sodium hydroxide, NaOH, burn the skin. Hydrogen, ethene and ethanol burn easily, and oxygen makes every fire worse. Pure acetic acid burns the skin, and it can catch fire too.
 
 Molar masses in g/mol, for a quick sum:
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t4-07-follow-the-grid from figs/T4/t4-07-follow-the-grid.py, function f; fig:brn-grid -->
-<metadata id="m3-figure">{"name": "t4-07-follow-the-grid", "source": "figs/T4/t4-07-follow-the-grid.py", "function": "f", "labels": ["fig:brn-grid"], "sha256": "b7fa5bc9eeda637b3789205524ea46a5c32204872f4097cd404e7dc7c0f7d566", "kind": "graph", "alt": "Two graphs over the 24 hours of a day. Above, the price of electricity: 8 hours at 20, 8 hours at 70, 8 hours at 140 euros for a megawatt-hour. Below, the current: a dashed line always at 5, and a stepped line at 7, 5 and 3 kiloamperes for each square metre. At the right: steady 1943 kilowatt-hours and 149 euros for a tonne of soda, following 1979 kilowatt-hours and 115 euros."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-follow-the-grid", "source": "figs/T4/t4-07-follow-the-grid.py", "function": "f", "labels": ["fig:brn-grid"], "sha256": "e02bee3bc63350325422bd4e423550071383a428b7842b2336b5fdbb5c9cad69", "kind": "graph", "alt": "Two graphs over the 24 hours of a day. Above, the price of electricity: 8 hours at 20, 8 hours at 70, 8 hours at 140 euros for a megawatt-hour. Below, the current: a dashed line always at 5, and a stepped line at 7, 5 and 3 kiloamperes for each square metre. At the right: steady 1943 kilowatt-hours and 149 euros for a tonne of soda, following 1979 kilowatt-hours and 115 euros."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

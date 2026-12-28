@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-02-three-views-a-feedstock from figs/T4/t4-02-three-views-a-feedstock.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-three-views-a-feedstock", "source": "figs/T4/t4-02-three-views-a-feedstock.py", "function": "views", "labels": [], "sha256": "ef4a8b36105690cc0a7f637330660a22386fe736332da08fbd1b39588e8ccf74", "kind": "three-views", "alt": "Three panels. What you see: a round tank with a truck beside it. What is in it: five chains with five to nine carbon atoms. What you write: naphtha gives ethene, C2H4, and other things."}</metadata>
+<!-- figure t4-02-three-views-a-feedstock from figs/T4/t4-02-three-views-a-feedstock.py, function views; fig:fed-three-views-a-feedstock -->
+<metadata id="m3-figure">{"name": "t4-02-three-views-a-feedstock", "source": "figs/T4/t4-02-three-views-a-feedstock.py", "function": "views", "labels": ["fig:fed-three-views-a-feedstock"], "sha256": "4924261897ecc6faf83a7d5fe81f4cfed5d2a4ee2b189d08353009b67f832718", "kind": "three-views", "alt": "Three panels. What you see: a round tank with a truck beside it. What is in it: five chains with five to nine carbon atoms. What you write: naphtha gives ethene, C2H4, and other things."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
