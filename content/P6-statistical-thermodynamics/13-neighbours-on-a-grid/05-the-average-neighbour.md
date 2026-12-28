@@ -61,7 +61,7 @@ The difference between the two densities takes the place of $m$. From the data o
 | 303.17 | 0.958 | 0.246 |
 
 *Find the power.* If the difference grows like (distance)$^{p}$, then
-$$ p = \frac{\ln(0.761/0.246)}{\ln(24.09/0.958)} = \frac{1.13}{3.22} = 0.35. $$
+$$ p = \frac{\ln(\qty{0.761}{}/\qty{0.246}{})}{\ln(\qty{24.09}{}/\qty{0.958}{})} = \frac{\qty{1.13}{}}{\qty{3.22}{}} = \qty{0.35}{}. $$
 
 *Look back.* This is far from 1/2 and near to 0.33. The grid in space, a toy that knows nothing of carbon and oxygen, comes closer than each theory with an average neighbour.
 :::
