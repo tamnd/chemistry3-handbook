@@ -36,7 +36,7 @@ def off_falls_a_purine(c):
     free.draw(c, ink="#9CA3AF", width=0.9, side={"N7": "right"})
     two = [(("lone", "OW"), ("bond", "OW", "C1'")), (("bond", "C1'", "O4'"), ("atom", "O4'"))]
     cation.draw(c, sign={"O4'": (-0.22, 0.24)})
-    cation.arrows(c, two, (0.2, -0.35), ends={(0, 1): (-0.12, -0.2), (1, 1): (0.05, 0.08)})
+    cation.arrows(c, two, (0.2, -0.35), ends={(0, 1): (-0.39, -0.33), (1, 1): (0.05, 0.08)})
     last = cation.push(two)
     if last.charge != {"OW": 1}:
         raise ValueError(last.charge)

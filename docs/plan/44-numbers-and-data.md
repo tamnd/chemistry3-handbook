@@ -94,7 +94,7 @@ A table from an old paper is typed twice by two different hands and compared, an
 
 | Group | Examples | Rule |
 | --- | --- | --- |
-| Open for any use, with credit | PDB, Crystallography Open Database, QM9, Wikidata (all CC0); ChEBI, OQMD, the AlphaFold Database (CC BY); US federal agencies such as NOAA, NASA, USGS | Extracts are kept in the repository. These are the default sets |
+| Open for any use, with credit | PDB, QM9, Wikidata (all CC0); the Crystallography Open Database (most files in the public domain; files from journals of the International Union of Crystallography have their own terms, so read the head of each file); ChEBI, OQMD, the AlphaFold Database (CC BY); US federal agencies such as NOAA, NASA, USGS | Extracts are kept in the repository. These are the default sets |
 | Open, with conditions | PubChem (each depositor has terms), ChEMBL and the Open Reaction Database (share-alike), MassBank (by record) | The extract keeps the licence of the source, apart from the licence of the text. A record marked non-commercial is not used |
 | Terms not confirmed | Materials Project, NMRShiftDB2, EMDB, the Active Thermochemical Tables | Linked and not copied, until a person has read the terms |
 | Free to read, not to copy | NIST Standard Reference Data (the WebBook, JANAF, CCCBDB, the kinetics database, the constants site), SDBS, the CSD | Link, and give single values with a citation where the terms allow it. The free grant of NIST for its other data does not hold for these |

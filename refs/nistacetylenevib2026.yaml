@@ -1,0 +1,11 @@
+key: nistacetylenevib2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Acetylene, vibrational energy levels"
+publisher: "National Institute of Standards and Technology"
+year: 2026
+url: "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74862&Mask=800"
+accessed: 2026-12-27
+open: true
+note: "The table of T. Shimanouchi (1972) for the gas. In the infrared: 3289 and 730 per centimetre, the second one very strong. Only in Raman light: 3374, 1974 and 612. The year is the year of reading."
+uses:
+  P5/14: "The strong places of acetylene, in bottle C and on the cards of the lab."

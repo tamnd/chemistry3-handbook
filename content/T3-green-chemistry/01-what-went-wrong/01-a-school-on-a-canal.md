@@ -16,7 +16,7 @@ Love Canal was to be the heart of a model city. In the 1890s a man named William
 The ditch, the school and the streets with the first two rows of houses. Drawn by us from descriptions, and only roughly to scale [@wikipedialovecanal2026].
 :::
 
-From 1942 a chemical company used the ditch for its waste. A ditch in dense clay looks like a good bathtub, and few people lived there [@zuesse1981]. About 19,800 t went in, much of it in steel drums. In 1953 the ditch was full. It got a lid of clay, and grass grew on it.
+From 1942 a chemical company used a part of the ditch, about 1 km long, for its waste [@zuesse1981]. A ditch in dense clay looks like a good bathtub, and few people lived there [@zuesse1981]. About 19,800 t went in, much of it in steel drums. In 1953 the ditch was full. It got a lid of clay, and grass grew on it.
 
 The town needed schools. The school board looked for land, and it wanted this field. In April 1953 the company gave it away for one dollar. In the contract stood that the ground was filled with waste from the making of chemicals. The buyer took all the risk [@zuesse1981].
 

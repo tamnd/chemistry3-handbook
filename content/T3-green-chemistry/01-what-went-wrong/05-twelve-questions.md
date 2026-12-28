@@ -10,7 +10,7 @@ One question was missing at the canal, one in the engine and one in the kitchen.
 A small book, two authors, and an office that gave prizes. The faces are not portraits.
 :::
 
-Paul Anastas worked in the environment office of the United States, and John Warner in the laboratory of a maker of instant film. Their book had twelve short rules [@wikipediagreenchemistry2026]. The office did something new with them. For twenty years it had written limits and collected fines. Since 1996 it has also given *prizes*, to firms and groups that changed a product or a process so that less harm arises [@epachallenge2026].
+Paul Anastas worked in the environment office of the United States, and John Warner in the laboratory of a maker of instant film. Their book had twelve short rules [@wikipediagreenchemistry2026]. The office did something new with them. For more than twenty years it had written limits and collected fines. Since 1996 it has also given *prizes*, to firms and groups that changed a product or a process so that less harm arises [@epachallenge2026].
 
 A fine tells you what you may not do. A prize shows that it can be done, and by whom.
 

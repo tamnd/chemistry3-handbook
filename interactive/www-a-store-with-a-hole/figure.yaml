@@ -38,8 +38,8 @@ say:
     en: "The filling has ended, and the store runs out in its own time."
     vi: "Đã ngừng đổ, và kho cạn dần theo nhịp của riêng nó."
   slow:
-    en: "The leak is slow. In the year 100 more than half is still there."
-    vi: "Rò rỉ chậm. Đến năm 100 vẫn còn hơn một nửa."
+    en: "In the year 100 more than half is still there."
+    vi: "Đến năm 100 vẫn còn hơn một nửa."
 checks:
   - in: {leak: 3, last: 30}
     out: {store: 19966.4310486, out: 598.992931457, half: 22.7565730628, left: 11.8582717502, say: after}

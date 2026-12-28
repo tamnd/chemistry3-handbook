@@ -1,0 +1,50 @@
+# B3, chapter 10. The entry 1EFA: the atoms CA of the two chains of the lac repressor (328 and 330), the 33 phosphorus atoms of the DNA and the middles of the two small molecules in the
+# pockets, from data/B3/repressor-on-dna/extract/places.csv. The axis of the DNA is x. The still picture is figs/B3/b3-10-turn-repressor-on-dna.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: along
+    label: {en: "Angle between your view and the DNA", vi: "Góc giữa hướng nhìn và DNA"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "The DNA lies across your view. Two heads touch it, one turn of the helix apart. Now turn until the DNA points at you."
+    vi: "DNA nằm ngang tầm nhìn. Hai đầu chạm vào nó, cách nhau một vòng xoắn. Giờ hãy xoay cho đến khi DNA chỉ về phía bạn."
+  between:
+    en: "Turn on until the DNA points at you."
+    vi: "Xoay tiếp cho đến khi DNA chỉ về phía bạn."
+  along:
+    en: "You look along the DNA. The protein stands on one side of it, and both pockets are 46 Å above its axis."
+    vi: "Bạn nhìn dọc theo DNA. Protein đứng ở một phía của nó, và cả hai túi nằm cao hơn trục DNA 46 Å."
+  above:
+    en: "You look from the top or from below. The two bodies lie side by side across the DNA."
+    vi: "Bạn nhìn từ trên hoặc từ dưới. Hai thân nằm cạnh nhau, vắt ngang DNA."
+# The angle is that between two lines: its cosine is cos(tilt) times the sine of the turn, without the sign. Computed again in Python.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {along: 90.0, say: side}
+  - in: {turn: 45, tilt: 0}
+    out: {along: 45.00000000000001, say: between}
+  - in: {turn: 90, tilt: 0}
+    out: {along: 0.0, say: along}
+  - in: {turn: -75, tilt: 10}
+    out: {along: 17.963860129831367, say: along}
+  - in: {turn: 30, tilt: 40}
+    out: {along: 67.478987881889, say: between}
+  - in: {turn: 0, tilt: 90}
+    out: {along: 90.0, say: above}
+  - in: {turn: -180, tilt: -70}
+    out: {along: 90.0, say: above}

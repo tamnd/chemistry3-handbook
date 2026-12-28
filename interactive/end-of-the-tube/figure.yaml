@@ -1,0 +1,59 @@
+# T4, chapter 9. Ethane that becomes ethene, and ethene that becomes soot, against the time in the tube, at 2 bar with half a molecule of steam for each ethane.
+# The rate constant of ethane is the one of the chapter (4.5e13 /s, 272 kJ/mol). The rate constant of the soot is invented (1.6e9 /s, 200 kJ/mol).
+# The check values come from figs/T4/_t4_09.py with the same steps; steps twenty times shorter agree to eight digits. The still picture is figs/T4/t4-09-stop-in-time.py.
+inputs:
+  - key: c
+    label: {en: "Temperature in °C", vi: "Nhiệt độ, °C"}
+    min: 750
+    max: 950
+    step: 10
+    start: 850
+  - key: t
+    label: {en: "End of the tube after, s", vi: "Khí ra khỏi ống sau, s"}
+    min: 0.01
+    max: 1
+    step: 0.01
+    start: 0.5
+readout:
+  - key: ethane
+    label: {en: "Ethane at the end, %", vi: "Ethane ở cuối ống, %"}
+    digits: 1
+  - key: ethene
+    label: {en: "Ethene at the end, %", vi: "Ethene ở cuối ống, %"}
+    digits: 1
+  - key: soot
+    label: {en: "Lost to soot, %", vi: "Mất thành muội, %"}
+    digits: 1
+  - key: best
+    label: {en: "Most ethene after, s", vi: "Nhiều ethene nhất sau, s"}
+    digits: 2
+say:
+  slow:
+    en: "At this heat ethene still grows after a whole second. The tube would have to be longer."
+    vi: "Ở nhiệt độ này, lượng ethene vẫn tăng sau cả một giây. Ống phải dài hơn."
+  early:
+    en: "The tube ends too early. Much ethane goes through unchanged."
+    vi: "Ống kết thúc quá sớm. Nhiều ethane đi qua mà chưa phản ứng."
+  good:
+    en: "The tube ends near the top of the hill."
+    vi: "Ống kết thúc gần đỉnh của đường ethene."
+  late:
+    en: "The tube ends too late. Ethene that was ready has turned into soot."
+    vi: "Ống kết thúc quá muộn. Ethene đã tạo ra lại biến thành muội."
+checks:
+  - in: {c: 850, t: 0.25}
+    out: {ethane: 20.48654749, ethene: 68.79170815, soot: 10.72174435, best: 0.226, say: good}
+  - in: {c: 850, t: 0.5}
+    out: {ethane: 17.45366325, ethene: 58.96543014, soot: 23.58090661, best: 0.226, say: late}
+  - in: {c: 850, t: 0.05}
+    out: {ethane: 61.22605941, ethene: 37.93743131, soot: 0.8365092787, best: 0.226, say: early}
+  - in: {c: 800, t: 0.7}
+    out: {ethane: 32.95441369, ethene: 58.05144676, soot: 8.994139548, best: 0.685, say: good}
+  - in: {c: 900, t: 0.08}
+    out: {ethane: 13.45223909, ethene: 77.10909144, soot: 9.438669467, best: 0.078, say: good}
+  - in: {c: 950, t: 1}
+    out: {ethane: 0.1945941674, ethene: 1.482792686, soot: 98.32261315, best: 0.0285, say: late}
+  - in: {c: 750, t: 1}
+    out: {ethane: 60.84739954, ethene: 36.98827829, soot: 2.164322166, best: 1, say: slow}
+  - in: {c: 800, t: 0.2}
+    out: {ethane: 61.34457811, ethene: 37.41631843, soot: 1.239103458, best: 0.685, say: early}

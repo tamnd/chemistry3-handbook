@@ -1,6 +1,8 @@
 # I2, chapter 3. The ion [Co(en)3]3+ from the record 2200710 of the Crystallography Open Database, as in data/I2/complex-distances/extract/places.csv, with
 # the axis of the three blades toward the reader. The hydrogen atoms are left out. The mirror image is computed. An atom counts as covered when it is
 # less than 60 pm from an atom of the same kind of the left ion. The checks come from a second program in another language, over all turns and tilts.
+# Source of the places: entry 2200710 of the Crystallography Open Database, from the article of R. Matsuki, M. Shiro, T. Asahi and H. Asai, Acta Crystallographica E 57, 2001, pages m448 to m450, doi 10.1107/S1600536801015008.
+# Licence of the places: not the licence of this book. The file says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
 uses: space
 inputs:
   - key: image

@@ -14,15 +14,15 @@ $$ H(T) = H(298.15\ \mathrm{K})\;\exp\!\left[B\left(\frac{1}{T} - \frac{1}{298.1
 | Substance | $H$ in mol/(m³ Pa) | $B$ in K |
 | --- | ---: | ---: |
 | helium | 0.0000039 | 15 |
-| nitrogen | 0.0000064 | 1,300 |
-| oxygen | 0.000013 | 1,500 |
-| methane | 0.000014 | 1,600 |
-| carbon dioxide | 0.00034 | 2,300 |
-| sulfur dioxide | 0.013 | 2,900 |
-| propanone | 0.27 | 5,500 |
-| ammonia | 0.59 | 4,200 |
-| ethanol | 1.9 | 6,400 |
-| ethanoic acid | 40 | 6,200 |
+| nitrogen | 0.0000064 | 1300 |
+| oxygen | 0.000013 | 1500 |
+| methane | 0.000014 | 1600 |
+| carbon dioxide | 0.00034 | 2300 |
+| sulfur dioxide | 0.013 | 2900 |
+| propanone | 0.27 | 5500 |
+| ammonia | 0.59 | 4200 |
+| ethanol | 1.9 | 6400 |
+| ethanoic acid | 40 | 6200 |
 
 The constants count the dissolved molecules only, and not the ions that some of them make in water. Read the second digit of each as a guess.
 
@@ -50,15 +50,15 @@ Cover this part until you have your own table.
 | carbon dioxide | 0.84 | 99.6 |
 | sulfur dioxide | 32 | 86 |
 | propanone | 670 | 23 |
-| ammonia | 1,460 | 12 |
-| ethanol | 4,700 | 4.1 |
+| ammonia | 1460 | 12 |
+| ethanol | 4700 | 4.1 |
 | ethanoic acid | 99,000 | 0.20 |
 
 *Three groups.* If you draw the borders at 90 and 10 percent, the water decides for five gases, the gas film decides for two, and three stand between. The ratio $s$ runs over seven powers of ten, and the change from one side to the other happens within two of them. So a rough value of $s$ is good enough in most cases.
 
 *The most even one* is propanone, with 23 percent in the water and $k_\mathrm{o}$ = 0.015 m/s. Sulfur dioxide is nearly as even, on the other side.
 
-*Cold water.* At 5 °C $s$ is 1.4 for carbon dioxide, 2,350 for propanone and 3,760 for ammonia. The shares of the water film fall to 99.3, 7.8 and 5.0 percent. So propanone and ammonia go over to the group in which the gas film decides. Carbon dioxide stays. Its tower gets smaller all the same, because $s\,k_\mathrm{w}$ has grown by the factor 1.6. We left $k_\mathrm{w}$ as it was. In real water the cold makes it smaller, and part of the gain is lost.
+*Cold water.* At 5 °C $s$ is 1.4 for carbon dioxide, 2350 for propanone and 3760 for ammonia. The shares of the water film fall to 99.3, 7.8 and 5.1 percent. So propanone and ammonia go over to the group in which the gas film decides. Carbon dioxide stays. Its tower gets smaller all the same, because $s\,k_\mathrm{w}$ has grown by the factor 1.6. We left $k_\mathrm{w}$ as it was. In real water the cold makes it smaller, and part of the gain is lost.
 
 *Helium* hardly cares for the temperature near 25 °C.
 

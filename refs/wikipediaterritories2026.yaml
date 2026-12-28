@@ -1,0 +1,11 @@
+key: wikipediaterritories2026
+type: web
+title: "Chromosome territories"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Chromosome_territories
+accessed: 2026-12-27
+open: true
+note: "Read whole; it is short."
+uses:
+  B3/03: "Each chromosome keeps to its own part of the nucleus."

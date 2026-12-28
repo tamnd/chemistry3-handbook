@@ -8,18 +8,18 @@ inputs:
     step: 1
     start: 6
   - key: t
-    label: {en: "Chosen time, as a power of ten in seconds", vi: "Thời gian chọn, lũy thừa của mười, giây"}
+    label: {en: "Chosen time, as a power of ten in seconds", vi: "Thời gian đã chọn, luỹ thừa của mười, giây"}
     min: -9
     max: 10.5
     step: 0.5
     start: -4.5
 readout:
   - key: stay
-    label: {en: "Mean stay, as a power of ten in seconds", vi: "Thời gian lưu trung bình, lũy thừa của mười, giây"}
+    label: {en: "Mean stay, as a power of ten in seconds", vi: "Thời gian ở lại trung bình, luỹ thừa của mười, giây"}
     unit: ""
     digits: 2
   - key: times
-    label: {en: "Changes at one place in the chosen time, as a power of ten", vi: "Số lần thay ở một chỗ trong thời gian đã chọn, lũy thừa của mười"}
+    label: {en: "Changes at one place in the chosen time, as a power of ten", vi: "Số lần đổi ở một chỗ trong thời gian đã chọn, luỹ thừa của mười"}
     unit: ""
     digits: 2
   - key: gone
@@ -29,13 +29,13 @@ readout:
 say:
   none:
     en: "In this time nearly all of the first water is still there. For this clock the ion is slow."
-    vi: "Trong thời gian này gần như toàn bộ nước ban đầu vẫn còn đó. Với chiếc đồng hồ này, ion là chậm."
+    vi: "Trong thời gian này, gần như toàn bộ nước ban đầu vẫn còn đó. Với chiếc đồng hồ này thì ion chậm."
   some:
     en: "Here you can watch: part of the first water has gone, and part of it is still there."
-    vi: "Ở đây có thể theo dõi: một phần nước ban đầu đã rời đi, một phần vẫn còn."
+    vi: "Ở đây bạn theo dõi được: một phần nước ban đầu đã rời đi, một phần vẫn còn."
   all:
     en: "All of the first water has gone. For this clock the ion is fast."
-    vi: "Toàn bộ nước ban đầu đã rời đi. Với chiếc đồng hồ này, ion là nhanh."
+    vi: "Toàn bộ nước ban đầu đã rời đi. Với chiếc đồng hồ này thì ion nhanh."
 # The part that has gone by another way: from the half-life, 1 - 2^(-t/half).
 checks:
   - in: {ion: 1, t: -9}

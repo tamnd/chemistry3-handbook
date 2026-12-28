@@ -24,7 +24,7 @@ def rows(*name):
 
 def check():
     table = rows("extract", "dates.csv")
-    if [(r["year"], r["source"]) for r in table] != [(r["year"], r["source"]) for r in rows("typed-again", "dates.csv")]:
+    if [(r["year"], r["source"]) for r in table] != [(r["year"], r["source"]) for r in rows("extract", "years-again.csv")]:
         fault("the two typed copies are not the same")
     years = [int(r["year"]) for r in table]
     if years != sorted(years):

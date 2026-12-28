@@ -26,7 +26,7 @@ How many molecules are over one square centimetre at 300 DU? How many grams are 
 A guess first: 3 mm of gas is hardly anything. A few grams?
 
 The sum. The layer over 1 cm² has a volume of 0.300 cm³. One mole of a gas fills 22,414 cm³ at 0 °C and 1 atm. So there are
-$$ \frac{0.300}{22{,}414}\times 6.022\times 10^{23} = 8.06\times 10^{18}\ \text{molecules over each cm}^2. $$
+$$ \frac{\qty{0.300}{}}{22{,}414}\times \qty{6.022e23}{} = \qty{8.06e18}{}\ \text{molecules over each cm}^2. $$
 Over a square metre there are ten thousand times as many, or 0.134 mol. Ozone has 48.0 g/mol, so this is 6.4 g. Above the same square metre there are ten tonnes of air (@sec:atm-what-a-pressure-weighs), which is $3.6\times 10^5$ mol. The share is $0.134/(3.6\times 10^5)$, or 0.4 ppm.
 
 *What this means:* the ozone over a square metre is as heavy as one sheet and a quarter of A4 paper. One DU is $2.69\times 10^{16}$ molecules over a square centimetre.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.27pt" viewBox="0 0 378.1 162.27">
 <!-- figure b3-12-rooms-in-one-direction from figs/B3/b3-12-rooms-in-one-direction.py, function rooms; fig:pcr-rooms -->
-<metadata id="m3-figure">{"name": "b3-12-rooms-in-one-direction", "source": "figs/B3/b3-12-rooms-in-one-direction.py", "function": "rooms", "labels": ["fig:pcr-rooms"], "sha256": "b70f229c025c289d1203733e11ff0902f6df0beb96e7b4b9f180da430a1d8c3a", "kind": "drawing", "alt": "Three rooms side by side with arrows from the first to the third. In the first clean mixtures are made, in the second the sample is added, in the third the copies are looked at. An arrow back from the third to the first is crossed out in red."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-rooms-in-one-direction", "source": "figs/B3/b3-12-rooms-in-one-direction.py", "function": "rooms", "labels": ["fig:pcr-rooms"], "sha256": "cb5a4443aadff40750bfe16f551217c8009680f75cd74878d6e82a25c04690fc", "kind": "drawing", "alt": "Three rooms side by side with arrows from the first to the third. In the first clean mixtures are made, in the second the sample is added, in the third the copies are looked at. An arrow back from the third to the first is crossed out in red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

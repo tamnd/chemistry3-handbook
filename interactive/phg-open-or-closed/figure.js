@@ -11,12 +11,12 @@ chbFigure("phg-open-or-closed", (function () {
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], vi = t.lang === "vi", hex = v.who ? BLUE : FIRE;
       function words(p, q, text, more) { out.push('<text class="lab" x="' + t.f2(p) + '" y="' + t.f2(q) + '" ' + (more || "") + ">" + text + "</text>"); }
-      function line(p, q, r, s, more) { out.push('<line class="ax" x1="' + t.f2(p) + '" y1="' + t.f2(q) + '" x2="' + t.f2(r) + '" y2="' + t.f2(s) + '" ' + (more || "") + "/>"); }
+      function line(p, q, r, s, more) { out.push('<line class="line" x1="' + t.f2(p) + '" y1="' + t.f2(q) + '" x2="' + t.f2(r) + '" y2="' + t.f2(s) + '" ' + (more || "") + "/>"); }
       var a = 0.17 * m.more / 10, dx = ARM * Math.cos(a), dy = ARM * Math.sin(a), lx = CX - dx, ly = CY + dy, rx = CX + dx, ry = CY - dy;
-      line(CX, CY, CX, 236, 'stroke-width="3"');
-      line(CX - 32, 237, CX + 32, 237, 'stroke-width="4"');
-      line(lx, ly, rx, ry, 'stroke-width="3"');
-      out.push('<circle class="ax" cx="' + CX + '" cy="' + CY + '" r="4" fill="#fff"/>');
+      line(CX, CY, CX, 236, 'style="stroke-width:3"');
+      line(CX - 32, 237, CX + 32, 237, 'style="stroke-width:4"');
+      line(lx, ly, rx, ry, 'style="stroke-width:3"');
+      out.push('<circle class="body" cx="' + CX + '" cy="' + CY + '" r="4"/>');
       // the glass with tin or calx in it
       var g = ly + 84, open = v.step === 2;
       line(lx, ly, lx, g - 52);

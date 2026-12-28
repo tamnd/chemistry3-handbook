@@ -1,0 +1,11 @@
+key: bionumbersrates2026
+type: web
+title: "Cell Biology by the Numbers: What is faster, transcription or translation?"
+publisher: "BioNumbers"
+year: 2026
+url: https://book.bionumbers.org/what-is-faster-transcription-or-translation/
+accessed: 2026-12-27
+open: true
+note: "40 to 80 letters and about 20 amino acids in a second for E. coli at its best."
+uses:
+  B3/10: "How long the first enzyme needs."

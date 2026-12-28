@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/I2-coordination-chemistry/01-werner-against-jorgensen/notes.md
-source_hash: e165c811
+source_hash: 016c3f32
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -53,4 +53,4 @@ Các muối trong chương này là những con số, những hình vẽ và nh�
 - *Alfred Werner*: ảnh chụp khoảng năm 1915, ETH-Bibliothek Zürich, Bildarchiv. Giấy phép CC BY-SA 3.0, lấy qua Wikimedia Commons. Chúng tôi đã thu nhỏ ảnh và chuyển sang các sắc xám, và bản của chúng tôi có cùng giấy phép.
 - *Trang năm 1893*: từ bài báo của Werner và Miolati [@wernermiolati1893]. Phạm vi công cộng.
 - *Các con số năm 1893* nằm trong bộ dữ liệu `werner-1893`. Một chương trình đã gõ chúng hai lần từ ảnh chụp trang giấy, và hai bản giống nhau. Chưa có người nào so chúng với trang giấy.
-- *Các tinh thể* lấy từ Crystallography Open Database, có các bản ghi thuộc phạm vi công cộng. Chúng tôi tính các khoảng cách từ ô mạng và vị trí của các nguyên tử.
+- *Các tinh thể* lấy từ Crystallography Open Database. Chúng tôi tính từng khoảng cách từ ô mạng và vị trí của các nguyên tử, và không sao chép tệp nào. Mỗi tệp có điều kiện sử dụng riêng. Các bản ghi 1520899, 1530889, 2017817 và 8000511 ghi rằng dữ liệu của chúng thuộc phạm vi công cộng. Các bản ghi 2020223, 2105524, 2106540, 2106926 và 2107224 lấy từ các tạp chí của Liên đoàn Tinh thể học Quốc tế. Các tệp ghi rằng chúng được phép dùng trong cộng đồng khoa học, với điều kiện ghi công bài báo: T. Aoyama, S. Ohba, Y. Saito và I. Bernal, Acta Crystallographica C 48, 1992, 246; J. Schefer và cộng sự, Acta Crystallographica B 54, 1998, 121; G. J. Kruger và E. C. Reynhardt, B 34, 1978, 915; S. Ohba, S. Sato và Y. Saito, B 39, 1983, 49; B. N. Figgis, E. S. Kucharski và P. A. Reynolds, B 45, 1989, 232.

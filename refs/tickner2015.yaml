@@ -1,0 +1,14 @@
+key: tickner2015
+type: article
+authors: [Joel A. Tickner, Jessica N. Schifano, Ann Blake, Catherine Rudisill, Martin J. Mulvihill]
+title: "Advancing Safer Alternatives Through Functional Substitution"
+journal: Environmental Science & Technology
+volume: 49
+number: 2
+year: 2015
+pages: "742-749"
+doi: 10.1021/es503328m
+open: false
+note: "Only the abstract was read, at Europe PMC: begin with the function of a chemical and look further than the exchange of one chemical for another."
+uses:
+  T3/02: "The idea of functional substitution."

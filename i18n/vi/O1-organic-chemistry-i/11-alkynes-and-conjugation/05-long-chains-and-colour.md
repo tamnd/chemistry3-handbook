@@ -1,7 +1,7 @@
 ---
 title: Những dãy dài và màu sắc
 source: content/O1-organic-chemistry-i/11-alkynes-and-conjugation/05-long-chains-and-colour.md
-source_hash: 30bea84b
+source_hash: 4788bf68
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

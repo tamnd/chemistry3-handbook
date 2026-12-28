@@ -1,0 +1,1 @@
+- Added: the Vietnamese tables, amino-acid card, words and credits of B1, so the volume is whole in Vietnamese.

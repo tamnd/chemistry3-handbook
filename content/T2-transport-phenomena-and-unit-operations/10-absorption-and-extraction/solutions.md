@@ -26,8 +26,8 @@ title: Answers
 :::
 
 ::: answer chk:which-side-holds-back
-1. The resistance falls from 5,050 to 5,025 s/m, so the flux grows by 0.5 percent.
-2. A spray. With $s$ = 5,000 the gas film holds back, and the gas sweeps well past small drops.
+1. The resistance falls from 5050 to 5025 s/m, so the flux grows by 0.5 percent.
+2. A spray. With $s$ = 5000 the gas film holds back, and the gas sweeps well past small drops.
 3. More pressure or colder water, so that $s\,k_\mathrm{w}$ and the wash factor grow; or a solvent that reacts. More surface helps too, but it cannot give a factor of two hundred.
 :::
 
@@ -121,7 +121,7 @@ title: Answers
 - *(a)* $\exp[2300\,(1/278.15-1/298.15)] = 1.74$. The water holds 1.74 times as much, so $K$ falls and $\Phi$ rises by this factor, to 2.61.
 - *(b)* Summer: $1/(1+1.5+1.5^2+1.5^3+1.5^4) = 7.6$ percent. Winter: the same row with 2.61 gives 1.3 percent.
 - *(c)* The wash is as good when $\Phi$ is 1.5 again. So the flow may fall to $1/1.74 = 57$ percent.
-- *(d)* The factors are 2.75 for ammonia and 1.44 for oxygen, because $B$ is 4,200 and 1,500 K. Ammonia gains more.
+- *(d)* The factors are 2.75 for ammonia and 1.44 for oxygen, because $B$ is 4200 and 1500 K. Ammonia gains more.
 :::
 
 ::: answer exr:abx-farm-at-five-bar
@@ -206,18 +206,18 @@ Write a table with the columns: multiple of the least, $\dot n_\mathrm{L}/\dot n
 :::
 
 ::: answer exr:abx-best-water
-(b) At about 1.6 times the least, with a sum near 7,180; (c) one to three percent more; (d) to about 1.4 with dear energy, and to about 2.2 with a dear tower.
+(b) At about 1.6 times the least, with a sum near 7180; (c) one to three percent more; (d) to about 1.4 with dear energy, and to about 2.2 with a dear tower.
 :::
 
 ::: solution exr:abx-best-water
 | Times the least | 1.1 | 1.2 | 1.5 | 1.6 | 2 | 3 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | height in m | 8.3 | 5.9 | 3.8 | 3.5 | 2.9 | 2.4 |
-| tower | 8,330 | 5,880 | 3,820 | 3,530 | 2,920 | 2,390 |
-| water | 2,510 | 2,740 | 3,420 | 3,650 | 4,560 | 6,840 |
-| sum | 10,840 | 8,620 | 7,240 | 7,180 | 7,480 | 9,230 |
+| tower | 8330 | 5880 | 3820 | 3530 | 2920 | 2390 |
+| water | 2510 | 2740 | 3420 | 3650 | 4560 | 6840 |
+| sum | 10,840 | 8620 | 7240 | 7180 | 7480 | 9230 |
 
-- *(b)* 1.5 gives 7,240, 1.6 gives 7,180, and 1.7 gives 7,200. The lowest point is near 1.6.
+- *(b)* 1.5 gives 7,240, 1.6 gives 7,180, and 1.7 gives 7200. The lowest point is near 1.6.
 - *(c)* At 1.4 the sum is 7,410, or 3 percent more. At 1.8 it is 7,260, or 1 percent more. The bottom is flat. To know the prices to ten percent is good enough, and it is wiser to take a little too much water than too little.
 - *(d)* With twice the price for energy the sum is lowest near 1.4. With three times the price for the tower it is lowest near 2.2. Dear energy builds high towers, and dear steel opens the tap.
 - *(e)* There the tower is the count of trays, and the "water" is the reflux with the heat for it. The curve has the same form, with an edge on the left and a slow rise on the right.

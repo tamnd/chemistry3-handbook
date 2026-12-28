@@ -1,0 +1,11 @@
+key: wikipediabioplastic2026
+type: web
+title: "Bioplastic"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Bioplastic"
+accessed: 2026-12-28
+open: true
+note: "Whether a plastic can be broken down depends on its molecule and not on its origin. The standard D6866 counts carbon-14. The sources of the page were not opened."
+uses:
+  T3/07: "The rule for counting carbon-14 in a product."

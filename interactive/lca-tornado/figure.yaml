@@ -1,0 +1,36 @@
+# T3, chapter 10. One shirt of 0.15 kg, 50 washes and 50 turns in the dryer, 1000 km by lorry and a landfill. Factors of the government of the
+# United Kingdom for 2025 (data/T3/uk-factors-2025); 0.12 and 0.50 kWh for 1 kg are our round numbers. low and high belong to the longest
+# bar, the factor of new cloth. The still picture is figs/T3/t3-10-lca-tornado.py.
+inputs:
+  - key: change
+    label: {en: "Size of the change, percent", vi: "Độ lớn thay đổi, phần trăm"}
+    min: 5
+    max: 50
+    step: 5
+    start: 25
+readout:
+  - key: low
+    label: {en: "Smallest sum", vi: "Tổng nhỏ nhất"}
+    unit: "kg"
+    digits: 2
+  - key: high
+    label: {en: "Largest sum", vi: "Tổng lớn nhất"}
+    unit: "kg"
+    digits: 2
+say:
+  digit:
+    en: "No single input takes away the first digit. The sum is still about 4 kg."
+    vi: "Không một đầu vào nào làm đổi chữ số đầu. Tổng vẫn khoảng 4 kg."
+  nodigit:
+    en: "The factor of the cloth can change the first digit now. No other input is as strong."
+    vi: "Bây giờ hệ số của vải có thể làm đổi chữ số đầu. Không đầu vào nào khác mạnh bằng."
+# From Python, twice: as the sum of the five parts with one of them changed, and as base plus and minus the part times the change.
+checks:
+  - in: {change: 5}
+    out: {low: 4.092015, high: 4.426665, say: digit}
+  - in: {change: 10}
+    out: {low: 3.924690, high: 4.593990, say: nodigit}
+  - in: {change: 25}
+    out: {low: 3.422715, high: 5.095965, say: nodigit}
+  - in: {change: 50}
+    out: {low: 2.586090, high: 5.932590, say: nodigit}
