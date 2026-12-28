@@ -20,7 +20,7 @@ Each of the next chapters takes one arrow of the map. Chapter 3 has the straight
 
 ## What we could not settle
 
-- The two lifetimes of quinine, 19.3 and 2.3 ns (@sec:jab-two-papers). We have found no paper that measures both liquids with one machine.
+- The two lifetimes of quinine, 19.2 and 2.3 ns (@sec:jab-two-papers). The strength of the acid is not the reason, but why the microscope saw 2.3 ns we can only guess.
 - The numbers of the proteins are entries of a data base. It names one paper for each protein, and we have not opened these papers. The wavelength of the light that was used for the yields is not in the entries.
 - For four of the times in @fig:jab-fifteen we have read only the abstract of the paper: the spin of the ruthenium complex, β-carotene, chlorophyll and the afterglow of two seconds. For azulene too.
 - We have found no study that asks learners how they read this map. The three wrong ideas in this chapter are our own guess at what goes wrong.
