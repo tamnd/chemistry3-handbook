@@ -1,0 +1,14 @@
+key: perdew1996
+type: article
+authors: [John P. Perdew, Kieron Burke, Matthias Ernzerhof]
+title: "Generalized Gradient Approximation Made Simple"
+journal: Physical Review Letters
+volume: 77
+number: "18"
+pages: "3865-3868"
+year: 1996
+doi: 10.1103/physrevlett.77.3865
+open: false
+note: "The paper itself was not opened."
+uses:
+  Q2/02: "The year of PBE."

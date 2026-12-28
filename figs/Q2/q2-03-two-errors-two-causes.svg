@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure q2-03-two-errors-two-causes from figs/Q2/q2-03-two-errors-two-causes.py, function two; fig:bas-two-errors -->
-<metadata id="m3-figure">{"name": "q2-03-two-errors-two-causes", "source": "figs/Q2/q2-03-two-errors-two-causes.py", "function": "two", "labels": ["fig:bas-two-errors"], "sha256": "5457b331eb6529c1d54f365cc1b3076473a5fa70465f59acc3dc4621c8f16318", "kind": "drawing", "alt": "A line for the dipole moment from 1.7 to 2.8 D. A filled dot at 1.855 is the measured value, an open circle at 1.984 the end of the HF ladder, an open circle at 2.631 the value in 6-31G. An orange arrow of 0.647 leads from 1.984 to 2.631, the error of the set. A grey arrow of 0.129 leads from 1.855 to 1.984, the error of the method."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-two-errors-two-causes", "source": "figs/Q2/q2-03-two-errors-two-causes.py", "function": "two", "labels": ["fig:bas-two-errors"], "sha256": "9b083bee9d9f0d4fc4517d7e950d6425f1f7ec7c184b29fe66e36c43cc9fa8e8", "kind": "drawing", "alt": "A line for the dipole moment from 1.7 to 2.8 D. A filled dot at 1.855 is the measured value, an open circle at 1.984 the end of the HF ladder, an open circle at 2.631 the value in 6-31G. An orange arrow of 0.647 leads from 1.984 to 2.631, the error of the set. A grey arrow of 0.129 leads from 1.855 to 1.984, the error of the method."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

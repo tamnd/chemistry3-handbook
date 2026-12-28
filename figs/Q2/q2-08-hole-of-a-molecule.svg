@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-08-hole-of-a-molecule from figs/Q2/q2-08-hole-of-a-molecule.py, function chart; fig:sur-hole-of-a-molecule -->
-<metadata id="m3-figure">{"name": "q2-08-hole-of-a-molecule", "source": "figs/Q2/q2-08-hole-of-a-molecule.py", "function": "chart", "labels": ["fig:sur-hole-of-a-molecule"], "sha256": "13ecb83bdde6b068e9b959d42d84a34fa3abf78abe181f81d208b5b8c45f5f4f", "kind": "molecule-3d", "alt": "Left, nine circles that overlap around the nuclei of ethanol: two of 185 pm for carbon, one of 152 pm for oxygen and six of 120 pm for hydrogen, with the balls and sticks of the molecule inside. Right, the wall that is left, as dots on a white hole in an even blue body: black dots over carbon, red ones over oxygen, grey ones over hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-hole-of-a-molecule", "source": "figs/Q2/q2-08-hole-of-a-molecule.py", "function": "chart", "labels": ["fig:sur-hole-of-a-molecule"], "sha256": "5efab677797e9676032f86de4e7cee32d9b8eaef841c568afcac89c196bd8c8e", "kind": "molecule-3d", "alt": "Left, nine circles that overlap around the nuclei of ethanol: two of 185 pm for carbon, one of 152 pm for oxygen and six of 120 pm for hydrogen, with the balls and sticks of the molecule inside. Right, the wall that is left, as dots on a white hole in an even blue body: black dots over carbon, red ones over oxygen, grey ones over hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

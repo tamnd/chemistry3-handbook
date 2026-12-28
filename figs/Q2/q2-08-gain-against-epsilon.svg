@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure q2-08-gain-against-epsilon from figs/Q2/q2-08-gain-against-epsilon.py, function chart; fig:sur-gain-against-epsilon -->
-<metadata id="m3-figure">{"name": "q2-08-gain-against-epsilon", "source": "figs/Q2/q2-08-gain-against-epsilon.py", "function": "chart", "labels": ["fig:sur-gain-against-epsilon"], "sha256": "86e22b7840f4d17f60caff3f7010acddba8aa77514c2cfc6dd2d88fe9bba113c", "kind": "graph", "alt": "Gain in kJ/mol against the relative permittivity from 1 to 80. The curve climbs steeply from 0 and then lies almost flat. Points: 191.9 at 2, 307.0 at 5, 345.4 at 10, 364.6 at 20 and 378.9 at 78.4. A dashed line at 383.8 is the largest possible gain."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-gain-against-epsilon", "source": "figs/Q2/q2-08-gain-against-epsilon.py", "function": "chart", "labels": ["fig:sur-gain-against-epsilon"], "sha256": "8c2b421ee1207554874e08a6208279d759019f4a2a17c98be5524ab7856f9b79", "kind": "graph", "alt": "Gain in kJ/mol against the relative permittivity from 1 to 80. The curve climbs steeply from 0 and then lies almost flat. Points: 191.9 at 2, 307.0 at 5, 345.4 at 10, 364.6 at 20 and 378.9 at 78.4. A dashed line at 383.8 is the largest possible gain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

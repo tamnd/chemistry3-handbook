@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure q2-08-opening-one-reaction-two-speeds from figs/Q2/q2-08-opening-one-reaction-two-speeds.py, function chart; fig:sur-opening -->
-<metadata id="m3-figure">{"name": "q2-08-opening-one-reaction-two-speeds", "source": "figs/Q2/q2-08-opening-one-reaction-two-speeds.py", "function": "chart", "labels": ["fig:sur-opening"], "sha256": "95a59caeb3fbc69fdb163eeabca9a74d58e4c720b123398be015bda1b58b04b3", "kind": "energy-profile", "alt": "Two rows with the same three pictures: a chloride ion beside a molecule of chloromethane, the pass with carbon between two chlorine atoms, and the end with the other chlorine atom free. Upper row, an empty box, with a low hill marked 12. Lower row, the same on a blue ground with water molecules around, with a high hill marked 111 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-opening-one-reaction-two-speeds", "source": "figs/Q2/q2-08-opening-one-reaction-two-speeds.py", "function": "chart", "labels": ["fig:sur-opening"], "sha256": "6c01d65decfb37476db5d5719950ad6b5be3f9f7128cb3ea7eedae924bb14eb8", "kind": "energy-profile", "alt": "Two rows with the same three pictures: a chloride ion beside a molecule of chloromethane, the pass with carbon between two chlorine atoms, and the end with the other chlorine atom free. Upper row, an empty box, with a low hill marked 12. Lower row, the same on a blue ground with water molecules around, with a high hill marked 111 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

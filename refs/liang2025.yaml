@@ -11,4 +11,5 @@ doi: 10.1021/acs.jctc.5c01380
 open: true
 note: "Read in part (CC BY 4.0): 29 functionals, 137 sets of data with 8377 entries."
 uses:
+  Q2/02: "The order of the ladder holds as a whole with exceptions, and energies say little about waves and fields."
   Q2/12: "A newer collection of test energies, with its numbers of sets and entries."

@@ -13,3 +13,4 @@ open: true
 note: "Read in large part, not in full. The paper gives protocols for calculations with density functionals: the model first, then the method and the functions. It says that energies of molecules at rest cannot be compared directly with measured enthalpies or Gibbs energies."
 uses:
   Q2/01: "A model before a method, and the gap between E and a measured enthalpy or Gibbs energy."
+  Q2/02: "The powers of functionals, the limits of CCSD(T) and of one determinant, and the advice to use a correction for dispersion."

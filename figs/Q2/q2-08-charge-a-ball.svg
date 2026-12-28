@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure q2-08-charge-a-ball from figs/Q2/q2-08-charge-a-ball.py, function chart; fig:sur-charge-a-ball -->
-<metadata id="m3-figure">{"name": "q2-08-charge-a-ball", "source": "figs/Q2/q2-08-charge-a-ball.py", "function": "chart", "labels": ["fig:sur-charge-a-ball"], "sha256": "2667b80e54c4b7449493612a75a9932964d99f0ca3ed728a1338aacc985d3427", "kind": "graph", "alt": "Left, a ball with a few minus signs on its wall and one more portion that comes from outside, against a push. Right, ten bars for ten portions. The first is zero and each next one is higher by the same step, up to 69 kJ/mol for the last. Low blue bars before them show the same portions in a liquid with a relative permittivity of 5."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-charge-a-ball", "source": "figs/Q2/q2-08-charge-a-ball.py", "function": "chart", "labels": ["fig:sur-charge-a-ball"], "sha256": "a8f7a7033109717631cf35c0b8f516454f9e4e06bb9b57222ef8cc50eb4ffd84", "kind": "graph", "alt": "Left, a ball with a few minus signs on its wall and one more portion that comes from outside, against a push. Right, ten bars for ten portions. The first is zero and each next one is higher by the same step, up to 69 kJ/mol for the last. Low blue bars before them show the same portions in a liquid with a relative permittivity of 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

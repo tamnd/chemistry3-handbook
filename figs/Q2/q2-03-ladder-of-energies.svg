@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="237.67pt" viewBox="0 0 378.1 237.67">
 <!-- figure q2-03-ladder-of-energies from figs/Q2/q2-03-ladder-of-energies.py, function energies; fig:bas-ladder-energy -->
-<metadata id="m3-figure">{"name": "q2-03-ladder-of-energies", "source": "figs/Q2/q2-03-ladder-of-energies.py", "function": "energies", "labels": ["fig:bas-ladder-energy"], "sha256": "45aa18081b388de13c61d369111a8fa8082e0d85f4cb515b9d87f13a37ba71e2", "kind": "graph", "alt": "A graph with the number of functions from 12 to 220 to the right, on a scale with equal steps for equal factors, and the energy from minus 76.08 to minus 75.95 hartree upwards. The points of each family fall along a curve and come close to a dashed line at minus 76.0676. STO-3G and 3-21G lie far above the picture."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-ladder-of-energies", "source": "figs/Q2/q2-03-ladder-of-energies.py", "function": "energies", "labels": ["fig:bas-ladder-energy"], "sha256": "44479c54244b9fd7dcb96e80e3c57ad1bb2a524f74fc3f8b06d4ceaf2b7a97fc", "kind": "graph", "alt": "A graph with the number of functions from 12 to 220 to the right, on a scale with equal steps for equal factors, and the energy from minus 76.08 to minus 75.95 hartree upwards. The points of each family fall along a curve and come close to a dashed line at minus 76.0676. STO-3G and 3-21G lie far above the picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

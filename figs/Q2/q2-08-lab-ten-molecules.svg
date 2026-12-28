@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure q2-08-lab-ten-molecules from figs/Q2/q2-08-lab-ten-molecules.py, function chart; fig:sur-lab-graph -->
-<metadata id="m3-figure">{"name": "q2-08-lab-ten-molecules", "source": "figs/Q2/q2-08-lab-ten-molecules.py", "function": "chart", "labels": ["fig:sur-lab-graph"], "sha256": "985b44fe0e12a6c683f9b356d4ae876bd89dbafa1be22792bfc1dca94d95ec1b", "kind": "graph", "alt": "An empty graph with a grid. Across, the measured Gibbs energy of hydration from −45 to 10 kJ/mol. Up, the error from −12 to 12 kJ/mol. A grey band lies between −2.5 and 2.5."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-lab-ten-molecules", "source": "figs/Q2/q2-08-lab-ten-molecules.py", "function": "chart", "labels": ["fig:sur-lab-graph"], "sha256": "ebd698ed0d150995232584d15e6b492767885b12a50bf79ce221afca2e575e62", "kind": "graph", "alt": "An empty graph with a grid. Across, the measured Gibbs energy of hydration from −45 to 10 kJ/mol. Up, the error from −12 to 12 kJ/mol. A grey band lies between −2.5 and 2.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -98,7 +98,7 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.998, 0, 0, -0.998, 352.589, 191.388)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 48.08 -189.01 L 48.08 -25.17 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0, -0.998, -0.998, 0, 43.426, 29.347)"/>
-<path fill="#c9ced6" d="M 43.43 125.61 L 356.72 125.61 L 356.72 91 L 43.43 91 Z M 43.43 125.61 "/>
+<path fill="#e5e7eb" d="M 43.43 125.61 L 356.72 125.61 L 356.72 91 L 43.43 91 Z M 43.43 125.61 "/>
 <path fill="none" stroke-width="0.996" stroke="#111827" stroke-miterlimit="10" d="M 48.08 -105.79 L 361.85 -105.79 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 76.59 -190.52 L 76.59 -187.51 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 133.66 -190.52 L 133.66 -187.51 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>

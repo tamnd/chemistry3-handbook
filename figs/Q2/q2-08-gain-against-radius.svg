@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure q2-08-gain-against-radius from figs/Q2/q2-08-gain-against-radius.py, function chart; fig:sur-gain-against-radius -->
-<metadata id="m3-figure">{"name": "q2-08-gain-against-radius", "source": "figs/Q2/q2-08-gain-against-radius.py", "function": "chart", "labels": ["fig:sur-gain-against-radius"], "sha256": "1ecbcc35df4ed4ccff0017f02b78942e47b22c418d884107b55608a385b742ea", "kind": "graph", "alt": "Gain in water against the radius of an ion from 60 to 240 pm. A falling curve goes from 902 kJ/mol at 76 pm to 379 at 181 pm. Fluoride and chloride, in red, lie a little under the curve. Potassium, sodium and lithium, in blue, lie far under it, lithium at 475 and the curve above it at 902."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-gain-against-radius", "source": "figs/Q2/q2-08-gain-against-radius.py", "function": "chart", "labels": ["fig:sur-gain-against-radius"], "sha256": "f55c81b3e9865ab175559a07f1e9483f51d5ae6be8bde185330cce1090fcf87c", "kind": "graph", "alt": "Gain in water against the radius of an ion from 60 to 240 pm. A falling curve goes from 902 kJ/mol at 76 pm to 379 at 181 pm. Fluoride and chloride, in red, lie a little under the curve. Potassium, sodium and lithium, in blue, lie far under it, lithium at 475 and the curve above it at 902."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

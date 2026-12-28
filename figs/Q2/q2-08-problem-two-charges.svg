@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure q2-08-problem-two-charges from figs/Q2/q2-08-problem-two-charges.py, function chart; fig:sur-problem-two-charges -->
-<metadata id="m3-figure">{"name": "q2-08-problem-two-charges", "source": "figs/Q2/q2-08-problem-two-charges.py", "function": "chart", "labels": ["fig:sur-problem-two-charges"], "sha256": "6c23b758e983abb304028dca8e7c1d0c6a924fb12947b3b681d28e1a2865865e", "kind": "graph", "alt": "Energy of two opposite ions against their distance from 400 to 2000 pm. In empty space the curve climbs from minus 347 towards zero. At a relative permittivity of 2 it climbs from minus 521 towards minus 347. In water it is almost flat near minus 688. A dashed line stands at 500 pm."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-problem-two-charges", "source": "figs/Q2/q2-08-problem-two-charges.py", "function": "chart", "labels": ["fig:sur-problem-two-charges"], "sha256": "6a3b70b13d5fd48c39e5e1eb7e5e331d9409ce3677a20dfe090b56f3bea1eeeb", "kind": "graph", "alt": "Energy of two opposite ions against their distance from 400 to 2000 pm. In empty space the curve climbs from minus 347 towards zero. At a relative permittivity of 2 it climbs from minus 521 towards minus 347. In water it is almost flat near minus 688. A dashed line stands at 500 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.29pt" height="165.87pt" viewBox="0 0 365.29 165.87">
 <!-- figure q2-03-cloud-without-a-star from figs/Q2/q2-03-cloud-without-a-star.py, function star; fig:bas-without-star -->
-<metadata id="m3-figure">{"name": "q2-03-cloud-without-a-star", "source": "figs/Q2/q2-03-cloud-without-a-star.py", "function": "star", "labels": ["fig:bas-without-star"], "sha256": "e07ca79190ab6ea70fe78456056c7f3f4f5d69b4f2bc454cf80e515238aff54c", "kind": "drawing", "alt": "Three maps of a water molecule in boxes. The first two are grey clouds that look nearly the same. The third is their difference: red patches between the oxygen and the two hydrogens, and blue patches around them."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-cloud-without-a-star", "source": "figs/Q2/q2-03-cloud-without-a-star.py", "function": "star", "labels": ["fig:bas-without-star"], "sha256": "ac5d05c4b15666953a3886496994c4fbfe2c214e7903ae9510508a4da08a1b0e", "kind": "drawing", "alt": "Three maps of a water molecule in boxes. The first two are grey clouds that look nearly the same. The third is their difference: red patches between the oxygen and the two hydrogens, and blue patches around them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

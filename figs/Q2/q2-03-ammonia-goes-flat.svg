@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.27pt" viewBox="0 0 378.1 198.27">
 <!-- figure q2-03-ammonia-goes-flat from figs/Q2/q2-03-ammonia-goes-flat.py, function angle; fig:bas-ammonia -->
-<metadata id="m3-figure">{"name": "q2-03-ammonia-goes-flat", "source": "figs/Q2/q2-03-ammonia-goes-flat.py", "function": "angle", "labels": ["fig:bas-ammonia"], "sha256": "b20c76ad47e629ebee274c6f34f5e1fa67ea5f30678d0d14c5cf4230693a7922", "kind": "graph", "alt": "Six points for six sets, with the angle of ammonia from 104 to 120 degrees upwards. A black line at 106.7 degrees is the measured angle, and a dashed line at 120 degrees is a flat molecule. The point of 6-31G lies highest, at 116.1 degrees. The point of STO-3G lies lowest, at 104.2 degrees, and the last four lie between 105.9 and 107.6 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-ammonia-goes-flat", "source": "figs/Q2/q2-03-ammonia-goes-flat.py", "function": "angle", "labels": ["fig:bas-ammonia"], "sha256": "78631020a103c21f89efbc42b8ac05310999f43e3f743eb3b5f0638b6af5284d", "kind": "graph", "alt": "Six points for six sets, with the angle of ammonia from 104 to 120 degrees upwards. A black line at 106.7 degrees is the measured angle, and a dashed line at 120 degrees is a flat molecule. The point of 6-31G lies highest, at 116.1 degrees. The point of STO-3G lies lowest, at 104.2 degrees, and the last four lie between 105.9 and 107.6 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure q2-03-lab-circle-from-squares from figs/Q2/q2-03-lab-circle-from-squares.py, function lab; fig:bas-lab -->
-<metadata id="m3-figure">{"name": "q2-03-lab-circle-from-squares", "source": "figs/Q2/q2-03-lab-circle-from-squares.py", "function": "lab", "labels": ["fig:bas-lab"], "sha256": "6ddb000c1c6d8ce4c0feb881bfe67eff1195ee817ad68ec4b59c14b8f896f4f5", "kind": "drawing", "alt": "Three equal circles with a radius of 5 cm on grids with squares of 5, 2 and 1 cm. In the first and the third the centre of the circle lies on a crossing of the lines, in the second in the middle of a square. The squares are not coloured."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-lab-circle-from-squares", "source": "figs/Q2/q2-03-lab-circle-from-squares.py", "function": "lab", "labels": ["fig:bas-lab"], "sha256": "267ea0d2e4ffb9200e1182784b573cb88b94ea006ad5df126bc5785999e2fad3", "kind": "drawing", "alt": "Three equal circles with a radius of 5 cm on grids with squares of 5, 2 and 1 cm. In the first and the third the centre of the circle lies on a crossing of the lines, in the second in the middle of a square. The squares are not coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

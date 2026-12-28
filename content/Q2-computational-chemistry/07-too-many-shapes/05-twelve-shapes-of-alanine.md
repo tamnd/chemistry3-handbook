@@ -40,12 +40,12 @@ Look first at the shapes III and I′. They hold themselves in the same way as s
 
 An error falls away when both shapes have it. Between two different kinds of hydrogen bond it stays. Our own runs with better methods are still to come (@rem:cnf-to-come), so for II and IIa we go on with the study.
 
-The study gives us a scale. Its best energies are 1.2 kJ/mol for shape II and 0.4 kJ/mol *less* than zero for shape IIa: by the energy IIa is the lowest valley. Two of its good methods do not agree about the sign. Then the vibrations come in, and they change the picture.
+The study gives us a scale. Its best energies are 1.2 kJ/mol for shape II and only 0.4 kJ/mol for shape IIa. By the energy IIa lies almost as low as shape I, and an error of half a kJ/mol could change their order. Then the vibrations come in, and they change the picture.
 
 ::: example ex:cnf-eighty (From the energy to the measured share)
-*With one of its good methods the study has IIa at 0.35 kJ/mol over I by the energies, and at 2.89 kJ/mol by its Gibbs energies at room temperature. What is the share of I, if only these two shapes are in the gas?*
+*With its best energies the study has IIa at 0.43 kJ/mol over I, and at 2.89 kJ/mol by its Gibbs energies at room temperature. What is the share of I, if only these two shapes are in the gas?*
 
-*With the energy.* $1/(1 + \mathrm e^{-0.35/2.479}) = 54$ percent.
+*With the energy.* $1/(1 + \mathrm e^{-0.43/2.479}) = 54$ percent.
 
 *With the Gibbs energy.* $1/(1 + \mathrm e^{-2.89/2.479}) = 76$ percent.
 
@@ -80,7 +80,7 @@ Now we can answer the opening. There are three answers for the ten shapes, and e
 The turn of the bond between the middle carbon and the acid group, computed here with GFN2-xTB. A molecule in one of the higher valleys gets over the low pass and ends in shape I.
 :::
 
-We held this bond at one angle after the other, as in @sec:cnf-held for butane, and let the rest go free. From the valley of the third shape the lowest pass is only 2.0 kJ/mol high, and behind it the curve falls to shape I. The other way round costs 2.9 kJ/mol. These numbers are from a cheap method, and they carry an error of the same size. But a pass of 2, 4 or even 6 kJ/mol is low, and the answer stays the same.
+We held this bond at one angle after the other, as in @sec:cnf-held for butane, and let the rest go free. From the valley of the third shape the lowest pass is only 2.1 kJ/mol high, and behind it the curve falls to shape I. The other way round costs 2.9 kJ/mol. These numbers are from a cheap method, and they carry an error of the same size. But a pass of 2, 4 or even 6 kJ/mol is low, and the answer stays the same.
 
 *Held.* Between shape I and shape IIa the hydrogen of the acid group must turn over. This pass is high. In the cold beam nobody gets over it, and so two shapes are left, and not one.
 

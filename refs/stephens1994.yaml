@@ -1,0 +1,14 @@
+key: stephens1994
+type: article
+authors: [P. J. Stephens, F. J. Devlin, C. F. Chabalowski, M. J. Frisch]
+title: "Ab Initio Calculation of Vibrational Absorption and Circular Dichroism Spectra Using Density Functional Force Fields"
+journal: Journal of Physical Chemistry
+volume: 98
+number: "45"
+pages: "11623-11627"
+year: 1994
+doi: 10.1021/j100096a001
+open: false
+note: "The paper itself was not opened."
+uses:
+  Q2/02: "The paper that is usually cited for B3LYP."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure q2-03-field-pulls-a-cloud from figs/Q2/q2-03-field-pulls-a-cloud.py, function field; fig:bas-field -->
-<metadata id="m3-figure">{"name": "q2-03-field-pulls-a-cloud", "source": "figs/Q2/q2-03-field-pulls-a-cloud.py", "function": "field", "labels": ["fig:bas-field"], "sha256": "c612d50c072bcdaf3fc3f35f56c8dd028bcf818fbe0de9829b4cf5bb7d223aee", "kind": "drawing", "alt": "Two maps of the change of the cloud of a water molecule in a field, with the hydrogens on top. In 6-31G there are few coloured boxes, and they lie close to the molecule. In aug-cc-pVTZ the coloured boxes reach far around it."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-field-pulls-a-cloud", "source": "figs/Q2/q2-03-field-pulls-a-cloud.py", "function": "field", "labels": ["fig:bas-field"], "sha256": "52e41c4e98a153134d87c4ae066545e5dc783391aa9180886e4c6a7da7e3a7d4", "kind": "drawing", "alt": "Two maps of the change of the cloud of a water molecule in a field, with the hydrogens on top. In 6-31G there are few coloured boxes, and they lie close to the molecule. In aug-cc-pVTZ the coloured boxes reach far around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

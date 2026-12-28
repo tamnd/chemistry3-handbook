@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-08-lab-ball-with-a-calculator from figs/Q2/q2-08-lab-ball-with-a-calculator.py, function chart; fig:sur-lab-sheet -->
-<metadata id="m3-figure">{"name": "q2-08-lab-ball-with-a-calculator", "source": "figs/Q2/q2-08-lab-ball-with-a-calculator.py", "function": "chart", "labels": ["fig:sur-lab-sheet"], "sha256": "b6155dc79508fa0187cdc7c7486a8a4e50dd582841e6c407d8ee561748b19105", "kind": "drawing", "alt": "A sheet with four rows. Each row has a ball drawn to scale, the name of an ion and its radius: rubidium plus 152 pm, caesium plus 167 pm, bromide 196 pm, iodide 220 pm. Two empty columns are headed plain radius and with your rule."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-lab-ball-with-a-calculator", "source": "figs/Q2/q2-08-lab-ball-with-a-calculator.py", "function": "chart", "labels": ["fig:sur-lab-sheet"], "sha256": "6950672b3560021210e59eb1b9d545a7f5e85e6ffd41579d66e8cf3944b13ccc", "kind": "drawing", "alt": "A sheet with four rows. Each row has a ball drawn to scale, the name of an ion and its radius: rubidium plus 152 pm, caesium plus 167 pm, bromide 196 pm, iodide 220 pm. Two empty columns are headed plain radius and with your rule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

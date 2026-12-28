@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.98pt" height="194.47pt" viewBox="0 0 367.98 194.47">
 <!-- figure q2-03-peak-from-three-bells from figs/Q2/q2-03-peak-from-three-bells.py, function peak; fig:bas-peak -->
-<metadata id="m3-figure">{"name": "q2-03-peak-from-three-bells", "source": "figs/Q2/q2-03-peak-from-three-bells.py", "function": "peak", "labels": ["fig:bas-peak"], "sha256": "53122ba3fac9d412f5d798eebed15234a2193384a9fe150907f962c7ea41a707", "kind": "graph", "alt": "Four curves against the distance from the nucleus from 0 to 200 pm. The dashed curve starts at 1 with a sharp slope and falls slowly. The copy from one bell starts at 0.48, from two bells at 0.69, from three bells at 0.80. From 40 pm on the copies from two and three bells lie almost on the dashed curve."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-peak-from-three-bells", "source": "figs/Q2/q2-03-peak-from-three-bells.py", "function": "peak", "labels": ["fig:bas-peak"], "sha256": "261e83b5ba12f5d7d69a86ecb48132b595fa2890d40d11e4a200c4131da17de4", "kind": "graph", "alt": "Four curves against the distance from the nucleus from 0 to 200 pm. The dashed curve starts at 1 with a sharp slope and falls slowly. The copy from one bell starts at 0.48, from two bells at 0.69, from three bells at 0.80. From 40 pm on the copies from two and three bells lie almost on the dashed curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
