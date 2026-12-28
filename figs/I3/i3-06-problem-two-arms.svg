@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
-<!-- figure i3-06-problem-two-arms from figs/I3/i3-06-arms.py, function two_arms; no label -->
-<metadata id="m3-figure">{"name": "i3-06-problem-two-arms", "source": "figs/I3/i3-06-arms.py", "function": "two_arms", "labels": [], "sha256": "9fb6c93d78b828aca1846f3e42cdec291b771bb54fd3ea874d1323712e4e7e8e", "kind": "drawing", "alt": "Two ligands with two phosphorus atoms on a metal. Ligand A has an angle of 72 degrees at the metal, ligand B an angle of 111 degrees."}</metadata>
+<!-- figure i3-06-problem-two-arms from figs/I3/i3-06-arms.py, function two_arms; fig:tol-problem-arms -->
+<metadata id="m3-figure">{"name": "i3-06-problem-two-arms", "source": "figs/I3/i3-06-arms.py", "function": "two_arms", "labels": ["fig:tol-problem-arms"], "sha256": "51be7125bce9878e3a9452092889b7adb4681a861a294b96dad87305a8c853f8", "kind": "drawing", "alt": "Two ligands with two phosphorus atoms on a metal. Ligand A has an angle of 72 degrees at the metal, ligand B an angle of 111 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

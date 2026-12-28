@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure i3-06-two-arms-one-bite from figs/I3/i3-06-arms.py, function bites; no label -->
-<metadata id="m3-figure">{"name": "i3-06-two-arms-one-bite", "source": "figs/I3/i3-06-arms.py", "function": "bites", "labels": [], "sha256": "879c6bf74085338f3a8b90c5b7815844cfe63705b4d2cd9ae1a643e0fc127ec5", "kind": "structure", "alt": "Three palladium complexes from crystals. Two phosphorus atoms that are joined by one, two and three carbon atoms hold the metal. The angle at the metal is 73.6, 88.3 and 90.8 degrees."}</metadata>
+<!-- figure i3-06-two-arms-one-bite from figs/I3/i3-06-arms.py, function bites; fig:tol-bite -->
+<metadata id="m3-figure">{"name": "i3-06-two-arms-one-bite", "source": "figs/I3/i3-06-arms.py", "function": "bites", "labels": ["fig:tol-bite"], "sha256": "51be7125bce9878e3a9452092889b7adb4681a861a294b96dad87305a8c853f8", "kind": "structure", "alt": "Three palladium complexes from crystals. Two phosphorus atoms that are joined by one, two and three carbon atoms hold the metal. The angle at the metal is 73.6, 88.3 and 90.8 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

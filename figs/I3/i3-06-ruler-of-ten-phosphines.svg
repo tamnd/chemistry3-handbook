@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.27pt" viewBox="0 0 378.1 162.27">
-<!-- figure i3-06-ruler-of-ten-phosphines from figs/I3/i3-06-band.py, function ten; no label -->
-<metadata id="m3-figure">{"name": "i3-06-ruler-of-ten-phosphines", "source": "figs/I3/i3-06-band.py", "function": "ten", "labels": [], "sha256": "633c9ab43744264ebc14f930b89998c4cdb07cce79a23094875163ddc549faa7", "kind": "graph", "alt": "A ruler of bands from 2120 on the left to 2050 on the right with ten phosphines. From left to right: with three fluorine 2111, three chlorine 2097, pentafluorophenyl 2091, phenoxy 2085, hydrogen 2083, methoxy 2080, phenyl 2069, methyl 2064, ethyl 2062, tert-butyl 2056."}</metadata>
+<!-- figure i3-06-ruler-of-ten-phosphines from figs/I3/i3-06-band.py, function ten; fig:tol-ruler -->
+<metadata id="m3-figure">{"name": "i3-06-ruler-of-ten-phosphines", "source": "figs/I3/i3-06-band.py", "function": "ten", "labels": ["fig:tol-ruler"], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "graph", "alt": "A ruler of bands from 2120 on the left to 2050 on the right with ten phosphines. From left to right: with three fluorine 2111, three chlorine 2097, pentafluorophenyl 2091, phenoxy 2085, hydrogen 2083, methoxy 2080, phenyl 2069, methyl 2064, ethyl 2062, tert-butyl 2056."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
-<!-- figure i3-06-bite-and-shape from figs/I3/i3-06-arms.py, function shapes; no label -->
-<metadata id="m3-figure">{"name": "i3-06-bite-and-shape", "source": "figs/I3/i3-06-arms.py", "function": "shapes", "labels": [], "sha256": "9fb6c93d78b828aca1846f3e42cdec291b771bb54fd3ea874d1323712e4e7e8e", "kind": "drawing", "alt": "Four pictures of a metal with two joined phosphorus atoms: in a flat square with 90 degrees, in a tetrahedron with 109.5 degrees, in the middle plane of a bipyramid with 120 degrees, and from the plane to the top of the bipyramid with 90 degrees."}</metadata>
+<!-- figure i3-06-bite-and-shape from figs/I3/i3-06-arms.py, function shapes; fig:tol-bite-shape -->
+<metadata id="m3-figure">{"name": "i3-06-bite-and-shape", "source": "figs/I3/i3-06-arms.py", "function": "shapes", "labels": ["fig:tol-bite-shape"], "sha256": "51be7125bce9878e3a9452092889b7adb4681a861a294b96dad87305a8c853f8", "kind": "drawing", "alt": "Four pictures of a metal with two joined phosphorus atoms: in a flat square with 90 degrees, in a tetrahedron with 109.5 degrees, in the middle plane of a bipyramid with 120 degrees, and from the plane to the top of the bipyramid with 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

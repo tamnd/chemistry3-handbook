@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.21pt" height="226.87pt" viewBox="0 0 375.21 226.87">
-<!-- figure i3-06-map-of-phosphines from figs/I3/i3-06-map.py, function whole; no label -->
-<metadata id="m3-figure">{"name": "i3-06-map-of-phosphines", "source": "figs/I3/i3-06-map.py", "function": "whole", "labels": [], "sha256": "ddffdaded677b614f86a30ab841ca9e9d9d27faa647ce619b2e570fb1d0bbbe6", "kind": "graph", "alt": "A map of sixteen phosphines. To the right the cone angle from 80 to 200 degrees, upward the parameter from 2050 to 2120. The points are spread over the whole field and lie on no line. Trimethylphosphine is small and gives much, tri-tert-butylphosphine is large and gives much, phosphorus trifluoride is small and gives little."}</metadata>
+<!-- figure i3-06-map-of-phosphines from figs/I3/i3-06-map.py, function whole; fig:tol-map -->
+<metadata id="m3-figure">{"name": "i3-06-map-of-phosphines", "source": "figs/I3/i3-06-map.py", "function": "whole", "labels": ["fig:tol-map"], "sha256": "0588032f78e1a981fcdff7b45756aef681ed57ef488794c306f7d09a361130aa", "kind": "graph", "alt": "A map of sixteen phosphines. To the right the cone angle from 80 to 200 degrees, upward the parameter from 2050 to 2120. The points are spread over the whole field and lie on no line. Trimethylphosphine is small and gives much, tri-tert-butylphosphine is large and gives much, phosphorus trifluoride is small and gives little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

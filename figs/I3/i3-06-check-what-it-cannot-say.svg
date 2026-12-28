@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.91pt" height="122.47pt" viewBox="0 0 362.91 122.47">
-<!-- figure i3-06-check-what-it-cannot-say from figs/I3/i3-06-band.py, function cannot; no label -->
-<metadata id="m3-figure">{"name": "i3-06-check-what-it-cannot-say", "source": "figs/I3/i3-06-band.py", "function": "cannot", "labels": [], "sha256": "f1cf2aea6fc01c80b29fc861a8339499bcaa37bcb7be5c3e5142adf47cf64496", "kind": "drawing", "alt": "Five statements numbered 1 to 5 about a phosphine whose band stands at 2069, each with an empty box for yes or no."}</metadata>
+<!-- figure i3-06-check-what-it-cannot-say from figs/I3/i3-06-band.py, function cannot; fig:tol-check-cannot -->
+<metadata id="m3-figure">{"name": "i3-06-check-what-it-cannot-say", "source": "figs/I3/i3-06-band.py", "function": "cannot", "labels": ["fig:tol-check-cannot"], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "drawing", "alt": "Five statements numbered 1 to 5 about a phosphine whose band stands at 2069, each with an empty box for yes or no."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

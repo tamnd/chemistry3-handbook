@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
-<!-- figure i3-06-check-which-leaves from figs/I3/i3-06-carbene.py, function leaves; no label -->
-<metadata id="m3-figure">{"name": "i3-06-check-which-leaves", "source": "figs/I3/i3-06-carbene.py", "function": "leaves", "labels": [], "sha256": "14a2496bba493b37ad3ffb6b8f3b024b3f5271f522152862a6a9994b6dc118b1", "kind": "drawing", "alt": "A ruthenium atom with a carbene above and tricyclohexylphosphine below, two chlorine atoms and one more neighbour. Two dashed arrows with question marks lead away, one from the carbene and one from the phosphine."}</metadata>
+<!-- figure i3-06-check-which-leaves from figs/I3/i3-06-carbene.py, function leaves; fig:tol-check-leaves -->
+<metadata id="m3-figure">{"name": "i3-06-check-which-leaves", "source": "figs/I3/i3-06-carbene.py", "function": "leaves", "labels": ["fig:tol-check-leaves"], "sha256": "be54034e8aa00b8266157b13334cbae8131b0c32985ff26194df9101e87c3564", "kind": "drawing", "alt": "A ruthenium atom with a carbene above and tricyclohexylphosphine below, two chlorine atoms and one more neighbour. Two dashed arrows with question marks lead away, one from the carbene and one from the phosphine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

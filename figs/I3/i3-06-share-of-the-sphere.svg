@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure i3-06-share-of-the-sphere from figs/I3/i3-06-cone.py, function share_graph; no label -->
-<metadata id="m3-figure">{"name": "i3-06-share-of-the-sphere", "source": "figs/I3/i3-06-cone.py", "function": "share_graph", "labels": [], "sha256": "b0bfba28097c321ad0fe1a1371dc9f12826dd6f3b292b0901f4c803a6f8acc28", "kind": "graph", "alt": "A graph of the covered part of the sphere against the cone angle from 60 to 200 degrees. The curve rises from 7 to 59 percent. Marked: hydrogen 14 percent, methyl 24, phenyl 35, cyclohexyl 46, tert-butyl 51, ortho-tolyl 56. Two small spheres show a cap of 24 and of 51 percent."}</metadata>
+<!-- figure i3-06-share-of-the-sphere from figs/I3/i3-06-cone.py, function share_graph; fig:tol-share -->
+<metadata id="m3-figure">{"name": "i3-06-share-of-the-sphere", "source": "figs/I3/i3-06-cone.py", "function": "share_graph", "labels": ["fig:tol-share"], "sha256": "b0bfba28097c321ad0fe1a1371dc9f12826dd6f3b292b0901f4c803a6f8acc28", "kind": "graph", "alt": "A graph of the covered part of the sphere against the cone angle from 60 to 200 degrees. The curve rises from 7 to 59 percent. Marked: hydrogen 14 percent, methyl 24, phenyl 35, cyclohexyl 46, tert-butyl 51, ortho-tolyl 56. Two small spheres show a cap of 24 and of 51 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

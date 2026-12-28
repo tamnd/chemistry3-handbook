@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.47pt" viewBox="0 0 378.1 205.47">
-<!-- figure i3-06-both-on-one-ruthenium from figs/I3/i3-06-carbene.py, function both; no label -->
-<metadata id="m3-figure">{"name": "i3-06-both-on-one-ruthenium", "source": "figs/I3/i3-06-carbene.py", "function": "both", "labels": [], "sha256": "b421d05b836b398f13fc52f94a7929f5391c5dd0ddaf52e77efef34fab601ecb", "kind": "molecule-3d", "alt": "A ruthenium complex from a crystal at 100 kelvin. A carbene stands above the metal at 210.6 picometres and tricyclohexylphosphine below at 242.4 picometres. Two chlorine atoms lie left and right."}</metadata>
+<!-- figure i3-06-both-on-one-ruthenium from figs/I3/i3-06-carbene.py, function both; fig:tol-both -->
+<metadata id="m3-figure">{"name": "i3-06-both-on-one-ruthenium", "source": "figs/I3/i3-06-carbene.py", "function": "both", "labels": ["fig:tol-both"], "sha256": "be54034e8aa00b8266157b13334cbae8131b0c32985ff26194df9101e87c3564", "kind": "molecule-3d", "alt": "A ruthenium complex from a crystal at 100 kelvin. A carbene stands above the metal at 210.6 picometres and tricyclohexylphosphine below at 242.4 picometres. Two chlorine atoms lie left and right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

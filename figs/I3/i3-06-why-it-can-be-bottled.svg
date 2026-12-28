@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure i3-06-why-it-can-be-bottled from figs/I3/i3-06-carbene.py, function bottled; no label -->
-<metadata id="m3-figure">{"name": "i3-06-why-it-can-be-bottled", "source": "figs/I3/i3-06-carbene.py", "function": "bottled", "labels": [], "sha256": "14a2496bba493b37ad3ffb6b8f3b024b3f5271f522152862a6a9994b6dc118b1", "kind": "orbital", "alt": "Levels of two carbenes, as a sketch. In a plain carbene the level of the pair and the empty level lie close. With a nitrogen atom on each side the empty level goes up, because the pairs of nitrogen push it, and the level of the pair goes down, because nitrogen pulls. The gap is wide."}</metadata>
+<!-- figure i3-06-why-it-can-be-bottled from figs/I3/i3-06-carbene.py, function bottled; fig:tol-bottled -->
+<metadata id="m3-figure">{"name": "i3-06-why-it-can-be-bottled", "source": "figs/I3/i3-06-carbene.py", "function": "bottled", "labels": ["fig:tol-bottled"], "sha256": "be54034e8aa00b8266157b13334cbae8131b0c32985ff26194df9101e87c3564", "kind": "orbital", "alt": "Levels of two carbenes, as a sketch. In a plain carbene the level of the pair and the empty level lie close. With a nitrogen atom on each side the empty level goes up, because the pairs of nitrogen push it, and the level of the pair goes down, because nitrogen pulls. The gap is wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

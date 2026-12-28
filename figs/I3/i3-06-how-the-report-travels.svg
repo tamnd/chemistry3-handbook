@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
-<!-- figure i3-06-how-the-report-travels from figs/I3/i3-06-band.py, function travels; no label -->
-<metadata id="m3-figure">{"name": "i3-06-how-the-report-travels", "source": "figs/I3/i3-06-band.py", "function": "travels", "labels": [], "sha256": "f1cf2aea6fc01c80b29fc861a8339499bcaa37bcb7be5c3e5142adf47cf64496", "kind": "orbital", "alt": "Two rows of three stations. Above, a strong giver: the metal has much to share, much goes into the empty cloud of carbon monoxide, the spring is soft and the band is low. Below, a weak giver: little of all this, and the band is high."}</metadata>
+<!-- figure i3-06-how-the-report-travels from figs/I3/i3-06-band.py, function travels; fig:tol-travels -->
+<metadata id="m3-figure">{"name": "i3-06-how-the-report-travels", "source": "figs/I3/i3-06-band.py", "function": "travels", "labels": ["fig:tol-travels"], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "orbital", "alt": "Two rows of three stations. Above, a strong giver: the metal has much to share, much goes into the empty cloud of carbon monoxide, the spring is soft and the band is low. Below, a weak giver: little of all this, and the band is high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

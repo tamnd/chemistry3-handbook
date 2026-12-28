@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.61pt" height="190.87pt" viewBox="0 0 332.61 190.87">
-<!-- figure i3-06-four-corners-of-the-map from figs/I3/i3-06-map.py, function corners; no label -->
-<metadata id="m3-figure">{"name": "i3-06-four-corners-of-the-map", "source": "figs/I3/i3-06-map.py", "function": "corners", "labels": [], "sha256": "eb9b913d9cc40d19fb5cd03e11678c31d82a44cd2305af2ba1882c614d1624cb", "kind": "drawing", "alt": "A square with four fields. Small and rich, trimethylphosphine: many fit, the metal gives much. Large and rich, tri-tert-butylphosphine: few fit, there is an empty place. Small and poor, phosphorus trifluoride: it is like carbon monoxide. Large and poor, with fluorinated rings: room, and a metal that holds little."}</metadata>
+<!-- figure i3-06-four-corners-of-the-map from figs/I3/i3-06-map.py, function corners; fig:tol-corners -->
+<metadata id="m3-figure">{"name": "i3-06-four-corners-of-the-map", "source": "figs/I3/i3-06-map.py", "function": "corners", "labels": ["fig:tol-corners"], "sha256": "0588032f78e1a981fcdff7b45756aef681ed57ef488794c306f7d09a361130aa", "kind": "drawing", "alt": "A square with four fields. Small and rich, trimethylphosphine: many fit, the metal gives much. Large and rich, tri-tert-butylphosphine: few fit, there is an empty place. Small and poor, phosphorus trifluoride: it is like carbon monoxide. Large and poor, with fluorinated rings: room, and a metal that holds little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

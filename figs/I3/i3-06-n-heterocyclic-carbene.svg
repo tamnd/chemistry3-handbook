@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.81pt" height="194.47pt" viewBox="0 0 375.81 194.47">
-<!-- figure i3-06-n-heterocyclic-carbene from figs/I3/i3-06-carbene.py, function ring; no label -->
-<metadata id="m3-figure">{"name": "i3-06-n-heterocyclic-carbene", "source": "figs/I3/i3-06-carbene.py", "function": "ring", "labels": [], "sha256": "14a2496bba493b37ad3ffb6b8f3b024b3f5271f522152862a6a9994b6dc118b1", "kind": "structure", "alt": "Three views of an N-heterocyclic carbene. Left the ring of five with two nitrogen atoms and the pair on carbon. In the middle the same ring from the side: the pair points down in the plane, and an empty cloud stands across the plane, with a filled cloud on each nitrogen. Right a crystal, with carbon to nitrogen 135 picometres."}</metadata>
+<!-- figure i3-06-n-heterocyclic-carbene from figs/I3/i3-06-carbene.py, function ring; fig:tol-nhc -->
+<metadata id="m3-figure">{"name": "i3-06-n-heterocyclic-carbene", "source": "figs/I3/i3-06-carbene.py", "function": "ring", "labels": ["fig:tol-nhc"], "sha256": "be54034e8aa00b8266157b13334cbae8131b0c32985ff26194df9101e87c3564", "kind": "structure", "alt": "Three views of an N-heterocyclic carbene. Left the ring of five with two nitrogen atoms and the pair on carbon. In the middle the same ring from the side: the pair points down in the plane, and an empty cloud stands across the plane, with a filled cloud on each nitrogen. Right a crystal, with carbon to nitrogen 135 picometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

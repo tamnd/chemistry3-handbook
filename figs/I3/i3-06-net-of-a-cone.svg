@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure i3-06-net-of-a-cone from figs/I3/i3-06-cone.py, function net; no label -->
-<metadata id="m3-figure">{"name": "i3-06-net-of-a-cone", "source": "figs/I3/i3-06-cone.py", "function": "net", "labels": [], "sha256": "b0bfba28097c321ad0fe1a1371dc9f12826dd6f3b292b0901f4c803a6f8acc28", "kind": "drawing", "alt": "Left the net of a cone: a sector of a circle with radius s and the angle alpha. Right the rolled cone with the cone angle theta at the tip and the same length s along the wall. Below, a table with the angle of the sector for five cones."}</metadata>
+<!-- figure i3-06-net-of-a-cone from figs/I3/i3-06-cone.py, function net; fig:tol-net -->
+<metadata id="m3-figure">{"name": "i3-06-net-of-a-cone", "source": "figs/I3/i3-06-cone.py", "function": "net", "labels": ["fig:tol-net"], "sha256": "b0bfba28097c321ad0fe1a1371dc9f12826dd6f3b292b0901f4c803a6f8acc28", "kind": "drawing", "alt": "Left the net of a cone: a sector of a circle with radius s and the angle alpha. Right the rolled cone with the cone angle theta at the tip and the same length s along the wall. Below, a table with the angle of the sector for five cones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

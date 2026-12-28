@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.1pt" height="194.47pt" viewBox="0 0 356.1 194.47">
-<!-- figure i3-06-how-the-angle-is-measured from figs/I3/i3-06-cone.py, function measured; no label -->
-<metadata id="m3-figure">{"name": "i3-06-how-the-angle-is-measured", "source": "figs/I3/i3-06-cone.py", "function": "measured", "labels": [], "sha256": "b0bfba28097c321ad0fe1a1371dc9f12826dd6f3b292b0901f4c803a6f8acc28", "kind": "drawing", "alt": "A slice through a metal and trimethylphosphine. From the metal a line goes straight up through phosphorus at 228 picometres. A second line touches the ball of the outermost hydrogen atom. The angle between them is half the cone angle."}</metadata>
+<!-- figure i3-06-how-the-angle-is-measured from figs/I3/i3-06-cone.py, function measured; fig:tol-how-measured -->
+<metadata id="m3-figure">{"name": "i3-06-how-the-angle-is-measured", "source": "figs/I3/i3-06-cone.py", "function": "measured", "labels": ["fig:tol-how-measured"], "sha256": "b0bfba28097c321ad0fe1a1371dc9f12826dd6f3b292b0901f4c803a6f8acc28", "kind": "drawing", "alt": "A slice through a metal and trimethylphosphine. From the metal a line goes straight up through phosphorus at 228 picometres. A second line touches the ball of the outermost hydrogen atom. The angle between them is half the cone angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

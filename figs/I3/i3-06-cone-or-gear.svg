@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
-<!-- figure i3-06-cone-or-gear from figs/I3/i3-06-cone.py, function gear; no label -->
-<metadata id="m3-figure">{"name": "i3-06-cone-or-gear", "source": "figs/I3/i3-06-cone.py", "function": "gear", "labels": [], "sha256": "47ae5254d7238fb208573efec5d2b15acb7f99675ad3c3731ec1efe21ec9c261", "kind": "drawing", "alt": "Two phosphines side by side, seen from above. Left as two round cones that overlap, so that there seems to be no room. Right as two wheels with three blades each: a blade of the one stands in the gap of the other, at the same distance."}</metadata>
+<!-- figure i3-06-cone-or-gear from figs/I3/i3-06-cone.py, function gear; fig:tol-gear -->
+<metadata id="m3-figure">{"name": "i3-06-cone-or-gear", "source": "figs/I3/i3-06-cone.py", "function": "gear", "labels": ["fig:tol-gear"], "sha256": "b0bfba28097c321ad0fe1a1371dc9f12826dd6f3b292b0901f4c803a6f8acc28", "kind": "drawing", "alt": "Two phosphines side by side, seen from above. Left as two round cones that overlap, so that there seems to be no room. Right as two wheels with three blades each: a blade of the one stands in the gap of the other, at the same distance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

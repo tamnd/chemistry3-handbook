@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="100.87pt" viewBox="0 0 378.1 100.87">
-<!-- figure i3-06-check-order-three from figs/I3/i3-06-band.py, function order; no label -->
-<metadata id="m3-figure">{"name": "i3-06-check-order-three", "source": "figs/I3/i3-06-band.py", "function": "order", "labels": [], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "graph", "alt": "A ruler from 2100 to 2050 with three marks A, B and C at 2097, 2073 and 2056, and three cards with the groups on phosphorus: three cyclohexyl groups, three chlorine, two phenyl and one hydrogen."}</metadata>
+<!-- figure i3-06-check-order-three from figs/I3/i3-06-band.py, function order; fig:tol-check-order -->
+<metadata id="m3-figure">{"name": "i3-06-check-order-three", "source": "figs/I3/i3-06-band.py", "function": "order", "labels": ["fig:tol-check-order"], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "graph", "alt": "A ruler from 2100 to 2050 with three marks A, B and C at 2097, 2073 and 2056, and three cards with the groups on phosphorus: three cyclohexyl groups, three chlorine, two phenyl and one hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

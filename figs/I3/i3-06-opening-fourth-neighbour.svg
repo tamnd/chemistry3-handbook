@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure i3-06-opening-fourth-neighbour from figs/I3/i3-06-band.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "i3-06-opening-fourth-neighbour", "source": "figs/I3/i3-06-band.py", "function": "opening", "labels": [], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "structure", "alt": "Three molecules side by side. Each has a nickel atom with three carbon monoxide below and one phosphine above: with three fluorine atoms, with three benzene rings and with three branched carbon groups. Below them the band: 2111, 2069 and 2056."}</metadata>
+<!-- figure i3-06-opening-fourth-neighbour from figs/I3/i3-06-band.py, function opening; fig:tol-opening -->
+<metadata id="m3-figure">{"name": "i3-06-opening-fourth-neighbour", "source": "figs/I3/i3-06-band.py", "function": "opening", "labels": ["fig:tol-opening"], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "structure", "alt": "Three molecules side by side. Each has a nickel atom with three carbon monoxide below and one phosphine above: with three fluorine atoms, with three benzene rings and with three branched carbon groups. Below them the band: 2111, 2069 and 2056."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

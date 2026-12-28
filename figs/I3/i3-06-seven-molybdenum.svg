@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure i3-06-seven-molybdenum from figs/I3/i3-06-band.py, function seven; no label -->
-<metadata id="m3-figure">{"name": "i3-06-seven-molybdenum", "source": "figs/I3/i3-06-band.py", "function": "seven", "labels": [], "sha256": "f1cf2aea6fc01c80b29fc861a8339499bcaa37bcb7be5c3e5142adf47cf64496", "kind": "graph", "alt": "Seven molybdenum complexes with three carbon monoxide and three other neighbours. For each the two bands and between them the mean. From phosphorus trifluoride to pyridine the mean falls from 2067 to 1793, and the gap between the bands grows from 35 to 142."}</metadata>
+<!-- figure i3-06-seven-molybdenum from figs/I3/i3-06-band.py, function seven; fig:tol-seven -->
+<metadata id="m3-figure">{"name": "i3-06-seven-molybdenum", "source": "figs/I3/i3-06-band.py", "function": "seven", "labels": ["fig:tol-seven"], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "graph", "alt": "Seven molybdenum complexes with three carbon monoxide and three other neighbours. For each the two bands and between them the mean. From phosphorus trifluoride to pyridine the mean falls from 2067 to 1793, and the gap between the bands grows from 35 to 142."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

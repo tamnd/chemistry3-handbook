@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
-<!-- figure i3-06-sum-of-two-effects from figs/I3/i3-06-band.py, function two_effects; no label -->
-<metadata id="m3-figure">{"name": "i3-06-sum-of-two-effects", "source": "figs/I3/i3-06-band.py", "function": "two_effects", "labels": [], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "graph", "alt": "Two pairs of bars that start at one line. In the first, the pair gives much and lowers the band, and the phosphine takes little and raises it a bit. In the second, the pair gives less and the phosphine takes nothing. Both end at the same height. A sketch."}</metadata>
+<!-- figure i3-06-sum-of-two-effects from figs/I3/i3-06-band.py, function two_effects; fig:tol-two-effects -->
+<metadata id="m3-figure">{"name": "i3-06-sum-of-two-effects", "source": "figs/I3/i3-06-band.py", "function": "two_effects", "labels": ["fig:tol-two-effects"], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "graph", "alt": "Two pairs of bars that start at one line. In the first, the pair gives much and lowers the band, and the phosphine takes little and raises it a bit. In the second, the pair gives less and the phosphine takes nothing. Both end at the same height. A sketch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

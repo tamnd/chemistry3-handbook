@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
-<!-- figure i3-06-check-compute-a-cone from figs/I3/i3-06-cone.py, function check_cone; no label -->
-<metadata id="m3-figure">{"name": "i3-06-check-compute-a-cone", "source": "figs/I3/i3-06-cone.py", "function": "check_cone", "labels": [], "sha256": "47ae5254d7238fb208573efec5d2b15acb7f99675ad3c3731ec1efe21ec9c261", "kind": "drawing", "alt": "Three phosphines with mixed groups, A with two ethyl and one phenyl, B with one tert-butyl and two phenyl, C with two methyl and one phenyl. Below a small list of cone angles: methyl 118, ethyl 132, phenyl 145, tert-butyl 182."}</metadata>
+<!-- figure i3-06-check-compute-a-cone from figs/I3/i3-06-cone.py, function check_cone; fig:tol-check-cone -->
+<metadata id="m3-figure">{"name": "i3-06-check-compute-a-cone", "source": "figs/I3/i3-06-cone.py", "function": "check_cone", "labels": ["fig:tol-check-cone"], "sha256": "b0bfba28097c321ad0fe1a1371dc9f12826dd6f3b292b0901f4c803a6f8acc28", "kind": "drawing", "alt": "Three phosphines with mixed groups, A with two ethyl and one phenyl, B with one tert-butyl and two phenyl, C with two methyl and one phenyl. Below a small list of cone angles: methyl 118, ethyl 132, phenyl 145, tert-butyl 182."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

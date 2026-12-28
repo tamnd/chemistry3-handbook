@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.17pt" height="176.47pt" viewBox="0 0 366.17 176.47">
-<!-- figure i3-06-summary-two-scales from figs/I3/i3-06-map.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "i3-06-summary-two-scales", "source": "figs/I3/i3-06-map.py", "function": "summary", "labels": [], "sha256": "eb9b913d9cc40d19fb5cd03e11678c31d82a44cd2305af2ba1882c614d1624cb", "kind": "drawing", "alt": "A table with three rows: the electronic parameter, the cone angle and the bite angle. For each it says what is read, what it does, and what it cannot tell."}</metadata>
+<!-- figure i3-06-summary-two-scales from figs/I3/i3-06-map.py, function summary; fig:tol-summary -->
+<metadata id="m3-figure">{"name": "i3-06-summary-two-scales", "source": "figs/I3/i3-06-map.py", "function": "summary", "labels": ["fig:tol-summary"], "sha256": "0588032f78e1a981fcdff7b45756aef681ed57ef488794c306f7d09a361130aa", "kind": "drawing", "alt": "A table with three rows: the electronic parameter, the cone angle and the bite angle. For each it says what is read, what it does, and what it cannot tell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure i3-06-crowd-lets-go from figs/I3/i3-06-map.py, function crowd; no label -->
-<metadata id="m3-figure">{"name": "i3-06-crowd-lets-go", "source": "figs/I3/i3-06-map.py", "function": "crowd", "labels": [], "sha256": "eb9b913d9cc40d19fb5cd03e11678c31d82a44cd2305af2ba1882c614d1624cb", "kind": "graph", "alt": "Three bars for one platinum atom. It holds four trimethylphosphines, three triphenylphosphines or two tri-tert-butylphosphines. Each bar is cut into the parts of the single cones, 24, 35 and 51 percent, and all three bars end close to 100 percent."}</metadata>
+<!-- figure i3-06-crowd-lets-go from figs/I3/i3-06-map.py, function crowd; fig:tol-crowd -->
+<metadata id="m3-figure">{"name": "i3-06-crowd-lets-go", "source": "figs/I3/i3-06-map.py", "function": "crowd", "labels": ["fig:tol-crowd"], "sha256": "0588032f78e1a981fcdff7b45756aef681ed57ef488794c306f7d09a361130aa", "kind": "graph", "alt": "Three bars for one platinum atom. It holds four trimethylphosphines, three triphenylphosphines or two tri-tert-butylphosphines. Each bar is cut into the parts of the single cones, 24, 35 and 51 percent, and all three bars end close to 100 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

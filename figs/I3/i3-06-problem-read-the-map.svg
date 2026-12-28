@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure i3-06-problem-read-the-map from figs/I3/i3-06-map.py, function read; no label -->
-<metadata id="m3-figure">{"name": "i3-06-problem-read-the-map", "source": "figs/I3/i3-06-map.py", "function": "read", "labels": [], "sha256": "ddffdaded677b614f86a30ab841ca9e9d9d27faa647ce619b2e570fb1d0bbbe6", "kind": "graph", "alt": "A part of the map with six points and their names: trimethyl, triethyl, triphenyl, triisopropyl, tricyclohexyl and tri-tert-butylphosphine."}</metadata>
+<!-- figure i3-06-problem-read-the-map from figs/I3/i3-06-map.py, function read; fig:tol-problem-map -->
+<metadata id="m3-figure">{"name": "i3-06-problem-read-the-map", "source": "figs/I3/i3-06-map.py", "function": "read", "labels": ["fig:tol-problem-map"], "sha256": "0588032f78e1a981fcdff7b45756aef681ed57ef488794c306f7d09a361130aa", "kind": "graph", "alt": "A part of the map with six points and their names: trimethyl, triethyl, triphenyl, triisopropyl, tricyclohexyl and tri-tert-butylphosphine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

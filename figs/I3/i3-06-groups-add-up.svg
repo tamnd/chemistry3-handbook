@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.87pt" viewBox="0 0 378.1 165.87">
-<!-- figure i3-06-groups-add-up from figs/I3/i3-06-band.py, function groups; no label -->
-<metadata id="m3-figure">{"name": "i3-06-groups-add-up", "source": "figs/I3/i3-06-band.py", "function": "groups", "labels": [], "sha256": "f1cf2aea6fc01c80b29fc861a8339499bcaa37bcb7be5c3e5142adf47cf64496", "kind": "graph", "alt": "A graph of the parameter against the number of phenyl groups on phosphorus. The points: none 2083.2, two 2073.3, three 2068.9. They lie near a falling line. At one phenyl group the line has an open circle at 2078."}</metadata>
+<!-- figure i3-06-groups-add-up from figs/I3/i3-06-band.py, function groups; fig:tol-groups-add -->
+<metadata id="m3-figure">{"name": "i3-06-groups-add-up", "source": "figs/I3/i3-06-band.py", "function": "groups", "labels": ["fig:tol-groups-add"], "sha256": "9482698ca38196358ca8675651ca340d3367fc0ca71af6bc3d514196ee056d6a", "kind": "graph", "alt": "A graph of the parameter against the number of phenyl groups on phosphorus. The points: none 2083.2, two 2073.3, three 2068.9. They lie near a falling line. At one phenyl group the line has an open circle at 2078."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

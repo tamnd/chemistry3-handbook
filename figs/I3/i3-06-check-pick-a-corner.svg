@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.21pt" height="190.87pt" viewBox="0 0 375.21 190.87">
-<!-- figure i3-06-check-pick-a-corner from figs/I3/i3-06-map.py, function corner; no label -->
-<metadata id="m3-figure">{"name": "i3-06-check-pick-a-corner", "source": "figs/I3/i3-06-map.py", "function": "corner", "labels": [], "sha256": "ddffdaded677b614f86a30ab841ca9e9d9d27faa647ce619b2e570fb1d0bbbe6", "kind": "graph", "alt": "The map without names. Four points A, B, C and D: A at 107 degrees and 2080, B at 118 and 2064, C at 182 and 2056, D at 184 and 2091."}</metadata>
+<!-- figure i3-06-check-pick-a-corner from figs/I3/i3-06-map.py, function corner; fig:tol-check-corner -->
+<metadata id="m3-figure">{"name": "i3-06-check-pick-a-corner", "source": "figs/I3/i3-06-map.py", "function": "corner", "labels": ["fig:tol-check-corner"], "sha256": "0588032f78e1a981fcdff7b45756aef681ed57ef488794c306f7d09a361130aa", "kind": "graph", "alt": "The map without names. Four points A, B, C and D: A at 107 degrees and 2080, B at 118 and 2064, C at 182 and 2056, D at 184 and 2091."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure i3-06-cone-in-space from figs/I3/i3-06-cone.py, function in_space; no label -->
-<metadata id="m3-figure">{"name": "i3-06-cone-in-space", "source": "figs/I3/i3-06-cone.py", "function": "in_space", "labels": [], "sha256": "47ae5254d7238fb208573efec5d2b15acb7f99675ad3c3731ec1efe21ec9c261", "kind": "molecule-3d", "alt": "Two phosphines on a metal with their cones. Left trimethylphosphine in a cone of 118 degrees, right triphenylphosphine in a flatter cone of 145 degrees. The tip of each cone is the metal, and the cone opens round the phosphine."}</metadata>
+<!-- figure i3-06-cone-in-space from figs/I3/i3-06-cone.py, function in_space; fig:tol-cone -->
+<metadata id="m3-figure">{"name": "i3-06-cone-in-space", "source": "figs/I3/i3-06-cone.py", "function": "in_space", "labels": ["fig:tol-cone"], "sha256": "b0bfba28097c321ad0fe1a1371dc9f12826dd6f3b292b0901f4c803a6f8acc28", "kind": "molecule-3d", "alt": "Two phosphines on a metal with their cones. Left trimethylphosphine in a cone of 118 degrees, right triphenylphosphine in a flatter cone of 145 degrees. The tip of each cone is the metal, and the cone opens round the phosphine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

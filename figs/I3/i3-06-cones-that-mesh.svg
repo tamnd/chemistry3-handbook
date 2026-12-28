@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.94pt" height="219.87pt" viewBox="0 0 372.94 219.87">
-<!-- figure i3-06-cones-that-mesh from figs/I3/i3-06-cone.py, function mesh; no label -->
-<metadata id="m3-figure">{"name": "i3-06-cones-that-mesh", "source": "figs/I3/i3-06-cone.py", "function": "mesh", "labels": [], "sha256": "47ae5254d7238fb208573efec5d2b15acb7f99675ad3c3731ec1efe21ec9c261", "kind": "structure", "alt": "A crystal structure of an iridium atom with one chlorine and three triphenylphosphines, each phosphine in its own tone. The benzene rings of one stand in the gaps of the next. Beside it the sum: 35 and 35 and 35 is 105 percent of a sphere, and still all three are there."}</metadata>
+<!-- figure i3-06-cones-that-mesh from figs/I3/i3-06-cone.py, function mesh; fig:tol-mesh -->
+<metadata id="m3-figure">{"name": "i3-06-cones-that-mesh", "source": "figs/I3/i3-06-cone.py", "function": "mesh", "labels": ["fig:tol-mesh"], "sha256": "b0bfba28097c321ad0fe1a1371dc9f12826dd6f3b292b0901f4c803a6f8acc28", "kind": "structure", "alt": "A crystal structure of an iridium atom with one chlorine and three triphenylphosphines, each phosphine in its own tone. The benzene rings of one stand in the gaps of the next. Beside it the sum: 35 and 35 and 35 is 105 percent of a sphere, and still all three are there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.47pt" viewBox="0 0 378.1 169.47">
-<!-- figure i3-06-problem-loss-of-a-phosphine from figs/I3/i3-06-arms.py, function loss; no label -->
-<metadata id="m3-figure">{"name": "i3-06-problem-loss-of-a-phosphine", "source": "figs/I3/i3-06-arms.py", "function": "loss", "labels": [], "sha256": "9fb6c93d78b828aca1846f3e42cdec291b771bb54fd3ea874d1323712e4e7e8e", "kind": "graph", "alt": "Two plots of the heat that it takes to pull six phosphines off titanium. Against Tolman's cone angle the two phosphites with 107 and 109 degrees lie far below the others. Against a computed angle all six lie on one falling line."}</metadata>
+<!-- figure i3-06-problem-loss-of-a-phosphine from figs/I3/i3-06-arms.py, function loss; fig:tol-problem-loss -->
+<metadata id="m3-figure">{"name": "i3-06-problem-loss-of-a-phosphine", "source": "figs/I3/i3-06-arms.py", "function": "loss", "labels": ["fig:tol-problem-loss"], "sha256": "51be7125bce9878e3a9452092889b7adb4681a861a294b96dad87305a8c853f8", "kind": "graph", "alt": "Two plots of the heat that it takes to pull six phosphines off titanium. Against Tolman's cone angle the two phosphites with 107 and 109 degrees lie far below the others. Against a computed angle all six lie on one falling line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
