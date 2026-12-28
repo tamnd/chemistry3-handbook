@@ -1,0 +1,44 @@
+# E4, chapter 12. What is in the rest of a melt while crystals grow and leave, compared with the start: w/w0 = F^(D - 1), F the share still melt.
+# Three elements: D = 0 (no crystal takes it), D = 0.5 (a little), D = 5 (much). A model with fixed D. The still picture is figs/E4/e4-12-melt.py (last water of a granite).
+inputs:
+  - key: share
+    label: {en: "Still melt", vi: "Phần còn nóng chảy"}
+    unit: "%"
+    min: 5
+    max: 100
+    step: 1
+    start: 50
+readout:
+  - key: none
+    label: {en: "D = 0, times the start", vi: "D = 0, số lần so với lúc đầu"}
+    digits: 2
+  - key: little
+    label: {en: "D = 0.5, times the start", vi: "D = 0,5, số lần so với lúc đầu"}
+    digits: 2
+  - key: much
+    label: {en: "D = 5, times the start", vi: "D = 5, số lần so với lúc đầu"}
+    digits: 4
+say:
+  start:
+    en: "All of it is melt. No crystal has grown, and nothing has changed."
+    vi: "Tất cả còn nóng chảy. Chưa có tinh thể nào lớn lên, và chưa có gì thay đổi."
+  early:
+    en: "Look at the orange curve. The crystals take this element first, and the melt loses it early."
+    vi: "Hãy nhìn đường màu cam. Tinh thể lấy nguyên tố này trước, và phần nóng chảy mất nó từ sớm."
+  late:
+    en: "Now the blue curve goes up fast. What no crystal wants collects in a small rest."
+    vi: "Bây giờ đường màu xanh lên nhanh. Thứ mà không tinh thể nào nhận dồn lại trong phần nhỏ còn lại."
+# By hand: at 10 percent F = 0.1. 1/F = 10, the root of 10 is 3.16, and 0.1^4 = 0.0001.
+checks:
+  - in: {share: 100}
+    out: {none: 1, little: 1, much: 1, say: start}
+  - in: {share: 80}
+    out: {none: 1.25, little: 1.11803398875, much: 0.4096, say: early}
+  - in: {share: 50}
+    out: {none: 2, little: 1.41421356237, much: 0.0625, say: early}
+  - in: {share: 25}
+    out: {none: 4, little: 2, much: 0.00390625, say: late}
+  - in: {share: 10}
+    out: {none: 10, little: 3.16227766017, much: 0.0001, say: late}
+  - in: {share: 5}
+    out: {none: 20, little: 4.472135955, much: 0.00000625, say: late}
