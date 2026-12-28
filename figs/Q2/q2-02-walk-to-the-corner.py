@@ -1,4 +1,6 @@
 """Q2, Chapter 2, fig:lev-walk. Two roads on the map of water, and the error at each step. Data: data/Q2/water-map, map.csv."""
+from itertools import pairwise
+
 from _q2_02 import BACK, FULL, HF, INK, SET, STRUT, WAVE, card, figure, num, page, table, tint
 
 ROADS = ((HF, (("HF", "sto-3g"), ("HF", "cc-pvdz"), ("HF", "cc-pvtz"), ("HF", "cc-pvqz"), ("MP2", "cc-pvqz"), ("CCSD(T)", "cc-pvqz")), -0.12),
@@ -28,7 +30,7 @@ def walk(c):
     c.text((x0 + 2 * w, 0.25), STRUT + "error in kJ/mol in each field", color="muted")
     for colour, road, shift in ROADS:
         p = [(at(q)[0] + shift, at(q)[1] - 0.28 + shift) for q in road]
-        for a, b in zip(p, p[1:], strict=False):
+        for a, b in pairwise(p):
             c.segment(a, b, color=colour, width=2.2, layer=BACK + 1)
         for q in p:
             c.point(q, color=colour, r=2.4)
