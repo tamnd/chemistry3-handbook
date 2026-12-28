@@ -23,10 +23,10 @@ say:
     vi: "Nhiều lần rửa nhỏ. Cộng lại thì được nhiều hơn, còn mỗi lần được ít hơn."
   day:
     en: "About one day apart, the daughter is close to its top at each wash."
-    vi: "Cách nhau chừng một ngày, mỗi lần rửa hạt nhân con ở gần đỉnh."
+    vi: "Cách nhau chừng một ngày, mỗi lần rửa con ở gần đỉnh."
   rare:
     en: "The top is past, and the daughter falls with its mother. The wait brings nothing more."
-    vi: "Đỉnh đã qua, hạt nhân con giảm theo mẹ. Chờ thêm không được gì nữa."
+    vi: "Đỉnh đã qua, con giảm theo mẹ. Chờ thêm không được gì nữa."
 checks:
   - in: {gap: 4}
     out: {first: 0.316622212472, washes: 30, sum: 5.510848199411, say: often}

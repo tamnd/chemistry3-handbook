@@ -10,11 +10,11 @@ inputs:
     start: 1
 readout:
   - key: stock
-    label: {en: "Stock, and the stream that is lost", vi: "Lượng có, và dòng mất đi"}
+    label: {en: "Stock, and the stream that is lost", vi: "Lượng có sẵn, và dòng mất đi"}
     unit: "%"
     digits: 1
   - key: never
-    label: {en: "Stock if nothing decayed", vi: "Lượng có nếu không phân rã"}
+    label: {en: "Stock if nothing decayed", vi: "Lượng có sẵn nếu không gì phân rã"}
     unit: "%"
     digits: 1
   - key: more
@@ -24,7 +24,7 @@ readout:
 say:
   empty:
     en: "Nothing is there, so nothing is lost. The stock grows at the full rate."
-    vi: "Chưa có gì nên chưa mất gì. Lượng có tăng với tốc độ lớn nhất."
+    vi: "Chưa có gì nên chưa mất gì. Lượng có sẵn tăng với tốc độ lớn nhất."
   climbs:
     en: "More is made than is lost. With each half-life the part that is missing becomes half as large."
     vi: "Tạo ra nhiều hơn mất đi. Sau mỗi chu kì bán rã, phần còn thiếu giảm một nửa."

@@ -72,9 +72,9 @@ Think of how little there was. Joliot spoke of less than a millionth of a billio
 *Guess first.* A mole has $6 \times 10^{23}$ atoms in 30 g. So $10^{-16}$ g should still be a crowd.
 
 *Work.* The number of atoms is
-$$ N = \frac{10^{-16}\ \mathrm{g}}{29.98\ \mathrm{g/mol}} \times 6.022 \times 10^{23}\ \mathrm{mol^{-1}} = 2.0 \times 10^{6} . $$
+$$ N = \frac{10^{-16}\ \mathrm{g}}{\qty{29.98}{}\ \mathrm{g/mol}} \times \qty{6.022}{} \times 10^{23}\ \mathrm{mol^{-1}} = \qty{2.0}{} \times 10^{6} . $$
 The decay constant is $0.6931/(150\ \mathrm{s})$ = 0.00462 per second. So @eq:clk-activity gives
-$$ \mathcal{A} = \lambda N = 0.00462\ \mathrm{s^{-1}} \times 2.0 \times 10^{6} = 9300\ \mathrm{Bq} . $$
+$$ \mathcal{A} = \lambda N = \qty{0.00462}{}\ \mathrm{s^{-1}} \times \qty{2.0}{} \times 10^{6} = 9300\ \mathrm{Bq} . $$
 
 *Look back.* No balance feels $10^{-16}$ g. But 9300 decays in a second fill a counter with clicks. *Short-lived atoms are few and loud.* A few million atoms are a few times this much, so the two statements of Joliot go together.
 :::
