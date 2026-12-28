@@ -34,9 +34,9 @@ Tờ bìa và bốn nếp gấp của nó. Ba nếp là thung lũng (nét liền
 
 **Vùng đất.**
 
-1. Vẽ đường giữa của tờ bìa từ mép trên xuống tâm. Đây là thung lũng thứ nhất.
-2. Từ tâm, vẽ một đường đến mỗi góc dưới. Đây là hai thung lũng còn lại. Giữa hai đường ấy, vẽ tiếp đường giữa xuống mép dưới. Đây là sống đồi.
-3. Đi dọc mọi đường bằng cây bút hết mực và cái thước, để bìa dễ gấp. Gấp ba thung lũng cho hai bên hơi nâng lên, và gấp sống đồi hơi ngược lại. Các nếp gấp vẫn phẳng, phẳng cỡ một cuốn sách đang mở.
+1. Kẻ vạch giữa của tờ bìa từ mép trên xuống tâm. Đây là thung lũng thứ nhất.
+2. Từ tâm, kẻ một vạch đến mỗi góc dưới. Đây là hai thung lũng còn lại. Giữa hai vạch ấy, kẻ tiếp vạch giữa xuống mép dưới. Đây là sống đồi.
+3. Đi dọc mọi vạch bằng cây bút hết mực và cái thước, để bìa dễ gấp. Gấp ba thung lũng cho hai bên hơi nâng lên, và gấp sống đồi hơi ngược lại. Các nếp gấp vẫn phẳng, phẳng cỡ một cuốn sách đang mở.
 4. Đặt mép trên lên cuốn sách và dán lại bằng băng dính. Đặt cái khăn quanh đầu dưới.
 
 **Chỗ xuất phát.** Gấp mẩu giấy cứng thành một cái máng nhỏ, dài bằng ngón tay của bạn. Viên bi lăn ra từ đó. Đánh dấu trên bìa chỗ cái máng kết thúc, và đừng bao giờ dời chỗ này.
@@ -45,7 +45,7 @@ Tờ bìa và bốn nếp gấp của nó. Ba nếp là thung lũng (nét liền
 
 1. Đặt cái máng đúng dọc theo thung lũng thứ nhất. Cho viên bi lăn từ đầu trên của máng, không đẩy. Viết T (trái) hoặc P (phải). Làm 20 lần.
 2. Nếu hơn 15 trong 20 lần đi về một phía, vùng đất không đối xứng gương. Hãy xoay hoặc ấn tờ bìa một chút, rồi làm lại từ đầu.
-3. Bây giờ xoay cái máng để nó hơi chĩa sang trái. Đầu dưới của nó vẫn ở chỗ đánh dấu, và đầu trên vẫn ở độ cao cũ. Kẻ một đường dọc theo máng, để bạn tìm lại được độ xiên này. Làm 20 lần chạy.
+3. Bây giờ xoay cái máng để nó hơi chĩa sang trái. Đầu dưới của nó vẫn ở chỗ đánh dấu, và đầu trên vẫn ở độ cao cũ. Kẻ một vạch dọc theo máng, để bạn tìm lại được độ xiên này. Làm 20 lần chạy.
 4. Xoay nó đến gấp đôi độ xiên này, và làm thêm 20 lần nếu bạn còn thời gian.
 
 | Xuất phát | Trái | Phải | Phần sang trái |
