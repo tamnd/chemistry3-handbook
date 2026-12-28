@@ -26,7 +26,7 @@ The first column is the weak one. All steels have a modulus near 200 GPa, so 247
 
 ## B. Solids on the map {#sec:m3-table-map}
 
-The six solids of the poles first. The last two columns are for the bet of Chapter 5: a round pole on supports 50 cm apart, which bends by 10 mm under 100 N.
+The six solids of the poles first. The last two columns are for the bet of Chapter 5: a round pole on supports 50 cm apart, which bends by 10 mm under 100 N. They count the stiffness only. The pole of steel would stay bent under this load, and to spring back it needs 8.0 mm and 198 g (@sec:idx-two-limits).
 
 | Solid | Density / g/cm³ | Modulus / GPa | Strength / MPa | Thickness / mm | Mass / g |
 | :-------------------------- | ---------: | ---------: | -----------------: | ----------: | -------: |
@@ -37,7 +37,7 @@ The six solids of the poles first. The last two columns are for the bet of Chapt
 | lodgepole pine, along the grain | 0.46 | 9.2 | 65, breaks when bent | 15.5 | 43 |
 | carbon fibre in resin, along the fibre | 1.6 | 181 | 1240, breaks | 7.4 | 34 |
 
-And the others of the map:
+And the others of the map, without its three foams (@sec:idx-foam):
 
 | Solid | Density / g/cm³ | Modulus / GPa | Strength / MPa |
 | :------------------------ | -------------: | -------------: | --------------------: |
@@ -59,7 +59,7 @@ The metals are from a handbook for aircraft [@milhdbk1994a; @milhdbk1994b], the 
 
 ## C. How long a bar lives {#sec:m3-table-fatigue}
 
-Bars that were pulled and pushed by equal amounts until they broke [@grover1951]. Each line is the life of one bar. The next bar may live twice as long, or half as long (@ex:tir-scatter).
+Bars that were pulled and pushed by equal amounts until they broke [@grover1951]. Each line is the life of one bar. The next bar may live twice as long, or half as long (@ex:tir-scatter). One bar of the aluminium alloy is left out. It broke at 276 MPa after 12,000 loads, but not at the place where all the others broke (@lab:tir-bars-that-tired).
 
 | Highest stress / MPa | Loads, aluminium 24S-T3 |
 | ---: | ---: |

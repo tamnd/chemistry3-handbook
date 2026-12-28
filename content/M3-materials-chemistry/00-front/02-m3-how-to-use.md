@@ -7,7 +7,7 @@ You need a pencil, squared paper and a calculator with a key for the square root
 ## Four ways through {#sec:m3-four-ways}
 
 ::: figure fig:m3-chapter-graph {fig=m3-00-chapter-graph width=1}
-The fourteen chapters and four ways through them. Each column is one way, read from the top down.
+The fourteen chapters and four ways through them. Each column is one way, read from the top down. The grey lines on the left join a chapter with a later one that uses it.
 :::
 
 Nobody has to read fourteen chapters in a row. @fig:m3-chapter-graph has four ways.
