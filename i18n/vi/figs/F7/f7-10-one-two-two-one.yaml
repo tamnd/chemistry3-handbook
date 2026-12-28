@@ -1,0 +1,4 @@
+"Four floors. Lowest, alpha plus 2 beta: one level with two electrons, the pattern 1, 1, 1, 1, 1, 1, no change of sign. Second, alpha plus beta: two levels with four electrons, the patterns 2, 1, minus 1, minus 2, minus 1, 1 and 0, 1, 1, 0, minus 1, minus 1, two changes. Third, alpha minus beta: two empty levels, four changes. Top, alpha minus 2 beta: one empty level with alternating signs, six changes.": "Bốn tầng. Thấp nhất, alpha cộng 2 beta: một mức với hai electron, hình mẫu 1, 1, 1, 1, 1, 1, không có lần đổi dấu nào. Thứ hai, alpha cộng beta: hai mức với bốn electron, các hình mẫu 2, 1, trừ 1, trừ 2, trừ 1, 1 và 0, 1, 1, 0, trừ 1, trừ 1, hai lần đổi dấu. Thứ ba, alpha trừ beta: hai mức trống, bốn lần đổi dấu. Trên cùng, alpha trừ 2 beta: một mức trống với các dấu xen kẽ, sáu lần đổi dấu."
+"levels": "các mức"
+"patterns": "các hình mẫu"
+"changes of sign": "số lần đổi dấu"

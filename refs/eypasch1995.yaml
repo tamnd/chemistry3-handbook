@@ -1,0 +1,13 @@
+key: eypasch1995
+type: article
+authors: [Ernst Eypasch, Rolf Lefering, C. K. Kum, Hans Troidl]
+title: "Probability of adverse events that have not yet occurred: a statistical reminder"
+journal: BMJ
+volume: 311
+number: 7005
+pages: 619-620
+year: 1995
+doi: 10.1136/bmj.311.7005.619
+accessed: 2026-12-28
+open: true
+note: "Abstract read. States the rule of three: when no adverse event has happened in n cases with n above about 30, the top of the 95 percent confidence interval for the rate is 3/n."

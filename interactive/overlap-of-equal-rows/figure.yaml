@@ -27,16 +27,16 @@ readout:
 say:
   axis:
     en: "The ball stands on the axis. It meets one half of the p cloud only, and the overlap is as large as it can be at this distance."
-    vi: "Quả cầu nằm trên trục. Nó chỉ gặp một nửa của đám mây p, và độ xen phủ lớn nhất có thể ở khoảng cách này."
+    vi: "Quả cầu đứng trên trục. Nó chỉ gặp một nửa của đám mây p, và ở khoảng cách này độ xen phủ không thể lớn hơn."
   same:
     en: "The plus half has more part in the overlap than the minus half. The sum is not zero."
-    vi: "Nửa dương góp vào độ xen phủ nhiều hơn nửa âm. Tổng không bằng không."
+    vi: "Nửa cộng góp vào độ xen phủ nhiều hơn nửa trừ. Tổng khác 0."
   other:
     en: "The minus half has more part in the overlap than the plus half. The sum is not zero, and it is negative."
-    vi: "Nửa âm góp vào độ xen phủ nhiều hơn nửa dương. Tổng không bằng không, và là số âm."
+    vi: "Nửa trừ góp vào độ xen phủ nhiều hơn nửa cộng. Tổng khác 0, và là số âm."
   zero:
     en: "Now a mirror holds the ball and exchanges the two halves of the p cloud. For each plus there is an equal minus, so the overlap is zero."
-    vi: "Bây giờ có một gương chứa quả cầu và đổi chỗ hai nửa của đám mây p. Mỗi phần dương có một phần âm bằng nó, nên độ xen phủ bằng không."
+    vi: "Bây giờ có một cái gương chứa quả cầu và đổi chỗ hai nửa của đám mây p. Mỗi phần cộng có một phần trừ lớn bằng nó, nên độ xen phủ bằng 0."
 checks:
   - in: {angle: 0, turn: 0, tilt: 0}
     out: {overlap: 100, say: axis}

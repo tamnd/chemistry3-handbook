@@ -1,0 +1,5 @@
+"radius": "bán kính"
+"count / area, count / volume": "số đếm / diện tích, số đếm / thể tích"
+"part of a circle": "phần hình tròn"
+"part of a ball": "phần quả cầu"
+"Counted points divided by the area or the volume, against the radius from 3 to 200 on a scale of powers. For the plane the points climb from 0.57 to 0.99. For the ball they climb from 0.50 over 0.78 at the radius 10 and 0.98 at 100 to 0.99. A dashed line stands at one.": "Số điểm đếm được chia cho diện tích hoặc cho thể tích, theo bán kính từ 3 đến 200 trên thang luỹ thừa. Với mặt phẳng, các điểm đi lên từ 0,57 đến 0,99. Với quả cầu, chúng đi lên từ 0,50 qua 0,78 ở bán kính 10 và 0,98 ở bán kính 100 đến 0,99. Một đường gạch nằm ở số một."
