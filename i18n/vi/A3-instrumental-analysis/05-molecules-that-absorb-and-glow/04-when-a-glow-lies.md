@@ -1,7 +1,7 @@
 ---
-title: "title: Khi ánh huỳnh quang nói dối"
+title: Khi ánh huỳnh quang nói dối
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/04-when-a-glow-lies.md
-source_hash: af3ca6d6
+source_hash: 921b030b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Một loại nước tonic có 65 mg quinine trong một lít. Nó nằm trong c
 *Nhìn lại.* 92 phần trăm ánh sáng mất trước khi đến vách bên kia, và phần lớn mất trước chỗ giữa. Giá trị $\varepsilon$ này là của acid mạnh trong phòng thí nghiệm. Trong chai, acid yếu hơn, nên con số thật là một con số khác. Dù vậy, cái đầu tối vẫn có ở đó.
 :::
 
-@fig:glw-bends vẽ ánh huỳnh quang mà ba đầu dò sẽ thấy. Đường thẳng là lời hứa của @law:glw-little. Đường cong rồi nằm ngang là của cả cái cốc. Đường thứ ba là của một phần năm ở giữa. Nó có đỉnh ở độ hấp thụ 0,88, với quinine là 53 mg/L. *Từ đó trở đi, nhiều hơn lại cho ít hơn.*
+@fig:glw-bends vẽ ánh huỳnh quang mà ba đầu dò sẽ thấy. Đường thẳng là lời hứa của @law:glw-little. Đường này cong đi, rồi nằm ngang là của cả cái cốc. Đường thứ ba là của một phần năm ở giữa. Nó có đỉnh ở độ hấp thụ 0,88, với quinine là 53 mg/L. *Từ đó trở đi, nhiều hơn lại cho ít hơn.*
 
 ::: figure fig:glw-bends {fig=a3-05-glow-bends-down width=1}
 Ánh huỳnh quang theo nồng độ quinine, tính cho một cuvette 1 cm. Đường nét đứt là điều bạn mong. Hai lượng khác nhau có thể cho cùng một ánh huỳnh quang.
@@ -95,7 +95,7 @@ Món vay kéo dài chừng 19 nanô giây. Trong khoảng ấy, một ion chlori
 **Sự dập tắt huỳnh quang** là sự mất ánh huỳnh quang vì một hạt khác lấy năng lượng của phân tử đang kích thích trước khi nó kịp phát sáng. Chất được đo không bị tiêu hao.
 :::
 
-Cần bao nhiêu muối? Phần ánh huỳnh quang còn lại là $1/(1 + K\,[\mathrm{Cl^-}])$. Từ tốc độ đo được của các va chạm ấy, $5{,}2 \times 10^{9}$ L/(mol s) [@gutow2005], và thời gian sống, ta được $K = 5{,}2 \times 10^{9} \times 19{,}3 \times 10^{-9} = 100$ L/mol. Vậy với 10 mmol/L chloride, ánh huỳnh quang còn một nửa. Với 100 mg chloride trong một lít, tức 2,8 mmol/L, vẫn còn 78 phần trăm. Một loại nước uống có thể có chừng ấy. Ai pha dung dịch chuẩn bằng nước tinh khiết mà pha loãng mẫu bằng nước máy thì mất một phần năm, và không nhận ra.
+Cần bao nhiêu muối? Phần ánh huỳnh quang còn lại là $1/(1 + K\,[\mathrm{Cl^-}])$. Từ tốc độ đo được của các va chạm ấy, $5{,}2 \times 10^{9}$ L/(mol s) [@gutow2005], và thời gian sống, ta được $K = 5{,}2 \times 10^{9} \times 19{,}2 \times 10^{-9} = 100$ L/mol. Vậy với 10 mmol/L chloride, ánh huỳnh quang còn một nửa. Với 100 mg chloride trong một lít, tức 2,8 mmol/L, vẫn còn 78 phần trăm. Một loại nước uống có thể có chừng ấy. Ai pha dung dịch chuẩn bằng nước tinh khiết mà pha loãng mẫu bằng nước máy thì mất một phần năm, và không nhận ra.
 
 ## Một câu hỏi cho mẫu {#sec:glw-dilute}
 

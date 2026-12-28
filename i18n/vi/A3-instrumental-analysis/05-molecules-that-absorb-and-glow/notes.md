@@ -1,5 +1,5 @@
 ---
-title: "title: Ghi chú"
+title: Ghi chú
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/notes.md
 source_hash: 71a8a71e
 translator: agent:vi-2026-12
