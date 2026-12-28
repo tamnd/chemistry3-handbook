@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:stl-colloid
 1. Fog: liquid in gas. Whipped cream: gas in liquid, with drops of fat beside it. Bread: gas in solid. The ink: solid in liquid.
 2. 100 times: the size is 100 times smaller.
-3. A piece of gold has an inside and a face, and it is made of thousands of atoms. A molecule of sugar is all there is, and it has no gold inside a gold skin.
+3. A piece of gold has an inside and a face, and it is made of thousands of atoms. A molecule of sugar is one single thing without an inside.
 4. Gases always mix molecule by molecule. No piece of one gas stays together in another one.
 :::
 
@@ -164,7 +164,7 @@ It is the fifth power.
 
 *(b)* The speeds are 2.5 mm/s, 25 µm/s and 0.25 µm/s. For 4.0 m they need 1600 s, 1.8 days and 183 days. With 0.050 m/s they get 80 m, 7.9 km and 790 km far.
 
-*(c)* Only those of 0.5 µm. The sand lies at the mouth, and the silt lies in the first half of the lake.
+*(c)* Only those of 0.5 µm. The coarse ones lie at the mouth of the river, and the middle ones lie in the first half of the lake.
 
 *(d)* "Far from other balls". In salt water the grains stick when they meet, and a lump falls faster than a single grain.
 :::

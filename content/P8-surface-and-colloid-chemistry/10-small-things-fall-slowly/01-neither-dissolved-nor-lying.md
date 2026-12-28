@@ -7,7 +7,7 @@ Stir a spoon of sugar into a glass of water. The sugar is gone, and the water is
 ## Between a molecule and a grain of sand {#sec:stl-between}
 
 ::: figure fig:stl-scale {fig=p8-10-scale-of-small width=1}
-Things on one scale. Each step to the right is ten times larger. The grey band goes from 1 nm to 1 µm.
+Things on one scale. Each step to the right is ten times larger. The grey band goes from 1 nm to 1 µm. The width of a virus is from [@wikipediavirus2026].
 :::
 
 A molecule of sugar is about 1 nm wide. A grain of fine sand has 100,000 times this width. Between the two lies a broad land, and for a long time nobody had a word for what lives there. You cannot see its people in a common microscope, and a filter paper does not hold them back. So they look as if they were dissolved. And yet each of them is a body with an inside and a face, made of thousands or millions of molecules.
