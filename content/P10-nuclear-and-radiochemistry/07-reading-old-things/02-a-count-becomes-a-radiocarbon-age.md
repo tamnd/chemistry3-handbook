@@ -48,7 +48,7 @@ Fourteen decays in a minute sound like a good supply. How many atoms stand behin
 :::
 
 ::: figure fig:old-one-in-a-trillion {fig=p10-07-one-in-a-trillion width=1}
-How many atoms of each isotope are in one gram of living carbon. Each step of the axis is a factor of ten.
+How many atoms of each isotope are in one gram of living carbon. Each step of the axis is a factor of 100,000.
 :::
 
 @fig:old-one-in-a-trillion shows why this is hard. It also shows a way out. Do not wait for the atoms to decay. *Count them.* Since the late 1970s machines can do that. They turn the carbon into a beam of ions and sort them by mass. A decay counter needs grams of material. A machine that counts atoms is content with half a milligram of carbon [@wikipediaradiocarbon2026]. So a museum now gives a thread where it once gave a sleeve. How such a machine works is a matter for Volume A5. For this chapter both ways end in the same number.
