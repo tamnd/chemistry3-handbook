@@ -18,7 +18,7 @@ The bill for this comes in a second gas. For each tonne of hydrogen the equation
 The machine that takes hydrogen from methane. What you see, what the molecules do, and what the account says.
 :::
 
-There is a puzzle in it as well. Mix methane and steam in a room, wait a year, and nothing has happened. The tables say the same thing: at 25 °C the reaction does not go. And yet it goes in hundreds of plants, day and night, in tubes that stand in a fire (@fig:rfm-three-views). What does the fire change?
+There is a puzzle in it as well. Methane and steam can lie side by side for a year, and nothing happens. The tables say the same thing: at 25 °C the reaction does not go. And yet it goes in hundreds of plants, day and night, in tubes that stand in a fire (@fig:rfm-three-views). What does the fire change?
 
 ## Goals
 
