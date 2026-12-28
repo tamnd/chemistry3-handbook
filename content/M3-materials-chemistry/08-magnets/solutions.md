@@ -63,7 +63,7 @@ title: Answers
 
 *(b)* The strip. The shop that makes the card writes on it with a small magnetic head, and the head must be able to turn its grains. A coercivity like that of SmCo₅ would make this impossible. But if it is too small, a magnet in a handbag wipes the strip.
 
-*(c)* Each round turns the area of its loop into heat, and a charger makes very many rounds in a second. With a wide loop the core would get far too hot. In truth the small coil could not even drive it round.
+*(c)* Each round turns the area of its loop into heat, and a charger makes many thousand rounds in a second. With a wide loop the core would get far too hot. In truth the small coil could not even drive it round.
 :::
 
 ::: answer exr:dom-one-point-two-tesla
@@ -99,7 +99,7 @@ title: Answers
 :::
 
 ::: solution exr:dom-door-of-a-fridge
-*What you see.* The strip pulls the seal to the steel of the frame. Its pull is short: it is felt only over the last millimetres. The hose can stretch and bend, so it closes small gaps, though door and frame are never quite flat.
+*What you see.* The strip pulls the seal to the steel of the frame. Its pull is short: it is felt only over the last millimetres. The hose can stretch and bend, so it closes small gaps, though door and frame are never perfectly flat.
 
 *Particles.* Each grain of the ferrite has its own easy axis, and the grain is so small that walls hardly start in it. So each grain remembers for itself, also in rubber. Iron grains have no such axis. In each of them the walls run back, and the strip would forget.
 
@@ -219,7 +219,7 @@ The ball has the volume $\frac{4}{3}\pi R^3$, and the wall is a circle with the 
 
 *What you see.* A ball with one block has no wall that could move. To turn it, all of its moments must go over the dear direction together, and this takes a strong field.
 
-*Compare.* No. A grain of 3 µm is about thirty times wider than the limit in radius allows. A new grain has several blocks. A strong field makes one block of it, and then a wall must be started anew before it can turn back. This is where the borders help.
+*Compare.* No. A grain of 3 µm has a radius of 1500 nm, about fourteen times the limit. A new grain has several blocks. A strong field makes one block of it, and then a wall must be started anew before it can turn back. This is where the borders help.
 :::
 
 ::: figure fig:dom-answer-one-block-only {fig=m3-08-answer-one-block-only width=1}
@@ -271,7 +271,7 @@ Divide each energy by $k_\mathrm{B}$. The moment of a ball is the magnetization 
 :::
 
 ::: answer exr:dom-other-distances
-*(a)* 0.05 K. *(b)* About 460 pm. *(c)* About 0.001 K. *(d)* 96 000 magnetons, 12 000 K. *(e)* Wrong for atoms, right for grains and larger pieces.
+*(a)* 0.05 K. *(b)* About 460 pm. *(c)* About 0.001 K. *(d)* 97 000 magnetons, 12 000 K. *(e)* Wrong for atoms, right for grains and larger pieces.
 :::
 
 ::: solution exr:dom-other-distances
@@ -281,7 +281,7 @@ Divide each energy by $k_\mathrm{B}$. The moment of a ball is the magnetization 
 
 *(c)* $U = 2\times10^{-7} \times (9.274\times10^{-24})^2/(10^{-9})^3 = \qty{1.7e-26}{J}$. Divided by $k_\mathrm{B}$ it is 0.0012 K. No common cold reaches this.
 
-*(d)* The volume is $\frac{\pi}{6}(\qty{10}{nm})^3 = \qty{5.24e-25}{m^3}$, so $m = \qty{8.9e-19}{J/T}$, or 96 000 magnetons. $U = 2\times10^{-7} \times (8.9\times10^{-19})^2/(10^{-8})^3 = \qty{1.6e-19}{J}$, and this is 11 600 K.
+*(d)* The volume is $\frac{\pi}{6}(\qty{10}{nm})^3 = \qty{5.24e-25}{m^3}$, so $m = \qty{8.95e-19}{J/T}$, or 97 000 magnetons. $U = 2\times10^{-7} \times (8.95\times10^{-19})^2/(10^{-8})^3 = \qty{1.6e-19}{J}$, and this is 11 600 K.
 
 *(e)* It is wrong between atoms, where exchange is thousands of times stronger. It is right between grains and larger pieces. The moments of a ball add up, and the energy grows with the square of the moment. At room temperature the two sides are equal for balls of about 3 nm. This is why fine iron powder sticks together, and why the blocks in a nail are ruled by the field.
 :::

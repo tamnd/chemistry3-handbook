@@ -30,7 +30,7 @@ Three numbers tell most of the story, and the loop shows them as two lengths and
 A loop and its three numbers. The height at zero field is what stays. The width to the left is what it takes to turn the magnet. The area inside is the heat of one round.
 :::
 
-**What it gives.** The height of the curve at zero field is the *remanence*, $B_\mathrm{r}$. There the flux density comes from the magnet alone. It can never be more than $\mu_0M_\mathrm{s}$, so the atoms set a roof over it.
+**What it gives.** The height of the curve at zero field is the *remanence*, $B_\mathrm{r}$. There the flux density comes only from the magnet. It can never be more than $\mu_0M_\mathrm{s}$, so the atoms set a roof over it.
 
 **How hard it is to turn.** The second number has the name of the page.
 
@@ -68,7 +68,7 @@ Left, one large crystal: a wall that has started runs through all of it. Right, 
 
 So a good magnet is no single crystal. It has small grains, a few micrometres wide, and a thin layer of another solid between them. Now a wall that has crossed one grain stands at a border and dies there. The next grain has to be turned by its own field. The smaller the grains, the harder the magnet, as measurements show [@bance2016].
 
-This is the lesson of Chapter 2 in one example. The cell gives the best that is possible, and the grains decide how much of it you get. For Nd₂Fe₁₄B the cell alone would allow a coercivity of about 6000 kA/m. The first good magnets had 960 [@sagawa1984]. Between them lie edges, corners and faults where the first block turns too early.
+This is the lesson of Chapter 2 in one example. The cell gives the best that is possible, and the grains decide how much of it you get. For Nd₂Fe₁₄B the cell would allow a coercivity of about 6000 kA/m. The first good magnets had 960 [@sagawa1984]. Between them lie edges, corners and faults where the first block turns too early.
 
 ::: figure fig:dom-check-hard-or-soft {fig=m3-08-check-hard-or-soft width=1}
 For the first question below. Two loops with the same height and different widths. The axis at the bottom has another scale for each.

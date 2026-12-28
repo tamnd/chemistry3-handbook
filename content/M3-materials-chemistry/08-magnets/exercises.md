@@ -129,7 +129,7 @@ A small ball of a magnet has the radius $R$. With one direction the energy of it
 A maker of headphones wants to use half as much neodymium. Now there are 2.0 g of Nd₂Fe₁₄B with 320 kJ/m³ in them.
 
 - *(a)* First plan: half of the neodymium atoms are replaced by cerium, which is cheap. The new solid is NdCeFe₁₄B. It has 200 kJ/m³ and the same density. The gap and its field stay as they are. How many grams of the new magnet are needed, and how much neodymium is in them? Cerium has 140.12 g/mol.
-- *(b)* How good must the new solid be, so that the plan really halves the neodymium?
+- *(b)* How good must the new solid be, so that the plan halves the neodymium?
 - *(c)* Second plan: the same magnet as now, half as large, for the same gap. By what factor does the field in the gap fall?
 - *(d)* To get the old force with this field, the current must rise. By what factor does the heat in the coil grow? The heat goes with the square of the current.
 - *(e)* Third plan: change the gap. What would you change, and what does it ask from the people who build the coil?

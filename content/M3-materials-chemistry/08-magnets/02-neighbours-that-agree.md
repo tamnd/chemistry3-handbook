@@ -81,7 +81,7 @@ Share of order against temperature in the model. Both axes are shares, so one cu
 
 The model is right about the main thing. There is one sharp temperature, and the curve falls down to it like the edge of a cliff. At 61 percent of $T_\mathrm{C}$ still 90 percent of the order is there. At 91 percent of $T_\mathrm{C}$ it is half.
 
-It is wrong about the details. For iron at 21 °C the model gives 0.998. The measured share is $218.0/221.7 = 0.983$ [@jones2022; @danan1968]. For nickel it gives 0.969, and measured is 0.943. In a real crystal many neighbours can lean a little together, like grass in the wind. This costs less than turning one alone, and the model does not know it.
+It is wrong about the details. For iron at 21 °C the model gives 0.998. The measured share is $218.0/221.7 = 0.983$ [@jones2022; @danan1968]. For nickel it gives 0.969, and measured is 0.943. In a real crystal many neighbours can lean a little together, like grass in the wind. This costs less than turning a single one, and the model does not know it.
 
 Iron does not melt at 770 °C. Its atoms sit where they were. Only the agreement is lost.
 
