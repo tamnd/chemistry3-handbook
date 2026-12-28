@@ -74,7 +74,7 @@ Có một phương pháp thứ hai cũng hỏi các gam. Trong một máy siêu 
 
 ## Một dung dịch đặc sánh nằm ở giữa {#sec:avg-thick}
 
-Câu hỏi xưa nhất mà người ta đặt cho các mạch dài là chúng làm một chất lỏng đặc sánh đến đâu. Chương 2 có câu chuyện ấy và [[limiting-viscosity-number|độ nhớt đặc trưng]]. Với các mạch cùng một loại trong một dung môi, nó theo
+Câu hỏi xưa nhất mà người ta đặt cho các mạch dài là chúng làm một chất lỏng đặc sánh đến đâu. Chương 2 có câu chuyện ấy và [[limiting-viscosity-number>|độ nhớt đặc trưng]]. Với các mạch cùng một loại trong một dung môi, nó theo
 
 $$ [\eta] = K M^{a} , $$ {#eq:avg-viscosity}
 
