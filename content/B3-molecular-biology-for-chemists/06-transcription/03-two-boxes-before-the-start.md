@@ -98,7 +98,7 @@ It is a tidy way to work. A part that holds on to the start must not hold on for
 
 Finding the place is half of the work. The two strands must also come apart, and we said that the first opening has to be paid. By whom?
 
-*The box pays a part.* Look at the word TATAAT once more. It has only A and T. We take the steps from one pair to the next from @law:dna-neighbours, at body temperature and with much salt. The five steps of TATAAT are worth 16.5 kJ/mol. For a box like GCCGGC they would be worth 43.0 kJ/mol. The signal is written in the letters that open most easily, and it stands just where the bubble begins.
+*The box pays a part.* Look at the word TATAAT once more. It has only A and T. We take the steps from one pair to the next from @law:dna-neighbours, at body temperature and with much salt. The five steps of TATAAT are worth 16.6 kJ/mol. For a box like GCCGGC they would be worth 43.1 kJ/mol. The signal is written in the letters that open most easily, and it stands just where the bubble begins.
 
 *Binding pays the rest.* Sigma and the machine hold on to the open strands better than to the closed helix. So the energy that the binding sets free goes into the opening. No ATP is needed here.
 

@@ -11,7 +11,7 @@ from chb.figlib import FULL, figure
 def summary(c):
     page(c, FULL, 2.75)
     for k, (title, text) in enumerate((("find", "the machine stays where the boxes fit"), ("open", "13 pairs or so come apart"), ("walk", "letter by letter, from 5$^\\prime$ to 3$^\\prime$"), ("stop", "a hairpin pulls, a row of U gives way"))):
-        x, y = 0.1 + 6.8 * (k % 2), 3.6 - 3.5 * (k // 2)
+        x, y = 0.03 + 6.72 * (k % 2), 3.6 - 3.5 * (k // 2)
         panel(c, x, y, x + 6.6, y + 3.3)
         words(c, x + 0.25, y + 2.95, title, "right", MACHINE)
         words(c, x + 3.3, y + 0.35, text, colour="mutedtext")

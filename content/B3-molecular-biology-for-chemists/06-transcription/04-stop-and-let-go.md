@@ -23,7 +23,7 @@ The hairpin forms right behind the machine and tugs at the message. The machine 
 
 Why should the last letters be U? Would any weak pair do? Here chemistry has a small surprise.
 
-You may think like this: U pairs with A with two hydrogen bonds, just as T does, so the pairs of U and A should be as good as those of T and A. In 1980 Martin and Tinoco measured short helices with one strand of RNA and one of DNA. A helix of five pairs with U in the RNA and A in the DNA was at least 200 times less stable at room temperature than one with A in the RNA and T in the DNA [@martin1980]. The two look almost alike on paper. What makes the difference is how the pairs lie *on top of one another*, and not the bonds across (@law:dna-neighbours).
+You may think like this: U pairs with A with two hydrogen bonds, just as T does, so the pairs of U and A should be as good as those of T and A. In 1980 Martin and Tinoco measured short helices with one strand of RNA and one of DNA. They took five such pairs in a row, with a pair of G and C at each end. The helix with U in the RNA and A in the DNA was at least 200 times less stable at room temperature than the one with A in the RNA and T in the DNA [@martin1980]. The two look almost alike on paper. What makes the difference is how the pairs lie *on top of one another*, and not the bonds across (@law:dna-neighbours).
 
 A study of 2020 measured all sixteen steps for one strand of RNA and one of DNA [@banerjee2020].
 
@@ -33,7 +33,7 @@ How much each step from one pair to the next holds a helix of RNA and DNA togeth
 
 The step from G to G gives 9.6 kJ/mol. The step from A to U gives 1.7. And the step from U to U gives *less than nothing*: it costs 0.8 kJ/mol.
 
-Now compare two ends. The nine pairs that were seen in 6ALH, with the message GGAGAGGUA, hold with about 40 kJ/mol. A row of nine U would come out at 18 kJ/mol on the wrong side. Such a helix does not hold, not even for a moment. In the machine it holds only because the protein keeps its hands around it.
+Now compare two ends. The nine pairs that were seen in 6ALH, with the message GGAGAGGUA, hold with about 42 kJ/mol. A row of nine U would come out at 18 kJ/mol on the wrong side. Such a helix does not hold, not even for a moment. In the machine it holds only because the protein keeps its hands around it. (Both sums count the price of the beginning of a helix, 8 to 11 kJ/mol.)
 
 So the two signals divide the work. The hairpin pulls, and the row of U has nothing to pull against.
 
@@ -78,7 +78,7 @@ Put one wrong letter into the *gene*, and one wrong letter into a *message*. Wha
 
 *In the gene.* Every message has the mistake from now on, and every protein. After the next division both daughters may have it, and so on for ever.
 
-*Check.* The cell takes 200,000 times more care where a mistake stays: $4.6 \times 10^{-5}$ in the message against $2.2 \times 10^{-10}$ in the copy of the DNA.
+*Check.* The cell takes 200,000 times more care where a mistake stays: $4.6 \times 10^{-5}$ in the message against $2.1 \times 10^{-10}$ in the copy of the DNA.
 
 *Back.* Care costs something (@sec:rpl-race). You proofread a book, and you do not proofread a shopping list. It is not the machine that is worse. The job is another one.
 :::

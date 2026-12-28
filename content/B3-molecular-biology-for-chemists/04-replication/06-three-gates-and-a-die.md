@@ -10,7 +10,7 @@ title: Three gates and a die
 
 ::: safety
 - *Scissors* cut. A child cuts only beside an adult, and nobody walks with open scissors.
-- *No child under six years and no pet* is in the room, for the die and the small pieces of paper can be swallowed or block the breath. No die goes into a mouth. Afterwards look for the die, pick up all paper and put the scissors away.
+- *No child under six years and no animal* is in the room, for the die and the small pieces of paper can be swallowed or block the breath. No die goes into a mouth. Afterwards look for the die, pick up all paper and put the scissors away.
 - *Afterwards* the paper goes into the paper bin.
 - *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______
 :::

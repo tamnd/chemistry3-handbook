@@ -118,7 +118,7 @@ T is a letter of the text. What is left is the pair G·T. CG will be rare, and T
 1. Three of ten letters are T, and nearly all of them are right. Nothing in the wrong T says that it was a C.
 2. The pair G·T. Its shape is a little different from a right pair. The enzyme must guess *which* of the two letters is wrong.
 3. When the T was right and the G was set wrongly at a copying. Then the repair makes the mistake final. Before a G the guess "T is wrong" is a good one, for there the marked C stood.
-4. CG becomes TG. On the other strand the same place also reads CG, and when its C changes, the first strand gets CA after a copying. So CG becomes rare, and TG and CA become more frequent. Texts of our own cells look like this, and Chapter 10 comes back to it.
+4. CG becomes TG. On the other strand the same place also reads CG, and when its C changes, the first strand gets CA after a copying. So CG becomes rare, and TG and CA become more frequent. Texts of our own cells look like this. In the gene of insulin you can count it (@sec:pkg-methyl).
 :::
 
 ::: answer exr:dmg-read-the-slope
