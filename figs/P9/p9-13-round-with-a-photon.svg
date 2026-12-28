@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.65pt" height="223.27pt" viewBox="0 0 373.65 223.27">
 <!-- figure p9-13-round-with-a-photon from figs/P9/p9-13-cycle.py, function cycle; fig:lgt-round -->
-<metadata id="m3-figure">{"name": "p9-13-round-with-a-photon", "source": "figs/P9/p9-13-cycle.py", "function": "cycle", "labels": ["fig:lgt-round"], "sha256": "e027d1f6edce9c7b90943c64678b65e40bcb27f60920160a7c2486708e3a64b7", "kind": "mechanism", "alt": "A cycle with three stations. At the top station 1, the ion Ru two plus. A blue straight arrow for the photon leads to station 2 at the lower right, the excited ion with a star. From there an arrow leads to station 3 at the lower left, Ru three plus. Beside it A comes in and A minus goes out. From station 3 an arrow leads back to station 1. Beside it D comes in and D plus goes out."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-round-with-a-photon", "source": "figs/P9/p9-13-cycle.py", "function": "cycle", "labels": ["fig:lgt-round"], "sha256": "a9a85da105c93dd8063349800f82a429058e2f6c4f7eaabb0cac0bd8c2af10ae", "kind": "mechanism", "alt": "A cycle with three stations. At the top station 1, the ion Ru two plus. A blue straight arrow for the photon leads to station 2 at the lower right, the excited ion with a star. From there an arrow leads to station 3 at the lower left, Ru three plus. Beside it A comes in and A minus goes out. From station 3 an arrow leads back to station 1. Beside it D comes in and D plus goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

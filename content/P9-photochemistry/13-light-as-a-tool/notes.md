@@ -5,9 +5,9 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The picture of the street in Paris is by Louis Daguerre, from 1838 or a year before [@wikipediaboulevard2026]. The idea of silver specks in the grain is from Ronald Gurney and Nevill Mott in 1938, and Hermann Wilhelm Vogel found the dyes that widen the colours in 1873. We know these three from encyclopedia pages [@wikipedialatentimage2026; @wikipediahwvogel2026] and not from the papers. The same is true for the prints of Vogel (another one, Henri August), of Herschel and of Somerville [@wikipediaanthotype2026], and for the acid in the resist [@wikipediaphotoresist2026].
+The picture of the street in Paris is by Louis Daguerre, from 1838 or a year before [@wikipediaboulevard2026]. The idea of silver specks in the grain is from Ronald Gurney and Nevill Mott in 1938 [@wikipedialatentimage2026]. For this, for the dyes of Hermann Wilhelm Vogel [@wikipediahwvogel2026], for the old prints [@wikipediaanthotype2026] and for the acid in the resist [@wikipediaphotoresist2026] we have read encyclopedia pages and not the papers.
 
-The history of the ruthenium complex in synthesis is from a review of 2025 [@akita2025]. Of the paper by Nicewicz and MacMillan, of the paper on previtamin and of the two papers on water we have read the summaries [@nicewicz2008; @maclaughlin1982; @nishiyama2021; @takata2020].
+Of four papers we have read the summaries only [@nicewicz2008; @maclaughlin1982; @nishiyama2021; @takata2020].
 
 Light in medicine is older than its explanation. The names of Raab, von Tappeiner and Finsen are from an encyclopedia page [@wikipediapdt2026]. A review names the two paths, Type I and Type II [@aebisher2024].
 :::

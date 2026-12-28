@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p9-13-check-first-step from figs/P9/p9-13-body.py, function first; fig:lgt-check-first -->
-<metadata id="m3-figure">{"name": "p9-13-check-first-step", "source": "figs/P9/p9-13-body.py", "function": "first", "labels": ["fig:lgt-check-first"], "sha256": "8c6c9b1ead9a4954fb7d2c3278e9db52609157bba0bcfe912af08af9918f36c0", "kind": "drawing", "alt": "Two columns. Left, stories: A a sun filter, B a dye in a cell with oxygen, C psoralen between the steps of DNA, D a substance in the skin under sunlight. Right, first steps: 1 a ring of four atoms closes, 2 a hydrogen atom moves, then heat, 3 a ring opens, 4 a spin turns, then energy goes to oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-check-first-step", "source": "figs/P9/p9-13-body.py", "function": "first", "labels": ["fig:lgt-check-first"], "sha256": "9fa1992dc3cb86a61507928a4749ac52226ab9c6b0f67bd2e1d4344436a8a9f1", "kind": "drawing", "alt": "Two columns. Left, stories: A a sun filter, B a dye in a cell with oxygen, C psoralen between the steps of DNA, D a substance in the skin under sunlight. Right, first steps: 1 a ring of four atoms closes, 2 a hydrogen atom moves, then heat, 3 a ring opens, 4 a spin turns, then energy goes to oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
