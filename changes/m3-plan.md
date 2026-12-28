@@ -1,0 +1,2 @@
+- Added: The detailed plan of M3, "Materials Chemistry": 14 chapters with their sections, worked numbers, figures, labs, data sets with their licences, and sources. Eleven chapters can start at once. The home labs use paper, clay, coins, salt, oil and the reader's own phone.
+- Changed: The entry of M3 in the roadmap has no diodes on a 9 V battery, no paperclips that are bent until they break, no loaded foil and bags, no broken ice, no etching and no furnace any more. It names the seven labs that come in their place, and it links the plan.

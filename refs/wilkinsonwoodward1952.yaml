@@ -1,0 +1,13 @@
+key: wilkinsonwoodward1952
+type: article
+authors: [Geoffrey Wilkinson, M. Rosenblum, M. C. Whiting, R. B. Woodward]
+title: "The Structure of Iron Bis-Cyclopentadienyl"
+journal: Journal of the American Chemical Society
+year: 1952
+volume: "74"
+pages: "2125-2126"
+doi: 10.1021/ja01128a527
+open: false
+note: "Only the entry of the paper at CrossRef was read."
+uses:
+  I3/01: "The paper that proposed the sandwich, April 1952."

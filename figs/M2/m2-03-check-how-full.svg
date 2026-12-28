@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure m2-03-check-how-full from figs/M2/m2-03-layers.py, function how_full; fig:ccp-check-how-full -->
-<metadata id="m3-figure">{"name": "m2-03-check-how-full", "source": "figs/M2/m2-03-layers.py", "function": "how_full", "labels": ["fig:ccp-check-how-full"], "sha256": "8f5f0683348d48e2ba7d87e88de8f6dea2b33d07f52be0dd6e0d39c441a26fe6", "kind": "drawing", "alt": "Two layers of equal circles, named P and Q. In both each second row is shifted by half a circle. In P the rows lie one full diameter apart and there are gaps between them. In Q the rows lie closer and sink into each other."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-check-how-full", "source": "figs/M2/m2-03-layers.py", "function": "how_full", "labels": ["fig:ccp-check-how-full"], "sha256": "01dfe956af45d0c315f23727b2c48f43b4f01aaacb62902cf66c2e6f002d2c8b", "kind": "drawing", "alt": "Two layers of equal circles, named P and Q. In both each second row is shifted by half a circle. In P the rows lie one full diameter apart and there are gaps between them. In Q the rows lie closer and sink into each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

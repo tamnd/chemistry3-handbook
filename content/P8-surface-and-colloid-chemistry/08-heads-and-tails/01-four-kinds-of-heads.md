@@ -46,7 +46,7 @@ A label that we made up. The two lines in the middle are surfactants. Beside eac
 
 What can you read out of it?
 
-- *There are two surfactants, and the anionic one is the main one.* This is the usual pair. The next sections tell why two heads together do better than one.
+- *There are two surfactants, and the anionic one is the main one.* This is the usual pair. Why two heads together do better than one is the subject of @exr:mcl-two-soaps-in-a-bottle.
 - *At least 65 percent of the bottle has no line of its own.* Most of this is water, and the ranges do not mention it.
 - *Nothing is said about the tails.* You learn the family from the pack and the length only from the long list on the website of the maker, if at all.
 - *No cationic one is there.* That is no accident. A big plus and a big minus find each other in water, both lose their charge, and the pair falls out as a solid. So shampoo and conditioner stand in two bottles (@def:hai-cationic-surfactant).

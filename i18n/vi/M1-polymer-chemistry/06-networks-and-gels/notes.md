@@ -30,7 +30,7 @@ Cũng phép đếm ấy đã hiện ra ở những nơi khác: tên những dòn
 
 ## Các sách khác
 
-Nhiều sách viết $\alpha$ cho $p$ của chúng tôi trong chương này, hoặc cho khả năng đến được nút kế tiếp. Họ viết $r$ cho $s$ của chúng tôi. Độ cân đối ở đó có tên là *tỉ số hợp thức*. Một số sách gọi tấm lưới của chúng tôi là *gel* và phần rời là *sol*, và gọi điểm gel là *sự chuyển sol-gel*.
+Nhiều sách viết $\alpha$ cho $p$ của chúng tôi trong chương này, hoặc cho khả năng đến được nút kế tiếp. Họ viết $r$ cho $s$ của chúng tôi. Độ cân đối ở đó có tên là *tỉ số tỉ lượng*. Một số sách gọi tấm lưới của chúng tôi là *gel* và phần rời là *sol*, và gọi điểm gel là *sự chuyển sol-gel*.
 
 ## Hãy trò chuyện
 

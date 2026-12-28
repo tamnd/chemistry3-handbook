@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.08pt" height="173.07pt" viewBox="0 0 366.08 173.07">
 <!-- figure m2-03-axis-ratio-of-metals from figs/M2/m2-03-metals.py, function ratio; fig:ccp-axis-ratio-of-metals -->
-<metadata id="m3-figure">{"name": "m2-03-axis-ratio-of-metals", "source": "figs/M2/m2-03-metals.py", "function": "ratio", "labels": ["fig:ccp-axis-ratio-of-metals"], "sha256": "1628f7fb956389d121c318700b74f3f68e22207f84928e88d2e08607ad1e47fe", "kind": "graph", "alt": "Eight points in a row, one for each hexagonal metal, with the ratio c over a upwards. Cadmium at 1.886 and zinc at 1.856 stand high above a dashed line at 1.633. Magnesium at 1.623 lies close below the line, and rhenium, titanium, ruthenium, hafnium and osmium lie between 1.58 and 1.62."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-axis-ratio-of-metals", "source": "figs/M2/m2-03-metals.py", "function": "ratio", "labels": ["fig:ccp-axis-ratio-of-metals"], "sha256": "9e10b2572e1a6b1fd186ba3d14dfb7e3a3f68cd81d8998ca55402b5e72d7dd91", "kind": "graph", "alt": "Eight points in a row, one for each hexagonal metal, with the ratio c over a upwards. Cadmium at 1.886 and zinc at 1.856 stand high above a dashed line at 1.633. Magnesium at 1.623 lies close below the line, and rhenium, titanium, ruthenium, hafnium and osmium lie between 1.58 and 1.62."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

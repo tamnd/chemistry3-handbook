@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure m2-01-coordinates-of-salt from figs/M2/m2-01-coordinates-of-salt.py, function f; fig:cub-coordinates -->
-<metadata id="m3-figure">{"name": "m2-01-coordinates-of-salt", "source": "figs/M2/m2-01-coordinates-of-salt.py", "function": "f", "labels": ["fig:cub-coordinates"], "sha256": "461eb0c0b66ad5d340022671dc744a51f89263877d53fdbf9cd1a2082f06cb3a", "kind": "crystal", "alt": "Left: the cube of salt with the four chloride ions and the four sodium ions of the list as coloured balls and all other ions pale. Right: a table with four rows. Chloride: 0 0 0; half half 0; half 0 half; 0 half half. Sodium: half 0 0; 0 half 0; 0 0 half; half half half."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-coordinates-of-salt", "source": "figs/M2/m2-01-coordinates-of-salt.py", "function": "f", "labels": ["fig:cub-coordinates"], "sha256": "a7ae9b0f7a52e19b8f01327d8549373dd57f6e317697a2b6565e9e7d713fec00", "kind": "crystal", "alt": "Left: the cube of salt with the four chloride ions and the four sodium ions of the list as coloured balls and all other ions pale. Right: a table with four rows. Chloride: 0 0 0; half half 0; half 0 half; 0 half half. Sodium: half 0 0; 0 half 0; 0 0 half; half half half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

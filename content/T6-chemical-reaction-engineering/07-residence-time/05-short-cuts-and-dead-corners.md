@@ -2,7 +2,7 @@
 title: Short cuts and dead corners
 ---
 
-A tank as large as a house stands behind a factory. Its walls are of steel, and nobody has looked inside for eleven years. The product has been getting worse since spring. Has the stirrer lost a blade? Has sand filled the bottom? To find out one could stop the plant, empty the tank and send a person in with a lamp. A cupful of salt is cheaper. (The tank is invented. The method is not.)
+A tank as large as a house stands behind a factory. Its walls are of steel, and nobody has looked inside for eleven years. The product has been getting worse since spring. Has the stirrer lost a blade? Has sand filled the bottom? To find out one could stop the plant, empty the tank and send a trained person in with a lamp. Bad air in tanks has killed people, so nobody goes in before the air is measured (@sec:mbc-weigh-the-beer). A cupful of salt is cheaper, and nobody has to go in. (The tank is invented. The method is not.)
 
 ## The water that knows a way {#sec:rtd-short-cut}
 
@@ -81,7 +81,7 @@ The three authors read the missing salt as a stream that ran past the vessel. Th
 
 *Now try the meter.* To find all the salt, the flow would have to be 2.1 times as large. Then the space time would be 46 s, and the mean of 92 s would be twice as long as it can be. So a wrong flow cannot repair this test.
 
-*What else?* The salt water was heavier than the water in the vessel. A part of it may have gone to the floor and stayed there longer than the record. This is a guess of ours, nobody looked. Or the probe did not show the true concentration.
+*What else?* The salt water was heavier than the water in the vessel, so a part of it may have sunk. But the outlet of this vessel lies at its base [@bangert2026]. Sunken salt comes out early there, and only what lies below the opening stays behind. This is a guess of ours, nobody looked. Or the probe did not show the true concentration.
 
 *Look back.* With one number we would have been content: the mean was only six percent off. The second number shows that half of the salt is unaccounted for. *Give both numbers in each report, the share that was found and the mean.*
 :::

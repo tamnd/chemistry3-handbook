@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure p8-03-dust-goes-along from figs/P8/p8-03-dust-goes-along.py, function dust; fig:wtn-dust-goes-along -->
-<metadata id="m3-figure">{"name": "p8-03-dust-goes-along", "source": "figs/P8/p8-03-dust-goes-along.py", "function": "dust", "labels": ["fig:wtn-dust-goes-along"], "sha256": "0010e085f21f484858fa9478e84428fdfbb7a71295377df64f56ccb4f1f532e3", "kind": "drawing", "alt": "Left, a flat drop glides to the right over a smooth floor. Grains of dirt lie behind it as before. Right, a drop that is nearly a ball rolls to the right over a floor with fine hills. Grains lie on the tops in front of it, and behind it the floor is clean. Grains sit on the skin of the ball."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-dust-goes-along", "source": "figs/P8/p8-03-dust-goes-along.py", "function": "dust", "labels": ["fig:wtn-dust-goes-along"], "sha256": "d762723187267e8b4d11fb011215cf2829ff7974f138ac28659ed7ee58f40d86", "kind": "drawing", "alt": "Left, a flat drop glides to the right over a smooth floor. Grains of dirt lie behind it as before. Right, a drop that is nearly a ball rolls to the right over a floor with fine hills. Grains lie on the tops in front of it, and behind it the floor is clean. Grains sit on the skin of the ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

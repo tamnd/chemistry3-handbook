@@ -1,0 +1,11 @@
+key: cod9008902
+type: web
+title: "Crystallography Open Database, entry 9008902: nickel arsenide, NiAs"
+publisher: Crystallography Open Database
+year: 1963
+url: https://www.crystallography.net/cod/9008902.html
+accessed: 2026-12-28
+open: true
+note: "From R. W. G. Wyckoff, Crystal Structures, volume 1, 1963, pages 85 to 237. Hexagonal, 360.2 and 500.9 pm, two formula units. The record is marked as the ideal structure."
+uses:
+  M2/04: "The cell, from which the six arsenic atoms at 242.8 pm and the two nickel atoms at 250.4 pm were computed."

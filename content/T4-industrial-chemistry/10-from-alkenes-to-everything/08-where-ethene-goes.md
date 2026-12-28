@@ -35,7 +35,7 @@ You know the doors now. Which one is the widest? A government report wrote down 
 | all others | 4.5 | 21 % | 4.9 | 0.4 | 9 |
 | together | 21.9 | 100 % | 28.9 | 7.0 | 32 |
 
-More than one half goes through the fourth door. The two products that weigh so much in the report, dichloroethane and ethylene oxide, take only an eighth each. The reason stands in step 2: most of the dichloroethane is chlorine.
+More than one half goes through the fourth door. The two products that weigh so much in the report, dichloroethane and ethylene oxide, take only an eighth each. The reason stands in step 2: most of the dichloroethane is chlorine. The tree in Chapter 2 has only 2.1 Mt at ethylene oxide, for it counts the ethene that is in the product and not the part that burns.
 
 In the invented table polyethylene grows most in tonnes and ethylene oxide most in percent. Both statements are true, and a newspaper can choose. The crackers have to give 7.0 Mt more. That is ten plants of the size of the one in @sec:crk-ladder. But one more plant feels the growth of ethylene oxide: the one that takes oxygen out of the air. And if dichloroethane had grown, the first to feel it would have been the plant that makes chlorine from salt.
 

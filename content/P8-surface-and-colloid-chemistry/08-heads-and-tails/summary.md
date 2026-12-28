@@ -12,7 +12,7 @@ The chapter as four cards: the surface, the kink, the ball and its load.
 - *First the surface, then the balls.* The pull falls below the cmc and stays above it (@sec:mcl-below, @def:mcl-cmc).
 - *Three instruments, one place.* Tension, current and light bend at nearly the same amount, from 6.5 to 9.2 mmol/L for sodium dodecyl sulfate (@sec:mcl-three-rooms).
 - *A cmc is an energy.* A place in the ball is worth 37 kJ/mol at 25 °C, with the sodium that goes along (@thm:mcl-energy, @ex:mcl-energy).
-- *The water gains, not the tail.* At 25 °C the step takes no heat, and all of the gain is order (@sec:mcl-water-gains, @sec:mcl-warm-and-cold).
+- *The water gains, not the tail.* At 25 °C the step takes no heat, and all of the gain is order (@sec:mcl-water-gains).
 - *Sixty at once make a switch.* The soap in balls grows with the sixtieth power of the free soap, so the free soap stays (@thm:mcl-mass-action, @sec:mcl-switch).
 - *Two things end the growth.* The heads push, and a tail cannot reach farther than 1.67 nm (@sec:mcl-why-not-larger).
 - *A ball is a liquid.* Its tails are bent, its surface is rough, and its inside is dry (@sec:mcl-real-ball).
@@ -26,12 +26,12 @@ The chapter as four cards: the surface, the kink, the ball and its load.
 
 | Sign or formula | Meaning | Where |
 | ----------------------------------- | -------------------------------- | ---------------- |
-| $c_\mathrm{cmc}$, $X_\mathrm{cmc}$ | cmc in mol/L, and as a share of all molecules in the water | @def:mcl-cmc |
+| $c_\mathrm{cmc}$, $X_\mathrm{cmc}$ | cmc in mmol/L, and as a share of all molecules in the water | @def:mcl-cmc |
 | $\Delta G^\circ = (1+\beta)RT\ln X_\mathrm{cmc}$ | what a place in the ball is worth | @eq:mcl-energy |
 | $\beta$ | share of the counter-ions that go along, 0.69 for our guide | @eq:mcl-salt |
 | $N_\mathrm{agg}$ | molecules in one ball, about 60 | @def:mcl-aggregation-number |
 | $c_\mathrm b = c_0\,(c_1/c_0)^{N}$ | soap in balls against free soap | @eq:mcl-mass-action |
-| $\log_{10} c_\mathrm{cmc} = A - B\,n_\mathrm C$ | the line of the tails | @eq:mcl-chain |
+| $\log_{10} c_\mathrm{cmc} = L_0 - B\,n_\mathrm C$ | the line of the tails, only here with the cmc in mol/L | @eq:mcl-chain |
 | $c_\mathrm{cmc}(c_\mathrm{cmc}+c_\mathrm s)^{\beta}$ is fixed | what added salt does | @eq:mcl-salt |
 
 ## Five questions for tomorrow

@@ -87,7 +87,7 @@ KJ = 8.314462618e-3
 
 def gibbs(t):
     """The step into a ball at t °C with the smooth curve through the cmc: (G, H, -TS)."""
-    xs, ys = list(HEAT), [math.log(v / 55400) for v in HEAT.values()]
+    xs, ys = list(HEAT), [math.log(v / 55345) for v in HEAT.values()]
     # a parabola through the values by least squares, in (t - 35) / 30
     m = [[sum(((x - 35) / 30) ** (i + j) for x in xs) for j in range(3)] for i in range(3)]
     v = [sum(y * ((x - 35) / 30) ** i for x, y in zip(xs, ys, strict=True)) for i in range(3)]

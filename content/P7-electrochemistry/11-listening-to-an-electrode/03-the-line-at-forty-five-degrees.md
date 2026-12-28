@@ -64,7 +64,7 @@ The step and the walk in one spectrum. The half circle ends in a line at 45°. D
 Both partners have 1.0 mmol/L and $D = 7\times10^{-10}$ m²/s, and $R_\mathrm{ct} = 25.7$ ohm cm². At which frequency does the walk weigh as much as the step?
 
 *Solution.* The first factor of $\sigma_\mathrm{w}$ is $RT/(F^2\sqrt2) = 1.88\times10^{-7}$, in SI units. With $c = 1.0$ mol/m³ and $\sqrt D = 2.65\times10^{-5}$, each partner has $1/(c\sqrt D) = 3.78\times10^4$, and both have twice this. So
-$$ \sigma_\mathrm{w} = 1.42\times10^{-2}\ \text{ohm m}^2\,\text{s}^{-1/2} = 142\ \text{ohm cm}^2\,\text{s}^{-1/2}. $$
+$$ \sigma_\mathrm{w} = \qty{1.42}{}\times10^{-2}\ \text{ohm m}^2\,\text{s}^{-1/2} = 142\ \text{ohm cm}^2\,\text{s}^{-1/2}. $$
 The level part of $Z_\mathrm{w}$ equals $R_\mathrm{ct}$ when $\sqrt\omega = 142/25.7 = 5.53$. So $\omega = 30.5\ \text{s}^{-1}$, and $\nu = \qty{4.9}{Hz}$.
 
 *Read it.* Above 5 Hz the step at the metal is the slow part. Below 5 Hz the way is. The top of the arc is at 310 Hz, far enough away, so the arc and the line can be told apart.

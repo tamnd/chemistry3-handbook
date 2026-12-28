@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure p8-03-grease-rolls-up from figs/P8/p8-03-grease-rolls-up.py, function grease; fig:wtn-grease-rolls-up -->
-<metadata id="m3-figure">{"name": "p8-03-grease-rolls-up", "source": "figs/P8/p8-03-grease-rolls-up.py", "function": "grease", "labels": ["fig:wtn-grease-rolls-up"], "sha256": "e21983e940fccaa28c38d0a7f7bc371e3e7a2a0152ec5b40937f4b2bef4bfaba", "kind": "drawing", "alt": "Four pictures of oil on a plate under water. First a flat spot in pure water. Then molecules with a head and a tail sit on the oil and on the plate, and the spot is higher. Then it is nearly a ball. At last a ball of oil floats above the plate."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-grease-rolls-up", "source": "figs/P8/p8-03-grease-rolls-up.py", "function": "grease", "labels": ["fig:wtn-grease-rolls-up"], "sha256": "bb6087deecc87a95f97220c9c11be881f7acafc950c6ab46ce6cebafb5ce3c20", "kind": "drawing", "alt": "Four pictures of oil on a plate under water. First a flat spot in pure water. Then molecules with a head and a tail sit on the oil and on the plate, and the spot is higher. Then it is nearly a ball. At last a ball of oil floats above the plate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

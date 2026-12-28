@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-08-four-heads from figs/P8/p8-08-four-heads.py, function four; fig:mcl-four-heads -->
-<metadata id="m3-figure">{"name": "p8-08-four-heads", "source": "figs/P8/p8-08-four-heads.py", "function": "four", "labels": ["fig:mcl-four-heads"], "sha256": "ca84f1d19236d5abc1b89e97455f3e26cb53e8e938d71ce0bd36ff8a39354355", "kind": "structure", "alt": "Four rows. Each has the same yellow tail of 12 carbons and another red head. Anionic: a sulfate with a minus and a sodium ion beside it. Cationic: a nitrogen with three methyl groups and a plus, with a chloride ion beside it. Amphoteric: a betaine with a plus and a minus. Nonionic: a sugar with no charge."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-four-heads", "source": "figs/P8/p8-08-four-heads.py", "function": "four", "labels": ["fig:mcl-four-heads"], "sha256": "d4509725fa19253a29ddae13be739097ae21ffcd171206e08d11f435013bb250", "kind": "structure", "alt": "Four rows. Each has the same yellow tail of 12 carbons and another red head. Anionic: a sulfate with a minus and a sodium ion beside it. Cationic: a nitrogen with three methyl groups and a plus, with a chloride ion beside it. Amphoteric: a betaine with a plus and a minus. Nonionic: a sugar with no charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

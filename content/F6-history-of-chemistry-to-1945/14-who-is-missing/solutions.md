@@ -5,7 +5,7 @@ title: Answers
 ## The checks
 
 ::: answer chk:wim-door
-(a) At the second door, print. The work was done, and Boyle tells that somebody did it, but no name is printed. (b) At the third one, citation. The name stood on the paper, and the lecture did not copy it. (c) At the first one. There is no work of hers to be found, and no later search can help. (d) At the fourth one. Three names are in every article, and a poster has room for one.
+(a) At the second door, print. The work was done, and Boyle tells that somebody did it, but no name is printed. (b) At the third one, citation. The name stood on the paper, and the lecture did not copy it. (c) At the first one. There is no work of hers to be found, and no later search can help. (d) At the fourth one. Four names are in every article, and a poster has room for one.
 :::
 
 ::: answer chk:wim-forbidden

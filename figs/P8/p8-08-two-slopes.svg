@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p8-08-two-slopes from figs/P8/p8-08-two-slopes.py, function slopes; fig:mcl-two-slopes -->
-<metadata id="m3-figure">{"name": "p8-08-two-slopes", "source": "figs/P8/p8-08-two-slopes.py", "function": "slopes", "labels": ["fig:mcl-two-slopes"], "sha256": "5b0e36ea7e57eb48fcfe2bf14f0940c2f986d583fd5db65c87948bddfc248e24", "kind": "graph", "alt": "The cmc against the number of carbons for three families, on a scale of factors of ten. The sulfates, with a charge, fall gently from 136 at 8 carbons to 0.52 millimoles per litre at 16. The sugar heads fall steeply from 25 at 8 carbons to 0.19 at 12, and the ether heads from 9.9 to 0.087. These two lines run side by side."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-two-slopes", "source": "figs/P8/p8-08-two-slopes.py", "function": "slopes", "labels": ["fig:mcl-two-slopes"], "sha256": "ecc15d11dfd114e1b30379625eaedb7eb4494291a19f86bff71a4dea6de23adb", "kind": "graph", "alt": "The cmc against the number of carbons for three families, on a scale of factors of ten. The sulfates, with a charge, fall gently from 136 at 8 carbons to 0.52 millimoles per litre at 16. The sugar heads fall steeply from 25 at 8 carbons to 0.19 at 12, and the ether heads from 9.9 to 0.087. These two lines run side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

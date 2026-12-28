@@ -9,3 +9,4 @@ open: true
 note: "From R. W. G. Wyckoff, Crystal Structures, volume 1, 1963, pages 85 to 237. A cube of 412.3 pm with one formula unit."
 uses:
   M2/01: "The edge of the cube and the number of formula units; the density was computed from them. The places of the two ions."
+  M2/04: "The edge of caesium chloride."

@@ -1260,7 +1260,7 @@
     vi: thiết bị phản ứng vi phân
   forms:
     en: [differential reactors]
-  home: T6/02-rate-from-data
+  home: T6/02-rate-from-data/03-the-short-step
   prerequisites: [plug-flow-reactor, initial-rate]
 - id: tanks-in-series
   term:
@@ -1374,7 +1374,7 @@
     vi: giới hạn do truyền khối
   forms:
     en: [transport limitations]
-  home: T6/10-outside-a-pellet
+  home: T6/10-outside-a-pellet/03-film-pore-and-reaction
   prerequisites: [effectiveness-factor, mass-transfer-coefficient]
 - id: hot-spot
   term:

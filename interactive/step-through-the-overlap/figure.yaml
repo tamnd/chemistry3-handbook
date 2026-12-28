@@ -1,0 +1,54 @@
+# I3, chapter 1. The five d clouds of iron between the two rings of ferrocene, one by one, with the ring clouds that have the same pattern of signs. The
+# still picture is figs/I3/i3-01-clouds.py, i3-01-step-through-the-overlap.
+uses: space
+inputs:
+  - key: cloud
+    label: {en: "Cloud: 1 xz, 2 yz, 3 z², 4 x²−y², 5 xy", vi: "Đám mây: 1 xz, 2 yz, 3 z², 4 x²−y², 5 xy"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 60
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: value
+    label: {en: "Value of the cloud toward a carbon atom", vi: "Giá trị của đám mây theo hướng nguyên tử carbon"}
+    unit: ""
+    digits: 2
+  - key: planes
+    label: {en: "Planes through the axis", vi: "Số mặt phẳng chứa trục"}
+    unit: ""
+    digits: 0
+say:
+  strong:
+    en: "One plane, opposite signs at the two rings. The leaves point almost at the carbon atoms: this pair holds most."
+    vi: "Một mặt phẳng, dấu ngược nhau ở hai vòng. Các cánh gần như chỉ thẳng vào các nguyên tử carbon: cặp này giữ chặt nhất."
+  middle:
+    en: "No plane through the axis, the same sign at both rings. The long lobes point at the empty middle of the rings."
+    vi: "Không có mặt phẳng nào chứa trục, dấu giống nhau ở hai vòng. Hai thùy dài chỉ vào khoảng trống giữa vòng."
+  weak:
+    en: "Two planes, the same sign above and below. The leaves lie flat and look past the rings."
+    vi: "Hai mặt phẳng, dấu giống nhau ở trên và dưới. Các cánh nằm phẳng và đi trượt qua hai vòng."
+# From lengths and not from the angle: with r = 122.4937 pm and h = sqrt(206.4^2 - r^2) the values are sqrt(3) r h / 206.4^2, (2 h^2 - r^2) / (2 206.4^2) and
+# sqrt(3) r^2 / (2 206.4^2).
+checks:
+  - in: {cloud: 1, turn: 60, tilt: 15}
+    out: {value: 0.827332497184, planes: 1, say: strong}
+  - in: {cloud: 2, turn: 60, tilt: 15}
+    out: {value: 0.827332497184, planes: 1, say: strong}
+  - in: {cloud: 3, turn: 60, tilt: 15}
+    out: {value: 0.471677027062, planes: 0, say: middle}
+  - in: {cloud: 4, turn: 60, tilt: 15}
+    out: {value: 0.305027410645, planes: 2, say: weak}
+  - in: {cloud: 5, turn: 60, tilt: 15}
+    out: {value: 0.305027410645, planes: 2, say: weak}

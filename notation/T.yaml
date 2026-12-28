@@ -1062,6 +1062,42 @@ symbols:
     concept: mass-transfer-coefficient
     volume: T6/10-outside-a-pellet
     local: false
+  - latex: k_\mathrm{s}
+    macro: ""
+    meaning: "rate constant of a first-order reaction at a surface, for each unit of its area"
+    concept: ""
+    volume: T6/10-outside-a-pellet
+    local: true
+  - latex: k_\mathrm{obs}
+    macro: ""
+    meaning: "rate constant that one sees from outside, with the concentration of the stream; at a flat surface in m/s, for a volume of grains in 1/s"
+    concept: transport-limitation
+    volume: T6/10-outside-a-pellet
+    local: true
+  - latex: c_\mathrm{s}
+    macro: ""
+    meaning: "concentration at the surface of a grain"
+    concept: ""
+    volume: T6/10-outside-a-pellet
+    local: true
+  - latex: T_\mathrm{s}
+    macro: ""
+    meaning: "temperature of a grain"
+    concept: ""
+    volume: T6/10-outside-a-pellet
+    local: true
+  - latex: w
+    macro: ""
+    meaning: "width of a square channel"
+    concept: ""
+    volume: T6/10-outside-a-pellet
+    local: true
+  - latex: f
+    macro: ""
+    meaning: "the film's part of the resistance, in two problems"
+    concept: transport-limitation
+    volume: T6/10-outside-a-pellet
+    local: true
   - latex: a
     macro: ""
     meaning: "surface between gas and liquid for each volume of the vessel"
@@ -1085,4 +1121,76 @@ symbols:
     meaning: "dilution rate, $1/\\tau$; books write $D$"
     concept: chemostat
     volume: T6/13-reactors-that-forget
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: "area"
+    concept: ""
+    volume: T2/01-why-stir
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: "shear, with a dot the shear rate"
+    concept: ""
+    volume: T2/02-viscosity-and-momentum
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: "shear stress, with the index 0 the start stress"
+    concept: ""
+    volume: T2/02-viscosity-and-momentum
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "width of a slit"
+    concept: ""
+    volume: T2/02-viscosity-and-momentum
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "osmotic coefficient"
+    concept: ""
+    volume: T2/12-membranes-and-adsorbers
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: "area that a flow crosses"
+    concept: ""
+    volume: T2
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "end of an interval on an axis, or a number in a sum of costs"
+    concept: ""
+    volume: T2
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: "time constant of a decay, here of a difference in temperature"
+    concept: ""
+    volume: T2/03-conduction-and-heat-flux
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "constant of an equation for a balance, or a number of rounds"
+    concept: ""
+    volume: T1
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "number or share that the text names at its place; no rate of a reaction"
+    concept: ""
+    volume: T1
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "distance from a centre"
+    concept: ""
+    volume: T2
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "factor of shape in the mass of a crystal"
+    concept: ""
+    volume: T2/11-crystals-filters-and-dryers
     local: true
