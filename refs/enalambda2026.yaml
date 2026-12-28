@@ -1,0 +1,11 @@
+key: enalambda2026
+type: dataset
+title: "J02459.1: Escherichia phage Lambda, complete genome"
+publisher: "European Nucleotide Archive"
+year: 2026
+url: "https://www.ebi.ac.uk/ena/browser/view/J02459.1"
+accessed: 2026-12-28
+open: true
+note: "The text and its length, 48,502 letters, were read."
+uses:
+  B3/13: "The known text of the data lab."

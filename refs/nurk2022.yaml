@@ -1,0 +1,13 @@
+key: nurk2022
+type: article
+authors: ["Sergey Nurk", "Sergey Koren", "Arang Rhie", "Mikko Rautiainen", "others"]
+title: "The complete sequence of a human genome"
+journal: "Science"
+volume: "376"
+year: 2022
+pages: "44-53"
+doi: "10.1126/science.abj6987"
+open: true
+note: "Read in parts, as PMC9186530."
+uses:
+  B3/13: "The last eight percent, and the lengths and errors of the reads."

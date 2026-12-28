@@ -1,0 +1,11 @@
+key: ena2020lambda
+type: dataset
+title: "SRR12602365: Test run sequencing of Lambda phage control"
+publisher: "European Nucleotide Archive"
+year: 2026
+url: "https://www.ebi.ac.uk/ena/browser/view/SRR12602365"
+accessed: 2026-12-28
+open: true
+note: "Project PRJNA661968, first public in 2020. The first 4000 of 52,295 reads were laid beside the known text for this book."
+uses:
+  B3/13: "The reads of the data lab."

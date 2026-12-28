@@ -1,0 +1,13 @@
+key: haskelittah2020
+type: article
+authors: ["Michal Haskel-Ittah", "Ravit Golan Duncan", "Anat Yarden"]
+title: "Students' Understanding of the Dynamic Nature of Genetics: Characterizing Undergraduates' Explanations for Interaction between Genetics and Environment"
+journal: "CBE—Life Sciences Education"
+volume: "19"
+year: 2020
+pages: "ar37"
+doi: "10.1187/cbe.19-11-0221"
+open: true
+note: "The abstract was read."
+uses:
+  B3/13: "How students explain the way from a gene to a trait."

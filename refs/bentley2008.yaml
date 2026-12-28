@@ -1,0 +1,13 @@
+key: bentley2008
+type: article
+authors: ["David R. Bentley", "Shankar Balasubramanian", "Harold P. Swerdlow", "others"]
+title: "Accurate whole human genome sequencing using reversible terminator chemistry"
+journal: "Nature"
+volume: "456"
+year: 2008
+pages: "53-59"
+doi: "10.1038/nature07517"
+open: true
+note: "Read in parts, as PMC2581791."
+uses:
+  B3/13: "Dots of about one micrometre and stoppers that can be undone."
