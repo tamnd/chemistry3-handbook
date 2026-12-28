@@ -62,7 +62,7 @@ For the design of plants this idea has four classic forms [@bouchaut2021]:
 - *Milder.* Use it thinner, cooler, at a lower pressure, or as pellets and not as dust.
 - *Simpler.* Leave out what can be operated wrongly.
 
-You met the thought in Chapter 1, in the shortest form: what is not there cannot leak (@sec:www-not-there). Here is what it does to our quotient. A barrier makes the *exposure* small and leaves the hazard as it was. The first step makes the hazard small, or takes it away. Then the exposure may be as large as it likes to be, on any day, with any beard.
+You met the thought in Chapter 1, in the shortest form: what is not there cannot leak (@sec:www-not-there). Here is what it does to our quotient. A barrier makes the *exposure* small and leaves the hazard as it was. The first step makes the hazard small, or takes it away. Then a large exposure does little, on any day, with any beard.
 
 And green chemistry? It stands on this step, by its definition (@def:www-green-chemistry). A chemist rarely designs masks. But the chemist decides what is in the can, and all the others on the ladder have to live with it.
 

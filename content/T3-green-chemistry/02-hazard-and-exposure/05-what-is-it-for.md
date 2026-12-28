@@ -16,7 +16,7 @@ A solvent in a paint is there so that the paint flows, and then it should go awa
 **Functional substitution** means to begin with the job that a substance does in a product or a process, and to look for any way to have this job done: another substance, another material, another process, or no substance at all.
 :::
 
-The idea has its name from a paper of 2015. Begin with the function, it says, and look further than the exchange of one chemical for another [@tickner2015]. Many official guides for replacing chemicals now ask for the job too. Some of them put a harder question in front: is the job *needed*? If nobody needs it, the substance can go, and there is nothing to replace [@jacobs2016].
+The idea has its name from a paper of 2015. Begin with the function, it says, and look further than the exchange of one chemical for another [@tickner2015]. A review of guides for replacing chemicals found the question of the job in all of them. A few put a harder question in front: is the job *needed*? If nobody needs it, the substance can go, and there is nothing to replace [@jacobs2016].
 
 How do you write a job? There are three small rules.
 
