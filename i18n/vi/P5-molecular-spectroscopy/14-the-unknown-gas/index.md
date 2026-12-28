@@ -18,7 +18,7 @@ Bạn biết mọi quy tắc mà bạn cần. Trong mười ba chương, các ph
 
 Chương này nói về một thứ tự các câu hỏi bảo vệ bạn khỏi chính mình. Cuối chương, bạn đặt cho mỗi chai một cái tên mà bạn bảo vệ được. Và với mỗi chất khí mà bạn không tìm thấy, bạn nói được nó còn có thể có mặt nhiều nhất là bao nhiêu.
 
-Một lời cảnh báo thuộc về câu chuyện ngay từ đầu. **Carbon monoxide là chất độc. Không ai nhìn thấy hay ngửi thấy nó, và nó giết người.** Nhà nào có đốt một thứ gì, để sưởi hay để nấu ăn, thì cần có máy báo khí này [@epaco2026]. Và không phổ nào trong cuốn sách này nói với ai rằng không khí thở được an toàn. Khi ở nhà có mùi lạ hoặc có tiếng báo động, bạn đi ra ngoài rồi gọi cứu hoả. Nếu có người thấy khó chịu trong người, hãy nói điều đó qua điện thoại.
+Một lời cảnh báo thuộc về câu chuyện ngay từ đầu. **Carbon monoxide là chất độc. Không ai nhìn thấy hay ngửi thấy nó, và nó giết người.** Nhà nào có đốt một thứ gì, để sưởi hay để nấu ăn, thì cần có máy báo khí này [@epaco2026]. Và không phổ nào trong cuốn sách này nói với ai rằng không khí thở được an toàn. Khi ở nhà có mùi lạ hoặc có tiếng báo động, bạn đi ra ngoài rồi gọi cứu hoả (ở Việt Nam là số 114; từ năm 2026 số này đang được gộp dần vào số 113). Nếu có người thấy khó chịu trong người, hãy nói điều đó qua điện thoại.
 
 ## Mục tiêu
 
@@ -27,7 +27,7 @@ Sau chương này bạn có thể:
 - làm việc với một phổ theo một thứ tự cố định, và nói cái tên sau cùng;
 - đọc khoảng cách của các răng bằng thước và đổi nó thành một kích thước;
 - bảo vệ một cái tên bằng hai bằng chứng không phụ thuộc vào nhau;
-- dùng cả cái đang thiếu, cùng với việc bạn đã có thể thấy một vạch yếu đến đâu;
+- dùng cả cái đang thiếu, cùng với câu trả lời cho câu hỏi một vạch yếu đến đâu thì bạn vẫn thấy được;
 - kể tên bốn cái bẫy đánh lừa cả người giỏi, và phép thử cho từng cái;
 - nói có bao nhiêu chất khí, hoặc viết "không tìm thấy, và ít hơn", rồi đưa tất cả lên một trang mà người khác kiểm tra được.
 
@@ -40,7 +40,7 @@ Mọi chương trước chương này đều có ích. Có bốn chương bạn 
 3. Vì sao $\ce{N2}$ không nhận ánh sáng hồng ngoại khi nó dao động?
 4. Ở một chỗ của phổ, đầu dò không nhận được chút ánh sáng nào. Khi có thêm khí trong ống, vạch ở đó còn lớn thêm được bao nhiêu?
 
-Các câu trả lời là: khoảng 10 cm⁻¹; ngang qua trục; hai đầu của nó như nhau, nên không có điện tích nào đung đưa; không thêm chút nào, vì không thể có ít ánh sáng hơn số không ánh sáng.
+Các câu trả lời là: khoảng 10 cm⁻¹; ngang qua trục; hai đầu của nó như nhau, nên không có điện tích nào đung đưa; không thêm chút nào, vì khi đã không còn chút ánh sáng nào thì không thể ít hơn được nữa.
 
 ## Dự đoán
 

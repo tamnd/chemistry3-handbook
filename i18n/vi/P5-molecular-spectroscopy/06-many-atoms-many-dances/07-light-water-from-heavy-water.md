@@ -73,6 +73,6 @@ Ba vạch của nước nhẹ và của nước nặng [@nistwatervib2026] cùng
 
 **Phân tử mỗi thứ một nửa.** Với các lò xo của $\ce{D2O}$, chúng tôi được 1414, 2727 và 3751 cm⁻¹. Người ta tìm thấy 1402,20; 2726,73 và 3707,47. Vạch O-D đúng đến một phần mười nghìn, còn vạch O-H cao hơn 1,2 phần trăm. Với các lò xo của $\ce{H2O}$ thì ngược lại: vạch O-H đúng, còn vạch O-D thấp hơn 1,1 phần trăm. Mỗi lò xo quen với nguyên tử đã làm ra nó.
 
-**Dữ liệu không nói gì.** Ba vạch và ba lò xo thì lúc nào cũng khớp. Mô hình tốt hay không, điều đó chỉ thấy được từ những vạch được báo trước. Và không có gì ở đây cho bạn biết *vì sao* một liên kết có 767 chứ không phải 500 N/m. Đó là câu hỏi cho các electron, ở Q6.
+**Điều mà dữ liệu không nói.** Ba vạch và ba lò xo thì lúc nào cũng khớp. Mô hình tốt hay không, điều đó chỉ thấy được từ những vạch được báo trước. Và không có gì ở đây cho bạn biết *vì sao* một liên kết có 767 chứ không phải 500 N/m. Đó là câu hỏi cho các electron, ở Q6.
 
 **Thay đổi một điều.** Lấy trung bình của hai bộ lò xo, và báo trước cả chín vạch. Bây giờ sai lệch lớn nhất của bạn là bao nhiêu? (Chúng tôi được 0,7 phần trăm.)

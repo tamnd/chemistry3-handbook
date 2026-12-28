@@ -85,6 +85,6 @@ Tấm lọc có cái giá của nó. Nó cũng lấy đi ánh sáng ở sát bê
 
 ::: check chk:ram-partners (Tự kiểm tra)
 1. Một phân tử có các dải 740, 1100 và 1980 cm⁻¹ trong ánh sáng hồng ngoại, và 740, 1500 và 1980 trong ánh sáng Raman. Bạn nói được gì về hình dạng của nó?
-2. Có người muốn biết trong một chai thuỷ tinh đóng kín chứa một dung dịch trong suốt trong nước có gì. Bạn đề nghị loại ánh sáng nào, và hai lí do là gì?
+2. Có một chai thuỷ tinh đóng kín, bên trong là một dung dịch trong suốt trong nước. Có người muốn biết trong đó có chất gì. Bạn đề nghị loại ánh sáng nào, và hai lí do là gì?
 3. Một phổ Raman không có vạch nào cho dao động uốn của carbon dioxide. Phân tử không uốn ư?
 :::

@@ -17,13 +17,13 @@ Hai dải đầu tiên của nước. Các vạch của dải thứ nhất là �
 :::
 
 ::: example ex:pes-water-is-held (Electron đầu tiên của nước)
-Ánh sáng 21,218 eV đánh bật các electron ra khỏi hơi nước. Nhóm mạnh nhanh nhất có 8,60 eV. Cái giá của nó là bao nhiêu? Hãy so với nguyên tử oxygen, 13,62 eV.
+Ánh sáng 21,218 eV đánh bật các electron ra khỏi hơi nước. Trong các nhóm mạnh, nhóm nhanh nhất có 8,60 eV. Cái giá của nó là bao nhiêu? Hãy so với nguyên tử oxygen, 13,62 eV.
 
 *Ước đoán.* Khoảng 21 trừ 9, vậy là 12 đến 13 eV.
 
 *Lời giải.* $21{,}218 - 8{,}60 = 12{,}62$ eV.
 
-*Kiểm tra.* Các bảng ghi 12,62 eV cho nước [@linstrom2026]. Con số ấy nhỏ hơn 1,0 eV so với nguyên tử oxygen tự do.
+*Kiểm tra.* Các bảng ghi 12,62 eV cho nước [@linstrom2026]. Con số ấy kém con số của nguyên tử oxygen tự do 1,0 eV.
 
 *Nếu hai cặp electron riêng giống nhau thì sao?* Khi ấy nhóm này sẽ có bốn electron, và không dải nào đến trước các liên kết. Nhưng dải kế tiếp đứng ở 14,8 eV, cách đó hơn 2 eV. Các liên kết cũng không nằm trong khoảng này: P1 và F7 cho chúng 18,7 eV trở lên.
 :::

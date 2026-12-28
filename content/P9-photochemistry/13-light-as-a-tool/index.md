@@ -8,7 +8,7 @@ Left: a silver plate on which a busy street looks empty. Right: a chip with line
 
 Paris, eight in the morning, 1838, or perhaps a year earlier. A plate covered with silver stands behind a lens and looks down on a street. It needs four to five minutes to keep what it sees. Carriages roll by, and people walk, but nothing that moves leaves a mark. In the picture the busy street is empty. Only two people are there. One has his boots cleaned, and the other one cleans them. They stood still [@wikipediaboulevard2026].
 
-Today light draws lines on a chip. The finest lines of one kind of machine are 18 nm wide [@wikipediaeuv2026]. The smallest viruses measure about 20 nm [@wikipediavirus2026]. The machine cannot wait for minutes. In a flash each spot must learn whether it stays or goes.
+Today light draws lines on a chip. One kind of machine draws lines that are 18 nm wide [@wikipediaeuv2026]. The smallest viruses measure about 20 nm [@wikipediavirus2026]. The machine cannot wait for minutes. In a flash each spot must learn whether it stays or goes.
 
 *In both cases a few photons decide something that stays. How few are enough?*
 
@@ -53,7 +53,7 @@ You need four things.
 1. A mole of photons has $119{,}627$ kJ nm/mol divided by the wavelength. How much energy has a mole at 193 nm?
 2. A solid has a gap of 2.5 eV. An electronvolt for each photon is 96.5 kJ/mol. Which colour is the last one that it can take?
 3. You find 40 changed molecules for each photon. Can this be the first step?
-4. The potential of an electron pair is 0.50 V lower than that of another pair. How much energy is set free for a mole of electrons that jumps from the lower to the higher one?
+4. The potential of a redox pair is 0.50 V lower than that of another pair. How much energy is set free for a mole of electrons that jumps from the lower to the higher one?
 
 The answers are: 620 kJ/mol; about 496 nm, blue-green; no; 48 kJ/mol, since $0.50\ \mathrm{V} \times 96.485$ kC/mol $= 48.2$ kJ/mol.
 

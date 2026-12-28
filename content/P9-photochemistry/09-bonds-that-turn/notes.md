@@ -6,7 +6,7 @@ title: Notes
 
 *Measured by others.* The yields of the dye of the eye [@kim2003; @kim2001], of its cousin [@boveegeurts2017] and of the way back by light [@smitienko2014]. The 200 fs [@schoenlein1991] and the two traces of 2010 [@polli2010]. The half-life of 3700 years at 17 °C [@ashmore1982], an earlier one of 420 years that a later paper quotes [@tian2017], and the false alarms in toads [@baylor1980]. The numbers of azobenzene [@merino2012]. The hill of ethene [@douglas1955] and its swing [@shimanouchi1972].
 
-*What we read.* The review of Merino and Ribagorda is open, and we read the parts that we use. From most of the other papers of this chapter we read the summary only. Where a summary does not name the reference of a yield, we say so.
+*What we read.* The review of Merino and Ribagorda is open, and we read the parts that we use. From eleven other papers of this chapter we read the summary only. Where a summary does not name the reference of a yield, we say so.
 
 *Computed, not measured.* The passes of 130 to 137 kJ/mol for the eye, all half-lives in @fig:ret-barrier, all chances with the formula of Landau and Zener, all mixtures.
 

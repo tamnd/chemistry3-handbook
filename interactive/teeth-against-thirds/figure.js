@@ -25,7 +25,7 @@ chbFigure("teeth-against-thirds", (function () {
         a.forEach(function (q) { s += '<circle cx="' + t.f2(q[0]) + '" cy="' + t.f2(q[1]) + '" r="' + t.f2(r / 3) + '" style="stroke:none;' + ink("fill", PURPLE) + '"/>'; });
         return s;
       }
-      out += text(X, 18, vi ? "vòng răng, nhìn từ ngoài" : "the ring, from outside") + text(X2, 18, vi ? "phần đầu và trục" : "the head and the shaft");
+      out += text(X, 18, vi ? "cái vành, nhìn từ ngoài" : "the ring, from outside") + text(X2, 18, vi ? "cái đầu và cái trục" : "the head and the shaft");
       // the ring; the holder stands at its right side
       var far = 60, r = Math.min(20, 0.94 * far * Math.sin(Math.PI / v.teeth));
       out += '<rect x="' + (X + far - 4) + '" y="' + (Y - 34) + '" width="34" height="68" rx="6" style="stroke-width:1.8;' + tint(BODY, 16) + ";" + ink("stroke", BODY) + '"/>';

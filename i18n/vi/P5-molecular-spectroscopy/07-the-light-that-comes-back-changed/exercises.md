@@ -87,7 +87,7 @@ Một phòng thí nghiệm có một máy hồng ngoại và một máy Raman. H
 
 - *(a)* Đường ăn trong nước, trong một chai thuỷ tinh đóng kín.
 - *(b)* Không khí của một căn phòng. Câu hỏi là trong đó có bao nhiêu carbon dioxide.
-- *(c)* Không khí của một căn phòng. Câu hỏi là cứ mỗi phân tử nitơ thì có bao nhiêu oxygen.
+- *(c)* Không khí của một căn phòng. Câu hỏi là cứ mỗi phân tử nitơ thì có bao nhiêu phân tử oxygen.
 - *(d)* Một phẩm màu đỏ tươi ở dạng bột.
 :::
 
@@ -97,7 +97,7 @@ $$ \sigma = \frac{128\pi^5}{3}\,\frac{\alpha^2}{\lambda^4}, $$
 và với nitơ, $\alpha$ là 1,71 Å³ [@cccbdbpolarizability2026]. Ở 298 K và 1 bar, một mét khối có $2{,}43\cdot10^{25}$ phân tử.
 
 - *(a)* Ước lượng $\sigma$ cho ánh sáng 532 nm.
-- *(b)* Phần nào của ánh sáng đi sang bên trên 1 m?
+- *(b)* Trên quãng đường 1 m, bao nhiêu phần của ánh sáng đi sang bên?
 - *(c)* Giả sử cứ một nghìn photon ấy thì một photon có màu khác. Một cái đèn gửi $10^{18}$ photon mỗi giây. Mỗi giây có bao nhiêu photon đã đổi khác đến từ một mét này?
 - *(d)* Ánh sáng tím 404,7 nm làm tốt hơn bao nhiêu lần? Điều này liên quan gì đến bầu trời?
 :::
@@ -146,7 +146,7 @@ Một cái máy đo năng lượng của ánh sáng, một cái máy khác đế
 
 - *(a)* Chứng tỏ rằng khi đếm photon, tỉ số của @eq:ram-two-sides có số mũ 3.
 - *(b)* Tính cả hai tỉ số cho 1388 cm⁻¹, 488 nm và 298 K.
-- *(c)* Có người lấy tỉ số của một cái máy đếm photon, rồi đặt vào @eq:ram-thermometer với số 4. Người ấy được nhiệt độ nào?
+- *(c)* Có người lấy tỉ số của một cái máy đếm photon, rồi đặt vào @eq:ram-thermometer với số mũ 4. Người ấy được nhiệt độ nào?
 - *(d)* Sai lầm này lớn với những bậc nào, bậc nhỏ hay bậc lớn? Hãy nghĩ đến sai lệch tính bằng kelvin.
 :::
 

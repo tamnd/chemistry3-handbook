@@ -22,7 +22,7 @@ $$ k_\mathrm{X} = A\,\mathrm{e}^{-\beta r} , $$ {#eq:rul-exchange-rate}
 with a number $\beta$ of about one for each tenth of a nanometre.
 :::
 
-How fast is that? In 2025 M. Häcker and colleagues measured it on DNA [@hacker2025]. They tied a giver to the string that turns into a triplet quickly, and they put a taker beside it. (The giver was thioxanthone, and the taker was naphthalene.) Then they moved the taker away, base pair by base pair.
+How fast is that? In 2025 S. Häcker and colleagues measured it on DNA [@hacker2025]. They tied a giver to the string that turns into a triplet quickly, and they put a taker beside it. (The giver was thioxanthone, and the taker was naphthalene.) Then they moved the taker away, base pair by base pair.
 
 | Distance in nm | Between the two | $k_\mathrm{X}$ in 1/s | Mean time until the jump |
 | ---: | --- | ---: | ---: |
@@ -74,7 +74,7 @@ Look at a triplet giver and a singlet taker. Afterwards the giver is a singlet a
 
 In the exchange nobody turns a spin. The electrons carry their spins across. All spins together are the same before and after, and only the places are different. This is why a taker can become a triplet that no lamp could have made directly. The lamp would have to turn a spin, and that is forbidden. The neighbour hands the triplet over ready-made.
 
-There is one more condition, and it is about energy. The taker's triplet must not lie higher than the giver's. Otherwise the step goes uphill and only a few manage it. In the experiment above the giver had 2.75 eV and the taker 2.63 eV [@hacker2025]. That goes slightly downhill.
+There is one more condition, and it is about energy. The taker's triplet must not lie higher than the giver's. Otherwise the step goes uphill and only a few manage it. In the experiment above the authors put the giver on its string at 2.63 eV and the taker at 2.61 eV [@hacker2025]. This is almost level. So when nothing stood between the two, the energy also came back, and in the end both had a part of it.
 
 ## A molecule that lends its light {#sec:rul-photosensitizer}
 

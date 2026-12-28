@@ -36,7 +36,7 @@ Bậc của các điệu múa lấy từ các bảng của WebBook [@huberherzbe
 
 ## Một câu hỏi còn để ngỏ
 
-Một vạch Raman mạnh đến đâu? Ngày nay, vị trí của một vạch tính được khá tốt. Độ mạnh của nó thì cần độ dốc của độ mềm, và độ dốc này phụ thuộc vào những phần ngoài xa của đám mây, nơi phép tính rất khó. Với các phân tử lớn trong nước, một dự báo có thể sai nhiều lần. Nếu muốn biết có *bao nhiêu* chất ở đó, bạn vẫn phải đo một mẫu đã biết trước.
+Một vạch Raman mạnh đến đâu? Ngày nay, vị trí của một vạch tính được khá tốt. Độ mạnh của nó thì cần độ dốc của độ mềm, và độ dốc này phụ thuộc vào những phần ngoài xa của đám mây, nơi phép tính rất khó. Với các phân tử lớn trong nước, một dự báo có thể sai nhiều lần. Nếu muốn biết có *bao nhiêu* chất ở đó, trước hết bạn vẫn phải đo một mẫu đã biết.
 
 ## Từ đây đi đâu
 

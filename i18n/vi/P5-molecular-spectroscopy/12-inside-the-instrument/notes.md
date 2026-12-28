@@ -28,7 +28,7 @@ Cái lợi khi nhìn mọi màu cùng một lúc mang tên P. B. Fellgett, ngư�
 
 Chỉ vị trí các vạch của hydrogen chloride là số đo [@plyler1960, Table 9]. Mọi tín hiệu thô và mọi phổ của chương này là tính ra: với một thanh nóng đỏ ở 1300 K, một tấm tách chùm và một đầu dò cho ánh sáng đi qua giữa khoảng 600 và 4500 cm⁻¹, độ mạnh của các vạch ở 298 K, và bề rộng 0,15 cm⁻¹ cho mỗi vạch. Hydrogen chloride ở áp suất thường có thể hẹp hơn hoặc rộng hơn một chút. Nhiễu do một chương trình làm ra, và các chất lỏng là do chúng tôi tự nghĩ ra.
 
-Các vạch của hơi nước trong chùm sáng trống của chúng tôi đến từ một phân tử có liên kết cố định và góc cố định. Phân tử thật thì dãn ra khi nó quay nhanh. Vì vậy từng vạch riêng có thể đứng lệch vài số sóng so với chỗ thật của nó, và không ai nên dùng hình của chúng tôi như một bảng số.
+Các vạch của hơi nước trong chùm sáng trống của chúng tôi đến từ một phân tử có liên kết cố định và góc cố định. Phân tử thật thì dãn ra khi nó quay nhanh. Vì vậy từng vạch riêng có thể đứng lệch vài cm⁻¹ so với chỗ thật của nó, và không ai nên dùng hình của chúng tôi như một bảng số.
 
 Chúng tôi đọc về thư viện của cơ quan bảo vệ môi trường trên các trang của chính cơ quan ấy, và không cho xem tín hiệu nào của thư viện [@epaftir2026]. Ngoài ra, những gì chúng tôi nói về các máy thật là từ hai bài của một bách khoa thư, không phải từ công việc của chính chúng tôi bên một cái máy [@wikipediaftir2026; @wikipediafellgett2026].
 
@@ -42,7 +42,7 @@ Làm sao bạn tìm được một vạch yếu nằm khuất dưới nước c�
 
 ## Từ đây đi đâu
 
-Chương 13 có phổ của cả bầu không khí, và ở đó mỗi lựa chọn của chương này trở lại. Các vạch được đo bằng laser không cần gương và không cần phép cộng. Laser chỉ có một màu, và người ta chỉnh màu ấy. Ở P15, một tín hiệu vô tuyến của hạt nhân được ghi theo *thời gian* chứ không theo một quãng đường. Khi ấy chính phép nhân này cho ra phổ, và chính quy tắc này đúng: ai muốn tách hai vạch thì phải nghe thật lâu. Làm sạch và so sánh nhiều phổ ra sao thì có ở A9.
+Chương 13 có phổ của cả bầu không khí, và ở đó mỗi lựa chọn của chương này trở lại. Các vạch được đo bằng laser không cần gương và không cần phép cộng. Laser chỉ có một màu, và người ta chỉnh màu ấy. Ở P15, một tín hiệu vô tuyến của hạt nhân được ghi theo *thời gian* chứ không theo một quãng đường. Khi ấy chính phép nhân này cho ra phổ, và quy tắc này vẫn đúng: ai muốn tách hai vạch thì phải nghe thật lâu. Làm sạch và so sánh nhiều phổ ra sao thì có ở A9.
 
 ## Các sách khác
 

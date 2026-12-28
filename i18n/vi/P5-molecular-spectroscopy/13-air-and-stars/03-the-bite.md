@@ -16,7 +16,7 @@ Một vệ tinh nhìn xuống ở 667 cm⁻¹ là nhìn vào sương mù. Ở 90
 Ba chỗ của phổ, và ba độ cao. Trái, ánh sáng nhiệt phía trên một ngày trung bình, tính ra bằng mô hình nhỏ của chúng tôi. Giữa, cột không khí, với độ cao mà từ đó mỗi màu thoát ra. Phải, các phân tử làm gì ở đó. Những phân tử ở cao hơn nằm trong không khí lạnh hơn.
 :::
 
-Ở 900 cm⁻¹ ánh sáng của mặt đất thoát ra được, và vệ tinh thấy 288 K. Ở 727, trên sườn của dải, mặt đất bị che. Ánh sáng đến từ không khí ở khoảng 7 km, nơi có 243 K. Ở 667 sương mù dày đến mức bạn chỉ thấy mép trên cùng của nó, ở trên 20 km, với 220 K. Đó là một phổ, nhưng mỗi mẩu của nó đến từ một tầng khác của ngôi nhà. *Phổ là một nhiệt kế có nhiều độ cao.*
+Ở 900 cm⁻¹ ánh sáng của mặt đất thoát ra được, và vệ tinh thấy 288 K. Ở 727, trên sườn của dải, mặt đất bị che. Ánh sáng đến từ không khí ở khoảng 7 km, nơi có 243 K. Ở 667 sương mù dày đến mức bạn chỉ thấy mép trên cùng của nó, ở độ cao hơn 20 km, với 220 K. Đó là một phổ, nhưng mỗi mẩu của nó đến từ một tầng khác của ngôi nhà. *Phổ là một nhiệt kế có nhiều độ cao.*
 
 ## Nhận, chia, phát {#sec:sky-taken-shared-sent}
 
@@ -72,7 +72,7 @@ Chúng ta sẽ gọi độ cao này là *trạm cuối*. Hãy nghĩ đến một
 
 ## Vì sao trên cao lại lạnh? {#sec:sky-cold-up-there}
 
-Còn thiếu một mẩu. Trạm cuối cao hơn chỉ có nghĩa là ít ánh sáng hơn nếu trên đó lạnh hơn. Đúng là lạnh hơn, và lí do không phải là carbon dioxide. Không khí bay lên thì nở ra, đẩy các láng giềng ra xa và trả giá bằng nhiệt của chính nó. Tính trung bình ở phần thấp của không khí, nó mất 6,5 độ cho mỗi kilômét [@noaa1976]. Điều này kéo dài đến khoảng 11 km. Sau đó nhiệt độ đứng ở 217 K, và trên 20 km nó lại tăng, vì ở đó ozone bắt lấy ánh sáng của Mặt Trời (@fig:sky-height-cold).
+Còn thiếu một mẩu. Trạm cuối cao hơn chỉ có nghĩa là ít ánh sáng hơn nếu trên đó lạnh hơn. Đúng là lạnh hơn, và lí do không phải là carbon dioxide. Không khí bay lên thì nở ra, đẩy các láng giềng ra xa và trả giá bằng nhiệt của chính nó. Tính trung bình ở phần thấp của không khí, nó mất 6,5 độ cho mỗi kilômét [@noaa1976]. Điều này kéo dài đến khoảng 11 km. Sau đó nhiệt độ đứng ở 217 K, và cao hơn 20 km thì nó lại tăng, vì ở đó ozone bắt lấy ánh sáng của Mặt Trời (@fig:sky-height-cold).
 
 ::: figure fig:sky-height-cold {fig=p5-13-height-sets-the-cold width=1}
 Nhiệt độ của một ngày trung bình theo độ cao [@noaa1976], với ba trạm cuối của mô hình chúng tôi cho 420 ppm: 900, 727 và 667 cm⁻¹.

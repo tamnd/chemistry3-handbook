@@ -10,7 +10,7 @@ reviewed_by: ""
 Hai dải ánh sáng phía sau một ống nitơ. Các vạch do chúng tôi vẽ từ các con số trong một bài báo năm 1929 [@rasetti1929]. Ở trên là chính cái đèn, chỉ vẽ vạch tím của nó. Ở dưới là ánh sáng ở bên cạnh ống nitơ. Vạch mạnh thuộc về đèn. Vạch mờ hiện ra sau hai ngày, và không đèn nào có nó.
 :::
 
-Nitơ để mọi ánh sáng hồng ngoại đi qua. Bốn chỗ khuyết của carbon dioxide, chiếc lược của hydrogen chloride, rừng vạch của hơi nước: nitơ không có gì thuộc loại ấy. Suốt sáu chương vừa rồi, nó là chất khí mà chúng ta không nói được gì.
+Nitơ để mọi ánh sáng hồng ngoại đi qua. Bốn chỗ khuyết của carbon dioxide, chiếc lược của hydrogen chloride, rừng vạch của hơi nước: nitơ không có gì thuộc loại ấy. Suốt sáu chương vừa rồi, về chất khí này, chúng ta không nói được gì.
 
 Nhưng hãy chiếu ánh sáng tím mạnh qua nó, và nhìn từ *bên cạnh*. Một phần nhỏ của ánh sáng đi ra ở đó. Gần như tất cả vẫn tím như trước. Và một phần tí xíu của phần nhỏ ấy có màu xanh lam. Cái gì đã lấy mất một mẩu năng lượng của nó?
 
@@ -34,7 +34,7 @@ Bạn cần độ phân cực hoá của một nguyên tử (@def:nud-polarizabi
 
 1. Ánh sáng 500 nm: có bao nhiêu sóng trong một xentimét?
 2. Các mức quay của một cây gậy là $\tilde BJ(J+1)$. Hai mức $J$ = 0 và $J$ = 2 cách nhau bao xa?
-3. Một trạng thái nằm cao hơn một trạng thái khác 200 cm⁻¹. Nhiệt của căn phòng là $kT/hc$ = 207 cm⁻¹. Một trạng thái của mức trên thưa hơn theo thừa số nào?
+3. Một trạng thái nằm cao hơn một trạng thái khác 200 cm⁻¹. Nhiệt của căn phòng là $kT/hc$ = 207 cm⁻¹. Một trạng thái của mức trên thưa hơn bao nhiêu lần?
 4. Điện trường ở một nguyên tử lớn lên gấp đôi. Lưỡng cực mà nó tạo ra thì sao?
 
 Các lời đáp: 20 000. Chúng cách nhau $6\tilde B$. Theo $\mathrm{e}^{-200/207} = 0{,}38$. Lưỡng cực cũng lớn lên gấp đôi.

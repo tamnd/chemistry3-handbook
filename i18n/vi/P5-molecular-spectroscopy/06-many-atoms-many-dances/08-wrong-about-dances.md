@@ -32,7 +32,7 @@ Mọi điệu múa lúc nào cũng có mặt, và mỗi chuyển động là m�
 *Một câu tốt hơn:* các hình vẽ là những chữ cái, và phân tử luôn viết bằng tất cả các chữ.
 :::
 
-## Tối nghĩa là vắng mặt? {#sec:nmd-dark}
+## Tối có nghĩa là vắng mặt? {#sec:nmd-dark}
 
 ::: misconception mis:nmd-dark-dance (Không có vạch thì không có điệu múa)
 "Carbon dioxide chỉ có hai điệu múa, vì tôi chỉ thấy hai vạch." Chúng tôi không tìm thấy nghiên cứu nào về lỗi này, nhưng đứng trước một phổ thì rất dễ mắc.

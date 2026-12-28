@@ -139,6 +139,46 @@
   unit: Sv
   home: P10/06-what-a-dose-means
   chapters: [P10/13-seeing-and-healing, P10/14-after-the-accident]
+- symbol: H_\mathrm{T}
+  name: equivalent dose of one organ
+  dim: L^2 T^-2
+  unit: Sv
+  home: P10/06-what-a-dose-means
+- symbol: q
+  name: energy of one decay that stays in the body
+  dim: M L^2 T^-2
+  unit: J
+  home: P10/06-what-a-dose-means
+- symbol: w_\mathrm{R}
+  name: weight of a kind of ray
+  dim: 1
+  unit: 1
+  home: P10/06-what-a-dose-means
+- symbol: w_\mathrm{T}
+  name: weight of an organ
+  dim: 1
+  unit: 1
+  home: P10/06-what-a-dose-means
+- symbol: c
+  name: extra chance of a cancer for each dose
+  dim: L^-2 T^2
+  unit: 1/Sv
+  home: P10/06-what-a-dose-means
+- symbol: p
+  name: share of the people who get a cancer without the dose
+  dim: 1
+  unit: 1
+  home: P10/06-what-a-dose-means
+- symbol: k_\mathrm{b}
+  name: share of a substance that leaves the body in each second
+  dim: T^-1
+  unit: s^-1
+  home: P10/06-what-a-dose-means
+- symbol: t_\mathrm{b}
+  name: time in which the body loses half of a stable substance
+  dim: T
+  unit: s
+  home: P10/06-what-a-dose-means
 - symbol: F
   name: share of the radiocarbon of the standard that is left
   dim: 1
@@ -173,6 +213,41 @@
   dim: M L^2 T^-2 N^-1
   unit: J/mol
   home: P10/12-the-edge-of-the-table
+- symbol: n_\mathrm{p}
+  name: amount of a substance in a pool
+  dim: N
+  unit: mol
+  home: P10/09-follow-the-atom
+- symbol: \dot n
+  name: amount that runs through a pool in each second
+  dim: N T^-1
+  unit: mol/s
+  home: P10/09-follow-the-atom
+- symbol: t_\mathrm{p}
+  name: time of a pool, its amount divided by the stream through it
+  dim: T
+  unit: s
+  home: P10/09-follow-the-atom
+- symbol: x
+  name: marked share of the molecules in a pool
+  dim: 1
+  unit: 1
+  home: P10/09-follow-the-atom
+- symbol: x_0
+  name: marked share of the molecules that come into a pool
+  dim: 1
+  unit: 1
+  home: P10/09-follow-the-atom
+- symbol: x_A
+  name: marked share of the molecules of substance A
+  dim: 1
+  unit: 1
+  home: P10/09-follow-the-atom
+- symbol: x_B
+  name: marked share of the molecules of substance B
+  dim: 1
+  unit: 1
+  home: P10/09-follow-the-atom
 - symbol: t_\mathrm{d}
   name: dead time of a counter
   dim: T
@@ -183,3 +258,18 @@
   dim: 1
   unit: 1
   home: P10/04-how-sure-is-a-count
+- symbol: \tau_\mathrm{w}
+  name: mean time of an atom on one place of a wall
+  dim: T
+  unit: s
+  home: P10/12-the-edge-of-the-table
+- symbol: \tau_0
+  name: time of one swing of an atom on a wall
+  dim: T
+  unit: s
+  home: P10/12-the-edge-of-the-table
+- symbol: \tau_\mathrm{g}
+  name: mean time in the gas between two touches of a wall
+  dim: T
+  unit: s
+  home: P10/12-the-edge-of-the-table

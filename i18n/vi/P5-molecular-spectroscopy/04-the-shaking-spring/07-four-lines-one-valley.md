@@ -55,7 +55,7 @@ Cái thang của carbon monoxide thẳng hơn. Các nguyên tử của nó nặn
 
 **Các con số nói gì.** Các điểm nằm trên đường thẳng, lệch không quá 0,2 cm⁻¹, bốn vạch cho hai hằng số. Vậy công thức tốt cho các thanh ngang thấp nhất. Độ cứng giống như khi tính từ hai vạch.
 
-**Các con số không nói gì.** Chúng không nói có gì ở cao hơn hẳn thanh ngang thứ tư. Với một chất khí, độ sâu ra quá lớn, với chất kia thì hơi quá nhỏ. Bản thân các điểm không báo trước cho bạn nó sẽ lệch về phía nào. Một đường thẳng đi qua những điểm tốt không phải là giấy phép để đi theo nó đến tận mép giấy.
+**Điều mà các con số không nói.** Chúng không nói có gì ở cao hơn hẳn thanh ngang thứ tư. Với một chất khí, độ sâu ra quá lớn, với chất kia thì hơi quá nhỏ. Bản thân các điểm không báo trước cho bạn nó sẽ lệch về phía nào. Một đường thẳng đi qua những điểm tốt không phải là giấy phép để đi theo nó đến tận mép giấy.
 
 **Nếu số của bạn khác.** Nếu $\tilde\omega_\mathrm e$ của hydrogen chloride ra gần 2938, bạn đã vẽ theo $n$ chứ không phải theo $n + 1$. Nếu độ sâu ra lớn gấp bốn, hãy tìm số bốn trong @eq:shk-depth.
 

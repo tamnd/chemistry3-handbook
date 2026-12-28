@@ -58,7 +58,7 @@ Từ một kilôgam tripalmitin, một chất béo có ba mạch 16 carbon, có 
 Một quy tắc đáng giá hơn khi bạn biết các mép của nó.
 
 - *Các mạch lẻ.* Mảnh cuối của chúng có ba nguyên tử carbon và trở thành succinyl coenzyme A (@sec:ket-odd-and-bent). Nó đi vào từ bên cạnh, với bốn nguyên tử carbon. Ở đây có thêm thật. Nhưng trong mỡ của chúng ta, các mạch như thế rất hiếm.
-- *Thực vật, nấm và nhiều vi khuẩn.* Chúng có thêm hai enzyme, và nhờ đó có một lối tắt trong vòng. Lối tắt này đi qua cả hai chỗ mà $\ce{CO2}$ rời đi. Một hạt giống làm ra đường từ dầu của nó theo cách này, cho đến khi nó có lá xanh. Bạn đã gặp lối tắt ấy ở @exr:cit-short-cut.
+- *Thực vật, nấm và nhiều vi khuẩn.* Chúng có thêm hai enzyme, và nhờ đó có một lối tắt trong vòng. Lối tắt này đi vòng tránh cả hai chỗ mà $\ce{CO2}$ rời đi. Một hạt giống làm ra đường từ dầu của nó theo cách này, cho đến khi nó có lá xanh. Bạn đã gặp lối tắt ấy ở @exr:cit-short-cut.
 - *Acetone.* Có một con đường nhỏ dẫn từ acetone đến pyruvate. Các mô hình máy tính nói rằng nó có thể mang một ít carbon từ chất béo sang glucose trong một lần nhịn ăn dài. Điều đó có đáng kể trong cơ thể người hay không thì chưa ai chứng tỏ được đến mức mọi người đều chịu [@wikipediagluconeogenesis2026].
 
 Vậy câu nói cẩn thận là: *động vật không làm ra thêm glucose được từ những mạch chẵn thường gặp của chất béo, hoặc nhiều nhất cũng chỉ một lượng nhỏ.* Câu ngắn thì dễ nhớ hơn. Câu này thì dễ bảo vệ hơn.

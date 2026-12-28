@@ -239,7 +239,7 @@ Turn the formula around as in @ex:qch-oxygen-fibre. For step 4 go between the ro
 
 3. Over 10.5 degrees the answers fall by 24, 24 and 27 percent. That is 2.3, 2.3 and 2.6 percent for each degree.
 
-4. 32 °C lies 0.42 of the way from 29.3 to 35.7 °C. There $A$ is about 90.3 µs, $k$ is 0.0577 per mmHg, and $f$ is 5.5 µs. So $p$ = 28 mmHg. An error of 1 °C moves this by 0.6 mmHg, an error of 1 µs in the clock by about 1.4 mmHg. And the straight way between two rows is a guess. "28, give or take 2" is fair.
+4. 32 °C lies 0.42 of the way from 29.3 to 35.7 °C. There $A$ is about 90.3 µs, $k$ is 0.0577 per mmHg, and $f$ is 5.5 µs. So $p$ = 28 mmHg. An error of 1 °C moves this by 0.6 mmHg, an error of 1 µs in the clock by about 1.3 mmHg. And the straight way between two rows is a guess. "28, give or take 2" is fair.
 :::
 
 ::: hint exr:qch-lifetime-not-brightness

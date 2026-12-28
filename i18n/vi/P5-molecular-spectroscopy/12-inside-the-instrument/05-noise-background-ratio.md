@@ -21,7 +21,7 @@ nếu nhiễu của lượt quét này không biết gì về nhiễu của các
 Bạn đã gặp định luật này rồi, ở mọi chỗ mà người ta lặp lại một phép đo. Nó là tin vui và cũng là tin buồn. Tin vui: sự kiên nhẫn thay được một cái máy tốt hơn. Tin buồn: chẳng mấy chốc nó trở nên đắt (@fig:ftr-noise).
 
 ::: figure fig:ftr-noise {fig=p5-12-noise-and-scans width=1}
-Một lượng vết hydrogen chloride, ít hơn hai mươi lần so với các hình khác. Một lượt quét, trung bình của bốn lượt và trung bình của mười sáu lượt. Đường mảnh nằm trên là chính phổ ấy khi không có nhiễu. Tính ra, và nhiễu là do chúng tôi tạo ra.
+Một lượng vết hydrogen chloride, ít hơn hai mươi lần so với các hình khác. Một lượt quét, trung bình của bốn lượt và trung bình của mười sáu lượt. Đường mảnh ở trên cùng là chính phổ ấy khi không có nhiễu. Tính ra, và nhiễu là do chúng tôi tạo ra.
 :::
 
 ::: example ex:ftr-sixteen-scans (Mười sáu lượt quét)
@@ -43,7 +43,7 @@ Có điều này mà thêm lượt quét *không* làm: chúng không làm vạc
 Tỉ số ở @sec:ftr-to-the-band cần một tín hiệu thứ hai, tín hiệu *không có* chất khí. Nó trông thế nào? Không trơn chút nào (@fig:ftr-empty). Giữa đèn và đầu dò là không khí của căn phòng, và hai chất khí trong đó lấy ánh sáng hồng ngoại, hơi nước và carbon dioxide.
 
 ::: figure fig:ftr-empty {fig=p5-12-empty-beam width=1}
-Chùm sáng trống trong một căn phòng có không khí. Ngọn đồi rộng là thanh nóng cùng với tấm tách chùm và đầu dò. Các răng giữa 1400 và 1900 và giữa 3500 và 3900 cm⁻¹ thuộc về hơi nước, các vết cắt ở 667 và 2349 cm⁻¹ thuộc về carbon dioxide. Tính ra, với những lượng do chúng tôi chọn. Các vạch của nước được đặt theo một mô hình đơn giản và có thể đứng lệch vài số sóng so với vạch thật.
+Chùm sáng trống trong một căn phòng có không khí. Ngọn đồi rộng là thanh nóng cùng với tấm tách chùm và đầu dò. Các răng giữa 1400 và 1900 và giữa 3500 và 3900 cm⁻¹ thuộc về hơi nước, các vết cắt ở 667 và 2349 cm⁻¹ thuộc về carbon dioxide. Tính ra, với những lượng do chúng tôi chọn. Các vạch của nước được đặt theo một mô hình đơn giản và có thể đứng lệch vài cm⁻¹ so với vạch thật.
 :::
 
 Điều đó không sao, chừng nào không khí như nhau cho cả hai tín hiệu. Tỉ số khử nó đi, cùng với thanh nóng. Nhưng không khí không giữ nguyên. Có người mở cửa sổ, có người thở gần cái máy, và một giờ trôi qua. Khi ấy tỉ số không khử hết nước, và các vạch mảnh hiện ra trong phổ của bạn, hướng lên hoặc hướng xuống. Chúng thuộc về căn phòng, không thuộc về mẫu của bạn (@fig:ftr-water).
