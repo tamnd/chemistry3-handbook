@@ -70,7 +70,7 @@ The sum for 0.6: $K_\mathrm{G}\,a_\mathrm{w} = 0.45$. Above the line stands $7 \
 
 ## Two measured curves {#sec:jam-two-curves}
 
-Real foods differ much. Kashiwakura and colleagues dried several things, put them into air of known humidity at 25 °C and fitted @eq:jam-gab to the result [@kashiwakura2024]. @fig:jam-two-curves is computed from two sets of their constants.
+Real foods differ much. A group in Japan dried several things over the years, put them into air of known humidity at 25 °C and fitted @eq:jam-gab to each result. Kashiwakura and colleagues have the constants in one table [@kashiwakura2024]. @fig:jam-two-curves is computed from two rows of it.
 
 ::: figure fig:jam-two-curves {fig=e3-01-two-curves width=1}
 Two dry powders at 25 °C: maltodextrin, which is starch cut into short pieces, and the soluble part of dried mango, which is mostly sugar. The curves are computed from published constants [@kashiwakura2024]. The numbers at 0.5 are grams per 100 g of dry matter.
