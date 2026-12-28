@@ -116,7 +116,7 @@ Brown of two raw slices of potato against time. One lay in the air. The other on
 - *(a)* Name three other reasons why B can be pale.
 - *(b)* You have a drop of fresh juice of A and a drop of juice of A that was heated and cooled. You put each on a slice of B. What do you learn if only the first drop turns brown?
 - *(c)* And what do you learn if both spots stay pale?
-- *(d)* Why does one slice of each kind say very little?
+- *(d)* Why does one slice of each kind say little?
 :::
 
 ## For an evening

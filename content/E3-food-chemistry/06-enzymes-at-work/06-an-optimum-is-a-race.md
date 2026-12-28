@@ -72,7 +72,7 @@ Best temperatures from six papers, as measured [@tao2013jackfruit; @oktay1995; @
 
 What remains of the race? It is right where the loss is what you see: in a long test, in a hot one, in a tin. Below that a paper's best temperature is a report about a test, with this substrate, this pH and this time. So read the line below the table before you read the number in it.
 
-And the last answer to the prediction: at 90 °C the slice stays paler than in the room. For a few seconds the enzyme is very fast, and then it is gone. If the heat comes in slowly, the inside of a thick piece stays in the dangerous middle for minutes, and it can get *browner* than without heat.
+And the last answer to the prediction: at 90 °C the slice stays paler than in the room. For a few seconds the enzyme is at its fastest, and then it is gone. If the heat comes in slowly, the inside of a thick piece stays in the dangerous middle for minutes, and it can get *browner* than without heat.
 
 ::: check chk:cut-race
 1. Which of the two energies would you have to know if you want to say how long a tin must be heated to end the enzyme?

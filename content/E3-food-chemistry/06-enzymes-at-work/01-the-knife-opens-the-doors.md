@@ -40,7 +40,7 @@ Why is there some brown left? The other genes of the family still work, and some
 
 ## What is the enzyme good for? {#sec:cut-what-for}
 
-An apple has no plan for our lunch. Why does a plant keep such an enzyme? A common answer is defence. An insect bites, the rooms open, and the products are bad for whoever eats there. The first products are very reactive, and they stick to proteins, also to those in the stomach of a caterpillar. The brown layer may also close the wound. This is a likely answer, and people still work on it.
+An apple has no plan for our lunch. Why does a plant keep such an enzyme? A common answer is defence. An insect bites, the rooms open, and the products are bad for whoever eats there. The first products react fast, and they stick to proteins, also to those in the stomach of a caterpillar. The brown layer may also close the wound. This is a likely answer, and people still work on it.
 
 ::: check chk:cut-doors
 ::: figure fig:cut-check-missing {fig=e3-06-check-who-is-missing width=1}

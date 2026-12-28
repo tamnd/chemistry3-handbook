@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.56pt" height="185.12pt" viewBox="0 0 348.56 185.12">
 <!-- figure e3-06-two-copper-atoms from figs/E3/e3-06-molecules.py, function copper; fig:cut-copper -->
-<metadata id="m3-figure">{"name": "e3-06-two-copper-atoms", "source": "figs/E3/e3-06-molecules.py", "function": "copper", "labels": ["fig:cut-copper"], "sha256": "477114acbb59314e888d82aedecea099a1d8afdcda35dc846e603e9c50ec5ae7", "kind": "structure", "alt": "Two copper ions side by side. Three lines go from each of them to letters N, the nitrogen atoms of histidine. Two oxygen atoms with a bond between them lie between the copper ions. Below, a diphenol with its two OH groups comes near."}</metadata>
+<metadata id="m3-figure">{"name": "e3-06-two-copper-atoms", "source": "figs/E3/e3-06-molecules.py", "function": "copper", "labels": ["fig:cut-copper"], "sha256": "b058d7492fee265efc4459adf78efa135dd7ea39f90c5b490e60fc584eb2294a", "kind": "structure", "alt": "Two copper ions side by side. Three lines go from each of them to letters N, the nitrogen atoms of histidine. Two oxygen atoms with a bond between them lie between the copper ions. Below, a diphenol with its two OH groups comes near."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

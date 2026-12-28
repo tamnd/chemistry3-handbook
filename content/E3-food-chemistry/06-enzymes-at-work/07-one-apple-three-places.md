@@ -10,7 +10,7 @@ How much slower does a slice get brown in the fridge than in the room? In @ex:cu
 
 Write your forecast before you start. The slices in the fridge need (as long as, twice as long as, three times as long as, ten times as long as) those in the room for the same brown. The slices in the warm place need (half of the time, the same time, longer).
 
-::: lab lab:cut-three-places (One apple, three places) {kind=home kit=kitchen,measuring adult=true materials="fruit 200 g, thermometer 1 piece, paper 4 pieces, safety-glasses 2 pieces, water"}
+::: lab lab:cut-three-places (One apple, three places) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="fruit 200 g, thermometer 1 piece, paper 4 pieces, safety-glasses 2 pieces, water"}
 
 The lab takes an hour and a half. It shows how warmth changes the speed of an enzyme.
 
@@ -23,14 +23,14 @@ The lab takes an hour and a half. It shows how warmth changes the speed of an en
 - **Allergy:** ask everybody first. A person who reacts to apple or to birch pollen does not touch the slices. If lips or face swell, or if somebody struggles to breathe, call the emergency number at once.
 - **Small children and pets:** no child under six years and no pet is in the room or can reach one of the three places. Pieces of apple can stick in the throat of a small child. Older children work beside an adult.
 - **Hands:** wash them with soap before you begin and after the last slice is in the bin. Wipe the table, too.
-- **The thermometer** has no mercury in it. If it has a button battery, the lid of the battery stays closed. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. If you think that a child has swallowed one, call the poison centre or the emergency number at once, and do not wait for a sign.
+- **The thermometer** is digital, or it has a red liquid. If it has a button battery, the lid of the battery stays closed. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. If you think that a child has swallowed one, call the poison centre or the emergency number at once, and do not wait for a sign.
 - **The camera** lies on something firm above the plate, and not on a wet place. Wipe up water on the floor at once.
 - **Throw away:** all slices go into the food waste at the end, on the same day.
 - **If something goes wrong, call the poison centre.** If somebody cannot breathe, has a seizure or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
 
 :::
 
-**What you need.** One apple of a kind that gets brown fast. Three plates of the same colour. A thermometer without mercury. A telephone with a camera, and safety glasses for everybody. The grey scale of @fig:mad-grey-fields, printed or copied by hand with a pencil, once for each plate. A clock, a pen and paper. @fig:cut-lab-places shows the places.
+**What you need.** One apple of a kind that gets brown fast. Three plates of the same colour. A digital thermometer or one with a red liquid. A telephone with a camera, and safety glasses for everybody. The grey scale of @fig:mad-grey-fields, printed or copied by hand with a pencil, once for each plate. A clock, a pen and paper. @fig:cut-lab-places shows the places.
 
 ::: figure fig:cut-lab-places {fig=e3-06-lab-three-places width=1}
 Three plates with three slices each, a grey scale and a thermometer beside every plate. The camera takes each picture from the same height. A drawing.

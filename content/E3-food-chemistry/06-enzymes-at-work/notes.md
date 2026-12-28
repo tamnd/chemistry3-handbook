@@ -38,7 +38,7 @@ What happens between the quinone and the brown? The first step is known down to 
 
 ## Where it goes
 
-Chapter 9 has another enzyme that waits behind a wall, the one of garlic. Chapter 12 has microbes, which bring their own enzymes and really do live and die. How an enzyme lowers a hill of energy is told in B1 (@def:enz-enzyme). Volume T13 has the factory, with its steam and its machines.
+Chapter 9 has another enzyme that waits behind a wall, the one of garlic. Chapter 12 has microbes, which bring their own enzymes and do live and die. How an enzyme lowers a hill of energy is told in B1 (@def:enz-enzyme). Volume T13 has the factory, with its steam and its machines.
 
 ## Talk about it
 

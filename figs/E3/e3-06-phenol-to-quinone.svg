@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure e3-06-phenol-to-quinone from figs/E3/e3-06-molecules.py, function step; fig:cut-quinone -->
-<metadata id="m3-figure">{"name": "e3-06-phenol-to-quinone", "source": "figs/E3/e3-06-molecules.py", "function": "step", "labels": ["fig:cut-quinone"], "sha256": "477114acbb59314e888d82aedecea099a1d8afdcda35dc846e603e9c50ec5ae7", "kind": "structure", "alt": "Left, a six-membered ring with R and two OH groups side by side, whose hydrogen atoms are blue and ringed. An arrow with the letters PPO, half an O2 goes in and H2O comes out. Right, the ring with R and two C=O groups side by side."}</metadata>
+<metadata id="m3-figure">{"name": "e3-06-phenol-to-quinone", "source": "figs/E3/e3-06-molecules.py", "function": "step", "labels": ["fig:cut-quinone"], "sha256": "b058d7492fee265efc4459adf78efa135dd7ea39f90c5b490e60fc584eb2294a", "kind": "structure", "alt": "Left, a six-membered ring with R and two OH groups side by side, whose hydrogen atoms are blue and ringed. An arrow with the letters PPO, half an O2 goes in and H2O comes out. Right, the ring with R and two C=O groups side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

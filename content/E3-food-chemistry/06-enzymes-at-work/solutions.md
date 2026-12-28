@@ -146,7 +146,7 @@ title: Solutions
 ::: solution exr:cut-copper-thief
 *(a)* Each molecule has two copper ions. $2 \times 0.50 = 1.0$ µmol/L for both, and half of it if one is enough. The true amount is a bit larger, because an equilibrium is never complete.
 
-*(b)* There is 100 times more calcium than copper. Even if L likes calcium less, most of it can end there. How much depends on the two equilibrium constants (@def:cxf-formation-constant).
+*(b)* There is 100 times more calcium than copper. Even if L likes calcium less, most of it can end there. How much depends on the two stability constants, that is, on how firmly L holds each ion (@def:stb-stepwise-constant).
 
 *(c)* The pocket with its six histidines must have kept its shape without the copper, or it must find it again. After heating the histidines are far from each other, and copper finds no place.
 :::
@@ -174,7 +174,7 @@ title: Solutions
 ::: solution exr:cut-three-ph
 *(a)* $15 \times 100/40 = 37.5$ min and $15 \times 100/4 = 375$ min, more than 6 hours.
 
-*(b)* $10^{3}$. The rate falls only 25 times. So the rate does not simply go with the acid. Groups in the pocket take a proton, and near the end nearly all of them have one.
+*(b)* $10^{3}$. The rate falls only 25 times. So the rate does not follow the acid. Groups in the pocket take a proton, and near the end nearly all of them have one.
 
 *(c)* The slice browns as fast as at pH 6.0 from the start: the acid only put protons on, and they went away again. Or it stays paler: the acid has opened the fold of a part of the enzyme, and this does not come back. (Rinsing also takes phenols away. A slice that was rinsed without acid is needed beside it.)
 :::
