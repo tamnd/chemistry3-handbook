@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure m3-02-error-nothing-between from figs/M3/m3-02-error-nothing-between.py, function draw; fig:spo-error-nothing-between -->
-<metadata id="m3-figure">{"name": "m3-02-error-nothing-between", "source": "figs/M3/m3-02-error-nothing-between.py", "function": "draw", "labels": ["fig:spo-error-nothing-between"], "sha256": "cc8df289d4117fb90f977b25a5dba450e465c1acd3a83e0bd5b555dd71d460ff", "kind": "drawing", "alt": "Two rows of pictures. In the upper row a spoon, an empty field with a question mark and an atom, with a red cross. In the lower row a spoon, a net of grains, a small round guest, rows of atoms at a border and the cells, with a green hook."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-error-nothing-between", "source": "figs/M3/m3-02-error-nothing-between.py", "function": "draw", "labels": ["fig:spo-error-nothing-between"], "sha256": "bfcb0bf6d489fee7e789decd885d75f26cdf5107273cd723b0c3b8b91aef1999", "kind": "drawing", "alt": "Two rows of pictures. In the upper row a spoon, an empty field with a question mark and an atom, with a red cross. In the lower row a spoon, a net of grains, a small round guest, rows of atoms at a border and the cells, with a green hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

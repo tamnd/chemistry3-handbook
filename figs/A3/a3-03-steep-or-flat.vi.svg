@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-03-steep-or-flat from figs/A3/a3-03-amount.py, function steep; fig:det-steep -->
-<metadata id="m3-figure">{"name": "a3-03-steep-or-flat", "source": "figs/A3/a3-03-amount.py", "function": "steep", "labels": ["fig:det-steep"], "sha256": "ce4927e47999d666c16953e74f8135f30b2ba80953443b26ddc652e7225c6b5e", "kind": "graph", "sidecar": "4cb3fba61e19de3462baaba8b76589bff5d5bfe81b992c0047185f8260e49964", "alt": "Two panels with the same grey band of scatter about 40 counts. Left the calibration line is steep, 4 counts for a microgram in a litre, and the arrow from 46.6 counts comes down at 1.6. Right the line is flat, 2 counts, and the same arrow comes down at 3.3."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-steep-or-flat", "source": "figs/A3/a3-03-amount.py", "function": "steep", "labels": ["fig:det-steep"], "sha256": "ce4927e47999d666c16953e74f8135f30b2ba80953443b26ddc652e7225c6b5e", "kind": "graph", "sidecar": "62a7fe008afdd5884c7f09ab0ad963b2b684ee5cb1497b1d946aeb22b910a195", "alt": "Two panels with the same grey band of scatter about 40 counts. Left the calibration line is steep, 4 counts for a microgram in a litre, and the arrow from 46.6 counts comes down at 1.6. Right the line is flat, 2 counts, and the same arrow comes down at 3.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

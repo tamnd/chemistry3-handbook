@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-09-three-tests from figs/P8/p8-09-three-tests.py, function tests; fig:pck-three-tests -->
-<metadata id="m3-figure">{"name": "p8-09-three-tests", "source": "figs/P8/p8-09-three-tests.py", "function": "tests", "labels": ["fig:pck-three-tests"], "sha256": "e29b6cfac1c2b4fe31d85c6990d9c322150d08f3326f6b4ef531f6da729ce406", "kind": "drawing", "alt": "A table with three questions and two liquids. Is it clear? An emulsion sometimes, a microemulsion always. Is it the same after a year? An emulsion no, but it can take long; a microemulsion yes. Made in another way, are the drops the same? An emulsion no, a microemulsion yes."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-three-tests", "source": "figs/P8/p8-09-three-tests.py", "function": "tests", "labels": ["fig:pck-three-tests"], "sha256": "2f171f2d30b0051506a4f8817e667836637a63b89a09bfa6589aaee1605c1047", "kind": "drawing", "alt": "A table with three questions and two liquids. Is it clear? An emulsion sometimes, a microemulsion always. Is it the same after a year? An emulsion no, but it can take long; a microemulsion yes. Made in another way, are the drops the same? An emulsion no, a microemulsion yes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
