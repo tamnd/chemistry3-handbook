@@ -1,0 +1,8 @@
+"acid": "acid"
+"CH$_3$COOH": "CH$_3$COOH"
+"HOOC–R–COOH": "HOOC–R–COOH"
+"NH$_4^+$": "NH$_4^+$"
+"instead of $\\lg k_\\mathrm{HA}$": "thay cho $\\lg k_\\mathrm{HA}$"
+"instead of p$K_\\mathrm{a}$": "thay cho p$K_\\mathrm{a}$"
+"$\\lg (k_\\mathrm{HA}/p)$ against $\\mathrm{p}K_\\mathrm{a} + \\lg (p/q)$": "$\\lg (k_\\mathrm{HA}/p)$ theo $\\mathrm{p}K_\\mathrm{a} + \\lg (p/q)$"
+"A table of four acids. Ethanoic acid: one proton, two places. A chain with two acid groups: two and two. The oxonium ion: three and one. The ammonium ion: four and one. The last columns give lg k minus lg p, and pKa plus lg of p over q.": "Một bảng gồm bốn acid. Ethanoic acid: một proton, hai chỗ. Một mạch có hai nhóm acid: hai và hai. Ion oxonium: ba và một. Ion ammonium: bốn và một. Hai cột cuối cho lg k trừ lg p, và pKa cộng lg của p chia q."

@@ -20,7 +20,7 @@ Now tie the two partners together beforehand, and tie them well. Then this bill 
 
 ::: example ex:nbr-entropy (From entropy to molarity)
 *The whole bill.* 45 old units are $45 \times 4.184 = 188$ J/(mol K). In the rate constant this is a factor of
-$$ e^{188/8.314} = e^{22.6} \approx 7 \times 10^{9}. $$
+$$ e^{188/\qty{8.314}{}} = e^{\qty{22.6}{}} \approx 7 \times 10^{9}. $$
 
 *The usual bill.* Page and Jencks take the shakes into account and say that a rate can gain about $10^8$ mol/L. Go backwards: $8.314 \times \ln 10^8 = 153$ J/(mol K), that is 37 old units. So about 8 of the 45 come back on the pass.
 

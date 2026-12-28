@@ -1,0 +1,7 @@
+"model": "mô hình"
+"whole buffer in mol/L": "toàn bộ lượng đệm, mol/L"
+"pH 4.0": "pH 4.0"
+"pH 5.0": "pH 5.0"
+"pH 6.0": "pH 6.0"
+"$k_\\mathrm{obs}$ in $10^{-4}$ 1/s": "$k_\\mathrm{obs}$, $10^{-4}$ 1/s"
+"The rate constant against the whole buffer from 0 to 0.2 moles per litre, with five points on each of three rising lines. The line at pH 6 is the steepest and reaches 20 at 0.2, the one at pH 5 reaches 12, and the one at pH 4 reaches 5, in ten to the minus four per second.": "Hằng số tốc độ theo toàn bộ lượng đệm từ 0 đến 0,2 mol/L, với năm điểm trên mỗi đường trong ba đường đi lên. Đường ở pH 6 dốc nhất và lên đến 20 ở 0,2, đường ở pH 5 lên đến 12, và đường ở pH 4 lên đến 5, tính bằng mười mũ trừ bốn trên giây."
