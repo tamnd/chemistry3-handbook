@@ -1,0 +1,1 @@
+- Fixed: the moving figure "Tilted hills" of M2 Chapter 11 writes the unit volt in its Vietnamese form.
