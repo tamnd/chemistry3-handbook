@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p10-12-channel-warm-to-cold from figs/P10/p10-12-channel.py, function channel; fig:edg-channel -->
-<metadata id="m3-figure">{"name": "p10-12-channel-warm-to-cold", "source": "figs/P10/p10-12-channel.py", "function": "channel", "labels": ["fig:edg-channel"], "sha256": "efd4f76f18fed525e7bfc61cad41959426faff484c76f56b80a4f67f25979467", "kind": "apparatus", "alt": "A flat channel seen from the side, 64 counters in a row above and below. The first half is gold at 21 degrees Celsius. The second half gets paler as it gets colder, and near the end it is blue for ice. Under it the temperature: flat at 21 degrees for the first half, then falling to about -160. An arrow for the gas goes from the warm end to the cold one."}</metadata>
+<metadata id="m3-figure">{"name": "p10-12-channel-warm-to-cold", "source": "figs/P10/p10-12-channel.py", "function": "channel", "labels": ["fig:edg-channel"], "sha256": "20fee3f568b69280cb69438de852db469f82ef55370101e3f107898b2bef5c31", "kind": "apparatus", "alt": "A flat channel seen from the side, 64 counters in a row above and below. The first half is gold at 21 degrees Celsius. The second half gets paler as it gets colder, and near the end it is blue for ice. Under it the temperature: flat at 21 degrees for the first half, then falling to about -160. An arrow for the gas goes from the warm end to the cold one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

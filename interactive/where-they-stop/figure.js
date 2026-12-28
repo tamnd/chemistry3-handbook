@@ -32,8 +32,8 @@ chbFigure("where-they-stop", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi", s = stops(v.hold), top = Math.max.apply(null, s.bars), out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k, c, h;
       // the places from the experiment
-      out.push('<circle cx="24" cy="38" r="6" style="' + ink("fill", GREY) + '"/>', text(34, 42, vi ? "chì" : "lead", "start"));
-      out.push('<rect x="91" y="32" width="12" height="12" style="' + ink("fill", BLUE) + '"/>', text(108, 42, vi ? "thủy ngân" : "mercury", "start"));
+      out.push('<circle cx="24" cy="38" r="6" style="' + ink("fill", GREY) + '"/>');
+      out.push('<rect x="34" y="32" width="12" height="12" style="' + ink("fill", BLUE) + '"/>', text(52, 42, vi ? "chì và thủy ngân" : "lead and mercury", "start"));
       out.push('<path d="M387 31 l 7 13 l -14 0 z" style="' + ink("fill", RED) + '"/>', text(374, 42, "radon", "end"));
       out.push(text(18, 18, vi ? "tìm thấy trong thí nghiệm" : "found in the experiment", "start"));
       for (k = 1; k <= 64; k += 1) {

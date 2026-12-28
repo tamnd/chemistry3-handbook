@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-12-check-place-to-energy from figs/P10/p10-12-channel.py, function place; fig:edg-check-place -->
-<metadata id="m3-figure">{"name": "p10-12-check-place-to-energy", "source": "figs/P10/p10-12-channel.py", "function": "place", "labels": ["fig:edg-check-place"], "sha256": "efd4f76f18fed525e7bfc61cad41959426faff484c76f56b80a4f67f25979467", "kind": "graph", "alt": "The temperature at which an atom stops, from -170 to 20 degrees Celsius, against its hold from 15 to 55 kilojoules per mole. Nearly a straight line that rises: -150 degrees at 22, -100 at 31 and -50 at 39."}</metadata>
+<metadata id="m3-figure">{"name": "p10-12-check-place-to-energy", "source": "figs/P10/p10-12-channel.py", "function": "place", "labels": ["fig:edg-check-place"], "sha256": "20fee3f568b69280cb69438de852db469f82ef55370101e3f107898b2bef5c31", "kind": "graph", "alt": "The temperature at which an atom stops, from -170 to 20 degrees Celsius, against its hold from 15 to 55 kilojoules per mole. Nearly a straight line that rises: -150 degrees at 22, -100 at 31 and -50 at 39."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

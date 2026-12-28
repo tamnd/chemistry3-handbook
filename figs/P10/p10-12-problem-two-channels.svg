@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-12-problem-two-channels from figs/P10/p10-12-channel.py, function two; fig:edg-problem-channels -->
-<metadata id="m3-figure">{"name": "p10-12-problem-two-channels", "source": "figs/P10/p10-12-channel.py", "function": "two", "labels": ["fig:edg-problem-channels"], "sha256": "efd4f76f18fed525e7bfc61cad41959426faff484c76f56b80a4f67f25979467", "kind": "apparatus", "alt": "Two channels. The upper one begins with quartz, goes on with gold and ends cold: grey discs on the first counters of the quartz, blue squares where the gold begins, teal stars in the warm gold and in the cold part, red triangles at the cold end. The lower one is gold from the start: discs and squares both at the entrance, stars in the warm gold and the cold part, triangles at the cold end."}</metadata>
+<metadata id="m3-figure">{"name": "p10-12-problem-two-channels", "source": "figs/P10/p10-12-channel.py", "function": "two", "labels": ["fig:edg-problem-channels"], "sha256": "20fee3f568b69280cb69438de852db469f82ef55370101e3f107898b2bef5c31", "kind": "apparatus", "alt": "Two channels. The upper one begins with quartz, goes on with gold and ends cold: grey discs on the first counters of the quartz, blue squares where the gold begins, teal stars in the warm gold and in the cold part, red triangles at the cold end. The lower one is gold from the start: discs and squares both at the entrance, stars in the warm gold and the cold part, triangles at the cold end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -95,14 +95,15 @@ def scale(c, x0, x1, y, h=0.3):
 
 
 @figure("p10-12-where-they-stop", size=(FULL, 3.5), aspect="auto", kind="graph",
-        alt="The channel as a strip, warm at the left and cold at the right. Above it the places of lead at the entrance, mercury on warm gold and radon at the cold end. Below it three rows of bars. Hold 60: all atoms at the first counters. Hold 53: a slope over the warm half. Hold 30: a low flat part and then a hill at the cold end.")
+        alt="The channel as a strip, warm at the left and cold at the right. Above it the places of lead and mercury at the entrance and of radon at the cold end. Below it three rows of bars. Hold 60: all atoms at the first counters. Hold 53: a slope over the warm half. Hold 30: a low flat part and then a hill at the cold end.")
 def where(c):
     """fig:edg-where-they-stop. The moving form is interactive/where-they-stop."""
     page(c, 3.5)
     at = scale(c, 1.9, 12.9, 7.0)
-    for name, k, side in (("lead", 1.5, 1), ("mercury", 14, 1), ("radon", 62, -1)):
+    for name, k in (("lead", 1.5), ("mercury", 3.6), ("radon", 62)):
         sign(c, name, at(k), 7.75)
-        words(c, at(k) + side * 0.25, 7.75, name, "right" if side > 0 else "left", color=SIGN[name][0])
+    words(c, at(5), 7.75, "lead and mercury", "right")
+    words(c, at(60.5), 7.75, "radon", "left", color=SIGN["radon"][0])
     words(c, 0.1, 7.75, "found", "right", color=GREY)
     words(c, 0.1, 7.15, "channel", "right", color=GREY)
     words(c, 0.1, 6.35, "computed: where atoms with one hold decay (model)", "right")

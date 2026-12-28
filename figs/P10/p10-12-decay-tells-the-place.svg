@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-12-decay-tells-the-place from figs/P10/p10-12-channel.py, function letter; fig:edg-decay-tells -->
-<metadata id="m3-figure">{"name": "p10-12-decay-tells-the-place", "source": "figs/P10/p10-12-channel.py", "function": "letter", "labels": ["fig:edg-decay-tells"], "sha256": "efd4f76f18fed525e7bfc61cad41959426faff484c76f56b80a4f67f25979467", "kind": "story", "alt": "Two rows. Above, event 1: at counter 9 on gold at 21 degrees Celsius flerovium-288 sends out an alpha particle, and 0.65 seconds later at the same counter its daughter breaks in two. Below, event 2: at counter 9 flerovium-289 sends out an alpha particle, the daughter travels on and decays 11.6 seconds later at counter 52, at -32 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p10-12-decay-tells-the-place", "source": "figs/P10/p10-12-channel.py", "function": "letter", "labels": ["fig:edg-decay-tells"], "sha256": "20fee3f568b69280cb69438de852db469f82ef55370101e3f107898b2bef5c31", "kind": "story", "alt": "Two rows. Above, event 1: at counter 9 on gold at 21 degrees Celsius flerovium-288 sends out an alpha particle, and 0.65 seconds later at the same counter its daughter breaks in two. Below, event 2: at counter 9 flerovium-289 sends out an alpha particle, the daughter travels on and decays 11.6 seconds later at counter 52, at -32 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

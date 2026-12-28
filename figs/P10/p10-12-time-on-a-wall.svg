@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p10-12-time-on-a-wall from figs/P10/p10-12-channel.py, function sit; fig:edg-time-on-wall -->
-<metadata id="m3-figure">{"name": "p10-12-time-on-a-wall", "source": "figs/P10/p10-12-channel.py", "function": "sit", "labels": ["fig:edg-time-on-wall"], "sha256": "efd4f76f18fed525e7bfc61cad41959426faff484c76f56b80a4f67f25979467", "kind": "graph", "alt": "The time on one place on a scale of powers of ten against the hold from 20 to 90 kilojoules per mole. Two straight lines rise: the one for -100 degrees Celsius is steeper and lies higher. A narrow band marks 0.64 to 2.4 seconds. The line for 21 degrees crosses it near 74, the line for -100 near 44."}</metadata>
+<metadata id="m3-figure">{"name": "p10-12-time-on-a-wall", "source": "figs/P10/p10-12-channel.py", "function": "sit", "labels": ["fig:edg-time-on-wall"], "sha256": "20fee3f568b69280cb69438de852db469f82ef55370101e3f107898b2bef5c31", "kind": "graph", "alt": "The time on one place on a scale of powers of ten against the hold from 20 to 90 kilojoules per mole. Two straight lines rise: the one for -100 degrees Celsius is steeper and lies higher. A narrow band marks 0.64 to 2.4 seconds. The line for 21 degrees crosses it near 74, the line for -100 near 44."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
