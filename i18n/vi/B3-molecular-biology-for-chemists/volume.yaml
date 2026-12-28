@@ -1,0 +1,34 @@
+code: B3
+title: Sinh học phân tử cho nhà hoá học
+description: >-
+  Một gen có 1431 chữ, và tập sách này đi theo nó từ trang đầu đến trang cuối. Làm sao một cỗ máy bằng protein chép được một văn bản dài hàng nghìn triệu chữ mà chỉ sai khoảng một chữ? Với mỗi bước, bạn hỏi ba câu: liên kết nào được tạo ra hay bị cắt, nhanh đến đâu, và bao lâu thì sai một lần. Bạn xoắn một dải giấy và tìm ra vì sao một vòng DNA khép kín không thể buông đi một vòng xoắn nào. Bạn cộng những năng lượng nhỏ cho đến khi một chuỗi xoắn đứng vững, đếm những chỗ một enzyme cắt, và đọc văn bản của insulin từng từ một. Phòng thí nghiệm nằm trên trang giấy chứ không nằm trên bàn của bạn: mọi bài thực hành ở đây chỉ cần giấy, một con xúc xắc và một cây bút chì, hoặc những dữ liệu mà ai cũng mở được.
+slug: molecular-biology-for-chemists
+level: undergraduate
+year: 3
+budget: 646                      # các chương 538, phần đầu 16, phần cuối 30, lời giải 60 và chỉ mục 2, tất cả đếm trong một bản nháp đã dựng
+prerequisites: [B1]
+math3: []
+phys3: []
+cas: [3, 9]
+units: SI
+lean_lib: B3
+status: draft                    # khung của tập; các chương đến lần lượt từng chương
+chapters:
+  - 01-the-transforming-principle
+  - 02-the-double-helix-as-a-material
+  - 03-packing-two-metres
+  - 04-replication
+  - 05-damage-and-repair
+  - 06-transcription
+  - 07-rna-processing
+  - 08-the-genetic-code
+  - 09-the-ribosome
+  - 10-switches
+  - 11-cutting-pasting-expressing
+  - 12-pcr
+  - 13-sequencing
+  - 14-crispr
+source: content/B3-molecular-biology-for-chemists/volume.yaml
+source_hash: 602dd6b1
+translator: agent:vi-2026-12
+reviewed_by: ""

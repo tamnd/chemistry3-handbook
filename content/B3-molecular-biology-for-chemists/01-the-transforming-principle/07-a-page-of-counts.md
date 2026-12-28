@@ -43,7 +43,7 @@ The six counts. The pale part of each bar is what decay has taken, and the bars 
 
 *Step 1.* 6050 of 39,990 are found, and 85 percent seem to be missing.
 
-*Step 2.* For sulfur 1.249 and 1.395. For phosphorus 3.897 and 7.692.
+*Step 2.* For sulfur 1.249 and 1.395. For phosphorus 3.896 and 7.691.
 
 *Step 3.* Sulfur: 29,820 in the water and 9980 with the cells. Phosphorus: 5920 in the water and 34,840 with the cells.
 

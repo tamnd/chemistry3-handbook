@@ -1,4 +1,4 @@
-/* P10, chapter 3: ten simulated games with N dice, where every 6 goes out, beside the mean N(5/6)^n; see figure.yaml. The chance comes from the small
+/* P10, chapter 3: ten simulated games with N dice, where every 1 goes out, beside the mean N(5/6)^n; see figure.yaml. The chance comes from the small
    generator mulberry32 with one fixed seed for each game, so each reader sees the same games. Still picture: figs/P10/p10-03-law.py. */
 chbFigure("thousand-dice", (function () {
   var W = 420, H = 270, X0 = 52, X1 = 404, Y0 = 222, Y1 = 28, GAME = "#0F766E", GREY = "#6B7280", SIZES = [10, 30, 100, 300, 1000, 3000, 10000], kept = {};
