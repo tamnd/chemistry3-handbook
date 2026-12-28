@@ -19,4 +19,4 @@ def problem_density_of_a_brew(c):
     f = graph(c, (0, 10), (1.0, 1.06), (1.6, 1.35, 12.6, 5.0), list(range(11)), [1.0, 1.01, 1.02, 1.03, 1.04, 1.05, 1.06], "days", "density in g/mL", yl=["1.00", "1.01", "1.02", "1.03", "1.04", "1.05", "1.06"])
     for k, v in enumerate(D):
         dot(c, f.P((k, v)), "open", r=0.12)
-    words(c, 9.6, 4.35, "open rings: invented data", color="mutedtext")
+    words(c, 9.6, 4.09, "open rings: invented data", color="mutedtext")

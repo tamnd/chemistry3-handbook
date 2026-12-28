@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure e3-12-problem-density-of-a-brew from figs/E3/e3-12-problem-density-of-a-brew.py, function problem_density_of_a_brew; fig:mbc-problem-density -->
-<metadata id="m3-figure">{"name": "e3-12-problem-density-of-a-brew", "source": "figs/E3/e3-12-problem-density-of-a-brew.py", "function": "problem_density_of_a_brew", "labels": ["fig:mbc-problem-density"], "sha256": "173fbafa49488082a9378e9082e09f71d31ea969377ae3b73a83a95fc1e72748", "kind": "graph", "alt": "Eleven open rings. The density falls slowly from 1.048 on day 0, faster between day 1 and day 3, and then less and less. From day 8 on it stays at 1.010 grams per millilitre."}</metadata>
+<metadata id="m3-figure">{"name": "e3-12-problem-density-of-a-brew", "source": "figs/E3/e3-12-problem-density-of-a-brew.py", "function": "problem_density_of_a_brew", "labels": ["fig:mbc-problem-density"], "sha256": "1bed62e7f4d769bae0df7fb7ffbf86ef4a00a8b74bd2faceb9d3a052fd114daa", "kind": "graph", "alt": "Eleven open rings. The density falls slowly from 1.048 on day 0, faster between day 1 and day 3, and then less and less. From day 8 on it stays at 1.010 grams per millilitre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -243,39 +243,39 @@
 <use xlink:href="#glyph-1-11" x="98.593" y="15.57"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-12" x="221.088" y="48.206"/>
-<use xlink:href="#glyph-1-13" x="225.597" y="48.206"/>
+<use xlink:href="#glyph-1-12" x="221.088" y="55.191"/>
+<use xlink:href="#glyph-1-13" x="225.597" y="55.191"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-4" x="230.302" y="48.206"/>
-<use xlink:href="#glyph-1-5" x="234.3" y="48.206"/>
+<use xlink:href="#glyph-1-4" x="230.302" y="55.191"/>
+<use xlink:href="#glyph-1-5" x="234.3" y="55.191"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-14" x="241.385" y="48.206"/>
-<use xlink:href="#glyph-1-6" x="244.712" y="48.206"/>
-<use xlink:href="#glyph-1-5" x="247.136" y="48.206"/>
-<use xlink:href="#glyph-1-8" x="251.985" y="48.206"/>
-<use xlink:href="#glyph-1-3" x="256.457" y="48.206"/>
-<use xlink:href="#glyph-1-15" x="259.946" y="48.206"/>
+<use xlink:href="#glyph-1-14" x="241.385" y="55.191"/>
+<use xlink:href="#glyph-1-6" x="244.712" y="55.191"/>
+<use xlink:href="#glyph-1-5" x="247.136" y="55.191"/>
+<use xlink:href="#glyph-1-8" x="251.985" y="55.191"/>
+<use xlink:href="#glyph-1-3" x="256.457" y="55.191"/>
+<use xlink:href="#glyph-1-15" x="259.946" y="55.191"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-6" x="265.035" y="48.206"/>
-<use xlink:href="#glyph-1-5" x="267.46" y="48.206"/>
-<use xlink:href="#glyph-1-16" x="272.308" y="48.206"/>
+<use xlink:href="#glyph-1-6" x="265.035" y="55.191"/>
+<use xlink:href="#glyph-1-5" x="267.46" y="55.191"/>
+<use xlink:href="#glyph-1-16" x="272.308" y="55.191"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-4" x="276.691" y="48.206"/>
-<use xlink:href="#glyph-1-5" x="280.689" y="48.206"/>
-<use xlink:href="#glyph-1-7" x="285.538" y="48.206"/>
-<use xlink:href="#glyph-1-4" x="288.364" y="48.206"/>
+<use xlink:href="#glyph-1-4" x="276.691" y="55.191"/>
+<use xlink:href="#glyph-1-5" x="280.689" y="55.191"/>
+<use xlink:href="#glyph-1-7" x="285.538" y="55.191"/>
+<use xlink:href="#glyph-1-4" x="288.364" y="55.191"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-0" x="292.416" y="48.206"/>
+<use xlink:href="#glyph-1-0" x="292.416" y="55.191"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-0" x="299.179" y="48.206"/>
-<use xlink:href="#glyph-1-1" x="303.705" y="48.206"/>
-<use xlink:href="#glyph-1-7" x="307.793" y="48.206"/>
-<use xlink:href="#glyph-1-1" x="310.62" y="48.206"/>
+<use xlink:href="#glyph-1-0" x="299.179" y="55.191"/>
+<use xlink:href="#glyph-1-1" x="303.705" y="55.191"/>
+<use xlink:href="#glyph-1-7" x="307.793" y="55.191"/>
+<use xlink:href="#glyph-1-1" x="310.62" y="55.191"/>
 </g>
 </svg>
