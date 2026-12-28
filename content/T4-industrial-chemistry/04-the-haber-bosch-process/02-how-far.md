@@ -2,7 +2,7 @@
 title: How far can it go?
 ---
 
-Forget the catalyst for a moment, and forget the time. Put the gas into a strong box and let it rest until nothing changes any more. How much of it is ammonia? This needs no plant. It needs one law and a table.
+Forget the catalyst for a moment, and forget the time. Think of the gas in a strong box, so long at rest that nothing changes any more. How much of it is ammonia? The answer needs no plant and no box. It needs one law and a table.
 
 ## The most that is possible {#sec:hab-how-far}
 

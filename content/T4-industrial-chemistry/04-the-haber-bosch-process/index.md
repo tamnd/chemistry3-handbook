@@ -10,7 +10,7 @@ The tube in @fig:hab-opening is as tall as a house, and all of it is thick steel
 
 All this for a molecule of four atoms, NH₃. Is so much force needed?
 
-The tables say no. They say that ammonia is the *stable* side. Mix nitrogen and hydrogen at 25 °C and 1 bar, wait long enough, and 94 percent of the gas should be ammonia. No heat, no pressure, no steel.
+The tables say no. They say that ammonia is the *stable* side. Nitrogen and hydrogen at 25 °C and 1 bar should become 94 percent ammonia, if they had all the time of the world. No heat, no pressure, no steel.
 
 Only, nobody can wait so long. A flask at 25 °C shows no ammonia after a year, and a good catalyst for plants does not help there. At 450 °C the same catalyst works in seconds. But at this temperature and 1 bar the reaction stops when 2 molecules out of a thousand are ammonia.
 
