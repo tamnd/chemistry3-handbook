@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t6-02-enzyme-data from figs/T6/t6-02-enzyme-data.py, function views; fig:rfd-enzyme-data -->
-<metadata id="m3-figure">{"name": "t6-02-enzyme-data", "source": "figs/T6/t6-02-enzyme-data.py", "function": "views", "labels": ["fig:rfd-enzyme-data"], "sha256": "c3200d531ff2a1a3cac0a9a85d9fad7708309749ab52fb6e5ddfd1b4ba1b1267", "kind": "graph", "alt": "On the left the dye falls from 63.5 to 43 micromol per litre in 60 seconds, with five short straight chords. On the right five filled dots of run 1003 at high concentration and five filled squares of run 201 at low concentration lie near a curve that bends toward a level of 33."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-enzyme-data", "source": "figs/T6/t6-02-enzyme-data.py", "function": "views", "labels": ["fig:rfd-enzyme-data"], "sha256": "3457baade124ea81b6885b0e46ffa0bffd3f421cc6949d10beb93d72a75561ef", "kind": "graph", "alt": "On the left the dye falls from 63.5 to 43 micromol per litre in 60 seconds, with five short straight chords. On the right five filled dots of run 1003 at high concentration and five filled squares of run 201 at low concentration lie near a curve that bends toward a level of 33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

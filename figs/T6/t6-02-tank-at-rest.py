@@ -1,6 +1,6 @@
 """T6, Chapter 2, fig:rfd-tank-at-rest. The balance of a tank at rest: what flows in, what flows out and what reacts."""
 
-from _t6 import box_line, dot, page, says, words
+from _t6 import box_line, page, says, words
 from _vessels import tank
 
 from chb.figlib import FULL, figure
@@ -11,7 +11,7 @@ from chb.figlib import FULL, figure
             "same flow with the outlet concentration away, and inside A reacts at the rate r in the volume V.")
 def views(c):
     page(c, FULL, 3.0)
-    t = tank(c, 6.7, 1.9, w=3.2, h=2.9, reach=1.2)
+    tank(c, 6.7, 1.9, w=3.2, h=2.9, reach=1.2)
     box_line(c, 4.65, 1.5, 8.75, 6.35)
     words(c, 3.55, 5.95, "flow in")
     words(c, 2.2, 5.1, r"$\dot V\,c_0$")

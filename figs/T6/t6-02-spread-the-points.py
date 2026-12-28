@@ -3,7 +3,7 @@
 import math
 import random
 
-from _t6 import A, mol, page, plot, ring, says, words
+from _t6 import A, page, plot, ring, says, words
 from _t6_02 import band, line, same
 
 from chb.figlib import FULL, figure

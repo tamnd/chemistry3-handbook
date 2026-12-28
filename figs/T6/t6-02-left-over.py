@@ -1,13 +1,13 @@
 """T6, Chapter 2, fig:rfd-left-over. What is left over from the best first-order and the best second-order fit to all fourteen readings."""
 
-from _t6 import GREY, curve, mol, page, plot, ring, says, words
+from _t6 import GREY, page, plot, ring, says, words
 from _t6_02 import ALL, ONE, TWO, band, fit, law
 
 from chb.figlib import FULL, figure
 
 
 @figure("t6-02-left-over", size=(FULL, 3.6), kind="graph",
-        alt="Two strips against time. Above, for first order, the leftovers go down to minus 0.12 and then up to plus 0.12 in a "
+        alt="Two strips against time. Above, for first order, the leftovers go down to minus 0.08 and then up to plus 0.12 in a "
             "bow. Below, for second order, they stay close to zero, up and down without a pattern.")
 def views(c):
     page(c, FULL, 3.6)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t6-02-parity from figs/T6/t6-02-parity.py, function views; fig:rfd-parity -->
-<metadata id="m3-figure">{"name": "t6-02-parity", "source": "figs/T6/t6-02-parity.py", "function": "views", "labels": ["fig:rfd-parity"], "sha256": "7757cf75ba5d7b8347ba02dd25e488532396c6beeee46d1339a41a539abf0b72", "kind": "graph", "alt": "Measured rate against computed rate, both from 0 to 26 micromol per litre and minute. The 91 dots lie along the diagonal and nearly all between two dashed lines at 10 percent. The dots of one picked run lie all above the diagonal, those of another all below."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-parity", "source": "figs/T6/t6-02-parity.py", "function": "views", "labels": ["fig:rfd-parity"], "sha256": "6ad86ababdfe2b87396097f55404bb8d5ea644007f8a9967aec434c5bbadf1a1", "kind": "graph", "alt": "Measured rate against computed rate, both from 0 to 26 micromol per litre and minute. The 91 dots lie along the diagonal and nearly all between two dashed lines at 10 percent. The dots of one picked run lie all above the diagonal, those of another all below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

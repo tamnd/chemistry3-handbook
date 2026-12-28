@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t6-02-arrhenius-ten-points from figs/T6/t6-02-arrhenius-ten-points.py, function views; fig:rfd-arrhenius-ten-points -->
-<metadata id="m3-figure">{"name": "t6-02-arrhenius-ten-points", "source": "figs/T6/t6-02-arrhenius-ten-points.py", "function": "views", "labels": ["fig:rfd-arrhenius-ten-points"], "sha256": "beea1eb8798d71dc300c6f828ebf7633a71b6de58252ef56edb440dd50a5143a", "kind": "graph", "alt": "The logarithm of k against 1000 over T. Ten rings with small error bars from 335 to 305 K lie close to a line. The fan of possible lines is narrow at the points and opens a little on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-arrhenius-ten-points", "source": "figs/T6/t6-02-arrhenius-ten-points.py", "function": "views", "labels": ["fig:rfd-arrhenius-ten-points"], "sha256": "5928af1c0619f5ed85ba1d8bfa92a5cd79555e77e509565a85ed5bd9b128b451", "kind": "graph", "alt": "The logarithm of k against 1000 over T. Ten rings with small error bars from 335 to 305 K lie close to a line. The fan of possible lines is narrow at the points and opens a little on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

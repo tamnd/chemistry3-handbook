@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t6-02-try-first-order from figs/T6/t6-02-try-first-order.py, function views; fig:rfd-try-first-order -->
-<metadata id="m3-figure">{"name": "t6-02-try-first-order", "source": "figs/T6/t6-02-try-first-order.py", "function": "views", "labels": ["fig:rfd-try-first-order"], "sha256": "e7be2164b8b0b0514590494eb7bf4cdf9415d79c926c76acaf1cd5cf178924c7", "kind": "graph", "alt": "The natural logarithm of the concentration against time from 0 to 200 minutes. The first nine rings lie on a dashed straight line. The five later rings lie far above it."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-try-first-order", "source": "figs/T6/t6-02-try-first-order.py", "function": "views", "labels": ["fig:rfd-try-first-order"], "sha256": "d6b1ae10ab2a8a54bf7a03dfab8c6f7bd1621a798cc3d471931f0569039dcfbd", "kind": "graph", "alt": "The natural logarithm of the concentration against time from 0 to 200 minutes. The first nine rings lie on a dashed straight line. The five later rings lie far above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

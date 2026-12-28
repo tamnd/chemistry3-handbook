@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t6-02-order-of-the-day from figs/T6/t6-02-order-of-the-day.py, function views; fig:rfd-order-of-the-day -->
-<metadata id="m3-figure">{"name": "t6-02-order-of-the-day", "source": "figs/T6/t6-02-order-of-the-day.py", "function": "views", "labels": ["fig:rfd-order-of-the-day"], "sha256": "5a278f10ba70c7f7bd7a22fffea10cdd27ad636d969515425d8b68d089536dbe", "kind": "graph", "alt": "Two rows of six bars in the order of the day. In both rows the bars fall from 1.00 to 0.82. In the upper row the concentrations under the bars rise from 0.2 to 1.2, and the order found is 0.89. In the lower row they are mixed, and the order found is 0.98."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-order-of-the-day", "source": "figs/T6/t6-02-order-of-the-day.py", "function": "views", "labels": ["fig:rfd-order-of-the-day"], "sha256": "56d9b25626b232a253a01fe883dddc63b4b5b338bbac9072aeea3ff9faf2ff7c", "kind": "graph", "alt": "Two rows of six bars in the order of the day. In both rows the bars fall from 1.00 to 0.82. In the upper row the concentrations under the bars rise from 0.2 to 1.2, and the order found is 0.89. In the lower row they are mixed, and the order found is 0.98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

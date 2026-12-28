@@ -1,6 +1,6 @@
 """T6, Chapter 2, fig:rfd-problem-drift. Seven rates in the order of their runs; runs 1, 4 and 7 have 0.40 mol/L."""
 
-from _t6 import TANK, mol, page, plot, says, words
+from _t6 import TANK, page, plot, says, words
 from _t6_02 import bar
 
 from chb.figlib import FULL, figure

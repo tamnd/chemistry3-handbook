@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t6-02-check-pattern from figs/T6/t6-02-check-pattern.py, function views; fig:rfd-check-pattern -->
-<metadata id="m3-figure">{"name": "t6-02-check-pattern", "source": "figs/T6/t6-02-check-pattern.py", "function": "views", "labels": ["fig:rfd-check-pattern"], "sha256": "3b623e7cad6df58f95c8fd73ff125c94889a5cad3879a99a16606cb45d6d1642", "kind": "graph", "alt": "Three strips with twelve rings each and a grey band for the error of a reading. In (a) the rings form a bow, below, above and below the band. In (b) they scatter within the band. In (c) they scatter without a pattern, but most lie far outside the band."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-check-pattern", "source": "figs/T6/t6-02-check-pattern.py", "function": "views", "labels": ["fig:rfd-check-pattern"], "sha256": "397e0bc6f91726e79cfff44f6954910d38c940bead88390fcda03b0ddaff9852", "kind": "graph", "alt": "Three strips with twelve rings each and a grey band for the error of a reading. In (a) the rings form a bow, below, above and below the band. In (b) they scatter within the band. In (c) they scatter without a pattern, but most lie far outside the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

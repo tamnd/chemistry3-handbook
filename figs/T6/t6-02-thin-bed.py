@@ -1,6 +1,6 @@
 """T6, Chapter 2, fig:rfd-thin-bed. A thin layer of grains, and the concentration along the way. The numbers are those of the example in 2.1."""
 
-from _t6 import GREY, TUBE, mol, page, plot, says, scatter, words
+from _t6 import GREY, TUBE, page, plot, says, scatter, words
 from _vessels import tube
 
 from chb.figlib import FULL, figure

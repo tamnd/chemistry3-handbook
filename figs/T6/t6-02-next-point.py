@@ -1,6 +1,6 @@
 """T6, Chapter 2, fig:rfd-next-point. The start of the interactive figure: the two fits of the opening table drawn on to 300 minutes, one more reading at 150 minutes, and the gap between the laws in errors of 0.01."""
 
-from _t6 import curve, mark, mol, page, plot, says, words
+from _t6 import curve, mark, page, plot, says, words
 from _t6_02 import EARLY, K1, K2, ONE, TWO, law, readings, same, whisker
 
 from chb.figlib import FULL, figure

@@ -50,7 +50,7 @@ Each reading has an error of 1 percent of $c_0$. How well do you know the rate a
 
 *Fifty percent.* $\sqrt2 \times 0.01/0.50 = 0.028$, so about 3 percent.
 
-*Look back.* This is the answer to the question before Section 2.1. Two good readings gave a poor rate. Also note what we assumed: the *same* error in mol/L at both ends. For an instrument with 1 percent of whatever it reads, the numbers change a little, and the lesson stays.
+*Look back.* This is the answer to the question on the first page of this chapter. Two good readings gave a poor rate. Also note what we assumed: the *same* error in mol/L at both ends. For an instrument with 1 percent of whatever it reads, the numbers change a little, and the lesson stays.
 :::
 
 ## Too little and too much {#sec:rfd-too-much}

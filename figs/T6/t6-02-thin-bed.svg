@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-02-thin-bed from figs/T6/t6-02-thin-bed.py, function views; fig:rfd-thin-bed -->
-<metadata id="m3-figure">{"name": "t6-02-thin-bed", "source": "figs/T6/t6-02-thin-bed.py", "function": "views", "labels": ["fig:rfd-thin-bed"], "sha256": "ecf80d1e406dcdcb84fa83396c1e0511464db08b7e915662e7e3d4726dc33eee", "kind": "apparatus", "alt": "A short tube filled with grains. The liquid enters with 1.000 and leaves with 0.952 mol/L. Below it the concentration along the way falls by a small step only, and a dashed line marks the mean, 0.976."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-thin-bed", "source": "figs/T6/t6-02-thin-bed.py", "function": "views", "labels": ["fig:rfd-thin-bed"], "sha256": "e518e7256dcb7aa6b131c5011c280e3ec6204ec7f599b8929a5539b8e25043f2", "kind": "apparatus", "alt": "A short tube filled with grains. The liquid enters with 1.000 and leaves with 0.952 mol/L. Below it the concentration along the way falls by a small step only, and a dashed line marks the mean, 0.976."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,7 +10,7 @@ title: Solutions
 :::
 
 ::: answer chk:rfd-pattern
-1. The first one says no. Its points make a bow: above, below, above.
+1. The first one says no. Its points make a bow: below, above, below.
 2. The second one has no pattern, and its points lie within the band. This law may stay, as long as nobody finds a better question for it.
 3. The third one has no pattern either, but its points are far outside the band. Either the error of a reading is larger than somebody thought, or the runs differ among each other. Find out by repeating one whole run.
 :::
@@ -32,7 +32,7 @@ title: Solutions
 ::: solution exr:rfd-name-the-tool
 - *(a)* A batch: one filling gives the whole curve.
 - *(b)* A tank at rest, with the flow set so that the outlet is at 0.10 mol/L.
-- *(c)* A thin bed. The instrument is sharp enough for a very small step.
+- *(c)* A thin bed. The instrument is sharp enough for a small step.
 - *(d)* The long tube itself, run at that flow. You ask for a sum, and a tube gives a sum.
 - *(e)* A tank at rest. It waits for the instrument.
 :::

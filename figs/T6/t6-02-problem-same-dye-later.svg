@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t6-02-problem-same-dye-later from figs/T6/t6-02-problem-same-dye-later.py, function views; fig:rfd-problem-same-dye-later -->
-<metadata id="m3-figure">{"name": "t6-02-problem-same-dye-later", "source": "figs/T6/t6-02-problem-same-dye-later.py", "function": "views", "labels": ["fig:rfd-problem-same-dye-later"], "sha256": "7a1e80068bc4b6fc5ef2cbe6dd667220a820e3339abf9c4331dd30812c483df5", "kind": "graph", "alt": "Three rows of points of dye against time. Run 1003 falls from 63.5 to 43 in 60 seconds. Run 802 starts at 50.8. The points of run 1003, moved to the left by 36 seconds, start at 50.9 and lie on the points of run 802."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-problem-same-dye-later", "source": "figs/T6/t6-02-problem-same-dye-later.py", "function": "views", "labels": ["fig:rfd-problem-same-dye-later"], "sha256": "a61dbbea46911f210b417081f4ff65ad1837038bd1beb91c987d0891f7e36461", "kind": "graph", "alt": "Three rows of points of dye against time. Run 1003 falls from 63.5 to 43 in 60 seconds. Run 802 starts at 50.8. The points of run 1003, moved to the left by 36 seconds, start at 50.9 and lie on the points of run 802."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

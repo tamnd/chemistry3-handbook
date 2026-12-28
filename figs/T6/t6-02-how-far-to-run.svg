@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t6-02-how-far-to-run from figs/T6/t6-02-how-far-to-run.py, function views; fig:rfd-how-far-to-run -->
-<metadata id="m3-figure">{"name": "t6-02-how-far-to-run", "source": "figs/T6/t6-02-how-far-to-run.py", "function": "views", "labels": ["fig:rfd-how-far-to-run"], "sha256": "97fdce77740e59bb4f24453f16744049d8043ac5b2ecbaa2566fb57478b1c230", "kind": "graph", "alt": "A graph of the share of tables with the wrong winner against the conversion at which the run stops. It falls from 46 in 100 at 10 percent to 18 at 30 percent, 4 at 40 percent and near zero from 50 percent on. A dashed line marks a coin at 50."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-how-far-to-run", "source": "figs/T6/t6-02-how-far-to-run.py", "function": "views", "labels": ["fig:rfd-how-far-to-run"], "sha256": "6af62bfdecba15fe5319407f3ed7dfda3e1f622651078929a8bae2ab5e7d6db0", "kind": "graph", "alt": "A graph of the share of tables with the wrong winner against the conversion at which the run stops. It falls from 46 in 100 at 10 percent to 18 at 30 percent, 4 at 40 percent and near zero from 50 percent on. A dashed line marks a coin at 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

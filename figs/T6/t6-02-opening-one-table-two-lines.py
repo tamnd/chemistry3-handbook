@@ -2,9 +2,8 @@
 
 import math
 
-from _t6 import FILL, TANK, curve, mol, page, plot, rect, says, tint, words
+from _t6 import FILL, TANK, curve, page, plot, rect, says, tint, words
 from _t6_02 import EARLY, K1, K2, ONE, TWO, law, readings, tank90
-from _vessels import tank
 
 from chb.figlib import FULL, figure
 

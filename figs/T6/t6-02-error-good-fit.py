@@ -1,6 +1,6 @@
 """T6, Chapter 2, fig:rfd-error-good-fit. The wrong idea of the good fit: the first-order curve through the nine early readings, its later part dashed, and the five later readings."""
 
-from _t6 import GREY, WRONG, cross, curve, hook, mol, page, plot, says, words
+from _t6 import GREY, WRONG, cross, curve, hook, page, plot, says, words
 from _t6_02 import EARLY, K1, LATE, ONE, law, readings
 
 from chb.figlib import FULL, figure

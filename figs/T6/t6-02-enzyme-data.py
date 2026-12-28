@@ -1,7 +1,7 @@
 """T6, Chapter 2, fig:rfd-enzyme-data. Run 1003 of data/P4/frere-enzyme: the dye that is left with five chords of 12 seconds, and the rates of runs 1003 and 201 against the mean concentration with the law 33 S/(31 + S)."""
 
 from _t6 import A, GREY, TANK, WRONG, curve, dot, page, plot, rect, says, words
-from _t6_02 import chords, dye, eats, enzyme, same
+from _t6_02 import chords, eats, enzyme, same
 
 from chb.figlib import FULL, figure
 

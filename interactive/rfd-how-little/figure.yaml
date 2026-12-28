@@ -1,0 +1,57 @@
+# T6, chapter 2. The two errors of a short step, when the mean rate is given to the mean concentration (figs/T6/_t6_02.py: noise and bend).
+# The still picture is figs/T6/t6-02-how-little.py.
+inputs:
+  - key: part
+    label: {en: "Step: percent of A that reacts", vi: "Bước: phần trăm A đã phản ứng"}
+    min: 5
+    max: 60
+    step: 1
+    start: 5
+  - key: order
+    label: {en: "Order of the reaction", vi: "Bậc của phản ứng"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: error
+    label: {en: "Error of a reading, in percent of the start", vi: "Sai số của một lần đo, tính theo phần trăm của lúc đầu"}
+    min: 0.5
+    max: 2
+    step: 0.5
+    start: 1
+readout:
+  - key: noise
+    label: {en: "Noise, in percent of the rate", vi: "Nhiễu, tính theo phần trăm của tốc độ"}
+    digits: 1
+  - key: bend
+    label: {en: "Bend, in percent of the rate", vi: "Độ cong, tính theo phần trăm của tốc độ"}
+    digits: 1
+  - key: both
+    label: {en: "Both together, in percent", vi: "Cả hai cộng lại, tính bằng phần trăm"}
+    digits: 1
+say:
+  short:
+    en: "The step is too short. The noise of the two readings hides the rate."
+    vi: "Bước quá ngắn. Nhiễu của hai lần đo che mất tốc độ."
+  good:
+    en: "This is close to the best step for this order and this error."
+    vi: "Đây là gần bước tốt nhất cho bậc này và sai số này."
+  long:
+    en: "The step is too long. The rate changed too much on the way."
+    vi: "Bước quá dài. Tốc độ đã thay đổi quá nhiều dọc đường."
+# From Python (_t6_02.py: noise and bend). The best step is found in steps of 1 percent.
+checks:
+  - in: {part: 5, order: 2, error: 1}
+    out: {noise: 28.2842712475, bend: 0.0657462196, both: 28.3500174671, best: 26, say: short}
+  - in: {part: 30, order: 2, error: 1}
+    out: {noise: 4.7140452079, bend: 3.1141868512, both: 7.8282320591, best: 26, say: good}
+  - in: {part: 60, order: 2, error: 1}
+    out: {noise: 2.3570226040, bend: 18.3673469388, both: 20.7243695427, best: 26, say: long}
+  - in: {part: 40, order: 1, error: 1}
+    out: {noise: 3.5355339059, bend: 2.1192405514, both: 5.6547744574, best: 36, say: good}
+  - in: {part: 30, order: 1, error: 1}
+    out: {noise: 4.7140452079, bend: 1.0468263980, both: 5.7608716059, best: 36, say: good}
+  - in: {part: 5, order: 2, error: 0.5}
+    out: {noise: 14.1421356237, bend: 0.0657462196, both: 14.2078818433, best: 22, say: short}
+  - in: {part: 20, order: 2, error: 0.5}
+    out: {noise: 3.5355339059, bend: 1.2345679012, both: 4.7701018072, best: 22, say: good}

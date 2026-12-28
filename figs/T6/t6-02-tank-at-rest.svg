@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-02-tank-at-rest from figs/T6/t6-02-tank-at-rest.py, function views; fig:rfd-tank-at-rest -->
-<metadata id="m3-figure">{"name": "t6-02-tank-at-rest", "source": "figs/T6/t6-02-tank-at-rest.py", "function": "views", "labels": ["fig:rfd-tank-at-rest"], "sha256": "f1ffe7cc4a84f5111575d1046da9b7c627e017feff4af9626b03a05f71607940", "kind": "apparatus", "alt": "A stirred tank with a dotted line round it. An arrow brings the flow with the inlet concentration, an arrow takes the same flow with the outlet concentration away, and inside A reacts at the rate r in the volume V."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-tank-at-rest", "source": "figs/T6/t6-02-tank-at-rest.py", "function": "views", "labels": ["fig:rfd-tank-at-rest"], "sha256": "689e4832483849f21c50e72cba5209b3d11df9c18302965009543c3406b2ee7d", "kind": "apparatus", "alt": "A stirred tank with a dotted line round it. An arrow brings the flow with the inlet concentration, an arrow takes the same flow with the outlet concentration away, and inside A reacts at the rate r in the volume V."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

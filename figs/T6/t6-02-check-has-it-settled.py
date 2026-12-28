@@ -2,7 +2,7 @@
 
 import math
 
-from _t6 import TANK, curve, mol, page, plot, says, words
+from _t6 import TANK, curve, page, plot, says, words
 from _t6_02 import band
 
 from chb.figlib import FULL, figure

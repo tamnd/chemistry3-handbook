@@ -1,6 +1,6 @@
 """T6, Chapter 2, fig:rfd-choose-the-order. The start of the interactive figure: order 1.5 through all fourteen readings, the leftovers, and the tank for 90 percent."""
 
-from _t6 import GREY, REAL, curve, mol, page, plot, ring, says, words
+from _t6 import GREY, REAL, curve, page, plot, ring, says, words
 from _t6_02 import ALL, band, fit, law, readings, tank90
 from _vessels import tank
 

@@ -2,8 +2,8 @@
 
 import math
 
-from _t6 import TANK, WRONG, mol, page, plot, says, words
-from _t6_02 import bar, readings, same, whisker
+from _t6 import TANK, WRONG, page, plot, says, words
+from _t6_02 import bar, same, whisker
 
 from chb.figlib import FULL, figure
 

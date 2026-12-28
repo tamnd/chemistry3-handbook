@@ -2,7 +2,7 @@
 
 import math
 
-from _t6 import A, curve, mark, mol, page, plot, says
+from _t6 import A, curve, mark, page, plot, says
 from _t6_02 import same
 
 from chb.figlib import FULL, figure

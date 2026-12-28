@@ -1,7 +1,7 @@
 """T6, Chapter 2, fig:rfd-try-second-order. 1/c of the same fourteen readings, and the line of the second-order fit to all of them."""
 
-from _t6 import mol, page, plot, says, words
-from _t6_02 import ALL, TWO, fit, line, readings, same
+from _t6 import page, plot, says, words
+from _t6_02 import ALL, TWO, fit, readings, same
 
 from chb.figlib import FULL, figure
 

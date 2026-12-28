@@ -2,8 +2,8 @@
 
 import math
 
-from _t6 import mol, page, plot, says, words
-from _t6_02 import ALL, K1, ONE, line, readings
+from _t6 import page, plot, says, words
+from _t6_02 import ALL, K1, ONE, readings
 
 from chb.figlib import FULL, figure
 

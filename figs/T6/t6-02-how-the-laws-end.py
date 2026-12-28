@@ -1,6 +1,6 @@
 """T6, Chapter 2, fig:rfd-how-the-laws-end. The product of three reactions over 240 minutes: order 1 with 0.02, order 2 with the same first rate, order 1 with half of it."""
 
-from _t6 import TANK, curve, mol, page, plot, says, words
+from _t6 import TANK, curve, page, plot, says, words
 from _t6_02 import ONE, TWO, law, same
 
 from chb.figlib import FULL, figure

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t6-02-problem-four-temperatures from figs/T6/t6-02-problem-four-temperatures.py, function views; fig:rfd-problem-four-temperatures -->
-<metadata id="m3-figure">{"name": "t6-02-problem-four-temperatures", "source": "figs/T6/t6-02-problem-four-temperatures.py", "function": "views", "labels": ["fig:rfd-problem-four-temperatures"], "sha256": "322b28aa401d2432b1f41ae144028c9a37412d1e8ee10eb77356c4a4375b3d3f", "kind": "graph", "alt": "Four open rings on the axes of Arrhenius. The logarithm of k falls from minus 2.9 at 330 K on the left to minus 5.5 at 300 K on the right. The two middle rings are closer in height than the outer steps."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-problem-four-temperatures", "source": "figs/T6/t6-02-problem-four-temperatures.py", "function": "views", "labels": ["fig:rfd-problem-four-temperatures"], "sha256": "332f160d360cb0b844545563d9cec992d2b8138bfc1bcfd06af82f8aca510491", "kind": "graph", "alt": "Four open rings on the axes of Arrhenius. The logarithm of k falls from minus 2.9 at 330 K on the left to minus 5.5 at 300 K on the right. The two middle rings are closer in height than the outer steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

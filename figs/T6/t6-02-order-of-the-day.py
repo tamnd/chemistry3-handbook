@@ -2,7 +2,7 @@
 
 import math
 
-from _t6 import RIGHT, TANK, WRONG, mol, page, plot, says, words
+from _t6 import RIGHT, TANK, WRONG, page, plot, says, words
 from _t6_02 import bar, line, same
 
 from chb.figlib import FULL, figure

@@ -2,7 +2,7 @@
 
 import math
 
-from _t6 import BACK, GREY, REMOVED, curve, dot, mol, page, plot, rect, says, tint, words
+from _t6 import BACK, GREY, REMOVED, curve, dot, page, plot, rect, says, tint, words
 from _t6_02 import ONE, TWO, dye, line, same
 
 from chb.figlib import FULL, figure

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t6-02-how-the-laws-end from figs/T6/t6-02-how-the-laws-end.py, function views; fig:rfd-how-the-laws-end -->
-<metadata id="m3-figure">{"name": "t6-02-how-the-laws-end", "source": "figs/T6/t6-02-how-the-laws-end.py", "function": "views", "labels": ["fig:rfd-how-the-laws-end"], "sha256": "c93474b936c8680704cabf62ecf22c09e41a8e0b5ef8350f2f7968c55e76d8dd", "kind": "graph", "alt": "Three curves of product against time up to 240 minutes. The plain and the dotted one start with the same slope, and the plain one reaches 0.99 while the dotted one reaches 0.83. The dashed one starts with half of the slope, crosses the dotted one and reaches 0.91."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-how-the-laws-end", "source": "figs/T6/t6-02-how-the-laws-end.py", "function": "views", "labels": ["fig:rfd-how-the-laws-end"], "sha256": "9380a817b1dfbe40151df42a5a5330bc3936c2d71e93841b2b15900186d0b823", "kind": "graph", "alt": "Three curves of product against time up to 240 minutes. The plain and the dotted one start with the same slope, and the plain one reaches 0.99 while the dotted one reaches 0.83. The dashed one starts with half of the slope, crosses the dotted one and reaches 0.91."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

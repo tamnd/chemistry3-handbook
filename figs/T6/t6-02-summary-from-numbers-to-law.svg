@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.85pt" height="241.33pt" viewBox="0 0 362.85 241.33">
 <!-- figure t6-02-summary-from-numbers-to-law from figs/T6/t6-02-summary-from-numbers-to-law.py, function views; fig:rfd-summary -->
-<metadata id="m3-figure">{"name": "t6-02-summary-from-numbers-to-law", "source": "figs/T6/t6-02-summary-from-numbers-to-law.py", "function": "views", "labels": ["fig:rfd-summary"], "sha256": "ae5475e865a0cd82e479effdbb5ef2203d88ab27aff623647c3aa022c05726dc", "kind": "story", "alt": "Four cards in a ring joined by arrows: measure, try a law, look at what is left over, plan the next run, and back to measure. An arrow leaves the ring from the leftovers to a stirred tank, with the words no pattern, and the range reaches the vessel."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-summary-from-numbers-to-law", "source": "figs/T6/t6-02-summary-from-numbers-to-law.py", "function": "views", "labels": ["fig:rfd-summary"], "sha256": "8c87c95fb9f0806e454fd3f509b068a7e948a3376bc35a5d9bc5df3b4f82758f", "kind": "story", "alt": "Four cards in a ring joined by arrows: measure, try a law, look at what is left over, plan the next run, and back to measure. An arrow leaves the ring from the leftovers to a stirred tank, with the words no pattern, and the range reaches the vessel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -45,7 +45,7 @@ Each constant has an error of 5 percent. How well do you know $E_\mathrm{a}$ fro
 Ten invented constants between 305 and 335 K, each with 5 percent of error. The fan is narrow where the points are, and it opens on both sides.
 :::
 
-Ten points spread over the 30 K bring the error down to 1.4 kJ/mol (@eq:fas-slope-error). You could also put five of them at 305 and five at 335 K. Then it is 0.9 kJ/mol, which is better still. For the slope alone the middle is wasted.
+Ten points spread over the 30 K bring the error down to 1.4 kJ/mol (@eq:fas-slope-error). You could also put five of them at 305 and five at 335 K. Then it is 0.9 kJ/mol, which is better still. For the slope by itself the middle is wasted.
 
 Would you do it? Only if you are sure that the line is straight. Points at two ends cannot show a bend. This is an old bargain: the best plan for one number is a bad plan for finding out that the number is a fiction.
 

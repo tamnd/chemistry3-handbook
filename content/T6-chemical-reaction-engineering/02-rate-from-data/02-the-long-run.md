@@ -49,7 +49,7 @@ The same fourteen readings as $1/c$ against the time. Now the line is straight t
 
 The students go back and let the flask stand. At 50, 75, 100, 150 and 200 minutes they read 0.50, 0.40, 0.34, 0.24 and 0.20 mol/L.
 
-Now there is no doubt. The best first-order curve misses the fourteen readings by 0.066 mol/L in the mean. That is nearly seven times the error of a reading. The second-order curve misses them by 0.010, and this is just what the readings allow. The law is second-order. This is also the law with which we made the table.
+Now there is no doubt. The best first-order curve misses the fourteen readings by 0.066 mol/L in the mean. That is nearly seven times the error of a reading. The second-order curve misses them by 0.010, and this is as good as the readings allow. The law is second-order. This is also the law with which we made the table.
 
 What has changed? Not the care, and not the instrument. The run went from a third of A to four fifths of it.
 
@@ -71,7 +71,7 @@ What the readings have more or less than the curve. Above for the first-order la
 
 Take away the curve from each reading. What is left over is called the [residual]{.idx}. If the law is right, only the errors are left, and errors have no plan. They go up and down without order, and about two of three lie in the band.
 
-In the upper part of @fig:rfd-left-over there is a plan. The early readings lie above, then a long row lies below, and then all lie above. The curve is too stiff for the points. Such a pattern says "wrong law" more clearly than any number.
+In the upper part of @fig:rfd-left-over there is a plan. The early readings all lie below the curve, and the late ones all lie above it. The curve is too stiff for the points. Such a pattern says "wrong law" more loudly than any number.
 
 The rule goes only in one direction. A pattern says no. *No* pattern does not say yes. It says: these readings have no quarrel with this law. The first nine readings had no quarrel with either.
 

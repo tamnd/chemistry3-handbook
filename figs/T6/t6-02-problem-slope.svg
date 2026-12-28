@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t6-02-problem-slope from figs/T6/t6-02-problem-slope.py, function views; fig:rfd-problem-slope -->
-<metadata id="m3-figure">{"name": "t6-02-problem-slope", "source": "figs/T6/t6-02-problem-slope.py", "function": "views", "labels": ["fig:rfd-problem-slope"], "sha256": "48fa63b79bf842f29e7a861dd657a8002ada0a9067412469649669e8ba36ae07", "kind": "graph", "alt": "A falling curve of concentration against time from 0.80 mol/L. A straight tangent touches it at 30 minutes at 0.44. The tangent meets the left axis at 0.70 and the bottom axis at 80 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-problem-slope", "source": "figs/T6/t6-02-problem-slope.py", "function": "views", "labels": ["fig:rfd-problem-slope"], "sha256": "b5c887384a1c26bb705c8dc26029469c3f9f9b3f7b95b6396c448825fb911936", "kind": "graph", "alt": "A falling curve of concentration against time from 0.80 mol/L. A straight tangent touches it at 30 minutes at 0.44. The tangent meets the left axis at 0.70 and the bottom axis at 80 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

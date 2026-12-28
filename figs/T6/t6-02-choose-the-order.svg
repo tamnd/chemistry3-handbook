@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t6-02-choose-the-order from figs/T6/t6-02-choose-the-order.py, function views; fig:rfd-choose-the-order -->
-<metadata id="m3-figure">{"name": "t6-02-choose-the-order", "source": "figs/T6/t6-02-choose-the-order.py", "function": "views", "labels": ["fig:rfd-choose-the-order"], "sha256": "da209c9f810093c78f66167541ae4439c1999309d48cbcace293dcca3e0be4ad", "kind": "graph", "alt": "A curve of order 1.5 through fourteen rings from 0 to 200 minutes. Below it a strip with what is left over, which goes below and above the grey band. On the right a tank with the space time that this law asks for, 1740 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-choose-the-order", "source": "figs/T6/t6-02-choose-the-order.py", "function": "views", "labels": ["fig:rfd-choose-the-order"], "sha256": "0c300e2a3c3619cbebc81fba8b588a9825e170f87f5ef00a0bdde5a744cbd19b", "kind": "graph", "alt": "A curve of order 1.5 through fourteen rings from 0 to 200 minutes. Below it a strip with what is left over, which goes below and above the grey band. On the right a tank with the space time that this law asks for, 1740 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

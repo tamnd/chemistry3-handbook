@@ -19,7 +19,7 @@ The nine readings of @sec:rfd-two-lines have this fit, and the reaction is secon
 ::: misconception mis:rfd-higher-rate-more-product (A higher rate gives more product in the end)
 The first rate is twice as high, so there will be twice as much B at the end.
 
-The rate says how *soon*. How much B there will be in the end is a matter of how much A there was, and of the equilibrium. In @fig:rfd-how-the-laws-end both curves begin with the same rate, and after 200 minutes they are far apart. So the first rate does not even fix how much there is on the way.
+The rate says how *soon*. How much B there will be in the end is a matter of how much A there was, and of the equilibrium. In @fig:rfd-how-the-laws-end both curves begin with the same rate, and after 200 minutes they are far apart. So the first rate does not even fix how much there is on the way (@sec:rfd-two-lines).
 
 *A better sentence:* the first rate tells me how the curve begins. For the rest I need the law.
 :::

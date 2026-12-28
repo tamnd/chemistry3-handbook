@@ -2,9 +2,8 @@
 
 import math
 
-from _t6 import GREY, TANK, curve, mol, page, plot, ring, says, words
+from _t6 import GREY, TANK, curve, page, plot, ring, says, words
 from _t6_02 import TWO, line, same
-from _vessels import tank
 
 from chb.figlib import FULL, figure
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t6-02-next-point from figs/T6/t6-02-next-point.py, function views; fig:rfd-next-point -->
-<metadata id="m3-figure">{"name": "t6-02-next-point", "source": "figs/T6/t6-02-next-point.py", "function": "views", "labels": ["fig:rfd-next-point"], "sha256": "66db3f0ff3d1fc5efd8af8b19bf5f9efc0b7962a8ddeacab73c5f7b55dc1aa77", "kind": "graph", "alt": "Two curves that lie together up to 24 minutes and then part. The second-order one stays higher. At 150 minutes a vertical bar joins them. Below, a strip shows the gap in errors of a reading. It rises to 17 near 150 minutes and falls slowly after it."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-next-point", "source": "figs/T6/t6-02-next-point.py", "function": "views", "labels": ["fig:rfd-next-point"], "sha256": "ea1b0015ad2cd21e0adf437cf2ef6a11f197c9f4d06ccf63980b4a167d62573c", "kind": "graph", "alt": "Two curves that lie together up to 24 minutes and then part. The second-order one stays higher. At 150 minutes a vertical bar joins them. Below, a strip shows the gap in errors of a reading. It rises to 17 near 150 minutes and falls slowly after it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

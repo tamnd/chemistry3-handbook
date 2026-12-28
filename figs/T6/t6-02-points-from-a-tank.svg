@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t6-02-points-from-a-tank from figs/T6/t6-02-points-from-a-tank.py, function views; fig:rfd-points-from-a-tank -->
-<metadata id="m3-figure">{"name": "t6-02-points-from-a-tank", "source": "figs/T6/t6-02-points-from-a-tank.py", "function": "views", "labels": ["fig:rfd-points-from-a-tank"], "sha256": "ae1d15cc508972d25161b2222e76d6a27cc03b49fb0bce7c33ac1c25e98b2708", "kind": "graph", "alt": "Rate against outlet concentration, both on axes that count in factors. Six open rings lie on a straight line that rises by two steps of ten for one. The rates go from 0.0015 to 0.015 and the concentrations from 0.27 to 0.85 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-points-from-a-tank", "source": "figs/T6/t6-02-points-from-a-tank.py", "function": "views", "labels": ["fig:rfd-points-from-a-tank"], "sha256": "48181f2c3d36f613c24d9774a24800403269a61552a6fcfd7d5e2c4b9ce53e89", "kind": "graph", "alt": "Rate against outlet concentration, both on axes that count in factors. Six open rings lie on a straight line that rises by two steps of ten for one. The rates go from 0.0015 to 0.015 and the concentrations from 0.27 to 0.85 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
