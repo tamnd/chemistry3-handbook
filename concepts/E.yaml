@@ -799,12 +799,12 @@
     vi: chondrite
   forms:
     en: [chondrites]
-  home: E4/01-the-recipe-of-the-earth
+  home: E4/01-the-recipe-of-the-earth/03-stones-from-the-sky
 - id: bulk-silicate-earth
   term:
     en: bulk silicate Earth
     vi: phần silicate của Trái Đất
-  home: E4/01-the-recipe-of-the-earth
+  home: E4/01-the-recipe-of-the-earth/05-the-core-from-a-balance
   prerequisites: [chondrite, mass-balance]
 - id: enrichment-factor
   term:

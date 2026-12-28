@@ -1,0 +1,51 @@
+# E4, chapter 1. Eight elements in the crust and in a CI chondrite, by mass or by atoms. The still picture is figs/E4/e4-01-stones.py (crust in eight elements).
+# The numbers: data/E4/crust-and-chondrite. By atoms, the crust is counted with titanium as a ninth element, and the chondrite with all 34 elements of the table.
+inputs:
+  - key: body
+    label: {en: "What: 1 the crust, 2 a stone from the sky", vi: "Vật: 1 vỏ Trái Đất, 2 một hòn đá từ trời"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: count
+    label: {en: "Count by: 1 mass, 2 atoms", vi: "Đếm theo: 1 khối lượng, 2 số nguyên tử"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: oxygen
+    label: {en: "Oxygen", vi: "Oxygen"}
+    unit: "%"
+    digits: 1
+  - key: iron
+    label: {en: "Iron", vi: "Sắt"}
+    unit: "%"
+    digits: 1
+  - key: magnesium
+    label: {en: "Magnesium", vi: "Magnesium"}
+    unit: "%"
+    digits: 1
+say:
+  crust-mass:
+    en: "On the balance the crust is nearly half oxygen. Guess first: which bars grow when you count atoms?"
+    vi: "Trên cân, gần một nửa vỏ Trái Đất là oxygen. Hãy đoán trước: cột nào cao lên khi ta đếm nguyên tử?"
+  crust-atoms:
+    en: "Only oxygen grows, for its atoms are the lightest of the eight. Iron has the heaviest ones and loses more than half of its bar."
+    vi: "Chỉ có oxygen cao lên, vì nguyên tử của nó nhẹ nhất trong tám nguyên tố. Sắt có nguyên tử nặng nhất, nên cột của nó mất hơn một nửa."
+  stone-mass:
+    en: "The CI chondrite has three times as much iron as the crust and four times as much magnesium. It has less than a fifth of the aluminium."
+    vi: "Chondrite CI có sắt nhiều gấp ba lần vỏ Trái Đất và magnesium nhiều gấp bốn lần. Nhôm thì chưa bằng một phần năm."
+  stone-atoms:
+    en: "Magnesium, silicon and iron have nearly the same number of atoms. A third of all atoms here are hydrogen and carbon, which have no bar."
+    vi: "Magnesium, silicon và sắt có số nguyên tử gần bằng nhau. Một phần ba số nguyên tử ở đây là hydrogen và carbon, chúng không có cột."
+# From a second calculation in Python.
+checks:
+  - in: {body: 1, count: 1}
+    out: {oxygen: 46.4, iron: 5.63, magnesium: 2.33, say: crust-mass}
+  - in: {body: 1, count: 2}
+    out: {oxygen: 62.02590000154106, iron: 2.156115551635303, magnesium: 2.0502566448212436, say: crust-atoms}
+  - in: {body: 2, count: 1}
+    out: {oxygen: 46.57, iron: 18.5, magnesium: 9.56, say: stone-mass}
+  - in: {body: 2, count: 2}
+    out: {oxygen: 45.038315375906286, iron: 5.125735257803912, magnesium: 6.08598678530808, say: stone-atoms}

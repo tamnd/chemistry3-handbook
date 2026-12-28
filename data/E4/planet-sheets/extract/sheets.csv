@@ -1,0 +1,6 @@
+body,mass_1e24_kg,mean_radius_km,mean_density_kg_m3
+Mercury,0.33010,2439.7,5429
+Venus,4.8673,6051.8,5243
+Earth,5.9722,6371.000,5513
+Moon,0.07346,1737.4,3344
+Mars,0.64169,3389.5,3934

@@ -1,0 +1,11 @@
+key: wikipediavesta2026
+type: web
+title: "4 Vesta"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/4_Vesta
+accessed: 2026-12-28
+open: true
+note: "The asteroid Vesta, its size, its mass and its core."
+uses:
+  E4/01: "Two estimates for the core of Vesta, 220 km and 90 km across."

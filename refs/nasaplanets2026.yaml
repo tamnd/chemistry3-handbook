@@ -1,0 +1,11 @@
+key: nasaplanets2026
+type: web
+title: "Planetary Fact Sheet"
+publisher: NASA
+year: 2026
+url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/
+accessed: 2026-12-28
+open: true
+note: "Mass, size and mean density of the planets and of the Moon, side by side, with a page for each body behind it."
+uses:
+  E4/01: "Mass, mean radius and mean density of Mercury, Venus, the Earth, the Moon and Mars, in data/E4/planet-sheets."

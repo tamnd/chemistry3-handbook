@@ -1,0 +1,6 @@
+body,k,k_pm,core_radius_low_km,core_radius_high_km
+Mercury,0.346,0.014,1990,2050
+Venus,0.337,0.024,,
+Earth,0.3307,,3478,3488
+Moon,0.3929,0.0009,310,350
+Mars,0.3644,0.0005,1650,1675
