@@ -25,8 +25,8 @@ title: Answers and Solutions
 ::: answer chk:tol-pick-a-corner
 1. C. It has the lowest parameter and 182°.
 2. To A. It stands higher, so the metal is poorer, and it takes no more room.
-3. B covers 0.24, so about four. D covers 0.52, so not quite two by the share. Two is the best guess, for the real groups mesh a little.
-4. In none of them really. The nearest are the 90° of the square and the 90° between the middle plane and a tip of the bipyramid. For the 109.5° of the tetrahedron the bridge is much too short.
+3. B covers 0.24, so about four. D covers 0.52, so a little less than two by the share. Two is the best guess, for the real groups mesh a little.
+4. In none of them. The nearest are the 90° of the square and the 90° between the middle plane and a tip of the bipyramid. For the 109.5° of the tetrahedron the bridge is much too short.
 :::
 
 ::: answer chk:tol-which-leaves
@@ -40,10 +40,18 @@ title: Answers and Solutions
 ## First steps
 
 ::: answer exr:tol-three-mixed-cones
+1. 141° and 0.33. 2. 139° and 0.33. 3. 162° and 0.42. The third is about 3° off.
+:::
+
+::: solution exr:tol-three-mixed-cones
 1. $(132 + 2 \times 145)/3 = 141°$, share 0.33. 2. $(2 \times 118 + 182)/3 = 139°$, share 0.33. 3. $(2 \times 170 + 145)/3 = 162°$, share 0.42. The third one is off: the rule is about 3° larger than the table.
 :::
 
 ::: answer exr:tol-order-by-band
+1. The branched one with 2059, then 2066, 2085 and 2097. 2. The one with $\ce{PCl3}$. 3. No. 4. "Giver".
+:::
+
+::: solution exr:tol-order-by-band
 1. $\ce{P(CH(CH3)2)3}$, $\ce{P(CH2C6H5)3}$, $\ce{P(OC6H5)3}$, $\ce{PCl3}$.
 2. In the one with $\ce{PCl3}$. The highest number, the stiffest spring.
 3. No. The lowest phosphine of our table has 2056. It could be an N-heterocyclic carbene.
@@ -51,6 +59,10 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:tol-read-the-map
+1. Three *tert*-butyl groups; triphenylphosphine. 2. 170° and 182°. 3. To the right and down. 4. One with fluorine.
+:::
+
+::: solution exr:tol-read-the-map
 1. The one with three *tert*-butyl groups takes the most room. Triphenylphosphine leaves the metal poorest: it stands highest.
 2. The ones with three rings $\ce{C6H11}$ and with three *tert*-butyl groups, 170 and 182°.
 3. To the right and down. There you meet $\ce{P(CH(CH3)2)3}$, then the one with three rings $\ce{C6H11}$, then the one with *tert*-butyl.
@@ -58,6 +70,10 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:tol-forecast-mixed
+1. 2078.3. 2. 2076.0. 3. 15.6 upward. 4. Measured mixed phosphines, also some with fluorine or chlorine.
+:::
+
+::: solution exr:tol-forecast-mixed
 1. $(2097.0 + 2 \times 2068.9)/3 = 2078.3$.
 2. $(2 \times 2079.5 + 2068.9)/3 = 2076.0$.
 3. By a third of the whole difference: $(2110.8 - 2064.1)/3 = 15.6$ upward.
@@ -65,6 +81,10 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:tol-twenty-percent-larger
+1. An angle of 174°, or a share of 0.42, which is 162°. 2. Two scales. 3. A sentence with both numbers.
+:::
+
+::: solution exr:tol-twenty-percent-larger
 1. The angle could be 20 percent larger: $1.2 \times 145 = 174°$. Or the share of the sphere: $1.2 \times 0.350 = 0.420$, and this is 161 to 162°. It could also be the mass or the volume, and these say little about the metal.
 2. Size and giving are two scales. A larger phosphine can give more or less.
 3. For example: "Our phosphine has a cone angle of 162° and a parameter of 2060." Both numbers can be checked, and nothing follows from one to the other.
@@ -73,6 +93,10 @@ title: Answers and Solutions
 ## Two ideas at once
 
 ::: answer exr:tol-how-many-fit
+1. Your guess. 2. 5.2, 3.2 and 2.4. 3. 4. 4. The count for $\ce{PF3}$, the crowd for the two others.
+:::
+
+::: solution exr:tol-how-many-fit
 1. Your guess. Many people say three or four, three, two.
 2. The shares are 0.19, 0.32 and 0.41. One divided by them gives 5.2, 3.2 and 2.4.
 3. $10 + 2n = 18$, so $n = 4$.
@@ -80,6 +104,10 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:tol-share-turned-round
+1. $\theta = 2\arccos(1 - 2/n)$. 2. 180°, 141° and 120°. 3. Round cones leave gaps. 4. 2 percent and 9 percent too much.
+:::
+
+::: solution exr:tol-share-turned-round
 1. $1 - \cos(\theta/2) = 2/n$, so $\theta = 2\arccos(1 - 2/n)$.
 2. 180°, 141° and 120°.
 3. Two flat half spaces fill everything, without a gap. Three or four round cones always leave gaps between them. So stiff cones can touch and still not cover the sphere, and your formula asks for the whole area, as if the cones could flow into the gaps.
@@ -87,6 +115,10 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:tol-two-arms
+1. The tetrahedron; least the square. 2. None well, the square is nearest. 3. With B. 4. No.
+:::
+
+::: solution exr:tol-two-arms
 1. The tetrahedron, 109.5°. The plane of the bipyramid with 120° is not far away. It likes the 90° of the square least.
 2. None of them well. It has to be pulled open to 90° for the square, and this is the nearest.
 3. With B, or with one between 90 and 110°. It makes the square less comfortable and so the way out of it easier. But the way *back* to the square is then harder. What pushes in one half of the turn is in the way in the other half.
@@ -94,6 +126,10 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:tol-place-a-new-one
+1. The height, not the angle. 2. To the right of 145°. 3. 0.60, so one or two. 4. 2064.8. 5. The phosphines with ethyl and with methyl.
+:::
+
+::: solution exr:tol-place-a-new-one
 1. The height is known, 2062.7. The place along the line is not known. The band says nothing about it.
 2. A ferrocene is two rings thick and is much larger than a benzene ring. Everything to the right of 145° is a good guess.
 3. $(1 - \cos 102°)/2 = 0.60$. $1/0.60 = 1.7$. One, and a second one only if they mesh well.
@@ -102,6 +138,10 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:tol-one-and-three
+1. 1726 and 1316 N/m. 2. 24 percent, five times as much. 3. Three neighbours were exchanged. 4. It belongs to two ways of swinging.
+:::
+
+::: solution exr:tol-one-and-three
 1. $(2067/49.75)^2 = 1726$ and $(1805/49.75)^2 = 1316$ N/m.
 2. By 24 percent, five times as much.
 3. Three neighbours were exchanged and not one. And the change goes from a neighbour that takes a lot to one that takes hardly anything, so that all the taking falls on the three carbon monoxide. There is a third one: the metal is another.
@@ -109,6 +149,10 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:tol-iridium-ruler
+1. 2047. 2. 2046. 3. 11.8. 4. 2196, where no neighbour stands.
+:::
+
+::: solution exr:tol-iridium-ruler
 1. $0.847 \times 2020 + 336 = 2047$.
 2. $(2068.9 - 336)/0.847 = 2046$.
 3. $10/0.847 = 11.8$. The ruler of iridium is a little finer.
@@ -116,6 +160,10 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:tol-radius-and-distance
+1. 228 to 231 pm. 2. It meets the 228 pm of Tolman. 3. It takes from the metal. 4. 242 to 245 pm, measured 242.
+:::
+
+::: solution exr:tol-radius-and-distance
 1. $197 + 107 - 76 = 228$ and $197 + 107 - 73 = 231$. So 228 to 231 pm.
 2. Tolman took 228 pm. Your estimate meets it without having asked nickel and phosphorus at all.
 3. Carbon monoxide has low empty clouds and takes from the metal. This second bond pulls it nearer. The carbene gives strongly and takes little.
@@ -123,6 +171,10 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:tol-cone-by-hand
+1. $\arctan(b/a)$ and a right angle at the ball. 2. 125°. 3. 130° and 118°. 4. The groups stand as wide as they can.
+:::
+
+::: solution exr:tol-cone-by-hand
 1. The line from the metal to the middle of the hydrogen atom has the angle $\arctan(b/a)$ with the axis. The line that touches the ball stands at a right angle to the radius $r$ at the touching point. So the angle between the two lines has the sine $r$ divided by the distance, $\sqrt{a^2 + b^2}$.
 2. $a = 240$, $b = 242$. $45.2° + 17.1° = 62.3°$, so $\theta = 125°$.
 3. For 210 pm $a = 222$ and $\theta = 130°$. For 250 pm $a = 262$ and $\theta = 118°$. Nearer to the metal the same phosphine covers more.
@@ -165,10 +217,3 @@ A probe is good when only one thing changes. A new ruler is good when somebody h
 3. Trust it for a phosphine that is a mixture of known groups. Do not trust it in the empty corner of the map, or for a neighbour of another kind, as a carbene. A program that was adjusted to a list knows the list.
 4. There is no answer to look up. A good text says who would be in danger, what is gained, and whether there is another way. For this chapter we decided to use the numbers, to say how they were won, and to tell nobody how to win them again.
 :::
-
-## The small questions behind the wrong ideas
-
-1. *Same parameter, different angle:* $\ce{P(CH3)3}$ with 118° and $\ce{P(CH2C6H5)3}$ with 165° differ by only 2.3 cm⁻¹.
-2. *Wheels:* two cogwheels can stand closer, for a tooth goes into a gap. Two smooth discs of the same outer size stop at their rims.
-3. *Going away:* when a molecule leaves the metal, a place is free where the next molecule can come in.
-4. *Without nitrogen:* the first job, the pair that leans into the empty cloud. A $\ce{CH2}$ has no lone pair. And carbon does not pull more strongly than carbon, so the second one goes too.

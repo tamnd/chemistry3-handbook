@@ -13,7 +13,7 @@ Two phosphines with their cones. The tip is always the metal. Left three methyl 
 :::
 
 ::: definition def:tol-cone-angle (Cone angle) {lean="none: a definition, with nothing to prove"}
-Put the tip of a cone at the metal, 228 pm from the phosphorus atom, and its axis along the bond. Open the cone until it just touches the outermost atoms of the phosphine. The whole angle at the tip is the [[cone-angle]] $\theta$.
+Put the tip of a cone at the metal, 228 pm from the phosphorus atom, and its axis along the bond. Open the cone until it just touches the outermost atoms of the phosphine. The whole angle at the tip is the **cone angle** $\theta$.
 :::
 
 Why 228 pm? This is a typical distance from nickel to phosphorus, and it was fixed so that everybody measures the same thing. Real distances are shorter or longer. In the crystals of this chapter they go from 222 to 242 pm. Closer to the metal a phosphine covers more, as a parasol does when you pull it down.
@@ -110,18 +110,18 @@ Now you can foretell. How many $\ce{PPh3}$ find room on one metal?
 The complex that should not exist, from its crystal. Each phosphine has its own tone. Follow the benzene rings where two phosphines meet.
 :::
 
-The false sentence is "a phosphine is a cone". A cone is what you get when you turn the phosphine very fast, so that its groups sweep over the whole circle. At rest it has three blades with gaps between them, and the blades of one stand in the gaps of the next.
+The false sentence is "a phosphine is a cone". A cone is what you get when you turn the phosphine so fast that its groups sweep over the whole circle. At rest it has three blades with gaps between them, and the blades of one stand in the gaps of the next.
 
 ::: figure fig:tol-gear {fig=i3-06-cone-or-gear width=1}
 The same two neighbours at the same distance, seen from outside. As round cones they overlap. As wheels with three blades they mesh.
 :::
 
-You can see it in the crystal in another way. We computed the cone of each of the three phosphines from the places of the atoms. They are 156, 145 and 150°. The same phosphine, on the same metal, in one molecule: three cones. The groups turn and bend as the neighbours ask them to. In the crystal of the phosphine alone it would be 148°.
+You can see it in the crystal in another way. We computed the cone of each of the three phosphines from the places of the atoms. They are 156, 145 and 150°. The same phosphine, on the same metal, in one molecule: three cones. The groups turn and bend as the neighbours ask them to. In the crystal of the free phosphine it would be 148°.
 
-So keep the cone, and know its limits. It compares phosphines with each other very well. It does not count to the last percent.
+So keep the cone, and know its limits. It compares phosphines with each other well. It does not count to the last percent.
 
 ::: remark rem:tol-computed-cones (What the models in the hand missed)
-In 2019 two chemists computed the cones again, with the groups placed as they really stand on a metal. For most phosphines the order stayed. But for $\ce{P(OCH3)3}$ they found 153 to 169° and not 107° [@jovercirera2019]. With the model in the hand the three arms had been folded back as far as they go, because the smallest cone was wanted. On a real metal they do not fold back like that. In the problems you will see a measurement that had shown this long before (@exr:tol-two-that-stand-off).
+In 2019 two chemists computed the cones again, with the groups placed as they stand on a metal. For most phosphines the order stayed. But for $\ce{P(OCH3)3}$ they found 153 to 169° and not 107° [@jovercirera2019]. With the model in the hand the three arms had been folded back as far as they go, because the smallest cone was wanted. On a real metal they do not fold back like that. In the problems you will see a measurement that had shown this long before (@exr:tol-two-that-stand-off).
 :::
 
 ::: figure fig:tol-check-cone {fig=i3-06-check-compute-a-cone width=1}

@@ -62,7 +62,7 @@ For @exr:tol-read-the-map: six phosphines with groups of carbon and hydrogen onl
 ::: exercise exr:tol-how-many-fit {level=2 kind=estimation}
 **How many fit?** Three phosphines are drawn in @fig:tol-problem-fit as slices of their cones.
 
-1. Estimate from the slice alone, without a formula, how many of each will stay on one metal.
+1. Estimate from the slice, without a formula, how many of each will stay on one metal.
 2. Now compute the shares, and divide.
 3. The metal is nickel, which has 10 electrons. How many phosphines can it take if it stops at 18?
 4. For which of the three does the crowd decide, and for which the count?
@@ -185,7 +185,7 @@ $$v = k\,c\,\frac{K}{K + [\ce{L}]}$$
 ::: exercise exr:tol-why-nickel {level=3 kind=context}
 **Why nickel?** The ruler of this chapter was made with a substance whose vapour can kill. Today hardly anybody measures a new neighbour in this way.
 
-1. Collect three reasons why nickel with three carbon monoxide was a very good probe. Look for them in @sec:tol-speak.
+1. Collect three reasons why nickel with three carbon monoxide was a good probe. Look for them in @sec:tol-speak.
 2. What does a chemist of today do in its place? Name two ways, and for each one say what has to be shown before its numbers may stand on the old ruler.
 3. A computer gives a parameter for a phosphine that nobody has made. The program was adjusted with the old seventy numbers. In which cases would you trust it, and in which not?
 4. "The numbers of 1970 were won in a dangerous way, so we should not use them." "They are there, so we must use them, so that nobody has to do it again." Which of the two would you defend? Write five sentences.

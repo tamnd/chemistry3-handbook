@@ -6,14 +6,14 @@ All neighbours of this chapter so far give the pair of a phosphorus atom. Is the
 
 ## Carbon with two hands {#sec:tol-two-hands}
 
-Carbon makes four bonds. A carbon atom with only two bonds has four of its electrons in these bonds, two of them its own, and two electrons are left over. Such a thing is called a *carbene*. It is short of a full shell by two, and usually it lives for a very short time, because it grabs the next molecule that comes by. I5 tells more about carbenes as molecules of their own. Here we want one that sits still.
+Carbon makes four bonds. A carbon atom with only two bonds has four of its electrons in these bonds, two of them its own, and two electrons are left over. Such a thing is called a *carbene*. It is short of a full shell by two, and usually it lives for a short time, because it grabs the next molecule that comes by. I5 tells more about carbenes as molecules of their own. Here we want one that sits still.
 
 ::: figure fig:tol-nhc {fig=i3-06-n-heterocyclic-carbene width=1}
 Left the ring from above, with its lone pair. In the middle from the front: the pair lies in the plane of the ring, and across the plane stands an empty cloud with a filled one on each side. Right the ring in a crystal [@cod2227473]. The clouds are sketches.
 :::
 
 ::: definition def:tol-n-heterocyclic-carbene (N-heterocyclic carbene) {lean="none: a name for a family of molecules, with nothing to prove"}
-An [[n-heterocyclic-carbene]] is a ring in which a carbon atom with only two bonds and a lone pair stands between nitrogen atoms. As a neighbour of a metal it gives this pair. Its short name is NHC.
+An **N-heterocyclic carbene** is a ring in which a carbon atom with only two bonds and a lone pair stands between nitrogen atoms. As a neighbour of a metal it gives this pair. Its short name is NHC.
 :::
 
 "Heterocyclic" means a ring that does not consist of carbon only. Here nitrogen is in it.
@@ -81,7 +81,7 @@ For the check: a ruthenium atom with both neighbours. One of the two bonds opens
 
 ::: check chk:tol-which-leaves
 1. Which of the two bonds in @fig:tol-check-leaves opens in the work of the catalyst?
-2. Somebody says: "Of course the phosphine, for its bond is 32 pm longer." What is wrong with this reason?
+2. Somebody says: "The phosphine, for its bond is 32 pm longer." What is wrong with this reason?
 3. How many electrons does the metal lose in the count when the phosphine leaves with its pair?
 4. The carbene in question makes the metal richer. Why does this not push the phosphine out?
 5. Name one thing that nitrogen gives to the carbene carbon and one thing that it takes.

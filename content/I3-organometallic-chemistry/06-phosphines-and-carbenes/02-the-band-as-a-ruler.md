@@ -7,14 +7,14 @@ title: The Band as a Ruler
 $\ce{Ni(CO)3L}$ has three carbon monoxide, and they swing together. For three equal neighbours at one side of a tetrahedron the light finds two bands. In one, with the sign $\mathrm{A_1}$, all three get longer and shorter in step. In the other, with the sign $\mathrm{E}$, they swing against each other. The first stands higher and is a sharp, single line. Tolman took this one.
 
 ::: definition def:tol-electronic-parameter (Electronic parameter) {lean="none: a definition, with nothing to prove"}
-The [[electronic-parameter]] of a neighbour L is the place of the $\mathrm{A_1}$ band of the carbon monoxide in $\ce{Ni(CO)3L}$, in cm⁻¹. A low parameter means that L leaves the metal rich in electrons.
+The **electronic parameter** of a neighbour L is the place of the $\mathrm{A_1}$ band of the carbon monoxide in $\ce{Ni(CO)3L}$, in cm⁻¹. A low parameter means that L leaves the metal rich in electrons.
 :::
 
 It is often called TEP, for Tolman electronic parameter. By 1970 he had it for seventy neighbours [@wikipediatolmanelectronic2026]. The phosphines of this chapter lie between 2056 and 2115.
 
 ## How much is that? {#sec:tol-how-much}
 
-A shift of 55 in a number of 2000 looks small. How much softer does the spring really get? Between two atoms that swing, the stiffness $k$ goes with the *square* of the number, as for each ball on a spring. For carbon monoxide, with the masses of carbon and oxygen put in,
+A shift of 55 on 2000 looks small. How much softer does the spring get? Between two atoms that swing, the stiffness $k$ goes with the *square* of the number, as for each ball on a spring. For carbon monoxide, with the masses of carbon and oxygen put in,
 
 $$k = \left(\frac{\tilde\nu}{49.75\ \mathrm{cm^{-1}}}\right)^2\ \mathrm{N/m}$$ {#eq:tol-stiffness}
 

@@ -16,7 +16,7 @@ The carbenes have a history in which people were nearly there more than once. Br
 
 Papers of today still give the two numbers of Tolman when they present a new neighbour for a metal. Beside them stand newer numbers: a cone from a computed shape [@jovercirera2019], and the share of the room round the metal in a crystal [@hu2021].
 
-What the two old numbers cannot do, you have seen. They describe the phosphine alone, on a metal that is not the metal of the catalyst, and at rest.
+What the two old numbers cannot do, you have seen. They describe one phosphine, on a metal that is not the metal of the catalyst, and at rest.
 
 ## Where it goes
 

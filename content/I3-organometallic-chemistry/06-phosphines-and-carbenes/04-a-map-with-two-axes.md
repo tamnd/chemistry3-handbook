@@ -55,7 +55,7 @@ One, two and three of the same phosphine on a metal, for two points of the map. 
 You can tie two phosphorus atoms together with a short bridge of carbon atoms. Then one molecule holds the metal with two hands, and it is hard to remove, as every chelate is (@def:che-chelate-effect). The bridge does a second thing. It decides how far the two hands can open.
 
 ::: definition def:tol-bite-angle (Bite angle) {lean="none: a definition, with nothing to prove"}
-The [[bite-angle]] of a neighbour with two arms is the angle at the metal between its two holding atoms.
+The **bite angle** of a neighbour with two arms is the angle at the metal between its two holding atoms.
 :::
 
 ::: figure fig:tol-bite {fig=i3-06-two-arms-one-bite width=1}
