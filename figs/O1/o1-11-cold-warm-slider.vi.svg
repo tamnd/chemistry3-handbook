@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o1-11-cold-warm-slider from figs/O1/o1-11-cold-warm-slider.py, function slider; fig:cjg-slider -->
-<metadata id="m3-figure">{"name": "o1-11-cold-warm-slider", "source": "figs/O1/o1-11-cold-warm-slider.py", "function": "slider", "labels": ["fig:cjg-slider"], "sha256": "4d1e061981f9473af8c4db87f4f0c21de67ec744c8ba3d8ddb236cb549b99b65", "kind": "graph", "sidecar": "0b1d7cab87d0fafc9d79665ac14f5dce02d778506a6ba3ab241307cd3096bb63", "alt": "The share of the near product in percent against the time, from a second to a year, on a scale of powers of ten. All curves start near 70 and end near 15. At 40 degrees the fall is over after hours, at 20 degrees after a day, at 0 degrees after weeks."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-cold-warm-slider", "source": "figs/O1/o1-11-cold-warm-slider.py", "function": "slider", "labels": ["fig:cjg-slider"], "sha256": "54b223aa24714143c34e89e7ad3a5be88ca844877f722398f408c2936ec2fe6e", "kind": "graph", "sidecar": "0b1d7cab87d0fafc9d79665ac14f5dce02d778506a6ba3ab241307cd3096bb63", "alt": "The share of the near product in percent against the time, from a second to a year, on a scale of powers of ten. All curves start near 70 and end near 15. At 40 degrees the fall is over after hours, at 20 degrees after a day, at 0 degrees after weeks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

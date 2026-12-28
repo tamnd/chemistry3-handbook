@@ -1,0 +1,11 @@
+key: usgsasbestos2025
+type: report
+title: "Mineral Commodity Summaries 2025: Asbestos"
+publisher: "U.S. Geological Survey"
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-asbestos.pdf
+accessed: 2026-12-28
+open: true
+note: "The makers of chlorine were the only users of asbestos in the United States. Eight works in 2024, and a rule of the EPA of March 2024 that ends it."
+uses:
+  T4/07: "Who still used asbestos in 2024, and when it ends."

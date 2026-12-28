@@ -27,7 +27,7 @@ chbFigure("lay-the-line", (function () {
       [0, 100].forEach(function (y) {
         out.push('<path d="M' + LEFT + " " + low(y).toFixed(1) + "H" + (W - 14) + '" style="stroke:' + (y ? "#CBD5E1" : INK) + ';stroke-width:0.8"/>', word(LEFT - 6, low(y) + 4, String(y), "end"));
       });
-      out.push(word(8, 18, vi ? "nhiệt tỏa ra trong nước, kJ/mol" : "heat given out in water, kJ/mol", "start"), word(8, 262, vi ? "ở trên đường, kJ/mol" : "above the line, kJ/mol", "start"));
+      out.push(word(8, 18, vi ? "nhiệt toả ra trong nước, kJ/mol" : "heat given out in water, kJ/mol", "start"), word(8, 262, vi ? "cao hơn đường kẻ, kJ/mol" : "above the line, kJ/mol", "start"));
       out.push('<polyline points="' + [0, 5, 10].map(function (n) { return across(n) + "," + up(line(v, n)).toFixed(1); }).join(" ") + '" style="fill:none;stroke:' + INK + ';stroke-width:2"/>');
       ROW.forEach(function (r) {
         var x = across(r[1]), over = r[2] - line(v, r[1]), y = low(Math.max(over, 0)), size = Math.abs(low(over) - low(0));

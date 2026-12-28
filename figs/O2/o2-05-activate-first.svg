@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-05-activate-first from figs/O2/o2-05-activate-first.py, function lift; fig:acy-activate -->
-<metadata id="m3-figure">{"name": "o2-05-activate-first", "source": "figs/O2/o2-05-activate-first.py", "function": "lift", "labels": ["fig:acy-activate"], "sha256": "af7b158fffd7db6836bc4cae799baf653a2527e618584538dd1386a62658322d", "kind": "drawing", "alt": "Two panels, in the flask and in the cell. In each an acid R-COOH stands on a low step. An arrow leads up to a high step with R-CO-Z, and from there an arrow leads down to an amide on a step below the acid. In the flask Z is a group that leaves well, and a reactive substance pays. In the cell Z is a phosphate group or a sulfur atom, and ATP pays."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-activate-first", "source": "figs/O2/o2-05-activate-first.py", "function": "lift", "labels": ["fig:acy-activate"], "sha256": "147c75648c5babc802ded1a9696cc29514896241aa8a8f0c1455f916b2785cc2", "kind": "drawing", "alt": "Two panels, in the flask and in the cell. In each an acid R-COOH stands on a low step. An arrow leads up to a high step with R-CO-Z, and from there an arrow leads down to an amide on a step below the acid. In the flask Z is a group that leaves well, and a reactive substance pays. In the cell Z is a phosphate group or a sulfur atom, and ATP pays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

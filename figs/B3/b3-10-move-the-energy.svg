@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-10-move-the-energy from figs/B3/b3-10-move-the-energy.py, function move_energy; fig:swi-move-the-energy -->
-<metadata id="m3-figure">{"name": "b3-10-move-the-energy", "source": "figs/B3/b3-10-move-the-energy.py", "function": "move_energy", "labels": ["fig:swi-move-the-energy"], "sha256": "b72a3f617f4a1ae90415b0d4b6aa8a35b7200005a4f0210a5ad6ebef36206d79", "kind": "graph", "alt": "Three curves against the energy from 5 to 20 RT. The share of the empty state falls from 95 percent to zero, that of the repressor rises from zero to nearly 100 percent, and both are equal near 13 RT. The share of the polymerase is small and falls too."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-move-the-energy", "source": "figs/B3/b3-10-move-the-energy.py", "function": "move_energy", "labels": ["fig:swi-move-the-energy"], "sha256": "4101708bf39335094dac7a777862f60b438030368329863df1d4f3841a023e74", "kind": "graph", "alt": "Three curves against the energy from 5 to 20 RT. The share of the empty state falls from 95 percent to zero, that of the repressor rises from zero to nearly 100 percent, and both are equal near 13 RT. The share of the polymerase is small and falls too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

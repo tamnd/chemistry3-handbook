@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-12-trick-with-an-electron from figs/I2/i2-12-electrons.py, function trick; fig:exg-trick -->
-<metadata id="m3-figure">{"name": "i2-12-trick-with-an-electron", "source": "figs/I2/i2-12-electrons.py", "function": "trick", "labels": ["fig:exg-trick"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "mechanism", "sidecar": "464cac4c33a610aeb5125f5af59cecc67068b82868e92b2f95ab05f783270088", "alt": "Three steps. 1: a slow chromium(III) ion with six old ligands meets a chromium(II) ion, and an electron goes over. 2: the first ion is chromium(II) now and fast, and has changed all its ligands. 3: it gives the electron to the next chromium(III) ion and is slow again, with new ligands."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-trick-with-an-electron", "source": "figs/I2/i2-12-electrons.py", "function": "trick", "labels": ["fig:exg-trick"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "mechanism", "sidecar": "b52e4b42b67f8a22d6d32f14659b66ac3dd4a0267adace3ef1d9d4b21754e277", "alt": "Three steps. 1: a slow chromium(III) ion with six old ligands meets a chromium(II) ion, and an electron goes over. 2: the first ion is chromium(II) now and fast, and has changed all its ligands. 3: it gives the electron to the next chromium(III) ion and is slow again, with new ligands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

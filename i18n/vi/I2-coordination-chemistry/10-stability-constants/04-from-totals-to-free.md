@@ -51,7 +51,7 @@ Bước nào cũng được lợi như nhau: hai lần. Mười bước thành 1
 
 *Chia đôi* cho $[\ce{NH3}] = 0{,}0646$ mol/L.
 
-*Các phần* ở nồng độ này, theo @der:stb-share-of-each, từ 0 đến 6 ammonia: 0,0, 0,9, 10,7, 37,0, 37,0, 13,4 và 0,9 phần trăm.
+*Các phần* ở nồng độ này, theo @der:stb-share-of-each, từ 0 đến 6 ammonia: 0,0; 0,9; 10,7; 37,0; 37,0; 13,4 và 0,9 phần trăm.
 
 *Số trung bình.* $\bar n = 0{,}009 + 2 \times 0{,}107 + 3 \times 0{,}370 + 4 \times 0{,}370 + 5 \times 0{,}134 + 6 \times 0{,}009 = 3{,}54$.
 
@@ -89,7 +89,7 @@ Năm 1931, Bjerrum dùng chất khí. Trên một dung dịch ammonia, trong kh�
 Năm 1941, ông công bố một cách nhanh hơn, và nó trở thành cách thường dùng [@wikipediastability2026]. Phần lớn phối tử nhận proton cũng như nhận ion kim loại. Vậy acid là bạn ghép thứ hai của phối tử, và điện cực thuỷ tinh cho biết còn lại bao nhiêu acid. Nếu bạn biết phối tử giữ proton của nó chặt đến đâu, bạn có thể từ pH tính ra lượng tự do.
 
 ::: figure fig:stb-glass-electrode {fig=i2-10-glass-electrode-finds-beta width=1}
-Kẽm(II) với en. Điểm: mười lăm dòng đầu của một bảng năm 1945, mỗi điểm lấy từ một số pH. Đường: tính từ ba hằng số, $\log K$ là 5,92, 5,15 và 1,86. Đường cong dừng chờ ở số hai, vì en thứ ba được giữ lỏng hơn hẳn [@bjerrum1945].
+Kẽm(II) với en. Điểm: mười lăm dòng đầu của một bảng năm 1945, mỗi điểm lấy từ một số pH. Đường: tính từ ba hằng số, $\log K$ là 5,92; 5,15 và 1,86. Đường cong dừng chờ ở số hai, vì en thứ ba được giữ lỏng hơn hẳn [@bjerrum1945].
 :::
 
 Hãy nhìn đoạn nằm ngang. Đường cong lên đến hai, nghỉ, rồi lại lên. Không cần tính gì, bạn cũng thấy hằng số thứ ba cách xa hằng số thứ hai. Và hãy đếm: có mười lăm điểm mà chỉ có ba hằng số, nên đường này đã có thể trượt khỏi phần lớn các điểm. Nó không trượt, và đó là bằng chứng cho các bước.

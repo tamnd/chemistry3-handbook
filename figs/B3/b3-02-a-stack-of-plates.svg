@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure b3-02-a-stack-of-plates from figs/B3/b3-02-a-stack-of-plates.py, function stack_of_plates; fig:dhm-stack-of-plates -->
-<metadata id="m3-figure">{"name": "b3-02-a-stack-of-plates", "source": "figs/B3/b3-02-a-stack-of-plates.py", "function": "stack_of_plates", "labels": ["fig:dhm-stack-of-plates"], "sha256": "7f4a31bf549bb76c44c840866ce2a01f71ba6621c821ce0a504b0cd18f3baf67", "kind": "structure", "alt": "Left, four thick plates lie on each other without a gap, each turned a little against the one below, with a line of orange balls on each side. An arrow marks 0.33 nanometres from plate to plate. Right, the same stack along its axis: the plates make a fan, and an arc marks 34 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-a-stack-of-plates", "source": "figs/B3/b3-02-a-stack-of-plates.py", "function": "stack_of_plates", "labels": ["fig:dhm-stack-of-plates"], "sha256": "3e297dc914958114713d7e1650b8f1c943da994cf07014b801e078fb1aa78b12", "kind": "structure", "alt": "Left, four thick plates lie on each other without a gap, each turned a little against the one below, with a line of orange balls on each side. An arrow marks 0.33 nanometres from plate to plate. Right, the same stack along its axis: the plates make a fan, and an arc marks 34 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

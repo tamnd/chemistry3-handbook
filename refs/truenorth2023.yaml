@@ -1,0 +1,14 @@
+key: truenorth2023
+type: report
+title: "Comparative Life Cycle Assessment of Hand Drying Systems: Excel Hand Dryers and Paper Towel Systems"
+authors:
+  - "Julissa Freund"
+  - "Cher Xue"
+publisher: "TrueNorth Collective, for Excel Dryer"
+year: 2023
+url: https://www.exceldryer.com/wp-content/uploads/2023/07/Excel-Hand-Dryer-Life-Cycle-Assessment-LCA.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in the parts on the unit, the inputs and the results."
+uses:
+  T3/11: "The same dryer in a second report, paid for by another firm."

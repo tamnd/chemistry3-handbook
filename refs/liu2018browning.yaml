@@ -11,3 +11,5 @@ doi: 10.3390/molecules24010056
 url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6337542/"
 open: true
 note: "Volume 24 has the year 2019 and the article came out on 24 December 2018. Figure 8 has the absorbance at 420 nm against the pH at the start. We read the numbers from the figure. CC BY 4.0."
+uses:
+  E3/05: "More base gives more brown, measured at 420 nm."

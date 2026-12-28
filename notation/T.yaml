@@ -696,6 +696,30 @@ symbols:
     concept: biomass-feedstock
     volume: T3/07-carbon-that-grows
     local: true
+  - latex: a
+    macro: ""
+    meaning: "input into a store for each day, in T3 Chapter 8"
+    concept: design-for-degradation
+    volume: T3/08-designed-to-disappear
+    local: true
+  - latex: S
+    macro: ""
+    meaning: "mass in a store such as the mud of a river"
+    concept: design-for-degradation
+    volume: T3/08-designed-to-disappear
+    local: true
+  - latex: S_\infty
+    macro: ""
+    meaning: "store in the end, when the input and the loss are equal"
+    concept: design-for-degradation
+    volume: T3/08-designed-to-disappear
+    local: true
+  - latex: \theta
+    macro: ""
+    meaning: "temperature in degrees Celsius"
+    concept: design-for-degradation
+    volume: T3/08-designed-to-disappear
+    local: true
   - latex: t_{1/2}
     macro: ""
     meaning: "half-life, always with the place and the temperature"

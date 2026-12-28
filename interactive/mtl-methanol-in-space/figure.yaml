@@ -1,0 +1,43 @@
+# T4, chapter 12. Two molecules of methanol with a hydrogen bond. The shape of each is that of structures/methanol.yaml. The place of the
+# second one is a model: 0.28 nm from oxygen to oxygen on the line of the bond O-H, and its other two bonds lean away as in a
+# tetrahedron, as in figs/T4/t4-12-methanol-in-space.py, which makes the still picture. The numbers of the places are in angstroms.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: far
+    label: {en: "From oxygen to oxygen", vi: "Từ oxy đến oxy"}
+    unit: "nm"
+    digits: 2
+  - key: seen
+    label: {en: "The same on the page", vi: "Khoảng cách ấy trên hình"}
+    unit: "nm"
+    digits: 2
+say:
+  side:
+    en: "The hydrogen atom of one oxygen points to the other oxygen. O, H and O stand on one line."
+    vi: "Nguyên tử hydro của oxy này hướng về oxy kia. O, H và O nằm trên một đường thẳng."
+  turned:
+    en: "The bond has the same length as before. You only see it from another side."
+    vi: "Liên kết vẫn dài như cũ. Bạn chỉ nhìn nó từ một phía khác."
+  along:
+    en: "Now you look along the hydrogen bond, and one molecule hides the other."
+    vi: "Bây giờ bạn nhìn dọc theo liên kết hydro, và phân tử này che phân tử kia."
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {far: 0.28, seen: 0.28, say: side}
+  - in: {turn: 60, tilt: 10}
+    out: {far: 0.28, seen: 0.14619520152485957, say: turned}
+  - in: {turn: 90, tilt: 0}
+    out: {far: 0.28, seen: 0, say: along}

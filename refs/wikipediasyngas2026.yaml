@@ -1,0 +1,11 @@
+key: wikipediasyngas2026
+type: web
+title: "Syngas"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Syngas
+accessed: 2026-12-28
+open: true
+note: "Read for the names of the gas and the ways to take carbon dioxide out of it."
+uses:
+  T4/03: "How the carbon dioxide is taken out of the gas."

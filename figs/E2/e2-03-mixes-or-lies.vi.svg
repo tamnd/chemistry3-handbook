@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-03-mixes-or-lies from figs/E2/e2-03-height.py, function mixes; fig:atm-mixes -->
-<metadata id="m3-figure">{"name": "e2-03-mixes-or-lies", "source": "figs/E2/e2-03-height.py", "function": "mixes", "labels": ["fig:atm-mixes"], "sha256": "00304ec858f351e629da7f65fc0f2a98939c6742ff1cf3dc7d625a31f3b0a8b3", "kind": "story", "sidecar": "3b6eb2d777cfaa250d8389e10bc82586d13c1a0c21f537ccc0f3141629909068", "alt": "Two panels. Left cold air lies above warm air: a parcel of 20 degrees is pushed up, comes to 19.0 degrees, the air around it has 18.8, and an arrow leads on upward. Right warm air lies above: the parcel has 19.0 degrees, the air around it 21, and an arrow leads back down."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-mixes-or-lies", "source": "figs/E2/e2-03-height.py", "function": "mixes", "labels": ["fig:atm-mixes"], "sha256": "00304ec858f351e629da7f65fc0f2a98939c6742ff1cf3dc7d625a31f3b0a8b3", "kind": "story", "sidecar": "a0b12bda6f31dbdf94bc9f203674babde95e5c5501082afd8c00caa56d4079d1", "alt": "Two panels. Left cold air lies above warm air: a parcel of 20 degrees is pushed up, comes to 19.0 degrees, the air around it has 18.8, and an arrow leads on upward. Right warm air lies above: the parcel has 19.0 degrees, the air around it 21, and an arrow leads back down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

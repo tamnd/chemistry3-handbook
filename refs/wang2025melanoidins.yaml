@@ -1,0 +1,15 @@
+key: wang2025melanoidins
+type: article
+authors: [Yuanhui Wang, Yixian Zhao, Boyu Li, Yueying Yang, Chenyu Ning, Xiaokang Wang, Qidong Zhang, Guobi Chai, Chunqiang Yang]
+title: "Molecular structure characteristics and pyrolytic volatiles of hydrosoluble colored fractions from three melanoidins"
+journal: "Scientific Reports"
+volume: 15
+number: "1"
+pages: "17392"
+year: 2025
+doi: 10.1038/s41598-025-02108-6
+url: https://doi.org/10.1038/s41598-025-02108-6
+open: true
+note: "Separates brown polymers from three mixtures of a sugar and an amino acid. The licence is CC BY-NC-ND, so we cite single values only. Read as the open full text of Europe PMC on 2026-12-28."
+uses:
+  E3/05: "The size of brown polymers, and that their structure is known only in parts."

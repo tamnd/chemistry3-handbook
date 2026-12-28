@@ -1,0 +1,56 @@
+# T3, chapter 11. Two results with log-normal spread. The middle of A is 1, the middle of B is the ratio. Both have the same spread s of ln x, and
+# a part c of the variance is common to both. B is larger with the chance Phi(ln(ratio) / (s sqrt(2 (1 - c)))). Still picture: figs/T3/t3-11-fpr-how-often-wins-b.py.
+inputs:
+  - key: ratio
+    label: {en: "Middle of B divided by middle of A", vi: "Trung vị của B chia cho trung vị của A"}
+    min: 1
+    max: 3
+    step: 0.05
+    start: 1.5
+  - key: spread
+    label: {en: "Spread of each, on the logarithm", vi: "Độ phân tán của mỗi bên, theo logarit"}
+    min: 0.1
+    max: 0.6
+    step: 0.05
+    start: 0.3
+  - key: common
+    label: {en: "Shared part of the variance, percent", vi: "Phần phương sai chung, phần trăm"}
+    min: 0
+    max: 90
+    step: 10
+    start: 0
+readout:
+  - key: larger
+    label: {en: "B is larger", vi: "B lớn hơn"}
+    unit: "of 100"
+    digits: 0
+  - key: loser
+    label: {en: "B is smaller", vi: "B nhỏ hơn"}
+    unit: "of 100"
+    digits: 0
+say:
+  same:
+    en: "Fewer than 75 of 100: write about the same."
+    vi: "Dưới 75 trên 100: hãy viết là gần như nhau."
+  probably:
+    en: "B is probably larger. Name the input that could turn it over."
+    vi: "B có lẽ lớn hơn. Hãy nêu đầu vào có thể đảo ngược kết quả."
+  sure:
+    en: "B is larger, with this unit, this line and these ranges."
+    vi: "B lớn hơn, với đơn vị này, ranh giới này và các khoảng này."
+# From Python with math.erf, and a second time by counting 200,000 pairs of random draws (figs/T3/_t3_11.py).
+checks:
+  - in: {ratio: 1, spread: 0.3, common: 0}
+    out: {larger: 50.0000000000, loser: 50.0000000000, say: same}
+  - in: {ratio: 1.1, spread: 0.3, common: 0}
+    out: {larger: 58.8873536277, loser: 41.1126463723, say: same}
+  - in: {ratio: 1.5, spread: 0.3, common: 0}
+    out: {larger: 83.0385669272, loser: 16.9614330728, say: probably}
+  - in: {ratio: 2, spread: 0.3, common: 0}
+    out: {larger: 94.8845748032, loser: 5.1154251968, say: probably}
+  - in: {ratio: 1.1, spread: 0.3, common: 80}
+    out: {larger: 69.2281856925, loser: 30.7718143075, say: same}
+  - in: {ratio: 3, spread: 0.1, common: 90}
+    out: {larger: 100.0000000000, loser: 0.0000000000, say: sure}
+  - in: {ratio: 1.05, spread: 0.6, common: 0}
+    out: {larger: 52.2926451317, loser: 47.7073548683, say: same}

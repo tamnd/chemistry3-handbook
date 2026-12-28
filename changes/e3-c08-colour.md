@@ -1,0 +1,1 @@
+- Added: E3 Chapter 8, Colour: why meat is purple, red, brown and pink, why beans turn olive, the pigments of cabbage, carrot and beetroot, how long a colour lasts, a home lab with six cups and a data lab with red cabbage.

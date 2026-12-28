@@ -1,0 +1,13 @@
+key: franco2015
+type: article
+authors: [André L. C. Franco, Maurício R. Cherubin, Paulo S. Pavinato, Carlos E. P. Cerri, Johan Six, Christian A. Davies, Carlos C. Cerri]
+title: "Soil carbon, nitrogen and phosphorus changes under sugarcane expansion in Brazil"
+journal: "Science of the Total Environment"
+volume: "515-516"
+year: 2015
+pages: "30-38"
+doi: 10.1016/j.scitotenv.2015.02.025
+open: false
+note: "Only the abstract was read. Three rows of fields: forest or savanna, pasture, cane. The rate of 1.3 tonnes belongs to the change from pasture to cane, over 20 years."
+uses:
+  T3/07: "After the change from pasture to cane a soil lost 1.3 tonnes of carbon on a hectare each year for 20 years."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure b3-07-parts-come-and-go from figs/B3/b3-07-parts-come-and-go.py, function parts_come_and_go; fig:rnp-parts -->
-<metadata id="m3-figure">{"name": "b3-07-parts-come-and-go", "source": "figs/B3/b3-07-parts-come-and-go.py", "function": "parts_come_and_go", "labels": ["fig:rnp-parts"], "sha256": "2ded1467d778d1337b29d6dc8bd3a9cfa8065ae467b4a5e1c77b141dcb78ae12", "kind": "drawing", "alt": "Five frames. In the first one U1 sits at the first border and U2 at the letter A. In the second one U4, U5 and U6 have come. In the third one U1 and U4 go away. In the fourth one U2, U5 and U6 hold the intron, which has become a noose. In the fifth one the message is free and all parts go apart."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-parts-come-and-go", "source": "figs/B3/b3-07-parts-come-and-go.py", "function": "parts_come_and_go", "labels": ["fig:rnp-parts"], "sha256": "459c668cbf34a12837c69af41cf216b19dde0ec3e9f282581a5fddb5cf66f729", "kind": "drawing", "alt": "Five frames. In the first one U1 sits at the first border and U2 at the letter A. In the second one U4, U5 and U6 have come. In the third one U1 and U4 go away. In the fourth one U2, U5 and U6 hold the intron, which has become a noose. In the fifth one the message is free and all parts go apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

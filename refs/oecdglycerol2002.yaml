@@ -1,0 +1,11 @@
+key: oecdglycerol2002
+type: report
+title: "Glycerol (CAS 56-81-5)"
+publisher: "OECD, Screening Information Dataset"
+year: 2002
+url: "https://hpvchemicals.oecd.org/ui/handler.axd?id=4b0a2d87-3183-40d4-84f5-0e118c647b19"
+accessed: 2026-12-28
+open: true
+note: "Report for a meeting in March 2002. Read in parts: the lines on degradation."
+uses:
+  T3/08: "92 percent after 30 days, and the window of ten days kept."

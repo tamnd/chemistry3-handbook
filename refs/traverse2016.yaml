@@ -1,13 +1,14 @@
 key: traverse2016
 type: article
-authors: ["C. C. Traverse", "H. Ochman"]
+authors: ["Charles C. Traverse", "Howard Ochman"]
 title: "Conserved rates and patterns of transcription errors across bacterial growth states and lifestyles"
 journal: "Proceedings of the National Academy of Sciences"
 volume: "113"
 year: 2016
 pages: "3311-3316"
 doi: 10.1073/pnas.1525329113
-open: false
-note: "Only the abstract was read."
+open: true
+note: "Read in parts. A correction was printed in the same volume, page E4257. Only the abstract was read."
 uses:
+  B3/06: "How many wrong letters a message has, in three bacteria."
   B3/09: "Errors in copying to RNA: 2.3 to 5.2 in 100,000 letters."

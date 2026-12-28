@@ -1,5 +1,5 @@
 # T4, chapter 9. The share of ethane that is ethene at equilibrium: K = x^2 P / ((1 - x)(1 + n + x)), P in bar, n molecules of steam for each ethane.
-# K from the heats of formation and entropies of the NIST WebBook and constant heat capacities. The check values come from figs/T4/_t4_09.py, which
+# K from the heats of formation and entropies of thermo/nbs270.yaml and the heat capacities of the NIST WebBook, which follow the temperature. The check values come from figs/T4/_t4_09.py, which
 # finds the root by halving. The still picture is figs/T4/t4-09-how-far-ethane-goes.py.
 inputs:
   - key: t
@@ -42,18 +42,18 @@ say:
     vi: "Phần lớn ethane có thể thành ethene. Hình không cho biết nhanh hay chậm, cũng không cho biết còn chất nào khác."
 checks:
   - in: {t: 850, p: 2, n: 1}
-    out: {share: 85.37931315, dry: 79.74824849, gain: 5.631064661, say: hot}
+    out: {share: 79.7215317, dry: 72.69117514, gain: 7.030356559, say: hot}
   - in: {t: 850, p: 2, n: 0}
-    out: {share: 79.74824849, dry: 79.74824849, gain: 0, say: hot}
+    out: {share: 72.69117514, dry: 72.69117514, gain: 0, say: hot}
   - in: {t: 500, p: 2, n: 0}
-    out: {share: 3.53794223, dry: 3.53794223, gain: 0, say: cold}
+    out: {share: 3.258645069, dry: 3.258645069, gain: 0, say: cold}
   - in: {t: 700, p: 2, n: 1}
-    out: {share: 44.14275238, dry: 35.3586689, gain: 8.78408347, say: middle}
+    out: {share: 38.98833584, dry: 30.7260002, gain: 8.262335644, say: middle}
   - in: {t: 850, p: 1, n: 0}
-    out: {share: 88.17538813, dry: 88.17538813, gain: 0, say: hot}
+    out: {share: 83.15302913, dry: 83.15302913, gain: 0, say: hot}
   - in: {t: 1000, p: 1, n: 4}
-    out: {share: 99.33047821, dry: 98.02653273, gain: 1.303945478, say: hot}
+    out: {share: 98.81469324, dry: 96.55231654, gain: 2.262376703, say: hot}
   - in: {t: 600, p: 5, n: 0.5}
-    out: {share: 9.977000399, dry: 8.285119321, gain: 1.691881078, say: cold}
+    out: {share: 8.889067047, dry: 7.367869444, gain: 1.521197603, say: cold}
   - in: {t: 780, p: 2, n: 2}
-    out: {share: 74.73588637, dry: 60.91443441, gain: 13.82145196, say: hot}
+    out: {share: 68.41878638, dry: 53.56304864, gain: 14.85573774, say: middle}

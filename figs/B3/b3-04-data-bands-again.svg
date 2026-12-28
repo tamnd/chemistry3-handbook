@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure b3-04-data-bands-again from figs/B3/b3-04-data-bands-again.py, function data_bands; fig:rpl-data-bands -->
-<metadata id="m3-figure">{"name": "b3-04-data-bands-again", "source": "figs/B3/b3-04-data-bands-again.py", "function": "data_bands", "labels": ["fig:rpl-data-bands"], "sha256": "0a25ea3afef799d3fe522a6808515e40651059a33234cef1a951c9fea8d58a0c", "kind": "graph", "alt": "A falling curve for the heavy band from 0 to 1 generation and another one for the middle band from 1 to 5. Two circles and two crosses lie on the first curve. Five pairs lie near the second one, the first two a little below and the last three a little above it."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-data-bands-again", "source": "figs/B3/b3-04-data-bands-again.py", "function": "data_bands", "labels": ["fig:rpl-data-bands"], "sha256": "5f6c1d0988d52d1484d230895bd6eeb73ee67b9c9ed7cb9f815637c9ed6230af", "kind": "graph", "alt": "A falling curve for the heavy band from 0 to 1 generation and another one for the middle band from 1 to 5. Two circles and two crosses lie on the first curve. Five pairs lie near the second one, the first two a little below and the last three a little above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

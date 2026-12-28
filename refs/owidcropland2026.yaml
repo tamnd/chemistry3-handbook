@@ -1,0 +1,11 @@
+key: owidcropland2026
+type: web
+title: "Cropland area"
+publisher: "Our World in Data"
+year: 2026
+url: "https://ourworldindata.org/grapher/cropland-area"
+accessed: 2026-12-28
+open: true
+note: "The table of the chart. World, 2024: 1.588 billion hectares. Data of the Food and Agriculture Organization."
+uses:
+  T3/07: "The cropland of the world in 2024."

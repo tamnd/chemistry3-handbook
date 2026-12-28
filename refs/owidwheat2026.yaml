@@ -9,3 +9,4 @@ open: true
 note: "Numbers of the Food and Agriculture Organization and others. World, 2024: 3.637 tons to the hectare."
 uses:
   F6/12: "The wheat of a hectare in 2024."
+  T3/07: "The wheat of a hectare in 2024, for the straw."

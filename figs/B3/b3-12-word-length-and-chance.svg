@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-12-word-length-and-chance from figs/B3/b3-12-word-length-and-chance.py, function word_length; fig:pcr-word-length -->
-<metadata id="m3-figure">{"name": "b3-12-word-length-and-chance", "source": "figs/B3/b3-12-word-length-and-chance.py", "function": "word_length", "labels": ["fig:pcr-word-length"], "sha256": "ed93a99e1efa8f0524ef64a8e3b717679471885fea0cb4c637db09230429ef07", "kind": "graph", "alt": "Matches by chance on a log scale against the length of the word, from 10 to 20 letters. The points fall on a straight line, from 5800 at 10 letters to one in 180 at 20 letters. A dashed line at one match is crossed between 16 and 17 letters."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-word-length-and-chance", "source": "figs/B3/b3-12-word-length-and-chance.py", "function": "word_length", "labels": ["fig:pcr-word-length"], "sha256": "6dbc73f25033a32193ec97f9955dc5c7ce677cf6b6fe062d41b7c150c6c38320", "kind": "graph", "alt": "Matches by chance on a log scale against the length of the word, from 10 to 20 letters. The points fall on a straight line, from 5800 at 10 letters to one in 180 at 20 letters. A dashed line at one match is crossed between 16 and 17 letters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

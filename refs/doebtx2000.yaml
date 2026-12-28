@@ -1,0 +1,11 @@
+key: doebtx2000
+type: report
+title: "Energy and Environmental Profile of the U.S. Chemical Industry, Chapter 4: The BTX Chain"
+publisher: U.S. Department of Energy, Office of Industrial Technologies
+year: 2000
+url: https://www1.eere.energy.gov/manufacturing/resources/chemicals/pdfs/profile_chap4.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the tonnes of benzene, toluene and the xylenes and of their products in the United States in 1997. BTX is short for the three."
+uses:
+  T4/02: "The tonnes of cumene, phenol and propanone in 1997."

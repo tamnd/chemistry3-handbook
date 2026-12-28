@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure b3-03-three-views-nucleosome from figs/B3/b3-03-three-views-nucleosome.py, function three_views; fig:pkg-three-views -->
-<metadata id="m3-figure">{"name": "b3-03-three-views-nucleosome", "source": "figs/B3/b3-03-three-views-nucleosome.py", "function": "three_views", "labels": ["fig:pkg-three-views"], "sha256": "fcf31996be342f6dcfeba4b3758c23c9e4634de5b89af88364807f18ea3691af", "kind": "three-views", "alt": "Three panels. For the eye: a cell under the microscope with a grey ball in it, the nucleus. The molecule: DNA in two turns round a bead of eight proteins. On paper: 146 pairs, 1.67 turns to the left, 292 minus and 146 plus."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-three-views-nucleosome", "source": "figs/B3/b3-03-three-views-nucleosome.py", "function": "three_views", "labels": ["fig:pkg-three-views"], "sha256": "27b5d8d4e9f5627f40fe8fb107037e3b919aaa50a667a9404f7edd252dab8ea8", "kind": "three-views", "alt": "Three panels. For the eye: a cell under the microscope with a grey ball in it, the nucleus. The molecule: DNA in two turns round a bead of eight proteins. On paper: 146 pairs, 1.67 turns to the left, 292 minus and 146 plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

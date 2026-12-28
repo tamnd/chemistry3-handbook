@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t4-09-flame-or-current from figs/T4/t4-09-flame-or-current.py, function views; fig:crk-flame-or-current -->
-<metadata id="m3-figure">{"name": "t4-09-flame-or-current", "source": "figs/T4/t4-09-flame-or-current.py", "function": "views", "labels": ["fig:crk-flame-or-current"], "sha256": "9853430bc0c98ef443cdf1d03f184db11fd5661c1e6fb5a16cbb78e6715a3389", "kind": "graph", "alt": "Above, the same tube over a row of flames and inside an electric coil. Below, five bars of carbon dioxide for the heat of one tonne of ethene: 0.27 tonnes with a flame of methane, and with electricity 1.36 from coal, 0.54 from gas, 0.41 from a mixture and 0.01 from wind or sun."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-flame-or-current", "source": "figs/T4/t4-09-flame-or-current.py", "function": "views", "labels": ["fig:crk-flame-or-current"], "sha256": "f40351df55cc6da83ed5b668f594e89544421b4ff023c31ae458cd71f6fea8e0", "kind": "graph", "alt": "Above, the same tube over a row of flames and inside an electric coil. Below, five bars of carbon dioxide for the heat of one tonne of ethene: 0.27 tonnes with a flame of methane, and with electricity 1.36 from coal, 0.54 from gas, 0.41 from a mixture and 0.01 from wind or sun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

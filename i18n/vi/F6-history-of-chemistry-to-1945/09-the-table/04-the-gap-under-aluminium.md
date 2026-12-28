@@ -97,14 +97,14 @@ Vì thế việc nghi ngờ indium và lời dự báo cho chỗ trống đi cù
 
 ## Nó sẽ được tìm ra bằng cách nào? {#sec:crd-how-found}
 
-Một con số khối lượng riêng giúp được bạn khi bạn đã có kim loại. Nhưng tìm ở đâu? Mendeleev thêm một câu rất dễ bỏ sót. Kẽm dễ hoá hơi hơn magnesium, nguyên tố ngồi trên nó. Vậy kim loại bên cạnh kẽm hẳn phải dễ hoá hơi hơn nhôm. Mà thứ gì dễ hoá hơi thì cho thấy rõ màu của nó trong ngọn lửa. Vì vậy ông chờ đợi rằng nó sẽ được tìm ra bằng kính quang phổ [@mendeleev1897, page 90].
+Một con số khối lượng riêng giúp được bạn khi bạn đã có kim loại. Nhưng tìm ở đâu? Mendeleev thêm một câu rất dễ bỏ sót. Kẽm dễ hoá hơi hơn magnesium, nguyên tố ngồi trên nó. Vậy kim loại bên cạnh kẽm hẳn phải dễ hoá hơi hơn nhôm. Mà thứ gì dễ hoá hơi thì cho thấy rõ màu của nó trong ngọn lửa. Vì vậy ông dự đoán rằng nó sẽ được tìm ra bằng kính quang phổ [@mendeleev1897, page 90].
 
 Ông còn đặt tên cho nó. Ông lấy từ tiếng Phạn *eka*, nghĩa là một, và gọi nó là *ekaaluminium*: một chỗ sau nhôm. Các chỗ trống dưới boron và silicon thành *ekaboron* và *ekasilicon*.
 
 Rồi ông phải chờ. Một lời dự báo không còn cần đến ý kiến của tác giả nữa. Nó nằm trong ngăn kéo của thư viện, và ai cũng có thể lấy nó ra để đặt một kim loại bên cạnh.
 
 ::: check chk:crd-other-gap
-@fig:crd-check-other-gap cho thấy chỗ trống dưới silicon cùng các hàng xóm. Bạn chờ đợi trọng lượng nào theo hàng, và trọng lượng nào theo cột? Dải số rộng hay hẹp?
+@fig:crd-check-other-gap cho thấy chỗ trống dưới silicon cùng các hàng xóm. Bạn dự đoán trọng lượng nào theo hàng, và trọng lượng nào theo cột? Dải số rộng hay hẹp?
 :::
 
 ::: figure fig:crd-check-other-gap {fig=f6-09-check-other-gap width=0.9}
