@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i3-13-opening-three-peaks from figs/I3/i3-13-curves.py, function opening; fig:mts-opening -->
-<metadata id="m3-figure">{"name": "i3-13-opening-three-peaks", "source": "figs/I3/i3-13-curves.py", "function": "opening", "labels": ["fig:mts-opening"], "sha256": "6c00fe526dea2497f3a5b83627e141f57ac26c187c589867fe3e950c0e1d4e38", "kind": "graph", "alt": "Three groups of three bars, the shares of chains with 9, 10 and 11 carbon atoms. After 7 minutes 25, 52 and 23 percent. After 14 minutes 24, 53 and 24 percent. After a day 24, 52 and 24 percent."}</metadata>
+<metadata id="m3-figure">{"name": "i3-13-opening-three-peaks", "source": "figs/I3/i3-13-curves.py", "function": "opening", "labels": ["fig:mts-opening"], "sha256": "943176915e00d5377d2e3e3f2beba9a44c4edf2e34647c74b05a3632203cd11c", "kind": "graph", "alt": "Three groups of three bars, the shares of chains with 9, 10 and 11 carbon atoms. After 7 minutes 25, 52 and 23 percent. After 14 minutes 24, 53 and 24 percent. After a day 24, 52 and 24 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

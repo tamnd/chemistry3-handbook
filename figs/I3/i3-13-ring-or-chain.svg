@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-13-ring-or-chain from figs/I3/i3-13-curves.py, function ring_chain; fig:mts-ring-chain -->
-<metadata id="m3-figure">{"name": "i3-13-ring-or-chain", "source": "figs/I3/i3-13-curves.py", "function": "ring_chain", "labels": ["fig:mts-ring-chain"], "sha256": "6c00fe526dea2497f3a5b83627e141f57ac26c187c589867fe3e950c0e1d4e38", "kind": "graph", "alt": "The share of rings against the concentration in multiples of the effective molarity, from one hundredth to one hundred. It falls from 99 percent over 91 at one tenth, 50 at one and 9 at ten to 1 percent."}</metadata>
+<metadata id="m3-figure">{"name": "i3-13-ring-or-chain", "source": "figs/I3/i3-13-curves.py", "function": "ring_chain", "labels": ["fig:mts-ring-chain"], "sha256": "943176915e00d5377d2e3e3f2beba9a44c4edf2e34647c74b05a3632203cd11c", "kind": "graph", "alt": "The share of rings against the concentration in multiples of the effective molarity, from one hundredth to one hundred. It falls from 99 percent over 91 at one tenth, 50 at one and 9 at ten to 1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

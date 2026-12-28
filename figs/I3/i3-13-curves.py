@@ -75,7 +75,7 @@ def first(c):
         v = float(every[(run, "1")]["middle_percent"])
         dot(c, X(gone), Y(v), METAL, 0.13)
         say(c, X(gone) + dx, Y(v) + dy, run.replace("min", "minutes"))
-    say(c, X(57) + 0.3, Y(75), "Chauvin's runs", pos="left", color="mutedtext")
+    say(c, X(57) + 0.3, Y(62.5), "Chauvin's runs", pos="left", color="mutedtext")
 
 
 @figure("i3-13-check-what-comes-first", size=(FULL, 2.2), aspect="auto", kind="graph",

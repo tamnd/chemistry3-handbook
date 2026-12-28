@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i3-13-check-how-far from figs/I3/i3-13-curves.py, function how_far; fig:mts-check-far -->
-<metadata id="m3-figure">{"name": "i3-13-check-how-far", "source": "figs/I3/i3-13-curves.py", "function": "how_far", "labels": ["fig:mts-check-far"], "sha256": "6c00fe526dea2497f3a5b83627e141f57ac26c187c589867fe3e950c0e1d4e38", "kind": "graph", "alt": "Three computed curves of the used part of the propene against time. Curve 1 passes 50 percent and goes on to 86. Curve 2 rises fast to 50 and stays there. Curve 3 rises four times more slowly and comes near 50 at the end."}</metadata>
+<metadata id="m3-figure">{"name": "i3-13-check-how-far", "source": "figs/I3/i3-13-curves.py", "function": "how_far", "labels": ["fig:mts-check-far"], "sha256": "943176915e00d5377d2e3e3f2beba9a44c4edf2e34647c74b05a3632203cd11c", "kind": "graph", "alt": "Three computed curves of the used part of the propene against time. Curve 1 passes 50 percent and goes on to 86. Curve 2 rises fast to 50 and stays there. Curve 3 rises four times more slowly and comes near 50 at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -88,7 +88,7 @@ A path is a model, and one asks for witnesses. There are three.
 *The square itself.* In the group of Grubbs, Tom Howard got a square with titanium into his hands, by luck as much as by plan. He could show two things. It is the place where the titanium rests between two exchanges. And it is itself a catalyst for the exchange [@grubbslecture2005]. The second point is the important one. Chapter 10 has taught you to ask this of each species that somebody puts into a bottle (@prop:hyg-seen-is-not-active): does it work as fast as the flask? Later Schrock's group had squares with tungsten, too, and could look at them in a crystal [@schrocklecture2005].
 
 ::: figure fig:mts-space {fig=i3-13-ring-of-four-in-space width=1}
-A square of a metal and three carbon atoms, seen from three sides. The places are ideal and were not measured. The three carbon atoms and the metal lie in one plane, and the hydrogen atoms stand above and below it.
+A square of a metal and three carbon atoms, seen from three sides. The places are ideal and were not measured, and the other neighbours of the metal are left out. The three carbon atoms and the metal lie in one plane, and the hydrogen atoms stand above and below it.
 :::
 
 Look at the middle carbon atom in @fig:mts-space. It sits opposite the metal, and no bond is drawn between them. This atom is never bound to the metal by its own bond, neither before nor after. It is the one that lets go of one neighbour and takes the other.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure i3-13-gas-leaves from figs/I3/i3-13-curves.py, function gas; fig:mts-gas -->
-<metadata id="m3-figure">{"name": "i3-13-gas-leaves", "source": "figs/I3/i3-13-curves.py", "function": "gas", "labels": ["fig:mts-gas"], "sha256": "6c00fe526dea2497f3a5b83627e141f57ac26c187c589867fe3e950c0e1d4e38", "kind": "graph", "alt": "The used part of the propene against ethene, on a ladder of factors of ten from 0.001 to 0.5. At 0.25 it is 50 percent, at 0.05 73 percent, at 0.005 90 percent and at 0.001 96 percent."}</metadata>
+<metadata id="m3-figure">{"name": "i3-13-gas-leaves", "source": "figs/I3/i3-13-curves.py", "function": "gas", "labels": ["fig:mts-gas"], "sha256": "943176915e00d5377d2e3e3f2beba9a44c4edf2e34647c74b05a3632203cd11c", "kind": "graph", "alt": "The used part of the propene against ethene, on a ladder of factors of ten from 0.001 to 0.5. At 0.25 it is 50 percent, at 0.05 73 percent, at 0.005 90 percent and at 0.001 96 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

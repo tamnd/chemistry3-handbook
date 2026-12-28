@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-13-check-what-comes-first from figs/I3/i3-13-curves.py, function check_first; fig:mts-check-first -->
-<metadata id="m3-figure">{"name": "i3-13-check-what-comes-first", "source": "figs/I3/i3-13-curves.py", "function": "check_first", "labels": ["fig:mts-check-first"], "sha256": "6c00fe526dea2497f3a5b83627e141f57ac26c187c589867fe3e950c0e1d4e38", "kind": "graph", "alt": "Three sets of three bars for chains with 12, 14 and 16 carbon atoms. Set 1: 50, 0, 50. Set 2: 25, 50, 25. Set 3: 35, 30, 35."}</metadata>
+<metadata id="m3-figure">{"name": "i3-13-check-what-comes-first", "source": "figs/I3/i3-13-curves.py", "function": "check_first", "labels": ["fig:mts-check-first"], "sha256": "943176915e00d5377d2e3e3f2beba9a44c4edf2e34647c74b05a3632203cd11c", "kind": "graph", "alt": "Three sets of three bars for chains with 12, 14 and 16 carbon atoms. Set 1: 50, 0, 50. Set 2: 25, 50, 25. Set 3: 35, 30, 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

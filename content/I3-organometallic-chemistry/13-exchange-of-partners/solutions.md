@@ -25,9 +25,9 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:mts-how-far
-1. The curve that rises fastest at the start and then stays at 50 %.
-2. The curve that rises four times more slowly and ends at the same 50 %.
-3. The curve that passes 50 % and goes on.
+1. Curve 2. It rises fast and then stays at 50 %.
+2. Curve 3. It rises four times more slowly and goes to the same 50 %.
+3. Curve 1. It passes 50 % and goes on.
 4. "A better catalyst brings you to 50 % sooner. To get further you must take a product away, or mix in much of one partner."
 :::
 

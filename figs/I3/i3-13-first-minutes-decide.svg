@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-13-first-minutes-decide from figs/I3/i3-13-curves.py, function first; fig:mts-first-minutes -->
-<metadata id="m3-figure">{"name": "i3-13-first-minutes-decide", "source": "figs/I3/i3-13-curves.py", "function": "first", "labels": ["fig:mts-first-minutes"], "sha256": "6c00fe526dea2497f3a5b83627e141f57ac26c187c589867fe3e950c0e1d4e38", "kind": "graph", "alt": "The share of the middle chain against the changed share of the pentene from 0 to 50 percent. The path half by half is a level line at 50. The path pair by pair starts at 100 and falls to 50. Two points of Chauvin lie at 24 and 52, and at 54 and 53, near the level line."}</metadata>
+<metadata id="m3-figure">{"name": "i3-13-first-minutes-decide", "source": "figs/I3/i3-13-curves.py", "function": "first", "labels": ["fig:mts-first-minutes"], "sha256": "943176915e00d5377d2e3e3f2beba9a44c4edf2e34647c74b05a3632203cd11c", "kind": "graph", "alt": "The share of the middle chain against the changed share of the pentene from 0 to 50 percent. The path half by half is a level line at 50. The path pair by pair starts at 100 and falls to 50. Two points of Chauvin lie at 24 and 52, and at 54 and 53, near the level line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -290,20 +290,20 @@
 <use xlink:href="#glyph-0-14" x="328.853" y="103.99"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-27" x="289.505" y="63.451"/>
-<use xlink:href="#glyph-0-8" x="295.281" y="63.451"/>
-<use xlink:href="#glyph-0-9" x="300.092" y="63.451"/>
-<use xlink:href="#glyph-0-26" x="304.178" y="63.451"/>
-<use xlink:href="#glyph-0-28" x="308.927" y="63.451"/>
-<use xlink:href="#glyph-0-20" x="313.371" y="63.451"/>
-<use xlink:href="#glyph-0-10" x="315.794" y="63.451"/>
-<use xlink:href="#glyph-0-29" x="320.641" y="63.451"/>
-<use xlink:href="#glyph-0-14" x="323.037" y="63.451"/>
+<use xlink:href="#glyph-0-27" x="289.505" y="78.83"/>
+<use xlink:href="#glyph-0-8" x="295.281" y="78.83"/>
+<use xlink:href="#glyph-0-9" x="300.092" y="78.83"/>
+<use xlink:href="#glyph-0-26" x="304.178" y="78.83"/>
+<use xlink:href="#glyph-0-28" x="308.927" y="78.83"/>
+<use xlink:href="#glyph-0-20" x="313.371" y="78.83"/>
+<use xlink:href="#glyph-0-10" x="315.794" y="78.83"/>
+<use xlink:href="#glyph-0-29" x="320.641" y="78.83"/>
+<use xlink:href="#glyph-0-14" x="323.037" y="78.83"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-15" x="328.76" y="63.451"/>
-<use xlink:href="#glyph-0-26" x="332.086" y="63.451"/>
-<use xlink:href="#glyph-0-10" x="336.835" y="63.451"/>
-<use xlink:href="#glyph-0-14" x="341.681" y="63.451"/>
+<use xlink:href="#glyph-0-15" x="328.76" y="78.83"/>
+<use xlink:href="#glyph-0-26" x="332.086" y="78.83"/>
+<use xlink:href="#glyph-0-10" x="336.835" y="78.83"/>
+<use xlink:href="#glyph-0-14" x="341.681" y="78.83"/>
 </g>
 </svg>
