@@ -9,7 +9,7 @@ The crust has one brother too few. Its pattern falls smoothly, 38 for samarium, 
 Europium can keep one electron more than the others. Then it is $\ce{Eu^2+}$ and not $\ce{Eu^3+}$. These are two different guests. With eight neighbours $\ce{Eu^3+}$ has a radius of 106.6 pm and sits in the row between its brothers. $\ce{Eu^2+}$ has 125 pm. This is nearly the size of $\ce{Sr^2+}$ with 126 pm, and the charge is the same.
 
 ::: figure fig:ppm-europium-two-charges {fig=e4-05-europium-has-two-charges width=1}
-Four ions, drawn to one scale. Europium with two charges looks like strontium, and with three charges like samarium and gadolinium. Radii with eight neighbours, data from [@shannonpymatgen2023].
+Five ions, drawn to one scale. Europium with two charges looks like strontium, and with three charges like samarium and gadolinium. Radii with eight neighbours, data from [@shannonpymatgen2023].
 :::
 
 You know who likes strontium. Plagioclase has seats for calcium, and strontium sits there gladly: $D = 1.83$. So plagioclase takes up $\ce{Eu^2+}$ as well, and the brothers with three charges stay outside. In the table of @sec:ppm-one-mineral you see it at once. Samarium has 0.067, gadolinium 0.063, and europium between them 0.34, five times as much. The number is far below 1.83, because in most melts only a part of the europium has two charges. How large this part is depends on the oxygen fugacity (@def:rbd-oxygen-fugacity). Where there is little oxygen, there is more $\ce{Eu^2+}$.
