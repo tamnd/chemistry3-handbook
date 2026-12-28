@@ -130,10 +130,10 @@ The neutral pieces 2, 3 and 5 are one short. Each could share a pair with a copy
 3. $e = 40 + 32 = 72$, $b = (90 - 72)/2 = 9$.
 4. The pyramid on a square has $4 + 4 = 8$ edges. Two tetrahedra with a common face have $6 + 6 - 3 = 9$. The sum chooses the second. We have not opened a crystal of this molecule for this book, so take it as a forecast that you can test.
 5. Each hydrogen atom brings one, wherever it sits, and the charge takes away $q$. With the group $g$ of the metal and $c$ carbon monoxide, $e = ng + 2c + h - q$. So $b = (18n - ng - 2c - h + q)/2$. If $b$ comes out as a half, the molecule has a single electron or the formula is wrong.
-:::
 
 ::: figure fig:ctn-answer-cluster {fig=i3-02-answer-cluster width=1}
 For @exr:ctn-three-clusters, question 4. Two ways to put five atoms together.
+:::
 :::
 
 ::: answer exr:ctn-two-chlorides
