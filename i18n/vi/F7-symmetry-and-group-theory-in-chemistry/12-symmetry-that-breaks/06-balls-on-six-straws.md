@@ -1,7 +1,7 @@
 ---
 title: Những viên đất trên sáu ống hút
 source: content/F7-symmetry-and-group-theory-in-chemistry/12-symmetry-that-breaks/06-balls-on-six-straws.md
-source_hash: cc6f8b49
+source_hash: a4fac871
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Một nửa ống hút với hai vạch, mô hình khi mọi viên nhỏ đều 
 
 Tích bằng 48 trong mỗi dòng. Đó là @prop:brk-number-of-ways.
 
-*Hãy nhìn dòng có một viên.* Tám độ dài bằng nhau, nhưng không phép nào đưa cả tám vào nhau. Bốn độ dài nằm trên cái vòng quanh ống hút ấy, và bốn độ dài đi từ cái vòng đến viên nhỏ ở đầu kia. Chúng bằng nhau vì bạn chỉ đẩy một viên. Một đống độ dài bằng nhau không phải lúc nào cũng là một lớp của các phép. Nếu bây giờ bạn dịch viên ở đầu kia một chút, tám độ dài tách thành bốn và bốn, mà không mất phép nào.
+*Hãy nhìn dòng có một viên.* Tám độ dài bằng nhau, nhưng có những độ dài trong đó mà không phép nào đưa được độ dài này thành độ dài kia. Bốn độ dài nằm trên cái vòng quanh ống hút ấy, và bốn độ dài đi từ cái vòng đến viên nhỏ ở đầu kia. Chúng bằng nhau vì bạn chỉ đẩy một viên. Một đống độ dài bằng nhau không phải lúc nào cũng là một lớp của các phép. Nếu bây giờ bạn dịch viên ở đầu kia một chút, tám độ dài tách thành bốn và bốn, mà không mất phép nào.
 
 **Chính xác đến đâu?** Một viên nhỏ đặt lệch 0,3 cm làm một độ dài thay đổi khoảng 0,2 cm. Ba độ dài cách nhau hơn 1 cm, nên bạn vẫn phân biệt được chúng.
 
