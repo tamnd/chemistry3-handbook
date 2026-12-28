@@ -9,9 +9,9 @@ Four sentences that people say about small things in water. For the first three 
 ::: misconception mis:stl-light (Small things float because they are light)
 A grain of 100 nm weighs next to nothing, so the water carries it. It sounds good, and an iron ball sinks, does it not?
 
-But the water does not ask for the weight. It asks for the weight per volume. A fine grain of quartz is 2.7 times as dense as water, exactly like a pebble of quartz, and it falls. It only takes 114 days for 10 cm (@tbl:stl-fall-and-dance).
+But the water does not ask for the weight. It asks for the weight per volume. A fine grain of quartz is 2.7 times as dense as water, exactly like a pebble of quartz, and it falls. It only takes 114 days for 10 cm (@sec:stl-square-of-the-size).
 
-*A better sentence:* a small grain is not carried by the water. It falls so slowly that you did not wait long enough (@sec:stl-square-of-the-size).
+*A better sentence:* a small grain is not carried by the water. It falls so slowly that you did not wait long enough.
 :::
 
 ::: figure fig:stl-error-light {fig=p8-10-error-light-things-float width=1}
@@ -33,7 +33,7 @@ Look at one grain. The molecules hit it from above as often as from below, up to
 ::: misconception mis:stl-alive (The dance is life, or a current of warm water)
 Under a microscope the grains look like small animals. And if they are no animals, then the lamp warms the water and stirs it.
 
-Both were tested long ago. Grains of dust and of metal dance as well as pollen does, and they do so for years. A current carries neighbours the same way. Two neighbours in the dance go their own ways, however close they are.
+Brown asked the first question himself. Powder of glass danced as well as grains from pollen did, and glass was never alive [@pearle2010]. For the second one, watch two neighbours. A current carries both the same way. In the dance one goes left while the other one goes up.
 
 *A better sentence:* the dance is the heat itself, seen on something large enough for a microscope. It never tires, because it takes nothing away from the water that the water does not get back (@sec:stl-hits).
 :::
