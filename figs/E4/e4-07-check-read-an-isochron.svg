@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e4-07-check-read-an-isochron from figs/E4/e4-07-lines.py, function read; fig:wcl-check-isochron -->
-<metadata id="m3-figure">{"name": "e4-07-check-read-an-isochron", "source": "figs/E4/e4-07-lines.py", "function": "read", "labels": ["fig:wcl-check-isochron"], "sha256": "15a8b506a6c6adc8de72d07869f8d1c15f26ce072060e14ee8f4cd9be1f5dd69", "kind": "graph", "alt": "Squared paper with four open rings on a straight line. Rubidium runs from 0 to 5, strontium from 0.70 to 0.84. The rings lie at 0.3, 1.5, 3.0 and 4.5, and the line is drawn as far as the upright axis."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-check-read-an-isochron", "source": "figs/E4/e4-07-lines.py", "function": "read", "labels": ["fig:wcl-check-isochron"], "sha256": "f8a5e6e217afbaa19e345c1e162b5ca20092e8a6a2a6ae43829690d84d492d69", "kind": "graph", "alt": "Squared paper with four open rings on a straight line. Rubidium runs from 0 to 5, strontium from 0.70 to 0.84. The rings lie at 0.3, 1.5, 3.0 and 4.5, and the line is drawn as far as the upright axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -156,7 +156,7 @@ A laboratory measures the half-life of rubidium-87 again, and it is one percent 
 ::: exercise exr:wcl-grains-without-a-rock {level=3 kind=context}
 The oldest rock that has been dated is 4031 Ma old, and the oldest grain 4404 Ma [@wikipediaoldestrocks2026; @wikipediajackhills2026]. For the time before 4031 Ma we have grains and no rocks.
 
-1. Four sentences: "There was a melt with zirconium in it." "There was a continent." "There was solid rock at that place." "The Earth was older than 4404 million years." Which of them does one such grain support by itself?
+1. Which of these four sentences does one such grain support by itself? (a) There was a melt with zirconium in it. (b) There was a continent. (c) There was solid rock at that place. (d) The Earth was older than 4404 million years.
 2. Name two reasons why a grain can outlive its rock.
 3. What more could one read from a grain than its age? Name two things, and say what each of them would tell.
 4. Somebody writes: "There were no rocks before 4031 Ma." Repair the sentence.

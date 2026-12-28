@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-07-each-point-climbs from figs/E4/e4-07-lines.py, function climbs; fig:wcl-each-point -->
-<metadata id="m3-figure">{"name": "e4-07-each-point-climbs", "source": "figs/E4/e4-07-lines.py", "function": "climbs", "labels": ["fig:wcl-each-point"], "sha256": "4fd2d671f58b75df4731273a86d240ec32d77bf2335588bf3ea7fd0b4ed6e87a", "kind": "graph", "alt": "Squared paper with the mother to the right and the daughter upward. Two open rings lie on a level line, one near the upright axis and one ten times as far from it. The near one takes one step to the left and up, the far one takes ten such steps. The new places lie on a tilted straight line that meets the axis where the level line met it."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-each-point-climbs", "source": "figs/E4/e4-07-lines.py", "function": "climbs", "labels": ["fig:wcl-each-point"], "sha256": "f8a5e6e217afbaa19e345c1e162b5ca20092e8a6a2a6ae43829690d84d492d69", "kind": "graph", "alt": "Squared paper with the mother to the right and the daughter upward. Two open rings lie on a level line, one near the upright axis and one ten times as far from it. The near one takes one step to the left and up, the far one takes ten such steps. The new places lie on a tilted straight line that meets the axis where the level line met it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure e4-07-problem-five-minerals from figs/E4/e4-07-lines.py, function gneiss; fig:wcl-five-minerals -->
-<metadata id="m3-figure">{"name": "e4-07-problem-five-minerals", "source": "figs/E4/e4-07-lines.py", "function": "gneiss", "labels": ["fig:wcl-five-minerals"], "sha256": "deff30da6d79d8679ce516b03d92e1217f9803e8dfeb39d88f9dc53cd83d1572", "kind": "graph", "alt": "Squared paper with five open rings and their names, without a line: apatite at 0.02 and 0.703, plagioclase at 0.15 and 0.708, K-feldspar at 1.6 and 0.764, muscovite at 4.0 and 0.855, and biotite at 8.0 and 0.907."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-problem-five-minerals", "source": "figs/E4/e4-07-lines.py", "function": "gneiss", "labels": ["fig:wcl-five-minerals"], "sha256": "f8a5e6e217afbaa19e345c1e162b5ca20092e8a6a2a6ae43829690d84d492d69", "kind": "graph", "alt": "Squared paper with five open rings and their names, without a line: apatite at 0.02 and 0.703, plagioclase at 0.15 and 0.708, K-feldspar at 1.6 and 0.764, muscovite at 4.0 and 0.855, and biotite at 8.0 and 0.907."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

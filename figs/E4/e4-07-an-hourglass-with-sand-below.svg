@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure e4-07-an-hourglass-with-sand-below from figs/E4/e4-07-clocks.py, function hourglass; fig:wcl-hourglass -->
-<metadata id="m3-figure">{"name": "e4-07-an-hourglass-with-sand-below", "source": "figs/E4/e4-07-clocks.py", "function": "hourglass", "labels": ["fig:wcl-hourglass"], "sha256": "806b5a695c3acbd2a6fecee0cb35e3bde023ee53111bb575609410523b76dddd", "kind": "story", "alt": "Two pairs of hourglasses. Left: at the start all sand is above and the lower half is empty, and one hour later some sand lies below. Right: at the start there is already dark sand below, and half an hour later the glass looks the same as in the first pair. The amount of sand below at the end is equal."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-an-hourglass-with-sand-below", "source": "figs/E4/e4-07-clocks.py", "function": "hourglass", "labels": ["fig:wcl-hourglass"], "sha256": "1ac3b087f59836158ffde97134d4deecf233b383c5b4838cac656a34eaa17a8a", "kind": "story", "alt": "Two pairs of hourglasses. Left: at the start all sand is above and the lower half is empty, and one hour later some sand lies below. Right: at the start there is already dark sand below, and half an hour later the glass looks the same as in the first pair. The amount of sand below at the end is equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

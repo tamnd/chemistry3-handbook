@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e4-07-narrow-and-wide from figs/E4/e4-07-lines.py, function narrow; fig:wcl-narrow -->
-<metadata id="m3-figure">{"name": "e4-07-narrow-and-wide", "source": "figs/E4/e4-07-lines.py", "function": "narrow", "labels": ["fig:wcl-narrow"], "sha256": "15a8b506a6c6adc8de72d07869f8d1c15f26ce072060e14ee8f4cd9be1f5dd69", "kind": "graph", "alt": "Two graphs with the same axes. Left: six points of one meteorite between 0.48 and 0.79, and a shaded fan that is wide at the upright axis; the age is 5.1 with a doubt of 1.2 thousand million years. Right: all fourteen points from 0.21 to 0.79, and a narrow fan; the age is 4.57 with a doubt of 0.28."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-narrow-and-wide", "source": "figs/E4/e4-07-lines.py", "function": "narrow", "labels": ["fig:wcl-narrow"], "sha256": "f8a5e6e217afbaa19e345c1e162b5ca20092e8a6a2a6ae43829690d84d492d69", "kind": "graph", "alt": "Two graphs with the same axes. Left: six points of one meteorite between 0.48 and 0.79, and a shaded fan that is wide at the upright axis; the age is 5.1 with a doubt of 1.2 thousand million years. Right: all fourteen points from 0.21 to 0.79, and a narrow fan; the age is 4.57 with a doubt of 0.28."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

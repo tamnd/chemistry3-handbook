@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-07-zircon-with-rings from figs/E4/e4-07-grains.py, function rings; fig:wcl-rings -->
-<metadata id="m3-figure">{"name": "e4-07-zircon-with-rings", "source": "figs/E4/e4-07-grains.py", "function": "rings", "labels": ["fig:wcl-rings"], "sha256": "edbc147b01279479508d07d99ab885623bacfd6bce27fcf1ec2c40b065182a7f", "kind": "story", "alt": "A polished cut through a violet zircon grain. Its dark core has fine rings, and a pale rim has grown round it. A beam meets a small round spot in the core, beside it the words 4374 million years. A second beam meets a spot in the rim, about 3400 million years. Below, a whole grain heated at once gives a mean that is the age of nothing."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-zircon-with-rings", "source": "figs/E4/e4-07-grains.py", "function": "rings", "labels": ["fig:wcl-rings"], "sha256": "c492d84ac38266dc8eab9077fa43a054da7d8c860e84ac7459965755cb2c6430", "kind": "story", "alt": "A polished cut through a violet zircon grain. Its dark core has fine rings, and a pale rim has grown round it. A beam meets a small round spot in the core, beside it the words 4374 million years. A second beam meets a spot in the rim, about 3400 million years. Below, a whole grain heated at once gives a mean that is the age of nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

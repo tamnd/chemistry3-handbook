@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.87pt" viewBox="0 0 378.1 255.87">
 <!-- figure e4-07-misses-of-the-line from figs/E4/e4-07-lines.py, function misses; fig:wcl-misses -->
-<metadata id="m3-figure">{"name": "e4-07-misses-of-the-line", "source": "figs/E4/e4-07-lines.py", "function": "misses", "labels": ["fig:wcl-misses"], "sha256": "15a8b506a6c6adc8de72d07869f8d1c15f26ce072060e14ee8f4cd9be1f5dd69", "kind": "graph", "alt": "Fourteen bars show how far each sample misses the best line, in thousandths. Three chondrules of Peace River lie 3.8, 4.9 and 4.5 below it and the fourth 4.2 above. The other ten miss it by at most 3.7. Six lie below the line and eight above."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-misses-of-the-line", "source": "figs/E4/e4-07-lines.py", "function": "misses", "labels": ["fig:wcl-misses"], "sha256": "f8a5e6e217afbaa19e345c1e162b5ca20092e8a6a2a6ae43829690d84d492d69", "kind": "graph", "alt": "Fourteen bars show how far each sample misses the best line, in thousandths. Three chondrules of Peace River lie 3.8, 4.9 and 4.5 below it and the fourth 4.2 above. The other ten miss it by at most 3.7. Six lie below the line and eight above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

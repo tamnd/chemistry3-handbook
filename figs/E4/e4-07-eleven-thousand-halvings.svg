@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e4-07-eleven-thousand-halvings from figs/E4/e4-07-clocks.py, function halvings; fig:wcl-halvings -->
-<metadata id="m3-figure">{"name": "e4-07-eleven-thousand-halvings", "source": "figs/E4/e4-07-clocks.py", "function": "halvings", "labels": ["fig:wcl-halvings"], "sha256": "806b5a695c3acbd2a6fecee0cb35e3bde023ee53111bb575609410523b76dddd", "kind": "graph", "alt": "The part of carbon-14 that is left, on a scale in which each step down is a factor of ten, against 0 to 100,000 years. A straight line falls from 1 to about five millionths. A mark at 50,000 years stands near two thousandths. An arrow at the right edge points on to the dinosaurs, 75 metres away."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-eleven-thousand-halvings", "source": "figs/E4/e4-07-clocks.py", "function": "halvings", "labels": ["fig:wcl-halvings"], "sha256": "1ac3b087f59836158ffde97134d4deecf233b383c5b4838cac656a34eaa17a8a", "kind": "graph", "alt": "The part of carbon-14 that is left, on a scale in which each step down is a factor of ten, against 0 to 100,000 years. A straight line falls from 1 to about five millionths. A mark at 50,000 years stands near two thousandths. An arrow at the right edge points on to the dinosaurs, 75 metres away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

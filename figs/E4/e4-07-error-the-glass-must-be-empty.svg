@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure e4-07-error-the-glass-must-be-empty from figs/E4/e4-07-clocks.py, function error; fig:wcl-error-glass -->
-<metadata id="m3-figure">{"name": "e4-07-error-the-glass-must-be-empty", "source": "figs/E4/e4-07-clocks.py", "function": "error", "labels": ["fig:wcl-error-glass"], "sha256": "68c2ade6fea7ad53a51d6aa4b9de6c3f38e17db90f3e17e4f88697a9125712fe", "kind": "story", "alt": "Left, crossed out in red: one hourglass with an empty lower half and the words only this one tells the time. Right: three hourglasses that began with the same dark sand below. Their necks are narrow, wider and widest, so that little, more and much new sand has fallen on it."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-error-the-glass-must-be-empty", "source": "figs/E4/e4-07-clocks.py", "function": "error", "labels": ["fig:wcl-error-glass"], "sha256": "1ac3b087f59836158ffde97134d4deecf233b383c5b4838cac656a34eaa17a8a", "kind": "story", "alt": "Left, crossed out in red: one hourglass with an empty lower half and the words only this one tells the time. Right: three hourglasses that began with the same dark sand below. Their necks are narrow, wider and widest, so that little, more and much new sand has fallen on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

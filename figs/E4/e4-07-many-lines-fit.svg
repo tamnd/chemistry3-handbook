@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="227.07pt" viewBox="0 0 378.1 227.07">
 <!-- figure e4-07-many-lines-fit from figs/E4/e4-07-lines.py, function many; fig:wcl-many-lines -->
-<metadata id="m3-figure">{"name": "e4-07-many-lines-fit", "source": "figs/E4/e4-07-lines.py", "function": "many", "labels": ["fig:wcl-many-lines"], "sha256": "e05b1746f35bdfb70b631854a66a2078cdf277fb983e16381bfcee2bb4b93f48", "kind": "graph", "alt": "Left: the fourteen points with twenty thin lines through them. The lines run close together in the middle of the points and part at both ends. Right: the age of each of the twenty lines as a ring on a scale from 3.6 to 5.4 thousand million years, and a bar for 4.57 with 0.28 to each side."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-many-lines-fit", "source": "figs/E4/e4-07-lines.py", "function": "many", "labels": ["fig:wcl-many-lines"], "sha256": "f8a5e6e217afbaa19e345c1e162b5ca20092e8a6a2a6ae43829690d84d492d69", "kind": "graph", "alt": "Left: the fourteen points with twenty thin lines through them. The lines run close together in the middle of the points and part at both ends. Right: the age of each of the twenty lines as a ring on a scale from 3.6 to 5.4 thousand million years, and a bar for 4.57 with 0.28 to each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

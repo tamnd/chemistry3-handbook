@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure e4-07-fourteen-samples from figs/E4/e4-07-lines.py, function samples; fig:wcl-fourteen -->
-<metadata id="m3-figure">{"name": "e4-07-fourteen-samples", "source": "figs/E4/e4-07-lines.py", "function": "samples", "labels": ["fig:wcl-fourteen"], "sha256": "4fd2d671f58b75df4731273a86d240ec32d77bf2335588bf3ea7fd0b4ed6e87a", "kind": "graph", "alt": "Fourteen measured points of five meteorites, with rubidium to the right and strontium upward. Two points of Mokoia lie far to the left near 0.21, Lancé at 0.27, Murray at 0.47, and the rest between 0.48 and 0.79. The best line has the slope 0.0659 and meets the upright axis at 0.6997. Two signs are open."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-fourteen-samples", "source": "figs/E4/e4-07-lines.py", "function": "samples", "labels": ["fig:wcl-fourteen"], "sha256": "f8a5e6e217afbaa19e345c1e162b5ca20092e8a6a2a6ae43829690d84d492d69", "kind": "graph", "alt": "Fourteen measured points of five meteorites, with rubidium to the right and strontium upward. Two points of Mokoia lie far to the left near 0.21, Lancé at 0.27, Murray at 0.47, and the rest between 0.48 and 0.79. The best line has the slope 0.0659 and meets the upright axis at 0.6997. Two signs are open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

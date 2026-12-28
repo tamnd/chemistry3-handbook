@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-07-check-which-clock-was-reset from figs/E4/e4-07-clocks.py, function reset; fig:wcl-check-reset -->
-<metadata id="m3-figure">{"name": "e4-07-check-which-clock-was-reset", "source": "figs/E4/e4-07-clocks.py", "function": "reset", "labels": ["fig:wcl-check-reset"], "sha256": "68c2ade6fea7ad53a51d6aa4b9de6c3f38e17db90f3e17e4f88697a9125712fe", "kind": "story", "alt": "A piece of an invented rock with a violet zircon, a dark needle of hornblende and a green flake of biotite. Beside it their ages: zircon 2700 million years on both clocks, hornblende by argon 2690, and biotite by argon 1800."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-check-which-clock-was-reset", "source": "figs/E4/e4-07-clocks.py", "function": "reset", "labels": ["fig:wcl-check-reset"], "sha256": "1ac3b087f59836158ffde97134d4deecf233b383c5b4838cac656a34eaa17a8a", "kind": "story", "alt": "A piece of an invented rock with a violet zircon, a dark needle of hornblende and a green flake of biotite. Beside it their ages: zircon 2700 million years on both clocks, hornblende by argon 2690, and biotite by argon 1800."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

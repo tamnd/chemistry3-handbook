@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure e4-07-check-which-guess from figs/E4/e4-07-lines.py, function which; fig:wcl-check-which-guess -->
-<metadata id="m3-figure">{"name": "e4-07-check-which-guess", "source": "figs/E4/e4-07-lines.py", "function": "which", "labels": ["fig:wcl-check-which-guess"], "sha256": "15a8b506a6c6adc8de72d07869f8d1c15f26ce072060e14ee8f4cd9be1f5dd69", "kind": "drawing", "alt": "Four cards with invented minerals. Plagioclase has x = 0.10 and y = 0.7064. The whole rock has x = 0.80 and y = 0.7162. Feldspar with potassium has x = 2.5 and y = 0.7401. A mica has x = 45 and y = 1.337. Below each card stand the two guesses for the start, 0.700 and 0.705."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-check-which-guess", "source": "figs/E4/e4-07-lines.py", "function": "which", "labels": ["fig:wcl-check-which-guess"], "sha256": "f8a5e6e217afbaa19e345c1e162b5ca20092e8a6a2a6ae43829690d84d492d69", "kind": "drawing", "alt": "Four cards with invented minerals. Plagioclase has x = 0.10 and y = 0.7064. The whole rock has x = 0.80 and y = 0.7162. Feldspar with potassium has x = 2.5 and y = 0.7401. A mica has x = 45 and y = 1.337. Below each card stand the two guesses for the start, 0.700 and 0.705."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

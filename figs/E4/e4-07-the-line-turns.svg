@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure e4-07-the-line-turns from figs/E4/e4-07-lines.py, function turns; fig:wcl-line-turns -->
-<metadata id="m3-figure">{"name": "e4-07-the-line-turns", "source": "figs/E4/e4-07-lines.py", "function": "turns", "labels": ["fig:wcl-line-turns"], "sha256": "15a8b506a6c6adc8de72d07869f8d1c15f26ce072060e14ee8f4cd9be1f5dd69", "kind": "graph", "alt": "Strontium against rubidium for four invented minerals. At the start they lie on a level line at 0.705. After 1.5, 3 and 4.5 thousand million years they lie on straight lines that climb more and more steeply. All lines meet the upright axis at 0.705, and the points move up and a little to the left."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-the-line-turns", "source": "figs/E4/e4-07-lines.py", "function": "turns", "labels": ["fig:wcl-line-turns"], "sha256": "f8a5e6e217afbaa19e345c1e162b5ca20092e8a6a2a6ae43829690d84d492d69", "kind": "graph", "alt": "Strontium against rubidium for four invented minerals. At the start they lie on a level line at 0.705. After 1.5, 3 and 4.5 thousand million years they lie on straight lines that climb more and more steeply. All lines meet the upright axis at 0.705, and the points move up and a little to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

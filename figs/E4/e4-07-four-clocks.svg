@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.53pt" height="212.47pt" viewBox="0 0 374.53 212.47">
 <!-- figure e4-07-four-clocks from figs/E4/e4-07-clocks.py, function reach; fig:wcl-four-clocks -->
-<metadata id="m3-figure">{"name": "e4-07-four-clocks", "source": "figs/E4/e4-07-clocks.py", "function": "reach", "labels": ["fig:wcl-four-clocks"], "sha256": "68c2ade6fea7ad53a51d6aa4b9de6c3f38e17db90f3e17e4f88697a9125712fe", "kind": "graph", "alt": "Five bars on a scale of years that runs from 1 year to a million million years in powers of ten. Rubidium-87 reaches from 72 million to 495 thousand million years, uranium-238 from 6.4 million to 44.5 thousand million, uranium-235 from 1 million to 7 thousand million, potassium-40 from 1.8 million to 12.4 thousand million, and carbon-14 from 8 to 57,000 years. A dashed line marks the age of the Earth."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-four-clocks", "source": "figs/E4/e4-07-clocks.py", "function": "reach", "labels": ["fig:wcl-four-clocks"], "sha256": "1ac3b087f59836158ffde97134d4deecf233b383c5b4838cac656a34eaa17a8a", "kind": "graph", "alt": "Five bars on a scale of years that runs from 1 year to a million million years in powers of ten. Rubidium-87 reaches from 72 million to 495 thousand million years, uranium-238 from 6.4 million to 44.5 thousand million, uranium-235 from 1 million to 7 thousand million, potassium-40 from 1.8 million to 12.4 thousand million, and carbon-14 from 8 to 57,000 years. A dashed line marks the age of the Earth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

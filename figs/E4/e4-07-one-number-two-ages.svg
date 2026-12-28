@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e4-07-one-number-two-ages from figs/E4/e4-07-lines.py, function guesses; fig:wcl-one-number -->
-<metadata id="m3-figure">{"name": "e4-07-one-number-two-ages", "source": "figs/E4/e4-07-lines.py", "function": "guesses", "labels": ["fig:wcl-one-number"], "sha256": "15a8b506a6c6adc8de72d07869f8d1c15f26ce072060e14ee8f4cd9be1f5dd69", "kind": "graph", "alt": "A graph of strontium-87 against rubidium-87, both divided by strontium-86. One full dot stands at 0.709 and 0.7467. A line from the start 0.6997 climbs to it more steeply and gives 4.60 thousand million years. A line from the start 0.7050 is flatter and gives 4.10."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-one-number-two-ages", "source": "figs/E4/e4-07-lines.py", "function": "guesses", "labels": ["fig:wcl-one-number"], "sha256": "f8a5e6e217afbaa19e345c1e162b5ca20092e8a6a2a6ae43829690d84d492d69", "kind": "graph", "alt": "A graph of strontium-87 against rubidium-87, both divided by strontium-86. One full dot stands at 0.709 and 0.7467. A line from the start 0.6997 climbs to it more steeply and gives 4.60 thousand million years. A line from the start 0.7050 is flatter and gives 4.10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

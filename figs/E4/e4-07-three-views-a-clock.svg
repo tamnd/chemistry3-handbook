@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-07-three-views-a-clock from figs/E4/e4-07-grains.py, function views; fig:wcl-three-views -->
-<metadata id="m3-figure">{"name": "e4-07-three-views-a-clock", "source": "figs/E4/e4-07-grains.py", "function": "views", "labels": ["fig:wcl-three-views"], "sha256": "98c14ddaad345cbe775bb18ed5ce3c9c6edf4aa6039822038d92ab99276c0870", "kind": "three-views", "alt": "Three panels. What you see: a violet prism with pointed ends, a fifth of a millimetre long. What the ions do: rows of zirconium and oxide ions with one large uranium ion in a seat of zirconium, and beside it a second picture of the same seat with a lead ion and eight small helium atoms around it. How it is written: uranium-238 becomes lead-206, eight helium-4 and six electrons, and the number of mothers is N0 times e to the minus lambda t."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-three-views-a-clock", "source": "figs/E4/e4-07-grains.py", "function": "views", "labels": ["fig:wcl-three-views"], "sha256": "c492d84ac38266dc8eab9077fa43a054da7d8c860e84ac7459965755cb2c6430", "kind": "three-views", "alt": "Three panels. What you see: a violet prism with pointed ends, a fifth of a millimetre long. What the ions do: rows of zirconium and oxide ions with one large uranium ion in a seat of zirconium, and beside it a second picture of the same seat with a lead ion and eight small helium atoms around it. How it is written: uranium-238 becomes lead-206, eight helium-4 and six electrons, and the number of mothers is N0 times e to the minus lambda t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

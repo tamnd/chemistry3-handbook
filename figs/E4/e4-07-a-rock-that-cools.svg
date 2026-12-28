@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure e4-07-a-rock-that-cools from figs/E4/e4-07-clocks.py, function cools; fig:wcl-cooling -->
-<metadata id="m3-figure">{"name": "e4-07-a-rock-that-cools", "source": "figs/E4/e4-07-clocks.py", "function": "cools", "labels": ["fig:wcl-cooling"], "sha256": "806b5a695c3acbd2a6fecee0cb35e3bde023ee53111bb575609410523b76dddd", "kind": "graph", "alt": "Temperature against time for one granite. Muscovite shut at 350 °C 289.4 million years ago, biotite at 280 °C 278 million years ago, and the feldspar microcline between 150 and 200 °C about 250 million years ago. A dashed line joins the three marks and falls to the right."}</metadata>
+<metadata id="m3-figure">{"name": "e4-07-a-rock-that-cools", "source": "figs/E4/e4-07-clocks.py", "function": "cools", "labels": ["fig:wcl-cooling"], "sha256": "1ac3b087f59836158ffde97134d4deecf233b383c5b4838cac656a34eaa17a8a", "kind": "graph", "alt": "Temperature against time for one granite. Muscovite shut at 350 °C 289.4 million years ago, biotite at 280 °C 278 million years ago, and the feldspar microcline between 150 and 200 °C about 250 million years ago. A dashed line joins the three marks and falls to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
