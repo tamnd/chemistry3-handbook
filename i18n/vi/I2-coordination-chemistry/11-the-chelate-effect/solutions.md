@@ -92,7 +92,7 @@ Phối tử mạch hở khép được số vòng ít hơn số tay một đơn 
 :::
 
 ::: solution exr:che-which-experiment
-1. Các giá trị nhiệt phân định được ngay. Hằng số ở hai nhiệt độ cũng phân định được, vì sự thay đổi của nó theo nhiệt độ chính là nhiệt của phép đổi.
+1. Các giá trị nhiệt phân xử được ngay. Hằng số ở hai nhiệt độ cũng phân xử được, vì sự thay đổi của nó theo nhiệt độ chính là nhiệt của phép đổi.
 2. Kẽm với hai en phải toả *ít* nhiệt hơn kẽm với bốn ammonia. Và hằng số của phép đổi phải tăng khi ấm lên. Các bảng ghi 48,1 so với 54,9 kJ/mol, nên theo các con số này thì B đúng: nhiệt chống lại en 6,8 kJ/mol.
 3. Các tinh thể trả lời cho C. Chúng cho thấy hình dạng trong tinh thể. Trong nước có thể là hình dạng khác, hoặc có thêm một phân tử nước trên kim loại, và tinh thể không biết điều đó. Màu thì vô dụng: kẽm(II) có đủ bộ electron d, và cả hai dung dịch đều không màu.
 :::

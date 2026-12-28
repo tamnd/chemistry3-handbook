@@ -49,14 +49,14 @@ Các chất trong chương này là hình vẽ, khoảng cách và con số. B�
 | đồng(II) sulfate | có hại nếu nuốt phải (H302), gây kích ứng da và mắt (H315, H319), rất độc đối với sinh vật thuỷ sinh với ảnh hưởng kéo dài (H410) [@pubchem2026] |
 | nickel(II) sulfate | có thể gây ung thư khi hít phải (H350i), gây dị ứng da và đường hô hấp (H317, H334), và còn những dòng khác ở trang @lab:spn-two-tubes [@pubchem2026] |
 | các muối cobalt | cobalt(II) chloride: có hại nếu nuốt phải (H302), gây dị ứng da và đường hô hấp (H317, H334), có thể gây ung thư (H350), có thể gây tổn hại đến khả năng sinh sản hoặc thai nhi (H360) [@pubchem2026]; các muối cobalt khác cũng phải được đối xử như vậy |
-| cyanide, phối tử | các muối cyanide đơn giản là chất độc tác dụng nhanh, và chỉ người được đào tạo, có sẵn kế hoạch cấp cứu, mới làm việc với chúng; ở đây cyanide là một cái tên đứng cạnh một khe, một lực kéo hay một momen, và sách này không kể gì khác về nó |
+| cyanide, phối tử | các muối cyanide đơn giản là chất độc tác dụng nhanh, và chỉ người được đào tạo, có sẵn kế hoạch cấp cứu, mới làm việc với chúng; ở đây cyanide là một cái tên đứng cạnh một khe, một lực kéo hay một moment, và sách này không kể gì khác về nó |
 | các muối của chromium và gadolinium, và các hợp chất có phen, tetrazole và triazole | ở đây chúng là những con số từ bảng và từ bài báo; chúng tôi chưa tra nhãn của chúng cho chương này |
 
 ## Nguồn hình ảnh và số liệu {#sec:spn-credits}
 
 - *Mảnh bảng* trong @fig:spn-list lấy từ trang 357, tập 6 của *International Critical Tables* năm 1929, theo bản quét ở Internet Archive, thuộc phạm vi công cộng [@ict1929].
 - *Hai bức ảnh* trong @fig:spn-pressed là Hình 5 trong bài báo của Cătălin Jureschi, Jorge Linares, Aurelian Rotaru, Marie Ritti, Michel Parlier, Marinela Dîrtu, Mariusz Wolff và Yann Garcia, CC BY 4.0, đã thu nhỏ [@jureschi2015].
-- *Các độ cảm từ* được gõ lại từ trang 356 đến 360 của cùng cuốn sách. Khối lượng, phần của các lớp đầy và mọi momen là do chúng tôi tính.
+- *Các độ cảm từ* được gõ lại từ trang 356 đến 360 của cùng cuốn sách. Khối lượng, phần của các lớp đầy và mọi moment là do chúng tôi tính.
 - *Phân tử* ở hai trạng thái được vẽ từ vị trí của các nguyên tử trong hai bản ghi của Crystallography Open Database [@cod2300187; @cod2300188]. Chúng lấy từ các tạp chí của Liên đoàn Tinh thể học Quốc tế. Các tệp ghi rằng chúng được phép dùng trong cộng đồng khoa học, với điều kiện ghi công bài báo: V. Legrand và cộng sự, Journal of Applied Crystallography 40, 2007, 1076.
 - *Sắt trong vòng* được tính từ hai bản ghi của Protein Data Bank, và các tệp ở đó không bị giới hạn bản quyền [@pdb1a6m; @pdb1a6n].
 - *Các khe* là những giá trị riêng lẻ từ hai trang [@libretextscrystalfield2022; @libretextslancashire2023].

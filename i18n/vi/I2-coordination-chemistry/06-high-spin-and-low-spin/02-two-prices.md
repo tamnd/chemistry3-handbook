@@ -67,7 +67,7 @@ Ba electron và tám electron, xếp theo cả hai cách. Kết quả như nhau.
 Ba electron gặp ba chỗ thấp. Chúng ngồi mỗi electron một chỗ, và không ai có lí do gì để đi lên. Tám electron thì dù xếp kiểu nào cũng lấp đầy ba chỗ thấp bằng ba cặp, và hai electron cuối vào hai chỗ trên. Không có lựa chọn thì không có câu hỏi. Chromium(III) có ba electron độc thân với bất cứ sáu phối tử nào, và nickel(II) có hai. Khe rộng ra thì màu của những ion này đổi, còn từ tính thì không.
 
 ::: figure fig:spn-error-lower-first {fig=i2-06-error-always-lower-first width=1}
-"Lấp đầy kệ dưới trước": quy tắc này cho sắt(II) trong nước ba cặp electron. Cái cân không đồng ý. Từ số đọc trên cân đến momen từ là cả một đoạn đường, xem @sec:spn-staircase.
+"Lấp đầy kệ dưới trước": quy tắc này cho sắt(II) trong nước ba cặp electron. Cái cân không đồng ý. Từ số đọc trên cân đến moment từ là cả một đoạn đường, xem @sec:spn-staircase.
 :::
 
 Nhiều người trong chúng ta từng học một quy tắc xếp ô, "lấp từ dưới lên", và ta hay dùng nó quá sớm. @fig:spn-error-lower-first cho thấy chuyện gì xảy ra. Trong ion $\ce{[Fe(H2O)6]^2+}$, lấp từ dưới lên thì không còn electron độc thân nào, vậy muối màu lục phải bị đẩy khỏi từ trường. Thế mà chính nó là muối đã chìm xuống một gam. Quy tắc kia, "bao giờ cũng từng electron một", cũng hỏng không kém ở muối màu vàng. Không quy tắc nào trong hai quy tắc ấy là định luật. Mỗi quy tắc đúng ở một phía của ranh giới, và ranh giới là giá $P$.
@@ -120,7 +120,7 @@ Với mỗi ion trong ba ion, một phức spin cao (chấm đặc) và một ph
 Các khe đo được khi có bốn và khi có sáu láng giềng. Hàng đầu là ba ion $\ce{[CoX4]^2-}$, với iodide, bromide và chloride từ trái sang phải, và vanadium chloride. Các con số lấy từ những bảng ở Chương 5 [@libretextscrystalfield2022; @libretextslancashire2023].
 :::
 
-*Hình tứ diện.* Bốn láng giềng cho một khe nhỏ, bằng khoảng một nửa khe khi có sáu láng giềng, hoặc nhỏ hơn nữa. Bốn ion ở hàng đầu của @fig:spn-tetrahedra có bảy electron d hoặc một electron d, mà với hai chỗ thấp và ba chỗ cao thì cả hai số ấy đều không có gì để chọn. Vậy những ion này không chứng tỏ được rằng hình tứ diện có spin cao. Cái chúng cho thấy là khe lớn đến đâu. Cả bốn khe đều nhỏ hơn nhiều so với các chấm spin thấp, và với ba đến sáu electron, tức là khi có quyền chọn, ta cũng chờ đợi những khe cỡ ấy. Vì thế phức tứ diện của các kim loại hàng thứ nhất gần như bao giờ cũng có spin cao. Bạn không cần hỏi.
+*Hình tứ diện.* Bốn láng giềng cho một khe nhỏ, bằng khoảng một nửa khe khi có sáu láng giềng, hoặc nhỏ hơn nữa. Bốn ion ở hàng đầu của @fig:spn-tetrahedra có bảy electron d hoặc một electron d, mà với hai chỗ thấp và ba chỗ cao thì cả hai số ấy đều không có gì để chọn. Vậy những ion này không chứng tỏ được rằng hình tứ diện có spin cao. Cái chúng cho thấy là khe lớn đến đâu. Cả bốn khe đều nhỏ hơn nhiều so với các chấm spin thấp, và với ba đến sáu electron, tức là khi có quyền chọn, ta cũng nghĩ sẽ gặp những khe cỡ ấy. Vì thế phức tứ diện của các kim loại hàng thứ nhất gần như bao giờ cũng có spin cao. Bạn không cần hỏi.
 
 *Kim loại nặng hơn.* Đi từ một hàng của bảng tuần hoàn xuống hàng ngay dưới, khe rộng thêm khoảng một nửa. Các đám mây d lớn hơn cũng làm cho một cặp rẻ hơn. Hai điều ấy cùng kéo về một phía, nên phức có sáu phối tử của hàng thứ hai và thứ ba có spin thấp, hầu như không có ngoại lệ [@gutlich2013]. Ở đây bạn cũng không cần hỏi.
 
@@ -136,5 +136,5 @@ Hãy xem @fig:spn-check-five.
 1. Điền electron vào cả hai. Mỗi ion có mấy electron độc thân?
 2. Ở B, spin thấp tiết kiệm được mấy bước lên, và phải trả bao nhiêu cặp mới?
 3. Với sắt(III), giá của một cặp nằm giữa hai số nào?
-4. Manganese(II) cũng có năm electron d, và với sáu phân tử nước, khe của nó là $\qty{8500}{cm^-1}$. Bạn chờ đợi cách xếp nào, và vì sao ở đây bạn chắc hơn ở A?
+4. Manganese(II) cũng có năm electron d, và với sáu phân tử nước, khe của nó là $\qty{8500}{cm^-1}$. Bạn dự đoán cách xếp nào, và vì sao ở đây bạn chắc hơn ở A?
 :::

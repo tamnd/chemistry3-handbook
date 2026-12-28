@@ -30,8 +30,8 @@ Sau chương này, bạn có thể:
 
 - so khe với giá của một cặp electron, và nói cách xếp nào rẻ hơn;
 - đoán trước số electron độc thân của các ion có từ bốn đến bảy electron d, và nói vì sao những ion khác không được chọn;
-- tính momen từ từ lực kéo lên một gam, rồi suy ra số electron độc thân;
-- nói được ý nghĩa của một momen đo ra hơi cao hơn mức tính;
+- tính moment từ từ lực kéo lên một gam, rồi suy ra số electron độc thân;
+- nói được ý nghĩa của một moment đo ra hơi cao hơn mức tính;
 - đọc số electron độc thân từ hai vạch của một phổ;
 - mô tả một chất rắn đổi spin khi được sưởi ấm, và nói vì sao khi ấm lên thì electron độc thân có lợi thế.
 

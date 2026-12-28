@@ -20,7 +20,7 @@ Hydroxide ở một kim loại và ở giữa hai kim loại. Bên trái, oxygen
 Phối tử liên kết cùng lúc với hai hay nhiều nguyên tử kim loại là **phối tử cầu nối**. Trong tên gọi hay công thức, chữ cái Hi Lạp μ đứng trước nó. Khi nó nối nhiều hơn hai kim loại, một số nhỏ cho biết là mấy: μ₃ giữ ba kim loại.
 :::
 
-Chữ μ đọc là "muy". Trong tên gọi, nó chỉ nói một điều: *phối tử này đứng ở giữa*. (Ở Chương 6, cũng chữ này là momen từ. Hai nghĩa ấy không bao giờ đứng ở cùng một chỗ.)
+Chữ μ đọc là "muy". Trong tên gọi, nó chỉ nói một điều: *phối tử này đứng ở giữa*. (Ở Chương 6, cũng chữ này là moment từ. Hai nghĩa ấy không bao giờ đứng ở cùng một chỗ.)
 
 Phối tử nào làm được cầu nối? Hãy trở lại với ba câu hỏi và thêm câu thứ tư: cho đi cặp đầu tiên rồi, có còn *cặp nào khác* không? Chloride còn ba, và nó thường làm cầu nối. Hydroxide còn hai. Nước còn một, và nó làm cầu nối được, tuy không thường. Ammonia chẳng còn cặp nào. Cặp duy nhất của nó đã ở với kim loại thứ nhất, còn ba nguyên tử hydrogen thì không có gì để góp. Và đúng thế: gần như phối tử nào cũng đã được gặp ở vai cầu nối tại nơi nào đó, *trừ* ammonia và các amine [@wikipediabridgingligand2026]. Ngoại lệ này bạn đoán trước được, chỉ với bút chì và mấy dấu chấm.
 
