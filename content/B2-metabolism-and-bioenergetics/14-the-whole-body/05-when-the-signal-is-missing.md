@@ -33,10 +33,10 @@ The example blood has 24 mmol/L of $\ce{HCO3-}$ and 1.2 mmol/L of dissolved $\ce
 *Solution.* The acid uses up $\ce{HCO3-}$: $24 - 5 = 19$ mmol/L.
 
 With lungs the $\ce{CO2}$ stays at 1.2:
-$$ \mathrm{pH} = 6.1 + \log\frac{19}{1.2} = 7.30. $$
+$$ \mathrm{pH} = \qty{6.1}{} + \log\frac{19}{\qty{1.2}{}} = 7.30. $$
 
 In a closed bottle the $\ce{CO2}$ grows to $1.2 + 5 = 6.2$ mmol/L:
-$$ \mathrm{pH} = 6.1 + \log\frac{19}{6.2} = 6.59. $$
+$$ \mathrm{pH} = \qty{6.1}{} + \log\frac{19}{\qty{6.2}{}} = 6.59. $$
 
 *Check.* The ratio falls from 20 to 15.8 with lungs and to 3.1 without them. The lungs do most of the work, as in @sec:buf-two-doors. But they cannot bring back the $\ce{HCO3-}$ that is gone. This is a sum about a buffer and no way to read a blood test.
 :::
