@@ -40,7 +40,7 @@ reviewed_by: ""
 1. K tăng nhẹ và thẳng: hiệu ứng mà muối nào cũng có. L đi xuống: ion chung. M dốc rồi thoải: cái bẫy bắt các cặp ion cách nhau.
 2. Hãy kéo đoạn thoải của M ngược về chỗ không có muối. Nó gặp trục ở khoảng 1,67, nên $p = 1/1{,}67 = 0{,}60$, và 40 % các cặp ion cách nhau đã trở về nhà.
 3. Muối nào cũng làm chất lỏng phân cực hơn một chút. Nếu so với "không có muối", bạn sẽ thấy phần tăng này và cái phanh trộn lẫn trong một con số.
-4. Nó nâng ngọn đèo lên 35 kJ/mol và nâng phức lỏng lẻo lên 13. Trên ngọn đèo, điện tích đã chuyển sang hai chất tham gia, và một phần nước phải buông nguyên tử oxygen đang tấn công ra. Vậy nước giữ điểm xuất phát tốt hơn giữ ngọn đèo, và mỗi phân tử góp thêm vào điều đó.
+4. Nó nâng ngọn đèo thêm 35 kJ/mol và nâng phức lỏng lẻo thêm 13. Trên ngọn đèo, điện tích đã chuyển sang hai chất tham gia, và một phần nước phải buông nguyên tử oxygen đang tấn công ra. Vậy nước giữ điểm xuất phát tốt hơn giữ ngọn đèo, và mỗi phân tử góp thêm vào điều đó.
 :::
 
 ## Những bước đầu tiên

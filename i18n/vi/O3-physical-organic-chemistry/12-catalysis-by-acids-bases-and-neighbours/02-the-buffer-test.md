@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Máy đo pH cho bạn biết trong nước có bao nhiêu proton đang chờ sẵn. Nó không cho biết còn bao nhiêu proton vẫn ngồi trên acid của chúng, sẵn sàng lên đường. Trong một dung dịch đệm có pH 5, số proton tự do là mười phần triệu mol trong một lít. Số proton còn trên acid có thể nhiều gấp mười nghìn lần.
 
-Những proton ấy có đáng kể không? Với một số phản ứng thì không, với những phản ứng khác thì có. Đó là một sự thật về *ngọn đèo*, và bạn có thể tìm ra nó bằng một cái pipette và bốn cái bình.
+Những proton ấy có tác dụng không? Với một số phản ứng thì không, với những phản ứng khác thì có. Đó là một sự thật về *ngọn đèo*, và bạn có thể tìm ra nó bằng một cái pipette và bốn cái bình.
 
 ## Cùng pH, nhiều đệm hơn {#sec:nbr-four-flasks}
 
@@ -53,14 +53,14 @@ Một phản ứng mô hình chạy trong bốn cái bình có cùng một pH. D
 Vì sao phản ứng này hỏi ai mang proton đến, còn phản ứng kia thì không? Hãy nghĩ đến một cánh cửa. Trong trường hợp thứ nhất, có người đã mở nó từ lâu trước khi bạn đến. Bạn thấy cửa mở hay đóng, và bạn không biết ai đã mở. Trong trường hợp thứ hai, có người mở nó *trong lúc* bạn đi qua. Khi ấy, ai cầm tay nắm cửa là điều quan trọng.
 
 ::: figure fig:nbr-two-mechanisms {fig=o3-12-proton-first-or-proton-during width=1}
-Hai phản ứng cần một proton. Ở trên là một acetal: proton đến và đi nhanh, rồi liên kết mới đứt chậm. Ở dưới là α-methoxystyrene, một alkene có một nguyên tử oxygen cạnh liên kết đôi: proton đi đến carbon, và chính việc này là giai đoạn chậm. Mỗi mũi tên là một cặp electron.
+Hai phản ứng cần một proton. Ở trên là một acetal: proton đến và đi nhanh, rồi liên kết đứt chậm. Ở dưới là α-methoxystyrene, một alkene có một nguyên tử oxygen cạnh liên kết đôi: proton đi đến carbon, và chính việc này là giai đoạn chậm. Mỗi mũi tên là một cặp electron.
 :::
 
 Ở phần trên của @fig:nbr-two-mechanisms, proton đến *trước*. Nó ngồi trên nguyên tử oxygen trong một cân bằng nhanh, và giai đoạn chậm đến sau. pH định ra phần phân tử có proton. Trên ngọn đèo có phân tử và một proton, còn kẻ mang cũ đã đi từ lâu. Vì thế ta được xúc tác đặc trưng.
 
 Ở phần dưới, proton đến *trong lúc* giai đoạn chậm diễn ra. Trên ngọn đèo nó nằm giữa hai chủ, nguyên tử carbon và nguyên tử oxygen của acid. Vậy acid là một phần của ngọn đèo. Acid mạnh nhường proton dễ hơn acid yếu, và mỗi acid có hằng số riêng. Vì thế ta được xúc tác tổng quát.
 
-Phản ứng ở dưới là một phản ứng đã đo. J. P. Richard và Kathleen Williams đo tốc độ của nó với α-methoxystyrene và năm acid trong nước ở 25 °C [@richard2007]. Các sản phẩm là một ketone và một alcohol. Hãy lấy một dung dịch ở pH 4,60. Hằng số cho $\ce{H3O+}$ là 85 L/(mol s), còn cho ethanoic acid (acetic acid) là 0,13. Proton tự do giúp tốt hơn 650 lần. Nhưng nó có quá ít:
+Phản ứng ở dưới là một phản ứng đã đo. J. P. Richard và Kathleen Williams đo tốc độ của nó với α-methoxystyrene và năm acid trong nước ở 25 °C [@richard2007]. Các sản phẩm là một ketone và một alcohol. Hãy lấy một dung dịch ở pH 4,60. Hằng số cho $\ce{H3O+}$ là 85 L/(mol s), còn cho ethanoic acid (acetic acid) là 0,13. Proton tự do giúp tốt gấp 650 lần. Nhưng nó có quá ít:
 $$ 85 \times 10^{-\qty{4.60}{}} = \qty{0.0021}{}\ \mathrm{s}^{-1}, \qquad \qty{0.13}{} \times \qty{0.10}{} = \qty{0.013}{}\ \mathrm{s}^{-1}\ \text{với 0,10 mol/L ethanoic acid.} $$
 Acid yếu làm được gấp sáu lần acid mạnh. "Xúc tác acid" và "pH thấp" không phải là một.
 

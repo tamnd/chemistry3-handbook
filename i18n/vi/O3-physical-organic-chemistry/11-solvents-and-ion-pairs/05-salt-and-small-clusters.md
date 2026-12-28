@@ -64,7 +64,7 @@ Hydroxide với một, hai và ba phân tử nước, và trong nước trơn đ
 | 3 | −36 | +14 |
 | nước trơn đều vây quanh | 0 | +28 |
 
-Hãy đọc cột cuối từ trên xuống dưới. Với một phân tử nước, ngọn đèo nằm *thấp hơn* điểm xuất phát rất nhiều. Hai chất tham gia rơi vào nhau, và ngọn đèo hầu như không cản trở gì. Mỗi phân tử tiếp theo nâng nó lên 26 rồi 35 kJ/mol. Đến phân tử thứ ba, lần đầu tiên ngọn đèo cao hơn điểm xuất phát, và phản ứng có một chặng leo bình thường.
+Hãy đọc cột cuối từ trên xuống dưới. Với một phân tử nước, ngọn đèo nằm *thấp hơn* điểm xuất phát rất nhiều. Hai chất tham gia rơi vào nhau, và ngọn đèo hầu như không cản trở gì. Mỗi phân tử tiếp theo nâng nó thêm 26 rồi thêm 35 kJ/mol. Đến phân tử thứ ba, lần đầu tiên ngọn đèo cao hơn điểm xuất phát, và phản ứng có một chặng leo bình thường.
 
 Vậy dung môi không phải là một cái nền hoặc có hoặc không. Nó đến từng phân tử một, và vài phân tử đầu tiên làm phần lớn công việc. Đây là số tính ra chứ không phải đo được, và chương trình nào cũng có sai số riêng cỡ vài kJ/mol. Nhưng không sai số nào cỡ ấy che được một mức tăng 61.
 

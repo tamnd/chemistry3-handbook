@@ -50,7 +50,7 @@ Nếu đoạn mạch quá ngắn, hai nhóm hoàn toàn không gặp được nh
 Sự giúp sức phai đi nhanh thế nào theo độ dài? Với một mạch *dài và mềm* thì có một câu trả lời gọn gàng.
 
 ::: figure fig:nbr-chain-length {fig=o3-12-chain-length-and-rate width=1}
-Nồng độ hiệu dụng ở hai đầu của một mạch protein mềm, theo số mắt xích của nó, tính bằng phần của giá trị ở 20 mắt xích. Đường cong là luỹ thừa đo được, −1,46, cho các mạch không mang điện có từ 20 đến 120 mắt xích [@sorensen2019].
+Nồng độ hiệu dụng ở hai đầu của một mạch protein mềm, theo số mắt xích của nó, tính bằng phần của giá trị ở 20 mắt xích. Đường cong có số mũ đo được, −1,46, cho các mạch không mang điện có từ 20 đến 120 mắt xích [@sorensen2019].
 :::
 
 Charlotte Sørensen và Magnus Kjaergaard dựng những mạch protein có từ 20 đến 120 mắt xích và gắn hai chất tham gia vào hai đầu. Độ dài gấp đôi còn lại $2^{-1{,}46}$, tức là 36 phần trăm. Vì sao khoảng −1,5? Một mạch đi lang thang không theo kế hoạch trải đầu của nó ra trong một quả cầu có bán kính tỉ lệ với căn bậc hai của độ dài. Thể tích tỉ lệ với luỹ thừa ba của bán kính, tức là với độ dài luỹ thừa 1,5. Thể tích càng lớn thì chất tham gia càng loãng. Sợi dây tạo ra một nồng độ, và bạn có thể tính nó từ một thể tích. Với ngôi nhà, bạn đã làm đúng như thế trong hai chiều.
@@ -63,7 +63,7 @@ Charlotte Sørensen và Magnus Kjaergaard dựng những mạch protein có từ
 
 Bạn đã gặp một nhóm như thế trong sinh học. Trong RNA, nhóm OH bên cạnh mỗi mối nối có thể tấn công mối nối ấy, còn DNA không có nhóm này (@sec:dna-rna-breaks). Bây giờ hãy nhìn một viên thuốc.
 
-Aspirin là một ester có một nhóm acid làm láng giềng trên vòng. Nó gây hại khi nuốt phải với lượng lớn hơn [@pubchem2026]. Câu hỏi về một loại thuốc là dành cho bác sĩ hoặc dược sĩ. Ở đây ta chỉ hỏi chuyện gì xảy ra với nó trong nước. Nước tách ester này ra, như với mọi ester. H⁺ giúp sức ở dưới khoảng pH 2,4, còn OH⁻ ở trên khoảng pH 8,5 [@delattre2025]. Giữa hai chỗ ấy là một quãng dài mà cả hai đều không đáng kể. Trước hết đường cong đi lên, trong khi nhóm acid mất proton. Trên khoảng pH 4,5, gần như mọi phân tử đã mất nó, và đường cong nằm ngang. Đây là hình dạng thứ tư của @fig:nbr-shapes.
+Aspirin là một ester có một nhóm acid làm láng giềng trên vòng. Nó gây hại khi nuốt phải với lượng lớn hơn [@pubchem2026]. Câu hỏi về một loại thuốc là dành cho bác sĩ hoặc dược sĩ. Ở đây ta chỉ hỏi chuyện gì xảy ra với nó trong nước. Nước tách ester này ra, như với mọi ester. H⁺ giúp sức khi pH thấp hơn khoảng 2,4, còn OH⁻ khi pH cao hơn khoảng 8,5 [@delattre2025]. Giữa hai chỗ ấy là một quãng dài mà cả hai đều không đáng kể. Trước hết đường cong đi lên, trong khi nhóm acid mất proton. Khi pH cao hơn khoảng 4,5, gần như mọi phân tử đã mất nó, và đường cong nằm ngang. Đây là hình dạng thứ tư của @fig:nbr-shapes.
 
 Trên phần nằm ngang, aspirin đáng lẽ phải kiên nhẫn như người anh em họ không có nhóm acid của nó, phenyl ethanoate (phenyl acetate). Nhưng không phải vậy. Ở 25 °C và pH gần 7, các hằng số của aspirin là từ $5 \times 10^{-6}$ đến $7 \times 10^{-6}$ trên giây [@delattre2025]. Với người anh em họ, 38 ngày của Tập O2 cho $2 \times 10^{-7}$ (@sec:acy-three-constants). Hai chất được đo trong hai loại nước khác nhau, nên hãy nói "khoảng ba mươi lần". Nhóm lân cận có làm gì đó.
 
