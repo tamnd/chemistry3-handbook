@@ -1,0 +1,11 @@
+key: wikipediaultrafast2026
+type: web
+title: "Ultrafast laser spectroscopy"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Ultrafast_laser_spectroscopy
+accessed: 2026-12-28
+open: true
+note: "Read for the counting of single photons: the rate is kept below about 1 percent of the rate of the flashes."
+uses:
+  P9/02: "About one flash in a hundred gives a photon."

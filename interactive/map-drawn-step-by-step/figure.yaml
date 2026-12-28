@@ -1,0 +1,50 @@
+# P9, chapter 2. The map of an excited molecule in six steps. The still picture is figs/P9/p9-02-maps.py, p9-02-map-drawn-step-by-step, which shows step 6.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: states
+    label: {en: "Levels with a name", vi: "Số mức có tên"}
+    unit: ""
+    digits: 0
+  - key: arrows
+    label: {en: "Arrows", vi: "Số mũi tên"}
+    unit: ""
+    digits: 0
+say:
+  ground:
+    en: "Step 1: the ground state. Nearly every molecule in the glass sits here."
+    vi: "Bước 1: trạng thái cơ bản. Gần như mọi phân tử trong cốc đều ở đây."
+  levels:
+    en: "Step 2: the excited singlets stand above it. The triplet stands to the side, lower than the first singlet."
+    vi: "Bước 2: các singlet kích thích nằm phía trên. Triplet nằm ở bên cạnh, thấp hơn singlet thứ nhất."
+  rungs:
+    en: "Step 3: each level gets fine rungs. A higher rung means that the atoms shake more."
+    vi: "Bước 3: mỗi mức có thêm các bậc nhỏ. Bậc cao hơn nghĩa là các nguyên tử rung mạnh hơn."
+  photon:
+    en: "Step 4: light goes in. The straight arrow up is one photon."
+    vi: "Bước 4: ánh sáng đi vào. Mũi tên thẳng hướng lên là một photon."
+  cooling:
+    en: "Step 5: heat goes out, and the molecule waits on the lowest rung of the first excited singlet."
+    vi: "Bước 5: nhiệt đi ra, và phân tử đợi ở bậc thấp nhất của singlet kích thích thứ nhất."
+  ways:
+    en: "Step 6: three ways out. One molecule takes only one of them."
+    vi: "Bước 6: ba lối ra. Mỗi phân tử chỉ đi một lối."
+# Counted by hand.
+checks:
+  - in: {step: 1}
+    out: {states: 1, arrows: 0, say: ground}
+  - in: {step: 2}
+    out: {states: 4, arrows: 0, say: levels}
+  - in: {step: 3}
+    out: {states: 4, arrows: 0, say: rungs}
+  - in: {step: 4}
+    out: {states: 4, arrows: 1, say: photon}
+  - in: {step: 5}
+    out: {states: 4, arrows: 3, say: cooling}
+  - in: {step: 6}
+    out: {states: 4, arrows: 6, say: ways}

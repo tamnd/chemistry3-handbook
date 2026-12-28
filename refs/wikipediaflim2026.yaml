@@ -1,0 +1,11 @@
+key: wikipediaflim2026
+type: web
+title: "Fluorescence-lifetime imaging microscopy"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Fluorescence-lifetime_imaging_microscopy
+accessed: 2026-12-28
+open: true
+note: "Read for the name of the method and its use as a picture of lifetimes."
+uses:
+  P9/02: "Lifetimes as colours in a microscope."
