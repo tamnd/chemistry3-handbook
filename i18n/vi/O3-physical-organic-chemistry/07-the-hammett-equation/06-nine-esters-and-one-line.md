@@ -1,7 +1,7 @@
 ---
 title: Chín ester và một đường thẳng
 source: content/O3-physical-organic-chemistry/07-the-hammett-equation/06-nine-esters-and-one-line.md
-source_hash: 54a2a445
+source_hash: 67893e63
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

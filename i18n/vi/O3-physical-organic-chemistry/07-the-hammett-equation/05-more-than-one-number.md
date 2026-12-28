@@ -38,9 +38,9 @@ Một trò chơi với máy tính. Chín điểm chỉ là nhiễu, được kh�
 
 @fig:ham-price cho thấy một cái thước vô dụng mang lại bao nhiêu. Với chín điểm chỉ là nhiễu, một danh sách vô dụng trung bình cho $R^2 = 1/8$, hai danh sách cho 2/8, và tám danh sách cho 1. Một đồ thị có chín điểm và tám độ dốc đi qua mọi điểm và chẳng nói gì.
 
-Vậy lần nào cũng hãy hỏi: *con số mới có mang lại nhiều hơn một con số vô dụng không?* Với $n$ điểm và $p$ số được khớp (các độ dốc và độ cao tại 0), hãy chia phần còn sót lại cho $n - p$ chứ đừng chia cho $n$. Khi ấy một con số mới phải tự kiếm lấy chỗ của nó. Tập F3 có chính ý này dưới tên độ tản mát tính từ các phần dư (@sec:fit-n-minus-two).
+Vậy lần nào cũng hãy hỏi: *con số mới có mang lại nhiều hơn một con số vô dụng không?* Với $n$ điểm và $p$ số được khớp (các độ dốc và độ cao tại 0), hãy chia phần còn sót lại cho $n - p$ chứ đừng chia cho $n$. Khi ấy một con số mới phải tự kiếm lấy chỗ của nó. Tập F3 có chính ý này dưới tên độ phân tán tính từ các phần dư (@sec:fit-n-minus-two).
 
-Ở các ester, $R^2$ là 0,985, nên còn lại 0,015 của sự tản mát. Một danh sách vô dụng trung bình lấy đi một phần bảy của số còn lại ấy, và $R^2$ lên đến 0,987. Nếu một đồng nghiệp cho bạn xem một bước tiến như thế và gọi nó là phát hiện, bạn biết phải trả lời gì. Ở @exr:ham-second-parameter, bạn làm phép thử này với các con số thật.
+Ở các ester, $R^2$ là 0,985, nên còn lại 0,015 của độ phân tán. Một danh sách vô dụng trung bình lấy đi một phần bảy của số còn lại ấy, và $R^2$ lên đến 0,987. Nếu một đồng nghiệp cho bạn xem một bước tiến như thế và gọi nó là phát hiện, bạn biết phải trả lời gì. Ở @exr:ham-second-parameter, bạn làm phép thử này với các con số thật.
 
 ## Quy tắc cho một bài báo {#sec:ham-paper}
 
@@ -56,5 +56,5 @@ Khoảng năm 1960, Corwin Hansch ở Pomona College hỏi: điều một chất
 1. Trong mười vị khách ở @fig:ham-push-spread, vị nào lan ra vòng nhiều nhất? Vị nào kéo mạnh nhất?
 2. Một phép khớp có sáu điểm và một độ dốc. Người ta thêm một độ dốc thứ hai, và $R^2$ đi từ 0,90 lên 0,92. Một danh sách vô dụng trung bình sẽ mang lại bao nhiêu?
 3. Với những phản ứng nào bạn nghĩ $\rho_2$ của @eq:ham-two-slopes sẽ lớn hơn $\rho_1$ nhiều?
-4. Tám điểm, một độ dốc, một độ cao tại 0. Còn bao nhiêu điểm "tự do" để cho thấy sự tản mát?
+4. Tám điểm, một độ dốc, một độ cao tại 0. Còn bao nhiêu điểm "tự do" để cho thấy độ phân tán?
 :::

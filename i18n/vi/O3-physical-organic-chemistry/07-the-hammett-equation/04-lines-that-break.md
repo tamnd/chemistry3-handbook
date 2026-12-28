@@ -36,7 +36,7 @@ Hai tốc độ *cộng lại*, vì mỗi con đường tự làm ra sản phẩ
 Một mô hình. Hai con đường song song, với độ dốc −2 và +1. Tổng của chúng bám theo đường nằm cao hơn, và đồ thị cong lên. Trên trang web, bạn đặt hai độ dốc, và chọn cho hai thứ đứng song song hay nối tiếp nhau.
 :::
 
-Vậy ở chỗ hai đường thẳng cắt nhau, đồ thị chuyển từ độ dốc này sang độ dốc kia, và *con đường leo dốc hơn về phía trên* luôn là bên tiếp quản. Chỗ cong mở lên trên, như một thung lũng hay một nụ cười (@fig:ham-two-ways). Mỗi nhánh thuộc về một cơ chế khác.
+Vậy ở chỗ hai đường thẳng cắt nhau, đồ thị chuyển từ độ dốc này sang độ dốc kia, và bên tiếp quản luôn là *con đường đi lên dốc hơn*. Chỗ cong mở lên trên, như một thung lũng hay một nụ cười (@fig:ham-two-ways). Mỗi nhánh thuộc về một cơ chế khác.
 
 ## Hai giai đoạn nối tiếp {#sec:ham-in-a-row}
 
