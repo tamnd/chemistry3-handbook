@@ -10,7 +10,7 @@ title: The kit and the rules
 
 | Chapter | The question | What you need |
 | --- | --- | --- |
-| 1 | Does the energy on a food packet follow from the three masses beside it? | five closed packets, a pencil |
+| 1 | Does the energy on a food packet follow from the three masses beside it? | five closed packets, paper, a pencil |
 | 2 | Can a level stand still while everything moves? | two sheets of paper, scissors, a pencil |
 | 4 | Do the steps of a ladder add to the whole fall? | three sheets of paper, scissors, a ruler, a pencil |
 | 5 | Where does each carbon atom of glucose end? | some sheets of paper, scissors, a pencil |
