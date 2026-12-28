@@ -25,12 +25,12 @@ You cannot go this way without the extra facts. "So many becquerel, how many sie
 
 | What you want to know | What answers it | What it cannot say |
 | :---------------------------- | :---------------------------- | :---------------------------------------- |
-| How many atoms are there? | becquerel times mean life (@eq:clk-atoms-behind) | how long you will have to wait for one of them |
-| When is it gone? | the half-life; ten of them leave a thousandth | anything, when a mother makes more of it (@eq:clk-daughter) |
-| Is there more than the background? | two counts and their scatter (@eq:sur-critical) | "nothing": it says "less than" (@sec:sur-not-found) |
+| How many atoms are there? | becquerel times mean life, @eq:clk-atoms-behind | how long you will have to wait for one of them |
+| When is it gone? | the half-life; ten of them leave a thousandth | anything, when a mother makes more of it, @eq:clk-daughter |
+| Is there more than the background? | two counts and their scatter, @eq:sur-critical | "nothing": it says "less than" (@sec:sur-not-found) |
 | Which nuclide is it? | the places of two gamma lines (@sec:sur-one-name) | which compound the atoms sit in |
 | How much of the element is it? | grams, by @eq:clk-grams | what it does to anybody |
-| How thick must a wall be? | the half-value layer, for gamma rays (@eq:rys-half-layer) | where the last photon stops: there is no such place |
+| How thick must a wall be? | the half-value layer, for gamma rays, @eq:rys-half-layer | where the last photon stops: there is no such place |
 | What did a thing receive? | gray, with the time | what follows from it in a living body |
 | How do we compare plans for many people? | sievert, with the time and the group | whether one person will fall ill, or why (@sec:dse-for-planning) |
 | How old is it? | what is left, and what was there at the start (@sec:old-three-needs) | a year; it gives ranges with chances (@sec:old-chance-for-each-year) |

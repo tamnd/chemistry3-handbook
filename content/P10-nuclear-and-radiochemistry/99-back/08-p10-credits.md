@@ -4,7 +4,7 @@ title: Pictures, Data and Where to Go Next
 
 ## The pictures {#sec:p10-pictures}
 
-One picture of this volume is a photograph. It shows tracks in a cloud chamber (@fig:rys-lab-photo), the user Cloudylabs of Wikimedia Commons made it, and it has the licence CC BY-SA 3.0. We changed it [@cloudylabs2014]. The changed picture has the same licence.
+This volume has one photograph. It shows tracks in a cloud chamber, and it stands here twice: a piece in @fig:rys-tracks, and the whole in @fig:rys-lab-photo. The user Cloudylabs of Wikimedia Commons made it, and it has the licence CC BY-SA 3.0. We covered the words in it and cut out the piece [@cloudylabs2014]. The changed pictures have the same licence.
 
 Programs of the book drew all the others, and each program is in the folder `figs/P10`. Where a caption says "drawing", "model", "schematic" or "invented", take the idea from the picture and no number. A filled dot is something that somebody measured. The programs have the MIT licence, and you may change them.
 

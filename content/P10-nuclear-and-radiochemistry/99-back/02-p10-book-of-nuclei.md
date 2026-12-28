@@ -23,7 +23,7 @@ A novel with many people needs a list of its characters. Here are the nuclides t
 | indium-111 | 2.805 days | capture | $1.6\times 10^{16}$ | a metal that a wall takes (@sec:inv-measured) |
 | radon-222 | 3.822 days | alpha | $5.7\times 10^{15}$ | a gas that leaves the rock (Chapters 1 and 3) |
 | lutetium-177 | 6.644 days | beta | $4.1\times 10^{15}$ | a beta ray with an address (@sec:pet-address) |
-| iodine-131 | 8.025 days | beta | $4.6\times 10^{15}$ | the first weeks after an accident (@eq:fal-first-days) |
+| iodine-131 | 8.025 days | beta | $4.6\times 10^{15}$ | the first weeks after an accident, @eq:fal-first-days |
 | barium-140 | 12.75 days | beta | $2.7\times 10^{15}$ | the trace that would not leave barium (Chapter 11) |
 | phosphorus-32 | 14.27 days | beta | $1.1\times 10^{16}$ | phosphorus in plants and cells (Chapter 9) |
 | beryllium-7 | 53.22 days | capture | $1.3\times 10^{16}$ | a half-life that chemistry can move a little (Chapter 3) |

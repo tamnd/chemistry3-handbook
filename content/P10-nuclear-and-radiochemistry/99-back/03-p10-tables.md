@@ -108,7 +108,7 @@ Charged particles have an end [@niststar2026]. For beta rays the table takes the
 Means of groups. The dose of a single person can be ten times higher. A line without its time means nothing (@sec:dse-fair).
 
 | What | Dose in mSv | In which time |
-| :-------------------------------------------- | ---: | :------------------ |
+| :------------------------------------ | --------------: | :------------- |
 | a banana [@epafoodradioactivity2026] | 0.0001 | once |
 | a flight from New York to Los Angeles [@epacosmic2026] | 0.02 to 0.05 | some hours |
 | a flight from Tokyo to Frankfurt [@yasuda2026] | 0.051 | 14 hours |
