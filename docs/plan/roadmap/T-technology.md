@@ -15,7 +15,7 @@ From Math 3.0 the shelf takes differential equations (`math3:N4`), numerical ana
 | Code | Title | Level | Year or grades | Prerequisites | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | Chemical Engineering Principles | undergraduate | 2 | P2, F1 | 634 | A recycle loop with a purge that closes in mass and energy |
-| T2 | Transport Phenomena and Unit Operations | undergraduate | 3 | T1, P3 | 604 | A distillation column designed by hand and by program |
+| T2 | Transport Phenomena and Unit Operations | undergraduate | 3 | T1, P3 | 606 | A distillation column designed by hand and by program |
 | T3 | Green Chemistry | undergraduate | 3 | O2, P3, E2 | 380 | Two routes to ibuprofen compared by metrics and life cycle |
 | T4 | Industrial Chemistry | undergraduate | 3 | T1, I1, O2 | 440 | The ammonia process from equilibrium data to energy use |
 | T5 | Catalysis | undergraduate | 4 | I2, O3 | 420 | A turnover frequency calculated from an energy profile |
@@ -98,7 +98,7 @@ prereqs: [T1, P3]
 math3: [math3:N4]
 phys3: []
 cas: [47, 48]
-pages: 604
+pages: 606
 status: planned
 ```
 

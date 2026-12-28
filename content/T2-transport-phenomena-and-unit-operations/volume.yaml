@@ -5,7 +5,7 @@ description: >-
 slug: transport-phenomena-and-unit-operations
 level: undergraduate
 year: 3
-budget: 604                      # chapters 514, front matter 14, back matter 20, solutions 54 and index 2, all counted in a built draft
+budget: 606                      # chapters 514, front matter 14, back matter 22, solutions 54 and index 2, all counted in a built draft
 prerequisites: [T1, P3]
 math3: []
 phys3: []

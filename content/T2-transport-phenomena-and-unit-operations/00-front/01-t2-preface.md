@@ -23,7 +23,7 @@ The second half has one more idea. Often the push dies on the way, because the t
 - Choose a pump for a pipe, and say why it must not stand too high.
 - Say how large a heat exchanger must be, and what each degree costs.
 - Count the stages of a column with a pencil, and find its two edges.
-- Say why a gas is washed against the stream, how a cake filters, and why a drying curve bends.
+- Say why a gas is washed against the stream, and why a drying curve bends.
 - Give the least work that a separation needs, and compare it with what a machine takes.
 
 ## The milestone
@@ -45,6 +45,4 @@ One author plans and leads this series. AI agents wrote the text, the figures an
 - A number that we chose for a problem has the word "invented" beside it, or the word "model".
 - We looked for studies on what learners find hard in this subject. For some chapters we found none, and then the page says that its wrong ideas are our own guess.
 
-**What is not done yet.** No person has read this book as a whole, and no engineer has checked it at a real plant. No person with training in safety has read its pages. No person has done one of the home labs, and each of their pages says so. No person has done the milestone with a clock beside it, either. If you do a lab, you may be the first. Tell us what happened.
-
-The book will have mistakes. Please report each one at github.com/tamnd/chemistry3-handbook. The list of changes names every correction.
+**What is not done yet.** No person has read this book as a whole, and no engineer has checked it at a real plant. No person with training in safety has read its pages. No person has done one of the home labs, and each of their pages says so. No person has done the milestone with a clock beside it, either. If you do a lab, you may be the first. Tell us what happened, and report each mistake that you find at github.com/tamnd/chemistry3-handbook.

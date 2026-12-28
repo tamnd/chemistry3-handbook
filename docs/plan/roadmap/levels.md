@@ -63,7 +63,7 @@ The ranges of pages are a guess until the drafts of a volume are built; after th
 | [E1](E-environment-food.md#e1-chemistry-of-everyday-things) Chemistry of Everyday Things | 711 | 60 | Counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3). |
 | [E2](E-environment-food.md#e2-environmental-chemistry) Environmental Chemistry | 763 | 70 | Counted in the draft of the whole volume: 14 chapters 654, front matter 14, back matter with the index 25, solutions 70 (docs/plan/volumes/E2.md, section 2.3). |
 | [T1](T-technology.md#t1-chemical-engineering-principles) Chemical Engineering Principles | 634 | 56 | Counted in the draft of the whole volume: 12 chapters 540, front matter 16, back matter with the index 22, solutions 56 (docs/plan/volumes/T1.md, section 2.3). |
-| [T2](T-technology.md#t2-transport-phenomena-and-unit-operations) Transport Phenomena and Unit Operations | 604 | 46 | From two built chapters: Chapters 1 and 8 have 78 pages, as in the plan, so 12 chapters 498, solutions 46 from the words of these two, index 3, front and back matter 30; to be counted once more in the draft of the whole volume (docs/plan/volumes/T2.md, section 2.3). |
+| [T2](T-technology.md#t2-transport-phenomena-and-unit-operations) Transport Phenomena and Unit Operations | 606 | 54 | Counted in the draft of the whole volume: 12 chapters 514, front matter 14, back matter 22, solutions 54, index 2 (docs/plan/volumes/T2.md, section 2.3). |
 <!-- /gen -->
 
 The year field of an undergraduate volume says when a student usually reads it. Inside the undergraduate level, a prerequisite never has a larger year than the volume.
