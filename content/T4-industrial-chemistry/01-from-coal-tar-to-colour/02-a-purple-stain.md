@@ -52,7 +52,7 @@ Second, *it was strong*. A gram of a good dye colours a large piece of silk. So 
 
 Third, *somebody wanted it*. Perkin sent pieces of silk to a dyer in Scotland, and the dyer wrote back that this could be a valuable thing. He asked his buyer before he built his works.
 
-There is a fourth reason that nobody knew then. The colour is not one substance. In the best known part of it each molecule has 26 carbon atoms and four nitrogen atoms. Two pieces of it come from aniline and two from toluidine, which is an aniline with one more $\ce{CH3}$ [@wikipediamauveine2026]. Count the carbon: $6 + 6 + 7 + 7 = 26$. But Perkin had put in no toluidine. He had bad aniline.
+There is a fourth reason that nobody knew then. The colour is not one substance. In the best known part of it each molecule has 26 carbon atoms and four nitrogen atoms. Two pieces of it come from aniline and two from toluidine, which is an aniline with one more $\ce{CH3}$ [@wikipediamauveine2026]. It is a poison as aniline is, and one kind of it causes cancer in people [@wikipediaotoluidine2026]. Count the carbon: $6 + 6 + 7 + 7 = 26$. But Perkin had put in no toluidine. He had bad aniline.
 
 Where did the toluidine come from? Look at @fig:tar-tar-sorted-by-heat again. Benzene boils at 80 °C and toluene at 111 °C. A simple still does not part them well, so the benzene of 1856 had toluene in it, and the aniline made from it had toluidine. *With pure benzene there would have been no mauve.* The poor sorting of the waste went into the dye.
 

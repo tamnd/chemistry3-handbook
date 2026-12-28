@@ -6,7 +6,7 @@ You have seen a match burn. The yellow light is not the wood that burns. It is g
 
 ## Light from coal {#sec:tar-light}
 
-Around 1800 people learned to do it. Coal is heated in a closed vessel, a *retort*, so that no air gets in. It cannot burn there. It falls apart. A gas leaves through a pipe, is cooled and washed, and goes through the streets to the lamps. By 1859 there were about a thousand gasworks in Britain [@wikipediagaslighting2026].
+Around 1800 people learned to do it. Coal is heated in a closed vessel, a *retort*, so that no air gets in. It cannot burn there. It falls apart. A gas leaves through a pipe, is cooled and washed, and goes through the streets to the lamps. By 1859 there were about a thousand gasworks in Britain [@wikipediagaslighting2026]. The gas held carbon monoxide, so a leak in a house could poison the people in it [@wikipediacoalgas2026].
 
 But coal does not fall apart into gas and nothing else.
 
