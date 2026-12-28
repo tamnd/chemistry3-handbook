@@ -30,7 +30,7 @@ Các đường của @fig:mtc-ratchet do một chương trình nhỏ tính ra. M
 
 ## Chương này dẫn đến đâu {#sec:mtc-goes}
 
-Chương 12 có cũng bánh xe ấy trong một chiếc lá, với 14 răng và với ánh sáng thay cho thức ăn. Chương 13 hỏi ai nói "nhanh lên" và "chậm lại" với tất cả những thứ này. Trong Chương 14, năm cơ quan chia nhau ATP của một ngày. Người ta tìm ra hình dạng của những cỗ máy lớn như thế bằng cách nào thì có ở B5. Mặt điện của một bức tường, với các ion và điện áp của nó, có ở P7.
+Chương 12 cũng có bánh xe ấy trong một chiếc lá, với 14 răng và với ánh sáng thay cho thức ăn. Chương 13 hỏi ai nói "nhanh lên" và "chậm lại" với tất cả những thứ này. Trong Chương 14, năm cơ quan chia nhau ATP của một ngày. Người ta tìm ra hình dạng của những cỗ máy lớn như thế bằng cách nào thì có ở B5. Mặt điện của một bức tường, với các ion và điện áp của nó, có ở P7.
 
 ## Các cuốn khác {#sec:mtc-books}
 
