@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-03-excitation-is-a-shadow from figs/P9/p9-03-curves.py, function shadow; fig:glo-shadow -->
-<metadata id="m3-figure">{"name": "p9-03-excitation-is-a-shadow", "source": "figs/P9/p9-03-curves.py", "function": "shadow", "labels": ["fig:glo-shadow"], "sha256": "286cfd2a30878315b1d90ad33682b0641e36f353cdeaf994505b6d2d820e1de1", "kind": "graph", "sidecar": "0502a31604c22b8b2552faa89d0207cc2a9b631e7b1353b02966d85c5aed19a9", "alt": "Left: four glows of the blue protein with the same shape and the same place, with the heights 1.00, 0.93, 0.75 and 0.40. Right: the excitation spectrum of the protein with four dots at 435, 454, 420 and 400 nanometres that have the same four heights."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-excitation-is-a-shadow", "source": "figs/P9/p9-03-curves.py", "function": "shadow", "labels": ["fig:glo-shadow"], "sha256": "286cfd2a30878315b1d90ad33682b0641e36f353cdeaf994505b6d2d820e1de1", "kind": "graph", "sidecar": "787a9166f58d6776409529df792ba1b8a57492b2cfb31c95b2bf81cf7339f949", "alt": "Left: four glows of the blue protein with the same shape and the same place, with the heights 1.00, 0.93, 0.75 and 0.40. Right: the excitation spectrum of the protein with four dots at 435, 454, 420 and 400 nanometres that have the same four heights."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -36,10 +36,10 @@ readout:
 say:
   axis:
     en: "This carbon atom has three lithium neighbours at one and the same distance. The fourth stands across the cube, far away."
-    vi: "Nguyên tử carbon này có ba hàng xóm lithium ở cùng một khoảng cách. Nguyên tử thứ tư đứng ở góc đối diện, xa hẳn."
+    vi: "Nguyên tử carbon này có ba láng giềng lithium ở cùng một khoảng cách. Nguyên tử thứ tư đứng ở góc đối diện, xa hẳn."
   side:
     en: "Again three lithium neighbours, and their distances differ by about 3 pm. No carbon atom belongs to one lithium atom."
-    vi: "Lại là ba hàng xóm lithium, khoảng cách chênh nhau chừng 3 pm. Không nguyên tử carbon nào thuộc riêng về một nguyên tử lithium."
+    vi: "Lại là ba láng giềng lithium, khoảng cách chênh nhau chừng 3 pm. Không nguyên tử carbon nào thuộc riêng về một nguyên tử lithium."
 # Distances from the places in the figure, computed with Python.
 checks:
   - in: {atom: 1, turn: 145, tilt: 25}

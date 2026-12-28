@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="212.47pt" viewBox="0 0 359 212.47">
 <!-- figure p9-06-problem-three-glasses from figs/P9/p9-06-work.py, function glasses; fig:qch-problem-glasses -->
-<metadata id="m3-figure">{"name": "p9-06-problem-three-glasses", "source": "figs/P9/p9-06-work.py", "function": "glasses", "labels": ["fig:qch-problem-glasses"], "sha256": "3a44751d5804528d0ef0121f6bee10c7e967a814380372efd4555fe12a8a953c", "kind": "graph", "sidecar": "b18d08274e95592de1f262f7b8e87f2f62d98bad4f0c6fcd25c847c1a6d091f4", "alt": "Four straight lines on a scale of powers of ten, against the time from 0 to 20 nanoseconds. Alone begins at 1000 and falls to 82 at 20 nanoseconds. X begins at 500 and runs beside it. Y begins at 1000 and falls quicker, to 82 at 10 nanoseconds. Z begins at 500 and falls as quickly as Y."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-problem-three-glasses", "source": "figs/P9/p9-06-work.py", "function": "glasses", "labels": ["fig:qch-problem-glasses"], "sha256": "3a44751d5804528d0ef0121f6bee10c7e967a814380372efd4555fe12a8a953c", "kind": "graph", "sidecar": "e7f8c50d573d3e1324a7bc4d1638fec7438d48046ae0f5189a5ba25408a8e8a5", "alt": "Four straight lines on a scale of powers of ten, against the time from 0 to 20 nanoseconds. Alone begins at 1000 and falls to 82 at 20 nanoseconds. X begins at 500 and runs beside it. Y begins at 1000 and falls quicker, to 82 at 10 nanoseconds. Z begins at 500 and falls as quickly as Y."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

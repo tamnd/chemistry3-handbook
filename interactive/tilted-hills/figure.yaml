@@ -34,7 +34,7 @@ say:
     vi: "Độ nghiêng yếu: điện trường gấp đôi cho phần thắng thế gấp đôi. Đó là định luật Ohm."
   strong:
     en: "Such a field is about a million times stronger than in our experiment with 100 volts for one metre. The tilt is so strong here that the simple proportion begins to fail."
-    vi: "Điện trường này mạnh hơn khoảng một triệu lần so với thí nghiệm 100 volt trên mét của chúng ta. Ở đây độ nghiêng lớn đến nỗi quy tắc gấp đôi đơn giản bắt đầu sai."
+    vi: "Điện trường này mạnh hơn khoảng một triệu lần so với thí nghiệm 100 vôn trên mét của chúng ta. Ở đây độ nghiêng lớn đến nỗi quy tắc gấp đôi đơn giản bắt đầu sai."
 # Computed with a second program from the same formula. By hand for 100 and 1000 K: 0.03988/0.0861733 = 0.46279, and exp(0.46279) = 1.5885.
 checks:
   - in: {field: 0, t: 1000}

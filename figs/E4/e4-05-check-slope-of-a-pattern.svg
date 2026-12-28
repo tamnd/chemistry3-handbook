@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e4-05-check-slope-of-a-pattern from figs/E4/e4-05-patterns.py, function slope; fig:ppm-check-slope -->
-<metadata id="m3-figure">{"name": "e4-05-check-slope-of-a-pattern", "source": "figs/E4/e4-05-patterns.py", "function": "slope", "labels": ["fig:ppm-check-slope"], "sha256": "85d7dc018f04d034dd61738dbc55e5c032b77eb2a4883133e939f09b41d5a343", "kind": "graph", "alt": "Three patterns of seven rare earths with the letters A, B and C. A rises from left to right. B falls and has a steep right end. C falls gently."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-check-slope-of-a-pattern", "source": "figs/E4/e4-05-patterns.py", "function": "slope", "labels": ["fig:ppm-check-slope"], "sha256": "1315c0a5289c400873f9d9d32b6eb63e01a65de0456f367132d8a3c2e8859d29", "kind": "graph", "alt": "Three patterns of seven rare earths with the letters A, B and C. A rises from left to right. B falls and has a steep right end. C falls gently."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

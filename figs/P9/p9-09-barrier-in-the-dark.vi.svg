@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-09-barrier-in-the-dark from figs/P9/p9-09-curves.py, function barrier; fig:ret-barrier -->
-<metadata id="m3-figure">{"name": "p9-09-barrier-in-the-dark", "source": "figs/P9/p9-09-curves.py", "function": "barrier", "labels": ["fig:ret-barrier"], "sha256": "26ca3d70823bd9c2f2fe41af12cb3a094cef82555044f4ca51956212657cfab4", "kind": "graph", "sidecar": "904d49acf10bedd0c545ff3327b6d87cc3826ba50dcff651c04942f7d858a119", "alt": "A straight line that rises. To the right the height of the pass from 80 to 140 kJ/mol, upward the half-life at 25 degrees on a scale of powers of ten from seconds to ten thousand years. Azobenzene at 96 to 100 lies at hours, and two points for the dye of the eye lie at some hundred and some thousand years."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-barrier-in-the-dark", "source": "figs/P9/p9-09-curves.py", "function": "barrier", "labels": ["fig:ret-barrier"], "sha256": "26ca3d70823bd9c2f2fe41af12cb3a094cef82555044f4ca51956212657cfab4", "kind": "graph", "sidecar": "7b6aa358485f9b4aabb74b90edca139a15dd995ddd40b3f22c1ded8e3bba5894", "alt": "A straight line that rises. To the right the height of the pass from 80 to 140 kJ/mol, upward the half-life at 25 degrees on a scale of powers of ten from seconds to ten thousand years. Azobenzene at 96 to 100 lies at hours, and two points for the dye of the eye lie at some hundred and some thousand years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

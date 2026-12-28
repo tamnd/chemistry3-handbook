@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-06-misfit-in-two-parts from figs/Q2/q2-06-misfit-in-two-parts.py, function f; fig:ens-misfit-in-two-parts -->
-<metadata id="m3-figure">{"name": "q2-06-misfit-in-two-parts", "source": "figs/Q2/q2-06-misfit-in-two-parts.py", "function": "f", "labels": ["fig:ens-misfit-in-two-parts"], "sha256": "237a1955279892ca8a0c4f3c6e65e95f7539f16053ee57dfbe0da55af43879c3", "kind": "graph", "alt": "The misfit in kilojoules per mole against the temperature from 0 to 1600 K. Rings on the line at zero: our sums with no mistake. A flat dashed line at minus 5: Delta E too low by 5. A solid line that falls from zero at 0 K to minus 1.7 at 298 K and minus 8.6 at 1500 K: the number s of hydrogen forgotten."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-misfit-in-two-parts", "source": "figs/Q2/q2-06-misfit-in-two-parts.py", "function": "f", "labels": ["fig:ens-misfit-in-two-parts"], "sha256": "4c71002b8fa8953b5d577d7b7583c079a3e0c1e2fa30cb0e9426aa3aa942a7d8", "kind": "graph", "alt": "The misfit in kilojoules per mole against the temperature from 0 to 1600 K. Rings on the line at zero: our sums with no mistake. A flat dashed line at minus 5: Delta E too low by 5. A solid line that falls from zero at 0 K to minus 1.7 at 298 K and minus 8.6 at 1500 K: the number s of hydrogen forgotten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

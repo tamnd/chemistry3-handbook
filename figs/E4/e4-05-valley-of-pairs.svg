@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-05-valley-of-pairs from figs/E4/e4-05-fit.py, function valley; fig:ppm-valley-of-pairs -->
-<metadata id="m3-figure">{"name": "e4-05-valley-of-pairs", "source": "figs/E4/e4-05-fit.py", "function": "valley", "labels": ["fig:ppm-valley-of-pairs"], "sha256": "d0e6e8058e54cae0f8f46a98507cdd7b35c64d6fd4ec9a7f23a6432dbb1bcb68", "kind": "graph", "alt": "The start of the rock, from 1.5 to 5 times the chondrite, against the melted share that fits best. Squares lie on a line that rises from 4 percent at 2 to 17 percent at 5. The middle part, from about 2.4 to 4.1, is dark."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-valley-of-pairs", "source": "figs/E4/e4-05-fit.py", "function": "valley", "labels": ["fig:ppm-valley-of-pairs"], "sha256": "1591b62474bc20ba04d4cfb3a132dc9b52707288d82a02bb6aea890629fcf172", "kind": "graph", "alt": "The start of the rock, from 1.5 to 5 times the chondrite, against the melted share that fits best. Squares lie on a line that rises from 4 percent at 2 to 17 percent at 5. The middle part, from about 2.4 to 4.1, is dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

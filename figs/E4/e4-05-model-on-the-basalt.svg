@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-05-model-on-the-basalt from figs/E4/e4-05-fit.py, function fits; fig:ppm-model-on-the-basalt -->
-<metadata id="m3-figure">{"name": "e4-05-model-on-the-basalt", "source": "figs/E4/e4-05-fit.py", "function": "fits", "labels": ["fig:ppm-model-on-the-basalt"], "sha256": "d0e6e8058e54cae0f8f46a98507cdd7b35c64d6fd4ec9a7f23a6432dbb1bcb68", "kind": "graph", "alt": "Pattern of six rare earths. Dots show basalt 558-29-1, from 36 for cerium to 16 for lutetium. Three lines with squares are models. The one for 3 percent lies above the dots, the one for 10 percent below, and the one for 7 percent goes through them."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-model-on-the-basalt", "source": "figs/E4/e4-05-fit.py", "function": "fits", "labels": ["fig:ppm-model-on-the-basalt"], "sha256": "1591b62474bc20ba04d4cfb3a132dc9b52707288d82a02bb6aea890629fcf172", "kind": "graph", "alt": "Pattern of six rare earths. Dots show basalt 558-29-1, from 36 for cerium to 16 for lutetium. Three lines with squares are models. The one for 3 percent lies above the dots, the one for 10 percent below, and the one for 7 percent goes through them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

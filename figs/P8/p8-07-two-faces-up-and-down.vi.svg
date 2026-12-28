@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.67pt" height="241.27pt" viewBox="0 0 375.67 241.27">
 <!-- figure p8-07-two-faces-up-and-down from figs/P8/p8-07-pictures.py, function faces; fig:por-two-faces -->
-<metadata id="m3-figure">{"name": "p8-07-two-faces-up-and-down", "source": "figs/P8/p8-07-pictures.py", "function": "faces", "labels": ["fig:por-two-faces"], "sha256": "7ec8731d8284c3b7b5ed55c4d706efe3e6804b300359847f95ffcce69f5bbebb", "kind": "drawing", "sidecar": "580f44563b759306fb542b077f9c636343a82f8aa50dd55f1c90ec56ce21d6f1", "alt": "Above, a hole with a coat on its wall; beside it its cross section, a ring with one curve. Below, the full hole with a hollow face at each end like the inside of a ball."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-two-faces-up-and-down", "source": "figs/P8/p8-07-pictures.py", "function": "faces", "labels": ["fig:por-two-faces"], "sha256": "7ec8731d8284c3b7b5ed55c4d706efe3e6804b300359847f95ffcce69f5bbebb", "kind": "drawing", "sidecar": "960396ba7d932a3c308ed4ed54e11f66a05b51eb10605870a2fd1fbf5335f8ff", "alt": "Above, a hole with a coat on its wall; beside it its cross section, a ring with one curve. Below, the full hole with a hollow face at each end like the inside of a ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

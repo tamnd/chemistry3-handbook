@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.49pt" height="190.87pt" viewBox="0 0 376.49 190.87">
 <!-- figure p9-10-cage-in-a-liquid from figs/P9/p9-10-pictures.py, function in_cage; fig:ktn-cage -->
-<metadata id="m3-figure">{"name": "p9-10-cage-in-a-liquid", "source": "figs/P9/p9-10-pictures.py", "function": "in_cage", "labels": ["fig:ktn-cage"], "sha256": "8d381cdcff7d68c51c6e91e84b6d9a1ed67381d2cc2a407cd7a3e67608fee847", "kind": "particles", "sidecar": "8ecb20aded536fccec5e0d571fab43b68a478b251ff64139786df61ca6b010b3", "alt": "Two rows. In both, a molecule in a ring of neighbours takes a photon and opens. Upper row: the wall stays closed and the pair joins again. Lower row: a gap opens in the wall and one of the two leaves."}</metadata>
+<metadata id="m3-figure">{"name": "p9-10-cage-in-a-liquid", "source": "figs/P9/p9-10-pictures.py", "function": "in_cage", "labels": ["fig:ktn-cage"], "sha256": "8d381cdcff7d68c51c6e91e84b6d9a1ed67381d2cc2a407cd7a3e67608fee847", "kind": "particles", "sidecar": "fa0df44739e13b725d88f9c69c43863a24fae3a38f5a2c84fb4ebf8ec2c4d000", "alt": "Two rows. In both, a molecule in a ring of neighbours takes a photon and opens. Upper row: the wall stays closed and the pair joins again. Lower row: a gap opens in the wall and one of the two leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

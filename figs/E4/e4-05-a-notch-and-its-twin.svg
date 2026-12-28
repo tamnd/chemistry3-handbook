@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-05-a-notch-and-its-twin from figs/E4/e4-05-europium.py, function twin; fig:ppm-notch-and-twin -->
-<metadata id="m3-figure">{"name": "e4-05-a-notch-and-its-twin", "source": "figs/E4/e4-05-europium.py", "function": "twin", "labels": ["fig:ppm-notch-and-twin"], "sha256": "1fe30abb1ea6ba5ea0cfee454d541e60202d2d2c23021a2a37220f53c1335387", "kind": "graph", "alt": "Left: samarium, europium and gadolinium in three states. A flat line at 1. The melt that is left has 1.91, 1.58 and 1.91, a small notch. The plagioclase that left has 0.09, 0.42 and 0.09, a high hill."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-a-notch-and-its-twin", "source": "figs/E4/e4-05-europium.py", "function": "twin", "labels": ["fig:ppm-notch-and-twin"], "sha256": "107f9df1bda374d831363e64dd9ac059f2ffe150e89ff64eb660c5e54edbad6e", "kind": "graph", "alt": "Left: samarium, europium and gadolinium in three states. A flat line at 1. The melt that is left has 1.91, 1.58 and 1.91, a small notch. The plagioclase that left has 0.09, 0.42 and 0.09, a high hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

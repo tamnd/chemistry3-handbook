@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p9-06-problem-unknown-quencher from figs/P9/p9-06-work.py, function tubes; fig:qch-problem-tubes -->
-<metadata id="m3-figure">{"name": "p9-06-problem-unknown-quencher", "source": "figs/P9/p9-06-work.py", "function": "tubes", "labels": ["fig:qch-problem-tubes"], "sha256": "3a44751d5804528d0ef0121f6bee10c7e967a814380372efd4555fe12a8a953c", "kind": "drawing", "sidecar": "b18d08274e95592de1f262f7b8e87f2f62d98bad4f0c6fcd25c847c1a6d091f4", "alt": "Five tubes with a dye and more and more of a partner. Partner 0, 5, 10, 15 and 20 millimoles in a litre. Photons in a second 19820, 15420, 12430, 10430 and 9020. Lifetimes 12.0, 9.1, 7.6, 6.3 and 5.5 nanoseconds."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-problem-unknown-quencher", "source": "figs/P9/p9-06-work.py", "function": "tubes", "labels": ["fig:qch-problem-tubes"], "sha256": "3a44751d5804528d0ef0121f6bee10c7e967a814380372efd4555fe12a8a953c", "kind": "drawing", "sidecar": "e7f8c50d573d3e1324a7bc4d1638fec7438d48046ae0f5189a5ba25408a8e8a5", "alt": "Five tubes with a dye and more and more of a partner. Partner 0, 5, 10, 15 and 20 millimoles in a litre. Photons in a second 19820, 15420, 12430, 10430 and 9020. Lifetimes 12.0, 9.1, 7.6, 6.3 and 5.5 nanoseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

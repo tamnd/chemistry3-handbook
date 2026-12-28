@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-09-check-place-the-photon from figs/P9/p9-09-curves.py, function place; fig:ret-check-place -->
-<metadata id="m3-figure">{"name": "p9-09-check-place-the-photon", "source": "figs/P9/p9-09-curves.py", "function": "place", "labels": ["fig:ret-check-place"], "sha256": "26ca3d70823bd9c2f2fe41af12cb3a094cef82555044f4ca51956212657cfab4", "kind": "graph", "sidecar": "904d49acf10bedd0c545ff3327b6d87cc3826ba50dcff651c04942f7d858a119", "alt": "The two curves of the model with four arrows. A goes straight up at 0 degrees, B goes straight down at 66 degrees from the upper to the lower curve, C runs along the lower curve over its hill, and D goes slanted from the bent form to the upper curve at 47 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-check-place-the-photon", "source": "figs/P9/p9-09-curves.py", "function": "place", "labels": ["fig:ret-check-place"], "sha256": "26ca3d70823bd9c2f2fe41af12cb3a094cef82555044f4ca51956212657cfab4", "kind": "graph", "sidecar": "7b6aa358485f9b4aabb74b90edca139a15dd995ddd40b3f22c1ded8e3bba5894", "alt": "The two curves of the model with four arrows. A goes straight up at 0 degrees, B goes straight down at 66 degrees from the upper to the lower curve, C runs along the lower curve over its hill, and D goes slanted from the bent form to the upper curve at 47 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

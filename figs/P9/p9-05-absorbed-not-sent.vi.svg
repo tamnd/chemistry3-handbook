@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.45pt" height="183.67pt" viewBox="0 0 337.45 183.67">
 <!-- figure p9-05-absorbed-not-sent from figs/P9/p9-05-reference.py, function absorbed; fig:qyd-absorbed-not-sent -->
-<metadata id="m3-figure">{"name": "p9-05-absorbed-not-sent", "source": "figs/P9/p9-05-reference.py", "function": "absorbed", "labels": ["fig:qyd-absorbed-not-sent"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "graph", "sidecar": "f442d92f212a75362dcaebda5039e47a913c4c68c87c1d83160ff2a69454e70c", "alt": "A curve that starts steeply at zero, reaches 0.90 at the absorbance 1 and bends toward 1. A dashed straight line leaves it early and passes 1 at the absorbance 0.43."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-absorbed-not-sent", "source": "figs/P9/p9-05-reference.py", "function": "absorbed", "labels": ["fig:qyd-absorbed-not-sent"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "graph", "sidecar": "08109039a9542a3cc3d2d47cb628a52d1d60fa4a54a540d22ad2df6e3e8c15b2", "alt": "A curve that starts steeply at zero, reaches 0.90 at the absorbance 1 and bends toward 1. A dashed straight line leaves it early and passes 1 at the absorbance 0.43."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

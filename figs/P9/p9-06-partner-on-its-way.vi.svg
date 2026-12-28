@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p9-06-partner-on-its-way from figs/P9/p9-06-rates.py, function walk; fig:qch-walk -->
-<metadata id="m3-figure">{"name": "p9-06-partner-on-its-way", "source": "figs/P9/p9-06-rates.py", "function": "walk", "labels": ["fig:qch-walk"], "sha256": "5d29eda202a9cb0d98d218188783b4c6b2979509a5f6054096d72796a0ca2eb4", "kind": "particles", "sidecar": "b286d2af341bf67f94fd7dcfa90b52eb23e91d9a76da6485172c6495ff20c7a1", "alt": "A square field. In the middle stands an excited molecule with a dashed circle of 15 nanometres around it. Many small red squares stand in rows with some disorder, about 5.5 nanometres apart. From one of them near the edge of the circle a crooked line leads through the field, a simulated walk of 19.3 nanoseconds."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-partner-on-its-way", "source": "figs/P9/p9-06-rates.py", "function": "walk", "labels": ["fig:qch-walk"], "sha256": "5d29eda202a9cb0d98d218188783b4c6b2979509a5f6054096d72796a0ca2eb4", "kind": "particles", "sidecar": "25e8817b676c7f6dcefecb876c2ee84a278fc56710bcd34e75a79af9e7a256ec", "alt": "A square field. In the middle stands an excited molecule with a dashed circle of 15 nanometres around it. Many small red squares stand in rows with some disorder, about 5.5 nanometres apart. From one of them near the edge of the circle a crooked line leads through the field, a simulated walk of 19.3 nanoseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.85pt" height="183.67pt" viewBox="0 0 377.85 183.67">
 <!-- figure p8-07-three-views-hole from figs/P8/p8-07-pictures.py, function views; fig:por-three-views -->
-<metadata id="m3-figure">{"name": "p8-07-three-views-hole", "source": "figs/P8/p8-07-pictures.py", "function": "views", "labels": ["fig:por-three-views"], "sha256": "7ec8731d8284c3b7b5ed55c4d706efe3e6804b300359847f95ffcce69f5bbebb", "kind": "three-views", "sidecar": "580f44563b759306fb542b077f9c636343a82f8aa50dd55f1c90ec56ce21d6f1", "alt": "Left a brown brick. Middle one hole, cut along its length, half full of liquid with a hollow face. Right a curve with one step."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-three-views-hole", "source": "figs/P8/p8-07-pictures.py", "function": "views", "labels": ["fig:por-three-views"], "sha256": "7ec8731d8284c3b7b5ed55c4d706efe3e6804b300359847f95ffcce69f5bbebb", "kind": "three-views", "sidecar": "960396ba7d932a3c308ed4ed54e11f66a05b51eb10605870a2fd1fbf5335f8ff", "alt": "Left a brown brick. Middle one hole, cut along its length, half full of liquid with a hollow face. Right a curve with one step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

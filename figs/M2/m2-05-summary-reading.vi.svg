@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.36pt" height="67.03pt" viewBox="0 0 352.36 67.03">
 <!-- figure m2-05-summary-reading from figs/M2/m2-05-width-mixture-glass.py, function summary; fig:pdr-summary -->
-<metadata id="m3-figure">{"name": "m2-05-summary-reading", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "summary", "labels": ["fig:pdr-summary"], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "drawing", "sidecar": "b941adc1794de992f378021e5c2c2ba77f0d91e3013432bac8dd107c2b6b66f2", "alt": "Six boxes in a chain: angle, distance, numbers, cell, strength, doubt. Under each box stands what the reader does there."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-summary-reading", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "summary", "labels": ["fig:pdr-summary"], "sha256": "954da07f31013491594a45b695a36d2e9192e18500c44d4fe8b62630f0d4fe09", "kind": "drawing", "sidecar": "d26370e6bd30e861b4121ef7eedce8be79033bb70385efeee8bb9d30e73b5df8", "alt": "Six boxes in a chain: angle, distance, numbers, cell, strength, doubt. Under each box stands what the reader does there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

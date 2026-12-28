@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="108.07pt" viewBox="0 0 378.1 108.07">
 <!-- figure i3-02-check-both-ways from figs/I3/i3-02-ions.py, function both; fig:ctn-check-both -->
-<metadata id="m3-figure">{"name": "i3-02-check-both-ways", "source": "figs/I3/i3-02-ions.py", "function": "both", "labels": ["fig:ctn-check-both"], "sha256": "c0128abfdbdd7ceca56a7543d0c8ca83ac0605bd5f51c25adb9ae26e6676873f", "kind": "drawing", "sidecar": "e5c2e6a006a7411a0a87486fc4ed1ea57ac64a39fbe52ea734a1f42b3d98578e", "alt": "A table with three complexes and empty places for the oxidation number, the d electrons, and the totals of the two ways."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-check-both-ways", "source": "figs/I3/i3-02-ions.py", "function": "both", "labels": ["fig:ctn-check-both"], "sha256": "c0128abfdbdd7ceca56a7543d0c8ca83ac0605bd5f51c25adb9ae26e6676873f", "kind": "drawing", "sidecar": "f26ccdd9a81faf1d53fd1e086339eba3329897fad1784dc19ab182b346b7d265", "alt": "A table with three complexes and empty places for the oxidation number, the d electrons, and the totals of the two ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

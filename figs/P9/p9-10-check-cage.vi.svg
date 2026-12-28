@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-10-check-cage from figs/P9/p9-10-pictures.py, function streams; fig:ktn-check-cage -->
-<metadata id="m3-figure">{"name": "p9-10-check-cage", "source": "figs/P9/p9-10-pictures.py", "function": "streams", "labels": ["fig:ktn-check-cage"], "sha256": "8d381cdcff7d68c51c6e91e84b6d9a1ed67381d2cc2a407cd7a3e67608fee847", "kind": "drawing", "sidecar": "8ecb20aded536fccec5e0d571fab43b68a478b251ff64139786df61ca6b010b3", "alt": "Three streams of 100 pairs. A: 48 get out to the right and 52 go back. B: 5 get out and 95 go back. C: 98 get out and 2 go back."}</metadata>
+<metadata id="m3-figure">{"name": "p9-10-check-cage", "source": "figs/P9/p9-10-pictures.py", "function": "streams", "labels": ["fig:ktn-check-cage"], "sha256": "8d381cdcff7d68c51c6e91e84b6d9a1ed67381d2cc2a407cd7a3e67608fee847", "kind": "drawing", "sidecar": "fa0df44739e13b725d88f9c69c43863a24fae3a38f5a2c84fb4ebf8ec2c4d000", "alt": "Three streams of 100 pairs. A: 48 get out to the right and 52 go back. B: 5 get out and 95 go back. C: 98 get out and 2 go back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

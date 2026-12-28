@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-07-check-give-the-doubt from figs/P9/p9-07-models.py, function doubt; fig:rul-check-doubt -->
-<metadata id="m3-figure">{"name": "p9-07-check-give-the-doubt", "source": "figs/P9/p9-07-models.py", "function": "doubt", "labels": ["fig:rul-check-doubt"], "sha256": "7f8db201bcaad995eb81be5c3c8c6368ee1cbb8e25b9a3aa66f6239a16703ec1", "kind": "graph", "sidecar": "09ed78afc12b907d0fdb1e7fe9592cab4c59f1aa8de5494995a53345d7bf9d11", "alt": "The curve of the share for a Förster distance of 6.0 nanometres. Three open dots A, B and C with bars of 0.04 up and down lie on it at the shares 0.15, 0.60 and 0.95."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-check-give-the-doubt", "source": "figs/P9/p9-07-models.py", "function": "doubt", "labels": ["fig:rul-check-doubt"], "sha256": "7f8db201bcaad995eb81be5c3c8c6368ee1cbb8e25b9a3aa66f6239a16703ec1", "kind": "graph", "sidecar": "5291fcaf54f5f916f9f42d252ea96db2025e49cb56c6234bf580ee240f05cf18", "alt": "The curve of the share for a Förster distance of 6.0 nanometres. Three open dots A, B and C with bars of 0.04 up and down lie on it at the shares 0.15, 0.60 and 0.95."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

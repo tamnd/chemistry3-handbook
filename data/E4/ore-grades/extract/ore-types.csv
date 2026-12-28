@@ -1,0 +1,18 @@
+deposit,model,page,metal,substance,grade_kind,grade_mean,grade_sd,grade_n,tonnage_log10_mean,tonnage_log10_sd,tonnage_n,metal_ppm,in_the_table
+"iron formation",Algoma Fe and Superior Fe,300,Fe,Fe,percent,50.83,13.65,66,8.218,0.9105,66,5.083e+05,yes
+"sulfide lens on an old sea floor",Kuroko massive sulfide,299,Zn,Zn,log10 percent,0.4482,0.4626,330,6.175,0.8495,432,2.807e+04,yes
+"gold in limestone",Carbonate-hosted Au-Ag,299,Au,Au,log10 g/t,0.4106,0.3914,34,6.706,0.5202,35,2.574,yes
+"lead in sandstone",Sandstone-hosted Pb-Zn,300,Pb,Pb,log10 percent,0.3332,0.3011,20,6.729,0.8268,20,2.154e+04,yes
+"gold in veins of quartz",Sado epithermal vein,298,Au,Au,log10 g/t,0.8363,0.4007,18,5.472,0.7876,20,6.86,yes
+"tungsten beside granite",W skarn,294,W,WO3,log10 percent,-0.1826,0.2430,28,6.016,1.025,28,5208,yes
+"tin in veins",Sn vein,294,Sn,Sn,log10 percent,0.1038,0.2028,43,5.374,1.000,43,1.27e+04,yes
+"mercury at a hot spring",Hot-spring Hg,299,Hg,Hg,log10 percent,-0.4622,0.2002,20,3.978,1.312,20,3450,yes
+"porphyry copper, compiled 1986",Porphyry copper,295,Cu,Cu,log10 percent,-0.2690,0.1900,208,8.159,0.6864,208,5383,size only
+"nickel at the bottom of old lava",Komatiitic Ni-Cu,293,Ni,Ni,log10 percent,0.1790,0.2600,31,6.235,0.7266,31,1.51e+04,extra row
+"silver in veins of quartz",Sado epithermal vein,298,Ag,Ag,log10 g/t,1.579,0.6647,20,5.472,0.7876,20,37.93,extra row
+"copper in layers of old mud",Sediment-hosted Cu,300,Cu,Cu,log10 percent,0.3317,0.2540,57,7.341,0.9186,57,2.146e+04,extra row
+"chromite in small bodies",Minor podiform Cr,293,Cr,Cr2O3,percent,42.13,7.775,435,2.112,0.9292,435,2.883e+05,no
+"chromite in large bodies",Major podiform Cr,293,Cr,Cr2O3,percent,44.03,7.291,174,4.321,0.7598,174,3.013e+05,no
+"sulfide lens on an old sea floor",Kuroko massive sulfide,299,Cu,Cu,log10 percent,0.0999,0.3493,432,6.175,0.8495,432,1.259e+04,no
+"sulfide lens on an old sea floor",Kuroko massive sulfide,299,Pb,Pb,log10 percent,-0.1269,0.5506,184,6.175,0.8495,432,7466,no
+"gold with quartz, little sulfide",Low-sulfide Au-quartz vein,301,Au,Au,log10 g/t,1.203,0.3327,313,4.470,1.163,313,15.96,no

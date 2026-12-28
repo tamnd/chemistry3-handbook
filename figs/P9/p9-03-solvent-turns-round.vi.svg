@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-03-solvent-turns-round from figs/P9/p9-03-pictures.py, function solvent; fig:glo-solvent -->
-<metadata id="m3-figure">{"name": "p9-03-solvent-turns-round", "source": "figs/P9/p9-03-pictures.py", "function": "solvent", "labels": ["fig:glo-solvent"], "sha256": "9bc2e49b84ac0d7a857c66e573a8490546fc556f955ac0f1ec170d4f14a3a364", "kind": "particles", "sidecar": "0c1376a784c96049525c49462ab79bfacb67a675408dc6018b1f3ccc1b9aec85", "alt": "A dye with eight neighbours at three moments. Before the flash the dye has a short arrow and the small arrows around it stand loosely against it. Right after the flash the dye has a long arrow and the small arrows stand as before. Later the small arrows have all turned to fit the long arrow."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-solvent-turns-round", "source": "figs/P9/p9-03-pictures.py", "function": "solvent", "labels": ["fig:glo-solvent"], "sha256": "9bc2e49b84ac0d7a857c66e573a8490546fc556f955ac0f1ec170d4f14a3a364", "kind": "particles", "sidecar": "482c0fc79b94643a9c8f4b461d4b87544e527e6f1e906e283eb7de527aa98ba5", "alt": "A dye with eight neighbours at three moments. Before the flash the dye has a short arrow and the small arrows around it stand loosely against it. Right after the flash the dye has a long arrow and the small arrows stand as before. Later the small arrows have all turned to fit the long arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e4-11-a-slow-walk from figs/E4/e4-11-ground.py, function walk; fig:gwt-slow-walk -->
-<metadata id="m3-figure">{"name": "e4-11-a-slow-walk", "source": "figs/E4/e4-11-ground.py", "function": "walk", "labels": ["fig:gwt-slow-walk"], "sha256": "d6b0461d5c3e356a8eb1fbf7d16827b1c184c00a375f0ad5cf64553cdf080166", "kind": "drawing", "alt": "A hill cut open, with a brook in the valley on the right. Three arrows show ways of the water. A short one runs through the soil to the slope: days or weeks. A middle one runs through the rock to the brook: years. A deep one goes down where the clay ends and runs below the clay: thousands of years."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-a-slow-walk", "source": "figs/E4/e4-11-ground.py", "function": "walk", "labels": ["fig:gwt-slow-walk"], "sha256": "494bf9a6bf21989496412e5cde1dc934d46a1ce874a5c2236455a815b9abbce6", "kind": "drawing", "alt": "A hill cut open, with a brook in the valley on the right. Three arrows show ways of the water. A short one runs through the soil to the slope: days or weeks. A middle one runs through the rock to the brook: years. A deep one goes down where the clay ends and runs below the clay: thousands of years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

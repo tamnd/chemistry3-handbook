@@ -2,7 +2,7 @@
 chbFigure("add-one-rung", (function () {
   /* the numbers of data/Q2/water-ladder and data/Q2/set-trials for the rungs D, T, Q and 5; the last polarizability was not computed */
   var K = [24, 58, 115, 201], HF = [-76.0267709, -76.0571257, -76.0647899, -76.0670452], DIPOLE = [2.0574, 2.0260, 2.0082, 2.0025], PULL = [0.7546, 0.9975, 1.1080];
-  var W = 460, H = 270, X0 = 214, X1 = 448, LOW = -3, HIGH = 2, KJ = 2625.4996, GREY = "#6B7280", BLUE = "#1D4ED8", ORANGE = "#B45309";
+  var W = 460, H = 270, X0 = 214, X1 = 444, LOW = -3, HIGH = 2, KJ = 2625.4996, GREY = "#6B7280", BLUE = "#1D4ED8", ORANGE = "#B45309";
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
   function text(c, x, y, s, anchor) { return '<text class="' + c + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (anchor || "middle") + '">' + s + "</text>"; }
   function line(c, x1, y1, x2, y2) { return '<line class="' + c + '" x1="' + x1.toFixed(1) + '" y1="' + y1.toFixed(1) + '" x2="' + x2.toFixed(1) + '" y2="' + y2.toFixed(1) + '"/>'; }

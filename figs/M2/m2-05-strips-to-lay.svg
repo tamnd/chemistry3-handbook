@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure m2-05-strips-to-lay from figs/M2/m2-05-width-mixture-glass.py, function strips; fig:pdr-strips-to-lay -->
-<metadata id="m3-figure">{"name": "m2-05-strips-to-lay", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "strips", "labels": ["fig:pdr-strips-to-lay"], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "graph", "alt": "Seven strips with one scale from 20 to 60 degrees. Six carry the measured lines of sodium chloride, potassium chloride, potassium bromide, calcium fluoride, caesium chloride and silicon. The seventh, with a question mark, is a mixture of two of them."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-strips-to-lay", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "strips", "labels": ["fig:pdr-strips-to-lay"], "sha256": "954da07f31013491594a45b695a36d2e9192e18500c44d4fe8b62630f0d4fe09", "kind": "graph", "alt": "Seven strips with one scale from 20 to 60 degrees. Six carry the measured lines of sodium chloride, potassium chloride, potassium bromide, calcium fluoride, caesium chloride and silicon. The seventh, with a question mark, is a mixture of two of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

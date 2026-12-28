@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-04-why-frozen from figs/P9/p9-04-traps.py, function frozen; fig:aft-why-frozen -->
-<metadata id="m3-figure">{"name": "p9-04-why-frozen", "source": "figs/P9/p9-04-traps.py", "function": "frozen", "labels": ["fig:aft-why-frozen"], "sha256": "d34946b63ccd5be7cd5773dadee4d53f28e5bc31c7f73284bb865397270b99ce", "kind": "particles", "sidecar": "9c9dd1b8cda3f1764b53d2a43ac7d22a2337edd2350ba9c7a9e9b7fd4847fa62", "alt": "Two fields with one excited molecule with a star in the middle. Left, liquid: the neighbours lie without order, each has a small arrow for its motion, and one of them touches the excited molecule, from which a wavy grey arrow goes out. Right, frozen glass: the neighbours lie without order too, but no arrow stands beside them, and a straight orange arrow for light goes out."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-why-frozen", "source": "figs/P9/p9-04-traps.py", "function": "frozen", "labels": ["fig:aft-why-frozen"], "sha256": "d34946b63ccd5be7cd5773dadee4d53f28e5bc31c7f73284bb865397270b99ce", "kind": "particles", "sidecar": "f4d9d59474a38c6bdb8a5b87d7acf60bf6279214b533a4a7508343d07aa2b4da", "alt": "Two fields with one excited molecule with a star in the middle. Left, liquid: the neighbours lie without order, each has a small arrow for its motion, and one of them touches the excited molecule, from which a wavy grey arrow goes out. Right, frozen glass: the neighbours lie without order too, but no arrow stands beside them, and a straight orange arrow for light goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-02-stairs-to-the-lowest from figs/P9/p9-02-maps.py, function stairs; fig:jab-stairs -->
-<metadata id="m3-figure">{"name": "p9-02-stairs-to-the-lowest", "source": "figs/P9/p9-02-maps.py", "function": "stairs", "labels": ["fig:jab-stairs"], "sha256": "1a31f3f68bb639c0d337806c63f9f491f5f7baef8f953ea34f19f9adf7f8438d", "kind": "drawing", "sidecar": "e7a958c4caca974286f19effe7f918c6318d67c7c8eb6bf6b25c12c6514fe885", "alt": "Two photons lift two molecules, the first to S2 and the second to a high rung of S1. Small grey arrows go down the rungs from both. Both dots then sit on the lowest rung of S1. The words say that the heat goes out within about 10 ps. From there a blue arrow goes down after some nanoseconds."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-stairs-to-the-lowest", "source": "figs/P9/p9-02-maps.py", "function": "stairs", "labels": ["fig:jab-stairs"], "sha256": "1a31f3f68bb639c0d337806c63f9f491f5f7baef8f953ea34f19f9adf7f8438d", "kind": "drawing", "sidecar": "c7db52372dba54519c49d3c7e8c088d1e649651749ee16fa1014172d4d926fc1", "alt": "Two photons lift two molecules, the first to S2 and the second to a high rung of S1. Small grey arrows go down the rungs from both. Both dots then sit on the lowest rung of S1. The words say that the heat goes out within about 10 ps. From there a blue arrow goes down after some nanoseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

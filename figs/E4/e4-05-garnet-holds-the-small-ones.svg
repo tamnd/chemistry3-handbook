@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e4-05-garnet-holds-the-small-ones from figs/E4/e4-05-patterns.py, function garnet; fig:ppm-garnet-holds-the-small-ones -->
-<metadata id="m3-figure">{"name": "e4-05-garnet-holds-the-small-ones", "source": "figs/E4/e4-05-patterns.py", "function": "garnet", "labels": ["fig:ppm-garnet-holds-the-small-ones"], "sha256": "85d7dc018f04d034dd61738dbc55e5c032b77eb2a4883133e939f09b41d5a343", "kind": "graph", "alt": "The melt at 7 percent as a pattern of seven rare earths. Without garnet it falls gently from 30 to 13. With 4 percent of garnet it starts at the same 30 and falls to 4.4 for ytterbium and 4.3 for lutetium."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-garnet-holds-the-small-ones", "source": "figs/E4/e4-05-patterns.py", "function": "garnet", "labels": ["fig:ppm-garnet-holds-the-small-ones"], "sha256": "1315c0a5289c400873f9d9d32b6eb63e01a65de0456f367132d8a3c2e8859d29", "kind": "graph", "alt": "The melt at 7 percent as a pattern of seven rare earths. Without garnet it falls gently from 30 to 13. With 4 percent of garnet it starts at the same 30 and falls to 4.4 for ytterbium and 4.3 for lutetium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

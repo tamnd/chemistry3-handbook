@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure q2-06-check-sign-of-the-misfit from figs/Q2/q2-06-check-sign-of-the-misfit.py, function f; fig:ens-check-sign-of-misfit -->
-<metadata id="m3-figure">{"name": "q2-06-check-sign-of-the-misfit", "source": "figs/Q2/q2-06-check-sign-of-the-misfit.py", "function": "f", "labels": ["fig:ens-check-sign-of-misfit"], "sha256": "0b509763a1e938ea5478900ce2998d4d8febe241c0534e6ec48316f54fc006b5", "kind": "graph", "alt": "A graph of the logarithm of a constant against 1000 divided by the temperature. Filled points from a table and open points from a computation lie on two straight lines. At the hot end on the left the lines nearly meet, at the cold end on the right the open points lie higher."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-check-sign-of-the-misfit", "source": "figs/Q2/q2-06-check-sign-of-the-misfit.py", "function": "f", "labels": ["fig:ens-check-sign-of-misfit"], "sha256": "d11a1363b1024433422d912276c0da7429ce764f6212c32c584748f2fa138569", "kind": "graph", "alt": "A graph of the logarithm of a constant against 1000 divided by the temperature. Filled points from a table and open points from a computation lie on two straight lines. At the hot end on the left the lines nearly meet, at the cold end on the right the open points lie higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

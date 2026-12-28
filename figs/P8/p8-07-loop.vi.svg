@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.56pt" height="198.07pt" viewBox="0 0 374.56 198.07">
 <!-- figure p8-07-loop from figs/P8/p8-07-plots.py, function loop; fig:por-loop -->
-<metadata id="m3-figure">{"name": "p8-07-loop", "source": "figs/P8/p8-07-plots.py", "function": "loop", "labels": ["fig:por-loop"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "f5ea2ccf0363c8f372aad749f126bd77aabf11a224f33ffa456b10635e1cde50", "alt": "Two graphs. Left a computed solid with holes of 10, 11 and 12 nanometres: the way down lies far above the way up between 0.79 and 0.90. Right the points of MCM-41, whose two ways nearly fall together near 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-loop", "source": "figs/P8/p8-07-plots.py", "function": "loop", "labels": ["fig:por-loop"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "562433b53069be0307b9be2fc345076c4828ff734fc0d7e17d1ba2b5eb1c5e24", "alt": "Two graphs. Left a computed solid with holes of 10, 11 and 12 nanometres: the way down lies far above the way up between 0.79 and 0.90. Right the points of MCM-41, whose two ways nearly fall together near 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

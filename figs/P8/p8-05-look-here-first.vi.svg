@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.9pt" height="133.27pt" viewBox="0 0 380.9 133.27">
 <!-- figure p8-05-look-here-first from figs/P8/p8-05-pictures.py, function first; fig:sts-look -->
-<metadata id="m3-figure">{"name": "p8-05-look-here-first", "source": "figs/P8/p8-05-pictures.py", "function": "first", "labels": ["fig:sts-look"], "sha256": "974959056018cb95a2c508c016f8db9a62136ac9fed370af9c5385a5068ade92", "kind": "particles", "sidecar": "b7c9252cda1b89ecd5615bcc519764d06eb8baefd94480201d80c1a884cf46e0", "alt": "A solid with twelve seats. Six molecules sit. One molecule flies down to an empty seat, and another one leaves its seat. Both arrows are drawn with the same strength."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-look-here-first", "source": "figs/P8/p8-05-pictures.py", "function": "first", "labels": ["fig:sts-look"], "sha256": "974959056018cb95a2c508c016f8db9a62136ac9fed370af9c5385a5068ade92", "kind": "particles", "sidecar": "5c649771d482200f4cf733d503b675d4e018c2b0e7a3d3a38b95a17ddd4a9ae2", "alt": "A solid with twelve seats. Six molecules sit. One molecule flies down to an empty seat, and another one leaves its seat. Both arrows are drawn with the same strength."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-06-twist-is-not-a-spring from figs/Q2/q2-06-twist-is-not-a-spring.py, function f; fig:ens-twist-is-not-a-spring -->
-<metadata id="m3-figure">{"name": "q2-06-twist-is-not-a-spring", "source": "figs/Q2/q2-06-twist-is-not-a-spring.py", "function": "f", "labels": ["fig:ens-twist-is-not-a-spring"], "sha256": "6be1b036ea413f53c580d365033c244f48fae2601ff81b03b5e873fdba319a73", "kind": "graph", "alt": "The energy of ethane against the angle of one methyl group, from 0 to 360 degrees. A wave with three equal valleys at 60, 180 and 300 degrees and humps of 12.2 kilojoules per mole. A parabola touches the bottom of the valley at 180 degrees and leaves the picture at the top. Thin lines in each valley show the lowest levels; the parabola has them in one valley only."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-twist-is-not-a-spring", "source": "figs/Q2/q2-06-twist-is-not-a-spring.py", "function": "f", "labels": ["fig:ens-twist-is-not-a-spring"], "sha256": "dc5e01c14bc8e74ba75a21243c436e5dedebdc96c6072b68ee71cc4e3e1a2678", "kind": "graph", "alt": "The energy of ethane against the angle of one methyl group, from 0 to 360 degrees. A wave with three equal valleys at 60, 180 and 300 degrees and humps of 12.2 kilojoules per mole. A parabola touches the bottom of the valley at 180 degrees and leaves the picture at the top. Thin lines in each valley show the lowest levels; the parabola has them in one valley only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

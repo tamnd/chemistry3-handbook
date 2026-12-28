@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-10-a-gas-that-calms from figs/P9/p9-10-pictures.py, function calm; fig:ktn-calm -->
-<metadata id="m3-figure">{"name": "p9-10-a-gas-that-calms", "source": "figs/P9/p9-10-pictures.py", "function": "calm", "labels": ["fig:ktn-calm"], "sha256": "8d381cdcff7d68c51c6e91e84b6d9a1ed67381d2cc2a407cd7a3e67608fee847", "kind": "particles", "sidecar": "8ecb20aded536fccec5e0d571fab43b68a478b251ff64139786df61ca6b010b3", "alt": "Four pictures from left to right. An excited molecule among small helium atoms with a bar of spare energy: high at first, lower after one hit, small after two hits, and none after more hits. The molecule is whole."}</metadata>
+<metadata id="m3-figure">{"name": "p9-10-a-gas-that-calms", "source": "figs/P9/p9-10-pictures.py", "function": "calm", "labels": ["fig:ktn-calm"], "sha256": "8d381cdcff7d68c51c6e91e84b6d9a1ed67381d2cc2a407cd7a3e67608fee847", "kind": "particles", "sidecar": "fa0df44739e13b725d88f9c69c43863a24fae3a38f5a2c84fb4ebf8ec2c4d000", "alt": "Four pictures from left to right. An excited molecule among small helium atoms with a bar of spare energy: high at first, lower after one hit, small after two hits, and none after more hits. The molecule is whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

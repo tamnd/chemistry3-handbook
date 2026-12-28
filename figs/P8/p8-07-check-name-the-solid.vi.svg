@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="169.27pt" viewBox="0 0 339.92 169.27">
 <!-- figure p8-07-check-name-the-solid from figs/P8/p8-07-plots.py, function name_it; fig:por-check-solids -->
-<metadata id="m3-figure">{"name": "p8-07-check-name-the-solid", "source": "figs/P8/p8-07-plots.py", "function": "name_it", "labels": ["fig:por-check-solids"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "f5ea2ccf0363c8f372aad749f126bd77aabf11a224f33ffa456b10635e1cde50", "alt": "Two curves without names. P climbs slowly and has a step up near 0.85 and a step down near 0.74. Q is a cliff at the left end and then a flat line at 7."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-check-name-the-solid", "source": "figs/P8/p8-07-plots.py", "function": "name_it", "labels": ["fig:por-check-solids"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "562433b53069be0307b9be2fc345076c4828ff734fc0d7e17d1ba2b5eb1c5e24", "alt": "Two curves without names. P climbs slowly and has a step up near 0.85 and a step down near 0.74. Q is a cliff at the left end and then a flat line at 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

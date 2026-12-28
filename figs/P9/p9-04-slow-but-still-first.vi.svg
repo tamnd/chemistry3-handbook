@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p9-04-slow-but-still-first from figs/P9/p9-04-maps.py, function slow; fig:aft-slow-but-first -->
-<metadata id="m3-figure">{"name": "p9-04-slow-but-still-first", "source": "figs/P9/p9-04-maps.py", "function": "slow", "labels": ["fig:aft-slow-but-first"], "sha256": "42b6d6d4b28d7d49d90115bd7d081c7fb971dd7ccc8716c7c3b6633d1e5d3782", "kind": "drawing", "sidecar": "4078c9e4d8b3257e2ae62d01e2eab23818a6540743231107248f9957d640fa8f", "alt": "Four fields. In each a stream for 100 molecules in S1 parts into glow, blue, heat, grey, and T1, orange. With the rate constant 10 to the 6 nearly all is glow, 95, and T1 gets 0.5. With 10 to the 8 T1 gets 32. With 3 times 10 to the 8 it gets 59. With 10 to the 10 it gets 98."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-slow-but-still-first", "source": "figs/P9/p9-04-maps.py", "function": "slow", "labels": ["fig:aft-slow-but-first"], "sha256": "42b6d6d4b28d7d49d90115bd7d081c7fb971dd7ccc8716c7c3b6633d1e5d3782", "kind": "drawing", "sidecar": "7ce7e81bb6facd7b25e229c03573516f31ca04485c8a5da2d5a5f10ad50d9d9c", "alt": "Four fields. In each a stream for 100 molecules in S1 parts into glow, blue, heat, grey, and T1, orange. With the rate constant 10 to the 6 nearly all is glow, 95, and T1 gets 0.5. With 10 to the 8 T1 gets 32. With 3 times 10 to the 8 it gets 59. With 10 to the 10 it gets 98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

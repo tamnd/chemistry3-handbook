@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.48pt" height="144.8pt" viewBox="0 0 347.48 144.8">
 <!-- figure m2-05-squares-that-add from figs/M2/m2-05-index-a-cube.py, function squares; fig:pdr-squares-that-add -->
-<metadata id="m3-figure">{"name": "m2-05-squares-that-add", "source": "figs/M2/m2-05-index-a-cube.py", "function": "squares", "labels": ["fig:pdr-squares-that-add"], "sha256": "d9a2a186d16edcb8e3fbfeb85f46680436561c0c11976ebd2fa26202581e1166", "kind": "drawing", "sidecar": "87ff2d7e2f758d263f3db1791f379221ad332a8237ce9c7301608e3bf1f0c44e", "alt": "A table for the sums from 1 to 16 in two halves. Each row has the sum, the numbers of the plane, and a dot under simple, body-centred and face-centred. The rows of 7 and 15 are empty. Body-centred has the even sums, face-centred 3, 4, 8, 11, 12, 16."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-squares-that-add", "source": "figs/M2/m2-05-index-a-cube.py", "function": "squares", "labels": ["fig:pdr-squares-that-add"], "sha256": "2b84446be1d00fd88d69a16dce6fd820b2b7a42a37947f504372016eb376ff20", "kind": "drawing", "sidecar": "524e4935b13cfd740113f68177e2a1ed7e1033f8e1f28bfbfe2c4e5bdb9d4afc", "alt": "A table for the sums from 1 to 16 in two halves. Each row has the sum, the numbers of the plane, and a dot under simple, body-centred and face-centred. The rows of 7 and 15 are empty. Body-centred has the even sums, face-centred 3, 4, 8, 11, 12, 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

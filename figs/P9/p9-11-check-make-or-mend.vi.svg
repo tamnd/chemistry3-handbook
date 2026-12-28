@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p9-11-check-make-or-mend from figs/P9/p9-11-roads.py, function make_or_mend; fig:rcl-check-make -->
-<metadata id="m3-figure">{"name": "p9-11-check-make-or-mend", "source": "figs/P9/p9-11-roads.py", "function": "make_or_mend", "labels": ["fig:rcl-check-make"], "sha256": "40ae886db31420ee37bb4663505018a3e8998415e48db294b23844f948a2d93c", "kind": "drawing", "sidecar": "223e552862d19068987b7f180aac1b8714c3574981dbdc2481f15c2a9aa04172", "alt": "A table with the columns make and mend, both empty, and five lines: a dye takes the photon; both bonds in about one picosecond; an electron is lent and comes back; the letter itself takes the photon; one bond after the other."}</metadata>
+<metadata id="m3-figure">{"name": "p9-11-check-make-or-mend", "source": "figs/P9/p9-11-roads.py", "function": "make_or_mend", "labels": ["fig:rcl-check-make"], "sha256": "40ae886db31420ee37bb4663505018a3e8998415e48db294b23844f948a2d93c", "kind": "drawing", "sidecar": "e7d299165a750fe13282a2c93c803570b872700d6636a3f7a1a20eae9c909060", "alt": "A table with the columns make and mend, both empty, and five lines: a dye takes the photon; both bonds in about one picosecond; an electron is lent and comes back; the letter itself takes the photon; one bond after the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure t4-11-three-xylenes from figs/T4/t4-11-three-xylenes.py, function views; fig:btx-three-xylenes -->
-<metadata id="m3-figure">{"name": "t4-11-three-xylenes", "source": "figs/T4/t4-11-three-xylenes.py", "function": "views", "labels": ["fig:btx-three-xylenes"], "sha256": "baa6b2592fcdc17f232094cde6f2235ba8d7f9eb5f5f184adaaaaac4415511a9", "kind": "molecule-3d", "sidecar": "ae761b6beac4010b1b6c7c58627f1c892e199a4af74addf9a3cb4f823416ab45", "alt": "Three molecules side by side as balls and sticks. In ortho-xylene two methyl groups are neighbours, in meta-xylene they are one apart, in para-xylene they stand opposite and the molecule is long and slim."}</metadata>
+<metadata id="m3-figure">{"name": "t4-11-three-xylenes", "source": "figs/T4/t4-11-three-xylenes.py", "function": "views", "labels": ["fig:btx-three-xylenes"], "sha256": "c1b6a93b7caa358b23ca38b1a2372c82b9c2189218b5e68bc10b14e54cf38ad8", "kind": "molecule-3d", "sidecar": "ae761b6beac4010b1b6c7c58627f1c892e199a4af74addf9a3cb4f823416ab45", "alt": "Three molecules side by side as balls and sticks. In ortho-xylene two methyl groups are neighbours, in meta-xylene they are one apart, in para-xylene they stand opposite and the molecule is long and slim."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

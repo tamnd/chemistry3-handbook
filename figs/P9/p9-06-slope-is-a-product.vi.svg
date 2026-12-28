@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-06-slope-is-a-product from figs/P9/p9-06-rates.py, function product; fig:qch-product -->
-<metadata id="m3-figure">{"name": "p9-06-slope-is-a-product", "source": "figs/P9/p9-06-rates.py", "function": "product", "labels": ["fig:qch-product"], "sha256": "5d29eda202a9cb0d98d218188783b4c6b2979509a5f6054096d72796a0ca2eb4", "kind": "drawing", "sidecar": "b286d2af341bf67f94fd7dcfa90b52eb23e91d9a76da6485172c6495ff20c7a1", "alt": "Three rows. In each a violet bar shows how long the molecule lives and a red bar how quick the partner is, on scales of powers of ten. Row one: 200 nanoseconds and 5 times ten to the eighth. Row two: 20 nanoseconds and 5 times ten to the ninth. Row three: 1 nanosecond and ten to the eleventh, which lies beyond the limit of water. The slope is 100 litres per mole in all three."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-slope-is-a-product", "source": "figs/P9/p9-06-rates.py", "function": "product", "labels": ["fig:qch-product"], "sha256": "5d29eda202a9cb0d98d218188783b4c6b2979509a5f6054096d72796a0ca2eb4", "kind": "drawing", "sidecar": "25e8817b676c7f6dcefecb876c2ee84a278fc56710bcd34e75a79af9e7a256ec", "alt": "Three rows. In each a violet bar shows how long the molecule lives and a red bar how quick the partner is, on scales of powers of ten. Row one: 200 nanoseconds and 5 times ten to the eighth. Row two: 20 nanoseconds and 5 times ten to the ninth. Row three: 1 nanosecond and ten to the eleventh, which lies beyond the limit of water. The slope is 100 litres per mole in all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

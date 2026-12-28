@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-02-weak-neighbours-small-gap from figs/I3/i3-02-clouds.py, function weak; fig:ctn-weak -->
-<metadata id="m3-figure">{"name": "i3-02-weak-neighbours-small-gap", "source": "figs/I3/i3-02-clouds.py", "function": "weak", "labels": ["fig:ctn-weak"], "sha256": "0e601c2d09d6003430b33f5543e0dcf18dfdd9b66ea74f43024e8186a50b9aea", "kind": "energy-profile", "sidecar": "4bb3455a756fb39ba404a131b64983e5cbe70f149884ff1ec3017b6d9b639d03", "alt": "Two ladders. Left chromium with six carbon monoxide: a wide gap, 12 + 6 = 18, the upper two levels empty. Right the ion of nickel with six water: a small gap, the upper two levels hold one electron each, 12 + 6 + 2 = 20."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-weak-neighbours-small-gap", "source": "figs/I3/i3-02-clouds.py", "function": "weak", "labels": ["fig:ctn-weak"], "sha256": "0e601c2d09d6003430b33f5543e0dcf18dfdd9b66ea74f43024e8186a50b9aea", "kind": "energy-profile", "sidecar": "f852291e9206707a57e6f7890c83ba76d5405cb95d21593b0af3ae73639b20b4", "alt": "Two ladders. Left chromium with six carbon monoxide: a wide gap, 12 + 6 = 18, the upper two levels empty. Right the ion of nickel with six water: a small gap, the upper two levels hold one electron each, 12 + 6 + 2 = 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

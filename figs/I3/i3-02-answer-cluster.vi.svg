@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-02-answer-cluster from figs/I3/i3-02-clusters.py, function answer; fig:ctn-answer-cluster -->
-<metadata id="m3-figure">{"name": "i3-02-answer-cluster", "source": "figs/I3/i3-02-clusters.py", "function": "answer", "labels": ["fig:ctn-answer-cluster"], "sha256": "555072cede384b268874f1be59e70f2461b04f469a49bfbb0f6e9e4774682bdd", "kind": "drawing", "sidecar": "ba276c388490a0c2961e88bec8769fdeeaf48402c70fd3fdbe0fb2d19fb5de7e", "alt": "Two cages of five metal atoms. Left a pyramid on a square, with eight edges. Right two tetrahedra that share one face, with nine edges."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-answer-cluster", "source": "figs/I3/i3-02-clusters.py", "function": "answer", "labels": ["fig:ctn-answer-cluster"], "sha256": "555072cede384b268874f1be59e70f2461b04f469a49bfbb0f6e9e4774682bdd", "kind": "drawing", "sidecar": "a8e7ecfbb8c18a35a88b597c61675225727b40d37c21804ae8b84c24bbcaec06", "alt": "Two cages of five metal atoms. Left a pyramid on a square, with eight edges. Right two tetrahedra that share one face, with nine edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

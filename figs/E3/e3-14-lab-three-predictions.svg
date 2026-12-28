@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure e3-14-lab-three-predictions from figs/E3/e3-14-pages.py, function sheet; fig:trl-three-predictions -->
-<metadata id="m3-figure">{"name": "e3-14-lab-three-predictions", "source": "figs/E3/e3-14-pages.py", "function": "sheet", "labels": ["fig:trl-three-predictions"], "sha256": "9abe6d6dcf32f326c80a79f3a200590650c24dc59cc8871e419a47fdb07fac5a", "kind": "drawing", "alt": "A sheet with three rows, jam, milk and apple, and four columns: number, comparison, uncertainty or limit, two sentences. In each row stands the unit of the number: no unit for the jam, seconds for the milk, times as fast for the apple. The other fields are empty."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-lab-three-predictions", "source": "figs/E3/e3-14-pages.py", "function": "sheet", "labels": ["fig:trl-three-predictions"], "sha256": "c18c5f419775f63e2619602cd53107c5d4f786a42f7cecf8c1b458d101870a61", "kind": "drawing", "alt": "A sheet with three rows, jam, milk and apple, and four columns: number, comparison, uncertainty or limit, two sentences. In each row stands the unit of the number: no unit for the jam, seconds for the milk, times as fast for the apple. The other fields are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

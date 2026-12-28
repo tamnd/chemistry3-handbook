@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i3-08-check-which-is-slow from figs/I3/i3-08-rate.py, function slow; fig:mig-check-slow -->
-<metadata id="m3-figure">{"name": "i3-08-check-which-is-slow", "source": "figs/I3/i3-08-rate.py", "function": "slow", "labels": ["fig:mig-check-slow"], "sha256": "56663ecd411bf66ce1572b19c37d748e7f5b3af04c96ca611b51e260a89df44e", "kind": "graph", "alt": "Two graphs with the same axes. In A the points rise as a straight line from zero. In B the points lie at one height."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-check-which-is-slow", "source": "figs/I3/i3-08-rate.py", "function": "slow", "labels": ["fig:mig-check-slow"], "sha256": "f61f7c4866db04fda2bd5aee785bab922b5e2868b24b0c9ca7df11e95970780e", "kind": "graph", "alt": "Two graphs with the same axes. In A the points rise as a straight line from zero. In B the points lie at one height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
