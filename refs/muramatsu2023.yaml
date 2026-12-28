@@ -1,0 +1,14 @@
+key: muramatsu2023
+type: article
+authors: [Daisuke Muramatsu, Hirofumi Uchiyama, Hideaki Higashi, Hiroshi Kida, Atsushi Iwai]
+title: "Effects of heat degradation of betanin in red beetroot (Beta vulgaris L.) on biological activity and antioxidant capacity"
+journal: "PLOS ONE"
+volume: 18
+number: 5
+year: 2023
+pages: "e0286255"
+doi: 10.1371/journal.pone.0286255
+open: true
+note: "CC BY 4.0. We use only the loss of colour at 99 degrees Celsius."
+uses:
+  E3/08: "How fast betanin loses its colour in hot water."

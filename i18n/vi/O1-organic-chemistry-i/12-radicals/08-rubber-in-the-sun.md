@@ -1,7 +1,7 @@
 ---
 title: Cao su dưới nắng
 source: content/O1-organic-chemistry-i/12-radicals/08-rubber-in-the-sun.md
-source_hash: 2a777369
+source_hash: 9133cdcb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bốn chỗ, mỗi chỗ bốn sợi dây. Hai nhóm đầu nằm cạnh nhau, n
 
 Trước khi bắt đầu, hãy viết ra một thứ tự. Chỗ nào làm dây thay đổi nhiều nhất, và chỗ nào ít nhất? Và thêm một dự đoán nữa: với cùng một vật nặng, một sợi dây đã già sẽ giãn dài hơn hay ngắn hơn?
 
-::: lab lab:rad-rubber-in-the-sun (Bốn chỗ cho mười sáu sợi dây) {kind=home kit=kitchen,pharmacy adult=true materials="rubber-band 16 pieces, paper-bag 1 piece, safety-glasses 2 pieces"}
+::: lab lab:rad-rubber-in-the-sun (Bốn chỗ cho mười sáu sợi dây) {kind=home kit=kitchen,pharmacy adult=true materials="rubber-band 16 pieces, paper-bag 1 piece, plastic-jar 1 piece, safety-glasses 2 pieces"}
 
 Bài này kéo dài tám tuần, nhưng bạn chỉ làm việc trong ba ngày, mỗi lần khoảng 40 phút. Trong những ngày ấy có một người lớn ở bên bạn. Bài này hợp nhất với nửa năm nhiều nắng.
 

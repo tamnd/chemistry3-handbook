@@ -1,0 +1,13 @@
+key: traverse2016
+type: article
+authors: ["Charles C. Traverse", "Howard Ochman"]
+title: "Conserved rates and patterns of transcription errors across bacterial growth states and lifestyles"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "113"
+year: 2016
+pages: "3311-3316"
+doi: 10.1073/pnas.1525329113
+open: true
+note: "Read in parts. A correction was printed in the same volume, page E4257."
+uses:
+  B3/06: "How many wrong letters a message has, in three bacteria."

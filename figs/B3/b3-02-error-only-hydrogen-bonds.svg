@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure b3-02-error-only-hydrogen-bonds from figs/B3/b3-02-error-only-hydrogen-bonds.py, function only_hydrogen_bonds; fig:dhm-error -->
-<metadata id="m3-figure">{"name": "b3-02-error-only-hydrogen-bonds", "source": "figs/B3/b3-02-error-only-hydrogen-bonds.py", "function": "only_hydrogen_bonds", "labels": ["fig:dhm-error"], "sha256": "3dbb7c81125e855ac412e733699208678eacdaf93f307c55d41118e645f6d2b5", "kind": "drawing", "alt": "Left a flat ladder with dotted lines in its rungs, right a stack of thick plates. Three facts stand below. The ladder has a cross at the first two, the order of the letters and the cut strand, and a hook at the third, the choice of the partner. The stack has two hooks and then a cross."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-error-only-hydrogen-bonds", "source": "figs/B3/b3-02-error-only-hydrogen-bonds.py", "function": "only_hydrogen_bonds", "labels": ["fig:dhm-error"], "sha256": "1d129c449d4a2d5bf9d925b6a7bc0e9c6014dec74a73757288d68991e2a17c6a", "kind": "drawing", "alt": "Left a flat ladder with dotted lines in its rungs, right a stack of thick plates. Three facts stand below. The ladder has a cross at the first two, the order of the letters and the cut strand, and a hook at the third, the choice of the partner. The stack has two hooks and then a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

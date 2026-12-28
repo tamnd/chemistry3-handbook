@@ -1,0 +1,16 @@
+key: munir2023
+type: article
+authors: [Muhammad Tanveer Munir, Narjes Mtimet, Laurent Guillier, François Meurens, Phillipe Fravalo, Michel Federighi, Pauline Kooh]
+title: "Physical Treatments to Control Clostridium botulinum Hazards in Food"
+journal: Foods
+volume: 12
+number: 8
+pages: "1580"
+year: 2023
+doi: 10.3390/foods12081580
+url: https://europepmc.org/article/PMC/PMC10137509
+accessed: 2026-12-28
+open: true
+note: "The D of the spores at 121 degrees Celsius that the usual rule for cans is built on."
+uses:
+  E3/11: "Where the number 2.5 minutes comes from."

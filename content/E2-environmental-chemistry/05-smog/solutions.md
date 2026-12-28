@@ -235,7 +235,7 @@ There is no single right answer. Look at the solution for what a good one has in
 :::
 
 ::: hint exr:smg-night-dust
-For 1, double the first equation, or count carefully: the second $\ce{NO2}$ goes in without an ozone.
+For 1, count carefully: the second $\ce{NO2}$ goes in without an ozone.
 :::
 
 ::: answer exr:smg-night-dust

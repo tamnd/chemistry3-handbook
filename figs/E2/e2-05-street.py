@@ -117,7 +117,7 @@ def sunday(c):
             q.text(13.5, 64.5, "71", INK, size=FINE)
         else:
             q.text(1.0, 71, "Tuesday to Friday", O3, pos="right", size=FINE)
-            q.text(1.0, 42, "Sunday", INK, pos="right", size=FINE)
+            q.text(1.0, 64, "Sunday", INK, pos="right", size=FINE)
 
 
 def two_frames(c, top, title, y0=1.1, y1=6.5):

@@ -1,0 +1,13 @@
+key: banerjee2020
+type: article
+authors: ["Dipanwita Banerjee", "Hisae Tateishi-Karimata", "Tatsuya Ohyama", "Saptarshi Ghosh", "Tamaki Endoh", "Shuntaro Takahashi", "Naoki Sugimoto"]
+title: "Improved nearest-neighbor parameters for the stability of RNA/DNA hybrids under a physiological condition"
+journal: "Nucleic Acids Research"
+volume: "48"
+year: 2020
+pages: "12042-12054"
+doi: 10.1093/nar/gkaa572
+open: true
+note: "Read in parts, with the correction of 2021. CC BY 4.0."
+uses:
+  B3/06: "The Gibbs energy of the steps of a hybrid of RNA and DNA in 0.1 mol/L of salt."

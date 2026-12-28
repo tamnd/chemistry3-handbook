@@ -9,4 +9,5 @@ open: true
 note: "Data Series 140. The rows for mercury and for sulfur were read from an open copy of its tables, github.com/datasets/us-mineral-statistics."
 uses:
   I1/13: "Mercury from the mines of the world, 1900 to 2022."
+  T4/02: "Ammonia, phosphate rock, potash, salt, soda ash and sulfur of the world, 1950 to 2022, in the data set tonnes-over-time."
   T4/06: "Sulfur of the world and of the United States, 1900 to 2022."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-08-check-shift-and-repair from figs/B3/b3-08-check-shift-and-repair.py, function check_shift; fig:cdn-check-shift -->
-<metadata id="m3-figure">{"name": "b3-08-check-shift-and-repair", "source": "figs/B3/b3-08-check-shift-and-repair.py", "function": "check_shift", "labels": ["fig:cdn-check-shift"], "sha256": "80ddf6fedf6bc27b77442aeef83e4cb44611c9b1dd36fa6b1d0e5a20b146550c", "kind": "drawing", "alt": "Two messages. The first is AUG UCA GGG AAA CCG CAU AGG with the chain M S G K P H R. In the second one an A stands after the fourth letter, and a C is missing after the twelfth letter of the old text. It is AUGUACAGGGAAACGCAUAGG, and its beads are empty."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-check-shift-and-repair", "source": "figs/B3/b3-08-check-shift-and-repair.py", "function": "check_shift", "labels": ["fig:cdn-check-shift"], "sha256": "28622490a2e68766c23179f4062f08b914ec47a05bca074cdc43312645824dad", "kind": "drawing", "alt": "Two messages. The first is AUG UCA GGG AAA CCG CAU AGG with the chain M S G K P H R. In the second one an A stands after the fourth letter, and a C is missing after the twelfth letter of the old text. It is AUGUACAGGGAAACGCAUAGG, and its beads are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
