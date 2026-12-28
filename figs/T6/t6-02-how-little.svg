@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t6-02-how-little from figs/T6/t6-02-how-little.py, function views; fig:rfd-how-little -->
-<metadata id="m3-figure">{"name": "t6-02-how-little", "source": "figs/T6/t6-02-how-little.py", "function": "views", "labels": ["fig:rfd-how-little"], "sha256": "446eb1d8c6861d05b282050774ef56892e9414049675a94115b45d1470c9e26d", "kind": "graph", "alt": "Three pairs of bars. For a step of 5 percent the noise is 28 percent and the bend near zero. For 30 percent the noise is 4.7 and the bend 3.1. For 60 percent the noise is 2.4 and the bend 18."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-how-little", "source": "figs/T6/t6-02-how-little.py", "function": "views", "labels": ["fig:rfd-how-little"], "sha256": "320860a57543f14ce1cabcad3302af31740e8de8f0dd2244f77f8fa0cafbf527", "kind": "graph", "alt": "Three pairs of bars. For a step of 5 percent the noise is 28 percent and the bend near zero. For 30 percent the noise is 4.7 and the bend 3.1. For 60 percent the noise is 2.4 and the bend 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

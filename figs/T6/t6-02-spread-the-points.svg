@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t6-02-spread-the-points from figs/T6/t6-02-spread-the-points.py, function views; fig:rfd-spread-the-points -->
-<metadata id="m3-figure">{"name": "t6-02-spread-the-points", "source": "figs/T6/t6-02-spread-the-points.py", "function": "views", "labels": ["fig:rfd-spread-the-points"], "sha256": "550e7fb0b0106bc48407ccadece03491dd76187ec9da58fc78b801959cccb117", "kind": "graph", "alt": "Two graphs of rate against concentration on axes that count in factors. On the left six rings stand close together, and a wide fan of lines passes through them. On the right the six rings are spread over a factor of ten, and the fan is as thin as a line."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-spread-the-points", "source": "figs/T6/t6-02-spread-the-points.py", "function": "views", "labels": ["fig:rfd-spread-the-points"], "sha256": "ab9d473e396f39d780409b2899dfdfeaf7fd277d7fcf408d5c337dafcee098eb", "kind": "graph", "alt": "Two graphs of rate against concentration on axes that count in factors. On the left six rings stand close together, and a wide fan of lines passes through them. On the right the six rings are spread over a factor of ten, and the fan is as thin as a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

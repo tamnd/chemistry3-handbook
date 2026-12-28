@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-02-check-what-is-measured from figs/T6/t6-02-check-what-is-measured.py, function views; fig:rfd-check-what-is-measured -->
-<metadata id="m3-figure">{"name": "t6-02-check-what-is-measured", "source": "figs/T6/t6-02-check-what-is-measured.py", "function": "views", "labels": ["fig:rfd-check-what-is-measured"], "sha256": "15055a359b3eb38f9b49437e244145f3d11bc4c2f4cdf248434fc51a58c4a01b", "kind": "apparatus", "alt": "Four cards. In (a) a pot, and nine dots over time. In (b) a stirred tank with a dot for the inlet and a dot for the outlet, far apart. In (c) a long tube with a dot for the inlet and one near zero for the outlet. In (d) a short bed of grains with two dots at nearly the same height."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-check-what-is-measured", "source": "figs/T6/t6-02-check-what-is-measured.py", "function": "views", "labels": ["fig:rfd-check-what-is-measured"], "sha256": "30a9bd5b729c8428dbb0bcbda1004828914744fd6791a563bae1034e7ce737e9", "kind": "apparatus", "alt": "Four cards. In (a) a pot, and nine dots over time. In (b) a stirred tank with a dot for the inlet and a dot for the outlet, far apart. In (c) a long tube with a dot for the inlet and one near zero for the outlet. In (d) a short bed of grains with two dots at nearly the same height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

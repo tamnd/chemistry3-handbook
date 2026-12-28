@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t6-02-difference-eats-digits from figs/T6/t6-02-difference-eats-digits.py, function views; fig:rfd-difference-eats-digits -->
-<metadata id="m3-figure">{"name": "t6-02-difference-eats-digits", "source": "figs/T6/t6-02-difference-eats-digits.py", "function": "views", "labels": ["fig:rfd-difference-eats-digits"], "sha256": "365fdcbf61186d1fb15c317b5fb7753d2b665c5bfe13e1faf9e5640f8e4b16ce", "kind": "graph", "alt": "Three horizontal bars on one scale. The inlet reads 1.00 and the outlet 0.90, each with a small whisker of 0.01. The difference is a short bar of 0.10 with a whisker of 0.014, which is a large part of it."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-difference-eats-digits", "source": "figs/T6/t6-02-difference-eats-digits.py", "function": "views", "labels": ["fig:rfd-difference-eats-digits"], "sha256": "030f0012f62e4e0c09d64d15c3054c55cd370d3942dea090f2cec40840b4f605", "kind": "graph", "alt": "Three horizontal bars on one scale. The inlet reads 1.00 and the outlet 0.90, each with a small whisker of 0.01. The difference is a short bar of 0.10 with a whisker of 0.014, which is a large part of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

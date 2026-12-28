@@ -50,7 +50,7 @@ Each reading has an error of 1 percent of $c_0$. How well do you know the rate a
 
 *Fifty percent.* $\sqrt2 \times 0.01/0.50 = 0.028$, so about 3 percent.
 
-*Look back.* This is the answer to the question on the first page of this chapter. Two good readings gave a poor rate. Also note what we assumed: the *same* error in mol/L at both ends. For an instrument with 1 percent of whatever it reads, the numbers change a little, and the lesson stays.
+*Look back.* This is the answer to the question under "Predict". Two good readings gave a poor rate. Also note what we assumed: the *same* error in mol/L at both ends. For an instrument with 1 percent of whatever it reads, the numbers change a little, and the lesson stays.
 :::
 
 ## Too little and too much {#sec:rfd-too-much}
@@ -84,7 +84,7 @@ The mean concentration is a gift. It costs one more line of computing, and it ma
 Read the line for 0.20. With the inlet you are wrong by 10 or 20 percent, and always in the same direction. With the mean the noise of 7 percent is far larger than the bend. So go on to 0.30!
 
 ::: figure fig:rfd-how-little {fig=t6-02-how-little width=1 interactive=rfd-how-little}
-Slide the step, and choose the order and the error of a reading. The two bars are the noise and the bend. Look for the step at which both together are smallest.
+Slide the step, and choose the order and the error of a reading. The two bars are the noise and the bend. Look for the step at which both together are smallest. The two are joined like independent errors, by their squares.
 :::
 
 With readings of 1 percent the best step is about 0.3 for order two and 0.4 for order one, when the rate is given to the mean. It leaves an error of 4 to 6 percent. When the rate is given to the inlet, the best step is near 0.12 and 0.16, and the error is 12 to 17 percent.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t6-02-left-over from figs/T6/t6-02-left-over.py, function views; fig:rfd-left-over -->
-<metadata id="m3-figure">{"name": "t6-02-left-over", "source": "figs/T6/t6-02-left-over.py", "function": "views", "labels": ["fig:rfd-left-over"], "sha256": "68bb08ce238af35e20c8092d45186ff70ff0c2bb18817e983f9d4482045303bf", "kind": "graph", "alt": "Two strips against time. Above, for first order, the leftovers go down to minus 0.08 and then up to plus 0.12 in a bow. Below, for second order, they stay close to zero, up and down without a pattern."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-left-over", "source": "figs/T6/t6-02-left-over.py", "function": "views", "labels": ["fig:rfd-left-over"], "sha256": "dbe72247f88afd98917d2e3e53a13f4f3d491f4d941c92a2c7e0a0cc335dcf21", "kind": "graph", "alt": "Two strips against time. Above, for first order, the leftovers go down to minus 0.08 and then up to plus 0.12 in a bow. Below, for second order, they stay close to zero, up and down without a pattern."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

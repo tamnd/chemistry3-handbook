@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t6-02-error-good-fit from figs/T6/t6-02-error-good-fit.py, function views; fig:rfd-error-good-fit -->
-<metadata id="m3-figure">{"name": "t6-02-error-good-fit", "source": "figs/T6/t6-02-error-good-fit.py", "function": "views", "labels": ["fig:rfd-error-good-fit"], "sha256": "0cad2c54470e57d267c069a7580dea684b5839f2246e980c95386967322b376a", "kind": "graph", "alt": "A curve passes through nine rings up to 24 minutes. Its dashed later part falls to 0.03 at 200 minutes. Five later rings lie far above it, from 0.50 to 0.20. A mark shows the place where the readings stopped."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-error-good-fit", "source": "figs/T6/t6-02-error-good-fit.py", "function": "views", "labels": ["fig:rfd-error-good-fit"], "sha256": "799581f8f094ba6979f0ca22cd1fffbcdcef1f375c8d19d3d46c0cdf7b84bffd", "kind": "graph", "alt": "A curve passes through nine rings up to 24 minutes. Its dashed later part falls to 0.03 at 200 minutes. Five later rings lie far above it, from 0.50 to 0.20. A mark shows the place where the readings stopped."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

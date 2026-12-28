@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t6-02-try-second-order from figs/T6/t6-02-try-second-order.py, function views; fig:rfd-try-second-order -->
-<metadata id="m3-figure">{"name": "t6-02-try-second-order", "source": "figs/T6/t6-02-try-second-order.py", "function": "views", "labels": ["fig:rfd-try-second-order"], "sha256": "66faab81243dab3757ca84110c1c6fd728d66254f26f28d07fba23c7d1a763f7", "kind": "graph", "alt": "One over the concentration against time from 0 to 200 minutes. All fourteen rings lie on one straight line from 1 to 5."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-try-second-order", "source": "figs/T6/t6-02-try-second-order.py", "function": "views", "labels": ["fig:rfd-try-second-order"], "sha256": "6c1196504c2d8338f4f551762981c757837963a3360a007a9c4ebdd6d889b62c", "kind": "graph", "alt": "One over the concentration against time from 0 to 200 minutes. All fourteen rings lie on one straight line from 1 to 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

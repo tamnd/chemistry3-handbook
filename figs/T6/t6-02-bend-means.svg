@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t6-02-bend-means from figs/T6/t6-02-bend-means.py, function views; fig:rfd-bend-means -->
-<metadata id="m3-figure">{"name": "t6-02-bend-means", "source": "figs/T6/t6-02-bend-means.py", "function": "views", "labels": ["fig:rfd-bend-means"], "sha256": "287cd65ab5e982f44223477dc2c760295e3bc01c51796b60a5dbd8adb9949c61", "kind": "graph", "alt": "Two graphs of the logarithm of k against 1000 over T, with warm on the left. In the left one the curve is steep where it is cold and flat where it is warm. In the right one it is flat where it is cold and steep where it is warm. Dotted lines show the two single steps."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-bend-means", "source": "figs/T6/t6-02-bend-means.py", "function": "views", "labels": ["fig:rfd-bend-means"], "sha256": "57ab10e26edfa5e8d69698fb7d4a5a2368132e92970a2ad06fdcb70c893d6380", "kind": "graph", "alt": "Two graphs of the logarithm of k against 1000 over T, with warm on the left. In the left one the curve is steep where it is cold and flat where it is warm. In the right one it is flat where it is cold and steep where it is warm. Dotted lines show the two single steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

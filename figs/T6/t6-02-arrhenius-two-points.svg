@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t6-02-arrhenius-two-points from figs/T6/t6-02-arrhenius-two-points.py, function views; fig:rfd-arrhenius-two-points -->
-<metadata id="m3-figure">{"name": "t6-02-arrhenius-two-points", "source": "figs/T6/t6-02-arrhenius-two-points.py", "function": "views", "labels": ["fig:rfd-arrhenius-two-points"], "sha256": "62517a483d0c4dbc4e952d95163f608293340780df24969d6c8e10125353e037", "kind": "graph", "alt": "The logarithm of k against 1000 over T, with the temperatures on top from 340 to 300 K. Two rings at 325 and 315 K have small error bars. Between the steepest and the flattest line through both bars lies a fan that opens wide on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-arrhenius-two-points", "source": "figs/T6/t6-02-arrhenius-two-points.py", "function": "views", "labels": ["fig:rfd-arrhenius-two-points"], "sha256": "7cea606484f40b062f4f23dfbaf58bfb9c7e5365c629d4146eb03ec20a1b966e", "kind": "graph", "alt": "The logarithm of k against 1000 over T, with the temperatures on top from 340 to 300 K. Two rings at 325 and 315 K have small error bars. Between the steepest and the flattest line through both bars lies a fan that opens wide on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

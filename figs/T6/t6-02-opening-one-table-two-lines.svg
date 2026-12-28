@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t6-02-opening-one-table-two-lines from figs/T6/t6-02-opening-one-table-two-lines.py, function views; fig:rfd-opening -->
-<metadata id="m3-figure">{"name": "t6-02-opening-one-table-two-lines", "source": "figs/T6/t6-02-opening-one-table-two-lines.py", "function": "views", "labels": ["fig:rfd-opening"], "sha256": "8592475a76427bd8393bbfd95df9d0a0cb3bdbf3f9476ea00ce4649199aa7668", "kind": "graph", "alt": "On the left a graph of concentration against time from 0 to 24 minutes. Nine open rings fall from 1.00 to 0.66, and a dashed and a plain curve both pass through them. On the right two stirred tanks drawn as areas: a small one of 5.1 cubic metres for first order, and a large one of 44 for second order."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-opening-one-table-two-lines", "source": "figs/T6/t6-02-opening-one-table-two-lines.py", "function": "views", "labels": ["fig:rfd-opening"], "sha256": "75d1f2092452fe0f6d7868f2fb464ddcd4a6c55eba10418ac21b44118af60250", "kind": "graph", "alt": "On the left a graph of concentration against time from 0 to 24 minutes. Nine open rings fall from 1.00 to 0.66, and a dashed and a plain curve both pass through them. On the right two stirred tanks drawn as areas: a small one of 5.1 cubic metres for first order, and a large one of 44 for second order."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

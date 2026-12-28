@@ -1,6 +1,6 @@
 /* T6, chapter 2: where the two laws of the opening table are furthest apart. See figure.yaml. */
 chbFigure("rfd-next-point", (function () {
-  var W = 460, H = 330, X0 = 50, X1 = 440, T = 300, Y0 = 186, Y1 = 34, R0 = 300, R1 = 222, TOP = 20, ONE = "#BE123C", TWO = "#1D6FB8";
+  var W = 460, H = 330, X0 = 50, X1 = 440, T = 300, Y0 = 186, Y1 = 34, R0 = 300, R1 = 222, TOP = 20, ONE = "#0F6868", TWO = "#9D174D";
   var ROWS = [[0, 1], [3, 0.96], [6, 0.91], [9, 0.85], [12, 0.8], [15, 0.76], [18, 0.74], [21, 0.69], [24, 0.66]];
   function ink(hex) { return "color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }
   function one(t) { return Math.exp(-0.0175 * t); }

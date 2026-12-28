@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.32pt" height="226.82pt" viewBox="0 0 372.32 226.82">
 <!-- figure t6-02-problem-drift from figs/T6/t6-02-problem-drift.py, function views; fig:rfd-problem-drift -->
-<metadata id="m3-figure">{"name": "t6-02-problem-drift", "source": "figs/T6/t6-02-problem-drift.py", "function": "views", "labels": ["fig:rfd-problem-drift"], "sha256": "a1a1ed971560e8ef37d246b20179120092684f48cd961067185c45648f782304", "kind": "graph", "alt": "Seven bars in the order of the runs with the concentration under each. Runs 1, 4 and 7 at 0.40 mol/L are darker, and their rates fall from 0.0200 to 0.0183 and 0.0167."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-problem-drift", "source": "figs/T6/t6-02-problem-drift.py", "function": "views", "labels": ["fig:rfd-problem-drift"], "sha256": "b4fb361631b400dd6f888aa5e55329e0b63f270e6ecbab698eccff4234a39e8f", "kind": "graph", "alt": "Seven bars in the order of the runs with the concentration under each. Runs 1, 4 and 7 at 0.40 mol/L are darker, and their rates fall from 0.0200 to 0.0183 and 0.0167."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

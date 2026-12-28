@@ -24,7 +24,7 @@ def views(c):
     c.arrow((7.0, 6.07), (7.0, 3.83), width=1.8)
     c.arrow((4.92, 3.0), (4.28, 3.0), width=1.8)
     c.arrow((2.2, 3.83), (2.2, 6.07), width=1.8)
-    words(c, 4.6, 4.95, ["round again until", "the vessel is safe"], colour="mutedtext")
+    words(c, 4.6, 4.95, ["round again until", "you trust the law"], colour="mutedtext")
     tank(c, 11.6, 4.9, w=1.9, h=1.9, reach=0.45)
     c.path([(9.08, 3.0), (11.6, 3.0), (11.6, 4.75)], width=1.8, arrow="->", color=RIGHT)
     words(c, 11.2, 2.2, ["no pattern is left, and", "the readings reach the vessel"], colour=RIGHT)

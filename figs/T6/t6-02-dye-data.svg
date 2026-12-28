@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t6-02-dye-data from figs/T6/t6-02-dye-data.py, function views; fig:rfd-dye-data -->
-<metadata id="m3-figure">{"name": "t6-02-dye-data", "source": "figs/T6/t6-02-dye-data.py", "function": "views", "labels": ["fig:rfd-dye-data"], "sha256": "93f9a9cc3dc7665fb28c16a5cea745d5d59ed5b6af0382b39a59ebb2f1f6a5c5", "kind": "graph", "alt": "On the left the constant against hydroxide: three filled dots for 21 degrees and two filled squares for 6 degrees. A plain line and a dashed power curve pass through the three dots. On the right the space time against hydroxide. In the grey part both laws agree. At 0.002 they give 108 and 161 minutes, at 0.10 they give 8.1 and 10.9."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-dye-data", "source": "figs/T6/t6-02-dye-data.py", "function": "views", "labels": ["fig:rfd-dye-data"], "sha256": "84d5d15b4ab48cbf70eb9ec61414cfc5710d53875bfa9deb9dddc7da27efb8ff", "kind": "graph", "alt": "On the left the constant against hydroxide: three filled dots for 21 degrees and two filled squares for 6 degrees. A plain line and a dashed power curve pass through the three dots. On the right the space time against hydroxide. In the grey part both laws agree. At 0.002 they give 108 and 161 minutes, at 0.10 they give 8.1 and 10.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

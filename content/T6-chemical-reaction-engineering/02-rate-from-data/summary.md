@@ -3,7 +3,7 @@ title: The Chapter on One Page
 ---
 
 ::: figure fig:rfd-summary {fig=t6-02-summary-from-numbers-to-law width=1}
-The way of this chapter. Measure, try a law, look at what is left over, plan the next run. The way goes round until the vessel is safe.
+The way of this chapter. Measure, try a law, look at what is left over, plan the next run. The way goes round until you trust the law where the vessel works.
 :::
 
 - A batch gives a curve, a tank at rest gives a rate, and a long tube gives a sum (@sec:rfd-three-tools).
@@ -14,7 +14,7 @@ The way of this chapter. Measure, try a law, look at what is left over, plan the
 - Give the rate to the *mean* concentration, and you may take a step of 30 percent (@sec:rfd-too-much).
 - A tank at rest gives the rate at its outlet, at any conversion (@prop:rfd-tank-gives-the-rate). Each point costs three tanks full of feed.
 - The error of $E_\mathrm{a}$ falls with the distance of the temperatures (@der:rfd-error-of-ea). All constants must have the same order, and so the same unit.
-- Spread the points, repeat whole runs, mix their order, and come back to the first run (@sec:rfd-spread to @sec:rfd-mix-the-order).
+- Spread the points, repeat whole runs, mix their order, and come back to the first run (@sec:rfd-mix-the-order).
 - The best next reading is where the laws part, or where the vessel will work (@sec:rfd-where-laws-part).
 
 ## The formulas and their limits

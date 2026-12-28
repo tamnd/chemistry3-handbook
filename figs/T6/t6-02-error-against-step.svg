@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t6-02-error-against-step from figs/T6/t6-02-error-against-step.py, function views; fig:rfd-error-against-step -->
-<metadata id="m3-figure">{"name": "t6-02-error-against-step", "source": "figs/T6/t6-02-error-against-step.py", "function": "views", "labels": ["fig:rfd-error-against-step"], "sha256": "104dc67e0771c21fb8b63a0dc83594dab1fe589f4a88ed3a525a1633073a420c", "kind": "graph", "alt": "A graph of the error of a rate in percent against the step from 0 to 60 percent of conversion. The noise falls like one over the step, from 28 to 2 percent. The bend rises slowly at first and then fast to 18 percent. The sum has its lowest place at a step of 30 percent with 5.6 percent. A grey line marks 8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-error-against-step", "source": "figs/T6/t6-02-error-against-step.py", "function": "views", "labels": ["fig:rfd-error-against-step"], "sha256": "1c5adb90f63b54c577c24f75f96b7ff5de54f8d34bd297885b68fbe07c9f6143", "kind": "graph", "alt": "A graph of the error of a rate in percent against the step from 0 to 60 percent of conversion. The noise falls like one over the step, from 28 to 2 percent. The bend rises slowly at first and then fast to 18 percent. The sum has its lowest place at a step of 30 percent with 5.6 percent. A grey line marks 8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

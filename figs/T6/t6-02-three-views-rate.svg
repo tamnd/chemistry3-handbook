@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t6-02-three-views-rate from figs/T6/t6-02-three-views-rate.py, function views; fig:rfd-three-views -->
-<metadata id="m3-figure">{"name": "t6-02-three-views-rate", "source": "figs/T6/t6-02-three-views-rate.py", "function": "views", "labels": ["fig:rfd-three-views"], "sha256": "844023a3fdc04e52754fb613c67c4029f8743b14c59e37d8361ab995e9fceb4e", "kind": "three-views", "alt": "Three rows for the start, 10 and 20 minutes, and three columns. The liquid in a pot gets paler. In a box 24, 12 and 6 molecules of A are left. On the right a falling curve has three tangents, steep, less steep and flat."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-three-views-rate", "source": "figs/T6/t6-02-three-views-rate.py", "function": "views", "labels": ["fig:rfd-three-views"], "sha256": "4b68f0835bedac250dc8d618702cfc9f345d037c4922153fb10621df57e270a0", "kind": "three-views", "alt": "Three rows for the start, 10 and 20 minutes, and three columns. The liquid in a pot gets paler. In a box 24, 12 and 6 molecules of A are left. On the right a falling curve has three tangents, steep, less steep and flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

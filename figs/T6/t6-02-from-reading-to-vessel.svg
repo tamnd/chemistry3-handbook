@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t6-02-from-reading-to-vessel from figs/T6/t6-02-from-reading-to-vessel.py, function views; fig:rfd-look-here-first -->
-<metadata id="m3-figure">{"name": "t6-02-from-reading-to-vessel", "source": "figs/T6/t6-02-from-reading-to-vessel.py", "function": "views", "labels": ["fig:rfd-look-here-first"], "sha256": "b78aa412ed56304cd80d02a60311b2419d862416983974100bb3d7933d0999c9", "kind": "story", "alt": "Four cards in a row with arrows between them. Readings with an error of 1 percent. A rate with an error of 14 percent. A law of order one or two. A vessel of 5 or 44 cubic metres."}</metadata>
+<metadata id="m3-figure">{"name": "t6-02-from-reading-to-vessel", "source": "figs/T6/t6-02-from-reading-to-vessel.py", "function": "views", "labels": ["fig:rfd-look-here-first"], "sha256": "3b5d7794a6ea88cc7799998528d2e59a581fb3572f1e782444057777442b1b8b", "kind": "story", "alt": "Four cards in a row with arrows between them. Readings with an error of 1 percent. A rate with an error of 14 percent. A law of order one or two. A vessel of 5 or 44 cubic metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
