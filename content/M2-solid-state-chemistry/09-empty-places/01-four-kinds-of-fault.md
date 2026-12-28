@@ -2,7 +2,7 @@
 title: Four kinds of fault
 ---
 
-A crystal is a pattern that repeats (@def:brg-crystal). So a fault is easy to define: it is a place where the pattern is not kept. But a pattern can be broken in a very small way or in a very large one. One ion can be missing. A whole layer can end in the middle of the crystal. Two pieces with different directions can meet. Here we begin with the smallest faults, and @sec:vac-lines comes back to the large ones.
+A crystal is a pattern that repeats (@def:brg-crystal). So a fault is easy to define: it is a place where the pattern is not kept. But a pattern can be broken in a small way or in a large one. One ion can be missing. A whole layer can end in the middle of the crystal. Two pieces with different directions can meet. Here we begin with the smallest faults, and @sec:vac-lines comes back to the large ones.
 
 ::: definition def:vac-point-defect (Point defect) {lean="none: a definition, with nothing to prove"}
 A **point defect** is a fault that concerns one place of the crystal, or a few places side by side. A few steps away the pattern goes on as if nothing had happened.

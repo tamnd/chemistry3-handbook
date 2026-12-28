@@ -16,3 +16,10 @@ title: Answers and Solutions
 3. The places fail, for a sodium place is on the left and none on the right. The charge fails too, with 0 on the left and $+1$ on the right. The empty place $\mathrm{V_{Na}^{\prime}}$ is missing, and it repairs both.
 4. The positive charges are $5 + 3 = 8$. So there are 8 empty sodium places. Five of them belong to Schottky pairs, and the strontium brought the other three.
 :::
+
+::: answer chk:vac-hotter-or-colder
+1. A, for its line is steeper. The slope on this paper is $-\Delta H_\mathrm{S}/2R$, apart from a factor for the logarithm.
+2. At 900 K it is A, and at 600 K it is B. The lines cross at 800 K. The salt with the more expensive pair can well have more faults in the heat, when its pair also has more entropy.
+3. The shares are $3 \times 10^{-4}$ and $3 \times 10^{-10}$, and so the ratio is $10^6$. From @eq:vac-share $\ln 10^6 = \frac{\Delta H}{2k_\mathrm{B}}\left(\frac{1}{500} - \frac{1}{1000}\right)$, and $\Delta H = 2 \times 8.617 \times 10^{-5} \times 13.8/0.001 = \qty{2.4}{eV}$.
+4. Something in between. An empty place can vanish only if an ion walks into it from the surface, or if two empty places meet somewhere where the crystal can close. This takes time, and in the cold the ions hardly walk any more. So a part of the vacancies of the heat stays in the crystal.
+:::

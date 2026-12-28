@@ -59,6 +59,16 @@ def plot(c, x, y, w, h, xs, ys, xticks, yticks, xlabel="", ylabel="", grid=True,
     return at
 
 
+def tens(k):
+    """A power of ten for an axis."""
+    return "1" if k == 0 else f"$10^{{{k}}}$"
+
+
+def curve(c, at, f, a, b, colour, width=2.0, n=80, dash=None):
+    """The graph of f from a to b."""
+    c.path([at(a + (b - a) * k / n, f(a + (b - a) * k / n)) for k in range(n + 1)], color=colour, width=width, **({"dash": dash} if dash else {}))
+
+
 def salt_cube(c, x, y, s, ink, fill=0.72):
     """A clear cube of salt with its lower left front corner at (x, y) and the edge s, in a colour."""
     d = 0.38 * s
@@ -74,4 +84,4 @@ def electron(c, x, y, r=0.16):
 
 
 __all__ = ["AMBER", "BLUE", "EDGE", "EV", "FULL", "GREY", "INK2", "IONS", "JUMP", "KB", "NEG", "OTHER", "OTHERNEG", "PAIR", "POS", "R", "RIGHT", "ROSE", "SHAKE", "TEAL", "WRONG",
-           "arrow", "cost", "cross", "electron", "empty", "figure", "gain", "hook", "ion", "layer", "lines", "math", "note", "page", "plot", "salt_cube", "share", "table", "tint", "with_dirt", "words"]
+           "arrow", "cost", "cross", "curve", "electron", "empty", "figure", "gain", "hook", "ion", "layer", "lines", "math", "note", "page", "plot", "salt_cube", "share", "table", "tens", "tint", "with_dirt", "words"]
