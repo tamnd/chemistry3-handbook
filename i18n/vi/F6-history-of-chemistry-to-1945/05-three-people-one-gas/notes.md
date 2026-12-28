@@ -50,7 +50,7 @@ Cuốn *Traité* bằng tiếng Anh của Kerr có miễn phí trên mạng [@la
 
 *Ba lần cân* (@sec:tpo-weighings-change). Nếu mỗi lần cân có độ ngờ $x$ grain thì chất khí có $3{,}5 \pm 2x$ grain trong 7 inch khối. Với $x = 0{,}1$, dải đi từ 1,26 đến 1,42 g/L. Oxygen (1,33) ở trong, và không khí (1,20) ở ngoài. Với $x = 0{,}2$, dải đi từ 1,19 đến 1,49 g/L, và không khí lại ở trong. Vậy cái cân phải tốt đến một phần mười grain. Cái cân thứ hai ở @sec:tpo-gap chỉ ra một phần mười grain, nên nó chỉ vừa đủ tốt. Cái nhỏ nhất dành cho tải đến 72 grain, và nó tốt hơn nhiều. Nhưng thể tích cũng phải được biết rõ hơn là "7 đến 8".
 
-*Tự vẽ một bản hình* (@sec:tpo-draw-change). Chúng tôi chờ đợi rằng những nét thay đổi là những nét mà người chép không hiểu, và một lỗi trông như một nét gọn gàng thì được chép lại cẩn thận. Chưa ai làm thử điều này.
+*Tự vẽ một bản hình* (@sec:tpo-draw-change). Chúng tôi dự đoán rằng những nét thay đổi là những nét mà người chép không hiểu, và một lỗi trông như một nét gọn gàng thì được chép lại cẩn thận. Chưa ai làm thử điều này.
 
 ## Nguồn của các bức ảnh {#sec:tpo-credits}
 
