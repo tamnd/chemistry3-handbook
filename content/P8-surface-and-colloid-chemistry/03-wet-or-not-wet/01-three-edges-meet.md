@@ -84,7 +84,7 @@ The rim lifts the solid by a hair, and the weight and pressure of the drop push 
 The solid holds it. It is pulled up at the rim into a small ridge, as the skin of your hand is pulled up by a sticky plaster. How high is the ridge? About as high as the tension divided by the stiffness of the solid. For glass, with a stiffness near $7\times10^{10}$ Pa, this is $0.072/(7\times10^{10}) = \qty{1e-12}{m}$. That is a hundredth of an atom, and we may forget it. For a soft jelly with $10^4$ Pa it is 7 µm. Then the floor is no longer flat, and @eq:wtn-young is no longer enough. The word "stiff" stands in the law for this reason.
 
 ::: remark
-**A paper without a formula.** Thomas Young was a doctor in London, and he read his essay to the Royal Society in December 1804. He says that "for each combination of a solid and a fluid, there is an appropriate angle of contact". He speaks of the three forces at the rim, too. But he writes all of it in words, without one formula, and his readers complained. The equation with his name was written down by others [@young1805].
+**A paper without a formula.** Thomas Young was a doctor in London, and he read his essay to the Royal Society in December 1804. He says that "for each combination of a solid and a fluid, there is an appropriate angle of contact". He speaks of the three forces at the rim, too. But he writes all of it in words, without one formula [@young1805]. The equation that carries his name came later.
 :::
 
 ::: figure fig:wtn-history-young {fig=p8-03-history-young width=0.9}

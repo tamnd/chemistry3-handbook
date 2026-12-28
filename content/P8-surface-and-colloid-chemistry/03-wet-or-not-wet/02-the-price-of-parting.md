@@ -69,7 +69,7 @@ Two glass plates of 5 cm by 5 cm have a film of water between them that is 10 µ
 
 *Force.* $1.44\times10^{4}\times 2.5\times10^{-3} = \qty{36}{N}$. That is the weight of 3.7 kg.
 
-*Work.* Pull them apart by another 10 µm, and the force has gone down a great deal. The work is only about $36\times10^{-5}$ J, less than a thousandth of a joule.
+*Work.* Pull them apart by another 10 µm. The force falls on the way, so the work is less than $36\times10^{-5}$ J. That is less than a thousandth of a joule.
 
 *Look back.* You cannot pull them apart straight, but you can slide one off the other. Nothing in $\Delta p$ holds against sliding. Put both plates under water, and the hollow surface is gone, and with it the force.
 :::
