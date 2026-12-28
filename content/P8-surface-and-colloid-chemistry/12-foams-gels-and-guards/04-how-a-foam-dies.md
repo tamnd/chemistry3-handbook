@@ -2,14 +2,14 @@
 title: How a Foam Dies
 ---
 
-A single film can live for minutes. A foam has thousands of them, and they do not stand alone. They hang together at their edges, and there is where the end begins. *What does a foam die of?*
+A single film can live for minutes. A foam has thousands of them, and none of them stands by itself. They hang together at their edges, and there is where the end begins. *What does a foam die of?*
 
 ## Where three films meet {#sec:fom-three-films}
 
 Look closely at the foam in a clear glass. The bubbles at the bottom are balls with much water between them. Higher up the water has run out, and the balls have become boxes with flat walls (@fig:fom-wet-dry).
 
 ::: figure fig:fom-wet-dry {fig=p8-12-wet-to-dry-foam width=1}
-A foam in a glass, cut from top to bottom. Below, with more than about a third of liquid, the bubbles are balls that do not press on each other. Above, with a few percent, they are boxes. The white threads between them hold nearly all of the water.
+A foam in a glass, cut from top to bottom. Below, with more than about a third of liquid, the bubbles are balls that do not press on each other. Above, with a few percent, they are boxes. The blue threads between them hold nearly all of the water.
 :::
 
 The walls are thin and hold hardly any water. The water sits where the walls meet, in long channels with three sides that curve inwards. Such a channel is called a *border*. In the nineteenth century Joseph Plateau, a physicist in Ghent, found rules for the walls and borders [@wikipediaplateauslaws2026; @wikipediajosephplateau2026].

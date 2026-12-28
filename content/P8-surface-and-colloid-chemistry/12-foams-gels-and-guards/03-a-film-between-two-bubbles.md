@@ -70,7 +70,7 @@ The **disjoining pressure** $\Pi_\mathrm{d}(h)$ is the pressure with which the t
 The push of the clouds is @eq:dlv-pressure. The pull is $A_\mathrm{H}/(6\pi h^3)$, the pull of two flat walls. When the soap layers touch, a steep wall stops everything. Added up they make the curves of @fig:fom-pressure.
 
 ::: figure fig:fom-pressure {fig=p8-12-pressure-in-a-film width=1}
-The push between the two faces of a film with a charge, in water with 10 mmol/L and with 100 mmol/L of salt. Computed for 100 mV and $A_\mathrm{H} = 3.7\times10^{-20}$ J. The dashed line is the suction of 100 Pa at the top of a film 1 cm high. Below 4 nm we have drawn the wall by hand.
+The push between the two faces of a film with a charge, in water with 10 mmol/L and with 100 mmol/L of salt. Computed for 100 mV and $A_\mathrm{H} = 3.7\times10^{-20}$ J. The dashed line is the suction of 100 Pa at the top of a film 1 cm high. The scale goes in steps of ten above zero and below zero. In the grey part the two layers of soap touch, and there our sum does not hold.
 :::
 
 Now hang the film up. At a height $H$ above the liquid, the water in the film is pulled down with $\rho g H$. For 1 cm this is 98 Pa. The water runs out until the push between the faces holds against it. In @fig:fom-pressure you go along the dashed line from the right until you meet the curve. With 1 mmol/L of salt this is at 65 nm, and with 10 mmol/L at 25 nm. *There the film stands. It has stopped, and with 10 mmol/L it is nearly black.*

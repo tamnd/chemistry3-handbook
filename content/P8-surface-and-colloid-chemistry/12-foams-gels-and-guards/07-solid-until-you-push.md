@@ -7,7 +7,7 @@ Turn a bottle of ketchup over, and nothing happens. Tap it, and too much happens
 ## A curve with a start {#sec:fom-curve-with-a-start}
 
 A net of grains is held by weak hands. With a small push they hold, and the net bends a little and comes back. With a larger one they let go, and what was a solid runs. In *Transport* you met this as the start stress $\tau_0$ (@sec:vsc-start-stress). A group in Prague fitted a ketchup at 23 °C with
-$$ \tau = \tau_0 + K\,\dot\gamma^{\,n} , \qquad \tau_0 = \qty{17.4}{Pa},\quad K = \qty{9.6}{Pa.s^n},\quad n = 0.395 , $$ {#eq:fom-herschel}
+$$ \tau = \tau_0 + K\,\dot\gamma^{\,n} , \qquad \tau_0 = \qty{17.4}{Pa},\quad K = 9.6\ \mathrm{Pa\,s}^{n},\quad n = 0.395 , $$ {#eq:fom-herschel}
 where $\dot\gamma$ is the shear rate, the speed of one layer against the next divided by their distance [@stern2010]. Another group measured $13.0\pm\qty{2.2}{Pa}$ for the start of another ketchup [@berta2016].
 
 ::: figure fig:fom-solid-until {fig=p8-12-solid-until-pushed width=1}

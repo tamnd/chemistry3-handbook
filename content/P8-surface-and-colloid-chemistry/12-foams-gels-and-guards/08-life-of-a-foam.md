@@ -29,7 +29,7 @@ Take one hour and a half. Half an hour of it is watching, twice.
 - **Not for eating or drinking.** Sweet foam looks like a dessert, and this one is none. Each cup has its label *before* anything goes in: LAB, DO NOT DRINK. Nobody tastes anything. The cups, the fork, the teaspoon and the syringe do not go back to food or medicine. The fork is an old one, and the syringe is a new one.
 - **A spill:** wipe it up at once, with much water. A floor with this liquid is slippery.
 - **Throw away:** within an hour after the last mark the adult pours the cups down the empty sink, slowly and with much tap water. The cups go into the bin, or you keep them for the next lab. A cup that you keep keeps its label, too, and never holds food or drink again. Wet paper goes into the bin. Nothing of it stays on the kitchen table.
-- **In an eye:** rinse at once with running water for 15 to 20 minutes, and somebody calls the poison centre while you rinse [@poisoncontrol2026]. If you are alone, rinse first and call afterwards.
+- **In an eye:** rinse at once with running water for 15 to 20 minutes, and somebody calls the poison centre while you rinse [@poisoncontrol2026]. If nobody is with you, rinse first and call afterwards.
 - **Swallowed:** rinse the mouth, take small sips of water, and call the poison centre [@poisoncontroldishsoap2026]. Do not make the person throw up.
 - **If something goes wrong, call the poison centre. If somebody chokes, cannot breathe or cannot be woken, call the emergency number of your country at once** [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 

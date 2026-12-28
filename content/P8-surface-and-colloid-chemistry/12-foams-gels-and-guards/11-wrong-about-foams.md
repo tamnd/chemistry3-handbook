@@ -25,7 +25,7 @@ There is a true core in it. Fat takes away the soap that holds the walls. So a f
 ::: misconception mis:fom-thick-lasts (A thicker film lasts longer)
 A thick wall is stronger than a thin one. So a film that is about to break must have become too thin.
 
-For a hole that opens by chance the sentence is right, and a film of 50 nm asks a higher price than one of 4 nm (@eq:fom-hole). But both prices are far beyond what warm water can pay. What decides is whether the film is *at rest*. A thick film is still running out, and each stream can tear it. A black film has stopped, because its two faces push each other apart (@def:fom-disjoining-pressure). It is the thinnest of all, and it can be the last one that is left.
+For a hole that opens by chance the sentence is right, and a film of 50 nm asks a higher price than one of 4 nm (@eq:fom-hole). But both prices are far beyond what warm water can pay. What decides is whether the film is *at rest* (@sec:fom-why-not-break). A thick film is still running out, and each stream can tear it. A black film has stopped, because its two faces push each other apart (@def:fom-disjoining-pressure). It is the thinnest of all, and it can be the last one that is left.
 
 *A better sentence:* a film lasts when something stops it from getting thinner.
 :::
@@ -37,7 +37,7 @@ Pure water is the best test. One can lift a thick skin of it out of a glass, and
 ::: misconception mis:fom-equal-share (An emulsion needs equal amounts)
 Two liquids mix best when there is as much of one as of the other. And if there is more oil, the oil will be outside.
 
-Look into the fridge (@fig:fom-error-shares). Milk has about 4 percent of fat, and mayonnaise often has 80 percent of oil [@wikipediamayonnaise2026]. In *both* the water is outside. Butter has 81 percent of fat [@wikipediabutter2026], nearly the same share as mayonnaise, and in butter the *fat* is outside. So the share decides neither whether it holds nor which way round it is. The guard decides (@law:fom-bancroft).
+Look into the fridge (@fig:fom-error-shares). Milk has about 4 percent of fat, and mayonnaise often has 80 percent of oil [@wikipediamayonnaise2026]. In *both* the water is outside. Butter has 81 percent of fat [@wikipediabutter2026], nearly the same share as mayonnaise, and in butter the *fat* is outside. So the share decides neither whether it holds nor which way round it is. The guard decides (@law:fom-bancroft in @sec:fom-which-outside).
 
 *A better sentence:* the guard says who is outside, and the share says how stiff it is.
 :::

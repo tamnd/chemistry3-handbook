@@ -90,7 +90,7 @@ Left, water that the chains like. Right, water that they do not like: they lie d
 - *Too thin.* @eq:fom-coat-needed tells you how thin is too thin.
 - *Gaps.* A grain with half a coat has bare places. When two bare places meet, nothing guards them.
 - *Too few chains for too many grains.* A long chain can sit on two grains at once and tie them together. So a little gum can be worse than none. Waterworks do this on purpose to make dirt sink.
-- *Torn off.* A chain that only lies on the grain can come off. So the best guards have one end that hates the water and holds on, and one that loves it and stands out. *This is a soap once more, with a very long head.*
+- *Torn off.* A chain that only lies on the grain can come off. So the best guards have one end that hates the water and holds on, and one that loves it and stands out. *This is a soap once more, with a long, long head.*
 
 And why did the ink of the scribe not sink? Now you can say it. The chains of the gum sit on the soot and stand out into the water. Two grains cannot come near enough to hold each other, and single grains fall slowly (Chapter 10). When the ink is dry, one can rub the cake with water, and the grains come apart again. *Without the gum they would have touched, and touched for ever.* We have this picture from the theory. The source on the inks says that gum was in them and not how its chains sit [@rabin2021].
 
