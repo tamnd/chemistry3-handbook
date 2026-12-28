@@ -1,0 +1,12 @@
+key: murthy1964
+type: report
+authors: ["V. Rama Murthy", "William Compston"]
+title: "Rb-Sr Ages of Chondrules and Carbonaceous Chondrites"
+publisher: "National Aeronautics and Space Administration"
+number: "Document 19650012120"
+year: 1964
+url: "https://ntrs.nasa.gov/citations/19650012120"
+open: true
+note: "Read in parts on 2026-12-28, with Table 7 on the image of the page. The year on the server is the year of the report."
+uses:
+  E4/09: "Fourteen samples of five meteorites, in data/E4/meteorites-rb-sr, for the milestone page."

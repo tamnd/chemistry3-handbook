@@ -1,0 +1,62 @@
+# E4, Chapter 9. The diameter of three round grains in a beaker with water of pH 5.6 at 25 °C: the start less twice the rate times the molar volume times the time (palandri2004, robie1995).
+# The still picture is figs/E4/e4-09-order.py. The checks were computed in Python from data/E4/rates-of-dissolving.
+inputs:
+  - key: d0
+    label: {en: "Diameter at the start, mm", vi: "Đường kính lúc đầu, mm"}
+    min: 0.1
+    max: 3
+    step: 0.1
+    start: 1
+  - key: time
+    label: {en: "Time, thousand years", vi: "Thời gian, nghìn năm"}
+    min: 0
+    max: 500
+    step: 5
+    start: 30
+readout:
+  - key: andesine
+    label: {en: "Andesine, mm", vi: "Andesin, mm"}
+    digits: 2
+  - key: albite
+    label: {en: "Albite, mm", vi: "Albit, mm"}
+    digits: 2
+  - key: muscovite
+    label: {en: "Muscovite, mm", vi: "Muscovit, mm"}
+    digits: 2
+say:
+  start:
+    en: "The first day. All three grains have the same size."
+    vi: "Ngày đầu tiên. Cả ba hạt to bằng nhau."
+  all-there:
+    en: "All three are still there. Andesine has lost the most."
+    vi: "Cả ba vẫn còn. Andesin mất nhiều nhất."
+  first-gone:
+    en: "The andesine is gone. A grain twice as large would last twice as long."
+    vi: "Andesin đã hết. Hạt to gấp đôi sẽ tồn tại lâu gấp đôi."
+  two-gone:
+    en: "Both feldspars are gone. The pale mica is still there."
+    vi: "Cả hai fenspat đã hết. Mica sáng màu vẫn còn."
+  all-gone:
+    en: "All three are gone. Small grains do not last."
+    vi: "Cả ba đã hết. Hạt nhỏ không tồn tại lâu."
+checks:
+  - in: {d0: 1, time: 0}
+    out: {andesine: 1, albite: 1, muscovite: 1, say: start}
+  - in: {d0: 1, time: 30}
+    out: {andesine: 0.121753882396, albite: 0.911642502753, muscovite: 0.989294976622, say: all-there}
+  - in: {d0: 1, time: 100}
+    out: {andesine: 0, albite: 0.705475009177, muscovite: 0.964316588739, say: first-gone}
+  - in: {d0: 1, time: 340}
+    out: {andesine: 0, albite: 0, muscovite: 0.878676401714, say: two-gone}
+  - in: {d0: 1, time: 345}
+    out: {andesine: 0, albite: 0, muscovite: 0.876892231151, say: two-gone}
+  - in: {d0: 0.1, time: 5}
+    out: {andesine: 0, albite: 0.0852737504588, muscovite: 0.098215829437, say: first-gone}
+  - in: {d0: 0.1, time: 40}
+    out: {andesine: 0, albite: 0, muscovite: 0.0857266354958, say: two-gone}
+  - in: {d0: 3, time: 100}
+    out: {andesine: 0.072512941321, albite: 2.70547500918, muscovite: 2.96431658874, say: all-there}
+  - in: {d0: 3, time: 500}
+    out: {andesine: 0, albite: 1.52737504588, muscovite: 2.8215829437, say: first-gone}
+  - in: {d0: 0.1, time: 290}
+    out: {andesine: 0, albite: 0, muscovite: 0, say: all-gone}
