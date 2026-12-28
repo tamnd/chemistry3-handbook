@@ -27,7 +27,7 @@ Here is what to look for in a structure:
 - **More equal places than ions.** Then each ion finds a free place beside it at any time. If all places are full, one needs faults or a guest that makes gaps.
 - **Windows nearly as wide as the places.** The hill is the difference between the two, not the width itself.
 - **A small charge on the ion that walks.** An ion with two or three charges is held much more strongly. The best conductors use $\ce{Ag+}$, $\ce{Na+}$ and $\ce{Li+}$.
-- **A soft frame of large ions.** Sulphide and iodide give way more easily than oxide or chloride.
+- **A soft frame of large ions.** Sulfide and iodide give way more easily than oxide or chloride.
 - **Ways that go on, best in space.** A dead end or a blocked tunnel makes all the good places useless.
 - **A frame that stays whole** at the temperature at which it is used.
 - **No electrons that move.** In a sensor or a cell they would go through the wall and spoil it.

@@ -179,7 +179,7 @@ def lead(c):
     say(c, x(1954), y + 0.3, "lead in petrol", color="white")
     c.segment((x(1924), y + 0.6), (x(1924), 4.4), color=WRONG, width=1.2)
     say(c, x(1924) - 0.35, 5.75, "The sale begins.", pos="right", size="small", color=WRONG)
-    say(c, x(1924) - 0.35, 5.3, "17 workers die.", pos="right", size="small", color=WRONG)
+    say(c, x(1924) - 0.35, 5.3, "Workers die of it.", pos="right", size="small", color=WRONG)
     say(c, x(1924) - 0.35, 4.85, "The harm is known.", pos="right", size="small", color=WRONG)
     marks = ((1986, "Japan", 4.0, 1986), (1989, "Austria", 4.75, 1988), (1996, "USA", 5.5, 1993), (2000, "EU, UK, India", 3.95, 2008.5), (2021, "Algeria", 5.2, 2019))
     for year, who, high, tx in marks:

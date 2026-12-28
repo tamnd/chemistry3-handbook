@@ -10,7 +10,7 @@ $\ce{Ni(CO)3L}$ has three carbon monoxide, and they swing together. For three eq
 The **electronic parameter** of a neighbour L is the place of the $\mathrm{A_1}$ band of the carbon monoxide in $\ce{Ni(CO)3L}$, in cm⁻¹. A low parameter means that L leaves the metal rich in electrons.
 :::
 
-It is often called TEP, for Tolman electronic parameter. By 1970 he had it for seventy neighbours [@wikipediatolmanelectronic2026]. The phosphines of this chapter lie between 2056 and 2115.
+It is often called TEP, for Tolman electronic parameter. By 1970 he had it for seventy neighbours [@wikipediatolmanelectronic2026]. The phosphines of this chapter lie between 2056 and 2115. We did not open Tolman's own papers. The bands here come from the slides of a course [@eliasmetalcarbonyls] which do not name the paper behind them. The angles of the next section come from a paper of 2019 that prints Tolman's values.
 
 ## How much is that? {#sec:tol-how-much}
 

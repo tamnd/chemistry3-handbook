@@ -62,7 +62,7 @@ $$ D = \frac{\qty{9.3e8}{s^{-1}} \times (\qty{3.99e-10}{m})^2}{6} = \qty{2.5e-11
 
 *Distance.* $\sqrt{N}\,s = 1.8 \times 10^{6} \times \qty{3.99e-10}{m} = \qty{7.3e-4}{m}$, or 0.73 mm.
 
-*Look back.* With $\sqrt{6Dt}$ you get the same. All the hops in one line would be 1300 km long. The walk without a plan brings the empty place less than a millimetre away. So the second guess in "Predict" was the right one.
+*Look back.* With $\sqrt{6Dt}$ you get the same. All the hops in one line would be 1.3 km long. The walk without a plan brings the empty place less than a millimetre away. So the second guess in "Predict" was the right one.
 :::
 
 ::: figure fig:hop-ways {fig=m2-11-far-in-hops-near-in-space width=1}

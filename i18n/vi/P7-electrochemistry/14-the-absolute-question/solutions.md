@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:what-the-meter-cannot-say
 1. P so với Q, vì cả hai đầu ở trong khoảng trống không, và D so với E, vì cả hai đầu là đồng. Ba cặp còn lại có những thứ vây quanh khác nhau ở hai đầu.
 2. Dầu có thể làm thay đổi công thoát, vì nó làm thay đổi lớp da mà mỗi electron phải đi qua. Sâu bên trong thì không gì nhận ra lớp dầu.
-3. Nhôm, thấp hơn $4{,}475 - 4{,}06 = \qty{0.415}{V}$. Thuỷ ngân giữ electron của mình chặt hơn, nên nó đã lấy một ít.
+3. Nhôm, cao hơn $4{,}475 - 4{,}06 = \qty{0.415}{V}$. Thuỷ ngân giữ electron của mình chặt hơn, nên nó đã lấy một ít.
 4. Một electron đứng yên, ngay bên ngoài mặt ấy.
 :::
 

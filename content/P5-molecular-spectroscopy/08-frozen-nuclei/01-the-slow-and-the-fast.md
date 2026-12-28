@@ -8,10 +8,10 @@ Two clocks run in this chapter. One belongs to the light and one to the nuclei. 
 
 ::: example ex:fcp-two-clocks (Green light and iodine)
 Light of 540 nm is green. *How long is one wave of it, in time?* Light goes $2.998 \times 10^{8}$ m in a second, so one wave passes in
-$$ t = \frac{\lambda}{c} = \frac{540\times10^{-9}\;\mathrm m}{2.998\times10^{8}\;\mathrm{m\,s^{-1}}} = \qty{1.80e-15}{s} = \qty{1.80}{fs}. $$
+$$ t = \frac{\lambda}{c} = \frac{540\times10^{-9}\;\mathrm m}{\qty{2.998e8}{}\;\mathrm{m\,s^{-1}}} = \qty{1.80e-15}{s} = \qty{1.80}{fs}. $$
 
 *How long does the bond of $\ce{I2}$ need for one swing, out and back?* Its first shaking step is 213.27 cm⁻¹, from the constants in the tables [@huberherzberg2026]. The time of the swing is
-$$ t = \frac{1}{c\tilde\nu} = \frac{1}{2.998\times10^{10}\;\mathrm{cm\,s^{-1}} \times \qty{213.27}{cm^{-1}}} = \qty{156}{fs}. $$
+$$ t = \frac{1}{c\tilde\nu} = \frac{1}{\qty{2.998e10}{}\;\mathrm{cm\,s^{-1}} \times \qty{213.27}{cm^{-1}}} = \qty{156}{fs}. $$
 
 *Look back.* While the bond goes out and back once, 87 waves of the green light pass by (@fig:fcp-two-clocks). For the light the nuclei hardly move.
 :::

@@ -1,0 +1,14 @@
+key: bergstra2022
+type: article
+authors: [Michiel F. Bergstra, Peter Denifl, Markus Gahleitner, Dusan Jeremic, Vasileios Kanellopoulos, Daniela Mileva, Pavel Shutov, Vasileios Touloupidis, Cornelia Tranninger]
+title: "Polymerization in the Borstar Polypropylene Hybrid Process: Combining Technology and Catalyst for Optimized Product Performance"
+journal: "Polymers"
+year: 2022
+volume: "14"
+number: "21"
+pages: "4763"
+doi: "10.3390/polym14214763"
+open: true
+note: "Read in part, for the older and the newer catalysts in a plant. CC BY 4.0. The authors work for a maker of polypropylene."
+uses:
+  I3/12: "What speaks for and against catalysts with one kind of place in a plant, and hydrogen that sets the length."

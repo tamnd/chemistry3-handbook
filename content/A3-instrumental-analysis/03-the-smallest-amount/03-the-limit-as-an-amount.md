@@ -8,7 +8,7 @@ Nobody drinks counts. The family with the report wants to know how much manganes
 
 You have the tool. It is the calibration line, and its slope $b_1$ says how many counts one µg/L is worth. Go up from the blank by $3.29\,s_\mathrm{B}$, walk across to the line, and go down to the axis (@fig:det-from-signal):
 
-$$ x_\mathrm{LOD} = \frac{3.29\,s_\mathrm{B}}{b_1} . $$ {#eq:det-lod}
+$$ x_\mathrm{LOD} = \frac{\qty{3.29}{}\,s_\mathrm{B}}{b_1} . $$ {#eq:det-lod}
 
 The index stands for *limit of detection*, which is another name for the detection limit. For our model it is $3.29 \times 2/4 = 1.6$ µg/L.
 
@@ -53,7 +53,7 @@ The factor of Student against the number of blanks, for 5 percent and for 1 perc
 A laboratory measures seven times a water with a small known amount of manganese. The seven results scatter with a standard deviation of 0.8 µg/L. How high must a result be, so that a blank gives such a result in only 1 of 100 cases?
 
 For seven repeats and 99 percent the factor is 3.143:
-$$ 3.143 \times 0.8\ \text{µg/L} = 2.5\ \text{µg/L} . $$
+$$ \qty{3.143}{} \times \qty{0.8}{}\ \text{µg/L} = \qty{2.5}{}\ \text{µg/L} . $$
 
 *Is it sensible?* With a well known scatter the factor for 1 percent would be 2.33, and the result would be 1.9 µg/L. The laboratory pays 0.6 µg/L for its small number of repeats.
 :::

@@ -34,7 +34,7 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:flp-find-the-plane
-1. L. Along this row the slanting columns change their direction. The rows K and M look the same, but the columns go straight through them.
+1. L. Along this row the slanting columns change their direction. The rows K and M look the same, but the columns go straight through them. N is no row of atoms at all.
 2. $16/4 = 4$.
 3. $1 - 2\times0.20 = 0.60$, so 60 percent.
 4. The angle between the two parts, which is the same in each twin of gypsum, and the faces in the notch. A break is rough. A twin has flat faces there, and the notch is a corner that goes inward.

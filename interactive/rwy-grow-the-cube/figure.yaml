@@ -1,0 +1,44 @@
+# T6, chapter 6. The heat that each litre makes (red) does not change with the size. What the wall takes from a litre (blue) is 6 / edge times
+# 10 W/(m2 K) times 20 degrees, which is 120 / edge with the edge in cm. The mixture is invented. The still picture is figs/T6/t6-06-grow-the-cube.
+inputs:
+  - key: a
+    label: {en: "Edge of the cube, cm", vi: "Cạnh của khối lập phương, cm"}
+    min: 4
+    max: 30
+    step: 1
+    start: 8
+  - key: q
+    label: {en: "Heat made in each litre, W", vi: "Nhiệt sinh ra trong mỗi lít, W"}
+    min: 5
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: out
+    label: {en: "The wall takes from each litre, W", vi: "Thành bình lấy đi từ mỗi lít, W"}
+    digits: 1
+  - key: size
+    label: {en: "Volume, litres", vi: "Thể tích, lít"}
+    digits: 1
+  - key: meet
+    label: {en: "The two are equal at an edge of, cm", vi: "Hai lượng bằng nhau khi cạnh bằng, cm"}
+    digits: 1
+say:
+  colder:
+    en: "The wall takes more than the litre makes. The cube cools."
+    vi: "Thành bình lấy đi nhiều hơn lượng mỗi lít sinh ra. Khối này nguội đi."
+  even:
+    en: "Both are equal. The cube stays 20 degrees above the air."
+    vi: "Hai lượng bằng nhau. Khối này giữ nguyên mức cao hơn không khí 20 độ."
+  warmer:
+    en: "The litre makes more than the wall takes. The cube gets warmer."
+    vi: "Mỗi lít sinh ra nhiều hơn lượng thành bình lấy đi. Khối này nóng lên."
+checks:
+  - in: {a: 8, q: 10}
+    out: {out: 15, size: 0.512, meet: 12, say: colder}
+  - in: {a: 12, q: 10}
+    out: {out: 10, size: 1.728, meet: 12, say: even}
+  - in: {a: 30, q: 10}
+    out: {out: 4, size: 27, meet: 12, say: warmer}
+  - in: {a: 4, q: 20}
+    out: {out: 30, size: 0.064, meet: 6, say: colder}

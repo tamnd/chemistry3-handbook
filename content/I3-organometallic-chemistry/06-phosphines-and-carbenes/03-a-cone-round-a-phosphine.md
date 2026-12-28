@@ -121,7 +121,7 @@ You can see it in the crystal in another way. We computed the cone of each of th
 So keep the cone, and know its limits. It compares phosphines with each other well. It does not count to the last percent.
 
 ::: remark rem:tol-computed-cones (What the models in the hand missed)
-In 2019 two chemists computed the cones again, with the groups placed as they stand on a metal. For most phosphines the order stayed. But for $\ce{P(OCH3)3}$ they found 153 to 169° and not 107° [@jovercirera2019]. With the model in the hand the three arms had been folded back as far as they go, because the smallest cone was wanted. On a real metal they do not fold back like that. In the problems you will see a measurement that had shown this long before (@exr:tol-two-that-stand-off).
+In 2019 two chemists computed the cones again, with the groups placed as they stand on a metal. Small phosphines whose arms cannot bend, such as $\ce{PF3}$ and $\ce{P(CH3)3}$, stayed near their old angle. Most of the others came out wider: $\ce{P(C6H5)3}$ has 152 to 168° and not 145°, and $\ce{P(C2H5)3}$ has 158 to 169° and not 132°. The phosphites moved most. For $\ce{P(OCH3)3}$ they found 153 to 169° and not 107° [@jovercirera2019]. With the model in the hand the three arms had been folded back as far as they go, because the smallest cone was wanted. On a real metal they do not fold back like that. In the problems you will see a measurement that had shown this long before (@exr:tol-two-that-stand-off).
 :::
 
 ::: figure fig:tol-check-cone {fig=i3-06-check-compute-a-cone width=1}

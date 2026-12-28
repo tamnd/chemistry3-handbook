@@ -3,37 +3,37 @@
 # The still picture is figs/A3/a3-01-find-the-roof.py.
 inputs:
   - key: g
-    label: {en: "Gain", vi: "Độ khuếch đại"}
+    label: {en: "Gain", vi: "Hệ số khuếch đại"}
     min: 1
     max: 40
     step: 1
     start: 1
 readout:
   - key: real
-    label: {en: "Large peak, as it should be", vi: "Đỉnh lớn, đúng ra phải là"}
+    label: {en: "Large peak, as it should be", vi: "Pic lớn, đúng ra phải là"}
     unit: "V"
     digits: 2
   - key: shown
-    label: {en: "Large peak, on the screen", vi: "Đỉnh lớn, trên màn hình"}
+    label: {en: "Large peak, on the screen", vi: "Pic lớn, trên màn hình"}
     unit: "V"
     digits: 2
   - key: small
-    label: {en: "Small peak", vi: "Đỉnh nhỏ"}
+    label: {en: "Small peak", vi: "Pic nhỏ"}
     unit: "V"
     digits: 2
 say:
   whole:
     en: "The large peak is whole. The small one is lost in the noise."
-    vi: "Đỉnh lớn còn nguyên. Đỉnh nhỏ chìm trong nhiễu."
+    vi: "Pic lớn còn nguyên. Pic nhỏ chìm trong nhiễu."
   touch:
     en: "The large peak just touches the roof."
-    vi: "Đỉnh lớn vừa chạm mái."
+    vi: "Pic lớn vừa chạm trần."
   flat:
     en: "The large peak has a flat top. The small one begins to show."
-    vi: "Đỉnh lớn có ngọn phẳng. Đỉnh nhỏ bắt đầu hiện ra."
+    vi: "Pic lớn có đỉnh phẳng. Pic nhỏ bắt đầu hiện ra."
   clear:
     en: "The small peak is clear. Of the large one you know only that it is higher than the roof."
-    vi: "Đỉnh nhỏ hiện rõ. Về đỉnh lớn, bạn chỉ biết rằng nó cao hơn mái."
+    vi: "Pic nhỏ hiện rõ. Về pic lớn, bạn chỉ biết rằng nó cao hơn trần."
 checks:
   - in: {g: 1}
     out: {real: 0.5, shown: 0.5, small: 0.02, say: whole}

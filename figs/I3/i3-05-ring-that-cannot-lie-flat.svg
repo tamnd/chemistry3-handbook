@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-05-ring-that-cannot-lie-flat from figs/I3/i3-05-stay.py, function ring; fig:mca-ring -->
-<metadata id="m3-figure">{"name": "i3-05-ring-that-cannot-lie-flat", "source": "figs/I3/i3-05-stay.py", "function": "ring", "labels": ["fig:mca-ring"], "sha256": "582ebb81b1a1d92aedc6a198ff78e957021f5eab19ba74f28d29643c8d3b3877", "kind": "structure", "alt": "Left, a flat sheet with a metal, two carbon atoms and a filled hydrogen atom that looks at a dashed square. Right, a flat ring of a metal and four carbon atoms, seen at a slant. The two hydrogen atoms at the beta carbon stand above and below the ring, away from the dashed square."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-ring-that-cannot-lie-flat", "source": "figs/I3/i3-05-stay.py", "function": "ring", "labels": ["fig:mca-ring"], "sha256": "c1aeb3b188d1b461b5b868b0c636900fd08ceac33bb26dc899708a54cd41ebc5", "kind": "structure", "alt": "Left, a flat sheet with a metal, two carbon atoms and a filled hydrogen atom that looks at a dashed square. Right, a flat ring of a metal and four carbon atoms, seen at a slant. The two hydrogen atoms at the beta carbon stand above and below the ring, away from the dashed square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

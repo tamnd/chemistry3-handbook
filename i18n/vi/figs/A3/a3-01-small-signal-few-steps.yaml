@@ -1,0 +1,8 @@
+"Three graphs. Left: on a range from 0 to 5 volts the band is a thin line at the bottom. Middle: the same band drawn larger, from 0 to 0.1 volts, is a staircase of about 20 steps. Right: behind an amplifier with the factor 50 the wave fills the range from 0 to 5 volts and looks smooth.": "Ba đồ thị. Trái: trên khoảng đo từ 0 đến 5 vôn, dải tín hiệu là một vạch mảnh ở đáy. Giữa: vẫn dải ấy vẽ to hơn, từ 0 đến 0,1 vôn, là một cầu thang khoảng 20 bậc. Phải: sau một bộ khuếch đại 50 lần, làn sóng lấp đầy khoảng từ 0 đến 5 vôn và trông trơn tru."
+"voltage, V": "điện áp, V"
+"the whole range": "cả khoảng đo"
+"the band, larger": "dải ấy, vẽ to hơn"
+"20 steps": "20 bậc"
+"an amplifier first": "khuếch đại trước"
+"1024 steps": "1024 bậc"
+"model": "mô hình"
