@@ -3,8 +3,8 @@
 # names
 import math
 
-from _m3 import CRACK, GREY, LINE, METAL, arrow, line, page, rect, says, soft, words
-from _m3_04 import kind, pulls
+from _m3 import CRACK, GREY, LINE, METAL, page, rect, says, soft, words
+from _m3_04 import pulls
 
 from chb.figlib import FULL, figure, tint
 # end

@@ -4,7 +4,7 @@
 import math
 
 from _m3 import CRACK, dot, line, page, plot, says, words
-from _m3_04 import bars, flat_bar, kind
+from _m3_04 import bars, flat_bar
 
 from chb.figlib import BACK, FULL, figure
 # end

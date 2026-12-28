@@ -3,7 +3,7 @@
 # names
 import math
 
-from _m3 import GREY, line, page, says, words
+from _m3 import GREY, page, says, words
 from _m3_04 import NAMES, TINTS, bars, cards, flat_bar, kind
 
 from chb.figlib import FULL, figure

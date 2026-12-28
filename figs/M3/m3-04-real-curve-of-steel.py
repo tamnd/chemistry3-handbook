@@ -2,7 +2,7 @@
 
 # names
 from _m3 import CRACK, PULL, dot, line, page, plot, rect, says, words
-from _m3_04 import TINTS, bars, kind, thin
+from _m3_04 import TINTS, bars, thin
 
 from chb.figlib import FILL, FULL, figure, tint
 # end

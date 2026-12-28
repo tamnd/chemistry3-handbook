@@ -2,7 +2,7 @@
 
 # names
 from _m3 import GREY, METAL, PULL, page, words
-from _m3_04 import flat_bar, kind, pulls
+from _m3_04 import flat_bar, pulls
 
 from chb.figlib import FULL, MARK, figure, tint
 # end

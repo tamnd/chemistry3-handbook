@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.27pt" viewBox="0 0 378.1 198.27">
 <!-- figure m3-04-check-read-the-curve from figs/M3/m3-04-check-read-the-curve.py, function read; fig:tou-check-read-the-curve -->
-<metadata id="m3-figure">{"name": "m3-04-check-read-the-curve", "source": "figs/M3/m3-04-check-read-the-curve.py", "function": "read", "labels": ["fig:tou-check-read-the-curve"], "sha256": "ebf8b853fe87a25092529ca3052b0fc885d0496013213e718748a8d810e9a304", "kind": "graph", "alt": "Two curves of stress in megapascals against strain in percent on a grid. Curve a climbs steeply to about 250, bends, reaches 333 near 22 percent and ends at 37 percent. Curve b climbs steeply to about 270, bends, reaches 311 near 10 percent and ends at 13 percent. No name of a metal is given."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-check-read-the-curve", "source": "figs/M3/m3-04-check-read-the-curve.py", "function": "read", "labels": ["fig:tou-check-read-the-curve"], "sha256": "e514078efbe562bac2cbf7736a7a504dfb30996a323bff1040cb8bd291656638", "kind": "graph", "alt": "Two curves of stress in megapascals against strain in percent on a grid. Curve a climbs steeply to about 250, bends, reaches 333 near 22 percent and ends at 37 percent. Curve b climbs steeply to about 270, bends, reaches 311 near 10 percent and ends at 13 percent. No name of a metal is given."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -219,7 +219,7 @@
 <use xlink:href="#glyph-1-0" x="276.58" y="50.146"/>
 </g>
 <g fill="#b91c1c">
-<use xlink:href="#glyph-1-1" x="139.611" y="54.778"/>
+<use xlink:href="#glyph-1-1" x="151.982" y="70.255"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-17" x="334.431" y="190.795"/>

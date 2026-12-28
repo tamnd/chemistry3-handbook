@@ -2,7 +2,6 @@
 
 # names
 from _m3 import LINE, METAL, PULL, page, rect, says, words
-from _m3_04 import kind
 
 from chb.figlib import FULL, figure, tint
 # end

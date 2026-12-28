@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.87pt" viewBox="0 0 378.1 219.87">
 <!-- figure m3-04-real-curve-of-steel from figs/M3/m3-04-real-curve-of-steel.py, function real; fig:tou-real-curve-of-steel -->
-<metadata id="m3-figure">{"name": "m3-04-real-curve-of-steel", "source": "figs/M3/m3-04-real-curve-of-steel.py", "function": "real", "labels": ["fig:tou-real-curve-of-steel"], "sha256": "01ce5dfbb6017e0dfe31027a033cf604ae60f86d4e42d500219a618f3f9a1988", "kind": "graph", "alt": "Two graphs of stress in megapascals against strain in percent for the second bar of steel 4130. Left the whole test: the curve jumps up to 365, climbs slowly to 486 at a strain of 15 percent, falls and ends at 361 at 36 percent. A narrow frame at the left edge marks the first percent. Right the first percent alone: the points rise on a straight line to about 300, then the curve bends over to 394."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-real-curve-of-steel", "source": "figs/M3/m3-04-real-curve-of-steel.py", "function": "real", "labels": ["fig:tou-real-curve-of-steel"], "sha256": "84c86d138e78687e0ea9fe51f202e30398752b1e6b440ed70c9232e2a0b7d2f6", "kind": "graph", "alt": "Two graphs of stress in megapascals against strain in percent for the second bar of steel 4130. Left the whole test: the curve jumps up to 365, climbs slowly to 486 at a strain of 15 percent, falls and ends at 361 at 36 percent. A narrow frame at the left edge marks the first percent. Right the first percent alone: the points rise on a straight line to about 300, then the curve bends over to 394."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -275,28 +275,28 @@
 <use xlink:href="#glyph-0-18" x="194.575" y="98.484"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="78.415" y="28.008"/>
-<use xlink:href="#glyph-0-19" x="81.242" y="28.008"/>
-<use xlink:href="#glyph-0-13" x="86.054" y="28.008"/>
+<use xlink:href="#glyph-0-7" x="78.415" y="55.073"/>
+<use xlink:href="#glyph-0-19" x="81.242" y="55.073"/>
+<use xlink:href="#glyph-0-13" x="86.054" y="55.073"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="92.289" y="28.008"/>
-<use xlink:href="#glyph-0-9" x="94.651" y="28.008"/>
-<use xlink:href="#glyph-0-8" x="98.739" y="28.008"/>
-<use xlink:href="#glyph-0-21" x="102.066" y="28.008"/>
-<use xlink:href="#glyph-0-13" x="106.539" y="28.008"/>
-<use xlink:href="#glyph-0-6" x="110.537" y="28.008"/>
-<use xlink:href="#glyph-0-7" x="114.026" y="28.008"/>
+<use xlink:href="#glyph-0-20" x="92.289" y="55.073"/>
+<use xlink:href="#glyph-0-9" x="94.651" y="55.073"/>
+<use xlink:href="#glyph-0-8" x="98.739" y="55.073"/>
+<use xlink:href="#glyph-0-21" x="102.066" y="55.073"/>
+<use xlink:href="#glyph-0-13" x="106.539" y="55.073"/>
+<use xlink:href="#glyph-0-6" x="110.537" y="55.073"/>
+<use xlink:href="#glyph-0-7" x="114.026" y="55.073"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="119.089" y="28.008"/>
-<use xlink:href="#glyph-0-7" x="122.577" y="28.008"/>
-<use xlink:href="#glyph-0-8" x="125.404" y="28.008"/>
+<use xlink:href="#glyph-0-6" x="119.089" y="55.073"/>
+<use xlink:href="#glyph-0-7" x="122.577" y="55.073"/>
+<use xlink:href="#glyph-0-8" x="125.404" y="55.073"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="128.669" y="28.008"/>
-<use xlink:href="#glyph-0-6" x="132.667" y="28.008"/>
-<use xlink:href="#glyph-0-6" x="136.156" y="28.008"/>
+<use xlink:href="#glyph-0-13" x="128.669" y="55.073"/>
+<use xlink:href="#glyph-0-6" x="132.667" y="55.073"/>
+<use xlink:href="#glyph-0-6" x="136.156" y="55.073"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-7" x="65.581" y="116.779"/>

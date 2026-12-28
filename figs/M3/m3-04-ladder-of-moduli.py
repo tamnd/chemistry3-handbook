@@ -3,8 +3,7 @@
 # names
 import math
 
-from _m3 import CERAMIC, COMPOSITE, METAL, POLYMER, arrow, dot, page, says, words
-from _m3_04 import kind
+from _m3 import CERAMIC, COMPOSITE, METAL, POLYMER, dot, page, says, words
 
 from chb.figlib import BACK, FULL, figure
 # end

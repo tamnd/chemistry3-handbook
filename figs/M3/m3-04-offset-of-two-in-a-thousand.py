@@ -1,8 +1,8 @@
 """M3, Chapter 4, section 2. How the yield strength is read from the first percent."""
 
 # names
-from _m3 import CRACK, PULL, arrow, dot, line, page, plot, says, words
-from _m3_04 import TINTS, bars, kind, numbers, thin
+from _m3 import CRACK, PULL, dot, page, plot, says, words
+from _m3_04 import TINTS, bars, numbers, thin
 
 from chb.figlib import FULL, MARK, figure
 # end
@@ -28,11 +28,11 @@ def offset(c):
     u, v = at(x, y)
     c.segment((at(0, 0)[0], v), (u, v), color="mutedtext", width=0.9, dash="dotted")
     c.circle((u, v), 0.17, fill=None, color=CRACK, width=1.8, layer=MARK)
-    words(c, *at(x + 0.02, y - 32), [r"\textbf{yield strength}", f"{y:.0f} MPa"], pos="right")
+    words(c, *at(x + 0.02, y - 48), [r"\textbf{yield strength}", f"{y:.0f} MPa"], pos="right")
     s0 = 34 / slope
     a, b = at(zero + s0, 34), at(zero + 0.2 + s0, 34)
     c.path([a, b], arrow="<->", color="ink", width=1.1)
     words(c, (a[0] + b[0]) / 2, a[1] + 0.27, r"0.2\,\%")
-    words(c, *at(0.30, 425), "the straight part, drawn on", pos="right", colour=PULL)
+    words(c, *at(0.29, 447), "the straight part, drawn on", pos="right", colour=PULL)
     words(c, *at(0.36, 130), "the same line, moved to the right", pos="right", colour=CRACK)
     says(c, 13.35, 0.25, "measured, with two lines of our own")

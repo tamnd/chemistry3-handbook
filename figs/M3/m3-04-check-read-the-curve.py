@@ -2,7 +2,7 @@
 
 # names
 from _m3 import CRACK, PULL, dot, line, page, plot, says, words
-from _m3_04 import bars, kind
+from _m3_04 import bars
 
 from chb.figlib import FULL, figure
 # end

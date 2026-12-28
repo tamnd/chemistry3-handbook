@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure m3-04-force-to-stress from figs/M3/m3-04-force-to-stress.py, function share; fig:tou-force-to-stress -->
-<metadata id="m3-figure">{"name": "m3-04-force-to-stress", "source": "figs/M3/m3-04-force-to-stress.py", "function": "share", "labels": ["fig:tou-force-to-stress"], "sha256": "1a9cafe054dffddf72d9822aa354030925248d0932e5dbd34c39f8b08b212f7e", "kind": "drawing", "alt": "Two steel wires hang from a beam, each with a load of 10 kilograms. The left one is 1 millimetre wide, its cross section has 0.79 square millimetres, and each of them bears 125 newtons. The right one is 2 millimetres wide, its cross section has 3.14 square millimetres, and each of them bears 31 newtons."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-force-to-stress", "source": "figs/M3/m3-04-force-to-stress.py", "function": "share", "labels": ["fig:tou-force-to-stress"], "sha256": "ceb8f358a5cd8f021eff95058c6b8e13f663c7f6c7bb86285aca54b1cb26ef33", "kind": "drawing", "alt": "Two steel wires hang from a beam, each with a load of 10 kilograms. The left one is 1 millimetre wide, its cross section has 0.79 square millimetres, and each of them bears 125 newtons. The right one is 2 millimetres wide, its cross section has 3.14 square millimetres, and each of them bears 31 newtons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

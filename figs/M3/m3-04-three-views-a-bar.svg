@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.48pt" height="176.47pt" viewBox="0 0 377.48 176.47">
 <!-- figure m3-04-three-views-a-bar from figs/M3/m3-04-three-views-a-bar.py, function views; fig:tou-three-views-bar -->
-<metadata id="m3-figure">{"name": "m3-04-three-views-a-bar", "source": "figs/M3/m3-04-three-views-a-bar.py", "function": "views", "labels": ["fig:tou-three-views-bar"], "sha256": "13c96bbdba552e10713f1672ec156c0047b23efeff0bb158a01e63df911f9195", "kind": "three-views", "alt": "Three columns. What you see: a bar of 50 millimetres that a pull makes longer by 0.05 millimetres. What the particles do: rows of atoms whose gaps along the pull open a little, and a lens shows the springs between them. What you write: stress is force over area, strain is stretch over length, stress is the modulus times the strain."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-three-views-a-bar", "source": "figs/M3/m3-04-three-views-a-bar.py", "function": "views", "labels": ["fig:tou-three-views-bar"], "sha256": "281140fb76c13b134c90d7fc31e888816c62c2fa04083410b9a65123d24e340c", "kind": "three-views", "alt": "Three columns. What you see: a bar of 50 millimetres that a pull makes longer by 0.05 millimetres. What the particles do: rows of atoms whose gaps along the pull open a little, and a lens shows the springs between them. What you write: stress is force over area, strain is stretch over length, stress is the modulus times the strain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

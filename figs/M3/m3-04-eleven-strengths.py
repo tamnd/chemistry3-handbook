@@ -1,7 +1,7 @@
 """M3, Chapter 4, section 2. Yield strength and tensile strength of the eleven bars."""
 
 # names
-from _m3 import arrow, dot, page, rect, says, words
+from _m3 import dot, page, rect, says, words
 from _m3_04 import NAMES, TINTS, bars, kind, numbers
 
 from chb.figlib import BACK, FULL, MARK, figure

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="234.07pt" viewBox="0 0 364.38 234.07">
 <!-- figure m3-04-eleven-strengths from figs/M3/m3-04-eleven-strengths.py, function strengths; fig:tou-eleven-strengths -->
-<metadata id="m3-figure">{"name": "m3-04-eleven-strengths", "source": "figs/M3/m3-04-eleven-strengths.py", "function": "strengths", "labels": ["fig:tou-eleven-strengths"], "sha256": "7e95933fc7a54e354ad5120e10f343d9f7ba645859992e7e01ba51069590a3e8", "kind": "graph", "alt": "Eleven rows, one for each bar. An open square marks the yield strength and a filled dot the tensile strength in megapascals. Steel 1018: 390 and 405, 378 and 394. Steel 4130: 337 and 452, 364 and 486. Brass: 304 and 386, 254 and 333, 274 and 363. Copper: 197 and 209, 253 and 260. Aluminium: 274 and 311, 223 and 261. In steel 1018 and in copper the two marks nearly touch."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-eleven-strengths", "source": "figs/M3/m3-04-eleven-strengths.py", "function": "strengths", "labels": ["fig:tou-eleven-strengths"], "sha256": "1c880456e0d2cf5c698ec9a1d53aa0bc247dfcf36ddc5d98f3f1e768cb4d067d", "kind": "graph", "alt": "Eleven rows, one for each bar. An open square marks the yield strength and a filled dot the tensile strength in megapascals. Steel 1018: 390 and 405, 378 and 394. Steel 4130: 337 and 452, 364 and 486. Brass: 304 and 386, 254 and 333, 274 and 363. Copper: 197 and 209, 253 and 260. Aluminium: 274 and 311, 223 and 261. In steel 1018 and in copper the two marks nearly touch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
