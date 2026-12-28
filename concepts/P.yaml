@@ -2604,13 +2604,13 @@
   term:
     en: Stern-Volmer law
     vi: định luật Stern-Volmer
-  home: P9/06-putting-out-the-light
+  home: P9/06-putting-out-the-light/02-a-straight-line
   prerequisites: [quenching, excited-state-lifetime]
 - id: static-quenching
   term:
     en: static quenching
     vi: sự dập tắt tĩnh
-  home: P9/06-putting-out-the-light
+  home: P9/06-putting-out-the-light/04-a-collision-or-a-pair
   prerequisites: [stern-volmer-law, equilibrium-constant]
 - id: excimer
   term:
@@ -2618,7 +2618,7 @@
     vi: excime
   forms:
     en: [excimers, exciplex, exciplexes]
-  home: P9/06-putting-out-the-light
+  home: P9/06-putting-out-the-light/05-partners-of-their-own-kind
   prerequisites: [fluorescence, quenching]
 - id: forster-transfer
   term:

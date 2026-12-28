@@ -49,7 +49,7 @@ $$ [\mathrm{Q}] = \frac{1}{(1 \times 10^{10}\ \mathrm{L/(mol\,s)})(332 \times 10
 
 This is 0.3 mmol/L. With air the lifetime is 17 times shorter, so the solution must be 17 times stronger, about 5 mmol/L.
 
-*Look back.* The study worked with air in the glass, and it saw the second band clearly from about 0.03 mmol/L. By our sum only 6 of 1000 excited molecules meet a twin there. How can one see so few? Because at 475 nm nothing else shines. A small light is easy to see in a dark room.
+*Look back.* The study worked with air in the glass, and it saw the second band from about 0.03 mmol/L. By our sum only 6 of 1000 excited molecules meet a twin there. How can one see so few? Because at 475 nm nothing else shines. A small light is easy to see in a dark room.
 :::
 
 This is also a warning. A chemist who wants a bright solution takes more dye, and from some point on the glow gets *weaker* for each molecule. The dye puts out itself. (A strong solution also swallows its own light, which is another reason, and it looks the same from outside: @sec:qyd-what-was-measured.)

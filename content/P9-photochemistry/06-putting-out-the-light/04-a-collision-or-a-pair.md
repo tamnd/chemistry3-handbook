@@ -28,7 +28,7 @@ Do you know this line? It is the line of Stern and Volmer, with another constant
 **Static quenching** is the loss of glow because some molecules sit in pairs with a partner before the light comes, and these pairs do not shine. The glow falls by $F_0/F = 1 + K_\mathrm{s}[\mathrm{Q}]$, where $K_\mathrm{s}$ is the equilibrium constant of the pair. The lifetime of what still shines stays $\tau_0$.
 :::
 
-The other kind, by meetings during the life of the excited molecule, is called *dynamic* or *collisional*. The words are old and not beautiful, but they say it: static stands, dynamic moves.
+The other kind, by meetings during the life of the excited molecule, is called *dynamic* or *collisional*. The words are old, and they say it: static stands, dynamic moves.
 
 ## The clock decides {#sec:qch-clock-decides}
 
@@ -121,7 +121,7 @@ Now divide the brightness by it. At 10 mmol/L there remains $2.4/2.0 = 1.2$, and
 *Look back.* Both concentrations give the same pair of constants. If they did not, the product would be the wrong picture.
 :::
 
-At high concentration a line can also bend upwards for a third reason. Then a partner is often so near by chance, at the very moment of the flash, that it need not walk. It is no pair, for nothing holds it, but it acts at once like one [@brandt2010]. We only name it here.
+At high concentration a line can also bend upwards for a third reason. Then a partner is often so near by chance, at the moment of the flash, that it need not walk. It is no pair, for nothing holds it, but it acts at once like one [@brandt2010]. We only name it here.
 
 ::: figure fig:qch-decision {fig=p9-06-decision-in-three-questions width=1}
 From the data to the kind of quenching in three questions. The clock is the judge, and the warmth is a witness.
