@@ -4,19 +4,21 @@ title: Two Boxes of Energy
 
 **Not yet tested by a person.** We planned this lab on paper and dealt the squares with a program. No class has done it.
 
-::: lab lab:mea-two-boxes-of-energy (Two boxes of energy) {kind=home kit=kitchen adult=true materials="paper 3 pieces, scissors 1 piece"}
+::: lab lab:mea-two-boxes-of-energy (Two boxes of energy) {kind=home kit=kitchen,models adult=true materials="paper 3 pieces, scissors 1 piece"}
 
 *The question.* Chance deals out energy to twenty molecules. How often does one of them get ten packets? And what would chance have to do for a hundred and seven?
 
 ::: safety {ghs=none}
 
-An adult stays near while somebody cuts.
+Read this first. The lab uses paper and scissors only. The dangers are a cut, and a small square in a child's mouth.
 
-- **Scissors:** cut away from your fingers, sit while you cut, and put the scissors back when you are done.
-- **Small pieces:** no child under three and no animal at the table. Count the sixty squares before and after the lab.
-- **A cut:** rinse it with clean water and cover it.
+- **Who:** an adult sits at the table while somebody cuts. No child under six and no pet is in the room until all squares are put away.
+- **Scissors:** they have blunt ends. You sit while you cut, you cut away from your fingers, and the scissors lie closed on the table when nobody cuts.
+- **Small squares:** count them before and after the lab. They can choke a small child.
+- **Eyes:** safety glasses are not needed, for only paper is cut and nothing flies.
 - **Nothing else:** you need no lamp, no flame and no liquid.
-- **Throw away:** the paper goes into the bin for paper.
+- **Throw away:** the paper goes into the paper recycling. Then you wash your hands.
+- **If something goes wrong:** rinse a small cut with clean water and cover it. When somebody chokes or cannot breathe, call the emergency number at once. Write it here before you start: ______.
 :::
 
 *On the table.* Three sheets of paper, scissors, a pencil, a ruler. On the first sheet draw a grid of twenty fields, and number them from 1 to 20. Each field is a molecule. Cut sixty small squares out of the second sheet, about 2 cm wide. Each square is one packet of $RT$.

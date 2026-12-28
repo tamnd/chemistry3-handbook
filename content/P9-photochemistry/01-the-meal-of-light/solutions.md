@@ -266,7 +266,7 @@ Almost all of the light ends as warmth, and the leaf gets rid of it by water, ai
 ::: solution exr:mea-warm-leaf
 *(a)* Some light is thrown back, some goes through. Much of the light that is taken becomes warmth in the leaf. A small part comes out again as a red glow. The sugar that the plant burns for itself becomes warmth as well.
 
-*(b)* The molecule loses this extra part within a very short time as warmth, and works on with the energy of a red photon. So a leaf cannot use the rich part of a blue photon.
+*(b)* The molecule loses this extra part as warmth within picoseconds, and works on with the energy of a red photon. So a leaf cannot use the rich part of a blue photon.
 
 *(c)* It cools the leaf. Water needs much heat to become vapour, and it takes this heat from the leaf.
 

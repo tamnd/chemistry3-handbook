@@ -68,8 +68,8 @@ Six changes and what each of them needs. The third column is the test. If the ch
 
 The words "at the same temperature" are the hard part. A thing in the light often gets warmer. So a fair test has two samples side by side at one temperature, and one of them is wrapped so that no light comes in. Our two newspapers are such a test, and so the story is worth its telling.
 
-::: note
-**One light that you do not see.** The light that turns the page yellow is next to the violet, just outside what the eye can see. It is called ultraviolet. Part of it comes from the Sun through a window. It can hurt eyes and skin, and nobody feels it at that moment. Lamps that make it belong in a laboratory with trained people. No page of this volume uses one or asks for one.
+::: remark rem:mea-hidden-light (One light that you do not see)
+The light that turns the page yellow is next to the violet, just outside what the eye can see. It is called ultraviolet. Part of it comes from the Sun through a window. It can hurt eyes and skin, and nobody feels it at that moment. Lamps that make it belong in a laboratory with trained people. No page of this volume uses one or asks for one.
 :::
 
 The study of such changes is not old. In 1834 Hermann Trommsdorff wrote about santonin, a substance from a plant. Its crystals turned yellow in sunlight and burst. An encyclopedia names this as the first photochemical reaction that was described [@wikipediaphotochemistry2026]. People had bleached linen in the Sun long before, but nobody had written down what one substance does.

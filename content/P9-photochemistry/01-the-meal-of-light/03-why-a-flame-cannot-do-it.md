@@ -30,7 +30,7 @@ How rare is it that chance does the same? The share of the molecules with at lea
 *What it means.* At 25 °C you would need $1.1 \times 10^{42}$ molecules to find one of them with so much. That is a cube of water with sides of 32 km. In a glass there is nobody. In a flame it is one molecule in 28 billion.
 :::
 
-Go one step further and turn the question round. *How hot would it have to be, so that each molecule has such energy as a matter of course?* For that $RT$ itself must be as large as a mole of photons. For light of 700 nm it is $T = 170\,900/8.314 = 20\,600$ K. For 450 nm it is 32,000 K. No flame comes near this, and long before it no molecule would be left.
+Go one step further and turn the question round. *How hot would it have to be, so that each molecule has such energy as its everyday share?* For that $RT$ itself must be as large as a mole of photons. For light of 700 nm it is $T = 170\,900/8.314 = 20\,600$ K. For 450 nm it is 32,000 K. No flame comes near this, and long before it no molecule would be left.
 
 ::: figure fig:mea-share {fig=p9-01-share-against-temperature width=1}
 Which share of the molecules has the energy of a photon, against the temperature. Each step down is a factor of ten thousand. Computed from @eq:fas-fraction-above for photons of 700 nm and of 450 nm.
@@ -72,7 +72,7 @@ How long is a moment? The neighbours take the energy away by touching. In a liqu
 A hot molecule in a cold liquid, model. The start is the 581 K of the example. The time to cool to 37 percent, 10 ps, is our choice for the drawing.
 :::
 
-So the light does warm the glass in the end, a very small bit for each photon. When all light is taken and nothing else happens, all of its energy ends as warmth. But this is the *last* act. By then the photochemistry has happened or has not.
+So the light does warm the glass in the end, a tiny bit for each photon. When all light is taken and nothing else happens, all of its energy ends as warmth. But this is the *last* act. By then the photochemistry has happened or has not.
 
 ::: check chk:mea-hotter-lamp
 1. In @fig:mea-check-lamp the lamp becomes brighter from A to B, and bluer from A to C. In which step does one molecule get more energy?

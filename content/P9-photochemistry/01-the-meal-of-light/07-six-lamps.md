@@ -8,7 +8,7 @@ title: Six Lamps in Two Rows
 
 *The question.* Six lamps shine into the same glass, and all of their light is taken. Which lamp gives the most energy? Which gives the most photons? Is it the same one?
 
-*Before you start.* Write down your guess for the winner of each row, from the table alone.
+*Before you start.* Write down your guess for the winner of each row, from the table and nothing else.
 
 | Lamp | Power from the socket, W | Share that comes out as light | Main wavelength, nm |
 | :--- | ---: | ---: | ---: |

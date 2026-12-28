@@ -52,7 +52,7 @@ Can one photon ever give more than one molecule of product? By the second law it
 Four cases at the edge of the second law. In each of them the first step is still one photon for one molecule, except in the last row.
 :::
 
-*A chain.* The first step can make a partner that goes on alone. The famous case is hydrogen with chlorine, a mixture that explodes in light. For each photon of blue light that is taken, up to a million molecules of HCl can form [@wikipediaquantumyield2026]. The light breaks one molecule of chlorine, as the price list of @fig:mea-price-list allows. Then two atoms run through the gas, and each of them starts a long row of steps that need no light. P4 counts such rows with the chain length (@def:whl-chain-length).
+*A chain.* The first step can make a partner that goes on by itself. The famous case is hydrogen with chlorine, a mixture that explodes in light. For each photon of blue light that is taken, up to a million molecules of HCl can form [@wikipediaquantumyield2026]. The light breaks one molecule of chlorine, as the price list of @fig:mea-price-list allows. Then two atoms run through the gas, and each of them starts a long row of steps that need no light. P4 counts such rows with the chain length (@def:whl-chain-length).
 
 ::: figure fig:mea-million {fig=p9-01-a-million-from-one width=1}
 Molecules of product for each photon that is absorbed, on a scale where each step is a factor of ten. The value for hydrogen and chlorine is the upper number from [@wikipediaquantumyield2026]. The law allows at most one *excited* molecule in each row. For the leaf it is one O₂ for at least eight photons (@sec:psn-price).
