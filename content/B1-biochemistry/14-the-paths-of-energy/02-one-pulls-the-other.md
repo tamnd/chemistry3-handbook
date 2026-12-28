@@ -43,9 +43,9 @@ $$ \text{ATP} + \ce{H2O} \to \text{ADP} + \text{phosphate} \qquad \Delta G^{\cir
 Add @eq:nrg-sugar and @eq:nrg-atp. How large is the constant of the sum at 25 °C?
 
 *Solution.* Phosphate and water stand on both sides and go out:
-$$ \text{glucose} + \text{ATP} \to \text{glucose 6-phosphate} + \text{ADP}, \qquad \Delta G^{\circ\prime} = 13.8 - 30.5 = \qty{-16.7}{kJ/mol}. $$
+$$ \text{glucose} + \text{ATP} \to \text{glucose 6-phosphate} + \text{ADP}, \qquad \Delta G^{\circ\prime} = \qty{13.8}{} - \qty{30.5}{} = \qty{-16.7}{kJ/mol}. $$
 The constant of the sum is e to the power of $16.7/RT$:
-$$ \mathrm{e}^{16.7/2.479} = 840 $$
+$$ \mathrm{e}^{\qty{16.7}{}/\qty{2.479}{}} = 840 $$
 
 *Check.* The constants must multiply: $0.0038 \times 2.2 \times 10^5 = 840$.
 :::
@@ -92,7 +92,7 @@ Step 4 cuts the six carbon atoms into two threes. In the table it has $+23.9$ kJ
 How small must $Q$ be, so that step 4 has $\Delta G = \qty{-0.23}{kJ/mol}$ at 37 °C? And how much of the two pieces is there, if the substrate stands at 0.1 mmol/L?
 
 *Solution.* The number of the table is for 25 °C. We use it at 37 °C as an approximation, here and in the rest of the chapter. From @eq:nrg-real-gibbs with $RT = \qty{2.579}{kJ/mol}$:
-$$ \ln Q = \frac{-0.23 - 23.9}{2.579} = -9.36, \qquad Q = 8.6 \times 10^{-5}\ \text{mol/L}. $$
+$$ \ln Q = \frac{-\qty{0.23}{} - \qty{23.9}{}}{\qty{2.579}{}} = -\qty{9.36}{}, \qquad Q = \qty{8.6}{} \times 10^{-5}\ \text{mol/L}. $$
 One molecule becomes two, so $Q$ is the product of two concentrations divided by one. If both pieces have the same concentration $c$, then $c^2 = 8.6 \times 10^{-5} \times 1.0 \times 10^{-4}$, and $c = 9.3 \times 10^{-5}$ mol/L.
 
 *Check.* So substrate and pieces all stand at about 0.1 mmol/L. That is no strange or extreme mixture at all.

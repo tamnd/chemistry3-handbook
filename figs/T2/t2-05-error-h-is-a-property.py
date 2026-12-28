@@ -37,7 +37,7 @@ def views(c):
             for a, z, r in ((0.55, 2.3, 0.1), (0.75, 2.9, 0.14), (0.6, 3.6, 0.12), (1.0, 4.1, 0.17), (0.65, 4.7, 0.14), (1.45, 3.1, 0.15), (1.5, 4.8, 0.19)):
                 c.circle((x + a, z), r, fill="white", color=WATER, width=0.8)
         words(c, x + 1.0, 5.95, name, colour=WATER)
-        words(c, x + 1.0, 1.3, f"$h = {h}$")
+        words(c, x + 1.0, 1.3, (f"$h$ = {h:,}" if h > 9999 else f"$h$ = {h}"))
         words(c, x + 1.0, 0.8, f"{film:.2g} mm")
     words(c, 8.7, 7.0, "the same water at four walls", colour=RIGHT)
     hook(c, 12.9, 7.0)

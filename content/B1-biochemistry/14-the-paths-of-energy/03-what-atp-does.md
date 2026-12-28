@@ -49,8 +49,8 @@ And one thing is more important than all four. How much ATP pays depends on how 
 A bacterium that grows on glucose has 9.6 mmol/L ATP and 0.55 mmol/L ADP [@bionumbersmetabolites2026] and about 20 mmol/L phosphate [@milo2015a]. What does ATP pay at 37 °C?
 
 *Solution.*
-$$ Q = \frac{0.00055 \times 0.020}{0.0096} = 1.15 \times 10^{-3} $$
-$$ \Delta G = -30.5 + 2.579 \times \ln(1.15 \times 10^{-3}) = -30.5 - 17.5 = \qty{-48}{kJ/mol} $$
+$$ Q = \frac{\qty{0.00055}{} \times \qty{0.020}{}}{\qty{0.0096}{}} = \qty{1.15}{} \times 10^{-3} $$
+$$ \Delta G = -\qty{30.5}{} + \qty{2.579}{} \times \ln(\qty{1.15}{} \times 10^{-3}) = -\qty{30.5}{} - \qty{17.5}{} = \qty{-48}{kJ/mol} $$
 
 *Check.* A measured value for this bacterium is −47 kJ/mol [@milo2015a]. That fits, and we got there from a table for 25 °C and with one digit in the phosphate. "About 50" is the number to keep.
 :::
@@ -81,7 +81,7 @@ Only four of these ATP come straight out of the steps on our map. Where do the o
 
 Now you are back in Chapter 11. A sheet with more H⁺ outside than inside, and with a voltage of about 0.16 V across it [@bionumbersvoltage2026], is a store. A mole of H⁺ that comes back through the voltage gives
 
-$$ F \times \qty{0.16}{V} = 96.5 \times 0.16 = \qty{15}{kJ/mol}. $$ {#eq:nrg-proton}
+$$ F \times \qty{0.16}{V} = \qty{96.5}{} \times \qty{0.16}{} = \qty{15}{kJ/mol}. $$ {#eq:nrg-proton}
 
 ATP costs about 48. So three H⁺, with 46, are a little too few, and four, with 62, are. And about four it is [@bionumbersvoltage2026]. A large protein in the membrane is the gate. It lets H⁺ through and puts a phosphate onto ADP for it. Volume B2 opens this machine and lets it turn.
 
@@ -95,7 +95,7 @@ Now your guess from the first page.
 An adult takes in about 8.4 MJ with the food of a day. Say that 40 percent of it are caught as ATP, and that each mole takes 50 kJ. The body holds about 0.1 mol of ATP at one moment [@wikipediaatp2026]. How much ATP is made in a day, and how often is each one used?
 
 *Solution.*
-$$ \frac{0.40 \times 8400}{50} = \qty{67}{mol}, \qquad 67 \times \qty{507}{g/mol} = \qty{34}{kg}. $$
+$$ \frac{\qty{0.40}{} \times 8400}{50} = \qty{67}{mol}, \qquad 67 \times \qty{507}{g/mol} = \qty{34}{kg}. $$
 The body holds only $0.1 \times 507 = 51$ g. So each molecule is used $67/0.1 = 670$ times in a day, about once every two minutes.
 
 *Check.* A second way: about 3 mol of glucose would have the energy of this food, and 30 ATP for each make 90 mol or 46 kg. The source of the stock says that each ATP goes round 1000 to 1500 times in a day [@wikipediaatp2026]. That would be 100 to 150 mol, or 51 to 76 kg. The largest of these numbers is a little more than twice the smallest, and an estimate cannot do much better. (The source writes the stock as "0.1 mol/L" for the whole body. An amount has no "per litre", so we read it as 0.1 mol.)

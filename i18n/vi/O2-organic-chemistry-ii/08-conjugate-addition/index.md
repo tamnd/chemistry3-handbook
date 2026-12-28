@@ -28,7 +28,7 @@ Học xong chương này, bạn có thể:
 - đoán trước một bạn phản ứng chọn nguyên tử nào trong hai, và nêu lí do bằng một năng lượng chứ không bằng một quy tắc;
 - nối một enolate vào đầu xa của một enone, và tìm ra kiểu "1,5" trong sản phẩm;
 - đi theo con đường của Robinson đến một vòng sáu cạnh, từng chữ cái một;
-- vẽ hai chục phản ứng có lẻ của phần đầu quyển sách này trên một tờ giấy, bằng trí nhớ.
+- vẽ hai tá phản ứng của phần đầu quyển sách này trên một tờ giấy, bằng trí nhớ.
 
 ## Bạn đã sẵn sàng chưa?
 

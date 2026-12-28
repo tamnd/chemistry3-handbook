@@ -144,7 +144,7 @@ $J = 9.95\times10^{-5}$ mol/(m² s). At the boundary the air has 1.99 and the wa
 :::
 
 ::: solution exr:mfx-wet-skin
-- *(a)* $\delta/D = 0.003/(2.5\times10^{-5}) = 120$ s/m. $J = (2.08 - 0.64)/120 = 0.012$ mol/(m² s). Times 43.7 kJ/mol this is 520 W. A person at rest makes about 100 W with the whole body. So wet skin gets cold soon, and then the flux falls.
+- *(a)* $\delta/D = 0.003/(2.5\times10^{-5}) = 120$ s/m. $J = (2.08 - 0.64)/120 = 0.012$ mol/(m² s). Times 43.6 kJ/mol this is 520 W. A person at rest makes about 100 W with the whole body. So wet skin gets cold soon, and then the flux falls.
 - *(b)* 6 g in an hour are $6/(18.0\times3600) = 9.3\times10^{-5}$ mol/(m² s). The whole resistance is $1.44/(9.3\times10^{-5}) = 15{,}600$ s/m. Without the 120 of the air there are nearly 15,500 for the skin, 130 times as much.
 - *(c)* On wet skin only the air holds back. Half the film is twice the flux, and you feel cold. For dry skin the sum goes from 15,600 to 15,540 s/m. A fan does not dry you out from inside.
 :::
@@ -162,13 +162,13 @@ The second layer has three times the $D$, and the flux is $3\times10^{-6}$ mol/(
 :::
 
 ::: answer exr:mfx-can-it-be-true
-(a) 0.08 s; (b) 2 mm, and it falls to the floor in less than a second; (c) in air that is full up to about a hundred-thousandth; (d) what was dissolved in it.
+(a) 0.08 s; (b) 2 mm, and it falls to the floor in less than a second; (c) not in any room, for even full air dries it within minutes; (d) what was dissolved in it.
 :::
 
 ::: solution exr:mfx-can-it-be-true
 - *(a)* $(10^{-5})^2/(1.28\times10^{-9}) = 0.08$ s.
 - *(b)* $d = \sqrt{1.28\times10^{-9}\times3600} = 2.1$ mm. This is a drop of rain. It crosses nothing, it falls.
-- *(c)* The drop needs $b = 10^{-10}/3600 = 2.8\times10^{-14}$ m²/s. A drop at 20 °C has $3.3\times10^{-9}$ in dry air. So the difference may be only 0.000008 of the 0.96 mol/m³. No room is that even. The sentence is false.
+- *(c)* The drop needs $b = 10^{-10}/3600 = 2.8\times10^{-14}$ m²/s. A drop at 20 °C has $3.3\times10^{-9}$ in dry air. So the difference may be only 0.000008 of the 0.96 mol/m³. No room is that even. And full air is not enough: over so small and round a drop the vapour is about 0.02 percent higher than over flat water, and this dries the drop within minutes. The sentence is false.
 - *(d)* For example: "A drop of 0.01 mm is dry before it has fallen a millimetre, and the grain that is left of it can float for hours."
 :::
 

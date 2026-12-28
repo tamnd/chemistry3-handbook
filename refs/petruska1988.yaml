@@ -12,3 +12,4 @@ open: true
 note: "Only the abstract was read."
 uses:
   B3/02: "How little a wrong pair at the end of a strand costs, and how much more the enzyme finds."
+  B3/04: "How little a wrong pair costs in water, and how much slower a wrong end grows."

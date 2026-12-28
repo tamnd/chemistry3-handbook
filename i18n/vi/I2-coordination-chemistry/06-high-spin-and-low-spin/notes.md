@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/I2-coordination-chemistry/06-high-spin-and-low-spin/notes.md
-source_hash: 9404184e
+source_hash: b04cce64
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Các chất trong chương này là hình vẽ, khoảng cách và con số. B�
 - *Mảnh bảng* trong @fig:spn-list lấy từ trang 357, tập 6 của *International Critical Tables* năm 1929, theo bản quét ở Internet Archive, thuộc phạm vi công cộng [@ict1929].
 - *Hai bức ảnh* trong @fig:spn-pressed là Hình 5 trong bài báo của Cătălin Jureschi, Jorge Linares, Aurelian Rotaru, Marie Ritti, Michel Parlier, Marinela Dîrtu, Mariusz Wolff và Yann Garcia, CC BY 4.0, đã thu nhỏ [@jureschi2015].
 - *Các độ cảm từ* được gõ lại từ trang 356 đến 360 của cùng cuốn sách. Khối lượng, phần của các lớp đầy và mọi momen là do chúng tôi tính.
-- *Phân tử* ở hai trạng thái được vẽ từ hai bản ghi của Crystallography Open Database, và các bản ghi ở đó thuộc phạm vi công cộng [@cod2300187; @cod2300188].
+- *Phân tử* ở hai trạng thái được vẽ từ vị trí của các nguyên tử trong hai bản ghi của Crystallography Open Database [@cod2300187; @cod2300188]. Chúng lấy từ các tạp chí của Liên đoàn Tinh thể học Quốc tế. Các tệp ghi rằng chúng được phép dùng trong cộng đồng khoa học, với điều kiện ghi công bài báo: V. Legrand và cộng sự, Journal of Applied Crystallography 40, 2007, 1076.
 - *Sắt trong vòng* được tính từ hai bản ghi của Protein Data Bank, và các tệp ở đó không bị giới hạn bản quyền [@pdb1a6m; @pdb1a6n].
 - *Các khe* là những giá trị riêng lẻ từ hai trang [@libretextscrystalfield2022; @libretextslancashire2023].
 - *Các phổ* trong @sec:spn-two-lines là những vạch tính ra, không phải đo được.
