@@ -15,17 +15,17 @@ inputs:
     start: 7
 readout:
   - key: weight
-    label: {en: "Weight of an atom of oxygen, hydrogen = 1", vi: "Khối lượng một nguyên tử oxygen, hydrogen = 1"}
+    label: {en: "Weight of an atom of oxygen, hydrogen = 1", vi: "Trọng lượng một nguyên tử oxygen, hydrogen = 1"}
     unit: ""
     digits: 2
   - key: share
-    label: {en: "Oxygen in water, by weight", vi: "Phần oxygen trong nước, theo khối lượng"}
+    label: {en: "Oxygen in water, by weight", vi: "Phần oxygen trong nước, theo trọng lượng"}
     unit: "%"
     digits: 1
 say:
   ho:
     en: "One atom of each. The weight of oxygen is the number of the analysis itself. So Dalton read it."
-    vi: "Mỗi loại một nguyên tử. Khối lượng oxygen chính là con số của phép phân tích. Dalton đã đọc như vậy."
+    vi: "Mỗi loại một nguyên tử. Trọng lượng oxygen chính là con số của phép phân tích. Dalton đã đọc như vậy."
   hho:
     en: "Two atoms of hydrogen share the one part. So the oxygen atom must weigh twice the number of the analysis."
     vi: "Hai nguyên tử hydrogen chia nhau một phần. Vì vậy nguyên tử oxygen phải nặng gấp đôi con số phân tích."
