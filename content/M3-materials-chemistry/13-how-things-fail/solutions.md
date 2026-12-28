@@ -175,7 +175,7 @@ Turn the temperatures into kelvin first. Then $P$ is the same number for each ti
 
 *(c)* The 15 fits better. Both agree when $923.15\,(4.127 + C) = 973.15\,(3.239 + C)$. That gives $C = 13.1$ and 641 °C.
 
-*(d)* The bars scatter. A blade must bear it for sure, and not in half of the cases. It also starts and stops, so fatigue comes on top. The three answers from one table differ by 16 degrees, and this alone shows how well the number is known.
+*(d)* The bars scatter. A blade must bear it for sure, and not in half of the cases. It also starts and stops, so fatigue comes on top. The three answers from one table differ by 16 degrees, and that shows how well the number is known.
 :::
 
 ::: hint exr:tir-bend-in-the-line

@@ -40,7 +40,7 @@ Two sentences of this chapter are worth a talk at dinner. *It held yesterday* is
 
 ## Where it goes
 
-Chapter 14 asks what a longer life is worth, in money and for the earth. Volume M7 explains why one pane of glass breaks and its twin does not. Volume M8 shows the salts and the pits that begin so many cracks, and Volume M9 follows the chains of a plastic through the years.
+The notes of Chapter 1 promised that this chapter takes up how long a part lives. It did so in three clocks: loads (@sec:tir-back-and-forth), hours under a steady load (@sec:tir-a-load-that-stays), and years with air and light (@sec:tir-nobody-touched-it). What the longer life costs is still open. Chapter 14 asks what a longer life is worth, in money and for the earth. Volume M7 explains why one pane of glass breaks and its twin does not. Volume M8 shows the salts and the pits that begin so many cracks, and Volume M9 follows the chains of a plastic through the years.
 
 ## Talk about it
 

@@ -50,7 +50,7 @@ Compare. In question 1 it is 200 MPa. In question 2 the stress halves. In questi
 
 ## Where this chapter stands
 
-Chapter 4 gave us the stress, the corner and the crack. We take them along and let the clock run. How a metal rusts is the subject of Volume P2, Chapter 12, and we only point to it. Why a pane of glass breaks today and its twin next year is a question of statistics for Volume M7. Which chains in a plastic break first belongs to Volume M9. Chapter 14 asks what two more years of life are worth.
+Chapter 1 drew four corners, and the last one was the *performance* of a part (@def:phn-four-corners). It left one question about it open: *how long does the part live?* This chapter answers it, with a number of loads, a number of hours or a number of years. Chapter 4 gave us the stress, the corner and the crack. We take them along and let the clock run. How a metal rusts is the subject of Volume P2, Chapter 12, and we only point to it. Why a pane of glass breaks today and its twin next year is a question of statistics for Volume M7. Which chains in a plastic break first belongs to Volume M9. Chapter 14 asks what two more years of life are worth.
 
 One line stands above the whole chapter. *It explains why things fail. It does not check a thing for you.* A bicycle, a ladder, a car, a climbing rope or a swing is checked by a person who has learnt it. A part with a crack that carries a person is no longer used, however small the crack looks.
 
