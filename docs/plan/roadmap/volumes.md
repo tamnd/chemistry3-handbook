@@ -9,16 +9,16 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,833 |
-| undergraduate | 48 | 27,200 |
+| undergraduate | 48 | 27,442 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 106,959 |
+| total | 248 | 107,201 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | [S School chemistry](S-school.md) | 25 | 7,439 |
 | [F Foundations and methods](F-foundations.md) | 16 | 8,072 |
-| [P Physical chemistry](P-physical.md) | 26 | 12,738 |
+| [P Physical chemistry](P-physical.md) | 26 | 12,980 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,998 |
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 8,070 |
 | [I Inorganic chemistry](I-inorganic.md) | 15 | 6,481 |
@@ -117,12 +117,12 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [E2](E-environment-food.md#e2-environmental-chemistry) | Environmental Chemistry | P2 |  |  | 763 |
 | [T1](T-technology.md#t1-chemical-engineering-principles) | Chemical Engineering Principles | P2, F1 |  |  | 634 |
 
-### Year 3 (15 volumes, 8,014 pages)
+### Year 3 (15 volumes, 8,256 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
 | [F7](F-foundations.md#f7-symmetry-and-group-theory-in-chemistry) | Symmetry and Group Theory in Chemistry | F1, P1 | A3 |  | 655 |
-| [P5](P-physical.md#p5-molecular-spectroscopy) | Molecular Spectroscopy | Q1, F7 |  | E3 | 440 |
+| [P5](P-physical.md#p5-molecular-spectroscopy) | Molecular Spectroscopy | Q1, F7 |  | E3 | 682 |
 | [P6](P-physical.md#p6-statistical-thermodynamics) | Statistical Thermodynamics | P3, Q1 | P1 | T2 | 671 |
 | [P7](P-physical.md#p7-electrochemistry) | Electrochemistry | P3, P4 |  | E1 | 653 |
 | [Q1](Q-quantum-computational.md#q1-quantum-chemistry) | Quantum Chemistry | P2, F1 | A2, N4 | Q1 | 738 |

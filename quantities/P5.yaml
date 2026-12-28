@@ -172,11 +172,6 @@
   dim: L
   unit: m
   home: P5/12-inside-the-instrument
-- symbol: \tau_{\tilde\nu}
-  name: optical depth at one wavenumber
-  dim: 1
-  unit: 1
-  home: P5/13-air-and-stars
 - symbol: D
   name: debye, the unit of a dipole
   dim: L T I
@@ -187,6 +182,12 @@
   dim: 1
   unit: 1
   home: P5/02-who-may-jump
+  chapters: [P5/04-the-shaking-spring]
+- symbol: D
+  name: stretching constant of a turning molecule, as a frequency
+  dim: T^-1
+  unit: Hz
+  home: P5/03-the-spinning-stick
 - symbol: g
   name: strength of the cubic part of a valley
   dim: M L^-1 T^-2
@@ -214,7 +215,12 @@
   unit: Hz
   home: P5/13-air-and-stars
 - symbol: \tau
-  name: optical depth of a gas
+  name: optical depth at one wavenumber
   dim: 1
   unit: 1
   home: P5/13-air-and-stars
+- symbol: g
+  name: sum of one over the masses of the two atoms of a bond
+  dim: M^-1
+  unit: 1/kg
+  home: P5/06-many-atoms-many-dances
