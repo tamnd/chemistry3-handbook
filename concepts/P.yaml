@@ -3065,7 +3065,7 @@
   term:
     en: nuclear fission
     vi: sự phân hạch
-  home: P10/11-splitting
+  home: P10/11-splitting/02-a-drop-that-parts
   prerequisites: [nuclear-reaction, nuclear-binding-energy]
 - id: fission-yield
   term:
@@ -3073,7 +3073,7 @@
     vi: hiệu suất phân hạch
   forms:
     en: [fission yields]
-  home: P10/11-splitting
+  home: P10/11-splitting/04-two-humps
   prerequisites: [nuclear-fission]
 - id: superheavy-element
   term:
