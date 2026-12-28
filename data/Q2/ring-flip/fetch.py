@@ -80,7 +80,7 @@ def first():
 
 def model(atoms, basis="def2-svp"):
     from pyscf import dft, gto
-    m = atoms if hasattr(atoms, "natm") else gto.M(atom=atoms, basis=basis, verbose=0)
+    m = atoms if hasattr(atoms, "natm") else gto.M(atom=atoms, basis=basis, verbose=0, max_memory=1200)
     k = dft.RKS(m).density_fit()
     k.xc, k.disp, k.conv_tol = "b3lyp", "d4", 1e-10
     return k

@@ -40,7 +40,7 @@ In the motion of the first wave {{MOTION_4A}} In the motion of the second wave {
 2. For each sheet count the waves with an i. Write "valley", "pass" or "neither".
 3. Are the lists complete? Compute $3N - 6$ for each molecule and compare.
 4. For each pass say what the atoms do. Which change is it the pass of?
-5. Sheet 4 gives you two ways to go on. Choose the motion that turns only *one* of the two ends. Which shape do you expect, and how many waves with an i will it have?
+5. In both motions of sheet 4 the two ends turn at the same time. How can you mix the two motions, so that only *one* end turns? Follow the mixture until this end is staggered. How many waves with an i do you expect there?
 6. Which of the three proofs of @law:sad-three-proofs have you now for sheet 2? Which one is still missing, and how would you get it? For ammonia there is a shortcut. Find it.
 7. A friend sends you sheet 4 and writes, "The transition state for the turn in propane. Barrier as computed." Write him two friendly sentences.
 
@@ -57,11 +57,11 @@ Do your own work first. These are our answers.
 | 3 | ethane, eclipsed | 1 | pass of the turn about C-C |
 | 4 | propane, both ends eclipsed | 2 | neither |
 
-*Only one of four is a molecule in a flask.* "Settled" means that the slopes are small. On sheets 2 to 4 they are as small as on sheet 1. The word says nothing about up and down.
+*Only one of four is a molecule in a flask.* "Settled" means that the slopes are small. On sheets 2 and 3 they are as small as on sheet 1. On sheet 4 the slope is larger, and it is still 150 times below the mark of 0.00045 that you know from @sec:min-when-to-stop. The word says nothing about up and down.
 
 *The lists.* Ammonia needs 6, ethane 18 and propane 27. For sheets 3 and 4 you see only the six lowest, and that is enough: they are sorted, so an i can only stand at the front.
 
-*Going on from sheet 4.* Turn one end by 60°. It is staggered then, and the other end still stands eclipsed. That shape should have one wave with an i, and it is the pass that a propane molecule uses when it turns one end. The shape of sheet 4 is higher, because both ends stand badly at the same time. A molecule that turns one end after the other never has to go there. We have not computed the shape with one end turned, so this is a forecast. If you have a program, test it.
+*Going on from sheet 4.* Take both motions in equal parts. At one end the two turns go the same way and add up, and at the other end they go against each other and cancel. So one end turns and the other one stays. After 60° the first end is staggered, and the other one still stands eclipsed. That shape should have one wave with an i, and it is the pass that a propane molecule uses when it turns one end. The shape of sheet 4 is higher, because both ends stand badly at the same time. A molecule that turns one end after the other never has to go there. We have not computed the shape with one end turned, so this is a forecast. If you have a program, test it.
 
 *The three proofs for sheet 2.* You have the list and the motion. The way down is missing. The shortcut is the mirror. The two sides of flat ammonia are mirror images, so the two ways down are mirror images too. If one of them ends in the usual bent shape, the other one ends in its mirror image. One walk gives you both proofs, and @fig:sad-flat-start shows such a walk.
 

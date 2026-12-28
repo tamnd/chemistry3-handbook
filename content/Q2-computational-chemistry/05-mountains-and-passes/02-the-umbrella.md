@@ -6,7 +6,7 @@ Now a real molecule. Ammonia has four atoms, so its land has $3 \times 4 - 6 = 6
 
 ## One number is enough {#sec:sad-one-number}
 
-Lay the three hydrogen atoms on a table. The nitrogen atom hangs over the middle of their triangle, at the height $h$. For $h$ = 38 pm you have the usual ammonia. For $h$ = 0 all four atoms lie on the table. For $h$ = −38 pm the nitrogen atom hangs *under* the table, and you have the umbrella after its turn. At each height a program looks for the best N-H length and prints the energy (@fig:sad-umbrella-curve).
+Lay the three hydrogen atoms on a table. The nitrogen atom hangs over the middle of their triangle, at the height $h$. For $h$ near 38 pm you have the usual ammonia. For $h$ = 0 all four atoms lie on the table. For $h$ near −38 pm the nitrogen atom hangs *under* the table, and you have the umbrella after its turn. At each height a program looks for the best N-H length and prints the energy (@fig:sad-umbrella-curve).
 
 ::: figure fig:sad-umbrella-curve {fig=q2-05-umbrella-curve width=1}
 The energy of ammonia at each height $h$ of the nitrogen atom, over the energy of the valley. Open circles: computed here, by B3LYP-D4/def2-TZVP. The line goes through them.
@@ -25,7 +25,7 @@ The proof is one line. If the curve went up to the right with some slope, its mi
 So the symmetry gives us the pass for nothing. Start an ordinary optimizer, one that only goes downhill, with a *flat* molecule. No force points out of the plane. The program can make the bonds longer or shorter, and that is all. It ends on the lowest flat shape, and this is the pass (@fig:sad-flat-start).
 
 ::: figure fig:sad-flat-start {fig=q2-05-flat-start-stays-flat width=1}
-Two starts of the same optimizer, by B3LYP-D4/def2-TZVP. The one in the plane settles on the pass. The other one began 3 pm over the plane, 3 % of the length of a bond, and it ends in a valley.
+Two starts of the same optimizer, by B3LYP-D4/def2-TZVP. The one in the plane settles on the pass. The other one began 3 pm over the plane, 3 % of the length of a bond. Its first steps are too long, and it climbs past the valley to 59 pm. Then it comes back and ends at 37 pm, in a valley.
 :::
 
 It is the same thing that annoyed us with the straight water molecule (@sec:min-straight-water). There the program got stuck on a hill, and here we send it there on purpose. The trick is old, and it costs almost nothing. It works for each reaction in which start and product are mirror images of each other.
