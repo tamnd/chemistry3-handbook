@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t3-02-where-a-limit-comes-from from figs/T3/t3-02-where-a-limit-comes-from.py, function views; fig:hzx-where-a-limit-comes-from -->
-<metadata id="m3-figure">{"name": "t3-02-where-a-limit-comes-from", "source": "figs/T3/t3-02-where-a-limit-comes-from.py", "function": "views", "labels": ["fig:hzx-where-a-limit-comes-from"], "sha256": "0368009583c0b88b5444b24973d765c87d95b7c2fc4441fcaeac0fa562281991", "kind": "graph", "alt": "An axis for the dose with steps of ten from 0.1 to 1000. Rings at 10, 30 and 100 are doses without a sign, and filled points at 300 and 1000 are doses with harm. Two arrows go from 100 to 10 and from 10 to 1, each with the words divided by ten. A bar at 1 is the limit."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-where-a-limit-comes-from", "source": "figs/T3/t3-02-where-a-limit-comes-from.py", "function": "views", "labels": ["fig:hzx-where-a-limit-comes-from"], "sha256": "624e7f8b2286398d363031ff58d9ea6f68f3d27e7ac48803f6b84e3a05f06577", "kind": "graph", "alt": "An axis for the dose with steps of ten from 0.1 to 1000. Rings at 10, 30 and 100 are doses without a sign, and filled points at 300 and 1000 are doses with harm. Two arrows go from 100 to 10 and from 10 to 1, each with the words divided by ten. A bar at 1 is the limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

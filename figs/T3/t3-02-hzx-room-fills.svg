@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-02-hzx-room-fills from figs/T3/t3-02-hzx-room-fills.py, function views; fig:hzx-room-fills -->
-<metadata id="m3-figure">{"name": "t3-02-hzx-room-fills", "source": "figs/T3/t3-02-hzx-room-fills.py", "function": "views", "labels": ["fig:hzx-room-fills"], "sha256": "e799ce0a81677e9fdf940c951c941d452955f4bec0ff73b683bb1eaeab9b5a5d", "kind": "graph", "alt": "Two curves over eight hours, both from zero. With two changes of air an hour the vapour climbs to 10 milligrams in a cubic metre, with one change to 20. Rings mark 90 percent of the final value, at 1.2 and at 2.3 hours. A broken line at 25 is the limit."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-hzx-room-fills", "source": "figs/T3/t3-02-hzx-room-fills.py", "function": "views", "labels": ["fig:hzx-room-fills"], "sha256": "305c74e709a3eaa82912eb2f05685ab6d8329d264ec2e28a0b527c20ede579b5", "kind": "graph", "alt": "Two curves over eight hours, both from zero. With two changes of air an hour the vapour climbs to 10 milligrams in a cubic metre, with one change to 20. Rings mark 90 percent of the final value, at 1.2 and at 2.3 hours. A broken line at 25 is the limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
