@@ -1,0 +1,7 @@
+"The number of chains against the molar mass on an ordinary axis from 0 to 100,000. The curve has its top at the left edge, near 2000 grams per mole, and falls all the way to the right. The number average at 18,310 and the mass average at 53,070 both stand on the falling slope, far from the top.": "Số mạch theo khối lượng mol trên một trục thường từ 0 đến 100 000. Đường cong có đỉnh ở mép trái, gần 2000 gam trên mol, và chỉ đi xuống về bên phải. Trung bình số ở 18 310 và trung bình khối ở 53 070 đều đứng trên sườn đi xuống, xa đỉnh."
+"molar mass in g/mol, ordinary axis": "khối lượng mol, g/mol, trục thường"
+"how many chains have this length": "bao nhiêu mạch dài như thế"
+"\\textbf{number average}": "\\textbf{trung bình số}"
+"\\textbf{mass average}": "\\textbf{trung bình khối}"
+"most chains are here": "phần lớn các mạch ở đây"
+"computed": "kết quả tính"
