@@ -8,28 +8,28 @@ inputs:
     step: 1
     start: 3
   - key: choice
-    label: {en: "Third layer: 1 over balls, 2 over free hollows", vi: "Lớp thứ ba: 1 trên quả cầu, 2 trên hõm trống"}
+    label: {en: "Third layer: 1 over balls, 2 over free hollows", vi: "Lớp thứ ba: 1 trên quả bóng, 2 trên chỗ trũng trống"}
     min: 1
     max: 2
     step: 1
     start: 1
 readout:
   - key: over
-    label: {en: "Balls of the third layer that stand over a ball of the first", vi: "Số quả cầu của lớp thứ ba nằm ngay trên một quả của lớp đầu"}
+    label: {en: "Balls of the third layer that stand over a ball of the first", vi: "Số quả bóng của lớp thứ ba nằm ngay trên một quả của lớp thứ nhất"}
     digits: 0
 say:
   one:
     en: "One packed layer. It has two kinds of hollows, and both look alike."
-    vi: "Một lớp xếp khít. Lớp này có hai loại hõm, và trông chúng giống hệt nhau."
+    vi: "Một lớp khít. Nó có hai loại chỗ trũng, và trông chúng giống hệt nhau."
   two:
     en: "The second layer fills one half of the hollows. The other half stays free."
-    vi: "Lớp thứ hai lấp một nửa số hõm. Nửa kia còn trống."
+    vi: "Lớp thứ hai lấp một nửa số chỗ trũng. Nửa kia còn trống."
   aba:
     en: "The third layer stands over the first one. The stack reads A B A."
-    vi: "Lớp thứ ba nằm ngay trên lớp đầu. Chồng này đọc là A B A."
+    vi: "Lớp thứ ba nằm ngay trên lớp thứ nhất. Chồng này đọc là A B A."
   abc:
     en: "The third layer stands over the free hollows of the first one. The stack reads A B C."
-    vi: "Lớp thứ ba nằm trên các hõm còn trống của lớp đầu. Chồng này đọc là A B C."
+    vi: "Lớp thứ ba nằm trên các chỗ trũng còn trống của lớp thứ nhất. Chồng này đọc là A B C."
 checks:
   - in: {layers: 1, choice: 1}
     out: {over: 0, say: one}
