@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p9-05-two-flasks-one-lamp from figs/P9/p9-05-reference.py, function two; fig:qyd-two-flasks -->
-<metadata id="m3-figure">{"name": "p9-05-two-flasks-one-lamp", "source": "figs/P9/p9-05-reference.py", "function": "two", "labels": ["fig:qyd-two-flasks"], "sha256": "b64a60443bd97438594dbfd78f15d2fbc4b97ef82a8076169d8143ede29b39ce", "kind": "story", "alt": "Two rows. Above, a lamp sends light into a flask with the reference, and its product and its known yield give the photons that arrived. Below, the same lamp shines for the same time into a flask with the unknown, and the photons and its product give its yield."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-two-flasks-one-lamp", "source": "figs/P9/p9-05-reference.py", "function": "two", "labels": ["fig:qyd-two-flasks"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "story", "alt": "Two rows. Above, a lamp sends light into a flask with the reference, and its product and its known yield give the photons that arrived. Below, the same lamp shines for the same time into a flask with the unknown, and the photons and its product give its yield."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

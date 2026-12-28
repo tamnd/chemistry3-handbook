@@ -67,7 +67,7 @@ Two things in @fig:aft-gap will be of use later. First, the triplet lies below i
 
 *Guess first.* The triplet lies lower, so its photon is smaller and its wave is longer. The afterglow must lie on the red side of the glow.
 
-*Work.* One electronvolt is 96.485 kJ/mol, and a mole of photons has 119 627 kJ nm/mol divided by the wavelength. Together this is 1239.8 eV nm. So
+*Work.* One electronvolt is 96.485 kJ/mol, and a mole of photons has 119,627 kJ nm/mol divided by the wavelength. Together this is 1239.8 eV nm. So
 $$ \lambda_\mathrm{T} = \frac{1239.8\ \mathrm{eV\,nm}}{2.37\ \mathrm{eV}} = 523\ \mathrm{nm}, \qquad \lambda_\mathrm{S} = \frac{1239.8\ \mathrm{eV\,nm}}{(2.37 + 0.29)\ \mathrm{eV}} = 466\ \mathrm{nm} . $$
 
 *Look back.* A blue glow and a green afterglow. *The late light is always redder than the glow of the same molecule.* Real bands are broad, so the two numbers tell where a band begins or has its top and not where all its light is.
