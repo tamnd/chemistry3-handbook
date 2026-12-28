@@ -1,3 +1,4 @@
 950aaef244a83a2ab0e7d522ed932dac7a3e2316d6908710eabcbde303e1275d  extract/blocks.csv
 942c4be2161881fd9f86ebfa6da04f4ada8d61312b51b8f090fd0dcf812374c7  extract/nets.csv
 16fa4e082ac73a2e2311eface3cd32358a2f1df760ef8a8ceb35acffb9d4b50f  extract/starts.csv
+80ef84f0b95aaa9925b86b33acef3f9f0e19a87e30b3237876f05483b0e92fc0  fetch.py
