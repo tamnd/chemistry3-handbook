@@ -32,7 +32,12 @@ title: Solutions
 4. "It is a length on a map. A molecule goes over the pass fast and turns back in a valley, and it can leave the line. The axis has no clock."
 :::
 
-{{CHK_RING}}
+::: answer chk:sad-ring
+1. P and R. They have no minus, so both are valleys. R lies only 3 kJ/mol higher, so a good part of the rings has this shape.
+2. Q is a pass, with one minus. S has two, so it is neither.
+3. Push it a little along one of the two motions and go on searching for a pass. From S the ground falls in two directions, so lower passes are near.
+4. Two, the half-chair in the north and one in the south. Between them lies a twist, which is a valley.
+:::
 
 ## First steps
 
@@ -88,9 +93,27 @@ title: Solutions
 *(d)* The slope along the first direction is $g_1$, and $b_1 - \lambda$ is below zero. So $-g_1/(b_1 - \lambda)$ has the sign of $g_1$, and the step goes up. For the second one $b_2 - \lambda$ is above zero, and the step goes against the slope. The bars of @eq:sad-step do the same with less freedom.
 :::
 
-{{S_ETHANE}}
+::: solution exr:sad-ethane-turn
+*(a)* The valley is at 0°, where the ends stand staggered, and the pass at 60°. After 120° all looks the same again. So there are three valleys and three passes in a full turn.
 
-{{S_ZEROPOINT}}
+*(b)* The factors $\frac12(1 - \cos 3\varphi)$ are 0.146, 0.500 and 0.854. With $V_0$ = {{ETH_60}} they give {{ETH_FIT}} kJ/mol. The computed points are {{ETH_MID}}. {{ETH_WORDS}}
+
+*(c)* {{ETH_ERR}} kJ/mol.
+
+*(d)* Lower. If the other bonds and angles may move, the energy can only fall or stay, and most of all at 60°, where the ends push each other. The pass is the *lowest* place on the ridge.
+
+*(e)* *The gas* does not let you see any of it, and nobody can sort two kinds of ethane into two bottles. *One molecule* turns an end by 120°, with 12 kJ/mol as the price, about $10^{10}$ to $10^{11}$ times in a second by the law of Eyring. *The person who computes* sees one coordinate, five points and a curve with one number in it. She was lucky, for symmetry has put the pass at 60° for her.
+:::
+
+::: solution exr:sad-zero-point
+*(a)* The six waves add up to {{SUM_BENT}} cm⁻¹. Half of it is {{HALF_BENT}} cm⁻¹, or {{ZPE_BENT}} kJ/mol.
+
+*(b)* Leave the number with the i out. In this direction nothing swings, so it has no zero-point energy. The other five add up to {{SUM_FLAT}} cm⁻¹, and half of it is {{ZPE_FLAT}} kJ/mol.
+
+*(c)* {{ZPE_FLAT}} − {{ZPE_BENT}} = {{ZPE_DIFF}} kJ/mol. {{ZPE_WORDS}}
+
+*(d)* Without the umbrella wave of {{UMB_BENT}} cm⁻¹ the bent shape has {{FIVE_BENT}} cm⁻¹ in half its sum, and the flat one {{FIVE_FLAT}}. The change is {{FIVE_DIFF}} cm⁻¹ upward. {{FIVE_WORDS}} The five other motions make the hill higher, and the lost umbrella wave makes it lower. So ask of every corrected barrier which motions are in it.
+:::
 
 ::: solution exr:sad-flat-by-symmetry
 *(a)* $h$ and $-h$ are two mirror images with the same energy. A term with $h$ or $h^3$ changes its sign, so the two images would differ. The slope is $-2ah + 4ch^3$, and that is zero at $h = 0$.
@@ -124,7 +147,15 @@ title: Solutions
 *(d)* One way to write it, with everything invented: "The pass and both valleys were optimized with PBE-D4/def2-TZVP. The pass has exactly one imaginary wavenumber, 640i, and in its motion the proton goes from O1 to O2. We followed the steepest way down on both sides, to the start and to the product. The pass lies 31.4 kJ/mol above the start, as an energy without zero-point energy. For five passes of this kind the method was 12 kJ/mol too low in the mean. So the rate can be up to a hundred times slower than the number suggests." The last sentence is the one that a good reader looks for.
 :::
 
-{{S_GUESS}}
+::: solution exr:sad-guess-error
+*(a)* The guess is yours. A good reason goes like this: the bent shape needs d functions, so without them the flat shape looks too good, and the angle comes out too wide.
+
+*(b)* {{ANGLE_ERRORS}}
+
+*(c)* {{ANGLE_WORDS}}
+
+*(d)* {{ANGLE_LAST}}
+:::
 
 ## Three stars
 
@@ -192,4 +223,18 @@ In (b) and (c) do not ask how wrong each number is. Ask how the two errors belon
 *(e)* At 200 K it is $e^{1.5/1.664} = 2.46$, or 71 % to 29 %. The cold helps the lower pass. A chemist can turn a small difference into a purer product with a cold bath, if she has the time to wait.
 :::
 
-{{S_DEUTERIUM}}
+::: hint exr:sad-deuterium
+The land is made by electrons and by the *charges* of the nuclei. Ask for each quantity whether a mass stands in it. For (b) use the balance of @ex:sad-arrows.
+:::
+
+::: solution exr:sad-deuterium
+*(a)* Only the number with the i. Height, shape and curvature belong to the land, and no mass stands in them.
+
+*(b)* Three atoms of the mass $m$ go down while nitrogen goes up, and the middle of the mass stays. So $\mu = 3mM/(3m + M)$ with $M$ = 14.003 u. For hydrogen it is 2.487 u and for deuterium $6.042 \times 14.003/20.045 = 4.221$ u. The curvature is the same, so the ratio is $\sqrt{2.487/4.221} = 0.768$.
+
+*(c)* {{FLAT_I}} × 0.768 = {{HEAVY_FIT}}, and the program printed {{HEAVY_I}}. It must fit so well, because in flat ammonia no other motion looks like this one. All others lie in the plane.
+
+*(d)* The factor is {{LEV_RATIO}}. A swing gets slower with the root of the mass, by 1.30. But the way through a wall gets rarer with an *exponential* of the root of the mass. A small change in the exponent is a large change of the result (@sec:pas-tunnel).
+
+*(e)* *The clock* would need another radio wave with a much slower beat, so you cannot fill it with the wrong gas by accident without noticing. *The atom* meets the same wall and gets through it far less often, because it is heavier. *The person who computes* needs only one land for both. She computes the energies and slopes once and puts the masses in at the end.
+:::

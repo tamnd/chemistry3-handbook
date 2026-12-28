@@ -63,7 +63,7 @@ You have seen this before. It is the umbrella again. Two valleys that are mirror
 
 Why does the twist lie lower? In the boat two bonds of the ring are eclipsed, and two hydrogen atoms meet over the middle. A small turn makes both better (@sec:trn-way-of-the-flip). It does not make them *good*, so the twist is still far above the chair.
 
-And is a valley at this height worth its name? In 1975 four chemists put it to the test. In very hot cyclohexane, at 800 °C, a good part of the rings are twists. They cooled such a gas to −233 °C in one stroke, and the twists were caught [@wikipediacyclohexaneconformation2026]. There was not enough heat to climb back over the half-chair. Nobody has caught a boat in this way, and the list says that nobody will.
+And is a valley at this height worth its name? In 1975 four chemists put it to the test. In very hot cyclohexane, at 800 °C, a good part of the rings are twists. They cooled such a gas to −233 °C in one stroke, and the twists were caught [@wikipediacyclohexaneconformation2026]. There was not enough heat to climb back over the half-chair. We know of no boat that was caught in this way, and its list tells you why.
 
 ::: example ex:sad-ring (From heights to a clock)
 *The table says {{E_HALF}} kJ/mol for the half-chair, {{E_TWIST}} for the twist and {{E_BOAT}} for the boat. How often does the ring leave the chair, and how long does a twist live, at 25 °C?*

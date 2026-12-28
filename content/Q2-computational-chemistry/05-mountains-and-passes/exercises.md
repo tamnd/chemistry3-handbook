@@ -57,9 +57,28 @@ Near a flat place every land looks like $E = \tfrac12 b_1x^2 + \tfrac12 b_2y^2$,
 - *(d)* Real programs write each part as $-\dfrac{\mathbf v_i\cdot\mathbf g}{b_i - \lambda}$. Show that this goes up along the first direction and down along the second one for every $\lambda$ between $b_1$ and $b_2$.
 :::
 
-{{ETHANE}}
+::: exercise exr:sad-ethane-turn {level=2 kind=data views=true}
+Take ethane in its best shape and turn one end, while all bonds and angles stay as they are. @fig:sad-ethane-turn shows the energy, by B3LYP-D4/def2-TZVP. The numbers are {{ETH_LIST}} kJ/mol for 0°, 15°, 30°, 45° and 60°.
 
-{{ZEROPOINT}}
+- *(a)* Where is the valley and where is the pass? How often does each of them come in a full turn?
+- *(b)* Test the formula $V = \dfrac{V_0}{2}(1 - \cos 3\varphi)$ with the three points in the middle.
+- *(c)* The barrier that people got from measurements is 12.25 kJ/mol [@cccbdbrotation2022]. What is the error of our 60°, computed minus reference?
+- *(d)* In our turn nothing but the angle was allowed to move. Is the true pass of this method higher or lower than our point at 60°? Why?
+- *(e)* **Three views.** What does this hill mean for the gas in a bottle, for one molecule, and for a person who computes?
+:::
+
+::: figure fig:sad-ethane-turn {fig=q2-05-problem-ethane-turn width=1}
+For @exr:sad-ethane-turn. The energy of ethane over the staggered shape, computed here at five angles.
+:::
+
+::: exercise exr:sad-zero-point {level=2 kind=computation}
+In a valley each wave has the energy $\frac12 hc\tilde\nu$, even in the coldest cold. In the lists of sheets 1 and 2 of @lab:sad-which-is-the-pass you have all waves of bent and of flat ammonia. The factor is 0.011963 kJ/mol for 1 cm⁻¹.
+
+- *(a)* Compute the zero-point energy of the bent shape.
+- *(b)* Compute it for the flat shape. What do you do with the number that has the i, and why?
+- *(c)* By how much does the zero-point energy change the height of the pass?
+- *(d)* The paper of 2001 has another change: 244 cm⁻¹ *upward* [@klopper2001]. It leaves the umbrella motion out on both sides. Do the same with your numbers and compare.
+:::
 
 ::: exercise exr:sad-flat-by-symmetry {level=2 kind=derivation}
 Let $h$ be the height of the nitrogen atom of ammonia over the plane of the three hydrogen atoms. The simplest land that is the same for $h$ and for $-h$ is
@@ -104,7 +123,20 @@ A search has found four valleys and six passes. The way down from each pass was 
 - *(d)* Write the paragraph again, so that a stranger could repeat the work. Invent what you need, and say that it is invented.
 :::
 
-{{GUESS}}
+::: exercise exr:sad-guess-error {level=2 kind=data}
+**Guess the error first.** The angle between two bonds of ammonia is 107.0° in the best calculations [@marquardt2013]. We computed it with seven sets, by HF and by B3LYP.
+
+- *(a)* Before you look at the table: which sets of @fig:sad-barrier-sets will miss the angle by more than 3°, and will it be too wide or too narrow? Write down a list. The law @law:sad-both-shapes helps.
+- *(b)* Now compute the errors, computed minus reference. Where were you wrong?
+- *(c)* Set the errors of the angle beside the heights of the pass of @sec:sad-how-high. What do you see, and what is the reason?
+- *(d)* One set gives a bad height and a good or even too narrow angle. Which one, and what does it teach?
+
+| Set | HF | B3LYP |
+| --- | ---: | ---: |
+{{ANGLES}}
+
+Table: Angle H-N-H in degrees, computed here.
+:::
 
 ## Three stars
 
@@ -147,4 +179,12 @@ From one valley two passes lead to two products. A program gives $\Delta G^\ddag
 - *(e)* What happens to the ratio at −73 °C?
 :::
 
-{{DEUTERIUM}}
+::: exercise exr:sad-deuterium {level=3 kind=derivation views=true}
+Exchange the three hydrogen atoms of ammonia for deuterium, with 2.014 u in place of 1.008 u.
+
+- *(a)* Which of these change: the height of the pass for nuclei at rest, the shape of the valley, the curvature at the pass, the number with the i?
+- *(b)* Derive the moving mass of the umbrella motion of flat ammonia, and compute the ratio of the two imaginary wavenumbers.
+- *(c)* The programs printed {{FLAT_I}}i and {{HEAVY_I}}i. Does your ratio fit?
+- *(d)* On the curve of @fig:sad-not-the-line the lowest pair is {{LEV_01}} cm⁻¹ wide with hydrogen and {{LEV_D01}} cm⁻¹ with deuterium. By which factor does the umbrella turn more slowly? Compare it with the factor of (b), and say why it is so much larger.
+- *(e)* **Three views.** What does the change mean for a clock that runs on ammonia, for the atom that goes through the wall, and for a person who computes?
+:::
