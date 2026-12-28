@@ -2891,7 +2891,7 @@
   term:
     en: counting statistics
     vi: thống kê đếm
-  home: P10/04-how-sure-is-a-count
+  home: P10/04-how-sure-is-a-count/01-twelve-and-seven
   prerequisites: [radioactive-decay, standard-uncertainty]
 - id: background-count
   term:
@@ -2899,7 +2899,7 @@
     vi: số đếm nền
   forms:
     en: [background counts]
-  home: P10/04-how-sure-is-a-count
+  home: P10/04-how-sure-is-a-count/03-minus-the-background
   prerequisites: [counting-statistics]
 - id: counting-efficiency
   term:
@@ -2907,7 +2907,7 @@
     vi: hiệu suất đếm
   forms:
     en: [counting efficiencies]
-  home: P10/04-how-sure-is-a-count
+  home: P10/04-how-sure-is-a-count/05-what-the-counter-misses
   prerequisites: [radioactivity-activity, counting-statistics]
 - id: dead-time
   term:
@@ -2915,7 +2915,7 @@
     vi: thời gian chết của máy đếm
   forms:
     en: [dead times of counters]
-  home: P10/04-how-sure-is-a-count
+  home: P10/04-how-sure-is-a-count/05-what-the-counter-misses
   prerequisites: [counting-efficiency]
 - id: gamma-spectrum
   term:
@@ -2923,7 +2923,7 @@
     vi: phổ gamma
   forms:
     en: [gamma spectra]
-  home: P10/04-how-sure-is-a-count
+  home: P10/04-how-sure-is-a-count/06-names-for-peaks
   prerequisites: [ionizing-radiation, background-count]
 - id: radiation-range
   term:
