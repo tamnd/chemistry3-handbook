@@ -21,7 +21,7 @@ Con đường của một mạch glucose, từ liên kết đến ruột bánh. 
 - *Bánh mì cũ không phải là bánh mì khô.* Các mạch trở lại với nhau, amylose trong vài giờ và amylopectin trong nhiều ngày (@sec:sta-not-the-water).
 - *Chỗ tệ nhất nằm ở giữa:* tinh thể cần một mầm và một quãng đường (@law:sta-worst-in-between).
 - *Pectin* đông nhờ acid và nhiều đường, hoặc nhờ calcium (@sec:sta-acid-and-sugar, @sec:sta-calcium).
-- *Mật ong có ít đường hơn tính theo gam và nhiều hơn tính theo thìa,* so với đường trắng (@sec:sta-per-spoon).
+- *So với đường trắng, mật ong có ít đường hơn nếu tính theo gam và nhiều hơn nếu tính theo thìa* (@sec:sta-per-spoon).
 
 ## Các công thức và giới hạn của chúng
 
