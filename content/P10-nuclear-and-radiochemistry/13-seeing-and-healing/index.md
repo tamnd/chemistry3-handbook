@@ -34,7 +34,7 @@ After this chapter you can:
 4. A metal ion sits in a cage with eight arms. Why does it not fall out when one arm lets go?
 5. What does a cell do first with a glucose molecule that has come in?
 
-In question 1 both are gone, and two photons fly apart. S13 has shown this (@sec:dec-doctors), and Chapter 5 of this volume has it, too. In question 2 it is a quarter, for each half layer halves what is left (Chapter 5). In question 3 it is the energy that rays leave in each kilogram, weighed for the kind of ray and for the organ. The unit is the sievert (Chapter 6). In question 4 the other seven arms still hold it, and the free arm finds its way back (Chapter 10). In question 5 the cell gives it a phosphate group, and then the sugar cannot leave (@sec:gly-cannot-leave). If question 5 was new to you, @sec:pet-stays tells all that you need.
+In question 1 both are gone, and two photons fly apart. Another volume has shown this (@sec:dec-doctors), and Chapter 5 of this volume has it, too. In question 2 it is a quarter, for each half layer halves what is left (Chapter 5). In question 3 it is the energy that rays leave in each kilogram, weighed for the kind of ray and for the organ. The unit is the sievert (Chapter 6). In question 4 the other seven arms still hold it, and the free arm finds its way back (Chapter 10). In question 5 the cell gives it a phosphate group, and then the sugar cannot leave (@sec:gly-cannot-leave). If question 5 was new to you, @sec:pet-stays tells all that you need.
 
 ## Predict
 

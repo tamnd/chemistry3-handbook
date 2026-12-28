@@ -39,12 +39,12 @@ An address that only tumour cells have would be the best thing. The address of t
 
 *Positive* means in a hospital "something was found", and that is mostly not good news. *Negative* means "nothing was found". Some learners read it the other way round.
 
-This chapter can touch somebody in the room. There are pupils who have a sick mother, or who were ill themselves. Say at the beginning that nobody has to tell anything. Section 5 has numbers about how long people lived, and it can be left out without a gap for the rest. Questions about one's own examination go to the doctor and not to the class.
+This chapter can touch somebody in the room. There are pupils who have a sick mother, or who were ill themselves. Say at the beginning that nobody has to tell anything. @sec:pet-one-trial has numbers about how long people lived, and it can be left out without a gap for the rest. Questions about one's own examination go to the doctor and not to the class.
 :::
 
 ## Where it goes
 
-Chapter 10 has the cage and the chemistry of the metals in it. Chapter 14 tells how the thyroid collects iodine, and what this means after an accident. The volume B24 is about medicines in general, and it starts where Section 4 ends. The way of glucose in a cell is in B2 (@sec:gly-step-one).
+Chapter 10 has the cage and the chemistry of the metals in it. Chapter 14 tells how the thyroid collects iodine, and what this means after an accident. Volume B24 is about medicines in general, and it starts where @sec:pet-two-ways-of-loss ends. The way of glucose in a cell is in the volume on metabolism (@sec:gly-step-one).
 
 ## Talk about it
 

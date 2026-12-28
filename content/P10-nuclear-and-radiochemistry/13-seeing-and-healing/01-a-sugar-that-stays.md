@@ -50,7 +50,7 @@ Some cells can take the phosphate off again. They have an enzyme for it, glucose
 A **radiopharmaceutical** is a substance with a radioactive nuclide in it that is given to a person for a picture or for a treatment. Its molecule decides *where* it goes, and its nuclide decides *what happens* there and for how long.
 :::
 
-The two parts can be chosen one by one. The double of glucose goes to cells that eat much. Section 4 has a molecule that goes to one kind of tumour. The nuclide can be one whose photons leave the body, for a picture. Or it can be one whose electrons stay near, for a treatment.
+The two parts can be chosen one by one. The double of glucose goes to cells that eat much. @sec:pet-address has a molecule that goes to one kind of tumour. The nuclide can be one whose photons leave the body, for a picture. Or it can be one whose electrons stay near, for a treatment.
 
 And what becomes of the fluorine? With the decay it turns into oxygen-18. This is a stable atom of oxygen, and it sits where glucose has its oxygen. So the double becomes a glucose phosphate at last, and the cell uses it like the others [@wikipediafludeoxyglucose2026]. The mark wipes itself out.
 
@@ -72,7 +72,7 @@ which is 16 femtomoles.
 *What it means.* A grain of sugar of one milligram has $3.3\times 10^{18}$ molecules. That is 350 million times as many. Chemistry does not notice so small an amount. The counter does, because it needs no gram. It needs an event.
 :::
 
-That is why the mark does not disturb what it shows. The body goes on as it did before. The effect of such a portion on a person comes from the rays and not from the fluorine. How large it is, Section 6 asks.
+That is why the mark does not disturb what it shows. The body goes on as it did before. The effect of such a portion on a person comes from the rays and not from the fluorine. How large it is, @sec:pet-ladder asks.
 
 ## Who else shines {#sec:pet-who-else}
 

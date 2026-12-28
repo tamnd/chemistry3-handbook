@@ -7,7 +7,7 @@ Four sentences that many people would sign. We have not looked at a study of lea
 ::: misconception mis:pet-photo-of-the-organ (The picture shows the organ)
 *"There is my brain. You can see how it looks."*
 
-What shines is the place where the marked molecule stayed. A brain that took up no sugar would be dark, and it would still be there. The other way round, the bladder shines although it eats nothing: it only collects what the kidneys send (@sec:pet-form-or-work, @sec:pet-who-else).
+What shines is the place where the marked molecule stayed. A brain that took up no sugar would be dark, and it would still be there. The other way round, the bladder shines although it eats nothing: it only collects what the kidneys send (@sec:pet-who-else).
 
 *A test.* Ask of a bright place: which molecule, and why did it stay there? If you can answer without the shape of the organ, you have understood the picture.
 
