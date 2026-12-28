@@ -31,7 +31,7 @@ Dissolving is a reaction, and it has an activation energy. For andesine, in wate
 *Question.* How many times as fast does andesine dissolve at 25 °C as at 15 °C? And how much does one degree do?
 
 *Work.* With the law of Arrhenius (@law:fas-arrhenius)
-$$ \ln\frac{k_{25}}{k_{15}} = \frac{\qty{57.4e3}{J/mol}}{\qty{8.314}{J/(mol.K)}}\left(\frac{1}{\qty{288.15}{K}}-\frac{1}{\qty{298.15}{K}}\right) = 0.80 , $$
+$$ \ln\frac{k_{25}}{k_{15}} = \frac{\qty{57.4e3}{J/mol}}{\qty{8.314}{J/(mol.K)}}\left(\frac{1}{\qty{288.15}{K}}-\frac{1}{\qty{298.15}{K}}\right) = \qty{0.80}{} , $$
 so the factor is $\mathrm{e}^{0.80} = 2.2$. For the step from 15 to 16 °C the same line gives 0.083, and the factor is 1.09.
 
 *Check.* Ten steps of about 1.085 give $1.085^{10} = 2.3$, which agrees with 2.2, because each later degree does a little less.
@@ -69,7 +69,7 @@ In 2024 people brought 10.3 billion tonnes of carbon into the air from coal, oil
 *Question.* The Earth stays one degree warmer. How long does the *extra* weathering need to lock up the 10.3 billion tonnes of the year 2024? Take 9 percent more weathering, as in @ex:wea-ten-degrees, and leave the rain out.
 
 *Work.* For good, a year removes half of 0.148, so 0.074 billion tonnes. Nine percent of this is 0.0067. Then
-$$ t = \frac{10.3}{0.0067} \approx 1500\ \text{years} . $$
+$$ t = \frac{\qty{10.3}{}}{\qty{0.0067}{}} \approx 1500\ \text{years} . $$
 
 *Check.* If more rain doubles or triples the extra, the time is 500 to 800 years. The kind of the answer does not change.
 
