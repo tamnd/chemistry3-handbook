@@ -66,5 +66,5 @@ This thin layer is a part of the answer to an old question. Ice is slippery, and
 1. The radius of a crystal gets half as large. What happens to the shift of its melting point?
 2. In the holes the first try gave a shift that was too small. Say in one sentence why the true crystal is smaller than the hole.
 3. A crystal of a salt sits in its own solution, not in its melt. Would you expect that a small crystal dissolves better or worse than a large one?
-4. A damp stone wall is at −3 °C. In which holes is the water liquid, in those wider than about 20 nm or in the narrower ones?
+4. A damp stone wall is at −3 °C. In which holes is the water liquid, in the wide ones or in the narrow ones? Where is the border?
 :::
