@@ -11,7 +11,7 @@ From the question to the answer, and to what stays open.
 :::
 
 - *First the question.* Which crystal, which elements, what shape, what happens with heat. Each has its instrument.
-- *Lines.* Four strong lines within a tenth of a degree, and no strong one missing. For alumina: 25.58°, 35.15°, 37.79°, 43.36° with copper rays.
+- *Lines.* Four strong lines within a tenth of a degree, and no strong one missing. For alumina: 25.58°, 35.15°, 37.78°, 43.36° with copper rays.
 - *Broad lines* mean small crystals: 0.2° at 35° is 42 nm. *A hill* means a glass.
 - *Light stops* at about 240 nm. An electron has 9.94 pm at 15 kV and 2.51 pm at 200 kV, and there its poor lens sets the limit.
 - *Scan* for surfaces and grains; *through a thin piece* for what lies between grains. Bright means that many electrons came back.

@@ -15,7 +15,7 @@ Do not throw this letter away. "Nothing happened" is an answer, and it crosses o
 In the same drawer, behind the plate, lay a paper bag with a white powder. Nobody had asked about it. It goes onto the balance as well, and here is its curve.
 
 ::: figure fig:lok-mass {fig=m3-03-mass-goes-down width=1}
-The mass of the plate and of the powder while they get hot. A model: the heights of the steps are computed from formulas, and their places are chosen near the range that one study found for aluminium hydroxide, 243 to 359 °C [@yang2025]. The two dots are where you read the curve.
+The mass of the plate and of the powder while they get hot. A model: the heights of the steps are computed from formulas, and their places are chosen near the range that one study found for aluminium hydroxide, 243 to 359 °C [@yang2025]. The two rings are where you read the curve.
 :::
 
 A third of the powder is gone! It left in two steps that run into each other, and above 400 °C nothing more happened. The X-ray lines of the elements show aluminium and oxygen, as in the plate. What was in the bag?

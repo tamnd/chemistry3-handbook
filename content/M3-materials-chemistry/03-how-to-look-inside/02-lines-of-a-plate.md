@@ -39,7 +39,7 @@ The three others go the same way:
 | --- | ---: | ---: |
 | 0 1 2 | 347.9 | 25.58° |
 | 1 0 4 | 255.1 | 35.15° |
-| 1 1 0 | 237.9 | 37.79° |
+| 1 1 0 | 237.9 | 37.78° |
 | 1 1 3 | 208.5 | 43.36° |
 
 Table: The first four strong lines of alumina, computed from its cell.

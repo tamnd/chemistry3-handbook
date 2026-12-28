@@ -13,7 +13,7 @@ $$d_\mathrm{min} = \frac{0.61\,\lambda}{n\,\sin\alpha}$$ {#eq:lok-smallest-dista
 Here $\alpha$ is half the angle of the cone of light that the lens takes in, and $n$ is the refractive index of what lies between the lens and the thing. The number 0.61 belongs to two points beside each other. Other books put 0.5 there, for the finest row of stripes [@wikipediatem2026]. Do not argue about it: the rule tells a size and not a third digit.
 
 ::: figure fig:lok-two-stripes {fig=m3-03-two-stripes-too-close width=1}
-Two bright points through one lens. Above, they stand twice as far apart as @eq:lok-smallest-distance asks. In the middle they stand at the limit, and below at half of it. The curves are a model with the spot of a round lens.
+Two bright points through one lens. Above, they stand twice as far apart as @eq:lok-smallest-distance asks. In the middle they stand at the limit, and below at half of it. On the right the brightness along the line through both points, on the left the same as shades of grey. A model with the spot of a round lens.
 :::
 
 Take green light, 550 nm. Take the best lens with oil in front of it, and say that $n\sin\alpha$ is 1.4. Then $d_\mathrm{min} = 0.61 \times 550/1.4 = \qty{240}{nm}$, about a quarter of a micrometre.
@@ -63,7 +63,7 @@ We cannot, and the reason is the lens. Lenses for electrons are magnets with a h
 ## To scan or to shine through {#sec:lok-two-ways}
 
 ::: definition def:lok-electron-microscope (Electron microscope) {concept=electron-microscope lean="none: a name for an instrument, with nothing to prove"}
-An **electron microscope** makes a picture with a beam of fast electrons in place of light. A **scanning** electron microscope moves a fine beam over a surface, row by row, and counts what comes back from each point. A **transmission** electron microscope sends a beam through a thin piece, less than a tenth of a micrometre, and lenses make a picture from what comes out on the other side.
+An **electron microscope** makes a picture with a beam of fast electrons in place of light. A *scanning* electron microscope moves a fine beam over a surface, row by row, and counts what comes back from each point. A *transmission* electron microscope sends a beam through a thin piece, less than a tenth of a micrometre, and lenses make a picture from what comes out on the other side.
 :::
 
 ::: figure fig:lok-two-ways {fig=m3-03-scan-or-shine-through width=1 interactive=scan-or-shine-through}

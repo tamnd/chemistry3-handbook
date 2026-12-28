@@ -153,7 +153,7 @@ About 40 ng. "In the places that we looked at we saw no second solid."
 :::
 
 ::: solution exr:lok-no-dirt
-1. $0.01 \times 0.01 \times 10^{-4} = \qty{e-8}{cm^3}$, times 3.99 g/cm³, gives $\qty{4e-8}{g}$, or 40 ng, for a solid field.
+1. $0.01 \times 0.01 \times 10^{-4} = \qty{1.0e-8}{cm^3}$, times 3.99 g/cm³, gives $\qty{4e-8}{g}$, or 40 ng, for a solid field.
 2. For example: a few wrong grains per million that were not in the picture; a foreign element spread evenly in the grains, which changes no shape; water or another film on the surface, which has left in the vacuum of the machine; a glass between the grains; a second white solid whose grains look the same.
 3. Foreign element: the X-ray lines, or a method that finds smaller amounts. Water: the balance in the oven. A second solid with a percent or more: diffraction. Glass between the grains: a picture through a thin piece. Few wrong grains: many pictures, with the counter for fast electrons.
 4. "We looked at 40 ng of the powder, in one place, and saw only grains of one kind." Better still, with the number of places and how they were chosen.
@@ -169,7 +169,7 @@ Write $d(\alpha) = A/\alpha + C\alpha^3$ with $A = 0.61\lambda$. At the best ang
 1. A wide cone makes the spot of the wave small, $A/\alpha$. It lets the outer rays in, and they miss the point by $C\alpha^3$.
 2. The slope is $-A/\alpha^2 + 3C\alpha^2$. It is zero for $\alpha^4 = A/(3C) = 0.61\lambda/(3C)$.
 3. Then $C\alpha^3 = C\alpha^4/\alpha = A/(3\alpha)$, a third of the first part. The sum is $\tfrac43 A/\alpha$.
-4. $A = 0.61 \times 2.508 = \qty{1.530}{pm}$ and $C = \qty{e9}{pm}$. So $\alpha^4 = 5.10 \times 10^{-10}$, $\alpha = 0.00475$, and $d = 1.333 \times 1.530/0.00475 = \qty{429}{pm}$. This is 171 wavelengths. The lens decides, and not the wave.
+4. $A = 0.61 \times 2.508 = \qty{1.530}{pm}$ and $C = \qty{1e9}{pm}$. So $\alpha^4 = 5.10 \times 10^{-10}$, $\alpha = 0.00475$, and $d = 1.333 \times 1.530/0.00475 = \qty{429}{pm}$. This is 171 wavelengths. The lens decides, and not the wave.
 5. Put $\alpha = (A/3C)^{1/4}$ into $d = \tfrac43 A/\alpha$: $d = \tfrac43\,3^{1/4} A^{3/4} C^{1/4}$. For 200 pm, $C$ must fall by $(429/200)^4 = 21$. A smaller error of the lens helps only with the fourth root, and that is why this took so long.
 6. They used the wave only. At 75 kV the wavelength is 4.32 pm, and $4.32/0.02 = \qty{216}{pm}$, so they took the rule without the factor 0.61. Their forecast was reached some forty years later [@ruska1986].
 :::
