@@ -48,6 +48,8 @@ The whole way. The large ring is the rhodium with its partners. The small one is
 
 *Outside again.* Water takes the iodine away: $\ce{CH3COI + H2O -> CH3COOH + HI}$. The acid is done, and the hydrogen iodide goes back to the entrance. The water of the first step is used in the last one. *Rhodium, iodine and water all go round, and only methanol and carbon monoxide go in.*
 
+None of this should ever meet a person. Methyl iodide is a poison when it is breathed in or swallowed [@pubchemiodomethane2026], and hydrogen iodide burns the skin and the eyes badly [@pubchemhydrogeniodide2026]. So they belong inside closed vessels and pipes, together with the methanol and the carbon monoxide. And because nobody can smell carbon monoxide, instruments have to watch the air [@njcarbonmonoxide2016].
+
 Now count electrons. A metal of this kind likes to have 18 of them in its outer shell, and Volume I3 tells why. Count them like this: rhodium brings 9, each $\ce{CO}$ brings 2, each $\ce{I}$, $\ce{CH3}$ or $\ce{CH3-CO}$ brings 1, and a negative charge is 1 more.
 
 | After | What sits on the metal | Count | Electrons |
