@@ -179,7 +179,8 @@ def scan(c, x0, y0, x1, y1, size, seed=1, shade=0.52, spread=0.1, rim=0.93, hole
     """A picture by scan: grey grains with bright rims and dark holes. bright has the numbers of the grains with heavier atoms."""
     run, all_, r = random.Random(seed + 50), grains(x0, y0, x1, y1, size, seed), size
     for k, (_, poly) in enumerate(all_):
-        v = light if k in bright else shade + spread * (2 * run.random() - 1)
+        v = shade + spread * (2 * run.random() - 1)
+        v = light if k in bright else v
         c.path(poly, color=grey(rim) if rims else grey(shade - 0.12), width=1.5 if rims else 0.7, closed=True, fill=grey(v))
     inner = [v for _, poly in all_ for v in poly if x0 + 0.12 * r < v[0] < x1 - 0.12 * r and y0 + 0.12 * r < v[1] < y1 - 0.12 * r]
     run.shuffle(inner)
