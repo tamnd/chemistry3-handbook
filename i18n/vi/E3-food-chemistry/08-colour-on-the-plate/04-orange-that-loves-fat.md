@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Luộc cà rốt thì nước gần như vẫn trong. Xào nó với một ít dầu thì dầu ngả vàng. Không acid nào, không baking soda nào, không nhúm muối nào làm đổi được màu cam ấy. Sắc tố này sống theo những quy tắc khác, vì nó không có điện tích, không có đường và không có kim loại.
+Luộc cà rốt thì nước gần như vẫn trong. Xào nó với một ít dầu thì dầu ngả vàng. Acid, baking soda hay một nhúm muối đều không làm đổi được màu cam ấy. Sắc tố này sống theo những quy tắc khác, vì nó không có điện tích, không có đường và không có kim loại.
 
 ## Một dãy dài và không gì khác {#sec:rgo-long-row}
 
@@ -31,14 +31,14 @@ Vị trí của dải theo số liên kết đôi trong dãy, đo được [@kuh
 
 *Lời giải.* Từ sáu đến mười một liên kết đôi, dải dời đi $451 - 369 = \qty{82}{nm}$, tức khoảng 16 nm cho mỗi liên kết đôi. Từ 369 nm còn phải đi 31 nm nữa. Đó là $31/16 = 1{,}9$. Vậy một mạch có tám liên kết đôi thì giữa dải của nó nằm ngay ở bờ của ánh sáng nhìn thấy được.
 
-*Kiểm tra.* Một dải có bề rộng. Dải của mạch có bảy liên kết đôi đã chạm sườn của mình vào vùng tím, và một chất như thế trông vàng nhạt. Vậy câu trả lời là bảy đến tám. Các bước nhỏ dần khi dãy dài ra: 44 nm từ bốn lên năm, 23 nm từ năm lên sáu, rồi khoảng 16 nm cho mỗi bước. Một mạch có 20 liên kết đôi sẽ không có màu xanh lam.
+*Kiểm tra.* Một dải có bề rộng. Dải của mạch có bảy liên kết đôi đã có phần rìa lấn vào vùng tím, và một chất như thế trông vàng nhạt. Vậy câu trả lời là bảy đến tám. Các bước nhỏ dần khi dãy dài ra: 44 nm từ bốn lên năm, 23 nm từ năm lên sáu, rồi khoảng 16 nm cho mỗi bước. Một mạch có 20 liên kết đôi sẽ không có màu xanh lam.
 :::
 
 ## Chất béo nhận nó, nước thì không {#sec:rgo-fat-takes-it}
 
 Beta-carotene là một hydrocarbon, giống như sáp nến. Các phân tử nước giữ lấy nhau và chẳng cần đến nó. Trong củ cà rốt, nó thậm chí không nằm trong một dung dịch. Nó nằm trong những thể nhỏ của tế bào, ở dạng tinh thể [@benitezgonzalez2025].
 
-Một tinh thể ở sau thành tế bào thì khó với tới. Một nhóm ở Sevilla đã lấy những thể nhỏ này ra khỏi cà rốt và cho chúng trải qua một cuộc tiêu hoá trong ống thuỷ tinh. Chỉ 2,3 phần trăm các carotenoid có màu vào được những giọt li ti mà từ đó ruột hấp thụ chất béo. Với hai chất họ hàng không màu, không tạo tinh thể ở đó, con số là 51 phần trăm [@benitezgonzalez2025]. Ống thuỷ tinh không phải là một con người, và con số này không nói gì về điều gì tốt cho ai. Nhưng nó nói một điều về độ tan. Muốn rời tinh thể, phân tử cần có chỗ để đi vào. Nạo làm vỡ các thành, nhiệt làm chúng mềm đi, và chất béo là thứ nhận lấy phân tử.
+Một tinh thể ở sau thành tế bào thì khó với tới. Một nhóm ở Sevilla đã lấy những thể nhỏ này ra khỏi cà rốt và cho chúng trải qua một quá trình tiêu hoá trong ống thuỷ tinh. Chỉ 2,3 phần trăm các carotenoid có màu vào được những giọt li ti mà từ đó ruột hấp thụ chất béo. Với hai chất họ hàng không màu, không tạo tinh thể ở đó, con số là 51 phần trăm [@benitezgonzalez2025]. Ống thuỷ tinh không phải là một con người, và con số này không nói gì về điều gì tốt cho ai. Nhưng nó nói một điều về độ tan. Muốn rời tinh thể, phân tử cần có chỗ để đi vào. Nạo làm vỡ các thành, nhiệt làm chúng mềm đi, và chất béo là thứ nhận lấy phân tử.
 
 ::: figure fig:rgo-fat {fig=e3-08-carrot-and-fat width=1}
 Ba sắc tố và hai chất lỏng. Hình vẽ cho ý tưởng.
@@ -48,7 +48,7 @@ Trong bếp, quy tắc này hiện ra ở những chuyện nhỏ. Nước xốt 
 
 ## Con tôm hùm trong nồi {#sec:rgo-lobster}
 
-Tôm và tôm hùm lúc sống thì xám, nâu hoặc xanh lam, và khi nấu chín thì đỏ. Màu đỏ đã ở đó suốt từ đầu. Đó là astaxanthin, một carotenoid đến từ những loài tảo nhỏ xíu và đi lên qua mọi con vật ăn chúng [@wikipediaastaxanthin2026]. Trong vỏ tôm, một protein giữ chặt nó và bẻ cong nó, và điều này làm dải của nó dời chỗ. Nhiệt làm protein mở ra, sắc tố được tự do, và nó cho thấy màu đỏ của chính mình.
+Tôm và tôm hùm lúc sống thì xám, nâu hoặc xanh lam, và khi nấu chín thì đỏ. Màu đỏ đã ở đó suốt từ đầu. Đó là astaxanthin, một carotenoid đến từ những loài tảo nhỏ xíu và theo chuỗi thức ăn đi vào mọi con vật ăn chúng [@wikipediaastaxanthin2026]. Trong vỏ tôm, một protein giữ chặt nó và bẻ cong nó, và điều này làm dải của nó dời chỗ. Nhiệt làm protein mở ra, sắc tố được tự do, và nó cho thấy màu đỏ của chính mình.
 
 Vậy ở đây nhiệt không làm ra màu, và cũng không phá huỷ màu. Nó thả một phân tử ra. Cá hồi và hồng hạc có cùng màu đỏ ấy, và ở chúng không có protein nào che nó đi.
 

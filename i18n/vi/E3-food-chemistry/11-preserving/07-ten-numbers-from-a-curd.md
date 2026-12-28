@@ -10,7 +10,7 @@ Hai đường thẳng, mười con số đo được, một cái thước. Trong
 
 ::: lab lab:hur-line-of-the-dead (Đường thẳng của những tế bào chết) {kind=data data=curd-survivors}
 
-**Người ta đã làm gì.** Một nhóm ở Honduras và Costa Rica trộn *Salmonella* và *Listeria* vào sữa đông của một loại phô mai tươi, khoảng mười triệu tế bào cho một gam [@marquezgonzalez2022]. Họ giữ những mẫu nhỏ ở năm nhiệt độ cố định và đếm số tế bào sống sau những thời gian khác nhau. Họ làm như vậy ba lần. Từ mỗi loạt họ lấy độ dốc của đường thẳng, rồi từ độ dốc lấy giá trị $D$.
+**Người ta đã làm gì.** Một nhóm ở Honduras và Costa Rica trộn *Salmonella* và *Listeria* vào sữa đông của một loại phô mai tươi, khoảng mười triệu tế bào mỗi gam [@marquezgonzalez2022]. Họ giữ những mẫu nhỏ ở năm nhiệt độ cố định và đếm số tế bào sống sau những thời gian khác nhau. Họ làm như vậy ba lần. Từ mỗi loạt họ lấy độ dốc của đường thẳng, rồi từ độ dốc lấy giá trị $D$.
 
 **Các con số.** Tốc độ là số bậc mười mất đi trong một phút, tính trung bình của ba lần, kèm độ lệch chuẩn. $R^2$ nói các số đếm nằm trên một đường thẳng khớp đến mức nào. Giá trị 1 là khớp hoàn toàn.
 
@@ -27,7 +27,7 @@ Hai đường thẳng, mười con số đo được, một cái thước. Trong
 1. **Logarit.** Viết $\log_{10} D$ của cả mười giá trị, với hai chữ số sau dấu phẩy.
 2. **Vẽ.** Lấy một tờ giấy kẻ ô. Đặt nhiệt độ từ 45 đến 75 °C theo chiều ngang, và $\log_{10} D$ từ −0,5 đến 2,5 theo chiều đứng. Đánh dấu mười điểm, vòng tròn tô kín cho *Salmonella* và vòng tròn để trống cho *Listeria*.
 3. **Cái thước.** Kẻ bằng mắt một nét thẳng qua mỗi loạt, sao cho các điểm nằm ở cả hai phía của nó. Đọc xem nét ấy cắt 0 và 1 ở những nhiệt độ nào. Khoảng cách là $z$.
-4. **So sánh.** Các tác giả in 11,3 °C cho *Listeria*. Bạn được bao nhiêu? Bây giờ lấy ngón tay che điểm ở 48 °C rồi kẻ lại.
+4. **So sánh.** Các tác giả ghi 11,3 °C cho *Listeria*. Bạn được bao nhiêu? Bây giờ lấy ngón tay che điểm ở 48 °C rồi kẻ lại.
 5. **Nghi ngờ.** Hãy nhìn các tốc độ ở 48 °C và độ lệch chuẩn của chúng. Giá trị $D$ này chắc đến đâu?
 6. **Sữa.** Lấy $z$ của bạn cho *Salmonella*, và đổi 30 phút ở 63 °C thành một thời gian ở 72 °C. So nó với 93 giây của @ex:hur-nine-degrees. Việc chọn $z$ làm thay đổi gì?
 
@@ -50,6 +50,6 @@ Hãy làm xong phần việc của bạn trước. Đây là các con số của
 
 **Số liệu không nói được điều gì.** Bất cứ điều gì về một thức ăn khác. Một nhóm làm việc với thịt bò xay thấy rằng ở 57 và 63 °C, *Listeria* chết chậm hơn trong thịt nhiều mỡ so với thịt nạc [@fain1991]. Các điểm của mẻ sữa đông cũng hơi cong. Giữa 48 và 54 °C, độ dốc của *Salmonella* hợp với $z = 8$ °C, còn giữa 65 và 70 °C thì hợp với 16 °C. Nếu chỗ cong ấy có thật thì đường thẳng chỉ là một giá trị trung bình tốt, và dùng nó để đi quá 70 °C sẽ là đoán mò.
 
-Và hãy xem các tác giả đã làm gì với đường thẳng của chính mình. Cho một cách xử lí ở 65 °C, họ không lấy $D$ trung bình 2,6 phút từ đường thẳng. Họ lấy mép trên của độ không chắc chắn, 4,95 phút, và lấy bảy lần như thế. Rồi họ thử, và trong 25 g sữa đông không tìm thấy tế bào sống nào. Người ta tạo ra một khoảng dư như vậy đó.
+Và hãy xem các tác giả đã làm gì với đường thẳng của chính mình. Với một cách xử lí ở 65 °C, họ không lấy $D$ trung bình 2,6 phút từ đường thẳng. Họ lấy cận trên của khoảng không chắc chắn, 4,95 phút, và lấy bảy lần như thế. Rồi họ thử, và trong 25 g sữa đông không tìm thấy tế bào sống nào. Người ta tạo ra một khoảng dư như vậy đó.
 
 Chưa có người nào làm bài thực hành này với chương sách trong tay. Chúng tôi đã tính lại các con số bằng một chương trình.

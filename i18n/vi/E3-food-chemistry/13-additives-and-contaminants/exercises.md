@@ -36,7 +36,7 @@ Hãy xếp tám trường hợp này vào phụ gia, dư lượng, chất nhiễ
 - E: Một thứ thuốc cho bò, còn một vết trong sữa.
 - F: Nước trong sữa, bán như sữa.
 - G: Aflatoxin trong một hạt cây.
-- H: Vitamin C trong một cây xúc xích, ghi là chất chống oxy hoá.
+- H: Vitamin C trong một cây xúc xích, ghi là chất chống oxi hoá.
 
 Hãy vẽ trường hợp C từ ba phía: mắt thấy gì trong hộp, các phân tử làm gì, và trên nhãn ghi gì.
 :::
@@ -56,7 +56,7 @@ Trong một nghiên cứu, không con vật nào của một nhóm có dấu hi�
 :::
 
 ::: figure fig:enm-problem-few {fig=e3-13-problem-few-animals width=1}
-Dùng cho @exr:enm-few-animals. Xác suất để một nhóm không cho thấy tác hại, theo phần của tất cả các con vật sẽ bị hại. Do tính.
+Dùng cho @exr:enm-few-animals. Xác suất để một nhóm không cho thấy tác hại, theo phần của tất cả các con vật sẽ bị hại. Số liệu tính ra.
 :::
 
 ::: exercise exr:enm-mean-of-ten {level=2 kind=data}

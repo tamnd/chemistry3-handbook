@@ -58,7 +58,7 @@ E415, xanthan, làm đặc. E160d, lycopene, là phẩm màu. E621 làm cho vị
 :::
 
 ::: solution exr:enm-soup
-Chữ số đầu cho biết nhóm (@fig:enm-classes): 1 là phẩm màu, 3 phần lớn là chất chống oxy hoá hoặc acid, 4 là chất làm đặc hoặc chất nhũ hoá, và 6 là chất làm cho vị đậm hơn. Tinh bột trong danh sách cũng làm đặc, nhưng người ta ăn nó như một thức ăn, nên nó không phải là phụ gia. Đường, muối và rau khô cũng không phải.
+Chữ số đầu cho biết nhóm (@fig:enm-classes): 1 là phẩm màu, 3 phần lớn là chất chống oxi hoá hoặc acid, 4 là chất làm đặc hoặc chất nhũ hoá, và 6 là chất làm cho vị đậm hơn. Tinh bột trong danh sách cũng làm đặc, nhưng người ta ăn nó như một thức ăn, nên nó không phải là phụ gia. Đường, muối và rau khô cũng không phải.
 :::
 
 ::: answer exr:enm-one-glass

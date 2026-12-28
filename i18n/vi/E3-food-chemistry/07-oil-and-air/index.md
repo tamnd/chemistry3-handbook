@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một chai dầu đứng trong tủ bếp từ tháng Giêng. Tháng Hai, chưa có gì xảy ra, và tháng Năm cũng vậy. Dầu trong, và nó chảy như ngày đầu tiên. Đến tháng Chín, có người mở chai rồi đóng lại ngay, vì cả gian bếp có mùi sơn cũ. Giữa tuần tốt cuối cùng và tuần hỏng đầu tiên có lẽ chỉ có ba tuần. Ai đã động vào cái chai?
+Một chai dầu nằm trong tủ bếp từ tháng Giêng. Tháng Hai, chưa có gì xảy ra, và tháng Năm cũng vậy. Dầu trong, và nó chảy như ngày đầu tiên. Đến tháng Chín, có người mở chai rồi đóng lại ngay, vì cả gian bếp có mùi sơn cũ. Giữa tuần tốt cuối cùng và tuần hỏng đầu tiên có lẽ chỉ có ba tuần. Ai đã động vào cái chai?
 
 Không ai cả. Nấm mốc không mọc trên dầu, vì trong dầu không có nước cho nó sống. Nắp vẫn đóng. Một túi quả óc chó cũng có thể như vậy, mà túi ấy cũng khô. Tất cả những gì các thức ăn này đã có là không khí, một ít ánh sáng, một gian bếp khoảng 20 °C, và thời gian.
 
@@ -46,6 +46,6 @@ Các câu trả lời là thế này. Ở câu 1, đó là một hạt có một
 
 ## Dự đoán
 
-Hai cái chai giống nhau đựng cùng một thứ dầu. Trong một chai có một chất che chở, gọi là chất chống oxi hoá, nhiều gấp đôi chai kia. Cả hai đứng ở cùng một chỗ, nắp để mở. Dầu được che chở nhiều hơn có bị ôi chậm bằng một nửa không? Hay nó bị ôi nhanh như chai kia, nhưng muộn hơn? Hay là cùng một lúc?
+Hai cái chai giống nhau đựng cùng một thứ dầu. Trong một chai có một chất bảo vệ, gọi là chất chống oxi hoá, nhiều gấp đôi chai kia. Cả hai để ở cùng một chỗ, nắp mở. Dầu được bảo vệ nhiều hơn có bị ôi chậm bằng một nửa không? Hay nó bị ôi nhanh như chai kia, nhưng muộn hơn? Hay là cùng một lúc?
 
 Hãy lấy một tờ giấy. Vẽ thời gian sang phải và phần dầu đã hỏng lên trên. Vẽ cho mỗi chai một đường cong. Rồi cất tờ giấy đi cho đến @sec:a-stick-in-the-wheel.

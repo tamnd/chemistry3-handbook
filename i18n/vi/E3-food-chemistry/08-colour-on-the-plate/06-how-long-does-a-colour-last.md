@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một thứ nước uống được làm vào tháng Một và được uống vào tháng Sáu. Màu đỏ của nó đến từ ngô tím. Ngay từ tháng Một, người làm phải biết nước uống sẽ trông ra sao vào tháng Sáu. Muốn vậy cần một con số, một định luật, và một ý niệm rõ ràng về chỗ mà cả hai dừng lại.
+Một thứ nước uống được làm vào tháng Một và được uống vào tháng Sáu. Màu đỏ của nó đến từ ngô tím. Ngay từ tháng Một, người làm phải biết nước uống sẽ trông ra sao vào tháng Sáu. Muốn vậy cần một con số, một định luật, và phải biết rõ cả hai dùng được đến đâu.
 
 ## Định luật về phần còn lại {#sec:rgo-what-is-left}
 
@@ -36,7 +36,7 @@ Phía bên phải của @fig:rgo-colour-left là lí do khiến các nhà hoá h
 
 ## Một chu kì bán huỷ vô lí {#sec:rgo-no-sense}
 
-Cũng bài báo ấy có bốn chu kì bán huỷ cho cùng một thứ bột: 39,1 h ở 50 °C, 4,27 h ở 70 °C, 2,22 h ở 90 °C, và 3,43 h ở 121 °C [@ali2026]. Hãy đi qua từng con số một.
+Cũng bài báo ấy có bốn chu kì bán huỷ cho cùng một thứ bột: 39,1 h ở 50 °C, 4,27 h ở 70 °C, 2,22 h ở 90 °C, và 3,43 h ở 121 °C [@ali2026]. Hãy xem lần lượt từng con số.
 
 Từ 50 °C lên 70 °C, màu mất nhanh gấp 9,2 lần. Đó là hệ số 3,0 cho mỗi 10 °C. Từ 70 °C lên 90 °C, nó chỉ nhanh gấp 1,9 lần, tức hệ số 1,4 cho mỗi 10 °C. Còn từ 90 °C lên 121 °C, nó *chậm hơn*. Chưa phản ứng nào ta gặp cho đến giờ làm như vậy.
 
@@ -46,9 +46,9 @@ Từ đây rút ra ba điều, và chúng có ích không chỉ cho màu sắc. 
 
 ## Nóng và ngắn, hay mát và dài? {#sec:rgo-warm-and-short}
 
-Các lát đào đỏ khô trong 180 phút ở 70 °C và trong 270 phút ở 50 °C [@tan2022]. Trong không khí nóng, mỗi phút tốn nhiều sắc tố hơn. Trong không khí mát thì có nhiều phút hơn. Bên nào thắng? Trong nghiên cứu ấy, sự mất mát lớn nhất ở 70 °C, nhưng ba nhiệt độ không khác nhau quá mức tản mát của các mẫu.
+Các lát đào đỏ khô trong 180 phút ở 70 °C và trong 270 phút ở 50 °C [@tan2022]. Trong không khí nóng, mỗi phút mất nhiều sắc tố hơn. Trong không khí mát thì có nhiều phút hơn. Bên nào thắng? Trong nghiên cứu ấy, sự mất mát lớn nhất ở 70 °C, nhưng ba nhiệt độ không khác nhau quá mức tản mát của các mẫu.
 
-Còn có một điều bất ngờ. Một trong hai sắc tố chính, cyanidin 3-glucoside, lúc đầu *tăng* rồi sau mới giảm. Một định luật chỉ biết có giảm thì không có chỗ cho chuyện này. Có thể mô đã mở ra và thả thêm sắc tố, hoặc một chất khác đã biến thành nó. Bài báo không quyết định được.
+Còn có một điều bất ngờ. Một trong hai sắc tố chính, cyanidin 3-glucoside, lúc đầu *tăng* rồi sau mới giảm. Một định luật chỉ biết có giảm thì không có chỗ cho chuyện này. Có thể mô đã mở ra và thả thêm sắc tố, hoặc một chất khác đã biến thành nó. Bài báo không nói chắc là cách nào.
 
 Vậy với một thức ăn thật, câu hỏi có ba phần, và đó là quy tắc của cuốn sách này: bao nhiêu, bao lâu, ấm đến đâu. Với một thứ nước uống ở 121 °C trong vài phút, mất vài phần trăm. Cũng thứ nước uống ấy, để trên kệ nửa năm, có thể mất hết.
 
@@ -63,7 +63,7 @@ Vậy với một thức ăn thật, câu hỏi có ba phần, và đó là quy 
 | nước bắp cải tím xanh lam | có kiềm, hoặc có một kim loại | là cái nào trong hai |
 | nước uống nhạt màu | thời gian, ánh sáng, hơi ấm, hoặc pH không hợp | nó có bao nhiêu vitamin |
 
-Dòng thứ ba cần nói thêm một lời. Trong thịt bò xay lấy từ gói có nhiều oxygen, sắt đã sẵn sàng hoá nâu, và nó có thể hoá nâu trong chảo trước khi thịt đạt đến nhiệt độ giết được vi trùng [@carpenter2024]. Trông nó đã chín mà thật ra chưa. Vậy màu không thay được nhiệt kế. Theo chiều ngược lại, thịt có thể đã đạt nhiệt độ ấy mà vẫn hồng. Ở cả hai chiều, mắt đều không biết.
+Dòng thứ ba cần nói thêm một lời. Trong thịt bò xay lấy từ gói có nhiều oxygen, sắt đã sẵn sàng hoá nâu, và nó có thể hoá nâu trong chảo trước khi thịt đạt đến nhiệt độ giết được vi trùng [@carpenter2024]. Trông nó đã chín mà thật ra chưa. Vậy màu không thay được nhiệt kế. Theo chiều ngược lại, thịt có thể đã đạt nhiệt độ ấy mà vẫn hồng. Dù theo chiều nào, mắt cũng không biết được.
 
 ::: check chk:how-long-does-a-colour-last
 1. Một màu có chu kì bán huỷ 6 tuần. Sau 12 tuần còn lại bao nhiêu, và sau 3 tuần còn lại bao nhiêu?

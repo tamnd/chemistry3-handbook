@@ -6,12 +6,12 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Trên kệ bếp có ba thứ. Thứ nhất là một lọ mật ong, mở từ một năm trước. Thứ hai là một hộp sữa lấy từ kệ lạnh của cửa hàng. Trên hộp ghi "dùng trong vòng ba ngày sau khi mở", và đến ngày thứ sáu thì sữa chua. Thứ ba là một hộp sữa lấy từ kệ ấm, cách đó vài bước. Nó đứng trong tủ bếp từ mùa xuân, chưa mở, và chẳng ai lo gì về nó.
+Trên kệ bếp có ba thứ. Thứ nhất là một lọ mật ong, mở từ một năm trước. Thứ hai là một hộp sữa lấy từ kệ lạnh của cửa hàng. Trên hộp ghi "dùng trong vòng ba ngày sau khi mở", và đến ngày thứ sáu thì sữa chua. Thứ ba là một hộp sữa lấy từ kệ ấm, cách đó vài bước. Hộp sữa ấy nằm trong tủ bếp từ mùa xuân, chưa mở, và chẳng ai lo gì về nó.
 
 Cả ba đều có nước, đường và protein. Cả ba đều là thức ăn, và không chỉ cho bạn. Vi khuẩn, nấm men và nấm mốc có trong không khí của gian bếp, trên cái thìa và trên tay bạn. Vậy sao một trong ba thứ là bữa tiệc, còn hai thứ kia đóng cửa với những vị khách ấy?
 
 ::: figure fig:hur-opening {fig=e3-11-opening-three-shelves width=1}
-Mật ong, sữa ở kệ lạnh và sữa ở kệ ấm. Vạch cho biết mỗi thứ để được chừng bao lâu, chỉ là một ý thô.
+Mật ong, sữa ở kệ lạnh và sữa ở kệ ấm. Vạch cho biết mỗi thứ để được chừng bao lâu, chỉ là ước chừng.
 :::
 
 Mỗi thứ đều có cái gì đó chắn đường. Vi sinh vật phải vượt qua nó rồi mới sống được ở đó. Ở Chương 1 bạn đã gặp thứ đầu tiên trong số ấy: mật ong không nhường nước cho ai cả. Sữa ở kệ ấm đã nóng đến mức, chỉ trong vài giây, trong đó hầu như chẳng còn gì sinh sôi được nữa. Sữa ở kệ lạnh được đun nhẹ hơn, và cái lạnh phải làm nốt phần còn lại. Những người làm thực phẩm gọi những thứ như thế là *rào cản*.
@@ -44,7 +44,7 @@ Học xong chương này, bạn có thể:
 ## Bạn đã sẵn sàng chưa?
 
 1. $\log_{10} 1000$ bằng bao nhiêu, và $\log_{10} 0{,}01$ bằng bao nhiêu?
-2. Một mẫu phóng xạ có chu kì bán huỷ 5 phút. Sau 15 phút còn lại phần nào của mẫu? Câu trả lời có tuỳ vào lượng lúc đầu không?
+2. Một mẫu phóng xạ có chu kì bán rã 5 phút. Sau 15 phút còn lại phần nào của mẫu? Câu trả lời có tuỳ vào lượng lúc đầu không?
 3. Một phản ứng có năng lượng hoạt hoá 50 kJ/mol, phản ứng khác có 100 kJ/mol. Cả hai ấm lên 10 °C. Phản ứng nào được lợi nhiều hơn?
 4. Một acid yếu có $\mathrm{p}K_\mathrm{a} = 4{,}2$. Ở pH 4,2, phần nào của nó đã tách proton?
 5. Hoạt độ nước của một thức ăn là 0,86 nghĩa là gì?

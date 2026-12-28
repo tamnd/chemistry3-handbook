@@ -10,7 +10,7 @@ Khi một thứ dầu hỏng đi thì trông nó ra sao, không phải với cá
 
 ## Hai tháng với dầu óc chó {#sec:oil-two-months}
 
-Một nhóm ở Tây Ban Nha đã làm việc này với dầu óc chó [@canoochoa2022]. Họ cho 10 g dầu vào những cái đĩa thuỷ tinh để hở. Lớp dầu sâu khoảng 2 mm, nên không khí đến được mọi chỗ của nó. Một bộ đĩa đứng ở 40 °C, một bộ khác ở 70 °C. Cứ vài ngày, họ đo xem mỗi acid béo còn lại bao nhiêu.
+Một nhóm ở Tây Ban Nha đã làm việc này với dầu óc chó [@canoochoa2022]. Họ cho 10 g dầu vào những cái đĩa thuỷ tinh để hở. Lớp dầu sâu khoảng 2 mm, nên không khí đến được mọi chỗ của nó. Một bộ đĩa để ở 40 °C, bộ kia ở 70 °C. Cứ vài ngày, họ đo xem mỗi acid béo còn lại bao nhiêu.
 
 Dầu óc chó là một lựa chọn tốt cho phép thử như vậy. Trong mẫu này, cứ 100 acid béo thì 63 là linoleic acid, có hai liên kết đôi, và 11 hoặc 12 là linolenic acid, có ba liên kết đôi. @fig:oil-quiet-steep có kết quả của họ ở 40 °C tại phần bên phải.
 
@@ -54,7 +54,7 @@ Thức ăn có thể hỏng theo nhiều cách, và các cách ấy có ít đi�
 Hỏng vì vi sinh vật và hỏng vì không khí. Sáu điểm khác nhau.
 :::
 
-Hãy nhìn hàng nói về nước trong @fig:oil-not-a-microbe. Làm khô che chở thức ăn khỏi vi sinh vật, nhưng không che chở nó khỏi oxygen. Có khi nó còn mở đường cho oxygen, vì thức ăn khô đầy những lỗ nhỏ. Đó là lí do vì sao các loại bột thực phẩm có chất béo thường được đóng gói không có không khí.
+Hãy nhìn hàng nói về nước trong @fig:oil-not-a-microbe. Làm khô bảo vệ thức ăn khỏi vi sinh vật, nhưng không bảo vệ nó khỏi oxygen. Có khi nó còn mở đường cho oxygen, vì thức ăn khô đầy những lỗ nhỏ. Đó là lí do vì sao các loại bột thực phẩm có chất béo thường được đóng gói không có không khí.
 
 Ở đây cần một lời cảnh báo. Từ "ôi" được dùng cho hai việc. Bơ cũng có thể có mùi vì nước đã tách chất béo của nó và thả ra những acid béo nhỏ. Đây là một nhát cắt ở nhóm ester, và không có oxygen nào tham gia. Enzyme của vi sinh vật có thể làm việc ấy rất nhanh [@wikipediarancidification2026]. Trong chương này, "ôi" luôn có nghĩa là việc làm của oxygen.
 

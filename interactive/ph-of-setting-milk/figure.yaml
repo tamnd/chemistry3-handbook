@@ -4,7 +4,7 @@
 # The grey band from 5.2 to 4.6 is where milk sets. It is a fact about dairies and no recipe. The still picture is figs/E3/e3-12-ph-of-setting-milk.py.
 inputs:
   - key: time
-    label: {en: "Hours after the starter came in", vi: "Số giờ sau khi cho men vào"}
+    label: {en: "Hours after the starter came in", vi: "Số giờ từ khi cho giống khởi động vào"}
     min: 0
     max: 10
     step: 0.25
@@ -14,7 +14,7 @@ readout:
     label: {en: "pH of the milk (model)", vi: "pH của sữa (mô hình)"}
     digits: 2
   - key: whole
-    label: {en: "Lactic acid that is not split", vi: "Phần lactic acid chưa phân li"}
+    label: {en: "Lactic acid that is not split", vi: "Phần lactic acid chưa tách"}
     unit: "%"
     digits: 1
 say:
@@ -23,13 +23,13 @@ say:
     vi: "Vi khuẩn còn ít và phải sinh sôi. Sữa vẫn còn lỏng."
   falling:
     en: "The pH falls fast. The casein balls lose their charge, but they still swim."
-    vi: "pH giảm nhanh. Các hạt casein mất dần điện tích nhưng vẫn còn trôi."
+    vi: "pH giảm nhanh. Các viên casein mất dần điện tích nhưng vẫn còn lơ lửng."
   setting:
     en: "In the grey band the balls join to a net, and the milk sets."
-    vi: "Trong dải xám, các hạt nối thành lưới và sữa đông lại."
+    vi: "Trong dải xám, các viên nối thành lưới và sữa đông lại."
   set:
     en: "The net stands. More and more of the acid is not split, and it slows the bacteria down."
-    vi: "Lưới đã đứng vững. Ngày càng nhiều acid chưa phân li, và nó làm vi khuẩn chậm lại."
+    vi: "Lưới đã vững. Ngày càng nhiều acid chưa tách, và nó làm vi khuẩn chậm lại."
 # Computed apart with Python. At 4 hours by hand: exp(-1.28/1.37) = 0.393, 1 - exp(-0.393) = 0.325, pH = 4.2 + 0.715 = 4.91.
 checks:
   - in: {time: 0}

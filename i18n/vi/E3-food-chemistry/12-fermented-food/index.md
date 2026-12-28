@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Trên bàn có ba cái lọ. Trong lọ thứ nhất trước đây là sữa. Nó đứng một đêm trong một phòng ấm của nhà máy sữa, và bây giờ nó đặc và chua. Trong lọ thứ hai, hai năm trước là đậu và lúa mì. Bây giờ là một thứ nước màu nâu có mùi thịt nướng. Trong lọ thứ ba trước đây là nước với đường lấy từ lúa mạch. Bây giờ trong đó có bọt khí, và có cồn.
+Trên bàn có ba cái lọ. Trong lọ thứ nhất trước đây là sữa. Sữa ấy được để một đêm trong phòng ấm của nhà máy sữa, và bây giờ đã đặc và chua. Trong lọ thứ hai, hai năm trước là đậu và lúa mì. Bây giờ là một thứ nước màu nâu có mùi thịt nướng. Trong lọ thứ ba trước đây là nước với đường lấy từ lúa mạch. Bây giờ trong đó có bọt khí, và có cồn.
 
 Có người đọc to ba cái nhãn. Không ai đổ acid vào sữa. Không ai cho thịt vào đậu. Không ai ép khí vào lọ thứ ba. Người ấy hỏi luôn điều mà cả bàn đang nghĩ. *Ai làm việc trong phô mai, nước tương và bia?*
 
@@ -16,13 +16,13 @@ Ba cái lọ, và trước đây trong mỗi lọ có gì. Không lọ nào đư
 
 Câu trả lời ngắn là: những kẻ quá nhỏ nên ta không nhìn thấy, và rất đông. Vi khuẩn, nấm men và nấm mốc sống trên thức ăn và làm nó đổi khác. Chúng không làm việc cho ta. Một tế bào lấy đường vào, kiếm được một ít năng lượng từ đó và vứt phần còn lại ra. Thứ nó vứt ra là acid của sữa chua, khí của bánh mì, cồn của bia. Ta ăn những gì mà với chúng là đồ thải.
 
-Nhiều người cho tất cả vào một cái hộp. Họ gọi đó là sự ôi hỏng, hoặc gọi là "lên men" và nghĩ đến một phản ứng duy nhất. Cả hai cái hộp đều quá nhỏ. Cùng một phân tử glucose có thể đi ít nhất ba con đường. Nó đi đường nào là do các enzyme mà tế bào có. Còn kết quả được gọi là thức ăn hay là đồ bỏ đi thì do những tế bào nào có mặt, và do độ chua, độ mặn của nơi đó.
+Nhiều người gộp tất cả vào một chỗ. Họ gọi đó là sự ôi hỏng, hoặc gọi là "lên men" và nghĩ đến một phản ứng duy nhất. Cả hai cách gọi đều quá hẹp. Cùng một phân tử glucose có thể đi ít nhất ba con đường. Nó đi đường nào là do các enzyme mà tế bào có. Còn kết quả được gọi là thức ăn hay là đồ bỏ đi thì do những tế bào nào có mặt, và do độ chua, độ mặn của nơi đó.
 
 ::: figure fig:mbc-three-views {fig=e3-12-three-views-yoghurt width=1}
 Sữa chua, nhìn theo ba cách. Bên trái là điều bạn nhận thấy. Ở giữa là việc các phân tử làm. Bên phải là cách ta viết ra.
 :::
 
-Có một quy tắc đúng cho cả chương. Chương này giải thích những thức ăn làm trong nhà máy sữa, lò bánh và nhà máy bia, và nó không phải là một công thức nấu ăn. Không trang nào nói cách lên men một thứ gì đó ở nhà, và các nhiệt độ, các thời gian ghi ở đây là những sự kiện về nhà máy. Trong một cái lọ ở nhà có thể mọc những vi sinh vật không mong muốn, và không ai nhìn, ngửi hay nếm mà biết kịp được. Bài thực hành làm bằng thẻ giấy, và bài thứ hai là một bảng số in sẵn.
+Có một quy tắc đúng cho cả chương. Chương này giải thích những thức ăn làm trong nhà máy sữa, lò bánh và nhà máy bia, và nó không phải là một công thức nấu ăn. Không trang nào nói cách lên men một thứ gì đó ở nhà, và các nhiệt độ, các thời gian ghi ở đây là những số liệu về nhà máy. Trong một cái lọ ở nhà có thể mọc những vi sinh vật không mong muốn, và không ai nhìn, ngửi hay nếm mà biết kịp được. Bài thực hành làm bằng thẻ giấy, và bài thứ hai là một bảng số in sẵn.
 
 ## Mục tiêu
 
@@ -53,4 +53,4 @@ Học xong chương này, bạn có thể:
 
 Một lít sữa chứa 47 g lactose. Khi sữa đã thành sữa chua, bao nhiêu phần của lượng đường ấy đã mất: một phần năm, một nửa, hay tất cả?
 
-Hãy viết câu trả lời của bạn và một lí do. Sữa đợi bạn ở @sec:mbc-how-much-acid.
+Hãy viết câu trả lời của bạn và một lí do. Câu trả lời về sữa nằm ở @sec:mbc-how-much-acid.

@@ -59,7 +59,7 @@ Tám lượng nhiệt vẽ thành cột, với một độ lệch chuẩn về p
 
 **Số liệu nói điều gì.** Cùng một thứ bơ ca cao ở cùng một nhiệt độ, 0 °C, là α hoặc β. Nhiệt kế chỉ 0 °C cho cả hai. Quá khứ làm nên khác biệt.
 
-**Số liệu không nói điều gì.** Chúng chỉ thử định luật với 8 phần trăm cuối. Chúng cũng không nói một khối nóng chảy được khuấy thì làm gì trong mười phút. Nghiên cứu này đợi 40 giờ, còn người làm sô-cô-la thì không thể.
+**Những điều số liệu không nói.** Chúng chỉ thử định luật với 8 phần trăm cuối. Chúng cũng không nói một khối nóng chảy được khuấy thì làm gì trong mười phút. Nghiên cứu này đợi 40 giờ, còn người làm sô-cô-la thì không thể.
 
 **Một cái bẫy.** Tinh thể cuối cùng của mẫu có nghỉ nóng chảy ở 38 đến 40 °C, còn trong danh sách của chúng ta, dạng V nóng chảy ở 33,8 °C và dạng VI ở 36,3 °C. Đó có phải là dạng thứ bảy không? Không. Phòng thí nghiệm làm mẫu ấm lên không nghỉ và ghi lại lúc phần chất béo *cuối cùng* thành lỏng. Danh sách thì ghi nhiệt độ mà *phần lớn* của một dạng nóng chảy. Hai con số cùng tên không nhất thiết đo cùng một điều.
 

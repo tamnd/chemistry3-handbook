@@ -14,7 +14,7 @@ Một nhóm ở Đức đã đo hai mươi mẻ của một loại salami không
 
 Riêng pH thì chẳng làm gì được *Listeria*, loài đã mọc xuống đến 4,4. Hoạt độ nước chặn *Listeria* và *Salmonella*, và nó không chặn *Staphylococcus aureus*, với con số 0,83. Vậy sao cây xúc xích này để được lâu?
 
-Vì lúc đầu nó chưa có hoạt độ nước ấy. Trong những ngày đầu thịt còn ướt, và khi đó nguy hiểm lớn nhất. Trong thịt có sẵn những vi khuẩn tốt ngay từ đầu, và chúng biến đường thành lactic acid (axit lactic). Sau khoảng một tuần, pH xuống dưới 5. Chúng cũng ăn mất thứ mà các loài khác cần. Trong khi cây xúc xích khô dần, suốt nhiều tuần, acid giữ chỗ. Về sau sự khô thay phiên, và pH có thể lại tăng lên một chút, như ở cây này. Khói canh lớp vỏ, và căn phòng mát làm mọi loài chậm lại. Các rào cản không đứng đó cùng một lúc. Chúng đến lần lượt, như những người chạy tiếp sức trao gậy cho nhau.
+Vì lúc đầu nó chưa có hoạt độ nước ấy. Trong những ngày đầu thịt còn ướt, và khi đó nguy hiểm lớn nhất. Trong thịt có sẵn những vi khuẩn tốt ngay từ đầu, và chúng biến đường thành lactic acid (axit lactic). Sau khoảng một tuần, pH xuống dưới 5. Chúng cũng ăn mất thứ mà các loài khác cần. Trong khi cây xúc xích khô dần, suốt nhiều tuần, acid canh chừng. Về sau sự khô thay phiên, và pH có thể lại tăng lên một chút, như ở cây này. Khói canh lớp vỏ, và căn phòng mát làm mọi loài chậm lại. Các rào cản không đứng đó cùng một lúc. Chúng đến lần lượt, như những người chạy tiếp sức trao gậy cho nhau.
 
 ::: figure fig:hur-hurdles {fig=e3-11-hurdles width=1}
 Một hàng rào cản thấp của một cây salami, theo thứ tự chúng đến. Chiều cao vẽ theo ý, không phải số đo.

@@ -13,12 +13,12 @@ Lấy một nghìn tế bào của một loài vi khuẩn trong nước ấm. �
 Trong khoảng thời gian tiếp theo dài bằng thế, không phải cả một trăm tế bào cuối cùng chết, mà là 90. Còn lại mười. Rồi còn lại một. Thời gian mua được một *phần*, chứ không phải một con số.
 
 ::: figure fig:hur-tenth {fig=e3-11-a-tenth-each-time width=1}
-Một nghìn ô vuông, một trăm, mười và một. Mũi tên nào cũng mất cùng một thời gian.
+Một nghìn ô vuông, một trăm, mười và một. Mỗi mũi tên ứng với cùng một khoảng thời gian.
 :::
 
-Bạn đã biết quy tắc này. Mẫu phóng xạ cũng làm như vậy, và mọi phản ứng bậc một cũng thế (@sec:fas-first-order). Với mỗi tế bào có một khả năng chết trong phút tiếp theo, và khả năng ấy không tuỳ vào việc còn bao nhiêu tế bào khác. Nhiệt làm mở ra những protein mà tế bào không thể thiếu. Khi đúng cái không được mất lại mất, tế bào ấy xong. Nó không nhớ gì về những phút trước đó.
+Bạn đã biết quy tắc này. Mẫu phóng xạ cũng làm như vậy, và mọi phản ứng bậc một cũng thế (@sec:fas-first-order). Tế bào nào cũng có một xác suất chết trong phút tiếp theo, và xác suất ấy không tuỳ vào việc còn bao nhiêu tế bào khác. Nhiệt làm mở ra những protein mà tế bào không thể thiếu. Khi đúng cái không được mất lại mất, tế bào ấy xong. Nó không nhớ gì về những phút trước đó.
 
-Người làm việc với nguyên tử dùng chu kì bán huỷ. Người làm việc với thực phẩm dùng một phần mười.
+Người làm việc với nguyên tử dùng chu kì bán rã. Người làm việc với thực phẩm dùng một phần mười.
 
 ::: definition def:hur-d-value (Thời gian giảm mười lần)
 **Thời gian giảm mười lần** $D$ của một vi sinh vật là thời gian ở một nhiệt độ, sau đó còn lại một phần mười. Nhiệt độ được ghi ở chỉ số dưới: $D_{60}$ là thời gian ở 60 °C. Trong các văn bản của ngành thực phẩm, nó có tên là *giá trị D* (D value).
@@ -40,7 +40,7 @@ Trong công nghiệp người ta nói "giảm sáu log" hoặc "6D". Nghĩa là 
 
 ## Đếm trong một mẻ sữa đông {#sec:hur-counted}
 
-Một nhóm ở Honduras và Costa Rica đã đo điều này trong sữa đông của *quesillo*, một loại phô mai tươi [@marquezgonzalez2022]. Họ trộn *Salmonella* và *Listeria* vào đó, khoảng mười triệu tế bào cho một gam, làm ấm những mẫu nhỏ và dẹt đến một nhiệt độ cố định, rồi đếm xem sau những thời gian khác nhau còn gì sống.
+Một nhóm ở Honduras và Costa Rica đã đo điều này trong sữa đông của *quesillo*, một loại phô mai tươi [@marquezgonzalez2022]. Họ trộn *Salmonella* và *Listeria* vào đó, khoảng mười triệu tế bào mỗi gam, làm ấm những mẫu nhỏ và dẹt đến một nhiệt độ cố định, rồi đếm xem sau những thời gian khác nhau còn gì sống.
 
 ::: figure fig:hur-survivors {fig=e3-11-survivors-four-temperatures width=1 interactive=slide-time-and-temperature}
 Phần còn lại của *Salmonella* trong sữa đông ở bốn nhiệt độ. Các đường vẽ theo tốc độ đo được [@marquezgonzalez2022]. Chúng đi xa hơn các số đếm, vốn dừng sau 35 phút ở 54 °C, 14 phút ở 60 °C, 6 phút ở 65 °C và 2 phút ở 70 °C. Hãy kéo nhiệt độ và thời gian. Hình động lấy $D$ từ đường thẳng của @fig:hur-d-against-temperature, nên các con số của nó hơi khác trong bảng.
@@ -67,13 +67,13 @@ Cách đọc $D$ từ một đường. Đi xuống một bậc mười, rồi xe
 *Đây là phép đo trong một mẻ sữa đông ở một phòng thí nghiệm. Không ai được đun nóng thức ăn theo nó.*
 :::
 
-## Số không không có trong danh sách {#sec:hur-no-zero}
+## Không có số 0 trong danh sách {#sec:hur-no-zero}
 
 Bây giờ đến câu hỏi thứ hai của chương. Phải đun nóng bao lâu thì không còn tế bào nào?
 
-@eq:hur-survivors không có câu trả lời. Logarit của số không không tồn tại, và đường ấy không bao giờ đến được đó. Sau đủ thời gian, nó nói còn 0,01 tế bào. Một phần trăm tế bào là cái gì? Đó là một khả năng. Nếu bạn có một trăm gói như thế, hãy nghĩ rằng một gói có một tế bào sống, còn 99 gói kia thì không.
+@eq:hur-survivors không có câu trả lời. Số 0 không có logarit, và đường ấy không bao giờ đến được đó. Sau đủ thời gian, nó nói còn 0,01 tế bào. Một phần trăm tế bào là cái gì? Đó là một xác suất. Nếu bạn có một trăm gói như thế, thì trung bình một gói có một tế bào sống, còn 99 gói kia thì không.
 
-Luật thực phẩm suy nghĩ như vậy. Nó không nói "không có". Nó nói phép xử lí phải lấy đi bao nhiêu bậc mười. Với sữa thanh trùng, yêu cầu thường gặp là năm bậc mười của loài vi khuẩn nguy hiểm khó giết nhất mà người ta nghĩ là có trong sữa [@wittwer2022]. Với đồ hộp đứng nhiều năm trong tủ ấm, ngành công nghiệp lấy mười hai bậc mười của bào tử *Clostridium botulinum* (@sec:hur-cans). Con số ấy tuỳ vào lúc đầu có thể có gì và chuyện ấy tệ đến đâu.
+Luật thực phẩm suy nghĩ như vậy. Nó không nói "không có". Nó nói phép xử lí phải lấy đi bao nhiêu bậc mười. Với sữa thanh trùng, yêu cầu thường gặp là năm bậc mười của loài vi khuẩn nguy hiểm khó giết nhất mà người ta nghĩ là có trong sữa [@wittwer2022]. Với đồ hộp để nhiều năm trong tủ bếp, không có lạnh, ngành công nghiệp lấy mười hai bậc mười của bào tử *Clostridium botulinum* (@sec:hur-cans). Con số ấy tuỳ vào lúc đầu có thể có gì và chuyện ấy tệ đến đâu.
 
 ::: pitfall pit:hur-start (Con số lúc đầu cũng đáng kể)
 "Cách xử lí này giết 99,999 phần trăm." Như thế đã đủ chưa? Với 10 tế bào trong một gói thì còn 0,0001, vậy cứ mười nghìn gói lại có một gói còn một tế bào. Với mười triệu tế bào trong một gói thì còn 100, trong gói nào cũng vậy. Không biết con số lúc đầu thì phép xử lí không có câu trả lời. Vì thế làm việc sạch sẽ trước khi đun nóng không phải là chuyện cho đẹp mà là một nửa công việc.

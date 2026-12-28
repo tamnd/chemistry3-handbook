@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:two-hundred-squares
 1. $\log_2 10 = 3{,}3$ vòng.
 2. Thêm một vòng. Số ô gấp đôi thì tốn thêm một vòng giảm một nửa.
-3. Cả ba ô phải mất, và khả năng ấy là $1/2 \times 1/2 \times 1/2 = 1/8$. Vậy trong 7 trên 8 ván, người bạn ấy sai.
+3. Cả ba ô phải mất, và xác suất ấy là $1/2 \times 1/2 \times 1/2 = 1/8$. Vậy trong 7 trên 8 ván, người bạn ấy sai.
 :::
 
 ## Bài tập
@@ -97,7 +97,7 @@ Phản ứng nhanh lên $e^{0{,}370} = 1{,}45$ lần, và $10/1{,}45 = 6{,}9$ tu
 :::
 
 ::: solution exr:hur-sixty-five
-$t = 27 \times 10^{(60 - 65)/10{,}7} = 27 \times 0{,}341 = \qty{9.2}{min}$. Cái bảng cho $6 \times 1{,}62 = \qty{9.7}{min}$. Hai con số lệch nhau 5 phần trăm, và cả hai đều không chắc chắn nhiều hơn thế hẳn. Tốc độ ở 65 °C có sai số 18 phần trăm. Giá trị đo được thuộc về đúng nhiệt độ này, còn đường thẳng dùng cả năm nhiệt độ. Một câu trả lời trung thực nêu ra cả khoảng. Các tác giả không lấy con số nào trong hai. Họ dùng mép trên của độ không chắc chắn.
+$t = 27 \times 10^{(60 - 65)/10{,}7} = 27 \times 0{,}341 = \qty{9.2}{min}$. Cái bảng cho $6 \times 1{,}62 = \qty{9.7}{min}$. Hai con số lệch nhau 5 phần trăm, và cả hai đều không chắc chắn nhiều hơn thế hẳn. Tốc độ ở 65 °C có sai số 18 phần trăm. Giá trị đo được thuộc về đúng nhiệt độ này, còn đường thẳng dùng cả năm nhiệt độ. Một câu trả lời trung thực nêu ra cả khoảng. Các tác giả không lấy con số nào trong hai. Họ dùng cận trên của khoảng không chắc chắn.
 :::
 
 ::: answer exr:hur-ten-times-more

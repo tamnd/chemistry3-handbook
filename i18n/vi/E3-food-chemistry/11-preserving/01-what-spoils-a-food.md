@@ -19,7 +19,7 @@ Một quả táo có vết cắt màu nâu, ổ bánh mì có đốm xanh, chi�
 *Nước* đến hoặc đi. Bánh quy để trong không khí ẩm thì mềm, còn ổ bánh mì thì cứng. Trong bốn nguyên nhân, thường nó ít hại nhất. Nhưng nó có thể mở cửa cho nguyên nhân thứ nhất.
 
 ::: figure fig:hur-four-causes {fig=e3-11-four-causes width=1}
-Bốn nguyên nhân, kèm dấu hiệu bạn nhìn thấy, tốc độ và cái chặn chúng. Các thời gian chỉ là con số thô.
+Bốn nguyên nhân, kèm dấu hiệu bạn nhìn thấy, tốc độ và cái chặn chúng. Các thời gian chỉ là ước chừng.
 :::
 
 Hàng cuối của @fig:hur-four-causes là kế hoạch cho phần còn lại của chương. Hãy xem bốn cột khác nhau đến đâu. Nhiệt giúp chống vi sinh vật và enzyme, nhưng làm không khí tác động nhanh hơn. Gói kín không có oxygen giúp chống không khí và nấm mốc. Nó không chặn những vi sinh vật sống không cần oxygen, và một trong số đó là loài nguy hiểm nhất.

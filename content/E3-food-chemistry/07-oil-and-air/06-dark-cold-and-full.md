@@ -23,7 +23,7 @@ Another hydroperoxide gives the electron back to the iron and becomes $\ce{ROO^.
 ::: example ex:oil-warm (From the oven to the shelf)
 **A forecast with a warning.** *The knee of the walnut oil came after 45 days at 40 °C. Where would it come at 20 °C, for 60 and for 72 kJ/mol?*
 
-*Solution.* The factor between two temperatures is $\exp\left[\frac{E_\mathrm{a}}{R}\left(\frac{1}{293} - \frac{1}{313}\right)\right]$. With 60 kJ/mol it is 4.8, and with 72 kJ/mol it is 6.6. So the knee would come after $45 \times 4.8 = 217$ or $45 \times 6.6 = 297$ days.
+*Solution.* The factor between two temperatures is $\exp\left[\frac{E_\mathrm{a}}{R}\left(\frac{1}{293} - \frac{1}{313}\right)\right]$. With 60 kJ/mol it is 4.8, and with 72 kJ/mol it is 6.6. So the knee would come after $45 \times 4.8 = 216$ or $45 \times 6.6 = 297$ days.
 
 *Check.* These are seven and ten months, for the same oil and the same two measured numbers. The spread is honest. A forecast from two warm dishes to a cool shelf is not better than this. And the dishes were flat and open, but a shelf has bottles.
 :::

@@ -16,7 +16,7 @@ Không ai được phép thử trên người xem bao nhiêu chất mới thì l
 Sáu nhóm với liều tăng dần, tự nghĩ ra. Ở bốn nhóm đầu, người ta không tìm thấy chỗ nào khác so với nhóm không nhận chất. Nhóm thứ tư là liều cuối cùng không có tác động. Đường cong giữa các điểm là một mô hình.
 :::
 
-Liều cao nhất mà ở đó không ai tìm thấy chỗ khác nhau là điểm xuất phát. Hãy nói câu này thật chậm: mà ở đó không ai *tìm thấy*. Mười con vật trong một nhóm sẽ không cho bạn thấy điều chỉ xảy ra với một trong một trăm con. Vì thế số con vật là quan trọng, và vì thế một nghiên cứu có ít con vật thì phải cộng thêm nhiều nghi ngờ. Trong một báo cáo như vậy, chữ "không có gì" chẳng đứng ở đâu cả.
+Liều cao nhất mà ở đó không ai tìm thấy chỗ khác nhau là điểm xuất phát. Hãy nói câu này thật chậm: mà ở đó không ai *tìm thấy*. Mười con vật trong một nhóm sẽ không cho bạn thấy điều chỉ xảy ra với một trong một trăm con. Vì thế số con vật là quan trọng, và vì thế một nghiên cứu có ít con vật thì càng đáng ngờ hơn. Trong một báo cáo như vậy, không chỗ nào ghi rằng tác hại "bằng không".
 
 Nhiều chất có một đường cong với một đoạn bằng như thế này. Cơ thể thải một lượng nhỏ ra, hay sửa lại những gì đã hỏng, và chỉ khi vượt quá một liều nào đó nó mới không theo kịp. Với những chất khác, người ta không biết đoạn bằng nào, và @sec:jdg-line-or-slope đã cho thấy khi ấy điều gì trở nên khó. Cuối mục này ta sẽ trở lại với chúng.
 
@@ -36,7 +36,7 @@ Với một chất mà không ai muốn có trong thức ăn, người ta gọi 
 Hai bước, mỗi bước mười lần. Bước thứ nhất đi từ động vật sang người, bước thứ hai từ người trung bình sang người nhạy cảm nhất. Các con số là của aspartame, lấy từ [@jecfaaspartame1981].
 :::
 
-Hình này dùng những con số thật. Năm 1981, uỷ ban viết về aspartame: ở chuột, không có tác động độc nào cho đến 4 g cho mỗi kilôgam trong một ngày. Với người, uỷ ban viết 40 mg [@jecfaaspartame1981]. Bốn gam là 4000 mg, và 4000 chia cho 100 là 40. Đằng sau con số nổi tiếng này không có gì hơn. Năm 2013, cơ quan châu Âu xem lại mọi nghiên cứu, cả những nghiên cứu của ba mươi năm vừa qua, và giữ nguyên con số 40 [@efsaaspartame2026].
+Hình này dùng những con số thật. Năm 1981, uỷ ban viết về aspartame: ở chuột, không có tác động độc nào cho đến 4 g cho mỗi kilôgam trong một ngày. Với người, uỷ ban viết 40 mg [@jecfaaspartame1981]. Bốn gam là 4000 mg, và 4000 chia cho 100 là 40. Đằng sau con số nổi tiếng này không có gì hơn. Năm 2013, cơ quan châu Âu xem lại mọi nghiên cứu, cả những nghiên cứu của ba mươi năm trước đó, và giữ nguyên con số 40 [@efsaaspartame2026].
 
 ::: example ex:enm-sweetener (Nửa kilôgam đường)
 **Bao nhiêu đường thì ngọt bằng giới hạn của aspartame?** *Một người nặng 60 kg. Giới hạn là 40 mg cho mỗi kilôgam và mỗi ngày, và aspartame ngọt gấp khoảng 200 lần đường [@efsaaspartame2026].*

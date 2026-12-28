@@ -1,0 +1,2 @@
+- Fixed: E3 in Vietnamese, nine chapters from 2 to 13: about two hundred sentences that sounded translated now read like Vietnamese, and one thing has one name in text and picture.
+- Fixed: E3 Chapter 12: the description of the picture with the holes in cheese names the colours that the picture shows.

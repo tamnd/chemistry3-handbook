@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một định luật nên được thử trên những con số mà không ai làm ra cho nó. Đây là hai thứ dầu hạt bông trong cùng một bài báo. Một thứ vừa ra khỏi máy ép, còn thứ kia đã được tinh luyện. Thứ thứ nhất có nhiều tocopherol gấp 44 lần thứ thứ hai. Định luật về quãng chờ đưa ra một dự báo rõ ràng. Dự báo ấy có đúng không?
+Một định luật nên được thử trên những con số mà không ai làm ra cho nó. Đây là hai thứ dầu hạt bông trong cùng một bài báo. Một thứ vừa ra khỏi máy ép, còn thứ kia đã được tinh luyện. Dầu thứ nhất có nhiều tocopherol gấp 44 lần dầu thứ hai. Định luật về quãng chờ đưa ra một dự báo rõ ràng. Dự báo ấy có đúng không?
 
 ::: lab lab:oil-45-days (Bốn mươi lăm ngày ở 60 °C) {kind=data data=cottonseed-45-days}
 
@@ -47,11 +47,11 @@ Hãy làm phần của bạn trước. Đây là các con số của chúng tôi
 - **Dự báo.** Dầu tinh luyện phải hỏng trước, còn dầu ép thô phải giữ được lâu gấp 44 lần.
 - **Quan sát.** Dầu ép thô mất gần hết alpha-tocopherol trong 30 ngày. Gamma-tocopherol giảm gần như theo một đường thẳng, khoảng 12 mg/kg mỗi ngày. Trong dầu tinh luyện hầu như không có gì thay đổi suốt 45 ngày.
 - **Số lần khởi đầu.** Lượng mất là $431/430{,}7 + 520/416{,}7 = 1{,}00 + 1{,}25 = \qty{2.25}{mmol/kg}$. Với $n = 2$, nó ứng với 4,5 mmol gốc tự do trong $3{,}89 \times 10^6$ s. Vậy $R_\mathrm{i} = \qty{1.2e-9}{mol/(kg s)}$. Con số này gần với con số mà chúng tôi đã nghĩ ra cho @ex:oil-lag.
-- **Quãng chờ.** Dầu ép thô bắt đầu với 2,40 mmol/kg, đủ cho 4,8 mmol gốc tự do, tức cho 48 ngày. Vậy ở ngày 45 nó đứng ngay trước chỗ hết quãng chờ. Dầu tinh luyện có 0,054 mmol/kg. Với cùng số lần khởi đầu, lượng này sẽ hết sau một ngày.
+- **Quãng chờ.** Dầu ép thô bắt đầu với 2,40 mmol/kg, đủ cho 4,8 mmol gốc tự do, tức cho 48 ngày. Vậy ở ngày 45 nó đã gần hết quãng chờ. Dầu tinh luyện có 0,054 mmol/kg. Với cùng số lần khởi đầu, lượng này sẽ hết sau một ngày.
 - **Oxygen.** Dầu chiếm 34 mL, và còn lại 16 mL không khí. Trong đó có 3,4 mL, tức 0,14 mmol $\ce{O2}$. Với 31 g dầu, đó là 4,4 mmol/kg, tức 9 meq/kg.
-- **Đánh giá.** Dự báo không đúng. Thứ dầu được che chở yếu giữ nguyên chút tocopherol ít ỏi của nó suốt 45 ngày, và không thứ dầu nào có phần dốc.
+- **Đánh giá.** Dự báo không đúng. Thứ dầu được bảo vệ yếu giữ nguyên chút tocopherol ít ỏi của nó suốt 45 ngày, và không thứ dầu nào có phần dốc.
 
-Vì sao không? Đường thẳng của gamma-tocopherol trông đúng như định luật muốn: một dòng gốc tự do đều đặn, và một người gác nhận lấy chúng. Trong dầu tinh luyện, dòng này hẳn phải yếu hơn hàng trăm lần. Nếu mọi gốc tự do ở đó đều đi đến tocopherol thì đến ngày thứ hai nó đã hết. Vậy *số lần khởi đầu* không bằng nhau, và đó chính là điều kiện không nói ra của bước 1. Dầu ép thô có các chất màu, vết kim loại và những thứ khác từ hạt, chúng làm ra gốc tự do. Tinh luyện lấy người gác đi, và cũng lấy đi nhiều kẻ tấn công.
+Vì sao không? Đường thẳng của gamma-tocopherol trông đúng như định luật muốn: một dòng gốc tự do đều đặn, và một người gác nhận lấy chúng. Trong dầu tinh luyện, dòng này hẳn phải yếu hơn hàng trăm lần. Nếu mọi gốc tự do ở đó đều đi đến tocopherol thì đến ngày thứ hai nó đã hết. Vậy *số lần khởi đầu* không bằng nhau, và đó chính là điều kiện không nói ra của bước 1. Dầu ép thô có các chất màu, những lượng kim loại rất nhỏ và những thứ khác từ hạt, chúng làm ra gốc tự do. Tinh luyện lấy người gác đi, và cũng lấy đi nhiều kẻ tấn công.
 
 Rồi hãy nhìn bước 5. Không khí trong một cái ống kín có thể đưa chỉ số peroxide lên thêm 9, mà ba mẫu của cùng một ngày thường khác nhau nhiều hơn thế. Vậy ngay cả một sự oxi hoá mạnh cũng không thể hiện ra trong con số này. Chúng tôi không biết các nắp kín đến đâu. Bài báo không nói.
 

@@ -55,5 +55,5 @@ Hãy gấp sách lại và trả lời sau một ngày nữa. Câu nào không n
 2. Vì sao sữa đông ở gần pH 4,6 mà không đông ở pH 6? (@sec:mbc-loses-its-hair)
 3. Nấm mốc làm gì cho nước tương, và vì sao nó chết sớm cũng được? (@sec:mbc-five-steps)
 4. Cồn sôi ở 78 °C. Vì sao trong nước xốt đang sôi vẫn còn một ít cồn? (@sec:mbc-hot-dish)
-5. Vì sao vi khuẩn giấm ngồi trên mặt chất lỏng? (@sec:mbc-how-much-air)
+5. Vì sao vi khuẩn giấm sống trên mặt chất lỏng? (@sec:mbc-how-much-air)
 6. Vì sao nhóm đầu tiên trong bắp cải không giữ được vị trí đông nhất? (@sec:mbc-each-group)

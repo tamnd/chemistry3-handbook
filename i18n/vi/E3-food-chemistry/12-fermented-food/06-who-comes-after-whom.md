@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bắp cải thái nhỏ, một ít muối và một cái thùng đậy kín. Không ai cho giống khởi động vào. Bốn tuần sau là dưa bắp cải, chua và giòn, và trong đó có một loài vi khuẩn thống trị. Ngày đầu, hầu như không tìm thấy nó. Nó đã thắng bằng cách nào?
+Bắp cải thái nhỏ, một ít muối và một cái thùng đậy kín. Không ai cho giống khởi động vào. Bốn tuần sau là dưa bắp cải, chua và giòn, và trong đó một loài vi khuẩn chiếm đa số. Ngày đầu, hầu như không tìm thấy nó. Nó đã thắng bằng cách nào?
 
 ## Lúc đầu là một đám đông {#sec:mbc-a-crowd}
 
@@ -48,19 +48,19 @@ Một lactic acid, một cồn, một carbon dioxide. Khí đuổi chỗ không 
 
 Không nhóm nào tính trước điều này. Nhóm thứ nhất không nhường chỗ cho nhóm thứ hai. Nó làm ra chất thải, và chất thải ấy chặn kẻ làm ra nó sớm hơn là chặn kẻ khác.
 
-Nhưng vì sao acid chặn được một tế bào? Hãy nhìn phần chưa tách (@eq:mbc-unsplit). Ở pH 5,7, chỉ 1,4 % lactic acid không có điện tích. Ở pH 3,6 thì là 65 %. Phân tử không có điện tích lọt qua lớp da của tế bào. Bên trong, pH ở gần 7. Ở đó nó tách ra, H⁺ ở lại bên trong, và tế bào phải tốn năng lượng để bơm H⁺ ra ngoài. Một tế bào chỉ kiếm được hai ATP từ một phân tử đường thì không trả nổi khoản ấy lâu.
+Nhưng vì sao acid chặn được một tế bào? Hãy nhìn phần chưa tách (@eq:mbc-unsplit). Ở pH 5,7, chỉ 1,4 % lactic acid không có điện tích. Ở pH 3,6 thì là 65 %. Phân tử không có điện tích lọt qua lớp màng của tế bào. Bên trong, pH ở gần 7. Ở đó nó tách ra, H⁺ ở lại bên trong, và tế bào phải tốn năng lượng để bơm H⁺ ra ngoài. Một tế bào chỉ kiếm được hai ATP từ một phân tử đường thì không trả nổi khoản ấy lâu.
 
 ## Vì sao nó kết thúc {#sec:mbc-why-it-ends}
 
-Sự kế tiếp kết thúc khi không còn ai sống được bằng những gì có ở đó. Trong bắp cải, đường ít dần, acid nhiều dần, và ở pH 3,6 thì cả nhóm cuối cùng cũng đứng yên.
+Sự kế tiếp kết thúc khi không còn ai sống được bằng những gì có ở đó. Trong bắp cải, đường ít dần, acid nhiều dần, và ở pH 3,6 thì cả nhóm cuối cùng cũng ngừng mọc.
 
-"Kết thúc" không có nghĩa là "xong mãi mãi". Nếu không khí vào, nấm mốc hay nấm men có thể mọc trên mặt. Nó dùng hết acid, pH lên, và những loài khác có thể đến. Cái thùng kín và thức ăn chua giữ cho nhau được yên. Mất một trong hai thì một dãy mới bắt đầu.
+"Kết thúc" không có nghĩa là "xong mãi mãi". Nếu không khí vào, nấm mốc hay nấm men có thể mọc trên mặt. Nó dùng hết acid, pH lên, và những loài khác có thể đến. Cái thùng kín và độ chua của thức ăn phải đi cùng nhau. Mất một trong hai thì một dãy mới bắt đầu.
 
 Vì vậy, quy tắc không làm theo đứng ở ngay đầu chương này. Chúng tôi cố ý bỏ ra ngoài lượng muối, độ ấm và số ngày. Chỉ cần một trong số đó thay đổi một chút là nhóm khác có thể thắng, và không ai nhìn thấy sự khác nhau ấy.
 
 ## Cũng dãy ấy trong các thức ăn khác {#sec:mbc-same-row}
 
-Hãy đi lại cả chương với từ này, và bạn tìm thấy một dãy trong gần như mọi thức ăn.
+Hãy xem lại cả chương với khái niệm này, và bạn sẽ thấy một dãy trong gần như mọi thức ăn.
 
 | Thức ăn | Trước hết | Rồi đến | Nhóm đầu để lại gì |
 | ------------- | ---------------- | -------------------- | ------------------------ |

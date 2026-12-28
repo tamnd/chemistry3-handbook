@@ -10,9 +10,9 @@ reviewed_by: ""
 
 ::: answer chk:one-ring-four-colours
 1. A là oxymyoglobin, đỏ tươi, có oxygen từ không khí. B là metmyoglobin, nâu, ở chỗ có ít oxygen. C là deoxymyoglobin, tím, nơi oxygen không đến được.
-2. Khi oxygen gắn vào, nó ngồi xuống và có thể lại ra đi, và sắt vẫn được tính là $\ce{Fe^2+}$. Khi sắt bị oxi hoá, nó đã mất một electron. Nó là $\ce{Fe^3+}$, và nó không giữ oxygen nữa.
+2. Khi oxygen gắn vào, nó có thể rời đi trở lại, và sắt vẫn được tính là $\ce{Fe^2+}$. Khi sắt bị oxi hoá, nó đã mất một electron. Nó là $\ce{Fe^3+}$, và nó không giữ oxygen nữa.
 3. Màu ấy không phải là dấu hiệu của điều gì không ổn. Không có không khí thì myoglobin không có khách và có màu tím. Sau nửa giờ ngoài không khí, bề mặt sẽ đỏ tươi.
-4. Trong giăm bông, NO ngồi ở nguyên tử sắt và ở lại đó khi đun nóng. Trong thịt lợn nấu chín, protein đã mở ra, và sắt đã mất electron của nó.
+4. Trong giăm bông, NO gắn vào nguyên tử sắt và ở lại đó khi đun nóng. Trong thịt lợn nấu chín, protein đã mở ra, và sắt đã mất electron của nó.
 :::
 
 ::: answer chk:green-that-turns-olive
@@ -57,7 +57,7 @@ A: metmyoglobin, nâu, trên một mặt cắt đã cũ. B: oxymyoglobin, đỏ 
 :::
 
 ::: solution exr:rgo-name-the-state
-Hãy nhìn thứ đứng phía trên sắt. Ở A đó là một phân tử nước, và nước chỉ ngồi ở đó khi sắt là $\ce{Fe^3+}$. Ở B là $\ce{O2}$, hai nguyên tử giống nhau. Ở C là NO, hai nguyên tử khác nhau. Ở D không có ai ngồi.
+Hãy nhìn thứ đứng phía trên sắt. Ở A đó là một phân tử nước, và nước chỉ ở đó khi sắt là $\ce{Fe^3+}$. Ở B là $\ce{O2}$, hai nguyên tử giống nhau. Ở C là NO, hai nguyên tử khác nhau. Ở D không có gì.
 
 Trong một miếng thịt bò, thứ tự đi theo oxygen: nhiều ở bề mặt, không có ở giữa, và ít ở khoảng giữa hai nơi ấy. NO đến từ muối ướp thịt và không có trong miếng thịt tươi.
 :::
@@ -97,7 +97,7 @@ Thịt bò: 3,9 mg sắt và 1,7 mL oxygen. Thịt lợn: 1,0 mg và 0,44 mL.
 :::
 
 ::: solution exr:rgo-iron-in-a-meal
-Trong thịt bò có $150 \times 8 = \qty{1200}{mg}$ myoglobin, tức $1{,}2/17000 = \qty{7.1e-5}{mol}$. Khối lượng sắt là $7{,}1 \times 10^{-5} \times 55{,}8 = \qty{3.9e-3}{g}$. Thể tích oxygen là $7{,}1 \times 10^{-5} \times 24{,}79 = \qty{1.7e-3}{L}$. Với thịt lợn, mọi con số bằng một phần tư.
+Trong thịt bò có $150 \times 8 = \qty{1200}{mg}$ myoglobin, tức $1{,}2/17\,000 = \qty{7.1e-5}{mol}$. Khối lượng sắt là $7{,}1 \times 10^{-5} \times 55{,}8 = \qty{3.9e-3}{g}$. Thể tích oxygen là $7{,}1 \times 10^{-5} \times 24{,}79 = \qty{1.7e-3}{L}$. Với thịt lợn, mọi con số bằng một phần tư.
 
 Sắt giải thích được màu, và oxygen cũng vậy, vì cả hai đếm cùng những phân tử ấy. Thịt nhạt màu có cùng sắc tố mà ít hơn. Con vật ấy đã vận động theo cách khác, hoặc còn non hơn, và không phải cơ nào cũng làm việc hàng giờ.
 :::
@@ -109,7 +109,7 @@ Người mua thấy một màu đỏ đẹp. Sắt có khách, trong một lớp
 ::: solution exr:rgo-pack-with-oxygen
 *Người mua* thấy màu đỏ tươi và nghĩ đến thịt tươi. Màu ấy nói rằng trong gói có nhiều oxygen.
 
-*Nguyên tử sắt* có oxygen ở chỗ thứ sáu, xuống sâu hơn so với khi ở ngoài không khí. Chừng nào vị khách còn ngồi đó thì electron còn được che chở. Cùng lúc ấy, ở mép dưới của lớp đỏ, nơi có ít oxygen, màu nâu bắt đầu.
+*Nguyên tử sắt* có oxygen ở chỗ thứ sáu, xuống sâu hơn so với khi ở ngoài không khí. Chừng nào vị khách còn ở đó thì electron còn được bảo vệ. Cùng lúc ấy, ở mép dưới của lớp đỏ, nơi có ít oxygen, màu nâu bắt đầu.
 
 *Vi sinh vật* không nhìn thấy màu. Nó sinh sôi tuỳ theo thời gian, nhiệt độ và chất khí. Phần lớn những gói như thế còn có carbon dioxide để làm chậm một số vi sinh vật, và khí này không có màu.
 
@@ -123,7 +123,7 @@ Soda lấy đi các ion hydrogen, nên magnesium ở lại. Các thành trở n�
 ::: solution exr:rgo-beans-and-soda
 *Cái vòng.* @eq:rgo-magnesium cần hai ion hydrogen. Hydrogencarbonate nhận lấy chúng, nên chúng còn ít hơn, và phản ứng chậm lại.
 
-*Bức thành.* Pectin giữ các tế bào với nhau, và trong nước ấm có tính kiềm thì các mạch của nó đứt. Đậu trở nên mềm và nhớt.
+*Thành tế bào.* Pectin giữ các tế bào với nhau, và trong nước ấm có tính kiềm thì các mạch của nó đứt. Đậu trở nên mềm và nhớt.
 
 *Người đọc màu.* Màu ô liu vốn là một cái đồng hồ. Quả đậu nấu trong nước có soda thì sau năm phút vẫn xanh, sau ba mươi phút cũng vẫn xanh. Ai coi "vẫn xanh" là "vừa chín" thì bây giờ sai, và ai coi "xanh tươi" là "còn sống" thì cũng sai. Với đậu, điều đáng kể là thời gian ghi trên gói, vì nhiệt phải phá huỷ một protein độc.
 
@@ -182,11 +182,11 @@ $$ \ln\frac{c}{c_0} = -\int_0^t k_0\,q^{\,bt'/10}\,\mathrm{d}t' = -\frac{10\,k_0
 
 Với các con số, $bt/10 = 8$ và $2^8 = 256$. Thừa số đứng trước là $10 \times 0{,}0010/(2 \times 0{,}693) = 0{,}00721$. Vậy $\ln(c/c_0) = -0{,}00721 \times 255 = -1{,}84$, và phần còn lại là 0,16.
 
-Ở 60 °C, hằng số là $0{,}0010 \times 2^4 = \qty{0.016}{min^{-1}}$. Trong 40 phút, nó cho $-0{,}64$, và phần còn lại là 0,53. Nhiệt độ trung bình che mất thiệt hại, vì đoạn cuối nhanh nặng cân hơn nhiều so với đoạn đầu chậm.
+Ở 60 °C, hằng số là $0{,}0010 \times 2^4 = \qty{0.016}{min^{-1}}$. Trong 40 phút, nó cho $-0{,}64$, và phần còn lại là 0,53. Nhiệt độ trung bình che mất thiệt hại, vì đoạn cuối nhanh ảnh hưởng lớn hơn nhiều so với đoạn đầu chậm.
 
 Trong năm phút cuối, nhiệt độ đi từ 90 °C đến 100 °C. Tích phân cho đến 90 °C là $0{,}00721 \times 127 = 0{,}92$. Vậy nửa kia, 0,92, đến trong năm phút cuối. Với người nấu ăn, điều này nghĩa là những phút cuối mới đáng kể, và một cái nồi đã nhấc ra mà vẫn nóng thì màu còn tiếp tục mất.
 
-Kiểm tra: khi $b$ nhỏ, dấu ngoặc trở thành $bt\ln q/10$, và công thức thành $-k_0t$, đúng như phải có ở một nhiệt độ không đổi.
+Kiểm tra: khi $b$ nhỏ, biểu thức trong ngoặc trở thành $bt\ln q/10$, và công thức thành $-k_0t$, đúng như phải có ở một nhiệt độ không đổi.
 :::
 
 ::: answer exr:rgo-dilution

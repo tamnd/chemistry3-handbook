@@ -10,7 +10,7 @@ Tủ lạnh ở 4 °C giữ sữa được nhiều ngày, và ngăn đá ở −
 
 ## Mười sáu độ mua được gì {#sec:hur-sixteen-degrees}
 
-Với một phản ứng, định luật Arrhenius cho câu trả lời (@eq:fas-arrhenius-two-point). Ở nơi lạnh hơn, ít cuộc gặp của các phân tử có đủ năng lượng để qua ngọn đồi hơn. Ngọn đồi cao chịu thiệt nhiều hơn ngọn đồi thấp.
+Với một phản ứng, định luật Arrhenius cho câu trả lời (@eq:fas-arrhenius-two-point). Ở nơi lạnh hơn, số lần các phân tử gặp nhau mà đủ năng lượng để qua ngọn đồi thì ít đi. Ngọn đồi cao chịu thiệt nhiều hơn ngọn đồi thấp.
 
 ::: figure fig:hur-cold-slows {fig=e3-11-cold-slows width=1}
 Một phản ứng nhanh hơn bao nhiêu lần so với ở 4 °C, với ba năng lượng hoạt hoá. Tính theo định luật Arrhenius.
@@ -34,7 +34,7 @@ Vi sinh vật không phải là những phản ứng riêng lẻ, và ở gần 
 
 ## Nước đá không giết {#sec:hur-ice}
 
-Còn dưới số không thì sao? Trong một thức ăn đông đá, phần lớn nước đã thành nước đá. Giữa các tinh thể còn một thứ si-rô đặc vẫn lỏng, chứa tất cả muối và đường (@sec:jam-how-much-liquid). Các tế bào nằm trong si-rô ấy. Nước đá cắt đứt vài tế bào, còn si-rô rút nước ra khỏi tất cả. Một số chết, và nhiều tế bào chờ đợi.
+Còn dưới số không thì sao? Trong một thức ăn đông đá, phần lớn nước đã thành nước đá. Giữa các tinh thể còn một thứ si-rô đặc vẫn lỏng, chứa tất cả muối và đường (@sec:jam-how-much-liquid). Các tế bào nằm trong si-rô ấy. Nước đá cắt đứt vài tế bào, còn si-rô rút nước ra khỏi tất cả. Một số chết, và nhiều tế bào chờ.
 
 ::: figure fig:hur-frozen {fig=e3-11-frozen-but-not-dead width=1}
 Bên trong một thức ăn đông đá. Nước đá, và giữa nước đá là si-rô có những tế bào đang nghỉ. Hình vẽ theo ý, không phải ảnh thật.

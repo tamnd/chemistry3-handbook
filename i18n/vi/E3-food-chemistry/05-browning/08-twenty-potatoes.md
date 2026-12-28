@@ -49,9 +49,9 @@ Table: Acrylamide, tính bằng µg cho mỗi kg bột đã đun nóng, và tron
 
 *Đường.* Ở Doncaster, thứ tự theo đường gần giống thứ tự theo acrylamide. Harmony có nhiều nhất cả hai thứ. Nhưng hãy nhìn Harmony ở Woburn: đường của nó tăng từ 448 lên 567, còn acrylamide của nó *giảm*. Trong củ khoai này có nhiều đường đến mức đường không còn là bên khan hiếm nữa. Bên khan hiếm là asparagine tự do (@ex:mad-ratio), và cánh đồng ở Woburn cho ít chất này hơn.
 
-**Số liệu không nói điều gì.**
+**Những điều số liệu không nói.**
 
-- *Không nói gì về một đĩa thức ăn.* Bột ấy khô và bị đun nóng 20 phút ở 160 °C. Một củ khoai Harmony đem luộc thì không có gì của chuyện này.
+- *Không nói gì về một đĩa thức ăn.* Bột ấy khô và bị đun nóng 20 phút ở 160 °C. Một củ khoai Harmony đem luộc thì không có chất này.
 - *Không nói gì về kho lạnh.* Cả hai lần cất đều ở 8 °C. Vậy câu "kho không quan trọng" là sai. Hai hay sáu tháng ở 8 °C thì ít quan trọng; còn 4 °C thì người ta chưa thử.
 - *Không nói gì về năm sau.* Đây là một vụ thu hoạch. Với thời tiết khác, thứ tự có thể thay đổi.
 

@@ -48,7 +48,7 @@ Ba nhóm gạo, và trung bình của một nhóm gấp đôi trung bình của 
 
 *Nhiệt* tạo ra những chất mới, và phần lớn các chất ấy là lí do vì sao ta nấu ăn. Acrylamide là một chất đi kèm mà không ai mời. Nó sinh ra từ một amino acid và đường trong phần ngả nâu của khoai tây và bánh mì (@sec:mad-asparagine). Cơ quan nghiên cứu ung thư của Tổ chức Y tế Thế giới gọi nó là "có lẽ gây ung thư cho người", dựa vào các nghiên cứu trên động vật [@iarc1994acrylamide]. Các nghiên cứu trên người không cho câu trả lời rõ ràng [@efsaacrylamide2026]. Không ai cho nó vào, nên nó là chất nhiễm bẩn, dù nó chưa bao giờ ở bên ngoài thức ăn.
 
-*Bao bì* chạm vào thức ăn trong nhiều tháng. Thành của một cái cốc nhựa có những phân tử nhỏ, và một số ít di chuyển. Quy tắc thì ngắn: bao bì không được nhả ra nhiều đến mức có thể gây nguy hiểm cho sức khoẻ, hay làm thức ăn thay đổi theo cách không chấp nhận được [@euregulation1935]. Chất béo và hơi ấm giúp các phân tử di chuyển, nên một bao bì làm cho nước lạnh thì không phải là làm cho dầu nóng. Dấu hiệu trên bao bì cho bạn biết nó được làm để đựng gì.
+*Bao bì* tiếp xúc với thức ăn trong nhiều tháng. Thành của một cái cốc nhựa có những phân tử nhỏ, và một số ít di chuyển. Quy tắc thì ngắn: bao bì không được nhả ra nhiều đến mức có thể gây nguy hiểm cho sức khoẻ, hay làm thức ăn thay đổi theo cách không chấp nhận được [@euregulation1935]. Chất béo và hơi ấm giúp các phân tử di chuyển, nên một bao bì làm cho nước lạnh thì không phải là làm cho dầu nóng. Kí hiệu trên bao bì cho bạn biết nó được làm để đựng gì.
 
 ::: check chk:enm-three-of-them
 Từ nào hợp: phụ gia, dư lượng, chất nhiễm bẩn hay gian lận?

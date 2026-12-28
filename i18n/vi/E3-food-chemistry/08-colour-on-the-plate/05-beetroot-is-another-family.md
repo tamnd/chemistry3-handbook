@@ -18,7 +18,7 @@ Phần lõi có màu của hai họ. Bên trái, một anthocyanin có một ngu
 
 Trong cả hai lõi, một điện tích dương có thể đi dọc theo một dãy liên kết đôi, và vì vậy cả hai đều đỏ. Thiên nhiên đã hai lần tìm ra cùng một mẹo.
 
-Bây giờ là một quy tắc lạ. Chưa ai biết một cây nào làm ra cả hai. Betalain có ở một bộ thực vật, bộ của củ dền, cải cầu vồng, rau chân vịt, xương rồng và rau dền, và ở vài loài nấm. Gần như mọi cây khác có quả màu đỏ hay xanh lam đều làm ra anthocyanin. Ngay trong bộ ấy, họ của hoa cẩm chướng lại làm ra anthocyanin [@wikipediabetalain2026]. Vì sao một cây không nên có cả hai thì không ai biết chắc.
+Bây giờ là một quy tắc lạ. Chưa ai biết một cây nào làm ra cả hai. Betalain có ở một bộ thực vật, bộ của củ dền, cải cầu vồng, rau chân vịt, xương rồng và rau dền, và ở vài loài nấm. Gần như mọi cây khác có quả màu đỏ hay xanh lam đều làm ra anthocyanin. Ngay trong bộ ấy, họ của hoa cẩm chướng lại làm ra anthocyanin [@wikipediabetalain2026]. Vì sao không cây nào có cả hai thì chưa ai biết chắc.
 
 ::: figure fig:rgo-families {fig=e3-08-two-red-families width=1}
 Vài thứ màu đỏ và sắc tố của chúng. Không cây nào đứng ở cả hai bên.

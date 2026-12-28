@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Người ta đã giữ thức ăn từ lâu trước khi có ai biết đến vi sinh vật. Họ phơi cá trên dây, ngâm bắp cải trong nước muối, treo giăm bông trong khói và nấu trái cây với đường. Mỗi nghề cũ ấy đặt một thứ chắn đường những vị khách. Lần nào thì đó là thứ gì?
+Người ta đã giữ thức ăn từ lâu trước khi có ai biết đến vi sinh vật. Họ phơi cá trên dây, ngâm bắp cải trong nước muối, treo giăm bông trong khói và nấu trái cây với đường. Mỗi nghề cũ ấy đặt một thứ chắn đường những vị khách. Mỗi lần, thứ ấy là gì?
 
 ## Ba cái thang {#sec:hur-ladders}
 
@@ -60,7 +60,7 @@ Các acid này cũng có trên nhãn, với số E. Chương 13 nói về chúng
 
 Trên nhãn còn ba thứ nữa. Ở đây chúng là những điều cần biết về sản phẩm của nhà máy, và chỉ thế thôi. Sách này không đưa ra cách nào để làm thứ nào trong số đó ở nhà.
 
-*Khói* để lại trên bề mặt những lượng nhỏ của nhiều chất: các phenol, các acid và formaldehyde. Vài chất trong đó kìm giữ vi sinh vật, và các phenol còn làm chậm việc của oxygen trên chất béo [@wikipediasmoking2026]. Nhưng khói ở lại trên bề mặt. Một con cá xông khói được bảo vệ nhờ muối, nhờ sự khô và nhờ cái lạnh theo sau, còn khói thì giúp ở lớp da.
+*Khói* để lại trên bề mặt những lượng nhỏ của nhiều chất: các phenol, các acid và formaldehyde. Vài chất trong đó kìm giữ vi sinh vật, và các phenol còn làm chậm việc của oxygen trên chất béo [@wikipediasmoking2026]. Nhưng khói ở lại trên bề mặt. Một con cá xông khói được bảo vệ nhờ muối, nhờ được làm khô và nhờ cái lạnh theo sau, còn khói thì giúp ở lớp da.
 
 *Gói kín* làm hai việc. Nó không cho khách mới vào, và nó có thể lấy không khí đi. Không có oxygen thì nấm mốc và nhiều loài làm hỏng thức ăn không sống được, và chất béo giữ được lâu hơn. Nhưng một gói không có không khí là nhà của những vi khuẩn ghét không khí. *Clostridium botulinum* là một trong số đó. Vậy nên một thức ăn gói không có không khí cần một rào cản thứ hai, và trong cửa hàng thì phần lớn đó là cái lạnh.
 

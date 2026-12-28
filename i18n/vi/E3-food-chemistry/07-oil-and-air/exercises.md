@@ -25,7 +25,7 @@ Cho @exr:oil-mark-the-lag. Lượng oxygen mà một thứ dầu đã nhận the
 :::
 
 ::: exercise exr:oil-three-sheets {level=1 kind=computation}
-Ba tờ giấy của phòng thí nghiệm ghi các chỉ số peroxide 4, 20 và 36 meq/kg. Trong một kilôgam mỗi thứ dầu có bao nhiêu milimol hydroperoxide? Với thứ dầu thứ ba, một kilôgam đã nhận ít nhất bao nhiêu mililit oxygen ở 25 °C và 1 bar? Lượng ấy có trong bao nhiêu không khí?
+Ba tờ giấy của phòng thí nghiệm ghi các chỉ số peroxide 4, 20 và 36 meq/kg. Trong một kilôgam mỗi thứ dầu có bao nhiêu milimol hydroperoxide? Với dầu thứ ba, một kilôgam đã nhận ít nhất bao nhiêu mililit oxygen ở 25 °C và 1 bar? Lượng ấy có trong bao nhiêu không khí?
 :::
 
 ::: exercise exr:oil-weak-places {level=1 kind=context}
@@ -43,7 +43,7 @@ Một thứ dầu có quãng chờ 36 ngày. Quãng chờ là bao nhiêu nếu c
 ## Hai ý cùng một lúc
 
 ::: exercise exr:oil-crisps {level=2 kind=computation views=true}
-@fig:oil-problem-crisps cho thấy một túi có 100 g khoai tây lát chiên giòn. Trong khoai có 33 g chất béo, và 900 mL của túi là khí. Các con số tự nghĩ ra. Trước hết, coi khí ấy là không khí. Sau đó, coi nó là nitrogen còn lẫn 1 phần trăm oxygen. Trong mỗi trường hợp, chỉ số peroxide của chất béo lên được bao nhiêu, nếu toàn bộ oxygen thành hydroperoxide? Rồi đổi cách nhìn. Hãy nhìn từ phía các acid béo. Oxygen của không khí đến được phần nào của chúng, khi một kilôgam chất béo có 3,4 mol mạch?
+@fig:oil-problem-crisps cho thấy một túi có 100 g khoai tây lát chiên giòn. Trong khoai có 33 g chất béo, và 900 mL của túi là khí. Các con số tự nghĩ ra. Trước hết, coi khí ấy là không khí. Sau đó, coi nó là nitrogen còn lẫn 1 phần trăm oxygen. Trong mỗi trường hợp, chỉ số peroxide của chất béo lên được bao nhiêu, nếu toàn bộ oxygen thành hydroperoxide? Rồi đổi cách nhìn. Hãy nhìn từ phía các acid béo. Oxygen của không khí đến được bao nhiêu phần của chúng, khi một kilôgam chất béo có 3,4 mol mạch?
 :::
 
 ::: figure fig:oil-problem-crisps {fig=e3-07-problem-crisps-pack width=1}
@@ -81,7 +81,7 @@ Cho @exr:oil-derive-the-lag. Quãng chờ của một thứ dầu với sáu lư
 :::
 
 ::: exercise exr:oil-turns-from-two-rates {level=3 kind=computation}
-Trong một cái bình ở 30 °C, người ta biết số lần khởi đầu, $R_\mathrm{i} = \qty{1.5e-9}{mol/(L s)}$. Dầu không có gì che chở nhận oxygen với tốc độ $\qty{6.0e-7}{mol/(L s)}$. Dây chuyền dài bao nhiêu? Khi có một chất chống oxi hoá, cũng dầu ấy chỉ nhận $\qty{1.6e-9}{mol/(L s)}$. Mỗi lần khởi đầu còn lại bao nhiêu vòng quay? Với $k_\mathrm{p}[\ce{RH}] = \qty{133}{s^{-1}}$, $k_\mathrm{inh} = 3{,}5 \times 10^6$ L/(mol s) và $n = 2$, vào lúc này trong dầu có bao nhiêu chất chống oxi hoá?
+Trong một cái bình ở 30 °C, người ta biết số lần khởi đầu, $R_\mathrm{i} = \qty{1.5e-9}{mol/(L s)}$. Dầu không có gì bảo vệ nhận oxygen với tốc độ $\qty{6.0e-7}{mol/(L s)}$. Dây chuyền dài bao nhiêu? Khi có một chất chống oxi hoá, cũng dầu ấy chỉ nhận $\qty{1.6e-9}{mol/(L s)}$. Mỗi lần khởi đầu còn lại bao nhiêu vòng quay? Với $k_\mathrm{p}[\ce{RH}] = \qty{133}{s^{-1}}$, $k_\mathrm{inh} = 3{,}5 \times 10^6$ L/(mol s) và $n = 2$, vào lúc này trong dầu có bao nhiêu chất chống oxi hoá?
 :::
 
 ::: exercise exr:oil-four-samples {level=3 kind=data views=true}

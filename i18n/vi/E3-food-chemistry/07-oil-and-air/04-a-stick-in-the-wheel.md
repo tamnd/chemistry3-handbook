@@ -24,7 +24,7 @@ Vì sao gốc mới không đi tiếp. Electron đơn lẻ của phần có vòn
 :::
 
 ::: example ex:oil-who-wins (Một chọi hai nghìn)
-**Các gốc peroxyl đi đâu?** *Một thứ dầu có 2,15 mol/L linoleic acid và 1,0 mmol/L vitamin E. Hằng số tốc độ với một gốc peroxyl là 62 L/(mol s) cho mạch dầu và $3{,}5 \times 10^6$ L/(mol s) cho vitamin [@pratt2011]. Phần nào của các gốc peroxyl đi đến vitamin? Với lượng nào thì mỗi bên được một nửa?*
+**Các gốc peroxyl đi đâu?** *Một thứ dầu có 2,15 mol/L linoleic acid và 1,0 mmol/L vitamin E. Hằng số tốc độ với một gốc peroxyl là 62 L/(mol s) cho mạch dầu và $3{,}5 \times 10^6$ L/(mol s) cho vitamin [@pratt2011]. Bao nhiêu phần gốc peroxyl đi đến vitamin? Với lượng nào thì mỗi bên được một nửa?*
 
 *Lời giải.* Hai tốc độ tính cho một gốc tự do là
 $$ 62 \times \qty{2.15}{} = \qty{133}{s^{-1}}, \qquad \qty{3.5}{} \times 10^{6} \times \qty{1.0}{} \times 10^{-3} = \qty{3500}{s^{-1}}. $$
@@ -37,13 +37,13 @@ Vitamin nhận $3500/(3500 + 133) = 0{,}96$ số gốc, dù mỗi phân tử c�
 
 Nếu người gác nhận gần như mọi gốc tự do, thì ta biết nó bị dùng hết nhanh đến đâu. Gốc tự do đến với tốc độ $R_\mathrm{i}$, và mỗi phân tử $\ce{AH}$ nhận $n$ gốc.
 
-::: law law:oil-lag (Quãng chờ của dầu có chất che chở) {lean="none: một phép đếm gốc tự do, đúng khi người gác nhận gần như tất cả"}
+::: law law:oil-lag (Quãng chờ của dầu có chất bảo vệ) {lean="none: một phép đếm gốc tự do, đúng khi người gác nhận gần như tất cả"}
 Quãng chờ bằng số gốc tự do mà chất chống oxi hoá nhận được, chia cho tốc độ chúng đến:
 $$ t_\mathrm{lag} = \frac{n\,[\mathrm{AH}]_0}{R_\mathrm{i}}. $$ {#eq:oil-lag}
 Ở đây $n$ vào khoảng 2 với vitamin E. Định luật này đúng khi chất chống oxi hoá nhận gần như mọi gốc tự do, và khi các lần khởi đầu đến đều đặn.
 :::
 
-Đó là định luật của một cái bể bị rò. Lấy lượng nước chia cho dòng chảy thì được thời gian. Trong phòng thí nghiệm người ta dùng định luật này theo chiều ngược lại. Họ đo quãng chờ, rồi từ đó tìm ra $R_\mathrm{i}$ hoặc $n$ [@baschieri2021].
+Đó là định luật của một cái bể bị rò. Lấy lượng nước chia cho lưu lượng thì được thời gian. Trong phòng thí nghiệm người ta dùng định luật này theo chiều ngược lại. Họ đo quãng chờ, rồi từ đó tìm ra $R_\mathrm{i}$ hoặc $n$ [@baschieri2021].
 
 ::: example ex:oil-lag (Mười hai ngày yên ả)
 **Một milimol giữ được bao lâu?** *Một thứ dầu ở 40 °C có 1,0 mmol/L chất chống oxi hoá với $n = 2$. Gốc tự do mới đến với tốc độ $\qty{2e-9}{mol/(L s)}$. Quãng chờ dài bao nhiêu?*
@@ -55,13 +55,13 @@ tức 11,6 ngày.
 *Kiểm tra.* Hãy so với 3 giờ cho một phần trăm trong @ex:oil-turns. Số lần khởi đầu ở hai bên như nhau. Một phân tử chất chống oxi hoá cho 2000 mạch đã biến 3 giờ thành 12 ngày. Nếu cái chai trong bếp giữ được hai năm thì các lần khởi đầu của nó phải hiếm hơn nhiều, khoảng $\qty{3e-11}{mol/(L s)}$ cho cùng lượng ấy.
 :::
 
-Bây giờ hãy lấy tờ giấy từ đầu chương ra. Bạn đã vẽ gì cho lượng che chở nhiều gấp đôi?
+Bây giờ hãy lấy tờ giấy từ đầu chương ra. Bạn đã vẽ gì cho lượng bảo vệ nhiều gấp đôi?
 
 ::: figure fig:oil-twice {fig=e3-07-twice-as-much-twice-as-late width=1 interactive=twice-as-much-twice-as-late}
 Hydroperoxide trong một thứ dầu mẫu với 0; 0,5; 1 và 2 mmol/L chất chống oxi hoá. Mô hình dùng các hằng số tốc độ của @ex:oil-turns và @ex:oil-who-wins, và có đủ không khí. Các phần dốc song song với nhau.
 :::
 
-Trong @fig:oil-twice, nhiều gấp đôi cho một quãng chờ dài gấp đôi. Rồi sau đó? Sau đó dầu ấy lên dốc y như những dầu kia. Chất chống oxi hoá không làm chậm phần bị ôi, vì khi phần ấy bắt đầu thì chẳng còn chất chống oxi hoá nào. Nó mua thời gian. Nếu hai đường cong của bạn có độ dốc khác nhau ngay từ ngày đầu, thì nhiều người cũng nghĩ như bạn, và bạn vừa tìm ra cách hiểu sai hay gặp nhất về chất chống oxi hoá.
+Trong @fig:oil-twice, nhiều gấp đôi cho một quãng chờ dài gấp đôi. Rồi sau đó? Sau đó dầu ấy lên dốc y như những dầu kia. Chất chống oxi hoá không làm chậm phần bị ôi, vì khi phần ấy bắt đầu thì chẳng còn chất chống oxi hoá nào. Nó chỉ kéo dài quãng chờ. Nếu hai đường cong của bạn có độ dốc khác nhau ngay từ ngày đầu, thì nhiều người cũng nghĩ như bạn, và bạn vừa tìm ra cách hiểu sai hay gặp nhất về chất chống oxi hoá.
 
 ::: example ex:oil-tocopherol (Thứ mà cái hạt cho kèm)
 **Dầu ép thô nhận được bao nhiêu gốc tự do?** *Một thứ dầu hạt bông ép thô có 1016 mg tocopherol trong một kilôgam, và một thứ đã tinh luyện có 23 mg [@he2026oil]. Hãy coi tất cả là alpha-tocopherol, 430,7 g/mol. Mỗi thứ dầu nhận được bao nhiêu milimol gốc tự do?*
@@ -79,15 +79,15 @@ Trong cùng nghiên cứu ấy, nhóm đã thêm vitamin E vào dầu, 0,2 phầ
 
 Làm sao cái que lại đẩy được bánh xe? Lấy nguyên tử hydrogen của vitamin E tốn 323 kJ/mol, còn nguyên tử hydrogen dễ mất của dầu tốn 320. Gốc trầm lặng $\ce{A^.}$ lấy được một nguyên tử hydrogen của mạch dầu, nhưng chậm. Khi có nhiều vitamin và ít gốc peroxyl, $\ce{A^.}$ chờ rất lâu mới gặp bạn ghép, và khi ấy nó nối tiếp dây chuyền thật [@lamberson2014]. @sec:rad-more-not-better đã cho bạn biết cùng điều ấy từ phía năng lượng. Và khi có nhiều vitamin mà chính vitamin bị oxygen tấn công, nó lại đem đến những gốc tự do của riêng nó.
 
-::: pitfall pit:oil-lag-law-limit (Định luật nào cũng có địa chỉ)
+::: pitfall pit:oil-lag-law-limit (Định luật nào cũng có phạm vi)
 @law:oil-lag là một định luật tốt cho một lượng nhỏ chất chống oxi hoá và một dòng gốc tự do đều đặn. Nó không biết rằng gốc trầm lặng có thể tỉnh dậy. Vậy đừng đặt 2 phần trăm vào đó rồi mừng vì thời gian dài. Các nghiên cứu cũ hơn về dầu đậu nành thấy lượng tốt nhất ở gần 0,01 phần trăm vitamin E [@canoochoa2022], và trên mức ấy thì càng nhiều càng tệ.
 :::
 
 ## Hai người gác nối tiếp {#sec:oil-two-guards}
 
-Có những hỗn hợp giữ được lâu hơn tổng của từng phần. Vitamin C có thể trao một nguyên tử hydrogen cho $\ce{A^.}$ và biến nó trở lại thành $\ce{AH}$. Khi ấy một phân tử vitamin E nhận được nhiều gốc tự do, và $n$ của nó có vẻ lớn hơn 2 [@baschieri2021]. Người trả tiền là vitamin C. Khi vitamin C đã hết, vitamin E bắt đầu vơi đi.
+Có những hỗn hợp giữ được lâu hơn tổng của từng phần. Vitamin C có thể trao một nguyên tử hydrogen cho $\ce{A^.}$ và biến nó trở lại thành $\ce{AH}$. Khi ấy một phân tử vitamin E nhận được nhiều gốc tự do, và $n$ của nó có vẻ lớn hơn 2 [@baschieri2021]. Thứ bị tiêu hao là vitamin C. Khi vitamin C đã hết, vitamin E bắt đầu vơi đi.
 
-Có một loại trợ thủ thứ hai, và nó không bao giờ chạm vào một gốc peroxyl. Nó giữ chặt những vết sắt và đồng vốn làm vỡ hydroperoxide (@sec:dark-cold-and-full). Nó không làm $n$ lớn hơn. Nó làm $R_\mathrm{i}$ nhỏ đi, và trong @eq:oil-lag điều này giúp được ngang như vậy.
+Có một loại trợ thủ thứ hai, và nó không bao giờ chạm vào một gốc peroxyl. Nó giữ chặt những lượng sắt và đồng rất nhỏ vốn làm vỡ hydroperoxide (@sec:dark-cold-and-full). Nó không làm $n$ lớn hơn. Nó làm $R_\mathrm{i}$ nhỏ đi, và trong @eq:oil-lag điều này giúp được ngang như vậy.
 
 ::: check chk:a-stick-in-the-wheel
 1. @fig:oil-check-more cho thấy cùng một thứ dầu với ba lượng của một chất chống oxi hoá. Đường cong nào có nhiều nhất, và nhiều gấp mấy lần đường có ít nhất?

@@ -14,7 +14,7 @@ Hãy lấy các phụ gia ra khỏi một chai nước chanh, từng chất mộ
 Một chai nước chanh tự nghĩ ra có bốn phụ gia. Dưới mỗi chất ghi điều sẽ thay đổi nếu thiếu nó.
 :::
 
-Thiếu *acid* thì đồ uống nhạt và chỉ có ngọt. Nó cũng ít được bảo vệ hơn, như lát nữa bạn sẽ thấy. Thiếu *chất chống oxy hoá* thì oxygen trong chai tấn công mùi thơm và màu. Thiếu *phẩm màu* thì lưỡi không thấy có gì thay đổi, còn đồ uống trông như nước. Thiếu *chất bảo quản* thì ngày đầu không có gì thay đổi. Sau khi mở chai, một loại nấm men có thể bắt đầu, và một tế bào nấm men là đủ.
+Thiếu *acid* thì đồ uống nhạt và chỉ có ngọt. Nó cũng ít được bảo vệ hơn, như lát nữa bạn sẽ thấy. Thiếu *chất chống oxi hoá* thì oxygen trong chai tấn công mùi thơm và màu. Thiếu *phẩm màu* thì lưỡi không thấy có gì thay đổi, còn đồ uống trông như nước. Thiếu *chất bảo quản* thì ngày đầu không có gì thay đổi. Sau khi mở chai, một loại nấm men có thể bắt đầu, và một tế bào nấm men là đủ.
 
 Vậy một trong bốn chất làm việc cho mắt bạn, và bạn hoàn toàn có thể nói rằng mình không cần nó. Một chất khác làm việc cho sự an toàn của bạn, và để thùng rác cứ trống. Ủng hộ hay chống lại *phụ gia* nói chung thì không có mấy ý nghĩa. Mỗi chất có công việc của mình, và với mỗi chất bạn có thể hỏi mình có muốn công việc ấy không.
 
@@ -77,7 +77,7 @@ Hai công việc nữa bạn đã biết từ Chương 10. *Chất nhũ hoá* n�
 
 ## Hai mặt của nitrite {#sec:enm-nitrite}
 
-Trường hợp khó nhất đến sau cùng. Nitrite có trong giăm bông và trong nhiều loại xúc xích, với các con số E249 và E250. Ở đó nó làm hai việc. Nó làm chậm *Clostridium botulinum*, loài làm ra một trong những chất độc mạnh nhất mà người ta biết. Và nó nhả ra NO, chất này ngồi vào nguyên tử sắt của sắc tố đỏ và giữ cho giăm bông có màu hồng (@sec:rgo-states).
+Trường hợp khó nhất đến sau cùng. Nitrite có trong giăm bông và trong nhiều loại xúc xích, với các con số E249 và E250. Ở đó nó làm hai việc. Nó làm chậm *Clostridium botulinum*, loài làm ra một trong những chất độc mạnh nhất mà người ta biết. Và nó nhả ra NO, chất này gắn vào nguyên tử sắt của sắc tố đỏ và giữ cho giăm bông có màu hồng (@sec:rgo-states).
 
 ::: figure fig:enm-nitrite {fig=e3-13-two-sides-of-nitrite width=1}
 Nitrite làm gì trong một cây xúc xích của nhà máy: một mối nguy hiểm mà nó kìm lại, một màu mà nó làm ra, và một nhóm chất có thể sinh ra từ nó.

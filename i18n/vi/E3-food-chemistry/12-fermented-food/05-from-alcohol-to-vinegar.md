@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Có người quên đậy một chai rượu vang. Vài tuần sau, nó có mùi gắt, và một lớp màng mỏng màu xám nổi trên mặt. Chai đậy kín bên cạnh thì vẫn là rượu vang. Cái gì đã vào qua cổ chai?
 
-## Không khí làm, với người giúp việc {#sec:mbc-air-does-it}
+## Không khí làm, nhưng cần kẻ giúp {#sec:mbc-air-does-it}
 
-Oxygen đã vào. Nhưng oxygen thôi thì chưa đủ. Cồn và không khí có thể đứng cạnh nhau nhiều năm. Lớp màng trên rượu vang là nửa còn lại của câu trả lời. Đó là một lớp vi khuẩn, giữ với nhau bằng những sợi cellulose, và tên của nó là *con giấm* [@wikipediavinegar2026]. Những vi khuẩn ấy dùng cồn như các tế bào khác dùng đường, và chúng không sống được nếu thiếu oxygen [@romancamacho2023].
+Oxygen đã vào. Nhưng oxygen thôi thì chưa đủ. Cồn và không khí có thể ở cạnh nhau nhiều năm. Lớp màng trên rượu vang là nửa còn lại của câu trả lời. Đó là một lớp vi khuẩn, giữ với nhau bằng những sợi cellulose, và tên của nó là *con giấm* [@wikipediavinegar2026]. Những vi khuẩn ấy dùng cồn như các tế bào khác dùng đường, và chúng không sống được nếu thiếu oxygen [@romancamacho2023].
 
 ::: law law:mbc-vinegar (Một cồn, một oxygen, một acid) {evidence=lab:mbc-atom-cards lean="none: sự cân bằng nguyên tử, đếm trong bài thực hành"}
 $$ \ce{C2H5OH + O2 -> CH3COOH + H2O} $$ {#eq:mbc-vinegar}
@@ -21,7 +21,7 @@ Vi khuẩn giấm làm ra một phân tử acetic acid và một phân tử nư�
 Chúng làm việc đó qua hai bước, và mỗi bước lấy đi hai nguyên tử hydrogen [@romancamacho2023]. Trước hết là ethanal, rồi đến acid:
 
 ::: figure fig:mbc-alcohol-air {fig=e3-12-alcohol-meets-air width=1}
-Từ cồn đến acetic acid qua hai bước. Một enzyme lấy đi hai nguyên tử hydrogen, và còn lại ethanal. Ethanal nhận một phân tử nước, và enzyme thứ hai lấy đi hai nguyên tử nữa. Cuối cùng cả bốn nguyên tử nằm trên oxygen của không khí, thành nước. Con số dưới mỗi phân tử là số oxi hoá của nguyên tử carbon thay đổi.
+Từ cồn đến acetic acid qua hai bước. Một enzyme lấy đi hai nguyên tử hydrogen, và còn lại ethanal. Ethanal nhận một phân tử nước, và enzyme thứ hai lấy đi hai nguyên tử nữa. Cuối cùng cả bốn nguyên tử gắn với oxygen của không khí, thành nước. Con số dưới mỗi phân tử là số oxi hoá của nguyên tử carbon thay đổi.
 :::
 
 Nguyên tử carbon mang nhóm OH đi từ −1 qua +1 đến +3. Vậy nó nhường bốn electron. Một phân tử $\ce{O2}$ nhận bốn, và vì thế phương trình cần đúng một phân tử.
@@ -41,22 +41,22 @@ Không khí chứa 21 % oxygen theo thể tích, nên khoảng 100 L không khí
 
 $$ \mathrm{pH} \approx \tfrac12(\qty{4.76}{} - \lg \qty{0.833}{}) = \tfrac12(\qty{4.76}{} + \qty{0.08}{}) = \qty{2.4}{} . $$
 
-*Kiểm tra.* 38 g cồn trong một lít là 4,9 % theo thể tích. Một thứ đồ uống có 5 % cồn cho một thứ giấm có khoảng 5 % acid. Hai số ấy khớp nhau, và không phải là tình cờ: acid nặng hơn cồn 1,30 lần, còn cồn nhẹ hơn nước, bằng 0,79 lần nước.
+*Kiểm tra.* 38 g cồn trong một lít là 4,9 % theo thể tích. Một thứ đồ uống có 5 % cồn cho một thứ giấm có khoảng 5 % acid. Hai số ấy khớp nhau, và không phải là tình cờ: acid nặng hơn cồn 1,30 lần, còn khối lượng riêng của cồn chỉ bằng 0,79 lần của nước.
 :::
 
 21 lít oxygen là rất nhiều với một chất lỏng. Nước để ngoài không khí ở 25 °C giữ 8,26 mg oxygen trong một lít [@rounds2020]. Giấm cần $0{,}833 \times 32{,}0 = \qty{26.7}{g}$, nhiều hơn ba nghìn lần. Chừng ấy không thể lấy từ phần đã hoà tan. Nó phải vào từ phía trên, liên tục.
 
 ::: figure fig:mbc-layer {fig=e3-12-layer-on-the-wine width=1}
-Nơi công việc diễn ra. Vi khuẩn ngồi thành một lớp giữa không khí và chất lỏng. Oxygen đến từ trên, cồn đến từ dưới, và acid chìm xuống.
+Nơi công việc diễn ra. Vi khuẩn làm thành một lớp giữa không khí và chất lỏng. Oxygen đến từ trên, cồn đến từ dưới, và acid chìm xuống.
 :::
 
-Vì vậy vi khuẩn ngồi ở trên mặt. Ở đó chúng có cả hai thứ, không khí ở trên và cồn ở dưới. Đó cũng là lí do khiến cách làm cũ thì chậm. Trong những thùng gỗ nằm ngang, chỉ đầy một nửa, phải mất nhiều tháng. Trong nhà máy, một cái máy đánh những bọt không khí mịn vào chất lỏng, và một đến hai ngày là xong [@romancamacho2023; @wikipediavinegar2026]. Phương trình thì vẫn thế. Chỉ có bề mặt là lớn hơn.
+Vì vậy vi khuẩn sống ở trên mặt. Ở đó chúng có cả hai thứ, không khí ở trên và cồn ở dưới. Đó cũng là lí do cách làm cũ chậm. Trong những thùng gỗ nằm ngang, chỉ đầy một nửa, phải mất nhiều tháng. Trong nhà máy, một cái máy đánh những bọt không khí mịn vào chất lỏng, và một đến hai ngày là xong [@romancamacho2023; @wikipediavinegar2026]. Phương trình thì vẫn thế. Chỉ có bề mặt là lớn hơn.
 
-Và đó là lí do khiến người nấu bia giữ cho không khí ở ngoài. Bia đã có bọt thì được đóng kín, và oxygen không đến được với nó.
+Và đó là lí do người nấu bia không cho không khí vào. Bia đã có bọt thì được đóng kín, và oxygen không đến được với nó.
 
 ::: check chk:mbc-vinegar
 1. Một chai rượu vang còn một nửa và đậy bằng nút. Oxygen của 0,35 L không khí biến đổi được bao nhiêu gam cồn?
-2. Vì sao một lớp màng trên mặt chất lỏng làm việc nhanh hơn cũng những vi khuẩn ấy ở dưới đáy?
+2. Vì sao một lớp màng trên mặt chất lỏng làm việc nhanh hơn chính những vi khuẩn ấy khi chúng ở dưới đáy?
 3. Một loại giấm có 60 g acid trong một lít. Nó đã cần bao nhiêu mol oxygen?
 4. Giấm có phải do lên men mà ra không?
 :::
