@@ -72,9 +72,9 @@ Còn cái đĩa đựng xà phòng thì sao? Bánh xà phòng không phải là 
 
 ## Cách nhau bao xa? {#sec:pck-spacing}
 
-Một chồng tấm phẳng uống nước, và các tấm dạt ra xa nhau. Xa bao nhiêu? Nếu mỗi tấm có bề dày $t$ và chiếm phần $\varphi$ của thể tích, thì một tấm cùng phần nước của nó dày tất cả là
-$$ d = \frac{t}{\varphi} . $$ {#eq:pck-spacing}
-Với những tấm dày 3,0 nm, một số tròn do chúng tôi đặt ra, $d$ là 3,75 nm ở 80 phần trăm, 6,0 ở 50 và 15 ở 20 phần trăm.
+Một chồng tấm phẳng uống nước, và các tấm dạt ra xa nhau. Xa bao nhiêu? Nếu mỗi tấm có bề dày $t$ và chiếm phần $\varphi$ của thể tích, thì một tấm dày
+$$ d = \frac{t}{\varphi} $$ {#eq:pck-spacing}
+khi tính cả phần nước của nó. Với những tấm dày 3,0 nm, một số tròn do chúng tôi đặt ra, $d$ là 3,75 nm ở 80 phần trăm, 6,0 ở 50 và 15 ở 20 phần trăm.
 
 ::: figure fig:pck-spacing {fig=p8-09-spacing-with-water width=1}
 Khoảng cách từ tấm này đến tấm kia và từ que này đến que kia theo phần thể tích, tính ra. Các tấm dày 3,0 nm, còn các que có bán kính 1,9 nm. Các tấm rời xa nhau nhanh hơn.
