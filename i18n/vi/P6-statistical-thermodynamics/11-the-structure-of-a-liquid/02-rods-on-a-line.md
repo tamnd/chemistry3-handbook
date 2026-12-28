@@ -51,7 +51,7 @@ Ba cái que, và những gì que thứ ba làm được. Khi hai que đầu ch�
 
 ## Một hàng dài {#sec:rdf-long-line}
 
-Có một chỗ vướng. Hàng của ta có hai đầu. Ngay cả hai que không có que thứ ba cũng có các bước 2, 3, 4, … với 7, 6, 5, … cách, chỉ vì một cặp ngắn đặt vừa vào hàng ở nhiều chỗ hơn một cặp dài. Ta muốn một hàng dài đến mức hai đầu không còn đáng kể. Khi ấy ta so được với ngẫu nhiên, như ở Mục 1.
+Có một chỗ vướng. Hàng của ta có hai đầu. Ngay cả hai que không có que thứ ba cũng có các bước 2, 3, 4 và cứ thế tiếp, với 7, 6, 5 cách và ít dần, chỉ vì một cặp ngắn đặt vừa vào hàng ở nhiều chỗ hơn một cặp dài. Ta muốn một hàng dài đến mức hai đầu không còn đáng kể. Khi ấy ta so được với ngẫu nhiên, như ở Mục 1.
 
 Với một hàng như thế, phép đếm cũng ngắn như vậy. Lấy những que chiếm năm chỗ mỗi que. Trên 100 chỗ có 16 que, và 20 chỗ còn trống. Hãy đi sang phải từ cuối một que. Vật tiếp theo hoặc là một chỗ trống, hoặc là một que, và có 20 chỗ trống cho 16 que. Vậy nó là chỗ trống với khả năng $20/36 = 0{,}56$. Với vật sau nữa cũng thế. *Cứ mỗi khi bước dài thêm một chỗ, nó lại ít gặp đi theo cùng một thừa số, 0,56.* Bạn chứng minh điều này trong @exr:rdf-one-factor.
 
