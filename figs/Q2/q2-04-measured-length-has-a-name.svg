@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure q2-04-measured-length-has-a-name from figs/Q2/q2-04-measured-length-has-a-name.py, function drawing; fig:min-length-name -->
-<metadata id="m3-figure">{"name": "q2-04-measured-length-has-a-name", "source": "figs/Q2/q2-04-measured-length-has-a-name.py", "function": "drawing", "labels": ["fig:min-length-name"], "sha256": "3211833d17e72bb0ad310aa45b67fd1f975d0ebbb8e8aa3e82f016ba196ad71d", "kind": "graph", "alt": "A valley that is steep on the left and flat on the right, with a level a little above the bottom. A grey hill on the level shows where the nuclei are. Its middle lies to the right of the lowest point. Two dashed lines go down: the lowest point, 112.83 pm, and the mean over the swing, 113.09 pm for carbon monoxide."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-measured-length-has-a-name", "source": "figs/Q2/q2-04-measured-length-has-a-name.py", "function": "drawing", "labels": ["fig:min-length-name"], "sha256": "4292272810634fd0a8da1f052accccebc0af2168913dca9e7c31190a45cb533f", "kind": "graph", "alt": "A valley that is steep on the left and flat on the right, with a level a little above the bottom. A grey hill on the level shows where the nuclei are. Its middle lies to the right of the lowest point. Two dashed lines go down: the lowest point, 112.83 pm, and the mean over the swing, 113.09 pm for carbon monoxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

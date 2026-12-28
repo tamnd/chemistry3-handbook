@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="249.92pt" viewBox="0 0 386.72 249.92">
 <!-- figure q2-04-push-it-off-the-ridge from figs/Q2/q2-04-push-it-off-the-ridge.py, function chart; fig:min-push -->
-<metadata id="m3-figure">{"name": "q2-04-push-it-off-the-ridge", "source": "figs/Q2/q2-04-push-it-off-the-ridge.py", "function": "chart", "labels": ["fig:min-push"], "sha256": "ea1c8f4feaa3fb8ef679141c55574716e9ea0b4110a8b266f964f577b65cb61d", "kind": "graph", "alt": "Two graphs under each other against the number of the calculation, 1 to 13, and six small molecules above. The angle stays near 180 degrees at first, then falls faster and faster, overshoots, and ends at 104.6. The energy above the end stays near 146 kJ/mol for four calculations, falls to 22, jumps back to 143 and then goes to zero."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-push-it-off-the-ridge", "source": "figs/Q2/q2-04-push-it-off-the-ridge.py", "function": "chart", "labels": ["fig:min-push"], "sha256": "c40c22d788dd9ddd8d10754e3b2f2ae13acb5b7a33be5e9293a7d5f98b793919", "kind": "graph", "alt": "Two graphs under each other against the number of the calculation, 1 to 13, and six small molecules above. The angle stays near 180 degrees at first, then falls faster and faster, overshoots, and ends at 104.6. The energy above the end stays near 146 kJ/mol for four calculations, falls to 22, jumps back to 143 and then goes to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure q2-04-check-crawl-or-jump from figs/Q2/q2-04-check-crawl-or-jump.py, function chart; fig:min-check-crawl -->
-<metadata id="m3-figure">{"name": "q2-04-check-crawl-or-jump", "source": "figs/Q2/q2-04-check-crawl-or-jump.py", "function": "chart", "labels": ["fig:min-check-crawl"], "sha256": "0976cf23ebf14884cb48861503d31299e9e694e2976d98da99d41c9e6c48da9e", "kind": "graph", "alt": "Three small graphs of a walk seen across the valley against the number of the step. In A the walk is at the dashed bottom line after four steps and stays there. In B it comes near to it slowly, in about twenty steps. In C it reaches the line, then swings from side to side, and the swings grow until they stay the same."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-check-crawl-or-jump", "source": "figs/Q2/q2-04-check-crawl-or-jump.py", "function": "chart", "labels": ["fig:min-check-crawl"], "sha256": "5b6aaeca33ab57962f170da0489ab0c672ffe2c205cf6916e4ffb692db7d2982", "kind": "graph", "alt": "Three small graphs of a walk seen across the valley against the number of the step. In A the walk is at the dashed bottom line after four steps and stays there. In B it comes near to it slowly, in about twenty steps. In C it reaches the line, then swings from side to side, and the swings grow until they stay the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

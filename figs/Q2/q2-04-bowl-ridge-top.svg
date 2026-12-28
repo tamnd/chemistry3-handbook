@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure q2-04-bowl-ridge-top from figs/Q2/q2-04-bowl-ridge-top.py, function chart; fig:min-bowl-ridge-top -->
-<metadata id="m3-figure">{"name": "q2-04-bowl-ridge-top", "source": "figs/Q2/q2-04-bowl-ridge-top.py", "function": "chart", "labels": ["fig:min-bowl-ridge-top"], "sha256": "3b3c7b229a4ca00d2c1982b39730b4e193e35ac543e449bca7e515e7e1b2d668", "kind": "graph", "alt": "Three small curved lands in space with a black point in the middle. The first one is a bowl, and both lines through the point go up, green. The second one is a pass, and one line goes up, green, and one goes down, red. The third one is a top, and both lines go down, red."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-bowl-ridge-top", "source": "figs/Q2/q2-04-bowl-ridge-top.py", "function": "chart", "labels": ["fig:min-bowl-ridge-top"], "sha256": "d75a5897d42caaa022a66f888bf06cccf5437c318efbdfb4b52515a856d1d08b", "kind": "graph", "alt": "Three small curved lands in space with a black point in the middle. The first one is a bowl, and both lines through the point go up, green. The second one is a pass, and one line goes up, green, and one goes down, red. The third one is a top, and both lines go down, red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

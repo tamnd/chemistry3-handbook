@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure q2-04-price-of-a-slope from figs/Q2/q2-04-price-of-a-slope.py, function chart; fig:min-price-of-slope -->
-<metadata id="m3-figure">{"name": "q2-04-price-of-a-slope", "source": "figs/Q2/q2-04-price-of-a-slope.py", "function": "chart", "labels": ["fig:min-price-of-slope"], "sha256": "587c29536081dd6cde1a68d9acfd4a12da3d7e889499eedd42a0819afd38f7cf", "kind": "graph", "alt": "Four groups of three bars with powers of ten: ethanol and butane, each with the sets STO-3G and cc-pVDZ. The grey bar, one energy, and the blue bar, all slopes, have about the same length. The red bar, all slopes by differences of energies, is 54 times as long as the grey one for ethanol and 84 times for butane."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-price-of-a-slope", "source": "figs/Q2/q2-04-price-of-a-slope.py", "function": "chart", "labels": ["fig:min-price-of-slope"], "sha256": "512eee2cbe497742a86171af83869e147cde592e1d588b25ce4076fb4005ceb0", "kind": "graph", "alt": "Four groups of three bars with powers of ten: ethanol and butane, each with the sets STO-3G and cc-pVDZ. The grey bar, one energy, and the blue bar, all slopes, have about the same length. The red bar, all slopes by differences of energies, is 54 times as long as the grey one for ethanol and 84 times for butane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

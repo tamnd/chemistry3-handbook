@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure q2-04-three-views-forces from figs/Q2/q2-04-three-views-forces.py, function views; fig:min-three-views -->
-<metadata id="m3-figure">{"name": "q2-04-three-views-forces", "source": "figs/Q2/q2-04-three-views-forces.py", "function": "views", "labels": ["fig:min-three-views"], "sha256": "a0be8c977087c54c7c8b2c2095999d1796db54234f4d90d6a2c2de61940b79c6", "kind": "three-views", "alt": "Three pictures side by side. Left, a model of water made of three balls and two springs, pressed together between a thumb and a finger. Middle, a water molecule with long bonds, and an arrow at each atom. Right, a card with nine numbers, three for each atom."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-three-views-forces", "source": "figs/Q2/q2-04-three-views-forces.py", "function": "views", "labels": ["fig:min-three-views"], "sha256": "c4cf6c0542a2e2abd59554189a1b1367aa2c479e4ce5afcef4ab023f741a2c04", "kind": "three-views", "alt": "Three pictures side by side. Left, a model of water made of three balls and two springs, pressed together between a thumb and a finger. Middle, a water molecule with long bonds, and an arrow at each atom. Right, a card with nine numbers, three for each atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

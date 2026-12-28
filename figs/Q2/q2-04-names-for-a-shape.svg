@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure q2-04-names-for-a-shape from figs/Q2/q2-04-names-for-a-shape.py, function drawing; fig:min-names -->
-<metadata id="m3-figure">{"name": "q2-04-names-for-a-shape", "source": "figs/Q2/q2-04-names-for-a-shape.py", "function": "drawing", "labels": ["fig:min-names"], "sha256": "39288a2f3977a80395f3625d47855a0757a895cb6a5fde0b31b59ba916a6049a", "kind": "drawing", "alt": "Ethanol drawn flat three times. In the first drawing the eight bonds are blue. In the second one the two carbon atoms carry the number 6 and the oxygen atom the number 1 for their angles. In the third one a round arrow at the C-C bond carries the number 9 and one at the C-O bond the number 3."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-names-for-a-shape", "source": "figs/Q2/q2-04-names-for-a-shape.py", "function": "drawing", "labels": ["fig:min-names"], "sha256": "db67beea0c1cee7f725e348b0ef65dd626dd7f9e17692c3f8922df7cc3c18f25", "kind": "drawing", "alt": "Ethanol drawn flat three times. In the first drawing the eight bonds are blue. In the second one the two carbon atoms carry the number 6 and the oxygen atom the number 1 for their angles. In the third one a round arrow at the C-C bond carries the number 9 and one at the C-O bond the number 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

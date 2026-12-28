@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-04-parabola-that-fits from figs/Q2/q2-04-parabola-that-fits.py, function chart; fig:min-parabola -->
-<metadata id="m3-figure">{"name": "q2-04-parabola-that-fits", "source": "figs/Q2/q2-04-parabola-that-fits.py", "function": "chart", "labels": ["fig:min-parabola"], "sha256": "dfb433aa9f2b83eaee1a69b89a7baacbc05fad9086d8ef478dc6a3f7f8509c46", "kind": "graph", "alt": "A curve of the energy against the bond length from 84 to 118 pm, with its lowest place at 94.6 pm. A dashed parabola touches it at 100 pm and has its own lowest place at 93.5 pm. Away from 100 pm the two part: on the right the parabola rises faster, on the left the curve does."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-parabola-that-fits", "source": "figs/Q2/q2-04-parabola-that-fits.py", "function": "chart", "labels": ["fig:min-parabola"], "sha256": "8c8f9f430e35ba7bf0ac603ececb55f2e164b30640b966c79a0d62de20164f28", "kind": "graph", "alt": "A curve of the energy against the bond length from 84 to 118 pm, with its lowest place at 94.6 pm. A dashed parabola touches it at 100 pm and has its own lowest place at 93.5 pm. Away from 100 pm the two part: on the right the parabola rises faster, on the left the curve does."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

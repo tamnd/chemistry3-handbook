@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure q2-04-one-jump-if-it-is-a-bowl from figs/Q2/q2-04-one-jump-if-it-is-a-bowl.py, function chart; fig:min-one-jump -->
-<metadata id="m3-figure">{"name": "q2-04-one-jump-if-it-is-a-bowl", "source": "figs/Q2/q2-04-one-jump-if-it-is-a-bowl.py", "function": "chart", "labels": ["fig:min-one-jump"], "sha256": "4b801bb386d5991e8be54a5dea1cd55cb7095924c030f65be7e5ca52bc0af07d", "kind": "graph", "alt": "The bottom of the left valley, enlarged. The lines of equal height are long narrow ellipses that lie aslant. From one start a short green line goes a small part of the way along the valley, and a long blue arrow ends at the lowest place."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-one-jump-if-it-is-a-bowl", "source": "figs/Q2/q2-04-one-jump-if-it-is-a-bowl.py", "function": "chart", "labels": ["fig:min-one-jump"], "sha256": "29ce18a45e5430d0b349dea1efa86023928eedb1acd0b3d067986ca48ad68005", "kind": "graph", "alt": "The bottom of the left valley, enlarged. The lines of equal height are long narrow ellipses that lie aslant. From one start a short green line goes a small part of the way along the valley, and a long blue arrow ends at the lowest place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

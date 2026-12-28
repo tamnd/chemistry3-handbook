@@ -177,7 +177,15 @@ Error is computed minus measured. For (c) sort the bonds into those with a hydro
 :::
 
 ::: solution exr:min-mean-error
-{{SOLMEAN}}
+*(a)* The other seven errors have the mean −1.7 pm. So you foretell $120.75 - 1.70 = \qty{119.05}{pm}$. The run gives 115.17, and you miss by 3.9 pm.
+
+*(b)* Without $\ce{H2}$ the mean is −2.4 pm. You foretell $74.14 - 2.41 = \qty{71.74}{pm}$, and the run gives 73.51. The miss is 1.8 pm, half as large, and it goes the other way.
+
+*(c)* Bonds with a hydrogen atom have errors from −0.4 to −1.6, with a mean of −0.9 pm. Bonds between two heavier atoms have −2.5 to −5.6, with a mean of −3.5 pm. A bond of several electron pairs is hard for one determinant, and here all four bonds of the second group are double or triple. So the kind of atom and the number of pairs are mixed in this list. You cannot say which of the two makes the groups. A single bond between heavier atoms, such as the one in $\ce{F2}$ or $\ce{C2H6}$, would tell you.
+
+*(d)* "After the correction, a bond that was not in the table was still off by 1.8 pm in one test and by 3.9 pm in another. Expect an error of a few pm, and more for a bond of a kind that the table does not have."
+
+*(e)* For B3LYP the mean of the other seven is 0.1 pm for $\ce{O2}$ and 0.0 for $\ce{H2}$. The misses are 0.4 and 0.3 pm. They are small because the method is good, and not because the mean helps: a correction by zero changes nothing. The groups of (c) do help here. With hydrogen the mean is +0.4 pm, without it −0.4 pm.
 :::
 
 ::: hint exr:min-ridge-start

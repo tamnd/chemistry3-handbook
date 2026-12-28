@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-04-when-to-stop from figs/Q2/q2-04-when-to-stop.py, function chart; fig:min-when-to-stop -->
-<metadata id="m3-figure">{"name": "q2-04-when-to-stop", "source": "figs/Q2/q2-04-when-to-stop.py", "function": "chart", "labels": ["fig:min-when-to-stop"], "sha256": "fac537395b9b23ac7d802626b09054e596033804091a7c3aeeaf96917bb9d94a", "kind": "graph", "alt": "A graph with powers of ten against the number of the calculation, 1 to 9. The largest slope falls from 0.2 and passes its dashed mark at calculation 8. The change of the energy falls from 0.06 and passes its mark at calculation 9."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-when-to-stop", "source": "figs/Q2/q2-04-when-to-stop.py", "function": "chart", "labels": ["fig:min-when-to-stop"], "sha256": "2a7bdd6cfa4cba702ec35946658c4e61f1a527fec954cad188c4b5658e655fe0", "kind": "graph", "alt": "A graph with powers of ten against the number of the calculation, 1 to 9. The largest slope falls from 0.2 and passes its dashed mark at calculation 8. The change of the energy falls from 0.06 and passes its mark at calculation 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

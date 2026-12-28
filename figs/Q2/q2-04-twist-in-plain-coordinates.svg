@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure q2-04-twist-in-plain-coordinates from figs/Q2/q2-04-twist-in-plain-coordinates.py, function drawing; fig:min-twist-plain -->
-<metadata id="m3-figure">{"name": "q2-04-twist-in-plain-coordinates", "source": "figs/Q2/q2-04-twist-in-plain-coordinates.py", "function": "drawing", "labels": ["fig:min-twist-plain"], "sha256": "75044ddc56b47c413199dc9c35f49d52cba16ffb8b074134f9cf812c5bf23cc7", "kind": "drawing", "alt": "Ethanol, seen along its C-C bond. The three hydrogen atoms of the methyl group stand on a circle. Blue arcs lead them round by 60 degrees, and straight red arrows cut across inside the circle. On the right the bond in the middle of the way: 110 pm on the arc, and 97 pm on the straight way."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-twist-in-plain-coordinates", "source": "figs/Q2/q2-04-twist-in-plain-coordinates.py", "function": "drawing", "labels": ["fig:min-twist-plain"], "sha256": "54ceae1392a060008dd71f7c6769d66e8d862fe65b51c683122f0a6b8574bc67", "kind": "drawing", "alt": "Ethanol, seen along its C-C bond. The three hydrogen atoms of the methyl group stand on a circle. Blue arcs lead them round by 60 degrees, and straight red arrows cut across inside the circle. On the right the bond in the middle of the way: 110 pm on the arc, and 97 pm on the straight way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

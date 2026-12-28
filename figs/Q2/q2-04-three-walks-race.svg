@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-04-three-walks-race from figs/Q2/q2-04-three-walks-race.py, function chart; fig:min-race -->
-<metadata id="m3-figure">{"name": "q2-04-three-walks-race", "source": "figs/Q2/q2-04-three-walks-race.py", "function": "chart", "labels": ["fig:min-race"], "sha256": "6a84f8547d85afdc4f771621939ff39a1133ef8a45d51b912dfd19ed2e2e3f7c", "kind": "graph", "alt": "A graph of the height above the end against the number of the step, with a factor of 100 between the lines of the grid. The walk that learns falls like a stone and ends after 9 steps. The search along the line ends after 53 steps, and the fixed factor goes down on a straight line to 160 steps."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-three-walks-race", "source": "figs/Q2/q2-04-three-walks-race.py", "function": "chart", "labels": ["fig:min-race"], "sha256": "e68588d27727451e2c579b0390c00e595c9980f744420ce348a4163083aee903", "kind": "graph", "alt": "A graph of the height above the end against the number of the step, with a factor of 100 between the lines of the grid. The walk that learns falls like a stone and ends after 9 steps. The search along the line ends after 53 steps, and the fixed factor goes down on a straight line to 160 steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

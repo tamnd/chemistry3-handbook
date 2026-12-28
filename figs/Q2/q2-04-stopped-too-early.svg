@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure q2-04-stopped-too-early from figs/Q2/q2-04-stopped-too-early.py, function chart; fig:min-too-early -->
-<metadata id="m3-figure">{"name": "q2-04-stopped-too-early", "source": "figs/Q2/q2-04-stopped-too-early.py", "function": "chart", "labels": ["fig:min-too-early"], "sha256": "00d2f79098d3a84302ea63ccbafe3a3c0cee7a559b169ae600688d5979a5943f", "kind": "graph", "alt": "A graph of the energy above the end against the number of the calculation, 1 to 37. The energy falls fast to 1 kJ/mol and then slowly. A red mark at calculation 9 stands at 0.7 kJ/mol, and a green mark at calculation 37 stands at zero."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-stopped-too-early", "source": "figs/Q2/q2-04-stopped-too-early.py", "function": "chart", "labels": ["fig:min-too-early"], "sha256": "59ebfc44160c78ef7680be4436f4403194f33c6ea9ddd436cef6481d28f873a4", "kind": "graph", "alt": "A graph of the energy above the end against the number of the calculation, 1 to 37. The energy falls fast to 1 kJ/mol and then slowly. A red mark at calculation 9 stands at 0.7 kJ/mol, and a green mark at calculation 37 stands at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

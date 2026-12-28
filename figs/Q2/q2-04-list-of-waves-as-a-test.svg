@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-04-list-of-waves-as-a-test from figs/Q2/q2-04-list-of-waves-as-a-test.py, function chart; fig:min-list-of-waves -->
-<metadata id="m3-figure">{"name": "q2-04-list-of-waves-as-a-test", "source": "figs/Q2/q2-04-list-of-waves-as-a-test.py", "function": "chart", "labels": ["fig:min-list-of-waves"], "sha256": "1e3f62bfd8779906716dd38a61cec4300962a2c374d1aada0a85c6427aed42e5", "kind": "graph", "alt": "Three rows over one axis from minus 2000 to 5000. Bent water has three blue marks at 1776, 4113 and 4212. Flat ammonia has a red mark at minus 972 and five blue ones from 1668 to 4036. Straight water has two red marks together at minus 1769 and two blue ones at 4285 and 4702."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-list-of-waves-as-a-test", "source": "figs/Q2/q2-04-list-of-waves-as-a-test.py", "function": "chart", "labels": ["fig:min-list-of-waves"], "sha256": "0622eb3983a95aa1581d3ca230765783a2c84922e3f70305b84cb5d32ff2a882", "kind": "graph", "alt": "Three rows over one axis from minus 2000 to 5000. Bent water has three blue marks at 1776, 4113 and 4212. Flat ammonia has a red mark at minus 972 and five blue ones from 1668 to 4036. Straight water has two red marks together at minus 1769 and two blue ones at 4285 and 4702."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-04-why-too-short from figs/Q2/q2-04-why-too-short.py, function chart; fig:min-too-short -->
-<metadata id="m3-figure">{"name": "q2-04-why-too-short", "source": "figs/Q2/q2-04-why-too-short.py", "function": "chart", "labels": ["fig:min-too-short"], "sha256": "5891e0e53e03b6000444e7195d9f452f76853ddeb79950433321350cb0070632", "kind": "graph", "alt": "A graph of the energy above the lowest point against the distance of two hydrogen atoms from 50 to 200 pm. Both curves nearly agree on the left wall. On the right the curve of one determinant rises faster and is 150 kJ/mol higher at 200 pm. A small window shows the two lowest points, 73.4 and 74.3 pm."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-why-too-short", "source": "figs/Q2/q2-04-why-too-short.py", "function": "chart", "labels": ["fig:min-too-short"], "sha256": "99f5d06d10bbb374a4656d51aa58f38889421e805d7e3d1639a1410b1e37ae10", "kind": "graph", "alt": "A graph of the energy above the lowest point against the distance of two hydrogen atoms from 50 to 200 pm. Both curves nearly agree on the left wall. On the right the curve of one determinant rises faster and is 150 kJ/mol higher at 200 pm. A small window shows the two lowest points, 73.4 and 74.3 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

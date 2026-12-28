@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q2-04-map-of-the-test-surface from figs/Q2/q2-04-map-of-the-test-surface.py, function chart; fig:min-map -->
-<metadata id="m3-figure">{"name": "q2-04-map-of-the-test-surface", "source": "figs/Q2/q2-04-map-of-the-test-surface.py", "function": "chart", "labels": ["fig:min-map"], "sha256": "dc0934c56fba037eb471e97972de172f6db05054d479b7adb7a0269b8082cff2", "kind": "graph", "alt": "A map with lines of equal height. A long deep valley lies aslant at the upper left, with its lowest place at minus 146.7. At the lower right is a second valley, minus 108.2, and a shallow one, minus 80.8, lies between them. Two crosses mark the passes: a high one between the left and the middle valley, and a low one between the middle and the right valley."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-map-of-the-test-surface", "source": "figs/Q2/q2-04-map-of-the-test-surface.py", "function": "chart", "labels": ["fig:min-map"], "sha256": "7701d5b7e4b95b3a5cf23838bae6b564c4366eb08753a6be05ec1788103cb491", "kind": "graph", "alt": "A map with lines of equal height. A long deep valley lies aslant at the upper left, with its lowest place at minus 146.7. At the lower right is a second valley, minus 108.2, and a shallow one, minus 80.8, lies between them. Two crosses mark the passes: a high one between the left and the middle valley, and a low one between the middle and the right valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

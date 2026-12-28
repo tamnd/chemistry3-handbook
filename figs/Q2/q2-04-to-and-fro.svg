@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-04-to-and-fro from figs/Q2/q2-04-to-and-fro.py, function chart; fig:min-to-and-fro -->
-<metadata id="m3-figure">{"name": "q2-04-to-and-fro", "source": "figs/Q2/q2-04-to-and-fro.py", "function": "chart", "labels": ["fig:min-to-and-fro"], "sha256": "6f2dd2231263b31c2b479e3f3dbdf0712c19bcd20c1a657cf4b728eb84dca854", "kind": "graph", "alt": "Two enlarged maps of the left valley, a long narrow bowl that lies aslant. On the left map the walk with the factor 0.0002 creeps along the bottom in short steps. On the right map the walk with the factor 0.0006 comes to the lowest place and then jumps across the valley. The jumps grow, and in the end it goes to and fro between two sides."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-to-and-fro", "source": "figs/Q2/q2-04-to-and-fro.py", "function": "chart", "labels": ["fig:min-to-and-fro"], "sha256": "212ecbb852df4a76b2a102024a07933219f2ebb7b009b884a453c25dbe7d5122", "kind": "graph", "alt": "Two enlarged maps of the left valley, a long narrow bowl that lies aslant. On the left map the walk with the factor 0.0002 creeps along the bottom in short steps. On the right map the walk with the factor 0.0006 comes to the lowest place and then jumps across the valley. The jumps grow, and in the end it goes to and fro between two sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q2-04-five-starts-three-valleys from figs/Q2/q2-04-five-starts-three-valleys.py, function chart; fig:min-five-starts -->
-<metadata id="m3-figure">{"name": "q2-04-five-starts-three-valleys", "source": "figs/Q2/q2-04-five-starts-three-valleys.py", "function": "chart", "labels": ["fig:min-five-starts"], "sha256": "df69c4504b8ef81b9b6960e9ae1080997d8cbd98a7583def5c723e89c9b3e6b8", "kind": "graph", "alt": "The map of the test surface with five walks. The walks from A and B, drawn blue, end in the left valley. The walk from C, brown, ends in the middle valley, although C lies beside A. The walks from D and E, green, end in the right valley."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-five-starts-three-valleys", "source": "figs/Q2/q2-04-five-starts-three-valleys.py", "function": "chart", "labels": ["fig:min-five-starts"], "sha256": "950c7106376b769290b86c629c49f75e5d577ee7099b947e9944690f9317a6ef", "kind": "graph", "alt": "The map of the test surface with five walks. The walks from A and B, drawn blue, end in the left valley. The walk from C, brown, ends in the middle valley, although C lies beside A. The walks from D and E, green, end in the right valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

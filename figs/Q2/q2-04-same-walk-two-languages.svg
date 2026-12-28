@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-04-same-walk-two-languages from figs/Q2/q2-04-same-walk-two-languages.py, function chart; fig:min-two-languages -->
-<metadata id="m3-figure">{"name": "q2-04-same-walk-two-languages", "source": "figs/Q2/q2-04-same-walk-two-languages.py", "function": "chart", "labels": ["fig:min-two-languages"], "sha256": "dac0a804150c9a4291f09883845087d57a4e5b462bea515c5b7532668780db3e", "kind": "graph", "alt": "Two graphs of the energy above the end against the number of the calculation, with powers of ten. For ethanol the walk with internal names is below 1 kJ/mol after 4 calculations and the two plain ones after 7 and 10. For butane the walk with internal names is there after 8 calculations, and the plain walks after 31 and 32."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-same-walk-two-languages", "source": "figs/Q2/q2-04-same-walk-two-languages.py", "function": "chart", "labels": ["fig:min-two-languages"], "sha256": "50703a47444791e9a6eb603fe462aec155c711daa698e8b75e69bfa541cd3193", "kind": "graph", "alt": "Two graphs of the energy above the end against the number of the calculation, with powers of ten. For ethanol the walk with internal names is below 1 kJ/mol after 4 calculations and the two plain ones after 7 and 10. For butane the walk with internal names is there after 8 calculations, and the plain walks after 31 and 32."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

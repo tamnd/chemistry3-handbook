@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure q2-04-check-two-slopes-one-bend from figs/Q2/q2-04-check-two-slopes-one-bend.py, function chart; fig:min-check-two-slopes -->
-<metadata id="m3-figure">{"name": "q2-04-check-two-slopes-one-bend", "source": "figs/Q2/q2-04-check-two-slopes-one-bend.py", "function": "chart", "labels": ["fig:min-check-two-slopes"], "sha256": "4baa5696fcff1bb1c35e6a02bafc2a03ebbdd0e65f5f427d97d1a9de5b485c77", "kind": "graph", "alt": "A line with the numbers 0 to 4. At the place 1.0 a short steep piece goes down to the right, with the words slope minus 12. At the place 3.0 a short flatter piece goes up to the right, with the words slope plus 4."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-check-two-slopes-one-bend", "source": "figs/Q2/q2-04-check-two-slopes-one-bend.py", "function": "chart", "labels": ["fig:min-check-two-slopes"], "sha256": "13e49e60ee86ce1adbe4bf6f6bb3f25bedfbf7d0e2c7310022343f827ef4dd11", "kind": "graph", "alt": "A line with the numbers 0 to 4. At the place 1.0 a short steep piece goes down to the right, with the words slope minus 12. At the place 3.0 a short flatter piece goes up to the right, with the words slope plus 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

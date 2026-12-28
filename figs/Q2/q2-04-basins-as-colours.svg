@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.36pt" height="253.86pt" viewBox="0 0 371.36 253.86">
 <!-- figure q2-04-basins-as-colours from figs/Q2/q2-04-basins-as-colours.py, function chart; fig:min-basins -->
-<metadata id="m3-figure">{"name": "q2-04-basins-as-colours", "source": "figs/Q2/q2-04-basins-as-colours.py", "function": "chart", "labels": ["fig:min-basins"], "sha256": "f81735c34db23cc23b313bd7b87475950156b89861ed4a532d0a7dadcd930282", "kind": "graph", "alt": "The map of the test surface as a mosaic of 2475 small squares. Blue squares, half of all, fill the upper part and end in the left valley. Brown ones fill a broad band from the lower left through the middle. Green ones fill the lower right. The brown area lies between the other two and reaches far to the upper right."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-basins-as-colours", "source": "figs/Q2/q2-04-basins-as-colours.py", "function": "chart", "labels": ["fig:min-basins"], "sha256": "8ecd92aa07b40297ac12b2be705750c8aa03e66e8a3e328eab13a9bc5f923c16", "kind": "graph", "alt": "The map of the test surface as a mosaic of 2475 small squares. Blue squares, half of all, fill the upper part and end in the left valley. Brown ones fill a broad band from the lower left through the middle. Green ones fill the lower right. The brown area lies between the other two and reaches far to the upper right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

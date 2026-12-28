@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure q2-04-choose-the-step from figs/Q2/q2-04-choose-the-step.py, function chart; fig:min-choose-the-step -->
-<metadata id="m3-figure">{"name": "q2-04-choose-the-step", "source": "figs/Q2/q2-04-choose-the-step.py", "function": "chart", "labels": ["fig:min-choose-the-step"], "sha256": "35d1f70b1bfe4faaff160a02f7e20395bb08437dad1663b11ea11cc9d8bde418", "kind": "graph", "alt": "Three maps of the left valley with a walk from the same start. With the factor 0.0001 the walk creeps to the lowest place in many small steps. With 0.0004 it jumps from side to side and arrives. With 0.0006 it jumps to and fro over the valley and never arrives."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-choose-the-step", "source": "figs/Q2/q2-04-choose-the-step.py", "function": "chart", "labels": ["fig:min-choose-the-step"], "sha256": "d6de6d577be42e63470189ff63dae1bed859f6bea516c236bab791535113d1b5", "kind": "graph", "alt": "Three maps of the left valley with a walk from the same start. With the factor 0.0001 the walk creeps to the lowest place in many small steps. With 0.0004 it jumps from side to side and arrives. With 0.0006 it jumps to and fro over the valley and never arrives."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

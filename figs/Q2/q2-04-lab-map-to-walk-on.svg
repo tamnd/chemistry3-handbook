@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.91pt" height="255.62pt" viewBox="0 0 373.91 255.62">
 <!-- figure q2-04-lab-map-to-walk-on from figs/Q2/q2-04-lab-map-to-walk-on.py, function chart; fig:min-lab-sheet -->
-<metadata id="m3-figure">{"name": "q2-04-lab-map-to-walk-on", "source": "figs/Q2/q2-04-lab-map-to-walk-on.py", "function": "chart", "labels": ["fig:min-lab-sheet"], "sha256": "5309822ffae67a59b5b83244d3f0cbf135f54a3cb4fc467d17d144ca8ad59730", "kind": "graph", "alt": "A sheet of 20 by 20 fields, with the letters A to T along the top and the numbers 1 to 20 at the side. Each field has a height, from minus 146 to some hundreds, and a small red arrow to the neighbour that lies downhill."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-lab-map-to-walk-on", "source": "figs/Q2/q2-04-lab-map-to-walk-on.py", "function": "chart", "labels": ["fig:min-lab-sheet"], "sha256": "be6ff30a308e04e73318044c5fffb3f3ade8888ac69c67e810a37d9c0dcceb7c", "kind": "graph", "alt": "A sheet of 20 by 20 fields, with the letters A to T along the top and the numbers 1 to 20 at the side. Each field has a height, from minus 146 to 792, and a small brown arrow to the neighbour that lies downhill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

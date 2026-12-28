@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure q2-04-forces-sum-to-zero from figs/Q2/q2-04-forces-sum-to-zero.py, function drawing; fig:min-forces-sum -->
-<metadata id="m3-figure">{"name": "q2-04-forces-sum-to-zero", "source": "figs/Q2/q2-04-forces-sum-to-zero.py", "function": "drawing", "labels": ["fig:min-forces-sum"], "sha256": "5a44fa8e64b8a015f0bc80b372555517bfbb067215a027019f6d546a50c87829", "kind": "drawing", "alt": "Left, the water molecule with three arrows, red at the oxygen atom, blue at the first hydrogen atom and green at the second one. Right, the same three arrows, each beginning where the one before it ends. They form a closed, thin triangle."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-forces-sum-to-zero", "source": "figs/Q2/q2-04-forces-sum-to-zero.py", "function": "drawing", "labels": ["fig:min-forces-sum"], "sha256": "22d1616103b807430a0d6315f9f6795d28917f9004cd856ee2cc0891ca574cc8", "kind": "drawing", "alt": "Left, the water molecule with three arrows, red at the oxygen atom, blue at the first hydrogen atom and green at the second one. Right, the same three arrows, each beginning where the one before it ends. They form a closed, thin triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

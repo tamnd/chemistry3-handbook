@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-04-where-newton-goes-wrong from figs/Q2/q2-04-where-newton-goes-wrong.py, function chart; fig:min-newton-wrong -->
-<metadata id="m3-figure">{"name": "q2-04-where-newton-goes-wrong", "source": "figs/Q2/q2-04-where-newton-goes-wrong.py", "function": "chart", "labels": ["fig:min-newton-wrong"], "sha256": "8e0459d1a873c1f690184cc565f1a60fa29a0a8b97072251183eac566f5ba768", "kind": "graph", "alt": "A piece of the map between the left and the middle valley. From one start a red walk goes a short way up to the high pass, marked with a cross, and stays there. A blue walk leaves the same start in the other direction and ends in the middle valley."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-where-newton-goes-wrong", "source": "figs/Q2/q2-04-where-newton-goes-wrong.py", "function": "chart", "labels": ["fig:min-newton-wrong"], "sha256": "d411cdea94fb5e7004fb24755b275d234bbb32f307b25c19e2f476b39a06eb3b", "kind": "graph", "alt": "A piece of the map between the left and the middle valley. From one start a red walk goes a short way up to the high pass, marked with a cross, and stays there. A blue walk leaves the same start in the other direction and ends in the middle valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

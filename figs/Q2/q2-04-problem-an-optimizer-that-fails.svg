@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure q2-04-problem-an-optimizer-that-fails from figs/Q2/q2-04-problem-an-optimizer-that-fails.py, function drawing; fig:min-problem-output -->
-<metadata id="m3-figure">{"name": "q2-04-problem-an-optimizer-that-fails", "source": "figs/Q2/q2-04-problem-an-optimizer-that-fails.py", "function": "drawing", "labels": ["fig:min-problem-output"], "sha256": "e46488553e690c24ced5dcd3cc0939eb561d7424a9261a3c48038039d3fb23a3", "kind": "drawing", "alt": "A table of the calculations 53 to 60. The change of the energy is about plus or minus 7.5 millionths of a hartree, with the sign changing each time, and the mark is 1.0. The mean slope is about 1.2 with mark 3.0 and the largest 3.8 with mark 4.5. The mean step is 0.9 pm with mark 0.12 and the largest 3.1 pm with mark 0.18."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-problem-an-optimizer-that-fails", "source": "figs/Q2/q2-04-problem-an-optimizer-that-fails.py", "function": "drawing", "labels": ["fig:min-problem-output"], "sha256": "91bdcc03559f2defda721b8f8c1485fd4e91662312c539bc9c7ffab891ab6cb7", "kind": "drawing", "alt": "A table of the calculations 53 to 60. The change of the energy is about plus or minus 7.5 millionths of a hartree, with the sign changing each time, and the mark is 1.0. The mean slope is about 1.2 with mark 3.0 and the largest 3.8 with mark 4.5. The mean step is 0.9 pm with mark 0.12 and the largest 3.1 pm with mark 0.18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-04-problem-which-walk from figs/Q2/q2-04-problem-which-walk.py, function chart; fig:min-problem-walks -->
-<metadata id="m3-figure">{"name": "q2-04-problem-which-walk", "source": "figs/Q2/q2-04-problem-which-walk.py", "function": "chart", "labels": ["fig:min-problem-walks"], "sha256": "b86bed1a969cd0a411ca8b97b8334bd440367abaf784c5f4fdbb62367d7c8530", "kind": "graph", "alt": "Three small maps of the left valley with one walk each. Walk 1 goes in many short pieces with a right angle at each corner. Walk 2 has 9 steps, long and short ones, that turn smoothly into the valley. Walk 3 is a chain of points that lie close together along the bottom of the valley."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-problem-which-walk", "source": "figs/Q2/q2-04-problem-which-walk.py", "function": "chart", "labels": ["fig:min-problem-walks"], "sha256": "e10cfa8a3d3eb566bba4786c93f02ddb1018ba78c5addf8fe26c3fb197c948aa", "kind": "graph", "alt": "Three small maps of the left valley with one walk each. Walk 1 goes to and fro in many short pieces, with a sharp corner after each. Walk 2 has 9 steps, long and short ones, that turn smoothly into the valley. Walk 3 is a chain of points that lie close together along the bottom of the valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

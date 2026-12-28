@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure q2-04-curvature-matrix-of-water from figs/Q2/q2-04-curvature-matrix-of-water.py, function drawing; fig:min-matrix -->
-<metadata id="m3-figure">{"name": "q2-04-curvature-matrix-of-water", "source": "figs/Q2/q2-04-curvature-matrix-of-water.py", "function": "drawing", "labels": ["fig:min-matrix"], "sha256": "b7792ddd9158af4a32d9e5bee8e437a8ed4ee70826a71ccaece76e6391a42be5", "kind": "drawing", "alt": "Nine rows and nine columns of squares for the coordinates x, y and z of the atoms O, H1 and H2. Dark blue squares lie on the diagonal for x and y of the oxygen atom and for x of H1. Red squares join the oxygen atom to H1 and H2. The rows and columns for z are white."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-curvature-matrix-of-water", "source": "figs/Q2/q2-04-curvature-matrix-of-water.py", "function": "drawing", "labels": ["fig:min-matrix"], "sha256": "fa0a9bc8d8157ffa0e653482eccae5f020638c5a9cfedf743fbf1edcc0a3ae3b", "kind": "drawing", "alt": "Nine rows and nine columns of squares for the coordinates x, y and z of the atoms O, H1 and H2. Dark blue squares lie on the diagonal for x and y of the oxygen atom for x of H1 and for y of H2. Red squares join the oxygen atom to H1 and H2. The rows and columns for z are white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

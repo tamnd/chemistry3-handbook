@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.78pt" height="205.47pt" viewBox="0 0 367.78 205.47">
 <!-- figure q2-04-slope-as-a-difference from figs/Q2/q2-04-slope-as-a-difference.py, function chart; fig:min-slope-difference -->
-<metadata id="m3-figure">{"name": "q2-04-slope-as-a-difference", "source": "figs/Q2/q2-04-slope-as-a-difference.py", "function": "chart", "labels": ["fig:min-slope-difference"], "sha256": "c9434c0782ac08548cbab08998f50d0964525d534f33aefce884a3d2b333c811", "kind": "graph", "alt": "Left, a curve of the energy against the length of one O-H bond, with a lowest place near 95 pm. A small box marks the piece from 97 to 103 pm. Right, this piece enlarged: two points at 98 and 102 pm with a straight line through them, and a triangle with the sides 4 pm and 0.00395 hartree."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-slope-as-a-difference", "source": "figs/Q2/q2-04-slope-as-a-difference.py", "function": "chart", "labels": ["fig:min-slope-difference"], "sha256": "c9deaa6688ba1c6cb50dde96ec29fa2b37b6f1d8d25a24ffc2167ea0b75f96d0", "kind": "graph", "alt": "Left, a curve of the energy against the length of one O-H bond, with a lowest place near 95 pm. A small box marks the piece from 97 to 103 pm. Right, this piece enlarged: two points at 98 and 102 pm with a straight line through them, and a triangle with the sides 4 pm and 0.00395 hartree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

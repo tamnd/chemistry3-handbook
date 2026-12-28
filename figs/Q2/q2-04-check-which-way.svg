@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure q2-04-check-which-way from figs/Q2/q2-04-check-which-way.py, function drawing; fig:min-check-which-way -->
-<metadata id="m3-figure">{"name": "q2-04-check-which-way", "source": "figs/Q2/q2-04-check-which-way.py", "function": "drawing", "labels": ["fig:min-check-which-way"], "sha256": "23ee16c69078570d2189984f00c27d52c5056d5d9dc85430c713990e95c29fe7", "kind": "drawing", "alt": "Three water molecules with the letters A, B and C. In A the two arrows at the hydrogen atoms point at right angles to the bonds, towards each other. In B the arrow at one hydrogen atom points along the bond to the oxygen atom. In C the arrow at one hydrogen atom points along the bond, away from the oxygen atom."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-check-which-way", "source": "figs/Q2/q2-04-check-which-way.py", "function": "drawing", "labels": ["fig:min-check-which-way"], "sha256": "b3ccb8c69e7a753534c42ee12bc58c85c405f1410555270c80d74000ed41e3c9", "kind": "drawing", "alt": "Three water molecules with the letters A, B and C. In A the two arrows at the hydrogen atoms point at right angles to the bonds, towards each other. In B the arrow at one hydrogen atom points along the bond to the oxygen atom. In C the arrow at one hydrogen atom points along the bond, away from the oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

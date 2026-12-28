@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure q2-04-check-count-the-numbers from figs/Q2/q2-04-check-count-the-numbers.py, function drawing; fig:min-check-count -->
-<metadata id="m3-figure">{"name": "q2-04-check-count-the-numbers", "source": "figs/Q2/q2-04-check-count-the-numbers.py", "function": "drawing", "labels": ["fig:min-check-count"], "sha256": "5880e8a12a48d8bdc7874be711b984ed1408bf49c49b829f78a19c5c8dfdaaa0", "kind": "drawing", "alt": "A table with the columns molecule, atoms, coordinates, shifts and turns, and free numbers. Water: 3, 9, 6, 3. Ammonia: 4, 12, 6, and an empty box. Carbon dioxide, straight: 3, 9, and two empty boxes. Butane: 14, 42, 6, and an empty box."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-check-count-the-numbers", "source": "figs/Q2/q2-04-check-count-the-numbers.py", "function": "drawing", "labels": ["fig:min-check-count"], "sha256": "b4d04db4cb0dd03d7578ce22cf85601d7fff4c1bec953df37ac6704dfe066ca8", "kind": "drawing", "alt": "A table with the columns molecule, atoms, coordinates, shifts and turns, and free numbers. Water: 3, 9, 6, 3. Ammonia: 4, 12, 6, and an empty box. Carbon dioxide, straight: 3, 9, and two empty boxes. Butane: 14, 42, 6, and an empty box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

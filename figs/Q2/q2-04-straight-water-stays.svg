@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure q2-04-straight-water-stays from figs/Q2/q2-04-straight-water-stays.py, function drawing; fig:min-straight-water -->
-<metadata id="m3-figure">{"name": "q2-04-straight-water-stays", "source": "figs/Q2/q2-04-straight-water-stays.py", "function": "drawing", "labels": ["fig:min-straight-water"], "sha256": "f61ad450eecc06e9d3135283b65f189a167f720c185f7ac95ed403d65e5f4314", "kind": "drawing", "alt": "Left, a straight water molecule at the start with two short red arrows along the bonds, towards the oxygen atom. Right, the straight molecule at the end without a force. Two blue arrows show the way down: both hydrogen atoms go up and the oxygen atom goes down a little."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-straight-water-stays", "source": "figs/Q2/q2-04-straight-water-stays.py", "function": "drawing", "labels": ["fig:min-straight-water"], "sha256": "36e17e917c820930fd9ba3a9b8d728130d7a0ac75c21d9da49a7767ea7fa546c", "kind": "drawing", "alt": "Left, a straight water molecule at the start with two short red arrows along the bonds, towards the oxygen atom. Right, the straight molecule at the end without a force. Two blue arrows show the way down: both hydrogen atoms go up and the oxygen atom goes down a little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

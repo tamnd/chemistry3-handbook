@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-04-test-surface-in-space from figs/Q2/q2-04-test-surface-in-space.py, function chart; fig:min-surface-in-space -->
-<metadata id="m3-figure">{"name": "q2-04-test-surface-in-space", "source": "figs/Q2/q2-04-test-surface-in-space.py", "function": "chart", "labels": ["fig:min-surface-in-space"], "sha256": "e5ebe5f0437cfd6fe53c305fff581545c04314170fa76333270c1595923faebf", "kind": "graph", "alt": "The test surface as a land in space, seen from above and from the front. A long deep valley lies at the back on the left. In front on the right is a second valley, and a shallow one lies between them. The high land is cut off flat."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-test-surface-in-space", "source": "figs/Q2/q2-04-test-surface-in-space.py", "function": "chart", "labels": ["fig:min-surface-in-space"], "sha256": "ae7634bc268a6c60fe4d370017611d7f71794832f6098595beeb362feac4877c", "kind": "graph", "alt": "The test surface as a land in space, seen from above and from the front. A long deep valley lies at the back on the left. In front on the right is a second valley, and a shallow one lies between them. The high land is cut off flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

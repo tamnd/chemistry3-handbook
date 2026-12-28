@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure q2-04-learn-the-bowl from figs/Q2/q2-04-learn-the-bowl.py, function chart; fig:min-learn-the-bowl -->
-<metadata id="m3-figure">{"name": "q2-04-learn-the-bowl", "source": "figs/Q2/q2-04-learn-the-bowl.py", "function": "chart", "labels": ["fig:min-learn-the-bowl"], "sha256": "54902246d812bbf7bb6ca2029931416fca47791143df495402f66512e75c9cd7", "kind": "graph", "alt": "Four small pictures with a grey ellipse, long and narrow and lying aslant from the lower left to the upper right. A blue ellipse is the guess. After 1 step it stands nearly upright, after 3 steps it leans over, after 5 steps it lies almost on the grey one, and after 8 steps it covers it."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-learn-the-bowl", "source": "figs/Q2/q2-04-learn-the-bowl.py", "function": "chart", "labels": ["fig:min-learn-the-bowl"], "sha256": "145e5cf9096a1251271e6e4e9970f0d0123c66c256a81dec5523d33ad18ce024", "kind": "graph", "alt": "Four small pictures with a grey ellipse, long and narrow and lying aslant from the lower left to the upper right. A blue ellipse is the guess. After 1 step it stands nearly upright, after 3 steps it leans over, after 5 steps it lies almost on the grey one, and after 8 steps it covers it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

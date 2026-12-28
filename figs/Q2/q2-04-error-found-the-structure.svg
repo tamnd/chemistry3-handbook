@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure q2-04-error-found-the-structure from figs/Q2/q2-04-error-found-the-structure.py, function drawing; fig:min-error-structure -->
-<metadata id="m3-figure">{"name": "q2-04-error-found-the-structure", "source": "figs/Q2/q2-04-error-found-the-structure.py", "function": "drawing", "labels": ["fig:min-error-structure"], "sha256": "cadb7b23289e22fc81a60766ee188cc48f974396225ea985875c0a4e78d96205", "kind": "drawing", "alt": "Two people stand beside two cards. On the left card is ethanol with the hydrogen atom of its O-H group pointing away from the chain, on the right card the same molecule with this atom turned to the side. Both cards say, minimum found. Both people say, I have the structure."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-error-found-the-structure", "source": "figs/Q2/q2-04-error-found-the-structure.py", "function": "drawing", "labels": ["fig:min-error-structure"], "sha256": "a9702d387ff4837bf78cf5b1401f77412479fd8cfdeab99713c6ee0bad345a67", "kind": "drawing", "alt": "Two people stand beside two cards. On the left card is ethanol with the hydrogen atom of its O-H group pointing away from the chain, on the right card the same molecule with this atom turned to the side. Both cards say, minimum found. Both people say, I have the structure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

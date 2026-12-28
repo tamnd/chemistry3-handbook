@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure q2-04-nine-numbers from figs/Q2/q2-04-nine-numbers.py, function drawing; fig:min-nine-numbers -->
-<metadata id="m3-figure">{"name": "q2-04-nine-numbers", "source": "figs/Q2/q2-04-nine-numbers.py", "function": "drawing", "labels": ["fig:min-nine-numbers"], "sha256": "dbe65fd4a7579653a8ce2fa1002d6c989d058076af5d7afc7e6728ac190eb937", "kind": "drawing", "alt": "Left, a table with the slopes of the energy of water in x, y and z. Oxygen: minus 0.1383, minus 0.1383, 0. First hydrogen: 0.1292, 0.0091, 0. Second hydrogen: 0.0091, 0.1292, 0. Right, the molecule with an angle of 90 degrees. The arrow of the oxygen atom goes to the upper right, and those of the hydrogen atoms go back to the oxygen atom."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-nine-numbers", "source": "figs/Q2/q2-04-nine-numbers.py", "function": "drawing", "labels": ["fig:min-nine-numbers"], "sha256": "3652e0fd2865407c692b53b808e2735a98b2e9f443317b0d60f87e1b92870f5b", "kind": "drawing", "alt": "Left, a table with the slopes of the energy of water in x, y and z. Oxygen: minus 0.1383, minus 0.1383, 0. First hydrogen: 0.1292, 0.0091, 0. Second hydrogen: 0.0091, 0.1292, 0. Right, the molecule with an angle of 90 degrees. The arrow of the oxygen atom goes to the upper right, and those of the hydrogen atoms go back to the oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

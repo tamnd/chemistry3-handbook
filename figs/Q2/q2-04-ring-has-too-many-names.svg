@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure q2-04-ring-has-too-many-names from figs/Q2/q2-04-ring-has-too-many-names.py, function drawing; fig:min-ring-names -->
-<metadata id="m3-figure">{"name": "q2-04-ring-has-too-many-names", "source": "figs/Q2/q2-04-ring-has-too-many-names.py", "function": "drawing", "labels": ["fig:min-ring-names"], "sha256": "0be0e634b842cdf054d76b500052fcaa99a6b43df36065e4d6f5f3a18b7c4293", "kind": "drawing", "alt": "Left, six carbon atoms in a ring in the shape of a chair. One bond is blue, one angle is marked red, and a green round arrow turns about another bond. Right, a table: 6 lengths, 6 angles and 6 twists are 18 names, 12 are free, and 6 follow from the others."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-ring-has-too-many-names", "source": "figs/Q2/q2-04-ring-has-too-many-names.py", "function": "drawing", "labels": ["fig:min-ring-names"], "sha256": "056732d614f34ca9383d49fa0742e4152e1384cc1a7ab1630de69b0caeaea98f", "kind": "drawing", "alt": "Left, six carbon atoms in a ring in the shape of a chair. One bond is blue, one angle is marked red, and a green round arrow turns about another bond. Right, a table: 6 lengths, 6 angles and 6 twists are 18 names, 12 are free, and 6 follow from the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

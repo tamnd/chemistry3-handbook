@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure q2-04-check-minimum-or-not from figs/Q2/q2-04-check-minimum-or-not.py, function drawing; fig:min-check-minimum -->
-<metadata id="m3-figure">{"name": "q2-04-check-minimum-or-not", "source": "figs/Q2/q2-04-check-minimum-or-not.py", "function": "drawing", "labels": ["fig:min-check-minimum"], "sha256": "a4dca3ea58190c34eb70c9956950f1a4bbf785107092a052dbefbc4b42be74f6", "kind": "drawing", "alt": "Four cards. A, water, bent: 1650, 3810, 3920. B, ammonia: minus 890, 1590, 1590, 3560, 3720, 3720. C, carbon dioxide, straight: 680, 680, 1370, 2410. D, ammonia: 1070, 1690, 1690, 3480, 3610."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-check-minimum-or-not", "source": "figs/Q2/q2-04-check-minimum-or-not.py", "function": "drawing", "labels": ["fig:min-check-minimum"], "sha256": "a3a1fbd4eedaf276aead013c576cccb40ea2aec7ed586f24c27dab184729446e", "kind": "drawing", "alt": "Four cards. A, water, bent: 1650, 3810, 3920. B, ammonia: minus 890, 1590, 1590, 3560, 3720, 3720. C, carbon dioxide, straight: 680, 680, 1370, 2410. D, ammonia: 1070, 1690, 1690, 3480, 3610."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

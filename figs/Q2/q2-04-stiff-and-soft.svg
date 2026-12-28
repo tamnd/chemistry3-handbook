@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-04-stiff-and-soft from figs/Q2/q2-04-stiff-and-soft.py, function chart; fig:min-stiff-soft -->
-<metadata id="m3-figure">{"name": "q2-04-stiff-and-soft", "source": "figs/Q2/q2-04-stiff-and-soft.py", "function": "chart", "labels": ["fig:min-stiff-soft"], "sha256": "117858907dc842398b9bf52e9798e7fb9cbd2e2ea6fc1353377bdcc035122bc3", "kind": "graph", "alt": "A graph of the energy against the way of the hydrogen atom, from 20 pm on one side to 20 pm on the other. The stretch is a steep and narrow valley, the bend is a wide one, and the twist is nearly a flat line."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-stiff-and-soft", "source": "figs/Q2/q2-04-stiff-and-soft.py", "function": "chart", "labels": ["fig:min-stiff-soft"], "sha256": "1cc750d04f8c77a9532493298ed383013d12603a266673b96571c6e1467ca886", "kind": "graph", "alt": "A graph of the energy against the way of the hydrogen atom, from 20 pm on one side to 20 pm on the other. The stretch is a steep and narrow valley, the bend is a wide one, and the twist is nearly a flat line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

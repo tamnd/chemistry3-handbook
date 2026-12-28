@@ -71,6 +71,24 @@ def check():
     # The slope of one bond against differences of the energy
     b = [(float(r["length_pm"]), float(r["energy_Eh"]), float(r["slope_Eh_per_bohr"])) for r in table("one-bond")]
     assert all(abs((q[1] - p[1]) / (q[0] - p[0]) * BOHR * 100 - m[2]) < 0.004 for p, m, q in zip(b, b[1:], b[2:]))
+    # A twist is much softer than a bend, and a bend softer than a stretch: the bends of the three curves at the middle
+    soft = {}
+    for r in table("stiff-and-soft"):
+        soft.setdefault(r["kind"], {})[int(r["path_pm"])] = float(r["energy_kJ_per_mol"])
+    k = {name: e[4] + e[-4] for name, e in soft.items()}
+    assert 6.5 < k["stretch"] / k["bend"] < 7.5 and 18.5 < k["bend"] / k["twist"] < 19.5 and k["stretch"] / k["twist"] > 130
+    # All slopes together cost about as much as a few energies
+    assert all(float(r["slopes_cpu_s"]) < 3 * float(r["energy_cpu_s"]) for r in table("prices"))
+    # The number of calls in three languages, and what the looser rule leaves over, in kJ/mol
+    for name, calls, rest in (("ethanol", (12, 37, 24), 0.08), ("butane", (13, 54, 38), 0.18)):
+        ways = [steps[name + "-" + w] for w in ("inner", "plain", "learned-from-nothing")]
+        assert tuple(map(len, ways)) == calls and abs((ways[2][-1] - ways[0][-1]) * KJ - rest) < 0.006, name
+    # The lengths against measured ones (NIST Standard Reference Database 69 and CCCBDB, Release 22), in pm
+    known = {"H2": 74.144, "N2": 109.77, "O2": 120.75, "CO": 112.83, "HCl": 127.46, "CO2": 116.2, "CH4": 108.7, "H2O": 95.8, "NH3": 101.2}
+    found = {r["molecule"]: (float(r["hf_pm"]), float(r["b3lyp_pm"])) for r in table("lengths")}
+    assert set(found) == set(known) and all(hf < known[m] and abs(b3 - known[m]) < 0.8 for m, (hf, b3) in found.items())
+    eight = [m for m in known if m != "NH3"]
+    assert abs(sum(found[m][0] - known[m] for m in eight) / 8 + 2.19) < 0.01 and abs(sum(found[m][1] - known[m] for m in eight) / 8) < 0.02
     for w, e in sorted(steps.items()):
         print("%-28s %3d calls, end %.6f" % (w, len(e), e[-1]))
 

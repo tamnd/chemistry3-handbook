@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-04-summary-start-walk-test from figs/Q2/q2-04-summary-start-walk-test.py, function drawing; fig:min-summary -->
-<metadata id="m3-figure">{"name": "q2-04-summary-start-walk-test", "source": "figs/Q2/q2-04-summary-start-walk-test.py", "function": "drawing", "labels": ["fig:min-summary"], "sha256": "39f303810dbfc7531b80a7a2145f5ab6c416a0ca5347fa13944087a0b089404d", "kind": "drawing", "alt": "Four cards in a row. Start: a shape that you choose. Walk: energy and slopes, then a step by the learned curvatures. Stop: slope, step and change of the energy below their marks. Test: all wavenumbers above zero. A green arrow leads down to the name, minimum of HF/def2-TZVP from this start. A red arrow leads from the test back to the start: one below zero, push along it."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-summary-start-walk-test", "source": "figs/Q2/q2-04-summary-start-walk-test.py", "function": "drawing", "labels": ["fig:min-summary"], "sha256": "778d99de3ffded95186e5210d077c01453af478e8e230666b6abbe944ae813ec", "kind": "drawing", "alt": "Four cards in a row. Start: a shape that you choose. Walk: energy and slopes, then a step by the learned curvatures. Stop: slope, step and change of the energy below their marks. Test: all wavenumbers above zero. A green arrow leads down to the name, minimum of HF/def2-TZVP from this start. A red arrow leads from the test back to the start: one below zero, push along it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

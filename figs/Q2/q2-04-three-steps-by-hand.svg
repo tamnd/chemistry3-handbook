@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-04-three-steps-by-hand from figs/Q2/q2-04-three-steps-by-hand.py, function chart; fig:min-three-steps -->
-<metadata id="m3-figure">{"name": "q2-04-three-steps-by-hand", "source": "figs/Q2/q2-04-three-steps-by-hand.py", "function": "chart", "labels": ["fig:min-three-steps"], "sha256": "3ea11a0fbfda5abd8e73688fe87cfde2af475a805cd53c66ca92526fb63ea204", "kind": "graph", "alt": "An enlarged piece of the map near (−1.00, 0.80) with lines of equal height. Four points with the numbers 0 to 3 go upwards on the map and a little to the left. Beside them stand the heights −64.6, −69.4, −73.9 and −77.9."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-three-steps-by-hand", "source": "figs/Q2/q2-04-three-steps-by-hand.py", "function": "chart", "labels": ["fig:min-three-steps"], "sha256": "e4caeb195132feca575c43a1508b691adbb3e3fdbee6038d2f30f2611b704122", "kind": "graph", "alt": "An enlarged piece of the map near (−1.00, 0.80) with lines of equal height. Four points with the numbers 0 to 3 go upwards on the map and a little to the left. Beside them stand the heights −64.6, −69.4, −73.9 and −77.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
