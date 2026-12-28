@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-11-turn-the-orbitals from figs/Q2/q2-11-turn-the-orbitals.py, function fig; fig:chg-turn-moving -->
-<metadata id="m3-figure">{"name": "q2-11-turn-the-orbitals", "source": "figs/Q2/q2-11-turn-the-orbitals.py", "function": "fig", "labels": ["fig:chg-turn-moving"], "sha256": "5592a72591d1a01129e096794364e16341a4c96602d83d3bb131796cd1a1fc94", "kind": "graph", "alt": "Three groups at the angles 0, 45 and 90 degrees. Each has two maps of an orbital with blue and orange fields and one map of the density of both. The orbital maps differ from group to group. The three density maps are the same."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-turn-the-orbitals", "source": "figs/Q2/q2-11-turn-the-orbitals.py", "function": "fig", "labels": ["fig:chg-turn-moving"], "sha256": "64b20bfca4908f689bf905baf55861705da289973f892ca90b7ca1afcedc03c7", "kind": "graph", "alt": "Three groups at the angles 0, 45 and 90 degrees. Each has two maps of an orbital with blue and orange fields and one map of the density of both. The orbital maps differ from group to group. The three density maps are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

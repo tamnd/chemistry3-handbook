@@ -1,0 +1,5 @@
+method,set,charge_by_halves,charge_from_field
+B3LYP,6-31G*,-0.774,-0.746
+B3LYP,6-31+G**,-0.712,-0.802
+B3LYP,6-311G*,-0.797,-0.831
+B3LYP,cc-pVTZ,-0.436,-0.701

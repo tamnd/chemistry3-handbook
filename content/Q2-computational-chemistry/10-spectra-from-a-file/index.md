@@ -12,7 +12,7 @@ With a book of reference curves, @fig:irn-opening takes ten seconds. We forbid t
 
 There is a way, but not the one that most people expect. The first computed curve that you lay over a measured one does not fit. All its bands stand too far to one side. Many a student gives up at this point and calls the calculation wrong. That is a pity, because the misfit has a pattern, and one single number repairs most of it.
 
-Some of our own runs for this chapter have not ended yet. Each place that waits for them says so, and none has a number in its place.
+Some of our own runs for this chapter have not ended yet, above all those for the carbon atoms. Each place that waits for them says so, and none has a number in its place.
 
 Before we start, look at the three things that meet in this chapter (@fig:irn-three-views).
 

@@ -60,17 +60,43 @@ Look at what has happened. When you turn, you do not lose the difference of the 
 
 Hartree-Fock has a bridge from the levels to a measurement: the highest filled level, with the sign turned, is about the price of the first electron (Q1, @law:scf-koopmans). For water in the set STO-3G the level is at −10.64 eV, and the measured price is 12.62 eV [@linstrom2026]. The sign and the order of size are right, and 2 eV are missing. B3LYP prints levels as well. But the law was worked out for Hartree-Fock, so for B3LYP the bridge needs a test of its own.
 
-::: remark rem:chg-levels-to-come (Numbers that are still to come)
-Our runs for the levels of ten small molecules, by Hartree-Fock and by B3LYP in one good set, have not ended yet. The same is true for the first excited states of water, ethene and formaldehyde. When they have ended, this section will test the bridge for both methods, and it will put the gap beside the light. Until then you find no number of ours for them. We leave the places open and put nothing into them.
+@fig:chg-highest-level has the test for ten molecules in a good set. Others computed the levels [@cccbdblevels2022].
+
+::: figure fig:chg-highest-level {fig=q2-11-highest-level-and-price width=1}
+The highest filled level with its sign turned, and the measured price of the first electron. Triangles: computed by others in the set aug-cc-pVTZ, grey for Hartree-Fock and blue for B3LYP [@cccbdblevels2022]. Filled circles: measured with the nuclei held still. For H₂ the source has only the lowest price.
 :::
 
-So "the HOMO of this molecule lies at −7 eV" is a sentence that needs a method next to it. Another method prints another number, and nothing in the molecule has changed.
+*Hartree-Fock.* In eight of ten molecules the level asks too much. The mean error is +0.84 eV, and single ones go from −0.31 to +1.51 eV. This is the law of Q1 at work, with its two errors that nearly cancel.
+
+*B3LYP.* All ten are too small, by 2.8 to 3.8 eV, and the mean error is −3.35 eV. So do not print a level of B3LYP as the price of an electron. But the error is nearly the same everywhere. Take all 45 pairs of the ten molecules and ask which one holds its electron more firmly. B3LYP has the right order in 41 pairs, and Hartree-Fock in 42. For an order the levels are of use, for a price they are not.
+
+If you want the price, make two runs, one for the molecule and one for its ion, and subtract the energies. Then you compare two whole molecules, and no level is needed.
+
+So "the HOMO of this molecule lies at −7 eV" is a sentence that needs a method next to it. For water, in one and the same set, Hartree-Fock prints −13.9 eV and B3LYP −8.8 eV. Nothing in the molecule has changed.
 
 ## The gap is not a colour {#sec:chg-gap}
 
 Often you read that a molecule absorbs light of the energy of its gap, the distance from the highest filled level to the lowest empty one. The light is a measured thing. Ethene has its strongest band at 171 nm [@clark2023], and one photon of this light has 7.25 eV. The gap comes from two levels of a program, and it moves when you change the method.
 
-Why can the gap not be the colour? Light does not take an electron away and give the molecule another one. It lifts one, and the hole that this electron leaves pulls on it. A gap of Hartree-Fock knows nothing about the hole. You have met this warning in Q1 (@sec:scf-levels-do-not-add-up). How to compute light correctly is a chapter of its own in Volume Q3.
+::: example ex:chg-five-gaps (Five gaps and one light)
+*Ethene in the set aug-cc-pVTZ. Which gap is the light?*
+
+| Method | PBE | B3LYP | PBE0 | ωB97X-D | Hartree-Fock |
+| ------------ | ---: | ---: | ---: | ---: | ---: |
+| gap in eV | 5.67 | 7.38 | 7.90 | 10.76 | 11.26 |
+
+Others computed the numbers [@cccbdblevels2022]. The photon has 7.25 eV.
+
+*Errors.* Gap minus photon: −1.6, +0.1, +0.6, +3.5 and +4.0 eV.
+
+*Is B3LYP the method for colours, then?* The table does not say so. Five numbers are spread over 5.6 eV, and one of them had to come out nearest to the light. A hit counts when you name the method first and then try many molecules.
+:::
+
+Why can the gap not be the colour? Light does not take an electron away and give the molecule another one. It lifts one, and the hole that this electron leaves pulls on it. A gap of Hartree-Fock knows nothing about the hole. And its upper level is not even firm. For water it falls by 3.0 eV when the set goes from cc-pVTZ to aug-cc-pVTZ, while the highest filled level moves by 0.2 eV. Give the program wider functions, and the empty orbital spreads out into the empty space around the molecule. You have met this warning in Q1 (@sec:scf-levels-do-not-add-up). How to compute light correctly is a chapter of its own in Volume Q3.
+
+::: remark rem:chg-light-to-come (Numbers that are still to come)
+Our runs for the first excited states of water, ethene and formaldehyde have not ended yet. When they have, this section will put a calculation of the light beside the gap. Until then you find no number of ours for them. We leave the places open and put nothing into them.
+:::
 
 ::: check chk:chg-which-survives
 @fig:chg-check-sentences has six sentences about water. Turn the filled orbitals in your mind. Which sentences survive?
@@ -94,9 +120,9 @@ The recipe is always the same. Say what was computed, by which rule, with which 
 
 Sort the numbers of this chapter into two heaps.
 
-*What a measurement can judge.* The dipole moment of water is 0.19 D too small in STO-3G and 0.23 D too large in 6-31G*. Both sets are too small for this number. The levels of water in Hartree-Fock/STO-3G lie 2 to 2.5 eV away from the measured lines. And the maps of the cloud and of the orbitals come from this smallest set. They show the idea, and no more.
+*What a measurement can judge.* The dipole moment of water is 0.19 D too small in STO-3G and 0.23 D too large in 6-31G*. Both sets are too small for this number. The levels of water in Hartree-Fock/STO-3G lie 2 to 2.5 eV away from the measured lines. In a large set the highest level misses the first price by 0.8 eV with Hartree-Fock and by 3.3 eV with B3LYP, in the mean of ten molecules. And the maps of the cloud and of the orbitals come from this smallest set. They show the idea, and no more.
 
-*What nothing can judge.* The charge of the oxygen atom in water went from −0.23 to −0.79 with five rules and two sets.
+*What nothing can judge.* The charge of the oxygen atom in water went from −0.23 to −0.79 with five rules and two sets. In the runs of others one rule by itself went from −0.80 to +0.62.
 
 For the charges there is no error to print, since there is no reference. A paper that calls one rule "more accurate" than another must mean something else: a better potential, less change with the set, or a better fit to some trend. Ask which.
 

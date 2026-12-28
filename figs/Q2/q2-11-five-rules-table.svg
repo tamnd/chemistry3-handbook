@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure q2-11-five-rules-table from figs/Q2/q2-11-five-rules-table.py, function fig; fig:chg-rules -->
-<metadata id="m3-figure">{"name": "q2-11-five-rules-table", "source": "figs/Q2/q2-11-five-rules-table.py", "function": "fig", "labels": ["fig:chg-rules"], "sha256": "6a0fd838af8ae20e322acf73c8fa99d6e0500768f5408534abb950aeee2978e7", "kind": "drawing", "alt": "A table with three columns. Mulliken: how much of the functions of this atom is in use, no limit with wide functions. Löwdin: the same with functions made square, still moves with the set. Intrinsic: how full are the orbitals of the free atom, which free atom. Hirshfeld: which share would free atoms have here, small charges. Field: what does a neighbour feel, blind for buried atoms."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-five-rules-table", "source": "figs/Q2/q2-11-five-rules-table.py", "function": "fig", "labels": ["fig:chg-rules"], "sha256": "67f6e1e97dda5ebb636181fb821c81929fa57eb594a8f4a5b3d470df97d907b6", "kind": "drawing", "alt": "A table with three columns. Mulliken: how much of the functions of this atom is in use, no limit with wide functions. Löwdin: the same with functions made square, still moves with the set. Intrinsic: how full are the orbitals of the free atom, which free atom. Hirshfeld: which share would free atoms have here, small charges. Field: what does a neighbour feel, blind for buried atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

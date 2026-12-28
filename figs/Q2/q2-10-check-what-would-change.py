@@ -5,15 +5,15 @@ from _q2_10 import FULL, HYBRID, card, page, words
 from chb.figlib import figure
 
 FOUND = (("A", "In a warm room the stuff of bottle A is a gas."),
-         ("B", "Hartree-Fock with its own factor puts the four numbers in the same order."),
+         ("B", "PBE, a third method, puts the four numbers in the same order."),
          ("C", "Both bottles have a band near 1460 cm$^{-1}$."),
          ("D", "A new film from bottle B has a tall band near 1720 cm$^{-1}$."),
-         ("E", "With a width of 80 cm$^{-1}$ all four numbers go up."))
+         ("E", "With a width of 80 cm$^{-1}$ the order is the same."))
 
 
 @figure("q2-10-check-what-would-change", size=(FULL, 2.3), kind="drawing",
-        alt="Five cards. A: in a warm room the stuff of bottle A is a gas. B: Hartree-Fock with its own factor gives the same order. C: both bottles have a "
-            "band near 1460. D: a new film from bottle B has a tall band near 1720. E: with a width of 80 all four numbers go up.")
+        alt="Five cards. A: in a warm room the stuff of bottle A is a gas. B: a third method, PBE, gives the same order. C: both bottles have a "
+            "band near 1460. D: a new film from bottle B has a tall band near 1720. E: with a width of 80 the order is the same.")
 def fig(c):
     page(c, FULL, 2.3)
     for i, (k, s) in enumerate(FOUND):

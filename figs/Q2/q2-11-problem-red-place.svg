@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure q2-11-problem-red-place from figs/Q2/q2-11-problem-red-place.py, function fig; fig:chg-problem-scales -->
-<metadata id="m3-figure">{"name": "q2-11-problem-red-place", "source": "figs/Q2/q2-11-problem-red-place.py", "function": "fig", "labels": ["fig:chg-problem-scales"], "sha256": "418f9ee5d0ffb7f85a3ffe21f1de9d69ad0b353b1cc83254a12f1d2cfbb14dd3", "kind": "graph", "alt": "Two maps. Left a molecule of two atoms with strong red round one end and strong blue round the other, scale from minus 60 to 60. Right a molecule of the same shape with half of the full red at the edge of one end and half of the full blue at the other, scale from minus 400 to 400."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-problem-red-place", "source": "figs/Q2/q2-11-problem-red-place.py", "function": "fig", "labels": ["fig:chg-problem-scales"], "sha256": "de183ff694ad39a5dae25cd0f571ab5bf21d4ea37a3905c2775b05ee6ac06357", "kind": "graph", "alt": "Two maps. Left a molecule of two atoms with strong red round one end and strong blue round the other, scale from minus 60 to 60. Right a molecule of the same shape with half of the full red at the edge of one end and half of the full blue at the other, scale from minus 400 to 400."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

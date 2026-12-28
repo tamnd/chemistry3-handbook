@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.06pt" height="143.17pt" viewBox="0 0 362.06 143.17">
 <!-- figure q2-11-same-pairs-other-picture from figs/Q2/q2-11-same-pairs-other-picture.py, function fig; fig:chg-pairs -->
-<metadata id="m3-figure">{"name": "q2-11-same-pairs-other-picture", "source": "figs/Q2/q2-11-same-pairs-other-picture.py", "function": "fig", "labels": ["fig:chg-pairs"], "sha256": "5140164c952440f8f5468e61756ca00c726b35adc90989874513281e5d67c342", "kind": "orbital", "alt": "Four pictures of the same water molecule. Two have a large lobe along one bond to a hydrogen atom, one for the left and one for the right. The other two have a large lobe on the side without hydrogen, one pointing to the front and one to the back, like two ears."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-same-pairs-other-picture", "source": "figs/Q2/q2-11-same-pairs-other-picture.py", "function": "fig", "labels": ["fig:chg-pairs"], "sha256": "0c10848ce062e1cbb62e5d4160950d77c6b46b1ae586433c385ea1eeaf7979d8", "kind": "orbital", "alt": "Four pictures of the same water molecule. Two have a large lobe along one bond to a hydrogen atom, one for the left and one for the right. The other two have a large lobe on the side without hydrogen, one pointing to the front and one to the back, like two ears."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -22,6 +22,10 @@ In the file one carbon atom has 190 ppm and another one has 130. So the first ha
 It is the other way round. The shielding is what the electrons *keep away* from the nucleus. The shift tells how much more of the field gets through than in tetramethylsilane. Where $\sigma$ is large, $\delta$ is small (@sec:irn-reference). Check it with a carbon atom that you know: C=O has the largest shift of all and the smallest number in the file. We found no study about this one either.
 :::
 
-The next idea is about a band that is *not* there. A measured curve has a band, and the computed row has no line at this place. A sample must be dirty then, says a colleague. The film of acetone from Section 1 is such a case.
+The next idea is about a band that is *not* there. A measured curve has a band, and the computed row has no line at this place. A sample must be dirty then, says a colleague. @fig:irn-missing has such a case.
+
+::: figure fig:irn-missing {fig=q2-10-error-missing-band width=1}
+A part of the measured curve of frozen acetone, 40 times enlarged [@hudson2018acetone], and the computed lines of acetone in the same part. The lines are from B3LYP/6-31G* with the factor 0.960, computed by others [@cccbdbwaves2022].
+:::
 
 The band near 3400 cm⁻¹ stands at about twice 1712. It belongs to acetone itself, and the bowl of the program has no overtones (@law:irn-no-band). A sample can be dirty, but a missing line does not show it. First go through the list of bands that no such file has.

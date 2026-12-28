@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:irn-change-mind
-A makes you surer: dimethyl ether is a gas in a room, and ethanol a liquid. B makes you surer: another method has other errors. C says nothing, because both candidates have CH₃ groups. D makes you doubt: neither candidate has a line near 1720, so a third substance is there, or the sample is another one. E says nothing. All pairs got better together, and the order is the same.
+A makes you surer: dimethyl ether is a gas in a room, and ethanol a liquid. B makes you surer, for another method has other errors. We did this test: with PBE/6-31G* and its factor 0.986, bottle A has 0.63 for the ether and 0.23 for anti ethanol, and bottle B has 0.27 and 0.37. (With Hartree-Fock the order of bottle A is wrong, as you saw.) C says nothing, because both candidates have CH₃ groups. D makes you doubt: neither candidate has a line near 1720, so a third substance is there, or the sample is another one. E makes you a little surer: the width did not choose the winner. But look at the distance too. In bottle B it stays small, 0.43 against 0.37.
 :::
 
 ::: answer chk:irn-sigma-delta
@@ -78,6 +78,20 @@ In case 1 you can name A: its misfit is as large as on known molecules, and that
 *(c)* The second one. At 1000 the misfit is $1000 - 0.966\times1020 = 15$ cm⁻¹, and with the first factor it is 26. The price stands at 3000: 43 in place of 8.
 
 *(d)* When all $r_i$ are the same number $r$. Then both give $1/r$, and nothing is left over.
+:::
+
+::: answer exr:irn-acetone-to-formaldehyde
+*(a)* 0.957. *(b)* 2, $-10$, $-27$, 5, 26 and 20 cm⁻¹, from the highest band to the lowest. *(c)* Nearly the same as with its own factor.
+:::
+
+::: solution exr:irn-acetone-to-formaldehyde
+*(a)* Above: $3018.5\times3166 + \ldots + 777\times786 = 16.762$ million. Below: $3166^2 + \ldots + 786^2 = 17.509$ million. So $f = 0.957$. Acetone itself is left with misfits of $-12$, $-15$, 13, 24 and 25 cm⁻¹.
+
+*(b)* From the highest band to the lowest the forecasts are 2841, 2792, 1773, 1495, 1223 and 1147 cm⁻¹. Band minus forecast: 2, $-10$, $-27$, 5, 26 and 20 cm⁻¹.
+
+*(c)* The right guess is 30. With formaldehyde's own factor the misfits were 2, $-9$, $-26$, 6, 26 and 21. Nothing is lost, for the two factors agree in the third decimal.
+
+*(d)* The factor of acetone has seen no band of formaldehyde, so all six misfits are a test. But the two molecules are close relatives: both have a C=O bond and C-H bonds and nothing else that is stiff. For a molecule with other bonds you know less. The factor 0.960 of many molecules is the safer choice there.
 :::
 
 ::: answer exr:irn-mean-over-shapes
