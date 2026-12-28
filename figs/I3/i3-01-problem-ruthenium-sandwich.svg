@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i3-01-problem-ruthenium-sandwich from figs/I3/i3-01-clouds.py, function ruthenium; fig:snd-problem-ruthenium -->
-<metadata id="m3-figure">{"name": "i3-01-problem-ruthenium-sandwich", "source": "figs/I3/i3-01-clouds.py", "function": "ruthenium", "labels": ["fig:snd-problem-ruthenium"], "sha256": "badc43be0f3deb2ea15f8de346bee9a3da0464c509b9ca85801a089e09575d5b", "kind": "orbital", "alt": "Eleven empty levels: six at the bottom, three above them, then a gap and two with a star."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-problem-ruthenium-sandwich", "source": "figs/I3/i3-01-clouds.py", "function": "ruthenium", "labels": ["fig:snd-problem-ruthenium"], "sha256": "9fd4828ca1ebfd4bc619caa4a6421a876149375cad069e12d6b0d8ef3fa77e0a", "kind": "orbital", "alt": "Eleven empty levels: six at the bottom, three above them, then a gap and two with a star."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

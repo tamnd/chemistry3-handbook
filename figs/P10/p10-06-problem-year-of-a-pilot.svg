@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p10-06-problem-year-of-a-pilot from figs/P10/p10-06-ladder.py, function pilot; fig:dse-pilot -->
-<metadata id="m3-figure">{"name": "p10-06-problem-year-of-a-pilot", "source": "figs/P10/p10-06-ladder.py", "function": "pilot", "labels": ["fig:dse-pilot"], "sha256": "d877ee4ae627e09b545f2ac81f005eb8aba2897287017039c9a967b7d119e5ae", "kind": "drawing", "alt": "A filled form of an invented pilot. Radon and thoron 1.8, ground 0.4, space at home 0.3, food and the own body 0.5. The line for 700 hours in the air is empty, and so is the sum."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-problem-year-of-a-pilot", "source": "figs/P10/p10-06-ladder.py", "function": "pilot", "labels": ["fig:dse-pilot"], "sha256": "a828a17a69a8fd8303e8afa9e9d2f8c766b3de71b66a83410ec5e8b43315e5c1", "kind": "drawing", "alt": "A filled form of an invented pilot. Radon and thoron 1.8, ground 0.4, space at home 0.3, food and the own body 0.5. The line for 700 hours in the air is empty, and so is the sum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

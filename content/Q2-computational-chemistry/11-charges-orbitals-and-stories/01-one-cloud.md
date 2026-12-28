@@ -55,7 +55,7 @@ The right box is not a box of rubbish. Take the price of a flat for each square 
 Here is a case that many people sort wrongly. Some papers print a map that shows where a molecule has more density than its free atoms would have at the same places, and where it has less. It looks like a photograph of the bonds. But what is a "free atom at the same place"? A free oxygen atom has a cloud that is not round, and it can stand in many ways. Somebody has to choose one of them, or a mean of all. So the map has a choice in it, and it belongs in the right box.
 
 ::: check chk:chg-sort-ten
-@fig:chg-check-sort has ten results of a program. Which of them can a measurement judge? For each of the others, say what has to be named beside the number.
+@fig:chg-check-sort has ten results of a program. Which of them can a measurement judge? For each of the others, say what has to be named beside the number. (The molecule is methanol, a poison that can blind and kill [@pubchemmethanol2026]. Here it stays on paper.)
 :::
 
 ::: figure fig:chg-check-sort {fig=q2-11-check-sort-ten width=1}

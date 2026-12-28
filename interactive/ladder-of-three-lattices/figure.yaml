@@ -2,7 +2,7 @@
 # The numbers at the lines are the sums of the three squares. The still picture is figs/M2/m2-05-index-a-cube.py.
 inputs:
   - key: a
-    label: {en: "Edge of the cell", vi: "Cạnh ô mạng"}
+    label: {en: "Edge of the cell", vi: "Cạnh của ô mạng"}
     unit: "pm"
     min: 280
     max: 700

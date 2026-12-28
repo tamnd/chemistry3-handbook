@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure p10-06-becquerels-look-large from figs/P10/p10-06-outside.py, function large; fig:dse-look-large -->
-<metadata id="m3-figure">{"name": "p10-06-becquerels-look-large", "source": "figs/P10/p10-06-outside.py", "function": "large", "labels": ["fig:dse-look-large"], "sha256": "18d2883582971aff71fe3d631d2d00a2327e62b2ce40eb68c558571bed9f4236", "kind": "graph", "alt": "Four bars on powers of ten for the same source, the potassium-40 of an adult: 4400 becquerel, 4.4 kilobecquerel, 0.0044 megabecquerel, 0.017 gram. The bars have very different lengths, though the source is the same."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-becquerels-look-large", "source": "figs/P10/p10-06-outside.py", "function": "large", "labels": ["fig:dse-look-large"], "sha256": "bc6be4bf1ca11872e43eaa47166cf57e8ce8b1b908d297489c84cc150e520e2f", "kind": "graph", "alt": "Four bars on powers of ten for the same source, the potassium-40 of an adult: 4400 becquerel, 4.4 kilobecquerel, 0.0044 megabecquerel, 0.017 gram. The bars have very different lengths, though the source is the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

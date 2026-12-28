@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure i3-01-check-read-the-distances from figs/I3/i3-01-tables.py, function distances; fig:snd-check-distances -->
-<metadata id="m3-figure">{"name": "i3-01-check-read-the-distances", "source": "figs/I3/i3-01-tables.py", "function": "distances", "labels": ["fig:snd-check-distances"], "sha256": "286fc80cfedd478285a96580b9229df6b06b903a2674a168906751c4e5cf3234", "kind": "drawing", "alt": "A table of three crystals. Ferrocene, 298 K, metal to carbon 204.5, height 165.3. Nickelocene 217.3 and 181.5. Dibenzenechromium 214.1 and 160.5, all in picometres."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-check-read-the-distances", "source": "figs/I3/i3-01-tables.py", "function": "distances", "labels": ["fig:snd-check-distances"], "sha256": "20eec9cb429d8f5ff6ac5eba504368b64e128010f186a7f2fc9ef8f1c417c5d0", "kind": "drawing", "alt": "A table of three crystals. Ferrocene, 298 K, metal to carbon 204.5, height 165.3. Nickelocene 217.3 and 181.5. Dibenzenechromium 214.1 and 160.5, all in picometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

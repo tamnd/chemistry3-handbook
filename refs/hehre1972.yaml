@@ -9,6 +9,6 @@ pages: "2257-2261"
 year: 1972
 doi: 10.1063/1.1677527
 open: false
-note: "Only the title and the data of the paper were seen (Crossref)."
+note: "Only the title and the abstract were read (Crossref). The abstract presents 5-31G and 6-31G for carbon to fluorine."
 uses:
   Q2/03: "The sets of the group of Pople."

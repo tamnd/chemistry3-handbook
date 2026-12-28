@@ -16,7 +16,7 @@ This is the angle from the top of the peak to its first zero, on the scale of $2
 
 ::: law law:pdr-width (The rule of Scherrer) {evidence=lab:pdr-salt-and-potash lean="none: an estimate; the derivation is in the box before it"}
 Small grains with the thickness $L$ give lines whose full width at half height, on the scale of $2\theta$ and in radians, is about
-$$ \beta \approx \frac{0.9\,\lambda}{L\cos\theta}. $$ {#eq:pdr-width}
+$$ \beta \approx \frac{\qty{0.9}{}\,\lambda}{L\cos\theta}. $$ {#eq:pdr-width}
 The rule is an *estimate*. The number 0.9 depends on the shape of the grains.
 :::
 
@@ -26,7 +26,7 @@ The line 200 of salt for grains of three sizes, by @law:pdr-width. All three are
 
 ::: example ex:pdr-width (Grains of 20 nm)
 How wide is the line of salt at 31.7° when the grains are 20 nm thick? Here $\theta = 15.85^\circ$ and $\cos\theta = 0.962$.
-$$ \beta = \frac{0.9 \times 0.15406}{20 \times 0.962} = 0.00721\ \text{rad} = 0.41^\circ. $$
+$$ \beta = \frac{\qty{0.9}{} \times \qty{0.15406}{}}{20 \times \qty{0.962}{}} = \qty{0.00721}{}\ \text{rad} = \qty{0.41}{}^\circ. $$
 For 10 nm it is 0.83°, and for 100 nm it is 0.08°.
 :::
 
