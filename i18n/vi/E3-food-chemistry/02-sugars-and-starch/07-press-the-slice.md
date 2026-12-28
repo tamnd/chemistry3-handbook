@@ -76,7 +76,7 @@ Phép thử nhìn từ bên cạnh. Cây thước đứng bên ngoài túi. *Bê
 
 ## Phân tích
 
-1. **Cây thước của bạn có thấy được không?** Đây là câu hỏi quan trọng nhất, và bạn trả lời được nó trước khi làm bài. Hãy lấy nghiên cứu ấy: sau hai ngày, bánh trong phòng cứng gấp khoảng 1,5 lần bánh mới, còn bánh trong tủ lạnh gấp khoảng 1,7 lần. Giả sử cái hộp làm một lát bánh *mới* lún 4 mm. Khi ấy ta chờ đợi khoảng $4/1{,}5 = 2{,}7$ mm cho bánh trong phòng và $4/1{,}7 = 2{,}4$ mm cho bánh trong tủ lạnh.
+1. **Cây thước của bạn có thấy được không?** Đây là câu hỏi quan trọng nhất, và bạn trả lời được nó trước khi làm bài. Hãy lấy nghiên cứu ấy: sau hai ngày, bánh trong phòng cứng gấp khoảng 1,5 lần bánh mới, còn bánh trong tủ lạnh gấp khoảng 1,7 lần. Giả sử cái hộp làm một lát bánh *mới* lún 4 mm. Khi ấy ta dự đoán khoảng $4/1{,}5 = 2{,}7$ mm cho bánh trong phòng và $4/1{,}7 = 2{,}4$ mm cho bánh trong tủ lạnh.
 2. **Đọc hai con số.** Chúng chênh nhau 0,3 mm, mà thước không cho thấy gì nhỏ hơn nửa milimét. Vậy hộp so với tủ lạnh có thể ra thứ tự nào cũng được, và đó không phải là lỗi của bạn. Ngăn đá so với tủ lạnh thì khác. Nếu lát từ ngăn đá mềm như bánh mới, thì đó là 4 mm so với 2,4 mm. Điều này bạn thấy được.
 3. **So với thứ tự của bạn.** Có hai phép so sánh, hộp với tủ lạnh và ngăn đá với tủ lạnh. Số liệu của bạn quyết định được phép nào?
 

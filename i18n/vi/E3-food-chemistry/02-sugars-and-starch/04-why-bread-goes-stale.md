@@ -66,7 +66,7 @@ Phải có cả hai, nên ta *nhân*. Một thừa số bằng không thì tích
 ::: law law:sta-worst-in-between (Chỗ tệ nhất nằm ở giữa) {lean="none: một định luật rút ra từ kinh nghiệm" evidence=lab:sta-staling-numbers}
 Một tinh thể cần mầm, thứ đến cùng cái lạnh, và cần chuyển động, thứ đến cùng hơi ấm. Vì vậy trong tinh bột đã nấu chín, trật tự lớn lên nhanh nhất ở một nhiệt độ nằm giữa thuỷ tinh và điểm nóng chảy, và chậm hơn ở cả hai phía.
 
-*Định luật đúng* cho tinh bột đã nấu chín có đủ nước. Nó cũng đúng, với cùng một dạng, cho glucose trong mật ong và cho nhiều chất nóng chảy gồm các mạch dài. *Nó không nói* nhiệt độ tệ nhất là bao nhiêu. Điều đó phải đo cho từng thực phẩm.
+*Định luật đúng* cho tinh bột đã nấu chín có đủ nước, và dưới cùng dạng ấy cho glucose trong mật ong và cho nhiều chất nóng chảy gồm các mạch dài. *Nó không nói* nhiệt độ tệ nhất là bao nhiêu. Điều đó phải đo cho từng thực phẩm.
 :::
 
 ::: example ex:sta-three-places (Tủ lạnh, hộp bánh và ngăn đá trong mô hình)
