@@ -20,7 +20,7 @@ Bạn cần khoảng 50 phút, ba tờ giấy dày khổ A4, một cái kéo đ�
 - **Kéo:** dùng kéo đầu tròn, cắt theo hướng ra xa bàn tay, và khép kéo lại khi đặt xuống. Trẻ em chỉ cắt khi có người lớn ngồi cạnh.
 - **Trẻ nhỏ:** trong phòng không có trẻ dưới sáu tuổi, vì mẩu giấy nhỏ và mẩu băng dính có thể vào miệng.
 - **Mắt:** bài này không cần kính bảo hộ, vì không có chất lỏng và không có thứ gì vỡ được. Giữ mũi kéo và đầu bút chì xa mặt.
-- **Bỏ đi:** giấy thì cho vào thùng giấy vụn.
+- **Vứt bỏ:** giấy thì cho vào thùng giấy vụn.
 - **Nếu có chuyện không ổn:** hãy gọi số cấp cứu. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi cả hai số vào đây trước khi bắt đầu. Cấp cứu: ______ Trung tâm chống độc: ______
 :::
 
