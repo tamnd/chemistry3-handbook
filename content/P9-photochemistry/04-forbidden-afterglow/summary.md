@@ -15,7 +15,7 @@ The chapter in four pictures: two orders of two spins, a door with a gap, a wait
 - *Phosphorescence* is light with a change of spin. It is redder than the glow, and in most cases later. Its yield is a share of a share.
 - *It needs stillness and no air.* Cold is one way to stillness, and stiffness is another.
 - *Oxygen is a triplet.* When it meets a molecule in T₁, two electrons change places, no spin turns, and singlet oxygen comes out, 94.3 kJ/mol above ordinary oxygen.
-- *Light from traps* is another thing. Warmth makes a star brighter, and it never makes a triplet brighter.
+- *Light from traps* is another thing. Warmth makes a star brighter, and it makes phosphorescence dimmer.
 
 ## The formulas and when they hold
 

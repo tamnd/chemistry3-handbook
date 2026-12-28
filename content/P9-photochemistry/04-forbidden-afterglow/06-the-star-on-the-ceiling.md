@@ -60,6 +60,8 @@ Two questions for a late light. Each test has one answer from a triplet and anot
 
 Only one of the two is safe by itself. Think of the NPB in its hard plastic. It is a triplet, and yet air does it little harm when the plastic keeps the oxygen away. So the test with air can be deceived, and the one with warmth decides. And in warmth, look at the brightness and not only at the time: both lights get shorter, and only one gets brighter.
 
+There is one light that could fool you here: the late glow of @fig:aft-slow-error, C. It needs a push of heat too, so warmth can make it stronger. It gives itself away by its colour, for it has the colour of the glow.
+
 ::: misconception mis:aft-star (A star that glows in the dark phosphoresces like a molecule)
 *Why people think so.* Both shine after the lamp is off, and both have the same name in the shop, in the newspaper and in many books.
 
