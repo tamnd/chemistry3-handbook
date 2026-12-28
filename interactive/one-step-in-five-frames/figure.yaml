@@ -1,0 +1,43 @@
+# B3, chapter 9. Two rounds of the ribosome on the first words of the insulin message, without the first two. The still picture is figs/B3/b3-09-one-step-in-five-frames.py.
+inputs:
+  - key: step
+    label: {en: "Frame", vi: "Hình"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+readout:
+  - key: chain
+    label: {en: "Amino acids in the chain", vi: "Số axit amin trong chuỗi"}
+    digits: 0
+  - key: gtp
+    label: {en: "GTP cut so far in these rounds", vi: "Số GTP đã cắt trong các vòng này"}
+    digits: 0
+say:
+  s1:
+    en: "Come. A loaded transfer RNA drifts into place A. Nobody has called it. Most that come are wrong and leave again."
+    vi: "Đến. Một RNA vận chuyển mang axit amin trôi vào vị trí A. Không ai gọi nó. Phần lớn những RNA đến là sai và lại rời đi."
+  s2:
+    en: "Test. Do its three letters pair with the word? A right one stays, and one GTP is cut."
+    vi: "Kiểm tra. Ba chữ của nó có bắt cặp với từ này không? RNA đúng thì ở lại, và một GTP bị cắt."
+  s3:
+    en: "Join. The whole chain goes over to the new amino acid. The transfer RNA in place P is empty now."
+    vi: "Nối. Cả chuỗi chuyển sang axit amin mới. RNA vận chuyển ở vị trí P giờ đã trống."
+  s4:
+    en: "Shift. The message and both transfer RNAs move by three letters. This costs a second GTP."
+    vi: "Dịch. Bản tin và cả hai RNA vận chuyển dịch đi ba chữ. Việc này tốn GTP thứ hai."
+  s5:
+    en: "Leave. The empty one goes out from place E. Place A is open, and the next word stands in it."
+    vi: "Rời đi. RNA trống đi ra từ vị trí E. Vị trí A mở, và từ tiếp theo đang nằm ở đó."
+# Counted by hand: the chain grows in the third frame of a round, and a GTP is cut in the second and in the fourth.
+checks:
+  - in: {step: 1}
+    out: {chain: 3, gtp: 0, say: s1}
+  - in: {step: 3}
+    out: {chain: 4, gtp: 1, say: s3}
+  - in: {step: 5}
+    out: {chain: 4, gtp: 2, say: s5}
+  - in: {step: 8}
+    out: {chain: 5, gtp: 3, say: s3}
+  - in: {step: 10}
+    out: {chain: 5, gtp: 4, say: s5}
