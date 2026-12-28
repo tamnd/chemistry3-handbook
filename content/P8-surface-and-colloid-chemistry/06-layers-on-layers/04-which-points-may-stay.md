@@ -92,7 +92,7 @@ Where the rules let you work. The usual window from 0.05 to 0.30 fits the silica
 
 Do the rules catch each bad window? They do not. A solid named MCM-41 has pores that are all alike, and at $x$ near 0.33 they fill in one jump. In @sec:bet-lab62-found you will meet a window that runs over this jump, keeps all four rules, and is still 15 percent too high. There $R^2$ falls to 0.95, and the picture shows the jump at once. *So look at the curve first, then at the rules, and at $R^2$ last.*
 
-One case we can test against the literature. LiChrospher Si-1000 is a silica with wide pores that is used as a standard. The value in the file is 26.1 m²/g [@pygaps2026]. Three windows give 25.8, 26.2 and 26.4. *On a kind solid the method is good to about 1 percent.*
+One case we can test against the literature. LiChrospher Si-1000 is a silica with wide pores that is used as a standard. The value in the file is 26.1 m²/g [@pygaps2026]. The windows from 0.05 to 0.30, to 0.25 and to 0.20 give 25.8, 26.2 and 26.4. Only the last one keeps all four rules. *On a kind solid the method is good to about 1 percent.*
 
 ::: check chk:bet-window
 1. A fit gives $n_\mathrm{m} = 3.2$ mmol/g, and the window runs from 1.1 to 2.9 mmol/g. Which rule is broken?
