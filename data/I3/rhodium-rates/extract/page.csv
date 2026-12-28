@@ -1,0 +1,6 @@
+what,value,note
+slope_printed,1.1e-4,"as on the page, L/(mol s), 25 degrees"
+words_printed,ca. 40 times larger than that measured for [RhI2(CO)2]-,as on the page
+slope_of_the_points,1.10e-03,our line through zero and the six points that we read from the picture
+from_the_barrier,8.70e-04,from 41 kJ/mol and -166 J/(mol K)
+forty_times,1.08e-03,40 times 2.71e-5

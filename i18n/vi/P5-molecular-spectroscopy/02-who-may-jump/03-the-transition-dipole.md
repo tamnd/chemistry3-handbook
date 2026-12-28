@@ -61,7 +61,7 @@ Một điện tích nguyên tố dời đi 1 nm tạo ra moment lưỡng cực 4
 
 ## Mũi tên có hướng {#sec:jmp-direction}
 
-Cái hộp chỉ có một hướng. Phân tử có ba hướng, và moment lưỡng cực chuyển mức là một mũi tên ở trong phân tử. Ở một phẩm màu dài, mũi tên nằm dọc theo mạch. Ánh sáng có trường chỉ dọc theo mũi tên thì bám được trọn vẹn. Ánh sáng có trường nằm ngang mũi tên thì không tìm thấy gì. Ở giữa hai trường hợp ấy, chỉ cái bóng của mũi tên là đáng kể, tức là $\mu\cos\theta$ (@fig:jmp-arrow).
+Cái hộp chỉ có một hướng. Phân tử có ba hướng, và moment lưỡng cực chuyển mức là một mũi tên ở trong phân tử. Ở một phẩm màu dài, mũi tên nằm dọc theo mạch. Ánh sáng có trường hướng dọc theo mũi tên thì bám được trọn vẹn. Ánh sáng có trường nằm ngang mũi tên thì không tìm thấy gì. Ở giữa hai trường hợp ấy, chỉ cái bóng của mũi tên là đáng kể, tức là $\mu\cos\theta$ (@fig:jmp-arrow).
 
 ::: figure fig:jmp-arrow {fig=p5-02-arrow-of-the-dipole width=1}
 Cùng một phân tử phẳng, vẽ ba lần, với mũi tên của moment lưỡng cực chuyển mức và hướng của trường. Con số là phần còn lại của độ mạnh trọn vẹn, $\cos^2\theta$.
@@ -69,10 +69,10 @@ Cùng một phân tử phẳng, vẽ ba lần, với mũi tên của moment lư�
 
 Trong chất khí hay chất lỏng, các phân tử nằm theo mọi hướng. Trung bình của $\cos^2\theta$ trên mọi hướng là $\tfrac13$, vì bình phương của ba cái bóng dọc theo $x$, $y$ và $z$ cộng lại thành trọn bình phương, và không hướng nào đặc biệt. Một phần ba này có mặt trong mọi công thức cho chất khí. Trong một tấm màng kéo căng có phẩm màu, hay trong một chiếc lá, các mũi tên có thể nằm có trật tự. Khi ấy màu sắc tuỳ vào cách bạn xoay ánh sáng.
 
-## Tốc độ đi theo bình phương {#sec:jmp-square}
+## Tốc độ tỉ lệ với bình phương {#sec:jmp-square}
 
 ::: law law:jmp-rate-goes-with-the-square (Tốc độ và bình phương) {evidence=xp:jmp-oh-in-a-trap lean="none: một định luật của tự nhiên, lấy từ lí thuyết về ánh sáng và vật chất trong P16"}
-Tốc độ của một bước nhảy nhờ ánh sáng giữa hai trạng thái tỉ lệ với $\lvert\boldsymbol\mu_{fi}\rvert^2$. Điều này đúng cho đường đi lên, cho đường đi xuống khi ánh sáng gọi, và cho đường tự rơi xuống. Nó đúng với ánh sáng yếu: chỉ ít phân tử được nhảy trong khoảng thời gian mà một phân tử đung đưa cùng nhịp với ánh sáng, chẳng hạn cho đến khi một phân tử bên cạnh va vào nó.
+Tốc độ của một bước nhảy nhờ ánh sáng giữa hai trạng thái tỉ lệ với $\lvert\boldsymbol\mu_{fi}\rvert^2$. Điều này đúng cho đường đi lên, cho đường đi xuống khi ánh sáng gọi, và cho đường tự rơi xuống. Nó đúng với ánh sáng yếu: trong khoảng thời gian mà một phân tử còn đung đưa cùng nhịp với ánh sáng, chẳng hạn cho đến khi một phân tử bên cạnh va vào nó, chỉ có ít phân tử nhảy.
 :::
 
 Vì sao là bình phương? Vì moment lưỡng cực được tính đến hai lần. Một moment lớn hơn trộn trạng thái trên vào với biên độ lớn hơn, và xác suất là bình phương của biên độ (@law:ope-shares). Với ánh sáng đi ra, bạn đã biết lí do từ sóng: đung đưa mạnh gấp đôi thì trường mạnh gấp đôi, và năng lượng gấp bốn.
@@ -82,7 +82,7 @@ Hãy bắt đầu bằng một cái ăng-ten. Một lưỡng cực đung đưa v
 $$ P = \frac{(2\pi\nu)^4\,p^2}{12\pi\varepsilon_0c^3}. $$ {#eq:jmp-aerial}
 Đây là một định luật của điện học, từ thời chưa có lượng tử. (Physics 3.0 dẫn nó ra.) Một photon có năng lượng $h\nu$. Vậy $P/h\nu$ cho biết mỗi giây có bao nhiêu photon rời đi.
 
-$p$ nào thuộc về một phân tử? Sự đung đưa của một trạng thái trộn đều lên đến $\mu_{ul}$. Nhưng một phân tử ở trạng thái trên không phải là trạng thái trộn đều, và định luật cũ không trả lời được. Lí thuyết đầy đủ nói: hãy đặt $p = 2\mu_{ul}$. Chúng ta lấy thừa số này từ P16. Phần còn lại là phép nhân:
+Với một phân tử thì $p$ là bao nhiêu? Sự đung đưa của một trạng thái trộn đều lên đến $\mu_{ul}$. Nhưng một phân tử ở trạng thái trên không phải là trạng thái trộn đều, và định luật cũ không trả lời được. Lí thuyết đầy đủ nói: hãy đặt $p = 2\mu_{ul}$. Chúng ta lấy thừa số này từ P16. Phần còn lại là phép nhân:
 $$ A_{ul} = \frac{16\pi^3\nu^3}{3\varepsilon_0hc^3}\,\lvert\mu_{ul}\rvert^2. $$ {#eq:jmp-life}
 $A_{ul}$ là xác suất trong mỗi giây để trạng thái trên $u$ rơi xuống trạng thái dưới $l$. Nếu không có đường nào khác đi xuống, thời gian sống trung bình là $\tau = 1/A_{ul}$.
 :::
@@ -90,13 +90,13 @@ $A_{ul}$ là xác suất trong mỗi giây để trạng thái trên $u$ rơi xu
 Khi làm việc với các con số, hãy đặt số sóng theo cm⁻¹ và moment lưỡng cực theo debye. Khi ấy
 $$ A_{ul} = \qty{3.136e-7}{}\;\mathrm{s^{-1}} \times \left(\frac{\mu_{ul}}{\mathrm D}\right)^2 \left(\frac{\tilde\nu}{\mathrm{cm^{-1}}}\right)^3. $$ {#eq:jmp-handy}
 
-::: example ex:jmp-life-of-a-shake (Đời sống của một dao động)
+::: example ex:jmp-life-of-a-shake (Thời gian sống của một dao động)
 Hydrogen chloride rơi từ mức dao động thứ nhất xuống mức thấp nhất với 2886 cm⁻¹ và 0,072 D. Khi ấy
 $$ A = \qty{3.136e-7}{} \cdot \qty{0.072}{}^2 \cdot 2886^3 = \qty{39}{s^{-1}}, $$
 và thời gian sống là 26 ms. *Nhìn lại.* Thế có lâu không? Liên kết dao động một lần trong 11,6 fs. Vậy phân tử dao động khoảng hai triệu triệu lần rồi ánh sáng của nó mới đi ra. Trong một chất khí thật, nó va vào phân tử khác từ lâu trước đó, và cho năng lượng đi mà không cần ánh sáng.
 :::
 
-::: example ex:jmp-life-of-lyman (Đời sống của một electron ở trên cao)
+::: example ex:jmp-life-of-lyman (Thời gian sống của một electron ở trên cao)
 Một nguyên tử hydrogen rơi từ 2p xuống 1s với ánh sáng 121,567 nm, tức là 82 259 cm⁻¹. Tích phân với hai hàm cho 0,745 lần bán kính Bohr, tức là 1,893 D. Vậy
 $$ A = \qty{3.136e-7}{} \cdot \qty{1.893}{}^2 \cdot \qty{82259}{}^3 = \qty{6.26e8}{s^{-1}}, $$
 và thời gian sống là 1,60 ns.
@@ -105,14 +105,14 @@ và thời gian sống là 1,60 ns.
 Các bảng của National Institute of Standards and Technology cho $6{,}265 \times 10^8$ s⁻¹ với bước nhảy này [@kramida2024]. Phép tính của chúng ta khớp với nó đến một phần nghìn. Nhưng con số trong bảng cũng lại là một phép tính. Có thời gian sống nào mà người ta đã theo dõi thật không?
 
 ::: experiment xp:jmp-oh-in-a-trap (Một phân tử chờ trong bóng tối)
-Năm 2005, một nhóm ở Berlin và Nijmegen hãm chậm OH, một phân tử gồm một nguyên tử oxygen và một nguyên tử hydrogen, cho đến khi nó gần như đứng yên. Họ giữ nó trong một cái bẫy làm bằng điện trường, trong chân không, ở trạng thái dao động thứ nhất. Ở đó không có gì chạm vào các phân tử. Nhóm đếm xem sau những khoảng thời gian khác nhau còn lại bao nhiêu. Thời gian sống của dao động đo được là 59,0 ms, với độ bất định 2,0 ms. Từ moment lưỡng cực chuyển mức, tính ra từ các đám mây electron, họ đã tính được 57,7 ms, với độ bất định 1,0 ms [@vandemeerakker2005].
+Năm 2005, một nhóm ở Berlin và Nijmegen hãm chậm OH, một phân tử gồm một nguyên tử oxygen và một nguyên tử hydrogen, cho đến khi nó gần như đứng yên. Họ giữ nó trong một cái bẫy làm bằng điện trường, trong chân không, ở trạng thái dao động thứ nhất. Ở đó không có gì chạm vào các phân tử. Nhóm đếm xem sau những khoảng thời gian khác nhau còn lại bao nhiêu. Thời gian sống của dao động đo được là 59,0 ms, với độ không đảm bảo 2,0 ms. Từ moment lưỡng cực chuyển mức, tính ra từ các đám mây electron, họ đã tính được 57,7 ms, với độ không đảm bảo 1,0 ms [@vandemeerakker2005].
 :::
 
 Ở đây, vế phải và vế trái của @eq:jmp-life đến từ hai nơi khác nhau. Chúng gặp nhau.
 
-## Màu có luỹ thừa ba {#sec:jmp-cube}
+## Màu sắc tính theo luỹ thừa ba {#sec:jmp-cube}
 
-Giữa dao động và electron, thời gian sống khác nhau 16 triệu lần. Các moment lưỡng cực chỉ giải thích được 700 lần trong số đó. Phần còn lại là màu sắc. Trong @eq:jmp-life, tần số đứng với luỹ thừa ba.
+Giữa dao động và electron, thời gian sống khác nhau 16 triệu lần. Các moment lưỡng cực chỉ giải thích được 700 lần trong số đó. Phần còn lại là do màu sắc. Trong @eq:jmp-life, tần số đứng với luỹ thừa ba.
 
 ::: example ex:jmp-nu-cubed (Cùng một moment lưỡng cực ở hai vùng)
 Hãy cho một phân tử 1 D cho một bước nhảy quay ở 3,8 cm⁻¹ và 1 D cho một bước nhảy của electron ở 25 000 cm⁻¹. Hai tốc độ khác nhau
@@ -120,7 +120,7 @@ $$ \left(\frac{\qty{25000}{}}{\qty{3.8}{}}\right)^3 = \qty{2.8e11}{}. $$
 Phân tử quay sẽ chờ 16 giờ, còn electron chờ 0,2 µs.
 :::
 
-Vì thế từ "ánh sáng" có những khuôn mặt khác nhau đến vậy. Các phân tử được ánh sáng tử ngoại nâng lên thì sáng lên trong vòng vài nanogiây. Các phân tử quay nhanh hơn những phân tử bên cạnh thì hầu như không bao giờ tự phát sáng. Chúng trút bớt năng lượng khi va vào một thứ gì đó. @fig:jmp-life-map cho thấy các thời gian sống trên toàn bộ dải, và @fig:jmp-four-regions xếp bốn trong số đó vào một bảng.
+Vì thế từ "ánh sáng" có những khuôn mặt khác nhau đến vậy. Các phân tử được ánh sáng tử ngoại nâng lên thì sáng lên trong vòng vài nanô giây. Các phân tử quay nhanh hơn những phân tử bên cạnh thì hầu như không bao giờ tự phát sáng. Chúng trút bớt năng lượng khi va vào một thứ gì đó. @fig:jmp-life-map cho thấy các thời gian sống trên toàn bộ dải, và @fig:jmp-four-regions xếp bốn trong số đó vào một bảng.
 
 ::: figure fig:jmp-life-map {fig=p5-02-from-dipole-to-life width=1}
 Thời gian sống theo số sóng, với các moment lưỡng cực chuyển mức 0,1; 1 và 10 D. Tính bằng công thức của mục này. Cả hai thang đi theo luỹ thừa của mười.

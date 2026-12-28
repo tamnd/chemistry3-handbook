@@ -35,10 +35,10 @@ readout:
 say:
   stick:
     en: "A stick. All atoms lie on the dashed axis, so the moment around it is zero. The other two are equal."
-    vi: "Một cây gậy. Mọi nguyên tử nằm trên trục nét gạch, nên moment quanh trục này bằng 0. Hai moment kia bằng nhau."
+    vi: "Một cây gậy. Mọi nguyên tử nằm trên trục nét đứt, nên moment quanh trục này bằng 0. Hai moment kia bằng nhau."
   top:
     en: "A top. Look along the dashed axis: a third of a turn brings the molecule back to itself."
-    vi: "Một con quay. Hãy nhìn dọc theo trục nét gạch: xoay một phần ba vòng là phân tử trùng với chính nó."
+    vi: "Một con quay. Hãy nhìn dọc theo trục nét đứt: xoay một phần ba vòng là phân tử trùng với chính nó."
   ball:
     en: "A ball for all turning: three equal moments, although the molecule looks like a pyramid."
     vi: "Khi quay, nó như một quả cầu: ba moment bằng nhau, dù phân tử trông như một hình chóp."

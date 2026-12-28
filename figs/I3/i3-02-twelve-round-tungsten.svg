@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i3-02-twelve-round-tungsten from figs/I3/i3-02-clouds.py, function tungsten; fig:ctn-tungsten -->
-<metadata id="m3-figure">{"name": "i3-02-twelve-round-tungsten", "source": "figs/I3/i3-02-clouds.py", "function": "tungsten", "labels": ["fig:ctn-tungsten"], "sha256": "1653784cdd0c8844c153e2a73d174bd196c69107c9aa92950403d50914e34dec", "kind": "molecule-3d", "alt": "Left tungsten with six carbon atoms at the corners of a prism, a wide triangle above and a narrower one below. Right a sheet: metal 6, six methyl groups 6, total 12."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-twelve-round-tungsten", "source": "figs/I3/i3-02-clouds.py", "function": "tungsten", "labels": ["fig:ctn-tungsten"], "sha256": "0e601c2d09d6003430b33f5543e0dcf18dfdd9b66ea74f43024e8186a50b9aea", "kind": "molecule-3d", "alt": "Left tungsten with six carbon atoms at the corners of a prism, a wide triangle above and a narrower one below. Right a sheet: metal 6, six methyl groups 6, total 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,36 @@
+title: Two Steady States
+budget: 42
+concepts: [steady-state-multiplicity, ignition-and-extinction]
+figures:
+  - t6-05-opening-monday-tuesday
+  - t6-05-three-views-two-states
+  - t6-05-match-and-wood
+  - t6-05-heat-removed
+  - t6-05-heat-made
+  - t6-05-why-an-s
+  - t6-05-three-crossings
+  - t6-05-check-how-many
+  - t6-05-push-to-the-right
+  - t6-05-ball-on-hills
+  - t6-05-check-which-falls
+  - t6-05-jump-up
+  - t6-05-stays-lit
+  - t6-05-loop-of-history
+  - t6-05-check-read-the-loop
+  - t6-05-flow-instead-of-feed
+  - t6-05-feed-as-coolant
+  - t6-05-two-lines-of-a-loop
+  - t6-05-candle
+  - t6-05-start-needs-a-push
+  - t6-05-plane-of-t-and-x
+  - t6-05-watersheds
+  - t6-05-cooling-turned
+  - t6-05-swinging-tank
+  - t6-05-lab-film-over-s
+  - t6-05-lab-table-of-steps
+  - t6-05-error-one-answer
+  - t6-05-problem-cold-morning
+  - t6-05-summary-cold-ridge-hot
+sims: []
+data: []
+sources: [cheema2018, davis2003, vogel2012]

@@ -24,10 +24,10 @@ Bạn cần giấy kẻ ô, hoặc một chương trình vẽ được các đi�
 
 1. **Đoán.** Từ một bậc sang hai bậc, diện tích giảm bao nhiêu lần? Hãy viết một con số cho mỗi phân tử trước khi tính.
 2. **Giá.** Chia mỗi diện tích cho diện tích tiếp theo. Với mỗi phân tử, bạn có hai con số.
-3. **Lôgarit.** Lấy lôgarit (cơ số mười) của sáu diện tích.
-4. **Vẽ.** Đặt số bậc trên trục ngang và lôgarit trên trục đứng. Dùng hai loại chấm. Chừa chỗ cho bậc thứ tư.
+3. **Logarit.** Lấy logarit (cơ số mười) của sáu diện tích.
+4. **Vẽ.** Đặt số bậc trên trục ngang và logarit trên trục đứng. Dùng hai loại chấm. Chừa chỗ cho bậc thứ tư.
 5. **Đi tiếp.** Với mỗi phân tử, kẻ một đường thẳng qua hai điểm cuối rồi đọc diện tích cho bốn bậc. Đó là dự đoán của bạn.
-6. **Sự giảm kia.** Tính moment lưỡng cực chuyển mức của mỗi dải bằng @eq:jmp-area. Từ bậc này sang bậc sau, *moment lưỡng cực* giảm bao nhiêu lần?
+6. **Một sự giảm khác.** Tính moment lưỡng cực chuyển mức của mỗi dải bằng @eq:jmp-area. Từ bậc này sang bậc sau, *moment lưỡng cực* giảm bao nhiêu lần?
 
 :::
 
@@ -45,13 +45,13 @@ Diện tích các dải theo số bậc, trên thang luỹ thừa của mười.
 | một sang hai | 135 lần | 41 lần | 0,0066 | 0,0081 |
 | hai sang ba | 167 lần | 133 lần | 0,00042 | 0,00058 |
 
-Các lôgarit là −16,99; −19,12 và −21,34 cho carbon monoxide, và −17,20; −18,82 và −20,94 cho hydrogen chloride.
+Các logarit là −16,99; −19,12 và −21,34 cho carbon monoxide, và −17,20; −18,82 và −20,94 cho hydrogen chloride.
 
-*Bốn bậc.* Một đường thẳng qua hai điểm cuối cho 2,8 × 10⁻²⁴ cm với carbon monoxide và 8,7 × 10⁻²⁴ cm với hydrogen chloride. Các danh sách có 1,64 × 10⁻²⁴ và 4,43 × 10⁻²⁴. Vậy trong cả hai trường hợp, dự đoán cao quá khoảng hai lần. Cứ thêm một bậc thì giá lại tăng một chút.
+*Bốn bậc.* Một đường thẳng qua hai điểm cuối cho 2,8 × 10⁻²⁴ cm với carbon monoxide và 8,7 × 10⁻²⁴ cm với hydrogen chloride. Các danh sách có 1,64 × 10⁻²⁴ và 4,43 × 10⁻²⁴. Vậy trong cả hai trường hợp, dự đoán cao hơn khoảng hai lần. Cứ thêm một bậc thì giá lại tăng một chút.
 
-**Các con số nói gì.** Với một lò xo hoàn hảo và một moment lưỡng cực thẳng, các điểm thứ hai, thứ ba và thứ tư sẽ hoàn toàn không có trên giấy của bạn. Trong các liên kết thật, thêm một bậc thì mất từ 40 đến 300 lần. Giá ấy đắt, và nó đều đặn. Một dải bị cấm không phải là chuyện tình cờ. Nó cho biết liên kết cách một lò xo hoàn hảo bao xa, và moment lưỡng cực cách một đường thẳng bao xa.
+**Các con số nói gì.** Với một lò xo hoàn hảo và một moment lưỡng cực thẳng, các điểm thứ hai, thứ ba và thứ tư sẽ hoàn toàn không có trên giấy của bạn. Trong các liên kết thật, thêm một bậc thì diện tích giảm từ 40 đến 300 lần. Giá ấy đắt, và nó đều đặn. Một dải bị cấm không phải là chuyện tình cờ. Nó cho biết liên kết cách một lò xo hoàn hảo bao xa, và moment lưỡng cực cách một đường thẳng bao xa.
 
-**Các con số không nói gì.** Chúng không nói bên nào trong hai bên có lỗi. Lò xo và moment lưỡng cực đều mở được cửa, và trong diện tích chúng đi cùng nhau. Chương 4 có dụng cụ cho lò xo. Các con số cũng không cho bạn biết cái gì là đo được và cái gì là tính ra. Tác giả của các danh sách đã khớp một đường cong với những vạch đo được, rồi lấy từ đường cong ấy những vạch mà chưa ai đo.
+**Điều các con số không nói.** Chúng không nói bên nào trong hai bên có lỗi. Lò xo và moment lưỡng cực đều mở được cửa, và trong diện tích chúng đi cùng nhau. Chương 4 có dụng cụ cho lò xo. Các con số cũng không cho bạn biết cái gì là đo được và cái gì là tính ra. Tác giả của các danh sách đã khớp một đường cong với những vạch đo được, rồi lấy từ đường cong ấy những vạch mà chưa ai đo.
 
 **Nếu số của bạn khác.** Nếu các điểm trên hình không nằm trên một đường hơi cong, hãy xem lại các số mũ. Một số mũ lệch một thì dời điểm đi trọn một đơn vị. Nếu các moment lưỡng cực của bạn lớn quá nhiều, bạn đã quên lấy căn.
 

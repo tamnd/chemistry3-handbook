@@ -15,7 +15,7 @@ Bốn câu nghe có vẻ đúng. Với mỗi câu, có một vạch trong một 
 
 Các vạch là những bước đi trên thang chứ không phải các thanh ngang của nó. Nếu các thanh ngang cách đều nhau thì mọi bước đều như nhau, và mọi vạch sẽ rơi vào *một* chỗ (@fig:rgd-wrong-line).
 
-*Một câu tốt hơn:* các thanh ngang nằm ở 0, 2, 6 và 12; các bước là 2, 4 và 6; và chỉ có hiệu của các bước là đều nhau (@sec:rgd-ladder-and-comb).
+*Một câu tốt hơn:* các thanh ngang nằm ở 0, 2, 6 và 12; các bước là 2, 4 và 6; và chỉ có hiệu giữa hai bước liền nhau là không đổi (@sec:rgd-ladder-and-comb).
 :::
 
 ::: figure fig:rgd-wrong-line {fig=p5-03-wrong-line-at-each-level width=1}
@@ -58,5 +58,5 @@ Một liên kết luôn chuyển động. Cái mà bảng cho là một giá tr�
 | -------------- | -------------- | -------------- | -------------- |
 | Liên kết của CO dài bao nhiêu? | các vạch từ 115 GHz trở lên [@jplco2026] | 113,09 pm, cho một cây gậy cứng | ở đây không có gì; Chương 5 tìm ra $R_\mathrm{e}$ |
 | Các liên kết của OCS dài bao nhiêu? | năm hằng số [@nisttriatomic] | 116 và 156 pm | chữ số tiếp theo, nếu chỉ có những con số này |
-| Một đám mây lạnh ấm đến đâu? | tỉ số của hai vạch | nhiệt độ, nếu các phân tử chia sẻ năng lượng với nhau | chúng có chia sẻ không |
+| Một đám mây lạnh có nhiệt độ bao nhiêu? | tỉ số của hai vạch | nhiệt độ, nếu các phân tử chia sẻ năng lượng với nhau | chúng có chia sẻ không |
 | HCl cứng đến đâu? | chiếc lược khép dần lại [@jplcatalog2026] | dao động ở 2950 cm⁻¹ | hai phần trăm cuối cùng, dành cho Chương 4 |

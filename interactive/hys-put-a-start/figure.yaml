@@ -1,0 +1,48 @@
+# T6, chapter 5. The map of our tank with a feed of 300 K: the reader puts a start, and the road of the tank is computed from there for 2000 s
+# (Runge and Kutta, steps of at most 0.5 s). The black line is the ridge, followed backwards from the middle state. The tank is that of figs/T6/_t6_05.py.
+# The still picture is figs/T6/t6-05-watersheds.
+inputs:
+  - key: t
+    label: {en: "Start: temperature, K", vi: "Xuất phát: nhiệt độ, K"}
+    min: 300
+    max: 370
+    step: 1
+    start: 340
+  - key: x
+    label: {en: "Start: conversion", vi: "Xuất phát: độ chuyển hóa"}
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0
+readout:
+  - key: end
+    label: {en: "It ends at, K", vi: "Kết thúc ở, K"}
+    digits: 0
+  - key: top
+    label: {en: "The hottest moment, K", vi: "Lúc nóng nhất, K"}
+    digits: 0
+say:
+  cold:
+    en: "It ends cold. The stream takes more than the reaction makes."
+    vi: "Nó kết thúc ở trạng thái lạnh. Dòng chảy lấy đi nhiều nhiệt hơn phản ứng sinh ra."
+  hot:
+    en: "It ends hot."
+    vi: "Nó kết thúc ở trạng thái nóng."
+  over:
+    en: "It ends hot, and on its way it gets hotter than it stays. That is the fresh A of the start."
+    vi: "Nó kết thúc ở trạng thái nóng, và trên đường đi có lúc nóng hơn cả nơi nó dừng. Đó là do lượng A còn mới lúc xuất phát."
+checks:
+  - in: {t: 330, x: 0}
+    out: {end: 301.41011300599325, top: 330, say: cold}
+  - in: {t: 335, x: 0}
+    out: {end: 301.41011472934883, top: 335.0000730549922, say: cold}
+  - in: {t: 340, x: 0}
+    out: {end: 418.69541314966557, top: 439.09431891824846, say: over}
+  - in: {t: 360, x: 0.95}
+    out: {end: 301.41011783105665, top: 360, say: cold}
+  - in: {t: 350, x: 0.7}
+    out: {end: 301.4101177856549, top: 350, say: cold}
+  - in: {t: 370, x: 0}
+    out: {end: 418.69541321587445, top: 486.95668778755294, say: over}
+  - in: {t: 300, x: 1}
+    out: {end: 301.4101108904261, top: 301.4101108904261, say: cold}
