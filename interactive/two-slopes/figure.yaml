@@ -38,6 +38,6 @@ say:
 # Computed with a second program, figs/M2/_m2_vac.py.
 checks:
   - in: {dirt: 0, t: 1000}
-    out: {x: 100.96, own: 100.96, times: 1, say: pure}
+    out: {x: 100.959654, own: 100.959654, times: 1, say: pure}
   - in: {dirt: 10, t: 800}
-    out: {x: 11.836, own: 4.6624, times: 2.5387, say: both}
+    out: {x: 11.8364962, own: 4.66236849, times: 2.5387303, say: both}
