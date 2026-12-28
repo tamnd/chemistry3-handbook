@@ -89,7 +89,7 @@ For @chk:zng-single. Three spreads of chain lengths, made up.
 
 One metal atom, all sites equal, and still the plastic can be a mess. With two loose, equal rings the chain is atactic: the groups stand up and down as a coin falls [@shamiri2014]. Equal sites are not enough. The site has to *prefer* a face.
 
-For this the chemists tied the two rings together with a short bridge, so that they can no longer turn. And they hung a second ring on each of them. Such a molecule has a handle at the top left and one at the bottom right.
+For this the chemists tied the two rings together with a short bridge, so that they can no longer turn. And they hung a second ring on each of them. Seen from the front, one of the added rings stands at the top left and the other at the bottom right.
 
 ::: figure fig:zng-quadrants {fig=i3-12-quadrants-of-the-rings width=1}
 The front of the metal, cut into four quarters. Two of them are full, because a part of a ring stands there. The other two have room. Half a turn about the middle gives the same picture. A drawing.
@@ -120,12 +120,12 @@ Take care with the words. In site control the *chain* is part of the machine as 
 
 From this rule a chemist can foretell. Rings that come back to themselves by half a turn: the same face at both places, isotactic. Rings with a mirror through the middle: the two places prefer opposite faces, and since the chain changes sides after each step, up and down take turns. Such a catalyst was made in 1988, and its plastic was syndiotactic [@wikipediakaminsky2026]. Two loose rings: no rule, atactic.
 
-::: table tab:zng-rings-and-chains (From the shape of the rings to the chain)
 | Shape of the rings | The two places prefer | The chain |
 |:--|:--|:--|
 | two loose rings, no bridge | no face | atactic |
 | bridge, half a turn gives the same | the same face | isotactic |
 | bridge, a mirror gives the same | opposite faces | syndiotactic |
-:::
+
+Table: From the shape of the rings to the chain, as site control foretells it.
 
 *Stop here.* The table is a claim about something that nobody can watch. What in the finished plastic would tell you that the rings made the choice, and not the last unit of the chain? Look at your two drawings from the first page.

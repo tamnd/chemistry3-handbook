@@ -33,7 +33,7 @@ You need three things.
 
 *Two patterns of a chain.* In an isotactic chain all side groups stand on one side of the flat zigzag. In a syndiotactic chain they stand on the two sides in turn (@def:tac-tacticity). Two neighbours on the same side get the letter *m*, on opposite sides *r* (@law:tac-m-and-r).
 
-*The step.* An alkene and a chain are neighbours on one metal. The chain moves over to the near carbon atom of the alkene, and the far one takes the bond to the metal. This is a migratory insertion, the subject of Chapter 8. You find its four frames in @fig:tac-insertion.
+*The step.* An alkene and a chain are neighbours on one metal. The chain moves over to the near carbon atom of the alkene, and the far one takes the bond to the metal. This is a migratory insertion (@def:mig-migratory-insertion). You find its four frames in @fig:tac-insertion.
 
 *The sandwich.* A flat ring of five carbon atoms, Cp, holds a metal with all five and brings 5 electrons to the count (@def:snd-sandwich-complex, @def:ctn-covalent-count).
 
