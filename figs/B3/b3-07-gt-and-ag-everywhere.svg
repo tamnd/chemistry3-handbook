@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-07-gt-and-ag-everywhere from figs/B3/b3-07-gt-and-ag-everywhere.py, function everywhere; fig:rnp-everywhere -->
-<metadata id="m3-figure">{"name": "b3-07-gt-and-ag-everywhere", "source": "figs/B3/b3-07-gt-and-ag-everywhere.py", "function": "everywhere", "labels": ["fig:rnp-everywhere"], "sha256": "af53d00c20aeb965fc5bfd1bd6effeee2b70404a2a7bfe7d9f607a1440346cad", "kind": "graph", "alt": "The gene of insulin as a line with boxes. Above it a row of 70 short lines for GT, below it a row of 107 short lines for AG. They stand everywhere. Two in each row are long and red: those at the ends of the two introns."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-gt-and-ag-everywhere", "source": "figs/B3/b3-07-gt-and-ag-everywhere.py", "function": "everywhere", "labels": ["fig:rnp-everywhere"], "sha256": "ea03e091dd1e58a0c613e0e2c8e15130cd9004e9ef2ccf8d6d4e8844a0e21c9d", "kind": "graph", "alt": "The gene of insulin as a line with boxes. Above it a row of 70 short lines for GT, below it a row of 107 short lines for AG. They stand everywhere. Two in each row are long and red: those at the ends of the two introns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

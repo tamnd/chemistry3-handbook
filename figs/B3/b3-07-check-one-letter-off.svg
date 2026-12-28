@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure b3-07-check-one-letter-off from figs/B3/b3-07-check-one-letter-off.py, function check_one_letter_off; fig:rnp-check-off -->
-<metadata id="m3-figure">{"name": "b3-07-check-one-letter-off", "source": "figs/B3/b3-07-check-one-letter-off.py", "function": "check_one_letter_off", "labels": ["fig:rnp-check-off"], "sha256": "60f125f81490e743978b0aec9b8df50d38c56f3ea0b34cb27715319d2e6a88f3", "kind": "drawing", "alt": "Two rows of letters. In the upper row the end of exon 2, GAGGACCUGCAGG, is joined to the beginning of exon 3, UGGGGCAGGUG, and brackets mark the words of three. In the lower row one more G stands between them, and there are no brackets."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-check-one-letter-off", "source": "figs/B3/b3-07-check-one-letter-off.py", "function": "check_one_letter_off", "labels": ["fig:rnp-check-off"], "sha256": "00dc284435ec0c37d0c15c567e26b952a360a013d16c087d80e095a1aeebe48b", "kind": "drawing", "alt": "Two rows of letters. In the upper row the end of exon 2, GAGGACCUGCAGG, is joined to the beginning of exon 3, UGGGGCAGGUG, and brackets mark the words of three. In the lower row one more G stands between them, and there are no brackets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

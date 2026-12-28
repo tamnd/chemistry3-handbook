@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-07-loops-of-1977 from figs/B3/b3-07-loops-of-1977.py, function loops; fig:rnp-loops -->
-<metadata id="m3-figure">{"name": "b3-07-loops-of-1977", "source": "figs/B3/b3-07-loops-of-1977.py", "function": "loops", "labels": ["fig:rnp-loops"], "sha256": "ea94c133e229693818d5f5bfd7e74192ec658a0df65e148e4c6a6ec1a7f8a5ba", "kind": "drawing", "alt": "A thin line for the message runs along the bottom. The strand of the gene lies on it at three places, joined by short bars, and between them it leaves the message in a small loop and a large loop."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-loops-of-1977", "source": "figs/B3/b3-07-loops-of-1977.py", "function": "loops", "labels": ["fig:rnp-loops"], "sha256": "3460351445ec82dacba3abfc8405d704362d9a9264e055ac50b416084f5a7cc1", "kind": "drawing", "alt": "A thin line for the message runs along the bottom. The strand of the gene lies on it at three places, joined by short bars, and between them it leaves the message in a small loop and a large loop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
