@@ -35,7 +35,7 @@ The curve belongs to one vessel on one day. What may change before the reaction 
 What do you do with so many doubts? Do not list them and then print one number after all. *Compute* each doubt. Change one thing, do the sum again, and write down where the result goes.
 
 ::: example ex:mdl-a-range-for-one-test (What would react in the vessel of test 2.1?)
-*What we know.* 973 mL, 0.60 L/min by the meter, so $\tau = \qty{97.3}{s}$. A first-order reaction with $k\tau = 2$. We used all the readings of the record.
+*What we know.* 973 mL, 0.60 L/min by the meter, so $\tau = \qty{97.3}{s}$. A first-order reaction with $k\tau = 2$. We used all the readings of the record, so the mean below is 82.6 s and not the 84 s of the short table in @sec:rtd-data-compare.
 
 *As it stands,* with clear water as the zero: 63 percent of the salt is found, $\bar t = \qty{82.6}{s}$, and the sum over the ages gives $X = 0.685$.
 

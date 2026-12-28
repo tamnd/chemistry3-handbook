@@ -86,7 +86,7 @@ Tank with everything mixed against tank with closed bags, for three orders. Abov
 
 Below order one all is turned round. Then the rate falls more slowly than the concentration, and thin liquid works better than its share. With order one half and one chance, the mixed tank gives 0.618 and the bags give 0.568. An order below one is no curiosity. On a surface that is nearly full of A the rate hardly depends on A at all.
 
-How much does all this matter? In our examples it is worth between two and seven points in a hundred. For thin liquids that a stirrer moves well the tank is close to *early*. For a syrup, or for a liquid that is spread as drops in another one, it can be close to *late*. When two reactions compete for A, the mixing can also decide what you get, and not only how much. That is a matter for Chapter 3.
+How much does all this matter? In our examples it is worth between two and seven points in a hundred. For thin liquids that a stirrer moves well the tank is close to *early*. For a syrup, or for a liquid that is spread as drops in another one, it can be close to *late*. When two reactions compete for A, the mixing can also decide what you get, and not only how much. Chapter 3 shows for tanks and tubes why the level of A decides there (@sec:sel-level-decides).
 
 ::: figure fig:mdl-check-does-it-care {fig=t6-08-check-does-it-care width=1}
 For the first question below. Four reactions, all in vessels with the same measured curve.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.57pt" height="211.4pt" viewBox="0 0 369.57 211.4">
 <!-- figure t6-08-mixed-or-in-bags from figs/T6/t6-08-mixed-or-in-bags.py, function way; fig:mdl-mixed-or-in-bags -->
-<metadata id="m3-figure">{"name": "t6-08-mixed-or-in-bags", "source": "figs/T6/t6-08-mixed-or-in-bags.py", "function": "way", "labels": ["fig:mdl-mixed-or-in-bags"], "sha256": "2019e34a69975f4de1bfb66807549262853f4fd578fabeb53087ab64edbe653e", "kind": "graph", "alt": "Conversion of a second-order reaction against k c0 tau from zero to ten. Three curves rise from zero. The lowest is the mixed tank with 0.500 at two and 0.730 at ten. Above it the tank with closed bags with 0.539 and 0.799. The highest is the tube with 0.667 and 0.909."}</metadata>
+<metadata id="m3-figure">{"name": "t6-08-mixed-or-in-bags", "source": "figs/T6/t6-08-mixed-or-in-bags.py", "function": "way", "labels": ["fig:mdl-mixed-or-in-bags"], "sha256": "9389d01692b6c2d2da5d4326da72ce8cc7dc1df4e29e7b2400838bfcb91e8eac", "kind": "graph", "alt": "Conversion of a second-order reaction against k c0 tau from zero to ten. Three curves rise from zero. The lowest is the mixed tank with 0.500 at two and 0.730 at ten. Above it the tank with closed bags with 0.539 and 0.799. The highest is the tube with 0.667 and 0.909."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -226,27 +226,27 @@
 <use xlink:href="#glyph-0-13" x="325.8" y="58.646"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-0" x="292.897" y="68.342"/>
-<use xlink:href="#glyph-0-1" x="297.055" y="68.342"/>
-<use xlink:href="#glyph-0-4" x="299.022" y="68.342"/>
-<use xlink:href="#glyph-0-9" x="303.18" y="68.342"/>
-<use xlink:href="#glyph-0-9" x="307.337" y="68.342"/>
+<use xlink:href="#glyph-0-0" x="292.897" y="70.49"/>
+<use xlink:href="#glyph-0-1" x="297.055" y="70.49"/>
+<use xlink:href="#glyph-0-4" x="299.022" y="70.49"/>
+<use xlink:href="#glyph-0-9" x="303.18" y="70.49"/>
+<use xlink:href="#glyph-0-9" x="307.337" y="70.49"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-14" x="313.73" y="68.342"/>
-<use xlink:href="#glyph-0-15" x="317.557" y="68.342"/>
-<use xlink:href="#glyph-0-16" x="319.917" y="68.342"/>
-<use xlink:href="#glyph-0-17" x="324.423" y="68.342"/>
-<use xlink:href="#glyph-0-13" x="327.91" y="68.342"/>
+<use xlink:href="#glyph-0-14" x="313.73" y="70.49"/>
+<use xlink:href="#glyph-0-15" x="317.557" y="70.49"/>
+<use xlink:href="#glyph-0-16" x="319.917" y="70.49"/>
+<use xlink:href="#glyph-0-17" x="324.423" y="70.49"/>
+<use xlink:href="#glyph-0-13" x="327.91" y="70.49"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-18" x="331.97" y="68.342"/>
+<use xlink:href="#glyph-0-18" x="331.97" y="70.49"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-12" x="338.729" y="68.342"/>
-<use xlink:href="#glyph-0-19" x="343.137" y="68.342"/>
-<use xlink:href="#glyph-0-20" x="347.223" y="68.342"/>
-<use xlink:href="#glyph-0-17" x="351.693" y="68.342"/>
+<use xlink:href="#glyph-0-12" x="338.729" y="70.49"/>
+<use xlink:href="#glyph-0-19" x="343.137" y="70.49"/>
+<use xlink:href="#glyph-0-20" x="347.223" y="70.49"/>
+<use xlink:href="#glyph-0-17" x="351.693" y="70.49"/>
 </g>
 <g fill="#1864ab">
 <use xlink:href="#glyph-0-0" x="292.897" y="81.966"/>
