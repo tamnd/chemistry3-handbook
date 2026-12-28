@@ -37,7 +37,7 @@ Chương 14 dùng đến các chương khác nhiều hơn mọi chương còn l�
 - Một **phép dẫn** đi từ các giả thiết đến một kết quả, bước nào cũng có lí do.
 - Một **ví dụ** làm một việc từ đầu đến cuối.
 - **An toàn** có trong mọi bài thực hành ở nhà. Đó là khung duy nhất mà bạn không bao giờ bỏ qua.
-- **Chỗ hay sai** đánh dấu một bước mà nhiều người trượt chân.
+- **Lỗi hay gặp** đánh dấu một bước mà nhiều người trượt chân.
 
 Một từ in đậm là từ mới ở chỗ ấy. @sec:p5-words có các từ của tập này, và @sec:p5-table-laws có mọi định luật trên vài trang.
 
@@ -61,7 +61,7 @@ Có hai kiểu bài tập là của riêng tập này.
 
 **Dự báo, rồi lật trang.** Bạn tính vị trí của một vạch, hoặc một hình mẫu, từ một mô hình. Bạn viết nó xuống. Con số đo được nằm ở trang sau hoặc trong lời giải, và khi ấy bạn nói chỗ khác nhau dạy ta điều gì. Kiểu này có trong các Chương 3 đến 8 và trong Chương 14.
 
-Đây là một bài ngắn kiểu thứ nhất. Hãy lấy chiếc răng ở 2172,8 cm⁻¹ trong @fig:p5-one-band, dưới số 3. *Nó nằm ở đâu?* Cao hơn chỗ giữa chừng 30 cm⁻¹, vậy sau đó phân tử dao động mạnh hơn *và* quay nhanh hơn. *Nó mạnh đến đâu?* Nó xuống đến đáy, nên bạn không nói được. Ở chỗ này ánh sáng đã mất hết, và khí nhiều gấp đôi cũng sẽ trông gần như thế. *Nó rộng bao nhiêu?* Rộng hơn nhiều so với một phân tử đứng riêng, và cái máy có phần trong đó. *Cái gì vắng mặt bên cạnh nó?* Bên cạnh chiếc này thì không thiếu gì. Nhưng ở giữa dải không có vạch nào tại 2143 cm⁻¹, và chính ở đó phân tử cho bạn biết điện tích của nó dao động ra sao. Bạn có định đưa ra một con số cho độ mạnh không? Phần lớn mọi người có. Câu trả lời trung thực là câu mà một cây bút đã chạm đáy cho phép.
+Đây là một bài ngắn kiểu thứ nhất. Hãy lấy chiếc răng ở 2172,8 cm⁻¹ trong @fig:p5-one-band, dưới số 3. *Nó nằm ở đâu?* Cao hơn chỗ giữa khoảng 30 cm⁻¹, vậy sau đó phân tử dao động mạnh hơn *và* quay nhanh hơn. *Nó mạnh đến đâu?* Nó xuống đến đáy, nên bạn không nói được. Ở chỗ này ánh sáng đã mất hết, và khí nhiều gấp đôi cũng sẽ trông gần như thế. *Nó rộng bao nhiêu?* Rộng hơn nhiều so với một phân tử đứng riêng, và cái máy có phần trong đó. *Cái gì vắng mặt bên cạnh nó?* Bên cạnh chiếc này thì không thiếu gì. Nhưng ở giữa dải không có vạch nào tại 2143 cm⁻¹, và chính ở đó phân tử cho bạn biết điện tích của nó dao động ra sao. Bạn có định đưa ra một con số cho độ mạnh không? Phần lớn mọi người có. Câu trả lời trung thực là câu mà một cây bút đã chạm đáy cho phép.
 
 ## Đo được, tính ra, tự nghĩ ra
 

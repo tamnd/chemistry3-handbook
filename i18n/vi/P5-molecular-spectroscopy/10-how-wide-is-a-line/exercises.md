@@ -83,7 +83,7 @@ Một vạch rộng thêm 0,0013 cm⁻¹ cho mỗi kilôpascal của chính khí
 Trong một chất lỏng, một phân tử không có lúc nào bay tự do. Giả sử cứ 0,1 ps lại có cái gì đó xô nó lạc nhịp.
 
 - *(a)* Những cú xô như thế tạo ra một vạch rộng bao nhiêu? Hãy lấy 0,1 ps làm thời gian sống của sự đung đưa.
-- *(b)* Các vạch quay của hơi nước đứng cách nhau khoảng mười số sóng. Trong nước lỏng, chúng còn lại gì?
+- *(b)* Các vạch quay của hơi nước đứng cách nhau khoảng mười cm⁻¹. Trong nước lỏng, chúng còn lại gì?
 - *(c)* Người ta thấy một dải trong một chất lỏng chỉ rộng 10 cm⁻¹. Điều này nói gì về các cú xô?
 :::
 

@@ -60,7 +60,7 @@ Electron trong carbon monoxide có vạch rộng nhất, 0,15 cm⁻¹, vì vị 
 
 ::: solution exr:wid-life-from-a-width
 1. *(a)* $5{,}3/0{,}53 = 10$, vậy là 10 ps.
-2. *(b)* Thời gian sống ít nhất là 10 ps. Ở áp suất thường, các cuộc gặp tạo ra một hay hai phần mười số sóng trong carbon monoxide. Với một chất khí khác, chúng ta không biết con số, nên một phần đáng kể của bề rộng có thể là của chúng, và khi ấy thời gian sống thật dài hơn.
+2. *(b)* Thời gian sống ít nhất là 10 ps. Ở áp suất thường, các cuộc gặp tạo ra bề rộng một hay hai phần mười cm⁻¹ trong carbon monoxide. Với một chất khí khác, chúng ta không biết con số, nên một phần đáng kể của bề rộng có thể là của chúng, và khi ấy thời gian sống thật dài hơn.
 3. *(c)* Đo chính vạch ấy ở một áp suất thấp hơn nhiều. Nếu bề rộng ở yên, nó thuộc về trạng thái. Nếu nó giảm, nó đã thuộc về các cuộc gặp.
 :::
 
@@ -163,7 +163,7 @@ Cả hai đều là $1/(1+x^2)$. Chính độ lớn thì có một đỉnh rộn
 ::: solution exr:wid-shape-of-a-dying-wave
 1. *(a)* $\dfrac{1}{1+\mathrm{i}x} = \dfrac{1-\mathrm{i}x}{1+x^2}$. Phần thực là $\dfrac{1}{1+x^2}$. Bình phương độ lớn là $\dfrac{1}{(1+\mathrm{i}x)(1-\mathrm{i}x)} = \dfrac{1}{1+x^2}$. Chúng là cùng một hàm.
 2. *(b)* Hàm này bằng một nửa tại $x = \pm1$, nên toàn bộ bề rộng là hai đơn vị của $x$, và $x = 2u$. Từ đó có $1/(1+(2u)^2)$.
-3. *(c)* Độ lớn là $1/\sqrt{1+x^2}$. Nó bằng một nửa tại $x^2 = 3$. Đỉnh rộng gấp $\sqrt3 = 1{,}73$ lần. Vậy một ứng dụng vẽ cái gì là điều đáng kể.
+3. *(c)* Độ lớn là $1/\sqrt{1+x^2}$. Nó bằng một nửa tại $x^2 = 3$. Đỉnh rộng gấp $\sqrt3 = 1{,}73$ lần. Vậy điều quan trọng là ứng dụng ấy vẽ cái gì.
 :::
 
 ::: hint exr:wid-why-the-middle-stays

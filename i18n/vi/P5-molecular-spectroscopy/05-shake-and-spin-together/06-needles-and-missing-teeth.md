@@ -50,7 +50,7 @@ Bây giờ đến điệu múa kia của carbon dioxide, dọc theo trục, ở 
 Dải của carbon monoxide và của carbon dioxide trên cùng một thang, tính ra cho 298 K. Các răng của carbon monoxide cách nhau 3,8 cm⁻¹, của carbon dioxide là 1,6. (Carbon monoxide là chất độc mà không ai nhìn thấy hay ngửi thấy.)
 :::
 
-Nếu đó là $2\tilde B$, thì $\tilde B$ sẽ là 0,78 cm⁻¹. Hai nguyên tử oxygen sẽ cách nhau 164 pm, và mỗi liên kết sẽ dài 82 pm. Một liên kết loại này không thể ngắn đến thế. Có gì đó sai mất hai lần.
+Nếu đó là $2\tilde B$, thì $\tilde B$ sẽ là 0,78 cm⁻¹. Hai nguyên tử oxygen sẽ cách nhau 164 pm, và mỗi liên kết sẽ dài 82 pm. Một liên kết loại này không thể ngắn đến thế. Có chỗ nào đó sai đúng một thừa số hai.
 
 Chỗ sai là cách đếm. Carbon dioxide trông y như cũ sau nửa vòng quay. Hai hạt nhân oxygen của nó là anh em sinh đôi mà không ai phân biệt được, đến trong suy nghĩ cũng không. Với những cặp sinh đôi như thế, thiên nhiên chỉ cho phép một số trạng thái quay. Ở trạng thái dao động thấp nhất, chỉ các trạng thái *chẵn* tồn tại: $J$ = 0, 2, 4, 6. Các trạng thái lẻ không phải là trống. Chúng không tồn tại (@fig:hcl-second-tooth). Lí do nằm sâu trong cơ học lượng tử, và P6 kể chuyện đó.
 

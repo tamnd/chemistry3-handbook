@@ -44,7 +44,7 @@ Các trạng thái khác nhau của cùng một thung lũng vuông góc với nh
 ::: law law:fcp-sum-is-one (Các trọng số cộng lại bằng một) {lean="none: độ dài của một mũi tên không phụ thuộc vào các trục; một phát biểu dành cho giai đoạn Lean"}
 Tính trên tất cả các trạng thái của thung lũng trên, trọng số của các dải từ một trạng thái dưới cộng lại bằng một:
 $$ \sum_{v'} \lvert\langle v'|v''\rangle\rvert^2 = 1. $$ {#eq:fcp-sum}
-Các trạng thái nằm trên chỗ chấm dứt của cái thang cũng được tính, nếu thung lũng có chỗ chấm dứt.
+Các trạng thái ở cao hơn chỗ chấm dứt của cái thang cũng được tính, nếu thung lũng có chỗ chấm dứt.
 :::
 
 Định luật này nói một điều về ánh sáng. Khi thung lũng trên dời chỗ, độ mạnh của bước nhảy không lớn lên và cũng không nhỏ đi. Nó chỉ được *chia ra* theo cách khác. Một dải mạnh trở thành mười dải yếu, và tổng giữ nguyên.
@@ -106,7 +106,7 @@ Các trọng số khi số bậc trung bình là 0,5; 1; 3 và 8. Cả bốn b�
 
 ## Hãy hỏi electron xem nó đã làm gì {#sec:fcp-what-it-did}
 
-Bây giờ hãy đọc định luật theo chiều ngược lại. Nhà hoá học thấy một dải, chứ không thấy thung lũng. Một dải mạnh và sau đó chẳng còn mấy: liên kết không đổi. Một dãy dài: liên kết đổi nhiều. Vậy hình dạng của một dải nói cho biết electron đã làm gì cho liên kết trước khi nó ra đi (@fig:fcp-bonding-or-not).
+Bây giờ hãy đọc định luật theo chiều ngược lại. Nhà hoá học thấy một dải, chứ không thấy thung lũng. Một dải mạnh và sau đó chẳng còn mấy: liên kết không đổi. Một dãy dài: liên kết đổi nhiều. Vậy hình dạng của một dải cho biết electron đã làm gì cho liên kết trước khi nó ra đi (@fig:fcp-bonding-or-not).
 
 ::: figure fig:fcp-bonding-or-not {fig=p5-08-bonding-or-not width=1}
 Electron đã làm gì, liên kết ra sao khi electron ấy ra đi, và dãy dải trông thế nào. Các ví dụ là những ion của nitơ, với các độ dài trong bảng, và các trọng số tính cho hai lò xo như nhau.

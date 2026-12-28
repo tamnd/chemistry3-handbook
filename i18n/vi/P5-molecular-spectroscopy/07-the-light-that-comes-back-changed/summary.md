@@ -16,7 +16,7 @@ Hãy nhìn @fig:ram-summary-map và che nửa bên phải. Bạn của mỗi t�
 - *Một phần nhỏ.* Khoảng một photon trong một triệu đi ra đã đổi khác (@sec:ram-three-fates).
 - *Đám mây phải thở.* Một điệu múa hiện ra trong ánh sáng Raman khi độ mềm của đám mây có một độ dốc ở chỗ nghỉ (@law:ram-cloud-must-change).
 - *Không dừng ở giữa.* Mức vẽ bằng nét đứt không phải là một trạng thái. Cái đèn nào cũng cho vạch ấy, và lúc nào cũng ở cùng một khoảng cách (@sec:ram-no-level).
-- *Hai phía.* Ánh sáng có thể mất một bậc cho bất kì phân tử nào, nhưng nó chỉ được một bậc từ một phân tử đang có bậc ấy. Tỉ số là một nhiệt kế (@prop:ram-two-sides).
+- *Hai phía.* Ánh sáng có thể mất một bậc cho bất kì phân tử nào, nhưng chỉ được thêm một bậc từ một phân tử đang có bậc ấy. Tỉ số là một nhiệt kế (@prop:ram-two-sides).
 - *Mỗi lần hai bậc.* Trong mỗi vòng, một cây gậy cho xem đám mây của mình hai lần. Điều này cho một chiếc lược cho những phân tử không có lưỡng cực (@law:ram-turning-lines).
 - *Khoảng cách đầu tiên.* Nó biết những răng nào vắng mặt: 1,5 bước khi có đủ, 0,75 khi chỉ có răng chẵn, 1,25 khi chỉ có răng lẻ (@ex:ram-first-line).
 - *Đôi bạn.* Trong một phân tử có tâm, không điệu múa nào hiện ra trong cả hai loại ánh sáng (@law:ram-partners).
