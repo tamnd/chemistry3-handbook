@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T2-transport-phenomena-and-unit-operations/09-distillation/notes.md
-source_hash: 9be0069d
+source_hash: 058de45f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

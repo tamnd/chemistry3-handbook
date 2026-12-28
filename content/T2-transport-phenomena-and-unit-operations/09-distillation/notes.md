@@ -14,7 +14,7 @@ The points of ethanol and water are new, from 2026 [@susialbadajoz2026]. The gro
 
 ## What we did not open
 
-We know the papers of McCabe and Thiele [@mccabethiele1925], of Fenske [@fenske1932] and of Underwood [@underwood1949] only from an index with their titles, years and pages. The proofs in this chapter are written for it and not copied from them. One point rests on an encyclopedia page alone: that one takes half of the factor $k$ when there is no mesh [@wikipediasoudersbrown2026]. The page does not count as proof, and so we call our $k$ a guess.
+We know the papers of McCabe and Thiele [@mccabethiele1925], of Fenske [@fenske1932] and of Underwood [@underwood1949] only from an index with their titles, years and pages. The proofs in this chapter are written for it and not copied from them. One point rests only on an encyclopedia page: that one takes half of the factor $k$ when there is no mesh [@wikipediasoudersbrown2026]. The page does not count as proof, and so we call our $k$ a guess.
 
 People like to print how much of the world's energy goes into distillation. We could not open the paper that is mostly named for it. So the number is not in this chapter.
 
