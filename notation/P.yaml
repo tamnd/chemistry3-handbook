@@ -51,6 +51,16 @@ conventions:
   - "In P9 the widths of the streams that leave a state add up to the width of the stream that enters it."
   - "In P9 heat is grey, glow blue, afterglow orange and reaction green, and the word stands beside the colour."
   - "In P9 a measured point is a filled dot, an invented one an open ring, and a curve from an equation with chosen numbers has the word model under it. A spectrum has its source or the words \"sketch, not measured\"."
+  - "In P10 a count is a whole number with a doubt. When a conclusion follows from \"100 counts\", the 10 stands beside it."
+  - "In P10 decays and counts are two things. A rate of a counter has \"counts per minute\", an activity has Bq, and the share \\varepsilon stands between them."
+  - "In P10 a nuclide has its mass number, as ¹³⁷Cs in a figure and caesium-137 in a sentence."
+  - "In P10 the time of a decay is the half-life. Where the mean life is used, the sentence says so."
+  - "In P10 the curie, the rad and the rem stand in one box of Chapter 6 with their factor, and nowhere else."
+  - "In P10 the chart of nuclides has protons upward and neutrons to the right. A figure with a part of the chart has a small picture of the whole chart with the part marked."
+  - "In P10 alpha is yellow, beta blue, gamma green and the capture of an electron violet, and the letter stands beside the colour. A mother is a full disc, a daughter an open one."
+  - "In P10 a curve from an equation with chosen numbers has \"model\" under it, a measured point is a filled dot, and an invented one is an open ring."
+  - "In P10 a dose has its time and its body: \"120 mSv\" needs \"to whom\" and \"in how long\". No figure says at which dose a person dies."
+  - "In P10 a date is a range with its probability and never one year. Zero of the radiocarbon scale is the year 1950, and a radiocarbon age has the letters BP and never \"years ago\"."
   - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants/."
 
 symbols:
@@ -2686,4 +2696,191 @@ symbols:
     meaning: "photons that arrive for each area, time and step of wavelength, always with its unit beside it"
     concept: ""
     volume: P9/12-air-in-the-sun
+    local: false
+  # P10 Nuclear and Radiochemistry
+  - latex: 'N'
+    macro: ""
+    meaning: "number of nuclei of one kind"
+    concept: ""
+    volume: P10
+    local: true
+  - latex: 'N_\mathrm{n}'
+    macro: ""
+    meaning: "number of neutrons in a nucleus; S13 writes N"
+    concept: nuclide
+    volume: P10/02-which-nuclei-last
+    local: false
+  - latex: 'Z'
+    macro: ""
+    meaning: "number of protons of a nucleus"
+    concept: ""
+    volume: P10
+    local: false
+  - latex: 'M'
+    macro: ""
+    meaning: "mass number, protons and neutrons together, at the upper left of the sign of the element; books write A, and here a script A is an activity; beside a mass in grams M is the molar mass of P1, with its unit"
+    concept: nuclide
+    volume: P10/02-which-nuclei-last
+    local: true
+  - latex: '\mathcal{A}'
+    macro: ""
+    meaning: "activity, decays in each second, in Bq: the decay constant times the number of nuclei"
+    concept: radioactivity-activity
+    volume: P10
+    local: false
+  - latex: '\mathcal{A}_\mathrm{m}'
+    macro: ""
+    meaning: "decays in each second in one gram or one kilogram, always with its unit; the words specific activity belong to the enzymes of B1"
+    concept: radioactivity-activity
+    volume: P10
+    local: false
+  - latex: '\mathcal{A}_\mathrm{s}'
+    macro: ""
+    meaning: "decays in each second on one square metre of ground, in Bq/m^2"
+    concept: radioactivity-activity
+    volume: P10/14-after-the-accident
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: "decay constant, in 1/s; no wavelength stands in this volume"
+    concept: decay-constant
+    volume: P10
+    local: true
+  - latex: 't_{1/2}'
+    macro: ""
+    meaning: "half-life; S13 writes T_{1/2}"
+    concept: half-life
+    volume: P10
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: "mean life, one divided by the decay constant; 37 percent are left after it"
+    concept: mean-life
+    volume: P10
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "share of the decays that take one way, in percent"
+    concept: branching-ratio
+    volume: P10
+    local: true
+  - latex: 'E_\mathrm{b}'
+    macro: ""
+    meaning: "binding energy of a nucleus, in MeV and for each particle in it"
+    concept: nuclear-binding-energy
+    volume: P10
+    local: false
+  - latex: 'Q'
+    macro: ""
+    meaning: "energy that a nuclear change sets free, in MeV for one nucleus; the heat q of P3 is not used here"
+    concept: nuclear-reaction
+    volume: P10
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: "number of counts, a whole number; an amount in mol has its unit beside it"
+    concept: counting-statistics
+    volume: P10/04-how-sure-is-a-count
+    local: true
+  - latex: 'r_\mathrm{g}'
+    macro: ""
+    meaning: "gross rate of a counter, in counts per minute"
+    concept: background-count
+    volume: P10
+    local: false
+  - latex: 'r_\mathrm{b}'
+    macro: ""
+    meaning: "rate of the background, in counts per minute"
+    concept: background-count
+    volume: P10
+    local: false
+  - latex: 'r'
+    macro: ""
+    meaning: "net rate of a counter, r_\\mathrm{g} minus r_\\mathrm{b}, in counts per minute and never in Bq"
+    concept: background-count
+    volume: P10
+    local: true
+  - latex: '\varepsilon'
+    macro: ""
+    meaning: "share of the decays that a counter sees; the absorption coefficient is not used here"
+    concept: counting-efficiency
+    volume: P10/04-how-sure-is-a-count
+    local: true
+  - latex: 'L_\mathrm{C}'
+    macro: ""
+    meaning: "count above which we say that something is there"
+    concept: background-count
+    volume: P10/04-how-sure-is-a-count
+    local: false
+  - latex: 'L_\mathrm{D}'
+    macro: ""
+    meaning: "count of the smallest activity that is found nearly always"
+    concept: background-count
+    volume: P10/04-how-sure-is-a-count
+    local: false
+  - latex: '\mu/\rho'
+    macro: ""
+    meaning: "attenuation coefficient divided by the density, in cm^2/g"
+    concept: half-value-layer
+    volume: P10
+    local: false
+  - latex: 'd_{1/2}'
+    macro: ""
+    meaning: "layer that halves a beam"
+    concept: half-value-layer
+    volume: P10
+    local: false
+  - latex: 'D'
+    macro: ""
+    meaning: "absorbed dose, in Gy, which is J/kg"
+    concept: absorbed-dose
+    volume: P10
+    local: true
+  - latex: 'H'
+    macro: ""
+    meaning: "equivalent dose, in Sv"
+    concept: effective-dose
+    volume: P10/06-what-a-dose-means
+    local: true
+  - latex: 'E'
+    macro: ""
+    meaning: "effective dose, in Sv, in Chapters 6, 13 and 14; elsewhere the energy of a ray or of a particle"
+    concept: effective-dose
+    volume: P10/06-what-a-dose-means
+    local: true
+  - latex: 'F'
+    macro: ""
+    meaning: "share of the radiocarbon of the standard that is left; no Faraday constant stands in this volume"
+    concept: radiocarbon-age
+    volume: P10/07-reading-old-things
+    local: true
+  - latex: 'D_\mathrm{r}'
+    macro: ""
+    meaning: "distribution ratio, as in A3; the index keeps it apart from a dose"
+    concept: distribution-ratio
+    volume: P10/08-chemistry-with-invisible-amounts
+    local: false
+  - latex: '\sigma'
+    macro: ""
+    meaning: "cross-section of a nucleus for one reaction, in barn, 10^{-24} cm^2; a standard deviation is u"
+    concept: nuclear-cross-section
+    volume: P10/10-making-nuclei
+    local: true
+  - latex: '\phi'
+    macro: ""
+    meaning: "particles that cross one square centimetre in one second"
+    concept: nuclear-cross-section
+    volume: P10/10-making-nuclei
+    local: true
+  - latex: 'Y'
+    macro: ""
+    meaning: "yield of a fission product, in atoms for 100 splits"
+    concept: fission-yield
+    volume: P10/11-splitting
+    local: true
+  - latex: '\Delta_\mathrm{ads}H'
+    macro: ""
+    meaning: "enthalpy of adsorption, for one mole"
+    concept: adsorption
+    volume: P10/12-the-edge-of-the-table
     local: false
