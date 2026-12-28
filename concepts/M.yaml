@@ -961,19 +961,19 @@
     vi: màng mỏng
   forms:
     en: [thin films]
-  home: M3/11-making-it
+  home: M3/11-making-it/04-layer-by-layer-from-a-gas
   prerequisites: [nucleation]
 - id: sintering
   term:
     en: sintering
     vi: sự thiêu kết
-  home: M3/11-making-it
+  home: M3/11-making-it/05-powder-that-becomes-a-stone
   prerequisites: [surface-energy, porosity]
 - id: additive-manufacturing
   term:
     en: printing in layers
     vi: chế tạo đắp lớp
-  home: M3/11-making-it
+  home: M3/11-making-it/06-printing-a-part
   prerequisites: [microstructure]
 - id: composite-material
   term:

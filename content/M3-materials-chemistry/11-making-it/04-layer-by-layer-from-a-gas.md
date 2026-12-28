@@ -10,7 +10,7 @@ The fourth parcel holds a chip, and the letter says that there is a layer on it.
 A **thin film** is a solid layer on another solid that is thin compared with its width. It is held by the solid below it, which is called the *ground* here.
 :::
 
-The skin of an apple is no thin film in this sense, for you can peel it off and hold it. A film of 100 nm cannot stand alone. It lives on its ground, and many of its properties come from there. You have met such films without any workshop. A piece of aluminium in air has one: a skin of its own oxide, about 5 nm thick, and it grows again when you scratch it [@wikipediaaluminiumoxide2026].
+The skin of an apple is no thin film in this sense, for you can peel it off and hold it. A film of 100 nm cannot stand by itself. It lives on its ground, and many of its properties come from there. You have met such films without any workshop. A piece of aluminium in air has one: a skin of its own oxide, about 5 nm thick, and it grows again when you scratch it [@wikipediaaluminiumoxide2026].
 
 How do you know that a film is there, and how thick it is? Weigh.
 

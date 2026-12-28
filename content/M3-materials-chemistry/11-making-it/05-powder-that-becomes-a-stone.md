@@ -93,7 +93,7 @@ The density of a body while it sinters, and what its inside looks like. A model.
 
 *Then the channels.* The pores are still one net of channels that leads to the outside. The channels get narrower. Most of the shrinking happens here.
 
-*Last the bubbles.* At about nine tenths of the full density the channels close, and what is left are single pores, each alone in the solid. They are the hard part. Such a pore can go only if atoms get to it, and they come easily along the borders. A pore that sits on a border gets smaller. A pore inside a grain has no road, and it stays.
+*Last the bubbles.* At about nine tenths of the full density the channels close, and what is left are single pores, each by itself in the solid. They are the hard part. Such a pore can go only if atoms get to it, and they come easily along the borders. A pore that sits on a border gets smaller. A pore inside a grain has no road, and it stays.
 
 And here the large grains make their trouble. When a border moves on, because one grain eats the other, it can run away from a pore. Then the pore lies inside a grain, for good. So a dense ceramic is the winner of a race: the pores must be gone before the borders run away. A small amount of a foreign oxide at the borders can hold them back, and many good ceramics have such a guest.
 
