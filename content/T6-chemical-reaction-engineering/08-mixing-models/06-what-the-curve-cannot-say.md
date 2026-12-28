@@ -2,7 +2,7 @@
 title: What the curve cannot say
 ---
 
-"The conversion will be 0.7166", says the report, and under it stands a signature. Would you sign it? The four digits come from a computer that did not know where the salt went. An engineer who signs a prediction signs its doubt as well.
+"The conversion will be 0.7275", says the report, and under it stands a signature. Would you sign it? The four digits come from a computer that did not know where the salt went. An engineer who signs a prediction signs its doubt as well.
 
 ## First the account {#sec:mdl-first-the-account}
 
@@ -24,7 +24,7 @@ The curve belongs to one vessel on one day. What may change before the reaction 
 
 *Another flow.* Can you take the curve of a slow stream and shrink the time for a fast one? For a well-stirred tank yes, and for a long tube with a wild stream nearly. In general no. Tests 1.1 and 1.4 of Chapter 7 had the same vessel, the same water and the same stirrer, and the flow was 0.22 and 0.60 L/min. They gave $N = 0.8$ and 1.8. The shape has changed, and not only the scale. (In both a good part of the salt was missing, so take this as a warning and not as a law.)
 
-*Another temperature.* The rate constant changes a lot, and this you can compute. The curve changes a little, because warm water is thinner. But if the reaction makes heat, each part of the vessel has a temperature of its own, and the sum over the ages breaks down (@prop:mdl-first-order-needs-only-the-curve). For a well-stirred tank Chapter 4 has the way out, because there one temperature is enough.
+*Another temperature.* The rate constant changes a lot, and this you can compute. The curve changes a little, because warm water is thinner. But if the reaction makes heat, each part of the vessel has a temperature of its own, and the sum over the ages breaks down (@prop:mdl-first-order-needs-only-the-curve). For a well-stirred tank Chapter 4 has the way out, because there one temperature is enough. But such a tank can have more than one steady state, and then its past decides (@sec:hys-three-crossings).
 
 *Another liquid.* The test ran with water and salt. The reaction may run in something thick. And salt water is heavier than water and sinks where nobody stirs. The tracer must move like the thing it stands for.
 
