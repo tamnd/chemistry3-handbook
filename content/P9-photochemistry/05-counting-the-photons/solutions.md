@@ -135,13 +135,13 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:qyd-leaf-of-paper
-1. About 0.4 mol. 2. About 13. 3. About 0.0007. 4. The yield, because nobody has measured its two inputs.
+1. About 0.4 mol. 2. About 13. 3. About 0.0008. 4. The yield, because nobody has measured its two inputs.
 :::
 
 ::: solution exr:qyd-leaf-of-paper
 1. The sheet has 0.0624 m². In 3600 s it gets $400 \times 0.0624 \times 3600 = 89.8$ kJ. A mole of photons of 550 nm has 217.5 kJ. So 0.41 mol.
 2. $5/162 = 0.031$ mol of units. $0.41/0.031 = 13$ photons for each unit.
-3. 1.3 photons are taken for each unit, and 0.001 of a change follows. $0.001/1.3 = 7 \times 10^{-4}$.
+3. 1.3 photons are taken for each unit, and 0.001 of a change follows. $0.001/1.3 = 8 \times 10^{-4}$.
 4. The tenth and the thousandth are inventions, so the yield is one too. The 400 W may be off by a factor of two on another day. The size of the sheet is the best of all. The answer that you may keep is "a sheet of paper gets photons by the dozen for each unit in an hour, so even small yields matter".
 :::
 
@@ -159,7 +159,7 @@ title: Answers and Solutions
 ## Longer ones
 
 ::: answer exr:qyd-which-scale
-1. 0.346, 0.422 and 0.564. 2. It fails at 305.5 nm too. 3. 0.33 ± 0.02. 4. 0.43 to 0.73. 5. See the solution.
+1. 0.346, 0.422 and 0.565. 2. It fails at 305.5 nm too. 3. 0.33 ± 0.02. 4. 0.43 to 0.73. 5. See the solution.
 :::
 
 ::: hint exr:qyd-which-scale
@@ -167,7 +167,7 @@ A yield at 248 nm is a yield at another colour divided by $r$.
 :::
 
 ::: solution exr:qyd-which-scale
-1. $1/2.89 = 0.346$, $1/2.37 = 0.422$ and $1/1.77 = 0.564$. The strictest one rules.
+1. $1/2.89 = 0.346$, $1/2.37 = 0.422$ and $1/1.77 = 0.565$. The strictest one rules.
 2. With 0.45 the yield at 305.5 nm is 1.07, and its line has a doubt of about 1 percent. So this series would have to be bad too. The rest stays below one: 0.80 at 308 nm.
 3. $0.95/2.89 = 0.329$. The doubts are 5.3 percent and 1.9 percent, together 5.6 percent. So 0.33 ± 0.02.
 4. $1 - x = 2 - 1.42 = 0.58$, with the same doubt of 0.15. So 0.43 to 0.73. The two ranges do not touch. The distance is 0.25, and the doubt of the difference is 0.15, so it is 1.7 times the doubt. This is a warning and no verdict.
