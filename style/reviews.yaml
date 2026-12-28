@@ -52,3 +52,18 @@
   hash: 5b445672
   pull: 2770
   date: 2026-12-28
+- file: i18n/vi/F6-history-of-chemistry-to-1945/12-bread-and-war/04-april-1915.md
+  classes: [chemical-weapons]
+  hash: 8a47f90f
+  pull: 2942
+  date: 2026-12-28
+- file: i18n/vi/F6-history-of-chemistry-to-1945/12-bread-and-war/05-what-was-decided.md
+  classes: [chemical-weapons]
+  hash: dd12a6c1
+  pull: 2942
+  date: 2026-12-28
+- file: i18n/vi/F6-history-of-chemistry-to-1945/12-bread-and-war/notes.md
+  classes: [chemical-weapons]
+  hash: f5215783
+  pull: 2942
+  date: 2026-12-28
