@@ -76,7 +76,7 @@ Does this mean that nothing happened in Bhopal? No. That the gas harmed people i
 
 ## What can a study show? {#sec:rtk-what-a-study}
 
-A review of 2026 collected the studies on cancer near plants for oil and chemicals. 53 of them were good enough to be included. Many found more cancer near the plants, that is, an association. But 29 of the 53 did not correct for other causes, such as smoking or poverty. Two studies compared the ill with the healthy one by one, and they found no significant direct link. And the authors warn that a study which finds nothing is printed less often [@simon2026].
+A review of 2026 collected the studies on industry and health in one state, Louisiana. It found 53 of them. Many of these saw more illness near the plants, that is, an association. But only 21 of the 53 corrected for other causes. And the authors warn that a study which finds nothing is printed less often [@simon2026].
 
 What would you want to see before you say "because of"?
 

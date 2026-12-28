@@ -40,7 +40,7 @@ Zone A had 736 residents, and all of them had to go. Zone B had 4,737. They coul
 
 ## Five things that should have held {#sec:rtk-five-off}
 
-In the night from 2 to 3 December 1984 a poisonous gas came out of a tank at Bhopal in India. The plant made pesticides, and the gas was methyl isocyanate. It burns the eyes and the lungs. About 200,000 people breathed it [@murthy2014]. The counts of the dead go from 2,259 to more than 8,000, and it depends on who counted and until when [@wikipediabhopal2026].
+In the night from 2 to 3 December 1984 a poisonous gas came out of a tank at Bhopal in India. The plant made pesticides, and the gas was methyl isocyanate. It burns the eyes and the lungs [@wikipediabhopal2026]. About 200,000 people breathed it [@murthy2014]. The counts of the dead go from 2,259 to more than 8,000, and it depends on who counted and until when [@wikipediabhopal2026].
 
 This plant had what a plant needs to keep such a gas inside. @fig:rtk-five-systems-off says in which state it was.
 
@@ -48,15 +48,15 @@ This plant had what a plant needs to keep such a gas inside. @fig:rtk-five-syste
 Bhopal: five things that should have held, and what was true in that night. The first four are named in a medical review [@murthy2014], the last one in an encyclopedia [@wikipediabhopal2026].
 :::
 
-None of the five was missing on the drawing. Each was off, too small or out of order in the same night. Nobody decided this in one meeting. One system stood still for repair, another one to save money or work, and the plant went on.
+None of the five was missing on the drawing. Each was off, too small or out of order in the same night. Nobody decided this in one meeting. One system stood still for repair, another one to save money [@wikipediabhopal2026], and the tank stayed full.
 
 Most people in the streets learned of the leak by the leak. The siren for the town sounded for a short time and was turned off. The hospital was not told at first which substance it was. So the doctors had to guess.
 
 ## The city that came to the plant {#sec:rtk-came-to-the-plant}
 
-On 17 April 2013 a store of fertilizer in the small city of West in Texas caught fire and exploded. In the store was ammonium nitrate. 15 people died, most of them firefighters who had come to help [@csbwestreport2016]. How the fire began is disputed.
+On 17 April 2013 a store of fertilizer in the small city of West in Texas caught fire and exploded. In the store was ammonium nitrate. 15 people died, and 12 of them had come to help [@csbwestreport2016]. How the fire began is disputed.
 
-Here the most telling facts are about the ground around it. The building of 1961 stood in fields. Then the city grew. A home for old people was built about 150 m away. A park, houses and a school came closer still, and there were no zoning rules that said no [@csbwestreport2016]. The public report has a whole part on this. Its title says it all: the city "came to" the plant.
+Here the most telling facts are about the ground around it. When the firm began in 1962, open fields lay on nearly all sides, and the city had no rules on what may stand where. Then the city grew. A home for old people was built about 150 m away. A park, houses and a school came closer still. When rules came, little attention was paid to the old store [@csbwestreport2016]. The public report has a whole part on this. It says that the city "came to" the plant.
 
 One insurer had looked at the firm, found faults that were not repaired, and ended the contract. The next insurer made no inspection. The fire brigade had no plan for this place.
 

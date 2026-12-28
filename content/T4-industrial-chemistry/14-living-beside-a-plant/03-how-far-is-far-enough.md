@@ -69,7 +69,7 @@ A map with three clean rings looks as if it knew the future. Four things are not
 - *Which plant.* The rings were drawn for what was in the tanks at that time. A larger tank needs a new map.
 - *What is outside.* Beyond the last ring there is no line of safety. It is the place where somebody stopped drawing.
 
-At Seveso the zones came after the cloud, and people learned the letter of their street from a notice. A map that is made before the day does its work when nothing happens. It keeps a field empty.
+At Seveso the zones came after the cloud (@sec:rtk-cloud). A map that is made before the day does its work when nothing happens. It keeps a field empty.
 
 ::: figure fig:rtk-check-where-the-school {fig=t4-14-check-where-the-school width=1}
 For the check: three places for a new school in the invented town, with the law of @fig:rtk-rings-on-a-map.

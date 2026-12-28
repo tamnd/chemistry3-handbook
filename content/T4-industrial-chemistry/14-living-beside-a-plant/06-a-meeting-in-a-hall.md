@@ -16,7 +16,7 @@ Each of the six in @fig:rtk-six-chairs asks something, and none of the questions
 | :-------- | :---------------------------- | :----------------------------------- | :----------------------- |
 | the plant | What may we build, and by when? | the zones, and the date of the decision | the authority |
 | a worker | Will my job be there in ten years? | what else is planned, and what happens without the tank | the plant, with care |
-| a nurse | What do I do if it leaks? | the name of the substance, the signal, the medicine | the plant and the fire brigade |
+| a nurse | What do I do if it leaks? | the name of the substance, the signal, and whom to call | the plant and the fire brigade |
 | a farmer | What falls on my field? | the releases of the last years, and a measurement | the public record, a laboratory |
 | a parent | What does my child breathe at school? | the way of the wind, and a measurement at the school | the authority for the environment |
 | the mayor | Who pays, and who answers for it? | the taxes, the insurance, who was at the last test | all of them |
@@ -35,7 +35,7 @@ And jobs? They are real, and a town without work has other illnesses. But a plan
 
 ## What does a fair hearing need? {#sec:rtk-fair-hearing}
 
-Trust does not come from a good speaker. At Seveso the firm at first refused to say what was in the cloud [@wikipediaseveso2026], and each later sentence was heard with this in mind. Six things can be done beforehand, and each can be checked.
+Trust does not come from a good speaker. At Seveso the firm at first refused to admit that dioxin had come out [@wikipediaseveso2026]. Who would believe the next sentence? Six things can be done beforehand, and each can be checked.
 
 1. *The same papers for all,* some weeks before, in words that a neighbour can read.
 2. *It says what is still open.* If the tank is decided already, call the evening a notice, and not a hearing.

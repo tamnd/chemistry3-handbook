@@ -56,7 +56,7 @@ Four of the five layers have to work on the day. The first one does not. A subst
 Three ways to have less danger from the start: store less, store it further away, or use something else.
 :::
 
-You met the third way in Chapter 7. Some waterworks have given up the tank of chlorine and use a salt solution in its place, with less danger for the street (@sec:brn-names-again). The first way has a price as well. A plant that stores less needs more lorries, and lorries drive through the town. One of the problems puts numbers on this.
+The third way needs the most thought. Chlorine cleans drinking water, and as a gas it burns the lungs [@njchlorine2015]. A waterworks can use the solution of a salt of chlorine in its place. Then there is no tank with a gas in the middle of the town. The first way has a price. A plant that stores less needs more lorries, and lorries drive through the town. One of the problems puts numbers on this.
 
 Which layer costs least? A leaflet and a tried siren cost less than any wall. That is no reason to do *only* this. The last layer does not stop the leak. It only stops people from walking into it.
 
