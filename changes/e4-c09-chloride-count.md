@@ -1,0 +1,1 @@
+- Fixed: E4 Chapter 9 says how many of the long-lived springs had no more chloride than the snow, 35 of 56. It said nearly half of the samples, and in the source that count is for chloride and sulfate together.
