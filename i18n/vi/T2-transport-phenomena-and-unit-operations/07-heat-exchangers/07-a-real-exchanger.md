@@ -57,4 +57,4 @@ Hãy che phần này lại cho đến khi bạn có bảng của riêng mình.
 
 *Công thức đúng đến hai phần trăm.* Với chín đơn vị, nó nói 0,90, còn số đo là 0,91. Mọi số đo đều cao hơn một chút. Điều ấy có lí do. Dòng khí cũ lớn hơn dòng khí mới vài phần trăm, dù nhóm đã yêu cầu hai dòng bằng nhau. Dòng nhỏ hơn thì đi được xa hơn (@thm:hxr-effectiveness).
 
-Bây giờ đến những điều đáng ngờ. Nhóm cho sai số của lưu lượng là 5 %. Vào những ngày ấm, độ chênh ở hai đầu chỉ là một độ, mà nhiệt kế chính xác đến 0,05 đến 0,10 K. Vậy số đơn vị của hàng đầu có thể là 8 hoặc 10. Một câu tốt cho bản báo cáo của bạn là: "Cái hộp này có sáu đến chín đơn vị truyền, và lưu lượng quyết định là bao nhiêu."
+Bây giờ đến những điều đáng ngờ. Nhóm cho sai số của lưu lượng là 5 %. Vào những ngày ấm, độ chênh ở hai đầu chỉ là một độ, mà nhiệt kế có thể sai từ 0,05 đến 0,10 K. Vậy số đơn vị của hàng đầu có thể là 8 hoặc 10. Một câu tốt cho bản báo cáo của bạn là: "Cái hộp này có sáu đến chín đơn vị truyền, và lưu lượng quyết định là bao nhiêu."

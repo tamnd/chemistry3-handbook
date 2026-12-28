@@ -138,7 +138,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:hxr-shower
-(a) 23,8 °C; (b) 49 %; (c) 0,77 kWh, và khoảng 560 kWh; (d) 1,7 m²; (e) hai thứ nước không chảy cùng lúc.
+(a) 23,8 °C; (b) 49 %; (c) 0,77 kWh, và khoảng 560 kWh; (d) 1,7 m²; (e) hai dòng nước không chảy cùng lúc.
 :::
 
 ::: solution exr:hxr-shower
@@ -212,7 +212,7 @@ Trước hết hãy nhân ra, rồi nhìn dấu của $1-N$.
 ::: solution exr:hxr-never-worse
 - *(a)* $\dfrac N{1+N}$ cho dòng ngược chiều và $\dfrac{1-e^{-2N}}2$ cho dòng cùng chiều.
 - *(b)* Điều cần chứng minh là $\dfrac{2N}{1+N} \ge 1-e^{-2N}$. Đưa số 1 sang trái: $e^{-2N} \ge 1-\dfrac{2N}{1+N} = \dfrac{1-N}{1+N}$.
-- *(c)* Với $N\ge1$ thì vế phải bằng không hoặc âm, còn vế trái dương.
+- *(c)* Với $N\ge1$ thì vế phải bằng 0 hoặc âm, còn vế trái dương.
 - *(d)* Với $N<1$ thì cả hai vế đều dương. Lấy logarit cả hai rồi đổi dấu: điều cần chứng minh là $2N \le \ln\dfrac{1+N}{1-N}$. Chuỗi bắt đầu bằng $2N$, và mọi phần khác đều dương.
 - *(e)* Với $N = 0{,}1$, hai phần là $0{,}1/1{,}1 = 0{,}0909$ và $(1-e^{-0{,}2})/2 = 0{,}0906$. Thiết bị nhỏ hầu như không làm các nhiệt độ thay đổi, nên trong cả hai trường hợp độ chênh ở đâu cũng như nhau. Chiều chảy quan trọng khi bạn muốn nhiều.
 :::
@@ -228,7 +228,7 @@ Hãy viết $n = 1+N$. Khi ấy chi phí là $an + b/n - a$.
 ::: solution exr:hxr-best-step
 - *(a)* $273\times6000\times0{,}06 = 98\,300$ €.
 - *(b)* Mỗi đơn vị của các tấm tốn $a$. Phần phải mua là $1-E = 1/(1+N)$.
-- *(c)* $an+\dfrac bn = \left(\sqrt{an}-\sqrt{\dfrac bn}\right)^2+2\sqrt{ab}$. Bình phương bằng không khi $n^2 = b/a$, vậy $N = \sqrt{b/a}-1$.
+- *(c)* $an+\dfrac bn = \left(\sqrt{an}-\sqrt{\dfrac bn}\right)^2+2\sqrt{ab}$. Bình phương bằng 0 khi $n^2 = b/a$, vậy $N = \sqrt{b/a}-1$.
 - *(d)* $\sqrt{98\,300/250} = 19{,}8$, vậy $N = 18{,}8$ và $E = 0{,}95$. Chi phí là $250\times18{,}8+98\,300/19{,}8 = 9660$ €. Với 9 đơn vị thì là $2250+9830$ €, và với 32 đơn vị là $8000+2980$ €. Kết quả này gần với 94 đến 95 % của các nhà máy sữa thật, nhưng giá tiền là do chúng tôi chọn, nên nó không chứng minh điều gì.
 - *(e)* $n$ tăng gấp đôi, lên khoảng 40. Độ chênh là cả quãng chia cho $n$, nên nó giảm từ 3,5 xuống 1,8 K. Những năm dầu đắt đã làm cho nhiều thiết bị lớn hơn.
 :::
@@ -260,7 +260,7 @@ Hãy lật $E = N/(1+N)$ lại. Ở câu (c) bạn cần công thức có $r$.
 ::: solution exr:hxr-ninety-seven
 - *(a)* $N = 0{,}97/0{,}03 = 32$.
 - *(b)* Cái hộp có 8,9 đơn vị ở 80 m³/h và 6,1 ở 150 m³/h. Vậy vách phải lớn gấp $32/8{,}9 = 3{,}6$ hoặc $32/6{,}1 = 5{,}3$ lần, với cùng tốc độ không khí ở vách.
-- *(c)* $r = 1/1{,}25 = 0{,}8$. Với $e^{-9\times0{,}2} = 0{,}165$ bạn được $E = (1-0{,}165)/(1-0{,}8\times0{,}165) = 0{,}96$. Khi hai dòng bằng nhau, cũng cái hộp ấy có 90 %.
+- *(c)* $r = 1/1{,}25 = 0{,}8$. Với $e^{-9\times0{,}2} = 0{,}165$ bạn được $E = (1-0{,}165)/(1-0{,}8\times0{,}165) = 0{,}96$. Khi hai dòng bằng nhau, vẫn cái hộp ấy chỉ cho 90 %.
 - *(d)* Phần không khí còn thiếu vào qua các khe hở ở cửa sổ và cửa ra vào, và nó lạnh. Máy sưởi phải làm ấm nó. Phần $E$ của dòng khí mới không nói gì về chuyện này.
 - *(e)* Chẳng hạn: "Với hai dòng bằng nhau 80 m³/h, cái hộp của chúng tôi trả lại 90 % nhiệt, đo trong 30 phút."
 :::
