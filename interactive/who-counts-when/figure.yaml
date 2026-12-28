@@ -10,24 +10,24 @@ inputs:
     start: 2.85
 readout:
   - key: days
-    label: {en: "Time after the splits", vi: "Thời gian sau các lần phân hạch"}
+    label: {en: "Time after the splits", vi: "Thời gian sau các lần vỡ"}
     unit: {en: "days", vi: "ngày"}
     digits: 1
   - key: mean
-    label: {en: "Mean life of the leader", vi: "Thời gian sống trung bình của chất dẫn đầu"}
+    label: {en: "Mean life of the leader", vi: "Thời gian sống trung bình của mảnh dẫn đầu"}
     unit: {en: "days", vi: "ngày"}
     digits: 1
   - key: top
-    label: {en: "Activity of the leader", vi: "Hoạt độ của chất dẫn đầu"}
+    label: {en: "Activity of the leader", vi: "Độ phóng xạ của mảnh dẫn đầu"}
     unit: "Bq"
     digits: 1
 say:
   mo:
     en: "Molybdenum-99 leads. It decays fastest of the seven, and it has not yet spent itself."
-    vi: "Molybdenum-99 dẫn đầu. Nó phân rã nhanh nhất trong bảy chất, và chưa cạn."
+    vi: "Molybdenum-99 dẫn đầu. Nó phân rã nhanh nhất trong bảy mảnh, và chưa cạn."
   ba:
     en: "Barium-140 leads. The molybdenum has spent itself, and the slower ones hold back."
-    vi: "Barium-140 dẫn đầu. Molybdenum đã cạn, còn những chất chậm hơn thì vẫn giữ lại."
+    vi: "Barium-140 dẫn đầu. Molybdenum đã cạn, còn những mảnh chậm hơn thì vẫn giữ lại."
   zr:
     en: "Zirconium-95 leads. Its mean life is about three months."
     vi: "Zirconium-95 dẫn đầu. Thời gian sống trung bình của nó là khoảng ba tháng."
@@ -36,7 +36,7 @@ say:
     vi: "Cerium-144 dẫn đầu. Thời gian sống trung bình của nó hơn một năm một chút."
   cs:
     en: "Caesium-137 leads, with strontium-90 close behind. The other five are nearly gone, or soon will be."
-    vi: "Caesium-137 dẫn đầu, strontium-90 theo sát phía sau. Năm chất còn lại gần như đã hết, hoặc sắp hết."
+    vi: "Caesium-137 dẫn đầu, strontium-90 theo sát phía sau. Năm mảnh còn lại gần như đã hết, hoặc sắp hết."
 checks:
   - in: {power: 0}
     out: {days: 0.04166666666667, top: 177215.2419205, mean: 3.962842828149, say: mo}

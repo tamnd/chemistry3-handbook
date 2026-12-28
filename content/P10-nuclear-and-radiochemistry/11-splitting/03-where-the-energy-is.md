@@ -47,7 +47,7 @@ Where does the energy come from? All particles are still there. But in the two p
 The right-hand side of the binding curve [@wang2021b], with the way from uranium-235 to barium-144 and krypton-89. The scale does not begin at zero.
 :::
 
-$$144 \times 8.265 + 89 \times 8.615 - 235 \times 7.591 = 1190.2 + 766.7 - 1783.9 = 173.0\ \mathrm{MeV}.$$
+$$144 \times \qty{8.265}{} + 89 \times \qty{8.615}{} - 235 \times \qty{7.591}{} = \qty{1190.2}{} + \qty{766.7}{} - \qty{1783.9}{} = \qty{173.0}{}\ \mathrm{MeV}.$$
 
 It is the same number, apart from the rounding. It must be, since the binding energies were made from the masses.
 
@@ -59,9 +59,9 @@ Think of the first moment after the drop has parted. Two balls with $Z_1$ and $Z
 
 ::: derivation der:spt-two-charges (The energy of two touching balls)
 For two charges $Z_1 e$ and $Z_2 e$ whose centres are at the distance $d$, Coulomb's law gives the energy $Z_1 Z_2 e^2/(4\pi\varepsilon_0 d)$. Put in the constants for $d = 1$ fm:
-$$\frac{(1.602 \times 10^{-19}\ \mathrm{C})^2}{4\pi \times 8.854 \times 10^{-12}\ \mathrm{F/m} \times 10^{-15}\ \mathrm{m}} = 2.307 \times 10^{-13}\ \mathrm{J} = 1.44\ \mathrm{MeV}.$$
+$$\frac{(\qty{1.602}{} \times 10^{-19}\ \mathrm{C})^2}{4\pi \times \qty{8.854}{} \times 10^{-12}\ \mathrm{F/m} \times 10^{-15}\ \mathrm{m}} = \qty{2.307}{} \times 10^{-13}\ \mathrm{J} = \qty{1.44}{}\ \mathrm{MeV}.$$
 So with $d$ in femtometres
-$$E = 1.44\ \mathrm{MeV} \times \frac{Z_1 Z_2}{d/\mathrm{fm}}.$$ {#eq:spt-two-charges}
+$$E = \qty{1.44}{}\ \mathrm{MeV} \times \frac{Z_1 Z_2}{d/\mathrm{fm}}.$$ {#eq:spt-two-charges}
 A ball of charge acts on the outside as if all its charge sat in the centre. If the two balls touch, $d$ is the sum of their radii.
 :::
 
@@ -69,7 +69,7 @@ A ball of charge acts on the outside as if all its charge sat in the centre. If 
 *The question.* With what energy do a barium-144 and a krypton-89 push each other apart, if they start as two balls that touch?
 
 *Work.* The radius of a nucleus is about $1.2\ \mathrm{fm} \times M^{1/3}$. This is 6.3 fm for barium and 5.4 fm for krypton, so $d = 11.7$ fm. Then
-$$E = 1.44 \times \frac{56 \times 36}{11.65}\ \mathrm{MeV} = 249\ \mathrm{MeV}.$$
+$$E = \qty{1.44}{} \times \frac{56 \times 36}{\qty{11.65}{}}\ \mathrm{MeV} = 249\ \mathrm{MeV}.$$
 
 *Look back.* The size is right: some hundred MeV, not one and not a million. But it is *too much*, by nearly a half. The masses allow 173 MeV and no more. So the picture of two round balls must be wrong. The pieces are not round when they part. They are still pulled long, their centres are further from each other, and the push is weaker. With $d = 17$ fm the sum comes out right. *A check that fails by a half can teach more than one that fits.*
 :::

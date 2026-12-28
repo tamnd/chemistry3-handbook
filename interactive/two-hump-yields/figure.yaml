@@ -10,30 +10,30 @@ inputs:
     start: 95
 readout:
   - key: here
-    label: {en: "Atoms for 100 splits", vi: "Số nguyên tử cho 100 lần phân hạch"}
+    label: {en: "Atoms for 100 splits", vi: "Số nguyên tử cho 100 lần vỡ"}
     digits: 3
   - key: two
-    label: {en: "Partner, with two free neutrons", vi: "Mảnh kia, khi có hai neutron tự do"}
+    label: {en: "Partner, with two free neutrons", vi: "Bạn cặp, khi có hai neutron tự do"}
     digits: 0
   - key: three
-    label: {en: "Partner, with three free neutrons", vi: "Mảnh kia, khi có ba neutron tự do"}
+    label: {en: "Partner, with three free neutrons", vi: "Bạn cặp, khi có ba neutron tự do"}
     digits: 0
 say:
   light:
     en: "This piece is on the light hump. Its partner is on the heavy one."
-    vi: "Mảnh này nằm ở bướu nhẹ. Mảnh kia nằm ở bướu nặng."
+    vi: "Mảnh này nằm ở bướu nhẹ. Bạn cặp nằm ở bướu nặng."
   heavy:
     en: "This piece is on the heavy hump. Its partner is on the light one."
-    vi: "Mảnh này nằm ở bướu nặng. Mảnh kia nằm ở bướu nhẹ."
+    vi: "Mảnh này nằm ở bướu nặng. Bạn cặp nằm ở bướu nhẹ."
   half:
     en: "Equal halves would be here. In ten thousand splits, about one gives a piece with this mass number."
-    vi: "Hai nửa bằng nhau sẽ ở đây. Trong mười nghìn lần phân hạch, khoảng một lần cho mảnh có số khối này."
+    vi: "Hai nửa bằng nhau sẽ ở đây. Trong mười nghìn lần vỡ, khoảng một lần cho mảnh có số khối này."
   between:
     en: "Between the humps lies the valley. Near its middle the yield is five hundred times smaller than on top."
     vi: "Giữa hai bướu là thung lũng. Gần chính giữa, hiệu suất nhỏ hơn trên đỉnh năm trăm lần."
   outside:
     en: "On the outer side of a hump. The partner is on the outer side of the other one."
-    vi: "Ở phía ngoài của một bướu. Mảnh kia nằm ở phía ngoài của bướu còn lại."
+    vi: "Ở phía ngoài của một bướu. Bạn cặp nằm ở phía ngoài của bướu còn lại."
 checks:
   - in: {mass: 75}
     out: {here: 0.00083, two: 159, three: 158, say: outside}

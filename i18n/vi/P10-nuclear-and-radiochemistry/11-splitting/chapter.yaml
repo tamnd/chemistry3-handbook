@@ -1,0 +1,11 @@
+title: Hạt nhân vỡ đôi
+budget: 38
+concepts: [nuclear-fission, fission-yield]
+figures: [p10-11-opening-goes-with-barium, p10-11-three-views-a-split, p10-11-what-they-looked-for, p10-11-follows-to-the-end, p10-11-check-radium-or-barium, p10-11-sentence-of-1939, p10-11-drop-with-a-skin, p10-11-skin-against-charge, p10-11-stretch-and-part, p10-11-check-who-parts, p10-11-slow-guest-loud-party, p10-11-binding-curve-from-the-right, p10-11-where-the-energy-goes, p10-11-gram-and-coal, p10-11-check-count-the-neutrons, p10-11-two-hump-yields, p10-11-rare-in-the-middle, p10-11-partners, p10-11-check-read-a-yield, p10-11-above-the-valley, p10-11-walk-to-stable, p10-11-pieces-in-the-table, p10-11-look-like-food, p10-11-who-counts-when, p10-11-check-sort-by-time, p10-11-letter-and-prize, p10-11-error-hard-hit, p10-11-problem-chain-of-140, p10-11-summary-drop-humps-chains]
+sims: []
+data: [P10/split-yields, P10/masses-2020, P10/ten-portions]
+sources: [hahnstrassmann1939, iaealivechart2026, meitnerfrisch1939, nobelhahn1944, noddack1934, scamps2018, wang2021b, wikipediadiscoveryfission2026, wikipediameitner2026, wikipediauraniumtwothirtyfive2026]
+source: content/P10-nuclear-and-radiochemistry/11-splitting/chapter.yaml
+source_hash: 15690abf
+translator: agent:vi-2026-12
+reviewed_by: ""
