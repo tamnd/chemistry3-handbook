@@ -111,7 +111,7 @@ Thay đổi 2,65 phần trăm nghe thì nhỏ. Với mười lít cao su, nó l�
 PET của đường cong đầu tiên đi ra khỏi khối nóng chảy nhanh đến mức nó băng qua khoảng nhiệt độ tốt trong một thời gian ngắn. Khi ấy nó là một thứ thuỷ tinh gần như không có tinh thể. Trong lúc ấm lên, nó đi vào khoảng tốt từ phía dưới, và các tinh thể lớn lên trong vài phút. Đó là cái đỉnh quay xuống.
 
 ::: figure fig:hrd-check-read-the-curve {fig=m1-13-check-read-the-curve width=0.95}
-Ba đường cong dòng nhiệt, U, V và W. Nhiệt đi vào mẫu thì hướng lên trên. Các đường cong bịa ra.
+Ba đường cong dòng nhiệt, U, V và W. Nhiệt đi vào mẫu thì hướng lên trên. Các đường cong do chúng tôi đặt ra.
 :::
 
 ::: check chk:hrd-two-temperatures
