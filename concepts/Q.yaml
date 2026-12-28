@@ -453,7 +453,7 @@
   term:
     en: quasi harmonic correction
     vi: hiệu chỉnh giả điều hoà
-  home: Q2/06-from-one-molecule-to-a-mole
+  home: Q2/06-from-one-molecule-to-a-mole/05-the-soft-ones
   prerequisites: [partition-function, harmonic-oscillator]
 - id: conformer-search
   term:

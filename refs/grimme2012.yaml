@@ -1,0 +1,16 @@
+key: grimme2012
+type: article
+authors: [Stefan Grimme]
+title: "Supramolecular Binding Thermodynamics by Dispersion-Corrected Density Functional Theory"
+journal: "Chemistry - A European Journal"
+volume: "18"
+number: "32"
+year: 2012
+pages: 9955-9964
+doi: 10.1002/chem.201200497
+url: https://doi.org/10.1002/chem.201200497
+accessed: 2026-12-28
+open: false
+note: "Only the summary was read, on the page of Europe PMC. It says that low waves are treated as free turns. The formula of the mix was taken from the program text of GoodVibes."
+uses:
+  Q2/06: "Low waves treated as free turns, for the energy with which two molecules hold each other in a solution."

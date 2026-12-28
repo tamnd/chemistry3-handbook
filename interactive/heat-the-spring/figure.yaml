@@ -1,0 +1,53 @@
+# Q2, chapter 6. What one spring adds to a Gibbs energy, for a wavenumber and a temperature. The still picture is
+# figs/Q2/q2-06-heat-the-spring.py.
+inputs:
+  - key: w
+    label: {en: "Wavenumber, in cm⁻¹", vi: "Số sóng, tính theo cm⁻¹"}
+    min: 20
+    max: 1000
+    step: 10
+    start: 200
+  - key: t
+    label: {en: "Temperature T, in K", vi: "Nhiệt độ T, tính theo K"}
+    min: 98.15
+    max: 998.15
+    step: 50
+    start: 298.15
+readout:
+  - key: zero
+    label: {en: "Zero-point energy", vi: "Năng lượng điểm không"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: heat
+    label: {en: "Heat of the spring", vi: "Nhiệt của lò xo"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: ts
+    label: {en: "T times S", vi: "T nhân S"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: sum
+    label: {en: "Added to G", vi: "Góp vào G"}
+    unit: "kJ/mol"
+    digits: 2
+say:
+  lifts:
+    en: "The spring is stiff for this temperature. Its zero-point energy wins, and it lifts G."
+    vi: "Lò xo này cứng so với nhiệt độ. Năng lượng điểm không thắng, và nó nâng G lên."
+  nothing:
+    en: "The parts cancel. This spring adds nearly nothing to G."
+    vi: "Các phần triệt tiêu nhau. Lò xo này gần như không góp gì vào G."
+  lowers:
+    en: "The spring is soft for this temperature. Its entropy wins, and it lowers G."
+    vi: "Lò xo này mềm so với nhiệt độ. Entropy của nó thắng, và nó hạ G xuống."
+# By hand: 200 cm^-1 holds 2.3925 kJ/mol for each step, half of it is 1.196. At 298.15 K the exponent is 1.43878 * 200 / 298.15 =
+# 0.96514, so the heat is 2.3925/(e^0.96514 - 1) = 1.472. The other rows come from a second program in Python.
+checks:
+  - in: {w: 200, t: 298.15}
+    out: {zero: 1.196265658, heat: 1.4721953, ts: 2.660951904, sum: 0.007509053976, first: 61.90687088, say: nothing}
+  - in: {w: 20, t: 298.15}
+    out: {zero: 0.1196265658, heat: 2.361254435, ts: 8.275896679, sum: -5.795015678, first: 9.20024747, say: lowers}
+  - in: {w: 1000, t: 298.15}
+    out: {zero: 5.98132829, heat: 0.09672938777, ts: 0.1166934928, sum: 5.961364185, first: 99.19789127, say: lifts}
+  - in: {w: 670, t: 998.15}
+    out: {zero: 4.007489954, heat: 4.926831531, ts: 8.903344314, sum: 0.03097717166, first: 61.93089697, say: nothing}
