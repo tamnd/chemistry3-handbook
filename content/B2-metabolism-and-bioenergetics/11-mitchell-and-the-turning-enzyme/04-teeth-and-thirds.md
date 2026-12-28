@@ -69,7 +69,7 @@ This is the milestone. The books of Chapters 5, 7 and 10 come together on one pa
 Glycolysis fills two NADH in the water of the cell. The chain takes NADH only from *inside*, and NADH cannot cross the inner wall [@wikipediamalateshuttle2026]. So what crosses is not the tray but the two electrons on it. There are two ways (@fig:mtc-shuttles).
 
 ::: figure fig:mtc-shuttles {fig=b2-11-two-shuttles width=1}
-How electrons from outside come in. The upper way loads an NADH inside, the lower one loads Q in the wall.
+How electrons from outside come in. The left way loads an NADH inside, the right one loads Q in the wall.
 :::
 
 - *Malate carries them.* Outside, oxaloacetate takes the electrons and becomes malate. Malate goes in. Inside it gives them to NAD⁺. The outer tray is as good as an inner one.

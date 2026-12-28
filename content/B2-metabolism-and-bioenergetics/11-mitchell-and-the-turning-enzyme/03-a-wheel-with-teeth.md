@@ -11,18 +11,18 @@ title: A Wheel with Teeth
 It is a machine in the plain sense of the word. It has a wheel, a shaft, a head with three pockets, and a holder. @fig:mtc-parts shows them as a sketch.
 
 ::: figure fig:mtc-parts {fig=b2-11-parts-of-the-wheel width=1 interactive=whole-machine}
-The parts. Strong colour turns, pale colour stands still. On the site you turn the measured machine in space: the chains of the entry 5ARA, from cattle, drawn as threads through their amino acids.
+The parts, with the outside above and the inside below, as in Chapter 10. Strong colour turns, pale colour stands still. On the site you turn the measured machine in space: the chains of the entry 5ARA, from cattle, drawn as threads through their amino acids.
 :::
 
 - *The ring* lies in the wall. In our mitochondria it is made of eight equal proteins, side by side like the staves of a barrel. Each of them is one *tooth*. The ring turns.
-- *The shaft* stands on the ring and reaches up into the head. It is not straight, and that is the whole trick. It turns with the ring.
+- *The shaft* is fixed to the ring and hangs down into the head. It is not straight, and that is the whole trick. It turns with the ring.
 - *The head* is a ball of six proteins with three pockets for ATP between them. It stands still.
-- *The holder* starts beside the ring, runs up outside, and grips the head from above. Without it the head would turn with the shaft, and nothing would be made. Beside the ring it has the two passages for H⁺.
+- *The holder* starts beside the ring, runs down beside the shaft, and grips the head from below. Without it the head would turn with the shaft, and nothing would be made. Beside the ring it has the two passages for H⁺.
 
-The whole thing has a mass of about 600 kg/mol [@zhou2015]. We measured it in the structure: from the lower end of the ring to the top of the head it is 21 nm. Nearly five hundred of them, one on another, make a hundredth of a millimetre.
+The whole thing has a mass of about 600 kg/mol [@zhou2015]. We measured it in the structure: from the upper end of the ring to the lower end of the head it is 21 nm. Nearly five hundred of them, one on another, make a hundredth of a millimetre.
 
 ::: figure fig:mtc-ring-of-eight {fig=b2-11-ring-of-eight width=1}
-The ring from above, as a thread through the amino acids of eight equal proteins (2XND, from cattle). The dark spots are the acid groups that carry H⁺. Each of them stands 16 to 17 Å from the axis, and halfway up in the wall.
+The ring from outside, as a thread through the amino acids of eight equal proteins (2XND, from cattle). The dark spots are the acid groups that carry H⁺. Each of them stands 16 to 17 Å from the axis, and halfway up in the wall.
 :::
 
 ## The road of one proton {#sec:mtc-road}
@@ -69,7 +69,7 @@ One thing follows without any detail. If H⁺ decides the direction, then with *
 
 ## Three pockets {#sec:mtc-three-pockets}
 
-Now upstairs, into the head. It has three pockets for ATP. By their amino acids they are the same. But the shaft in the middle is crooked. It leans on one of them, then on the next, then on the third. So at each moment the three have different shapes [@wikipediaatpsynthase2026].
+Now downstairs, into the head. It has three pockets for ATP. By their amino acids they are the same. But the shaft in the middle is crooked. It leans on one of them, then on the next, then on the third. So at each moment the three have different shapes [@wikipediaatpsynthase2026].
 
 - *Open.* The pocket lets go what is in it, and something new can come in.
 - *Loose.* ADP and phosphate are held, but not tightly.
@@ -81,7 +81,7 @@ The head from above, in three moments, each a third of a turn after the one befo
 
 Turn the shaft by a third. The pocket that was loose becomes tight, the tight one opens, and the open one becomes loose. One ATP falls out. After a whole turn each pocket has been through all three shapes, and there are *three* ATP.
 
-Do you see that no H⁺ ever comes near an ATP? The H⁺ go through the wall. The ATP is made more than 10 nm above it. Between them there is only a shaft that turns. If somebody asks you how the energy gets from the protons into the ATP, you can now say it in one word: *mechanically*.
+Do you see that no H⁺ ever comes near an ATP? The H⁺ go through the wall. The ATP is made more than 10 nm away from it. Between them there is only a shaft that turns. If somebody asks you how the energy gets from the protons into the ATP, you can now say it in one word: *mechanically*.
 
 ## Easy to make, hard to let go {#sec:mtc-easy}
 
