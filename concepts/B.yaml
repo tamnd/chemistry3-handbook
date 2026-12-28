@@ -970,7 +970,7 @@
   term:
     en: polymerase chain reaction
     vi: phản ứng chuỗi polymerase
-  home: B3/12-pcr
+  home: B3/12-pcr/01-one-that-becomes-two
   prerequisites: [dna-polymerase, primer, dna-melting]
 - id: quantification-cycle
   term:
@@ -978,7 +978,7 @@
     vi: chu kì định lượng
   forms:
     en: [quantification cycles]
-  home: B3/12-pcr
+  home: B3/12-pcr/04-a-curve-and-a-line
   prerequisites: [polymerase-chain-reaction, fluorescence]
 - id: dna-sequencing
   term:
