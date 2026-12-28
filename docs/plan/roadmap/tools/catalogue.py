@@ -131,7 +131,7 @@ I14|Single-Molecule Magnets and Molecular Qubits|research||400|I8,I9,P15|||77
 I15|High-Pressure Chemistry|research||380|I5,M2||C7|78,69,75
 O1|Organic Chemistry I|undergraduate|1|778|F4,P1|||21,23
 O2|Organic Chemistry II|undergraduate|2|500|O1,P2|||21,25
-O3|Physical Organic Chemistry|undergraduate|3|440|O2,P4|||22
+O3|Physical Organic Chemistry|undergraduate|3|686|O2,P4|||22
 O4|Organic Synthesis|undergraduate|4|480|O3,A2|||21,23,24
 O5|Heterocyclic Chemistry|undergraduate|4|420|O3|||27,28
 O6|Stereochemistry and Conformation|graduate||400|O4|||22,24

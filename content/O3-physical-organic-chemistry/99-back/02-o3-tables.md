@@ -15,7 +15,7 @@ Which question first? A tree to copy on one sheet, with empty lines for a reacti
 :::
 
 | You see | It can rule out | It cannot say | Chapter |
-| :--------------- | :------------------------- | :------------------------- | :--- |
+| :--------------- | :------------------------ | :------------------------ | :------ |
 | the order of a reaction | each mechanism whose slow step, with all that stands before it, has another composition | in which order things happen before the slow step | 1, 5 |
 | a marked atom in the product | the bond that did not break | how fast it went | 1 |
 | mixed pairs in a crossover test | a step that keeps both parts together | why they part | 1 |
@@ -58,8 +58,8 @@ A usual miss of the equation is 0.1 in the logarithm, which is a factor of 1.3 (
 How strongly a row of groups acts on a reaction. All slopes are from one book [@roberts1977], but the line of the esters with its error is our own (@lab:ham-nine-esters).
 
 | Reaction | $\rho$ |
-| :-------------------------------------------------- | --: |
-| benzoic acids give a proton to water, 25 °C | 1.00, by definition |
+| :--------------------------------- | -------: |
+| benzoic acids give a proton to water, 25 °C (by definition) | 1.00 |
 | phenylacetic acids give a proton to water | 0.49 |
 | phenols give a proton to water | 2.11 |
 | ions of anilines give a proton to water | 2.77 |
@@ -155,7 +155,7 @@ For $\lg k = s_\mathrm{N}(N + E)$ at 20 °C, with $k$ in L/(mol s), or in 1/s wh
 | :------------------------------- | --: |
 | diphenylmethyl, no group | 5.47 |
 | two *para* methyl groups | 3.63 |
-| two *para* methoxy groups | 0.00, by definition |
+| two *para* methoxy groups (by definition) | 0.00 |
 | two dihydrobenzofuran rings | −1.36 |
 | two diphenylamino groups | −4.72 |
 | two morpholino groups | −5.53 |
