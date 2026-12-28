@@ -181,3 +181,19 @@ def copy_xy(p, x, y, s):
 
 
 __all__ = ["DATA", "LARGE", "NEAREST", "ONE", "PLACES", "PROTEIN", "SHELLS", "SMALL", "STEP", "THREE", "TWO", "GREY", "INKS", "balls", "chain", "copy_xy", "message", "paint", "place", "ribbon", "ribosome", "says", "small", "smooth", "trna"]
+
+
+RIGHTS, WRONGS = "#15803D", "#BE123C"                     # right and nearly right partners in the figures of the two tests
+
+
+def crowd(c, x, y, many, ink, step=0.17, r=0.065):
+    """A square of 100 places with its upper left corner at (x, y); so many of them hold a ball."""
+    for k in range(100):
+        p = (x + (k % 10 + 0.5) * step, y - (k // 10 + 0.5) * step)
+        c.circle(p, r if k < many else 0.02, fill=ink if k < many else tint(EDGE, 0.6), color=None)
+
+
+def room(c, x, y, w, h, title, ink=EDGE):
+    """A place where a partner waits; (x, y) is the lower left corner."""
+    c.rounded_rect(x, y, x + w, y + h, 0.12, fill=tint(ink, 0.94), color=tint(ink, 0.3), width=1.0)
+    words(c, x + w / 2, y + h - 0.32, title)

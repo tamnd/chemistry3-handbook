@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
-<!-- figure b3-09-size-of-ten-million from figs/B3/b3-09-size-of-ten-million.py, function size; no label -->
-<metadata id="m3-figure">{"name": "b3-09-size-of-ten-million", "source": "figs/B3/b3-09-size-of-ten-million.py", "function": "size", "labels": [], "sha256": "86387ed5b3822cb48a4d0f2128f32617ca399f43fb4b31597706364ae6b335c5", "kind": "graph", "alt": "Two scales one above the other. The upper one shows how many times faster a step is, from 1 to a thousand million. The lower one shows how much lower the hill is, from 0 to 51 kilojoules per mole. Three marks: a factor of 10 is 5.7, a factor of 127 is 12, and the ribosome with 20 million is 41.7."}</metadata>
+<!-- figure b3-09-size-of-ten-million from figs/B3/b3-09-size-of-ten-million.py, function size; fig:rbs-size -->
+<metadata id="m3-figure">{"name": "b3-09-size-of-ten-million", "source": "figs/B3/b3-09-size-of-ten-million.py", "function": "size", "labels": ["fig:rbs-size"], "sha256": "01ec3f73d356bed2fd9f9b020e742c796e5a08f8d58a0c1c58fed4c99604e51c", "kind": "graph", "alt": "Two scales one above the other. The upper one shows how many times faster a step is, from 1 to a thousand million. The lower one shows how much lower the hill is, from 0 to 51 kilojoules per mole. Three marks: a factor of 10 is 5.7, a factor of 127 is 12, and the ribosome with 20 million is 41.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

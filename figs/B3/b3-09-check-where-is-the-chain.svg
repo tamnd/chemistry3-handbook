@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure b3-09-check-where-is-the-chain from figs/B3/b3-09-check-where-is-the-chain.py, function check; fig:rbs-check-chain -->
-<metadata id="m3-figure">{"name": "b3-09-check-where-is-the-chain", "source": "figs/B3/b3-09-check-where-is-the-chain.py", "function": "check", "labels": ["fig:rbs-check-chain"], "sha256": "fbc8969d897a5d51700acb54bb5d616fc4c9b1781a4427ff6a4a8d1086f22f82", "kind": "drawing", "alt": "Three ribosomes. A: transfer RNAs in the places P and A; the chain hangs on the one in A, and the one in P is empty. B: transfer RNAs in E and P; the chain hangs on the one in E. C: transfer RNAs in P and A; the chain hangs on the one in P, and a single bead on the one in A."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-check-where-is-the-chain", "source": "figs/B3/b3-09-check-where-is-the-chain.py", "function": "check", "labels": ["fig:rbs-check-chain"], "sha256": "6a72dc1ed6ad38a0f065d0937ed92a6307f9391c9fb2446eed30c8ad00afbc4e", "kind": "drawing", "alt": "Three ribosomes. A: transfer RNAs in the places P and A; the chain hangs on the one in A, and the one in P is empty. B: transfer RNAs in E and P; the chain hangs on the one in E. C: transfer RNAs in P and A; the chain hangs on the one in P, and a single bead on the one in A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure b3-09-three-views-ribosome from figs/B3/b3-09-three-views-ribosome.py, function three_views; fig:rbs-three-views -->
-<metadata id="m3-figure">{"name": "b3-09-three-views-ribosome", "source": "figs/B3/b3-09-three-views-ribosome.py", "function": "three_views", "labels": ["fig:rbs-three-views"], "sha256": "f4ef37d760785f687e48e50a7832a9ef4209811af1dbb99517a27ef8fdfcbd4c", "kind": "three-views", "alt": "Three panels. A piece of a cell with many dark grains and some lines. A ribosome with two transfer RNAs, a message and a short chain. A small calculation: 110 amino acids divided by 20 in a second is 5.5 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-three-views-ribosome", "source": "figs/B3/b3-09-three-views-ribosome.py", "function": "three_views", "labels": ["fig:rbs-three-views"], "sha256": "b9069225136f863bbbfd45231f9c625e8173b386a19f57fdc260b75b1956af48", "kind": "three-views", "alt": "Three panels. A piece of a cell with many dark grains and some lines. A ribosome with two transfer RNAs, a message and a short chain. A small calculation: 110 amino acids divided by 20 in a second is 5.5 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

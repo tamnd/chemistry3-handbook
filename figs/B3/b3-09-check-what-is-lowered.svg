@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="205.27pt" viewBox="0 0 374.36 205.27">
-<!-- figure b3-09-check-what-is-lowered from figs/B3/b3-09-check-what-is-lowered.py, function lowered; no label -->
-<metadata id="m3-figure">{"name": "b3-09-check-what-is-lowered", "source": "figs/B3/b3-09-check-what-is-lowered.py", "function": "lowered", "labels": [], "sha256": "26d655aa60a5f909c63189d0068b277ed851261f456ca1688c45ffaec6a75946", "kind": "graph", "alt": "Two graphs of the rate on a scale of powers of ten against the temperature from 0 to 50 degrees. In A the line with the helper runs parallel to the line without it. In B it is less steep, and the two come nearer to each other when it gets warm."}</metadata>
+<!-- figure b3-09-check-what-is-lowered from figs/B3/b3-09-check-what-is-lowered.py, function lowered; fig:rbs-check-lowered -->
+<metadata id="m3-figure">{"name": "b3-09-check-what-is-lowered", "source": "figs/B3/b3-09-check-what-is-lowered.py", "function": "lowered", "labels": ["fig:rbs-check-lowered"], "sha256": "26d655aa60a5f909c63189d0068b277ed851261f456ca1688c45ffaec6a75946", "kind": "graph", "alt": "Two graphs of the rate on a scale of powers of ten against the temperature from 0 to 50 degrees. In A the line with the helper runs parallel to the line without it. In B it is less steep, and the two come nearer to each other when it gets warm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

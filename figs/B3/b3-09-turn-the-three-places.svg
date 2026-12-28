@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-09-turn-the-three-places from figs/B3/b3-09-turn-the-three-places.py, function turn_places; fig:rbs-turn -->
-<metadata id="m3-figure">{"name": "b3-09-turn-the-three-places", "source": "figs/B3/b3-09-turn-the-three-places.py", "function": "turn_places", "labels": ["fig:rbs-turn"], "sha256": "2b72a3c7e98cee1fa05017037c31a41f099284c1365a375f876ab6d17df110e4", "kind": "molecule-3d", "alt": "Three bands in the form of an L and a short band below them, twice. From the front the three stand side by side on the message, and the upper ends of the two at the right touch. From the side the three lie behind each other as an upright stack."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-turn-the-three-places", "source": "figs/B3/b3-09-turn-the-three-places.py", "function": "turn_places", "labels": ["fig:rbs-turn"], "sha256": "4636dfe43dd556dc025cb37761df8749a512f018227f692dc3ce36431335ce82", "kind": "molecule-3d", "alt": "Three bands in the form of an L and a short band below them, twice. From the front the three stand side by side on the message, and the upper ends of the two at the right touch. From the side the three lie behind each other as an upright stack."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

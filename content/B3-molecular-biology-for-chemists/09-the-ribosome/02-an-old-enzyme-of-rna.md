@@ -2,7 +2,7 @@
 title: An old enzyme of RNA
 ---
 
-In step 3 of the last page a chain jumps from one transfer RNA to another. In a picture with beads this looks like magic. Here are the atoms. You know every piece of this reaction already: an amine, an ester, and a carbon atom that is short of electrons.
+In step 3 of the last page a chain jumps from one transfer RNA to another. A picture with beads does not say how. Here are the atoms. You know every piece of this reaction already: an amine, an ester, and a carbon atom that is short of electrons.
 
 ## The chain jumps {#sec:rbs-amine}
 
@@ -28,7 +28,7 @@ Which way does it go by itself? From the ester to the amide. An ester with a tra
 The **peptidyl transferase centre** is the place in the large half of the ribosome where the chain goes over to the next amino acid.
 :::
 
-An enzyme has an active site, and side chains of amino acids stand around it (@def:enz-active-site). For many years people looked for the protein of the ribosome that joins the amino acids. There are more than thirty in the large half, so there were many to test.
+An enzyme has an active site, and side chains of amino acids stand around it (@def:enz-active-site). So one would look for the protein of the ribosome that joins the amino acids. There are 31 in the large half, so there are many to test.
 
 In 1992 Harry Noller and two colleagues tried the opposite. They took the large half of a ribosome and pulled the proteins out with harsh means. More than 80 % of the activity was still there. When they cut the RNA instead, it was gone [@noller1992]. A little protein was left in their tubes, and so the doubt was left too. You know this doubt from the pond creature in @sec:rnp-tube-1982.
 
@@ -65,7 +65,7 @@ Two scales for the same thing, at 25 °C. Above, how many times faster a step is
 
 @fig:rbs-size shows how the two scales run. Each step of ten on the upper one is the same small step on the lower one. The whole gain of the ribosome is less than one good bond between two atoms.
 
-Is that much? It is as much as the three side chains of a protein cutter give together (@ex:enz-triad-worth), and a little more. But it is far from the best. Why is a machine so old and so large not better? One reason is that it has no need to be. A round takes 50 ms, and most of this time goes into waiting for the right transfer RNA.
+Is that much? It is as much as the three side chains of a protein cutter give together (@ex:enz-triad-worth), and a little more. But it is far from the best. Why is a machine so old and so large not better? One reason may be that it has no need to be. The five steps of a round share 50 ms, and a faster bond would not bring the next transfer RNA any sooner.
 
 ## Held in place {#sec:rbs-held-in-place}
 

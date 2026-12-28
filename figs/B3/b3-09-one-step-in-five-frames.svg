@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.77pt" height="255.67pt" viewBox="0 0 372.77 255.67">
 <!-- figure b3-09-one-step-in-five-frames from figs/B3/b3-09-one-step-in-five-frames.py, function five; fig:rbs-step -->
-<metadata id="m3-figure">{"name": "b3-09-one-step-in-five-frames", "source": "figs/B3/b3-09-one-step-in-five-frames.py", "function": "five", "labels": ["fig:rbs-step"], "sha256": "e73e8080b8ae8fe46d35d7290fe4c616942a2c1d1e2a6023b928f9d4fd9893aa", "kind": "drawing", "alt": "Five small ribosomes and a legend. One: a loaded transfer RNA comes into place A while the chain hangs in place P. Two: its three letters are tested. Three: the chain has gone over to the transfer RNA in place A. Four: both have moved one place to the left, together with the message. Five: the empty one leaves from place E, and place A is open."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-one-step-in-five-frames", "source": "figs/B3/b3-09-one-step-in-five-frames.py", "function": "five", "labels": ["fig:rbs-step"], "sha256": "3b8fb1cfdb958da25c4c3c2fe4a0a669b4f7982c1ada88a3b92ae67a0666e83e", "kind": "drawing", "alt": "Five small ribosomes and a legend. One: a loaded transfer RNA comes into place A while the chain hangs in place P. Two: its three letters are tested. Three: the chain has gone over to the transfer RNA in place A. Four: both have moved one place to the left, together with the message. Five: the empty one leaves from place E, and place A is open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

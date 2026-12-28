@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.78pt" height="219.67pt" viewBox="0 0 375.78 219.67">
-<!-- figure b3-09-nothing-but-rna from figs/B3/b3-09-nothing-but-rna.py, function near; no label -->
-<metadata id="m3-figure">{"name": "b3-09-nothing-but-rna", "source": "figs/B3/b3-09-nothing-but-rna.py", "function": "near", "labels": [], "sha256": "45f8f6200fbce3e324a026c878265a8432f1b1ff77dc2afd743a651d5893dff5", "kind": "graph", "alt": "Left a disc with rings around the place of the new bond. Near the middle all dots are RNA, and proteins come in only farther out. Right the share of protein atoms in shells of 5 ångström: about one percent near the bond, and a third far away."}</metadata>
+<!-- figure b3-09-nothing-but-rna from figs/B3/b3-09-nothing-but-rna.py, function near; fig:rbs-near -->
+<metadata id="m3-figure">{"name": "b3-09-nothing-but-rna", "source": "figs/B3/b3-09-nothing-but-rna.py", "function": "near", "labels": ["fig:rbs-near"], "sha256": "1d948de5b386abe5c4b0cf205f138e8272bc19e444928ce47180171903ae178d", "kind": "graph", "alt": "Left a disc with rings around the place of the new bond. Near the middle all dots are RNA, and proteins come in only farther out. Right the share of protein atoms in shells of 5 ångström: about one percent near the bond, and a third far away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
