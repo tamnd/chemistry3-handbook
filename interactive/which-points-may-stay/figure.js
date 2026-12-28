@@ -29,7 +29,7 @@ chbFigure("which-points-may-stay", (function () {
         near = Math.abs(read - want) <= 0.2 * want ? 1 : 0;
       }
       var plus = c > 0 ? 1 : 0, kept = grows + plus + inside + near;
-      return { b: b, q: q, first: k[0], last: k[q - 1], slope: slope, cut: cut, c: c, area: layer * 97.55868, r2: xy * xy / (xx * yy), grows: grows, plus: plus, inside: inside, near: near, kept: kept,
+      return { b: b, q: q, first: k[0], last: k[q - 1], slope: slope, cut: cut, c: c, area: layer * 97.558680312, r2: xy * xy / (xx * yy), grows: grows, plus: plus, inside: inside, near: near, kept: kept,
         say: q < 3 ? "two" : c <= 0 ? "minus" : kept === 4 ? "all" : "some" };
     },
     draw: function (v, m, t) {
