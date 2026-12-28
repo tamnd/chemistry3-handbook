@@ -9,23 +9,23 @@ inputs:
     start: 3
 readout:
   - key: power
-    label: {en: "Width of the window, as a power of ten of one metre", vi: "Bề rộng ô nhìn, theo số mũ của mười, tính bằng mét"}
+    label: {en: "Width of the window, as a power of ten of one metre", vi: "Bề rộng ô cửa, theo số mũ của mười, tính bằng mét"}
     unit: ""
     digits: 1
   - key: atoms
-    label: {en: "Atoms side by side across it, as a power of ten", vi: "Số nguyên tử xếp ngang ô nhìn, theo số mũ của mười"}
+    label: {en: "Atoms side by side across it, as a power of ten", vi: "Số nguyên tử xếp ngang ô cửa, theo số mũ của mười"}
     unit: ""
     digits: 1
 say:
   part:
     en: "You still see the part: the spoon, its edge, its scratches."
-    vi: "Bạn vẫn đang nhìn thấy đồ vật: cái thìa, mép thìa, vết xước trên thìa."
+    vi: "Bạn vẫn đang nhìn thấy chi tiết: cái thìa, mép thìa, những vết xước của nó."
   middle:
     en: "Neither spoon nor atom. This is the microstructure: grains, borders and small guests."
-    vi: "Không phải thìa, cũng chưa phải nguyên tử. Đây là vi cấu trúc: hạt, biên hạt và những hạt lạ nhỏ."
+    vi: "Không phải thìa, cũng chưa phải nguyên tử. Đây là cấu trúc tế vi: hạt, biên giới và những vị khách nhỏ."
   cell:
     en: "Now you see the pattern of the atoms, and at the end the window lies inside one atom."
-    vi: "Bây giờ bạn thấy kiểu sắp xếp của các nguyên tử, và cuối cùng ô nhìn nằm gọn trong một nguyên tử."
+    vi: "Bây giờ bạn thấy hình mẫu của các nguyên tử, và cuối cùng ô cửa nằm gọn trong một nguyên tử."
 # A second calculation: one tenth of a metre holds 4 x 10^8 atoms side by side.
 checks:
   - in: {steps: 0}

@@ -7,7 +7,7 @@ chbFigure("spo-into-a-spoon", (function () {
   var WIDTH = ["10 cm", "1 cm", "1 mm", "0.1 mm", "10 µm", "1 µm", "100 nm", "10 nm", "1 nm", "0.1 nm"];
   var NAME = {
     en: ["the spoon", "its edge", "scratches", "a net of lines", "three grains meet", "a small guest", "part of the guest", "rows of atoms", "some cells", "inside one atom"],
-    vi: ["cái thìa", "mép thìa", "vết xước", "một lưới đường mảnh", "ba hạt gặp nhau", "một hạt lạ nhỏ", "một phần hạt lạ", "các hàng nguyên tử", "vài ô mạng", "trong một nguyên tử"],
+    vi: ["cái thìa", "mép thìa", "vết xước", "một lưới đường mảnh", "ba hạt gặp nhau", "một vị khách nhỏ", "một phần vị khách", "các hàng nguyên tử", "vài ô mạng", "trong một nguyên tử"],
   };
   var NET = [
     [[0.3398, 1], [0.1235, 1], [0.1886, 0.8288], [0.2717, 0.7965], [0.2721, 0.7967]],
@@ -138,7 +138,7 @@ chbFigure("spo-into-a-spoon", (function () {
       }
       out.push("</g>");
       out.push('<rect x="' + X + '" y="' + Y + '" width="' + S + '" height="' + S + '" fill="none" stroke="' + LINE + '" stroke-width="2"/>');
-      out.push('<text class="lab" x="' + (X + S / 2) + '" y="22" text-anchor="middle">' + (vi ? "ô nhìn rộng " : "the window is ") + t.num(now[0], now[0] < 9.95 && f > 0 ? 1 : now[0] < 0.95 ? 1 : 0) + " " + now[1] + (vi ? "" : " wide") + "</text>");
+      out.push('<text class="lab" x="' + (X + S / 2) + '" y="22" text-anchor="middle">' + (vi ? "ô cửa rộng " : "the window is ") + t.num(now[0], now[0] < 9.95 && f > 0 ? 1 : now[0] < 0.95 ? 1 : 0) + " " + now[1] + (vi ? "" : " wide") + "</text>");
       for (i = 0; i < 10; i++) {                          // the ten windows as a list, with the place where we are
         y = Y + 12 + 23.6 * i;
         if (i > 2 && i < 8) out.push('<rect x="276" y="' + t.f2(y - 11) + '" width="4" height="23.6" fill="' + GREY + '"/>');

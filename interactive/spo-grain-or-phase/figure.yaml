@@ -28,7 +28,7 @@ readout:
 say:
   direction:
     en: "You see pieces. Each shade is one direction, and the kind of the solid does not show."
-    vi: "Bạn thấy từng mảnh. Mỗi sắc xám là một hướng, còn loại chất rắn thì không lộ ra."
+    vi: "Bạn thấy từng mảnh. Mỗi sắc xám là một hướng, còn loại của chất rắn thì không lộ ra."
   two:
     en: "You see kinds. The number of the grains has not changed, for each patch is still one crystal."
     vi: "Bạn thấy từng loại chất. Số hạt không đổi, vì mỗi mảnh vẫn là một tinh thể."
