@@ -56,7 +56,7 @@ Cái đứng bên cạnh con đường không thuộc về đường đi. Không
 
 *Với mô hình của @fig:tsx-move-the-pass.* Hãy hạ cả hai cạnh 60 kJ/mol. Ngọn đèo đi từ (0,48; 0,48) đến (0,35; 0,35), và độ cao của nó giảm từ 110 xuống 60 kJ/mol.
 
-*Nhìn lại.* Phản ứng nhanh hơn nhiều, mà trông vẫn cân như trước. Chỉ có ngọn đèo là sớm hơn. Nếu chỉ nhìn sự cân đối, bạn đã nói rằng chẳng có gì xảy ra.
+*Nhìn lại.* Phản ứng nhanh hơn nhiều, mà trông vẫn cân như trước. Chỉ có ngọn đèo là sớm hơn. Nếu chỉ nhìn sự cân đối, hẳn bạn đã nói là chẳng có gì xảy ra.
 :::
 
 > **Một công thức cho mọi bản đồ.** 1. Những góc nào đi xuống? 2. Góc thấp hơn có nằm ở đầu con đường không? Nếu có, ngọn đèo đi ra xa nó. 3. Góc ấy có nằm bên cạnh con đường không? Nếu có, ngọn đèo đi về phía nó. 4. Cộng hai mũi tên lại.
