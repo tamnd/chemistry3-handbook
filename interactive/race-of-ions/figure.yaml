@@ -31,10 +31,10 @@ readout:
 say:
   none:
     en: "All three ions are on their way. The light one is ahead, because the same energy makes it faster."
-    vi: "Cả ba ion đang bay. Ion nhẹ dẫn đầu, vì cùng một năng lượng làm nó nhanh hơn."
+    vi: "Cả ba ion đang bay. Ion nhẹ bay trước, vì với cùng một năng lượng thì nó nhanh hơn."
   one:
     en: "The ion with 69 has arrived. The record has its first hill."
-    vi: "Ion 69 đã đến nơi. Trên bản ghi có đỉnh đầu tiên."
+    vi: "Ion 69 đã đến nơi. Trên bản ghi có ngọn đồi đầu tiên."
   two:
     en: "Two ions have arrived, and 195 is still flying."
     vi: "Hai ion đã đến nơi, còn ion 195 vẫn đang bay."
