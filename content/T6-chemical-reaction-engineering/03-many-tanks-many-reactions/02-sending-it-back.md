@@ -41,6 +41,10 @@ $$ 1 - X = \frac{1}{(1 + R_\mathrm{b})\,\mathrm{e}^{k\tau/(1 + R_\mathrm{b})} - 
 *Look back.* The row ends at the tank, as it must. A liquid that runs round a hundred times before it leaves is mixed, and no stirrer is needed.
 :::
 
+::: pitfall pit:sel-two-flows (Which flow is in the space time?)
+In a loop the pipe carries more than the plant receives. Here $\tau$ is the volume divided by the *fresh* feed. If you divide by the flow *inside* the tube, you get the time of one passage, which is $\tau/(1 + R_\mathrm{b})$. Say which one you mean, or the next reader will be wrong by a factor.
+:::
+
 ::: figure fig:sel-loop-to-tank {fig=t6-03-loop-to-tank width=1}
 The conversion of a tube with a loop, for two chances. The more goes back, the closer it comes to a tank. The dots are the values of @ex:sel-loop.
 :::

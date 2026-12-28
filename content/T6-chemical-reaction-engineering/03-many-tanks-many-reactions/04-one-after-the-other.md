@@ -27,6 +27,10 @@ $$ \frac{c_\mathrm{B,top}}{c_0} = \left(\frac{k_1}{k_2}\right)^{k_2/(k_2 - k_1)}
 *Look at what is in it.* The best time needs both constants. The best yield needs only their ratio. A warmer vessel that makes both steps twice as fast halves the time and does not give a gram more of B.
 :::
 
+::: pitfall pit:sel-equal-constants (Two constants that are equal)
+For $k_1 = k_2$ the formulas say $0/0$, and a computer stops there. The hill itself has no trouble at this place. Its top is at $t = 1/k_1$, and its height is $1/\mathrm{e} = 0.368$. If your two constants are nearly equal, use these values, for the difference in the formula is then mostly the error of your constants.
+:::
+
 ::: example ex:sel-stop-at-the-top (Where do you stop?)
 *What we know.* $k_2/k_1 = 0.1$, a tube, all steps of first order. This is the question of the first page.
 
@@ -86,7 +90,7 @@ A real vessel lies between tank and tube. Its molecules have a mean time, and so
 Three toasters with the same mean time, the best one for B. In the first all slices stay equally long. In the row of three tanks and in the single tank the times are spread. Below each spread stands the B that comes out.
 :::
 
-Think of a toaster that throws its slices out at random. On average they stay for the right time. But many of them come out too pale or too dark, and the early ones do not make up for the late ones. @fig:sel-toaster-with-a-tail has the numbers. With the same mean of 2.56 chances, the tube gives 0.774 of B, three equal tanks give 0.694, and one tank gives 0.572.
+Think of a toaster that throws its slices out at random. On average they stay for the right time. But many of them come out too pale or too dark, and the early ones do not make up for the late ones. @fig:sel-toaster-with-a-tail has the numbers. With the same mean of 2.56 chances, the tube gives 0.774 of B, three equal tanks give 0.695, and one tank gives 0.573.
 
 So a good mean is not enough. *To stop in time, all must stop at the same time.* How to measure the spread of a real vessel is the matter of Chapter 7.
 

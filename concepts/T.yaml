@@ -1266,13 +1266,13 @@
   term:
     en: tanks in series
     vi: dãy bình khuấy nối tiếp
-  home: T6/03-many-tanks-many-reactions
+  home: T6/03-many-tanks-many-reactions/01-tanks-in-a-row
   prerequisites: [stirred-tank-reactor, plug-flow-reactor]
 - id: semi-batch-operation
   term:
     en: semi-batch operation
     vi: vận hành bán gián đoạn
-  home: T6/03-many-tanks-many-reactions
+  home: T6/03-many-tanks-many-reactions/05-feeding-slowly
   prerequisites: [batch-reactor, stirred-tank-reactor]
 - id: adiabatic-line
   term:
