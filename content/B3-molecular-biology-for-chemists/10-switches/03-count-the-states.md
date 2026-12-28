@@ -14,7 +14,7 @@ One right place and 4.6 million others. A wrong place holds badly, but there are
 
 So the question changes. It is not "right place or water?" but "right place or one of the many others?". The energy that counts is the *difference* between them. Let the right place be better by $15\,RT$. By the Boltzmann factor (@law:bol-ratio) one repressor is then $\mathrm{e}^{15} = 3.3$ million times as often there as on *one* given wrong place. Against all of them together this is
 
-$$ \frac{3.3\ \text{million}}{4.6\ \text{million}} = 0.71 . $$
+$$ \frac{\qty{3.3}{}\ \text{million}}{\qty{4.6}{}\ \text{million}} = \qty{0.71}{} . $$
 
 Three million sounds like much. *It is just enough to stand against the crowd.*
 
@@ -57,7 +57,7 @@ The right side holds when the polymerase binds weakly, so that $w_\mathrm{P}$ is
 ::: example ex:swi-weights (Ten repressors and fifteen RT)
 Ten repressors, 4.6 million wrong places, and a right one that is better by $15\,RT$. How far is the gene turned down?
 
-$$ w_\mathrm{R} = \frac{10}{4.6 \times 10^6} \times \mathrm{e}^{15} = 7.1 , \qquad \frac{1}{1 + 7.1} = 0.12 . $$
+$$ w_\mathrm{R} = \frac{10}{\qty{4.6}{} \times 10^6} \times \mathrm{e}^{15} = \qty{7.1}{} , \qquad \frac{1}{1 + \qty{7.1}{}} = \qty{0.12}{} . $$
 
 *The gene is read 8.1 times less often.* With $17\,RT$ in place of 15 the weight is 52.5, and the gene is turned down 53.5 times. Two units of $RT$ are about 5 kJ/mol. This is little for a protein, and it makes a factor of $\mathrm{e}^2 = 7.4$ in the weight.
 
