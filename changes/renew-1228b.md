@@ -1,0 +1,1 @@
+- Changed: 279 picture records of B3, E2, E3, F6, I2, P8, Q1 and S13 carry the hashes of today's programs; no drawing changed.

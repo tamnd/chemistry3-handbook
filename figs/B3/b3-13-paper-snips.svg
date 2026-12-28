@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.86pt" height="190.87pt" viewBox="0 0 368.86 190.87">
 <!-- figure b3-13-paper-snips from figs/B3/b3-13-paper-snips.py, function paper_snips; fig:sqc-heap-lab -->
-<metadata id="m3-figure">{"name": "b3-13-paper-snips", "source": "figs/B3/b3-13-paper-snips.py", "function": "paper_snips", "labels": ["fig:sqc-heap-lab"], "sha256": "823a177c309581235720cea5993bcb415b555fd2568139c85efd223ecd118a92", "kind": "drawing", "alt": "Two paper strips with the same 48 letters and a thin blue line below the letters. The first one is cut into snips of 8, 11, 6, 9, 7 and 7 letters. The second one lacks its first four letters and is cut into 8, 10, 7, 11 and 8. Below, a snip of the first strip and one of the second lie over each other, and the seven letters that they share are marked in yellow."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-paper-snips", "source": "figs/B3/b3-13-paper-snips.py", "function": "paper_snips", "labels": ["fig:sqc-heap-lab"], "sha256": "325bb60ef71a63f6e24c6a767c21d01c6f4279ee5757d4185f26d43cbd3a026e", "kind": "drawing", "alt": "Two paper strips with the same 48 letters and a thin blue line below the letters. The first one is cut into snips of 8, 11, 6, 9, 7 and 7 letters. The second one lacks its first four letters and is cut into 8, 10, 7, 11 and 8. Below, a snip of the first strip and one of the second lie over each other, and the seven letters that they share are marked in yellow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

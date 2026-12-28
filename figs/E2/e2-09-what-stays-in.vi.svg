@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e2-09-what-stays-in from figs/E2/e2-09-graphs.py, function stays; fig:tap-what-stays-in -->
-<metadata id="m3-figure">{"name": "e2-09-what-stays-in", "source": "figs/E2/e2-09-graphs.py", "function": "stays", "labels": ["fig:tap-what-stays-in"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "a568938203ead1c2b0b15abe870a96784b7960b6b100b68505be40d94083bf92", "alt": "Eleven dots on a scale of powers of ten in milligrams in a glass of 0.2 litres: hydrogencarbonate 26, calcium 11, chloride 11, sodium 4.3, nitrate 3.5, sulfate 2.9, potassium 1.1, magnesium 0.84, organic carbon 0.22, chlorine 0.038 and trihalomethanes 0.0035."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-what-stays-in", "source": "figs/E2/e2-09-graphs.py", "function": "stays", "labels": ["fig:tap-what-stays-in"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "c7ae66a76a137cbff721ade26739bf92dc043b827942944d3678a0780aa83031", "alt": "Eleven dots on a scale of powers of ten in milligrams in a glass of 0.2 litres: hydrogencarbonate 26, calcium 11, chloride 11, sodium 4.3, nitrate 3.5, sulfate 2.9, potassium 1.1, magnesium 0.84, organic carbon 0.22, chlorine 0.038 and trihalomethanes 0.0035."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
