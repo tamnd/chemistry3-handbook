@@ -22,7 +22,7 @@ The idea to plan the runs before the work, and to draw their order by chance, be
 
 ## What we disagree with
 
-The paper on the dye gives an activation energy of 60.57 kJ/mol. We say in @sec:rfd-ea-needs-one-law why we do not use this number. We may have misread something, for we could not get its constant 7.2 from its table. The measured fading rates are not touched by this. They are good data, and we are glad that they are open.
+The paper on the dye gives an activation energy of 60.57 kJ/mol. From its fading rates at one mixture we get 20 to 23 kJ/mol, about a third of that. We say in @sec:rfd-ea-needs-one-law why we do not use the number of the paper, and what a reader may conclude. We may have misread something, for we could not get its constant 7.2 from its table. The measured fading rates are not touched by this. They are good data, and we are glad that they are open.
 
 ## One open question
 

@@ -45,7 +45,7 @@ Do your own work first. These are our numbers.
 Run 1003 of the open file. Left: the dye that is left, with five chords of 12 seconds. Right: the five rates against the mean concentration, together with those of run 201 and the law. Data: [@frere2023].
 :::
 
-- **Chords.** Run 1003 gives 21.8, 21.6, 19.5, 19.6 and 19.5 µmol/(L min), at 61, 57, 53, 49 and 45 µmol/L.
+- **Chords.** Run 1003 gives 21.9, 21.6, 19.5, 19.6 and 19.5 µmol/(L min), at 61, 57, 53, 49 and 45 µmol/L.
 - **Ratios.**
 
 | Run | 1 | 2 | 3 | 4 | 5 |
