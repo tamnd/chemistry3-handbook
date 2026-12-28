@@ -216,7 +216,7 @@ A Gibbs energy moves by $RT\ln$ of something, by a slow wave, or by a correction
 :::
 
 ::: solution exr:aga-stranger-gap
-*(a)* $e^{0.8/2.479} = 1.38$.
+*(a)* $\mathrm{e}^{0.8/2.479} = 1.38$.
 
 *(b)* For example: the correction for dispersion was left out or is another one (mark 3). A slow wave was treated in another way, so the entropy of one shape is different (marks 4 and 9). Her version has another form of the functional or another grid (marks 8 and 9). The step from 1 bar to 1 mol/L is *not* a cause, because it moves both shapes alike.
 

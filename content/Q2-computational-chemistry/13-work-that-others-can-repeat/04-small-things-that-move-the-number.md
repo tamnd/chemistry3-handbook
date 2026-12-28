@@ -68,7 +68,7 @@ So the answer to the question on the first page is C. For water the jump sits in
 Energies that are subtracted from each other come from the same version of the same program, with the same functional, basis, grid and corrections.
 :::
 
-And a difference, if both energies come from the same version? Then most of the jump goes away, because it hangs on the number of electrons. Two shapes of one molecule have the same number. But "most" is not "all". Take one electron away from water in the test of Psi4. With the first B3LYP this costs 1235.1 kJ/mol and with the second 1225.5. There are 9.5 kJ/mol left, although each of the two numbers was made without any mistake.
+And a difference, if both energies come from the same version? Then most of the jump goes away, because it hangs on the number of electrons. Two shapes of one molecule have the same number. But "most" is not "all". Take one electron away from water in the test of Psi4. With the first B3LYP this costs 1235.1 kJ/mol and with the second 1225.5. Nearly 10 kJ/mol are left, although each of the two numbers was made without any mistake.
 
 ## How many decimals {#sec:aga-how-many}
 
