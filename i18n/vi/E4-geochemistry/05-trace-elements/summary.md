@@ -9,7 +9,7 @@ reviewed_by: ""
 Nguyên tố vết là một thứ phẩm màu có quy tắc. Nó không làm hòn đá thay đổi, và nó kể chuyện gì đã xảy ra với hòn đá. Chương này chỉ cần một phép cân bằng và một tỉ số, mọi thứ còn lại suy ra từ đó.
 
 ::: figure fig:ppm-summary {fig=e4-05-summary-a-dye-with-rules width=1}
-Mỗi dấu hiệu trong một biểu đồ nói gì. Độ dốc đến từ phần nóng chảy nhỏ, đầu phải dốc đứng đến từ garnet, vết lõm đến từ plagioclase, còn đường đi lên đến từ một lần nóng chảy trước đó. Các mô hình đã chia cho chondrite.
+Mỗi dấu hiệu trong một biểu đồ nói gì. Độ dốc đến từ phần nóng chảy nhỏ, đầu bên phải dốc đứng đến từ garnet, vết lõm đến từ plagioclase, còn đường đi lên đến từ một lần nóng chảy trước đó. Các mô hình đã chia cho chondrite.
 :::
 
 - *Nguyên tố vết là một vị khách lẻ loi* (@def:ppm-trace-element). Nhiều gấp đôi thì trong tinh thể và trong khối nóng chảy đều nhiều gấp đôi, nên tỉ số không đổi.
@@ -46,7 +46,7 @@ Tám con số đáng nhớ:
 | $C = (C_0/D)(1-F)^{1/D-1}$ | giọt đang ra đi lúc này | @eq:ppm-fractional |
 | $C/C_0 = F^{D-1}$ | khối nóng chảy có tinh thể tách ra, $F$ là phần còn lỏng | @eq:ppm-crystals |
 | $(\mathrm{Ce/Yb})_\mathrm{N}$ | độ dốc của biểu đồ, cả hai đã chia cho chondrite | @def:ppm-rare-earth-pattern |
-| $\mathrm{Eu/Eu^{*}}$ | europium chia cho giá trị giữa của hai nguyên tố bên cạnh | @eq:ppm-anomaly |
+| $\mathrm{Eu/Eu^{*}}$ | europium chia cho giá trị giữa của hai láng giềng | @eq:ppm-anomaly |
 
 ## Năm câu hỏi cho ngày mai
 
@@ -55,5 +55,5 @@ Hãy gấp sách lại, và một ngày nữa hãy trả lời. Câu nào không
 1. Vì sao tỉ số giữa tinh thể và khối nóng chảy không đổi khi bạn tăng gấp đôi một nguyên tố vết? (@sec:ppm-main-minor-trace)
 2. Hòn đá nóng chảy nhiều hơn. Số nguyên tử cerium trong khối nóng chảy thay đổi thế nào, còn hàm lượng của nó thì sao? (@sec:ppm-one-balance)
 3. Vì sao ta chia cho một thiên thạch? (@sec:ppm-saw-to-line)
-4. Khoáng vật nào tạo ra vết lõm, và khoáng vật nào làm đầu phải dốc đứng? (@sec:ppm-two-charges, @sec:ppm-garnet)
+4. Khoáng vật nào tạo ra vết lõm, và khoáng vật nào làm đầu bên phải dốc đứng? (@sec:ppm-two-charges, @sec:ppm-garnet)
 5. Vì sao không phần nóng chảy nào của một thứ đá phẳng cho được một biểu đồ đi lên? (@sec:ppm-does-not-fit)

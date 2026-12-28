@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e4-05-the-basalt-that-does-not-fit from figs/E4/e4-05-fit.py, function fails; fig:ppm-does-not-fit -->
-<metadata id="m3-figure">{"name": "e4-05-the-basalt-that-does-not-fit", "source": "figs/E4/e4-05-fit.py", "function": "fails", "labels": ["fig:ppm-does-not-fit"], "sha256": "1591b62474bc20ba04d4cfb3a132dc9b52707288d82a02bb6aea890629fcf172", "kind": "graph", "sidecar": "deef7e007183109926488ff2ae0e99c9816ee40470972452c4879d4899d963a3", "alt": "Dots show basalt 556-2-1, which rises from 10 for cerium to 18 for lutetium. Three lines of models, for 5, 15 and 30 percent of melt, all fall from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-the-basalt-that-does-not-fit", "source": "figs/E4/e4-05-fit.py", "function": "fails", "labels": ["fig:ppm-does-not-fit"], "sha256": "1591b62474bc20ba04d4cfb3a132dc9b52707288d82a02bb6aea890629fcf172", "kind": "graph", "sidecar": "92bf895c0a9ee6f2192dc11f8025483b43207711f33347ab3e8afd7142b4b000", "alt": "Dots show basalt 556-2-1, which rises from 10 for cerium to 18 for lutetium. Three lines of models, for 5, 15 and 30 percent of melt, all fall from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e4-05-melted-twice from figs/E4/e4-05-fit.py, function twice; fig:ppm-melted-twice -->
-<metadata id="m3-figure">{"name": "e4-05-melted-twice", "source": "figs/E4/e4-05-fit.py", "function": "twice", "labels": ["fig:ppm-melted-twice"], "sha256": "1591b62474bc20ba04d4cfb3a132dc9b52707288d82a02bb6aea890629fcf172", "kind": "graph", "sidecar": "deef7e007183109926488ff2ae0e99c9816ee40470972452c4879d4899d963a3", "alt": "Dots show basalt 556-2-1. Three lines are models. From a flat rock the line falls from left to right. After an earlier batch it is nearly level at 11 to 14. After earlier drops it rises from 9 to 16 and is nearest to the dots at the left."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-melted-twice", "source": "figs/E4/e4-05-fit.py", "function": "twice", "labels": ["fig:ppm-melted-twice"], "sha256": "1591b62474bc20ba04d4cfb3a132dc9b52707288d82a02bb6aea890629fcf172", "kind": "graph", "sidecar": "92bf895c0a9ee6f2192dc11f8025483b43207711f33347ab3e8afd7142b4b000", "alt": "Dots show basalt 556-2-1. Three lines are models. From a flat rock the line falls from left to right. After an earlier batch it is nearly level at 11 to 14. After earlier drops it rises from 9 to 16 and is nearest to the dots at the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

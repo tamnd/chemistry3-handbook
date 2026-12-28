@@ -36,7 +36,7 @@ Table: Mười bốn nguyên tố đất hiếm bền trong lớp vỏ, số li�
 
 Hãy nhìn lớp vỏ: 30; 60; 8,2; 28. Các con số nhảy lên nhảy xuống. Nguyên tố có số hiệu chẵn nhiều hơn hai láng giềng lẻ của nó. Chuyện này không liên quan gì đến lớp vỏ. Chondrite cũng nhảy đúng như thế, và Mặt Trời cũng vậy. Hạt nhân có số proton chẵn gắn kết chắc hơn, và các ngôi sao làm ra chúng nhiều hơn. Hai nhà hoá học đã sớm nhận ra quy tắc này, Oddo năm 1914 và Harkins năm 1917 [@wikipediaoddoharkins2026].
 
-Với câu hỏi của ta, những cú nhảy ấy chỉ là tiếng ồn. Chúng có trước cả Trái Đất. Vậy ta chia cho gọn: lấy hàm lượng của mỗi nguyên tố trong đá chia cho hàm lượng của *chính nguyên tố ấy* trong chondrite.
+Với câu hỏi của ta, những cú nhảy ấy chỉ là tiếng ồn. Chúng có trước cả Trái Đất. Vậy ta khử chúng bằng một phép chia: lấy hàm lượng của mỗi nguyên tố trong đá chia cho hàm lượng của *chính nguyên tố ấy* trong chondrite.
 
 ::: figure fig:ppm-sawtooth-and-line {fig=e4-05-sawtooth-and-line width=1}
 Tám nguyên tố đất hiếm của mẩu basalt 558-29-1, trước và sau. Bên trái, tính bằng ppm, là một lưỡi cưa. Bên phải, mỗi số đã chia cho chondrite, và một đường hiện ra. Dữ liệu theo [@hertogen1985; @lodders2025].

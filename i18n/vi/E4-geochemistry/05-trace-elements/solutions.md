@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:ppm-who-wants-to-stay
 1. Trong đá manti, $D = 0{,}57\times0{,}014+0{,}28\times0{,}017+0{,}15\times0{,}12 = 0{,}031$. Trong loại đá kia, $D = 0{,}60\times1{,}83+0{,}30\times0{,}12+0{,}10\times0{,}014 = 1{,}14$. Strontium không tương hợp trong loại thứ nhất và tương hợp trong loại thứ hai.
 2. Loại đá, hay tập hợp các khoáng vật. Strontium cho thấy vì sao: có mặt plagioclase thì chữ ấy đảo ngược lại.
-3. Với sáu nguyên tử bên cạnh, $\ce{Ce^3+}$ có 101 pm, còn chỗ của $\ce{Mg^2+}$ có 72. Và nó mang thêm điện tích thứ ba, nên trong tinh thể phải có thứ khác thay đổi để bù lại.
+3. Với sáu láng giềng, $\ce{Ce^3+}$ có 101 pm, còn chỗ của $\ce{Mg^2+}$ có 72. Và nó mang thêm điện tích thứ ba, nên trong tinh thể phải có thứ khác thay đổi để bù lại.
 4. $D = 0{,}01\times20+0{,}99\times0{,}01 = 0{,}21$. Một phần trăm ấy quyết định, vì nó góp 0,20 trong 0,21.
 :::
 
@@ -30,7 +30,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ppm-fourteen-brothers
-1. $A$ là tinh thể mà một khối nóng chảy đã rời khỏi: thiếu các nguyên tố nhẹ. $B$ là khối nóng chảy đã để garnet ở lại: đầu phải dốc đứng. $C$ là khối nóng chảy từ một phần nhỏ, không có garnet: nó xuống thoai thoải trên cả chiều rộng.
+1. $A$ là tinh thể mà một khối nóng chảy đã rời khỏi: thiếu các nguyên tố nhẹ. $B$ là khối nóng chảy đã để garnet ở lại: đầu bên phải dốc đứng. $C$ là khối nóng chảy từ một phần nhỏ, không có garnet: nó xuống thoai thoải trên cả chiều rộng.
 2. Samarium có $1{,}0/0{,}156 = 6{,}4$ và europium có $0{,}5/0{,}0601 = 8{,}3$. Chia cho chondrite thì europium có nhiều hơn. Nếu gadolinium ở gần 6, loại đá này có một cái gò.
 3. Không sai, và răng cưa cũng sẽ biến mất. Nhưng lớp vỏ có độ dốc và vết lõm của riêng nó, và bạn sẽ thấy chúng lộn ngược trong mọi loại đá. Từ chondrite thì chưa có khối nóng chảy hay feldspar nào bị lấy ra.
 4. Từ $0{,}35/0{,}0255 = 14$ đến $0{,}49/0{,}0255 = 19$. Điểm nằm ở 16,5, và thanh sai số dài. Vậy bước cuối của biểu đồ, từ 14,4 lên 16,5, có khi chẳng phải là một bước.
@@ -40,7 +40,7 @@ reviewed_by: ""
 1. $A$, khối nóng chảy sau khi plagioclase đã rời đi: nằm dưới đường, vì europium đi theo feldspar. $B$, plagioclase: nằm cao hơn đường rất nhiều. $C$, khối nóng chảy sau khi chỉ có olivine rời đi: nằm trên đường, vì olivine đối xử với cả ba như nhau.
 2. $15/\sqrt{40\times30} = 0{,}43$.
 3. Đó là $\sqrt{38{,}5\times25{,}6} = 31{,}4$, giá trị nằm giữa samarium và gadolinium trên một trục đi theo luỹ thừa của mười.
-4. Không có vết lõm. Thiếu $\ce{Eu^2+}$, plagioclase đối xử với europium như với các nguyên tố bên cạnh. Vậy không thấy vết lõm không chứng minh được rằng không có plagioclase nào rời đi.
+4. Không có vết lõm. Thiếu $\ce{Eu^2+}$, plagioclase đối xử với europium như với các láng giềng của nó. Vậy không thấy vết lõm không chứng minh được rằng không có plagioclase nào rời đi.
 :::
 
 ::: answer chk:ppm-two-basalts
@@ -63,7 +63,7 @@ reviewed_by: ""
 
 *(b)* Với @eq:ppm-batch: 35; 20 và 6,9.
 
-*(c)* Kali. Nó tụt từ 111 xuống 35, chưa còn đến một phần ba. $D$ của nó nhỏ hơn phần nóng chảy, nên từ đây trở đi phần nóng chảy quyết định. Ytterbium có $D$ lớn hơn 0,02 nhiều, và nó hầu như không để ý đến khối nóng chảy.
+*(c)* Kali. Nó tụt từ 111 xuống 35, chỉ còn chưa đến một phần ba. $D$ của nó nhỏ hơn phần nóng chảy, nên từ đây trở đi phần nóng chảy quyết định. Ytterbium có $D$ lớn hơn 0,02 nhiều, và nó hầu như không để ý đến khối nóng chảy.
 :::
 
 ::: answer exr:ppm-strontium-line
@@ -132,7 +132,7 @@ $$ F = \frac{C_0/C - D}{1-D} . $$
 
 *(c)* Một bức vẽ tốt có garnet nằm cạnh olivine và pyroxene, với một màng mỏng chất nóng chảy ở giữa. Chúng tôi đã tính thứ dung nham này với 6 phần trăm garnet và 4 phần trăm nóng chảy. Khi ấy khối nóng chảy có hai phần ba số cerium và chỉ một phần hai mươi số ytterbium. Vậy trong mười nguyên tử cerium của bạn, bảy nằm trong khối nóng chảy và ba nằm trong các pyroxene. Với ytterbium, tám hoặc chín nằm trong garnet, một nằm trong các pyroxene, và không hoặc một nằm trong khối nóng chảy.
 
-*(d)* Thấp ở bên trái, đi lên về bên phải. Đầu phải nằm gần đúng chỗ của hòn đá lúc đầu, vì khối nóng chảy hầu như không lấy đi ytterbium.
+*(d)* Thấp ở bên trái, đi lên về bên phải. Đầu bên phải nằm gần đúng chỗ của hòn đá lúc đầu, vì khối nóng chảy hầu như không lấy đi ytterbium.
 
 *(e)* Hòn đá đã có độ dốc từ trước khi nóng chảy, chẳng hạn vì một khối nóng chảy cũ hơn, có biểu đồ như thế, đã đông lại trong nó.
 :::
@@ -305,5 +305,5 @@ Trước hết hãy trộn các hàm lượng, từng nguyên tố một, rồi 
 
 *(c)* Giữa 17 và 18 phần trăm basalt. Với 17,5 phần trăm, cả ba đều nằm gần 17.
 
-*(d)* Ta đã trộn hai hòn đá chứ không trộn một mặt trăng. Những mẩu basalt khác có những vết lõm khác, những hòn đá sáng khác có những cái gò khác, và phần lớn khối nóng chảy không thành thứ nào trong hai thứ ấy. Phép cộng chỉ cho thấy rằng một vết lõm và một cái gò *có thể* bù cho nhau, và rằng một ít đá tối cân được rất nhiều đá sáng, vì nó giàu đất hiếm hơn nhiều.
+*(d)* Ta đã trộn hai hòn đá chứ không trộn một mặt trăng. Những mẩu basalt khác có những vết lõm khác, những hòn đá sáng khác có những cái gò khác, và nhiều phần của khối nóng chảy không thành thứ nào trong hai thứ ấy. Phép cộng chỉ cho thấy rằng một vết lõm và một cái gò *có thể* bù cho nhau, và rằng một ít đá tối cân được rất nhiều đá sáng, vì nó giàu đất hiếm hơn nhiều.
 :::
