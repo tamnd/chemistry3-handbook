@@ -18,7 +18,7 @@ Năm cánh cửa mà qua đó người ta có thể dắt một cuộc so sánh 
 - *Bốn con số, bốn câu hỏi.* 131, 173, 327 và 393 lần dùng đến từ một báo cáo, và số nào cũng đúng (@ex:fpr-one-report-four-numbers).
 - *Chỗ hoà phải nằm gọn trong một đời.* Một chiếc túi rách trước chỗ hoà của nó thì không bao giờ đi trước (@sec:fpr-fits).
 - *Gánh nặng chung cần một quy tắc.* Theo khối lượng, theo tiền hay theo mol: 1,16; 0,89 hoặc 0,62 kWh cho cùng một kilôgam chlorine (@def:fpr-allocation, @ex:fpr-salt-and-current).
-- *Một đường ranh giới lớn hơn có thể giúp bạn khỏi phải cắt.* Khi ấy phải nói nếu không có nó thì cái gì đã làm công việc thứ hai (@rem:fpr-larger-line).
+- *Một đường ranh giới lớn hơn có thể giúp bạn khỏi phải cắt.* Khi ấy phải nói nếu không có nó thì cái gì sẽ làm công việc thứ hai (@rem:fpr-larger-line).
 - *Hai ngọn đồi đè lên nhau.* Ở tỉ số 1,1 và độ rộng 0,30, bên lớn hơn chỉ lớn hơn ở 59 trong 100 lần rút (@ex:fpr-how-sure).
 - *Những gì cả hai có chung thì không tính.* Hãy so sánh bên trong một bảng cân đối, và hiệu sẽ chắc hơn từng con số (@sec:fpr-in-common).
 - *Sáu dòng trên một tấm thẻ.* Đơn vị, ranh giới, cách chia, dữ liệu, năm, bên trả tiền. Có bên trả tiền là một lí do để đọc (@sec:fpr-six-lines, @sec:fpr-sponsor).

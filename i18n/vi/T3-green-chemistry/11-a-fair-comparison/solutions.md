@@ -55,7 +55,7 @@ reviewed_by: ""
 
 ::: solution exr:fpr-refinery
 - *(a)* 120, 105 và 75 kg.
-- *(b)* Các giá trị là 360, 280 và 75 euro, cộng lại 715. Vậy $300 \times 360/715 = 151$ kg, 117 kg và 31 kg. (Sau khi làm tròn, ba số cho 299. Đơn vị bị thiếu mất đi trong lúc làm tròn.)
+- *(b)* Các giá trị là 360, 280 và 75 euro, cộng lại 715. Vậy $300 \times 360/715 = 151$ kg, 117 kg và 31 kg. (Sau khi làm tròn, ba số cho 299. Một kilôgam còn thiếu là do làm tròn.)
 - *(c)* Nhựa đường: $75/250 = 0{,}30$ kg theo khối lượng, và $31{,}5/250 = 0{,}13$ kg theo tiền. Người làm đường thích chia theo tiền. Người có ô tô thích chia theo khối lượng, với 0,30 kg cho xăng thay vì 0,38.
 :::
 

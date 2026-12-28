@@ -36,7 +36,7 @@ Trong 100 cặp thì B lớn hơn ở bao nhiêu cặp? Các con trượt thay �
 
 ## Những gì cả hai có chung {#sec:fpr-in-common}
 
-Trong nhiều cuộc so sánh, cùng một đám mây phủ lên cả hai con số. Hai chiếc cốc được rửa bằng cùng một dòng điện. Hai chiếc túi được xách về từ cùng một cửa hàng. Nếu hệ số của điện quá lớn thì nó quá lớn cho cả hai, và thứ hạng không cảm thấy gì. Đó là quy tắc về các sai số có chung nguyên nhân ở tập F3 (@eq:prp-shared, @fig:prp-shared-and-separate).
+Trong nhiều cuộc so sánh, cùng một đám mây phủ lên cả hai con số. Hai chiếc cốc được rửa bằng cùng một nguồn điện. Hai chiếc túi được xách về từ cùng một cửa hàng. Nếu hệ số của điện quá lớn thì nó quá lớn cho cả hai, và thứ hạng không cảm thấy gì. Đó là quy tắc về các sai số có chung nguyên nhân ở tập F3 (@eq:prp-shared, @fig:prp-shared-and-separate).
 
 ::: figure fig:fpr-common {fig=t3-11-errors-in-common width=1}
 Mỗi chấm là một cặp lần rút, với điểm giữa của B bằng 1,1 lần điểm giữa của A. Phía trên vạch thẳng thì B lớn hơn. Bên trái, hai con số không có gì chung. Bên phải, bốn phần năm phương sai là chung. Vài chấm của đồ thị bên trái nằm ngoài khung.
