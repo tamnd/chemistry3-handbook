@@ -59,7 +59,7 @@ Làm ấm 3,3; sấy 1,1; khuấy 0,72; bơm 0,05; ép 0,009 MJ.
 ::: solution exr:nrj-five-bands
 *(b)* Ở 5 phần trăm có 20 kg hỗn hợp. *Làm ấm:* $20\times 40\times 4{,}18$ kJ = 3,3 MJ. *Khuấy:* 20 W trong 36 000 s = 0,72 MJ. *Bơm:* 0,05 MJ. *Sấy:* bánh lọc giữ $0{,}30/0{,}70 = 0{,}43$ kg nước, và $0{,}43\times 2{,}59 = 1{,}1$ MJ. *Ép:* 18,6 kg còn lại ra đi ở dạng lỏng, với 0,009 MJ.
 
-*(c)* Sản phẩm tự rơi ra, và 98 phần trăm nước không bao giờ thành hơi. Bây giờ việc làm ấm là dải dài nhất, và đó là dải mà một máy trao đổi nhiệt rút ngắn được.
+*(c)* Sản phẩm tự kết tinh, và 98 phần trăm nước không bao giờ thành hơi. Bây giờ việc làm ấm là dải dài nhất, và đó là dải mà một máy trao đổi nhiệt rút ngắn được.
 
 *Nhìn lại.* Quy tắc không phải là "sấy lúc nào cũng dài nhất". Quy tắc là: hãy lập bảng cân đối rồi nhìn.
 :::
@@ -101,7 +101,7 @@ Làm ấm 3,3; sấy 1,1; khuấy 0,72; bơm 0,05; ép 0,009 MJ.
 
 *(c)* $1/0{,}06 = 16{,}7$ kg hỗn hợp, 1,44 MJ cho việc khuấy. Bánh lọc giữ 1 kg nước, 2,59 MJ. Cộng lại 4,0 MJ, chưa đến một phần sáu của cách nóng.
 
-*(d)* Chẳng hạn: "Tính theo năng lượng ở đường ranh giới, cho một kilôgam sản phẩm khô, không đưa nhiệt trở lại: ở các độ đặc này, cách nóng tốn một nửa. Nếu sản phẩm rơi ra khi lạnh và lọc được, cách lạnh tốn một phần sáu." Nhiệt độ có mặt trong câu này chỉ như một cái tên.
+*(d)* Chẳng hạn: "Tính theo năng lượng ở đường ranh giới, cho một kilôgam sản phẩm khô, không đưa nhiệt trở lại: ở các độ đặc này, cách nóng tốn một nửa. Nếu sản phẩm kết tủa khi lạnh và lọc được, cách lạnh tốn một phần sáu." Nhiệt độ có mặt trong câu này chỉ như một cái tên.
 :::
 
 ::: answer exr:nrj-night-or-warm
@@ -113,7 +113,7 @@ Làm ấm 3,3; sấy 1,1; khuấy 0,72; bơm 0,05; ép 0,009 MJ.
 
 *(b)* Làm ấm: $10\times 30\times 4{,}18$ kJ = 1,25 MJ. Khuấy: $12/6{,}7 = 1{,}8$ h, tức 0,06 MJ. Cộng lại 1,32 MJ. Với một đêm thì lạnh thắng.
 
-*(c)* Việc khuấy ở 50 °C bằng $1/6{,}7$ việc khuấy ở 20 °C. Vậy $10\ \mathrm{W}\times t\times(1 - 1/6{,}7) = 1{,}25$ MJ, và $t = 147\,000$ s = 41 h. Trong @fig:nrj-ten-degrees là 48 giờ, và ở đó ấm đã thắng rồi.
+*(c)* Việc khuấy ở 50 °C bằng $1/6{,}7$ việc khuấy ở 20 °C. Vậy $10\ \mathrm{W}\times t\times(1 - 1/6{,}7) = 1{,}25$ MJ, và $t = 147\,000$ s = 41 h. Trong @fig:nrj-ten-degrees là 48 giờ, và ở đó cách ấm đã thắng rồi.
 
 *(d)* $1{,}25\,(1-b) + 0{,}06 = 0{,}43$ cho $b = 0{,}71$. Các tập T1 và T2 cho thấy điều này làm được.
 :::
@@ -179,7 +179,7 @@ Với (d), hãy đếm nước trước cái nồi và sau cái nồi, cả hai 
 :::
 
 ::: answer exr:nrj-drying-law
-Sai số của dạng ngắn là 5 phần trăm ở 5 phần trăm và 25 ở 20. Khi tính cả sản phẩm: thêm $0{,}12$ MJ, bằng việc sấy ở 96 phần trăm. $2{,}59\,(1/w_1 - 1/w_2)$ MJ.
+Sai số của dạng ngắn là 5 phần trăm khi độ đặc là 5 phần trăm, và 25 phần trăm khi độ đặc là 20. Khi tính cả sản phẩm: thêm $0{,}12$ MJ, bằng việc sấy ở 96 phần trăm. $2{,}59\,(1/w_1 - 1/w_2)$ MJ.
 :::
 
 ::: solution exr:nrj-drying-law
@@ -205,7 +205,7 @@ $L = -\log_{10}(s)/a$. Đó là 2 cm, và 1 phần trăm ánh sáng ra khỏi m�
 ::: solution exr:nrj-best-width
 *(a)* So với lớp đầu tiên, nó làm ra $10^{-ax}$ và mất $s$.
 
-*(b)* Nó còn đáng có chừng nào $10^{-ax} > s$. Ở độ sâu tốt nhất, hai bên bằng nhau: $10^{-aL} = s$, nên $L = -\log_{10}(s)/a$. Một cái bình mỏng hơn thì cho đi những lớp vẫn còn sinh lợi. Một cái bình dày hơn thì có những lớp chỉ ăn.
+*(b)* Nó còn đáng có chừng nào $10^{-ax} > s$. Ở độ sâu tốt nhất, hai bên bằng nhau: $10^{-aL} = s$, nên $L = -\log_{10}(s)/a$. Một cái bình mỏng hơn thì bỏ phí những lớp vẫn còn sinh lợi. Một cái bình dày hơn thì có những lớp chỉ ăn.
 
 *(c)* $L = 2$ cm. Ánh sáng ra khỏi mặt sau là phần $10^{-2}$, một phần trăm. Nó luôn bằng $s$: *hãy để thoát ra lượng ánh sáng bằng đúng cái giá của lớp tối.*
 
@@ -263,7 +263,7 @@ Một gigaoát giờ là một triệu kilôoát giờ. Một năm có 8766 gi�
 
 *(c)* $10^{10}\times 0{,}177$ kg = 1,8 triệu tấn, nên 1,8 kg cho mỗi kilôgam.
 
-*(d)* Với chủ nhà máy: theo trung bình của lưới điện này, cách mới cho 1,8 thay vì 2,5 kg, và nó sẽ tốt lên khi lưới điện tốt lên. Với đơn vị vận hành: 1,1 GW thì hơn một sai số làm tròn. Ai sẽ xây nhà máy điện, và nó sẽ chạy bằng gì? Hệ số trung bình đã đo khi chưa có nhà máy này.
+*(d)* Với chủ nhà máy: theo trung bình của lưới điện này, cách mới cho 1,8 thay vì 2,5 kg, và nó sẽ tốt lên khi lưới điện tốt lên. Với đơn vị vận hành: 1,1 GW không còn là một sai số làm tròn. Ai sẽ xây nhà máy điện, và nó sẽ chạy bằng gì? Hệ số trung bình đã đo khi chưa có nhà máy này.
 :::
 
 ::: hint exr:nrj-letter-to-the-author

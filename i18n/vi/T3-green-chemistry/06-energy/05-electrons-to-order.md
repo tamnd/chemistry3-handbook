@@ -37,7 +37,7 @@ $$ W = \frac{z\,F\,U}{\eta\,M} . $$ {#eq:nrj-current}
 Năng lượng cho một mol sản phẩm theo điện áp của bình điện phân, với một, hai và bốn electron, nếu không electron nào bị mất. Dấu chấm là bình điện phân của @ex:nrj-current trước khi chia cho 0,90.
 :::
 
-Các đường của @fig:nrj-voltage-is-the-price bắt đầu từ số 0, còn không bình điện phân nào làm thế. Chính phản ứng đã đòi một điện áp tối thiểu (@sec:cor-least). Thêm vào đó là các [[overpotential>|quá thế]] và điện trở của chất lỏng. Một dung dịch loãng không có muối thì dẫn điện kém. Vì thế người ta hoà vào đó một muối không tham gia phản ứng, và về sau phải có người lấy muối ấy ra. Bạn thấy đấy: cái đống trống không chỉ vẽ cho electron chứ không cho thứ gì khác.
+Các đường của @fig:nrj-voltage-is-the-price bắt đầu từ số 0, nhưng không bình điện phân nào như thế. Chính phản ứng đã đòi một điện áp tối thiểu (@sec:cor-least). Thêm vào đó là các [[overpotential>|quá thế]] và điện trở của chất lỏng. Một dung dịch loãng không có muối thì dẫn điện kém. Vì thế người ta hoà vào đó một muối không tham gia phản ứng, và về sau phải có người lấy muối ấy ra. Bạn thấy đấy: cái đống trống không chỉ vẽ cho electron chứ không cho thứ gì khác.
 
 ## Một kim loại từng đắt như bạc {#sec:nrj-metal}
 
@@ -47,7 +47,7 @@ Có một sản phẩm từ lâu đã làm bằng electron đặt hàng, vì kh�
 Nhôm, trước và sau dòng điện. Giá năm 1884 [@nps2026], năm 1886 với ba con người của nó, và giá năm 2024 [@usgs2025].
 :::
 
-Năm 1884, một ounce nhôm giá 1,10 đô la, bằng một ounce bạc [@nps2026]. Tháng 2 năm 1886, Charles Martin Hall ở Ohio lấy được kim loại từ một muối nóng chảy bằng dòng điện. Chị gái ông, Julia, đã tốt nghiệp cùng trường đại học ấy. Bà theo sát công việc, và về sau là một trong những người làm chứng cho bằng sáng chế [@wikipediajuliahall2026]. Phần của bà lớn đến đâu thì các nhà sử học vẫn còn bàn. Hai tháng sau Hall, Paul Héroult làm được đúng điều đó ở Pháp [@nps2026]. Cả hai người đàn ông đều sinh năm 1863 [@wikipediahall2026; @wikipediaheroult2026].
+Năm 1884, một ounce nhôm giá 1,10 đô la, bằng một ounce bạc [@nps2026]. Tháng 2 năm 1886, Charles Martin Hall ở Ohio lấy được kim loại từ một muối nóng chảy bằng dòng điện. Chị gái ông, Julia, đã tốt nghiệp cùng trường đại học với ông. Bà theo sát công việc, và về sau là một trong những người làm chứng cho bằng sáng chế [@wikipediajuliahall2026]. Phần của bà lớn đến đâu thì các nhà sử học vẫn còn bàn. Hai tháng sau Hall, Paul Héroult làm được đúng điều đó ở Pháp [@nps2026]. Cả hai ông đều sinh năm 1863 [@wikipediahall2026; @wikipediaheroult2026].
 
 Năm 2024, một kilôgam giá chưa đến 3 đô la [@usgs2025]. Cái khan hiếm khi xưa không phải là kim loại mà là electron. Tập P2 có bình điện phân ấy và hoá đơn của nó: ba electron cho mỗi nguyên tử, chừng 4,6 V, và 14,4 kWh cho một kilôgam [@doe2007] (@sec:cor-aluminium-bill). Đó là gấp mười tám lần 0,79 kWh trong ví dụ của chúng ta. Vì sao? Hãy trở lại @eq:nrj-current. Điện áp hơn gấp đôi một chút, thêm một electron, và $M$ chỉ là 27 chứ không phải 150. Nguyên tử nhẹ là một sản phẩm đắt.
 
@@ -73,7 +73,7 @@ Cùng năm kilôoát giờ ấy trên ba lưới điện, tính từ các bảng
 
 Các lưới điện khác nhau ở thứ chúng đốt, và ở chỗ bao nhiêu phần dòng điện của chúng không cần đến lửa. Vậy "5 kWh" chưa phải là một câu trả lời trọn vẹn. Đó mới là một nửa, và nửa kia là tên của lưới điện. Cũng hãy nhớ đường ranh giới nằm ở đâu: các hệ số này dừng ở ống khói. Trong Chương 10, hệ số của nước Anh tăng từ 0,177 lên 0,245 khi tính cả các phần mất và quãng đường của nhiên liệu (@sec:lca-kilowatt-hour).
 
-Còn dòng điện so với máy sấy thì sao? 0,79 kWh của @ex:nrj-current nghĩa là từ 0,09 đến 0,56 kg. 23,3 MJ của việc sấy đến từ một lò hơi đốt khí với 85 phần trăm. Đốt khí cho 0,183 kg với mỗi kilôoát giờ [@ukfactors2025], nên việc sấy nghĩa là 1,4 kg. Ngay cả trên lưới điện tệ nhất trong ba lưới, nước vẫn là thanh dài hơn.
+Còn dòng điện so với máy sấy thì sao? 0,79 kWh của @ex:nrj-current nghĩa là từ 0,09 đến 0,56 kg. 23,3 MJ của việc sấy đến từ một lò hơi đốt khí có hiệu suất 85 phần trăm. Đốt khí cho 0,183 kg với mỗi kilôoát giờ [@ukfactors2025], nên việc sấy nghĩa là 1,4 kg. Ngay cả trên lưới điện tệ nhất trong ba lưới, nước vẫn là thanh dài hơn.
 
 ## Giờ nào? {#sec:nrj-which-hour}
 

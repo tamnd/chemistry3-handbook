@@ -25,7 +25,7 @@ Hãy đọc đường cong của @fig:nrj-mole-of-light như một bảng giá. 
 Nhưng không phải photon nào cũng làm được việc. [[quantum-yield>|Hiệu suất lượng tử]] $\Phi$ đếm số phân tử sản phẩm cho một photon đã hấp thụ. Tập A3 đã đếm các photon quay trở ra theo cùng cách ấy (@def:glw-quantum-yield). Nhiều phân tử hấp thụ một photon rồi lại mất nó dưới dạng nhiệt, và chẳng có gì xảy ra.
 
 ::: example ex:nrj-lamp (Cái đèn sau một kilôgam)
-*Câu hỏi.* Một sản phẩm có 150 g/mol. Phản ứng của nó cần một photon xanh lam 450 nm cho mỗi phân tử, nhân với số photon bị phí. Cái đèn biến một nửa dòng điện của nó thành ánh sáng, và toàn bộ ánh sáng đều bị hấp thụ. Một kilôgam tốn bao nhiêu kilôoát giờ, với $\Phi$ = 1; 0,1 và 0,01?
+*Câu hỏi.* Một sản phẩm có khối lượng mol 150 g/mol. Phản ứng của nó cần một photon xanh lam 450 nm cho mỗi phân tử, nhân với số photon bị phí. Cái đèn biến một nửa dòng điện của nó thành ánh sáng, và toàn bộ ánh sáng đều bị hấp thụ. Một kilôgam tốn bao nhiêu kilôoát giờ, với $\Phi$ = 1; 0,1 và 0,01?
 
 *Số mol.* $1000/150 = 6{,}67$ mol sản phẩm.
 
@@ -45,7 +45,7 @@ Số kilôoát giờ cho một kilôgam theo hiệu suất lượng tử, tính 
 Quy luật của @fig:nrj-lamp-account viết bằng kí hiệu, với hiệu suất $\eta$ của đèn, bước sóng $\lambda$ tính bằng nanômét và khối lượng mol $M$ tính bằng g/mol:
 $$ W = \frac{\qty{119627}{}}{\lambda\,\Phi\,\eta\,M}\ \text{MJ cho một kilôgam.} $$ {#eq:nrj-lamp}
 
-Cũng có một bất ngờ dễ chịu. Nếu photon chỉ khởi đầu một chuỗi, thì một photon làm ra mười hay một trăm phân tử, và $\Phi$ lớn hơn 1. Khi ấy phần ánh sáng trên hoá đơn gần như không có gì. Vậy "một con đường dùng photon" có thể là con đường rẻ nhất hoặc đắt nhất. Tên gọi không cho biết là cái nào, còn $\Phi$ thì có.
+Cũng có một bất ngờ dễ chịu. Nếu photon chỉ khởi đầu một chuỗi phản ứng, thì một photon làm ra mười hay một trăm phân tử, và $\Phi$ lớn hơn 1. Khi ấy phần ánh sáng trên hoá đơn gần như không có gì. Vậy "một con đường dùng photon" có thể là con đường rẻ nhất hoặc đắt nhất. Tên gọi không cho biết là cái nào, còn $\Phi$ thì có.
 
 ## Ánh sáng vào sâu đến đâu? {#sec:nrj-how-deep}
 
@@ -57,7 +57,7 @@ Một dung dịch hấp thụ ánh sáng tốt thì hấp thụ *sớm*. Mỗi l
 Phần ánh sáng còn lại ở mỗi độ sâu, tính cho một dung dịch hấp thụ 90 phần trăm trong mỗi xentimét. Bên trái là một cái ống 1 cm, bên phải là một cái bình 10 cm. Phần xám của bình là phần tối.
 :::
 
-Trong cái bình 10 cm, tám phần mười chất lỏng đứng trong bóng tối (@fig:nrj-how-deep-light-goes). Chúng được làm ấm, được khuấy, và không làm gì cả. Một cái nồi lớn hơn còn tệ hơn: thể tích của nó tăng nhanh hơn diện tích thành mà ánh sáng đi qua. Vì thế một con đường dùng photon, sáng rực trong cái ống trên bàn, không lớn lên bằng cách lấy một cái bình to hơn. Nó lớn lên nhờ *nhiều* ống mảnh hơn, nhờ bơm chất lỏng qua các ống, hoặc nhờ một cái đèn nằm bên trong.
+Trong cái bình 10 cm, tám phần mười chất lỏng đứng trong bóng tối (@fig:nrj-how-deep-light-goes). Phần ấy vẫn được làm ấm, vẫn được khuấy, mà chẳng làm ra gì. Một cái nồi lớn hơn còn tệ hơn: thể tích của nó tăng nhanh hơn diện tích thành mà ánh sáng đi qua. Vì thế một con đường dùng photon, sáng rực trong cái ống trên bàn, không lớn lên bằng cách lấy một cái bình to hơn. Nó lớn lên nhờ *nhiều* ống mảnh hơn, nhờ bơm chất lỏng qua các ống, hoặc nhờ một cái đèn nằm bên trong.
 
 Vậy người thiết kế một cái bình như thế có hai mong muốn kéo ngược nhau. Lớp mỏng thì để ánh sáng thoát ra phía sau. Lớp dày thì có phần tối. Trong @exr:nrj-best-width bạn tìm ra bề dày tốt nhất.
 

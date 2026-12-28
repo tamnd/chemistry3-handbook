@@ -19,7 +19,7 @@ Một trong bốn ý nghĩ này đã được nghiên cứu với vài trăm ng�
 :::
 
 ::: figure fig:nrj-error-room-temperature {fig=t3-06-error-room-temperature width=1}
-Cách lạnh của @ex:nrj-cold-or-hot. Bên trái là điều bài báo ghi, bên phải là phần một kilôgam lấy. Thanh bên trái không bị bỏ quên. Nó bằng 0.
+Cách lạnh của @ex:nrj-cold-or-hot. Bên trái là điều bài báo ghi, bên phải là phần một kilôgam sản phẩm cần. Thanh bên trái không bị bỏ quên. Nó bằng 0.
 :::
 
 ::: misconception mis:nrj-electric-is-clean (Dùng điện nghĩa là sạch)
@@ -27,7 +27,7 @@ Cách lạnh của @ex:nrj-cold-or-hot. Bên trái là điều bài báo ghi, b�
 
 **Vì sao nó có vẻ đúng.** Không có lửa, không ống khói, không mùi. Ống khói nằm ở một thành phố khác.
 
-**Sai ở đâu.** Dòng điện đã được làm ra ở đâu đó, từ một thứ gì đó. Một lò hơi đốt khí với 85 phần trăm cho 0,215 kg với mỗi kilôoát giờ nhiệt. Một sợi dây đốt nóng cho đúng bằng lưới điện: 0,110 ở vùng bắc bang New York và 0,702 ở Puerto Rico (@sec:nrj-which-grid). Vậy sợi dây thắng ở nơi này và thua ở nơi kia (@fig:nrj-error-electric-is-clean). Một bơm nhiệt cho ba phần với một phần điện thì còn nằm dưới lò hơi cho đến 0,645.
+**Sai ở đâu.** Dòng điện đã được làm ra ở đâu đó, từ một thứ gì đó. Một lò hơi đốt khí có hiệu suất 85 phần trăm cho 0,215 kg với mỗi kilôoát giờ nhiệt. Một sợi dây đốt nóng cho đúng bằng lưới điện: 0,110 ở vùng bắc bang New York và 0,702 ở Puerto Rico (@sec:nrj-which-grid). Vậy sợi dây thắng ở nơi này và thua ở nơi kia (@fig:nrj-error-electric-is-clean). Một bơm nhiệt cho ba phần với một phần điện thì còn nằm dưới lò hơi cho đến 0,645.
 
 **Một phép thử.** Câu ấy có trở thành đúng không, nếu một lưới điện thay đổi trong hai mươi năm? Cái máy nào trong hai cái tốt lên mà không ai động đến nó?
 :::
@@ -53,7 +53,7 @@ Carbon dioxide cho một kilôoát giờ nhiệt, theo hệ số của lưới �
 
 **Vì sao nó có vẻ đúng.** Ngọn đồi thấp hơn, hoặc thời gian ngắn hơn. Phải có cái gì đó đã nhỏ đi.
 
-**Sai ở đâu.** Cái mà một phản ứng cho ra hay lấy vào là hiệu giữa chỗ đầu và chỗ cuối của nó. Chất xúc tác thay đổi con đường mà không thay đổi đầu nào trong hai đầu. Lò vi sóng chỉ thay đổi chuyện ai làm ấm. Cả hai có thể tiết kiệm *thời gian* và *số độ*, và đó là những khoản tiết kiệm thật. Chúng nằm ở các dòng "khuấy" và "làm ấm", chứ không ở dòng "phản ứng". Còn các dòng phía sau phản ứng thì chẳng nhận ra cái nào trong hai cái ấy (@sec:nrj-wall-and-wave).
+**Sai ở đâu.** Cái mà một phản ứng cho ra hay lấy vào là hiệu giữa trạng thái đầu và trạng thái cuối của nó. Chất xúc tác thay đổi con đường mà không thay đổi trạng thái nào trong hai trạng thái ấy. Lò vi sóng chỉ thay đổi chuyện ai làm ấm. Cả hai có thể tiết kiệm *thời gian* và *số độ*, và đó là những khoản tiết kiệm thật. Chúng nằm ở các dòng "khuấy" và "làm ấm", chứ không ở dòng "phản ứng". Còn các dòng phía sau phản ứng thì chẳng nhận ra cái nào trong hai cái ấy (@sec:nrj-wall-and-wave).
 
 **Một phép thử.** Một chất xúc tác mới làm phản ứng chạy ở 30 thay cho 80 °C, vẫn ở 5 phần trăm trong nước. Hãy dùng @eq:nrj-drying: nó đã tiết kiệm phần nào của năng lượng?
 :::

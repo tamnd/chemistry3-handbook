@@ -31,7 +31,7 @@ Vậy ta làm với năng lượng điều mà Chương 3 đã làm với khối
 
 *Khuấy.* Một oát cho mỗi kilôgam, trong tám giờ: $10\ \mathrm{W}\times 28\,800\ \mathrm{s}$ = 0,29 MJ.
 
-*Bơm.* Chúng tôi đặt vào 0,1 MJ.
+*Bơm.* Chúng tôi lấy 0,1 MJ.
 
 *Tách.* Từ 9 kg nước xuống 1 kg: 8 kg bị đun bay đi, mỗi kilôgam 2,59 MJ. Vậy là 20,7 MJ.
 
@@ -88,7 +88,7 @@ Nhiệt làm ấm sản phẩm thì không tính.
 Quy luật ấy vẽ thành đường cong, do chúng tôi tính ra. Ở bên trái nó dựng lên như một bức tường. Những phần trăm đầu tiên đáng giá hơn tất cả các phần trăm khác.
 :::
 
-Hãy đi dọc đường cong của @fig:nrj-drying-against-strength từ phải sang trái. Từ 50 xuống 20 phần trăm gần như không có gì xảy ra. Dưới 5 phần trăm, mỗi bước tốn hơn cả quãng trước đó. Đặc gấp đôi nghĩa là chưa đến một nửa nhiệt, ở mọi điểm của đường cong.
+Hãy đi dọc đường cong của @fig:nrj-drying-against-strength từ phải sang trái. Từ 50 xuống 20 phần trăm gần như không có gì xảy ra. Dưới 5 phần trăm, mỗi bước tốn hơn cả quãng trước đó. Đặc gấp đôi thì chỉ còn tốn chưa đến một nửa nhiệt, ở mọi điểm của đường cong.
 
 Vậy chữ "êm dịu" trong tên bài báo chẳng cho bạn biết gì. Con số đứng sau chữ "trong nước" thì đã cho bạn biết gần như mọi thứ.
 
@@ -97,19 +97,19 @@ Vậy chữ "êm dịu" trong tên bài báo chẳng cho bạn biết gì. Con s
 Bạn đã tìm ra dải dài nhất. Làm sao cho nó ngắn lại? Theo thứ tự này:
 
 1. *Cho ít nước vào hơn.* Đó là ý đầu tiên và cũng là ý rẻ nhất. Từ 10 lên 20 phần trăm tiết kiệm 13 MJ, và không phải mua máy nào.
-2. *Để sản phẩm rơi ra.* Nếu nó tạo thành tinh thể thì một cái lọc lấy nước đi ở dạng lỏng. Máy ép cần 500 J để đẩy ra một lít, còn đun cho lít ấy bay hết thì tốn gấp 5000 lần (@ex:scd-one-litre). Chỉ phần bám vào tinh thể mới phải sấy. Trong @ex:nrj-one-kilogram đó sẽ là một kilôgam nước thay cho chín.
+2. *Để sản phẩm kết tủa.* Nếu nó tạo thành tinh thể thì một cái lọc lấy nước đi ở dạng lỏng. Máy ép cần 500 J để đẩy ra một lít, còn đun cho lít ấy bay hết thì tốn gấp 5000 lần (@ex:scd-one-litre). Chỉ phần bám vào tinh thể mới phải sấy. Trong @ex:nrj-one-kilogram đó sẽ là một kilôgam nước thay cho chín.
 3. *Dùng lại hơi nước.* Hơi của nồi này có thể đun sôi nồi thứ hai (@sec:enf-second-pan). Với năm nồi, một nhà máy đường trả 0,45 MJ cho một kilôgam nước (@sec:scd-the-bill).
 4. *Đừng sấy gì cả.* Bước sau có cần bột không? Nếu nó bắt đầu bằng "hoà tan trong nước", thì người ta sấy cho cái bao chứ không cho hoá học.
 
 Hãy để ý những gì không có trong danh sách: một chất xúc tác tốt hơn, một nhiệt độ thấp hơn trong bình, một cách khuấy mới. Chúng tốt cho những việc khác.
 
-Dòng thứ hai có một cái bẫy nhỏ. Sản phẩm rơi ra khỏi nước thường để lại một phần của mình trong nước. Khi ấy bạn tiết kiệm nhiệt và mất khối lượng, và phải hỏi cả [[e-factor>|hệ số E]] nữa (@def:cta-e-factor).
+Cách thứ hai có một cái bẫy nhỏ. Sản phẩm kết tủa từ nước thường để lại một phần của mình trong nước. Khi ấy bạn tiết kiệm nhiệt và mất khối lượng, và phải hỏi cả [[e-factor>|hệ số E]] nữa (@def:cta-e-factor).
 
 ## Bảng cân đối còn bỏ sót gì {#sec:nrj-left-out}
 
 Năm dòng của chúng ta là các dòng của những máy chạm vào sản phẩm. Một nhà máy còn có nhiều thứ hơn.
 
-Một nhóm ở Hà Lan đã tính năng lượng cho một kilôgam của mỗi loại trong sáu loại thuốc, phóng lớn lên từ các con số của phòng thí nghiệm. Với bốn loại, nhiệt ở dưới 310 MJ, và với hai loại thì hơn 1400 MJ [@ansar2025]. Tất cả đều theo mô hình chứ không phải đo được. Những khác biệt lớn nhất giữa sáu loại đến từ các thứ phụ giúp: làm lạnh, chân không, và làm sạch không khí của toà nhà. Sau nguyên liệu, không khí của toà nhà là phần lớn thứ hai của dấu chân khí hậu [@ansar2025].
+Một nhóm ở Hà Lan đã tính năng lượng cho một kilôgam của từng loại trong sáu loại thuốc, bằng cách suy từ số liệu phòng thí nghiệm lên quy mô nhà máy. Với bốn loại, nhiệt ở dưới 310 MJ, và với hai loại thì hơn 1400 MJ [@ansar2025]. Tất cả đều theo mô hình chứ không phải đo được. Những khác biệt lớn nhất giữa sáu loại đến từ các thứ phụ giúp: làm lạnh, chân không, và làm sạch không khí của toà nhà. Sau nguyên liệu, không khí của toà nhà là phần lớn thứ hai của dấu chân khí hậu [@ansar2025].
 
 Không ai thấy điều đó trong một cái bình. Nhưng nó thuộc về kilôgam ấy, vì không có sản phẩm thì chẳng ai thổi chỗ không khí đó.
 
