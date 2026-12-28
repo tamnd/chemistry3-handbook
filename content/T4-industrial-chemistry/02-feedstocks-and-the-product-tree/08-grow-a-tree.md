@@ -4,7 +4,7 @@ title: A tree of paper strips
 
 **Not yet tested by a person.** The numbers come from a calculation. No person has cut these strips yet.
 
-::: lab lab:fed-grow-a-tree (A tree of paper strips) {kind=activity kit=kitchen adult=true materials="paper 2 pieces"}
+::: lab lab:fed-grow-a-tree (A tree of paper strips) {kind=activity kit=kitchen,models adult=true materials="paper 2 pieces, scissors 1 piece"}
 
 **The question.** A tree of ethene lies on the table, and each branch is as wide as its tonnes. You take the twig of PVC away. How many millimetres of the trunk are still needed? The trunk is 109 mm wide. I expect ______ mm.
 
