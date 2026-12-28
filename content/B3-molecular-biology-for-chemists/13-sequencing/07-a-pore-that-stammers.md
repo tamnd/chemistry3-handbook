@@ -43,7 +43,7 @@ The letters 24,862 to 24,901 of the phage lambda, and the first twelve reads of 
 
 *Step 3.* Nine of the 16 missing letters lie in the run of eight A. The run is one fifth of the text, and more than half of the missing letters are there.
 
-*Step 4.* Eleven of twelve reads say G before the run, and G is right. For the number of A leave out the reads 8 and 108, which have a wrong letter inside the run. The other ten vote like this.
+*Step 4.* Eleven of twelve reads say G before the run, and G is right. For the number of A leave out the reads 8 and 108, which have another letter inside the run. The other ten vote like this.
 
 | Number of A | 6 | 7 | 8 | 9 |
 | --- | ---: | ---: | ---: | ---: |
