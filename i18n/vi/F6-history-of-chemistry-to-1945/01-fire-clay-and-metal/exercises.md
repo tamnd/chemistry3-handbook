@@ -64,7 +64,7 @@ Một cái chảo đồng đã đứng trên bếp nhiều năm. Bên ngoài nó
 Hãy đọc lại lời của Agricola về cái bàn lựa quặng ở @sec:fcm-who-else, và nhìn @fig:fcm-sorting.
 
 1. Những dữ kiện nào về *công việc* có trong văn bản, và những dữ kiện nào chỉ có trong tranh? Có một điểm mà hai bên không khớp nhau. Đó là điểm nào?
-2. Văn bản nói "không chỉ do đàn ông làm, mà cả trẻ em trai và phụ nữ". Chữ "mà cả" cho bạn biết gì về điều người viết chờ đợi ở người đọc?
+2. Văn bản nói "không chỉ do đàn ông làm, mà cả trẻ em trai và phụ nữ". Chữ "mà cả" cho bạn biết gì về điều người viết nghĩ về người đọc?
 3. Cuốn sách là của một học giả sống gần các mỏ. Hãy nêu hai điều mà một em trai bên bàn sẽ viết, còn Agricola thì không viết.
 4. Một bảo tàng muốn đặt tấm biển này cạnh bức tranh: "Ở thế kỉ 16, phụ nữ đã làm việc trong ngành mỏ." Đây có phải là một dữ kiện đứng được trên trang sách ấy không? Bạn có thể viết nó chính xác hơn không?
 :::
@@ -115,7 +115,7 @@ Lớp cặn trong một cái hũ có những dấu hiệu sau: tinh bột đại
 1. Hãy vẽ một hạt có lỗ như nó hiện ra dưới kính hiển vi. Rồi vẽ điều đã xảy ra với những chuỗi tinh bột dài trong hạt.
 2. Những dấu hiệu nào hợp với cả hai câu chuyện? Dấu hiệu nào chỉ hợp với một?
 3. "Không có oxalate" có thể có hai nghĩa. Đó là những nghĩa nào?
-4. Hãy nêu thêm một thứ mà bạn sẽ tìm trong hũ và một thứ mà bạn sẽ tìm *bên cạnh* hũ, và nói mỗi câu chuyện chờ đợi điều gì.
+4. Hãy nêu thêm một thứ mà bạn sẽ tìm trong hũ và một thứ mà bạn sẽ tìm *bên cạnh* hũ, và nói mỗi câu chuyện dự đoán điều gì.
 5. Viết một câu mà cả hai người đều kí tên được.
 :::
 

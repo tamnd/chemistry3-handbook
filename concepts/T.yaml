@@ -736,13 +736,13 @@
     vi: tham số Hansen
   forms:
     en: [Hansen parameter]
-  home: T3/04-solvents
+  home: T3/04-solvents/02-a-map-of-liquids
   prerequisites: []
 - id: solvent-recovery
   term:
     en: solvent recovery
     vi: thu hồi dung môi
-  home: T3/04-solvents
+  home: T3/04-solvents/03-again-and-again
   prerequisites: [recycle, e-factor]
 - id: solvent-guide
   term:
@@ -750,7 +750,7 @@
     vi: hướng dẫn chọn dung môi
   forms:
     en: [solvent selection guides, solvent guide, solvent guides]
-  home: T3/04-solvents
+  home: T3/04-solvents/04-the-traffic-light
   prerequisites: [hazard]
 - id: stoichiometric-reagent
   term:
@@ -772,7 +772,7 @@
   term:
     en: energy for one kilogram of product
     vi: năng lượng cho một kilôgam sản phẩm
-  home: T3/06-energy
+  home: T3/06-energy/01-where-the-energy-goes
   prerequisites: [e-factor]
 - id: biomass-feedstock
   term:
@@ -808,7 +808,7 @@
   term:
     en: design for degradation
     vi: thiết kế để phân huỷ
-  home: T3/08-designed-to-disappear
+  home: T3/08-designed-to-disappear/01-foam-on-a-river
   prerequisites: [persistence, half-life]
 - id: ready-biodegradability
   term:
@@ -816,7 +816,7 @@
     vi: khả năng phân huỷ sinh học nhanh
   forms:
     en: [readily biodegradable]
-  home: T3/08-designed-to-disappear
+  home: T3/08-designed-to-disappear/02-twenty-eight-days
   prerequisites: [design-for-degradation]
 - id: structural-alert
   term:
@@ -888,7 +888,7 @@
     vi: số lần dùng hoà vốn
   forms:
     en: [break-even numbers of uses]
-  home: T3/11-a-fair-comparison
+  home: T3/11-a-fair-comparison/02-how-often
   prerequisites: [functional-unit]
 - id: allocation
   term:
@@ -896,7 +896,7 @@
     vi: phân bổ
   forms:
     en: [allocations]
-  home: T3/11-a-fair-comparison
+  home: T3/11-a-fair-comparison/03-one-plant-three-products
   prerequisites: [life-cycle-inventory]
 - id: regrettable-substitution
   term:
@@ -964,7 +964,7 @@
     vi: khí tổng hợp
   forms:
     en: [syngas]
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/01-two-gases-in-one-pipe
   prerequisites: [feedstock]
 - id: steam-reforming
   term:
@@ -972,19 +972,19 @@
     vi: reforming hơi nước
   forms:
     en: [steam reformer]
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/02-steam-against-methane
   prerequisites: [synthesis-gas, chemical-equilibrium]
 - id: water-gas-shift
   term:
     en: water-gas shift
     vi: phản ứng chuyển hoá CO bằng hơi nước
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/03-the-shift
   prerequisites: [synthesis-gas, equilibrium-constant]
 - id: autothermal-operation
   term:
     en: operation that feeds its own heat
     vi: vận hành tự cấp nhiệt
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/04-a-fire-inside
   prerequisites: [steam-reforming, energy-balance]
 - id: haber-bosch-process
   term:
@@ -1136,13 +1136,13 @@
   term:
     en: Wacker process
     vi: quá trình Wacker
-  home: T4/10-from-alkenes-to-everything
+  home: T4/10-from-alkenes-to-everything/03-palladium-and-air
   prerequisites: [steam-cracking, catalyst]
 - id: hydroformylation
   term:
     en: hydroformylation
     vi: hydroformyl hoá
-  home: T4/10-from-alkenes-to-everything
+  home: T4/10-from-alkenes-to-everything/04-one-carbon-more
   prerequisites: [synthesis-gas, eighteen-electron-rule]
 - id: btx
   term:
@@ -1162,19 +1162,19 @@
   term:
     en: C1 chemistry
     vi: hoá học C1
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/01-one-carbon-at-a-time
   prerequisites: [synthesis-gas]
 - id: methanol-synthesis
   term:
     en: methanol synthesis
     vi: tổng hợp methanol
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/02-methanol
   prerequisites: [synthesis-gas, synthesis-loop]
 - id: carbonylation
   term:
     en: carbonylation
     vi: carbonyl hoá
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/04-two-carbons-meet
   prerequisites: [methanol-synthesis, eighteen-electron-rule]
 - id: industrial-cluster
   term:

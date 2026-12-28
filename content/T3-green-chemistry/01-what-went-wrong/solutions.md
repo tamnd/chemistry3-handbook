@@ -1,5 +1,5 @@
 ---
-title: Answers
+title: Solutions
 ---
 
 ## The questions of the sections

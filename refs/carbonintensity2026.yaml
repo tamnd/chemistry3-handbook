@@ -1,0 +1,11 @@
+key: carbonintensity2026
+type: web
+title: "Carbon Intensity API"
+publisher: "National Energy System Operator, Great Britain"
+year: 2026
+url: https://carbon-intensity.github.io/api-definitions/
+accessed: 2026-12-28
+open: true
+note: "The page of the interface, with the licence CC BY 4.0. Our half hours are in data/T3/grid-day. The year is the year of reading."
+uses:
+  T3/06: "Grams of carbon dioxide for a kilowatt hour in each half hour of 17 November 2025 in Great Britain."

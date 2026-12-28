@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.74pt" height="246.97pt" viewBox="0 0 362.74 246.97">
 <!-- figure i2-13-picture-with-and-without from figs/I2/i2-13-cage.py, function scan; fig:wrk-mri -->
-<metadata id="m3-figure">{"name": "i2-13-picture-with-and-without", "source": "figs/I2/i2-13-cage.py", "function": "scan", "labels": ["fig:wrk-mri"], "sha256": "c0e9a0ac6f4117a666a4a9f6bad01ed5e2c5b498a1a7ac078804bc1a90cfddc9", "kind": "photograph", "sidecar": "3bfc28c86ce0a6473faa4c13d09783b433d336252613be0f7d5d87d61e4fbddd", "alt": "Two grey pictures of the same head from a scanner, side by side. On the left the brain has nearly one grey everywhere. On the right, on one side of the brain, a patch as large as a plum shines nearly white."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-picture-with-and-without", "source": "figs/I2/i2-13-cage.py", "function": "scan", "labels": ["fig:wrk-mri"], "sha256": "c0e9a0ac6f4117a666a4a9f6bad01ed5e2c5b498a1a7ac078804bc1a90cfddc9", "kind": "photograph", "sidecar": "20eec540d56fde1ef975b64d40632fc89e1cf6e473047ead0985e8127633748d", "alt": "Two grey pictures of the same head from a scanner, side by side. On the left the brain has nearly one grey everywhere. On the right, on one side of the brain, a patch as large as a plum shines nearly white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

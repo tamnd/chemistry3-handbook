@@ -1,0 +1,70 @@
+# T3, chapter 6. The energy for one kilogram of dry product, made in water: warm, stir and dry.
+# The heat of 2.59 MJ for 1 kg of water and one watt for 1 kg of mixture are those of the text. The still picture is figs/T3/t3-06-nrj-cold-or-hot.py.
+inputs:
+  - key: strength
+    label: {en: "Product in the mixture, percent", vi: "Sản phẩm trong hỗn hợp, phần trăm"}
+    min: 2
+    max: 50
+    step: 1
+    start: 2
+  - key: temp
+    label: {en: "Temperature of the reaction, °C", vi: "Nhiệt độ của phản ứng, °C"}
+    min: 20
+    max: 150
+    step: 10
+    start: 20
+  - key: hours
+    label: {en: "Hours of stirring", vi: "Số giờ khuấy"}
+    min: 0.5
+    max: 72
+    step: 0.5
+    start: 48
+  - key: back
+    label: {en: "Heat that is brought back, percent", vi: "Nhiệt được thu hồi, phần trăm"}
+    min: 0
+    max: 80
+    step: 10
+    start: 0
+readout:
+  - key: warm
+    label: {en: "To warm the mixture", vi: "Làm ấm hỗn hợp"}
+    unit: "MJ"
+    digits: 2
+  - key: stir
+    label: {en: "To stir", vi: "Khuấy"}
+    unit: "MJ"
+    digits: 2
+  - key: dry
+    label: {en: "To dry the product", vi: "Sấy sản phẩm"}
+    unit: "MJ"
+    digits: 1
+  - key: total
+    label: {en: "Together", vi: "Tổng cộng"}
+    unit: "MJ"
+    digits: 1
+say:
+  dry:
+    en: "The water is the longest band. A stronger mixture helps most."
+    vi: "Nước chiếm phần lớn nhất. Hỗn hợp đặc hơn giúp nhiều nhất."
+  stir:
+    en: "The stirrer is the longest band. Fewer hours help most."
+    vi: "Máy khuấy chiếm phần lớn nhất. Ít giờ hơn giúp nhiều nhất."
+checks:
+  - in: {strength: 2, temp: 20, hours: 48, back: 0}
+    out: {warm: 0, stir: 8.64, dry: 126.91, total: 135.55, say: dry}
+  - in: {strength: 20, temp: 150, hours: 0.5, back: 0}
+    out: {warm: 2.717, stir: 0.009, dry: 10.36, total: 13.086, say: dry}
+  - in: {strength: 20, temp: 20, hours: 48, back: 0}
+    out: {warm: 0, stir: 0.864, dry: 10.36, total: 11.224, say: dry}
+  - in: {strength: 20, temp: 150, hours: 0.5, back: 80}
+    out: {warm: 0.5434, stir: 0.009, dry: 2.072, total: 2.6244, say: dry}
+  - in: {strength: 50, temp: 20, hours: 72, back: 80}
+    out: {warm: 0, stir: 0.5184, dry: 0.518, total: 1.0364, say: stir}
+  - in: {strength: 50, temp: 150, hours: 0.5, back: 0}
+    out: {warm: 1.0868, stir: 0.0036, dry: 2.59, total: 3.6804, say: dry}
+  - in: {strength: 2, temp: 150, hours: 72, back: 0}
+    out: {warm: 27.17, stir: 12.96, dry: 126.91, total: 167.04, say: dry}
+  - in: {strength: 10, temp: 50, hours: 8, back: 0}
+    out: {warm: 1.254, stir: 0.288, dry: 23.31, total: 24.852, say: dry}
+  - in: {strength: 5, temp: 100, hours: 24, back: 50}
+    out: {warm: 3.344, stir: 1.728, dry: 24.605, total: 29.677, say: dry}

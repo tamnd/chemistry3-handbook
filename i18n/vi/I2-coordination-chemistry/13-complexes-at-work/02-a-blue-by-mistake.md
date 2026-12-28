@@ -26,17 +26,17 @@ Chuyện này đúng đến đâu thì không chắc. Bài viết đầu tiên n
 
 ## Hai sắt {#sec:wrk-two-irons}
 
-@fig:cpx-prussian-blue ở F4 cho thấy cái lưới của tinh thể này: sắt, carbon, nitrogen, sắt, theo cả ba hướng. Ở đó bạn đã hỏi công thức $\ce{Fe4[Fe(CN)6]3}$ nghĩa là gì. Bây giờ hãy hỏi vì sao nó có màu lam.
+@fig:cpx-prussian-blue ở F4 cho thấy cái lưới của tinh thể này: sắt, carbon, nitơ, sắt, theo cả ba hướng. Ở đó bạn đã hỏi công thức $\ce{Fe4[Fe(CN)6]3}$ nghĩa là gì. Bây giờ hãy hỏi vì sao nó có màu lam.
 
 ::: figure fig:wrk-two-irons {fig=i2-13-two-irons-two-charges width=1}
-Một cạnh của lưới, với các khoảng cách lấy từ tinh thể [@cod4343748]. Bên trái là sắt(II) có sáu nguyên tử carbon vây quanh. Bên phải là sắt(III) với nitrogen, và với nước ở chỗ thiếu láng giềng. Các ô cho thấy electron d ngồi thế nào.
+Một cạnh của lưới, với các khoảng cách lấy từ tinh thể [@cod4343748]. Bên trái là sắt(II) có sáu nguyên tử carbon vây quanh. Bên phải là sắt(III) với nitơ, và với nước ở chỗ thiếu láng giềng. Các ô cho thấy electron d ngồi thế nào.
 :::
 
 Hãy đi qua bốn câu hỏi cho cả hai sắt.
 
 Quanh sắt *bên trái* là sáu nguyên tử carbon, cách 192 pm. Carbon của cyanide là phối tử mạnh nhất trong số những phối tử thường gặp ở dãy của Chương 5. Vì vậy khe rộng, và cả sáu electron d của sắt(II) ngồi thành cặp ở kệ dưới. Không electron nào độc thân.
 
-Quanh sắt *bên phải* là các nguyên tử nitrogen, cách 204 pm, và nước ở những góc còn khuyết của lưới. Đây là những phối tử yếu hơn. Năm electron của nó ngồi mỗi orbital một cái, đều độc thân và cùng spin [@wikipediaprussianblue2026].
+Quanh sắt *bên phải* là các nguyên tử nitơ, cách 204 pm, và nước ở những góc còn khuyết của lưới. Đây là những phối tử yếu hơn. Năm electron của nó ngồi mỗi orbital một cái, đều độc thân và cùng spin [@wikipediaprussianblue2026].
 
 Vẫn nguyên tố ấy với phối tử ấy. Hai sắt khác nhau ở chỗ mỗi sắt nắm *đầu* nào của phối tử.
 
@@ -57,13 +57,13 @@ $$E = \frac{119\,627\ \text{kJ nm/mol}}{700\ \text{nm}} = \qty{171}{kJ/mol}$$
 
 *Còn lại gì?* Một electron rời sắt bên trái, là sắt(II), và sang sắt bên phải, là sắt(III). Nó đi từ kim loại này sang kim loại kia, qua cây cầu cyanide ở giữa. Trong chốc lát, bên trái là sắt(III) và bên phải là sắt(II). Rồi nó rơi về, và năng lượng ra đi dưới dạng nhiệt.
 
-*Kiểm tra.* Đường từ sắt đến sắt là nửa cạnh của ô tinh thể, 1016,6/2 = 508 pm [@cod4343748]. Trong đó khoảng 192 là đến carbon, 204 là từ nitrogen, và phần còn lại, 112 pm, là liên kết trong cyanide.
+*Kiểm tra.* Đường từ sắt đến sắt là nửa cạnh của ô tinh thể, 1016,6/2 = 508 pm [@cod4343748]. Trong đó khoảng 192 là đến carbon, 204 là từ nitơ, và phần còn lại, 112 pm, là liên kết trong cyanide.
 :::
 
 Một dải như thế gọi là dải *chuyển hoá trị*, nghĩa là "giữa hai điện tích". Nó cần ba thứ: một kim loại có thể mang hai điện tích, cả hai cùng có trong một chất rắn, và một cây cầu mà electron đi qua được. Cyanide là cây cầu tốt. Ở cả hai đầu nó đều có chỗ cho electron.
 
 ::: figure fig:wrk-goes-over {fig=i2-13-electron-goes-over width=1}
-Ánh sáng đưa một electron từ sắt(II) ở phía carbon sang sắt(III) ở phía nitrogen, cách đó 508 pm. Mũi tên dài 171 kJ/mol. Hai kệ của mỗi sắt chỉ là vẽ, không phải số đo.
+Ánh sáng đưa một electron từ sắt(II) ở phía carbon sang sắt(III) ở phía nitơ, cách đó 508 pm. Mũi tên dài 171 kJ/mol. Hai kệ của mỗi sắt chỉ là vẽ, không phải số đo.
 :::
 
 Ánh sáng cam và đỏ đi vào chất rắn. Ánh sáng lam trở lại mắt bạn. Màu này không có chủ: không sắt nào trong hai sắt có màu lam. Màu lam là của cả *cặp*.
@@ -72,10 +72,10 @@ Một dải như thế gọi là dải *chuyển hoá trị*, nghĩa là "giữa
 
 Nếu đúng như vậy thì có thể nói trước điều gì xảy ra khi mọi sắt đều là sắt(II). Khi đó bên trái có electron để cho, nhưng bên phải không còn chỗ trống nào đủ thấp. Dải phải mất, và màu lam cũng mất theo.
 
-Đúng thế thật. Chất rắn có sắt(II) ở cả hai chỗ thì trắng. Mà nó không trắng mãi: nếu người ta không giữ không khí ở ngoài thật cẩn thận, nó tự hoá lam [@sonoda2025]. Bạn đã gặp nước đi này ở mục trước. Oxygen lấy một electron của sắt có nitrogen vây quanh, và lập tức trong lưới có hai điện tích.
+Đúng thế thật. Chất rắn có sắt(II) ở cả hai chỗ thì trắng. Mà nó không trắng mãi: nếu người ta không giữ không khí ở ngoài thật cẩn thận, nó tự hoá lam [@sonoda2025]. Bạn đã gặp nước đi này ở mục trước. Oxygen lấy một electron của sắt có nitơ vây quanh, và lập tức trong lưới có hai điện tích.
 
 ::: figure fig:wrk-white {fig=i2-13-white-when-all-are-two width=1}
-Cùng một lưới, hai lần. Bên trái, mọi sắt ở +2, electron không có chỗ nào để sang: trắng. Bên phải, các sắt phía nitrogen ở +3: lam.
+Cùng một lưới, hai lần. Bên trái, mọi sắt ở +2, electron không có chỗ nào để sang: trắng. Bên phải, các sắt phía nitơ ở +3: lam.
 :::
 
 Vậy mực và màu lam là hai anh em họ. Ở cả hai, không khí làm ra thứ sắt(III) mà màu cần đến. Sau đó, ở mực, electron đến từ phối tử. Ở màu lam, nó đến từ một sắt khác.
@@ -86,8 +86,8 @@ Hãy nhớ rằng trắng, vàng và lam là ba câu trả lời khác nhau củ
 
 | Câu hỏi | Trả lời |
 | --- | --- |
-| Kim loại | sắt hai lần, +2 ở đầu carbon, +3 ở đầu nitrogen |
-| Láng giềng | sáu carbon, 192 pm; nitrogen, 204 pm, và nước |
+| Kim loại | sắt hai lần, +2 ở đầu carbon, +3 ở đầu nitơ |
+| Láng giềng | sáu carbon, 192 pm; nitơ, 204 pm, và nước |
 | Khe | rộng ở bên trái, hẹp ở bên phải; không khe nào cho màu lam |
 | Spin | bên trái không có electron độc thân, bên phải có năm |
 | Độ bền và thời gian | cyanide bị giữ ở cả hai đầu, trong một cái lưới không tan |
@@ -98,7 +98,7 @@ Hãy nhớ rằng trắng, vàng và lam là ba câu trả lời khác nhau củ
 Một người bạn giải thích màu lam như sau: "Cyanide có khe rộng, mà khe rộng thì lấy ánh sáng lam. Xanh Phổ đầy cyanide, nên nó màu lam."
 
 1. Hãy tìm hai chỗ sai. (Một chỗ là về ánh sáng bị lấy đi, một chỗ là về việc nói đến sắt nào.)
-2. Trong một cái lưới tương tự, sắt ở phía nitrogen được thay bằng kẽm(II), thứ chỉ có mức +2. Sắt ở phía carbon là sắt(II). Bạn có chờ một dải mạnh trong vùng đỏ không? Vì sao?
+2. Trong một cái lưới tương tự, sắt ở phía nitơ được thay bằng kẽm(II), thứ chỉ có mức +2. Sắt ở phía carbon là sắt(II). Bạn có nghĩ sẽ thấy một dải mạnh trong vùng đỏ không? Vì sao?
 3. Bạn sẽ nói gì về một chất rắn có sắt(III) ở cả hai phía?
 :::
 

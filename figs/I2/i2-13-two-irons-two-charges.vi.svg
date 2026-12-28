@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-13-two-irons-two-charges from figs/I2/i2-13-blue.py, function two; fig:wrk-two-irons -->
-<metadata id="m3-figure">{"name": "i2-13-two-irons-two-charges", "source": "figs/I2/i2-13-blue.py", "function": "two", "labels": ["fig:wrk-two-irons"], "sha256": "d090ae35ad47cb0604bb5e7f1af3adc5d775d7c367da8d44babeaa17795af68e", "kind": "structure", "sidecar": "4f86b04f2c522bd08bc67b575c1dc902f96ba1c1589e045b5698b3b1d0262cf1", "alt": "Left an iron 2 plus with six carbon atoms, right an iron 3 plus with five nitrogen atoms and one water. A cyanide joins them: 192 pm to carbon, 204 pm to nitrogen. Below, boxes: six electrons in three pairs on the left, five single electrons on the right."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-two-irons-two-charges", "source": "figs/I2/i2-13-blue.py", "function": "two", "labels": ["fig:wrk-two-irons"], "sha256": "d090ae35ad47cb0604bb5e7f1af3adc5d775d7c367da8d44babeaa17795af68e", "kind": "structure", "sidecar": "4ea87d6b33e2986241be14d0e00a3e46c86e328dfa3b09992581e8980504f7c3", "alt": "Left an iron 2 plus with six carbon atoms, right an iron 3 plus with five nitrogen atoms and one water. A cyanide joins them: 192 pm to carbon, 204 pm to nitrogen. Below, boxes: six electrons in three pairs on the left, five single electrons on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

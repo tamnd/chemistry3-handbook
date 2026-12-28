@@ -6,7 +6,7 @@ Salt has sodium. Limestone has carbonate. Both are cheap, and both lie in the gr
 
 $$ \ce{2NaCl + CaCO3 -> Na2CO3 + CaCl2} $$ {#eq:brn-wish}
 
-This is the wish of two hundred years of chemists. Limestone lies in salt water, and nothing happens, not in a week and not in a century. In fact the swap wants to go the other way. When a solution of soda ash meets one of calcium chloride, white limestone falls out at once. By the tables the wish costs about 47 kJ for each mole of soda [@wagman1968]. And yet, in the balance, a Solvay works does exactly this. How can it?
+This is the wish of two hundred years of chemists. Limestone lies in salt water, and nothing happens, not in a week and not in a century. In fact the swap goes the other way. When a solution of soda ash meets one of calcium chloride, white limestone falls out at once. By the tables the wish costs about 47 kJ for each mole of soda [@wagman1968]. And yet, in the balance, a Solvay works does exactly this. How can it?
 
 ## Around the hill {#sec:brn-ring}
 
@@ -68,7 +68,7 @@ Augustin Fresnel, who is famous for his work on light, saw the white powder in 1
 The idea of the tower: liquid goes down from plate to plate, and gas bubbles up through it. At each plate the gas meets a liquid that has seen less of it. Drawn without sizes.
 :::
 
-Ernest Solvay came to the problem in 1861 and, as it seems, did not know how many had tried it before him. He built a tower. Salt water with ammonia ran down in it, and carbon dioxide bubbled up. Such a tower runs day and night, and it is closed, so nothing gets out. This, and a good way to win the ammonia back, was his invention. The equation was not. In 1864 he and his brother had a works in Belgium, and by 1900 nine tenths of the soda of the world came from rings like his [@wikipediasolvay2026; @wikipedialeblanc2026]. The works of Leblanc could not keep up.
+Ernest Solvay came to the problem in 1861 and, as it seems, did not know how many had tried it before him. He built a tower. Salt water with ammonia ran down in it, and carbon dioxide bubbled up. Such a tower runs day and night, and it is closed, so little gets out. This, and a good way to win the ammonia back, was his invention. The equation was not. In 1864 he and his brother had a works in Belgium, and by 1900 nine tenths of the soda of the world came from rings like his [@wikipediasolvay2026; @wikipedialeblanc2026]. The works of Leblanc could not keep up.
 
 ::: example ex:brn-leak (How tight must a ring be?)
 Each mole of soda ash needs two moles of ammonia in the tower. How much ammonia goes round for one tonne of soda, and how much may get lost, if ammonia must not cost more than 1 percent of the soda?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure i2-12-one-bromide-then-two from figs/I2/i2-12-needle.py, function steps; fig:exg-one-then-two -->
-<metadata id="m3-figure">{"name": "i2-12-one-bromide-then-two", "source": "figs/I2/i2-12-needle.py", "function": "steps", "labels": ["fig:exg-one-then-two"], "sha256": "a3f3bda53a70ab8b92a45d8394c8055c1bf0323b00c222ac4cfe3710358e7457", "kind": "particles", "sidecar": "611bbb532640a31851b6b4968944c1a46453d28b358f2c9c7efa07e314e0e690", "alt": "Three states in a row. First cobalt with four ammonia and two bromides, charge 1+, and one free bromide: 2 ions. Then one bromide has been replaced by water, charge 2+, 3 ions. Then both, charge 3+, 4 ions."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-one-bromide-then-two", "source": "figs/I2/i2-12-needle.py", "function": "steps", "labels": ["fig:exg-one-then-two"], "sha256": "a3f3bda53a70ab8b92a45d8394c8055c1bf0323b00c222ac4cfe3710358e7457", "kind": "particles", "sidecar": "1c9bb6875316f040cafc5e1680c4a425d64e7226dd1065754ee23664bd637f7d", "alt": "Three states in a row. First cobalt with four ammonia and two bromides, charge 1+, and one free bromide: 2 ions. Then one bromide has been replaced by water, charge 2+, 3 ions. Then both, charge 3+, 4 ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

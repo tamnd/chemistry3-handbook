@@ -1,0 +1,7 @@
+title: "Cutting, Pasting, Expressing"
+budget: 36
+concepts: [restriction-enzyme, dna-ligase, recombinant-dna]
+figures: [b3-11-opening-a-thousand-places, b3-11-three-views-scissors, b3-11-same-on-both-strands, b3-11-turn-the-reader, b3-11-fingers-in-the-groove, b3-11-places-against-length, b3-11-map-of-our-gene, b3-11-check-find-the-word, b3-11-why-not-itself, b3-11-three-kinds-of-ends, b3-11-ends-that-fit, b3-11-check-which-close, b3-11-four-letters-hold-for-a-moment, b3-11-ligase-closes, b3-11-two-sources-one-ring, b3-11-time-line-1970-to-1982, b3-11-what-they-asked-1975, b3-11-pig-ox-human, b3-11-apart-and-together, b3-11-check-one-bridge-wrong, b3-11-stranger-reads, b3-11-check-will-it-work, b3-11-puzzle-of-ends, b3-11-data-map-of-lambda, b3-11-error-word-processor, b3-11-problem-which-end, b3-11-problem-what-was-cut, b3-11-summary-cut-and-paste]
+sources: [baker1988, blattner1997, cohen1973, crea1978, enaecoli2026, enalambda2026, ensemblinsulin2026, goeddel1979, hedgpeth1972, jackson1972, lehman1974, mertz1972, pdb1eri, pingoud2001, santalucia1998, uniprotinsulin2026, uniprotinsulinhuman2026, uniprotinsulinpig2026, uniprotmtecori2026, wikipediaasilomar2026, wikipediainsulinmedication2026, wikipedialambdaphage2026, wikipediarestrictionenzyme2026, wikipediastickyends2026]
+sims: []
+data: [insulin-gene, insulin-protein, places-in-lambda, scissors-and-insulin]

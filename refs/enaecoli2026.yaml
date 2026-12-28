@@ -1,0 +1,11 @@
+key: enaecoli2026
+type: dataset
+title: "Escherichia coli str. K-12 substr. MG1655, complete genome (U00096.3)"
+publisher: "European Nucleotide Archive"
+year: 2026
+url: https://www.ebi.ac.uk/ena/browser/api/fasta/U00096.3
+accessed: 2026-12-28
+open: true
+note: "4,641,652 letters. We counted words in it: data/B3/places-in-lambda. Access is free for all."
+uses:
+  B3/11: "How often GAATTC stands in the DNA of a bacterium."
