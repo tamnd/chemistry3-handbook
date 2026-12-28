@@ -4,9 +4,9 @@ title: Twelve Solvent Cards
 
 **Not yet tested by a person.** This lab needs paper and a pencil. We have computed the numbers, but no class has played it. Nobody opens, pours or smells a liquid here.
 
-::: lab lab:svt-solvent-cards (Which liquid for which job?) {kind=activity materials=none}
+## Twelve cards and four jobs {#sec:svt-cards-and-jobs}
 
-Twelve cards, four jobs. Copy the rows on slips of paper, one liquid on each. Three or four people need about 45 minutes. The jobs and the two solids are invented.
+The numbers on the cards are those of this chapter. The jobs and the two solids are invented.
 
 | No. | Liquid and main hazard | Boils at, °C | Heat to boil, kJ/kg | Mixes with water | Place on the map |
 | --: | -------------------------------------- | ---: | ---: | --------- | ------------ |
@@ -28,6 +28,10 @@ Twelve cards, four jobs. Copy the rows on slips of paper, one liquid on each. Th
 - **Job R:** a closed machine takes grease off metal parts. The grease sits at (16, 3, 4). People work beside the machine all day.
 - **Job S:** a product at the place (16, 5, 9) is dissolved in water. A second liquid must fetch it out of the water, and then leave it.
 
+::: lab lab:svt-solvent-cards (Which liquid for which job?) {kind=activity materials=none}
+
+Copy the rows of the table on slips of paper, one liquid on each. Three or four people need about 45 minutes.
+
 1. *Name the hats.* Which of the four jobs of @sec:svt-four-hats does the liquid do in P, Q, R and S?
 2. *Rule out first.* For each job write one sentence that a liquid must fulfil. Turn all cards over that fail.
 3. *Measure.* Compute the distance for the cards that are left, where a distance counts. Share the work.
@@ -41,12 +45,12 @@ Twelve cards, four jobs. Copy the rows on slips of paper, one liquid on each. Th
 
 There is no single right set. This is ours, and you may do better.
 
-For **P** two liquids lie within 5 of the resin, 1-butanol (4.4) and 2-propanol (4.8). 2-propanol boils lower, and its heat is only a little higher. We gave up some heat and took a liquid that burns. A blend would come much nearer (@ex:svt-blend), but then two liquids have to be brought back.
+For P two liquids lie within 5 of the resin, 1-butanol (4.4) and 2-propanol (4.8). 2-propanol boils lower, and its heat is only a little higher. We gave up some heat and took a liquid that burns. A blend would come much nearer (@ex:svt-blend), but then two liquids have to be brought back.
 
-**Q** needs no distance at all. It needs a liquid that carries heat and does not boil at 90 °C. Water does it, and nobody has to fear a leak. Here its large heat of boiling hurts nobody, because nothing is dried.
+Q needs no distance at all. It needs a liquid that carries heat and does not boil at 90 °C. Water does it, and nobody has to fear a leak. Here its large heat of boiling hurts nobody, because nothing is dried.
 
-For **R** the nearest are butyl acetate (2.4), limonene (2.7) and ethyl acetate (4.0). Limonene comes from the peel of oranges, but it can give an allergy of the skin, and it is toxic to life in water. We took butyl acetate. It burns, but not as easily as the most, and it has the best marks of the three. Then one of us sat down on the seat of the person beside the machine and asked for warm water with soap. That is a good question, and no map answers it.
+For R the nearest are butyl acetate (2.4), limonene (2.7) and ethyl acetate (4.0). Limonene comes from the peel of oranges, but it can give an allergy of the skin, and it is toxic to life in water. We took butyl acetate. It burns, but not as easily as the most, and it has the best marks of the three. Then one of us sat down on the seat of the person beside the machine and asked for warm water with soap. That is a good question, and no map answers it.
 
-For **S** the liquid must not mix with water in any ratio, so 2, 3 and 5 fall out. Ethyl acetate is nearest (1.9) and boils low. Butyl acetate (3.0) loses less into the water, but it needs more warmth to leave. Dichloromethane (3.6) would leave most easily of all. We turned its card over because of its hazard.
+For S the liquid must not mix with water in any ratio, so 2, 3 and 5 fall out. Ethyl acetate is nearest (1.9) and boils low. Butyl acetate (3.0) loses less into the water, but it needs more warmth to leave. Dichloromethane (3.6) would leave most easily of all. We turned its card over because of its hazard.
 
 Did you see that the four jobs got three or four different liquids? This is the answer to the question "Which solvent is the best one?" One must ask back: the best one for *what*?

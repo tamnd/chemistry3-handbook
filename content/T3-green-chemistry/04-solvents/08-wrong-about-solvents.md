@@ -25,7 +25,7 @@ Water does not burn, poisons nobody and costs little. All of this is true.
 
 But if a product must be dry, each kilogram of water takes 2.59 MJ to leave (@ex:svt-water-is-dear). And used water is not clean water. What is dissolved in it goes along to the river, or somebody has to take it out. With 99 percent of the ethanol coming back, ethanol needs less energy than water, and with 90 percent it needs more.
 
-*A better sentence:* water is the best choice where nothing has to be dry, and where the solution is strong.
+*A better sentence:* water is the best choice where nothing has to be dry, and where the solution is strong (@sec:svt-water-bill).
 :::
 
 ::: figure fig:svt-wrong-bio {fig=t3-04-error-bio-solvent-is-harmless width=1}
