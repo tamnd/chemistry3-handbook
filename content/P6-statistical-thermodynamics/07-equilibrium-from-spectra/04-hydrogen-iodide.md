@@ -13,7 +13,7 @@ What the bulb holds at 427 °C, for 100 molecules at the start, all of them HI. 
 :::
 
 At 427 °C a share of $x = 0.2157$ of the HI had fallen apart. From two molecules of HI come one $\ce{H2}$ and one $\ce{I2}$, so
-$$ K = \frac{(1-x)^2}{(x/2)^2} = \frac{4\,(1-0.2157)^2}{0.2157^2} = 52.9. $$ {#eq:keq-hi-measured}
+$$ K = \frac{(1-x)^2}{(x/2)^2} = \frac{4\,(1-\qty{0.2157}{})^2}{\qty{0.2157}{}^2} = \qty{52.9}{}. $$ {#eq:keq-hi-measured}
 
 ## Five numbers for one bulb {#sec:keq-hi-parts}
 
@@ -31,7 +31,7 @@ $T = \qty{700.15}{K}$. Take the short formulas for the turning first, $T/\theta_
 *Floor.* $\Delta E_0 = \qty{-8.15}{kJ/mol}$, and $\mathrm{e}^{8150/(8.3145\times700.15)} = 4.06$.
 
 Together:
-$$ K = 180.9\times\frac{76.5^2}{4.10\times1.838\times10^4}\times4.06 = 57. $$
+$$ K = \qty{180.9}{}\times\frac{\qty{76.5}{}^2}{\qty{4.10}{}\times\qty{1.838}{}\times10^4}\times\qty{4.06}{} = 57. $$
 Bodenstein has 52.9.
 
 *Look back.* Five numbers between 1 and 18,000 have to come together to hit a 53, and they miss it by 8 %. The mass and the $\ce{I2}$ could each spoil it by a factor of a hundred.

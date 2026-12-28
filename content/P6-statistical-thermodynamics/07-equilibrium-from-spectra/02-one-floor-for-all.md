@@ -29,9 +29,9 @@ The two ladders of @fig:keq-two-ladders at two temperatures. The length of each 
 
 ::: example ex:keq-ten-doors (Ten times as many doors)
 Y lies 5.0 kJ/mol higher than X, but it has ten times as many open states. (The numbers are invented.) At 200 K
-$$ \frac{N_\mathrm{Y}}{N_\mathrm{X}} = 10\times\mathrm{e}^{-5000/(8.314\times200)} = 10\times0.0494 = 0.494. $$
+$$ \frac{N_\mathrm{Y}}{N_\mathrm{X}} = 10\times\mathrm{e}^{-5000/(\qty{8.314}{}\times200)} = 10\times\qty{0.0494}{} = \qty{0.494}{}. $$
 So one third of the molecules are Y. At 500 K the factor of the floor is 0.300, the ratio is 3.0, and three quarters are Y. Half and half it is when the floor takes just what the doors give:
-$$ \mathrm{e}^{-\Delta E_0/(RT)} = \frac{1}{10}, \qquad T = \frac{\Delta E_0}{R\ln10} = \frac{\qty{5000}{J/mol}}{\qty{8.314}{J/(mol.K)}\times2.303} = \qty{261}{K}. $$
+$$ \mathrm{e}^{-\Delta E_0/(RT)} = \frac{1}{10}, \qquad T = \frac{\Delta E_0}{R\ln10} = \frac{\qty{5000}{J/mol}}{\qty{8.314}{J/(mol.K)}\times\qty{2.303}{}} = \qty{261}{K}. $$
 
 *Look back.* However hot it gets, Y never gets more than ten of eleven. In the hot limit the price is nothing, and only the doors count.
 :::
