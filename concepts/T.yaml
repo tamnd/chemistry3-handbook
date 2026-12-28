@@ -1054,19 +1054,19 @@
   term:
     en: contact process
     vi: quá trình tiếp xúc
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/02-three-steps-three-heats
   prerequisites: [chemical-equilibrium, catalyst]
 - id: interstage-absorption
   term:
     en: absorption between two beds
     vi: hấp thụ trung gian
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/05-taking-the-product-away
   prerequisites: [contact-process, gas-absorption]
 - id: heat-integration
   term:
     en: heat integration
     vi: tích hợp nhiệt
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/06-a-power-station-that-makes-acid
   prerequisites: [energy-balance, counter-current-flow]
 - id: chlor-alkali-process
   term:
