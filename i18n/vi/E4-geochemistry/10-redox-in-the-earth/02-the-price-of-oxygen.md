@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Gần một nửa khối lượng của đá trên bề mặt là oxygen: 46,6 phần trăm [@hem1985]. Thế mà bạn không tìm thấy bọt $\ce{O2}$ nào trong đó. Oxygen ở đấy dưới dạng ion oxide, do silicon, nhôm, sắt và các kim loại khác giữ. Một hòn đá chứa nhiều oxygen mà không có chút nào để thở.
 
-Dù vậy, các nhà địa chất vẫn nói về một dòng dung nham rằng nó có áp suất oxygen $10^{-11}$ bar. Đó là áp suất nào? Ở 1000 °C, nó sẽ là 57 triệu phân tử trong một centimét khối. Chưa ai bơm được một chất khí như thế ra khỏi dung nham. Trong khối nóng chảy hoàn toàn không có chất khí nào kiểu ấy.
+Dù vậy, các nhà địa chất vẫn nói về một dòng dung nham rằng nó có áp suất oxygen $10^{-11}$ bar. Đó là áp suất nào? Ở 1000 °C, nó sẽ là 57 triệu phân tử trong một xentimét khối. Chưa ai bơm được một chất khí như thế ra khỏi dung nham. Trong khối nóng chảy hoàn toàn không có chất khí nào kiểu ấy.
 
 Bạn đã biết câu trả lời từ đồng và oxide của nó (@sec:ext-oxide). Con số ấy là một cái giá. Có thứ gì đó trong dung nham nhận oxygen, cho đến khi oxygen ở đó đắt bằng oxygen trong một chất khí $10^{-11}$ bar. Điều nó nói là *oxygen bị giữ chặt đến đâu*.
 

@@ -13,7 +13,7 @@ Chúng tôi không tìm thấy nghiên cứu nào về việc người học ngh
 
 Chẳng có gì để bơm. Oxygen của một khối nóng chảy nằm ở dạng ion oxide giữa silicon và các kim loại. Con số nói nó bị giữ chặt đến đâu: đó là áp suất của một chất khí *sẽ* cân bằng với khối nóng chảy (@def:rbd-oxygen-fugacity, @sec:rbd-no-gas). Nó là một cái giá, viết ra dưới dạng một áp suất.
 
-*Một phép thử.* Hãy tính xem ở $10^{-11}$ bar và 1000 °C, một centimét khối chứa bao nhiêu phân tử, và một centimét khối đá chứa bao nhiêu nguyên tử oxygen. Số thứ nhất là khoảng $6 \times 10^{7}$. Số thứ hai là hơn $10^{22}$.
+*Một phép thử.* Hãy tính xem ở $10^{-11}$ bar và 1000 °C, một xentimét khối chứa bao nhiêu phân tử, và một xentimét khối đá chứa bao nhiêu nguyên tử oxygen. Số thứ nhất là khoảng $6 \times 10^{7}$. Số thứ hai là hơn $10^{22}$.
 :::
 
 ::: figure fig:rbd-error-gas {fig=e4-10-error-oxygen-in-the-stone-is-a-gas width=1}
