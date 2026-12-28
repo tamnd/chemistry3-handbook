@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.86pt" height="154.87pt" viewBox="0 0 347.86 154.87">
 <!-- figure b1-14-check-where-energy from figs/B1/b1-14-coin.py, function who; fig:nrg-check-where -->
-<metadata id="m3-figure">{"name": "b1-14-check-where-energy", "source": "figs/B1/b1-14-coin.py", "function": "who", "labels": ["fig:nrg-check-where"], "sha256": "78bd8bf19136b6e8b0e97c727118da604dcc8aaeaaef8f43ce88aea429eda047", "kind": "story", "sidecar": "c05adad0d2681db21a345d87af7a478701b28bc6579afc243425f3d39f9ceb48", "alt": "Four boxes with a sentence each. A: The bond is full of energy, and it comes out when the bond breaks. B: The charges push the last group off, and that is all of it. C: The products with their water lie lower, and the cell stands far from its balance. D: Heat comes out and pushes the neighbour uphill."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-check-where-energy", "source": "figs/B1/b1-14-coin.py", "function": "who", "labels": ["fig:nrg-check-where"], "sha256": "78bd8bf19136b6e8b0e97c727118da604dcc8aaeaaef8f43ce88aea429eda047", "kind": "story", "sidecar": "3117960c28ef9160207ccd70e985bce61f0fdaab2e563d03a33bcd7725b68159", "alt": "Four boxes with a sentence each. A: The bond is full of energy, and it comes out when the bond breaks. B: The charges push the last group off, and that is all of it. C: The products with their water lie lower, and the cell stands far from its balance. D: Heat comes out and pushes the neighbour uphill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

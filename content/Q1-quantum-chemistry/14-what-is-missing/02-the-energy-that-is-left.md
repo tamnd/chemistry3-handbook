@@ -28,7 +28,7 @@ Why is it never positive? The best determinant is one function among all functio
 *The numbers.* The limit of one determinant is $-2.8617\ E_\mathrm{h}$, and the exact energy is $-2.9037\ E_\mathrm{h}$ (@sec:hli-correlation).
 
 *The calculation.*
-$$ E_\mathrm{corr} = -2.9037 + 2.8617 = -0.0420\ E_\mathrm{h} = -1.14\ \text{eV} . $$
+$$ E_\mathrm{corr} = -\qty{2.9037}{} + \qty{2.8617}{} = -\qty{0.0420}{}\ E_\mathrm{h} = -\qty{1.14}{}\ \text{eV} . $$
 As a share this is $0.0420/2.9037 = 1.4$ percent.
 
 *Does it make sense?* For $\ce{H2}$ the rest is $0.041\ E_\mathrm{h}$ (@sec:scf-never). That is also one pair of electrons in a small space, and it is nearly the same number.
@@ -55,7 +55,7 @@ Electrons of equal spin have a small rest as well. But the minus sign keeps them
 Now the question of the start. How large is the rest of $\ce{N2}$? The molecule has 14 electrons, seven pairs. By the rule we expect 7 to 14 eV. A better number comes from things that you know already.
 
 Two nitrogen atoms have a rest of 5.1 eV each. The bond costs 9.9 eV, and one determinant has only 5.2 of them when the set is large. The missing 4.7 eV must be extra rest of the molecule. So the rest of $\ce{N2}$ is about
-$$ 2 \times 5.1 + 4.7 = 15\ \text{eV} . $$
+$$ 2 \times \qty{5.1}{} + \qty{4.7}{} = 15\ \text{eV} . $$
 
 And how much is the whole? The molecule has $-109.5\ E_\mathrm{h}$, or 2981 eV. So the rest is 0.5 percent. A student who gets 99.5 percent in an examination does not ask for the missing half point. But the bond is only 0.33 percent of the same total energy, and the rest is one and a half times as large as the bond (@fig:mis-one-percent-is-a-bond).
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure b3-03-turn-the-bead from figs/B3/b3-03-turn-the-bead.py, function bead_turned; fig:pkg-turn-the-bead -->
-<metadata id="m3-figure">{"name": "b3-03-turn-the-bead", "source": "figs/B3/b3-03-turn-the-bead.py", "function": "bead_turned", "labels": ["fig:pkg-turn-the-bead"], "sha256": "814eb00754b3658eea18c277ddec5631a793bc67b1143e06f87af3170797428c", "kind": "molecule-3d", "alt": "Left: the bead from the side. A drum of protein with two turns of double-stranded DNA round it, one above the other. In front the DNA runs from the upper left to the lower right. Right: the same bead tilted, so that the DNA looks like a ring round the protein."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-turn-the-bead", "source": "figs/B3/b3-03-turn-the-bead.py", "function": "bead_turned", "labels": ["fig:pkg-turn-the-bead"], "sha256": "73b59f315ca99bfce5f179bbc9cb2cbc99e5730c9370e2983d1e0e245ca53264", "kind": "molecule-3d", "alt": "Left: the bead from the side. A drum of protein with two turns of double-stranded DNA round it, one above the other. In front the DNA runs from the upper left to the lower right. Right: the same bead tilted, so that the DNA looks like a ring round the protein."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

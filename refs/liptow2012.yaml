@@ -1,0 +1,14 @@
+key: liptow2012
+type: article
+authors: [Christin Liptow, Anne-Marie Tillman]
+title: "A Comparative Life Cycle Assessment Study of Polyethylene Based on Sugarcane and Crude Oil"
+journal: "Journal of Industrial Ecology"
+volume: 16
+number: 3
+year: 2012
+pages: "420-435"
+doi: 10.1111/j.1530-9290.2011.00405.x
+open: false
+note: "Only the abstract was read. The contribution of the change of land decides, and in the worst case it more than doubles the climate number of the polyethylene from cane."
+uses:
+  T3/07: "What stood on the field before can decide between polyethylene from cane and from oil."

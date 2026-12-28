@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure b3-12-opening-one-in-a-haystack from figs/B3/b3-12-opening-one-in-a-haystack.py, function opening; fig:pcr-opening -->
-<metadata id="m3-figure">{"name": "b3-12-opening-one-in-a-haystack", "source": "figs/B3/b3-12-opening-one-in-a-haystack.py", "function": "opening", "labels": ["fig:pcr-opening"], "sha256": "1077c104efe9de1f42bc45fc58a52a5f3dab0b123995917b59bab08e5eb63ae9", "kind": "particles", "alt": "A box full of about ninety tangled grey threads. One of them, of the same width and form, is red. A label says that it is the one text, and that all the others are made of the same four letters."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-opening-one-in-a-haystack", "source": "figs/B3/b3-12-opening-one-in-a-haystack.py", "function": "opening", "labels": ["fig:pcr-opening"], "sha256": "bf12af2f2e4bacbd3bf867355b7c430864e5bd2fdf33bb4c72ca9ae933f179ec", "kind": "particles", "alt": "A box full of about ninety tangled grey threads. One of them, of the same width and form, is red. A label says that it is the one text, and that all the others are made of the same four letters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

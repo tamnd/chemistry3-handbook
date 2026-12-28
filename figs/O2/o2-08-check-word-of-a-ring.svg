@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure o2-08-check-word-of-a-ring from figs/O2/o2-08-check-word-of-a-ring.py, function four; fig:mic-check-ring -->
-<metadata id="m3-figure">{"name": "o2-08-check-word-of-a-ring", "source": "figs/O2/o2-08-check-word-of-a-ring.py", "function": "four", "labels": ["fig:mic-check-ring"], "sha256": "8db00f07393c030c490f7d1caa5cd58a06c256aa0d8c14cd50d9666e9afbf46e", "kind": "structure", "alt": "Four fields. W: a ring of five and a ring of six that share a side, with an OH at the shared side and a C=O in the ring of six. X: cyclopentanone and but-3-en-2-one. Y: the same two rings without OH, with a C=C beside the C=O. Z: cyclopentanone with the chain CH2-CH2-CO-CH3 on the carbon atom beside its C=O."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-check-word-of-a-ring", "source": "figs/O2/o2-08-check-word-of-a-ring.py", "function": "four", "labels": ["fig:mic-check-ring"], "sha256": "fa2b46d731f0174e0d8f77733be20b58b27f0f830fed1a4323843f583d066e34", "kind": "structure", "alt": "Four fields. W: a ring of five and a ring of six that share a side, with an OH at the shared side and a C=O in the ring of six. X: cyclopentanone and but-3-en-2-one. Y: the same two rings without OH, with a C=C beside the C=O. Z: cyclopentanone with the chain CH2-CH2-CO-CH3 on the carbon atom beside its C=O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

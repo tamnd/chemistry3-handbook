@@ -20,7 +20,7 @@ Trước hết hãy đoán: ánh sáng nhìn thấy thì không. Không khí tro
 Phép tính: Một mol photon mang $119\,627/\lambda$ kJ, với bước sóng $\lambda$ tính bằng nanômét (@eq:lin-photon). Vậy bước sóng dài nhất là
 $$ \lambda = \frac{119\,627}{\qty{498.3}{}} = 240\ \text{nm}. $$
 
-*Điều này có nghĩa là:* chỉ có đầu xa của vùng cực tím mới tách được oxygen. Ánh sáng này không bao giờ xuống tới mặt đất. Vì thế ozone sinh ra trên cao, nơi ánh sáng ấy vẫn còn.
+*Điều này có nghĩa là:* chỉ có đầu xa của vùng tử ngoại mới tách được oxygen. Ánh sáng này không bao giờ xuống tới mặt đất. Vì thế ozone sinh ra trên cao, nơi ánh sáng ấy vẫn còn.
 :::
 
 Một photon ngắn hơn 240 nm đập vào một phân tử oxygen, và hai nguyên tử oxygen rời văng ra (@fig:ozn-four). Đó là *bước tạo*. Lúc này nguyên tử không có bạn, và hầu hết những gì nó gặp là oxygen và nitơ. Khi nó gặp $\ce{O2}$, hai bên có thể nối lại thành ozone. Đó là *bước ghép*. Liên kết mới giải phóng năng lượng, và một phân tử thứ ba phải mang năng lượng ấy đi, nếu không thì cặp này lại rời nhau. Ta viết M cho phân tử thứ ba này. Nó là bất kì phân tử nào của không khí.
@@ -28,7 +28,7 @@ Một photon ngắn hơn 240 nm đập vào một phân tử oxygen, và hai ngu
 $$ \ce{O2 ->[\text{ánh sáng}] O + O} \qquad (J_1) $$ {#eq:ozn-make}
 $$ \ce{O + O2 + M -> O3 + M} \qquad (k_2) $$ {#eq:ozn-build}
 
-Bản thân ozone cũng không yên trong ánh sáng. Nguyên tử oxygen thứ ba của nó treo trên một liên kết yếu, chỉ 107 kJ/mol, chưa đến một phần tư liên kết trong $\ce{O2}$. Tia cực tím tách nó ra, và ngay cả ánh sáng nhìn thấy cũng làm được. Đó là *bước tách*. Bước này trả lại một nguyên tử, và chẳng bao lâu nguyên tử ấy lại ghép thành ozone. Chỉ khi một nguyên tử gặp một phân tử ozone và lấy mất nguyên tử oxygen thứ ba, cả hai mới đi đến *kết thúc*, thành $\ce{O2}$.
+Bản thân ozone cũng không yên trong ánh sáng. Nguyên tử oxygen thứ ba của nó treo trên một liên kết yếu, chỉ 107 kJ/mol, chưa đến một phần tư liên kết trong $\ce{O2}$. Tia tử ngoại tách nó ra, và ngay cả ánh sáng nhìn thấy cũng làm được. Đó là *bước tách*. Bước này trả lại một nguyên tử, và chẳng bao lâu nguyên tử ấy lại ghép thành ozone. Chỉ khi một nguyên tử gặp một phân tử ozone và lấy mất nguyên tử oxygen thứ ba, cả hai mới đi đến *kết thúc*, thành $\ce{O2}$.
 
 $$ \ce{O3 ->[\text{ánh sáng}] O2 + O} \qquad (J_3) $$ {#eq:ozn-split}
 $$ \ce{O + O3 -> 2 O2} \qquad (k_4) $$ {#eq:ozn-end}
@@ -142,7 +142,7 @@ Một câu trả lời sai vẫn có ích, nếu bạn nhìn xem nó sai *ra sao
 - *Gió.* Phần lớn ozone sinh ra trên vùng nhiệt đới, và những cơn gió chậm của tầng bình lưu đưa nó về phía hai cực, nơi nó dồn lại vào mùa đông và mùa xuân. Bốn phản ứng không biết gì về gió.
 - *Một lối kết thúc khác.* Gió chỉ dời ozone đi chỗ khác. Nếu cộng cả Trái Đất lại, vẫn thừa quá nhiều. Phải có thứ gì đó phá huỷ ozone nhanh hơn @eq:ozn-end. Mất mấy chục năm người ta mới tìm ra đó là gì.
 
-Còn một lời nhắc nữa, vì chương này không nên tỏ ra giỏi hơn khoa học. Ngay cả việc đúng chỗ cũng có phần may mắn. Năm 2025, ba nhà khoa học đã tháo rời mô hình này ra. Khi họ đặt lượng ozone *đo được* vào trong ánh sáng, cũng công thức ấy lại đặt ngọn đồi ở 15 km. Vậy trong phép tính của ta, hai cái sai che lấp nhau: quá nhiều ozone, và ozone ấy che quá nhiều ánh sáng. Những lối kết thúc còn thiếu cũng làm thay đổi nhiều thứ hơn là chỉ có lượng. Khi có chúng, thêm tia cực tím từ Mặt Trời lại dời đồi *xuống* chứ không lên [@match2025]. Vậy hãy dùng @fig:ozn-slide để hiểu bốn phản ứng, chứ đừng dùng để dự báo bầu trời.
+Còn một lời nhắc nữa, vì chương này không nên tỏ ra giỏi hơn khoa học. Ngay cả việc đúng chỗ cũng có phần may mắn. Năm 2025, ba nhà khoa học đã tháo rời mô hình này ra. Khi họ đặt lượng ozone *đo được* vào trong ánh sáng, cũng công thức ấy lại đặt ngọn đồi ở 15 km. Vậy trong phép tính của ta, hai cái sai che lấp nhau: quá nhiều ozone, và ozone ấy che quá nhiều ánh sáng. Những lối kết thúc còn thiếu cũng làm thay đổi nhiều thứ hơn là chỉ có lượng. Khi có chúng, thêm tia tử ngoại từ Mặt Trời lại dời đồi *xuống* chứ không lên [@match2025]. Vậy hãy dùng @fig:ozn-slide để hiểu bốn phản ứng, chứ đừng dùng để dự báo bầu trời.
 
 ::: check chk:ozn-hill
 @fig:ozn-check-hill cho thấy hai tầng ozone. Cả hai đều tính với bốn phản ứng, cho cùng một không khí. Ở một trong hai, Mặt Trời chỉ gửi một phần tư ánh sáng gắt ở dưới 242 nm.
