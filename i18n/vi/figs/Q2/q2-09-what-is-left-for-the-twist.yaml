@@ -1,0 +1,6 @@
+"Three curves of butane against the angle of twist from 0 to 180 degrees. The whole curve of GFN2-xTB starts at 20.7 and has a hill of 10.7 at 120. The part of the springs and the far pairs starts at 14.9, falls to 3 at 75, and has a low hill of 4.5 at about 115. The difference is what the twist term must give: 5.8 at 0, minus 0.9 at 60 and 6.2 at 120.": "Ba đường cong của butane theo góc xoắn từ 0 đến 180 độ. Đường cong đầy đủ của GFN2-xTB bắt đầu ở 20,7 và có một ngọn đồi 10,7 ở 120. Phần của các lò xo và các cặp ở xa bắt đầu ở 14,9, giảm đến 3 ở 75, và có một ngọn đồi thấp 4,5 ở khoảng 115. Hiệu số là điều mà số hạng xoắn phải cho: 5,8 ở 0, trừ 0,9 ở 60 và 6,2 ở 120."
+"angle of twist / degree": "góc xoắn / độ"
+"energy above the anti shape / (kJ/mol)": "năng lượng tính từ dạng anti / (kJ/mol)"
+"the whole curve": "đường cong đầy đủ"
+"springs and far pairs": "lò xo và các cặp ở xa"
+"left for the twist": "còn lại cho phép xoắn"

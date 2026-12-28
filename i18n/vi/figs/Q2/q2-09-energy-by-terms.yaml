@@ -1,0 +1,7 @@
+"Piled bars for butane at the twists 0, 60, 120 and 180 degrees, by MMFF94, in kilojoules per mole. At 0 the bar is 21.8 high: bends 9.8, twist 6.9, far pairs 4.2 and small parts for the stretch. At 60 it is 3.5, almost all from bends. At 120 it is 16.6, with 12.0 from the twist. At 180 degrees all is zero, because this shape is the start of the count.": "Các cột chồng cho butane ở các góc xoắn 0, 60, 120 và 180 độ, theo MMFF94, tính bằng kilôjun trên mol. Ở 0, cột cao 21,8: uốn 9,8, xoắn 6,9, các cặp ở xa 4,2 và những phần nhỏ cho kéo giãn. Ở 60 nó là 3,5, gần như chỉ từ uốn. Ở 120 nó là 16,6, trong đó 12,0 từ xoắn. Ở 180 độ mọi thứ bằng không, vì hình dạng này là chỗ bắt đầu đếm."
+"angle of twist / degree": "góc xoắn / độ"
+"energy above the anti shape / (kJ/mol)": "năng lượng tính từ dạng anti / (kJ/mol)"
+"bends": "uốn"
+"twist": "xoắn"
+"far pairs": "các cặp ở xa"
+"stretch and coupling": "kéo giãn và ghép"

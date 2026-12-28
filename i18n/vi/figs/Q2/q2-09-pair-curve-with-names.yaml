@@ -1,0 +1,7 @@
+"The energy of two atoms of argon against their distance from 0.3 to 0.8 nanometre. The curve falls steeply through zero at 0.349 nanometre, which is the size, and has its lowest point at 0.391 nanometre and minus 0.98 kilojoule per mole, which is the depth. At the left the atoms push, at the right they pull. At 0.8 the curve is nearly zero.": "Năng lượng của hai nguyên tử argon theo khoảng cách giữa chúng, từ 0,3 đến 0,8 nanomet. Đường cong đi xuống dốc qua số không ở 0,349 nanomet, đó là cỡ, và có điểm thấp nhất ở 0,391 nanomet và trừ 0,98 kilôjun trên mol, đó là độ sâu. Ở bên trái các nguyên tử đẩy nhau, ở bên phải chúng hút nhau. Ở 0,8 đường cong gần bằng không."
+"distance $r$ / nm": "khoảng cách $r$ / nm"
+"energy of the pair / (kJ/mol)": "năng lượng của cặp / (kJ/mol)"
+"zero at the size $\\sigma$ = 0.349 nm": "bằng không ở cỡ $\\sigma$ = 0.349 nm"
+"depth $\\varepsilon$": "độ sâu $\\varepsilon$"
+"steep: the atoms push": "dốc: các nguyên tử đẩy nhau"
+"gentle: the atoms pull": "thoải: các nguyên tử hút nhau"

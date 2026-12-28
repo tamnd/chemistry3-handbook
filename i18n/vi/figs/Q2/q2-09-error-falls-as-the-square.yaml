@@ -1,0 +1,5 @@
+"Both axes in powers of ten: the error of the total energy for each ball against the step in femtoseconds. The points of the simple rule climb with slope one, from 0.05 to 6 kilojoules per mole. The points of the better rule climb with slope two, from two millionths at 1.25 femtoseconds to three thousandths at 40.": "Cả hai trục theo luỹ thừa của mười: sai số của năng lượng toàn phần tính cho một quả cầu, theo bước tính bằng femtô giây. Các điểm của quy tắc đơn giản đi lên với độ dốc bằng một, từ 0,05 đến 6 kilôjun trên mol. Các điểm của quy tắc tốt hơn đi lên với độ dốc bằng hai, từ hai phần triệu ở 1,25 femtô giây đến ba phần nghìn ở 40."
+"time step / fs": "bước thời gian / fs"
+"error of the total energy / (kJ/mol for each ball)": "sai số của năng lượng toàn phần / (kJ/mol mỗi quả cầu)"
+"the simple rule: slope 1": "quy tắc đơn giản: độ dốc 1"
+"the better rule: slope 2": "quy tắc tốt hơn: độ dốc 2"

@@ -1,0 +1,7 @@
+"Two graphs of the push on a ball in a valley during one long step. The true push falls from 1 to 0.54 along a curve. Left: the simple rule takes the first push for the whole step, a block that is too high: area 1.00. Right: the better rule takes the first push and the push at the new place, a block with a sloping top: area 0.75. The true area is 0.84.": "Hai đồ thị của lực đẩy lên một quả cầu trong một thung lũng, trong một bước dài. Lực đẩy thật giảm từ 1 đến 0,54 theo một đường cong. Bên trái: quy tắc đơn giản lấy lực đẩy đầu tiên cho cả bước, một khối quá cao: diện tích 1,00. Bên phải: quy tắc tốt hơn lấy lực đẩy đầu tiên và lực đẩy ở chỗ mới, một khối có mặt trên nghiêng: diện tích 0,75. Diện tích thật là 0,84."
+"time in the step": "thời gian trong bước"
+"push": "lực đẩy"
+"area 1.00": "diện tích 1.00"
+"area 0.75": "diện tích 0.75"
+"the simple rule, true area 0.84": "quy tắc đơn giản, diện tích thật 0.84"
+"the better rule, true area 0.84": "quy tắc tốt hơn, diện tích thật 0.84"

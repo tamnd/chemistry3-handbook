@@ -1,0 +1,4 @@
+"Three curves of butane against the angle of twist. Near 65 degrees all three are between 2.5 and 3.5 kilojoules per mole. At 120 degrees MMFF94 has 16.6, the curve from measured light 15.2 and GFN2-xTB 10.7. At 0 degrees they have 21.8, 16.6 and 20.7.": "Ba đường cong của butane theo góc xoắn. Ở gần 65 độ, cả ba nằm giữa 2,5 và 3,5 kilôjun trên mol. Ở 120 độ, MMFF94 có 16,6, đường cong từ ánh sáng đo được có 15,2 và GFN2-xTB có 10,7. Ở 0 độ chúng có 21,8, 16,6 và 20,7."
+"angle of twist / degree": "góc xoắn / độ"
+"energy above the anti shape / (kJ/mol)": "năng lượng tính từ dạng anti / (kJ/mol)"
+"from measured light": "từ ánh sáng đo được"

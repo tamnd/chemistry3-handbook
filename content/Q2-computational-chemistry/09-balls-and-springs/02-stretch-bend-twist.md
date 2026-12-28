@@ -72,12 +72,12 @@ GFN2-xTB gives these energies above the anti shape: 20.69 kJ/mol at 0°, 2.87 at
 
 *Put in the angles.* At 0° the cosines are 1, 1 and 1. The second part vanishes, and the two others are full. At 60° they are ½, −½ and −1. At 120° they are −½, −½ and 1. So
 <!-- chb:allow U003 the numbers are in kJ/mol, as the first line of the example says -->
-$$ V_1 + V_3 = 20.69, \qquad \tfrac34V_1 + \tfrac34V_2 = 2.87, \qquad \tfrac14V_1 + \tfrac34V_2 + V_3 = 10.74 . $$
+$$ V_1 + V_3 = \qty{20.69}{}, \qquad \tfrac34V_1 + \tfrac34V_2 = \qty{2.87}{}, \qquad \tfrac14V_1 + \tfrac34V_2 + V_3 = \qty{10.74}{} . $$
 
 <!-- chb:allow U003 the numbers are in kJ/mol, as the first line of the example says -->
 *Solve.* The second line gives $V_2 = 3.83 - V_1$, and the first gives $V_3 = 20.69 - V_1$. Put both into the third line: $\tfrac14V_1 + 2.87 - \tfrac34V_1 + 20.69 - V_1 = 10.74$. So $1.5\,V_1 = 12.82$, and
 <!-- chb:allow U003 the numbers are in kJ/mol, as the first line of the example says -->
-$$ V_1 = 8.55, \qquad V_2 = -4.72, \qquad V_3 = 12.14 \text{ kJ/mol}. $$
+$$ V_1 = \qty{8.55}{}, \qquad V_2 = \qty{-4.72}{}, \qquad V_3 = \qty{12.14}{} \text{ kJ/mol}. $$
 
 *Look back.* Three numbers always go through three points, so this is no test. Try an angle that we did not use. At 90° the cosines are 0, −1 and 0, and @eq:spr-twist gives $4.27 - 4.72 + 6.07 = 5.62$ kJ/mol. The program has 5.41. The error is 0.2 kJ/mol, and we did not put this point in.
 :::

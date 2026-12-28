@@ -1,0 +1,7 @@
+"Both axes in powers of ten: the time for one energy in seconds against the number of atoms, for chains of carbon atoms. The points of B3LYP go from 7 seconds for 5 atoms to 166 seconds for 26. Those of GFN2-xTB go from 0.06 to 1.7 seconds, and those of MMFF94 stay below 0.02 seconds up to 770 atoms. Dashed lines go on to 10,000 atoms: about a year, some hours, and some seconds.": "Cả hai trục theo luỹ thừa của mười: thời gian cho một năng lượng, tính bằng giây, theo số nguyên tử, cho các mạch carbon. Các điểm của B3LYP đi từ 7 giây cho 5 nguyên tử đến 166 giây cho 26. Các điểm của GFN2-xTB đi từ 0,06 đến 1,7 giây, và các điểm của MMFF94 ở dưới 0,02 giây cho đến 770 nguyên tử. Các nét đứt đi tiếp đến 10 000 nguyên tử: khoảng một năm, vài giờ, và vài giây."
+"number of atoms": "số nguyên tử"
+"time for one energy / s": "thời gian cho một năng lượng / s"
+"10,000": "10 000"
+"about a year": "khoảng một năm"
+"some hours": "vài giờ"
+"some seconds": "vài giây"
