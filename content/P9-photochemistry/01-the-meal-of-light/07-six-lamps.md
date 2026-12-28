@@ -25,7 +25,7 @@ title: Six Lamps in Two Rows
 
 1. Compute the power of the light of each lamp: the power from the socket times the share.
 2. Write the six letters in a row, the lamp with the most light energy first.
-3. Compute the moles of photons for each second: the power of the light, in kilowatts, divided by the energy of a mole of photons in kilojoules (@eq:mea-mole-of-photons). Write it in µmol.
+3. Compute the moles of photons for each second: the power of the light, in kilowatts, divided by the energy of a mole of photons in kilojoules, from @eq:mea-mole-of-photons. Write it in µmol.
 4. Write the six letters in a second row, the lamp with the most photons first.
 5. Draw a line from each letter in the first row to the same letter in the second. Count how many lines cross.
 

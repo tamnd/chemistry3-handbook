@@ -9,7 +9,7 @@ Light as a reagent, in four steps. Each step has its own question, and a yes in 
 :::
 
 - *Test for light.* Does it go on in the dark at the same temperature? If not, a photon did it (@def:mea-photochemical-reaction).
-- *From a colour to kilojoules.* Divide 119,627 by the wavelength in nanometres (@eq:mea-mole-of-photons). Visible light has 160 to 320 kJ/mol, the same range as many bonds.
+- *From a colour to kilojoules.* Divide 119,627 by the wavelength in nanometres, as in @eq:mea-mole-of-photons. Visible light has 160 to 320 kJ/mol, the same range as many bonds.
 - *Three questions, three times yes.* The packet is large enough, the molecule takes it, and the energy goes into this bond (@sec:mea-paying-is-not-enough).
 - *Heat gives a little to everybody, and light gives much to one.* A blue photon is 107 times $RT$. At 25 °C the share of molecules with 240 kJ/mol is $9 \times 10^{-43}$ (@ex:mea-no-flame).
 - *First law.* Only light that is absorbed can act (@law:mea-only-absorbed-light).

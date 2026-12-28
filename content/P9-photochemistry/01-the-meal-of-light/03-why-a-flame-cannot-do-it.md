@@ -33,7 +33,7 @@ How rare is it that chance does the same? The share of the molecules with at lea
 Go one step further and turn the question round. *How hot would it have to be, so that each molecule has such energy as its everyday share?* For that $RT$ itself must be as large as a mole of photons. For light of 700 nm it is $T = 170\,900/8.314 = 20\,600$ K. For 450 nm it is 32,000 K. No flame comes near this, and long before it no molecule would be left.
 
 ::: figure fig:mea-share {fig=p9-01-share-against-temperature width=1}
-Which share of the molecules has the energy of a photon, against the temperature. Each step down is a factor of ten thousand. Computed from @eq:fas-fraction-above for photons of 700 nm and of 450 nm.
+Which share of the molecules has the energy of a photon, against the temperature. Each step down on the scale is a factor of a million million. Computed from @eq:fas-fraction-above for photons of 700 nm and of 450 nm.
 :::
 
 Here is the reason in one sentence. *Heat gives a little to everybody, and light gives much to one.* If you want one molecule in a million to have the energy of a blue photon, you need about 2300 K for all of them. The light does it at room temperature, and it can do it in milk, in a leaf and in an eye. None of these would live through the flame.

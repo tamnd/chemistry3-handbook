@@ -4,7 +4,7 @@ Invented for this book. Nothing in this folder is measured, no lamp was bought, 
 
 ## What the numbers are
 
-Six lamps with a power from the socket, a share that comes out as light, and a main wavelength. They are the lamps of no shop and no guide for buying one. The Avogadro constant, the Planck constant and the speed of light are the exact numbers of the SI.
+Six lamps with a power from the socket, a share that comes out as light, and a main wavelength. They are the lamps of no shop and no guide for buying one. The Avogadro constant, the Planck constant and the speed of light are the exact numbers of the SI, as in the CODATA set of 2022, <https://physics.nist.gov/cuu/Constants/>.
 
 | File | What it holds |
 | --- | --- |
