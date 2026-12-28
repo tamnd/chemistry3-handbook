@@ -1,7 +1,7 @@
 ---
 title: Đếm bằng cách đẩy
 source: content/F6-history-of-chemistry-to-1945/13-new-matter/02-counting-by-pushing.md
-source_hash: 74aacfb5
+source_hash: 841c22a9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -35,9 +35,9 @@ Bạn hoà tan một gam cao su trong một lít, ở 25 °C. Áp suất là bao
 
 Một gam trong một lít là $c = 1000$ g/m³, và $T = 298$ K.
 
-$$\Pi_{\text{chain}} = \frac{1000 \times 8.314 \times 298}{100{,}000} = 25 \text{ Pa}$$
+$$\Pi_{\text{chain}} = \frac{1000 \times \qty{8.314}{} \times 298}{\qty{100000}{}} = 25 \text{ Pa}$$
 
-$$\Pi_{\text{pieces}} = \frac{1000 \times 8.314 \times 298}{68.1} = 36{,}400 \text{ Pa}$$
+$$\Pi_{\text{pieces}} = \frac{1000 \times \qty{8.314}{} \times 298}{\qty{68.1}{}} = \qty{36400}{} \text{ Pa}$$
 
 Chất lỏng sẽ đứng cao bao nhiêu? Một milimét nước ép xuống 9,8 Pa. Vậy các mạch nâng nó lên 2,5 mm. Các mẩu rời nâng nó lên 3,7 mét, xuyên qua trần phòng thí nghiệm.
 
@@ -59,7 +59,7 @@ Thế thì sao mọi chuyện không xong trong một tuần? Hãy nhìn lại c
 ::: example ex:nmt-one-percent (Một phần trăm chất bẩn)
 Hãy đếm hạt, tính bằng milimol. 990 mg mạch với 100 000 g/mol cho $990/100{\,}000 = 0{,}0099$ mmol. 10 mg thứ nhỏ kia cho $10/100 = 0{,}1$ mmol. Cộng lại là 0,11 mmol. Cái ống chỉ biết số đếm, nên nó báo
 
-$$M = \frac{1000 \text{ mg}}{0.11 \text{ mmol}} = 9100 \text{ g/mol}.$$
+$$M = \frac{1000 \text{ mg}}{\qty{0.11}{} \text{ mmol}} = 9100 \text{ g/mol}.$$
 
 *Kiểm tra:* một phần trăm chất bẩn đã chiếm mười trong mười một hạt. Các mạch thật nặng gấp mười một lần câu trả lời. Một phân tử khối đo theo cách này là một *trung bình*, và trong trung bình ấy mỗi hạt có một lá phiếu. Các hạt nhỏ thì đông, nên cuộc bỏ phiếu nào chúng cũng thắng.
 :::

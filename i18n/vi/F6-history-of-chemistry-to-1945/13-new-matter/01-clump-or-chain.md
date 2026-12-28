@@ -1,7 +1,7 @@
 ---
 title: Cụm hay mạch
 source: content/F6-history-of-chemistry-to-1945/13-new-matter/01-clump-or-chain.md
-source_hash: 7bcb417b
+source_hash: 3c59322d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Ta đang nói đến bao nhiêu mẩu? Ở đây một con số là đủ.
 ::: example ex:nmt-units-in-rubber (Một mạch có bao nhiêu mẩu?)
 Một mẩu isoprene $\ce{C5H8}$ có khối lượng mol 68,1 g/mol. Một loại cao su có khối lượng mol 100 000 g/mol. Đó là đầu thấp của khoảng mà một trang bách khoa toàn thư ghi cho cao su thiên nhiên ngày nay [@wikipediarubber2026]. Bao nhiêu mẩu nối với nhau?
 
-$$\frac{100{,}000 \text{ g/mol}}{68.1 \text{ g/mol}} = 1470$$
+$$\frac{\qty{100000}{} \text{ g/mol}}{\qty{68.1}{} \text{ g/mol}} = 1470$$
 
 Vậy mạch có khoảng 1470 mẩu, và mỗi mẩu có 13 nguyên tử.
 

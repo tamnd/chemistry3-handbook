@@ -1,7 +1,7 @@
 ---
 title: Một sợi kéo dài trong hành lang
 source: content/F6-history-of-chemistry-to-1945/13-new-matter/03-a-thread-pulled-in-a-corridor.md
-source_hash: 41a3a15f
+source_hash: 8eb90f88
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Sợi của Hill có một tật xấu: nó nóng chảy ở nhiệt độ thấ
 ::: example ex:nmt-units-in-nylon (Một mạch nylon dài bao nhiêu?)
 Ở loại nylon này, mẩu lặp lại là $\ce{C12H22N2O2}$, với khối lượng mol 226,3 g/mol [@wikipedianylon662026]. Giả sử một mạch cũng có 12 000 g/mol như kỉ lục của Hill năm 1930. Mẩu ấy lặp lại bao nhiêu lần?
 
-$$\frac{12{,}000}{226.3} = 53$$
+$$\frac{\qty{12000}{}}{\qty{226.3}{}} = 53$$
 
 *Kiểm tra:* 53 lần ít hơn nhiều so với 1470 mẩu của cao su ở @ex:nmt-units-in-rubber, nhưng ở đây mỗi mẩu lớn hơn. Hãy so sánh số nguyên tử: $53 \times 38$ là khoảng 2000. Con số ấy gấp mười lần "một đến hai trăm", và chỗ nối nào cũng do một phản ứng ai cũng biết tạo ra. Nhìn thêm một lần nữa: 12 000 gấp hơn hai lần con số mà theo lời khuyên của Wieland là nơi các phân tử phải dừng lại.
 :::
