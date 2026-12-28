@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.31pt" height="226.87pt" viewBox="0 0 377.31 226.87">
-<!-- figure p10-13-thirty-lines from figs/P10/p10-13-labs.py, function thirty; no label -->
-<metadata id="m3-figure">{"name": "p10-13-thirty-lines", "source": "figs/P10/p10-13-labs.py", "function": "thirty", "labels": [], "sha256": "a6634da318b09ca17d8327684dc67ebfd47eb120fa1020a5e5c56c35e6cffcbf", "kind": "graph", "alt": "The ring with all thirty lines. Most of the green lines meet at a point to the upper right of the middle, and most of the blue ones at a point to the lower left. Five dashed red lines pass both points."}</metadata>
+<!-- figure p10-13-thirty-lines from figs/P10/p10-13-labs.py, function thirty; fig:pet-thirty-lines -->
+<metadata id="m3-figure">{"name": "p10-13-thirty-lines", "source": "figs/P10/p10-13-labs.py", "function": "thirty", "labels": ["fig:pet-thirty-lines"], "sha256": "f79f63e25cc58f29cc56cd98b4f96709686898325ab410064a334a6efb8fa893", "kind": "graph", "alt": "The ring with all thirty lines. Most of the green lines meet at a point to the upper right of the middle, and most of the blue ones at a point to the lower left. Five dashed red lines pass both points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

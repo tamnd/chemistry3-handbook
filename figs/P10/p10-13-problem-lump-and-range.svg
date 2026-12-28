@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure p10-13-problem-lump-and-range from figs/P10/p10-13-problems.py, function lump; no label -->
-<metadata id="m3-figure">{"name": "p10-13-problem-lump-and-range", "source": "figs/P10/p10-13-problems.py", "function": "lump", "labels": [], "sha256": "e0548f11ed3182ae974e88f77ad381be87c71017d8ec87c13c940d1a6246904f", "kind": "graph", "alt": "The share of the energy that stays in a round lump against its diameter from 0.1 to 10 millimetres on an axis that grows by tens. For ways of 0.07 millimetres the share is 52 percent at 0.1 millimetres and near 100 at 1. For 0.28 millimetres it is 13 percent at 0.1 and 79 at 1. For 3.6 millimetres it is 10 percent at 1 and 74 at 10."}</metadata>
+<!-- figure p10-13-problem-lump-and-range from figs/P10/p10-13-problems.py, function lump; fig:pet-problem-lump -->
+<metadata id="m3-figure">{"name": "p10-13-problem-lump-and-range", "source": "figs/P10/p10-13-problems.py", "function": "lump", "labels": ["fig:pet-problem-lump"], "sha256": "b74a328341465dd1cfbe24dc0acf87ee63c63188de405dcc84a512b3dc3bba9f", "kind": "graph", "alt": "The share of the energy that stays in a round lump against its diameter from 0.1 to 10 millimetres on an axis that grows by tens. For ways of 0.07 millimetres the share is 52 percent at 0.1 millimetres and near 100 at 1. For 0.28 millimetres it is 13 percent at 0.1 and 79 at 1. For 3.6 millimetres it is 10 percent at 1 and 74 at 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

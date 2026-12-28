@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure p10-13-many-hits-from-around from figs/P10/p10-13-near.py, function many_hits; no label -->
-<metadata id="m3-figure">{"name": "p10-13-many-hits-from-around", "source": "figs/P10/p10-13-near.py", "function": "many_hits", "labels": [], "sha256": "3f4a61daef3dd87bb0507b95a4b0d58611c02e3e2dc970b4a75968d865cd674b", "kind": "particles", "alt": "A lump of about three hundred small cells. Seven of ten carry the address. Sixty blue ways of electrons start in these, and each crosses fourteen cells. A cell without the address, drawn in red, is crossed by four of them."}</metadata>
+<!-- figure p10-13-many-hits-from-around from figs/P10/p10-13-near.py, function many_hits; fig:pet-many-hits -->
+<metadata id="m3-figure">{"name": "p10-13-many-hits-from-around", "source": "figs/P10/p10-13-near.py", "function": "many_hits", "labels": ["fig:pet-many-hits"], "sha256": "db5c1fe5a92f817000b62a4018e7b0e75c8c356d5f571306c214748f694b386f", "kind": "particles", "alt": "A lump of about three hundred small cells. Seven of ten carry the address. Sixty blue ways of electrons start in these, and each crosses fourteen cells. A cell without the address, drawn in red, is crossed by four of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

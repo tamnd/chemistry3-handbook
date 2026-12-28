@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p10-13-which-came-first from figs/P10/p10-13-lines.py, function which_first; fig:pet-which-came-first -->
-<metadata id="m3-figure">{"name": "p10-13-which-came-first", "source": "figs/P10/p10-13-lines.py", "function": "which_first", "labels": ["fig:pet-which-came-first"], "sha256": "3e7ab68a04d8eecd2d0b8d7139cd70a4a64a1d35b2434940041796e184c45718", "kind": "graph", "alt": "A straight line of the time difference in picoseconds against the distance from the middle, from minus 20 to 20 centimetres. It passes 67 at 1 centimetre and 667 at 10 centimetres. A stripe of 400 picoseconds in height leaves 6 centimetres on the axis."}</metadata>
+<metadata id="m3-figure">{"name": "p10-13-which-came-first", "source": "figs/P10/p10-13-lines.py", "function": "which_first", "labels": ["fig:pet-which-came-first"], "sha256": "a237578073709a5917a9100138d456069966c6eef8f1cebe9acac027e92cf086", "kind": "graph", "alt": "A straight line of the time difference in picoseconds against the distance from the middle, from minus 20 to 20 centimetres. It passes 67 at 1 centimetre and 667 at 10 centimetres. A stripe of 400 picoseconds in height leaves 6 centimetres on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

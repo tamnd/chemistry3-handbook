@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure p10-13-what-the-middle-says from figs/P10/p10-13-weigh.py, function what_middle; no label -->
-<metadata id="m3-figure">{"name": "p10-13-what-the-middle-says", "source": "figs/P10/p10-13-weigh.py", "function": "what_middle", "labels": [], "sha256": "b63b612274b04a39b0778500a36fe036bd24e70c34934564fd455fe979af03b8", "kind": "graph", "alt": "Two rows of twenty rings each, one ring for each person, against the months. The upper row, the new treatment, reaches from 1 to 24 months with the middle at 9. The lower row reaches from 1 to 18 months with the middle at 4. The rows overlap widely."}</metadata>
+<!-- figure p10-13-what-the-middle-says from figs/P10/p10-13-weigh.py, function what_middle; fig:pet-what-the-middle-says -->
+<metadata id="m3-figure">{"name": "p10-13-what-the-middle-says", "source": "figs/P10/p10-13-weigh.py", "function": "what_middle", "labels": ["fig:pet-what-the-middle-says"], "sha256": "ff576c2044388495f53ac92a0033ce607ee04c71c2ea622dcdfe50506f6ea402", "kind": "graph", "alt": "Two rows of twenty rings each, one ring for each person, against the months. The upper row, the new treatment, reaches from 1 to 24 months with the middle at 9. The lower row reaches from 1 to 18 months with the middle at 4. The rows overlap widely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

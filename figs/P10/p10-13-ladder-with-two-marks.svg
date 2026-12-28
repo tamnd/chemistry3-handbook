@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.89pt" height="183.67pt" viewBox="0 0 372.89 183.67">
-<!-- figure p10-13-ladder-with-two-marks from figs/P10/p10-13-weigh.py, function ladder; no label -->
-<metadata id="m3-figure">{"name": "p10-13-ladder-with-two-marks", "source": "figs/P10/p10-13-weigh.py", "function": "ladder", "labels": [], "sha256": "b63b612274b04a39b0778500a36fe036bd24e70c34934564fd455fe979af03b8", "kind": "graph", "alt": "A scale of effective dose from 0.01 to 100 millisieverts that grows by tens. An X-ray picture of the chest lies at 0.02 to 0.1. Natural radiation in a year goes from 1 to 14 with the mean at 3. The mean person in the United States gets 6.2 in a year from all sources. A scan with many X-ray pictures, a CT, lies at 1 to 10."}</metadata>
+<!-- figure p10-13-ladder-with-two-marks from figs/P10/p10-13-weigh.py, function ladder; fig:pet-ladder -->
+<metadata id="m3-figure">{"name": "p10-13-ladder-with-two-marks", "source": "figs/P10/p10-13-weigh.py", "function": "ladder", "labels": ["fig:pet-ladder"], "sha256": "ff576c2044388495f53ac92a0033ce607ee04c71c2ea622dcdfe50506f6ea402", "kind": "graph", "alt": "A scale of effective dose from 0.01 to 100 millisieverts that grows by tens. An X-ray picture of the chest lies at 0.02 to 0.1. Natural radiation in a year goes from 1 to 14 with the mean at 3. The mean person in the United States gets 6.2 in a year from all sources. A scan with many X-ray pictures, a CT, lies at 1 to 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

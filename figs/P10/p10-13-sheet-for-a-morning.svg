@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure p10-13-sheet-for-a-morning from figs/P10/p10-13-labs.py, function morning; no label -->
-<metadata id="m3-figure">{"name": "p10-13-sheet-for-a-morning", "source": "figs/P10/p10-13-labs.py", "function": "morning", "labels": [], "sha256": "a6634da318b09ca17d8327684dc67ebfd47eb120fa1020a5e5c56c35e6cffcbf", "kind": "drawing", "alt": "Five slips: A needs 16 parts, B 11, C 6, D 4 and E 2. Below, a table with five hours from eight to twelve and an empty field for a slip under each. Under the hours stand the factors 1.46, 2.13, 3.12, 4.55 and 6.65."}</metadata>
+<!-- figure p10-13-sheet-for-a-morning from figs/P10/p10-13-labs.py, function morning; fig:pet-sheet-morning -->
+<metadata id="m3-figure">{"name": "p10-13-sheet-for-a-morning", "source": "figs/P10/p10-13-labs.py", "function": "morning", "labels": ["fig:pet-sheet-morning"], "sha256": "f79f63e25cc58f29cc56cd98b4f96709686898325ab410064a334a6efb8fa893", "kind": "drawing", "alt": "Five slips: A needs 16 parts, B 11, C 6, D 4 and E 2. Below, a table with five hours from eight to twelve and an empty field for a slip under each. Under the hours stand the factors 1.46, 2.13, 3.12, 4.55 and 6.65."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

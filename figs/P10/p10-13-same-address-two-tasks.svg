@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure p10-13-same-address-two-tasks from figs/P10/p10-13-near.py, function two_tasks; no label -->
-<metadata id="m3-figure">{"name": "p10-13-same-address-two-tasks", "source": "figs/P10/p10-13-near.py", "function": "two_tasks", "labels": [], "sha256": "937e34308d7f36cc31c94e5603858d1fb10623de83525eef53d02e43e2d29103", "kind": "drawing", "alt": "Two cards. Left: the molecule carries gallium-68, and two photons leave the body for a picture. Right: the same molecule carries lutetium-177, whose electrons stop in the cells around, and only a few photons get out."}</metadata>
+<!-- figure p10-13-same-address-two-tasks from figs/P10/p10-13-near.py, function two_tasks; fig:pet-two-tasks -->
+<metadata id="m3-figure">{"name": "p10-13-same-address-two-tasks", "source": "figs/P10/p10-13-near.py", "function": "two_tasks", "labels": ["fig:pet-two-tasks"], "sha256": "db5c1fe5a92f817000b62a4018e7b0e75c8c356d5f571306c214748f694b386f", "kind": "drawing", "alt": "Two cards. Left: the molecule carries gallium-68, and two photons leave the body for a picture. Right: the same molecule carries lutetium-177, whose electrons stop in the cells around, and only a few photons get out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

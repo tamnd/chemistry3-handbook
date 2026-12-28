@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="254.88pt" viewBox="0 0 378.1 254.88">
-<!-- figure p10-13-sheet-with-a-ring from figs/P10/p10-13-labs.py, function sheet; no label -->
-<metadata id="m3-figure">{"name": "p10-13-sheet-with-a-ring", "source": "figs/P10/p10-13-labs.py", "function": "sheet", "labels": [], "sha256": "b1dfc8d960afb44a95e46bc4f33712fa36967f183fe79ead99bfd1e9c3ddb84b", "kind": "drawing", "alt": "A ring of forty small detectors, numbered like a clock with 40 at the top, 10 at the right, 20 at the bottom and 30 at the left. The radius is 4 centimetres. A cross marks the middle, and the first pair, 15 and 30, is drawn as a line."}</metadata>
+<!-- figure p10-13-sheet-with-a-ring from figs/P10/p10-13-labs.py, function sheet; fig:pet-sheet-ring -->
+<metadata id="m3-figure">{"name": "p10-13-sheet-with-a-ring", "source": "figs/P10/p10-13-labs.py", "function": "sheet", "labels": ["fig:pet-sheet-ring"], "sha256": "f79f63e25cc58f29cc56cd98b4f96709686898325ab410064a334a6efb8fa893", "kind": "drawing", "alt": "A ring of forty small detectors, numbered like a clock with 40 at the top, 10 at the right, 20 at the bottom and 30 at the left. The radius is 4 centimetres. A cross marks the middle, and the first pair, 15 and 30, is drawn as a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure p10-13-where-it-leaves from figs/P10/p10-13-near.py, function where_it_leaves; no label -->
-<metadata id="m3-figure">{"name": "p10-13-where-it-leaves", "source": "figs/P10/p10-13-near.py", "function": "where_it_leaves", "labels": [], "sha256": "937e34308d7f36cc31c94e5603858d1fb10623de83525eef53d02e43e2d29103", "kind": "graph", "alt": "Three falling curves over fourteen days. Decay alone leaves 48 percent after 7 days. The body alone, with a half-time of 3.5 days, leaves 25 percent. Both together leave 12 percent, with a half-time of 2.3 days."}</metadata>
+<!-- figure p10-13-where-it-leaves from figs/P10/p10-13-near.py, function where_it_leaves; fig:pet-where-it-leaves -->
+<metadata id="m3-figure">{"name": "p10-13-where-it-leaves", "source": "figs/P10/p10-13-near.py", "function": "where_it_leaves", "labels": ["fig:pet-where-it-leaves"], "sha256": "db5c1fe5a92f817000b62a4018e7b0e75c8c356d5f571306c214748f694b386f", "kind": "graph", "alt": "Three falling curves over fourteen days. Decay alone leaves 48 percent after 7 days. The body alone, with a half-time of 3.5 days, leaves 25 percent. Both together leave 12 percent, with a half-time of 2.3 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -238,15 +238,6 @@
 <use xlink:href="#glyph-1-5" x="128.749" y="18.685"/>
 <use xlink:href="#glyph-1-8" x="132.743" y="18.685"/>
 <use xlink:href="#glyph-1-9" x="137.585" y="18.685"/>
-</g>
-<g fill="#0f6868">
-<use xlink:href="#glyph-1-0" x="186.084" y="102.774"/>
-<use xlink:href="#glyph-1-5" x="190.605" y="102.774"/>
-</g>
-<g fill="#0f6868">
-<use xlink:href="#glyph-1-15" x="194.661" y="102.774"/>
-<use xlink:href="#glyph-1-1" x="198.485" y="102.774"/>
-<use xlink:href="#glyph-1-2" x="202.568" y="102.774"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-1-0" x="272.263" y="44.417"/>

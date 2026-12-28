@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure p10-13-form-or-work from figs/P10/p10-13-sugar.py, function form_or_work; no label -->
-<metadata id="m3-figure">{"name": "p10-13-form-or-work", "source": "figs/P10/p10-13-sugar.py", "function": "form_or_work", "labels": [], "sha256": "0d034cfd45378b62b011832e4007c5394e3e8c3a0720e4855fbccecd12ef4291", "kind": "drawing", "alt": "Two bodies of the same shape. The left one shows its bones in pale lines under the question how is it built. The right one shows bright places at the brain, heart, kidneys and bladder under the question what is it doing."}</metadata>
+<!-- figure p10-13-form-or-work from figs/P10/p10-13-sugar.py, function form_or_work; fig:pet-form-or-work -->
+<metadata id="m3-figure">{"name": "p10-13-form-or-work", "source": "figs/P10/p10-13-sugar.py", "function": "form_or_work", "labels": ["fig:pet-form-or-work"], "sha256": "bfda634195ad9f07b26b3625dca1312c45feaf14aef15a0c7288a8677b638837", "kind": "drawing", "alt": "Two bodies of the same shape. The left one shows its bones in pale lines under the question how is it built. The right one shows bright places at the brain, heart, kidneys and bladder under the question what is it doing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.44pt" height="165.67pt" viewBox="0 0 375.44 165.67">
-<!-- figure p10-13-check-read-the-trial from figs/P10/p10-13-weigh.py, function read_trial; no label -->
-<metadata id="m3-figure">{"name": "p10-13-check-read-the-trial", "source": "figs/P10/p10-13-weigh.py", "function": "read_trial", "labels": [], "sha256": "b63b612274b04a39b0778500a36fe036bd24e70c34934564fd455fe979af03b8", "kind": "drawing", "alt": "Four cards with sentences about the invented trial. A: Each person got five more months. B: Half of the people with the new treatment had nine months or more without growth. C: The new treatment works for everybody. D: The new treatment has no side effects."}</metadata>
+<!-- figure p10-13-check-read-the-trial from figs/P10/p10-13-weigh.py, function read_trial; fig:pet-read-the-trial -->
+<metadata id="m3-figure">{"name": "p10-13-check-read-the-trial", "source": "figs/P10/p10-13-weigh.py", "function": "read_trial", "labels": ["fig:pet-read-the-trial"], "sha256": "ff576c2044388495f53ac92a0033ce607ee04c71c2ea622dcdfe50506f6ea402", "kind": "drawing", "alt": "Four cards with sentences about the invented trial. A: Each person got five more months. B: Half of the people with the new treatment had nine months or more without growth. C: The new treatment works for everybody. D: The new treatment has no side effects."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

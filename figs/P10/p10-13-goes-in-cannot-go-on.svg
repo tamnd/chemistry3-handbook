@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.14pt" height="226.87pt" viewBox="0 0 369.14 226.87">
 <!-- figure p10-13-goes-in-cannot-go-on from figs/P10/p10-13-sugar.py, function goes_in; fig:pet-goes-in -->
-<metadata id="m3-figure">{"name": "p10-13-goes-in-cannot-go-on", "source": "figs/P10/p10-13-sugar.py", "function": "goes_in", "labels": ["fig:pet-goes-in"], "sha256": "499ff93689de3187bb6e02e984c6a4a1b94e5e64c6d79c17d1dfd953d951b111", "kind": "drawing", "alt": "Two rows through the wall of a cell. Above, glucose passes the door, gets a phosphate group and goes on to the next steps. Below, the marked double passes the same door and gets the same phosphate group. The way on is crossed out, and so is the way back."}</metadata>
+<metadata id="m3-figure">{"name": "p10-13-goes-in-cannot-go-on", "source": "figs/P10/p10-13-sugar.py", "function": "goes_in", "labels": ["fig:pet-goes-in"], "sha256": "bfda634195ad9f07b26b3625dca1312c45feaf14aef15a0c7288a8677b638837", "kind": "drawing", "alt": "Two rows through the wall of a cell. Above, glucose passes the door, gets a phosphate group and goes on to the next steps. Below, the marked double passes the same door and gets the same phosphate group. The way on is crossed out, and so is the way back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

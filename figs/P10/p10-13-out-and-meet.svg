@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-13-out-and-meet from figs/P10/p10-13-lines.py, function out_and_meet; fig:pet-out-and-meet -->
-<metadata id="m3-figure">{"name": "p10-13-out-and-meet", "source": "figs/P10/p10-13-lines.py", "function": "out_and_meet", "labels": ["fig:pet-out-and-meet"], "sha256": "42a3fc38abb8ec3a7c194051ff027ddce4be71d6e1072e68144a55d65602634d", "kind": "drawing", "alt": "Left a nucleus of fluorine-18. A blue crooked way of the positron leads away from it. At its end the positron meets an electron, and two green photons fly off in opposite directions."}</metadata>
+<metadata id="m3-figure">{"name": "p10-13-out-and-meet", "source": "figs/P10/p10-13-lines.py", "function": "out_and_meet", "labels": ["fig:pet-out-and-meet"], "sha256": "a237578073709a5917a9100138d456069966c6eef8f1cebe9acac027e92cf086", "kind": "drawing", "alt": "Left a nucleus of fluorine-18. A blue crooked way of the positron leads away from it. At its end the positron meets an electron, and two green photons fly off in opposite directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

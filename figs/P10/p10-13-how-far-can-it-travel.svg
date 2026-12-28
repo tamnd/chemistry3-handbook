@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-13-how-far-can-it-travel from figs/P10/p10-13-race.py, function how_far; fig:pet-how-far-can-it-travel -->
-<metadata id="m3-figure">{"name": "p10-13-how-far-can-it-travel", "source": "figs/P10/p10-13-race.py", "function": "how_far", "labels": ["fig:pet-how-far-can-it-travel"], "sha256": "86c5ba47788328afa11841beb4ab6ca00221ec62ecfce92ee9632b91c0ef3840", "kind": "graph", "alt": "Five rows on a scale of kilometres that grows by tens. At 80 kilometres an hour a half is left after 3 kilometres for oxygen-15, 27 for carbon-11, 90 for gallium-68, 146 for fluorine-18 and 481 for technetium-99m. A tenth is left after a way 3.3 times as long."}</metadata>
+<metadata id="m3-figure">{"name": "p10-13-how-far-can-it-travel", "source": "figs/P10/p10-13-race.py", "function": "how_far", "labels": ["fig:pet-how-far-can-it-travel"], "sha256": "67b31a2c935ec83a12588864e1d1ced5ec29fcde9d8edac880e6f648bd59003d", "kind": "graph", "alt": "Five rows on a scale of kilometres that grows by tens. At 80 kilometres an hour a half is left after 3 kilometres for oxygen-15, 27 for carbon-11, 90 for gallium-68, 146 for fluorine-18 and 481 for technetium-99m. A tenth is left after a way 3.3 times as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

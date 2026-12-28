@@ -28,7 +28,7 @@ The full name is *fluorodeoxyglucose*, and hospitals say FDG. We call it the dou
 
 ## It goes in and cannot go on {#sec:pet-stays}
 
-::: figure fig:pet-goes-in {fig=p10-13-goes-in-cannot-go-on width=1}
+::: figure fig:pet-goes-in {fig=p10-13-goes-in-cannot-go-on width=1 interactive=goes-in-cannot-go-on}
 Glucose and its double on the same way. Both pass the door, and both get a phosphate group. Then the way of the double ends.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure p10-13-check-which-ray-for-what from figs/P10/p10-13-near.py, function which_ray; no label -->
-<metadata id="m3-figure">{"name": "p10-13-check-which-ray-for-what", "source": "figs/P10/p10-13-near.py", "function": "which_ray", "labels": [], "sha256": "937e34308d7f36cc31c94e5603858d1fb10623de83525eef53d02e43e2d29103", "kind": "drawing", "alt": "Three nuclides on the left: X sends out photons only, with a half-life of 6 hours. Y sends out electrons that go 0.3 millimetres, with 7 days. Z sends out alpha particles that go 0.05 millimetres, with 11 days. Three tasks on the right: single cells in the blood, a lump of 3 millimetres, a picture of a bone."}</metadata>
+<!-- figure p10-13-check-which-ray-for-what from figs/P10/p10-13-near.py, function which_ray; fig:pet-which-ray -->
+<metadata id="m3-figure">{"name": "p10-13-check-which-ray-for-what", "source": "figs/P10/p10-13-near.py", "function": "which_ray", "labels": ["fig:pet-which-ray"], "sha256": "db5c1fe5a92f817000b62a4018e7b0e75c8c356d5f571306c214748f694b386f", "kind": "drawing", "alt": "Three nuclides on the left: X sends out photons only, with a half-life of 6 hours. Y sends out electrons that go 0.3 millimetres, with 7 days. Z sends out alpha particles that go 0.05 millimetres, with 11 days. Three tasks on the right: single cells in the blood, a lump of 3 millimetres, a picture of a bone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

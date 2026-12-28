@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure p10-13-three-reasons-for-blur from figs/P10/p10-13-lines.py, function blur; fig:pet-blur -->
-<metadata id="m3-figure">{"name": "p10-13-three-reasons-for-blur", "source": "figs/P10/p10-13-lines.py", "function": "blur", "labels": ["fig:pet-blur"], "sha256": "f1f5040b129f3ebd6b9ed6be1a279db560d768fd730d2ec4f9967a16999416cc", "kind": "drawing", "alt": "Three cards. First: a nucleus and a crooked way of the positron to the meeting place. Second: two photons that miss a straight line by a small angle. Third: a detector with a width, and all lines inside it count as one."}</metadata>
+<metadata id="m3-figure">{"name": "p10-13-three-reasons-for-blur", "source": "figs/P10/p10-13-lines.py", "function": "blur", "labels": ["fig:pet-blur"], "sha256": "a237578073709a5917a9100138d456069966c6eef8f1cebe9acac027e92cf086", "kind": "drawing", "alt": "Three cards. First: a nucleus and a crooked way of the positron to the meeting place. Second: two photons that miss a straight line by a small angle. Third: a detector with a width, and all lines inside it count as one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

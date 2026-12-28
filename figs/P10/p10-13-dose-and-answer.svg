@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure p10-13-dose-and-answer from figs/P10/p10-13-weigh.py, function dose_and_answer; fig:pet-dose-and-answer -->
-<metadata id="m3-figure">{"name": "p10-13-dose-and-answer", "source": "figs/P10/p10-13-weigh.py", "function": "dose_and_answer", "labels": ["fig:pet-dose-and-answer"], "sha256": "3666fca23bdf13c784f1d667253650e97cf5bf5a34312fd960d84a4d1cc97dd0", "kind": "drawing", "alt": "A balance with two pans. On the left pan lie the dose, the time and the worry. On the right pan lie the answer and what changes after it. Below stands: the doctor and the patient fill both pans."}</metadata>
+<metadata id="m3-figure">{"name": "p10-13-dose-and-answer", "source": "figs/P10/p10-13-weigh.py", "function": "dose_and_answer", "labels": ["fig:pet-dose-and-answer"], "sha256": "ff576c2044388495f53ac92a0033ce607ee04c71c2ea622dcdfe50506f6ea402", "kind": "drawing", "alt": "A balance with two pans. On the left pan lie the dose, the time and the worry. On the right pan lie the answer and what changes after it. Below stands: the doctor and the patient fill both pans."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

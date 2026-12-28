@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure p10-13-many-lines-one-spot from figs/P10/p10-13-lines.py, function many_lines; fig:pet-many-lines -->
-<metadata id="m3-figure">{"name": "p10-13-many-lines-one-spot", "source": "figs/P10/p10-13-lines.py", "function": "many_lines", "labels": ["fig:pet-many-lines"], "sha256": "f1f5040b129f3ebd6b9ed6be1a279db560d768fd730d2ec4f9967a16999416cc", "kind": "drawing", "alt": "Three rings of forty detectors. After 4 pairs four lines cross roughly at one place. After 16 pairs the place is easy to see. After 64 pairs the lines make a bright knot at the spot."}</metadata>
+<metadata id="m3-figure">{"name": "p10-13-many-lines-one-spot", "source": "figs/P10/p10-13-lines.py", "function": "many_lines", "labels": ["fig:pet-many-lines"], "sha256": "a237578073709a5917a9100138d456069966c6eef8f1cebe9acac027e92cf086", "kind": "drawing", "alt": "Three rings of forty detectors. After 4 pairs four lines cross roughly at one place. After 16 pairs the place is easy to see. After 64 pairs the lines make a bright knot at the spot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

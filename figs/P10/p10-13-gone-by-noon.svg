@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
-<!-- figure p10-13-gone-by-noon from figs/P10/p10-13-race.py, function gone_by_noon; no label -->
-<metadata id="m3-figure">{"name": "p10-13-gone-by-noon", "source": "figs/P10/p10-13-race.py", "function": "gone_by_noon", "labels": [], "sha256": "55bff8b3c3406707bd80365b9910465b1280e503aafabbc201f7cbf99aa2fcd0", "kind": "graph", "alt": "Four falling curves from six in the morning to six in the evening. Carbon-11 is gone after about two hours. Of gallium-68 a tenth is left before ten. Of fluorine-18 half is left at ten to eight and a tenth at noon. Of technetium-99m half is left at noon."}</metadata>
+<!-- figure p10-13-gone-by-noon from figs/P10/p10-13-race.py, function gone_by_noon; fig:pet-gone-by-noon -->
+<metadata id="m3-figure">{"name": "p10-13-gone-by-noon", "source": "figs/P10/p10-13-race.py", "function": "gone_by_noon", "labels": ["fig:pet-gone-by-noon"], "sha256": "67b31a2c935ec83a12588864e1d1ced5ec29fcde9d8edac880e6f648bd59003d", "kind": "graph", "alt": "Four falling curves from six in the morning to six in the evening. Carbon-11 is gone after about two hours. Of gallium-68 a tenth is left before ten. Of fluorine-18 half is left at ten to eight and a tenth at noon. Of technetium-99m half is left at noon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

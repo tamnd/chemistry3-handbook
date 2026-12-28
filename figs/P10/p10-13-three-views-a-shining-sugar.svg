@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p10-13-three-views-a-shining-sugar from figs/P10/p10-13-sugar.py, function three_views; fig:pet-three-views -->
-<metadata id="m3-figure">{"name": "p10-13-three-views-a-shining-sugar", "source": "figs/P10/p10-13-sugar.py", "function": "three_views", "labels": ["fig:pet-three-views"], "sha256": "499ff93689de3187bb6e02e984c6a4a1b94e5e64c6d79c17d1dfd953d951b111", "kind": "three-views", "alt": "Three cards. Left, what people see: a body with a bright spot. In the middle, what the molecules do: marked sugars with a phosphate group stay inside a cell. Right, what is written: a nucleus of fluorine-18 becomes oxygen-18 and a positron, and a positron and an electron become two photons."}</metadata>
+<metadata id="m3-figure">{"name": "p10-13-three-views-a-shining-sugar", "source": "figs/P10/p10-13-sugar.py", "function": "three_views", "labels": ["fig:pet-three-views"], "sha256": "bfda634195ad9f07b26b3625dca1312c45feaf14aef15a0c7288a8677b638837", "kind": "three-views", "alt": "Three cards. Left, what people see: a body with a bright spot. In the middle, what the molecules do: marked sugars with a phosphate group stay inside a cell. Right, what is written: a nucleus of fluorine-18 becomes oxygen-18 and a positron, and a positron and an electron become two photons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

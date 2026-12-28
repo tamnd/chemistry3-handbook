@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p10-13-opening-shining-spot from figs/P10/p10-13-sugar.py, function opening; fig:pet-opening -->
-<metadata id="m3-figure">{"name": "p10-13-opening-shining-spot", "source": "figs/P10/p10-13-sugar.py", "function": "opening", "labels": ["fig:pet-opening"], "sha256": "499ff93689de3187bb6e02e984c6a4a1b94e5e64c6d79c17d1dfd953d951b111", "kind": "drawing", "alt": "Left a person lies on a table that goes through a ring of detectors. Right the picture: on a dark ground the grey shape of a body, with a bright brain, heart, kidneys and bladder, and a small bright spot in the chest with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "p10-13-opening-shining-spot", "source": "figs/P10/p10-13-sugar.py", "function": "opening", "labels": ["fig:pet-opening"], "sha256": "bfda634195ad9f07b26b3625dca1312c45feaf14aef15a0c7288a8677b638837", "kind": "drawing", "alt": "Left a person lies on a table that goes through a ring of detectors. Right the picture: on a dark ground the grey shape of a body, with a bright brain, heart, kidneys and bladder, and a small bright spot in the chest with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

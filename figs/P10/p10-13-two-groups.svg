@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure p10-13-two-groups from figs/P10/p10-13-weigh.py, function two_groups; no label -->
-<metadata id="m3-figure">{"name": "p10-13-two-groups", "source": "figs/P10/p10-13-weigh.py", "function": "two_groups", "labels": [], "sha256": "b63b612274b04a39b0778500a36fe036bd24e70c34934564fd455fe979af03b8", "kind": "graph", "alt": "Two curves that go down in steps from 100 percent over 24 months. The curve of the usual treatment passes 50 percent at 4 months, the curve of the new one at 9 months. At month 24 both are at zero."}</metadata>
+<!-- figure p10-13-two-groups from figs/P10/p10-13-weigh.py, function two_groups; fig:pet-two-groups -->
+<metadata id="m3-figure">{"name": "p10-13-two-groups", "source": "figs/P10/p10-13-weigh.py", "function": "two_groups", "labels": ["fig:pet-two-groups"], "sha256": "ff576c2044388495f53ac92a0033ce607ee04c71c2ea622dcdfe50506f6ea402", "kind": "graph", "alt": "Two curves that go down in steps from 100 percent over 24 months. The curve of the usual treatment passes 50 percent at 4 months, the curve of the new one at 9 months. At month 24 both are at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
-<!-- figure p10-13-error-photo-of-the-organ from figs/P10/p10-13-problems.py, function error_photo; no label -->
-<metadata id="m3-figure">{"name": "p10-13-error-photo-of-the-organ", "source": "figs/P10/p10-13-problems.py", "function": "error_photo", "labels": [], "sha256": "e0548f11ed3182ae974e88f77ad381be87c71017d8ec87c13c940d1a6246904f", "kind": "drawing", "alt": "Left, crossed out: a camera in front of a body takes a photograph of the brain. Right: marked molecules went in and out of cells, and the picture is a map of where they stayed."}</metadata>
+<!-- figure p10-13-error-photo-of-the-organ from figs/P10/p10-13-problems.py, function error_photo; fig:pet-error-photo -->
+<metadata id="m3-figure">{"name": "p10-13-error-photo-of-the-organ", "source": "figs/P10/p10-13-problems.py", "function": "error_photo", "labels": ["fig:pet-error-photo"], "sha256": "b74a328341465dd1cfbe24dc0acf87ee63c63188de405dcc84a512b3dc3bba9f", "kind": "drawing", "alt": "Left, crossed out: a camera in front of a body takes a photograph of the brain. Right: marked molecules went in and out of cells, and the picture is a map of where they stayed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

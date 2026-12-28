@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure p10-13-cage-chain-address from figs/P10/p10-13-near.py, function cage_chain; no label -->
-<metadata id="m3-figure">{"name": "p10-13-cage-chain-address", "source": "figs/P10/p10-13-near.py", "function": "cage_chain", "labels": [], "sha256": "3f4a61daef3dd87bb0507b95a4b0d58611c02e3e2dc970b4a75968d865cd674b", "kind": "drawing", "alt": "A molecule in three parts. Left a cage whose eight arms hold a metal ion. In the middle a chain. Right a part in the form of a triangle that fits into a notch of a protein in the wall of a cell."}</metadata>
+<!-- figure p10-13-cage-chain-address from figs/P10/p10-13-near.py, function cage_chain; fig:pet-cage-chain-address -->
+<metadata id="m3-figure">{"name": "p10-13-cage-chain-address", "source": "figs/P10/p10-13-near.py", "function": "cage_chain", "labels": ["fig:pet-cage-chain-address"], "sha256": "db5c1fe5a92f817000b62a4018e7b0e75c8c356d5f571306c214748f694b386f", "kind": "drawing", "alt": "A molecule in three parts. Left a cage whose eight arms hold a metal ion. In the middle a chain. Right a part in the form of a triangle that fits into a notch of a protein in the wall of a cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

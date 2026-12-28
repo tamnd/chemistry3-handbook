@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure p10-13-problem-three-nuclides from figs/P10/p10-13-problems.py, function three_nuclides; no label -->
-<metadata id="m3-figure">{"name": "p10-13-problem-three-nuclides", "source": "figs/P10/p10-13-problems.py", "function": "three_nuclides", "labels": [], "sha256": "c9fa466f2157f259da32a66f48115239a1d48e93fedd400e1f39b0b2abe856d7", "kind": "graph", "alt": "Left three falling curves over 12 hours: one reaches a half after 1 hour, one after 4 hours, and one is still above 80 percent at the end. Right three fields of 16 places after 4 hours: in field 1 fifteen are full, in field 2 one, and in field 3 eight."}</metadata>
+<!-- figure p10-13-problem-three-nuclides from figs/P10/p10-13-problems.py, function three_nuclides; fig:pet-problem-three -->
+<metadata id="m3-figure">{"name": "p10-13-problem-three-nuclides", "source": "figs/P10/p10-13-problems.py", "function": "three_nuclides", "labels": ["fig:pet-problem-three"], "sha256": "b74a328341465dd1cfbe24dc0acf87ee63c63188de405dcc84a512b3dc3bba9f", "kind": "graph", "alt": "Left three falling curves over 12 hours: one reaches a half after 1 hour, one after 4 hours, and one is still above 80 percent at the end. Right three fields of 16 places after 4 hours: in field 1 fifteen are full, in field 2 one, and in field 3 eight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

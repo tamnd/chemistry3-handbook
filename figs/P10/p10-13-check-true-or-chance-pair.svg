@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure p10-13-check-true-or-chance-pair from figs/P10/p10-13-lines.py, function true_or_chance; fig:pet-true-or-chance -->
-<metadata id="m3-figure">{"name": "p10-13-check-true-or-chance-pair", "source": "figs/P10/p10-13-lines.py", "function": "true_or_chance", "labels": ["fig:pet-true-or-chance"], "sha256": "f1f5040b129f3ebd6b9ed6be1a279db560d768fd730d2ec4f9967a16999416cc", "kind": "drawing", "alt": "Three rings with pairs of clicks. A: two photons fly from one spot in opposite directions, and the dashed line passes through the spot. B: one photon changes its direction on the way, and the dashed line passes beside the spot. C: two spots, and from each of them only one photon arrives, so the dashed line passes neither."}</metadata>
+<metadata id="m3-figure">{"name": "p10-13-check-true-or-chance-pair", "source": "figs/P10/p10-13-lines.py", "function": "true_or_chance", "labels": ["fig:pet-true-or-chance"], "sha256": "a237578073709a5917a9100138d456069966c6eef8f1cebe9acac027e92cf086", "kind": "drawing", "alt": "Three rings with pairs of clicks. A: two photons fly from one spot in opposite directions, and the dashed line passes through the spot. B: one photon changes its direction on the way, and the dashed line passes beside the spot. C: two spots, and from each of them only one photon arrives, so the dashed line passes neither."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

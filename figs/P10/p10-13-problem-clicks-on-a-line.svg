@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
-<!-- figure p10-13-problem-clicks-on-a-line from figs/P10/p10-13-problems.py, function clicks; no label -->
-<metadata id="m3-figure">{"name": "p10-13-problem-clicks-on-a-line", "source": "figs/P10/p10-13-problems.py", "function": "clicks", "labels": [], "sha256": "c9fa466f2157f259da32a66f48115239a1d48e93fedd400e1f39b0b2abe856d7", "kind": "drawing", "alt": "A line of 60 centimetres between a left and a right detector. The right one clicks 300 picoseconds earlier than the left one. A question mark stands on the line."}</metadata>
+<!-- figure p10-13-problem-clicks-on-a-line from figs/P10/p10-13-problems.py, function clicks; fig:pet-problem-clicks -->
+<metadata id="m3-figure">{"name": "p10-13-problem-clicks-on-a-line", "source": "figs/P10/p10-13-problems.py", "function": "clicks", "labels": ["fig:pet-problem-clicks"], "sha256": "b74a328341465dd1cfbe24dc0acf87ee63c63188de405dcc84a512b3dc3bba9f", "kind": "drawing", "alt": "A line of 60 centimetres between a left and a right detector. The right one clicks 300 picoseconds earlier than the left one. A question mark stands on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

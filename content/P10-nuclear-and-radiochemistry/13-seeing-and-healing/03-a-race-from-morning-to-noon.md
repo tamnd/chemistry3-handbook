@@ -8,7 +8,7 @@ A loaf of bread can wait until the afternoon. A portion of fluorine-18 cannot. W
 
 @fig:pet-gone-by-noon shows four nuclides that hospitals use for pictures. All four begin at six in the morning. Each curve falls by a half in each half-life (Chapter 3), and only the half-lives differ [@iaealivechart2026].
 
-::: figure fig:pet-gone-by-noon {fig=p10-13-gone-by-noon width=1}
+::: figure fig:pet-gone-by-noon {fig=p10-13-gone-by-noon width=1 interactive=gone-by-noon}
 What is left of four nuclides over a day. The half-lives are 20 minutes for carbon-11, 68 minutes for gallium-68, 110 minutes for fluorine-18 and 6 hours for technetium-99m.
 :::
 

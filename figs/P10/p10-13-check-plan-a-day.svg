@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure p10-13-check-plan-a-day from figs/P10/p10-13-race.py, function plan_a_day; no label -->
-<metadata id="m3-figure">{"name": "p10-13-check-plan-a-day", "source": "figs/P10/p10-13-race.py", "function": "plan_a_day", "labels": [], "sha256": "55bff8b3c3406707bd80365b9910465b1280e503aafabbc201f7cbf99aa2fcd0", "kind": "drawing", "alt": "A time line from six to noon. At six one portion arrives. Below are three cards for three examinations at eight, ten and twelve o'clock. Card A needs 20 parts, card B 10 parts, card C 5 parts, each at its own time."}</metadata>
+<!-- figure p10-13-check-plan-a-day from figs/P10/p10-13-race.py, function plan_a_day; fig:pet-plan-a-day -->
+<metadata id="m3-figure">{"name": "p10-13-check-plan-a-day", "source": "figs/P10/p10-13-race.py", "function": "plan_a_day", "labels": ["fig:pet-plan-a-day"], "sha256": "67b31a2c935ec83a12588864e1d1ced5ec29fcde9d8edac880e6f648bd59003d", "kind": "drawing", "alt": "A time line from six to noon. At six one portion arrives. Below are three cards for three examinations at eight, ten and twelve o'clock. Card A needs 20 parts, card B 10 parts, card C 5 parts, each at its own time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

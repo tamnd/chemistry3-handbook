@@ -8,7 +8,7 @@ blue, gamma green. Nobody is shown: the bodies are drawn by us. A measured point
 import math
 
 import numpy as np
-from chb.figlib import BACK, FILL, LABEL, MARK, tint
+from chb.figlib import BACK, FILL, FULL, LABEL, MARK, figure, tint  # noqa: F401  (FULL and figure are for the programs that import this file)
 
 INK, GREY, PALE = "#1F2328", "#6B7280", "#D1D5DB"
 MOTHER, DAUGHTER, STABLE = "#0F6868", "#C2410C", "#6B7280"

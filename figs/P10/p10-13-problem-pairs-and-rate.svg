@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure p10-13-problem-pairs-and-rate from figs/P10/p10-13-problems.py, function pairs_and_rate; no label -->
-<metadata id="m3-figure">{"name": "p10-13-problem-pairs-and-rate", "source": "figs/P10/p10-13-problems.py", "function": "pairs_and_rate", "labels": [], "sha256": "c9fa466f2157f259da32a66f48115239a1d48e93fedd400e1f39b0b2abe856d7", "kind": "graph", "alt": "Pairs per second against the activity in units of one doll. The true pairs rise on a straight line to 12000 at 6. The chance pairs rise on a bent curve and cross the line at 4.2."}</metadata>
+<!-- figure p10-13-problem-pairs-and-rate from figs/P10/p10-13-problems.py, function pairs_and_rate; fig:pet-problem-rate -->
+<metadata id="m3-figure">{"name": "p10-13-problem-pairs-and-rate", "source": "figs/P10/p10-13-problems.py", "function": "pairs_and_rate", "labels": ["fig:pet-problem-rate"], "sha256": "b74a328341465dd1cfbe24dc0acf87ee63c63188de405dcc84a512b3dc3bba9f", "kind": "graph", "alt": "Pairs per second against the activity in units of one doll. The true pairs rise on a straight line to 12000 at 6. The chance pairs rise on a bent curve and cross the line at 4.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -39,7 +39,7 @@ Now put the person into a ring of detectors. Two of them click within a few bill
 
 That is all that a pair can say. It does not say where on the line. But the next pair gives another line, and the next one a third. All lines from one spot cross in that spot.
 
-::: figure fig:pet-many-lines {fig=p10-13-many-lines-one-spot width=1}
+::: figure fig:pet-many-lines {fig=p10-13-many-lines-one-spot width=1 interactive=many-lines-one-spot}
 One spot in a ring of forty detectors after 4, 16 and 64 pairs. Four lines leave a guess. With 64 lines everybody sees where the spot is. The small red circle marks the true place. Simulated: a program chose the directions by chance.
 :::
 

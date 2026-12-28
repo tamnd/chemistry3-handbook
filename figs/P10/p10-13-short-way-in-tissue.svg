@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure p10-13-short-way-in-tissue from figs/P10/p10-13-near.py, function short_way; no label -->
-<metadata id="m3-figure">{"name": "p10-13-short-way-in-tissue", "source": "figs/P10/p10-13-near.py", "function": "short_way", "labels": [], "sha256": "3f4a61daef3dd87bb0507b95a4b0d58611c02e3e2dc970b4a75968d865cd674b", "kind": "graph", "alt": "A scale from 0 to 4 millimetres of tissue with a row of small cells below it. Alpha particles go 0.04 to 0.1 millimetres. The electrons of lutetium-177 go 0.28 millimetres in the mean and at most 1.8. Those of yttrium-90 go 3.6 millimetres in the mean. An arrow for photons of 511 kiloelectronvolts leaves the picture."}</metadata>
+<!-- figure p10-13-short-way-in-tissue from figs/P10/p10-13-near.py, function short_way; fig:pet-short-way-in-tissue -->
+<metadata id="m3-figure">{"name": "p10-13-short-way-in-tissue", "source": "figs/P10/p10-13-near.py", "function": "short_way", "labels": ["fig:pet-short-way-in-tissue"], "sha256": "db5c1fe5a92f817000b62a4018e7b0e75c8c356d5f571306c214748f694b386f", "kind": "graph", "alt": "A scale from 0 to 4 millimetres of tissue with a row of small cells below it. Alpha particles go 0.04 to 0.1 millimetres. The electrons of lutetium-177 go 0.28 millimetres in the mean and at most 1.8. Those of yttrium-90 go 3.6 millimetres in the mean. An arrow for photons of 511 kiloelectronvolts leaves the picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
