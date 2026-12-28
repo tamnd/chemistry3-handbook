@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure e4-02-check-colour-the-element from figs/E4/e4-02-classes.py, function check_colour; fig:gds-check-colour -->
-<metadata id="m3-figure">{"name": "e4-02-check-colour-the-element", "source": "figs/E4/e4-02-classes.py", "function": "check_colour", "labels": ["fig:gds-check-colour"], "sha256": "bdfe599ed0420e6a1ad178c646fc2953388797cdc3ea6e6629a4c7693d8ce070", "kind": "drawing", "alt": "Five empty boxes with a question mark and their neighbours. Rubidium between potassium, strontium and caesium, all R. Iridium between rhodium, osmium and platinum, all I. Cadmium between zinc, mercury and indium, all S, and silver with two letters. Krypton between argon and xenon, both A, and bromine, R. Iodine between bromine, R, tellurium, S, and xenon, A."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-check-colour-the-element", "source": "figs/E4/e4-02-classes.py", "function": "check_colour", "labels": ["fig:gds-check-colour"], "sha256": "ce03cc1040c5cdb1296c199ce32c30a6d9a28da6ba08f6137c908cf1647844cb", "kind": "drawing", "alt": "Five empty boxes with a question mark and their neighbours. Rubidium between potassium, strontium and caesium, all R. Iridium between rhodium, osmium and platinum, all I. Cadmium between zinc, mercury and indium, all S, and silver with two letters. Krypton between argon and xenon, both A, and bromine, R. Iodine between bromine, R, tellurium, S, and xenon, A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

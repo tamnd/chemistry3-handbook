@@ -73,15 +73,15 @@ def table(c):
     for i in (5, 6):                                   # where the two rows below belong
         words(c, x0 + 2 * step, y0 - i * high, "*" * (i - 4))
         words(c, x0 + 1.2 * step, y0 - (i + 2.25) * high, "*" * (i - 4))
-    for k, x in (("R", 1.9), ("I", 3.6), ("S", 5.3), ("A", 7.3)):
+    for k, x in (("R", 0.2), ("I", 1.8), ("S", 3.5), ("A", 5.85)):
         rect(c, x, 0.87, x + 0.42, 1.29, colour=HUE[k], width=0.9, fill=tint(HUE[k], 0.72), layer=FILL)
         words(c, x + 0.21, 1.08, k)
         left(c, x + 0.55, 1.08, WORD[k])
-    rect(c, 8.7, 0.87, 9.12, 1.29, colour=ROCK, width=0.9, fill=tint(ROCK, 0.72), layer=FILL)
-    hatch(c, 8.7, 0.87, 9.12, 1.29, tint(IRON, 0.6))
-    left(c, 9.25, 1.08, "the lists do not agree")
-    rect(c, 1.9, 0.2, 2.32, 0.62, colour="#B9BEC6", width=0.9, fill="#EEF0F2", layer=FILL)
-    left(c, 2.45, 0.4, "only traces, or made by people", colour="mutedtext")
+    rect(c, 8.2, 0.87, 8.62, 1.29, colour=ROCK, width=0.9, fill=tint(ROCK, 0.72), layer=FILL)
+    hatch(c, 8.2, 0.87, 8.62, 1.29, tint(IRON, 0.6))
+    left(c, 8.75, 1.08, "the lists do not agree")
+    rect(c, 0.2, 0.2, 0.62, 0.62, colour="#B9BEC6", width=0.9, fill="#EEF0F2", layer=FILL)
+    left(c, 0.75, 0.4, "only traces, or made by people", colour="mutedtext")
     says(c, 13.35, 0.4, "drawn after an encyclopedia")
 
 

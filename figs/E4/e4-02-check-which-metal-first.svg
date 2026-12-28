@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure e4-02-check-which-metal-first from figs/E4/e4-02-ladder.py, function check_first; fig:gds-check-first -->
-<metadata id="m3-figure">{"name": "e4-02-check-which-metal-first", "source": "figs/E4/e4-02-ladder.py", "function": "check_first", "labels": ["fig:gds-check-first"], "sha256": "e99540e7904eb05ea5bd644c1cd5a18266b39c0f23bd8049ecffc97c75e952a8", "kind": "drawing", "alt": "A short ladder of three invented metals: P at minus 500, Q at minus 300, R at minus 100 kilojoules for one mole of oxygen atoms. Beside it a closed vessel with 1 mol of each metal and 1.5 mol of oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-check-which-metal-first", "source": "figs/E4/e4-02-ladder.py", "function": "check_first", "labels": ["fig:gds-check-first"], "sha256": "6751258304a39dac7117234ab5cc12403f6353adbdbc9c346a3ab48554b1fdc3", "kind": "drawing", "alt": "A short ladder of three invented metals: P at minus 500, Q at minus 300, R at minus 100 kilojoules for one mole of oxygen atoms. Beside it a closed vessel with 1 mol of each metal and 1.5 mol of oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
