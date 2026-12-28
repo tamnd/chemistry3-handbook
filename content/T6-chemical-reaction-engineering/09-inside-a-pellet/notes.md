@@ -35,7 +35,7 @@ The letters differ from book to book. The modulus is $\phi$, $\varphi$, $\Phi$ o
 
 *Reach* is our own word. Books speak of the depth of penetration, or do not name it at all. The factor of the bends is called *tortuosity*. Some authors use this word for the ratio of the ways and others for its square. In our text it is the full factor by which the flux is divided.
 
-Many students believe that $\varphi$ belongs to the catalyst. It belongs to the catalyst, the size *and* the reaction. A lesson of twenty minutes: give each table one bead and four reactions with $k$ from 0.0001 to 1 s⁻¹, let them compute the reach, and let them shade the bead.
+Many students believe that $\varphi$ belongs to the catalyst. It belongs to the catalyst, the size *and* the reaction. A lesson of twenty minutes: give each table one bead, drawn on paper, and four reactions with $k$ from 0.0001 to 1 s⁻¹, let them compute the reach, and let them shade the bead.
 
 The walk with the die needs no formula, so younger learners can join in, in a room where nobody is under six. We have not tried it with a class. Let the class add up its strokes for each cell on the board before anybody says the word *exponential*.
 :::
