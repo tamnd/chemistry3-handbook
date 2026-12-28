@@ -1,7 +1,7 @@
 # P8, chapter 2. Kelvin's equation for water at 25 °C: x = exp(l/r) for a drop and exp(-l/r) for a hollow, with l = 2γV/RT = 1.049 nm. The still picture is figs/P8/p8-02-kelvin-curve.py.
 inputs:
   - key: e
-    label: {en: "Radius, as a power of ten in nanometres", vi: "Bán kính, viết theo số mũ của 10, đơn vị nanomét"}
+    label: {en: "Radius, as a power of ten in nanometres", vi: "Bán kính, viết theo số mũ của 10, đơn vị nanômét"}
     min: 0
     max: 3
     step: 0.05

@@ -8,11 +8,11 @@ inputs:
     start: -6
 readout:
   - key: p
-    label: {en: "Extra pressure in a drop of water", vi: "Áp suất dư trong giọt nước"}
+    label: {en: "Extra pressure in a drop of water", vi: "Áp suất thêm trong giọt nước"}
     unit: "Pa"
     digits: 1
   - key: h
-    label: {en: "As much as under water at a depth of", vi: "Bằng áp suất dưới nước ở độ sâu"}
+    label: {en: "As much as under water at a depth of", vi: "Bằng áp suất thêmới nước ở độ sâu"}
     unit: "m"
     digits: 4
 say:
@@ -21,10 +21,10 @@ say:
     vi: "Bề mặt ép mạnh như nước sâu. Với giọt nhỏ như vậy, độ cong quyết định gần như mọi thứ."
   air:
     en: "The extra pressure is about as large as the pressure of the air, or some part of it. Drops of a young fog live here."
-    vi: "Áp suất dư vào cỡ áp suất không khí, hoặc bằng một phần của nó. Những giọt của màn sương mới sinh ở vùng này."
+    vi: "Áp suất thêm vào cỡ áp suất không khí, hoặc bằng một phần của nó. Những giọt của màn sương mới sinh ở vùng này."
   small:
     en: "The extra pressure is small now. The larger the drop, the less it feels its own curve."
-    vi: "Bây giờ áp suất dư đã nhỏ. Giọt càng lớn thì càng ít chịu tác dụng của độ cong của chính nó."
+    vi: "Bây giờ áp suất thêm đã nhỏ. Giọt càng lớn thì càng ít chịu tác dụng của độ cong của chính nó."
 # computed again in Python
 checks:
   - in: {e: -8}
