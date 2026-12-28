@@ -1,0 +1,11 @@
+key: wikipediawafer2026
+type: web
+title: "Wafer (electronics)"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Wafer_(electronics)
+accessed: 2026-12-28
+open: true
+note: "The table of sizes was read."
+uses:
+  M2/12: "The width of the slices of silicon from 1960 to 1999."

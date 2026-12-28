@@ -1,0 +1,51 @@
+number,place,formula,metal,group,neighbours_of_one_metal,given_as_neutral_pieces,bonds_to_metals,charge,total_covalent,oxidation_number,d_electrons,given_as_ions,total_ionic,why_not_18
+1,row,V(CO)6,V,5,6 CO,12,0,0,17,0,5,12,17,crowded
+2,row,Cr(CO)6,Cr,6,6 CO,12,0,0,18,0,6,12,18,
+3,row,Mn2(CO)10,Mn,7,5 CO,10,1,0,18,0,7,10,18,
+4,row,Fe(CO)5,Fe,8,5 CO,10,0,0,18,0,8,10,18,
+5,row,Co2(CO)8,Co,9,"3 CO, 2 CO bridge",8,1,0,18,0,9,8,18,
+6,row,Ni(CO)4,Ni,10,4 CO,8,0,0,18,0,10,8,18,
+7,text,CpMn(CO)3,Mn,7,"1 Cp, 3 CO",11,0,0,18,1,6,12,18,
+8,text,[Cp2Co]+,Co,9,2 Cp,10,0,1,18,3,6,12,18,
+9,text,IrCl(CO)(PPh3)2,Ir,9,"1 Cl, 1 CO, 2 phosphine",7,0,0,16,1,8,8,16,square
+10,text,Os3(CO)12,Os,8,4 CO,8,2,0,18,0,8,8,18,
+11,forty,[Ti(CO)6]2-,Ti,4,6 CO,12,0,-2,18,-2,6,12,18,
+12,forty,[V(CO)6]-,V,5,6 CO,12,0,-1,18,-1,6,12,18,
+13,forty,[Mn(CO)6]+,Mn,7,6 CO,12,0,1,18,1,6,12,18,
+14,forty,[Fe(CO)6]2+,Fe,8,6 CO,12,0,2,18,2,6,12,18,
+15,forty,[Fe(CO)4]2-,Fe,8,4 CO,8,0,-2,18,-2,10,8,18,
+16,forty,[Co(CO)4]-,Co,9,4 CO,8,0,-1,18,-1,10,8,18,
+17,forty,HMn(CO)5,Mn,7,"1 H, 5 CO",11,0,0,18,1,6,12,18,
+18,forty,CH3Mn(CO)5,Mn,7,"1 CH3, 5 CO",11,0,0,18,1,6,12,18,
+19,forty,Cp2Fe,Fe,8,2 Cp,10,0,0,18,2,6,12,18,
+20,forty,Cp2Ru,Ru,8,2 Cp,10,0,0,18,2,6,12,18,
+21,forty,(C6H6)2Cr,Cr,6,2 benzene,12,0,0,18,0,6,12,18,
+22,forty,(C6H6)Cr(CO)3,Cr,6,"1 benzene, 3 CO",12,0,0,18,0,6,12,18,
+23,forty,CpMo(CO)3CH3,Mo,6,"1 Cp, 3 CO, 1 CH3",12,0,0,18,2,4,14,18,
+24,forty,(eta5-Cp)(eta1-Cp)Fe(CO)2,Fe,8,"1 Cp, 1 eta1-Cp, 2 CO",10,0,0,18,2,6,12,18,
+25,forty,IrH2Cl(CO)(PPh3)2,Ir,9,"2 H, 1 Cl, 1 CO, 2 phosphine",9,0,0,18,3,6,12,18,
+26,forty,[ReH9]2-,Re,7,9 H,9,0,-2,18,7,0,18,18,
+27,forty,(CO)5Cr=C(OCH3)C6H5,Cr,6,"5 CO, 1 Fischer carbene",12,0,0,18,0,6,12,18,
+28,forty,Cp2Ta(CH3)(CH2),Ta,5,"2 Cp, 1 CH3, 1 Schrock carbene",13,0,0,18,5,0,18,18,
+29,forty,W(CO)3(P(C3H7)3)2(H2),W,6,"3 CO, 2 phosphine, 1 H2",12,0,0,18,0,6,12,18,
+30,forty,HRh(CO)(PPh3)3,Rh,9,"1 H, 1 CO, 3 phosphine",9,0,0,18,1,8,10,18,
+31,forty,"centre of methylcobalamin, 1+",Co,9,"1 corrin, 1 ring N, 1 CH3",10,0,1,18,3,6,12,18,
+32,forty,[Co(NH3)6]3+,Co,9,6 NH3,12,0,3,18,3,6,12,18,
+33,forty,[CoF6]3-,Co,9,6 F,6,0,-3,18,3,6,12,18,
+34,forty,[PtCl3(C2H4)]-,Pt,10,"3 Cl, 1 ethene",5,0,-1,16,2,8,8,16,square
+35,forty,RhCl(PPh3)3,Rh,9,"1 Cl, 3 phosphine",7,0,0,16,1,8,8,16,square
+36,forty,[Rh(CO)2I2]-,Rh,9,"2 CO, 2 I",6,0,-1,16,1,8,8,16,square
+37,forty,W(CO)3(P(C6H11)3)2,W,6,"3 CO, 2 phosphine",10,0,0,16,0,6,10,16,crowded
+38,forty,Cp2ZrCl2,Zr,4,"2 Cp, 2 Cl",12,0,0,16,4,0,16,16,few d electrons
+39,forty,RuCl2(CHC6H5)(P(C6H11)3)2,Ru,8,"2 Cl, 1 benzylidene, 2 phosphine",8,0,0,16,2,6,10,16,crowded
+40,forty,RuCl2(CHC6H5)(NHC)(P(C6H11)3),Ru,8,"2 Cl, 1 benzylidene, 1 N-heterocyclic carbene, 1 phosphine",8,0,0,16,2,6,10,16,crowded
+41,forty,[Cp2Fe]+,Fe,8,2 Cp,10,0,1,17,3,5,12,17,one electron gone
+42,forty,Cp2Co,Co,9,2 Cp,10,0,0,19,2,7,12,19,weak
+43,forty,Cp2Ni,Ni,10,2 Cp,10,0,0,20,2,8,12,20,weak
+44,forty,[Ni(H2O)6]2+,Ni,10,6 H2O,12,0,2,20,2,8,12,20,weak
+45,forty,[Cr(NH3)6]3+,Cr,6,6 NH3,12,0,3,15,3,3,12,15,weak
+46,forty,[Cu(H2O)6]2+,Cu,11,6 H2O,12,0,2,21,2,9,12,21,weak
+47,forty,[TiF6]2-,Ti,4,6 F,6,0,-2,12,4,0,12,12,few d electrons
+48,forty,Pd(P(C4H9)3)2,Pd,10,2 phosphine,4,0,0,14,0,10,4,14,crowded
+49,forty,[Cp2ZrCH3]+,Zr,4,"2 Cp, 1 CH3",11,0,1,14,4,0,14,14,few d electrons
+50,forty,W(CH3)6,W,6,6 CH3,6,0,0,12,6,0,12,12,few d electrons

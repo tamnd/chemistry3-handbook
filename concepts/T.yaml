@@ -1314,7 +1314,7 @@
     vi: phân bố thời gian lưu
   forms:
     en: [residence time distributions]
-  home: T6/07-residence-time
+  home: T6/07-residence-time/02-ask-with-colour
   prerequisites: [residence-time, space-time]
 - id: tracer-experiment
   term:
@@ -1322,7 +1322,7 @@
     vi: thí nghiệm chất chỉ thị dòng
   forms:
     en: [tracer experiments]
-  home: T6/07-residence-time
+  home: T6/07-residence-time/02-ask-with-colour
   prerequisites: [residence-time-distribution]
 - id: dead-zone
   term:
@@ -1330,7 +1330,7 @@
     vi: vùng chết
   forms:
     en: [dead zones]
-  home: T6/07-residence-time
+  home: T6/07-residence-time/05-short-cuts-and-dead-corners
   prerequisites: [residence-time-distribution]
 - id: axial-dispersion
   term:
@@ -1350,7 +1350,7 @@
     vi: hệ số khuếch tán hiệu dụng
   forms:
     en: [effective diffusivities]
-  home: T6/09-inside-a-pellet
+  home: T6/09-inside-a-pellet/02-walking-in-a-pore
   prerequisites: [diffusion-coefficient]
 - id: thiele-modulus
   term:
@@ -1358,7 +1358,7 @@
     vi: môđun Thiele
   forms:
     en: [Thiele moduli]
-  home: T6/09-inside-a-pellet
+  home: T6/09-inside-a-pellet/03-wander-or-react
   prerequisites: [effective-diffusivity, rate-constant]
 - id: effectiveness-factor
   term:
@@ -1366,7 +1366,7 @@
     vi: hệ số hiệu dụng
   forms:
     en: [effectiveness factors]
-  home: T6/09-inside-a-pellet
+  home: T6/09-inside-a-pellet/03-wander-or-react
   prerequisites: [thiele-modulus]
 - id: transport-limitation
   term:

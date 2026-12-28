@@ -21,7 +21,7 @@ $$ \cos\theta_\mathrm{c}^* = r_\mathrm{w}\cos\theta_\mathrm{c}. $$ {#eq:wtn-wenz
 Seen from afar, the balance at the rim is $r_\mathrm{w}\gamma_\mathrm{sg} = r_\mathrm{w}\gamma_\mathrm{sl}+\gamma\cos\theta_\mathrm{c}^*$. With @eq:wtn-young, $r_\mathrm{w}(\gamma_\mathrm{sg}-\gamma_\mathrm{sl}) = r_\mathrm{w}\gamma\cos\theta_\mathrm{c}$.
 :::
 
-Look at the sign. If the cosine is positive, more area makes it larger, and the angle gets smaller. If it is negative, more area makes it more negative, and the angle gets larger. *Roughness does not choose a side. It makes the choice of the solid stronger* [@wenzel1936].
+Look at the sign. If the cosine is positive, more area makes it larger, and the angle gets smaller. If it is negative, more area makes it more negative, and the angle gets larger. *Roughness does not choose a side. It makes the choice of the solid stronger* [@barthlott2017].
 
 ::: example ex:wtn-rough (Half as much area again)
 Two solids have smooth angles of 70° and 110°. Both are roughened until they have 1.5 times the area. Which angles do they show?
@@ -64,7 +64,7 @@ $$ \cos\theta_\mathrm{c}^* = f\,(1+\cos\theta_\mathrm{c}) - 1. $$ {#eq:wtn-cassi
 Let the rim move over one square metre of the floor. On the share $f$ dry solid becomes covered solid. That gives back $f(\gamma_\mathrm{sg}-\gamma_\mathrm{sl}) = f\gamma\cos\theta_\mathrm{c}$. On the share $1-f$ a new surface of water appears, and it costs $(1-f)\gamma$. From afar this looks like a floor with $\gamma\cos\theta_\mathrm{c}^* = f\gamma\cos\theta_\mathrm{c}-(1-f)\gamma$. Divide by $\gamma$.
 :::
 
-There is a shorter way to say it. Add 1 on both sides and multiply by $\gamma$. Then @eq:wtn-cassie says $W_\mathrm{a}^* = f\,W_\mathrm{a}$. The hold of the floor is the hold of the solid, times the share that is touched. The law was found for porous surfaces [@cassiebaxter1944].
+There is a shorter way to say it. Add 1 on both sides and multiply by $\gamma$. Then @eq:wtn-cassie says $W_\mathrm{a}^* = f\,W_\mathrm{a}$. The hold of the floor is the hold of the solid, times the share that is touched.
 
 ::: example ex:wtn-tops (Wax with less and less to touch)
 A wax has 105° when it is smooth. A drop touches it on 20 %, 10 % and 5 % of the floor. Which angles does it show?
@@ -104,7 +104,7 @@ A **superhydrophobic surface** shows water an angle of more than 150°. If its d
 Dirt on two floors. On the smooth floor the drop glides over the grain and leaves it behind. On the leaf the grain lies on a few tops and is held by little, and the rolling ball takes it along.
 :::
 
-These two limits are a convention [@barthlott2017]. The second one matters more. A grain of dust lies on the same few tops as the drop, so the leaf holds it weakly. Water holds it better. The drop rolls over it and carries it away [@barthlott1997]. This is the answer to the opening question. *The leaf has wax and hills, and between the hills it has air. The rain lies on air.*
+These two limits are a convention [@barthlott2017]. The second one matters more. A grain of dust lies on the same few tops as the drop, so the leaf holds it weakly. Water holds it better. The drop rolls over it and carries it away [@barthlott2017]. This is the answer to the opening question. *The leaf has wax and hills, and between the hills it has air. The rain lies on air.*
 
 The lotus is not the only one. More than 200 kinds of plants were found with angles above 150°. White cabbage shows 161°. It has no hills on its cells, and its small rods and tubes of wax do all the work [@ensikat2011]. One estimate gives 250 million square kilometres for all such leaves on Earth together, about half of the area of the planet [@barthlott2017].
 
