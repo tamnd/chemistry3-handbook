@@ -6,11 +6,11 @@ title: A tray with gaps
 
 An ion is too small to see. A bead is not, and beads of one size in a tray make rows as ions do. So here you can look for a border and for an empty place with your own eyes. There are two ways. The *paper way* needs one printed page and about 30 minutes, as we think. The *bead way* needs beads, a tray and a photograph, and about an hour. If there is a child under six in your home, or an animal, or if you have no beads, take the paper way. You lose nothing.
 
-::: lab lab:vac-tray-with-gaps (A tray with gaps) {kind=home kit=kitchen materials="beads 250 piece, paper 4 piece, cloth 1 piece"}
+::: lab lab:vac-tray-with-gaps (A tray with gaps) {kind=home kit=kitchen materials="beads 250 piece, tray 1 piece, paper 4 piece, cloth 1 piece"}
 
 **The question.** How do beads arrange themselves when nobody tells them how? Of ten beads in the middle of the tray, I expect that ______ have six neighbours that touch them.
 
-You need @fig:vac-lab-tray on paper and two coloured pencils. For the bead way you also need round beads of one size (5 to 8 mm, glass or plastic, at most 250), a small flat tray with an edge of 2 cm or more, a cloth and something that takes photographs.
+You need @fig:vac-lab-tray on paper and two coloured pencils. For the bead way you also need round beads of one size (5 to 8 mm, glass or plastic, at most 250), a small flat tray with an edge of 2 cm or more (plastic or metal, never glass), a cloth and something that takes photographs.
 
 ::: safety {}
 
@@ -20,7 +20,7 @@ You need @fig:vac-lab-tray on paper and two coloured pencils. For the bead way y
 - **The tray stays on the table.** Shake it by moving it a finger's width to and fro on the cloth. Do not lift it, because then beads jump over the edge.
 - **No climbing.** Hold the camera with your arm, and stand on the floor.
 - **Eyes:** safety glasses are not needed, for nothing is thrown, heated or broken.
-- **Throw away:** keep the beads in a closed box for the next lab. They do not go down the sink. The sheets go to the waste paper.
+- **Throw away:** keep the beads in a closed box for the next lab. They do not go down the sink. Wash the tray and keep it for the next lab. No food goes on it any more. The sheets go to the waste paper.
 - **Help:** when somebody cannot breathe, call the emergency number at once. Write the number here before you begin: ____________.
 
 :::
