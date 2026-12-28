@@ -1,0 +1,1 @@
+- Added: The front and back pages of T3 in Vietnamese. With them, every page of the volume has its Vietnamese text.
