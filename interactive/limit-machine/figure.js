@@ -27,8 +27,8 @@ chbFigure("limit-machine", (function () {
       out += line("axis", X0, Y0, X1, Y0) + line("axis", X0, Y0, X0, Y1);
       out += line("line", px(0), py(BLANK), px(end), py(BLANK + v.slope * end), ' style="stroke-width:2.4"');
       out += way(m.line, ORANGE, true) + way(m.limit, BLUE, false);
-      out += text("num", X0, 18, vi ? "số đọc, số đếm" : "reading, counts", "start") + text("num", X1, 18, vi ? "dải xám: độ tản của mẫu trắng" : "grey band: scatter of the blank", "end");
-      return out + text("num", X0, 262, vi ? "cam: vạch; xanh: giới hạn phát hiện" : "orange: line; blue: detection limit", "start") + text("num", X1, 262, "µg/L", "end");
+      out += text("num", X0, 18, vi ? "số đọc, đơn vị" : "reading, counts", "start") + text("num", X1, 18, vi ? "dải xám: độ phân tán của mẫu trắng" : "grey band: scatter of the blank", "end");
+      return out + text("num", X0, 262, vi ? "cam: vạch; xanh lam: giới hạn phát hiện" : "orange: line; blue: detection limit", "start") + text("num", X1, 262, "µg/L", "end");
     },
   };
 })());
