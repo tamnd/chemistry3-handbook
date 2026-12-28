@@ -19,7 +19,7 @@ $$ \ce{1/2 N2(g) + 3/2 H2(g) <=> NH3(g)} $$
 *The equilibrium.* With @eq:hab-share-solved the possible share is 23.3 percent at 450 °C and 34.1 percent at 400 °C. At 500 °C it would be 15.5. So he wins almost half as much again.
 
 *The speed.* Take a hill of 100 kJ/mol. This is a round number of our own, of the right size for iron. The speed changes by the factor
-$$ \exp\left[-\frac{100{,}000}{8.314}\left(\frac{1}{673.15} - \frac{1}{723.15}\right)\right] = \mathrm{e}^{-1.235} = 0.29 . $$
+$$ \exp\left[-\frac{\qty{100000}{}}{\qty{8.314}{}}\left(\frac{1}{\qty{673.15}{}} - \frac{1}{\qty{723.15}{}}\right)\right] = \mathrm{e}^{-\qty{1.235}{}} = \qty{0.29}{} . $$
 
 *Look back.* For 11 more molecules of ammonia in a hundred he pays with a reaction that needs three and a half times as long. He could buy a converter three and a half times as large. At 350 °C it would be fourteen times, and at 25 °C no tower on this planet is large enough.
 :::
