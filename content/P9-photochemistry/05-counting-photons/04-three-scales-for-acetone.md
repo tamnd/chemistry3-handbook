@@ -13,7 +13,7 @@ But how many is "more"? They compared every colour with one of them. The measure
 Helium spoils the reaction. An excited molecule that hits a helium atom can lose its energy before it breaks. The more helium, the smaller the yield. For most colours the numbers lie near a straight line, and the line can be drawn back to no helium at all. (Chapter 6 is about such lines.) What we want is the yield of a molecule that nobody disturbs.
 
 ::: figure fig:qyd-against-colour {fig=p9-05-acetone-against-colour width=1}
-Acetone at 295 K, drawn back to no helium. The yield at 248 nm is set to 1. Each dot is our own fit of a straight line through the points of one colour, and the bars are its doubt [@link2025]. A photon of 302 nm is about ten times as good as one of 320 nm.
+Acetone at 295 K, drawn back to no helium. The yield at 248 nm is set to 1. Each dot is our own fit of a straight line through the points of one colour, and the doubt of the fit is smaller than the dot [@link2025]. A photon of 302 nm is about ten times as good as one of 320 nm.
 :::
 
 Look at the scale in @fig:qyd-against-colour. At 302 nm the yield is 2.89 times that at 248 nm. This is no contradiction. At 248 nm a photon brings so much energy that many acetyl radicals fall apart again. At 302 nm it brings 86 kJ/mol less, and nearly all acetyl radicals stay whole. So you count more of them.

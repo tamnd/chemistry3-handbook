@@ -43,7 +43,7 @@ At 366 nm the number has stood well. At the short end it has not.
 For many years everybody who worked with light of 254 nm took 1.25 for the ferrioxalate counter [@bolton2011]. Then S. Goldstein and J. Rabani measured it again and found 1.40 ± 0.03. In 2011 J. R. Bolton and co-workers did it a third time at the National Institute of Standards and Technology in the United States. They had a laser with a colour that can be chosen, and a detector whose power was known to a tenth of a percent.
 
 ::: figure fig:qyd-ruler-moves {fig=p9-05-ruler-moves width=1}
-Yields of iron(II) from the ferrioxalate counter, as published. The value of 1956 stands below all later ones near 254 nm. The point at 366 nm of 1964 is far away in colour and is not touched by the change.
+Yields of iron(II) from the ferrioxalate counter, as published. Two results at one wavelength stand side by side. The value of 1956 stands below all later ones near 254 nm. The point at 366 nm of 1964 is far away in colour and is not touched by the change.
 :::
 
 | Wavelength in nm | Yield of iron(II) | Who and when |
