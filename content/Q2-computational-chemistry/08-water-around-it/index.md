@@ -3,7 +3,7 @@ title: Water Around It
 ---
 
 ::: figure fig:sur-opening {fig=q2-08-opening-one-reaction-two-speeds width=1}
-One reaction in an empty box and in a glass of water. The three pictures of the partners are the same in both rows. Only the hill between them is not.
+One reaction in an empty box and in a glass of water. The three pictures of the partners are the same in both rows. Only the hill between them is not. The hills are drawn in a simple way: in the gas there is also a valley before the pass and one after it, where the ion and the molecule hold on to each other.
 :::
 
 A chloride ion meets a molecule of chloromethane. It pushes in from behind, the three hydrogen atoms turn over like an umbrella in the wind, and the old chlorine atom leaves as an ion. You know this act from O1 as SN2 (@def:sub-sn2):

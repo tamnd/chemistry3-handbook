@@ -47,14 +47,16 @@ Do your own work first. These are our numbers, in kJ/mol.
 
 | Ion | Plain radius | Rule A | Rule B | Published, two collections |
 | --- | ---: | ---: | ---: | ---: |
-| $\ce{Rb+}$, 152 pm | −451 | −293 | −271 | −276 and −275 |
+| $\ce{Rb+}$, 152 pm | −451 | −293 | −272 | −276 and −275 |
 | $\ce{Cs+}$, 167 pm | −411 | −275 | −251 | −253 and −250 |
 | $\ce{Br-}$, 196 pm | −350 | −333 | −333 | −346 and −315 |
 | $\ce{I-}$, 220 pm | −312 | −298 | −298 | −311 and −275 |
 
-*Rule A* takes one number for each kind: 82 pm more for a positive ion, and 10 pm more for a negative one. *Rule B* sees that the extra of the positive ions climbs, 68, 84 and 93 pm, and puts a line through these three points. It gives 101 pm for rubidium and 106 pm for caesium, and the 10 pm for the negative ions stay. The published values are from the same two collections as before [@joung2008].
+*Rule A* takes one number for each kind: 82 pm more for a positive ion, and 10 pm more for a negative one. *Rule B* sees that the extra of the positive ions climbs, 68, 84 and 93 pm, and puts a line through these three points. It gives 100 pm for rubidium and 106 pm for caesium, and the 10 pm for the negative ions stay. The published values are from the same two collections as before [@joung2008].
 
 *The errors*, against the mean of the two collections: 93 kJ/mol in the mean with the plain radius, 12 with Rule A, and 3 with Rule B. So a rule with two numbers takes away most of the error, and the four ions had no part in making it. For the negative ions the two collections lie 31 and 36 apart. Both rules hit the gap between them, and nobody can ask for more.
+
+*The range.* Bromide and iodide are larger than all five ions of the rule. Rubidium and caesium lie between 76 and 181 pm, but they are larger than potassium, the largest *positive* ion of the five. If your rule treats the two kinds apart, all four new ions lie outside its range.
 
 *Is Rule B good physics?* Be careful. It has a line through three points and goes beyond the last one. Here it worked. The reason behind the 82 pm is real: the oxygen atom of the solvent cannot come closer than its own size. That the extra should climb with the ion follows from nothing in this chapter.
 

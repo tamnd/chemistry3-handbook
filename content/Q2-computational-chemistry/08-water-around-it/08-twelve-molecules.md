@@ -34,7 +34,7 @@ Do your own work first.
 
 | Kind | Mean error | Smallest and largest |
 | --- | ---: | ---: |
-| no partner | +1.2 | +0.4 and +2.1 |
+| no partner | +1.2 | +0.4 and +2.0 |
 | one side only | +2.1 | +0.5 and +4.4 |
 | both sides | +5.7 | +3.7 and +6.7 |
 

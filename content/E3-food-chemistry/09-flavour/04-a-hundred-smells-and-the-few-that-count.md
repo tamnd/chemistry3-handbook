@@ -23,7 +23,7 @@ How little is enough: published thresholds in water, on a scale of powers of ten
 
 One millilitre is about 1 g, so it holds $\qty{3e-12}{g}$. This is $3\times10^{-12}/150 = \qty{2.0e-14}{mol}$. Times $6.022\times10^{23}$ this gives
 
-$$ 1.2 \times 10^{10} \text{ molecules.} $$
+$$ \qty{1.2}{} \times 10^{10} \text{ molecules.} $$
 
 *Check.* Twelve billion is a lot, although 3 ng in a kilogram is three parts in a million million. A tiny mass is still many molecules. And only a small part of them ever leaves the water and gets to the patch in the nose.
 :::
