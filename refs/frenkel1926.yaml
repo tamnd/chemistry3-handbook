@@ -1,0 +1,12 @@
+key: frenkel1926
+type: article
+authors: ["J. Frenkel"]
+title: "Über die Wärmebewegung in festen und flüssigen Körpern"
+journal: "Zeitschrift für Physik"
+volume: "35 (8-9)"
+year: 1926
+pages: "652-669"
+doi: "10.1007/BF01379812"
+note: "Only the title was read."
+uses:
+  M2/09: "The paper behind the name of the Frenkel defect."

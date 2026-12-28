@@ -1,7 +1,7 @@
 ---
 title: Bảy điện trở
 source: content/P7-electrochemistry/07-how-fast-does-an-electron-cross/06-seven-resistors.md
-source_hash: 990b9e51
+source_hash: 9dff35e4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một lá kẽm và một lá đồng đứng trong giấm. Bạn cho dòng đi�
 
 Hãy viết dự đoán trước khi bắt đầu: từ nấc đầu đến nấc cuối, dòng điện tăng ______ lần. Điện áp giảm ______ lần, vì ______.
 
-::: lab lab:btv-seven-resistors (Bảy điện trở) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="vinegar 200 mL 5 %, zinc-strip 1 piece, copper-strip 1 piece, resistor 5 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:btv-seven-resistors (Bảy điện trở) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="vinegar 200 mL 5 %, zinc-strip 1 piece, copper-strip 1 piece, resistor 5 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 Bạn đọc một điện áp mười bốn lần. Cả bài mất khoảng một giờ, và hai lá kim loại ở trong giấm khoảng nửa thời gian đó. Hãy đọc hết khung an toàn trước khi chạm vào chúng.
 

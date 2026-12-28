@@ -15,7 +15,7 @@ As Rey tells it, Cardan says that lead gains one-thirteenth of its weight when i
 4. @fig:phg-lead shows the three numbers. Suppose that his number was measured. Which part of the lead had changed if the calx was yellow, and which part if it was red?
 :::
 
-::: figure fig:phg-lead {fig=f6-04-problem-lead-of-cardan width=0.9}
+::: figure fig:phg-lead {fig=f6-04-problem-lead-of-cardan width=0.95}
 For @exr:phg-cardan. What 6.50 kg of lead gain: the number of Cardan, and the two oxides.
 :::
 

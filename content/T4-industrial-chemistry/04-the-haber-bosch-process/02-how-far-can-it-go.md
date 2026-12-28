@@ -69,7 +69,7 @@ Is this right? Somebody has looked. In 1923 Larson and Dodge led the gas over a 
 | computed, percent | 3.68 | 9.71 | 14.51 | 23.34 |
 | measured divided by computed | 1.05 | 1.04 | 1.04 | 1.07 |
 
-From three numbers for 25 °C you have come to 400 °C and 100 atm, and you miss by 4 to 7 percent of the value. That is a triumph. But the dots lie *above* the curves, every one of them. A fault that always goes to the same side is no bad luck. It has a reason, and it is worth a search.
+From three numbers for 25 °C you have come to 400 °C and 100 atm, and you miss by 4 to 7 percent of the value. That is a triumph. But all four numbers are *above* the computed ones, and in @fig:hab-against-temperature every dot from 375 °C on lies above its curve. (The two at 10 atm on the far left, at 325 and 350 °C, lie a hair below it.) A fault that always goes to the same side is no bad luck. It has a reason, and it is worth a search.
 
 ::: figure fig:hab-ideal-and-measured {fig=t4-04-ideal-and-measured width=1}
 The measured share divided by the computed one. If the sum were perfect, all dots would lie on the lowest line.

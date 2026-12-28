@@ -1,0 +1,11 @@
+key: jecfaaspartame1981
+type: report
+title: "Aspartame, in Toxicological evaluation of certain food additives, WHO Food Additives Series 16"
+publisher: "World Health Organization"
+year: 1981
+url: "https://inchem.org/documents/jecfa/jecmono/v16je03.htm"
+accessed: 2026-12-28
+open: true
+note: "The evaluation at the end was read: the level without a toxicological effect in the rat, 4 g for each kilogram, and the acceptable daily intake for people, 0 to 40 mg for each kilogram; the same pair for a breakdown product, 750 and 7.5 mg."
+uses:
+  E3/13: "A real pair of numbers with the factor of a hundred between them."

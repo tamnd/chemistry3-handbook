@@ -21,7 +21,7 @@ Bạn cần hai tờ giấy, một cây bút chì và một cây thước. Khôn
 - **Sàn nhà:** tờ giấy rơi trên sàn nhẵn thì trơn. Hãy nhặt lên ngay.
 - **Mắt:** ở đây không cần kính bảo hộ. Hãy ngồi nơi đủ sáng, và cho mắt nghỉ sau mỗi chồng.
 - **Dọn dẹp:** bỏ các tờ giấy vào thùng rác, hoặc vào chỗ gom giấy vụn.
-- **Khi cần giúp:** vết cắt nhỏ thì để dưới vòi nước chảy rồi băng lại. Khi khẩn cấp, hãy gọi ngay số cấp cứu. Hãy ghi số ấy vào đây trước khi bắt đầu: ____________.
+- **Khi cần giúp:** vết cắt nhỏ thì để dưới vòi nước chảy rồi băng lại. **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ____________.
 
 :::
 

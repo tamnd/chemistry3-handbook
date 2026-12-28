@@ -73,7 +73,7 @@ Câu thứ hai suy ra từ câu thứ nhất. Mọi phép đều để yên trun
 Vẫn chứng minh ấy, bằng bốn hình. Nó chỉ cần đúng một thứ là quy tắc "mỗi phép một lần".
 :::
 
-*Điều này đã chứng minh.* Nó đã được chứng minh cho nước, cho benzene, cho quả bóng đá và cho cả những nhóm mà không phân tử nào có. Không cần cái bảng nào, cũng không cần thử trên ví dụ nào. Nếu bạn chỉ nhớ một dòng của chương này, hãy nhớ dòng này.
+*Điều này đã được chứng minh.* Nó đúng cho nước, cho benzene, cho quả bóng đá và cho cả những nhóm mà không phân tử nào có. Không cần cái bảng nào, cũng không cần thử trên ví dụ nào. Nếu bạn chỉ nhớ một dòng của chương này, hãy nhớ dòng này.
 
 ## Hệ quả thứ nhất: tổng của các số {#sec:chr-sum-of-a-row}
 

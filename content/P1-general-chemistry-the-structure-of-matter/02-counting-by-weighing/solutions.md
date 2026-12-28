@@ -208,7 +208,7 @@ $V_\mathrm{dry} = 5.4 \times 0.9683 = 5.23$ mL, or $2.109\times10^{-4}$ mol, and
 
 - *Air in the tube at the start.* A bubble under the closed end looks like nothing. Test: fill the tube, do not switch on, and read it after ten minutes. Read the volume at the start of each run and subtract it.
 - *Oxygen from the positive pencil.* Test: put the pencils farther apart, or a wall between them, and run again. If the volume falls to 4.8 mL, that was it.
-- *A meter that shows too little current.* Then more electrons passed than you counted. Test: put a second meter into the same loop. Both must show the same.
+- *A meter that shows too little current.* Then more electrons passed than you counted. Test: read the voltage across the same resistors with a second meter. Both must show the same.
 
 A warm battery or a warm hand near the tube also pushes to this side, but 2 K make only 1.1 percent. For 12 percent the gas would have to be about 20 K too warm, and you would feel that. The well-known mistake for the other side is lost gas: bubbles beside the tube, or hydrogen that dissolves in the water. It makes the result too *large*.
 :::

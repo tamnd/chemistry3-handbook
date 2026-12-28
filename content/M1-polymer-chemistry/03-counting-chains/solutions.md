@@ -69,7 +69,7 @@ Counts 33, 36.5 and 39.5, or about 221,000, 29,800 and 4260 g/mol. 32.5 mL.
 1. 33.0, 36.5 and 39.5. The first one has the longest chains.
 2. *Count 33:* $\log M = 7.4 + 3.498 - 5.554 = 5.344$, so 221,000 g/mol. *Count 36.5:* $7.4 + 3.869 - 6.794 = 4.475$, so 29,800 g/mol. *Count 39.5:* $7.4 + 4.187 - 7.957 = 3.630$, so 4260 g/mol.
 3. 6.5 counts, and 32.5 mL.
-4. "Longer than the longest known chains, more than about 700,000 g/mol." The formula would give 1.57 million, but no known substance was there to test it.
+4. "Longer than the longest known chains, more than about 700,000 g/mol." The formula would give 1.53 million, but no known substance was there to test it.
 :::
 
 ::: answer exr:avg-two-bottles
