@@ -1,7 +1,7 @@
 ---
 title: Kho lưu trữ không phải là thế giới
 source: content/F6-history-of-chemistry-to-1945/14-who-is-missing/04-the-archive-is-not-the-world.md
-source_hash: 1aa928ca
+source_hash: dc48cc47
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Giả sử tỉ lệ phụ nữ trong ngành là $p = 0{,}10$. Bốc thăm nhắ
 
 Cộng lại
 
-$$0.011 + 0.052 + 0.120 = 0.18 .$$
+$$\qty{0.011}{} + \qty{0.052}{} + \qty{0.120}{} = \qty{0.18}{} .$$
 
 *Kiểm tra:* với 10 phần trăm thì ta dự đoán 4,3 phụ nữ. Cứ khoảng năm danh sách thì một danh sách có hai hoặc ít hơn, do ngẫu nhiên và chẳng cần ai có ý xấu. Như thế chưa đủ hiếm để buộc tội ai.
 :::

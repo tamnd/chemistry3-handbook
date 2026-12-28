@@ -13,7 +13,7 @@ reviewed_by: ""
 :::
 
 ::: note {for=history}
-*Những con số không khớp.* Bức thư thỉnh nguyện nói đến chừng 300 bài báo trong ba mươi năm. Các số đếm theo thập niên trên cũng trang ấy cộng lại được 245 [@wikipediapetition2026]. Chúng tôi không biết vì sao. Có thể một trong hai phép đếm tính cả những bài ngắn. Chúng tôi đã đưa cho bạn lời của bức thư, đúng như lời của bức thư.
+*Những con số không khớp.* Bức thư thỉnh nguyện nói đến chừng 300 bài báo trong ba mươi năm. Các số đếm theo thập niên trên chính trang ấy cộng lại được 245 [@wikipediapetition2026]. Chúng tôi không biết vì sao. Có thể một trong hai phép đếm tính cả những bài ngắn. Chúng tôi đã đưa cho bạn lời của bức thư, đúng như lời của bức thư.
 :::
 
 ::: note {for=history}

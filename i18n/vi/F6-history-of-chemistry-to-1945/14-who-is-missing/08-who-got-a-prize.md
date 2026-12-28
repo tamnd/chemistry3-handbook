@@ -69,6 +69,6 @@ Ngay cả đất nước cũng không đơn giản như ta thấy. Bảng ghi n�
 
 **Một uỷ ban khác.** Lấy một danh sách của chính nước bạn: một huy chương, những con phố mang tên nhà hoá học, những khuôn mặt trên tem thư. Làm các bước 2 đến 5 với nó. Một danh sách tên phố nhiều khi dễ thay đổi hơn một danh sách giải thưởng.
 
-**Một câu hỏi khác cho cũng danh sách ấy.** Giải thưởng có thể đến muộn. Hãy tìm trong tập này xem công việc được làm khi nào, rồi so với năm trao giải: với Richards là chì của năm 1914 và trước đó, với Haber là những giọt của năm 1909, còn với Ruzicka và Butenandt là điều hoàn toàn không có trong tập này. Ở giữa là bao nhiêu năm?
+**Một câu hỏi khác cho chính danh sách ấy.** Giải thưởng có thể đến muộn. Hãy tìm trong tập này xem công việc được làm khi nào, rồi so với năm trao giải: với Richards là chì của năm 1914 và trước đó, với Haber là những giọt của năm 1909, còn với Ruzicka và Butenandt là điều hoàn toàn không có trong tập này. Ở giữa là bao nhiêu năm?
 
 *Câu hỏi cuối.* Trong cả danh sách không ai được thưởng vì đã tìm ra bảng tuần hoàn, dù Mendeleev sống đến năm 1907. Hãy nêu một điều bạn có thể kết luận từ đó, và một điều bạn không thể kết luận. Câu trả lời ở phần ghi chú.

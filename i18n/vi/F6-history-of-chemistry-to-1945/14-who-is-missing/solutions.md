@@ -154,7 +154,7 @@ Tỉ lệ phụ nữ trong hai cuốn sách, và với cuốn B thêm một lầ
 :::
 
 ::: hint exr:wim-two-claims
-1. "Lấy" và "bỏ tên" là hai chuyện khác nhau. Ở vào chỗ của B, một người trung thực sẽ làm gì?
+1. "Lấy" và "bỏ tên" là hai chuyện khác nhau. Thay cho việc mà B kể, một người trung thực sẽ làm gì?
 3. Ngày nay dụng cụ ấy mang tên ai?
 :::
 

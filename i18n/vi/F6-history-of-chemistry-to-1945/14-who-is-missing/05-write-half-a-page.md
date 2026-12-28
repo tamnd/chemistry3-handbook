@@ -36,7 +36,7 @@ Thật là một câu chuyện. Một người phụ nữ, một cái hộp bị
 
 *Chính cái hộp nói gì?* Năm 2015, hai nhà hoá học ở Zurich viết về cuộc tìm kiếm của họ trong bộ sưu tập cũ. Các lọ vẫn còn đó, bên trong là các tinh thể của bà. Họ tìm loại tinh thể mang bằng chứng, và ngoài hai tinh thể đã được công bố trước đó thì họ không thấy tinh thể nào. Họ viết rằng những tinh thể như thế chỉ hiếm khi mới có [@blacqueberke2015].
 
-Và trong cũng bài báo ấy còn có thêm. Năm 1902 và năm 1904, hai học trò khác của Werner, Ernst Zinggeler và Paul Larisch, đã cầm chính thứ ấy trong tay. Bằng hai cách khác nhau, mỗi người đã tách riêng được một trong hai dạng gương, mà không ai thấy ra điều đó có nghĩa gì [@blacqueberke2015].
+Chính bài báo ấy còn kể thêm. Năm 1902 và năm 1904, hai học trò khác của Werner, Ernst Zinggeler và Paul Larisch, đã cầm chính thứ ấy trong tay. Bằng hai cách khác nhau, mỗi người đã tách riêng được một trong hai dạng gương, mà không ai thấy ra điều đó có nghĩa gì [@blacqueberke2015].
 
 ::: example ex:wim-humphrey-test (Câu chuyện còn lại gì?)
 *Lời khẳng định:* Edith Humphrey đã có bằng chứng năm 1901, và người ta đã bỏ qua bà.
