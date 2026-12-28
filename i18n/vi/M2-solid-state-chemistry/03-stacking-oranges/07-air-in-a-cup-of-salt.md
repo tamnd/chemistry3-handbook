@@ -22,7 +22,7 @@ Nửa giờ là đủ. Một người lớn có mặt từ đầu đến cuối.
 
 ::: safety
 
-- **Chừng ấy muối là nguy hiểm với trẻ em.** 125 g trông vô hại, mà vài thìa muối đã có thể làm một em nhỏ bị nặng. Người lớn lấy muối ra khỏi gói, cân muối, rồi cất gói lên cao trước khi bắt đầu. Trong phòng không có trẻ dưới sáu tuổi và không có con vật nào.
+- **Chừng ấy muối là nguy hiểm với trẻ em.** 125 g trông vô hại, mà vài thìa muối đã có thể làm một em nhỏ ốm nặng. Người lớn lấy muối ra khỏi gói, cân muối, rồi cất gói lên cao trước khi bắt đầu. Trong phòng không có trẻ dưới sáu tuổi và không có con vật nào.
 - **Không ai nếm thứ gì.** Muối trong cốc không còn là đồ ăn, và cái cốc này không phải để uống. Hãy ghi lên cốc: "THÍ NGHIỆM, không ăn, không uống".
 - **Nếu một em nhỏ đã ăn một thìa muối hoặc uống nước muối:** gọi trung tâm chống độc ngay, kể cả khi em thấy bình thường. Không gây nôn cho em [@poisoncontrolfirstaid2026]. Nếu gọi mà người ấy không tỉnh, không thở được hoặc lên cơn co giật, hãy gọi số cấp cứu.
 - **Muối vào mắt:** rửa ngay dưới vòi nước chảy trong 15 đến 20 phút, và gọi trung tâm chống độc [@poisoncontrol2026].

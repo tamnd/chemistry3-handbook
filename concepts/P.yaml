@@ -2987,7 +2987,7 @@
   term:
     en: radiometric dating
     vi: định tuổi bằng phóng xạ
-  home: P10/07-reading-old-things
+  home: P10/07-reading-old-things/01-what-starts-the-clock
   prerequisites: [decay-constant]
 - id: radiocarbon-age
   term:
@@ -2995,7 +2995,7 @@
     vi: tuổi carbon phóng xạ
   forms:
     en: [radiocarbon ages]
-  home: P10/07-reading-old-things
+  home: P10/07-reading-old-things/02-a-count-becomes-a-radiocarbon-age
   prerequisites: [radiometric-dating]
 - id: radiocarbon-calibration
   term:
@@ -3003,7 +3003,7 @@
     vi: hiệu chỉnh carbon phóng xạ
   forms:
     en: [radiocarbon calibrations]
-  home: P10/07-reading-old-things
+  home: P10/07-reading-old-things/03-the-curve
   prerequisites: [radiocarbon-age, counting-statistics]
 - id: carrier
   term:
@@ -3035,7 +3035,7 @@
     vi: phản ứng hạt nhân
   forms:
     en: [nuclear reactions]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/01-the-first-new-nuclei
   prerequisites: [nuclide, nuclear-binding-energy]
 - id: nuclear-cross-section
   term:
@@ -3043,7 +3043,7 @@
     vi: tiết diện hạt nhân
   forms:
     en: [nuclear cross-sections]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/02-hits-are-rare
   prerequisites: [nuclear-reaction]
 - id: nuclear-isomer
   term:
@@ -3051,7 +3051,7 @@
     vi: đồng phân hạt nhân
   forms:
     en: [nuclear isomers]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/04-a-cow-for-technetium
   prerequisites: [nuclide]
 - id: radionuclide-generator
   term:
@@ -3059,7 +3059,7 @@
     vi: máy phát nuclit phóng xạ
   forms:
     en: [radionuclide generators]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/04-a-cow-for-technetium
   prerequisites: [decay-chain, nuclear-isomer]
 - id: nuclear-fission
   term:

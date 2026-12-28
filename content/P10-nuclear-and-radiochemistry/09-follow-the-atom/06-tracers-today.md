@@ -22,7 +22,7 @@ And see what no balance could have told: the soil is a *large pool*. @eq:fol-poo
 
 A closed steel vessel stands in a factory, with a pipe in and a pipe out. Is the whole of it stirred, or is there a corner in which the stuff stands still? You cannot look in. A mark that sends out gamma rays can be heard through the steel. A pulse of it goes in with the stream, and a counter outside at the exit writes a curve.
 
-The curve is read as in Volume T6: it is the distribution of the times that the parts of the stream spend inside (@def:rtd-distribution). If the mark comes out too early, a part of the vessel takes no part (@def:rtd-dead-zone). A review tells of one vessel in which about a *fourth* of the room was such a dead corner when the stream was slow, and of another in which three fifths of the tubes were blocked [@othman2014]. Both were found from outside, while the plant was running.
+The curve is read as in Volume T6: it is the distribution of the times that the parts of the stream spend inside (@def:rtd-distribution). If the mark comes out too early, a part of the vessel takes no part (@def:rtd-dead-zone). A review tells of one vessel in which about a *fourth* of the room was such a dead corner when the stream was slow, and of another, a reactor, that was fouled to 60 percent, so that the stream had split into parts [@othman2014]. Both were found from outside, while the plant was running.
 
 This is the one job of our four where a radioactive mark is hard to replace. A dye would do as well in glass, and nobody sees a dye through steel.
 
@@ -38,7 +38,7 @@ A second case has two marks at once. Water is marked with deuterium *and* with o
 
 Coal, oil and gas are so old that all of their carbon-14 is gone. So the carbon dioxide from a motor has *no* mark, while that of the air has a little. Where many cars drive, the air has a smaller share of carbon-14, and so has the grass that grows there. This is a tracer turned round: the *missing* mark tells.
 
-In 2020, when people in New Zealand had to stay at home, a group asked them to cut a little grass near their houses and send it in. From 17 places in five cities it came out that the carbon dioxide of the traffic had gone down by 75 ± 3 percent in the strictest weeks [@turnbull2022]. No counter at the roadside had been set up beforehand. The grass had written it down.
+In 2020, when people in New Zealand had to stay at home, a group asked them to cut a little grass near their houses and send it in. From 17 places in five cities it came out that the carbon dioxide of the traffic had gone down by 75 ± 3 percent in the strictest weeks [@turnbull2022]. The counters for cars on the roads of four of the cities stood at other places. On the mean they gave the same 75 percent. Where no counter stood, the grass had written it down.
 
 ## Marks that never click {#sec:fol-without-clicks}
 

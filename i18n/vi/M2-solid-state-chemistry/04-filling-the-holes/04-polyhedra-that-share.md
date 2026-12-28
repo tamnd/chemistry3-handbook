@@ -68,7 +68,7 @@ Hình vẽ này cũng cho công thức. Bạn đếm như trong một ô mạng,
 
 *Mỗi đỉnh thuộc về sáu khối.* Khối bát diện có riêng $6\cdot\frac16 = 1$ đỉnh. Công thức là MX, và đó là muối.
 
-*Kiểm tra bằng các điện tích.* Re⁶⁺ và 3 O²⁻, Ti⁴⁺ và 2 O²⁻, Na⁺ và Cl⁻. Mọi tổng đều bằng không.
+*Kiểm tra bằng các điện tích.* Re⁶⁺ và 3 O²⁻, Ti⁴⁺ và 2 O²⁻, Na⁺ và Cl⁻. Mọi tổng đều bằng 0.
 :::
 
 ::: figure fig:hol-count-the-shares {fig=m2-04-count-the-shares width=1}

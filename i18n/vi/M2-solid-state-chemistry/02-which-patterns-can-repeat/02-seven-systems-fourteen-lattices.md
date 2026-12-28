@@ -50,7 +50,7 @@ Cả hai ô mạng đều có ba cạnh bằng nhau và ba góc vuông. Bên tr�
 
 Cái hộp bên phải là một khối lập phương hoàn hảo. Nhưng hãy quay tinh thể đi một phần tư vòng: phân tử nào cũng chỉ sang hướng khác. Ai cũng thấy là bạn đã quay. Vậy ở đây không có trục bậc 4, cũng không có trục bậc 3 hay bậc 2, và tinh thể thuộc hệ tam tà. Khối lập phương ở đây chỉ là chuyện tình cờ của các cạnh.
 
-Đó có phải chỉ là trò chơi trên giấy không? Không. Một muối phosphate (photphat) của sodium, potassium (kali) và zinc, $\mathrm{NaKZnP_2O_7}$, có ô mạng với ba góc vuông. Cứ nhìn cái hộp thì nó phải thuộc hệ trực thoi. Nhưng các nguyên tử của nó chỉ cho phép một phương bậc 2, nên nó thuộc hệ đơn tà [@casas2026]. Bài báo nhắc đến tinh thể này đi gom những ý nghĩ sai về tinh thể, và nó gặp ý nghĩ này cả trong những sách dạy về tinh thể học. Quy tắc ấy không sai vì nó hay hỏng. Nó sai vì nó hỏi cái hộp thay vì hỏi tinh thể.
+Đó có phải chỉ là trò chơi trên giấy không? Không. Một muối phosphate (photphat) của sodium, potassium (kali) và kẽm, $\mathrm{NaKZnP_2O_7}$, có ô mạng với ba góc vuông. Cứ nhìn cái hộp thì nó phải thuộc hệ trực thoi. Nhưng các nguyên tử của nó chỉ cho phép một phương bậc 2, nên nó thuộc hệ đơn tà [@casas2026]. Bài báo nhắc đến tinh thể này đi gom những ý nghĩ sai về tinh thể, và nó gặp ý nghĩ này cả trong những sách dạy về tinh thể học. Quy tắc ấy không sai vì nó hay hỏng. Nó sai vì nó hỏi cái hộp thay vì hỏi tinh thể.
 
 Vậy thứ tự công việc là thế này. *Trước hết là các phép, rồi đến hệ, rồi đến ô mạng.* Khi một cuốn sách nói "hệ lập phương, vì $a=b=c$", bạn hãy đảo câu ấy lại: $a=b=c$, vì nó thuộc hệ lập phương.
 

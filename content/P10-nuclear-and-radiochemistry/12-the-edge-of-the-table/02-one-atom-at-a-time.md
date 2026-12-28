@@ -76,7 +76,7 @@ Six questions that chemists ask of a new element. Three of them have an answer f
 
 *Which molecule is it?* Until a short time ago nobody could answer this. One saw an atom arrive, and what hung on it had to be guessed. In 2025 a group reported molecules of nobelium, element 102, that they had weighed one by one [@pore2025]. The mass says what is on the atom.
 
-And who tells us that the atom was there at all? The atom does, when it dies. Its decay sends out an alpha particle. The energy, the time and the clicks that follow at the same place tell together which nucleus it was (@sec:edg-decay-tells). This is the last thing the atom does, and it is the only thing that we see.
+And who tells us that the atom was there at all? The atom does, when it dies. Its decay sends out an alpha particle with an energy that few other nuclei have, and what follows it fits too (@sec:edg-decay-tells). This is the last thing the atom does, and it is the only thing that we see.
 
 ::: check chk:edg-one-atom
 1. @fig:edg-check-one lists six words. Which of them make sense for a single atom?

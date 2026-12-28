@@ -2,7 +2,7 @@
 title: The Edge of the Table
 ---
 
-A flat channel, no wider than a finger, is lined with gold. It is as warm as a room at one end and colder than any winter at the other. Into this channel comes a gas, and in the gas there is, now and then, a single atom of element 114. It flies along, touches the gold, leaves it again, touches it once more. Somewhere it stays, and a moment later it is gone. All that is left is a click, and another click from the same place.
+A flat channel, about as wide as a fingernail, is lined with gold. It is as warm as a room at one end and colder than any winter at the other. Into this channel comes a gas, and in the gas there is, now and then, a single atom of element 114. It flies along, touches the gold, leaves it again, touches it once more. Somewhere it stays, and a moment later it is gone. All that is left is a click, and another click from the same place.
 
 In three long runs with this channel people counted eight such atoms. Not eight grams. Eight.
 
@@ -10,7 +10,7 @@ In three long runs with this channel people counted eight such atoms. Not eight 
 All the flerovium of three runs in one picture. Each mark is one atom [@yakushev2022]. The order is right, and the distances between the marks are drawn by us.
 :::
 
-Element 114 is called flerovium. In the table it stands below lead. Is it a metal like lead? Or has it, as some people calculated long ago, more of a noble gas? For every other element we would take a piece, look at it, hit it with a hammer and warm it. Here nobody has a piece. Nobody ever had one, and each atom lives for about two seconds. *How can eight clicks say anything about the chemistry of an element?*
+Element 114 is called flerovium. In the table it stands below lead. Is it a metal like lead? Or has it, as some people calculated long ago, more of a noble gas? For most other elements we would take a piece, look at it, hit it with a hammer and warm it. Here nobody has a piece. Nobody ever had one, and each atom lives for about two seconds. *How can eight clicks say anything about the chemistry of an element?*
 
 They can. What they say is less than a headline makes of it, and more than you may expect. This chapter follows one atom along the channel and asks at each step what we know, what we computed, and what we would like to believe. It is the smallest number of atoms that this volume counts, and so the question of the volume is at its sharpest here: how many atoms, and how do we know?
 
