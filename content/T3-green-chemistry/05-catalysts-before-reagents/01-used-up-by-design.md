@@ -61,7 +61,7 @@ You can find the waste of a reagent before you see any equation. Ask how it was 
 Eight reagents, what one wants from them, and the partner that is left. The mass is the reagent for one mole of the product, when each molecule needs one pair of electrons or one pair of hydrogen atoms.
 :::
 
-Read the last column from top to bottom. Hydrogen leaves nothing. It has no partner. Oxygen leaves water, and sometimes not even this, when both of its atoms end in the product. Peroxide leaves water too, twice as much. All the others leave a salt or an oxide. This is why the two gases of the list are the dream of every chemist who counts kilograms, and why so much of the history of catalysts is the history of teaching these two gases to work.
+Read the last column from top to bottom. Hydrogen leaves nothing. It has no partner. Oxygen leaves water, and sometimes not even this, when both of its atoms end in the product. Peroxide leaves water too, twice as much. All the others leave a salt or an oxide. One of them is manganese dioxide, MnO₂, which is harmful when one swallows or breathes it. This is why the two gases of the list are the dream of every chemist who counts kilograms, and why so much of the history of catalysts is the history of teaching these two gases to work.
 
 ::: example ex:cbr-hydride-or-hydrogen (The way back)
 Now C₈H₈O shall become C₈H₁₀O again. It needs two atoms of hydrogen. They can come from sodium borohydride, NaBH₄ (gives off a burning gas with water, toxic, burns the skin), or from hydrogen itself (burns easily).
