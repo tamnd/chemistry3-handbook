@@ -2,7 +2,7 @@
 # degrees, which is a rule of thumb. The still picture is figs/T3/t3-08-dgr-river-after-five-days.py.
 inputs:
   - key: half
-    label: {en: "Half-life at 20 °C, in days", vi: "Thời gian bán huỷ ở 20 °C, tính bằng ngày"}
+    label: {en: "Half-life at 20 °C, in days", vi: "Chu kì bán huỷ ở 20 °C, tính bằng ngày"}
     min: 1
     max: 180
     step: 1
@@ -15,7 +15,7 @@ inputs:
     start: 10
 readout:
   - key: now
-    label: {en: "Half-life in this water, in days", vi: "Thời gian bán huỷ trong nước này, tính bằng ngày"}
+    label: {en: "Half-life in this water, in days", vi: "Chu kì bán huỷ trong nước này, tính bằng ngày"}
     digits: 1
   - key: sea
     label: {en: "Percent left at the sea", vi: "Phần trăm còn lại khi ra tới biển"}

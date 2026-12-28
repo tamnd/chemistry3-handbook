@@ -88,7 +88,7 @@ Think of a tub with a hole. Each day the same amount runs in. The more is in the
 
 ::: theorem thm:dgr-store-at-the-end (The store in the end) {lean="none: a balance of one box; the limit is a short calculation"}
 A substance goes into a place at the steady rate $a$, and in this place it has the half-life $t_{1/2}$. Then the store rises to
-$$ S_\infty = \frac{a\, t_{1/2}}{\ln 2} \approx 1.44\, a\, t_{1/2}, $$ {#eq:dgr-store-end}
+$$ S_\infty = \frac{a\, t_{1/2}}{\ln 2} \approx \qty{1.44}{}\, a\, t_{1/2}, $$ {#eq:dgr-store-end}
 whatever was there at the start. After $n$ half-lives an empty store is full to the share $1 - (1/2)^n$.
 :::
 
