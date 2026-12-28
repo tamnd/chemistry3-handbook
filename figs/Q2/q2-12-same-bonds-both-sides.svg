@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure q2-12-same-bonds-both-sides from figs/Q2/q2-12-same-bonds-both-sides.py, function chart; fig:err-same-bonds -->
-<metadata id="m3-figure">{"name": "q2-12-same-bonds-both-sides", "source": "figs/Q2/q2-12-same-bonds-both-sides.py", "function": "chart", "labels": ["fig:err-same-bonds"], "sha256": "529782759d0b340857ea71b7fda14c453c360c9505c78740a3167e54678c283e", "kind": "molecule-3d", "alt": "Methanol and ethane on the left of an arrow, ethanol and methane on the right. Below, a small table counts the bonds: one C-C, one C-O, one O-H and nine C-H on each side."}</metadata>
+<metadata id="m3-figure">{"name": "q2-12-same-bonds-both-sides", "source": "figs/Q2/q2-12-same-bonds-both-sides.py", "function": "chart", "labels": ["fig:err-same-bonds"], "sha256": "ef621cbf0e10b79245e8f4f0ceff3dedef49c155e0099d9d83c108eaba7e7362", "kind": "molecule-3d", "alt": "Methanol and ethane on the left of an arrow, ethanol and methane on the right. Below, a small table counts the bonds: one C-C, one C-O, one O-H and nine C-H on each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

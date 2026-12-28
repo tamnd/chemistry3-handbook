@@ -35,10 +35,6 @@ $$ \tilde\nu_\text{band} = \tilde\nu_\mathrm{e} - 2\,\tilde\nu_\mathrm{e}x_\math
 
 Your program computes the curvature at the bottom of the valley and treats the bond as a perfect spring. So its number belongs beside 2170, and beside 2143 it looks worse, or better, than it is. The gap between the two judges is 27 cm⁻¹, and no method has caused it.
 
-::: figure fig:err-band-or-wave {fig=q2-12-band-or-wave width=1}
-One bond, two references. The computed number is the shake of a perfect spring. Beside the band of the spectrum its error has another size than beside the measured value for the same quantity. {{COWAVE}}
-:::
-
 You have seen other pairs of this kind. The energy $E$ with the nuclei at rest is not the heat of a reaction at 298 K. The length at the lowest point is not the mean length of a turning molecule. A Gibbs energy in the gas is not one in water. Each time the two have the same unit, and nothing in the output warns you.
 
 ::: law law:err-same-thing (Compare like with like) {lean="none: a rule for work and not a statement of mathematics"}

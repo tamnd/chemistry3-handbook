@@ -71,41 +71,27 @@ Rule 6 is the price. The small molecules must have good measured values, because
 
 ## Three ways to one heat {#sec:err-three-ways}
 
-Now we test it. We want one number for ethanol: its energy, with the nuclei at rest. There are three ways to compute it.
+We want one number for ethanol: its energy, with the nuclei at rest. There are three ways to compute it.
 
 - *From the atoms:* $\ce{C2H5OH -> 2 C + 6 H + O}$. All eight bonds break, and nothing cancels.
 - *From two gases:* $\ce{2 CO + 4 H2 -> C2H5OH + H2O}$. Carbon monoxide is a toxic gas [@nhscarbonmonoxide2025], and here it is a formula. Electron pairs stay pairs, but strong bonds become other ones.
 - *With equal bonds:* $\ce{CH3OH + C2H6 -> C2H5OH + CH4}$.
 
-The reference has 3394.2, −363.1 and −21.3 kJ/mol for the three, from the set W4-11 [@karton2011]. If a method were perfect, each way would give the right energy of ethanol. Here are the errors of real ones, computed by us with shapes from the same set.
+The reference has 3394.2, −363.1 and −21.3 kJ/mol for the three, from the set W4-11 [@karton2011]. If a method were perfect, each way would give the right energy of ethanol. Before you read on, put the three in order. In which one will a poor method do the least harm?
 
-| Method and set | From the atoms | From two gases | With equal bonds |
-| --- | ---: | ---: | ---: |
-{{THREEROWS}}
+Count what is new on the right side. In the first way all eight bonds of ethanol are gone, and an error in the energy of a bond is made eight times with the same sign. In the second way there are as many electron pairs as before, but the bond of carbon monoxide and those of hydrogen have become $\ce{C-H}$, $\ce{C-C}$, $\ce{C-O}$ and $\ce{O-H}$ bonds. A method that is wrong for one kind in another way than for the next one shows it here. In the third way each bond finds its partner on the other side. Only the neighbours are different.
 
-::: figure fig:err-three-ways {fig=q2-12-three-ways-to-one-heat width=1}
-{{THREECAP}}
+::: remark rem:err-to-come (Numbers that are still to come)
+Our own runs for these three reactions, and for twelve more, have not ended yet. When they have, a table will show here the errors of several methods for each of the three ways. A graph in @sec:err-that-grow will show how an error grows with the number of atoms, and @sec:err-alanine-bar will get its error bar. Until then you find no number of ours at these places, and we put nothing into them. The order that we have argued for is an expectation, and the table will test it.
 :::
 
-{{THREEREAD}}
-
-There is a trap in this success. The reaction with equal bonds asks little of the method. Its whole energy is 21 kJ/mol, and a method that says "zero" is wrong by only 21. All the chemistry has gone into the measured heats of the other three molecules. That is fine, as long as you say it.
+There is a trap in the third way. The reaction with equal bonds asks little of the method. Its whole energy is 21 kJ/mol, and a method that says "zero" is wrong by only 21. All the chemistry has gone into the measured heats of the other three molecules. That is fine, as long as you say it.
 
 ## Errors that grow {#sec:err-that-grow}
 
 Take the way from the atoms again and make the molecule longer. Each new $\ce{CH2}$ group brings two $\ce{C-H}$ bonds and one $\ce{C-C}$ bond, and the method makes its small error once more.
 
-::: figure fig:err-per-molecule {fig=q2-12-error-per-molecule-or-atom width=1}
-{{PERCAP}}
-:::
-
-{{PERREAD}}
-
 So a mean absolute error for energies of this kind depends on the size of the molecules in the list. In the study of @sec:err-tell-a-friend the errors grow with the number of atoms, and the authors therefore also give them for each atom [@pernot2018]. If your molecule is three times as large as those of the list, do not expect the error of the list.
-
-::: example ex:err-fifteen (Fifteen reactions, sorted)
-{{FIFTEEN}}
-:::
 
 ## Right by luck {#sec:err-luck}
 

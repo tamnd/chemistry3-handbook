@@ -10,7 +10,7 @@ The stories of @sec:err-one-line and @sec:err-wrong-name are from the paper of t
 
 The table of five functionals is from a paper on the statistics of errors [@pernot2018]. We changed kcal/mol to kJ/mol and rounded.
 
-The energies in @sec:err-three-ways and @sec:err-that-grow are from our own runs with PySCF [@sun2026], and their reference is the set W4-11 [@karton2011]. The two methods of @fig:err-two-heaps, the method that doubles everything, and the tables of the problems are invented, and it says so beside each one.
+The three reference energies in @sec:err-three-ways are from the set W4-11 [@karton2011]. Our own runs for these reactions, with the program PySCF [@sun2026], and those for the error bar of alanine have not ended, and @rem:err-to-come says what will come from them. The two methods of @fig:err-two-heaps, the method that doubles everything, and the tables of the problems are invented, and it says so beside each one.
 
 ## History
 

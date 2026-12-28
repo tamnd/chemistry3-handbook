@@ -12,5 +12,5 @@ def chart(c):
     for x in (3.1, 10.75):
         c.text((x, 6.2), "+", gap=0)
     c.arrow((6.0, 6.2), (7.1, 6.2), color="ink", width=1.4)
-    b = [["bonds", "C–C", "C–O", "O–H", "C–H"], ["left side", "1", "1", "1", "3 + 6 = 9"], ["right side", "1", "1", "1", "5 + 4 = 9"]]
+    b = [["bonds", "C\u2013C", "C\u2013O", "O\u2013H", "C\u2013H"], ["left side", "1", "1", "1", "3 + 6 = 9"], ["right side", "1", "1", "1", "5 + 4 = 9"]]
     table(c, 2.0, 3.4, (2.8, 1.5, 1.5, 1.5, 2.4), b, h=0.85, lines_at=(2,))
