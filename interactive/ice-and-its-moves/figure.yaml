@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: mirror
-    label: {en: "First a mirror through the axis (0 no, 1 yes)", vi: "Trước hết soi gương qua trục (0 không, 1 có)"}
+    label: {en: "First a mirror through the axis (0 no, 1 yes)", vi: "Trước hết làm phép gương qua trục (0 không, 1 có)"}
     min: 0
     max: 1
     step: 1
@@ -15,29 +15,29 @@ inputs:
     step: 10
     start: 60
   - key: up
-    label: {en: "Push it along the axis, percent of c", vi: "Đẩy nó dọc trục, phần trăm của c"}
+    label: {en: "Push it along the axis, percent of c", vi: "Đẩy nó dọc theo trục, phần trăm của c"}
     min: 0
     max: 100
     step: 5
     start: 0
   - key: turn
-    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
     min: -180
     max: 180
     step: 5
     start: 20
   - key: tilt
-    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
     min: -90
     max: 90
     step: 5
     start: 20
 readout:
   - key: push
-    label: {en: "Push, Å", vi: "Đẩy, Å"}
+    label: {en: "Push, Å", vi: "Phép đẩy, Å"}
     digits: 2
   - key: gap
-    label: {en: "Largest distance of a ring from an atom, Å", vi: "Khoảng cách lớn nhất từ một vòng đến một nguyên tử, Å"}
+    label: {en: "Largest distance of a ring from an atom, Å", vi: "Một vòng cách nguyên tử xa nhất là bao nhiêu, Å"}
     digits: 2
 say:
   start:
@@ -45,10 +45,10 @@ say:
     vi: "Các vòng nằm quanh các nguyên tử oxygen. Hãy quay chúng 60 độ."
   fits:
     en: "Each ring lies round an atom. This is a move of ice."
-    vi: "Mỗi vòng nằm quanh một nguyên tử. Đây là một phép của băng."
+    vi: "Mỗi vòng nằm quanh một nguyên tử. Đây là một phép của nước đá."
   needs:
     en: "The rings stand at the right side of the axis, but at a wrong height. Half of c is missing."
-    vi: "Các vòng đã đứng đúng phía quanh trục, nhưng sai độ cao. Còn thiếu một nửa c."
+    vi: "Các vòng đứng đúng phía của trục, nhưng sai độ cao. Còn thiếu nửa c."
   wrong:
     en: "The rings do not fit."
     vi: "Các vòng không khớp."

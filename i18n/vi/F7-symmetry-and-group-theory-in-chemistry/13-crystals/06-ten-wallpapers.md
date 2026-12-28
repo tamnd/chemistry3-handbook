@@ -18,7 +18,7 @@ Bạn cần một điện thoại hoặc máy ảnh, hoặc chỉ một cây bú
 
 Bạn đọc nhỏ tuổi làm bài này cùng một người lớn.
 
-- **Ngoài phố.** Hãy đứng yên khi bạn nhìn một hình mẫu hoặc chụp ảnh, và đứng xa lòng đường, xa đường ray xe điện và đường xe đạp. Không ai vừa đi vừa nhìn màn hình.
+- **Ngoài phố.** Hãy đứng yên khi bạn nhìn một hình mẫu hoặc chụp ảnh, và đứng xa chỗ xe chạy, xa ray xe điện và làn xe đạp. Không ai vừa đi vừa nhìn màn hình.
 - **Người khác.** Hãy chụp sàn, tường, vải và giấy. Đừng chụp người, đừng chụp cửa sổ nhà người khác, và đừng chụp ở những nơi không cho phép chụp ảnh. Nếu không chắc, hãy hỏi, hoặc vẽ hình mẫu bằng tay.
 - **Ở nguyên dưới đất.** Hình mẫu nào ở trên cao thì đứng dưới mà nhìn. Không ai trèo lên vì nó.
 - **Trẻ nhỏ và vật nuôi.** Ở nhà, không để trẻ dưới sáu tuổi và con vật nào ở gần giấy mỏng và bút chì.
@@ -43,7 +43,7 @@ Bạn đọc nhỏ tuổi làm bài này cùng một người lớn.
 5. In ảnh ra, hoặc mở nó trên một màn hình nằm phẳng. Đặt giấy mỏng lên trên, rồi đồ lại vài phần và một điểm rõ ràng.
 6. Trượt tờ giấy mỏng, không quay nó, cho đến khi tất cả lại khớp. Vẽ một mũi tên. Tìm một mũi tên thứ hai theo hướng khác. Đó là mạng của bạn.
 7. Trở lại chỗ ban đầu, rồi quay tờ giấy mỏng quanh những điểm khác nhau. Phép quay lớn nhất nào khớp?
-8. Lật tờ giấy mỏng lại. Bây giờ nó có khớp không? Nếu nó khớp khi đường gấp nằm đúng chỗ, bạn có một gương. Nếu phải trượt dọc theo đường ấy nó mới khớp, bạn có một phép trượt gương.
+8. Lật tờ giấy mỏng lại. Bây giờ nó có khớp không? Nếu nó khớp khi nếp gấp nằm đúng chỗ, bạn có một gương. Nếu phải trượt dọc theo nếp ấy nó mới khớp, bạn có một phép trượt gương.
 9. Đi theo cái khoá đến cái tên.
 
 **Vẽ một hình mẫu mà bạn không tìm thấy.**
@@ -60,6 +60,6 @@ Một hàng của tờ ghi, điền cho một bức tường gạch. Tờ giấy
 
 **Một cái tên chắc đến đâu?** Hãy đưa từng hình mẫu cho một người thứ hai chưa xem câu trả lời của bạn. Đếm xem trong mười hình, hai người giống nhau ở bao nhiêu hình. Ở chỗ khác nhau, hãy xem lại phép quay lớn nhất trước. Trong một hình mẫu làm bằng tay có những chỗ lệch nhỏ, phép quay 180° rất dễ bị bỏ sót.
 
-**Không được như thế?** Nếu không bước nào khớp thì ảnh đã bị chụp nghiêng, và hình vuông đã thành hình khác. Hãy chụp lại từ chính diện. Nếu cái khoá dẫn đến hai tên cho một hình mẫu thì giữa chừng bạn đã đổi ý về màu. Nếu một bước có vẻ gần khớp mà chưa hẳn, hãy nhìn một mảnh lớn hơn: bước thật có thể dài gấp đôi.
+**Chưa được à?** Nếu không bước nào khớp thì ảnh đã bị chụp nghiêng, và hình vuông đã thành hình khác. Hãy chụp lại từ chính diện. Nếu cái khoá dẫn đến hai tên cho một hình mẫu thì giữa chừng bạn đã đổi ý về màu. Nếu một bước có vẻ gần khớp mà chưa hẳn, hãy nhìn một mảnh lớn hơn: bước thật có thể dài gấp đôi.
 
 **Đổi một thứ.** Hãy làm lại mười hình ấy với lựa chọn ngược lại về màu. Bao nhiêu cái tên thay đổi? Nếu bạn bỏ màu đi, một hình mẫu có thể được thêm phép chứ không bao giờ mất phép nào. Vì sao?

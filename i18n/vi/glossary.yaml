@@ -5613,6 +5613,21 @@ entries:
     home: F7
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: crystal class
+    vi: lớp tinh thể
+    home: F7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: glide
+    vi: phép trượt gương
+    home: F7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: motif
+    vi: hoạ tiết
+    home: F7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # I3 Organometallic Chemistry
   - en: 18-electron rule
     vi: quy tắc 18 electron
