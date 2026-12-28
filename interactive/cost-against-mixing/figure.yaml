@@ -43,8 +43,8 @@ checks:
   - in: {x: 0, t: 1000}
     out: {cost: 0, gain: 0, sum: 0, say: none}
   - in: {x: 10, t: 1000}
-    out: {cost: 2.045489, gain: 2.08076428, sum: -0.0352752886, say: many}
+    out: {cost: 2.045488996, gain: 2.080764284555, sum: -0.03527528855523, say: many}
   - in: {x: 4.6, t: 1000}
-    out: {cost: 0.940924938, gain: 1.01655084, sum: -0.0756259022, say: low}
+    out: {cost: 0.94092493816, gain: 1.016550840405, sum: -0.07562590224463, say: low}
   - in: {x: 14, t: 900}
-    out: {cost: 2.86368459, gain: 2.55126341, sum: 0.312421181, say: loss}
+    out: {cost: 2.8636845944, gain: 2.551263413247, sum: 0.3124211811526, say: loss}
