@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure m3-13-load-and-life from figs/M3/m3-13-load-and-life.py, function views; fig:tir-load-and-life -->
-<metadata id="m3-figure">{"name": "m3-13-load-and-life", "source": "figs/M3/m3-13-load-and-life.py", "function": "views", "labels": ["fig:tir-load-and-life"], "sha256": "e4c84d93484584b567198ec5ea2f38d4514e286ae3df05ac0a23277594432059", "kind": "graph", "alt": "The two fitted lines of the fatigue curves. A level line at 200 megapascals meets the line of the aluminium alloy at 419,000 loads. The line of the steel stays above 200 megapascals everywhere in the picture. A panel gives the two answers: 419,000 loads for the aluminium alloy, and no number for the steel, because no steel bar was tested so low."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-load-and-life", "source": "figs/M3/m3-13-load-and-life.py", "function": "views", "labels": ["fig:tir-load-and-life"], "sha256": "feebd050dcc7eb02ea76e5e7ad823880e9d12e8dd1bf50e5b985cdc8e00ef5ce", "kind": "graph", "alt": "The two fitted lines of the fatigue curves. A level line at 200 megapascals meets the line of the aluminium alloy at 419,000 loads. The line of the steel stays above 200 megapascals everywhere in the picture. A panel gives the two answers: 419,000 loads for the aluminium alloy, and no number for the steel, because no steel bar was tested so low."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

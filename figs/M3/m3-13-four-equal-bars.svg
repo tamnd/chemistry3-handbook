@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m3-13-four-equal-bars from figs/M3/m3-13-four-equal-bars.py, function views; fig:tir-four-equal-bars -->
-<metadata id="m3-figure">{"name": "m3-13-four-equal-bars", "source": "figs/M3/m3-13-four-equal-bars.py", "function": "views", "labels": ["fig:tir-four-equal-bars"], "sha256": "7ba0b04ff3d57799ea5e054bbda8394d102c20fd1e9b5520f049a733b47d1086", "kind": "graph", "alt": "Two rows of ten strokes over an axis with powers of ten. The bars of the alloy 24S-T3 lived from 73,000 to 180,000 loads. Seven of the ten bars of the alloy 75S-T6 lived less than 80,000 loads, two about 110,000, and one 361,800. A small triangle marks the mean of each row, 121,560 and 102,480 loads."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-four-equal-bars", "source": "figs/M3/m3-13-four-equal-bars.py", "function": "views", "labels": ["fig:tir-four-equal-bars"], "sha256": "f9354912839141a980b688c0f3dc807729006d89c43f7f9266b4d2ed97ab42bc", "kind": "graph", "alt": "Two rows of ten strokes over an axis with powers of ten. The bars of the alloy 24S-T3 lived from 73,000 to 180,000 loads. Seven of the ten bars of the alloy 75S-T6 lived less than 80,000 loads, two about 110,000, and one 361,800. A small triangle marks the mean of each row, 121,560 and 102,480 loads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

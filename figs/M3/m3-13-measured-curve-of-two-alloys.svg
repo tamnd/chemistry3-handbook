@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.95pt" height="247.37pt" viewBox="0 0 371.95 247.37">
 <!-- figure m3-13-measured-curve-of-two-alloys from figs/M3/m3-13-measured-curve-of-two-alloys.py, function views; fig:tir-measured-curve -->
-<metadata id="m3-figure">{"name": "m3-13-measured-curve-of-two-alloys", "source": "figs/M3/m3-13-measured-curve-of-two-alloys.py", "function": "views", "labels": ["fig:tir-measured-curve"], "sha256": "3a6f79c4ea2e4d2d6398eb67cc649a2832c2952c81f304bf83b0d1d227cc18b1", "kind": "graph", "alt": "Graph of the highest stress against the number of loads, both with powers of ten. Four points of the aluminium alloy 24S-T3 fall from 345 megapascals at 13,100 loads to 172 at 1.17 million. Five points of the steel SAE 4130 fall from 517 megapascals at 8,400 loads to 328 at 3.87 million. A straight line runs through each set, and that of the steel is less steep."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-measured-curve-of-two-alloys", "source": "figs/M3/m3-13-measured-curve-of-two-alloys.py", "function": "views", "labels": ["fig:tir-measured-curve"], "sha256": "5c08743d160ed305c82562a18adc9b1edce32bf04026541a8c4f8a10e9d0b818", "kind": "graph", "alt": "Graph of the highest stress against the number of loads, both with powers of ten. Four points of the aluminium alloy 24S-T3 fall from 345 megapascals at 13,100 loads to 172 at 1.17 million. Five points of the steel SAE 4130 fall from 517 megapascals at 8,400 loads to 328 at 3.87 million. A straight line runs through each set, and that of the steel is less steep."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

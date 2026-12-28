@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.49pt" height="248.67pt" viewBox="0 0 372.49 248.67">
 <!-- figure m3-13-corner-round-or-square from figs/M3/m3-13-corner-round-or-square.py, function views; fig:tir-corner-round-or-square -->
-<metadata id="m3-figure">{"name": "m3-13-corner-round-or-square", "source": "figs/M3/m3-13-corner-round-or-square.py", "function": "views", "labels": ["fig:tir-corner-round-or-square"], "sha256": "c2b59332171eb2672895e6a7d307fe933b2a616f36df6ca11f866864b7222e1b", "kind": "drawing", "alt": "Two plates with a window in the middle, pulled up and down, with lines of force that go round the window. Beside the round window the lines crowd at the left and the right side, and the highest stress is 3.0 times that of the plate. Beside the square window with rounded corners they crowd at the four corners, and the highest stress is 3.9 times that of the plate. Red points mark these places."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-corner-round-or-square", "source": "figs/M3/m3-13-corner-round-or-square.py", "function": "views", "labels": ["fig:tir-corner-round-or-square"], "sha256": "f7739755e375a0ff03f6cc92ee7651f73f6ee970961b47b29690523f26369970", "kind": "drawing", "alt": "Two plates with a window in the middle, pulled up and down, with lines of force that go round the window. Beside the round window the lines crowd at the left and the right side, and the highest stress is 3.0 times that of the plate. Beside the square window with rounded corners they crowd at the four corners, and the highest stress is 3.9 times that of the plate. Red points mark these places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

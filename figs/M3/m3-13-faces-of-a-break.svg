@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-13-faces-of-a-break from figs/M3/m3-13-faces-of-a-break.py, function views; fig:tir-faces-of-a-break -->
-<metadata id="m3-figure">{"name": "m3-13-faces-of-a-break", "source": "figs/M3/m3-13-faces-of-a-break.py", "function": "views", "labels": ["fig:tir-faces-of-a-break"], "sha256": "f6d68c41b8ad6669b3403cfcd732ede933aac98910b4f209b7e26102773fc221", "kind": "drawing", "alt": "Three round broken faces. The first, too much at once, is rough all over. The second, too often, has a smooth dark part with curves that begins at a red point at the lower edge, and a rough rest above. The third, too long and too hot, shows grains with dark gaps between them."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-faces-of-a-break", "source": "figs/M3/m3-13-faces-of-a-break.py", "function": "views", "labels": ["fig:tir-faces-of-a-break"], "sha256": "5e196e64af4f70e87dd6a4bedfc9029f0ea55f5b29e48fd792491b19b43d1c56", "kind": "drawing", "alt": "Three round broken faces. The first, too much at once, is rough all over. The second, too often, has a smooth dark part with curves that begins at a red point at the lower edge, and a rough rest above. The third, too long and too hot, shows grains with dark gaps between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

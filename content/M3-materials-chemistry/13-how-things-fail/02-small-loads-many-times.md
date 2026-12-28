@@ -70,7 +70,7 @@ For the aluminium alloy $1/b$ is 6.4, and $(1/0.9)^{6.4} = 1.97$. The bar lives 
 
 Read it the other way round, too. Somebody adds a second rack to a trailer, and each load becomes 10 percent higher. Half of the life is gone, and nobody sees it on the trailer.
 
-::: figure fig:tir-load-and-life {fig=m3-13-load-and-life width=1}
+::: figure fig:tir-load-and-life {fig=m3-13-load-and-life width=1 interactive=tir-load-and-life}
 Set the stress and read the life, for the two alloys of @fig:tir-measured-curve. In the printed book the picture stands at 200 MPa.
 :::
 

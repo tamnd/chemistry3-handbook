@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-13-three-views-tired-metal from figs/M3/m3-13-three-views-tired-metal.py, function views; fig:tir-three-views-tired-metal -->
-<metadata id="m3-figure">{"name": "m3-13-three-views-tired-metal", "source": "figs/M3/m3-13-three-views-tired-metal.py", "function": "views", "labels": ["fig:tir-three-views-tired-metal"], "sha256": "89ebbb845178236df8242dcf0dc89decec329ee6d873daa1183b8f4c384dbf19", "kind": "three-views", "alt": "Three panels. What the hand holds: an axle with two wheels that looks sound. What goes on inside: grains of a metal with a short red crack that starts at the surface and has small steps. What we compute: the stress falls slowly while the number of loads grows from one thousand to ten million, and a point marks where the axle is."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-three-views-tired-metal", "source": "figs/M3/m3-13-three-views-tired-metal.py", "function": "views", "labels": ["fig:tir-three-views-tired-metal"], "sha256": "3c893ae3b82ebe4062d91762e4c6f1c9f2a0552b5d6a1eeeed18a47cf547ee77", "kind": "three-views", "alt": "Three panels. What the hand holds: an axle with two wheels that looks sound. What goes on inside: grains of a metal with a short red crack that starts at the surface and has small steps. What we compute: the stress falls slowly while the number of loads grows from one thousand to ten million, and a point marks where the axle is."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m3-13-check-when-to-look from figs/M3/m3-13-check-when-to-look.py, function views; fig:tir-check-when-to-look -->
-<metadata id="m3-figure">{"name": "m3-13-check-when-to-look", "source": "figs/M3/m3-13-check-when-to-look.py", "function": "views", "labels": ["fig:tir-check-when-to-look"], "sha256": "266b811964b798485ffe78683748bbe44d330cc4dbbb5f55091a68f4c346dfe1", "kind": "graph", "alt": "Graph of the half length of a crack against the number of loads. The curve starts at 1.5 millimetres, reaches 2 millimetres at 60,000 loads, where a mark says surely found, and 20 millimetres at 210,000 loads, where a mark says too long."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-check-when-to-look", "source": "figs/M3/m3-13-check-when-to-look.py", "function": "views", "labels": ["fig:tir-check-when-to-look"], "sha256": "ecc3caa8404ea21fd636b92aafb98f4d5fe85fee6d159e9f79f1daf368294316", "kind": "graph", "alt": "Graph of the half length of a crack against the number of loads. The curve starts at 1.5 millimetres, reaches 2 millimetres at 60,000 loads, where a mark says surely found, and 20 millimetres at 210,000 loads, where a mark says too long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

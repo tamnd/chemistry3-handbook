@@ -12,7 +12,7 @@ Not every part is shaken. Some loads only hang there, day and night, always the 
 
 How does one see such a thing? In 1951 two researchers hung a load on a single crystal of lead at 28 °C and read its length again and again [@neurath1951]. With 2.75 kg it stretched a little and stood nearly still. With 3.25 kg it crept on by 2.2 millionths of its length each minute. With 3.5 kg it was more than ten times as fast, and it got faster while they watched. At −190 °C the creeping stopped.
 
-::: figure fig:tir-three-stages-of-creep {fig=m3-13-three-stages-of-creep width=1}
+::: figure fig:tir-three-stages-of-creep {fig=m3-13-three-stages-of-creep width=1 interactive=tir-three-stages-of-creep}
 Strain against time under one steady load. Slide the temperature. The model has three stages: slower and slower, steady, faster and faster. The printed book shows three temperatures.
 :::
 
@@ -90,10 +90,10 @@ For one stress $P$ is a fixed number, whether it is reached hot and fast or cool
 *Look back.* 62 K cooler, and the life is 88 times as long. 50 K hotter, and of six weeks not even two days remain. A furnace that runs "only a little hotter this winter" pays with years.
 :::
 
-Is the 20 a law of nature? Look at real bars. The figure shows 24 bars of a nickel alloy at three temperatures [@manson1959].
+Is the 20 a law of nature? Look at real bars. The figure shows 23 bars of a nickel alloy at three temperatures [@manson1959].
 
 ::: figure fig:tir-one-number-for-heat-and-time {fig=m3-13-one-number-for-heat-and-time width=1}
-Nimonic 80A, a nickel alloy. Left: stress against the time to break, at three temperatures. Right: the same 24 bars against the number of @eq:tir-larson. Measured [@manson1959].
+Nimonic 80A, a nickel alloy. Left: stress against the time to break, at three temperatures. Right: the same 23 bars against the number of @eq:tir-larson. Measured [@manson1959].
 :::
 
 Three curves become nearly one. Nearly: with 20 the points still scatter about a common line by 1.05 units of the old table, and with 15 only by 0.41. So the constant belongs to the alloy and has to be found from tests at several temperatures. The rule is a good servant between the measured points. It is a bad one far outside, because at another temperature another way of creeping may take over. The next section shows the same trap with a plastic.

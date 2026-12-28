@@ -229,3 +229,32 @@ def window_lines(c, x, y, width, height, r, e, n=14, colour="#1D4ED8", stroke=1.
             continue
         for sign in (-1, 1):
             c.path([(x + sign * u, y + v) for u, v in side], color=colour, width=stroke)
+
+
+def hours_to_break(kelvin, number=18400):
+    """The life of the invented bar of Section 13.4 by the rule of Larson and Miller with 20."""
+    return 10 ** (number / kelvin - 20)
+
+
+def creep_strain(hours, kelvin):
+    """The strain in percent of our model of three stages. Its form depends only on the share of the life that is used."""
+    u = hours / hours_to_break(kelvin)
+    return 0.3 + 0.8 * (1 - math.exp(-u / 0.05)) + 1.6 * u + 1.8 * u**10
+
+
+def blade(x, y, h=4.2):
+    """The outline of a blade of a turbine with its foot at (x, y): the blade first, then the foot."""
+    body = [(x - 0.62, y + 0.75), (x - 0.7, y + 1.6), (x - 0.62, y + h), (x + 0.45, y + h), (x + 0.6, y + 1.6), (x + 0.62, y + 0.75)]
+    foot = [(x - 0.95, y + 0.75), (x + 0.95, y + 0.75), (x + 0.95, y + 0.5), (x + 0.6, y + 0.35), (x + 0.75, y + 0.15), (x + 0.4, y), (x - 0.4, y), (x - 0.75, y + 0.15), (x - 0.6, y + 0.35), (x - 0.95, y + 0.5)]
+    return body, foot
+
+
+def cut_to(poly, border):
+    """The part of a grain inside a border that bulges outwards and runs against the clock or with it."""
+    turn = 1 if sum(p[0] * q[1] - q[0] * p[1] for p, q in zip(border, border[1:] + border[:1])) > 0 else -1
+    for p, q in zip(border, border[1:] + border[:1]):
+        a, b = turn * (q[1] - p[1]), turn * (p[0] - q[0])
+        poly = clip(poly, a, b, a * p[0] + b * p[1])
+        if len(poly) < 3:
+            return []
+    return poly

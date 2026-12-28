@@ -8,7 +8,7 @@ What happens inside the bar while the counter runs? For a long time nothing that
 
 Now one load comes. The crack opens, and the metal just in front of its end flows a little, for the stress there is above the yield strength. The end becomes round, and a strip of new surface appears. The load goes, and the crack closes. But the new surface does not grow together again. The crack is one step longer.
 
-::: figure fig:tir-each-load-one-step {fig=m3-13-each-load-one-step width=1}
+::: figure fig:tir-each-load-one-step {fig=m3-13-each-load-one-step width=1 interactive=tir-each-load-one-step}
 One crack and a counter of loads. Each load is like the one before, and so is the last. In the printed book four stages stand side by side. The crack is computed from @eq:tir-loads-to-grow.
 :::
 

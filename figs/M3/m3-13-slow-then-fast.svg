@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure m3-13-slow-then-fast from figs/M3/m3-13-slow-then-fast.py, function views; fig:tir-slow-then-fast -->
-<metadata id="m3-figure">{"name": "m3-13-slow-then-fast", "source": "figs/M3/m3-13-slow-then-fast.py", "function": "views", "labels": ["fig:tir-slow-then-fast"], "sha256": "94417332ea86221cd765ce444f2f6a9473b37cf34f32b15b476a074630103a17", "kind": "graph", "alt": "Graph of the half length of a crack in millimetres against the number of loads. Thirteen measured points start at 2.5 millimetres, reach 5 at 142,000 loads, 10 at 200,000, 20 at 248,000 and 41 at 288,000. The curve is flat for a long time and then climbs steeply. A shaded band marks the first 142,000 loads: the first 2.5 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-slow-then-fast", "source": "figs/M3/m3-13-slow-then-fast.py", "function": "views", "labels": ["fig:tir-slow-then-fast"], "sha256": "ca878cc6ef14f02b33bc7a71a7141c2e33da810c1e522f6a8f5aa215a5cbddb5", "kind": "graph", "alt": "Graph of the half length of a crack in millimetres against the number of loads. Thirteen measured points start at 2.5 millimetres, reach 5 at 142,000 loads, 10 at 200,000, 20 at 248,000 and 41 at 288,000. The curve is flat for a long time and then climbs steeply. A shaded band marks the first 142,000 loads: the first 2.5 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

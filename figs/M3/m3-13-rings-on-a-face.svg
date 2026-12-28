@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m3-13-rings-on-a-face from figs/M3/m3-13-rings-on-a-face.py, function views; fig:tir-rings-on-a-face -->
-<metadata id="m3-figure">{"name": "m3-13-rings-on-a-face", "source": "figs/M3/m3-13-rings-on-a-face.py", "function": "views", "labels": ["fig:tir-rings-on-a-face"], "sha256": "975a50490e0d85c0446a74b685015da307b7333c656098346d3f57f61de4502e", "kind": "drawing", "alt": "A large round broken face. At the lower edge a red point is the start of the crack. A dark smooth part with seven curved lines spreads from it over a little more than half of the face. The rough bright rest at the top broke at once. Three labels point at the start, at the curves and at the last part."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-rings-on-a-face", "source": "figs/M3/m3-13-rings-on-a-face.py", "function": "views", "labels": ["fig:tir-rings-on-a-face"], "sha256": "82ebc1debc9223e4c6f484e16e8d18f496588e42b36914677b02f2b27d5df623", "kind": "drawing", "alt": "A large round broken face. At the lower edge a red point is the start of the crack. A dark smooth part with seven curved lines spreads from it over a little more than half of the face. The rough bright rest at the top broke at once. Three labels point at the start, at the curves and at the last part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

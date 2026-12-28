@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-13-each-load-one-step from figs/M3/m3-13-each-load-one-step.py, function views; fig:tir-each-load-one-step -->
-<metadata id="m3-figure">{"name": "m3-13-each-load-one-step", "source": "figs/M3/m3-13-each-load-one-step.py", "function": "views", "labels": ["fig:tir-each-load-one-step"], "sha256": "d5e53d0f1f80cac3493083e60954e79fac0b7d2f4f766095a902920bdabba8eb", "kind": "drawing", "alt": "Four pictures of one wide sheet with a crack in the middle, pulled up and down. The half length of the crack is 2.5 millimetres at 0 loads, 5.1 at 154,000, 10.2 at 230,000 and 20.3 at 269,000 loads. A bar under each picture shows the share of the life that is used: 0, 53, 80 and 93 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-each-load-one-step", "source": "figs/M3/m3-13-each-load-one-step.py", "function": "views", "labels": ["fig:tir-each-load-one-step"], "sha256": "171562c1ef1d5cf251f846859fdcb29b411e76841e9358305f3dddd081326443", "kind": "drawing", "alt": "Four pictures of one wide sheet with a crack in the middle, pulled up and down. The half length of the crack is 2.5 millimetres at 0 loads, 5.1 at 154,000, 10.2 at 230,000 and 20.3 at 269,000 loads. A bar under each picture shows the share of the life that is used: 0, 53, 80 and 93 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

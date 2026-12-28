@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.18pt" height="223.39pt" viewBox="0 0 370.18 223.39">
 <!-- figure m3-13-some-have-a-floor from figs/M3/m3-13-some-have-a-floor.py, function views; fig:tir-some-have-a-floor -->
-<metadata id="m3-figure">{"name": "m3-13-some-have-a-floor", "source": "figs/M3/m3-13-some-have-a-floor.py", "function": "views", "labels": ["fig:tir-some-have-a-floor"], "sha256": "f897243a23d919330301c2df75e9a54500e21ba67b9cd74422062ce5b50c889d", "kind": "graph", "alt": "Graph of the highest stress against the number of loads from 100,000 to 100 million. The line of the aluminium alloy goes on down. The line of the steel would reach 310 megapascals after 6.4 million loads, but the bar at 310 megapascals was still whole after 13.7 million, and an arrow to the right marks it. A dashed level line at 310 megapascals says: perhaps a floor."}</metadata>
+<metadata id="m3-figure">{"name": "m3-13-some-have-a-floor", "source": "figs/M3/m3-13-some-have-a-floor.py", "function": "views", "labels": ["fig:tir-some-have-a-floor"], "sha256": "c82ddbac95c2ef3c2ef3220eabc1884e58c4c02431e6ac150426dc1304067280", "kind": "graph", "alt": "Graph of the highest stress against the number of loads from 100,000 to 100 million. The line of the aluminium alloy goes on down. The line of the steel would reach 310 megapascals after 6.4 million loads, but the bar at 310 megapascals was still whole after 13.7 million, and an arrow to the right marks it. A dashed level line at 310 megapascals says: perhaps a floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
