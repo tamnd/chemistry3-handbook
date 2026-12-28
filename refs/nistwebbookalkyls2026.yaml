@@ -1,11 +1,12 @@
 key: nistwebbookalkyls2026
 type: web
-title: "NIST Chemistry WebBook, Standard Reference Database 69: gas phase thermochemistry data of dimethylzinc, dimethylmercury and tetramethyllead"
-publisher: "National Institute of Standards and Technology"
+title: "NIST Chemistry WebBook, Standard Reference Database 69: gas phase thermochemistry of metal alkyls and of a manganese hydride"
+publisher: National Institute of Standards and Technology
 year: 2026
-url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C544978&Units=SI&Mask=3
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C36133730&Units=SI&Mask=9
 accessed: 2026-12-28
 open: true
-note: "Read: heats of formation in the gas of dimethylzinc (52.9 kJ/mol), dimethylmercury (94.4), tetramethyllead (136.1), the methyl radical (147) and the atoms of zinc (130.40), mercury (61.38) and lead (195.2), and heats of burning of the liquids: 2020.0 kJ/mol for dimethylzinc and 3711.2 for tetramethyllead."
+note: "The pages of hexamethyltungsten, tetramethyllead, tetramethylsilane, tetramethylgermane, dimethylzinc, tetraethyllead, methylpentacarbonylmanganese, pentacarbonylhydridomanganese, the methyl radical and the elements were read, and for Chapter 9 also dimethylmercury and the atoms of zinc, mercury and lead. Some substances have several values: Chapter 5 uses 145.7 kJ/mol for the methyl radical, and Chapter 9 uses 147. The values of the organometallic reactions were collected by J. A. Martinho Simoes."
 uses:
+  I3/05: "Heats of formation in the gas, from which this chapter computes mean bond energies, and the energy of the first bond in four molecules."
   I3/09: "The mean energies of the bonds from methyl to zinc, mercury and lead, computed from these values."
