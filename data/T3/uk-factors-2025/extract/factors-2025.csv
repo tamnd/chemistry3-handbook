@@ -1,0 +1,37 @@
+id,name,counted,unit,kg_co2e,words_of_the_source
+7_400_4000_5_1,"electricity, power stations",fuel burned in the power stations of the UK,kWh,0.177,UK electricity / Electricity generated / Electricity: UK / kWh / kWh
+13_402_4000_5_1,"electricity, lost on the grid",what is lost between the station and the socket,kWh,0.01853,Transmission and distribution / T&D- UK electricity / Electricity: UK / kWh / kWh
+15_917_4000_5_1,"electricity, making the fuel",winning and bringing the fuel for the stations,kWh,0.0459,WTT- UK electricity / WTT- UK electricity (generation) / Electricity: UK / kWh / kWh
+15_918_4000_5_1,"electricity, making the fuel for the loss",winning and bringing the fuel for what is lost on the grid,kWh,0.00397,WTT- UK electricity / WTT- UK electricity (T&D) / Electricity: UK / kWh / kWh
+1_100_1004_6_1,"natural gas, burned","burning, gross calorific value",kWh,0.18296,Fuels / Gaseous fuels / Natural gas / kWh (Gross CV)
+17_404_4005_1_1,tap water,supply,m3,0.1913,Water supply / Water supply / Water supply / cubic metres
+18_405_4006_1_1,waste water,treatment,m3,0.17088,Water treatment / Water treatment / Water treatment / cubic metres
+27_304_3140_14_1,lorry,"all diesel lorries, average load, burning the fuel",t km,0.10163,Freighting goods / HGV (all diesel) / All HGVs / Average laden / tonne.km
+27_303_3106_14_1,van,"average van, burning the fuel",t km,0.63823,Freighting goods / Vans / Average (up to 3.5 tonnes) / Unknown / tonne.km
+27_315_3151_14_1,freight train,,t km,0.02779,Freighting goods / Rail / Freight train / tonne.km
+27_320_3235_14_1,container ship,average,t km,0.01612,Freighting goods / Cargo ship / Container ship / Average / tonne.km
+27_317_3156_14_1,"freight plane, long way",with the effects high in the air,t km,0.89939,"Freighting goods / Freight flights / Long-haul, to/from UK / With RF / tonne.km"
+4_301_3074_4_1,car,"average car, unknown fuel, burning the fuel",km,0.16725,Passenger vehicles / Cars (by size) / Average car / Unknown / km
+3_200_2000_3_1,carbon dioxide,climate factor of the gas,kg,1,Refrigerant & other / Kyoto protocol products / Carbon dioxide / Emissions including only Kyoto products / kg
+3_200_2003_3_1,methane,climate factor of the gas,kg,28,Refrigerant & other / Kyoto protocol products / Methane / Emissions including only Kyoto products / kg
+3_200_2006_3_1,nitrous oxide,climate factor of the gas,kg,265,Refrigerant & other / Kyoto protocol products / Nitrous oxide / Emissions including only Kyoto products / kg
+3_200_2024_3_1,HFC-134a,climate factor of the gas,kg,1300,Refrigerant & other / Kyoto protocol products / HFC-134a / Emissions including only Kyoto products / kg
+19_501_5060_15_1,"clothing, new",from the raw material to the shop,kg,22.31,Material use / Other / Clothing / Primary material production / tonnes
+19_501_5061_15_1,"clothing, used again",sorting and way,kg,0.15225,Material use / Other / Clothing / Re-used / tonnes
+19_501_5056_15_1,"glass, new",from the raw material to the shop,kg,1.4028,Material use / Other / Glass / Primary material production / tonnes
+19_501_5059_15_1,"glass, from old glass",from sorting to the shop,kg,0.82319,Material use / Other / Glass / Closed-loop source / tonnes
+19_505_5120_15_1,"plastics, average, new",from the raw material to the shop,kg,3.1725,Material use / Plastic / Plastics: average plastics / Primary material production / tonnes
+19_505_5123_15_1,"plastics, average, from old plastics",from sorting to the shop,kg,1.5754,Material use / Plastic / Plastics: average plastics / Closed-loop source / tonnes
+19_505_5124_15_1,"plastic film, new",from the raw material to the shop,kg,2.9165,Material use / Plastic / Plastics: average plastic film / Primary material production / tonnes
+19_505_5128_15_1,"stiff plastics, new",from the raw material to the shop,kg,3.3543,Material use / Plastic / Plastics: average plastic rigid / Primary material production / tonnes
+19_505_5140_15_1,"PET, new",from the raw material to the shop,kg,3.8639,Material use / Plastic / Plastics: PET (incl. forming) / Primary material production / tonnes
+19_505_5143_15_1,"PET, from old PET",from sorting to the shop,kg,2.2139,Material use / Plastic / Plastics: PET (incl. forming) / Closed-loop source / tonnes
+19_506_5164_15_1,"paper, new",from the raw material to the shop,kg,1.3451,Material use / Paper / Paper and board: paper / Primary material production / tonnes
+19_506_5167_15_1,"paper, from old paper",from sorting to the shop,kg,1.0501,Material use / Paper / Paper and board: paper / Closed-loop source / tonnes
+19_506_5156_15_1,"board, new",from the raw material to the shop,kg,1.1997,Material use / Paper / Paper and board: board / Primary material production / tonnes
+19_506_5159_15_1,"board, from old board",from sorting to the shop,kg,1.0981,Material use / Paper / Paper and board: board / Closed-loop source / tonnes
+19_504_5116_15_1,"steel cans, new",from the raw material to the shop,kg,2.8639,Material use / Metal / Metal: steel cans / Primary material production / tonnes
+19_504_5104_15_1,"aluminium cans and foil, new","from the raw material, without forming",kg,9.1159,Material use / Metal / Metal: aluminium cans and foil (excl. forming) / Primary material production / tonnes
+19_504_5107_15_1,"aluminium cans and foil, from old aluminium","from sorting, without forming",kg,0.99508,Material use / Metal / Metal: aluminium cans and foil (excl. forming) / Closed-loop source / tonnes
+20_501_5278_15_1,"clothing, in a landfill",way and landfill,kg,0.49678,Waste disposal / Other / Clothing / Landfill / tonnes
+20_501_5276_15_1,"clothing, burned for energy","the way to the plant only, the fire is not counted here",kg,0.0046857,Waste disposal / Other / Clothing / Incineration with Energy Recovery / tonnes

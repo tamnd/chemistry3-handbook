@@ -16,7 +16,7 @@ Left, a closed wall: the H⁺ comes back through the wheel. Right, a wall with a
 Food that burns and ATP that is made are *coupled* when H⁺ can come back only through ATP synthase. **Uncoupling** means that H⁺ comes back by another way. Then the chain runs, and no ATP is made for it.
 :::
 
-Where does the work go? Nothing is lost, for the first law has no hole. An H⁺ that runs through a leak loses its 17.4 kJ/mol as *heat*. The food gives the same heat in the end, with a wheel or without one. But without the wheel all of it comes at once, and at this place.
+Where does the work go? Nothing is lost, for the first law has no hole. An H⁺ that runs through a leak could have done 17.4 kJ/mol of work, and it does none. So nothing of the food is kept in ATP, and all that it gives is *heat*. With a wheel the food gives the same heat in the end, for the ATP is split again somewhere. But without the wheel all of it comes at once, and at this place.
 
 ::: example ex:mtc-with-a-leak (What does a leak cost?)
 A glucose lifts 108 H⁺, when all the small bills are paid. Two ATP and two GTP are made directly. Now 20 percent of the H⁺ run back beside the wheel. How many ATP are left?

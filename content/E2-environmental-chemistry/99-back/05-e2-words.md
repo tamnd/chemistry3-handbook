@@ -69,4 +69,4 @@ Each line has the plain meaning of a word and the place that explains it. The ex
 | Word | Its meaning | Read | In Vietnamese |
 | :---------------------- | :---------------------------------------------- | :------------------ | :-------------------- |
 | risk | a harm together with the chance that it happens, for a named group and a named time | @def:jdg-risk | rủi ro |
-| precautionary principle | missing certainty is no reason to put off a measure against a serious harm | @def:jdg-precaution | nguyên tắc phòng ngừa |
+| precautionary principle | missing certainty is no reason to put off a measure against a serious harm that cannot be undone, if its cost is in proportion | @def:jdg-precaution | nguyên tắc phòng ngừa |

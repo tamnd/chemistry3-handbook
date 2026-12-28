@@ -17,7 +17,7 @@ You need a sheet with squares, a pencil, a ruler and a strip of stiff paper. The
 | ours | 99.2 | 97.9 | 96.8 | 95.1 | 92.8 | 89.8 | 86.0 | 81.4 | 75.9 | 69.9 | 63.4 |
 | washed | 99.3 | 98.0 | 96.9 | 95.3 | 93.0 | 90.0 | 86.1 | 81.2 | 75.5 | 69.0 | 61.9 |
 
-**Make the ruler.** The line of a bed rises by 10 percent for each 30 K. Draw one such line on the strip, from corner to corner, and cut the strip along it, or fold it there. Now each bed is one stroke along its edge, if the strip stands upright on the sheet.
+**Make the ruler.** The line of a bed rises by 10 percent for each 30 K. Draw one such line on the strip, from corner to corner, and cut the strip along it, or fold it there. Now each bed is one stroke along its edge, if the strip stands upright on the sheet. Use blunt scissors, at a table, and put them away before you go on. A child cuts only beside an adult. Whoever has no scissors folds the strip.
 
 **First round.** Start at 420 °C and 0 percent. Draw along the strip up to the curve. Go level to the left to 440 °C. Draw again. Then once more to 440 °C, and after this always to 430 °C. Write down the conversion after each bed. Stop when you are above 98 percent.
 

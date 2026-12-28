@@ -1,0 +1,3 @@
+- Fixed: E3 Chapter 2, the moving double helix of starch now turns to the left like the still picture and like the real one, and it stays inside its frame in each position.
+- Fixed: E3 Chapter 2, the press test now says which of two sentences its result can throw over.
+- Fixed: E3 Chapter 2, the share of pectin in a jam is half a percent to one percent.
