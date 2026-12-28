@@ -43,7 +43,7 @@ A sheet, crumbs and dust. The mass is the same in each picture. Only the size of
 ::: misconception mis:dgr-natural (What is natural goes away, what is made stays)
 Wood rots and plastic lasts. So nature makes things that disappear, and chemistry makes things that stay.
 
-The warship Vasa is made of oak. She lay on the ground of a harbour for 333 years, and she was still a ship (@sec:pop-vasa). Benzoic acid from a factory is gone in days. The place decides, and the formula decides. The place where the molecule was born decides nothing: the molecule does not know it (@sec:cgr-same-chain).
+The warship Vasa is made of oak. She lay on the ground of a harbour for 333 years [@wikipediavasa2026], and she was still a ship (@sec:pop-vasa). Benzoic acid from a factory is gone in days. The place decides, and the formula decides. The place where the molecule was born decides nothing: the molecule does not know it (@sec:cgr-same-chain).
 
 *A better sentence:* many natural things go quickly because tools for them exist in many places. Ask for the tool and the place.
 :::

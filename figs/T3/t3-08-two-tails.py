@@ -1,7 +1,7 @@
 """T3, Chapter 8, fig:dgr-two-tails. The straight tail and the branched tail; both ions are C18H29SO3 with one negative charge."""
 
 from _t3 import RIGHT, WRONG, page, words
-from _t3_08 import head, left, tail
+from _t3_08 import head, tail
 
 from chb.figlib import FULL, figure
 

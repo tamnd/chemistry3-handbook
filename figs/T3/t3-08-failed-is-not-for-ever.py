@@ -2,7 +2,7 @@
 
 from _t3 import GREY, MARK, RIGHT, WRONG, page, says, tint, words
 from _t3_03 import Paper
-from _t3_08 import left, test_curve
+from _t3_08 import test_curve
 
 from chb.figlib import FULL, figure
 

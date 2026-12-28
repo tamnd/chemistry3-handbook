@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-08-with-and-without from figs/T3/t3-08-with-and-without.py, function views; fig:dgr-with-and-without -->
-<metadata id="m3-figure">{"name": "t3-08-with-and-without", "source": "figs/T3/t3-08-with-and-without.py", "function": "views", "labels": ["fig:dgr-with-and-without"], "sha256": "0eb400dffd93d76872c4048ba3146aeb9a0a2b469e8aceda725f0edd67252921", "kind": "graph", "alt": "Five pairs of bars. Halogen: 6 percent with it, 42 without. Carbon with four neighbours: 7 and 38. Nitro group: 3 and 36. Ester on a ring: 73 and 33. No ring: 54 and 23. A line in the middle stands at 34 percent, the share of all."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-with-and-without", "source": "figs/T3/t3-08-with-and-without.py", "function": "views", "labels": ["fig:dgr-with-and-without"], "sha256": "ca810b70f2f91e56d0f98bf424f9b41480acf579d8683b220b669e054a910614", "kind": "graph", "alt": "Five pairs of bars. Halogen: 6 percent with it, 42 without. Carbon with four neighbours: 7 and 38. Nitro group: 3 and 36. Ester on a ring: 73 and 33. No ring: 54 and 23. A line in the middle stands at 34 percent, the share of all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

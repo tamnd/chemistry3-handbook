@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-08-check-use-the-rule from figs/T3/t3-08-check-use-the-rule.py, function views; fig:dgr-use-the-rule -->
-<metadata id="m3-figure">{"name": "t3-08-check-use-the-rule", "source": "figs/T3/t3-08-check-use-the-rule.py", "function": "views", "labels": ["fig:dgr-use-the-rule"], "sha256": "6fe578fbda67b173d0badd4a6b459fa3ebcc70751ee00542382ace379393f369", "kind": "molecule-3d", "alt": "Six molecules with numbers. 1 is hexanoic acid, 2 is chlorobenzene, 3 is neopentyl glycol, 4 is dimethyl terephthalate, 5 is an oxygen atom between a methyl group and a carbon atom with three methyl groups, 6 is hexane."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-check-use-the-rule", "source": "figs/T3/t3-08-check-use-the-rule.py", "function": "views", "labels": ["fig:dgr-use-the-rule"], "sha256": "5726fcf8d5f388c6a93c35e7505a2e69ce92cbf94347e8096fec0527a2164455", "kind": "molecule-3d", "alt": "Six molecules with numbers. 1 is hexanoic acid, 2 is chlorobenzene, 3 is neopentyl glycol, 4 is dimethyl terephthalate, 5 is an oxygen atom between a methyl group and a carbon atom with three methyl groups, 6 is hexane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

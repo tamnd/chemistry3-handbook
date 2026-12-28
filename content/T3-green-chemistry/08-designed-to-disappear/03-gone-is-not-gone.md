@@ -67,7 +67,7 @@ where $\theta$ is the temperature in °C. This gives 10 days at 10 °C, and $5 \
 The same is true for things that one can hold. A study hung bags in the air, buried them in soil and sank them in the sea [@napper2019]. Volume E2 tells the story (@sec:pop-same-bag). For a designer it is a warning. The bag had a weak place in its chain. In one place there was somebody with the right tool, in another place there was not.
 
 ::: figure fig:dgr-one-bag {fig=t3-08-one-bag-four-places width=1}
-One kind of bag, the compostable one, and four clocks. Three of them were measured. The fourth place is the one that the bag was made for, and the clock there shows what the European rule asks.
+One kind of bag, the compostable one, and four clocks. Three of them were measured. The fourth place is the one that the bag was made for, and the clock there shows what the European rule asks [@wikipediabiodegradation2026].
 :::
 
 ## The daughter that stays {#sec:dgr-daughter}

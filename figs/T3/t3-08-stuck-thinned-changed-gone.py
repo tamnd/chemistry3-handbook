@@ -1,7 +1,7 @@
 """T3, Chapter 8, fig:dgr-stuck-thinned-changed-gone. Four jars in which the instrument finds nothing in the water."""
 
 from _t3 import GONE, MARK, RIGHT, WRONG, arrow, page, tint, words
-from _t3_08 import MUD, jar, mud, water
+from _t3_08 import MUD, jar, mud
 
 from chb.figlib import FULL, figure
 

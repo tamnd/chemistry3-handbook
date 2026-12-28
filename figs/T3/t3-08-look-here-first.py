@@ -1,6 +1,6 @@
 """T3, Chapter 8, fig:dgr-look-here-first. A molecule, a place and a clock, joined in one sentence."""
 
-from _t3 import GREY, RIGHT, WATER, arrow, box, page, says, words
+from _t3 import GREY, RIGHT, WATER, arrow, box, page, words
 from _t3_08 import clock, head, mud, tail, water
 
 from chb.figlib import FULL, figure

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t3-08-check-which-tail from figs/T3/t3-08-check-which-tail.py, function views; fig:dgr-which-tail -->
-<metadata id="m3-figure">{"name": "t3-08-check-which-tail", "source": "figs/T3/t3-08-check-which-tail.py", "function": "views", "labels": ["fig:dgr-which-tail"], "sha256": "77ef5e5e94c0354c8dbe012c27ba32243d30c6acbbd7c365538afd33ec80461d", "kind": "structure", "alt": "Three tails on the same head, with the free end on the right. Tail 1 ends in a carbon atom with four carbon neighbours and has two more branches. Tail 2 is a chain of eleven atoms with one branch, on the seventh atom from the free end. Tail 3 is straight with twelve atoms."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-check-which-tail", "source": "figs/T3/t3-08-check-which-tail.py", "function": "views", "labels": ["fig:dgr-which-tail"], "sha256": "6d82f5226a6256f7efd148bc0f5bfc3a3b87c5fa0d4f2701def34a395d1a83d6", "kind": "structure", "alt": "Three tails on the same head, with the free end on the right. Tail 1 ends in a carbon atom with four carbon neighbours and has two more branches. Tail 2 is a chain of eleven atoms with one branch, on the seventh atom from the free end. Tail 3 is straight with twelve atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

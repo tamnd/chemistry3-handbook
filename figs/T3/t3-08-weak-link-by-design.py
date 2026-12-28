@@ -1,7 +1,7 @@
 """T3, Chapter 8, fig:dgr-weak-link-by-design. A chain without and with an ester; water and an enzyme open the second one."""
 
 from _t3 import RIGHT, STRUT, arrow, page, words
-from _t3_08 import spot, tail, water
+from _t3_08 import spot, tail
 
 from chb.figlib import FULL, figure
 

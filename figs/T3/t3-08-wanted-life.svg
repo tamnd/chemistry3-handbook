@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-08-wanted-life from figs/T3/t3-08-wanted-life.py, function views; fig:dgr-wanted-life -->
-<metadata id="m3-figure">{"name": "t3-08-wanted-life", "source": "figs/T3/t3-08-wanted-life.py", "function": "views", "labels": ["fig:dgr-wanted-life"], "sha256": "9135c386f6cfdc84fd8f0e17c30cd3732440f8bdb84a2c4c76e540eb5e34bc4c", "kind": "graph", "alt": "Five lines on a scale from one minute to a thousand years. A thin bag is used for half an hour and lasts for decades. A drinking straw is used for minutes. Washing powder is used for an hour and is gone in days. A fishing line is used for two years and lasts for centuries. A water pipe is used for 80 years and lasts a little longer."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-wanted-life", "source": "figs/T3/t3-08-wanted-life.py", "function": "views", "labels": ["fig:dgr-wanted-life"], "sha256": "3bc1419796cf9f673e5adfd825273fc91f937afd0aeb9b6ee66b889075c8d6c3", "kind": "graph", "alt": "Five lines on a scale from one minute to a thousand years. A thin bag is used for half an hour and lasts for decades. A drinking straw is used for minutes. Washing powder is used for an hour and is gone in days. A fishing line is used for two years and lasts for centuries. A water pipe is used for 80 years and lasts a little longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

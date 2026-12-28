@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-08-check-pass-or-fail from figs/T3/t3-08-check-pass-or-fail.py, function views; fig:dgr-pass-or-fail -->
-<metadata id="m3-figure">{"name": "t3-08-check-pass-or-fail", "source": "figs/T3/t3-08-check-pass-or-fail.py", "function": "views", "labels": ["fig:dgr-pass-or-fail"], "sha256": "fa33890ae444bf6aad7414496e5b788af15dbd147cf6b7e08d825a86714fed4e", "kind": "graph", "alt": "Four curves over 28 days with a dashed line at 60 percent. P rises early and passes the line on about day 8. Q levels off at 45 percent. R stays at 2 percent. S begins on day 20, rises steeply and is at 56 percent on day 28."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-check-pass-or-fail", "source": "figs/T3/t3-08-check-pass-or-fail.py", "function": "views", "labels": ["fig:dgr-pass-or-fail"], "sha256": "df9fa1d39211c3aa1d9ccdfd1a6c0b624e2d38cb8590b7470ac499781280c0ee", "kind": "graph", "alt": "Four curves over 28 days with a dashed line at 60 percent. P rises early and passes the line on about day 8. Q levels off at 45 percent. R stays at 2 percent. S begins on day 20, rises steeply and is at 56 percent on day 28."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 """T3, Chapter 8, fig:dgr-check-which-tail. Three tails with twelve carbon atoms each, for the check."""
 
 from _t3 import page, says, words
-from _t3_08 import head, left, tail
+from _t3_08 import head, tail
 
 from chb.figlib import FULL, figure
 

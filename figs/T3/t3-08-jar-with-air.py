@@ -1,7 +1,7 @@
 """T3, Chapter 8, fig:dgr-jar-with-air. The jar of the test: water, a little of the substance, sludge with microbes, air, a meter."""
 
 from _t3 import GONE, GREY, MARK, WATER, arrow, page, tint, words
-from _t3_08 import MUD, jar, math, random, water
+from _t3_08 import MUD, jar, math, random
 
 from chb.figlib import FULL, figure
 
@@ -13,7 +13,7 @@ from chb.figlib import FULL, figure
 def views(c):
     page(c, FULL, 3.4)
     jar(c, 4.6, 0.9, 4.6, 6.4, 0.55, lid=True)
-    rnd = random.Random(6)
+    random.Random(6)
     spots = [(3.0, 3.9), (3.9, 1.6), (5.2, 3.6), (6.1, 2.2), (4.6, 2.6)]
     for x, y in spots:
         c.path([(x - 0.35 + 0.12 * i, y + (0.05 if i % 2 else -0.05)) for i in range(7)], color="ink", width=1.4)

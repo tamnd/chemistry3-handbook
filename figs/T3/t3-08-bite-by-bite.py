@@ -1,7 +1,7 @@
 """T3, Chapter 8, fig:dgr-bite-by-bite. The cuts in a straight tail, and the place where a branch stops them."""
 
 from _t3 import WATER, WRONG, cross, page, words
-from _t3_08 import head, left, spot, tail
+from _t3_08 import head, spot, tail
 
 from chb.figlib import FULL, figure
 

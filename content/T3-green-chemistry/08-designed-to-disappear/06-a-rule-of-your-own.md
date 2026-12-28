@@ -65,7 +65,7 @@ We asked four questions about each formula: does it have a halogen atom, a carbo
 | yes | yes | yes | yes | 0 | 2 |
 
 ::: figure fig:dgr-cards {fig=t3-08-three-hundred-cards width=1}
-The 218 substances of the second table as a wall of dots, one for each. A full dot was ready, a ring was not. They stand in the order of the lines of the table.
+The 218 substances of the second table as a wall of dots, one for each. A full dot was ready, a ring was not. They stand in the order of the lines of the table. The four squares show the signs. *Cl* stands for any halogen, *4 C* for a carbon atom with four neighbours.
 :::
 
 ## What we found {#sec:dgr-lab-found}

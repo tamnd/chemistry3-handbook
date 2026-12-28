@@ -10,7 +10,7 @@ import math
 import random
 from pathlib import Path
 
-from _t3 import FILL, GREY, MARK, RIGHT, STRUT, WATER, WRONG, tint
+from _t3 import FILL, GREY, MARK, RIGHT, STRUT, WATER, tint
 from _t3_numbers import ALL, READY, RULE_CLEARS, RULE_RIGHT, RULE_YES, molar
 
 MUD, FOAM = "#7A5C3E", "#9FB4C7"

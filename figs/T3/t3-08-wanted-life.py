@@ -2,7 +2,6 @@
 
 from _t3 import GREY, MARK, RIGHT, WRONG, page, says, words
 from _t3_03 import Paper
-from _t3_08 import left, water
 
 from chb.figlib import FULL, figure
 

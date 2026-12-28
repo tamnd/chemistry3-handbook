@@ -2,7 +2,7 @@
 
 from _t3 import GONE, GREY, MARK, ROUND, STRUT, WRONG, page, says, words
 from _t3_03 import bar
-from _t3_08 import MUD, water
+from _t3_08 import MUD
 
 from chb.figlib import FULL, figure
 
@@ -32,6 +32,6 @@ def views(c):
     for k, (key, ink) in enumerate(KEYS):
         bar(c, x, 6.75, 0.35, 0.35, ink, hatch=k in (2, 4))
         words(c, x + 0.45, 6.92, key, pos="right")
-        x += 0.95 + 0.155 * len(key) + 0.35
+        x += 0.95 + 0.155 * len(key) + 0.27
     words(c, X, 1.55, "100 carbon atoms of each substance, after 28 days", pos="right", colour="mutedtext")
     says(c, 13.1, 0.5, "invented substances")

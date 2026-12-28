@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.44pt" height="226.65pt" viewBox="0 0 350.44 226.65">
 <!-- figure t3-08-dgr-river-after-five-days from figs/T3/t3-08-dgr-river-after-five-days.py, function views; fig:dgr-river -->
-<metadata id="m3-figure">{"name": "t3-08-dgr-river-after-five-days", "source": "figs/T3/t3-08-dgr-river-after-five-days.py", "function": "views", "labels": ["fig:dgr-river"], "sha256": "28d54deaa3caea1750b4223b5dccd272ecf2f4d53b63f565410a30e1ea307268", "kind": "graph", "alt": "Four curves over the five days of the trip. For a half-life of 1 day 3 percent are left at the sea, for 5 days 50 percent, for 28 days 88 percent and for 180 days 98 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-dgr-river-after-five-days", "source": "figs/T3/t3-08-dgr-river-after-five-days.py", "function": "views", "labels": ["fig:dgr-river"], "sha256": "e6a57427426155902ef4e631b5c5fd424580315cd7006578f8c373e718880dc7", "kind": "graph", "alt": "Four curves over the five days of the trip. For a half-life of 1 day 3 percent are left at the sea, for 5 days 50 percent, for 28 days 88 percent and for 180 days 98 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

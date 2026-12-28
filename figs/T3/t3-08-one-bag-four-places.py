@@ -1,7 +1,7 @@
 """T3, Chapter 8, fig:dgr-one-bag-four-places. The compostable bag in four places, after a study of three years and a European rule."""
 
 from _t3 import GONE, GREY, WATER, page, says, words
-from _t3_08 import MUD, clock, left, rule
+from _t3_08 import MUD, clock
 
 from chb.figlib import FULL, figure
 

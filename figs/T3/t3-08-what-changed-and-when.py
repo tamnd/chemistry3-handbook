@@ -2,7 +2,7 @@
 
 from _t3 import GREY, MARK, RIGHT, WRONG, page, says, tint, words
 from _t3_03 import Paper
-from _t3_08 import foam, left, tail
+from _t3_08 import foam
 
 from chb.figlib import FULL, figure
 
