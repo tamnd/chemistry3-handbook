@@ -10,7 +10,7 @@ What does a flask measure? Close a bottle that is half water and half air, and a
 
 ::: definition def:sur-hydration (Gibbs energy of hydration) {lean="none: a definition, with nothing to prove"}
 The *Gibbs energy of hydration* $\Delta G_\mathrm{hyd}$ of a substance belongs to the step
-$$ \text{X (gas, \qty{1}{mol/L})} \longrightarrow \text{X (in water, \qty{1}{mol/L})}. $$
+$$ \text{X (gas, }\qty{1}{mol/L}\text{)} \longrightarrow \text{X (in water, }\qty{1}{mol/L}\text{)}. $$
 Both sides have the same concentration, and in the water each molecule meets only water. It gives the ratio of the concentrations at equilibrium:
 $$ \frac{c(\text{water})}{c(\text{gas})} = \mathrm{e}^{-\Delta G_\mathrm{hyd}/RT}. $$ {#eq:sur-hydration}
 :::
@@ -29,7 +29,7 @@ A negative value says that the substance goes into the water. At 25 °C each 5.7
 
 Now the trap. Many tables do not take 1 mol/L for the gas. They take 1 bar. A gas at 1 bar and 25 °C has only 0.040 mol/L. To press it together to 1 mol/L costs $RT\ln 24.8 = \qty{7.96}{kJ/mol}$, as you learned in Chapter 6. So the same measurement has two numbers:
 
-$$ \Delta G(\text{from \qty{1}{bar}}) = \Delta G_\mathrm{hyd} + \qty{7.96}{kJ/mol}. $$ {#eq:sur-bar}
+$$ \Delta G(\text{from }\qty{1}{bar}) = \Delta G_\mathrm{hyd} + \qty{7.96}{kJ/mol}. $$ {#eq:sur-bar}
 
 ::: figure fig:sur-gas-litre-or-bar {fig=q2-08-gas-litre-or-bar width=1}
 Two starting points and one end. The step from the thin gas of 1 bar is longer by 7.96 kJ/mol than the step from the dense gas of 1 mol/L. Methane is drawn to scale.
