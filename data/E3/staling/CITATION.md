@@ -4,6 +4,8 @@ T. Alpers, R. Kerpes, M. Frioli, A. Nobis, K. I. Hoi, A. Bach, M. Jekle and T. B
 
 The book reference is `alpers2021` in `refs/alpers2021.yaml`.
 
+The full text is <https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7824337/fullTextXML>. Its checksum stands in `SHA256SUMS` under the name `PMC7824337.xml`. The file itself is not in this folder.
+
 ## What it holds
 
 `extract/storage.csv` has two breads from one bakery, a pan bread of wheat and a sourdough bread of rye and wheat, each in four places for ten days. Table 2 of the paper gives the loss of moisture after ten days, Table 3 the firming rate with its R², Table 4 the same rate after a correction for the density of the crumb. The rate is the slope of a straight line through the firmness of ten days, in newton per day.
