@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-09-without-paying from figs/B3/b3-09-without-paying.py, function without; fig:rbs-without-paying -->
-<metadata id="m3-figure">{"name": "b3-09-without-paying", "source": "figs/B3/b3-09-without-paying.py", "function": "without", "labels": ["fig:rbs-without-paying"], "sha256": "d014a57970e812975e23a35c17bbfff42cffa65054ba0fec2e07f4ee1a25f6f5", "kind": "drawing", "alt": "Two plans of two rooms in a row with a door from each room to the outside. With a payment the outer door of the second room only lets out, and the share of wrong partners is 1 in 10,000. Without a payment that door goes both ways, wrong partners come in through it, and the share is 1 in 100."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-without-paying", "source": "figs/B3/b3-09-without-paying.py", "function": "without", "labels": ["fig:rbs-without-paying"], "sha256": "bbeb3722a813696c287dff38805f7ff9e866ade9670553a999ceffbe69225c2e", "kind": "drawing", "alt": "Two plans of two rooms in a row with a door from each room to the outside. With a payment the outer door of the second room only lets out, and the share of wrong partners is 1 in 10,000. Without a payment that door goes both ways, wrong partners come in through it, and the share is 1 in 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

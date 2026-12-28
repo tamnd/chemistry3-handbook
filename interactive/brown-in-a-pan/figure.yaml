@@ -32,10 +32,10 @@ readout:
 say:
   water:
     en: "Most of the time goes into the water. The browning itself is short."
-    vi: "Phần lớn thời gian dùng để làm bay nước. Riêng việc hóa nâu thì ngắn."
+    vi: "Phần lớn thời gian dùng để làm bay nước. Riêng việc hoá nâu thì ngắn."
   brown:
     en: "Most of the time goes into the browning. The water is gone early."
-    vi: "Phần lớn thời gian dùng để hóa nâu. Nước đã bay hết từ sớm."
+    vi: "Phần lớn thời gian dùng để hoá nâu. Nước đã bay hết từ sớm."
 checks:
   - in: {pan: 150, water: 3, ph: 6}
     out: {dry: 2.084011445, three: 15.945553071, say: brown}

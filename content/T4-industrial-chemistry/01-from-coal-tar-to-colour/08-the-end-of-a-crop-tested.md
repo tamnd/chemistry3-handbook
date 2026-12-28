@@ -58,7 +58,7 @@ You need about an hour, a pencil, a ruler, squared paper and a pocket calculator
 
 **The beginning.** The land of 1895-96 is $1 - 1{,}414{,}002/1{,}688{,}042 = 16$ percent smaller, two years before the powder. In the next season nearly all of it was back. So one part of the movement has nothing to do with the powder, and nobody should give it 100 percent. Did you?
 
-**The yield.** You get 17.7, 17.0, 13.2, 15.6, 13.7, 15.4, 19.6, 22.4, 21.3, 15.6, 22.4 and 23.6 kg. It jumps from season to season, but it does not go down in the long run. *Cause 2 is out.* A tired soil would give less and less.
+**The yield.** You get 17.7, 16.9, 13.2, 15.6, 13.7, 15.4, 19.6, 22.4, 21.3, 15.6, 22.4 and 23.6 kg. It jumps from season to season, but it does not go down in the long run. *Cause 2 is out.* A tired soil would give less and less.
 
 **The parts.** The land that was left is 18 percent in Bengal and Bihar, 7 in the United Provinces, 18 in Madras and 29 in the Punjab. All of them lost, although they lie a thousand kilometres and more from each other and have different soils and neighbours. *Cause 3 is out* as the main cause. It may be the reason why one part lost more than another.
 

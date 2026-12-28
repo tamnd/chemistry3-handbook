@@ -74,7 +74,7 @@ Take a cell of *E. coli* with 3 million protein chains of 300 amino acids, as a 
 
 1. How many wrong amino acids are in all its proteins together, at one error in 1000 and at one in 10,000?
 2. How many chains have at least one fault, in each of the two cases?
-3. The cell copies a genome of 5 million letters with $2.2 \times 10^{-10}$ errors for each letter [@niccum2018]. In how many divisions does one error happen?
+3. The cell copies a genome of 5 million letters with $2.1 \times 10^{-10}$ errors for each letter [@niccum2018]. In how many divisions does one error happen?
 4. Explain the difference between your answers to a friend who knows no chemistry.
 :::
 

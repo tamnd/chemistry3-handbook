@@ -88,9 +88,9 @@ title: Solutions
 :::
 
 ::: solution exr:mad-read-the-curve
-*(a)* Go to the right at brown 3. The curve of 40 °C is reached at 7.9 weeks and that of 30 °C at 28 weeks. A reading of 7.5 to 8.5 and of 27 to 29 is good.
+*(a)* Go to the right at brown 3. The curve of 40 °C is there at 8.0 weeks and that of 30 °C at 28 weeks. A reading of 7.5 to 8.5 and of 27 to 29 is good.
 
-*(b)* $28/7.9 = 3.5$. This belongs to 100 kJ/mol.
+*(b)* $28/8.0 = 3.5$. This belongs to 100 kJ/mol.
 
 *(c)* No. After three weeks the brown at 40 °C is about 0.7 and at 30 °C less than 0.1. Both look white, because the first stage has no colour. A test that is shorter than the lag cannot tell the two rooms apart.
 :::
@@ -210,7 +210,7 @@ Use kelvin, and keep four digits for $1/T$. The slope of the line is $-E_\mathrm
 
 *(c)* When the browning gets slow in the cold, a second change that depends less on the temperature can win. Then the point at 4 °C lies *above* the line through the other three, and the energy from 4 to 25 °C comes out smaller. This is what you see. But each point has a doubt that we do not know here, and a bend from four points is a hint, not more.
 
-*(d)* The line of the last three points gives $0.24 \times \exp\left[\frac{45\,400}{8.314}\left(\frac{1}{318.15} - \frac{1}{333.15}\right)\right] = 0.24 \times 2.17 = 0.52$ marks a week. It is 15 degrees outside of the measured range. So say "about half a mark a week, if nothing new happens", and ask for a test.
+*(d)* Start from the point at 45 °C and use the energy of the last three points: $0.24 \times \exp\left[\frac{45\,400}{8.314}\left(\frac{1}{318.15} - \frac{1}{333.15}\right)\right] = 0.24 \times 2.17 = 0.52$ marks a week. It is 15 degrees outside of the measured range. So say "about half a mark a week, if nothing new happens", and ask for a test.
 :::
 
 ::: hint exr:mad-surface-dries-first

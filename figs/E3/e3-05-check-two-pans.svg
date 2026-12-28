@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure e3-05-check-two-pans from figs/E3/e3-05-plots.py, function two_pans; fig:mad-two-pans -->
-<metadata id="m3-figure">{"name": "e3-05-check-two-pans", "source": "figs/E3/e3-05-plots.py", "function": "two_pans", "labels": ["fig:mad-two-pans"], "sha256": "350e5beca7bb5bc44704a42bb2729cd0d7a1e31c443c0674a340ecbe098b9d1d", "kind": "graph", "alt": "Brown against time for two pans, A and B, without their temperatures. Curve A stays at zero for longer and then rises steeply. Curve B starts earlier, rises less steeply and is crossed by A."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-check-two-pans", "source": "figs/E3/e3-05-plots.py", "function": "two_pans", "labels": ["fig:mad-two-pans"], "sha256": "774b4b4b7b2fd59d831e1ef25ad7b9999ce54621835aad2a45ef4483f0d3efc9", "kind": "graph", "alt": "Brown against time for two pans, A and B, without their temperatures. Curve A stays at zero for longer and then rises steeply. Curve B starts earlier, rises less steeply and is crossed by A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

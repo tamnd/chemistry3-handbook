@@ -1,0 +1,1 @@
+- Added: Chapter 1 of P6, Why Do Big Numbers Behave?, in Vietnamese, with its figures.

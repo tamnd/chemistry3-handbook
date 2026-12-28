@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 6
   - key: do
-    label: {en: "Turn (0 none, 1 third, 2 half through two edges, 3 quarter, 4 half)", vi: "Phép quay (0 không, 1 một phần ba, 2 nửa vòng qua hai cạnh, 3 góc vuông, 4 nửa vòng)"}
+    label: {en: "Turn (0 none, 1 third, 2 half through two edges, 3 quarter, 4 half)", vi: "Phép quay (0 không, 1 một phần ba, 2 nửa vòng qua hai cạnh, 3 một phần tư vòng, 4 nửa vòng)"}
     min: 0
     max: 4
     step: 1
@@ -51,10 +51,10 @@ say:
     vi: "Màu đỏ nằm đúng chỗ màu đỏ cũ. Phép quay này giữ nguyên hình vẽ này."
   three:
     en: "Now it is another drawing of the same thing. The red corners are still opposite, so it is one of the three."
-    vi: "Bây giờ đó là một hình vẽ khác của cùng một vật. Các đỉnh đỏ vẫn đối diện nhau, nên nó là một trong ba hình."
+    vi: "Bây giờ đó là một hình vẽ khác của cùng một thứ. Các đỉnh đỏ vẫn đối diện nhau, nên nó là một trong ba hình."
   twelve:
     en: "Now it is another drawing of the same thing. The red corners are still neighbours, so it is one of the twelve."
-    vi: "Bây giờ đó là một hình vẽ khác của cùng một vật. Các đỉnh đỏ vẫn kề nhau, nên nó là một trong mười hai hình."
+    vi: "Bây giờ đó là một hình vẽ khác của cùng một thứ. Các đỉnh đỏ vẫn cạnh nhau, nên nó là một trong mười hai hình."
 checks:
   - in: {drawing: 1, do: 0, go: 100, turn: 0, tilt: 0}
     out: {angle: 180, stay: 15, say: none}

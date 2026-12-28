@@ -5,12 +5,12 @@ from _b3_01 import lines, words
 from chb.figlib import FULL, figure
 
 TALK = "#B45309"
-ABOVE = ((1970, 1.35, ["scissors", "with a word"]), (1972, 4.0, ["a ring from", "two sources"]), (1973, 6.45, ["copied in", "\\emph{E. coli}"]), (1978, 9.3, ["insulin from", "bacteria"]), (1982, 12.2, ["this insulin", "is sold"]))
+ABOVE = ((1970, 1.35, ["scissors", "with a word"]), (1972, 4.0, ["a ring from", "two DNAs"]), (1973, 6.45, ["copied in", "\\emph{E. coli}"]), (1978, 9.3, ["insulin from", "bacteria"]), (1982, 12.2, ["this insulin", "is sold"]))
 BELOW = ((1974, 4.6, ["a call", "to wait"]), (1975, 7.3, ["Asilomar:", "140 people talk"]))
 
 
 @figure("b3-11-time-line-1970-to-1982", size=(FULL, 2.3), aspect="auto", kind="story",
-        alt="A line of time from 1970 to 1982. Above it: scissors with a word 1970, a ring from two sources 1972, copied in E. coli 1973, insulin from bacteria 1978, this insulin is sold 1982. Below it: a call to wait 1974, and the meeting at Asilomar 1975.")
+        alt="A line of time from 1970 to 1982. Above it: scissors with a word 1970, a ring from two DNAs 1972, copied in E. coli 1973, insulin from bacteria 1978, this insulin is sold 1982. Below it: a call to wait 1974, and the meeting at Asilomar 1975.")
 def time_line(c):
     page(c, FULL, 2.3)
     y = 2.55
