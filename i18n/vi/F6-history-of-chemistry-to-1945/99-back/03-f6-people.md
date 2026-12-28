@@ -84,7 +84,7 @@ Hãy đọc danh sách một lần từ đầu đến cuối, tay cầm bút ch�
 | Curie, Pierre (mất năm 1906) | đo các tia và bỏ công việc riêng để làm với quặng | 11 |
 | Dalton, John (1766 đến 1844) | các trọng lượng tương đối của nguyên tử, đọc năm 1803 | 6 |
 | David, Jacques-Louis | dạy Marie-Anne Paulze Lavoisier vẽ | 5 |
-| Davy, Humphry (1778 đến 1829) | potassium và sodium năm 1807; năm 1810 gọi chlorine là đơn chất | 5, 6 |
+| Davy, Humphry (1778 đến 1829) | kali và natri năm 1807; năm 1810 gọi chlorine là đơn chất | 5, 6 |
 | Dean, Arthur | làm tiếp công việc của Alice Ball và bỏ tên bà ra ngoài | 13, 14 |
 | Deimling, Berthold von | viên tướng đã đồng ý với trận tấn công bằng khí độc | 12 |
 | Dewar, James | so sánh việc đào tạo nhà hoá học ở Đức và ở Anh | 10 |
@@ -106,7 +106,7 @@ Hãy đọc danh sách một lần từ đầu đến cuối, tay cầm bút ch�
 | Fleming, Alexander | thấy nấm mốc năm 1928 và giữ cho nó sống | 13, 14 |
 | Florey, Howard (1898 đến 1968) | đứng đầu nhóm ở Oxford đã lấy được penicillin | 13, 14 |
 | Florey, Mary Ethel | cho bệnh nhân dùng penicillin và ghi lại những gì xảy ra | 13, 14 |
-| Fortey, Emily | cùng kí bức thư thỉnh cầu năm 1904 và làm nghiên cứu | 14 |
+| Fortey, Emily | cùng kí bức thư thỉnh nguyện năm 1904 và làm nghiên cứu | 14 |
 | Fortin, Nicolas | làm ba cái cân của Lavoisier | 5 |
 | Foster, Carey | hỏi rằng xếp theo bảng chữ cái thì có được không | 9 |
 | Fourché | làm bộ quả cân theo hệ thập phân | 5 |
@@ -379,5 +379,5 @@ Ba mươi dòng này cũng thuộc danh sách ấy. Một dòng có thể là m�
 | những người bệnh ở Kalihi, Honolulu | nhận thứ dầu ở dạng mới | 13 |
 | công nhân ở Seaford | kéo sợi nylon | 13 |
 | những người đập quặng để lấy chì năm 1914 | Cornwall, Ceylon, Joachimsthal, Colorado, Bắc Carolina | 14 |
-| mười chín người năm 1904 | cùng kí bức thư thỉnh cầu gửi Hội Hoá học; vài người trong số họ có trong các bảng ở trên | 14 |
+| mười chín người năm 1904 | cùng kí bức thư thỉnh nguyện gửi Hội Hoá học; vài người trong số họ có trong các bảng ở trên | 14 |
 | những người thợ gốm | nung các bình để nuôi nấm mốc làm ra penicillin | 14 |
