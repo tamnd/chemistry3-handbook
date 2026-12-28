@@ -6,7 +6,7 @@ The metal holds a half. A half of an alkene on a metal is a carbon atom with two
 
 ## In one way, out the other {#sec:mts-in-and-out}
 
-Now put the metal carbene and an alkene side by side. There are two double bonds, M to C and C to C, and four atoms that have to change partners: one metal and three carbon atoms.
+Now think of the metal carbene and an alkene side by side. There are two double bonds, M to C and C to C, and four atoms that have to change partners: one metal and three carbon atoms.
 
 ::: figure fig:mts-colours {fig=i3-13-square-with-colours width=1}
 The square. The alkene brings the halves in two colours, and the metal has a half in a third one. After the square the metal holds a new half, and its old half has left with the other half of the alkene. R, R′ and R″ are any groups.
@@ -18,7 +18,7 @@ The square. The alkene brings the halves in two colours, and the metal has a hal
 4. The new alkene leaves, and the place is empty again.
 
 ::: definition def:mts-metallacyclobutane (Metallacyclobutane) {lean="none: a definition"}
-A **metallacyclobutane** is a ring of four atoms in which one is a metal and three are carbon atoms, all held by single bonds.
+A *metallacyclobutane* is a ring of four atoms in which one is a metal and three are carbon atoms, all held by single bonds.
 :::
 
 The name says it: cyclobutane is the ring of four carbon atoms, and here a metal has taken the place of one of them.
@@ -75,7 +75,7 @@ Propene can lie down in two directions. With its $\ce{CH2}$ end next to the $\ce
 
 If all four cases are equally frequent, every second closed square gives back what came. And in the end, when half of the propene has turned into the other two alkenes, the new alkenes react as well, and they go back to propene as often as propene goes to them. The wheel turns and turns, and the mixture stands still. You know this from each [[chemical-equilibrium]] of this book.
 
-A heavy label can show the hidden rounds. Mix light propene with propene that is heavy from end to end. The $\ce{=CH2}$ and $\ce{=CD2}$ ends change partners, and propene molecules that are half heavy appear, also in the rounds in which no ethene and no but-2-ene is made.
+A heavy label can show the hidden rounds. Suppose that a chemist mixes light propene with propene that is heavy from end to end. The $\ce{=CH2}$ and $\ce{=CD2}$ ends change partners, and propene molecules that are half heavy appear, also in the rounds in which no ethene and no but-2-ene is made.
 
 ## Three witnesses {#sec:mts-witnesses}
 

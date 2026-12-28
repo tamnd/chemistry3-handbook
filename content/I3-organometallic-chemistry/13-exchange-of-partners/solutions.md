@@ -139,13 +139,13 @@ Two reasons: the exchange is not at its end yet, for one began with P and Q and 
 :::
 
 ::: answer exr:mts-hold-it-lower
-2 : $\tfrac1{40}$, $\tfrac1{760}$ and $\tfrac1{19800}$. 3 : by 19 and by 26. 4 : half as much left over needs a quarter of the ethene.
+2 : $\tfrac1{40}$, $\tfrac1{760}$ and $\tfrac1{19{,}800}$. 3 : by 19 and by 26. 4 : half as much left over needs a quarter of the ethene.
 :::
 
 ::: solution exr:mts-hold-it-lower
 1. Of 1 propene $1 - x$ is left, but-2-ene is $x/2$, and ethene is $e$. So $e \cdot \tfrac{x}{2}/(1-x)^2 = \tfrac14$. Multiply by 2 and divide by $e$.
-2. $0.80/0.04 = 20 = 1/(2e)$, so $e = 1/40$. $0.95/0.0025 = 380$, so $e = 1/760$. $0.99/0.0001 = 9900$, so $e = 1/19800$.
-3. $760/40 = 19$ and $19800/760 = 26$.
+2. $0.80/0.04 = 20 = 1/(2e)$, so $e = 1/40$. $0.95/0.0025 = 380$, so $e = 1/760$. $0.99/0.0001 = 9900$, so $e = 1/19{,}800$.
+3. $760/40 = 19$ and $19{,}800/760 = 26$.
 4. Near the end $x$ is almost 1, and $(1-x)^2 \approx 2e$. The rest that is left over goes with the *square root* of the ethene. For half of the rest one needs a quarter of the ethene.
 
 *Look back.* The square comes from the two molecules of propene in the equation.
@@ -157,7 +157,7 @@ Two reasons: the exchange is not at its end yet, for one began with P and Q and 
 
 ::: solution exr:mts-warm-the-door
 1. $100.4/2.770 = 36.25$, and $k = 6.94 \times 10^{12} \times \mathrm{e}^{-36.25} = 1.25 \times 10^{-3}\ \mathrm{s^{-1}}$. The half-life is $\ln 2/k = 550$ s, about 9 minutes.
-2. 12 hours are 43 000 s, and $43\,000/550 = 79$.
+2. 12 hours are 43,000 s, and $43{,}000/550 = 79$.
 3. The height is $\Delta H^\ddagger - T\Delta S^\ddagger$. When a phosphine leaves, one particle becomes two, and disorder grows. So the height should fall a little when it gets warmer, and the door is probably faster still.
 4. The metal carbene also breaks down faster, above all the form with $\ce{=CH2}$. Warming pays only as long as the door gains more than the grave.
 :::
@@ -240,8 +240,8 @@ Ask at each station: which guests fit in, and does the metal have a way to see t
 3. More than one answer is good. Here are four.
    - *Another label.* One turns R′−X into R′−M beforehand. Then it is a cross-coupling, and the doors sort. The cost is one more step, and a metal compound that is often sensitive or poisonous.
    - *Much of one partner.* With 9 R′−X for one R−X nine tenths of R end in R−R′. The cost is a heap of R′−R′.
-   - *Two speeds.* If the two halides are opened at very different speeds, the quick one is on the metal first. This helps only if the *second* step prefers the slow one, and one has to say why it should.
-   - *Two metals.* Each of two metals takes only one of the halides, and then one of them hands its group to the other. The cost is that both must work in the same flask and leave each other alone.
+   - *Two speeds.* If the two halides are opened at widely different speeds, the quick one is on the metal first. This helps only if the *second* step prefers the slow one, and one has to say why it should.
+   - *Two metals.* Each of two metals takes only one of the halides, and then one of them hands its group to the other. The cost is that both must work in the same flask and not disturb each other.
 
 *Look back.* Your answer is good if it says how the metal could *know* what it already holds.
 :::
@@ -256,7 +256,7 @@ Write the shares at the end if PQ is 80 %. Then think of the catalyst as somethi
 
 ::: solution exr:mts-eighty-in-a-closed-flask
 1. At most 50 % for one to one.
-2. With 80 % PQ there are 10 % PP and 10 % QQ: $K = 0.1 \times 0.1/0.8^2 = 1/64$. The free energy is $RT\ln 64 = 10.3$ kJ/mol. Counting alone gives $RT\ln 4 = 3.4$. So the halves themselves would have to bring 6.9 kJ/mol. That is possible: a double bond with small and large groups at the right places can be better off than another one.
+2. With 80 % PQ there are 10 % PP and 10 % QQ: $K = 0.1 \times 0.1/0.8^2 = 1/64$. The free energy is $RT\ln 64 = 10.3$ kJ/mol. Counting by itself gives $RT\ln 4 = 3.4$. So the halves themselves would have to bring 6.9 kJ/mol. That is possible: a double bond with small and large groups at the right places can be better off than another one.
 3. *At the end* the shares belong to the alkenes and not to the metal. If the old catalyst has reached its end at 50 %, the new one cannot end at 80 %. *Before the end* a catalyst can have a taste: it can make PQ fast and touch it again only slowly. Then a sample in the middle of the reaction has more than 50 %.
 4. Some good questions. Did you start from pure PQ as well, and where did it end? (80 % again: this is the end. 50 %: the first number was taken on the way.) How did the share change with time? Was the flask closed for a gas, too, or was there much empty room above the liquid into which ethene could go? Was the ratio one to one until the end? Is 80 % the share of all alkenes, or the part of the dear partner that was used?
 

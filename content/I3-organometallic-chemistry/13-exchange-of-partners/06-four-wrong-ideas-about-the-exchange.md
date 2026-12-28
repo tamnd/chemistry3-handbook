@@ -25,5 +25,5 @@ One phosphine has to leave first, and what works has 14 electrons (@sec:mts-rich
 ::: misconception mis:mts-palladium-glues (Palladium holds the two groups together until they stick)
 "The metal brings the partners near to each other, and then they bind."
 
-Nearness is not enough. If it were, A−A and B−B would form as well as A−B. The metal goes through three steps, and in each of them it is another metal: palladium(0) takes the halide only, palladium(II) with a halogen takes the other group only, and palladium(II) with two carbon groups lets them go (@prop:mts-three-steps-of-a-coupling). It does not glue. It keeps an order.
+Nearness is not enough. If it were, A−A and B−B would form as well as A−B. The metal goes through three steps, and in each of them it is another metal: palladium(0) takes the halide only, palladium(II) with a halogen takes the other group only, and palladium(II) with two carbon groups lets them go (@prop:mts-three-steps-of-a-coupling). It does not glue. It keeps an order (@sec:mts-two-labels).
 :::

@@ -49,7 +49,7 @@ The pieces, and the two rules. Copy them by hand. A card with A and B is a pente
 
 ## Compare {#sec:mts-paper-compare}
 
-These are the averages of very many games on a computer. The last column says how far a single game often is from the average of the middle one.
+These are the averages of 40,000 games on a computer. The last column says how far a single game often is from the average of the middle one.
 
 | Rule and moment | A and A | A and B | B and B | often off by |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ These are the averages of very many games on a computer. The last column says ho
 
 *How sure is one game?* With the second rule eight or more mixed chains of ten come out in about 5 of 100 games. So a single unlucky game could fool you. That is why step 10 asks for a second one.
 
-*What the model has right.* The metal remembers one half, and this alone makes the two ends independent.
+*What the model has right.* The metal remembers one half, and only this makes the two ends independent.
 
 *What it has wrong.* In a flask the chains exchange while others are still forming, and the metal takes finished chains as well as new rings. And why 5.3 and not 5.0 in the fourth row? Because there are exactly ten A and ten B. An A that has found its place leaves nine A and ten B for the other end: $10 \times \tfrac{10}{19} = 5.3$. In a flask with $10^{20}$ halves nobody would notice.
 

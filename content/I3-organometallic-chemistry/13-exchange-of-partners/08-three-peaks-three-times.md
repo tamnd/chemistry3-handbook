@@ -32,7 +32,7 @@ The table is the one of @fig:mts-runs. The amounts are relative to each other, a
 
 *Which run decides?* The first one. At 24 % the path pair by pair foretells 69 for the middle chain, and 52 was found. At 14 minutes both foretell 50.
 
-*The group with 58.* With 2.85 in the middle and 0.95 at both sides the share is 60 %, and with 2.75 and 1.05 it is 57 %. So rounding alone does not bring it to 50. The amounts are small, and the error of the measurement is larger than the last digit. The lecture gives no errors.
+*The group with 58.* With 2.85 in the middle and 0.95 at both sides the share is 60 %, and with 2.75 and 1.05 it is 57 %. So rounding by itself does not bring it to 50. The amounts are small, and the error of the measurement is larger than the last digit. The lecture gives no errors.
 
 *A small excess?* The nine shares have the average 51.6, and they lie between 46.8 and 58.3. In the six groups with larger amounts they lie between 49.6 and 52.6, again with the average 51.6. It could be chance. It could be a metal that keeps one of the two halves a little more often: with 60 to 40 in place of 50 to 50 the middle share would be $0.6^2 + 0.4^2 = 52\ \%$. The table cannot tell these two apart, and it does not have to. The question was 52 or 69.
 

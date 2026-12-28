@@ -16,7 +16,7 @@ The couplings have a longer list of names than any prize can hold. The backgroun
 
 Which species waits in the flask? With a phosphine it is often the form with $\ce{=CH2}$ and a phosphine. But it need not be. In 2024 a group in Bergen let a computer look for better neighbours for ruthenium. It took this form as the one that waits. The best proposal was made in the laboratory, and it was *slower* than a known catalyst. The reason that they give: here the square itself is what waits [@foscato2024]. That is the lesson of Chapter 10 at a new place: ask who waits before you make the wheel faster.
 
-The lower and the upper family of ruthenium catalysts are not finished either. The heights of @fig:mts-door come from older measurements, and we have not opened the first papers [@jawiczuk2018].
+Nor is the comparison of the ruthenium catalysts finished. The heights of @fig:mts-door come from older measurements, and we have not opened the first papers [@jawiczuk2018].
 
 ## Where it goes
 

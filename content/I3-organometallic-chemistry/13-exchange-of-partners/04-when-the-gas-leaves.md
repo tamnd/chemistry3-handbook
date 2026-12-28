@@ -11,7 +11,7 @@ Almost nothing pushes. When the halves do not care where they are, the mixture g
 ::: example ex:mts-half-of-the-propene (Half of the propene)
 *The question.* Propene exchanges its halves until nothing changes any more. How much is left?
 
-*Halves.* Each propene brings one half $\ce{=CH2}$ and one half $\ce{=CH-CH3}$. So there are equally many of both. Put them into a bag, mix them, and draw pairs. The four equal cases are the ones of @prop:mts-one-two-one:
+*Halves.* Each propene brings one half $\ce{=CH2}$ and one half $\ce{=CH-CH3}$. So there are equally many of both. Think of them as cards in a bag from which pairs are drawn. The four equal cases are the ones of @prop:mts-one-two-one:
 
 - two $\ce{=CH2}$: ethene, $\tfrac14$;
 - one of each: propene, $\tfrac12$;
@@ -38,15 +38,15 @@ $$2f(1-f).$$ {#eq:mts-mixed}
 Shares of the three alkenes when two of them are mixed and exchange until the end. All halves are taken as equal. The mixed product has its maximum in the middle, and it is never more than one half.
 :::
 
-The curve has its top at $f = \tfrac12$, and there it is ½. So chance alone never gives more than 50 % of the mixed product. That is a poor result if the mixed product is what you want.
+The curve has its top at $f = \tfrac12$, and there it is ½. So chance by itself never gives more than 50 % of the mixed product. That is a poor result if the mixed product is what you want.
 
-But look at it from the side of one partner. Suppose that but-2-ene is dear and ethene is cheap. Take three ethene for one but-2-ene. Then $f = \tfrac34$, and a half $\ce{=CH-CH3}$ meets a $\ce{=CH2}$ in three of four cases. So 75 % of the dear partner ends in the mixed product, and what is left over is mostly cheap ethene. With nine to one it is 90 %.
+But look at it from the side of one partner. Suppose that but-2-ene is dear and ethene is cheap. With three ethene for one but-2-ene $f = \tfrac34$, and a half $\ce{=CH-CH3}$ meets a $\ce{=CH2}$ in three of four cases. So 75 % of the dear partner ends in the mixed product, and what is left over is mostly cheap ethene. With nine to one it is 90 %.
 
 This is done on a large scale. The process that the industry had found with propene is run backwards now: ethene and but-2-ene go in, and propene comes out, because propene is worth more [@wikipediaolefinconversion2026].
 
 ## Let the gas go {#sec:mts-gas-goes}
 
-There is a second finger to push with, and you know it since P2. Take one of the products away.
+There is a second finger to push with, and you know it since P2. One of the products can be taken away.
 
 Ethene is a gas. If the flask is open to a stream of an inert gas, ethene leaves as soon as it forms. The metal goes on exchanging, and each round that would need ethene to go back finds none.
 
@@ -77,7 +77,7 @@ Who wins? For the metal it is a question of who is nearby. The other end of its 
 
 $$\frac{\text{rings}}{\text{chains}} = \frac{\text{effective molarity}}{\text{concentration}},$$ {#eq:mts-ring-share}
 
-with the [[effective-molarity]] of O3, the concentration at which both ways are equally fast (@def:nbr-effective-molarity).
+with the effective molarity of O3, the concentration at which both ways are equally fast (@def:nbr-effective-molarity).
 
 ::: figure fig:mts-ring-chain {fig=i3-13-ring-or-chain width=1}
 The share of rings against the concentration. The concentration is written as a multiple of the effective molarity, and the scale has equal steps for equal factors. Computed from @eq:mts-ring-share for a step that does not go back.

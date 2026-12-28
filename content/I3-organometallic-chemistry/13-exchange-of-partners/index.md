@@ -3,7 +3,7 @@ title: Exchange of Partners
 ---
 
 ::: figure fig:mts-opening {fig=i3-13-opening-three-peaks width=1}
-Shares of three chains in one flask, after 7 minutes, after 14 minutes and after a day [@chauvinlecture2005]. The gases and liquids behind these bars burn with great ease, and ethene can make people sleepy [@pubchem2026]. The helpers of the old catalysts were alkyls of tin and aluminium. Alkyls of metals burn or poison, and many catch fire in air on their own [@pubchem2026].
+Shares of three chains in three runs, after 7 minutes, after 14 minutes and after a day [@chauvinlecture2005]. The gases and liquids behind these bars burn with great ease, and ethene can make people sleepy [@pubchem2026]. The helpers of the old catalysts were alkyls of tin and aluminium. Alkyls of metals burn or poison, and many catch fire in air on their own [@pubchem2026].
 :::
 
 The danger stands first, as in each chapter of this volume. You need a pencil, some paper and scissors. All substances stay inside their formulas.
@@ -50,7 +50,7 @@ The answers are: $8 + 2 + 4 + 2 = 16$; 14; 16; in half of the throws, for there 
 
 ## Predict
 
-A catalyst cuts double bonds in the middle and joins the halves again as it likes. You give it propene, $\ce{CH3-CH=CH2}$, and nothing else.
+A catalyst cuts double bonds in the middle and joins the halves again as it likes. It gets propene, $\ce{CH3-CH=CH2}$, and nothing else.
 
 1. Which two new alkenes can come out? (One of them has two forms. Count them as one here.)
 2. All halves are equally happy with each other. When nothing changes any more, how much of the propene is left?

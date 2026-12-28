@@ -2,7 +2,7 @@
 title: Two Families
 ---
 
-If a metal carbene is what works, make one and put it to an alkene. It sounds easy. Fischer's carbenes were there, and by themselves they did nothing with ordinary alkenes [@nobelchemistry2005background]. Schrock's first carbene, the one with tantalum from @sec:mca-schrock, did nothing either. For some years the best argument against Chauvin's idea was that no known carbene did what he said.
+If a metal carbene is what works, one only has to make one and bring it to an alkene. It sounds easy. Fischer's carbenes were there, and by themselves they did nothing with ordinary alkenes [@nobelchemistry2005background]. Schrock's first carbene, the one with tantalum from @sec:mca-schrock, did nothing either. For some years the best argument against Chauvin's idea was that no known carbene did what he said.
 
 ## Poor metals {#sec:mts-poor}
 
@@ -20,7 +20,7 @@ Look at @fig:mts-molybdenum and give each neighbour its task.
 
 Count with neutral pieces: molybdenum 6, the carbene 2, the two alkoxides 1 each, the nitrogen 2 for its double line and 2 for its free pair. That is $6 + 2 + 2 + 4 = 14$. Schrock says the same number in his lecture. So this complex has room for an alkene from the start. It is ready in the bottle.
 
-And that is its trouble, too. A metal with 14 electrons and four neighbours is ready for everything. Molybdenum in this state loves oxygen. It takes it from air, from water, from alcohols and from many groups of an ordinary molecule. The work is done under a gas that does nothing [@grubbslecture2005].
+And that is its trouble, too. A metal with 14 electrons and four neighbours is ready for everything. Molybdenum in this state holds oxygen tightly. It takes it from air, from water, from alcohols and from many groups of an ordinary molecule. The work is done under a gas that does nothing [@grubbslecture2005].
 
 ## Rich metals {#sec:mts-rich}
 

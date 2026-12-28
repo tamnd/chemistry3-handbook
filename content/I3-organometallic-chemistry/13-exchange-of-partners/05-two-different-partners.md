@@ -76,7 +76,7 @@ In 1968 Richard Heck let phenyl groups on palladium go into the double bond of e
 
 In 1970 Akio Yamamoto had a nickel atom with two ethyl groups. When he warmed it, or gave it a neighbour that pulls electrons, butane left. That is step 3 by itself, on a complex that one could hold in the hand. In 1972 Makoto Kumada and Kohei Tamao wrote down the wheel with all three steps for nickel and magnesium. Shun-Ichi Murahashi came with palladium in 1975, Ei-ichi Negishi with zinc in 1977, John Stille with tin in 1978, and Akira Suzuki with boron in 1979 [@nobelchemistry2010background].
 
-The prize of 2010 went to Heck, Negishi and Suzuki. Why were zinc and boron worth so much when magnesium had done it before? Because magnesium attacks many other groups in a molecule, and zinc and boron leave them alone. You know the reason from Chapter 9: they are less polar. And Suzuki's boron needs a base. A boron atom with three neighbours holds its carbon group too well. With a fourth neighbour it gets a minus, and then the group goes over to palladium [@suzukilecture2010].
+The prize of 2010 went to Heck, Negishi and Suzuki. Why were zinc and boron worth so much when magnesium had done it before? Because magnesium attacks many other groups in a molecule, and zinc and boron do not touch them. You know the reason from Chapter 9: they are less polar. And Suzuki's boron needs a base. A boron atom with three neighbours holds its carbon group too well. With a fourth neighbour it gets a minus, and then the group goes over to palladium [@suzukilecture2010].
 
 ::: figure fig:mts-check-step {fig=i3-13-check-which-step width=1}
 For @chk:mts-which-step. Four changes at one metal. The names are missing.
