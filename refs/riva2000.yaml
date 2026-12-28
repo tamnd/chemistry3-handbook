@@ -1,0 +1,16 @@
+key: riva2000
+type: article
+authors: [M. Riva, D. Fessas, A. Schiraldi]
+title: "Starch Retrogradation in Cooked Pasta and Rice"
+journal: Cereal Chemistry
+volume: 77
+number: 4
+pages: "433-438"
+year: 2000
+doi: 10.1094/cchem.2000.77.4.433
+url: https://doi.org/10.1094/cchem.2000.77.4.433
+accessed: 2026-12-26
+open: false
+note: "Only the abstract was read: in cooked pasta and rice the starch comes back about 20 times more slowly at 20 °C than at 5 °C."
+uses:
+  E3/02: "Cooked pasta and rice return much faster at 5 °C than at 20 °C."

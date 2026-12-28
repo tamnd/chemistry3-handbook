@@ -1,6 +1,8 @@
 # I2, chapter 2. The ion [Ni(en)3]2+ from the cell and the coordinates of the record 2300357 of the Crystallography Open Database (293 K), as in
 # data/I2/chelate-bite/extract/places.csv, with five decimals in angstroms. The hydrogen atoms are left out. By hand from the coordinates of the ligand in colour:
 # nickel to nitrogen 213.2 pm, nitrogen to nitrogen 279.6 pm, the angle at nickel 2 asin(279.6 / 2 / 213.2) = 81.9 degrees, nickel to carbon 293.7 pm.
+# Source of the places: entry 2300357 of the Crystallography Open Database, from the article of P. Macchi, H.-B. Bürgi, A. S. Chimpri, J. Hauser and Z. Gál, Journal of Applied Crystallography 44, 2011, pages 763 to 771, doi 10.1107/S0021889811016232.
+# Licence of the places: not the licence of this book. The file says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
 uses: space
 inputs:
   - key: ask

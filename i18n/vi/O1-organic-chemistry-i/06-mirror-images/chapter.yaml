@@ -6,6 +6,6 @@ sources: [burwell1953, choi2023, flack2009, gal2008, hughes1937octyl, hughes1937
 sims: []
 data: [O1/angles-1937]
 source: content/O1-organic-chemistry-i/06-mirror-images/chapter.yaml
-source_hash: 56c6e5e6
+source_hash: 834e8f85
 translator: agent:vi-2026-12
 reviewed_by: ""

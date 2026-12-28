@@ -133,7 +133,7 @@ $$ N_\mathrm{tu} = \frac{y_\mathrm{in} - y_\mathrm{out}}{\Delta_\mathrm{lm}} , \
 :::
 
 ::: exercise exr:abx-best-water {level=3 kind=data}
-Take the wash of @ex:abx-tower-height with $H_\mathrm{tu}$ = 0.6 m. Let each metre of tower cost 1,000 in a year, and let pumping and emptying cost 2,000 in a year for each unit of $\dot n_\mathrm{L}/\dot n_\mathrm{G}$. The prices are invented and have no currency.
+Take the wash of @ex:abx-tower-height with $H_\mathrm{tu}$ = 0.6 m. Let each metre of tower cost 1000 in a year, and let pumping and emptying cost 2000 in a year for each unit of $\dot n_\mathrm{L}/\dot n_\mathrm{G}$. The prices are invented and have no currency.
 
 - *(a)* Compute the sum for 1.1, 1.2, 1.5, 2 and 3 times the least water. Plot it.
 - *(b)* Where is the lowest point? Take more values until you know it to a tenth.
@@ -143,7 +143,7 @@ Take the wash of @ex:abx-tower-height with $H_\mathrm{tu}$ = 0.6 m. Let each met
 :::
 
 ::: exercise exr:abx-leaky-loop {level=3 kind=context}
-A wash has 1,000 L of solvent, which goes round four times in an hour. In each round 0.1 percent of it gets lost, into the gas and through small leaks. The numbers are invented.
+A wash has 1000 L of solvent, which goes round four times in an hour. In each round 0.1 percent of it gets lost, into the gas and through small leaks. The numbers are invented.
 
 - *(a)* How much solvent must be added in a day to keep the amount the same?
 - *(b)* Nobody adds any. After how many days is half of it gone?

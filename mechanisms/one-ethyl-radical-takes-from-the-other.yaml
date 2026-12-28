@@ -1,0 +1,13 @@
+# One ethyl radical takes a hydrogen atom of the other one. Ethane and ethene come out, and no radical is left.
+id: one-ethyl-radical-takes-from-the-other
+name: one ethyl radical takes from the other
+states:
+  - smiles: "[CH3:1][CH2:2].[H:3][CH2:4][CH2:5]"
+    xy: {1: [0, 0], 2: [1.2, 0], 3: [2.8, 0], 4: [3.9, 0], 5: [5.1, 0]}
+    arrows:
+      - {from: 2, to: 2-3, electrons: 1}
+      - {from: 3-4, to: 2-3, electrons: 1}
+      - {from: 3-4, to: 4-5, electrons: 1}
+      - {from: 5, to: 4-5, electrons: 1}
+  - smiles: "[CH3:1][CH2:2][H:3].[CH2:4]=[CH2:5]"
+    xy: {1: [0, 0], 2: [1.2, 0], 3: [2.3, 0], 4: [3.7, 0], 5: [4.9, 0]}

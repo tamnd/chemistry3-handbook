@@ -79,7 +79,7 @@ A primer is a single strand, and a single strand can fold (@sec:dna-rna-folds). 
 *A bad primer.* Take the word GCATTGTTCCACAATGCCAC. Its first seven letters pair with seven others further on, and three letters are left for the loop. At 37 °C and 0.05 mol/L of salt this fold holds with 12.7 kJ/mol, and less than one strand in a hundred is open. The fold melts only at about 57 °C. And a strand with the fitting text would hold this primer up to 57 °C too. *Fold and target ask for it at the same temperature, and there about half of it is folded.*
 
 ::: figure fig:pcr-folds {fig=b3-12-arrow-that-folds width=1}
-Two primers folded back on themselves. On the left the good one with a stem of three pairs, on the right the bad one with seven.
+Two primers folded back on themselves. On the left the good one with a stem of three pairs, on the right the bad one with seven. Both shares are for 0.05 mol/L of salt.
 :::
 
 (We lowered the gain of the stem for thin salt with the rule of Volume B1. For the loop we used the price in 1 mol/L of salt, since our source gives no other.)

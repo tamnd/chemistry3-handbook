@@ -1,0 +1,15 @@
+key: xu2024
+type: article
+authors: [Dongyu Xu, Xiaojie Zhang, Zhengyu Chen, Linzhou Zhang]
+title: "Molecular-Level Kinetic Model for Light Hydrocarbon Steam Cracking Based on the SU-BEM Framework"
+journal: ACS Omega
+volume: 9
+number: 13
+year: 2024
+pages: "14849"
+doi: 10.1021/acsomega.3c07749
+accessed: 2026-12-27
+open: true
+note: "Read in parts through Europe PMC. Its licence allows no changed copy, so the book takes single values only: the temperatures before and after the tubes, and the length of the tubes."
+uses:
+  T4/09: "The gas comes in at about 600 °C and leaves at 840 to 860 °C, and one tube has two passes of 9.96 m."

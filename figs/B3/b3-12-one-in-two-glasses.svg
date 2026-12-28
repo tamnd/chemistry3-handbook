@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure b3-12-one-in-two-glasses from figs/B3/b3-12-one-in-two-glasses.py, function one_in_two; fig:pcr-one-in-two -->
-<metadata id="m3-figure">{"name": "b3-12-one-in-two-glasses", "source": "figs/B3/b3-12-one-in-two-glasses.py", "function": "one_in_two", "labels": ["fig:pcr-one-in-two"], "sha256": "f998f8589f9c38e0d636ef7967eb4f30a58858699d2c0e2f42531c96747536ac", "kind": "particles", "alt": "Six panels with four tubes each. Three red dots lie in the tubes by chance. In most panels one or two of the four tubes stay empty and are marked with no. Under each panel stands how many of the four say yes."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-one-in-two-glasses", "source": "figs/B3/b3-12-one-in-two-glasses.py", "function": "one_in_two", "labels": ["fig:pcr-one-in-two"], "sha256": "4f5b47bfa0ad5992f6f47ad26a84249f35c8f6d8c38543456dad0bdea62e8a88", "kind": "particles", "alt": "Six panels with four tubes each. Three red dots lie in the tubes by chance. In most panels one or two of the four tubes stay empty and are marked with no. Under each panel stands how many of the four say yes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

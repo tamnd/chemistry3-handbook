@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.74pt" height="198.07pt" viewBox="0 0 376.74 198.07">
 <!-- figure b3-12-parts-of-a-curve from figs/B3/b3-12-parts-of-a-curve.py, function parts; fig:pcr-parts -->
-<metadata id="m3-figure">{"name": "b3-12-parts-of-a-curve", "source": "figs/B3/b3-12-parts-of-a-curve.py", "function": "parts", "labels": ["fig:pcr-parts"], "sha256": "c8fd13aa51af950a2cea250ccd83ca1219a2fd3f2fcba8498cd61be916eb8d63", "kind": "graph", "alt": "Two graphs of the same glass against the cycle. On the left the light stays at 0.2 for twenty cycles, climbs and bends over near 1. On the right, on a log scale, the light above the ground is noise at first, then a straight line from cycle 21 to 28, then flat. A red line at 0.1 is crossed at cycle 26.4."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-parts-of-a-curve", "source": "figs/B3/b3-12-parts-of-a-curve.py", "function": "parts", "labels": ["fig:pcr-parts"], "sha256": "6fc85709e8a7fd805dedc7705a377a9bbe4e14131d655f90a491b9f8f18cc0a4", "kind": "graph", "alt": "Two graphs of the same glass against the cycle. On the left the light stays at 0.2 for twenty cycles, climbs and bends over near 1. On the right, on a log scale, the light above the ground is noise at first, then a straight line from cycle 21 to 28, then flat. A red line at 0.1 is crossed at cycle 26.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

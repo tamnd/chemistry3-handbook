@@ -19,7 +19,7 @@ at 1 bar, and 163 at 10 bar.
 
 *In litres.* One cubic metre of biogas, counted at 0 °C and 1 bar, has 44 mol, and 26.4 mol of it is methane. So the water is $262\times26.4 = 6900$ mol, or 125 L.
 
-*Look back.* At 1 bar it would be 1,250 L, more than a cubic metre of water for a cubic metre of gas. So such plants work under pressure. They also cool the water, usually below 10 °C [@wikipediabiogas2026]. At 10 °C the least amount falls from 125 to 83 L.
+*Look back.* At 1 bar it would be 1250 L, more than a cubic metre of water for a cubic metre of gas. So such plants work under pressure. They also cool the water, usually below 10 °C [@wikipediabiogas2026]. At 10 °C the least amount falls from 125 to 83 L.
 :::
 
 The water also takes a little methane, some percent of it. This is lost money, and methane in the air warms the climate. So a wash has to be judged by two numbers: what it takes, and what it takes *by mistake*.

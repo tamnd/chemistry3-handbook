@@ -1,7 +1,7 @@
 ---
 title: Hình ảnh, dữ liệu và từ đây đi tiếp
 source: content/A1-quantitative-analysis/99-back/05-a1-credits.md
-source_hash: 83339ab2
+source_hash: 98a40b49
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,8 @@ reviewed_by: ""
 Tập này không có bức ảnh nào. Mọi hình đều do các chương trình của cuốn sách vẽ ra, và mỗi chương trình nằm trong thư mục `figs/A1` của kho mã nguồn. Cái bình, viên thuốc hay bàn tay đều là hình vẽ. Một đường cong thì hoặc do tính ra, hoặc cho thấy những con số đã đo, và chú thích của nó nói rõ là loại nào. Chỗ nào một trang sổ hay một dãy số do chúng tôi đặt ra thì chú thích cũng nói vậy. Các chương trình có giấy phép MIT, và bạn được sửa chúng.
 
 Phần chữ có giấy phép CC BY-NC-SA 4.0: bạn được chia sẻ và sửa đổi, với điều kiện ghi rõ nguồn, không bán, và khi đưa cho người khác thì giữ nguyên các điều kiện này.
+
+Vị trí các nguyên tử của chiếc vòng quanh potassium ở Chương 12 theo điều kiện của bản ghi gốc, không theo giấy phép của cuốn sách này. Đó là bản ghi 2013646 của Crystallography Open Database, lấy từ bài báo của I. Pantenburg và I. Müller, *Acta Crystallographica C* 59, 2003, m427. Tệp của bản ghi như thế viết (bằng tiếng Anh): "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
 
 ## Dữ liệu
 

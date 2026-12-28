@@ -1,0 +1,14 @@
+key: salin2016
+type: article
+authors: [Karine Salin, Eugenia M. Villasevil, Sonya K. Auer, Graeme J. Anderson, Colin Selman, Neil B. Metcalfe, Christos Chinopoulos]
+title: "Simultaneous measurement of mitochondrial respiration and ATP production in tissue homogenates and calculation of effective P/O ratios"
+journal: Physiological Reports
+volume: 4
+year: 2016
+doi: "10.14814/phy2.13007"
+url: https://doi.org/10.14814/phy2.13007
+accessed: 2026-12-26
+open: true
+note: "The abstract and the results were read. The paper is open under CC BY."
+uses:
+  B2/11: "The P/O ratio of trout liver, below the theoretical value."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="118.87pt" viewBox="0 0 378.1 118.87">
 <!-- figure b3-05-photon-against-bond from figs/B3/b3-05-photon-against-bond.py, function photon_against_bond; fig:dmg-photon-bond -->
-<metadata id="m3-figure">{"name": "b3-05-photon-against-bond", "source": "figs/B3/b3-05-photon-against-bond.py", "function": "photon_against_bond", "labels": ["fig:dmg-photon-bond"], "sha256": "cb623f93132eca63549d8924cc6fe3ce4a152a834271b3f047caf9758668af5e", "kind": "graph", "alt": "A line of energies from 200 to 500 kilojoules per mole. Coloured marks stand for light of 550, 450, 340, 310 and 260 nanometres. A thick grey mark at 350 stands for a single bond between two carbon atoms. Only the light of 340, 310 and 260 nanometres lies at or right of it."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-photon-against-bond", "source": "figs/B3/b3-05-photon-against-bond.py", "function": "photon_against_bond", "labels": ["fig:dmg-photon-bond"], "sha256": "c02008fa8f3784c683b4e95029bb888d3c3391f8034a84a1e99bd9ce99a93c34", "kind": "graph", "alt": "A line of energies from 200 to 500 kilojoules per mole. Coloured marks stand for light of 550, 450, 340, 310 and 260 nanometres. A thick grey mark at 350 stands for a single bond between two carbon atoms. Only the light of 340, 310 and 260 nanometres lies at or right of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

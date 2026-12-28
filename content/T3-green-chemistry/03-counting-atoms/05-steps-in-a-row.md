@@ -66,7 +66,7 @@ One mole of ibuprofen weighs 206.3 g. On the older road the formulas of all reag
 $$ \frac{1}{0.401 \times 0.531} = 4.70\ \text{kg}, \qquad \frac{1}{0.775 \times 0.729} = 1.77\ \text{kg}. $$
 So $E = 3.70$ and $E = 0.77$, without solvent and water.
 
-*Look back.* The new road wins twice: fewer atoms leave, and fewer steps lose something. But the two masses are upper limits. A reagent that comes in at the fifth step meets only the losses of the last two. If every step took the same share of the reagents, we would find 3.67 and 1.60 kg. The order stays, the numbers do not. So we say: the newer road needs less than half of the reagents.
+*Look back.* The new road wins twice: fewer atoms leave, and fewer steps lose something. But the two masses are upper limits. A reagent that comes in at the fifth step meets only the losses of the last two. If every step took the same share of the reagents, we would find 3.67 and 1.60 kg. The order stays, the numbers do not. In both counts the newer road needs less than half of the reagents.
 :::
 
 ::: figure fig:cta-two-circles {fig=t3-03-two-circles width=1}

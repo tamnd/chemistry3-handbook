@@ -1,5 +1,7 @@
 # I2, chapter 11. A nickel ion with six ammonia or with three en, turned by the reader. The places of the en ion are measured, entry 2300357 of the
 # Crystallography Open Database. The ammonia ion is an ideal octahedron with the distance of entry 2010746. Still picture: figs/I2/i2-11-opening.py.
+# Source of the places: entry 2300357 of the Crystallography Open Database, from the article of P. Macchi, H.-B. Bürgi, A. S. Chimpri, J. Hauser and Z. Gál, Journal of Applied Crystallography 44, 2011, pages 763 to 771, doi 10.1107/S0021889811016232.
+# Licence of the places: not the licence of this book. The file says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
 uses: space
 inputs:
   - key: ion

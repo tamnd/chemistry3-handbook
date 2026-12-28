@@ -24,8 +24,9 @@ layout:
     - [0, -2.879]
     - [0.985, -2.706]
     - [1.851, -2.206]
+# Licence of the places under "space": not the licence of this book. The file of the entry says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
 space:
-  source: "Crystallography Open Database, entry 2013646, crystal structure of [K(18-crown-6)]I5 at 170 K by Pantenburg and Mueller, 2003, 10.1107/S010827010301953X; the potassium ion lies at the origin"
+  source: "Crystallography Open Database, entry 2013646, crystal structure of [K(18-crown-6)]I5 at 170 K, from the article of I. Pantenburg and I. Müller, Acta Crystallographica C 59, 2003, pages m427 to m428, 10.1107/S010827010301953X; the potassium ion lies at the origin"
   xyz:
     - [-2.262, 2.799, -0.374]
     - [-1.053, 3.49, 0.183]
