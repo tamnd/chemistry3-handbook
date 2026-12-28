@@ -27,7 +27,7 @@ This map knows only iron and water. Give it sulfur, and a field of $\ce{FeS2}$ o
 One border of the map does most of the work in this chapter, the one between dissolved iron and the red solid:
 $$ \ce{Fe2O3(s) + 6H+(aq) + 2e- -> 2Fe^2+(aq) + 3H2O(l)}. $$
 Two electrons cross and six hydrogen ions take part, so the line leans steeply. You derived such a line in @ex:pou-leaning-line. For any amount of dissolved iron it is
-$$ E = 0.658 - 0.1775\,\mathrm{pH} - 0.0592\,\log\,[\ce{Fe^2+}], $$ {#eq:rbd-iron-line}
+$$ E = \qty{0.658}{} - \qty{0.1775}{}\,\mathrm{pH} - \qty{0.0592}{}\,\log\,[\ce{Fe^2+}], $$ {#eq:rbd-iron-line}
 in volts at 25 °C, with the concentration in mol/L. Above the line the red solid is stable. Below it, iron goes into the water.
 
 ::: example ex:rbd-iron-stops (Clear or red?)
@@ -45,7 +45,7 @@ Water at pH 7 holds $10^{-6}$ mol/L of iron. That is 56 µg in a litre. At which
 (The numbers are those of Volume P7. A newer table gives $\ce{Fe^2+}$ another energy [@robie1995], and with it the border lies at −0.13 V. The second digit of such a map is a matter of the table.)
 
 How much iron may a water hold? Turn the equation round:
-$$ \log\,[\ce{Fe^2+}] = \frac{0.658 - 0.1775\,\mathrm{pH} - E}{0.0592}. $$ {#eq:rbd-how-much}
+$$ \log\,[\ce{Fe^2+}] = \frac{\qty{0.658}{} - \qty{0.1775}{}\,\mathrm{pH} - E}{\qty{0.0592}{}}. $$ {#eq:rbd-how-much}
 For each 0.0592 V that you go down, the water holds ten times more. For each step of the pH to the left it holds a thousand times more.
 
 ::: figure fig:rbd-how-much-iron {fig=e4-10-how-much-iron-may-dissolve width=1 interactive=how-much-iron-may-dissolve}

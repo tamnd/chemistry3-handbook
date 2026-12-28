@@ -39,7 +39,7 @@ A **mineral buffer** is a set of minerals that take part in one reaction with ox
 Laboratories use such mixtures on purpose. A powder of nickel and nickel oxide beside a sample keeps the sample at one oxygen fugacity through a long experiment, and nobody has to turn a tap [@wikipediamineralbuffer2026].
 
 What is the price? Write the reaction for *one* mole of $\ce{O2}$. All solids are pure and count as 1 (@sec:ext-solids), so only the gas is left in the constant: $K = p^\circ / f_{\ce{O2}}$ with $p^\circ = \qty{1}{bar}$. With $\Delta G^\circ = -RT \ln K$ (@eq:ext-rule) this gives
-$$ \log\,(f_{\ce{O2}}/p^\circ) = \frac{\Delta G^\circ}{2.303\,RT}. $$ {#eq:rbd-buffer}
+$$ \log\,(f_{\ce{O2}}/p^\circ) = \frac{\Delta G^\circ}{\qty{2.303}{}\,RT}. $$ {#eq:rbd-buffer}
 The amounts of the minerals do not stand in it. One grain of each is enough, as one piece of ice is enough for 0 °C.
 
 ## Four pairs {#sec:rbd-four-pairs}
