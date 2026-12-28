@@ -1,0 +1,11 @@
+key: epacalculator2026
+type: web
+title: "Calculate Your Radiation Dose"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: https://www.epa.gov/radiation/calculate-your-radiation-dose
+accessed: 2026-12-28
+open: true
+note: "A work of the government of the United States. The year is the year of reading."
+uses:
+  P10/06: "6.2 mSv are about 62 chest X-rays, what the mean hides, and that a sum of doses is no reason for or against an examination."
