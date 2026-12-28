@@ -135,7 +135,7 @@ def errors():
         for name, text in REACTIONS.items():
             n = sides(text)
             known = -sum(c * reference[x] for x, c in n.items())
-            rows.append([m, s, name, "%.1f" % known, "%.1f" % (sum(c * e[m, s, x] for x, c in n.items()) * KJ - known)])
+            rows.append([m, s, name, f"{known:.1f}", f"{sum(c * e[m, s, x] for x, c in n.items()) * KJ - known:.1f}"])
     return rows
 
 
@@ -154,7 +154,7 @@ def check():
     for m, s in LEVELS:
         x = {r[2]: float(r[4]) for r in old if r[:2] == [m, s]}
         worst = max(x, key=lambda k: abs(x[k]))
-        print("%-8s %-8s mean %7.1f  size %6.1f  worst %7.1f %s" % (m, s, sum(x.values()) / 15, sum(map(abs, x.values())) / 15, x[worst], worst))
+        print(f"{m:8} {s:8} mean {sum(x.values()) / 15:7.1f}  size {sum(map(abs, x.values())) / 15:6.1f}  worst {x[worst]:7.1f} {worst}")
     print("many-levels: 15 reactions, 9 levels, all right")
 
 

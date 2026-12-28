@@ -1,43 +1,27 @@
-"""Q2, Chapter 2, fig:lev-guess-time, the still picture. Data: data/Q2/chain-times, times.csv."""
-from _q2_02 import COLOUR, FULL, STRUT, computed, figure, frame, math, page
-from _q2_02_shop import POWERS, chain_line
+"""Q2, Chapter 2, fig:lev-guess-time, the still picture: from a run of one minute to a larger molecule, by the law of the chapter."""
+from _q2_02 import FULL, HYBRID, SLOPE, STRUT, WAVE, figure, frame, math, page
 
-NICE = ((1, "1 s"), (60, "1 min"), (3600, "1 h"), (86400, "1 day"), (3.156e7, "1 year"))
-
-
-def count(n):
-    return 24 * n + 10        # functions of a chain with n carbon atoms in def2-SVP: 14 for each C, 5 for each H
+NICE = ((1, "1 min"), (60, "1 h"), (1440, "1 day"), (43200, "30 days"), (525600, "1 year"), (5256000, "10 years"))
+POWERS = ((3, SLOPE, "power 3: PBE"), (4, HYBRID, "power 4: HF, B3LYP"), (5, WAVE, "power 5: MP2"), (7, WAVE, "power 7: CCSD(T)"))
 
 
-@figure("q2-02-guess-the-time", size=(FULL, 3.2), aspect="auto", kind="graph",
-        alt="A graph with the number of carbon atoms from 1 to 40 to the right and the processor time from less than one second to more than a year upwards. Five methods have open circles for one to five carbon atoms and a dashed "
-            "line that goes on to forty. The dashed lines spread far apart, and that of CCSD(T) is far above all others.")
+@figure("q2-02-guess-the-time", size=(FULL, 3.0), aspect="auto", kind="graph",
+        alt="A graph with the size of a molecule, from the size of the small run to ten times this size, to the right, and the time from one minute to more than ten years upwards. Four straight lines begin at one minute. "
+            "The line for the power 3 ends below one day, and that for the power 7 ends near twenty years.")
 def guess(c):
-    page(c, FULL, 3.2)
-    lines = {m: chain_line(m) for m in POWERS}
-    top = max(line(count(40)) for _, line in lines.values())
-    low, high = math.floor(min(math.log10(t) for p, _ in lines.values() for _, t in p)), math.ceil(math.log10(top))
-    f = frame(c, (math.log10(30), math.log10(1100)), (low, high), (1.6, 1.2, 10.9, 7.4))
+    page(c, FULL, 3.0)
+    f = frame(c, (0, 1), (0, 7.2), (1.9, 1.15, 9.5, 7.0))
     f.axes("", "", grid=False, xticks=[], xticklabels=[], yticks=[], yticklabels=[])
     for t, word in NICE:
-        if low <= math.log10(t) <= high:
-            y = f(0, math.log10(t))[1]
-            c.segment((1.6, y), (10.9, y), color="light", width=0.8)
-            c.text((1.5, y), STRUT + word, pos="left", gap=0, size="footnotesize")
-    for n in (1, 2, 4, 6, 10, 20, 40):
-        x = f(math.log10(count(n)), 0)[0]
-        c.tick((x, 1.2), (0, 1))
-        c.label((x, 1.2), str(n), pos="below", size="footnotesize", gap=2.6, math=False, tick=True)
-    ends = []
-    for m, (points, line) in lines.items():
-        c.path([f(math.log10(k), math.log10(line(k))) for k in (count(4), count(40))], color=COLOUR[m], width=1.1, dash="dashed")
-        for k, t in points:
-            computed(c, f(math.log10(k), math.log10(t)), COLOUR[m], r=2.2)
-        ends.append([f(0, math.log10(line(count(40))))[1], m])
-    ends.sort()
-    for i in range(1, len(ends)):
-        ends[i][0] = max(ends[i][0], ends[i - 1][0] + 0.42)
-    for y, m in ends:
-        c.text((11.0, y), STRUT + m, pos="right", gap=0, color=COLOUR[m])
-    c.text((0.05, 7.8), STRUT + "processor time of one energy in def2-SVP", pos="right", gap=0)
-    c.text((6.2, 0.25), STRUT + "number of carbon atoms")
+        y = f(0, math.log10(t))[1]
+        c.segment((1.9, y), (9.5, y), color="light", width=0.8)
+        c.text((1.75, y), STRUT + word, pos="left", gap=0, size="footnotesize")
+    for n in (1, 2, 3, 4, 6, 8, 10):
+        x = f(math.log10(n), 0)[0]
+        c.tick((x, 1.15), (0, 1))
+        c.label((x, 1.15), str(n), pos="below", size="footnotesize", gap=2.6, math=False, tick=True)
+    for p, colour, words in POWERS:
+        c.path([f(0, 0), f(1, p)], color=colour, width=1.3)
+        c.text((f(1, p)[0] + 0.2, f(1, p)[1]), STRUT + words, pos="right", gap=0, color=colour)
+    c.text((0.05, 7.35), STRUT + "time of one energy, if the small run took one minute", pos="right", gap=0)
+    c.text((5.7, 0.25), STRUT + "how many times as large as the small molecule")

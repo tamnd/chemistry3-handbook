@@ -1,11 +1,12 @@
 """Shared by the figures of Q2, Chapter 2: the tables of the chapter, the colours and names of the methods, a scale with steps of ten, a printed
 table and a stack of levels with electrons.
 
-The numbers come from data/Q2/water-ladder, water-map, methods-15, alkane-shapes, chain-times and small-pairs, and from data/Q1/bonds-hf.
+The numbers come from data/Q2/water-ladder, many-levels, few-lifts and small-field.
 """
 
 import csv
 import math
+from itertools import pairwise
 from pathlib import Path
 
 import numpy as np
@@ -18,10 +19,9 @@ from chb.figlib.molecules import structure
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 KJ = 2625.5            # kJ/mol for one hartree
-COLOUR = {"HF": HF, "LDA": SLOPE, "PBE": SLOPE, "PBE-D4": SLOPE, "B3LYP": HYBRID, "B3LYP-D4": HYBRID, "PBE0": HYBRID, "wB97X-V": HYBRID, "MP2": WAVE, "CCSD": WAVE,
+COLOUR = {"HF": HF, "LDA": SLOPE, "PBE": SLOPE, "B3LYP": HYBRID, "PBE0": HYBRID, "wB97X-D": HYBRID, "MP2": WAVE, "CCSD": WAVE,
           "CCSD(T)": WAVE, "all": INK}
-SET = {"sto-3g": "STO-3G", "6-31g": "6-31G", "6-31g*": "6-31G*", "def2-svp": "def2-SVP", "def2-tzvp": "def2-TZVP", "cc-pvdz": "cc-pVDZ", "cc-pvtz": "cc-pVTZ", "aug-cc-pvdz": "aug-cc-pVDZ",
-       "cc-pvqz": "cc-pVQZ", "cc-pv5z": "cc-pV5Z", "aug-cc-pvtz": "aug-cc-pVTZ", "aug-cc-pvqz": "aug-cc-pVQZ"}
+WATER = 263.9          # kJ/mol that come out when one molecule of water is made from its gases: half of the reaction "water" in many-levels/errors.csv
 
 
 def rows(*path):
@@ -34,11 +34,29 @@ def table(folder, name, volume="Q2"):
 
 
 def method(name):
-    return name.replace("wB97X-V", "ωB97X-V")
+    return name.replace("wB97X", "ωB97X")
 
 
 def level(name, basis):
-    return method(name) + "/" + SET[basis]
+    return method(name) + "/" + basis
+
+
+def water_map():
+    """The place on the map: the error of the energy of making one water molecule from H2 and half of O2, and the dipole moment in debye, if there is one."""
+    out = {}
+    for r in table("many-levels", "water-map"):
+        energy = (float(r["h2o_Eh"]) - float(r["h2_Eh"]) - float(r["o2_Eh"]) / 2) * KJ
+        out[r["method"], r["set"]] = energy + WATER, float(r["dipole_h2o_D"]) if r["dipole_h2o_D"] else None
+    return out
+
+
+def apart(heights, least):
+    """The heights of some labels, pushed upwards until two of them are at least so far from each other. In the old order."""
+    order = sorted(range(len(heights)), key=lambda i: heights[i])
+    out = list(heights)
+    for a, b in pairwise(order):
+        out[b] = max(out[b], out[a] + least)
+    return out
 
 
 def tens(c, axis, k0, k1, at, other, labels=None, size="footnotesize"):
@@ -95,6 +113,6 @@ def levels(c, x, y0, step, pairs, empty, moved=(), gap=0.7, w=0.55, color=INK):
     return heights
 
 
-__all__ = ["BACK", "BAD", "COLOUR", "DATA", "FILL", "FORCE", "FULL", "GOOD", "HF", "HYBRID", "INK", "KJ", "MAIN", "MARK", "MEASURED", "SET", "SLOPE", "STRUT", "WAVE", "bar",
+__all__ = ["BACK", "BAD", "COLOUR", "DATA", "FILL", "FORCE", "FULL", "GOOD", "HF", "HYBRID", "INK", "KJ", "MAIN", "MARK", "MEASURED", "SLOPE", "STRUT", "WAVE", "apart", "bar",
            "box", "by_others", "card", "computed", "electron", "figure", "frame", "level", "levels", "lines", "math", "measured", "method", "molecule", "np", "num",
-           "page", "pl", "printed", "rows", "structure", "table", "tens", "tint"]
+           "page", "pl", "printed", "rows", "structure", "table", "tens", "tint", "water_map"]

@@ -1,8 +1,8 @@
-"""Q2, Chapter 2, fig:lev-three-views. Ethanol as a liquid, as a molecule and as many numbers. Data: data/Q2/methods-15, energies.csv."""
+"""Q2, Chapter 2, fig:lev-three-views. Ethanol as a liquid, as a molecule and as many numbers. Data: data/Q2/many-levels, energies.csv."""
 from _q2_02 import COLOUR, FORCE, FULL, INK, STRUT, card, figure, level, molecule, num, page, structure, tint
 from _q2_02_shop import shop
 
-TAKEN = (("HF", "sto-3g"), ("HF", "def2-tzvp"), ("PBE", "def2-tzvp"), ("B3LYP", "def2-tzvp"), ("wB97X-V", "def2-tzvp"), ("MP2", "cc-pvtz"), ("CCSD(T)", "cc-pvtz"))
+TAKEN = (("HF", "STO-3G"), ("HF", "cc-pVTZ"), ("PBE", "cc-pVTZ"), ("B3LYP", "cc-pVTZ"), ("wB97X-D", "cc-pVTZ"), ("MP2", "cc-pVTZ"), ("CCSD(T)", "cc-pVTZ"))
 
 
 @figure("q2-02-three-views-one-molecule-many-numbers", size=(FULL, 2.5), kind="drawing",
