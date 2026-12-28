@@ -16,7 +16,7 @@ The heating has two reasons. It kills microbes that nobody wants, and it changes
 
 But acid is not a wall. Some harmful bacteria can stand it, and they have made people ill. Heat before and acid after are both needed, and one of them cannot replace the other [@wikipediayoghurt2026]. This is one reason why nobody makes yoghurt for this chapter.
 
-The bacteria take in lactose, cut it with water into glucose and galactose, and make lactic acid:
+Milk of cows holds about 4.8 % of lactose [@wikipedialactose2026]. The bacteria take it in, cut it with water into glucose and galactose, and make lactic acid:
 
 $$ \ce{C12H22O11 + H2O -> 4 C3H6O3} $$ {#eq:mbc-lactose}
 

@@ -50,7 +50,7 @@ Not each sauce took this road. Some are made with an acid that cuts the protein 
 
 ## The taste of a cut chain {#sec:mbc-taste-of-cutting}
 
-A protein has hardly any taste. Its links do. One of the most common links in beans and wheat is glutamic acid, and its ion, *glutamate*, is what the tongue reports as umami (@sec:nos-five).
+A protein has hardly any taste. Its links do. One of the most common links in beans and wheat is glutamic acid, and its ion, *glutamate*, is what the tongue reports as umami [@wikipediaumami2026] (@sec:nos-five).
 
 ::: figure fig:mbc-glutamate {fig=e3-12-glutamate-to-the-tongue width=1}
 Glutamic acid at two pH values. Left, in a strong acid at pH 3, the group at the end of the side chain has its hydrogen. Right, at pH 6, it has lost it, and the molecule has one minus charge in total.
