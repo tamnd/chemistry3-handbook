@@ -1,0 +1,15 @@
+key: rodriguesrtd2021
+type: article
+authors: [Alírio E. Rodrigues]
+title: "Residence time distribution (RTD) revisited"
+journal: Chemical Engineering Science
+volume: 229
+pages: "116188"
+year: 2021
+doi: 10.1016/j.ces.2020.116188
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7532993/
+accessed: 2026-12-28
+open: true
+note: "All rights reserved, free to read, so no figure and no table is copied. Read in parts as the text of Europe PMC: the moments of the curve, the pieces of compartment models, the conversion from a curve for segregated and for early mixed flow, and the example of a reactor for a polymer with about 6 percent of the feed in a short circuit."
+uses:
+  T6/08: "Seven ideal pieces from which people build a vessel, and a reactor that sends about 6 percent of its feed past."
