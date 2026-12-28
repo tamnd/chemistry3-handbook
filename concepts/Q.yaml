@@ -531,13 +531,13 @@
     vi: điện tích nguyên tử riêng phần
   forms:
     en: [atomic charges]
-  home: Q2/11-charges-orbitals-and-stories
+  home: Q2/11-charges-orbitals-and-stories/02-five-ways-to-cut
   prerequisites: [electron-density, dipole-moment]
 - id: electrostatic-potential
   term:
     en: electrostatic potential
     vi: thế tĩnh điện
-  home: Q2/11-charges-orbitals-and-stories
+  home: Q2/11-charges-orbitals-and-stories/04-the-field-around
   prerequisites: [electron-density, atomic-charge]
 - id: benchmark-set
   term:

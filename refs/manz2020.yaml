@@ -1,0 +1,15 @@
+key: manz2020
+type: article
+authors: [Thomas A. Manz]
+title: "Seven confluence principles: a case study of standardized statistical analysis for 26 methods that assign net atomic charges in molecules"
+journal: RSC Advances
+volume: 10
+pages: "44121-44148"
+year: 2020
+doi: 10.1039/D0RA06392D
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9058476/
+accessed: 2026-12-28
+open: true
+note: "Read in part, through Europe PMC. It compares 26 rules for about 2000 molecules. The smallest charges come from the rule of Hirshfeld and the largest from QTAIM, with a factor of 4.9 between them. Its Table 2 has twenty charges for the oxygen atom of one computed water molecule. Licence CC BY."
+uses:
+  Q2/11: "Twenty charges for the oxygen atom of water from one cloud (Table 2)."

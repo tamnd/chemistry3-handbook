@@ -1,0 +1,15 @@
+key: mulliken1955
+type: article
+authors: [R. S. Mulliken]
+title: "Electronic Population Analysis on LCAO-MO Molecular Wave Functions. I"
+journal: The Journal of Chemical Physics
+volume: 23
+issue: 10
+pages: "1833-1840"
+year: 1955
+doi: 10.1063/1.1740588
+accessed: 2026-12-28
+open: false
+note: "Not read by us: only the record at Crossref. That the rule shares the overlap in halves is from vegamartin2026, which we read."
+uses:
+  Q2/11: "Who shared the overlap in halves, and when."

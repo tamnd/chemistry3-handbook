@@ -9,3 +9,4 @@ open: true
 note: The table of the page has the original model of 1983, with charges of -0.834 on O and 0.417 on each H, a bond of 0.9572 angstrom, an angle of 104.52 degrees, and the size and depth of the pair of two oxygen atoms.
 uses:
   Q2/09: "The three charges and the shape of the water model TIP3P."
+  Q2/11: "The charge of oxygen in the water model TIP3P."

@@ -1,0 +1,15 @@
+key: lowdin1950
+type: article
+authors: [Per-Olov Löwdin]
+title: "On the Non-Orthogonality Problem Connected with the Use of Atomic Wave Functions in the Theory of Molecules and Crystals"
+journal: The Journal of Chemical Physics
+volume: 18
+issue: 3
+pages: "365-375"
+year: 1950
+doi: 10.1063/1.1747632
+accessed: 2026-12-28
+open: false
+note: "Not read by us: only the record at Crossref. What the rule does is from vegamartin2026, which we read."
+uses:
+  Q2/11: "The name of the rule that first makes the functions stand at right angles."

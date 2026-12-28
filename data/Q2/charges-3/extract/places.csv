@@ -1,0 +1,4 @@
+structure,atom,symbol,x_pm,y_pm,z_pm
+water,1,O,0.000,0.000,0.000
+water,2,H,-0.000,76.263,59.726
+water,3,H,-0.000,-76.263,59.726
