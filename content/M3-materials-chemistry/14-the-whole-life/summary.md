@@ -9,13 +9,13 @@ The whole life of a part in four stations, with the question and the equation th
 :::
 
 - *Embodied energy* is what was spent until one kilogram of a material is ready (@def:las-embodied). Most of it pays for freeing an atom from its partner. Nobody measures it. Somebody counts it, and the counts differ by a factor of almost two (@sec:las-trust).
-- *Compare jobs and not kilograms.* The bill of a part is its mass times this energy (@eq:las-bill). The poles of steel and of aluminium differ by 7.7 for each kilogram and by 1.2 when both do the job and one of them is a tube (@ex:las-poles).
-- *Energy can be the aim of an index.* For a bent pole it is $E^{1/2}/(\rho H_\mathrm{m})$ (@eq:las-energy-index).
-- *A light part must first pay for itself.* The distance is what it costs more, divided by what it saves each time (@eq:las-break-even). In a shelf it never pays.
-- *Years share the making and not the use* (@eq:las-year). So a phone should serve long. An old fridge that needs much power should go (@sec:las-new-is-better).
+- *Compare jobs and not kilograms.* The bill of a part is its mass times this energy, see @eq:las-bill. The poles of steel and of aluminium differ by 7.7 for each kilogram and by 1.2 when both do the job and one of them is a tube (@ex:las-poles).
+- *Energy can be the aim of an index.* For a bent pole it is $E^{1/2}/(\rho H_\mathrm{m})$, see @eq:las-energy-index.
+- *A light part must first pay for itself.* The distance is what it costs more, divided by what it saves each time, see @eq:las-break-even. In a shelf it never pays.
+- *Years share the making and not the use*, see @eq:las-year. So a phone should serve long. An old fridge that needs much power should go (@sec:las-new-is-better).
 - *The shortest life in a thing ends it,* and the joint decides whether one can change this part (@sec:las-screw-or-glue).
-- *Rounds multiply.* After $k$ rounds the share $(c(1-s))^k$ is left (@eq:las-rounds). Guests that hold oxygen less hard than the metal stay in it, and so one sorts before the melt (@sec:las-guests).
-- *Unmixing needs little work, $RT\ln(1/x)$ for a mole* (@eq:las-unmixing). A rare metal is dear because so much heap must be moved for it (@sec:las-unmixing).
+- *Rounds multiply.* After $k$ rounds the share $(c(1-s))^k$ is left, see @eq:las-rounds. Guests that hold oxygen less hard than the metal stay in it, and so one sorts before the melt (@sec:las-guests).
+- *Unmixing needs little work, $RT\ln(1/x)$ for a mole*, see @eq:las-unmixing. A rare metal is dear because so much heap must be moved for it (@sec:las-unmixing).
 - *The fifth line of a job* says how long the part serves and what happens then. The last sentence of a choice says what you do not know (@sec:las-five-lines).
 
 ## What goes wrong, and what helps

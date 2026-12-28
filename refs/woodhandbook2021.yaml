@@ -1,6 +1,7 @@
 key: woodhandbook2021
 type: report
 authors: [Forest Products Laboratory]
+last_names: [Forest Products Laboratory]
 title: "Wood Handbook: Wood as an Engineering Material, General Technical Report FPL-GTR-282"
 publisher: "U.S. Department of Agriculture, Forest Service, Forest Products Laboratory, Madison"
 year: 2021
@@ -12,3 +13,4 @@ uses:
   M3/14: "density, modulus and strength of pine in the table of the milestone"
   M3/05: "Density, modulus and strength in bending of lodgepole pine, white oak and balsa."
   M3/12: "How much softer wood is across its grain."
+  M3/99: "Woods of Table B, the map."

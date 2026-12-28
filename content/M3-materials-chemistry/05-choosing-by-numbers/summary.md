@@ -12,11 +12,11 @@ The chapter on one page.
 
 - *Four lines* describe a job: function, limit, aim, and what is free (@sec:idx-four-lines).
 - *A performance index* is what remains of the material when the free size is taken out (@def:idx-index). It belongs to one job.
-- *Three free sizes, three roots.* A rod in a pull has $E/\rho$ (@eq:idx-m1), a pole that is bent $E^{1/2}/\rho$ (@eq:idx-m2), and a plate that is bent $E^{1/3}/\rho$ (@eq:idx-m3). The more the free size helps, the more a light material is worth.
-- *A property map* shows two properties on scales with powers of ten (@def:idx-map). The families sit in regions. A job is a line, and its slope is the root in the index (@eq:idx-line).
-- *Strength is a second limit.* For a bent pole it brings the index $\sigma_\mathrm{y}^{2/3}/\rho$ (@eq:idx-m4). Compute both masses, and take the larger one. Light loads ask for stiffness, heavy loads for strength.
+- *Three free sizes, three roots.* A rod in a pull has $E/\rho$ @eq:idx-m1, a pole that is bent $E^{1/2}/\rho$ @eq:idx-m2, and a plate that is bent $E^{1/3}/\rho$ @eq:idx-m3. The more the free size helps, the more a light material is worth.
+- *A property map* shows two properties on scales with powers of ten (@def:idx-map). The families sit in regions. A job is a line, and its slope is the root in the index @eq:idx-line.
+- *Strength is a second limit.* For a bent pole it brings the index $\sigma_\mathrm{y}^{2/3}/\rho$ @eq:idx-m4. Compute both masses, and take the larger one. Light loads ask for stiffness, heavy loads for strength.
 - *Shape counts like a material.* A tube of aluminium alloy does the work of a rod with a third of its mass (@ex:idx-tube). Folds do the same for paper (@ex:idx-fold). The thin wall that folds in is the end of it.
-- *A foam* moves down and to the left with the slope 2 (@eq:idx-foam). In this model it makes a better plate, and no better pole.
+- *A foam* moves down and to the left with the slope 2 @eq:idx-foam. In this model it makes a better plate, and no better pole.
 - *Two aims* have no single winner. Throw out what is beaten in both, and then say what a gram less is worth to you. Write down the reason, the price and the doubt (@sec:idx-write).
 
 ## What goes wrong, and what helps

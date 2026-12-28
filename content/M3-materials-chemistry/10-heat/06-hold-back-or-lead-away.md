@@ -29,9 +29,9 @@ The base of a chip is the opposite job, and @ex:xpn-chip did its first half. Now
 | Aim | The lowest cost, as soon as the limits are kept. |
 | What is free | The solid, and the thickness between 0.5 and 2 mm. |
 
-The numbers of the limits are chosen. Go through Table G in @sec:xpn-what-stops with them. Copper and aluminium conduct a current, so they are out. Acrylic glass drops far too much. Alumina passes with 3.0 K and 4.6 millionths. Aluminium nitride passes too, and our table has no value for its growth. With this *aim* alumina wins, because it is the common one. Change the 10 W into 100 W, and alumina drops 30 K. Then it is out, and the other one is left.
+The numbers of the limits are chosen. Go through Table G in @sec:xpn-what-stops with them. Copper and aluminium conduct a current, so they are out. Acrylic glass drops far too much. Alumina passes with 3.0 K and 4.6 millionths. Aluminium nitride has the smaller drop, and our table has no value for its growth. So we cannot say yet that it passes. With this *aim* alumina wins, because it is the common one. Change the 10 W into 100 W, and alumina drops 30 K. Then it is out, and the other one is left, if its growth keeps the limit.
 
-So the job decided, and not the solid. The same two ceramics changed places, because one number in the limit changed.
+So the job decided, and not the solid. One number in the limit changed, and the first choice was gone.
 
 ## Let it wait {#sec:xpn-wait}
 

@@ -1,0 +1,40 @@
+# P9, chapter 6. Photons counted after a flash, invented: data/P9/quench-model. Three steps: alone, with pairs, with collisions.
+# The still picture is figs/P9/p9-06-pairs.py, p9-06-same-glow-other-clock.
+inputs:
+  - key: step
+    label: {en: "Glass", vi: "Cốc"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: first
+    label: {en: "Photons in the first 2 ns", vi: "Số photon trong 2 ns đầu"}
+    unit: ""
+    digits: 0
+  - key: total
+    label: {en: "All photons", vi: "Tổng số photon"}
+    unit: ""
+    digits: 0
+  - key: life
+    label: {en: "Lifetime of the model", vi: "Thời gian sống của mô hình"}
+    unit: "ns"
+    digits: 0
+say:
+  alone:
+    en: "Glass 1: the dye without a partner. The glow falls with 10 ns."
+    vi: "Cốc 1: thuốc nhuộm không có chất dập tắt. Ánh sáng tắt dần với 10 ns."
+  pairs:
+    en: "Glass 2: half of the dye sits in dark pairs. The glow begins half as high and falls as slowly as before."
+    vi: "Cốc 2: một nửa thuốc nhuộm nằm trong các cặp tối. Ánh sáng bắt đầu thấp bằng một nửa và tắt chậm như trước."
+  clash:
+    en: "Glass 3: all molecules are free, but partners come by. The glow begins nearly as high as alone and falls twice as quickly."
+    vi: "Cốc 3: mọi phân tử đều tự do, nhưng chất dập tắt va vào chúng. Ánh sáng bắt đầu cao gần như khi không có gì và tắt nhanh gấp đôi."
+# Sums of the columns of the data folder.
+checks:
+  - in: {step: 1}
+    out: {first: 714, total: 3923, life: 10, say: alone}
+  - in: {step: 2}
+    out: {first: 345, total: 1966, life: 10, say: pairs}
+  - in: {step: 3}
+    out: {first: 644, total: 1998, life: 5, say: clash}

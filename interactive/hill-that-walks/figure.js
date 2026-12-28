@@ -25,7 +25,7 @@ chbFigure("hill-that-walks", (function () {
       out.push('<line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '"/>');
       for (k = 0; k <= 100; k += 20) out.push('<line class="axis" x1="' + t.f2(px(k)) + '" x2="' + t.f2(px(k)) + '" y1="' + Y0 + '" y2="' + (Y0 + 4) + '"/>', text("num", px(k), Y0 + 17, String(k)));
       out.push('<line stroke-width="1.6" stroke-dasharray="5 3" x1="' + t.f2(px(n)) + '" x2="' + t.f2(px(n)) + '" y1="' + TOP + '" y2="' + Y0 + '" ' + ink("stroke", WATER) + "/>");
-      out.push(text("num", Math.min(px(n), vi ? 414 : 426), TOP - 6, vi ? "mép nước" : "front"));
+      out.push(text("num", Math.min(px(n), vi ? 414 : 426), TOP - 6, vi ? "mép trước" : "front"));
       out.push(text("lab", 12, 16, (vi ? "cốc đầy nhất: số " + best + ", " : "fullest cup: number " + best + ", ") + t.num(100 * high, 0) + " %", "start"), text("lab", X1, Y0 + 34, vi ? "số của cốc" : "number of the cup", "end"));
       a = px(0); b = px(100);
       out.push('<rect x="' + t.f2(a - 8) + '" width="' + t.f2(b - a + 12) + '" y="206" height="28" fill="#FFFFFF" fill-opacity="0.9"/><rect x="' + t.f2(a - 8) + '" width="' + t.f2(b - a + 8) + '" y="206" height="28" fill="' + WATER + '" fill-opacity="0.15"/>');
@@ -34,7 +34,7 @@ chbFigure("hill-that-walks", (function () {
         if (s / high > 0.01) out.push('<rect x="' + t.f2(x0) + '" width="' + t.f2(x1 - x0) + '" y="209" height="22" fill="' + BLUE + '" fill-opacity="' + (0.9 * s / high).toFixed(3) + '"/>');
       });
       out.push('<rect stroke-width="1.2" fill="none" stroke="#6B7280" x="' + t.f2(a - 8) + '" width="' + t.f2(b - a + 12) + '" y="206" height="28"/>');
-      out.push(text("lab", 12, 200, vi ? "cùng đám đông ấy trên dải giấy" : "the same crowd on a strip", "start"), text("num", a, 250, vi ? "vạch chì" : "start"), text("num", b, 250, vi ? "mép nước" : "front", "end"));
+      out.push(text("lab", 12, 200, vi ? "vẫn đám đông ấy trên dải giấy" : "the same crowd on a strip", "start"), text("num", a, 250, vi ? "xuất phát" : "start"), text("num", b, 250, vi ? "mép trước" : "front", "end"));
       return out.join("");
     },
   };

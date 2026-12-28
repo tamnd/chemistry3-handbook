@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.11pt" height="162.07pt" viewBox="0 0 370.11 162.07">
 <!-- figure p9-05-problem-chain-of-references from figs/P9/p9-05-problems.py, function hooks; fig:qyd-problem-hooks -->
-<metadata id="m3-figure">{"name": "p9-05-problem-chain-of-references", "source": "figs/P9/p9-05-problems.py", "function": "hooks", "labels": ["fig:qyd-problem-hooks"], "sha256": "d8a5aa724f42f0e18f9b2167a1098562a639444eda3d99ee544aaa90cdce04bf", "kind": "drawing", "alt": "Four cards in a row, joined by arrows. The iron counter with 1.25, times 0.40 gives R with 0.50, times 1.40 gives X with 0.70, times 0.50 gives Y with 0.35. Below, apart from the row, a detector gives Y as 0.39."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-problem-chain-of-references", "source": "figs/P9/p9-05-problems.py", "function": "hooks", "labels": ["fig:qyd-problem-hooks"], "sha256": "31d7dfe722c487373fcc3a3f80f369fdd0b3e5fa3af7113f0bb1bb73287a2633", "kind": "drawing", "alt": "Four cards in a row, joined by arrows. The iron counter with 1.25, times 0.40 gives R with 0.50, times 1.40 gives X with 0.70, times 0.50 gives Y with 0.35. Below, apart from the row, a detector gives Y as 0.39."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

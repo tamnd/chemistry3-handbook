@@ -5,7 +5,7 @@ description: >-
 slug: surface-and-colloid-chemistry
 level: undergraduate
 year: 4
-budget: 668                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 580, solutions 50, index 2; front matter 14 and back matter 22 are those of the plan
+budget: 668                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 580, front matter 14, back matter 22, solutions 50, index 2
 prerequisites: [P7]
 math3: []
 phys3: []
@@ -13,7 +13,7 @@ cas: [66]
 units: SI
 lean_lib: P8
 thermo: codata
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all chapters, the front matter and the back matter are here; no person has read the volume
 chapters:
   - 01-why-are-drops-round
   - 02-curved-is-different

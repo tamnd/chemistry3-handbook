@@ -3,19 +3,19 @@
 uses: space
 inputs:
   - key: heights
-    label: {en: "Heights that are filled (1 to 4)", vi: "Số tầng đã xếp (1 đến 4)"}
+    label: {en: "Heights that are filled (1 to 4)", vi: "Số độ cao đã xếp (1 đến 4)"}
     min: 1
     max: 4
     step: 1
     start: 4
   - key: turn
-    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
     min: -180
     max: 180
     step: 5
     start: 20
   - key: tilt
-    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
     min: -90
     max: 90
     step: 5
@@ -27,16 +27,16 @@ readout:
 say:
   h1:
     en: "The lowest corner is one atom of a layer A."
-    vi: "Góc thấp nhất là một nguyên tử của lớp A."
+    vi: "Đỉnh thấp nhất là một nguyên tử của lớp A."
   h2:
     en: "Six atoms at the next height form a triangle. It is a piece of a packed layer B."
-    vi: "Sáu nguyên tử ở tầng tiếp theo tạo thành một tam giác. Đó là một mảnh của lớp xếp khít B."
+    vi: "Sáu nguyên tử ở độ cao tiếp theo làm thành một tam giác. Đó là một mảnh của lớp khít B."
   h3:
     en: "Six more atoms form a triangle that is turned the other way, in a layer C."
-    vi: "Sáu nguyên tử nữa tạo thành một tam giác quay ngược lại, thuộc lớp C."
+    vi: "Sáu nguyên tử nữa làm thành một tam giác quay ngược lại, thuộc lớp C."
   h4:
     en: "The top corner lies over the lowest one, in a layer A again. Look from above, at 90 degrees, to see it."
-    vi: "Góc trên cùng nằm ngay trên góc thấp nhất, lại thuộc một lớp A. Hãy nhìn từ trên, ở 90 độ, để thấy điều đó."
+    vi: "Đỉnh trên cùng nằm ngay trên đỉnh thấp nhất, lại thuộc một lớp A. Hãy nhìn từ trên xuống, ở 90 độ, để thấy điều đó."
 checks:
   - in: {heights: 1, turn: 0, tilt: 0}
     out: {atoms: 1, say: h1}

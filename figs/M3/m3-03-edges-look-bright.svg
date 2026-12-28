@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m3-03-edges-look-bright from figs/M3/m3-03-electrons.py, function edges; fig:lok-edges -->
-<metadata id="m3-figure">{"name": "m3-03-edges-look-bright", "source": "figs/M3/m3-03-electrons.py", "function": "edges", "labels": ["fig:lok-edges"], "sha256": "289b449a0e9f8c6cfefc4818122149918afad82942a60bc772eb90b9ac17cadc", "kind": "drawing", "alt": "A solid in cut, with a flat top and a steep side on the right. A beam enters the flat place and another one enters close to the rim. Below the surface each makes a cloud of dots. In the flat place only dots near the top get out. At the rim dots get out at the top and at the side. A strip below is grey under the flat place and nearly white under the rim."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-edges-look-bright", "source": "figs/M3/m3-03-electrons.py", "function": "edges", "labels": ["fig:lok-edges"], "sha256": "133f5945578ef5d95df7d5e863f6c12415e7425c43adb5b36b9b01bb33663bbc", "kind": "drawing", "alt": "A solid in cut, with a flat top and a steep side on the right. A beam enters the flat place and another one enters close to the rim. Below the surface each makes a cloud of dots. In the flat place only dots near the top get out. At the rim dots get out at the top and at the side. A strip below is grey under the flat place and nearly white under the rim."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

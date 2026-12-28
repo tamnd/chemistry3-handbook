@@ -24,7 +24,7 @@ An atom, a pair of ions and a molecule of water in a field. In the moving figure
 
 A metal has electrons that can go from one end to the other. In polyethylene each electron belongs to its bond or its atom. A field pulls at it, and at the nuclei the other way. It gives way a little, until the pull back is as large as the push. Then it stays there, leaning.
 
-*How much is a little?* We can compute it from the 2.25. In a field of 1 MV/m each $\ce{CH2}$ group gets a moment of $2.7 \times 10^{-34}$ C m. It has eight electrons. If all of them shifted together, they would shift by $2 \times 10^{-16}$ m. An atom is about $10^{-10}$ m wide, so this is two *millionths* of an atom. Nobody could draw it, and still it doubles the charge on the plates, for there are so many of them: $4 \times 10^{28}$ groups in one cubic metre.
+*How much is a little?* We can compute it from the 2.25. In a field of 1 MV/m each $\ce{CH2}$ group gets a moment of $2.8 \times 10^{-34}$ C m. It has eight electrons. If all of them shifted together, they would shift by $2 \times 10^{-16}$ m. An atom is about $10^{-10}$ m wide, so this is two *millionths* of an atom. Nobody could draw it, and still it doubles the charge on the plates, for there are so many of them: $4 \times 10^{28}$ groups in one cubic metre.
 
 Leaning comes in three ways.
 

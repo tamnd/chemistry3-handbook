@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.47pt" viewBox="0 0 378.1 205.47">
 <!-- figure m3-12-check-place-the-point from figs/M3/m3-12-check-place-the-point.py, function points; fig:ply-check-place -->
-<metadata id="m3-figure">{"name": "m3-12-check-place-the-point", "source": "figs/M3/m3-12-check-place-the-point.py", "function": "points", "labels": ["fig:ply-check-place"], "sha256": "e8d8813f8be39d021282cc537fb7304e92b886e5931b3946e5a2efcbdf281f20", "kind": "graph", "alt": "The two limits of one pair against the share of the stiff solid. At the same share of 0.5 three dots: A close to the lower line, B close to the upper line, C between them."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-check-place-the-point", "source": "figs/M3/m3-12-check-place-the-point.py", "function": "points", "labels": ["fig:ply-check-place"], "sha256": "bb5b8b7bec7c6d43a4a7c1f18c3fabb54aa86605a0d334639c954f431fc6554a", "kind": "graph", "alt": "The two limits of one pair against the share of the stiff solid. At the same share of 0.5 three dots: A close to the lower line, B close to the upper line, C between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

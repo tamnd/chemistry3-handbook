@@ -615,7 +615,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 4
-    budget: 400
+    budget: 654
     prerequisites: [P4, P5]
     math3: []
     phys3: []
@@ -1263,7 +1263,7 @@ volumes:
     shelf: I
     level: undergraduate
     year: 4
-    budget: 440
+    budget: 729
     prerequisites: [I2, O2]
     math3: []
     phys3: []
@@ -1986,7 +1986,7 @@ volumes:
     shelf: M
     level: undergraduate
     year: 4
-    budget: 460
+    budget: 734
     prerequisites: [M1, M2]
     math3: []
     phys3: []

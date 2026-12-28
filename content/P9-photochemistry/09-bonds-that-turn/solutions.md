@@ -191,7 +191,7 @@ $$ k_{t\to c}\,(1-x) = (k_{c\to t} + k_\mathrm{d})\,x \quad\Rightarrow\quad x = 
 ## An evening each
 
 ::: hint exr:ret-two-passes
-Give each piece of curve a name: upper left, lower left, upper right, lower right. The first character is upper left and lower right. The second character is lower left and upper right.
+Give each piece of curve a name: upper left, lower left, upper right, lower right. As in @sec:ret-two-lines, the first character is lower left and upper right. The second character is upper left and lower right.
 :::
 
 ::: answer exr:ret-two-passes
@@ -199,9 +199,9 @@ Give each piece of curve a name: upper left, lower left, upper right, lower righ
 :::
 
 ::: solution exr:ret-two-passes
-*(a)* The molecule has the first character. After the first pass it is lower right with the chance $P$ (character kept), or upper right with $1-P$. Each of the two comes back and has again two ways.
+*(a)* The molecule has the second character. After the first pass it is lower right with the chance $P$ (character kept), or upper right with $1-P$. Each of the two comes back and has again two ways.
 
-*(b)* To end lower left, it must have the second character at the end. So it must change its character once, in the first or in the second pass:
+*(b)* To end lower left, it must have the first character at the end. So it must change its character once, in the first or in the second pass:
 $$ P(1-P) + (1-P)P = 2P(1-P). $$
 
 *(c)* The product $P(1-P)$ of two numbers with the sum 1 is largest when they are equal. For $P = 1/2$ the chance is $1/2$. More than one half cannot be had in this way.
@@ -226,7 +226,7 @@ For *(b)* add the relative doubts as squares. For *(c)* take the logarithm of th
 
 *(c)* $-\ln 0.66 = 0.416$ and $-\ln 0.26 = 1.347$. The exponent is 3.2 times larger, so the speed would be 3.2 times smaller.
 
-*(d)* The formula has one direction and one pass, and the dye has more of both. The lines and the coupling need not be the same, for another bond turns. And a yield also counts what happens after the funnel. A calculation does say that the cousin is slower [@chung2010], but from this one may not read off a factor.
+*(d)* The formula has one direction and one pass, and the dye has more of both. The lines and the coupling need not be the same, for another bond turns. And a yield also counts what happens after the funnel. A calculation does say that the cousin takes longer. But it finds the reason in a small hill before the funnel, and not in the speed inside it [@chung2010].
 
 *(e)* The protein was the same, and the yields differ. So the protein is not the only thing that sets it. The dye has its part: where its bend is, and what hangs on the chain. The two of them together make the surfaces.
 :::

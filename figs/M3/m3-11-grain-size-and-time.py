@@ -13,7 +13,7 @@ H = 2.75
         alt="A graph with powers of ten on both sides. For grains of 0.1 to 10 micrometres two straight lines cross at 1 micrometre and the time one. The line for atoms along the borders goes from a ten-thousandth to ten thousand, the line for atoms through the crystal from a thousandth to a thousand.")
 def draw(c):
     page(c, FULL, H)
-    at = powers(c, (2.5, 1.75, 9.6, 6.1), (0.1, 10), (1e-4, 1e4), ((-1, "0.1"), (0, "1"), (1, "10")), ((-4, "0.0001"), (-2, "0.01"), (0, "1"), (2, "100"), (4, r"10\,000")), "size of the grains, µm", "time, 1 for grains of 1 µm")
+    at = powers(c, (2.5, 1.75, 9.6, 6.1), (0.1, 10), (1e-4, 1e4), ((-1, "0.1"), (0, "1"), (1, "10")), ((-4, "0.0001"), (-2, "0.01"), (0, "1"), (2, "100"), (4, "10,000")), "size of the grains, µm", "time, 1 for grains of 1 µm")
     line(c, at, [(0.1, 1e-4), (10, 1e4)], colour=CERAMIC, width=2.0)
     line(c, at, [(0.1, 1e-3), (10, 1e3)], colour=METAL, width=2.0, dash="dashed")
     for d in (0.1, 0.5, 1.0):

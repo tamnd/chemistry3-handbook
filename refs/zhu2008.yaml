@@ -1,0 +1,16 @@
+key: zhu2008
+type: article
+authors: [Xin-Guang Zhu, Stephen P. Long, Donald R. Ort]
+title: "What is the maximum efficiency with which photosynthesis can convert solar energy into biomass?"
+journal: "Current Opinion in Biotechnology"
+volume: 19
+number: 2
+year: 2008
+pages: "153-159"
+doi: 10.1016/j.copbio.2008.02.004
+url: https://doi.org/10.1016/j.copbio.2008.02.004
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read: 4.6 percent for C3 and 6 percent for C4, at 30 degrees and 380 ppm of carbon dioxide."
+uses:
+  P9/14: "The largest share of sunlight that a crop could keep."

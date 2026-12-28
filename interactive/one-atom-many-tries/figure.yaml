@@ -1,0 +1,41 @@
+# P10, chapter 12. A model with invented numbers: the time on the wall is drawn by chance with a mean of 3 units, the time in the gas with a mean of 1 unit, so the share goes to 3/4.
+# The still picture is figs/P10/p10-12-single.py (many); the numbers in the script come from its function tries().
+inputs:
+  - key: step
+    label: {en: "Go on", vi: "Đi tiếp"}
+    min: 1
+    max: 18
+    step: 1
+    start: 1
+readout:
+  - key: touches
+    label: {en: "Touches so far", vi: "Số lần chạm đến nay"}
+    unit: ""
+    digits: 0
+  - key: share
+    label: {en: "Share of the time on the wall", vi: "Phần thời gian nằm trên thành"}
+    unit: "%"
+    digits: 1
+say:
+  one:
+    en: "One touch. The atom sat for a time that nobody could foretell, and went on."
+    vi: "Một lần chạm. Nguyên tử nằm lại một lúc mà không ai đoán trước được, rồi đi tiếp."
+  jumps:
+    en: "Some stays are long, some are short. The share still jumps."
+    vi: "Có lần nằm lâu, có lần nằm chốc lát. Phần thời gian vẫn còn nhảy."
+  calmer:
+    en: "The jumps get smaller. One stay no longer changes much."
+    vi: "Các bước nhảy nhỏ dần. Một lần nằm lại không còn làm thay đổi nhiều."
+  rest:
+    en: "The share stays near 75 percent. This is a property of the atom and the wall, found with one atom."
+    vi: "Phần thời gian ở gần 75 phần trăm. Đó là một tính chất của nguyên tử và thành, tìm được chỉ với một nguyên tử."
+# By hand: 4.73 / (4.73 + 1.73) = 0.732 with rounded numbers (0.733 with all digits); in the long run 3 / (3 + 1) = 0.75.
+checks:
+  - in: {step: 1}
+    out: {touches: 1, share: 73.3, say: one}
+  - in: {step: 6}
+    out: {touches: 6, share: 59, say: jumps}
+  - in: {step: 14}
+    out: {touches: 50, share: 72.8, say: calmer}
+  - in: {step: 18}
+    out: {touches: 1000, share: 75.2, say: rest}

@@ -10,7 +10,7 @@ In 1948 Dorothy Hodgkin in Oxford got some red crystals from a chemist, Lester S
 
 Years later she had the whole ring round the cobalt. Then came a sister of the substance, the form that works in living cells. In 1960 its crystals grew from water in thin glass tubes, and the map of its electrons showed something that nobody had expected. The cobalt atom was tied straight to a carbon atom of a sugar [@hodgkinlecture1964].
 
-Think of the thirteen chapters behind you. Metal-carbon bonds were things of closed flasks. Water destroyed them, or air, or both. And here is one that does its work in water, in living cells. There is some in you while you read this.
+Think of the thirteen chapters behind you. Most of their metal-carbon bonds were things of closed flasks. Water destroyed them, or air, or both. And here is one that does its work in water, in living cells. There is some in you while you read this.
 
 *Who needs a bond from a metal to a carbon atom inside a cell, and what is it for?*
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="165.67pt" viewBox="0 0 377.76 165.67">
 <!-- figure p9-05-a-row-in-error from figs/P9/p9-05-acetone.py, function row; fig:qyd-row-in-error -->
-<metadata id="m3-figure">{"name": "p9-05-a-row-in-error", "source": "figs/P9/p9-05-acetone.py", "function": "row", "labels": ["fig:qyd-row-in-error"], "sha256": "a0ceaadcd81d435b3593f3868654528e2580bdee707c499cde6869ad954b9c65", "kind": "graph", "alt": "On the left a table with six rows: helium atoms and values. The value 7571 stands between 0.6643 and 0.8366. On the right five dots near a straight line, and at the place of the sixth an arrow that points up out of the plot."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-a-row-in-error", "source": "figs/P9/p9-05-acetone.py", "function": "row", "labels": ["fig:qyd-row-in-error"], "sha256": "989ac09fb0d9c74ef66098113e438b77543f356cb1f42dd8538017b9cc75c590", "kind": "graph", "alt": "On the left a table with six rows: helium atoms and values. The value 7571 stands between 0.6643 and 0.8366. On the right five dots near a straight line, and at the place of the sixth an arrow that points up out of the plot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

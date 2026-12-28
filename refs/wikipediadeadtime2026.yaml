@@ -1,0 +1,11 @@
+key: wikipediadeadtime2026
+type: web
+title: "Dead time"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Dead_time"
+accessed: 2026-12-28
+open: true
+note: "The papers that the page cites were not opened."
+uses:
+  P10/04: "The two kinds of counters, one that stays blind for a fixed time and one that starts the time again with each ray."

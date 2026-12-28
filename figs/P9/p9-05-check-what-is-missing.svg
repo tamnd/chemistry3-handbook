@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p9-05-check-what-is-missing from figs/P9/p9-05-fraction.py, function missing; fig:qyd-check-missing -->
-<metadata id="m3-figure">{"name": "p9-05-check-what-is-missing", "source": "figs/P9/p9-05-fraction.py", "function": "missing", "labels": ["fig:qyd-check-missing"], "sha256": "890faf453faf93e02648fd0ec2e4d49221faa403ffa6746ef3b1abc7f1b3c9cc", "kind": "drawing", "alt": "Four notes. A: the yield of the glow is 0.62 at 490 nm. B: at 365 nm we found 0.30 for each photon from the lamp, against R. C: the yield is 0.45 for absorbed light of 254 nm, against R. D: we found 0.80 molecules of P for each photon absorbed, against R."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-check-what-is-missing", "source": "figs/P9/p9-05-fraction.py", "function": "missing", "labels": ["fig:qyd-check-missing"], "sha256": "30206998c194b42ad03726b7b756d129eb0421e3dc9ad0d1f7efb0f7807fc1da", "kind": "drawing", "alt": "Four notes. A: the yield of the glow is 0.62 at 490 nm. B: at 365 nm we found 0.30 for each photon from the lamp, against R. C: the yield is 0.45 for absorbed light of 254 nm, against R. D: we found 0.80 molecules of P for each photon absorbed, against R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

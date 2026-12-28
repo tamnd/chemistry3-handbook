@@ -40,13 +40,13 @@ say:
     vi: "Phần lớn lực đẩy là điện áp. Trong ti thể cũng vậy."
   crowd:
     en: "Most of the push is pH. It is so in the acid bath, and in a leaf in the light."
-    vi: "Phần lớn lực đẩy là pH. Trong bể acid và trong chiếc lá dưới ánh sáng cũng vậy."
+    vi: "Phần lớn lực đẩy là pH. Trong bồn acid và trong chiếc lá dưới ánh sáng cũng vậy."
   against:
     en: "The pH pushes back, but the voltage is stronger. H⁺ gets only what is left."
     vi: "pH đẩy ngược lại, nhưng điện áp mạnh hơn. H⁺ chỉ còn được phần chênh lệch."
   none:
     en: "The two parts cancel, or both are zero. Nothing pushes, and a wheel in the wall would only shake."
-    vi: "Hai phần triệt tiêu nhau, hoặc cả hai bằng 0. Không có gì đẩy, và bánh xe trong vách chỉ rung lắc."
+    vi: "Hai phần triệt tiêu nhau, hoặc cả hai bằng không. Không có gì đẩy, và bánh xe trong tường chỉ rung lắc."
   back:
     en: "The sum points the other way. H⁺ would run back to where it started."
     vi: "Tổng hướng theo chiều ngược lại. H⁺ sẽ chạy về nơi nó xuất phát."

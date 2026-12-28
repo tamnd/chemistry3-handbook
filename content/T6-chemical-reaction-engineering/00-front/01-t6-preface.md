@@ -12,7 +12,7 @@ That is the subject of this book. A chemist asks how fast a reaction goes. An en
 One test for all vessels. The rate constant multiplied by the time is 2, and the reaction is of the first order. Only the vessel changes. All shares are computed, and @sec:t6-one-test says how.
 :::
 
-We put one and the same question to vessel after vessel (@fig:t6-one-test). A first-order reaction gets a time that is twice as long as one over its rate constant. How much of A has reacted at the outlet? The answers run from 0.61 to 0.86. Of what goes in, the best vessel loses 14 in a hundred and the worst 39.
+We put one and the same question to vessel after vessel (@fig:t6-one-test). A first-order reaction gets a time that is twice as long as one over its rate constant. How much of A has reacted at the outlet? The answers run from 0.62 to 0.86. Of what goes in, the best vessel loses 14 in a hundred and the worst 38.
 
 ## What you can do at the end
 
@@ -46,4 +46,4 @@ One author plans and leads this series. AI agents wrote the text, the figures an
 - A number that we chose for a problem has the word "invented" beside it, or the word "model".
 - The well-known textbooks of this field we did not open, with one exception that we read in parts [@davis2003]. The famous first papers we mostly know by their titles. The notes of each chapter say so.
 
-**What is not done yet.** No person has read this book as a whole, and no engineer who works with reactors has checked it. No person with training in safety has read its pages. No person has done one of the home labs, and each of their pages says so. The second reading of Chapter 13 was still open when this page was written. Nobody has tried the milestone with a clock beside it. If you do, you may be the first. Tell us what happened, and report each mistake that you find at github.com/tamnd/chemistry3-handbook.
+**What is not done yet.** No person has read this book as a whole, and no engineer who works with reactors has checked it. No person with training in safety has read its pages. No person has done one of the home labs, and each of their pages says so. Nobody has tried the milestone with a clock beside it. If you do, you may be the first. Tell us what happened, and report each mistake that you find at github.com/tamnd/chemistry3-handbook.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-05-load-grows-limit-changes from figs/M3/m3-05-load-grows-limit-changes.py, function load; fig:idx-load -->
-<metadata id="m3-figure">{"name": "m3-05-load-grows-limit-changes", "source": "figs/M3/m3-05-load-grows-limit-changes.py", "function": "load", "labels": ["fig:idx-load"], "sha256": "bb90e115a348eb7df48feff7fb7f3e1526dc0cf53fc9332b0cda89b3ad84aacc", "kind": "graph", "alt": "Mass of a pole of aluminium alloy against the load, both with powers of ten, the load from 10 to 10 000 newtons. The line for the stiffness has the slope one half, the line for the strength the slope two thirds. They cross near 670 newtons. The higher line of the two is drawn thick."}</metadata>
+<metadata id="m3-figure">{"name": "m3-05-load-grows-limit-changes", "source": "figs/M3/m3-05-load-grows-limit-changes.py", "function": "load", "labels": ["fig:idx-load"], "sha256": "831b1b04f238dd62e700e87671ac3c4d901e07a0accbf092f5532e3188ed79ac", "kind": "graph", "alt": "Mass of a pole of aluminium alloy against the load, both with powers of ten, the load from 10 to 10,000 newtons. The line for the stiffness has the slope one half, the line for the strength the slope two thirds. They cross near 670 newtons. The higher line of the two is drawn thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

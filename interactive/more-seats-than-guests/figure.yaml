@@ -1,0 +1,43 @@
+# P10, chapter 8. A bottle with 50 square centimetres of glass and 4.9e14 seats on each, one kind of seat, and a binding that holds half of
+# a trace (Langmuir). The drawing has twelve seats for all of them, and it keeps at least one ion on the wall and one in the water.
+# The still picture is figs/P10/p10-08-walls.py, p10-08-more-seats-than-guests.
+inputs:
+  - key: p
+    label: {en: "Ions in the bottle, as a power of ten", vi: "Số ion trong chai, viết theo lũy thừa của mười"}
+    unit: ""
+    min: 12
+    max: 20
+    step: 0.1
+    start: 13
+readout:
+  - key: wall
+    label: {en: "Share of the ions that sit on the wall", vi: "Phần ion bám trên thành chai"}
+    unit: "%"
+    digits: 1
+  - key: taken
+    label: {en: "Share of the seats that are taken", vi: "Phần chỗ trên thành đã có ion"}
+    unit: "%"
+    digits: 1
+say:
+  trace:
+    en: "A trace. The seats are nearly all free, and the wall takes a fixed share: half."
+    vi: "Một lượng vết. Hầu hết các chỗ còn trống, và thành chai lấy một phần cố định: một nửa."
+  between:
+    en: "Now the ions are about as many as the seats. The share on the wall begins to fall."
+    vi: "Bây giờ số ion xấp xỉ số chỗ. Phần ion bám trên thành bắt đầu giảm."
+  gram:
+    en: "The seats are full. The wall takes a fixed number, and nearly all ions stay in the water."
+    vi: "Các chỗ đã đầy. Thành chai giữ một số ion cố định, và gần như mọi ion ở lại trong nước."
+checks:
+  - in: {p: 12}
+    out: {wall: 49.9994897959, taken: 0.00204079550187, say: trace}
+  - in: {p: 15}
+    out: {wall: 49.4898490314, taken: 2.01999383802, say: trace}
+  - in: {p: 16.4}
+    out: {wall: 37.9309586119, taken: 38.8890858251, say: between}
+  - in: {p: 17}
+    out: {wall: 18.8201113507, taken: 76.8167810232, say: between}
+  - in: {p: 18}
+    out: {wall: 2.39001098682, taken: 97.5514688497, say: gram}
+  - in: {p: 20}
+    out: {wall: 0.0244939975004, taken: 99.9755000015, say: gram}

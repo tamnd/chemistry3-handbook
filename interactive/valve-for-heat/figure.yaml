@@ -1,0 +1,68 @@
+# P9, chapter 14. A hundred excited states of photosystem II part between three ways out. A share is a rate constant divided by the sum (chapter 2), and all
+# rate constants are in units of the ordinary losses, so these are 1. Traps 4.95 give 83 of 100, a rested leaf. The start (traps 0.55, valve 2.85) is close to the house plant in strong light.
+# The still picture is figs/P9/p9-14-streams.py, p9-14-valve-for-heat.
+inputs:
+  - key: traps
+    label: {en: "Open traps", vi: "Bẫy đang mở"}
+    min: 0
+    max: 4.95
+    step: 0.05
+    start: 0.55
+  - key: valve
+    label: {en: "Valve for heat", vi: "Van xả nhiệt"}
+    min: 0
+    max: 4
+    step: 0.05
+    start: 2.85
+readout:
+  - key: work
+    label: {en: "Move an electron", vi: "Đẩy được electron"}
+    unit: "%"
+    digits: 1
+  - key: shed
+    label: {en: "Heat by the valve", vi: "Nhiệt qua van"}
+    unit: "%"
+    digits: 1
+  - key: other
+    label: {en: "Ordinary heat and glow", vi: "Nhiệt và ánh sáng thông thường"}
+    unit: "%"
+    digits: 1
+  - key: life
+    label: {en: "Lifetime, in percent of the longest one", vi: "Thời gian sống, theo phần trăm của thời gian dài nhất"}
+    unit: "%"
+    digits: 1
+say:
+  work:
+    en: "The traps take the largest share. The excited states are gone quickly."
+    vi: "Các bẫy chiếm phần lớn nhất. Các trạng thái kích thích biến mất nhanh."
+  valve:
+    en: "The valve takes the largest share. The leaf throws energy away, and the excited states are gone quickly."
+    vi: "Van chiếm phần lớn nhất. Chiếc lá bỏ bớt năng lượng, và các trạng thái kích thích biến mất nhanh."
+  plain:
+    en: "The ordinary losses take the largest share. The excited states live long, and more of them can become triplets."
+    vi: "Các mất mát thông thường chiếm phần lớn nhất. Các trạng thái kích thích sống lâu, và nhiều trạng thái hơn có thể thành triplet."
+  shared:
+    en: "At least two ways are equally quick at the top. They get equal shares."
+    vi: "Ít nhất hai lối nhanh nhất có tốc độ bằng nhau. Chúng nhận phần bằng nhau."
+# From the same formulas in Python.
+checks:
+  - in: {traps: 0.55, valve: 2.85}
+    out: {work: 12.5, shed: 64.77272727273, other: 22.72727272727, life: 22.72727272727, say: valve}
+  - in: {traps: 4.95, valve: 0}
+    out: {work: 83.19327731092, shed: 0, other: 16.80672268908, life: 16.80672268908, say: work}
+  - in: {traps: 0, valve: 0}
+    out: {work: 0, shed: 0, other: 100, life: 100, say: plain}
+  - in: {traps: 0, valve: 4}
+    out: {work: 0, shed: 80, other: 20, life: 20, say: valve}
+  - in: {traps: 4.95, valve: 4}
+    out: {work: 49.74874371859, shed: 40.20100502513, other: 10.05025125628, life: 10.05025125628, say: work}
+  - in: {traps: 0.55, valve: 0}
+    out: {work: 35.48387096774, shed: 0, other: 64.51612903226, life: 64.51612903226, say: plain}
+  - in: {traps: 1, valve: 1}
+    out: {work: 33.33333333333, shed: 33.33333333333, other: 33.33333333333, life: 33.33333333333, say: shared}
+  - in: {traps: 0.5, valve: 0.5}
+    out: {work: 25, shed: 25, other: 50, life: 50, say: plain}
+  - in: {traps: 3, valve: 2}
+    out: {work: 50, shed: 33.33333333333, other: 16.66666666667, life: 16.66666666667, say: work}
+  - in: {traps: 0, valve: 2.85}
+    out: {work: 0, shed: 74.02597402597, other: 25.97402597403, life: 25.97402597403, say: valve}

@@ -75,13 +75,13 @@ Here $\Phi_0$ is the yield without gas, and $K$ says how well the gas calms. It 
 The law is simpler than the molecule. Above 300 nm the measured points bend a little, and with 325 nm they bend much. The people who measured them take this as a sign that acetone can break from two excited states [@blitz2006]. A problem of this chapter looks into it (@exr:ktn-lines-that-bend).
 
 ::: example ex:ktn-gas-calms (How much gas halves it?)
-*The question.* For light of 302 nm the measured points give $K = 142 \pm 5$ L/mol [@link2025]. How much helium halves the yield at 295 K?
+*The question.* For light of 302 nm the measured points give $K = 142 \pm 10$ L/mol [@link2025]. How much helium halves the yield at 295 K?
 
 *Work.* The yield is half when $K[\ce{He}] = 1$. So $[\ce{He}] = 1/142 = 0.00704$ mol/L, or 7.0 mmol/L. As a pressure this is $p = [\ce{He}]\,RT = 0.00704 \times 0.08314 \times 295 = 0.17$ bar.
 
 *Check.* The air around you has about 40 mmol/L of molecules. A sixth of this is no thick gas.
 
-*And with weaker tickets?* In the points for 325 nm the yield has fallen to half at about 0.01 bar already. A molecule with little left over waits long, and one that waits long gets hit.
+*And with weaker tickets?* In the points for 325 nm the yield at about 0.01 bar is already half of the yield at the first measured point. A molecule with little left over waits long, and one that waits long gets hit.
 :::
 
 So a yield for a molecule in a gas needs one more word: *in how much of which gas?* High in the air the gas is thin, and acetone breaks more easily there. That is why people measured all this.
