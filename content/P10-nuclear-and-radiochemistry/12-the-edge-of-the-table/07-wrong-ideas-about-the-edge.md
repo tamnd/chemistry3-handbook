@@ -25,5 +25,5 @@ One atom has no colour and no melting point, that is true. But it has a hold on 
 ::: misconception mis:edg-soon-of-use (The new elements will soon be used for something)
 "Every new element found its use after some years. So these will, too."
 
-This is our own reading of many short news reports, and no measured opinion. Look at @fig:edg-lifetimes. A use needs a piece, a piece needs a number of atoms with some 20 zeros, and the atoms need to stay. Eight atoms in three long runs, and two seconds for each, are not a small beginning of a material. They are something else: a test of our ideas (@sec:edg-good-for).
+This is our own reading of many short news reports, and no measured opinion. Look at @fig:edg-lifetimes. A use needs a piece, a piece needs atoms by the million million million, and the atoms need to stay. Eight atoms in three long runs, and two seconds for each, are not a small beginning of a material. They are something else: a test of our ideas (@sec:edg-good-for).
 :::

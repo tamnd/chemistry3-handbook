@@ -7,7 +7,7 @@ Eight atoms came, and each one wrote its letter. Now somebody has to read them, 
 ## Five here, three there {#sec:edg-five-three}
 
 ::: figure fig:edg-five-and-three {fig=p10-12-five-and-three width=1}
-The eight atoms of flerovium in the channel [@yakushev2022]. Five decayed on gold at 21 °C, near the entrance. Three decayed at the cold end, between −121 and −136 °C, on ice. Between them there is nothing.
+The eight atoms of flerovium in the channel [@yakushev2022]. Five decayed on gold at 21 °C, near the entrance. Three decayed at the cold end, between −121 and −136 °C, on ice. Between them there is nothing. Two atoms at one counter are drawn side by side.
 :::
 
 Look at the picture before you read on. What do you make of it?
@@ -21,7 +21,7 @@ The second news is odd. If all atoms of flerovium are alike and all gold is alik
 
 *Work.* In our model the atoms get 8 counters far on average. The chance to get through all 32 is $\mathrm{e}^{-32/8} = 0.018$. That three given atoms do it has the chance $0.018^3 = 6 \times 10^{-6}$. There are 56 ways to choose three of eight. Together: about $3 \times 10^{-4}$, one case in 3000.
 
-*And with a weak hold?* The authors computed the whole channel by computer. A hold of 30 kJ/mol puts atoms where the three cold ones were. But then only about 2 of 100 decay in the warm half [@yakushev2022]. For five of eight this gives $56 \times 0.02^5$, about two cases in ten million.
+*And with a weak hold?* The authors computed the whole channel by computer. A hold of 30 kJ/mol puts atoms where the three cold ones were. But then only about 2 of 100 decay in the warm half [@yakushev2022]. For five of eight this gives $56 \times 0.02^5$, about two cases in ten million. (In @fig:edg-where-they-stop we chose a slower gas, and 11 of 100 decay in the warm half. Then it is $56 \times 0.11^5$, one case in 1100.)
 
 *Answer.* No. With this model neither one works, and nothing between them does.
 :::

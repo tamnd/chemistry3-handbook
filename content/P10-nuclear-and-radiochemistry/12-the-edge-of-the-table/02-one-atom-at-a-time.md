@@ -64,7 +64,7 @@ This is the answer to a doubt that many people have, and it is a fair one. An at
 
 ## A short list for a short life {#sec:edg-short-list}
 
-What can one do with an atom that lives for two seconds and comes alone? A question fits if it needs little time and gives an answer from each atom by itself.
+What can one do with an atom that lives for two seconds and has no other atom beside it? A question fits if it needs little time and gives an answer from each atom by itself.
 
 ::: figure fig:edg-short-list {fig=p10-12-short-life-short-list width=1}
 Six questions that chemists ask of a new element. Three of them have an answer for single atoms with a short life, and three need a piece.

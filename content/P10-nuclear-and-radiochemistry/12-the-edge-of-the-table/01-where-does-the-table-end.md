@@ -66,7 +66,7 @@ So a flerovium atom with still more neutrons might live longer. How much longer?
 Electrons fill shells, and a full shell makes a calm atom. Protons and neutrons have shells of their own. Nuclei with 82 protons or 126 neutrons are much steadier than their neighbours. Physics tells why, in the volume on nuclei physics3:H18. For neutrons the next full shell is expected at 184. For protons people have named numbers from 114 to 126, and they do not agree [@wikipediaislandofstability2026].
 
 ::: figure fig:edg-far-end {fig=p10-12-far-end-of-the-map width=1}
-The upper right end of the chart of nuclides, with protons up and neutrons to the right. Each square is a known isotope, and the darker it is, the longer it lives [@iaealivechart2026]. The dashed shore is a sketch of where people expect longer lives. Nobody has been there. The small picture shows the whole chart.
+The upper right end of the chart of nuclides, with protons up and neutrons to the right. Each square is a known isotope, and the darker it is, the longer it lives [@iaealivechart2026]. The dashed shore is a sketch of where people expect longer lives. Nobody has been there. An open square has no half-life in the list. The small picture shows the whole chart.
 :::
 
 On the chart this looks like an island in the sea, and *island of stability* is its name. The word promises too much. Most calculations speak of minutes or days, some of years, a few of far more [@wikipediaislandofstability2026]. An island on which you can stay for a day is a sandbank.
