@@ -80,9 +80,9 @@ The filled share of four patterns of equal balls that touch. Diamond is the empt
 ::: example ex:ccp-same-atoms-other-stack (Would iron be heavier as a close packing?)
 Iron is body-centred with $a = 286.6$ pm. Suppose that the same balls were laid in a close packing. What would the density be?
 
-*With the same radius.* The share would grow from 0.680 to 0.7405, by a factor of 1.089. The density would go from 7.87 to 8.57 g/cm³.
+*With the same radius.* The share would grow from 0.680 to 0.7405, by a factor of 1.089. The density would go from 7.88 to 8.58 g/cm³.
 
-*But is the radius the same?* An atom is not a steel ball. In a close packing each atom has twelve nearest neighbours in place of eight, and it has the same electrons for all of them. Each single bond is a little weaker and a little longer. Suppose the *volume* for each atom stays the same. Then the distance of neighbours has to grow from 248.2 to 255.4 pm, by 2.9 percent, and the density would not change at all.
+*But is the radius the same?* An atom is not a steel ball. In a close packing each atom has twelve nearest neighbours in place of eight, and it has the same electrons for all of them. Each single bond is a little weaker and a little longer. Suppose the *volume* for each atom stays the same. Then the distance of neighbours has to grow from 248.2 to 255.3 pm, by 2.9 percent, and the density would not change at all.
 
 *What is true?* Iron itself can answer. Above 912 °C it becomes face-centred, and under a pressure of about 10 GPa it becomes hexagonal close packed [@wikipediaironallotropes2026]. Pressure always helps the form that needs less room. So the close packing of iron is the denser one, and its balls are still larger than before. The truth lies between the two sums.
 
