@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e4-11-the-gas-leaves-the-stone-stays from figs/E4/e4-11-calcite.py, function gas_leaves; fig:gwt-gas-leaves -->
-<metadata id="m3-figure">{"name": "e4-11-the-gas-leaves-the-stone-stays", "source": "figs/E4/e4-11-calcite.py", "function": "gas_leaves", "labels": ["fig:gwt-gas-leaves"], "sha256": "dbc56b41df44a748a0de90d60806fc0720072cec0673fd63f300898430c3590a", "kind": "drawing", "alt": "The same drop on a stone three times. First it is full of gas. Then carbon dioxide leaves it. At the end the drop is as large as before, holds less gas, and has crystals of calcite at its edge."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-the-gas-leaves-the-stone-stays", "source": "figs/E4/e4-11-calcite.py", "function": "gas_leaves", "labels": ["fig:gwt-gas-leaves"], "sha256": "6126f2f906d1126e37e27752e9b3d8aecc4b2ced82db140cd41510e38604c1cd", "kind": "drawing", "alt": "The same drop on a stone three times. First it is full of gas. Then carbon dioxide leaves it. At the end the drop is as large as before, holds less gas, and has crystals of calcite at its edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure e4-11-check-which-error-is-worst from figs/E4/e4-11-company.py, function worst; fig:gwt-check-error -->
-<metadata id="m3-figure">{"name": "e4-11-check-which-error-is-worst", "source": "figs/E4/e4-11-company.py", "function": "worst", "labels": ["fig:gwt-check-error"], "sha256": "9e1dcc1cf3804ccf22b200626bf672b346e9a0c1214ebd7c3764c37b04d97828", "kind": "graph", "alt": "The index of Big Spring is minus 0.18. With the pH 0.3 too low or too high it goes to minus 0.48 or plus 0.12. With calcium 5 percent too high it goes to minus 0.16, and with the temperature 5 degrees too high to minus 0.10."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-check-which-error-is-worst", "source": "figs/E4/e4-11-company.py", "function": "worst", "labels": ["fig:gwt-check-error"], "sha256": "f5a41cacffe4a232721f213bfe59de3de97bebad95d97377898f8adf46889e95", "kind": "graph", "alt": "The index of Big Spring is minus 0.18. With the pH 0.3 too low or too high it goes to minus 0.48 or plus 0.12. With calcium 5 percent too high it goes to minus 0.16, and with the temperature 5 degrees too high to minus 0.10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="205.27pt" viewBox="0 0 376.2 205.27">
 <!-- figure e4-11-calcite-against-gas from figs/E4/e4-11-calcite.py, function against_gas; fig:gwt-calcite-gas -->
-<metadata id="m3-figure">{"name": "e4-11-calcite-against-gas", "source": "figs/E4/e4-11-calcite.py", "function": "against_gas", "labels": ["fig:gwt-calcite-gas"], "sha256": "dbc56b41df44a748a0de90d60806fc0720072cec0673fd63f300898430c3590a", "kind": "graph", "alt": "Calcium in milligrams per litre against the pressure of carbon dioxide from 0 to 0.12 bar. The curve climbs steeply at first and then bends over. Four rings: open air 19.6, a soil with 0.010 bar 56, a richer soil with 0.030 bar 80, the richest with 0.10 bar 120."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-calcite-against-gas", "source": "figs/E4/e4-11-calcite.py", "function": "against_gas", "labels": ["fig:gwt-calcite-gas"], "sha256": "6126f2f906d1126e37e27752e9b3d8aecc4b2ced82db140cd41510e38604c1cd", "kind": "graph", "alt": "Calcium in milligrams per litre against the pressure of carbon dioxide from 0 to 0.12 bar. The curve climbs steeply at first and then bends over. Four rings: open air 19.6, a soil with 0.010 bar 56, a richer soil with 0.030 bar 80, the richest with 0.10 bar 120."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

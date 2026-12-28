@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e4-11-iron-lets-arsenic-go from figs/E4/e4-11-rock.py, function lets_go; fig:gwt-iron-arsenic -->
-<metadata id="m3-figure">{"name": "e4-11-iron-lets-arsenic-go", "source": "figs/E4/e4-11-rock.py", "function": "lets_go", "labels": ["fig:gwt-iron-arsenic"], "sha256": "8517aab9037160b23f823b32fcc86f6999a48a51049dbc8e5dd6f68f3c5984c7", "kind": "drawing", "alt": "Two grains of sand in water. Left, with oxygen: the grain has a whole skin of rust, and arsenic sits on the skin. Right, without oxygen and beside old plant matter: only pieces of the skin are left, and iron ions and arsenic drift in the water."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-iron-lets-arsenic-go", "source": "figs/E4/e4-11-rock.py", "function": "lets_go", "labels": ["fig:gwt-iron-arsenic"], "sha256": "b6d3ebc835987efe0df715f4c5d698fd0cdcb7448fe2e19e554e099997129ea4", "kind": "drawing", "alt": "Two grains of sand in water. Left, with oxygen: the grain has a whole skin of rust, and arsenic sits on the skin. Right, without oxygen and beside old plant matter: only pieces of the skin are left, and iron ions and arsenic drift in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

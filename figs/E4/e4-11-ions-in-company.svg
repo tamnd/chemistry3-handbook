@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-11-ions-in-company from figs/E4/e4-11-company.py, function company; fig:gwt-company -->
-<metadata id="m3-figure">{"name": "e4-11-ions-in-company", "source": "figs/E4/e4-11-company.py", "function": "company", "labels": ["fig:gwt-company"], "sha256": "9e1dcc1cf3804ccf22b200626bf672b346e9a0c1214ebd7c3764c37b04d97828", "kind": "particles", "alt": "A piece of water with ten calcium ions and ten sulfate ions. Seven calcium ions drift by themselves. Three each touch a sulfate ion and form a pair. Beside it stands the count: seven free, three in pairs, and the laboratory counts ten."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-ions-in-company", "source": "figs/E4/e4-11-company.py", "function": "company", "labels": ["fig:gwt-company"], "sha256": "f5a41cacffe4a232721f213bfe59de3de97bebad95d97377898f8adf46889e95", "kind": "particles", "alt": "A piece of water with ten calcium ions and ten sulfate ions. Seven calcium ions drift by themselves. Three each touch a sulfate ion and form a pair. Beside it stands the count: seven free, three in pairs, and the laboratory counts ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

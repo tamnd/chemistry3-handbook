@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure e4-11-what-the-rock-gives from figs/E4/e4-11-rock.py, function rock_gives; fig:gwt-rock-gives -->
-<metadata id="m3-figure">{"name": "e4-11-what-the-rock-gives", "source": "figs/E4/e4-11-rock.py", "function": "rock_gives", "labels": ["fig:gwt-rock-gives"], "sha256": "8517aab9037160b23f823b32fcc86f6999a48a51049dbc8e5dd6f68f3c5984c7", "kind": "drawing", "alt": "A table. Iron sits in rust and dark minerals and goes into water without oxygen. Fluoride sits in fluorite, apatite, some micas and volcanic glass and goes into water with little calcium, a high pH and much time. Arsenic sits on the skin of rust and in pyrite and goes into the water when the rust dissolves, when the pH is high, or when air gets to pyrite."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-what-the-rock-gives", "source": "figs/E4/e4-11-rock.py", "function": "rock_gives", "labels": ["fig:gwt-rock-gives"], "sha256": "b6d3ebc835987efe0df715f4c5d698fd0cdcb7448fe2e19e554e099997129ea4", "kind": "drawing", "alt": "A table. Iron sits in rust and dark minerals and goes into water without oxygen. Fluoride sits in fluorite, apatite, some micas and volcanic glass and goes into water with little calcium, a high pH and much time. Arsenic sits on the skin of rust and in pyrite and goes into the water when the rust dissolves, when the pH is high, or when air gets to pyrite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

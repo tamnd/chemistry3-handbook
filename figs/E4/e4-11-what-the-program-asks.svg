@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-11-what-the-program-asks from figs/E4/e4-11-company.py, function program; fig:gwt-program -->
-<metadata id="m3-figure">{"name": "e4-11-what-the-program-asks", "source": "figs/E4/e4-11-company.py", "function": "program", "labels": ["fig:gwt-program"], "sha256": "9e1dcc1cf3804ccf22b200626bf672b346e9a0c1214ebd7c3764c37b04d97828", "kind": "drawing", "alt": "Three cards from left to right. What you give: the pH and the temperature, both marked as weak, and the milligrams of each ion. What the program has: a table of constants for pairs and minerals. What you get: the free ions, the pairs, and an index for each mineral."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-what-the-program-asks", "source": "figs/E4/e4-11-company.py", "function": "program", "labels": ["fig:gwt-program"], "sha256": "f5a41cacffe4a232721f213bfe59de3de97bebad95d97377898f8adf46889e95", "kind": "drawing", "alt": "Three cards from left to right. What you give: the pH and the temperature, both marked as weak, and the milligrams of each ion. What the program has: a table of constants for pairs and minerals. What you get: the free ions, the pairs, and an index for each mineral."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

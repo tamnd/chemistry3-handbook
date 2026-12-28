@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-11-gaps-not-lakes from figs/E4/e4-11-ground.py, function gaps; fig:gwt-gaps -->
-<metadata id="m3-figure">{"name": "e4-11-gaps-not-lakes", "source": "figs/E4/e4-11-ground.py", "function": "gaps", "labels": ["fig:gwt-gaps"], "sha256": "c2eeab182109ad1f2c11b72b644f908f93359839ec1f970d9beb67cc89202b7a", "kind": "drawing", "alt": "A cut through the ground. Round grains of sand touch each other. In the upper part the gaps between them hold air and a little water. From the water table down all gaps are full of water. At the bottom lies clay, made of thin flat plates close together."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-gaps-not-lakes", "source": "figs/E4/e4-11-ground.py", "function": "gaps", "labels": ["fig:gwt-gaps"], "sha256": "d6b0461d5c3e356a8eb1fbf7d16827b1c184c00a375f0ad5cf64553cdf080166", "kind": "drawing", "alt": "A cut through the ground. Round grains of sand touch each other. In the upper part the gaps between them hold air and a little water. From the water table down all gaps are full of water. At the bottom lies clay, made of thin flat plates close together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

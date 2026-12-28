@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure e4-11-two-full-waters-mix from figs/E4/e4-11-calcite.py, function mix; fig:gwt-mix -->
-<metadata id="m3-figure">{"name": "e4-11-two-full-waters-mix", "source": "figs/E4/e4-11-calcite.py", "function": "mix", "labels": ["fig:gwt-mix"], "sha256": "dbc56b41df44a748a0de90d60806fc0720072cec0673fd63f300898430c3590a", "kind": "graph", "alt": "Calcium against dissolved carbon dioxide, both in millimoles per litre. The curve of the full waters bends over. Water A with 0.10 of gas and 0.93 of calcium and water B with 3.39 and 2.99 lie on it. The straight line between them runs under the curve. From the half mixture an arrow leads up and to the left to the curve."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-two-full-waters-mix", "source": "figs/E4/e4-11-calcite.py", "function": "mix", "labels": ["fig:gwt-mix"], "sha256": "6126f2f906d1126e37e27752e9b3d8aecc4b2ced82db140cd41510e38604c1cd", "kind": "graph", "alt": "Calcium against dissolved carbon dioxide, both in millimoles per litre. The curve of the full waters bends over. Water A with 0.10 of gas and 0.93 of calcium and water B with 3.39 and 2.99 lie on it. The straight line between them runs under the curve. From the half mixture an arrow leads up and to the left to the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

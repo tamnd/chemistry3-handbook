@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e4-11-check-where-does-it-come-from from figs/E4/e4-11-ground.py, function three_wells; fig:gwt-check-where -->
-<metadata id="m3-figure">{"name": "e4-11-check-where-does-it-come-from", "source": "figs/E4/e4-11-ground.py", "function": "three_wells", "labels": ["fig:gwt-check-where"], "sha256": "c2eeab182109ad1f2c11b72b644f908f93359839ec1f970d9beb67cc89202b7a", "kind": "drawing", "alt": "A cut through a valley with a scale of depth from 0 to 60 metres. A layer of clay begins at 25 metres. Well A ends at 8 metres and well C at 22 metres, both above the clay. Well B ends at 60 metres, below the clay."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-check-where-does-it-come-from", "source": "figs/E4/e4-11-ground.py", "function": "three_wells", "labels": ["fig:gwt-check-where"], "sha256": "d6b0461d5c3e356a8eb1fbf7d16827b1c184c00a375f0ad5cf64553cdf080166", "kind": "drawing", "alt": "A cut through a valley with a scale of depth from 0 to 60 metres. A layer of clay begins at 25 metres. Well A ends at 8 metres and well C at 22 metres, both above the clay. Well B ends at 60 metres, below the clay."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

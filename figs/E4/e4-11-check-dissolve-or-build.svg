@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-11-check-dissolve-or-build from figs/E4/e4-11-calcite.py, function dissolve_or_build; fig:gwt-check-dissolve -->
-<metadata id="m3-figure">{"name": "e4-11-check-dissolve-or-build", "source": "figs/E4/e4-11-calcite.py", "function": "dissolve_or_build", "labels": ["fig:gwt-check-dissolve"], "sha256": "dbc56b41df44a748a0de90d60806fc0720072cec0673fd63f300898430c3590a", "kind": "drawing", "alt": "A hill cut open with four numbered places. One: water from the soil in a crack. Two: the crack opens into a cave with fresh air. Three: two full waters with different gas meet in a closed crack. Four: a full water flows from warm rock into cold rock, and its gas cannot leave."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-check-dissolve-or-build", "source": "figs/E4/e4-11-calcite.py", "function": "dissolve_or_build", "labels": ["fig:gwt-check-dissolve"], "sha256": "6126f2f906d1126e37e27752e9b3d8aecc4b2ced82db140cd41510e38604c1cd", "kind": "drawing", "alt": "A hill cut open with four numbered places. One: water from the soil in a crack. Two: the crack opens into a cave with fresh air. Three: two full waters with different gas meet in a closed crack. Four: a full water flows from warm rock into cold rock, and its gas cannot leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="241.27pt" viewBox="0 0 373.2 241.27">
 <!-- figure e4-11-a-cave-in-four-steps from figs/E4/e4-11-calcite.py, function cave; fig:gwt-cave -->
-<metadata id="m3-figure">{"name": "e4-11-a-cave-in-four-steps", "source": "figs/E4/e4-11-calcite.py", "function": "cave", "labels": ["fig:gwt-cave"], "sha256": "dbc56b41df44a748a0de90d60806fc0720072cec0673fd63f300898430c3590a", "kind": "drawing", "alt": "Four pictures of one hill of limestone, cut open. One: rain falls, and the water takes up carbon dioxide in the soil and enters a thin crack. Two: the crack is wider and full of water. Three: it has become a cave, and the water table sinks in it. Four: the cave is full of air, gas leaves the drops, and stones hang from the roof and stand on the floor."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-a-cave-in-four-steps", "source": "figs/E4/e4-11-calcite.py", "function": "cave", "labels": ["fig:gwt-cave"], "sha256": "6126f2f906d1126e37e27752e9b3d8aecc4b2ced82db140cd41510e38604c1cd", "kind": "drawing", "alt": "Four pictures of one hill of limestone, cut open. One: rain falls, and the water takes up carbon dioxide in the soil and enters a thin crack. Two: the crack is wider and full of water. Three: it has become a cave, and the water table sinks in it. Four: the cave is full of air, gas leaves the drops, and stones hang from the roof and stand on the floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

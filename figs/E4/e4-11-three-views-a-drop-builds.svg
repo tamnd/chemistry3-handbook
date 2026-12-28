@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e4-11-three-views-a-drop-builds from figs/E4/e4-11-calcite.py, function three_views; fig:gwt-three-views -->
-<metadata id="m3-figure">{"name": "e4-11-three-views-a-drop-builds", "source": "figs/E4/e4-11-calcite.py", "function": "three_views", "labels": ["fig:gwt-three-views"], "sha256": "dbc56b41df44a748a0de90d60806fc0720072cec0673fd63f300898430c3590a", "kind": "three-views", "alt": "Three cards. What you see: a drop hangs at the tip of a stone from the roof. What the ions do: a calcium ion and hydrogencarbonate ions at the surface of calcite, and a molecule of carbon dioxide that leaves. What you write: a calcium ion and two hydrogencarbonate ions give calcium carbonate, carbon dioxide and water."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-three-views-a-drop-builds", "source": "figs/E4/e4-11-calcite.py", "function": "three_views", "labels": ["fig:gwt-three-views"], "sha256": "6126f2f906d1126e37e27752e9b3d8aecc4b2ced82db140cd41510e38604c1cd", "kind": "three-views", "alt": "Three cards. What you see: a drop hangs at the tip of a stone from the roof. What the ions do: a calcium ion and hydrogencarbonate ions at the surface of calcite, and a molecule of carbon dioxide that leaves. What you write: a calcium ion and two hydrogencarbonate ions give calcium carbonate, carbon dioxide and water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
