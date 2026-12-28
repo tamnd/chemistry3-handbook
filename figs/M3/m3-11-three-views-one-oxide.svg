@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m3-11-three-views-one-oxide from figs/M3/m3-11-three-views-one-oxide.py, function draw; fig:rte-three-views -->
-<metadata id="m3-figure">{"name": "m3-11-three-views-one-oxide", "source": "figs/M3/m3-11-three-views-one-oxide.py", "function": "draw", "labels": ["fig:rte-three-views"], "sha256": "e9a6b0f00bc49e53ca38c88ac35b78ca9edd8eb3d44e54c70f7bfce83f36133b", "kind": "three-views", "alt": "Three pictures side by side. A white cup and a clear plate, a flat layer of large oxygen ions with small aluminium ions in two of three gaps, and the formula Al2O3."}</metadata>
+<metadata id="m3-figure">{"name": "m3-11-three-views-one-oxide", "source": "figs/M3/m3-11-three-views-one-oxide.py", "function": "draw", "labels": ["fig:rte-three-views"], "sha256": "7d87d51fedc50662328cbab77e321597b0ad9d19648b15d77a030466a4a90f79", "kind": "three-views", "alt": "Three pictures side by side. A white cup and a clear plate, a flat layer of large oxygen ions with small aluminium ions in two of three gaps, and the formula Al2O3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

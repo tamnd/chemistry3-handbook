@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure m3-11-check-edge-or-middle from figs/M3/m3-11-check-edge-or-middle.py, function draw; fig:rte-check-edge-or-middle -->
-<metadata id="m3-figure">{"name": "m3-11-check-edge-or-middle", "source": "figs/M3/m3-11-check-edge-or-middle.py", "function": "draw", "labels": ["fig:rte-check-edge-or-middle"], "sha256": "fdb80022be5660114b2804ed392c19f10fbeba0aa83fd96573a3e788ed3f869e", "kind": "drawing", "alt": "Three long cuts from wall to wall. In P long grains come from both walls and meet round grains in the middle. In Q long grains run from the left wall to the right one. In R all grains are round."}</metadata>
+<metadata id="m3-figure">{"name": "m3-11-check-edge-or-middle", "source": "figs/M3/m3-11-check-edge-or-middle.py", "function": "draw", "labels": ["fig:rte-check-edge-or-middle"], "sha256": "39e4da3a462c7e52e505e177016cd28be2df4e071f5b9fcec5faaf1facc80914", "kind": "drawing", "alt": "Three long cuts from wall to wall. In P long grains come from both walls and meet round grains in the middle. In Q long grains run from the left wall to the right one. In R all grains are round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure m3-11-seeds-in-a-melt from figs/M3/m3-11-seeds-in-a-melt.py, function draw; fig:rte-seeds -->
-<metadata id="m3-figure">{"name": "m3-11-seeds-in-a-melt", "source": "figs/M3/m3-11-seeds-in-a-melt.py", "function": "draw", "labels": ["fig:rte-seeds"], "sha256": "5d9ff1b0114e0f970fcf0f3398cba5252a4cd74ab11dad1d6aa52ed067ab9c3f", "kind": "drawing", "alt": "Three cuts through a bar between two walls. In the first only a thin skin of small grains is solid at both walls. In the second long grains have grown inwards and small round ones float in the melt. In the third all is solid, with round grains in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "m3-11-seeds-in-a-melt", "source": "figs/M3/m3-11-seeds-in-a-melt.py", "function": "draw", "labels": ["fig:rte-seeds"], "sha256": "df969b7d4fa7128961c7f4db0f5f7bf91cc6ab65f9f34d55076495adffe422a2", "kind": "drawing", "alt": "Three cuts through a bar between two walls. In the first only a thin skin of small grains is solid at both walls. In the second long grains have grown inwards and small round ones float in the melt. In the third all is solid, with round grains in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m3-11-same-formula-four-solids from figs/M3/m3-11-same-formula-four-solids.py, function draw; fig:rte-four-solids -->
-<metadata id="m3-figure">{"name": "m3-11-same-formula-four-solids", "source": "figs/M3/m3-11-same-formula-four-solids.py", "function": "draw", "labels": ["fig:rte-four-solids"], "sha256": "305297562b2c8b9f3d4b4d75d551c2f068cfa247d0500a12c9021cf61fddc2d3", "kind": "drawing", "alt": "Four square cuts. The cup shows grains with white pores between them, the clear plate is one even area, the powder is a heap of small round grains with gaps, and on the chip a thin line lies on a dark ground. Below each stands a property."}</metadata>
+<metadata id="m3-figure">{"name": "m3-11-same-formula-four-solids", "source": "figs/M3/m3-11-same-formula-four-solids.py", "function": "draw", "labels": ["fig:rte-four-solids"], "sha256": "15498cc5831e7a70e61e9865cb1cc91a6249db52084ca637a7a81f917e70c2ca", "kind": "drawing", "alt": "Four square cuts. The cup shows grains with white pores between them, the clear plate is one even area, the powder is a heap of small round grains with gaps, and on the chip a thin line lies on a dark ground. Below each stands a property."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

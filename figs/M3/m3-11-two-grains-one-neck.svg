@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure m3-11-two-grains-one-neck from figs/M3/m3-11-two-grains-one-neck.py, function draw; fig:rte-two-grains -->
-<metadata id="m3-figure">{"name": "m3-11-two-grains-one-neck", "source": "figs/M3/m3-11-two-grains-one-neck.py", "function": "draw", "labels": ["fig:rte-two-grains"], "sha256": "fd10a5161fe46cf1fe71ccf3720d5cc9e16269714d8589ac0acaed0a6226bbe8", "kind": "drawing", "alt": "Two pairs of round grains with a neck of the same width. On the left the middles of the grains are as far apart as at the start. On the right they are nearer, and small arrows show atoms that leave the border sideways."}</metadata>
+<metadata id="m3-figure">{"name": "m3-11-two-grains-one-neck", "source": "figs/M3/m3-11-two-grains-one-neck.py", "function": "draw", "labels": ["fig:rte-two-grains"], "sha256": "9eafb6ecba3cc821ed15ac22fbd01e599dbd4cd2abb15669485e32215a90b088", "kind": "drawing", "alt": "Two pairs of round grains with a neck of the same width. On the left the middles of the grains are as far apart as at the start. On the right they are nearer, and small arrows show atoms that leave the border sideways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

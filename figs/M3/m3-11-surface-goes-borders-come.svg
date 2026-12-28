@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure m3-11-surface-goes-borders-come from figs/M3/m3-11-surface-goes-borders-come.py, function draw; fig:rte-surface-goes -->
-<metadata id="m3-figure">{"name": "m3-11-surface-goes-borders-come", "source": "figs/M3/m3-11-surface-goes-borders-come.py", "function": "draw", "labels": ["fig:rte-surface-goes"], "sha256": "286e9b79d4a7802c6ef2736d37be712f59ffb9d2a092d447aaf3014a3ade0232", "kind": "graph", "alt": "Left, a graph with the share of the surface that has gone, from 0 to 1: the energy of the surface falls from 1533 to 0 joules, that of the borders climbs from 0 to 383 joules, and the sum falls all the way. Right, bars of the energy of the borders for grains of 0.1, 0.2, 0.5 and 1 micrometre: 383, 192, 77 and 38 joules."}</metadata>
+<metadata id="m3-figure">{"name": "m3-11-surface-goes-borders-come", "source": "figs/M3/m3-11-surface-goes-borders-come.py", "function": "draw", "labels": ["fig:rte-surface-goes"], "sha256": "85542fb29cc04045c2e91cedfcbcc01cae80d99c78224d11b1e85d37e552a30a", "kind": "graph", "alt": "Left, a graph with the share of the surface that has gone, from 0 to 1: the energy of the surface falls from 1533 to 0 joules, that of the borders climbs from 0 to 383 joules, and the sum falls all the way. Right, bars of the energy of the borders for grains of 0.1, 0.2, 0.5 and 1 micrometre: 383, 192, 77 and 38 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -302,19 +302,19 @@
 <use xlink:href="#glyph-0-13" x="92.389" y="99.213"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-26" x="100.529" y="141.843"/>
+<use xlink:href="#glyph-0-26" x="136.234" y="139.271"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-14" x="105.018" y="141.843"/>
+<use xlink:href="#glyph-0-14" x="140.723" y="139.271"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-12" x="109.534" y="141.843"/>
+<use xlink:href="#glyph-0-12" x="145.239" y="139.271"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-27" x="112.798" y="141.843"/>
-<use xlink:href="#glyph-0-13" x="117.323" y="141.843"/>
-<use xlink:href="#glyph-0-12" x="121.32" y="141.843"/>
-<use xlink:href="#glyph-0-9" x="124.646" y="141.843"/>
+<use xlink:href="#glyph-0-27" x="148.503" y="139.271"/>
+<use xlink:href="#glyph-0-13" x="153.027" y="139.271"/>
+<use xlink:href="#glyph-0-12" x="157.024" y="139.271"/>
+<use xlink:href="#glyph-0-9" x="160.351" y="139.271"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="235.869" y="146.254"/>

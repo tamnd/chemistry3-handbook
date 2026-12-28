@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
-<!-- figure m3-11-lab-four-routes from figs/M3/m3-11-lab-four-routes.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "m3-11-lab-four-routes", "source": "figs/M3/m3-11-lab-four-routes.py", "function": "draw", "labels": [], "sha256": "8a735f33ccfd46c4b31c1e812020f8f9a7b3c03d3e9dd1b536705d0ce756504b", "kind": "drawing", "alt": "Four pictures of the same width with grains and pores, marked A to D. A has small round grains with white holes at many corners. B is plain. C has small grains at the top, long upright ones below and round ones at the bottom with one wide hole. D has upright grains and three rows of flat holes. Two level and five upright blue lines and a net of dots lie on each."}</metadata>
+<!-- figure m3-11-lab-four-routes from figs/M3/m3-11-lab-four-routes.py, function draw; fig:rte-lab-routes -->
+<metadata id="m3-figure">{"name": "m3-11-lab-four-routes", "source": "figs/M3/m3-11-lab-four-routes.py", "function": "draw", "labels": ["fig:rte-lab-routes"], "sha256": "8f5388a4ba7659405eccb98b186693871358fde6b4bb22428bef517c633ed3a9", "kind": "drawing", "alt": "Four pictures of the same width with grains and pores, marked A to D. A has small round grains with white holes at many corners. B is plain. C has small grains at the top, long upright ones below and round ones at the bottom with one wide hole. D has upright grains and three rows of flat holes. Two level and five upright blue lines and a net of dots lie on each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

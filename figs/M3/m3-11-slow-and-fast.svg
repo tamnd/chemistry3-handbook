@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure m3-11-slow-and-fast from figs/M3/m3-11-slow-and-fast.py, function draw; fig:rte-slow-and-fast -->
-<metadata id="m3-figure">{"name": "m3-11-slow-and-fast", "source": "figs/M3/m3-11-slow-and-fast.py", "function": "draw", "labels": ["fig:rte-slow-and-fast"], "sha256": "b508e77bcc797fb2092ae88c9e4d81f624081c5cc8197f24aedfde73a462a227", "kind": "drawing", "alt": "Two rows of three squares. Above, few crystals start and end as few large grains. Below, many start and end as many small grains."}</metadata>
+<metadata id="m3-figure">{"name": "m3-11-slow-and-fast", "source": "figs/M3/m3-11-slow-and-fast.py", "function": "draw", "labels": ["fig:rte-slow-and-fast"], "sha256": "b49eb1bd15b0ef280398fe9c20333c19a89fcfb5c58e7fd3a229ff138f753d2e", "kind": "drawing", "alt": "Two rows of three squares. Above, few crystals start and end as few large grains. Below, many start and end as many small grains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

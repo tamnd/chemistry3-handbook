@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure m3-11-opening-four-parcels from figs/M3/m3-11-opening-four-parcels.py, function draw; fig:rte-opening-parcels -->
-<metadata id="m3-figure">{"name": "m3-11-opening-four-parcels", "source": "figs/M3/m3-11-opening-four-parcels.py", "function": "draw", "labels": ["fig:rte-opening-parcels"], "sha256": "7a90e7c4f68d05bf1fc890e98b34bb8326b9e50d984c3fd7e5426cdd3d9bada6", "kind": "drawing", "alt": "Four boxes in a row with the same label, Al2O3 and 99.9 percent. On them stand a white cup, a clear plate, a heap of white powder and a dark chip. Below each label is an empty line after the words made by."}</metadata>
+<metadata id="m3-figure">{"name": "m3-11-opening-four-parcels", "source": "figs/M3/m3-11-opening-four-parcels.py", "function": "draw", "labels": ["fig:rte-opening-parcels"], "sha256": "2cc738c33a3379274d5483b363eea6112b9f24c7fbfb8d34cd118f56864983dd", "kind": "drawing", "alt": "Four boxes in a row with the same label, Al2O3 and 99.9 percent. On them stand a white cup, a clear plate, a heap of white powder and a dark chip. Below each label is an empty line after the words made by."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

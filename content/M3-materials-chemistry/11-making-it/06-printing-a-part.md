@@ -6,8 +6,8 @@ A sculptor takes away what is too much. A foundry fills a hollow form. In the la
 
 ## A part made of faces {#sec:rte-part-of-faces}
 
-::: definition def:rte-printing (Additive manufacturing) {concept=additive-manufacturing lean="none: a name for a group of processes, with nothing to prove"}
-**Additive manufacturing**, or **3D printing**, builds a part from a plan in a computer by adding material, mostly one thin layer on another [@wikipedia3dprinting2026].
+::: definition def:rte-printing (Printing in layers) {concept=additive-manufacturing lean="none: a name for a group of processes, with nothing to prove"}
+**Printing in layers** builds a part from a plan in a computer by adding material, mostly one thin layer on another. Its other names are 3D printing and additive manufacturing [@wikipedia3dprinting2026].
 :::
 
 How the material gets there differs. A nozzle lays down a soft thread of plastic. A beam of light turns a liquid into a gel and then into a solid, spot by spot (@def:gel-gel-point). A strong laser melts a line into a bed of metal powder, new powder comes on top, and the next line is melted. For all of them the chemistry is one that you know: a small melt that sets, or a small net that closes. Only the place is new. It wanders.
@@ -23,7 +23,7 @@ The first patents are from the 1980s. Hideo Kodama wrote down in 1980 how light 
 
 *The layers.* $50/0.05 = 1000$.
 
-*The thread.* Its cut has the area $0.1 \times 0.05 = \qty{0.005}{mm^2}$. The volume is $\qty{10 000}{mm^3}$. So the length is $10\,000/0.005 = \qty{2e6}{mm}$, or 2 km.
+*The thread.* Its cut has the area $0.1 \times 0.05 = \qty{0.005}{mm^2}$. The volume is $\qty{10000}{mm^3}$. So the length is $10\,000/0.005 = \qty{2e6}{mm}$, or 2 km.
 
 *Look back.* Now you see why printing is slow, and why nobody prints a million bottle tops. And you see something more important. Two kilometres of thread have two kilometres of seams, and 1000 layers have 999 faces between them. A flaw needs only one bad spot in all this.
 :::

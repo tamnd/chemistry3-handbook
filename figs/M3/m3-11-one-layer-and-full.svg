@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m3-11-one-layer-and-full from figs/M3/m3-11-one-layer-and-full.py, function draw; fig:rte-one-layer -->
-<metadata id="m3-figure">{"name": "m3-11-one-layer-and-full", "source": "figs/M3/m3-11-one-layer-and-full.py", "function": "draw", "labels": ["fig:rte-one-layer"], "sha256": "d33b25d755dbeecfdb9aa1b69d34ed2c6076b266d9408425df598716bba09b93", "kind": "particles", "alt": "Left, three rows of the same surface with thirty places after 15, 60 and 150 molecules were sent. Right, a graph: the used places climb and come to a stop at 30, while a pile in which each molecule stays would go on in a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "m3-11-one-layer-and-full", "source": "figs/M3/m3-11-one-layer-and-full.py", "function": "draw", "labels": ["fig:rte-one-layer"], "sha256": "8a84676ce4b9fd63d5ccec8c9fb4fbdff3b4b54975781a451e35e498eaf7d460", "kind": "particles", "alt": "Left, three rows of the same surface with thirty places after 15, 60 and 150 molecules were sent. Right, a graph: the used places climb and come to a stop at 30, while a pile in which each molecule stays would go on in a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
