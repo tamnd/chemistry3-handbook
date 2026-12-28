@@ -1,0 +1,16 @@
+key: turnbull2022
+type: article
+authors: [Jocelyn C. Turnbull, Lucas Gatti Domingues, Nikita Turton]
+title: "Dramatic Lockdown Fossil Fuel CO2 Decrease Detected by Citizen Science-Supported Atmospheric Radiocarbon Observations"
+journal: "Environmental Science & Technology"
+volume: 56
+number: "14"
+pages: "9882-9890"
+year: 2022
+doi: 10.1021/acs.est.1c07994
+url: https://europepmc.org/article/PMC/PMC9301917
+accessed: 2026-12-28
+open: true
+note: "Free to read in Europe PMC, licence CC BY-NC-ND 4.0. We read the summary and the methods, and we copy no figure."
+uses:
+  P10/09: "Carbon-14 in grass from 17 places in New Zealand, and the fall of the traffic by 75 ± 3 percent."

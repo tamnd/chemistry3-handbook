@@ -14,7 +14,7 @@ Trên bàn có một củ cà rốt, một chiếc lá rau bina và một nhúm 
 
 Cả ba đều đầy electron. Trong mỗi gam, một hạt muối có số electron bằng chiếc lá, hoặc gần bằng. Vậy chỉ có electron thôi thì chưa làm ra màu. Một electron phải có gì thì mới làm ra được một màu?
 
-Lời đáp đầu tiên ngắn thôi. Nó phải có một bước nhảy vừa cỡ. Ánh sáng mà chúng ta thấy có những photon từ 1,8 đến 3,1 eV, và chỉ một bước nhảy cỡ ấy mới lấy đi được một photon trong số đó. Phần lớn electron trong phần lớn các vật không có bước nhảy nào như thế. Chúng ngồi trong các liên kết, và chỗ trống kế tiếp cao hơn 6 eV hoặc hơn nữa. Vì vậy nước, muối, đường và thuỷ tinh trông trắng hoặc trong suốt.
+Lời đáp đầu tiên ngắn thôi. Nó phải có một bước nhảy vừa cỡ. Ánh sáng mà chúng ta thấy có những photon từ 1,8 đến 3,1 eV, và chỉ một bước nhảy cỡ ấy mới lấy đi được một photon trong số đó. Phần lớn electron trong phần lớn các vật không có bước nhảy nào như thế. Chúng ngồi trong các liên kết, và chỗ trống kế tiếp ở cao hơn chúng 6 eV hoặc hơn nữa. Vì vậy nước, muối, đường và thuỷ tinh trông trắng hoặc trong suốt.
 
 Nhưng một bước nhảy vừa cỡ thì chưa đủ. Nó còn phải làm cái cốc tối đi. Có phẩm màu chỉ cần bốn phần nghìn gam trong một lít nước là ai cũng thấy. Một chất khác có bước nhảy ở đúng chỗ ấy, thế mà bạn có thể đổ đầy cốc chất đó và gần như không thấy gì.
 
@@ -37,7 +37,7 @@ Bạn cần electron trong một cái hộp phẳng và bước nhảy đầu ti
 
 1. Một dung dịch chỉ lấy ánh sáng xanh lam. Bạn thấy màu gì?
 2. Photon nào có nhiều năng lượng hơn, photon 450 nm hay photon 650 nm?
-3. Độ hấp thụ của một cốc là 1. Phần nào của ánh sáng đi qua? Còn với hai cốc như thế, cốc này sau cốc kia?
+3. Độ hấp thụ của một cốc là 1. Bao nhiêu phần ánh sáng đi qua? Còn với hai cốc như thế, cốc này sau cốc kia?
 4. Một cái hộp cho các electron dài ra gấp đôi, còn số electron giữ nguyên. Các mức của nó ra sao?
 
 Các lời đáp: vàng; photon 450 nm; một phần mười, rồi một phần trăm; mỗi mức hạ xuống còn một phần tư.

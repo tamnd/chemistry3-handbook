@@ -24,7 +24,7 @@ inputs:
     start: 1
 readout:
   - key: angle
-    label: {en: "Angle between the axis of the ring and you", vi: "Góc giữa trục của vòng và bạn"}
+    label: {en: "Angle between the axis of the ring and you", vi: "Góc giữa trục quay của vành và bạn"}
     unit: "°"
     digits: 0
 say:
@@ -33,13 +33,13 @@ say:
     vi: "Bạn nhìn cỗ máy từ bên cạnh. Màu đậm thì quay, màu nhạt thì đứng yên. Hãy ẩn phần đứng yên và nhìn cái trục cong."
   holder:
     en: "The holder is in front. It runs from the wall down to the lower end of the head."
-    vi: "Giá giữ ở phía trước. Nó chạy từ vách xuống tận đầu dưới của phần đầu."
+    vi: "Tay giữ ở phía trước. Nó chạy từ tường xuống tận mép dưới của cái đầu."
   ring:
     en: "The holder is on the far side. In front you see the bare ring and the head."
-    vi: "Giá giữ ở phía xa. Phía trước là vòng răng để trần và phần đầu."
+    vi: "Tay giữ ở phía xa. Phía trước là cái vành để trần và cái đầu."
   outside:
     en: "You look from outside onto the ring. Its eight teeth stand in a circle."
-    vi: "Bạn nhìn từ ngoài vào vòng răng. Tám răng của nó đứng thành vòng tròn."
+    vi: "Bạn nhìn từ ngoài vào cái vành. Tám răng của nó đứng thành vòng tròn."
   inside:
     en: "You look from inside, from below. Six proteins stand around the shaft."
     vi: "Bạn nhìn từ phía trong, từ dưới lên. Sáu protein đứng quanh cái trục."

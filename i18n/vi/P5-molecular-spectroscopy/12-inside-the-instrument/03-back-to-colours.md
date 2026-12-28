@@ -41,7 +41,7 @@ Tổng cho từng sóng thử giữa 0 và 5000 cm⁻¹, với mười hai con s
 Các ngọn đồi trong hình này rộng, hơn 500 cm⁻¹. Mười hai micrômét là một quãng đường ngắn. @sec:ftr-out-of-step nói về điều đó.
 
 ::: law law:ftr-back (Đường trở về) {evidence=lab:ftr-from-the-raw-signal lean="none: định lí Fourier cho cosin, mà thư viện Mathlib có theo dạng riêng của nó"}
-Độ sáng ở một số sóng, sai khác một thừa số chung, là tổng của tín hiệu nhân với sóng thử của số sóng ấy:
+Độ sáng ở mỗi số sóng, sai khác một thừa số chung, là tổng của tín hiệu nhân với sóng thử của số sóng ấy:
 $$ S(\tilde\nu) \propto \sum_k I(\delta_k)\,\cos(2\pi\tilde\nu\delta_k). $$ {#eq:ftr-back}
 Ở đây $\delta_k$ là những chỗ mà tín hiệu đã được đọc, ở cả hai phía của cú vọt.
 :::
@@ -77,7 +77,7 @@ Nhưng các bước của cây thước đặt ra một giới hạn. Muốn bi�
 ::: law law:ftr-points-per-wave (Mỗi sóng hai số đo) {evidence=xp:ftr-gas-library lean="none: một vòng trọn là 1, điều mà thư viện Mathlib có"}
 Một tín hiệu được đọc mỗi bước $\Delta\delta$ một lần chỉ cho vị trí đúng đến
 $$ \tilde\nu_\text{lớn nhất} = \frac{1}{2\,\Delta\delta}. $$ {#eq:ftr-points}
-Một tấm lọc phải giữ mọi ánh sáng ở trên giới hạn này không cho đến đầu dò.
+Một tấm lọc phải giữ mọi ánh sáng có số sóng cao hơn giới hạn này không cho đến đầu dò.
 :::
 
 ::: example ex:ftr-largest-wavenumber (Thang đo kéo đến đâu?)

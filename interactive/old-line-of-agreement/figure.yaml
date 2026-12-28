@@ -1,0 +1,51 @@
+# P10, chapter 7. The two ratios of a crystal of a chosen age, of which a chosen part of the lead leaves today, all at once. The half-lives are 4,468
+# and 704 million years. The open ring is the crystal before the loss, the filled one after it. The still picture is figs/P10/p10-07-line-of-agreement.
+inputs:
+  - key: age
+    label: {en: "True age in thousand million years", vi: "Tuổi thật, tỉ năm"}
+    min: 0.1
+    max: 2.9
+    step: 0.1
+    start: 2.6
+  - key: lost
+    label: {en: "Lead that goes out, %", vi: "Lượng chì mất đi, %"}
+    min: 0
+    max: 80
+    step: 5
+    start: 35
+readout:
+  - key: fast
+    label: {en: "The fast clock says", vi: "Đồng hồ nhanh chỉ"}
+    digits: 2
+  - key: slow
+    label: {en: "The slow clock says", vi: "Đồng hồ chậm chỉ"}
+    digits: 2
+say:
+  agree:
+    en: "Nothing is lost. The point lies on the curve, and both clocks say the same."
+    vi: "Không mất gì. Điểm nằm trên đường cong, và hai đồng hồ chỉ như nhau."
+  apart:
+    en: "The clocks do not agree. The straight line still meets the curve at the true age."
+    vi: "Hai đồng hồ không khớp nhau. Đường thẳng vẫn gặp đường cong ở tuổi thật."
+  hidden:
+    en: "Lead is gone, and the clocks nearly agree. For a young crystal the curve is almost straight."
+    vi: "Chì đã mất mà hai đồng hồ gần như khớp nhau. Với tinh thể trẻ, đường cong gần như thẳng."
+checks:
+  - in: {age: 2.6, lost: 0}
+    out: {fast: 2.6, slow: 2.5999999999999996, say: agree}
+  - in: {age: 2.6, lost: 35}
+    out: {fast: 2.2038966319567144, slow: 1.8039599469020116, say: apart}
+  - in: {age: 2.9, lost: 80}
+    out: {fast: 1.4757466003928181, slow: 0.6937417678709468, say: apart}
+  - in: {age: 2.9, lost: 0}
+    out: {fast: 2.9, slow: 2.8999999999999995, say: agree}
+  - in: {age: 0.1, lost: 50}
+    out: {fast: 0.05123023328480011, slow: 0.05019391792463291, say: hidden}
+  - in: {age: 0.5, lost: 30}
+    out: {fast: 0.3740439057429352, slow: 0.35402968811416513, say: apart}
+  - in: {age: 1.0, lost: 10}
+    out: {fast: 0.9342987099032122, slow: 0.9066987700537232, say: apart}
+  - in: {age: 1.5, lost: 5}
+    out: {fast: 1.4600374140142252, slow: 1.4327374004703914, say: apart}
+  - in: {age: 2.0, lost: 60}
+    out: {fast: 1.262429706266622, slow: 0.8757302190972935, say: apart}

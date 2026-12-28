@@ -77,7 +77,7 @@ Câu 2 và câu 5. Trong câu 2, người ta đã "nhìn thấy" orbital $\sigma
 
 *(b)* Trạng thái thứ nhất. Liên kết của nó cũng ngắn hơn trong phân tử một chút, nên hai điều ấy hợp nhau.
 
-*(c)* Một nửa là con số của bảng, nhưng đó không phải là một định luật. Carbon monoxide có sáu electron liên kết, và chỉ một trong số đó vắng mặt. Đếm thì ra năm phần sáu. Nitơ, với cùng một số đếm, giữ được 0,64. Độ cứng tuỳ thuộc vào cách các electron trải ra, và một phép đếm không biết điều này.
+*(c)* Một nửa là con số của bảng, nhưng đó không phải là một định luật. Carbon monoxide có sáu electron liên kết, và chỉ một trong số đó vắng mặt. Đếm thì ra năm phần sáu. Nitơ, với số đếm như nhau, giữ được 0,64. Độ cứng tuỳ thuộc vào cách các electron trải ra, và một phép đếm không biết điều này.
 :::
 
 ::: solution exr:pes-shorter-oxygen

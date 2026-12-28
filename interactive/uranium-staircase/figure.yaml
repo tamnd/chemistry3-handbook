@@ -1,5 +1,5 @@
 # P10, chapter 3. The chain from uranium-238 to lead-206, with the half-lives of the table in section 3.6 (data/P10/nuclides, live chart of nuclides of the
-# IAEA). Side ways with less than one decay in a thousand are left out. The checks come from a second count: only an alpha particle takes mass away, 4 each time,
+# IAEA). Side ways with less than two decays in a thousand are left out. The checks come from a second count: only an alpha particle takes mass away, 4 each time,
 # so the alphas are (238 - A)/4 and the betas are Z - 92 + 2 alphas.
 inputs:
   - key: stair

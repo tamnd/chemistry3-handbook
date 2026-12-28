@@ -24,7 +24,7 @@ Vậy hai mũi tên là một sự kiện duy nhất. Đám mây đung đưa the
 
 Có một quá trình thật sự dừng lại ở giữa. Một phẩm màu lấy một photon, ở trên cao một lúc rồi phát ra một photon khác. Đó là sự huỳnh quang (Chương 8), và nó xử sự ngược lại: hãy đổi đèn, và màu của ánh sáng phát ra *ở lại*. Với hai cái đèn, bạn phân biệt được hai chuyện này.
 
-## Ánh sáng được thêm, ánh sáng mất đi {#sec:ram-gain-and-loss}
+## Ánh sáng được thêm năng lượng, ánh sáng mất năng lượng {#sec:ram-gain-and-loss}
 
 Công thức của ba nốt có hai vạch mới, một chậm hơn và một nhanh hơn. Bảng của Rasetti chỉ có vạch chậm hơn. Vạch kia đâu?
 
@@ -92,7 +92,7 @@ Nếu bậc nhỏ hơn $kT/hc$ nhiều, hai phía gần như bằng nhau ở m�
 
 Bạn có thể tính ra con số. Một sai lệch 5 phần trăm của tỉ số cho $T$ một sai lệch bằng 5 phần trăm nhân với $kT/hc\tilde\nu$. Ở 298 K, đó là 10 phần trăm với bậc 100 cm⁻¹, nhưng chỉ 2 phần trăm với bậc 500 cm⁻¹.
 
-Nhiệt kế này *không* nói gì? Nếu đèn làm nóng mẫu, bạn đọc được nhiệt độ của điểm nóng. Và nếu một vạch nằm dưới ánh sáng do chính mẫu phát ra, tỉ số không nói gì cả. Vì thế một người cẩn thận lấy nhiều bậc của cùng một mẫu. Nếu chúng cho cùng một nhiệt độ thì có thể tin nó.
+Nhiệt kế này *không* cho biết điều gì? Nếu đèn làm nóng mẫu, bạn đọc được nhiệt độ của điểm nóng. Và nếu một vạch nằm dưới ánh sáng do chính mẫu phát ra, tỉ số không nói gì cả. Vì thế một người cẩn thận lấy nhiều bậc của cùng một mẫu. Nếu chúng cho cùng một nhiệt độ thì có thể tin nó.
 
 ::: figure fig:ram-check-warmer {fig=p5-07-check-which-is-warmer width=1}
 Cho phần tự kiểm tra: các vạch Raman tính ra của cùng một chất tự nghĩ ra trong ba mẫu.

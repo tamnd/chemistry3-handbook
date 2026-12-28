@@ -18,7 +18,7 @@ Tín hiệu của một cặp sinh đôi của hydrogen chloride gộp lại, th
 
 Bây giờ giả sử gương dừng lại sau 0,1 cm. Khi ấy trong tín hiệu có gì? Một sóng yếu đi tí xíu. Phép cộng không thể biết đã có hai màu tham gia. Nó sẽ cho thấy *một* vạch. Ở đây không ai làm sai. Thông tin ấy chưa bao giờ được ghi lại, vì gương chưa đi đủ xa để cặp sinh đôi cho thấy chúng là hai.
 
-::: law law:ftr-way-and-lines (Quãng đường và các vạch) {evidence=lab:ftr-from-the-raw-signal lean="none: một quy tắc ước lượng, với một thừa số gần một tuỳ vào cách tín hiệu kết thúc"}
+::: law law:ftr-way-and-lines (Quãng đường và các vạch) {evidence=lab:ftr-from-the-raw-signal lean="none: một quy tắc ước lượng, với một thừa số gần bằng 1, tuỳ vào cách tín hiệu kết thúc"}
 Muốn tách hai vạch cách nhau $\Delta\tilde\nu$, hiệu đường đi phải đạt đến khoảng
 $$ \delta_\text{max} \approx \frac{1}{\Delta\tilde\nu}. $$ {#eq:ftr-way}
 Bản thân tấm gương đi một nửa chừng ấy. Khoảng cách nhỏ nhất mà một cái máy tách được với các cài đặt của nó là **độ phân giải phổ** của nó.
@@ -26,7 +26,7 @@ Bản thân tấm gương đi một nửa chừng ấy. Khoảng cách nhỏ nh�
 
 Vậy đây là câu trả lời cho câu hỏi ở đầu chương: các răng *cách nhau một nửa* cần một tấm gương đi *xa gấp đôi*. Vận tốc không dính dáng gì đến chuyện này. Một tấm gương chậm cho chính tín hiệu ấy, chỉ là muộn hơn.
 
-Hãy cẩn thận với cách nói. Độ phân giải *cao* là một số sóng *nhỏ*. "Độ phân giải là 0,5" nghĩa là tách được các vạch cách nhau nửa số sóng, và thế thì tốt hơn 4. Hãy nói nó kèm đơn vị, và không ai bị lẫn.
+Hãy cẩn thận với cách nói. Độ phân giải *cao* ứng với một con số cm⁻¹ *nhỏ*. "Độ phân giải là 0,5" nghĩa là tách được các vạch cách nhau nửa cm⁻¹, và thế thì tốt hơn 4. Hãy nói nó kèm đơn vị, và không ai bị lẫn.
 
 ::: example ex:ftr-co-and-its-teeth (Hai chiếc lược)
 Trong dải của carbon monoxide, các răng cách nhau 3,8 cm⁻¹, và trong dải của carbon dioxide ở 2349 cm⁻¹ chỉ 1,56 cm⁻¹. (Carbon monoxide không mùi, không màu, và nó giết người. Nhà nào có đốt một thứ gì thì cần có máy báo khí này [@epaco2026]. Ở đây cả hai chất khí chỉ là những con số.) Gương phải đi xa bao nhiêu cho mỗi chiếc lược?
@@ -40,7 +40,7 @@ và với carbon dioxide $1/1{,}56$ cm = 6,4 mm. Gương đi 1,3 mm và 3,2 mm.
 
 ## Hydrogen chloride nhoè đi {#sec:ftr-melts}
 
-Chúng tôi đã tính xem dải phổ ra sao khi gương dừng lại quá sớm. Chất khí lúc nào cũng vẫn thế. Các vạch của nó rộng 0,15 cm⁻¹, và một trong những vạch cao nhất có độ cao đúng là 0,81 (@fig:ftr-way-lines).
+Chúng tôi đã tính xem dải phổ ra sao khi gương dừng lại quá sớm. Chất khí lúc nào cũng vẫn thế. Các vạch của nó rộng 0,15 cm⁻¹, và một trong những vạch cao nhất có độ cao thật là 0,81 (@fig:ftr-way-lines).
 
 ::: figure fig:ftr-way-lines {fig=p5-12-way-makes-the-lines width=1 interactive=way-makes-the-lines}
 Một chiếc răng của hydrogen chloride và vạch sinh đôi của nó, với bốn quãng đường của gương: từ cùng một tín hiệu thô, chỉ khác là dùng đến những điểm khác nhau. Trên trang web, bạn tự chọn quãng đường. Tính ra.
@@ -63,13 +63,13 @@ Tín hiệu thô kéo đến $\delta$ = 4,15 cm. Bạn dùng tất cả, rồi m
 Ở hàng cuối cùng, vạch sinh đôi đã biến mất. Nó đã nhoè vào chân của láng giềng. Theo quy tắc, 0,52 cm phải đủ cho một cặp sinh đôi cách nhau 2,17. Nhưng nó *vừa vặn* không đủ, vì một trong hai cao gấp ba lần vạch kia, và vì kết thúc êm (@sec:ftr-windows). Chữ "khoảng" trong quy tắc có nghĩa là như thế.
 :::
 
-Ngay cả 4,15 cm cũng không cho thấy độ cao đúng là 0,81. Muốn thế, cái máy phải sắc hơn bề rộng của vạch rất nhiều, và gương phải đi chừng mười xentimét. Có đáng không? Điều đó tuỳ vào câu hỏi của bạn. Để nói "đây là hydrogen chloride", 0,52 cm là quá đủ. Để thấy chlorine có hai loại nguyên tử, bạn cần 1 cm. Để đo áp suất từ bề rộng, bạn cần tất cả những gì cái máy có.
+Ngay cả 4,15 cm cũng không cho thấy độ cao thật là 0,81. Muốn thế, cái máy phải sắc hơn bề rộng của vạch rất nhiều, và gương phải đi chừng mười xentimét. Có đáng không? Điều đó tuỳ vào câu hỏi của bạn. Để nói "đây là hydrogen chloride", 0,52 cm là quá đủ. Để thấy chlorine có hai loại nguyên tử, bạn cần 1 cm. Để đo áp suất từ bề rộng, bạn cần tất cả những gì cái máy có.
 
 ::: figure fig:ftr-job {fig=p5-12-length-for-the-job width=1}
 Bốn công việc, độ phân giải mà mỗi việc cần, và cái giá của nó tính bằng quãng đường và số lần đọc, với mỗi sóng đỏ một lần đọc. Với các răng và cặp sinh đôi, đây là quãng đường thoải mái, khoảng bốn lần quãng ít nhất, để các thung lũng giữa các vạch sâu xuống. Tính ra.
 :::
 
-Chuyện này cũng có giới hạn. Khi cái máy đã sắc hơn chính vạch phổ, một quãng đường dài hơn không cho thấy gì mới. Một dải trong chất lỏng rộng mười số sóng vì các phân tử làm nó như thế (Chương 10). Không tấm gương nào trên đời tìm được răng trong đó.
+Chuyện này cũng có giới hạn. Khi cái máy đã sắc hơn chính vạch phổ, một quãng đường dài hơn không cho thấy gì mới. Một dải trong chất lỏng rộng mười cm⁻¹ vì các phân tử làm nó như thế (Chương 10). Không tấm gương nào trên đời tìm được răng trong đó.
 
 ## Cắt phăng, hay để nó tắt dần {#sec:ftr-windows}
 

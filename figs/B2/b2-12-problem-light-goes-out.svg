@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure b2-12-problem-light-goes-out from figs/B2/b2-12-problem-light-goes-out.py, function dark; fig:psn-light-goes-out -->
-<metadata id="m3-figure">{"name": "b2-12-problem-light-goes-out", "source": "figs/B2/b2-12-problem-light-goes-out.py", "function": "dark", "labels": ["fig:psn-light-goes-out"], "sha256": "783dfb5f7b1659679713ab97c60638f065dbda8631cb3cb89624736855f0706e", "kind": "graph", "alt": "Levels of two substances against the time in seconds. Until time zero both are level. Then line A rises from 4 to nearly 7, and line B falls from 4.6 toward 1. A bar above the graph shows light until zero and dark after it."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-problem-light-goes-out", "source": "figs/B2/b2-12-problem-light-goes-out.py", "function": "dark", "labels": ["fig:psn-light-goes-out"], "sha256": "94b2a730abf3ef8f8d4cc3615ad732ddc8b08c64e8140468829eeb9561333eb7", "kind": "graph", "alt": "Levels of two substances against the time in seconds. Until time zero both are level. Then line 1 rises from 4 to nearly 7, and line 2 falls from 4.8 toward 1. A bar above the graph shows light until zero and dark after it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

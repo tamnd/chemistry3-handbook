@@ -2789,7 +2789,7 @@
   term:
     en: ionizing radiation
     vi: bức xạ ion hoá
-  home: P10/01-the-fogged-plate
+  home: P10/01-the-fogged-plate/02-three-kinds-of-rays
   prerequisites: [radioactive-decay, photon]
 - id: nuclide
   term:
@@ -2797,13 +2797,13 @@
     vi: nuclit
   forms:
     en: [nuclides]
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/01-a-map-of-all-nuclei
   prerequisites: [isotope, proton, neutron]
 - id: valley-of-stability
   term:
     en: valley of stability
     vi: thung lũng bền
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/02-what-makes-the-valley
   prerequisites: [nuclide]
 - id: nuclear-binding-energy
   term:
@@ -2811,23 +2811,23 @@
     vi: năng lượng liên kết hạt nhân
   forms:
     en: [nuclear binding energies]
-  home: P10/02-which-nuclei-last
-  prerequisites: [nuclide]
+  home: P10/02-which-nuclei-last/03-weighing-the-glue
+  prerequisites: [mass-defect]
 - id: mass-defect
   term:
     en: mass defect
     vi: độ hụt khối
   forms:
     en: [mass defects]
-  home: P10/02-which-nuclei-last
-  prerequisites: [nuclear-binding-energy]
+  home: P10/02-which-nuclei-last/03-weighing-the-glue
+  prerequisites: [nuclide]
 - id: beta-decay
   term:
     en: beta decay
     vi: phân rã beta
   forms:
     en: [beta decays]
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/04-rolling-sideways
   prerequisites: [radioactive-decay, nuclide]
 - id: electron-capture
   term:
@@ -2835,7 +2835,7 @@
     vi: sự bắt electron
   forms:
     en: [electron captures]
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/04-rolling-sideways
   prerequisites: [beta-decay]
 - id: alpha-decay
   term:
@@ -2843,7 +2843,7 @@
     vi: phân rã alpha
   forms:
     en: [alpha decays]
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/05-too-big-to-last
   prerequisites: [radioactive-decay, alpha-particle]
 - id: magic-number
   term:
@@ -2851,7 +2851,7 @@
     vi: số magic
   forms:
     en: [magic numbers]
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/06-pairs-and-round-numbers
   prerequisites: [nuclide]
 - id: decay-constant
   term:
@@ -2987,7 +2987,7 @@
   term:
     en: radiometric dating
     vi: định tuổi bằng phóng xạ
-  home: P10/07-reading-old-things
+  home: P10/07-reading-old-things/01-what-starts-the-clock
   prerequisites: [decay-constant]
 - id: radiocarbon-age
   term:
@@ -2995,7 +2995,7 @@
     vi: tuổi carbon phóng xạ
   forms:
     en: [radiocarbon ages]
-  home: P10/07-reading-old-things
+  home: P10/07-reading-old-things/02-a-count-becomes-a-radiocarbon-age
   prerequisites: [radiometric-dating]
 - id: radiocarbon-calibration
   term:
@@ -3003,7 +3003,7 @@
     vi: hiệu chỉnh carbon phóng xạ
   forms:
     en: [radiocarbon calibrations]
-  home: P10/07-reading-old-things
+  home: P10/07-reading-old-things/03-the-curve
   prerequisites: [radiocarbon-age, counting-statistics]
 - id: carrier
   term:
@@ -3027,7 +3027,7 @@
     vi: chất đánh dấu phóng xạ
   forms:
     en: [radioactive tracers]
-  home: P10/09-follow-the-atom
+  home: P10/09-follow-the-atom/01-an-atom-with-a-bell
   prerequisites: [tracer-experiment, radioactivity-activity]
 - id: nuclear-reaction
   term:

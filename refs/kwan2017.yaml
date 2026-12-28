@@ -13,3 +13,4 @@ open: true
 note: "The manuscript of the authors at PubMed Central. We read the text and Table 1, and not the supplement."
 uses:
   O3/08: "Table 1: the carbon-13 effects of isoprene and maleic anhydride in four runs, with one older set."
+  P10/09: "The size of usual effects of carbon-13."

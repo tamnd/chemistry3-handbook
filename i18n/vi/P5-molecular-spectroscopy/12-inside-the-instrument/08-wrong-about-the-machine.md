@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Ba câu cần cẩn thận {#sec:ftr-misconceptions}
 
 ::: misconception mis:ftr-one-after-another (Máy nhìn lần lượt từng màu)
-Cái phổ làm xong được vẽ từ trái sang phải, thường là trên màn hình ngay trước mắt bạn. Vì vậy trông như thể cái máy đi dọc theo thang đo, và tấm gương di chuyển chỉ vào từng màu một. Các máy dùng khe ngày trước đúng là hoạt động như thế. Chúng tôi không tìm thấy nghiên cứu nào hỏi người học về hình dung này. Một nghiên cứu năm 2004 xem sinh viên của một môn học đầu tiên hiểu bốn cái máy ra sao, và một trong bốn cái dùng ánh sáng hồng ngoại [@miller2004]. Chúng tôi chỉ đọc phần tóm tắt của nó.
+Cái phổ làm xong được vẽ từ trái sang phải, thường là trên màn hình ngay trước mắt bạn. Vì vậy trông như thể cái máy đi dọc theo thang đo, và tấm gương di chuyển hướng vào từng màu một. Các máy dùng khe ngày trước đúng là hoạt động như thế. Chúng tôi không tìm thấy nghiên cứu nào hỏi người học về hình dung này. Một nghiên cứu năm 2004 xem sinh viên của một môn học đầu tiên hiểu bốn cái máy ra sao, và một trong bốn cái dùng ánh sáng hồng ngoại [@miller2004]. Chúng tôi chỉ đọc phần tóm tắt của nó.
 
 Trong một cái máy có gương, không có khoảnh khắc nào thuộc về một màu. Mọi màu ở trên đầu dò suốt thời gian. Nếu bạn cho gương dừng ở nửa đường, bạn không có một nửa phổ. Bạn có *cả* phổ, chỉ là kém sắc hơn (@fig:ftr-wrong-raw).
 
@@ -23,7 +23,7 @@ Bên trái là hình dung sai: người ta tưởng tín hiệu thô là một p
 ::: misconception mis:ftr-more-points (Nhiều điểm hơn thì phổ mịn hơn)
 Một bức ảnh có nhiều điểm ảnh hơn thì cho thấy nhiều hơn. Sao phổ lại khác? Chúng tôi đã tìm một nghiên cứu về câu này và không thấy.
 
-Một tệp có thể có một điểm cho mỗi phần trăm của một số sóng mà vẫn đến từ một tấm gương chỉ đi một milimét. Khi ấy các điểm nằm sát nhau trên một ngọn đồi trơn. Ngọn đồi không vì thế mà thon lại. Cái tách được hai vạch là quãng đường của gương, không gì khác (@rem:ftr-zeros).
+Một tệp có thể có cứ 0,01 cm⁻¹ một điểm mà vẫn đến từ một tấm gương chỉ đi một milimét. Khi ấy các điểm nằm sát nhau trên một ngọn đồi trơn. Ngọn đồi không vì thế mà thon lại. Cái tách được hai vạch là quãng đường của gương, không gì khác (@rem:ftr-zeros).
 
 *Một câu tốt hơn:* quãng đường làm phổ mịn hơn, còn thêm điểm chỉ làm đường cong tròn trịa hơn (@sec:ftr-out-of-step).
 :::

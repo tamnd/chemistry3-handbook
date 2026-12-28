@@ -40,7 +40,7 @@ Các enzyme của vòng đứng như thế nào trong ti thể? Khi có ít oxal
 ## Chương này dẫn đến đâu
 
 - *Chương 8* mang các nhóm acetyl đến từ chất béo, và kể chuyện gì xảy ra với chúng khi vòng không có chỗ.
-- *Chương 9* đi theo nitrogen của các amino acid đi vào bằng những con đường bên.
+- *Chương 9* đi theo nitơ của các amino acid đi vào bằng những con đường bên.
 - *Chương 10* làm rỗng các khay. Ở đó, cuối cùng $\ce{O2}$ cũng xuất hiện.
 - *Chương 13* nhìn vào các vòi, và nhìn citrate như một người đưa tin.
 - *O10* đi theo những con phố rời vòng để xây các phân tử khác, và *A2* cho thấy người ta tìm ra một cái dấu nhờ khối lượng của nó như thế nào.

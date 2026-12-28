@@ -1594,6 +1594,13 @@ cross-section of a nucleus for one reaction: tiết diện của hạt nhân đ�
 particles that cross an area in each second: số hạt đi qua một đơn vị diện tích trong mỗi giây
 yield of a fission product: hiệu suất của một sản phẩm phân hạch
 enthalpy of adsorption: enthalpy hấp phụ
+amount of a substance in a pool: lượng chất trong một bể
+amount that runs through a pool in each second: lượng chất chảy qua một bể trong mỗi giây
+time of a pool, its amount divided by the stream through it: thời gian của một bể, bằng lượng chất chia cho dòng chảy qua
+marked share of the molecules in a pool: phần phân tử có đánh dấu trong một bể
+marked share of the molecules that come into a pool: phần phân tử có đánh dấu trong dòng vào bể
+marked share of the molecules of substance A: phần phân tử có đánh dấu của chất A
+marked share of the molecules of substance B: phần phân tử có đánh dấu của chất B
 mean time of an atom on one place of a wall: thời gian trung bình một nguyên tử ở lại một chỗ trên thành
 time of one swing of an atom on a wall: thời gian của một dao động của nguyên tử trên thành
 mean time in the gas between two touches of a wall: thời gian trung bình trong khí giữa hai lần chạm thành

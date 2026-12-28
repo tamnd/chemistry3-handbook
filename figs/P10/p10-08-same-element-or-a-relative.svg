@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-08-same-element-or-a-relative from figs/P10/p10-08-carrier.py, function relative; fig:inv-same-or-relative -->
-<metadata id="m3-figure">{"name": "p10-08-same-element-or-a-relative", "source": "figs/P10/p10-08-carrier.py", "function": "relative", "labels": ["fig:inv-same-or-relative"], "sha256": "b2abeade5f61d13566b7f758149b9b1b6fa1f22547c16518dbc772af3a3a6b57", "kind": "crystal", "alt": "Two pieces of a crystal of barium sulfate with bars below. Left: the marked barium ions have the size of the others, and the two bars, plain and marked, are equally long. Right: the radium ions are a little larger than the barium ions, and the bar of the radium has another length than the bar of the barium. The bars are invented."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-same-element-or-a-relative", "source": "figs/P10/p10-08-carrier.py", "function": "relative", "labels": ["fig:inv-same-or-relative"], "sha256": "09eabe2c5a15ea35a25ca0cede6b01b4fe5b12f7b75f0fb49de198f23fbd48f0", "kind": "crystal", "alt": "Two pieces of a crystal of barium sulfate with bars below. Left: the marked barium ions have the size of the others, and the two bars, plain and marked, are equally long. Right: the radium ions are a little larger than the barium ions, and the bar of the radium has another length than the bar of the barium. The bars are invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

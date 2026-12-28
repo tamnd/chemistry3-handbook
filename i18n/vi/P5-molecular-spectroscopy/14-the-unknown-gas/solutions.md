@@ -32,7 +32,7 @@ X có nhiễu dày. Hình dạng của dải vẫn còn đó, nhưng một vạc
 | Dải | chất khí | nhân chứng thứ nhất | nhân chứng thứ hai |
 | --- | --- | --- | --- |
 | 1 | ethyne | cái kim ở 730 | răng cách nhau 2,34, mạnh và yếu thay phiên nhau: hai đầu bằng nhau |
-| 2 | hydrogen chloride | cái hố gần 2886 | $\tilde B_0$ = 10,44, vậy là 128 pm; và những cặp không lớn bằng nhau |
+| 2 | hydrogen chloride | cái hố gần 2886 | $\tilde B_0$ = 10,44, vậy là 128 pm; và những cặp có hai răng không lớn bằng nhau |
 | 3 | nitrous oxide | các răng sát nhất của danh sách | cái hố gần 2563, thấp hơn hai lần 1285 một chút |
 | 4 | nước | hoàn toàn không có trật tự | vùng quanh 3756 |
 | 5 | hydrogen bromide | cái hố gần 2559 | $\tilde B_0$ = 8,35, vậy là 142 pm |
@@ -104,7 +104,7 @@ Với dải 4, nhân chứng thứ hai yếu, vì "không có trật tự" và "
 ::: solution exr:unk-twin-that-decides
 - *(a)* Chlorine: hai khối lượng chênh nhau 0,00149, tức là 0,152 phần trăm. Một nửa của nó là 0,076 phần trăm, và với 2886 thì đó là 2,2 cm⁻¹. Bromine: 0,00031, tức là 0,031 phần trăm, một nửa là 0,016 phần trăm, và với 2559 thì đó là 0,4 cm⁻¹. (Trong bản ghi, con số ấy là 1,8 đến 2,3 và 0,3 đến 0,5. Chuyển động quay thêm vào một ít và bớt đi một ít.)
 - *(b)* Máy một thấy cặp ở cả hai chất. Máy hai thấy các cặp của chloride và chỉ thấy răng đơn của bromide.
-- *(c)* Răng đơn có thể nghĩa là bromide, hoặc nghĩa là cái máy còn thô hơn nó tự nhận. Trước hết hãy cho nó đo một thứ có khoảng cách đã biết là 2 cm⁻¹. "Tôi thấy một chiếc răng" chỉ là một câu về chất khí khi cái máy đã có thể thấy được hai chiếc.
+- *(c)* Răng đơn có thể nghĩa là bromide, hoặc nghĩa là cái máy còn thô hơn nó tự nhận. Trước hết hãy cho nó đo một thứ có khoảng cách đã biết là 2 cm⁻¹. "Tôi thấy một chiếc răng" chỉ là một câu về chất khí khi cái máy đủ sức thấy hai chiếc.
 :::
 
 ::: solution exr:unk-raman-for-air
@@ -164,7 +164,7 @@ Với *(a)*: hãy giải công thức của @exr:unk-no-teeth để tìm nhiệt
 - *(a)* $T = 37^2/(8\tilde B \times 0{,}695)$: 631 K với $\ce{CO2}$, 588 K với $\ce{N2O}$ và 128 K với $\ce{CO}$.
 - *(b)* Nó cho biết *tích* của $\tilde B$ và $T$. Một chất khí nặng mà nóng và một chất nhẹ mà lạnh trông giống nhau.
 - *(c)* Vị trí của chỗ trũng: 2349, 2224 hay 2143. Hoặc các răng, với một cái máy tinh hơn.
-- *(d)* 0,083 ở 298 K và 0,053 ở 600 K. (Nếu cộng mọi mức lại thay vì dùng công thức ngắn, bạn vẫn được đúng hai con số ấy.) Với cùng một số phân tử, chiếc răng chỉ lớn bằng 0,65 lần. Ai đọc lượng theo phép chuẩn lúc lạnh thì được một con số thiếu mất một phần ba.
+- *(d)* 0,083 ở 298 K và 0,053 ở 600 K. (Nếu cộng mọi mức lại thay vì dùng công thức ngắn, bạn vẫn được đúng hai con số ấy.) Với số phân tử như nhau, chiếc răng chỉ lớn bằng 0,65 lần. Ai đọc lượng theo phép chuẩn lúc lạnh thì được một con số thiếu mất một phần ba.
 :::
 
 ::: hint exr:unk-which-measurement

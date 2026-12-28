@@ -74,7 +74,7 @@ Chúng tôi lấy mười muối, ghi tỉ số tính từ các bán kính ứng
 Mười muối và quy tắc về kích thước. Các vùng cho biết quy tắc dự đoán điều gì, cột bên phải cho biết tinh thể có gì. Mười muối này do chúng tôi chọn.
 :::
 
-Bảy trên mười. Như thế không tệ, mà cũng không tốt. Hãy nhìn ba trường hợp sai. Silver iodide (bạc iotua) đáng lẽ có sáu hàng xóm mà lại có bốn. Potassium chloride (kali clorua) và potassium fluoride (kali florua) đáng lẽ có tám mà lại có sáu.
+Bảy trên mười. Như thế không tệ, mà cũng không tốt. Hãy nhìn ba trường hợp sai. Silver iodide (bạc iođua) đáng lẽ có sáu hàng xóm mà lại có bốn. Potassium chloride (kali clorua) và potassium fluoride (kali florua) đáng lẽ có tám mà lại có sáu.
 
 Và hãy cẩn thận với số bảy. *Chúng tôi* đã chọn các muối. Với mười muối khác, con số có thể là năm hay chín. Tập I1 lấy 17 muối của các kim loại kiềm, và quy tắc đúng với 10 muối (@sec:cyc-size-ratio). Muốn biết một quy tắc tốt đến đâu thì không được chọn. Phải lấy tất cả.
 

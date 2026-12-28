@@ -61,7 +61,7 @@ Many nuclides have more than one strong line. If lead-214 is there, you must see
 
 *The second line.* Bismuth-214 also has a line at 1120.3 keV with 14.9 rays for each hundred decays, against 45.4 at 609.3 keV. If the crystal saw both equally well, the second area would be $1042 \times 14.9/45.4 = 342$ clicks. A crystal sees rays of high energy less well, so we expect fewer.
 
-*The look.* At 1120 keV the spectrum gives $201 \pm 26$ clicks. The line is there, and it is somewhat smaller than 342, as expected. A third line at 1764.5 keV gives $152 \pm 16$. The name holds.
+*The look.* At 1120 keV the spectrum gives $201 \pm 26$ clicks. The line is there, and it is somewhat smaller than 342, as expected. A third line at 1764.5 keV gives $152 \pm 15$. The name holds.
 
 *Look back.* One line gave an idea, and the second one could have killed it. That it did not is worth more than ten looks at the first line.
 :::

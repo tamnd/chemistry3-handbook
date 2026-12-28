@@ -1,0 +1,55 @@
+# P10, chapter 9. The same stream of 10 units in a minute runs through two pools, and all that comes in is marked from the time zero on.
+# The marked share is 1 - exp(-time x stream / pool). The numbers are invented: data/P10/pools-model, function fill.
+# The still picture is figs/P10/p10-09-proof.py, p10-09-small-pool-large-pool.
+inputs:
+  - key: time
+    label: {en: "Time, min", vi: "Thời gian, phút"}
+    min: 0
+    max: 20
+    step: 0.5
+    start: 5
+  - key: large
+    label: {en: "Units in the large pool", vi: "Số đơn vị trong bể lớn"}
+    min: 20
+    max: 80
+    step: 5
+    start: 60
+readout:
+  - key: small
+    label: {en: "Marked in the small pool", vi: "Có đánh dấu trong bể nhỏ"}
+    unit: "%"
+    digits: 0
+  - key: big
+    label: {en: "Marked in the large pool", vi: "Có đánh dấu trong bể lớn"}
+    unit: "%"
+    digits: 0
+  - key: need
+    label: {en: "Pool divided by stream, large", vi: "Bể lớn chia cho dòng"}
+    unit: "min"
+    digits: 1
+say:
+  start:
+    en: "The mark comes in now. No pool has any of it."
+    vi: "Dấu bắt đầu đi vào. Chưa bể nào có dấu."
+  apart:
+    en: "The large pool is far behind, and still it stands right behind the source."
+    vi: "Bể lớn chậm hơn nhiều, nhưng vẫn nằm ngay sau nguồn."
+  near:
+    en: "The two pools have nearly the same marked share."
+    vi: "Hai bể có phần đánh dấu gần bằng nhau."
+# In Python.
+checks:
+  - in: {time: 0, large: 60}
+    out: {small: 0, big: 0, need: 6, say: start}
+  - in: {time: 0.5, large: 60}
+    out: {small: 39.346934028737, big: 7.995558537068, need: 6, say: apart}
+  - in: {time: 5, large: 60}
+    out: {small: 99.326205300091, big: 56.540179149292, need: 6, say: apart}
+  - in: {time: 5, large: 20}
+    out: {small: 99.326205300091, big: 91.79150013761, need: 2, say: near}
+  - in: {time: 20, large: 60}
+    out: {small: 99.999999793885, big: 96.432600665275, need: 6, say: near}
+  - in: {time: 10, large: 80}
+    out: {small: 99.995460007024, big: 71.349520313981, need: 8, say: apart}
+  - in: {time: 20, large: 20}
+    out: {small: 99.999999793885, big: 99.995460007024, need: 2, say: near}

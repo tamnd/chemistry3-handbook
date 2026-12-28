@@ -55,7 +55,7 @@ Hãy làm phần của bạn trước.
 
 **Dữ liệu nói gì.** O-C là 116 pm và C-S là 156 pm, dù bạn đi lối nào. Chữ số tiếp theo thì tuỳ lối đi. Lỗi không ở các tần số. Chúng ta đã giả định rằng thay một nguyên tử thì liên kết vẫn dài như cũ. Điều này đúng với thung lũng, nhưng không đúng với độ dài trung bình của một phân tử đang dao động (@sec:rgd-pairs-disagree).
 
-**Dữ liệu không nói gì.** Từ những con số này, bạn không thể biết cặp nào trong ba cặp là tốt nhất. Muốn biết điểm thấp nhất của thung lũng, người ta cần những chiếc lược của các phân tử dao động mạnh hơn.
+**Điều mà dữ liệu không nói.** Từ những con số này, bạn không thể biết cặp nào trong ba cặp là tốt nhất. Muốn biết điểm thấp nhất của thung lũng, người ta cần những chiếc lược của các phân tử dao động mạnh hơn.
 
 **Một cái bẫy.** Một máy tính chỉ hiện năm chữ số thì ở đây cho kết quả vô nghĩa. Trong hiệu $\Delta I$ của ¹³C, hai chữ số đầu trong bảy chữ số triệt tiêu nhau. Hãy thử một lần với các moment làm tròn đến bốn chữ số.
 

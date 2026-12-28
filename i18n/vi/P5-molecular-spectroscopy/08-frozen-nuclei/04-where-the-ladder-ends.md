@@ -18,7 +18,7 @@ Cái thang của thung lũng trên của iodine, từ $v' = 0$ đến chỗ ch�
 
 Bạn đã biết lí do (@law:vib-anharmonic). Một thung lũng thật mở ra phía ngoài. Ở trên cao, liên kết đung đưa ra rất xa, nơi lực kéo yếu, và một lượt đung đưa cần nhiều thời gian hơn. Nhiều thời gian hơn nghĩa là bậc nhỏ hơn. Ở chỗ chấm dứt, lực kéo không còn. Lượt đung đưa ra ngoài không có đường về, và bậc bằng 0.
 
-Quyển Q1 đã một lần đi đến chỗ chấm dứt của một cái thang, cho $\ce{H2}$, từ hai con số ở gần đáy (@sec:vib-last-rung). Kết quả cao hơn 4 phần trăm. Với iodine, chúng ta có ba mươi con số, và chúng ở gần *đỉnh*. Xuất phát từ đây tốt hơn nhiều. Cách làm này cũng già như mũi tên: Raymond Birge và Hertha Sponer viết về nó năm 1926, cho những phân tử như phân tử của chúng ta [@birge1926].
+Quyển Q1 đã một lần đi đến chỗ chấm dứt của một cái thang, cho $\ce{H2}$, từ hai con số ở gần đáy (@sec:vib-last-rung). Kết quả cao hơn 4 phần trăm. Với iodine, chúng ta có ba mươi con số, và chúng ở gần *đỉnh*. Xuất phát từ đây tốt hơn nhiều. Cách làm này cũng lâu đời như mũi tên: Raymond Birge và Hertha Sponer viết về nó năm 1926, cho những phân tử như phân tử của chúng ta [@birge1926].
 
 ## Một đường thẳng và diện tích của nó {#sec:fcp-line-and-area}
 

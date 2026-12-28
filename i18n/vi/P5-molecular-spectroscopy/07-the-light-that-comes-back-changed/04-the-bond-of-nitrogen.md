@@ -15,7 +15,7 @@ reviewed_by: ""
 Trong một vòng quay trọn, độ mềm lên mấy lần?
 
 ::: figure fig:ram-two-turns {fig=p5-07-two-turns-of-the-cloud width=1}
-Một vòng quay trọn của một cây gậy trong một điện trường chỉ lên trên, vẽ tay. Các chấm trên đường cong là độ mềm theo hướng điện trường. Trong mỗi vòng, cây gậy nằm dọc theo điện trường hai lần, một lần đầu này ở trên và một lần đầu kia ở trên.
+Một vòng quay trọn của một cây gậy trong một điện trường hướng lên trên, vẽ tay. Các chấm trên đường cong là độ mềm theo hướng điện trường. Trong mỗi vòng, cây gậy nằm dọc theo điện trường hai lần, một lần đầu này ở trên và một lần đầu kia ở trên.
 :::
 
 Hai lần. Với độ mềm, một cây gậy ngẩng đầu cũng như một cây gậy cúi đầu. Lưỡng cực sẽ cảm thấy sự khác nhau, đám mây thì không. Vì thế một phân tử quay $n$ vòng trong một giây thay đổi ánh sáng đi $2n$, chứ không phải $n$.
@@ -81,11 +81,11 @@ Oxygen, vẽ theo cùng cách như nitơ. Trên: độ đen đo được của t
 
 Ở oxygen, cứ hai chiếc răng lại *vắng* một. Nó không yếu, nó không có ở đó. Chỉ có $J$ lẻ tồn tại: 1, 3, 5 và cứ thế. Không có phân tử oxygen nào (làm từ hai nguyên tử ¹⁶O) hoàn toàn không quay.
 
-Vì sao? Hai đầu của phân tử là cùng một loại hạt nhân, và tự nhiên không cho bạn đánh dấu chúng. Với các hạt nhân ¹⁶O, vốn không có spin, điều này cấm cứ hai trạng thái thì một. Với các hạt nhân nitơ, vốn có spin, cả hai loại trạng thái đều tồn tại, nhưng một loại đông gấp đôi loại kia. Quy tắc và phép đếm nằm ở P6 Chương 6. Ở đây chúng ta chỉ cần kết quả của nó: *ở nitơ, các mức chẵn đông gấp đôi; ở oxygen, các mức chẵn không tồn tại.*
+Vì sao? Hai đầu của phân tử là cùng một loại hạt nhân, và tự nhiên không cho bạn đánh dấu chúng. Với các hạt nhân ¹⁶O, vốn không có spin, điều này cấm một trong mỗi hai trạng thái liền nhau. Với các hạt nhân nitơ, vốn có spin, cả hai loại trạng thái đều tồn tại, nhưng một loại đông gấp đôi loại kia. Quy tắc và phép đếm nằm ở P6 Chương 6. Ở đây chúng ta chỉ cần kết quả của nó: *ở nitơ, các mức chẵn đông gấp đôi; ở oxygen, các mức chẵn không tồn tại.*
 
 Nhưng nếu cứ hai chiếc răng lại thiếu một thì làm sao người ta nhận ra? Các răng của oxygen cách đều nhau 11,5 cm⁻¹. Nếu tin rằng mọi răng đều có mặt, bạn đặt $4\tilde B$ = 11,5 và được $\tilde B$ = 2,88. Khi ấy liên kết dài 86 pm, và điều đó sai. Cái gì cho bạn biết?
 
-*Khoảng cách đầu tiên*. Nó đo từ đèn, và nó biết các con số.
+*Khoảng cách đầu tiên*. Nó được đo từ đèn, và nó biết các con số.
 
 ::: example ex:ram-first-line (Khoảng cách đầu tiên biết gì)
 Vạch đầu tiên đứng ở đâu, và khoảng cách đầu tiên này lớn bao nhiêu, đếm bằng khoảng cách giữa hai răng? Lấy nitơ với $\tilde B_0$ = 1,9896 và oxygen với 1,4377 cm⁻¹ [@huberherzberg2026].
@@ -113,7 +113,7 @@ Cho phần tự kiểm tra: các vạch mạnh tính ra của hai chất khí, k
 :::
 
 ::: check chk:ram-first-gap (Tự kiểm tra)
-1. Một chiếc lược trong @fig:ram-check-gap thuộc về nitơ (chỉ các vạch mạnh) và một chiếc thuộc về oxygen. Chiếc nào của ai? Hãy dùng thước.
+1. Một chiếc lược trong @fig:ram-check-gap thuộc về nitơ (chỉ các vạch mạnh) và một chiếc thuộc về oxygen. Chiếc nào của khí nào? Hãy dùng thước.
 2. Một phân tử thẳng có hai đầu *khác nhau* có $\tilde B$ = 2 cm⁻¹. Hai vạch đầu tiên của nó trong ánh sáng Raman ở đâu, và hai vạch đầu tiên của nó trong vùng hồng ngoại xa ở đâu?
 3. Vì sao methane không cho vạch quay nào trong ánh sáng Raman?
 :::

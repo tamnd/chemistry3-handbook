@@ -64,11 +64,11 @@ Hãy điền bảng trước. Phần này không có cái tên nào. Chúng nằ
 
 *Thưa nhất và sát nhất.* Dải 2 có răng thưa nhất và dải 3 có răng sát nhất. Bức hình giấu điều này, vì dải 2 dài 400 cm⁻¹ còn dải 3 chỉ dài 90. Nếu bạn đã viết dải 5 là thưa nhất thì bạn đã nhìn tờ giấy chứ không nhìn cái trục.
 
-**Dữ liệu nói gì.** Trong các bảng, vị trí đúng đến vài phần trăm của một số sóng, còn ở dải 6 thì đến khoảng một số sóng. Như thế là hơn xa mức một cái tên cần đến. Mỗi chất khí trong sáu chất phân biệt được với mười chất kia.
+**Dữ liệu nói gì.** Trong các bảng, vị trí đúng đến vài phần trăm của 1 cm⁻¹, còn ở dải 6 thì đến khoảng 1 cm⁻¹. Như thế là hơn xa mức một cái tên cần đến. Mỗi chất khí trong sáu chất phân biệt được với mười chất kia.
 
-**Dữ liệu không nói gì.** Trong ống có bao nhiêu khí: các dải giấy không có thang chia cho độ sâu. Ngoài đoạn được vẽ, có một chất khí thứ hai hay không. Và nếu chất khí ấy là một chất *không* có trong danh sách, con đường của ta có một lỗ hổng: ta đã so với mười một cái tên chứ không phải với mọi cái tên. Ở các dải 2, 5 và 6 lỗ hổng ấy nhỏ, vì một độ dài cùng với một vị trí hầu như không khớp với thứ gì khác. Ở dải 4 nó lớn hơn.
+**Điều mà dữ liệu không nói.** Trong ống có bao nhiêu khí: các dải giấy không có thang chia cho độ sâu. Ngoài đoạn được vẽ, có một chất khí thứ hai hay không. Và nếu chất khí ấy là một chất *không* có trong danh sách, con đường của ta có một lỗ hổng: ta đã so với mười một cái tên chứ không phải với mọi cái tên. Ở các dải 2, 5 và 6 lỗ hổng ấy nhỏ, vì một độ dài cùng với một vị trí hầu như không khớp với thứ gì khác. Ở dải 4 nó lớn hơn.
 
-**Nếu số của bạn sai hai lần,** hãy đếm lại số bước, và hỏi xem có phải cứ hai chiếc răng lại thiếu một không.
+**Nếu số của bạn sai một thừa số hai,** hãy đếm lại số bước, và hỏi xem có phải cứ hai chiếc răng lại thiếu một không.
 
 ::: check chk:unk-six-names (Sáu cái tên)
 1. Chất khí nào ở dải nào, và hai nhân chứng của bạn là gì?

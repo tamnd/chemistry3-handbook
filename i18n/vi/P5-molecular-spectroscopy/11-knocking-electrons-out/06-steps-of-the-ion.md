@@ -1,7 +1,7 @@
 ---
 title: Các bậc của ion
 source: content/P5-molecular-spectroscopy/11-knocking-electrons-out/06-steps-of-the-ion.md
-source_hash: 99aa1d70
+source_hash: 79ca2f5d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Chữ số cuối của bạn có thể lệch một đơn vị.
 
 Phép tính đơn giản cho đúng hình dạng của dãy, và lệch vài phần trăm ở một số vạch. Nó đặt quá ít vào đầu xa, vì thung lũng của ion mềm hơn ở phía liên kết dài.
 
-**Bài thực hành này không cho thấy điều gì.** Bạn đã tính các vị trí từ các hằng số, mà các hằng số ấy thì người khác đã tìm ra từ ánh sáng. Vì vậy việc chúng hợp với phổ vẽ trong chương này không có gì lạ: phổ ấy được vẽ từ cùng một bảng. Phép kiểm tra độc lập duy nhất ở đây là ánh sáng 428 nm. Các độ cao chưa được so với phép đo nào. Trong một phổ đo thật, chúng còn phụ thuộc một chút vào màu của ngọn đèn.
+**Điều mà bài thực hành này không cho thấy.** Bạn đã tính các vị trí từ các hằng số, mà các hằng số ấy thì người khác đã tìm ra từ ánh sáng. Vì vậy việc chúng hợp với phổ vẽ trong chương này không có gì lạ: phổ ấy được vẽ từ cùng một bảng. Phép kiểm tra độc lập duy nhất ở đây là ánh sáng 428 nm. Các độ cao chưa được so với phép đo nào. Trong một phổ đo thật, chúng còn phụ thuộc một chút vào màu của ngọn đèn.
 
 ## Thay đổi một điều {#sec:pes-steps-change}
 

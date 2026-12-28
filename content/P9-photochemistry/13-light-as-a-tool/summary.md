@@ -11,7 +11,7 @@ A photon, a first step, a gain, a limit. The first step is small in each of the 
 :::
 
 - *Three questions* help with every use of light. Who takes the photon? What is the first step? What makes it large?
-- *Latent image.* A few silver atoms in one place mark a grain (@def:lgt-latent-image). The bath makes the silver, up to a billion atoms for each one of light.
+- *Latent image.* A few silver atoms in one place mark a grain (@def:lgt-latent-image). The bath makes the silver, about a billion atoms for each one of light.
 - *Photoresist.* A layer that dissolves differently after light (@def:lgt-photoresist). Light can make an acid in it, and the acid is a catalyst.
 - *Photon noise.* $n$ photons scatter by $\sqrt n$ (@law:lgt-photon-noise). Small spots and large photons make rough lines.
 - *Bleaching* has a tiny yield, because a good dye comes back almost every time. Take a dark strip with you, for the dark fades too.

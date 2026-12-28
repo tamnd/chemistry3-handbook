@@ -36,11 +36,11 @@ Vậy 99,9 trong 100 phân tử của không khí khô để ánh sáng nhiệt 
 Bảy chất khí và phần của chúng trong trò chơi. Độ mạnh là diện tích của dải, tính bằng km/mol. Nó cho biết một mol chất khí tạo ra bao nhiêu bóng, cộng lại trên cả dải [@cccbdbairgases2022]. Các phần là của không khí khô gần mặt đất.
 :::
 
-## Chỗ đứng cũng tính {#sec:sky-place-counts}
+## Chỗ đứng cũng quan trọng {#sec:sky-place-counts}
 
 Bây giờ hãy nhìn một con số trong bảng đáng làm bạn băn khoăn. Dao động kéo dãn của carbon dioxide ở 2349 cm⁻¹ mạnh gấp mười hai lần dao động uốn ở 667. Vì sao ai cũng nói về dao động uốn?
 
-Vì một dải chỉ lấy được những gì có ở đó. Trái Đất phát ra ánh sáng thành một ngọn đồi có đỉnh gần 565 cm⁻¹. Ở 667 ngọn đồi vẫn còn cao gần hết mức. Ở 2349 thì nó đã hết: một vật 288 K phát ra phía trên 2200 chưa đến một phần hai trăm ánh sáng của nó. Một cánh cổng chắc trên con đường không ai đi thì chẳng chặn được ai (@fig:sky-bands-over-hill).
+Vì một dải chỉ lấy được những gì có ở đó. Trái Đất phát ra ánh sáng thành một ngọn đồi có đỉnh gần 565 cm⁻¹. Ở 667 ngọn đồi vẫn còn cao gần hết mức. Ở 2349 thì nó đã hết: một vật 288 K phát ra ở các số sóng cao hơn 2200 chưa đến một phần hai trăm ánh sáng của nó. Một cánh cổng chắc trên con đường không ai đi thì chẳng chặn được ai (@fig:sky-bands-over-hill).
 
 ::: figure fig:sky-bands-over-hill {fig=p5-13-bands-over-the-hill width=1}
 Ánh sáng của một vật 288 K, và bên dưới là những chỗ mà bốn chất khí lấy ánh sáng ấy. Các thanh chỉ cho biết chỗ, không cho biết độ mạnh. Giữa 800 và 1250 cm⁻¹ chỉ ozone có một dải. Đây là cửa sổ.

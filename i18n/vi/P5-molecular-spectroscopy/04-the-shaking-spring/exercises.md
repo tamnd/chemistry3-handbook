@@ -66,7 +66,7 @@ Thanh ngang thấp nhất nằm cao hơn đáy thung lũng $\tfrac12\tilde\omega
 Bậc đầu tiên của phân tử iodine là 213 cm⁻¹ [@huberherzberg2026]. Hãy coi cái thang là hoàn hảo.
 
 - *(a)* Ở 298 K, mỗi thanh ngang có ít phân tử hơn thanh dưới nó bao nhiêu lần?
-- *(b)* Cộng phần của mọi thanh ngang. Phần nào ở thanh thấp nhất, và phần nào ở thanh thứ hai?
+- *(b)* Cộng phần của mọi thanh ngang. Bao nhiêu phần ở thanh thấp nhất, và bao nhiêu phần ở thanh thứ hai?
 - *(c)* Ở nhiệt độ nào thanh thứ hai có số phân tử bằng một nửa của thanh thấp nhất?
 - *(d)* Điều này có nghĩa gì đối với phổ của một phân tử có lò xo mềm? Hãy so với $\ce{HCl}$ (@ex:shk-hot-share).
 :::

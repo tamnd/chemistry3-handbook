@@ -40,7 +40,7 @@ Trên trang giấy phẳng thì khó nhìn ra một trục xoắn. Vậy hãy l�
 Dải B và dải C, để phẳng và cuộn lại. Mép trái của tờ giấy gặp vạch của cột 12. Các dấu giống như trong bảng. Các dấu nhạt trên cột 12 là các dấu của cột 0. Trên ống, những dấu và vạch nhạt nằm ở phía sau.
 :::
 
-## Chúng tôi chờ đợi gì {#sec:rpt-fold-expect}
+## Chúng tôi dự đoán gì {#sec:rpt-fold-expect}
 
 Hãy che phần này lại cho đến khi các ống của bạn đứng trên bàn.
 

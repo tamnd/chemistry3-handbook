@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p10-08-too-dilute-to-fall from figs/P10/p10-08-carrier.py, function dilute; fig:inv-too-dilute -->
-<metadata id="m3-figure">{"name": "p10-08-too-dilute-to-fall", "source": "figs/P10/p10-08-carrier.py", "function": "dilute", "labels": ["fig:inv-too-dilute"], "sha256": "b2abeade5f61d13566b7f758149b9b1b6fa1f22547c16518dbc772af3a3a6b57", "kind": "graph", "alt": "An upright scale of concentration from ten to the minus 14 to ten to the minus 4 mole per litre. A blue bar at 1.0 times ten to the minus 5: here barium sulfate begins to fall in pure water. A green bar at 1.1 times ten to the minus 8: here with sulfate. An orange dot far below at 2.6 times ten to the minus 13: the trace. Arrows say 40 million times and 40 thousand times."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-too-dilute-to-fall", "source": "figs/P10/p10-08-carrier.py", "function": "dilute", "labels": ["fig:inv-too-dilute"], "sha256": "09eabe2c5a15ea35a25ca0cede6b01b4fe5b12f7b75f0fb49de198f23fbd48f0", "kind": "graph", "alt": "An upright scale of concentration from ten to the minus 14 to ten to the minus 4 mole per litre. A blue bar at 1.0 times ten to the minus 5: here barium sulfate begins to fall in pure water. A green bar at 1.1 times ten to the minus 8: here with sulfate. An orange dot far below at 2.6 times ten to the minus 13: the trace. Arrows say 40 million times and 40 thousand times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

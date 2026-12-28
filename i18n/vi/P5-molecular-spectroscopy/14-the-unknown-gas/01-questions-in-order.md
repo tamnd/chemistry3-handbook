@@ -37,7 +37,7 @@ Hãy hỏi một phổ chưa biết theo thứ tự này, và viết ra từng c
 2. Trong ánh sáng này các phân tử làm việc gì: quay, dao động, hay cả hai?
 3. Có răng không, và chúng cách nhau bao xa?
 4. Có cái kim nào không?
-5. Cái gì không có ở đó, và bạn đã có thể thấy một vạch yếu đến đâu?
+5. Cái gì không có ở đó, và một vạch yếu đến đâu thì bạn vẫn thấy được?
 6. Đến bây giờ mới hỏi: những chất khí nào khớp? Hãy viết ra *tất cả*. Rồi đi tìm một nhân chứng thứ hai.
 :::
 

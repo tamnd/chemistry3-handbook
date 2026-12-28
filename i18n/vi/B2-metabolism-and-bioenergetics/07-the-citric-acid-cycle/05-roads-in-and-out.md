@@ -21,7 +21,7 @@ Chu trình như một vòng xoay. Các mũi tên dày mang nhóm acetyl đến. 
 - *Oxaloacetate* cũng cách aspartate, một amino acid khác, một bước theo cùng kiểu ấy. Ở vài cơ quan, nó còn là bước đầu trên đường trở lại glucose.
 - *Succinyl coenzyme A* là một viên gạch của haem, cái đĩa đỏ trong máu của bạn.
 
-Các cửa mở được cả hai chiều. Khi protein bị đốt, các amino acid mất nitrogen, và phần còn lại đi vào bằng chính những con đường ấy. Năm 1953, Hans Krebs đã đếm: 13 trong số các amino acid mà người ta biết có trong protein dẫn đến vòng này hoặc đến acetyl coenzyme A [@krebs1953]. Ở Chương 9 bạn đi theo nitrogen.
+Các cửa mở được cả hai chiều. Khi protein bị đốt, các amino acid mất nitơ, và phần còn lại đi vào bằng chính những con đường ấy. Năm 1953, Hans Krebs đã đếm: 13 trong số các amino acid mà người ta biết có trong protein dẫn đến vòng này hoặc đến acetyl coenzyme A [@krebs1953]. Ở Chương 9 bạn đi theo nitơ.
 
 ## Cái vòng cạn dần {#sec:cit-dry}
 

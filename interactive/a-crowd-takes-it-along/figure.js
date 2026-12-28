@@ -14,7 +14,7 @@ chbFigure("a-crowd-takes-it-along", (function () {
     draw: function (v, m, t) {
       var words = WORDS[t.lang] || WORDS.en, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k, i, j, x, y, n = 0;
       var rows = m.plain === 0 ? 0 : Math.max(1, Math.min(6, Math.round(v.p + 8))), hot = Math.round(4 * m.marked / 100);
-      var places = [[60, 40], [340, 62], [180, 88], [270, 34]], plain = [[110, 78], [226, 60], [296, 88], [390, 38], [30, 90], [150, 28]];
+      var places = [[60, 40], [340, 62], [180, 88], [290, 34]], plain = [[110, 78], [226, 60], [296, 88], [390, 38], [30, 90], [150, 28]];
       function ball(a, b, marked) { out.push('<circle cx="' + a + '" cy="' + b + '" r="7.6" fill="' + (marked ? HOT : "#B4BAC4") + '" stroke="' + (marked ? HOT : GREY) + '" stroke-width="1"/>'); }
       function square(a, b) { out.push('<path d="M' + (a - 6) + " " + b + "l6 -6l6 6l-6 6z" + '" fill="#F2D675" stroke="#A16207" stroke-width="0.8"/>'); }
       function bar(top, part, hex, name) {

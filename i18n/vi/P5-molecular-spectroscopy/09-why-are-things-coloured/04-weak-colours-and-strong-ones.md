@@ -16,7 +16,7 @@ Propanone có nhóm $\ce{C=O}$. (Tên khác của nó là acetone (axeton). Ch�
 Các mức của một nhóm $\ce{C=O}$, không đúng tỉ lệ. Cặp electron riêng n ngồi phía trên đám mây π đầy, nên bước nhảy của nó tới π* là bước nhỏ hơn. Nó nằm trong mặt phẳng của phân tử (màu xám), một nửa ở phía trước và một nửa ở phía sau.
 :::
 
-Oxygen có hai cặp electron riêng. Cặp thấp hơn chỉ ra phía xa carbon. Cặp cao hơn, ở đây gọi là n, nằm ngang qua liên kết, trong mặt phẳng của phân tử. Nó ngồi cao hơn đám mây π, vì chỉ có một hạt nhân giữ nó. Phía trên nó là đám mây π* trống. Vì vậy bước nhảy *nhỏ nhất* của phân tử bắt đầu ở cặp electron riêng.
+Oxygen có hai cặp electron riêng. Cặp thấp hơn hướng ra phía xa carbon. Cặp cao hơn, ở đây gọi là n, nằm ngang qua liên kết, trong mặt phẳng của phân tử. Nó ngồi cao hơn đám mây π, vì chỉ có một hạt nhân giữ nó. Phía trên nó là đám mây π* trống. Vì vậy bước nhảy *nhỏ nhất* của phân tử bắt đầu ở cặp electron riêng.
 
 ::: definition def:cfl-n-pi-star (Bước chuyển n → π*) {lean="none: tên gọi cho một loại bước nhảy"}
 Trong một **bước chuyển n → π***, một electron đi từ một cặp electron riêng, gọi là n, vào một đám mây π phản liên kết còn trống. Chữ n là chữ đầu của "nonbonding", nghĩa là không liên kết.
@@ -47,7 +47,7 @@ Propanone trong hexane và trong nước. Cặp electron riêng nằm ngang qua 
 | Dải của propanone, nm | 279 | 277 | 272 | 270 | 264,5 |
 | Số sóng, cm⁻¹ | 35 840 | 36 100 | 36 760 | 37 040 | 37 810 |
 
-Các con số lấy từ bài ghi của một khoá học [@adpcollege2026], và bài ghi này không nêu nguồn gốc của chúng. Điều đáng kể là chiều. Từ hexane sang nước, photon phải mang thêm 1970 cm⁻¹, hay 24 kJ/mol. Đó là cỡ của một liên kết hydrogen, và đó không phải là chuyện ngẫu nhiên. Trong nước, cặp electron riêng giữ một liên kết hydrogen. Bước nhảy lấy đi một electron của cặp, và liên kết này mất, hoặc gần như mất. Photon trả tiền cho việc đó.
+Các con số lấy từ bài ghi của một khoá học [@adpcollege2026], và bài ghi này không nêu nguồn gốc của chúng. Điều quan trọng là dải dời theo chiều nào. Từ hexane sang nước, photon phải mang thêm 1970 cm⁻¹, hay 24 kJ/mol. Đó là cỡ của một liên kết hydrogen, và đó không phải là chuyện ngẫu nhiên. Trong nước, cặp electron riêng giữ một liên kết hydrogen. Bước nhảy lấy đi một electron của cặp, và liên kết này mất, hoặc gần như mất. Photon trả tiền cho việc đó.
 
 Với phần lớn các dải π thì ngược lại. Ở đó trạng thái kích thích có điện tích phân bố lệch hơn, và một dung môi tự có điện tích thì giữ nó tốt hơn. Dải dời một chút về phía đỏ. Vì vậy đổi dung môi là một phép thử: *trong nước dời về phía xanh lam* là dấu hiệu của một cặp electron riêng.
 

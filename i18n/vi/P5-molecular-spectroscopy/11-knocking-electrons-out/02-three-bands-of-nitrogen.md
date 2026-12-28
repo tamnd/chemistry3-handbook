@@ -69,9 +69,9 @@ Ba ion với ba độ dài và các dãy vạch của chúng, tính bằng @eq:p
 :::
 
 ::: example ex:pes-three-bonds (Ba liên kết từ ba dãy)
-Liên kết của nitơ dài 109,77 pm. Trong ba trạng thái của ion, nó dài 111,64; 117,49 và 107,42 pm [@huberherzberg2026]. Các dao động có 2359 cm⁻¹ trong phân tử, và 2207, 1904 và 2420 cm⁻¹ trong ion. Phần nào của mỗi dải nằm trong vạch đầu tiên của nó?
+Liên kết của nitơ dài 109,77 pm. Trong ba trạng thái của ion, nó dài 111,64; 117,49 và 107,42 pm [@huberherzberg2026]. Các dao động có 2359 cm⁻¹ trong phân tử, và 2207, 1904 và 2420 cm⁻¹ trong ion. Bao nhiêu phần của mỗi dải nằm trong vạch đầu tiên của nó?
 
-*Ước đoán.* Thay đổi thứ hai lớn gấp khoảng bốn lần thay đổi thứ nhất, và $\bar v$ lớn lên theo bình phương. Vậy $\bar v$ của nó lớn hơn mười lần.
+*Ước đoán.* Thay đổi thứ hai lớn gấp khoảng bốn lần thay đổi thứ nhất, và $\bar v$ lớn lên theo bình phương. Vậy $\bar v$ của nó lớn gấp hơn mười lần.
 
 *Lời giải.* Khối lượng rút gọn là 7,0015 u. Các số sóng trung bình là 2283, 2131 và 2389 cm⁻¹.
 
@@ -110,7 +110,7 @@ Hai vạch đầu của dải thứ nhất đứng ở 15,581 và 15,851 eV, c�
 Những cái giá đầu tiên của nitơ và oxygen trên một thang [@linstrom2026; @huberherzberg2026]. Trong nitơ, một electron $\sigma$ rẻ hơn một electron $\pi$. Trong oxygen, nó đắt hơn. Đường nét liền nối $\sigma$ với $\sigma$, và đường nét đứt nối $\pi$ với $\pi$.
 :::
 
-Trong nitơ, các mức 2s và 2p của nguyên tử nằm đủ gần nhau để trộn, và sự trộn đẩy $\sigma$ trên lên cao hơn $\pi$. Trong oxygen, hạt nhân có thêm một điện tích, và mức 2s nằm thấp hơn mức 2p rất nhiều. Chúng trộn ít, và $\sigma$ ở lại dưới $\pi$. P1 đã kể điều này như một câu chuyện về các mức. Ở đây bạn thấy nó trong các cái giá: 15,58 trước 16,70 eV trong nitơ, và 16,10 trước 18,17 eV trong oxygen.
+Trong nitơ, các mức 2s và 2p của nguyên tử nằm đủ gần nhau để trộn, và sự trộn đẩy mức $\sigma$ phía trên lên cao hơn $\pi$. Trong oxygen, hạt nhân có thêm một điện tích, và mức 2s nằm thấp hơn mức 2p rất nhiều. Chúng trộn ít, và $\sigma$ ở lại dưới $\pi$. P1 đã kể điều này như một câu chuyện về các mức. Ở đây bạn thấy nó trong các cái giá: 15,58 trước 16,70 eV trong nitơ, và 16,10 trước 18,17 eV trong oxygen.
 
 Oxygen còn một bài học nữa. Electron đầu tiên của nó đến từ $\pi^*$ và tốn 12,07 eV. Sau đó người ta nghĩ sẽ có một dải cho mỗi orbital, mà lại có nhiều hơn. Hai electron $\pi^*$ của oxygen có spin song song. Khi một electron $\pi$ ra đi, electron ở lại trong orbital của nó có thể có spin cùng chiều hoặc ngược chiều với hai electron kia, và hai ion này có năng lượng khác nhau. *Một orbital có thể cho nhiều hơn một dải.* Nitơ không có electron độc thân nào, và ở đó phép đếm thì đơn giản.
 

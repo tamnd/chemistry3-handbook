@@ -63,7 +63,7 @@ Cùng một dải theo số sóng, với chín cột của bài thực hành. Tr
 
 **So với cái hộp tự do.** Trong một cái hộp tự do dài 2583 pm, chính bước nhảy ấy sẽ có độ đung đưa 739 pm (@exr:cfl-lycopene-in-a-box hỏi về nó). Giá trị đo được chưa đến một nửa. Đây là dấu hiệu thứ hai cho thấy dãy không phải là một cái hộp tự do. Dấu hiệu thứ nhất là năng lượng.
 
-**Các con số không nói gì.** Dải không có điểm cuối rõ ràng. Ở 26 500 cm⁻¹, độ cao vẫn là 29 800, và chúng tôi đã cắt ở đó. Nếu bạn dừng ở 25 000 cm⁻¹, bạn được $f = 2{,}21$. Nếu bạn đi tiếp, bạn cộng thêm ánh sáng có thể thuộc về một bước nhảy khác. Tệp chấm dứt ở 380 nm, sớm hơn điểm cuối của cột cuối cùng một chút. Vì vậy tất cả các điểm của tệp cộng lại cho $f = 2{,}45$. Vậy người ta biết độ mạnh này đến khoảng 10 đến 15 phần trăm, và không máy tính nào làm nó tốt hơn. Chúng tôi cũng lấy ε của dung dịch như nó vốn có. Một phép hiệu chỉnh theo chiết suất của dung môi sẽ đổi μ thêm vài phần trăm.
+**Điều mà các con số không nói.** Dải không có điểm cuối rõ ràng. Ở 26 500 cm⁻¹, độ cao vẫn là 29 800, và chúng tôi đã cắt ở đó. Nếu bạn dừng ở 25 000 cm⁻¹, bạn được $f = 2{,}21$. Nếu bạn đi tiếp, bạn cộng thêm ánh sáng có thể thuộc về một bước nhảy khác. Tệp chấm dứt ở 380 nm, sớm hơn điểm cuối của cột cuối cùng một chút. Vì vậy tất cả các điểm của tệp cộng lại cho $f = 2{,}45$. Vậy người ta biết độ mạnh này đến khoảng 10 đến 15 phần trăm, và không máy tính nào làm nó tốt hơn. Chúng tôi cũng lấy ε của dung dịch như nó vốn có. Một phép hiệu chỉnh theo chiết suất của dung môi sẽ đổi μ thêm vài phần trăm.
 
 **Nếu số của bạn khác.** Nếu $f$ của bạn gần 0,05, bạn đã cộng các cột theo nanômét. Nếu μ của bạn gần 237 D, bạn đã quên căn bậc hai. Nếu độ dài ra 0,7 pm, bạn đã nhân với 0,0480 chứ không chia.
 
