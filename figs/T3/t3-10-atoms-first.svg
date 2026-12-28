@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t3-10-atoms-first from figs/T3/t3-10-atoms-first.py, function fig; fig:lca-atoms-first -->
-<metadata id="m3-figure">{"name": "t3-10-atoms-first", "source": "figs/T3/t3-10-atoms-first.py", "function": "fig", "labels": ["fig:lca-atoms-first"], "sha256": "ad97b30361d25bc12c08c762f76077e6db4201d62e47e61711171d3b1a73cd0f", "kind": "graph", "alt": "Two heaps beside one block of product each. Older road: 40.1 percent of the formulas end in the product, and 1.50 kilograms are left over for one kilogram. Road of 1992: 77.5 percent, and 0.29 kilograms."}</metadata>
+<!-- figure t3-10-atoms-first from figs/T3/t3-10-atoms-first.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-atoms-first", "source": "figs/T3/t3-10-atoms-first.py", "function": "fig", "labels": [], "sha256": "ad97b30361d25bc12c08c762f76077e6db4201d62e47e61711171d3b1a73cd0f", "kind": "graph", "alt": "Two heaps beside one block of product each. Older road: 40.1 percent of the formulas end in the product, and 1.50 kilograms are left over for one kilogram. Road of 1992: 77.5 percent, and 0.29 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

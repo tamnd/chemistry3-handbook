@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
-<!-- figure t3-10-table-as-a-machine from figs/T3/t3-10-table-as-a-machine.py, function fig; fig:lca-machine -->
-<metadata id="m3-figure">{"name": "t3-10-table-as-a-machine", "source": "figs/T3/t3-10-table-as-a-machine.py", "function": "fig", "labels": ["fig:lca-machine"], "sha256": "fb029cad4c656b004a12c90e65d813892bf40a429cc94ce10cc4287672c1fb15", "kind": "drawing", "alt": "A table with a column for each process and a row for each thing. Power station: plus 0.90 kilowatt hours, minus 0.01 kilograms of steel, 0.4 kilograms of carbon dioxide. Steel works: minus 2.0, plus 1, 1.6. Workshop: minus 4.0, minus 0.50, one product, 0.1. Under the columns stand how often each runs: 5.68, 0.557 and 1. On the right the result: 0 kilowatt hours, 0 steel, 1 product, 3.26 kilograms."}</metadata>
+<!-- figure t3-10-table-as-a-machine from figs/T3/t3-10-table-as-a-machine.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-table-as-a-machine", "source": "figs/T3/t3-10-table-as-a-machine.py", "function": "fig", "labels": [], "sha256": "fb029cad4c656b004a12c90e65d813892bf40a429cc94ce10cc4287672c1fb15", "kind": "drawing", "alt": "A table with a column for each process and a row for each thing. Power station: plus 0.90 kilowatt hours, minus 0.01 kilograms of steel, 0.4 kilograms of carbon dioxide. Steel works: minus 2.0, plus 1, 1.6. Workshop: minus 4.0, minus 0.50, one product, 0.1. Under the columns stand how often each runs: 5.68, 0.557 and 1. On the right the result: 0 kilowatt hours, 0 steel, 1 product, 3.26 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

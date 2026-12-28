@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t3-10-check-write-the-unit from figs/T3/t3-10-check-write-the-unit.py, function fig; fig:lca-check-unit -->
-<metadata id="m3-figure">{"name": "t3-10-check-write-the-unit", "source": "figs/T3/t3-10-check-write-the-unit.py", "function": "fig", "labels": ["fig:lca-check-unit"], "sha256": "bb84492a9e22e0f59c3ef2b6d24498fe10586a2287229ab78e9621e128bf372c", "kind": "drawing", "alt": "A table with four pairs of things to compare. A: a lamp with a wire and a lamp with a diode. B: a paper cup and a cup of porcelain. C: a bus and a car. D: a glass bottle that comes back and a carton. Beside each an empty line for the unit."}</metadata>
+<!-- figure t3-10-check-write-the-unit from figs/T3/t3-10-check-write-the-unit.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-check-write-the-unit", "source": "figs/T3/t3-10-check-write-the-unit.py", "function": "fig", "labels": [], "sha256": "bb84492a9e22e0f59c3ef2b6d24498fe10586a2287229ab78e9621e128bf372c", "kind": "drawing", "alt": "A table with four pairs of things to compare. A: a lamp with a wire and a lamp with a diode. B: a paper cup and a cup of porcelain. C: a bus and a car. D: a glass bottle that comes back and a carton. Beside each an empty line for the unit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

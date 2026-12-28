@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
-<!-- figure t3-10-lca-milestone-turns from figs/T3/t3-10-lca-milestone-turns.py, function fig; fig:lca-turns -->
-<metadata id="m3-figure">{"name": "t3-10-lca-milestone-turns", "source": "figs/T3/t3-10-lca-milestone-turns.py", "function": "fig", "labels": ["fig:lca-turns"], "sha256": "2d53c302e45d86db1fc468f1a8201f1768d9866fc726eda703049f6302c21bfe", "kind": "graph", "alt": "Two falling lines, kilograms of carbon dioxide equivalent against the share of solvent that comes back. The older road falls from 148 to 15.7, the road of 1992 from 59.5 to 6.7. Both marks stand at 80 percent: 42.1 and 17.3. A dashed line at 42.1 meets the newer road at 33 percent."}</metadata>
+<!-- figure t3-10-lca-milestone-turns from figs/T3/t3-10-lca-milestone-turns.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-lca-milestone-turns", "source": "figs/T3/t3-10-lca-milestone-turns.py", "function": "fig", "labels": [], "sha256": "2d53c302e45d86db1fc468f1a8201f1768d9866fc726eda703049f6302c21bfe", "kind": "graph", "alt": "Two falling lines, kilograms of carbon dioxide equivalent against the share of solvent that comes back. The older road falls from 148 to 15.7, the road of 1992 from 59.5 to 6.7. Both marks stand at 80 percent: 42.1 and 17.3. A dashed line at 42.1 meets the newer road at 33 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

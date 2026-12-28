@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure t3-10-lca-tornado from figs/T3/t3-10-lca-tornado.py, function fig; fig:lca-tornado -->
-<metadata id="m3-figure">{"name": "t3-10-lca-tornado", "source": "figs/T3/t3-10-lca-tornado.py", "function": "fig", "labels": ["fig:lca-tornado"], "sha256": "c1f8e682ebc7d9767ff15849f8a4f67e4bbdf51c54992099359455f3f9658d8b", "kind": "graph", "alt": "Bars to both sides of 4.26 kilograms, the longest on top. Factor of new cloth: from 3.42 to 5.10. Factor of the grid: 4.05 to 4.47. Energy of the dryer: 4.09 to 4.43. Energy of the washing: 4.22 to 4.30. The landfill and the lorry can hardly be seen."}</metadata>
+<!-- figure t3-10-lca-tornado from figs/T3/t3-10-lca-tornado.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-lca-tornado", "source": "figs/T3/t3-10-lca-tornado.py", "function": "fig", "labels": [], "sha256": "c1f8e682ebc7d9767ff15849f8a4f67e4bbdf51c54992099359455f3f9658d8b", "kind": "graph", "alt": "Bars to both sides of 4.26 kilograms, the longest on top. Factor of new cloth: from 3.42 to 5.10. Factor of the grid: 4.05 to 4.47. Energy of the dryer: 4.09 to 4.43. Energy of the washing: 4.22 to 4.30. The landfill and the lorry can hardly be seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

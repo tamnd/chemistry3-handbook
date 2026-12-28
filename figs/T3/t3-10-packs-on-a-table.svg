@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t3-10-packs-on-a-table from figs/T3/t3-10-packs-on-a-table.py, function fig; fig:lca-packs -->
-<metadata id="m3-figure">{"name": "t3-10-packs-on-a-table", "source": "figs/T3/t3-10-packs-on-a-table.py", "function": "fig", "labels": ["fig:lca-packs"], "sha256": "baffb0f9c79d7f02e58e45ba85f2fb5ca072acb93f8cd58925230abb4e462699", "kind": "drawing", "alt": "Three rows for plastic, glass and paper. On the left heaps of squares by mass: 120, 300 and 200 grams, one square is 20 grams. On the right bars by climate factor: 0.38, 0.42 and 0.27 kilograms."}</metadata>
+<!-- figure t3-10-packs-on-a-table from figs/T3/t3-10-packs-on-a-table.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-packs-on-a-table", "source": "figs/T3/t3-10-packs-on-a-table.py", "function": "fig", "labels": [], "sha256": "baffb0f9c79d7f02e58e45ba85f2fb5ca072acb93f8cd58925230abb4e462699", "kind": "drawing", "alt": "Three rows for plastic, glass and paper. On the left heaps of squares by mass: 120, 300 and 200 grams, one square is 20 grams. On the right bars by climate factor: 0.38, 0.42 and 0.27 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

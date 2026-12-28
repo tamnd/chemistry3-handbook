@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
-<!-- figure t3-10-four-choices from figs/T3/t3-10-four-choices.py, function fig; fig:lca-four-choices -->
-<metadata id="m3-figure">{"name": "t3-10-four-choices", "source": "figs/T3/t3-10-four-choices.py", "function": "fig", "labels": ["fig:lca-four-choices"], "sha256": "1885a1e32e2890c73533946062835d7753ddd887646697f3c98df39181b7cabe", "kind": "drawing", "alt": "Four doors side by side. Over them: for what service, where is the line, which data, which factor. Under each door two answers that are both possible: one shirt or a hundred days; to the shop or to the bin; this mill or an average mill; this year or the year before last."}</metadata>
+<!-- figure t3-10-four-choices from figs/T3/t3-10-four-choices.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-four-choices", "source": "figs/T3/t3-10-four-choices.py", "function": "fig", "labels": [], "sha256": "1885a1e32e2890c73533946062835d7753ddd887646697f3c98df39181b7cabe", "kind": "drawing", "alt": "Four doors side by side. Over them: for what service, where is the line, which data, which factor. Under each door two answers that are both possible: one shirt or a hundred days; to the shop or to the bin; this mill or an average mill; this year or the year before last."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

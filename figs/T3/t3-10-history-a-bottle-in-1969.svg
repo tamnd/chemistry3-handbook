@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t3-10-history-a-bottle-in-1969 from figs/T3/t3-10-history-a-bottle-in-1969.py, function fig; fig:lca-history -->
-<metadata id="m3-figure">{"name": "t3-10-history-a-bottle-in-1969", "source": "figs/T3/t3-10-history-a-bottle-in-1969.py", "function": "fig", "labels": ["fig:lca-history"], "sha256": "d396657cfce908dd1ee54d49b2effdefb9af9a9395edbf1193508fe7fad30a9d", "kind": "story", "alt": "A bottle and a can with a question between them: 1969, a firm that sells drinks asks which pack takes less from the earth. Then a line of dates: 1963 a first count of energy for chemicals, 1970 to 1975 about 15 such accounts in the United States, 1991 eleven states warn of such results in advertisements, 1997 the first international standard."}</metadata>
+<!-- figure t3-10-history-a-bottle-in-1969 from figs/T3/t3-10-history-a-bottle-in-1969.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-history-a-bottle-in-1969", "source": "figs/T3/t3-10-history-a-bottle-in-1969.py", "function": "fig", "labels": [], "sha256": "d396657cfce908dd1ee54d49b2effdefb9af9a9395edbf1193508fe7fad30a9d", "kind": "story", "alt": "A bottle and a can with a question between them: 1969, a firm that sells drinks asks which pack takes less from the earth. Then a line of dates: 1963 a first count of energy for chemicals, 1970 to 1975 about 15 such accounts in the United States, 1991 eleven states warn of such results in advertisements, 1997 the first international standard."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

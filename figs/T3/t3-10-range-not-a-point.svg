@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure t3-10-range-not-a-point from figs/T3/t3-10-range-not-a-point.py, function fig; fig:lca-range -->
-<metadata id="m3-figure">{"name": "t3-10-range-not-a-point", "source": "figs/T3/t3-10-range-not-a-point.py", "function": "fig", "labels": ["fig:lca-range"], "sha256": "cdf5a80de9315809f2091f028667d30e186ee70099849d0da9908759100cfd81", "kind": "graph", "alt": "A histogram of a thousand sums between 2.6 and 6.3 kilograms, broad and with its middle near 4.4. A mark shows our single number 4.26. Nine of ten sums lie between 3.0 and 5.8."}</metadata>
+<!-- figure t3-10-range-not-a-point from figs/T3/t3-10-range-not-a-point.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-range-not-a-point", "source": "figs/T3/t3-10-range-not-a-point.py", "function": "fig", "labels": [], "sha256": "cdf5a80de9315809f2091f028667d30e186ee70099849d0da9908759100cfd81", "kind": "graph", "alt": "A histogram of a thousand sums between 2.6 and 6.3 kilograms, broad and with its middle near 4.4. A mark shows our single number 4.26. Nine of ten sums lie between 3.0 and 5.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

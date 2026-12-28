@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t3-10-look-here-first from figs/T3/t3-10-look-here-first.py, function fig; fig:lca-look-here -->
-<metadata id="m3-figure">{"name": "t3-10-look-here-first", "source": "figs/T3/t3-10-look-here-first.py", "function": "fig", "labels": ["fig:lca-look-here"], "sha256": "decd4e7a7e1f63116a2fcb40c8317773afc17fce78abe22979519933eb27ad4c", "kind": "drawing", "alt": "Four boxes in a row with arrows between them. Service: what is done for whom. Line: what is inside. Table: what crosses the line, in kilograms and kilowatt hours. Factor: kilograms of carbon dioxide for one unit. Behind the last one stands the result."}</metadata>
+<!-- figure t3-10-look-here-first from figs/T3/t3-10-look-here-first.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-look-here-first", "source": "figs/T3/t3-10-look-here-first.py", "function": "fig", "labels": [], "sha256": "decd4e7a7e1f63116a2fcb40c8317773afc17fce78abe22979519933eb27ad4c", "kind": "drawing", "alt": "Four boxes in a row with arrows between them. Service: what is done for whom. Line: what is inside. Table: what crosses the line, in kilograms and kilowatt hours. Factor: kilograms of carbon dioxide for one unit. Behind the last one stands the result."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

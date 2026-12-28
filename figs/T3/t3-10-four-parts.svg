@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t3-10-four-parts from figs/T3/t3-10-four-parts.py, function fig; fig:lca-four-parts -->
-<metadata id="m3-figure">{"name": "t3-10-four-parts", "source": "figs/T3/t3-10-four-parts.py", "function": "fig", "labels": ["fig:lca-four-parts"], "sha256": "b1bef7f7e53a5cba9f7cf08f4f12952da859b75534871a33d02f307941721248", "kind": "drawing", "alt": "Three boxes one under the other: goal and line, table of flows, impact. To the right one tall box, reading and doubting, with double arrows to each of the three."}</metadata>
+<!-- figure t3-10-four-parts from figs/T3/t3-10-four-parts.py, function fig; no label -->
+<metadata id="m3-figure">{"name": "t3-10-four-parts", "source": "figs/T3/t3-10-four-parts.py", "function": "fig", "labels": [], "sha256": "b1bef7f7e53a5cba9f7cf08f4f12952da859b75534871a33d02f307941721248", "kind": "drawing", "alt": "Three boxes one under the other: goal and line, table of flows, impact. To the right one tall box, reading and doubting, with double arrows to each of the three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
