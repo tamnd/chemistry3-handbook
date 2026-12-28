@@ -1,12 +1,12 @@
 ---
-title: Count the Squares
+title: Count the Squares of the Map
 ---
 
 **Not yet tested by a person.** We planned this lab on paper and with a program, and no class has done it. It uses a table and no substance.
 
 ::: lab lab:nls-count-the-squares (Count the squares) {kind=data data=P10/ground-states materials=none}
 
-*The question.* Do even numbers really make nuclides last? You count, and then you test the rule on nuclides that were picked by chance.
+*The question.* Do even numbers make nuclides last? You count, and then you test the rule on nuclides that were picked by chance.
 
 *Before you start.* Of 74 stable nuclides in the table below, how many have an even number of protons *and* an even number of neutrons? Write down a guess: ______. And of ten rules of thumb that you test on ten cases, how many hits do you expect if the rule is right two times out of three? ______.
 

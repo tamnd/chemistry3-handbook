@@ -35,7 +35,7 @@ The mass number falls by 4 and the number of protons by 2. On the map it is a ju
 Energy set free or needed when a piece leaves uranium-238. Only one bar points upward.
 :::
 
-It is different at the outermost left edge of the map. There the neutrons are so few that a single proton is not held any more. In the table 65 nuclides throw one out. They are far from the band and live for a very short time.
+It is different at the outermost left edge of the map. There the neutrons are so few that a single proton is not held any more. In the table 65 nuclides throw one out. They are far from the band, and none of their half-lives in the table is longer than about a tenth of a second.
 
 Why does this begin with the heavy nuclei? The curve of @sec:nls-curve gives the answer. In a heavy nucleus each particle is held a little less tightly than in a lighter one. If four leave, all the others move a little up the curve. The heavier the nucleus, the more this brings.
 

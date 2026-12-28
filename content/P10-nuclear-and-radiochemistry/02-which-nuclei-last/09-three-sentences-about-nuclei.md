@@ -23,7 +23,7 @@ Left, a cracked egg: it was whole once. Right, a ball on a slope: it is whole no
 
 It is close, but the order is another one: nickel-62 has 8.7946 MeV, iron-58 has 8.7923 and iron-56 has 8.7904 (@ex:nls-iron-and-nickel). Iron-56 has the smallest *mass* for each particle, and this is a different question.
 
-*A test.* Take the two masses, 55.934936 u and 61.928345 u, and compute both numbers yourself.
+*A test.* Take the two masses, 55.934936 u and 61.928345 u, and compute both numbers yourself. @sec:nls-curve shows the way.
 
 *A better sentence.* "The curve has its top at nickel-62, and iron-56 lies a hair below it."
 :::

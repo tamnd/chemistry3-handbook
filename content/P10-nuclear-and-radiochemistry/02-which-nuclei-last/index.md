@@ -39,7 +39,7 @@ After this chapter you can:
 
 In question 1 there are 37 − 17 = 20 neutrons. Both have 17 protons, so both are chlorine: they are isotopes (@sec:nuc-what-makes-them-different). In question 2 it is $1.602 \times 10^{-19}$ J, one electronvolt, eV. In question 3 you get $10^{-9}\ \mathrm{kg} \times (2.998\times 10^{8}\ \mathrm{m/s})^2 = 9.0 \times 10^{7}$ J. Where the equation comes from is a matter of physics (physics3:H1), and here we only use it. In question 4 there are two, and their spins are opposite (@law:orb-spin-pair). Question 3 is the most important one: a small mass is a great deal of energy.
 
-Energies of nuclei are given in **millions of electronvolts**, MeV. One MeV for each atom is $96.5 \times 10^{6}$ kJ for each mole. A carbon atom that burns sets free 4 eV.
+Energies of nuclei are given in *millions of electronvolts*, MeV. One MeV for each atom is $96.5 \times 10^{6}$ kJ for each mole. A carbon atom that burns sets free 4 eV.
 
 ## Predict
 

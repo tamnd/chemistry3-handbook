@@ -12,7 +12,7 @@ Sort the 244 stable nuclides by one question: is the number even or odd?
 The 244 stable nuclides, sorted by even and odd numbers of protons and neutrons [@iaealivechart2026].
 :::
 
-If even and odd did not matter, each of the four groups would hold about a quarter, 61. But 140 nuclides have both numbers even, and only 4 have both odd. The four are hydrogen-2, lithium-6, boron-10 and nitrogen-14, all at the very beginning of the map.
+If even and odd did not matter, each of the four groups would hold about a quarter, 61. But 140 nuclides have both numbers even, and only 4 have both odd. The four are hydrogen-2, lithium-6, boron-10 and nitrogen-14, all at the beginning of the map.
 
 So there is a gain in being two. Two particles of one kind share a level with opposite spins, and the strong force holds such a pair more tightly than two particles that sit apart. You can weigh this gain. Take one neutron out of tin, and ask what it costs.
 
@@ -75,7 +75,9 @@ Take one neutron after the other out of lead.
 
 After 126 the price falls from 7.4 to 3.9 MeV. This is more than the saw of the pairs. It looks like the ionization energy after a noble gas, and the reason is alike: a shell is full, and the next particle must take a seat much higher up.
 
+<!-- chb:allow W002 the name of the concept -->
 ::: definition def:nls-magic-number (Magic number) {lean="none: a definition"}
+<!-- chb:allow W002 the name of the concept, and a count -->
 A **magic number** is a number of protons or of neutrons with which a shell of the nucleus is full. The known ones are 2, 8, 20, 28, 50 and 82, and for neutrons also 126.
 :::
 

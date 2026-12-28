@@ -22,9 +22,9 @@ A piece of the map round potassium-40. Its isotopes lie in the same row. Its iso
 
 Three directions are worth a look in @fig:nls-relatives.
 
-- In a **row** the number of protons is the same. These are the *isotopes* of one element.
-- On a **slope** the sum is the same, here 40. Such nuclides are called *isobars*, from the Greek words for "equal weight". Step up one row, and you must go one square to the left to stay on the slope.
-- In a **column** the number of neutrons is the same. These relatives have a name too, isotones, but we do not need it.
+- In a *row* the number of protons is the same. These are the *isotopes* of one element.
+- On a *slope* the sum is the same, here 40. Such nuclides are called *isobars*, from the Greek words for "equal weight". Step up one row, and you must go one square to the left to stay on the slope.
+- In a *column* the number of neutrons is the same. These relatives have a name too, isotones, but we do not need it.
 
 Keep the slope in mind. Most changes in this chapter go along it.
 
@@ -52,7 +52,7 @@ The table says *stable* of 244 nuclides. This word needs care. It does not say "
 
 Bismuth-209 is a good story. For a long time it was the heaviest stable nuclide of the books. Its mass said that it could throw out helium, but nobody had seen it. In 2003 five people in France cooled a crystal with bismuth to 0.02 degrees above absolute zero and waited. They found the helium [@demarcillac2003]. The table of today gives a half-life of $2.01 \times 10^{19}$ years [@iaealivechart2026]. That is more than a billion times the age of the universe, and still it is not "never".
 
-So the number 244 depends on the list. An encyclopedia counts 251 [@wikipediastablenuclide2026]. The two lists do not agree on which reports of a very slow change are good enough, and the second one also counts a long-lived *excited* nucleus of tantalum. We keep to one table, that of the data service, and we count with a program.
+So the number 244 depends on the list. An encyclopedia counts 251 [@wikipediastablenuclide2026]. The two lists do not agree on which reports of a slow change are good enough, and the second one also counts a long-lived *excited* nucleus of tantalum. We keep to one table, that of the data service, and we count with a program.
 
 ::: example ex:nls-three-lists (How long is the list of the slow ones?)
 *The question.* The table has 2963 nuclides with a measured half-life. In how many of them is it longer than a year? Guess first.

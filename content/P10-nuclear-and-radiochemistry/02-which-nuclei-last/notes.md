@@ -14,6 +14,7 @@ title: Notes
 
 *Invented.* The steps of the two ladders in @fig:nls-two-ladders, and the mixing up of the pieces in the problem on uranium.
 
+<!-- chb:allow W002 the name of the concept -->
 *From an encyclopedia.* The reach of the strong force, the years 1911, 1928, 1930, 1937 and 1956, the story of the word *magic*, and the difference between iron-56 and nickel-62 in words. The numbers for the last one are our own. We did not open the papers behind them.
 
 *Read in part.* The paper on bismuth [@demarcillac2003] and the one on the limits of the map [@erler2012]: the abstracts only.

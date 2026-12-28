@@ -1,5 +1,5 @@
 ---
-title: Why a Valley?
+title: What Makes the Valley?
 ---
 
 Ninety-two protons sit together in a nucleus of uranium. All of them are positive, and all of them push each other away. Nothing in chemistry holds such a crowd. *What holds it, and why must there be more neutrons than protons?*

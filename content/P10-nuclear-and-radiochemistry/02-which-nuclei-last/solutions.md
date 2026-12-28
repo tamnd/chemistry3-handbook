@@ -49,6 +49,10 @@ title: Solutions
 ## First steps
 
 ::: answer exr:nls-carbon-twelve
+(b) 92.16 MeV, or 7.68 MeV for each particle. (c) 7.27 MeV. (d) The same 7.27 MeV.
+:::
+
+::: solution exr:nls-carbon-twelve
 *(a)* The unit u is defined by it: one twelfth of the mass of a carbon-12 atom.
 
 *(b)* $6 \times 1.00782503 + 6 \times 1.00866492 - 12 = 0.0989397$ u. $E_\mathrm{b} = 0.0989397 \times 931.494 = 92.16$ MeV, and 7.68 MeV for each particle.
@@ -59,6 +63,10 @@ title: Solutions
 :::
 
 ::: answer exr:nls-four-sides
+(a) 1.38; 1.00; 1.15; 1.59. (b) Oxygen and barium lie on the right, iron and arsenic on the left. (c) To 57 protons and 88 neutrons, lanthanum-145.
+:::
+
+::: solution exr:nls-four-sides
 *(a)* Oxygen-19: 11 neutrons, 1.38. Iron-52: 26 neutrons, 1.00. Arsenic-71: 38 neutrons, 1.15. Barium-145: 89 neutrons, 1.59.
 
 *(b)* Oxygen and barium lie on the right, with too many neutrons. Iron and arsenic lie on the left. For iron the band stands at 1.08 to 1.23, and for arsenic at 1.27.
@@ -69,6 +77,10 @@ title: Solutions
 :::
 
 ::: answer exr:nls-beryllium-seven
+(b) 0.862 MeV. (c) The positron costs 1.022 MeV. (d) That of lithium. (e) It stays as it is.
+:::
+
+::: solution exr:nls-beryllium-seven
 *(a)* ${}^{7}_{4}\mathrm{Be} + \mathrm{e}^- \longrightarrow {}^{7}_{3}\mathrm{Li} + \nu$.
 
 *(b)* $15.769 - 14.907 = 0.862$ MeV. The neutrino carries nearly all of it. In a part of the decays the lithium nucleus keeps some and gives it off as a gamma ray.
@@ -81,18 +93,26 @@ title: Solutions
 :::
 
 ::: answer exr:nls-radium-alpha
+(b) 4.87 MeV. (c) 4.78 MeV for the alpha and 0.09 MeV for the radon. (d) 4.84 MeV; only two digits are left.
+:::
+
+::: solution exr:nls-radium-alpha
 *(a)* ${}^{226}_{88}\mathrm{Ra} \longrightarrow {}^{222}_{86}\mathrm{Rn} + {}^{4}_{2}\mathrm{He}$.
 
 *(b)* $226.025408 - 222.017576 - 4.002603 = 0.005229$ u, so $Q = 4.87$ MeV.
 
 *(c)* The alpha has $4.871 \times 222/226 = 4.78$ MeV, and the radon has 0.09 MeV.
 
-*(d)* $226.0254 - 222.0176 - 4.0026 = 0.0052$ u, which is 4.84 MeV. Two digits are left of eight. A small difference of large numbers needs very many digits at the start.
+*(d)* $226.0254 - 222.0176 - 4.0026 = 0.0052$ u, which is 4.84 MeV. Two digits are left of eight. A small difference of large numbers needs many digits at the start.
 :::
 
 ## Two ideas together
 
 ::: answer exr:nls-mass-137
+(a) Barium-137. (c) Lanthanum to barium, 0.58 MeV. (d) With one.
+:::
+
+::: solution exr:nls-mass-137
 *(a)* Barium-137, the lowest point.
 
 *(b)* I → Xe → Cs → Ba, three blue steps. Ce → La → Ba, two violet ones.
@@ -105,6 +125,10 @@ title: Solutions
 :::
 
 ::: answer exr:nls-gram-of-carbon
+(b) $2.15\times10^{22}$ atoms. (d) 0.44 L. (e) $5.4\times10^{8}$ J, or $6.0\times10^{-9}$ kg.
+:::
+
+::: solution exr:nls-gram-of-carbon
 *(a)* ${}^{14}_{6}\mathrm{C} \longrightarrow {}^{14}_{7}\mathrm{N} + \mathrm{e}^- + \bar\nu$.
 
 *(b)* $6.022\times10^{23}/14.003 = 4.30\times10^{22}$ atoms. After 5700 years half have changed, $2.15\times 10^{22}$.
@@ -117,6 +141,10 @@ title: Solutions
 :::
 
 ::: answer exr:nls-ratio-of-pieces
+(a) 1.554. (b) 143. (c) On the right side. (e) Beta rays, β⁻.
+:::
+
+::: solution exr:nls-ratio-of-pieces
 *(a)* $143/92 = 1.554$.
 
 *(b)* $56 \times 1.554 = 87$ neutrons, so the mass number is 143.
@@ -129,6 +157,10 @@ title: Solutions
 :::
 
 ::: answer exr:nls-parabola-to-map
+(b) Three blue arrows and two violet ones, and all end at ruthenium. (c) The map does not show the energy.
+:::
+
+::: solution exr:nls-parabola-to-map
 *(a)* The isobars are niobium (41, 58), molybdenum (42, 57), technetium (43, 56), ruthenium (44, 55), rhodium (45, 54) and palladium (46, 53). They lie on a slope from the lower right to the upper left.
 
 *(b)* From niobium, molybdenum and technetium blue arrows go up and to the left. From palladium and rhodium violet arrows go down and to the right. All end at ruthenium.
@@ -139,6 +171,10 @@ title: Solutions
 :::
 
 ::: answer exr:nls-gram-of-helium
+(a) 26.73 MeV. (b) $6.44\times10^{11}$ J. (c) About 20 tonnes. (d) 7.17 mg.
+:::
+
+::: solution exr:nls-gram-of-helium
 *(a)* $4 \times 1.00782503 - 4.00260325 = 0.02869687$ u, which is 26.73 MeV.
 
 *(b)* One gram holds $1.505\times 10^{23}$ helium atoms. $1.505\times10^{23} \times 26.73 \times 1.602\times10^{-13}\ \mathrm{J} = 6.44\times10^{11}$ J.
@@ -149,6 +185,10 @@ title: Solutions
 :::
 
 ::: answer exr:nls-at-once
+(a) "Unstable" is right, and "at once" is wrong. (b) The half-life of 1.25 billion years.
+:::
+
+::: solution exr:nls-at-once
 *(a)* Right: potassium-40 is unstable. Wrong: "at once". The word says that a lower place exists, and it says nothing about the time.
 
 *(b)* The half-life of 1.25 billion years.
@@ -160,9 +200,15 @@ title: Solutions
 
 ## An evening each
 
-::: answer exr:nls-two-of-one-mass
-*Hint.* Compare a nuclide with its neighbours at $Z+1$ and $Z-1$, and subtract.
+::: hint exr:nls-two-of-one-mass
+Compare a nuclide with its neighbours at $Z+1$ and $Z-1$, and subtract.
+:::
 
+::: answer exr:nls-two-of-one-mass
+(b) $|x| < \frac12 + \delta/a$. (c) $\delta/a \ge 1.5$. (d) $a = 1.37$ MeV, $\delta = 1.25$ MeV, $Z_0 = 28.80$. (e) $\delta/a < \frac12$.
+:::
+
+::: solution exr:nls-two-of-one-mass
 *(a)* With $P = 0$ the condition is $a(x\pm1)^2 > a x^2$, so $1 \pm 2x > 0$, or $|x| < \frac12$. Whole numbers are 1 apart, so only one of them can lie so near to $Z_0$.
 
 *(b)* The neighbours have two odd numbers. $a(x\pm1)^2 + \delta > a x^2 - \delta$ gives $1 \pm 2x + 2\delta/a > 0$, or $|x| < \frac12 + \delta/a$.
@@ -174,9 +220,15 @@ title: Solutions
 *(e)* For two odd numbers the condition is $|x| < \frac12 - \delta/a$. It needs $\delta/a < \frac12$. In light nuclei the valley is narrow and steep, so $a$ is large, and this can happen. The four cases are hydrogen-2, lithium-6, boron-10 and nitrogen-14.
 :::
 
-::: answer exr:nls-guess-a-half-life
-*Hint.* The logarithm goes from 2.27 at 6.115 MeV to −3.79 at 7.834 MeV.
+::: hint exr:nls-guess-a-half-life
+The logarithm goes from 2.27 at 6.115 MeV to −3.79 at 7.834 MeV.
+:::
 
+::: answer exr:nls-guess-a-half-life
+(a) 0.30 s. (b) About 19 ns. (c) Too long by a factor of 2.1, and too short by a factor of 16. (e) 2600 s, and 314,000 s are measured.
+:::
+
+::: solution exr:nls-guess-a-half-life
 *(a)* The slope is $-6.06/1.719 = -3.52$ for each MeV. At 6.906 MeV the logarithm is $2.27 - 3.52 \times 0.791 = -0.52$, so 0.30 s.
 
 *(b)* $-3.79 - 3.52 \times 1.120 = -7.73$, so about 19 ns.
@@ -188,9 +240,15 @@ title: Solutions
 *(e)* The line gives $2.27 + 3.52 \times 0.326 = 3.42$, so 2600 s. Measured are 314,000 s, 120 times as long. Radium has 88 protons and polonium 84. The wall is higher and thicker at the same energy. One line for each element is better than one line for all.
 :::
 
-::: answer exr:nls-how-many-wait
-*Hint.* Subtract, and then divide by a yearly rate.
+::: hint exr:nls-how-many-wait
+Subtract, and then divide by a yearly rate.
+:::
 
+::: answer exr:nls-how-many-wait
+(a) 48 percent. (b) About 150 years. (d) On the right side.
+:::
+
+::: solution exr:nls-how-many-wait
 *(a)* $3386/7000 = 48$ percent, about half.
 
 *(b)* 495 in twenty years are about 25 in a year. About 3600 are missing, so it would take about 150 years.
@@ -202,9 +260,15 @@ title: Solutions
 *(e)* One way: take the element tin. The table knows its isotopes up to a certain mass. Guess how many more fit until the price of a neutron falls to zero, and multiply by 118. Each step is a guess, and the answer can be wrong by a factor of two.
 :::
 
-::: answer exr:nls-lighter-fuel
-*Hint.* A gigawatt is $10^9$ joules in each second, and a year has $3.156\times10^7$ s.
+::: hint exr:nls-lighter-fuel
+A gigawatt is $10^9$ joules in each second, and a year has $3.156\times10^7$ s.
+:::
 
+::: answer exr:nls-lighter-fuel
+(a) $9.5\times10^{16}$ J. (b) 1.05 kg. (c) No. (d) A third of a milligram. (e) Nearly one thousandth.
+:::
+
+::: solution exr:nls-lighter-fuel
 *(a)* $3 \times 10^9 \times 3.156\times10^7 = 9.5\times10^{16}$ J.
 
 *(b)* $9.5\times10^{16}/(8.988\times10^{16}) = 1.05$ kg.
@@ -216,9 +280,15 @@ title: Solutions
 *(e)* $200/(235 \times 931.494) = 9.1\times10^{-4}$, nearly one thousandth. That is about three million times as much as for coal.
 :::
 
-::: answer exr:nls-cut-axis
-*Hint.* Measure the heights of the points over the *drawn* line, and then over zero.
+::: hint exr:nls-cut-axis
+Measure the heights of the points over the *drawn* line, and then over zero.
+:::
 
+::: answer exr:nls-cut-axis
+(a) 5.8, and the right ratio is 1.03. (b) B is right for the energy, and the small difference decides the top. (c) No.
+:::
+
+::: solution exr:nls-cut-axis
 *(a)* Over the drawn line the heights are $8.795 - 8.5 = 0.295$ and $8.551 - 8.5 = 0.051$. Their ratio is 5.8. But the line stands at 8.5 and not at zero. The right ratio is $8.795/8.551 = 1.03$.
 
 *(b)* $0.0042/8.790 = 0.05$ percent. For the question "how much energy" B is right. For the question "which one is the top" the small difference decides, and it is well measured.
