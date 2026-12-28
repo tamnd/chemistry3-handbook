@@ -111,7 +111,7 @@ The patent stops only *(a)*. The reason in *(e)* is not good.
 
 ::: solution exr:tar-fit-a-learning
 *(a)* The logarithms are 0, 1, 2, 3, 4 and 2.699, 2.415, 2.072, 1.806, 1.491. The means are 2 and 2.097. The slope is
-$$ \frac{-2\times2.699 - 2.415 + 1.806 + 2\times1.491}{4+1+0+1+4} = -0.302 . $$
+$$ \frac{-2\times\qty{2.699}{} - \qty{2.415}{} + \qty{1.806}{} + 2\times\qty{1.491}{}}{4+1+0+1+4} = -\qty{0.302}{} . $$
 
 *(b)* After a doubling the cost is multiplied by $2^{-0.302} = 0.81$.
 
@@ -222,7 +222,7 @@ The cost of unit $n$ is $100\,n^{-0.322}$. For the sums make a table, let a prog
 *(b)* Add $C_n - 40$ for the first 17 units. The sum is 252. Until then each unit made the loss larger.
 
 *(c)* Now each unit earns a little. The sum of all costs is $40\,n$ again at unit 52. With the area,
-$$ \frac{100}{0.678}\left(52.5^{0.678} - 0.5^{0.678}\right) = 2071 , $$
+$$ \frac{100}{\qty{0.678}{}}\left(\qty{52.5}{}^{\qty{0.678}{}} - \qty{0.5}{}^{\qty{0.678}{}}\right) = 2071 , $$
 and the income is $52\times40 = 2080$. At unit 51 it was not enough.
 
 *(d)* The exponent is $\log_2 0.9 = -0.152$. The cost falls below 40 at unit 415. The loss is then about 2930, more than 70 times the price of a unit. It is earned back near unit 1220. A country that wants the industry must pay for this time, with a loan, with a tax on foreign goods, or with a law that makes people buy at home. Whether it ever gets the money back depends on $r$, and nobody knows $r$ on the first day.

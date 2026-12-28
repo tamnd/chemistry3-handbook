@@ -1,0 +1,6 @@
+"units made so far": "số đơn vị đã làm"
+"cost of one unit": "giá của một đơn vị"
+"equal steps": "các bước đều nhau"
+"equal factors": "các hệ số đều nhau"
+"model: each doubling leaves 80 percent": "mô hình: mỗi lần gấp đôi còn lại 80 phần trăm"
+"Two graphs of the cost of a unit against the number of units made so far, for a learning ratio of 0.8. On the left with equal steps the curve falls steeply and then slowly. On the right with equal factors it is a straight line. Squares mark the units 1, 2, 4, 8, 16, 32, 64 and 128 with the costs 100, 80, 64, 51, 41, 33, 26 and 21.": "Hai đồ thị về giá của một đơn vị theo số đơn vị đã làm, với tỉ lệ học 0,8. Bên trái, với các bước đều nhau, đường cong xuống dốc đứng rồi chậm lại. Bên phải, với các hệ số đều nhau, nó là một đường thẳng. Các ô vuông đánh dấu các đơn vị thứ 1, 2, 4, 8, 16, 32, 64 và 128 với các giá 100, 80, 64, 51, 41, 33, 26 và 21."

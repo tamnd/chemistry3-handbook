@@ -10092,6 +10092,31 @@ entries:
     home: T4
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: gasworks
+    vi: nhà máy khí đốt
+    home: T4
+    source: choice of this project
+    note: "coal gas for lamps and stoves, made from coal without air. No textbook was opened for this term yet"
+  - en: retort
+    vi: retort, lò kín
+    home: T4
+    source: choice of this project
+    note: "the closed oven of a gasworks; the word lò kín explains it at first use. No textbook was opened for this term yet"
+  - en: coke
+    vi: than cốc
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: learning curve
+    vi: đường cong học
+    home: T4
+    source: choice of this project
+    note: "cost of one unit against all units made so far. No textbook was opened for this term yet"
+  - en: learning ratio
+    vi: tỉ lệ học
+    home: T4
+    source: choice of this project
+    note: "the part of the cost that is left after each doubling. No textbook was opened for this term yet"
   - en: basis of a crystal
     vi: gốc của tinh thể
     home: M2
