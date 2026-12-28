@@ -10,3 +10,4 @@ open: true
 note: "Read in part, with the picture of Figure 13. Free for public use."
 uses:
   M3/13: "A crystal of lead that flows at 28 degrees Celsius and stands still at -190; the data set M3/fatigue-naca."
+  M3/99: "A line in the list of the data, on the page of credits."

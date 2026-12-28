@@ -2,7 +2,7 @@
 # All four enzymes are alike in this model, and the numbers are invented.
 inputs:
   - key: strength
-    label: {en: "Strength that is left of enzyme 3", vi: "Khả năng còn lại của enzyme 3"}
+    label: {en: "Strength that is left of enzyme 3", vi: "Sức còn lại của enzyme 3"}
     unit: "%"
     min: 12
     max: 100
@@ -35,7 +35,7 @@ say:
     vi: "Mức trước bước yếu cao gấp nhiều lần. Đám đông này giữ cho dòng chảy không đổi, và các mức khác không thay đổi."
   edge:
     en: "The strength is hardly greater than the flow. A little less of the enzyme, and the level rises without an end. Then arginine gets nothing more and falls."
-    vi: "Khả năng của enzyme chỉ hơn dòng chảy một chút. Bớt enzyme đi chút nữa thì mức sẽ tăng mãi. Khi đó arginine không được tạo thêm và giảm xuống."
+    vi: "Sức của enzyme chỉ hơn dòng chảy một chút. Bớt enzyme đi chút nữa thì mức sẽ tăng mãi. Khi đó arginine không được tạo thêm và giảm xuống."
 # Computed with Python from S = J Km/(f Vmax - J).
 checks:
   - in: {strength: 100, flow: 10}

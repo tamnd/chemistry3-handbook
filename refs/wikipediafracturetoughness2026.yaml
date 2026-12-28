@@ -10,3 +10,4 @@ note: "Read for the table of the fracture toughness in MPa m^1/2, as aluminium 1
 uses:
   M3/04: "The toughness of glass, of aluminium and of steel."
   M3/01: "The toughness of window glass, for the energy of a fresh crack."
+  M3/99: "The toughness of glass and of alloys of aluminium, under Table B."

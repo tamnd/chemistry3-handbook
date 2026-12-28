@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="190.87pt" viewBox="0 0 359 190.87">
 <!-- figure p9-05-problem-two-slopes from figs/P9/p9-05-problems.py, function two; fig:qyd-problem-slopes -->
-<metadata id="m3-figure">{"name": "p9-05-problem-two-slopes", "source": "figs/P9/p9-05-problems.py", "function": "two", "labels": ["fig:qyd-problem-slopes"], "sha256": "d8a5aa724f42f0e18f9b2167a1098562a639444eda3d99ee544aaa90cdce04bf", "kind": "graph", "alt": "Counts against the share of light taken for three dyes. The reference rises on a straight line to 880 at the share 0.088, dye X on a flatter one to 352, and dye Y starts steep and bends, with 171, 322, 447 and 545."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-problem-two-slopes", "source": "figs/P9/p9-05-problems.py", "function": "two", "labels": ["fig:qyd-problem-slopes"], "sha256": "31d7dfe722c487373fcc3a3f80f369fdd0b3e5fa3af7113f0bb1bb73287a2633", "kind": "graph", "alt": "Counts against the share of light taken for three dyes. The reference rises on a straight line to 880 at the share 0.088, dye X on a flatter one to 352, and dye Y starts steep and bends, with 171, 322, 447 and 545."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

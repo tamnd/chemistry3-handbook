@@ -78,7 +78,7 @@ Bạn mang được gì về nhà? Ba câu sau vẫn đúng, dù bạn mở cu�
 - Từ đường đến lactate, *khi ATP đã được dùng*, mỗi lactate cho một H⁺.
 
 ::: check chk:fer-the-acid
-@fig:fer-check-acid có ba quá trình viết thành các dòng ion. H⁺ đã bị bỏ ra.
+@fig:fer-check-acid có ba quá trình viết thành các dòng ion. H⁺ đã được lược đi.
 
 1. Từ các điện tích, hãy tìm H⁺ cho mỗi dòng.
 2. Dòng nào làm nước acid thêm, và dòng nào làm nó bớt acid?

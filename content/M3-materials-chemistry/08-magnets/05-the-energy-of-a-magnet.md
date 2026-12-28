@@ -97,7 +97,7 @@ The energy product has a history that you can draw in one curve. In 1931 a good 
 Energy products of new magnets against the year. Data from a table of Constantinides, after Parker. The line joins the records.
 :::
 
-The curve has more to tell than progress. In the thirties came alnico, alloys of iron with aluminium, nickel and cobalt, first made in Japan by Mishima [@wikipediaalnico2026]. Around 1950 came the hard ferrites, found at Philips when somebody made a wrong mixture and looked at it with care [@wikipediaferritemagnet2026]. They are far below the record. Yet about a million tonnes are made in a year, against 140 000 tonnes with rare earths [@coey2020]. They need only iron oxide and a cheap carbonate, and they cannot rust, since they are rust already.
+The curve has more to tell than progress. In the thirties came alnico, alloys of iron with aluminium, nickel and cobalt, first made in Japan by Mishima [@wikipediaalnico2026]. Around 1950 came the hard ferrites, found at Philips when somebody made a wrong mixture and looked at it with care [@wikipediaferritemagnet2026]. They are far below the record. Yet about a million tonnes are made in a year, against 140,000 tonnes with rare earths [@coey2020]. They need only iron oxide and a cheap carbonate, and they cannot rust, since they are rust already.
 
 Then came samarium and cobalt. By 1979 the price of cobalt had risen by a factor of six in two years, because most of it came from one country in unrest [@coey2020]. So laboratories looked for a magnet without cobalt. In 1982 two of them found the same compound of neodymium, iron and boron, Sagawa in Japan and Croat in the United States [@coey2020; @sagawa1984; @croat1984]. A shortage helped to make the best magnet of the world.
 

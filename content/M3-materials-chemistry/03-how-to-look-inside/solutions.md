@@ -48,9 +48,9 @@ title: Answers and Solutions
 :::
 
 ::: solution exr:lok-hundred-kilovolts
-1. $1226.4/\sqrt{100\,000} = \qty{3.878}{pm}$. The bracket is $1 + 100/1022 = 1.0978$, its root 1.0478, so $\lambda = \qty{3.70}{pm}$.
+1. $1226.4/\sqrt{100{,}000} = \qty{3.878}{pm}$. The bracket is $1 + 100/1022 = 1.0978$, its root 1.0478, so $\lambda = \qty{3.70}{pm}$.
 2. The short formula is too large by 4.8 percent.
-3. $1226.4/\sqrt{30\,000} = \qty{7.081}{pm}$ and, with the bracket 1.0294, \qty{6.98}{pm}. That is 1.5 percent.
+3. $1226.4/\sqrt{30{,}000} = \qty{7.081}{pm}$ and, with the bracket 1.0294, \qty{6.98}{pm}. That is 1.5 percent.
 4. In both cases the error is larger than one percent, so keep it for both. The limit lies at about 20 kV: there the root of the bracket is 1.0097.
 :::
 
@@ -77,12 +77,12 @@ A diffraction, B the elements, C a scan, D the balance in the oven. B needs a se
 :::
 
 ::: answer exr:lok-grains-in-a-scan
-400; 40 000; about 6 billion; less than one in ten million.
+400; 40,000; about 6 billion; less than one in ten million.
 :::
 
 ::: solution exr:lok-grains-in-a-scan
 1. $100/5 = 20$ in a row, so $20 \times 20 = 400$.
-2. $20/0.1 = 200$ in a row, so $200^2 = 40\,000$.
+2. $20/0.1 = 200$ in a row, so $200^2 = 40{,}000$.
 3. The volume is $2 \times 2 \times 0.2 = \qty{0.8}{cm^3}$. A grain has about $(5 \times 10^{-4})^3 = \qty{1.25e-10}{cm^3}$. The quotient is $6 \times 10^9$.
 4. $400/(6 \times 10^9) = 6 \times 10^{-8}$. That is one grain in 16 million.
 :::

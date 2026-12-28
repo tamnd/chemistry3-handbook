@@ -65,7 +65,7 @@ You know from O1 that a spread charge makes a good acid (@sec:whe-share-and-pull
 *One unit of p$K_\mathrm{a}$ is how much energy? How much more does the anion of methanol lose than the anion of phenol, when both move from water to DMSO?*
 
 *Solution.* From $\Delta G^\circ = RT\ln 10 \times \mathrm{p}K_\mathrm{a}$ at 298 K one unit is
-$$ \qty{8.314e-3}{kJ/(mol K)} \times \qty{298.15}{K} \times 2.303 = \qty{5.71}{kJ/mol}. $$
+$$ \qty{8.314e-3}{kJ/(mol K)} \times \qty{298.15}{K} \times \qty{2.303}{} = \qty{5.71}{kJ/mol}. $$
 Methanol shifts by 13.5 units, or 77.1 kJ/mol. Phenol shifts by 8.0 units, or 45.7 kJ/mol. The difference is 31 kJ/mol. The proton is in both sums and drops out.
 
 *Check.* One hydrogen bond in ice is worth 25.5 kJ/mol at most (@sec:the-hydrogen-bond). So 31 kJ/mol is a little more than one of them. That is a size that fits model B.

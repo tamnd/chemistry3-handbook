@@ -9,29 +9,29 @@ inputs:
     step: 1
     start: 1
   - key: fill
-    label: {en: "Filled holes in the cube", vi: "Số hốc đã lấp trong hình lập phương"}
+    label: {en: "Filled holes in the cube", vi: "Số hốc đã lấp trong khối lập phương"}
     min: 0
     max: 8
     step: 1
     start: 1
   - key: turn
-    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
     min: -180
     max: 180
     step: 1
     start: 14
   - key: tilt
-    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
     min: -90
     max: 90
     step: 1
     start: 27
 readout:
   - key: guests
-    label: {en: "Guests that belong to the cube", vi: "Số khách thuộc về hình lập phương"}
+    label: {en: "Guests that belong to the cube", vi: "Số khách thuộc về khối lập phương"}
     digits: 0
   - key: share
-    label: {en: "Guests for each ball", vi: "Số khách cho mỗi quả cầu"}
+    label: {en: "Guests for each ball", vi: "Số khách cho mỗi quả bóng"}
     digits: 2
   - key: space
     label: {en: "Space filled when guests just fit, percent", vi: "Phần không gian được lấp khi khách vừa khít, phần trăm"}
@@ -39,22 +39,22 @@ readout:
 say:
   empty:
     en: "Only the stack: four balls belong to the cube. The dashed rings are the empty holes."
-    vi: "Chỉ có chồng cầu: bốn quả cầu thuộc về hình lập phương. Các vòng nét đứt là hốc trống."
+    vi: "Chỉ có cái chồng: bốn quả bóng thuộc về khối lập phương. Các vòng nét đứt là hốc trống."
   part:
     en: "Some holes are filled. A hole on an edge of the cube shows four times, but it counts as one."
-    vi: "Một số hốc đã được lấp. Hốc nằm trên cạnh hình lập phương hiện ra bốn lần nhưng chỉ tính là một."
+    vi: "Một số hốc đã được lấp. Hốc nằm trên cạnh khối lập phương hiện ra bốn lần nhưng chỉ tính là một."
   salt:
     en: "All large holes are filled: one guest for each ball. This is rock salt, NaCl."
-    vi: "Mọi hốc lớn đã được lấp: mỗi quả cầu một khách. Đây là muối mỏ, NaCl."
+    vi: "Mọi hốc lớn đã được lấp: mỗi quả bóng một khách. Đây là muối mỏ, NaCl."
   nomore:
     en: "The cube has only four large holes. There is no fifth one."
-    vi: "Hình lập phương chỉ có bốn hốc lớn. Không có hốc thứ năm."
+    vi: "Khối lập phương chỉ có bốn hốc lớn. Không có hốc thứ năm."
   zinc:
     en: "Half of the small holes are filled, and no two filled ones are neighbours: sphalerite, ZnS."
-    vi: "Một nửa số hốc nhỏ đã được lấp, và không có hai hốc đã lấp nào kề nhau: sphalerit, ZnS."
+    vi: "Một nửa số hốc nhỏ đã được lấp, và không có hai hốc đã lấp nào kề nhau: sphalerite, ZnS."
   lithia:
     en: "All small holes are filled: two guests for each ball. This is lithium oxide, Li₂O."
-    vi: "Mọi hốc nhỏ đã được lấp: mỗi quả cầu hai khách. Đây là lithium oxide, Li₂O."
+    vi: "Mọi hốc nhỏ đã được lấp: mỗi quả bóng hai khách. Đây là lithium oxide, Li₂O."
 checks:
   - in: {kind: 1, fill: 0, turn: 14, tilt: 27}
     out: {guests: 0, share: 0, space: 74.0480489693, say: empty}

@@ -40,7 +40,7 @@ The sheet for one part, still empty. Draw it three times, once on each page, and
 **Part 2. The handle of a pan.** The pan has 180 °C and the kitchen 20 °C. The handle is a bar, 15 mm wide, 5 mm thick and 180 mm long. The air takes 10 W from each square metre for each kelvin. The candidates are copper with 401 W/(m K), stainless steel with 16.3 and wood with 0.16.
 
 7. *Write* the five lines. The aim is no small mass this time. What is it?
-8. *Compute* for each solid the length $\ell$ over which the heat dies away (@eq:xpn-decay).
+8. *Compute* for each solid the length $\ell$ over which the heat dies away @eq:xpn-decay.
 9. *Compute* the temperature at the end with @eq:xpn-handle. If your calculator has no cosh: $\cosh y = (\mathrm{e}^{y} + \mathrm{e}^{-y})/2$.
 10. *Compare* with 43 °C, where heat begins to hurt [@caterina1997], and ask what else a handle must stand. Choose.
 
