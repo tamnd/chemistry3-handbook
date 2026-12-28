@@ -8,7 +8,7 @@ title: Why do tails gather?
 
 Think of a single soap molecule in water that has balls in it. It has two places to be: single in the water, or in a ball. All day long molecules go from one place to the other and back. At rest as many leave the balls as join them, so for one molecule neither place is better than the other.
 
-But the two places are not alike. In the water our molecule has much room. There are 55.4 mol of water in a litre and only 0.0082 mol of soap, so of every 6750 molecules one is a soap. Room is freedom, and freedom counts (@sec:pot-solute). The ball offers no such room. It must offer something else that is worth as much. So the cmc tells you the price: *the emptier the water still is when the balls begin, the more a place in a ball is worth.*
+But the two places are not alike. In the water our molecule has much room. There are 55.3 mol of water in a litre and only 0.0082 mol of soap, so of every 6750 molecules one is a soap. Room is freedom, and freedom counts (@sec:pot-solute). The ball offers no such room. It must offer something else that is worth as much. So the cmc tells you the price: *the emptier the water still is when the balls begin, the more a place in a ball is worth.*
 
 You know the tool for this sum. It is $\Delta G^\circ = -RT\ln K$ (@eq:ext-rule).
 
@@ -16,7 +16,7 @@ You know the tool for this sum. It is $\Delta G^\circ = -RT\ln K$ (@eq:ext-rule)
 *The question.* The cmc of sodium dodecyl sulfate at 25 °C is 8.2 mmol/L [@mukerjee1971]. What does one mole gain when it goes from the water into balls?
 
 *The share in the water.*
-$$ X_\mathrm{cmc} = \frac{\qty{0.0082}{mol/L}}{\qty{55.4}{mol/L}} = \qty{1.48e-4}{} . $$
+$$ X_\mathrm{cmc} = \frac{\qty{0.0082}{mol/L}}{\qty{55.3}{mol/L}} = \qty{1.48e-4}{} . $$
 
 *The soap by itself.* $RT \ln X_\mathrm{cmc} = \qty{2.479}{kJ/mol} \times (-8.82) = -21.9$ kJ/mol.
 
