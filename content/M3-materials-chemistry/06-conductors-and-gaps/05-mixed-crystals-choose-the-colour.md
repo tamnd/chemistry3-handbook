@@ -26,7 +26,7 @@ $$ {#eq:jnc-mix}
 
 Here $E_\mathrm{A}$ and $E_\mathrm{B}$ are the gaps of the two ends, and $b$ is one number that fits the measurements, the *bend*. At both ends the last term is zero, and in the middle it is largest, $b/4$.
 
-::: figure fig:jnc-slide {fig=m3-06-slide-the-mixture width=1 interactive=slide-the-mixture}
+::: figure fig:jnc-slide {fig=m3-06-slide-the-mixture width=1 interactive=gap-of-a-mixture}
 Gap of indium gallium nitride against the share of indium, a model with 3.42 and 0.70 eV at the ends. The two dots are lamps that somebody built [@gorczyca2026]. In the moving picture you choose the share and the bend.
 :::
 
