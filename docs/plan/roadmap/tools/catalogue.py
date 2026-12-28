@@ -379,6 +379,7 @@ PAGES_FROM_DRAFTS = {
  "T1": "counted in the draft of the whole volume: 12 chapters 540, front matter 16, back matter with the index 22, solutions 56 (docs/plan/volumes/T1.md, section 2.3).",
  "E2": "counted in the draft of the whole volume: 14 chapters 654, front matter 14, back matter with the index 25, solutions 70 (docs/plan/volumes/E2.md, section 2.3).",
  "M1": "counted in the draft of the whole volume: 14 chapters 522, front matter 18, back matter with the index 28, solutions 56 (docs/plan/volumes/M1.md, section 2.3).",
+ "O3": "counted in the draft of the whole volume: 14 chapters 582, front matter 16, back matter 28, index 2, solutions 58 (docs/plan/volumes/O3.md, section 2.3).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [
