@@ -1,0 +1,16 @@
+key: alpers2021
+type: article
+authors: [Thekla Alpers, Roland Kerpes, Mariana Frioli, Arndt Nobis, Ka Ian Hoi, Axel Bach, Mario Jekle, Thomas Becker]
+title: "Impact of Storing Condition on Staling and Microbial Spoilage Behavior of Bread and Their Contribution to Prevent Food Waste"
+journal: Foods
+volume: 10
+number: 1
+pages: "76"
+year: 2021
+doi: 10.3390/foods10010076
+url: https://doi.org/10.3390/foods10010076
+accessed: 2026-12-26
+open: true
+note: "CC BY 4.0. Two breads of one bakery, ten days, four ways to keep them, three loaves each. Loss of water, firmness and firming rate are in data/E3/staling. The bags were opened each day for a slice."
+uses:
+  E3/02: "Water lost and firming rate of two breads in four places."
