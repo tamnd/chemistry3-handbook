@@ -29,7 +29,7 @@ Draw transcription on a slip of paper, now. How many lines did you draw?
 
 In a study of 2026 students made their own drawings for an exam [@uminski2026]. The authors looked at 570 drawings from a course with 200 students. In 94 of them something did not follow the usual signs: a strand of DNA was left out, a U stood in the DNA, a double helix had the name "mRNA", or the promoter lay inside the piece that is transcribed. More than a third of the students had at least one such drawing.
 
-Is it so bad to leave out a strand? You know what you mean. But the missing strand is the one that decides everything. With one line you cannot say which strand is read, and then you cannot say in which direction the machine goes. *Three lines and six ends*: two for the DNA, one for the message, and a 5′ or 3′ at each end. If you make this a habit, half of the mistakes of this chapter cannot happen to you.
+Is it so bad to leave out a strand? You know what you mean. But the missing strand is the one that decides everything. With one line you cannot say which strand is read, and then you cannot say in which direction the machine goes (@sec:trx-which-strand). *Three lines and six ends*: two for the DNA, one for the message, and a 5′ or 3′ at each end. If you make this a habit, half of the mistakes of this chapter cannot happen to you.
 :::
 
 What do you lose with the wrong pictures? With the first one you cannot understand how one gene gives thousands of messages. With the second one you look for a short message that does not exist. With the third one you write the message of the wrong strand, and everything that follows is nonsense.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.95pt" height="205.27pt" viewBox="0 0 375.95 205.27">
 <!-- figure b3-05-off-falls-a-purine from figs/B3/b3-05-off-falls-a-purine.py, function off_falls_a_purine; fig:dmg-off-falls -->
-<metadata id="m3-figure">{"name": "b3-05-off-falls-a-purine", "source": "figs/B3/b3-05-off-falls-a-purine.py", "function": "off_falls_a_purine", "labels": ["fig:dmg-off-falls"], "sha256": "19aaeca6d89444660cfd074d61205d4e7add8367542522a71bff215c3adc8c04", "kind": "mechanism", "alt": "Three panels. In the first a proton sits on nitrogen 7 of the letter G, and three curved arrows run from the oxygen of the sugar ring to the ring of G; the bond between sugar and G is dashed. In the second the sugar has a plus at its oxygen and G stands apart, and water adds to the sugar. In the third the sugar has an OH group."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-off-falls-a-purine", "source": "figs/B3/b3-05-off-falls-a-purine.py", "function": "off_falls_a_purine", "labels": ["fig:dmg-off-falls"], "sha256": "9633e7fa1290a27243aee73b044f9f0946ff7cd7973e2dc996fa2d3f0cf4429d", "kind": "mechanism", "alt": "Three panels. In the first a proton sits on nitrogen 7 of the letter G, and three curved arrows run from the oxygen of the sugar ring to the ring of G; the bond between sugar and G is dashed. In the second the sugar has a plus at its oxygen and G stands apart, and water adds to the sugar. In the third the sugar has an OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

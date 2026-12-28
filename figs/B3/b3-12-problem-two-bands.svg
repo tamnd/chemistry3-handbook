@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.35pt" height="183.87pt" viewBox="0 0 372.35 183.87">
 <!-- figure b3-12-problem-two-bands from figs/B3/b3-12-problem-two-bands.py, function two_bands; fig:pcr-problem-bands -->
-<metadata id="m3-figure">{"name": "b3-12-problem-two-bands", "source": "figs/B3/b3-12-problem-two-bands.py", "function": "two_bands", "labels": ["fig:pcr-problem-bands"], "sha256": "06c7169056674bb654332997ce65cb052c15b91de522450740a73adf636c89e4", "kind": "drawing", "alt": "A dark field with a ladder of known lengths and three lanes. Lane 1 has one bright band low down at 237 pairs. Lane 2 has one high up at 1024 pairs. Lane 3 has both bands, equally bright. An arrow at the side shows that short copies run farther."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-problem-two-bands", "source": "figs/B3/b3-12-problem-two-bands.py", "function": "two_bands", "labels": ["fig:pcr-problem-bands"], "sha256": "cd867b2aa031faec38545212c1b63da46f4cb50f32c6dedbb9eeee8a4cd9aaa0", "kind": "drawing", "alt": "A dark field with a ladder of known lengths and three lanes. Lane 1 has one bright band low down at 237 pairs. Lane 2 has one high up at 1024 pairs. Lane 3 has both bands, equally bright. An arrow at the side shows that short copies run farther."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

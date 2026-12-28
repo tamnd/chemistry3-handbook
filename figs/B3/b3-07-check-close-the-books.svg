@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure b3-07-check-close-the-books from figs/B3/b3-07-check-close-the-books.py, function check_close_the_books; fig:rnp-check-books -->
-<metadata id="m3-figure">{"name": "b3-07-check-close-the-books", "source": "figs/B3/b3-07-check-close-the-books.py", "function": "check_close_the_books", "labels": ["fig:rnp-check-books"], "sha256": "71bb29b83b3ef7b64ca87241dddd6739d763907fcb5bb1377652c6279be4aeab", "kind": "drawing", "alt": "Three rows. Before: one chain with 20, 30 and 10 letters, and 59 phosphates. After step 1: a piece of 20 letters with 19, and a noose of 30 letters with 10 letters behind it, with 40. After step 2: a message of 30 letters with 29, and a noose of 30 letters with 29."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-check-close-the-books", "source": "figs/B3/b3-07-check-close-the-books.py", "function": "check_close_the_books", "labels": ["fig:rnp-check-books"], "sha256": "82d6120bab336c429a17f626dfa5ee180388c842357dc8297801d32ade76f420", "kind": "drawing", "alt": "Three rows. Before: one chain with 20, 30 and 10 letters, and 59 phosphates. After step 1: a piece of 20 letters with 19, and a noose of 30 letters with 10 letters behind it, with 40. After step 2: a message of 30 letters with 29, and a noose of 30 letters with 29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

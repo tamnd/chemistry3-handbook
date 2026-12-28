@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure b3-10-bag-of-slips from figs/B3/b3-10-bag-of-slips.py, function bag; fig:swi-bag -->
-<metadata id="m3-figure">{"name": "b3-10-bag-of-slips", "source": "figs/B3/b3-10-bag-of-slips.py", "function": "bag", "labels": ["fig:swi-bag"], "sha256": "8c89f292c1f50303d9a1827e898da02b3588ac8aef3833c4cbfa7092cb3efa91", "kind": "drawing", "alt": "On the left a bag with 29 slips any place and 10 slips the place. On the right four slips in a row, the first three with any place and the fourth with the place. Under them the number 4 is written down."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-bag-of-slips", "source": "figs/B3/b3-10-bag-of-slips.py", "function": "bag", "labels": ["fig:swi-bag"], "sha256": "054ecff43b30352c8f1e11e00c0202a041966f03ef1ac1df6efca38454781b07", "kind": "drawing", "alt": "On the left a bag with 29 slips any place and 10 slips the place. On the right four slips in a row, the first three with any place and the fourth with the place. Under them the number 4 is written down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

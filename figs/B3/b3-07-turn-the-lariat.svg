@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.69pt" height="255.67pt" viewBox="0 0 375.69 255.67">
 <!-- figure b3-07-turn-the-lariat from figs/B3/b3-07-turn-the-lariat.py, function turn_the_lariat; fig:rnp-lariat -->
-<metadata id="m3-figure">{"name": "b3-07-turn-the-lariat", "source": "figs/B3/b3-07-turn-the-lariat.py", "function": "turn_the_lariat", "labels": ["fig:rnp-lariat"], "sha256": "3e86f7a394c538342adadccb6d74f56ae8b46e40dc65f18cb190647d421682b0", "kind": "molecule-3d", "alt": "A long brown band wound into a ball with many short helices that stick out. A red ball marks the letter A 615, and beside it the blue beginning of the chain comes near. A short green band with the two joined exons lies in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-turn-the-lariat", "source": "figs/B3/b3-07-turn-the-lariat.py", "function": "turn_the_lariat", "labels": ["fig:rnp-lariat"], "sha256": "ae50ab6d3e32e556806e70acfdfd0372ffb90fad69f22e0b3ac7bf0ad9c4395a", "kind": "molecule-3d", "alt": "A long brown band wound into a ball with many short helices that stick out. A red ball marks the letter A 615, and beside it the blue beginning of the chain comes near. A short green band with the two joined exons lies in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

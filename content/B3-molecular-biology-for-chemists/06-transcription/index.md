@@ -10,7 +10,7 @@ Now send in a machine. It has to copy one book, from its first letter to its las
 The genes of a bacterium as a library. The line below is a piece of the text, and nothing in it says "begin here". Or does it?
 :::
 
-The bacterium *E. coli* has 4288 such books for proteins [@wikipediaecoli2026], and the machine is an enzyme. In 1975 two groups laid the few beginnings that were known under one another and looked at the columns [@wikipediapribnow2026]. Ten letters before the start, something was not random. The same six letters came again and again, with a mistake here and there. A second group of six was found some 35 letters before the start. So there *is* a title on the back. It is short, it is badly spelled, and it stands in front of the book.
+The bacterium *E. coli* has 4288 such books for proteins [@wikipediaecoli2026], and the machine is an enzyme. In 1975 two groups read the letters of places where the machine had sat down [@wikipediapribnow2026]. Lay many such places under one another and look at the columns. Ten letters before the start, something is not random. The same six letters come again and again, with a mistake here and there. A second group of six stands some 35 letters before the start. So there *is* a title on the back. It is short, it is badly spelled, and it stands in front of the book.
 
 ::: figure fig:trx-three-views {fig=b3-06-three-views-transcription width=1}
 Transcription in three views. For the eye, as a sketch: messages that carry a glowing label are dots of light in a cell. The molecules: a machine opens the two strands and makes a new thread on one of them. On paper: letters divided by letters per second give a time.

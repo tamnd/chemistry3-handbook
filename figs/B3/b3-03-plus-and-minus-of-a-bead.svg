@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure b3-03-plus-and-minus-of-a-bead from figs/B3/b3-03-plus-and-minus-of-a-bead.py, function charges; fig:pkg-plus-minus -->
-<metadata id="m3-figure">{"name": "b3-03-plus-and-minus-of-a-bead", "source": "figs/B3/b3-03-plus-and-minus-of-a-bead.py", "function": "charges", "labels": ["fig:pkg-plus-minus"], "sha256": "6a1a1370e700fc75102335bc0a149f20efbbee7e3bf1ab8bd79c96f2a57c4b6c", "kind": "particles", "alt": "Rows of small circles, one for each charge. The eight proteins have 84 plus on their tails, 136 plus in their folded middle and 74 minus. The DNA has 292 minus. After the proteins have balanced 146 of them, 146 are left."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-plus-and-minus-of-a-bead", "source": "figs/B3/b3-03-plus-and-minus-of-a-bead.py", "function": "charges", "labels": ["fig:pkg-plus-minus"], "sha256": "f97389c1a157e40da6e5a5eabb27440f6344c8681d5c6d1680a2eb022e4d6ea4", "kind": "particles", "alt": "Rows of small circles, one for each charge. The eight proteins have 84 plus on their tails, 136 plus in their folded middle and 74 minus. The DNA has 292 minus. After the proteins have balanced 146 of them, 146 are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

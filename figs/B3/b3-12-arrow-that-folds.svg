@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure b3-12-arrow-that-folds from figs/B3/b3-12-arrow-that-folds.py, function folds; fig:pcr-folds -->
-<metadata id="m3-figure">{"name": "b3-12-arrow-that-folds", "source": "figs/B3/b3-12-arrow-that-folds.py", "function": "folds", "labels": ["fig:pcr-folds"], "sha256": "75fc20bb4a0c6c4a25f808aaa3eb9795ba9ed769ad61b271a3aa4848b54bfb7b", "kind": "structure", "alt": "Two strands folded like hairpins, letter by letter. On the left the good primer: AGC pairs with GCT, four letters make the loop, and five letters at the 3 prime end are free. On the right the bad one: GCATTGT pairs with ACAATGC, three letters make the loop, and only three letters at the 3 prime end are free."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-arrow-that-folds", "source": "figs/B3/b3-12-arrow-that-folds.py", "function": "folds", "labels": ["fig:pcr-folds"], "sha256": "03e3df78ca7b0d595073eb252e8c486598b0d8d0b4fd98e0175bc1f280df65ef", "kind": "structure", "alt": "Two strands folded like hairpins, letter by letter. On the left the good primer: AGC pairs with GCT, four letters make the loop, and five letters at the 3 prime end are free. On the right the bad one: GCATTGT pairs with ACAATGC, three letters make the loop, and only three letters at the 3 prime end are free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
