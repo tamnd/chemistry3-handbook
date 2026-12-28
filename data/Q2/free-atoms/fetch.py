@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The energies of four free atoms with the eleven methods of the folder methods-15. For Chapter 12 of volume Q2.
+"""The energies of four free atoms with the nine methods of the folder methods-15. For Chapter 12 of volume Q2.
 
 usage:
   python fetch.py --check   check the table. Only the standard library, no network
@@ -91,7 +91,7 @@ def check():
         print("%-9s %-10s" % (method, basis), *("%s %.5f" % p for p in zip(SPIN, a)))
     for atom in SPIN:                                     # a better treatment of the pairs lowers the energy, but not for one electron
         assert e["CCSD(T)", "cc-pvtz", atom] <= e["MP2", "cc-pvtz", atom] + 1e-9
-    print("free-atoms: 4 atoms, 11 methods, all right")
+    print("free-atoms: 4 atoms, 9 methods, all right")
 
 
 if __name__ == "__main__":
