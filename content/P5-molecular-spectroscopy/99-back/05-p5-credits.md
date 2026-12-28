@@ -28,7 +28,7 @@ The data labs use measurements of other people. Each set stands in the folder `d
 
 Two more folders, `P5/hcl-raw-signal` and `P5/four-tubes`, are computed by us from measured lines and widths. No machine wrote them, and their files say so in the first lines.
 
-We are in debt to these people, and to two groups most of all. In 1960 four men at the National Bureau of Standards in Washington printed the bands of common gases, so that others could test their machines with them. Without E. K. Plyler, A. Danti, L. R. Blaine and E. D. Tidwell this book would have no band of its own to read. And in 1929 Franco Rasetti waited two days until a faint light had left a line on a plate. He printed his lines one by one, and so you can still work with them.
+We are in debt to these people, and to two groups most of all. In 1960 four people at the National Bureau of Standards in Washington printed the bands of common gases, so that others could test their machines with them. Without E. K. Plyler, A. Danti, L. R. Blaine and E. D. Tidwell this book would have no band of its own to read. And in 1929 Franco Rasetti waited two days until a faint light had left a line on a plate. He printed his lines one by one, and so you can still work with them.
 
 ## What we did not check
 
