@@ -2,7 +2,7 @@
 title: Daughters That Keep Step
 ---
 
-Uranium-238 needs 4.5 billion years to lose one half. Radium-226 needs 1,600 years. So all radium from the birth of the Earth is long gone. Yet there is radium in each old piece of rock that has uranium in it, and in each one there is the same amount for each gram of uranium. Who fills it up, and who takes care of the amount?
+Uranium-238 needs 4.5 billion years to lose one half. Radium-226 needs 1,600 years. So all radium from the birth of the Earth is long gone. Yet there is radium in each old piece of rock that has uranium in it, and wherever nothing entered or left the rock there is the same amount for each gram of uranium. Who fills it up, and who takes care of the amount?
 
 ## A staircase of fifteen steps {#sec:clk-staircase}
 
@@ -30,7 +30,7 @@ A **decay chain** is a row of nuclides in which each one decays into the next, u
 | 14 | polonium-210 | alpha | 138.4 days |
 | 15 | lead-206 | nothing | stable |
 
-: The chain from uranium-238 to lead-206 [@iaealivechart2026]. Rare side ways with less than one decay in a thousand are left out. The half-life in line 3 is that of the excited nucleus.
+: The chain from uranium-238 to lead-206 [@iaealivechart2026]. Rare side ways with less than two decays in a thousand are left out. The half-life in line 3 is that of the excited nucleus.
 
 ::: figure fig:clk-staircase {fig=p10-03-uranium-staircase width=1 interactive=uranium-staircase}
 The chain on the map of nuclides, with neutrons to the right and protons upward. An alpha step goes two down and two to the left. A beta step goes one up and one to the left. The small picture shows which corner of the whole map this is. On the website you can go down the stairs one at a time.
