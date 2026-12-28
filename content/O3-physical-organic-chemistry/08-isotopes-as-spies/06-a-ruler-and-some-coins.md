@@ -6,9 +6,9 @@ You cannot see a bond swing. But you can build a thing that obeys the same rule 
 
 No person has done this lab yet. The numbers under "Compare" come from a calculation.
 
-:::: lab lab:kie-ruler-and-coins (Four times the mass) {kind=home kit=kitchen materials="coin 4 pieces"}
+:::: lab lab:kie-ruler-and-coins (Four times the mass) {kind=home kit=kitchen,pharmacy adult=true materials="coin 4 pieces, safety-glasses 2 pieces"}
 
-Take half an hour. You need a plastic ruler of 30 cm, four equal coins, clear tape, a heavy book, and a phone that films in slow motion.
+Take half an hour. Two people do this lab, and one of them is an adult. You need a plastic ruler of 30 cm, four equal coins, clear tape, a heavy book, a phone that films in slow motion, and safety glasses for both of you.
 
 ::: safety
 
@@ -17,7 +17,7 @@ Take half an hour. You need a plastic ruler of 30 cm, four equal coins, clear ta
 - **Tape all the way round:** the tape goes round coin and ruler, one full turn and a bit more. Look at it again before each swing.
 - **Hand on the ruler:** one hand presses the ruler flat on the table for the whole time.
 - **Only a little:** push the end down by two or three centimetres, not more. A ruler that is bent far can break into sharp pieces. Take no ruler that has a crack.
-- **Small children:** a coin is a small part that can choke. No child under six takes part. Count the coins at the start and at the end.
+- **Small children:** a coin is a small part that can choke. No child under six years and no animal is in the room. Count the coins at the start and at the end.
 - **If something goes wrong:** if something has hit an eye, do not rub it, and see a doctor at once. If somebody has swallowed a coin, call the poison centre or the emergency number of your country. If somebody chokes, call the emergency number at once. Write it here before you start: ______
 - **Throw away:** the tape goes into the waste. Keep the coins.
 

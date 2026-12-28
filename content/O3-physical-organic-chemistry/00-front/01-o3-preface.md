@@ -35,7 +35,7 @@ This book is about that last step, from two drawings to a decision. It has one r
 
 You take two sets of numbers that other people have measured, and you let them speak.
 
-The first set has nine esters and nine rates. In @lab:ham-nine-esters you draw them against the constants of their groups, and you get a line with a slope of about 2.5 and an error of 0.1. The ester with a nitro group opposite reacts about 104 times as fast as the plain one. The slope tells you that charge comes to the ring side of the molecule on the way up, and that is more than any single rate can say.
+The first set has nine esters and nine rates. In @lab:ham-nine-esters you draw them against the constants of their groups, and you get a line with a slope of about 2.5 and an error of 0.1. The ester with a nitro group opposite reacts about 104 times as fast as the plain one. The slope tells you that a minus charge comes near the ring on the way up, and that is more than any single rate can say.
 
 The second set has heavy atoms. From two numbers of a spectrum you compute why a bond from carbon to hydrogen can break about seven times as fast as the same bond to heavy hydrogen. Then, in @lab:kie-carbon-by-carbon, you go through a molecule of isoprene one carbon atom at a time. The differences are only two parts in a hundred, and they are enough. They show which atoms are busy at the highest pass.
 
