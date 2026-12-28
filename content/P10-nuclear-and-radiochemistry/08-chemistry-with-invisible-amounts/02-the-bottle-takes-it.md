@@ -10,7 +10,7 @@ The surface of glass is no smooth sheet. At its outside many silicon atoms carry
 
 This number has a second road. Glass of silica weighs 2.2 g in each cubic centimetre. From this follow $6.6 \times 10^{22}$ atoms in the cube, and so about $1.6 \times 10^{15}$ in the uppermost layer of one square centimetre. One of three atoms at the outside carries a seat. That fits. For a guess on the back of an envelope both roads give the same order:
 
-$$ N_\mathrm{places} \approx a \times 10^{15}\ \mathrm{cm^{-2}}, $$ {#eq:inv-places}
+$$ N_\text{places} \approx a \times 10^{15}\ \mathrm{cm^{-2}}, $$ {#eq:inv-places}
 
 with the area $a$ in square centimetres. When we compute more closely we take the counted value, $4.9 \times 10^{14}$.
 

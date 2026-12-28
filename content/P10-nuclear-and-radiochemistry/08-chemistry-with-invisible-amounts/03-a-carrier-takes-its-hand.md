@@ -14,7 +14,7 @@ A solid can only form when the product of the two concentrations is larger than 
 *Guess first.* You have done this already.
 
 *Work.* With this much sulfate the water can hold
-$$ [\ce{Ba^{2+}}]_\mathrm{max} = \frac{\qty{1.1}{} \times 10^{-10}}{\qty{0.01}{}}\ \mathrm{mol/L} = \qty{1.1}{} \times 10^{-8}\ \mathrm{mol/L}. $$
+$$ [\ce{Ba^{2+}}]_\text{max} = \frac{\qty{1.1}{} \times 10^{-10}}{\qty{0.01}{}}\ \mathrm{mol/L} = \qty{1.1}{} \times 10^{-8}\ \mathrm{mol/L}. $$
 This is the limit. Compare it with what is there: $1.1 \times 10^{-8} / 2.6 \times 10^{-13} \approx 40\,000$.
 
 *Look back.* The water could hold forty thousand times as much barium and still be clear. Nothing falls, neither at once nor slowly. *Not at all.* Without the extra sulfate the limit is the root of the solubility product, $1.0 \times 10^{-5}$ mol/L, and the trace is forty million times below it.
