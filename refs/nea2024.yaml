@@ -1,0 +1,14 @@
+key: nea2024
+type: report
+title: "Appliance monitoring for energy advisers"
+authors:
+  - "Paul Rogers"
+  - "Michael Hamer"
+publisher: "National Energy Action, United Kingdom"
+year: 2024
+url: https://www.nea.org.uk/wp-content/uploads/2025/05/Appliance-monitoring-full-report-v2-2.pdf
+accessed: 2026-12-27
+open: true
+note: "Read in parts. 4.5 to 5.5 kWh for a full load in dryers that heat with a wire, 1.4 to 2.12 kWh with a heat pump."
+uses:
+  T3/10: "The energy of a dryer with a heat pump and of one without."

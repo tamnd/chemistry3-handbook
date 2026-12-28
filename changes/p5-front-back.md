@@ -1,0 +1,1 @@
+- Added: P5, the front matter and the back matter: a preface, how to use the book, the kit and the rules of the labs, a plan of eight weeks for a reader who had the subject once, a test with twelve questions and its answers, tables of numbers and laws with their conditions, the symbols, the words in plain English, and the credits.

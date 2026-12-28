@@ -34,7 +34,7 @@ Think of the skin as a liquid that stands still. Water dissolves in it a little.
 What each type of membrane holds back, on an axis in powers of ten. A filter with pores works by size. At the left end no pore is left, and the model of this section takes over. Sizes from [@wikipediareverseosmosis2026].
 :::
 
-Other membranes do have pores, and they work by size (@fig:mbr-pores-of-four-sizes). They hold back sand or germs, and salt goes through all of them.
+Other membranes do have pores, and they work by size (@fig:mbr-pores-of-four-sizes). They hold back sand or germs. Table salt goes through most of them, and the finest ones hold back only a part of it.
 
 Both walks are Fick's law with a jump at each face, as in Chapter 4. If you put all that you do not know into two numbers, two short rules are left.
 

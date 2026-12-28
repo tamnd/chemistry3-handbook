@@ -25,7 +25,7 @@ Pectin with many ester groups. *Left:* in fruit juice the chains have minus sign
 - *Acid* brings protons. A $\ce{COO-}$ that takes a proton becomes $\ce{COOH}$, and its minus sign is gone.
 - *Sugar*, a lot of it, takes water for itself. Each molecule of sucrose has eight OH groups, and they hold water that was round the chains before.
 
-Now the chains come near each other, and in some places they stay together. These places are the knots. Between them the chain is free, and in the holes of the net sits the water with its sugar. A small part of a percent of pectin can so hold a whole pot of juice in place. We call this a *gel*, and Chapter 10 is about gels of all kinds.
+Now the chains come near each other, and in some places they stay together. These places are the knots. Between them the chain is free, and in the holes of the net sits the water with its sugar. So little does it: half a percent to one percent of pectin holds a whole pot of juice in place [@wikipediapectin2026]. We call this a *gel*, and Chapter 10 is about gels of all kinds.
 
 How much acid and how much sugar? A pectin with more than half of its acids as ester sets when more than about 60 percent of the mass is sugar and other dissolved things, at a pH between 2.8 and 3.6 [@wikipediapectin2026]. This is narrow, and it is the reason why jam has a name for being difficult.
 

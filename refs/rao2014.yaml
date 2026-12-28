@@ -1,0 +1,14 @@
+key: rao2014
+type: article
+authors: ["Suhas S.P. Rao", "Miriam H. Huntley", "Neva C. Durand", "Elena K. Stamenova", "Ivan D. Bochkov", "James T. Robinson", "Adrian L. Sanborn", "Ido Machol", "Arina D. Omer", "Eric S. Lander", "Erez Lieberman Aiden"]
+title: "A 3D Map of the Human Genome at Kilobase Resolution Reveals Principles of Chromatin Looping"
+journal: "Cell"
+volume: "159"
+issue: "7"
+year: 2014
+pages: "1665-1680"
+doi: 10.1016/j.cell.2014.11.021
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "About 10,000 loops, and neighbourhoods with a middle length of 185,000 pairs."

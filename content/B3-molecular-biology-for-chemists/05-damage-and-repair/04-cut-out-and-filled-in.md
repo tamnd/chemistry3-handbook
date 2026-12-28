@@ -29,15 +29,15 @@ Notice the condition. It works only while the other strand is whole and right. A
 
 Now the hard part. A U lies *inside* the helix, between two neighbours, with its edge to its partner. An enzyme from outside sees two strands and two grooves. How can it take hold of a letter?
 
-It turns the letter out. The enzyme for U bends the strand and presses on it, and the unit swings round until its base lies in a pocket of the enzyme. Experiments with letters that shine tell that it does this actively and does not wait for a letter to fall out [@bellamy2007].
+It turns the letter out. The enzyme for U bends the strand and presses on it, and the unit swings round until its base lies in a pocket of the enzyme. Does it pull the letter out, or does it wait? Here two groups disagree. One worked with letters that shine and found that the enzyme does it actively [@bellamy2007]. The other found that a pair of T and A, or of U and A, first opens by itself with the heat. Then the enzyme catches the letter that is already out [@parker2007]. We leave the question open.
 
 ::: figure fig:dmg-turned-out {fig=b3-05-letter-turned-out width=1}
-The letter in its pocket, drawn after the entry 1EMH. Side chains of the enzyme hold the edge that tells U from C. A ring stands where T would have its methyl group. The numbers are distances in ångström, measured in the entry [@pdb1emh].
+The letter in its pocket, drawn after the entry 1EMH. Side chains of the enzyme hold the edge that tells U from C. A ring stands where T would have its methyl group. The names of the atoms are those of U; in the crystal the ring stands turned round. The numbers are distances in ångström, measured in the entry [@pdb1emh].
 :::
 
 The pocket asks two questions, and both are chemistry. *Are you C?* An asparagine holds the letter at O4 and at the hydrogen of N3. C has no oxygen at C4 and no hydrogen on N3, and it does not fit. *Are you T?* At C5 of the letter stands the ring of a tyrosine, 3.2 to 3.3 Å away. For a hydrogen there is room, and for a methyl group there is none. So the enzyme passes over all the T of the text.
 
-The crystal has a trick. In it the letter cannot be cut off, for it is tied to the sugar by a carbon atom and not by a nitrogen atom. In all else it looks like U. So the picture shows the last moment before the cut, and there it stands still.
+The crystal has a trick. In it the letter cannot be cut off, for it is tied to the sugar by a carbon atom and not by a nitrogen atom. For this its ring stands turned round, and beside the tyrosine there is an NH where U has a CH. The edge that the enzyme holds has the same groups as in U. So the picture shows the last moment before the cut, and there it stands still.
 
 ## A bigger patch {#sec:dmg-bigger-patch}
 

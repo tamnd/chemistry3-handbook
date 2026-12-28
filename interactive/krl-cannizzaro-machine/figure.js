@@ -8,7 +8,7 @@ chbFigure("krl-cannizzaro-machine", (function () {
     ["water", "nước", {H: 2, O: 16}],
     ["ammonia", "ammonia", {H: 3, N: 14}],
     ["oxygen", "oxygen", {O: 32}],
-    ["nitrogen", "nitrogen", {N: 28}],
+    ["nitrogen", "nitơ", {N: 28}],
     ["chlorine", "chlorine", {Cl: 71}],
     ["carbon monoxide", "carbon monoxide", {C: 12, O: 16}],
     ["carbon dioxide", "carbon dioxide", {C: 12, O: 32}],
@@ -49,7 +49,7 @@ chbFigure("krl-cannizzaro-machine", (function () {
       line(X0, 28, X0, 240, 'stroke="' + GREY + '" stroke-width="1"');
       ELEMENT.forEach(function (e, k) {
         var y = 78 + 32 * k, s = gas[2][e[0]];
-        words(X0 - 8, y + 16, e[1], 'text-anchor="end" ' + ink("fill", e[2]));
+        words(X0 - 8, y + 16, vi && e[0] === "N" ? "nitơ" : e[1], 'text-anchor="end" ' + ink("fill", e[2]));
         if (v.step === 0) { words(X0 + 8, y + 16, "?", ink("fill", GREY)); return; }
         if (!s) { words(X0 + 8, y + 16, vi ? "không có" : "none", ink("fill", GREY)); return; }
         bar(X0, y, s, e[2], v.step === 2 ? e[3] : 0);
@@ -57,7 +57,7 @@ chbFigure("krl-cannizzaro-machine", (function () {
         if (v.step === 2) text += " = " + t.num(s / e[3], 0) + " × " + t.num(e[3], e[3] % 1 ? 1 : 0);
         words(X0 + UNIT * s + 7, y + 16, text, ink("fill", e[2]));
       });
-      words(X0, 256, vi ? "cùng một thang đo cho mọi thanh" : "one scale for all bars", ink("fill", GREY));
+      words(X0, 256, vi ? "cùng một thang cho mọi thanh" : "one scale for all bars", ink("fill", GREY));
       return out.join("");
     },
   };

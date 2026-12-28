@@ -9,3 +9,4 @@ open: true
 note: "The Atmospheric Infrared Sounder has 2378 infrared channels from 3.74 to 15.4 micrometres. The year is the year of reading."
 uses:
   P5/13: "Which part of the spectrum the instrument measures."
+  P5/99: "The list of the data at the end of the volume."

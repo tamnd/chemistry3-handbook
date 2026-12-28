@@ -131,7 +131,7 @@ Measured: 1, 3 and 4. Calculated: 2, 5 and 7. Still argued about: 6.
 ::: solution exr:ozn-one-in-a-million
 1. Divide both sides of @eq:ozn-fast by $[\mathrm{O_3}]$ and by $k_2[\mathrm{O_2}][\mathrm{M}]$.
 2. At 40 km $[\mathrm{O_2}] = 0.2095 \times 0.83\times 10^{17} = 1.74\times 10^{16}$. The ratio is
-$$ \frac{5.3\times 10^{-4}}{9.1\times 10^{-34}\times 1.74\times 10^{16}\times 0.83\times 10^{17}} = 4.0\times 10^{-4}. $$
+$$ \frac{\qty{5.3e-4}{}}{\qty{9.1e-34}{}\times \qty{1.74e16}{}\times \qty{0.83e17}{}} = \qty{4.0e-4}{}. $$
 At 20 km the same way gives $1.7\times 10^{-4}/(1.27\times 10^{-33}\times 3.77\times 10^{17}\times 18\times 10^{17}) = 2.0\times 10^{-7}$.
 3. $6\times 10^{-6}$, or six atoms for a million ozone molecules.
 4. The second step needs a single atom. At 40 km there is one for 2500 ozone molecules, and at 20 km one for five million. So at 20 km a ClO waits for hours, and it mostly falls asleep first.

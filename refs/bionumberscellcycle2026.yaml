@@ -1,0 +1,11 @@
+key: bionumberscellcycle2026
+type: web
+title: "Cell Biology by the Numbers: How long do the different stages of the cell cycle take?"
+publisher: "BioNumbers"
+year: 2026
+url: https://book.bionumbers.org/how-long-do-the-different-stages-of-the-cell-cycle-take/
+accessed: 2026-12-27
+open: true
+note: "Read for the 20 hours of a round and the one hour in which the chromosomes are short rods."
+uses:
+  B3/03: "For how long a chromosome is a short rod."

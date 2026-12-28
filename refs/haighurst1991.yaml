@@ -1,0 +1,13 @@
+key: haighurst1991
+type: article
+authors: ["David Haig", "Laurence D. Hurst"]
+title: "A quantitative measure of error minimization in the genetic code"
+journal: "Journal of Molecular Evolution"
+volume: "33"
+year: 1991
+pages: "412-417"
+doi: 10.1007/BF02103132
+open: false
+note: "The abstract was read."
+uses:
+  B3/08: "The table compared with tables of chance."

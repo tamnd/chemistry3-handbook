@@ -12,8 +12,8 @@ No machine separates two things that are equal in all ways. Each one takes one p
 Seven ways and the difference that each one uses, against the size of what is separated. The borders are only for orientation, because the ways overlap.
 :::
 
-- *Boil and condense* uses the vapour pressure (Chapter 8).
-- *Wash* with a second liquid uses how well something dissolves (Chapter 9).
+- *Boil and condense* uses the vapour pressure (Chapter 9).
+- *Wash* with a second liquid uses how well something dissolves (Chapter 10).
 - *Grow crystals* uses that only one shape fits into the crystal (Chapter 11).
 - *Filter* uses the size of grains (Chapter 11).
 - *Settle or spin* uses the density.

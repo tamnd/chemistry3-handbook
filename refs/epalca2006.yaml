@@ -1,0 +1,13 @@
+key: epalca2006
+type: report
+title: "Life Cycle Assessment: Principles and Practice"
+authors:
+  - "Mary Ann Curran"
+publisher: "U.S. Environmental Protection Agency, EPA/600/R-06/060"
+year: 2006
+url: https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1000L86.txt
+accessed: 2026-12-27
+open: true
+note: "Written by Scientific Applications International Corporation. Read in the introduction, the history and the part on the goal."
+uses:
+  T3/10: "The history of the first accounts, and the four parts of an account."
