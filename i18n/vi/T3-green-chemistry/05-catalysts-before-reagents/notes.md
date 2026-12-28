@@ -42,7 +42,7 @@ Sắt có làm được việc của palladium không? Có nhiều sắt hơn pa
 
 ## Câu chuyện đi tiếp đến đâu
 
-Chương 6 hỏi về nhiệt của một quy trình, và ở đó chất xúc tác giúp theo một cách khác: một phản ứng bắt đầu ở nhiệt độ thấp hơn có thể cần ít nhiệt hơn. Chương 7 tìm những chất đầu đến từ cây cối, chúng mang nhiều oxygen hơn mức ta muốn và cần hydrogen. Ở Chương 10, số vòng và quá khứ của chất xúc tác trở thành một dòng trong bản tính của cả một con đường.
+Chương 6 hỏi về nhiệt của một quy trình, và ở đó chất xúc tác giúp theo một cách khác: một phản ứng bắt đầu ở nhiệt độ thấp hơn có thể cần ít nhiệt hơn. Chương 7 tìm những chất đầu đến từ cây cối, chúng mang nhiều oxygen hơn mức ta muốn và cần hydrogen. Ở Chương 10, số vòng và quá khứ của chất xúc tác trở thành một dòng trong bảng cân đối của cả một con đường.
 
 ## Các sách khác
 

@@ -57,7 +57,7 @@ Chỉ là nước thôi mà, tính làm gì? Trong mẻ của ví dụ, nước 
 ## Thứ muối kia có phải chất thải không? {#sec:cta-other-salt}
 
 ::: figure fig:cta-wrong-byproduct {fig=t3-03-error-byproduct-is-waste width=1}
-Cùng một thứ muối, một lần nằm trong thùng rác và một lần nằm trong bao có ghi giá. Phương trình không biết có gì khác. Bản tính thì biết.
+Cùng một thứ muối, một lần nằm trong thùng rác và một lần nằm trong bao có ghi giá. Phương trình không biết có gì khác. Bảng cân đối thì biết.
 :::
 
 "Sản phẩm phụ" là chữ của hoá học: một chất thứ hai trong phương trình. "Chất thải" là chữ của sân nhà máy: một thứ không ai lấy. Hai điều ấy thường đi với nhau, nhưng không phải lúc nào cũng thế (@sec:cta-same-salt). Vì vậy một báo cáo nên ghi đã bán được bao nhiêu tấn, chứ không ghi *có thể* bán được bao nhiêu.

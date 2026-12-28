@@ -21,7 +21,7 @@ Cùng một thứ hơi, cùng một độ nóng, mà ở đầu kia ra hai thứ
 Từ một chỗ bắt đầu, hai con đường dẫn đến hai sản phẩm. Chất xúc tác làm một trong hai ngọn đồi thấp xuống. Phía ấy đi nhiều hơn bao nhiêu, điều đó tuỳ vào *hiệu* của hai độ cao.
 :::
 
-Hãy nhìn hình và tạm quên các độ cao. Điều gì quyết định hỗn hợp đi ra? Không phải ngọn đồi thấp đến đâu. Mà là nó thấp hơn ngọn bên cạnh bao nhiêu. Một chất xúc tác hạ cả hai ngọn đồi xuống bằng nhau thì nhanh, nhưng nó không chọn gì cả.
+Hãy nhìn hình và tạm quên các độ cao. Điều gì quyết định hỗn hợp đi ra? Không phải ngọn đồi thấp đến đâu. Mà là nó thấp hơn ngọn bên cạnh bao nhiêu. Một chất xúc tác hạ cả hai ngọn đồi đi cùng một đoạn thì nhanh, nhưng nó không chọn gì cả.
 
 Phần của chất đầu đã phản ứng mà trở thành sản phẩm *mong muốn* là *độ chọn lọc*, $S$. Trong 10 phân tử phản ứng, 9 phân tử đi đúng đường: $S = 0{,}9$. Đó là một con số khác với độ chuyển hoá, con số nói bao nhiêu phân tử đã phản ứng.
 
@@ -67,7 +67,7 @@ Lấy $P = 100$ và $k = 5$, hai con số tròn. Nhóm đang ở $L_m = 0{,}5$ p
 Hai vùng trên một tấm bản đồ. Trên đường ranh, hai đống nặng bằng nhau. Trên màn hình, bạn dịch độ chọn lọc và lượng xúc tác rồi xem nửa nào tiết kiệm hơn.
 :::
 
-"Bớt chất xúc tác đi!" là lời kêu gọi tốt khi chất xúc tác là đống lớn hơn. Nhiều khi không phải thế. Ai tiết kiệm một nửa kim loại mà đổi lại mất ba điểm chọn lọc thì có thể đã *thêm* vào đống chất thải. Trong ví dụ của chúng ta ở $S = 0{,}90$, bớt ba điểm thêm 0,23 kg, còn một nửa chất xúc tác tiết kiệm 0,25 kg. Cả năm làm việc gần như bằng không.
+"Bớt chất xúc tác đi!" là lời kêu gọi tốt khi chất xúc tác là đống lớn hơn. Nhiều khi không phải thế. Ai tiết kiệm một nửa kim loại mà đổi lại mất ba điểm chọn lọc thì có thể đã *thêm* vào đống chất thải. Trong ví dụ của chúng ta ở $S = 0{,}90$, bớt ba điểm thêm 0,23 kg, còn một nửa chất xúc tác tiết kiệm 0,25 kg. Cả năm làm việc gần như uổng công.
 
 ::: check chk:cbr-choose (Tự kiểm tra)
 1. Bao nhiêu kilôgam sản phẩm phụ đi kèm một kilôgam sản phẩm khi độ chọn lọc là 0,75? Còn khi là 0,995?

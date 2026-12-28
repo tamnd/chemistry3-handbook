@@ -46,7 +46,7 @@ Khi một báo cáo hay một tấm áp phích đưa cho bạn xem một trong n
 
 1. *Đó là con số nào?* Hiệu suất, mức tiết kiệm nguyên tử, E và PMI trả lời bốn câu hỏi.
 2. *Đã tính những gì?* Dung môi, nước, các sản phẩm phụ đem bán.
-3. *Từ cổng nào đến cổng nào?* Bản tính bắt đầu từ những thứ lấy trong lòng đất, hay từ một sản phẩm do người khác làm ra?
+3. *Từ cổng nào đến cổng nào?* Bảng cân đối bắt đầu từ những thứ lấy trong lòng đất, hay từ một sản phẩm do người khác làm ra?
 4. *Làm sao bạn biết con số ấy?* Tính từ một phương trình, cân trong một chiếc bình, hay cộng lại cả một năm trong một nhà máy?
 5. *Nó không thấy gì?* Chất độc, nhiệt, đất đai, và những người làm việc ở đó.
 
