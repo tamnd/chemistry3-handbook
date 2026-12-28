@@ -517,7 +517,7 @@
   term:
     en: chemiosmosis
     vi: hoá thẩm
-  home: B2/11-mitchell-and-the-turning-enzyme
+  home: B2/11-mitchell-and-the-turning-enzyme/01-no-molecule-in-between
   prerequisites: [proton-pump]
 - id: proton-motive-force
   term:
@@ -525,7 +525,7 @@
     vi: lực đẩy proton
   forms:
     en: [proton motive forces]
-  home: B2/11-mitchell-and-the-turning-enzyme
+  home: B2/11-mitchell-and-the-turning-enzyme/02-one-force-two-parts
   prerequisites: [proton-pump, membrane-potential, ph]
 - id: atp-synthase
   term:
@@ -533,7 +533,7 @@
     vi: ATP synthase
   forms:
     en: [ATP synthases]
-  home: B2/11-mitchell-and-the-turning-enzyme
+  home: B2/11-mitchell-and-the-turning-enzyme/03-a-wheel-with-teeth
   prerequisites: [proton-motive-force, atp]
 - id: p-o-ratio
   term:
@@ -541,13 +541,13 @@
     vi: tỉ số P/O
   forms:
     en: [P/O ratios]
-  home: B2/11-mitchell-and-the-turning-enzyme
+  home: B2/11-mitchell-and-the-turning-enzyme/04-teeth-and-thirds
   prerequisites: [atp-synthase]
 - id: uncoupling
   term:
     en: uncoupling
     vi: sự tách rời hai quá trình
-  home: B2/11-mitchell-and-the-turning-enzyme
+  home: B2/11-mitchell-and-the-turning-enzyme/05-heat-on-purpose
   prerequisites: [proton-motive-force]
 - id: chlorophyll
   term:

@@ -29,7 +29,7 @@ One star is a first step. Two stars need two ideas, or a graph. Three stars can 
 
 - *(a)* Somebody gives a little oxygen to mitochondria without it. The water outside becomes more acidic for a moment.
 - *(b)* Green sacs make ATP in the dark after a step from acid to basic water.
-- *(c)* Mitochondria are torn into open pieces. They still burn food, and they make no ATP.
+- *(c)* A thought: mitochondria are torn into open pieces. They still burn food, and they make no ATP.
 - *(d)* Mitochondria with a protein that lets H⁺ through burn more food than others and make less ATP.
 :::
 
