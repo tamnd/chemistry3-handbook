@@ -105,7 +105,7 @@ Cho @chk:alc-which-metal. Đường cong là của vàng pha bạc. Mỗi điể
 
 ## Khi phép thử thất bại {#sec:alc-fails}
 
-Một phép thử tốt đến đâu là tuỳ những thứ có thể lừa được nó. Với khối lượng riêng của vàng, có một thứ mà al-Khazini không thể biết, vì thế giới của ông chưa có nó. Tungsten là một kim loại màu xám. Khối lượng riêng của nó là 19,3 g/cm³ [@robie1995].
+Một phép thử tốt đến đâu là tuỳ những thứ có thể lừa được nó. Với khối lượng riêng của vàng, có một thứ mà al-Khazini không thể biết, vì thế giới của ông chưa có nó. Tungsten (vonfram) là một kim loại màu xám. Khối lượng riêng của nó là 19,3 g/cm³ [@robie1995].
 
 ::: example ex:alc-tungsten (Một thỏi có ruột xám)
 Một thỏi nhỏ 100,0 g trông như vàng. Trong nước, nó cho 5,18 cm³. Bạn nói gì?
@@ -134,7 +134,7 @@ Bốn phép thử, từ nhanh đến chậm, và mỗi phép thử nói được
 :::
 
 ::: example ex:alc-coin (Đồng xu trên sợi dây)
-Đồng năm xu của Hoa Kỳ có khối lượng 5,00 g. Luật nói nó gồm ba phần đồng và một phần nickel [@usc5112]. Một cái cân có vạch 0,01 g cho 0,56 g với phần nước. Bạn có phân biệt được đồng xu này với một đồng xu bằng đồng thau và với một đồng xu bằng đồng tinh khiết không?
+Đồng năm xu của Hoa Kỳ có khối lượng 5,00 g. Luật nói nó gồm ba phần đồng và một phần nickel (niken) [@usc5112]. Một cái cân có vạch 0,01 g cho 0,56 g với phần nước. Bạn có phân biệt được đồng xu này với một đồng xu bằng đồng thau và với một đồng xu bằng đồng tinh khiết không?
 
 *Giá trị tốt nhất.* $5{,}00/0{,}56 = 8{,}9$ g/cm³.
 

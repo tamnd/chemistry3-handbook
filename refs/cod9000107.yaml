@@ -9,3 +9,4 @@ open: true
 note: "From B. J. Skinner, American Mineralogist 46, 1961, pages 1399 to 1411. A cube of 540.93 pm."
 uses:
   M2/01: "The edge of the cube and the number of formula units; the density was computed from them."
+  M2/04: "The distance from zinc to sulfur in sphalerite."

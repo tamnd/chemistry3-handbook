@@ -1,0 +1,11 @@
+key: cod9008213
+type: web
+title: "Crystallography Open Database, entry 9008213: anatase, TiO2"
+publisher: Crystallography Open Database
+year: 1972
+url: https://www.crystallography.net/cod/9008213.html
+accessed: 2026-12-28
+open: true
+note: "From M. Horn, C. F. Schwerdtfeger and E. P. Meagher, Zeitschrift für Kristallographie 136, 1972, pages 273 to 281, at 25 degrees Celsius. Tetragonal, 378.42 and 951.46 pm, four formula units."
+uses:
+  M2/04: "Four titanium neighbours at 303.9 pm over shared edges, and the density of 3.89 g/cm3."

@@ -16,7 +16,7 @@ Hãy cho chúng bắt đầu ở cùng một đầu. Cách này gọi là *chả
 Hai dòng bằng nhau, 60 và 20 °C, dọc theo cùng một bức vách. Trái: chúng xuất phát cùng nhau và gặp nhau ở 40 °C. Phải: chúng chạy ngược chiều, và dòng lạnh đi ra còn ấm hơn dòng nóng lúc đi ra. Tính cho một bức vách có ba đơn vị truyền (@sec:hxr-units).
 :::
 
-Đó là mức giữa mà ai cũng chờ đợi. Nửa trái của @fig:hxr-two-ways-through-one-pipe cho thấy nó. Vách dài hơn cũng chẳng giúp gì, vì những mét cuối không còn độ chênh nào.
+Đó là mức giữa mà ai cũng nghĩ đến. Nửa trái của @fig:hxr-two-ways-through-one-pipe cho thấy điều này. Vách dài hơn cũng chẳng giúp gì, vì những mét cuối không còn độ chênh nào.
 
 ## Ngược chiều {#sec:hxr-against}
 
@@ -36,15 +36,15 @@ Hãy đi theo nước lạnh. Lúc vào, nó gặp thứ nước nóng đã gầ
 Hai nhiệt độ dọc theo vách, cho cả hai cách chạy. Trên màn hình, một thanh trượt thay đổi diện tích vách và một thanh thay đổi lưu lượng nước lạnh. Hãy tìm một cách đặt để dòng cùng chiều thắng. Do tính ra.
 :::
 
-## Độ chênh còn sống {#sec:hxr-step}
+## Độ chênh không tắt {#sec:hxr-step}
 
 Vì sao đổi chiều lại thay đổi nhiều đến thế? Hãy chỉ nhìn độ chênh, bỏ các nhiệt độ đi (@fig:hxr-step-stays-alive).
 
 ::: figure fig:hxr-step-stays-alive {fig=t2-07-step-stays-alive width=1}
-Độ chênh giữa hai dòng dọc theo vách, cho cùng hai dòng ấy và cùng bức vách ấy. Khi cùng chiều, nó bắt đầu ở 40 K rồi chết dần. Khi ngược chiều, chỗ nào nó cũng là 10 K. Do tính ra.
+Độ chênh giữa hai dòng dọc theo vách, cho cùng hai dòng ấy và cùng bức vách ấy. Khi cùng chiều, độ chênh bắt đầu ở 40 K rồi tắt dần. Khi ngược chiều, chỗ nào cũng là 10 K. Do tính ra.
 :::
 
-Khi cùng chiều, mét đầu tiên làm gần hết công việc, còn mét cuối chỉ là thép. Khi ngược chiều, mét nào cũng làm việc như nhau. Độ chênh nhỏ, nhưng nó có mặt từ đầu này đến đầu kia. Hình ảnh này sẽ trở lại trong nhiều chương. *Đừng tiêu hết cả độ chênh một lúc. Hãy trải nó ra.*
+Khi cùng chiều, mét đầu tiên làm gần hết công việc, còn mét cuối chỉ là thép. Khi ngược chiều, mét nào cũng làm việc như nhau. Độ chênh nhỏ, nhưng từ đầu này đến đầu kia chỗ nào cũng có. Hình ảnh này sẽ trở lại trong nhiều chương. *Đừng tiêu hết cả độ chênh một lúc. Hãy trải nó ra.*
 
 ::: example ex:hxr-dairy (Ai trả tiền cho sữa nóng?)
 Trong một nhà máy, mỗi giây có một kilôgam sữa đi từ 4 lên 74 °C. Nhiệt dung của sữa vào khoảng 3,9 kJ/(kg K). Nhà máy phải mua bao nhiêu nhiệt, nếu 80, 90 hay 95 % nhiệt quay về từ sữa nóng?
@@ -62,7 +62,7 @@ Trong một nhà máy, mỗi giây có một kilôgam sữa đi từ 4 lên 74 �
 | 90 % | 27 | 7 |
 | 95 % | 14 | 3,5 |
 
-*Nhìn lại.* Thứ mà nhà máy mua chính là độ chênh, nhân với 3,9 kW/K. Độ chênh còn một nửa thì hoá đơn còn một nửa. Nhưng sức đẩy của nhiệt cũng còn một nửa, nên các tấm phải lớn hơn. Lớn hơn bao nhiêu thì @sec:hxr-units sẽ nói. Sữa nóng đi ra với 11 °C chứ không phải 4 °C, nên nhà máy mua cũng 27 kW ấy lần thứ hai, dưới dạng lạnh.
+*Nhìn lại.* Thứ mà nhà máy mua chính là độ chênh, nhân với 3,9 kW/K. Độ chênh còn một nửa thì hoá đơn còn một nửa. Nhưng sức đẩy của nhiệt cũng còn một nửa, nên các tấm phải lớn hơn. Lớn hơn bao nhiêu thì @sec:hxr-units sẽ nói. Sữa nóng đi ra với 11 °C chứ không phải 4 °C, nên nhà máy còn phải mua 27 kW ấy thêm một lần nữa, dưới dạng lạnh.
 :::
 
 Đây là các con số cho một cỗ máy có đồng hồ đo và có quy định của nó. Một nhà máy giữ sữa ở 72 đến 75 °C trong 15 đến 20 giây [@tetrapakheat2026]. Các con số của chương này không nói gì về việc xử lí sữa ở nhà.

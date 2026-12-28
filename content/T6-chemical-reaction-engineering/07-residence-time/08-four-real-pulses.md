@@ -21,7 +21,7 @@ You need a pencil, a ruler, squared paper and a pocket calculator, and an hour. 
 | 1.4 | 973 mL | 0.60 L/min | small, 26 mm | 100 |
 | 2.1 | 973 mL | 0.60 L/min | large, 50 mm | 100 |
 
-*The records.* The time is in seconds, and the salt in grams per litre. We chose fourteen or fifteen of the readings of each test, turned the conductivity into salt with the slope of the authors, and took the first reading in clear water as zero.
+*The records.* The time is in seconds, and the salt in grams per litre. We chose thirteen or fourteen of the readings of each test, turned the conductivity into salt with the slope of the authors, and took the first reading in clear water as zero.
 
 <!-- chb:allow H003 four measured records, for the pencil -->
 | $t$, 1.1 | $c$ | $t$, 1.3 | $c$ | $t$, 1.4 | $c$ | $t$, 2.1 | $c$ |
@@ -67,7 +67,7 @@ You need a pencil, a ruler, squared paper and a pocket calculator, and an hour. 
 
 **Can the meter be the reason?** Suppose the true flow was larger by one factor, the same for all. The factor that repairs the salt of test 1.1 is 2.4, and it repairs the mean as well. In tests 1.3 and 1.4 a factor of two repairs the salt and spoils the mean, because it makes the mean twice as long as the space time. So one wrong meter cannot explain all four.
 
-**The stirrer.** Tests 1.4 and 2.1 differ in nothing but the stirrer. With the large one the first peak is lower, and more of the salt is found. This fits the idea that heavy salt water lay on the floor of the vessel and that the small stirrer did not lift it. *Fits* is not *proves*. To prove it one would look at the floor, or pour in a tracer that is not heavier than water.
+**The stirrer.** Tests 1.4 and 2.1 differ in nothing but the stirrer. With the large one the first peak is lower, and more of the salt is found. This fits the idea that heavy salt water sank and that the small stirrer did not lift it. The outlet lies at the base of the vessel [@bangert2026], so sunken salt runs out early and makes the high first peak. It does not tell us where the missing salt went. *Fits* is not *proves*. To prove it one would look at the floor, or pour in a tracer that is not heavier than water.
 
 **Our verdict.** We believe 2.1 most and 1.1 least. Others can have another order, if they give a reason. But nobody should take $N$ from test 1.4 and write "our vessel is like two tanks", as long as half of the salt is missing.
 
@@ -75,6 +75,8 @@ You need a pencil, a ruler, squared paper and a pocket calculator, and an hour. 
 
 *Move the zero.* The straight line of the authors calls a reading zero that lies a little higher than our clear water. For test 1.4 this takes 0.22 g/L off each value. What is left below zero counts as zero. Do the sums again.
 
-You find 39 percent of the salt in place of 48, a mean of 73 seconds in place of 92, and $N = 2.9$ in place of 1.8. The change is smaller than the thickness of a pencil line in your drawing, and "two tanks" became "three tanks". This is why a report must say what it called zero.
+You find 39 percent of the salt in place of 48, a mean of 73 seconds in place of 92, and $N = 2.9$ in place of 1.8. In your drawing the whole curve moves down by a millimetre or two, and "two tanks" became "three tanks". This is why a report must say what it called zero.
+
+*Bend the line.* The authors tested the probe at seventeen known strengths, and those points do not lie on one straight line. In weak salt water the reading climbs faster. We put the readings between the two nearest points in place of the line. Then the salt found falls to 36, 45, 41 and 55 percent, and the means get shorter by 4 to 8 percent. So still less salt is found, and the order of the four tests stays.
 
 *What we did not check.* We do not have the vessel. We do not know how far the flow meter was wrong on these days. Each test was done once, so nobody can say how much a second pulse would differ from the first. And our explanation with the floor is a guess.

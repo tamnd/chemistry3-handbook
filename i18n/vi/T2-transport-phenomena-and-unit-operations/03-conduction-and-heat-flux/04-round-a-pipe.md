@@ -29,7 +29,7 @@ $$ \mathrm dT = -\frac{\dot Q}{2\pi\lambda L}\,\frac{\mathrm dr}{r} . $$
 Cộng tất cả các độ giảm nhỏ này từ $r_1$ đến $r_2$. Diện tích dưới đường $1/r$ là $\ln(r_2/r_1)$ (@eq:are-log). Vậy $T_1 - T_2 = \dot Q\,\ln(r_2/r_1)/(2\pi\lambda L)$, và đó là điều phải chứng minh.
 :::
 
-Logarit nói rằng chỉ *tỉ số* của hai bán kính là đáng kể. Từ 1 cm đến 2 cm, lớp xốp giữ được nhiều bằng từ 2 cm đến 4 cm. Ở bước thứ hai, bạn cần lớp dày gấp đôi và tốn xốp gấp ba (@fig:cdc-profile-in-a-shell).
+Logarit nói rằng chỉ *tỉ số* của hai bán kính là quan trọng. Từ 1 cm đến 2 cm, lớp xốp giữ được nhiều bằng từ 2 cm đến 4 cm. Ở bước thứ hai, bạn cần lớp dày gấp đôi và tốn xốp gấp ba (@fig:cdc-profile-in-a-shell).
 
 ::: figure fig:cdc-profile-in-a-shell {fig=t2-03-profile-in-a-shell width=1}
 Nhiệt độ trong một lớp phẳng và trong một lớp áo tròn dày bằng nó. Lớp phẳng có một đường thẳng, lớp tròn có một đường cong dốc ở phía trong. Do tính ra.

@@ -34,7 +34,7 @@ Some students have a parent who works in a plant of this kind, and in a town wit
 
 ## Where it goes
 
-Chapter 14 comes back to neighbours, and asks what they must know from each other when something leaks. Volume T8 finds the best way to pass heat along inside one plant, Volume T20 catches carbon dioxide, and Volume E7 tells what it does in the air. The two carbons of hydrogen were in Chapter 3 (@sec:rfm-two-carbons), and the plants that you used as bricks here have their own chapters from 2 to 12.
+Chapter 14 comes back to neighbours, and asks what they must know from each other when something leaks. Volume T8 finds the best way to pass heat along inside one plant, Volume T21 catches carbon dioxide, and Volume E5 tells what it does in the air. The two carbons of hydrogen were in Chapter 3 (@sec:rfm-two-carbons), and the plants that you used as bricks here have their own chapters from 2 to 12.
 
 ## Talk about it
 

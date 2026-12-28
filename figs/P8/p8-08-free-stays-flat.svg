@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p8-08-free-stays-flat from figs/P8/p8-08-free-stays-flat.py, function flat; fig:mcl-free-stays-flat -->
-<metadata id="m3-figure">{"name": "p8-08-free-stays-flat", "source": "figs/P8/p8-08-free-stays-flat.py", "function": "flat", "labels": ["fig:mcl-free-stays-flat"], "sha256": "36d9cc32d0b03294a1e979cdca4b41ea8113fbb9fceceb9d4a56718c7b9ba20d", "kind": "graph", "alt": "A graph against all the soap from 0 to 40 millimoles per litre. The line for single molecules rises to 8 and then stays level. The line for soap in balls lies at zero up to 8 and then rises to 32. A dashed line for a head with a charge rises to 8.2 and then falls slowly to 5.2."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-free-stays-flat", "source": "figs/P8/p8-08-free-stays-flat.py", "function": "flat", "labels": ["fig:mcl-free-stays-flat"], "sha256": "ebebbde6d2583fa5600a50df68c243f88eb75e7298b0daa312451d27f684a0f4", "kind": "graph", "alt": "A graph against all the soap from 0 to 40 millimoles per litre. The line for single molecules rises to 8 and then stays level. The line for soap in balls lies at zero up to 8 and then rises to 32. A dashed line for a head with a charge rises to 8.2 and then falls slowly to 5.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

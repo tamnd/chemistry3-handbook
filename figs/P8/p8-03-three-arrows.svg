@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-03-three-arrows from figs/P8/p8-03-three-arrows.py, function three_arrows; fig:wtn-three-arrows -->
-<metadata id="m3-figure">{"name": "p8-03-three-arrows", "source": "figs/P8/p8-03-three-arrows.py", "function": "three_arrows", "labels": ["fig:wtn-three-arrows"], "sha256": "953195636414c17e246daa280c28db3a361b3dde6ba3adb53540bb469a868fc2", "kind": "drawing", "alt": "The rim of a drop on acrylic glass, enlarged. From the rim an arrow of 41 goes to the left along the dry floor, an arrow of 25 goes to the right along the covered floor, and an arrow of 72.5 goes up along the surface of the water at 77.6 degrees. The part of the last arrow along the floor is 15.6."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-three-arrows", "source": "figs/P8/p8-03-three-arrows.py", "function": "three_arrows", "labels": ["fig:wtn-three-arrows"], "sha256": "b703bb341628ce2047f1fbd93b029a7069189608d9a378e8fe2b8f247cc27f3e", "kind": "drawing", "alt": "The rim of a drop on acrylic glass, enlarged. From the rim an arrow of 41 goes to the left along the dry floor, an arrow of 25 goes to the right along the covered floor, and an arrow of 72.5 goes up along the surface of the water at 77.6 degrees. The part of the last arrow along the floor is 15.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

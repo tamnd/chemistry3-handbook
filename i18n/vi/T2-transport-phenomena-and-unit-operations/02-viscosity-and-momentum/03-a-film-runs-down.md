@@ -41,7 +41,7 @@ và trung bình là 0,072 m/s. Màng dày bằng một nửa chỉ có một ph�
 *Nhìn lại.* Màng 0,1 mm có tốc độ bằng một phần trăm, mỗi giây 1 mm ở mặt thoáng. Màng mỏng tự giữ lấy mình. Đây là nửa đầu của câu trả lời cho chuyện cái thìa.
 :::
 
-Cũng công thức ấy có dùng cho nước được không? Với 1 mm nước, nó cho 4,9 m/s. Thay số vào thì dễ, nhưng công thức chỉ đúng với dòng chảy êm, mà màng nước như thế thì không êm. Ở @sec:vsc-reynolds, bạn sẽ có một phép thử nói cho bạn biết điều ấy trước khi dùng công thức.
+Công thức ấy có dùng cho nước được không? Với 1 mm nước, nó cho 4,9 m/s. Thay số vào thì dễ, nhưng công thức chỉ đúng với dòng chảy êm, mà màng nước như thế thì không êm. Ở @sec:vsc-reynolds, bạn sẽ có một phép thử nói cho bạn biết điều ấy trước khi dùng công thức.
 
 ## Vì sao chút cuối cùng dường như chẳng bao giờ đi hẳn {#sec:vsc-drain}
 

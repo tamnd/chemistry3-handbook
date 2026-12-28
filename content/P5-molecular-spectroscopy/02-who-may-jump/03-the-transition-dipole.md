@@ -84,17 +84,17 @@ $A_{ul}$ is the chance in each second that the upper state $u$ falls to the lowe
 :::
 
 For work with numbers put the wavenumber in cm⁻¹ and the dipole in debye. Then
-$$ A_{ul} = 3.136\times10^{-7}\;\mathrm{s^{-1}} \times \left(\frac{\mu_{ul}}{\mathrm D}\right)^2 \left(\frac{\tilde\nu}{\mathrm{cm^{-1}}}\right)^3. $$ {#eq:jmp-handy}
+$$ A_{ul} = \qty{3.136e-7}{}\;\mathrm{s^{-1}} \times \left(\frac{\mu_{ul}}{\mathrm D}\right)^2 \left(\frac{\tilde\nu}{\mathrm{cm^{-1}}}\right)^3. $$ {#eq:jmp-handy}
 
 ::: example ex:jmp-life-of-a-shake (The life of a shake)
 Hydrogen chloride falls from its first shaking level to the lowest one with 2886 cm⁻¹ and 0.072 D. Then
-$$ A = 3.136\times10^{-7} \cdot 0.072^2 \cdot 2886^3 = \qty{39}{s^{-1}}, $$
+$$ A = \qty{3.136e-7}{} \cdot \qty{0.072}{}^2 \cdot 2886^3 = \qty{39}{s^{-1}}, $$
 and the life is 26 ms. *Look back.* Is this long? The bond shakes once in 11.6 fs. So the molecule shakes about two million million times before its light goes out. In a real gas it hits another molecule long before, and gives its energy away without light.
 :::
 
 ::: example ex:jmp-life-of-lyman (The life of an electron up high)
 A hydrogen atom falls from 2p to 1s with light of 121.567 nm, which is 82,259 cm⁻¹. The integral with the two functions gives 0.745 of a Bohr radius, or 1.893 D. So
-$$ A = 3.136\times10^{-7} \cdot 1.893^2 \cdot 82{,}259^3 = \qty{6.26e8}{s^{-1}}, $$
+$$ A = \qty{3.136e-7}{} \cdot \qty{1.893}{}^2 \cdot \qty{82259}{}^3 = \qty{6.26e8}{s^{-1}}, $$
 and the life is 1.60 ns.
 :::
 
@@ -112,7 +112,7 @@ Between the shake and the electron there is a factor of 16 million in the life. 
 
 ::: example ex:jmp-nu-cubed (The same dipole in two regions)
 Give a molecule 1 D for a turning jump at 3.8 cm⁻¹ and 1 D for a jump of an electron at 25,000 cm⁻¹. The rates differ by
-$$ \left(\frac{25{,}000}{3.8}\right)^3 = 2.8\times10^{11}. $$
+$$ \left(\frac{\qty{25000}{}}{\qty{3.8}{}}\right)^3 = \qty{2.8e11}{}. $$
 The turning molecule would wait 16 hours, and the electron 0.2 µs.
 :::
 
@@ -141,8 +141,8 @@ For the question. The heights of the levels are drawn to scale, and the numbers 
 ## From the area to the dipole {#sec:jmp-area}
 
 For the way up one measures how much light is gone. Chapter 1 gave each molecule a target for the light, in cm². Add up the target over the whole line, along the axis in cm⁻¹, and you have the *area of the line*, in cm² times cm⁻¹, which is cm. It is a property of the molecule, and not of the tube. For a gas with nearly all molecules in the lower state,
-$$ \text{area} = \frac{2\pi^2\tilde\nu}{3\varepsilon_0hc}\,\lvert\mu_{ul}\rvert^2 = 4.162\times10^{-19}\;\mathrm{cm} \times \frac{\tilde\nu}{\mathrm{cm^{-1}}}\left(\frac{\mu_{ul}}{\mathrm D}\right)^2. $$ {#eq:jmp-area}
+$$ \text{area} = \frac{2\pi^2\tilde\nu}{3\varepsilon_0hc}\,\lvert\mu_{ul}\rvert^2 = \qty{4.162e-19}{}\;\mathrm{cm} \times \frac{\tilde\nu}{\mathrm{cm^{-1}}}\left(\frac{\mu_{ul}}{\mathrm D}\right)^2. $$ {#eq:jmp-area}
 
 Here is the third again, for the directions, and here is the square. The formula is a bridge with two directions. Theory comes from the right with a dipole and says how dark a line will be. A measurement comes from the left. The shaking band of carbon monoxide has the area 1.032 × 10⁻¹⁷ cm at 2143 cm⁻¹ [@exomolco]. So its transition dipole is
-$$ \mu = \sqrt{\frac{1.032\times10^{-17}}{4.162\times10^{-19} \cdot 2143}}\;\mathrm D = 0.108\;\mathrm D. $$
+$$ \mu = \sqrt{\frac{\qty{1.032e-17}{}}{\qty{4.162e-19}{} \cdot 2143}}\;\mathrm D = \qty{0.108}{}\;\mathrm D. $$
 For hydrogen chloride the same sum gives 0.072 D from 6.27 × 10⁻¹⁸ cm at 2886 cm⁻¹ [@exomolhcl]. So the first table of this chapter was a table of two transition dipoles, in disguise.

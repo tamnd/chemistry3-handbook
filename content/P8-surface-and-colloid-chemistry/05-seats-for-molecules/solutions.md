@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:sts-stay
 1. The carbon dioxide is absorbed, because it is in the whole volume of the drink. The smell is adsorbed on the fibres.
-2. 0.35 ms. At 1 bar it is 3.44 ns, and the pressure is $10^5$ times smaller.
+2. 0.35 ms. At 1 bar it is 3.47 ns, and the pressure is $10^5$ times smaller.
 3. Fewer molecules sit on the seats, because each one stays for a shorter time. The pressure rises for two reasons: the gas is warmer, and there is more of it.
 :::
 
@@ -143,10 +143,10 @@ Neither the hold nor the temperature decides. Their ratio does. The weakest hold
 :::
 
 ::: solution exr:sts-clean-surface
-*(a)* Four hours are 14,400 s. If only one of a hundred seats is hit in this time, one seat waits 100 times as long for its hit, $1.44 \times 10^6$ s. In @ex:sts-hits it waits 3.44 ns at $10^5$ Pa. The waiting time goes with $1/p$, so
+*(a)* Four hours are 14,400 s. If only one of a hundred seats is hit in this time, one seat waits 100 times as long for its hit, $1.44 \times 10^6$ s. In @ex:sts-hits it waits 3.47 ns at $10^5$ Pa. The waiting time goes with $1/p$, so
 
 $$
-p = 10^5\ \mathrm{Pa} \times \frac{3.44 \times 10^{-9}}{1.44 \times 10^{6}} = 2.4 \times 10^{-10}\ \mathrm{Pa}.
+p = 10^5\ \mathrm{Pa} \times \frac{3.47 \times 10^{-9}}{1.44 \times 10^{6}} = 2.4 \times 10^{-10}\ \mathrm{Pa}.
 $$
 
 *(b)* A hundred times more, $2.4 \times 10^{-8}$ Pa.
@@ -295,5 +295,5 @@ Cover the zero line with a pencil, and ask whether you could guess the next poin
 
 *(d)* For example. A: "From 0.5 to 10 bar the law of Langmuir describes the points within 0.3 mmol/g." B: "The law of Langmuir does not describe this solid. The rest has an order and reaches 0.7 mmol/g." C: "Up to 6 bar the law describes the points within 0.1 mmol/g. Above this the uptake falls below it, and we do not know why."
 
-*(e)* $R^2$ adds up the squares and forgets where they were. In C most of the points are near the line, and so the sum is small. The interesting fact is in the last five.
+*(e)* $R^2$ adds up the squares and forgets where they were. In C most of the points are near the line, and so the sum is small. The interesting fact is in the last four.
 :::

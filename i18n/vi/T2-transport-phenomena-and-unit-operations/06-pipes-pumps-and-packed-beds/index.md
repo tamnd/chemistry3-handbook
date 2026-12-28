@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:pum-opening-tenth-floor {fig=t2-06-opening-tenth-floor width=1}
-Một ngôi nhà cắt đôi, tầng nào cũng có một áp kế. Các con số, cao hơn áp suất không khí, được tính cho một ống 15 mm. Có người ở tầng mười mở vòi, và mọi kim đều nhúc nhích.
+Một ngôi nhà cắt đôi, tầng nào cũng có một áp kế. Các con số cho biết áp suất trong ống cao hơn không khí bao nhiêu, tính cho một ống 15 mm. Có người ở tầng mười mở vòi, và mọi kim đều nhúc nhích.
 :::
 
 Bạn mở vòi ở tầng mười, và nước chảy ra. Nước đã leo lên ba mươi mét. Không ai trong nhà gánh nó lên, và dưới tầng hầm không có bơm. Vậy ai trả tiền cho quãng đường ấy?

@@ -6,7 +6,7 @@ H = 2.6
 
 
 @figure("t4-11-two-halves", size=(FULL, H), kind="structure",
-        alt="Left: a benzene ring on a green card with the words left half. Right: two joined rings on a blue card with the words right half. Between them on a yellow card two nitrogen atoms with a double bond, the azo bridge. Below, an arrow for the row over the whole molecule.")
+        alt="Left: a benzene ring on a green card with the words left half. Right: two joined rings on a blue card with the words right half. Between them on a violet card two nitrogen atoms with a double bond, the azo bridge. Below, an arrow for the row over the whole molecule.")
 def draw(c):
     page(c, FULL, H)
     y = 4.2

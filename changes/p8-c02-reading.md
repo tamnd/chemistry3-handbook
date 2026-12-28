@@ -1,0 +1,1 @@
+- Fixed: P8 Chapter 2 has the right amount of salt in the solution on a drop of brine, the sign of the contact angle that the volume uses, and one number for the ice under a skate. P8 Chapter 3 points to the pressure behind a curved surface in Chapter 2. A caption in P8 Chapter 8 no longer says that most of a little soap sits at the surface.

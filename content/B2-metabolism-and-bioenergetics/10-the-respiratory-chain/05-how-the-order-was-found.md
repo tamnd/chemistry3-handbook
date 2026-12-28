@@ -64,7 +64,7 @@ Read @fig:rsp-oxygen-pulse from the left.
 - Then for a while nothing changes: a *steady run*. The nearer to oxygen, the emptier is the carrier.
 - At about 9 the oxygen is used up. Now the carriers fill again. And who is full first? Again the last haem! It can no longer give, and its neighbours still push.
 
-Did you guess this second half? Many think of a tube that is filled from the front. But a chain of carriers is not a tube. When the end is closed, the electrons pile up at the end, as cars do before a red light.
+Did you guess this second half? It is an easy slip to think of a tube that is filled from the front. But a chain of carriers is not a tube. When the end is closed, the electrons pile up at the end, as cars do before a red light.
 
 In the 1940s and 1950s Britton Chance made instruments that could follow such changes in a fraction of a second. He mixed two streams of liquid and looked at the light behind the mixing place [@wikipediachance2026]. With a tool like this one can watch a pulse of oxygen run through a chain. We have not opened his first papers, and the notes say so.
 

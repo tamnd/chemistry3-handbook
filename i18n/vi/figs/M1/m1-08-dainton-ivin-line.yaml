@@ -1,0 +1,5 @@
+"A straight line that falls from 12.5 at the side axis to minus 15.7 at 3.35 on the lower scale, which is 1000 divided by the temperature. It crosses zero at 1.49, which is 673 kelvin. A small triangle shows the slope.": "Một đường thẳng đi xuống từ 12,5 ở trục đứng đến trừ 15,7 ở 3,35 trên thang dưới, tức 1000 chia cho nhiệt độ. Nó cắt số không ở 1,49, tức 673 kelvin. Một tam giác nhỏ cho thấy độ dốc."
+"$1000/T$ (T in kelvin)": "$1000/T$ (T tính bằng kelvin)"
+"$\\ln([\\mathrm{M}]_\\mathrm{eq}/c_\\mathrm{pure})$": "$\\ln([\\mathrm{M}]_\\mathrm{eq}/c_\\mathrm{pure})$"
+"673 K, the ceiling of the pure liquid": "673 K, trần của chất lỏng nguyên chất"
+"slope $\\Delta H/R$": "độ dốc $\\Delta H/R$"

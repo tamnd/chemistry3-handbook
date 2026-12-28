@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-08-number-from-scattering from figs/P8/p8-08-number-from-scattering.py, function scattering; fig:mcl-number-from-scattering -->
-<metadata id="m3-figure">{"name": "p8-08-number-from-scattering", "source": "figs/P8/p8-08-number-from-scattering.py", "function": "scattering", "labels": ["fig:mcl-number-from-scattering"], "sha256": "9a709138b2c92d58a7043333b131a14cf8ae842d9397988676c2aa6bcf7edd1e", "kind": "graph", "alt": "Two graphs of the scattered brightness against the angle. Left: hills of one width for 20, 40 and 60 members with the same amount of soap; the height at zero is in the ratio of the numbers. Right: three hills of one height for balls with radii of 1.2, 1.7 and 3.4 nanometres; the largest ball has the narrowest hill."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-number-from-scattering", "source": "figs/P8/p8-08-number-from-scattering.py", "function": "scattering", "labels": ["fig:mcl-number-from-scattering"], "sha256": "33c145e88545aa08c06a45dfe943f838a2b270e938f7d4ac4abeeb0aa7bfd919", "kind": "graph", "alt": "Two graphs of the scattered brightness against the angle. Left: hills of one width for 20, 40 and 60 members with the same amount of soap; the height at zero is in the ratio of the numbers. Right: three hills of one height for balls with radii of 1.2, 1.7 and 3.4 nanometres; the largest ball has the narrowest hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

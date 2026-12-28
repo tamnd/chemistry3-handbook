@@ -4,6 +4,8 @@ title: Data lab, hour and grid
 
 Five kilowatt hours have no carbon dioxide written on them. You put it there, with a place and with a time. In this lab you do it, and then you ask how much the choice was worth.
 
+**Not yet tested by a person.** This lab needs paper, a pencil and a pocket calculator. We have done the sums, and no class has.
+
 ::: lab lab:nrj-hour-and-grid (Is it worth waiting for the night?) {kind=data data=T3/grid-day}
 **Question.** What saves more carbon dioxide when a product is dried with electricity: a better hour, a better grid, or a stronger mixture?
 

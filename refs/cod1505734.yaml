@@ -1,0 +1,11 @@
+key: cod1505734
+type: web
+title: "Crystallography Open Database, entry 1505734: dibenzenechromium at 100 K"
+publisher: Crystallography Open Database
+year: 2006
+url: https://www.crystallography.net/cod/1505734.html
+accessed: 2026-12-28
+open: true
+note: "From K. A. Lyssenko and others, The Journal of Physical Chemistry A 110, 2006, page 6545. The file says that the data are in the public domain."
+uses:
+  I3/01: "Chromium to carbon 214.1 pm and carbon to carbon 141.6 pm, computed from the record."

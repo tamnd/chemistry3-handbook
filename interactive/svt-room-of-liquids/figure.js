@@ -24,7 +24,7 @@ chbFigure("svt-room-of-liquids", (function () {
       }
       function line(a, b, style) { return '<path class="axis" d="M' + t.f2(a[0]) + " " + t.f2(a[1]) + "L" + t.f2(b[0]) + " " + t.f2(b[1]) + '" style="fill:none;' + style + '"/>'; }
       function text(x, y, s, anchor, hex, size) {
-        return '<text class="lab" x="' + t.f2(x) + '" y="' + t.f2(y) + '" text-anchor="' + anchor + '" style="' + (hex ? "fill:" + hex + ";" : "") + (size ? "font-size:" + size + "px" : "") + '">' + s + "</text>";
+        return '<text class="lab" x="' + t.f2(x) + '" y="' + t.f2(y) + '" text-anchor="' + anchor + '" style="' + (hex ? "fill:" + hex + ";" : "") + (hex === "#fff" ? "stroke:none;" : "") + (size ? "font-size:" + size + "px" : "") + '">' + s + "</text>";
       }
       function axis(o, q, s) { return Math.abs(q[0] - o[0]) + Math.abs(q[1] - o[1]) < 30 ? "" : text(clamp(q[0], 14, W - 16), clamp(q[1] + 4, 60, H - 10), 'δ<tspan dy="3" style="font-size:10px">' + s + "</tspan>", "middle"); }
       var D = [14, 19], P = [0, 16], B = [0, 44], faint = "stroke-opacity:.35;stroke-width:.8", strong = "stroke-width:1.2";

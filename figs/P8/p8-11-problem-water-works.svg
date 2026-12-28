@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure p8-11-problem-water-works from figs/P8/p8-11-problem-water-works.py, function problem_water_works; fig:dlv-water-works -->
-<metadata id="m3-figure">{"name": "p8-11-problem-water-works", "source": "figs/P8/p8-11-problem-water-works.py", "function": "problem_water_works", "labels": ["fig:dlv-water-works"], "sha256": "72f33b7850347a29987fd08fd1a2729dfcafc045cb034fa79e7fa45121fb612a", "kind": "drawing", "alt": "Six jars in a row with doses of 0, 20, 60, 200, 600 and 6000 micromoles per litre. Jars 1, 2, 4 and 5 are brown. Jars 3 and 6 are clear with mud on their floor."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-problem-water-works", "source": "figs/P8/p8-11-problem-water-works.py", "function": "problem_water_works", "labels": ["fig:dlv-water-works"], "sha256": "4e46cbacc2d3c856af6c192f6ab78932b91d80481b537003db996957c14fc2a3", "kind": "drawing", "alt": "Six jars in a row with doses of 0, 20, 60, 200, 600 and 6000 micromoles per litre. Jars 1, 2, 4 and 5 are brown. Jars 3 and 6 are clear with mud on their floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-06-problem-three-tanks from figs/T2/t2-06-rest.py, function tanks; fig:pum-problem-three-tanks -->
-<metadata id="m3-figure">{"name": "t2-06-problem-three-tanks", "source": "figs/T2/t2-06-rest.py", "function": "tanks", "labels": ["fig:pum-problem-three-tanks"], "sha256": "0752c0fed4e5637158140ed6df9956bd00d3504a2e61f3c79345104b6b54601c", "kind": "apparatus", "sidecar": "88c30675e276f58ad042557ab1074df4a2d15df71502a40776d567b9d555be05", "alt": "One main with three pipes that lead down to three equal tanks. Pipe A is narrow and short, pipe B is of middle width and length, pipe C is wide and long."}</metadata>
+<metadata id="m3-figure">{"name": "t2-06-problem-three-tanks", "source": "figs/T2/t2-06-rest.py", "function": "tanks", "labels": ["fig:pum-problem-three-tanks"], "sha256": "0752c0fed4e5637158140ed6df9956bd00d3504a2e61f3c79345104b6b54601c", "kind": "apparatus", "sidecar": "07ed8b39661accf2dab2d457735d0877213c0028f82c0de2c0adc63b31131280", "alt": "One main with three pipes that lead down to three equal tanks. Pipe A is narrow and short, pipe B is of middle width and length, pipe C is wide and long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

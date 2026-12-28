@@ -78,7 +78,7 @@ Hãy coi một mạch máu như một ống cứng, trong đó dòng chảy êm.
 ::: exercise exr:vsc-muddy-glass {level=2 kind=estimation}
 Một cốc nước bùn sâu 10 cm đứng yên. Các hạt có 2650 kg/m³.
 
-- *(a)* Sau một giờ, hạt lớn nhất còn lơ lửng được trong đó là hạt nào? Còn sau một ngày?
+- *(a)* Sau một giờ, hạt lớn nhất còn lơ lửng được trong đó to bao nhiêu? Còn sau một ngày?
 - *(b)* Cốc bên cạnh chỉ sâu 5 cm. Các kích thước thay đổi thế nào?
 - *(c)* Nước ấm 40 °C có trong nhanh hơn không? Nhanh hơn bao nhiêu lần?
 - *(d)* Sau ba ngày nước đã trong. Một vi khuẩn sống cỡ 1 µm có thể có 1100 kg/m³. Nó đã chìm được bao xa? Chữ "trong" nói gì về chữ "uống được"?
@@ -133,7 +133,7 @@ Bụi có 2000 kg/m³. Trước hết hãy coi không khí đứng yên.
 - *(a)* Hạt bụi 10 µm; 2,5 µm và 1 µm cần bao lâu để rơi 2,5 m?
 - *(b)* Kiểm tra số Reynolds của hạt lớn nhất.
 - *(c)* Không khí trong phòng chuyển động vài xentimét mỗi giây, chỗ này lên, chỗ kia xuống. Ba thời gian của bạn sẽ ra sao?
-- *(d)* Bộ lọc chỉ lấy được bụi ra khỏi phần không khí đi qua nó. Phòng có 50 m³. Mỗi giờ quạt phải đưa bao nhiêu không khí qua bộ lọc thì mới làm được nhiều hơn sự rơi, với bụi 1 µm?
+- *(d)* Bộ lọc chỉ lấy được bụi ra khỏi phần không khí đi qua nó. Phòng có 50 m³. Mỗi giờ quạt phải đưa bao nhiêu không khí qua bộ lọc thì mới lấy đi được nhiều bụi 1 µm hơn là để bụi tự rơi?
 - *(e)* Đám mây gồm những giọt nước. Vì sao nó không rơi xuống? Hãy nêu hai lí do bằng con số.
 :::
 

@@ -14,3 +14,4 @@ open: true
 note: "Read in the open text, CC BY 4.0. One cocoa butter with and without 40 hours at 26 °C, then one hour each at 0, 5, 15 and 25 °C, two runs each. Table 2 has the melting ranges of the forms, Tables 4 and 5 the form, the end of melting and the heat of melting."
 uses:
   E3/03: "What the same cocoa butter becomes with and without 40 hours at 26 degrees Celsius, from the table in data/E3/cocoa-butter-cooling."
+  E3/00: "The credit page: the data of a figure."

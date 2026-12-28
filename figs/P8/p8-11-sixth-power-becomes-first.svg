@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.36pt" height="205.27pt" viewBox="0 0 370.36 205.27">
 <!-- figure p8-11-sixth-power-becomes-first from figs/P8/p8-11-sixth-power-becomes-first.py, function sixth_power_becomes_first; fig:dlv-sixth-becomes-first -->
-<metadata id="m3-figure">{"name": "p8-11-sixth-power-becomes-first", "source": "figs/P8/p8-11-sixth-power-becomes-first.py", "function": "sixth_power_becomes_first", "labels": ["fig:dlv-sixth-becomes-first"], "sha256": "7797bbcf3bab60af308a2b415b36fcce34ee8ed5279f72de326c3bc59d2e96a3", "kind": "graph", "alt": "A graph with both axes in steps of ten. From 1 to 10 nanometres the line for two molecules falls steeply from 1 to a millionth. The line for two balls falls gently from 1 to a tenth."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-sixth-power-becomes-first", "source": "figs/P8/p8-11-sixth-power-becomes-first.py", "function": "sixth_power_becomes_first", "labels": ["fig:dlv-sixth-becomes-first"], "sha256": "f55f5b6a8d74df7869f69bcec9a4cd322b219aab7d2acc9173e928453cdcd540", "kind": "graph", "alt": "A graph with both axes in steps of ten. From 1 to 10 nanometres the line for two molecules falls steeply from 1 to a millionth. The line for two balls falls gently from 1 to a tenth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

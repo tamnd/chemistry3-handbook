@@ -1,0 +1,1 @@
+- Fixed: the front pages of E3 now ask the question about milk that the milestone asks, and they say correctly how the sections of a chapter end.

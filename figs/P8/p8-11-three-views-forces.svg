@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure p8-11-three-views-forces from figs/P8/p8-11-three-views-forces.py, function three_views_forces; fig:dlv-three-views -->
-<metadata id="m3-figure">{"name": "p8-11-three-views-forces", "source": "figs/P8/p8-11-three-views-forces.py", "function": "three_views_forces", "labels": ["fig:dlv-three-views"], "sha256": "4e1d6ecdb52ffaf223b103257e6d555182ffe0eaa8ae789400ee8e3cd4c25bbd", "kind": "three-views", "alt": "Six pictures in two rows. With little salt the glass is brown, the grains stand apart with thick clouds, and the energy has a high hill. With much salt the glass is clear with mud on its floor, the grains stick together with thin clouds, and the energy has no hill above zero."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-three-views-forces", "source": "figs/P8/p8-11-three-views-forces.py", "function": "three_views_forces", "labels": ["fig:dlv-three-views"], "sha256": "b76905d1773eaece0b18b0a37fcdbe977783d3f8d295d401a91c64410b93303a", "kind": "three-views", "alt": "Six pictures in two rows. With little salt the glass is brown, the grains stand apart with thick clouds, and the energy has a high hill. With much salt the glass is clear with mud on its floor, the grains stick together with thin clouds, and the energy has no hill above zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

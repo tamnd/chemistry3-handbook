@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p8-11-check-pull from figs/P8/p8-11-check-pull.py, function check_pull; fig:dlv-check-pull -->
-<metadata id="m3-figure">{"name": "p8-11-check-pull", "source": "figs/P8/p8-11-check-pull.py", "function": "check_pull", "labels": ["fig:dlv-check-pull"], "sha256": "e08130498b000a3d07eb042e83a7059346c626ed6ab202768a890eb6db198a66", "kind": "drawing", "alt": "Four pairs of balls. A has a radius of 100 nanometres and a gap of 2. B has 200 and 4. C has 200 and 1. D has 50 and 5."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-check-pull", "source": "figs/P8/p8-11-check-pull.py", "function": "check_pull", "labels": ["fig:dlv-check-pull"], "sha256": "4e20dbd8399df9ce82bc4dde4492d42a8a27b64a1fb639615fff759307c4c6dd", "kind": "drawing", "alt": "Four pairs of balls. A has a radius of 100 nanometres and a gap of 2. B has 200 and 4. C has 200 and 1. D has 50 and 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

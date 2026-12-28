@@ -11,15 +11,15 @@ GLUCOSE = {1: "u", 2: "d", 3: "u", 4: "d"}
 
 
 def sugar(c, x, y, groups, s=1.0, over=False, leave=()):
-    """A ring with its middle at (x, y). over turns it about the level line. Gives the places of its atoms."""
+    """A ring with its middle at (x, y). over turns it about the level line, and then the edge from carbon 5 to the oxygen is the near one. Gives the places of its atoms."""
     f = -1 if over else 1
     at = {k: (x + s * u, y + s * f * v) for k, (u, v) in RING.items()}
     for a, b in ((1, 2), (2, 3), (3, 4), (4, 5)):
-        c.segment(at[a], at[b], width=2.0 if (a, b) == (2, 3) else 1.0)
+        c.segment(at[a], at[b], width=2.0 if (a, b) == (2, 3) and not over else 1.0)
     q = at["O"]
     for a in (5, 1):
         p = at[a]
-        c.segment(p, (p[0] + 0.76 * (q[0] - p[0]), p[1] + 0.76 * (q[1] - p[1])), width=1.0)
+        c.segment(p, (p[0] + 0.76 * (q[0] - p[0]), p[1] + 0.76 * (q[1] - p[1])), width=2.0 if over and a == 5 else 1.0)
     c.text(q, r"$\mathrm{O}$", color="#B91C1C")
     for k, way in groups.items():
         if k in leave:

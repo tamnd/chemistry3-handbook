@@ -9,3 +9,4 @@ open: true
 note: "Estimate of Erisman and others, 2008, with a population series, carried on by the makers of the chart with 48 percent after 2008. 3.29 billion of 6.84 in 2008."
 uses:
   T4/05: "How many people were fed with nitrogen from a works, year by year."
+  T4/99: "People and nitrogen, in the list of the data."

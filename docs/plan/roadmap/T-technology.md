@@ -17,9 +17,9 @@ From Math 3.0 the shelf takes differential equations (`math3:N4`), numerical ana
 | T1 | Chemical Engineering Principles | undergraduate | 2 | P2, F1 | 634 | A recycle loop with a purge that closes in mass and energy |
 | T2 | Transport Phenomena and Unit Operations | undergraduate | 3 | T1, P3 | 606 | A distillation column designed by hand and by program |
 | T3 | Green Chemistry | undergraduate | 3 | O2, P3, E2 | 556 | Two routes to ibuprofen compared by metrics and life cycle |
-| T4 | Industrial Chemistry | undergraduate | 3 | T1, I1, O2 | 440 | The ammonia process from equilibrium data to energy use |
+| T4 | Industrial Chemistry | undergraduate | 3 | T1, I1, O2 | 706 | The ammonia process from equilibrium data to energy use |
 | T5 | Catalysis | undergraduate | 4 | I2, O3 | 420 | A turnover frequency calculated from an energy profile |
-| T6 | Chemical Reaction Engineering | undergraduate | 4 | T2, P4 | 420 | A real reactor predicted from its residence time distribution |
+| T6 | Chemical Reaction Engineering | undergraduate | 4 | T2, P4 | 640 | A real reactor predicted from its residence time distribution |
 | T7 | Heterogeneous Catalysis | graduate |  | T5, P8 | 460 | A microkinetic model of ammonia synthesis against rate data |
 | T8 | Process Design, Control and Safety | graduate |  | T4, T6 | 460 | A small process designed, controlled and tested by its failures |
 | T9 | Fuels, Refining and Combustion | graduate |  | T4, T6 | 440 | The burning speed of methane from a mechanism |
@@ -172,7 +172,7 @@ prereqs: [T1, I1, O2]
 math3: []
 phys3: []
 cas: [45, 49]
-pages: 440
+pages: 706
 status: planned
 ```
 
@@ -246,7 +246,7 @@ prereqs: [T2, P4]
 math3: [math3:C1]
 phys3: []
 cas: [48, 67]
-pages: 420
+pages: 640
 status: planned
 ```
 

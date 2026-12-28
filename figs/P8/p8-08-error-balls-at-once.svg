@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure p8-08-error-balls-at-once from figs/P8/p8-08-error-balls-at-once.py, function once; fig:mcl-error-below -->
-<metadata id="m3-figure">{"name": "p8-08-error-balls-at-once", "source": "figs/P8/p8-08-error-balls-at-once.py", "function": "once", "labels": ["fig:mcl-error-below"], "sha256": "f1b096713582e62075a00617a83f292ae47beeb8b5f23319757318e23faaed6d", "kind": "graph", "alt": "The surface tension against the amount of soap, on a scale of factors. It falls from 72 to 40 millinewtons per metre at 8 millimoles per litre and then stays nearly level. The falling part has the caption: here soap does its work at the edges. The level part has a crossed caption: only here soap begins to work."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-error-balls-at-once", "source": "figs/P8/p8-08-error-balls-at-once.py", "function": "once", "labels": ["fig:mcl-error-below"], "sha256": "80760775be89ae4b7664e5ecf3cd4fd2bc96e1a11e04cf13613942debacdb250", "kind": "graph", "alt": "The surface tension against the amount of soap, on a scale of factors. It falls from 72 to 40 millinewtons per metre at 8 millimoles per litre and then stays nearly level. The falling part has the caption: here soap does its work at the edges. The level part has a crossed caption: only here soap begins to work."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

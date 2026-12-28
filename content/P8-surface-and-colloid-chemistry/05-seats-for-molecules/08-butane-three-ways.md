@@ -41,7 +41,7 @@ Cover this part until you have your sentence.
 
 *The power law.* $b = 0.354$ and $k_\mathrm{F} = 11.6$ mmol/g. The rest is within 0.25 mmol/g for ten of the eleven points and 0.8 for the last one.
 
-*Two kinds of seats.* 4.1 mmol/g at 0.055 bar, 10.2 at 0.74 bar and 15.9 at 2.2 bar. The rest is within 0.4 for each point. This is the best of the three, and it has four free numbers and not two.
+*Two kinds of seats.* 4.0 mmol/g at 0.055 bar, 10.2 at 0.74 bar and 15.9 at 2.2 bar. The rest is within 0.4 for each point. This is the best of the three, and it has four free numbers and not two.
 
 *At 10 bar* the three give 16.6, 26 and 35 mmol/g. They were nearly alike inside the points, and outside they are a factor of 2 apart. So the honest answer to question 6 is *none of them*. (In fact butane at 298 K becomes a liquid at about 2.4 bar, and above that no curve of this chapter counts.)
 

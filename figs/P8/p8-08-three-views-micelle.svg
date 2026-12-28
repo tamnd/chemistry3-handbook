@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure p8-08-three-views-micelle from figs/P8/p8-08-three-views-micelle.py, function three; fig:mcl-three-views -->
-<metadata id="m3-figure">{"name": "p8-08-three-views-micelle", "source": "figs/P8/p8-08-three-views-micelle.py", "function": "three", "labels": ["fig:mcl-three-views"], "sha256": "53567807b925ecbaaf312c3f28d225590bd263426fbd77696c9fc8fda03e144c", "kind": "three-views", "alt": "Three panels. You see: a cup with clear water. The particles: a ball of surfactants cut open, its heads outside in the water and its tails inside, with three single molecules beside it. The signs: the surface tension against the amount of soap falls, bends at the cmc and then stays nearly level."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-three-views-micelle", "source": "figs/P8/p8-08-three-views-micelle.py", "function": "three", "labels": ["fig:mcl-three-views"], "sha256": "71eb2f45a3559373b34432e78ea322b85b73849258373fa388927597ec3f1e0b", "kind": "three-views", "alt": "Three panels. You see: a cup with clear water. The particles: a ball of surfactants cut open, its heads outside in the water and its tails inside, with three single molecules beside it. The signs: the surface tension against the amount of soap falls, bends at the cmc and then stays nearly level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -374,7 +374,7 @@
     vi: hốc bát diện
   forms:
     en: [octahedral holes]
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/01-two-kinds-of-holes
   prerequisites: [close-packing, coordination-number]
 - id: tetrahedral-hole
   term:
@@ -382,7 +382,7 @@
     vi: hốc tứ diện
   forms:
     en: [tetrahedral holes]
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/01-two-kinds-of-holes
   prerequisites: [close-packing, coordination-number]
 - id: structure-type
   term:
@@ -390,13 +390,13 @@
     vi: kiểu cấu trúc
   forms:
     en: [structure types]
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/02-ten-structures-from-one-table
   prerequisites: [octahedral-hole, tetrahedral-hole]
 - id: linked-polyhedra
   term:
     en: linked polyhedra
     vi: các đa diện nối nhau
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/04-polyhedra-that-share
   prerequisites: [coordination-number, structure-type]
 - id: powder-pattern
   term:
@@ -574,7 +574,7 @@
   term:
     en: nonstoichiometry
     vi: tính không hợp thức
-  home: M2/10-formulas-that-are-not-whole
+  home: M2/10-formulas-that-are-not-whole/01-a-label-that-is-wrong
   prerequisites: [vacancy, oxidation-number]
 - id: defect-equilibrium
   term:
@@ -582,7 +582,7 @@
     vi: cân bằng khuyết tật
   forms:
     en: [defect equilibria]
-  home: M2/10-formulas-that-are-not-whole
+  home: M2/10-formulas-that-are-not-whole/03-air-as-a-partner
   prerequisites: [kroger-vink-notation, equilibrium-constant]
 - id: solid-solution
   term:
@@ -590,7 +590,7 @@
     vi: dung dịch rắn
   forms:
     en: [solid solutions]
-  home: M2/10-formulas-that-are-not-whole
+  home: M2/10-formulas-that-are-not-whole/04-one-ion-for-another
   prerequisites: [structure-type, entropy]
 - id: fast-ion-conductor
   term:

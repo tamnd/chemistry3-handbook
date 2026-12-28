@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p8-11-potential-falls-off from figs/P8/p8-11-potential-falls-off.py, function potential_falls_off; fig:dlv-potential-falls-off -->
-<metadata id="m3-figure">{"name": "p8-11-potential-falls-off", "source": "figs/P8/p8-11-potential-falls-off.py", "function": "potential_falls_off", "labels": ["fig:dlv-potential-falls-off"], "sha256": "a142cfafbc798d2029b594d41fa1d13389a65edf7ca51b3f730f9417f96350af", "kind": "graph", "alt": "A graph of the electric potential against the distance from the surface up to 20 nanometres. All four curves start at 30 millivolts. In 1 millimole per litre the curve falls slowly, in 10 faster, in 100 within a few nanometres, and in 700 within one nanometre."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-potential-falls-off", "source": "figs/P8/p8-11-potential-falls-off.py", "function": "potential_falls_off", "labels": ["fig:dlv-potential-falls-off"], "sha256": "4571f15931bedeb8b0df0a75da0a5a847f600804659225597bdeb654d1330b0d", "kind": "graph", "alt": "A graph of the electric potential against the distance from the surface up to 20 nanometres. All four curves start at 30 millivolts. In 1 millimole per litre the curve falls slowly, in 10 faster, in 100 within a few nanometres, and in 700 within one nanometre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

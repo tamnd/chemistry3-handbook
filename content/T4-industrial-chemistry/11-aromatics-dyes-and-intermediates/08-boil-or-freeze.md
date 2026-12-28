@@ -14,7 +14,7 @@ These are numbers on paper. Nobody needs the substances: most of them burn easil
 | Family | Isomer | Boils at, K | Melts at, K |
 | --- | --- | ---: | ---: |
 | 1 | *o*-xylene | 417 | 248 |
-| | *m*-xylene | 412 | 220 |
+| | *m*-xylene | 412 | 225 |
 | | *p*-xylene | 411 | 286 |
 | 2 | pentane | 309 | 143 |
 | | 2-methylbutane | 301 | 113 |

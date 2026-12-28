@@ -16,7 +16,7 @@ chbFigure("slide-the-second-ion", (function () {
       for (s = 0; s <= HIGH; s += 2) out.push('<line class="grid" x1="' + X0 + '" y1="' + Y(s).toFixed(1) + '" x2="' + X1 + '" y2="' + Y(s).toFixed(1) + '"/>', word(X0 - 5, Y(s) + 4, String(s), "end", "num"));
       for (n = 10; n <= 36; n += 0.5) p.push(X(n).toFixed(1) + "," + Y(share(n)).toFixed(1));
       out.push('<polyline points="' + p.join(" ") + '" style="fill:none;stroke-width:1.6;' + ink("stroke", ODD) + '"/>');
-      [[10, "Na⁺"], [18, "K⁺"], [36, "Rb⁺"]].forEach(function (q) { out.push(word(X(q[0]), FOOT + 32, q[1], "middle"), word(X(q[0]), FOOT + 15, String(q[0]), "middle", "num")); });
+      [[10, "Na⁺"], [18, "K⁺"], [36, "Rb⁺"]].forEach(function (q) { out.push(word(X(q[0]), FOOT + 32, q[1], "middle"), word(X(q[0]), FOOT + 15, String(q[0]), "middle", "num"), '<circle cx="' + X(q[0]).toFixed(1) + '" cy="' + Y(share(q[0])).toFixed(1) + '" r="4" style="fill:var(--paper, #fff);stroke-width:1.4;' + ink("stroke", ODD) + '"/>'); });
       out.push('<circle cx="' + X(v.n).toFixed(1) + '" cy="' + Y(m.share).toFixed(1) + '" r="5" style="stroke:none;' + ink("fill", ODD) + '"/>');
       out.push(word(20, 18, vi ? "mặt lẻ, % so với mặt chẵn" : "odd plane, % of an even one", "start"));
       out.push('<line x1="290" y1="' + FOOT + '" x2="424" y2="' + FOOT + '" style="stroke:var(--ink, #1a1a1a);stroke-width:1"/>');
