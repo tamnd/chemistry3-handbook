@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p10-06-own-year from figs/P10/p10-06-ladder.py, function own; fig:dse-own-year -->
-<metadata id="m3-figure">{"name": "p10-06-own-year", "source": "figs/P10/p10-06-ladder.py", "function": "own", "labels": ["fig:dse-own-year"], "sha256": "d877ee4ae627e09b545f2ac81f005eb8aba2897287017039c9a967b7d119e5ae", "kind": "drawing", "alt": "An empty form with the columns Line, mSv in my year, and M or C. The lines: radon and thoron in the air; rays from the ground; rays from space, at home; food and the own body; hours in the air times 0.004; examinations, only if I want to; sum. The columns for the numbers are empty."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-own-year", "source": "figs/P10/p10-06-ladder.py", "function": "own", "labels": ["fig:dse-own-year"], "sha256": "a828a17a69a8fd8303e8afa9e9d2f8c766b3de71b66a83410ec5e8b43315e5c1", "kind": "drawing", "alt": "An empty form with the columns Line, mSv in my year, and M or C. The lines: radon and thoron in the air; rays from the ground; rays from space, at home; food and the own body; hours in the air times 0.004; examinations, only if I want to; sum. The columns for the numbers are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

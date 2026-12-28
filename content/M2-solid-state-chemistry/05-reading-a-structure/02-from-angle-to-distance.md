@@ -41,7 +41,7 @@ Read three things from this curve. Large distances stand at small angles. At lar
 
 ::: example ex:pdr-salt-lines (The angles of salt, before anybody measures)
 The cell of salt has the edge $a = \qty{564.02}{pm}$ at 26 °C [@swanson1953]. Where should the line 200 stand for rays of 154.06 pm?
-$$ d_{200} = \frac{564.02}{\sqrt{4}} = \qty{282.0}{pm}, \qquad \sin\theta = \frac{154.06}{2 \times 282.0} = 0.2732, \qquad \theta = 15.85^\circ. $$
+$$ d_{200} = \frac{\qty{564.02}{}}{\sqrt{4}} = \qty{282.0}{pm}, \qquad \sin\theta = \frac{\qty{154.06}{}}{2 \times \qty{282.0}{}} = \qty{0.2732}{}, \qquad \theta = \qty{15.85}{}^\circ. $$
 So $2\theta = 31.70^\circ$. The other lines go the same way.
 
 | Line | $h^2+k^2+l^2$ | $d$ in pm | $2\theta$, computed | $d$ measured, in pm |

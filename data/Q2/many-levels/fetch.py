@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Total energies of small molecules by many methods and sets, copied one by one from CCCBDB, and what follows from them. For Chapter 2 of volume Q2.
+"""Total energies of small molecules by many methods and sets, copied one by one from CCCBDB, and what follows from them. For Chapters 2 and 3 of volume Q2.
 
 usage:
   python fetch.py --check        check the tables, and compute the errors again. Only the standard library, no network
@@ -28,6 +28,7 @@ LEVELS = [("HF", "STO-3G"), ("HF", "cc-pVTZ"), ("PBE", "cc-pVTZ"), ("B3LYP", "6-
           ("wB97X-D", "cc-pVTZ"), ("MP2", "cc-pVTZ"), ("CCSD(T)", "cc-pVDZ"), ("CCSD(T)", "cc-pVTZ")]
 MAP = [(m, s) for m in ("HF", "LDA", "PBE", "B3LYP", "PBE0", "MP2", "CCSD(T)")
        for s in ("STO-3G", "6-31G*", "cc-pVDZ", "aug-cc-pVDZ", "cc-pVTZ", "aug-cc-pVTZ", "aug-cc-pVQZ")]
+RUNGS = ["cc-pVDZ", "cc-pVTZ", "cc-pVQZ", "aug-cc-pVDZ", "aug-cc-pVTZ", "aug-cc-pVQZ"]
 NEON = [(m, "aug-cc-pVTZ") for m in ("HF", "LDA", "PBE", "B3LYP", "wB97X-D", "B97-D3", "MP2", "CCSD(T)")]
 SITE = {"LDA": "LSDA", "PBE": "PBEPBE", "PBE0": "PBE1PBE", "B97-D3": "B97D3"}         # the name of a method on the pages
 OTHER = "CCSD(T)//B3LYP/6-31G*"                    # ethanol has CCSD(T) only at this structure
@@ -121,6 +122,7 @@ def cut(folder):
         h2 = get("h2", m, s) or page["h2"]["CISD", s]       # for two electrons CISD and CCSD(T) are the same
         rows.append([m, s, get("h2o", m, s), h2, get("o2", m, s), dipole.get((SITE.get(m, m), s), "")])
     write("water-map", ["method", "set", "h2o_Eh", "h2_Eh", "o2_Eh", "dipole_h2o_D"], rows)
+    write("water-rungs", ["set", "HF_Eh", "MP2_Eh"], [[s, get("h2o", "HF", s), get("h2o", "MP2", s)] for s in RUNGS])
     write("neon", ["method", "set", "ne2_Eh", "ne_Eh"], [[m, s, get("ne2", m, s), get("ne", m, s)] for m, s in NEON])
     both = [k for k in LEVELS if get("butane-anti", *k) and get("butane-gauche", *k)]
     write("butane", ["method", "set", "anti_Eh", "gauche_Eh"], [[m, s, get("butane-anti", m, s), get("butane-gauche", m, s)] for m, s in both])
@@ -149,6 +151,9 @@ def check():
                 for a, n in re.findall(r"([CHNO])(\d?)", f):
                     count[a] = count.get(a, 0) + sign * int(k or 1) * int(n or 1)
         assert not any(count.values()), name
+    known = {(r["method"], r["set"]): r["h2o_Eh"] for r in table("water-map")}
+    assert [r["set"] for r in table("water-rungs")] == RUNGS
+    assert all(known.get((m, r["set"]), r[m + "_Eh"]) == r[m + "_Eh"] for r in table("water-rungs") for m in ("HF", "MP2"))
     old = [[r[h] for h in ("method", "set", "reaction", "reference_kJ_mol", "error_kJ_mol")] for r in table("errors")]
     assert old == errors()
     for m, s in LEVELS:

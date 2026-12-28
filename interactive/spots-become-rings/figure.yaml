@@ -9,18 +9,18 @@ inputs:
     start: 10
 readout:
   - key: spots
-    label: {en: "Spots on the screen", vi: "Số vết trên màn"}
+    label: {en: "Spots on the screen", vi: "Số đốm trên màn"}
     digits: 0
   - key: rings
-    label: {en: "Distances from the middle that have a spot", vi: "Số vòng đã có vết"}
+    label: {en: "Distances from the middle that have a spot", vi: "Số vòng đã có đốm"}
     digits: 0
 say:
   few:
     en: "The spots stand far apart. At how many crystals does each of the five rings have a spot?"
-    vi: "Các vết còn thưa. Cần bao nhiêu tinh thể để cả năm vòng đều có vết?"
+    vi: "Các đốm còn thưa. Cần bao nhiêu tinh thể để cả năm vòng đều có đốm?"
   full:
     en: "Each new spot falls on one of five rings, because each kind of plane has one angle."
-    vi: "Mỗi vết mới đều rơi vào một trong năm vòng, vì mỗi loại mặt có một góc riêng."
+    vi: "Mỗi đốm mới đều rơi vào một trong năm vòng, vì mỗi loại mặt phẳng có một góc riêng."
 # From the program of the still picture (Python).
 checks:
   - in: {n: 1}

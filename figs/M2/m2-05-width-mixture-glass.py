@@ -209,7 +209,7 @@ def unknown(c):
 
 
 @figure("m2-05-problem-mixture", size=(FULL, 2.0), kind="graph",
-        alt="A pattern with peaks at 23.3, 27.0, 28.3, 38.6, 45.5, 47.0, 47.7, 55.5 and 55.8 degrees.")
+        alt="A pattern with peaks at 23.3, 27.0, 28.3, 38.6, 45.5, 47.0, 47.7 and 55.8 degrees.")
 def mixture(c):
     page(c, FULL, 2.0)
     f = frame(c, (0.4, 0.75, 11.9, 4.1), 20, 58, range(20, 58, 5))

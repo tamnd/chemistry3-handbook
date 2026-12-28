@@ -38,6 +38,16 @@ conventions:
   - "In E3 a curve from an equation with chosen numbers has the word model under it. A measured point is a filled dot, an invented one an open ring. Drawn as an idea means that only the shape counts."
   - "In E3 water is blue, sugar and starch are ochre, fat is yellow, protein is red, and air is white with a grey line. A letter or a pattern repeats the colour each time."
   - "In E3 energy is in kJ, with kcal in brackets where a label or a paper has it."
+  - "In E4 a share has its unit and its whole: \"300 ppm nickel\" says ppm of the rock, of the melt or of one mineral. Here ppm is one milligram in one kilogram, as in E1 and not as in E2."
+  - "In E4 a figure with shares says if they are by mass or by atoms. The crust has 46.4 percent oxygen by mass and 62 percent by atoms."
+  - "In E4 a rock has minerals, and a mineral has a formula with places in it. The text says \"in the olivine\" or \"in the basalt\"."
+  - "In E4 an age has its event, as the time since rubidium and strontium were last shared out. Ma and Ga are ages before today, and \"million years\" is a length of time."
+  - "In E4 a depth is a pressure first, in GPa. The step to kilometres needs a density, and the text gives it."
+  - "In E4 olivine is green, pyroxene brown, plagioclase pale blue, garnet red, quartz clear with a grey line, melt orange and water blue. The letters ol, px, pl, gt and qz stand beside the colours."
+  - "In E4 the four classes of Goldschmidt have one colour each: rock green, iron violet, sulfur yellow, air blue. A letter or a word repeats the colour."
+  - "In E4 a curve from an equation with chosen numbers has \"model\" under it. A measured point is a filled dot, and an invented one is an open ring."
+  - "In E4 a rate that was measured in a laboratory has the word \"beaker\" beside it."
+  - "In E4 each sentence about weathering and carbon dioxide says on which time scale it works."
 
 
 symbols:
@@ -432,3 +442,136 @@ symbols:
     concept: ""
     volume: E2/11-pesticides-plastics-and-persistent-molecules
     local: true
+  # E4 Geochemistry
+  - latex: 'w'
+    macro: ""
+    meaning: "share by mass of an element, in percent or in ppm; the index CI stands for the chondrite"
+    concept: mass-fraction
+    volume: E4
+    local: false
+  - latex: '\mathcal{F}'
+    macro: ""
+    meaning: "enrichment factor: the share divided by the share in the chondrite, and this divided by the same ratio for aluminium"
+    concept: enrichment-factor
+    volume: E4/02-goldschmidts-rules
+    local: false
+  - latex: 'r'
+    macro: ""
+    meaning: "radius of an ion, in pm, with the number of its neighbours beside it"
+    concept: ""
+    volume: E4/03-minerals-as-structures
+    local: true
+  - latex: '\mathrm{Fo}'
+    macro: ""
+    meaning: "share of the magnesium end in an olivine, in mol percent"
+    concept: ionic-substitution
+    volume: E4/03-minerals-as-structures
+    local: false
+  - latex: '\mathrm{An}'
+    macro: ""
+    meaning: "share of the calcium end in a plagioclase, in mol percent"
+    concept: coupled-substitution
+    volume: E4/03-minerals-as-structures
+    local: false
+  - latex: 'F'
+    macro: ""
+    meaning: "share of the rock that is melted, by mass, from 0 to 1"
+    concept: partial-melting
+    volume: E4/04-melting
+    local: true
+  - latex: 'C'
+    macro: ""
+    meaning: "share of a trace element in the melt, in ppm; C_0 is its share in the rock before"
+    concept: trace-element
+    volume: E4/05-trace-elements
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: "bulk partition coefficient, crystals over melt, by mass; with an index it belongs to one mineral, as D_\\mathrm{ol}"
+    concept: partition-coefficient
+    volume: E4/05-trace-elements
+    local: true
+  - latex: '\mathrm{Eu}/\mathrm{Eu}^{*}'
+    macro: ""
+    meaning: "europium against the value between samarium and gadolinium; the star has this meaning only here"
+    concept: europium-anomaly
+    volume: E4/05-trace-elements
+    local: true
+  - latex: 'P'
+    macro: ""
+    meaning: "pressure, in GPa; 1 GPa is 10,000 bar"
+    concept: ""
+    volume: E4
+    local: false
+  - latex: 'T'
+    macro: ""
+    meaning: "temperature, in °C in the text and in kelvin in a formula"
+    concept: thermodynamic-temperature
+    volume: E4
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: "decay constant, in 1/year, as in P10; no wavelength stands in this volume"
+    concept: decay-constant
+    volume: E4/07-radioactive-clocks
+    local: true
+  - latex: 't'
+    macro: ""
+    meaning: "time since a system closed, in Ma or Ga"
+    concept: isochron
+    volume: E4/07-radioactive-clocks
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: "slope of an isochron"
+    concept: isochron
+    volume: E4/07-radioactive-clocks
+    local: true
+  - latex: 'u(x)'
+    macro: ""
+    meaning: "standard uncertainty of x, as in F3"
+    concept: standard-uncertainty
+    volume: E4/07-radioactive-clocks
+    local: false
+  - latex: '\delta^{18}\mathrm{O}'
+    macro: ""
+    meaning: "difference from a standard in parts per thousand, with the name of the standard beside the number"
+    concept: isotope-delta
+    volume: E4/08-stable-isotopes
+    local: false
+  - latex: '\alpha'
+    macro: ""
+    meaning: "isotope ratio of one substance divided by that of another"
+    concept: isotope-thermometer
+    volume: E4/08-stable-isotopes
+    local: true
+  - latex: 'k_\mathrm{r}'
+    macro: ""
+    meaning: "rate of dissolving for one square metre, in mol/(m^2 s)"
+    concept: mineral-weathering
+    volume: E4/09-weathering
+    local: true
+  - latex: 'f_{\mathrm{O}_2}'
+    macro: ""
+    meaning: "oxygen fugacity in bar, always as its logarithm; it is no pressure of a gas that somebody could meet"
+    concept: oxygen-fugacity
+    volume: E4/10-redox-in-the-earth
+    local: false
+  - latex: 'E_\mathrm{h}'
+    macro: ""
+    meaning: "potential against the hydrogen electrode, in V, on the map of P7"
+    concept: pourbaix-diagram
+    volume: E4/10-redox-in-the-earth
+    local: false
+  - latex: '\mathrm{SI}'
+    macro: ""
+    meaning: "saturation index, the logarithm of Q divided by the solubility product; zero means in balance"
+    concept: saturation-index
+    volume: E4/11-water-underground
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: "residence time, store divided by flow, as in E2"
+    concept: residence-time
+    volume: E4/11-water-underground
+    local: false

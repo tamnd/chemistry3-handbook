@@ -171,7 +171,7 @@ def arrows(c):
 def third(c):
     page(c, FULL, 2.3)
     step = W / 3
-    for k, (a, b) in enumerate(((("more ice", "cream sold"), ("more people", "drown")), (("longer", "shoes"), ("better at", "reading")), (("takes", "vitamin pills"), ("lives", "longer")))):
+    for k, (a, b) in enumerate(((("more ice", "cream sold"), ("more people", "drown")), (("longer", "shoes"), ("better at", "reading")), (("takes", "vitamin pills"), ("a longer", "life")))):
         x = (k + 0.5) * step
         words(c, k * step + 0.4, 5.4, bold(str(k + 1)))
         card(c, x - 0.6, 3.9, x + 0.6, 5.1, MORE, tint(MORE, 0.93), 1.4)

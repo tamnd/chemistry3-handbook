@@ -18,7 +18,7 @@ title: Solutions
 :::
 
 ::: answer chk:bas-settled
-1. Only in A. Its last step is 0.5 percent. In B it is 9 percent and in C 9 percent. In D the number stands still, but the two last sets are not two rungs of one ladder. They are two sets of the same size, and the agreement says little.
+1. Only in A. Its last step is 0.5 percent. In B it is 9 percent and in C 8 percent. In D the number stands still, but the two last sets are not two rungs of one ladder. They are two sets of the same size, and the agreement says little.
 2. No. cc-pVDZ does not lie inside 6-311++G\*\*, so no law is at work. The larger set has more and better functions, and this is why its energy is lower.
 3. "How large is the change with the next set?" A number that agrees with the measurement has shown nothing yet, because the error of the set and the error of the method can cancel.
 :::
@@ -36,7 +36,7 @@ title: Solutions
 :::
 
 ::: answer chk:bas-end
-1. A needs cc-pVTZ, and cc-pVQZ is the test: it changes the number by 1.0. B needs cc-pVQZ, and only cc-pV5Z shows it, with a change of 1.5. C can stay at cc-pVDZ, because the next rung changes it by 0.4.
+1. A needs cc-pVTZ, and cc-pVQZ is the test: it changes the number by 1.0. B needs cc-pV5Z. The last step is 1.5, and about as much can still be missing after it. So stop there, and write the 1.5 beside your number. On cc-pVQZ you could be 3 away from the end. C can stay at cc-pVDZ, because the next rung changes it by 0.4.
 2. $E_\infty = (64 \times (-109) - 27 \times (-100))/37 = -115.6$.
 3. The functions of a chain sit on the same kinds of atoms as those of propane. The error of the set in propane therefore tells you what kind of error to expect, and how large it is for each carbon atom.
 :::
@@ -96,6 +96,8 @@ title: Solutions
 :::
 
 ::: solution exr:bas-two-rungs
+*(a)* The last step is 0.015, and 73 percent of it is still missing (@sec:bas-trust). So −0.291 is the good guess.
+
 *(b)* $E_\infty = (64 \times (-0.28000) + 27 \times 0.26500)/37 = -0.29095\ E_\mathrm{h}$.
 
 *(c)* $0.01095 \times 2625.5 = 28.7$ kJ/mol. The last step was 39.4 kJ/mol, so more than two thirds of a last step are still missing.

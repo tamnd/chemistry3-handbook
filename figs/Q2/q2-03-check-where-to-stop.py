@@ -9,12 +9,12 @@ ROWS = (("A", (52, 41.5, 40.5, 40.2), (39, 53), (40, 45, 50)), ("B", (30, 24, 20
 def stop(c):
     page(c, FULL, 2.3)
     for k, (name, v, yr, yt) in enumerate(ROWS):
-        f = frame(c, (0.5, 4.6), yr, (0.75 + 4.45 * k, 1.1, 4.4 + 4.45 * k, 4.9))
+        f = frame(c, (0.5, 4.6), yr, (0.7 + 4.4 * k, 1.1, 4.25 + 4.4 * k, 4.9))
         f.axes("", "", grid=True, xticks=[1, 2, 3, 4], xticklabels=[r"\mathrm{D}", r"\mathrm{T}", r"\mathrm{Q}", "5"], yticks=list(yt))
         p = [f(i + 1, w) for i, w in enumerate(v)]
         c.path(p, color=HF, width=1.0)
         for q, w in zip(p, v, strict=True):
             computed(c, q, HF, r=2.8)
             c.text(q, STRUT + f"{w:g}" + (".0" if w == 12 else ""), pos="above right" if w in (52, 30, 41.5, 24) else "above", gap=4)
-        c.text((2.6 + 4.45 * k, 5.4), STRUT + name + ", kJ/mol")
-        c.text((2.6 + 4.45 * k, 0.25), STRUT + "rung")
+        c.text((2.5 + 4.4 * k, 5.4), STRUT + name + ", kJ/mol")
+        c.text((2.5 + 4.4 * k, 0.25), STRUT + "rung")

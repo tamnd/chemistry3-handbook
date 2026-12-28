@@ -20,7 +20,7 @@ And then came a surprise that has little to do with chemistry. Lind did not know
 
 The thing in the fruit was found much later. It is ascorbic acid, $\ce{C6H8O6}$, and its other name is vitamin C. A hundred grams of a raw orange hold about 53 mg of it [@usdafdc2025]. That is 0.05 % of the mass. In molecules it is
 
-$$N = \frac{0.0532\ \mathrm{g}}{176.1\ \mathrm{g/mol}} \times 6.022\times 10^{23}\ \mathrm{mol^{-1}} = 1.8\times 10^{20}.$$
+$$N = \frac{\qty{0.0532}{}\ \mathrm{g}}{\qty{176.1}{}\ \mathrm{g/mol}} \times \qty{6.022e23}{}\ \mathrm{mol^{-1}} = \qty{1.8e20}{}.$$
 
 So "a small amount" is a small mass. It is still a great crowd.
 

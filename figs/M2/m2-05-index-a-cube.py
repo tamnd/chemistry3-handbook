@@ -94,7 +94,7 @@ def copper(c):
 
 @figure("m2-05-edge-from-each-line", size=(WIDE, 2.6), aspect="auto", kind="graph",
         alt="The edge of copper from each of eight lines against the angle. The dots lie between 361.4 and 361.7 pm. Dashed curves show what "
-            "a shift of 0.02 degrees does: 0.17 pm at 43 degrees and 0.03 pm at 145 degrees.")
+            "a shift of 0.02 degrees does: 0.16 pm at 43 degrees and 0.02 pm at 145 degrees.")
 def edges(c):
     f = ph.Frame(c, (30, 160), (361.0, 362.0), box=(0, 0, 9.0, 4.9))
     f.axes(r"2\theta", "a", r"{}^\circ", "pm", xticks=range(40, 161, 20), yticks=[361.0, 361.2, 361.4, 361.6, 361.8, 362.0],
@@ -105,8 +105,8 @@ def edges(c):
     c.segment(f(30, 361.5), f(160, 361.5), color=MARK, width=0.9)
     for hkl, d, _ in data.lines("Cu"):
         c.point(f(data.two_theta(d), 100 * d * math.sqrt(sum(i * i for i in hkl))), color=POTASH, r=2.4)
-    c.text(f(100, 361.8), "shift of 0.02 degrees", pos="center", color="mutedtext")
-    c.segment(f(74, 361.77), f(56, 361.63), color="muted", width=0.5)
+    c.text(f(74, 361.71), "shift of 0.02 degrees", pos="right", gap=2, color="mutedtext")
+    c.segment(f(74, 361.71), f(56, 361.63), color="muted", width=0.5)
 
 
 @figure("m2-05-check-index", size=(FULL, 1.9), kind="graph",

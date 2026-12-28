@@ -25,7 +25,7 @@ The gray does not ask which matter it is. Water, lead and a person can all have 
 
 *Compute.* $\qty{1}{J}/(\qty{4184}{J/K}) = \qty{0.00024}{K}$.
 
-*Look back.* That is a quarter of a thousandth of a degree. No fever thermometer sees it. Compare it with a sip of tea: 20 g of tea at 50 °C cool down to 37 °C in a person of 70 kg. If the body warmed like water, it would get $20 \times 13/70{,}000 = 0.0037$ degrees warmer. One sip of tea warms you as much as 16 gray would.
+*Look back.* That is a quarter of a thousandth of a degree. No fever thermometer sees it. Compare it with a sip of tea: 20 g of tea at 50 °C cool down to 37 °C in a person of 70 kg. If the body warmed like water, it would get $20 \times 13/70{,}000 = 0.0037$ degrees warmer. One sip of tea warms you as much as 16 gray would. That does not make 16 gray small. It is more than a hundred times the highest rung of the ladder in @sec:dse-rungs. Warmth is the wrong measure for rays.
 :::
 
 ::: figure fig:dse-warming {fig=p10-06-warming-that-nobody-feels width=1}

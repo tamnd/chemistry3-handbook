@@ -97,6 +97,8 @@ The last line of the table says that ether lies 44.5 kJ/mol above ethanol, by B3
 | half a quantum for each of the 21 vibrations | 209.1 | 208.3 | −0.8 |
 | warming from 0 K to 25 °C | 13.8 | 13.9 | 0.0 |
 
+In the last line the difference is 0.04 before rounding, and this is why 13.8 and 13.9 stand beside 0.0.
+
 *The sum.* $42.3 - 0.8 + 0.0 = \qty{41.5}{kJ/mol}$.
 
 *Compare.* The measured 49.9 ± 2.1 counts the same thing. So the calculation is 8.4 kJ/mol too low, and this is four times the band of the measurement.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p10-06-lamp-and-paint from figs/P10/p10-06-outside.py, function lamp; fig:dse-lamp-paint -->
-<metadata id="m3-figure">{"name": "p10-06-lamp-and-paint", "source": "figs/P10/p10-06-outside.py", "function": "lamp", "labels": ["fig:dse-lamp-paint"], "sha256": "18d2883582971aff71fe3d631d2d00a2327e62b2ce40eb68c558571bed9f4236", "kind": "drawing", "alt": "Two rooms, each with a person inside and the same person outside. In the left room a lamp shines on the person; outside nothing is on the person. In the right room the wall has wet paint and the person has touched it; outside there is paint on the sleeve and on the floor."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-lamp-and-paint", "source": "figs/P10/p10-06-outside.py", "function": "lamp", "labels": ["fig:dse-lamp-paint"], "sha256": "bc6be4bf1ca11872e43eaa47166cf57e8ce8b1b908d297489c84cc150e520e2f", "kind": "drawing", "alt": "Two rooms, each with a person inside and the same person outside. In the left room a lamp shines on the person; outside nothing is on the person. In the right room the wall has wet paint and the person has touched it; outside there is paint on the sleeve and on the floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

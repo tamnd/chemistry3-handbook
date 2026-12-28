@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i3-01-one-more-two-more from figs/I3/i3-01-clouds.py, function one_more; fig:snd-one-more -->
-<metadata id="m3-figure">{"name": "i3-01-one-more-two-more", "source": "figs/I3/i3-01-clouds.py", "function": "one_more", "labels": ["fig:snd-one-more"], "sha256": "badc43be0f3deb2ea15f8de346bee9a3da0464c509b9ca85801a089e09575d5b", "kind": "orbital", "alt": "Three ladders with nine full levels as a block and two levels with a star. Iron: both empty, moment 0.00. Cobalt: one electron, moment 1.73. Nickel: two electrons in two levels, moment 2.89."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-one-more-two-more", "source": "figs/I3/i3-01-clouds.py", "function": "one_more", "labels": ["fig:snd-one-more"], "sha256": "9fd4828ca1ebfd4bc619caa4a6421a876149375cad069e12d6b0d8ef3fa77e0a", "kind": "orbital", "alt": "Three ladders with nine full levels as a block and two levels with a star. Iron: both empty, moment 0.00. Cobalt: one electron, moment 1.73. Nickel: two electrons in two levels, moment 2.89."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

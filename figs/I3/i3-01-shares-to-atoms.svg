@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure i3-01-shares-to-atoms from figs/I3/i3-01-tables.py, function shares; fig:snd-shares -->
-<metadata id="m3-figure">{"name": "i3-01-shares-to-atoms", "source": "figs/I3/i3-01-tables.py", "function": "shares", "labels": ["fig:snd-shares"], "sha256": "286fc80cfedd478285a96580b9229df6b06b903a2674a168906751c4e5cf3234", "kind": "graph", "alt": "Three bars: iron 30.0 percent, carbon 64.6 percent, hydrogen 5.4 percent. Beside each bar the share divided by the mass of the atom and the count: 1 iron, 10 carbon, 10 hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-shares-to-atoms", "source": "figs/I3/i3-01-tables.py", "function": "shares", "labels": ["fig:snd-shares"], "sha256": "20eec9cb429d8f5ff6ac5eba504368b64e128010f186a7f2fc9ef8f1c417c5d0", "kind": "graph", "alt": "Three bars: iron 30.0 percent, carbon 64.6 percent, hydrogen 5.4 percent. Beside each bar the share divided by the mass of the atom and the count: 1 iron, 10 carbon, 10 hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

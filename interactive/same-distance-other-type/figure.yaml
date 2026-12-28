@@ -25,13 +25,13 @@ readout:
 say:
   eight:
     en: "Eight neighbours win, but only because they are nearly as close as six."
-    vi: "Tám láng giềng thắng, nhưng chỉ vì chúng gần như sát bằng sáu láng giềng."
+    vi: "Tám hàng xóm thắng, nhưng chỉ vì họ đứng gần như sát bằng sáu hàng xóm kia."
   even:
     en: "Now both types have about the same pull. Less than one percent of distance is enough for this."
-    vi: "Bây giờ hai kiểu có lực hút gần như nhau. Chỉ cần chưa tới một phần trăm khoảng cách."
+    vi: "Bây giờ hai kiểu có lực hút gần như nhau. Khoảng cách chỉ cần dài thêm chưa đến một phần trăm."
   six:
     en: "Six neighbours win. The larger constant does not pay for the longer way."
-    vi: "Sáu láng giềng thắng. Hằng số lớn hơn không bù được đường dài hơn."
+    vi: "Sáu hàng xóm thắng. Hằng số lớn hơn không bù được khoảng cách dài hơn."
 # Computed in Python with the constants of figs/M2/_m2_06.py.
 checks:
   - in: {r: 282, longer: 0}

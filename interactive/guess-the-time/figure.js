@@ -24,7 +24,7 @@ chbFigure("guess-the-time", (function () {
       for (j = 0; j < 4; j += 1) out += line("", px(1), py(1), px(10), py(Math.pow(10, POWERS[j])), ' stroke-width="' + (j === me ? 2.6 : 1) + '" stroke-opacity="' + (j === me ? 1 : 0.45) + '" ' + ink("stroke", COLOUR[j]));
       out += line("", px(v.size), Y0, px(v.size), py(m.hours * 60), ' stroke-width="1" stroke-dasharray="4 3" ' + ink("stroke", COLOUR[me]));
       out += '<circle cx="' + px(v.size).toFixed(1) + '" cy="' + py(m.hours * 60).toFixed(1) + '" r="6" ' + ink("fill", COLOUR[me]) + "/>";
-      out += text("num", X1, 14, NAMES[me] + (vi ? ", lũy thừa " : ", power ") + m.power, "end", " " + ink("fill", COLOUR[me]));
+      out += text("num", X1, 14, NAMES[me] + (vi ? ", luỹ thừa " : ", power ") + m.power, "end", " " + ink("fill", COLOUR[me]));
       return out;
     },
   };

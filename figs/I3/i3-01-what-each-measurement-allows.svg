@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i3-01-what-each-measurement-allows from figs/I3/i3-01-tables.py, function allows; fig:snd-allows -->
-<metadata id="m3-figure">{"name": "i3-01-what-each-measurement-allows", "source": "figs/I3/i3-01-tables.py", "function": "allows", "labels": ["fig:snd-allows"], "sha256": "286fc80cfedd478285a96580b9229df6b06b903a2674a168906751c4e5cf3234", "kind": "drawing", "alt": "A table with three measurements and two drawings. Kinds of hydrogen: tied not allowed, sandwich allowed. Magnet: no clear answer for both. Dipole: tied no clear answer, sandwich allowed."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-what-each-measurement-allows", "source": "figs/I3/i3-01-tables.py", "function": "allows", "labels": ["fig:snd-allows"], "sha256": "20eec9cb429d8f5ff6ac5eba504368b64e128010f186a7f2fc9ef8f1c417c5d0", "kind": "drawing", "alt": "A table with three measurements and two drawings. Kinds of hydrogen: tied not allowed, sandwich allowed. Magnet: no clear answer for both. Dipole: tied no clear answer, sandwich allowed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -47,7 +47,7 @@ The sum as arrows, one for each ion of the cell, as long as its number of electr
 
 ::: example ex:pdr-electrons (How weak is an odd line?)
 Count electrons for $f$: 10 for $\ce{Na+}$, 18 for $\ce{Cl-}$ and 18 for $\ce{K+}$. How strong is an odd line of salt, compared with an even one, for one stack of planes?
-$$ \left(\frac{4(18 - 10)}{4(18 + 10)}\right)^2 = \left(\frac{8}{28}\right)^2 = 0.082. $$
+$$ \left(\frac{4(18 - 10)}{4(18 + 10)}\right)^2 = \left(\frac{8}{28}\right)^2 = \qty{0.082}{}. $$
 That is 8 %. For $\ce{KCl}$ it is $(0/36)^2 = 0$. The odd lines vanish.
 :::
 

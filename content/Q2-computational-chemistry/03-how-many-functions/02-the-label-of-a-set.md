@@ -74,7 +74,7 @@ There is a trap in the count. In 6-31G\* some programs use six functions of the 
 Three families of sets: who made them, for what, and how you read the size.
 :::
 
-The sets of Pople's group are small and old. The paper with the star is from 1972 [@hehre1972]. They are good for a first look, and a huge number of older papers uses them.
+The sets of Pople's group are small and old. The paper with 6-31G is from 1972 [@hehre1972]. They are good for a first look, and a huge number of older papers uses them.
 
 Dunning's sets of 1989 have a plan [@dunning1989]. Each step of the ladder adds at once all kinds of functions that lower the energy by about the same amount. So the steps form a regular row, and one can guess where the row ends. @sec:bas-end lives from this.
 
