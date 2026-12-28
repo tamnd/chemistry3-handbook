@@ -29,9 +29,9 @@ An aldehyde could also give its electrons to NAD⁺ and take up water. It would 
 Step 7 gives off 18.9 kJ/mol, and ATP + water → ADP + $\mathrm{P_i}$ gives off 30.5 (standard values). *How much does it cost to join 3-phosphoglycerate with a free phosphate? And how far downhill is the way from the aldehyde to the plain acid?*
 
 *Solution.* Take step 7 backwards, +18.9, and add ATP + water, −30.5, also backwards, +30.5. The ATP drops out. What is left is
-$$ \text{3-phosphoglycerate} + \mathrm{P_i} \to \text{1,3-bisphosphoglycerate} + \ce{H2O}, \qquad \Delta G'^\circ = 18.9 + 30.5 = \qty{+49.4}{kJ/mol}. $$
+$$ \text{3-phosphoglycerate} + \mathrm{P_i} \to \text{1,3-bisphosphoglycerate} + \ce{H2O}, \qquad \Delta G'^\circ = \qty{18.9}{} + \qty{30.5}{} = \qty{+49.4}{kJ/mol}. $$
 Step 6 as a whole has +6.3 kJ/mol. So the other part, the aldehyde with NAD⁺ and water to the plain acid, has
-$$ 6.3 - 49.4 = \qty{-43.1}{kJ/mol}. $$
+$$ \qty{6.3}{} - \qty{49.4}{} = \qty{-43.1}{kJ/mol}. $$
 
 *Check.* Another page gives −50 and +50 for the two parts [@wikipediagapdh2026]. The sizes agree. The difference of 7 kJ/mol is about as large as the doubts of such tables, and you will meet these doubts again.
 :::
@@ -50,11 +50,11 @@ This is the general trick of the cell, and you will meet it in Chapter 7 twice m
 In the red cell there are 0.019 mmol/L of the aldehyde, 1.0 of phosphate and 0.001 of the product. The standard value is +6.30 kJ/mol. *What is $\Delta G$ if there is as much NADH as NAD⁺? What is it if there is a thousand times as much NAD⁺?*
 
 *Solution.* In mol/L the first part of the quotient is
-$$ \frac{1.0 \times 10^{-6}}{(1.9 \times 10^{-5}) \times (1.0 \times 10^{-3})} = 52.6. $$
+$$ \frac{\qty{1.0}{} \times 10^{-6}}{(\qty{1.9}{} \times 10^{-5}) \times (\qty{1.0}{} \times 10^{-3})} = \qty{52.6}{}. $$
 With equal amounts of NADH and NAD⁺ this is all, and
-$$ \Delta G = 6.30 + 2.579 \ln 52.6 = 6.30 + 10.22 = \qty{+16.5}{kJ/mol}. $$
+$$ \Delta G = \qty{6.30}{} + \qty{2.579}{} \ln \qty{52.6}{} = \qty{6.30}{} + \qty{10.22}{} = \qty{+16.5}{kJ/mol}. $$
 The step does not run. With 1000 times as much NAD⁺ we add $2.579 \times \ln(1/1000) = -17.8$, and
-$$ \Delta G = 16.5 - 17.8 = \qty{-1.3}{kJ/mol}. $$
+$$ \Delta G = \qty{16.5}{} - \qty{17.8}{} = \qty{-1.3}{kJ/mol}. $$
 
 *Check.* A factor of ten is worth 5.94 kJ/mol at 37 °C, so a factor of a thousand is worth 17.8.
 :::
