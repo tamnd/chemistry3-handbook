@@ -82,7 +82,7 @@ What the pieces foretell, and what was found. The last column says what the piec
 
 Three pieces $\ce{Fe(CO)4}$ make a triangle, as three $\ce{CH2}$ make cyclopropane. The triangle exists, but in $\ce{Fe3(CO)12}$ two of the carbon monoxide have gone into bridges. With osmium there are no bridges, and the picture is right again [@hoffmannlecture1981].
 
-What did the pieces not know? They know how many hands there are. They do not know that carbon monoxide likes to sit between two iron atoms, or that a new neighbour can walk in at a metal and not at a carbon atom.
+What did the pieces not know? They know how many hands there are. They do not know that carbon monoxide can sit between two iron atoms, or that a new neighbour can walk in at a metal and not at a carbon atom.
 
 Hoffmann said it himself. There is "no guarantee" that the product of such an exchange is stable. And: "being only a model it is certain to fail somewhere" [@hoffmannlecture1981]. That is a good thing to hear from the one who made it. A model that says where to look is useful, also when nothing is found there. Then one can ask *why not*, and that is a better question than one had before.
 
