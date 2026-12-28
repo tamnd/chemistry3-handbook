@@ -1,0 +1,13 @@
+key: yunker2011
+type: article
+authors: [Peter J. Yunker, Tim Still, Matthew A. Lohr, "A. G. Yodh"]
+title: "Suppression of the coffee-ring effect by shape-dependent capillary interactions"
+journal: Nature
+volume: 476
+year: 2011
+pages: 308-311
+doi: 10.1038/nature10344
+open: false
+note: "Read in a copy of the authors at the University of Pennsylvania: the first page and the captions. Round grains go to the rim and make a ring. Long grains catch each other at the surface and dry to an even spot."
+uses:
+  P8/04: "How the ring forms, and the long grains that make none."
