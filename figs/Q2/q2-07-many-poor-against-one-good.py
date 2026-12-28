@@ -10,7 +10,7 @@ def crowd(c):
     assert round(100 * low) == 27 and round(100 * sum(high)) == 73
     y0, k = 1.2, 0.68
     c.arrow((0.75, y0 - 0.15), (0.75, 5.5), color=GREY, width=0.8)
-    for e in range(0, 6):
+    for e in range(6):
         c.segment((0.67, y0 + k * e), (0.75, y0 + k * e), color=GREY, width=0.8)
         words(c, 0.55, y0 + k * e, str(e), pos="left", gap=0)
     words(c, 0.1, 5.85, "energy, kJ/mol", pos="right", gap=0)

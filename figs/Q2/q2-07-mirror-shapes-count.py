@@ -9,7 +9,7 @@ def mirror(c):
     atoms = of_collection("B_G")
     carbons = [i for i, a in enumerate(atoms) if a[0] == "C"]
     p = [atoms[i][1] for i in carbons]
-    near = lambda i: [j for j in range(4) if j != i and sum((u - v) ** 2 for u, v in zip(p[i], p[j])) < 2.6]  # noqa: E731
+    near = lambda i: [j for j in range(4) if j != i and sum((u - v) ** 2 for u, v in zip(p[i], p[j])) < 2.6]
     end = next(i for i in range(4) if len(near(i)) == 1)
     way = [end]
     while len(way) < 4:
@@ -19,7 +19,7 @@ def mirror(c):
     molecule(c, [(s, (-x, y, z)) for s, (x, y, z) in one], (10.2, 3.5), scale=0.95, turn=-25, tilt=20)
     dashes(c, (6.7, 0.9), (6.7, 5.3), color=HYBRID, width=1.2)
     words(c, 6.7, 5.65, "mirror", color=HYBRID)
-    a, b, d, e = (dict(enumerate(q for _, q in one))[carbons[i]] for i in way)
+    _, _, d, e = (dict(enumerate(q for _, q in one))[carbons[i]] for i in way)
     # the sign of the turn: toward the reader is plus z
     sign = (e[2] - d[2]) * 1.0
     left, right = ("−60°", "+60°") if sign < 0 else ("+60°", "−60°")

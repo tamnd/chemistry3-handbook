@@ -166,7 +166,7 @@ def ring(program):
     kinds, rows = [a.GetSymbol() for a in q.GetAtoms()], []
     for e in sorted(ends):
         turn, chair, x = ends[e][0]
-        rows.append([("chair" if chair else "twist"), "%.0f" % turn, len(ends[e]), e, xtb(program, x, ["--opt", "tight"], None, kinds)[0] * KJ])
+        rows.append([("chair" if chair else "twist"), f"{turn:.0f}", len(ends[e]), e, xtb(program, x, ["--opt", "tight"], None, kinds)[0] * KJ])
     return [r[:3] + ["%.1f" % (r[3] - rows[0][3]), "%.2f" % (r[4] - rows[0][4])] for r in rows]
 
 
@@ -185,7 +185,7 @@ def cheap(program):
         force = F.MMFFGetMoleculeForceField(q, p).CalcEnergy() * CAL
         x = [tuple(r) for r in q.GetConformer().GetPositions()]
         y = xtb(program, x, ["--opt", "tight"], v if v == first else None)[1]
-        rows.append([v if v == first else "free", "%.1f" % angle(x), "%.3f" % force, "%.1f" % angle(y), "%.7f" % xtb(program, y, [])[0]])
+        rows.append([v if v == first else "free", f"{angle(x):.1f}", f"{force:.3f}", f"{angle(y):.1f}", f"{xtb(program, y, [])[0]:.7f}"])
         print(*rows[-1], flush=True)
     write("cheap", ["held_deg", "MMFF94_deg", "MMFF94_kJ_mol", "GFN2_deg", "GFN2_Eh"], rows)
 
@@ -194,10 +194,10 @@ def xtb(program, x, args, hold=None, kinds=None):
     """The energy in hartree and the places after the run."""
     with tempfile.TemporaryDirectory() as d:
         with open(os.path.join(d, "a.xyz"), "w", encoding="utf-8") as f:
-            f.write("%d\n\n" % len(x) + "".join("%s %.8f %.8f %.8f\n" % (a, *p) for a, p in zip(kinds or [a for a, _ in chain(180)], x)))
+            f.write(f"{len(x)}\n\n" + "".join("{} {:.8f} {:.8f} {:.8f}\n".format(a, *p) for a, p in zip(kinds or [a for a, _ in chain(180)], x)))
         if hold is not None:
             with open(os.path.join(d, "hold.inp"), "w", encoding="utf-8") as f:
-                f.write("$constrain\n  force constant=5.0\n  dihedral: 1, 2, 3, 4, %.3f\n$end\n" % hold)
+                f.write(f"$constrain\n  force constant=5.0\n  dihedral: 1, 2, 3, 4, {hold:.3f}\n$end\n")
             args = args + ["--input", "hold.inp"]
         r = subprocess.run([program, "a.xyz", "--gfn", "2"] + args, cwd=d, capture_output=True, text=True, env=dict(os.environ, OMP_NUM_THREADS="1"), check=False).stdout
         e = [float(line.split()[-3]) for line in r.split("\n") if "TOTAL ENERGY" in line][-1]
@@ -228,7 +228,7 @@ def make():
             if v not in (180, 65):
                 more = {"constraints": os.path.join(d, "hold.txt")}
                 with open(more["constraints"], "w", encoding="utf-8") as f:
-                    f.write("$set\ndihedral 1 2 3 4 %d\n" % v)
+                    f.write(f"$set\ndihedral 1 2 3 4 {v}\n")
             ok, m = kernel(functional(m), maxsteps=80, **more)
         x = [tuple(p) for p in m.atom_coords(unit="Angstrom").tolist()]
         m = gto.M(atom=[(a, p) for (a, _), p in zip(chain(180), x)], basis="def2-tzvp", verbose=0)
@@ -236,8 +236,8 @@ def make():
         far = k.scf_summary["dispersion"]                                    # D4 adds the same number to each shape that has these places
         f = scf.RHF(m).density_fit().run(conv_tol=1e-10)
         e = mp.MP2(f, frozen=4).run().e_tot                                  # the four inner pairs stay where they are
-        rows.append(["free" if v in (180, 65) else v, "%.1f" % angle(x)] + ["%.7f" % u for u in (f.e_tot, k.e_tot - far, k.e_tot, e)])
-        shapes += [[rows[-1][1], a] + ["%.5f" % u for u in p] for (a, _), p in zip(chain(180), x)]
+        rows.append(["free" if v in (180, 65) else v, f"{angle(x):.1f}"] + [f"{u:.7f}" for u in (f.e_tot, k.e_tot - far, k.e_tot, e)])
+        shapes += [[rows[-1][1], a] + [f"{u:.5f}" for u in p] for (a, _), p in zip(chain(180), x)]
         print(ok, *rows[-1], flush=True)
         write("shapes", ["angle_deg", "atom", "x_angstrom", "y_angstrom", "z_angstrom"], shapes)
         write("good", ["held_deg", "angle_deg"] + [k + "_Eh" for k in METHODS], rows)
@@ -249,19 +249,20 @@ def check():
     far = min(few, key=lambda r: float(r["GFN2_Eh"]))
     print("angle  MMFF94   GFN2")
     for r in few:
-        print("%5s %7.1f %7.1f" % (r["MMFF94_deg"], float(r["MMFF94_kJ_mol"]) - min(float(s["MMFF94_kJ_mol"]) for s in few), (float(r["GFN2_Eh"]) - float(far["GFN2_Eh"])) * KJ))
+        e = float(r["MMFF94_kJ_mol"]) - min(float(s["MMFF94_kJ_mol"]) for s in few), (float(r["GFN2_Eh"]) - float(far["GFN2_Eh"])) * KJ
+        print(f"{r['MMFF94_deg']:>5} {e[0]:7.1f} {e[1]:7.1f}")
     print("angle  " + "  ".join(METHODS))
     for r in good:
         assert r["held_deg"] == "free" or abs(float(r["angle_deg"]) - float(r["held_deg"])) < 0.6
         t = [(float(r[k + "_Eh"]) - float(good[0][k + "_Eh"])) * KJ for k in METHODS]
         assert all(v > -1e-9 for v in t)                                       # the flat zigzag is the lowest by each method
-        print("%5s " % r["angle_deg"] + " ".join("%7.1f" % v for v in t))
+        print(f"{r['angle_deg']:>5} " + " ".join(f"{v:7.1f}" for v in t))
     gaps = table("gaps")
     assert len(gaps) == 15 and len(table("without-term")) == 13 and len({r["shape"] for r in table("chains")}) == 18
     for k in ("MMFF94", "GFN2"):
         off = [float(r[k + "_kJ_mol"]) - float(r["reference_kJ_mol"]) for r in gaps]
-        print("fifteen gaps, %s: mean of the errors %.2f, of their sizes %.2f, worst %.2f kJ/mol" % (k, sum(off) / 15, sum(map(abs, off)) / 15, max(off, key=abs)))
-    print("butane-turn: 6 angles, %d methods, all right" % (2 + len(METHODS)))
+        print(f"fifteen gaps, {k}: mean of the errors {sum(off) / 15:.2f}, of their sizes {sum(map(abs, off)) / 15:.2f}, worst {max(off, key=abs):.2f} kJ/mol")
+    print(f"butane-turn: 6 angles, {2 + len(METHODS)} methods, all right")
 
 
 if __name__ == "__main__":

@@ -7,7 +7,7 @@ from _q2_07 import EXACT, FULL, GREY, INK, dashes, figure, page, rect, shares, w
 def errors(c):
     page(c, FULL, 2.15)
     x0, k = 2.75, 0.098
-    of = lambda e: 100 * shares([(1, 0), (2, e)])[0]  # noqa: E731
+    of = lambda e: 100 * shares([(1, 0), (2, e)])[0]
     c.segment((x0, 1.1), (x0 + 100 * k, 1.1), color=INK, width=0.9)
     for v in range(0, 101, 20):
         c.segment((x0 + v * k, 1.1), (x0 + v * k, 1.0), color=INK, width=0.9)

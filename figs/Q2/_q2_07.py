@@ -88,6 +88,17 @@ def alanine(shape, level="GFN2-xTB"):
     return out
 
 
+def constants(atoms):
+    """The three rotational constants in MHz, the largest first, from the moments of inertia."""
+    m = np.array([{"H": 1.00782503, "C": 12.0, "N": 14.0030740, "O": 15.9949146}[a] for a, _ in atoms])
+    x = np.array([p for _, p in atoms])
+    x = x - m @ x / m.sum()
+    return [505379.0 / v for v in np.linalg.eigvalsh(sum(w * ((q @ q) * np.eye(3) - np.outer(q, q)) for w, q in zip(m, x)))]
+
+
+assert [round(v, 1) for v in constants(alanine(4))] == [5109.4, 3147.4, 2274.9]
+
+
 def of_collection(shape):
     """The atoms of one of the eighteen shapes of the alkanes."""
     return [(r["atom"], tuple(float(r[f"{k}_angstrom"]) for k in "xyz")) for r in data("butane-turn", "chains") if r["shape"] == shape]
@@ -192,7 +203,64 @@ def flat(atoms, i, j, k):
     return turned(atoms, i, j, k, "x")
 
 
-__all__ = ["BACK", "BUTANE_MEASURED", "CHEAP", "EXACT", "FIELD", "FILL", "FULL", "GREY", "HARTREE", "HYBRID", "INK", "MARK", "MEASURED", "R", "SMALL", "T0", "WARN", "XTB",
-           "alanine", "arrow", "box", "chain", "computed", "cos", "dashes", "data", "dist", "exp", "far", "figure", "fitted", "flat", "frame", "graph", "held", "lines", "log",
-           "measured", "molecule", "np", "num", "of_collection", "page", "pi", "radians", "record", "rect", "rows", "shares", "sin", "spread", "sqrt", "through", "tint", "triangle",
-           "turned", "with_bonds", "words"]
+__all__ = [
+    "BACK",
+    "BUTANE_MEASURED",
+    "CHEAP",
+    "EXACT",
+    "FIELD",
+    "FILL",
+    "FULL",
+    "GREY",
+    "HARTREE",
+    "HYBRID",
+    "INK",
+    "MARK",
+    "MEASURED",
+    "SMALL",
+    "T0",
+    "WARN",
+    "XTB",
+    "R",
+    "alanine",
+    "arrow",
+    "box",
+    "chain",
+    "computed",
+    "constants",
+    "cos",
+    "dashes",
+    "data",
+    "dist",
+    "exp",
+    "far",
+    "figure",
+    "fitted",
+    "flat",
+    "frame",
+    "graph",
+    "held",
+    "lines",
+    "log",
+    "measured",
+    "molecule",
+    "np",
+    "num",
+    "of_collection",
+    "page",
+    "pi",
+    "radians",
+    "record",
+    "rect",
+    "rows",
+    "shares",
+    "sin",
+    "spread",
+    "sqrt",
+    "through",
+    "tint",
+    "triangle",
+    "turned",
+    "with_bonds",
+    "words",
+]

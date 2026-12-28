@@ -47,7 +47,7 @@ def places(level, shape):
 
 def keep(level, shape, x):
     rows = [list(r.values()) for r in table("shapes") if (r["level"], r["shape"]) != (level, str(shape))]
-    write("shapes", ["level", "shape", "atom", "x_angstrom", "y_angstrom", "z_angstrom"], rows + [[level, shape, a] + ["%.5f" % v for v in p] for a, p in zip(ATOMS, x)])
+    write("shapes", ["level", "shape", "atom", "x_angstrom", "y_angstrom", "z_angstrom"], rows + [[level, shape, a] + [f"{v:.5f}" for v in p] for a, p in zip(ATOMS, x)])
 
 
 def angle(x, four):
@@ -128,14 +128,14 @@ def cheap(program):
     out = []
     for kind, a, b, c, s in rows:
         count[kind] = count.get(kind, 0) + 1
-        out.append([kind, count[kind]] + ["%.0f" % (v if v <= 180 else v - 360) for v in (a, b, c)] + [1 + order.index(s), "%.2f" % (s[0] - order[0][0])])
+        out.append([kind, count[kind]] + ["%.0f" % (v if v <= 180 else v - 360) for v in (a, b, c)] + [1 + order.index(s), f"{s[0] - order[0][0]:.2f}"])
     write("starts", ["kind", "start", "turn_N_deg", "turn_C_deg", "turn_O_deg", "end", "MMFF94_kJ_mol"], out)
     levels = []
     for n, s in enumerate(order, 1):
         keep("MMFF94", n, s[2])
         e, g, x = xtb(program, s[2], ["--ohess", "tight"])
         keep("GFN2-xTB", n, x)
-        levels.append([n, "%.2f" % (s[0] - order[0][0]), "%.6f" % e, "%.6f" % g])
+        levels.append([n, f"{s[0] - order[0][0]:.2f}", f"{e:.6f}", f"{g:.6f}"])
         print(*levels[-1], [round(v) for v in constants(x)], [round(angle(x, t)) for t in TURNS], flush=True)
     write("cheap", ["shape", "MMFF94_kJ_mol", "GFN2_Eh", "GFN2_G298_Eh"], levels)
     # The curve of the turn about the bond between C and the acid group, in both directions, with the other parts free
@@ -149,7 +149,7 @@ def cheap(program):
             for step in range(25):
                 v = begin + direction * 15 * step
                 y = xtb(program, y, ["--opt", "tight"], (TURNS[1], v))[2]
-                curve.append([hydroxyl, direction, (v + 180) % 360 - 180, "%.6f" % xtb(program, y, [])[0]])
+                curve.append([hydroxyl, direction, (v + 180) % 360 - 180, f"{xtb(program, y, [])[0]:.6f}"])
     write("turn", ["turn_O_deg", "direction", "turn_C_deg", "GFN2_Eh"], curve)
 
 
@@ -157,10 +157,10 @@ def xtb(program, x, args, hold=None):
     """Energy, Gibbs energy at 298.15 K and 1 bar (None without --ohess), and the places after the run."""
     with tempfile.TemporaryDirectory() as d:
         with open(os.path.join(d, "a.xyz"), "w", encoding="utf-8") as f:
-            f.write("%d\n\n" % len(x) + "".join("%s %.8f %.8f %.8f\n" % (a, *p) for a, p in zip(ATOMS, x)))
+            f.write(f"{len(x)}\n\n" + "".join("{} {:.8f} {:.8f} {:.8f}\n".format(a, *p) for a, p in zip(ATOMS, x)))
         if hold:
             with open(os.path.join(d, "hold.inp"), "w", encoding="utf-8") as f:
-                f.write("$constrain\n  force constant=1.0\n  dihedral: %s, %.3f\n$end\n" % (", ".join(str(i + 1) for i in hold[0]), hold[1]))
+                f.write("$constrain\n  force constant=1.0\n  dihedral: {}, {:.3f}\n$end\n".format(", ".join(str(i + 1) for i in hold[0]), hold[1]))
             args = args + ["--input", "hold.inp"]
         r = subprocess.run([program, "a.xyz", "--gfn", "2"] + args, cwd=d, capture_output=True, text=True, env=dict(os.environ, OMP_NUM_THREADS="1"), check=False).stdout
         def last(words):
@@ -211,7 +211,7 @@ def make():
         f = scf.RHF(m).density_fit().run(conv_tol=1e-10)
         e = mp.MP2(f, frozen=6).run().e_tot                # the six inner pairs stay where they are
         keep("B3LYP-D4", n, x)
-        rows.append([n, "%.3f" % math.dist((0, 0, 0), k.dip_moment(verbose=0)), "%.7f" % small.e_tot, "%.7f" % k.e_tot, "%.7f" % e])
+        rows.append([n, f"{math.dist((0, 0, 0), k.dip_moment(verbose=0)):.3f}", f"{small.e_tot:.7f}", f"{k.e_tot:.7f}", f"{e:.7f}"])
         print(ok, *rows[-1], [round(v) for v in constants(x)], [round(angle(x, t)) for t in TURNS], flush=True)
         write("energies", head, rows)
 
@@ -235,12 +235,12 @@ def check():
         n = r["shape"]
         t = [float(r["MMFF94_kJ_mol"]), (float(r["GFN2_Eh"]) - first) * KJ] + ([(float(e[n][k]) - low[k]) * KJ for k in low] if n in e else [])
         x = places("B3LYP-D4", n)
-        print(n, *("%.1f" % v for v in t), e[n]["dipole_D"] + " D " + " ".join("%.0f" % v for v in constants(x)) if x else "falls into " + same[n])
+        print(n, *(f"{v:.1f}" for v in t), e[n]["dipole_D"] + " D " + " ".join(f"{v:.0f}" for v in constants(x)) if x else "falls into " + same[n])
     r = random.Random(1)                                                        # the moments do not change when the molecule is turned
     x, a = places("GFN2-xTB", 1), r.random()
     y = [(p[0] * math.cos(a) - p[1] * math.sin(a), p[0] * math.sin(a) + p[1] * math.cos(a), p[2] + 3) for p in x]
     assert all(abs(u - v) < 1e-6 * u for u, v in zip(constants(x), constants(y)))
-    print("alanine-shapes: %d starts, %d shapes, all right" % (len(starts), len(e)))
+    print(f"alanine-shapes: {len(starts)} starts, {len(e)} shapes, all right")
 
 
 if __name__ == "__main__":

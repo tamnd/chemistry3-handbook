@@ -7,7 +7,7 @@ from _q2_07 import FULL, GREY, XTB, computed, dashes, figure, graph, np, page, s
 def share(c):
     page(c, FULL, 2.9)
     f = graph(c, (1.0, 1.15, 12.6, 6.45), (0, 1200), (0, 100), range(0, 1201, 200), range(0, 101, 20), "temperature, K", "share of anti, percent")
-    of = lambda t: 100 * shares([(1, 0), (2, 2.76)], t)[0]  # noqa: E731
+    of = lambda t: 100 * shares([(1, 0), (2, 2.76)], t)[0]
     through(c, f, [(0, 100)] + [(t, of(t)) for t in np.linspace(15, 1200, 200)], color=XTB, width=2.0)
     dashes(c, f(0, 100 / 3), f(1200, 100 / 3))
     words(c, *f(1190, 26), "one third: only the number of shapes counts", pos="left", gap=0, color=GREY)

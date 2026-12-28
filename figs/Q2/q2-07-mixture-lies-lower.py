@@ -11,7 +11,7 @@ def mixture(c):
     z = 1 + 2 * exp(-E / (R * T0))
     mean, free = 2 * E * exp(-E / (R * T0)) / z, -R * T0 * log(z)
     assert (round(mean, 2), round(free, 2)) == (1.09, -1.25)
-    at = lambda e: 2.75 + 1.35 * e  # noqa: E731
+    at = lambda e: 2.75 + 1.35 * e
     dashes(c, (0.6, at(0)), (12.9, at(0)), width=0.7)
     for x, e, w, name, col in ((1.9, 0, 1 / z, "anti", INK), (3.9, E, (1 - 1 / z) / 2, "gauche +", INK), (5.7, E, (1 - 1 / z) / 2, "gauche −", INK)):
         c.segment((x - 0.75, at(e)), (x + 0.75, at(e)), color=col, width=2.2)
