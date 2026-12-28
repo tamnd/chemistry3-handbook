@@ -52,7 +52,7 @@ The bottle of the opening page has come back, four times over. Somebody has coun
 
 ## What the books say {#sec:inv-books}
 
-Of the eighth that was left after three days, decay explains the greater part: 29 percent have not decayed. Of these the liquid holds only 42 of 100. The wall did most of its work on the first day. Then the curve gets flat, as if the wall and the water had come to an agreement. The seats are not full, for a trace never fills them. It is the *share* that has settled (@sec:inv-gram).
+Of what is gone from the liquid after three days, decay explains the greater part: 71 percent of all atoms have decayed. Of the 29 percent that have not, the liquid holds only 42 of 100. The wall did most of its work on the first day. Then the curve gets flat, as if the wall and the water had come to an agreement. The seats are not full, for a trace never fills them. It is the *share* that has settled (@sec:inv-gram).
 
 The pipette has held about three percent since the first minute. It touched the liquid once, before the clock began, and it says the same thing each day. The filter catches more each day. A filter that takes more and more from a clear liquid tells that something in the liquid has changed: the trace has found dust, and the dust stays on the filter.
 
