@@ -37,7 +37,7 @@ A molecule is a ruler too. A nitrogen, 0.43 nm wide, does not feel a crack of 0.
 ## Other gases {#sec:bet-other-gases}
 
 | Gas | Tile, nm² | Good for |
-| :--- | ---: | :------------------------------------- |
+| :----------- | ------: | :------------------------------------- |
 | Nitrogen, N₂ | 0.162 | most powders, from about a square metre in the tube |
 | Argon, Ar | 0.166 | walls with charges, because argon is a ball without a charged end |
 | Krypton, Kr | 0.202 | little area, because less gas stays outside the solid |
