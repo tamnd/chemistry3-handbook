@@ -1062,6 +1062,36 @@ symbols:
     concept: ""
     volume: T6/03-many-tanks-many-reactions
     local: true
+  - latex: f
+    macro: ""
+    meaning: "share of the rise in temperature that an exchanger gives back to the feed"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: w
+    macro: ""
+    meaning: "heat that a cooled wall takes for each kelvin, divided by what the stream takes"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: T_\mathrm{w}
+    macro: ""
+    meaning: "temperature of the cooled wall"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: S
+    macro: ""
+    meaning: "slope of the heat made at a steady state, in one problem; no selectivity"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: u
+    macro: ""
+    meaning: "degrees between the tank and its adiabatic line"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
   - latex: D_\mathrm{ax}
     macro: ""
     meaning: "dispersion coefficient along a vessel"
