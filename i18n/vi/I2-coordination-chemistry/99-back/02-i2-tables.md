@@ -167,9 +167,9 @@ Bước thứ nhất, $\log K_1$, ở 25 °C và lực ion bằng 0 [@phreeqcmin
 
 ## Một phân tử nước ở lại bao lâu {#sec:i2-table-water}
 
-Ở 25 °C. Các hằng số không có dấu sao lấy từ [@mejiarodriguez2023], còn bốn hằng số có dấu sao tính từ thời gian ở lại trung bình trong [@helmmerbach2019]. Thời gian ở lại trung bình bằng một chia cho hằng số. Rào là do chúng tôi tự tính.
+Ở 25 °C. Các hằng số không có dấu sao lấy từ [@mejiarodriguez2023], còn bốn hằng số có dấu sao tính từ thời gian ở lại trung bình trong [@helmmerbach2019]. Thời gian ở lại trung bình bằng một chia cho hằng số. Hàng rào là do chúng tôi tự tính.
 
-| Ion | Electron d | $k_\mathrm{ex}$, s⁻¹ | Thời gian ở lại trung bình | Rào, kJ/mol |
+| Ion | Electron d | $k_\mathrm{ex}$, s⁻¹ | Thời gian ở lại trung bình | Hàng rào, kJ/mol |
 | --- | --- | --- | --- | --- |
 | $\ce{Cu^2+}$ | 9 | $5{,}7 \times 10^{9}$ | 0,18 ns | 17 |
 | $\ce{Cr^2+}$ | 4 | hơn $1{,}2 \times 10^{8}$ | dưới 8,3 ns | dưới 27 |
