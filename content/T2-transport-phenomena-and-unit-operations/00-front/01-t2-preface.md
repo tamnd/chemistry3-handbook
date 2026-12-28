@@ -18,7 +18,7 @@ The second half has one more idea. Often the push dies on the way, because the t
 
 - Say if something moves by a stream or by the walk of its molecules, and how long it takes.
 - Draw a thin slice, write its balance, and get the profile from it.
-- Find the one resistance that sets the speed, and leave the others alone.
+- Find the one resistance that sets the speed, and leave the others as they are.
 - Turn a stream into a pure number, and read one curve for all pipes.
 - Choose a pump for a pipe, and say why it must not stand too high.
 - Say how large a heat exchanger must be, and what each degree costs.

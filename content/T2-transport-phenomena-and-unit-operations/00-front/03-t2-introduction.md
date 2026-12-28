@@ -16,7 +16,7 @@ From a cup to a tower. Part I looks at a slice, Part II at a machine that brings
 
 **How do you part what is mixed?** This is Part III, Chapters 8 to 12. It begins with one shirt and one bucket. Is it better to rinse once with all the water, or three times with a third? The same question makes a tower for two liquids that boil at nearly the same temperature (Chapter 9), and one that washes a gas (Chapter 10). Solids come next, with crystals, filters and dryers (Chapter 11). Last come a skin that lets only water through and a grain that holds only one gas (Chapter 12).
 
-At the very end you find a surprise. Mixing costs nothing, and parting always costs work. There is a least amount of it that no inventor can go below, and @sec:mbr-sea-price computes it for the sea.
+At the end you find a surprise. Mixing costs nothing, and parting always costs work. There is a least amount of it that no inventor can go below, and @sec:mbr-sea-price computes it for the sea.
 
 ## What this book is not {#sec:t2-what-it-is-not}
 
