@@ -1,0 +1,46 @@
+# P9, chapter 8. The cycle of Förster for 2-naphthol in five steps, in kJ/mol. The energies of light are means of absorption and glow, 329 and 360 nm, 350 and 425 nm.
+# The still picture is figs/P9/p9-08-squares.py, p9-08-around-the-square, which shows step 5.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: energy
+    label: {en: "Energy of the new side", vi: "Năng lượng của cạnh mới"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: sides
+    label: {en: "Sides that are known", vi: "Số cạnh đã biết"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "Step 1: the dark acid. You want to know how easily it loses its proton when it is excited."
+    vi: "Bước 1: axit trong bóng tối. Bạn muốn biết nó mất proton dễ đến mức nào khi bị kích thích."
+  photon:
+    en: "Step 2: the light of the acid. The colours of its absorption and of its glow give this side."
+    vi: "Bước 2: ánh sáng của axit. Màu hấp thụ và màu phát sáng của nó cho biết cạnh này."
+  proton:
+    en: "Step 3: back to the start, and the proton goes in the dark. The acid constant of the dark gives this side."
+    vi: "Bước 3: trở lại điểm đầu, và proton rời đi trong bóng tối. Hằng số axit trong bóng tối cho biết cạnh này."
+  second-photon:
+    en: "Step 4: the light of the base. Its photon is smaller, because its waves are longer."
+    vi: "Bước 4: ánh sáng của bazơ. Photon của nó nhỏ hơn, vì bước sóng dài hơn."
+  closed:
+    en: "Step 5: both ways end at the same corner, so the last side must be 17.9 kJ/mol. It stands for an acid constant with the exponent 3.1."
+    vi: "Bước 5: hai lối đi đến cùng một góc, nên cạnh cuối phải là 17,9 kJ/mol. Nó ứng với hằng số axit có số mũ 3,1."
+# From the constants of the SI in Python with 40 digits.
+checks:
+  - in: {step: 1}
+    out: {energy: 0, sides: 0, say: start}
+  - in: {step: 2}
+    out: {energy: 347.9512990757, sides: 1, say: photon}
+  - in: {step: 3}
+    out: {energy: 54.22609027408, sides: 2, say: proton}
+  - in: {step: 4}
+    out: {energy: 311.6322298151, sides: 3, say: second-photon}
+  - in: {step: 5}
+    out: {energy: 17.90702101343, sides: 4, say: closed}
