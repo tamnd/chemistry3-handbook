@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.77pt" height="180.07pt" viewBox="0 0 376.77 180.07">
-<!-- figure m2-09-sign-taken-apart from figs/M2/m2-09-sign-taken-apart.py, function sign; no label -->
-<metadata id="m3-figure">{"name": "m2-09-sign-taken-apart", "source": "figs/M2/m2-09-sign-taken-apart.py", "function": "sign", "labels": [], "sha256": "fd27b182db7dcf11230da93401f4621a531f4af5d66f737dc82297d1a6958995", "kind": "drawing", "alt": "A large sign with the letter V, the lower index Na and the upper index of one stroke. Three boxes explain it: what is there, nothing; on whose place, that of sodium; which charge against the perfect crystal, one negative. Below, three more signs are read in the same way."}</metadata>
+<!-- figure m2-09-sign-taken-apart from figs/M2/m2-09-sign-taken-apart.py, function sign; fig:vac-sign -->
+<metadata id="m3-figure">{"name": "m2-09-sign-taken-apart", "source": "figs/M2/m2-09-sign-taken-apart.py", "function": "sign", "labels": ["fig:vac-sign"], "sha256": "fd27b182db7dcf11230da93401f4621a531f4af5d66f737dc82297d1a6958995", "kind": "drawing", "alt": "A large sign with the letter V, the lower index Na and the upper index of one stroke. Three boxes explain it: what is there, nothing; on whose place, that of sodium; which charge against the perfect crystal, one negative. Below, three more signs are read in the same way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

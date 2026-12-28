@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.8pt" height="183.67pt" viewBox="0 0 361.8 183.67">
-<!-- figure m2-09-electron-in-an-empty-room from figs/M2/m2-09-electron-in-an-empty-room.py, function room; no label -->
-<metadata id="m3-figure">{"name": "m2-09-electron-in-an-empty-room", "source": "figs/M2/m2-09-electron-in-an-empty-room.py", "function": "room", "labels": [], "sha256": "9ccbc610eeead7646077022b98b1ea0984f4a104caa4b48473f2848a6082c247", "kind": "particles", "alt": "Left: a layer of salt with an empty chloride place in the middle. An electron cloud fills the place, dense in the middle and thin at the edge. Four sodium ions stand around it in the layer, and one more is above and one below the page. Right: a box with two levels. The electron is on the lower one, and an arrow to the upper one says that blue light is taken, 2.75 electronvolt."}</metadata>
+<!-- figure m2-09-electron-in-an-empty-room from figs/M2/m2-09-electron-in-an-empty-room.py, function room; fig:vac-electron -->
+<metadata id="m3-figure">{"name": "m2-09-electron-in-an-empty-room", "source": "figs/M2/m2-09-electron-in-an-empty-room.py", "function": "room", "labels": ["fig:vac-electron"], "sha256": "9ccbc610eeead7646077022b98b1ea0984f4a104caa4b48473f2848a6082c247", "kind": "particles", "alt": "Left: a layer of salt with an empty chloride place in the middle. An electron cloud fills the place, dense in the middle and thin at the edge. Four sodium ions stand around it in the layer, and one more is above and one below the page. Right: a box with two levels. The electron is on the lower one, and an arrow to the upper one says that blue light is taken, 2.75 electronvolt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

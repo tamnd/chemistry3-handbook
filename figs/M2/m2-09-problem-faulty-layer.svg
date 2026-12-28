@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.61pt" height="187.27pt" viewBox="0 0 281.61 187.27">
-<!-- figure m2-09-problem-faulty-layer from figs/M2/m2-09-problem-faulty-layer.py, function layer_problem; no label -->
-<metadata id="m3-figure">{"name": "m2-09-problem-faulty-layer", "source": "figs/M2/m2-09-problem-faulty-layer.py", "function": "layer_problem", "labels": [], "sha256": "14048061a55398faa532a139486e38b70b3835503f58260bd8b2dbacce0adea4", "kind": "drawing", "alt": "A layer of salt with ten columns and six rows. Two sodium places and one chloride place are empty, each a dashed ring. One calcium ion sits on a sodium place, a bromide ion on a chloride place, and a silver ion on a sodium place. The columns are counted from 1 at the left and the rows from 1 at the bottom."}</metadata>
+<!-- figure m2-09-problem-faulty-layer from figs/M2/m2-09-problem-faulty-layer.py, function layer_problem; fig:vac-problem-layer -->
+<metadata id="m3-figure">{"name": "m2-09-problem-faulty-layer", "source": "figs/M2/m2-09-problem-faulty-layer.py", "function": "layer_problem", "labels": ["fig:vac-problem-layer"], "sha256": "14048061a55398faa532a139486e38b70b3835503f58260bd8b2dbacce0adea4", "kind": "drawing", "alt": "A layer of salt with ten columns and six rows. Two sodium places and one chloride place are empty, each a dashed ring. One calcium ion sits on a sodium place, a bromide ion on a chloride place, and a silver ion on a sodium place. The columns are counted from 1 at the left and the rows from 1 at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

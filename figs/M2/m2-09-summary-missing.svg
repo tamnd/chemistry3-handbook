@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
-<!-- figure m2-09-summary-missing from figs/M2/m2-09-summary-missing.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "m2-09-summary-missing", "source": "figs/M2/m2-09-summary-missing.py", "function": "summary", "labels": [], "sha256": "8e402ff80d013034f9e60f3e3f666ce40b34eded30f395d84ab4d0bf7b7d15d8", "kind": "drawing", "alt": "Six panels. Fault: a small layer with an empty place. Sign: V with the lower index Na and a dash. Balance: places, mass, charge, each with a hook. Share: a curve with its lowest point beside zero. Dirt: a calcium ion beside an empty place. Colour: an electron in an empty place, and a yellow cube."}</metadata>
+<!-- figure m2-09-summary-missing from figs/M2/m2-09-summary-missing.py, function summary; fig:vac-summary -->
+<metadata id="m3-figure">{"name": "m2-09-summary-missing", "source": "figs/M2/m2-09-summary-missing.py", "function": "summary", "labels": ["fig:vac-summary"], "sha256": "8e402ff80d013034f9e60f3e3f666ce40b34eded30f395d84ab4d0bf7b7d15d8", "kind": "drawing", "alt": "Six panels. Fault: a small layer with an empty place. Sign: V with the lower index Na and a dash. Balance: places, mass, charge, each with a hook. Share: a curve with its lowest point beside zero. Dirt: a calcium ion beside an empty place. Colour: an electron in an empty place, and a yellow cube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

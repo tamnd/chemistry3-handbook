@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.61pt" height="176.47pt" viewBox="0 0 281.61 176.47">
-<!-- figure m2-09-check-hotter-or-colder from figs/M2/m2-09-check-hotter-or-colder.py, function two; no label -->
-<metadata id="m3-figure">{"name": "m2-09-check-hotter-or-colder", "source": "figs/M2/m2-09-check-hotter-or-colder.py", "function": "two", "labels": [], "sha256": "deec2c9ca49ee479e8693cd304d1e7b03b27543f97bf712b4aa9637847e3fd0c", "kind": "graph", "alt": "Log paper with two straight lines that cross at 800 kelvin at a share of 1 in 100,000. Line A falls from 3 in 10,000 at 1000 kelvin to 3 in 10,000,000,000 at 500 kelvin. Line B falls from 6 in 100,000 to 5 in 100,000,000."}</metadata>
+<!-- figure m2-09-check-hotter-or-colder from figs/M2/m2-09-check-hotter-or-colder.py, function two; fig:vac-check-lines -->
+<metadata id="m3-figure">{"name": "m2-09-check-hotter-or-colder", "source": "figs/M2/m2-09-check-hotter-or-colder.py", "function": "two", "labels": ["fig:vac-check-lines"], "sha256": "9ff63b95b7d54e8d039aa24419352ace988f1e73cff95f267e92f17fabe510b0", "kind": "graph", "alt": "Log paper with two straight lines that cross at 800 kelvin at a share of 1 in 100,000. Line A falls from 3 in 10,000 at 1000 kelvin to 3 in 10,000,000,000 at 500 kelvin. Line B falls from 6 in 100,000 to 5 in 100,000,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

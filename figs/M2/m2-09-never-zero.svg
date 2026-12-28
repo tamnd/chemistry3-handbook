@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="155.07pt" viewBox="0 0 378.1 155.07">
-<!-- figure m2-09-never-zero from figs/M2/m2-09-never-zero.py, function closer; no label -->
-<metadata id="m3-figure">{"name": "m2-09-never-zero", "source": "figs/M2/m2-09-never-zero.py", "function": "closer", "labels": [], "sha256": "931507678529b46a7454e7c75124c0fb5bbba14e951cd55886c346f083687417", "kind": "graph", "alt": "Three small graphs of cost and gain at 1000 K. In the first one the share goes up to 10 in a million, and the two lines lie close together. In the second one it goes up to one in ten million, and at the end the gain is 1.4 times the cost. In the third one it goes up to one in a thousand million, and the gain is 1.8 times the cost."}</metadata>
+<!-- figure m2-09-never-zero from figs/M2/m2-09-never-zero.py, function closer; fig:vac-never-zero -->
+<metadata id="m3-figure">{"name": "m2-09-never-zero", "source": "figs/M2/m2-09-never-zero.py", "function": "closer", "labels": ["fig:vac-never-zero"], "sha256": "750cf9d8285add214fa053e429681352063327943cc5b347965dc97af531212b", "kind": "graph", "alt": "Three small graphs of cost and gain at 1000 K. In the first one the share goes up to 10 in a million, and the two lines lie close together. In the second one it goes up to one in ten million, and at the end the gain is 1.4 times the cost. In the third one it goes up to one in a thousand million, and the gain is 1.8 times the cost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

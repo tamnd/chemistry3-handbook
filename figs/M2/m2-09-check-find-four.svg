@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.61pt" height="165.87pt" viewBox="0 0 281.61 165.87">
 <!-- figure m2-09-check-find-four from figs/M2/m2-09-check-find-four.py, function find; fig:vac-check-find -->
-<metadata id="m3-figure">{"name": "m2-09-check-find-four", "source": "figs/M2/m2-09-check-find-four.py", "function": "find", "labels": ["fig:vac-check-find"], "sha256": "6c6bdc25198768d75b7fe2806bb4ecfaa6366ee18d3035627a8eb2b9868614d5", "kind": "drawing", "alt": "A layer of salt with ten columns and six rows. Four things are not as they should be: an empty chloride place at the lower left, a bromide ion on a chloride place at the upper left, a sodium ion between four other ions at the right, and an empty sodium place at the lower right."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-check-find-four", "source": "figs/M2/m2-09-check-find-four.py", "function": "find", "labels": ["fig:vac-check-find"], "sha256": "3c7920ce618f08bddfad524274d7bdf0b47fb282b4daa07c52dc0055bf816df1", "kind": "drawing", "alt": "A layer of salt with ten columns and six rows. Four things are not as they should be: an empty chloride place at the lower left, a bromide ion on a chloride place at the upper left, a sodium ion between four other ions at the right, and an empty sodium place at the lower right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure m2-09-three-balances from figs/M2/m2-09-three-balances.py, function balances; no label -->
-<metadata id="m3-figure">{"name": "m2-09-three-balances", "source": "figs/M2/m2-09-three-balances.py", "function": "balances", "labels": [], "sha256": "ebabbd1f745c100fcb732d8147a61e930ff7f14afa37a53dcd2f0d7d1cdff80b", "kind": "drawing", "alt": "A table with two equations. The first one leaves out the empty place: its places are one for sodium and two for chloride, its mass is right, its charge is one positive. The second one has the empty place: two places of each kind, the same mass, charge zero."}</metadata>
+<!-- figure m2-09-three-balances from figs/M2/m2-09-three-balances.py, function balances; fig:vac-three-balances -->
+<metadata id="m3-figure">{"name": "m2-09-three-balances", "source": "figs/M2/m2-09-three-balances.py", "function": "balances", "labels": ["fig:vac-three-balances"], "sha256": "ebabbd1f745c100fcb732d8147a61e930ff7f14afa37a53dcd2f0d7d1cdff80b", "kind": "drawing", "alt": "A table with two equations. The first one leaves out the empty place: its places are one for sodium and two for chloride, its mass is right, its charge is one positive. The second one has the empty place: two places of each kind, the same mass, charge zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

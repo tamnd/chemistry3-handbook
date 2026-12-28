@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.61pt" height="169.27pt" viewBox="0 0 281.61 169.27">
-<!-- figure m2-09-check-which-defect from figs/M2/m2-09-check-which-defect.py, function which; no label -->
-<metadata id="m3-figure">{"name": "m2-09-check-which-defect", "source": "figs/M2/m2-09-check-which-defect.py", "function": "which", "labels": [], "sha256": "07183535f4cce2138ed66192245d1f61def922abac3d80cea9c29012aa1edbd8", "kind": "graph", "alt": "Density of potassium chloride against the share of calcium from 0 to 2 percent. Line A rises from 1.992 to 2.011 gram for each cubic centimetre, line B falls to 1.971. An open ring lies at 1 percent and 1.982, on line B."}</metadata>
+<!-- figure m2-09-check-which-defect from figs/M2/m2-09-check-which-defect.py, function which; fig:vac-check-density -->
+<metadata id="m3-figure">{"name": "m2-09-check-which-defect", "source": "figs/M2/m2-09-check-which-defect.py", "function": "which", "labels": ["fig:vac-check-density"], "sha256": "07183535f4cce2138ed66192245d1f61def922abac3d80cea9c29012aa1edbd8", "kind": "graph", "alt": "Density of potassium chloride against the share of calcium from 0 to 2 percent. Line A rises from 1.992 to 2.011 gram for each cubic centimetre, line B falls to 1.971. An open ring lies at 1 percent and 1.982, on line B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

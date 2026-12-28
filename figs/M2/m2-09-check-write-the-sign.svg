@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.5pt" height="165.87pt" viewBox="0 0 284.5 165.87">
-<!-- figure m2-09-check-write-the-sign from figs/M2/m2-09-check-write-the-sign.py, function four; no label -->
-<metadata id="m3-figure">{"name": "m2-09-check-write-the-sign", "source": "figs/M2/m2-09-check-write-the-sign.py", "function": "four", "labels": [], "sha256": "91215645bc39f4dd78d1e2ddd43709d79479d8cd93902859edd1b34cf6c75c60", "kind": "drawing", "alt": "A layer of sodium and chloride ions with four faults and the letters a to d beside them: a is a dashed ring on a chloride place, b is a potassium ion on a sodium place, c is a strontium ion on a sodium place, d is a dashed ring on a sodium place."}</metadata>
+<!-- figure m2-09-check-write-the-sign from figs/M2/m2-09-check-write-the-sign.py, function four; fig:vac-check-sign -->
+<metadata id="m3-figure">{"name": "m2-09-check-write-the-sign", "source": "figs/M2/m2-09-check-write-the-sign.py", "function": "four", "labels": ["fig:vac-check-sign"], "sha256": "91215645bc39f4dd78d1e2ddd43709d79479d8cd93902859edd1b34cf6c75c60", "kind": "drawing", "alt": "A layer of sodium and chloride ions with four faults and the letters a to d beside them: a is a dashed ring on a chloride place, b is a potassium ion on a sodium place, c is a strontium ion on a sodium place, d is a dashed ring on a sodium place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

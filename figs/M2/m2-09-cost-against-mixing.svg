@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.47pt" viewBox="0 0 378.1 205.47">
-<!-- figure m2-09-cost-against-mixing from figs/M2/m2-09-cost-against-mixing.py, function valley; no label -->
-<metadata id="m3-figure">{"name": "m2-09-cost-against-mixing", "source": "figs/M2/m2-09-cost-against-mixing.py", "function": "valley", "labels": [], "sha256": "86b2ec51c9a0fdf683dfec2fe783344c04dc497b022c69981ec2bcd7b6d48faa", "kind": "graph", "alt": "Two graphs against the share of empty places, from 0 to 14 in a million, at 1000 K. Left: the cost is a straight line that rises to 2.9 joule for each mole of salt. The gain from mixing is a curve that begins steeper than the line and bends down towards it. Right: the cost minus the gain falls at first, is lowest at 4.6 in a million with minus 0.076 joule, and is above zero from 12 in a million on."}</metadata>
+<!-- figure m2-09-cost-against-mixing from figs/M2/m2-09-cost-against-mixing.py, function valley; fig:vac-valley -->
+<metadata id="m3-figure">{"name": "m2-09-cost-against-mixing", "source": "figs/M2/m2-09-cost-against-mixing.py", "function": "valley", "labels": ["fig:vac-valley"], "sha256": "9f879fc8a82936bd1591cf492485691738c272c0d87e1163a11705c6178ac9e0", "kind": "graph", "alt": "Two graphs against the share of empty places, from 0 to 14 in a million, at 1000 K. Left: the cost is a straight line that rises to 2.9 joule for each mole of salt. The gain from mixing is a curve that begins steeper than the line and bends down towards it. Right: the cost minus the gain falls at first, is lowest at 4.6 in a million with minus 0.076 joule, and is above zero from 12 in a million on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

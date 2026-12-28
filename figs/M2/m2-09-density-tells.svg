@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.47pt" viewBox="0 0 378.1 169.47">
-<!-- figure m2-09-density-tells from figs/M2/m2-09-density-tells.py, function tells; no label -->
-<metadata id="m3-figure">{"name": "m2-09-density-tells", "source": "figs/M2/m2-09-density-tells.py", "function": "tells", "labels": [], "sha256": "559b8703f76779836ed837eba4586a251910ff29ac2b1f40aef50ca69621bb3c", "kind": "graph", "alt": "Density against the share of calcium from 0 to 2 percent. Both lines begin at 2.164 gram for each cubic centimetre. With chloride ions between the places the line rises to 2.203. With empty places for sodium it falls a little, to 2.159."}</metadata>
+<!-- figure m2-09-density-tells from figs/M2/m2-09-density-tells.py, function tells; fig:vac-density -->
+<metadata id="m3-figure">{"name": "m2-09-density-tells", "source": "figs/M2/m2-09-density-tells.py", "function": "tells", "labels": ["fig:vac-density"], "sha256": "559b8703f76779836ed837eba4586a251910ff29ac2b1f40aef50ca69621bb3c", "kind": "graph", "alt": "Density against the share of calcium from 0 to 2 percent. Both lines begin at 2.164 gram for each cubic centimetre. With chloride ions between the places the line rises to 2.203. With empty places for sodium it falls a little, to 2.159."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

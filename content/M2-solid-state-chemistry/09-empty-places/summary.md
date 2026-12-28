@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-Two people argued about a crystal without a fault. Both were partly right. Patience and care can remove borders, lines and most of the dirt. But a large crystal that is warmer than 0 K makes empty places by itself, because a few of them cost little and can be chosen in very many ways.
+Two people argued about a crystal without a fault. Both were partly right. Patience and care can remove borders, lines and most of the dirt. But a large crystal that is warmer than 0 K makes empty places by itself, because a few of them cost little and can be chosen in so many ways.
 
 Take out your prediction. The empty place of a sodium ion counts as $-1$. A positive charge is missing there, and all that is around it is still at home. If you wrote $+1$, you thought of the ion that left. If you wrote 0, you thought of the place and forgot its neighbours.
 

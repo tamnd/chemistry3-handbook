@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
-<!-- figure m2-09-charge-of-nothing from figs/M2/m2-09-charge-of-nothing.py, function nothing; no label -->
-<metadata id="m3-figure">{"name": "m2-09-charge-of-nothing", "source": "figs/M2/m2-09-charge-of-nothing.py", "function": "nothing", "labels": [], "sha256": "90bdae859853ae63a8efa2c4a22fb38bcd872c42826a0487a5c0ad5e3680167e", "kind": "drawing", "alt": "Three pictures as a sum. A layer of nine ions with an empty place for sodium in the middle is equal to the full layer of nine ions plus a single charge of minus one at the same place."}</metadata>
+<!-- figure m2-09-charge-of-nothing from figs/M2/m2-09-charge-of-nothing.py, function nothing; fig:vac-nothing -->
+<metadata id="m3-figure">{"name": "m2-09-charge-of-nothing", "source": "figs/M2/m2-09-charge-of-nothing.py", "function": "nothing", "labels": ["fig:vac-nothing"], "sha256": "90bdae859853ae63a8efa2c4a22fb38bcd872c42826a0487a5c0ad5e3680167e", "kind": "drawing", "alt": "Three pictures as a sum. A layer of nine ions with an empty place for sodium in the middle is equal to the full layer of nine ions plus a single charge of minus one at the same place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

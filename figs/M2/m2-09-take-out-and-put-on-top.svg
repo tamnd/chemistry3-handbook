@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.87pt" viewBox="0 0 378.1 165.87">
-<!-- figure m2-09-take-out-and-put-on-top from figs/M2/m2-09-take-out-and-put-on-top.py, function pair; no label -->
-<metadata id="m3-figure">{"name": "m2-09-take-out-and-put-on-top", "source": "figs/M2/m2-09-take-out-and-put-on-top.py", "function": "pair", "labels": [], "sha256": "61902e01de9d1ebbec6a755e733cab59253213c1d2523a5926a186f3807450db", "kind": "drawing", "alt": "Left: a perfect layer of sodium and chloride ions with an unfinished top row; one sodium ion and one chloride ion inside have a ring. Right: these two ions lie at the end of the top row, and two dashed rings show their empty places inside."}</metadata>
+<!-- figure m2-09-take-out-and-put-on-top from figs/M2/m2-09-take-out-and-put-on-top.py, function pair; fig:vac-take-out -->
+<metadata id="m3-figure">{"name": "m2-09-take-out-and-put-on-top", "source": "figs/M2/m2-09-take-out-and-put-on-top.py", "function": "pair", "labels": ["fig:vac-take-out"], "sha256": "61902e01de9d1ebbec6a755e733cab59253213c1d2523a5926a186f3807450db", "kind": "drawing", "alt": "Left: a perfect layer of sodium and chloride ions with an unfinished top row; one sodium ion and one chloride ion inside have a ring. Right: these two ions lie at the end of the top row, and two dashed rings show their empty places inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

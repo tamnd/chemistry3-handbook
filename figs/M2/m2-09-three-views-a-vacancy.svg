@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.32pt" height="162.27pt" viewBox="0 0 376.32 162.27">
 <!-- figure m2-09-three-views-a-vacancy from figs/M2/m2-09-three-views-a-vacancy.py, function views; fig:vac-three-views -->
-<metadata id="m3-figure">{"name": "m2-09-three-views-a-vacancy", "source": "figs/M2/m2-09-three-views-a-vacancy.py", "function": "views", "labels": ["fig:vac-three-views"], "sha256": "65e4e144f942edd85e318d31aacb8c5829bbcd0bb7c2a426608fecaeb5119b78", "kind": "three-views", "alt": "Three panels. For the eye: a yellow cube of salt. For the ions: a layer of sodium and chloride ions with one empty chloride place, a dashed ring, and an electron in it. On paper: the sign V with the lower index Cl and a cross, which says that an ion is missing, at the place of a chloride ion, with no additional charge."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-three-views-a-vacancy", "source": "figs/M2/m2-09-three-views-a-vacancy.py", "function": "views", "labels": ["fig:vac-three-views"], "sha256": "ac0c4d12aa05e16265d1a17accfde256af99476f47de06b073d7337b5a9bc53d", "kind": "three-views", "alt": "Three panels. For the eye: a yellow cube of salt. For the ions: a layer of sodium and chloride ions with one empty chloride place, a dashed ring, and an electron in it. On paper: the sign V with the lower index Cl and a cross, which says that an ion is missing, at the place of a chloride ion, with no additional charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

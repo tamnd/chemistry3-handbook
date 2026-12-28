@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
-<!-- figure m2-09-lab-cost-against-dirt from figs/M2/m2-09-lab-cost-against-dirt.py, function sheet; no label -->
-<metadata id="m3-figure">{"name": "m2-09-lab-cost-against-dirt", "source": "figs/M2/m2-09-lab-cost-against-dirt.py", "function": "sheet", "labels": [], "sha256": "fc26beaaf57ce8ec45e201f79f12024cd55a485d423409248c4973218aeea884", "kind": "graph", "alt": "Empty log paper. From left to right goes 1000 divided by the temperature in kelvin, from 0.9 to 3.5. Upwards goes the share of empty places, from one in ten to the power 18 to one in a hundred. One point is drawn already, for 1000 kelvin at 1.0 times ten to the power minus 4."}</metadata>
+<!-- figure m2-09-lab-cost-against-dirt from figs/M2/m2-09-lab-cost-against-dirt.py, function sheet; fig:vac-lab-sheet -->
+<metadata id="m3-figure">{"name": "m2-09-lab-cost-against-dirt", "source": "figs/M2/m2-09-lab-cost-against-dirt.py", "function": "sheet", "labels": ["fig:vac-lab-sheet"], "sha256": "fc26beaaf57ce8ec45e201f79f12024cd55a485d423409248c4973218aeea884", "kind": "graph", "alt": "Empty log paper. From left to right goes 1000 divided by the temperature in kelvin, from 0.9 to 3.5. Upwards goes the share of empty places, from one in ten to the power 18 to one in a hundred. One point is drawn already, for 1000 kelvin at 1.0 times ten to the power minus 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

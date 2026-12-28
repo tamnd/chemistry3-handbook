@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
-<!-- figure m2-09-blue-salt-of-a-mine from figs/M2/m2-09-blue-salt-of-a-mine.py, function mine; no label -->
-<metadata id="m3-figure">{"name": "m2-09-blue-salt-of-a-mine", "source": "figs/M2/m2-09-blue-salt-of-a-mine.py", "function": "mine", "labels": [], "sha256": "ab8777b536d4228ae438cbfb96f032da33a82f5d7d98f700df2caac8f216fe0a", "kind": "drawing", "alt": "Left: a wall of a mine with pale layers of rock salt. Between them lies an orange layer that is rich in potassium, and beside it are blue patches in the salt. Right: a clear cube of salt with a blue zone that has no sharp shape, and a small ball inside it with the words grain of sodium metal, 2.5 to 3 nanometres."}</metadata>
+<!-- figure m2-09-blue-salt-of-a-mine from figs/M2/m2-09-blue-salt-of-a-mine.py, function mine; fig:vac-blue -->
+<metadata id="m3-figure">{"name": "m2-09-blue-salt-of-a-mine", "source": "figs/M2/m2-09-blue-salt-of-a-mine.py", "function": "mine", "labels": ["fig:vac-blue"], "sha256": "ab8777b536d4228ae438cbfb96f032da33a82f5d7d98f700df2caac8f216fe0a", "kind": "drawing", "alt": "Left: a wall of a mine with pale layers of rock salt. Between them lies an orange layer that is rich in potassium, and beside it are blue patches in the salt. Right: a clear cube of salt with a blue zone that has no sharp shape, and a small ball inside it with the words grain of sodium metal, 2.5 to 3 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

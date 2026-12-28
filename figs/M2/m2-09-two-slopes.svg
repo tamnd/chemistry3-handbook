@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure m2-09-two-slopes from figs/M2/m2-09-two-slopes.py, function slopes; no label -->
-<metadata id="m3-figure">{"name": "m2-09-two-slopes", "source": "figs/M2/m2-09-two-slopes.py", "function": "slopes", "labels": [], "sha256": "7d8a3d5ae543ac8d9953dee5280e0434ed7e27ee7849d70af7f457c4f75ebfe7", "kind": "graph", "alt": "Log paper with the conductivity against the temperature, spaced as one over T. A steep dashed line belongs to a pure crystal. Three lines leave it, one after the other, towards the cold and go on with a smaller slope: with 100 foreign ions in a million near 1000 kelvin, with 10 near 840 kelvin, with 1 near 730 kelvin."}</metadata>
+<!-- figure m2-09-two-slopes from figs/M2/m2-09-two-slopes.py, function slopes; fig:vac-two-slopes -->
+<metadata id="m3-figure">{"name": "m2-09-two-slopes", "source": "figs/M2/m2-09-two-slopes.py", "function": "slopes", "labels": ["fig:vac-two-slopes"], "sha256": "7d8a3d5ae543ac8d9953dee5280e0434ed7e27ee7849d70af7f457c4f75ebfe7", "kind": "graph", "alt": "Log paper with the conductivity against the temperature, spaced as one over T. A steep dashed line belongs to a pure crystal. Three lines leave it, one after the other, towards the cold and go on with a smaller slope: with 100 foreign ions in a million near 1000 kelvin, with 10 near 840 kelvin, with 1 near 730 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,7 +6,7 @@ title: Dirt or heat
 
 ::: lab lab:vac-dirt-or-heat (Dirt or heat) {kind=activity materials="paper 1 piece" kit=kitchen}
 
-**The question.** Who makes more empty places in table salt at room temperature, the heat or the dirt? I expect the ______, by a factor of about ______.
+**The question.** Who makes more empty places in sodium chloride at room temperature, the heat or the dirt? I expect the ______, by a factor of about ______.
 
 You need a print of @fig:vac-lab-sheet. Its upright axis goes in powers of ten. Halfway between $10^{-6}$ and $10^{-4}$ lies $10^{-5}$.
 
@@ -15,7 +15,7 @@ You need a print of @fig:vac-lab-sheet. Its upright axis goes in powers of ten. 
 3. Lay the ruler along the points. Is it one straight line?
 4. Draw a level line for 1 foreign ion in a million, one for 10 and one for 100.
 5. Where do they cross your line? Read $1000/T$ there, and compute the three temperatures.
-6. Take a cheap table salt with 0.09 g of calcium in a kilogram. If all of it were in the crystal, this would be 130 in a million. Suppose that only one hundredth of it is there. Draw this line too.
+6. Now think of sodium chloride of a cheap kind, with 0.09 g of calcium in a kilogram. If all of it were in the crystal, this would be 130 in a million. Suppose that only one hundredth of it is there. Draw this line too.
 7. Go to 298 K. How many powers of ten lie between the two lines?
 :::
 

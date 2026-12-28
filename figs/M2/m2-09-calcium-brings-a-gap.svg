@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure m2-09-calcium-brings-a-gap from figs/M2/m2-09-calcium-brings-a-gap.py, function calcium; no label -->
-<metadata id="m3-figure">{"name": "m2-09-calcium-brings-a-gap", "source": "figs/M2/m2-09-calcium-brings-a-gap.py", "function": "calcium", "labels": [], "sha256": "5493a2d2ab43fc72c82202e38dc991fb7fb518eceec3aa78c76024825b8f7497", "kind": "drawing", "alt": "Left: a perfect layer of salt in which two sodium ions have a ring. In the middle: one calcium ion goes in, two sodium ions go out. Right: a calcium ion sits on one of the two places, and the other place is empty. The calcium counts as plus one and the empty place as minus one."}</metadata>
+<!-- figure m2-09-calcium-brings-a-gap from figs/M2/m2-09-calcium-brings-a-gap.py, function calcium; fig:vac-calcium -->
+<metadata id="m3-figure">{"name": "m2-09-calcium-brings-a-gap", "source": "figs/M2/m2-09-calcium-brings-a-gap.py", "function": "calcium", "labels": ["fig:vac-calcium"], "sha256": "5493a2d2ab43fc72c82202e38dc991fb7fb518eceec3aa78c76024825b8f7497", "kind": "drawing", "alt": "Left: a perfect layer of salt in which two sodium ions have a ring. In the middle: one calcium ion goes in, two sodium ions go out. Right: a calcium ion sits on one of the two places, and the other place is empty. The calcium counts as plus one and the empty place as minus one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

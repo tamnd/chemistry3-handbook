@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure m2-09-ways-to-leave-two-out from figs/M2/m2-09-ways-to-leave-two-out.py, function ways; no label -->
-<metadata id="m3-figure">{"name": "m2-09-ways-to-leave-two-out", "source": "figs/M2/m2-09-ways-to-leave-two-out.py", "function": "ways", "labels": [], "sha256": "788c149ae8bbc87786fc256fb6d0db55dfe0e1dc541aac9b6fa43c48dc559403", "kind": "drawing", "alt": "Left: six small squares of four places, and in each of them two other places are empty. Middle: nine places, two of them empty, one of 36 ways. Right: sixteen places, two of them empty, one of 120 ways."}</metadata>
+<!-- figure m2-09-ways-to-leave-two-out from figs/M2/m2-09-ways-to-leave-two-out.py, function ways; fig:vac-ways -->
+<metadata id="m3-figure">{"name": "m2-09-ways-to-leave-two-out", "source": "figs/M2/m2-09-ways-to-leave-two-out.py", "function": "ways", "labels": ["fig:vac-ways"], "sha256": "ed84ea60bf566e0d972262b827c1d72e0a339df8f758f5ba8e4e13aa35409848", "kind": "drawing", "alt": "Left: six small squares of four places, and in each of them two other places are empty. Middle: nine places, two of them empty, one of 36 ways. Right: sixteen places, two of them empty, one of 120 ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

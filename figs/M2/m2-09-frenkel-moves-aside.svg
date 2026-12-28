@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="173.07pt" viewBox="0 0 378.1 173.07">
-<!-- figure m2-09-frenkel-moves-aside from figs/M2/m2-09-frenkel-moves-aside.py, function aside; no label -->
-<metadata id="m3-figure">{"name": "m2-09-frenkel-moves-aside", "source": "figs/M2/m2-09-frenkel-moves-aside.py", "function": "aside", "labels": [], "sha256": "fbc6f8ab62b89a2ff0e6c721c09fb59766f040cfc1985d38f8fa866f3276a4e5", "kind": "drawing", "alt": "Left: a layer of silver and chloride ions. One silver place is a dashed ring, and an arrow leads from it to a silver ion that is squeezed in between four ions. Right: a small cube with four silver ions and four chloride ions at its corners and one more silver ion in its middle."}</metadata>
+<!-- figure m2-09-frenkel-moves-aside from figs/M2/m2-09-frenkel-moves-aside.py, function aside; fig:vac-frenkel -->
+<metadata id="m3-figure">{"name": "m2-09-frenkel-moves-aside", "source": "figs/M2/m2-09-frenkel-moves-aside.py", "function": "aside", "labels": ["fig:vac-frenkel"], "sha256": "fbc6f8ab62b89a2ff0e6c721c09fb59766f040cfc1985d38f8fa866f3276a4e5", "kind": "drawing", "alt": "Left: a layer of silver and chloride ions. One silver place is a dashed ring, and an arrow leads from it to a silver ion that is squeezed in between four ions. Right: a small cube with four silver ions and four chloride ions at its corners and one more silver ion in its middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
