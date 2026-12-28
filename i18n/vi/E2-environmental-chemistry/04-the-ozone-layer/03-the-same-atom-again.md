@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Lại nguyên tử ấy
 source: content/E2-environmental-chemistry/04-the-ozone-layer/03-the-same-atom-again.md
 source_hash: 6491a216
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Lại nguyên tử ấy
 ---
 
 ## Một người giúp cho sự kết thúc {#sec:ozn-helper}

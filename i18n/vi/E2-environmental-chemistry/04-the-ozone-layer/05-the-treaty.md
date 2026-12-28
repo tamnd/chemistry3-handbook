@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Bản hiệp ước
 source: content/E2-environmental-chemistry/04-the-ozone-layer/05-the-treaty.md
 source_hash: 62b83629
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Bản hiệp ước
 ---
 
 ## Một chất khí mà không gì làm hại nổi {#sec:ozn-cfc}

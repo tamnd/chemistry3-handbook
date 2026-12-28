@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Một lỗ thủng trên trời, và cuốn sổ
 source: content/E2-environmental-chemistry/04-the-ozone-layer/09-a-hole-in-the-sky.md
 source_hash: 4606ddfb
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Một lỗ thủng trên trời, và cuốn sổ
 ---
 
 Một cái tên hay có thể dẫn bạn đi lạc. "Lỗ thủng tầng ozone" là một cái tên như thế. Với hiểu lầm đầu tiên dưới đây, đã có các nghiên cứu. Với ba hiểu lầm còn lại, chúng tôi không tìm thấy nghiên cứu nào, nên chúng tôi không nói có bao nhiêu người nghĩ như vậy.

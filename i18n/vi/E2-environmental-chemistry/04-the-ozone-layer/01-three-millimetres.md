@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Ba milimét
 source: content/E2-environmental-chemistry/04-the-ozone-layer/01-three-millimetres.md
 source_hash: 5e177e11
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Ba milimét
 ---
 
 ## Một tầng mà không phải là tầng {#sec:ozn-three}

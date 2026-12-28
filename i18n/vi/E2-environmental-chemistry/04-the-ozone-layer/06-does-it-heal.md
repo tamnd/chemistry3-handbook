@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Tầng ozone có lành lại không?
 source: content/E2-environmental-chemistry/04-the-ozone-layer/06-does-it-heal.md
 source_hash: 6aa661de
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Tầng ozone có lành lại không?
 ---
 
 ## Sự lành lại dài bằng một đời người {#sec:ozn-heal}

@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Oxygen trong ánh sáng
 source: content/E2-environmental-chemistry/04-the-ozone-layer/02-oxygen-in-the-light.md
 source_hash: 99600bf4
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Oxygen trong ánh sáng
 ---
 
 ## Bốn phản ứng {#sec:ozn-four}

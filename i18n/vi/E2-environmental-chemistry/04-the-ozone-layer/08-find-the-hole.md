@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Tự mình tìm lỗ thủng
 source: content/E2-environmental-chemistry/04-the-ozone-layer/08-find-the-hole.md
 source_hash: 81af1195
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Tự mình tìm lỗ thủng
 ---
 
 Đây là một bài thí nghiệm trên giấy với các con số thật. NASA đưa chúng lên mạng, mỗi mùa xuân một dòng, từ năm 1979 [@nasaozonewatch2026]. Bạn đã đọc rằng lỗ thủng được tìm ra năm 1985, và có thể nó đang lành lại. Bây giờ bạn là quan toà.

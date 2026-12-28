@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Tầng ozone
 source: content/E2-environmental-chemistry/04-the-ozone-layer/index.md
 source_hash: 3802a1b5
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Tầng ozone
 ---
 
 ::: figure fig:ozn-opening {fig=e2-04-opening-hut width=1}

@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Bài tập
 source: content/E2-environmental-chemistry/04-the-ozone-layer/exercises.md
 source_hash: 2f7f38a0
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Bài tập
 ---
 
 Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một hình vẽ. Ba sao có thể mất cả một buổi tối, và mỗi bài ba sao đều có gợi ý trong phần lời giải. Bạn cần bút chì, giấy kẻ ô và máy tính cầm tay. Tất cả đều làm trên giấy. Ở đâu các con số là tự nghĩ ra thì đề bài nói rõ.

@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Một nguyên tử và một chồng giấy
 source: content/E2-environmental-chemistry/04-the-ozone-layer/07-one-atom-and-a-heap-of-paper.md
 source_hash: c2db2d73
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Một nguyên tử và một chồng giấy
 ---
 
 **Chưa có người nào làm thử.** Các con số dự kiến đến từ một phép tính. Chưa có ai làm thí nghiệm này cho chúng tôi.
@@ -18,7 +16,7 @@ Và đoán thêm một điều. Bạn chơi hai mươi lần. Hai mươi con s�
 
 ::: lab lab:ozn-slips (Một chuỗi dài bao nhiêu?) {kind=activity kit=kitchen adult=true materials="paper 2 pieces, dice 1 piece"}
 
-Bạn cần hai tờ giấy, một cây bút chì và một con xúc xắc. Một giờ là đủ cho cả hai trò chơi. Trước khi bạn bắt đầu, một người lớn cắt giấy thành 41 mẩu, mỗi mẩu to bằng con tem. Trong phòng không có trẻ dưới sáu tuổi và không có thú nuôi, vì trẻ nhỏ có thể bị hóc con xúc xắc hoặc mẩu giấy. Không cho thứ gì vào miệng. Nếu có người bị hóc hoặc đã nuốt con xúc xắc, hãy gọi ngay số cấp cứu của nước bạn. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______. Cuối cùng, bạn đếm lại con xúc xắc và các mẩu giấy. Giấy thì bỏ vào chỗ giấy vụn.
+Bạn cần hai tờ giấy, một cây bút chì và một con xúc xắc. Một giờ là đủ cho cả hai trò chơi. Trước khi bạn bắt đầu, một người lớn cắt giấy thành 41 mẩu, mỗi mẩu to bằng con tem. Trong phòng không có trẻ dưới sáu tuổi và không có thú nuôi, vì trẻ nhỏ có thể bị hóc con xúc xắc hoặc mẩu giấy. Không cho thứ gì vào miệng. Nếu có người bị hóc hoặc đã nuốt con xúc xắc, hãy gọi ngay số cấp cứu ở nơi bạn sống. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______. Cuối cùng, bạn đếm lại con xúc xắc và các mẩu giấy. Giấy thì bỏ vào chỗ giấy vụn.
 
 ::: figure fig:ozn-lab-slips {fig=e2-04-lab-slips width=1}
 Ba loại mẩu giấy, mặt trước và mặt sau, và một vòng của trò chơi. Mẩu giấy chỉ được lật lại, không bao giờ bị lấy đi.

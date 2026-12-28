@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Lời giải
 source: content/E2-environmental-chemistry/04-the-ozone-layer/solutions.md
 source_hash: a13db32f
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Lời giải
 ---
 
 ## Các câu tự kiểm tra

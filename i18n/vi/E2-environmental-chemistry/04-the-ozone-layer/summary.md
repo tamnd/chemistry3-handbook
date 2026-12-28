@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Tóm tắt
 source: content/E2-environmental-chemistry/04-the-ozone-layer/summary.md
 source_hash: 1f9b9551
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Tóm tắt
 ---
 
 Một nguyên tử có thể phá huỷ một trăm nghìn phân tử, vì sau mỗi vòng nó lại quay về. Vì thế một chất khí có lượng rất ít đã làm mỏng được tấm khiên của cả Trái Đất, và một hiệp ước đã chặn được nó. @fig:ozn-summary vẽ con đường từ ánh sáng đến luật pháp trên một trang.

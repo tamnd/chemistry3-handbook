@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Vì sao ở phương nam, vì sao vào mùa xuân
 source: content/E2-environmental-chemistry/04-the-ozone-layer/04-why-the-south-why-in-spring.md
 source_hash: aa2b781c
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Vì sao ở phương nam, vì sao vào mùa xuân
 ---
 
 ## Một câu đố có bốn cánh cửa {#sec:ozn-riddle}

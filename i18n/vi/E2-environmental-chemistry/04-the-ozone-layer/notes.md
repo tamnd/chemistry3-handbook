@@ -1,11 +1,9 @@
 ---
-title: ---
+title: Ghi chú
 source: content/E2-environmental-chemistry/04-the-ozone-layer/notes.md
 source_hash: 0395ef95
 translator: agent:vi-2026-12
 reviewed_by: ""
----
-title: Ghi chú
 ---
 
 ## Lịch sử
