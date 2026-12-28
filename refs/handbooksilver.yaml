@@ -1,0 +1,11 @@
+key: handbooksilver
+type: web
+title: "Silver (Handbook of Mineralogy)"
+publisher: Mineral Data Publishing and the Mineralogical Society of America
+year: 2005
+url: https://www.handbookofmineralogy.org/pdfs/silver.pdf
+accessed: 2026-12-28
+open: true
+note: "The measured density is 10.1 to 11.1, and 10.5 for the pure metal. All densities are in g/cm3."
+uses:
+  M2/01: "The measured density, to compare with the one of the cell."

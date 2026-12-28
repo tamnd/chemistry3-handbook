@@ -33,16 +33,16 @@ readout:
 say:
   low:
     en: "All upper halves have the same sign, and no line crosses the ring. This is the lowest level."
-    vi: "Mọi nửa trên có cùng dấu, và không đường nào cắt vòng. Đây là mức thấp nhất."
+    vi: "Mọi nửa trên có cùng dấu, và không đường nào cắt ngang vòng. Đây là mức thấp nhất."
   two:
     en: "One line crosses the ring, so the sign changes twice. Two combinations have this energy."
-    vi: "Một đường cắt vòng, nên dấu đổi hai lần. Có hai tổ hợp mang năng lượng này."
+    vi: "Một đường cắt ngang vòng, nên dấu đổi hai lần. Hai tổ hợp có năng lượng này."
   four:
     en: "Two lines cross the ring, so the sign changes four times. Two combinations have this energy, and both are empty."
-    vi: "Hai đường cắt vòng, nên dấu đổi bốn lần. Có hai tổ hợp mang năng lượng này, và cả hai đều trống."
+    vi: "Hai đường cắt ngang vòng, nên dấu đổi bốn lần. Hai tổ hợp có năng lượng này, và cả hai đều trống."
   top:
     en: "Three lines cross the ring, and all neighbours have opposite signs. This is the highest level, and it is empty."
-    vi: "Ba đường cắt vòng, và mọi nguyên tử kề nhau đều trái dấu. Đây là mức cao nhất, và nó trống."
+    vi: "Ba đường cắt ngang vòng, và hai nguyên tử cạnh nhau nào cũng trái dấu. Đây là mức cao nhất, và nó trống."
 checks:
   - in: {pattern: 1, turn: 0, tilt: 0}
     out: {x: 2, changes: 0, electrons: 2, say: low}

@@ -1,0 +1,39 @@
+# P8, chapter 1. The surface tension of water by the formula of the IAPWS (2014), 235.8 τ^1.256 (1 - 0.625 τ) mN/m. The still picture is figs/P8/p8-01-tension-falls-with-heat.py.
+inputs:
+  - key: t
+    label: {en: "Temperature (°C)", vi: "Nhiệt độ (°C)"}
+    min: 0
+    max: 370
+    step: 5
+    start: 25
+readout:
+  - key: g
+    label: {en: "Surface tension", vi: "Sức căng bề mặt"}
+    unit: "mN/m"
+    digits: 2
+  - key: s
+    label: {en: "Loss for each degree more", vi: "Phần mất đi khi nóng thêm một độ"}
+    unit: "mN/(m K)"
+    digits: 3
+say:
+  kitchen:
+    en: "This is the kitchen. Each degree takes nearly the same small part, and the line is nearly straight."
+    vi: "Đây là vùng nhiệt độ trong bếp. Mỗi độ lấy đi một phần nhỏ gần như bằng nhau, và đường biểu diễn gần như thẳng."
+  steam:
+    en: "The water is liquid only because its own steam presses on it. The tension goes on falling."
+    vi: "Nước vẫn lỏng chỉ vì chính hơi của nó ép lên nó. Sức căng tiếp tục giảm."
+  end:
+    en: "Near the critical point at 374 °C, water and steam become alike. The price of the edge goes to zero."
+    vi: "Gần điểm tới hạn ở 374 °C, nước và hơi trở nên giống nhau. Cái giá của bề mặt tiến về không."
+# computed again in Python
+checks:
+  - in: {t: 0}
+    out: {g: 75.64766822989493, s: 0.13970964941785619, say: kitchen}
+  - in: {t: 25}
+    out: {g: 71.97220523022963, s: 0.15420408221115875, say: kitchen}
+  - in: {t: 100}
+    out: {g: 58.911868587664074, s: 0.19272948234671555, say: kitchen}
+  - in: {t: 250}
+    out: {g: 26.043004259661718, s: 0.23533087016242185, say: steam}
+  - in: {t: 370}
+    out: {g: 0.3882236758398852, s: 0.12319403328869707, say: end}

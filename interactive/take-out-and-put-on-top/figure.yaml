@@ -1,0 +1,42 @@
+# M2, chapter 9. One layer of an ideal crystal, no numbers from a measurement. The still picture is figs/M2/m2-09-take-out-and-put-on-top.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: na
+    label: {en: "Empty sodium places", vi: "Số nút natri để trống"}
+    digits: 0
+  - key: cl
+    label: {en: "Empty chloride places", vi: "Số nút clorua để trống"}
+    digits: 0
+  - key: inside
+    label: {en: "Charge of the inside, against perfect", vi: "Điện tích bên trong, so với tinh thể hoàn hảo"}
+    digits: 0
+say:
+  perfect:
+    en: "Each place inside has its ion. Two ions have a ring, and they will move."
+    vi: "Nút nào bên trong cũng có ion của nó. Hai ion được khoanh tròn sẽ dời chỗ."
+  out:
+    en: "A sodium ion is on its way out. Behind it stays a place with a charge of minus one."
+    vi: "Một ion natri đang đi ra. Nó để lại một nút mang điện tích âm một."
+  alone:
+    en: "The sodium ion sits on top. The inside is negative and the surface is positive, and this costs much energy."
+    vi: "Ion natri đã nằm trên mặt. Bên trong âm, bề mặt dương, và điều này tốn nhiều năng lượng."
+  both:
+    en: "A chloride ion follows. The inside has no charge again."
+    vi: "Một ion clorua đi theo. Bên trong lại không còn điện tích."
+  built:
+    en: "Both ions build the top row. The crystal has the same ions as before and two places more. This is a Schottky pair."
+    vi: "Cả hai ion xây tiếp hàng trên cùng. Tinh thể vẫn có từng ấy ion và thêm hai nút. Đây là một cặp Schottky."
+# Counted by hand in the drawing.
+checks:
+  - in: {step: 0}
+    out: {na: 0, cl: 0, inside: 0, say: perfect}
+  - in: {step: 2}
+    out: {na: 1, cl: 0, inside: -1, say: alone}
+  - in: {step: 4}
+    out: {na: 1, cl: 1, inside: 0, say: built}

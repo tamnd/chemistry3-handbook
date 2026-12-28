@@ -9,7 +9,7 @@ RIGHT = ("What does one electron cost?", "How many signals does a lamp show?", "
 
 
 @figure("f7-10-two-true-pictures", size=(FULL, 2.7), kind="drawing",
-        alt="Two boxes. The left one shows methane with four bonds and has three questions: how long is a bond, which angle do two bonds make, which bond breaks in a reaction. The right one shows a level with two electrons under a level with six, and has three questions: what does one electron cost, how many signals does a lamp show, how many electrons share a level. Between them stands: the same eight electrons.")
+        alt="Two boxes. The left one shows methane with four bonds and has three questions: how long is a bond, which angle do two bonds make, which bond breaks in a reaction. The right one shows a level with two electrons under a level with six, and has three questions: what does one electron cost, how many signals does a lamp show, how many electrons share a level.")
 def pictures(c):
     page(c, FULL, 2.7)
     for x, title, words in ((0.15, "four bonds", LEFT), (7.0, "two levels", RIGHT)):

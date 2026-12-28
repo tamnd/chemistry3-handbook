@@ -71,7 +71,7 @@ Các ion cộng lại được khoảng 60 mg, một nhúm muối nhỏ. Thiếu
 
 Hãy nhìn hàng cuối cùng như một nhà hoá học. Bốn phần nghìn miligam nghe như không có gì. Hãy đếm phân tử, với khoảng 200 g cho một mol: $3{,}5\times 10^{-6}\ \mathrm{g} / 200\ \mathrm{g/mol} \times 6{,}0\times 10^{23}\ \mathrm{mol^{-1}} = 1\times 10^{16}$. Trong cốc có mười triệu tỉ phân tử mà nhà máy không muốn có. Và đó *vẫn* là nước sạch.
 
-Vậy sạch nghĩa là gì? Bằng 0 không thể là câu trả lời. Không phương pháp nào chứng tỏ được điều đó, và trên đời không có thứ nước nào như thế. "Sạch" là một câu có ba phần: *thứ này* đã được đo, đã tìm thấy *chừng này*, và nó thấp hơn một giới hạn mà người ta đặt ra *vì một lí do*. Bạn có thể hỏi cả ba phần ấy. Ở Anh và xứ Wales chẳng hạn, nếu bạn hỏi thì công ti nước phải gửi cho bạn báo cáo của họ mà không lấy tiền [@dwifilters2026]. Trong @sec:tap-report-lab bạn đọc những con số như thế.
+Vậy sạch nghĩa là gì? Bằng 0 không thể là câu trả lời. Không phương pháp nào chứng tỏ được điều đó, và trên đời không có thứ nước nào như thế. "Sạch" là một câu có ba phần: *thứ này* đã được đo, đã tìm thấy *chừng này*, và nó thấp hơn một giới hạn mà người ta đặt ra *vì một lí do*. Bạn có thể hỏi cả ba phần ấy. Ở Anh và xứ Wales chẳng hạn, nếu bạn hỏi thì công ty nước phải gửi cho bạn báo cáo của họ mà không lấy tiền [@dwifilters2026]. Trong @sec:tap-report-lab bạn đọc những con số như thế.
 
 ::: check chk:tap-stays
 1. Một cái bình chỉ có bộ lọc than. Trong những thứ sau, nó lấy đi thứ nào: nitrate, một thuốc trừ sâu có $\log K_\mathrm{ow} = 3$, natri?
