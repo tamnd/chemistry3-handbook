@@ -7,7 +7,7 @@ Shake oil and vinegar, and you have a dressing for one minute. Add a spoon of mu
 ## Drops in debt {#sec:fom-drops-in-debt}
 
 ::: definition def:fom-emulsion (Emulsion) {lean="none: a definition"}
-An **emulsion** is drops of one liquid in another one with which it does not mix. The liquid of the drops is the *inner* one, the other is the *outer* one. *Oil in water*, short o/w, is drops of oil in water, and *water in oil*, w/o, is the other way round.
+An *emulsion* is drops of one liquid in another one with which it does not mix. The liquid of the drops is the *inner* one, the other is the *outer* one. *Oil in water*, short o/w, is drops of oil in water, and *water in oil*, w/o, is the other way round.
 :::
 
 You had cream, butter and mayonnaise in *Food Chemistry* (@sec:yol-outside). Here we count what they cost.
