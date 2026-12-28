@@ -153,11 +153,12 @@ def propane(turn):
             + methyl(one, one, two, turn) + methyl(two, two, one, turn))
 
 
-PLACES = {
-    "ammonia-bent": umbrella(1.014, 0.38), "ammonia-flat": umbrella(0.997, 0.0),
-    "ethane-staggered": ethane(180), "ethane-eclipsed": ethane(0),
-    "propane-staggered": propane(180), "propane-both-eclipsed": propane(0),
-}
+def places():
+    return {
+        "ammonia-bent": umbrella(1.014, 0.38), "ammonia-flat": umbrella(0.997, 0.0),
+        "ethane-staggered": ethane(180), "ethane-eclipsed": ethane(0),
+        "propane-staggered": propane(180), "propane-both-eclipsed": propane(0),
+    }
 
 
 def model(m):
@@ -174,7 +175,7 @@ def waves():
     from pyscf.hessian import thermo
     done = {r["place"] for r in rows("waves")}
     tight = dict(convergence_energy=1e-8, convergence_grms=2e-6, convergence_gmax=5e-6, convergence_drms=2e-5, convergence_dmax=5e-5)
-    for name, atoms in PLACES.items():
+    for name, atoms in places().items():
         if name in done:
             continue
         basis = "def2-tzvp" if name.startswith("ammonia") else "def2-svp"
