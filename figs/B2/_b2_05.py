@@ -200,7 +200,7 @@ class State:
         """Draw at the offset o. show maps an atom to its word: "@4" is a carbon atom with a number, "#" a phosphate group."""
         o, show = np.asarray(o, float), show or {}
         for key, n in self.bonds.items():
-            a, b = tuple(key)
+            a, b = sorted(key)
             if a not in self.at or b not in self.at or show.get(a) is False or show.get(b) is False:
                 continue
             p, q = self.at[a] + o, self.at[b] + o

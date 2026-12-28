@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.35pt" height="162.07pt" viewBox="0 0 346.35 162.07">
 <!-- figure b2-05-problem-one-wrong-arrow from figs/B2/b2-05-arrows.py, function wrong_arrow; fig:gly-one-wrong-arrow -->
-<metadata id="m3-figure">{"name": "b2-05-problem-one-wrong-arrow", "source": "figs/B2/b2-05-arrows.py", "function": "wrong_arrow", "labels": ["fig:gly-one-wrong-arrow"], "sha256": "3ccdd6530b610ab398a6864b5e620911ad301563ce011adbf801ce29677f1444", "kind": "mechanism", "alt": "The chain of six with a base B and four arrows with numbers. 1 goes from B to the H on the O of carbon 4. 2 goes from the bond between this O and H to the bond between O and carbon 4. 3 goes from the C=O of carbon 2 to the bond between carbon 3 and carbon 4. 4 goes from the C=O of carbon 2 to its O."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-problem-one-wrong-arrow", "source": "figs/B2/b2-05-arrows.py", "function": "wrong_arrow", "labels": ["fig:gly-one-wrong-arrow"], "sha256": "9766dbf32a2d01f846b0f84d957eebd0812c106c8b05800f6d6af4bbcc977d7b", "kind": "mechanism", "alt": "The chain of six with a base B and four arrows with numbers. 1 goes from B to the H on the O of carbon 4. 2 goes from the bond between this O and H to the bond between O and carbon 4. 3 goes from the C=O of carbon 2 to the bond between carbon 3 and carbon 4. 4 goes from the C=O of carbon 2 to its O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -47,11 +47,11 @@
 </defs>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -22.62 L 132.98 -35.52 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -46.26 L 132.98 -59.16 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -82.8 L 132.98 -69.9 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -69.9 L 132.98 -82.8 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -93.54 L 132.98 -106.44 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -130.08 L 132.98 -117.19 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 155.28 -39.54 L 138.36 -39.54 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 155.28 -42.24 L 138.36 -42.24 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -117.19 L 132.98 -130.08 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 138.36 -42.24 L 155.28 -42.24 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 138.36 -39.54 L 155.28 -39.54 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 138.36 -88.19 L 155.28 -88.19 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 174.08 -88.19 L 164.41 -88.19 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="#ffffff" d="M 131.45 19.68 C 131.45 16.72 129.05 14.32 126.1 14.32 C 123.14 14.32 120.74 16.72 120.74 19.68 C 120.74 22.64 123.14 25.04 126.1 25.04 C 129.05 25.04 131.45 22.64 131.45 19.68 Z M 131.45 19.68 "/>
