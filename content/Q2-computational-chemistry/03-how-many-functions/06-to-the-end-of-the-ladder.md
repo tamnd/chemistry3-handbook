@@ -34,11 +34,11 @@ $$ E_\infty = \frac{(X+1)^3E_{X+1} - X^3E_X}{(X+1)^3 - X^3}. $$ {#eq:bas-two-run
 :::
 
 ::: figure fig:bas-two-rungs {fig=q2-03-two-rungs-one-limit width=1}
-What MP2 adds to the energy of water, against $1/X^3$, on two ladders. The end of a ladder is at the left edge, where $1/X^3$ is zero. Each line goes through the rungs 3 and 4, and its square is the estimate. The rung 2 is no part of the line, and it lies beside it. From the energies in a table of others [@cccbdbenergy2022].
+What MP2 adds to the energy of water, against $1/X^3$, on two ladders. The end of a ladder is at the left edge, where $1/X^3$ is zero. Each line goes through the rungs 3 and 4, and its square is the estimate. The two squares lie almost on top of each other. The rung 2 is no part of the line, and it lies beside it. From the energies in a table of others [@cccbdbenergy2022].
 :::
 
 ::: example ex:bas-limit (Water by MP2, three rungs and one end)
-The table has the energy of water on three rungs, in $E_\mathrm{h}$. It comes from a table of others, each number at the structure that the level found itself [@cccbdbenergy2022]. In these runs MP2 lifts only the eight outer electrons.
+The table has the energy of water on three rungs, in $E_\mathrm{h}$. It comes from a table of others, each number at the structure that the level found itself [@cccbdbenergy2022]. So the last column also holds the small change of the shape from HF to MP2. In these runs MP2 lifts only the eight outer electrons.
 
 | Set | $X$ | HF | MP2 | What MP2 adds |
 | --- | --- | --- | --- | --- |
