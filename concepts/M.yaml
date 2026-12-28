@@ -612,7 +612,7 @@
     vi: phản ứng pha rắn
   forms:
     en: [reactions between solids]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/01-two-powders-side-by-side
   prerequisites: [diffusion-coefficient, ion-hopping]
 - id: sol-gel-process
   term:
@@ -620,7 +620,7 @@
     vi: phương pháp sol-gel
   forms:
     en: [sol-gel processes]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/03-mix-before-it-is-solid
   prerequisites: [solid-state-reaction]
 - id: topochemical-reaction
   term:
@@ -628,7 +628,7 @@
     vi: phản ứng giữ khung
   forms:
     en: [topochemical reactions]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/05-keep-the-frame
   prerequisites: [structure-type, solid-state-reaction]
 - id: perovskite-structure
   term:
