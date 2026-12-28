@@ -33,7 +33,7 @@ There is a trap here. After the fire the solid can indeed be weaker. The gas has
 ::: misconception mis:fog-atom-vanishes (The atom is gone after its decay)
 *"Half of the atoms have decayed, so half of the mass is gone."*
 
-The word *decay* sounds like dust. And in a formula with $N/N_0$ the atoms do go down. But what goes down is the number of atoms *of this kind*. Each of them has become an atom of another element, and that one is still there. Count the blocks in @fig:fog-sums: 238 before, and 234 and 4 after.
+The word *decay* sounds like dust. And in a formula with $N/N_0$ the atoms do go down. But what goes down is the number of atoms *of this kind*. Each of them has become an atom of another element, and that one is still there. Count the blocks in @fig:fog-sums: 238 before, and 234 and 4 after (@sec:fog-two-sums).
 
 *A test.* Take a closed sample of polonium-210 after 138 days. What does it weigh? As much as on the first day. Half of it is still polonium, nearly half is lead, and the small rest is helium. Only about one part in a hundred thousand is missing, and Chapter 2 finds it in the energy.
 

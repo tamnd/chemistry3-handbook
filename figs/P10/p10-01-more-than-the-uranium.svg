@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.73pt" height="162.07pt" viewBox="0 0 374.73 162.07">
 <!-- figure p10-01-more-than-the-uranium from figs/P10/p10-01-guests.py, function more_than_uranium; fig:fog-more -->
-<metadata id="m3-figure">{"name": "p10-01-more-than-the-uranium", "source": "figs/P10/p10-01-guests.py", "function": "more_than_uranium", "labels": ["fig:fog-more"], "sha256": "83d8107ffd1af2e500d740ccfc21a566df497511f7323877e24161679b2d120e", "kind": "graph", "alt": "Four horizontal bars for the current in units of ten to the minus eleven ampere. Uranium metal 2.3, an ore of uranium oxide 8.3, a mineral of uranium, copper and phosphate 5.2, the same compound made from pure substances 0.9. A dashed line stands at the value of the metal."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-more-than-the-uranium", "source": "figs/P10/p10-01-guests.py", "function": "more_than_uranium", "labels": ["fig:fog-more"], "sha256": "de118cd009a74be93336dde38e7d967444a137288373f95309eb98c26ca8ca66", "kind": "graph", "alt": "Four horizontal bars for the current in units of ten to the minus eleven ampere. Uranium metal 2.3, an ore of uranium oxide 8.3, a mineral of uranium, copper and phosphate 5.2, the same compound made from pure substances 0.9. A dashed line stands at the value of the metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

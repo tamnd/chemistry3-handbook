@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.82pt" height="176.47pt" viewBox="0 0 363.82 176.47">
 <!-- figure p10-01-one-step-on-the-table from figs/P10/p10-01-guests.py, function one_step; fig:fog-step -->
-<metadata id="m3-figure">{"name": "p10-01-one-step-on-the-table", "source": "figs/P10/p10-01-guests.py", "function": "one_step", "labels": ["fig:fog-step"], "sha256": "83d8107ffd1af2e500d740ccfc21a566df497511f7323877e24161679b2d120e", "kind": "periodic-table", "alt": "Eleven boxes in a row from lead, 82, to uranium, 92. A yellow arrow marked alpha goes from uranium two boxes to the left to thorium. Two blue arrows marked beta go one box to the right each, from thorium to protactinium and from protactinium to uranium. The four stations are labelled 238, 234, 234 and 234."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-one-step-on-the-table", "source": "figs/P10/p10-01-guests.py", "function": "one_step", "labels": ["fig:fog-step"], "sha256": "de118cd009a74be93336dde38e7d967444a137288373f95309eb98c26ca8ca66", "kind": "periodic-table", "alt": "Eleven boxes in a row from lead, 82, to uranium, 92. A yellow arrow marked alpha goes from uranium two boxes to the left to thorium. Two blue arrows marked beta go one box to the right each, from thorium to protactinium and from protactinium to uranium. The four stations are labelled 238, 234, 234 and 234."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

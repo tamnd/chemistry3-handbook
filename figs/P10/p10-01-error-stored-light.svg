@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p10-01-error-stored-light from figs/P10/p10-01-times.py, function stored_light; fig:fog-error-store -->
-<metadata id="m3-figure">{"name": "p10-01-error-stored-light", "source": "figs/P10/p10-01-times.py", "function": "stored_light", "labels": ["fig:fog-error-store"], "sha256": "bcec2f783deefa279dc171e93f4fcd1c3e9e4f8b55609ea2e72a96a9f8fab98e", "kind": "drawing", "alt": "Left, crossed out in red, a jar that light flows into from the Sun and out of at a tap at the bottom. Right, sixteen atoms in a square. Three of them have become open rings, and each of these has sent out one ray. The others are full discs."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-error-stored-light", "source": "figs/P10/p10-01-times.py", "function": "stored_light", "labels": ["fig:fog-error-store"], "sha256": "ff823e5be6f49ce9250741c21882d9e4f675be63938ad71ca8a7f8ccaf1aef81", "kind": "drawing", "alt": "Left, crossed out in red, a jar that light flows into from the Sun and out of at a tap at the bottom. Right, sixteen atoms in a square. Three of them have become open rings, and each of these has sent out one ray. The others are full discs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

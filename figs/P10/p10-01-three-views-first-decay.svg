@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.88pt" height="162.07pt" viewBox="0 0 373.88 162.07">
 <!-- figure p10-01-three-views-first-decay from figs/P10/p10-01-rays.py, function three_views; fig:fog-three-views -->
-<metadata id="m3-figure">{"name": "p10-01-three-views-first-decay", "source": "figs/P10/p10-01-rays.py", "function": "three_views", "labels": ["fig:fog-three-views"], "sha256": "75c1753f31566cdeab4eef889f135cb2d80aec65df74c54d681450a561e14ba7", "kind": "three-views", "alt": "Three panels. Left, a pale plate with a black patch. In the middle, a full disc with the letters Ra sends out a small packet of four balls with an arrow, and leaves an open ring with the letters Rn. Right, the equation of the decay of radium-226 with its two sums, 226 is 222 plus 4 and 88 is 86 plus 2."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-three-views-first-decay", "source": "figs/P10/p10-01-rays.py", "function": "three_views", "labels": ["fig:fog-three-views"], "sha256": "a8d7728b340d419c0a862ac2e15331be2b372bbc1ab1aa4aa7f17d0183908c0e", "kind": "three-views", "alt": "Three panels. Left, a pale plate with a black patch. In the middle, a full disc with the letters Ra sends out a small packet of four balls with an arrow, and leaves an open ring with the letters Rn. Right, the equation of the decay of radium-226 with its two sums, 226 is 222 plus 4 and 88 is 86 plus 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

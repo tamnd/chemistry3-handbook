@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p10-01-problem-two-plates from figs/P10/p10-01-times.py, function two_plates; fig:fog-problem-plates -->
-<metadata id="m3-figure">{"name": "p10-01-problem-two-plates", "source": "figs/P10/p10-01-times.py", "function": "two_plates", "labels": ["fig:fog-problem-plates"], "sha256": "bcec2f783deefa279dc171e93f4fcd1c3e9e4f8b55609ea2e72a96a9f8fab98e", "kind": "drawing", "alt": "Two developed plates, each with a black patch. Left, inside the patch, the round shape of a coin that is only a little less black than the rest. Right, the shape of a key in white with sharp edges."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-problem-two-plates", "source": "figs/P10/p10-01-times.py", "function": "two_plates", "labels": ["fig:fog-problem-plates"], "sha256": "ff823e5be6f49ce9250741c21882d9e4f675be63938ad71ca8a7f8ccaf1aef81", "kind": "drawing", "alt": "Two developed plates, each with a black patch. Left, inside the patch, the round shape of a coin that is only a little less black than the rest. Right, the shape of a key in white with sharp edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

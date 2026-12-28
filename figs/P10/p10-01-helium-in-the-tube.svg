@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-01-helium-in-the-tube from figs/P10/p10-01-rays.py, function helium_tube; fig:fog-helium -->
-<metadata id="m3-figure">{"name": "p10-01-helium-in-the-tube", "source": "figs/P10/p10-01-rays.py", "function": "helium_tube", "labels": ["fig:fog-helium"], "sha256": "75c1753f31566cdeab4eef889f135cb2d80aec65df74c54d681450a561e14ba7", "kind": "apparatus", "alt": "An inner glass tube with a thin wall holds the gas of radium as dots. Small packets of four balls fly through the wall into an outer glass vessel. At the top of the outer vessel two wires lead a current through the space, and it glows. A label says light of helium."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-helium-in-the-tube", "source": "figs/P10/p10-01-rays.py", "function": "helium_tube", "labels": ["fig:fog-helium"], "sha256": "a8d7728b340d419c0a862ac2e15331be2b372bbc1ab1aa4aa7f17d0183908c0e", "kind": "apparatus", "alt": "An inner glass tube with a thin wall holds the gas of radium as dots. Small packets of four balls fly through the wall into an outer glass vessel. At the top of the outer vessel two wires lead a current through the space, and it glows. A label says light of helium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

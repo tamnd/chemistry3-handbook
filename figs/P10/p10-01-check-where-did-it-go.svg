@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure p10-01-check-where-did-it-go from figs/P10/p10-01-guests.py, function where_go; fig:fog-check-where -->
-<metadata id="m3-figure">{"name": "p10-01-check-where-did-it-go", "source": "figs/P10/p10-01-guests.py", "function": "where_go", "labels": ["fig:fog-check-where"], "sha256": "83d8107ffd1af2e500d740ccfc21a566df497511f7323877e24161679b2d120e", "kind": "graph", "alt": "Bars to the left and right of a middle column. Part A has a mass of 70 grams and an activity of 40. Part B has a mass of 10 grams and an activity of 190."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-check-where-did-it-go", "source": "figs/P10/p10-01-guests.py", "function": "where_go", "labels": ["fig:fog-check-where"], "sha256": "de118cd009a74be93336dde38e7d967444a137288373f95309eb98c26ca8ca66", "kind": "graph", "alt": "Bars to the left and right of a middle column. Part A has a mass of 70 grams and an activity of 40. Part B has a mass of 10 grams and an activity of 190."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

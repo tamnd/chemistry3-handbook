@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure p10-01-the-drawer-and-the-sun from figs/P10/p10-01-rays.py, function drawer_and_sun; fig:fog-drawer-and-sun -->
-<metadata id="m3-figure">{"name": "p10-01-the-drawer-and-the-sun", "source": "figs/P10/p10-01-rays.py", "function": "drawer_and_sun", "labels": ["fig:fog-drawer-and-sun"], "sha256": "75c1753f31566cdeab4eef889f135cb2d80aec65df74c54d681450a561e14ba7", "kind": "drawing", "alt": "Two rows with four times: in the light, at once in the dark, after an hour, after days. The star on a ceiling has ten bright rays at once in the dark, three short ones after an hour and none after days. The salt has the same seven arrows at all four times."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-the-drawer-and-the-sun", "source": "figs/P10/p10-01-rays.py", "function": "drawer_and_sun", "labels": ["fig:fog-drawer-and-sun"], "sha256": "a8d7728b340d419c0a862ac2e15331be2b372bbc1ab1aa4aa7f17d0183908c0e", "kind": "drawing", "alt": "Two rows with four times: in the light, at once in the dark, after an hour, after days. The star on a ceiling has ten bright rays at once in the dark, three short ones after an hour and none after days. The salt has the same seven arrows at all four times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

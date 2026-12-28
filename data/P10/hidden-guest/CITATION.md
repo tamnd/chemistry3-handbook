@@ -1,6 +1,6 @@
 # Citation
 
-Chemistry 3.0, volume P10 *Nuclear and Radiochemistry*, Chapter 1, lab "Who has the activity?". There is no other source: the numbers are invented.
+Chemistry 3.0, volume P10 *Nuclear and Radiochemistry*, Chapter 1, lab "Who has the activity?". The source is this book, <https://github.com/tamnd/chemistry3-handbook>, and there is no other one: the numbers are invented.
 
 ## What it holds
 

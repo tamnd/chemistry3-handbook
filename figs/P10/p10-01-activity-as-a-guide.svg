@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="212.47pt" viewBox="0 0 370.08 212.47">
 <!-- figure p10-01-activity-as-a-guide from figs/P10/p10-01-guests.py, function guide; fig:fog-guide -->
-<metadata id="m3-figure">{"name": "p10-01-activity-as-a-guide", "source": "figs/P10/p10-01-guests.py", "function": "guide", "labels": ["fig:fog-guide"], "sha256": "83d8107ffd1af2e500d740ccfc21a566df497511f7323877e24161679b2d120e", "kind": "drawing", "alt": "A tree of discs whose areas are masses. The powder, 100 grams with activity 400, is divided into A, 60 grams with 20, and B, 40 grams with 380. B is divided into C, 32 grams with 30, and D, 8 grams with 350. The small disc D is the darkest."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-activity-as-a-guide", "source": "figs/P10/p10-01-guests.py", "function": "guide", "labels": ["fig:fog-guide"], "sha256": "de118cd009a74be93336dde38e7d967444a137288373f95309eb98c26ca8ca66", "kind": "drawing", "alt": "A tree of discs whose areas are masses. The powder, 100 grams with activity 400, is divided into A, 60 grams with 20, and B, 40 grams with 380. B is divided into C, 32 grams with 30, and D, 8 grams with 350. The small disc D is the darkest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

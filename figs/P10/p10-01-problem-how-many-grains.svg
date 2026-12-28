@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure p10-01-problem-how-many-grains from figs/P10/p10-01-times.py, function many_grains; fig:fog-problem-grains -->
-<metadata id="m3-figure">{"name": "p10-01-problem-how-many-grains", "source": "figs/P10/p10-01-times.py", "function": "many_grains", "labels": ["fig:fog-problem-grains"], "sha256": "bcec2f783deefa279dc171e93f4fcd1c3e9e4f8b55609ea2e72a96a9f8fab98e", "kind": "drawing", "alt": "Left, a crust with 10 milligrams of uranium over one square centimetre of plate, with black paper between. Half of the arrows go up and half go down, and only one of those that go down reaches the plate. Right, the plate from above, with one grain in ten black. The four guesses are written beside it."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-problem-how-many-grains", "source": "figs/P10/p10-01-times.py", "function": "many_grains", "labels": ["fig:fog-problem-grains"], "sha256": "ff823e5be6f49ce9250741c21882d9e4f675be63938ad71ca8a7f8ccaf1aef81", "kind": "drawing", "alt": "Left, a crust with 10 milligrams of uranium over one square centimetre of plate, with black paper between. Half of the arrows go up and half go down, and only one of those that go down reaches the plate. Right, the plate from above, with one grain in ten black. The four guesses are written beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

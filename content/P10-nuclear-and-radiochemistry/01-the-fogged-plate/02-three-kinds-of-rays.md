@@ -32,9 +32,9 @@ Paper, a thin sheet of metal, a wall of lead: with three gates you can sort the 
 Three gates. Alpha ends in the paper, beta in a few millimetres of aluminium, and lead weakens gamma. On the web you choose the ray and move on gate by gate. The thicknesses are not to scale.
 :::
 
-- **Alpha** ends in a sheet of paper, and also in the outer layer of the skin.
-- **Beta** goes through paper and ends in a thin sheet of aluminium.
-- **Gamma** goes through both. Several centimetres of lead weaken it a great deal [@eparadiation2026].
+- *Alpha* ends in a sheet of paper, and also in the outer layer of the skin.
+- *Beta* goes through paper and ends in a thin sheet of aluminium.
+- *Gamma* goes through both. Several centimetres of lead weaken it a great deal [@eparadiation2026].
 
 There is a trap in the word *stop*. The first two rays do end. Behind the lead there is still some gamma, only less of it. Chapter 5 tells why, and how thick a wall must be.
 

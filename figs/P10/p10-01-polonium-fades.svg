@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-01-polonium-fades from figs/P10/p10-01-times.py, function polonium; fig:fog-polonium -->
-<metadata id="m3-figure">{"name": "p10-01-polonium-fades", "source": "figs/P10/p10-01-times.py", "function": "polonium", "labels": ["fig:fog-polonium"], "sha256": "bcec2f783deefa279dc171e93f4fcd1c3e9e4f8b55609ea2e72a96a9f8fab98e", "kind": "graph", "alt": "A falling curve of the share that is left in percent against the days, marked as a model. Steps at one, two, three and four half-lives show 50, 25, 12.5 and 6.25 percent. A ring stands on the curve at 140 days."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-polonium-fades", "source": "figs/P10/p10-01-times.py", "function": "polonium", "labels": ["fig:fog-polonium"], "sha256": "ff823e5be6f49ce9250741c21882d9e4f675be63938ad71ca8a7f8ccaf1aef81", "kind": "graph", "alt": "A falling curve of the share that is left in percent against the days, marked as a model. Steps at one, two, three and four half-lives show 50, 25, 12.5 and 6.25 percent. A ring stands on the curve at 140 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

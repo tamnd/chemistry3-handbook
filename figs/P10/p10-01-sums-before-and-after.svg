@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.45pt" height="190.87pt" viewBox="0 0 377.45 190.87">
 <!-- figure p10-01-sums-before-and-after from figs/P10/p10-01-guests.py, function sums; fig:fog-sums -->
-<metadata id="m3-figure">{"name": "p10-01-sums-before-and-after", "source": "figs/P10/p10-01-guests.py", "function": "sums", "labels": ["fig:fog-sums"], "sha256": "83d8107ffd1af2e500d740ccfc21a566df497511f7323877e24161679b2d120e", "kind": "drawing", "alt": "Two pairs of long bars for the decay of uranium-238. For the mass number, a bar of 238 stands over a bar of 234 and a short bar of 4. For the charge number, a bar of 92 stands over a bar of 90 and a short bar of 2. In each pair both rows end at the same place."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-sums-before-and-after", "source": "figs/P10/p10-01-guests.py", "function": "sums", "labels": ["fig:fog-sums"], "sha256": "de118cd009a74be93336dde38e7d967444a137288373f95309eb98c26ca8ca66", "kind": "drawing", "alt": "Two pairs of long bars for the decay of uranium-238. For the mass number, a bar of 238 stands over a bar of 234 and a short bar of 4. For the charge number, a bar of 92 stands over a bar of 90 and a short bar of 2. In each pair both rows end at the same place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

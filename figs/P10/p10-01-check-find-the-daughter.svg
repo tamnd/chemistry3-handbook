@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure p10-01-check-find-the-daughter from figs/P10/p10-01-guests.py, function find_daughter; fig:fog-check-daughter -->
-<metadata id="m3-figure">{"name": "p10-01-check-find-the-daughter", "source": "figs/P10/p10-01-guests.py", "function": "find_daughter", "labels": ["fig:fog-check-daughter"], "sha256": "83d8107ffd1af2e500d740ccfc21a566df497511f7323877e24161679b2d120e", "kind": "drawing", "alt": "Four cards with equations. A, thorium-232 with charge number 90 gives a gap and an alpha particle. B, lead-214 with 82 gives bismuth-214 with 83 and a gap. C, a gap gives polonium-218 with 84 and an alpha particle. D, bismuth-214 with 83 gives a gap and a beta particle."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-check-find-the-daughter", "source": "figs/P10/p10-01-guests.py", "function": "find_daughter", "labels": ["fig:fog-check-daughter"], "sha256": "de118cd009a74be93336dde38e7d967444a137288373f95309eb98c26ca8ca66", "kind": "drawing", "alt": "Four cards with equations. A, thorium-232 with charge number 90 gives a gap and an alpha particle. B, lead-214 with 82 gives bismuth-214 with 83 and a gap. C, a gap gives polonium-218 with 84 and an alpha particle. D, bismuth-214 with 83 gives a gap and a beta particle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

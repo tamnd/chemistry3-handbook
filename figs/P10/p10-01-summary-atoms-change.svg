@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p10-01-summary-atoms-change from figs/P10/p10-01-times.py, function summary; fig:fog-summary -->
-<metadata id="m3-figure">{"name": "p10-01-summary-atoms-change", "source": "figs/P10/p10-01-times.py", "function": "summary", "labels": ["fig:fog-summary"], "sha256": "bcec2f783deefa279dc171e93f4fcd1c3e9e4f8b55609ea2e72a96a9f8fab98e", "kind": "drawing", "alt": "Three panels. Left, alpha ends in paper, beta ends in aluminium, gamma goes on. In the middle, the equation of radium-226 with 226 as 222 plus 4 and 88 as 86 plus 2. Right, a falling curve marked as a model, with steps to a half and to a quarter."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-summary-atoms-change", "source": "figs/P10/p10-01-times.py", "function": "summary", "labels": ["fig:fog-summary"], "sha256": "ff823e5be6f49ce9250741c21882d9e4f675be63938ad71ca8a7f8ccaf1aef81", "kind": "drawing", "alt": "Three panels. Left, alpha ends in paper, beta ends in aluminium, gamma goes on. In the middle, the equation of radium-226 with 226 as 222 plus 4 and 88 as 86 plus 2. Right, a falling curve marked as a model, with steps to a half and to a quarter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

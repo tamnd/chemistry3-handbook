@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-01-three-rays-in-a-magnet from figs/P10/p10-01-rays.py, function magnet; fig:fog-magnet -->
-<metadata id="m3-figure">{"name": "p10-01-three-rays-in-a-magnet", "source": "figs/P10/p10-01-rays.py", "function": "magnet", "labels": ["fig:fog-magnet"], "sha256": "75c1753f31566cdeab4eef889f135cb2d80aec65df74c54d681450a561e14ba7", "kind": "apparatus", "alt": "A block of lead with a hole holds a source. Three rays leave upwards into a field that points at the reader. The gamma ray goes straight up as a wave. The alpha ray bends a little to the right. The beta ray turns sharply to the left in an arc."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-three-rays-in-a-magnet", "source": "figs/P10/p10-01-rays.py", "function": "magnet", "labels": ["fig:fog-magnet"], "sha256": "a8d7728b340d419c0a862ac2e15331be2b372bbc1ab1aa4aa7f17d0183908c0e", "kind": "apparatus", "alt": "A block of lead with a hole holds a source. Three rays leave upwards into a field that points at the reader. The gamma ray goes straight up as a wave. The alpha ray bends a little to the right. The beta ray turns sharply to the left in an arc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.17pt" height="241.27pt" viewBox="0 0 376.17 241.27">
 <!-- figure p10-01-years-of-learning from figs/P10/p10-01-times.py, function years; fig:fog-years -->
-<metadata id="m3-figure">{"name": "p10-01-years-of-learning", "source": "figs/P10/p10-01-times.py", "function": "years", "labels": ["fig:fog-years"], "sha256": "bcec2f783deefa279dc171e93f4fcd1c3e9e4f8b55609ea2e72a96a9f8fab98e", "kind": "story", "alt": "A line of years from 1896 to 1941. Above it, what was printed about harm: 1903 burns in a thesis, 1904 the book of Rutherford, 1934 a handbook for work with radium, 1941 a handbook for the painting trade. Below it, what happened: 1896 the first plates, 1917 the dial factory opens, 1926 the brush leaves the mouth, 1928 the settlement, 1934 Marie Curie dies."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-years-of-learning", "source": "figs/P10/p10-01-times.py", "function": "years", "labels": ["fig:fog-years"], "sha256": "ff823e5be6f49ce9250741c21882d9e4f675be63938ad71ca8a7f8ccaf1aef81", "kind": "story", "alt": "A line of years from 1896 to 1941. Above it, what was printed about harm: 1903 burns in a thesis, 1904 the book of Rutherford, 1934 a handbook for work with radium, 1941 a handbook for the painting trade. Below it, what happened: 1896 the first plates, 1917 the dial factory opens, 1926 the brush leaves the mouth, 1928 the settlement, 1934 Marie Curie dies."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

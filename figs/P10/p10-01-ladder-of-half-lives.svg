@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p10-01-ladder-of-half-lives from figs/P10/p10-01-times.py, function ladder; fig:fog-ladder -->
-<metadata id="m3-figure">{"name": "p10-01-ladder-of-half-lives", "source": "figs/P10/p10-01-times.py", "function": "ladder", "labels": ["fig:fog-ladder"], "sha256": "bcec2f783deefa279dc171e93f4fcd1c3e9e4f8b55609ea2e72a96a9f8fab98e", "kind": "graph", "alt": "Seven points on a scale of powers of ten in seconds. From below: polonium-214 with 0.16 milliseconds, radon-220 with 56 seconds, radon-222 with 3.8 days, polonium-210 with 138 days, radium-226 with 1600 years, uranium-238 with 4.5 billion years, thorium-232 with 14 billion years. Four thin lines mark a second, a day, a human life and the age of the Earth."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-ladder-of-half-lives", "source": "figs/P10/p10-01-times.py", "function": "ladder", "labels": ["fig:fog-ladder"], "sha256": "ff823e5be6f49ce9250741c21882d9e4f675be63938ad71ca8a7f8ccaf1aef81", "kind": "graph", "alt": "Seven points on a scale of powers of ten in seconds. From below: polonium-214 with 0.16 milliseconds, radon-220 with 56 seconds, radon-222 with 3.8 days, polonium-210 with 138 days, radium-226 with 1600 years, uranium-238 with 4.5 billion years, thorium-232 with 14 billion years. Four thin lines mark a second, a day, a human life and the age of the Earth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

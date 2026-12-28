@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.44pt" height="136.87pt" viewBox="0 0 374.44 136.87">
 <!-- figure p10-01-gas-from-thorium from figs/P10/p10-01-guests.py, function gas; fig:fog-gas -->
-<metadata id="m3-figure">{"name": "p10-01-gas-from-thorium", "source": "figs/P10/p10-01-guests.py", "function": "gas", "labels": ["fig:fog-gas"], "sha256": "83d8107ffd1af2e500d740ccfc21a566df497511f7323877e24161679b2d120e", "kind": "apparatus", "alt": "A closed vessel on the left holds a white powder. Rings of a gas leave it and drift with a stream of air through a tube into a second vessel with two plates. An instrument at the plates has its needle far to the right. A second instrument, a minute later, shows half as much."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-gas-from-thorium", "source": "figs/P10/p10-01-guests.py", "function": "gas", "labels": ["fig:fog-gas"], "sha256": "de118cd009a74be93336dde38e7d967444a137288373f95309eb98c26ca8ca66", "kind": "apparatus", "alt": "A closed vessel on the left holds a white powder. Rings of a gas leave it and drift with a stream of air through a tube into a second vessel with two plates. An instrument at the plates has its needle far to the right. A second instrument, a minute later, shows half as much."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

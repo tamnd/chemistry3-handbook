@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-01-check-half-of-what from figs/P10/p10-01-times.py, function half_of_what; fig:fog-check-half -->
-<metadata id="m3-figure">{"name": "p10-01-check-half-of-what", "source": "figs/P10/p10-01-times.py", "function": "half_of_what", "labels": ["fig:fog-check-half"], "sha256": "bcec2f783deefa279dc171e93f4fcd1c3e9e4f8b55609ea2e72a96a9f8fab98e", "kind": "graph", "alt": "Open rings on a falling curve of an activity against the day. The first ring is at day 2 with 720. Others are at day 5 with 509, day 8 with 360, day 11 with 255, day 14 with 180, day 17 with 127 and day 20 with 90."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-check-half-of-what", "source": "figs/P10/p10-01-times.py", "function": "half_of_what", "labels": ["fig:fog-check-half"], "sha256": "ff823e5be6f49ce9250741c21882d9e4f675be63938ad71ca8a7f8ccaf1aef81", "kind": "graph", "alt": "Open rings on a falling curve of an activity against the day. The first ring is at day 2 with 720. Others are at day 5 with 509, day 8 with 360, day 11 with 255, day 14 with 180, day 17 with 127 and day 20 with 90."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -38,7 +38,7 @@ Something came of it all the same. The brush went out of the mouth from about 19
 Five things that went wrong, and the rule that answers each one. The rules on telling and measuring are law for workers in the United States, and other countries have their own.
 :::
 
-- *The tube in the pocket.* It was there for hours, it touched the vest, and nothing was in between. The answer has three words: **time**, **distance**, **shielding** [@epaprotecting2026]. Chapter 5 puts numbers to them.
+- *The tube in the pocket.* It was there for hours, it touched the vest, and nothing was in between. The answer has three words: *time*, *distance* and *shielding* [@epaprotecting2026]. Chapter 5 puts numbers to them.
 - *The brush.* From outside, alpha rays end in the dead skin. Radium in the body is another case, and S13 has the two words for it (@def:dec-contamination). The answer is as old as laboratories: nothing goes into the mouth.
 - *The air in the shed.* Radium gives off a gas, and there was no hood. Work with open sources belongs under one.
 - *Nobody measured.* A body feels nothing. So workers who can get more than a small dose must carry something that measures it [@cornellworkers2026]. How one counts a dose is the subject of Chapter 6.

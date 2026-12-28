@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p10-01-radium-in-a-ton from figs/P10/p10-01-guests.py, function ton; fig:fog-ton -->
-<metadata id="m3-figure">{"name": "p10-01-radium-in-a-ton", "source": "figs/P10/p10-01-guests.py", "function": "ton", "labels": ["fig:fog-ton"], "sha256": "83d8107ffd1af2e500d740ccfc21a566df497511f7323877e24161679b2d120e", "kind": "drawing", "alt": "A large grey cube with an edge of 38 centimetres, one tonne of uranium. Beside it, to the same scale, a cube as small as a dot in a thin ring, 0.34 grams of radium. A magnified view, ten times larger, shows its edge of 4 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "p10-01-radium-in-a-ton", "source": "figs/P10/p10-01-guests.py", "function": "ton", "labels": ["fig:fog-ton"], "sha256": "de118cd009a74be93336dde38e7d967444a137288373f95309eb98c26ca8ca66", "kind": "drawing", "alt": "A large grey cube with an edge of 38 centimetres, one tonne of uranium. Beside it, to the same scale, a cube as small as a dot in a thin ring, 0.34 grams of radium. A magnified view, ten times larger, shows its edge of 4 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
