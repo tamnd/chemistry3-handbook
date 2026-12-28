@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure e3-05-check-which-can from figs/E3/e3-05-molecules.py, function which; fig:mad-which-can -->
-<metadata id="m3-figure">{"name": "e3-05-check-which-can", "source": "figs/E3/e3-05-molecules.py", "function": "which", "labels": ["fig:mad-which-can"], "sha256": "3c80470623aeacce11f0f30fd70ee131563a43281ade0217d1ddc348e44b09e5", "kind": "structure", "alt": "Four sugars with the letters A to D. A is one ring. B is a ring of six and a ring of five, linked through an oxygen atom. C and D are two rings of six each, linked through an oxygen atom."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-check-which-can", "source": "figs/E3/e3-05-molecules.py", "function": "which", "labels": ["fig:mad-which-can"], "sha256": "3dcb537ddefe2ddf0cf2ca84ed21a660a642494ab6a74e83d8dd04649b5382d9", "kind": "structure", "alt": "Four sugars with the letters A to D. A is one ring. B is a ring of six and a ring of five, linked through an oxygen atom. C and D are two rings of six each, linked through an oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

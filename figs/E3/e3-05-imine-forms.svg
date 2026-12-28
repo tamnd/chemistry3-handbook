@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure e3-05-imine-forms from figs/E3/e3-05-molecules.py, function imine; fig:mad-imine-forms -->
-<metadata id="m3-figure">{"name": "e3-05-imine-forms", "source": "figs/E3/e3-05-molecules.py", "function": "imine", "labels": ["fig:mad-imine-forms"], "sha256": "3c80470623aeacce11f0f30fd70ee131563a43281ade0217d1ddc348e44b09e5", "kind": "mechanism", "alt": "Left, an arrow goes from the pair of nitrogen of R prime NH2 to carbon 1 of the aldehyde, and one from the C=O bond to oxygen. Middle, carbon 1 holds NH-R prime and OH2 with a plus charge; an arrow goes from the pair of nitrogen to the C-N bond, and one from the C-O bond to oxygen. Right, the imine R-CH=N-R prime, with water beside it."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-imine-forms", "source": "figs/E3/e3-05-molecules.py", "function": "imine", "labels": ["fig:mad-imine-forms"], "sha256": "3dcb537ddefe2ddf0cf2ca84ed21a660a642494ab6a74e83d8dd04649b5382d9", "kind": "mechanism", "alt": "Left, an arrow goes from the pair of nitrogen of R prime NH2 to carbon 1 of the aldehyde, and one from the C=O bond to oxygen. Middle, carbon 1 holds NH-R prime and OH2 with a plus charge; an arrow goes from the pair of nitrogen to the C-N bond, and one from the C-O bond to oxygen. Right, the imine R-CH=N-R prime, with water beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

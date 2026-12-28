@@ -73,7 +73,7 @@ This is the answer to the prediction. *The wet slice is the palest, the dry one 
 A potato in boiling water is the same case with no end. Put 110 kJ/mol into the equation of Arrhenius: at 100 °C the browning runs 66 times as slowly as at 150 °C. What takes 12 minutes there takes 13 hours in the pot. And the water makes it slower still, as you will see now. That is why a boiled potato stays pale.
 
 ::: figure fig:mad-pan {fig=e3-05-pan-with-sliders width=1 interactive=brown-in-a-pan}
-Brown against time for a surface in three pans, from the model of this section. The curve waits at zero until the water has gone. On the screen you can choose the temperature of the pan, the water on the surface and the pH. A real pan has more variables: the thickness, the fat, the sugar, the air above.
+Brown against time for a surface in three pans, from the model of this section. The curve waits at zero until the water has gone. On the screen you can choose the temperature of the pan, the water on the surface and the pH. There each step of pH makes the browning twice as fast, a number chosen for the model. A real pan has more variables: the thickness, the fat, the sugar, the air above.
 :::
 
 Compare the first and the second curve of @fig:mad-pan. The pan of 180 °C is hotter by 30 °C. Still, with much water on the surface, it starts no earlier, and the slice is pale for the first four minutes. Then compare the second and the third. The pan is the same, and the dry start wins about two minutes. This is the reason for a habit of many cooks, who dry a surface before it goes into a hot pan.
