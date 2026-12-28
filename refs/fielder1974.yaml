@@ -1,0 +1,12 @@
+key: fielder1974
+type: report
+authors: ["William L. Fielder", "Harold E. Kautz", "J. Stuart Fordyce", "Joseph Singer"]
+title: "Conductivity of Boules of Single Crystal Sodium Beta-Alumina"
+publisher: "NASA Lewis Research Center, Cleveland"
+year: 1974
+url: https://ntrs.nasa.gov/citations/19740014269
+accessed: 2026-12-28
+open: true
+note: "NASA TM X-71546. The abstract and the results were read."
+uses:
+  M2/11: "The conductivity of a crystal of sodium beta-alumina and the hill of 3.65 kcal/mol."
