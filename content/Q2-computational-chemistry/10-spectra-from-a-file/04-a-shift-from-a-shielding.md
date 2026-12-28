@@ -57,6 +57,8 @@ The rule behind it is an old friend from Chapter 2: an error that sits in both n
 Fulmer and others measured the lines of many small molecules in the same solvent, chloroform with heavy hydrogen. Seven of them have thirteen kinds of carbon atom: ethane 6.89; propane 16.37 and 16.63; ethanol 18.41 and 58.28; propene 19.50, 115.74 and 133.91; acetic acid 20.81 and 175.99; acetone 30.92 and 207.07; methanol 50.41 ppm.
 :::
 
+(Ethane, propane and propene are gases that catch fire easily, and so does the vapour of tetramethylsilane. Pure acetic acid burns the skin and the eyes [@pubchem2026].)
+
 ::: figure fig:irn-carbon-shifts {fig=q2-10-carbon-shifts-computed width=1}
 Computed shift (B3LYP/6-31G*, tetramethylsilane as the reference) against measured shift for the thirteen carbon atoms. On the thin line the two are equal.
 :::

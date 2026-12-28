@@ -68,7 +68,7 @@ The last sentence is the important one. If you strike out the pairs that *look* 
 ::: check chk:irn-how-many-lines
 @fig:irn-check-lines-one has three molecules.
 
-1. How many carbon lines does an instrument show for each, and how many different shieldings can stand in the file for one stiff shape?
+1. How many carbon lines does an instrument show for each? The protons of a CH₃ group have one line. How many different shieldings do they have in one stiff shape?
 2. For which proton of the three molecules would you not compute a shift at all?
 3. In a file the two CH₃ groups of propane have shieldings that differ by 0.02 ppm. What does this tell you?
 :::
