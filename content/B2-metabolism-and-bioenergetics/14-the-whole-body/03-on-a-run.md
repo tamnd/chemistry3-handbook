@@ -83,7 +83,7 @@ The map on a run. Open are the way from glycogen down, the way to lactate, the c
 @fig:bdy-check-run shows three curves for a runner with other times than ours.
 
 1. Which curve is phosphocreatine, which one is oxygen, and which one is lactate?
-2. At which time do the first and the last of these three pay the same share?
+2. At which time do phosphocreatine and oxygen pay the same share?
 3. This runner has a slower heart than ours or a faster one? How do you see it?
 :::
 
