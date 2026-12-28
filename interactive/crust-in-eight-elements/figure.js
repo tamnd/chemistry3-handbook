@@ -28,7 +28,7 @@ chbFigure("crust-in-eight-elements", (function () {
         var p = part(e, v), x = 48 + 50.5 * i, old = part(e, { body: v.body, count: 3 - v.count });
         out += '<rect x="' + x.toFixed(1) + '" y="' + py(p).toFixed(1) + '" width="36" height="' + (226 - py(p)).toFixed(1) + '" style="fill:' + hex + ";fill-opacity:0.5;stroke:" + ink(hex) + ';stroke-width:1.3"/>';
         out += '<path d="M' + (x - 3).toFixed(1) + " " + py(old).toFixed(1) + "h42" + '" style="fill:none;stroke:' + ink(v.count === 1 ? AIR : CRUST) + ';stroke-width:1.4;stroke-dasharray:4 3"/>';
-        out += text("lab", x + 18, 243, e[0]) + text("num", x + 18, 260, p < 0.1 ? p.toFixed(2) : (Math.round(10 * p + 1e-6) / 10).toFixed(1));
+        out += text("lab", x + 18, 243, e[0]) + text("num", x + 18, 260, p < 0.1 ? t.num(p, 2) : t.num(Math.round(10 * p + 1e-6) / 10, 1));
       });
       name = v.body === 1 ? (vi ? "Vỏ Trái Đất" : "The crust") : (vi ? "Chondrite CI" : "The CI chondrite");
       out += text("lab", 450, 24, name + (v.count === 1 ? (vi ? ", % khối lượng" : ", percent by mass") : (vi ? ", % số nguyên tử" : ", percent of the atoms")), "end");

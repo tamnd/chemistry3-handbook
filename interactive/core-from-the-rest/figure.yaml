@@ -23,10 +23,10 @@ say:
     vi: "Sắt không có chỗ chứa. Lõi sẽ cần hơn 100 % sắt, vậy không có Trái Đất nào theo công thức này mà lõi nhỏ như thế."
   small:
     en: "Now it fits, but there is hardly any room for something else. Go on to 32.5 %, the measured core."
-    vi: "Bây giờ thì vừa, nhưng hầu như không còn chỗ cho thứ khác. Hãy đi tiếp tới 32.5 %, lõi đo được."
+    vi: "Bây giờ thì vừa, nhưng hầu như không còn chỗ cho thứ khác. Hãy đi tiếp tới 32,5 %, lõi đo được."
   earth:
     en: "This is the Earth. The core is 87.5 % iron, and an eighth of it must be something else: nickel, and a light part."
-    vi: "Đây là Trái Đất. Lõi có 87.5 % sắt, và một phần tám của nó phải là thứ khác: nickel, và một phần nhẹ."
+    vi: "Đây là Trái Đất. Lõi có 87,5 % sắt, và một phần tám của nó phải là thứ khác: nickel, và một phần nhẹ."
   large:
     en: "The core grows, and its iron hardly grows. So more and more of it must be something else."
     vi: "Lõi lớn lên, còn sắt của nó hầu như không tăng. Vậy phần phải là thứ khác càng lúc càng nhiều."
