@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-10-check-seen-or-not from figs/I3/i3-10-tables.py, function statements; fig:hyg-check-seen -->
-<metadata id="m3-figure">{"name": "i3-10-check-seen-or-not", "source": "figs/I3/i3-10-tables.py", "function": "statements", "labels": ["fig:hyg-check-seen"], "sha256": "eb9ea59302cfb0a2be7b9ed273c8ba19c841eeb7c4617b0e152894ee2c510dd1", "kind": "drawing", "alt": "Four cards about a complex X. One: crystals of X were taken from the flask. Two: X with the alkene gives product as fast as the flask. Three: the lines of X get weaker when the reaction ends. Four: X with the alkene gives product, a hundred times more slowly than the flask."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-check-seen-or-not", "source": "figs/I3/i3-10-tables.py", "function": "statements", "labels": ["fig:hyg-check-seen"], "sha256": "b96b46391ff2cfd827238e5075afd15db3b8fa67bc835a3b8b5d59609faf0b57", "kind": "drawing", "alt": "Four cards about a complex X. One: crystals of X were taken from the flask. Two: X with the alkene gives product as fast as the flask. Three: the lines of X get weaker when the reaction ends. Four: X with the alkene gives product, a hundred times more slowly than the flask."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
