@@ -17,11 +17,11 @@ inputs:
     start: 3
 readout:
   - key: left
-    label: {en: "Share of the companion that is left, as a power of ten", vi: "Phần chất đi kèm còn lại, viết theo lũy thừa của mười"}
+    label: {en: "Share of the companion that is left, as a power of ten", vi: "Phần chất đi kèm còn lại, viết theo luỹ thừa của mười"}
     unit: ""
     digits: 1
   - key: goods
-    label: {en: "Share of the wanted nuclide that is left", vi: "Phần nuclide cần lấy còn lại"}
+    label: {en: "Share of the wanted nuclide that is left", vi: "Phần nuclit mà ta muốn còn lại"}
     unit: "%"
     digits: 0
 say:
@@ -30,10 +30,10 @@ say:
     vi: "Hơn một phần trăm chất đi kèm vẫn còn. Hãy lặp lại bước đó, hoặc tìm một bước tốt hơn."
   cleaner:
     en: "Less than one of a hundred is left. Whether this is enough depends on how loud the companion was at the start."
-    vi: "Còn chưa tới một phần trăm. Như vậy đã đủ hay chưa còn tùy lúc đầu chất đi kèm mạnh đến đâu."
+    vi: "Còn chưa tới một phần trăm. Như vậy đã đủ hay chưa còn tuỳ lúc đầu chất đi kèm mạnh đến đâu."
   clean:
     en: "At most one of ten thousand is left. From here on each step costs a tenth of the goods and gains little."
-    vi: "Còn nhiều nhất một phần mười nghìn. Từ đây mỗi bước mất một phần mười thứ cần lấy mà chẳng được bao nhiêu."
+    vi: "Còn nhiều nhất một phần mười nghìn. Từ đây mỗi bước mất một phần mười thứ ta muốn mà chẳng được bao nhiêu."
 checks:
   - in: {x: 10, n: 1}
     out: {left: -1, goods: 90, say: dirty}

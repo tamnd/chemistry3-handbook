@@ -3,7 +3,7 @@
 # The still picture is figs/P10/p10-08-walls.py, p10-08-more-seats-than-guests.
 inputs:
   - key: p
-    label: {en: "Ions in the bottle, as a power of ten", vi: "Số ion trong chai, viết theo lũy thừa của mười"}
+    label: {en: "Ions in the bottle, as a power of ten", vi: "Số ion trong chai, viết theo luỹ thừa của mười"}
     unit: ""
     min: 12
     max: 20

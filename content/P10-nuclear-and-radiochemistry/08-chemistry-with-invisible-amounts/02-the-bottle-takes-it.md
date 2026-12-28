@@ -24,7 +24,7 @@ Seats and guests. The drawing shows one piece of the wall and the ions in the wa
 *Guess first.* One megabecquerel sounds like much. Will a tenth of the atoms find a seat? A half?
 
 *Work.* The table of the last section has the atoms, $3.5 \times 10^{11}$. The seats are
-$$ 50\ \mathrm{cm^2} \times 4.9 \times 10^{14}\ \mathrm{cm^{-2}} = 2.5 \times 10^{16}. $$
+$$ 50\ \mathrm{cm^2} \times \qty{4.9}{} \times 10^{14}\ \mathrm{cm^{-2}} = \qty{2.5}{} \times 10^{16}. $$
 The quotient is $3.5 \times 10^{11} / 2.5 \times 10^{16} = 1.4 \times 10^{-5}$.
 
 *Look back.* If all of the indium went to the wall, fourteen seats of a million would be taken. The wall would not even notice. *A trace can go to the wall as a whole.* This says that it can. Whether it does is a question of binding, and it comes next.
