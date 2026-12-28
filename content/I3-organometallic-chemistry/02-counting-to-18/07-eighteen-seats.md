@@ -14,7 +14,7 @@ You need nothing but paper and a pencil. The *paper way* comes first, and it is 
 The sheet: nine circles with two seats each, and a waiting bench below. Copy it by hand onto a sheet of paper, as large as the sheet allows. On the right the bead way, with a tray on a cloth.
 :::
 
-::: lab lab:ctn-eighteen-seats (Nine double seats) {kind=home kit=kitchen materials="paper 3 piece, beads 44 piece, cloth 1 piece"}
+::: lab lab:ctn-eighteen-seats (Nine double seats) {kind=home kit=kitchen materials="paper 3 piece, beads 24 piece, cloth 1 piece"}
 
 ::: safety {}
 
@@ -30,7 +30,7 @@ The sheet: nine circles with two seats each, and a waiting bench below. Copy it 
 *The paper way*
 
 1. Copy the sheet of @fig:ctn-seats. Draw nine circles, and in each circle two small seats. Draw a bench below.
-2. Tear another sheet into 44 small squares. Draw an open ring on 22 of them. These are electrons of the metal. Draw a filled dot on the other 22. These come with the neighbours.
+2. Tear another sheet into 24 small squares. Draw an open ring on 12 of them. These are electrons of the metal. Draw a filled dot on the other 12. These come with the neighbours.
 3. Take the first complex of the list below. Lay down as many open rings as the number of the group says.
 4. Add the filled dots that the neighbours bring as neutral pieces.
 5. For a charge of 1+ take one open ring away. For 1− add one open ring.
@@ -40,7 +40,7 @@ The sheet: nine circles with two seats each, and a waiting bench below. Copy it 
 
 *The bead way*
 
-1. Take 22 beads of one colour for the metal and 22 of another colour for the neighbours. Count them.
+1. Take 12 beads of one colour for the metal and 12 of another colour for the neighbours. Count them.
 2. Lay the sheet into a flat tray with an edge of at least 2 cm, and put the tray on the cloth.
 3. Go on with steps 3 to 8 above.
 4. Count the beads back into the box.
