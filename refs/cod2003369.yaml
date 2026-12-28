@@ -1,0 +1,11 @@
+key: cod2003369
+type: web
+title: "Crystallography Open Database, entry 2003369: cis-dichloro[bis(diphenylphosphino)ethane]palladium(II)"
+publisher: Crystallography Open Database
+year: 1995
+url: https://www.crystallography.net/cod/2003369.html
+accessed: 2026-12-28
+open: true
+note: "295 K. From S. Singh, N. K. Jha, P. Narula and T. P. Singh, Acta Crystallographica C 51, 1995, pages 593 to 595, doi 10.1107/S0108270194007560."
+uses:
+  I3/06: "P-Pd-P 88.3 degrees, computed from the record; the drawing of the molecule."

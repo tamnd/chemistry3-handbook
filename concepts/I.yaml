@@ -556,7 +556,7 @@
     vi: góc nón
   forms:
     en: [cone angles]
-  home: I3/06-phosphines-and-carbenes
+  home: I3/06-phosphines-and-carbenes/03-a-cone-round-a-phosphine
   prerequisites: [ligand]
 - id: electronic-parameter
   term:
@@ -564,7 +564,7 @@
     vi: thông số điện tử của phối tử
   forms:
     en: [electronic parameters]
-  home: I3/06-phosphines-and-carbenes
+  home: I3/06-phosphines-and-carbenes/02-the-band-as-a-ruler
   prerequisites: [back-bonding]
 - id: bite-angle
   term:
@@ -572,7 +572,7 @@
     vi: góc càng
   forms:
     en: [bite angles]
-  home: I3/06-phosphines-and-carbenes
+  home: I3/06-phosphines-and-carbenes/04-a-map-with-two-axes
   prerequisites: [chelate-effect]
 - id: n-heterocyclic-carbene
   term:
@@ -580,7 +580,7 @@
     vi: carbene dị vòng nitrogen
   forms:
     en: [N-heterocyclic carbenes]
-  home: I3/06-phosphines-and-carbenes
+  home: I3/06-phosphines-and-carbenes/05-a-carbon-with-a-free-pair
   prerequisites: [ligand]
 - id: oxidative-addition
   term:
