@@ -38,7 +38,7 @@ Why a straight line in the *logarithm*? In @sec:mcl-price you saw that the logar
 *A first try.* A factor of 2 is an energy of $RT\ln 2$. At 40 °C, with $RT = \qty{2.60}{kJ/mol}$, that is 1.8 kJ/mol.
 
 *But a head with a charge brings company.* When it goes into the ball, 0.69 of a sodium ion go with it (@sec:mcl-price), and they also give up their freedom. By @thm:mcl-energy the whole step is worth $(1 + 0.69)$ times as much:
-$$ 1.69 \times \qty{1.80}{kJ/mol} = \qty{3.0}{kJ/mol} . $$
+$$ \qty{1.69}{} \times \qty{1.80}{kJ/mol} = \qty{3.0}{kJ/mol} . $$
 
 *Look back.* That is 1.2 times $RT$ for one link, not much more than the jostling of the water. One link would not hold anybody in a ball. Twelve links bring about 36 kJ/mol, and that is why a tail must be long before a surfactant is a soap. (We used the share 0.69 of 25 °C at 40 °C. It changes little.)
 :::
