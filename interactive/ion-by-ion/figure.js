@@ -24,7 +24,7 @@ chbFigure("ion-by-ion", (function () {
         if (plus) small += k; else big += k;
       }
       return decimals('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + big + small +
-        '<text class="lab" text-anchor="middle" x="220" y="346">' + (vi ? "cạnh ô " : "edge of the cell ") + edge(v.n).toFixed(1) + " pm</text>", t);
+        '<text class="lab" text-anchor="middle" x="220" y="346">' + (vi ? "cạnh ô mạng " : "edge of the cell ") + edge(v.n).toFixed(1) + " pm</text>", t);
     },
   };
 })());

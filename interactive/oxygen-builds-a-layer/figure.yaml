@@ -11,7 +11,7 @@ readout:
     label: {en: "Iron ions with three charges", vi: "Số ion sắt mang ba điện tích"}
     digits: 0
   - key: empty
-    label: {en: "Empty places for iron", vi: "Số nút sắt để trống"}
+    label: {en: "Empty places for iron", vi: "Số chỗ trống của sắt"}
     digits: 0
   - key: charge
     label: {en: "Charge of the whole layer, against the start", vi: "Điện tích của cả lớp, so với lúc đầu"}
@@ -22,19 +22,19 @@ say:
     vi: "Nửa phân tử oxygen đáp xuống: một nguyên tử, và nó không mang điện tích."
   first:
     en: "The atom takes one electron from an iron ion inside. This ion now has three charges."
-    vi: "Nguyên tử lấy một electron của một ion sắt bên trong. Ion này bây giờ mang ba điện tích."
+    vi: "Nguyên tử lấy một electron của một ion sắt bên trong. Bây giờ ion ấy mang ba điện tích."
   second:
     en: "It takes a second electron from another iron ion. The oxide ion is complete."
     vi: "Nó lấy electron thứ hai của một ion sắt khác. Ion oxide đã đủ."
   leaves:
     en: "An iron ion leaves its place inside and goes to the new oxide ion."
-    vi: "Một ion sắt rời nút của nó ở bên trong và đi tới ion oxide mới."
+    vi: "Một ion sắt rời chỗ của nó ở bên trong và đi tới ion oxide mới."
   sits:
     en: "The top row has one more pair of places, and inside one place for iron is empty."
-    vi: "Hàng trên cùng có thêm một cặp nút, còn bên trong có một nút sắt để trống."
+    vi: "Hàng trên cùng có thêm một cặp chỗ, còn bên trong có một chỗ của sắt để trống."
   count:
     en: "No iron went away. The layer has one oxygen more, so the formula is short of iron."
-    vi: "Không ion sắt nào mất đi. Lớp có thêm một oxygen, vì thế trong công thức thiếu sắt."
+    vi: "Không ion sắt nào mất đi. Lớp có thêm một oxygen, nên trong công thức thiếu sắt."
 # Counted by hand in the drawing.
 checks:
   - in: {step: 0}
