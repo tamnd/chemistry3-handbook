@@ -106,7 +106,7 @@ The rates are for each gram of catalyst, and the first value counts as 1.
 Cover this part until you have six answers.
 
 - **P is film.** The rate grows with the root of the flow, all the way. For a pure film 4 times the flow gives 2.
-- **Q is pore.** The flow does nothing, so it is not the film. Half the size gives nearly twice the rate, and this is what a thin shell does (Chapter 9).
+- **Q is pore.** The flow does nothing, so it is not the film. Half the size gives nearly twice the rate, and this is what a thin shell does (@prop:pel-large-modulus).
 - **R is reaction.** Both tests are silent. This person may go on to the temperature.
 - **S is open.** The slope gives 80 kJ/mol. That may be the reaction. It may also be one half of 160. The size test is missing, and the flow test before it.
 - **T is open.** Film or pore, for both like small grains. For a pore the factors are 2 at most, and for a film they are often a little larger. But 2.07 is too close to 2 for a judgement. The flow test is missing.
