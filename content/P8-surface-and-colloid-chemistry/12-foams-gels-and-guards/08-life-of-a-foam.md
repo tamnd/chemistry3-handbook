@@ -20,7 +20,7 @@ Take one hour and a half. Half an hour of it is watching, twice.
 
 - **Wear:** everybody in the room wears safety glasses, one pair for each person, from the first drop until the cups are rinsed. A fork that beats throws small drops, and washing-up liquid stings in the eye. Nobody brings the face near a cup. The distance at which you read a book is near enough.
 - **An adult** is at the table the whole time. The adult reads the label of the bottle before the lab starts and pours the cups out at the end.
-- **Which liquid:** only washing-up liquid for washing by hand. No tablet, powder or capsule for a machine, no cleaner for floors, glass or toilets. If the label has the sign for corrosion or the word *bleach* or *chlorine*, do not use this bottle. The label goes before this page.
+- **Which liquid:** only washing-up liquid for washing by hand. No tablet, powder, liquid or capsule for a machine, no laundry liquid, no cleaner for floors, glass or toilets. If the label has the sign for corrosion or the word *bleach* or *chlorine*, do not use this bottle. The label goes before this page.
 - **Only water and sugar go to it.** No bleach, no vinegar, no citric acid, no soda and no other cleaner. They do not stand on the table or in the sink either, also not when you pour the cups out. Mixed cleaners can give dangerous fumes [@poisoncontroldishsoap2026].
 - **10 mL of the liquid is the whole amount,** 5 mL for each cup. If a cup falls over, leave it out and go on with the other one.
 - **Beat, and nothing else.** The fork stays below the rim of the cup, and the cup stands in the tray. Nobody shakes a cup or puts a lid on it, because a shaken vessel that is closed can spray when it opens. Nobody blows into the foam, nobody uses a straw, and no foam is thrown or put on a face.
@@ -28,8 +28,8 @@ Take one hour and a half. Half an hour of it is watching, twice.
 - **Small children and animals:** no child under six years is in the room, and animals stay outside. The coin and the small cap of the syringe are small parts on which a child can choke. The cap goes into the bin at once. The coin is counted at the end, washed with soap and put away. The bottle stands where no small child can reach it.
 - **Not for eating or drinking.** Sweet foam looks like a dessert, and this one is none. Each cup has its label *before* anything goes in: LAB, DO NOT DRINK. Nobody tastes anything. The cups, the fork, the teaspoon and the syringe do not go back to food or medicine. The fork is an old one, and the syringe is a new one.
 - **A spill:** wipe it up at once, with much water. A floor with this liquid is slippery.
-- **Throw away:** within an hour after the last mark the adult pours the cups down the empty sink, slowly and with much tap water. The cups go into the bin, or you keep them for the next lab. Wet paper goes into the bin. Nothing of it stays on the kitchen table.
-- **In an eye:** rinse at once with running water for 15 to 20 minutes, and somebody calls the poison centre while you rinse [@poisoncontrol2026].
+- **Throw away:** within an hour after the last mark the adult pours the cups down the empty sink, slowly and with much tap water. The cups go into the bin, or you keep them for the next lab. A cup that you keep keeps its label, too, and never holds food or drink again. Wet paper goes into the bin. Nothing of it stays on the kitchen table.
+- **In an eye:** rinse at once with running water for 15 to 20 minutes, and somebody calls the poison centre while you rinse [@poisoncontrol2026]. If you are alone, rinse first and call afterwards.
 - **Swallowed:** rinse the mouth, take small sips of water, and call the poison centre [@poisoncontroldishsoap2026]. Do not make the person throw up.
 - **If something goes wrong, call the poison centre. If somebody chokes, cannot breathe or cannot be woken, call the emergency number of your country at once** [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 
@@ -43,14 +43,14 @@ Two cups that differ only in the sugar. The pen marks two heights, the top of th
 
 1. **The labels.** Write LAB, DO NOT DRINK on all three cups. Write PLAIN on one of the two that are alike and SUGAR on the other. The third cup measures the water.
 2. **The water.** Put 100 mL of tap water into the third cup, 20 times 5 mL with the syringe, and mark the height. Pour it into PLAIN. Fill the third cup to the mark again and pour it into SUGAR.
-3. **The sugar.** Put five level teaspoons into SUGAR and stir with the teaspoon until no grain is left. Mark on both cups how high the liquid stands. This is the height of *all* the liquid.
-4. **The liquid.** The adult puts 5 mL of washing-up liquid into PLAIN with the syringe, below the surface, and stirs slowly with the fork. No foam yet.
+3. **The sugar.** Put five level teaspoons into SUGAR and stir with the teaspoon until no grain is left.
+4. **The liquid.** The adult puts 5 mL of washing-up liquid into PLAIN with the syringe, below the surface, and stirs slowly with the fork. No foam yet. Mark how high the liquid stands now. This is the height of *all* the liquid.
 5. **Beat.** Hold the cup in the tray with one hand. Beat with the fork for one minute, as evenly as you can, about two strokes in a second. Keep the fork below the rim. Then take it out and start the clock.
 6. **The marks.** Mark the top of the liquid and the top of the foam at once, and write 0 beside the marks. Do the same every two minutes, up to 30 minutes.
 7. **The photos.** Lean the coin at the outside of the cup. After 1, 10 and 30 minutes take a photo of the same patch, from the same distance. The phone stays dry.
 8. **The other cup.** Rinse the fork. Now steps 4 to 7 with SUGAR.
 9. **The ruler.** Measure all marks from the bottom of the cup, in millimetres, and write them into the table.
-10. **The end.** The adult empties the cups. Rinse the cups, the tray, the fork, the teaspoon and the syringe, wash and count the coin, and only then take off the glasses.
+10. **The end.** Read "Change one thing" first, because one of its ideas needs the full cup PLAIN. Then the adult empties the cups. Rinse the cups, the tray, the fork, the teaspoon and the syringe, wash and count the coin, and only then take off the glasses.
 
 | Time, min | PLAIN, liquid, mm | PLAIN, foam, mm | SUGAR, liquid, mm | SUGAR, foam, mm | Your PLAIN, two heights | Your SUGAR, two heights |
 | ---: | ---: | ---: | ---: | ---: | --- | --- |
@@ -97,5 +97,5 @@ These are the causes that we expect, because nobody has sent us a result.
 The 10 mL are used, so these need no more of the liquid. The safety glasses stay on, and all rules of the box still hold.
 
 - *From your own marks.* Draw the liquid that is still in the foam against the time, with steps of a factor of ten upwards. Is it a straight line? A straight line would mean that the same share runs out in each minute.
-- *The same cup again, on the same day.* Beat PLAIN for a second minute and take the first ten minutes once more. Now you know how well your arm repeats itself.
+- *The same cup again, before step 10.* Do it while both cups are still full, because step 10 empties them. Beat PLAIN for a second minute and take the first ten minutes once more. Now you know how well your arm repeats itself.
 - *From your photos.* Count the bubbles that cover the coin's width after 1 and after 30 minutes. By which factor did the mean bubble grow?

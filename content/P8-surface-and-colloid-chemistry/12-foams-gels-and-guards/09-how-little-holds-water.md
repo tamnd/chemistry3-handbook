@@ -27,7 +27,8 @@ The lab takes 45 minutes today and 20 minutes tomorrow. It looks like a dessert,
 - **Small children and pets:** no child under six years and no pet is in the room while the lab runs.
 - **The scale and the thermometer** often have a button battery, and its lid stays closed. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. If you think that a child has swallowed one, call the poison centre or the emergency number at once, and do not wait for a sign. Both go where no small child can reach them.
 - **A wet floor** is slippery. Wipe up each spill at once.
-- **Throw away:** right after the last coin the cups go with their jelly into the bin, and the box, too, if jelly has touched it. Nothing goes into the sink, because gelatine can set there. Neither the cups nor the box is used for food again. Wash your hands, the spoon, the tray and the table with soap.
+- **Throw away:** right after the last coin the cups go with their jelly into the bin, and the box, too, if jelly has touched it. Nothing goes into the sink, because gelatine can set there. Neither the cups nor the box is used for food again. Wash the spoon, the thermometer, the tray and the table with soap. The battery lid of the thermometer stays dry.
+- **Hands:** everybody washes the hands with soap at the end of *both* days.
 - **If something goes wrong, call the poison centre. If somebody chokes, cannot breathe or cannot be woken, call the emergency number of your country at once** [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 
 :::
@@ -64,7 +65,7 @@ Table: What goes into the four cups. Each has 50 g.
 7. **Tilt.** Tilt each cup a little over the tray, as far as a book on a stand. Write down whether the surface stays put, creeps or runs.
 8. **The coin.** Weigh the coin and measure its width. Lay a ruler across the rim and measure with a second one, or with a marked strip of paper, how far the surface lies below it. Lay the coin flat in the middle with the spoon. Wait for one minute. Measure down to the *upper* face of the coin and add the thickness of the coin. The difference of the two numbers is the dent.
 9. **The next cup.** Go from 3 percent down to 0.5 percent. Wipe the coin after each cup. When the coin sinks to the bottom, write "sank" and leave it there until the end. The cups below it get no coin.
-10. **The end.** Take the coin out with the spoon. Clean up as the box says.
+10. **The end.** Read "Change one thing" first, because two of its ideas need the jelly. Then take the coin out with the spoon. Clean up as the box says.
 
 | Cup | Surface when tilted | Dent, mm | Your surface | Your dent, mm |
 | ---: | :------------ | ---: | --- | --- |
@@ -106,7 +107,7 @@ These are the causes that we expect, because nobody has sent us a result.
 
 ## Change one thing {#sec:fom-jelly-change}
 
-The gelatine is used, and the cups go into the bin on this day. So these are done on the second day within the same hour, or on paper. The safety glasses stay on, and all rules of the box still hold.
+The gelatine is used, and the cups go into the bin on this day. So the first two are done on the second day *before* step 10, because step 10 throws the cups away. The third is done on paper. The safety glasses stay on, and all rules of the box still hold.
 
 - *Warm it with the room.* Leave the 3 % cup on the table for half an hour and lay the coin on it once more. Is the dent larger?
 - *A longer look.* Leave the coin on the 2 % jelly for ten minutes. Does it go on sinking? A solid would stop.
