@@ -1,0 +1,11 @@
+title: Những hình mẫu nào lặp lại được
+budget: 40
+concepts: [bravais-lattice, screw-axis, glide-plane, space-group, asymmetric-unit]
+figures: [m2-02-opening-a-short-symbol, m2-02-three-views-a-sugar-crystal, m2-02-pentagons-leave-gaps, m2-02-net-under-a-pattern, m2-02-check-which-turn, m2-02-seven-boxes, m2-02-cube-with-no-cube, m2-02-why-not-28, m2-02-centred-in-disguise, m2-02-check-place-the-crystal, m2-02-screw-of-two, m2-02-screws-of-three, m2-02-glide-like-footprints, m2-02-check-follow-the-atom, m2-02-map-of-230, m2-02-symbol-as-a-sentence, m2-02-places-in-the-symbol, m2-02-most-used-groups, m2-02-check-read-three, m2-02-one-molecule-two-places, m2-02-special-and-general, m2-02-rutile-from-two-lines, m2-02-quartz-left-and-right, m2-02-order-without-repeat, m2-02-lab-fold-a-screw, m2-02-error-shape-is-symmetry, m2-02-problem-hidden-glide, m2-02-summary-patterns]
+sims: []
+data: [M2/six-records]
+sources: [casas2026, cod1526860, cod2104857, cod3500015, cod9003308, cod9004141, cod9004142, cod9009767, codgroups2026, conway2001, fecher2022, handbookquartz, hsesilica2024, pdb193l, wikipediabravais2026, wikipediaquartz2026, wikipediaspacegroup2026]
+source: content/M2-solid-state-chemistry/02-which-patterns-can-repeat/chapter.yaml
+source_hash: 421c573c
+translator: agent:vi-2026-12
+reviewed_by: ""
