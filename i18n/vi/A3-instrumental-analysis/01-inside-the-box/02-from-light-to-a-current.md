@@ -1,7 +1,7 @@
 ---
 title: Từ ánh sáng đến dòng điện
 source: content/A3-instrumental-analysis/01-inside-the-box/02-from-light-to-a-current.md
-source_hash: 3b840208
+source_hash: 3b38b6a0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
