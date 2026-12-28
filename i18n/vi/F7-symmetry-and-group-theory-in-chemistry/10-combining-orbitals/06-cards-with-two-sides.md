@@ -36,7 +36,7 @@ Bạn đọc nhỏ tuổi làm bài này cùng một người lớn.
 **Đặt thẻ và đếm.**
 
 5. Chỉ dùng các chỗ 1, 3 và 5 của tờ thứ nhất. Đó là một hình tam giác. Đặt một hình mẫu trong bảng lên đó. Đi một vòng, về đến chỗ bắt đầu, và đếm xem dấu đổi mấy lần. Bỏ qua chỗ không có thẻ.
-6. Làm hai phép. *Phép quay:* đẩy mỗi tấm thẻ sang chỗ tiếp theo. *Phép gương:* để yên tấm thẻ ở chỗ 1, và đổi chỗ những tấm thẻ đứng đối diện nhau qua đường thẳng đi qua chỗ 1. Không bao giờ lật thẻ. Sau mỗi phép, so với hình mẫu trước đó. Ghi *như cũ*, *ngược lại* hoặc *thứ khác*.
+6. Làm hai phép. *Phép quay:* đẩy mỗi tấm thẻ sang chỗ tiếp theo. *Phép gương:* để yên tấm thẻ ở chỗ 1, và đổi chỗ những tấm thẻ đứng đối diện nhau qua trục đi qua chỗ 1. Không bao giờ lật thẻ. Sau mỗi phép, so với hình mẫu trước đó. Ghi *như cũ*, *ngược lại* hoặc *thứ khác*.
 7. Làm như vậy với bốn hình mẫu trên hình vuông, và với sáu hình mẫu trên hình lục giác.
 
 | Hình | Hình mẫu | số lần đổi dấu | sau phép quay | sau phép gương |
