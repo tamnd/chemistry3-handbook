@@ -205,7 +205,7 @@ The largest share is at $n = 6$. $\ln(w_n/n)$ falls by $\ln\alpha$ for each step
 The next share is larger as long as $w_{n+1}/w_n = \alpha(n+1)/n > 1$. This is so for $n < \alpha/(1-\alpha)$. With 0.85 the right side is 5.67. So $w_6$ is still larger than $w_5$, and $w_7$ is smaller than $w_6$. The top is at $n = 6$.
 
 *Curve.* $\ln(w_n/n) = 2\ln(1-\alpha) + (n-1)\ln\alpha$. It is a line in $n$ with the slope $\ln\alpha$. From the first and the last point, with $5.5/4 = 1.375$ and $3.1/16 = 0.194$:
-$$ \ln\alpha = \frac{\ln 0.194 - \ln 1.375}{16-4} = -0.163, \qquad \alpha = 0.85 . $$
+$$ \ln\alpha = \frac{\ln \qty{0.194}{} - \ln \qty{1.375}{}}{16-4} = -\qty{0.163}{}, \qquad \alpha = \qty{0.85}{} . $$
 The other two points lie on the same line.
 
 *Particles.* One good story: a piece with a single carbon atom can take hydrogen and leave as methane at places of the metal where no chain can grow. So there is more methane. A chain with two atoms could be ethene, which is quickly caught again and grows further. So there is less of it. It is a story and no proof. If you told another one, that is fine, too. Ask of each what one could measure to test it.

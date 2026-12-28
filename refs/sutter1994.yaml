@@ -1,0 +1,13 @@
+key: sutter1994
+type: report
+authors: ["John F. Sutter", "Antonia Messina", "Benedetto DeVivo", "Roberto Compagnoni"]
+title: "40Ar/39Ar Thermochronologic Data for Minerals from Plutons of the Variscan Sila Batholith, Southern Italy (Calabria)"
+publisher: "U.S. Geological Survey"
+number: "Open-File Report 94-190"
+year: 1994
+url: "https://pubs.usgs.gov/of/1994/0190/report.pdf"
+accessed: 2026-12-28
+open: true
+note: "Read in parts. The report says of itself that it is preliminary and was not reviewed. It takes 500, 350, 280 and 150 to 200 degrees Celsius for hornblende, muscovite, biotite and microcline."
+uses:
+  E4/07: "The three ages of the granite sample BD-363, and the ages of its neighbours."

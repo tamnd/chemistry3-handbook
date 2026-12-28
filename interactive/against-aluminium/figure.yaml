@@ -30,7 +30,7 @@ say:
     vi: "Titanium kể gần đúng câu chuyện của nhôm. Thứ tự không đổi."
   magnesium:
     en: "Now iron looks as if it had been kept. But the friend has run away: most of the magnesium is in the mantle."
-    vi: "Bây giờ sắt trông như được giữ lại. Nhưng chính nguyên tố làm chuẩn đã bỏ đi: phần lớn magnesium nằm trong lớp phủ."
+    vi: "Bây giờ sắt trông như được giữ lại. Nhưng chính nguyên tố làm chuẩn đã bỏ đi: phần lớn magnesium nằm trong lớp manti."
 # By hand: nickel has 75 of 11,180 ppm, that is 0.0067; aluminium has 82,300 of 8470, that is 9.7; 0.0067 / 9.7 = 0.00069.
 checks:
   - in: {friend: 0}

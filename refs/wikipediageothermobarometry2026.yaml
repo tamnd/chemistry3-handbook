@@ -1,0 +1,11 @@
+key: wikipediageothermobarometry2026
+type: web
+title: "Geothermobarometry"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Geothermobarometry"
+accessed: 2026-12-28
+open: true
+note: "The papers that the page cites were not opened."
+uses:
+  E4/06: "What the method assumes, and that two reactions are read where their lines cross."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e4-01-densities-side-by-side from figs/E4/e4-01-earth.py, function densities; fig:wtc-densities -->
-<metadata id="m3-figure">{"name": "e4-01-densities-side-by-side", "source": "figs/E4/e4-01-earth.py", "function": "densities", "labels": ["fig:wtc-densities"], "sha256": "5dee54d4dbcac8e8625f6f56f9d832e5f842dfc821f3132341c396f1d60db2ac", "kind": "graph", "alt": "Five bars. Granite 2700, basalt 2900, olivine 3220, the whole Earth 5513 and iron 7870 kilograms in a cubic metre. The bar of the Earth lies between the stones and the iron."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-densities-side-by-side", "source": "figs/E4/e4-01-earth.py", "function": "densities", "labels": ["fig:wtc-densities"], "sha256": "e3c1842d445e477f9922e3359568b4a2854de7d5c4406c3b65cc393cedd7ba56", "kind": "graph", "alt": "Five bars. Granite 2700, basalt 2900, olivine 3220, the whole Earth 5513 and iron 7870 kilograms in a cubic metre. The bar of the Earth lies between the stones and the iron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

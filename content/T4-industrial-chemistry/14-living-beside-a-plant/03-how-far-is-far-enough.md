@@ -31,7 +31,7 @@ Real laws give such lines in different ways. In the European Union a directive t
 
 *The plan.* The area of a circle is $\pi r^2$.
 
-$$ \pi\,(1.0\ \mathrm{km})^2 = 3.1\ \mathrm{km^2} , \qquad \pi\,(1.4\ \mathrm{km})^2 = 6.2\ \mathrm{km^2} . $$
+$$ \pi\,(\qty{1.0}{}\ \mathrm{km})^2 = \qty{3.1}{}\ \mathrm{km^2} , \qquad \pi\,(\qty{1.4}{}\ \mathrm{km})^2 = \qty{6.2}{}\ \mathrm{km^2} . $$
 
 *Look back.* 40 percent more distance needs twice the land. This is why distance is cheap in a desert and dear in a valley, and why each metre of it is fought over.
 :::

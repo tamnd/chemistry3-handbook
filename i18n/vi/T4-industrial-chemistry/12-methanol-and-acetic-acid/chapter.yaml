@@ -1,0 +1,38 @@
+title: Methanol và acetic acid
+budget: 38
+concepts: [c1-chemistry, methanol-synthesis, carbonylation]
+figures:
+  - t4-12-opening-two-vinegars
+  - t4-12-three-views-carbonylation
+  - t4-12-ladder-of-one-carbon
+  - t4-12-check-step-of-the-ladder
+  - t4-12-methanol-at-equilibrium
+  - t4-12-slide-the-methanol
+  - t4-12-two-windows
+  - t4-12-why-1966
+  - t4-12-bed-with-cold-gas
+  - t4-12-methanol-in-space
+  - t4-12-tree-of-methanol
+  - t4-12-poison-in-the-body
+  - t4-12-cage-that-makes-alkenes
+  - t4-12-rhodium-as-a-meeting-place
+  - t4-12-ring-of-carbonylation
+  - t4-12-check-where-is-co
+  - t4-12-three-metals
+  - t4-12-chain-grows-by-one
+  - t4-12-one-number-decides
+  - t4-12-forty-eight-percent
+  - t4-12-energy-of-one-litre
+  - t4-12-one-tonne-of-methanol
+  - t4-12-lab-dice-chains
+  - t4-12-error-joined-by-life
+  - t4-12-problem-claim-of-a-firm
+  - t4-12-problem-two-feeds
+  - t4-12-summary-one-carbon-map
+sims: []
+data: [T4/two-ways-to-a-tonne]
+sources: [bioenergykasso2025, methanex2024, nhscarbonmonoxide2025, njaceticacid2016, njcarbonmonoxide2016, njformaldehyde2016, njmethanol2016, pubchemhydrogeniodide2026, pubchemiodomethane2026, schueth2026, wikipediaaceticacid2026, wikipediacativaprocess2026, wikipediadirectaircapture2026, wikipediafischertropsch2026, wikipediaformaldehyde2026, wikipediamethanol2026, wikipediamethanolde2026, wikipediamonsantoprocess2026, wikipediamonsantoprozess2026, wikipediaworldenergy2026]
+source: content/T4-industrial-chemistry/12-methanol-and-acetic-acid/chapter.yaml
+source_hash: a132d281
+translator: agent:vi-2026-12
+reviewed_by: ""

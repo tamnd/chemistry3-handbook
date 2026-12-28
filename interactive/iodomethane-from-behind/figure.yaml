@@ -32,10 +32,10 @@ say:
     vi: "Liên kết mới bắt đầu trong khi liên kết cũ mất đi. Ba nguyên tử hydrogen lật ngược như chiếc ô trong gió."
   free:
     en: "Methyl sits on rhodium, and iodide is free. Five neighbours, and the total is still 16. Any iodide of the liquid may come now."
-    vi: "Nhóm methyl ngồi trên rhodium, còn iodide được tự do. Năm láng giềng, và tổng vẫn là 16. Bây giờ iodide nào trong chất lỏng cũng có thể đến."
+    vi: "Nhóm methyl nằm trên rhodium, còn iodide được tự do. Năm láng giềng, và tổng vẫn là 16. Bây giờ iodide nào trong chất lỏng cũng có thể đến."
   arrived:
     en: "Iodide has taken the empty place opposite methyl. Six neighbours, and the total is 18."
-    vi: "Iodide đã chiếm chỗ trống đối diện với methyl. Sáu láng giềng, và tổng là 18."
+    vi: "Iodide đã chiếm vị trí trống đối diện với methyl. Sáu láng giềng, và tổng là 18."
 # A second calculation: carbon falls from 3.3 to 2.1 in the first 60 percent; iodine goes from 5.5 above on a half circle that narrows to 2.7 below.
 checks:
   - in: {way: 0, turn: 25}

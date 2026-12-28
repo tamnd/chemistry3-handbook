@@ -40,7 +40,7 @@ How much heat is there to share? Let us put two plants from this book side by si
 *The question.* A sulfuric acid plant and an ammonia plant each make 2000 tonnes a day. How many megawatts does the first give, and how many does the second need?
 
 *The acid plant.* One tonne of acid sets 5.4 GJ free on its way from sulfur (@sec:cnt-heat-as-product). For 2000 tonnes in 86,400 seconds this is
-$$ \frac{2000 \times 5.38\times 10^{9}\ \mathrm{J}}{86{,}400\ \mathrm{s}} = 125\ \mathrm{MW} . $$
+$$ \frac{2000 \times \qty{5.38e9}{}\ \mathrm{J}}{\qty{86400}{}\ \mathrm{s}} = 125\ \mathrm{MW} . $$
 
 *The ammonia plant.* A good plant takes 28 GJ for each tonne [@appl1997]. That is 648 MW, five times as much, and it comes in as natural gas.
 

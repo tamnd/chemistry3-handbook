@@ -1,0 +1,38 @@
+# E4, chapter 6. A reaction with a fixed entropy of 57 J/K. The reader slides its volume and sees the line turn round one point, from a
+# thermometer to a pressure gauge. The still picture is e4-06-steep-or-flat in figs/E4/e4-06-slopes.py.
+inputs:
+  - key: V
+    label: {en: "Change of the volume", vi: "Độ thay đổi thể tích"}
+    unit: "cm³"
+    min: 2
+    max: 66
+    step: 1
+    start: 10
+readout:
+  - key: slope
+    label: {en: "Slope of the line, MPa for each kelvin", vi: "Độ dốc của đường, MPa cho mỗi kelvin"}
+    digits: 1
+  - key: dT
+    label: {en: "A change of 0.1 GPa moves the temperature by, °C", vi: "Áp suất đổi 0,1 GPa thì nhiệt độ đổi, °C"}
+    digits: 0
+  - key: dP
+    label: {en: "A change of 10 °C moves the pressure by, GPa", vi: "Nhiệt độ đổi 10 °C thì áp suất đổi, GPa"}
+    digits: 3
+say:
+  steep:
+    en: "Steep. The pressure hardly matters: this reaction is a thermometer."
+    vi: "Dốc. Áp suất gần như không quan trọng: phản ứng này là một nhiệt kế."
+  between:
+    en: "Neither one nor the other. This reaction asks for both numbers at once."
+    vi: "Không hẳn bên nào. Phản ứng này đòi cả hai số cùng lúc."
+  flat:
+    en: "Flat. The temperature matters little: this reaction is a pressure gauge."
+    vi: "Thoải. Nhiệt độ ít quan trọng: phản ứng này là một áp kế."
+# By hand: 57 J/K over 2 cm3 is 28.5 MPa/K, and 57 over 40 is 1.425.
+checks:
+  - in: {V: 2}
+    out: {slope: 28.5, dT: 3.508771929824561, dP: 0.285, say: steep}
+  - in: {V: 10}
+    out: {slope: 5.7, dT: 17.543859649122805, dP: 0.057, say: between}
+  - in: {V: 40}
+    out: {slope: 1.425, dT: 70.17543859649122, dP: 0.01425, say: flat}
