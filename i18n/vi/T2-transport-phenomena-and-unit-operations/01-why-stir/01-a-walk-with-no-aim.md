@@ -15,7 +15,7 @@ Một giọt nước rời tấm khăn ướt và thành hơi. Hãy đi theo m�
 Nhưng nó không bay thẳng. Cứ khoảng 0,13 µm nó lại va vào một phân tử không khí và rẽ sang hướng khác. Mỗi giây chuyện ấy xảy ra gần năm nghìn triệu lần. Ta sẽ tìm ra các con số này ở @sec:stw-gas. Đường đi thì dài và ngoằn ngoèo, như một sợi chỉ nửa kilômét rối thành một búi.
 
 ::: figure fig:stw-fast-and-going-nowhere {fig=t2-01-fast-and-going-nowhere width=1}
-Đường đi của một phân tử hơi nước trong không khí, qua 400 lần bay, tức là trong khoảng một phần mười micro giây. Mô phỏng với một hạt giống cố định. Đường đi dài 50 µm, còn điểm cuối cách điểm đầu vài micrômét.
+Đường đi của một phân tử hơi nước trong không khí, qua 400 lần bay, tức là trong khoảng một phần mười micrôgiây. Mô phỏng với một hạt giống cố định. Đường đi dài 50 µm, còn điểm cuối cách điểm đầu vài micrômét.
 :::
 
 Sau đúng một giây thì điểm cuối cách điểm đầu bao xa? Câu trả lời của mục này là: khoảng 7 mm theo hướng bạn đang quan tâm. Từ 592 m còn lại 7 mm (@fig:stw-fast-and-going-nowhere). Muốn hiểu vì sao, ta cần một đồng xu và một hành lang dài.

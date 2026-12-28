@@ -66,7 +66,7 @@ Các điểm sẽ nằm gần một đường thẳng qua số không. Đó là 
 ## Không thành công? {#sec:stw-lab-trouble}
 
 - *Vùng cong đã rộng ngay từ đầu.* Nước xuống nhanh quá. Hãy nâng thìa chậm hơn, hoặc cho nước chảy từ một chiếc thìa thứ hai.
-- *Vùng cong leo mấy centimét trong một giờ.* Cốc đứng ngoài nắng, gần lò sưởi hoặc ở chỗ có gió lùa. Khi ấy chính nước chuyển động, và dòng chảy nhanh hơn đồng xu cả triệu lần (@ex:stw-peclet).
+- *Vùng cong leo mấy xentimét trong một giờ.* Cốc đứng ngoài nắng, gần lò sưởi hoặc ở chỗ có gió lùa. Khi ấy chính nước chuyển động, và dòng chảy nhanh hơn đồng xu cả triệu lần (@ex:stw-peclet).
 - *Bạn không thấy chỗ cong nào.* Dời tờ giấy ra xa cốc một bề ngang bàn tay, và thử các sọc gần nhau hơn.
 - *Có bọt khí nhỏ bám trên thành cốc.* Nước máy ấm lên thì có bọt như thế. Chúng không gây hại gì.
 

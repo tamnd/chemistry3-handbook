@@ -108,6 +108,6 @@ Còn một điều đáng ngờ nữa, và ngờ như thế là đúng. Một c�
 ::: check chk:the-diffusion-clock
 1. Một vết màu trên tấm vải ướt loang được 3 mm trong một giờ. Đến khi nào nó loang được 6 mm?
 2. Hơi nước cần bao lâu để đi qua một lớp không khí đứng yên dày 2 mm? Hãy dùng bảng, đừng dùng máy tính.
-3. Có người nói: "Đường khuếch tán một centimét mỗi ngày, nên nó cần tám ngày cho cả cốc." Sai ở đâu?
+3. Có người nói: "Đường khuếch tán một xentimét mỗi ngày, nên nó cần tám ngày cho cả cốc." Sai ở đâu?
 4. Một chất màu loang trong nước đứng yên được 0,5 mm trong 100 s. $D$ của nó bằng bao nhiêu?
 :::

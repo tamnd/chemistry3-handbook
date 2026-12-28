@@ -23,9 +23,9 @@ $$ t = \frac{(H/2^n)^2}{2D} = \frac{t_H}{4^n} $$ {#eq:stw-folds}
 sau $n$ lần gấp một chiều sâu $H$. Con số này giảm nhanh đến mức chẳng ai cần gấp nhiều lần.
 
 ::: example ex:stw-folds (Mười lần gấp)
-*Câu hỏi.* Trà trong cốc sâu $H = \qty{0.080}{m}$, và cái thìa gấp nó mười lần. Còn phải đợi bao lâu? Khi ấy các lớp dày
-$$ \frac{\qty{0.080}{m}}{2^{10}} = \qty{7.8e-5}{m} , $$
-khoảng 0,08 mm, tức là mỏng như một tờ giấy. Đồng hồ khuếch tán cho
+*Câu hỏi.* Trà trong cốc sâu $H = \qty{0.080}{m}$, và cái thìa gấp nó mười lần. Còn phải đợi bao lâu? Khi ấy bề dày của các lớp là
+$$ \frac{\qty{0.080}{m}}{2^{10}} = \qty{7.8e-5}{m} $$
+tức là khoảng 0,08 mm, mỏng như một tờ giấy. Đồng hồ khuếch tán cho
 $$ \frac{(\qty{7.8e-5}{m})^2}{2\times\qty{5.2e-10}{m^2/s}} = \qty{5.9}{s} . $$
 Thêm hai lần gấp nữa thì còn 0,4 s.
 
