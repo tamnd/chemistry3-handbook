@@ -1,0 +1,1 @@
+- Added: Computational Chemistry, Chapter 12: the errors of nine levels for one energy of ethanol by three ways, and how such an error grows with the molecule, with two figures and a small table of the energies of single atoms.

@@ -81,17 +81,63 @@ The reference has 3394.2, −363.1 and −21.3 kJ/mol for the three, from the se
 
 Count what is new on the right side. In the first way all eight bonds of ethanol are gone, and an error in the energy of a bond is made eight times with the same sign. In the second way there are as many electron pairs as before, but the bond of carbon monoxide and those of hydrogen have become $\ce{C-H}$, $\ce{C-C}$, $\ce{C-O}$ and $\ce{O-H}$ bonds. A method that is wrong for one kind in another way than for the next one shows it here. In the third way each bond finds its partner on the other side. Only the neighbours are different.
 
-::: remark rem:err-to-come (Numbers that are still to come)
-Our own runs for these three reactions, and for twelve more, have not ended yet. When they have, a table will show here the errors of several methods for each of the three ways. A graph in @sec:err-that-grow will show how an error grows with the number of atoms, and @sec:err-alanine-bar will get its error bar. Until then you find no number of ours at these places, and we put nothing into them. The order that we have argued for is an expectation, and the table will test it.
+Here are the errors of nine real levels.
+
+| Method and set | From the atoms | From two gases | With equal bonds |
+| --- | ---: | ---: | ---: |
+| HF/STO-3G | −421.5 | −103.3 | +10.3 |
+| HF/cc-pVTZ | −900.3 | +85.2 | +3.2 |
+| PBE/cc-pVTZ | +41.4 | −35.8 | +0.6 |
+| B3LYP/6-31G* | −36.3 | +43.0 | +1.9 |
+| B3LYP/cc-pVTZ | −23.0 | +18.3 | +1.2 |
+| ωB97X-D/cc-pVTZ | −17.7 | −23.9 | +1.3 |
+| MP2/cc-pVTZ | −50.5 | +13.8 | −1.3 |
+| CCSD(T)/cc-pVDZ | −251.1 | +100.0 | +2.3 |
+| CCSD(T)/cc-pVTZ | −84.0 | +30.0 | +0.2 |
+
+The errors are in kJ/mol, computed minus reference. We made them from single energies in the database CCCBDB [@cccbdbenergy2022]. Each molecule stands at the structure that the level found itself. There is one exception, ethanol by CCSD(T), which stands at the structure of B3LYP/6-31G*. For methanol the same change costs less than 1 kJ/mol.
+
+::: figure fig:err-three-ways {fig=q2-12-three-ways-to-one-heat width=1}
+The error of one energy of ethanol by three ways, for six methods in cc-pVTZ. All bars have the same scale. The energies are from CCCBDB [@cccbdbenergy2022], and the reference is W4-11 [@karton2011].
 :::
 
-There is a trap in the third way. The reaction with equal bonds asks little of the method. Its whole energy is 21 kJ/mol, and a method that says "zero" is wrong by only 21. All the chemistry has gone into the measured heats of the other three molecules. That is fine, as long as you say it.
+Go along the row of HF/cc-pVTZ. From the atoms it is wrong by 900 kJ/mol, more than a quarter of the whole energy. From two gases it is wrong by 85, and with equal bonds by 3. The method is the same, and so is the ethanol. Only the question has changed.
+
+Was your order right? The way with equal bonds is the best one in all nine rows. The other two are less far apart than you may have thought. In seven rows the way from the gases beats the way from the atoms, and in two rows it does not.
+
+Now look at the last row. In many tests CCSD(T) is the judge, and here it misses the energy from the atoms by 84 kJ/mol. B3LYP misses it by 23. Is the judge no good? Compare the two rows of CCSD(T). A larger set has taken away two thirds of the error, so at least that part belonged to the set and not to the method. In a molecule more electrons are close to each other than in the single atoms, and a small set gives them too little room to stay apart. So a method without its set has no error that you could name, and a level without a question has none either.
+
+There is a trap in the third way. The reaction with equal bonds asks little of the method. Its whole energy is 21 kJ/mol, and a method that says "zero" is wrong by only 21. The error of HF/STO-3G, 10 kJ/mol, looks small in the table, and it is half of the whole. All the chemistry has gone into the measured heats of the other three molecules. That is fine, as long as you say it.
 
 ## Errors that grow {#sec:err-that-grow}
 
 Take the way from the atoms again and make the molecule longer. Each new $\ce{CH2}$ group brings two $\ce{C-H}$ bonds and one $\ce{C-C}$ bond, and the method makes its small error once more.
 
+::: figure fig:err-per-molecule {fig=q2-12-error-per-molecule-or-atom width=1}
+The error of the energy that takes a molecule apart into atoms, for 18 molecules and two methods in cc-pVTZ. A dashed line joins two molecules whose formulas differ by one $\ce{CH2}$. The energies are from CCCBDB [@cccbdbenergy2022], and the reference is W4-11 [@karton2011].
+:::
+
+The dashed lines in @fig:err-per-molecule are nearly parallel. Six times a molecule becomes larger by $\ce{CH2}$, and each time the error of CCSD(T)/cc-pVTZ grows by 23 to 29 kJ/mol, by 27 in the mean. For HF it is about 290 each time. An error that comes so evenly can be foretold. For ethanol it is −84, so for propan-1-ol expect about −111 kJ/mol.
+
+The points of B3LYP do not fall like this. One more $\ce{CH2}$ changes its error by something between −10 and +7 kJ/mol. The errors are smaller, and you cannot foretell the next one from the last.
+
 So a mean absolute error for energies of this kind depends on the size of the molecules in the list. In the study of @sec:err-tell-a-friend the errors grow with the number of atoms, and the authors therefore also give them for each atom [@pernot2018]. If your molecule is three times as large as those of the list, do not expect the error of the list.
+
+::: example ex:err-fifteen (One method and many marks)
+*How large is the mean absolute error of HF/cc-pVTZ?*
+
+*For the 18 molecules of @fig:err-per-molecule, from the atoms,* it is 546 kJ/mol.
+
+*For the fifteen reactions of Chapter 2* (@sec:lev-fifteen-reactions) it is 28 kJ/mol. They are made of the same 18 molecules.
+
+*Sort the fifteen.* In two of them oxygen gas takes part, and there the mean is 115 kJ/mol. In three others there is carbon monoxide, and there it is 30. For the other ten it is 9.7.
+
+*For one reaction with equal bonds* it was 3.2 kJ/mol.
+
+*Compare with a better method.* CCSD(T)/cc-pVTZ has 53, 9.0, 32, 10, 4.1 and 0.2 kJ/mol at the same six places. Each number is smaller, and they go up and down in the same way.
+
+*So* the question has no single answer. From the best place to the worst the mark of HF changes by a factor of 170. Between the two methods it changes by a factor of 2 to 16. When a paper gives you one number for a method, ask first which questions were in the list.
+:::
 
 ## Right by luck {#sec:err-luck}
 

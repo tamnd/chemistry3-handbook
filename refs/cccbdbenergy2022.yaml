@@ -9,3 +9,4 @@ open: true
 note: Total energies and dipole moments of small molecules by many methods in many basis sets, each at the structure that the method found itself.
 uses:
   Q2/02: "The energies of eighteen molecules at nine levels, of water by seven methods in seven sets, of two neon atoms, and of two shapes of butane."
+  Q2/12: "The energies of eighteen molecules and of four single atoms at nine levels, for the errors of ethanol by three ways and for the errors that grow with the molecule."
