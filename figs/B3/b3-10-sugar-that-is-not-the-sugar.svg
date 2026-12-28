@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-10-sugar-that-is-not-the-sugar from figs/B3/b3-10-sugar-that-is-not-the-sugar.py, function other_sugar; fig:swi-the-other-sugar -->
-<metadata id="m3-figure">{"name": "b3-10-sugar-that-is-not-the-sugar", "source": "figs/B3/b3-10-sugar-that-is-not-the-sugar.py", "function": "other_sugar", "labels": ["fig:swi-the-other-sugar"], "sha256": "71edaed9bca582b7f92ba3e93b511d92983fd216d6c53cc4b1f42bac6044608e", "kind": "structure", "alt": "Two molecules, each with a ring of galactose on the left and a ring of glucose on the right. In milk sugar an oxygen atom joins carbon 1 of galactose to carbon 4 of glucose. In allolactose it joins it to carbon 6 of glucose, outside the ring."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-sugar-that-is-not-the-sugar", "source": "figs/B3/b3-10-sugar-that-is-not-the-sugar.py", "function": "other_sugar", "labels": ["fig:swi-the-other-sugar"], "sha256": "f45e8a9aa233d1d118b28044ad29dba8559b3d4d72f08642dbcb1afb1e38fb12", "kind": "structure", "alt": "Two molecules, each with a ring of galactose on the left and a ring of glucose on the right. In milk sugar an oxygen atom joins carbon 1 of galactose to carbon 4 of glucose. In allolactose it joins it to carbon 6 of glucose, outside the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -74,10 +74,10 @@
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 24.83 -73.67 L 24.83 -64.43 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 36.74 -60.72 L 36.74 -51.02 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 159.73 -73.67 L 147.83 -60.72 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
-<path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 147.83 -60.72 L 124.02 -60.72 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 147.83 -60.72 L 124.02 -60.72 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 124.02 -60.72 L 112.08 -73.67 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 112.08 -73.67 L 124.02 -86.6 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 124.02 -86.6 L 142.1 -86.6 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
+<path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 124.02 -86.6 L 142.1 -86.6 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 159.73 -73.67 L 150.69 -83.51 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 159.73 -73.67 L 159.73 -90.99 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 147.83 -60.72 L 147.83 -51.48 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
