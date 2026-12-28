@@ -95,11 +95,17 @@ Why? An ion holds water molecules around it on all sides and saves much energy w
 
 In Chapter 1 there was a drop that hung from a needle. It was water with a little decyl punicine, 0.3 mmol/L, a molecule with a head and a tail of ten carbon atoms. In half an hour its tension fell from 48.6 to 44.9 mN/m, first faster and then more slowly (@sec:dro-hanging-drops) [@pfeufer2023]. Now we can say what falls and ask why it takes so long.
 
-*What falls.* The tension falls while the surface takes up molecules, or while those that are there find a better order. The film pressure is already 23 mN/m at the first picture. So the surface was already crowded then, and in the half hour it got the last few per cent.
+*What falls.* The tension falls while the surface takes up molecules, or while those that are there find a better order. The film pressure is already 23 mN/m at the first picture. So the surface was already crowded then, and what comes in the half hour is a small rest. The drop does not dry, for its volume stays the same.
 
 *Why so slow?* The first idea is the way. The molecules must come from inside. Let us test it with a number. A full layer has about 3 µmol/m². In a solution of 0.3 mmol/L this amount sits in the first 10 µm below the surface. To swim 10 µm takes a molecule of this size about a tenth of a second. So the way is ten thousand times too short to explain the half hour.
 
-Two other ideas are left. In a surface that is nearly full a newcomer must find a gap, and gaps get rare. Or a second substance is there, much rarer than the first and more at home at the surface. If it is a thousand times rarer, it must come from a depth of a centimetre and not of 10 µm, and this takes many hours. The measurement does not say which of the two it is. We say so because the wrong idea sounds so good. A number has thrown it out, and no other number has yet decided between the rest.
+Two other ideas are left. In a surface that is nearly full a newcomer must find a gap, and gaps get rare. Or a second substance is there, much rarer than the first and more at home at the surface. Test this one with the same sum. If it is a hundred times rarer, a full layer of it must come from a depth of a millimetre. For this the molecules need about half an hour. This fits. But a drop that is hardly three millimetres wide holds only enough of it for half a layer. So the second idea can be true, and it is not proved.
+
+The measurement does not say which of the two it is. We say so because the first idea sounds so good. A number has thrown it out, and no other number has yet decided between the rest.
+
+::: pitfall pit:lyr-most-is-inside (A full surface and a full glass)
+The surface is full at 5 mmol/L. Do most of the soap molecules sit there? Divide: $\qty{3.4e-6}{mol/m^2}$ by $\qty{5}{mol/m^3}$ is 0.7 µm. The whole crowd at the top is as much soap as the first 0.7 µm of the water below it. In a glass that is 5 cm deep, only one molecule in 70,000 is at the top. The surface is crowded because it is thin, and not because the soap has left the water.
+:::
 
 ::: check chk:how-crowded-is-the-surface
 1. The tension of a solution does not change at all when more of a substance is added. What is its excess?
