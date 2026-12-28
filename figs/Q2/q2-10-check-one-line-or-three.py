@@ -1,6 +1,6 @@
 """Q2, Chapter 10, fig:irn-check-lines-one. Propane, propene and acetic acid with all their atoms."""
 
-from _q2_10 import EXACT, FULL, GREY, MARK, SMALL, atoms, page, tint, words
+from _q2_10 import EXACT, FULL, GREY, MARK, SMALL, page, tint, words
 
 from chb.figlib import figure
 

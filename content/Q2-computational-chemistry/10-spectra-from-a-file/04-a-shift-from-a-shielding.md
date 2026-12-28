@@ -18,7 +18,11 @@ The **chemical shielding** $\sigma$ is the part of the field of the magnet that 
 
 This is the shielding of @def:shi-nuclear-shielding, now as a number from a program. The program needs the cloud, and it needs the answer of the cloud to a weak field. For a round closed atom the electrons only shield. In a molecule there is a second part, and it does the opposite: where an empty orbital lies close above a full one, the field can mix them, and the nucleus feels *more*. Carbon in a C=O bond has such a pair of orbitals. Its $\sigma$ can even be less than zero.
 
-The carbon atoms of our nine molecules have shieldings between @siglow and @sighigh ppm in B3LYP/6-31G*. An instrument, though, gives you shifts from 0 to 220 ppm. The two scales run in opposite directions and have their zeros at different places.
+An instrument, though, gives you shifts, from 0 to about 220 ppm for carbon. The two scales run in opposite directions and have their zeros at different places. A large shielding is a small shift.
+
+::: remark rem:irn-shifts-to-come (Numbers that are still to come)
+None of our runs for shieldings has ended yet: ten molecules or shapes with one method, and two of them with a second method and a larger set. When they have, this section will show the computed shifts of thirteen carbon atoms beside the measured ones, in both ways that follow. Until then you find no shielding of ours in this chapter. We leave these places open and put nothing into them. The measured shifts have their source beside them.
+:::
 
 ## First way: take away a reference {#sec:irn-reference}
 
@@ -29,25 +33,11 @@ With the same method and the same set for both molecules,
 $$ \delta \approx \sigma_\mathrm{ref} - \sigma . $$ {#eq:irn-reference}
 :::
 
-A2 has the exact form of this rule (@eq:shi-shift-from-shielding). What we leave out changes the shift by less than one part in five thousand. @fig:irn-two-scales puts the two scales side by side.
+A2 has the exact form of this rule (@eq:shi-shift-from-shielding). What we leave out changes the shift by less than one part in five thousand.
 
-::: figure fig:irn-two-scales {fig=q2-10-shielding-to-shift width=1}
-The two scales, with the carbon atoms of ethanol and acetone in B3LYP/6-31G*. A large shielding is a small shift.
-:::
+What do you expect for ethanol? The oxygen atom pulls electrons away from its neighbour. So the CH₂ carbon has the smaller shielding, and by the rule the larger shift. The measured lines stand at 18.41 ppm for CH₃ and at 58.28 for CH₂ [@fulmer2010]. The order is right, and it cost no computer. A program must do better than the order.
 
-::: example ex:irn-ethanol-shift (The two carbon atoms of ethanol)
-In B3LYP/6-31G* the carbon atoms of tetramethylsilane have $\sigma = @tmsb$ ppm. In the anti shape of ethanol the CH₃ carbon has @ethch3 and the CH₂ carbon @ethch2. Where are the lines?
-
-$$ \delta(\ce{CH3}) = @tmsb - @ethch3 = @dch3 \text{ ppm}, \qquad \delta(\ce{CH2}) = @tmsb - @ethch2 = @dch2 \text{ ppm}. $$
-
-*Look back.* The oxygen atom pulls the line of its neighbour to a larger shift, as it should. Measured in deuterochloroform, the lines stand at 18.41 and 58.28 ppm [@fulmer2010]. @ethlook
-:::
-
-Does the reference do more than set the zero? Look at @fig:irn-reference-work. @refworktext
-
-::: figure fig:irn-reference-work {fig=q2-10-reference-does-half-the-work width=1}
-The CH₃ carbon atom of acetone by three ways to compute. Left: its shielding. Right: its shift, after the shielding of tetramethylsilane from the same way. The filled mark is measured.
-:::
+Does the reference do more than set the zero? Say that a method makes the shielding of *every* carbon atom 8 ppm too small. Then $\sigma_\mathrm{ref}$ and $\sigma$ are both 8 too small, and the shift is right.
 
 The rule behind it is an old friend from Chapter 2: an error that sits in both numbers falls out of the difference. It works as long as the two atoms are alike. *Tetramethylsilane and a CH₃ group are alike. Tetramethylsilane and a carbon atom of C=O are not.*
 
@@ -61,17 +51,13 @@ Fulmer and others measured the lines of many small molecules in the same solvent
 - acetic acid 20.81 and 175.99; acetone 30.92 and 207.07.
 :::
 
-(Ethane, propane and propene are gases that catch fire easily, and so does the vapour of tetramethylsilane. Pure acetic acid burns the skin and the eyes [@pubchem2026].) @fig:irn-carbon-shifts compares these thirteen lines with the computed shifts.
+(Ethane, propane and propene are gases that catch fire easily, and so does the vapour of tetramethylsilane. Pure acetic acid burns the skin and the eyes [@pubchem2026].)
 
-::: figure fig:irn-carbon-shifts {fig=q2-10-carbon-shifts-computed width=1}
-Computed shift (B3LYP/6-31G*, tetramethylsilane as the reference) against measured shift for the thirteen carbon atoms. On the thin line the two are equal.
-:::
-
-From the far side of the room, this is a success: the thirteen dots lie along the line, over a range of 200 ppm. From nearby it is less so. @carbontext
+These thirteen lines are the test for the first way. For each atom we shall compute $\sigma_\mathrm{ref}-\sigma$ and lay it beside the measured shift. Our own shieldings are still to come (@rem:irn-shifts-to-come), so we cannot give the misfits here. But you can say now what to look at. The lines go over 200 ppm, so even a poor method will look good on a graph from the far side of the room. Look at the misfit of each atom by itself, and look first at the C=O atoms, which are least like the reference.
 
 ## Second way: a line through known molecules {#sec:irn-line}
 
-You know this kind of misfit from Section 2. The larger the number, the larger the error, and nearly in proportion. There one factor did the work. Here two numbers do it, a slope and a start.
+In Section 2 the misfits had a pattern: the larger the number, the larger the error. One factor did the work. Suppose that shifts have such a pattern too. Then we can repair them in the same way. Here two numbers do it, a slope and a start, because the two scales have different zeros.
 
 ::: law law:irn-line (Shift from a line through known molecules) {evidence=xp:irn-thirteen-carbons lean="none: a fit to measured shifts"}
 Take molecules with measured shifts, compute their shieldings, and draw the best straight line
@@ -80,36 +66,20 @@ $$ \delta = a - b\,\sigma . $$ {#eq:irn-line}
 Then read the shift of the unknown atom from the line. The line holds for one method, one set and one solvent.
 :::
 
-@fig:irn-known-line has this line for our thirteen atoms.
-
-::: figure fig:irn-known-line {fig=q2-10-line-through-known-ones width=1 interactive=line-through-known-ones}
-The thirteen measured shifts against the computed shieldings, B3LYP/6-31G*, with the best line. Below: what is left, measured minus line. On the web page you take single molecules out of the fit.
-:::
-
-@linetext
+A perfect method would give $b = 1$. If a method makes each distance between two shieldings too large by the same part, $b$ is smaller than 1, and the line takes this error away. What stays is the scatter around the line, and nothing in this way repairs it.
 
 The line no longer needs tetramethylsilane. A bad result for the reference would go into every shift of the first way, and it does not matter at all for the second. But the line has a price as well: somebody must have measured the known molecules, and they must be of the same kind as yours. A line through CH₃ groups says nothing about C=O.
 
 ## The same atom in other sets {#sec:irn-sets}
 
-So far all shieldings came from one set of functions. @fig:irn-sets repeats those of acetone with a larger set.
+A shielding asks more of a set of functions than an energy does. The currents near the nucleus must be right, and also those in the bonds. So a larger set moves the numbers, and it moves them for the reference too. For acetone we have two runs in the queue, one with a small set and one with a larger one (@rem:irn-shifts-to-come).
 
-::: figure fig:irn-sets {fig=q2-10-shift-and-set width=1}
-The two kinds of carbon atoms of acetone with B3LYP and two sets, tetramethylsilane as the reference, at the shapes of B3LYP/6-31G*. The last column is measured.
-:::
-
-@settext
-
-Which number do you print? The one of the way that you have tested on known molecules. *A larger set without a test is worse than a small one with a test.*
+Which number will you print, if the two differ? The one of the way that you have tested on known molecules. *A larger set without a test is worse than a small one with a test.*
 
 ::: check chk:irn-sigma-delta
-@fig:irn-check-sigma has a table with five shieldings from one file.
+A file has the shieldings of five carbon atoms and of the reference.
 
-1. Which carbon atom has the largest shift, and which the smallest?
-2. Work out the shifts of the first way, and then of the line $\delta = @la - @lb\,\sigma$.
+1. The first atom has the smallest number of the five. What do you know about its shift?
+2. One of the numbers is less than zero. Is the file broken? Which kind of carbon atom could it be?
 3. Somebody takes the reference from another file, computed with a larger set. What happens to all five shifts, and what stays?
-:::
-
-::: figure fig:irn-check-sigma {fig=q2-10-check-from-sigma-to-delta width=1}
-Five shieldings and a reference.
 :::

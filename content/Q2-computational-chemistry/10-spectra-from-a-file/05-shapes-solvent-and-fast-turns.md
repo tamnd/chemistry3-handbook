@@ -6,11 +6,7 @@ The file for ethanol has nine shieldings, one for each atom. Six of them belong 
 
 ## Three protons, one line {#sec:irn-methyl}
 
-Look at the CH₃ group in the anti shape of ethanol. One of its protons points away from the oxygen atom, and the other two stand at the sides (@fig:irn-methyl). In the file they have different shieldings, @hinplane ppm for the one and @hside for the other two. So a computed spectrum of a stiff molecule would have two lines for this group.
-
-::: figure fig:irn-methyl {fig=q2-10-methyl-group-has-one-line width=1}
-The CH₃ group of ethanol (anti) with the computed shifts of its three protons, B3LYP/6-31G*. The group turns, and each proton visits all three places.
-:::
+Look at the CH₃ group in the anti shape of ethanol. One of its protons points away from the oxygen atom, and the other two stand at the sides. These are two different places in the molecule, so a file has two different shieldings for them. A computed spectrum of a stiff molecule would have two lines for this group. (Our own numbers for them are still to come, @rem:irn-shifts-to-come.)
 
 The instrument has one line at 1.25 ppm [@fulmer2010]. The group turns about its bond billions of times in a second (@sec:cnm-turning), and the instrument listens much longer than one turn. In this time each proton has been at each place, and all three have felt the same mean.
 
@@ -22,43 +18,37 @@ If nuclei change places much faster than the distance of their lines in hertz, t
 In the tables of Fulmer and others [@fulmer2010] the CH₃ group of ethanol has a single shift in each solvent, 1.25 ppm in chloroform with heavy hydrogen. The CH₂ group has one at 3.72. No table has two shifts for the protons of one CH₃ group.
 :::
 
-How fast is "much faster"? The two lines of the group would stand @hgap ppm apart. In an instrument of 400 MHz this is @hgaphz Hz. The group turns billions of times in this second, so there is room enough. A2 has the slow side of this story, with groups that can be stopped by cold (@sec:exh-slow-middle-fast).
+How fast is "much faster"? Say that the two lines of the group would stand 1 ppm apart. In an instrument of 400 MHz this is 400 Hz. The group turns billions of times in this second, so there is room enough. A2 has the slow side of this story, with groups that can be stopped by cold (@sec:exh-slow-middle-fast).
 
 ## Two shapes, one line {#sec:irn-shapes}
 
 Now the same rule for the molecule as a whole. Ethanol goes back and forth between the anti shape and the two gauche shapes, and it does so far too fast for the instrument.
 
 ::: example ex:irn-two-shapes (The mean over two shapes)
-Take the shares as in Chapter 7: each shape counts $e^{-\Delta E/RT}$, and gauche counts twice, because there are two of them. In B3LYP/6-31G* gauche lies @gauchekj kJ/mol @gaucheword anti. Where does the line of the CH₃ carbon stand at 298 K?
+Take the shares as in Chapter 7: each shape counts $e^{-\Delta E/RT}$, and gauche counts twice, because there are two of them. *Say* that gauche lies 2 kJ/mol above anti. (This is a number for the exercise. That of our own run is still to come.) Where does the line of the CH₃ carbon stand at 298 K?
 
 <!-- chb:allow U003 the text gives the unit of RT, kJ/mol, after the number -->
-*The shares.* $RT = 2.479$ kJ/mol. @shareline
+*The shares.* $RT = 2.478$ kJ/mol. Each gauche shape counts $e^{-2/2.478} = 0.446$, and both together 0.892. So anti has the share $1/1.892 = 0.53$, and gauche has 0.47.
 
-*The mean.* The shifts of the two shapes are @cantich3 and @cgauchech3 ppm. So
-$$ \delta = @shareanti\times@cantich3 + @sharegauche\times@cgauchech3 = @cmeanch3 \text{ ppm}. $$
+*The mean.* Call the shifts of the two shapes $\delta_\mathrm a$ and $\delta_\mathrm g$. Then
+$$ \delta = 0.53\,\delta_\mathrm a + 0.47\,\delta_\mathrm g . $$ {#eq:irn-shape-mean}
 
-*Look back.* The mean lies between the two, nearer to the shape with the larger share. An error of 2 kJ/mol in the energy would move the shares by much, and the line by @cshift ppm.
+*Look back.* The line stands almost in the middle between the two. If both shapes had the same energy, gauche would have 2/3. So an error of 2 kJ/mol in the energy moves the line by $0.67-0.47 = 0.20$ of the distance between the two shifts.
 :::
 
-@fig:irn-shapes-mean shows the mean for every share, for both carbon atoms.
-
-::: figure fig:irn-shapes-mean {fig=q2-10-mean-over-shapes width=1}
-The two carbon atoms of ethanol: the shift of each shape, and the mean for every share of gauche. The dot is the mean of the example. B3LYP/6-31G*.
-:::
-
-If you forget the second shape, your error is as large as the distance of the two dots at the ends. For ethanol this is @shapegap ppm at the CH₃ carbon. For a long chain with many shapes it can be larger than everything else.
+If you forget the second shape, your error is up to the whole distance between the two shifts. For a long chain with many shapes it can be larger than everything else.
 
 ## The proton that no gas calculation gets right {#sec:irn-oh}
 
-Now take the proton on the oxygen atom of ethanol. @fig:irn-oh has one computed number for it and six measured ones.
+Now take the proton on the oxygen atom of ethanol. @fig:irn-oh has six measured numbers for it.
 
 ::: figure fig:irn-oh {fig=q2-10-oh-is-lost width=1}
-The OH proton of ethanol. Open mark: computed for one molecule in empty space, B3LYP/6-31G*, mean of the shapes. Filled marks: measured in six solvents [@fulmer2010].
+The OH proton of ethanol, measured in six solvents [@fulmer2010]. The substance is the same in all six rows.
 :::
 
-@ohtext
+The same proton has shifts from 0.50 to 4.63 ppm. A calculation for one molecule in empty space gives *one* number. Whatever this number is, it cannot fit all six.
 
-The calculation is not bad. It answers for a molecule without neighbours. In a solvent that takes hydrogen bonds, the proton sits between two oxygen atoms, and its electrons are pulled away. And with a trace of acid or water it wanders from one molecule to the next, so its line is a mean with the line of water (@sec:exh-mean-place). A solvent as a smooth medium does not repair it, for a hydrogen bond has a direction. You would have to compute ethanol *with* its neighbours.
+Such a calculation need not be bad. It answers for a molecule without neighbours. In a solvent that takes hydrogen bonds, the proton sits between two oxygen atoms, and its electrons are pulled away. And with a trace of acid or water it wanders from one molecule to the next, so its line is a mean with the line of water (@sec:exh-mean-place). A solvent as a smooth medium does not repair it, for a hydrogen bond has a direction. You would have to compute ethanol *with* its neighbours.
 
 ## Leave these out {#sec:irn-leave-out}
 

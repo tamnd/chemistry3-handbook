@@ -1,6 +1,6 @@
 """Q2, Chapter 10, fig:irn-sentence. A poor and a good sentence about one calculation."""
 
-from _q2_10 import EXACT, FULL, GRADIENT, lines, page, rect, words
+from _q2_10 import EXACT, FULL, GRADIENT, page, rect, words
 
 from chb.figlib import figure
 
@@ -14,8 +14,8 @@ GOOD = ("\u201cWith METHOD/SET and a line through N known molecules,", "candidat
             "the method, the set and the line, gives the misfit of both candidates and the largest miss on known molecules, and says that no others were tried.")
 def fig(c):
     page(c, FULL, 2.7)
-    for y, h, hue, head, lines in ((4.65, 2.0, EXACT, "poor", POOR), (0.35, 3.8, GRADIENT, "good", GOOD)):
+    for y, h, hue, head, rows in ((4.65, 2.0, EXACT, "poor", POOR), (0.35, 3.8, GRADIENT, "good", GOOD)):
         rect(c, 0.2, y, 13.4, y + h, color=hue, fill=hue, k=0.94, width=1.0)
         words(c, 0.45, y + h - 0.42, head, color=hue, pos="right")
-        for i, s in enumerate(lines):
+        for i, s in enumerate(rows):
             words(c, 0.7 if i == 0 else 0.85, y + h - 1.0 - 0.7 * i, s, pos="right")

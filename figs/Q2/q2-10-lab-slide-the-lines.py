@@ -1,6 +1,6 @@
 """Q2, Chapter 10, fig:irn-lab-strip. The sheet with the six bands and the first strip under it, zero on zero."""
 
-from _q2_10 import FORMALDEHYDE, FULL, HF, MEASURED, SMALL, lines, page, rect, words
+from _q2_10 import FORMALDEHYDE, FULL, HYBRID, MEASURED, SMALL, lines, page, rect, words
 
 from chb.figlib import figure
 
@@ -21,10 +21,10 @@ def fig(c):
     for v in FORMALDEHYDE:
         c.segment((x(v), 3.4), (x(v), 4.4), color=MEASURED, width=1.8)
     words(c, 0.4, 4.9, "sheet: measured bands", pos="right")
-    rect(c, 0.4, 1.2, 12.9, 2.55, fill=HF, k=0.88)
-    for v, _ in lines("formaldehyde", ("HF", "6-31g*")):
-        c.segment((x(v), 1.55), (x(v), 2.55), color=HF, width=1.8)
-    words(c, 0.6, 1.85, "strip 100 \\%: HF/6-31G*", pos="right", color=HF)
+    rect(c, 0.4, 1.2, 12.9, 2.55, fill=HYBRID, k=0.88)
+    for v, _ in lines("formaldehyde"):
+        c.segment((x(v), 1.55), (x(v), 2.55), color=HYBRID, width=1.8)
+    words(c, 0.6, 1.85, "strip 100 \\%: B3LYP/6-31G*", pos="right", color=HYBRID)
     words(c, 0.4, 0.65, "0", size=SMALL)
     c.segment((0.4, 0.9), (0.4, 1.2), width=0.8)
     words(c, 0.7, 0.65, "zero on zero", pos="right", size=SMALL)

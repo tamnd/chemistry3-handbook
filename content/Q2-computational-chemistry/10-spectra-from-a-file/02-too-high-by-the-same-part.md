@@ -6,24 +6,28 @@ You wrote down a guess before Section 1: too high or too low, and the same numbe
 
 ## All lines miss to the same side {#sec:irn-too-high}
 
-| measured in the gas | HF | B3LYP | PBE |
+| measured in the gas | computed | too high by | too high by |
 | ---: | ---: | ---: | ---: |
-| 2843 | @h6 | @b6 | @p6 |
-| 2782.5 | @h5 | @b5 | @p5 |
-| 1746 | @h4 | @b4 | @p4 |
-| 1500 | @h3 | @b3 | @p3 |
-| 1249 | @h2 | @b2 | @p2 |
-| 1167 | @h1 | @b1 | @p1 |
+| 2843 | 2968.2 | 125 | 4.4 % |
+| 2782.5 | 2917.0 | 135 | 4.8 % |
+| 1746 | 1851.6 | 106 | 6.0 % |
+| 1500 | 1561.7 | 62 | 4.1 % |
+| 1249 | 1277.7 | 29 | 2.3 % |
+| 1167 | 1197.7 | 31 | 2.6 % |
 
-Table: The six waves of formaldehyde in cm⁻¹. Measured bands from [@shimanouchi1972], computed waves with the set 6-31G*, our own runs, each at the lowest point of its own method.
+Table: The six waves of formaldehyde in cm⁻¹. Measured bands from [@shimanouchi1972], computed waves with B3LYP/6-31G*, our own run, at the lowest point of this method.
 
-Go through the column of Hartree-Fock. Every number is too high. The misfit is @hlow cm⁻¹ for the lowest band and @hhigh for the highest one, so it is not the same number. Divide instead: each computed wave is between @hpl and @hph % too high. That is nearly the same *part*. @fig:irn-over-measured shows this for all three methods.
+Every computed number is too high. The misfit is about 30 cm⁻¹ for the two lowest bands and 135 for one of the highest, so it is not the same number. As a *part* of the band it stays between 2.3 and 6.0 %. That is much closer to one number, though it is not one number yet. @fig:irn-over-measured shows the six pairs.
 
 ::: figure fig:irn-over-measured {fig=q2-10-computed-over-measured width=1}
-Computed wave against measured band for the six motions of formaldehyde, with three methods and the set 6-31G*. On the thin line the two are equal.
+Computed wave against measured band for the six motions of formaldehyde, B3LYP/6-31G*. On the dashed line the two are equal. The full line goes through zero and fits the six points best.
 :::
 
-The points of each method lie on a straight line through zero. The line of Hartree-Fock is the steepest one. With B3LYP the lines stand closer to the bands, and with PBE they are closer still.
+The points lie near a straight line through zero, and this line is steeper than the line of equal numbers. What do other methods do? For this we have the experience of others: for many molecules, the waves of Hartree-Fock with this set are about 11 % too high, those of B3LYP about 4 %, and those of PBE between 1 and 2 % [@cccbdbscale2022].
+
+::: remark rem:irn-to-come (Numbers that are still to come)
+Of our 28 runs for this chapter, one has ended: formaldehyde with B3LYP/6-31G*. The same molecule with Hartree-Fock and with PBE is still to come, and so are hydrogen chloride, methanol and acetone. When they have ended, this section will show how the pattern of misfits changes with the method. It will also show three motions of acetone as arrows. Until then you find no number of ours at these places. We leave them open and put nothing into them.
+:::
 
 ## One number for all lines {#sec:irn-factor}
 
@@ -51,11 +55,11 @@ A high wave counts more than a low one here, because its misfit in cm⁻¹ is la
 ::: example ex:irn-formaldehyde (Six bands, one factor)
 What is the best factor for B3LYP/6-31G* and the six bands of the table?
 
-*The two sums.* Above: $2843\times@b6 + 2782.5\times@b5 + \ldots = @babove$ million. Below: $@b6^2 + @b5^2 + \ldots = @bbelow$ million. So $f = @bf$.
+*The two sums.* Above: $2843\times2968.2 + 2782.5\times2917.0 + \ldots = 25.124$ million. Below: $2968.2^2 + 2917.0^2 + \ldots = 26.253$ million. So $f = 0.957$.
 
-*What is left?* Multiply each wave by $f$ and compare again. The misfits are @brest cm⁻¹, from the highest band to the lowest. Before, the largest one was @bbig.
+*What is left?* Multiply each wave by $f$ and compare again. The misfits are now 2, $-9$, $-26$, 6, 26 and 21 cm⁻¹, from the highest band to the lowest. Before, the largest one was 135.
 
-*Look back.* One number has repaired six. For Hartree-Fock the same sums give $f = @hf$, and for PBE $f = @pf$.
+*Look back.* One number has repaired six, but not to the last bit.
 :::
 
 ```go file=examples/Q2/spectrum/spectrum.go region=factor
@@ -73,7 +77,7 @@ func BestFactor(bands, computed []float64) float64 {
 On the web page of this book @fig:irn-one-factor has a slider for $f$. Move it from 1 downward and watch all six lines walk to the right, the high ones faster than the low ones.
 
 ::: figure fig:irn-one-factor {fig=q2-10-one-factor-moves-all width=1 interactive=one-factor-moves-all}
-The six bands of formaldehyde, measured, and the lines of HF/6-31G* before and after the factor @hf.
+The six bands of formaldehyde, measured, and the lines of B3LYP/6-31G* before and after the factor 0.957.
 :::
 
 ## Two errors in one number {#sec:irn-two-gaps}
@@ -84,23 +88,19 @@ Why does a single number do so well? The factor hides two errors, and only one o
 
 *The valley is no bowl.* The computed wave $\omega$ comes from the curvature at the lowest point. The measured band is a step from the lowest level to the next. In a real valley, which gets wider at the top, this step is shorter (@sec:shk-shorter-steps). This would be so with a perfect method too.
 
-For hydrogen chloride we can take the two apart, because the true curvature is known from its many measured lines (@fig:irn-two-gaps). (The gas burns eyes, skin and lungs [@pubchem2026].)
+For hydrogen chloride we can take the two apart, because the true curvature is known from its many measured lines. (The gas burns eyes, skin and lungs [@pubchem2026].)
 
-::: figure fig:irn-two-gaps {fig=q2-10-two-gaps-one-factor width=1}
-Hydrogen chloride. The true curvature at the lowest point would give 2991 cm⁻¹ [@huberherzberg2026], and the band stands at 2886 [@exomolhcl]. HF/6-31G* gives @hclhf and B3LYP/6-31G* gives @hclb.
-:::
-
-@hcltext
+The true curvature at the lowest point would give 2991 cm⁻¹ [@huberherzberg2026], and the band stands at 2886 [@exomolhcl]. The ratio is 0.965. So for this bond even a perfect curvature needs a factor of 0.965, and all of it comes from the shape of the valley. The error of a method comes on top. Our two runs for this molecule, which will give that second part, are still to come (@rem:irn-to-come).
 
 So a factor of 1 is not the sign of a perfect method. A perfect method gets the curvature right, and its lines are still a few per cent above the bands. When a cheap method has a factor near 1, two errors cancel each other.
 
-Now go back to the six bands. @fig:irn-misfit shows what no single factor can repair.
+Now go back to the six bands of formaldehyde. @fig:irn-misfit shows what no single factor can repair.
 
 ::: figure fig:irn-misfit {fig=q2-10-misfit-after-the-factor width=1}
-What is left after the best factor for formaldehyde, band by band: measured band minus scaled wave.
+What is left after the best factor for formaldehyde, band by band: measured band minus scaled wave, B3LYP/6-31G*.
 :::
 
-@misfittext
+The wave of the C=O stretch was 6.0 % too high, and those of the two lowest motions only 2.6 and 2.3 %. One factor must lie between them. So it takes too little from C=O and too much from the two others. No single factor repairs this. In @exr:irn-high-and-low you try it with two.
 
 ## Whose factor may you use? {#sec:irn-whose-factor}
 
@@ -126,22 +126,12 @@ At 1700 cm⁻¹ two per cent are 34 cm⁻¹. At 3000 they are 60, and at 700 onl
 *Look back.* Do not write a scaled wave with a decimal. And do not call a misfit of 30 cm⁻¹ at 1700 an error of the structure.
 :::
 
-Now a real forecast. The factor 0.960 comes from other molecules, and acetone is ours. @fig:irn-acetone-motion shows the motion that we ask about.
-
-::: figure fig:irn-acetone-motion {fig=q2-10-waves-you-can-see width=1 interactive=waves-you-can-see}
-Three motions of acetone, computed with B3LYP/6-31G*. The arrows show where the atoms go. On the web page you step through the motions and see them move.
-:::
-
-@acetonetext
+Now a real forecast. The factor 0.960 was fitted to many molecules, and we use it for one line. The C=O wave of formaldehyde is 1851.6 cm⁻¹, so the forecast is $0.960\times1851.6 = 1778$. The band stands at 1746. The forecast misses by 32 cm⁻¹, or 1.8 %. Without the factor the miss was 106.
 
 ::: check chk:irn-factor
-@fig:irn-check-factor has six computed waves of a molecule and its six measured bands. The method is not named.
+Take the table at the start of this section.
 
-1. Work out the ratio of band and wave for each row. Which row does not fit, and by how much?
-2. Which of the methods of @fig:irn-factors could it be?
-3. A friend fits a factor to the row that does not fit, and uses it for this row only. What has he shown?
-:::
-
-::: figure fig:irn-check-factor {fig=q2-10-check-factor-from-six width=1}
-Six waves from a file and six bands from a table.
+1. Work out the ratio of band and wave for each row. Which two rows are farthest from 0.960, and to which side?
+2. A file has lost its first page. Its waves need a factor of about 0.90. Which of the methods of @fig:irn-factors could it be?
+3. A friend fits a factor to the C=O row, and uses it for this row only. What has he shown?
 :::

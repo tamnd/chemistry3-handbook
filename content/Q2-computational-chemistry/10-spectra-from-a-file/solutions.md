@@ -5,15 +5,15 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:irn-which-lines
-1. A is methanol: it has a line above 3500, and only an O-H bond gives one. B is formaldehyde: it has six lines, one of them strong near 1850, for C=O. C is ethane: nothing but C-H bonds, so there is a group near 3000, a small one near 1500, and little else.
-2. In row A, at the O-H line. In the liquid the O-H bond holds on to a neighbour, and its band falls by some hundreds of cm⁻¹.
+1. A is methanol: it has a band above 3500, and only an O-H bond gives one. B is formaldehyde: its band at 1746 is the C=O bond. C is ethane: nothing but C-H bonds, so there is a group near 3000, two bands near 1400, and little else.
+2. In row A, the band at 3681. In the liquid the O-H bond holds on to a neighbour, and its band falls by some hundreds of cm⁻¹.
 3. It did not find it. Your friend chose it.
 :::
 
 ::: answer chk:irn-factor
-1. @chkratios The first row does not fit. After the common factor it is @chkoh cm⁻¹ too high.
-2. B3LYP, with the small or the large set. The spread of the ratios is too large to tell 0.960 from 0.967.
-3. Nothing. One number for one row always fits. (The row is the O-H stretch of methanol, and the bands are those of the liquid. The hydrogen bonds make this misfit.)
+1. From the highest band to the lowest: 0.958, 0.954, 0.943, 0.960, 0.978 and 0.974. The C=O row lies farthest below, and the row at 1249 farthest above. Both are nearly 2 % away.
+2. Hartree-Fock. With the small set its factor is 0.899, and with the large one 0.910.
+3. Nothing. One number for one row always fits.
 :::
 
 ::: answer chk:irn-change-mind
@@ -21,7 +21,9 @@ A makes you surer: dimethyl ether is a gas in a room, and ethanol a liquid. B ma
 :::
 
 ::: answer chk:irn-sigma-delta
-@chksigma
+1. It has the largest shift of the five, for both ways turn the scale round.
+2. No. The field can mix an empty orbital with a full one, and then the nucleus feels more than the field of the magnet. A carbon atom of C=O is a good guess.
+3. All five shifts move by the same number of ppm, the difference of the two references. The distances between the five stay, and their order too.
 :::
 
 ::: answer chk:irn-how-many-lines
@@ -36,28 +38,16 @@ In case 1 you can name A: its misfit is as large as on known molecules, and that
 
 ## First steps
 
-::: answer exr:irn-scale-five
-@a_five
+::: answer exr:irn-scale-six
+*(a)* 2849, 2800, 1778, 1499, 1227 and 1150. *(b)* The largest miss is 32 cm⁻¹, at C=O. *(c)* Only a little worse.
 :::
 
-::: solution exr:irn-scale-five
-@s_five
-:::
+::: solution exr:irn-scale-six
+*(a)* From the highest wave to the lowest: 2849, 2800, 1778, 1499, 1227 and 1150 cm⁻¹.
 
-::: answer exr:irn-sigma-to-delta
-@a_sd
-:::
+*(b)* Forecast minus band: $+6$, $+18$, $+32$, $-1$, $-22$ and $-17$ cm⁻¹. In per cent: $+0.2$, $+0.6$, $+1.8$, $-0.1$, $-1.8$ and $-1.5$.
 
-::: solution exr:irn-sigma-to-delta
-@s_sd
-:::
-
-::: answer exr:irn-which-row
-*(a)* Y. *(b)* Methanol has 12 lines, the other two have 21. *(c)* X is methanol, Z ethanol.
-:::
-
-::: solution exr:irn-which-row
-@s_row
+*(c)* The largest misfit goes from 26 to 32 cm⁻¹. The second result tells you more. The factor 0.957 has seen the six bands before. For an unknown molecule you have no bands to fit, so you are in the position of the factor 0.960.
 :::
 
 ::: answer exr:irn-which-is-missing
@@ -90,28 +80,18 @@ In case 1 you can name A: its misfit is as large as on known molecules, and that
 *(d)* When all $r_i$ are the same number $r$. Then both give $1/r$, and nothing is left over.
 :::
 
-::: answer exr:irn-acetone-to-formaldehyde
-@a_af
-:::
-
-::: solution exr:irn-acetone-to-formaldehyde
-@s_af
-:::
-
 ::: answer exr:irn-mean-over-shapes
-@a_ms
+*(a)* 2.7 ppm. *(b)* 1.9 ppm. *(c)* 1.1 ppm. *(d)* By these numbers.
 :::
 
 ::: solution exr:irn-mean-over-shapes
-@s_ms
-:::
+*(a)* Gauche has two of three shapes, so the line stands $\tfrac23\times4 = 2.7$ ppm from the anti shift.
 
-::: answer exr:irn-two-ways-to-pair
-@a_tw
-:::
+*(b)* $RT = 2.478$ kJ/mol, and each gauche shape counts $e^{-2/2.478} = 0.446$. The share of gauche is $0.892/1.892 = 0.47$, so the line stands 1.9 ppm away.
 
-::: solution exr:irn-two-ways-to-pair
-@s_tw
+*(c)* $RT = 1.247$ kJ/mol, and each gauche shape counts 0.201. The share is $0.402/1.402 = 0.29$, and the line stands 1.1 ppm away.
+
+*(d)* He is wrong by 2.7, 1.9 and 1.1 ppm. Whether this matters depends on the spread of his way on known molecules. If the spread is 1 ppm, the second shape is the larger error. If it is 5 ppm, he will not see the difference.
 :::
 
 ::: answer exr:irn-a-width-that-hides
@@ -151,15 +131,15 @@ In case 1 you can name A: its misfit is as large as on known molecules, and that
 ## An evening each
 
 ::: answer exr:irn-heavy-water
-@a_hw
+*(a)* 0.733, so 2752 cm⁻¹. *(b)* 0.528. *(c)* Measured: 0.742 and 0.539. *(d)* The heavier molecule sits lower in the valley.
 :::
 
 ::: hint exr:irn-heavy-water
-A wave goes with the square root of $k/\mu$, and $k$ is the same for both. So you need only the root of a ratio.
+A wave goes with the square root of $k/\mu$, and $k$ is the same for both. So you need only the root of a ratio. For (d) draw a valley that gets wider at the top, and put in two lowest levels.
 :::
 
 ::: answer exr:irn-how-large-a-spread
-*(a)* 1.6, 7.4 and 90. *(b)* $d = 3.03\,s$. *(c)* Ten lines. *(d)* Too much. *(e)* @a_three
+*(a)* 1.6, 7.4 and 90. *(b)* $d = 3.03\,s$. *(c)* Ten lines. *(d)* Too much.
 :::
 
 ::: hint exr:irn-how-large-a-spread
@@ -167,11 +147,11 @@ Take the logarithm of 100 first. For (d) think of a method that sets all carbon 
 :::
 
 ::: answer exr:irn-high-and-low
-@a_hl
+*(a)* 0.954 for the stretches and 0.969 for the bends. *(b)* 20 cm⁻¹ in place of 26. *(d)* No numbers are left to test you.
 :::
 
 ::: hint exr:irn-high-and-low
-Use @eq:irn-best-factor twice, with two and with four rows. For (d) count the numbers that you fit, and the numbers that are left to test you.
+Use @eq:irn-best-factor twice, with three rows each time. For (d) count the numbers that you fit, and the numbers that are left to test you.
 :::
 
 ::: answer exr:irn-error-of-the-reference

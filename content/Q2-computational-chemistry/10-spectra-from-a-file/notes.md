@@ -14,9 +14,9 @@ In 2010 S. G. Smith and J. M. Goodman gave a way to turn misfits of shifts into 
 
 ## Our numbers
 
-*The computed ones.* All waves, strengths and shieldings are our own runs. They are in `data/Q2/spectra-5`, with the program that made them. Each wave belongs to the lowest point of its own method. All shieldings were computed at the shapes of B3LYP/6-31G*, for one molecule in empty space.
+*The computed ones.* The waves and strengths of formaldehyde with B3LYP/6-31G* are our own run. They are in `data/Q2/spectra-5`, with the program that made them. The other 27 runs have not ended yet, and @rem:irn-to-come, @rem:irn-pair-to-come and @rem:irn-shifts-to-come say what will come from them.
 
-*The set.* 6-31G* is a small set. For strengths and for shieldings many people would take a larger one. We stay with one method and one set, because the factor and the line repair a part of its error, and because you can repeat the runs on a small computer. @setnote
+*The set.* 6-31G* is a small set. For strengths and for shieldings many people would take a larger one. We stay with one method and one set, because the factor and the line repair a part of its error, and because you can repeat the runs on a small computer.
 
 *The measured curves.* The films are at about 10 K, and some of them are glasses. The curves of ethanol, methanol, propene and acetic acid contain a little light that was thrown back at the surfaces. So do not compare heights closer than to ten or twenty per cent.
 
@@ -26,7 +26,7 @@ In 2010 S. G. Smith and J. M. Goodman gave a way to turn misfits of shifts into 
 
 ## One open question
 
-Why does one factor do so well for so many kinds of motions? We named two errors, and for hydrogen chloride we could take them apart. For a molecule with many atoms the second one is a sum over all pairs of motions. Some of these pairs lower a band and some raise it. Nobody promised that the sum is the same part of each wave. A program can compute these pairs, at a price. Is what is left after that nearer to one factor, or farther away?
+Why does one factor do so well for so many kinds of motions? We named two errors, and for hydrogen chloride we could give the size of the second one. For a molecule with many atoms the second one is a sum over all pairs of motions. Some of these pairs lower a band and some raise it. Nobody promised that the sum is the same part of each wave. A program can compute these pairs, at a price. Is what is left after that nearer to one factor, or farther away?
 
 ## Where it goes
 
@@ -34,7 +34,7 @@ Chapter 11 leaves the ground state of the cloud. Q8 has colours, where a number 
 
 ## Other books
 
-A2, Chapters 2, 6 and 7 are the measured side of this chapter. P5, Chapters 4, 6 and 10 have the reasons for the bands and for their widths. Take the program `10-labels`, and swap the factors of the two candidates. How wrong may the factor be before a label changes?
+A2, Chapters 2, 6 and 7 are the measured side of this chapter. P5, Chapters 4, 6 and 10 have the reasons for the bands and for their widths.
 
 ## Talk about it
 

@@ -1,6 +1,6 @@
 """Q2, Chapter 10, fig:irn-cloud-turns. A closed cloud in a strong magnet: the round of the electrons and the field that they make."""
 
-from _q2_10 import EXACT, FULL, GREY, HYBRID, arrow, page, pi, rect, tint, words
+from _q2_10 import EXACT, FULL, GREY, HYBRID, arrow, page, pi, tint, words
 
 from chb.figlib import figure
 

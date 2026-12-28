@@ -1,6 +1,6 @@
 """Q2, Chapter 10, fig:irn-gas-liquid. Four bands in the gas and in the liquid, from the tables of Shimanouchi."""
 
-from _q2_10 import EXACT, FULL, GREY, HYBRID, SMALL, Strip, measured, page, tint, words
+from _q2_10 import EXACT, FULL, GREY, HYBRID, SMALL, Strip, page, tint, words
 
 from chb.figlib import figure
 

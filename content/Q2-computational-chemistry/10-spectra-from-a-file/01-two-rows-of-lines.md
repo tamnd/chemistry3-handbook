@@ -113,13 +113,15 @@ The C=O band of acetone stands at 1731 cm⁻¹ in the gas and at 1710.5 in the l
 So a computed O-H band of a single molecule must miss the band of a liquid by some hundreds of cm⁻¹. No better method repairs this. The error is not in the method but in the question: you asked about one molecule, and the sample is a crowd.
 
 ::: check chk:irn-which-lines
-@fig:irn-check-lines has three rows of computed lines.
+Three rows of bands, measured in the gas [@shimanouchi1972]. Each row has the bands above 1300 cm⁻¹ that take up infrared light.
+
+| row | bands in cm⁻¹ |
+| :-: | --- |
+| A | 3681, 3000, 2960, 2844, 1477, 1455, 1345 |
+| B | 2843, 2783, 1746, 1500 |
+| C | 2985, 2896, 1469, 1379 |
 
 1. Which row belongs to ethane, which to methanol and which to formaldehyde?
-2. In which row must you expect the largest misfit against a measured *liquid*, and at which line?
-3. A friend shows you one of the rows as a curve with bands 15 cm⁻¹ wide. How did the program find the width?
-:::
-
-::: figure fig:irn-check-lines {fig=q2-10-check-which-lines width=1}
-Three rows of lines, computed with B3LYP/6-31G*. The length of a line is its strength.
+2. Suppose that you measure the three substances as cold liquids. In which row does a band move farthest, and which band is it?
+3. A friend shows you a computed curve with bands 15 cm⁻¹ wide. How did the program find the width?
 :::

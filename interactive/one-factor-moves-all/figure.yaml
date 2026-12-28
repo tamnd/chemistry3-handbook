@@ -1,0 +1,44 @@
+# Q2, chapter 10. The six waves of formaldehyde with B3LYP/6-31G* (data/Q2/spectra-5), times a factor that you choose, over the six measured
+# bands of the gas (shimanouchi1972). The dotted lines are the waves without a factor. The still picture is figs/Q2/q2-10-one-factor-moves-all.py.
+inputs:
+  - key: factor
+    label: {en: "Factor", vi: "Hệ số"}
+    min: 0.85
+    max: 1.05
+    step: 0.005
+    start: 1
+readout:
+  - key: mean
+    label: {en: "Typical misfit (root of the mean square)", vi: "Độ lệch điển hình (căn của trung bình bình phương)"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: worst
+    label: {en: "Largest misfit", vi: "Độ lệch lớn nhất"}
+    unit: "cm⁻¹"
+    digits: 0
+say:
+  high:
+    en: "The computed lines stand too far to the left. The high ones miss by more than the low ones."
+    vi: "Các vạch tính được nằm quá xa về bên trái. Vạch cao lệch nhiều hơn vạch thấp."
+  good:
+    en: "One number has brought all six lines near their bands. What is left differs from band to band."
+    vi: "Chỉ một con số đã đưa cả sáu vạch về gần các dải đo được. Phần lệch còn lại khác nhau ở từng dải."
+  low:
+    en: "Now the lines are too far to the right. The factor is too small."
+    vi: "Giờ các vạch lại lệch quá về bên phải. Hệ số quá nhỏ."
+# The checks: six products, six differences, in Python. "good" is within 0.011 of the best factor of der:irn-best-factor.
+checks:
+  - in: {factor: 0.85}
+    out: {mean: 224.502351537, worst: 320.03, say: low}
+  - in: {factor: 0.94}
+    out: {mean: 39.7668869203, worst: 52.892, say: low}
+  - in: {factor: 0.95}
+    out: {mean: 23.0769136982, worst: 35.185, say: good}
+  - in: {factor: 0.955}
+    out: {mean: 18.3379708381, worst: 28.7965, say: good}
+  - in: {factor: 0.97}
+    out: {mean: 32.560166981, worst: 50.052, say: high}
+  - in: {factor: 1}
+    out: {mean: 91.7330547476, worst: 134.5, say: high}
+  - in: {factor: 1.05}
+    out: {mean: 195.384807357, worst: 280.35, say: high}

@@ -1,0 +1,11 @@
+key: cccbdbethanol2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental data for CH3CH2OH, ethanol"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/exp2x.asp?casno=64175&charge=0
+accessed: 2026-12-28
+open: true
+note: "The measured vibrations of ethanol. That of the O-H bond is marked as measured in a matrix."
+uses:
+  Q2/10: "The bands of single molecules of ethanol."

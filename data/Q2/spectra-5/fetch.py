@@ -52,7 +52,10 @@ HEAD = {
 
 
 def table(name):
-    with open(os.path.join(HERE, "extract", name + ".csv"), encoding="utf-8", newline="") as f:
+    path = os.path.join(HERE, "extract", name + ".csv")
+    if not os.path.exists(path):                             # its runs are still to come
+        return []
+    with open(path, encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
 
 
@@ -63,14 +66,15 @@ def check():
     for r in table("shieldings"):
         sigma.setdefault((r["method"], r["set"], r["structure"]), []).append(r["symbol"])
     want = {k: {j[1:] for j in JOBS if j[0] == k} for k in ("waves", "shieldings")}
-    assert set(waves) == want["waves"] and set(sigma) == want["shieldings"], "a run is missing or too many"
+    assert waves and set(waves) <= want["waves"] and set(sigma) <= want["shieldings"], "a run that nobody asked for"
+    todo = len(want["waves"]) + len(want["shieldings"]) - len(waves) - len(sigma)
     for k, w in waves.items():
         assert len(w) == max(1, 3 * ATOMS[k[2]] - 6) and all(x > 0 and s >= 0 for x, s in w), (k, "waves")
     for k, s in sigma.items():
         assert len(s) == ATOMS[k[2]], (k, "atoms")
     shapes = {(r["method"], r["set"], r["structure"]) for r in table("places")}
     assert {("B3LYP", "6-31g*", k[2]) for k in sigma} | set(waves) <= shapes, "a shape is missing"
-    print(len(waves), "runs with waves, no imaginary one, and", len(sigma), "runs with shieldings")
+    print(len(waves), "runs with waves, no imaginary one, and", len(sigma), "runs with shieldings;", todo, "runs are still to come")
 
 
 def make():

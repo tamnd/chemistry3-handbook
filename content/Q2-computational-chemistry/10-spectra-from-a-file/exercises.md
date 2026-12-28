@@ -2,42 +2,16 @@
 title: Problems
 ---
 
-If a problem does not say it, the numbers come from B3LYP/6-31G*, our own runs, and the factor is 0.960. The line of Section 4 is $\delta = @la - @lb\,\sigma$.
+If a problem does not say it, computed numbers come from B3LYP/6-31G*, our own run for formaldehyde, and the factor is 0.960. Problems with other molecules and with shieldings need runs that are still to come (@rem:irn-to-come).
 
-::: exercise exr:irn-scale-five {level=1 kind=computation}
-Five of the twelve computed waves of methanol are @mfive cm⁻¹. In the gas the bands stand at 3681, 2844, 1477, 1345 and 1033 cm⁻¹ [@shimanouchi1972].
+::: exercise exr:irn-scale-six {level=1 kind=computation}
+Take the six computed waves of formaldehyde from the table in Section 2.
 
-*(a)* Multiply the waves by the factor.
+*(a)* Multiply each wave by 0.960, the factor of many molecules, and round to whole numbers.
 
 *(b)* How far is each forecast from its band, in cm⁻¹ and in per cent?
 
-*(c)* In the liquid the first band stands at 3328 cm⁻¹. Which of the two bands, gas or liquid, belongs beside your forecast? Why?
-:::
-
-::: exercise exr:irn-sigma-to-delta {level=1 kind=computation}
-The file has these shieldings of carbon atoms in ppm: tetramethylsilane @s_tms; propene @s_pro3 (CH₃), @s_pro2 (CH₂) and @s_pro1 (CH).
-
-*(a)* Work out the three shifts with the reference.
-
-*(b)* Work them out with the line.
-
-*(c)* The measured shifts are 19.50, 115.74 and 133.91 ppm. For which atoms is the line better, and for which does it not matter?
-:::
-
-::: exercise exr:irn-which-row {level=1 kind=data}
-Three rows of computed lines, each with the four strongest lines below 2700 cm⁻¹. The strength in km/mol stands in brackets.
-
-| row | lines in cm⁻¹ |
-| :-: | --- |
-@threerows
-
-They belong to methanol, ethanol (anti) and dimethyl ether.
-
-*(a)* Which one is the ether? You know one place where it has a band and an alcohol of this size has none (@fig:irn-decide).
-
-*(b)* Methanol has one carbon atom less than ethanol. Which row has fewer lines in the whole file, and how many are there in each?
-
-*(c)* Now name the other two rows, with the help of the bands in Section 3 and in @lab:irn-four-unknowns.
+*(c)* Formaldehyde's own best factor is 0.957, and with it the largest misfit is 26 cm⁻¹. How much worse is the factor of others? Which of the two results tells you more about an unknown molecule?
 :::
 
 ::: exercise exr:irn-which-is-missing {level=1 kind=context}
@@ -47,7 +21,7 @@ Say for each band why the computed row has no line there, or why its line stands
 
 *(b)* The film of dimethyl ether has a weak band at 2340 cm⁻¹. (Which gas of the air has a band there? See @sec:ifr-silent.)
 
-*(c)* Liquid methanol has a broad band at 3328 cm⁻¹, and the forecast is @moh.
+*(c)* Liquid methanol has a broad band at 3328 cm⁻¹, but one molecule by itself has a sharp band at 3681.
 
 *(d)* A curve of a gas has a row of narrow lines on both sides of the place where one computed line stands.
 :::
@@ -64,44 +38,16 @@ In @der:irn-best-factor each misfit counts in cm⁻¹. Somebody says that each m
 *(d)* When do both ways give the same factor?
 :::
 
-::: exercise exr:irn-acetone-to-formaldehyde {level=2 kind=data}
-**Guess the error first.** You fit a factor to five bands of acetone, and then use it for formaldehyde. How large will the largest misfit be: 10, 30 or 100 cm⁻¹? Write down your guess.
-
-| acetone, gas | 3018.5 | 1731 | 1363.5 | 1215.5 | 777 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| computed | @acefive |
-
-*(a)* Find $f$ for acetone.
-
-*(b)* Use it for the six waves of formaldehyde (table in Section 2). What are the misfits?
-
-*(c)* Compare with your guess, and with the misfits after formaldehyde's own factor.
-
-*(d)* Why is (b) a fairer test than @ex:irn-formaldehyde?
-:::
-
 ::: exercise exr:irn-mean-over-shapes {level=2 kind=computation}
-The CH₂ carbon of ethanol has the computed shift @cantich2 ppm in the anti shape and @cgauchech2 in each of the two gauche shapes (reference tetramethylsilane).
+Suppose that a carbon line of ethanol differs by 4 ppm between the anti shape and the gauche shapes. (The 4 is a number for this problem.) There is one anti shape, and there are two gauche shapes.
 
-*(a)* Where does the line stand if both shapes have the same energy?
+*(a)* How far from the anti shift does the line stand, if all three shapes have the same energy?
 
 *(b)* And if gauche lies 2 kJ/mol higher, at 298 K?
 
 *(c)* And at 150 K?
 
-*(d)* A colleague computes only the anti shape. How wrong is he at most, and is this much beside the other errors of the method?
-:::
-
-::: exercise exr:irn-two-ways-to-pair {level=2 kind=data}
-A sample holds acetone and acetic acid in chloroform with heavy hydrogen. It has four carbon lines: 20.81, 30.92, 175.99 and 207.07 ppm. The file has the shieldings @s_ace3 (CH₃) and @s_aceco (CO) for acetone, and @s_aa3 (CH₃) and @s_aaco (CO) for acetic acid.
-
-*(a)* Compute the four shifts with the line.
-
-*(b)* Two ways to pair the CH₃ lines are possible, and two for the CO lines. Work out the misfits of all of them.
-
-*(c)* Which pairs are decided, if the spread on known molecules is @spreadloo ppm?
-
-*(d)* Which experiment would settle the CH₃ lines without any calculation?
+*(d)* A colleague computes only the anti shape. How wrong is he in these three cases? How would you find out if this matters?
 :::
 
 ::: exercise exr:irn-a-width-that-hides {level=2 kind=estimation views=true}
@@ -133,23 +79,19 @@ Two lines of equal strength stand at a distance $d$. Each gets the bell of @eq:i
 :::
 
 ::: exercise exr:irn-heavy-water {level=3 kind=derivation}
-A nucleus with one more neutron changes the mass and not the cloud. So one set of curvatures serves for H₂O and for D₂O (@fig:irn-heavy). Take $m_\mathrm H = 1.008$, $m_\mathrm D = 2.014$, $m_\mathrm O = 15.999$ and an angle of @wangle°.
+A nucleus with one more neutron changes the mass and not the cloud. So one set of curvatures serves for H₂O and for D₂O. Take $m_\mathrm H = 1.008$, $m_\mathrm D = 2.014$, $m_\mathrm O = 15.999$ and an angle of 104.5°. The gas of H₂O has its bands at 3756, 3657 and 1595 cm⁻¹, and that of D₂O at 2788, 2671 and 1178 [@shimanouchi1972].
 
 *(a)* In the motion with one bond long and one short, the mass that counts is $\mu$ with
 $$ \frac1\mu = \frac1{m_\mathrm H} + \frac{1-\cos\theta}{m_\mathrm O}. $$
-The computed wave of H₂O is @w3 cm⁻¹. What is it for D₂O?
+The highest band belongs to this motion. By which number do the masses by themselves multiply it? Where do you expect the band of D₂O?
 
 *(b)* The other two motions mix the stretch and the bend. For them only the product is simple, and the angle falls out:
 $$ \left(\frac{\omega_1'\omega_2'}{\omega_1\omega_2}\right)^2 = \frac{D(m_\mathrm D)}{D(m_\mathrm H)}, \qquad D(m) = \frac1m\left(\frac1m + \frac2{m_\mathrm O}\right). $$
-The waves of H₂O are @w1 and @w2. What is the product for D₂O?
+By which number do the masses by themselves multiply the product of the two waves?
 
-*(c)* Our program found @dtwo for D₂O. Check your numbers.
+*(c)* Compare both numbers with the measured bands.
 
-*(d)* The measured bands are 3756, 3657 and 1595 for H₂O, and 2788, 2671 and 1178 for D₂O [@shimanouchi1972]. For the motion of (a), compare the measured ratio with the computed one. Why do they differ a little?
-:::
-
-::: figure fig:irn-heavy {fig=q2-10-problem-heavy-water width=1}
-The three waves of water, of water with one heavy hydrogen atom, and of heavy water, computed from the *same* curvatures (B3LYP/6-31G*, after the factor), with the measured bands of the gases.
+*(d)* Both measured ratios miss your numbers to the same side. Why? Think of the second error in @sec:irn-two-gaps, and of the lowest level of the heavier molecule.
 :::
 
 ::: exercise exr:irn-how-large-a-spread {level=3 kind=estimation}
@@ -162,22 +104,16 @@ Two candidates have computed lines that differ by $d$. The method has the spread
 *(c)* With $n$ lines, each with the same $d$, and errors that have nothing to do with each other, the exponents add. How many lines with $d = s$ give 100 to 1?
 
 *(d)* In truth the errors of one molecule often go to the same side. Does (c) then give too much confidence or too little?
-
-*(e)* @fig:irn-three-candidates has three candidates for one bottle. Which one do you name, and how sure are you for $s = @spreadloo$ ppm?
-:::
-
-::: figure fig:irn-three-candidates {fig=q2-10-problem-three-candidates width=1}
-The only carbon line of a bottle, measured, and the computed line of three candidates (B3LYP/6-31G*, line of Section 4).
 :::
 
 ::: exercise exr:irn-high-and-low {level=3 kind=data}
 Take the six waves of formaldehyde with B3LYP/6-31G* and their bands from Section 2.
 
-*(a)* Fit one factor to the two CH stretches, and another to the other four waves.
+*(a)* Three motions change the length of a bond: the two CH stretches and the C=O stretch. The three others bend the molecule. Fit one factor to the three stretches, and another to the three bends.
 
 *(b)* What is the largest misfit now, and what was it with a single factor?
 
-*(c)* Why should CH stretches need a smaller factor? Think of the second error in @sec:irn-two-gaps.
+*(c)* Why could a stretch need a smaller factor than a bend? Think of the second error in @sec:irn-two-gaps.
 
 *(d)* With six factors every misfit is zero. Why is this no success? How many factors would you allow for a molecule with 21 waves?
 :::
@@ -189,7 +125,7 @@ Suppose that a program makes an error of 4 ppm in the shielding of tetramethylsi
 
 *(b)* What happens by the second way, if tetramethylsilane is not among the known molecules?
 
-*(c)* *Table, drawing, formula.* Draw the points of @fig:irn-carbon-shifts with this error. Then say what it does to $a$ and to $b$ in @eq:irn-line, if you put in the shifts of the first way.
+*(c)* *Table, drawing, formula.* Draw computed shift against measured shift for a program that is right but for this error. Then say what it does to $a$ and to $b$ in @eq:irn-line, if you put in the shifts of the first way.
 
 *(d)* A misfit has the same sign and size for all carbon atoms. A second one grows with the shift. Which of the two do you blame on the reference?
 :::
