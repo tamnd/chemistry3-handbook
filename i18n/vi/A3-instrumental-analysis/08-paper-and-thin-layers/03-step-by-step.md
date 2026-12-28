@@ -32,7 +32,7 @@ Vừa xảy ra một điều mà không bước nào định trước. Chẳng a
 Trong một bước, một phân tử tiến thêm 1 với xác suất $p$, hoặc thêm 0 với xác suất $1 - p$. Trung bình của một bước là $p$. Muốn có độ phân tán, ta lấy trung bình của bình phương rồi trừ bình phương của trung bình. Bình phương của 1 là 1 và bình phương của 0 là 0, nên
 $$ \sigma_1^2 = p - p^2 = p(1-p) . $$
 Bây giờ lấy $n$ bước không biết gì về nhau. Các trung bình cộng lại, và bình phương của các độ phân tán cũng cộng lại (@eq:sca-squares-add). Vậy đám đông đứng ở
-$$ \bar{x} = np \qquad\text{with the scatter}\qquad \sigma = \sqrt{np(1-p)} . $$ {#eq:ppr-hill}
+$$ \bar{x} = np \qquad\text{với độ phân tán}\qquad \sigma = \sqrt{np(1-p)} . $$ {#eq:ppr-hill}
 :::
 
 Cứ mỗi bước, mép trước lại xa thêm một cốc, nên nó đứng ở $n$. Vết đứng ở $np$. Chia hai số cho nhau, bạn lại có $R_\mathrm{f} = p$. Các cốc kể đúng câu chuyện của những người đi bộ, và chúng còn kể thêm một điều mới: *bề rộng*.
