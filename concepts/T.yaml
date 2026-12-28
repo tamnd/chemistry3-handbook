@@ -1182,7 +1182,7 @@
     vi: cụm công nghiệp hoá chất
   forms:
     en: [industrial clusters]
-  home: T4/13-industry-as-an-ecosystem
+  home: T4/13-industry-as-an-ecosystem/01-a-town-of-plants
   prerequisites: [co-product, heat-integration]
 - id: process-emission
   term:
@@ -1190,7 +1190,7 @@
     vi: phát thải từ quá trình
   forms:
     en: [process emissions]
-  home: T4/13-industry-as-an-ecosystem
+  home: T4/13-industry-as-an-ecosystem/03-equation-or-fire
   prerequisites: [steam-reforming, mass-balance]
 - id: land-use-planning
   term:
@@ -1280,7 +1280,7 @@
     vi: đường đoạn nhiệt
   forms:
     en: [adiabatic lines]
-  home: T6/04-reactors-with-heat
+  home: T6/04-reactors-with-heat/02-the-adiabatic-line
   prerequisites: [energy-balance, conversion]
 - id: steady-state-multiplicity
   term:

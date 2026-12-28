@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure e3-04-opening-five-eggs from figs/E3/e3-04-opening-five-eggs.py, function five; fig:egg-opening -->
-<metadata id="m3-figure">{"name": "e3-04-opening-five-eggs", "source": "figs/E3/e3-04-opening-five-eggs.py", "function": "five", "labels": ["fig:egg-opening"], "sha256": "85ae32c4834f7f39eaad8133e06e777ab4a3822f38ec15e3bfcd8eb802c96ab0", "kind": "drawing", "alt": "Five glasses in a row with the same amount of egg white. At 55 degrees Celsius it is a clear liquid, at 61 cloudy, at 68 a weak jelly that sags, at 76 a soft solid and at 82 a firm white solid from which a piece has been cut."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-opening-five-eggs", "source": "figs/E3/e3-04-opening-five-eggs.py", "function": "five", "labels": ["fig:egg-opening"], "sha256": "6fc0e9cee4b1777f779596f05ff1672e0e86ec510db9e0aefa75ce996aaf50c0", "kind": "drawing", "alt": "Five glasses in a row with the same amount of egg white. At 55 degrees Celsius it is a clear liquid, at 61 cloudy, at 68 a weak jelly that sags, at 76 a soft solid and at 82 a firm white solid from which a piece has been cut."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

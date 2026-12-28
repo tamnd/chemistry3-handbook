@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.28pt" height="204.93pt" viewBox="0 0 370.28 204.93">
 <!-- figure e2-04-check-catalyst from figs/E2/e2-04-rounds.py, function three; fig:ozn-check-catalyst -->
-<metadata id="m3-figure">{"name": "e2-04-check-catalyst", "source": "figs/E2/e2-04-rounds.py", "function": "three", "labels": ["fig:ozn-check-catalyst"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "mechanism", "sidecar": "e67ab8e75f90395e3e87fc085afd99d8ab7f95743c489988ecd47138296942f8", "alt": "Three drawings of rounds. In the first OH takes an atom from ozone and becomes HO2, and gives it to a single oxygen atom, and is OH again. In the second Cl takes an atom from ozone and becomes ClO, but then NO2 comes in, and ClONO2 stands at the end; no arrow leads back to Cl. In the third Br becomes BrO and is Br again."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-check-catalyst", "source": "figs/E2/e2-04-rounds.py", "function": "three", "labels": ["fig:ozn-check-catalyst"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "mechanism", "sidecar": "2388cc7ecac9ee105a646e1ebb6dce7155a8905c11b2ef00295f9380745b8d16", "alt": "Three drawings of rounds. In the first OH takes an atom from ozone and becomes HO2, and gives it to a single oxygen atom, and is OH again. In the second Cl takes an atom from ozone and becomes ClO, but then NO2 comes in, and ClONO2 stands at the end; no arrow leads back to Cl. In the third Br becomes BrO and is Br again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

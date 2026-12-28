@@ -1,0 +1,53 @@
+# P8, chapter 10. The light of 60 grains on a screen, with phases from a fixed list of random numbers. After the time t each phase has turned by a random angle with the mean square 2Dq²t. Red light of 633 nm, water at 25 °C, an angle of 90°. The still picture is figs/P8/p8-10-speckles.py.
+inputs:
+  - key: p
+    label: {en: "Size in steps of ten (1 is 10 nm, 2 is 100 nm, 3 is 1 µm)", vi: "Cỡ hạt theo bậc mười (1 là 10 nm, 2 là 100 nm, 3 là 1 µm)"}
+    min: 1
+    max: 3
+    step: 0.1
+    start: 2
+  - key: t
+    label: {en: "Time (ms)", vi: "Thời gian (ms)"}
+    min: 0
+    max: 3
+    step: 0.05
+    start: 0.3
+readout:
+  - key: d
+    label: {en: "Diameter", vi: "Đường kính"}
+    unit: "nm"
+    digits: 0
+  - key: half
+    label: {en: "Time in which the likeness falls to 1/e", vi: "Thời gian để độ giống nhau giảm còn 1/e"}
+    unit: "ms"
+    digits: 3
+  - key: g
+    label: {en: "Likeness after this time", vi: "Độ giống nhau sau thời gian này"}
+    digits: 2
+say:
+  start:
+    en: "No time has gone by, so the two patterns are one."
+    vi: "Chưa có thời gian trôi qua, nên hai hình là một."
+  same:
+    en: "The grains have hardly moved. You still find the bright points of the start."
+    vi: "Các hạt hầu như chưa di chuyển. Bạn vẫn tìm thấy những điểm sáng lúc đầu."
+  between:
+    en: "Some bright points are still there, and others are new. The likeness fades."
+    vi: "Vài điểm sáng vẫn còn, những điểm khác là mới. Độ giống nhau đang giảm dần."
+  new:
+    en: "The pattern is a new one. The light has forgotten its start, because the grains have moved by a part of a wavelength."
+    vi: "Hình đã hoàn toàn mới. Ánh sáng đã quên lúc đầu, vì các hạt đã di chuyển một phần của bước sóng."
+# computed again in Python
+checks:
+  - in: {p: 1, t: 0.3}
+    out: {d: 10.0, half: 0.029142196351926768, g: 3.382362405026567e-05, say: new}
+  - in: {p: 2, t: 0}
+    out: {d: 100.0, half: 0.29142196351926763, g: 1.0, say: start}
+  - in: {p: 2, t: 0.3}
+    out: {d: 100.0, half: 0.29142196351926763, g: 0.3572086885162601, say: between}
+  - in: {p: 3, t: 0.3}
+    out: {d: 1000.0, half: 2.914219635192677, g: 0.9021779355033236, say: same}
+  - in: {p: 3, t: 3}
+    out: {d: 1000.0, half: 2.914219635192677, g: 0.3572086885162601, say: between}
+  - in: {p: 1.5, t: 0.1}
+    out: {d: 31.622776601683793, half: 0.09215571649193843, g: 0.33786128073371224, say: between}

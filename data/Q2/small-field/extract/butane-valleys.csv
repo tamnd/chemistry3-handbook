@@ -1,0 +1,3 @@
+shape,mmff94_angle_deg,mmff94_kJ_mol,stretch,bend,stretch_bend,twist,push_and_pull,charges,gfn2_angle_deg,gfn2_xtb_Eh
+anti,180.0,-21.238,0.926,1.564,-0.055,-34.442,10.769,0.000,180.0,-13.6651278
+gauche,65.3,-17.965,1.041,4.204,0.082,-34.340,11.048,0.000,67.2,-13.6641771

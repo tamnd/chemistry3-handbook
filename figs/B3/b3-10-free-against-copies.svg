@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-10-free-against-copies from figs/B3/b3-10-free-against-copies.py, function free_copies; fig:swi-free-against-copies -->
-<metadata id="m3-figure">{"name": "b3-10-free-against-copies", "source": "figs/B3/b3-10-free-against-copies.py", "function": "free_copies", "labels": ["fig:swi-free-against-copies"], "sha256": "2bada80fbb59155f63298c36488204cfe60af3ce8398411affe5c7bf044e3f78", "kind": "graph", "alt": "The free share of a place against the number of copies, both in steps of ten. One copy leaves 38 percent free, ten leave 5.7 percent and a hundred 0.60 percent. From about five copies on the curve is a straight line that falls."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-free-against-copies", "source": "figs/B3/b3-10-free-against-copies.py", "function": "free_copies", "labels": ["fig:swi-free-against-copies"], "sha256": "f20046a255af95e3dc9aa6ab384104593334639b3bc61145e9f92e09cf7a4f9b", "kind": "graph", "alt": "The free share of a place against the number of copies, both in steps of ten. One copy leaves 38 percent free, ten leave 5.7 percent and a hundred 0.60 percent. From about five copies on the curve is a straight line that falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

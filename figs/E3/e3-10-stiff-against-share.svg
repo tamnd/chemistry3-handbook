@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e3-10-stiff-against-share from figs/E3/e3-10-graphs.py, function stiff; fig:yol-stiff -->
-<metadata id="m3-figure">{"name": "e3-10-stiff-against-share", "source": "figs/E3/e3-10-graphs.py", "function": "stiff", "labels": ["fig:yol-stiff"], "sha256": "ea5d45e7be5fd9cf70092b79fd52f27b6d6194a2c73e6d943b1116a58201e3dc", "kind": "graph", "alt": "Across: the share of oil from 0 to 90 percent. Upward: stiffness, without numbers. The line lies at zero up to about 64 percent and then rises steeply. The part on the left has the name liquid, the part on the right has the name stands. A dashed upright line marks 64 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-stiff-against-share", "source": "figs/E3/e3-10-graphs.py", "function": "stiff", "labels": ["fig:yol-stiff"], "sha256": "6a94a100edff739a68a64df5273c2af69debb4f1c7388c226baa44f7b5fb1815", "kind": "graph", "alt": "Across: the share of oil from 0 to 90 percent. Upward: stiffness, without numbers. The line lies at zero up to about 64 percent and then rises steeply. The part on the left has the name liquid, the part on the right has the name stands. A dashed upright line marks 64 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

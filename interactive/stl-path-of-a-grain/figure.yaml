@@ -1,0 +1,43 @@
+# P8, chapter 10. A walk on a plane in steps of equal length and random direction, from a fixed list of random numbers. The still picture is figs/P8/p8-10-path-of-a-grain.py.
+inputs:
+  - key: n
+    label: {en: "Number of steps", vi: "Số bước"}
+    min: 100
+    max: 5000
+    step: 100
+    start: 3000
+  - key: which
+    label: {en: "Which grain", vi: "Hạt thứ mấy"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: typical
+    label: {en: "Typical way, in steps", vi: "Quãng đường điển hình, tính theo bước"}
+    digits: 0
+  - key: got
+    label: {en: "How far this grain got, in steps", vi: "Hạt này đi xa được bao nhiêu bước"}
+    digits: 0
+say:
+  near:
+    en: "This grain came back close to its start. That is nothing special: nobody told it where to go."
+    vi: "Hạt này quay về gần điểm xuất phát. Điều đó không có gì lạ, vì không ai bảo nó phải đi đâu."
+  usual:
+    en: "This grain got about as far as the root of the number of steps. With four times as many steps the typical way is twice as long."
+    vi: "Hạt này đi xa cỡ căn bậc hai của số bước. Khi số bước gấp bốn, quãng đường điển hình dài gấp đôi."
+  far:
+    en: "This grain got much farther than the typical way. A few of them always do."
+    vi: "Hạt này đi xa hơn nhiều so với quãng đường điển hình. Lúc nào cũng có vài hạt như thế."
+# computed again in Python
+checks:
+  - in: {n: 100, which: 1}
+    out: {typical: 10.0, got: 12.077024894891249, say: usual}
+  - in: {n: 3000, which: 1}
+    out: {typical: 54.772255750516614, got: 61.30489713163906, say: usual}
+  - in: {n: 1000, which: 4}
+    out: {typical: 31.622776601683793, got: 29.870276974163108, say: usual}
+  - in: {n: 3000, which: 7}
+    out: {typical: 54.772255750516614, got: 31.643924798159503, say: usual}
+  - in: {n: 5000, which: 20}
+    out: {typical: 70.71067811865476, got: 70.5002713432252, say: usual}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure b3-11-map-of-our-gene from figs/B3/b3-11-map-of-our-gene.py, function gene_map; fig:gtl-map-of-our-gene -->
-<metadata id="m3-figure">{"name": "b3-11-map-of-our-gene", "source": "figs/B3/b3-11-map-of-our-gene.py", "function": "gene_map", "labels": ["fig:gtl-map-of-our-gene"], "sha256": "295bfb2c341a4b692b7c0e9399616ed0d7cec4fd240f243070b01146a45a164b", "kind": "drawing", "alt": "The gene of insulin as a line with three boxes for the exons. Under it six rows. CTGCAG has four marks, GGGCCC two, CCATGG and CAGCTG one each, and the rows of GAATTC and GGATCC are empty."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-map-of-our-gene", "source": "figs/B3/b3-11-map-of-our-gene.py", "function": "gene_map", "labels": ["fig:gtl-map-of-our-gene"], "sha256": "93f8f09d3f84125a7d7f9ff93a0585bc4689686efd2c1105c78006464e598f17", "kind": "drawing", "alt": "The gene of insulin as a line with three boxes for the exons. Under it six rows. CTGCAG has four marks, GGGCCC two, CCATGG and CAGCTG one each, and the rows of GAATTC and GGATCC are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

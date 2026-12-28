@@ -82,7 +82,7 @@ How many pieces are we talking about? Here one number is enough.
 ::: example ex:nmt-units-in-rubber (How many pieces in one chain?)
 An isoprene piece $\ce{C5H8}$ has the molar mass 68.1 g/mol. A rubber has a molar mass of 100,000 g/mol. This is at the low end of what an encyclopedia page gives for natural rubber today [@wikipediarubber2026]. How many pieces hang together?
 
-$$\frac{100{,}000 \text{ g/mol}}{68.1 \text{ g/mol}} = 1470$$
+$$\frac{\qty{100000}{} \text{ g/mol}}{\qty{68.1}{} \text{ g/mol}} = 1470$$
 
 So the chain has about 1470 pieces, and each piece has 13 atoms.
 

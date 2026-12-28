@@ -1,0 +1,52 @@
+# Q2, chapter 9. Three cosines against seven points of the twist of butane by GFN2-xTB (data/Q2/small-field). The still picture is
+# figs/Q2/q2-09-fit-the-twist.py, with the heights of the best fit: 8.21, -4.72 and 12.17 kJ/mol.
+inputs:
+  - key: one
+    label: {en: "One hill, <var>V</var>₁ (kJ/mol)", vi: "Một đỉnh, <var>V</var>₁ (kJ/mol)"}
+    min: 0
+    max: 20
+    step: 0.5
+    start: 8
+  - key: two
+    label: {en: "Two hills, <var>V</var>₂ (kJ/mol)", vi: "Hai đỉnh, <var>V</var>₂ (kJ/mol)"}
+    min: -10
+    max: 10
+    step: 0.5
+    start: -4.5
+  - key: three
+    label: {en: "Three hills, <var>V</var>₃ (kJ/mol)", vi: "Ba đỉnh, <var>V</var>₃ (kJ/mol)"}
+    min: 0
+    max: 20
+    step: 0.5
+    start: 12
+readout:
+  - key: rest
+    label: {en: "Rest, mean over the seven points", vi: "Phần dư, trung bình trên bảy điểm"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: low
+    label: {en: "Curve at 60°, point at 2.87", vi: "Đường cong ở 60°, điểm ở 2,87"}
+    unit: "kJ/mol"
+    digits: 2
+say:
+  far:
+    en: "The curve misses the points. Change one height, and watch which points move most."
+    vi: "Đường cong trượt khỏi các điểm. Hãy đổi một độ cao và xem điểm nào dịch nhiều nhất."
+  near:
+    en: "The hills stand at the right places. One of the three heights is still wrong."
+    vi: "Các đỉnh đã đúng chỗ. Một trong ba độ cao vẫn chưa đúng."
+  good:
+    en: "The curve goes through the rings to within half a kilojoule per mole. Three numbers now stand for seven points."
+    vi: "Đường cong đi qua các vòng với sai lệch dưới nửa kilôjun trên mol. Ba con số nay thay cho bảy điểm."
+# The checks: the root of the mean square of the seven differences, computed in Python.
+checks:
+  - in: {one: 8, two: -4.5, three: 12}
+    out: {rest: 0.306632430266, low: 2.625, say: good}
+  - in: {one: 0, two: 0, three: 0}
+    out: {rest: 10.378615377, low: 0, say: far}
+  - in: {one: 8.5, two: -4.5, three: 12}
+    out: {rest: 0.330944134091, low: 3, say: good}
+  - in: {one: 8, two: 0, three: 12}
+    out: {rest: 2.55078878924, low: 6, say: far}
+  - in: {one: 8.5, two: -5, three: 12}
+    out: {rest: 0.305700165714, low: 2.625, say: good}

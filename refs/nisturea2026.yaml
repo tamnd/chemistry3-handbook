@@ -8,4 +8,5 @@ accessed: 2026-12-25
 open: true
 note: "The page has the mean of eight measurements of the burning. It also has the enthalpy of formation, -333.39 kJ/mol, by Johnson, 1975. The papers were not opened."
 uses:
+  B2/00: "The tables of structures and data at the back."
   B2/01: "The heat of burning of solid urea: 635 kJ/mol with an uncertainty of 8 as the mean of eight values, and 632 from the enthalpy of formation."

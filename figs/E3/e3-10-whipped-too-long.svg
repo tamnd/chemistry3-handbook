@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.98pt" height="183.67pt" viewBox="0 0 371.98 183.67">
 <!-- figure e3-10-whipped-too-long from figs/E3/e3-10-foams.py, function too_long; fig:yol-too-long -->
-<metadata id="m3-figure">{"name": "e3-10-whipped-too-long", "source": "figs/E3/e3-10-foams.py", "function": "too_long", "labels": ["fig:yol-too-long"], "sha256": "ef7d395d804e7d5b509be81bef4adee2be114b649dd3668c1f52ff7e9678f489", "kind": "particles", "alt": "Three boxes with arrows between them. Cream: single yellow drops in blue water. Whipped cream: white bubbles with yellow drops on their borders and chains of drops between them. Butter: a yellow mass with small blue drops in it, and blue water below it."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-whipped-too-long", "source": "figs/E3/e3-10-foams.py", "function": "too_long", "labels": ["fig:yol-too-long"], "sha256": "5a33fde658483488ebc835881bd0bd6e2507c6186b14b64329939ece9dd8090c", "kind": "particles", "alt": "Three boxes with arrows between them. Cream: single yellow drops in blue water. Whipped cream: white bubbles with yellow drops on their borders and chains of drops between them. Butter: a yellow mass with small blue drops in it, and blue water below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

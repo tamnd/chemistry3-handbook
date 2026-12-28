@@ -18,9 +18,9 @@ Tối ngày 7 tháng 9 năm 1898, chủ tịch của Hiệp hội Anh (British A
 >
 > [@crookes1899, page 3]
 
-Ông đã làm một phép tính, và cuối phép tính hiện ra một năm. Đến năm ấy, thửa ruộng cuối cùng còn trồng được lúa mì sẽ đã bị cày lên, mà vẫn không đủ. Nhưng bài diễn văn còn nửa sau. Có một thứ chất làm cho ruộng cho nhiều hơn, ông nói, và bốn phần năm không khí là thành phần chính của chất ấy. Chỉ còn chờ ai đó tìm ra cách lấy được nó. "Chính nhà hoá học phải đến cứu những cộng đồng đang bị đe doạ."
+Ông đã làm một phép tính, và cuối phép tính hiện ra một năm. Đến năm ấy, thửa ruộng cuối cùng còn trồng được lúa mì cũng đã cày rồi, mà vẫn không đủ. Nhưng bài diễn văn còn nửa sau. Có một thứ chất làm cho ruộng cho nhiều hơn, ông nói, và bốn phần năm không khí là thành phần chính của chất ấy. Chỉ còn chờ ai đó tìm ra cách lấy được nó. "Chính nhà hoá học phải đến cứu những cộng đồng đang bị đe doạ."
 
-Mười lăm năm sau, một nhà máy bên sông Rhine lấy được chất ấy từ không khí, hàng tấn một. Một năm sau nữa, chiến tranh nổ ra, và cũng nhà máy ấy làm cũng chất ấy cho súng đạn. Và cũng trong cuộc chiến ấy, các nhà hoá học đã làm một việc khác, chẳng dính dáng gì đến bánh mì.
+Mười lăm năm sau, một nhà máy bên sông Rhine lấy được chất ấy từ không khí, hàng tấn một. Một năm sau nữa, chiến tranh nổ ra, và chính nhà máy ấy làm chính chất ấy cho súng đạn. Và cũng trong cuộc chiến ấy, các nhà hoá học đã làm một việc khác, chẳng dính dáng gì đến bánh mì.
 
 Đó có phải là cùng một phát minh không?
 

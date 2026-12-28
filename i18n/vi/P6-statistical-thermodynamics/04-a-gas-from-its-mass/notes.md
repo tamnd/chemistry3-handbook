@@ -30,7 +30,7 @@ Hai con đường đến thuỷ ngân trượt nhau chừng 1 J/(K mol). Các t�
 
 ## Chương này dẫn đến đâu
 
-Chương 5 cho phân tử quay và dao động, và tìm ra phần 41 J/(K mol) còn thiếu của nitrogen. Chương 7 chia một cái tổng $q$ cho một cái tổng khác, và bước sóng nhiệt quyết định bao nhiêu phần của một chất khí tách ra. Chương 10 bỏ đi giả thiết rằng các nguyên tử không ảnh hưởng đến nhau. Các electron của kim loại thì đợi một tập sau.
+Chương 5 cho phân tử quay và dao động, và tìm ra phần 41 J/(K mol) còn thiếu của nitơ. Chương 7 chia một cái tổng $q$ cho một cái tổng khác, và bước sóng nhiệt quyết định bao nhiêu phần của một chất khí tách ra. Chương 10 bỏ đi giả thiết rằng các nguyên tử không ảnh hưởng đến nhau. Các electron của kim loại thì đợi một tập sau.
 
 ## Các sách khác
 

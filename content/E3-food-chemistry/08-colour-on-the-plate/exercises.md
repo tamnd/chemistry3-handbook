@@ -63,7 +63,7 @@ A pot does not jump to 100 °C. It warms up. Let the rate constant of a loss of 
 :::
 
 ::: exercise exr:rgo-dilution {level=3 kind=computation}
-The absorbance of a red cabbage water at pH 3 is to be measured in a cell of 1 cm. @fig:rgo-problem-dilution shows five readings, all made up. In the diluted samples the share of cabbage water was 0.05, 0.10, 0.20 and 0.50, and the last one was not diluted. The readings were 0.12, 0.24, 0.48, 1.14 and 1.75. Which readings do you trust? What is the true absorbance of the undiluted water? With a made-up 25 000 L/(mol cm), what is the concentration of the pigment? Then somebody dilutes with tap water in place of a buffer of pH 3. What goes wrong?
+The absorbance of a red cabbage water at pH 3 is to be measured in a cell of 1 cm. @fig:rgo-problem-dilution shows five readings, all made up. In the diluted samples the share of cabbage water was 0.05, 0.10, 0.20 and 0.50, and the last one was not diluted. The readings were 0.12, 0.24, 0.48, 1.14 and 1.75. Which readings do you trust? What is the true absorbance of the undiluted water? With a made-up 25,000 L/(mol cm), what is the concentration of the pigment? Then somebody dilutes with tap water in place of a buffer of pH 3. What goes wrong?
 :::
 
 ::: figure fig:rgo-problem-dilution {fig=e3-08-problem-dilution width=1}

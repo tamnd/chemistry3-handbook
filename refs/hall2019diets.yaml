@@ -1,0 +1,15 @@
+key: hall2019diets
+type: article
+authors: [Kevin D. Hall, Alexis Ayuketah, Robert Brychta, Hongyi Cai, Thomas Cassimatis, Kong Y. Chen, Stephanie T. Chung, Elise Costa, Amber Courville, Valerie Darcey, Laura A. Fletcher, Ciaran G. Forde, Ahmed M. Gharib, Juen Guo, Rebecca Howard, Paule V. Joseph, Suzanne McGehee, Ronald Ouwerkerk, Klaudia Raisinger, Irene Rozga, Michael Stagliano, Mary Walter, Peter J. Walter, Shanna Yang, Megan Zhou]
+title: "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake"
+journal: "Cell Metabolism"
+volume: 30
+number: 1
+year: 2019
+pages: "67-77.e3"
+doi: 10.1016/j.cmet.2019.05.008
+accessed: 2026-12-28
+open: true
+note: "Only the abstract was read, at Europe PMC. 20 adults, two weeks for each diet, 508 (106) kcal a day more, 0.9 (0.3) kg up and down."
+uses:
+  E3/14: "Two weeks with two diets: energy each day and change of mass."
