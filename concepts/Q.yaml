@@ -473,13 +473,13 @@
   term:
     en: continuum solvation
     vi: mô hình dung môi liên tục
-  home: Q2/08-water-around-it
+  home: Q2/08-water-around-it/02-a-hole-in-a-smooth-sea
   prerequisites: [gibbs-energy, dipole-moment]
 - id: explicit-solvent
   term:
     en: explicit solvent
     vi: dung môi tường minh
-  home: Q2/08-water-around-it
+  home: Q2/08-water-around-it/04-water-by-the-piece
   prerequisites: [hydrogen-bond, continuum-solvation]
 - id: force-field
   term:

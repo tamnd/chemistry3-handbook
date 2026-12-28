@@ -1,0 +1,16 @@
+key: joung2008
+type: article
+authors: [In Suk Joung, Thomas E. Cheatham III]
+title: "Determination of Alkali and Halide Monovalent Ion Parameters for Use in Explicitly Solvated Biomolecular Simulations"
+journal: The Journal of Physical Chemistry B
+volume: 112
+number: "30"
+year: 2008
+pages: "9020-9041"
+doi: 10.1021/jp8001614
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2652252/
+accessed: 2026-12-28
+open: true
+note: "Read in part, as the open copy in PMC. Its Table 10 has the Gibbs energies of hydration of single ions from two older collections, by Schmid and by Marcus, for 1 mol/L in both places. We did not read the two collections. The text explains why one ion alone cannot be measured."
+uses:
+  Q2/08: "The accepted Gibbs energies of hydration of five ions from two collections, and why they differ."

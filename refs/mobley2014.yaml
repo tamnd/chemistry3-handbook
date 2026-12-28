@@ -13,4 +13,5 @@ accessed: 2026-12-28
 open: true
 note: "Read in part. 643 neutral molecules with a measured and a computed energy of hydration, built on an older set of 504. The paper lists the errors that were found: a value that belonged to another molecule, molecules that stood twice under two forms of a name, and a wrong name."
 uses:
+  Q2/08: "What the table holds and how its numbers were collected."
   Q2/12: "The three stories of wrong lines in a table, and the size of the set."

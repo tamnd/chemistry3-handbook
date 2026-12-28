@@ -15,4 +15,5 @@ uses:
   Q2/02: "The program PySCF, with which all energies and times were computed."
   Q2/03: "The program behind all runs of the chapter."
   Q2/04: "The program PySCF, for all energies and slopes of the chapter."
+  Q2/08: "The radii of the model SMD and the number of points on each ball."
   Q2/12: "The program that made our own energies."
