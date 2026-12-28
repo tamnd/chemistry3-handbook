@@ -120,7 +120,7 @@ A report says under a spectrum: "Carbon monoxide in a closed tube, 256 scans, no
 ::: exercise exr:ftr-shape-of-the-cut {level=3 kind=derivation}
 A light has one single colour $\tilde\nu_0$. Its signal is recorded from $-\delta_\text{max}$ to $\delta_\text{max}$ and then simply stops.
 
-- *(a)* Show that the spectrum has the shape $\dfrac{\sin z}{z}$ with $z = 2\pi u\,\delta_\text{max}$, where $u$ is the distance from $\tilde\nu_0$. You may leave out the slow wave at $-\tilde\nu_0$.
+- *(a)* Show that the spectrum has the shape $\dfrac{\sin z}{z}$ with $z = 2\pi u\,\delta_\text{max}$, where $u$ is the distance from $\tilde\nu_0$. You may leave out the wave at $-\tilde\nu_0$.
 - *(b)* Where is this shape zero for the first time?
 - *(c)* It has fallen to one half at $z$ = 1.896. How wide is the line, in units of $1/\delta_\text{max}$?
 - *(d)* The deepest place is at $z$ = 4.493. How deep is it, compared with the top?

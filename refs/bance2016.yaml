@@ -1,0 +1,12 @@
+key: bance2016
+type: preprint
+authors: [S. Bance, B. Seebacher, T. Schrefl, L. Exl, M. Winklhofer, G. Hrkac, G. Zimanyi, T. Shoji, M. Yano, N. Sakuma, M. Ito, A. Kato, A. Manabe]
+title: "Grain-size dependent demagnetizing factors in permanent magnets"
+publisher: "arXiv, 1603.08239"
+year: 2016
+url: https://arxiv.org/abs/1603.08239
+accessed: 2026-12-28
+open: true
+note: "The coercivity of magnets with neodymium grows when the grains get smaller."
+uses:
+  M3/08: "Small grains make a magnet harder."

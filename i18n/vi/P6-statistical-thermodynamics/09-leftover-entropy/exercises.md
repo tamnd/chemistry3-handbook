@@ -133,7 +133,7 @@ Lấy tấm của bài thực hành, có bốn điểm và tám đường nối 
 
 *(b)* Con số thứ ba cũng khớp với chúng. Điều này chứng tỏ gì? Giả thiết nào đã đi vào nó?
 
-*(c)* Độ không chắc chắn của con số thứ ba là 0,2. Nó có phân biệt được 3,37 của Pauling với phép đếm tốt hơn, 3,41, không?
+*(c)* Độ không đảm bảo của con số thứ ba là 0,2. Nó có phân biệt được 3,37 của Pauling với phép đếm tốt hơn, 3,41, không?
 
 *(d)* Hãy nêu một phép đo mà nếu cho kết quả khác thì cả câu chuyện sẽ lung lay.
 :::

@@ -1,0 +1,11 @@
+key: wikipediahlb2026
+type: web
+title: "Hydrophilic-lipophilic balance"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Hydrophilic-lipophilic_balance"
+accessed: 2026-12-28
+open: true
+note: "The scale of Griffin from 0 to 20, the ranges of use, and the way to count by groups. A remark on the page doubts that Griffin himself printed the common formula. We read the page, not the papers that it names."
+uses:
+  P8/13: "The HLB and its ranges."

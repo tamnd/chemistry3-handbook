@@ -1,0 +1,11 @@
+# Nine pairs of measured values with one name each. ksi is 1000 pounds for each square inch, Mpsi is a million of them.
+pair,name,quantity,source,unit,first,second,first_is,second_is
+1,steel 1018,strength,schuster2026,MPa,393.8,405.4,bar 2 of the class,bar 1 of the class
+2,copper,strength,schuster2026,MPa,208.6,259.8,bar 1 of the class,bar 2 of the class
+3,steel 4130,strength,schuster2026,MPa,452.0,486.2,bar 1 of the class,bar 2 of the class
+4,steel 4130,strength,grover1951,ksi,117,120,with the direction of rolling,across it
+5,steel 4130,strength,smith1963,ksi,130,207,"soft, mean of three bars","hard, mean of three bars"
+6,steel 304 ELC,yield,smith1963,ksi,37,108,"annealed, mean of three bars","cold drawn, mean of three bars"
+7,steel 304 ELC,strength,smith1963,ksi,108,138,"annealed, mean of three bars","cold drawn, mean of three bars"
+8,steel 4130,modulus,schuster2026,GPa,142.0,246.7,bar 2 of the class,bar 1 of the class
+9,aluminium,strength,schuster2026,MPa,261.2,311.2,bar 2 of the class,bar 1 of the class

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.86pt" height="206.55pt" viewBox="0 0 379.86 206.55">
 <!-- figure e3-10-mayonnaise-micrograph from figs/E3/e3-10-drops.py, function micrograph; fig:yol-micrograph -->
-<metadata id="m3-figure">{"name": "e3-10-mayonnaise-micrograph", "source": "figs/E3/e3-10-drops.py", "function": "micrograph", "labels": ["fig:yol-micrograph"], "sha256": "62d4eafb947211e9dbc6e812d003d4ebd6e690dbb836ebf7f37518b972ad641d", "kind": "photograph", "alt": "Two photographs through a microscope side by side, each with a bar of 40 micrometres. Left, fresh: many small green drops of oil of a few micrometres with thin red lines between them. Right, after five hours of slow stirring: fewer and larger green drops of very different sizes, with red patches between them."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-mayonnaise-micrograph", "source": "figs/E3/e3-10-drops.py", "function": "micrograph", "labels": ["fig:yol-micrograph"], "sha256": "c1ba7b9961d261e67409df3edbf15668a6fdc4ba23441b5dd5b203ded5bb34a4", "kind": "photograph", "alt": "Two photographs through a microscope side by side, each with a bar of 40 micrometres. Left, fresh: many small green drops of oil of a few micrometres with thin red lines between them. Right, after five hours of slow stirring: fewer and larger green drops of very different sizes, with red patches between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

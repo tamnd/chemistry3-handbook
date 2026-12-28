@@ -50,7 +50,7 @@ The unit looks odd: MPa m$^{1/2}$, a stress times the root of a length. You get 
 Two remarks for honest work. In a part that is not a wide plate, a factor for the shape comes in. For a crack from the edge with the *depth* $a$ it is a little above 1. In this chapter we set it to 1.
 
 ::: example ex:tou-crack (The crack that a part can live with)
-*The question.* A pane of glass and a sheet of an aluminium alloy are pulled. Glass has $K_\mathrm{Ic}\approx\qty{0.75}{MPa.m^{1/2}}$. For aluminium the table gives 14 to 28, and we take 24 [@wikipediafracturetoughness2026]. How long may a crack be?
+*The question.* A pane of glass and a sheet of an aluminium alloy are pulled. Glass has $K_\mathrm{Ic}\approx\qty{0.75}{MPa.m^{1/2}}$. For aluminium the table gives 14 to 28, and we take 24 [@wikipediafracturetoughness2026]. These numbers are an orientation. They tell the size of a crack, and nobody builds with them. How long may a crack be?
 
 *Turn the equation round.* From @eq:tou-k, $a = \dfrac{1}{\pi}\Bigl(\dfrac{K_\mathrm{Ic}}{\sigma}\Bigr)^2$.
 
@@ -64,7 +64,7 @@ Two remarks for honest work. In a part that is not a wide plate, a factor for th
 And the window in its frame? For a crack of 20 mm and 1 MPa, @eq:tou-k gives $K = 1\times\sqrt{\pi\times0.010} = \qty{0.18}{MPa.m^{1/2}}$. That is a quarter of what the glass needs. The crack stays, and the riddle of @sec:tou-riddle is solved. But do not trust it: a gust of wind, a slammed door or only time can be enough (@sec:tou-look-ahead).
 
 ::: figure fig:tou-crack-against-stress {fig=m3-04-crack-against-stress width=1}
-The largest crack that stays, from @eq:tou-k. On these axes each material is a straight line, and its toughness only shifts the line. Toughness from [@wikipediafracturetoughness2026].
+The largest crack that stays, from @eq:tou-k. On these axes each material is a straight line, and its toughness only shifts the line. Toughness from a table that serves as an orientation [@wikipediafracturetoughness2026].
 :::
 
 ## What does a crack cost? {#sec:tou-cost-of-a-crack}
@@ -83,7 +83,7 @@ The largest crack that stays, from @eq:tou-k. On these axes each material is a s
 *Look back.* Glass and aluminium have the same modulus. But the crack in the metal costs a *thousand* times more.
 :::
 
-Is this the surface energy? The two new faces of glass cost about 2 J/m² together. So glass already pays a little more than its bill for surface. In the metal the surface is a thousandth of the bill, and nearly all the energy goes elsewhere. Where? At the end of the crack the stress is far above the yield strength. The metal there does what a metal does. It flows. Rows of atoms glide, the sharp end becomes round, and each step of the crack has to pull a piece of metal along until it tears. Irwin and his colleagues saw this in the time of the Second World War and put it into the balance [@wikipediafracturemechanics2026].
+Is this the surface energy? The two new faces of glass cost about 2 J/m² together [@wikipediafracturemechanics2026]. So glass already pays a little more than its bill for surface. In the metal the surface is a thousandth of the bill, and nearly all the energy goes elsewhere. Where? At the end of the crack the stress is far above the yield strength. The metal there does what a metal does. It flows. Rows of atoms glide, the sharp end becomes round, and each step of the crack has to pull a piece of metal along until it tears. Irwin and his colleagues saw this in the time of the Second World War and put it into the balance [@wikipediafracturemechanics2026].
 
 So a crack is stopped in a metal because the metal is *not too strong*. If you harden a steel, its yield strength goes up, the flow at the end of the crack gets smaller, and the toughness often goes down. A file is hard, and it snaps.
 

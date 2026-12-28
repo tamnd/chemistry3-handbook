@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.39pt" height="212.47pt" viewBox="0 0 367.39 212.47">
 <!-- figure i3-12-opening-spots-on-a-film from figs/I3/i3-12-screw.py, function opening; fig:zng-opening -->
-<metadata id="m3-figure">{"name": "i3-12-opening-spots-on-a-film", "source": "figs/I3/i3-12-screw.py", "function": "opening", "labels": ["fig:zng-opening"], "sha256": "7229c4d227746e426b19c4071f42797754c424ecaf77d115e3023654bad5cb10", "kind": "story", "alt": "A thread hangs upright in a thin beam. Behind it stands a film with spots in rows, one row above the other. The distance between two rows is marked, and beside it a piece of the chain with the length that repeats, 650 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-opening-spots-on-a-film", "source": "figs/I3/i3-12-screw.py", "function": "opening", "labels": ["fig:zng-opening"], "sha256": "7757286f54f4f3f6d45d1aed54f9f1055b63b0c313ac55c0ae0a2f918c65c33e", "kind": "story", "alt": "A thread hangs upright in a thin beam. Behind it stands a film with spots in rows, one row above the other. The distance between two rows is marked, and beside it a piece of the chain with the length that repeats, 650 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

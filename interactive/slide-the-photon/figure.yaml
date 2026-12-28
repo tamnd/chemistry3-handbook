@@ -23,13 +23,13 @@ readout:
 say:
   none:
     en: "The coin is too small. No electron leaves."
-    vi: "Đồng xu quá nhỏ. Không electron nào rời đi."
+    vi: "Đồng xu quá nhỏ. Không electron nào bay ra."
   some:
     en: "The photon can pay for a cheap electron, but not for all three."
     vi: "Photon trả đủ cho một electron rẻ, nhưng không đủ cho cả ba."
   all:
     en: "The photon can pay for each of the three. The prices stay, and only the motion grows with the photon."
-    vi: "Photon trả đủ cho từng electron trong cả ba. Giá giữ nguyên, chỉ động năng tăng theo photon."
+    vi: "Photon trả đủ cho từng electron trong cả ba. Cái giá giữ nguyên, chỉ động năng tăng theo photon."
 # The motion is the energy of the photon less the price: 15.58, 16.70 and 18.75 eV. The second lamp of the text has 40.81 eV.
 checks:
   - in: {photon: 21.22}

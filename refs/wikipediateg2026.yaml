@@ -1,0 +1,11 @@
+key: wikipediateg2026
+type: web
+title: "Thermoelectric generator"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Thermoelectric_generator
+accessed: 2026-12-28
+open: true
+note: "Read as a whole."
+uses:
+  M3/10: "Modules with a radioactive warm end in space probes."

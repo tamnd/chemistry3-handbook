@@ -1,0 +1,15 @@
+key: chen2015paper
+type: article
+authors: [Jinbo Chen, Xiaogang Han, Zhiqiang Fang, Fan Cheng, Bin Zhao, Pengbo Lu, Jun Li, Jiaqi Dai, Steven Lacey, Raphael Elspas, Yuhao Jiang, Detao Liu, Liangbing Hu]
+title: "Rapid Dissolving-Debonding Strategy for Optically Transparent Paper Production"
+journal: Scientific Reports
+volume: 5
+year: 2015
+pages: 17703
+doi: 10.1038/srep17703
+url: https://doi.org/10.1038/srep17703
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Clear paper, 60 µm thick, from fibres that were softened so that no air is left between them; the softened fibres are 19.3 µm wide on average, those of the raw pulp 25.8 µm (Table 1)."
+uses:
+  M3/09: "Paper that is clear, and the width of its fibres."

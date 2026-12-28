@@ -22,15 +22,15 @@ inputs:
     start: 20
 readout:
   - key: shared
-    label: {en: "Oxygen ions in common", vi: "Số ion oxi dùng chung"}
+    label: {en: "Oxygen ions in common", vi: "Số ion oxygen dùng chung"}
     digits: 0
   - key: far
-    label: {en: "From titanium to titanium, pm", vi: "Từ titan đến titan, pm"}
+    label: {en: "From titanium to titanium, pm", vi: "Từ titanium đến titanium, pm"}
     digits: 1
 say:
   edge:
     en: "In a chain two neighbours share an edge, that is two oxygen ions. The red line is short."
-    vi: "Trong một chuỗi, hai khối kề nhau dùng chung một cạnh, tức hai ion oxi. Đoạn màu đỏ ngắn."
+    vi: "Trong một chuỗi, hai khối kề nhau dùng chung một cạnh, tức hai ion oxygen. Đoạn màu đỏ ngắn."
   corner:
     en: "Two chains share only corners, and the red line is longer."
     vi: "Hai chuỗi chỉ dùng chung đỉnh, và đoạn màu đỏ dài hơn."

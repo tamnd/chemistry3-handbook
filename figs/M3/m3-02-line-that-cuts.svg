@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure m3-02-line-that-cuts from figs/M3/m3-02-line-that-cuts.py, function draw; fig:spo-line-that-cuts -->
-<metadata id="m3-figure">{"name": "m3-02-line-that-cuts", "source": "figs/M3/m3-02-line-that-cuts.py", "function": "draw", "labels": ["fig:spo-line-that-cuts"], "sha256": "c6e674dd0fe35f785d8e50fc4586559e12926a77e22a3883c9f45d3cc62d2395", "kind": "drawing", "alt": "A net of grey patches with a straight red line of 400 micrometres across it. Sixteen dots with numbers mark the places where the line cuts a border."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-line-that-cuts", "source": "figs/M3/m3-02-line-that-cuts.py", "function": "draw", "labels": ["fig:spo-line-that-cuts"], "sha256": "452d46acf118e121685602168c02d23eefbd362a4b28ac6e8c1287eabfae1777", "kind": "drawing", "alt": "A net of grey patches with a straight red line of 400 micrometres across it. Sixteen dots with numbers mark the places where the line cuts a border."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

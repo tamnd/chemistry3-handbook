@@ -63,7 +63,7 @@ chbFigure("hys-put-a-start", (function () {
         }
       }
       out += '<circle r="6" cx="' + t.f2(sx(v.t)) + '" cy="' + t.f2(sy(v.x)) + '" stroke-width="2.4" style="fill:var(--paper, #fff);stroke:' + ink + '"/>';
-      out += '<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hóa" : "conversion") + "</text>";
+      out += '<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hoá" : "conversion") + "</text>";
       out += '<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 40) + '" text-anchor="middle">' + (vi ? "nhiệt độ của bình, K" : "temperature of the tank, K") + "</text>";
       return out;
     }

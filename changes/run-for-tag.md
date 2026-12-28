@@ -1,0 +1,1 @@
+- Added: The workflows Books and Site can work once more for a tag with the workflow file of `main` (`tag=vX.Y.Z`), and the workflow Release has a test run that changes nothing (`dry=true`).

@@ -40,7 +40,7 @@ say:
     vi: "Lần thử thứ hai. Ba cặp chữ ấy được thử lại, và hai tỉ lệ nhân với nhau. Số nhỏ hơn 1 là số trung bình."
   s5:
     en: "The bill. Now move the second slider: a patient machine loses more right ones and makes fewer errors, and it pays more."
-    vi: "Hóa đơn. Giờ hãy kéo thanh trượt thứ hai: máy kiên nhẫn mất nhiều RNA đúng hơn, mắc ít lỗi hơn và phải trả nhiều hơn."
+    vi: "Hoá đơn. Giờ hãy kéo thanh trượt thứ hai: máy kiên nhẫn mất nhiều RNA đúng hơn, mắc ít lỗi hơn và phải trả nhiều hơn."
 # From a second program (Python): shares p = (10 - s)/10 and q = (10 - s)/(10 - s + 100 s) of 10,000.
 checks:
   - in: {step: 1, fall: 5}

@@ -25,7 +25,7 @@ readout:
     label: {en: "Height that the copy has climbed, pm", vi: "Độ cao mà bản sao đã lên, pm"}
     digits: 1
   - key: atoms
-    label: {en: "Atoms in their places in the cell, with hydrogen", vi: "Số nguyên tử đã ở đúng chỗ trong ô, kể cả hiđro"}
+    label: {en: "Atoms in their places in the cell, with hydrogen", vi: "Số nguyên tử đã ở đúng chỗ trong ô, kể cả hydrogen"}
     digits: 0
 say:
   list:

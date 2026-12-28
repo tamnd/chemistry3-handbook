@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p6-07-which-part-is-cold from figs/P6/p6-07-which-part-is-cold.py, function f; fig:keq-which-part -->
-<metadata id="m3-figure">{"name": "p6-07-which-part-is-cold", "source": "figs/P6/p6-07-which-part-is-cold.py", "function": "f", "labels": ["fig:keq-which-part"], "sha256": "b99cdeb46cb1fbb3338b72b7828e09868489365346460d6657b8f023697a9c0b", "kind": "graph", "sidecar": "6f47f569230eb9ae27e7c48ffa7a911d31acc6661d0590dbd76493128a6897b6", "alt": "Across: 1000/T from 0 to 20, with the temperatures 1000, 200, 100, 67 and 50 kelvin on top. Up: the logarithm from -1.6 to 2. The floor is a straight line from 0 down to -1.58. Mass and turning stay at 1.45 and rise to 1.87 in the cold. Their sum falls from 1.38 to 0.29."}</metadata>
+<metadata id="m3-figure">{"name": "p6-07-which-part-is-cold", "source": "figs/P6/p6-07-which-part-is-cold.py", "function": "f", "labels": ["fig:keq-which-part"], "sha256": "b99cdeb46cb1fbb3338b72b7828e09868489365346460d6657b8f023697a9c0b", "kind": "graph", "sidecar": "1677c42b90c0db712a686167ac6c95ad13366adca0bd4a43d8262c0fb9ea3dc9", "alt": "Across: 1000/T from 0 to 20, with the temperatures 1000, 200, 100, 67 and 50 kelvin on top. Up: the logarithm from -1.6 to 2. The floor is a straight line from 0 down to -1.58. Mass and turning stay at 1.45 and rise to 1.87 in the cold. Their sum falls from 1.38 to 0.29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

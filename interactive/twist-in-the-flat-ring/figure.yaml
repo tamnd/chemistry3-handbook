@@ -31,7 +31,7 @@ say:
     vi: "Bạn đang nhìn thẳng từ trên xuống vòng. Mỗi nguyên tử hydrogen che nguyên tử kia trên cùng một carbon."
   free:
     en: "The dashed lines join the six hidden pairs, two for each side of the ring."
-    vi: "Các đường nét đứt nối sáu cặp bị che, mỗi cạnh của vòng có hai cặp."
+    vi: "Các đường nét gạch nối sáu cặp bị che, mỗi cạnh của vòng có hai cặp."
 # By hand: a turn of 90 puts the side between the lower atoms on the line of sight. At turn 0 and tilt 0 the ring lies in the page, so every side is 90 degrees away.
 checks:
   - in: {turn: 0, tilt: 0}

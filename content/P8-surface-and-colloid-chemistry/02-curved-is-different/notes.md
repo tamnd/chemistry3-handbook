@@ -38,7 +38,7 @@ Some books write $S$ for our $x$ and call it saturation or supersaturation, and 
 
 ## Where it goes on
 
-Chapter 3 puts a drop on a solid and a liquid into a tube, and there the pressure of a curve lifts water. Chapter 7 uses hollow faces to measure holes. Chapter 9 looks at the thin wall between two bubbles, and Chapter 12 fights against ripening in foams and creams. Crystals and their birth are in T2 Chapter 11.
+Chapter 3 puts a drop on a solid and a liquid into a tube, and there the pressure of a curve lifts water. Chapter 7 uses hollow faces to measure holes. Chapter 9 looks at the thin wall between two bubbles, and Chapters 12 and 13 fight against ripening in foams and creams. Crystals and their birth are in T2 Chapter 11.
 
 ## Talk about it
 

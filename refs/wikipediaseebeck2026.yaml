@@ -1,0 +1,11 @@
+key: wikipediaseebeck2026
+type: web
+title: "Seebeck coefficient"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Seebeck_coefficient
+accessed: 2026-12-28
+open: true
+note: "The definition and the tables were read."
+uses:
+  M3/10: "The voltage for each kelvin of copper and of constantan."

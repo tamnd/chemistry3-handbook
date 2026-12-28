@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure i3-07-eyring-line-of-two from figs/I3/i3-07-iodomethane.py, function lines; fig:oxa-two-lines -->
-<metadata id="m3-figure">{"name": "i3-07-eyring-line-of-two", "source": "figs/I3/i3-07-iodomethane.py", "function": "lines", "labels": ["fig:oxa-two-lines"], "sha256": "53eab44c32a2aefc5f7876566c97f0089974f73d8c8cfeba9f1bf51c6f7040b9", "kind": "graph", "alt": "Two falling lines on a scale of powers of ten against the temperature from 185 down to 10 degrees. Each is full between 10 and 35 degrees and dashed above. The line of the complex with dppms lies higher. The gap is 33 times at 25 degrees and 9 times at 185 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-eyring-line-of-two", "source": "figs/I3/i3-07-iodomethane.py", "function": "lines", "labels": ["fig:oxa-two-lines"], "sha256": "5d28bae891b8ae17cc5f883c9fa009bb2ee70c4b8dc360f0a4c5e939a195bace", "kind": "graph", "alt": "Two falling lines on a scale of powers of ten against the temperature from 185 down to 10 degrees. Each is full between 10 and 35 degrees and dashed above. The line of the complex with dppms lies higher. The gap is 33 times at 25 degrees and 9 times at 185 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

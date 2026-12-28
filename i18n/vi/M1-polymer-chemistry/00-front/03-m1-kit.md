@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và các quy tắc
 source: content/M1-polymer-chemistry/00-front/03-m1-kit.md
-source_hash: f1a970d8
+source_hash: 95590dbc
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,7 @@ Các quy tắc rút gọn, trong tám hình. Danh sách đầy đủ ở bên d�
 - **Môi, miệng, họng hoặc lưỡi sưng lên, hoặc có người khó thở:** gọi số cấp cứu ngay lập tức [@nhsanaphylaxis2026].
 - **Có người nuốt phải pin cúc áo, hoặc pin mắc trong mũi hay trong tai:** gọi số cấp cứu ngay lập tức. Đừng chờ dấu hiệu, và đừng gây nôn [@poisoncontrolbattery2026].
 - **Trẻ đã nuốt nước muối, một mẩu nhựa, một sợi dây thun hay một viên xúc xắc:** gọi ngay trung tâm chống độc, và đừng làm cho trẻ nôn.
+- **Nước muối vào mắt:** rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026].
 - **Một sợi dây hay một mảnh vụn trúng vào mắt:** đừng dụi mắt, và hãy đi khám ngay.
 - **Vết cắt:** rửa bằng nước sạch, ấn một miếng vải sạch lên, rồi băng lại. Nếu máu không cầm, hãy đi khám ngay.
 - **Nếu bạn không chắc, hãy gọi.**
