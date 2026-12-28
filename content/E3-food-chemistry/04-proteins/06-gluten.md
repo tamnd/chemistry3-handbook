@@ -41,7 +41,7 @@ And there are ways to keep the net small. Fat around the lumps of flour stops th
 Flours differ in how much protein they have. Cake flour has 6 to 7 percent, all-purpose flour about 9.5 to 11.5 percent, and bread flour up to 13.5 percent [@wikipediaflour2026].
 
 ::: figure fig:egg-flours {fig=e3-04-flour-and-gluten width=1}
-More protein, more gluten. Each dot is one of 32 wheats from Sicily, ground whole and washed by a machine. The bars at the bottom show the protein of five kinds of flour. Data of @fiore2019 and @wikipediaflour2026.
+More protein, more gluten. Each dot is one of 32 wheats from Sicily, ground whole and washed by a machine. The bars at the bottom show the protein of five kinds of flour. Data of Fiore and others [@fiore2019] and Wikipedia [@wikipediaflour2026].
 :::
 
 @fig:egg-flours shows what this does to the net. A wheat with 8.5 percent of protein gave 15 g of wet gluten from 100 g, one with 17 percent gave 42 g. More protein gives more gluten. But look at the dots near 14 percent: they reach from 31 to 42 g. The amount of protein does not say everything. *Which* proteins they are matters, too.

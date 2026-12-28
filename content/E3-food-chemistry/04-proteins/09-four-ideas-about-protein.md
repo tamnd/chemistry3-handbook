@@ -20,8 +20,8 @@ A steak gets a crust before it goes into the oven. How does its weight at the en
 It is about the same. In the test of @fig:egg-sear both groups lost 24 percent (@sec:egg-seal). The juice is pressed out by the net of the meat, which shrinks everywhere inside, and a crust has cracks. The crust gives flavour, and this may be why the idea lives so long: seared meat *tastes* better, and so one believes the reason that comes with it.
 :::
 
-::: figure fig:egg-error-seals {fig=e3-04-error-searing-seals width=0.95}
-Left, crossed out: what one would expect from a seal, an invented bar. Right: what the scale said. Data of @yoo2020.
+::: figure fig:egg-error-seals {fig=e3-04-error-searing-seals width=1}
+Left, crossed out: what one would expect from a seal, an invented bar. Right: what the scale said. Data of Yoo and others [@yoo2020].
 :::
 
 ::: misconception mis:egg-kneading-makes (Kneading makes gluten)

@@ -10,7 +10,7 @@ In an egg the heat makes the net. In meat the net is there from the start. It is
 From the steak down to the protein. A fibre is one cell, about 0.1 mm thick and 2 to 3 cm long. It is full of thinner threads of about 1 µm. In each of them two kinds of protein lie side by side, and most of the water of the meat is between them.
 :::
 
-Pull a piece of cooked beef apart, and it comes off in threads. Such a thread is a bundle of *muscle fibres*. Each fibre is one very long cell: 2 to 3 cm long and only about 0.1 mm thick. Inside it are threads of about 1 µm, and in these lie the two proteins that pull, *myosin* and *actin* [@wikipediaskeletalmuscle2026]. The third protein that we need is outside. *Collagen* wraps the fibres and the bundles like a stocking.
+Pull a piece of cooked beef apart, and it comes off in threads. Such a thread is a bundle of *muscle fibres*. Each fibre is one long cell: 2 to 3 cm long and only about 0.1 mm thick. Inside it are threads of about 1 µm, and in these lie the two proteins that pull, *myosin* and *actin* [@wikipediaskeletalmuscle2026]. The third protein that we need is outside. *Collagen* wraps the fibres and the bundles like a stocking.
 
 Between the threads of myosin and actin is the water. It is held as in any gel, in narrow gaps. When the threads come closer, the water has to go.
 
@@ -21,7 +21,7 @@ The three proteins open at different temperatures, as the proteins of the egg do
 A team in Melbourne cut blocks of 5 by 3 by 3 cm out of three muscles of beef, brought them to 50, 60, 70 or 80 °C, held them there for half an hour, and weighed and measured them before and after.
 
 ::: figure fig:egg-juice {fig=e3-04-juice-against-temperature width=1}
-What beef loses. Each dot is the mean of six groups, and the grey band goes from the lowest group to the highest. The bars show where the three proteins open. Data of @vaskoska2020.
+What beef loses. Each dot is the mean of six groups, and the grey band goes from the lowest group to the highest. The bars show where the three proteins open. Data of Vaskoska and others [@vaskoska2020].
 :::
 
 Read three things in @fig:egg-juice. At 50 °C the blocks have lost a tenth of their mass. At 80 °C it is more than a third. And each ten degrees take about the same again, a little more between 60 and 70 °C than elsewhere.
@@ -50,8 +50,8 @@ About 1850 the chemist Justus von Liebig wrote that meat should be seared first.
 
 It sounds good, and it can be tested with a scale. A team in Seoul did it with thick steaks of 400 g [@yoo2020]. One group stayed in the oven at 180 °C until the middle had 60 °C. The other group left the oven when the middle had 35 °C, got a crust on all sides in a pan of 250 °C, and also stopped at 60 °C. If a crust sealed, the second group would have finished behind its seal and lost less.
 
-::: figure fig:egg-sear {fig=e3-04-sear-is-no-seal width=0.95}
-Two groups of steaks, 400 g before cooking. What was left had the same weight, with a sear and without one. Data of @yoo2020.
+::: figure fig:egg-sear {fig=e3-04-sear-is-no-seal width=1}
+Two groups of steaks, 400 g before cooking. What was left had the same weight, with a sear and without one. Data of Yoo and others [@yoo2020].
 :::
 
 The steaks without a sear lost 23.7 percent, the ones with a sear 23.8 percent. The authors found no significant difference. So the answer to your first prediction is: *neither*. And if the sear comes first, as Liebig wanted? Tests of this began in the 1930s, and the seared roasts lost as much as the others or more [@wikipediasearing2026]. In a test of 1974, one minute of searing went with a loss of 31 percent in place of 28 [@yoo2020].
@@ -62,7 +62,7 @@ Why does it not seal? Look at a steak after it was seared. It lies in a puddle, 
 
 Is the sear good for nothing, then? It is good for the taste. Ten trained tasters gave the seared steaks 7.0 points for roasted flavour and the others 4.9, on a scale from 1 to 9. For juiciness both got about the same [@yoo2020]. The brown and its smell come from reactions that need more than 100 °C, so they can happen only where the water has gone: in the crust. They have their own chapter in this volume, Chapter 5.
 
-*What does decide how much juice is lost?* How warm the middle gets, and how much of the piece around it gets warmer than that. A thick steak in a very hot pan has a grey ring of 80 °C around a middle of 55 °C, and the ring has lost its third.
+*What does decide how much juice is lost?* How warm the middle gets, and how much of the piece around it gets warmer than that. A thick steak in a hot pan has a grey ring of 80 °C around a middle of 55 °C, and the ring has lost its third.
 
 ## Salt in the meat {#sec:egg-salt-in-meat}
 
@@ -74,8 +74,8 @@ Did we not say that salt makes a net *worse* at holding water? That was a net of
 
 A brown crust says that the outside was above 100 °C. It says nothing about the middle. The colour of the middle says that some proteins have opened. It does not say that the germs are dead. Chapter 11 of this volume counts them. Until then, the thermometer and the numbers of the food authority of your country are what helps, and not the look.
 
-::: figure fig:egg-check-loss {fig=e3-04-check-loss width=0.95}
-For the check below. Beef fillet, held for half an hour at each temperature. Data of @vaskoska2020.
+::: figure fig:egg-check-loss {fig=e3-04-check-loss width=1}
+For the check below. Beef fillet, held for half an hour at each temperature. Data of Vaskoska and others [@vaskoska2020].
 :::
 
 ::: check chk:egg-loss

@@ -42,15 +42,15 @@ Hydrogen bonds hold as well, where two stretches of chain lie side by side. A je
 
 Many proteins fold again when they cool. *Lysozyme* is one of them, and it is itself a small part of egg white. In one study its solution was heated until the balls had opened, then cooled, and heated again. The second time nearly all the balls opened once more, so they must have closed in between. Ovalbumin got the same treatment. The second time there was nothing left to open [@wang2025ovalbumin].
 
-::: figure fig:egg-why-not-back {fig=e3-04-why-it-does-not-go-back width=0.95}
-Drawn as an idea, not measured. To open a ball takes a lot of energy at once, and heat pays for it. From the open chain two roads lead down: back to the ball, or on into the net. The net lies deep. To leave it, a chain would have to let go of many neighbours at the same time.
+::: figure fig:egg-why-not-back {fig=e3-04-why-it-does-not-go-back width=1}
+Drawn as an idea, not measured. To open a ball takes a lot of energy at once, and heat pays for it. From the open chain two roads lead down: back to the ball, or on into the net. The net lies far below. To leave it, a chain would have to let go of many neighbours at the same time.
 :::
 
-@fig:egg-why-not-back shows the two roads. The way back to the ball is open for every chain, but only as long as it is alone. As soon as it holds two or three others, it cannot fold unless all of them let go at the same moment. That does not happen. So the chains are not in the best place that one can think of. They are in a place that they cannot leave.
+@fig:egg-why-not-back shows the two roads. The way back to the ball is open for every chain, but only as long as no other chain holds it. As soon as it holds two or three others, it cannot fold unless all of them let go at the same moment. That does not happen. So the chains are not in the best place that one can think of. They are in a place that they cannot leave.
 
 Two things decide which road is taken.
 
-*How close the neighbours are.* In a very dilute solution many proteins fold again. In egg white, with 100 g in a litre, the next chain is there before the fold is.
+*How close the neighbours are.* In a dilute solution many proteins fold again. In egg white, with 100 g in a litre, the next chain is there before the fold is.
 
 *Whether there is a lock.* Lysozyme has four S-S bridges and no free SH group, so it keeps its bridges to itself. Ovalbumin has its four free groups, and they lock neighbours together.
 

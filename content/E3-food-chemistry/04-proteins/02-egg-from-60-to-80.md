@@ -22,7 +22,7 @@ The numbers of @fig:egg-three-temperatures are not fixed like a boiling point. A
 
 *An old egg is another egg.* While an egg lies in the cold, its ovalbumin changes slowly into a form that is harder to open, called *S-ovalbumin*. On the day of laying it is 5 percent of the ovalbumin, and after half a year in the cold it can be 80 percent [@wikipediaeggwhite2026]. Its peak is at 83.5 °C, seven degrees higher [@kuang2023]. The hen has nothing to do with it any more. The change happens in the egg on its shelf.
 
-::: figure fig:egg-old-new {fig=e3-04-old-egg-new-egg width=0.95}
+::: figure fig:egg-old-new {fig=e3-04-old-egg-new-egg width=1}
 The ovalbumin of a new egg and of one that lay in the cold for half a year. The same amount of protein, but most of it has to be heated seven degrees higher before it opens.
 :::
 
@@ -40,7 +40,7 @@ What does "opens at 77 °C" mean? Not that nothing happens at 70 °C. At each te
 
 The table is a calculation from a fit. The small times at the end are good only as "at once", and nobody has watched an egg for three days at 60 °C for this fit. But look at the steps. Ten degrees more, from 60 to 70 °C, and the yolk sets about 37 times faster, the white about 80 times faster. Most reactions in a glass get two to four times faster in ten degrees.
 
-Why is the egg so touchy? To open a ball, dozens of weak holds have to let go *together*. One hold by itself is no hurdle. But all of them at once is a very high one, and high hurdles feel the temperature most. For the same reason, one degree matters. From 63 to 64 °C the yolk gets 1.4 times faster, and the white 1.6 times.
+Why is the egg so touchy? To open a ball, dozens of weak holds have to let go *together*. One hold by itself is no hurdle. But all of them at once is a high one, and high hurdles feel the temperature most. For the same reason, one degree matters. From 63 to 64 °C the yolk gets 1.4 times faster, and the white 1.6 times.
 
 ## Heat has to walk in {#sec:egg-walk}
 
@@ -103,7 +103,7 @@ An egg can carry bacteria of the kind *Salmonella*, also when its shell is clean
 
 So this page gives you no time and no temperature to cook by. The food authority of your country does. In the United States it asks people to cook eggs until yolk and white are firm, and dishes with egg to 71 °C [@fdaeggs2026]. Small children, old people, pregnant women and people who are ill get the most out of following such rules.
 
-::: figure fig:egg-check-map {fig=e3-04-check-egg-map width=0.95}
+::: figure fig:egg-check-map {fig=e3-04-check-egg-map width=1}
 For the check below. Three eggs, each equally warm all through.
 :::
 

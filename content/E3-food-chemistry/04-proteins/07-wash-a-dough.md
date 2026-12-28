@@ -8,7 +8,7 @@ title: Wash a dough
 
 A dough is starch, water and a little protein. Starch grains do not dissolve in cold water, but they float away in it. The net of gluten does not float away. So one can take a dough apart with water and nothing else.
 
-::: lab lab:egg-wash-a-dough (Wash a dough) {kind=home kit=kitchen,measuring adult=true materials="flour 50 g, water, pocket-scale 1 piece"}
+::: lab lab:egg-wash-a-dough (Wash a dough) {kind=home kit=kitchen,measuring adult=true materials="flour 50 g, water, pocket-scale 1 piece, starch in the flour"}
 
 **The question.** What stays in your hand when the starch has gone, and how much of it? First a guess. How many grams will the rest weigh, if the ball has 80 g at the start? ______
 
@@ -18,6 +18,7 @@ All things come from the food shop, so there is no pictogram. The dangers are an
 - *Allergy and asthma.* Ask everybody before the bag of flour is opened. A person with an allergy to wheat, with coeliac disease or with asthma from flour does not take part and is not in the room. If lips or face swell, or if somebody struggles to breathe, call the emergency number at once [@nhsanaphylaxis2026].
 - *Not for food.* Raw flour can carry bacteria, and grinding does not kill them [@fdaflour2024]. Nobody eats or tastes the flour, the dough, the water or the rest, and nobody bakes them later. Write "LAB, do not eat, do not drink" on the bowls.
 - *No dust, no flame.* Dust of flour in the air can burn. Take the flour out with a spoon, slowly and close to the bowl. No flame, no lit stove and no cigarette is in the room.
+- *Wear:* safety glasses, everybody at the table, because flour and drops can jump when you mix and press.
 - *Only cool water* from the tap. Nothing is heated.
 - *Batteries.* The scale can have a button battery. The lid of the battery stays closed, and the scale goes where no small child can reach it, because a swallowed one burns the throat within two hours [@poisoncontrolbattery2026]. The scale stands on a dry place away from the bowls, and it runs on its battery, never on a cable near water.
 - *Who is there.* No child under six years and no animal is in the room until all is put away.
@@ -26,13 +27,13 @@ All things come from the food shop, so there is no pictogram. The dangers are an
 - *If something else goes wrong,* call the poison centre or the emergency number. Write the number here before you start: ______
 :::
 
-You need two bowls, a clean bucket for the milky water, a spoon, a small plate, paper and the scale. Wash your hands before you start. An adult works with you. The work takes about an hour, and most of it is waiting.
+You need two bowls, a clean bucket for the cloudy water, a spoon, a small plate, paper and the scale. Wash your hands before you start. An adult works with you. The work takes about an hour, and most of it is waiting.
 
 1. Put a bowl on the scale and set it to zero. Spoon in 50 g of wheat flour, slowly. Add 30 g of cool water.
 2. Mix with the spoon, then press it to one ball with your hand. Weigh the ball: ______ g.
 3. Let the ball lie in the bowl for 20 minutes. The proteins take up water in this time.
-4. Fill the second bowl with half a litre of cool water. Hold the ball under the water and press and fold it gently for three minutes. The water gets white like milk.
-5. Pour the milky water into the bucket. Keep back every small piece of dough and press it to the ball. Take fresh water.
+4. Fill the second bowl with half a litre of cool water. Hold the ball under the water and press and fold it gently for three minutes. The water gets white and cloudy.
+5. Pour the cloudy water into the bucket. Keep back every small piece of dough and press it to the ball. Take fresh water.
 6. Repeat steps 4 and 5 until you have used four bowls of water. How does the ball feel now? Pull it. ______
 7. Press the water out of the rest with your hands, for one minute. Weigh it on the small plate: ______ g.
 8. Let the bucket stand for 20 minutes. A white layer sinks to the bottom. Pour the clear water into the sink and stop before the white layer moves. Wipe the white layer out with paper, and put it into the bin with the rest.

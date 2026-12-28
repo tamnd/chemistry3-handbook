@@ -566,7 +566,7 @@
     vi: gel protein
   forms:
     en: [protein gels]
-  home: E3/04-proteins
+  home: E3/04-proteins/01-unfold-and-tangle
   prerequisites: [protein, denaturation]
 - id: casein-micelle
   term:
@@ -574,13 +574,13 @@
     vi: micelle casein
   forms:
     en: [casein micelles]
-  home: E3/04-proteins
+  home: E3/04-proteins/05-milk-becomes-curd
   prerequisites: [protein]
 - id: gluten
   term:
     en: gluten
     vi: gluten
-  home: E3/04-proteins
+  home: E3/04-proteins/06-gluten
   prerequisites: [protein, polymer-network]
 - id: maillard-reaction
   term:

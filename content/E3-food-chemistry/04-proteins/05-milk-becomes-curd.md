@@ -16,7 +16,7 @@ A **casein micelle** is a ball of thousands of casein chains, held together by o
 
 The balls are 50 to 600 nm wide, 200 nm on average, and the layer of hair is about 7 nm thick [@runthala2023]. Blow the ball up to a tennis ball, and the hair is a felt of a bit more than 2 mm.
 
-::: figure fig:egg-micelle {fig=e3-04-casein-micelle width=0.95}
+::: figure fig:egg-micelle {fig=e3-04-casein-micelle width=1}
 A casein micelle, cut open. Inside there are many chains and small lumps of calcium phosphate. Outside stands the hair of kappa-casein with its minus charges. Drawn as an idea: how the inside is ordered is still under debate.
 :::
 
@@ -38,7 +38,7 @@ Two ways to take the coat off. Above: acid takes the charge from the hair, and i
 
 This road has a strange delay. The enzyme cuts from the first second on, and for a long time nothing can be seen. The balls begin to stick only when 65 to 90 percent of the hair has gone. Then it goes fast [@salvador2022]. A coat that is half gone still keeps the balls apart, because two bald places have to meet.
 
-Here, for once, a chain really *is* cut. The enzyme cuts a covalent bond, and that is what heat in the egg did not do. But look at how little it is: one cut in one of the four kinds of casein. The net does not come from the cutting. It comes from the sticking that starts when the hair is away.
+Here, for once, a chain *is* cut. The enzyme cuts a covalent bond, and that is what heat in the egg did not do. But look at how little it is: one cut in one of the four kinds of casein. The net does not come from the cutting. It comes from the sticking that starts when the hair is away.
 
 | | Acid road | Enzyme road |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ You do not see this in the milk. But you see it when acid comes later. A team in
 ## The curd pulls together {#sec:egg-curd-shrinks}
 
 ::: figure fig:egg-curd {fig=e3-04-curd-shrinks width=1}
-The same balls three times. Alone in the milk; joined to a wide net; and some hours later, when each ball has found more neighbours. The net is smaller, and the liquid that was in it stands around it.
+The same balls three times. Each by itself in the milk; joined to a wide net; and some hours later, when each ball has found more neighbours. The net is smaller, and the liquid that was in it stands around it.
 :::
 
 Fresh *curd* is a wide net with nearly all the water of the milk in it. But the balls go on finding neighbours, exactly as the chains in a custard that got too hot (@sec:egg-custard). The net gets smaller, and a thin liquid runs out, the *whey*. It carries the milk sugar and the whey proteins with it. The fat stays behind, because its drops are far too large for the gaps.

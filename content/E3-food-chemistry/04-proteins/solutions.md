@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:egg-which-state
 1. A is a liquid. Its chains are folded, each by itself, and can slide past each other. C is a gel: one can go from the left wall to the right one along the chains without a jump. B has open chains that do not hold each other yet, so it still flows.
-2. In B. Each chain is open but alone, so it can fold again. In A nothing has to go back, and in C the neighbours hold each chain.
+2. In B. Each chain is open and by itself, so it can fold again. In A nothing has to go back, and in C the neighbours hold each chain.
 3. The count of the ends. There are eight in each box, so there are four chains in each box and none was cut.
 :::
 

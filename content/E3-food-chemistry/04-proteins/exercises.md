@@ -57,7 +57,7 @@ A laboratory finds 0.53 g of nitrogen in 100 g of milk. How much protein is this
 @fig:egg-problem-slabs shows the middle of two flat pieces, P and Q, that went into water of 60 °C at the same moment. P is 2 cm thick. How thick is Q? How thick may a piece be, if its middle has to have gone nine tenths of the way after one hour? Your piece should be ready in half an hour. How thick may it be then?
 :::
 
-::: figure fig:egg-problem-slabs {fig=e3-04-problem-two-slabs width=0.95}
+::: figure fig:egg-problem-slabs {fig=e3-04-problem-two-slabs width=1}
 For @exr:egg-one-hour. The temperature in the middle of two flat pieces, computed.
 :::
 
@@ -80,7 +80,7 @@ Compare with a reaction that has 50 kJ/mol: how many times faster does it get in
 :::
 
 ::: exercise exr:egg-find-the-gel-point {level=3 kind=data views=true}
-An instrument moves a sample of egg white a tiny bit to and fro while it is heated by 1 °C a minute, and it gives the stiffness $G$. The numbers are made up, and their shape is like the one that @kuang2023 measured.
+An instrument moves a sample of egg white a tiny bit to and fro while it is heated by 1 °C a minute, and it gives the stiffness $G$. The numbers are made up, and their shape is like the one that Kuang and others [@kuang2023] measured.
 
 | Temperature, °C | 54 | 56 | 58 | 60 | 62 | 64 | 66 | 68 | 70 | 72 | 74 | 76 | 78 | 80 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
