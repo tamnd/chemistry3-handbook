@@ -64,7 +64,7 @@ At 10 nm the picture turns over. About one atom in six belongs to a border, and 
 The share of the atoms at borders against the width of the grains, computed for cubes. The two lines part only where the grains are a few atoms wide.
 :::
 
-::: figure fig:spo-check-half-the-size {fig=m3-02-check-half-the-size}
+::: figure fig:spo-check-half-the-size {fig=m3-02-check-half-the-size width=1}
 For the first question below. The same square, once with large and once with small grains.
 :::
 
