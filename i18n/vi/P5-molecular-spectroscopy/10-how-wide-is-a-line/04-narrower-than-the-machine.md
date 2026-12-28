@@ -59,7 +59,7 @@ Một vạch bão hoà có một cái đáy phẳng và đen, nếu cái máy đ
 Còn *phần ánh sáng bị thiếu*, cộng lại trên cả vạch, thì sao? Khi vạch còn yếu, số phân tử gấp đôi lấy lượng ánh sáng gấp đôi. Một khi chỗ giữa đã đen, các phân tử mới chỉ còn tìm được ánh sáng ở hai bên. Với một vạch dạng Lorentz, khi ấy phần ánh sáng bị thiếu tăng theo căn bậc hai: số phân tử gấp bốn, ánh sáng gấp đôi. Với một vạch dạng Gauss, nó gần như dừng lại, vì dạng này không có cánh (@fig:wid-growth).
 
 ::: figure fig:wid-growth {fig=p5-10-area-grows-slower width=1}
-Lượng ánh sáng mà một vạch lấy, cộng lại trên cả vạch, theo lượng khí. Cả hai thang đều là thang lôgarit. Hai vạch có cùng bề rộng và khác hình dạng. Tính ra.
+Lượng ánh sáng mà một vạch lấy, cộng lại trên cả vạch, theo lượng khí. Cả hai thang đều là thang logarit. Hai vạch có cùng bề rộng và khác hình dạng. Tính ra.
 :::
 
 Các nhà thiên văn gọi đó là *đường cong tăng trưởng*. Họ cần nó, vì ánh sáng của một ngôi sao đi qua một quãng khí rất dài, và không ai làm cho quãng ấy ngắn đi được.

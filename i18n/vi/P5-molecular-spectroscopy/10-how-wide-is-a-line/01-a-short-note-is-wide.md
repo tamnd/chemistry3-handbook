@@ -53,7 +53,7 @@ tính bằng số sóng trong một xentimét, nếu $c$ tính bằng xentimét 
 :::
 
 ::: figure fig:wid-life-scale {fig=p5-10-life-and-width-on-one-scale width=1}
-Thời gian sống của năng lượng và bề rộng đi với nó, từ 10 fs đến 10 ms. Cả hai thang đều là thang lôgarit, nên định luật là một đường thẳng. Ba trường hợp của chương này được đánh dấu. Tính từ định luật.
+Thời gian sống của năng lượng và bề rộng đi với nó, từ 10 fs đến 10 ms. Cả hai thang đều là thang logarit, nên định luật là một đường thẳng. Ba trường hợp của chương này được đánh dấu. Tính từ định luật.
 :::
 
 ::: example ex:wid-one-picosecond (Ba thời gian sống)
