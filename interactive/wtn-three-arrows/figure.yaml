@@ -34,13 +34,13 @@ say:
     vi: "Chất rắn được lợi nhiều hơn cái giá của mặt chất lỏng mới. Không góc nào cân bằng được các lực kéo, và chất lỏng loang thành màng."
   wets:
     en: "The solid gains when it gets covered. The pull of the liquid leans over the drop until the arrows along the floor balance."
-    vi: "Chất rắn được lợi khi bị phủ. Lực kéo của chất lỏng ngả về phía trong giọt cho tới khi các mũi tên dọc mặt sàn cân bằng."
+    vi: "Chất rắn được lợi khi bị phủ. Lực kéo của chất lỏng ngả về phía trong giọt cho tới khi các mũi tên dọc theo nền cân bằng."
   not:
     en: "The solid is cheaper when it is dry. The angle is above 90°, and the drop stands high."
     vi: "Chất rắn khô thì rẻ hơn. Góc lớn hơn 90°, và giọt đứng cao."
   ball:
     en: "Now even a lying ball would lose. No drop of these numbers holds on to the floor. No real solid in this chapter goes so far."
-    vi: "Lúc này cả quả cầu nằm trên sàn cũng chịu thiệt. Với các số này giọt không bám vào sàn. Không chất rắn thật nào trong chương này đi xa đến thế."
+    vi: "Lúc này cả quả cầu nằm trên nền cũng chịu thiệt. Với các số này giọt không bám vào nền. Không chất rắn thật nào trong chương này đi xa đến thế."
 # computed again in Python
 checks:
   - in: {g: 72.5, s: 40.6, l: 25.0}
