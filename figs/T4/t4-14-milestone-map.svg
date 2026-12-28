@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.69pt" height="215.62pt" viewBox="0 0 355.69 215.62">
-<!-- figure t4-14-milestone-map from figs/T4/t4-14-milestone-map.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-milestone-map", "source": "figs/T4/t4-14-milestone-map.py", "function": "views", "labels": [], "sha256": "eea515f9eb7cb32c9083488632960fa6a2b4caf961aed0a64604c4583b5c48a4", "kind": "graph", "alt": "A map to fill in, with the temperature from 300 to 600 degrees Celsius to the right and the pressure from 0 to 400 bar upwards, on a fine grid. A curve rises to the right, from 53 bar at 400 degrees over 105 bar at 450 to 192 bar at 500: above it at least 15 percent of the gas is ammonia at equilibrium. An upright line stands at 400 degrees, where the rate is 29 percent of that at 450. A level line stands at 300 bar for the steel. No field is shaded."}</metadata>
+<!-- figure t4-14-milestone-map from figs/T4/t4-14-milestone-map.py, function views; fig:rtk-milestone-map -->
+<metadata id="m3-figure">{"name": "t4-14-milestone-map", "source": "figs/T4/t4-14-milestone-map.py", "function": "views", "labels": ["fig:rtk-milestone-map"], "sha256": "703fce94e71b82bc411ffe3b0bda8e47f99d7a020fb55ec32ea5607dd7165350", "kind": "graph", "alt": "A map to fill in, with the temperature from 300 to 600 degrees Celsius to the right and the pressure from 0 to 400 bar upwards, on a fine grid. A curve rises to the right, from 53 bar at 400 degrees over 105 bar at 450 to 192 bar at 500: above it at least 15 percent of the gas is ammonia at equilibrium. An upright line stands at 400 degrees, where the rate is 29 percent of that at 450. A level line stands at 300 bar for the steel. No field is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
