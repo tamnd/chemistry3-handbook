@@ -28,7 +28,7 @@ What does the iron do? It breaks the molecules in pieces, and it holds the piece
 Six pictures of one place on the iron. The second step decides about the speed of all the others.
 :::
 
-Follow @fig:hab-steps. (1) Nitrogen and hydrogen land on the iron. (2) The nitrogen molecule comes apart, and each atom sits alone on the metal. (3) The hydrogen comes apart too. (4) A hydrogen atom walks over to a nitrogen atom and binds. (5) A second and a third one come. (6) The ammonia flies off, and the place is free again.
+Follow @fig:hab-steps. (1) Nitrogen and hydrogen land on the iron. (2) The nitrogen molecule comes apart, and each atom sits by itself on the metal. (3) The hydrogen comes apart too. (4) A hydrogen atom walks over to a nitrogen atom and binds. (5) A second and a third one come. (6) The ammonia flies off, and the place is free again.
 
 Step 2 is the slow one [@appl1997]. The three bonds of N₂ have to give way, and only few places on the iron can do it. All the other steps wait for it. It is the *rate-determining step* (@def:fas-rate-determining-step). Whoever wants a faster converter has to help the nitrogen, and to make the hydrogen come apart faster is no use.
 

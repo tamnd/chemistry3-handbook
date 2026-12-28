@@ -20,9 +20,9 @@ Follow the gas in @fig:hab-loop. A compressor brings the fresh gas to the pressu
 Hot, cold, apart. Only the ammonia becomes a liquid.
 :::
 
-Ammonia molecules stick to each other, with hydrogen bonds between them. In the cold, and under pressure, they become a liquid. Nitrogen and hydrogen stay gases, even at a hundred degrees below zero (@fig:hab-cold). So one vessel separates them, with nothing but cold. The liquid runs off at the bottom, at some 20 °C below zero or a little warmer [@wikipediahaberprocess2026]. The rest goes round again with a fan, and the fan has little to do, for the pressure is already there.
+Ammonia molecules stick to each other, with hydrogen bonds between them. In the cold, and under pressure, they become a liquid. Nitrogen and hydrogen stay gases, even at a hundred degrees below zero (@fig:hab-cold). So one vessel separates them, with nothing but cold. The liquid runs off at the bottom, at about 20 °C below zero [@wikipediahaberprocess2026]. The rest goes round again with a fan, and the fan has little to do, for the pressure is already there.
 
-This was the second half of Haber's idea, and he had it on his table in 1909. Bosch says that many people thought of the yield only. But nobody has to be content with one pass.
+This was the second half of Haber's idea, and he had it on his table in 1909. Nobody has to be content with one pass.
 
 ## What a loop gains {#sec:hab-loop-gains}
 
@@ -48,9 +48,9 @@ You know this law from @thm:rec-rounds. With 1 percent of purge it gives 95 perc
 What becomes ammonia, and how much gas goes round, against the purge. In the moving version you set the purge and the share of one pass.
 :::
 
-So *a poor pass is not a poor plant* (@fig:hab-purge). The price is the size: converter, coolers and pipes must take six times the fresh gas. This is why nobody is happy with 5 percent for one pass, although a loop would forgive it. The flow would be 17 times the fresh gas.
+So *a poor pass is not a poor plant* (@fig:hab-purge). The price is the size: converter, coolers and pipes must take six times the fresh gas. This is why nobody is happy with 5 percent for one pass, although a loop would forgive it. The flow would be 14 times the fresh gas.
 
-One caution when you read numbers elsewhere. "15 percent" can mean two things. If 15 percent of the gas *reacts*, the gas that leaves has only 8 percent of ammonia, because two molecules become one: $0.15/(2 - 0.15) = 0.081$. And if the gas that leaves has 18 percent of ammonia, some 27 to 30 percent have reacted. Books give 15 percent for older plants and 25 to 35 for newer ones [@wikipediahaberprocess2026; @cheema2018]. Always ask: a share of the gas that goes in, or of the gas that comes out?
+One caution when you read numbers elsewhere. "15 percent" can mean two things. If 15 percent of the gas *reacts*, the gas that leaves has only 8 percent of ammonia, because two molecules become one: $0.15/(2 - 0.15) = 0.081$. And if the gas that leaves has 18 percent of ammonia, some 27 to 31 percent have reacted, and it depends on how much ammonia was in the gas at the start. Books give 15 percent for older plants and 25 to 35 for newer ones [@wikipediahaberprocess2026; @cheema2018]. Always ask: a share of the gas that goes in, or of the gas that comes out?
 
 ## The guest who never reacts {#sec:hab-argon}
 
@@ -77,7 +77,7 @@ $$ \text{argon in the fresh gas} = \text{argon in the purge} . $$
 
 (We have counted the purge here as a share of the *fresh* gas, and in the example before as a share of the *unreacted* gas in the loop. The second one looks smaller, because the loop carries much more gas. Read twice which one a text means.)
 
-A plant does not blow the purge into the air. It has hydrogen in it, and it burns. The least you can do is to burn it under the boiler. Better plants get the hydrogen back first, and the argon can be sold to people who weld.
+The purge is no rubbish. It has hydrogen in it, so the least that one can do is to burn it under a boiler. Better plants take the hydrogen back first, and some split off the argon and sell it [@wikipediahaberprocess2026].
 
 ::: check chk:hab-around
 1. In one pass 25 percent react, and 2 percent of the unreacted gas are purged. Which share of the fresh gas becomes ammonia?

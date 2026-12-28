@@ -53,7 +53,7 @@ Haber said at the end of his speech that the farmer "changes stones into bread" 
 *The share of nitrogen.* One mole of ammonia has 17.03 g, and 14.01 g of them are nitrogen. That is 82.3 percent, so 197 million tonnes of nitrogen.
 
 *Divide.* With 8.2 billion people in 2024 [@un2024]:
-$$ \frac{\qty{197e9}{kg}}{\num{8.2e9}} = \qty{24}{kg} . $$
+$$ \frac{\qty{197e9}{kg}}{8.2 \times 10^9} = \qty{24}{kg} . $$
 
 *Look back.* A body of 70 kg holds about 2 kg of nitrogen, a round number of our own. So each year twelve times this amount is made for each of us. Most of it goes to the field, and only a part arrives on the plate. Another count gives 185 million tonnes of ammonia [@schueth2026]. World numbers differ like this, so write the year and the source beside them.
 :::
