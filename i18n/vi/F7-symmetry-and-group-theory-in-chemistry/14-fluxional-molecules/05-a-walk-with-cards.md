@@ -25,7 +25,7 @@ Bạn đọc nhỏ tuổi làm bài này cùng một người lớn.
 - **Đầu nhọn.** Tăm nhọn ở cả hai đầu. Đầu tăm nào để hở cũng phải có một viên đất nặn trước khi có ai ghé mắt nhìn mô hình từ gần. Bạn làm việc trên bàn, và không ai cầm tăm đi lại.
 - **Không cắt và không bẻ tăm,** vì đầu tăm sẽ bắn đi. Hãy đếm tăm trước khi bắt đầu và sau khi làm xong. Hai con số phải bằng nhau, vì một cái tăm trên sàn sẽ đâm vào chân.
 - **Đất nặn không phải là đồ ăn.** Hãy dùng đất nặn mua để nặn, đừng dùng bột nhào trong bếp. Không đem nung hay nướng nó. Các viên nhỏ trông giống kẹo.
-- **Trẻ nhỏ và vật nuôi.** Không để trẻ dưới sáu tuổi và con vật nào ở trong phòng.
+- **Trẻ nhỏ và vật nuôi.** Không để trẻ dưới sáu tuổi hay con vật nào ở trong phòng.
 - **Nếu có người bị hóc hoặc đã nuốt thứ gì, hãy gọi số cấp cứu ngay lập tức** [@poisoncontrolfirstaid2026]. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số cấp cứu vào đây trước khi bắt đầu: ______
 - **Kéo.** Cắt theo hướng ra xa bàn tay, và khép kéo lại khi đặt xuống.
 - **Đồ mang trên người:** kính bảo hộ, chừng nào còn tăm trên bàn.

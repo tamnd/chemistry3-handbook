@@ -1,7 +1,7 @@
 ---
 title: Chiếc ô của ammonia
 source: content/F7-symmetry-and-group-theory-in-chemistry/14-fluxional-molecules/02-the-umbrella-of-ammonia.md
-source_hash: 44aa4d4a
+source_hash: 7e37f043
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Vậy **mỗi mức mà bạn có trong một thung lũng trở thành một c�
 *Tính thành tần số.* Một cm⁻¹ là $2{,}998\times10^{10}$ sóng trong một giây. Vậy cặp này là $0{,}7935 \times 2{,}998\times10^{10} = 23{,}8\times10^{9}$ sóng trong một giây, tức 23,8 GHz. Đây không phải là ánh sáng cho mắt. Đó là một sóng vô tuyến, dài hơn một xentimét một chút.
 
 *Tính thành nhịp lật.* Hãy bắt đầu với một nguyên tử nitơ chắc chắn đang ở bên trái. Trạng thái này là tổng và hiệu gộp lại. Hai phần ấy tạo thành nhịp phách với nhau, như hai cái còi có nốt gần giống nhau. Sau nửa phách, nguyên tử ở bên phải, và sau một phách trọn, nó về chỗ cũ. Một phách trọn mất
-$$ \frac{1}{23.8\times10^{9}} = 42\times10^{-12} \text{ giây} . $$
+$$ \frac{1}{\qty{23.8}{}\times10^{9}} = 42\times10^{-12} \text{ giây} . $$
 Trong một giây, phân tử có thể đi rồi về khoảng 24 nghìn triệu lần.
 
 *So với các mức của một dao động.* Dải lật ô nằm ở 950 cm⁻¹. Cặp mức hẹp hơn thế hơn một nghìn lần. Không có dụng cụ tốt thì bạn chỉ thấy một mức.

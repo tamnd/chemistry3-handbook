@@ -13,7 +13,7 @@ Một hình dạng, một khoảng thời gian, và những phép hoán đổi c
 :::
 
 1. *Bức ảnh nào cũng thuộc về một khoảng thời gian.* Một cái quạt có ba cánh trong một phần nghìn giây, và là một cái đĩa trong một phần sáu mươi giây (@sec:flx-fan).
-2. *Hai vạch thành một khi các nguyên tử đổi chỗ hơn $2{,}22\,\Delta\nu$ lần trong một giây* (@prop:flx-shutter, chỉ phát biểu). Các vạch cộng hưởng từ cần vài phần mười nghìn giây, còn các dải hồng ngoại cần khoảng $10^{-13}$ giây.
+2. *Hai vạch thành một khi các nguyên tử đổi chỗ hơn $2{,}22\,\Delta\nu$ lần trong một giây* (@prop:flx-shutter, chỉ nêu ra). Các vạch cộng hưởng từ cần vài phần mười nghìn giây, còn các dải hồng ngoại cần khoảng $10^{-13}$ giây.
 3. *Mỗi mức của ammonia là một cặp*, một tổng và một hiệu của hai hình chóp (@sec:flx-pair). Cặp thấp nhất rộng 0,7935 cm⁻¹, và một nhịp lật trọn mất 42 phần triệu của một phần triệu giây.
 4. *Nhóm hoán đổi gồm những phép hoán đổi các nguyên tử giống nhau, có hoặc không kèm phép nghịch đảo tất cả, mà phân tử làm được trong thời gian của thí nghiệm* (@def:flx-exchange-group). Ammonia khi có phép lật ô có mười hai phép và có bảng của $\mathrm{D_{3h}}$.
 5. *$\ce{PF5}$ có $5!/6 = 20$ dạng* (@der:flx-count-of-forms). Đường Berry dẫn từ mỗi dạng đến ba dạng khác, không liên kết nào đứt, và ảnh trong gương ở cách xa năm bước.
