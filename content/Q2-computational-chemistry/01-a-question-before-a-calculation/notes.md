@@ -6,7 +6,7 @@ title: Notes
 
 The advice to begin with the model and not with the method is from the paper of Bursch, Mewes, Hansen and Grimme on good practice with density functionals [@bursch2022]. We read a large part of it. It is written for people who compute every day, it is free to read, and it is a good second book after this volume.
 
-The total energies come from our own runs with PySCF 2.15.1 [@sun2026]. They lie in the folders `water-ladder` and `ethanol-and-ether` of Q2 and `atoms-hf` of Q1, each with the program that made them. The number of the first page, −76.02677 $E_\mathrm{h}$, is one of them. The friend and her message are invented.
+The total energies come from our own runs with PySCF 2.15.1 [@sun2026]. They lie in the folders `water-ladder` of Q2 and `atoms-hf` of Q1, each with the program that made them. The runs for ethanol and dimethyl ether have not ended yet, and @sec:pln-what-cancels says what will come from them. One of their numbers is used already: the energy of straight ethanol by B3LYP-D4/def2-SVP, −154.93 $E_\mathrm{h}$, which appears as −155 and −154.9. The number of the first page, −76.02677 $E_\mathrm{h}$, is one of them. The friend and her message are invented.
 
 The gap between the two shapes of ethanol, 0.5 kJ/mol in favour of the straight one, and the share of 62 % bent molecules are from a paper of 2022 [@nandi2022]. The authors fitted a surface to many computed points and let the nuclei move on it. You can check that the two numbers belong together: two bent shapes at 0.5 kJ/mol give 62 % at 25 °C.
 
