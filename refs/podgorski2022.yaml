@@ -1,0 +1,16 @@
+key: podgorski2022
+type: article
+authors: [Joel Podgorski, Michael Berg]
+title: "Global analysis and prediction of fluoride in groundwater"
+journal: Nature Communications
+year: 2022
+volume: "13"
+pages: "4232"
+doi: 10.1038/s41467-022-31940-x
+url: "https://europepmc.org/article/PMC/PMC9343638"
+accessed: 2026-12-28
+open: true
+license: CC-BY-4.0
+note: "An open paper. Read for the number of measurements and countries, the median, the share above the guide value, the rocks and waters that go with high fluoride, and the estimate of how many people could be affected."
+uses:
+  E4/11: "Where fluoride in ground water is high, with which rock and which water it goes, and the estimate of the people."

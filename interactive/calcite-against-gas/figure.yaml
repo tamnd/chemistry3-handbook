@@ -1,0 +1,44 @@
+# E4, chapter 11. The calcium goes with the third root of the pressure of the gas: eight times the gas, twice the calcium.
+# The still picture is e4-11-calcite-against-gas in figs/E4/e4-11-calcite.py.
+inputs:
+  - key: P
+    label: {en: "Pressure of carbon dioxide, <var>P</var>", vi: "Áp suất carbon dioxide, <var>P</var>"}
+    unit: bar
+    min: 0.0004
+    max: 0.12
+    step: 0.0004
+    start: 0.03
+readout:
+  - key: ca
+    label: {en: "Calcium in one litre", vi: "Calcium trong một lít"}
+    unit: mg
+    digits: 0
+  - key: stone
+    label: {en: "Calcite in one litre", vi: "Calcite trong một lít"}
+    unit: mg
+    digits: 0
+  - key: times
+    label: {en: "Gas, in units of the open air", vi: "Lượng khí, so với không khí ngoài trời"}
+    digits: 0
+say:
+  air:
+    en: "Near the open air. Here a little more gas lets much more calcite in."
+    vi: "Gần như không khí ngoài trời. Ở đây chỉ thêm một chút khí là calcite tan nhiều hơn hẳn."
+  soil:
+    en: "The air of a soil. Make the pressure eight times as large, and the calcium only doubles."
+    vi: "Không khí trong đất. Tăng áp suất lên tám lần, calcium chỉ tăng gấp đôi."
+  rich:
+    en: "Much gas. The curve is flat here, and more gas brings little more calcite."
+    vi: "Nhiều khí. Ở đây đường cong gần như nằm ngang, thêm khí cũng chỉ thêm được ít calcite."
+# By hand: the third root of 0.030 is 0.3107, and 258 times that is 80 mg of calcium.
+checks:
+  - in: {P: 0.0004}
+    out: {ca: 19.03586900748, stone: 47.53837570119, times: 0.9523809523810, say: air}
+  - in: {P: 0.01}
+    out: {ca: 55.66121864018, stone: 139.0030537961, times: 23.80952380952, say: soil}
+  - in: {P: 0.03}
+    out: {ca: 80.27736866659, stone: 200.4770946088, times: 71.42857142857, say: soil}
+  - in: {P: 0.1}
+    out: {ca: 119.9184603279, stone: 299.4730011187, times: 238.0952380952, say: rich}
+  - in: {P: 0.12}
+    out: {ca: 127.4323794706, stone: 318.2375508776, times: 285.7142857143, say: rich}

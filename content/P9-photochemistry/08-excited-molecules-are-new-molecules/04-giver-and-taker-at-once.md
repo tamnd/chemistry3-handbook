@@ -55,7 +55,7 @@ The two equations carry the same number, once with a minus and once with a plus.
 *Guess first.* Visible light lies between 1.8 and 3.1 eV. For orange-red it should be near 2.
 
 *Work.* A mole of photons of 620 nm carries $119{,}627/620$ = 192.9 kJ. Divide by $F$ = 96.485 kJ/(mol V), and you get 2.00 V. Then
-$$ E^\circ(\ce{M+}/\ce{M}^*) = 1.10 - 2.00 = -0.90\ \mathrm{V}, \qquad E^\circ(\ce{M}^*/\ce{M-}) = -1.20 + 2.00 = +0.80\ \mathrm{V} . $$
+$$ E^\circ(\ce{M+}/\ce{M}^*) = \qty{1.10}{} - \qty{2.00}{} = -\qty{0.90}{}\ \mathrm{V}, \qquad E^\circ(\ce{M}^*/\ce{M-}) = -\qty{1.20}{} + \qty{2.00}{} = +\qty{0.80}{}\ \mathrm{V} . $$
 
 *Look back.* In the dark this dye is a dull thing. It gives an electron only to a partner that is more positive than +1.10 V, and it takes one only from a partner that is more negative than −1.20 V. In light it gives even better than zinc, whose potential is −0.76 V, and it takes as well as silver ions, with +0.80 V.
 :::

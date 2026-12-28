@@ -6,10 +6,11 @@ year: 2026
 url: https://en.wikipedia.org/wiki/Seawater
 accessed: 2026-12-23
 open: true
-note: "The density of sea water at the surface, 1020 to 1029 kg/m3 with the temperature and the salt."
+note: "The density of sea water at the surface, 1020 to 1029 kg/m3 with the temperature and the salt. Also read on 2026-12-28 for the ways in which sodium leaves the sea, and for the history of the question."
 uses:
   S14/10: The density of sea water.
   S15/09: "The mass of the salts and the density of water from the open ocean."
   T1/02: The share of salt in sea water, 3.5 percent by mass.
   T1/03: "The mean share of salt in sea water, 35 g/kg, for the plant that makes fresh water."
   B3/02: "Sodium and magnesium in sea water."
+  E4/11: "The ways in which sodium leaves the sea, and Halley's idea of 1715."

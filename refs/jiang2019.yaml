@@ -1,0 +1,16 @@
+key: jiang2019
+type: article
+authors: [Zhou Jiang, Ping Li, Yanhong Wang, Han Liu, Dazhun Wei, Changguo Yuan, Helin Wang]
+title: "Arsenic mobilization in a high arsenic groundwater revealed by metagenomic and Geochip analyses"
+journal: Scientific Reports
+year: 2019
+volume: "9"
+pages: "12972"
+doi: 10.1038/s41598-019-49365-w
+url: "https://europepmc.org/article/PMC/PMC6736849"
+accessed: 2026-12-28
+open: true
+license: CC-BY-4.0
+note: "An open paper. Read for its introduction: how microbes that use iron(III) set arsenic free, and in which plains."
+uses:
+  E4/11: "The usual way in which arsenic leaves the rust, and where it happens."

@@ -8,3 +8,5 @@ url: https://www.damtp.cam.ac.uk/user/gold/pdfs/stalactite.pdf
 accessed: 2026-12-22
 open: true
 note: A manuscript of 14 August 2004. It has the typical numbers of a stalactite that grows, about 1 cm in a century, a radius near 5 cm, and a flow of some tens of cubic centimetres of water in an hour, and a theory of its shape.
+uses:
+  E4/11: "The growth of a stalactite, about 1 cm in a century, for a problem."

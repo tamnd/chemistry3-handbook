@@ -2,7 +2,7 @@
 chbFigure("twn-break-one-link", (function () {
   var W = 440, H = 300, BW = 118, BH = 30, MASS = "#475569", STEAM = "#B91C1C", WARM = "#1D4ED8", STOP = "#BE123C";
   var EN = ["", "ammonia plant", "acid plant", "power station", "urea works", "drinks works", "paper mill", "greenhouses", "board works"];
-  var VI = ["", "xưởng ammonia", "xưởng acid", "nhà máy điện", "xưởng urê", "xưởng nước ngọt", "xưởng giấy", "nhà kính", "xưởng tấm ốp"];
+  var VI = ["", "xưởng ammonia", "xưởng acid", "nhà máy điện", "xưởng urê", "xưởng đồ uống", "xưởng giấy", "nhà kính", "xưởng tấm ốp"];
   var AT = [null, [8, 34], [8, 108], [8, 246], [314, 88], [314, 34], [314, 160], [8, 178], [314, 246]];
   var NEED = { 4: ["ammonia", "gas", "steam"], 5: ["gas"], 6: ["steam"], 7: ["warm"], 8: ["gypsum"] };
   function text(x, y, s, side, look) { return '<text class="num" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (side || "middle") + '"' + (look ? ' style="' + look + '"' : "") + ">" + s + "</text>"; }
