@@ -42,7 +42,7 @@ The three pieces are a picture that helps to think, and no line between three ki
 
 In P8 you will meet an equation for layers of gas on a solid, by Brunauer, Emmett and Teller. For food one uses a form of it with one more constant. It carries the names of three people who found it one after the other.
 
-::: law law:jam-gab (The equation of Guggenheim, Anderson and de Boer) {evidence=kashiwakura2024 lean="none: a model with fitted constants"}
+::: law law:jam-gab (The equation of Guggenheim, Anderson and de Boer) {lean="none: a model with fitted constants"}
 At one temperature a food at the water activity $a_\mathrm{w}$ holds
 $$ w = \frac{w_0\,C_\mathrm{G}\,K_\mathrm{G}\,a_\mathrm{w}}{(1 - K_\mathrm{G}\,a_\mathrm{w})(1 - K_\mathrm{G}\,a_\mathrm{w} + C_\mathrm{G}\,K_\mathrm{G}\,a_\mathrm{w})} $$ {#eq:jam-gab}
 grams of water per 100 g of dry matter. Here $w_0$ is the water of a full first layer, $C_\mathrm{G}$ says how much better the first layer holds than the next ones, and $K_\mathrm{G}$ compares the next layers with liquid water.

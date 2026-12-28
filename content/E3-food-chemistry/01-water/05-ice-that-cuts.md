@@ -6,7 +6,7 @@ title: Ice That Cuts
 
 Take an ice cube and a tub of ice cream out of the same freezer. Both are at −12 °C, and both are mostly water. The spoon goes into one of them and not into the other. Why?
 
-Because not all of the water in the ice cream is ice. When a sugar solution gets cold, the ice that grows is made of water alone. The sugar does not fit into the crystal, and it stays outside, in the rest of the liquid (@fig:jam-ice-takes). So the rest has less and less water, and it gets stronger. A stronger solution freezes at a lower temperature. Then no more ice grows until it gets colder. At each temperature the freezing stops at a certain point, and a thick syrup is left.
+Because not all of the water in the ice cream is ice. When a sugar solution gets cold, the ice that grows is made of nothing but water. The sugar does not fit into the crystal, and it stays outside, in the rest of the liquid (@fig:jam-ice-takes). So the rest has less and less water, and it gets stronger. A stronger solution freezes at a lower temperature. Then no more ice grows until it gets colder. At each temperature the freezing stops at a certain point, and a thick syrup is left.
 
 ::: figure fig:jam-ice-takes {fig=e3-01-ice-takes width=1}
 Ice takes water and leaves the sugar behind. The six rings of sugar are the same in all three pictures. A drawing.
@@ -57,7 +57,7 @@ For @chk:jam-freezer. Ice in a mixture of 20 g of sucrose and 62 g of water, com
 
 ## Small crystals and large ones {#sec:jam-crystals}
 
-Freeze a strawberry in your freezer and let it thaw. It lies on the plate in a red puddle. In a factory the same berry freezes in a stream of very cold air, and it thaws much better. The amount of ice is the same in both. What differs is the size of the crystals (@fig:jam-crystals).
+Freeze a strawberry in your freezer and let it thaw. It lies on the plate in a red puddle. In a factory the same berry freezes in a stream of air that is far colder than your freezer, and it thaws much better. The amount of ice is the same in both. What differs is the size of the crystals (@fig:jam-crystals).
 
 ::: figure fig:jam-crystals {fig=e3-01-crystals width=1}
 Six cells of a plant after fast and after slow freezing. A drawing of the idea.

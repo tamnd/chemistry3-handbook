@@ -152,7 +152,7 @@ $$ a_\mathrm{w} = \frac{R - h}{R - h + \nu}. $$
 1. Derive it. Which law do you get for $h = 0$?
 2. In the jam $R = 10.23$ and $\nu = 1$, and the activity is 0.863. Compute $h$.
 3. In water full of salt $R = 9.04$ and $\nu = 2$, and the activity is 0.753. Compute $h$.
-4. The two numbers for $h$ are not very different. Why is the fall for salt so much larger all the same? How much of it comes from $\nu$ and how much from $h$?
+4. The two numbers for $h$ differ only a little. Why is the fall for salt so much larger all the same? How much of it comes from $\nu$ and how much from $h$?
 5. Tell the picture in three ways: what you see, what the particles do, and what the symbols say.
 6. Name one thing about this picture that cannot be true.
 :::
@@ -162,8 +162,8 @@ A maker of sweets sells to a town where it is 30 °C warm, with 60 percent humid
 
 | Water activity | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Water, g per 100 g of dry sugar | 2.0 | 3.6 | 5.2 | 7.2 | 9.8 | 13.5 |
-| Glass transition, °C | 67 | 47 | 31 | 14 | −3 | −21 |
+| Water, g per 100 g of dry sugar | 2.0 | 3.6 | 5.2 | 7.1 | 9.6 | 13.5 |
+| Glass transition, °C | 66 | 47 | 31 | 15 | −1 | −21 |
 
 1. What happens to an open sweet in this town?
 2. Which humidity may the air in the packet have at most? Draw the last row against the first, and read.

@@ -10,7 +10,7 @@ Can salt pull water out of a food that nobody presses? A cucumber is 95 percent 
 
 Write your forecast before you start. From 100 g of salted slices I shall collect (less than 1 g, 1 to 5 g, 5 to 15 g, more than 15 g) in half an hour. From 100 g of plain slices I shall collect (nothing, a little, as much). Most of it comes in the (first, last) ten minutes.
 
-::: lab lab:jam-salted-cucumber (Who lets go of more water?) {kind=home kit=kitchen,measuring adult=true materials="cucumber 1 piece, salt 2 g, plastic-cup 5 pieces, pocket-scale 1 piece"}
+::: lab lab:jam-salted-cucumber (Who lets go of more water?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="cucumber 1 piece, salt 2 g, plastic-cup 5 pieces, pocket-scale 1 piece, safety-glasses 2 pieces, water"}
 
 The lab takes 45 minutes. It shows how salt moves water, and it is no recipe.
 
@@ -18,6 +18,7 @@ The lab takes 45 minutes. It shows how salt moves water, and it is no recipe.
 
 - **Nothing of this lab is eaten or drunk.** The slices lie in a warm room, and the cups and the scale are not kitchen things any more. Write LAB, DO NOT EAT, DO NOT DRINK on each cup before a slice goes in. Nobody tastes a slice or the water, and no animal gets it.
 - **An adult** cuts the cucumber. The knife stays with the adult, and it goes back to its place before the weighing begins.
+- **Wear:** safety glasses, everybody at the table, because grains of salt and drops can jump when you turn the cups.
 - **Hands:** wash them with soap before you begin, and again after the last cup is empty. Wipe the table, too.
 - **Small children and pets:** no child under six years and no pet is in the room while the lab runs. Older children work beside an adult.
 - **Allergy:** a person who reacts to cucumber or to melon does not touch the slices.
@@ -29,7 +30,7 @@ The lab takes 45 minutes. It shows how salt moves water, and it is no recipe.
 
 :::
 
-**What you need.** One cucumber. Table salt, 2 g. Five clear plastic cups: two large ones of half a litre for the slices, and three small ones. A pocket scale that shows 0.1 g. A clock, a pen and a sheet of paper. @fig:jam-lab shows the table.
+**What you need.** One cucumber. Table salt, 2 g. Five clear plastic cups: two large ones of half a litre for the slices, and three small ones. A pocket scale that shows 0.1 g. Safety glasses for everybody. A clock, a spoon that is used for nothing else, a pen and a sheet of paper. Tap water, for the hands and for an eye. @fig:jam-lab shows the table.
 
 ::: figure fig:jam-lab {fig=e3-01-lab width=1}
 Two cups with 100 g of slices each. The right one gets 2 g of salt. The scales show a question mark, because nobody has done the lab for this book yet. A drawing.
@@ -45,7 +46,7 @@ Two cups with 100 g of slices each. The right one gets 2 g of salt. The scales s
 **The run.**
 
 5. Strew the salt over the slices in the cup SALT. Turn both cups gently, five times each, so that the salt gets everywhere. Do the same with the plain cup, although it has no salt. Start the clock.
-6. After 10 minutes hold the slices back with a clean spoon, and pour the water of each large cup into its own small cup. Do not press. Weigh the small cups.
+6. After 10 minutes hold the slices back with the spoon, and pour the water of each large cup into its own small cup. Do not press. Weigh the small cups.
 7. Do the same after 20 and after 30 minutes. The water of all three times stays in the small cup.
 
 | Time, minutes | 0 | 10 | 20 | 30 |

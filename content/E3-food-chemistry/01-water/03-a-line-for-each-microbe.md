@@ -24,7 +24,7 @@ From the lowest water activity at which growth was seen, up to 1. The bacteria a
 
 Read the figure from right to left, as if you slowly dried a food. First *Campylobacter* stops, at 0.987. At 0.94 *Salmonella* stops, and at 0.92 *Listeria*. The tough one among the dangerous bacteria is *Staphylococcus aureus*. It grew down to 0.83, and its poison was still made at 0.85 [@fdapathogen2011]. An encyclopedia gives 0.86 for the same germ [@wikipediawateractivity2026]. Both can be right. The limit depends on what else is in the food, on how warm it is and on how long somebody waits. The food table calls its own numbers extreme limits. So do not read such a number as the edge of a cliff.
 
-Below that the bacteria are out, and the moulds take over. Most of them end near 0.80, and a few go on. At the very end stand some moulds that love dryness. One of them germinated at 0.605, after four months [@hallsworth2019]. Another one was seen to divide at 0.585 [@hallsworth2019]. We know of no cell that does it below that. By this measure the driest place where something lives is wetter than most honey.
+Below that the bacteria are out, and the moulds take over. Most of them end near 0.80, and a few go on. At the far end stand some moulds that love dryness. One of them germinated at 0.605, after four months [@hallsworth2019]. Another one was seen to divide at 0.585 [@hallsworth2019]. We know of no cell that does it below that. By this measure the driest place where something lives is wetter than most honey.
 
 Now you can answer the first question of the chapter.
 

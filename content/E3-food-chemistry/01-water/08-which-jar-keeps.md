@@ -46,7 +46,7 @@ Write down before you start: how many of the twelve have so little water activit
 
 ## What we found
 
-*Reading.* In liver sausage with 0.96 everything of the list can grow except the first two. In cheese spread *Shigella* is out as well. Red bean paste leaves *Listeria* and *Staphylococcus*, and so does caviar, where *Listeria* stands exactly at its line. In the fudge sauce and in the pet food only *Staphylococcus* is left, exactly at its line, with the moulds. Salami and soy sauce leave no bacterium of the list, but moulds. In peanut butter and in dry milk only a few moulds that love dryness are left, and in heather honey as well, near their very end. Thyme honey is below them all.
+*Reading.* In liver sausage with 0.96 everything of the list can grow except the first two. In cheese spread *Shigella* is out as well. Red bean paste leaves *Listeria* and *Staphylococcus*, and so does caviar, where *Listeria* stands exactly at its line. In the fudge sauce and in the pet food only *Staphylococcus* is left, exactly at its line, with the moulds. Salami and soy sauce leave no bacterium of the list, but moulds. In peanut butter and in dry milk only a few moulds that love dryness are left, and in heather honey as well, near their end. Thyme honey is below them all.
 
 *Sorting.* Six foods are in heap 1: salami, soy sauce, peanut butter, dry milk and the two honeys. Six are in heap 2.
 
@@ -54,7 +54,7 @@ Write down before you start: how many of the twelve have so little water activit
 
 *The thirteenth jar.* A good answer has three parts. *Salmonella* does not *grow* at 0.90, but what came in with the nuts can stay alive. *Staphylococcus aureus* grows down to 0.83, so the water does not hold it off. And you do not know if the cream is the same everywhere, how warm it stands and for how long. So the number does not answer the question. The rules of the food office do.
 
-*Moving a line.* With 0.86 the fudge sauce and the pet food go to heap 1. The food did not change. Two of the twelve hang on the third digit of one table. In the United States the line of 0.85 decides which rules a food falls under [@fdawater1984], and it lies between the two values.
+*Moving a line.* With 0.86 the fudge sauce and the pet food go to heap 1. The food did not change. Two of the twelve hang on one number in one table. In the United States the line of 0.85 decides which rules a food falls under [@fdawater1984], and it lies between the two values.
 
 **What your result rules out.** "The more water, the sooner it spoils." Soy sauce has 71 g of water in 100 g and is in heap 1.
 
@@ -69,7 +69,7 @@ Many people have these three ideas, as far as we can tell from what is said in k
 ::: misconception mis:jam-dry-is-empty (A dry food has no water)
 "Rice is dry" means that no water runs out of it. In 100 g of raw rice there are 12 g of water, as many in dry beans, and 16 g in raisins [@usdafdc2025]. The hand feels whether water *leaves*, and it cannot feel whether water is there. @fig:jam-error-dry shows it.
 
-*A better sentence:* in a dry food the water does not leave easily (@def:jam-water-activity).
+*A better sentence:* in a dry food the water does not leave easily (@sec:jam-ask-the-air).
 :::
 
 ::: figure fig:jam-error-dry {fig=e3-01-error-dry width=1}

@@ -40,7 +40,7 @@ This is Raoult's law (@law:mix-raoult). Read it once more, for it says something
 
 Raoult's law is for ideal mixtures, in which a molecule of water does not notice whether its neighbour is water or sugar. Water does notice. A sugar has many OH groups, and each of them can hold a molecule of water by a hydrogen bond. So the water leaves less easily than the count says. How much less was measured for many sugars, and one short formula fits the measurements well.
 
-::: law law:jam-norrish (The equation of Norrish) {evidence=zuorro2021 lean="none: a fitted rule"}
+::: law law:jam-norrish (The equation of Norrish) {lean="none: a fitted rule"}
 In a solution of one sugar in water, the water activity is
 $$ a_\mathrm{w} = x_\mathrm{w}\,\mathrm{e}^{-k_\mathrm{N}(1 - x_\mathrm{w})^2}. $$ {#eq:jam-norrish}
 The constant $k_\mathrm{N}$ is fitted to measurements. It is 6.78 for sucrose, 2.92 for glucose and 2.35 for fructose [@zuorro2021].
@@ -76,7 +76,7 @@ The sum: water gives 5.551 mol. Salt gives $35.9/58.44 = 0.614$ mol, and so 1.22
 $$ x_\mathrm{w} = \frac{5.551}{5.551 + 1.229} = 0.819. $$
 Measured is 0.753 [@kashiwakura2024].
 
-*What this means:* again the count alone is too high, this time by 0.07. Ions hold the water around them, and they hold it firmly. The measured number is worth a place in your head. Whatever you do with table salt and water, you cannot get below 0.75. The salt that you add after this point lies on the ground.
+*What this means:* again the bare count is too high, this time by 0.07. Ions hold the water around them, and they hold it firmly. The measured number is worth a place in your head. Whatever you do with table salt and water, you cannot get below 0.75. The salt that you add after this point lies on the ground.
 :::
 
 ## Foods on one line {#sec:jam-scale}

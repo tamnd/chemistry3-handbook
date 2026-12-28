@@ -23,7 +23,7 @@ So there are two ways to melt a glass of sugar. You can make it warmer than $T_\
 Now you have both halves of the answer. The sorption curve tells how much water comes from the air. The glass curve tells what this water does. Take a sweet of malt sugar in a room at 25 °C.
 
 - In air with 30 percent humidity it holds 5.2 g of water per 100 g of dry sugar. Its $T_\mathrm{g}$ is 31 °C, so it stays a glass.
-- In air with 40 percent it wants 7.2 g. Then its $T_\mathrm{g}$ is 15 °C, and it is a syrup.
+- In air with 40 percent it wants 7.1 g. Then its $T_\mathrm{g}$ is 15 °C, and it is a syrup.
 
 The border lies near 34 percent. This is dry air. In most rooms in summer it is damper. What saves the sweet for a time is that the water comes in only from the outside. The skin turns to syrup first, a thin layer, and this layer sticks to your fingers and to the paper (@fig:jam-sticky). The inside is still hard. The makers of sweets use a mixture of sugars, and long chains among them raise the $T_\mathrm{g}$. And they wrap each sweet in its own film, against the air.
 
