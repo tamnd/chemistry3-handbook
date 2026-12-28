@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
-<!-- figure t4-14-rings-on-a-map from figs/T4/t4-14-rings-on-a-map.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-rings-on-a-map", "source": "figs/T4/t4-14-rings-on-a-map.py", "function": "views", "labels": [], "sha256": "9c4fe71f48139362d1777c79362dc4e119b46dc467ca1bdad1899f256cf50c06", "kind": "map", "alt": "A map of an invented town with a plant in the middle of three rings. The inner zone ends at 500 metres and has no homes. The middle zone ends at 1,000 metres and has a few homes and no school. The outer zone ends at 2,000 metres. It has homes, a school and a plan for an alarm. A river runs on the right."}</metadata>
+<!-- figure t4-14-rings-on-a-map from figs/T4/t4-14-rings-on-a-map.py, function views; fig:rtk-rings-on-a-map -->
+<metadata id="m3-figure">{"name": "t4-14-rings-on-a-map", "source": "figs/T4/t4-14-rings-on-a-map.py", "function": "views", "labels": ["fig:rtk-rings-on-a-map"], "sha256": "9c4fe71f48139362d1777c79362dc4e119b46dc467ca1bdad1899f256cf50c06", "kind": "map", "alt": "A map of an invented town with a plant in the middle of three rings. The inner zone ends at 500 metres and has no homes. The middle zone ends at 1,000 metres and has a few homes and no school. The outer zone ends at 2,000 metres. It has homes, a school and a plan for an alarm. A river runs on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

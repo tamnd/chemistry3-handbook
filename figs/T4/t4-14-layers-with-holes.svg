@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t4-14-layers-with-holes from figs/T4/t4-14-layers-with-holes.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-layers-with-holes", "source": "figs/T4/t4-14-layers-with-holes.py", "function": "views", "labels": [], "sha256": "97b496fd54a81e16aac9cc915d5ad67b4a1dcd6438a13ee528a73cbcf013cbc1", "kind": "drawing", "alt": "Five upright slices stand behind each other: less in store, walls and pipes, alarms and gauges, people and rules, a plan for the town. Each slice has some holes. One straight arrow finds a hole in every slice and reaches a house on the right."}</metadata>
+<!-- figure t4-14-layers-with-holes from figs/T4/t4-14-layers-with-holes.py, function views; fig:rtk-layers-with-holes -->
+<metadata id="m3-figure">{"name": "t4-14-layers-with-holes", "source": "figs/T4/t4-14-layers-with-holes.py", "function": "views", "labels": ["fig:rtk-layers-with-holes"], "sha256": "97b496fd54a81e16aac9cc915d5ad67b4a1dcd6438a13ee528a73cbcf013cbc1", "kind": "drawing", "alt": "Five upright slices stand behind each other: less in store, walls and pipes, alarms and gauges, people and rules, a plan for the town. Each slice has some holes. One straight arrow finds a hole in every slice and reaches a house on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure t4-14-not-one-cause from figs/T4/t4-14-not-one-cause.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-not-one-cause", "source": "figs/T4/t4-14-not-one-cause.py", "function": "views", "labels": [], "sha256": "f1aa4e557f91292111a3bbb9db5e7f91a3eea60b95fa1287de14178bd059ee1e", "kind": "drawing", "alt": "A tree that is read from the left to the right. The post of the works engineer was empty, so nobody asked for a calculation, so a pipe was fitted that nobody had checked. To start again soon came first, so there was no test, and the same pipe failed. The control room stood inside the plant, so many people were near. All arrows end at the accident of 1 June 1974."}</metadata>
+<!-- figure t4-14-not-one-cause from figs/T4/t4-14-not-one-cause.py, function views; fig:rtk-not-one-cause -->
+<metadata id="m3-figure">{"name": "t4-14-not-one-cause", "source": "figs/T4/t4-14-not-one-cause.py", "function": "views", "labels": ["fig:rtk-not-one-cause"], "sha256": "f1aa4e557f91292111a3bbb9db5e7f91a3eea60b95fa1287de14178bd059ee1e", "kind": "drawing", "alt": "A tree that is read from the left to the right. The post of the works engineer was empty, so nobody asked for a calculation, so a pipe was fitted that nobody had checked. To start again soon came first, so there was no test, and the same pipe failed. The control room stood inside the plant, so many people were near. All arrows end at the accident of 1 June 1974."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

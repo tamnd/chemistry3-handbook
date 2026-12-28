@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t4-14-who-had-the-choice from figs/T4/t4-14-who-had-the-choice.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-who-had-the-choice", "source": "figs/T4/t4-14-who-had-the-choice.py", "function": "views", "labels": [], "sha256": "7b2c4535ab3f0a9465c21b1b45443aa04b60ced6395abbd58677be48c633a027", "kind": "drawing", "alt": "Two rows of three pictures. In the upper row a house stands alone, then a plant is planned beside it, then the plant stands there and nobody wants to buy the house. In the lower row a plant stands alone, then cheap houses are built beside it, then a family with little money moves in."}</metadata>
+<!-- figure t4-14-who-had-the-choice from figs/T4/t4-14-who-had-the-choice.py, function views; fig:rtk-who-had-the-choice -->
+<metadata id="m3-figure">{"name": "t4-14-who-had-the-choice", "source": "figs/T4/t4-14-who-had-the-choice.py", "function": "views", "labels": ["fig:rtk-who-had-the-choice"], "sha256": "7b2c4535ab3f0a9465c21b1b45443aa04b60ced6395abbd58677be48c633a027", "kind": "drawing", "alt": "Two rows of three pictures. In the upper row a house stands alone, then a plant is planned beside it, then the plant stands there and nobody wants to buy the house. In the lower row a plant stands alone, then cheap houses are built beside it, then a family with little money moves in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

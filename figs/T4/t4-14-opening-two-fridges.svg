@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t4-14-opening-two-fridges from figs/T4/t4-14-opening-two-fridges.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-opening-two-fridges", "source": "figs/T4/t4-14-opening-two-fridges.py", "function": "views", "labels": [], "sha256": "c8e546d6c4eeeac46394a4d402c2fb7896b0d47e4edd3a205c2ab07ce87eec93", "kind": "drawing", "alt": "Two fridges. On the left one hangs a leaflet with three lines: what the siren means, what is stored here, whom to ask. The right one is empty. Beside it lies a newspaper of the day after with the headline: what was in the tank?"}</metadata>
+<!-- figure t4-14-opening-two-fridges from figs/T4/t4-14-opening-two-fridges.py, function views; fig:rtk-opening-two-fridges -->
+<metadata id="m3-figure">{"name": "t4-14-opening-two-fridges", "source": "figs/T4/t4-14-opening-two-fridges.py", "function": "views", "labels": ["fig:rtk-opening-two-fridges"], "sha256": "c8e546d6c4eeeac46394a4d402c2fb7896b0d47e4edd3a205c2ab07ce87eec93", "kind": "drawing", "alt": "Two fridges. On the left one hangs a leaflet with three lines: what the siren means, what is stored here, whom to ask. The right one is empty. Beside it lies a newspaper of the day after with the headline: what was in the tank?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

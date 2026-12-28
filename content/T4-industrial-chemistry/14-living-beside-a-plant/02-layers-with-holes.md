@@ -31,7 +31,7 @@ No layer is perfect. A gauge drifts, a person gets tired, a siren is heard by no
 
 $$ P = 0.1\times0.1\times0.1\times0.1 = 0.0001 . $$ {#eq:rtk-independent}
 
-One danger in ten thousand gets through. Four poor layers make one very good wall.
+One danger in ten thousand gets through. Four poor layers make one good wall.
 
 Now let there be a common cause. In 1 case of 100 one single event takes all four layers away, for instance a cut in the budget or a night without power. The other 99 cases are as before.
 
@@ -83,7 +83,7 @@ So 1 in 10. This is the solution of the question from the beginning. For twenty 
 
 *Another list.* The same study has 39 accidents when those without deaths are counted too. That is 0.36 a year, and ten quiet years have a chance of 2.6 percent.
 
-*Look back.* Ten quiet years come about once in ten tries by luck alone. They are no proof of safety, and they are no proof against it. Twenty quiet years begin to say something. And the answer depends on what you count, so a claim about quiet years must say which list it uses.
+*Look back.* Ten quiet years come about once in ten tries by luck. They are no proof of safety, and they are no proof against it. Twenty quiet years begin to say something. And the answer depends on what you count, so a claim about quiet years must say which list it uses.
 :::
 
 The study itself looked for a change over the hundred years and found no sign of one [@sin2026]. With so few accidents a small change could hide in the scatter.

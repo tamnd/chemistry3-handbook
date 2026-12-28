@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.92pt" height="147.67pt" viewBox="0 0 364.92 147.67">
-<!-- figure t4-14-one-line-of-a-record from figs/T4/t4-14-one-line-of-a-record.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-one-line-of-a-record", "source": "figs/T4/t4-14-one-line-of-a-record.py", "function": "views", "labels": [], "sha256": "e6341f9336da561402975de94230e7986b1bb6888350eda4c28abe08c2c9957b", "kind": "drawing", "alt": "One line with six fields: Riverside county, 2024, ammonia, 3.1 tonnes to the air, 0 tonnes to the water, estimated. Below each field stands what it says: a county and not a house, a sum and not a day, a name that one can look up, not where it went, zero or too little, computed and not measured."}</metadata>
+<!-- figure t4-14-one-line-of-a-record from figs/T4/t4-14-one-line-of-a-record.py, function views; fig:rtk-one-line-of-a-record -->
+<metadata id="m3-figure">{"name": "t4-14-one-line-of-a-record", "source": "figs/T4/t4-14-one-line-of-a-record.py", "function": "views", "labels": ["fig:rtk-one-line-of-a-record"], "sha256": "e6341f9336da561402975de94230e7986b1bb6888350eda4c28abe08c2c9957b", "kind": "drawing", "alt": "One line with six fields: Riverside county, 2024, ammonia, 3.1 tonnes to the air, 0 tonnes to the water, estimated. Below each field stands what it says: a county and not a house, a sum and not a day, a name that one can look up, not where it went, zero or too little, computed and not measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

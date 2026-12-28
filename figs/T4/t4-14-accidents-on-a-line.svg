@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure t4-14-accidents-on-a-line from figs/T4/t4-14-accidents-on-a-line.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-accidents-on-a-line", "source": "figs/T4/t4-14-accidents-on-a-line.py", "function": "views", "labels": [], "sha256": "db67a6dbe659598b0e696fb3028b586b8f944888fdcbd0fdfc41559365699914", "kind": "drawing", "alt": "A line of years from 1921 to 2020 with 20 marks. There are three in the 1920s, none in the 1930s, three in the 1940s, one in each of the next three decades, none from 1981 to 1990, and eleven after 1990. Oppau 1921, Texas City 1947, Toulouse 2001 and Beirut 2020 have names."}</metadata>
+<!-- figure t4-14-accidents-on-a-line from figs/T4/t4-14-accidents-on-a-line.py, function views; fig:rtk-accidents-on-a-line -->
+<metadata id="m3-figure">{"name": "t4-14-accidents-on-a-line", "source": "figs/T4/t4-14-accidents-on-a-line.py", "function": "views", "labels": ["fig:rtk-accidents-on-a-line"], "sha256": "db67a6dbe659598b0e696fb3028b586b8f944888fdcbd0fdfc41559365699914", "kind": "drawing", "alt": "A line of years from 1921 to 2020 with 20 marks. There are three in the 1920s, none in the 1930s, three in the 1940s, one in each of the next three decades, none from 1981 to 1990, and eleven after 1990. Oppau 1921, Texas City 1947, Toulouse 2001 and Beirut 2020 have names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

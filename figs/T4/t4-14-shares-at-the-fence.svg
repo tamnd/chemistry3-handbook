@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t4-14-shares-at-the-fence from figs/T4/t4-14-shares-at-the-fence.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-shares-at-the-fence", "source": "figs/T4/t4-14-shares-at-the-fence.py", "function": "views", "labels": [], "sha256": "87ca0e920d69baa02e702202ab77829d8a1f21f51683bac3e355ce5f3be08309", "kind": "graph", "alt": "Two groups of three bars in percent. Black people have 17.4 percent of the exposure to what the plants release, 10.8 percent of the jobs and 6.9 percent of the better paid jobs. Hispanic people have 15.0, 9.8 and 6.8 percent."}</metadata>
+<!-- figure t4-14-shares-at-the-fence from figs/T4/t4-14-shares-at-the-fence.py, function views; fig:rtk-shares-at-the-fence -->
+<metadata id="m3-figure">{"name": "t4-14-shares-at-the-fence", "source": "figs/T4/t4-14-shares-at-the-fence.py", "function": "views", "labels": ["fig:rtk-shares-at-the-fence"], "sha256": "87ca0e920d69baa02e702202ab77829d8a1f21f51683bac3e355ce5f3be08309", "kind": "graph", "alt": "Two groups of three bars in percent. Black people have 17.4 percent of the exposure to what the plants release, 10.8 percent of the jobs and 6.9 percent of the better paid jobs. Hispanic people have 15.0, 9.8 and 6.8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

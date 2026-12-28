@@ -2,7 +2,7 @@
 title: The right to know
 ---
 
-In all four places somebody near the danger did not know of it. After some of these accidents a law was made against just this hole. How does such a law look? And what does a neighbour really see in it?
+In all four places somebody near the danger did not know of it. After some of these accidents a law was made against just this hole. How does such a law look? And what does a neighbour see in it?
 
 ## A law after each accident {#sec:rtk-law-after}
 

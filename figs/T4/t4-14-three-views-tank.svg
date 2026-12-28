@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t4-14-three-views-tank from figs/T4/t4-14-three-views-tank.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-three-views-tank", "source": "figs/T4/t4-14-three-views-tank.py", "function": "views", "labels": [], "sha256": "53594c3214aef302f3311799fbbef82dafea1198e601b7682d42346e48cc975d", "kind": "three-views", "alt": "Three views of a tank with ammonia. What you see: a tank and a hall behind a fence, and a house in front. What the molecules do: a few ammonia molecules between many molecules of nitrogen and oxygen. What the record says: one line with the substance, the year, and 3.1 tonnes to the air, estimated."}</metadata>
+<!-- figure t4-14-three-views-tank from figs/T4/t4-14-three-views-tank.py, function views; fig:rtk-three-views-tank -->
+<metadata id="m3-figure">{"name": "t4-14-three-views-tank", "source": "figs/T4/t4-14-three-views-tank.py", "function": "views", "labels": ["fig:rtk-three-views-tank"], "sha256": "53594c3214aef302f3311799fbbef82dafea1198e601b7682d42346e48cc975d", "kind": "three-views", "alt": "Three views of a tank with ammonia. What you see: a tank and a hall behind a fence, and a house in front. What the molecules do: a few ammonia molecules between many molecules of nitrogen and oxygen. What the record says: one line with the substance, the year, and 3.1 tonnes to the air, estimated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.66pt" height="181.97pt" viewBox="0 0 365.66 181.97">
-<!-- figure t4-14-pipe-that-was-a-patch from figs/T4/t4-14-pipe-that-was-a-patch.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-pipe-that-was-a-patch", "source": "figs/T4/t4-14-pipe-that-was-a-patch.py", "function": "views", "labels": [], "sha256": "87ef4bb21849291bb3fe22da342038c43a76c4e19c960237f75de60d198fe6e2", "kind": "drawing", "alt": "Six vessels stand in a row, each a little lower than the one before. The fifth is missing, and a bent pipe goes over the gap. Three questions stand beside it: a drawing, only with chalk on the floor; a calculation, none; a full test before the start, none."}</metadata>
+<!-- figure t4-14-pipe-that-was-a-patch from figs/T4/t4-14-pipe-that-was-a-patch.py, function views; fig:rtk-pipe-that-was-a-patch -->
+<metadata id="m3-figure">{"name": "t4-14-pipe-that-was-a-patch", "source": "figs/T4/t4-14-pipe-that-was-a-patch.py", "function": "views", "labels": ["fig:rtk-pipe-that-was-a-patch"], "sha256": "87ef4bb21849291bb3fe22da342038c43a76c4e19c960237f75de60d198fe6e2", "kind": "drawing", "alt": "Six vessels stand in a row, each a little lower than the one before. The fifth is missing, and a bent pipe goes over the gap. Three questions stand beside it: a drawing, only with chalk on the floor; a calculation, none; a full test before the start, none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

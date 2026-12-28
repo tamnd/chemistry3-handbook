@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
-<!-- figure t4-14-law-after-accident from figs/T4/t4-14-law-after-accident.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-law-after-accident", "source": "figs/T4/t4-14-law-after-accident.py", "function": "views", "labels": [], "sha256": "cf722da3f361ebf06d88ae3afc224d66e91372e5bbb75a495709d0e0b9b54325", "kind": "drawing", "alt": "A line of years from 1970 to 2020. Flixborough 1974 and Seveso 1976 stand before the directive of the European Community of 1982. Bhopal 1984 and Institute 1985 stand before the right-to-know act of the United States of 1986. West 2013 stands before a law of Texas of 2015."}</metadata>
+<!-- figure t4-14-law-after-accident from figs/T4/t4-14-law-after-accident.py, function views; fig:rtk-law-after-accident -->
+<metadata id="m3-figure">{"name": "t4-14-law-after-accident", "source": "figs/T4/t4-14-law-after-accident.py", "function": "views", "labels": ["fig:rtk-law-after-accident"], "sha256": "cf722da3f361ebf06d88ae3afc224d66e91372e5bbb75a495709d0e0b9b54325", "kind": "drawing", "alt": "A line of years from 1970 to 2020. Flixborough 1974 and Seveso 1976 stand before the directive of the European Community of 1982. Bhopal 1984 and Institute 1985 stand before the right-to-know act of the United States of 1986. West 2013 stands before a law of Texas of 2015."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

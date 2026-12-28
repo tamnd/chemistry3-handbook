@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.23pt" height="212.67pt" viewBox="0 0 365.23 212.67">
-<!-- figure t4-14-hundred-towns from figs/T4/t4-14-hundred-towns.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-hundred-towns", "source": "figs/T4/t4-14-hundred-towns.py", "function": "views", "labels": [], "sha256": "2d5bc535eb591c308973d60e22408f22cbafb722b96da4c79304a41893b472b8", "kind": "graph", "alt": "Left, a hundred squares in ten rows, each with the number of cases in one town. Seven squares with 9 or more are red. No plant stands anywhere. Right, bars with the number of towns that have 0, 1, 2 cases and so on up to 12, the highest at 3 to 5."}</metadata>
+<!-- figure t4-14-hundred-towns from figs/T4/t4-14-hundred-towns.py, function views; fig:rtk-hundred-towns -->
+<metadata id="m3-figure">{"name": "t4-14-hundred-towns", "source": "figs/T4/t4-14-hundred-towns.py", "function": "views", "labels": ["fig:rtk-hundred-towns"], "sha256": "2d5bc535eb591c308973d60e22408f22cbafb722b96da4c79304a41893b472b8", "kind": "graph", "alt": "Left, a hundred squares in ten rows, each with the number of cases in one town. Seven squares with 9 or more are red. No plant stands anywhere. Right, bars with the number of towns that have 0, 1, 2 cases and so on up to 12, the highest at 3 to 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

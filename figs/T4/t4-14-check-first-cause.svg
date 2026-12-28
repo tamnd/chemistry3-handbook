@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure t4-14-check-first-cause from figs/T4/t4-14-check-first-cause.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-check-first-cause", "source": "figs/T4/t4-14-check-first-cause.py", "function": "views", "labels": [], "sha256": "3ede0dff8d4bc25985ea188b82ec79c50bbb9ed58094aa1b5c7e1141ae2ea9b3", "kind": "drawing", "alt": "An invented report with six lines. In March the alarm is switched off because it rang too often. In May the workshop for hoses is closed. In July a hose is two years past its date. In August the door to the yard is locked. On 3 September a worker drives a fork lift against the hose. Three people reach the open air late."}</metadata>
+<!-- figure t4-14-check-first-cause from figs/T4/t4-14-check-first-cause.py, function views; fig:rtk-check-first-cause -->
+<metadata id="m3-figure">{"name": "t4-14-check-first-cause", "source": "figs/T4/t4-14-check-first-cause.py", "function": "views", "labels": ["fig:rtk-check-first-cause"], "sha256": "3ede0dff8d4bc25985ea188b82ec79c50bbb9ed58094aa1b5c7e1141ae2ea9b3", "kind": "drawing", "alt": "An invented report with six lines. In March the alarm is switched off because it rang too often. In May the workshop for hoses is closed. In July a hose is two years past its date. In August the door to the yard is locked. On 3 September a worker drives a fork lift against the hose. Three people reach the open air late."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

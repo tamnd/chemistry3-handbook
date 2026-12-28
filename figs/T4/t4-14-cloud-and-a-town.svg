@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.62pt" height="205.78pt" viewBox="0 0 359.62 205.78">
-<!-- figure t4-14-cloud-and-a-town from figs/T4/t4-14-cloud-and-a-town.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-cloud-and-a-town", "source": "figs/T4/t4-14-cloud-and-a-town.py", "function": "views", "labels": [], "sha256": "e5f236f55fdc56233d37d14b5c93bbbb484ac5ef2c05f0b1e644488ae1144625", "kind": "map", "alt": "Left, three zones beside a plant, drawn without a scale. Zone A has 736 residents, zone B 4,737 and zone R 31,800. Right, a line of days: day 0 the cloud, about a week later a public statement, day 15 the first people leave."}</metadata>
+<!-- figure t4-14-cloud-and-a-town from figs/T4/t4-14-cloud-and-a-town.py, function views; fig:rtk-cloud-and-a-town -->
+<metadata id="m3-figure">{"name": "t4-14-cloud-and-a-town", "source": "figs/T4/t4-14-cloud-and-a-town.py", "function": "views", "labels": ["fig:rtk-cloud-and-a-town"], "sha256": "e5f236f55fdc56233d37d14b5c93bbbb484ac5ef2c05f0b1e644488ae1144625", "kind": "map", "alt": "Left, three zones beside a plant, drawn without a scale. Zone A has 736 residents, zone B 4,737 and zone R 31,800. Right, a line of days: day 0 the cloud, about a week later a public statement, day 15 the first people leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

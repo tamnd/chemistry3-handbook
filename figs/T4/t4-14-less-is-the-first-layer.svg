@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t4-14-less-is-the-first-layer from figs/T4/t4-14-less-is-the-first-layer.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-less-is-the-first-layer", "source": "figs/T4/t4-14-less-is-the-first-layer.py", "function": "views", "labels": [], "sha256": "0979a4cfd5ddc078a6b45c991de5957506465b63922fae37c6303cc37d65e238", "kind": "drawing", "alt": "Three panels. Store less: a small tank in place of a large one. Store it further away: the tank stands far from the house. Use something else: a tank with a poisonous gas is crossed out, and a drum with a salt solution takes its place."}</metadata>
+<!-- figure t4-14-less-is-the-first-layer from figs/T4/t4-14-less-is-the-first-layer.py, function views; fig:rtk-less-is-the-first-layer -->
+<metadata id="m3-figure">{"name": "t4-14-less-is-the-first-layer", "source": "figs/T4/t4-14-less-is-the-first-layer.py", "function": "views", "labels": ["fig:rtk-less-is-the-first-layer"], "sha256": "0979a4cfd5ddc078a6b45c991de5957506465b63922fae37c6303cc37d65e238", "kind": "drawing", "alt": "Three panels. Store less: a small tank in place of a large one. Store it further away: the tank stands far from the house. Use something else: a tank with a poisonous gas is crossed out, and a drum with a salt solution takes its place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

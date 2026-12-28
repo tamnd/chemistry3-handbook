@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure t4-14-check-which-layer from figs/T4/t4-14-check-which-layer.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-check-which-layer", "source": "figs/T4/t4-14-check-which-layer.py", "function": "views", "labels": [], "sha256": "d73428bdfaecdd89bb56b18366996577cc646e77092d689918578c173603256b", "kind": "drawing", "alt": "A table with five measures and an empty column for the layer. The siren of the town is tried out once a month. Only one lorry load is kept in the yard. A wall round the tank keeps in what leaks. Two people read each gauge and sign the sheet. A detector switches a light on at the gate."}</metadata>
+<!-- figure t4-14-check-which-layer from figs/T4/t4-14-check-which-layer.py, function views; fig:rtk-check-which-layer -->
+<metadata id="m3-figure">{"name": "t4-14-check-which-layer", "source": "figs/T4/t4-14-check-which-layer.py", "function": "views", "labels": ["fig:rtk-check-which-layer"], "sha256": "d73428bdfaecdd89bb56b18366996577cc646e77092d689918578c173603256b", "kind": "drawing", "alt": "A table with five measures and an empty column for the layer. The siren of the town is tried out once a month. Only one lorry load is kept in the yard. A wall round the tank keeps in what leaks. Two people read each gauge and sign the sheet. A detector switches a light on at the gate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

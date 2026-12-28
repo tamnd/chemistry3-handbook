@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
-<!-- figure t4-14-town-that-grew from figs/T4/t4-14-town-that-grew.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-town-that-grew", "source": "figs/T4/t4-14-town-that-grew.py", "function": "views", "labels": [], "sha256": "f5319cfd7a436db3936d168129854d51a514efb26f8ccf6c1aeac87b2d8f3249", "kind": "map", "alt": "Three maps of the same invented place. In 1950 the plant stands alone and a village lies far to the left. In 1980 rows of houses reach half of the way. In 2020 houses stand on all sides of the fence and a school stands beside it."}</metadata>
+<!-- figure t4-14-town-that-grew from figs/T4/t4-14-town-that-grew.py, function views; fig:rtk-town-that-grew -->
+<metadata id="m3-figure">{"name": "t4-14-town-that-grew", "source": "figs/T4/t4-14-town-that-grew.py", "function": "views", "labels": ["fig:rtk-town-that-grew"], "sha256": "f5319cfd7a436db3936d168129854d51a514efb26f8ccf6c1aeac87b2d8f3249", "kind": "map", "alt": "Three maps of the same invented place. In 1950 the plant stands alone and a village lies far to the left. In 1980 rows of houses reach half of the way. In 2020 houses stand on all sides of the fence and a school stands beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

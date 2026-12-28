@@ -1196,13 +1196,13 @@
   term:
     en: land-use planning around a plant
     vi: quy hoạch sử dụng đất quanh nhà máy
-  home: T4/14-living-beside-a-plant
+  home: T4/14-living-beside-a-plant/03-how-far-is-far-enough
   prerequisites: [hazard, risk]
 - id: right-to-know
   term:
     en: right to know
     vi: quyền được biết
-  home: T4/14-living-beside-a-plant
+  home: T4/14-living-beside-a-plant/04-the-right-to-know
   prerequisites: [risk, exposure]
 - id: fence-line-community
   term:
@@ -1210,5 +1210,5 @@
     vi: cộng đồng sát hàng rào nhà máy
   forms:
     en: [fence-line communities]
-  home: T4/14-living-beside-a-plant
+  home: T4/14-living-beside-a-plant/05-who-lives-at-the-fence
   prerequisites: [right-to-know, exposure]

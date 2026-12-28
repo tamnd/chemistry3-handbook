@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-14-turn-the-layers from figs/T4/t4-14-turn-the-layers.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-turn-the-layers", "source": "figs/T4/t4-14-turn-the-layers.py", "function": "views", "labels": [], "sha256": "15f9b674fdfea666a9e151712562815183627904628dc980327097f3c00e6bf6", "kind": "drawing", "alt": "The five slices again in two rows. In the upper row the line finds a hole in each slice and arrives at the house. In the lower row the hole of the third slice is closed. The line ends there, although the holes of the other four are still open."}</metadata>
+<!-- figure t4-14-turn-the-layers from figs/T4/t4-14-turn-the-layers.py, function views; fig:rtk-turn-the-layers -->
+<metadata id="m3-figure">{"name": "t4-14-turn-the-layers", "source": "figs/T4/t4-14-turn-the-layers.py", "function": "views", "labels": ["fig:rtk-turn-the-layers"], "sha256": "15f9b674fdfea666a9e151712562815183627904628dc980327097f3c00e6bf6", "kind": "drawing", "alt": "The five slices again in two rows. In the upper row the line finds a hole in each slice and arrives at the house. In the lower row the hole of the third slice is closed. The line ends there, although the holes of the other four are still open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

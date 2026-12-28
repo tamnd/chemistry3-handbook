@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t4-14-five-systems-off from figs/T4/t4-14-five-systems-off.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-five-systems-off", "source": "figs/T4/t4-14-five-systems-off.py", "function": "views", "labels": [], "sha256": "88a05841f5c7f8142eff8df9c4b4eec7c5e5e0df6697de8e8012e7fbec71d69d", "kind": "drawing", "alt": "A table with five rows. The gauges were not reliable. The cooling of the tank was switched off. The washer for the gas was shut down for repair. The flare was not in working order. The siren of the town was turned off after a short time."}</metadata>
+<!-- figure t4-14-five-systems-off from figs/T4/t4-14-five-systems-off.py, function views; fig:rtk-five-systems-off -->
+<metadata id="m3-figure">{"name": "t4-14-five-systems-off", "source": "figs/T4/t4-14-five-systems-off.py", "function": "views", "labels": ["fig:rtk-five-systems-off"], "sha256": "88a05841f5c7f8142eff8df9c4b4eec7c5e5e0df6697de8e8012e7fbec71d69d", "kind": "drawing", "alt": "A table with five rows. The gauges were not reliable. The cooling of the tank was switched off. The washer for the gas was shut down for repair. The flare was not in working order. The siren of the town was turned off after a short time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

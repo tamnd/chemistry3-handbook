@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t4-14-error-human-error from figs/T4/t4-14-error-human-error.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-error-human-error", "source": "figs/T4/t4-14-error-human-error.py", "function": "views", "labels": [], "sha256": "0657dd9291f654cd4b56027d2ca534f93b43740fe37fb5fa0074fc3f7df822b3", "kind": "drawing", "alt": "Left the idea: one arrow goes from a person to a bang. Right what reports find: behind the same person stand four open doors, the alarm was off, nobody had been trained, the part was old, the plan for the town was missing. All of them lead to the bang."}</metadata>
+<!-- figure t4-14-error-human-error from figs/T4/t4-14-error-human-error.py, function views; fig:rtk-error-human-error -->
+<metadata id="m3-figure">{"name": "t4-14-error-human-error", "source": "figs/T4/t4-14-error-human-error.py", "function": "views", "labels": ["fig:rtk-error-human-error"], "sha256": "0657dd9291f654cd4b56027d2ca534f93b43740fe37fb5fa0074fc3f7df822b3", "kind": "drawing", "alt": "Left the idea: one arrow goes from a person to a bang. Right what reports find: behind the same person stand four open doors, the alarm was off, nobody had been trained, the part was old, the plan for the town was missing. All of them lead to the bang."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

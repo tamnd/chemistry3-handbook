@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
-<!-- figure t4-14-check-read-the-record from figs/T4/t4-14-check-read-the-record.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-check-read-the-record", "source": "figs/T4/t4-14-check-read-the-record.py", "function": "views", "labels": [], "sha256": "0228c9726a6830e5cabee64e9ba1aacdecc7200365112637a58f9024dc715fd9", "kind": "drawing", "alt": "A table with three invented plants. Plant 1 reports methanol, 42 tonnes to the air, 1.2 to the water, 43.2 on site in all, estimated. Plant 2 reports ammonia, 6 tonnes to the air, none to the water, 6 in all, measured. Plant 3 reports lead, 0.02 tonnes to the air, 0.01 to the water, 118 on site in all, estimated."}</metadata>
+<!-- figure t4-14-check-read-the-record from figs/T4/t4-14-check-read-the-record.py, function views; fig:rtk-check-read-the-record -->
+<metadata id="m3-figure">{"name": "t4-14-check-read-the-record", "source": "figs/T4/t4-14-check-read-the-record.py", "function": "views", "labels": ["fig:rtk-check-read-the-record"], "sha256": "0228c9726a6830e5cabee64e9ba1aacdecc7200365112637a58f9024dc715fd9", "kind": "drawing", "alt": "A table with three invented plants. Plant 1 reports methanol, 42 tonnes to the air, 1.2 to the water, 43.2 on site in all, estimated. Plant 2 reports ammonia, 6 tonnes to the air, none to the water, 6 in all, measured. Plant 3 reports lead, 0.02 tonnes to the air, 0.01 to the water, 118 on site in all, estimated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

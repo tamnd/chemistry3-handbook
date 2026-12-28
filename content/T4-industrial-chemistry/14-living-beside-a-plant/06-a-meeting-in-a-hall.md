@@ -27,7 +27,7 @@ The table has a use before the meeting. Whoever sits in the fourth column should
 
 In a hall sentences of three kinds fly through the air together. "The tank holds ammonia" can be checked. "An accident will never happen" is a guess, dressed as a fact. "Our children matter more than your taxes" is a wish about what should count, and no measurement can prove it wrong.
 
-It helps to ask of each sentence: *could somebody look this up tomorrow?* If yes, write down who does it, and stop arguing about it. If no, then it is what the meeting is really about. Volume E2 does the same with one number and a limit (@sec:jdg-meeting).
+It helps to ask of each sentence: *could somebody look this up tomorrow?* If yes, write down who does it, and stop arguing about it. If no, then it is what the meeting is about. Volume E2 does the same with one number and a limit (@sec:jdg-meeting).
 
 Fear has its place here as well. People ask more about a danger that they did not choose, that they cannot see, and that can hit many at once (@sec:jdg-dread). A tank behind a fence is all three. To answer "driving a car is more dangerous" is true for many tanks, and it does not answer the question. The question was: *who decided this, and did anybody ask me?*
 

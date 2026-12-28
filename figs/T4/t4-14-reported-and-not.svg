@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t4-14-reported-and-not from figs/T4/t4-14-reported-and-not.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-reported-and-not", "source": "figs/T4/t4-14-reported-and-not.py", "function": "views", "labels": [], "sha256": "5a0922fe459f6fa549aad881b0fe89c00f5c6f2d50279160072ad6f1a40d23f3", "kind": "drawing", "alt": "Two lists. In the record: substances on a list, tonnes in one year, to the air, the water and the ground, plants above a certain size, what the plant says itself. Not in the record: substances that are not on the list, the worst hour of the year, how much reached a person, small plants, cars, farms and stoves, how much lies in the tank."}</metadata>
+<!-- figure t4-14-reported-and-not from figs/T4/t4-14-reported-and-not.py, function views; fig:rtk-reported-and-not -->
+<metadata id="m3-figure">{"name": "t4-14-reported-and-not", "source": "figs/T4/t4-14-reported-and-not.py", "function": "views", "labels": ["fig:rtk-reported-and-not"], "sha256": "5a0922fe459f6fa549aad881b0fe89c00f5c6f2d50279160072ad6f1a40d23f3", "kind": "drawing", "alt": "Two lists. In the record: substances on a list, tonnes in one year, to the air, the water and the ground, plants above a certain size, what the plant says itself. Not in the record: substances that are not on the list, the worst hour of the year, how much reached a person, small plants, cars, farms and stoves, how much lies in the tank."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

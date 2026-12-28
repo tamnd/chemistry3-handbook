@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.19pt" height="199.97pt" viewBox="0 0 362.19 199.97">
-<!-- figure t4-14-check-where-the-school from figs/T4/t4-14-check-where-the-school.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-check-where-the-school", "source": "figs/T4/t4-14-check-where-the-school.py", "function": "views", "labels": [], "sha256": "7e807000c9a2d74dd4a3359e8571bb7532fa7f2bcb02a28f3819127d9d058ff9", "kind": "map", "alt": "The invented town with a plant and three rings. Place A lies in the middle zone, close to most homes. Place B lies in the outer zone in the northeast, where the wind goes most often. Place C lies in the outer zone in the west, and no river is between it and the homes. A river runs on the right, and an arrow shows the wind from the southwest."}</metadata>
+<!-- figure t4-14-check-where-the-school from figs/T4/t4-14-check-where-the-school.py, function views; fig:rtk-check-where-the-school -->
+<metadata id="m3-figure">{"name": "t4-14-check-where-the-school", "source": "figs/T4/t4-14-check-where-the-school.py", "function": "views", "labels": ["fig:rtk-check-where-the-school"], "sha256": "7e807000c9a2d74dd4a3359e8571bb7532fa7f2bcb02a28f3819127d9d058ff9", "kind": "map", "alt": "The invented town with a plant and three rings. Place A lies in the middle zone, close to most homes. Place B lies in the outer zone in the northeast, where the wind goes most often. Place C lies in the outer zone in the west, and no river is between it and the homes. A river runs on the right, and an arrow shows the wind from the southwest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

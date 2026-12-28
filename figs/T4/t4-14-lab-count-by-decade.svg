@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-14-lab-count-by-decade from figs/T4/t4-14-lab-count-by-decade.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-lab-count-by-decade", "source": "figs/T4/t4-14-lab-count-by-decade.py", "function": "views", "labels": [], "sha256": "afa9ad1927361495345f7e64bf0d028ebb1a2e66dae90663294eadacd11d2970", "kind": "graph", "alt": "Left, accidents in the ten decades from 1921 to 2020: 3, 0, 3, 1, 1, 1, 0, 3, 5, 3. Right, how many decades had 0, 1, 2, 3, 4 and 5 accidents: 2, 3, 0, 4, 0, 1. Dots show what the rule for rare events expects with the mean of 2: 1.4, 2.7, 2.7, 1.8, 0.9, 0.4."}</metadata>
+<!-- figure t4-14-lab-count-by-decade from figs/T4/t4-14-lab-count-by-decade.py, function views; fig:rtk-lab-count-by-decade -->
+<metadata id="m3-figure">{"name": "t4-14-lab-count-by-decade", "source": "figs/T4/t4-14-lab-count-by-decade.py", "function": "views", "labels": ["fig:rtk-lab-count-by-decade"], "sha256": "afa9ad1927361495345f7e64bf0d028ebb1a2e66dae90663294eadacd11d2970", "kind": "graph", "alt": "Left, accidents in the ten decades from 1921 to 2020: 3, 0, 3, 1, 1, 1, 0, 3, 5, 3. Right, how many decades had 0, 1, 2, 3, 4 and 5 accidents: 2, 3, 0, 4, 0, 1. Dots show what the rule for rare events expects with the mean of 2: 1.4, 2.7, 2.7, 1.8, 0.9, 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

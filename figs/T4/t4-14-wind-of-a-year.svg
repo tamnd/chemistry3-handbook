@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t4-14-wind-of-a-year from figs/T4/t4-14-wind-of-a-year.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-wind-of-a-year", "source": "figs/T4/t4-14-wind-of-a-year.py", "function": "views", "labels": [], "sha256": "d1fbfd644af1b04ebbdb7872fe36e4c71cde69be26307e7a23a0b10f57bcc469", "kind": "drawing", "alt": "Left, a rose of winds with eight petals. The longest points to the southwest with 27 percent of the hours, the shortest to the northeast with 6. Right, the three rings round a plant, equally wide on all sides, with an arrow for the wind that comes most often. Houses to the northeast lie in this wind."}</metadata>
+<!-- figure t4-14-wind-of-a-year from figs/T4/t4-14-wind-of-a-year.py, function views; fig:rtk-wind-of-a-year -->
+<metadata id="m3-figure">{"name": "t4-14-wind-of-a-year", "source": "figs/T4/t4-14-wind-of-a-year.py", "function": "views", "labels": ["fig:rtk-wind-of-a-year"], "sha256": "d1fbfd644af1b04ebbdb7872fe36e4c71cde69be26307e7a23a0b10f57bcc469", "kind": "drawing", "alt": "Left, a rose of winds with eight petals. The longest points to the southwest with 27 percent of the hours, the shortest to the northeast with 6. Right, the three rings round a plant, equally wide on all sides, with an arrow for the wind that comes most often. Houses to the northeast lie in this wind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

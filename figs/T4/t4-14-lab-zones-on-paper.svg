@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
-<!-- figure t4-14-lab-zones-on-paper from figs/T4/t4-14-lab-zones-on-paper.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-14-lab-zones-on-paper", "source": "figs/T4/t4-14-lab-zones-on-paper.py", "function": "views", "labels": [], "sha256": "d5eb4196330a3c90c6ce625a2759b5aaaf0fc274978d54959c7c4cd1a406c678", "kind": "map", "alt": "An empty map of 26 by 14 squares, one square is 250 metres. A plant stands near the middle, a river runs from the north to the south on its right, a road crosses from the west to the east, an old village with eight houses lies in the northwest. Arrows show the wind from the southwest."}</metadata>
+<!-- figure t4-14-lab-zones-on-paper from figs/T4/t4-14-lab-zones-on-paper.py, function views; fig:rtk-lab-zones-on-paper -->
+<metadata id="m3-figure">{"name": "t4-14-lab-zones-on-paper", "source": "figs/T4/t4-14-lab-zones-on-paper.py", "function": "views", "labels": ["fig:rtk-lab-zones-on-paper"], "sha256": "d5eb4196330a3c90c6ce625a2759b5aaaf0fc274978d54959c7c4cd1a406c678", "kind": "map", "alt": "An empty map of 26 by 14 squares, one square is 250 metres. A plant stands near the middle, a river runs from the north to the south on its right, a road crosses from the west to the east, an old village with eight houses lies in the northwest. Arrows show the wind from the southwest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
