@@ -40,6 +40,7 @@ Nhưng có đúng là *chỗ ấy* đầy đến thế không? Hãy cầm thư�
 
 Hãy treo một đầu của en lên kim loại và để mạch quay quanh các liên kết của nó. Nitơ ở đầu kia đi vòng trong một khoảng không lớn hơn phân tử bao nhiêu. Trước hết là ước lượng thô: một phân tử trong quả cầu bán kính 350 pm là
 
+<!-- chb:allow I001 6,022, 1,80 và 9,2 là số thập phân có dấu phẩy, công thức giống hệt bản tiếng Anh -->
 $$c = \frac{1}{N_\mathrm{A}\,\tfrac43\pi r^3} = \frac{1}{6{,}022 \times 10^{23} \times 1{,}80 \times 10^{-25}\ \mathrm{L}} = 9{,}2\ \mathrm{mol/L}$$
 
 <!-- chb:allow N007 computed here from the radius and the constant of Avogadro -->

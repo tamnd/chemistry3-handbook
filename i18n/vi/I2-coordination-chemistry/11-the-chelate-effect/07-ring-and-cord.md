@@ -29,17 +29,17 @@ Bạn cần một tờ giấy, bút chì, một con xúc xắc và hai ô giấy
 
 :::
 
-**Bước 1.** Vẽ một bảng vuông gồm 7 nhân 7 ô. Ghi chữ M, là kim loại, vào ô chính giữa. Vẽ một đường đậm quanh 3 nhân 3 ô ở giữa.
+**Bước 1.** Vẽ một bảng vuông gồm 7 nhân 7 ô. Ghi chữ M, là kim loại, vào ô chính giữa. Tô một nét đậm quanh 3 nhân 3 ô ở giữa.
 
 ::: figure fig:che-ring-cord {fig=i2-11-ring-and-cord width=1}
-Tờ giấy chơi. Tay tự do F được đi khắp bảng. Tay bị buộc T phải ở trong đường đậm, vì sợi dây của nó chỉ dài đến đó. Cả hai bắt đầu ở ô bên phải M.
+Tờ giấy chơi. Tay tự do F được đi khắp bảng. Tay bị buộc T phải ở trong nét đậm, vì sợi dây của nó chỉ dài đến đó. Cả hai bắt đầu ở ô bên phải M.
 :::
 
 **Bước 2.** Đặt cả hai tay lên ô bên phải M.
 
 **Bước 3.** Tung xúc xắc. Cả hai tay đi theo cùng một lần tung: 1 là lên một ô, 2 là sang phải, 3 là xuống, 4 là sang trái. Ra 5 hoặc 6 thì cả hai đứng yên.
 
-**Bước 4.** Tay nào sắp ra khỏi vùng của mình thì đứng yên. Với F, ranh giới là mép bảng. Với T, đó là đường đậm. Hai tay được phép đứng cùng một ô.
+**Bước 4.** Tay nào sắp ra khỏi vùng của mình thì đứng yên. Với F, ranh giới là mép bảng. Với T, đó là nét đậm. Hai tay được phép đứng cùng một ô.
 
 **Bước 5.** Sau *mỗi* lần tung, hãy nhìn cả hai tay, dù chúng có đi hay không. Gạch một vạch cho F nếu F ở trên M, và một vạch cho T nếu T ở trên M.
 
@@ -58,7 +58,7 @@ Tờ giấy chơi. Tay tự do F được đi khắp bảng. Tay bị buộc T p
 
 ## So lại {#sec:che-cord-compare}
 
-Cơ hội của mỗi lần tung thì đã biết, nên không ai phải chơi một nghìn ván. Một chương trình đã đi theo mọi con đường qua 60 lần tung và cộng các cơ hội lại.
+Cơ hội của mỗi lần tung thì đã biết, nên không ai phải chơi một nghìn ván. Một chương trình đã đi theo mọi cách đi qua 60 lần tung và cộng các cơ hội lại.
 
 ::: figure fig:che-game-result {fig=i2-11-game-result width=1}
 Trong 60 lần tung, mỗi tay ở chỗ kim loại bao nhiêu lần, tính chính xác từ các cơ hội của xúc xắc. Chơi thật nhiều ván thì các thanh này sẽ đầy lên như thế.
@@ -76,6 +76,6 @@ Trong 60 lần tung, mỗi tay ở chỗ kim loại bao nhiêu lần, tính chí
 
 ## Thay đổi một điều {#sec:che-cord-change}
 
-Hãy cho sợi dây dài ra. Vẽ đường thứ hai quanh 5 nhân 5 ô ở giữa, và cho T đi xa đến đó. Hãy đoán trước: nó sẽ ở trên M bao nhiêu lần? (Hai mươi lăm ô, nên $60/25 = 2{,}4$, và vì xuất phát cạnh kim loại nên thành 2,8.) So với tay tự do thì một sợi dây dài như vậy còn giúp được nhiều không?
+Hãy cho sợi dây dài ra. Tô nét thứ hai quanh 5 nhân 5 ô ở giữa, và cho T đi xa đến đó. Hãy đoán trước: nó sẽ ở trên M bao nhiêu lần? (Hai mươi lăm ô, nên $60/25 = 2{,}4$, và vì xuất phát cạnh kim loại nên thành 2,8.) So với tay tự do thì một sợi dây dài như vậy còn giúp được nhiều không?
 
 **Bạn kết luận được gì?** Rằng chỉ cần bị buộc là đã có mặt ở đó thường hơn, mà không cần lực nào. Điều bạn không kết luận được là với nickel thì hiệu ứng này lớn bao nhiêu. Muốn biết, bạn cần các hằng số, và @ex:che-first-arm.
