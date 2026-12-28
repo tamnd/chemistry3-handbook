@@ -13,13 +13,13 @@ readout:
     unit: ""
     digits: 0
   - key: places
-    label: {en: "Empty places", vi: "Số chỗ trống"}
+    label: {en: "Empty places", vi: "Số vị trí trống"}
     unit: ""
     digits: 0
 say:
   wait:
     en: "The chain waits. Beside it is an empty place, and a hydrogen atom sits on the second carbon."
-    vi: "Mạch đang chờ. Bên cạnh nó có một chỗ trống, và một nguyên tử hydrogen nằm trên carbon thứ hai."
+    vi: "Mạch đang chờ. Bên cạnh nó có một vị trí trống, và một nguyên tử hydrogen nằm trên carbon thứ hai."
   lean:
     en: "The chain leans. The bond from carbon to hydrogen gives the metal a share of its pair. All four atoms lie in one plane."
     vi: "Mạch nghiêng sang. Liên kết carbon với hydrogen chia cho kim loại một phần cặp electron của nó. Cả bốn nguyên tử nằm trong một mặt phẳng."
@@ -28,7 +28,7 @@ say:
     vi: "Nguyên tử hydrogen đã chuyển sang. Hai nguyên tử carbon giờ có liên kết đôi, và kim loại giữ chúng bằng liên kết đó."
   gone:
     en: "Ethene leaves. The metal has a hydrogen atom where it had a chain, and an empty place is there again. Go back with the slider: the way runs in both directions."
-    vi: "Ethene rời đi. Kim loại có một nguyên tử hydrogen ở nơi trước đây là mạch, và lại có một chỗ trống. Hãy kéo ngược con trượt: con đường này đi được cả hai chiều."
+    vi: "Ethene rời đi. Kim loại có một nguyên tử hydrogen ở nơi trước đây là mạch, và lại có một vị trí trống. Hãy kéo ngược con trượt: con đường này đi được cả hai chiều."
 checks:
   - in: {step: 1}
     out: {count: 16, places: 1, say: wait}

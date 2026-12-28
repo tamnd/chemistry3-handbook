@@ -10117,6 +10117,26 @@ entries:
     home: T4
     source: choice of this project
     note: "the part of the cost that is left after each doubling. No textbook was opened for this term yet"
+  - en: raw material
+    vi: nguyên liệu thô
+    home: T4
+    source: choice of this project
+    note: "what comes out of the ground, the air, the sea or a field; the feedstock of a plant is nguyên liệu đầu vào. No textbook was opened for this term yet"
+  - en: by-product
+    vi: sản phẩm phụ
+    home: T4
+    source: choice of this project
+    note: "from a side reaction, with a buyer; the co-product of the same equation is sản phẩm đồng hành. No textbook was opened for this term yet"
+  - en: naphtha
+    vi: naphtha
+    home: T4
+    source: choice of this project
+    note: "the light liquid part of oil; the word stays as it is. No textbook was opened for this term yet"
+  - en: cracker
+    vi: lò cracking
+    home: T4
+    source: choice of this project
+    note: "the furnace and the plant around it. No textbook was opened for this term yet"
   - en: basis of a crystal
     vi: gốc của tinh thể
     home: M2

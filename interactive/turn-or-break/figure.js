@@ -55,7 +55,7 @@ chbFigure("turn-or-break", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi";
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + text(10, 20, vi ? "xoay" : "turn") + squares(v.step, t) +
-        '<line x1="10" x2="' + (W - 10) + '" y1="214" y2="214" stroke-width="1" ' + ink("stroke", "#6B7280") + "/>" + text(10, 234, vi ? "phá" : "break") + net(v.step, t);
+        '<line x1="10" x2="' + (W - 10) + '" y1="214" y2="214" stroke-width="1" ' + ink("stroke", "#6B7280") + "/>" + text(10, 234, vi ? "phá vỡ" : "break") + net(v.step, t);
     },
   };
 })());

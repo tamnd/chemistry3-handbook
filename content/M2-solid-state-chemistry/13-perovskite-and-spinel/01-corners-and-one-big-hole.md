@@ -18,7 +18,7 @@ And in the middle of the cube? Nothing. There is a room, and it is large. Its wa
 *The question.* What is the radius of the largest ion that fits in the middle of the cube of ReO₃?
 
 *The distance.* The middle of an edge lies $\frac12a$ to the side and $\frac12a$ up, seen from the middle of the cube:
-$$ \sqrt{\left(\tfrac12a\right)^2+\left(\tfrac12a\right)^2} = \frac{a}{\sqrt2} = \frac{\qty{373.4}{pm}}{1.4142} = \qty{264.0}{pm} . $$
+$$ \sqrt{\left(\tfrac12a\right)^2+\left(\tfrac12a\right)^2} = \frac{a}{\sqrt2} = \frac{\qty{373.4}{pm}}{\qty{1.4142}{}} = \qty{264.0}{pm} . $$
 
 *The room.* An oxide ion takes 140 pm of it. So $264.0-140 = 124$ pm are left.
 

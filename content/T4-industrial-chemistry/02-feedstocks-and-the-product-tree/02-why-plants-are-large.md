@@ -22,7 +22,7 @@ People who build plants have compared their bills for a long time. In December 1
 
 What we want here is the cost that *each tonne* has to bear. Divide the cost by the size, and the power changes from 0.6 to $0.6 - 1 = -0.4$:
 
-$$ \frac{\text{cost for each tonne}_2}{\text{cost for each tonne}_1} = \left(\frac{\text{size}_2}{\text{size}_1}\right)^{-0.4}. $$ {#eq:fed-cost-each-tonne}
+$$ \frac{\text{cost for each tonne}_2}{\text{cost for each tonne}_1} = \left(\frac{\text{size}_2}{\text{size}_1}\right)^{-\qty{0.4}{}}. $$ {#eq:fed-cost-each-tonne}
 
 The minus sign says it all: more size, less cost for a tonne.
 

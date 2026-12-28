@@ -14,7 +14,7 @@ A heavy ball on a spring swings more slowly. How much more slowly depends on bot
 **From nothing but the masses.** *A C−H bond has the wavenumber 2,900 cm⁻¹. Where do you expect C−D, if the spring is the same?*
 
 *Solution.* For C−H, $\mu = 12.00 \times 1.008/13.01 = 0.930$. For C−D, $\mu = 12.00 \times 2.014/14.01 = 1.725$. So
-$$\frac{\tilde\nu_\mathrm{D}}{\tilde\nu_\mathrm{H}} = \sqrt{\frac{0.930}{1.725}} = 0.734, \qquad \tilde\nu_\mathrm{D} = 0.734 \times 2{,}900 = 2{,}129\ \text{cm}^{-1}.$$
+$$\frac{\tilde\nu_\mathrm{D}}{\tilde\nu_\mathrm{H}} = \sqrt{\frac{\qty{0.930}{}}{\qty{1.725}{}}} = \qty{0.734}{}, \qquad \tilde\nu_\mathrm{D} = \qty{0.734}{} \times 2{,}900 = 2{,}129\ \text{cm}^{-1}.$$
 
 *Check.* The mass of the hydrogen atom doubles, and $1/\sqrt2 = 0.707$. The carbon atom also moves a little, so the true factor lies a bit nearer to 1. Talks and books often take the round numbers 2,900 and 2,100 [@knowles2005kie], and we do so from here on.
 :::

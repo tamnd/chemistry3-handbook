@@ -12,21 +12,21 @@ readout:
     label: {en: "Turn: links cut", vi: "Xoay: số khớp bị cắt"}
     digits: 0
   - key: cut
-    label: {en: "Break: bonds cut", vi: "Phá: số liên kết bị cắt"}
+    label: {en: "Break: bonds cut", vi: "Phá vỡ: số liên kết bị cắt"}
     digits: 0
   - key: made
-    label: {en: "Break: bonds made", vi: "Phá: số liên kết mới"}
+    label: {en: "Break: bonds made", vi: "Phá vỡ: số liên kết mới"}
     digits: 0
 say:
   cold:
     en: "Two solids in their cold form. Above, squares that lean and hang together at their corners. Below, atoms with four neighbours each."
-    vi: "Hai chất rắn ở dạng lạnh. Ở trên, các hình vuông nằm nghiêng và nối với nhau ở góc. Ở dưới, mỗi nguyên tử có bốn nguyên tử bên cạnh."
+    vi: "Hai chất rắn ở dạng lạnh. Ở trên, các hình vuông nghiêng và nối với nhau ở các góc. Ở dưới, mỗi nguyên tử có bốn hàng xóm."
   way:
     en: "All squares above move at the same time. Below, atoms leave the old net at its border and are built into the new one, two columns in each step."
-    vi: "Ở trên, mọi hình vuông chuyển động cùng lúc. Ở dưới, các nguyên tử rời lưới cũ ở mép và được gắn vào lưới mới, mỗi bước hai cột."
+    vi: "Ở trên, mọi hình vuông xoay cùng một lúc. Ở dưới, các nguyên tử rời tấm lưới cũ ở biên giới của nó và vào tấm lưới mới, mỗi bước hai cột."
   hot:
     en: "Both are done. Above, every corner is still linked to the same neighbour. Below, not one of the old bonds is left."
-    vi: "Cả hai đã xong. Ở trên, mỗi góc vẫn nối với đúng góc bên cạnh như trước. Ở dưới, không còn một liên kết cũ nào."
+    vi: "Cả hai đã xong. Ở trên, góc nào cũng vẫn nối với hàng xóm cũ. Ở dưới, không còn một liên kết cũ nào."
 checks:
   - in: {step: 0}
     out: {links: 0, cut: 0, made: 0, say: cold}
