@@ -235,9 +235,9 @@ In *(c)* divide the condition for the best temperature by the speed itself. In *
 ::: solution exr:hab-two-hills
 *(a)* Both curves climb, and $r_\mathrm b$ begins lower and climbs more steeply. They cross at $T_\mathrm{eq}$. The gap is widest somewhat to the left of it.
 
-*(b)* The way back has the higher hill, so in the cold only very few molecules have enough energy for it. Each degree makes these few more numerous by a larger factor than it does for the way there.
+*(b)* The way back has the higher hill, so in the cold only few molecules have enough energy for it. Each degree makes these few more numerous by a larger factor than it does for the way there.
 
-*(c)* The slope of $r$ is zero when $r_\mathrm f E_\mathrm f/(RT^2) = r_\mathrm b E_\mathrm b/(RT^2)$. So $r_\mathrm b/r_\mathrm f = E_\mathrm f/E_\mathrm b = 2/3$, and $r = r_\mathrm f(1 - 2/3) = r_\mathrm f/3$. It is remarkable that the temperature falls out: at the best temperature two of three steps are always undone.
+*(c)* The slope of $r$ is zero when $r_\mathrm f E_\mathrm f/(RT^2) = r_\mathrm b E_\mathrm b/(RT^2)$. So $r_\mathrm b/r_\mathrm f = E_\mathrm f/E_\mathrm b = 2/3$, and $r = r_\mathrm f(1 - 2/3) = r_\mathrm f/3$. The temperature falls out: at the best temperature two of three steps are always undone.
 
 *(d)*
 
@@ -309,7 +309,7 @@ Write down the cost of a tonne on both ways, and set them equal. In *(e)* set th
 
 *(d)* $28 \times 24 + 123 = 795$, and that is 79.5 euros for a MWh.
 
-*(e)* $1540/10{,}000 = 0.154$ kg for a kWh. For hydrogen alone @ex:rfm-which-current found 0.19 with a plant of the poorer kind. The current must be clean, or the second way is only a longer pipe to the chimney.
+*(e)* $1540/10{,}000 = 0.154$ kg for a kWh. For the hydrogen by itself @ex:rfm-which-current found 0.19 with a plant of the poorer kind. The current must be clean, or the second way is only a longer pipe to the chimney.
 
 *(f)* For example the machines that split water, and the fact that they earn nothing while there is no wind. Both push against water. The other way pushes a gas plant that has to be built new, since it is dear too, or a price for carbon that goes on rising. None of these prices is a real one, and the answer hangs on them. That is the point of the problem.
 :::

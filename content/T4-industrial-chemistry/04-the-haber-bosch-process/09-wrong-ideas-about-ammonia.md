@@ -23,7 +23,7 @@ In both the same. The good one was there earlier, and that is all (@fig:hab-same
 ::: misconception mis:hab-rest-is-lost (A poor pass is not a poor plant)
 In one pass 15 percent of the gas reacts. Is 85 percent lost?
 
-Hardly any of it is. The gas goes round (@def:hab-synthesis-loop, @fig:hab-loop). What did not react comes back with the fresh gas, and with a purge of 1 percent the plant turns 95 percent into ammonia (@ex:hab-loop). Lost is only what leaves with the purge, and even that burns under a boiler. So ask of each percentage: *of one pass, or of the whole plant?*
+Hardly any of it is. The gas goes round (@def:hab-synthesis-loop, @fig:hab-loop). What did not react comes back with the fresh gas, and with a purge of 1 percent the plant turns 95 percent into ammonia (@ex:hab-loop). Lost is only what leaves with the purge, and even that burns under a boiler (@sec:hab-loop-gains). So ask of each percentage: *of one pass, or of the whole plant?*
 :::
 
 People who study how chemistry is learned know the first two ideas from work on equilibrium in general. Mark Hackling and Patrick Garnett described already in 1985 what students think about the two rates and about the amounts at the end [@hackling1985], and volume P2 has more on it (@mis:far-stops, @mis:far-one-slows). We have read only the summary of their paper. We have found no study that asks about an ammonia plant. The third box is our own reading of what people say about yields, and nobody has counted how many of them think so.

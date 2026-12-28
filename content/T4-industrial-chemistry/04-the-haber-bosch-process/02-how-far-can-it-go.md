@@ -37,11 +37,13 @@ Now for $K$. You know a way from two numbers of a table. How good is it here?
 *The question.* How much ammonia is possible at 400 °C and 100 atm?
 $$ \ce{1/2 N2(g) + 3/2 H2(g) <=> NH3(g)} $$
 
-*The rough way.* Take $\Delta H^\circ = -46{,}110$ J/mol and $\Delta S^\circ = -99.4$ J/(K mol) as fixed. At $T = 673$ K
+*The rough way.* Take $\Delta H^\circ = -46{,}110$ J/mol and $\Delta S^\circ = -99.4$ J/(K mol) as fixed. At $T = 673.15$ K
+<!-- chb:allow N006 the rough way with fixed heat and entropy, the better way follows below -->
 $$ \ln K = \frac{46{,}110}{8.314 \times 673.15} - \frac{99.4}{8.314} = 8.24 - 11.96 = -3.72 , \qquad K = 0.024 . $$
 
 *A better way.* Ammonia takes up less heat than the gases it is made from: $\Delta C_p^\circ = -22.7$ J/(K mol) [@wagman1968]. The bend of @eq:rfm-bend adds
 $$ \frac{-22.7}{8.314}\left(\ln\frac{673.15}{298.15} - 1 + \frac{298.15}{673.15}\right) = -2.73 \times 0.257 = -0.70 . $$
+<!-- chb:allow N006 from the rounded entropy -99.4; the table gives -99.38 -->
 So $\ln K = -4.42$ and $K = 0.0121$. That is *half* of the rough number.
 
 *The share.* 100 atm are 101.3 bar, and $c = 0.3248 \times 0.0121 \times 101.3 = 0.398$. With @eq:hab-share-solved

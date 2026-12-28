@@ -43,7 +43,7 @@ These are the answers. In question 1 you find less (@sec:far-heat). In question 
 
 > **Equilibrium constant.** It is a number that depends on the temperature and on nothing else. The pressure does not change it, and a catalyst does not change it (@law:far-mass-action, @sec:far-what-for).
 
-> **More pressure** favours the side with fewer molecules of gas (@sec:far-piston). Here this is the ammonia: two molecules of the mixture become one.
+> **Le Chatelier's principle.** More pressure favours the side with fewer molecules of gas (@sec:far-piston). Here this is the ammonia: two molecules of the mixture become one.
 
 > **Recycle and purge.** A recycle brings back what did not react. A purge is a small stream that leaves, so that a substance that never reacts cannot pile up (@def:rec-recycle, @def:rec-purge).
 

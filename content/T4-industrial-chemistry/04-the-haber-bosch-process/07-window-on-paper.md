@@ -94,7 +94,7 @@ Do your own counting first.
 
 (Where does the 323 come from? From @law:fas-arrhenius with a hill of 100 kJ/mol. The other two lines are then not exactly in their places, for in the cold the lines of equal speed stand closer together. The new line with 10 belongs at 400 °C. For the field only the first line counts.)
 
-**Card B** leaves a small triangle. Bosch stood before something like this. His first tubes burst after some 80 hours (@sec:hab-steel), and without the double wall there would have been no field at all.
+*Card B* leaves a small triangle. Bosch stood before something like this. His first tubes burst after some 80 hours (@sec:hab-steel), and without the double wall there would have been no field at all.
 
 **Card G is no news.** Which line did you want to move? The point at 500 °C and 200 bar lies far below the curve for 30 percent, which needs 566 bar there. To move this curve you would need another $K$, and no catalyst can change it (@sec:hab-same-end). Lay this card aside with a smile.
 
