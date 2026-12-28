@@ -1,7 +1,7 @@
 ---
 title: Giới hạn viết thành lượng chất
 source: content/A3-instrumental-analysis/03-the-smallest-amount/03-the-limit-as-an-amount.md
-source_hash: 69fe4387
+source_hash: 2296ec1b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Không ai uống các đơn vị của máy. Gia đình cầm bản báo cáo mu
 
 Bạn có sẵn công cụ. Đó là đường chuẩn, và độ dốc $b_1$ của nó cho biết một µg/L đáng giá bao nhiêu đơn vị. Hãy đi từ mẫu trắng lên một đoạn $3{,}29\,s_\mathrm{B}$, đi ngang sang đường chuẩn, rồi đi xuống trục (@fig:det-from-signal):
 
-$$ x_\mathrm{LOD} = \frac{3.29\,s_\mathrm{B}}{b_1} . $$ {#eq:det-lod}
+$$ x_\mathrm{LOD} = \frac{\qty{3.29}{}\,s_\mathrm{B}}{b_1} . $$ {#eq:det-lod}
 
 Chỉ số viết tắt *limit of detection*, tức là giới hạn phát hiện trong tiếng Anh. Với mô hình của ta, nó là $3{,}29 \times 2/4 = 1{,}6$ µg/L.
 
@@ -58,7 +58,7 @@ Một phòng thí nghiệm đo bảy lần một thứ nước có một lượn
 
 Với bảy lần đo lặp và 99 phần trăm, hệ số là 3,143:
 
-$$ 3.143 \times 0.8\ \text{µg/L} = 2.5\ \text{µg/L} . $$
+$$ \qty{3.143}{} \times \qty{0.8}{}\ \text{µg/L} = \qty{2.5}{}\ \text{µg/L} . $$
 
 *Có hợp lí không?* Nếu độ phân tán đã biết rõ, hệ số cho 1 phần trăm là 2,33, và kết quả là 1,9 µg/L. Phòng thí nghiệm trả thêm 0,6 µg/L vì số lần đo lặp ít.
 :::

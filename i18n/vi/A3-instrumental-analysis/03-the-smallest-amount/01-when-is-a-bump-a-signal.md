@@ -1,7 +1,7 @@
 ---
 title: Khi nào một chỗ nhô là tín hiệu?
 source: content/A3-instrumental-analysis/03-the-smallest-amount/01-when-is-a-bump-a-signal.md
-source_hash: 978b1e0e
+source_hash: 347d4fbc
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Hãy lấy cái vạch cắt đi 5 phần trăm phía trên của ngọn đồi.
 
 ::: law law:det-critical-level (Mức tới hạn) {evidence=lab:det-twenty-blanks lean="none: đây là quy tắc do con người chọn; hệ số là một con số lấy từ đường cong hình chuông"}
 Cho số đọc của các mẫu trắng có trung bình $\bar y_\mathrm{B}$ và độ lệch chuẩn $s_\mathrm{B}$ đã biết rõ, và cho chúng phân bố theo đường cong hình chuông. Một cái vạch ở
-$$ y_\mathrm{C} = \bar y_\mathrm{B} + 1.645\,s_\mathrm{B} $$ {#eq:det-critical-level}
+$$ y_\mathrm{C} = \bar y_\mathrm{B} + \qty{1.645}{}\,s_\mathrm{B} $$ {#eq:det-critical-level}
 báo động giả với 5 phần trăm của mọi mẫu trắng.
 :::
 
@@ -77,7 +77,7 @@ Cái vạch để cho một mẫu trắng đi qua yên lặng với xác suất 
 
 Các mẫu trắng không biết gì về nhau, nên các xác suất nhân với nhau:
 
-$$ 0.95 \times 0.95 \times \dots \times 0.95 = 0.95^{20} = 0.36 . $$
+$$ \qty{0.95}{} \times \qty{0.95}{} \times \dots \times \qty{0.95}{} = \qty{0.95}{}^{20} = \qty{0.36}{} . $$
 
 Trong 100 ngày có 36 ngày không xảy ra chuyện gì. Trong những ngày còn lại, 64 trên 100, có ít nhất một báo động.
 

@@ -1,7 +1,7 @@
 ---
 title: Hai cách để sai
 source: content/A3-instrumental-analysis/03-the-smallest-amount/02-two-ways-to-be-wrong.md
-source_hash: e4023909
+source_hash: a0ed9ed4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -97,13 +97,13 @@ Hãy đo mọi độ cao từ trung bình của các mẫu trắng.
 **Mẫu.** Cái vạch phải cắt đi 5 phần trăm ở đầu *dưới* của ngọn đồi của mẫu. Vậy chỗ giữa của ngọn đồi này đứng cao hơn cái vạch $1{,}645\,s$. Ở đây ta đã dùng điều là hai ngọn đồi rộng bằng nhau. Với một lượng vết thì điều này ổn, vì ánh sáng và nhiễu hầu như không nhiều hơn ở mẫu trắng.
 
 **Cộng lại,** chỗ giữa của mẫu đứng cao hơn mẫu trắng
-$$ 1.645\,s + 1.645\,s = 3.29\,s $$
+$$ \qty{1.645}{}\,s + \qty{1.645}{}\,s = \qty{3.29}{}\,s $$
 tất cả. Một số 1,645 trả cho báo động giả, số 1,645 kia trả cho bỏ sót.
 :::
 
 ::: law law:det-limit (Tín hiệu hiếm khi bị bỏ sót) {evidence=lab:det-twenty-blanks lean="none: đây là quy tắc do con người chọn; hệ số là một con số lấy từ đường cong hình chuông"}
 Cho cái vạch đứng ở mức tới hạn của @law:det-critical-level, và cho các số đọc của mẫu phân tán như các mẫu trắng. Khi ấy, một mẫu có tín hiệu thật đứng ở
-$$ 3.29\,s_\mathrm{B} $$ {#eq:det-limit}
+$$ \qty{3.29}{}\,s_\mathrm{B} $$ {#eq:det-limit}
 phía trên trung bình của các mẫu trắng thì bị bỏ sót trong 5 phần trăm số lần.
 :::
 
