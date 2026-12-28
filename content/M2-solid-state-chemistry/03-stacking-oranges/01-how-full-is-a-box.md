@@ -32,7 +32,7 @@ where $Z$ is the number of balls in the cell and $r$ is their radius. [[packing-
 
 What is not filled is called the empty share, $1-\varphi$. In a box of chocolate it is air. In a metal it is not "nothing", and we come back to that in @sec:ccp-what-a-radius-is.
 
-Try it with the simplest box. Lay a square layer. Lay the same layer exactly on top, ball over ball, and go on. This is the **simple cubic** pattern. The cell is a cube, and the balls touch along its edge, so $a = 2r$. There is one ball in the cell, eight times an eighth (@fig:ccp-a-cube-of-balls). So
+Try it with the simplest box. Lay a square layer. Lay the same layer exactly on top, ball over ball, and go on. This is the *simple cubic* pattern. The cell is a cube, and the balls touch along its edge, so $a = 2r$. There is one ball in the cell, eight times an eighth (@fig:ccp-a-cube-of-balls). So
 $$ \varphi = \frac{\frac43\pi r^3}{(2r)^3} = \frac{\pi}{6} = 0.524 . $$
 
 ::: figure fig:ccp-a-cube-of-balls {fig=m2-03-a-cube-of-balls width=1}
@@ -44,7 +44,7 @@ Nearly half of the box is air, and yet no ball can move sideways. Does this surp
 Would any atom choose such a wasteful pattern? One metal does.
 
 ::: example ex:ccp-polonium (The metal that is half empty)
-Polonium has a simple cubic cell with $a = 334.5$ pm at 10 °C [@cod1509138]. (It is highly radioactive, and less than a millionth of a gram in the body can kill [@wikipediapolonium2026]. We take its cell from a record and leave the metal alone.) Its molar mass is 209 g/mol. How large is the radius, how dense is the metal, and how full is its space?
+Polonium has a simple cubic cell with $a = 334.5$ pm at 10 °C [@cod1509138]. (It is highly radioactive, and less than a millionth of a gram in the body can kill [@wikipediapolonium2026]. We take its cell from a record, and nobody needs the metal.) Its molar mass is 209 g/mol. How large is the radius, how dense is the metal, and how full is its space?
 
 *Radius.* The atoms touch along the edge: $r = 334.5/2 = 167.3$ pm.
 

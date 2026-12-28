@@ -67,7 +67,7 @@ So there is not one best pile. There are as many as there are rows of letters, a
 
 If the stacks are equally dense, can a ball tell in which one it sits?
 
-Count its neighbours. Six lie in its own layer, three below and three above. That makes twelve in each stack. Now look from above at the three below and the three above. In A **B** A the layers on both sides of B have the same letter. The upper triangle lies exactly over the lower one. In A **B** C the letters differ, and the upper triangle is turned by 60° (@fig:ccp-twelve-neighbours-twice).
+Count its neighbours. Six lie in its own layer, three below and three above. That makes twelve in each stack. Now look from above at the three below and the three above. In A B A the layers on both sides of B have the same letter. The upper triangle lies exactly over the lower one. In A B C the letters differ, and the upper triangle is turned by 60° (@fig:ccp-twelve-neighbours-twice).
 
 ::: figure fig:ccp-twelve-neighbours-twice {fig=m2-03-twelve-neighbours-twice width=1}
 The twelve balls around one, in both stacks. Below each one the same view from above: the triangle over the ball and the triangle under it. Left they lie over each other, right they are turned against each other.

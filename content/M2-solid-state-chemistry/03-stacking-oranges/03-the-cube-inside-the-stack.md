@@ -53,7 +53,7 @@ The cell of copper is a cube of 361.5 pm [@cod5000216], and the molar mass is 63
 *Density.* Four atoms in $361.5^3 = 4.724\times10^7$ pm³:
 $$ \varrho = \frac{4\times63.55}{4.724\times10^{7}\times6.022\times10^{-7}} = \qty{8.94}{g/cm^3} . $$
 
-*Does it fit?* A table of densities has 8.96 for copper [@hubbell2004]. The difference is 0.3 percent. A piece of copper from the shop is really built like this, and no part of it is hollow in a way that a balance would see.
+*Does it fit?* A table of densities has 8.96 for copper [@hubbell2004]. The difference is 0.3 percent. A piece of copper from the shop is built like this, and no part of it is hollow in a way that a balance would see.
 
 *Empty share.* $1-0.7405 = 0.26$. In a coin of copper a quarter of the space lies outside of all balls.
 :::

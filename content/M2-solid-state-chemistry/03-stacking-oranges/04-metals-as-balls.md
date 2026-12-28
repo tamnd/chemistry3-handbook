@@ -9,12 +9,12 @@ You have a picture of a metal that needs one length. Now ask it something that i
 Three patterns cover nearly the whole block of metals: hcp, ccp and bcc (@fig:ccp-metals-in-the-table).
 
 ::: figure fig:ccp-metals-in-the-table {fig=m2-03-metals-in-the-table width=1}
-The stacks of the metals at room conditions [@wikipediametalstructures2026]. Lanthanum and its neighbours repeat after four layers, samarium after nine. Polonium stands alone. A metal without a colour has another pattern.
+The stacks of the metals at room conditions [@wikipediametalstructures2026]. Lanthanum and its neighbours repeat after four layers, samarium after nine. Polonium is the only one of its kind. A metal without a colour has another pattern.
 :::
 
 Do you see an order? Columns often agree. The metals of the first column are all body-centred. The next columns begin with hexagonal ones, then comes a body-centred stretch, then a hexagonal one, and copper, silver and gold end the row with cubic close packing. The number of electrons that an atom gives to the common pool seems to matter more than its size. The reason lies in the bands of Chapter 7 (@sec:rtb-fill), and a picture of hard balls cannot give it.
 
-So be modest. The model of balls says *that* a metal likes to be close packed. It does not say *which* metal takes which stack. And it has no word at all for the body-centred ones.
+So be modest. The model of balls says *that* a close packing saves space. It does not say *which* metal takes which stack. And it has no word at all for the body-centred ones.
 
 ## What a radius is {#sec:ccp-what-a-radius-is}
 
@@ -76,7 +76,7 @@ Twenty-three metals. Along the axis below: the density from half the distance of
 
 All 23 points lie on the line, from magnesium to osmium, over a factor of thirteen (@fig:ccp-radius-to-density). The largest difference is one percent, for titanium. Is this a triumph for the balls? Look at it twice. The radius was taken from the cell of the same metal. So the picture does not test whether atoms are round. It tests whether a real piece of metal, which somebody weighed, is built from this cell *all the way through*, without large holes and with nothing in between. It is.
 
-The real test of balls was the one before, with the ratio 1.633. And there the metals did not quite obey.
+The real test of balls was the one before, with the ratio 1.633. And there the metals did not fully obey.
 
 Do you want to go the other way? From the edge and the density you can count the atoms in the cell, and the count tells you the pattern. That is how one tells a face-centred cube from a body-centred one without a picture (@fig:ccp-check-which-metal).
 

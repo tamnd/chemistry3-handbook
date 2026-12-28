@@ -8,7 +8,7 @@ A and B and C allow every row. Does nature use this freedom, or do all crystals 
 
 The letters A, B, C have a weakness. Push the whole crystal by a short step, and each A becomes a B. The crystal is the same, and the letters are not. We want a name that belongs to the layer.
 
-Ask a layer what it sees. Below it lies a layer, and above it lies one. If both have the *same* letter, call the layer **h**. If they differ, call it **c**. That is all. So a layer marked h has the neighbours of the hexagonal stack, and one marked c those of the cubic stack (@fig:ccp-twelve-neighbours-twice).
+Ask a layer what it sees. Below it lies a layer, and above it lies one. If both have the *same* letter, call the layer *h*. If they differ, call it *c*. That is all. So a layer marked h has the neighbours of the hexagonal stack, and one marked c those of the cubic stack (@fig:ccp-twelve-neighbours-twice).
 
 | Stack | Letters | Marks | Share of h |
 | ---------------- | ------------------ | ------------------ | --------: |
@@ -59,7 +59,7 @@ A cubic stack with a fault. Left: from the side, with the missing step. Right: t
 
 Mark the layers. Two of them became h, the C before the bar and the B behind it. All others are still c. No ball has lost a neighbour. Each still has twelve, at the same distance. So a fault should cost nearly nothing. Does it?
 
-## Almost equal, and not quite {#sec:ccp-almost-equal}
+## Almost equal, and yet not {#sec:ccp-almost-equal}
 
 It can be measured. The energy of a fault is given for its area, because twice the area costs twice as much.
 
