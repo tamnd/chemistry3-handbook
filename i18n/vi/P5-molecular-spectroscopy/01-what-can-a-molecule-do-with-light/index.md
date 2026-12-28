@@ -34,7 +34,7 @@ Học xong chương này, bạn có thể:
 ## Bạn đã sẵn sàng chưa?
 
 1. Một photon của ánh sáng đỏ có 1,9 eV. Photon có bước sóng bằng một nửa thì có bao nhiêu? Xem @law:lin-photon.
-2. Một nguyên tử có các mức ở 0, 10,2 và 12,1 eV. Khi rơi từ mức này xuống mức kia, nó có thể phát ra những photon nào? Xem @eq:lin-jump.
+2. Một nguyên tử có các mức ở 0; 10,2 và 12,1 eV. Khi rơi từ mức này xuống mức kia, nó có thể phát ra những photon nào? Xem @eq:lin-jump.
 3. Một dung dịch có độ hấp thụ 1. Bao nhiêu phần ánh sáng đi qua? Xem @def:sol-absorbance.
 4. Một electronvolt cho mỗi hạt: với một mol hạt thì là bao nhiêu? Xem @eq:lin-factor.
 5. Hai trạng thái của một phân tử cách nhau đúng $kT$. Cứ mỗi phân tử ở trạng thái dưới thì có bao nhiêu phân tử ở trạng thái trên? Xem @law:bol-ratio.

@@ -14,7 +14,7 @@ Hãy cầm lại phân tử của chiếc lược một lần nữa. Nó có hai
 Cùng một phân tử, carbon monoxide, với bốn việc của nó. Nó quay nhanh hơn, nó dao động mạnh hơn, một electron sang một đám mây rộng hơn, hoặc một electron rời đi. Mỗi gói là gói nhỏ nhất làm được việc ấy từ trạng thái có năng lượng thấp nhất.
 :::
 
-**Nó có thể quay nhanh hơn.** Hai nguyên tử đi vòng quanh tâm chung của chúng, như một quả tạ tay mà ai đó vừa ném đi. Một gói 3,845 cm⁻¹ đưa CO từ chỗ không quay chút nào lên bậc thứ nhất [@huberherzberg2026]. Sóng của ánh sáng này dài 2,6 mm. Bạn sẽ đo được nó bằng thước, giá mà bạn nhìn thấy nó. Nó thuộc về *vi sóng*, nơi những người làm vô tuyến làm việc.
+**Nó có thể quay nhanh hơn.** Hai nguyên tử đi vòng quanh tâm chung của chúng, như một quả tạ tay mà ai đó vừa ném đi. Một gói 3,845 cm⁻¹ đưa CO từ chỗ không quay chút nào lên bậc thứ nhất [@huberherzberg2026]. Sóng của ánh sáng này dài 2,6 mm. Giá mà nhìn thấy nó, bạn đo được nó bằng thước. Nó thuộc về *vi sóng*, vùng sóng của những người làm vô tuyến.
 
 **Nó có thể dao động mạnh hơn.** Liên kết là một lò xo cứng, và hai nguyên tử lại gần nhau rồi ra xa nhau. Bậc thứ nhất cần 2143 cm⁻¹, gấp hơn năm trăm lần. Ánh sáng ấy là *hồng ngoại*, với sóng dài 4,7 µm.
 
@@ -28,7 +28,7 @@ Việc thứ tư khác ba việc kia ở một điểm. Một electron đã rờ
 
 ## Vì sao lại là những cỡ này? {#sec:wlt-why-these-sizes}
 
-Ba con số, 3,8, 2143 và 64 748, mà cách xa nhau đến thế. Đó có phải là chuyện tình cờ của carbon monoxide không? Không. Bạn có thể đoán cả ba từ hai sự thật: phân tử có một kích thước, và hạt nhân thì nặng.
+Ba con số, 3,8; 2143 và 64 748, mà cách xa nhau đến thế. Đó có phải là chuyện tình cờ của carbon monoxide không? Không. Bạn có thể đoán cả ba từ hai sự thật: phân tử có một kích thước, và hạt nhân thì nặng.
 
 Hãy bắt đầu với electron. Nó sống trong một khoảng không gian to bằng phân tử. Một vật nhỏ bị nhốt trong một chỗ nhỏ thì có các bậc năng lượng, và chỗ càng nhỏ, vật càng nhẹ thì bậc càng cao (@eq:orb-box). Hãy lấy độ dài liên kết, $R$ = 1,128 Å, làm kích thước. Khi ấy cỡ của các bậc này là
 
