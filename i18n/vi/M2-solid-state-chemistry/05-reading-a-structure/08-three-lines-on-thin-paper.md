@@ -40,7 +40,7 @@ Sáu phiếu và một hỗn hợp trên cùng một thang. Các vạch là đo 
 
 **Chơi thử.**
 
-6. Lấy tờ giấy thứ hai. Bí mật chọn hai phiếu và vẽ các vạch của chúng trên cùng một thang. Người kia đi tìm hai phiếu ấy. Rồi làm cho khó hơn: bỏ mọi vạch thấp hơn một nửa vạch cao nhất.
+6. Lấy tờ giấy thứ hai. Bí mật chọn hai phiếu và vẽ các vạch của chúng trên cùng một thang. Người kia đi tìm hai phiếu ấy. Rồi làm cho khó hơn: bỏ mọi vạch thấp hơn một nửa độ cao của vạch cao nhất.
 
 :::
 

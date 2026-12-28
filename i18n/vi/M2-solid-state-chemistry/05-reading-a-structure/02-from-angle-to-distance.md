@@ -41,7 +41,7 @@ $$ d_{hkl} = \frac{a}{\sqrt{h^2 + k^2 + l^2}}. $$ {#eq:pdr-cube-distance}
 Khoảng cách theo góc, với tia 154,06 pm. Các chấm là năm vạch của muối. Đường cong dốc ở bên trái và thoải ở bên phải.
 :::
 
-Hãy đọc ba điều từ đường cong này. Khoảng cách lớn đứng ở góc nhỏ. Ở góc lớn, khoảng cách thay đổi một chút thì vạch đã dời đi nhiều, và điều đó sẽ giúp ta ở @sec:pdr-last-line. Và có một chỗ tận cùng. Sin không bao giờ lớn hơn 1, vậy không vạch nào có thể do một khoảng cách nhỏ hơn $\lambda/2$, ở đây là 77 pm.
+Hãy đọc ba điều từ đường cong này. Khoảng cách lớn đứng ở góc nhỏ. Ở góc lớn, khoảng cách thay đổi một chút thì vạch đã dời đi nhiều, và điều đó sẽ giúp ta ở @sec:pdr-last-line. Và có một chỗ tận cùng. Sin không bao giờ lớn hơn 1, vậy không khoảng cách nào nhỏ hơn $\lambda/2$, ở đây là 77 pm, cho được một vạch.
 
 ::: example ex:pdr-salt-lines (Các góc của muối, trước khi có ai đo)
 Ô mạng của muối có cạnh $a = \qty{564.02}{pm}$ ở 26 °C [@swanson1953]. Với tia 154,06 pm, vạch 200 phải đứng ở đâu?

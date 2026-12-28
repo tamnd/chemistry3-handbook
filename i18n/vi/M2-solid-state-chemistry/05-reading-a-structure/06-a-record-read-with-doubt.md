@@ -8,13 +8,13 @@ reviewed_by: ""
 
 ## Trong một tệp có gì {#sec:pdr-what-stands}
 
-Bạn đã đọc một cấu trúc từ các vạch của nó. Phần lớn thời gian thì có người đã làm việc ấy trước bạn, và bạn mở một tệp. Các tệp như thế làm ra cho máy, nhưng người cũng đọc được.
+Bạn đã đọc một cấu trúc từ các vạch của nó. Thường thì đã có người làm việc ấy trước bạn, và bạn mở một tệp. Các tệp như thế làm ra cho máy, nhưng người cũng đọc được.
 
 ::: definition def:pdr-crystallographic-record (Tệp thông tin tinh thể học) {lean="none: một định nghĩa, không có gì để chứng minh"}
 **Tệp thông tin tinh thể học** là tệp ghi ô mạng, tính đối xứng, loại và chỗ của từng nguyên tử, và bài báo mà tất cả những điều ấy lấy từ đó.
 :::
 
-Nó là một tệp theo nghĩa của @def:dbs-record: một mục có giá trị, điều kiện, nguồn và một con số. Crystallography Open Database đã thu thập chúng từ năm 2003, và ai cũng được đọc [@grazulis2012]. Tệp 9003308 của nó là muối [@cod9003308]. Các thầy cô dùng bộ sưu tập này để dạy mà không cần dụng cụ nào [@grazulis2015], và chúng tôi cũng vậy.
+Nó là một bản ghi theo nghĩa của @def:dbs-record: một mục có giá trị, điều kiện, nguồn và một con số. Crystallography Open Database đã thu thập chúng từ năm 2003, và ai cũng được đọc [@grazulis2012]. Tệp 9003308 của nó là muối [@cod9003308]. Các thầy cô dùng bộ sưu tập này để dạy mà không cần dụng cụ nào [@grazulis2015], và chúng tôi cũng vậy.
 
 ::: figure fig:pdr-a-record-with-notes {fig=m2-05-a-record-with-notes width=1}
 Sáu dòng của tệp về muối, và mỗi dòng một câu hỏi. Hai câu trả lời là "không ghi" [@cod9003308].
@@ -63,7 +63,7 @@ Một cấu trúc làm cẩn thận từ một đơn tinh thể dùng hàng ngh�
 Cạnh ô mạng của muối theo mười bốn phép đo từ năm 1923 đến năm 2004. Mọi giá trị trừ giá trị cuối nằm trong một bảng của năm 1953 [@swanson1953]. Giá trị cuối lấy từ một tệp của năm 2004 [@cod9003308].
 :::
 
-Muối có đang lớn lên không? Không. Giá trị đầu tiên nhỏ hơn 1,3 pm, tức là một phần tư của một phần trăm. Sau năm 1936 các giá trị khớp nhau đến khoảng 0,1 pm. Cái đã thay đổi là dụng cụ, bước sóng mà người ta tin, và những vạch mà họ dùng.
+Muối có đang lớn lên không? Không. Giá trị đầu tiên thiếu 1,3 pm, tức là một phần tư của một phần trăm. Sau năm 1936 các giá trị khớp nhau đến khoảng 0,1 pm. Cái đã thay đổi là dụng cụ, bước sóng mà người ta tin, và những vạch mà họ dùng.
 
 Danh sách của potassium chloride có một cái bẫy kiểu khác. Phần lớn các giá trị nằm gần 629,3 pm. Hai giá trị, của năm 1942 và năm 1944, là 630,7 và 630,5 pm. Chúng không được đo bằng tia X. Chúng được tính ngược từ khối lượng riêng [@swanson1953a]. Đó cũng là một phương pháp tốt, nhưng sai số của nó thì khác. Nếu không xem phương pháp, bạn sẽ tưởng là tinh thể đã thay đổi.
 
