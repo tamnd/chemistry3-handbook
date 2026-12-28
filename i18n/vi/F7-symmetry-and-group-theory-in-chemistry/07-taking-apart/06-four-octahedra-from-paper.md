@@ -40,7 +40,7 @@ Bạn đọc nhỏ tuổi làm bài này cùng một người lớn.
 | III | đỏ | xanh dương | xanh dương | xanh lá | xanh lá | đỏ |
 | IV | đỏ | xanh dương | xanh dương | xanh lá | đỏ | xanh lá |
 
-4. Cắt các hình khai triển ra. Gấp theo mọi đường kẻ, để màu ở phía ngoài, rồi dán kín từng hình bằng băng dính. Kiểm tra lại: ở mỗi đỉnh của hình, mọi góc giấy có cùng một số và cùng một màu, và hai số ở hai đỉnh đối diện cộng lại bằng 7.
+4. Cắt các hình khai triển ra. Gấp theo mọi nét kẻ, để màu ở phía ngoài, rồi dán kín từng hình bằng băng dính. Kiểm tra lại: ở mỗi đỉnh của hình, mọi góc giấy có cùng một số và cùng một màu, và hai số ở hai đỉnh đối diện cộng lại bằng 7.
 
 **Những hình nào giống nhau?**
 
@@ -88,7 +88,7 @@ Cái bảng cho kết quả này:
 
 Tổng là 48, và trung bình là 2. Đó là số thứ bạn có trên tay khi xanh lá được tính là xanh dương.
 
-*Vì sao các lớp có cỡ như thế?* Có ba đường thẳng đi qua hai đỉnh đối diện. Mỗi đường có hai phép quay một phần tư vòng, mỗi chiều một phép, và một phép quay nửa vòng. Mười hai cạnh cho sáu đường, còn tám mặt cho bốn đường, mỗi đường có hai phép quay.
+*Vì sao các lớp có cỡ như thế?* Có ba trục đi qua hai đỉnh đối diện. Mỗi trục có hai phép quay một phần tư vòng, mỗi chiều một phép, và một phép quay nửa vòng. Mười hai cạnh cho sáu trục, còn tám mặt cho bốn trục, mỗi trục có hai phép quay.
 
 **Chính xác đến đâu?** Ở đây không đo gì cả. Đếm thì hoặc đúng hoặc sai. Chỗ yếu là bước 6: *bạn* không tìm ra phép quay nào trong ba phút, điều đó chưa chứng minh rằng không có phép nào. Phần chứng minh là phép đếm ở @ex:apt-hands-counted.
 

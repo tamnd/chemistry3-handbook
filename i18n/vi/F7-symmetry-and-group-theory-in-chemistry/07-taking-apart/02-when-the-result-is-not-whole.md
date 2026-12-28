@@ -28,7 +28,7 @@ Có ba chỗ rất dễ nhầm. Hãy lấy lại mười hai mũi tên của amm
 
 *Quên một nguyên tử.* Khi soi gương, nguyên tử nitơ và một nguyên tử hydrogen ở yên. Ai không để ý đến nguyên tử nitơ thì viết 12; 0; 1. Kết quả là $\tfrac52$, $\tfrac32$ và 4.
 
-*Một con số sai chỗ hoặc sai dấu.* Giả sử bạn cho phép quay số 1 thay vì 0. Khi đó bạn được $\tfrac{10}{3}$, $\tfrac43$ và $\tfrac{11}{3}$.
+*Một con số sai chỗ hoặc sai dấu.* Giả sử bạn viết số 1 cho phép quay thay vì 0. Khi đó bạn được $\tfrac{10}{3}$, $\tfrac43$ và $\tfrac{11}{3}$.
 
 ::: figure fig:apt-three-errors {fig=f7-07-three-errors width=1}
 Một bài toán, ba chỗ nhầm, và các kết quả. Dòng màu xanh lá là dòng đúng.
