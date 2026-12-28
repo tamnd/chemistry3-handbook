@@ -95,7 +95,7 @@ def make():
             length, angle = lowest(water, basis, [0.95, 1.05])
             f = one(water(length, angle), basis)
             waves = sorted(thermo.harmonic_analysis(f.mol, f.Hessian().kernel())["freq_wavenumber"].real)[-3:]
-            rows.append([basis, f.mol.nao, "%.2f" % (100 * length), "%.2f" % angle, "%.4f" % np.linalg.norm(f.dip_moment(verbose=0))] + ["%.0f" % w for w in waves])
+            rows.append([basis, f.mol.nao, "%.2f" % (100 * length), f"{angle:.2f}", f"{np.linalg.norm(f.dip_moment(verbose=0)):.4f}"] + [f"{w:.0f}" for w in waves])
             print(*rows[-1], flush=True)
         write("shapes", ["set", "functions", "length_pm", "angle_deg", "dipole_D", "wave1_cm", "wave2_cm", "wave3_cm"], rows)
 
@@ -103,7 +103,7 @@ def make():
         rows = []
         for basis in AMMONIA:
             length, angle = lowest(ammonia, basis, [1.0, 1.08])
-            rows.append([basis, one(ammonia(length, angle), basis).mol.nao, "%.2f" % (100 * length), "%.2f" % angle])
+            rows.append([basis, one(ammonia(length, angle), basis).mol.nao, "%.2f" % (100 * length), f"{angle:.2f}"])
             print(*rows[-1], flush=True)
         write("ammonia", ["set", "functions", "length_pm", "angle_deg"], rows)
 
@@ -114,9 +114,9 @@ def make():
             ion, atom = one([("Cl", (0, 0, 0))], basis, charge=-1), one([("Cl", (0, 0, 0))], basis, spin=1)
             ao = dft.numint.eval_ao(ion.mol, np.array([(0.2, 0.3, 0.93273791) for _ in steps]) * (steps / 100 / BOHR)[:, None])
             far[basis] = 4 * np.pi * (steps / 100 / BOHR) ** 2 * dft.numint.eval_rho(ion.mol, ao, ion.make_rdm1())
-            rows.append([basis, ion.mol.nao, "%.6f" % ion.e_tot, "%.6f" % atom.e_tot, "%.1f" % ((atom.e_tot - ion.e_tot) * KJ)])
+            rows.append([basis, ion.mol.nao, f"{ion.e_tot:.6f}", f"{atom.e_tot:.6f}", "%.1f" % ((atom.e_tot - ion.e_tot) * KJ)])
         write("chloride", ["set", "functions", "ion_Eh", "atom_Eh", "gain_kJ_mol"], rows)
-        write("chloride-cloud", ["distance_pm", *CHLORIDE], [[int(r)] + ["%.5g" % far[b][i] for b in CHLORIDE] for i, r in enumerate(steps)])
+        write("chloride-cloud", ["distance_pm", *CHLORIDE], [[int(r)] + [f"{far[b][i]:.5g}" for b in CHLORIDE] for i, r in enumerate(steps)])
 
     if not os.path.exists(path("pulled")):
         rows = []
@@ -136,7 +136,7 @@ def make():
 
         c = [cloud("6-31g"), cloud("6-31g**")] + [cloud(b, 0.02) - cloud(b, 0.0) for b in ("6-31g", "aug-cc-pvtz")]
         write("clouds", ["x_angstrom", "z_angstrom", "plain", "starred", "moved_small", "moved_large"],
-              [["%.1f" % (p[0] * BOHR), "%.1f" % (p[2] * BOHR)] + ["%.6f" % v[i] for v in c] for i, p in enumerate(places)])
+              [["%.1f" % (p[0] * BOHR), "%.1f" % (p[2] * BOHR)] + [f"{v[i]:.6f}" for v in c] for i, p in enumerate(places)])
 
     if not os.path.exists(path("rungs")):
         rows = []
@@ -145,7 +145,7 @@ def make():
             f = scf.RHF(m).density_fit(auxbasis="cc-pv5z-jkfit").run(conv_tol=1e-11)
             c = DFRMP2(f, frozen=1, auxbasis="cc-pv5z-ri")
             c.kernel()
-            rows.append([n, basis, m.nao, "%.6f" % f.e_tot, "%.6f" % c.e_corr])
+            rows.append([n, basis, m.nao, f"{f.e_tot:.6f}", f"{c.e_corr:.6f}"])
             write("rungs", ["rung", "set", "functions", "HF_Eh", "MP2_part_Eh"], rows)
 
 
