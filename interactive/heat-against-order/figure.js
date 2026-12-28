@@ -31,7 +31,7 @@ chbFigure("heat-against-order", (function () {
         var up = (37 * k + 11) % 100 >= turned;
         out.push(arrow(22 + 20 * (k % 10), 62 + 19.5 * Math.floor(k / 10), up, 15, up ? UP : DOWN, 2));
       }
-      out.push(word(112, 34, vi ? "100 mômen từ" : "100 moments"), word(112, 280, Math.round(m.up) + (vi ? " lên, " : " up, ") + turned + (vi ? " xuống" : " down")));
+      out.push(word(112, 34, vi ? "100 moment" : "100 moments"), word(112, 280, Math.round(m.up) + (vi ? " lên, " : " up, ") + turned + (vi ? " xuống" : " down")));
       out.push('<line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + (X0 + WIDE) + '" y2="' + Y0 + '"/>', '<line class="axis" x1="' + X0 + '" y1="' + py(1) + '" x2="' + X0 + '" y2="' + Y0 + '"/>');
       [0, 50, 100].forEach(function (s) { out.push(word(X0 - 6, py(s / 100) + 5, String(s), "end")); });
       [0, 50, 100].forEach(function (p) { out.push('<line class="axis" x1="' + f(px(p)) + '" y1="' + Y0 + '" x2="' + f(px(p)) + '" y2="' + (Y0 + 5) + '"/>', word(f(px(p)), Y0 + 20, String(p))); });

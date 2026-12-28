@@ -40,7 +40,7 @@ chbFigure("walk-round-the-loop", (function () {
         x += w;
       });
       out.push('<rect x="330" y="70" width="130" height="110" class="axis" style="fill:none"/>');
-      out.push(word(395, 56, vi ? "các đômen" : "the domains"), word(395, 204, Math.round(m.up) + (vi ? " % hướng lên" : " % up")));
+      out.push(word(395, 56, vi ? "các đômen" : "the domains"), word(395, 204, Math.round(m.up) + (vi ? " % chỉ lên" : " % up")));
       return out.join("");
     },
   };

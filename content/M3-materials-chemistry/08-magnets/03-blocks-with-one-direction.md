@@ -28,7 +28,7 @@ So the energy outside asks for many blocks. Each wall has a price too, because t
 *One block.* With one direction the field of a cube costs $\mu_0M_\mathrm{s}^2/6$ for each cubic metre. For iron with 2.15 T this is $\qty{6.1e5}{J/m^3}$, so 0.61 J for the cube.
 
 *Many slabs.* With $n$ slabs the field reaches only as far as a slab is thick, so its energy falls about as $1/n$. A wall in iron costs $\qty{2.6e-3}{J/m^2}$ [@skomski2001], so a wall through the cube costs $\qty{2.6e-7}{J}$. Together, in joules:
-$$ E(n) = \frac{0.61}{n} + 2.6\times10^{-7}\,n. $$
+$$ E(n) = \frac{\qty{0.61}{}}{n} + \qty{2.6e-7}{}\,n. $$
 
 *The best number.* The two terms are equal at the lowest point, so $n = \sqrt{0.61/2.6\times10^{-7}} \approx 1500$. One slab is about 7 µm thick, and the energy has fallen from 0.61 J to less than one thousandth of a joule.
 

@@ -27,7 +27,7 @@ chbFigure("field-moves-walls", (function () {
       long = 1.2 * Math.abs(v.field);
       if (long > 9) out.push(arrow(48, Y + HIGH / 2, v.field > 0, long, FIELD, 5));
       out.push(word(48, 26, vi ? "từ trường" : "field"), word(48, Y + HIGH + 24, v.field + " %"));
-      out.push(word(X + WIDE / 2, 26, vi ? "mẫu sắt có bốn khối" : "a piece of iron, four blocks"), word(X + WIDE / 2, Y + HIGH + 24, Math.round(m.up) + (vi ? " % hướng lên" : " % up")));
+      out.push(word(X + WIDE / 2, 26, vi ? "mẩu sắt có bốn khối" : "a piece of iron, four blocks"), word(X + WIDE / 2, Y + HIGH + 24, Math.round(m.up) + (vi ? " % chỉ lên" : " % up")));
       out.push(word(430, Y + HIGH / 2 - 8, vi ? "đáp ứng" : "answer"), word(430, Y + HIGH / 2 + 14, v.field + " %"));
       return out.join("");
     },
