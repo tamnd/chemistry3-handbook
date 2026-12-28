@@ -94,6 +94,26 @@
   dim: 1
   unit: 1
   home: T4/07-salt-chlorine-and-soda
+- symbol: S
+  name: reserve
+  dim: M
+  unit: t
+  home: T4/08-phosphorus-potash-and-titanium-white
+- symbol: u
+  name: use in a year
+  dim: M T^-1
+  unit: t/a
+  home: T4/08-phosphorus-potash-and-titanium-white
+- symbol: g
+  name: growth in a year
+  dim: T^-1
+  unit: 1/a
+  home: T4/08-phosphorus-potash-and-titanium-white
+- symbol: R
+  name: share of light sent back at one face
+  dim: 1
+  unit: 1
+  home: T4/08-phosphorus-potash-and-titanium-white
 - symbol: t_\mathrm{c}
   name: contact time
   dim: T
