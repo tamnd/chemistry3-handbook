@@ -9,3 +9,4 @@ open: true
 note: "Numbers of the Global Monitoring Laboratory of NOAA from 2001 on, and of a collection of the EPA before. 316.4 ppb in 2001 and 338.9 in 2025."
 uses:
   T4/05: "Nitrous oxide in the air since 2001."
+  T4/99: "Nitrous oxide in the air, in the list of the data."
