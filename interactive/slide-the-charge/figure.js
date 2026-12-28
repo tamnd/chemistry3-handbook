@@ -32,7 +32,7 @@ chbFigure("slide-the-charge", (function () {
       out.push(lobe(x1, 105, 74, 38), lobe(x1, -105, 74, 38), lobe(x2, 75, 52, 27), lobe(x2, -75, 52, 27));
       out.push(stick(x0, x1, 2.5 + 7 * full), stick(x1, x2, 2.5 + 7 * (1 - full)), ball(x0, 24, "#CBD5E1", "#334155", METAL[v.charge]), ball(x1, 14, "#C3CBD5", GREY, "C"), ball(x2, 15, "#EFBFA8", "#C2410C", "O"));
       out.push(word(x0, 58, (v.charge > 0 ? "+" : v.charge < 0 ? "\u2212" : "") + Math.abs(v.charge)));
-      out.push(word(x2 + 26, 62, vi ? "đám mây có dấu sao" : "cloud with the star", "start", "fill:" + BLUE));
+      out.push(word(t.f2((x1 + x2) / 2), 18, vi ? "đám mây có dấu sao" : "cloud with the star", "middle", "fill:" + BLUE));
       out.push('<line class="axis" x1="40" y1="272" x2="440" y2="272"/>');
       for (k = 2200; k >= 1700; k -= 100) out.push('<line class="axis" x1="' + t.f2(at(k)) + '" y1="272" x2="' + t.f2(at(k)) + '" y2="277"/>', word(t.f2(at(k)), 292, String(k)));
       out.push(word(240, 312, vi ? "số sóng, cm\u207b\u00b9" : "wavenumber, cm\u207b\u00b9"));

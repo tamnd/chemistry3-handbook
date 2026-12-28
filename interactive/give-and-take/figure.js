@@ -37,7 +37,7 @@ chbFigure("give-and-take", (function () {
         lobe(x0, 0, 78, 52, true, GREY, s === 1, 0.6);
         lobe(x1, 180, 82, 52, true, BLUE, true, 0.38);
         dot(x1 - (s ? 66 : 58), Y - 7); dot(x1 - (s ? 66 : 58), Y + 7);
-        out.push(word(x0 + 40, Y + 58, vi ? "chỗ trống" : "empty place"), word(x1 - 36, Y - 44, vi ? "cặp electron" : "the pair"));
+        out.push(word(x0 + 40, Y + 58, s ? (vi ? "được chia sẻ" : "shared") : (vi ? "chỗ trống" : "empty place")), word(x1 - 36, Y - 44, vi ? "cặp electron" : "the pair"));
       } else {
         lobe(x0, 45, 84, 48, true, GREY, true, 0.52); lobe(x0, 135, 84, 48, false, GREY, true, 0.55); lobe(x0, 225, 84, 48, true, GREY, true, 0.55); lobe(x0, 315, 84, 48, false, GREY, true, 0.52);
         lobe(x1, 105, 78, 42, true, BLUE, s > 2, 0.62); lobe(x1, -105, 78, 42, false, BLUE, s > 2, 0.62);
