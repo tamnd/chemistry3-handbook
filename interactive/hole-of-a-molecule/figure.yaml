@@ -1,0 +1,44 @@
+# Q2, chapter 8. Ethanol in its hole: nine balls with the radii of the model SMD in water (120, 152 and 185 pm). The dots stand on the wall
+# that is left. The places of the atoms are those of structures/ethanol.yaml, in pm. Still picture: figs/Q2/q2-08-hole-of-a-molecule.py.
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Góc quay, độ"}
+    min: 0
+    max: 350
+    step: 10
+    start: 20
+readout:
+  - key: wide
+    label: {en: "Width of the hole as you see it, pm", vi: "Bề ngang của hốc theo hướng nhìn, pm"}
+    unit: ""
+    digits: 0
+  - key: high
+    label: {en: "Height of the hole as you see it, pm", vi: "Bề cao của hốc theo hướng nhìn, pm"}
+    unit: ""
+    digits: 0
+say:
+  front:
+    en: "The oxygen atom is on your side, close under the wall."
+    vi: "Nguyên tử oxi ở phía bạn, ngay dưới thành hốc."
+  side:
+    en: "The oxygen atom is at the side."
+    vi: "Nguyên tử oxi ở phía bên."
+  back:
+    en: "The oxygen atom is on the far side."
+    vi: "Nguyên tử oxi ở phía xa."
+# The numbers of the checks were computed in Python from the same places and radii.
+checks:
+  - in: {turn: 0}
+    out: {wide: 647.0, high: 490.3233503130522, say: side}
+  - in: {turn: 20}
+    out: {wide: 622.4548966598647, high: 475.7060441718814, say: side}
+  - in: {turn: 60}
+    out: {wide: 476.91023553303063, high: 452.5750363421945, say: back}
+  - in: {turn: 90}
+    out: {wide: 418.2, high: 449.76631913066694, say: back}
+  - in: {turn: 150}
+    out: {wide: 592.4723393402666, high: 466.8544413860226, say: back}
+  - in: {turn: 200}
+    out: {wide: 622.4548966598647, high: 499.4120555160701, say: front}
+  - in: {turn: 270}
+    out: {wide: 418.2, high: 483.176348630838, say: front}

@@ -20,10 +20,10 @@ inputs:
     start: 1
 readout:
   - key: number
-    label: {en: "Message, number 1 to 8", vi: "Bản tin số, từ 1 đến 8"}
+    label: {en: "Message, number 1 to 8", vi: "Lời nhắn số, từ 1 đến 8"}
     digits: 0
   - key: letters
-    label: {en: "Letters in the message", vi: "Số chữ trong bản tin"}
+    label: {en: "Letters in the message", vi: "Số chữ trong lời nhắn"}
     digits: 0
   - key: rest
     label: {en: "Letters lost, rest of the division by 3", vi: "Số chữ bị bỏ, phần dư khi chia cho 3"}
@@ -31,10 +31,10 @@ readout:
 say:
   all:
     en: "All five exons stay. Now take one out. How many different messages can you make?"
-    vi: "Cả năm exon đều ở lại. Giờ hãy bỏ một exon. Bạn tạo được bao nhiêu bản tin khác nhau?"
+    vi: "Cả năm exon đều ở lại. Giờ hãy bỏ một exon. Bạn tạo được bao nhiêu lời nhắn khác nhau?"
   one:
     en: "This exon has a length that three divides. The message lost a piece, and the words of three behind it stay the same."
-    vi: "Độ dài của exon này chia hết cho ba. Bản tin mất một đoạn, còn các từ ba chữ phía sau vẫn như cũ."
+    vi: "Độ dài của exon này chia hết cho ba. Lời nhắn mất một đoạn, còn các từ ba chữ phía sau vẫn như cũ."
   none:
     en: "Two exons are gone, and three divides the length of each. Behind the seam the words of three are the old ones."
     vi: "Hai exon đã bị bỏ, và độ dài mỗi exon đều chia hết cho ba. Sau mối nối, các từ ba chữ vẫn là từ cũ."

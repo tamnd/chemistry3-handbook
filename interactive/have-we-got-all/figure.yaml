@@ -1,0 +1,71 @@
+# Q2, chapter 7. The search for the valleys of alanine with the force field MMFF94: 36 starts by rule and 100 by chance. Data: data/Q2/alanine-shapes, starts.csv.
+# After 36 tries the list by rule has ended. The numbers of the checks come from a second count. The still picture is figs/Q2/q2-07-have-we-got-all.py.
+inputs:
+  - key: list
+    label: {en: "List: 1 by rule, 2 by chance", vi: "Danh sách: 1 theo quy tắc, 2 ngẫu nhiên"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: tries
+    label: {en: "Tries", vi: "Số lần thử"}
+    min: 1
+    max: 100
+    step: 1
+    start: 20
+readout:
+  - key: found
+    label: {en: "Different shapes found", vi: "Số dạng khác nhau"}
+    unit: ""
+    digits: 0
+  - key: once
+    label: {en: "Shapes that came only once", vi: "Số dạng chỉ gặp một lần"}
+    unit: ""
+    digits: 0
+  - key: quiet
+    label: {en: "Tries since the last new shape", vi: "Số lần thử từ dạng mới gần nhất"}
+    unit: ""
+    digits: 0
+say:
+  rule-runs:
+    en: "The list by rule is not at its end. Until then it says nothing about what is missing."
+    vi: "Danh sách theo quy tắc chưa hết. Trước đó nó không nói gì về những dạng còn thiếu."
+  rule-ends:
+    en: "The list has 36 starts and ends with 11 shapes. More tries would need a finer rule."
+    vi: "Danh sách có 36 điểm đầu và kết thúc với 11 dạng. Muốn thử thêm thì cần một quy tắc mịn hơn."
+  chance-climbs:
+    en: "New shapes still come. It is too early to stop."
+    vi: "Vẫn còn dạng mới xuất hiện. Dừng lại lúc này là quá sớm."
+  chance-six:
+    en: "Six shapes. The last new one came not long ago, so go on."
+    vi: "Sáu dạng. Dạng mới gần nhất vừa xuất hiện chưa lâu, nên hãy thử tiếp."
+  chance-flat:
+    en: "The line is flat, but only for this way to choose the starts. The other list has five shapes more."
+    vi: "Đường đã nằm ngang, nhưng chỉ đối với cách chọn điểm đầu này. Danh sách kia có thêm năm dạng."
+checks:
+  - in: {list: 1, tries: 1}
+    out: {found: 1, once: 1, quiet: 0, say: rule-runs}
+  - in: {list: 1, tries: 4}
+    out: {found: 2, once: 0, quiet: 2, say: rule-runs}
+  - in: {list: 1, tries: 20}
+    out: {found: 7, once: 0, quiet: 3, say: rule-runs}
+  - in: {list: 1, tries: 31}
+    out: {found: 11, once: 2, quiet: 0, say: rule-runs}
+  - in: {list: 1, tries: 36}
+    out: {found: 11, once: 1, quiet: 5, say: rule-ends}
+  - in: {list: 1, tries: 100}
+    out: {found: 11, once: 1, quiet: 5, say: rule-ends}
+  - in: {list: 2, tries: 1}
+    out: {found: 1, once: 1, quiet: 0, say: chance-climbs}
+  - in: {list: 2, tries: 11}
+    out: {found: 5, once: 2, quiet: 0, say: chance-climbs}
+  - in: {list: 2, tries: 20}
+    out: {found: 5, once: 1, quiet: 9, say: chance-climbs}
+  - in: {list: 2, tries: 42}
+    out: {found: 6, once: 1, quiet: 0, say: chance-six}
+  - in: {list: 2, tries: 61}
+    out: {found: 6, once: 0, quiet: 19, say: chance-six}
+  - in: {list: 2, tries: 62}
+    out: {found: 6, once: 0, quiet: 20, say: chance-flat}
+  - in: {list: 2, tries: 100}
+    out: {found: 6, once: 0, quiet: 58, say: chance-flat}

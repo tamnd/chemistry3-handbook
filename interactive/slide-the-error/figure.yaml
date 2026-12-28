@@ -1,0 +1,51 @@
+# Q2, chapter 1. A gap between two forms and the error of the method, both in kJ/mol. The band goes from gap - error to gap + error. The share of the upper
+# form is x = w/(1 + w) with w = exp(-gap/RT), one shape of each kind, RT = 2.479 kJ/mol at 25 degrees Celsius. The still picture is
+# figs/Q2/q2-01-slide-the-error.py.
+inputs:
+  - key: gap
+    label: {en: "Gap, kJ/mol", vi: "Khoảng cách, kJ/mol"}
+    min: 0
+    max: 15
+    step: 0.5
+    start: 3
+  - key: err
+    label: {en: "Error of the method, kJ/mol", vi: "Sai số của phương pháp, kJ/mol"}
+    min: 0
+    max: 12
+    step: 0.5
+    start: 1
+readout:
+  - key: low
+    label: {en: "Lower end of the band", vi: "Đầu dưới của dải"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: least
+    label: {en: "Least share of the upper form", vi: "Phần nhỏ nhất của dạng trên"}
+    unit: "%"
+    digits: 0
+  - key: most
+    label: {en: "Largest share of the upper form", vi: "Phần lớn nhất của dạng trên"}
+    unit: "%"
+    digits: 0
+say:
+  sure:
+    en: "The whole band lies on one side of zero. You know which form is lower."
+    vi: "Cả dải nằm về một phía của số 0. Bạn biết dạng nào thấp hơn."
+  edge:
+    en: "The band reaches zero. One step more, and the sign is open."
+    vi: "Dải chạm tới số 0. Thêm một bước nữa thì dấu không còn chắc chắn."
+  open:
+    en: "Zero is inside the band. You cannot say which form is lower."
+    vi: "Số 0 nằm trong dải. Bạn không thể nói dạng nào thấp hơn."
+# By hand for gap 3, error 1: w = exp(-4/2.479) = 0.1992, share 16.6 %; w = exp(-2/2.479) = 0.4463, share 30.9 %.
+checks:
+  - in: {gap: 3, err: 1}
+    out: {low: 2, least: 16.60957923777, most: 30.85777381261, say: sure}
+  - in: {gap: 3, err: 3}
+    out: {low: 0, least: 8.163545319658, most: 50, say: edge}
+  - in: {gap: 3, err: 8}
+    out: {low: -5, least: 1.168987920166, most: 88.25644676824, say: open}
+  - in: {gap: 0.5, err: 4}
+    out: {low: -3.5, least: 14.00050427571, most: 80.40590889753, say: open}
+  - in: {gap: 0, err: 0}
+    out: {low: 0, least: 50, most: 50, say: edge}

@@ -49,6 +49,12 @@ jobs:
         with:
           fetch-depth: 0 # the version comes from the tags
           persist-credentials: true # it pushes the release
+      - name: Let gh try again while the network fails (scripts/gh-again.sh)
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin"
+          git show "$GITHUB_SHA:scripts/gh-again.sh" >"$RUNNER_TEMP/bin/gh"
+          chmod +x "$RUNNER_TEMP/bin/gh"
+          echo "$RUNNER_TEMP/bin" >>"$GITHUB_PATH"
       - name: Release
         id: release
         run: scripts/patch-release.sh ${DRY:+"$DRY"}

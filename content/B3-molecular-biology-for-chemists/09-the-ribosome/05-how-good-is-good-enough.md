@@ -25,7 +25,7 @@ $$ \text{share without a fault} = (1 - f)^n . $$ {#eq:rbs-faultless}
 
 ::: example ex:rbs-faultless (Short and long chains)
 Take $f = 10^{-3}$. For the chain of 110 amino acids that gives insulin, and for one with 300, the shares are
-$$ 0.999^{110} = 0.896, \qquad 0.999^{300} = 0.741 . $$
+$$ \qty{0.999}{}^{110} = \qty{0.896}{}, \qquad \qty{0.999}{}^{300} = \qty{0.741}{} . $$
 
 With $f = 10^{-4}$ they are 0.989 and 0.970.
 

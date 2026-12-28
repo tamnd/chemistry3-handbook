@@ -13,7 +13,7 @@ from chb.figlib import FULL, figure
 def views(c):
     page(c, FULL, 3.2)
     f = Paper(c, (1.3, 12.9), (1.65, 6.9), (0.1, 10000), (0, 4.6), xlog=True)
-    f.bottom([0.1, 1, 10, 100, 1000, 10000], "tonnes a year for one maker or importer", names=["0.1", "1", "10", "100", "1000", "10,000"])
+    f.bottom([0.1, 1, 10, 100, 1000, 10000], "tonnes a year for one maker or importer", names=["0.1", "1", "10", "100", "1000", "10{,}000"])
     f.left([0, 1, 2, 3, 4], "sets of data")
     steps = [(0.1, 0), (1, 1), (10, 2), (100, 3), (1000, 4), (10000, 4)]
     for (a, n), (b, _) in zip(steps, steps[1:]):

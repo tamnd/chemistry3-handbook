@@ -7,3 +7,5 @@ url: https://www.gov.uk/chemical-risks-to-human-health/methane
 accessed: 2026-12-23
 open: true
 note: "Published on 4 December 2026. What to do when you smell gas: get fresh air at once, turn no electrical switch on or off because it can make a spark, put out flames, call the gas emergency number, and do not go back in before you have professional advice."
+uses:
+  Q2/08: "That methane is a gas that burns."

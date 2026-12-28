@@ -90,7 +90,7 @@ Phần chất xúc tác còn làm việc, nếu mỗi mẻ lấy đi 1 phần tr
 Hãy nhìn hai con số, 1 và 5. Chúng nhỏ, và cả hai nghe đều vô hại. Sau 69 mẻ, chất xúc tác thứ nhất đã mất một nửa sức làm việc, còn chất thứ hai thì chỉ sau 14 mẻ. Một nhà máy chạy ba mẻ mỗi ngày sẽ gọi xe tải chở chất xúc tác mới đến sau ba tuần trong trường hợp này, và sau năm ngày trong trường hợp kia.
 
 ::: remark rem:cbr-not-used-up ("Không bị dùng hết" nghĩa là gì) {lean="none: một câu về từ ngữ"}
-"Chất xúc tác không bị dùng hết" là một câu về *một vòng*. Nó không nói gì về một năm. Trong phương trình của một vòng, chất xúc tác triệt tiêu. Trong bản tính của nhà máy, nó là một dòng như mọi dòng khác: bao nhiêu gam đã mua, bao nhiêu gam đã gửi trả, bao nhiêu gam đã mất.
+"Chất xúc tác không bị dùng hết" là một câu về *một vòng*. Nó không nói gì về một năm. Trong phương trình của một vòng, chất xúc tác triệt tiêu. Trong bảng cân đối của nhà máy, nó là một dòng như mọi dòng khác: bao nhiêu gam đã mua, bao nhiêu gam đã gửi trả, bao nhiêu gam đã mất.
 :::
 
 ::: figure fig:cbr-check-count {fig=t3-05-check-count-the-turns width=1}

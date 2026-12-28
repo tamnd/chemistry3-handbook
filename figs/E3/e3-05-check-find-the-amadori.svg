@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure e3-05-check-find-the-amadori from figs/E3/e3-05-molecules.py, function find; fig:mad-find-the-amadori -->
-<metadata id="m3-figure">{"name": "e3-05-check-find-the-amadori", "source": "figs/E3/e3-05-molecules.py", "function": "find", "labels": ["fig:mad-find-the-amadori"], "sha256": "3dcb537ddefe2ddf0cf2ca84ed21a660a642494ab6a74e83d8dd04649b5382d9", "kind": "structure", "alt": "Three molecules with the letters A to C, each with a chain of six carbon atoms and the nitrogen of glycine. A has a C=O group at the second carbon atom. B has a C=N bond. C has a C=C bond with an OH group on it."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-check-find-the-amadori", "source": "figs/E3/e3-05-molecules.py", "function": "find", "labels": ["fig:mad-find-the-amadori"], "sha256": "e11a88832f9857f2bb458a067eb8a5a5d0ce3b61f070815574c047a53b5674c0", "kind": "structure", "alt": "Three molecules with the letters A to C, each with a chain of six carbon atoms and the nitrogen of glycine. A has a C=O group at the second carbon atom. B has a C=N bond. C has a C=C bond with an OH group on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

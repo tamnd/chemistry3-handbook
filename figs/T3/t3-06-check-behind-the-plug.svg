@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t3-06-check-behind-the-plug from figs/T3/t3-06-check-behind-the-plug.py, function views; fig:nrj-check-behind-the-plug -->
-<metadata id="m3-figure">{"name": "t3-06-check-behind-the-plug", "source": "figs/T3/t3-06-check-behind-the-plug.py", "function": "views", "labels": ["fig:nrj-check-behind-the-plug"], "sha256": "bada1369eba1c0444701f602fbb55df52be96a93f94cc3e6d70c889e18e9e545", "kind": "drawing", "alt": "Four cards with the letters A to D. In each a flask holds one megajoule. A: fuel, boiler, steam. B: fuel, power station, microwave oven. C: fuel, power station, wire in the liquid. D: fuel, power station, heat pump, which also takes heat from outside."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-check-behind-the-plug", "source": "figs/T3/t3-06-check-behind-the-plug.py", "function": "views", "labels": ["fig:nrj-check-behind-the-plug"], "sha256": "2644b22d8d245879fef032c54add8daa548c0ad306d1c490339921ead5b253f0", "kind": "drawing", "alt": "Four cards with the letters A to D. In each a flask holds one megajoule. A: fuel, boiler, steam. B: fuel, power station, microwave oven. C: fuel, power station, wire in the liquid. D: fuel, power station, heat pump, which also takes heat from outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

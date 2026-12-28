@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure e3-05-strecker from figs/E3/e3-05-molecules.py, function strecker; fig:mad-strecker -->
-<metadata id="m3-figure">{"name": "e3-05-strecker", "source": "figs/E3/e3-05-molecules.py", "function": "strecker", "labels": ["fig:mad-strecker"], "sha256": "3dcb537ddefe2ddf0cf2ca84ed21a660a642494ab6a74e83d8dd04649b5382d9", "kind": "mechanism", "alt": "Left, the imine of an amino acid and a dicarbonyl. Arrows go from the oxygen of the acid group to its C-O bond, from the C-C bond to the C=N bond, and from the C=N bond to the next carbon atom. Middle, the double bond lies between nitrogen and the carbon atom with the side chain R. Right, the aldehyde R-CH=O and an amine with a C=O group."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-strecker", "source": "figs/E3/e3-05-molecules.py", "function": "strecker", "labels": ["fig:mad-strecker"], "sha256": "e11a88832f9857f2bb458a067eb8a5a5d0ce3b61f070815574c047a53b5674c0", "kind": "mechanism", "alt": "Left, the imine of an amino acid and a dicarbonyl. Arrows go from the oxygen of the acid group to its C-O bond, from the C-C bond to the C-N bond, and from the C=N bond to the next carbon atom. Middle, the double bond lies between nitrogen and the carbon atom with the side chain R. Right, the aldehyde R-CH=O and an amine with a C=O group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

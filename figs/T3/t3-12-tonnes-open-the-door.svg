@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="226.87pt" viewBox="0 0 372.4 226.87">
 <!-- figure t3-12-tonnes-open-the-door from figs/T3/t3-12-tonnes-open-the-door.py, function views; fig:gwr-tonnes-open-the-door -->
-<metadata id="m3-figure">{"name": "t3-12-tonnes-open-the-door", "source": "figs/T3/t3-12-tonnes-open-the-door.py", "function": "views", "labels": ["fig:gwr-tonnes-open-the-door"], "sha256": "a6216ba38944d351dbf89433eddcfe5f6bffe29f06c35c1eed97fa91a10f0475", "kind": "graph", "alt": "A stair on a scale of tonnes a year from 0.1 to 10,000. Below 1 tonne there is no registration. From 1 tonne on one set of data is asked for, from 10 tonnes two sets and a report on safe use, from 100 tonnes three sets, from 1000 tonnes four."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-tonnes-open-the-door", "source": "figs/T3/t3-12-tonnes-open-the-door.py", "function": "views", "labels": ["fig:gwr-tonnes-open-the-door"], "sha256": "90cc3d8aa37698d51817660291b5c075fd951e4bd8cf789ce5d038d9118a34ca", "kind": "graph", "alt": "A stair on a scale of tonnes a year from 0.1 to 10,000. Below 1 tonne there is no registration. From 1 tonne on one set of data is asked for, from 10 tonnes two sets and a report on safe use, from 100 tonnes three sets, from 1000 tonnes four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

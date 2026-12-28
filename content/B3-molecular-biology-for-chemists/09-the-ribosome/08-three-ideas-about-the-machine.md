@@ -29,7 +29,7 @@ The cell pays about 200 kJ/mol for each amino acid in a chain. When you digest t
 
 No. A peptide bond lies only 8 to 16 kJ/mol above its two parts in water (@ex:rbs-price). More than nine tenths of the price became heat while the chain was made (@sec:rbs-price). Nothing of it is stored in the bond.
 
-So what was bought? An order that nobody would get by chance, and few errors. When you cut the chain, the order is gone, and nobody pays you for it. Burn a printed page, and it gives the same heat, whatever the text has cost.
+So what was bought? An order that nobody would get by chance, and few errors. When you cut the chain, the order is gone, and nobody pays you for it. When a printed page burns, it gives the same heat, whatever the text has cost.
 
 You do get energy from the protein in your food. It comes from burning the amino acids, and not from cutting the bonds between them.
 :::

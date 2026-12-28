@@ -38,7 +38,7 @@ Có thể tính ra chất nào hoà tan chất nào mà không cần thử khôn
 
 ## Câu chuyện đi tiếp đến đâu
 
-Chương 5 hỏi về những chất phụ trợ không đứng trong phương trình nào, các chất xúc tác. Chương 6 mở bản tính của nhiệt: một nồi chưng cất dùng nhiệt của mình hai hoặc ba lần thế nào, và một lớp màng có lỗ rất nhỏ tiết kiệm được gì. Chương 7 hỏi carbon của một chất lỏng từ đâu ra. Ở Chương 10, dung môi của cả một con đường được tính, và ở đó bạn sẽ gặp lại $1/(1 - r)$.
+Chương 5 hỏi về những chất phụ trợ không đứng trong phương trình nào, các chất xúc tác. Chương 6 mở bảng cân đối của nhiệt: một nồi chưng cất dùng nhiệt của mình hai hoặc ba lần thế nào, và một lớp màng có lỗ rất nhỏ tiết kiệm được gì. Chương 7 hỏi carbon của một chất lỏng từ đâu ra. Ở Chương 10, dung môi của cả một con đường được tính, và ở đó bạn sẽ gặp lại $1/(1 - r)$.
 
 ## Các sách khác
 

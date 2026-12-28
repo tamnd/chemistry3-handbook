@@ -1,0 +1,16 @@
+key: parthiban2001
+type: article
+authors: [Srinivasan Parthiban, Glenisson de Oliveira, Jan M. L. Martin]
+title: "Benchmark ab Initio Energy Profiles for the Gas-Phase SN2 Reactions Y- + CH3X -> CH3Y + X- (X,Y = F,Cl,Br). Validation of Hybrid DFT Methods"
+journal: The Journal of Physical Chemistry A
+volume: 105
+number: "5"
+year: 2001
+pages: "895-904"
+doi: 10.1021/jp0031000
+url: https://arxiv.org/abs/physics/0011029
+accessed: 2026-12-28
+open: true
+note: "Read in part, as the manuscript in arXiv. For chloride and chloromethane in the gas it has the depth of the first valley and the height of the pass from coupled cluster calculations, beside measured values, and it says how hybrid functionals do."
+uses:
+  Q2/08: "The valley and the pass of the exchange in the gas, by a better method and by experiment."

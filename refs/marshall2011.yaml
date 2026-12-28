@@ -1,0 +1,14 @@
+key: marshall2011
+type: article
+authors: [Michael S. Marshall, Lori A. Burns, C. David Sherrill]
+title: "Basis set convergence of the coupled-cluster correction: Best practices for benchmarking non-covalent interactions and the attendant revision of the S22, NBC10, HBC6, and HSG databases"
+journal: The Journal of Chemical Physics
+volume: 135
+number: "19"
+pages: "194102"
+year: 2011
+doi: 10.1063/1.3659142
+open: false
+note: "The abstract was read. The full title has the sign of the correction. The value for the pair of water molecules, 4.989 kcal/mol, is from the file of the set S22 in GMTKN55, which names this paper."
+uses:
+  Q2/03: "The reference value for two water molecules, and the sentence on small sets with explicitly correlated methods."

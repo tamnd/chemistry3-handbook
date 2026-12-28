@@ -210,7 +210,7 @@ Tổng các tích bằng 0 khi $k \ne m$ và bằng $N/2$ khi $k = m$.
 ::: solution exr:ift-a-grating-instead
 1. $3600/0{,}5 = 7200$.
 2. Ở mức tối đa, tỉ số tín hiệu trên nhiễu được lợi $\sqrt{7200}$ lần, vậy thời gian được lợi 7200 lần: 7200 phút, tức năm ngày. Máy đơn giản được lợi $7200/8 = 900$ lần về thời gian: 900 phút, tức 15 giờ.
-3. Cách tử còn cần lâu hơn nữa. Ít ánh sáng hơn với cùng nhiễu của đầu dò thì bị tính hai lần, vì thời gian đi theo bình phương.
+3. Cách tử còn cần lâu hơn nữa. Ít ánh sáng hơn với cùng nhiễu của đầu dò thì bị tính hai lần, vì thời gian tỉ lệ với bình phương.
 4. Bây giờ cái khe tốt gấp đôi, nên nó cần một phần tư thời gian: 15 giây. Vẫn hai máy ấy, vẫn chất khí ấy, mà câu trả lời đi từ năm ngày xuống 15 giây. Tất cả tuỳ vào nhiễu đến từ đâu.
 5. Thang đo tinh nhờ tia laser, cái lỗ tròn thay cho khe, và hiệu đường đi dài cho những vạch nằm sát nhau. "Tất cả cùng một lúc" không còn trong danh sách này, vì dãy đầu dò cũng làm được điều đó.
 :::
@@ -232,7 +232,7 @@ $x = 1{,}26$, với 71,5 % đã về. Chờ ngắn tốt hơn 1,44 lần so vớ
 :::
 
 ::: solution exr:ift-best-wait
-1. Trong một giờ có chỗ cho $n = \qty{3600}{s}/t$ cú đẩy. Trung bình của $n$ lượt quét có nhiễu nhỏ đi $\sqrt n$ lần. Vậy tỉ số đi theo $(1 - e^{-t/T_1})\sqrt{n}$, và $\sqrt n$ đi theo $1/\sqrt t$. Với $x = t/T_1$, đó là $(1 - e^{-x})/\sqrt x$ nhân với những con số không tuỳ vào $x$.
+1. Trong một giờ có chỗ cho $n = \qty{3600}{s}/t$ cú đẩy. Trung bình của $n$ lượt quét có nhiễu nhỏ đi $\sqrt n$ lần. Vậy tỉ số tỉ lệ với $(1 - e^{-t/T_1})\sqrt{n}$, và $\sqrt n$ tỉ lệ với $1/\sqrt t$. Với $x = t/T_1$, đó là $(1 - e^{-x})/\sqrt x$ nhân với những con số không tuỳ vào $x$.
 2. Đạo hàm bằng 0 khi $2x\,e^{-x} = 1 - e^{-x}$, và điều này cũng là $e^x = 1 + 2x$. Tại 1: 2,72 so với 3. Tại 1,5: 4,48 so với 4. Tại 1,25: 3,490 so với 3,500. Tại 1,26: 3,525 so với 3,520. Vậy $x = 1{,}256$.
 3. $1 - e^{-1{,}256} = 71{,}5$ %.
 4. Tại 1,256 hàm số bằng 0,638, và tại 5 nó bằng $0{,}993/2{,}236 = 0{,}444$. Tỉ số là 1,44. Tính ra thời gian thì đó là hệ số hai.

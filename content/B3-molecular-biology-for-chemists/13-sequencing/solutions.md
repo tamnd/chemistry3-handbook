@@ -97,7 +97,7 @@ $1.9 \times 10^{-4}$; $3.4 \times 10^{-7}$ and $2.7 \times 10^{-3}$; 0.28, 0.000
 
 ::: solution exr:sqc-vote-of-seven
 1. At least four of seven are wrong:
-$$ \binom{7}{4} 0.05^4 \times 0.95^3 + \binom{7}{5} 0.05^5 \times 0.95^2 + \binom{7}{6} 0.05^6 \times 0.95 + 0.05^7 = 1.9 \times 10^{-4} . $$
+$$ \binom{7}{4} \qty{0.05}{}^4 \times \qty{0.95}{}^3 + \binom{7}{5} \qty{0.05}{}^5 \times \qty{0.95}{}^2 + \binom{7}{6} \qty{0.05}{}^6 \times \qty{0.95}{} + \qty{0.05}{}^7 = \qty{1.9}{} \times 10^{-4} . $$
 2. The same sum with 0.01 gives $3.4 \times 10^{-7}$, and with 0.1 it gives $2.7 \times 10^{-3}$. The first term counts most: ten times fewer errors in a read make nearly ten thousand times fewer in the vote.
 3. Times 1431: 0.28, 0.0005 and 3.9 letters.
 4. The powers $0.05^4$ hold when one read knows nothing of the next. With a common weak spot all seven are wrong together, and the vote is as often wrong as one read.

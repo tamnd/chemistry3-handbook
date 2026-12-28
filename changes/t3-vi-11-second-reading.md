@@ -1,0 +1,1 @@
+- Fixed: The Vietnamese text of Green Chemistry, Chapter 11: one word for one idea in the text and in the moving figures, and clearer sentences.

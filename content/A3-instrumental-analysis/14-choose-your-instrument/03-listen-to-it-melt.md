@@ -49,7 +49,7 @@ $$ x_\text{melt} = \frac{x\,n}{F\,n} = \frac{x}{F} . $$
 Pure benzoic acid melts at 395.52 K, and this takes 18.0 kJ/mol [@linstrom2026]. One percent of its molecules are strangers. Where is the end of the melting, and where is it half melted?
 
 *The factor:*
-$$ \frac{R\,T_0^2}{\Delta H} = \frac{8.314 \times 395.52^2}{18{,}000} = 72.3\ \text{K} . $$
+$$ \frac{R\,T_0^2}{\Delta H} = \frac{\qty{8.314}{} \times \qty{395.52}{}^2}{\qty{18000}{}} = \qty{72.3}{}\ \text{K} . $$
 
 *The end* is lower by $72.3 \times 0.01 = 0.72$ K, at 394.80 K.
 

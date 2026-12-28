@@ -1,0 +1,14 @@
+key: burns2014
+type: article
+authors: [Lori A. Burns, Michael S. Marshall, C. David Sherrill]
+title: "Comparing Counterpoise-Corrected, Uncorrected, and Averaged Binding Energies for Benchmarking Noncovalent Interactions"
+journal: Journal of Chemical Theory and Computation
+volume: 10
+number: "1"
+pages: "49-57"
+year: 2014
+doi: 10.1021/ct400149j
+open: false
+note: "Only the title and the data of the paper were seen (Crossref). It was published online in December 2013."
+uses:
+  Q2/03: "That the mean of the two sums was compared with both of them."

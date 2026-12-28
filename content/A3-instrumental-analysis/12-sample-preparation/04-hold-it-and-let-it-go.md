@@ -50,7 +50,7 @@ The tube takes X in, is washed, and gives X back. Each of the three costs a litt
 95 percent of X are held. The wash leaves 90 percent of these. The last liquid takes 98 percent of what is still there. What is the recovery of the chain?
 
 Each step gets only what the last one has left. So the recoveries are multiplied:
-$$ R = R_1 R_2 R_3 = 0.95 \times 0.90 \times 0.98 = 0.838 . $$ {#eq:pre-chain}
+$$ R = R_1 R_2 R_3 = \qty{0.95}{} \times \qty{0.90}{} \times \qty{0.98}{} = \qty{0.838}{} . $$ {#eq:pre-chain}
 
 If the report finds 4.2 µg/L and nobody corrects it, there were $4.2/0.838 = 5.0$ µg/L.
 

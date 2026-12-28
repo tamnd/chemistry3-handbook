@@ -64,7 +64,7 @@ How much water has to go? That depends on one thing only: on how strong the solu
 
 ::: theorem thm:nrj-drying (Heat for drying) {lean="none: a balance of mass times a measured heat"}
 A mixture contains the share $w$ of product, by mass, and the rest is water of 20 °C. If all of the water leaves as steam of 100 °C and nothing of the heat is used again, one kilogram of product takes
-$$ Q_\mathrm{dry} = \frac{1-w}{w}\times \qty{2.59}{MJ/kg} . $$ {#eq:nrj-drying}
+$$ Q_\text{dry} = \frac{1-w}{w}\times \qty{2.59}{MJ/kg} . $$ {#eq:nrj-drying}
 The heat that warms the product is not counted.
 :::
 

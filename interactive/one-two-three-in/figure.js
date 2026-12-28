@@ -40,7 +40,7 @@ chbFigure("one-two-three-in", (function () {
         });
         return s;
       }
-      return out + '<text class="lab" x="14" y="20">' + (vi ? "bản tin cũ" : "the old message") + '</text><text class="lab" x="14" y="122">' + (vi ? "bản tin mới; vạch xanh: từ cũ" : "the new message; green line: an old word") + "</text>" +
+      return out + '<text class="lab" x="14" y="20">' + (vi ? "lời nhắn cũ" : "the old message") + '</text><text class="lab" x="14" y="122">' + (vi ? "lời nhắn mới; vạch xanh: từ cũ" : "the new message; green line: an old word") + "</text>" +
         row({ text: OLD, at: [] }, 28, false) + row(build(v), 130, true);
     },
   };

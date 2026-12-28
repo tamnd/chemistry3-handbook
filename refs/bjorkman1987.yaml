@@ -13,4 +13,5 @@ accessed: 2026-12-28
 open: false
 note: "Only the abstract was read. It gives the mean of 37 kinds of plants and the mean share of light that their leaves take."
 uses:
+  P9/99: "Numbers in the tables at the end."
   P9/14: "The measured number of oxygen molecules for each absorbed photon."

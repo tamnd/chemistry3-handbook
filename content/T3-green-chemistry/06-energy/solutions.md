@@ -184,7 +184,7 @@ The error of the short form is 5 percent at 5 percent and 25 at 20. With the pro
 *(b)* For small $w$ the 1 is small against $1/w$, and $Q\approx 2.59/w$. The short form is too large by the factor $1/(1-w)$. That is 1.05 at 5 percent and 1.25 at 20.
 
 *(c)* $1.5\times 80 = 120$ kJ = 0.12 MJ, the same for each strength:
-$$ Q = \frac{1-w}{w}\times 2.59 + 0.12\ \text{MJ} . $$
+$$ Q = \frac{1-w}{w}\times \qty{2.59}{} + \qty{0.12}{}\ \text{MJ} . $$
 Both parts are equal for $w = 2.59/(2.59 + 0.12) = 0.96$. So the text could leave it out.
 
 *(d)* Before: $1/w_1 - 1$. After: $1/w_2 - 1$. The difference is $1/w_1 - 1/w_2$, and so the heat is $2.59\,(1/w_1 - 1/w_2)$ MJ. From 10 to 50 percent this is $2.59\,(10-2) = 20.7$ MJ, as in the example.
