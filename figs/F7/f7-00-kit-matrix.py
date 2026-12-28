@@ -7,7 +7,8 @@ from chb.figlib import FULL, figure, tint
 STUFF = materials()
 ROWS = [("flat plastic mirror, taped", "plastic-mirror", "2 pieces"), ("modelling clay", "clay", "200 g"), ("toothpicks", "toothpicks", "30"),
         ("paper straws", "paper-straw", "3"), ("sheets of paper", "paper", "8")]
-assert {name for _, name, _ in ROWS} == set(STUFF), set(STUFF)
+BESIDE = {"sticky-tape"}                            # the page says that tape stands only on the page of its lab
+assert {name for _, name, _ in ROWS} | BESIDE == set(STUFF), set(STUFF)
 PLAN = {"plastic-mirror": {1, 3}, "clay": {2, 8, 11, 12, 14}, "toothpicks": {2, 14}, "paper-straw": {8, 11, 12}, "paper": {1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14}}
 THERE = {int(p.parent.name[:2]) for p in CONTENT.glob("[0-9][0-9]-*/chapter.yaml")}
 for _name, _chapters in PLAN.items():
