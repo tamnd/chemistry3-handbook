@@ -25,7 +25,7 @@ Thử nghiệm trên người bệnh bắt đầu năm 1972, và năm 1978 nó �
 Platinum(II) có tám electron d, và bốn láng giềng trên một hình vuông phẳng. Bạn đã biết điều này từ Chương 4. Hai láng giềng là ammonia, hai là chloride. Hai ammonia ở lại gần như suốt cả câu chuyện. Hai chloride là hai cánh cửa.
 
 ::: figure fig:wrk-two-forms {fig=i2-13-two-forms-of-platinum width=1 interactive=cis-or-trans-platinum}
-Dạng cis và dạng trans. Các độ dài, 204 pm đến nitrogen và 232 pm đến chlorine, được đo trong một tinh thể của dạng trans [@cod1538403]. Hình dạng thì vẽ như hình vuông lí tưởng, không phải số đo. Hãy quay hình vuông: không cách quay nào biến dạng này thành dạng kia.
+Dạng cis và dạng trans. Các độ dài, 204 pm đến nitơ và 232 pm đến chlorine, được đo trong một tinh thể của dạng trans [@cod1538403]. Hình dạng thì vẽ như hình vuông lí tưởng, không phải số đo. Hãy quay hình vuông: không cách quay nào biến dạng này thành dạng kia.
 :::
 
 ## Nhiều chloride, ít chloride {#sec:wrk-chloride}
@@ -99,7 +99,7 @@ Vậy đây là việc của *thời gian*. Hằng số $K_1$ nói rằng một 
 
 ## Cạnh nhau {#sec:wrk-side-by-side}
 
-Trong tế bào, platinum đã mở cửa thì làm gì? Nó tìm nitrogen. DNA có những nguyên tử nitrogen ở mép các bậc thang của nó, và nguyên tử tốt nhất nằm trên base guanine, ở vị trí gọi là N7 [@basu2010]. Khi một cửa đã mở, platinum nắm một guanine. Rồi chloride thứ hai ra đi, và platinum nắm guanine kế bên, trên cùng một mạch.
+Trong tế bào, platinum đã mở cửa thì làm gì? Nó tìm nitơ. DNA có những nguyên tử nitơ ở mép các bậc thang của nó, và nguyên tử tốt nhất nằm trên base guanine, ở vị trí gọi là N7 [@basu2010]. Khi một cửa đã mở, platinum nắm một guanine. Rồi chloride thứ hai ra đi, và platinum nắm guanine kế bên, trên cùng một mạch.
 
 Nó có với tới không? Hãy làm phép hình học. Hai chỗ trống của dạng cis làm thành một góc vuông, mỗi chỗ cách platinum khoảng 204 pm. Khoảng cách giữa chúng là
 
@@ -123,14 +123,14 @@ Dạng trans không làm được việc này. Nó hầu như không bắc cầu
 
 ## Cái gì hỏng {#sec:wrk-platinum-wrong}
 
-Platinum(II) là kim loại mềm. Nitrogen hợp với nó, còn sulfur hợp hơn. Tế bào đầy những phân tử có sulfur, như glutathione, và chúng bắt mất một phần platinum trước khi nó đến được DNA [@basu2010]. Theo quy tắc của Chương 9, bạn đã có thể đoán trước điều này.
+Platinum(II) là kim loại mềm. Nitơ hợp với nó, còn sulfur hợp hơn. Tế bào đầy những phân tử có sulfur, như glutathione, và chúng bắt mất một phần platinum trước khi nó đến được DNA [@basu2010]. Theo quy tắc của Chương 9, bạn đã có thể đoán trước điều này.
 
 Platinum cũng không hỏi mình đang ở trong loại tế bào nào. Tế bào khoẻ mạnh cũng bị đánh trúng, nhất là ở thận, và có những khối u học được cách sống chung với nó [@basu2010]. Vì thế, một thứ thuốc như vậy chỉ do bác sĩ chuyên khoa dùng, với người bệnh được theo dõi, và vì thế các nhà hoá học đã làm ra những chất cùng họ có cánh cửa khác.
 
 ::: misconception mis:wrk-works-because-strong (Thuốc có tác dụng vì nó giữ chặt)
 "Cisplatin là thuốc tốt vì platinum tạo những liên kết rất mạnh."
 
-@sec:wrk-platinum-clock và @fig:wrk-reach nói ngược lại. Đúng là những liên kết cuối cùng, với nitrogen, phải giữ được lâu. Nhưng dạng trans cũng tạo những liên kết ấy mà không làm được việc. Một platinum có bốn phối tử không bao giờ buông thì sẽ chẳng làm gì cả. Công việc cần hai phối tử buông đúng lúc, hai phối tử không buông, và một góc vuông ở giữa.
+@sec:wrk-platinum-clock và @fig:wrk-reach nói ngược lại. Đúng là những liên kết cuối cùng, với nitơ, phải giữ được lâu. Nhưng dạng trans cũng tạo những liên kết ấy mà không làm được việc. Một platinum có bốn phối tử không bao giờ buông thì sẽ chẳng làm gì cả. Công việc cần hai phối tử buông đúng lúc, hai phối tử không buông, và một góc vuông ở giữa.
 :::
 
 ## Hộ chiếu của platinum {#sec:wrk-passport-platinum}
@@ -138,7 +138,7 @@ Platinum cũng không hỏi mình đang ở trong loại tế bào nào. Tế b�
 | Câu hỏi | Trả lời |
 | --- | --- |
 | Kim loại | platinum(II), tám electron d |
-| Láng giềng | hai nitrogen ở 204 pm, hai chlorine ở 232 pm, một hình vuông phẳng, hai thứ giống nhau nằm cạnh nhau |
+| Láng giềng | hai nitơ ở 204 pm, hai chlorine ở 232 pm, một hình vuông phẳng, hai thứ giống nhau nằm cạnh nhau |
 | Khe | rộng; nó làm nên hình vuông, và làm kim loại chậm |
 | Spin | không có electron độc thân |
 | Độ bền và thời gian | $K_1 = 5 \times 10^{-3}$; chu kì bán huỷ của chloride thứ nhất 11,9 giờ ở 25 °C |

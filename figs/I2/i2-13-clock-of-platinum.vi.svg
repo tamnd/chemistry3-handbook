@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure i2-13-clock-of-platinum from figs/I2/i2-13-platinum.py, function clock; fig:wrk-clock -->
-<metadata id="m3-figure">{"name": "i2-13-clock-of-platinum", "source": "figs/I2/i2-13-platinum.py", "function": "clock", "labels": ["fig:wrk-clock"], "sha256": "66b0791d08266ca9978782c88fa190184cb32f73b60e7cb3482cb86ca36da793", "kind": "graph", "sidecar": "522b9e7ffdb56c45d7ed4bad2af0f280419140e0f8e7c8ba3b26e226a13ef9b2", "alt": "A line of times from a hundred thousandth of a second to a year. Water on nickel stays 31 microseconds. Half of the first chloride on platinum has gone after 12 hours. Between them lie nine powers of ten. A small mark shows a heartbeat."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-clock-of-platinum", "source": "figs/I2/i2-13-platinum.py", "function": "clock", "labels": ["fig:wrk-clock"], "sha256": "66b0791d08266ca9978782c88fa190184cb32f73b60e7cb3482cb86ca36da793", "kind": "graph", "sidecar": "baf5481baffc0a612bb241e0320838859f683380d3097576dbb906cfd8350996", "alt": "A line of times from a hundred thousandth of a second to a year. Water on nickel stays 31 microseconds. Half of the first chloride on platinum has gone after 12 hours. Between them lie nine powers of ten. A small mark shows a heartbeat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

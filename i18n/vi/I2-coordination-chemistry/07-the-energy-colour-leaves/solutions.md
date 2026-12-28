@@ -68,7 +68,7 @@ reviewed_by: ""
 ::: solution exr:hmp-ammonia-for-water
 1. $1{,}2 \times 8500 = \qty{10200}{cm^-1}$, tức 122 kJ/mol. $1{,}2 \times 10\,750 = \qty{12900}{cm^-1}$, tức 154 kJ/mol.
 2. 32 kJ/mol.
-3. Mọi thứ khác. Phải bỏ sáu liên kết với oxygen và tạo sáu liên kết với nitrogen, mà các kệ chỉ là một phần nhỏ trong cái giữ một phối tử (@sec:hmp-size). Hơn nữa, trong nước, các phân tử ammonia còn phải bỏ lớp nước quanh mình. Con số 32 chỉ là một khoản trong một hoá đơn dài.
+3. Mọi thứ khác. Phải bỏ sáu liên kết với oxygen và tạo sáu liên kết với nitơ, mà các kệ chỉ là một phần nhỏ trong cái giữ một phối tử (@sec:hmp-size). Hơn nữa, trong nước, các phân tử ammonia còn phải bỏ lớp nước quanh mình. Con số 32 chỉ là một khoản trong một hoá đơn dài.
 :::
 
 ::: answer exr:hmp-passport

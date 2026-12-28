@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-11-two-towers-of-log-beta from figs/I2/i2-11-opening.py, function towers; fig:che-towers -->
-<metadata id="m3-figure">{"name": "i2-11-two-towers-of-log-beta", "source": "figs/I2/i2-11-opening.py", "function": "towers", "labels": ["fig:che-towers"], "sha256": "467680570421979050b2ccd5d62b4fc495671d09459e17714cb3d1700d6d45da", "kind": "graph", "sidecar": "b1bd14811371dba05669934e576340adbdec124f3aee189c52cbfc62579946b5", "alt": "Two stairs of the logarithm of the constant. With ammonia one stair at 5.06 for two molecules and one at 8.73 for six. With en stairs at 7.32, 13.50 and 17.60 for one, two and three molecules. The gap between the tops is 8.87."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-two-towers-of-log-beta", "source": "figs/I2/i2-11-opening.py", "function": "towers", "labels": ["fig:che-towers"], "sha256": "467680570421979050b2ccd5d62b4fc495671d09459e17714cb3d1700d6d45da", "kind": "graph", "sidecar": "6dda179399c8f81ef0facd0c2802e6cc86a913cf91b7056fced3fb5eb425932b", "alt": "Two stairs of the logarithm of the constant. With ammonia one stair at 5.06 for two molecules and one at 8.73 for six. With en stairs at 7.32, 13.50 and 17.60 for one, two and three molecules. The gap between the tops is 8.87."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

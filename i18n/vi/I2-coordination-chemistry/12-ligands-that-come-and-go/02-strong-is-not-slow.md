@@ -26,7 +26,7 @@ Năm 1950, Adamson, Welker và Volpe làm việc này với cyanide đánh dấu
 Kết quả của các phép đo với cyanide đánh dấu [@begun1959]. Con số là $\log\beta$ cho tất cả phối tử của phức chất, ở những chỗ mà bảng miễn phí chúng tôi dùng có ghi [@phreeqcminteq2024].
 :::
 
-Nickel với bốn cyanide có $\log\beta_4 = 30{,}2$. Hãy viết con số này ra một lần: số một với ba mươi số không theo sau. Trong một cốc có chút cyanide tự do thì hầu như không còn nickel tự do. Xét theo hằng số nào thì đây cũng là một phức chất bền. Vậy mà sự trao đổi "nhanh đến mức không đo được". Khi họ nhìn lần đầu tiên thì nó đã xong rồi.
+Nickel với bốn cyanide có $\log\beta_4 = 30{,}2$. Hãy viết con số này ra một lần: số một với ba mươi số 0 theo sau. Trong một cốc có chút cyanide tự do thì hầu như không còn nickel tự do. Xét theo hằng số nào thì đây cũng là một phức chất bền. Vậy mà sự trao đổi "nhanh đến mức không đo được". Khi họ nhìn lần đầu tiên thì nó đã xong rồi.
 
 Năm mươi hai năm sau, những người khác đo được nó, bằng carbon-13, một đồng vị không phóng xạ, và một nam châm [@monlien2002]. Nickel, palladium và platinum đều làm cùng một hình vuông phẳng với bốn cyanide. Tốc độ của chúng có tỉ lệ 200 000 : 7 : 1. Phức chất bền của nickel thuộc loại nhanh.
 

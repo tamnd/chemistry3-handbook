@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.08pt" height="201.67pt" viewBox="0 0 377.08 201.67">
 <!-- figure i2-12-needle-with-time from figs/I2/i2-12-needle.py, function needle; fig:exg-needle -->
-<metadata id="m3-figure">{"name": "i2-12-needle-with-time", "source": "figs/I2/i2-12-needle.py", "function": "needle", "labels": ["fig:exg-needle"], "sha256": "a3f3bda53a70ab8b92a45d8394c8055c1bf0323b00c222ac4cfe3710358e7457", "kind": "graph", "sidecar": "611bbb532640a31851b6b4968944c1a46453d28b358f2c9c7efa07e314e0e690", "alt": "Six points of the needle against the minutes: 190.6 at 0, 288.0 at 5, 325.5 at 10, 340.7 at 15, 347.8 at 20 and 363.5 at 40. A line at 379.6 is the end, and a dashed line at 285.1 the half of the way. The points cross it a little before 5 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-needle-with-time", "source": "figs/I2/i2-12-needle.py", "function": "needle", "labels": ["fig:exg-needle"], "sha256": "a3f3bda53a70ab8b92a45d8394c8055c1bf0323b00c222ac4cfe3710358e7457", "kind": "graph", "sidecar": "1c9bb6875316f040cafc5e1680c4a425d64e7226dd1065754ee23664bd637f7d", "alt": "Six points of the needle against the minutes: 190.6 at 0, 288.0 at 5, 325.5 at 10, 340.7 at 15, 347.8 at 20 and 363.5 at 40. A line at 379.6 is the end, and a dashed line at 285.1 the half of the way. The points cross it a little before 5 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
