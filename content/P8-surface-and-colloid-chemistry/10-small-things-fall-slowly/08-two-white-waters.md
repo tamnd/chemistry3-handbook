@@ -43,7 +43,7 @@ It takes ten minutes to set up and one hour to watch. After the hour the lab is 
 4. Stir S well for half a minute, up and down, so that nothing lies at the bottom. Take the spoon out. When the water has stopped turning, start the clock. Stir M in the same way.
 
 ::: figure fig:stl-lab-cups {fig=p8-10-lab-two-glasses width=1}
-The two cups from the side at the start. The light lies beside them, and you look from the front, across the light. We draw no result, because nobody has done the lab.
+The table at the start, from the front and from above. The phone lies on its long edge beside the cups, and you look from the front, across the light. We draw no result, because nobody has done the lab.
 :::
 
 **Look.** Turn the light of the room down. The phone lights the cups from the side, and you look from the front. Every five minutes mark on each cup the upper edge of the white, and write the time beside it. The edge will not be sharp. Mark the place where the white is half as bright as in the middle, and do it in the same way each time. Nobody moves a cup.

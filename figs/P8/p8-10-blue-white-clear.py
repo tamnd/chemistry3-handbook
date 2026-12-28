@@ -30,6 +30,6 @@ def blue_white_clear(c):
             way_ = [(x0 - 0.5, 3.3), (x0 + 0.7, 3.4), (x0 + 1.3, 4.3), (x0 + 1.9, 3.2), (x0 + 1.1, 2.6), (x0 + 1.6, 2.1), (x0 + 2.5, 2.7), (x0 + 2.2, 3.9), (x0 + 2.8, 4.75)]
             c.path(way_, color=ORANGE, width=1.5, arrow="->")
         if i == 2:
-            for x, y in crowd(rng, 16, x0 + 0.4, x0 + 2.8, 2.05, 4.65, apart=0.66):
+            for x, y in crowd(rng, 12, x0 + 0.4, x0 + 2.8, 2.05, 4.65, apart=0.62):
                 c.circle((x, y), 0.27, color="muted", width=0.7, dash="dashed")
             c.path([(x0 - 0.5, 3.3), (x0 + 3.75, 3.3)], color=ORANGE, width=1.5, arrow="->")
