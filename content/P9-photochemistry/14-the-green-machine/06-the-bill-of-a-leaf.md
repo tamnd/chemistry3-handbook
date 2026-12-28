@@ -72,3 +72,5 @@ Did you find the 1.6 percent convincing, since it lands in the right place? Be c
 ## Change one thing {#sec:gma-bill-change}
 
 The plant breeders promise a plant whose leaves absorb 0.92 of the light in place of 0.84. How many grams does the field gain on paper? Then think of @fig:gma-light-sugar. On which part of the curve do the leaves at the top of the field stand at noon, and what do they do with more light?
+
+*Our answer.* With 0.92 the leaves take $0.92/0.84 = 1.095$ times as much light. If the rest stays, 19.5 g become 21.4 g. But the top leaves stand on the flat part of the curve at noon. More absorbed light goes through the valve there, and the lower leaves get less. So the field gains less than 9.5 percent, and it may even lose.

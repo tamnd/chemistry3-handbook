@@ -34,28 +34,6 @@ title: Answers and Solutions
 3. In strong light the traps are not the narrow place. The queue is in the chemistry behind them.
 :::
 
-## The data lab
-
-The numbers stand in @sec:gma-bill-compare. *Change one thing:* with 0.92 the leaves take $0.92/0.84 = 1.095$ times as much light. If the rest stays, 19.5 g become 21.4 g. But the top leaves stand on the flat part of the curve at noon. More absorbed light goes through the valve there, and the lower leaves get less. So the field gains less than 9.5 percent, and it may even lose.
-
-## The milestone {#sec:gma-milestone-answers}
-
-*Part 1.* The best line that weighs each point by its error has 0.346 ± 0.007 at zero and the slope 0.0814 ± 0.0024 for each 10¹⁸ atoms in 1 cm³. So
-
-$$ K = \frac{0.0814 \times 10^{-18}\ \mathrm{cm^3} \times 6.022 \times 10^{20}\ \mathrm{L/(mol\,cm^3)}}{0.346} = 142\ \mathrm{L/mol}, $$
-
-with a doubt of 5 from the scatter of the points. A line by hand that gives 130 to 155 is good. *The limit:* the line is a model. The points scatter more than their errors allow, and other people saw such points bend above 300 nm (Chapter 5).
-
-*Part 2.* $k_\mathrm{q} = 100/(19.3 \times 10^{-9}) = 5.2 \times 10^{9}$ L/(mol s). Divided by $7.4 \times 10^{9}$ this is 0.70, so about seven of ten meetings count. *The limit:* the formula for the meetings holds for equal balls in water. *Your sentence:* pairs that were together before the light came also give a straight line, but they do not change the lifetime of the molecules that are left. If the lifetime falls together with the glow, the partners have met by collision.
-
-*Part 3.* The reciprocal of 0.346 is 2.89. On the scale 0.37 the yield is 1.07, on 0.45 it is 1.30, and on 0.535 it is 1.55. The doubt of the line adds ± 0.02 to 0.03, and the doubt of the scale is much larger. All three are above one. One photon cannot give more than one acetyl radical in a first step. So the scale is too high for this event, or the line does not hold down to zero helium, or more than one thing was counted. Nobody in this book can say which. Each of them can be tested: a new measurement at 248 nm, points with less helium, a second detector for another product.
-
-*Part 4.* $0.80 \times 1.39/1.25 = 0.89$, 11 percent more. In the old laboratory nothing had to be done again. The doubt is at least that of the reference, 1.4 percent, and that of the old counts comes on top.
-
-*In full, one example.* "At 295 K and without helium, light of 302 nm gives 1.30 whole acetyl radicals for each absorbed photon, if the yield at 248 nm is 0.45. The line adds a doubt of 0.03. The value is above one, so the scale or the line is in doubt."
-
-*A letter, one example.* "Dear friend, nobody has counted 107 broken molecules after 100 photons. People measured how much *more* often light of 302 nm gives a certain radical than light of 248 nm: 2.89 times. Then somebody multiplied with 0.37, a number from another experiment. One photon can break one molecule at most in a first step, so at least one of the two numbers is not right, or it is used where it does not fit. That is no scandal, it is how one finds out which measurement to repeat."
-
 ## First steps
 
 ::: answer exr:gma-mole-of-sugar

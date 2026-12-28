@@ -45,7 +45,7 @@ A hundred parts of sunlight on their way to the crop. Filled bars: our chain for
 ::: misconception mis:gma-most-of-the-light (Plants use most of the sunlight that falls on them)
 *What is wrong.* The sentence comes from a good feeling: a leaf is dark and green, a forest floor is in shade, so the light must have been used. But absorbed is not stored. Most of the light that a leaf absorbs warms it.
 
-*A test.* Go down @fig:gma-chain and put your finger on the step where more than half of the light has gone. It is the first step. No plant has done anything wrong there. The light had the wrong colour.
+*A test.* Go down @fig:gma-chain (@sec:gma-chain) and put your finger on the step where more than half of the light has gone. It is the first step. No plant has done anything wrong there. The light had the wrong colour.
 
 *A better sentence.* A leaf absorbs most of the *visible* light. A crop stores one or two parts of a hundred of *all* the light.
 :::
@@ -65,7 +65,7 @@ Björkman's leaves did not have this trouble, for they stood in air with much ca
 ::: misconception mis:gma-green-light (Green light is useless for a leaf)
 *What is wrong.* People have seen the spectrum of chlorophyll in a tube. It has a wide hole in the green, and so they think that a leaf lets the green light go.
 
-*A test.* A tube with a thin solution is not a leaf. In a leaf the light goes to and fro between the cells and meets chlorophyll many times. A lettuce leaf took 93 percent of red and blue light, and still 84 percent of white light with much green in it [@zhen2020].
+*A test.* A tube with a thin solution is not a leaf (@sec:gma-green-light). In a leaf the light goes to and fro between the cells and meets chlorophyll many times. A lettuce leaf took 93 percent of red and blue light, and still 84 percent of white light with much green in it [@zhen2020].
 
 *And more.* The red light is caught by the first layers of cells. The green light goes deeper and feeds the lower ones. In strong white light the upper cells have too much, and more green light helped sunflower leaves more than more red light did [@terashima2009].
 
