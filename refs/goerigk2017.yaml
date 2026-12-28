@@ -1,0 +1,14 @@
+key: goerigk2017
+type: article
+authors: [Lars Goerigk, Andreas Hansen, Christoph Bauer, Stephan Ehrlich, Asim Najibi, Stefan Grimme]
+title: "A look at the density functional theory zoo with the advanced GMTKN55 database for general main group thermochemistry, kinetics and noncovalent interactions"
+journal: Physical Chemistry Chemical Physics
+volume: 19
+number: "48"
+pages: "32184-32215"
+year: 2017
+doi: 10.1039/c7cp04913g
+open: false
+note: "Only the abstract was read: 1505 relative energies, 217 variations of functionals, and the sentence that many popular methods, such as B3LYP, are not part of the recommendations."
+uses:
+  Q2/12: "How large the collections of test energies are, and how many functionals ran on them."

@@ -19,7 +19,7 @@ Four reasons for a gap between a computed and a tabulated number: a poor method,
 - *Another quantity.* The two numbers have the same unit and nearly the same name, but they do not mean the same thing.
 - *Another molecule.* The program had one shape of the molecule in the gas, and the measurement had all shapes at once, or a liquid.
 
-We need a word for the number that sits in the judge's chair. It is the **reference**. The *error* of a calculation is then
+We need a word for the number that sits in the judge's chair. It is the *reference*. The *error* of a calculation is then
 
 $$ d = \text{computed} - \text{reference} . $$ {#eq:err-d}
 
@@ -27,7 +27,7 @@ The order matters. With it, a positive $d$ always means "computed too high". You
 
 ## The same thing on both sides {#sec:err-same-thing}
 
-The third of the four ways is the most common one, and it hides well. Take the shake of carbon monoxide. This gas is toxic to breathe, and here it is a pair of balls on a spring. A handbook has two numbers for it: 2143 cm⁻¹ and 2170 cm⁻¹. Which one do you put beside your calculation?
+The third of the four ways is the most common one, and it hides well. Take the shake of carbon monoxide. This gas is toxic to breathe [@nhscarbonmonoxide2025], and here it is a pair of balls on a spring. A handbook has two numbers for it: 2143 cm⁻¹ and 2170 cm⁻¹. Which one do you put beside your calculation?
 
 Both are measured. The first is the band in the spectrum, the step from the lowest level to the next one. The second is what the step would be if the spring were perfect. It comes from several bands together [@huberherzberg2026]:
 
@@ -57,7 +57,7 @@ So use the calculation to find out how good a method is, and the measurement to 
 
 From now on we need a list with real numbers in it. We take 74 molecules out of the table of the opening. They are of six kinds: alkanes, alkenes, benzene with a chain, alcohols, ketones and esters. For each one the file has the measured Gibbs energy for the step from the gas into water, and the same energy computed with balls, springs and charges, by the kind of model of Chapter 9 [@freesolvfile2017]. The program did not know the measured values. We changed the unit to kJ/mol.
 
-For ethanol the file has −20.9 measured and −14.2 computed. Ethanol is a flammable liquid with a flammable vapour, and we need only its number here. The error is $d = -14.2 - (-20.9) = +6.7$ kJ/mol. For ethane it is $10.3 - 7.7 = +2.6$ kJ/mol. Are these two errors of the program?
+For ethanol the file has −20.9 measured and −14.2 computed. Ethanol is a flammable liquid with a flammable vapour [@cameoethanol2026], and we need only its number here. The error is $d = -14.2 - (-20.9) = +6.7$ kJ/mol. For ethane it is $10.3 - 7.7 = +2.6$ kJ/mol. Are these two errors of the program?
 
 ::: figure fig:err-reference-bar {fig=q2-12-reference-with-its-own-bar width=1}
 Four molecules with their measured and computed energies. The bar is the uncertainty in the file. For methanol the computed value lies far outside the bar. For acetone it lies inside, and nobody can say whether the program or the table is off.

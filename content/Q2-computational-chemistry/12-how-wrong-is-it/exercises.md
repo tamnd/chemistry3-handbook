@@ -78,7 +78,7 @@ You want the heat of formation of acetone, $\ce{(CH3)2CO}$, in the gas. (Acetone
 :::
 
 ::: figure fig:err-problem-paper {fig=q2-12-problem-paper-reaction width=1}
-For @exr:err-acetone. A poor reaction, in which ten bonds are made from nothing, and three molecules for a better one.
+For @exr:err-acetone. A poor reaction, in which all nine bonds are new, and three molecules for a better one.
 :::
 
 ::: exercise exr:err-one-bad-line {level=2 kind=data}
@@ -148,7 +148,7 @@ Three methods and a table give the energies of six reactions in kJ/mol. All numb
 | ---: | ---: | ---: | ---: | ---: |
 | 1 | −52 | −49 | −55 | −51 |
 | 2 | −118 | −114 | −121 | −117 |
-| 3 | −87 | −71 | −76 | −73 |
+| 3 | −87 | −75 | −81 | −77 |
 | 4 | +14 | +17 | +10 | +15 |
 | 5 | −205 | −202 | −209 | −192 |
 | 6 | −33 | −29 | −36 | −32 |
@@ -164,7 +164,7 @@ Three methods and a table give the energies of six reactions in kJ/mol. All numb
 A method makes each bond too weak by the same amount $\varepsilon$. Look at the alkanes $\ce{C_nH_{2n+2}}$.
 
 - *(a)* Show that the molecule has $3n + 1$ bonds. How large is the error of its energy to atoms?
-- *(b)* Take $\varepsilon = 1.5$ kJ/mol. Compare methane with hexadecane, $n = 16$. How does an MAE from small molecules mislead you?
+- *(b)* Take $\varepsilon = 1.5$ kJ/mol. Compare methane with decane, $n = 10$. How does an MAE from small molecules mislead you?
 - *(c)* Look at the reaction on paper $\ce{C_nH_{2n+2} + (n-2) CH4 -> (n-1) C2H6}$. Show that both sides have the same bonds. What is the error now?
 - *(d)* The same method also leaves out a weak attraction between each two $\ce{CH2}$ groups that stand near each other. Does this error go away in the reaction of (c)? In which direction is the energy of a long chain wrong?
 - *(e)* How would you find out, with a table of ten alkanes, which of the two errors a method has?

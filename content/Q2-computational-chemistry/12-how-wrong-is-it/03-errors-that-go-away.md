@@ -53,7 +53,7 @@ An **isodesmic reaction** has the same number of bonds of each type on its two s
 The word is from Greek and means "equal bonds". Such reactions often exist on paper only [@wikipediaisodesmic2026]. That does not matter. A heat depends on the start and the end and not on the way (@law:hea-hess), so a reaction that no flask has ever seen is as good as any other.
 
 ::: figure fig:err-same-bonds {fig=q2-12-same-bonds-both-sides width=1}
-A reaction on paper. An OH group moves from methanol to ethane. Each side has one bond of the type C–C, one C–O, one O–H and nine C–H.
+A reaction on paper. An OH group moves from methanol to ethane. Each side has one $\ce{C-C}$ bond, one $\ce{C-O}$, one $\ce{O-H}$ and nine $\ce{C-H}$.
 :::
 
 Count them in @fig:err-same-bonds. Methanol has three $\ce{C-H}$, one $\ce{C-O}$ and one $\ce{O-H}$. Methanol is toxic and its vapour burns [@pubchemmethanol2026], but here it stays on paper. Ethane has six $\ce{C-H}$ and one $\ce{C-C}$. On the other side ethanol has five $\ce{C-H}$, one $\ce{C-C}$, one $\ce{C-O}$ and one $\ce{O-H}$, and methane has four $\ce{C-H}$. Nine, one, one and one on each side. The recipe is short.
@@ -74,7 +74,7 @@ Rule 6 is the price. The small molecules must have good measured values, because
 Now we test it. We want one number for ethanol: its energy, with the nuclei at rest. There are three ways to compute it.
 
 - *From the atoms:* $\ce{C2H5OH -> 2 C + 6 H + O}$. All eight bonds break, and nothing cancels.
-- *From two gases:* $\ce{2 CO + 4 H2 -> C2H5OH + H2O}$. Carbon monoxide is a toxic gas, and here it is a formula. Electron pairs stay pairs, but strong bonds become other ones.
+- *From two gases:* $\ce{2 CO + 4 H2 -> C2H5OH + H2O}$. Carbon monoxide is a toxic gas [@nhscarbonmonoxide2025], and here it is a formula. Electron pairs stay pairs, but strong bonds become other ones.
 - *With equal bonds:* $\ce{CH3OH + C2H6 -> C2H5OH + CH4}$.
 
 The reference has 3394.2, −363.1 and −21.3 kJ/mol for the three, from the set W4-11 [@karton2011]. If a method were perfect, each way would give the right energy of ethanol. Here are the errors of real ones, computed by us with shapes from the same set.
