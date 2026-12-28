@@ -1,4 +1,4 @@
-"""The chains, films, bubbles and numbers of the figures of P8, Chapter 12.
+"""The chains, films, bubbles and numbers of the figures of P8, Chapters 12 and 13.
 
 A coat of chains is green, water is blue, oil is yellow, the head of a soap is red, soot is dark. Lengths of a drawing are in
 centimetres of the page, gaps in nm, energies in units of kT at 25 °C, pressures in Pa. Each number of the chapter that a figure

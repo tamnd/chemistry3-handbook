@@ -1,7 +1,7 @@
 ---
 title: Chiếc cốc tự rửa sạch
 source: content/E2-environmental-chemistry/01-where-it-goes/06-the-glass-that-washes-itself.md
-source_hash: 3ff814e6
+source_hash: 7f19da43
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Hãy viết ba dự đoán trước khi bắt đầu. Sau 5 lượt tôi đã l�
 - **Sàn ướt** thì trơn. Lau ngay mỗi chỗ nước đổ.
 - **Cốc vỡ:** một người lớn nhặt mảnh vỡ, chân đi giày và tay lót một miếng vải dày. Cốc nhựa trong là lựa chọn tốt hơn, vì tay ướt dễ làm rơi đồ.
 - **Cái cân:** cân nhỏ thường có pin cúc áo. Pin mắc trong cổ họng của trẻ gây tổn thương nặng chỉ trong vòng hai giờ [@poisoncontrolbattery2026]. Nắp ngăn pin luôn đóng. Nếu bạn nghĩ một em nhỏ đã nuốt pin, hãy gọi ngay trung tâm chống độc hoặc số cấp cứu, và đừng chờ đến khi có dấu hiệu. Làm xong, hãy cất cân ở nơi trẻ nhỏ không với tới.
-- **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Gọi trung tâm chống độc trong lúc rửa.
+- **Vào mắt:** rửa ngay bằng thật nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026].
 - **Đổ bỏ:** nước màu đổ vào bồn rửa. Bắp cải bỏ vào rác thực phẩm.
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc.** Nếu có người không thở được, bị co giật hoặc không đánh thức được, hãy gọi ngay số cấp cứu của nước bạn. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi cả hai số vào đây trước khi bắt đầu: ______ và ______
 

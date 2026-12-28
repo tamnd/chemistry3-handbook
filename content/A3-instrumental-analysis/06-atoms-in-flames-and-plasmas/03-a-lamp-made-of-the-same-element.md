@@ -9,7 +9,7 @@ Nearly all atoms in the flame can absorb. So take a white lamp, a flame with zin
 A free atom takes light of one colour only. How sharp is "one"? The atoms in a flame fly about. A sodium atom at 2,500 K makes 1,500 metres in a second. If it flies towards the lamp, the light seems a little bluer to it, and if it flies away, a little redder. You know this from the horn of a car that passes you.
 
 The shift is as large as the ratio of the two speeds. Light makes 300 million metres in a second. So
-$$ \frac{\Delta\lambda}{\lambda} \approx \frac{1.5 \times 10^{3}}{3.0 \times 10^{8}} = 5 \times 10^{-6}, \qquad \Delta\lambda \approx 5 \times 10^{-6} \times \qty{589}{nm} \approx \qty{3}{pm}. $$
+$$ \frac{\Delta\lambda}{\lambda} \approx \frac{\qty{1.5}{} \times 10^{3}}{\qty{3.0}{} \times 10^{8}} = 5 \times 10^{-6}, \qquad \Delta\lambda \approx 5 \times 10^{-6} \times \qty{589}{nm} \approx \qty{3}{pm}. $$
 
 The full calculation takes atoms of all speeds and directions and measures the width at half height. For sodium at 2,500 K it gives 4.4 pm. The collisions in the flame make the line wider still. We leave this out, because it does not change the argument.
 

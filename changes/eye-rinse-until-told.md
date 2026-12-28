@@ -1,0 +1,1 @@
+- Safety: six pages (P2 2, A1 3, A2 5, M1 4, B1 13, T4 11) said to rinse an eye with water but not how long; they now say to rinse until the poison centre says stop, or at least 15 to 20 minutes when nobody can call.

@@ -93,6 +93,9 @@ chbFigure("arrows-in-space-under-s4", (function () {
   }
   function act(m, p) { return m.map(function (r) { return r[0] * p[0] + r[1] * p[1] + r[2] * p[2]; }); }
   function room(p) { return [p[1], p[2], p[0]]; }               // x to the reader, y to the right, z up
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -108,7 +111,7 @@ chbFigure("arrows-in-space-under-s4", (function () {
       var pieces = S.molecule(mol, o, t.f2).concat(cube([Q, Q, Q], o, t), arrows([0, 0, 0], k, 0.85, o, t, true));
       OLD.forEach(function (p) { pieces.push(ring(room(p), 0.32, o, t, 'fill="none" stroke="#6B7280" stroke-width="1.6" stroke-dasharray="5 4"')); });
       if (v.mirror) pieces = pieces.concat(sheet([0.95, 0, 0], [0, 0, 0.95], o, t));
-      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(pieces) + numbers(372, 145, k, ["x", "y", "z"], COLOUR, 46, 38, t);
+      return decimals('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(pieces) + numbers(372, 145, k, ["x", "y", "z"], COLOUR, 46, 38, t), t);
     },
   };
 })());

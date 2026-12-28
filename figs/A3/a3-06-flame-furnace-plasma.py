@@ -19,7 +19,7 @@ ROWS = [(n, a + 273, b + 273, GLOW) for n, a, b in FLAMES] + [("graphite furnace
 def places(c):
     page(c, FULL, H)
     f = ph.Frame(c, (0, 11000), (0, 5), box=(5.0, 1.05, 13.0, 5.6))
-    f.axes("", "", "", "", xticks=(0, 2000, 4000, 6000, 8000, 10000), xticklabels=("0", "2,000", "4,000", "6,000", "8,000", "10,000"), yticks=(), grid=True, over=(0.2, 0))
+    f.axes("", "", "", "", xticks=(0, 2000, 4000, 6000, 8000, 10000), xticklabels=("0", "2{,}000", "4{,}000", "6{,}000", "8{,}000", "10{,}000"), yticks=(), grid=True, over=(0.2, 0))
     for k, (name, a, b, ink) in enumerate(ROWS):
         y = 4.5 - k
         (x0, y0), (x1, y1) = f(a, y - 0.27), f(b, y + 0.27)

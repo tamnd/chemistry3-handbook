@@ -19,6 +19,7 @@ Four cups get the same peroxide. Three get different amounts of yeast, and one g
 An adult stays at the table from the first bag to the last rinse.
 
 - **Wear:** safety glasses for everybody at the table, the whole time, and an old shirt. Foam throws small drops, and peroxide irritates the eyes. It also takes the colour out of cloth. Open the bags of yeast and starch slowly, so that you breathe no dust.
+- **Allergy:** ask everybody first. A person with an allergy to yeast or to moulds does not do this lab and is not in the room, and this holds for the adult too. If lips, face or tongue swell, or if somebody struggles to breathe, call the emergency number at once [@nhsanaphylaxis2026].
 - **Open cups only.** Each cup makes about 200 mL of oxygen, and a closed vessel can burst. Never do this in a bottle, a bag or a jar with a lid, and not in anything with a narrow neck. Take wide, clear cups of half a litre. They have room for all the liquid and all the gas together.
 - **Work in the sink or on a tray.** The foam can run over, and the cup gets about 10 degrees warmer. Do not put your face over a cup, and open a window. Oxygen makes a flame burn faster, so there is no candle and no other flame near the cups.
 - **Do not mix:** the peroxide stays away from vinegar, bleach and every cleaning product. Take peroxide of 3 percent and no stronger.

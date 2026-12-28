@@ -29,7 +29,7 @@ Hai nguyên tử oxygen tranh nhau một chỗ trong ethanol. Ở thí nghiệm 
 Hãy đặt dấu lên ion hydroxide. Ở cuốn sách A, ion hydroxide đi đến C=O và ở lại đó, nên cuối cùng dấu nằm trong ion ethanoate. Ở cuốn sách B, nó đi đến $\ce{CH2}$ và trở thành nhóm OH của ethanol. Hãy lấy ngón tay dò theo nguyên tử nặng ở @fig:evi-where-the-mark-goes.
 
 ::: figure fig:evi-where-the-mark-goes {fig=o3-01-where-the-mark-goes width=1}
-Dấu đi về đâu ở mô hình A và ở mô hình B. Liên kết bị cắt được vẽ bằng nét gạch. Hai sản phẩm ở hai bên có tên như nhau, và chỉ nguyên tử nặng mới phân biệt được chúng.
+Dấu đi về đâu ở mô hình A và ở mô hình B. Liên kết bị cắt được vẽ bằng nét đứt. Hai sản phẩm ở hai bên có tên như nhau, và chỉ nguyên tử nặng mới phân biệt được chúng.
 :::
 
 Người ta đã tìm thấy gì? Năm 1934, Michael Polanyi và A. L. Szabo cắt một ester của ethanoic acid với một alcohol dài hơn là pentanol, trong nước có oxygen nặng. Liên kết giữa nguyên tử oxygen và C=O mở ra [@polanyi1934; @ashenhurst2022]. Hỏi từ phía bên kia cũng được câu trả lời ấy. Khi ethyl propanoate mang dấu bên cạnh nhóm ethyl, cuối cùng dấu nằm trong ethanol [@columbiaacyl2026]. Với các ester này, cuốn sách B bị loại, và chúng ta gập nó lại.
@@ -37,7 +37,7 @@ Người ta đã tìm thấy gì? Năm 1934, Michael Polanyi và A. L. Szabo c�
 Dấu có ở yên chỗ người ta đặt không? Giả sử pentanol và nước tự đổi nguyên tử oxygen cho nhau, chẳng cần ester nào. Lúc ấy dấu không nói lên điều gì. Vậy người ta phải cho pentanol, không kèm ester, vào nước nặng rồi chờ. Pentanol không nhận oxygen nặng nào [@ashenhurst2022]. Một thí nghiệm thuộc loại này gọi là *thí nghiệm đối chứng*. Đó là nửa buồn tẻ của công việc, và thiếu nó thì nửa kia chẳng có giá trị gì.
 
 ::: figure fig:evi-mass-spectrum-of-the-answer {fig=o3-01-mass-spectrum-of-the-answer width=1}
-Một cái cân dành cho phân tử cho thấy câu trả lời như thế nào. Tính ra cho loại nước có một nửa oxygen là oxygen nặng, và chỉ vẽ các pic của phân tử nguyên vẹn. Ở mô hình A, ethanoic acid có thêm một pic cao hơn hai đơn vị khối lượng. Ở mô hình B, ethanol có pic ấy.
+Một cái cân dành cho phân tử cho thấy câu trả lời như thế nào. Tính ra cho loại nước có một nửa oxygen là oxygen nặng, và chỉ vẽ các pic của phân tử nguyên vẹn. Ở mô hình A, ethanoic acid có thêm một pic nằm ở khối lượng lớn hơn hai đơn vị. Ở mô hình B, ethanol có pic ấy.
 :::
 
 ## Cần bao nhiêu dấu? {#sec:evi-how-much}
@@ -55,10 +55,10 @@ Không cần đánh dấu mọi nguyên tử oxygen của nước. Một phần 
 :::
 
 ::: figure fig:evi-mark-is-diluted {fig=o3-01-mark-is-diluted width=1}
-Phần của dấu trong oxygen của các sản phẩm theo phần của nó trong nước, với con đường A. Đường nét gạch là điều bạn tìm thấy nếu bản thân acid đổi cả hai nguyên tử oxygen của nó với nước. Một điểm nằm trên đường ấy là một lời cảnh báo.
+Phần của dấu trong oxygen của các sản phẩm theo phần của nó trong nước, với con đường A. Đường nét đứt là điều bạn tìm thấy nếu bản thân acid đổi cả hai nguyên tử oxygen của nó với nước. Một điểm nằm trên đường ấy là một lời cảnh báo.
 :::
 
-Đường nét gạch ở @fig:evi-mark-is-diluted cho thấy một cái dấu có thể nói dối bạn ra sao. Nếu acid đổi các nguyên tử oxygen của nó với nước *sau* phản ứng, bạn tìm thấy trung bình 10 phần trăm. Đọc vội thì con số ấy nói "còn nhiều hơn cả mức mô hình A dự đoán". Đọc kĩ thì nó nói "chỗ này không yên, và mình cần thêm một thí nghiệm đối chứng".
+Đường nét đứt ở @fig:evi-mark-is-diluted cho thấy một cái dấu có thể nói dối bạn ra sao. Nếu acid đổi các nguyên tử oxygen của nó với nước *sau* phản ứng, bạn tìm thấy trung bình 10 phần trăm. Đọc vội thì con số ấy nói "còn nhiều hơn cả mức mô hình A dự đoán". Đọc kĩ thì nó nói "chỗ này không yên, và mình cần thêm một thí nghiệm đối chứng".
 
 ## Điều mà dấu không nói {#sec:evi-mark-silent}
 

@@ -16,7 +16,7 @@ readout:
 say:
   s1:
     en: "The pocket puts in one wrong letter in 100,000. That makes a thousand. How many will be left behind the third gate?"
-    vi: "Trong 100.000 chữ, túi chọn chữ đặt sai một chữ. Tổng cộng là một nghìn chữ sai. Sau cổng thứ ba sẽ còn bao nhiêu?"
+    vi: "Trong 100 000 chữ, túi chọn chữ đặt sai một chữ. Tổng cộng là một nghìn chữ sai. Sau cổng thứ ba sẽ còn bao nhiêu?"
   s2:
     en: "The second look lets one wrong letter in 100 pass. Ten are left."
     vi: "Lần nhìn thứ hai chỉ để lọt một trong 100 chữ sai. Còn lại mười chữ."
