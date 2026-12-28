@@ -25,7 +25,7 @@ Two promoters won by 1911, alumina and potassium (@fig:hab-trials). They are sti
 What does the iron do? It breaks the molecules in pieces, and it holds the pieces until the right ones meet.
 
 ::: figure fig:hab-steps {fig=t4-04-steps-on-iron width=1}
-Six pictures of one place on the iron. The second step decides about the speed of all the others.
+Six pictures of one place on the iron. The second step decides about the speed of all the others. More hydrogen lands all the time, and we did not draw it.
 :::
 
 Follow @fig:hab-steps. (1) Nitrogen and hydrogen land on the iron. (2) The nitrogen molecule comes apart, and each atom sits by itself on the metal. (3) The hydrogen comes apart too. (4) A hydrogen atom walks over to a nitrogen atom and binds. (5) A second and a third one come. (6) The ammonia flies off, and the place is free again.
