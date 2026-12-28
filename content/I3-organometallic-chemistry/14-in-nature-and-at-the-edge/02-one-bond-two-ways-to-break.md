@@ -70,7 +70,7 @@ $$ \frac{k_\text{enzyme}}{k_\text{water}} = \mathrm{e}^{(131 - 67) \times 1000/(
 *Compare.* The paper from which we took the two numbers speaks of roughly $10^{12}$ for these enzymes [@tsybizova2023]. Our estimate is smaller. The 67 is an upper limit, so the true factor can be larger than ours.
 :::
 
-How can a protein make a bond cheap? It cannot change what cobalt and carbon are. It can make the *whole* molecule unhappy before the break and at ease after it. Computations for one enzyme give the largest share to the protein, which bends the sugar at its bond to the cobalt [@marsh2012]. In that computation the break costs only about 4 kcal/mol. And measurements say that in this enzyme the bond and its two halves are in balance, nearly one to one [@marsh2012]. No person has seen the free radical of the sugar in an enzyme so far, says the same review of 2012. It is there for too short a time.
+How can a protein make a bond cheap? It cannot change what cobalt and carbon are. But it can hold the *whole* molecule in a strained shape before the break, and the strain is gone after it. Computations for one enzyme give the largest share to the protein, which bends the sugar at its bond to the cobalt [@marsh2012]. In that computation the break costs only about 4 kcal/mol. And measurements say that in this enzyme the bond and its two halves are in balance, nearly one to one [@marsh2012]. No person has seen the free radical of the sugar in an enzyme so far, says the same review of 2012. It is there for too short a time.
 
 ## A cork in a bottle {#sec:cbl-cork}
 
