@@ -1,7 +1,7 @@
 ---
 title: Mọi thứ đều run
 source: content/A3-instrumental-analysis/02-noise/02-the-tremble-of-things.md
-source_hash: fa1178d5
+source_hash: 24a3bd8e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $$ s_V = \sqrt{4\,k_\mathrm{B}\,T\,R\,\Delta f}. $$ {#eq:noi-warm}
 
 Một điện trở 1 MΩ nằm trong căn phòng 25 °C. Trong dải 1 Hz nó cho nhiễu bao nhiêu?
 
-$$ s_V = \sqrt{4 \times 1.381\times 10^{-23} \times 298 \times 10^{6} \times 1} = 1.3\times 10^{-7}\ \mathrm{V} = 0.13\ \text{µV}. $$
+$$ s_V = \sqrt{4 \times \qty{1.381}{}\times 10^{-23} \times 298 \times 10^{6} \times 1} = \qty{1.3}{}\times 10^{-7}\ \mathrm{V} = \qty{0.13}{}\ \text{µV}. $$
 
 Theo định luật Ohm, nhìn từ ngoài thì như có một dòng bằng 0,13 µV chia cho 1 MΩ, tức là 0,13 pA.
 
