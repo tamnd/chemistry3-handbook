@@ -16,8 +16,7 @@ The quantities of this volume, with their SI units and the chapter where they co
 | $\lambda$ | decay constant, the chance for each second | 1/s | 3 |
 | $t_{1/2}$, $\tau$ | half-life, mean life | s | 3 |
 | $\mathcal{A}$ | activity | Bq | 3 |
-| $\mathcal{A}_\mathrm{m}$ | activity for each kilogram | Bq/kg | 3 |
-| $f$ | share of the decays that go one way | none | 3 |
+| $b_i$ | share of the decays that go the way $i$ | none | 3 |
 | $n$, $B$ | counts, counts of the background | none | 4 |
 | $r$, $r_\mathrm{g}$, $r_\mathrm{b}$ | rate of a counter, with a sample, without one | 1/s | 4 |
 | $\varepsilon$ | efficiency, counts for each decay | none | 4 |
@@ -32,17 +31,19 @@ The quantities of this volume, with their SI units and the chapter where they co
 | $q$ | energy of one decay that stays | J | 6 |
 | $p$, $c$ | share without the dose, extra chance for each sievert | none, 1/Sv | 6 |
 | $k_\mathrm{b}$, $t_\mathrm{b}$ | loss from a body by its own chemistry, and the half-life of this loss | 1/s, s | 6 |
-| $\mathcal{A}_\mathrm{s}$ | activity for each square metre | Bq/m² | 6, 14 |
 | $F$ | share of the radiocarbon of the standard | none | 7 |
 | $t_\mathrm{BP}$ | radiocarbon age, before 1950 | s | 7 |
-| $D_\mathrm{r}$ | how a substance divides itself between two places | none | 8 |
+| $\mathcal{A}_\mathrm{m}$ | activity for each kilogram | Bq/kg | 8, 14 |
 | $x$, $x_0$ | share of the marked atoms, now and at the start | none | 9 |
-| $n_\mathrm{p}$, $\dot n$, $t_\mathrm{s}$ | stock, flow, mean stay | mol, mol/s, s | 9 |
+| $n_\mathrm{p}$, $\dot n$, $t_\mathrm{p}$ | stock, flow, mean stay | mol, mol/s, s | 9 |
 | $\sigma$ | cross-section of a nucleus | m² | 10 |
 | $\phi$ | particles through an area in a time | 1/(m² s) | 10 |
 | $R$ | new nuclei in a time | 1/s | 10 |
+| $f$ | share of the decays that lead to the daughter we want | none | 10 |
 | $Y$ | fission yield, atoms for 100 splits | none | 11 |
 | $\Delta_\mathrm{ads}H$ | heat of holding on to a surface | J/mol | 12 |
+| $D_\mathrm{r}$ | how a substance divides itself between two places | none | 12 |
+| $\mathcal{A}_\mathrm{s}$ | activity for each square metre | Bq/m² | 14 |
 | $T$ | from the soil to the plant, a ratio | none | 14 |
 
 ## What stands around a letter {#sec:p10-around-a-letter}
@@ -54,7 +55,7 @@ The quantities of this volume, with their SI units and the chapter where they co
 | the index 0 | at the start, or before the wall |
 | the index 1, 2 | the mother, the daughter |
 | the index g, b | with the sample, and the background alone |
-| the index s | an added marked portion (Chapter 8), or a square metre (Chapters 6 and 14) |
+| the index s | an added marked portion (Chapter 8), or a square metre (Chapter 14) |
 | the index m | for each kilogram |
 | α, β⁻, β⁺, γ | alpha, beta, positron, gamma |
 | BP | years before 1950, not before today |
@@ -64,26 +65,28 @@ The quantities of this volume, with their SI units and the chapter where they co
 
 | Letter | Its jobs | Where |
 | :------- | :------------------------------------------------ | :-------------------- |
-| $E$ | the energy of a ray, in MeV | Chapters 1 to 5 |
-| | the effective dose, in sievert | Chapters 6, 13 and 14 |
+| $E$ | the energy of a ray, in MeV | Chapters 1 to 5, 10, 11 and 13 |
+| | the effective dose, in sievert | Chapter 6 |
 | $D$ | the absorbed dose | Chapter 6 |
-| | with the index r, a ratio of two places | Chapters 8 and 12 |
+| | the number of daughters | Chapter 7 |
+| | with the index r, a ratio of two places | Chapter 12 |
 | $N$ | how many nuclei | nearly everywhere |
 | | with the index n, how many neutrons | Chapter 2 |
 | | with the index A, Avogadro's number | Chapter 3 |
-| $M$ | the mass number | Chapters 2, 5 and 10 to 12 |
+| $M$ | the mass number | Chapters 1, 2, 5 and 10 to 12 |
+| | the number of mothers | Chapter 7 |
 | | the molar mass | @eq:clk-grams |
 | $F$ | the share of radiocarbon; there is no Faraday constant here | Chapter 7 |
 | $\lambda$ | the decay constant; there is no wavelength here | everywhere |
-| $\sigma$ | a cross-section; a standard deviation is written $u$ | Chapters 10 to 12 |
-| $f$ | the share of one way out | Chapter 3 |
+| $\sigma$ | a cross-section; a standard deviation is written $u$ | Chapter 10 |
+| $f$ | the share of one way out, which Chapter 3 writes as $b_i$ | Chapter 10 |
 | | the share that is from the older fallout | Chapter 14 |
 | $R$ | how many new nuclei in a time | Chapter 10 |
 | | a ratio of two caesiums; in Chapter 2 once the radius of a nucleus | Chapter 14 |
 | $T$ | the energy of an electron after a push | Chapter 5 |
 | | the ratio from soil to plant | Chapter 14 |
 | $t_\mathrm{b}$ | the time for which the background was counted | Chapter 4 |
-| | the half-life by which a body loses a substance | Chapter 6 |
+| | the half-life by which a body loses a substance | Chapters 6 and 13 |
 
 Two warnings for the bookshelf. Physics books write $A$ for the mass number and often for the activity too, and $N$ for the neutrons. And many papers use $\sigma$ for the scatter of a count and for the cross-section on the same page.
 

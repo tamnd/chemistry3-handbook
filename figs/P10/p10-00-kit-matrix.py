@@ -4,7 +4,7 @@ from _p10_00 import BACK, FULL, GREY, MOTHER, PALE, figure, materials, tint, wor
 
 LABS = materials()
 NAMES = {"lab:clk-a-hundred-atoms": ("hundred", "atoms"), "lab:clk-two-steps": ("two", "steps"), "lab:dse-my-own-year": ("own", "year"), "lab:old-rings": ("tree", "rings"),
-         "lab:inv-fish-and-beans": ("fish", "to count"), "lab:fol-bells-in-a-chain": ("three", "boxes"), "lab:mkn-find-the-missing-partner": ("lost", "partner"),
+         "lab:inv-fish-and-beans": ("count", "fish"), "lab:fol-bells-in-a-chain": ("three", "boxes"), "lab:mkn-find-the-missing-partner": ("lost", "partner"),
          "lab:edg-hop-along-the-wall": ("a cold", "wall"), "lab:pet-plan-a-morning": ("a busy", "day"), "lab:fal-date-the-mud": ("old", "mud")}
 ROWS = (("sheets of paper", "paper"), ("dice, 12 mm or more", "dice"), ("scissors, blunt ends", "scissors"), ("roll of sticky tape", "sticky-tape"))
 assert [label for _, label, _ in LABS] == list(NAMES), [label for _, label, _ in LABS]

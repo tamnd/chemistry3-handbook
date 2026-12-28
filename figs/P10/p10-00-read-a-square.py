@@ -32,7 +32,7 @@ def draw(c):
         rect(c, x - S / 2, y - S / 2, x + S / 2, y + S / 2, color="white", fill=ink if stable else tint(ink, 0.78), width=1.6)
         if (z, n) == (19, 21):
             c.polygon([(x - S / 2, y - S / 2), (x + S / 2, y - S / 2), (x + S / 2, y + S / 2)], fill=tint(CAPTURE, 0.6), color=None)
-        dx, dy = {(19, 21): (0, 0.32), (18, 20): (0.2, -0.44)}.get((z, n), (0, 0))
+        dx, dy = {(19, 21): (0, 0.32), (18, 20): (0.12, -0.44)}.get((z, n), (0, 0))
         words(c, x + dx, y + dy, f"{NAMES[z]}-{z + n}", color="white" if stable else INK)
     x, y = at(19, 21)
     rect(c, x - S / 2, y - S / 2, x + S / 2, y + S / 2, color=INK, width=2.0)

@@ -43,7 +43,7 @@ A novel with many people needs a list of its characters. Here are the nuclides t
 | uranium-238 | 4.468 billion years | alpha | 12,000 | the mother of the staircase (@sec:clk-staircase) |
 | thorium-232 | 14.0 billion years | alpha | 4100 | the slowest clock of this list (Chapter 1) |
 
-*Table: The nuclides of this volume, sorted by half-life. Half-lives and ways of decay are from the Live Chart of the International Atomic Energy Agency [@iaealivechart2026]. The fourth column is computed with @eq:clk-grams and the masses of 2020 [@wang2021b]. A way with less than one decay in a hundred is left out.*
+*Table: The nuclides of this volume, sorted by half-life. Half-lives and ways of decay are from the Live Chart of the International Atomic Energy Agency [@iaealivechart2026]. The fourth column is computed with @eq:clk-grams and the masses of 2020 [@wang2021b]. A way with less than one decay in a hundred is left out. For flerovium-289 the source has 100 alpha decays in a hundred and beside them 6 nuclei that split. Both cannot be right, and we print the alpha decay only.*
 
 "Capture" means that the nucleus takes in one of its own electrons (@def:nls-electron-capture). Potassium-40 sends out a beta ray in 89 decays of 100 and captures an electron in 11. A gamma ray often follows an alpha or a beta decay at once, and the table does not say so.
 
@@ -51,9 +51,9 @@ The column "in 1 g" is a way to compare, as one compares cities by "people for e
 
 ## Three things to see {#sec:p10-three-things-in-the-list}
 
-**The numbers fall as the lives grow.** From the first line to the last, the decays per second in a gram fall by a factor of $3 \times 10^{21}$. A nucleus that waits long clicks seldom. So "it lives for billions of years" is no sign of strength (@mis:clk-long-is-dangerous). The product of the two columns is the number of atoms in the gram, up to the factor $\ln 2$. Between the lightest and the heaviest nuclide of the list this number changes by a factor of 80, and beside $10^{21}$ this is little.
+**The numbers fall as the lives grow.** From the first line to the last, the decays per second in a gram fall by a factor of $3 \times 10^{21}$. A nucleus that waits long clicks seldom. So "it lives for billions of years" is no sign of strength (@mis:clk-long-is-dangerous). The product of the two columns is the number of atoms in the gram, up to the factor $\ln 2$. Between tritium and uranium-238 this number changes by a factor of 80, and beside $10^{21}$ this is little.
 
-**They do not fall evenly.** Look at carbon-14. It lives longer than radium-226, and still a gram of it has nearly five times the decays. Why? A gram of carbon-14 has 16 times as many atoms, because each is lighter. The half-life is only 3.6 times as long. Phosphorus-32 and tritium jump up for the same reason.
+**They do not fall evenly.** Look at carbon-14. It lives longer than radium-226, and still a gram of it has four and a half times the decays. Why? A gram of carbon-14 has 16 times as many atoms, because each is lighter. The half-life is only 3.6 times as long. Phosphorus-32 and tritium jump up for the same reason.
 
 **Neighbours in the table are not neighbours in chemistry.** Barium-140 and phosphorus-32 have nearly the same half-life. One goes with calcium, the other builds DNA. The clock says when, and the electrons say where. Half of this volume lives from the difference (@law:fol-same-chemistry).
 

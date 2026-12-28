@@ -36,14 +36,14 @@ def six(c):
     words(c, x + W / 2, y + 0.25, "time in half-lives")
 
     x, y = frame(c, 1, "Flow and stay")
-    rect(c, x + 1.3, y + 1.45, x + 3.0, y + 2.75, color=MOTHER, fill=tint(MOTHER, 0.85))
+    rect(c, x + 1.22, y + 1.45, x + 2.92, y + 2.75, color=MOTHER, fill=tint(MOTHER, 0.85))
     for i in range(4):
         for j in range(3):
-            c.circle((x + 1.55 + 0.4 * i, y + 1.7 + 0.4 * j), 0.1, fill=MOTHER, color=None)
-    way(c, (x + 0.2, y + 2.4), (x + 1.2, y + 2.4), color=INK, width=2.0)
-    way(c, (x + 3.1, y + 1.8), (x + 4.1, y + 1.8), color=DAUGHTER, width=2.0)
-    words(c, x + 0.65, y + 2.75, "flow in")
-    words(c, x + 3.6, y + 1.42, "flow out", color=DAUGHTER)
+            c.circle((x + 1.47 + 0.4 * i, y + 1.7 + 0.4 * j), 0.1, fill=MOTHER, color=None)
+    way(c, (x + 0.2, y + 2.4), (x + 1.12, y + 2.4), color=INK, width=2.0)
+    way(c, (x + 3.02, y + 1.8), (x + 4.1, y + 1.8), color=DAUGHTER, width=2.0)
+    words(c, x + 0.62, y + 2.95, "flow in")
+    words(c, x + 3.62, y + 1.42, "flow out", color=DAUGHTER)
     words(c, x + W / 2, y + 1.05, "each stays for a while")
     words(c, x + W / 2, y + 0.35, "stock = flow $\\times$ stay")
 
