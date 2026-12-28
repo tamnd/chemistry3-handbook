@@ -4,7 +4,7 @@
 
 ## What it holds
 
-Counts per minute of the water, the emptied bottle, the filter and the pipette for four bottles that were opened after 0, 1, 2 and 3 days, for the lab `lab:inv-where-did-it-go` in Chapter 8 of P10. We chose the shares, and four percent are missing in each bottle. The shares fall with the half-life of lanthanum-140, 1.67858 days, from the Live Chart of Nuclides (`iaealivechart2026` in `refs/`).
+Counts per minute of the water, the emptied bottle, the filter and the pipette for four bottles that were opened after 0, 1, 2 and 3 days, for the lab `lab:inv-where-did-it-go` in Chapter 8 of P10. We chose the shares, and four percent are missing in each bottle. The shares fall with the half-life of lanthanum-140, 1.67858 days, from the Live Chart of Nuclides (<https://www-nds.iaea.org/relnsd/vcharthtml/api_v0_guide.html>, `iaealivechart2026` in `refs/`).
 
 ## Uncertainty
 
