@@ -1,0 +1,14 @@
+key: voccia2022
+type: article
+authors: [Maria Voccia, Lukas Odenwald, Maximilian Baur, Fei Lin, Laura Falivene, Stefan Mecking, Lucia Caporaso]
+title: "Mechanistic Insights into Ni(II)-Catalyzed Nonalternating Ethylene-Carbon Monoxide Copolymerization"
+journal: "Journal of the American Chemical Society"
+year: 2022
+volume: "144"
+number: "33"
+pages: "15111-15117"
+doi: 10.1021/jacs.2c04563
+open: true
+note: "CC BY 4.0. The introduction was read in Europe PMC (PMC9413223)."
+uses:
+  I3/08: "Strong binding and low barriers of carbon monoxide usually lead to chains that alternate strictly."

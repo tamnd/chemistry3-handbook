@@ -26,10 +26,10 @@ def phosphine(c):
     page(c, FULL, 2.3)
     x0, y0, w, h = 1.3, 1.05, 11.5, 4.1
     fx, fy = (lambda v: x0 + w * v / 0.55), (lambda v: y0 + h * v / 7)
-    for v in range(0, 8):
+    for v in range(8):
         c.segment((x0, fy(v)), (x0 + w, fy(v)), color="light", width=0.6)
         say(c, x0 - 0.12, fy(v), str(v), pos="left", size="footnotesize")
-    for i in range(0, 12):
+    for i in range(12):
         c.segment((fx(0.05 * i), y0), (fx(0.05 * i), y0 + h), color="light", width=0.6)
         if i % 2 == 0:
             say(c, fx(0.05 * i), y0 - 0.3, f"{0.05 * i:.1f}", size="footnotesize")
