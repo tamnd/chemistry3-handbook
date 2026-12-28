@@ -1,0 +1,1 @@
+- Fixed: In the Vietnamese Chapter 9 of B2, the solution about the town and the field again names the germs in waste water, as the English page does.
