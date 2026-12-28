@@ -31,27 +31,30 @@ def opening(c):
         draw(c, (x, 4.75), star("M", SIX, 1.95), turn=25, tilt=18, scale=0.26, size=1.1, stick=1.6)
 
 
-@figure("i3-03-danger-of-a-metal-gas", size=(FULL, 1.95), aspect="auto", kind="drawing",
+@figure("i3-03-danger-of-a-metal-gas", size=(FULL, 2.2), aspect="auto", kind="drawing",
         alt="A table of danger lines. Carbon monoxide: a gas without colour and smell, it burns easily, poisonous if breathed in. Nickel carbonyl: a liquid, its vapour burns "
-            "easily, fatal if breathed in, suspected of causing cancer. Last line: only people in a plant built for it work with them.")
+            "easily, fatal if breathed in, may harm an unborn child, suspected of causing cancer. Last line: only people in a plant built for it work with them.")
 def danger(c):
-    page(c, FULL, 1.95)
+    page(c, FULL, 2.2)
     xs = (0.1, 3.0, 8.2, 13.36)
-    top, h = 4.8, 0.62
+    top, h = 5.42, 0.62
     c.rounded_rect(xs[0], top - h, xs[-1], top, 0.06, color=None, fill=SOFT)
     lines = (("", "carbon monoxide, " + ce("CO"), "nickel carbonyl, " + ce("Ni(CO)4")),
              ("what you notice", "a gas, no colour, no smell", "a liquid that turns into vapour"),
              ("fire", "burns easily", "its vapour burns easily"),
              ("breathed in", bold("poisonous"), bold("fatal")),
-             ("later harm", "may harm an unborn child", "suspected of causing cancer"),)
+             ("later harm", "may harm an unborn child", "may harm an unborn child,"),
+             ("", "", "suspected of causing cancer"))
     for k, row in enumerate(lines):
         y = top - h * (k + 0.5)
         for j, words in enumerate(row):
             if words:
                 say(c, xs[j] + 0.18, y, bold(words) if k == 0 or j == 0 else words, pos="right", color=OTHER if k == 3 and j else "ink")
+        if k == 4:     # the last harm of nickel carbonyl goes on in the next row
+            continue
         c.segment((xs[0], y - h / 2), (xs[-1], y - h / 2), color="ink" if k == 0 else "light", width=0.9 if k == 0 else 0.7)
     for x in xs[1:-1]:
-        c.segment((x, top - 5 * h), (x, top), color="light", width=0.7)
+        c.segment((x, top - 6 * h), (x, top), color="light", width=0.7)
     c.rounded_rect(xs[0], 0.35, xs[-1], 1.25, 0.1, color=OTHER, width=1.1, fill=tint(OTHER, 0.93))
     say(c, 6.73, 0.8, bold("Who may work with them?") + " Only people in a plant or a laboratory built for it.")
 

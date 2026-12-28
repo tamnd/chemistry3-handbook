@@ -14,7 +14,7 @@ Sóng có đồi và thung lũng. Vậy ta có thể nghĩ rằng nó kéo carbo
 
 Vậy ở mỗi thời điểm, cả phân tử cảm thấy *một* trường, giống nhau ở hai đầu. Điều này đúng cả với vi sóng làm phân tử quay và với ánh sáng nhìn thấy nâng một electron. Một phân tử phẩm màu dài 1 nm trong ánh sáng 500 nm vẫn còn nhỏ.
 
-Bây giờ hãy đếm các điện tích. Một phân tử trung hoà có bao nhiêu dương thì có bấy nhiêu âm. Trường kéo phần dương sang một bên với một lực nào đó, và kéo phần âm sang bên kia với một lực bằng thế. Cộng lại, hai lực kéo bằng 0. Phân tử nói chung không đi đâu cả (@fig:jmp-two-ways).
+Bây giờ hãy đếm các điện tích. Một phân tử trung hoà có bao nhiêu dương thì có bấy nhiêu âm. Trường kéo phần dương sang một bên với một lực nào đó, và kéo phần âm sang bên kia với một lực bằng thế. Hai lực kéo cộng lại bằng 0. Cả phân tử thì không đi đâu (@fig:jmp-two-ways).
 
 ::: figure fig:jmp-two-ways {fig=p5-02-wave-pushes-two-ways width=1}
 Một trường ở bốn thời điểm, và hai lực kéo tác dụng lên một phân tử có đầu dương và đầu âm. Hai lực luôn bằng nhau và ngược chiều nhau.
@@ -28,7 +28,7 @@ Có chỗ bám thôi thì chưa đủ. Hãy đẩy một cái xích đu: nó ch�
 
 Gọi cường độ của trường theo $x$ là $\mathcal E$, và gọi moment lưỡng cực của phân tử theo hướng này là $\mu_x$. Trong mỗi giây, trường sinh công
 $$ P = \mathcal E\,\frac{\mathrm{d}\mu_x}{\mathrm{d}t}. $$ {#eq:jmp-power}
-Nếu lưỡng cực đứng yên, độ dốc của nó theo thời gian bằng 0, và công cũng bằng 0. Nếu lưỡng cực đung đưa theo một nhịp khác nhịp của trường, tích ấy âm cũng thường xuyên như dương, và trung bình lại bằng 0. Chỉ một lưỡng cực đung đưa *đúng nhịp của ánh sáng* mới nhận năng lượng, hết lượt này đến lượt khác.
+Nếu lưỡng cực đứng yên, độ dốc của nó theo thời gian bằng 0, và công cũng bằng 0. Nếu lưỡng cực đung đưa theo một nhịp khác nhịp của trường, tích ấy lúc âm lúc dương, hai bên nhiều như nhau, và trung bình lại bằng 0. Chỉ một lưỡng cực đung đưa *đúng nhịp của ánh sáng* mới nhận năng lượng, hết lượt này đến lượt khác.
 
 Toàn bộ bí mật của chương này là đây: **ánh sáng cần một lưỡng cực đung đưa cùng nhịp với nó.** Chính câu ấy cũng đúng theo chiều ngược lại. Một lưỡng cực đung đưa là một cái ăng-ten, và nó phát ra ánh sáng theo nhịp của chính nó.
 
@@ -65,18 +65,18 @@ Chuyện còn đi xa hơn được. Carbon dioxide không có moment lưỡng c�
 
 ## Nâng một electron {#sec:jmp-lift-one}
 
-Cách thứ ba là ánh sáng của con mắt và ánh sáng tử ngoại. Ở đây, đám mây của một electron sóng sánh từ bên này sang bên kia của phân tử, trong lúc các nguyên tử đứng yên. Ngay một nguyên tử đơn lẻ cũng làm được việc này, và cả phân tử nitơ nữa. Nitơ tối trong hồng ngoại, nhưng không vì thế mà nó tối với mọi ánh sáng. Có điều, với một đám mây, ta cần biết "đung đưa" nghĩa là gì khi không mức nào chuyển động. Đó là mục tiếp theo.
+Cách thứ ba thuộc về ánh sáng mà mắt nhìn thấy và ánh sáng tử ngoại. Ở đây, đám mây của một electron sóng sánh từ bên này sang bên kia của phân tử, trong lúc các nguyên tử đứng yên. Ngay một nguyên tử đơn lẻ cũng làm được việc này, và cả phân tử nitơ nữa. Nitơ tối trong hồng ngoại, nhưng không vì thế mà nó tối với mọi ánh sáng. Có điều, với một đám mây, ta cần biết "đung đưa" nghĩa là gì khi không mức nào chuyển động. Đó là mục tiếp theo.
 
 ::: check chk:jmp-ten-molecules
 @fig:jmp-check-ten có mười phân tử, chỉ trên giấy. Với mỗi phân tử: ánh sáng có bám được vào nó khi nó *quay* không? Ánh sáng có bám được vào ít nhất một *dao động* của nó không? Hãy viết "có" hoặc "không" hai lần. Rồi tìm các phân tử có "không" và "có". Hình dạng của chúng có gì chung?
 :::
 
 ::: figure fig:jmp-check-ten {fig=p5-02-check-ten-molecules width=1}
-Mười phân tử của câu hỏi. Trong các chất khí này, hydrogen và methane cháy được, còn carbon monoxide, hydrogen chloride và ammonia thì độc [@epaco2026; @pubchemhydrogenchloride2026; @pubchemammonia2026]. Ở đây chúng là hình vẽ.
+Mười phân tử của câu hỏi. Trong các chất khí này, hydrogen và methane cháy được, còn carbon monoxide, hydrogen chloride và ammonia thì độc [@epaco2026; @pubchemhydrogenchloride2026; @pubchemammonia2026]. Ở đây chúng chỉ là hình vẽ.
 :::
 
 ## Không khí để cho cái gì đi qua {#sec:jmp-air-lets-pass}
 
-Bây giờ bạn trả lời được câu hỏi ở đầu chương. Nitơ và oxygen làm nên 99 phần trăm không khí khô. Phân tử của chúng có hai đầu bằng nhau, không có moment lưỡng cực và không có dao động nào tạo ra moment lưỡng cực. Vậy ánh sáng hồng ngoại đi ngang qua chúng như thể chúng không ở đó. Nhiệt mà Trái Đất gửi ra không gian gặp vật cản ở phần còn lại nhỏ bé của không khí, ở nước và carbon dioxide (@sec:see-air).
+Bây giờ bạn trả lời được câu hỏi ở đầu chương. Nitơ và oxygen làm nên 99 phần trăm không khí khô. Phân tử của chúng có hai đầu giống nhau, không có moment lưỡng cực và không có dao động nào tạo ra moment lưỡng cực. Vậy ánh sáng hồng ngoại đi ngang qua chúng như thể chúng không ở đó. Nhiệt mà Trái Đất gửi ra không gian gặp vật cản ở phần còn lại nhỏ bé của không khí, ở nước và carbon dioxide (@sec:see-air).
 
 "Như thể chúng không ở đó" chưa phải là trọn sự thật. Trong không khí đặc, hai phân tử gặp nhau thường xuyên. Trong lúc chạm nhau, phân tử này làm đám mây của phân tử kia cong đi một chút, và trong khoảnh khắc ấy cả cặp có một moment lưỡng cực. Ánh sáng loại này yếu, và @sec:jmp-open-doors sẽ trở lại với nó.

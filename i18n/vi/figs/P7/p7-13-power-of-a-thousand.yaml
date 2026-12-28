@@ -1,0 +1,4 @@
+"cycles": "số vòng"
+"what is left, \\%": "phần còn lại, \\%"
+"promise": "lời hứa"
+"What is left, from 0 to 100 percent, against cycles from 0 to 1000. For 0.99 the line falls to 37 percent after 100 cycles and to nearly nothing after 400. For 0.999 it falls to 90 after 100 and to 37 after 1000. For 0.9999 it stays at 90 or more. A dashed level line lies at 80 percent.": "Phần còn lại, từ 0 đến 100 phần trăm, theo số vòng từ 0 đến 1000. Với 0,99, đường rơi xuống 37 phần trăm sau 100 vòng và gần như không còn gì sau 400. Với 0,999, nó xuống 90 sau 100 và 37 sau 1000. Với 0,9999, nó vẫn ở 90 trở lên. Một đường nét đứt nằm ngang ở 80 phần trăm."

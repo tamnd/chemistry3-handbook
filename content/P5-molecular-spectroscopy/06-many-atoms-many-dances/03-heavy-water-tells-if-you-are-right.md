@@ -49,7 +49,7 @@ But heavy water can. In $\ce{D2O}$ both H atoms are replaced by D. The nucleus o
 Do this now with a pencil, before you read on. Take $p$ = 757.6, $q$ = 70.26 and $k - k_{12}$ = 776.4 N/m and the second row of the table. Write your three lines down.
 
 ::: example ex:nmd-heavy-water (The forecast)
-$$ \lambda_3 = 776.4 \cdot 0.57467 = 446.2, \qquad \lambda_1 + \lambda_2 = 492.4, \qquad \lambda_1\lambda_2 = 32{,}850 . $$
+$$ \lambda_3 = \qty{776.4}{} \cdot \qty{0.57467}{} = \qty{446.2}{}, \qquad \lambda_1 + \lambda_2 = \qty{492.4}{}, \qquad \lambda_1\lambda_2 = \qty{32850}{} . $$
 Two numbers with this sum and this product are 412.8 and 79.6. The wavenumbers are $130.28\sqrt\lambda$: 2647, 1162 and 2752 cm⁻¹.
 
 And this was found [@nistwatervib2026]: 2671.46, 1178.33 and 2788.05 cm⁻¹. All three forecasts are right within 1.4 percent.

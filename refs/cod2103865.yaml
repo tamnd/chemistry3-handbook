@@ -9,3 +9,4 @@ open: true
 note: "I 2/a, 100 K. From L. J. Farrugia, P. R. Mallinson and B. Stewart, Acta Crystallographica B 59, 2003, pages 234 to 247, doi 10.1107/S0108768103000892."
 uses:
   I3/02: "Mn to Mn 290.3 pm, Mn to C on the axis 182.2 pm and beside it 185.6 to 186.8 pm, computed from the record; the drawing of the molecule."
+  I3/09: "The bonds from Mn to C for the data lab, as computed for Chapter 2."

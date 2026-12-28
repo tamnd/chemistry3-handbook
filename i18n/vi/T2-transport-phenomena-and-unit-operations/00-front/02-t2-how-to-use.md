@@ -1,7 +1,7 @@
 ---
 title: Dùng sách này thế nào
 source: content/T2-transport-phenomena-and-unit-operations/00-front/02-t2-how-to-use.md
-source_hash: 528504e8
+source_hash: 12daa964
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Khi không biết bắt đầu một bài tập từ đâu, hãy vẽ một tron
 
 ## Ba câu hỏi {#sec:t2-three-questions}
 
-Ba câu này trở lại trong các bài tập của cả tập.
+Ba câu này trở lại trong các bài tập của cả tập, gần như lần nào cũng bằng đúng những lời ấy.
 
 **Quãng đường nào?** Bạn nhận một đồ vật, và không được tính. Bạn nói nhiệt hay các phân tử phải đi bao xa. Nửa cái cốc? Khe giữa hai nếp vải? Một hạt, hay cả tầng hạt? Chọn sai quãng đường thì công thức hay nhất cũng hỏng, vì quãng đường được tính theo bình phương. @exr:stw-which-distance và @exr:cdc-which-distance thuộc loại này.
 

@@ -43,6 +43,14 @@ conventions:
   - "In P8 a tension is in mN/m, an uptake in mmol/g, an area in m²/g and the energy of one grain or one pair in units of kT, which is 4.1 × 10⁻²¹ J at 25 °C. The film pressure is \\Pi_\\mathrm{f} and the disjoining pressure \\Pi_\\mathrm{d}; \\Pi with no index stays the osmotic pressure."
   - "In P8 a grain is a small solid piece, a drop is liquid and a bubble is gas. A place on a surface that takes one molecule is a seat, with the word site beside it at its first use."
   - "In P8 water is blue, oil and tails are yellow, heads are red, grains are grey, and molecules on seats are green. An attraction is drawn below the line in blue and a repulsion above it in orange. A colour never carries a fact alone."
+  - "In P9 a photon is a reagent and is counted in moles. The old unit \"einstein\" is named once and not used."
+  - "In P9 a quantum yield has its event, its wavelength and its reference. A yield without them is no result."
+  - "In P9 a decay has a lifetime and not a half-life. A caption with a decay says which one it shows."
+  - "In P9 a straight arrow is light and a wavy arrow is no light. Up is absorption, down is loss of energy, and a dashed sideways arrow is a change of spin."
+  - "In P9 an energy map has no axis to the right: two states stand side by side because of their spin. A drawing with a real axis for a shape says so in its caption."
+  - "In P9 the widths of the streams that leave a state add up to the width of the stream that enters it."
+  - "In P9 heat is grey, glow blue, afterglow orange and reaction green, and the word stands beside the colour."
+  - "In P9 a measured point is a filled dot, an invented one an open ring, and a curve from an equation with chosen numbers has the word model under it. A spectrum has its source or the words \"sketch, not measured\"."
   - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants/."
 
 symbols:
@@ -2138,6 +2146,24 @@ symbols:
     concept: bending-energy
     volume: P8/09-shape-from-packing
     local: false
+  - latex: \Lambda
+    macro: ""
+    meaning: energy of one length of the edge of a sheet
+    concept: ""
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: R_1
+    macro: ""
+    meaning: radius of a flat disc above which the closed bag has less energy
+    concept: bending-energy
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: \tau
+    macro: ""
+    meaning: time after which a tangle of worms has forgotten its shape
+    concept: wormlike-micelle
+    volume: P8/09-shape-from-packing
+    local: true
   - latex: \eta
     macro: ""
     meaning: viscosity; the overpotential of P7 does not occur in P8
@@ -2414,3 +2440,250 @@ symbols:
     concept: ""
     volume: P7
     local: true
+  # P9 Photochemistry
+  - latex: 'h\nu'
+    macro: ""
+    meaning: "one photon in a reaction arrow, never a substance; its energy is E_\mathrm{ph}"
+    concept: photon
+    volume: P9
+    local: false
+  - latex: 'E_\mathrm{ph}'
+    macro: ""
+    meaning: "energy of one photon, hc/\lambda; a mole of photons has N_\mathrm{A}E_\mathrm{ph}, and the text says for one mole"
+    concept: photon
+    volume: P9
+    local: false
+  - latex: 'I_0'
+    macro: ""
+    meaning: "photons that arrive in each second for one litre, in mol/(L s); in Chapter 12 the light before the air, as in P5"
+    concept: ""
+    volume: P9/01-the-meal-of-light
+    local: false
+  - latex: 'I_\mathrm{a}'
+    macro: ""
+    meaning: "photons absorbed in each second by one litre, in mol/(L s)"
+    concept: laws-of-photochemistry
+    volume: P9/01-the-meal-of-light
+    local: false
+  - latex: '\mathrm{S}_0'
+    macro: ""
+    meaning: "lowest state of a molecule with all spins paired; S1 and S2 are the first and the second excited singlet"
+    concept: jablonski-diagram
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: '\mathrm{T}_1'
+    macro: ""
+    meaning: "lowest triplet of a molecule"
+    concept: singlet-and-triplet
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: '\mathrm{A}^*'
+    macro: ""
+    meaning: "an excited molecule; the star means excited and never special"
+    concept: ""
+    volume: P9
+    local: false
+  - latex: 'k_\mathrm{f}'
+    macro: ""
+    meaning: "rate constant of the glow, in 1/s"
+    concept: fluorescence
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: 'k_\mathrm{ic}'
+    macro: ""
+    meaning: "rate constant of the loss without light and without a change of spin"
+    concept: internal-conversion
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: 'k_\mathrm{isc}'
+    macro: ""
+    meaning: "rate constant of the change of spin"
+    concept: intersystem-crossing
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: 'k_\mathrm{ph}'
+    macro: ""
+    meaning: "rate constant of the afterglow"
+    concept: phosphorescence
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: 'k_\mathrm{r}'
+    macro: ""
+    meaning: "rate constant of a reaction of an excited molecule by itself; in P6 the same sign is a rate constant at the temperature T"
+    concept: ""
+    volume: P9
+    local: true
+  - latex: 'k_\mathrm{nr}'
+    macro: ""
+    meaning: "sum of the rate constants of all ways that give no light"
+    concept: ""
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: "lifetime of an excited state, one divided by the sum of the rate constants; 37 percent are left after it"
+    concept: excited-state-lifetime
+    volume: P9
+    local: true
+  - latex: '\tau_0'
+    macro: ""
+    meaning: "lifetime without a quencher and without a partner"
+    concept: excited-state-lifetime
+    volume: P9
+    local: false
+  - latex: '\tau_\mathrm{n}'
+    macro: ""
+    meaning: "natural lifetime, 1/k_\mathrm{f}: the lifetime if light were the only way out"
+    concept: excited-state-lifetime
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: '\Phi'
+    macro: ""
+    meaning: "quantum yield: events divided by photons absorbed; the index names the event"
+    concept: quantum-yield
+    volume: P9
+    local: false
+  - latex: 'E_{00}'
+    macro: ""
+    meaning: "energy between the lowest levels of two states, for one mole; divided by F it is a voltage"
+    concept: ""
+    volume: P9/03-the-glow
+    local: false
+  - latex: '\Delta\tilde\nu_\mathrm{St}'
+    macro: ""
+    meaning: "Stokes shift, in 1/cm"
+    concept: stokes-shift
+    volume: P9/03-the-glow
+    local: false
+  - latex: '\zeta'
+    macro: ""
+    meaning: "size of the spin-orbit coupling of an atom, here only as a ratio of two atoms; the zeta potential of P8 does not occur in P9"
+    concept: heavy-atom-effect
+    volume: P9/04-forbidden-afterglow
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: "how often a caught charge tries to leave its trap, in 1/s"
+    concept: persistent-luminescence
+    volume: P9/04-forbidden-afterglow
+    local: true
+  - latex: 'F'
+    macro: ""
+    meaning: "strength of the glow that a detector sees, F_0 without a quencher; in Chapter 8 the constant of Faraday"
+    concept: fluorescence
+    volume: P9/06-putting-out-the-light
+    local: true
+  - latex: '[\mathrm{Q}]'
+    macro: ""
+    meaning: "concentration of the quencher, in mol/L"
+    concept: quenching
+    volume: P9/06-putting-out-the-light
+    local: false
+  - latex: 'k_\mathrm{q}'
+    macro: ""
+    meaning: "rate constant of quenching, in L/(mol s)"
+    concept: quenching
+    volume: P9/06-putting-out-the-light
+    local: false
+  - latex: 'K_\mathrm{SV}'
+    macro: ""
+    meaning: "slope of a line of Stern and Volmer, in L/mol; it is k_\mathrm{q}\tau_0 only for collisions"
+    concept: stern-volmer-law
+    volume: P9/06-putting-out-the-light
+    local: false
+  - latex: 'K_\mathrm{s}'
+    macro: ""
+    meaning: "equilibrium constant of a dark pair, in L/mol"
+    concept: static-quenching
+    volume: P9/06-putting-out-the-light
+    local: false
+  - latex: 'k_\mathrm{T}'
+    macro: ""
+    meaning: "rate constant of the jump of energy"
+    concept: forster-transfer
+    volume: P9/07-energy-that-jumps
+    local: false
+  - latex: 'R_0'
+    macro: ""
+    meaning: "distance at which half of the energy jumps; in P5 a bond length"
+    concept: forster-radius
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "distance between two molecules"
+    concept: ""
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: 'J_\mathrm{ov}'
+    macro: ""
+    meaning: "overlap of the glow of the giver with the absorption of the taker, in L nm^4/(mol cm); papers write J"
+    concept: forster-transfer
+    volume: P9/07-energy-that-jumps
+    local: false
+  - latex: '\kappa^2'
+    macro: ""
+    meaning: "factor of the directions of two molecules, always with its square"
+    concept: forster-transfer
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: '\Phi_\mathrm{T}'
+    macro: ""
+    meaning: "share of the energy that jumps; papers write E"
+    concept: forster-transfer
+    volume: P9/07-energy-that-jumps
+    local: false
+  - latex: 'n'
+    macro: ""
+    meaning: "refractive index; where photons or moles are counted the text says so"
+    concept: ""
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: '\mathrm{p}K_\mathrm{a}^*'
+    macro: ""
+    meaning: "acid strength of an excited molecule"
+    concept: photoacid
+    volume: P9/08-excited-molecules-are-new-molecules
+    local: false
+  - latex: 'E^\circ(\mathrm{M}^+/\mathrm{M}^*)'
+    macro: ""
+    meaning: "electrode potential of a pair with an excited partner, in V, always with its pair in brackets"
+    concept: excited-state-redox
+    volume: P9/08-excited-molecules-are-new-molecules
+    local: false
+  - latex: 'x_\mathrm{pss}'
+    macro: ""
+    meaning: "share of one form in the photostationary state"
+    concept: photostationary-state
+    volume: P9/09-bonds-that-turn
+    local: false
+  - latex: 'P_\mathrm{LZ}'
+    macro: ""
+    meaning: "chance that a pair of surfaces is crossed with the same electronic character"
+    concept: landau-zener-formula
+    volume: P9/09-bonds-that-turn
+    local: false
+  - latex: 'H_{12}'
+    macro: ""
+    meaning: "half of the smallest distance of two surfaces; printed in kJ/mol and divided by N_\mathrm{A} before it stands in the formula"
+    concept: landau-zener-formula
+    volume: P9/09-bonds-that-turn
+    local: false
+  - latex: 'J'
+    macro: ""
+    meaning: "rate constant of a reaction with sunlight, in 1/s, as in E2"
+    concept: ""
+    volume: P9/12-air-in-the-sun
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: "molecules of a gas above one square centimetre"
+    concept: ozone-layer
+    volume: P9/12-air-in-the-sun
+    local: true
+  - latex: 'F_\lambda'
+    macro: ""
+    meaning: "photons that arrive for each area, time and step of wavelength, always with its unit beside it"
+    concept: ""
+    volume: P9/12-air-in-the-sun
+    local: false

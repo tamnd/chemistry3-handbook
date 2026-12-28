@@ -14,7 +14,7 @@ This is the milestone of the first part of the book. You put together the count 
 The sheet. Above, five shapes with six corners; a filled corner is carbon monoxide and an open one another neighbour L. Below, the four cards. A, B and D show measured positions [@eliasmetalcarbonyls; @elvers2021], and C is computed. On B and C the heights come from the model. For D the paper says "strong" for all three.
 :::
 
-::: lab lab:cbo-two-bands-or-three (Four cards and five shapes) {kind=home kit=models,kitchen adult=true materials="paper 3 pieces, clay 50 g, paper-straw 3 pieces"}
+::: lab lab:cbo-two-bands-or-three (Four cards and five shapes) {kind=home kit=models,kitchen adult=true materials="paper 3 pieces, clay 50 g, paper-straw 3 pieces, scissors 1 piece"}
 
 ::: safety {}
 

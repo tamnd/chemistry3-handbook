@@ -9,14 +9,14 @@ reviewed_by: ""
 Một moment lưỡng cực chuyển mức bằng 0 thì đóng một cánh cửa. Với hầu hết các cặp trạng thái, bạn thấy được số 0 ấy mà không cần tính. Bạn cần hình vẽ của hai hàm và một câu hỏi: mỗi mảnh nằm trên trục có một mảnh bằng nó nằm dưới trục không?
 
 ::: definition def:jmp-selection-rule (Quy tắc chọn lọc)
-Một **quy tắc chọn lọc** nói moment lưỡng cực chuyển mức khác 0 với những cặp trạng thái nào. Vạch theo đúng quy tắc gọi là *được phép*. Vạch phá quy tắc gọi là *bị cấm*, và từ này chỉ có nghĩa: moment lưỡng cực chuyển mức của nó bằng 0 *trong mô hình mà quy tắc được làm ra cho nó*.
+Một **quy tắc chọn lọc** cho biết với những cặp trạng thái nào thì moment lưỡng cực chuyển mức khác 0. Vạch theo đúng quy tắc gọi là *được phép*. Vạch phá quy tắc gọi là *bị cấm*, và từ này chỉ có nghĩa: moment lưỡng cực chuyển mức của nó bằng 0 *trong mô hình mà quy tắc được làm ra cho nó*.
 :::
 
 Những từ cuối rất quan trọng. Mục tiếp theo sống nhờ chúng.
 
 ## Trái và phải {#sec:jmp-odd-even}
 
-Hãy đặt mốc 0 của vị trí ở chính giữa. Một hàm là *chẵn* khi bên trái và bên phải giống nhau. Nó là *lẻ* khi bên này giống bên kia nhưng trái dấu. Chính vị trí $x$ là lẻ: trừ ở bên trái và cộng ở bên phải.
+Hãy đặt mốc 0 của vị trí ở chính giữa. Một hàm là *chẵn* khi bên trái và bên phải giống nhau. Nó là *lẻ* khi bên này giống bên kia nhưng trái dấu. Chính vị trí $x$ là lẻ: mang dấu trừ ở bên trái và dấu cộng ở bên phải.
 
 Các tích theo quy tắc về dấu. Chẵn nhân chẵn là chẵn, lẻ nhân lẻ là chẵn, và chẵn nhân lẻ là lẻ. Một tích lẻ nằm dưới trục bao nhiêu thì nằm trên trục bấy nhiêu, và diện tích của nó bằng 0. Với ba thừa số, ta có:
 
@@ -45,14 +45,14 @@ Quy tắc này đúng cho mọi phân tử có điểm giữa, và cho các nguy
 
 Xét chẵn lẻ thì lò xo được đi từ trạng thái 0 lên 1, 3, 5 và cứ thế. Nhưng lò xo nghiêm hơn. Hãy lấy hình chuông của trạng thái thấp nhất rồi nhân với vị trí. Bạn nhận được một ngọn đồi ở một bên và một thung lũng ở bên kia. Đó là trạng thái 1, chỉ khác một con số nhân. *Đúng* là trạng thái 1, không lẫn thứ gì khác. Vậy diện tích của nó với trạng thái 3 bằng 0, vì các trạng thái khác nhau thì vuông góc với nhau.
 
-Với các trạng thái cao hơn, phép nhân với vị trí cho ra hai. Trong Q1 bạn đã gặp hai phép toán đi lên một bậc và đi xuống một bậc trên cái thang của lò xo (@der:vib-ladder). Phép này là "nhân $q$, trừ độ dốc", phép kia là "nhân $q$, cộng độ dốc". Hãy cộng chúng lại. Độ dốc mất đi, và "nhân $q$" ở lại. Vậy nhân với vị trí là một bậc lên cộng một bậc xuống:
+Với các trạng thái cao hơn, phép nhân với vị trí cho ra hai trạng thái. Trong Q1 bạn đã gặp hai phép toán đi lên một bậc và đi xuống một bậc trên cái thang của lò xo (@der:vib-ladder). Phép này là "nhân $q$, trừ độ dốc", phép kia là "nhân $q$, cộng độ dốc". Hãy cộng chúng lại. Độ dốc mất đi, và "nhân $q$" ở lại. Vậy nhân với vị trí là một bậc lên cộng một bậc xuống:
 $$ q\,\psi_v = \sqrt{\tfrac{v+1}{2}}\;\psi_{v+1} + \sqrt{\tfrac v2}\;\psi_{v-1}. $$ {#eq:jmp-spring}
 
 ::: figure fig:jmp-spring-steps {fig=p5-02-spring-joins-neighbours width=1}
 Bên trái: hình chuông của trạng thái thấp nhất nhân với vị trí là trạng thái 1. Bên phải: từ mỗi bậc của lò xo, vị trí dẫn đến bậc kế trên và bậc kế dưới.
 :::
 
-Ở đây có một điều kiện ẩn. Ánh sáng không kéo vào vị trí của liên kết, mà kéo vào lưỡng cực của nó. Nếu moment lưỡng cực tăng đều theo độ dãn, thành một đường thẳng, thì nó là một con số cộng với một bội của $q$. Con số không cho gì, vì các trạng thái vuông góc với nhau. Bội của $q$ cho một bậc.
+Ở đây có một điều kiện ẩn. Ánh sáng không kéo vào vị trí của liên kết, mà kéo vào lưỡng cực của nó. Nếu moment lưỡng cực tăng đều theo độ dãn, thành một đường thẳng, thì nó là một con số cộng với một bội của $q$. Con số ấy không đóng góp gì, vì các trạng thái vuông góc với nhau. Bội của $q$ cho một bậc.
 
 ::: proposition prop:jmp-spring (Một bậc của lò xo) {lean="none: từ cái thang của lò xo trong Q1 và một moment lưỡng cực thẳng"}
 Một lò xo có moment lưỡng cực thay đổi theo đường thẳng cùng với chiều dài thì chỉ nhận và phát ánh sáng với $\Delta v = \pm1$. Chỗ bám lớn bằng *độ dốc* của moment lưỡng cực, chứ không bằng moment lưỡng cực.
@@ -62,7 +62,7 @@ Một lò xo có moment lưỡng cực thay đổi theo đường thẳng cùng 
 
 ## Một bậc của cây gậy {#sec:jmp-one-turn}
 
-Với cây gậy quay, vị trí là một hướng. Ánh sáng có trường dọc theo $z$, và cái bóng của lưỡng cực trên trục ấy là $\mu\cos\theta$. Hãy lấy trạng thái thấp nhất, $J = 0$. Nó có cùng một giá trị theo mọi hướng. Nhân nó với $\cos\theta$. Kết quả là cộng ở trên và trừ ở dưới: đó là một trạng thái có $J = 1$. Nhân trạng thái này với $\cos\theta$, và bạn có $\cos^2\theta$. Đó là một phần không đổi, $J = 0$, và một phần có $J = 2$, không còn gì khác. Cứ thế mà tiếp. Cosin làm ra một bậc lên cộng một bậc xuống (@fig:jmp-stick-steps).
+Với cây gậy quay, vị trí là một hướng. Ánh sáng có trường dọc theo $z$, và cái bóng của lưỡng cực trên trục ấy là $\mu\cos\theta$. Hãy lấy trạng thái thấp nhất, $J = 0$. Nó có cùng một giá trị theo mọi hướng. Nhân nó với $\cos\theta$. Kết quả mang dấu cộng ở trên và dấu trừ ở dưới: đó là một trạng thái có $J = 1$. Nhân trạng thái này với $\cos\theta$, và bạn có $\cos^2\theta$. Đó là một phần không đổi, $J = 0$, và một phần có $J = 2$, không còn gì khác. Cứ thế mà tiếp. Cosin làm ra một bậc lên cộng một bậc xuống (@fig:jmp-stick-steps).
 
 ::: figure fig:jmp-stick-steps {fig=p5-02-stick-joins-neighbours width=1}
 Bên trái: trạng thái $J = 0$ nhân với cosin là một trạng thái $J = 1$. Bên phải: các cánh cửa của cây gậy quay. Mỗi con số là một giá trị của $J$.

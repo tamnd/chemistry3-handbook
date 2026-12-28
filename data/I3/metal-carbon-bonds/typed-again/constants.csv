@@ -1,0 +1,17 @@
+group,halogen,solvent,method,constant_as_printed,error
+methyl,Cl,THF,NMR,1.0,0.72
+methyl,Cl,THF,infrared,4.5,
+methyl,Br,diethyl ether,calorimetry,320,
+methyl,Br,diethyl ether,rate and ultraviolet,450,
+methyl,Br,THF,NMR,4.0,2.6
+methyl,Br,THF,infrared,3.5,
+ethyl,Cl,THF,calorimetry,5.52,
+ethyl,Br,diethyl ether,calorimetry,480,
+ethyl,Br,THF,calorimetry,5.09,
+ethyl,Br,THF,calorimetry,1.66,
+phenyl,Br,diethyl ether,calorimetry,58.5,3.5
+phenyl,Br,THF,NMR,3.77,
+phenyl,Br,THF,NMR,4.0,0.8
+phenyl,Br,THF,NMR,7.46,
+ethyl,Br,"1,2-dimethoxyethane",polarography,2.2,0.3
+phenyl,Br,"1,2-dimethoxyethane",polarography,6.1,0.3
