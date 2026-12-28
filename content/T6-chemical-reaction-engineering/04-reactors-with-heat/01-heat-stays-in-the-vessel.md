@@ -46,7 +46,7 @@ $$ T = T_0 + X\,\frac{-\Delta_\mathrm{r}H}{C_\mathrm{A}} + \frac{\dot Q}{\dot n_
 Three things decide how warm the stream leaves: how warm it came, how much has reacted, and what went through the wall. The fraction in the middle has the unit of a temperature. It deserves a name.
 
 ::: definition def:wrm-adiabatic-rise (Adiabatic rise) {lean="none: a definition"}
-The **adiabatic rise** of a mixture is the number of degrees by which it warms itself when all of A reacts and no heat goes through the wall:
+The *adiabatic rise* of a mixture is the number of degrees by which it warms itself when all of A reacts and no heat goes through the wall:
 $$ \Delta T_\mathrm{ad} = \frac{-\Delta_\mathrm{r}H}{C_\mathrm{A}} . $$ {#eq:wrm-adiabatic-rise}
 :::
 
