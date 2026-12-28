@@ -2,7 +2,7 @@
 # The densest packing of round threads that lie side by side is 91 percent, so the slider ends at 90. The still picture is figs/M3/m3-12-between-two-lines.py.
 inputs:
   - key: share
-    label: {en: "Share of the threads / %", vi: "Phần thể tích của sợi / %"}
+    label: {en: "Share of the threads / %", vi: "Tỉ lệ thể tích của sợi / %"}
     min: 0
     max: 90
     step: 5
@@ -23,7 +23,7 @@ readout:
     unit: "GPa"
     digits: 1
   - key: load
-    label: {en: "Load on the threads, pulled along", vi: "Phần tải do sợi chịu khi kéo dọc"}
+    label: {en: "Load on the threads, pulled along", vi: "Phần tải mà sợi gánh khi kéo dọc"}
     unit: "%"
     digits: 1
 say:
@@ -32,13 +32,13 @@ say:
     vi: "Ở đây chỉ có nhựa, và cả hai giới hạn đều là 3 GPa."
   close:
     en: "The two limits lie close together. The partners are not different enough, or one of them is rare."
-    vi: "Hai giới hạn nằm gần nhau. Hai phần chưa khác nhau đủ nhiều, hoặc một phần có quá ít."
+    vi: "Hai giới hạn nằm gần nhau. Hai thành phần chưa khác nhau đủ nhiều, hoặc một trong hai có quá ít."
   apart:
     en: "The limits lie far apart. Whoever names one modulus here must also say how the threads lie."
     vi: "Hai giới hạn cách xa nhau. Ai nêu một giá trị môđun ở đây thì phải nói thêm sợi nằm thế nào."
   packed:
     en: "Round threads this dense nearly touch each other. Little room is left for the resin that joins them."
-    vi: "Sợi tròn xếp dày như thế này gần như chạm nhau. Chỉ còn rất ít chỗ cho nhựa nối chúng lại."
+    vi: "Sợi tròn xếp dày như thế này gần như chạm nhau. Chỉ còn rất ít chỗ cho chất nhựa gắn chúng lại."
 # A second calculation with fractions.
 checks:
   - in: {share: 0, fibre: 68}

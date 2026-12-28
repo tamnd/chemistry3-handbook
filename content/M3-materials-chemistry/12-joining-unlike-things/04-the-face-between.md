@@ -38,7 +38,7 @@ The stress in three fibres of one kind, with a quarter, once and four times the 
 *The critical length.* A piece a little longer than $\ell_\mathrm{c}$ still breaks once more, into two halves. So the last pieces have all lengths between $\ell_\mathrm{c}/2$ and $\ell_\mathrm{c}$, and the mean is $\tfrac34\ell_\mathrm{c}$. This gives $\ell_\mathrm{c} = 0.40/0.75 = \qty{0.53}{mm}$. The paper says 0.54 [@rodricks2022].
 
 *The face.* A piece of this length has the strength 3,179 MPa. Turn @eq:ply-critical round:
-$$ \tau = \frac{\sigma_\mathrm{f} d}{2\ell_\mathrm{c}} = \frac{3179 \times 0.0168}{2 \times 0.53} = \qty{50}{MPa} . $$
+$$ \tau = \frac{\sigma_\mathrm{f} d}{2\ell_\mathrm{c}} = \frac{3179 \times \qty{0.0168}{}}{2 \times \qty{0.53}{}} = \qty{50}{MPa} . $$
 
 *Look back.* The paper gives 51 ± 8 MPa. Nobody can lay a gauge on the skin of such a thread. The fibre did the measuring by itself, by breaking. And look at the length: 0.53 mm is thirty times the thickness. A thread of a millimetre already does a good part of its job. *That is why one can chop threads and stir them into a plastic.*
 :::
