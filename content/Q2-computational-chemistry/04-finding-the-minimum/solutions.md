@@ -15,11 +15,11 @@ title: Solutions
 1. The step is $(+0.020, -0.005)$: to the right and a little down on the map.
 2. It rises fastest along the slope itself, $(-20, 5)$. It does not rise at right angles to it, for example along $(5, 20)$.
 3. $1/500 = 0.002$ brings you there in one step. From $2/500 = 0.004$ on you never arrive.
-4. The walk with many small steps on one side of the valley has 0.0001. The one that jumps from side to side and still settles has 0.0004. The one that jumps for ever has 0.0006.
+4. A has 0.0004: after four steps it is at the bottom line of the valley and stays there. B has 0.0001 and needs about twenty steps for the same way. C has 0.0006 and swings for ever.
 :::
 
 ::: answer chk:min-learned
-1. {{CHKBEND}}
+1. The slope changes by $4 - (-12) = 16$ over the way $3 - 1 = 2$, so $b = 8$. From the place 3 the bottom lies $4/8 = 0.5$ to the left, at 2.5.
 2. Because it asks for a slope of zero, and on a ridge the nearest such place is the top. The first rein stops it: the program looks at the curvatures and turns the bad one round.
 3. Nothing. In the direction $y$ she still has only her first guess.
 4. A calculation of a step needs one energy and one slope, so four units. The fixed factor needs $160 \times 4 = 640$. The learning walk needs $9 \times 4 = 36$, and the test of the energy is already part of it, because the energy at the new place is needed for the next slope anyway.
@@ -28,12 +28,12 @@ title: Solutions
 ::: answer chk:min-names
 1. Propane is a tree of eleven atoms, so it has ten bonds. Each of the three carbon atoms gives six angles, together 18. Each $\ce{C-C}$ bond gives $3 \times 3$ twists, together 18. That is 46 names for $3 \times 11 - 6 = 27$ free numbers.
 2. A step along $x$ is a mixture. For one atom it can be a stretch and for the next one a twist. Nobody can say before the calculation if it is stiff.
-3. {{CHKCOUNT}}
+3. Ammonia has $12 - 6 = 6$ free numbers. The three atoms of carbon dioxide lie on a straight line, so only 5 are taken away and 4 are left. Butane has $42 - 6 = 36$.
 4. Neither. If both have settled with the same marks at the same energy, they are the same shape. The coordinates change the way and not the end.
 :::
 
 ::: answer chk:min-is-it
-1. {{CHKMIN}}
+1. A and C. B has one number below zero, so it is a pass and no minimum. D has only five numbers, and ammonia needs $3 \times 4 - 6 = 6$. One is missing, so the list proves nothing yet.
 2. The end may be a pass that is almost flat, so that a small push leads down. Or the direction is a soft twist, and the slopes at the stop were not small enough for a clean curvature. Set tighter marks, walk again, and look if the number stays.
 3. It has no third turn. If you turn a straight molecule round its own axis, no nucleus moves. So one more direction is left for the shape.
 4. "A symmetric start stays symmetric. If the true shape is less symmetric, you will never see it. Push the atoms a little before you start, or compute the wavenumbers at the end." He may save time and lose the answer.

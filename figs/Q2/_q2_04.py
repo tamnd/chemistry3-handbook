@@ -46,7 +46,7 @@ def height(x, y):
 LEVELS = (-140, -120, -100, -80, -60, -40, -20, 0, 20, 40, 80, 160)
 
 
-def land(c, xr, yr, box, levels=LEVELS, n=110, width=0.6, over=2.2, xticks=(), yticks=(), names=("$x$", "$y$")):
+def land(c, xr, yr, box, levels=LEVELS, n=110, width=0.6, over=2.2, xticks=(), yticks=(), names=("$x$", "$y$"), aside=0.75):
     """The map of the test surface in a box: closed lines are filled, darker for lower ground. It gives the frame."""
     f = frame(c, xr, yr, box)
     clip = (xr[0], xr[1], yr[0], yr[1])
@@ -59,16 +59,17 @@ def land(c, xr, yr, box, levels=LEVELS, n=110, width=0.6, over=2.2, xticks=(), y
             c.path(q, color=tint("#1E3A8A", 0.15 + 0.6 * k), width=width, layer=BACK, closed=shut, fill=tint("#93C5FD", 0.35 + 0.6 * k) if shut else None)
     x0, y0, x1, y1 = box
     c.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color="ink", width=0.8)
+    digits = [2 if any(abs(10 * t - round(10 * t)) > 1e-9 for t in ts) else 1 for ts in (xticks, yticks)]
     for t in xticks:
         c.segment(f(t, yr[0]), f(t, yr[0]) + (0, 0.1), color="ink", width=0.8)
-        c.text(f(t, yr[0]) - (0, 0.28), num(t, 1 if abs(10 * t - round(10 * t)) < 1e-9 else 2), size="footnotesize")
+        c.text(f(t, yr[0]) - (0, 0.28), num(t, digits[0]), size="footnotesize")
     for t in yticks:
         c.segment(f(xr[0], t), f(xr[0], t) + (0.1, 0), color="ink", width=0.8)
-        c.text(f(xr[0], t) - (0.12, 0), num(t, 1 if abs(10 * t - round(10 * t)) < 1e-9 else 2), pos="left", gap=0, size="footnotesize")
+        c.text(f(xr[0], t) - (0.12, 0), num(t, digits[1]), pos="left", gap=0, size="footnotesize")
     if xticks and names[0]:
         c.text((x1 - 0.1, y0 - 0.28), names[0], pos="center", gap=0)
     if yticks and names[1]:
-        c.text((x0 - 0.3, y1 - 0.12), names[1], pos="center", gap=0)
+        c.text((x0 - aside, (y0 + y1) / 2), names[1], pos="center", gap=0)
     return f
 
 

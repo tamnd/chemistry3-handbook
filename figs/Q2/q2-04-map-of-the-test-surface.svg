@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q2-04-map-of-the-test-surface from figs/Q2/q2-04-map-of-the-test-surface.py, function chart; fig:min-map -->
-<metadata id="m3-figure">{"name": "q2-04-map-of-the-test-surface", "source": "figs/Q2/q2-04-map-of-the-test-surface.py", "function": "chart", "labels": ["fig:min-map"], "sha256": "4c588be3af6fefeaf7fee567bd1821f5419027d123edcd62798a649e6d181039", "kind": "graph", "alt": "A map with lines of equal height. A long deep valley lies aslant at the upper left, with its lowest place at minus 146.7. At the lower right is a second valley, minus 108.2, and a shallow one, minus 80.8, lies between them. Two crosses mark the passes: a high one between the left and the middle valley, and a low one between the middle and the right valley."}</metadata>
+<metadata id="m3-figure">{"name": "q2-04-map-of-the-test-surface", "source": "figs/Q2/q2-04-map-of-the-test-surface.py", "function": "chart", "labels": ["fig:min-map"], "sha256": "dc0934c56fba037eb471e97972de172f6db05054d479b7adb7a0269b8082cff2", "kind": "graph", "alt": "A map with lines of equal height. A long deep valley lies aslant at the upper left, with its lowest place at minus 146.7. At the lower right is a second valley, minus 108.2, and a shallow one, minus 80.8, lies between them. Two crosses mark the passes: a high one between the left and the middle valley, and a low one between the middle and the right valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -224,7 +224,7 @@
 <use xlink:href="#glyph-1-0" x="358.18" y="241.704"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="22.021" y="12.202"/>
+<use xlink:href="#glyph-1-1" x="9.723" y="120.996"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 189.71 48.61 L 127.24 48.61 C 126.7 48.61 126.25 49.05 126.25 49.6 L 126.25 61.52 C 126.25 62.07 126.7 62.52 127.24 62.52 L 189.71 62.52 C 190.26 62.52 190.7 62.07 190.7 61.52 L 190.7 49.6 C 190.7 49.05 190.26 48.61 189.71 48.61 Z M 189.71 48.61 "/>
 <g fill="#1f2328">

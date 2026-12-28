@@ -50,7 +50,7 @@ $$ \Delta x = \frac{g}{b}, \qquad \Delta E = \frac{g^2}{2b}. $$ {#eq:min-left-ov
 So the marks of a program are good for small and stiff molecules. For a floppy one, make them ten times smaller and look if the shape moves. @fig:min-too-early shows what a loose mark can do.
 
 ::: figure fig:min-too-early {fig=q2-04-stopped-too-early width=1}
-Ethanol walks in plain coordinates $x$, $y$ and $z$, HF/STO-3G, computed here. With marks about six times as wide the walk would end after {{EARLYN}} calculations, 0.7 kJ/mol above the place that it reaches after 37.
+Ethanol walks in plain coordinates $x$, $y$ and $z$, HF/STO-3G, computed here. With marks for the slopes and the steps about six times as wide the walk would end after 9 calculations, 0.7 kJ/mol above the place that it reaches after 37.
 :::
 
 ## A molecule on a ridge {#sec:min-straight-water}
@@ -140,5 +140,5 @@ Rule 2 has a sharp edge. Curvatures belong to a flat place. If you compute them 
 :::
 
 ::: figure fig:min-check-minimum {fig=q2-04-check-minimum-or-not width=1}
-Four molecules and the list of wavenumbers at the end of each walk. The lists are invented.
+The ends of four walks and the list of wavenumbers in cm⁻¹ that was printed for each. The lists are invented.
 :::

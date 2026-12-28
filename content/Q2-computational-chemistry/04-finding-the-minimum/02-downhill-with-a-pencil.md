@@ -196,7 +196,7 @@ This is the wall. The factor 0.00045 lies a little below it and 0.00050 a little
 :::
 
 ::: figure fig:min-to-and-fro {fig=q2-04-to-and-fro width=1}
-The end of two walks in the left valley, enlarged. With 0.0002 the walk creeps along the bottom. With 0.0004 it jumps from side to side, and it still arrives earlier.
+The end of two walks in the left valley, enlarged. With 0.0002 the walk creeps along the bottom and arrives. With 0.0006 it jumps from side to side, and the jumps grow until they stay the same.
 :::
 
 ::: figure fig:min-choose-the-step {fig=q2-04-choose-the-step width=1 interactive=choose-the-step}
@@ -210,7 +210,7 @@ Ten is a mild ratio. In a real molecule a stretched bond pushes back hundreds of
 One repair needs no new idea. Do not trust the factor, test it. Take a long step and compute the height there. If you did not go down, halve the step and test again (@fig:min-search).
 
 ::: figure fig:min-search {fig=q2-04-search-along-the-line width=1}
-The height along the direction of the slope from (−0.75, 0.80). The first try goes too far. The step is halved until the walker stands lower by enough.
+The height along the direction of the slope from (−0.74, 1.17), where the walk from (−1.00, 0.80) stands after four steps. The first try goes too far and ends higher than the start. The second try, half as long, is taken.
 :::
 
 From (−1.00, 0.80) this walk needs 53 steps in place of 160, and it does not run into the wall. But it is not free. Each test on the way costs a calculation too, and in the long valley it still goes to and fro. The direction is the trouble, and no length can repair a bad direction. The slope points *across* the valley, and the village lies *along* it.

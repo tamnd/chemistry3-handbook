@@ -71,7 +71,7 @@ Two steps from (−0.60, 1.40) in the left valley. The green one goes along the 
 
 This sounds like the end of all trouble. It is not. Look again at the derivation. We asked for the place where the slope is *zero*, and nobody said that it should be low. On a ridge the parabola is bent downwards, and its flat place is a top.
 
-Start at (−0.75, 0.55) and follow Newton without a question (@fig:min-newton-wrong). The heights are −43.52, −41.26, −40.69, −40.67, −40.67. The walk goes *up*, and it settles on the high pass to four decimals. It did what was written. There the slope is zero.
+Start at (−0.75, 0.55) and follow Newton without a question (@fig:min-newton-wrong). The heights are −43.52, −41.26, −40.69, −40.66, −40.66. The walk goes *up*, and it settles on the high pass to four decimals. It did what was written. There the slope is zero.
 
 ::: figure fig:min-newton-wrong {fig=q2-04-where-newton-goes-wrong width=1}
 Two walks from (−0.75, 0.55). The step of Newton climbs to the pass and stays there. The walk that learns goes down into the middle valley.
