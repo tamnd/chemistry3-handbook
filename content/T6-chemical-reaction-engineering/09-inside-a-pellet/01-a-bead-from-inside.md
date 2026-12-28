@@ -58,12 +58,12 @@ One bead, and the 64 grains with the same mass. The walls inside are the same. T
 
 The walls inside stay what they were, 6.7 m² (@fig:pel-check-where-is-the-work). New walls did not come up, for the cuts are tiny against all the lanes. The outer surface has grown fourfold, from 0.50 to 2.0 cm². And the work has grown 3.8 times.
 
-*Let us be careful here.* It looks as if the work is done on the outside, because it grows with the outside. But the outside has less than a hundred-thousandth of the walls. It cannot do the work. There is a better reading: the work is done inside, but *only close to the outside*. The molecules get a little way in and no further. When you cut the bead, you open new entrances, and behind each entrance a new layer begins to work.
+*Let us be careful here.* It looks as if the work is done on the outside, because it grows with the outside. But the outside has less than one part in a hundred thousand of the walls. It cannot do the work. There is a better reading: the work is done inside, but *only close to the outside*. The molecules get a little way in and no further. When you cut the bead, you open new entrances, and behind each entrance a new layer begins to work.
 
 So the outside of a bead is a door and not a workshop. How deep is the layer behind the door? You need two things to answer it: how fast a molecule wanders in a pore, and how soon it reacts. The next section has the first one, and @sec:pel-one-number puts them together.
 
 ::: check chk:pel-a-bead-from-inside
 1. A sponge and a stone have the same size. What does the sponge have that lets it take up water so much faster? Which of the streets and the lanes of a bead does the same job?
 2. A catalyst has 100 m² in each gram and pores with 0.40 cm³ in each gram. How wide are the pores, if they are all alike?
-3. Look at @fig:pel-check-where-is-the-work. Imagine a very slow reaction, so slow that A gets everywhere in the large bead. What would then stand in the last line of the table?
+3. Look at @fig:pel-check-where-is-the-work. Imagine a reaction that is so slow that A gets everywhere in the large bead. What would then stand in the last line of the table?
 :::

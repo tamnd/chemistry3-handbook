@@ -50,7 +50,7 @@ Compare. In question 1 it needs four times as long. In question 2 the rate falls
 
 ## Where this chapter stands
 
-How molecules wander is the subject of Volume T2, from the coin that decides the next step (@def:stw-random-walk) to Fick's law. What A does on a wall belongs to Volume P2 (@sec:cat-land-split). We put the two together in one body. We also take two things as given, so that we can see the race clearly: the fluid right outside the bead is as rich in A as the rest of the stream, and the bead has the same temperature all through. What happens when the fluid close to the bead is poorer is the subject of Chapter 10. A problem at the end lets the bead get hot.
+How molecules wander is the subject of Volume T2, from the coin that decides the next step (@def:stw-random-walk) to Fick's law. What A does on a wall belongs to Volume P2 (@sec:cat-land-split). We put the two together in one body. We also take two things as given, so that nothing hides the race: the fluid right outside the bead is as rich in A as the rest of the stream, and the bead has the same temperature all through. What happens when the fluid close to the bead is poorer is the subject of Chapter 10. A problem at the end lets the bead get hot.
 
 ## Predict
 
