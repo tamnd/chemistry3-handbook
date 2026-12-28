@@ -38,8 +38,8 @@ def fault(text):
 
 
 def number(text):
-    """A number of the table as the text of a CSV file: '3.588 × 10–7' gives 3.588e-7."""
-    text = text.replace("\xa0", " ").replace("–", "-").replace("−", "-")
+    """A number of the table as the text of a CSV file: '3.588 × 10-7', where the paper has a long dash, gives 3.588e-7."""
+    text = text.replace("\xa0", " ").replace("\u2013", "-").replace("−", "-")
     text = re.sub(r"\s*×\s*10\s*", "e", text)
     return text.replace(" ", "")
 
