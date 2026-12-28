@@ -9,3 +9,4 @@ open: true
 note: "From Y. Miyamoto and S. Takamizawa, Dalton Transactions 44, 2015, page 5688. The rings are disordered. The file says that the data are in the public domain."
 uses:
   I3/02: "Nickel to carbon 212.5 to 218.6 pm, computed from the record."
+  I3/01: "Nickel to carbon at the main site of the ring, 215.6 to 218.6 pm."
