@@ -71,7 +71,7 @@ At 75 km the sunlight is still whole. For ozone the sum over all colours gives $
 *A guess first.* Both take ultraviolet light, and the bond of oxygen is stronger. Ten times longer? A thousand times?
 
 *The sums.*
-$$ \frac{1}{8.5\times 10^{-3}}\ \text{s} = 118\ \text{s}, \qquad \frac{1}{6.7\times 10^{-10}}\ \text{s} = \qty{1.5e9}{}\ \text{s}. $$
+$$ \frac{1}{\qty{8.5e-3}{}}\ \text{s} = 118\ \text{s}, \qquad \frac{1}{\qty{6.7e-10}{}}\ \text{s} = \qty{1.5e9}{}\ \text{s}. $$
 This is two minutes against 47 years.
 
 *What this means.* The ratio is ten million. Oxygen needs a photon below 242 nm, and there are few. It also has a tiny shadow for most of them. So up there an ozone molecule is a thing of minutes, and it exists only because the atom finds another $\ce{O2}$. When you read "the ozone layer is billions of tonnes", think of a fountain. It keeps its shape, and the water in it is never the same.

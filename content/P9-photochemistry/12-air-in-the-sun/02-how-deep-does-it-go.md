@@ -80,7 +80,7 @@ The gap is not a curiosity. In it stands the light that can break a CFC. Such a 
 
 Now the prediction of the first page. A tenth of the ozone goes away, so $N$ becomes $0.9\,N$. What happens to the share?
 
-$$ \frac{\text{share after}}{\text{share before}} = \frac{\mathrm{e}^{-0.9\,\sigma N}}{\mathrm{e}^{-\sigma N}} = \mathrm{e}^{\,0.1\,\sigma N}. $$ {#eq:chp-tenth}
+$$ \frac{\text{share after}}{\text{share before}} = \frac{\mathrm{e}^{-\qty{0.9}{}\,\sigma N}}{\mathrm{e}^{-\sigma N}} = \mathrm{e}^{\,\qty{0.1}{}\,\sigma N}. $$ {#eq:chp-tenth}
 
 ::: example ex:chp-tenth-less (Three colours, one loss)
 A tenth of the ozone is lost. By which factor does the light at the ground grow at 290, 305 and 330 nm?
@@ -88,7 +88,7 @@ A tenth of the ozone is lost. By which factor does the light at the ground grow 
 *A guess first.* Most people say "by a tenth". Some say "at 290 nm nothing, because all of it is taken anyway".
 
 *The sums.* The values of $\sigma N$ stand in the table: 12.9, 1.81 and 0.06.
-$$ \mathrm{e}^{1.29} = \qty{3.6}{}, \qquad \mathrm{e}^{0.181} = \qty{1.20}{}, \qquad \mathrm{e}^{0.006} = \qty{1.006}{}. $$
+$$ \mathrm{e}^{\qty{1.29}{}} = \qty{3.6}{}, \qquad \mathrm{e}^{\qty{0.181}{}} = \qty{1.20}{}, \qquad \mathrm{e}^{\qty{0.006}{}} = \qty{1.006}{}. $$
 
 *What this means.* At 305 nm there is 20 percent more light, twice the loss of ozone. At 330 nm there is 0.6 percent more, which nobody would measure on a day with clouds. At 290 nm there is 3.6 times as much, and yet it is hardly any: 9 photons of a million in place of 3. *A large factor of nearly nothing is nearly nothing.* What counts is the middle.
 :::

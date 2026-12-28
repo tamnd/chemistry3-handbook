@@ -30,7 +30,7 @@ The bond in $\ce{O2}$ costs 498.3 kJ/mol at 25 °C [@demore1997]. Up to which wa
 *A guess first.* The bond O-H in Chapter 1 needed 258 nm, and this one is stronger. So the wave must be a little shorter.
 
 *The sum.* One mole of photons has $119{,}627/\lambda$ kilojoules, by @eq:mea-mole-of-photons. So
-$$ \lambda = \frac{119{,}627}{\qty{498.3}{}} = \qty{240.1}{}\ \text{nm}. $$
+$$ \lambda = \frac{\qty{119627}{}}{\qty{498.3}{}} = \qty{240.1}{}\ \text{nm}. $$
 
 *But the books say 242 nm.* Both are right. The heat of 498.3 kJ/mol is counted between warm gases. A molecule at rest needs a bit less, and one that is warm brings a few kilojoules of its own. 242 nm is 494.3 kJ/mol, so only 4 kJ/mol lie between the two numbers. That is less than one percent. A limit like this is a slope and not a cliff.
 
