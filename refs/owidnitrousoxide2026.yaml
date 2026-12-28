@@ -1,0 +1,11 @@
+key: owidnitrousoxide2026
+type: web
+title: "Concentration of nitrous oxide in the atmosphere"
+publisher: "Our World in Data"
+year: 2026
+url: "https://ourworldindata.org/grapher/nitrous-oxide-long"
+accessed: 2026-12-28
+open: true
+note: "Numbers of the Global Monitoring Laboratory of NOAA from 2001 on, and of a collection of the EPA before. 316.4 ppb in 2001 and 338.9 in 2025."
+uses:
+  T4/05: "Nitrous oxide in the air since 2001."
