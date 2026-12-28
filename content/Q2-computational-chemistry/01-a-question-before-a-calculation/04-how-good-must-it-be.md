@@ -31,7 +31,7 @@ The same holds for a rate, because the height of a pass stands in the exponent i
 *What it means.* An error of 10 kJ/mol turns a wait of one hour into more than two days, or into one minute.
 :::
 
-::: figure fig:pln-error-factor {fig=q2-01-error-becomes-a-factor width=0.95}
+::: figure fig:pln-error-factor {fig=q2-01-error-becomes-a-factor width=1}
 The factor against the error at 25 °C, with steps of ten on the vertical axis. Each further 5.7 kJ/mol costs another factor of ten.
 :::
 
@@ -73,7 +73,7 @@ A gap and its band. On a screen you make the band wider and see when it reaches 
 *And with an error of 4?* A calculation that gives 2.8 ± 4 allows everything between −1.2 and 6.8, and shares between 76 % and 11 %. That is almost no answer.
 :::
 
-::: figure fig:pln-shares {fig=q2-01-shares-of-butane width=0.95}
+::: figure fig:pln-shares {fig=q2-01-shares-of-butane width=1}
 The bent share of butane at 25 °C against the gap. The curve is steep where the gap is near $RT$. There a small error costs most.
 :::
 

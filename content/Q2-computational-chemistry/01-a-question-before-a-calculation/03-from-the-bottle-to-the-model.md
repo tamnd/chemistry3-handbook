@@ -61,7 +61,7 @@ The picture in many heads is a machine with a slot. You throw in a molecule, pre
 But no property on this list belongs to one still molecule in empty space. A boiling point needs many molecules. A colour needs an excited state and, for a liquid, the neighbours. Acidity needs water. All of this was lost in @sec:pln-four-steps. What comes out are numbers of the *model*: the energy of one arrangement, its slopes, its dipole moment. The way from them to a property of the substance is work, and it is the larger part of this volume. We expect that many beginners have this wrong idea, but we found no study that counted them.
 :::
 
-::: figure fig:pln-button {fig=q2-01-error-properties-button width=0.95}
+::: figure fig:pln-button {fig=q2-01-error-properties-button width=1}
 The wrong picture. No such machine exists, and the two things that are missing are drawn in grey: a question and a model.
 :::
 
@@ -108,6 +108,6 @@ So to your friend's question we now have six of the seven boxes. One molecule in
 4. Two people compute "ethanol" with the same program, the same method and the same set, and their energies differ by 0.0002 $E_\mathrm{h}$. What do you look at first?
 :::
 
-::: figure fig:pln-gas-or-bottle {fig=q2-01-check-gas-or-bottle width=0.95}
+::: figure fig:pln-gas-or-bottle {fig=q2-01-check-gas-or-bottle width=1}
 For question 1 of @chk:pln-gas-or-bottle.
 :::
