@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="252.07pt" viewBox="0 0 372.43 252.07">
-<!-- figure t4-00-chapter-graph from figs/T4/t4-00-chapter-graph.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-00-chapter-graph", "source": "figs/T4/t4-00-chapter-graph.py", "function": "views", "labels": [], "sha256": "904901a4279f70d34c83a0f33408c3ee036fc945fcab0c144dd49c960bf84730", "kind": "map", "alt": "A list of the fourteen chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 3 to 4, 4 to 5, 4 to 6, 3 to 12, 9 to 10. Four columns on the right mark four ways: the whole book; bread, with Chapters 2, 3, 4, 5, 8 and 13; bottle and dye, with 1, 2, 9, 10, 11 and 12; the neighbour, with 1, a pale 4, 7, 13 and 14. A pale mark means that one section is enough."}</metadata>
+<!-- figure t4-00-chapter-graph from figs/T4/t4-00-chapter-graph.py, function views; fig:t4-chapter-graph -->
+<metadata id="m3-figure">{"name": "t4-00-chapter-graph", "source": "figs/T4/t4-00-chapter-graph.py", "function": "views", "labels": ["fig:t4-chapter-graph"], "sha256": "904901a4279f70d34c83a0f33408c3ee036fc945fcab0c144dd49c960bf84730", "kind": "map", "alt": "A list of the fourteen chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 3 to 4, 4 to 5, 4 to 6, 3 to 12, 9 to 10. Four columns on the right mark four ways: the whole book; bread, with Chapters 2, 3, 4, 5, 8 and 13; bottle and dye, with 1, 2, 9, 10, 11 and 12; the neighbour, with 1, a pale 4, 7, 13 and 14. A pale mark means that one section is enough."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.61pt" height="156.35pt" viewBox="0 0 363.61 156.35">
-<!-- figure t4-00-one-tonne from figs/T4/t4-00-one-tonne.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-00-one-tonne", "source": "figs/T4/t4-00-one-tonne.py", "function": "way", "labels": [], "sha256": "339216a4f8accbbb1a04be9c67166981b283fad0693cb6cf4b2a590eb88928e0", "kind": "drawing", "alt": "The box of one tonne of ammonia, computed from the equation. In: methane 0.41 tonnes with 20.6 gigajoules, water 0.66 tonnes, nitrogen and oxygen of the air 1.06 tonnes. Out: carbon dioxide 1.13 tonnes. Lines go from the box to five questions: What goes in? How much energy is in it? Does it add up? What comes out that nobody ordered? Who says so?"}</metadata>
+<!-- figure t4-00-one-tonne from figs/T4/t4-00-one-tonne.py, function way; fig:t4-one-tonne -->
+<metadata id="m3-figure">{"name": "t4-00-one-tonne", "source": "figs/T4/t4-00-one-tonne.py", "function": "way", "labels": ["fig:t4-one-tonne"], "sha256": "339216a4f8accbbb1a04be9c67166981b283fad0693cb6cf4b2a590eb88928e0", "kind": "drawing", "alt": "The box of one tonne of ammonia, computed from the equation. In: methane 0.41 tonnes with 20.6 gigajoules, water 0.66 tonnes, nitrogen and oxygen of the air 1.06 tonnes. Out: carbon dioxide 1.13 tonnes. Lines go from the box to five questions: What goes in? How much energy is in it? Does it add up? What comes out that nobody ordered? Who says so?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

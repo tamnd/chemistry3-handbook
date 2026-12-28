@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.92pt" height="194.47pt" viewBox="0 0 360.92 194.47">
-<!-- figure t4-00-kit-matrix from figs/T4/t4-00-kit-matrix.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-00-kit-matrix", "source": "figs/T4/t4-00-kit-matrix.py", "function": "views", "labels": [], "sha256": "d1b5f975cac1fe2197a41c7cf7a02225459f5d0e00176b419b58808e670b1890", "kind": "map", "alt": "A table of dots with eleven rows of things against the three chapters that have a home lab: 2, 11 and 13. A dot means that the lab of the chapter uses the thing: ten things with a label, all closed in 2; a pencil and paper to write on in 2, 11, 13; cold water from the tap in 11, 13; warm water, 50 °C at most in 13; a paper towel in 11; old white cotton in 11; measuring jug in 11, 13; food colour in 11; thin plastic cup in 13; kitchen thermometer in 13; safety glasses in 11."}</metadata>
+<!-- figure t4-00-kit-matrix from figs/T4/t4-00-kit-matrix.py, function views; fig:t4-kit-matrix -->
+<metadata id="m3-figure">{"name": "t4-00-kit-matrix", "source": "figs/T4/t4-00-kit-matrix.py", "function": "views", "labels": ["fig:t4-kit-matrix"], "sha256": "d1b5f975cac1fe2197a41c7cf7a02225459f5d0e00176b419b58808e670b1890", "kind": "map", "alt": "A table of dots with eleven rows of things against the three chapters that have a home lab: 2, 11 and 13. A dot means that the lab of the chapter uses the thing: ten things with a label, all closed in 2; a pencil and paper to write on in 2, 11, 13; cold water from the tap in 11, 13; warm water, 50 °C at most in 13; a paper towel in 11; old white cotton in 11; measuring jug in 11, 13; food colour in 11; thin plastic cup in 13; kitchen thermometer in 13; safety glasses in 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
