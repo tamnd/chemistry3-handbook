@@ -263,7 +263,7 @@
     vi: ô mạng cơ sở
   forms:
     en: [unit cells]
-  home: M2/01-cubes-from-a-salt-shaker
+  home: M2/01-cubes-from-a-salt-shaker/03-one-crystal-many-cells
   prerequisites: [ionic-bond]
   first_met: S14
 - id: close-packing
@@ -278,7 +278,7 @@
     vi: gốc của tinh thể
   forms:
     en: [bases of a crystal]
-  home: M2/01-cubes-from-a-salt-shaker
+  home: M2/01-cubes-from-a-salt-shaker/02-points-and-what-sits-on-them
   prerequisites: [crystal, unit-cell]
 - id: primitive-cell
   term:
@@ -286,7 +286,7 @@
     vi: ô nguyên thuỷ
   forms:
     en: [primitive cells]
-  home: M2/01-cubes-from-a-salt-shaker
+  home: M2/01-cubes-from-a-salt-shaker/03-one-crystal-many-cells
   prerequisites: [unit-cell, plane-lattice]
 - id: fractional-coordinate
   term:
@@ -294,7 +294,7 @@
     vi: toạ độ phân số
   forms:
     en: [fractional coordinates]
-  home: M2/01-cubes-from-a-salt-shaker
+  home: M2/01-cubes-from-a-salt-shaker/04-places-as-shares
   prerequisites: [unit-cell]
 - id: miller-indices
   term:
@@ -302,7 +302,7 @@
     vi: chỉ số Miller
   forms:
     en: [Miller index]
-  home: M2/01-cubes-from-a-salt-shaker
+  home: M2/01-cubes-from-a-salt-shaker/06-planes-with-three-numbers
   prerequisites: [unit-cell, fractional-coordinate]
 - id: bravais-lattice
   term:
