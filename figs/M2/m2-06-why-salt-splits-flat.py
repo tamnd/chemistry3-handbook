@@ -36,7 +36,7 @@ def apart(c):
 
 @figure("m2-06-one-step-aside", size=(FULL, 2.5), kind="graph",
         alt="Left: the upper half of a piece of salt is moved to the side by one step, so that equal signs stand over each other. Right: the energy "
-            "against the shift. It starts at minus 20, passes zero before half a step and ends at plus 48 kilojoules per mole.")
+            "against the shift. It starts at minus 20, passes zero before half a step and ends at plus 47 kilojoules per mole.")
 def aside(c):
     page(c, FULL, 2.5)
     s = 0.86
@@ -52,7 +52,7 @@ def aside(c):
     xs = [k / 20 for k in range(21)]
     f.curve((xs, [sum(halves(shift=x)) for x in xs]), color=MARK, width=1.4)
     c.segment(f(0, 0), f(1, 0), color="ink", width=0.7)
-    for x, words, pos in ((0, "-20", "below right"), (1, "+48", "above left")):
+    for x, words, pos in ((0, "-20", "below right"), (1, "+47", "above left")):
         v = sum(halves(shift=x))
         c.point(f(x, v), color=MARK, r=2.6)
         c.label(f(x, v), words, pos=pos, gap=4)

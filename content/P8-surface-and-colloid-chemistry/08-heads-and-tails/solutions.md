@@ -19,7 +19,7 @@ title: Answers
 :::
 
 ::: answer chk:mcl-why-tails-gather
-1. $X = 0.00019/55.4 = 3.4\times10^{-6}$, and $2.48 \times \ln X = -31$ kJ/mol. No counter-ion goes along.
+1. $X = 0.00019/55.3 = 3.4\times10^{-6}$, and $2.48 \times \ln X = -31$ kJ/mol. No counter-ion goes along.
 2. The water around the tails gains more freedom than the heat costs. $T\Delta S^\circ$ is larger than $\Delta H^\circ$.
 3. "The place is worth 35 kJ/mol at 10 °C, 37 at 25 and nearly 40 at 50. It gets better all the time. But the thermal motion pulls harder, too, and the cmc shows the quotient of the two."
 4. The water beside them.
@@ -117,7 +117,7 @@ title: Answers
 
 *(b)* In cold water the water at the wall of the tail gives up many ways to turn. In hot water its bonds are loose already, and it has less to win back.
 
-*(c)* $X = 0.00205/55.4 = 3.70\times10^{-5}$ and $\ln X = -10.2$. So $1.69 \times 2.479 \times (-10.2) = -42.7$ kJ/mol. At 75 °C $\ln X = \ln(0.00350/55.4) = -9.67$ and $RT = 2.894$, which gives −47.3 kJ/mol. (One litre of hot water has a little less than 55.4 mol. This changes the last digit only.)
+*(c)* $X = 0.00205/55.3 = 3.71\times10^{-5}$ and $\ln X = -10.2$. So $1.69 \times 2.479 \times (-10.2) = -42.7$ kJ/mol. At 75 °C $\ln X = \ln(0.00350/55.3) = -9.67$ and $RT = 2.894$, which gives −47.3 kJ/mol. (One litre of hot water has a little less than 55.3 mol. This changes the last digit only.)
 
 *(d)* The cmc shows $\Delta G^\circ/RT$, a quotient. $\Delta G^\circ$ grows by 11 percent and $T$ by 17. So the quotient gets smaller, and the cmc goes up.
 :::
@@ -205,7 +205,7 @@ title: Answers
 
 *(c)* 1.1 cm³, and that is 1.0 g.
 
-*(d)* A litre of this strong solution takes a tenth of the fat. The water in a sink has twenty times less soap and no balls worth the name. The fat leaves as drops with a coat (@fig:mcl-wash).
+*(d)* A litre of this strong solution takes a tenth of the fat. The water in a sink has some fifty times less soap and no balls worth the name. The fat leaves as drops with a coat (@fig:mcl-wash).
 :::
 
 ::: answer exr:mcl-which-window
@@ -317,7 +317,7 @@ The ball has the volume $\tfrac43\pi l^3$ and the surface $4\pi l^2$. Both belon
 :::
 
 ::: answer exr:mcl-round-for-each-tail
-*(a)* 27, 56, 94. *(c)* 0.63 nm² each time. *(d)* No. *(e)* 8 to 10 for each carbon, so the real balls are not round.
+*(a)* 27, 56, 94. *(c)* 0.63 nm² each time. *(d)* No. *(e)* 7 to 10 for each carbon, so the real balls are not round.
 :::
 
 ::: solution exr:mcl-round-for-each-tail

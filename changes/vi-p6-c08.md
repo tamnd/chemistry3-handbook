@@ -1,0 +1,1 @@
+- Added: Chapter 8 of P6, Solids That Go Quiet, in Vietnamese, with its figures.

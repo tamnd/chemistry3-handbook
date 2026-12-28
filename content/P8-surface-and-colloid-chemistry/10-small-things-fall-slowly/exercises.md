@@ -34,7 +34,7 @@ A liquid holds grains of 20 nm that swallow no light.
 - *(a)* How many times more light of 400 nm than of 600 nm goes aside?
 - *(b)* The grains join until each lump is as large as a ball of 60 nm. How many times more light does *one* lump send aside than one grain did?
 - *(c)* How many times more does the whole liquid send aside now?
-- *(d)* Which colour does the lamp have when you look at it *through* the liquid?
+- *(d)* A dim lamp stands *behind* the liquid. Which colour does it seem to have?
 :::
 
 ## A little more

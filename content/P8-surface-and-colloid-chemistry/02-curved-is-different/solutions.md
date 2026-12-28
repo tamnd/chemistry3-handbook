@@ -67,7 +67,7 @@ The crystals have 9.4 and 49.4 nm. The shifts are $51.9/9.4 = \qty{5.5}{K}$ and 
 ## Two ideas at once
 
 ::: solution exr:crv-two-plates
-(a) From the side the edge is a half circle that fits between the plates, so $r_1 = \qty{5}{µm}$, with its middle in the air. The other radius goes around the whole layer, some centimetres. It does not count. (b) $\Delta p = -0.0720/(5\times10^{-6}) = \qty{-14.4}{kPa}$. (c) The area is $2.5\times10^{-8}/10^{-5} = \qty{2.5e-3}{m^2}$, or 25 cm². The force is $14\,400\times2.5\times10^{-3} = \qty{36}{N}$, the weight of 3.7 kg. A drop of water does this. (d) Nothing. Under water there is no edge to the air.
+(a) From the side the edge is a half circle that fits between the plates, so $r_1 = \qty{5}{µm}$, with its middle in the air. The other radius goes around the whole layer, some centimetres. It does not count. (b) $\Delta p = -0.0720/(5\times10^{-6}) = \qty{-14.4}{kPa}$. (c) The area is $2.5\times10^{-8}/10^{-5} = \qty{2.5e-3}{m^2}$, or 25 cm². The force is $14{,}400\times2.5\times10^{-3} = \qty{36}{N}$, the weight of 3.7 kg. A drop of water does this. (d) Nothing. Under water there is no edge to the air.
 :::
 
 ::: solution exr:crv-fog-after-a-day
@@ -89,11 +89,11 @@ A bubble in dough has one face: $2\times0.045/(50\times10^{-6}) = \qty{1.8}{kPa}
 :::
 
 ::: solution exr:crv-ice-cream
-$r^3$ grows evenly with time. $t = 10\times\dfrac{50^3-40^3}{80^3-40^3} = 10\times\dfrac{61\,000}{448\,000} = \qty{1.4}{d}$. The colleague has drawn a straight line for $r$. But the growth is fast at the start and gets slower. So half of the damage of the first days is done early. Slower growth: a colder freezer with an even temperature, so that less liquid is left between the crystals and nothing melts and freezes again; more small crystals of one size at the start; a stiff liquid between them.
+$r^3$ grows evenly with time. $t = 10\times\dfrac{50^3-40^3}{80^3-40^3} = 10\times\dfrac{61{,}000}{448{,}000} = \qty{1.4}{d}$. The colleague has drawn a straight line for $r$. But the growth is fast at the start and gets slower. So half of the damage of the first days is done early. Slower growth: a colder freezer with an even temperature, so that less liquid is left between the crystals and nothing melts and freezes again; more small crystals of one size at the start; a stiff liquid between them.
 :::
 
 ::: solution exr:crv-oat-flakes
-At the top the pressure is lower by $\rho g h = 997\times9.81\times0.0010 = \qty{9.8}{Pa}$. At the height of the flat liquid it is the same as outside, so the mean is 4.9 Pa. On $\qty{1e-5}{m^2}$ this is $\qty{4.9e-5}{N}$, about a fortieth of the weight of the ring. The ring gets faster by $4.9\times10^{-5}/2\times10^{-4} = \qty{0.24}{m/s^2}$, so it needs about a third of a second for the last centimetre, if nothing brakes it. The liquid does brake it, and the outer side has a small climb too. So this is an upper limit.
+At the top the pressure is lower by $\rho g h = 997\times9.81\times0.0010 = \qty{9.8}{Pa}$. At the height of the flat liquid it is the same as outside, so the mean is 4.9 Pa. On $\qty{1e-5}{m^2}$ this is $\qty{4.9e-5}{N}$, about a fortieth of the weight of the ring. The ring gets faster by $4.9\times10^{-5}/(2\times10^{-4}) = \qty{0.24}{m/s^2}$, so it needs about a third of a second for the last centimetre, if nothing brakes it. The liquid does brake it, and the outer side has a small climb too. So this is an upper limit.
 :::
 
 ## Think longer
@@ -113,7 +113,7 @@ At the top the pressure is lower by $\rho g h = 997\times9.81\times0.0010 = \qty
 :::
 
 ::: solution exr:crv-salt-in-a-drop
-(a) The curve gives $+l_\mathrm{K}/r$. The salt gives $\ln(1-n/N)\approx-n/N = -\dfrac{3nv}{4\pi r^3}$. (b) $-l_\mathrm{K}/r^2+3b/r^4 = 0$ gives $r_\mathrm{c} = \sqrt{3b/l_\mathrm{K}}$. There $b/r_\mathrm{c}^3 = l_\mathrm{K}/(3r_\mathrm{c})$, so $\ln x_\mathrm{c} = \tfrac23\,l_\mathrm{K}/r_\mathrm{c}$. (c) The grain has $\qty{6.54e-23}{m^3}$ and $\qty{1.42e-19}{kg}$. This is $\qty{2.42e-24}{mol}$ and gives $2.92\times10^6$ ions. $b = \qty{2.09e4}{nm^3}$, $r_\mathrm{c} = \qty{244}{nm}$ and $\ln x_\mathrm{c} = 0.0029$. So 0.29 percent above 100 is enough. At 100 percent exactly $r = \sqrt{b/l_\mathrm{K}} = \qty{141}{nm}$. The drop has a stable size there, before any cloud. That is the haze of damp air. (d) Without salt: $e^{1.05/25} = 1.043$, so 4.3 percent above. No cloud has that. Salt helps by more than a factor of ten.
+(a) The curve gives $+l_\mathrm{K}/r$. The salt gives $\ln(1-n/N)\approx-n/N = -\dfrac{3nv}{4\pi r^3}$. (b) $-l_\mathrm{K}/r^2+3b/r^4 = 0$ gives $r_\mathrm{c} = \sqrt{3b/l_\mathrm{K}}$. There $b/r_\mathrm{c}^3 = l_\mathrm{K}/(3r_\mathrm{c})$, so $\ln x_\mathrm{c} = \tfrac23\,l_\mathrm{K}/r_\mathrm{c}$. (c) The grain has $\qty{6.54e-23}{m^3}$ and $\qty{1.42e-19}{kg}$. This is $\qty{2.42e-18}{mol}$ and gives $2.92\times10^6$ ions. $b = \qty{2.09e4}{nm^3}$, $r_\mathrm{c} = \qty{244}{nm}$ and $\ln x_\mathrm{c} = 0.0029$. So 0.29 percent above 100 is enough. At 100 percent exactly $r = \sqrt{b/l_\mathrm{K}} = \qty{141}{nm}$. The drop has a stable size there, before any cloud. That is the haze of damp air. (d) Without salt: $e^{1.05/25} = 1.043$, so 4.3 percent above. No cloud has that. Salt helps by more than a factor of ten.
 :::
 
 ::: hint exr:crv-hill-on-a-grain
@@ -121,7 +121,7 @@ A factor in front of the whole sum changes the height of a curve. Does it move t
 :::
 
 ::: solution exr:crv-hill-on-a-grain
-(a) Both the cost and the gain get the factor $f$. So $\Delta G = f\,\Delta G_\text{ball}$ for each $r$. The top stays at the same $r^*$, and its height is $f\,\Delta G^*$. (b) $\cos60° = \tfrac12$: $f = 2.5\times0.25/4 = 0.156$. At 90° $f = 2/4 = \tfrac12$, a half ball. At 180° $f = 1\times4/4 = 1$, a whole ball that only touches the floor. (c) 7.1 $kT$ and 28 $kT$. The first is hardly a hill any more. (d) The window needs no fourfold vapour. Where water wets the glass well, $\theta$ is small and $f$ is nearly zero. So the window gets wet as soon as the air at the glass is a little above 100 percent, while the air of the room makes no fog.
+(a) Both the cost and the gain get the factor $f$. So $\Delta G = f\,\Delta G_\text{ball}$ for each $r$. The top stays at the same $r^*$, and its height is $f\,\Delta G^*$. (b) $\cos60° = \tfrac12$: $f = 2.5\times0.25/4 = 0.156$. At 90° $f = 2/4 = \tfrac12$, a half ball. At 180° $f = 1\times4/4 = 1$, a whole ball that only touches the floor. (c) 7.1 $kT$ and 28 $kT$. The first is hardly a hill any more. (d) The window needs no fourfold vapour. Where water wets the glass well, $\theta_\mathrm{c}$ is small and $f$ is nearly zero. So the window gets wet as soon as the air at the glass is a little above 100 percent, while the air of the room makes no fog.
 :::
 
 ::: hint exr:crv-cluster-water

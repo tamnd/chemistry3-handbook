@@ -53,7 +53,7 @@ Một người có 5 L máu với 10 ng/mL PFOS. Khối lượng mol là 500 g/m
 1. Trong máu có bao nhiêu micrôgam PFOS? Bao nhiêu phân tử?
 2. Mất bao nhiêu năm thì còn 1 ng/mL, với chu kì bán huỷ 3,4 năm và không có gì mới đi vào?
 3. Cho rằng còn một lượng bằng thế nằm ở các phần khác của cơ thể, cân bằng với máu. Điều này làm câu trả lời thứ nhất của bạn thay đổi ra sao? Còn câu thứ hai?
-4. Sau 34 năm, tức mười chu kì bán huỷ, còn một phần nghìn. Đó là bao nhiêu phân tử? Người ấy có "không còn PFOS" không?
+4. Sau 34 năm, tức mười chu kì bán huỷ, còn một phần nghìn. Đó là bao nhiêu phân tử? Có thể nói rằng người ấy "không còn PFOS" không?
 :::
 
 ::: exercise exr:pop-faster-loss {level=2 kind=derivation}
@@ -103,7 +103,7 @@ Trong một cuộc thảo luận bạn đọc thấy: "PFAS không bao giờ ph�
 ## Ba ý, và cả một buổi tối
 
 ::: exercise exr:pop-derive-step {level=3 kind=derivation}
-Một con vật có khối lượng $m$, mỗi ngày lớn thêm phần $g$. Mỗi ngày nó ăn khối lượng $fm$ thức ăn.
+Một con vật có khối lượng $m$, và mỗi ngày lớn thêm một phần $g$ của khối lượng ấy. Mỗi ngày nó ăn khối lượng $fm$ thức ăn.
 
 1. Viết lượng $A$ của chất trong con vật dưới dạng $A = cm$. Viết ra sự thay đổi của $A$ trong một ngày, do thức ăn và do sự mất đi.
 2. Dùng quy tắc đạo hàm của một tích cho $cm$, và chứng tỏ rằng $\mathrm{d}c/\mathrm{d}t = a f c_\mathrm{food} - (k + g)\,c$.

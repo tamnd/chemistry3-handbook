@@ -1,0 +1,13 @@
+key: cao2018data
+type: data
+authors: [Tianchi Cao, Gregor Trefalt, Michal Borkovec]
+title: "Dataset from: Aggregation of colloidal particles in the presence of hydrophobic anions: Importance of attractive non-DLVO forces"
+publisher: Zenodo
+year: 2018
+doi: 10.5281/zenodo.1574615
+url: "https://zenodo.org/records/1574615"
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Two of the files are in data/P8/latex-forces. The paper to the data is not open and was not read."
+uses:
+  P8/11: "A latex with a plus charge and a minus ion that sticks to it, which turns the charge around."

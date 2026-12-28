@@ -89,7 +89,7 @@ The third way leaves the plant as it is and puts a wash behind it. A liquid take
 
 In the smoke of a power station or a kiln it is mixed with much nitrogen. In an ammonia plant the part from the equation is separated already, because the catalyst cannot stand it (@sec:rfm-catch). For such a pure stream only drying, pressing and pumping are left. The published costs show the difference: 15 to 25 dollars for a tonne from a rich gas, 40 to 120 from a thin one [@wikipediaccs2026].
 
-So where does it stand? In July 2024 44 plants of commercial size caught carbon dioxide. Sixteen of them clean raw natural gas, and seven make hydrogen, ammonia or fertilizer [@wikipediaccs2026]. They took the easy streams first. And about 80 percent of the gas that is caught in a year is pressed into old oil fields, to bring out more oil [@wikipediaccs2026]. Whether that counts as "gone" is a question for the next section.
+So where does it stand? In July 2024 44 plants of commercial size caught carbon dioxide. Sixteen of them clean raw natural gas, and seven make hydrogen, ammonia or fertilizer [@wikipediaccs2026]. They took the easy streams first. And about 80 percent of the gas that is caught in a year is pressed into old oil fields, to bring out more oil [@wikipediaccs2026]. Does that count as gone? The oil that comes out is burned as well.
 
 No wash takes everything. Most studies assume 85 to 90 percent, and of the plants that were announced about 70 percent were never built [@wikipediaccs2026]. When somebody promises you this way, ask three things: which stream, which share, and where to.
 

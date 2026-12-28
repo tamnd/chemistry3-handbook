@@ -10,7 +10,7 @@ title: Five Packets
 
 :::: lab lab:nut-label-count (Five packets and one sum) {kind=home kit=kitchen materials=none}
 
-You need five closed packets of food from the shelf, each of another kind, and a pencil. It takes half an hour. Read the rules for all labs of this volume first (@sec:b2-rules).
+You need five closed packets of food from the shelf, each of another kind, paper and a pencil. It takes half an hour. Read the rules for all labs of this volume first (@sec:b2-rules).
 
 ::: safety
 
@@ -18,6 +18,8 @@ You need five closed packets of food from the shelf, each of another kind, and a
 - **The packets stay closed.** Nothing is opened, mixed or eaten for this lab, so you need no safety glasses.
 - **Who is there:** no child under six years and no animal is at the table. A packet can tear, and dry peas or nuts can choke a small child. A person with an allergy to a food does not touch its packet.
 - **A number is no advice.** The lab does not say if a food is good for you, or how much of it anybody should eat. Such questions belong to a doctor.
+- **A packet has torn:** an adult sweeps up what fell out and throws it away. Nobody eats it.
+- **If somebody chokes or cannot breathe,** call the emergency number at once (@sec:b2-first-aid).
 - **Throw away:** nothing. The packets go back to the shelf.
 - *If somebody has swallowed something that is not food,* call the poison centre or the emergency number of your country at once (@sec:b2-first-aid).
 

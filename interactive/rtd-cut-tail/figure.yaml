@@ -1,0 +1,42 @@
+# T6, chapter 7. The curve exp(-x) of a stirred tank and a record that ends at x. Time in units of the space time, so the true mean is 1.
+# Seen: 1 - exp(-x). Mean of the record: 1 - x exp(-x)/(1 - exp(-x)). The still picture is figs/T6/t6-07-cut-tail.
+inputs:
+  - key: x
+    label: {en: "End of the record in space times", vi: "Lúc dừng đo, đơn vị τ"}
+    min: 0.5
+    max: 6
+    step: 0.1
+    start: 2
+readout:
+  - key: seen
+    label: {en: "Seen of 100", vi: "Đã thấy, trên 100"}
+    digits: 1
+  - key: mean
+    label: {en: "Mean of the record", vi: "Trung bình của bản ghi"}
+    digits: 3
+  - key: low
+    label: {en: "Too low by, percent", vi: "Thấp hơn thật, %"}
+    digits: 1
+say:
+  bad:
+    en: "The mean is more than a fifth too low. The vessel would look smaller than it is."
+    vi: "Trung bình thấp hơn thật hơn một phần năm. Bình sẽ trông nhỏ hơn thật."
+  fair:
+    en: "Most of the pulse is there, and the mean is still too low. The late parts weigh most."
+    vi: "Phần lớn xung đã có, mà trung bình vẫn thấp. Những phần ra muộn nặng ký nhất."
+  good:
+    en: "The mean is within five percent of the truth."
+    vi: "Trung bình lệch so với thật chưa tới năm phần trăm."
+checks:
+  - in: {x: 0.5}
+    out: {seen: 39.346934028736655, mean: 0.2292529587316009, low: 77.0747041268399, say: bad}
+  - in: {x: 1}
+    out: {seen: 63.212055882855765, mean: 0.41802329313067355, low: 58.197670686932646, say: bad}
+  - in: {x: 2}
+    out: {seen: 86.46647167633873, mean: 0.6869647145006686, low: 31.303528549933134, say: bad}
+  - in: {x: 3}
+    out: {seen: 95.0212931632136, mean: 0.8428129105262321, low: 15.718708947376792, say: fair}
+  - in: {x: 5}
+    out: {seen: 99.32620530009146, mean: 0.9660817254684788, low: 3.3918274531521186, say: good}
+  - in: {x: 6}
+    out: {seen: 99.75212478233337, mean: 0.9850905300589324, low: 1.4909469941067566, say: good}

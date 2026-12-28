@@ -1,0 +1,1 @@
+- Safety: The lab with five packets in B2 Chapter 1 now says to call the emergency number at once when somebody chokes, and what to do with a torn packet; the kit page names the paper of this lab, and the lab of Chapter 7 names its scissors.

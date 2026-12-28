@@ -28,7 +28,7 @@ Từ một nơi đến một lựa chọn. Trước hết hỏi đó là chất 
 | ------------------------------ | ------------ | ------------------------------ |
 | $v = Ki/\varepsilon$ | @eq:wst-water-speed | dòng chảy chậm và êm, và đất giống nhau dọc đường đi |
 | $R_\mathrm{f} = 1 + \rho K_\mathrm{d}/\varepsilon$ | @eq:wst-retardation | việc giữ lại và thả ra diễn ra nhanh |
-| phần còn lại $= \left(\dfrac{V_\mathrm{w}}{V_\mathrm{w}+V_\mathrm{r}}\right)^{n}$ | @eq:wst-rinse | ở mỗi lượt, tất cả nước đều trộn đều |
+| phần còn lại $= \left(\dfrac{V_\mathrm{w}}{V_\mathrm{w}+V_\mathrm{r}}\right)^{n}$ | @eq:wst-rinse | ở mỗi lượt, toàn bộ nước trộn đều |
 | bề dày $=$ tốc độ $\times$ số chu kì bán huỷ $\times\ t_{1/2}$ | @ex:wst-wall | chu kì bán huỷ đã được đo với chính thứ sắt này và thứ nước này |
 
 ## Chỗ hay sai, và cách tránh

@@ -1,0 +1,16 @@
+key: leite2012
+type: article
+authors: [Fabio L. Leite, Carolina C. Bueno, Alessandra L. Da Róz, Ervino C. Ziemath, Osvaldo N. Oliveira Jr.]
+title: "Theoretical Models for Surface Forces and Adhesion and Their Measurement Using Atomic Force Microscopy"
+journal: International Journal of Molecular Sciences
+volume: 13
+number: 10
+year: 2012
+pages: "12773-12856"
+doi: 10.3390/ijms131012773
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3497299/"
+accessed: 2026-12-28
+open: true
+note: "CC BY. Read in parts: the adding up of pairs, and Table 1 with Hamaker constants in air and in water."
+uses:
+  P8/11: "Hamaker constants of six stuffs in air and in water."

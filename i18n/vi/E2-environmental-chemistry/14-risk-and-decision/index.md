@@ -42,7 +42,7 @@ Bạn không cần thêm hoá học nào mới. Bạn cần luỹ thừa của m
 
 1. Một lít có 11 µg một chất. Trong một cốc 200 mL có bao nhiêu?
 2. Một phần 100 000 của một triệu là bao nhiêu?
-3. Một giá tăng 10 phần trăm, rồi lại tăng 10 phần trăm nữa. Tổng cộng tăng bao nhiêu?
+3. Giá một món hàng tăng 10 phần trăm, rồi lại tăng 10 phần trăm nữa. Tổng cộng tăng bao nhiêu?
 4. Trong cuốn sổ của một chương: một con số do một mô hình đưa ra thì vào cột nào?
 
 Đáp án là: 2,2 µg; mười; 21 phần trăm; vào cột "tính ra".
@@ -56,4 +56,4 @@ Bạn không cần thêm hoá học nào mới. Bạn cần luỹ thừa của m
 - ung thư bàng quang do các chất mà chlorine tạo ra trong nước máy, ở 28 quốc gia châu Âu;
 - sét, ở Hoa Kỳ.
 
-Hãy xếp chúng theo thứ tự, tính trên mỗi triệu người, và viết ra theo bạn thì thứ này lớn hơn thứ kế tiếp bao nhiêu *lần*. Câu trả lời nằm ở @sec:jdg-order. Hãy giữ tờ giấy của bạn. Nó cho biết đôi điều về thế giới, và nhiều điều hơn về chỗ mà các con số của bạn đến từ đó.
+Hãy xếp chúng theo thứ tự, tính trên mỗi triệu người, và viết ra theo bạn thì thứ này lớn hơn thứ kế tiếp bao nhiêu *lần*. Câu trả lời nằm ở @sec:jdg-order. Hãy giữ tờ giấy của bạn. Nó cho biết đôi điều về thế giới, và nhiều điều hơn về chuyện bạn lấy các con số của mình từ đâu.

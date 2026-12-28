@@ -36,7 +36,7 @@ After this chapter you can:
 
 The answers are: (1) 72 mJ. (2) $10\cos 60° = 5$. (3) $\rho g h = 1000\times 9.81\times 0.10 = \qty{981}{Pa}$, about a hundredth of the pressure of the air. (4) 2 cm².
 
-You need one more fact, and Chapter 2 shows where it comes from. Behind a curved surface the pressure is higher, on the hollow side. If the surface is a piece of a ball with the radius $R$, the difference is $2\gamma/R$. For water and $R = \qty{1}{mm}$ this is 144 Pa.
+You need one more fact, and Chapter 2 shows where it comes from. Behind a curved surface the pressure is higher, on the hollow side. If the surface is a piece of a ball with the radius $R$, the difference is $2\gamma/R$ (@thm:crv-laplace). For water and $R = \qty{1}{mm}$ this is 144 Pa.
 
 ## Predict
 

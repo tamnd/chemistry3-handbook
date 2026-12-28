@@ -1,0 +1,58 @@
+# P8, chapter 11. Two equal balls with r = 100 nm in table salt at 25 °C, Hamaker constant 1e-20 J. The push is that of two weakly overlapping clouds, the pull is that of two balls that are near. The still picture is figs/P8/p8-11-three-parts-of-dlvo.py.
+inputs:
+  - key: c
+    label: {en: "Salt (mmol/L)", vi: "Lượng muối (mmol/L)"}
+    min: 1
+    max: 300
+    step: 1
+    start: 50
+  - key: phi
+    label: {en: "Potential of the grain (mV)", vi: "Điện thế của hạt (mV)"}
+    min: 26
+    max: 40
+    step: 1
+    start: 30
+readout:
+  - key: len
+    label: {en: "Debye length", vi: "Độ dài Debye"}
+    unit: "nm"
+    digits: 2
+  - key: top
+    label: {en: "Top of the hill", vi: "Đỉnh đồi năng lượng"}
+    unit: "kT"
+    digits: 1
+  - key: gap
+    label: {en: "Gap at the top", vi: "Khe ở đỉnh đồi"}
+    unit: "nm"
+    digits: 2
+say:
+  high:
+    en: "The hill is high. Hardly a meeting ends with a touch, and the grains stay apart for a long time."
+    vi: "Đồi năng lượng cao. Hầu như không lần gặp nào dẫn đến dính nhau, và các hạt ở rời nhau rất lâu."
+  middle:
+    en: "The hill still slows the clumping, but not for ever. Each kT less makes it about three times faster."
+    vi: "Đồi vẫn làm chậm sự kết tụ, nhưng không phải mãi mãi. Mỗi kT bớt đi làm kết tụ nhanh hơn khoảng ba lần."
+  low:
+    en: "The hill is so low that the knocks of the water carry the grains over it. The grains clump almost as fast as they meet."
+    vi: "Đồi thấp đến mức các va chạm của nước đưa hạt vượt qua. Các hạt kết tụ gần như ngay khi gặp nhau."
+  none:
+    en: "The top lies under zero. Nothing stands in the way any more, and every touch holds."
+    vi: "Đỉnh đồi nằm dưới số không. Không còn gì cản đường, và mỗi lần chạm đều dính."
+# computed again in Python
+checks:
+  - in: {c: 50, phi: 30}
+    out: {len: 1.3595826053577436, top: 24.994143018739297, gap: 0.72, say: high}
+  - in: {c: 1, phi: 30}
+    out: {len: 9.61370079831734, top: 63.71292894496819, gap: 1.595, say: high}
+  - in: {c: 100, phi: 30}
+    out: {len: 0.9613700798317342, top: 14.726466046784541, gap: 0.65, say: middle}
+  - in: {c: 200, phi: 30}
+    out: {len: 0.6797913026788718, top: 3.581079265758028, gap: 0.615, say: low}
+  - in: {c: 300, phi: 30}
+    out: {len: 0.5550472743817038, top: -3.1341462672269635, gap: 0.615, say: none}
+  - in: {c: 10, phi: 40}
+    out: {len: 3.0401191266061844, top: 93.23067475398264, gap: 0.71, say: high}
+  - in: {c: 300, phi: 26}
+    out: {len: 0.5550472743817038, top: -8.907160614715547, gap: 0.965, say: none}
+  - in: {c: 150, phi: 30}
+    out: {len: 0.784955383188826, top: 8.289272338743537, gap: 0.625, say: middle}

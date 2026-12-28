@@ -18,7 +18,7 @@ A second question is of more use to a cook or a sweet maker. How does one make a
 
 ## Where it goes
 
-Chapter 11 looks at the packs from the side of the microbes, and at what nitrite does there. Chapter 13 has the colours with an E number and their limits, and Chapter 14 a large trial with beta-carotene in pills. B1 has haemoglobin, the relative of myoglobin with four seats (@sec:hbn-half-full). P5 has the reason why a long row takes up visible light (@sec:cfl-who-has-a-jump), and P3 has half-lives from the start (@def:fas-half-life).
+Chapter 11 looks at the packs from the side of the microbes, and at what nitrite does there. Chapter 13 has the colours with an E number and their limits, and Chapter 14 a large trial with beta-carotene in pills. B1 has haemoglobin, the relative of myoglobin with four seats (@sec:hbn-half-full). P5 has the reason why a long row takes up visible light (@sec:cfl-who-has-a-jump), and P2 has half-lives from the start (@def:fas-half-life).
 
 ## Other books
 

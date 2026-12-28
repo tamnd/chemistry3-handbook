@@ -20,6 +20,8 @@ Salt in three views. Left, a block that has been split. In the middle, one ion a
 
 Nobody hits a crystal for this chapter. The splitting is told and drawn. You need a pencil, two sheets of paper and a calculator that knows the exponential function. Energies stand in kJ/mol. Other books use electronvolts, eV: 1 eV for each formula unit is 96.485 kJ/mol.
 
+One word about the sign. The lattice enthalpy of I1 is what it *costs* to take a crystal apart, and it is positive: 787 kJ/mol for salt (@def:cyc-lattice-enthalpy). In this chapter the zero is the ions far apart, so the crystal lies *below* zero, at −787 kJ/mol. It is the same number, read in the other direction.
+
 ## Goals
 
 After this chapter you can:
