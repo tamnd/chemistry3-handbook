@@ -50,7 +50,7 @@ So a catalyst in industry is more than a thing that makes a reaction fast. It is
 > **The question to ask.** For each process in this chapter ask three things. What was added? Who keeps the other doors shut? And what is left at the end that nobody wants?
 
 ::: figure fig:ole-check-what-was-added {fig=t4-10-check-what-was-added width=0.92}
-Five products for question 1. Four of them came from ethene alone, and one came from propene.
+Five products for question 1. Four of them were made from ethene, and one from propene.
 :::
 
 ::: check chk:one-handle

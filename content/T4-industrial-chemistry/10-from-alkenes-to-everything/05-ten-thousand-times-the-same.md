@@ -14,7 +14,7 @@ The answer cannot be the atoms. It is the shape of the chain (@fig:ole-three-pol
 Three chains of polyethylene. At the top long and short branches in no order, in the middle no branches, below many short branches on a straight chain. Drawn as lines, not to scale.
 :::
 
-1. *The bush.* This is the oldest one, LDPE. Eric Fawcett and Reginald Gibson found it by accident at ICI in England in 1933, when they squeezed ethene very hard [@wikipediapolyethylene2026]. Here a radical grows. A radical is wild: it can take a hydrogen atom from its own back (@sec:rdc-bite) or from a neighbour. So branches form, short ones and long ones.
+1. *The bush.* This is the oldest one, LDPE. Eric Fawcett and Reginald Gibson found it by accident at ICI in England in 1933, when they squeezed ethene hard [@wikipediapolyethylene2026]. Here a radical grows. A radical is wild: it can take a hydrogen atom from its own back (@sec:rdc-bite) or from a neighbour. So branches form, short ones and long ones.
 2. *The thread.* In the early 1950s metals learned the job, first chromium, then titanium in the hands of Karl Ziegler [@wikipediapolyethylene2026]. The chain hangs on the metal, and each new ethene slips in there (@sec:tac-nickel). There is no wild end, and so there are nearly no branches. This is HDPE.
 3. *The thread with a fringe.* What if you want branches, but only short ones, and as many as you like? Then add a little of an alkene with four, six or eight carbon atoms. The metal takes it into the chain, and its tail stays outside. In 1977 this plastic came on the market [@doeethylene2000]. Its name is LLDPE.
 
@@ -67,7 +67,7 @@ Three ways to take the heat out of a growing plastic: through the wall of a long
 2. *With the gas.* The plastic grows as grains, and ethene blows through them from below. Only a little of the gas reacts in one pass. The rest carries the heat out, is cooled outside and comes back.
 3. *With a liquid.* The grains or the chains swim in a thin liquid. It carries the heat to the wall.
 
-How much gas has to go round in the second way? Let the gas warm by 40 degrees, a number of ours. Each mole of ethene takes up 42.9 J for each degree [@linstrom2026], so $42.9\times40 = 1.7$ kJ. One mole that reacts gives 106.3 kJ. Then only one mole in 62 may react in each pass. A river of gas goes round so that a brook of plastic can come out. In Chapter 9 the plant made a recycle because the reaction had to stop early. Here the recycle has a second job. It is the cooler.
+How much gas has to go round in the second way? Let the gas warm by 40 degrees (we chose this number). Each mole of ethene takes up 42.9 J for each degree [@linstrom2026], so $42.9\times40 = 1.7$ kJ. One mole that reacts gives 106.3 kJ. Then only one mole in 62 may react in each pass. A river of gas goes round so that a brook of plastic can come out. In Chapter 9 the plant made a recycle because the reaction had to stop early. Here the recycle has a second job. It is the cooler.
 
 > **When a reactor looks strange, ask for the heat.** A tube that is 600 m long, a storm that blows through sand: nobody builds such things for fun. Mostly the shape of a reactor is an answer to the question how the heat gets in or out.
 

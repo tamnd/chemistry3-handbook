@@ -4,7 +4,7 @@ title: One carbon more
 
 The soft skin of a cable, the top layer of a plastic floor, the cover of a garden table: PVC is hard by nature, and a softener makes it soft (@def:lif-plasticizer). Many softeners begin with an alcohol of eight carbon atoms. Crackers give propene, with three. How do you get from three to eight?
 
-You put on one, and then you join two of the fours. This section is about the first of the two steps.
+You put on one, and then you join two of the fours [@wikipediabutyraldehyde2026]. This section is about the first of the two steps.
 
 ## A gas that kills, as a brick {#sec:ole-brick}
 
@@ -72,7 +72,7 @@ Steps 2 and 3 are the same idea twice: a guest slips into a bond that the metal 
 
 ## Large helpers {#sec:ole-bulky}
 
-A metal alone gives a bad ratio. What can improve it? Give the metal *neighbours*.
+A bare metal gives a bad ratio. What can improve it? Give the metal *neighbours*.
 
 ::: figure fig:ole-bulky-helpers {fig=t4-10-bulky-helpers width=1}
 Two large helpers leave a narrow place. A chain that is bound at its end fits in. A chain that is bound at its middle pushes against them. A drawing, not a computed shape.

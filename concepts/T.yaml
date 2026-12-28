@@ -1136,13 +1136,13 @@
   term:
     en: Wacker process
     vi: quá trình Wacker
-  home: T4/10-from-alkenes-to-everything
+  home: T4/10-from-alkenes-to-everything/03-palladium-and-air
   prerequisites: [steam-cracking, catalyst]
 - id: hydroformylation
   term:
     en: hydroformylation
     vi: hydroformyl hoá
-  home: T4/10-from-alkenes-to-everything
+  home: T4/10-from-alkenes-to-everything/04-one-carbon-more
   prerequisites: [synthesis-gas, eighteen-electron-rule]
 - id: btx
   term:
