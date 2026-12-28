@@ -1,6 +1,6 @@
 # Citation
 
-Chemistry 3.0, Volume P10, Chapter 4, *How Sure Is a Count?* The files are a **model**: counts by chance with means that we chose. No counter was used, and no soil and no moss was looked at.
+Chemistry 3.0, Volume P10, Chapter 4, *How Sure Is a Count?* The files are a **model**: counts by chance with means that we chose. No counter was used, and no soil and no moss was looked at. The source is this book, <https://github.com/tamnd/chemistry3-handbook>. The places and shares of the lines come from `data/P10/gamma-lines`.
 
 ## Files
 
@@ -18,3 +18,7 @@ Chemistry 3.0, Volume P10, Chapter 4, *How Sure Is a Count?* The files are a **m
 - Hundreds of weak lines of the daughters of uranium and thorium.
 - The dead time of the counter.
 - The slope below the peaks is a simple function. A real one has steps and bumps.
+
+## Uncertainty
+
+The scatter is the point of these records. Each count of clicks has a doubt of about its own root. The mean behind it is exact, because we chose it. An area in `soil-peaks.csv` is a difference of two counts, so the squares of both doubts add. The numbers say how counts by chance behave. They say nothing about a real soil or a real moss.
