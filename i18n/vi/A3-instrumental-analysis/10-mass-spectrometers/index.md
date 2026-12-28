@@ -16,7 +16,7 @@ Không thanh nào chạm vào ion đi qua. Giữa các thanh không có cái râ
 
 Bốn thanh ấy chọn bằng cách nào?
 
-Bạn đã biết một thiết bị cân các hạt bằng cách cho chạy đua (@sec:mas-push). Bạn đã đọc những vạch của nó, và bạn biết một phân tử vỡ ra thế nào (@sec:frg-28). Trong tập ấy, thiết bị là cây bút viết ra các phổ. Trong chương này ta mở cái hộp. Ta hỏi mỗi bộ phận làm gì, và nó gây ra điều gì khi nó làm không tốt. Và ta hỏi câu hỏi của tập này: *con số này sẽ là bao nhiêu nếu không có chất ấy?*
+Bạn đã biết một thiết bị cân các hạt bằng cách cho chạy đua (@sec:mas-push). Bạn đã đọc những vạch của nó, và bạn biết một phân tử vỡ ra thế nào (@sec:frg-28). Trong tập ấy, thiết bị là cây bút viết ra các phổ. Trong chương này ta mở cái hộp. Ta hỏi mỗi bộ phận làm gì, và điều gì xảy ra khi nó làm không tốt. Và ta hỏi câu hỏi của tập này: *con số này sẽ là bao nhiêu nếu không có chất ấy?*
 
 Một chất đi cùng ta suốt cả chương: caffeine của trà và cà phê. Đã có người đo các ion của nó, và các con số ấy mở cho tất cả mọi người [@eawagcaffeine]. Muốn đọc chúng, không ai phải đứng gần một cái máy như thế. Bên trong máy có điện áp cao, những bộ phận nóng và khí nén, và chỉ người được đào tạo mới mở nó.
 

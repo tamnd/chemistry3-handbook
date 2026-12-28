@@ -35,14 +35,14 @@ Trong bản ghi trung bình có 195,0877; 138,0662 và 110,0712. Ở mỗi bư�
 :::
 
 ::: figure fig:msp-pieces-of-caffeine {fig=a3-10-pieces-of-caffeine width=1}
-Caffeine và những phần khớp với các mất mát. Phần được đánh dấu trên vòng có các nguyên tử của mất mát thứ nhất, và cạnh nó là nhóm CO của mất mát thứ hai. Các khối lượng cho biết đó là những nguyên tử gì; còn đó là những nguyên tử nào trong vòng thì không suy ra được từ chúng.
+Caffeine và những phần khớp với các mảnh trung hoà bị mất, gọi tắt là các mất mát. Phần được đánh dấu trên vòng có các nguyên tử của mất mát thứ nhất, và cạnh nó là nhóm CO của mất mát thứ hai. Các khối lượng cho biết đó là những nguyên tử gì; còn đó là những nguyên tử nào trong vòng thì không suy ra được từ chúng.
 :::
 
 ## Một cặp khối lượng {#sec:msp-pair}
 
 Bây giờ giữ cố định cả hai lần chọn: 195 ở bộ thứ nhất, 138 ở bộ cuối. Đầu dò chỉ thấy những ion vừa có 195 *vừa* cho ra một mảnh 138. Hai con số đi với nhau được gọi là một cặp. (Trong phòng thí nghiệm người ta gọi là *transition*, nghĩa là một bước chuyển.)
 
-Tín hiệu thay đổi thế nào? Nó nhỏ đi. Không phải ion nào cũng vỡ theo cách này, và một số bị mất trong buồng khí. Nhưng nền nhỏ đi nhiều hơn hẳn. Trong một cốc trà có hàng trăm chất, và một số chất có một ion ở 195. Ít chất trong số đó lại có thêm một mảnh ở 138.
+Tín hiệu thay đổi thế nào? Nó nhỏ đi. Không phải ion nào cũng vỡ theo cách này, và một số bị mất trong buồng va chạm. Nhưng nền nhỏ đi nhiều hơn hẳn. Trong một cốc trà có hàng trăm chất, và một số chất có một ion ở 195. Ít chất trong số đó lại có thêm một mảnh ở 138.
 
 ::: figure fig:msp-quiet-ground {fig=a3-10-quiet-ground width=1}
 Một cốc trà, hai cách nhìn, một mô hình. Phía trên theo dõi một khối lượng, phía dưới theo dõi một cặp khối lượng. Pic của cặp nhỏ đi năm lần, còn độ run của nền nhỏ đi năm mươi lần.

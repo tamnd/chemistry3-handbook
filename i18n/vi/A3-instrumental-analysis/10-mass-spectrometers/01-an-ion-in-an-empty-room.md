@@ -45,7 +45,7 @@ Tức là 58 nm, chưa bằng một phần nghìn bề dày của sợi tóc.
 :::
 
 ::: definition def:msp-vacuum (Chân không) {lean="none: định nghĩa một từ, không có gì để chứng minh"}
-**Chân không** là một căn phòng có ít chất khí đến mức quãng đường trung bình giữa hai va chạm dài hơn chính căn phòng.
+**Chân không** là một khoảng không gian có ít chất khí đến mức quãng đường trung bình giữa hai va chạm dài hơn chính khoảng ấy.
 :::
 
 Đây là định nghĩa dùng cho mục đích của ta. "Trống" không có nghĩa là không còn gì ở đó. Ở $10^{-3}$ Pa, một mililít vẫn chứa $2{,}4 \times 10^{11}$ phân tử. Đám đông vẫn là đám đông, nhưng khoảng trống giữa các thành viên đã rộng ra.
@@ -96,14 +96,14 @@ Ion mà bạn tìm thấy không phải là phân tử thiếu một electron. T
 
 $$ \ce{C8H10N4O2 + H+ -> C8H11N4O2+} . $$ {#eq:msp-protonated}
 
-Khối lượng của nó là khối lượng của phân tử cộng với của một proton, 195,0877. Không có gì bị đánh bật ra, và nó hầu như không vỡ. Một phân tử lớn có thể nhận mười hay hai mươi proton. Khi ấy $m/z$ của nó nhỏ, tuy khối lượng của nó thì không nhỏ.
+Khối lượng của nó là khối lượng của phân tử cộng với khối lượng của một proton, tức là 195,0877. Không có gì bị đánh bật ra, và nó hầu như không vỡ. Một phân tử lớn có thể nhận mười hay hai mươi proton. Khi ấy $m/z$ của nó nhỏ, tuy khối lượng của nó thì không nhỏ.
 
 ::: example ex:msp-count-the-charges (Một khối lượng, nhiều vị trí)
 Một chất mô hình có khối lượng 5000,0 u. Khi phun, nó nhận 4, 5 hoặc 6 proton (mỗi proton 1,0073 u). Các pic của nó ở đâu?
 
 Với bốn proton là $(5000{,}0 + 4 \times 1{,}0073)/4 = 1251{,}0$. Với năm proton là 1001,0, và với sáu proton là 834,3.
 
-Nếu không biết khối lượng, làm sao đếm được số điện tích? Hãy nhìn các đồng vị. Phân tử có một ¹³C nặng hơn 1,003 u. Với năm điện tích, trên trục đó là 0,20. Vậy một bước 0,20 nói rằng "năm điện tích".
+Nếu không biết khối lượng, làm sao đếm được số điện tích? Hãy nhìn các đồng vị. Phân tử có một ¹³C nặng hơn 1,003 u. Với năm điện tích, bước ấy trên trục là 0,20. Vậy một bước 0,20 nói rằng "năm điện tích".
 :::
 
 ## Mỗi phút một chai hơi nước {#sec:msp-pumps}

@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:msp-which-passes
-1. Ion có 195,1. Nó nằm ngay phía trong, bên dưới cái đỉnh. Ion nhẹ có 177,4 nằm bên phải đường biên và dao động văng ra hai bên. Ion nặng có 214,6 nằm phía trên đường biên bên trái và trôi dần ra ngoài, lên trên hoặc xuống dưới.
+1. Ion có 195,1. Nó nằm ngay phía trong, bên dưới cái đỉnh. Ion nhẹ có 177,4 nằm bên phải cạnh phải của tam giác và dao động văng ra hai bên. Ion nặng có 214,6 nằm phía trên cạnh trái và trôi dần ra ngoài, lên trên hoặc xuống dưới.
 2. Mọi điểm rời xa gốc toạ độ thêm một phần mười, mỗi điểm đi dọc theo đường thẳng. Ion nặng đến đúng chỗ bên dưới cái đỉnh, và bây giờ nó đi lọt.
 3. Không có ion nào. Đường thẳng dốc hơn và chạy phía trên cái đỉnh. Trên đường ấy không ion nào ổn định, dù khối lượng là bao nhiêu.
 :::
@@ -27,15 +27,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:msp-tells
-1. Không được cả hai. Các thanh chỉ thấy từng đơn vị nguyên, và có nhiều công thức cho một ion ở 195.
-2. Một công thức, và có lí do tốt. Sai số là 2 phần triệu, và ít có công thức nào gồm C, H, N và O nằm gần đến thế. Trong đó không có cái tên.
+1. Không biết cả hai. Các thanh chỉ thấy từng đơn vị nguyên, và có nhiều công thức cho một ion ở 195.
+2. Một công thức, và có cơ sở vững. Sai số là 2 phần triệu, và ít có công thức nào gồm C, H, N và O nằm gần đến thế. Trong đó không có cái tên.
 3. Gần như một cái tên. Công thức và thời gian khớp với chất tinh khiết. Có thêm một mảnh ở 138 thì càng tốt.
-4. Không được cả hai. Một ngọn đồi quá rộng có thể chứa hai ion, và khi ấy chỗ giữa của nó không thuộc về ion nào.
+4. Không biết cả hai. Một ngọn đồi quá rộng có thể chứa hai ion, và khi ấy chỗ giữa của nó không thuộc về ion nào.
 :::
 
 ::: answer chk:msp-pair
 1. Đúng. Câu ấy nói điều đã thấy, và không nói gì hơn.
-2. Câu này đi quá xa. Thiết bị đã theo dõi hai cặp. Nó mù với đường, với muối và với mọi thứ còn lại.
+2. Câu này đi quá xa. Thiết bị đã theo dõi hai cặp. Nó không thấy đường ăn, muối và mọi thứ còn lại.
 3. Câu này đi quá xa. Trong mẫu có ít hơn lượng nhỏ nhất mà phương pháp thấy được, và con số ấy phải có mặt trong câu.
 4. Sai. Chẳng có gì được cân. Người ta đã đếm các ion, và lượng chất đến từ phép so sánh với một dung dịch chuẩn.
 :::
@@ -85,7 +85,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:msp-which-room
-*(a)* Muối đọng lại thành một lớp vảy ở nơi các giọt khô đi, tức là ở cái kim và ở cái lỗ đầu tiên. Ít ion qua cửa hơn, và điều này đúng với mọi chất.
+*(a)* Muối đọng lại thành một lớp cặn ở nơi các giọt khô đi, tức là ở cái kim và ở cái lỗ đầu tiên. Ít ion qua cửa hơn, và điều này đúng với mọi chất.
 
 *(b)* Hoặc khí vào nhiều hơn, qua một chỗ rò hay qua một cái lỗ đã rộng ra, hoặc cái bơm cuối cùng lấy đi ít hơn. Cả hai trường hợp, các ion gặp nhiều khí hơn trên đường đi.
 
@@ -171,7 +171,7 @@ Khi đẩy đều, tốc độ tăng đều từ 0 đến $v$. Trên đoạn đ�
 ::: solution exr:msp-the-push-takes-time
 *(a)* Trong cú đẩy, lực ở mọi nơi đều như nhau, nên tốc độ tăng đều, và giá trị trung bình của nó là $v/2$. Thời gian cho quãng $d$ là $d/(v/2) = 2d/v$.
 
-*(b)* Quãng trống mất $L/v$. Tổng là $(L + 2d)/v$, và $v = \sqrt{2zeU/m}$.
+*(b)* Đi hết quãng trống mất $L/v$. Tổng là $(L + 2d)/v$, và $v = \sqrt{2zeU/m}$.
 
 *(c)* $2d/L = 0{,}040$. Vậy caffeine cần $7{,}110 \times 1{,}040 = 7{,}394$ µs, tức là thêm 0,284 µs.
 
@@ -253,7 +253,7 @@ Với C, trước hết hãy tính bạn *dự đoán* bao nhiêu số đếm �
 :::
 
 ::: hint exr:msp-a-leak
-Khí nào có một phần là 28, một phần là 32 và gần một phần trăm là một loại nguyên tử có 40?
+Khí nào gồm một phần ứng với 28, một phần ứng với 32 và gần một phần trăm là một loại nguyên tử ở 40?
 :::
 
 ::: answer exr:msp-a-leak

@@ -25,7 +25,7 @@ Từ cuộc đua đầu tiên của các ion đến các giải thưởng. Có n
 ::: note {for=history}
 William Stephens đề xuất cuộc đua vào năm 1946, và hai năm sau Cameron và Eggers có một thiết bị cho nó [@wikipediatofms2026]. Năm 1953 Wolfgang Paul và Helmut Steinwedel viết về một "máy đo phổ khối lượng không có từ trường" [@paul1953]. Paul đã học được cách giữ một chùm hạt lại với nhau bằng các trường, và ông thấy rằng chính các trường ấy cũng phân loại được hạt. Nhóm của ông làm một cái yên ngựa biết quay, trên đó có một viên bi thép, và ông đã mang nó theo khi đọc bài diễn từ Nobel năm 1989 [@paul1989].
 
-Malcolm Dole phun những giọt mang điện chứa các phân tử lớn vào năm 1968. Năm 1984 Masamichi Yamashita và John Fenn ghép bộ phận phun với máy đo phổ khối lượng, và cùng năm đó một nhóm quanh Lidia Gall ở Liên Xô cũng làm được điều này. Fenn được chia giải Nobel năm 2002 [@wikipediaelectrospray2026].
+Malcolm Dole phun những giọt mang điện chứa các phân tử lớn vào năm 1968. Năm 1984 Masamichi Yamashita và John Fenn ghép bộ phận phun với máy đo phổ khối lượng, và cùng năm đó nhóm của Lidia Gall ở Liên Xô cũng làm được điều này. Fenn được chia giải Nobel năm 2002 [@wikipediaelectrospray2026].
 :::
 
 ## Cái bát và cái yên ngựa bằng giấy
@@ -49,5 +49,5 @@ Chương 11 có một cái hộp nhỏ cũng cho một con số về một loạ
 ## Hãy trò chuyện
 
 1. Một báo cáo viết "caffeine: không phát hiện". Sau câu ấy phải có gì thì bạn mới dùng được nó?
-2. Hai phòng thí nghiệm đo cùng một bản ghi các mảnh, và các chiều cao khác nhau theo hệ số ba. Có phòng nào làm tồi không?
+2. Hai phòng thí nghiệm đo cùng một bản ghi các mảnh, và các chiều cao chênh nhau ba lần. Có phòng nào làm tồi không?
 3. Một thiết bị ghi lại mọi ion suốt nhiều năm, và phần lớn không ai nhìn đến. Ai nên được phép xem lại sau này, và để làm gì?
