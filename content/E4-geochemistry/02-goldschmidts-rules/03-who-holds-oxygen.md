@@ -79,15 +79,15 @@ Before and after, with atoms. Above is melted stone, below it is metal. An atom 
 
 The reaction of @eq:gds-nickel has
 
-$$ \Delta G^\circ = \qty{-181.1}{} - (\qty{-126.3}{}) = \qty{-54.8}{kJ/mol} . $$
+$$ \Delta G = \qty{-181.1}{} - (\qty{-126.3}{}) = \qty{-54.8}{kJ/mol} . $$
 
-With 1273 K this gives $\Delta G^\circ/(RT) = -5.18$ and
+All four are pure here, so this is the standard value that sets $K$. With 1273 K it gives $\Delta G/(RT) = -5.18$ and
 
 $$ K = e^{5.18} = \qty{177}{} . $$
 
 *What does 177 mean?* The ratio of nickel to iron is 177 times larger in the metal than in the stone. The core has 5.8 g of nickel for 87.5 g of iron, or 0.063 atoms of nickel for each atom of iron. So the stone should have $0.063/177 = 0.00036$. With 6.3 percent iron in the rock of the Earth this makes 24 ppm of nickel.
 
-*Test it.* At 25 °C the same sum gives $\Delta G^\circ = \qty{-33.8}{kJ/mol}$ and a $K$ of nearly a million. In the cold the choice is much sharper, as always (@eq:far-gibbs-constant). But in the cold nothing moves.
+*Test it.* At 25 °C the same sum gives $\Delta G = \qty{-33.8}{kJ/mol}$ and a $K$ of nearly a million. In the cold the choice is much sharper, as always (@eq:far-gibbs-constant). But in the cold nothing moves.
 :::
 
 The sum treats both the metal and the stone as ideal mixtures. That is rough, but it tells us what to expect: 24 ppm. *And what do we find?* The rock of the whole Earth, mantle and crust together, has 1860 ppm [@sossi2025]. That is nearly eighty times too much.

@@ -23,7 +23,7 @@ The metal M gives its oxygen to iron and takes the sulfur. If $\Delta G^\circ$ o
 
 Products minus educts:
 
-$$ \Delta G^\circ = \left(\qty{-96.8}{} - \qty{244.9}{}\right) - \left(\qty{-188.9}{} - \qty{101.3}{}\right) = \qty{-51.5}{kJ/mol} . $$
+$$ \Delta G = \left(\qty{-96.8}{} - \qty{244.9}{}\right) - \left(\qty{-188.9}{} - \qty{101.3}{}\right) = \qty{-51.5}{kJ/mol} . $$
 
 *What does it mean?* Lead loses 92 kJ when it gives up the oxygen for the sulfur. Iron gains 144 kJ when it goes the other way. Together they do better by 52 kJ. So lead goes to the sulfur, though it holds oxygen harder than sulfur.
 
