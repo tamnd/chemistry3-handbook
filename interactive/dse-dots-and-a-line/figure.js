@@ -31,7 +31,7 @@ chbFigure("dse-dots-and-a-line", (function () {
       for (i = 0; i <= 300; i += 50) out.push('<text class="num" x="' + t.f2(x(i)) + '" y="' + (Y0 + 17) + '" text-anchor="middle">' + i + "</text>");
       out.push('<text class="num" x="' + (X0 - 30) + '" y="18" text-anchor="start">' + (vi ? "số người mắc ung thư trong mỗi 100 người" : "people with a cancer, of each 100") + "</text>");
       out.push('<text class="num" x="' + (X0 + X1) / 2 + '" y="' + (Y0 + 36) + '" text-anchor="middle">' + (vi ? "liều của mỗi người trong nhóm, mSv" : "dose of each person in the group, mSv") + "</text>");
-      out.push('<text class="num" x="' + (X1 - 4) + '" y="' + t.f2(y(39) + 16) + '" text-anchor="end">' + (vi ? "khi không có liều" : "without the dose") + "</text>");
+      out.push('<path d="M' + (X1 - 122) + ' 14h18" stroke="#374151" stroke-width="1.4"/><text class="num" x="' + X1 + '" y="18" text-anchor="end">' + (vi ? "khi không có liều" : "without the dose") + "</text>");
       out.push('<path d="M' + t.f2(x(0)) + " " + t.f2(y(39)) + "L" + t.f2(x(320)) + " " + t.f2(y(42.2)) + '" stroke="#1D4ED8" stroke-width="2" stroke-dasharray="6 4"/>');
       for (i = 0; i < 7; i++) {
         var s = 100 * share(v, i), a = t.f2(y(s - 200 * u)), b = t.f2(y(s + 200 * u)), q = x(DOSES[i]);

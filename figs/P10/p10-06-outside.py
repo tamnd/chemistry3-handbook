@@ -58,7 +58,7 @@ def leaving(c):
 
 
 @figure("p10-06-strawberries-in-a-beam", size=(FULL, 2.5), kind="drawing",
-        alt="A box of strawberries on a belt at three places. Before the beam; in the beam, where green waves come from above and stop in the box; behind the beam, where nothing comes out of the box. Below stand the words: before, in the beam it gets a dose, afterwards it gives no rays.")
+        alt="A box of strawberries on a belt at three places. Before the beam; in the beam, where green waves come from above and stop in the box; behind the beam, where the box is as it was. Below stand the words: before, in the beam it gets a dose, afterwards it gives no more rays than before.")
 def berries(c):
     page(c, FULL, 2.5)
     c.segment((0.4, 1.75), (13.3, 1.75), color=LINE, width=2.2)
@@ -76,7 +76,7 @@ def berries(c):
             c.path([(u - 0.13, v + 0.18), (u, v + 0.28), (u + 0.13, v + 0.18)], color="#15803D", width=1.8, layer=MARK)
     for x in (3.65, 8.3):
         c.path([(x, 2.2), (x + 1.4, 2.2)], arrow="->", color=PULL, width=1.8)
-    for x, t in ((2.2, ["before"]), (6.85, ["gets a dose,", "germs die"]), (11.5, ["gives no rays,", "no source came along"])):
+    for x, t in ((2.2, ["before"]), (6.85, ["gets a dose,", "germs die"]), (11.5, ["no more rays", "than before"])):
         words(c, x, 0.8, t)
     says(c, 13.3, 6.0, "drawn")
 
