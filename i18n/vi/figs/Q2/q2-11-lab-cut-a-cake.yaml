@@ -1,0 +1,6 @@
+"A map of six by five square fields, each with a number. Town A in the second column and second row, town B in the fifth column and first row, town C in the fifth column and fourth row. A river runs from top to bottom after the second column with a bridge in the fourth row. Dashed lines are the borders of three districts.": "Một tấm bản đồ gồm sáu nhân năm ô vuông, mỗi ô có một con số. Thị trấn A ở cột thứ hai và hàng thứ hai, thị trấn B ở cột thứ năm và hàng thứ nhất, thị trấn C ở cột thứ năm và hàng thứ tư. Một con sông chảy từ trên xuống dưới sau cột thứ hai, với một cây cầu ở hàng thứ tư. Các nét đứt là ranh giới của ba quận."
+"river": "sông"
+"bridge": "cầu"
+"border": "ranh giới"
+"numbers:": "con số:"
+"rain in millimetres": "lượng mưa, milimet"

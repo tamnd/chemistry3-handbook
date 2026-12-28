@@ -22,7 +22,7 @@ There is no atom in this formula that owns electrons, so no fence is needed. The
 *A charge at a distance.* Two charges of one $e$ at the distance $r$ have the energy $1389.4/r$ kJ/mol, with $r$ in units of 100 pm.
 
 *The side of the lone pairs.* Oxygen is 3.000 units away and each hydrogen atom 3.666. So
-$$ V = 1389.4\left(\frac{-0.658}{3.000} + \frac{2\cdot0.329}{3.666}\right) = -55. $$
+$$ V = \qty{1389.4}{}\left(\frac{-\qty{0.658}{}}{\qty{3.000}{}} + \frac{2\cdot\qty{0.329}{}}{\qty{3.666}{}}\right) = -55. $$
 
 *The other side.* Now the hydrogen atoms are nearer, 2.529 units, and $V = +57$ kJ/mol. (Keep three digits after the point. The two large parts nearly cancel, so a small rounding shows.)
 
