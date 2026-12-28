@@ -79,7 +79,7 @@ $$ \tau = \frac{R^2}{\pi^2 \alpha} = \frac{(\qty{0.024}{}\ \text{m})^2}{\pi^2 \t
 
 *Nhìn lại kết quả.* Trứng mềm cần khoảng 6 phút và trứng chín cứng khoảng 12 phút [@dilorenzo2025]. Ở 38 °C, lòng đỏ còn lỏng. Ở 72 °C, nó đông trong vài phút. Thang thời gian này khớp.
 
-*Nó không phải là gì.* Nó không phải là công thức nấu ăn. Mô hình không có vỏ trứng, dùng một $\alpha$ cho tất cả, và nước không bao giờ nguội. Và nó không nói gì về mầm bệnh.
+*Nó không phải là gì.* Nó không phải là công thức nấu ăn. Mô hình không có vỏ trứng, dùng một $\alpha$ cho tất cả, và nước không bao giờ nguội. Và nó không nói gì về vi trùng.
 :::
 
 ## Một bản đồ cho trứng {#sec:egg-map}
@@ -101,9 +101,9 @@ Dự đoán thứ hai của bạn có đúng không?
 
 Người nấu ăn muốn lòng trắng chắc *và* lòng đỏ mịn như kem thì gặp khó, vì không điểm nào trên bản đồ cho cả hai. Nhóm ở Napoli giải bài toán bằng vật lí: họ chuyển quả trứng qua lại nhiều lần giữa nước sôi và nước 30 °C. Lòng trắng ở ngoài cảm thấy mỗi lần thay đổi. Lòng đỏ ở trong chỉ cảm thấy mức trung bình, khoảng 67 °C [@dilorenzo2025].
 
-## Đông lại và diệt mầm bệnh là hai câu hỏi {#sec:egg-two-questions}
+## Đông lại và diệt vi trùng là hai câu hỏi {#sec:egg-two-questions}
 
-Trứng có thể mang vi khuẩn thuộc loại *Salmonella*, kể cả khi vỏ sạch và còn nguyên [@fdaeggs2026]. Nóng giết chúng, nhưng việc đó có đồng hồ riêng, với những con số khác. Không có gì trên bản đồ ở trên nói về nó. Lòng trắng chắc không cho bạn biết mầm bệnh đã chết, và lòng trắng lỏng lẻo không cho bạn biết chúng còn sống. Đếm chúng thế nào là chuyện của Chương 11 trong tập này.
+Trứng có thể mang vi khuẩn thuộc loại *Salmonella*, kể cả khi vỏ sạch và còn nguyên [@fdaeggs2026]. Nóng giết chúng, nhưng việc đó có đồng hồ riêng, với những con số khác. Không có gì trên bản đồ ở trên nói về nó. Lòng trắng chắc không cho bạn biết vi trùng đã chết, và lòng trắng lỏng lẻo không cho bạn biết chúng còn sống. Đếm chúng thế nào là chuyện của Chương 11 trong tập này.
 
 Vì vậy trang này không cho bạn thời gian nào và nhiệt độ nào để nấu theo. Cơ quan quản lí thực phẩm của nước bạn làm việc đó. Ở Hoa Kỳ, cơ quan ấy yêu cầu nấu trứng cho đến khi lòng đỏ và lòng trắng chắc lại, và nấu các món có trứng đến 71 °C [@fdaeggs2026]. Trẻ nhỏ, người già, phụ nữ mang thai và người đang bệnh được lợi nhiều nhất khi làm theo những quy tắc như vậy.
 

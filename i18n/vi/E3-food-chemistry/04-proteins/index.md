@@ -18,7 +18,7 @@ Bây giờ hãy để cốc nguội. Nước dùng có gelatin đã đông lại
 
 Câu trả lời là một câu chuyện, và câu chuyện ấy không dừng ở quả trứng. Cũng câu chuyện ấy, với những vai khác, làm miếng bít tết xám và khô, làm sữa thành sữa đông, và làm bột mì ướt thành một khối bột nhào mà bạn kéo dài được. Một protein nào đó đổi hình dạng, rồi các chuỗi của nó bám vào nhau. Lần nào cũng là ba câu hỏi quen thuộc của tập sách này: bao nhiêu, bao lâu, nóng đến đâu.
 
-Trước hết, một điều. Protein đã đông lại và thức ăn không còn mầm bệnh sống là hai chuyện khác nhau. Chương này nói về chuyện thứ nhất. Nó không bao giờ bảo bạn rằng một món nào đó ăn được an toàn.
+Trước hết, một điều. Protein đã đông lại và thức ăn không còn vi trùng sống là hai chuyện khác nhau. Chương này nói về chuyện thứ nhất. Nó không bao giờ bảo bạn rằng một món nào đó ăn được an toàn.
 
 ::: figure fig:egg-three-views {fig=e3-04-three-views-an-egg width=1}
 Một lòng trắng trứng qua ba cách nhìn. Điều bạn thấy: một chất lỏng thành chất rắn. Điều các phân tử làm: những viên tròn thành một tấm lưới. Điều ta viết ra: một đường cong của độ cứng theo nhiệt độ.

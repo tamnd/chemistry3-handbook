@@ -21,7 +21,7 @@ Bốn thức ăn, một câu chuyện. Trong mỗi thứ có một cái gì đó
 - *Thịt* mất một phần mười khối lượng ở 50 °C và hơn một phần ba ở 80 °C. Lớp vỏ không thay đổi điều này (@sec:egg-seal).
 - *Sữa* có những viên dính mặc chiếc áo lông. Acid lấy điện tích khỏi lớp lông, enzyme cắt lông đi (@sec:egg-two-roads).
 - *Gluten* là tấm lưới của hai protein lúa mì. Nước và đôi tay làm ra tấm lưới, còn bột mì mang protein đến (@def:egg-gluten).
-- *Đã đông không có nghĩa là an toàn.* Mầm bệnh có chiếc đồng hồ của riêng chúng (@sec:egg-two-questions).
+- *Đã đông không có nghĩa là an toàn.* Vi trùng có chiếc đồng hồ của riêng chúng (@sec:egg-two-questions).
 
 ## Bốn tấm lưới cạnh nhau
 
@@ -47,7 +47,7 @@ Bốn thức ăn, một câu chuyện. Trong mỗi thứ có một cái gì đó
 | Người ta nêu một nhiệt độ mà không nêu thời gian. | Hỏi "trong bao lâu?" và "ở giữa hay ở ngoài?" |
 | Tính thời gian tỉ lệ thuận với độ dày. | Dày gấp đôi, lâu gấp bốn. |
 | "Lớp vỏ giữ nước thịt ở trong." | Cân thử, hoặc nhìn @fig:egg-sear. |
-| "Nó chắc rồi, vậy mầm bệnh đã chết." | Hai phản ứng, hai chiếc đồng hồ. |
+| "Nó chắc rồi, vậy vi trùng đã chết." | Hai phản ứng, hai chiếc đồng hồ. |
 | Coi protein và gluten là cùng một con số. | Gluten là một phần của protein, và trong gluten ướt có hai phần nước. |
 
 ## Năm câu hỏi cho ngày mai

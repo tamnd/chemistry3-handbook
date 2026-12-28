@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e3-04-heat-goes-in from figs/E3/e3-04-heat-goes-in.py, function heat; fig:egg-heat-goes-in -->
-<metadata id="m3-figure">{"name": "e3-04-heat-goes-in", "source": "figs/E3/e3-04-heat-goes-in.py", "function": "heat", "labels": ["fig:egg-heat-goes-in"], "sha256": "f5514a66cf6d905818226aa00883f6755826151743335be5eae5dc863bb3b224", "kind": "graph", "sidecar": "6fb985fb62b3525bf860de8e53c210ef82540696343fc8584bac5bb081e12eb4", "alt": "Left, a flat piece 2 centimetres thick, with heat going in from both sides, a dashed line halfway in and a line in the middle. Right, two curves of temperature against time that start at 5 degrees Celsius and come close to 60 degrees. The curve halfway in runs ahead. A dot on the curve of the middle stands at 12 minutes and 54 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-heat-goes-in", "source": "figs/E3/e3-04-heat-goes-in.py", "function": "heat", "labels": ["fig:egg-heat-goes-in"], "sha256": "f5514a66cf6d905818226aa00883f6755826151743335be5eae5dc863bb3b224", "kind": "graph", "sidecar": "00abce2a1dbf52a1bd222c745a6d870007569f1792ba06d39cbc5f7897242137", "alt": "Left, a flat piece 2 centimetres thick, with heat going in from both sides, a dashed line halfway in and a line in the middle. Right, two curves of temperature against time that start at 5 degrees Celsius and come close to 60 degrees. The curve halfway in runs ahead. A dot on the curve of the middle stands at 12 minutes and 54 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

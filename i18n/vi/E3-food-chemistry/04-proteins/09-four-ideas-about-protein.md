@@ -35,7 +35,7 @@ Vẫn nhiều như trước. Hai protein đã có trong bột mì. Nước làm 
 :::
 
 ::: misconception mis:egg-set-means-safe (Đã đông nghĩa là an toàn)
-Lòng trắng của quả trứng đã chắc. Mầm bệnh đã chết chưa?
+Lòng trắng của quả trứng đã chắc. Vi trùng đã chết chưa?
 
-Lòng trắng chắc không cho bạn biết điều đó. Đông lại và diệt mầm bệnh là hai phản ứng với hai chiếc đồng hồ (@sec:egg-two-questions). Một protein có thể đông ở nhiệt độ mà mầm bệnh cần lâu hơn nhiều mới chết, và acid làm ra tấm lưới trong một phút mà không giết gì cả. Nóng đến đâu và bao lâu là câu hỏi cho nhiệt kế, đồng hồ và cơ quan quản lí thực phẩm của nước bạn, không phải cho con mắt.
+Lòng trắng chắc không cho bạn biết điều đó. Đông lại và diệt vi trùng là hai phản ứng với hai chiếc đồng hồ (@sec:egg-two-questions). Một protein có thể đông ở nhiệt độ mà vi trùng cần lâu hơn nhiều mới chết, và acid làm ra tấm lưới trong một phút mà không giết gì cả. Nóng đến đâu và bao lâu là câu hỏi cho nhiệt kế, đồng hồ và cơ quan quản lí thực phẩm của nước bạn, không phải cho con mắt.
 :::

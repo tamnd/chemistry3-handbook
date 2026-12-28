@@ -20,7 +20,7 @@ Gấp gọn, mở ra, nối lại. Ba chuỗi có ba kiểu nét để bạn the
 
 *Thứ hai là mở ra.* Nóng làm mọi thứ rung. Ở một nhiệt độ nào đó, các chỗ giữ yếu trong một viên cùng buông ra, và chuỗi bung ra. Nó vẫn là phân tử ấy, với các chữ cái ấy theo thứ tự ấy. Nhưng các phần kị nước của nó bây giờ đứng trong nước.
 
-*Thứ ba là nối lại.* Các phần kị nước ở trong nước thì tìm đến nhau. Trong dung dịch loãng, chúng sẽ tìm thấy nhau trong *cùng* một chuỗi, và chuỗi sẽ gấp trở lại. Trong lòng trắng trứng, hàng xóm chỉ cách vài nanomét, và chúng cũng đang mở ra. Vì vậy bạn bắt cặp thường nằm trên một chuỗi khác. Một chuỗi giữ hai chuỗi khác, mỗi chuỗi này lại giữ thêm hai chuỗi, và đến một lúc tấm lưới nối từ thành này sang thành kia. Đó là điểm gel.
+*Thứ ba là nối lại.* Các phần kị nước ở trong nước thì tìm đến nhau. Trong dung dịch loãng, chúng sẽ tìm thấy nhau trong *cùng* một chuỗi, và chuỗi sẽ gấp trở lại. Trong lòng trắng trứng, hàng xóm chỉ cách vài nanômét, và chúng cũng đang mở ra. Vì vậy bạn bắt cặp thường nằm trên một chuỗi khác. Một chuỗi giữ hai chuỗi khác, mỗi chuỗi này lại giữ thêm hai chuỗi, và đến một lúc tấm lưới nối từ thành này sang thành kia. Đó là điểm gel.
 
 ::: definition def:egg-protein-gel (Gel protein) {lean="none: một định nghĩa"}
 **Gel protein** là một tấm lưới gồm các chuỗi protein, hoặc các viên protein, đi qua khắp một miếng thức ăn và giữ nước trong các khe của nó.

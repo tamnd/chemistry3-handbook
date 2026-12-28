@@ -50,7 +50,7 @@ Bây giờ bạn giải thích được ba điều mà người nấu ăn vẫn 
 - *Một ít tinh bột trong custard.* Khi có nó, ta nấu được custard trong chảo, không cần cách thuỷ [@wikipediacustard2026]. Các hạt đã trương nằm giữa các chuỗi và cản đường tấm lưới.
 - *Trứng bác nằm trong một vũng nước.* Nó ở quá lâu trong chảo nóng, và tấm lưới cứ tiếp tục co.
 
-Cũng như với quả trứng trong vỏ, "nó đã đông" là lời nói về tấm lưới. Đó không phải là lời nói về mầm bệnh (@sec:egg-two-questions).
+Cũng như với quả trứng trong vỏ, "nó đã đông" là lời nói về tấm lưới. Đó không phải là lời nói về vi trùng (@sec:egg-two-questions).
 
 ::: check chk:egg-weeps
 1. Người ta làm một gel hai lần từ cùng một protein, một lần trong và một lần trắng. Gel nào có khe rộng hơn, và gel nào sẽ mất nhiều nước hơn khi quay li tâm?

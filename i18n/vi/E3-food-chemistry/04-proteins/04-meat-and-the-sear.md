@@ -45,7 +45,7 @@ Với 2 cm thì gấp bốn, là 12 phút. Với 4 cm thì gấp mười sáu, l
 
 *Nhìn lại kết quả.* Từ miếng mỏng đến miếng dày, khối lượng tăng 4 lần, còn thời gian tăng 16 lần. Vì vậy quy tắc kiểu "mỗi kilôgam bấy nhiêu phút" sai khi hình dạng thay đổi. Một miếng thịt quay dài 2 kg chỉ dày bằng một miếng thịt quay dài 1 kg, và cần thời gian gần như nhau.
 
-*Nó không phải là gì.* Nó không phải là thời gian nấu. Trong chảo, một mặt nóng còn mặt kia thì không, và sự bay hơi làm mát mặt trên. Còn một loại thịt phải được giữ ở nhiệt độ nào, và trong bao lâu, thì đó là câu hỏi về mầm bệnh. Cơ quan quản lí thực phẩm của nước bạn trả lời câu hỏi ấy.
+*Nó không phải là gì.* Nó không phải là thời gian nấu. Trong chảo, một mặt nóng còn mặt kia thì không, và sự bay hơi làm mát mặt trên. Còn một loại thịt phải được giữ ở nhiệt độ nào, và trong bao lâu, thì đó là câu hỏi về vi trùng. Cơ quan quản lí thực phẩm của nước bạn trả lời câu hỏi ấy.
 :::
 
 ## Áp chảo không phải là khoá lại {#sec:egg-seal}
@@ -76,7 +76,7 @@ Chẳng phải ta đã nói rằng muối làm tấm lưới giữ nước *kém
 
 ## Một lần nữa: hai câu hỏi {#sec:egg-meat-two-questions}
 
-Lớp vỏ nâu cho biết mặt ngoài đã trên 100 °C. Nó không nói gì về phần giữa. Màu của phần giữa cho biết một số protein đã mở ra. Nó không cho biết mầm bệnh đã chết. Chương 11 của tập này đếm chúng. Cho đến lúc đó, thứ giúp được bạn là nhiệt kế và các con số của cơ quan quản lí thực phẩm nước bạn, không phải vẻ ngoài.
+Lớp vỏ nâu cho biết mặt ngoài đã trên 100 °C. Nó không nói gì về phần giữa. Màu của phần giữa cho biết một số protein đã mở ra. Nó không cho biết vi trùng đã chết. Chương 11 của tập này đếm chúng. Cho đến lúc đó, thứ giúp được bạn là nhiệt kế và các con số của cơ quan quản lí thực phẩm nước bạn, không phải vẻ ngoài.
 
 ::: figure fig:egg-check-loss {fig=e3-04-check-loss width=1}
 Cho câu tự kiểm tra ở dưới. Thăn nội bò, giữ nửa giờ ở mỗi nhiệt độ. Số liệu của Vaskoska và cộng sự [@vaskoska2020].

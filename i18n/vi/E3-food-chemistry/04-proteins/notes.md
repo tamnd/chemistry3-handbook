@@ -38,7 +38,7 @@ Bên trong một micelle casein trông ra sao? Người ta biết kích thước
 
 ## Chương này dẫn đến đâu
 
-Chương 5 của tập này có màu nâu của lớp vỏ. Chương 6 có enzyme của sữa đông, và Chương 10 lại có lòng trắng trứng, lần này là bọt. Chương 11 đếm mầm bệnh, với chiếc đồng hồ mà chương này luôn chỉ bạn tìm đến. Chương 12 có sữa chua, phô mai và bánh mì như công việc của vi sinh vật. Sự cuộn gấp của một chuỗi ở trong tập B1 (@def:fld-denaturation), và gel như một tấm lưới ở trong tập M1 (@def:gel-network).
+Chương 5 của tập này có màu nâu của lớp vỏ. Chương 6 có enzyme của sữa đông, và Chương 10 lại có lòng trắng trứng, lần này là bọt. Chương 11 đếm vi trùng, với chiếc đồng hồ mà chương này luôn chỉ bạn tìm đến. Chương 12 có sữa chua, phô mai và bánh mì như công việc của vi sinh vật. Sự cuộn gấp của một chuỗi ở trong tập B1 (@def:fld-denaturation), và gel như một tấm lưới ở trong tập M1 (@def:gel-network).
 
 ## Những cuốn sách khác
 

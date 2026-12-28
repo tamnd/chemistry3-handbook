@@ -62,6 +62,6 @@ Chúng không *cho thấy* myosin và actin là nguyên nhân. Hai điều xảy
 
 Chúng không nói một miếng bít tết trong chảo sẽ ra sao. Đây là những khối nhỏ trong túi, ấm đều ở khắp nơi.
 
-Chúng không nói gì về mầm bệnh. Nửa giờ ở 50 °C là một phần của thí nghiệm, không phải là cách nấu ăn.
+Chúng không nói gì về vi trùng. Nửa giờ ở 50 °C là một phần của thí nghiệm, không phải là cách nấu ăn.
 
 Chưa có người nào cầm chương này mà làm bài thực hành. Chúng tôi đã tính qua các con số ở bàn làm việc.

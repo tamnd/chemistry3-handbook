@@ -28,7 +28,7 @@ Sữa trắng là nhờ các viên này. Chúng dày cỡ nửa bước sóng á
 
 Lớp lông làm hai việc. Điện tích âm của nó đẩy các viên khác ra xa. Và nó lỏng lẻo, luôn chuyển động, nên viên khác không đến đủ gần để dính. *Dưới lớp lông, viên này dính.* Sữa là một đám đông những viên dính mặc áo trơn.
 
-Bộ sách này cũng dùng từ *micelle* cho xà phòng, và ở đó nó có nghĩa khác: một viên gồm các phân tử nhỏ, rộng vài nanomét, luôn tụ lại rồi tan ra. Micelle casein chỉ giống nó ở cái tên.
+Bộ sách này cũng dùng từ *micelle* cho xà phòng, và ở đó nó có nghĩa khác: một viên gồm các phân tử nhỏ, rộng vài nanômét, luôn tụ lại rồi tan ra. Micelle casein chỉ giống nó ở cái tên.
 
 ## Hai con đường đến một tấm lưới {#sec:egg-two-roads}
 
@@ -56,7 +56,7 @@ Riêng ở đây, một chuỗi *bị* cắt thật. Enzyme cắt một liên k�
 
 Một phần năm còn lại của protein sữa là *protein của nước sữa trong*. Đó là những viên nhỏ, cuộn gấp như các viên trong trứng, và nhiệt mở chúng ra. Phần lớn nhất trong số đó có một nhóm SH tự do. Trong sữa nóng, chúng mở ra ở khoảng 80 °C, và nhiều viên dính vào các viên casein.
 
-Bạn không thấy điều này khi nhìn sữa. Nhưng bạn thấy nó khi acid đến sau đó. Một nhóm ở Melbourne để sữa gầy chua dần ở 30 °C. Sữa như khi mới từ nhà máy sữa về bắt đầu đông ở pH 4,66. Sữa được giữ thêm mười phút ở 80 °C bắt đầu đông ở pH 5,13, và sau 90 °C thì ở pH 5,22 [@ahmadi2024]. Các viên trong sữa đã đun mặc một chiếc áo khác, và chiếc áo ấy mất điện tích sớm hơn. Gel cũng chắc hơn. Đây là một lí do vì sao người ta đun nóng sữa trước khi làm sữa chua. Lí do kia là mầm bệnh, và chuyện đó thuộc về Chương 12 của tập này.
+Bạn không thấy điều này khi nhìn sữa. Nhưng bạn thấy nó khi acid đến sau đó. Một nhóm ở Melbourne để sữa gầy chua dần ở 30 °C. Sữa như khi mới từ nhà máy sữa về bắt đầu đông ở pH 4,66. Sữa được giữ thêm mười phút ở 80 °C bắt đầu đông ở pH 5,13, và sau 90 °C thì ở pH 5,22 [@ahmadi2024]. Các viên trong sữa đã đun mặc một chiếc áo khác, và chiếc áo ấy mất điện tích sớm hơn. Gel cũng chắc hơn. Đây là một lí do vì sao người ta đun nóng sữa trước khi làm sữa chua. Lí do kia là vi trùng, và chuyện đó thuộc về Chương 12 của tập này.
 
 ## Sữa đông co lại {#sec:egg-curd-shrinks}
 

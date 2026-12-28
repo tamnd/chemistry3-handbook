@@ -17,7 +17,7 @@ Bột nhào là tinh bột, nước và một ít protein. Hạt tinh bột khô
 **Câu hỏi.** Cái gì ở lại trong tay bạn khi tinh bột đã đi hết, và bao nhiêu? Trước hết là một dự đoán. Phần còn lại sẽ nặng bao nhiêu gam, nếu lúc đầu viên bột có 80 g? ______
 
 ::: safety {ghs=none}
-Mọi thứ đều mua ở cửa hàng thực phẩm, nên không có hình cảnh báo nào. Các mối nguy là dị ứng với lúa mì, bụi bột vào phổi, mầm bệnh trong bột sống, pin cúc áo, và một khối bột trông như thức ăn.
+Mọi thứ đều mua ở cửa hàng thực phẩm, nên không có hình cảnh báo nào. Các mối nguy là dị ứng với lúa mì, bụi bột vào phổi, vi trùng trong bột sống, pin cúc áo, và một khối bột trông như thức ăn.
 
 - *Dị ứng và hen.* Hỏi tất cả mọi người trước khi mở túi bột. Người dị ứng với lúa mì, người có bệnh celiac hoặc người bị hen do bột thì không tham gia và không ở trong phòng. Nếu môi hoặc mặt sưng lên, hoặc có người khó thở, hãy gọi số cấp cứu ngay [@nhsanaphylaxis2026]. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - *Không phải thức ăn.* Bột sống có thể mang vi khuẩn, và việc xay không giết chúng [@fdaflour2024]. Không ai ăn hay nếm bột, khối bột nhào, nước hoặc phần còn lại, và không ai đem nướng chúng về sau. Viết "THỰC HÀNH, KHÔNG ĐƯỢC ĂN, KHÔNG ĐƯỢC UỐNG" lên các bát.
