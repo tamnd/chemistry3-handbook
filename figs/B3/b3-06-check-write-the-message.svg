@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
-<!-- figure b3-06-check-write-the-message from figs/B3/b3-06-check-write-the-message.py, function check_write; no label -->
-<metadata id="m3-figure">{"name": "b3-06-check-write-the-message", "source": "figs/B3/b3-06-check-write-the-message.py", "function": "check_write", "labels": [], "sha256": "a208667f78a1eedb98ddedfcd7a2c881983906e9c55417ec1538056127aded8a", "kind": "drawing", "alt": "Two strands of ten letters. The upper one is G A T T G C A C C T from 5 prime to 3 prime, the lower one C T A A C G T G G A from 3 prime to 5 prime. A machine stands at the left, and its arrow points to the right."}</metadata>
+<!-- figure b3-06-check-write-the-message from figs/B3/b3-06-check-write-the-message.py, function check_write; fig:trx-check-write -->
+<metadata id="m3-figure">{"name": "b3-06-check-write-the-message", "source": "figs/B3/b3-06-check-write-the-message.py", "function": "check_write", "labels": ["fig:trx-check-write"], "sha256": "cc7455badb546e78522cac376a180d5da2b710e12b8720e70c61bea3961b27a7", "kind": "drawing", "alt": "Two strands of ten letters. The upper one is G A T T G C A C C T from 5 prime to 3 prime, the lower one C T A A C G T G G A from 3 prime to 5 prime. A machine stands at the left, and its arrow points to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

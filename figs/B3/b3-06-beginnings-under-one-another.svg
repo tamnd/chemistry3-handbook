@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure b3-06-beginnings-under-one-another from figs/B3/b3-06-beginnings-under-one-another.py, function beginnings; fig:trx-beginnings -->
-<metadata id="m3-figure">{"name": "b3-06-beginnings-under-one-another", "source": "figs/B3/b3-06-beginnings-under-one-another.py", "function": "beginnings", "labels": ["fig:trx-beginnings"], "sha256": "94ad7a6c9927bc97355b0abc0f8648ca0796043042236f1b48e8089707473d47", "kind": "drawing", "alt": "Ten rows of 43 letters under one another. Near letter minus 35 a column of six letters is tinted, and most rows have some letters of T T G A C A there. Near letter minus 10 another one is tinted, with letters of T A T A A T. The first letter of the message stands in one column on the right and is mostly A."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-beginnings-under-one-another", "source": "figs/B3/b3-06-beginnings-under-one-another.py", "function": "beginnings", "labels": ["fig:trx-beginnings"], "sha256": "f64656d685686d694959b56c7291468f96f7a926fa97ccd9269108fe6011e41f", "kind": "drawing", "alt": "Ten rows of 43 letters under one another. Near letter minus 35 a column of six letters is tinted, and most rows have some letters of T T G A C A there. Near letter minus 10 another one is tinted, with letters of T A T A A T. The first letter of the message stands in one column on the right and is mostly A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

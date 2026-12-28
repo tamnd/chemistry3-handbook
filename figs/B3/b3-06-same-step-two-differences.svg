@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.72pt" height="180.07pt" viewBox="0 0 367.72 180.07">
-<!-- figure b3-06-same-step-two-differences from figs/B3/b3-06-same-step-two-differences.py, function same_step; no label -->
-<metadata id="m3-figure">{"name": "b3-06-same-step-two-differences", "source": "figs/B3/b3-06-same-step-two-differences.py", "function": "same_step", "labels": [], "sha256": "7b359b801345454ff64de14851c14d8991e8cdf0ae92ace0d7f45021171389e0", "kind": "mechanism", "alt": "Left, the step that adds a letter: the oxygen at the end of the strand attacks the first phosphorus, and the oxygen on the far side leaves with two phosphates, with two magnesium ions above. Both sugars have an OH group on carbon 2 prime, in a purple field. Right, the rings of T and U: T has a methyl group and U has none."}</metadata>
+<!-- figure b3-06-same-step-two-differences from figs/B3/b3-06-same-step-two-differences.py, function same_step; fig:trx-same-step -->
+<metadata id="m3-figure">{"name": "b3-06-same-step-two-differences", "source": "figs/B3/b3-06-same-step-two-differences.py", "function": "same_step", "labels": ["fig:trx-same-step"], "sha256": "f2c48819e9acefcc5b2e024d68458ae11b6bc886aee78b493f6dc4f808fc6ee8", "kind": "mechanism", "alt": "Left, the step that adds a letter: the oxygen at the end of the strand attacks the first phosphorus, and the oxygen on the far side leaves with two phosphates, with two magnesium ions above. Both sugars have an OH group on carbon 2 prime, in a purple field. Right, the rings of T and U: T has a methyl group and U has none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

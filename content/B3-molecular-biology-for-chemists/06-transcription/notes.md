@@ -5,9 +5,9 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The enzyme that makes RNA along DNA was found in 1960 by three groups that did not know of each other: Samuel Weiss, Audrey Stevens and Jerard Hurwitz [@wikipediarnapolymerase2026]. How it finds a beginning was open for fifteen years more. In 1975 David Pribnow and the group of Heinz Schaller had a handful of beginnings each, and laid them under one another [@wikipediapribnow2026]. Six starts were enough to see the box near −10. With 263 starts, in 1987, the picture had become a table of shares [@harley1987].
+The enzyme that makes RNA along DNA was found in 1960 by three groups that did not know of each other: Samuel Weiss, Audrey Stevens and Jerard Hurwitz [@wikipediarnapolymerase2026]. How it finds a beginning was still open. In 1975 David Pribnow and the group of Heinz Schaller each read the letters of a place where the machine had sat down, and the box near −10 now has their names [@wikipediapribnow2026]. In 1987 the list had 263 starts, and out of it came the table of shares that we used [@harley1987].
 
-In 2006 the Nobel Prize in Chemistry went to Roger Kornberg for pictures of the machine of larger cells at work, atom by atom [@wikipediarnapolymerase2026].
+In 2006 the Nobel Prize in Chemistry went to Roger Kornberg, for his studies of how this work looks, molecule by molecule, in cells with a nucleus [@nobelchemistry2006].
 :::
 
 ## Loose ends

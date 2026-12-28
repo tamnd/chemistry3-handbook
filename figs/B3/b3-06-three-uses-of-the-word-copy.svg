@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
-<!-- figure b3-06-three-uses-of-the-word-copy from figs/B3/b3-06-three-uses-of-the-word-copy.py, function three_words; no label -->
-<metadata id="m3-figure">{"name": "b3-06-three-uses-of-the-word-copy", "source": "figs/B3/b3-06-three-uses-of-the-word-copy.py", "function": "three_words", "labels": [], "sha256": "e454cbc1394da1df7dbd023bb3042945ad35c79af64abb2b60dde0022224f0b8", "kind": "drawing", "alt": "A table with three columns. Copying DNA reads both strands of all DNA and makes DNA, once before a division. Transcription reads one strand of one gene and makes RNA with U for T, again and again. Translation reads the message and makes a protein of 20 amino acids, again and again."}</metadata>
+<!-- figure b3-06-three-uses-of-the-word-copy from figs/B3/b3-06-three-uses-of-the-word-copy.py, function three_words; fig:trx-three-words -->
+<metadata id="m3-figure">{"name": "b3-06-three-uses-of-the-word-copy", "source": "figs/B3/b3-06-three-uses-of-the-word-copy.py", "function": "three_words", "labels": ["fig:trx-three-words"], "sha256": "e454cbc1394da1df7dbd023bb3042945ad35c79af64abb2b60dde0022224f0b8", "kind": "drawing", "alt": "A table with three columns. Copying DNA reads both strands of all DNA and makes DNA, once before a division. Transcription reads one strand of one gene and makes RNA with U for T, again and again. Translation reads the message and makes a protein of 20 amino acids, again and again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

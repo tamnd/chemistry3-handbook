@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure b3-06-picture-of-letters from figs/B3/b3-06-picture-of-letters.py, function picture_of_letters; fig:trx-letter-heights -->
-<metadata id="m3-figure">{"name": "b3-06-picture-of-letters", "source": "figs/B3/b3-06-picture-of-letters.py", "function": "picture_of_letters", "labels": ["fig:trx-letter-heights"], "sha256": "8d4584c017c6a79c310e2f7624dc53e5f838968bd315063cc8fcd9d34e02dd13", "kind": "graph", "alt": "Six columns for the letters T, A, T, A, A, T with the heights 82, 89, 52, 59, 49 and 89 percent. A dashed line at 25 percent shows chance."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-picture-of-letters", "source": "figs/B3/b3-06-picture-of-letters.py", "function": "picture_of_letters", "labels": ["fig:trx-letter-heights"], "sha256": "4e5550ef78b5aaa1614e70c1d1e01fdeb8aef579b7fb45e8a81bc860cbf2ad55", "kind": "graph", "alt": "Six columns for the letters T, A, T, A, A, T with the heights 82, 89, 52, 59, 49 and 89 percent. A dashed line at 25 percent shows chance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

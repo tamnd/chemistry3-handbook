@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure b3-06-summary-reading from figs/B3/b3-06-summary-reading.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "b3-06-summary-reading", "source": "figs/B3/b3-06-summary-reading.py", "function": "summary", "labels": [], "sha256": "dc200a023dc09c25f59621fcf848b33b0a9289b89707f2a0ccce8388b3d7479a", "kind": "drawing", "alt": "Four panels. Find: the machine with an orange part sits on two boxes of the closed helix. Open: the helix is open at the second box. Walk: the machine is further along with a bubble and a longer message. Stop: a message with a hairpin and a row of U floats free, and the helix is closed."}</metadata>
+<!-- figure b3-06-summary-reading from figs/B3/b3-06-summary-reading.py, function summary; fig:trx-summary -->
+<metadata id="m3-figure">{"name": "b3-06-summary-reading", "source": "figs/B3/b3-06-summary-reading.py", "function": "summary", "labels": ["fig:trx-summary"], "sha256": "3b12188482178922fb525347d5cbb159d5ccc30ecfd0d3581e0a621f1ff2beaa", "kind": "drawing", "alt": "Four panels. Find: the machine with an orange part sits on two boxes of the closed helix. Open: the helix is open at the second box. Walk: the machine is further along with a bubble and a longer message. Stop: a message with a hairpin and a row of U floats free, and the helix is closed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

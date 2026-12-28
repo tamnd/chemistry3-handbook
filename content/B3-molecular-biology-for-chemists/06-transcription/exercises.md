@@ -18,7 +18,7 @@ A data bank prints a piece of a gene: 5′-ATGCCATTGC-3′.
 ::: exercise exr:trx-longer-words {level=1 kind=computation}
 1. How many places in *E. coli* carry a certain word of five letters by chance? How many for eight letters, and for ten?
 2. A word has eight places, and at one of them T is as good as C. How many chance places are there now?
-3. A friend says: "Two words of five letters give twice as many chance places as one." When is this right, and when is it wrong by a factor of a thousand?
+3. A friend says: "Two words of five letters give twice as many chance places as one." When is this right, and when is it wrong by a factor of two thousand?
 :::
 
 ::: exercise exr:trx-one-gene-in-time {level=1 kind=computation}
@@ -50,7 +50,7 @@ A text of 120 letters, invented. It is the printed strand. One start is hidden i
 2. Which of them belong to a real start? Test the partner box at a distance of 17 letters.
 3. The message begins seven letters behind the last letter of the −10 box. Which letter of the text is +1?
 4. Write the first ten letters of the message.
-5. Why could you not decide this with the box TATAAT alone?
+5. Why could you not decide this with nothing but the box TATAAT?
 :::
 
 ::: exercise exr:trx-five-hundred-messages {level=2 kind=computation}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure b3-06-many-weak-make-one-strong from figs/B3/b3-06-many-weak-make-one-strong.py, function many_weak; fig:trx-many-weak -->
-<metadata id="m3-figure">{"name": "b3-06-many-weak-make-one-strong", "source": "figs/B3/b3-06-many-weak-make-one-strong.py", "function": "many_weak", "labels": ["fig:trx-many-weak"], "sha256": "9fd3790401413831ea03734dad02a3afc6c0e7356268fc582aaff96d452af138", "kind": "graph", "alt": "Five points on an S-shaped curve. Share of the time in percent against the number of helpers: 0.1 at none, 1.0 at one, 9.1 at two, 50 at three, 91 at four."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-many-weak-make-one-strong", "source": "figs/B3/b3-06-many-weak-make-one-strong.py", "function": "many_weak", "labels": ["fig:trx-many-weak"], "sha256": "22466026bf92e773a4451b880e050aca0eb311a3079971365208146db9da1dbc", "kind": "graph", "alt": "Five points on an S-shaped curve. Share of the time in percent against the number of helpers: 0.1 at none, 1.0 at one, 9.1 at two, 50 at three, 91 at four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

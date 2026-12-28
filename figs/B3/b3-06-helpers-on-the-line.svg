@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-06-helpers-on-the-line from figs/B3/b3-06-helpers-on-the-line.py, function helpers; fig:trx-helpers -->
-<metadata id="m3-figure">{"name": "b3-06-helpers-on-the-line", "source": "figs/B3/b3-06-helpers-on-the-line.py", "function": "helpers", "labels": ["fig:trx-helpers"], "sha256": "b96be18e2d7993b02c7c778205f1e0b2f6c5716b1f053d59a843a2b734bcbd18", "kind": "drawing", "alt": "A thread of DNA comes in from the left, makes a large loop and comes back over itself. On the lower part sits the machine at the start of a gene, with two round helpers to its left. A third helper sits on an orange piece of the loop above and touches the machine from there."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-helpers-on-the-line", "source": "figs/B3/b3-06-helpers-on-the-line.py", "function": "helpers", "labels": ["fig:trx-helpers"], "sha256": "7653050d38559cc42986f81fe15ef2d08c100221a3b143ad96e796109ebbcf1b", "kind": "drawing", "alt": "A thread of DNA comes in from the left, makes a large loop and comes back over itself. On the lower part sits the machine at the start of a gene, with two round helpers to its left. A third helper sits on an orange piece of the loop above and touches the machine from there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

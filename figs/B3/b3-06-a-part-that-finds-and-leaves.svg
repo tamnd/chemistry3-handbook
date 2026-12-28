@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-06-a-part-that-finds-and-leaves from figs/B3/b3-06-a-part-that-finds-and-leaves.py, function finds_and_leaves; fig:trx-sigma -->
-<metadata id="m3-figure">{"name": "b3-06-a-part-that-finds-and-leaves", "source": "figs/B3/b3-06-a-part-that-finds-and-leaves.py", "function": "finds_and_leaves", "labels": ["fig:trx-sigma"], "sha256": "a58fa0cfcf5cbaffa1fce9b210449cdfc6151b18732e61453d7a33d69c862eac", "kind": "drawing", "alt": "Three frames under one another, each with both strands of DNA. First, the machine with an orange part sits on the closed helix, and the two ends of this part lie on two coloured boxes. Second, the helix is open at the right box, and a short purple message has begun. Third, the machine has walked to the right with a longer message, and the orange part has come off and floats above."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-a-part-that-finds-and-leaves", "source": "figs/B3/b3-06-a-part-that-finds-and-leaves.py", "function": "finds_and_leaves", "labels": ["fig:trx-sigma"], "sha256": "7ee103a60a8c29461ecc13013f6518adc397ceec1e51903a1e73deae6e8a79b1", "kind": "drawing", "alt": "Three frames under one another, each with both strands of DNA. First, the machine with an orange part sits on the closed helix, and the two ends of this part lie on two coloured boxes. Second, the helix is open at the right box, and a short purple message has begun. Third, the machine has walked to the right with a longer message, and the orange part has come off and floats above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

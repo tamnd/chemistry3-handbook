@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.07pt" height="140.67pt" viewBox="0 0 371.07 140.67">
-<!-- figure b3-06-opening-books-without-gaps from figs/B3/b3-06-opening-books-without-gaps.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "b3-06-opening-books-without-gaps", "source": "figs/B3/b3-06-opening-books-without-gaps.py", "function": "opening", "labels": [], "sha256": "1f24d332be7830eaf3fb2ae113a28b1e408be9f3df90f7b36e0659c525925bc7", "kind": "drawing", "alt": "Above, a long row of grey books that stand back to back, all without a title. Below, one line of letters that runs out of the picture on both sides. A machine with a question mark sits on the line."}</metadata>
+<!-- figure b3-06-opening-books-without-gaps from figs/B3/b3-06-opening-books-without-gaps.py, function opening; fig:trx-opening -->
+<metadata id="m3-figure">{"name": "b3-06-opening-books-without-gaps", "source": "figs/B3/b3-06-opening-books-without-gaps.py", "function": "opening", "labels": ["fig:trx-opening"], "sha256": "accacdbe1bf1157996268b0dc1417069a72d31800a9a787e32800e4cb1ce0893", "kind": "drawing", "alt": "Above, a long row of grey books that stand back to back, all without a title. Below, one line of letters that runs out of the picture on both sides. A machine with a question mark sits on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

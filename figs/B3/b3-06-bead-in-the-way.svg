@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.87pt" viewBox="0 0 378.1 147.87">
 <!-- figure b3-06-bead-in-the-way from figs/B3/b3-06-bead-in-the-way.py, function bead_in_the_way; fig:trx-bead -->
-<metadata id="m3-figure">{"name": "b3-06-bead-in-the-way", "source": "figs/B3/b3-06-bead-in-the-way.py", "function": "bead_in_the_way", "labels": ["fig:trx-bead"], "sha256": "7ad6d947a8419956043c7c2e96c1bd55868650d9d34683af8ce65971f48c0fe2", "kind": "drawing", "alt": "Two pieces of DNA with round beads. Left, three beads close together, and two coloured boxes lie on the thread of the middle one. The machine floats above and does not fit. Right, two beads with a long free piece between them, the two boxes lie on the free piece, and the machine sits on them."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-bead-in-the-way", "source": "figs/B3/b3-06-bead-in-the-way.py", "function": "bead_in_the_way", "labels": ["fig:trx-bead"], "sha256": "7597aa329d229b0bedc015dec1d01a33004cf000a0fde336a0b5385357e36210", "kind": "drawing", "alt": "Two pieces of DNA with round beads. Left, three beads close together, and two coloured boxes lie on the thread of the middle one. The machine floats above and does not fit. Right, two beads with a long free piece between them, the two boxes lie on the free piece, and the machine sits on them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

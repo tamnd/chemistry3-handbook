@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-06-closed-then-open from figs/B3/b3-06-closed-then-open.py, function closed_then_open; fig:trx-closed-open -->
-<metadata id="m3-figure">{"name": "b3-06-closed-then-open", "source": "figs/B3/b3-06-closed-then-open.py", "function": "closed_then_open", "labels": ["fig:trx-closed-open"], "sha256": "8f52f0f1217cd55c939b3e59a4935843cb3936d362aca7230aefbf4e3cb2e70c", "kind": "energy-profile", "alt": "A curve of energy with three valleys and two hills. On the left the machine is free, then it lies in a valley on the closed helix. A higher hill follows, then a deeper valley with the open helix, and then the curve goes down in steps while the message grows. Small drawings show the closed and the open helix."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-closed-then-open", "source": "figs/B3/b3-06-closed-then-open.py", "function": "closed_then_open", "labels": ["fig:trx-closed-open"], "sha256": "9870e47f801569268556093e8d7553fad8e59b828d181d07f8de66dca54cce7d", "kind": "energy-profile", "alt": "A curve of energy with three valleys and two hills. On the left the machine is free, then it lies in a valley on the closed helix. A higher hill follows, then a deeper valley with the open helix, and then the curve goes down in steps while the message grows. Small drawings show the closed and the open helix."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

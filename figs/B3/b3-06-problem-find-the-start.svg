@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.6pt" height="62.35pt" viewBox="0 0 345.6 62.35">
-<!-- figure b3-06-problem-find-the-start from figs/B3/b3-06-problem-find-the-start.py, function problem_start; no label -->
-<metadata id="m3-figure">{"name": "b3-06-problem-find-the-start", "source": "figs/B3/b3-06-problem-find-the-start.py", "function": "problem_start", "labels": [], "sha256": "a86bdfdc2515ef4d59b539b926347783782f73cb88ac13055884c732ce393850", "kind": "drawing", "alt": "A text of 120 letters in three rows of forty. Row 1: TTCCCCCAGTATATAATCCTCGAATGTAGATCGATCTAGC. Row 2: CCTCCATTGACTTACGATGCTCACTGTCGTATAATAACGC. Row 3: CACCGTCGAGCAGAAGCTTGTTTGACAGTTCGCGAGCCTG."}</metadata>
+<!-- figure b3-06-problem-find-the-start from figs/B3/b3-06-problem-find-the-start.py, function problem_start; fig:trx-problem-start -->
+<metadata id="m3-figure">{"name": "b3-06-problem-find-the-start", "source": "figs/B3/b3-06-problem-find-the-start.py", "function": "problem_start", "labels": ["fig:trx-problem-start"], "sha256": "d7bf48acc95f3e056177d5e9ee63877fc46560e255cdb5b0c3098bcf41567c3a", "kind": "drawing", "alt": "A text of 120 letters in three rows of forty. Row 1: TTCCCCCAGTATATAATCCTCGAATGTAGATCGATCTAGC. Row 2: CCTCCATTGACTTACGATGCTCACTGTCGTATAATAACGC. Row 3: CACCGTCGAGCAGAAGCTTGTTTGACAGTTCGCGAGCCTG."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

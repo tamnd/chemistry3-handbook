@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
-<!-- figure b3-06-two-strands-one-message from figs/B3/b3-06-two-strands-one-message.py, function two_strands; no label -->
-<metadata id="m3-figure">{"name": "b3-06-two-strands-one-message", "source": "figs/B3/b3-06-two-strands-one-message.py", "function": "two_strands", "labels": [], "sha256": "71b2185e218d82f0dd1263b41c0316e44c4d4f050a0814a0cd58b0463f44dd6c", "kind": "drawing", "alt": "Three rows of letters. The printed strand A G C C C T C C A G G A from 5 prime to 3 prime. The read strand T C G G G A G G T C C T from 3 prime to 5 prime. Under it the read strand again, now with the message A G C C C U C C A G G A on it."}</metadata>
+<!-- figure b3-06-two-strands-one-message from figs/B3/b3-06-two-strands-one-message.py, function two_strands; fig:trx-two-strands -->
+<metadata id="m3-figure">{"name": "b3-06-two-strands-one-message", "source": "figs/B3/b3-06-two-strands-one-message.py", "function": "two_strands", "labels": ["fig:trx-two-strands"], "sha256": "7b8d39ea6d441176c0077fa23b86ab8fcc4ebc370a662162210b2228d997577e", "kind": "drawing", "alt": "Four rows of letters. The printed strand A G C C C T C C A G G A from 5 prime to 3 prime. The read strand T C G G G A G G T C C T from 3 prime to 5 prime. Under it the read strand again, now with the message A G C C C U C C A G G A on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

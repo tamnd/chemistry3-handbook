@@ -2,7 +2,7 @@
 title: A working copy
 ---
 
-Suppose you have one cookbook, a very old one, from your grandmother. You want to bake. Do you carry the book into the kitchen, between the eggs and the hot oil? You copy the recipe on a slip of paper. The slip gets its spots of fat, and tomorrow it goes into the bin. The book stays on the shelf.
+Suppose you have one cookbook, an old one, from your grandmother. You want to bake. Do you carry the book into the kitchen, between the eggs and the hot oil? You copy the recipe on a slip of paper. The slip gets its spots of fat, and tomorrow it goes into the bin. The book stays on the shelf.
 
 A cell works like this. The DNA stays where it is, and a gene is written out on a slip.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.75pt" height="162.07pt" viewBox="0 0 367.75 162.07">
-<!-- figure b3-06-what-goes-in-what-comes-out from figs/B3/b3-06-what-goes-in-what-comes-out.py, function books; no label -->
-<metadata id="m3-figure">{"name": "b3-06-what-goes-in-what-comes-out", "source": "figs/B3/b3-06-what-goes-in-what-comes-out.py", "function": "books", "labels": [], "sha256": "7a2f11a203e51ab0e00a7bf8922373e0327eedac3c4ad7fdb1889314b4f86fcb", "kind": "drawing", "alt": "Two boxes with an arrow between them. Left, what goes in: one DNA double helix, and 1431 letters of RNA with three phosphates each. Right, what comes out: the same DNA double helix, one message of 1431 letters, and 1430 diphosphates."}</metadata>
+<!-- figure b3-06-what-goes-in-what-comes-out from figs/B3/b3-06-what-goes-in-what-comes-out.py, function books; fig:trx-books -->
+<metadata id="m3-figure">{"name": "b3-06-what-goes-in-what-comes-out", "source": "figs/B3/b3-06-what-goes-in-what-comes-out.py", "function": "books", "labels": ["fig:trx-books"], "sha256": "f66569ded81fff7d3f9aa1ea16145db37bdf0e66b347cac3a4af77cc872bcc84", "kind": "drawing", "alt": "Two boxes with an arrow between them. Left, what goes in: one DNA double helix, and 1431 letters of RNA with three phosphates each. Right, what comes out: the same DNA double helix, one message of 1431 letters, and 1430 diphosphates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

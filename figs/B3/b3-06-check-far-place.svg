@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure b3-06-check-far-place from figs/B3/b3-06-check-far-place.py, function check_far; fig:trx-check-far -->
-<metadata id="m3-figure">{"name": "b3-06-check-far-place", "source": "figs/B3/b3-06-check-far-place.py", "function": "check_far", "labels": ["fig:trx-check-far"], "sha256": "c5efed83b0d74546c58d532de4409f926d4233111c0c7f3debd97b9ba4462530", "kind": "drawing", "alt": "Four panels, each with a line of DNA, a blue box for the gene and an orange far place. a: the far place lies 1000 pairs before the gene and has a round helper. b: the far place lies 50,000 pairs behind the gene and has a helper. c: the far place lies before the gene without a helper. d: the far place has a helper, but the start of the gene is wound on a grey bead."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-check-far-place", "source": "figs/B3/b3-06-check-far-place.py", "function": "check_far", "labels": ["fig:trx-check-far"], "sha256": "3a8e1c23b937564fe7697d383c0704bc47513181042251b4114b4d49363443e4", "kind": "drawing", "alt": "Four panels, each with a line of DNA, a blue box for the gene and an orange far place. a: the far place lies 1000 pairs before the gene and has a round helper. b: the far place lies 50,000 pairs behind the gene and has a helper. c: the far place lies before the gene without a helper. d: the far place has a helper, but the start of the gene is wound on a grey bead."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

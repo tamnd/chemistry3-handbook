@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure b3-06-walk-along-the-gene from figs/B3/b3-06-walk-along-the-gene.py, function walk; fig:trx-walk -->
-<metadata id="m3-figure">{"name": "b3-06-walk-along-the-gene", "source": "figs/B3/b3-06-walk-along-the-gene.py", "function": "walk", "labels": ["fig:trx-walk"], "sha256": "e89d4af31572cdc92b66ba3923b173d8e1e81598e8e27ff5d250aae465a5c901", "kind": "drawing", "alt": "The same piece of a gene twice, with both strands. Above, the open part lies at the letters 1 to 13, and the message has 12 letters. Below, the open part lies ten letters further to the right, the letters behind it are paired again, and the message has 22 letters."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-walk-along-the-gene", "source": "figs/B3/b3-06-walk-along-the-gene.py", "function": "walk", "labels": ["fig:trx-walk"], "sha256": "03469ce45cda9c0d10f33a650f5781a63c83e9a1da420f0c11144105e0bcb902", "kind": "drawing", "alt": "The same piece of a gene twice, with both strands. Above, the open part lies at the letters 1 to 13, and the message has 12 letters. Below, the open part lies ten letters further to the right, the letters behind it are paired again, and the message has 22 letters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

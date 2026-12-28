@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure b3-06-check-what-came-out from figs/B3/b3-06-check-what-came-out.py, function check_out; no label -->
-<metadata id="m3-figure">{"name": "b3-06-check-what-came-out", "source": "figs/B3/b3-06-check-what-came-out.py", "function": "check_out", "labels": [], "sha256": "36173b0014d05d451c34d7de9c761055a3191417c6b0cbbd8e6c1d05b480d1df", "kind": "drawing", "alt": "Four glasses. Before: one double helix. After, glass a: two double helices. Glass b: one double helix and one purple single thread. Glass c: only a purple single thread, and no double helix."}</metadata>
+<!-- figure b3-06-check-what-came-out from figs/B3/b3-06-check-what-came-out.py, function check_out; fig:trx-check-out -->
+<metadata id="m3-figure">{"name": "b3-06-check-what-came-out", "source": "figs/B3/b3-06-check-what-came-out.py", "function": "check_out", "labels": ["fig:trx-check-out"], "sha256": "36173b0014d05d451c34d7de9c761055a3191417c6b0cbbd8e6c1d05b480d1df", "kind": "drawing", "alt": "Four glasses. Before: one double helix. After, glass a: two double helices. Glass b: one double helix and one purple single thread. Glass c: only a purple single thread, and no double helix."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

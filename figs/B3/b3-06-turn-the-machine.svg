@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.06pt" height="244.87pt" viewBox="0 0 365.06 244.87">
 <!-- figure b3-06-turn-the-machine from figs/B3/b3-06-turn-the-machine.py, function turn_the_machine; fig:trx-turn-machine -->
-<metadata id="m3-figure">{"name": "b3-06-turn-the-machine", "source": "figs/B3/b3-06-turn-the-machine.py", "function": "turn_the_machine", "labels": ["fig:trx-turn-machine"], "sha256": "f1a51b0048dd4de42d1781edb728fb29fb8c46690726490af09dfffa0493d87a", "kind": "molecule-3d", "alt": "A cloud of pale teal dots, the protein. Through it runs a DNA double helix from the right. In the middle its strands part, a short purple piece of RNA is paired with the dark strand, and behind it the two strands join again and leave upwards at an angle. A green ion marks the working place."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-turn-the-machine", "source": "figs/B3/b3-06-turn-the-machine.py", "function": "turn_the_machine", "labels": ["fig:trx-turn-machine"], "sha256": "ce39a3ba604f23564695dfe31a9d6e9947c4c0df164304e7a7a6351a50c6cb83", "kind": "molecule-3d", "alt": "A cloud of pale teal dots, the protein. Through it runs a DNA double helix from the right. In the middle its strands part, a short purple piece of RNA is paired with the dark strand, and behind it the two strands join again and leave upwards at an angle. A green ion marks the working place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

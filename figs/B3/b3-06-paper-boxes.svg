@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.68pt" height="241.27pt" viewBox="0 0 376.68 241.27">
 <!-- figure b3-06-paper-boxes from figs/B3/b3-06-paper-boxes.py, function paper_boxes; fig:trx-paper-boxes -->
-<metadata id="m3-figure">{"name": "b3-06-paper-boxes", "source": "figs/B3/b3-06-paper-boxes.py", "function": "paper_boxes", "labels": ["fig:trx-paper-boxes"], "sha256": "a05c04d6ab33bce948673a88271cd5024066eeb6f3c2ab987ed09d3b047a8d7e", "kind": "drawing", "alt": "A page with twelve numbered lines of fifty letters A, C, G and T. Below it a strip of paper with 29 marks. T T G A C A stands at the first six marks and T A T A A T at the last six, and the seventeen marks between are empty."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-paper-boxes", "source": "figs/B3/b3-06-paper-boxes.py", "function": "paper_boxes", "labels": ["fig:trx-paper-boxes"], "sha256": "4dc02bc17ea3d4397f43146f54307f9fb64b96a34d24318d70edc729f4664ad2", "kind": "drawing", "alt": "A page with twelve numbered lines of fifty letters A, C, G and T. Below it a strip of paper with 29 marks. T T G A C A stands at the first six marks and T A T A A T at the last six, and the seventeen marks between are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,7 +10,7 @@ How long may a message be, if half of all messages shall have no mistake? I expe
 
 ::: lab lab:trx-errors-of-messages (The errors of messages) {kind=data data=B3/errors-of-messages}
 
-**Where the numbers come from.** Traverse and Ochman read the messages of two bacteria in 2016 and counted the wrong letters [@traverse2016]. The trick is to read each message several times. A mistake of the reading instrument is not repeated, and a mistake in the message is. One of the two bacteria is *E. coli*. The other one is *Buchnera aphidicola*, which lives inside plant lice and has a very small genome.
+**Where the numbers come from.** Traverse and Ochman read the messages of two bacteria in 2016 and counted the wrong letters [@traverse2016]. The trick is to read each message several times. A mistake of the reading instrument is not repeated, and a mistake in the message is. One of the two bacteria is *E. coli*. The other one is *Buchnera aphidicola*, which lives inside plant lice and has a tiny genome.
 
 | Bacterium | Wrong letters in a million | Give or take |
 | --- | ---: | ---: |

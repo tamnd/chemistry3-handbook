@@ -21,7 +21,7 @@ A stop codon in the middle of a gene: does the message get shorter?
 
 Smith and Knight asked 751 students in six courses. A common wrong answer was that both transcription and translation stop early [@smithknight2012].
 
-The machine of this chapter does not read words of three letters. It adds one letter after the other, and TAG is as good as any other three. The message has its full length. What ends early is the *protein*, for the ribosome is the one that reads words. The machine stops at quite another signal, a hairpin with a row of U in some bacteria (@sec:trx-hairpin). Chapter 7 has the same case from the other side.
+The machine of this chapter does not read words of three letters. It adds one letter after the other, and TAG is as good as any other three. The message has its full length. What ends early is the *protein*, for the ribosome is the one that reads words. The machine stops at another signal, a hairpin with a row of U in some bacteria (@sec:trx-hairpin). Chapter 7 has the same case from the other side.
 :::
 
 ::: misconception mis:trx-one-strand-drawing (One line is enough for the DNA)

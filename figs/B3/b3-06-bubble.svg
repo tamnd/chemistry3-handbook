@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
-<!-- figure b3-06-bubble from figs/B3/b3-06-bubble.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "b3-06-bubble", "source": "figs/B3/b3-06-bubble.py", "function": "draw", "labels": [], "sha256": "da9cf32ea8d39335e2635f9730c535acf096b9f15a4e5996878090416f15fa6c", "kind": "drawing", "alt": "Two strands of DNA with letters. The upper, printed strand runs from 5 prime at the left to 3 prime at the right, the lower, read strand the other way. In the middle 13 pairs are open. Ten letters of a message are paired with the read strand, their 3 prime end points to the right, and the older part of the message leaves at the upper left with its 5 prime end."}</metadata>
+<!-- figure b3-06-bubble from figs/B3/b3-06-bubble.py, function draw; fig:trx-bubble -->
+<metadata id="m3-figure">{"name": "b3-06-bubble", "source": "figs/B3/b3-06-bubble.py", "function": "draw", "labels": ["fig:trx-bubble"], "sha256": "c7d0521b467422f42190bb5f9951cd0ddb01f1d30c94d5743386f2b675152510", "kind": "drawing", "alt": "Two strands of DNA with letters. The upper, printed strand runs from 5 prime at the left to 3 prime at the right, the lower, read strand the other way. In the middle 13 pairs are open. Ten letters of a message are paired with the read strand, their 3 prime end points to the right, and the older part of the message leaves at the upper left with its 5 prime end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

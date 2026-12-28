@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.76pt" height="154.87pt" viewBox="0 0 376.76 154.87">
 <!-- figure b3-06-check-remove-the-hairpin from figs/B3/b3-06-check-remove-the-hairpin.py, function check_hairpin; fig:trx-check-hairpin -->
-<metadata id="m3-figure">{"name": "b3-06-check-remove-the-hairpin", "source": "figs/B3/b3-06-check-remove-the-hairpin.py", "function": "check_hairpin", "labels": ["fig:trx-check-hairpin"], "sha256": "c29614a70c296fc584eb16cdebc91292ddbc830c80740c1b814821b0168dd89d", "kind": "drawing", "alt": "Three ends of a message, a, b and c, each drawn with two upright arms, a loop and a tail. a: left arm G C G G C C from below, right arm G G C C G C from above, tail seven U. b: the same arms, tail A C G A C U G. c: left arm as in a, right arm G C G G C C from above, tail seven U."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-check-remove-the-hairpin", "source": "figs/B3/b3-06-check-remove-the-hairpin.py", "function": "check_hairpin", "labels": ["fig:trx-check-hairpin"], "sha256": "a532826c3582bd25f2b3e1d18b7130d0a289f194c45c7340ff7302ff17d5e378", "kind": "drawing", "alt": "Three ends of a message, a, b and c, each drawn with two upright arms, a loop and a tail. a: left arm G C G G C C from below, right arm G G C C G C from above, tail seven U. b: the same arms, tail A C G A C U G. c: left arm as in a, right arm G C G G C C from above, tail seven U."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.53pt" height="190.87pt" viewBox="0 0 377.53 190.87">
 <!-- figure b3-06-data-errors-of-messages from figs/B3/b3-06-data-errors-of-messages.py, function data_errors; fig:trx-data-errors -->
-<metadata id="m3-figure">{"name": "b3-06-data-errors-of-messages", "source": "figs/B3/b3-06-data-errors-of-messages.py", "function": "data_errors", "labels": ["fig:trx-data-errors"], "sha256": "38ac462b72ec44aeb4f3aa9f567ef08a3d9df2faec5be7146a1c572f448ee828", "kind": "graph", "alt": "Two falling curves with pale bands: the percent of whole messages against the length up to 30,000 letters. The curve of E. coli crosses fifty percent at about 15,000 letters, that of Buchnera at about 26,000. The bands do not touch at 10,000 letters."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-data-errors-of-messages", "source": "figs/B3/b3-06-data-errors-of-messages.py", "function": "data_errors", "labels": ["fig:trx-data-errors"], "sha256": "fd9913cb72b61929f4a04c33b6b09ff30b47f665c47699f473fcc636667fb545", "kind": "graph", "alt": "Two falling curves with pale bands: the percent of whole messages against the length up to 30,000 letters. The curve of E. coli crosses fifty percent at about 15,000 letters, that of Buchnera at about 26,000. The bands do not touch at 10,000 letters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

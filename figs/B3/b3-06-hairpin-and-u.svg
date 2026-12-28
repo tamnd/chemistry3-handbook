@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure b3-06-hairpin-and-u from figs/B3/b3-06-hairpin-and-u.py, function hairpin_and_u; fig:trx-hairpin -->
-<metadata id="m3-figure">{"name": "b3-06-hairpin-and-u", "source": "figs/B3/b3-06-hairpin-and-u.py", "function": "hairpin_and_u", "labels": ["fig:trx-hairpin"], "sha256": "b177a2ca1b424f2deb83763b6abfb6bcce660954620e4b083dda47a21ae0df27", "kind": "drawing", "alt": "Left, a message whose end is still in the machine. A piece with six letters G and C stands upright and pairs with itself, with a loop of four letters on top. To the right of it seven letters U lie on seven letters A of the read strand. Right, the same message has come off, and the DNA below it is closed."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-hairpin-and-u", "source": "figs/B3/b3-06-hairpin-and-u.py", "function": "hairpin_and_u", "labels": ["fig:trx-hairpin"], "sha256": "a9a73169093be4f9f8b92335666485a49ab5f7129cba94bdf8c9958c364ba265", "kind": "drawing", "alt": "Left, a message whose end is still in the machine. A piece with six letters G and C stands upright and pairs with itself, with a loop of four letters on top. To the right of it seven letters U lie on seven letters A of the read strand. Right, the same message has come off, and the DNA below it is closed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

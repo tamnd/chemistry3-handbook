@@ -54,7 +54,7 @@ About 9060, 142 and 8.9; 283; it is right for "one word or the other", and wrong
 ::: solution exr:trx-longer-words
 1. $9.28 \times 10^6/4^5 = 9063$. With $4^8 = 65{,}536$ it is 142, and with $4^{10}$ it is 8.9.
 2. Two words out of $4^8$ are good now, so there are twice as many places, 283.
-3. If the machine takes the one word *or* the other, the two numbers add up. If it needs both at a fixed distance, the text must fit at ten letters, and the number is 1024 times smaller than for one word.
+3. If the machine takes the one word *or* the other, the two numbers add up. If it needs both at a fixed distance, the text must fit at ten letters, and the number is 8.9. The friend says 18,125, so that is wrong by a factor of 2048.
 :::
 
 ::: answer exr:trx-one-gene-in-time
@@ -121,7 +121,7 @@ From the pair that closes behind; for the first bubble nothing closes; far fewer
 
 ::: solution exr:trx-hands-that-help-each-other
 1. $e^{3.0/2.58} = 3.2$.
-2. The weights are 0.01, 0.032 and 0.103. The shares are $w/(1 + w)$: 1.0, 3.1 and 9.3 percent.
+2. The weights are 0.01, 0.032 and 0.102. The shares are $w/(1 + w)$: 1.0, 3.1 and 9.3 percent.
 3. The weight is multiplied by 3.2 once more: 0.33. The share is $0.33/1.33 = 25$ percent.
 4. It adds 15 percent of the time, and the first touch added 2. The energy is the same. The later touch counts for more, as in @fig:trx-many-weak.
 :::
