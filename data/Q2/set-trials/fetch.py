@@ -58,8 +58,9 @@ def ammonia(length, angle):
 def make():
     os.environ["OMP_WAIT_POLICY"] = "passive"
     import numpy as np
-    from pyscf import dft, gto, lib, mp, scf
+    from pyscf import dft, gto, lib, scf
     from pyscf.hessian import thermo
+    from pyscf.mp.dfmp2_native import DFRMP2
     from scipy.optimize import minimize
 
     lib.num_threads(2)
@@ -142,7 +143,7 @@ def make():
         for n, basis in enumerate(RUNGS, 2):
             m = gto.M(atom=water(), basis=basis, verbose=0)
             f = scf.RHF(m).density_fit(auxbasis="cc-pv5z-jkfit").run(conv_tol=1e-11)
-            c = mp.dfmp2.DFMP2(f, frozen=1, auxbasis="cc-pv5z-ri")
+            c = DFRMP2(f, frozen=1, auxbasis="cc-pv5z-ri")
             c.kernel()
             rows.append([n, basis, m.nao, "%.6f" % f.e_tot, "%.6f" % c.e_corr])
             write("rungs", ["rung", "set", "functions", "HF_Eh", "MP2_part_Eh"], rows)
