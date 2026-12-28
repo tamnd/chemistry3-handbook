@@ -22,10 +22,10 @@ inputs:
     start: 10
 readout:
   - key: partners
-    label: {en: "Near partners of each atom", vi: "Số nguyên tử kề của mỗi nguyên tử"}
+    label: {en: "Near partners of each atom", vi: "Số hàng xóm của mỗi nguyên tử"}
     digits: 0
   - key: near
-    label: {en: "Way to a near partner", vi: "Khoảng cách tới nguyên tử kề"}
+    label: {en: "Way to a near partner", vi: "Khoảng cách đến hàng xóm"}
     unit: "nm"
     digits: 3
   - key: density
@@ -35,19 +35,19 @@ readout:
 say:
   net:
     en: "Diamond. The red atom has four partners, and they point to all sides. Turn the net: you find no sheet that lies loose."
-    vi: "Kim cương. Nguyên tử đỏ có bốn nguyên tử kề, chỉ ra mọi phía. Hãy xoay mạng: bạn không thấy lớp nào nằm rời."
+    vi: "Kim cương. Nguyên tử đỏ có bốn hàng xóm, nằm về mọi phía. Hãy xoay mạng: bạn không thấy tấm nào nằm rời."
   channels:
     en: "Diamond. From this side you look through long channels with six corners. There is still no loose sheet, because bonds go across everywhere."
-    vi: "Kim cương. Từ phía này bạn nhìn xuyên qua những kênh dài có sáu góc. Vẫn không có lớp nào rời, vì ở đâu cũng có liên kết nối ngang."
+    vi: "Kim cương. Từ phía này bạn nhìn xuyên qua những kênh dài có sáu góc. Vẫn không có tấm nào rời, vì ở đâu cũng có liên kết nối ngang."
   sheets:
     en: "Graphite, seen from the side. Three flat sheets, 0.336 nm apart, and no bond goes from one to the next."
-    vi: "Than chì, nhìn từ bên cạnh. Ba lớp phẳng, cách nhau 0,336 nm, và không có liên kết nào nối lớp này với lớp kia."
+    vi: "Than chì, nhìn từ bên cạnh. Ba tấm phẳng, cách nhau 0,336 nm, và không có liên kết nào nối tấm này với tấm kia."
   rings:
     en: "Graphite, seen from above. The rings have six corners, and each atom has three partners in its own sheet."
-    vi: "Than chì, nhìn từ trên xuống. Các vòng có sáu góc, và mỗi nguyên tử có ba nguyên tử kề trong lớp của nó."
+    vi: "Than chì, nhìn từ trên xuống. Các vòng có sáu góc, và mỗi nguyên tử có ba hàng xóm trong tấm của nó."
   slant:
     en: "Graphite. The red atom has three partners, all in its own sheet. Go down to 0 degrees and you look between the sheets."
-    vi: "Than chì. Nguyên tử đỏ có ba nguyên tử kề, đều nằm trong lớp của nó. Hãy hạ xuống 0 độ, bạn sẽ nhìn vào khe giữa các lớp."
+    vi: "Than chì. Nguyên tử đỏ có ba hàng xóm, đều nằm trong tấm của nó. Hãy hạ xuống 0 độ, bạn sẽ nhìn vào khe giữa các tấm."
 checks:
 # A second calculation: the edge of the cube from the volume of one mole, the bond of graphite as the edge over the root of 3, and its density from the volume of four atoms.
   - in: {net: 1, turn: 20, tilt: 10}

@@ -4,7 +4,7 @@ chbFigure("phone-in-layers", (function () {
   var NAMES = ["glass", "film", "screen", "frame", "board", "cell", "back"];
   var FILLS = ["#DCE8F5", "#F9DFC0", "#C7D2FE", "#9CA3AF", "#BBF7D0", "#E5E7EB", "#D1FAE5"];
   var EN = ["cover glass", "film that feels a finger", "screen with its lights", "frame", "board with chips", "cell, speaker, motor", "back"];
-  var VI = ["kính mặt trước", "màng cảm nhận ngón tay", "màn hình và đèn", "khung máy", "bo mạch và chip", "pin, loa, bộ rung", "mặt lưng"];
+  var VI = ["kính mặt trước", "màng cảm nhận ngón tay", "màn hình và đèn", "khung", "bảng mạch và chip", "pin, loa, mô tơ", "mặt lưng"];
   /* A point of a layer: a from 0 to 1 along the phone, b from 0 to 1 across it. */
   function at(a, b, y) { return [22 + 150 * a + 62 * b, y - 46 * b]; }
 
