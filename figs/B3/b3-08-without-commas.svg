@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure b3-08-without-commas from figs/B3/b3-08-without-commas.py, function without_commas; no label -->
-<metadata id="m3-figure">{"name": "b3-08-without-commas", "source": "figs/B3/b3-08-without-commas.py", "function": "without_commas", "labels": [], "sha256": "60584eac3399575bdfa3f5a59cc71163131a97546881e316e41aa14ce52fa129", "kind": "drawing", "alt": "One message of 25 letters is printed three times. The frames begin at the first, the second and the third letter. The three chains below them have no bead in common at the same place: M A L W M R L L, W P C G C A S P, G P V D A P P."}</metadata>
+<!-- figure b3-08-without-commas from figs/B3/b3-08-without-commas.py, function without_commas; fig:cdn-frames -->
+<metadata id="m3-figure">{"name": "b3-08-without-commas", "source": "figs/B3/b3-08-without-commas.py", "function": "without_commas", "labels": ["fig:cdn-frames"], "sha256": "78c2bc9605437c58d0b7e97f8467ceb592625ccfa262e9687caa35904f528127", "kind": "drawing", "alt": "One message of 25 letters is printed three times. The frames begin at the first, the second and the third letter. The three chains below them are M A L W M R L L, W P C G C A S C and G P V D A P P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

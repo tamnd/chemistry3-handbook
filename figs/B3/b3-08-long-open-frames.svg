@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.87pt" viewBox="0 0 378.1 183.87">
-<!-- figure b3-08-long-open-frames from figs/B3/b3-08-long-open-frames.py, function open_frames; no label -->
-<metadata id="m3-figure">{"name": "b3-08-long-open-frames", "source": "figs/B3/b3-08-long-open-frames.py", "function": "open_frames", "labels": [], "sha256": "8c48194e8b85d73a287f6c2faa74acdf7ba470d76e39f284ea06c063130d1576", "kind": "graph", "alt": "A curve falls from 100 percent at no word to 38 percent at 20 words, 9 percent at 50 and below 1 percent at 100. A mark stands at 110 words, the length of insulin."}</metadata>
+<!-- figure b3-08-long-open-frames from figs/B3/b3-08-long-open-frames.py, function open_frames; fig:cdn-open -->
+<metadata id="m3-figure">{"name": "b3-08-long-open-frames", "source": "figs/B3/b3-08-long-open-frames.py", "function": "open_frames", "labels": ["fig:cdn-open"], "sha256": "8c48194e8b85d73a287f6c2faa74acdf7ba470d76e39f284ea06c063130d1576", "kind": "graph", "alt": "A curve falls from 100 percent at no word to 38 percent at 20 words, 9 percent at 50 and below 1 percent at 100. A mark stands at 110 words, the length of insulin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
