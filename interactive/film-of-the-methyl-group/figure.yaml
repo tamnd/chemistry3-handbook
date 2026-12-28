@@ -14,7 +14,7 @@ inputs:
     step: 1
     start: 1
   - key: story
-    label: {en: "Story: 1 the methyl group walks, 2 the CO moves", vi: "Câu chuyện: 1 nhóm methyl đi, 2 CO dời chỗ"}
+    label: {en: "Story: 1 the methyl group walks, 2 the CO moves", vi: "Câu chuyện: 1 nhóm methyl bước đi, 2 CO di chuyển"}
     min: 1
     max: 2
     step: 1
@@ -24,34 +24,34 @@ readout:
     label: {en: "Marks left in the molecule", vi: "Số dấu còn trong phân tử"}
     digits: 0
   - key: share
-    label: {en: "Share of all molecules that look like this", vi: "Phần của mọi phân tử trông như thế này"}
+    label: {en: "Share of all molecules that look like this", vi: "Bao nhiêu phần của mọi phân tử trông như thế này"}
     unit: "%"
     digits: 0
 say:
   start:
     en: "The acetyl group stands in the middle, above the metal. One of its four neighbours is marked."
-    vi: "Nhóm acetyl đứng ở giữa, phía trên kim loại. Một trong bốn nhóm bên cạnh nó có dấu."
+    vi: "Nhóm acetyl đứng ở giữa, phía trên kim loại. Một trong bốn láng giềng của nhóm này được đánh dấu."
   hole:
     en: "One CO has left. Its place is empty, and the mark is still there."
-    vi: "Một CO đã đi. Vị trí của nó trống, và dấu vẫn còn."
+    vi: "Một CO đã ra đi. Vị trí của nó trống, và dấu vẫn còn."
   hole-mark:
     en: "The marked CO itself has left. Nothing that follows can show us where it stood."
-    vi: "Chính CO có dấu đã đi. Không gì sau đó cho ta thấy nó từng đứng ở đâu."
+    vi: "Chính CO được đánh dấu đã ra đi. Không gì sau đó cho ta thấy nó từng đứng ở đâu."
   walks:
     en: "The methyl group lets go of the carbon atom of the acetyl group and walks to the empty place."
-    vi: "Nhóm methyl rời nguyên tử carbon của nhóm acetyl và đi tới vị trí trống."
+    vi: "Nhóm methyl rời nguyên tử carbon của nhóm acetyl và bước đến vị trí trống."
   moves:
     en: "The CO of the acetyl group moves to the empty place, and the methyl group sinks down on the metal."
-    vi: "CO của nhóm acetyl dời tới vị trí trống, và nhóm methyl hạ xuống kim loại."
+    vi: "CO của nhóm acetyl di chuyển đến vị trí trống, và nhóm methyl hạ xuống kim loại."
   none:
     en: "No mark is left. Both stories give this in one case of four."
-    vi: "Không còn dấu nào. Cả hai câu chuyện đều cho kết quả này ở một trong bốn trường hợp."
+    vi: "Không còn dấu nào. Cả hai câu chuyện đều cho kết quả này trong một trên bốn trường hợp."
   cis:
     en: "The mark stands beside the methyl group: cis."
     vi: "Dấu đứng cạnh nhóm methyl: cis."
   trans:
     en: "The mark stands opposite the methyl group: trans. The other story can never give this."
-    vi: "Dấu đứng đối diện nhóm methyl: trans. Câu chuyện kia không bao giờ cho kết quả này."
+    vi: "Dấu đứng đối diện với nhóm methyl: trans. Câu chuyện kia không bao giờ cho kết quả này."
 # From the count in Python.
 checks:
   - in: {place: 1, step: 1, story: 1}

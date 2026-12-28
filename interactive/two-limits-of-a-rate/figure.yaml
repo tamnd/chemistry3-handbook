@@ -2,7 +2,7 @@
 # The still picture is figs/I3/i3-08-rate.py.
 inputs:
   - key: partner
-    label: {en: "Concentration of the partner L", vi: "Nồng độ của chất L"}
+    label: {en: "Concentration of the partner L", vi: "Nồng độ của bạn phản ứng L"}
     unit: "mol/L"
     min: 0
     max: 2
@@ -19,19 +19,19 @@ readout:
     label: {en: "Observed constant, in 0.0001 per second", vi: "Hằng số quan sát, tính bằng 0,0001 trên giây"}
     digits: 2
   - key: share
-    label: {en: "Share of the ceiling", vi: "Phần của mức trần"}
+    label: {en: "Share of the ceiling", vi: "Bao nhiêu phần của trần"}
     unit: "%"
     digits: 0
 say:
   little:
     en: "Little partner. The intermediate goes back nearly each time, and twice the partner gives nearly twice the speed."
-    vi: "Ít chất L. Chất trung gian gần như lần nào cũng quay về, và gấp đôi chất L cho tốc độ gần gấp đôi."
+    vi: "Ít L. Phức ở giữa gần như lần nào cũng quay lại, và L gấp đôi cho tốc độ gần gấp đôi."
   between:
     en: "Between the two ends. More partner helps, but less and less."
-    vi: "Ở giữa hai đầu. Thêm chất L có giúp, nhưng ngày càng ít."
+    vi: "Ở giữa hai đầu. Thêm L thì nhanh hơn, nhưng ngày càng ít."
   ceiling:
     en: "Under the ceiling. The partner waits for the first step, and more of it changes nearly nothing."
-    vi: "Sát mức trần. Chất L phải đợi bước đầu, và thêm nữa hầu như không đổi gì."
+    vi: "Sát dưới trần. L phải chờ giai đoạn đầu, và thêm L hầu như không thay đổi gì."
 # From the same formula in Python.
 checks:
   - in: {partner: 0, half: 0.2}
