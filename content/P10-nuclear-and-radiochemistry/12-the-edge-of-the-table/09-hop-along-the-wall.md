@@ -18,7 +18,19 @@ Your channel has 30 places in a row. The gas pushes to the right. An atom starts
 
 Table: The rules. One digit is one turn.
 
-::: lab lab:edg-hop-along-the-wall (Hop along the wall) {kind=activity kit=kitchen materials="paper 2 pieces"}
+::: lab lab:edg-hop-along-the-wall (Hop along the wall) {kind=home kit=kitchen materials="paper 2 pieces"}
+
+::: safety {ghs=none}
+
+Paper and a pencil are all that you use. Nothing here is radioactive, and there is no chemical, no heat and no sharp tool, so there is no pictogram.
+
+- **Eyes:** safety glasses are not needed, for nothing can splash or fly.
+- **Only paper and a pencil.** The digits are printed. No beans, beads, sweets or coins take the place of the pencil mark.
+- **Small child, animal:** no child under six and no animal is in the room. Paper and pencil do not go into a mouth.
+- **If something goes wrong:** when somebody chokes or cannot breathe, call the emergency number of your country at once. Write it here before you start: ______.
+- **Throw away:** the sheets go into the bin for waste paper.
+
+:::
 
 1. *Draw.* On each sheet draw a row of 30 boxes and number them. Write "strong" on one sheet and "weak" on the other.
 2. *Guess.* How far does an atom with a strong hold get on average? And one with a weak hold? Write both numbers down.

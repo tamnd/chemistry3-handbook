@@ -3075,7 +3075,7 @@
     vi: nguyên tố siêu nặng
   forms:
     en: [superheavy elements]
-  home: P10/12-the-edge-of-the-table
+  home: P10/12-the-edge-of-the-table/01-where-does-the-table-end
   prerequisites: [element, nuclear-reaction]
 - id: radiopharmaceutical
   term:
