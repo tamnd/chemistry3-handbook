@@ -10147,6 +10147,26 @@ entries:
     home: T4
     source: choice of this project
     note: "moles of steam for one mole of carbon in the feed, S/C. No textbook was opened for this term yet"
+  - en: fixed nitrogen
+    vi: nitơ cố định
+    home: T4
+    source: choice of this project
+    note: "nitrogen bound to another element, in a form that a plant can take up. No textbook was opened for this term yet"
+  - en: converter
+    vi: tháp tổng hợp
+    home: T4
+    source: choice of this project
+    note: "the steel tower with the catalyst in an ammonia or methanol plant, and not the catalytic converter of a car. No textbook was opened for this term yet"
+  - en: saltpetre
+    vi: diêm tiêu
+    home: T4
+    source: choice of this project
+    note: "nitrate dug from the ground; in Chile mostly sodium nitrate. No textbook was opened for this term yet"
+  - en: compressor
+    vi: máy nén
+    home: T4
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
   - en: basis of a crystal
     vi: gốc của tinh thể
     home: M2
