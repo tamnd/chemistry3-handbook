@@ -12,7 +12,7 @@ phys3: []
 cas: [7, 13]
 units: SI
 lean_lib: B2
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all fourteen chapters, the front and the back are written; no person has read the whole
 chapters:
   - 01-a-calorie-on-the-table
   - 02-free-energy-in-a-cell

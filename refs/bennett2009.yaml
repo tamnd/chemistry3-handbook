@@ -13,4 +13,5 @@ accessed: 2026-12-25
 open: true
 note: "The manuscript of the authors at PubMed Central. We read the table of concentrations and the lines on phosphate."
 uses:
+  B2/00: "The tables of structures and data at the back."
   B2/03: "ATP and ADP in the bacterium, 9.6 and 0.56 mmol/L, and the 20 mmol/L of phosphate that the paper takes from an older work."
