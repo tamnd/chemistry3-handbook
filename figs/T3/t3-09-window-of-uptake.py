@@ -19,7 +19,7 @@ def window(c):
     c.polygon([p.at(u, v) for u, v in poly], fill=tint(SMALL, 0.85), color=ASK, width=1.2, layer=FILL)
     words(c, *p.at(1.9, 420), "uptake is good", colour=ASK)
     p.bottom([-2, 0, 2, 4, 6], "how fat-loving: $K_\\mathrm{ow}$",
-             names=["0.01", "1", "100", "10,000", "$10^6$"])
+             names=["0.01", "1", "100", "10{,}000", "$10^6$"])
     p.left([0, 500, 1000], "size, daltons")
     # names of the outside regions
     words(c, *p.at(-1.1, 900), ["too fond", "of water"], colour=GREY, pos="center")
