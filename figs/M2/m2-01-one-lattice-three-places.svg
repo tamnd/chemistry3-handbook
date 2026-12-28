@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure m2-01-one-lattice-three-places from figs/M2/m2-01-one-lattice-three-places.py, function f; fig:cub-one-lattice -->
-<metadata id="m3-figure">{"name": "m2-01-one-lattice-three-places", "source": "figs/M2/m2-01-one-lattice-three-places.py", "function": "f", "labels": ["fig:cub-one-lattice"], "sha256": "0fc0396152bf61f917831af0af8439a01e2fa0e543500b99d6a925cbbf5ade0e", "kind": "crystal", "alt": "The same piece of salt three times. Fourteen dark points of a face-centred cube sit on the chloride ions in the first picture, on the sodium ions in the second one, and in the empty space between the ions in the third one. The net of the points has the same size and direction each time."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-one-lattice-three-places", "source": "figs/M2/m2-01-one-lattice-three-places.py", "function": "f", "labels": ["fig:cub-one-lattice"], "sha256": "4d16b040d1bb2a52a3244917f5cf570015abe15ce99efe0945768d34be1a57e9", "kind": "crystal", "alt": "The same piece of salt three times. Fourteen dark points of a face-centred cube sit on the chloride ions in the first picture, on the sodium ions in the second one, and in the empty space between the ions in the third one. The net of the points has the same size and direction each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

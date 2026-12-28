@@ -4,7 +4,7 @@ title: Layers on Layers
 
 From 1926 on Paul Emmett works in the Fixed Nitrogen Research Laboratory, where people make ammonia over grains of iron [@osuemmett2026]. Suppose that one iron works better than another one. Is it a better iron, or does it only have more surface? Nobody could say, because nobody had a ruler for the surface of a powder.
 
-Then he reads of somebody who let nitrogen settle on a cold metal. The curve of that man had two kinks. *Could a kink be the place where the first layer is full?* If so, one could count the molecules of one layer and lay them side by side. Emmett tells the end of this himself. The kinks were an error: they vanished when the gas was treated as a real gas and not as an ideal one. "But we concluded that the suggestion was a good one" [@osuemmett2026].
+Then Emmett sends one of his irons to A. F. Benton, who had once been his supervisor. Benton lets nitrogen settle on it in the cold, and his curve has two kinks. *Could a kink be the place where the first layer is full?* If so, one could count the molecules of one layer and lay them side by side. Emmett tells the end of this himself. The kinks were an error: they vanished when the gas was treated as a real gas and not as an ideal one. All the same, "we concluded that the suggestion was a good one" [@osuemmett2026].
 
 *One gram of a white powder has the area of a large house. Who measured it, and with which ruler?*
 

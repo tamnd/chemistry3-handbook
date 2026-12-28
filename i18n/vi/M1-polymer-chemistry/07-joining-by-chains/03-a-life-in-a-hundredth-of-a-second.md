@@ -95,7 +95,7 @@ Vì sao đường xanh lam giảm một chút? Monomer ít dần, nên trong đ�
 
 ::: check chk:rdc-which-growth (Lớn lên theo kiểu nào?)
 ::: figure fig:rdc-check-growth {fig=m1-07-check-which-growth width=0.85}
-Độ dài trung bình theo độ chuyển hoá của ba mẫu. Các đường cong là bịa ra.
+Độ dài trung bình theo độ chuyển hoá của ba mẫu. Các đường cong do chúng tôi đặt ra.
 :::
 
 1. Trong ba đường cong của @fig:rdc-check-growth, đường nào là kiểu từng bước? Đường nào là kiểu dây chuyền với những đời ngắn?

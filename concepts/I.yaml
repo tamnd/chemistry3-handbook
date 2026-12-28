@@ -470,7 +470,7 @@
     vi: phức kiểu bánh kẹp
   forms:
     en: [sandwich complexes]
-  home: I3/01-the-sandwich-that-nobody-ordered
+  home: I3/01-the-sandwich-that-nobody-ordered/02-two-drawings-three-measurements
   prerequisites: [coordination-complex, pi-bond]
 - id: electron-count
   term:

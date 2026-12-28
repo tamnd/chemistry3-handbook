@@ -1,0 +1,7 @@
+"temperature / K": "nhiệt độ, K"
+"$B(T)$ / (cm³/mol)": "$B(T)$, cm³/mol"
+"cold end: depth and width apart": "đầu lạnh: tách độ sâu và bề rộng"
+"zero: depth, for a known width": "chỗ bằng không: độ sâu, khi biết bề rộng"
+"hot end: size": "đầu nóng: kích thước"
+"line: well with 0.307 nm, 1.70 and 93 K": "đường: 0,307 nm; 1,70 và 93 K"
+"The nine measured dots of argon from 100 to 700 kelvin. A line for the valley with straight walls goes through all of them. Three marks say what each part of the curve tells: the cold end depth and width, the zero the depth, the hot end the size.": "Chín chấm đo được của argon từ 100 đến 700 kelvin. Đường của thung lũng vách thẳng đi qua tất cả. Ba dấu cho biết mỗi phần của đường cong kể điều gì: đầu lạnh kể độ sâu và bề rộng, chỗ bằng không kể độ sâu, đầu nóng kể kích thước."

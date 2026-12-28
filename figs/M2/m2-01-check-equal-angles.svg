@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.27pt" height="100.36pt" viewBox="0 0 353.27 100.36">
 <!-- figure m2-01-check-equal-angles from figs/M2/m2-01-check-equal-angles.py, function f; fig:cub-check-angles -->
-<metadata id="m3-figure">{"name": "m2-01-check-equal-angles", "source": "figs/M2/m2-01-check-equal-angles.py", "function": "f", "labels": ["fig:cub-check-angles"], "sha256": "15935bc6dc511173e51edccdc89ac13cbf4208dcfef1516a95927cda893566af", "kind": "drawing", "alt": "Four outlines A, B, C and D with four sides. The angles are 75 and 105 degrees in A and in C, 90 degrees in B, and 60 and 120 degrees in D. A and C have sides of different length."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-check-equal-angles", "source": "figs/M2/m2-01-check-equal-angles.py", "function": "f", "labels": ["fig:cub-check-angles"], "sha256": "e35398e91df300c1d4379f1272605771877f0e251b9b9ef0ec637ecffd5cbc71", "kind": "drawing", "alt": "Four outlines A, B, C and D with four sides. The angles are 75 and 105 degrees in A and in C, 90 degrees in B, and 60 and 120 degrees in D. A and C have sides of different length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,7 +4,7 @@ title: A pencil line that conducts
 
 **Not yet tested by a person.** We estimated what you should find, and no person has done this lab yet.
 
-In a sheet of graphite the full band and the empty band just touch (@sec:rtb-reading has the picture for silicon, where they do not). So graphite has no gap to speak of, and it conducts, though a thousand times worse than a metal. A pencil line is a layer of graphite flakes, mixed with clay. Does the current find its way from flake to flake?
+In a sheet of graphite the full band and the empty band just touch (@sec:rtb-reading has the picture for silicon, where they do not). So graphite has no gap to speak of, and it conducts. Along its sheets it is about 260 times worse than silver, and across them it is much worse still (@fig:mse-powers). A pencil line is a layer of graphite flakes, mixed with clay. Does the current find its way from flake to flake?
 
 ::: lab lab:mse-pencil-line (A pencil line that conducts) {kind=activity materials="paper 2 pieces, pencil-lead 1 piece, aluminium-foil 1 piece, multimeter 1 piece" kit=kitchen,electric adult=true}
 

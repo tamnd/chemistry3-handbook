@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m2-12-check-allowed from figs/M2/m2-12-check-allowed.py, function allowed; fig:mks-check-allowed -->
-<metadata id="m3-figure">{"name": "m2-12-check-allowed", "source": "figs/M2/m2-12-check-allowed.py", "function": "allowed", "labels": ["fig:mks-check-allowed"], "sha256": "20f8d2ec3ff9919c386e9b59993d840e5b7e8ae81510285c9575431fa2e4cd11", "kind": "drawing", "alt": "Three rows with Gibbs energies of formation in kilojoules per mole. MgO, minus 569.3, and SiO2, minus 856.3, could give MgSiO3, minus 1458.3. Al2O3, minus 1582.3, and SiO2, minus 856.3, could give Al2SiO5, minus 2443.1. CaCO3, minus 1128.5, and SiO2, minus 856.3, could give CaSiO3, minus 1549.0, and CO2, minus 394.4."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-check-allowed", "source": "figs/M2/m2-12-check-allowed.py", "function": "allowed", "labels": ["fig:mks-check-allowed"], "sha256": "6eb3334e6a2fc2e165c7a7a4c3239ec8b48d24f7d59666aadb9f3d613173e366", "kind": "drawing", "alt": "Three rows with Gibbs energies of formation in kilojoules per mole. MgO, minus 569.3, and SiO2, minus 856.3, could give MgSiO3, minus 1458.3. Al2O3, minus 1582.3, and SiO2, minus 856.3, could give Al2SiO5, minus 2443.1. CaCO3, minus 1128.5, and SiO2, minus 856.3, could give CaSiO3, minus 1549.0, and CO2, minus 394.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

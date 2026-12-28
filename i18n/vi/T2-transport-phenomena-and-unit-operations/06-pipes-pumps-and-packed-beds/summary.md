@@ -44,7 +44,7 @@ Năm con số nên nhớ:
 | $\Delta p = f(L/d)\rho\bar u^2/2$ | ma sát của một ống | @eq:pum-friction |
 | $k_\mathrm{s}$ | độ cao của các gờ trên thành ống | @eq:pum-rough |
 | $H = z + C\dot V^2$ | điều mà ống đòi | @eq:pum-system |
-| $n$ | tốc độ của bánh xe, tính theo phần | @sec:pum-valve-or-slower |
+| $n$ | tốc độ của bánh xe chia cho tốc độ đầy đủ | @sec:pum-valve-or-slower |
 | $p_\mathrm{vap}$ | áp suất hơi của chất lỏng | @eq:pum-suction |
 | $\varepsilon$ | phần thể tích trống trong tầng hạt | @def:pum-packed-bed |
 | $u_0$ | tốc độ như khi bình rỗng | @sec:pum-crooked-pipes |

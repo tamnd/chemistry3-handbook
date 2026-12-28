@@ -64,7 +64,7 @@ The number of ways for square sheets with joined edges, counted in full. The las
 
 ::: example ex:lef-sheets (Ways for each molecule)
 A sheet with 16 molecules has 2970 ways. For each molecule this is the number $w$ with $w^{16} = 2970$:
-$$ w = 2970^{1/16} = \mathrm{e}^{(\ln 2970)/16} = \mathrm{e}^{0.4998} = 1.648. $$
+$$ w = 2970^{1/16} = \mathrm{e}^{(\ln 2970)/16} = \mathrm{e}^{\qty{0.4998}{}} = \qty{1.648}{}. $$
 For sheets of 4, 9, 16, 25 and 36 molecules it is 2.060, 1.742, 1.648, 1.608 and 1.587.
 
 *Look back.* The numbers fall, and they fall more and more slowly. A small sheet with joined edges has short rings that no large sheet has, and these make its number too large.
@@ -74,7 +74,7 @@ Where do they go? In 1967 Elliott Lieb found the number for a sheet without end.
 
 ::: law law:lef-flat-ice (Lieb's number) {lean="none: cited from the paper of 1967 and not proved here"}
 A flat square sheet of ice without end has, for each molecule,
-$$ w = \left(\frac{4}{3}\right)^{3/2} = 1.5396 $$ {#eq:lef-lieb}
+$$ w = \left(\frac{4}{3}\right)^{3/2} = \qty{1.5396}{} $$ {#eq:lef-lieb}
 ways [@lieb1967]. This is exact for the model with its two rules.
 :::
 
@@ -84,7 +84,7 @@ The ways for each molecule in sheets of 4 to 36 molecules. The upper line is Lie
 
 ::: example ex:lef-flat-entropy (How good is the short count?)
 For a mole of flat ice
-$$ R\ln1.5396 = \qty{3.59}{J/(K mol)}, \qquad R\ln1.5 = \qty{3.37}{J/(K mol)}. $$
+$$ R\ln\qty{1.5396}{} = \qty{3.59}{J/(K mol)}, \qquad R\ln\qty{1.5}{} = \qty{3.37}{J/(K mol)}. $$
 The short count has 2.6 % too few ways for each molecule, and 0.22 J/(K mol) too little entropy.
 
 *Look back.* This is what we could not know before: the size of the fault. It is as large as the doubt of the measurements. With a flat crystal of this kind a good laboratory could barely see that Pauling's count is not exact.

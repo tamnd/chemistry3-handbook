@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.41pt" height="218.23pt" viewBox="0 0 386.41 218.23">
 <!-- figure e2-13-problem-two-labs from figs/E2/e2-13-rest.py, function two_labs; fig:trc-problem-two-labs -->
-<metadata id="m3-figure">{"name": "e2-13-problem-two-labs", "source": "figs/E2/e2-13-rest.py", "function": "two_labs", "labels": ["fig:trc-problem-two-labs"], "sha256": "6a7a3f33b8074981e222052dd7589ec5cf94687429d5da83df765d6ac5497394", "kind": "graph", "sidecar": "a5e4c9321db0fc2b8afa55fe228975028d19daa16776204e52b4d85bcae28e5f", "alt": "Six bottles, two results for each, in micrograms per litre. Laboratory one: 0.8, 2.4, below 0.5, 1.6, 0.6 and 3.8, with uncertainties of 0.1 to 0.4. Laboratory two: below 1, 2.9, below 1, below 1, 1.4 and 3.5, with uncertainties of 0.2 to 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-problem-two-labs", "source": "figs/E2/e2-13-rest.py", "function": "two_labs", "labels": ["fig:trc-problem-two-labs"], "sha256": "6a7a3f33b8074981e222052dd7589ec5cf94687429d5da83df765d6ac5497394", "kind": "graph", "sidecar": "95a94c1ce5a951351ede0670cbf0209688fb2e31615e62b11b9d34853efc1d23", "alt": "Six bottles, two results for each, in micrograms per litre. Laboratory one: 0.8, 2.4, below 0.5, 1.6, 0.6 and 3.8, with uncertainties of 0.1 to 0.4. Laboratory two: below 1, 2.9, below 1, below 1, 1.4 and 3.5, with uncertainties of 0.2 to 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

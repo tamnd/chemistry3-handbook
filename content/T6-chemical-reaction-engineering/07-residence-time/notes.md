@@ -6,7 +6,7 @@ title: Notes
 
 The pulse in the tables of the second and the third section is invented, and so are the pool, the museum, the towns and the ponds. All other curves without a name follow from the formulas of the chapter, and programs computed them.
 
-The four tests of the data lab are real. We took the files of the authors, which are free under an open licence [@bangertdata2026], and reckoned the shares, means and spreads again from all readings. With the zero of the authors our means agree with those in their own sheets. The other zero is ours. The thought that a wrong flow explains test 1.1, and that heavy brine lay on the floor in others, is ours as well.
+The four tests of the data lab are real. We took the files of the authors, which are free under an open licence [@bangertdata2026], and reckoned the shares, means and spreads again from all readings. With the zero of the authors our means agree with those in their own sheets. The other zero is ours. The thought that a wrong flow explains test 1.1, and that heavy brine sank in the others, is ours as well.
 
 Nobody has done the two labs with the cups. The numbers beside them come from the model with perfect stirring.
 

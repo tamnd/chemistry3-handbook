@@ -33,7 +33,7 @@ Hãy dịch sang thứ tiếng kia. Mỗi lần, hãy nói từ nào đã đổi
 :::
 
 ::: exercise exr:phg-magnesium (Kim loại nặng thêm nhiều nhất) {level=1 kind=computation}
-Năm 1750 chưa ai nhìn thấy kim loại magnesium. Nhưng chúng ta vẫn làm được phép tính của nó.
+Năm 1750 chưa ai nhìn thấy kim loại magnesium (magie). Nhưng chúng ta vẫn làm được phép tính của nó.
 
 1. Từ 10,0 g magnesium có bao nhiêu gam $\ce{MgO}$ sinh ra?
 2. Phần tăng trọn vẹn là bao nhiêu phần trăm?
@@ -110,7 +110,7 @@ Boyle nhận được một thứ kim loại từ Đông Ấn, gọi là *Tutena
 Giả sử một trang web in những lời mà bạn đã biết từ @sec:phg-lomonosov, rồi viết tiếp: "Vậy Lomonosov đã tìm ra sự bảo toàn khối lượng trước Lavoisier."
 
 1. Hãy lần ngược theo những lời ấy. Chúng đã qua tay bao nhiêu người trước khi đến chương này? Bạn biết những chặng nào, và không biết những chặng nào?
-2. Lời ấy nói: "khối lượng của kim loại đã đốt vẫn như cũ". Điều này đúng với kim loại, hay với một thứ khác? Bạn sẽ hỏi người dịch điều gì?
+2. Lời ấy nói: "khối lượng của kim loại đã cháy vẫn như cũ". Điều này đúng với kim loại, hay với một thứ khác? Bạn sẽ hỏi người dịch điều gì?
 3. Bạn cần thấy gì để tin *kết quả*, và thấy gì để tin *ngày tháng*?
 4. Giả sử tất cả đều đúng. Câu nào về Lavoisier trở thành sai, và câu nào vẫn đúng?
 5. Hãy viết hai câu công bằng với cả hai người.

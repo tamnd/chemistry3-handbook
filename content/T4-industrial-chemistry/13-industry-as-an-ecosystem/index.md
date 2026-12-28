@@ -45,11 +45,11 @@ The answers are these. In question 1 the steam gives 2257 MJ and the water about
 
 > **Charge counts.** In a cell the mass that forms goes with the charge that has passed, and the voltage decides how much energy each piece of this charge costs. So a cell is a machine that turns kilowatt hours into tonnes.
 
-> **The box of one tonne.** Since Chapter 3 each chapter has filled a box with the title "One tonne of". It has the raw materials, the heat and the carbon dioxide of one tonne. Have the boxes at hand. The third section and the last lab put them side by side.
+> **The box of one tonne.** Since Chapter 3 most chapters have counted what one tonne of their product takes and what comes out with it: raw materials, heat and carbon dioxide. @sec:t4-boxes puts them side by side. Have it at hand. The third section and the last lab use it.
 
 ## Where this chapter stands
 
-Volume T1 drew a line around one plant and counted what crosses it. The chapters before this one did so for one product after another. Now the line gets wider, until a town fits into it. How the pipes and exchangers are built belongs to Volume T2, how the best use of heat in one plant is found to Volume T8, how carbon dioxide is caught to Volume T20, and what it does in the air to Volume E7. The next chapter asks what the same closeness means when something leaks.
+Volume T1 drew a line around one plant and counted what crosses it. The chapters before this one did so for one product after another. Now the line gets wider, until a town fits into it. How the pipes and exchangers are built belongs to Volume T2, how the best use of heat in one plant is found to Volume T8, how carbon dioxide is caught to Volume T21, and what it does in the air to Volume E5. The next chapter asks what the same closeness means when something leaks.
 
 ## Predict
 

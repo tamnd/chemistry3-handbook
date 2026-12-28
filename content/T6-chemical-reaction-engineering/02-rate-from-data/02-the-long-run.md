@@ -51,7 +51,7 @@ The students go back and let the flask stand. At 50, 75, 100, 150 and 200 minute
 
 Now there is no doubt. The best first-order curve misses the fourteen readings by 0.066 mol/L in the mean. That is nearly seven times the error of a reading. The second-order curve misses them by 0.010, and this is as good as the readings allow. The law is second-order. This is also the law with which we made the table.
 
-What has changed? Not the care, and not the instrument. The run went from a third of A to four fifths of it.
+What has changed? Not the care, and not the instrument. At the end of the first run a third of A had reacted. Now it is four fifths.
 
 ::: figure fig:rfd-how-far-to-run {fig=t6-02-how-far-to-run width=1}
 We computed 20,000 tables of eight readings for each point, all with the second-order law and with 1 percent of error. The height is the share of the tables that the wrong, first-order law fits better.

@@ -9,7 +9,7 @@ A tower that is twice as high costs money once. Vapour costs money every hour, f
 At the top of our column $R + 1$ moles of vapour must arrive for each mole of product. If the feed is boiling liquid, all this vapour comes from the boiler. Each mole takes the heat of boiling with it. For benzene this heat is 30.7 kJ/mol and for toluene 33.2 kJ/mol, each at its own boiling point [@nistbenzene2026; @nisttoluene2026]. The mean is 32 kJ/mol. That the two are nearly alike is what makes the flows the same on all floors.
 
 For one mole of feed we get half a mole of product. So the boiler gives
-$$ 0.50\times2.65\times32 = 42 \text{ kJ} $$
+$$ \qty{0.50}{}\times\qty{2.65}{}\times32 = 42 \text{ kJ} $$
 for each mole of feed. And where does this heat go? Follow it in @fig:dst-heat-in-heat-out. The vapour carries it up, floor by floor, and in the condenser it goes into the cooling water. The products leave as liquids, as the feed came in. So nearly all the heat that goes in at the bottom comes out at the top.
 
 ::: figure fig:dst-heat-in-heat-out {fig=t2-09-heat-in-heat-out width=1}

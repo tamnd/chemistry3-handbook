@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure m2-03-radius-to-density from figs/M2/m2-03-metals.py, function density; fig:ccp-radius-to-density -->
-<metadata id="m3-figure">{"name": "m2-03-radius-to-density", "source": "figs/M2/m2-03-metals.py", "function": "density", "labels": ["fig:ccp-radius-to-density"], "sha256": "1628f7fb956389d121c318700b74f3f68e22207f84928e88d2e08607ad1e47fe", "kind": "graph", "alt": "A plot with logarithmic axes from 1.5 to 25 grams per cubic centimetre: computed density to the right, density of a table upwards. Twenty-three points lie on the diagonal line, from magnesium and aluminium at the lower left to osmium and iridium at the upper right."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-radius-to-density", "source": "figs/M2/m2-03-metals.py", "function": "density", "labels": ["fig:ccp-radius-to-density"], "sha256": "9e10b2572e1a6b1fd186ba3d14dfb7e3a3f68cd81d8998ca55402b5e72d7dd91", "kind": "graph", "alt": "A plot with logarithmic axes from 1.5 to 25 grams per cubic centimetre: computed density to the right, density of a table upwards. Twenty-three points lie on the diagonal line, from magnesium and aluminium at the lower left to osmium and iridium at the upper right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

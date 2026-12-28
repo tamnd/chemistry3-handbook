@@ -9,4 +9,5 @@ open: true
 note: "The Shomate equation of the heat capacity from 298 to 1300 K. The year is the year of reading."
 uses:
   T4/03: "How the heat capacity of carbon monoxide grows with the temperature."
+  T4/99: "How the heat capacity of carbon monoxide grows with the temperature, for the tables."
   T6/04: "The heat capacity of carbon monoxide for the equilibrium of the shift."

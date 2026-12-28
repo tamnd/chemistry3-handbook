@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
 <!-- figure m2-03-check-which-metal from figs/M2/m2-03-metals.py, function which; fig:ccp-check-which-metal -->
-<metadata id="m3-figure">{"name": "m2-03-check-which-metal", "source": "figs/M2/m2-03-metals.py", "function": "which", "labels": ["fig:ccp-check-which-metal"], "sha256": "1628f7fb956389d121c318700b74f3f68e22207f84928e88d2e08607ad1e47fe", "kind": "drawing", "alt": "Three cards with numbers. First: edge 404.94 pm, 26.98 grams per mole, 2.70 grams per cubic centimetre. Second: 330.58 pm, 180.95 grams per mole, 16.65 grams per cubic centimetre. Third: 334.5 pm, 209 grams per mole, 9.27 grams per cubic centimetre. Below each stands: balls in the cell, with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-check-which-metal", "source": "figs/M2/m2-03-metals.py", "function": "which", "labels": ["fig:ccp-check-which-metal"], "sha256": "9e10b2572e1a6b1fd186ba3d14dfb7e3a3f68cd81d8998ca55402b5e72d7dd91", "kind": "drawing", "alt": "Three cards with numbers. First: edge 404.94 pm, 26.98 grams per mole, 2.70 grams per cubic centimetre. Second: 330.58 pm, 180.95 grams per mole, 16.65 grams per cubic centimetre. Third: 334.5 pm, 209 grams per mole, 9.27 grams per cubic centimetre. Below each stands: balls in the cell, with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

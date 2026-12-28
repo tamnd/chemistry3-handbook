@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.65pt" height="176.67pt" viewBox="0 0 366.65 176.67">
 <!-- figure m2-01-ions-on-a-face from figs/M2/m2-01-ions-on-a-face.py, function f; fig:cub-face -->
-<metadata id="m3-figure">{"name": "m2-01-ions-on-a-face", "source": "figs/M2/m2-01-ions-on-a-face.py", "function": "f", "labels": ["fig:cub-face"], "sha256": "519b184124f3614c628a757633c30f3239fcd349b4304edb6cf2f1c97229bbb0", "kind": "crystal", "alt": "Left: the face (100), a chessboard of large chloride and small sodium ions. Right: the face (111), chloride ions only, in a net of triangles with small gaps. Below stand 12.6 ions and 7.3 ions on one square nanometre, and a ruler of one nanometre."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-ions-on-a-face", "source": "figs/M2/m2-01-ions-on-a-face.py", "function": "f", "labels": ["fig:cub-face"], "sha256": "06ff4a9fedd92f8eb3cce3d5e8de1328be0eb5a51fb17a9c09d63ae9add5a0d6", "kind": "crystal", "alt": "Left: the face (100), a chessboard of large chloride and small sodium ions. Right: the face (111), chloride ions only, in a net of triangles with small gaps. Below stand 12.6 ions and 7.3 ions on one square nanometre, and a ruler of one nanometre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

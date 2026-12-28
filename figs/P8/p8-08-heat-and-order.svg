@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p8-08-heat-and-order from figs/P8/p8-08-heat-and-order.py, function heat; fig:mcl-heat-and-order -->
-<metadata id="m3-figure">{"name": "p8-08-heat-and-order", "source": "figs/P8/p8-08-heat-and-order.py", "function": "heat", "labels": ["fig:mcl-heat-and-order"], "sha256": "7f79fcd90af5297f03da055fba0a1ad7cf5d910df49242c296b319e211847ee5", "kind": "graph", "alt": "Bars for three temperatures, in kilojoules per mole. At 10 degrees Celsius: sum minus 35, heat plus 7, order minus 42. At 25 degrees: minus 37, zero and minus 37. At 50 degrees: minus 40, minus 13 and minus 27."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-heat-and-order", "source": "figs/P8/p8-08-heat-and-order.py", "function": "heat", "labels": ["fig:mcl-heat-and-order"], "sha256": "f8c621d2af17f88257077e3737415cd95bdad84515e23f73f6fc8afc26479506", "kind": "graph", "alt": "Bars for three temperatures, in kilojoules per mole. At 10 degrees Celsius: sum minus 35, heat plus 7, order minus 42. At 25 degrees: minus 37, zero and minus 37. At 50 degrees: minus 40, minus 13 and minus 27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

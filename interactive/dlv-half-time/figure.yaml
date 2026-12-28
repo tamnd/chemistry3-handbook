@@ -1,0 +1,46 @@
+# P8, chapter 11. Equal grains that meet by their dance, N/N0 = 1/(1 + t/half) with half = 2W/(K N0) and K = 8kT/(3 eta) in water at 25 °C. The still picture is figs/P8/p8-11-half-time.py.
+inputs:
+  - key: w
+    label: {en: "Stability ratio in steps of ten (0 is 1, 3 is 1000)", vi: "Tỉ số bền theo bậc mười (0 là 1, 3 là 1000)"}
+    min: 0
+    max: 8
+    step: 0.5
+    start: 3
+  - key: n
+    label: {en: "Grains in a cubic metre, in steps of ten (16 is ten million billion)", vi: "Số hạt trong một mét khối, theo bậc mười (16 là mười triệu tỉ)"}
+    min: 14
+    max: 18
+    step: 0.5
+    start: 16
+readout:
+  - key: ratio
+    label: {en: "Stability ratio", vi: "Tỉ số bền"}
+    digits: 0
+  - key: h
+    label: {en: "Time until half of the pieces are left", vi: "Thời gian đến khi còn một nửa số mảnh"}
+    unit: "h"
+    digits: 3
+say:
+  soon:
+    en: "Half of the pieces are gone within the hour. You can stand beside the glass and watch it clear."
+    vi: "Trong vòng một giờ đã mất một nửa số mảnh. Bạn có thể đứng cạnh cốc nước và nhìn nó trong dần."
+  days:
+    en: "This takes hours or days. A river does not wait so long, but a pond does."
+    vi: "Việc này mất vài giờ hoặc vài ngày. Dòng sông không chờ lâu như thế, nhưng ao hồ thì có."
+  long:
+    en: "This takes months or longer. One calls such a mixture stable, though it is only slow."
+    vi: "Việc này mất nhiều tháng hoặc lâu hơn. Người ta gọi hỗn hợp như thế là bền, dù nó chỉ chậm mà thôi."
+# computed again in Python
+checks:
+  - in: {w: 0, n: 16}
+    out: {ratio: 1.0, h: 0.004504334898034775, say: soon}
+  - in: {w: 3, n: 16}
+    out: {ratio: 1000.0, h: 4.5043348980347755, say: days}
+  - in: {w: 8, n: 16}
+    out: {ratio: 100000000.0, h: 450433.48980347754, say: long}
+  - in: {w: 0, n: 18}
+    out: {ratio: 1.0, h: 4.5043348980347755e-05, say: soon}
+  - in: {w: 4, n: 14}
+    out: {ratio: 10000.0, h: 4504.3348980347755, say: long}
+  - in: {w: 2, n: 17}
+    out: {ratio: 100.0, h: 0.04504334898034776, say: soon}

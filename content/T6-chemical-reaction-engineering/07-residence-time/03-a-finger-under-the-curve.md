@@ -94,7 +94,7 @@ At the end of a test one gets bored. The colour is nearly gone, and it is time f
 With 95 percent of the salt in the notebook, the mean is still 16 percent too small. The missing twentieth is just the part with the longest times. For the spread it is worse, because there the times are squared. So plan a test for five space times. And if you do cut the tail, write down where.
 
 ::: pitfall pit:rtd-zero-of-the-probe (A zero that is not zero)
-A probe that shows a little salt in clear water adds a strip under the whole record. The strip is thin, but it is as long as the test, and its far end counts most. Measure clear water before *and* after the test. In a real record that we reckoned again, the choice of the zero moved the mean by a quarter (@sec:rtd-sheffield).
+A probe that shows a little salt in clear water adds a strip under the whole record. The strip is thin, but it is as long as the test, and its far end counts most. Measure clear water before *and* after the test. In a real record that we reckoned again, the choice of the zero moved the mean by a fifth (@sec:rtd-sheffield).
 :::
 
 ::: figure fig:rtd-check-is-it-all-there {fig=t6-07-check-is-it-all-there width=1}

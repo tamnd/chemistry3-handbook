@@ -103,7 +103,7 @@ Cho phần tự kiểm tra: một đám mây tròn, một đám mây p và một
 
 ::: check chk:oct-shapes
 1. Ba đám mây trong @fig:oct-check-kind thuộc về những hàng nào của hình bát diện? Hãy cho mỗi hàng chữ g hoặc u nhỏ của nó.
-2. Phép quay một phần tư vòng quanh trục $z$ biến $yz$ thành gì? Còn phép nửa vòng quanh cũng trục ấy thì sao?
+2. Phép quay một phần tư vòng quanh trục $z$ biến $yz$ thành gì? Còn phép nửa vòng quanh chính trục ấy thì sao?
 3. Một người bạn nói: "Phép quay 120° đưa $z^2$ thành $x^2$, mà $x^2$ không phải là orbital d. Vậy phép quay này không được phép." Bạn trả lời thế nào?
 4. Một nguyên tử nằm giữa các láng giềng có đối xứng của hình bát diện, và có người đo được ba năng lượng khác nhau cho các electron d của nó. Bạn nghi ngờ điều gì?
 :::

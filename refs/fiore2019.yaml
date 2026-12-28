@@ -12,3 +12,4 @@ open: true
 note: "Open, CC BY. Read in part: Table 1 and the methods for gluten. The numbers are in data/E3/gluten-of-wheat."
 uses:
   E3/04: "Protein, wet gluten and dry gluten of 32 wheats."
+  E3/00: "The credit page: the data of a figure."

@@ -44,7 +44,7 @@ Compare. In question 1 the flux is 0.08 mol in each second for each square metre
 
 > **Resistances in a row.** When the same flow passes two layers one after the other, their resistances add (@thm:cdc-series). You know this from heat in a wall.
 
-> **Inside the grain.** In Chapter 9 molecules wander through the pores of a grain. The effectiveness factor $\eta_\mathrm{eff}$ is the share of the work that the grain does, compared with one that has the concentration of the surface everywhere.
+> **Inside the grain.** In Chapter 9 molecules wander through the pores of a grain. The effectiveness factor $\eta_\mathrm{eff}$ is the share of the work that the grain does, compared with one that has the concentration of the surface everywhere (@def:pel-effectiveness-factor).
 
 ## Where this chapter stands
 

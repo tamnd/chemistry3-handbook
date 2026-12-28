@@ -77,6 +77,6 @@ Chuyện gì đã xảy ra khi hai phối tử bỏ đi? Bốn mươi tám phép
 ::: check chk:oct-four
 1. Vì sao trong hình tứ diện không orbital d nào có chữ g nhỏ?
 2. Bốn phối tử rời khỏi một hình bát diện, còn hai phối tử trên $z$ ở lại. Năm orbital d có những độ mạnh nào? Bạn thấy bao nhiêu mức?
-3. Trong hình tứ diện, một orbital p của kim loại có gặp được cũng tổ hợp phối tử mà $xy$ gặp không?
+3. Trong hình tứ diện, một orbital p của kim loại có gặp được chính tổ hợp phối tử mà $xy$ gặp không?
 4. Một phức chất có sáu phối tử có khoảng cách $\qty{9000}{cm^-1}$. Bạn dự đoán gì cho bốn phối tử cùng loại trong hình tứ diện, và vì sao đó chỉ là một ước đoán đầu tiên?
 :::

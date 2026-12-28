@@ -36,7 +36,7 @@ In daily English "taste" means the whole, and in this chapter it means the part 
 
 ## Where it goes
 
-Chapter 4 has the proteins that lose their shape, and Chapter 5 the browning that makes many of these odorants. Chapter 10 has the drops of fat that hold them. Chapter 12 has the smells that microbes make, and Chapter 13 the sweeteners. The two hands of carvone are at home in F7 (@def:mir-enantiomers), and Henry's law is in E2 (@law:mvl-henry).
+Chapter 4 has the proteins that lose their shape, and Chapter 5 the browning that makes many of these odorants. Chapter 10 has the drops of fat that hold them. Chapter 12 has the smells that microbes make, and Chapter 13 the sweeteners. The two hands of a molecule like carvone are at home in O1 (@def:mir-enantiomers), and Henry's law is in E2 (@law:mvl-henry).
 
 ## Talk about it
 
