@@ -1,14 +1,19 @@
-/* I2, chapter 1: one cobalt atom in the crystal of [Co(NH3)6]Cl3 and what stands round it, from the record 2106540. The reader turns
+/* I2, chapter 1: one cobalt atom in the crystal of [Co(NH3)6]Cl3 and what stands round it. The distances are from the record 2106540, the
+   directions are ideal. The reader turns
    the crystal and lets a sphere grow round the cobalt. See figure.yaml. */
 chbFigure("luteo-in-space", (function () {
   var S = chbSpace, W = 440, H = 330, CX = 220, CY = 165, SCALE = 25;      // pixels for one angstrom
   var CO = ["#CBD2DA", "#1F2328"];
-  // places round the cobalt atom Co4 in angstroms; for each one the opposite place is an atom too
-  var HALF = [["N", 0, 1.955, 0], ["N", 1.139, 0, 1.594], ["N", 1.599, 0, -1.172],
-    ["Cl", 4.254, 0, 0.718], ["Cl", 0.686, 0, -4.381], ["Cl", 1.993, -2.916, 2.960], ["Cl", 1.993, 2.916, 2.960],
-    ["Cl", 2.309, -3.666, -1.585], ["Cl", 2.309, 3.666, -1.585]];
+  // Three axes at right angles, one upright. A nitrogen stands on an axis, a chlorine half way between two axes, each at its measured
+  // distance in angstroms; for each one the opposite place is an atom too.
+  var UP = [0, 1, 0], IN = [0.59, 0, 0.8074], OUT = [0.8074, 0, -0.59];
+  var HALF = [["N", 1.955, UP], ["N", 1.959, IN], ["N", 1.983, OUT], ["Cl", 4.314, IN, OUT, 1], ["Cl", 4.435, OUT, IN, -1],
+    ["Cl", 4.608, IN, UP, -1], ["Cl", 4.608, IN, UP, 1], ["Cl", 4.613, OUT, UP, -1], ["Cl", 4.613, OUT, UP, 1]];
   var ATOMS = [];
-  HALF.forEach(function (a) { ATOMS.push(a, [a[0], -a[1], -a[2], -a[3]]); });
+  HALF.forEach(function (h) {
+    var w = [0, 1, 2].map(function (k) { return h[2][k] + (h[3] ? h[4] * h[3][k] : 0); }), n = h[1] / Math.sqrt(w[0] * w[0] + w[1] * w[1] + w[2] * w[2]);
+    ATOMS.push([h[0], n * w[0], n * w[1], n * w[2]], [h[0], -n * w[0], -n * w[1], -n * w[2]]);
+  });
 
   function far(a) { return 100 * Math.sqrt(a[1] * a[1] + a[2] * a[2] + a[3] * a[3]); }      // in picometres
 

@@ -1,0 +1,16 @@
+key: lizhang2024
+type: article
+authors: [Sheng Li, Zhong Zhang]
+title: "Prospects for direct air capture"
+journal: The Innovation Energy
+year: 2024
+volume: 1
+issue: 1
+pages: "100010"
+doi: 10.59717/j.xinn-energy.2024.100010
+url: https://doi.org/10.59717/j.xinn-energy.2024.100010
+accessed: 2026-12-26
+open: true
+note: "Licence CC BY-NC-ND 4.0. Only numbers are taken. Heat and electricity for a tonne of carbon dioxide, from air with solids 1400 to 2780 and 218 to 694 kWh, and from the gas of a coal power plant 600 to 620 and 150 to 200 kWh."
+uses:
+  T2/12: "What it takes to catch carbon dioxide from air and from a chimney."

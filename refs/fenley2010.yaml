@@ -1,0 +1,14 @@
+key: fenley2010
+type: article
+authors: ["Andrew T. Fenley", "David A. Adams", "Alexey V. Onufriev"]
+title: "Charge State of the Globular Histone Core Controls Stability of the Nucleosome"
+journal: "Biophysical Journal"
+volume: "99"
+issue: "5"
+year: 2010
+pages: "1577-1585"
+doi: 10.1016/j.bpj.2010.06.046
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "A computed strength of the bead, and which plus charges count most."

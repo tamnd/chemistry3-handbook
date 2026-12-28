@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-12-arrows-on-our-gene from figs/B3/b3-12-arrows-on-our-gene.py, function arrows; fig:pcr-arrows-on-gene -->
-<metadata id="m3-figure">{"name": "b3-12-arrows-on-our-gene", "source": "figs/B3/b3-12-arrows-on-our-gene.py", "function": "arrows", "labels": ["fig:pcr-arrows-on-gene"], "sha256": "9e92c4b30e57637692bd07e2955d3be298860737c8959ea4c74a5167951967f8", "kind": "graph", "alt": "Two lines to the same scale. Above the gene of 1431 letters with three exons and two introns; a red arrow at letter 307 points to the right, a blue one at letter 1330 points to the left, and 1024 pairs lie between their outer ends. Below the message of 465 letters without introns; the same two arrows enclose 237 pairs."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-arrows-on-our-gene", "source": "figs/B3/b3-12-arrows-on-our-gene.py", "function": "arrows", "labels": ["fig:pcr-arrows-on-gene"], "sha256": "daa91b19296981502242348c4ed62ee7c011624076252b18dfc3af78434a8f8f", "kind": "graph", "alt": "Two lines to the same scale. Above the gene of 1431 letters with three exons and two introns; a red arrow at letter 307 points to the right, a blue one at letter 1330 points to the left, and 1024 pairs lie between their outer ends. Below the message of 465 letters without introns; the same two arrows enclose 237 pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

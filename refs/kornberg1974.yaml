@@ -1,0 +1,14 @@
+key: kornberg1974
+type: article
+authors: ["Roger D. Kornberg"]
+title: "Chromatin Structure: A Repeating Unit of Histones and DNA"
+journal: "Science"
+volume: "184"
+issue: "4139"
+year: 1974
+pages: "868-871"
+doi: 10.1126/science.184.4139.868
+open: false
+note: "Only the title and the place were read, not the article."
+uses:
+  B3/03: "The idea of a repeating unit of histones and DNA."

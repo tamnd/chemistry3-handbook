@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure b3-12-check-three-cycles from figs/B3/b3-12-check-three-cycles.py, function check_three; fig:pcr-check-three -->
-<metadata id="m3-figure">{"name": "b3-12-check-three-cycles", "source": "figs/B3/b3-12-check-three-cycles.py", "function": "check_three", "labels": ["fig:pcr-check-three"], "sha256": "7fa704977fe032f180782fad414857782566c8150a139600043146fc06eccfd0", "kind": "graph", "alt": "Light against the cycle for three glasses A, B and C. They have the same form and the same flat end, and each is three cycles later than the one before. A dashed line crosses them at the cycles 20, 23 and 26."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-check-three-cycles", "source": "figs/B3/b3-12-check-three-cycles.py", "function": "check_three", "labels": ["fig:pcr-check-three"], "sha256": "1ec293323c472e8b1cbdcb36f22eed8a6d18c6ee83fd0513e442051e15b3626d", "kind": "graph", "alt": "Light against the cycle for three glasses A, B and C. They have the same form and the same flat end, and each is three cycles later than the one before. A dashed line crosses them at the cycles 20, 23 and 26."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

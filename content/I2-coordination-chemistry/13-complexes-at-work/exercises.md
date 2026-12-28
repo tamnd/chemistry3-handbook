@@ -92,7 +92,7 @@ Use $K_1 = 5.3 \times 10^{-3}$ for the loss of the first chloride from cisplatin
 A water with zinc(II), copper(II), cobalt(II) and nickel(II) stands at pH 2.5. There is as much oil as water, with much of extractant B in it. The half-way points are in the table of @sec:wrk-who-goes.
 
 1. Compute $D$ and the share in the oil for each metal.
-2. Between which two metals is the separation best in this one step?
+2. Between which two neighbours in the row zinc, copper, cobalt, nickel is the separation best in this one step?
 3. With extractant C the order is copper, nickel, cobalt, zinc. Why does zinc go first with B and last with C? Use the words *gap*, *water* and *ten d electrons*.
 4. Calcium has no d electrons at all. Where would you expect it with B, near zinc or near nickel, if size did not matter?
 :::

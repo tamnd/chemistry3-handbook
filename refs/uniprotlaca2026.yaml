@@ -1,0 +1,11 @@
+key: uniprotlaca2026
+type: dataset
+title: "Galactoside O-acetyltransferase, Escherichia coli (P07464)"
+publisher: "UniProt"
+year: 2026
+url: https://rest.uniprot.org/uniprotkb/P07464.txt
+accessed: 2026-12-27
+open: true
+note: "203 amino acids. CC BY 4.0."
+uses:
+  B3/10: "The length of the third gene."

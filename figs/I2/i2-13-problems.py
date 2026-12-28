@@ -181,12 +181,12 @@ def bars(c):
 
 
 @figure("i2-13-answer-lost-on-the-way", size=(FULL, 2.7), aspect="auto", kind="graph",
-        alt="Two falling curves against the half-life of the loss, from 0.1 hour to 1000 hours. The lower one is for a vessel that empties by half in 90 minutes, the upper one for 30 hours. At 10 hours "
+        alt="Two falling curves against the half-life of the loss, from 0.1 hour to 10,000 hours. The lower one is for a vessel that empties by half in 90 minutes, the upper one for 30 hours. At 10 hours "
             "they stand at 13 and 75 per cent, at 240 hours at 0.6 and 11 per cent.")
 def lost(c):
     page(c, FULL, 2.7)
     f = Frame(c, 1.6, 1.3, 12.9, 6.1, (-1, 4), (0, 1))
-    f.axes((-1, 0, 1, 2, 3, 4), (0, 0.25, 0.5, 0.75, 1), "half-life of the loss, hours", "part that is lost", xl=["0.1", "1", "10", "100", "1000", "10,000"],
+    f.axes((-1, 0, 1, 2, 3, 4), (0, 0.25, 0.5, 0.75, 1), "half-life of the loss, hours", "part that is lost", xl=["0.1", "1", "10", "100", "1000", r"10\,000"],
            yl=[rf"{v}\,\%" for v in (0, 25, 50, 75, 100)])
     part = lambda out, u: out / (out + 10.0**u)
     for out, hue, word, u in ((1.5, IRON2, "empties by half in 90 minutes", 0.15), (30.0, CHAIN, "empties by half in 30 hours", 1.62)):

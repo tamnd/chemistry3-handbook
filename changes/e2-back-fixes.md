@@ -1,0 +1,2 @@
+- Fixed: E2 back pages, the credit of the cinnabar photograph names its maker and its licence.
+- Fixed: E2 back pages, the list of words, the open questions, the checking card and the list of symbols agree with the chapters.

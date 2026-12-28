@@ -1,5 +1,5 @@
 title: Bảng nhân
-budget: 38
+budget: 34
 concepts: [mathematical-group, subgroup, class-of-moves]
 figures:
   - f7-04-opening-mattress
@@ -40,6 +40,6 @@ sims: []
 data: []
 sources: [veith2022, poisoncontrolfirstaid2026]
 source: content/F7-symmetry-and-group-theory-in-chemistry/04-multiplication-tables/chapter.yaml
-source_hash: 79a63c74
+source_hash: e00e4676
 translator: agent:vi-2026-12
 reviewed_by: ""

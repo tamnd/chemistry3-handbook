@@ -15,13 +15,13 @@ readout:
 say:
   none:
     en: "The brick fits no bar. Every bar has a rest, the orange piece."
-    vi: "Viên gạch không khớp thanh nào. Thanh nào cũng dư một mẩu màu cam."
+    vi: "Viên gạch không vừa với thanh nào. Thanh nào cũng dư một mẩu màu cam."
   some:
     en: "Some bars light up, and others have a rest. A weight of an atom must fit all of them."
-    vi: "Vài thanh sáng lên, các thanh khác còn dư. Khối lượng nguyên tử phải khớp với mọi thanh."
+    vi: "Vài thanh sáng lên, các thanh khác còn dư. Trọng lượng nguyên tử phải vừa với mọi thanh."
   largest:
     en: "All six light up. This is the largest brick that does it. So the table gives 35.5 for the atom, or 35.5 divided by a whole number."
-    vi: "Cả sáu thanh đều sáng. Đây là viên gạch lớn nhất làm được vậy. Bảng cho nguyên tử 35,5, hoặc 35,5 chia cho một số nguyên."
+    vi: "Cả sáu thanh đều sáng. Đây là viên gạch lớn nhất làm được như vậy. Vậy cái bảng cho nguyên tử 35,5, hoặc 35,5 chia cho một số nguyên."
   half:
     en: "All six light up here too. But each bar now has an even number of bricks. Nothing in the table asks for so small a piece."
     vi: "Ở đây cả sáu thanh cũng sáng. Nhưng thanh nào cũng có số viên chẵn. Không gì trong bảng đòi một mẩu nhỏ như vậy."

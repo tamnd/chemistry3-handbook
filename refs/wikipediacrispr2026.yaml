@@ -1,0 +1,11 @@
+key: wikipediacrispr2026
+type: web
+title: "CRISPR"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/CRISPR
+accessed: 2026-12-28
+open: true
+note: "Read for one fact: pieces of the DNA of phages are stored in the DNA of bacteria."
+uses:
+  B3/05: "The one case in which the change comes from what the cell has met."

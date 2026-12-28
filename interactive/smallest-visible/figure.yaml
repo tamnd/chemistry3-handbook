@@ -1,0 +1,58 @@
+# P5, chapter 14. A line in the noise. The reader chooses the height of the line and how many measurements are averaged. The still picture is figs/P5/p5-14-smallest-visible.py.
+inputs:
+  - key: high
+    label: {en: "Height of the line", vi: "Độ cao của vạch"}
+    min: 0
+    max: 6
+    step: 0.1
+    start: 3
+  - key: times
+    label: {en: "Measurements that are averaged", vi: "Số lần đo được lấy trung bình"}
+    min: 1
+    max: 16
+    step: 1
+    start: 1
+readout:
+  - key: limit
+    label: {en: "Three times the noise", vi: "Ba lần nhiễu"}
+    unit: ""
+    digits: 2
+  - key: ratio
+    label: {en: "Line against noise", vi: "Vạch so với nhiễu"}
+    unit: ""
+    digits: 1
+  - key: found
+    label: {en: "Found in 100 tries", vi: "Thấy trong 100 lần thử"}
+    unit: ""
+    digits: 0
+say:
+  none:
+    en: "There is no line at the arrow. Would you have sworn to it?"
+    vi: "Ở chỗ mũi tên không có vạch nào. Trước đó bạn có dám chắc không?"
+  hidden:
+    en: "There is a line at the arrow, and it is nearly always lost in the noise. Whoever writes \"it is not there\" is wrong."
+    vi: "Ở chỗ mũi tên có một vạch, và nó hầu như luôn chìm trong nhiễu. Ai viết \"không có\" là viết sai."
+  often:
+    en: "Some tries find the line and others do not. At exactly three times the noise it is every second one."
+    vi: "Có lần thấy vạch, có lần không. Đúng ở mức ba lần nhiễu thì cứ hai lần thấy một."
+  sure:
+    en: "Nearly every try finds the line. A sentence like \"not found, and less than\" would now carry weight."
+    vi: "Gần như lần nào cũng thấy vạch. Lúc này câu \"không thấy, và ít hơn\" mới thật có sức nặng."
+# From a second program in Python with the normal scatter of its own library.
+checks:
+  - in: {high: 0, times: 1}
+    out: {limit: 3.0, ratio: 0.0, found: 0.134989803163, say: none}
+  - in: {high: 1.5, times: 1}
+    out: {limit: 3.0, ratio: 1.5, found: 6.680720126886, say: hidden}
+  - in: {high: 3, times: 1}
+    out: {limit: 3.0, ratio: 3.0, found: 50.0, say: often}
+  - in: {high: 6, times: 1}
+    out: {limit: 3.0, ratio: 6.0, found: 99.865010196837, say: sure}
+  - in: {high: 1.5, times: 4}
+    out: {limit: 1.5, ratio: 3.0, found: 50.0, say: often}
+  - in: {high: 1.5, times: 16}
+    out: {limit: 0.75, ratio: 6.0, found: 99.865010196837, say: sure}
+  - in: {high: 0.5, times: 16}
+    out: {limit: 0.75, ratio: 2.0, found: 15.865525393146, say: hidden}
+  - in: {high: 3, times: 2}
+    out: {limit: 2.12132034356, ratio: 4.242640687119, found: 89.299986516879, say: often}

@@ -51,5 +51,5 @@ The salts of this chapter are photographs, spectra and numbers. You need none of
 - *The spectra of the stones* come from the Mineral Spectroscopy Server of the California Institute of Technology, licence CC BY-NC 4.0 [@rossman2025]. Before we computed a colour, we took the smallest absorbance away from the whole curve, because a polished slice also sends some light back at its faces.
 - *The spectra of cobalt(II), copper(II) and chromate* are tables of the National Bureau of Standards of 1955, in the public domain [@nbs1955]. We typed them from the pages. A program compared the two columns of each page with each other, and no person has compared our table with the pages.
 - *The gaps* are single values from the pages that are named in the data set `gaps`.
-- *The crystals* are from the Crystallography Open Database, whose records are in the public domain: aluminium oxide [@cod1000017] and beryl with chromium [@cod1539823].
+- *The crystals* are two entries of the Crystallography Open Database, aluminium oxide [@cod1000017] and beryl with chromium [@cod1539823]. Both files say that their data are in the public domain.
 - *The computed colours* use the formula of 2013 for the mean human eye [@wyman2013], and a lamp that sends the same energy at each wavelength.

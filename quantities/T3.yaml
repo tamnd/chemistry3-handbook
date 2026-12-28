@@ -117,3 +117,58 @@
   dim: 1
   unit: 1
   home: T3
+- symbol: S
+  name: what a store holds
+  dim: M
+  unit: kg
+  home: T3/01-what-went-wrong
+- symbol: a
+  name: mass that goes into a store in one year
+  dim: M
+  unit: kg
+  home: T3/01-what-went-wrong
+- symbol: k
+  name: share of a store that escapes in one year
+  dim: 1
+  unit: 1
+  home: T3/01-what-went-wrong
+- symbol: p
+  name: chance that a barrier fails in one year
+  dim: 1
+  unit: 1
+  home: T3/01-what-went-wrong
+- symbol: c
+  name: chance of a common cause in one year
+  dim: 1
+  unit: 1
+  home: T3/01-what-went-wrong
+- symbol: G
+  name: mass of vapour that enters the air of a room in one hour
+  dim: M T^-1
+  unit: kg/s
+  home: T3/02-hazard-and-exposure
+- symbol: V
+  name: volume of a room
+  dim: L^3
+  unit: m^3
+  home: T3/02-hazard-and-exposure
+- symbol: n
+  name: changes of air in one hour
+  dim: T^-1
+  unit: 1/s
+  home: T3/02-hazard-and-exposure
+- symbol: c
+  name: mass of vapour in a volume of air
+  dim: M L^-3
+  unit: kg/m^3
+  home: T3/02-hazard-and-exposure
+- symbol: p_\mathrm{vapour}
+  name: vapour pressure of a liquid
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: T3/02-hazard-and-exposure
+- symbol: p_\mathrm{air}
+  name: pressure of the air
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: T3/02-hazard-and-exposure

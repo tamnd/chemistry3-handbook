@@ -1,0 +1,12 @@
+key: owidcropyields2026
+type: web
+authors: [Hannah Ritchie, Pablo Rosado, Max Roser]
+title: "Crop Yields"
+publisher: "Our World in Data"
+year: 2022
+url: "https://ourworldindata.org/crop-yields"
+accessed: 2026-12-28
+open: true
+note: "The page and the tables of its charts for sugar cane, sugar beet and maize, 1961 to 2024. Data of the Food and Agriculture Organization and of the farm office of the United States, joined by Our World in Data. Licence CC BY 4.0."
+uses:
+  T3/07: "The yields of cane, beet and maize in the chapter and in the data lab."

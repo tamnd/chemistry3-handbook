@@ -1,0 +1,14 @@
+key: caterina1997
+type: article
+authors: [Michael J. Caterina, Mark A. Schumacher, Makoto Tominaga, Tobias A. Rosen, Jon D. Levine, David Julius]
+title: "The capsaicin receptor: a heat-activated ion channel in the pain pathway"
+journal: "Nature"
+volume: 389
+number: 6653
+year: 1997
+pages: "816-824"
+doi: 10.1038/39807
+open: false
+note: "Only the abstract was read."
+uses:
+  E3/09: "That one channel opens for capsaicin and for heat."

@@ -1,0 +1,15 @@
+key: kashiwakura2024
+type: article
+authors: [Yuichi Kashiwakura, Tomochika Sogabe, Sukritta Anantawittayanon, Takumi Mochizuki, Kiyoshi Kawai]
+title: "Water Sorption Isotherm and Critical Water Activity of Amorphous Water-Soluble Carbohydrates Characterized by the Glass Transition Temperature"
+journal: "Journal of Applied Glycoscience"
+volume: 71
+number: "1"
+pages: "15-21"
+year: 2024
+doi: 10.5458/jag.jag.jag-2023_0015
+url: https://doi.org/10.5458/jag.jag.jag-2023_0015
+open: true
+note: "Measures the water that dry sugars, maltodextrins and the soluble part of dried mango take up at 25 °C, and their glass transitions. The licence is CC BY-NC. Table 1 has the constants: maltodextrin (4.3, 9.192, 0.995), mango solute (16.1, 1.686, 0.920) and maltose, all three from earlier papers of the same group. The methods give the activities over the five salts. Read as the open full text of Europe PMC, PMC11117189, and compared again on 2026-12-28. The PDF on J-STAGE is closed to programs and was not used."
+uses:
+  E3/01: "Single constants of the sorption curves of maltodextrin, maltose and dried mango, of their glass curves, and the water activity of saturated salts."

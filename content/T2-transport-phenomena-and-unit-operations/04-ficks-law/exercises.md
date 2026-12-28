@@ -83,7 +83,7 @@ Water of 25 °C under air holds 0.27 mol/m³ of oxygen when it is full. A pond h
 :::
 
 ::: exercise exr:mfx-wet-skin {level=2 kind=estimation}
-*Which resistance?* Wet skin has 34 °C. The air at the water holds 2.08 mol/m³ of vapour, and the room of 25 °C has 0.64 mol/m³. Take a still film of 3 mm and $D = 2.5\times10^{-5}$ m²/s. One mole of water takes 43.7 kJ along.
+*Which resistance?* Wet skin has 34 °C. The air at the water holds 2.08 mol/m³ of vapour, and the room of 25 °C has 0.64 mol/m³. Take a still film of 3 mm and $D = 2.5\times10^{-5}$ m²/s. One mole of water takes 43.6 kJ along.
 
 - *(a)* Compute the resistance of the film of air, the flux, and the heat that leaves a square metre in a second.
 - *(b)* Dry skin gives off much less water. Take 6 g for a square metre in an hour as our round number. How large is the whole resistance now, and how large is the part of the skin itself?

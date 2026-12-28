@@ -1,0 +1,14 @@
+key: parker2007
+type: article
+authors: [Jared B. Parker, Mario A. Bianchet, Daniel J. Krosky, Joshua I. Friedman, L. Mario Amzel, James T. Stivers]
+title: "Enzymatic capture of an extrahelical thymine in the search for uracil in DNA"
+journal: Nature
+volume: 449
+number: 7161
+pages: "433-437"
+year: 2007
+doi: 10.1038/nature06131
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/05: "The enzyme for U catches a letter that is already out."

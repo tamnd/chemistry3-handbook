@@ -1,0 +1,14 @@
+key: wang1971
+type: article
+authors: ["James C. Wang"]
+title: "Interaction between DNA and an Escherichia coli protein ω"
+journal: "Journal of Molecular Biology"
+volume: "55"
+issue: "3"
+year: 1971
+pages: "523-IN16"
+doi: 10.1016/0022-2836(71)90334-2
+open: false
+note: "Only the title and the place were read, not the article."
+uses:
+  B3/03: "The first enzyme that changes the linking number."

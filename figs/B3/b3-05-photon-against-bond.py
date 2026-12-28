@@ -28,5 +28,5 @@ def photon_against_bond(c):
         c.segment((at(e), 1.35), (at(e), 2.55), color=ink, width=3.0)
         words(c, at(e) + (0.1 if nm == 340 else 0), (2.2 if nm == 340 else 2.8), f"{nm} nm", "right" if nm == 340 else "center", ink)
     c.segment((at(350), 1.35), (at(350), 3.75), color="#334155", width=2.0, dash="dashed")
-    words(c, at(350) + 0.15, 3.7, "a C–C bond, 350 kJ/mol", "right")
+    words(c, at(350) + 0.15, 3.7, "a C\u2013C bond, 350 kJ/mol", "right")
     words(c, at(350) - 0.15, 3.7, "too weak", "left", "mutedtext")

@@ -1,0 +1,57 @@
+# B3, chapter 3. In each copying the old strand keeps its mark, and the new strand gets one at f of 100 places where the old one is marked. So the share of marked strands after n
+# copyings is ((1 + f/100)/2)^n. A place without a mark stays without one: the enzymes that make new marks are left out. The curve is computed; the first measured limit for f is 95.
+inputs:
+  - key: n
+    label: {en: "Copyings", vi: "Số lần sao chép"}
+    min: 0
+    max: 10
+    step: 1
+    start: 1
+  - key: f
+    label: {en: "New strands that get their mark, of 100", vi: "Số mạch mới được gắn dấu, trên 100"}
+    min: 0
+    max: 100
+    step: 5
+    start: 95
+readout:
+  - key: share
+    label: {en: "Strands with the mark", vi: "Số mạch có dấu"}
+    unit: "percent"
+    digits: 1
+  - key: both
+    label: {en: "Places marked on both strands", vi: "Số chỗ có dấu trên cả hai mạch"}
+    unit: "percent"
+    digits: 1
+  - key: one
+    label: {en: "Places marked on one strand", vi: "Số chỗ có dấu trên một mạch"}
+    unit: "percent"
+    digits: 1
+say:
+  start:
+    en: "Before the first copying all strands carry the mark."
+    vi: "Trước lần sao chép đầu tiên, mọi mạch đều mang dấu."
+  none:
+    en: "Without the enzyme the old strands keep their marks and the new ones get none. The share halves each time."
+    vi: "Không có enzyme thì mạch cũ giữ dấu còn mạch mới không có. Tỉ lệ giảm một nửa sau mỗi lần."
+  some:
+    en: "A few new strands miss their mark, and the loss adds up. In a cell other enzymes mend the pattern."
+    vi: "Một số mạch mới bị sót dấu, và phần mất cộng dồn lại. Trong tế bào có những enzyme khác sửa lại mẫu dấu."
+  all:
+    en: "If the enzyme never missed, the pattern would stay for ever. No enzyme is so good."
+    vi: "Nếu enzyme không bao giờ sót thì mẫu dấu sẽ còn mãi. Không enzyme nào giỏi đến thế."
+# Computed a second time in Python.
+checks:
+  - in: {n: 0, f: 95}
+    out: {share: 100.0, both: 100.0, one: 0.0, say: start}
+  - in: {n: 1, f: 95}
+    out: {share: 97.5, both: 95.0, one: 5.000000000000004, say: some}
+  - in: {n: 5, f: 95}
+    out: {share: 88.1095693359375, both: 85.85034960937499, one: 4.518439453125003, say: some}
+  - in: {n: 10, f: 95}
+    out: {share: 77.63296208564377, both: 75.642373314217, one: 3.98117754285353, say: some}
+  - in: {n: 2, f: 0}
+    out: {share: 25.0, both: 0.0, one: 50.0, say: none}
+  - in: {n: 7, f: 0}
+    out: {share: 0.78125, both: 0.0, one: 1.5625, say: none}
+  - in: {n: 4, f: 100}
+    out: {share: 100.0, both: 100.0, one: 0.0, say: all}

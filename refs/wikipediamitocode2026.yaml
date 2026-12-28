@@ -1,0 +1,11 @@
+key: wikipediamitocode2026
+type: web
+title: "Vertebrate mitochondrial code"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Vertebrate_mitochondrial_code"
+accessed: 2026-12-27
+open: true
+note: "Read for the four words that differ."
+uses:
+  B3/08: "Four words that mitochondria read in another way."

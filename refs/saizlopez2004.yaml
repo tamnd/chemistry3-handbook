@@ -13,3 +13,4 @@ open: true
 note: "Read for the way of measuring (iodine vapour at 295 K in 760 Torr of air, seen with 4 cm⁻¹), the largest cross section, (4.24 ± 0.50) × 10⁻¹⁸ cm² at 533.0 nm, and the sentence that the spectrum is smooth below about 499 nm. The numbers of the spectrum are from the copy in the atlas of Mainz (kellerrudek2013)."
 uses:
   P5/08: "The spectrum of iodine vapour, in data/P5/iodine-steps."
+  P5/99: "The list of the data at the end of the volume."
