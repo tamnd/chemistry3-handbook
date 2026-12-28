@@ -44,7 +44,7 @@ Two hundred square metres is a square with a side of 14 m, more than most flats 
 
 How can so much wall fit into so little? Because the pores are thin. Imagine all the pores of one gram as one long pipe, 10 nm wide. A pipe has the wall $\pi d$ and the volume $\pi d^2/4$ for each metre. Divide one by the other:
 $$ \frac{\text{wall}}{\text{volume}} = \frac{4}{d} . $$ {#eq:pel-wall-of-a-pipe}
-The volume of the pores in one gram is 0.50 cm³. With $d = \qty{10}{nm}$ this gives $4\times\num{0.50e-6}/\num{1.0e-8} = \qty{200}{m^2}$. So our three numbers fit together. The pipe would be 6.4 million kilometres long, sixteen times the way to the moon.
+The volume of the pores in one gram is 0.50 cm³. With $d = \qty{10}{nm}$ this gives $4\times0.50\times10^{-6}/(1.0\times10^{-8}) = \qty{200}{m^2}$. So our three numbers fit together. The pipe would be 6.4 million kilometres long, sixteen times the way to the moon.
 
 @eq:pel-wall-of-a-pipe also says how to get more wall: make the pores narrower. Half the width, twice the wall. It sounds like free work. Keep it in mind, because @sec:pel-narrower-pores will send the bill.
 

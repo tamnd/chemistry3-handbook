@@ -1,10 +1,10 @@
 ---
-title: The line that bends
+title: Half of the energy
 ---
 
 A bead does not tell you that it sleeps. You measure a rate, it is a good clean number, and nothing in it says *I come from the skin only*. But when you warm the bead, or change its size, it gives itself away.
 
-## Half of the energy {#sec:pel-half-the-energy}
+## What a fast reaction shows {#sec:pel-half-the-energy}
 
 You measure the rate at several temperatures and draw the line of Arrhenius (@eq:fas-arrhenius-line). For a fast reaction in a large bead, what will the slope be?
 
@@ -91,7 +91,7 @@ Here is all of it on one page. Each row is a test, and each column is an answer.
 Three lines from three beads, with invented points. For the first check question.
 :::
 
-::: check chk:pel-the-line-that-bends
+::: check chk:pel-half-of-the-energy
 1. In @fig:pel-check-who-is-in-charge the lines have slopes of 82, 41 and 9 kJ/mol. Who is in charge in P, Q and R? Which of the three needs one more test before you may believe it, and which one?
 2. A rate for each gram grows by the factor 1.02 when the beads are cut to half their width. What do you do with the activation energy that was measured on them?
 3. In a large bead $D_\mathrm{eff}$ and $k$ are both twice as large. What happens to the rate, and what to $\eta_\mathrm{eff}$?

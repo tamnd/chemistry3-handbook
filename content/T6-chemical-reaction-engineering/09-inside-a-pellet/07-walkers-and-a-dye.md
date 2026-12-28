@@ -67,7 +67,7 @@ Two groups of three will often be 2 or 3 strokes away from these numbers. If you
 
 ::: lab lab:pel-beads-with-enzyme (From one table to a better bead) {kind=activity materials=none}
 
-You need a calculator with $\tanh$, or a small program. The numbers are from the study with the enzyme in soft beads [@ahmedi2015], and the typed table lies in the folder `data/T6/beads-with-enzyme`.
+You need a calculator with $\tanh$, or a small program. The numbers are from the study with the enzyme and the red dye [@ahmedi2015], and the typed table is the data set of this chapter.
 
 | what | value |
 | :-------------------------------- | -----------------: |
@@ -75,9 +75,9 @@ You need a calculator with $\tanh$, or a small program. The numbers are from the
 | share that works | 0.598 |
 | modulus | 1.215 |
 | $D_\mathrm{eff}$ | $\qty{2.7e-6}{cm^2/s}$ |
-| width of the beads | about 3.2 mm |
+| width of one bead | about 3.2 mm |
 
-**Guess first.** How wide must the beads be so that 95 percent of the enzyme works? I say ______ mm.
+**Guess first.** How wide may a bead be so that 95 percent of the enzyme works? I say ______ mm.
 
 **The units.** Bring $D_\mathrm{eff}$ into $\mathrm{m^2/s}$.
 

@@ -18,7 +18,7 @@ Now the same for our bead. Its reaction has $k = \qty{1}{s^{-1}}$, *an invented 
 
 Ask the units. We have $D_\mathrm{eff}$ in $\mathrm{m^2/s}$ and $k$ in 1/s. There is one way to make a length of them:
 $$ \text{reach} = \sqrt{\frac{D_\mathrm{eff}}{k}} . $$ {#eq:pel-reach}
-We call it the *reach*. For our bead it is $\sqrt{\num{1.0e-9}/1} = \qty{3.2e-5}{m}$, 32 µm. That is thinner than most hairs. The bead has a radius of 2,000 µm. So now you can guess what is going on in it, and a balance will say it exactly.
+We call it the *reach*. For our bead it is $\sqrt{1.0\times10^{-9}/1} = \qty{3.2e-5}{m}$, 32 µm. That is thinner than most hairs. The bead has a radius of 2,000 µm. So now you can guess what is going on in it, and a balance will say it exactly.
 
 ## One slice of the bead {#sec:pel-one-slice}
 

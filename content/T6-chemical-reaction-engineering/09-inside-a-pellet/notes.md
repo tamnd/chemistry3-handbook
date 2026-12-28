@@ -37,7 +37,7 @@ The letters differ from book to book. The modulus is $\phi$, $\varphi$, $\Phi$ o
 
 Many students believe that $\varphi$ belongs to the catalyst. It belongs to the catalyst, the size *and* the reaction. A lesson of twenty minutes: give each table one bead and four reactions with $k$ from 0.0001 to 1 s⁻¹, let them compute the reach, and let them shade the bead.
 
-The walk with the die needs no formula. It works with learners of ten years as well, in a room where nobody is younger than six. Let the class add up its strokes for each cell on the board before anybody says the word *exponential*.
+The walk with the die needs no formula, so younger learners can join in, in a room where nobody is under six. We have not tried it with a class. Let the class add up its strokes for each cell on the board before anybody says the word *exponential*.
 :::
 
 ## Where it goes

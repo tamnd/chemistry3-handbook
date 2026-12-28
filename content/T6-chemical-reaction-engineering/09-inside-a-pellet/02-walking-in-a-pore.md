@@ -62,10 +62,10 @@ where $D$ is the coefficient in a straight pore, with the walls in it.
 *The question.* Our bead has half of its volume as pores, 10 nm wide. We give it a factor of the bends of 2, the kind end of what is found. What is $D_\mathrm{eff}$ for a small molecule in warm water, and what is it for a gas?
 
 *In water.* We take $D = \qty{4.0e-9}{m^2/s}$. Water itself wanders as fast as this in water of 50 °C [@dietrich2018]. The walls do not matter. So
-$$ D_\mathrm{eff} = \num{4.0e-9}\times\frac{0.5}{2} = \qty{1.0e-9}{m^2/s} . $$
+$$ D_\mathrm{eff} = 4.0\times10^{-9}\times\frac{0.5}{2} = \qty{1.0e-9}{m^2/s} . $$
 Keep this number. It goes with our bead to the end of the chapter.
 
-*In a gas.* We take $D_\text{free} = \qty{1.0e-5}{m^2/s}$ and $\bar v = \qty{475}{m/s}$, the mean speed of nitrogen at 25 °C. The walls give $\tfrac13\times\num{1.0e-8}\times475 = \qty{1.6e-6}{m^2/s}$. Both together, by @eq:pel-two-hindrances, give $\qty{1.4e-6}{m^2/s}$. A quarter of it is $\qty{3.4e-7}{m^2/s}$.
+*In a gas.* We take $D_\text{free} = \qty{1.0e-5}{m^2/s}$ and $\bar v = \qty{475}{m/s}$, the mean speed of nitrogen at 25 °C. The walls give $\tfrac13\times1.0\times10^{-8}\times475 = \qty{1.6e-6}{m^2/s}$. Both together, by @eq:pel-two-hindrances, give $\qty{1.4e-6}{m^2/s}$. A quarter of it is $\qty{3.4e-7}{m^2/s}$.
 
 *Look back.* In the liquid the bead is 4 times slower than the free fluid, and in the gas 29 times. The gas pays for the narrow walls (@fig:pel-three-coefficients). All the same it is still three hundred times faster than the liquid.
 :::

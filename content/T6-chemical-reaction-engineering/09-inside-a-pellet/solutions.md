@@ -6,14 +6,14 @@ title: Answers
 
 ::: answer chk:pel-a-bead-from-inside
 1. The sponge has pores that go all the way through, so the water has many doors. In a bead the wide gaps between the lumps, the streets, lead into the depth. The lanes have most of the wall.
-2. From @eq:pel-wall-of-a-pipe, $d = 4\times\num{0.40e-6}/100 = \qty{1.6e-8}{m}$, so 16 nm.
+2. From @eq:pel-wall-of-a-pipe, $d = 4\times0.40\times10^{-6}/100 = \qty{1.6e-8}{m}$, so 16 nm.
 3. 1 and 1. If A gets everywhere, all the walls work in both cases, and the walls are the same.
 :::
 
 ::: answer chk:pel-walking-in-a-pore
 1. By nine: three for the slope and three for the number of pores.
 2. In free space it gets about ten times smaller, because the way between two hits gets ten times shorter. In the pore of 2 nm nothing much happens, for there the walls set the step.
-3. With one half and 4: $\qty{1.5e-10}{m^2/s}$. With 2 it would be $\num{3.0e-10}$, with 7 it would be $\num{0.86e-10}$.
+3. With one half and 4: $\qty{1.5e-10}{m^2/s}$. With 2 it would be $3.0\times10^{-10}$, with 7 it would be $0.86\times10^{-10}$.
 4. The one with 2 nm, as long as the molecules are much smaller than 2 nm. In a liquid the walls do not slow them down, so you get five times the wall for nothing. If the molecules are nearly as wide as the pore, take the other one.
 :::
 
@@ -31,13 +31,13 @@ title: Answers
 :::
 
 ::: answer chk:pel-eggshell-and-size
-1. The reach is $\sqrt{\num{1.0e-9}/4} = \qty{16}{\micro m}$, so 32 µm.
+1. The reach is $\sqrt{1.0\times10^{-9}/4} = \qty{16}{\micro m}$, so 32 µm.
 2. Hardly anything. The share goes from 0.98 to 0.99.
 3. Six times $L$: 1.6 mm. The text says the same.
 4. No. At $\varphi = 0.1$ all of the bead works, and each piece of metal that you leave out is work that you lose.
 :::
 
-::: answer chk:pel-the-line-that-bends
+::: answer chk:pel-half-of-the-energy
 1. P: the reaction. Q: the pores, perhaps. R: the layer outside. Q needs the test, because 41 kJ/mol can also be the true energy of another reaction. Measure it with beads of half the width.
 2. You keep it. The size does not matter, so the reaction was in charge. It holds for the temperatures at which the test was made, and at higher ones it may not.
 3. The rate goes with $\sqrt{k\,D_\mathrm{eff}}$, so it doubles. $k/D_\mathrm{eff}$ stays, and so do $\varphi$ and the share.
@@ -47,7 +47,7 @@ title: Answers
 ## The problems
 
 ::: solution exr:pel-modulus-of-a-slab
-*(a)* The reach is $\sqrt{\num{1.0e-9}/0.040} = \qty{1.58e-4}{m}$, 0.158 mm. $L$ is half of the thickness, 0.50 mm, so $\varphi = 3.16$.
+*(a)* The reach is $\sqrt{1.0\times10^{-9}/0.040} = \qty{1.58e-4}{m}$, 0.158 mm. $L$ is half of the thickness, 0.50 mm, so $\varphi = 3.16$.
 
 *(b)* $\tanh 3.16/3.16 = 0.315$.
 
@@ -69,7 +69,7 @@ title: Answers
 ::: solution exr:pel-bead-for-a-half
 *(a)* $L$ is half a reach, 15.8 µm, and the width is $6L = \qty{95}{\micro m}$. The share is 0.88.
 
-*(b)* $L = 1.0/6 = \qty{0.167}{mm}$ must be half a reach, so the reach is 0.333 mm. Then $k = D_\mathrm{eff}/\text{reach}^2 = \num{1.0e-9}/(\num{3.33e-4})^2 = \qty{9.0e-3}{s^{-1}}$, a hundred times slower than ours.
+*(b)* $L = 1.0/6 = \qty{0.167}{mm}$ must be half a reach, so the reach is 0.333 mm. Then $k = D_\mathrm{eff}/\text{reach}^2 = 1.0\times10^{-9}/(3.33\times10^{-4})^2 = \qty{9.0e-3}{s^{-1}}$, a hundred times slower than ours.
 
 *(c)* The reach grows with the root of 340, which is 18.4. So the width is 1.7 mm.
 :::
@@ -137,13 +137,13 @@ The last two are not cases of this chapter. It is good to notice that.
 :::
 
 ::: solution exr:pel-wall-from-a-width
-*(a)* $4\times\num{1.0e-6}/\num{4e-9} = \qty{1000}{m^2}$.
+*(a)* $4\times1.0\times10^{-6}/(4\times10^{-9}) = \qty{1000}{m^2}$.
 
-*(b)* One gram has 0.5 cm³ of solid. As a sheet of 0.3 nm it covers $\num{0.5e-6}/\num{0.3e-9} = \qty{1700}{m^2}$. It has two sides, so about 3,000 m².
+*(b)* One gram has 0.5 cm³ of solid. As a sheet of 0.3 nm it covers $0.5\times10^{-6}/(0.3\times10^{-9}) = \qty{1700}{m^2}$. It has two sides, so about 3,000 m².
 
 *(c)* It is ten times what single layers of atoms would have. Even with a lighter solid it is hard to believe. Ask how it was measured.
 
-*(d)* $200/\num{10e-18} = \num{2e19}$ places. That is 33 µmol.
+*(d)* $200/(10\times10^{-18}) = 2\times10^{19}$ places. That is 33 µmol.
 :::
 
 ::: solution exr:pel-lowest-energy
@@ -207,7 +207,7 @@ The work of a shell for each square metre of outside goes with $\sqrt{k\,D_\math
 ::: solution exr:pel-a-thinner-shell
 *(a)* $1 - 0.9^3 = 0.271$.
 
-*(b)* The reach is $\sqrt{\num{1.0e-9}/0.25} = \qty{63}{\micro m}$. The shell has 150 µm, which is 2.37 reaches, and $\tanh 2.37 = 0.983$.
+*(b)* The reach is $\sqrt{1.0\times10^{-9}/0.25} = \qty{63}{\micro m}$. The shell has 150 µm, which is 2.37 reaches, and $\tanh 2.37 = 0.983$.
 
 *(c)* $\tanh u = 0.90$ gives $u = 1.47$ reaches, so 93 µm.
 
@@ -225,7 +225,7 @@ For the energy use $E = R\ln(r_2/r_1)/(1/T_1 - 1/T_2)$ (@eq:fas-arrhenius-two-po
 
 *(c)* The 78 of the small beads in the cold. It is a little too low, since at 310 K the small beads do not work fully either. (The numbers were made with 80.)
 
-*(d)* From 370 to 300 K with 43 kJ/mol the rate falls by a factor of 26, to $\num{0.9e-3}\ \mathrm{s^{-1}}$. Measured was $\num{0.34e-3}$. The forecast is 2.6 times too high.
+*(d)* From 370 to 300 K with 43 kJ/mol the rate falls by a factor of 26, to $0.9\times10^{-3}\ \mathrm{s^{-1}}$. Measured was $0.34\times10^{-3}$. The forecast is 2.6 times too high.
 
 *Look back.* A mistake in the other direction, from cold to hot with 80 kJ/mol, would be larger still for the large beads. A line of Arrhenius may be made longer only as long as the same thing is in charge.
 :::
@@ -239,7 +239,7 @@ Through each closed surface as much heat goes out as A brings in: conductivity t
 
 *(b)* Where the least A is, in the middle. The largest rise comes with $c = 0$. No speed and no size stands in it.
 
-*(c)* Gas: $\num{1.0e5}\times\num{3.4e-7}\times10/0.20 = \qty{1.7}{K}$. Liquid: $\num{1.0e5}\times\num{1.0e-9}\times1000/0.50 = \qty{0.20}{K}$. In both the bead is nearly as warm as its surroundings, and the chapter was right to leave the heat out.
+*(c)* Gas: $1.0\times10^{5}\times3.4\times10^{-7}\times10/0.20 = \qty{1.7}{K}$. Liquid: $1.0\times10^{5}\times1.0\times10^{-9}\times1000/0.50 = \qty{0.20}{K}$. In both the bead is nearly as warm as its surroundings, and the chapter was right to leave the heat out.
 
 *(d)* It can be larger than 1. "Share that works" is then no longer a good name for it. Davis and Davis show curves of this kind for reactions that give a lot of heat, and on some of them one bead can choose between several rates [@davis2003]. This is the vessel with two temperatures from Chapter 5, the size of a pea.
 :::
