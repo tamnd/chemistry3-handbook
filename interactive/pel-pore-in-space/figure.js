@@ -87,7 +87,7 @@ chbFigure("pel-pore-in-space", (function () {
       r.forEach(function (a, i) { hot[a] = true; if (i) { hot[a + "," + r[i - 1]] = true; hot[r[i - 1] + "," + a] = true; } });
       now.open.forEach(function (e) {
         var a = at[e[0]], b = at[e[1]], on = hot[e[0] + "," + e[1]];
-        all.push({ z: (a.z + b.z) / 2, svg: '<line style="stroke:' + (on ? "#C2570C" : "#A8876A") + '" stroke-width="' + (on ? 7 : 4) + '" stroke-linecap="round" x1="' + t.f2(a.x) + '" y1="' + t.f2(a.y) + '" x2="' + t.f2(b.x) + '" y2="' + t.f2(b.y) + '"/>' });
+        all.push({ z: (a.z + b.z) / 2, svg: '<line style="stroke:' + (on ? "#C2570C" : "#A8876A") + '" stroke-width="' + t.f2((on ? 7 : 4) * (a.f + b.f) / 2) + '" stroke-linecap="round" x1="' + t.f2(a.x) + '" y1="' + t.f2(a.y) + '" x2="' + t.f2(b.x) + '" y2="' + t.f2(b.y) + '"/>' });
       });
       at.forEach(function (a, i) {
         all.push({ z: a.z + 0.01, svg: '<circle cx="' + t.f2(a.x) + '" cy="' + t.f2(a.y) + '" r="' + t.f2((hot[i] ? 5 : 3.4) * a.f) + '" fill="' + (hot[i] ? "#C2570C" : "#A8876A") + '"/>' });
