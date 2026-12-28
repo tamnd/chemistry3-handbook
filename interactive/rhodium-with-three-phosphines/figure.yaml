@@ -16,7 +16,7 @@ inputs:
     start: 15
 readout:
   - key: angle
-    label: {en: "Angle between your view and the square of the four neighbours, degrees", vi: "Góc giữa hướng nhìn và hình vuông của bốn hàng xóm, độ"}
+    label: {en: "Angle between your view and the square of the four neighbours, degrees", vi: "Góc giữa hướng nhìn và hình vuông của bốn láng giềng, độ"}
     unit: ""
     digits: 0
 say:
@@ -25,10 +25,10 @@ say:
     vi: "Nhìn từ phía trước: chlorine và ba nguyên tử phosphorus đứng quanh kim loại. Hãy đếm các vòng sáu cạnh chen chúc xung quanh."
   edge:
     en: "On edge: the four neighbours do not lie in one plane. The square is bent, and the rings crowd each other."
-    vi: "Nhìn từ cạnh: bốn hàng xóm không nằm trên một mặt phẳng. Hình vuông bị cong, và các vòng chen chúc nhau."
+    vi: "Nhìn từ cạnh: bốn láng giềng không nằm trên một mặt phẳng. Hình vuông bị cong, và các vòng chen lấn nhau."
   other:
     en: "Turn until you see the four neighbours of the metal on edge. Do they lie in one plane?"
-    vi: "Hãy xoay đến khi bạn nhìn bốn hàng xóm của kim loại từ cạnh. Chúng có nằm trên một mặt phẳng không?"
+    vi: "Hãy xoay đến khi bạn nhìn bốn láng giềng của kim loại từ cạnh. Chúng có nằm trên một mặt phẳng không?"
 # By hand: the square lies in x and y, and the eye is on z. The sine of the angle is |cos(turn) cos(tilt)|.
 checks:
   - in: {turn: 0, tilt: 0}

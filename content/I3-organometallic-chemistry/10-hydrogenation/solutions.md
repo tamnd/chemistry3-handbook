@@ -122,7 +122,7 @@ In case 5 the count changes by 1, with the same oxidation number. No step of thi
 1. $2.479 \times \ln(32/0.6) = 2.479 \times 3.98 = 9.9$.
 2. $2.479 \times \ln 1.15 = 0.35$.
 3. $E_a = R \ln 10 / (1/273.15 - 1/298.15) = 8.314 \times 2.303/(3.07 \times 10^{-4}) = 62\,400$ J/mol.
-4. The 77 kJ/mol is a height in Gibbs energy, and it has the entropy in it. The 62 is an energy that comes from the change with temperature. The first is larger by 15, and a part $-T\Delta S^\ddagger$ of this size means that order is lost on the way in: free partners have to come together. Do not read more into it, because the two numbers in the course were rounded, and with the temperature the waiting species can change, too.
+4. The 77 kJ/mol is a height in Gibbs energy, and it has the entropy in it. The 62 is an energy that comes from the change with temperature. The first is larger by 15, and a part $-T\Delta S^\ddagger$ of this size means that freedom is lost on the way in: free partners have to come together. Do not read more into it, because the two numbers in the course were rounded, and with the temperature the waiting species can change, too.
 :::
 
 ::: answer exr:hyg-years-to-wait

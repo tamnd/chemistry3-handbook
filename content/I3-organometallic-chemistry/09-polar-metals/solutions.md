@@ -41,7 +41,7 @@ K 1.73, Na 1.62, Cd 0.86, Si 0.65, B 0.51. Cadmium stands between zinc and tin. 
 ::: solution exr:slk-five-more
 1. $2.55 - 0.82 = 1.73$; $2.55 - 0.93 = 1.62$; $2.55 - 1.69 = 0.86$; $2.55 - 1.90 = 0.65$; $2.55 - 2.04 = 0.51$.
 2. Between zinc (0.90) and tin (0.59).
-3. Potassium and sodium, for sure. Cadmium stands near zinc, so it is a candidate. Silicon and boron stand lower than tin, and we expect no such reaction.
+3. Potassium and sodium, for sure. Cadmium stands near zinc, so it is a candidate. Silicon (0.65) stands near tin and boron (0.51) below it, and we expect no such reaction.
 4. Fire in air, poison, the strength of the bond, or the number of formulas in one particle. *Look back.* One subtraction gives one answer. It is a good habit to say which question it was.
 :::
 
