@@ -1,0 +1,39 @@
+title: Inside a Pellet
+budget: 42
+concepts: [effective-diffusivity, thiele-modulus, effectiveness-factor]
+figures:
+  - t6-09-opening-bead-and-field
+  - t6-09-three-views-pellet
+  - t6-09-zoom-into-a-bead
+  - t6-09-surface-of-a-gram
+  - t6-09-check-where-is-the-work
+  - t6-09-ways-with-bends
+  - t6-09-pore-in-space
+  - t6-09-wall-or-neighbour
+  - t6-09-three-coefficients
+  - t6-09-check-smaller-pore
+  - t6-09-wander-or-react
+  - t6-09-slice-in-a-slab
+  - t6-09-profile-slide
+  - t6-09-four-profiles
+  - t6-09-area-under-the-profile
+  - t6-09-effectiveness-log-log
+  - t6-09-check-read-eta
+  - t6-09-volume-over-surface
+  - t6-09-three-shapes-one-line
+  - t6-09-size-slide
+  - t6-09-size-against-pressure
+  - t6-09-forms-of-catalyst
+  - t6-09-eggshell
+  - t6-09-bent-arrhenius
+  - t6-09-two-sizes-test
+  - t6-09-check-who-is-in-charge
+  - t6-09-lab-walkers
+  - t6-09-lab-beads-with-enzyme
+  - t6-09-error-larger-bead
+  - t6-09-problem-a-ring
+  - t6-09-problem-low-energy
+  - t6-09-summary-deep-or-shallow
+sims: []
+data: [T6/beads-with-enzyme]
+sources: [ahmedi2015, davis2003, dietrich2018, wikipediaactivatedcarbon2026, wikipediafootballpitch2026]

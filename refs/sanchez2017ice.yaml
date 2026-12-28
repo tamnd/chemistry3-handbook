@@ -1,0 +1,16 @@
+key: sanchez2017ice
+type: article
+authors: [M. Alejandra Sánchez, Tanja Kling, Tatsuya Ishiyama, Marc-Jan van Zadel, Patrick J. Bisson, Markus Mezger, Mara N. Jochum, Jenée D. Cyran, Wilbert J. Smit, Huib J. Bakker, Mary Jane Shultz, Akihiro Morita, Davide Donadio, Yuki Nagata, Mischa Bonn, Ellen H. G. Backus]
+title: "Experimental and theoretical evidence for bilayer-by-bilayer surface melting of crystalline ice"
+journal: Proceedings of the National Academy of Sciences
+volume: 114
+number: 2
+pages: "227-232"
+year: 2017
+doi: 10.1073/pnas.1612893114
+url: https://ir.amolf.nl/pub/6801/16270OA.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in the copy of AMOLF. The outermost bilayer of ice is molten far below 0 °C, and a second one melts near 257 K. It names Faraday as the first who proposed the layer."
+uses:
+  P8/02: "The wet layer on ice below its melting point."

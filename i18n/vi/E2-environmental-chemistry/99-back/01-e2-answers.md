@@ -21,7 +21,7 @@ reviewed_by: ""
 9. Ion, nhiều hơn một trăm lần. Từ 5 đến 7 có hai bậc pH, và mỗi bậc là một hệ số mười.
 10. Độ tan giảm. Tích của hai ion là cố định, nên khi một ion có nhiều hơn thì ion kia chỉ có thể ít đi.
 11. −3 trong ammonia và +5 trong nitrate. Giữa hai số ấy là tám electron, và ở Chương 8 một dòng sông trả cho chúng bằng oxygen của mình.
-12. Nhiều đúng như lúc đầu. Chất xúc tác tham gia, rồi lại được tạo ra.
+12. Đúng bằng lúc đầu. Chất xúc tác tham gia, rồi lại được tạo ra.
 
 ## Mười bốn lời mở đầu {#sec:e2-fourteen-answers}
 
@@ -29,7 +29,7 @@ Một hai câu cho một chương là ngắn, và câu nào cũng thiếu một 
 
 1. **Nó đi về đâu?** Nước của giọt mưa đã ở trong không khí khoảng chín ngày, vì không khí chứa 24 mm nước và trong chín ngày rơi xuống đúng chừng ấy (@sec:wdg-five-times).
 2. **Nó có đi không, nó có bền không?** DDT trong con chim cánh cụt đã đi qua không khí và nước. Vào bất cứ lúc nào cũng chỉ có một phần nhỏ của nó ở trong không khí, nhưng nó bền đến mức phần nhỏ ấy đủ sức đưa nó đến vùng băng phương nam, và cuối cùng mỡ giữ nó lại (@sec:mvl-penguin).
-3. **Không khí mà ta có.** Vẫn còn methane vì cái vòi của nó lúc nào cũng mở, và vì gốc tự do lấy nó đi hiếm đến mức việc ấy mất khoảng chín năm (@sec:atm-clock).
+3. **Không khí mà ta có.** Vẫn còn methane vì cái vòi của nó lúc nào cũng mở, và vì gốc tự do dọn nó đi có quá ít, nên việc ấy mất khoảng chín năm (@sec:atm-clock).
 4. **Tầng ozone.** Các con số trong cuốn vở là đúng. Trong cái lạnh của đêm vùng cực, băng đánh thức chlorine, và ánh sáng đầu tiên của mùa xuân làm nốt phần còn lại (@sec:ozn-ice).
 5. **Khói mù.** London có khói than nằm dưới một cái nắp. Ở Los Angeles, ánh sáng mặt trời làm ra ozone từ khí thải trong suốt, nên bớt ống khói không giúp được gì (@sec:smg-breaks).
 6. **Khí nhà kính.** 9996 phân tử kia để cho ánh sáng hồng ngoại đi qua. Trong không khí khô, chỉ có bốn phân tử trong số mười nghìn là chắn đường nó, và khi chúng nhiều lên thì ánh sáng rời đi từ lớp không khí cao hơn và lạnh hơn (@sec:ghg-last-layer).

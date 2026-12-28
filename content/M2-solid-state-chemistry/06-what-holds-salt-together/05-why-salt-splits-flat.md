@@ -38,10 +38,10 @@ In a real split much more energy goes into sound, heat and splinters. The number
 A knock does not pull the halves apart. It pushes one of them sideways. Let the upper half slide along the cut, and keep the height.
 
 ::: figure fig:hld-aside {fig=m2-06-one-step-aside width=1 interactive=one-step-aside}
-The upper half of salt has slid by one step. The energy goes from −20 to +48 kJ for one mole of ions in the face. Slide the half in the moving figure and watch the pairs at the cut.
+The upper half of salt has slid by one step. The energy goes from −20 to +47 kJ for one mole of ions in the face. Slide the half in the moving figure and watch the pairs at the cut.
 :::
 
-At the start each plus ion of one half stands over a minus ion of the other. After half a step the pull of the charges is zero. After one full step each plus ion stands over a plus ion. Now the halves push each other away, and with the same strength with which they held together before. After two steps everything would be fine again. But the crystal does not get there, because the halves have parted on the way.
+At the start each plus ion of one half stands over a minus ion of the other. After half a step the pull of the charges is zero. After one full step each plus ion stands over a plus ion. Now the charges push the halves apart, with the same strength with which they pulled before. The push of the clouds is larger too, since two large minus ions now face each other. After two steps everything would be fine again. But the crystal does not get there, because the halves have parted on the way.
 
 In a metal the picture is different.
 

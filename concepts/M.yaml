@@ -490,7 +490,7 @@
     vi: vùng hoá trị
   forms:
     en: [valence bands]
-  home: M2/08-metal-semiconductor-insulator
+  home: M2/08-metal-semiconductor-insulator/01-three-ways-to-fill
   prerequisites: [energy-band, band-gap]
 - id: conduction-band
   term:
@@ -498,7 +498,7 @@
     vi: vùng dẫn
   forms:
     en: [conduction bands]
-  home: M2/08-metal-semiconductor-insulator
+  home: M2/08-metal-semiconductor-insulator/01-three-ways-to-fill
   prerequisites: [energy-band, band-gap]
 - id: semiconductor
   term:
@@ -506,7 +506,7 @@
     vi: chất bán dẫn
   forms:
     en: [semiconductors]
-  home: M2/08-metal-semiconductor-insulator
+  home: M2/08-metal-semiconductor-insulator/01-three-ways-to-fill
   prerequisites: [valence-band, conduction-band]
 - id: electron-hole
   term:
@@ -514,7 +514,7 @@
     vi: lỗ trống
   forms:
     en: [electron holes]
-  home: M2/08-metal-semiconductor-insulator
+  home: M2/08-metal-semiconductor-insulator/02-a-few-electrons-and-their-places
   prerequisites: [valence-band, semiconductor]
 - id: absorption-edge
   term:
@@ -522,7 +522,7 @@
     vi: bờ hấp thụ
   forms:
     en: [absorption edges]
-  home: M2/08-metal-semiconductor-insulator
+  home: M2/08-metal-semiconductor-insulator/03-a-gap-has-a-colour
   prerequisites: [band-gap, complementary-colour]
 - id: point-defect
   term:
@@ -612,7 +612,7 @@
     vi: phản ứng pha rắn
   forms:
     en: [reactions between solids]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/01-two-powders-side-by-side
   prerequisites: [diffusion-coefficient, ion-hopping]
 - id: sol-gel-process
   term:
@@ -620,7 +620,7 @@
     vi: phương pháp sol-gel
   forms:
     en: [sol-gel processes]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/03-mix-before-it-is-solid
   prerequisites: [solid-state-reaction]
 - id: topochemical-reaction
   term:
@@ -628,7 +628,7 @@
     vi: phản ứng giữ khung
   forms:
     en: [topochemical reactions]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/05-keep-the-frame
   prerequisites: [structure-type, solid-state-reaction]
 - id: perovskite-structure
   term:

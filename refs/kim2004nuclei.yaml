@@ -1,0 +1,16 @@
+key: kim2004nuclei
+type: article
+authors: [Yoo Jeong Kim, Barbara E. Wyslouzil, Gerald Wilemski, Judith Wölk, Reinhard Strey]
+title: "Isothermal Nucleation Rates in Supersonic Nozzles and the Properties of Small Water Clusters"
+journal: The Journal of Physical Chemistry A
+volume: 108
+number: 20
+pages: "4365-4377"
+year: 2004
+doi: 10.1021/jp037030j
+url: https://webster.ncnr.nist.gov/programs/sans/pdf/publications/0326.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in the copy of the National Institute of Standards and Technology. The rate of Becker and Döring for water and the factor by which it is wrong at each temperature."
+uses:
+  P8/02: "The formula for the rate at which drops are born, and its correction."

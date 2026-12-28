@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Bốn loại giấy nằm trong nước, và có người khuấy. Loại nào rã ra, loại nào chịu được? Và khi một mẩu giấy đã rã ra thì nó đã hết chưa?
 
-Cả bốn đều làm từ cùng một phân tử là cellulose. Giấy vệ sinh được làm ra để rã trong ống nước. Giấy lọc cà phê được làm ra để chịu được nước nóng. Giấy bếp và giấy viết có việc riêng của chúng. Vậy đây là bài thí nghiệm về hai từ mà mục trước phải tách nhau ra: *vỡ vụn* và *phân huỷ*.
+Cả bốn đều làm từ cùng một phân tử là cellulose. Giấy vệ sinh được làm ra để rã trong ống nước. Giấy lọc cà phê được làm ra để chịu được nước nóng. Giấy bếp và giấy viết có việc riêng của chúng. Vậy đây là bài thí nghiệm về hai từ mà mục trước đã phải tách riêng: *vỡ vụn* và *phân huỷ*.
 
 Hãy viết dự đoán trước khi bắt đầu. Sau một phút khuấy, loại vẫn còn là một hình vuông là ______. Loại đã thành một đám mây là ______. Trong số cellulose đã có trong cốc, phần đã hết sau một giờ là ______ phần trăm.
 
@@ -95,7 +95,7 @@ Dòng thứ hai cần vi khuẩn hoặc nấm có đúng dụng cụ, và cần 
 
 **Những sai số mà làm lại cũng không lộ ra.** Đến cốc thứ tư, tay bạn khuấy đã quen hơn so với cốc thứ nhất, hoặc đã mỏi hơn. Khi làm lại, hãy đổi thứ tự. Và bạn biết mình đang đoán loại giấy nào chịu được. Hãy để người khác chọn từ, và đừng cho họ biết cốc nào là cốc nào.
 
-*Điều mà một chiếc cốc không cho thấy.* Một giờ là quá ngắn cho bất cứ sự phân huỷ nào, và trong nước máy có rất ít sinh vật. Vậy dòng thứ hai mất bao lâu? Trong nghiên cứu ở mục trước, các mảnh nỉ bằng cellulose cần khoảng 30 ngày trong một vùng biển ấm, và trong bình kín, sau 28 ngày khoảng 80 phần trăm carbon của chúng đã thành carbon dioxide [@royer2023]. Vậy giấy trong rừng không hết trong một giờ. Đó là chuyện hàng tuần hoặc hàng tháng, và ở nơi khô hoặc lạnh là hàng năm.
+*Điều mà một chiếc cốc không cho thấy.* Một giờ là quá ngắn cho bất cứ sự phân huỷ nào, và trong nước máy có rất ít sinh vật. Vậy dòng thứ hai mất bao lâu? Trong nghiên cứu ở mục trước, các mảnh nỉ bằng cellulose cần khoảng 30 ngày trong một vùng biển ấm, và trong bình kín, sau 28 ngày khoảng 80 phần trăm carbon của chúng đã thành carbon dioxide [@royer2023]. Vậy giấy trong rừng không hết trong một giờ. Phải mất nhiều tuần hoặc nhiều tháng, còn ở nơi khô hoặc lạnh thì mất nhiều năm.
 
 ## Không thành công?
 

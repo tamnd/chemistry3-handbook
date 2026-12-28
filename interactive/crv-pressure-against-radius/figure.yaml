@@ -1,0 +1,39 @@
+# P8, chapter 2. The extra pressure 2γ/r of water at 25 °C (71.97 mN/m) and 4γ/r of a soap bubble (25.0 mN/m). The height is that of water of 997.05 kg/m³. The still picture is figs/P8/p8-02-pressure-against-radius.py.
+inputs:
+  - key: e
+    label: {en: "Radius, as a power of ten in metres", vi: "Bán kính, viết theo số mũ của 10, đơn vị mét"}
+    min: -8
+    max: -1
+    step: 0.1
+    start: -6
+readout:
+  - key: p
+    label: {en: "Extra pressure in a drop of water", vi: "Áp suất dư trong giọt nước"}
+    unit: "Pa"
+    digits: 1
+  - key: h
+    label: {en: "As much as under water at a depth of", vi: "Bằng áp suất dưới nước ở độ sâu"}
+    unit: "m"
+    digits: 4
+say:
+  sea:
+    en: "The edge presses as strongly as deep water. For so small a drop the curve decides nearly everything."
+    vi: "Bề mặt ép mạnh như nước sâu. Với giọt nhỏ như vậy, độ cong quyết định gần như mọi thứ."
+  air:
+    en: "The extra pressure is about as large as the pressure of the air, or some part of it. Drops of a young fog live here."
+    vi: "Áp suất dư vào cỡ áp suất không khí, hoặc bằng một phần của nó. Những giọt của màn sương mới sinh ở vùng này."
+  small:
+    en: "The extra pressure is small now. The larger the drop, the less it feels its own curve."
+    vi: "Bây giờ áp suất dư đã nhỏ. Giọt càng lớn thì càng ít chịu tác dụng của độ cong của chính nó."
+# computed again in Python
+checks:
+  - in: {e: -8}
+    out: {p: 14394441.046045927, h: 1472.167384926333, say: sea}
+  - in: {e: -6}
+    out: {p: 143944.41046045927, h: 14.721673849263329, say: air}
+  - in: {e: -4}
+    out: {p: 1439.4441046045927, h: 0.14721673849263328, say: small}
+  - in: {e: -2}
+    out: {p: 14.394441046045927, h: 0.0014721673849263327, say: small}
+  - in: {e: -1}
+    out: {p: 1.4394441046045927, h: 0.0001472167384926333, say: small}

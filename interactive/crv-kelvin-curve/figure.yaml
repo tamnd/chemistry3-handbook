@@ -1,0 +1,41 @@
+# P8, chapter 2. Kelvin's equation for water at 25 °C: x = exp(l/r) for a drop and exp(-l/r) for a hollow, with l = 2γV/RT = 1.049 nm. The still picture is figs/P8/p8-02-kelvin-curve.py.
+inputs:
+  - key: e
+    label: {en: "Radius, as a power of ten in nanometres", vi: "Bán kính, viết theo số mũ của 10, đơn vị nanomét"}
+    min: 0
+    max: 3
+    step: 0.05
+    start: 1
+readout:
+  - key: r
+    label: {en: "Radius", vi: "Bán kính"}
+    unit: "nm"
+    digits: 1
+  - key: d
+    label: {en: "Relative pressure that a drop needs", vi: "Áp suất tương đối mà giọt nước cần"}
+    digits: 3
+  - key: u
+    label: {en: "Relative pressure that a hollow needs", vi: "Áp suất tương đối mà mặt lõm cần"}
+    digits: 3
+say:
+  tiny:
+    en: "So small a drop has few molecules, and most of them are at the edge. Here the equation is hardly more than a good guess."
+    vi: "Giọt nhỏ như vậy có ít phân tử, và phần lớn nằm ở bề mặt. Ở đây phương trình chỉ hơn một phỏng đoán tốt một chút."
+  matters:
+    en: "The curve matters. In air that is full for a pond, the drop dries out, and the hollow fills with water."
+    vi: "Độ cong có tác dụng rõ. Trong không khí đã bão hoà với mặt ao, giọt nước bị khô đi, còn chỗ lõm thì đầy nước."
+  flat:
+    en: "The face is nearly flat. The difference from a pond is one percent or less, but in a closed box even this decides in the end."
+    vi: "Bề mặt gần như phẳng. Khác biệt so với mặt ao chỉ là một phần trăm hoặc ít hơn, nhưng trong hộp kín, chút khác biệt đó cuối cùng vẫn quyết định."
+# computed again in Python
+checks:
+  - in: {e: 0}
+    out: {r: 1, d: 2.855323327932434, u: 0.3502230343644162, say: tiny}
+  - in: {e: 0.5}
+    out: {r: 3.1622776601683795, d: 1.393448285490103, u: 0.7176441425296817, say: matters}
+  - in: {e: 1}
+    out: {r: 10, d: 1.1106201007264653, u: 0.9003978942447486, say: matters}
+  - in: {e: 2}
+    out: {r: 100, d: 1.0105470833259498, u: 0.9895629966183892, say: matters}
+  - in: {e: 3}
+    out: {r: 1000, d: 1.0010497356736212, u: 0.9989513651158253, say: flat}

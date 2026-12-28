@@ -4,13 +4,15 @@ title: Notes
 
 ## Our numbers
 
-The cells of the 23 metals are from an old collection of powder patterns, measured between 25 and 27 °C [@swanson1953a; @swanson1953; @swanson1954; @swanson1955; @swanson1955a]. We read them from the scanned pages, and no second person has compared them. They stand in `data/M2/metal-cells`. The densities in the figure are from another table [@hubbell2004], and the molar masses are those of today.
+The cells of the 23 metals are from an old collection of powder patterns, measured between 25 and 27 °C [@swanson1953a; @swanson1953; @swanson1954; @swanson1955; @swanson1955a]. We read them from the scanned pages. A second reader, also a program and no person, compared 15 of the 23 with the circular, and all 15 agree. For iron, ruthenium, iridium and osmium it used pictures of the pages, and for the other 11 the text layer of the scans. Eight metals wait for a second look. They stand in `data/M2/metal-cells`. The densities in the figure are from another table [@hubbell2004], and the molar masses are those of today.
 
 Two of the metals gave us trouble. For ruthenium and iridium the density that the old circular prints does not follow from its own cell with the molar masses of today. It does follow with 101.7 and 193.1 g/mol, the values that were in use then. Today they are 101.07 and 192.2. A cell can stay right while the density beside it grows old.
 
 The nine long stacks are records of a database, and we did not open the papers behind them. The letters and the marks were made by a program of ours from the places of the atoms (`data/M2/polytypes`).
 
 The energy of a fault depends on who measured it and how. The three values of @sec:ccp-almost-equal are from an encyclopedia [@wikipediastackingfault2026], and they show the size and not more. The energy of 338 kJ/mol for copper is the heat of formation of its atoms at 25 °C [@wagman1968].
+
+The two cuts in @fig:ccp-sweets-fill-better are from a small simulation of ours. It lets soft balls push each other apart in a box that shrinks to the share we chose. So it shows how such a pile looks, and it does not measure how full one can be.
 
 ## What we did not show
 

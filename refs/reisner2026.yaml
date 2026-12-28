@@ -1,0 +1,16 @@
+key: reisner2026
+type: article
+authors: [B. A. Reisner, A. K. Bentley, J. L. Stewart, J. M. Pratt, S. Lin, J. R. Hallers, J. R. Raker, S. R. Smith]
+title: "How Do Inorganic Students and Instructors Describe Conductivity in Solids?"
+journal: Journal of Chemical Education
+volume: 103
+number: 10
+year: 2026
+pages: 5288-5302
+doi: 10.1021/acs.jchemed.5c01197
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13674064/
+accessed: 2026-12-28
+open: true
+note: "What 117 students and 7 teachers wrote about a graph of the conductivity of pure germanium and of germanium with gallium against the temperature. Licence CC BY."
+uses:
+  M2/08: "How often learners speak of foreign atoms, of bands and of the temperature when they explain how a semiconductor conducts."
