@@ -1,0 +1,12 @@
+key: reineke2013
+type: web
+authors: [S. Reineke, M. A. Baldo]
+title: "Room temperature triplet state spectroscopy of organic semiconductors"
+publisher: arXiv
+year: 2013
+url: https://arxiv.org/abs/1310.3072
+accessed: 2026-12-28
+open: true
+note: "The version on arXiv, number 1310.3072, was read, not the one of the journal. Single values only."
+uses:
+  P9/04: "The gaps between singlet and triplet, the rate constants of light and of loss, the lifetimes of NPB in two plastics, the opening of the camera after the flash, tetracene, and the count of three triplets for each singlet."
