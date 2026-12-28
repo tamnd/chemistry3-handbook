@@ -96,7 +96,7 @@ title: Solutions
 
 *(b)* Line B has a negative $C$. With $C = 2$ the solid holds hardly better than a molecule, so the curve of line C has no knee to speak of.
 
-*(c)* One over slope plus cut is 5, 3.2, 10 and 2.5 mmol/g. Times 100 this is 500, 320, 1000 and 250 m²/g, near enough. The area of B looks quite normal. That is the danger.
+*(c)* One over slope plus cut is 5, 3.2, 10 and 2.5 mmol/g. Times 100 this is 500, 320, 1000 and 250 m²/g, near enough. The area of B looks normal. That is the danger.
 
 *(d)* With a cut of 0.0003 you get $C = 1300$. With $-0.0001$ it is negative. The area stays at 244 m²/g in all three cases. So for a sharp knee say "$C$ is large" and print no digits.
 :::

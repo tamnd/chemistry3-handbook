@@ -26,7 +26,7 @@ After this chapter you can:
 
 - point at the knee of a curve and say what it counts, and why it is not sharp;
 - derive the BET equation from balances;
-- turn measured points into a number of molecules and an area;
+- turn measured points into molecules, and molecules into an area;
 - choose the points by rules and say why the others had to go;
 - state an area together with the choices that made it;
 - say what the "area" of a solid with fine holes is not.

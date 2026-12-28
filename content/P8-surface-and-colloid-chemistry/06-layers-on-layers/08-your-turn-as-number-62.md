@@ -28,7 +28,7 @@ The solid is MCM-41, a silica with pores that are all alike. The table has 20 of
 3. Compute the slope, the cut, $n_\mathrm{m}$, $C$ and the area.
 4. Test the four rules.
 5. Write your result as @sec:bet-write-it-down asks for, in one line with six companions.
-6. *Only now* ask others for theirs. If you are alone, do it again tomorrow with another window that also keeps the rules.
+6. *Only now* ask others for theirs. If nobody is there to ask, do it again tomorrow with another window that also keeps the rules.
 7. How large is the distance between the highest and the lowest result? Divide it by the mean.
 :::
 

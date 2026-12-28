@@ -56,7 +56,7 @@ So what can one person do? Not much about the others. But each one can say what 
 A result and its six companions. With them anybody can repeat the sum. Without them nobody can.
 :::
 
-It is a line of text, and it costs nothing. And there is something better still. *Give the points away.* The area is an opinion about the curve. The curve is what was measured. The authors say it in one sentence: "The 'experiment' is the adsorption isotherm—not the BET area" [@osterrieth2022].
+It is a line of text, and it costs nothing. And there is something better still. *Give the points away.* The area is an opinion about the curve. The curve is what was measured. The authors say so themselves: the experiment "is the adsorption isotherm", and "not the BET area" [@osterrieth2022].
 
 ::: check chk:bet-sixty-one
 1. Why was the scale of each curve changed before the files went out?

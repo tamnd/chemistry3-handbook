@@ -13,7 +13,7 @@ It is the number of molecules in one layer of an equation, times a tile that peo
 What the word on the label says, and what is meant.
 :::
 
-*A test.* Ask for the area with another gas or with another window. The walls stay as they are. If the number moves, it was not a number of the walls alone.
+*A test.* Ask for the area with another gas or with another window. The walls stay as they are. If the number moves, it does not belong only to the walls.
 
 *A better sentence.* "The BET area with nitrogen at 77 K is 1092 m²/g, in the window 0.01 to 0.05."
 :::
@@ -21,7 +21,7 @@ What the word on the label says, and what is meant.
 ::: misconception mis:bet-straight-is-true (Straight is right)
 *"The line is straight, $R^2$ is 0.997, so the area is right."*
 
-The zeolite gave this line with this $R^2$, and with it a negative $C$ (@ex:bet-zeolite). A straight line says that the points lie on a line. It does not say that they know anything about the first layer.
+The zeolite gave this line with this $R^2$, and with it a negative $C$ (@ex:bet-zeolite). A straight line says that the points lie on a line. It does not say that they know anything about the first layer (@sec:bet-the-sentence).
 
 *A test.* Compute $n(1-x)$ for the points of the line. If it falls, the line is worth nothing, however straight it is.
 
@@ -41,7 +41,7 @@ That is true for errors of chance. It is false for points that belong to another
 ::: misconception mis:bet-walk-on-it (Room to walk)
 *"A solid with 7000 m² in a gram has a floor that one could roll out, as large as a football field."*
 
-A single sheet of carbon atoms, one atom thick, has 2630 m² for each gram if you count both of its sides (@exr:bet-seven-thousand). A wall cannot be thinner than one atom. So for a carbon a number far above this is no floor. It can only be a count of molecules in narrow holes, or in rooms between thin bars of atoms.
+A single sheet of carbon atoms, one atom thick, has 2630 m² for each gram if you count both of its sides (@exr:bet-seven-thousand). A wall cannot be thinner than one atom. So for a carbon a number far above this is no floor (@sec:bet-hole-for-two). It can only be a count of molecules in narrow holes, or in rooms between thin bars of atoms.
 
 *A test.* Compute the area that one atom of the solid would have for itself. If it is larger than an atom, ask what is being counted.
 

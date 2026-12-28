@@ -14,7 +14,7 @@ title: Notes
 
 *Invented.* All solids in the problems, except the carbon and the maltodextrin.
 
-*Not found.* A study on what learners believe about the BET area. The wrong ideas in the chapter are heard often, and we found no study of them.
+*Not found.* A study on what learners believe about the BET area. The wrong ideas in the chapter are our guesses.
 
 *Not done.* We did not run the program BETSI. We read its open files and its results.
 

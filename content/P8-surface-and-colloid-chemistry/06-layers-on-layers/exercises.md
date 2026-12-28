@@ -121,7 +121,7 @@ Loose grains, and the same grains pressed into a tablet, for @exr:bet-tablet.
 ::: exercise exr:bet-one-point {level=2 kind=derivation}
 **One point, if C is large.** Some instruments measure only a single point and call the result an area.
 
-- *(a)* Show that for a very large $C$ the equation becomes $n_\mathrm{m} = n(1-x)$.
+- *(a)* Show that for a large $C$ the equation becomes $n_\mathrm{m} = n(1-x)$.
 - *(b)* Show that for any $C$ this short way misses the share $s_0$, the empty seats: $n(1-x) = n_\mathrm{m}(1 - s_0)$.
 - *(c)* How large is the error at $x = 0.20$ for $C = 100$ and for $C = 20$?
 - *(d)* Is it better to measure at $x = 0.10$ or at 0.30? What speaks against 0.30?
