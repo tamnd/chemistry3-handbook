@@ -67,7 +67,7 @@ reviewed_by: ""
 ::: solution exr:wlp-seven
 (a) $2\cos(51{,}43°) = 1{,}247$. Với một phép quay mà mạng cho phép thì đây phải là số nguyên (@eq:wlp-whole). Vậy người thợ sơn nói sai.
 
-(b) Các góc là một, hai và ba lần 51,43°. Tổng của hai mũi tên dài 1 có độ dài $2\cos(\varphi/2)$. Ta được 1,802, 1,247 và 0,445. Số cuối cùng ngắn hơn bước ngắn nhất.
+(b) Các góc là một, hai và ba lần 51,43°. Tổng của hai mũi tên dài 1 có độ dài $2\cos(\varphi/2)$. Ta được 1,802; 1,247 và 0,445. Số cuối cùng ngắn hơn bước ngắn nhất.
 
 (c) Hiệu có độ dài $2\sin(\varphi/2)$ với $\varphi = 51{,}43°$, tức là 0,868. Nó ngắn hơn 1 khi $\varphi$ nhỏ hơn 60°. Vậy hình vẽ đơn giản này loại hết các bậc từ 7 trở đi. Chỉ với bậc 5 thì ta cần đến tổng thay cho hiệu.
 :::

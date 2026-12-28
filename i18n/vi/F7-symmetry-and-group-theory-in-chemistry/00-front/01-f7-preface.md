@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một bông tuyết nằm trên chiếc găng tay sẫm màu. Có người bảo bạn quay mặt đi, rồi quay chiếc găng 60°. Bạn nhìn lại. Bông tuyết đã bị quay hay chưa?
 
-Bạn không nói được. Một bông tuyết có sáu nhánh như nhau trông vẫn y như trước, và đặt dụng cụ đo nào lên trên nó cũng vậy, dụng cụ ấy không nói gì cho bạn. Sau phép quay, mọi thứ vẫn như cũ, và có vẻ như không có gì xảy ra. Cuốn sách này nói về cái "không có gì" ấy.
+Bạn không biết được. Một bông tuyết có sáu nhánh như nhau trông vẫn y như trước, và đặt dụng cụ đo nào lên trên nó cũng vậy, dụng cụ ấy không nói gì cho bạn. Sau phép quay, mọi thứ vẫn như cũ, và có vẻ như không có gì xảy ra. Cuốn sách này nói về cái "không có gì" ấy.
 
 ::: figure fig:f7-nothing-happens {fig=f7-00-nothing-happens width=1}
 Hình vẽ một bông tuyết trước và sau khi quay 60°, với một nhánh được đánh dấu cho chúng ta. Không có dấu ấy thì hai hình giống hệt nhau. Hình thứ ba là bông tuyết sau khi quay 40°, và ở đó bạn nhận ra được. Bông tuyết thật không đều bằng hình vẽ này.

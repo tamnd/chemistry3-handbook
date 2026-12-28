@@ -1,12 +1,12 @@
 ---
 title: Bạn nhìn trong bao lâu
 source: content/F7-symmetry-and-group-theory-in-chemistry/14-fluxional-molecules/01-how-long-you-look.md
-source_hash: c2545984
+source_hash: 6bf9b4c0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn có hai bức ảnh chụp cùng một cái quạt. Trên bức này nó có ba cánh. Trên bức kia nó là một cái đĩa xám, và bạn nhìn xuyên qua được đến bức tường phía sau. Bức nào cho thấy cái quạt đúng như nó là?
+Bạn có hai bức ảnh chụp cùng một cái quạt. Trên bức này nó có ba cánh. Trên bức kia nó là một cái đĩa xám, và bạn nhìn xuyên qua được đến bức tường phía sau. Bức nào cho thấy cái quạt đúng như thật?
 
 ## Màn trập và cái quạt {#sec:flx-fan}
 
@@ -32,10 +32,10 @@ Bây giờ hãy để cái còi thay đổi. Nó phát nốt này, nhảy sang n
 
 Đó chính là trường hợp của các nguyên tử fluorine. Một nguyên tử fluorine trong tam giác trả lời ở một tần số, và một nguyên tử trên trục trả lời ở một tần số khác. Nếu nguyên tử nào cũng ở nguyên chỗ đủ lâu, dụng cụ phân biệt được hai tần số. Nếu các nguyên tử đổi chỗ trước khi chỗ khác nhau kịp lộ ra, dụng cụ thấy một tần số, tức là trung bình.
 
-::: proposition prop:flx-shutter (Quy tắc màn trập) {lean="none: chỉ phát biểu; nhà của nó là Tập A2, và phép tính thuộc về Tập P15"}
+::: proposition prop:flx-shutter (Quy tắc màn trập) {lean="none: chỉ nêu ra; nhà của nó là Tập A2, và phép tính thuộc về Tập P15"}
 Hai vạch mạnh như nhau nằm cách nhau $\Delta\nu$, tính bằng số sóng mỗi giây. Các nguyên tử nhảy qua lại giữa hai chỗ, và trung bình mỗi nguyên tử nhảy $k$ lần trong một giây. Khi $k$ tăng, hai vạch rộng ra và tiến lại gần nhau. Chúng là một vạch khi $k$ lớn hơn
-$$ \frac{\pi\,\Delta\nu}{\sqrt 2} \approx 2.22\,\Delta\nu . $$ {#eq:flx-shutter}
-**Ở đây điều này chỉ được phát biểu, không được chứng minh.** Chương 9 của Tập A2 dùng nó để đo. Chúng ta còn dùng nó như một quy tắc ước chừng cho các phương pháp khác, và cho những vạch không mạnh như nhau.
+$$ \frac{\pi\,\Delta\nu}{\sqrt 2} \approx \qty{2.22}{}\,\Delta\nu . $$ {#eq:flx-shutter}
+**Ở đây điều này chỉ được nêu ra, không được chứng minh.** Chương 9 của Tập A2 dùng nó để đo. Chúng ta còn dùng nó như một quy tắc ước chừng cho các phương pháp khác, và cho những vạch không mạnh như nhau.
 :::
 
 ::: figure fig:flx-two-lines {fig=f7-14-two-lines-meet width=1 interactive=two-lines-meet}
@@ -76,7 +76,7 @@ Cái vòng lật được. Đầu đang chỉ lên thì đi xuống, đầu đan
 Cyclohexane trước và sau khi lật. Các quả cầu sẫm là chính sáu nguyên tử hydrogen ấy trong cả hai hình.
 :::
 
-Lần lật này cần khoảng 43 kJ/mol [@shainyan2020]. Khi trời lạnh, ít phân tử có được chừng ấy, và các nguyên tử ở nguyên chỗ rất lâu. Vậy bạn chọn được bức ảnh mình muốn bằng cái nhiệt kế. Không có gì nhảy từ bức ảnh này sang bức ảnh kia. Ở khoảng giữa, các vạch rộng dần ra, như trong @fig:flx-two-lines.
+Lần lật này cần khoảng 43 kJ/mol [@shainyan2020]. Khi lạnh, ít phân tử có được chừng ấy, và các nguyên tử ở nguyên chỗ rất lâu. Vậy bạn chọn được bức ảnh mình muốn bằng cái nhiệt kế. Không có gì nhảy từ bức ảnh này sang bức ảnh kia. Ở khoảng giữa, các vạch rộng dần ra, như trong @fig:flx-two-lines.
 
 Hãy so sánh với benzene. Nó cũng chỉ có một loại hydrogen, nhưng vì một lí do khác: vòng của nó đứng yên, và các phép quay 60° đưa nguyên tử hydrogen này đến chỗ nguyên tử hydrogen khác. Không phép nào của cái ghế đưa một nguyên tử hydrogen dọc trục đến chỗ một nguyên tử chỉ ra ngoài. Vậy một vạch có thể đến từ một *phép*, hoặc từ một *chuyển động*. Phổ đo ở một nhiệt độ không cho bạn biết là cái nào.
 

@@ -38,7 +38,7 @@ Sau chương này, bạn có thể:
 2. Hai gương gặp nhau dưới góc 30°. Làm cả hai liền nhau thì được phép gì?
 3. Một hình năm cạnh đều bằng giấy nằm trên bàn. Có bao nhiêu phép quay đưa nó về như cũ, nếu tính cả phép $E$?
 4. Bạn viết cùng một phép quay hai lần, một lần với các trục của bạn, một lần với các trục của người bạn. Con số nào của ma trận vẫn giữ nguyên?
-5. Quay nửa vòng, rồi phản chiếu qua một gương nằm ngang trục quay. Bạn được phép gì?
+5. Quay nửa vòng, rồi phản chiếu qua một gương vuông góc với trục quay. Bạn được phép gì?
 
 Trả lời: Ở câu 1, đó là −1 (@ex:mtx-turn-120). Ở câu 2, đó là phép quay 60°, gấp đôi góc giữa hai gương (@prop:kal-two-mirrors). Ở câu 3 có năm phép: quay 0°, 72°, 144°, 216° và 288°. Ở câu 4, đó là tổng đường chéo, tức là đặc biểu (@der:mtx-trace-stays). Ở câu 5, bạn được phép nghịch đảo (@prop:kal-s-one-two).
 

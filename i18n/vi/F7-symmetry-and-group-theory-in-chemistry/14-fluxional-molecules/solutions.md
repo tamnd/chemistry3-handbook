@@ -26,7 +26,7 @@ reviewed_by: ""
 1. Trong hình, 2 và 3 nằm trên trục, còn 1, 4 và 5 nằm trong tam giác. Sau bước này, 4 và 5 nằm trên trục.
 2. Năm. Không dạng nào đặc biệt cả, vì bạn được quyền đặt cho các nguyên tử những cái tên khác.
 3. Mười. Bây giờ có $120/2 = 60$ thứ tự, và mỗi dạng ứng với sáu thứ tự.
-4. Các nguyên tử fluorine rời nguyên tử phosphorus của mình và đổi bạn cặp, nhanh hơn mức cần để phân biệt hai vạch.
+4. Các nguyên tử fluorine rời nguyên tử phosphorus của mình để sang một nguyên tử phosphorus khác, nhanh hơn mức cần để phân biệt hai vạch.
 :::
 
 ::: answer chk:flx-exchanges
@@ -101,7 +101,7 @@ reviewed_by: ""
 
 (c) Hai chỗ trong sáu chỗ: $6 \times 5/2 = 15$. Chia cho 24 thì được 0,625.
 
-(d) Hai B cạnh nhau (12 cách) hoặc đối nhau (3 cách). Vậy có hai dạng. Phần dẫn giải nói "một phép quay để mọi số ở nguyên chỗ thì chính là $E$". Khi có phối tử như nhau, một phép quay có thể đổi chỗ mà vẫn để *hình vẽ* như cũ. Khi đó các đống to nhỏ khác nhau, 12 và 3, chứ không phải 24.
+(d) Hai B cạnh nhau (12 cách) hoặc đối nhau (3 cách). Vậy có hai dạng. Phần suy dẫn nói "một phép quay để mọi số ở nguyên chỗ thì chính là $E$". Khi có phối tử như nhau, một phép quay có thể đổi chỗ mà vẫn để *hình vẽ* như cũ. Khi đó các đống to nhỏ khác nhau, 12 và 3, chứ không phải 24.
 :::
 
 ::: answer exr:flx-table-of-three
@@ -155,7 +155,7 @@ Hàng một và hàng hai: $1 + 2 - 3 = 0$. Hàng một và hàng ba: $2 - 2 + 0
 
 (d) Số mũ là $132\,000/(19{,}1 \times 298) = 23{,}2$. Từ đó có $6{,}4\times10^{-11}$ bước mỗi giây, hay một bước trong $1{,}6\times10^{10}$ s. Một năm có $3{,}2\times10^{7}$ s, vậy là khoảng 500 năm. Độ cao thay đổi 5 % thì kết quả thay đổi 14 lần, nên hãy nói "vài trăm hoặc vài nghìn năm".
 
-(e) Số mũ là 4,25, và quy tắc cho $5{,}6\times10^{8}$ lần mỗi giây. Với nhịp lật 42 ps, trong một giây nguyên tử có mặt ở mỗi phía $2{,}4\times10^{10}$ lần. Quy tắc chỉ biết những phân tử trèo qua ngọn đồi. Nó không biết đường hầm.
+(e) Số mũ là 4,25, và quy tắc cho $5{,}6\times10^{8}$ lần mỗi giây. Với nhịp lật 42 ps, trong một giây nguyên tử có mặt ở mỗi phía $2{,}4\times10^{10}$ lần. Quy tắc chỉ biết những phân tử trèo qua ngọn đồi. Nó không biết đến sự xuyên hầm.
 :::
 
 ::: answer exr:flx-bands-of-pf5

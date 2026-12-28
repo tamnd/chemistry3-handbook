@@ -114,7 +114,7 @@ Tên ấy là $P6_3/mmc$ (@fig:wlp-three-views). Hãy đọc to lên: "P sáu ba
 Các nguyên tử oxygen của nước đá, với một trục xoắn và một mặt trượt. Phép quay 60° mà không kèm phép đẩy thì đặt các nguyên tử ra bên cạnh chỗ của chúng.
 :::
 
-Một lời cho ngay thẳng. Trong nước đá, nguyên tử oxygen nào cũng có một chỗ, nhưng các nguyên tử hydrogen thì không giữ mãi một chỗ. Giữa hai nguyên tử oxygen có hai chỗ cho hydrogen, và tính trung bình thì mỗi chỗ có người ngồi một nửa số lần. Cái tên $P6_3/mmc$ thuộc về *trung bình* ấy. Một mẩu nước đá riêng lẻ, với mỗi nguyên tử hydrogen ở đúng chỗ của nó lúc này, không có lấy một phép nào trong số đó. Đối xứng trong tinh thể thường là một câu nói về trung bình trên rất nhiều ô.
+Một lời cho ngay thẳng. Trong nước đá, nguyên tử oxygen nào cũng có một chỗ, nhưng các nguyên tử hydrogen thì không giữ mãi một chỗ. Giữa hai nguyên tử oxygen có hai chỗ cho hydrogen, và tính trung bình thì mỗi chỗ chỉ được lấp một nửa. Cái tên $P6_3/mmc$ thuộc về *trung bình* ấy. Một mẩu nước đá riêng lẻ, với mỗi nguyên tử hydrogen ở đúng chỗ của nó lúc này, không có lấy một phép nào trong số đó. Đối xứng trong tinh thể thường là một câu nói về trung bình trên rất nhiều ô.
 
 ::: figure fig:wlp-check-names {fig=f7-13-check-read-the-name width=1}
 Cho phần tự kiểm tra: ba cái tên, từng chữ một, với những ô trống.
