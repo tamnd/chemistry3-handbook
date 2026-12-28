@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-03-error-queue-of-atoms from figs/P10/p10-03-atoms.py, function queue; fig:clk-error-queue -->
-<metadata id="m3-figure">{"name": "p10-03-error-queue-of-atoms", "source": "figs/P10/p10-03-atoms.py", "function": "queue", "labels": ["fig:clk-error-queue"], "sha256": "f3dce0e50ae3bb61789838b25f178998834a094c5b1387f4f6e235f2534fa80b", "kind": "mechanism", "alt": "Left, five discs stand in a queue before a door with the tickets 1 to 5, and a red cross lies over the picture. Right, nine discs each have a die beside them. One die shows one pip in red, and its place is empty."}</metadata>
+<metadata id="m3-figure">{"name": "p10-03-error-queue-of-atoms", "source": "figs/P10/p10-03-atoms.py", "function": "queue", "labels": ["fig:clk-error-queue"], "sha256": "354b29131fddd169519fe125bf12fe62fc65b00438641e47ec53a9a3c1017309", "kind": "mechanism", "alt": "Left, five discs stand in a queue before a door with the tickets 1 to 5, and a red cross lies over the picture. Right, nine discs each have a die beside them. One die shows one pip in red, and its place is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

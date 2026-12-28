@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-01-weight-gives-tension from figs/P8/p8-01-weight-gives-tension.py, function weight_gives; fig:dro-weight-gives-tension -->
-<metadata id="m3-figure">{"name": "p8-01-weight-gives-tension", "source": "figs/P8/p8-01-weight-gives-tension.py", "function": "weight_gives", "labels": ["fig:dro-weight-gives-tension"], "sha256": "e5f283fea4dcdbce3d2262a6552ab8966af79af59a48f6352f820645c3d4f7e7", "kind": "graph", "alt": "The mass of a drop in milligrams against the surface tension from 0 to 80 millinewtons per metre, for tubes with a radius of 1.8, 2.5 and 3.5 millimetres. Three nearly straight lines rise from the direction of zero. The widest tube is highest."}</metadata>
+<metadata id="m3-figure">{"name": "p8-01-weight-gives-tension", "source": "figs/P8/p8-01-weight-gives-tension.py", "function": "weight_gives", "labels": ["fig:dro-weight-gives-tension"], "sha256": "42936a2fec53ea45e7b0e72150a868bae662401350d7842599088006a9d60049", "kind": "graph", "alt": "The mass of a drop in milligrams against the surface tension from 0 to 80 millinewtons per metre, for tubes with a radius of 1.8, 2.5 and 3.5 millimetres. Three nearly straight lines rise from the direction of zero. The widest tube is highest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

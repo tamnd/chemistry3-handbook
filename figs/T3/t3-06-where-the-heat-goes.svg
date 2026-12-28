@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-06-where-the-heat-goes from figs/T3/t3-06-where-the-heat-goes.py, function views; fig:nrj-where-the-heat-goes -->
-<metadata id="m3-figure">{"name": "t3-06-where-the-heat-goes", "source": "figs/T3/t3-06-where-the-heat-goes.py", "function": "views", "labels": ["fig:nrj-where-the-heat-goes"], "sha256": "22bfffbbdc66828dd510db6bdeb83694070c94cd83523675c9e47c7c111bf494", "kind": "drawing", "alt": "A broad band of 24.9 megajoules comes from the left and divides into five. The broadest one, 20.7, goes to part. Dry has 2.59, warm 1.25, stir 0.29 and pump 0.1, a line as thin as a hair."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-where-the-heat-goes", "source": "figs/T3/t3-06-where-the-heat-goes.py", "function": "views", "labels": ["fig:nrj-where-the-heat-goes"], "sha256": "2df836096fc0ccc3edb7b3132e712bd3e074fdb4d1d146e9963dbe3435cb3cec", "kind": "drawing", "alt": "A broad band of 24.9 megajoules comes from the left and divides into five. The broadest one, 20.7, goes to part. Dry has 2.59, warm 1.25, stir 0.29 and pump 0.1, a line as thin as a hair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

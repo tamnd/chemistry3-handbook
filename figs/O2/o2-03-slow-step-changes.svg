@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o2-03-slow-step-changes from figs/O2/o2-03-slow-step-changes.py, function slow_step; fig:imi-slow-step -->
-<metadata id="m3-figure">{"name": "o2-03-slow-step-changes", "source": "figs/O2/o2-03-slow-step-changes.py", "function": "slow_step", "labels": ["fig:imi-slow-step"], "sha256": "561ac331655471c2907a8783fb1d0ad4d064bd66ace5ba2caa09d389dc32792d", "kind": "energy-profile", "alt": "Two energy curves, each with two passes and a valley between them. Left, pH 1: the first pass, the attack, is the higher one, by 11 kilojoules per mole, and the start lies deep, because the amine has a proton. Right, pH 7: the second pass, the loss of water, is the higher one, by 23 kilojoules per mole. The highest pass of each curve has a dot."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-slow-step-changes", "source": "figs/O2/o2-03-slow-step-changes.py", "function": "slow_step", "labels": ["fig:imi-slow-step"], "sha256": "dee9c36b9ef5602367e85ae73e5854244c04a7d4e0d81037cdc5adb121bc6e88", "kind": "energy-profile", "alt": "Two energy curves, each with two passes and a valley between them. Left, pH 1: the first pass, the attack, is the higher one, by 11 kilojoules per mole, and the start lies deep, because the amine has a proton. Right, pH 7: the second pass, the loss of water, is the higher one, by 23 kilojoules per mole. The highest pass of each curve has a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

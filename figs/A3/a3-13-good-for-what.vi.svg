@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.96pt" height="140.47pt" viewBox="0 0 327.96 140.47">
 <!-- figure a3-13-good-for-what from figs/A3/a3-13-question.py, function rulers; fig:vad-good-for-what -->
-<metadata id="m3-figure">{"name": "a3-13-good-for-what", "source": "figs/A3/a3-13-question.py", "function": "rulers", "labels": ["fig:vad-good-for-what"], "sha256": "d7225184b86ba6adac7dbd03cab2bf9e89040415596eeb566d380c91fffe09bd", "kind": "drawing", "sidecar": "416e85921bb900a2ffecec3ce5c42e995c7703ae601dd9e89aacac2e2fbbd3ea", "alt": "Left: a long tape measure lies along a field with grass and a fence; its marks are metres. Right: under a round lens a hair lies on a tiny scale with marks of a hundredth of a millimetre."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-good-for-what", "source": "figs/A3/a3-13-question.py", "function": "rulers", "labels": ["fig:vad-good-for-what"], "sha256": "d7225184b86ba6adac7dbd03cab2bf9e89040415596eeb566d380c91fffe09bd", "kind": "drawing", "sidecar": "b4f56d552b1b475713001ee36c63b2d89a1be4268f876f742d453e29e4b890dc", "alt": "Left: a long tape measure lies along a field with grass and a fence; its marks are metres. Right: under a round lens a hair lies on a tiny scale with marks of a hundredth of a millimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

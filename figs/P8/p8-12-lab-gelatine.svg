@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure p8-12-lab-gelatine from figs/P8/p8-12-gels.py, function gelatine; fig:fom-lab-gelatine -->
-<metadata id="m3-figure">{"name": "p8-12-lab-gelatine", "source": "figs/P8/p8-12-gels.py", "function": "gelatine", "labels": ["fig:fom-lab-gelatine"], "sha256": "a0391a9c203ab69c35ebe64a3e577fdeb2bd55d01bd9c5e7140b6dfbb24d7e39", "kind": "apparatus", "alt": "Two pictures. The first day: a cup with a strong liquid stands above four cups, and arrows go down to them. They carry the numbers 0.5, 1, 2 and 3 percent. The next day: a cup of jelly with a ruler over its rim, and a coin lies on the jelly. A label says LAB, DO NOT EAT, DO NOT DRINK."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-lab-gelatine", "source": "figs/P8/p8-12-gels.py", "function": "gelatine", "labels": ["fig:fom-lab-gelatine"], "sha256": "578761e24fdaf5dfe21e4402b1595d9d2285a500642ca6797ad5460ed4f8a1ac", "kind": "apparatus", "alt": "Two pictures. The first day: a cup with a strong liquid stands above four cups, and arrows go down to them. They carry the numbers 0.5, 1, 2 and 3 percent. The next day: a cup of jelly with a ruler over its rim, and a coin lies on the jelly. A label says LAB, DO NOT EAT, DO NOT DRINK."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

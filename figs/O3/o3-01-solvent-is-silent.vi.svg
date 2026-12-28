@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.02pt" height="165.67pt" viewBox="0 0 378.02 165.67">
 <!-- figure o3-01-solvent-is-silent from figs/O3/o3-01-solvent-is-silent.py, function solvent_is_silent; fig:evi-solvent-is-silent -->
-<metadata id="m3-figure">{"name": "o3-01-solvent-is-silent", "source": "figs/O3/o3-01-solvent-is-silent.py", "function": "solvent_is_silent", "labels": ["fig:evi-solvent-is-silent"], "sha256": "88241442a7633ad95f8dbd90d96c12103dce5e85b146c110425dc77a0592b738", "kind": "graph", "sidecar": "e7c281bf40874b1dbc5cf9842d9a32212efc7e1a3cdb0d8adfa5b92386438b4a", "alt": "The rate against the concentration of A in water. The line for a pass without water and the line for a pass with two water molecules are the same straight line through zero."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-solvent-is-silent", "source": "figs/O3/o3-01-solvent-is-silent.py", "function": "solvent_is_silent", "labels": ["fig:evi-solvent-is-silent"], "sha256": "7e2ac49a05a40eabf6d478fb94da23c663b0f7576a489dc9079faf5048c5a872", "kind": "graph", "sidecar": "e7c281bf40874b1dbc5cf9842d9a32212efc7e1a3cdb0d8adfa5b92386438b4a", "alt": "The rate against the concentration of A in water. The line for a pass without water and the line for a pass with two water molecules are the same straight line through zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

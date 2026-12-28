@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p10-05-matter-meets-antimatter from figs/P10/p10-05-light.py, function meets; fig:rys-meets -->
-<metadata id="m3-figure">{"name": "p10-05-matter-meets-antimatter", "source": "figs/P10/p10-05-light.py", "function": "meets", "labels": ["fig:rys-meets"], "sha256": "dade36d93b215910bbb99c17d58f3d66f8343fb26a90ae2c73abbae70e4679c1", "kind": "drawing", "alt": "Left, a nucleus of fluorine-18 sends out a positron, whose way through water is crooked and ends at an electron. Two photons of 511 keV fly off from there in opposite directions, one to the upper left and one to the lower right."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-matter-meets-antimatter", "source": "figs/P10/p10-05-light.py", "function": "meets", "labels": ["fig:rys-meets"], "sha256": "8ec0aeb4caedbe4f7ab664f855f4d86e695e4a59abbbefe7c674f9876a51ae18", "kind": "drawing", "alt": "Left, a nucleus of fluorine-18 sends out a positron, whose way through water is crooked and ends at an electron. Two photons of 511 keV fly off from there in opposite directions, one to the upper left and one to the lower right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

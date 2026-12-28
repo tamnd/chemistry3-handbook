@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p10-05-wall-or-lottery from figs/P10/p10-05-layers.py, function wall; fig:rys-wall -->
-<metadata id="m3-figure">{"name": "p10-05-wall-or-lottery", "source": "figs/P10/p10-05-layers.py", "function": "wall", "labels": ["fig:rys-wall"], "sha256": "c72e9dd594fee462e126bb2143cd9ce6d58453591d9e65617807e7bdccc81317", "kind": "graph", "alt": "Two graphs of what is left in percent. Left, alpha particles in water over 0 to 80 micrometres: the line stays at 100 and falls steeply to zero at 43. Right, photons in water over 0 to 40 centimetres: the curve falls from the start, to 50 at 8.1 centimetres and to 3 at 40."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-wall-or-lottery", "source": "figs/P10/p10-05-layers.py", "function": "wall", "labels": ["fig:rys-wall"], "sha256": "f7578bd1786f09b2cd8fb7ff1cde79f441fd67017f6548c0384a82a04f039a7c", "kind": "graph", "alt": "Two graphs of what is left in percent. Left, alpha particles in water over 0 to 80 micrometres: the line stays at 100 and falls steeply to zero at 43. Right, photons in water over 0 to 40 centimetres: the curve falls from the start, to 50 at 8.1 centimetres and to 3 at 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

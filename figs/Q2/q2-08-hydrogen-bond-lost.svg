@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure q2-08-hydrogen-bond-lost from figs/Q2/q2-08-hydrogen-bond-lost.py, function chart; fig:sur-hydrogen-bond-lost -->
-<metadata id="m3-figure">{"name": "q2-08-hydrogen-bond-lost", "source": "figs/Q2/q2-08-hydrogen-bond-lost.py", "function": "chart", "labels": ["fig:sur-hydrogen-bond-lost"], "sha256": "1107a5933d7142f5906f79452d60040c90729b5f67aa2be8c5c5ee481f2f57df", "kind": "particles", "alt": "Left, a chloride ion with six water molecules. Each points one hydrogen atom at the ion, with a dotted line, and each also holds a water molecule of an outer ring of six. Right, the same ion in a round hole in an even blue body."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-hydrogen-bond-lost", "source": "figs/Q2/q2-08-hydrogen-bond-lost.py", "function": "chart", "labels": ["fig:sur-hydrogen-bond-lost"], "sha256": "1c77ea93788dc761a305e5553949d8705d60468d9510a1f4dbb8f296ff947b24", "kind": "particles", "alt": "Left, a chloride ion with six water molecules. Each points one hydrogen atom at the ion, with a dotted line, and each also holds a water molecule of an outer ring of six. Right, the same ion in a round hole in an even blue body."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

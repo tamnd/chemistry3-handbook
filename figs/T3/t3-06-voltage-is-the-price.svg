@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.63pt" height="204.03pt" viewBox="0 0 368.63 204.03">
 <!-- figure t3-06-voltage-is-the-price from figs/T3/t3-06-voltage-is-the-price.py, function views; fig:nrj-voltage-is-the-price -->
-<metadata id="m3-figure">{"name": "t3-06-voltage-is-the-price", "source": "figs/T3/t3-06-voltage-is-the-price.py", "function": "views", "labels": ["fig:nrj-voltage-is-the-price"], "sha256": "50a34c9cdaef05431f78a8f8b7d25434ebe08e99ac46f997db9730e4f408ab10", "kind": "graph", "alt": "Three straight lines from zero, for one, two and four electrons. To the right the voltage up to 4 volts, upwards the energy up to 1600 kilojoules. A point on the line for two electrons stands at 2 volts and 386 kilojoules."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-voltage-is-the-price", "source": "figs/T3/t3-06-voltage-is-the-price.py", "function": "views", "labels": ["fig:nrj-voltage-is-the-price"], "sha256": "8796f565f6b811ab42006c7181908e9df6e703dc01e17ddc2ed232d872bb4862", "kind": "graph", "alt": "Three straight lines from zero, for one, two and four electrons. To the right the voltage up to 4 volts, upwards the energy up to 1600 kilojoules. A point on the line for two electrons stands at 2 volts and 386 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

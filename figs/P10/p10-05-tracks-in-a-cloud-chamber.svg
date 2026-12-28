@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.25pt" height="104.86pt" viewBox="0 0 383.25 104.86">
 <!-- figure p10-05-tracks-in-a-cloud-chamber from figs/P10/p10-05-heavy.py, function tracks; fig:rys-tracks -->
-<metadata id="m3-figure">{"name": "p10-05-tracks-in-a-cloud-chamber", "source": "figs/P10/p10-05-heavy.py", "function": "tracks", "labels": ["fig:rys-tracks"], "sha256": "f560e17763ba2cd76f518ed55f1148f018ba4b7269f37d6be08305a2331bde35", "kind": "photograph", "alt": "A dark photograph with bright tracks. At the lower left a short, straight and thick track with the letter a. From the left to the upper right a long straight track with the letter b. Small hooks stand at its sides, and the largest has the letter c."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-tracks-in-a-cloud-chamber", "source": "figs/P10/p10-05-heavy.py", "function": "tracks", "labels": ["fig:rys-tracks"], "sha256": "5f5a5a3e822d485de03a81a294b9803efe42a900f128fd81096935159d6409b4", "kind": "photograph", "alt": "A dark photograph with bright tracks. At the lower left a short, straight and thick track with the letter a. From the left to the upper right a long straight track with the letter b. Small hooks stand at its sides, and the largest has the letter c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

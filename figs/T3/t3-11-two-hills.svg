@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t3-11-two-hills from figs/T3/t3-11-two-hills.py, function fig; fig:fpr-hills -->
-<metadata id="m3-figure">{"name": "t3-11-two-hills", "source": "figs/T3/t3-11-two-hills.py", "function": "fig", "labels": ["fig:fpr-hills"], "sha256": "ebd233cb0137bfec297d725c82b48ded8035f2f7f9b3aec2e4480f21d9109d0e", "kind": "graph", "alt": "Two hills of steps over the result from 0 to 3.5. Hill A, full line, has its top near 1 at 14 percent of the draws in one step. Hill B, dashed line, is lower and wider and has its top near 1.4. They overlap from about 0.7 to 2."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-two-hills", "source": "figs/T3/t3-11-two-hills.py", "function": "fig", "labels": ["fig:fpr-hills"], "sha256": "a9937e8f6b27d8a3d72bacef6edb495e35a732137caea6d315004efae1abb8b3", "kind": "graph", "alt": "Two hills of steps over the result from 0 to 3.5. Hill A, full line, has its top near 1 at 14 percent of the draws in one step. Hill B, dashed line, is lower and wider and has its top near 1.4. They overlap from about 0.7 to 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

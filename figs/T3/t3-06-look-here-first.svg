@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure t3-06-look-here-first from figs/T3/t3-06-look-here-first.py, function views; fig:nrj-look-here-first -->
-<metadata id="m3-figure">{"name": "t3-06-look-here-first", "source": "figs/T3/t3-06-look-here-first.py", "function": "views", "labels": ["fig:nrj-look-here-first"], "sha256": "4b9e689a3ad32787c1b5c126348295fb419b1ec1d03901b16885957a9b86b1f3", "kind": "drawing", "alt": "A chain of four boxes with a dotted line around them: warm, stir, part, dry. Into each one leads a red or blue wavy arrow from above. From the left comes the mixture, and to the right one kilogram of dry product leaves."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-look-here-first", "source": "figs/T3/t3-06-look-here-first.py", "function": "views", "labels": ["fig:nrj-look-here-first"], "sha256": "23d67a857be75ba4e08db106f189c19db63b136443cf4fe41d94cf2c5e2832d0", "kind": "drawing", "alt": "A chain of four boxes with a dotted line around them: warm, stir, part, dry. Into each one leads a red or blue wavy arrow from above. From the left comes the mixture, and to the right one kilogram of dry product leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

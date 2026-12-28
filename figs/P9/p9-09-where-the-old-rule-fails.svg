@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.64pt" height="183.67pt" viewBox="0 0 375.64 183.67">
 <!-- figure p9-09-where-the-old-rule-fails from figs/P9/p9-09-curves.py, function rule; fig:ret-old-rule -->
-<metadata id="m3-figure">{"name": "p9-09-where-the-old-rule-fails", "source": "figs/P9/p9-09-curves.py", "function": "rule", "labels": ["fig:ret-old-rule"], "sha256": "e18d73869e35c5d6bb7d09c92249943159a1f1510eede57f811b67042c909ae3", "kind": "graph", "alt": "A curve that falls from left to right. To the right the gap between two states from 0 to 300 kJ/mol, upward the time h divided by the gap in femtoseconds. A grey stripe from 10 to 30 fs marks a swing of a bond. At 11 kJ/mol the time is 36 fs, at 275 it is 1.5 fs."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-where-the-old-rule-fails", "source": "figs/P9/p9-09-curves.py", "function": "rule", "labels": ["fig:ret-old-rule"], "sha256": "26ca3d70823bd9c2f2fe41af12cb3a094cef82555044f4ca51956212657cfab4", "kind": "graph", "alt": "A curve that falls from left to right. To the right the gap between two states from 0 to 300 kJ/mol, upward the time h divided by the gap in femtoseconds. A grey stripe from 10 to 30 fs marks a swing of a bond. At 11 kJ/mol the time is 36 fs, at 275 it is 1.5 fs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

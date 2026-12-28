@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.67pt" viewBox="0 0 378.1 176.67">
 <!-- figure p10-05-three-ways-to-get-less from figs/P10/p10-05-distance.py, function ways; fig:rys-three-ways -->
-<metadata id="m3-figure">{"name": "p10-05-three-ways-to-get-less", "source": "figs/P10/p10-05-distance.py", "function": "ways", "labels": ["fig:rys-three-ways"], "sha256": "1021d072521b9ab5cc1be442eba378d7d8f3badc6676ac4665ec9957113e64e3", "kind": "graph", "alt": "Five bars of the dose that is left, in percent. One metre, one hour and nothing in between: 100. Three metres: 11. Twenty minutes: 33. One centimetre of lead: 29. All three together: 1."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-three-ways-to-get-less", "source": "figs/P10/p10-05-distance.py", "function": "ways", "labels": ["fig:rys-three-ways"], "sha256": "4e1db29e1eca9674ddd09f6ea92175893127dfe0062f1c1cf3ba89db5843dacd", "kind": "graph", "alt": "Five bars of the dose that is left, in percent. One metre, one hour and nothing in between: 100. Three metres: 11. Twenty minutes: 33. One centimetre of lead: 29. All three together: 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

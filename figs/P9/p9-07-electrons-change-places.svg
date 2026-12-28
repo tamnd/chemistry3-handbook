@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-07-electrons-change-places from figs/P9/p9-07-pictures.py, function electrons; fig:rul-electrons -->
-<metadata id="m3-figure">{"name": "p9-07-electrons-change-places", "source": "figs/P9/p9-07-pictures.py", "function": "electrons", "labels": ["fig:rul-electrons"], "sha256": "87e2ce9edbbb4ffdafa481d344cedf5dc25693c32551cb47f3a97e40f4220889", "kind": "story", "alt": "Before: the giver has one electron in its lower orbital and one in its upper orbital, the taker has two in the lower one. An arrow leads the upper electron of the giver to the upper orbital of the taker, another one leads a lower electron of the taker to the lower orbital of the giver. After: the giver has two electrons in the lower orbital, and the taker has one below and one above."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-electrons-change-places", "source": "figs/P9/p9-07-pictures.py", "function": "electrons", "labels": ["fig:rul-electrons"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "alt": "Before: the giver has one electron in its lower orbital and one in its upper orbital, the taker has two in the lower one. An arrow leads the upper electron of the giver to the upper orbital of the taker, another one leads a lower electron of the taker to the lower orbital of the giver. After: the giver has two electrons in the lower orbital, and the taker has one below and one above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

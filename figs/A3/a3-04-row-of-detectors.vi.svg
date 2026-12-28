@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-04-row-of-detectors from figs/A3/a3-04-machine.py, function row; fig:grt-row -->
-<metadata id="m3-figure">{"name": "a3-04-row-of-detectors", "source": "figs/A3/a3-04-machine.py", "function": "row", "labels": ["fig:grt-row"], "sha256": "0be0ea7e8387653e88aec95160f776430b31b6727ee9d41ad9bcfc6b3eb91f26", "kind": "apparatus", "sidecar": "d78c5c23506eeccff09e4c3e5acb04382ad01b7c3db56982d682633425e2cdfa", "alt": "White light comes through one slit to a grating. The colours leave it in many directions and fall on a row of 16 small detectors, from violet to red. Beside each detector a bar shows its reading, so that the row draws a whole spectrum at once."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-row-of-detectors", "source": "figs/A3/a3-04-machine.py", "function": "row", "labels": ["fig:grt-row"], "sha256": "0be0ea7e8387653e88aec95160f776430b31b6727ee9d41ad9bcfc6b3eb91f26", "kind": "apparatus", "sidecar": "e744122af3d1f0ec91c9e9abf30cf1f318b68f85853ca7ba93db7fc642440e93", "alt": "White light comes through one slit to a grating. The colours leave it in many directions and fall on a row of 16 small detectors, from violet to red. Beside each detector a bar shows its reading, so that the row draws a whole spectrum at once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

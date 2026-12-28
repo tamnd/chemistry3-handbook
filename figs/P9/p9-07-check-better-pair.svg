@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-07-check-better-pair from figs/P9/p9-07-spectra.py, function pair; fig:rul-check-pair -->
-<metadata id="m3-figure">{"name": "p9-07-check-better-pair", "source": "figs/P9/p9-07-spectra.py", "function": "pair", "labels": ["fig:rul-check-pair"], "sha256": "dd21764cb65dcb8c6ca15afa5a1b4ed7ef69f88596e6896cb879c3fff4181b11", "kind": "graph", "alt": "Invented curves against the wavelength from 380 to 660 nanometres. The glow of the giver is a shaded hill at 500. Taker C has a band at 405, which ends before the glow begins. Taker A has a band of the same height at 510, right under the glow. Taker B has a band twice as high at 585, which meets only the red edge of the glow."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-check-better-pair", "source": "figs/P9/p9-07-spectra.py", "function": "pair", "labels": ["fig:rul-check-pair"], "sha256": "61a84222b0b9e19c222e50fab129b9f987211e7094453994a12244cc3b119b09", "kind": "graph", "alt": "Invented curves against the wavelength from 380 to 660 nanometres. The glow of the giver is a shaded hill at 500. Taker C has a band at 405, which ends before the glow begins. Taker A has a band of the same height at 510, right under the glow. Taker B has a band twice as high at 585, which meets only the red edge of the glow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

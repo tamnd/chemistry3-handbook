@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t3-06-how-deep-light-goes from figs/T3/t3-06-how-deep-light-goes.py, function views; fig:nrj-how-deep-light-goes -->
-<metadata id="m3-figure">{"name": "t3-06-how-deep-light-goes", "source": "figs/T3/t3-06-how-deep-light-goes.py", "function": "views", "labels": ["fig:nrj-how-deep-light-goes"], "sha256": "8239ec80f98b9335dc33512afd558058c1a3b8c48c314562499d09417a156fde", "kind": "apparatus", "alt": "Arrows of light come from the left. A tube of 1 cm is yellow through its whole width, and a tenth of the light leaves behind it. In a vessel of 10 cm the first centimetre is yellow, the second one pale, and the other eight are grey."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-how-deep-light-goes", "source": "figs/T3/t3-06-how-deep-light-goes.py", "function": "views", "labels": ["fig:nrj-how-deep-light-goes"], "sha256": "aaed7ee22f06015f7aadbbffb0e1446f8bcac6ff319a5e9e198e7ec224544e25", "kind": "apparatus", "alt": "Arrows of light come from the left. A tube of 1 cm is yellow through its whole width, and a tenth of the light leaves behind it. In a vessel of 10 cm the first centimetre is yellow, the second one pale, and the other eight are grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

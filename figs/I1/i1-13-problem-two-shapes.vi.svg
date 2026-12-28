@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.86pt" height="126.07pt" viewBox="0 0 307.86 126.07">
 <!-- figure i1-13-problem-two-shapes from figs/I1/i1-13-map.py, function shapes; fig:ine-problem-shapes -->
-<metadata id="m3-figure">{"name": "i1-13-problem-two-shapes", "source": "figs/I1/i1-13-map.py", "function": "shapes", "labels": ["fig:ine-problem-shapes"], "sha256": "0a5386d9d50ae20f795042cb68055330b601a0c1cf9c11306fee012b8c76815e", "kind": "structure", "sidecar": "b45753725b7d2aada8bc2817998ef66333f223c59279ef0f881181a3259b5df4", "alt": "Two molecules, A and B. In each a grey metal atom M stands between two green chlorine atoms. In A the three atoms lie on a straight line. In B the molecule is bent, with the chlorine atoms at the lower left and the lower right."}</metadata>
+<metadata id="m3-figure">{"name": "i1-13-problem-two-shapes", "source": "figs/I1/i1-13-map.py", "function": "shapes", "labels": ["fig:ine-problem-shapes"], "sha256": "0a5386d9d50ae20f795042cb68055330b601a0c1cf9c11306fee012b8c76815e", "kind": "structure", "sidecar": "c2baa9c68bfa376f8954943eca061bbafc95004998543750b09f5834f7fb6faa", "alt": "Two molecules, A and B. In each a grey metal atom M stands between two green chlorine atoms. In A the three atoms lie on a straight line. In B the molecule is bent, with the chlorine atoms at the lower left and the lower right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

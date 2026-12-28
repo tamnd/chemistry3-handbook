@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t3-06-nrj-cold-or-hot from figs/T3/t3-06-nrj-cold-or-hot.py, function views; fig:nrj-cold-or-hot -->
-<metadata id="m3-figure">{"name": "t3-06-nrj-cold-or-hot", "source": "figs/T3/t3-06-nrj-cold-or-hot.py", "function": "views", "labels": ["fig:nrj-cold-or-hot"], "sha256": "74f5fd04a54a34e66966096e599c585b82b744e6d8cbb2b8215045e4ae6c2159", "kind": "graph", "alt": "Two falling curves close together. To the right the strength from 5 to 50 percent, upwards the energy from 0 to 60 megajoules. The full line is the cold way with 48 hours of stirring, the broken line above it is the hot way with 130 degrees of warming. A level line at 13.1 megajoules joins the cold way at 17.6 percent and the hot way at 20 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-nrj-cold-or-hot", "source": "figs/T3/t3-06-nrj-cold-or-hot.py", "function": "views", "labels": ["fig:nrj-cold-or-hot"], "sha256": "0c95aa634f8746f4c9dd376e0c1e474b01aca5fe24b3885893fe78da715c1a5c", "kind": "graph", "alt": "Two falling curves close together. To the right the strength from 5 to 50 percent, upwards the energy from 0 to 60 megajoules. The full line is the cold way with 48 hours of stirring, the broken line above it is the hot way with 130 degrees of warming. A level line at 13.1 megajoules joins the cold way at 17.6 percent and the hot way at 20 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

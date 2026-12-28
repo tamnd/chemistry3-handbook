@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure p10-05-check-order-of-layers from figs/P10/p10-05-light.py, function check; fig:rys-check-order -->
-<metadata id="m3-figure">{"name": "p10-05-check-order-of-layers", "source": "figs/P10/p10-05-light.py", "function": "check", "labels": ["fig:rys-check-order"], "sha256": "08bfecc4bef1ffea48604a08f8f534a6d2655ea37dfdc89e9645ad02c1381ecc", "kind": "drawing", "alt": "Two shields, both with beta rays from the left. In shield 1 a thick plate of plastic comes first and a thin plate of lead second. In shield 2 the lead comes first and the plastic second."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-check-order-of-layers", "source": "figs/P10/p10-05-light.py", "function": "check", "labels": ["fig:rys-check-order"], "sha256": "8ec0aeb4caedbe4f7ab664f855f4d86e695e4a59abbbefe7c674f9876a51ae18", "kind": "drawing", "alt": "Two shields, both with beta rays from the left. In shield 1 a thick plate of plastic comes first and a thin plate of lead second. In shield 2 the lead comes first and the plastic second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

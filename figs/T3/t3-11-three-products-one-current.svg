@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t3-11-three-products-one-current from figs/T3/t3-11-three-products-one-current.py, function fig; fig:fpr-three-products -->
-<metadata id="m3-figure">{"name": "t3-11-three-products-one-current", "source": "figs/T3/t3-11-three-products-one-current.py", "function": "fig", "labels": ["fig:fpr-three-products"], "sha256": "c4a8ee93ee61c0099d62fb6ecab1bb670f54763a4f54a9217bead74dc278e090", "kind": "drawing", "alt": "A box with the words one plant and a dotted line around it. From the left come 1.65 kilograms of salt and 0.51 kilograms of water. From above comes a wavy red arrow, 2.5 kilowatt hours. To the right leave three arrows: chlorine 1.00 kilogram, sodium hydroxide 1.13 kilograms, hydrogen 0.028 kilograms."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-three-products-one-current", "source": "figs/T3/t3-11-three-products-one-current.py", "function": "fig", "labels": ["fig:fpr-three-products"], "sha256": "cd98af6af425ff8a15dfe292aa875c40c2dd508951a9f72546484545e095d95a", "kind": "drawing", "alt": "A box with the words one plant and a dotted line around it. From the left come 1.65 kilograms of salt and 0.51 kilograms of water. From above comes a wavy red arrow, 2.5 kilowatt hours. To the right leave three arrows: chlorine 1.00 kilogram, sodium hydroxide 1.13 kilograms, hydrogen 0.028 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

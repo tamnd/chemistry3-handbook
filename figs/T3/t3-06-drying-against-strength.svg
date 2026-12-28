@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-06-drying-against-strength from figs/T3/t3-06-drying-against-strength.py, function views; fig:nrj-drying-against-strength -->
-<metadata id="m3-figure">{"name": "t3-06-drying-against-strength", "source": "figs/T3/t3-06-drying-against-strength.py", "function": "views", "labels": ["fig:nrj-drying-against-strength"], "sha256": "de82fd6e8ed2cdd09b3693d3cb405c27203cc2cf9318ef7b63534d0292505e39", "kind": "graph", "alt": "A falling curve. To the right the strength of the mixture from 0 to 50 percent, upwards the heat from 0 to 140 megajoules. Marked points: 127 at 2 percent, 49 at 5, 23.3 at 10, 10.4 at 20 and 2.6 at 50."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-drying-against-strength", "source": "figs/T3/t3-06-drying-against-strength.py", "function": "views", "labels": ["fig:nrj-drying-against-strength"], "sha256": "dbf3f2d92f216144ba67c1fab6fb51a732fe6fe1ef27b24590a74795bf410ca4", "kind": "graph", "alt": "A falling curve. To the right the strength of the mixture from 0 to 50 percent, upwards the heat from 0 to 140 megajoules. Marked points: 127 at 2 percent, 49 at 5, 23.3 at 10, 10.4 at 20 and 2.6 at 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

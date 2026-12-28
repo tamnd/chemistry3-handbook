@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-12-problem-more-oil from figs/P8/p8-12-emulsions.py, function more_oil; fig:fom-problem-oil -->
-<metadata id="m3-figure">{"name": "p8-12-problem-more-oil", "source": "figs/P8/p8-12-emulsions.py", "function": "more_oil", "labels": ["fig:fom-problem-oil"], "sha256": "c87ecf63dad6064a4cd84ddfb2146afcc2c402db2b44077aa7e8c252c157e560", "kind": "drawing", "alt": "Four measuring glasses. Each holds 20 mL of water, and over it 10, 40, 60 and 180 mL of oil, drawn as if they had not been mixed."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-problem-more-oil", "source": "figs/P8/p8-12-emulsions.py", "function": "more_oil", "labels": ["fig:fom-problem-oil"], "sha256": "68a1be3aaaafcf9d88daa2c22134ef4f2eebcf46a88c4fd8f191cddeb5d428dc", "kind": "drawing", "alt": "Four measuring glasses. Each holds 20 mL of water, and over it 10, 40, 60 and 180 mL of oil, drawn as if they had not been mixed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-08-error-epsilon-proportional from figs/Q2/q2-08-error-epsilon-proportional.py, function chart; fig:sur-error-epsilon -->
-<metadata id="m3-figure">{"name": "q2-08-error-epsilon-proportional", "source": "figs/Q2/q2-08-error-epsilon-proportional.py", "function": "chart", "labels": ["fig:sur-error-epsilon"], "sha256": "6c7eefd775ca33e44ab539c089153fac1845c272b974e65f43a7668e97069ee7", "kind": "graph", "alt": "Gain in kJ/mol against the relative permittivity from 1 to 80. A red dashed straight line climbs evenly from 0 to 379. A green curve climbs steeply, has 192 at a permittivity of 2 and 374 at 40, and then lies almost flat. At 40 the line has half of the gain of water."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-error-epsilon-proportional", "source": "figs/Q2/q2-08-error-epsilon-proportional.py", "function": "chart", "labels": ["fig:sur-error-epsilon"], "sha256": "9e43b6a6582a0fdb17f7b8bcf765489d29b2a6a6e0a7897095318df25e23ee91", "kind": "graph", "alt": "Gain in kJ/mol against the relative permittivity from 1 to 80. A red dashed straight line climbs evenly from 0 to 379. A green curve climbs steeply, has 192 at a permittivity of 2 and 374 at 40, and then lies almost flat. At 40 the line has half of the gain of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

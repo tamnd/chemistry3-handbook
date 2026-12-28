@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure o3-01-lab-cards-of-evidence from figs/O3/o3-01-lab-cards-of-evidence.py, function lab_cards_of_evidence; fig:evi-lab-cards-of-evidence -->
-<metadata id="m3-figure">{"name": "o3-01-lab-cards-of-evidence", "source": "figs/O3/o3-01-lab-cards-of-evidence.py", "function": "lab_cards_of_evidence", "labels": ["fig:evi-lab-cards-of-evidence"], "sha256": "87e0b1666b35ba1863608e3051b2aabc8bd3b1babd5f7c61bc59406948543e27", "kind": "drawing", "alt": "A sheet with three columns: the number of the card, the letters that are still in the game, and what I want to know next. The first row has the card 1, the letters A1, A2, B and C, and the question where the new O goes. Five rows are empty."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-lab-cards-of-evidence", "source": "figs/O3/o3-01-lab-cards-of-evidence.py", "function": "lab_cards_of_evidence", "labels": ["fig:evi-lab-cards-of-evidence"], "sha256": "85c97bec2521f6ea65a8d08543decfa848a2656ab11979c550419a7ce8802b9e", "kind": "drawing", "alt": "A sheet with three columns: the number of the card, the letters that are still in the game, and what I want to know next. The first row has the card 1, the letters A1, A2, B and C, and the question where the new O goes. Five rows are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure p8-12-problem-six-sides from figs/P8/p8-12-foam.py, function six_sides; fig:fom-problem-sides -->
-<metadata id="m3-figure">{"name": "p8-12-problem-six-sides", "source": "figs/P8/p8-12-foam.py", "function": "six_sides", "labels": ["fig:fom-problem-sides"], "sha256": "a3214753c85c540fe9a5d5054784d79c63e50d08ba699cb1037781bc12916422", "kind": "drawing", "alt": "Three bubbles seen from above. The one with four walls has walls that bulge outwards, the one with six has straight walls, and the one with eight has walls that bend inwards. At each corner a third wall goes outwards."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-problem-six-sides", "source": "figs/P8/p8-12-foam.py", "function": "six_sides", "labels": ["fig:fom-problem-sides"], "sha256": "bf8514fcfb098c9d5d229a018da99827c15daa1dfa55b58caa0cf3b1d3730b6f", "kind": "drawing", "alt": "Three bubbles seen from above. The one with four walls has walls that bulge outwards, the one with six has straight walls, and the one with eight has walls that bend inwards. At each corner a third wall goes outwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

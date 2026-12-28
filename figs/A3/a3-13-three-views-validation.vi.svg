@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-13-three-views-validation from figs/A3/a3-13-question.py, function views; fig:vad-three-views -->
-<metadata id="m3-figure">{"name": "a3-13-three-views-validation", "source": "figs/A3/a3-13-question.py", "function": "views", "labels": ["fig:vad-three-views"], "sha256": "d7225184b86ba6adac7dbd03cab2bf9e89040415596eeb566d380c91fffe09bd", "kind": "three-views", "sidecar": "e61c738c9011012f7981b304cd4788898c208ffec12e90e21309b12626367612", "alt": "Three views. Left: a bottle of tonic water and the number 64.7 milligrams in a litre with a question mark. Middle: the method as a box with seven switches, and small curved marks at four of them. Right: a table of demands: no bias above 3, scatter up to 2, smallest amount 1, holds on a hot day."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-three-views-validation", "source": "figs/A3/a3-13-question.py", "function": "views", "labels": ["fig:vad-three-views"], "sha256": "d7225184b86ba6adac7dbd03cab2bf9e89040415596eeb566d380c91fffe09bd", "kind": "three-views", "sidecar": "b4f56d552b1b475713001ee36c63b2d89a1be4268f876f742d453e29e4b890dc", "alt": "Three views. Left: a bottle of tonic water and the number 64.7 milligrams in a litre with a question mark. Middle: the method as a box with seven switches, and small curved marks at four of them. Right: a table of demands: no bias above 3, scatter up to 2, smallest amount 1, holds on a hot day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

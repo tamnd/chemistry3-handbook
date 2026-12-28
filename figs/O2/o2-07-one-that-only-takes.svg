@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-07-one-that-only-takes from figs/O2/o2-07-one-that-only-takes.py, function draw; fig:ald-only-takes -->
-<metadata id="m3-figure">{"name": "o2-07-one-that-only-takes", "source": "figs/O2/o2-07-one-that-only-takes.py", "function": "draw", "labels": ["fig:ald-only-takes"], "sha256": "2872a6f527339f33888dd7704c7d9d2f91d5319c12e955b4e82cbaa8c548ffed", "kind": "structure", "alt": "Three fields. Methanal: H2C=O with no other carbon atom. 2,2-Dimethylpropanal: the alpha carbon, with a ring round it, carries three methyl groups. Benzaldehyde: the alpha carbon, with a ring round it, belongs to a benzene ring and has no H atom."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-one-that-only-takes", "source": "figs/O2/o2-07-one-that-only-takes.py", "function": "draw", "labels": ["fig:ald-only-takes"], "sha256": "23304ce8ba64a8b14611ba173b2ca3fd88d4892939551b6f2d20df7f4c6a9b5a", "kind": "structure", "alt": "Three fields. Methanal: H2C=O with no other carbon atom. 2,2-Dimethylpropanal: the alpha carbon, with a ring round it, carries three methyl groups. Benzaldehyde: the alpha carbon, with a ring round it, belongs to a benzene ring and has no H atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

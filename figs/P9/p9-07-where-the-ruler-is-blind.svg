@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-07-where-the-ruler-is-blind from figs/P9/p9-07-models.py, function blind; fig:rul-blind -->
-<metadata id="m3-figure">{"name": "p9-07-where-the-ruler-is-blind", "source": "figs/P9/p9-07-models.py", "function": "blind", "labels": ["fig:rul-blind"], "sha256": "cd2490d0ecb45672883fd714986b0e6be2b31ffc3804e99c8c5cde6b577b65dc", "kind": "graph", "alt": "The doubt of the distance in percent against the share from 0 to 1. The curve is a valley with a broad floor. It is 3.3 percent at the share 0.5, 5.2 percent at 0.2 and 0.8, 17.5 percent at 0.05 and 0.95, and it rises out of the picture at both ends. The two ends are shaded and marked blind."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-where-the-ruler-is-blind", "source": "figs/P9/p9-07-models.py", "function": "blind", "labels": ["fig:rul-blind"], "sha256": "7f8db201bcaad995eb81be5c3c8c6368ee1cbb8e25b9a3aa66f6239a16703ec1", "kind": "graph", "alt": "The doubt of the distance in percent against the share from 0 to 1. The curve is a valley with a broad floor. It is 3.3 percent at the share 0.5, 5.2 percent at 0.2 and 0.8, 17.5 percent at 0.05 and 0.95, and it rises out of the picture at both ends. The two ends are shaded and marked blind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

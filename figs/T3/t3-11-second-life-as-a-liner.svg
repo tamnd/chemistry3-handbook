@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t3-11-second-life-as-a-liner from figs/T3/t3-11-second-life-as-a-liner.py, function fig; fig:fpr-liner -->
-<metadata id="m3-figure">{"name": "t3-11-second-life-as-a-liner", "source": "figs/T3/t3-11-second-life-as-a-liner.py", "function": "fig", "labels": ["fig:fpr-liner"], "sha256": "21cf9ca39207cca1b592cadf794e31c11c6a504f39c511151a100047607bd139", "kind": "drawing", "alt": "Two rows. Upper row, one life: a thin bag, 8.12 grams, goes to the kitchen and is thrown away, and a bin liner of 9.3 grams is bought too and thrown away. Lower row, two lives: the thin bag goes to the kitchen, then into the bin as a liner, and the liner of 9.3 grams is crossed out, because nobody has to make it."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-second-life-as-a-liner", "source": "figs/T3/t3-11-second-life-as-a-liner.py", "function": "fig", "labels": ["fig:fpr-liner"], "sha256": "e62114706cc48d66babc6ab7936a550d9783207437b558396597129ef94d961e", "kind": "drawing", "alt": "Two rows. Upper row, one life: a thin bag, 8.12 grams, goes to the kitchen and is thrown away, and a bin liner of 9.3 grams is bought too and thrown away. Lower row, two lives: the thin bag goes to the kitchen, then into the bin as a liner, and the liner of 9.3 grams is crossed out, because nobody has to make it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

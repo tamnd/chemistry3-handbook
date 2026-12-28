@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.94pt" height="212.47pt" viewBox="0 0 376.94 212.47">
 <!-- figure p9-07-reach-of-four-pairs from figs/P9/p9-07-models.py, function reaches; fig:rul-reach -->
-<metadata id="m3-figure">{"name": "p9-07-reach-of-four-pairs", "source": "figs/P9/p9-07-models.py", "function": "reaches", "labels": ["fig:rul-reach"], "sha256": "cd2490d0ecb45672883fd714986b0e6be2b31ffc3804e99c8c5cde6b577b65dc", "kind": "graph", "alt": "Eight marks on a scale from 0 to 10 nanometres. Open squares: fluorescein 5 and chlorophyll a 8. Dots: four pairs of dyes at 4.93, 5.70, 6.26 and 6.80. Rings: two pairs of proteins at 5.65 and 5.56. A band from 4.9 to 8 holds them all."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-reach-of-four-pairs", "source": "figs/P9/p9-07-models.py", "function": "reaches", "labels": ["fig:rul-reach"], "sha256": "7f8db201bcaad995eb81be5c3c8c6368ee1cbb8e25b9a3aa66f6239a16703ec1", "kind": "graph", "alt": "Eight marks on a scale from 0 to 10 nanometres. Open squares: fluorescein 5 and chlorophyll a 8. Dots: four pairs of dyes at 4.93, 5.70, 6.26 and 6.80. Rings: two pairs of proteins at 5.65 and 5.56. A band from 4.9 to 8 holds them all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

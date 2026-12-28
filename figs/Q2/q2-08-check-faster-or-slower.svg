@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-08-check-faster-or-slower from figs/Q2/q2-08-check-faster-or-slower.py, function chart; fig:sur-check-faster-or-slower -->
-<metadata id="m3-figure">{"name": "q2-08-check-faster-or-slower", "source": "figs/Q2/q2-08-check-faster-or-slower.py", "function": "chart", "labels": ["fig:sur-check-faster-or-slower"], "sha256": "33a964b6ca8e0670ff63f69dfd1b6d0a37e56ff65f3ed9278936d05e0b34d51d", "kind": "drawing", "alt": "Three rows, each with a start and a pass. 1: one neutral molecule; at the pass its two halves have a small plus and a small minus. 2: a small ball with a minus and a neutral molecule; at the pass one long pale cloud with a small minus at each end. 3: a ball with a plus and a ball with a minus, apart; at the pass they touch and both have become pale."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-check-faster-or-slower", "source": "figs/Q2/q2-08-check-faster-or-slower.py", "function": "chart", "labels": ["fig:sur-check-faster-or-slower"], "sha256": "3267ff4101a8104b1ea1ed3fbcc3461e98d72c1cb3fd8040ae5f25f403de0ee6", "kind": "drawing", "alt": "Three rows, each with a start and a pass. 1: one neutral molecule; at the pass its two halves have a small plus and a small minus. 2: a small ball with a minus and a neutral molecule; at the pass one long pale cloud with a small minus at each end. 3: a ball with a plus and a ball with a minus, apart; at the pass they touch and both have become pale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

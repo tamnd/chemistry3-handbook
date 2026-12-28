@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="80.72pt" viewBox="0 0 386.72 80.72">
 <!-- figure o1-11-check-more-stable-diene from figs/O1/o1-11-check-more-stable-diene.py, function dienes; fig:cjg-check-dienes -->
-<metadata id="m3-figure">{"name": "o1-11-check-more-stable-diene", "source": "figs/O1/o1-11-check-more-stable-diene.py", "function": "dienes", "labels": ["fig:cjg-check-dienes"], "sha256": "2eb8f6025dcae92c541a62d80e89eead258323b10ce13544354ec02a8512d42a", "kind": "structure", "sidecar": "c0b208dc9116b25722c91fc92a2799fa783f62532201f73f9a8d2f0764fa0e45", "alt": "Three skeletons of six carbon atoms. A: hexa-1,5-diene, a double bond at each end. B: (E)-hexa-1,3-diene. C: (2E,4E)-hexa-2,4-diene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-check-more-stable-diene", "source": "figs/O1/o1-11-check-more-stable-diene.py", "function": "dienes", "labels": ["fig:cjg-check-dienes"], "sha256": "30d474cbd23122d2a2abbf3c62f77fe4640a6ef2c02ea081c5ff63c3bc0e2bb1", "kind": "structure", "sidecar": "c0b208dc9116b25722c91fc92a2799fa783f62532201f73f9a8d2f0764fa0e45", "alt": "Three skeletons of six carbon atoms. A: hexa-1,5-diene, a double bond at each end. B: (E)-hexa-1,3-diene. C: (2E,4E)-hexa-2,4-diene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

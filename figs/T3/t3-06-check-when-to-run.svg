@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t3-06-check-when-to-run from figs/T3/t3-06-check-when-to-run.py, function views; fig:nrj-check-when-to-run -->
-<metadata id="m3-figure">{"name": "t3-06-check-when-to-run", "source": "figs/T3/t3-06-check-when-to-run.py", "function": "views", "labels": ["fig:nrj-check-when-to-run"], "sha256": "7a0fec104c13c5b2ee91d8d27683ea172d2e8682961f2dbaeaf19e6a7fc18c99", "kind": "graph", "alt": "A curve over 24 hours that is high in the morning at eight, low at two in the night and in the early afternoon, and highest at seven in the evening. Three bars with the letters A, B and C lie under the curve. A reaches from 6 to 10 o'clock, B from 12 to 16, C from 17 to 21."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-check-when-to-run", "source": "figs/T3/t3-06-check-when-to-run.py", "function": "views", "labels": ["fig:nrj-check-when-to-run"], "sha256": "441613f18320e3e9144a5632965694959b78ca32c52ec7330a67cb43426eb4e6", "kind": "graph", "alt": "A curve over 24 hours that is high in the morning at eight, low at two in the night and in the early afternoon, and highest at seven in the evening. Three bars with the letters A, B and C lie under the curve. A reaches from 6 to 10 o'clock, B from 12 to 16, C from 17 to 21."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

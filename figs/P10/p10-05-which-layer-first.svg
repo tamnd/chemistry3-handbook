@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-05-which-layer-first from figs/P10/p10-05-light.py, function layers; fig:rys-layers -->
-<metadata id="m3-figure">{"name": "p10-05-which-layer-first", "source": "figs/P10/p10-05-light.py", "function": "layers", "labels": ["fig:rys-layers"], "sha256": "dade36d93b215910bbb99c17d58f3d66f8343fb26a90ae2c73abbae70e4679c1", "kind": "drawing", "alt": "Two rows with beta rays from the left. Above, they stop close behind the surface of a lead plate, and five photons go on to the right. Below, they stop in a thick plate of plastic. One photon is made there, and it ends in a thin lead plate behind."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-which-layer-first", "source": "figs/P10/p10-05-light.py", "function": "layers", "labels": ["fig:rys-layers"], "sha256": "8ec0aeb4caedbe4f7ab664f855f4d86e695e4a59abbbefe7c674f9876a51ae18", "kind": "drawing", "alt": "Two rows with beta rays from the left. Above, they stop close behind the surface of a lead plate, and five photons go on to the right. Below, they stop in a thick plate of plastic. One photon is made there, and it ends in a thin lead plate behind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

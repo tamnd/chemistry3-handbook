@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure t3-11-check-does-it-tie from figs/T3/t3-11-check-does-it-tie.py, function fig; fig:fpr-check-tie -->
-<metadata id="m3-figure">{"name": "t3-11-check-does-it-tie", "source": "figs/T3/t3-11-check-does-it-tie.py", "function": "fig", "labels": ["fig:fpr-check-tie"], "sha256": "4df2c54015659fb19120a62155f6ceefb98f345feef4fe8af285f06c50f48393", "kind": "graph", "alt": "Three small graphs with the sum against the uses from 0 to 40. In each a dashed line starts at zero and a solid line starts higher. P: the two lines run side by side. Q: the dashed line is steeper and meets the solid one after 20 uses at 0.8 kilograms. R: the solid line is the steeper one."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-check-does-it-tie", "source": "figs/T3/t3-11-check-does-it-tie.py", "function": "fig", "labels": ["fig:fpr-check-tie"], "sha256": "edf681f4e50832c2b686fb3bbef27f85b9fe9d3d19426fb892aa411f46072aa3", "kind": "graph", "alt": "Three small graphs with the sum against the uses from 0 to 40. In each a dashed line starts at zero and a solid line starts higher. P: the two lines run side by side. Q: the dashed line is steeper and meets the solid one after 20 uses at 0.8 kilograms. R: the solid line is the steeper one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

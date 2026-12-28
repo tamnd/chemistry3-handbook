@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.62pt" height="169.27pt" viewBox="0 0 222.62 169.27">
 <!-- figure p8-03-problem-mercury from figs/P8/p8-03-problem-mercury.py, function mercury; fig:wtn-problem-mercury -->
-<metadata id="m3-figure">{"name": "p8-03-problem-mercury", "source": "figs/P8/p8-03-problem-mercury.py", "function": "mercury", "labels": ["fig:wtn-problem-mercury"], "sha256": "0c8f673186f189b8b98f70d0a3b284d55f8e0f58af8eb7813cf7e57de9a92bb9", "kind": "drawing", "alt": "A glass tube stands in mercury. Inside, the surface bulges up and lies lower than the level outside by the depth d. The angle of 140 degrees is marked inside the liquid at the wall."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-problem-mercury", "source": "figs/P8/p8-03-problem-mercury.py", "function": "mercury", "labels": ["fig:wtn-problem-mercury"], "sha256": "be9182331dcec841c94bb3605cb6226d57b4d1dc31bbd43711316a0175333b0a", "kind": "drawing", "alt": "A glass tube stands in mercury. Inside, the surface bulges up and lies lower than the level outside by the depth d. The angle of 140 degrees is marked inside the liquid at the wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

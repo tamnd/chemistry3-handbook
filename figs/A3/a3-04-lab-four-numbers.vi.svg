@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-04-lab-four-numbers from figs/A3/a3-04-lab.py, function report; fig:grt-lab-report -->
-<metadata id="m3-figure">{"name": "a3-04-lab-four-numbers", "source": "figs/A3/a3-04-lab.py", "function": "report", "labels": ["fig:grt-lab-report"], "sha256": "e742d888c739cc16a4056094d854cb5f52260887941aee0a0df91400023d6c45", "kind": "drawing", "sidecar": "b0e4d5542a6167777186a84c2841e7c7675740e195f003713b050afc695c07d3", "alt": "An empty form for the report. At the top places for the names of the box and the phone. Then four lines with places for a number and its uncertainty: top of the hill in nanometres, bandwidth in nanometres, scatter of twenty blanks in percent, smallest amount in drops in a litre. At the bottom a line that begins with: I did not test."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-lab-four-numbers", "source": "figs/A3/a3-04-lab.py", "function": "report", "labels": ["fig:grt-lab-report"], "sha256": "e742d888c739cc16a4056094d854cb5f52260887941aee0a0df91400023d6c45", "kind": "drawing", "sidecar": "d89c301df4f46905fe6baa31fa242cf4e3a5148f9c44f3d54c6b632ebbc7c36e", "alt": "An empty form for the report. At the top places for the names of the box and the phone. Then four lines with places for a number and its uncertainty: top of the hill in nanometres, bandwidth in nanometres, scatter of twenty blanks in percent, smallest amount in drops in a litre. At the bottom a line that begins with: I did not test."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

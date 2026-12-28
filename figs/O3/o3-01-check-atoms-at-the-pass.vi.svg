@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o3-01-check-atoms-at-the-pass from figs/O3/o3-01-check-atoms-at-the-pass.py, function check_atoms_at_the_pass; fig:evi-check-atoms-at-the-pass -->
-<metadata id="m3-figure">{"name": "o3-01-check-atoms-at-the-pass", "source": "figs/O3/o3-01-check-atoms-at-the-pass.py", "function": "check_atoms_at_the_pass", "labels": ["fig:evi-check-atoms-at-the-pass"], "sha256": "f2d3e1d91a1a3b8029a7dee3acf16e80dc47b7393f566927323615482c3b3b1a", "kind": "drawing", "sidecar": "809cc95f6e6862338ee1059a2e89c36aa8fc98bc38fde78d89a7be31b4925ee4", "alt": "Three frames, each with a rate law and a hill with an empty dashed ring on its top. First, k times A times B. Second, k times A squared. Third, k times A divided by X."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-check-atoms-at-the-pass", "source": "figs/O3/o3-01-check-atoms-at-the-pass.py", "function": "check_atoms_at_the_pass", "labels": ["fig:evi-check-atoms-at-the-pass"], "sha256": "afc3667ab3d619b016b3cc68734c1dc00b2a5878f195b13eff47567867adb738", "kind": "drawing", "sidecar": "809cc95f6e6862338ee1059a2e89c36aa8fc98bc38fde78d89a7be31b4925ee4", "alt": "Three frames, each with a rate law and a hill with an empty dashed ring on its top. First, k times A times B. Second, k times A squared. Third, k times A divided by X."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

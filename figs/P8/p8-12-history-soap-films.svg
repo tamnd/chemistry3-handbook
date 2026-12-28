@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p8-12-history-soap-films from figs/P8/p8-12-foam.py, function history; fig:fom-history -->
-<metadata id="m3-figure">{"name": "p8-12-history-soap-films", "source": "figs/P8/p8-12-foam.py", "function": "history", "labels": ["fig:fom-history"], "sha256": "a3214753c85c540fe9a5d5054784d79c63e50d08ba699cb1037781bc12916422", "kind": "drawing", "alt": "A cube of thick wire on a handle over a bowl. Inside, films run from the twelve wires inwards and meet in a small square film in the middle. From each corner of the small square two lines go to corners of the cube."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-history-soap-films", "source": "figs/P8/p8-12-foam.py", "function": "history", "labels": ["fig:fom-history"], "sha256": "bf8514fcfb098c9d5d229a018da99827c15daa1dfa55b58caa0cf3b1d3730b6f", "kind": "drawing", "alt": "A cube of thick wire on a handle over a bowl. Inside, films run from the twelve wires inwards and meet in a small square film in the middle. From each corner of the small square two lines go to corners of the cube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p9-07-slide-the-taker from figs/P9/p9-07-spectra.py, function slide; fig:rul-slide -->
-<metadata id="m3-figure">{"name": "p9-07-slide-the-taker", "source": "figs/P9/p9-07-spectra.py", "function": "slide", "labels": ["fig:rul-slide"], "sha256": "dd21764cb65dcb8c6ca15afa5a1b4ed7ef69f88596e6896cb879c3fff4181b11", "kind": "graph", "alt": "The Förster distance against the shift of the band, from 60 nanometres to the blue to 120 to the red. Dots for each step of 10 nanometres rise from 4.4 at the left to their top of 5.9 at 10 to the blue, have 5.85 at no shift, and fall to 4.4 at 100 and 4.1 at 120."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-slide-the-taker", "source": "figs/P9/p9-07-spectra.py", "function": "slide", "labels": ["fig:rul-slide"], "sha256": "61a84222b0b9e19c222e50fab129b9f987211e7094453994a12244cc3b119b09", "kind": "graph", "alt": "The Förster distance against the shift of the band, from 60 nanometres to the blue to 120 to the red. Dots for each step of 10 nanometres rise from 4.4 at the left to their top of 5.9 at 10 to the blue, have 5.85 at no shift, and fall to 4.4 at 100 and 4.1 at 120."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

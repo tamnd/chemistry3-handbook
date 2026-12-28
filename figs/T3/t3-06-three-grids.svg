@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure t3-06-three-grids from figs/T3/t3-06-three-grids.py, function views; fig:nrj-three-grids -->
-<metadata id="m3-figure">{"name": "t3-06-three-grids", "source": "figs/T3/t3-06-three-grids.py", "function": "views", "labels": ["fig:nrj-three-grids"], "sha256": "6c6a9c8a8a3395681b4655203701faf37dd2fc57f0e1b01057e8de66e6af23f4", "kind": "drawing", "alt": "Three lying bars for the same five kilowatt hours. Upstate New York 0.55 kilograms, the United Kingdom 0.89, Puerto Rico 3.5."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-three-grids", "source": "figs/T3/t3-06-three-grids.py", "function": "views", "labels": ["fig:nrj-three-grids"], "sha256": "eef2096828f62f31b91f9685d6a1b483dc1bfbcdec62b3077c81f9005c42296e", "kind": "drawing", "alt": "Three lying bars for the same five kilowatt hours. Upstate New York 0.55 kilograms, the United Kingdom 0.89, Puerto Rico 3.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

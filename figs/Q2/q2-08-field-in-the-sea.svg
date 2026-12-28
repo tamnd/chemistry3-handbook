@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-08-field-in-the-sea from figs/Q2/q2-08-field-in-the-sea.py, function chart; fig:sur-field-in-the-sea -->
-<metadata id="m3-figure">{"name": "q2-08-field-in-the-sea", "source": "figs/Q2/q2-08-field-in-the-sea.py", "function": "chart", "labels": ["fig:sur-field-in-the-sea"], "sha256": "c5cb9805f68c125848a715a8464f6486722d0f0f776de1e1a3f915293f3b2d49", "kind": "graph", "alt": "Left, two ions of the same size. The one in empty space has twenty field lines. The one in a blue body has twenty lines that stop at its wall, and only four that go on. Right, the share of the gain that is collected up to a distance: nothing at 181 pm, one half at 362 pm, three quarters at 724 pm and 91 percent at 2000 pm."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-field-in-the-sea", "source": "figs/Q2/q2-08-field-in-the-sea.py", "function": "chart", "labels": ["fig:sur-field-in-the-sea"], "sha256": "22d2aeb2cf962936859bd6b00adfb798b829c3609992033b15699c05ed812864", "kind": "graph", "alt": "Left, two ions of the same size. The one in empty space has twenty field lines. The one in a blue body has twenty lines that stop at its wall, and only four that go on. Right, the share of the gain that is collected up to a distance: nothing at 181 pm, one half at 362 pm, three quarters at 724 pm and 91 percent at 2000 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

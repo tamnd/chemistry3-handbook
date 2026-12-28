@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.6pt" height="230.47pt" viewBox="0 0 372.6 230.47">
 <!-- figure p8-12-lab-foam from figs/P8/p8-12-foam.py, function lab_foam; fig:fom-lab-foam -->
-<metadata id="m3-figure">{"name": "p8-12-lab-foam", "source": "figs/P8/p8-12-foam.py", "function": "lab_foam", "labels": ["fig:fom-lab-foam"], "sha256": "a3214753c85c540fe9a5d5054784d79c63e50d08ba699cb1037781bc12916422", "kind": "apparatus", "alt": "A flat tray with two clear cups. One has the label PLAIN, the other the label SUGAR, and both say LAB, DO NOT DRINK. In each cup there is liquid below and foam above, with a pen mark at the top of the liquid and one at the top of the foam. A coin leans at the outside of the first cup."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-lab-foam", "source": "figs/P8/p8-12-foam.py", "function": "lab_foam", "labels": ["fig:fom-lab-foam"], "sha256": "bf8514fcfb098c9d5d229a018da99827c15daa1dfa55b58caa0cf3b1d3730b6f", "kind": "apparatus", "alt": "A flat tray with two clear cups. One has the label PLAIN, the other the label SUGAR, and both say LAB, DO NOT DRINK. In each cup there is liquid below and foam above, with a pen mark at the top of the liquid and one at the top of the foam. A coin leans at the outside of the first cup."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-03-three-views-fading from figs/P10/p10-03-atoms.py, function three_views; fig:clk-three-views -->
-<metadata id="m3-figure">{"name": "p10-03-three-views-fading", "source": "figs/P10/p10-03-atoms.py", "function": "three_views", "labels": ["fig:clk-three-views"], "sha256": "f3dce0e50ae3bb61789838b25f178998834a094c5b1387f4f6e235f2534fa80b", "kind": "mechanism", "alt": "Three cards. Left, clicks as strokes on three lines for three equal times: 16, 8 and 4 strokes. In the middle, three groups of 32 places with 32, 16 and 8 full discs. Right, the law N equals N zero times e to the minus lambda t above a falling curve."}</metadata>
+<metadata id="m3-figure">{"name": "p10-03-three-views-fading", "source": "figs/P10/p10-03-atoms.py", "function": "three_views", "labels": ["fig:clk-three-views"], "sha256": "354b29131fddd169519fe125bf12fe62fc65b00438641e47ec53a9a3c1017309", "kind": "mechanism", "alt": "Three cards. Left, clicks as strokes on three lines for three equal times: 16, 8 and 4 strokes. In the middle, three groups of 32 places with 32, 16 and 8 full discs. Right, the law N equals N zero times e to the minus lambda t above a falling curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

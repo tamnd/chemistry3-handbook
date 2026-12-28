@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.28pt" height="183.67pt" viewBox="0 0 377.28 183.67">
 <!-- figure i3-11-one-goes-one-comes from figs/I3/i3-11-curves.py, function one_goes; fig:cbn-one-goes -->
-<metadata id="m3-figure">{"name": "i3-11-one-goes-one-comes", "source": "figs/I3/i3-11-curves.py", "function": "one_goes", "labels": ["fig:cbn-one-goes"], "sha256": "f90f384b502144b4eb39a016b57b4424ecb0830a1b24a3d1d284d920ab66d32c", "kind": "graph", "alt": "Computed amounts against time in hours at 25 degrees Celsius. The square falls from 100 percent, the acetyl complex rises, and the two cross at 50 percent after 4.1 hours. The methyl complex stays below 1 percent and lies on the axis."}</metadata>
+<metadata id="m3-figure">{"name": "i3-11-one-goes-one-comes", "source": "figs/I3/i3-11-curves.py", "function": "one_goes", "labels": ["fig:cbn-one-goes"], "sha256": "2735c9fc700a9fc5b72ca6edc481aa2f6de62ff88f7c48d4211fec81e5262184", "kind": "graph", "alt": "Computed amounts against time in hours at 25 degrees Celsius. The square falls from 100 percent, the acetyl complex rises, and the two cross at 50 percent after 4.1 hours. The methyl complex stays below 1 percent and lies on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

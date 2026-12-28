@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure p9-07-arrows-and-directions from figs/P9/p9-07-pictures.py, function arrows; fig:rul-arrows -->
-<metadata id="m3-figure">{"name": "p9-07-arrows-and-directions", "source": "figs/P9/p9-07-pictures.py", "function": "arrows", "labels": ["fig:rul-arrows"], "sha256": "87e2ce9edbbb4ffdafa481d344cedf5dc25693c32551cb47f3a97e40f4220889", "kind": "story", "alt": "Three pairs of arrows at one distance. In the first both arrows point along the line that joins them, and kappa squared is 4. In the second both stand across the line and side by side, and it is 1. In the third the first arrow lies along the line and the second one stands across it, and it is 0."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-arrows-and-directions", "source": "figs/P9/p9-07-pictures.py", "function": "arrows", "labels": ["fig:rul-arrows"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "alt": "Three pairs of arrows at one distance. In the first both arrows point along the line that joins them, and kappa squared is 4. In the second both stand across the line and side by side, and it is 1. In the third the first arrow lies along the line and the second one stands across it, and it is 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p10-05-problem-six-counts from figs/P10/p10-05-problems.py, function six; fig:rys-problem-counts -->
-<metadata id="m3-figure">{"name": "p10-05-problem-six-counts", "source": "figs/P10/p10-05-problems.py", "function": "six", "labels": ["fig:rys-problem-counts"], "sha256": "3362efcdcfa947de5e80bf0bb44171efa70190bd7b1827d210533b671a48b213", "kind": "graph", "alt": "Six open rings with short bars over 0, 3, 6, 9, 12 and 15 centimetres of water. On an upright scale in steps of ten they fall from about 4,000 to about 950, nearly along a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-problem-six-counts", "source": "figs/P10/p10-05-problems.py", "function": "six", "labels": ["fig:rys-problem-counts"], "sha256": "25cf7348a59fe8ccb9a41ada9109313c7667d87ca7d40922e587be69f7e3fa46", "kind": "graph", "alt": "Six open rings with short bars over 0, 3, 6, 9, 12 and 15 centimetres of water. On an upright scale in steps of ten they fall from about 4,000 to about 950, nearly along a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

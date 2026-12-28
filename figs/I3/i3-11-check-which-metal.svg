@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-11-check-which-metal from figs/I3/i3-11-curves.py, function which; fig:cbn-check-metal -->
-<metadata id="m3-figure">{"name": "i3-11-check-which-metal", "source": "figs/I3/i3-11-curves.py", "function": "which", "labels": ["fig:cbn-check-metal"], "sha256": "f90f384b502144b4eb39a016b57b4424ecb0830a1b24a3d1d284d920ab66d32c", "kind": "graph", "alt": "Two graphs of the computed speed against carbon monoxide and against iodide, both from 1 to 4 times the start. In reactor P both lines stay at 1. In reactor Q the speed rises to 3.5 with carbon monoxide and falls to 0.35 with iodide."}</metadata>
+<metadata id="m3-figure">{"name": "i3-11-check-which-metal", "source": "figs/I3/i3-11-curves.py", "function": "which", "labels": ["fig:cbn-check-metal"], "sha256": "2735c9fc700a9fc5b72ca6edc481aa2f6de62ff88f7c48d4211fec81e5262184", "kind": "graph", "alt": "Two graphs of the computed speed against carbon monoxide and against iodide, both from 1 to 4 times the start. In reactor P both lines stay at 1. In reactor Q the speed rises to 3.5 with carbon monoxide and falls to 0.35 with iodide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

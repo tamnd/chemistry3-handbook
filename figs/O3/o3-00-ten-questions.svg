@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.17pt" height="241.27pt" viewBox="0 0 366.17 241.27">
 <!-- figure o3-00-ten-questions from figs/O3/o3-00-ten-questions.py, function ten_questions; fig:o3-ten-questions -->
-<metadata id="m3-figure">{"name": "o3-00-ten-questions", "source": "figs/O3/o3-00-ten-questions.py", "function": "ten_questions", "labels": ["fig:o3-ten-questions"], "sha256": "9ef38a157baae3a2c76eb5be5a9db6f28ff5cd7d9600fc9ae1d200969c02550e", "kind": "drawing", "alt": "A sheet of paper on the left has the summary of an invented paper in ten lines: two mechanisms, the test, the rate law, the range of concentrations, a slope of -2.1 from four points, the ruler, an isotope effect of 1.1, a ratio of products after one night, a hidden ion that was seen, and the place of the measurement. From each line a dashed way goes to a numbered question on the right."}</metadata>
+<metadata id="m3-figure">{"name": "o3-00-ten-questions", "source": "figs/O3/o3-00-ten-questions.py", "function": "ten_questions", "labels": ["fig:o3-ten-questions"], "sha256": "be7ccd611b3b87bffda393730a5b3c49af10bc4cf7bc7d27089fc9022627f2db", "kind": "drawing", "alt": "A sheet of paper on the left has the summary of an invented paper in ten lines: two mechanisms, the test, the rate law, the range of concentrations, a slope of -2.1 from four points, the ruler, an isotope effect of 1.1, a ratio of products after one night, a hidden ion that was seen, and the place of the measurement. From each line a dashed way goes to a numbered question on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

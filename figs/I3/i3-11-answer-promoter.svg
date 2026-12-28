@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i3-11-answer-promoter from figs/I3/i3-11-curves.py, function promoter; fig:cbn-answer-promoter -->
-<metadata id="m3-figure">{"name": "i3-11-answer-promoter", "source": "figs/I3/i3-11-curves.py", "function": "promoter", "labels": ["fig:cbn-answer-promoter"], "sha256": "f90f384b502144b4eb39a016b57b4424ecb0830a1b24a3d1d284d920ab66d32c", "kind": "graph", "alt": "The computed gain in speed against the amount of the helper Z from 0 to 1. With iridium it rises from 1 over 1.25 at 0.25 and 1.64 at 0.5 to 3.28 at 1. With rhodium it stays at 1."}</metadata>
+<metadata id="m3-figure">{"name": "i3-11-answer-promoter", "source": "figs/I3/i3-11-curves.py", "function": "promoter", "labels": ["fig:cbn-answer-promoter"], "sha256": "2735c9fc700a9fc5b72ca6edc481aa2f6de62ff88f7c48d4211fec81e5262184", "kind": "graph", "alt": "The computed gain in speed against the amount of the helper Z from 0 to 1. With iridium it rises from 1 over 1.25 at 0.25 and 1.64 at 0.5 to 3.28 at 1. With rhodium it stays at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

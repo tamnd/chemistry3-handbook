@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="265.26pt" viewBox="0 0 386.72 265.26">
 <!-- figure o2-02-find-the-hidden-carbonyl from figs/O2/o2-02-find-the-hidden-carbonyl.py, function hidden; fig:add-hidden -->
-<metadata id="m3-figure">{"name": "o2-02-find-the-hidden-carbonyl", "source": "figs/O2/o2-02-find-the-hidden-carbonyl.py", "function": "hidden", "labels": ["fig:add-hidden"], "sha256": "a54516077fa35fea80453ce330fa3714d63dd913e7391d5aea2b2c5f5217f475", "kind": "structure", "alt": "Three rows. Glucose: a ring of six and its open chain with C=O at the end, an aldehyde. Ribose: a ring of five and its open chain, an aldehyde. Fructose: a ring of six and its open chain with C=O at the second carbon atom, a ketone. A teal ring marks the carbon atom with two oxygen atoms in the closed form and the carbon atom of C=O in the open form."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-find-the-hidden-carbonyl", "source": "figs/O2/o2-02-find-the-hidden-carbonyl.py", "function": "hidden", "labels": ["fig:add-hidden"], "sha256": "619549ffed9b3cd8bade04b38dd7e619fc0cc1070ccf9d881b3c68d0b3945b09", "kind": "structure", "alt": "Three rows. Glucose: a ring of six and its open chain with C=O at the end, an aldehyde. Ribose: a ring of five and its open chain, an aldehyde. Fructose: a ring of six and its open chain with C=O at the second carbon atom, a ketone. A teal ring marks the carbon atom with two oxygen atoms in the closed form and the carbon atom of C=O in the open form."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
