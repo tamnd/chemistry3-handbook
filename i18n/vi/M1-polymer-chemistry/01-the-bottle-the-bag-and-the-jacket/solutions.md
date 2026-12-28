@@ -160,7 +160,7 @@ Có ba loại nhựa ở phía nhẹ và ba loại ở phía nặng. Bể nướ
 :::
 
 ::: hint exr:btl-pet-or-pvc
-Nhóm nào có trong mắt xích này mà không có trong mắt xích kia? Độ không chắc chắn làm gì với một hiệu bằng 0,02?
+Nhóm nào có trong mắt xích này mà không có trong mắt xích kia? Độ không đảm bảo làm gì với một hiệu bằng 0,02?
 :::
 
 ::: solution exr:btl-pet-or-pvc

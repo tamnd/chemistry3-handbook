@@ -110,5 +110,5 @@ Hãy bắt đầu từ ngăn đá tủ lạnh. Ở 255 K, tinh thể đi qua h�
 Bạn cũng nói được điều ấy mà không cần đến nhiệt. Entropy đếm những gì bạn không biết. Công thức "hãy làm lạnh nước đá" không nói nó dừng lại ở cách nào. Mười nghìn viên đá làm lạnh như nhau đã dừng lại ở mười nghìn cách. Hơi nước mà bạn làm ra từ chúng thì không còn dấu vết nào của chuyện ấy. Vậy một cuốn sổ muốn kết thúc ở hơi nước phải tính hết các cách.
 
 ::: figure fig:lef-which-remember {fig=p6-09-which-crystals-remember width=1}
-Tám chất rắn và phần chúng giữ lại ở gần 0 K. Các giá trị đo được lấy từ [@kozliak2008; @feistel2006]. Khí cười có 6, mà hai cách thì không thể cho quá 5,76. Chỗ chênh là độ không chắc chắn của phép đo. Với ba chất có số không, phần chữ của chương này hoặc P3 cho biết lí do.
+Tám chất rắn và phần chúng giữ lại ở gần 0 K. Các giá trị đo được lấy từ [@kozliak2008; @feistel2006]. Khí cười có 6, mà hai cách thì không thể cho quá 5,76. Chỗ chênh là độ không đảm bảo của phép đo. Với ba chất có số không, phần chữ của chương này hoặc P3 cho biết lí do.
 :::

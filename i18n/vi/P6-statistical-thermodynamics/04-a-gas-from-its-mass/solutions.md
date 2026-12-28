@@ -117,7 +117,7 @@ Cho con đường đi xuống: khối lượng của nguyên tử, áp suất h�
 ::: solution exr:mon-is-this-a-test
 *(a)* 154,85 và 174,97 J/(K mol).
 
-*(b)* Hai chất khí được tính từ khối lượng và các hằng số. Độ không chắc chắn của chúng là của những thứ ấy. Chất lỏng được tìm bằng các phép đo nhiệt, hoặc bằng phép đo nhiệt cùng với hơi, và phép đo nhiệt có sai số lớn hơn.
+*(b)* Hai chất khí được tính từ khối lượng và các hằng số. Độ không đảm bảo của chúng là của những thứ ấy. Chất lỏng được tìm bằng các phép đo nhiệt, hoặc bằng phép đo nhiệt cùng với hơi, và phép đo nhiệt có sai số lớn hơn.
 
 *(c)* Chỉ chất lỏng mới làm được. Bạn cần thêm áp suất hơi và độ dốc của nó, để đi từ chất lỏng đến hơi mà không dùng công thức. Bạn cũng phải hỏi xem số 75,90 được tìm ra thế nào. Nếu người ta đã dùng đến hơi để tìm ra nó thì nó cũng không phải là nhân chứng.
 
