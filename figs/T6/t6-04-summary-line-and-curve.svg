@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.67pt" height="221.52pt" viewBox="0 0 352.67 221.52">
-<!-- figure t6-04-summary-line-and-curve from figs/T6/t6-04-summary-line-and-curve.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-summary-line-and-curve", "source": "figs/T6/t6-04-summary-line-and-curve.py", "function": "way", "labels": [], "sha256": "bd6ed1c52d00c359d6a1aed5ff476a6d6856402ceeb0e295dc53431af7e6bf6b", "kind": "drawing", "alt": "A sketch of the map without numbers. One: a red line climbs. Two: it stops at the falling curve. Three: a wavy blue arrow goes back to the left. Four: a second red line climbs to a higher point of the curve."}</metadata>
+<!-- figure t6-04-summary-line-and-curve from figs/T6/t6-04-summary-line-and-curve.py, function way; fig:wrm-summary-line-and-curve -->
+<metadata id="m3-figure">{"name": "t6-04-summary-line-and-curve", "source": "figs/T6/t6-04-summary-line-and-curve.py", "function": "way", "labels": ["fig:wrm-summary-line-and-curve"], "sha256": "bd6ed1c52d00c359d6a1aed5ff476a6d6856402ceeb0e295dc53431af7e6bf6b", "kind": "drawing", "alt": "A sketch of the map without numbers. One: a red line climbs. Two: it stops at the falling curve. Three: a wavy blue arrow goes back to the left. Four: a second red line climbs to a higher point of the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

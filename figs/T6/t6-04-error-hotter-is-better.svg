@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.88pt" height="232.23pt" viewBox="0 0 369.88 232.23">
-<!-- figure t6-04-error-hotter-is-better from figs/T6/t6-04-error-hotter-is-better.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-error-hotter-is-better", "source": "figs/T6/t6-04-error-hotter-is-better.py", "function": "way", "labels": [], "sha256": "e9c19c32eae3ff5beed622fdda44d397447c3e880d92d452c44b7c4169158a60", "kind": "graph", "alt": "The enlarged top of the map. The first bed ends on the curve of equilibrium at 415 degrees and 0.957. A red arrow heats the gas to 460 degrees, to a point above the curve. In the next bed the point slides back down to the curve, to 458 degrees and 0.940: less than before. A blue wavy arrow shows the other way, cooling, with free space up to the curve."}</metadata>
+<!-- figure t6-04-error-hotter-is-better from figs/T6/t6-04-error-hotter-is-better.py, function way; fig:wrm-error-hotter-is-better -->
+<metadata id="m3-figure">{"name": "t6-04-error-hotter-is-better", "source": "figs/T6/t6-04-error-hotter-is-better.py", "function": "way", "labels": ["fig:wrm-error-hotter-is-better"], "sha256": "e9c19c32eae3ff5beed622fdda44d397447c3e880d92d452c44b7c4169158a60", "kind": "graph", "alt": "The enlarged top of the map. The first bed ends on the curve of equilibrium at 415 degrees and 0.957. A red arrow heats the gas to 460 degrees, to a point above the curve. In the next bed the point slides back down to the curve, to 458 degrees and 0.940: less than before. A blue wavy arrow shows the other way, cooling, with free space up to the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

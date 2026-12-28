@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t6-04-problem-a-bed-in-summer from figs/T6/t6-04-problem-a-bed-in-summer.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-problem-a-bed-in-summer", "source": "figs/T6/t6-04-problem-a-bed-in-summer.py", "function": "way", "labels": [], "sha256": "7a0f1c4cc964cbe7d936ae274d369f20d0edd3f46fc7a62ba1d0c6d13d06a19f", "kind": "graph", "alt": "The enlarged corner of the map from 190 to 240 degrees and from conversion 0.95 to 1. The curve of equilibrium falls slowly. A line starts at 200 degrees and 0.957, a dashed line starts at 210 degrees and 0.954. The ends on the curve have no numbers."}</metadata>
+<!-- figure t6-04-problem-a-bed-in-summer from figs/T6/t6-04-problem-a-bed-in-summer.py, function way; fig:wrm-problem-a-bed-in-summer -->
+<metadata id="m3-figure">{"name": "t6-04-problem-a-bed-in-summer", "source": "figs/T6/t6-04-problem-a-bed-in-summer.py", "function": "way", "labels": ["fig:wrm-problem-a-bed-in-summer"], "sha256": "7a0f1c4cc964cbe7d936ae274d369f20d0edd3f46fc7a62ba1d0c6d13d06a19f", "kind": "graph", "alt": "The enlarged corner of the map from 190 to 240 degrees and from conversion 0.95 to 1. The curve of equilibrium falls slowly. A line starts at 200 degrees and 0.957, a dashed line starts at 210 degrees and 0.954. The ends on the curve have no numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
-<!-- figure t6-04-lab-line-on-film from figs/T6/t6-04-lab-line-on-film.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-04-lab-line-on-film", "source": "figs/T6/t6-04-lab-line-on-film.py", "function": "way", "labels": [], "sha256": "f6ce7469084145bc8a6789c60dc6e9cf12700ce1f9aa2c54e5b6de0752c87ad5", "kind": "drawing", "alt": "A map on squared paper: temperature from 180 to 480 degrees, conversion from 0.86 to 1, with the falling curve of equilibrium. A ruler lies along two pencil crosses at 403 degrees and 0.86 and at 420 degrees and 1. A pencil draws the line up to the curve."}</metadata>
+<!-- figure t6-04-lab-line-on-film from figs/T6/t6-04-lab-line-on-film.py, function way; fig:wrm-lab-line-on-film -->
+<metadata id="m3-figure">{"name": "t6-04-lab-line-on-film", "source": "figs/T6/t6-04-lab-line-on-film.py", "function": "way", "labels": ["fig:wrm-lab-line-on-film"], "sha256": "f6ce7469084145bc8a6789c60dc6e9cf12700ce1f9aa2c54e5b6de0752c87ad5", "kind": "drawing", "alt": "A map on squared paper: temperature from 180 to 480 degrees, conversion from 0.86 to 1, with the falling curve of equilibrium. A ruler lies along two pencil crosses at 403 degrees and 0.86 and at 420 degrees and 1. A pencil draws the line up to the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
