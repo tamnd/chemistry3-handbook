@@ -1,0 +1,51 @@
+# P10, chapter 12. A model: at each of the 64 counters the atom is slowed by the factor 1 + (time on the wall) / (time in the gas). Chosen by us: half-life 2.4 s, 0.4 s of the gas for each half,
+# a gap of 1 mm, one swing of 1e-13 s. The temperatures at the counters are those of the experiment of 2022, with straight lines between them. The bars are scaled to the highest one.
+# The still picture is figs/P10/p10-12-channel.py (where).
+inputs:
+  - key: hold
+    label: {en: "Hold in kJ/mol", vi: "Độ bám tính bằng kJ/mol"}
+    min: 20
+    max: 70
+    step: 1
+    start: 30
+readout:
+  - key: warm
+    label: {en: "Decay on warm gold", vi: "Phân rã trên vàng ấm"}
+    unit: "%"
+    digits: 0
+  - key: cold
+    label: {en: "Decay in the colder half", vi: "Phân rã trong nửa lạnh"}
+    unit: "%"
+    digits: 0
+  - key: away
+    label: {en: "Leave the channel", vi: "Ra khỏi kênh"}
+    unit: "%"
+    digits: 0
+say:
+  away:
+    en: "The hold is so weak that even the ice does not stop them. Most atoms leave the channel."
+    vi: "Độ bám yếu đến mức băng cũng không giữ lại được. Phần lớn nguyên tử ra khỏi kênh."
+  cold:
+    en: "Warm gold hardly slows them. They stop in the cold part, like radon."
+    vi: "Vàng ấm hầu như không làm chúng chậm lại. Chúng dừng ở phần lạnh, như radon."
+  both:
+    en: "Some decay on warm gold and some where the wall begins to get cold. The very cold end gets none."
+    vi: "Một số phân rã trên vàng ấm, một số ở nơi thành bắt đầu lạnh. Đầu rất lạnh không có nguyên tử nào."
+  warm:
+    en: "Most decay on warm gold, here and there along the first half."
+    vi: "Phần lớn phân rã trên vàng ấm, rải rác trong nửa đầu."
+  door:
+    en: "They stop at the first counters, like mercury and lead."
+    vi: "Chúng dừng ở những ô đếm đầu tiên, như thủy ngân và chì."
+# The same numbers as in figs/P10/_p10_12.py (stops).
+checks:
+  - in: {hold: 20}
+    out: {warm: 10.910397147425126, cold: 12.262563487309194, away: 76.8270394, say: away}
+  - in: {hold: 30}
+    out: {warm: 10.926175388836075, cold: 89.0738246, away: 0, say: cold}
+  - in: {hold: 50}
+    out: {warm: 53.0876904, cold: 46.9123096, away: 0, say: both}
+  - in: {hold: 53}
+    out: {warm: 89.9984461, cold: 10.001553882017191, away: 0, say: warm}
+  - in: {hold: 60}
+    out: {warm: 100, cold: 0, away: 0, say: door}

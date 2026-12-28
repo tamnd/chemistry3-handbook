@@ -43,7 +43,7 @@ Who lifts it? There are two doors in the inner wall (@fig:mtc-carrier).
 
 Now add the two. One charge comes from the voltage, one H⁺ from the crowd. That is just what *one H⁺* pays when it goes in by itself. So each ATP in the cell costs one H⁺ more than at the ring:
 
-$$ \frac{8}{3} + 1 = \frac{11}{3} = 3.67 . $$
+$$ \frac{8}{3} + 1 = \frac{11}{3} = \qty{3.67}{} . $$
 
 And $17.4 \times 11/3 = 64$ kJ/mol. That is enough for 48, for 50 and for 55.
 

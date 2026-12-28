@@ -1,0 +1,47 @@
+# P10, chapter 8, @eq:inv-repeated. In each step the share x of the companion stays, and the wanted nuclide loses a tenth.
+# The still picture is figs/P10/p10-08-steps.py, p10-08-again-and-again.
+inputs:
+  - key: x
+    label: {en: "Share of the companion that stays in each step", vi: "Phần chất đi kèm còn lại sau mỗi bước"}
+    unit: "%"
+    min: 1
+    max: 50
+    step: 1
+    start: 10
+  - key: n
+    label: {en: "Steps", vi: "Số bước"}
+    unit: ""
+    min: 1
+    max: 6
+    step: 1
+    start: 3
+readout:
+  - key: left
+    label: {en: "Share of the companion that is left, as a power of ten", vi: "Phần chất đi kèm còn lại, viết theo lũy thừa của mười"}
+    unit: ""
+    digits: 1
+  - key: goods
+    label: {en: "Share of the wanted nuclide that is left", vi: "Phần nuclide cần lấy còn lại"}
+    unit: "%"
+    digits: 0
+say:
+  dirty:
+    en: "More than one of a hundred of the companion is still there. Repeat the step, or find a better one."
+    vi: "Hơn một phần trăm chất đi kèm vẫn còn. Hãy lặp lại bước đó, hoặc tìm một bước tốt hơn."
+  cleaner:
+    en: "Less than one of a hundred is left. Whether this is enough depends on how loud the companion was at the start."
+    vi: "Còn chưa tới một phần trăm. Như vậy đã đủ hay chưa còn tùy lúc đầu chất đi kèm mạnh đến đâu."
+  clean:
+    en: "At most one of ten thousand is left. From here on each step costs a tenth of the goods and gains little."
+    vi: "Còn nhiều nhất một phần mười nghìn. Từ đây mỗi bước mất một phần mười thứ cần lấy mà chẳng được bao nhiêu."
+checks:
+  - in: {x: 10, n: 1}
+    out: {left: -1, goods: 90, say: dirty}
+  - in: {x: 10, n: 3}
+    out: {left: -3, goods: 72.9, say: cleaner}
+  - in: {x: 1, n: 3}
+    out: {left: -6, goods: 72.9, say: clean}
+  - in: {x: 3, n: 5}
+    out: {left: -7.6143937264, goods: 59.049, say: clean}
+  - in: {x: 50, n: 6}
+    out: {left: -1.80617997398, goods: 53.1441, say: dirty}
