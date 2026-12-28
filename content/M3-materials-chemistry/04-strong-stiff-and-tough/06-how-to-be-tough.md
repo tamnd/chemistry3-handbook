@@ -36,7 +36,7 @@ And now the odd part. Dry mother-of-pearl breaks like the pure mineral. Only wit
 
 Glass cannot flow, it has no threads, and it has no joints. What is left? One can *press the crack shut*.
 
-In a tempered pane the two faces are under pressure, and the inside is under a pull that holds them so. It does not come from outside. The pane does it to itself, because its faces and its middle became stiff at different times when it was cooled. The pressure at the faces of a pane of 6 mm must be at least 69 MPa [@wikipediatemperedglass2026].
+In a tempered pane the two faces are under pressure, and the inside is under a pull that holds them so. It does not come from outside. The pane does it to itself, because its faces and its middle did not shrink at the same moment when it was made. The pressure at the faces of a pane of 6 mm must be at least 69 MPa [@wikipediatemperedglass2026].
 
 ::: figure fig:tou-glass-under-pressure {fig=m3-04-glass-under-pressure width=1}
 Stress through a tempered pane, a model with 100 MPa of pressure at the faces. The dashed line is a bend that would pull the right face with 80 MPa. The sum there is still a pressure.

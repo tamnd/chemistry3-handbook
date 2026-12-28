@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure m3-04-problem-lid-of-a-bag from figs/M3/m3-04-problem-lid-of-a-bag.py, function bag; no label -->
-<metadata id="m3-figure">{"name": "m3-04-problem-lid-of-a-bag", "source": "figs/M3/m3-04-problem-lid-of-a-bag.py", "function": "bag", "labels": [], "sha256": "b1b179b47b72bce36982b94b83504df9adeec41479355c62016a7ebccb458cec", "kind": "drawing", "alt": "Left, a closed bag of plastic film with a sealed strip along its top. In the edge of the strip is one small cut, two millimetres deep. Two arrows pull the film apart on both sides of the cut. Right, the cut is shown larger, with its sharp end, and a dashed line shows the way of the tear down through the film."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-problem-lid-of-a-bag", "source": "figs/M3/m3-04-problem-lid-of-a-bag.py", "function": "bag", "labels": [], "sha256": "d8f8f516d39ed5322b7ab2221c9308ae818989a5713116e28b89f14e545f834d", "kind": "drawing", "alt": "Left, a closed bag of plastic film with a sealed strip along its top. In the edge of the strip is one small cut, two millimetres deep. Two arrows pull the film apart on both sides of the cut. Right, the cut is shown larger, with its sharp end, and a dashed line shows the way of the tear down through the film."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -182,29 +182,29 @@
 <use xlink:href="#glyph-0-11" x="337.637" y="98.566"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-13" x="292.375" y="128.083"/>
-<use xlink:href="#glyph-0-14" x="295.198" y="128.083"/>
-<use xlink:href="#glyph-0-10" x="300.005" y="128.083"/>
+<use xlink:href="#glyph-0-13" x="244.389" y="122.688"/>
+<use xlink:href="#glyph-0-14" x="247.212" y="122.688"/>
+<use xlink:href="#glyph-0-10" x="252.019" y="122.688"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-17" x="306.232" y="128.083"/>
-<use xlink:href="#glyph-0-0" x="312.906" y="128.083"/>
-<use xlink:href="#glyph-0-18" x="316.99" y="128.083"/>
+<use xlink:href="#glyph-0-17" x="258.246" y="122.688"/>
+<use xlink:href="#glyph-0-0" x="264.92" y="122.688"/>
+<use xlink:href="#glyph-0-18" x="269.003" y="122.688"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-3" x="292.375" y="139.466"/>
-<use xlink:href="#glyph-0-4" x="296.878" y="139.466"/>
+<use xlink:href="#glyph-0-3" x="236.017" y="134.043"/>
+<use xlink:href="#glyph-0-4" x="240.52" y="134.043"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-13" x="301.881" y="139.466"/>
-<use xlink:href="#glyph-0-14" x="304.704" y="139.466"/>
-<use xlink:href="#glyph-0-10" x="309.511" y="139.466"/>
+<use xlink:href="#glyph-0-13" x="245.523" y="134.043"/>
+<use xlink:href="#glyph-0-14" x="248.347" y="134.043"/>
+<use xlink:href="#glyph-0-10" x="253.153" y="134.043"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-13" x="315.739" y="139.466"/>
-<use xlink:href="#glyph-0-10" x="318.562" y="139.466"/>
-<use xlink:href="#glyph-0-0" x="322.556" y="139.466"/>
-<use xlink:href="#glyph-0-16" x="326.639" y="139.466"/>
+<use xlink:href="#glyph-0-13" x="259.381" y="134.043"/>
+<use xlink:href="#glyph-0-10" x="262.204" y="134.043"/>
+<use xlink:href="#glyph-0-0" x="266.198" y="134.043"/>
+<use xlink:href="#glyph-0-16" x="270.281" y="134.043"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-19" x="228.243" y="68.794"/>

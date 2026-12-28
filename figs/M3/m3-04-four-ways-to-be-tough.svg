@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.27pt" viewBox="0 0 378.1 234.27">
-<!-- figure m3-04-four-ways-to-be-tough from figs/M3/m3-04-four-ways-to-be-tough.py, function ways; no label -->
-<metadata id="m3-figure">{"name": "m3-04-four-ways-to-be-tough", "source": "figs/M3/m3-04-four-ways-to-be-tough.py", "function": "ways", "labels": [], "sha256": "237c2fa01dafd5bff1b65cdbc341dc3c1d4c9535eb35c7a712bdd9932b8c53a6", "kind": "drawing", "alt": "Four small plates, each with a red crack that enters from the left. Flow: the end of the crack is round and a zone of metal around it is marked by short glide lines. Bridge: threads cross the crack and hold its two faces together. Turn aside: a wall of thin bricks, and the crack runs along the joints in steps. Press together: arrows push the surface together, and the crack stays short and closed."}</metadata>
+<!-- figure m3-04-four-ways-to-be-tough from figs/M3/m3-04-four-ways-to-be-tough.py, function ways; fig:tou-four-ways -->
+<metadata id="m3-figure">{"name": "m3-04-four-ways-to-be-tough", "source": "figs/M3/m3-04-four-ways-to-be-tough.py", "function": "ways", "labels": ["fig:tou-four-ways"], "sha256": "237c2fa01dafd5bff1b65cdbc341dc3c1d4c9535eb35c7a712bdd9932b8c53a6", "kind": "drawing", "alt": "Four small plates, each with a red crack that enters from the left. Flow: the end of the crack is round and a zone of metal around it is marked by short glide lines. Bridge: threads cross the crack and hold its two faces together. Turn aside: a wall of thin bricks, and the crack runs along the joints in steps. Press together: arrows push the surface together, and the crack stays short and closed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

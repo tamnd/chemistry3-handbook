@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.47pt" viewBox="0 0 378.1 241.47">
-<!-- figure m3-04-glass-under-pressure from figs/M3/m3-04-glass-under-pressure.py, function tempered; no label -->
-<metadata id="m3-figure">{"name": "m3-04-glass-under-pressure", "source": "figs/M3/m3-04-glass-under-pressure.py", "function": "tempered", "labels": [], "sha256": "1e9d9e64c8487d9b6ea031cccab5000daf705a7e585c91d309e39c42d3854854", "kind": "graph", "alt": "Stress in megapascals against the place in a pane of six millimetres, a model. The curve of the tempered pane is a parabola: minus 100 at both faces, plus 50 in the middle, zero at 1.3 millimetres below each face. A dashed line shows a bend that presses the left face with 80 and pulls the right face with 80. The sum at the right face is minus 20: still a pressure."}</metadata>
+<!-- figure m3-04-glass-under-pressure from figs/M3/m3-04-glass-under-pressure.py, function tempered; fig:tou-glass-under-pressure -->
+<metadata id="m3-figure">{"name": "m3-04-glass-under-pressure", "source": "figs/M3/m3-04-glass-under-pressure.py", "function": "tempered", "labels": ["fig:tou-glass-under-pressure"], "sha256": "c1d7878a9ca1e9f4b878b709a6952764fea7c71f5f09feba5892c633cc4b53de", "kind": "graph", "alt": "Stress in megapascals against the place in a pane of six millimetres, a model. The curve of the tempered pane is a parabola: minus 100 at both faces, plus 50 in the middle, zero at 1.3 millimetres below each face. A dashed line shows a bend that presses the left face with 80 and pulls the right face with 80. The sum at the right face is minus 20: still a pressure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -287,38 +287,38 @@
 <use xlink:href="#glyph-0-10" x="96.671" y="25.376"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-0" x="171.544" y="79.446"/>
-<use xlink:href="#glyph-1-1" x="174.747" y="79.446"/>
-<use xlink:href="#glyph-1-2" x="180.284" y="79.446"/>
+<use xlink:href="#glyph-1-0" x="109.951" y="59.254"/>
+<use xlink:href="#glyph-1-1" x="113.154" y="59.254"/>
+<use xlink:href="#glyph-1-2" x="118.691" y="59.254"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-3" x="186.894" y="79.446"/>
-<use xlink:href="#glyph-1-4" x="192.091" y="79.446"/>
-<use xlink:href="#glyph-1-5" x="196.617" y="79.446"/>
-<use xlink:href="#glyph-1-2" x="202.128" y="79.446"/>
+<use xlink:href="#glyph-1-3" x="125.301" y="59.254"/>
+<use xlink:href="#glyph-1-4" x="130.498" y="59.254"/>
+<use xlink:href="#glyph-1-5" x="135.024" y="59.254"/>
+<use xlink:href="#glyph-1-2" x="140.535" y="59.254"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-4" x="208.738" y="79.446"/>
-<use xlink:href="#glyph-1-6" x="213.264" y="79.446"/>
+<use xlink:href="#glyph-1-4" x="147.145" y="59.254"/>
+<use xlink:href="#glyph-1-6" x="151.671" y="59.254"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-7" x="219.32" y="79.446"/>
-<use xlink:href="#glyph-1-0" x="222.2" y="79.446"/>
+<use xlink:href="#glyph-1-7" x="157.727" y="59.254"/>
+<use xlink:href="#glyph-1-0" x="160.607" y="59.254"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-7" x="227.639" y="79.446"/>
-<use xlink:href="#glyph-1-6" x="230.519" y="79.446"/>
+<use xlink:href="#glyph-1-7" x="166.046" y="59.254"/>
+<use xlink:href="#glyph-1-6" x="168.926" y="59.254"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="110.715" y="132.612"/>
+<use xlink:href="#glyph-0-10" x="314.085" y="46.501"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-25" x="117.04" y="132.612"/>
+<use xlink:href="#glyph-0-25" x="320.409" y="46.501"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="121.539" y="132.612"/>
-<use xlink:href="#glyph-0-14" x="125.537" y="132.612"/>
-<use xlink:href="#glyph-0-26" x="130.386" y="132.612"/>
+<use xlink:href="#glyph-0-12" x="324.909" y="46.501"/>
+<use xlink:href="#glyph-0-14" x="328.907" y="46.501"/>
+<use xlink:href="#glyph-0-26" x="333.756" y="46.501"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-0" x="130.426" y="160.778"/>
