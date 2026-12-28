@@ -2,7 +2,7 @@
 title: The White Heap
 ---
 
-Most phosphate rock of today does not go into a bag directly. More than 95 percent of the rock that is used in the United States goes through phosphoric acid first [@usgsphosphate2025]. The acid is the middle of the trade: with ammonia, with more rock or by itself it becomes nearly every fertilizer that has phosphorus in it. And with the acid comes the heap.
+Most phosphate rock of today does not go into a bag directly. More than 95 percent of the rock that is mined in the United States goes through phosphoric acid first [@usgsphosphate2025]. The acid is the middle of the trade: with ammonia, with more rock or by itself it becomes nearly every fertilizer that has phosphorus in it. And with the acid comes the heap.
 
 ## One rock, two lines {#sec:ore-gypsum}
 
@@ -79,7 +79,7 @@ Three places where phosphate rock became acid, and where the gypsum still is. Pl
 
 In the world 100 to 280 million tonnes are added in each year. The wide range tells you how badly it is counted. At most 15 percent are used [@wikipediaphosphogypsum2026].
 
-What does a heap do while it stands there? Rain falls on it, goes through it and takes along what dissolves. If nothing lies under the gypsum, this water gets into the ground water. Many old heaps were begun on the bare ground [@epatenormfertilizer2026]. New ones have a sheet below them and a ditch around them, and wells beside them from which somebody takes water and measures. The crust that forms on top holds back most of the radon. Who walks or rides on it breaks the crust. So keep off, even where no fence stands. It is somebody's ground, the slopes slide, and the ponds are acid [@eparadtownfertilizer2026].
+What does a heap do while it stands there? Rain falls on it, goes through it and takes along what dissolves. If nothing lies under the gypsum, this water gets into the ground water. The office for the environment of the United States says of its heaps that some of the water can leak out at the bottom [@eparadtownfertilizer2026]. New ones have a sheet below them and a ditch around them, and wells beside them from which somebody takes water and measures. The crust that forms on top holds back most of the radon. Who walks or rides on it breaks the crust. So keep off, even where no fence stands. It is somebody's ground, the slopes slide, and the ponds are acid [@eparadtownfertilizer2026].
 
 ::: check chk:ore-heap-grows (A works and its hill)
 A works makes 1000 t of phosphoric acid a day, counted as $\ce{H3PO4}$.
