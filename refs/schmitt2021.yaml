@@ -1,0 +1,16 @@
+key: schmitt2021
+type: article
+authors: [Manuel Schmitt, Maximilian Mayländer, Julian Goost, Sabine Richert, Ingo Krossing]
+title: "Chasing the Mond Cation: Synthesis and Characterization of the Homoleptic Nickel Tetracarbonyl Cation and its Tricarbonyl-Nitrosyl Analogue"
+journal: "Angewandte Chemie International Edition"
+year: 2021
+volume: "60"
+number: "27"
+pages: "14800-14805"
+doi: 10.1002/anie.202102216
+url: "https://europepmc.org/article/PMC/PMC8251987"
+accessed: 2026-12-28
+open: true
+note: "An open paper. Read for its first page and for single numbers."
+uses:
+  I3/03: "Mond found the first molecule of a metal with nothing but CO in 1890. The band of the gas is 2057 per centimetre. The first carbonyl anions came in 1931 and the first cations in 1961."
