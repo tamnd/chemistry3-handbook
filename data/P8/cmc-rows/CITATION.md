@@ -20,10 +20,10 @@ The page of the PDF is the printed page plus 10. The unit is mol/L. The source g
 
 ## Two typings
 
-Each table was typed two times, once from the text of the PDF and once from the page images. `typed-again/` has the second typing, and the two are the same in each number. Both typists were programs that read images. No person has compared the table with the source yet.
+Each table was typed two times, once from the text of the PDF and once from the page images. `typed-again/` has the second typing, and the two are the same in each number. Both typists were programs that read images. On 28 December 2026 a second reader, also a program, compared each number of the three tables with images of the printed pages at a higher magnification and found them the same. No person has done so.
 
 ## Uncertainty
 
 - The authors of the source mark the values of the temperature row up to 55 °C as good to 1.5 percent (at 50 °C they saw a discrepancy with another laboratory), the one at 60 °C as of the same quality but without a second laboratory, and the one at 65 °C as good to 10 percent.
-- The values with salt and those of the heads without charge have the mark "should be good to 10 percent" or no mark. The value at 0.3 mol/L of salt has one digit and is not used in a fit.
+- Three of the values with salt, those at 0.03 mol/L, have the best mark, "highly reliable". The others with salt and those of the heads without charge have the mark "should be good to 10 percent" or no mark. The value at 0.3 mol/L of salt has one digit and is not used in a fit.
 - Values of other methods and laboratories with salt lie up to 15 percent apart, some more.
