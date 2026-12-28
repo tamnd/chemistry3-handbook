@@ -40,7 +40,7 @@ Một tiết ba mươi phút: hãy lấy một vật trong lớp, cái kéo ho�
 ::: note {for=parents}
 Câu hỏi hay ở nhà là "Vì sao cái này làm bằng *thứ ấy*?" Một cái chảo, một chiếc bàn chải đánh răng, một ô cửa sổ. Gần như lúc nào cũng có câu trả lời, và hầu như không bao giờ là "vì nó tốt nhất".
 
-Nếu kính của một chiếc điện thoại trong nhà bị vỡ, hãy dán băng dính trong kín cả mặt kính trước khi có ai dùng lại, rồi để tiệm thay kính. Điện thoại bị phồng lưng thì không dùng, không sạc, không ấn vào và không mở ra. Người lớn hỏi tiệm hoặc nơi thu nhận pin cũ xem phải làm gì với nó. Nếu điện thoại kêu xì xì hoặc bốc khói, mọi người ra khỏi phòng và gọi cứu hoả.
+Nếu kính của một chiếc điện thoại trong nhà bị vỡ, hãy dán băng dính trong kín cả mặt kính trước khi có ai dùng lại, rồi để tiệm thay kính. Điện thoại bị phồng lưng thì không dùng, không sạc, không ấn vào và không mở ra. Người lớn hỏi tiệm hoặc nơi thu nhận pin cũ xem phải làm gì với nó. Nếu điện thoại kêu xì xì hoặc bốc khói, mọi người ra khỏi phòng và gọi cứu hoả 114.
 :::
 
 ## Chương này dẫn đến đâu

@@ -8,7 +8,7 @@ The second letter was a grey picture. Before you read it, ask why it is grey, an
 
 Light is a wave, and a wave runs together behind a lens to a small spot and never to a point. Two bright points that are too near to each other give two spots that melt into one. For a lens the smallest distance that can be told apart is about
 
-$$d_\mathrm{min} = \frac{0.61\,\lambda}{n\,\sin\alpha}$$ {#eq:lok-smallest-distance}
+$$d_\mathrm{min} = \frac{\qty{0.61}{}\,\lambda}{n\,\sin\alpha}$$ {#eq:lok-smallest-distance}
 
 Here $\alpha$ is half the angle of the cone of light that the lens takes in, and $n$ is the refractive index of what lies between the lens and the thing. The number 0.61 belongs to two points beside each other. Other books put 0.5 there, for the finest row of stripes [@wikipediatem2026]. Do not argue about it: the rule tells a size and not a third digit.
 

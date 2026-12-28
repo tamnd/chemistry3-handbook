@@ -39,7 +39,7 @@ From the step to the formula. The bar on the left is 100 g of the powder. The ba
 
 *Work it out.* Take 100 g of the powder. 65.4 g stayed, and 34.6 g left.
 
-$$\frac{65.4}{101.96} = 0.6414 \qquad\qquad \frac{34.6}{18.015} = 1.921$$
+$$\frac{\qty{65.4}{}}{\qty{101.96}{}} = \qty{0.6414}{} \qquad\qquad \frac{\qty{34.6}{}}{\qty{18.015}{}} = \qty{1.921}{}$$
 
 The quotient is $1.921/0.6414 = 2.99$. So there are 3 water for one $\ce{Al2O3}$. Put the atoms together: $\ce{Al2O3} + 3\,\ce{H2O}$ has the atoms of $2\,\ce{Al(OH)3}$. It is aluminium hydroxide.
 
