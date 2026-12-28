@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure m2-01-three-cuts-of-an-edge from figs/M2/m2-01-three-cuts-of-an-edge.py, function f; fig:cub-three-cuts -->
-<metadata id="m3-figure">{"name": "m2-01-three-cuts-of-an-edge", "source": "figs/M2/m2-01-three-cuts-of-an-edge.py", "function": "f", "labels": ["fig:cub-three-cuts"], "sha256": "cb5aeb3cd97f336b55dd82bfdb6724ea0abcee4e6f57bf448d9830e7a26f2d81", "kind": "crystal", "alt": "Left: a cube with a shaded triangle whose corners lie at one half of the edge a, at the end of the edge b and at the end of the edge c. The corner from which we count has a mark. Right: a table with the rows cut, turn over and name; the columns a, b, c have one half, 1, 1, then 2, 1, 1, and the name is (211)."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-three-cuts-of-an-edge", "source": "figs/M2/m2-01-three-cuts-of-an-edge.py", "function": "f", "labels": ["fig:cub-three-cuts"], "sha256": "28fcbe888458b930a22862367d6a1a061ed5300e6d51e9e418fb7649ade51c51", "kind": "crystal", "alt": "Left: a cube with a shaded triangle whose corners lie at one half of the edge a, at the end of the edge b and at the end of the edge c. The corner from which we count has a mark. Right: a table with the rows cut, turn over and name; the columns a, b, c have one half, 1, 1, then 2, 1, 1, and the name is (211)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

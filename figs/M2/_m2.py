@@ -182,6 +182,8 @@ class Scene:
                 c.arrow(d[1], d[2], color=d[3], width=d[4])
             elif d[0] == "ring":
                 c.circle(d[1], d[2], color="muted", width=0.8, dash="dashed")
+            elif d[0] == "draw":                            # a part that another helper draws, such as a ball in a chosen colour
+                d[1](c)
             elif d[0] == "point":
                 mark(c, d[1], d[2], d[3])
             elif d[0] == "face":

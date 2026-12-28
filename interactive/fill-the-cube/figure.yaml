@@ -1,0 +1,68 @@
+# M2, Chapter 4. The holes of the cubic stack, filled one after the other. The still picture is figs/M2/m2-04-fillings.py.
+# The checks: guests for each ball, and the filled space pi/sqrt(18) times (1 + n r^3) for guests that touch their balls.
+uses: space
+inputs:
+  - key: kind
+    label: {en: "Holes: 1 large, 2 small", vi: "Hốc: 1 lớn, 2 nhỏ"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: fill
+    label: {en: "Filled holes in the cube", vi: "Số hốc đã lấp trong hình lập phương"}
+    min: 0
+    max: 8
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 1
+    start: 14
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 1
+    start: 27
+readout:
+  - key: guests
+    label: {en: "Guests that belong to the cube", vi: "Số khách thuộc về hình lập phương"}
+    digits: 0
+  - key: share
+    label: {en: "Guests for each ball", vi: "Số khách cho mỗi quả cầu"}
+    digits: 2
+  - key: space
+    label: {en: "Space filled when guests just fit, percent", vi: "Phần không gian được lấp khi khách vừa khít, phần trăm"}
+    digits: 1
+say:
+  empty:
+    en: "Only the stack: four balls belong to the cube. The dashed rings are the empty holes."
+    vi: "Chỉ có chồng cầu: bốn quả cầu thuộc về hình lập phương. Các vòng nét đứt là hốc trống."
+  part:
+    en: "Some holes are filled. A hole on an edge of the cube shows four times, but it counts as one."
+    vi: "Một số hốc đã được lấp. Hốc nằm trên cạnh hình lập phương hiện ra bốn lần nhưng chỉ tính là một."
+  salt:
+    en: "All large holes are filled: one guest for each ball. This is rock salt, NaCl."
+    vi: "Mọi hốc lớn đã được lấp: mỗi quả cầu một khách. Đây là muối mỏ, NaCl."
+  nomore:
+    en: "The cube has only four large holes. There is no fifth one."
+    vi: "Hình lập phương chỉ có bốn hốc lớn. Không có hốc thứ năm."
+  zinc:
+    en: "Half of the small holes are filled, and no two filled ones are neighbours: sphalerite, ZnS."
+    vi: "Một nửa số hốc nhỏ đã được lấp, và không có hai hốc đã lấp nào kề nhau: sphalerit, ZnS."
+  lithia:
+    en: "All small holes are filled: two guests for each ball. This is lithium oxide, Li₂O."
+    vi: "Mọi hốc nhỏ đã được lấp: mỗi quả cầu hai khách. Đây là liti oxit, Li₂O."
+checks:
+  - in: {kind: 1, fill: 0, turn: 14, tilt: 27}
+    out: {guests: 0, share: 0, space: 74.0480489693, say: empty}
+  - in: {kind: 1, fill: 4, turn: 14, tilt: 27}
+    out: {guests: 4, share: 1, space: 79.3104817825, say: salt}
+  - in: {kind: 1, fill: 7, turn: 14, tilt: 27}
+    out: {guests: 4, share: 1, space: 79.3104817825, say: nomore}
+  - in: {kind: 2, fill: 4, turn: 14, tilt: 27}
+    out: {guests: 4, share: 1, space: 74.8886365908, say: zinc}
+  - in: {kind: 2, fill: 8, turn: 14, tilt: 27}
+    out: {guests: 8, share: 2, space: 75.7292242123, say: lithia}

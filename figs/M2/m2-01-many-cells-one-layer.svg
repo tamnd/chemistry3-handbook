@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure m2-01-many-cells-one-layer from figs/M2/m2-01-many-cells-one-layer.py, function f; fig:cub-many-cells -->
-<metadata id="m3-figure">{"name": "m2-01-many-cells-one-layer", "source": "figs/M2/m2-01-many-cells-one-layer.py", "function": "f", "labels": ["fig:cub-many-cells"], "sha256": "2d5ac53bea851bfc9040d164f8f375dc4ba16646c0dc730822cdc7217d3587ce", "kind": "crystal", "alt": "A square net of points with six boxes. A is a square, B and C are slanted boxes with the same area. D is a square on its corner with a point in the middle. E is three squares long. F has two corners between the points, and a copy of it is drawn with a dashed line beside it."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-many-cells-one-layer", "source": "figs/M2/m2-01-many-cells-one-layer.py", "function": "f", "labels": ["fig:cub-many-cells"], "sha256": "7e96c359c59f94994fcc0828a6831d0b04a418f6410034368f58f1b4242339cd", "kind": "crystal", "alt": "A square net of points with six boxes. A is a square, B and C are slanted boxes with the same area. D is a square on its corner with a point in the middle. E is three squares long. F has two corners between the points, and a copy of it is drawn with a dashed line beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

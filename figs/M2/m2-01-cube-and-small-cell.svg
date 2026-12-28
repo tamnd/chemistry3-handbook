@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure m2-01-cube-and-small-cell from figs/M2/m2-01-cube-and-small-cell.py, function f; fig:cub-small-cell -->
-<metadata id="m3-figure">{"name": "m2-01-cube-and-small-cell", "source": "figs/M2/m2-01-cube-and-small-cell.py", "function": "f", "labels": ["fig:cub-small-cell"], "sha256": "18e7d8a9eae54a0fd01ae0c51e7151a3bd00dc2df4183af005de256fce0d3c56", "kind": "crystal", "alt": "Left: the cube of salt with a slanted box inside it. The box begins at a corner of the cube and its edges end in the middle of three faces. Right: the slanted box alone, larger, with chloride ions on its eight corners and one sodium ion inside, edges of 399 pm and an angle of 60 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-cube-and-small-cell", "source": "figs/M2/m2-01-cube-and-small-cell.py", "function": "f", "labels": ["fig:cub-small-cell"], "sha256": "c7c6237dd32db586a9e6c24a2862335dddc69f0c27bd09a7e663a1a760337c5f", "kind": "crystal", "alt": "Left: the cube of salt with a slanted box inside it. The box begins at a corner of the cube and its edges end in the middle of three faces. Right: the slanted box alone, larger, with chloride ions on its eight corners and one sodium ion inside, edges of 399 pm and an angle of 60 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

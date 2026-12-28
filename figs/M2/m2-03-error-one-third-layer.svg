@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.92pt" height="147.67pt" viewBox="0 0 364.92 147.67">
 <!-- figure m2-03-error-one-third-layer from figs/M2/m2-03-layers.py, function error; fig:ccp-error-one-third-layer -->
-<metadata id="m3-figure">{"name": "m2-03-error-one-third-layer", "source": "figs/M2/m2-03-layers.py", "function": "error", "labels": ["fig:ccp-error-one-third-layer"], "sha256": "8f5f0683348d48e2ba7d87e88de8f6dea2b33d07f52be0dd6e0d39c441a26fe6", "kind": "drawing", "alt": "Three fields from above. The first, with a cross, shows only the second layer with its hollows, all alike, and the words one place. The second, with a hook, shows a hollow that lies over a ball of the first layer. The third, with a hook, shows a hollow that lies over a free hollow of the first layer."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-error-one-third-layer", "source": "figs/M2/m2-03-layers.py", "function": "error", "labels": ["fig:ccp-error-one-third-layer"], "sha256": "01dfe956af45d0c315f23727b2c48f43b4f01aaacb62902cf66c2e6f002d2c8b", "kind": "drawing", "alt": "Three fields from above. The first, with a cross, shows only the second layer with its hollows, all alike, and the words one place. The second, with a hook, shows a hollow that lies over a ball of the first layer. The third, with a hook, shows a hollow that lies over a free hollow of the first layer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

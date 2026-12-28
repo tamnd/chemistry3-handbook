@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m2-01-error-a-molecule-of-salt from figs/M2/m2-01-error-a-molecule-of-salt.py, function f; fig:cub-error-molecule -->
-<metadata id="m3-figure">{"name": "m2-01-error-a-molecule-of-salt", "source": "figs/M2/m2-01-error-a-molecule-of-salt.py", "function": "f", "labels": ["fig:cub-error-molecule"], "sha256": "2fb15e25d69c283431af879b9e8b5730bc250df29e527afee3c9f0efc3c9d571", "kind": "crystal", "alt": "Left, with a cross: twelve separate pairs of one sodium and one chloride ion with wide gaps between the pairs. Right: a sodium ion in the middle of six chloride ions, left and right, in front and behind, above and below, each at 282 pm."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-error-a-molecule-of-salt", "source": "figs/M2/m2-01-error-a-molecule-of-salt.py", "function": "f", "labels": ["fig:cub-error-molecule"], "sha256": "f37c7c784e4cafc5f7073680d7187d4ec7a26962f969a4f73529928eb111bf26", "kind": "crystal", "alt": "Left, with a cross: twelve separate pairs of one sodium and one chloride ion with wide gaps between the pairs. Right: a sodium ion in the middle of six chloride ions, left and right, in front and behind, above and below, each at 282 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
