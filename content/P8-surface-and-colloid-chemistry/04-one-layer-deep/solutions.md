@@ -161,7 +161,7 @@ A is stearic acid, B is oleic acid, C is tristearin, and D is triolein. The numb
 ::: solution exr:lyr-other-soap
 (a) From 5 to 50 µmol/L the line falls from 56.2 to 37.8, that is 18.4 mN/m for one power of ten. Divide by $\ln10 = 2.303$: the slope against $\ln c$ is −8.0 mN/m.
 
-(b) $\Gamma = 0.0080/2479 = \qty{3.2e-6}{mol/m^2}$, and $a = \qty{0.51}{nm^2}$.
+(b) $\Gamma = 0.0080/2479 = \qty{3.2e-6}{mol/m^2}$, and $a = \qty{0.52}{nm^2}$.
 
 (c) At 80 µmol/L.
 
