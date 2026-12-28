@@ -1,0 +1,2 @@
+- Safety: Computational Chemistry, Chapter 1: the solution on hydrogen with oxygen now says that one spark makes the mixture explode, and that nobody should make it at home.
+- Safety: Computational Chemistry, Chapter 11: the check on ten results for methanol now says that methanol is a poison.
