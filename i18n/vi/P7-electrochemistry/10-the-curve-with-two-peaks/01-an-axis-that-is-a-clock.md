@@ -37,7 +37,7 @@ Một lần quét bắt đầu ở 200 mV dưới điểm giữa, đi đến 200
 **Đường vôn-ampe vòng** là dòng điện của một điện cực trong chất lỏng đứng yên, vẽ theo điện thế của nó, trong lúc điện thế đi với tốc độ đều đến một chỗ quay đầu rồi trở về. Lượt đi và lượt về vẽ trên cùng một trục.
 :::
 
-Trong cái tên có chữ "vôn" và chữ "ampe". Chữ "vòng" nói rằng điện thế trở về nơi nó bắt đầu. Tên tiếng Anh là *cyclic voltammogram*, và phần đuôi "gram" nghĩa là thứ được viết ra.
+Trong cái tên có chữ "vôn" và chữ "ampe". Chữ "vòng" nói rằng điện thế trở về nơi nó bắt đầu. Tên tiếng Anh là *cyclic voltammogram*, và phần đuôi *-gram* nghĩa là thứ được viết ra.
 
 ## Mở nó ra {#sec:duk-unfold}
 
