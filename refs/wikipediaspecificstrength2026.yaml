@@ -1,0 +1,11 @@
+key: wikipediaspecificstrength2026
+type: web
+title: "Specific strength"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Specific_strength
+accessed: 2026-12-28
+open: true
+note: "Read for one row of its table: a composite of carbon fibre and epoxy resin, 1240 MPa and 1.58 g/cm3. The source of the row was not opened."
+uses:
+  M3/05: "The strength of carbon fibre in resin."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="172.87pt" viewBox="0 0 339.92 172.87">
 <!-- figure i3-05-closed-by-crowd from figs/I3/i3-05-stay.py, function crowd; fig:mca-crowd -->
-<metadata id="m3-figure">{"name": "i3-05-closed-by-crowd", "source": "figs/I3/i3-05-stay.py", "function": "crowd", "labels": ["fig:mca-crowd"], "sha256": "582ebb81b1a1d92aedc6a198ff78e957021f5eab19ba74f28d29643c8d3b3877", "kind": "drawing", "alt": "Left, a metal with four small groups and free room between them; a hydrogen atom of a neighbour reaches the metal. Right, a metal with four large groups that touch each other; the neighbour stays outside."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-closed-by-crowd", "source": "figs/I3/i3-05-stay.py", "function": "crowd", "labels": ["fig:mca-crowd"], "sha256": "c1aeb3b188d1b461b5b868b0c636900fd08ceac33bb26dc899708a54cd41ebc5", "kind": "drawing", "alt": "Left, a metal with four small groups and free room between them; a hydrogen atom of a neighbour reaches the metal. Right, a metal with four large groups that touch each other; the neighbour stays outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

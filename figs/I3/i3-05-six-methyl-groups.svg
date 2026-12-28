@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure i3-05-six-methyl-groups from figs/I3/i3-05-stay.py, function six; fig:mca-six-methyl -->
-<metadata id="m3-figure">{"name": "i3-05-six-methyl-groups", "source": "figs/I3/i3-05-stay.py", "function": "six", "labels": ["fig:mca-six-methyl"], "sha256": "582ebb81b1a1d92aedc6a198ff78e957021f5eab19ba74f28d29643c8d3b3877", "kind": "three-views", "alt": "A ball model of six carbon atoms round tungsten. From the side three stand above and three below, the lower three closer together. From above the two triangles lie one over the other, and the lower one is smaller."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-six-methyl-groups", "source": "figs/I3/i3-05-stay.py", "function": "six", "labels": ["fig:mca-six-methyl"], "sha256": "c1aeb3b188d1b461b5b868b0c636900fd08ceac33bb26dc899708a54cd41ebc5", "kind": "three-views", "alt": "A ball model of six carbon atoms round tungsten. From the side three stand above and three below, the lower three closer together. From above the two triangles lie one over the other, and the lower one is smaller."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

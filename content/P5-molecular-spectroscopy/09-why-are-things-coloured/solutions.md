@@ -109,7 +109,7 @@ Water: no, it has only strong bonds and lone pairs, and its first jump lies far 
 
 ::: solution exr:cfl-colour-a-drop
 One way: the drop has a volume of 0.05 mL (sure within a factor of two) and is 2 mm thick on the paper (a guess, a factor of two). White paper sends the light through it twice, so the way is 4 mm. The eye notices an absorbance of about 0.02 beside white paper (a guess, a factor of three). The dye has $\varepsilon = 100{,}000$ (typical for a strong one). Then
-$$ c = \frac{0.02}{100{,}000 \times 0.4} = 5 \times 10^{-7}\ \mathrm{mol/L}, $$
+$$ c = \frac{\qty{0.02}{}}{\qty{100000}{} \times \qty{0.4}{}} = 5 \times 10^{-7}\ \mathrm{mol/L}, $$
 and the drop has $5 \times 10^{-7} \times 5 \times 10^{-5} = 2.5 \times 10^{-11}$ mol, or $1.5 \times 10^{13}$ molecules. This is between $10^{12}$ and $10^{14}$. It is about a hundred-millionth part of a gram. So the eye is a sensitive instrument, and still it needs more than a million million molecules.
 :::
 

@@ -41,7 +41,7 @@ Q1 treated some dyes as boxes in which the electrons run freely, and it worked n
 *Beta-carotene has 11 double bonds in a row. Where would it take light if its row were a free box?*
 
 There are 22 electrons in the cloud, two from each double bond. The row has 21 bonds from its first to its last atom. Along the axis of the zigzag each bond brings about 123 pm, so $L = 21 \times 123 = 2583$ pm. The electrons fill 11 levels. With @eq:box-gap the first jump is
-$$ \Delta E = \frac{h^2}{8m_\mathrm{e}L^2}(22 + 1) = \frac{\qty{0.376}{eV.nm^2}}{(2.583\ \mathrm{nm})^2} \times 23 = \qty{1.30}{eV}. $$
+$$ \Delta E = \frac{h^2}{8m_\mathrm{e}L^2}(22 + 1) = \frac{\qty{0.376}{eV.nm^2}}{(\qty{2.583}{}\ \mathrm{nm})^2} \times 23 = \qty{1.30}{eV}. $$
 This is light of 956 nm.
 
 *Look back.* The measured band is at 451 nm, or 2.75 eV. If the box were right, the carrot would take infrared light and would have no colour from this band. The box is wrong by more than a factor of two. A longer box would make it worse.
