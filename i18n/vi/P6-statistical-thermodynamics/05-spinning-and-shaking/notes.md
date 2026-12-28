@@ -13,7 +13,7 @@ Vì sao vào năm 1952 còn có người đo nhiệt dung của carbon dioxide, 
 :::
 
 ::: note {for=history}
-Bài báo có một danh sách những gì người khác đã tìm ra cho cũng chất khí ấy ở 0 °C và 1 atm. Tính theo $R$, các giá trị đi từ 4,35 năm 1929 đến 4,49 năm 1946. Giá trị mới là 4,375. (Đó là cho áp suất 1 atm. Ở áp suất không, nó là 4,324.) Vậy các con số cũ trải ra trên 3 %, gấp ba mươi lần độ không chắc chắn mà bài báo mới đưa ra. (Chúng tôi đọc bài báo năm 1952. Chúng tôi không mở các bài cũ hơn.)
+Bài báo có một danh sách những gì người khác đã tìm ra cho cũng chất khí ấy ở 0 °C và 1 atm. Tính theo $R$, các giá trị đi từ 4,35 năm 1929 đến 4,49 năm 1946. Giá trị mới là 4,375. (Đó là cho áp suất 1 atm. Ở áp suất không, nó là 4,324.) Vậy các con số cũ trải ra trên 3 %, gấp ba mươi lần độ không đảm bảo mà bài báo mới đưa ra. (Chúng tôi đọc bài báo năm 1952. Chúng tôi không mở các bài cũ hơn.)
 :::
 
 ::: note {for=history}
