@@ -170,7 +170,7 @@ $k = 0{,}693/t$. Rồi giải @eq:may để tìm $E$. Với *(d)*, một thừa 
 
 *(b)* $12{,}8/0{,}89 - 5{,}20 = 9{,}2$. Một cation có $E$ trên khoảng 9 không phải là một phân tử tự do trong nước.
 
-*(c)* $0{,}89 \times 10{,}67 = 9{,}50$, nên $3{,}1 \times 10^{9}$ s⁻¹ và một chu kì bán huỷ 0,22 nano giây. Đó là khoảng 2000 lần dao động: ngắn, nhưng là một cuộc đời.
+*(c)* $0{,}89 \times 10{,}67 = 9{,}50$, nên $3{,}1 \times 10^{9}$ s⁻¹ và một chu kì bán huỷ 0,22 ns. Đó là khoảng 2000 lần dao động: ngắn, nhưng là một cuộc đời.
 
 *(d)* Hai đơn vị trong $\lg k$ là $2/0{,}89 = 2{,}2$ đơn vị của $E$. Vậy ranh giới nằm giữa 7 và 11. Lần nào cation diphenylmethyl cũng ở phía an toàn.
 :::
@@ -210,7 +210,7 @@ Hãy so hai thời gian: cation sống bao lâu, và chất tham gia cần bao l
 ::: solution exr:may-no-free-cation
 *(a)* $0{,}85 \times (6{,}68 + 5{,}47) = 10{,}3$, nên $2{,}1 \times 10^{10}$ s⁻¹ và một chu kì bán huỷ 33 pico giây.
 
-*(b)* Chất tham gia đến với $7{,}4 \times 10^{9} \times 0{,}10 = 7{,}4 \times 10^{8}$ s⁻¹, nên một nửa số cation gặp được một phân tử của nó sau 0,94 nano giây. Nhiều nhất nó bắt được $7{,}4/(7{,}4 + 213) = 3$ phần trăm.
+*(b)* Chất tham gia đến với $7{,}4 \times 10^{9} \times 0{,}10 = 7{,}4 \times 10^{8}$ s⁻¹, nên một nửa số cation gặp được một phân tử của nó sau 0,94 ns. Nhiều nhất nó bắt được $7{,}4/(7{,}4 + 213) = 3$ phần trăm.
 
 *(c)* Nó loại bỏ ý rằng sản phẩm này sinh ra từ một cation tự do đứng đợi một chất từ trong dung dịch đến. Ion mất đi nhanh hơn lúc chất ấy có thể đến khoảng mười nghìn lần.
 
