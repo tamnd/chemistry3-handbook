@@ -22,7 +22,7 @@ It is a wonderful way for a form. The liquid runs into each corner of a mould, a
 *Think of the solid.* Its volume does not change. At the start it is 0.05 of the body, and at the end all of it. So the volume of the body falls to 0.05.
 
 *The length.* It shrinks equally in all three directions, so the length goes with the third root:
-$$ \frac{L}{L_0} = 0.05^{1/3} = 0.37 . $$
+$$ \frac{L}{L_0} = \qty{0.05}{}^{1/3} = \qty{0.37}{} . $$
 The rod is 37 mm long.
 
 *Look back.* Only a twentieth of the volume is left, and still more than a third of the length. The third root makes large changes look small. When you see that a thing got shorter by a tenth, more than a quarter of its volume is gone.
