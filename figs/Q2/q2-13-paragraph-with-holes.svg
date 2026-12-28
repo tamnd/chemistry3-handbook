@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-13-paragraph-with-holes from figs/Q2/q2-13-paragraph-with-holes.py, function chart; fig:aga-holes -->
-<metadata id="m3-figure">{"name": "q2-13-paragraph-with-holes", "source": "figs/Q2/q2-13-paragraph-with-holes.py", "function": "chart", "labels": ["fig:aga-holes"], "sha256": "888479b763d0e6756e707f7eda4cf5f3d0eb316e0498cf0a9a6390526896053d", "kind": "drawing", "alt": "Nine sentences of a paragraph on methods. At the end of each stands a red disc with a number, and beside it the question that stays open: from which start, which functional and basis, which correction, how tested, which model, which temperature and pressure, how many starts and which seed, which version, usual in which year."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-paragraph-with-holes", "source": "figs/Q2/q2-13-paragraph-with-holes.py", "function": "chart", "labels": ["fig:aga-holes"], "sha256": "ce55138ea1c4d9fed40c3df2b2d5515fad784deef545b252d08b1c25f7198da6", "kind": "drawing", "alt": "Nine sentences of a paragraph on methods. At the end of each stands a red disc with a number, and beside it the question that stays open: from which start, which functional and basis, which correction, how tested, which model, which temperature and pressure, how many starts and which seed, which version, usual in which year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

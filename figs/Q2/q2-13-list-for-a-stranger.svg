@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure q2-13-list-for-a-stranger from figs/Q2/q2-13-list-for-a-stranger.py, function chart; fig:aga-list -->
-<metadata id="m3-figure">{"name": "q2-13-list-for-a-stranger", "source": "figs/Q2/q2-13-list-for-a-stranger.py", "function": "chart", "labels": ["fig:aga-list"], "sha256": "47874ee1769fd08f9a1b95dd9dbc932d309fa086fffb982d4bab7d925cb7b0bc", "kind": "drawing", "alt": "A table with nine lines and three columns, what to keep, what a stranger does with it, and where it stands. The lines: question and answer, structures as numbers, inputs, version of each program, seeds, raw outputs, failed runs, the program for the tables, a sum for each file. Structures, seeds and failed runs are marked."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-list-for-a-stranger", "source": "figs/Q2/q2-13-list-for-a-stranger.py", "function": "chart", "labels": ["fig:aga-list"], "sha256": "96b71f34f3ed51726d3b6a8dac0a1ae71cdf751742a9d2056992fb859273b509", "kind": "drawing", "alt": "A table with nine lines and three columns, what to keep, what a stranger does with it, and where it stands. The lines: question and answer, structures as numbers, inputs, version of each program, seeds, raw outputs, failed runs, the program for the tables, a sum for each file. Structures, seeds and failed runs are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

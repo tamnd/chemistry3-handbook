@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure q2-13-paragraph-and-folder from figs/Q2/q2-13-paragraph-and-folder.py, function chart; fig:aga-paragraph-folder -->
-<metadata id="m3-figure">{"name": "q2-13-paragraph-and-folder", "source": "figs/Q2/q2-13-paragraph-and-folder.py", "function": "chart", "labels": ["fig:aga-paragraph-folder"], "sha256": "f628062c12ade1de9ac850d50935c014d809ccb39c361923642193ff83ff09b1", "kind": "drawing", "alt": "Left, a sheet with a paragraph: we shook a crystal of 108 argon balls with a standard program, afterwards the box had about 207 K. Under it: tells what and why. Right, a folder with five files, input, versions, raw output, table and sums. Under it: lets a stranger do it again."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-paragraph-and-folder", "source": "figs/Q2/q2-13-paragraph-and-folder.py", "function": "chart", "labels": ["fig:aga-paragraph-folder"], "sha256": "95aab982ddf0d8e13e09867319d456c4d3d296110c05ddf97b2389a40105ce24", "kind": "drawing", "alt": "Left, a sheet with a paragraph: we shook a crystal of 108 argon balls with a standard program, afterwards the box had about 207 K. Under it: tells what and why. Right, a folder with five files, input, versions, raw output, table and sums. Under it: lets a stranger do it again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

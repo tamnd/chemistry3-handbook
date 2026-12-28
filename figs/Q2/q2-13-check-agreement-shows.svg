@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure q2-13-check-agreement-shows from figs/Q2/q2-13-check-agreement-shows.py, function chart; fig:aga-check-agreement -->
-<metadata id="m3-figure">{"name": "q2-13-check-agreement-shows", "source": "figs/Q2/q2-13-check-agreement-shows.py", "function": "chart", "labels": ["fig:aga-check-agreement"], "sha256": "41ca5f7534cd1f1ed9377137fc8896a4437386d16f26aac4b0445e76fb2187d9", "kind": "drawing", "alt": "Four cards. A: fifteen programs solve the same equations with nearly the same result. B: the functional PBE gives the right volume for silver. C: in a good program every set of potentials is good. D: two programs differ by 10 meV for a crystal, and at least one recipe is poor."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-check-agreement-shows", "source": "figs/Q2/q2-13-check-agreement-shows.py", "function": "chart", "labels": ["fig:aga-check-agreement"], "sha256": "8efd212c168ed397b534e407710eec2fd64a3cb416bdcbbbc034edbdbed0fd68", "kind": "drawing", "alt": "Four cards. A: fifteen programs solve the same equations with nearly the same result. B: the functional PBE gives the right volume for silver. C: in a good program every set of potentials is good. D: two programs differ by 10 meV for a crystal, and at least one recipe is poor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure q2-13-program-reads-the-folder from figs/Q2/q2-13-program-reads-the-folder.py, function chart; fig:aga-reads-folder -->
-<metadata id="m3-figure">{"name": "q2-13-program-reads-the-folder", "source": "figs/Q2/q2-13-program-reads-the-folder.py", "function": "chart", "labels": ["fig:aga-reads-folder"], "sha256": "05323d7fe273930e1b560f577ed24cea59f32529163963f9f7501c71b4a0aa82", "kind": "drawing", "alt": "Two cards with the output of the program. Left, the good folder: seven files are ok, seed and version are found, the table is the same, 0 holes. Right, the broken folder: raw/seed-1.txt changed, raw/seed-4.txt not in the list, versions.txt missing, seed not found, version not found, another table, 6 holes."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-program-reads-the-folder", "source": "figs/Q2/q2-13-program-reads-the-folder.py", "function": "chart", "labels": ["fig:aga-reads-folder"], "sha256": "8baefdfc5d0bd6b47ed479c44c345f721e92bf3e486596230a35ff90273c65a9", "kind": "drawing", "alt": "Two cards with the output of the program. Left, the good folder: seven files are ok, seed and version are found, the table is the same, 0 holes. Right, the broken folder: raw/seed-1.txt changed, raw/seed-4.txt not in the list, versions.txt missing, seed not found, version not found, another table, 6 holes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
 <!-- figure q2-13-same-and-wrong from figs/Q2/q2-13-same-and-wrong.py, function chart; fig:aga-same-and-wrong -->
-<metadata id="m3-figure">{"name": "q2-13-same-and-wrong", "source": "figs/Q2/q2-13-same-and-wrong.py", "function": "chart", "labels": ["fig:aga-same-and-wrong"], "sha256": "3a6722c1a969c5173ba01bdd8439b8af147ef861ff5327aae3bc4332fe2a9887", "kind": "graph", "alt": "Six lines for six crystals. A black vertical line marks the measured volume. All open circles of the fifteen programs lie to the right of it: about 1 to 2 percent for magnesium, 0.6 to 1.7 for aluminium, 3 to 4 for silicon, 2.5 to 6 for copper, 5 to 7 for silver and 6 to 8 for gold."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-same-and-wrong", "source": "figs/Q2/q2-13-same-and-wrong.py", "function": "chart", "labels": ["fig:aga-same-and-wrong"], "sha256": "4e9371f6f0f51fdb40064fa86fb44d2c8d867a5aa48797dde01f3f4162c4df7c", "kind": "graph", "alt": "Six lines for six crystals. A black vertical line marks the measured volume. All open circles of the fifteen programs lie to the right of it: about 1 to 2 percent for magnesium, 0.6 to 1.7 for aluminium, 3 to 4 for silicon, 2.5 to 6 for copper, 5 to 7 for silver and 6 to 8 for gold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

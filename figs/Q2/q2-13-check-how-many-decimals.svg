@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
-<!-- figure q2-13-check-how-many-decimals from figs/Q2/q2-13-check-how-many-decimals.py, function chart; no label -->
-<metadata id="m3-figure">{"name": "q2-13-check-how-many-decimals", "source": "figs/Q2/q2-13-check-how-many-decimals.py", "function": "chart", "labels": [], "sha256": "3ba3de7e2219134d12b20b296efefadc2cfd7ba03dd19509f974d9afde103c15", "kind": "drawing", "alt": "Three cards, each with a number as the program prints it and what moves it. Total energy, minus 79.7123456789 hartree, another machine moves it by 0.000004. Gap of two shapes, 3.42716 kJ/mol, a denser grid moves it by 0.06. Share of a shape, 71.3842 percent, the error of the gap in G is 1 kJ/mol."}</metadata>
+<!-- figure q2-13-check-how-many-decimals from figs/Q2/q2-13-check-how-many-decimals.py, function chart; fig:aga-check-decimals -->
+<metadata id="m3-figure">{"name": "q2-13-check-how-many-decimals", "source": "figs/Q2/q2-13-check-how-many-decimals.py", "function": "chart", "labels": ["fig:aga-check-decimals"], "sha256": "836002ed5eb60096e07cf4c6e39b86a6186d5a85c74969f3ae38bec352a3d5c5", "kind": "drawing", "alt": "Three cards, each with a number as the program prints it and what moves it. Total energy, minus 79.7123456789 hartree, another machine moves it by 0.000004. Gap of two shapes, 3.42716 kJ/mol, a denser grid moves it by 0.06. Share of a shape, 71.3842 percent, the error of the gap in G is 1 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

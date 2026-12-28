@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.94pt" height="241.47pt" viewBox="0 0 369.94 241.47">
 <!-- figure q2-13-two-curves-one-number from figs/Q2/q2-13-two-curves-one-number.py, function chart; fig:aga-two-curves -->
-<metadata id="m3-figure">{"name": "q2-13-two-curves-one-number", "source": "figs/Q2/q2-13-two-curves-one-number.py", "function": "chart", "labels": ["fig:aga-two-curves"], "sha256": "8d597a3316a083e9f751d79f84ff9cbf2295f991a55371fef8efeedeee4dd135", "kind": "graph", "alt": "Above, two curves of the energy between 15 and 17 cubic angstrom, one with its lowest place at 16.0 and one at 16.2. Below, the gap between them, a straight line from minus 4.4 to plus 3.6 meV with four strips of the heights minus 3.4, minus 1.4, 0.6 and 2.6. The root of the mean square is 2.3 meV."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-two-curves-one-number", "source": "figs/Q2/q2-13-two-curves-one-number.py", "function": "chart", "labels": ["fig:aga-two-curves"], "sha256": "a28e055ff5f5fa76ef185f6a93ea3bd118abee08f81da097e17789b2da7ea04e", "kind": "graph", "alt": "Above, two curves of the energy between 15 and 17 cubic angstrom, one with its lowest place at 16.0 and one at 16.2. Below, the gap between them, a straight line from minus 4.4 to plus 3.6 meV with four strips of the heights minus 3.4, minus 1.4, 0.6 and 2.6. The root of the mean square is 2.3 meV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

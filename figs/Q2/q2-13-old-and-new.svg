@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-13-old-and-new from figs/Q2/q2-13-old-and-new.py, function chart; fig:aga-old-and-new -->
-<metadata id="m3-figure">{"name": "q2-13-old-and-new", "source": "figs/Q2/q2-13-old-and-new.py", "function": "chart", "labels": ["fig:aga-old-and-new"], "sha256": "47172596d1f9ea2f3d5fdfa3af373a163370604522beb241feda1c16a65c1b22", "kind": "graph", "alt": "Eight lines, each with the name of a set of potentials for the program CASTEP and a point at its gap against the reference program. The gaps are 6.5 for the oldest set, 3.4, 2.5, 0.5 and 0.5 for one family from old to new, and 1.1 to 1.5 for three other sets."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-old-and-new", "source": "figs/Q2/q2-13-old-and-new.py", "function": "chart", "labels": ["fig:aga-old-and-new"], "sha256": "1a101d07e15fa2d03625d3609067744d2f671a01f571bfe25901955030d4abb8", "kind": "graph", "alt": "Eight lines, each with the name of a set of potentials for the program CASTEP and a point at its gap against the reference program. The gaps are 6.5 for the oldest set, 3.4, 2.5, 0.5 and 0.5 for one family from old to new, and 1.1 to 1.5 for three other sets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

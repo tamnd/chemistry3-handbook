@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-13-energy-against-volume from figs/Q2/q2-13-energy-against-volume.py, function chart; fig:aga-energy-volume -->
-<metadata id="m3-figure">{"name": "q2-13-energy-against-volume", "source": "figs/Q2/q2-13-energy-against-volume.py", "function": "chart", "labels": ["fig:aga-energy-volume"], "sha256": "05df93ae7053eaab85141f58d3b35b08e8c98a0c736fc1613f7da3c917e6cdb1", "kind": "graph", "alt": "The energy of silver in meV for each atom against the room for one atom, from 16 to 20 cubic angstrom. The curve falls to zero at 17.85 and rises again, and it is steeper on the left. Below the axis are three small crystals: squeezed, at rest and pulled wide."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-energy-against-volume", "source": "figs/Q2/q2-13-energy-against-volume.py", "function": "chart", "labels": ["fig:aga-energy-volume"], "sha256": "5ca5218f1340c4fda88b44acd0dff752030d2b44cc55e8d7532ee7f13a5019f6", "kind": "graph", "alt": "The energy of silver in meV for each atom against the room for one atom, from 16 to 20 cubic angstrom. The curve falls to zero at 17.85 and rises again, and it is steeper on the left. Below the axis are three small crystals: squeezed, at rest and pulled wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

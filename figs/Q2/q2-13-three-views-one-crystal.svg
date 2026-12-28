@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure q2-13-three-views-one-crystal from figs/Q2/q2-13-three-views-one-crystal.py, function chart; fig:aga-three-views -->
-<metadata id="m3-figure">{"name": "q2-13-three-views-one-crystal", "source": "figs/Q2/q2-13-three-views-one-crystal.py", "function": "chart", "labels": ["fig:aga-three-views"], "sha256": "9a17749e9a91d4483056a7a172bd3650acbf8a9f36ab4f2041819fd88c055990", "kind": "three-views", "alt": "Three panels. Left, a small bar of silver. Middle, its atoms in order, balls in rows with a second layer in the hollows. Right, the energy of silver against the room for one atom, fifteen curves that lie nearly on top of each other."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-three-views-one-crystal", "source": "figs/Q2/q2-13-three-views-one-crystal.py", "function": "chart", "labels": ["fig:aga-three-views"], "sha256": "b81f7bf82e4cc7965087cc7fbd6589b5b2462aedb877d540af18097926958a79", "kind": "three-views", "alt": "Three panels. Left, a small bar of silver. Middle, its atoms in order, balls in rows with a second layer in the hollows. Right, the energy of silver against the room for one atom, fifteen curves that lie nearly on top of each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

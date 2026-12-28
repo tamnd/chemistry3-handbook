@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-13-lab-one-page-of-2016 from figs/Q2/q2-13-lab-one-page-of-2016.py, function chart; fig:aga-lab-page -->
-<metadata id="m3-figure">{"name": "q2-13-lab-one-page-of-2016", "source": "figs/Q2/q2-13-lab-one-page-of-2016.py", "function": "chart", "labels": ["fig:aga-lab-page"], "sha256": "10096e18d3d6502cd2f2f23571c3d77c68cc3409aa1dd4a41d8ddb15c3a28bb1", "kind": "graph", "alt": "Two rows of points over an axis from 0 to 18 meV. The upper row has the six pairs of programs: A and D at 0.3, A and C at 2.0, C and D at 2.2, and the three pairs with B at 3.6 to 3.9. The lower row has the distance to the measured crystals: A and D at 13.6, C at 15.0 and B at 16.2."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-lab-one-page-of-2016", "source": "figs/Q2/q2-13-lab-one-page-of-2016.py", "function": "chart", "labels": ["fig:aga-lab-page"], "sha256": "3c46c035e2238d50e9cac1868042bdd3cc53e7e82eebcdea9044c1897ea4492c", "kind": "graph", "alt": "Two rows of points over an axis from 0 to 18 meV. The upper row has the six pairs of programs: A and D at 0.3, A and C at 2.0, C and D at 2.2, and the three pairs with B at 3.6 to 3.9. The lower row has the distance to the measured crystals: A and D at 13.6, C at 15.0 and B at 16.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

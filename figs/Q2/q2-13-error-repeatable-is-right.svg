@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
-<!-- figure q2-13-error-repeatable-is-right from figs/Q2/q2-13-error-repeatable-is-right.py, function chart; no label -->
-<metadata id="m3-figure">{"name": "q2-13-error-repeatable-is-right", "source": "figs/Q2/q2-13-error-repeatable-is-right.py", "function": "chart", "labels": [], "sha256": "f7b7b9e774384ed15fafb24b9f4be7d59a070b7dfe36323588810c64da0973da", "kind": "drawing", "alt": "On the left a stamp with a handle. On the right a sheet with six prints of the word WELCOM, all equal and all without the last E. Under the sheet: six times the same, six times wrong."}</metadata>
+<!-- figure q2-13-error-repeatable-is-right from figs/Q2/q2-13-error-repeatable-is-right.py, function chart; fig:aga-stamp -->
+<metadata id="m3-figure">{"name": "q2-13-error-repeatable-is-right", "source": "figs/Q2/q2-13-error-repeatable-is-right.py", "function": "chart", "labels": ["fig:aga-stamp"], "sha256": "7ed40edecdc66184c9cdef671b3052298253895da0e2693c953c510c5a00bcab", "kind": "drawing", "alt": "On the left a stamp with a handle. On the right a sheet with six prints of the word WELCOM, all equal and all without the last E. Under the sheet: six times the same, six times wrong."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

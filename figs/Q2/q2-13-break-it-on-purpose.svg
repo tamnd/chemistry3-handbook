@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-13-break-it-on-purpose from figs/Q2/q2-13-break-it-on-purpose.py, function chart; fig:aga-break -->
-<metadata id="m3-figure">{"name": "q2-13-break-it-on-purpose", "source": "figs/Q2/q2-13-break-it-on-purpose.py", "function": "chart", "labels": ["fig:aga-break"], "sha256": "e01203e72f7602bac8078d54ea0e102134619196e54bbb1f903ee8fad383759c", "kind": "drawing", "alt": "Five lines, one for each way to break the folder, with three columns for the three questions: do the sums fit, are the words there, is the table the same. Two digits that change places are found by the sums and the table. A lost file of versions is found by the sums and the words. Missing seeds with a new list are found by the words. The last two ways are found by none."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-break-it-on-purpose", "source": "figs/Q2/q2-13-break-it-on-purpose.py", "function": "chart", "labels": ["fig:aga-break"], "sha256": "09f8b4e9b85a5e4a130e76f4f3aea1a380c936b3aaa84585cd504b2609132b61", "kind": "drawing", "alt": "Five lines, one for each way to break the folder, with three columns for the three questions: do the sums fit, are the words there, is the table the same. Two digits that change places are found by the sums and the table. A lost file of versions is found by the sums and the words. Missing seeds with a new list are found by the words. The last two ways are found by none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
