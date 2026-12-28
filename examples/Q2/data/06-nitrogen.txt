@@ -1,0 +1,7 @@
+# nitrogen from measured constants: data/Q1/diatomic-constants and the band at 2330 1/cm. The energy counts from the bottom of its curve.
+name nitrogen
+energy 0
+mass 28.0061
+same 2
+turn 1.989582
+waves 2330
