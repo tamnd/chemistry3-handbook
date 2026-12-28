@@ -10,7 +10,7 @@ Hai nhóm không bao giờ bằng nhau đến từng người, kể cả khi lá
 
 ## Một quy tắc có lỗ hổng {#sec:trl-five-percent}
 
-Hãy đọc quy tắc ấy theo chiều ngược lại. Khi chẳng có gì xảy ra, một chênh lệch được coi là thật vẫn xuất hiện trong 5 của 100 nghiên cứu. Đó chính là *nghĩa* của 0,05. Đó là phần báo động giả mà ta chấp nhận từ trước.
+Hãy đọc quy tắc ấy theo chiều ngược lại. Khi chẳng có gì xảy ra, một chênh lệch được coi là thật vẫn xuất hiện ở 5 trong 100 nghiên cứu. Đó chính là *nghĩa* của 0,05. Đó là phần báo động giả mà ta chấp nhận từ trước.
 
 Một báo động giả trong hai mươi lần là cái giá phải chăng cho một câu hỏi. Nhưng ai lại chỉ hỏi một câu? Một nghiên cứu thuần tập đã hỏi người ta về 100 thức ăn và đã đếm 10 bệnh thì có trong tay một nghìn cặp. Nếu thức ăn chẳng có tác động nào lên bất cứ thứ gì, vẫn sẽ có khoảng năm mươi lần trúng. Lần nào cũng có một $p$ nhỏ, và lần nào cũng có thể thành một dòng tít.
 
@@ -37,7 +37,7 @@ Lí do thì ngắn. Một phép thử im lặng với xác suất $1-\alpha$. C�
 *Điều này có nghĩa là:* trong ba lượt như thế thì khoảng hai lượt có người viết được: "Nghiên cứu tìm thấy tác động của thức ăn." Phép tính trong nghiên cứu là đúng. Điều còn thiếu là câu "và mười chín thứ khác thì không cho thấy gì".
 :::
 
-Câu này trả lời câu hỏi thứ hai ở trang mở đầu: trong khoảng 64 của 100 lượt.
+Câu này trả lời câu hỏi thứ hai ở trang mở đầu: ở khoảng 64 trong 100 lượt.
 
 ::: figure fig:trl-twenty {fig=e3-14-twenty-tests width=1 interactive=twenty-tests-again}
 Hai mươi thức ăn không có tác động nào, mỗi thứ thử một lần. Mỗi dấu là chênh lệch giữa hai nhóm, tính bằng độ không đảm bảo của nó. Những dấu nằm ngoài dải trông như thật. Vẽ bằng số ngẫu nhiên của máy tính. Trên bản web, bạn chọn số thức ăn đem thử rồi rút lại.

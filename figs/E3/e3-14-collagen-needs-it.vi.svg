@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.1pt" height="194.5pt" viewBox="0 0 371.1 194.5">
 <!-- figure e3-14-collagen-needs-it from figs/E3/e3-14-vitamins.py, function collagen; fig:trl-collagen -->
-<metadata id="m3-figure">{"name": "e3-14-collagen-needs-it", "source": "figs/E3/e3-14-vitamins.py", "function": "collagen", "labels": ["fig:trl-collagen"], "sha256": "9e5888e3a37fd5e754cfb787e6def41b9ac6c910319c6ab95005ac436503cd8b", "kind": "particles", "sidecar": "c3ceecaa18fea5c0a644387a6156df6cab82a214ec0cce7a86a53c2ee5b96df7", "alt": "Two rows. Above, an enzyme with an iron ion two plus and beside it three chains wound around each other, with many small red OH marks; the rope is tight. Below, an enzyme with an iron ion three plus and a stop mark, and beside it three chains without marks that lie loose and apart."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-collagen-needs-it", "source": "figs/E3/e3-14-vitamins.py", "function": "collagen", "labels": ["fig:trl-collagen"], "sha256": "3de7493065909c944b4d6141f8015fa236fb335dfb1768b1627a5e20afd4403a", "kind": "particles", "sidecar": "c8b00caa0bc07b62bbdc90846b939a5a140434635fd9cda5d24f64beba9f1203", "alt": "Two rows. Above, an enzyme with an iron ion two plus and beside it three chains wound around each other, with many small blue OH marks; the rope is tight. Below, an enzyme with an iron ion three plus and a stop mark, and beside it three chains without marks that lie loose and apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

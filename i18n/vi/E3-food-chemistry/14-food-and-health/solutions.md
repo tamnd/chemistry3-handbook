@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:trl-lots
 1. Bốc thăm được: bữa sáng với yến mạch, và bốn tuần ăn ít muối. Cả hai đều ngắn, và không ai bị hại. Không bốc thăm được: ba mươi năm ăn ít quả, vì không ai giữ được lâu đến thế, và vì người ta dự đoán là có hại. Và chất độc của một loài nấm mốc, vì không ai được phép đưa nó cho người.
 2. Toàn bộ mục đích. Người chọn thứ mới thì khác những người kia, và các yếu tố gây nhiễu đã trở lại.
-3. Có lẽ không. Trong khoảng 2 của 100 thử nghiệm cỡ này, việc bốc thăm cho kết quả như vậy hoặc lệch hơn. Người lập kế hoạch cho thử nghiệm nên in cả hai con số ra, và khi ấy người đọc tự phán xét được.
+3. Có lẽ không. Ở khoảng 2 trong 100 thử nghiệm cỡ này, việc bốc thăm cho kết quả như vậy hoặc lệch hơn. Người lập kế hoạch cho thử nghiệm nên in cả hai con số ra, và khi ấy người đọc tự phán xét được.
 :::
 
 ::: answer chk:trl-of-what
@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:trl-many-tests
-1. $1 - 0{,}95^{14} = 0{,}51$. Có thì dễ xảy ra hơn không một chút.
+1. $1 - 0{,}95^{14} = 0{,}51$. Khả năng có nhỉnh hơn khả năng không một chút.
 2. Người ta đã xem bao nhiêu bệnh khác và bao nhiêu nhóm khác. "Phụ nữ trên 50 tuổi sống ở thành phố" nghe như một nhóm được tìm ra về sau.
 3. Với 30 người thì chỉ thấy được những tác động rất lớn. Câu đúng là: "Nghiên cứu này quá nhỏ nên không nói được."
 :::
@@ -166,11 +166,11 @@ Nó đã thay đổi *(b)* và *(d)*. Nó để nguyên *(a)* và *(c)*.
 :::
 
 ::: answer exr:trl-a-chemist-proved
-*(a)* Các chất chống oxy hoá trong một cái cốc, với một phương pháp có gọi tên, và kèm độ không đảm bảo. *(b)* Con đường đi qua cơ thể, rồi đến người, lá thăm và thời gian. *(c)* Chẳng hạn: "Theo phương pháp M, một lít nước quả này phản ứng với lượng chất thử nhiều gấp 40 lần so với một lít nước táo."
+*(a)* Các chất chống oxi hoá trong một cái cốc, với một phương pháp có gọi tên, và kèm độ không đảm bảo. *(b)* Con đường đi qua cơ thể, rồi đến người, lá thăm và thời gian. *(c)* Chẳng hạn: "Theo phương pháp M, một lít nước quả này phản ứng với lượng chất thử nhiều gấp 40 lần so với một lít nước táo."
 :::
 
 ::: solution exr:trl-a-chemist-proved
-*(a)* "Chất chống oxy hoá" không phải là một chất duy nhất. Mỗi phương pháp đếm một thứ khác nhau, nên phương pháp là một phần của kết quả. Lượng nước quả, loại nước táo và độ không đảm bảo cũng vậy.
+*(a)* "Chất chống oxi hoá" không phải là một chất duy nhất. Mỗi phương pháp đếm một thứ khác nhau, nên phương pháp là một phần của kết quả. Lượng nước quả, loại nước táo và độ không đảm bảo cũng vậy.
 
 *(b)* Cơ thể có hấp thu chất ấy không? Chất ấy có còn nguyên không? Nó có đến được chỗ mà ở đó nó làm được một việc gì không? Việc ấy có phải là việc tốt không? Với mỗi câu, người ta làm được một nghiên cứu, và câu cuối cùng cần người và lá thăm. Bạn đã biết một trường hợp mà bước cuối cùng đi sai (@sec:trl-beta-carotene).
 
@@ -192,7 +192,7 @@ Hãy tính ô mà ở đó *không có gì* xảy ra. Tất cả các ô khác g
 
 *(c)* Đặt $1 - (1-\alpha_1)^n = 0{,}05$ rồi giải. Quy tắc đơn giản $0{,}05/n$ chặt hơn một chút, và theo (b), nó không bao giờ để lọt quá 0,05.
 
-*(d)* Người ăn táo thì ăn trái cây, và họ nhận vitamin C từ đó. Nếu một trong ba phép thử trúng do may rủi thì các phép thử kia dễ trúng theo. Các lần trúng đến thành chùm, nên có nhiều lượt không có lần nào hơn. Quy tắc $0{,}05/n$ vẫn giữ xác suất dưới 0,05, và nó chặt hơn mức cần thiết.
+*(d)* Người ăn táo thì ăn trái cây, và họ nhận vitamin C từ đó. Nếu một trong ba phép thử trúng do may rủi thì các phép thử kia dễ trúng theo. Các lần trúng đến thành chùm, nên số lượt không có lần trúng nào nhiều hơn. Quy tắc $0{,}05/n$ vẫn giữ xác suất dưới 0,05, và nó chặt hơn mức cần thiết.
 
 *(e)* *Người đọc* cứ vài tuần lại thấy một lời khẳng định mới. *Trong các nghiên cứu*, phần lớn phép thử im lặng, và đây đó có một chênh lệch lớn do may rủi, mỗi lần một chênh lệch khác. *Công thức* chẳng có thức ăn nào ở trong. Nó nói may rủi lên tiếng thường đến đâu nếu ta hỏi nó $n$ lần.
 :::
@@ -262,9 +262,9 @@ Xác suất 0,044 là cho *một* công thức. Công ty đã thử bao nhiêu c
 ::: solution exr:trl-twelve-recipes
 *(a)* Do may rủi, người ta chọn một trong ba cốc, nên đó là $40/3 = 13{,}3$. Hai phần ba các kết quả của may rủi thuần tuý nằm giữa 11 và 16, và trong hình thì phần lớn các dấu cũng vậy.
 
-*(b)* $1 - (1 - 0{,}044)^{12} = 0{,}42$. Vậy một lần trúng như thế này đến trong bốn của mười loạt như vậy, ngay cả khi không ai phân biệt được công thức nào với công thức cũ.
+*(b)* $1 - (1 - 0{,}044)^{12} = 0{,}42$. Vậy một lần trúng như thế này đến ở bốn trong mười loạt như vậy, ngay cả khi không ai phân biệt được công thức nào với công thức cũ.
 
-*(c)* Một phép thử thứ hai với 40 người mới hoặc nhiều hơn. Nếu không ai nhận ra gì thì 19 câu đúng trở lên chỉ trở lại trong 4 của 100 trường hợp. Đây chính là nhóm thứ hai ở @sec:trl-digits-compare.
+*(c)* Một phép thử thứ hai với 40 người mới hoặc nhiều hơn. Nếu không ai nhận ra gì thì 19 câu đúng trở lên chỉ trở lại ở 4 trong 100 trường hợp. Đây chính là nhóm thứ hai ở @sec:trl-digits-compare.
 
-*(d)* Nếu 30 trong 100 người nhận ra một công thức thì phép thử bỏ sót nó trong 18 của 100 lần thử. Nếu ít người nhận ra hơn thì nó bị bỏ sót thường hơn. Và ở đây công ty *mong* không tìm thấy gì, nên một phép thử nhỏ rất tiện cho họ. Câu thành thật là: "Với 40 người, chúng tôi không tìm thấy dấu hiệu nào cho thấy chúng khác nhau."
+*(d)* Nếu 30 trong 100 người nhận ra một công thức thì phép thử bỏ sót nó ở 18 trong 100 lần thử. Nếu ít người nhận ra hơn thì nó bị bỏ sót thường hơn. Và ở đây công ty *mong* không tìm thấy gì, nên một phép thử nhỏ rất tiện cho họ. Câu thành thật là: "Với 40 người, chúng tôi không tìm thấy dấu hiệu nào cho thấy chúng khác nhau."
 :::

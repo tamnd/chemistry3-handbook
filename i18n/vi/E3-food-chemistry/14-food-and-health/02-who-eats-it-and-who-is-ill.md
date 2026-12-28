@@ -21,7 +21,7 @@ Trong tin tức về thức ăn có bốn loại câu trả lời, và chúng kh
 Bốn loại nghiên cứu, với điều mỗi loại cho thấy được và điều còn bỏ ngỏ. Khối lượng công việc tăng từ trái sang phải.
 :::
 
-Dòng tít phần lớn không nói đó là loại nào. "Một chất trong bông cải xanh diệt tế bào ung thư" là một cái đĩa. Giấm đổ lên tế bào cũng vậy: nó cũng diệt chúng, và chẳng ai viết dòng tít nào về chuyện ấy.
+Dòng tít phần lớn không nói đó là loại nào. "Một chất trong bông cải xanh diệt tế bào ung thư" là chuyện của một cái đĩa. Giấm đổ lên tế bào cũng vậy: nó cũng diệt chúng, và chẳng ai viết dòng tít nào về chuyện ấy.
 
 ## Hỏi, chờ, đếm {#sec:trl-ask-wait-count}
 
@@ -32,7 +32,7 @@ Loại thứ ba là con ngựa kéo cày của khoa học về thức ăn, và n
 :::
 
 ::: figure fig:trl-cohort {fig=e3-14-cohort width=1}
-Hỏi, chờ, đếm. Câu hỏi đến trước, bệnh đến sau, nên bệnh không thể đã làm thay đổi câu trả lời. Vẽ để minh hoạ ý.
+Hỏi, chờ, đếm. Câu hỏi đến trước, bệnh đến sau, nên bệnh không thể làm thay đổi câu trả lời. Vẽ để minh hoạ ý.
 :::
 
 Nó mạnh ở ba điểm. Nó nhìn vào con người chứ không nhìn vào những cái đĩa. Nó có thể lớn: đã có hàng trăm nghìn người tham gia vào chỉ một nghiên cứu. Và câu hỏi đến *trước* khi có bệnh. Nếu bạn hỏi những người đã mắc bệnh xem trước đây họ thường ăn gì, họ sẽ nghĩ kĩ hơn những người khoẻ, và hai câu trả lời ấy không so với nhau được.

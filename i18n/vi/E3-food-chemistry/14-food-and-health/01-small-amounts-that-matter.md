@@ -70,7 +70,7 @@ Nếu cần một ít, thì nhiều hơn có tốt hơn không? Hãy đi theo en
 Tác dụng của một vitamin theo lượng. Đường cong đi lên, giữ ngang, và với một số vitamin thì nó lại đi xuống. Chúng tôi cố ý không ghi số trên các trục: mỗi vitamin có đường cong riêng, và ở đây chỉ hình dạng là đáng kể.
 :::
 
-Với một số vitamin, đoạn ngang có điểm kết thúc. Phần vitamin C quá nhiều thì phần lớn theo nước ra ngoài. Nhưng vitamin A và D tan trong chất béo, chúng ở lại và dồn lại trong cơ thể. Quá nhiều hai chất này tự nó đã là một bệnh [@wikipediavitamin2026; @wikipediahypervitaminosisa2026]. Có lẽ bạn còn nhớ quy tắc ấy từ phía bên kia: liều quyết định, kể cả với những thứ ta cần.
+Với một số vitamin, đoạn ngang có điểm kết thúc. Vitamin C dư thì phần lớn theo nước ra ngoài. Nhưng vitamin A và D tan trong chất béo, chúng ở lại và dồn lại trong cơ thể. Quá nhiều hai chất này tự nó đã là một bệnh [@wikipediavitamin2026; @wikipediahypervitaminosisa2026]. Có lẽ bạn còn nhớ quy tắc ấy từ phía bên kia: liều quyết định, kể cả với những thứ ta cần.
 
 ::: figure fig:trl-check-vitamin {fig=e3-14-check-vitamin-or-not width=1}
 Bốn chất và hai câu hỏi, dùng cho phần kiểm tra dưới đây.
@@ -79,7 +79,7 @@ Bốn chất và hai câu hỏi, dùng cho phần kiểm tra dưới đây.
 ::: check chk:trl-small-amounts
 1. Với mỗi chất trong bốn chất ở @fig:trl-check-vitamin, hãy trả lời hai câu hỏi trong bảng. Chất nào là vitamin đối với người?
 2. Con mèo chỉ ăn thịt mà không mắc bệnh scorbut. Con chuột lang ăn hạt và bột mì thì mắc. Hai con khác nhau ở chỗ nào?
-3. Có người nói: "Vitamin C là chất chống oxy hoá, vậy scorbut là bệnh thiếu chất chống oxy hoá, và chất chống oxy hoá nào cũng chữa được nó." Câu này sai ở đâu?
+3. Có người nói: "Vitamin C là chất chống oxi hoá, vậy scorbut là bệnh thiếu chất chống oxi hoá, và chất chống oxi hoá nào cũng chữa được nó." Câu này sai ở đâu?
 :::
 
 **Nếu không có nó.** Hãy lấy ascorbic acid ra khỏi thế giới của con người, vốn không tự làm ra được nó. Không chất độc nào đi vào, và trong vài tuần chẳng có gì đau. Rồi việc sửa chữa không theo kịp sự hao mòn, trước hết ở nơi hao mòn nhiều nhất. Một bệnh do thiếu thì không có thủ phạm. Vì thế người ta đã đi tìm thủ phạm lâu đến vậy, trong không khí ẩm, trong nước bẩn và trong việc nặng, mà không đi tìm một thứ còn thiếu trên đĩa.
