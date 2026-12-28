@@ -6,7 +6,7 @@ title: Notes
 
 *Invented.* The plant, the cells, the records and the prices are ours. The plant has $k\tau$ = 3.0, a half-life of 100 days, 600 K and 80 kJ/mol. The cells have $\mu_\mathrm{max}$ = 0.50 1/h, $K_\mathrm{S}$ = 0.10 g/L and a yield of one half. These are round numbers. They belong to no species, and nobody could grow anything with them.
 
-*Computed.* All curves come from the formulas of the text. The two curves of @fig:fgt-warmer-and-warmer assume that the temperature follows the activity without delay. The cells of @fig:fgt-turn-up-the-flow were computed in small steps of time from the balances of cells and food. The game with coins was played 20,000 times by a computer with each of its three flows.
+*Computed.* All curves come from the formulas of the text. The two curves of @fig:fgt-warmer-and-warmer assume that the temperature follows the activity without delay. The cells of @fig:fgt-turn-up-the-flow were computed in small steps of time from the balances of cells and food. The game with counters was played 20,000 times by a computer with each of its three flows.
 
 *From others.* The lives of catalysts, the numbers for sulfur on nickel, the melting temperatures and the power station come from one long review [@argyle2015]. It collects the work of many. We read it in parts, and we did not open the papers behind it. Its table and its text differ for ammonia synthesis. We took the table.
 
@@ -25,7 +25,7 @@ The papers of Monod and that of Novick and Szilard we know only from encyclopedi
 
 *Regeneration* is the word for curing a catalyst, and *time on stream* is the word for the slow clock. We did not need them.
 
-*A lesson of fifteen minutes.* Twenty students are the cells. Each round everybody tosses a coin, and heads may call in one more from those who sit. Then a door keeper sends out a part of the crowd. Let the class set the part, and ask for the largest one with which the crowd survives.
+*A lesson of fifteen minutes.* Twenty students are the cells. Each round everybody tosses a card with a cross on one side, and a cross may call in one more from those who sit. Then a door keeper sends out a part of the crowd. Let the class set the part, and ask for the largest one with which the crowd survives.
 :::
 
 ## Where it goes

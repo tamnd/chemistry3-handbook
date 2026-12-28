@@ -81,7 +81,7 @@ The life of a grain decides what a plant does. The lives are ranges from a revie
 
 @fig:fgt-ways-by-life sets real lives beside the answers [@argyle2015]. Ammonia is made on grains that work for 10 to 15 years. There one makes the bed a little larger and gets a little warmer from year to year. The reactors of a refinery that need a cleaning every few weeks or months have several beds, or grains that slowly wander. And at cracking, with a minute, only the circle is left.
 
-::: note
+::: note {for=teachers}
 **When you measure in the laboratory.** A catalyst can die while you measure it. Then you take five temperatures from cold to hot, and the hot ones come out too low. The Arrhenius line bends, and you may read it as a pore limit (@sec:pel-false-order). There is a cheap guard: at the end of the day, *go back to the first point.* If the rate is what it was in the morning, the day is good. If not, you have measured two things at once.
 :::
 

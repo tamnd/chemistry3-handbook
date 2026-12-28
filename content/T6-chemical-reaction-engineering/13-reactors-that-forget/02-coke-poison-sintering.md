@@ -6,7 +6,7 @@ A catalyst comes out of an unchanged reaction unchanged. So the textbooks say, a
 
 ## Coke: buried {#sec:fgt-coke}
 
-Many reactions of carbon compounds have a small side road. Here and there a molecule loses too much hydrogen. It joins with its neighbours, loses more, and at last a black solid lies on the grain, rich in carbon. This is *coke*. It is nothing foreign. *It is made by the reaction itself, on the very places that do the work.*
+Many reactions of carbon compounds have a small side road. Here and there a molecule loses too much hydrogen. It joins with its neighbours, loses more, and at last a black solid lies on the grain, rich in carbon. This is *coke*. It is nothing foreign. *It is made by the reaction itself, on the same places that do the work.*
 
 ::: figure fig:fgt-coke {fig=t6-13-coke width=1}
 A pore with metal on its walls, fresh, after some time, and late. At first single places are covered. Later the mouth is closed, and the places behind it are healthy but cut off. A drawing, not to scale.
