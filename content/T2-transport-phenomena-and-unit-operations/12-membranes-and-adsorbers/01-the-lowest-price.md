@@ -38,12 +38,12 @@ The column of Chapter 8 has a feed with half benzene and half toluene, and its t
 
 *The share.* $1.23/42$ = 0.029, or 2.9 percent.
 
-*Is this fair?* Not quite. The 42 kJ are heat at about 110 °C, and most of them come out again as heat at 80 °C. Heat is worth less than work. Even so, the gap is large: the column takes 34 times the least.
+*Is this fair?* Only in part. The 42 kJ are heat at about 110 °C, and most of them come out again as heat at 80 °C. Heat is worth less than work. Even so, the gap is large: the column takes 34 times the least.
 :::
 
 ## The thinner, the dearer {#sec:mbr-thin-is-dear}
 
-Often you want only one of the two substances, such as fresh water from the sea, or carbon dioxide from the gas of a chimney. Then ask for the price of one mole of *this* substance. Take the first drop from a very large store, so that the store does not change. The chemical potential of an ideal substance in the mixture is lower than that of the pure one by $RT\ln(1/x)$. So the first mole costs
+Often you want only one of the two substances, such as fresh water from the sea, or carbon dioxide from the gas of a chimney. Then ask for the price of one mole of *this* substance. Take the first drop from a store that is large, so that the store does not change. The chemical potential of an ideal substance in the mixture is lower than that of the pure one by $RT\ln(1/x)$. So the first mole costs
 $$ W_\mathrm{min} = RT\ln\frac1x . $$ {#eq:mbr-first-drop}
 
 ::: figure fig:mbr-thin-things-cost-more {fig=t2-12-thin-things-cost-more width=1}
@@ -66,7 +66,7 @@ But a machine does not only pay for the entropy. To get a mole of carbon dioxide
 
 ## The price of fresh water {#sec:mbr-sea-price}
 
-For the sea the same formula has a more useful face. Press fresh water out of a very large sea through a wall that only water can pass. You need the osmotic pressure $\Pi$ of the sea. To press the volume $V$ through takes the work $\Pi V$, and this is the least work, in other letters.
+For the sea the same formula has a more useful face. Press fresh water out of a large sea through a wall that only water can pass. You need the osmotic pressure $\Pi$ of the sea. To press the volume $V$ through takes the work $\Pi V$, and this is the least work, in other letters.
 
 ::: example ex:mbr-sea (A cubic metre from the sea)
 The osmotic pressure of sea water is about 26 bar. Volume P3 found 25.6 bar from its freezing point (@ex:osm-sea). We use the round number.

@@ -113,7 +113,7 @@ You have solid for 2 m of bed. A front is 0.4 m long and walks 0.18 m in a day.
 Take @eq:mbr-two-fluxes, and let the salt at the wall be $c_\mathrm w$.
 
 - *(a)* The fresh water is made only of what comes through, so $c_\mathrm p = J_\mathrm s/J_\mathrm w$. Show that $c_\mathrm p = Bc_\mathrm w/(J_\mathrm w + B)$.
-- *(b)* What does the formula give when $J_\mathrm w$ is very large, and what when it goes to zero? Does the second one make sense?
+- *(b)* What does the formula give when $J_\mathrm w$ grows without limit, and what when it goes to zero? Does the second one make sense?
 - *(c)* Now add the pile: for a good membrane $c_\mathrm w\approx c_\mathrm b\,\mathrm e^{J/k}$. Then $c_\mathrm p\approx Bc_\mathrm b\,\mathrm e^{J/k}/J$. At which flow is the water purest?
 - *(d)* What does this say about the sentence "more push, purer water"?
 :::

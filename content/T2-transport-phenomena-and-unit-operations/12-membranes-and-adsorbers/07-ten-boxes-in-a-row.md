@@ -6,7 +6,7 @@ A front is hard to see in a steel tube. On a table you can watch it. Each counte
 
 ::: lab lab:mbr-front-by-hand (Walk a front with your own hands) {kind=activity materials=none}
 
-**You need.** A sheet of paper with ten boxes in a row, 100 counters of paper, and a pencil. Do not take small beads or coins if a small child is at the table, because a child can swallow them. Nobody needs safety glasses, since nothing here can fly or splash. No person has done this lab yet. We ran both rules with a program.
+**You need.** A sheet of paper with ten boxes in a row, 100 counters of paper, and a pencil. The counters are of paper and not of something small and hard, because a small child can swallow such things. Your eyes need no protection, since nothing here can fly or splash. No person has done this lab yet. We ran both rules with a program.
 
 **The first rule.** Bring the counters one at a time to box 1. A box keeps each counter until it holds eight. If a box is full, the counter walks on to the next one. What passes box 10 goes on the pile "out".
 
