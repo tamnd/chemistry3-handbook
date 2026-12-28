@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:wst-guard
 1. Ở A, cái sàn bị thủng, và nước rỉ rác đi xuống. Ở B, không có ống nào dẫn khí đi, và khí thoát lên qua lớp phủ. Ở C, thiếu lớp đất trên rác, và giấy với túi bay qua hàng rào.
-2. Ở C, bằng mắt, vào ngày có gió đầu tiên. Ở B, họ có thể nhận ra một mùi, từ những lượng vết trong khí.
+2. Ở C, bằng mắt, vào ngày có gió đầu tiên. Ở B, họ có thể nhận ra một mùi, từ vài chất có rất ít trong khí.
 3. Ở A. Nước rỉ rác đi xuống nơi không ai nhìn, và sau đó nó đi cùng nước ngầm. Vì thế quanh một bãi chôn lấp có những cái giếng để lấy mẫu.
 :::
 
@@ -72,7 +72,7 @@ Các hàng: 3 nguyên tử chlorine, 6 electron, 3 nguyên tử sắt, 3 ion chl
 :::
 
 ::: solution exr:wst-smell
-1. Một lượng vết. Trong một triệu phân tử có 35 hay 36 phân tử hydrogen sulfide, và chừng ấy đủ cho một cái mũi.
+1. Một chất có rất ít. Trong một triệu phân tử có 35 hay 36 phân tử hydrogen sulfide, và chừng ấy đủ cho một cái mũi.
 2. Nó cần lưu huỳnh. Thạch cao trong rác xây dựng là một sulfate, và vi sinh vật không có không khí dùng sulfate như ta dùng oxygen. Trứng, thịt và bắp cải có lưu huỳnh trong protein.
 3. "Hai khí chính không có mùi. Ở đây cái mũi không canh được gì. Chỉ thiết bị mới nói được, và không ai tìm khí bằng một ngọn lửa." Khí từ một bãi chôn lấp cũ cũng có thể tụ lại trong một hầm nhà gần đó, nên cơ quan phụ trách đo cả ở đấy.
 4. Người canh ở lối lên trên: các giếng, ngọn lửa và lớp phủ. Nếu một mùi làm người dân lo lắng, thì nơi cần gọi là cơ quan y tế công cộng hoặc cơ quan môi trường.

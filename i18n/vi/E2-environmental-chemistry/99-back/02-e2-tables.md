@@ -95,7 +95,7 @@ Số miligam trong một lít. Hãy đọc @sec:rvr-four-waters. Ô trống ngh�
 
 ## Chu kì bán huỷ trong người {#sec:e2-table-blood}
 
-Ba chất PFAS trong máu của những người mà nước nhà họ đã được làm sạch, ở thị trấn Ronneby, Thuỵ Điển. Trong ngoặc là khoảng 95 phần trăm của giá trị trung bình. Đây không phải là đồng hồ cho một người: @sec:pop-goes-on cho thấy từng người cách nhau xa đến đâu. Hãy đọc @sec:pop-tap-clean.
+Ba chất PFAS trong máu của những người mà nước nhà họ đã được làm sạch, ở thị trấn Ronneby, Thuỵ Điển. Trong ngoặc là khoảng chứa giá trị trung bình với độ tin cậy 95 phần trăm. Đây không phải là đồng hồ cho một người: @sec:pop-goes-on cho thấy từng người cách nhau xa đến đâu. Hãy đọc @sec:pop-tap-clean.
 
 | Chất | Chu kì bán huỷ, tính bằng năm |
 | :------------------ | :------------------ |
