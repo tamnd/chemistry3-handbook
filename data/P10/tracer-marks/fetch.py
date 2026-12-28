@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Half-lives of nine marked atoms from the Live Chart of Nuclides, and what a count or a balance of atoms can find.
+"""Half-lives of ten marked atoms from the Live Chart of Nuclides, and what a count or a balance of atoms can find.
 
 usage:
-  python3 -I fetch.py DIR       nothing to download here: nine rows were typed from the service; checks the sums
+  python3 -I fetch.py DIR       nothing to download here: ten rows were typed from the service; checks the sums
   python3 -I fetch.py --check   the same
 
 The figures of P10 Chapter 9 import this file.

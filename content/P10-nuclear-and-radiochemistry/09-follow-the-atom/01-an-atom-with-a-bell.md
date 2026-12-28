@@ -90,7 +90,7 @@ In a day of 86,400 seconds the carbon has $8.64 \times 10^7$ decays. The phospho
 
 *Check.* The two numbers of atoms are to each other as the two half-lives: $5700 \times 365.25/14.266 = 146\,000$. And $2.6 \times 10^{14}/(1.8 \times 10^9)$ is 146,000 too, before rounding.
 
-*What it means.* Both samples click equally often. The carbon needs 146,000 times as many atoms for it, and next year it will still click as today. Yet even $2.6 \times 10^{14}$ atoms of carbon-14 are only 6 billionths of a gram. *Four* demands, and the last one is easy for both.
+*What it means.* Both samples click equally often. The carbon needs 146,000 times as many atoms for it, and next year it will still click as today. Yet even $2.6 \times 10^{14}$ atoms of carbon-14 are only 6 billionths of a gram. So the fourth question, *is it little enough*, has the answer yes for both.
 :::
 
 The counter does not see each decay. If it counts three in ten, all counts are smaller by this factor, and the comparison stays.
