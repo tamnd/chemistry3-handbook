@@ -50,7 +50,7 @@ Why does anybody turn the plot around? Look at the left side of @fig:qch-glow-fa
 
 *Work.* The slope is
 
-$$ K_\mathrm{SV} = (5.2 \times 10^{9}\ \mathrm{L/(mol\,s)})(19.3 \times 10^{-9}\ \mathrm{s}) = 100\ \mathrm{L/mol} . $$
+$$ K_\mathrm{SV} = (\qty{5.2}{} \times 10^{9}\ \mathrm{L/(mol\,s)})(\qty{19.3}{} \times 10^{-9}\ \mathrm{s}) = 100\ \mathrm{L/mol} . $$
 
 At 2 mmol/L the ratio is $1 + 100 \times 0.002 = 1.2$, and $1/1.2 = 0.83$ of the glow is left. The lifetime falls by the same ratio, as you saw in @ex:qch-with-salt.
 
@@ -89,11 +89,11 @@ There is a small difference. We have no point without any helium, so we do not k
 
 *Work.* Divide the whole line by its height at zero. Then it begins at 1, and its slope is $K_\mathrm{SV}$:
 
-$$ K_\mathrm{SV} = \frac{0.0814 \times 10^{-18}\ \mathrm{cm^3}}{0.3458} = 2.35 \times 10^{-19}\ \mathrm{cm^3}\ \text{for one atom.} $$
+$$ K_\mathrm{SV} = \frac{\qty{0.0814}{} \times 10^{-18}\ \mathrm{cm^3}}{\qty{0.3458}{}} = \qty{2.35}{} \times 10^{-19}\ \mathrm{cm^3}\ \text{for one atom.} $$
 
 A mole has $6.022 \times 10^{23}$ atoms, and a litre has 1000 cm³. So
 
-$$ K_\mathrm{SV} = \frac{(2.35 \times 10^{-19})(6.022 \times 10^{23})}{1000}\ \mathrm{L/mol} = 142\ \mathrm{L/mol} . $$
+$$ K_\mathrm{SV} = \frac{(\qty{2.35}{} \times 10^{-19})(\qty{6.022}{} \times 10^{23})}{1000}\ \mathrm{L/mol} = 142\ \mathrm{L/mol} . $$
 
 One half is lost at $1/K_\mathrm{SV} = 7.0$ mmol/L. At 295 K this is a pressure of $(7.0\ \mathrm{mol/m^3})(8.314\ \mathrm{J/(mol\,K)})(295\ \mathrm{K}) = 1.7 \times 10^{4}$ Pa, or 0.17 bar.
 
