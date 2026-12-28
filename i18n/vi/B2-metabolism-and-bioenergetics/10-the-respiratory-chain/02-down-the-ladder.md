@@ -42,7 +42,7 @@ Còn Phức hệ II? Từ succinate (+0,03 V) đến Q (+0,07 V), cú rơi chỉ
 Người mà chúng tôi tự đặt ra ở Chương 1 dùng 21,7 mol $\ce{O2}$ trong một ngày. Dòng electron đến chỗ oxygen lớn chừng nào, và với 1,14 V thì công suất là bao nhiêu?
 
 *Lời giải.* Mỗi $\ce{O2}$ nhận bốn electron, và một mol electron có điện tích $F$ = 96 485 C. Một ngày có 86 400 s.
-$$ I = \frac{\qty{21.7}{} \times 4 \times 96{,}485}{86{,}400} = 97\ \mathrm{A}, \qquad P = 97\ \mathrm{A} \times \qty{1.14}{}\ \mathrm{V} = 110\ \mathrm{W} . $$
+$$ I = \frac{\qty{21.7}{} \times 4 \times 96\,485}{86\,400} = 97\ \mathrm{A}, \qquad P = 97\ \mathrm{A} \times \qty{1.14}{}\ \mathrm{V} = 110\ \mathrm{W} . $$
 
 *Kiểm tra.* Từ thức ăn, Chương 1 tìm ra 116 W cho cùng người ấy. Hai con số được làm ra theo hai cách, một cách dùng bảng thực phẩm và một cách dùng điện áp. Chúng lệch nhau 5 phần trăm. Số 116 W đếm nhiệt. Số 110 W đếm năng lượng Gibbs, và chỉ trên đoạn đường sau NADH. Chúng tôi cũng đã coi như mọi electron đều đi qua NADH, trong khi một số đi vào ở Q.
 :::

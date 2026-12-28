@@ -180,7 +180,7 @@ Hãy viết phần đã đầy là $r$. Khi ấy phần rỗng là $1 - r$. Thư
 :::
 
 ::: hint exr:rsp-how-many-machines
-Một ampe là một coulomb trong một giây. Một electron có $1{,}602 \times 10^{-19}$ C.
+Một ampe là một culông trong một giây. Một electron có $1{,}602 \times 10^{-19}$ C.
 :::
 
 ::: solution exr:rsp-how-many-machines
