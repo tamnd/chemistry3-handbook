@@ -44,9 +44,9 @@ Here $\Phi_\mathrm{isc}$ is the share that gets to T₁. $k_\mathrm{ph}$ is the 
 *Guess first.* In the liquid the loss is 20,000 times faster than the light. Hardly anything will be left.
 
 *Work.* Warm:
-$$ \Phi_\mathrm{ph} = 0.80 \times \frac{0.50}{1.0 \times 10^{4}} = 4.0 \times 10^{-5}, \qquad \tau_\mathrm{T} = 1.0 \times 10^{-4}\ \mathrm{s} . $$
+$$ \Phi_\mathrm{ph} = \qty{0.80}{} \times \frac{\qty{0.50}{}}{\qty{1.0}{} \times 10^{4}} = \qty{4.0}{} \times 10^{-5}, \qquad \tau_\mathrm{T} = \qty{1.0}{} \times 10^{-4}\ \mathrm{s} . $$
 Frozen:
-$$ \Phi_\mathrm{ph} = 0.80 \times \frac{0.50}{0.80} = 0.50, \qquad \tau_\mathrm{T} = \frac{1}{0.80\ \mathrm{s^{-1}}} = 1.25\ \mathrm{s} . $$
+$$ \Phi_\mathrm{ph} = \qty{0.80}{} \times \frac{\qty{0.50}{}}{\qty{0.80}{}} = \qty{0.50}{}, \qquad \tau_\mathrm{T} = \frac{1}{\qty{0.80}{}\ \mathrm{s^{-1}}} = \qty{1.25}{}\ \mathrm{s} . $$
 
 *Look back.* Nothing has changed for the light itself. Its rate constant is the same in both. The cold has only taken the rival away. In the liquid one photon of 25,000 comes back late, within a tenth of a millisecond, and no eye sees it.
 :::
