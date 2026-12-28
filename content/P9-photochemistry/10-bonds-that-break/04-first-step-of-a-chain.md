@@ -38,7 +38,7 @@ What ends it? The radicals find each other in pairs. At first there are many, an
 *The radicals.* Each meeting takes away two, so $n = n_0/(1 + 2k_\mathrm{e}n_0t)$. This is the law of second order (@law:fad-any-order). Here $2k_\mathrm{e}n_0 = 2.0$ in a second. After half a second half of them are left, after ten seconds one of 21.
 
 *The product.* Add up what each radical makes while it lives, 1000 in a second. That gives
-$$ \frac{1000}{2.0} \ln(1 + 2.0\,t) $$
+$$ \frac{1000}{\qty{2.0}{}} \ln(1 + \qty{2.0}{}\,t) $$
 for each radical of the flash, with $t$ in seconds. For ten seconds it is $500 \times \ln 21 = 1522$ molecules.
 
 *Look back.* The flash lasted 0.001 s. In this time a radical made *one* molecule. All the others were made in the dark. And the sum has no end: the logarithm grows for ever, only more slowly each time. In a real flask something else stops the last radicals, the wall or a trace of oxygen.
