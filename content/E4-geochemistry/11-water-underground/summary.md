@@ -10,7 +10,7 @@ And what did the rain pick up in the hill, and why does it let it fall at the do
 Gas in, stone into the water, gas out, stone back. The index is below zero on the way in, near zero in the rock, and above zero at the door.
 :::
 
-- *Gaps and no lakes.* Water fills the room between grains and in cracks. It moves from metres in a day to metres in ten years, and each litre touches many square metres of stone.
+- *Gaps and no lakes.* Water fills the room between grains and in cracks. At high speed it moves 0.30 m in a day, at the slow end 0.30 m in ten years, and each litre touches many square metres of stone.
 - *One number for a pair.* The saturation index belongs to a water and one mineral. Below zero the mineral cannot grow, above zero it cannot dissolve. Whether it does what it can, the index does not tell.
 - *The pH counts in full.* One unit of pH moves the index of calcite by one unit.
 - *Not every ion is free.* Crowd and company took a factor of ten from the gypsum spring. In the sea a tenth of the calcium goes in pairs, and most of the carbonate.

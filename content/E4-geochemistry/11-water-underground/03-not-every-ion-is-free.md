@@ -25,7 +25,7 @@ The sheet has 636 mg/L of calcium and 1570 mg/L of sulfate. The constant of gyps
 
 *First try: moles only.* $636/40.08 = 15.9$ and $1570/96.06 = 16.3$ mmol/L. The product is $2.59 \times 10^{-4}$, its logarithm is −3.59, and the index is $-3.59 + 4.58 = +0.99$. Ten times too full. In a spring that has run through gypsum for ages? That is hard to believe.
 
-*Second try: the crowd.* The ionic strength is near 0.047 mol/L. @eq:act-davies gives an activity coefficient of 0.463 for ions with two charges. Both ions have it, so the logarithm falls by $2 \times 0.334$, and the index is +0.32.
+*Second try: the crowd.* If every ion on the sheet were free, the ionic strength would be 0.070 mol/L. The pairs of the third try take some away, and near 0.047 is left. With this value @eq:act-davies gives an activity coefficient of 0.463 for ions with two charges. Both ions have it, so the logarithm falls by $2 \times 0.334$, and the index is +0.32.
 
 *Third try: the company.* Now count the pairs, with calcium and magnesium on one side, and sulfate, hydrogencarbonate and carbonate on the other. A small program finds that 67.9 percent of the calcium is free, and 65.9 percent of the sulfate. The factor $0.679 \times 0.659 = 0.447$ takes away 0.35 more. The index is −0.02.
 
