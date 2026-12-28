@@ -1,0 +1,14 @@
+key: jinek2012
+type: article
+authors: ["Martin Jinek", "Krzysztof Chylinski", "Ines Fonfara", "Michael Hauer", "Jennifer A. Doudna", "Emmanuelle Charpentier"]
+title: "A Programmable Dual-RNA-Guided DNA Endonuclease in Adaptive Bacterial Immunity"
+journal: "Science"
+volume: "337"
+issue: "6096"
+year: 2012
+pages: "816-821"
+doi: 10.1126/science.1225829
+open: false
+note: "Only the summary was read, not the article."
+uses:
+  B3/14: "The protein cuts both strands where an RNA leads it, and one part of it cuts each strand."

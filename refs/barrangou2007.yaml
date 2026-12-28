@@ -1,0 +1,14 @@
+key: barrangou2007
+type: article
+authors: ["Rodolphe Barrangou", "Christophe Fremaux", "Hélène Deveau", "Melissa Richards", "Patrick Boyaval", "Sylvain Moineau", "Dennis A. Romero", "Philippe Horvath"]
+title: "CRISPR Provides Acquired Resistance Against Viruses in Prokaryotes"
+journal: "Science"
+volume: "315"
+issue: "5819"
+year: 2007
+pages: "1709-1712"
+doi: 10.1126/science.1138140
+open: false
+note: "Only the summary was read, not the article."
+uses:
+  B3/14: "New pieces after a meeting with phages, and what happens when a piece is put in or taken out."
