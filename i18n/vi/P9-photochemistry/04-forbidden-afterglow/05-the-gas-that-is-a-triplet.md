@@ -1,7 +1,7 @@
 ---
 title: Chất khí là một triplet
 source: content/P9-photochemistry/04-forbidden-afterglow/05-the-gas-that-is-a-triplet.md
-source_hash: 79802167
+source_hash: 15f96809
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

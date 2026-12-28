@@ -1,7 +1,7 @@
 ---
 title: Cánh cửa gần như đóng
 source: content/P9-photochemistry/04-forbidden-afterglow/02-a-door-that-is-nearly-shut.md
-source_hash: f0a0e975
+source_hash: 4dcc4976
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Vì điều đáng kể không phải là chậm hay nhanh. Ở Chương 2 bạn
 $$ \Phi_\mathrm{isc} = \frac{3 \times 10^{8}}{\qty{5.1}{} \times 10^{8}} = \qty{0.59}{} . $$
 Sự phát sáng giữ 0,39, và 0,02 mất đi không kèm ánh sáng. S₁ sống $1/(5{,}1 \times 10^{8}\ \mathrm{s^{-1}}) = 1{,}96$ ns, như trước.
 
-*Nhìn lại.* Lối ấy bị cấm, và vẫn có sáu trong mười phân tử đi theo. Trong chất màu này, một sự lật spin mất 3,3 ns nếu không có gì khác xảy ra. Với một phân tử rung hàng trăm nghìn lần trong khoảng ấy thì đó là cả một thời đại. Nhưng các đối thủ của nó cần 5 ns và 100 ns.
+*Nhìn lại.* Lối ấy bị cấm, và vẫn có sáu trong mười phân tử đi theo. Trong chất màu này, một sự lật spin mất 3,3 ns nếu không có gì khác xảy ra. Với một phân tử rung khoảng một trăm nghìn lần trong thời gian ấy thì đó là cả một thời đại. Nhưng các đối thủ của nó cần 5 ns và 100 ns.
 :::
 
 ::: figure fig:aft-slow-but-first {fig=p9-04-slow-but-still-first width=1 interactive=slow-but-still-first}
