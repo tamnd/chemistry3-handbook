@@ -45,7 +45,7 @@ Bạn cần nửa giờ và một cầu thang mà bạn vẫn đi hằng ngày. 
 3. Đứng ở tầng thấp nhất, cầm điện thoại ở ngang thắt lưng. Chờ đến khi con số đứng yên. Ghi con số ấy cùng với giờ.
 4. Cất điện thoại vào túi. Lên một tầng, đứng yên, chờ, rồi đọc lại, với điện thoại ở cùng độ cao so với sàn.
 5. Cứ thế đến tầng cao nhất. Ba tầng là đủ, nhiều hơn thì tốt hơn.
-6. Trên đường xuống, đọc thêm một lần ở mỗi tầng, và cuối cùng đọc lại ở tầng thấp nhất.
+6. Lúc đi xuống, đọc thêm một lần ở mỗi tầng, và cuối cùng đọc lại ở tầng thấp nhất.
 
 | Tầng | Độ cao, m | Lên, hPa | Xuống, hPa | Độ cao của bạn | Lên, của bạn | Xuống, của bạn |
 | ---: | ---: | ---: | ---: | --- | --- | --- |
@@ -65,7 +65,7 @@ Các số đọc có sẵn là tự nghĩ ra.
 
 ## Bạn thấy gì, các hạt làm gì, kí hiệu nói gì
 
-**Bạn thấy:** ở mỗi tầng, con số chắc sẽ giảm một bước gần như nhau, khoảng một phần ba hectopascal. Trên đường xuống nó không nhảy về đúng số cũ, nhưng gần đúng.
+**Bạn thấy:** ở mỗi tầng, con số chắc sẽ giảm một bước gần như nhau, khoảng một phần ba hectopascal. Lúc đi xuống nó không nhảy về đúng số cũ, nhưng gần đúng.
 
 **Các hạt:** lên một tầng thì ở trên bạn có ít phân tử hơn, nên trọng lượng của chúng nhỏ hơn. Thứ bạn bỏ lại bên dưới là một tấm không khí dày 2,8 m. Trên mỗi mét vuông, nó nặng 3,4 kg.
 
@@ -74,7 +74,7 @@ Các số đọc có sẵn là tự nghĩ ra.
 ## Phân tích {#sec:atm-stairs-analysis}
 
 1. **Số trung bình.** Lấy trung bình của lần đọc khi lên và lần đọc khi xuống cho mỗi tầng. Nếu thời tiết thay đổi đều đều trong lúc bạn leo, cách này loại được thay đổi ấy.
-2. **Đường thẳng.** Vẽ các số trung bình theo độ cao, rồi đặt một đường thẳng đi qua chúng. Độ dốc của đường ấy là áp suất của một mét không khí. @fig:atm-lab-stairs làm việc này cho các số tự nghĩ ra: 0,118 hPa cho một mét.
+2. **Vạch thẳng.** Vẽ các số trung bình theo độ cao, rồi đặt một vạch thẳng đi qua chúng. Độ dốc của vạch ấy là áp suất của một mét không khí. @fig:atm-lab-stairs làm việc này cho các số tự nghĩ ra: 0,118 hPa cho một mét.
 3. **Chiều cao của không khí.** Chia áp suất ở mặt đất cho độ dốc. Kết quả là độ cao đặc trưng, vì theo @eq:atm-slice, cũng không khí ấy với khối lượng riêng $\rho$ sẽ phải cao $p/(\rho g)$. Ở đây $1008/0{,}118 = 8{,}5\times 10^3$ m, tức 8,5 km.
 4. **So sánh.** Với không khí ở 20 °C, công thức $H = RT/(Mg)$ cho 8,6 km. Bạn đã tìm ra chiều cao của không khí bằng một cầu thang cao 22 m.
 
@@ -84,7 +84,7 @@ Các số trong bảng theo độ cao. Vòng rỗng: tự nghĩ ra, khi lên và
 
 **Chắc chắn đến đâu?** Độ dốc của lượt lên là 0,123 và của lượt xuống là 0,113. Vậy hãy lấy $0{,}118 \pm 0{,}005$ hPa cho một mét, và độ cao đặc trưng nằm giữa 8,2 và 8,9 km.
 
-**Số liệu của bạn loại bỏ điều gì.** "Trong cả ngôi nhà, áp suất không khí như nhau." Và: "Cảm biến của điện thoại quá thô cho việc này." Nếu các điểm của bạn nằm trên một đường thẳng thì cả hai câu đều sai.
+**Số liệu của bạn loại bỏ điều gì.** "Trong cả ngôi nhà, áp suất không khí như nhau." Và: "Cảm biến của điện thoại quá thô cho việc này." Nếu các điểm của bạn nằm trên một vạch thẳng thì cả hai câu đều sai.
 
 **Một sai lệch mà làm lại cũng không thấy.** Cảm biến có thể lúc nào cũng chỉ cao hơn vài hectopascal. Làm lại thì bạn không thấy điều ấy. Với độ dốc thì không hại gì, vì ở đó chỉ có hiệu số mới đáng kể. Nhưng chiều cao của một bậc mà đo sai thì đi vào tất cả các tầng, và đi trọn vẹn vào $H$.
 
@@ -94,7 +94,7 @@ Các số trong bảng theo độ cao. Vòng rỗng: tự nghĩ ra, khi lên và
 
 - **Ứng dụng không hiện con số nào.** Nhiều điện thoại không có cảm biến này. Hãy dùng các số của chúng tôi.
 - **Các số khi lên và khi xuống cách xa nhau.** Thời tiết đang thay đổi. Khi sắp có bão, áp suất có thể giảm một hectopascal trong một giờ, bằng ba tầng nhà. Hãy làm lại vào một ngày yên tĩnh, và chỉ đọc cách một tầng một lần. Vẫn leo thong thả như trước.
-- **Có một tầng lệch khỏi đường.** Trong một ngôi nhà có quạt hoặc khi gió mạnh, một cánh cửa đóng lại gây ra một cú đẩy nhỏ. Hãy chờ đến khi con số đứng yên.
+- **Có một tầng lệch khỏi vạch.** Trong một ngôi nhà có quạt hoặc khi gió mạnh, một cánh cửa đóng lại gây ra một cú đẩy nhỏ. Hãy chờ đến khi con số đứng yên.
 - **Con số đi theo chậm.** Có ứng dụng cho xem trung bình của nhiều giây. Hãy chờ nửa phút ở mỗi tầng.
 
 ## Thay đổi một điều
