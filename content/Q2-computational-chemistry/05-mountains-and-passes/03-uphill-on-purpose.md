@@ -64,7 +64,7 @@ Why did we cut the step? The curvatures are true for the place where you stand. 
 | 0.2 | −15.0 | −15.9 | −8.0 |
 | 0.3 | −33.8 | −27.7 | −10.6 |
 
-At 0.1 the parabola is still useful. At 0.3 it promises three times too much on one side. So 0.1 is a fair **radius of trust** for this land. For molecules the numbers are smaller. The program geomeTRIC begins the search for a pass with a radius of 0.01 and never goes above 0.03, unless you ask for more [@geometrictransition2026].
+At 0.1 the parabola is still useful. At 0.3 it promises three times too much on one side. So 0.1 is a fair *radius of trust* for this land. For molecules the numbers are smaller. The program geomeTRIC begins the search for a pass with a radius of 0.01 and never goes above 0.03, unless you ask for more [@geometrictransition2026].
 
 ::: figure fig:sad-trust {fig=q2-05-radius-of-trust width=1}
 The ground along the soft direction of the high pass, and the parabola with the same curvature. The grey band has the radius 0.1.
@@ -142,7 +142,7 @@ Each small square is a start, and its colour shows where the walk ends. White st
 Look at the ground around the deep left valley. It is almost all white. We tried six starts there, 0.07 and 0.14 from the bottom, and only one came to a pass. That is bad news, because the valley is just the place that you know. **From the bottom of a valley, nearly every search is lost.** The walker follows the softest direction, and the softest direction at the bottom need not lead to any pass.
 
 ::: misconception mis:sad-uphill (Start in the valley and go up)
-"I have the minimum, so I start there and let the program climb to the transition state." It sounds natural, for a real molecule does begin in its valley. But the program has no goal. It takes the softest direction, and in a molecule that may be the turn of a methyl group. The search then ends at the pass of this turn, or nowhere. We have no study about this idea. The figure above is our own small test.
+"I have the minimum, so I start there and let the program climb to the transition state." It sounds natural, for a real molecule does begin in its valley. But the program has no goal. It takes the softest direction, and in a molecule that may be the turn of a methyl group. The search then ends at the pass of this turn, or nowhere. What helps is a guess near the pass (@sec:sad-where-to-begin). We have no study about this idea. The figure above is our own small test.
 :::
 
 ## Where to begin {#sec:sad-where-to-begin}

@@ -15,10 +15,10 @@ Valley, pass and peak. In each land the slope in the middle is zero. The ball is
 So she has to ask how the ground *bends*, in each main direction. The ground has as many main directions as it has coordinates, and the Hessian of @def:min-hessian gives them all. In a valley it bends up along all of them (@def:min-minimum). One is enough to spoil a valley. And if it is only one, the place is a pass.
 
 ::: definition def:sad-pass (Pass) {concept=saddle-point lean="none: a definition, with nothing to prove"}
-A **pass**, or first-order **saddle point**, is a shape at which all slopes are zero and exactly one curvature along the main directions is below zero. The shifts and turns of the whole molecule do not count.
+A *pass*, or first-order **saddle point**, is a shape at which all slopes are zero and exactly one curvature along the main directions is below zero. The shifts and turns of the whole molecule do not count.
 :::
 
-*Saddle* is the older word, from the seat on a horse. In front of you and behind you the leather goes up, to the left and to the right it goes down. Chemists also say **transition state** when they mean the pass of a reaction (@def:pas-pass). Volume P4 uses this word for the crowd of molecules that is on its way over the pass at a given moment. In this chapter we mean one place on the land, so we say pass.
+*Saddle* is the older word, from the seat on a horse. In front of you and behind you the leather goes up, to the left and to the right it goes down. Chemists also say *transition state* when they mean the pass of a reaction (@def:pas-pass). Volume P4 uses this word for the crowd of molecules that is on its way over the pass at a given moment. In this chapter we mean one place on the land, so we say pass.
 
 ::: figure fig:sad-two-sides {fig=q2-05-pass-from-two-sides width=1 interactive=pass-from-two-sides}
 One and the same pass, seen from two sides. From the front it is the top of a hill, and from the side it is the bottom of a hollow. On a screen you turn the land with your finger.
@@ -55,7 +55,7 @@ From the curvature to the printed number, for a moving mass of 1 u. Right of zer
 :::
 
 ::: definition def:sad-imaginary (Imaginary wavenumber) {concept=imaginary-frequency lean="none: a definition, with nothing to prove"}
-An **imaginary wavenumber** (or imaginary frequency) is what @eq:sad-wave gives for a main direction with a curvature below zero. Programs print it with the letter i or with a minus sign.
+An *imaginary wavenumber*, or **imaginary frequency**, is what @eq:sad-wave gives for a main direction with a curvature below zero. Programs print it with the letter i or with a minus sign.
 :::
 
 ::: law law:sad-wave (Count the letters i) {lean="none: a counting rule for the output of programs, from the definitions"}
@@ -109,7 +109,7 @@ Walk once around it on a circle of radius 0.2. On nearly half of the circle, 46 
 Then why does it matter so much, if so many places are higher? Because of the word *lowest*. You want to go from one valley to the other, and you may choose your way. Each way has a highest place. Among all ways there is one whose highest place is as low as it can be, and that place is the pass. A river that rises behind the wall would flow over just there.
 
 ::: misconception mis:sad-highest (The pass is the highest point)
-"The transition state has the highest energy of all shapes in the reaction." The idea comes from the profile, the line with one hill. It is true for the one way that is drawn. The straight way from the left valley to the middle one climbs to +3.4, and the pass has −40.7 (@fig:sad-highest). A molecule can go over higher places too, and some do. But most have little energy to spare, and they go where the ground is low. We found no study that counts how many learners hold this idea.
+"The transition state has the highest energy of all shapes in the reaction." The idea comes from the profile, the line with one hill. It is true for the one way that is drawn. The straight way from the left valley to the middle one climbs to +3.4, and the pass has −40.7 (@fig:sad-highest). A molecule can go over higher places too, and some do. But most have little energy to spare, and they go where the ground is low. So look at the ground around it and not at the line (@sec:sad-not-the-highest). We found no study that counts how many learners hold this idea.
 :::
 
 ::: example ex:sad-heights (How high is it from here?)
@@ -121,7 +121,7 @@ Then why does it matter so much, if so many places are higher? Because of the wo
 
 *From the middle valley to the right one.* The gate is the low pass: $-72.25 - (-80.77) = 8.52$, and back $-72.25 - (-108.17) = 35.92$.
 
-*Compare.* A pass has one height on the map and two heights for the people who cross it. "The barrier" is not a property of a pass alone. Say from which valley.
+*Compare.* A pass has one height on the map and two heights for the people who cross it. "The barrier" is not a property of the pass by itself. Say from which valley.
 :::
 
 The middle valley is a strange home. On one side its wall is 40 high and on the other side only 8.5. A ball that has come over the high pass will not stay there for long. Keep this in mind for @sec:sad-another-valley.

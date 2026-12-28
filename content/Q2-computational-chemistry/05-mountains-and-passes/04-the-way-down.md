@@ -101,7 +101,7 @@ Three stamps for one pass: the list, the arrows, the two ways down.
 The first proof costs one Hessian. The second one costs a look, because the program prints the motion with the list. The third one is the dearest. For a molecule the way down takes many tens of calculations of the slope, but nothing else can take its place. If you cannot pay for the whole way, go a few steps to both sides and let the plain optimizer do the rest. It usually comes down into the same valleys. It is a proof with a small hole, so write down that you did it this way.
 
 ::: misconception mis:sad-one-wave (One imaginary wave proves the reaction)
-"There is one imaginary frequency, so this is the transition state of my reaction." The first half says that it is *a* pass. A molecule of ten atoms has many of them, most of them for turns and flips. The list does not know what you were looking for. We found no study about how common this idea is. When you read a paper, look for the sentence about the way down.
+"There is one imaginary frequency, so this is the transition state of my reaction." The first half says that it is *a* pass. A molecule of ten atoms has many of them, most of them for turns and flips. The list does not know what you were looking for. We found no study about how common this idea is. When you read a paper, look for the sentence about the way down (@sec:sad-three-proofs).
 :::
 
 ## Beside the way {#sec:sad-beside}

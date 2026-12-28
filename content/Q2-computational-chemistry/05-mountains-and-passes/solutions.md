@@ -102,7 +102,7 @@ title: Solutions
 ::: solution exr:sad-wrong-end
 *(a)* No. A is joined to B by pass 1 and to C by pass 3, and D is joined to C and B.
 
-*(b)* Three ways lead from A to D without a detour. Over B and C the passes are 62, 48 and 55, so the highest is 62. Over C alone they are 71 and 55. Over B alone they are 62 and 80. The first one wins, though it is the longest. Its profile is 0, 62, 15, 48, 20, 55, −30.
+*(b)* Three ways lead from A to D without a detour. Over B and C the passes are 62, 48 and 55, so the highest is 62. Only over C they are 71 and 55. Only over B they are 62 and 80. The first one wins, though it is the longest. Its profile is 0, 62, 15, 48, 20, 55, −30.
 
 *(c)* From A: 62. The other climbs are $48 - 15 = 33$ and $55 - 20 = 35$. Going back it is different, since D lies deep and the first climb from there is 85.
 
@@ -123,9 +123,11 @@ title: Solutions
 
 ## Three stars
 
-::: solution exr:sad-splits
-*Hint.* Walk along $y = 0$ and ask at each place only one thing: does the ground bend up or down to the sides?
+::: hint exr:sad-splits
+Walk along $y = 0$ and ask at each place only one thing: does the ground bend up or down to the sides?
+:::
 
+::: solution exr:sad-splits
 *(a)* The slopes are $-2x - y^2$ and $2(1 - x)y + 4y^3$, both zero at the origin. The curvatures there are −2 and +2, so it is a pass. On the line $y = 0$ the slope along $y$ is zero for every $x$. So a walk along the slope never gets a reason to leave the line.
 
 *(b)* Across the line the curvature is $2(1 - x)$. That is $+1$ at $x = 0.5$, zero at $x = 1$, and $-2$ at $x = 2$. The floor of the valley has become a ridge.
@@ -135,9 +137,11 @@ title: Solutions
 *(d)* *The molecule* comes over the pass with some small motion to the side. Behind $x = 1$ the ground throws it to the left or to the right, and it goes into one of the two valleys. *In the flask* you find both products. The land is the same on both sides, so you find the same amount of each. *The person with the profile* sees one hill and one way down, and he expects one product. He looks for a second pass that explains the other one, and there is none between start and products (@def:dyn-bifurcation).
 :::
 
-::: solution exr:sad-island
-*Hint.* Do not think of the whole land. Think of the one moment when the water reaches a flat place, and ask what is different after it.
+::: hint exr:sad-island
+Do not think of the whole land. Think of the one moment when the water reaches a flat place, and ask what is different after it.
+:::
 
+::: solution exr:sad-island
 *(a)* At the floor of a valley a new lake begins: one lake more. At a pass two arms of water meet. If they belong to two lakes, the two become one: one lake less. If they belong to the same lake, this lake closes a ring around some dry ground: one island more.
 
 *(b)* A peak is the last dry point of an island. It goes under: one island less.
@@ -151,23 +155,27 @@ title: Solutions
 *Try it.* The land of @lab:sad-map-with-heights has $3 - 3 + 1 = 1$. The test surface has $3 - 2 + 0 = 1$. A turn round a bond is another kind of land, for it has no edge at all. After 360° you are back, and there are as many passes as valleys.
 :::
 
-::: solution exr:sad-tunnelling
-*Hint.* First pretend that nobody goes through the hill. Then ask in which direction this has bent your answer.
+::: hint exr:sad-tunnelling
+First pretend that nobody goes through the hill. Then ask in which direction this has bent your answer.
+:::
 
+::: solution exr:sad-tunnelling
 *(a)* $\Delta G^\ddagger = RT\ln\dfrac{k_\mathrm{B}T/h}{k} = 2.479 \times \ln(6.21\times10^{7})$ = 44.5 kJ/mol.
 
 *(b)* $u = 1.4388 \times 750/298.15 = 3.62$. The angle is 1.81, its sine is 0.972, and the factor is 1.86.
 
 *(c)* Only $10^5/1.86$ of the rate belongs to those who go over. So the pass is $RT\ln 1.86 = 1.5$ kJ/mol higher than (a) says, 46.0. Whoever ignores the tunnel finds a pass that is too low.
 
-*(d)* $u = 2.56$, and the factor is 1.34. So the tunnel alone makes hydrogen $1.86/1.34 = 1.4$ times faster than deuterium. The zero-point energy adds its own share (@exr:sad-deuterium).
+*(d)* $u = 2.56$, and the factor is 1.34. So the tunnel by itself makes hydrogen $1.86/1.34 = 1.4$ times faster than deuterium. The zero-point energy adds its own share (@exr:sad-deuterium).
 
 *(e)* $u/2 = \pi$ at $T = 1.4388 \times 750/2\pi$ = 172 K. A parabola goes down for ever, and in the cold everything runs through this hill far below its top. A real hill has a foot. So near this temperature the formula is worth nothing, and long before it you should not trust it. Note the size too: at 25 °C the correction is 1.5 kJ/mol, and that is less than the error of most methods.
 :::
 
-::: solution exr:sad-two-passes
-*Hint.* In (b) and (c) do not ask how wrong each number is. Ask how the two errors belong together.
+::: hint exr:sad-two-passes
+In (b) and (c) do not ask how wrong each number is. Ask how the two errors belong together.
+:::
 
+::: solution exr:sad-two-passes
 *(a)* $e^{1.5/2.479} = 1.83$ to 1, or 65 % to 35 %.
 
 *(b)* He is right if the two errors have nothing to do with each other. But the two passes begin in the same valley, so the error of the valley is the same in both. And if the passes look alike, the method makes nearly the same mistake twice. Then most of it falls out of the difference.

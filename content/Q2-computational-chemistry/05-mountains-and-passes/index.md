@@ -16,7 +16,7 @@ The second question is the odd one. A program that goes downhill finds valleys, 
 Ammonia in three views. You see a colourless gas in a tube. The molecules in it turn inside out. And on the page there are two valleys with a pass between them.
 :::
 
-Chemists care about passes more than about most valleys. When a molecule turns, flips or reacts, it goes over one. The height of the pass says how often this happens, and its shape says what the atoms do at the narrowest place. No camera can photograph it, because nothing stays there. So here the computer shows us something that is very hard to get in any other way, and we must be all the more careful with what it says.
+Chemists care about passes more than about most valleys. When a molecule turns, flips or reacts, it goes over one. The height of the pass says how often this happens, and its shape says what the atoms do at the narrowest place. No camera can photograph it, because nothing stays there. So here the computer shows us something that is hard to get in any other way, and we must be all the more careful with what it says.
 
 (Ammonia burns the skin and the eyes and is toxic to breathe [@pubchemammonia2026]. In this chapter it is a set of numbers.)
 

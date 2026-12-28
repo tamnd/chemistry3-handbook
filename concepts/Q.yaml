@@ -433,7 +433,7 @@
     vi: điểm yên ngựa
   forms:
     en: [saddle points]
-  home: Q2/05-mountains-and-passes
+  home: Q2/05-mountains-and-passes/01-no-slope-is-not-enough
   prerequisites: [potential-energy-surface, hessian]
 - id: imaginary-frequency
   term:
@@ -441,13 +441,13 @@
     vi: tần số ảo
   forms:
     en: [imaginary frequencies]
-  home: Q2/05-mountains-and-passes
+  home: Q2/05-mountains-and-passes/01-no-slope-is-not-enough
   prerequisites: [saddle-point, normal-mode]
 - id: intrinsic-reaction-coordinate
   term:
     en: intrinsic reaction coordinate
     vi: toạ độ phản ứng nội tại
-  home: Q2/05-mountains-and-passes
+  home: Q2/05-mountains-and-passes/04-the-way-down
   prerequisites: [saddle-point]
 - id: quasi-harmonic-correction
   term:

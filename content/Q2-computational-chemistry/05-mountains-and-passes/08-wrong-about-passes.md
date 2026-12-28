@@ -26,7 +26,7 @@ What does an error of this size do? A barrier stands in an exponent. The hybrid 
 ## Three sentences to think about {#sec:sad-three-sentences}
 
 ::: misconception mis:sad-keep-the-top (The top is a molecule for a short time)
-"The transition state is an intermediate with a short life. The computer has found its structure, so it exists." The program does print a structure, with lengths to the last digit, as if somebody had measured it. But there is no moment at which a molecule *is* this structure. It comes over the top with some speed and some swing, a little beside the lowest place. An intermediate lies in a valley, and a small push brings it back (@fig:sad-error-top). Learners mix the two up often, and @mis:pas-pass-in-a-bottle has a study on it. The list of waves settles the question in a second: no minus is an intermediate, one minus is a pass.
+"The transition state is an intermediate with a short life. The computer has found its structure, so it exists." The program does print a structure, with lengths to the last digit, as if somebody had measured it. But there is no moment at which a molecule *is* this structure. It comes over the top with some speed and some swing, a little beside the lowest place. An intermediate lies in a valley, and a small push brings it back (@fig:sad-error-top). Learners mix the two up often, and @mis:pas-pass-in-a-bottle has a study on it. The list of waves settles the question in a second: no minus is an intermediate, one minus is a pass (@sec:sad-read-the-list).
 :::
 
 ::: figure fig:sad-error-top {fig=q2-05-error-highest-of-the-drawing width=1}
@@ -34,7 +34,7 @@ The wrong idea and the right one. Above, somebody reads each bend of the line as
 :::
 
 ::: misconception mis:sad-any-minus (Each minus is a pass)
-"The list begins with −20, so this is a transition state." Look at how much ground falls. For a moving mass of 1 u and a way of 50 pm, a hill of 750i falls by 25 kJ/mol, and one of 20i by 0.02 (@fig:sad-error-noise). That is less than the marks at which an optimizer stops. So the sign of such a number hangs on small errors: on a grid, on a stop that came too early, on a direction that is a turn of the whole molecule. Tighten the marks and compute again. If the minus stays, push the molecule along it and see where it goes. We found no study on this idea.
+"The list begins with −20, so this is a transition state." Look at how much ground falls. For a moving mass of 1 u and a way of 50 pm, a hill of 750i falls by 25 kJ/mol, and one of 20i by 0.02 (@fig:sad-error-noise). That is less than the marks at which an optimizer stops. So the sign of such a number hangs on small errors: on a grid, on a stop that came too early, on a direction that is a turn of the whole molecule. Tighten the marks and compute again. If the minus stays, push the molecule along it and see where it goes (@sec:sad-let-it-run). We found no study on this idea.
 :::
 
 ::: figure fig:sad-error-noise {fig=q2-05-error-any-imaginary-wave width=1}
@@ -42,5 +42,5 @@ Two hills with one imaginary wave each, 750i and 20i, drawn to the same scale. B
 :::
 
 ::: misconception mis:sad-the-pass (The program finds *the* pass)
-"I gave it the start and the product, and it found the transition state." It found the pass that was near the guess. There may be a lower one, over which nearly all molecules go, while your fine pass stands empty. A chain that can turn has many ways over one and the same reaction, one for each of its shapes. A program cannot tell you about a pass that nobody has asked for. So say how many guesses you tried, and how they differed. This idea has no study that we know of.
+"I gave it the start and the product, and it found the transition state." It found the pass that was near the guess. There may be a lower one, over which nearly all molecules go, while your fine pass stands empty. A chain that can turn has many ways over one and the same reaction, one for each of its shapes. A program cannot tell you about a pass that nobody has asked for. So try several guesses (@sec:sad-where-to-begin), and say how many they were and how they differed. This idea has no study that we know of.
 :::
