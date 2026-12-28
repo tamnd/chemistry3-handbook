@@ -31,7 +31,7 @@ Put 10,000 atoms of beryllium-7 into the metal and 10,000 into the cages. How ma
 
 *In the metal:* $10{,}000\times 2^{-365.25/53.12} = 85$. *In the cages:* $10{,}000\times 2^{-365.25/52.68} = 82$.
 
-*What it means.* The two houses differ by all that chemistry can offer here, and after a year this is three atoms of ten thousand. Nobody gets rid of a radioactive substance in this way. But for a chemist it is a lovely thing: the bond is felt even in the nucleus.
+*What it means.* After a whole year the two houses differ by three atoms of ten thousand. Nobody gets rid of a radioactive substance in this way. But for a chemist it is a lovely thing: the bond is felt even in the nucleus.
 :::
 
 ## What is left to do with it {#sec:clk-what-to-do}
