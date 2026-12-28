@@ -34,7 +34,7 @@ Hydrogen, ethene and propene are gases that catch fire extremely easily [@pubche
 The empty place that lets the propene in also lets the hydrogen atom over. One cannot have a gate for one of them only.
 :::
 
-Which way did a chain take? Look at its end. A double bond speaks for the first or the second way, no double bond for hydrogen. In syndiotactic polypropylene from three metallocenes the double bond was the end that prevailed [@boggioni2017].
+Which way did a chain take? Look at its end. A double bond speaks for the first or the second way, no double bond for hydrogen. In the paper of 2017 on three metallocenes, the ends with a double bond were counted. Of these ends, most were the kind that the first and the second way leave [@boggioni2017]. The other kinds come from a last unit that went in the wrong way round, or from a methyl group that went over to the metal.
 
 ## A race sets the length {#sec:zng-race}
 
