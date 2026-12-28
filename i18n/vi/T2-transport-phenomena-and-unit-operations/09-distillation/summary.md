@@ -22,7 +22,7 @@ Cả chương trong bốn hình: cái tháp với hai phần của nó, các bư
 - *Độ tinh khiết làm tháp cao, dòng chảy làm tháp rộng* (@sec:dst-width).
 - *Bạn trả tiền cho cú rơi của nhiệt, không phải cho việc mất nhiệt* (@sec:dst-the-bill).
 - *Một mâm thì ít hơn một bậc, còn nồi đun là một bậc* (@ex:dst-trays).
-- *Ở chỗ $\alpha = 1$ có một bức tường* (@def:dst-azeotrope). Ở đó đừng kéo mạnh hơn. Hãy tìm một sự khác nhau khác.
+- *Ở chỗ $\alpha = 1$ có một bức tường* (@def:dst-azeotrope). Ở đó đừng kéo mạnh hơn. Hãy tìm một khác biệt khác.
 
 Tháp của chúng ta bằng con số: nửa này nửa kia đi vào, 95 và 5 phần trăm đi ra, $\alpha = 2{,}5$.
 
@@ -33,7 +33,7 @@ Tháp của chúng ta bằng con số: nửa này nửa kia đi vào, 95 và 5 p
 | ở $R = 1{,}65$ | 11,7 bậc |
 | nguyên liệu | ở bậc 6 |
 | nhiệt cho một mol nguyên liệu | 42 kJ |
-| số mâm làm được 60 phần trăm | 18 |
+| số mâm, khi mỗi mâm làm được 60 phần trăm của một bậc | 18 |
 
 ## Kí hiệu và công thức
 

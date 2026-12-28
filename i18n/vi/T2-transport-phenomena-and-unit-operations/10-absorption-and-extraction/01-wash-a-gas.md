@@ -16,7 +16,7 @@ Cái gì quyết định chiều đi? Bạn đã biết từ hai lớp màng c�
 Bên trái là một cốc thức uống để hở. Nó có nhiều khí hơn hẳn lượng mà không khí ở trên đòi, nên khí đi ra. Bên phải là nước sạch ở dưới một chất khí giàu. Khí đi vào.
 :::
 
-Cái chai đã được nạp dưới áp suất, bằng khí gần như tinh khiết. Trong phòng, không khí có 0,04 phần trăm carbon dioxide. Thức uống giữ nhiều hơn thế rất xa so với lượng cân bằng, nên nó mất khí (@fig:abx-bottle-backwards). Trong tháp thì khí giàu và nước sạch. Vì thế nước được thêm.
+Cái chai đã được nạp dưới áp suất, bằng khí gần như tinh khiết. Trong phòng, không khí có 0,04 phần trăm carbon dioxide. Thức uống giữ nhiều hơn rất xa so với lượng cân bằng với không khí ấy, nên nó mất khí (@fig:abx-bottle-backwards). Trong tháp thì khí giàu và nước sạch. Vì thế nước nhận thêm khí.
 
 ::: definition def:abx-absorption (Hấp thụ và nhả khí) {lean="none: một định nghĩa"}
 Trong **sự hấp thụ khí**, chất lỏng lấy một chất ra khỏi khí, vì nó có ít chất ấy hơn lượng nó sẽ có khi cân bằng với khí này. Chất lỏng là *dung môi*, hay nước rửa. Nếu chất lỏng có nhiều hơn lượng ấy thì khí lấy chất đó ra khỏi chất lỏng. Việc này gọi là [nhả khí]{.idx} (tiếng Anh: stripping).
@@ -46,12 +46,12 @@ $$ y = y_\mathrm{out} + \frac{\dot n_\mathrm{L}}{\dot n_\mathrm{G}}\,(x - x_\mat
 Đây là một đường làm việc. Nó là một phép cân bằng vật chất, nên nó đúng trong mọi cái tháp, có mâm hay có vòng. Nó nối khí với chất lỏng *đi ngang qua nhau ở cùng một độ cao*. Độ dốc của nó là lưu lượng chất lỏng chia cho lưu lượng khí. Nó bắt đầu từ đỉnh tháp, ở điểm $(x_\mathrm{in}, y_\mathrm{out})$, nơi cả hai dòng đều sạch nhất.
 
 ::: figure fig:abx-line-above-the-curve {fig=t2-10-line-above-the-curve width=1}
-Ba cái tháp và ba hình. Trong chưng cất, đường thẳng nằm dưới đường cong, và hơi được thêm. Trong hấp thụ, nó nằm trên đường cong, và khí mất đi. Trong nhả khí, nó lại nằm dưới.
+Ba cái tháp và ba hình. Trong chưng cất, đường thẳng nằm phía dưới đường cong, và hơi nhận thêm. Trong hấp thụ, nó nằm phía trên đường cong, và khí mất đi. Trong nhả khí, nó lại nằm phía dưới.
 :::
 
-Bây giờ hãy so đường thẳng với đường cân bằng $y^* = Kx$ (@fig:abx-line-above-the-curve). Khi rửa khí, đường thẳng nằm *trên* nó. Ở độ cao nào, khí cũng có nhiều hơn lượng nó sẽ có khi cân bằng với chất lỏng bên cạnh. Vì thế, ở khắp nơi trong tháp, chất ấy đi từ khí vào chất lỏng. Khoảng cách từ đường thẳng xuống đường cong, $y - y^*$, là cái đẩy nó đi. Khi nhả khí thì đường thẳng nằm dưới, và mũi tên quay ngược.
+Bây giờ hãy so đường thẳng với đường cân bằng $y^* = Kx$ (@fig:abx-line-above-the-curve). Khi rửa khí, đường thẳng nằm *phía trên* nó. Ở độ cao nào, khí cũng có nhiều hơn lượng nó sẽ có khi cân bằng với chất lỏng bên cạnh. Vì thế, ở khắp nơi trong tháp, chất ấy đi từ khí vào chất lỏng. Khoảng cách từ đường thẳng xuống đường cong, $y - y^*$, là cái đẩy nó đi. Khi nhả khí thì đường thẳng nằm dưới, và mũi tên quay ngược.
 
-*Trên đường cong thì vào chất lỏng. Dưới đường cong thì ra khỏi nó.* Nhìn hình là bạn đọc được chiều đi, chưa cần tính gì cả.
+*Phía trên đường cong thì vào chất lỏng. Phía dưới đường cong thì ra khỏi nó.* Nhìn hình là bạn đọc được chiều đi, chưa cần tính gì cả.
 
 ::: example ex:abx-first-line (Một đường thẳng từ bốn con số)
 Một dòng khí có $y_\mathrm{in}$ = 2 phần trăm một chất, và phải ra với $y_\mathrm{out}$ = 0,1 phần trăm. Nước đi vào thì sạch. Cứ mỗi mol khí bạn dùng 1,71 mol nước. Cái gì đi ra cùng với nước?

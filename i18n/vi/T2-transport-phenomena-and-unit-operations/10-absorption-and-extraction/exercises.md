@@ -123,7 +123,7 @@ Dung môi chạy vòng, và tháp thứ hai không làm nó rỗng hẳn. Vì th
 - *(a)* Giải nó theo $N$ để được @eq:abx-stages.
 - *(b)* Với $\Phi$ = 1, công thức cho 0/0. Hãy tìm số bậc đúng từ dãy trong @eq:abx-kremser. Rồi kiểm tra rằng @eq:abx-stages đi đến cùng giá trị ấy khi $\Phi$ đến gần 1.
 - *(c)* Chứng tỏ rằng với $\Phi$ nhỏ hơn 1, logarit không có giá trị khi $y_\mathrm{out}/y_\mathrm{in}$ nhỏ hơn $1 - \Phi$. Với cái tháp thì điều này nghĩa là gì?
-- *(d)* Một cái tháp với $\Phi$ = 2 có $N$ bậc, và phần còn lại ở xa dưới 1 phần trăm. Người ta thêm một bậc. Chứng tỏ rằng phần còn lại giảm gần đúng một nửa.
+- *(d)* Một cái tháp với $\Phi$ = 2 có $N$ bậc, và phần còn lại nhỏ hơn 1 phần trăm rất nhiều. Người ta thêm một bậc. Chứng tỏ rằng phần còn lại giảm gần đúng một nửa.
 :::
 
 ::: exercise exr:abx-mean-distance {level=3 kind=derivation}
@@ -137,7 +137,7 @@ $$ N_\mathrm{tu} = \frac{y_\mathrm{in} - y_\mathrm{out}}{\Delta_\mathrm{lm}} , \
 :::
 
 ::: exercise exr:abx-best-water {level=3 kind=data}
-Lấy phép rửa của @ex:abx-tower-height với $H_\mathrm{tu}$ = 0,6 m. Giả sử mỗi mét tháp tốn 1000 trong một năm, còn bơm và làm rỗng dung môi tốn 2000 trong một năm cho mỗi đơn vị của $\dot n_\mathrm{L}/\dot n_\mathrm{G}$. Các giá là bịa ra và không có loại tiền nào.
+Lấy phép rửa của @ex:abx-tower-height với $H_\mathrm{tu}$ = 0,6 m. Giả sử mỗi mét tháp tốn 1000 trong một năm, còn bơm và làm rỗng dung môi tốn 2000 trong một năm cho mỗi đơn vị của $\dot n_\mathrm{L}/\dot n_\mathrm{G}$. Các giá là bịa ra và không tính theo loại tiền nào.
 
 - *(a)* Tính tổng cho 1,1; 1,2; 1,5; 2 và 3 lần lượng nước ít nhất. Vẽ nó.
 - *(b)* Điểm thấp nhất ở đâu? Hãy thử thêm giá trị cho đến khi bạn biết nó đến một phần mười.

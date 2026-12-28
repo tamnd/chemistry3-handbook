@@ -64,7 +64,7 @@ Hãy che phần này lại cho đến khi bạn có cái bảng của riêng mì
 
 *Nước lạnh.* Ở 5 °C, $s$ là 1,4 với carbon dioxide, 2350 với propanone và 3760 với ammonia. Phần của màng nước giảm còn 99,3; 7,8 và 5,1 phần trăm. Vậy propanone và ammonia chuyển sang nhóm mà màng khí quyết định. Carbon dioxide thì ở lại. Dù vậy tháp của nó vẫn nhỏ đi, vì $s\,k_\mathrm{w}$ đã tăng 1,6 lần. Chúng tôi để $k_\mathrm{w}$ như cũ. Trong nước thật, cái lạnh làm nó nhỏ đi, và một phần của cái lợi mất đi.
 
-*Helium* thì gần 25 °C hầu như không để ý đến nhiệt độ.
+*Helium* hầu như không để ý đến nhiệt độ khi ở gần 25 °C.
 
 *Oxygen* có $s$ = 0,032. Muốn nó có dưới 90 phần trăm ở nước, ranh giới $k_\mathrm{g}/k_\mathrm{w}$ phải giảm từ 200 xuống 0,3. Không tháp nào làm được thế. Nhóm của nó là chắc chắn, dù hai hệ số của chúng tôi chỉ là số tròn.
 

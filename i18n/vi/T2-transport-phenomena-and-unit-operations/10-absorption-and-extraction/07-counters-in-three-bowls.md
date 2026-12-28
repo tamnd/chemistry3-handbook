@@ -65,7 +65,7 @@ Có hai điều đáng nhìn thêm một lần.
 - *Lúc bắt đầu chưa phải là trạng thái dừng.* Các vòng đầu trông quá tốt. Nhà máy thật cũng cần một lúc rồi các con số của nó mới có nghĩa, và trước đó thì chưa ai nên chấm điểm nó.
 - *Dung môi đi ra thật giàu.* Nó mang 83 hoặc 84 mẩu ra khỏi cái bát cuối. Ở cách thứ nhất, ba phần mang đi 36, 22 và 13. Mà vẫn là một lít ấy.
 
-Vì sao mỗi cái bát giữ nhiều hơn cái bát sau nó, từ 2 đến 3 lần? Ở bát 3, nước đồng ý với dung môi vừa vào còn mới. Ở bát 1, dung môi đã gom sẵn acid của hai bát kia. Đó là phép rửa của @thm:abx-kremser, bày ra trên bàn.
+Vì sao mỗi cái bát giữ nhiều gấp 2 đến 3 lần cái bát sau nó? Ở bát 3, nước đồng ý với dung môi vừa vào còn mới. Ở bát 1, dung môi đã gom sẵn acid của hai bát kia. Đó là phép rửa của @thm:abx-kremser, bày ra trên bàn.
 
 ## Thay đổi một điều {#sec:abx-bowls-change}
 
