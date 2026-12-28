@@ -87,7 +87,7 @@ Turn the field round, and all that leans must lean the other way. Turn it round 
 
 A molecule of water has to push its neighbours aside when it turns. At some ten billion changes in a second, $10^{10}$ Hz, it comes too late. Ions are quicker. They follow up to the infrared, near $10^{13}$ Hz, and then stop too. The electrons keep up through all visible light, to about $10^{15}$ Hz [@wikipediadielectricmaterial2026]. So for light water has the number 1.77 and not 80 [@wikipediapermittivity2026].
 
-::: figure fig:fie-fast-field {fig=m3-07-fast-field-slow-ions width=0.9}
+::: figure fig:fie-fast-field {fig=m3-07-fast-field-slow-ions width=1}
 A sketch of the permittivity against the frequency of the field. At each step down one kind of leaning has dropped out. Heights and places are drawn by hand and belong to no real solid.
 :::
 

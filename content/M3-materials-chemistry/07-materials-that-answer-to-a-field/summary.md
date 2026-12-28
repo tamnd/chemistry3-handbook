@@ -18,7 +18,7 @@ The chapter on one page: lean, press, choose.
 - *An ion that can choose.* Titanium sits 14 pm beside the middle. Whole charges give 0.14 C/m², and crystals gave up to 0.26. Cells hold each other, and a field turns blocks and not single cells.
 - *A loop* has a rest at zero field and a field that brings it to zero. Above the Curie temperature there is no loop.
 - *Layers add up* by thickness divided by permittivity @eq:fie-stack. A sheet of paper costs nearly as much as the glass.
-- *Choosing.* Much charge in little room, or a value that stays. The energy goes with $\varepsilon_\mathrm{r}\mathcal{E}^2$, so the *dielectric breakdown* (@def:fie-breakdown) counts twice.
+- *Choosing.* Much charge in little room, or a value that stays. Barium titanate leans much, and tantalum has a thin skin of oxide with a large face. The energy goes with $\varepsilon_\mathrm{r}\mathcal{E}^2$, so the *dielectric breakdown* (@def:fie-breakdown) counts twice.
 
 ## What goes wrong, and what helps
 

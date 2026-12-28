@@ -33,7 +33,7 @@ $$ x = \frac{g}{(2\pi f_0)^2} . $$ {#eq:fie-shift}
 
 A test with something large: a weight that swings once in a second goes down by 25 cm on its spring. That fits a stone on a long rubber band.
 
-::: figure fig:fie-shift-against-ring {fig=m3-07-shift-against-ring width=0.85}
+::: figure fig:fie-shift-against-ring {fig=m3-07-shift-against-ring width=1}
 The shift by the pull of the earth against the frequency at which the weight would ring, computed with @eq:fie-shift. Both axes go in powers of ten.
 :::
 

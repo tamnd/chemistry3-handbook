@@ -54,7 +54,7 @@ This is why a ceramic of many small grains can work at all. A ceramic of PZT com
 
 ## Read the loop {#sec:fie-loop}
 
-::: figure fig:fie-loop {fig=m3-07-loop-of-a-ferroelectric width=0.95}
+::: figure fig:fie-loop {fig=m3-07-loop-of-a-ferroelectric width=1}
 Polarization against field for a ferroelectric. A drawn loop, not a measured one. The two points at zero field are what the solid remembers. The two points at zero polarization show how strong the field must be to make it forget.
 :::
 
@@ -70,7 +70,7 @@ The area inside the loop is lost as heat in each round.
 
 ## Too warm to choose {#sec:fie-too-warm}
 
-::: figure fig:fie-too-warm {fig=m3-07-too-warm-to-choose width=0.95}
+::: figure fig:fie-too-warm {fig=m3-07-too-warm-to-choose width=1}
 Permittivity near the temperature of the change. Model, computed from two valleys that become one at 120 °C. The scale on the left is in units of our own.
 :::
 
@@ -80,7 +80,7 @@ Near this temperature something useful happens. The hill between the valleys is 
 
 A capacitor maker would like to have this peak at room temperature. That can be done. Put another ion in the place of some of the barium, and the change moves to another temperature. With strontium one gets a solid for work at room temperature [@wikipediadielectricmaterial2026]. In a mixture the grains do not all change at the same one, so the peak becomes lower and wide. This is what you want in a phone that is carried from the snow into a warm room. How much of the height one gives up for the width is the question of @sec:fie-choose.
 
-::: figure fig:fie-check-loop {fig=m3-07-check-read-the-loop width=0.95}
+::: figure fig:fie-check-loop {fig=m3-07-check-read-the-loop width=1}
 For the check questions. A drawn loop with five marked points.
 :::
 

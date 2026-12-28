@@ -62,7 +62,7 @@ Polyethylene 2.25, diamond 5.5 to 10, sapphire 8.9 to 11.1, strontium titanate 3
 :::
 
 ::: solution exr:fie-who-leans
-1. Electrons in all five. Ions in sapphire and strontium titanate. In very cold ice the molecules are held by their neighbours and cannot turn, so only the electrons and small shifts are left.
+1. Electrons in all five. Ions in sapphire and strontium titanate. In ice far below its melting point the molecules are held by their neighbours and cannot turn, so only the electrons and small shifts are left.
 2. The order is polyethylene, diamond, sapphire, strontium titanate. The ranges of diamond and sapphire touch each other.
 3. Diamond. It packs far more bonds into each cubic centimetre, with no hydrogen and no room between chains. So more electrons lean in the same volume.
 4. Sapphire, with 3.1 for light and about 10 in a slow field. Two thirds of its number belong to ions, which cannot follow light. Polyethylene has nothing but electrons, and its number stays.

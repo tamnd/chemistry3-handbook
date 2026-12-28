@@ -8,7 +8,7 @@ A quartz watch beeps. There is no magnet in its loudspeaker and no coil. There i
 
 Why some crystals do this and others cannot was a question of symmetry (@sec:fbd-push). A crystal with a centre is out. In a crystal without one, a push moves the plus charges and the minus charges by different amounts, and a moment is left over.
 
-::: figure fig:fie-press {fig=m3-07-press-a-triangle width=0.9}
+::: figure fig:fie-press {fig=m3-07-press-a-triangle width=1}
 Three minus charges round a plus charge, at rest and under a push from above. At rest the plus sits in the middle of the three. Under the push it does not. Drawn, and far too large.
 :::
 
@@ -30,7 +30,7 @@ Take care with a sign here. This $\varepsilon$ without an index is a strain, as 
 *Look back.* Even the second one is less than a hundredth of a hair. What seemed to be a weakness is a good property for some jobs. If one volt more or less moves a tip by less than the width of an atom, you can put the tip where you like. Microscopes that feel single atoms move their needles in this way [@wikipediapiezoelectricity2026].
 :::
 
-::: figure fig:fie-longer {fig=m3-07-voltage-makes-longer width=0.9}
+::: figure fig:fie-longer {fig=m3-07-voltage-makes-longer width=1}
 Stretch of a block against the voltage on it, computed with @eq:fie-strain from the measured numbers of quartz and of one sort of PZT. Both axes go in powers of ten. The height of the block does not matter.
 :::
 

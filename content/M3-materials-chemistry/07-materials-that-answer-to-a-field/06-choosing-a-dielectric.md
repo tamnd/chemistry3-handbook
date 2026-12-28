@@ -75,6 +75,20 @@ The first and the last line differ by a factor of a hundred thousand. Nearly all
 
 So where are the capacitors that replace a battery? Look at the unit. The best line of the table is 4.3 kJ for one litre of solid, at its last moment. A lithium cell in a shop gives 540 kJ for each *kilogram* (@sec:pwr-energy-and-power). A litre of silica weighs 2.2 kg, so by mass the cell holds more than two hundred times as much. And a part for sale works far below the field that breaks it, for years, and has to carry its metal and its case. What a capacitor does better than a battery is something else: it gives all that it has in a moment. That is useful, and it is a danger. The capacitors in a device can still be full after the plug is out. Nobody opens a device to look at them.
 
+## Back to the phone: tantalum {#sec:fie-tantalum}
+
+In @sec:phn-five-jobs one of the five parts was the capacitor, and tantalum was named for it. Now you can ask the question that stood behind it. Tantalum is a *metal*. A current goes through it, so it cannot stand between two plates. What does it do in a capacitor?
+
+It wears a skin. Tantalum covers itself with its oxide, $\ce{Ta2O5}$, as aluminium does with alumina. The metal is one plate, and its own oxide is the dielectric. The page on these parts gives the oxide a permittivity of 27 and a largest field of 625 MV/m [@wikipediatantalumcapacitor2026]. A permittivity of 27 looks poor beside the thousands of barium titanate. But look at @eq:fie-capacitor again. It has three handles, and the other two are free: a large area and a small distance. The metal is a sponge full of pores, so a large face fits into a small grain. And the skin is thin.
+
+*How thin?* The page tells of a part with 220 µF for 6 V whose inner face has about 346 cm². That is more than half a sheet of office paper. The equation gives
+
+$$ d = \frac{8.854 \times 10^{-12} \times 27 \times 0.0346}{220 \times 10^{-6}} = \qty{3.8e-8}{m} , $$
+
+or 38 nm. At 6 V the field in this skin is 160 MV/m, a quarter of the largest one. Even so, it is 160 times the 1 MV/m with which we compared solids in this chapter.
+
+So two solids answer the same aim, "small". Barium titanate leans much. Tantalum has a skin that leans less, but there is a lot of it, and it is thin. This skin has no peak at some temperature, for its ions only lean. Tantalum capacitors are used where the capacitance has to stay the same [@wikipediatantalumcapacitor2026]. All this is learned on paper. The part in a phone stays where it is.
+
 ## Four questions {#sec:fie-four-questions}
 
 You can now ask a dielectric for its papers. The job decides which answer matters most.
@@ -84,7 +98,7 @@ You can now ask a dielectric for its papers. The job decides which answer matter
 3. How large a field does it bear, in the thickness that you need?
 4. How much does it lose as heat when the field goes back and forth?
 
-A phone needs a part for each answer: small ceramic blocks of class 2 for the first question, some of class 1 for the second, a thin layer of oxide in each switch of its chip for the third (Volume M11). And on top of all lies a sheet of glass that you touch all day.
+A phone needs a part for each answer: small ceramic blocks of class 2 for the first question, some of class 1 for the second, a grain of tantalum where much charge must sit in little room, a thin layer of oxide in each switch of its chip for the third (Volume M11). And on top of all lies a sheet of glass that you touch all day.
 
 ::: check chk:fie-choosing-a-dielectric
 1. A layer gets half as thick and the voltage stays. What happens to the capacitance, to the field and to the energy in one cubic centimetre?

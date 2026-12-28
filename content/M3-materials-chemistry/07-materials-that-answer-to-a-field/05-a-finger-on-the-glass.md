@@ -59,7 +59,7 @@ Glass of 0.70 mm counts as $0.70/7 = 0.10$ mm of empty space. A sheet of office 
 
 *Table: Finger, paper and glass, computed with @eq:fie-stack and the sizes of @ex:fie-finger. Real paper always has a little air under it, so the real numbers are smaller.*
 
-::: figure fig:fie-sheets {fig=m3-07-sheets-of-paper width=0.95}
+::: figure fig:fie-sheets {fig=m3-07-sheets-of-paper width=1}
 The capacitance of a finger through sheets of paper, computed. The first sheets cost most.
 :::
 
@@ -81,7 +81,7 @@ And pressing hard? The glass is stiff and does not notice. But a fingertip is so
 
 *The idea is older than you may think.* Eric Johnson in England described such a screen for the people who guide aeroplanes in 1965. Bent Stumpe and Frank Beck built clear ones at CERN, one of each kind, in 1972 and 1977 [@wikipediatouchscreen2026]. The first telephone with such a screen was sold in 2007.
 
-::: figure fig:fie-check-glove {fig=m3-07-check-with-a-glove width=0.9}
+::: figure fig:fie-check-glove {fig=m3-07-check-with-a-glove width=1}
 For the check questions. A finger on the glass, and a finger in a glove of 1 mm with a permittivity of 1.6, both invented.
 :::
 
