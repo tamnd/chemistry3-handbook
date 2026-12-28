@@ -9,7 +9,7 @@ chbFigure("step-through-the-overlap", (function () {
     [[K, 0, K], [-K, 0, -K], [K, 0, -K], [-K, 0, K]], [[0, K, K], [0, -K, -K], [0, K, -K], [0, -K, K]], [[0, 0, 1], [0, 0, -1]],
     [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0]], [[K, K, 0], [-K, -K, 0], [K, -K, 0], [-K, K, 0]]];
   var WAVE = [[1, Math.cos, -1], [1, Math.sin, -1], [0, Math.cos, 1], [2, Math.cos, 1], [2, Math.sin, 1]];   // planes, cos or sin, the sign below
-  var NAME = ["xz", "yz", "z²", "x²−y²", "xy"];
+  var UP = '<tspan dy="-4" style="font-size:8px">2</tspan>', NAME = ["xz", "yz", "z" + UP, "x" + UP + '<tspan dy="4">−y</tspan>' + UP, "xy"];
 
   function put(p, o) { return S.place([p[1], p[2], p[0]], o, true); }
 
@@ -93,7 +93,7 @@ chbFigure("step-through-the-overlap", (function () {
       });
       var fe = put([0, 0, 0], o);
       out.push({ z: 0, svg: '<circle class="fill-ink" cx="' + t.f2(fe.x) + '" cy="' + t.f2(fe.y) + '" r="3"/>' });
-      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(out) + '<text class="lab" x="12" y="24">d<tspan class="sub it" dy="3">' + NAME[i] +
+      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(out) + '<text class="lab" x="12" y="24">d<tspan class="sub it" dy="3" style="font-size:10px">' + NAME[i] +
         '</tspan></text><circle cx="16" cy="' + (H - 16) + '" r="6" fill="' + PLUS + '" fill-opacity="0.55" stroke="' + PLUS + '"/><text class="num" x="27" y="' + (H - 12) +
         '">+</text><circle cx="52" cy="' + (H - 16) + '" r="6" fill="' + MINUS + '" fill-opacity="0.55" stroke="' + MINUS + '"/><text class="num" x="63" y="' + (H - 12) + '">−</text>';
     },
