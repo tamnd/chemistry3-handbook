@@ -1,0 +1,11 @@
+key: griffith1921
+type: article
+authors: [A. A. Griffith]
+title: "The phenomena of rupture and flow in solids"
+publisher: "Philosophical Transactions of the Royal Society of London A 221, 163-198"
+year: 1921
+doi: 10.1098/rsta.1921.0006
+open: false
+note: "The paper itself was not read. Its table of the strength of glass fibres was read in katz2000."
+uses:
+  M3/04: "Strength of a glass rod and of nineteen glass fibres."

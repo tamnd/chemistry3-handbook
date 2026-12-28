@@ -1,0 +1,13 @@
+key: katz2000
+type: article
+authors: [J. I. Katz]
+title: "Atomistics of tensile failure in fused silica: weakest link models revisited"
+publisher: "arXiv:cond-mat/0008388"
+year: 2000
+doi: 10.48550/arXiv.cond-mat/0008388
+url: https://arxiv.org/abs/cond-mat/0008388
+accessed: 2026-12-28
+open: true
+note: "Read. Free to read, with no free licence: the twenty pairs of numbers of Table 1 are cited as facts. It also gives the strength of silica fibre at 77 K, about 140 kbar, and says what is surprising in the data of 1921."
+uses:
+  M3/04: "The table of Griffith and what later work says about it."
