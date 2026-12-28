@@ -10,7 +10,7 @@ Một thứ bền bắt đầu đời mình bằng một món nợ. Người ta 
 
 ## Hai đường thẳng cắt nhau {#sec:fpr-two-lines}
 
-Hãy vẽ tổng số đã tốn theo số lần dùng. Với những thứ dùng xong thì bỏ, đường thẳng bắt đầu từ số 0 và mỗi lần dùng lại lên thêm một chiếc. Với thứ bền, đường ấy bắt đầu ở trên cao, và chỉ lên thêm bằng cái giá của một lần dùng: một lần rửa, một lần sạc, một lưỡi dao mới.
+Hãy vẽ tổng số đã tốn theo số lần dùng. Với những thứ dùng xong thì bỏ, đường thẳng bắt đầu từ số 0 và cứ thêm một lần dùng thì lên thêm một chiếc. Với thứ bền, đường ấy bắt đầu ở trên cao, và chỉ lên thêm bằng cái giá của một lần dùng: một lần rửa, một lần sạc, một lưỡi dao mới.
 
 ::: figure fig:fpr-two-lines {fig=t3-11-two-lines-cross width=1}
 Một chiếc cốc sứ so với những chiếc cốc giấy, với các số tròn của chúng tôi. Bậc ở bên trái là việc làm ra cốc sứ. Độ dốc là việc rửa.
@@ -97,7 +97,7 @@ Bức tranh còn thiếu hai con số nữa. Con số thứ nhất là cái máy
 
 Con số thứ hai là số cột. Báo cáo tính chín loại tác hại. Ngay cả sau 173 lần dùng, chiếc túi vải bông vẫn có con số lớn hơn ở bảy trong chín cột. Hoà về khí hậu không phải là hoà về mọi thứ.
 
-Vậy Mai nên dùng chiếc túi nào? Chiếc mà bạn ấy đang có. Món nợ của nó đã tiêu rồi, dù Mai làm gì đi nữa. Một chiếc túi treo sẵn ở cửa không tính thêm gì cho chuyến đi tới, còn một chiếc túi mới, loại nào cũng vậy, thì có. Các tác giả cũng nói như thế bằng lời của họ: hãy dùng lại chiếc túi, dù là loại nào, càng nhiều lần càng tốt.
+Vậy Mai nên dùng chiếc túi nào? Chiếc mà bạn ấy đang có. Phần làm ra nó thì đã tốn rồi, dù Mai làm gì đi nữa. Một chiếc túi treo sẵn ở cửa không tính thêm gì cho chuyến đi tới, còn một chiếc túi mới, loại nào cũng vậy, thì có. Các tác giả cũng nói như thế bằng lời của họ: hãy dùng lại chiếc túi, dù là loại nào, càng nhiều lần càng tốt.
 
 ::: figure fig:fpr-check-tie {fig=t3-11-check-does-it-tie width=1}
 Ba cặp đường thẳng. Ở cặp nào thì thứ bền đuổi kịp?

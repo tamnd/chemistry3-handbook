@@ -14,7 +14,7 @@ Không ai làm một bảng cân đối vòng đời cho vui. Việc ấy mất 
 Tấm thẻ của người đọc. Sáu dòng, và cạnh mỗi dòng là câu hỏi tìm ra chỗ yếu.
 :::
 
-Bạn đã biết cả sáu dòng. Bốn dòng đầu là những cánh cửa mà qua đó người ta có thể dắt một cuộc so sánh sang phía bên kia: đơn vị (Mục 11.1), đường ranh giới, cách chia (Mục 11.3) và dữ liệu, cùng với độ rộng của chúng (Mục 11.4). Dòng thứ năm là năm, vì một cái bảng cũng già đi. Chỉ dòng thứ sáu là mới, và nó nói ai đã hỏi và ai đã trả tiền.
+Bạn đã biết cả sáu dòng. Bốn dòng đầu là những cánh cửa mà qua đó người ta có thể dắt một cuộc so sánh sang phía bên kia: đơn vị (Mục 11.1), đường ranh giới, cách chia (Mục 11.3) và dữ liệu, cùng với độ rộng của chúng (Mục 11.4). Dòng thứ năm ghi năm làm báo cáo, vì một cái bảng cũng già đi. Chỉ dòng thứ sáu là mới, và nó nói ai đã hỏi và ai đã trả tiền.
 
 Thứ tự là quan trọng. Ai đọc dòng thứ sáu trước thì đã có kết luận sẵn trong đầu trước khi đọc các dòng khác.
 
@@ -51,7 +51,7 @@ Giờ hãy nhìn điều mà cả hai *cùng* nói. Trong cả hai báo cáo, c�
 
 ## Người trả tiền là một lí do để đọc {#sec:fpr-sponsor}
 
-Trong mỗi báo cáo, thứ của bên trả tiền đứng đầu, hoặc những thứ của họ đứng đầu. Điều đó có chứng minh một mánh khoé không? Không. Một hãng nghĩ mình sẽ thua thì không đặt làm báo cáo, hoặc không in nó ra. Vậy những báo cáo được công bố là một sự chọn lọc từ tất cả những báo cáo có thể đã làm, và không ai trong đó phải nói dối.
+Trong mỗi báo cáo, sản phẩm của bên trả tiền đứng đầu, một hoặc nhiều thứ. Điều đó có chứng tỏ là có mánh khoé không? Không. Một hãng nghĩ mình sẽ thua thì không đặt làm báo cáo, hoặc không in nó ra. Vậy những báo cáo được công bố là một sự chọn lọc từ tất cả những báo cáo có thể đã làm, và không ai trong đó phải nói dối.
 
 Điều mà bên trả tiền thay đổi chủ yếu là *câu hỏi*. Báo cáo năm 2023 so sánh bốn máy sấy của hãng với giấy. Trong đó không có máy sấy nào thuộc loại đưa tay vào trong, và báo cáo không nói gì sai về chuyện này. Cái hàng bị thiếu ấy không phải là một lỗi. Nó là thứ cần tìm.
 
@@ -67,5 +67,5 @@ Một tờ rơi viết: "Khoa học xác nhận: chai thuỷ tinh của chúng t
 1. Hãy điền sáu dòng của tấm thẻ đến mức bạn làm được. Những dòng nào còn trống?
 2. Hãy sửa đơn vị. Chai tính 0,060 kg cho một lần đổ đầy, còn lon tính 0,100 kg. Hai con số cho một lít là bao nhiêu? Đơn vị cũ có lợi cho ai?
 3. "Từ nôi đến cửa hàng." Hãy nêu một thứ còn thiếu cho mỗi bên.
-4. Bạn của bạn nói: "Các nhà làm thuỷ tinh đã trả tiền, vậy là sai rồi." Bạn trả lời thế nào?
+4. Một người bạn nói: "Các nhà làm thuỷ tinh đã trả tiền, vậy là sai rồi." Bạn trả lời thế nào?
 :::

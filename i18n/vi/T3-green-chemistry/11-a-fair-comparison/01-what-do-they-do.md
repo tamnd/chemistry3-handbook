@@ -11,10 +11,10 @@ Chiếc túi nằm trong ngăn kéo thì không làm gì cả. Nó làm việc t
 ## Một tháng đi chợ {#sec:fpr-month}
 
 ::: figure fig:fpr-three-views {fig=t3-11-three-views-a-bag width=1}
-Một chiếc túi trong ba cách nhìn. Vải bông là cellulose, và các mạch của nó nằm cạnh nhau trong từng sợi. Đường cong ở bên phải là lí do của chương này: cứ mỗi lần dùng, phần của việc làm ra chiếc túi rơi vào một chuyến đi lại nhỏ hơn.
+Một chiếc túi trong ba cách nhìn. Vải bông là cellulose, và các mạch của nó nằm cạnh nhau trong từng sợi. Đường cong ở bên phải là lí do của chương này: dùng càng nhiều lần thì phần làm ra chiếc túi tính cho mỗi chuyến càng nhỏ.
 :::
 
-Bản báo cáo mà Mai và Nam tìm được làm cho cơ quan môi trường của nước Anh [@ukbags2011]. Nó không so sánh túi với túi. Đơn vị của nó là một tháng đi chợ của một hộ gia đình: 483 món đồ phải đi từ cửa hàng về bếp, vào năm 2006. Các tác giả đã cân những chiếc túi, và tìm hiểu xem người ta bỏ bao nhiêu món vào mỗi loại.
+Bản báo cáo mà Mai và Nam tìm được viết cho cơ quan môi trường của nước Anh [@ukbags2011]. Nó không so sánh túi với túi. Đơn vị của nó là một tháng đi chợ của một hộ gia đình: 483 món đồ phải đi từ cửa hàng về bếp, vào năm 2006. Các tác giả đã cân những chiếc túi, và tìm hiểu xem người ta bỏ bao nhiêu món vào mỗi loại.
 
 | Loại túi | Khối lượng một chiếc, g | Số món trong một chiếc | Số túi cho cả tháng | Khối lượng cho cả tháng, kg |
 | ------------------------ | ---: | ---: | ---: | ---: |
@@ -26,7 +26,7 @@ Bản báo cáo mà Mai và Nam tìm được làm cho cơ quan môi trường c
 
 Hai cột cuối do chúng tôi tính. Chẳng hạn với vải bông, $483/10{,}59 = 45{,}6$ chiếc túi, và $45{,}6 \times 183\ \mathrm{g} = 8{,}35$ kg.
 
-Bảng này có một chỗ kì lạ. Không ai mua 45,6 chiếc túi vải bông cho một tháng. Bảng hỏi chuyện gì sẽ xảy ra nếu mỗi chiếc túi chỉ đi một chuyến rồi vào thùng rác. Với túi nhựa mỏng, chuyện thường đúng là như vậy. Với túi vải bông thì thật vô lí, và các tác giả biết điều đó. Họ chỉ dùng nó làm điểm xuất phát. Ai muốn biết một chiếc túi phải được dùng bao nhiêu lần thì trước hết phải biết cái đống cần trả dần lớn đến đâu.
+Bảng này có một chỗ kì lạ. Không ai mua 45,6 chiếc túi vải bông cho một tháng. Bảng hỏi chuyện gì sẽ xảy ra nếu mỗi chiếc túi chỉ đi một chuyến rồi vào thùng rác. Với túi nhựa mỏng, chuyện thường đúng là như vậy. Với túi vải bông thì thật vô lí, và các tác giả biết điều đó. Họ chỉ dùng nó làm điểm xuất phát. Ai muốn biết một chiếc túi phải được dùng bao nhiêu lần thì trước hết phải biết đống túi phải bù lại lớn đến đâu.
 
 ::: figure fig:fpr-month {fig=t3-11-bags-for-a-month width=1}
 Khối lượng của tất cả túi cho một tháng đi chợ, khi mỗi chiếc túi đi một chuyến. Con số cạnh mỗi thanh cho biết đó là bao nhiêu chiếc túi.
@@ -38,7 +38,7 @@ Khối lượng của tất cả túi cho một tháng đi chợ, khi mỗi chi�
 Bốn cuộc so sánh, và đơn vị của mỗi cuộc có một lỗi. Câu dưới mỗi cặp nói phải sửa thế nào.
 :::
 
-*Túi so với túi.* Một chiếc túi vải bông đựng được gần gấp đôi một chiếc túi mỏng. Ai so một chiếc với một chiếc thì bỏ phí điều ấy.
+*Túi so với túi.* Một chiếc túi vải bông đựng được gần gấp đôi một chiếc túi mỏng. Ai so một chiếc với một chiếc thì bỏ mất điều ấy.
 
 *Kilôgam so với kilôgam.* Một kilôgam nhựa mỏng là 123 chiếc túi. Một kilôgam vải bông là năm chiếc rưỡi. Lấy kilôgam làm đơn vị thì thứ nặng lúc nào trông cũng đẹp.
 

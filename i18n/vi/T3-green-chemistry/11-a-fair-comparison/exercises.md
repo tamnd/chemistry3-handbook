@@ -93,7 +93,7 @@ Chiếc khăn tắm của bạn dùng được bao nhiêu lần? Một chiếc k
 - *(a)* Việc làm ra chiếc khăn tính bao nhiêu, và một lần giặt kèm một lượt máy sấy tính bao nhiêu?
 - *(b)* Cần bao nhiêu lần giặt để việc giặt và sấy tính bằng việc làm ra? Bao nhiêu lần nếu không có máy sấy?
 - *(c)* Từ nhà của chính bạn, hãy ước lượng chiếc khăn được dùng bao nhiêu lần giữa hai lần giặt, và con số của bạn ở câu (b) sẽ kéo dài bao nhiêu năm.
-- *(d)* Điều gì có tác dụng lớn hơn đối với khí hậu: giặt chiếc khăn ít đi một nửa, hay giữ nó lâu gấp đôi số năm?
+- *(d)* Điều gì có tác dụng lớn hơn đối với khí hậu: giặt chiếc khăn ít đi một nửa, hay dùng nó lâu gấp đôi?
 :::
 
 ::: exercise exr:fpr-shared-farm {level=2 kind=computation views=true}
