@@ -2,13 +2,13 @@
 title: The Sandwich in a Crystal
 ---
 
-A drawing that has survived three measurements still has no size. For that one needs distances. They come from two places: from a gas, where the molecules fly alone and electrons are scattered by them, and from crystals, where X-rays do the same work.
+A drawing that has survived three measurements still has no size. For that one needs distances. They come from two places: from a gas, where the molecules fly one by one and scatter electrons, and from crystals, where X-rays do the same work.
 
 ## Ten equal distances {#sec:snd-ten-equal}
 
 In the gas there are two numbers [@wikipediaferrocene2026]. From iron to carbon it is 206.4 pm, ten times the same. From carbon to its neighbour in the ring it is 144.0 pm, also ten times. In benzene this distance is 139 or 140 pm, and a single bond between two carbon atoms has 154 pm. So the bonds in the ring lie between one and two lines, and none of the five is special.
 
-::: figure fig:snd-in-space {fig=i3-01-ferrocene-in-space width=1}
+::: figure fig:snd-in-space {fig=i3-01-ferrocene-in-space width=1 interactive=ferrocene-in-space}
 Ferrocene with the distances of the gas, the hydrogen atoms in the planes of the rings. On the screen you can turn one ring against the other. Watch the readout: the angle changes, and the ten distances to iron do not.
 :::
 

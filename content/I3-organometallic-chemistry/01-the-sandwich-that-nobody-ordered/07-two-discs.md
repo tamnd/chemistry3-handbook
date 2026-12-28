@@ -20,9 +20,9 @@ You need two sheets of paper, scissors with blunt ends, a pencil, an eraser, a p
 
 ::: safety {}
 
-- **Scissors** have blunt ends and cut paper only. They lie closed on the table when nobody cuts.
+- **Scissors.** They have blunt ends and cut paper only. They lie closed on the table when nobody cuts.
 - **Mirror.** Only a flat one of plastic that does not break. No glass mirror and no broken piece. The table stands away from the window, so that no direct sun falls on the mirror. Nobody looks at the sun or a lamp in it. Do not bend it.
-- **Wear** safety glasses while the mirror is on the table, because plastic that cracks can throw a sharp piece.
+- **Glasses.** Wear safety glasses while the mirror is on the table, because plastic that cracks can throw a sharp piece.
 - **Children and animals.** No child under six years and no animal is in the room. The marks are drawn with a pencil, so there are no small pieces that somebody could swallow.
 - **Throw away and keep:** the paper goes to the waste paper. The mirror goes into a drawer or an envelope, never on a window sill, because a thin mirror bends and can then collect the light of the sun and start a fire.
 - **Help:** when somebody cannot breathe, call the emergency number at once. Write it here before you begin: ____________.
@@ -31,8 +31,8 @@ You need two sheets of paper, scissors with blunt ends, a pencil, an eraser, a p
 
 1. Draw a circle with a radius of 6 cm on one sheet. This is the lower ring. Put five marks on it, one every 72°.
 2. Draw a circle with a radius of 4 cm on the other sheet, and cut it out. This is the upper ring. Put five marks on its edge too.
-3. Lay the small disc on the middle of the large one. Iron would be between them.
-4. *One group.* Draw a pencil dot at one mark, anywhere. Now try all ten marks. Two forms are the same if you can turn the upper disc, turn the whole thing, or let the two discs change places, and one becomes the other. How many different ones are left?
+3. Lay the small circle on the middle of the large one. Iron would be between them.
+4. *One group.* Draw a pencil dot at one mark, anywhere. Now try all ten marks. Two forms are the same if you can turn the upper circle, turn the whole thing, or let the two circles change places, and one becomes the other. How many different ones are left?
 5. *Two groups.* Rub the dot out and draw two. Go through all pairs. Make a small sketch of each pair that is new.
 6. Stand the mirror beside each of your sketches. Is the picture in the mirror a new form, or can you turn it into the old one?
 7. Write down the number of forms and, for each, in how many ways you could have drawn it.

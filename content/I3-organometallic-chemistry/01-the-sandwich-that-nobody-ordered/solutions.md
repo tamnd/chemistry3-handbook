@@ -99,7 +99,7 @@ The six drawings in three groups. The upper ring has been turned until the forms
 2. Three.
 3. Out of 45 pairs, 25 have one group on each ring: 56 %. The other two forms have 10 each: 22 %.
 
-*Look back.* Real mixtures do not follow such shares closely, because a first group makes some places easier for the second. The sum is what chance alone would do.
+*Look back.* Real mixtures do not follow such shares closely, because a first group makes some places easier for the second. The sum is what pure chance would do.
 :::
 
 ::: answer exr:snd-ruthenium
@@ -173,7 +173,7 @@ Twelve electrons in the lower six levels, and one in each of the next three. Thr
 ::: solution exr:snd-one-electron-less
 1. $18 - 1 = 17$. Odd.
 2. With an odd number at least one electron has no partner. That is 1.73.
-3. The electron leaves one of the three highest full levels. These hardly touch the rings: the shape has the value 0.30 or 0.47 at a carbon atom, against 0.83 for the strong pair. So the bond to the rings loses little, and the distance should change little.
+3. The electron leaves one of the three highest full levels. These hardly touch the rings: the shape has the value 0.31 or 0.47 at a carbon atom, against 0.83 for the strong pair. So the bond to the rings loses little, and the distance should change little.
 
 *Look back.* Compare with cobaltocene. There too one electron goes, but from a level that pushes. The same loss has another effect, because it depends on *where* the electron was.
 :::
@@ -186,7 +186,7 @@ $6 + 6 + 6 = 18$, no moment.
 1. Chromium 6, each benzene ring 6.
 2. Zero, if the ladder is of the same kind.
 3. Corner over corner, eclipsed.
-4. The number 18 says that all low levels are full and no high one is. It does not say how low they lie, how strong the pairs hold, or into what else the molecule could turn. Two shops can have all shelves full and sell very different things.
+4. The number 18 says that all low levels are full and no high one is. It does not say how low they lie, how strong the pairs hold, or into what else the molecule could turn. Two shops can have all shelves full and sell different things.
 
 *Look back.* With ions the count would be hard here. A neutral benzene ring has its six electrons, and chromium stays neutral. That is one of the cases where both ways of counting are the same.
 :::
@@ -205,7 +205,7 @@ For question 3 and 4 turn the formula round: $E = RT \ln\left(6.2 \times 10^{12}
 1. $3.8/2.48 = 1.53$ and $\mathrm{e}^{-1.53} = 0.216$. So $k = 6.2 \times 10^{12} \times 0.216 = 1.3 \times 10^{12}\ \mathrm{s}^{-1}$. One rest is $1/k = 7.5 \times 10^{-13}$ s.
 2. $c \times 3050\ \mathrm{cm}^{-1} = 9.1 \times 10^{13}\ \mathrm{s}^{-1}$, so one swing takes $1.1 \times 10^{-14}$ s. The bond swings about 70 times while the ring rests once.
 3. $E = 2.48 \times \ln(6.2 \times 10^{12}/220) = 2.48 \times 24.1 = 60$ kJ/mol. A lower hill makes the jumps faster, and one signal is seen.
-4. For infrared light two bands 100 cm⁻¹ apart are $3 \times 10^{12}\ \mathrm{s}^{-1}$ apart. To melt them the iron would have to jump about 2.2 times as often, $6.7 \times 10^{12}$ in a second. That is more than the formula allows even without a hill. So infrared light sees three kinds at almost any hill, and nuclear resonance sees one kind up to 60 kJ/mol. There is a very wide space between the two, and Wilkinson's molecule lies somewhere in it.
+4. For infrared light two bands 100 cm⁻¹ apart are $3 \times 10^{12}\ \mathrm{s}^{-1}$ apart. To melt them the iron would have to jump about 2.2 times as often, $6.7 \times 10^{12}$ in a second. That is more than the formula allows even without a hill. So infrared light sees three kinds at almost any hill, and nuclear resonance sees one kind up to 60 kJ/mol. There is a wide space between the two, and Wilkinson's molecule lies somewhere in it.
 5. $\mathrm{e}^{1.3/2.48} = 1.7$ in each direction.
 
 *Look back.* For a rest shorter than a picosecond the formula is at its limit, because a hill of $1.5\,RT$ is hardly a hill. Take the first number as a size and not as a measurement.

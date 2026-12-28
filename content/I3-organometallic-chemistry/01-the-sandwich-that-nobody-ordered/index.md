@@ -16,7 +16,7 @@ And then you look at the crystals. Iron with a single line to carbon was a sort 
 
 *What is wrong with the drawing?*
 
-The formula cannot tell you, for it fits. This chapter is about what one does then. You will write down what the drawing foretells, and somebody measures. Three small measurements were enough in 1952 to throw one drawing away and to put a very odd one in its place. Then you will see what holds the odd one together. It is a kind of bond that has no line in the drawings that you know, and the whole volume is built on it.
+The formula cannot tell you, for it fits. This chapter is about what one does then. You will write down what the drawing foretells, and somebody measures. Three small measurements were enough in 1952 to throw one drawing away and to put an odd one in its place. Then you will see what holds the odd one together. It is a kind of bond that has no line in the drawings that you know, and the whole volume is built on it.
 
 ## Goals
 

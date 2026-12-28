@@ -66,7 +66,7 @@ Count for the left drawing. Iron has 8 electrons outside its noble gas. Two of t
 Six electrons in five clouds. Left as they sit in an iron(II) ion with few or weak neighbours: four without a partner. Right as they must sit in ferrocene: three pairs. The measured moment is zero.
 :::
 
-And the right drawing? In 1952 it said nothing. Nobody could tell where the electrons are in such a thing. In Section 4 you will see that it asks for zero. In the spring of 1952 the magnet could only say this: the electrons in this molecule are very firmly in order. It was a hint. It did not decide.
+And the right drawing? In 1952 it said nothing. Nobody could tell where the electrons are in such a thing. In Section 4 you will see that it asks for zero. In the spring of 1952 the magnet could only say this: the electrons in this molecule are firmly in order. It was a hint. It did not decide.
 
 ## No arrow {#sec:snd-no-dipole}
 

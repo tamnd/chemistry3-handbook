@@ -39,7 +39,7 @@ Iron has nine clouds to offer: five d clouds, one s and three p. Let the axis th
 The nine clouds of iron against the ten ring clouds. A dot marks a pair with the same pattern. The two ring clouds in the last line find no partner in iron.
 :::
 
-::: figure fig:snd-step {fig=i3-01-step-through-the-overlap width=1}
+::: figure fig:snd-step {fig=i3-01-step-through-the-overlap width=1 interactive=step-through-the-overlap}
 An iron cloud between two rings. On the screen you step through the five d clouds and see the signs meet. Blue is plus and orange is minus, and the number says how strongly the iron cloud points at a carbon atom.
 :::
 
@@ -47,7 +47,7 @@ An iron cloud between two rings. On the screen you step through the five d cloud
 
 A fit is a permission. It does not say how strong the bond is. For this two things count.
 
-*Does the cloud point at the carbon atoms?* We can work it out from the shape. Seen from iron, each carbon atom lies 36.4° off the axis, because $\sin\theta = 122.5/206.4$. Put this angle into the formulas of the d clouds. The largest value that such a cloud ever has in the direction of a leaf is 1 for $\mathrm{d}_{z^2}$ and 0.87 for the four clover leaves. At the carbon atoms $\mathrm{d}_{xz}$ and $\mathrm{d}_{yz}$ have 0.83, nearly all they can give. $\mathrm{d}_{z^2}$ has 0.47. The two flat ones have only 0.30. They look past the rings.
+*Does the cloud point at the carbon atoms?* We can work it out from the shape. Seen from iron, each carbon atom lies 36.4° off the axis, because $\sin\theta = 122.5/206.4$. Put this angle into the formulas of the d clouds. The largest value that such a cloud ever has in the direction of a leaf is 1 for $\mathrm{d}_{z^2}$ and 0.87 for the four clover leaves. At the carbon atoms $\mathrm{d}_{xz}$ and $\mathrm{d}_{yz}$ have 0.83, nearly all they can give. $\mathrm{d}_{z^2}$ has 0.47. The two flat ones have only 0.31. They look past the rings.
 
 *Is the height right?* Clouds mix well when their energies are close. The ring clouds with one plane are the highest that are full, and they are nearest to the d clouds of iron [@libretextscyclicpi2026]. Those with two planes are empty and high.
 
@@ -63,7 +63,7 @@ Each fit gives a low level, in which the signs agree, and a high one with a star
 The levels of ferrocene, as a sketch of the order. At the bottom six levels, mostly on the rings. Above them three, mostly on iron. Then a gap. Above it the two with a star, and they are empty. No height here was measured.
 :::
 
-Six levels at the bottom hold 12 electrons and sit mostly on the rings. Above them come three, mostly on iron: $\mathrm{d}_{x^2-y^2}$, $\mathrm{d}_{xy}$ and $\mathrm{d}_{z^2}$. They hold six more. Books do not agree whether these three help the bond a little or do nothing for it [@libretextscyclicpi2026]. Our 0.30 says why one can argue: they hardly touch the rings. Then comes a gap, and above it the partners of the two best pairs, with their star.
+Six levels at the bottom hold 12 electrons and sit mostly on the rings. Above them come three, mostly on iron: $\mathrm{d}_{x^2-y^2}$, $\mathrm{d}_{xy}$ and $\mathrm{d}_{z^2}$. They hold six more. Books do not agree whether these three help the bond a little or do nothing for it [@libretextscyclicpi2026]. Our 0.31 says why one can argue: they hardly touch the rings. Then comes a gap, and above it the partners of the two best pairs, with their star.
 
 Now fill in.
 

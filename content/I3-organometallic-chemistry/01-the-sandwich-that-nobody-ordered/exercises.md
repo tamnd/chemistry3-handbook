@@ -154,7 +154,7 @@ times in a second. At 298 K, $k_\mathrm{B}T/h = 6.2 \times 10^{12}\ \mathrm{s}^{
 :::
 
 ::: exercise exr:snd-rings-that-stand-still {level=3 kind=derivation}
-**In the ice.** Two like groups sit on a sandwich, one on each ring. In a very cold solid the rings cannot turn any more.
+**In the ice.** Two like groups sit on a sandwich, one on each ring. In a solid that is cold enough, the rings cannot turn any more.
 
 1. The rings stand corner over corner. How many different forms are there, if mirror images count as one? How many, if they count as two?
 2. The same with corner over gap.
@@ -163,7 +163,7 @@ times in a second. At 298 K, $k_\mathrm{B}T/h = 6.2 \times 10^{12}\ \mathrm{s}^{
 :::
 
 ::: exercise exr:snd-a-stubborn-reader {level=3 kind=context views=true}
-**A stubborn reader.** It is May 1952. An old and very good chemist has read the paper with the sandwich. He writes: "I have worked with carbon for forty years. Carbon has four bonds. In your drawing each carbon atom has a fifth neighbour. Your infrared band is one band because the instrument cannot separate three. Your magnet proves nothing, as you say yourself."
+**A stubborn reader.** It is May 1952. An old and good chemist has read the paper with the sandwich. He writes: "I have worked with carbon for forty years. Carbon has four bonds. In your drawing each carbon atom has a fifth neighbour. Your infrared band is one band because the instrument cannot separate three. Your magnet proves nothing, as you say yourself."
 
 1. Which of his points are right?
 2. Which measurement of this chapter would you offer him, and what would he have to admit if it goes your way? Say before the measurement what you would admit if it goes his way.

@@ -8,7 +8,7 @@ We go back a little before the drawing. Two groups found the same solid, and bot
 
 At Duquesne University in the United States Peter Pauson and Thomas Kealy wanted a hydrocarbon. It was a molecule of two rings with five carbon atoms each, joined by one bond, and no metal belongs in it [@wilkinsonlecture1973]. Iron was there to help, and it was meant to be thrown out at the end.
 
-It did not leave. In place of the hydrocarbon there was a light orange powder with iron in it. They wrote of its "remarkable stability" [@wikipediaferrocene2026], and their paper of 1951 has the title "A New Type of Organo-Iron Compound" [@kealypauson1951].
+It did not leave. In place of the hydrocarbon there was a light orange powder with iron in it. They wrote of how stable it was [@wikipediaferrocene2026], and their paper of 1951 has the title "A New Type of Organo-Iron Compound" [@kealypauson1951].
 
 In England Samuel Miller, John Tebboth and John Tremaine had seen it a little earlier, at a company that sold gases. They hoped for amines, that is molecules with nitrogen on a carbon chain. They too got orange crystals with iron. They noted how stable it was, put it aside, and wrote about it only after they had read of Pauson [@wikipediaferrocene2026; @millertebbothtremaine1952].
 
@@ -74,11 +74,11 @@ What did one know in 1951 about iron with a line to carbon? More or less one thi
 Metals of the middle block with carbon on them, as they looked at the time, after the Nobel lectures of 1973. Two old exceptions, and a general opinion.
 :::
 
-Geoffrey Wilkinson later told the story in his Nobel lecture [@wilkinsonlecture1973]. There were alkyls of platinum and gold since 1907. The chairman of that meeting had called them "a wonderful find". But they stayed a rarity. One had clear signs that such molecules lived for a while in the cold, and when one tried to take them out, there was a hydrocarbon and a rest. Even in 1955 a review could say of these compounds, the alkyls and aryls, that it was "quite true" that they are "much less stable and accessible" than those of other metals.
+Geoffrey Wilkinson later told the story in his Nobel lecture [@wilkinsonlecture1973]. There were alkyls of platinum and gold since 1907. The chairman of that meeting had called them "a wonderful find". But they stayed a rarity. One had clear signs that such molecules lived for a while in the cold, and when one tried to take them out, there was a hydrocarbon and a rest. Even in 1955 a review could say of these compounds, the alkyls and aryls, that they are "much less stable and accessible" than those of other metals.
 
 This was a general opinion and no law. Chapter 5 will show that the reason was another one than people thought. But it was good enough for a doubt. Here was a solid that by its drawing belonged to the most fragile compounds of the time, and you could heat it to 400 °C.
 
-One can meet such a thing in two ways. One can say: a remarkable exception. Or one can say: then it is perhaps not this thing. Wilkinson says that he took the second way, because he *knew* how unstable the others were [@wilkinsonlecture1973]. For someone without that knowledge there was nothing to wonder about.
+One can meet such a thing in two ways. One can say: an odd exception. Or one can say: then it is perhaps not this thing. Wilkinson says that he took the second way, because he *knew* how unstable the others were [@wilkinsonlecture1973]. For someone without that knowledge there was nothing to wonder about.
 
 ::: check chk:snd-another-analysis
 @fig:snd-check-formula gives another analysis: a pale yellow solid with 43.7 % of a metal of molar mass 101.1 g/mol, 51.9 % carbon and 4.4 % hydrogen.
