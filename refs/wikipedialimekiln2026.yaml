@@ -9,3 +9,4 @@ open: true
 note: "Read for the temperature of about 900 °C, the week of one load in a common kiln, and the 25 to 30 tonnes of a load."
 uses:
   I1/06: The measured temperature of the kiln, and the week of an old kiln.
+  T4/13: "The carbon dioxide of a tonne of lime from the stone and from the fire, and the heat of a kiln."

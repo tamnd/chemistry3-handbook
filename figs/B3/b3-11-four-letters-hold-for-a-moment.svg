@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-11-four-letters-hold-for-a-moment from figs/B3/b3-11-four-letters-hold-for-a-moment.py, function hold_on; fig:gtl-for-a-moment -->
-<metadata id="m3-figure">{"name": "b3-11-four-letters-hold-for-a-moment", "source": "figs/B3/b3-11-four-letters-hold-for-a-moment.py", "function": "hold_on", "labels": ["fig:gtl-for-a-moment"], "sha256": "f3894b59f21029c2545619be1c9931e5949eb0de4a676e4bebac0819296f7b33", "kind": "graph", "alt": "A graph with a scale of powers of ten. The share of the time as a ring rises as a straight line from 2 in a hundred million with 1 letter to about a tenth at 8 letters, then it bends and reaches one at 12 letters. An open circle below the line at 4 letters stands for the end AATT."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-four-letters-hold-for-a-moment", "source": "figs/B3/b3-11-four-letters-hold-for-a-moment.py", "function": "hold_on", "labels": ["fig:gtl-for-a-moment"], "sha256": "476240db63bb14cfb93bb0c146425c456ca1c2410e845de380bdbef85fb854ba", "kind": "graph", "alt": "A graph with a scale of powers of ten. The share of the time as a ring rises as a straight line from 2 in a hundred million with 1 letter to about a tenth at 8 letters, then it bends and reaches one at 12 letters. An open circle below the line at 4 letters stands for the end AATT."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

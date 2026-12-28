@@ -25,8 +25,8 @@ say:
     en: "Each step to the right takes the same share of what is left, and not the same number."
     vi: "Mỗi bước sang phải lấy đi cùng một phần của số còn lại, chứ không phải cùng một số lượng."
   end:
-    en: "Hardly any A is left. Each further step changes only one or two molecules."
-    vi: "Hầu như không còn A. Mỗi bước tiếp theo chỉ biến đổi một hai phân tử."
+    en: "Hardly any A is left. A further step changes one molecule at most, and often none."
+    vi: "Hầu như không còn A. Mỗi bước tiếp theo biến đổi nhiều nhất một phân tử, và thường không biến đổi phân tử nào."
 checks:
   - in: {n: 0}
     out: {left: 100.0, done: 0.0, half: 0.0, say: start}

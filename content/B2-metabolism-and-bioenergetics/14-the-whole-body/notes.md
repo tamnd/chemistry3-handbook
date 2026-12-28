@@ -34,7 +34,7 @@ Some books draw a sixth organ, the gut, and some draw the heart. *Glucose-alanin
 
 ## Where it goes
 
-How insulin sends its call through the wall is a story of Volume B13. How enzymes work in detail is in B5 and B6. The reader who asks what food is made of finds it in B15, and medicines are in B26.
+How insulin sends its call through the wall is a story of Volume B13. How enzymes work in detail is in B6. The reader who asks what food is made of finds it in B15, and medicines are in B5.
 
 ## Talk about it
 

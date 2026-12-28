@@ -14,7 +14,7 @@ In the wild flow of a tank with baffles, which are flat strips along the wall, $
 The second rule is about the tip of a blade. Its speed is $\pi N D_\mathrm s$.
 
 The third rule is about time. The *mixing time* $t_\mathrm m$ is the time after which a drop of dye is spread through the tank to 95 percent. Measurements in tanks with baffles, as high as they are wide, lie near this correlation [@bagmark2024]:
-$$ N\,t_\mathrm m = \frac{5.2}{N_\mathrm p^{1/3}}\left(\frac{T}{D_\mathrm s}\right)^2 . $$ {#eq:cnv-mixing-time}
+$$ N\,t_\mathrm m = \frac{\qty{5.2}{}}{N_\mathrm p^{1/3}}\left(\frac{T}{D_\mathrm s}\right)^2 . $$ {#eq:cnv-mixing-time}
 Here $T$ is the width of the tank and no temperature. The right side has only pure numbers. So for one shape a tank is mixed after a fixed *number of turns*, whatever its size. In a test of the thesis from which we took the formula, it gave 3.7 s where the measurement gave 3.4 s, and 7.5 s where it gave 7.1 s.
 
 This mixing time is not the mean time in a tank of Volume T1. That one says how long a parcel stays. This one says how long it takes until nobody can tell where it came in.

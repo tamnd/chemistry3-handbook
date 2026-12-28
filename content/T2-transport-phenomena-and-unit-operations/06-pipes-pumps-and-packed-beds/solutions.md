@@ -93,8 +93,8 @@ The points of the table lie on $20 - 0.04\,\dot V^2$, $40 - 0.08\,\dot V^2$ and 
 :::
 
 ::: solution exr:pum-suction-on-a-mountain
-- *(a)* The air has 84.0, 69.6 and 54.2 kPa. Take away 1.2 kPa and divide by $\rho g$.
-- *(b)* $7.0 - 2.5 - 1 = 3.5$ m. At sea level it would be 6.6 m.
+- *(a)* The air has 83.7, 69.4 and 54.1 kPa. Take away 1.2 kPa and divide by $\rho g$.
+- *(b)* $7.0 - 2.5 - 1 = 3.5$ m. At sea level it would be 6.7 m.
 - *(c)* Pushing 20 m costs the same head everywhere. The thin air presses less on the open end above, too. Only the side of the inlet suffers.
 :::
 

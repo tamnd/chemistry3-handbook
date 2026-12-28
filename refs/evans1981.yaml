@@ -13,4 +13,5 @@ accessed: 2026-12-25
 open: true
 note: "The places are in entry 4PFK of the Protein Data Bank, which was read. The paper was not."
 uses:
+  B2/00: "The tables of structures and data at the back."
   B2/13: "The enzyme with fructose 6-phosphate and with ADP in two kinds of places."

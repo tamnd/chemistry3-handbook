@@ -20,7 +20,7 @@ In a bag there is one flake of old lead paint in each kilogram, among a million 
 *A guess first.* For the second question many people say: then I have it for sure.
 
 *The sum.* One gram is a thousandth of a kilogram. So the chance is 1 in 1000, and in 999 of 1000 cases your report says "clean". With one flake per gram on average, some spoons have two or three, and some have none. The chance for none is
-$$ P_0 = \mathrm{e}^{-1} = 0.37 . $$
+$$ P_0 = \mathrm{e}^{-1} = \qty{0.37}{} . $$
 
 *What this means:* even if you expect one flake, you miss it in 37 of 100 spoons. And a spoon that has it by luck shows much more than the bag. Neither of the two spoons tells the truth, and no instrument can mend it (@fig:trc-grains).
 :::

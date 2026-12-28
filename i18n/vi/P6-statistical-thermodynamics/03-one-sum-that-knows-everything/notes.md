@@ -17,7 +17,7 @@ Nhiều sách viết $Z$ cho tổng của cả một mẫu. Chữ cái này thay
 :::
 
 ::: note {for=history}
-Nhiệt dung của oxygen trong bài thực hành được đo ở Cục Tiêu chuẩn Quốc gia Hoa Kì. Chất khí chảy qua một dây đốt với tốc độ đều, và các tác giả đo công suất cùng độ ấm lên [@wacker1947]. Oxygen chỉ là phép thử cho bộ dụng cụ của họ. Họ muốn đo hai hydrocarbon là isobutane và 1-butene, nên cần một chất khí đã biết trước nhiệt dung. Người ta đã biết nó từ phổ. Với ta, cũng những con số ấy cho thấy một liên kết bắt đầu dao động.
+Nhiệt dung của oxygen trong bài thực hành được đo ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ. Chất khí chảy qua một dây đốt với tốc độ đều, và các tác giả đo công suất cùng độ ấm lên [@wacker1947]. Oxygen chỉ là phép thử cho bộ dụng cụ của họ. Họ muốn đo hai hydrocarbon là isobutane và 1-butene, nên cần một chất khí đã biết trước nhiệt dung. Người ta đã biết nó từ phổ. Với ta, cũng những con số ấy cho thấy một liên kết bắt đầu dao động.
 :::
 
 ## Các con số của chúng tôi

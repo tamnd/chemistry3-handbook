@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure b3-10-error-light-switch from figs/B3/b3-10-error-light-switch.py, function light_switch; fig:swi-error -->
-<metadata id="m3-figure">{"name": "b3-10-error-light-switch", "source": "figs/B3/b3-10-error-light-switch.py", "function": "light_switch", "labels": ["fig:swi-error"], "sha256": "bd518904486d1e5055f1447aecdac5d9ba9a72ebab7c8e76243d2baf591fc448", "kind": "story", "alt": "On the left a lamp that is off and a lamp that is on. On the right two strips of 100 minutes for a gene. With one repressor many pieces are light, with ten there are only narrow light gaps, but there are some."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-error-light-switch", "source": "figs/B3/b3-10-error-light-switch.py", "function": "light_switch", "labels": ["fig:swi-error"], "sha256": "dd5dbf1cfe2ef29d73e4b0f0e6f609215121aa69ea4e81d57a78685a74a27322", "kind": "story", "alt": "On the left a lamp that is off and a lamp that is on. On the right two strips of 100 minutes for a gene. With one repressor many pieces are light, with ten there are only narrow light gaps, but there are some."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

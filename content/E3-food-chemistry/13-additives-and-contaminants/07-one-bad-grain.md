@@ -6,7 +6,7 @@ You are the laboratory. In front of you lies a sack of maize with a thousand gra
 
 **Not yet tested by a person.** The expected numbers come from a program. No person has done this lab yet.
 
-::: lab lab:enm-one-bad-grain (Twenty grains out of a thousand) {kind=activity}
+::: lab lab:enm-one-bad-grain (Twenty grains out of a thousand) {kind=activity kit=kitchen materials="paper 1 piece"}
 
 **The question.** How often does a small sample call a bad sack good? My guess: in ______ of ten samples.
 

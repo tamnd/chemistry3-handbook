@@ -1,0 +1,11 @@
+key: cod1509138
+type: web
+title: "Crystallography Open Database, entry 1509138: polonium, at 283 K"
+publisher: Crystallography Open Database
+year: 1949
+url: https://www.crystallography.net/cod/1509138.html
+accessed: 2026-12-28
+open: true
+note: "P m -3 m, a = 3.345 Å, one atom in the cell. The entry takes it from W. H. Beamer and C. R. Maxwell, Journal of Chemical Physics 17, 1949, pages 1293 to 1298."
+uses:
+  M2/03: "The only metal with a simple cubic cell."
