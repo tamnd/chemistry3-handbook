@@ -84,13 +84,13 @@ This also explains what the fixed letters are good for. At first they look like 
 
 ## Two cuts {#sec:cpr-two-cuts}
 
-All twenty pairs are closed. Only now does the protein cut, and it cuts twice. It has two places for this work. One of them cuts the strand that pairs with the RNA. The other one cuts the strand that is left over [@jinek2012]. Both cuts lie three letters away from the fixed letters [@wikipediacrispr2026]. So most ends are blunt, with no letter that stands over.
+All twenty pairs are closed. Only now does the protein cut, and it cuts twice. It has two places for this work. One of them cuts the strand that pairs with the RNA. The other one cuts the strand that is left over [@jinek2012]. Both cuts lie three letters away from the fixed letters [@wikipediacrispr2026]. So about 85 of 100 ends are blunt, with no letter that stands over. In most others one cut lies one letter further on [@wikipediacas92026].
 
 ::: figure fig:cpr-two-cuts {fig=b3-14-one-cut-in-each-strand width=1}
 One of the two cuts. An oxygen of water goes to the phosphorus, and the oxygen of carbon 3′ leaves. A magnesium ion holds the phosphate, and a base takes the H⁺. The other strand is cut in the same way at the other working place.
 :::
 
-Follow the arrows in @fig:cpr-two-cuts. You have seen them in @sec:rpl-arrows, and only the guest is new. There an OH group of a sugar went to the phosphorus, and the chain got longer. Here *water* goes to it, and the chain falls apart. One end keeps the phosphate at its 5′ side. The other end has an OH at 3′. These are the very ends that a ligase needs. Keep that for @sec:cpr-two-ways.
+Follow the arrows in @fig:cpr-two-cuts. You have seen them in @sec:rpl-arrows, and only the guest is new. There an OH group of a sugar went to the phosphorus, and the chain got longer. Here *water* goes to it, and the chain falls apart. One end keeps the phosphate at its 5′ side. The other end has an OH at 3′. These are just the ends that a ligase needs. Keep that for @sec:cpr-two-ways.
 
 ::: example ex:cpr-two-bonds (The books of a cut)
 **How many bonds are broken when a double strand is cut, and what does it cost in ATP?** *Count both strands, then ask which way is downhill.*
@@ -113,7 +113,7 @@ And after the cut the protein does not let go. It holds both ends, for a long ti
 Five things that must be done. Who does each of them: the protein or the RNA?
 :::
 
-1. Put a letter at each line of @fig:cpr-check-who: P for the protein, R for the RNA.
+1. Put a letter into the field of each card of @fig:cpr-check-who: P for the protein, R for the RNA.
 2. You want to cut at another place. Which of the two must you change?
 3. The other place has no GG beside it. Does your change help?
 :::

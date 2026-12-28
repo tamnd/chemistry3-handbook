@@ -16,7 +16,7 @@ Three things in this pattern are odd, and it pays to say them slowly.
 
 - **The copies are equal.** A text of chance does not repeat a piece of this length. You will compute it in a moment.
 - **The distances are equal.** Between two copies there are always 32 letters. Copies that arose by accident would not keep a distance.
-- **The texts between are all different.** So whatever keeps the distance, it does not care about these letters. Or it cares about them very much.
+- **The texts between are all different.** So whatever keeps the distance, it does not care about these letters. Or it cares about each of them.
 
 There was a fourth thing. The two ends of a repeat fitted each other, as in @fig:cpr-repeats. Read the upper strand from its 5′ end, then read the lower strand from its own 5′ end: both begin with the same letters. We call such a text a palindrome, although it is one of a special kind. A word like "level" reads the same backwards on one line. Here you must change the line.
 
@@ -24,7 +24,7 @@ A strand with such a text folds back on itself, and this made trouble in 1987. T
 
 The authors put the pattern into the last part of their paper, though nobody understood it. Then they went on with their gene. Was this a weakness? No, it was good work. They kept a fact for which there was no place yet.
 
-In 1993 the same kind of pattern was found in an archaeon that lives in salt water. Later more and more genomes were read, and it turned up again and again, in many bacteria and in most archaea [@ishino2018; @wikipediacrispr2026]. A thing that occurs once may be an accident. A thing that occurs in such different living things must have a use, or a very good way to spread. It got a name.
+In 1993 the same kind of pattern was found in an archaeon that lives in salt water. Later more and more genomes were read, and it turned up again and again, in many bacteria and in most archaea [@ishino2018; @wikipediacrispr2026]. A thing that occurs once may be an accident. A thing that occurs in such different living things must have a use, or a good way to spread. It got a name.
 
 ::: definition def:cpr-crispr (CRISPR) {lean="none: a definition, with nothing to prove"}
 **CRISPR** stands for *clustered regularly interspaced short palindromic repeats*. It is a place in the DNA of many bacteria and archaea where one short text is repeated at equal distances, with a different short text between each two repeats.
