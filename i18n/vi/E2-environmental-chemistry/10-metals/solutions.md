@@ -67,7 +67,7 @@ reviewed_by: ""
 
 ::: solution exr:hgm-fill-the-ledger
 1. Đo được. Có người đã lấy máu và đếm số trẻ em.
-2. Tính ra. Đằng sau nó là các giả định rằng một điểm mất đi làm một cuộc đời thiệt bao nhiêu.
+2. Tính ra. Đằng sau nó là những giả định về việc một điểm mất đi làm một cuộc đời thiệt bao nhiêu.
 3. Đo được, là trung bình của năm năm.
 4. Còn tranh luận. Bản thân mối liên hệ thì không, nhưng hình dạng của đường ấy thì có.
 5. Tính ra từ một phần đã đo, từ số người, và từ nguy cơ của một nghiên cứu dài.
@@ -250,10 +250,10 @@ reviewed_by: ""
 :::
 
 ::: solution exr:hgm-bone
-1. Xương nhận $f B/\tau_B$ và cho $M/\tau_M$. Trạng thái dừng nghĩa là hai lượng ấy bằng nhau, nên $M/B = f\,\tau_M/\tau_B$. Mỗi chu kì bán huỷ bằng $\ln 2$ lần thời gian lưu, và thừa số này mất đi trong tỉ số.
+1. Xương nhận $f B/\tau_B$ và cho $M/\tau_M$. Trạng thái dừng nghĩa là hai lượng ấy bằng nhau, nên $M/B = f\,\tau_M/\tau_B$. Mỗi thời gian vơi một nửa bằng $\ln 2$ lần thời gian lưu, và thừa số này mất đi trong tỉ số.
 2. $f = (94/6) \times 34/4748 = 15{,}7/140 = 0{,}11$.
 3. Trong chín nguyên tử chì rời máu, chỉ một nguyên tử vào xương. Nhưng nó ở lại đó lâu gấp 140 lần. Vậy xương giữ gần hết, dù nó nhận ít. Chính thời gian làm đầy một kho chứa.
-4. Khi không nhận thêm chì, máu chỉ được $M/\tau_M$. Sau vài tháng, nó đứng ở chỗ mà lượng mất đi bằng lượng ấy: $B = M\,\tau_B/\tau_M$. Khi $M$ hầu như chưa thay đổi thì, theo câu 1, giá trị này bằng $f$ lần $B$ cũ. Rồi $M$ giảm chậm, với chu kì bán huỷ tính bằng năm, và máu đi xuống cùng với nó.
+4. Khi không nhận thêm chì, máu chỉ được $M/\tau_M$. Sau vài tháng, nó đứng ở chỗ mà lượng mất đi bằng lượng ấy: $B = M\,\tau_B/\tau_M$. Khi $M$ hầu như chưa thay đổi thì, theo câu 1, giá trị này bằng $f$ lần $B$ cũ. Rồi $M$ giảm chậm, với thời gian vơi một nửa tính bằng năm, và máu đi xuống cùng với nó.
 5. "Có thể là như vậy, và ta nên hỏi. Nhưng một phần chín là lượng mà xương tự trả lại, nên giá trị ấy không phải là bằng chứng." Một bác sĩ sẽ xem những lần thử *tiếp theo*. Nếu chúng cứ giảm chậm thì nguồn ở bên trong. Nếu chúng tăng thì phải có người đi tìm một nguồn ở bên ngoài.
 :::
 
