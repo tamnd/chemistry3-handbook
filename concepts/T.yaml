@@ -1260,7 +1260,7 @@
     vi: thiết bị phản ứng vi phân
   forms:
     en: [differential reactors]
-  home: T6/02-rate-from-data
+  home: T6/02-rate-from-data/03-the-short-step
   prerequisites: [plug-flow-reactor, initial-rate]
 - id: tanks-in-series
   term:
@@ -1314,7 +1314,7 @@
     vi: phân bố thời gian lưu
   forms:
     en: [residence time distributions]
-  home: T6/07-residence-time
+  home: T6/07-residence-time/02-ask-with-colour
   prerequisites: [residence-time, space-time]
 - id: tracer-experiment
   term:
@@ -1322,7 +1322,7 @@
     vi: thí nghiệm chất chỉ thị dòng
   forms:
     en: [tracer experiments]
-  home: T6/07-residence-time
+  home: T6/07-residence-time/02-ask-with-colour
   prerequisites: [residence-time-distribution]
 - id: dead-zone
   term:
@@ -1330,7 +1330,7 @@
     vi: vùng chết
   forms:
     en: [dead zones]
-  home: T6/07-residence-time
+  home: T6/07-residence-time/05-short-cuts-and-dead-corners
   prerequisites: [residence-time-distribution]
 - id: axial-dispersion
   term:
@@ -1374,7 +1374,7 @@
     vi: giới hạn do truyền khối
   forms:
     en: [transport limitations]
-  home: T6/10-outside-a-pellet
+  home: T6/10-outside-a-pellet/03-film-pore-and-reaction
   prerequisites: [effectiveness-factor, mass-transfer-coefficient]
 - id: hot-spot
   term:

@@ -20,7 +20,7 @@ The lab takes about half an hour. Take ten things from this list, no others: a d
 - *High shelves and closed cupboards* are for an adult. Nobody climbs on a chair.
 - **No child under six years and no pet** is in the room. A bag can cover a mouth and a nose.
 - *Afterwards* each thing goes back to its place, and you wash your hands. There is nothing to throw away.
-- *If somebody has swallowed something that is not food, or cannot breathe,* call for help at once. Emergency number: ______ Poison centre: ______
+- **If something goes wrong:** call the emergency number at once when somebody chokes, cannot breathe, has a seizure or cannot be awakened. Call the poison centre when somebody has swallowed something or has it in an eye, and do not make the person vomit [@poisoncontrolfirstaid2026]. Emergency number: ______ Poison centre: ______
 
 :::
 

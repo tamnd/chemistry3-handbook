@@ -34,7 +34,7 @@ Heinrich Friedrich Weber had measured the heat of diamond from −51 °C to 985 
 ::: example ex:qui-diamond (Four of the twelve)
 Take $\theta_\mathrm{E}$ = 1300 K. At 306.4 K
 $$ x = \frac{\qty{1300}{K}}{\qty{306.4}{K}} = \qty{4.243}{}, \qquad \mathrm{e}^x = \qty{69.6}{}, $$
-$$ C_V = \qty{24.94}{J/(mol.K)}\times\frac{4.243^2\times69.6}{68.6^2} = \qty{6.64}{J/(mol.K)}. $$
+$$ C_V = \qty{24.94}{J/(mol.K)}\times\frac{\qty{4.243}{}^2\times\qty{69.6}{}}{\qty{68.6}{}^2} = \qty{6.64}{J/(mol.K)}. $$
 Weber measured 6.62. Do three more in the same way:
 
 | $T$ in K | $x$ | from one step, J/(K mol) | measured, J/(K mol) |

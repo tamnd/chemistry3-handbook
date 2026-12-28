@@ -9,7 +9,7 @@ Three people measure the same soap solution. One of them measures the pull of th
 Take a glass of clean water and add our guide, sodium dodecyl sulfate, in small portions. Where does the first molecule go? Its tail costs the water something wherever it is, except at the top. There it can stick out into the air. So the first ones go up (@fig:mcl-where-first).
 
 ::: figure fig:mcl-where-first {fig=p8-08-where-they-go-first width=1}
-Three amounts of soap in water. Little: most of it is at the surface. More: the surface is nearly full, and some molecules are single in the water. Still more: the surface takes no more, and balls form in the water.
+Three amounts of soap in water. Little: the surface begins to fill, and all molecules in the water are single. More: the surface is nearly full. Still more: the surface takes no more, and balls form in the water.
 :::
 
 The pull of the surface falls with each portion, from 72 to about 40 mN/m (@sec:soa-surface). *This* is the part of the soap's work that you see at the sink: water that spreads on a plate, and an edge of fat that lets go. And it is over *before* the first ball exists. Remember it, because many people believe the opposite (@mis:mcl-below).

@@ -59,4 +59,4 @@ Write down one answer, and one reason. @sec:tar-land-for-jeans has the solution.
 
 ## The way through
 
-@sec:tar-light opens the retort and sorts what comes out. @sec:tar-sum follows a plan that was right on paper and could not work. @sec:tar-six-things takes six things away, one after the other. @sec:tar-field-in-numbers goes to the fields that lost. @sec:tar-bargain reads a patent and a learning curve, and @sec:tar-skin makes a flask ten thousand times larger. All later chapters use the box that you meet there, "One tonne of ...".
+@sec:tar-light opens the retort and sorts what comes out. @sec:tar-sum follows a plan that was right on paper and could not work. @sec:tar-six-things takes six things away, one after the other. @sec:tar-field-in-numbers goes to the fields that lost. @sec:tar-bargain reads a patent and a learning curve, and @sec:tar-skin makes a flask ten thousand times larger. Most of the later chapters use the box that you meet there, "One tonne of ...".

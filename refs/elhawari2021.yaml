@@ -14,3 +14,4 @@ open: true
 note: "Table 1, the method and the uncertainties were read in the open copy (PMC8244054). CC BY 4.0."
 uses:
   E3/13: "The isotope values of 33 honeys and of their protein, and how the share of a second sugar is computed."
+  E3/00: "The credit page: the data of a figure."
