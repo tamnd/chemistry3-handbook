@@ -6,6 +6,7 @@ year: 2026
 url: https://en.wikipedia.org/wiki/Lux
 accessed: 2026-12-24
 open: true
-note: "500 lux in a home kitchen, and what a lux is."
+note: "500 lux in a home kitchen, what a lux is, and the light on the ground at night."
 uses:
   A3/01: "The light on a page in a kitchen."
+  P9/09: "The light on the ground on a clear night without a moon."
