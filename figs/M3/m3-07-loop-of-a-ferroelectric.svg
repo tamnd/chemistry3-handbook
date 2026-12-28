@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.67pt" viewBox="0 0 378.1 212.67">
 <!-- figure m3-07-loop-of-a-ferroelectric from figs/M3/m3-07-choose.py, function loops; fig:fie-loop -->
-<metadata id="m3-figure">{"name": "m3-07-loop-of-a-ferroelectric", "source": "figs/M3/m3-07-choose.py", "function": "loops", "labels": ["fig:fie-loop"], "sha256": "b85b0baa4e06427b9803407e5761db878c0e6ff611fc6af33b35faeda6e50bde", "kind": "graph", "alt": "A closed loop of polarization against field. On the way down from a strong field the polarization at zero field is still large; it reaches zero at a field the other way. The way up is the same turned round. At both ends the loop is flat."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-loop-of-a-ferroelectric", "source": "figs/M3/m3-07-choose.py", "function": "loops", "labels": ["fig:fie-loop"], "sha256": "f36b03e01484a9b7de75ed4cf7cba33930afc34ba3dda3315ee0025060661e67", "kind": "graph", "alt": "A closed loop of polarization against field. On the way down from a strong field the polarization at zero field is still large; it reaches zero at a field the other way. The way up is the same turned round. At both ends the loop is flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,20 +96,20 @@
 <use xlink:href="#glyph-0-3" x="341.828" y="118.82"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="194.96" y="20.238"/>
+<use xlink:href="#glyph-0-4" x="136.62" y="25.639"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="199.665" y="20.238"/>
-<use xlink:href="#glyph-0-2" x="204.173" y="20.238"/>
-<use xlink:href="#glyph-0-6" x="206.535" y="20.238"/>
-<use xlink:href="#glyph-0-7" x="210.623" y="20.238"/>
-<use xlink:href="#glyph-0-8" x="213.95" y="20.238"/>
-<use xlink:href="#glyph-0-9" x="216.374" y="20.238"/>
-<use xlink:href="#glyph-0-6" x="220.167" y="20.238"/>
-<use xlink:href="#glyph-0-10" x="224.255" y="20.238"/>
-<use xlink:href="#glyph-0-8" x="227.082" y="20.238"/>
-<use xlink:href="#glyph-0-5" x="229.506" y="20.238"/>
-<use xlink:href="#glyph-0-11" x="234.014" y="20.238"/>
+<use xlink:href="#glyph-0-5" x="141.326" y="25.639"/>
+<use xlink:href="#glyph-0-2" x="145.834" y="25.639"/>
+<use xlink:href="#glyph-0-6" x="148.195" y="25.639"/>
+<use xlink:href="#glyph-0-7" x="152.283" y="25.639"/>
+<use xlink:href="#glyph-0-8" x="155.611" y="25.639"/>
+<use xlink:href="#glyph-0-9" x="158.035" y="25.639"/>
+<use xlink:href="#glyph-0-6" x="161.828" y="25.639"/>
+<use xlink:href="#glyph-0-10" x="165.916" y="25.639"/>
+<use xlink:href="#glyph-0-8" x="168.742" y="25.639"/>
+<use xlink:href="#glyph-0-5" x="171.166" y="25.639"/>
+<use xlink:href="#glyph-0-11" x="175.675" y="25.639"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="196.346" y="59.999"/>

@@ -33,10 +33,10 @@ def breaks(c):
         plate(c, x0, x1, y1 + 0.12, 0.24)
         plate(c, x0, x1, y0 - 0.12, 0.24)
         words(c, x0 + 0.2, y1 + 0.5, "+", gap=0)
-        words(c, x0 + 0.2, y0 - 0.5, "−", gap=0)
+        words(c, x0 + 0.2, y0 - 0.45, "−", gap=0)
         fault = soft([(x - 0.3, 2.35), (x + 0.05, 2.2), (x + 0.35, 2.4), (x + 0.2, 2.65), (x - 0.15, 2.7)], closed=True)
         c.path(fault, closed=True, color=LINE, width=1.0, fill="#ffffff", layer=MAIN)
-        words(c, x, 0.75, w, gap=0)
+        words(c, x, 0.55, w, gap=0)
         if i == 0:
             for dx, dy in ((-0.05, 0.0), (0.28, 0.42)):
                 charge(c, x + dx, 2.5 + dy, -1, 0.13)

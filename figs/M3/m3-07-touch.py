@@ -24,10 +24,11 @@ def steals(c):
             finger(c, x + 0.05, y1 + 0.03, wide=1.7, tall=2.9, lean=0.25)
             words(c, x + 1.35, 4.9, ["finger"], pos="right", gap=0)
         for k in range(5):
-            a, b, top = x - 0.55 - 0.3 * k, x + 0.55 + 0.3 * k, 0.45 + 0.78 * k
+            a, b, top = x - 0.55 - 0.3 * k, x + 0.55 + 0.3 * k, 0.9 if on and k == 1 else 0.45 + 0.78 * k
             if on and k >= 2:
-                e = (x - 0.55 + 0.24 * (k - 2) - 0.1, y1 + 0.42 - 0.13 * (k - 2))
-                c.path(soft([(a, ys + 0.12), (a, y1 - 0.25), e]), color=PULL, width=1.3, arrow="->", layer=LABEL)
+                w = math.radians(284 - 23 * k)                     # the place on the skin, higher for a line from farther out
+                e = (x + 0.05 + 0.88 * math.cos(w), y1 + 0.03 + 0.765 * (1 + math.sin(w)))
+                c.path(soft([(a, ys + 0.12), (a, e[1] - 0.75), (a + 0.12, e[1] - 0.3), e]), color=PULL, width=1.3, arrow="->", layer=LABEL)
             else:
                 n = 30
                 pts = [(x - (x - a) * math.cos(math.pi * i / n), ys + 0.12 + top * math.sin(math.pi * i / n) ** 0.8) for i in range(n + 1)]
@@ -62,11 +63,11 @@ def five(c):
     glass(c, 2.6, 13.1, y - 0.3, y)
     rows = (("does it conduct?", ("yes", "no", "yes", "yes", "yes")), ("joined to some-", ("yes", "no", "yes", "yes", "no")), ("is it felt?", ("yes", "no", "yes", "less", "hardly")))
     for k, (w, answers) in enumerate(rows):
-        yy = 2.05 - 0.72 * k
+        yy = (2.1, 1.36, 0.61)[k]
         words(c, 0.2, yy, ["joined to some-", "thing large?"] if k == 1 else w, pos="right", gap=0, line=0.36)
         for i, a in enumerate(answers):
             words(c, 3.65 + 2.1 * i, yy, a, colour=RIGHT if a == "yes" else WRONG if a == "no" else "ink", gap=0)
-    for yy in (2.42, 1.69, 0.97):
+    for yy in (2.42, 1.79, 0.93):
         c.segment((0.2, yy), (13.1, yy), color="light", width=0.8)
     for i, w in enumerate((["finger"], ["wooden end", "of a pencil"], ["pen with a con-", "ducting tip"], ["finger behind", "thin cloth"], ["foil that", "nobody touches"])):
         x = 3.65 + 2.1 * i

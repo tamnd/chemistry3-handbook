@@ -157,7 +157,7 @@ def loops(c):
     page(c, FULL, 3.0)
     at = loop(c, (1.3, 0.75, 12.1, 6.7))
     words(c, 12.5, at(0, 0)[1] - 0.32, "field", pos="left", gap=0)
-    words(c, at(0, 0)[0] + 0.2, 7.05, "polarization", pos="right", gap=0)
+    words(c, at(0, 0)[0] - 0.2, 6.85, "polarization", pos="left", gap=0)
     for u, sd, w, dx, dy, pos in ((0, 1, ["what stays", "at zero field"], 0.25, -0.62, "right"), (0, -1, ["what stays", "at zero field"], -0.25, 0.62, "left")):
         p = at(u, branch(u, sd))
         dot(c, *p, LINE, 0.11)
