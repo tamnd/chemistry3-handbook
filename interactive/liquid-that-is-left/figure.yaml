@@ -8,7 +8,7 @@ inputs:
     step: 0.5
     start: -12
   - key: sugar
-    label: {en: "Sucrose in 62 g of water, g", vi: "Đường mía trong 62 g nước, g"}
+    label: {en: "Sucrose in 62 g of water, g", vi: "Sucrose trong 62 g nước, g"}
     min: 5
     max: 40
     step: 1
@@ -19,24 +19,24 @@ readout:
     unit: "g"
     digits: 1
   - key: ice
-    label: {en: "Ice", vi: "Đá"}
+    label: {en: "Ice", vi: "Nước đá"}
     unit: "g"
     digits: 1
   - key: begin
-    label: {en: "The first ice comes at", vi: "Đá bắt đầu có ở"}
+    label: {en: "The first ice comes at", vi: "Nước đá bắt đầu có ở"}
     unit: "°C"
     digits: 2
   - key: share
-    label: {en: "Sugar in the syrup", vi: "Đường trong xi-rô"}
+    label: {en: "Sugar in the syrup", vi: "Đường trong si-rô"}
     unit: "%"
     digits: 0
 say:
   none:
     en: "No ice yet. All of the water is liquid."
-    vi: "Chưa có đá. Toàn bộ nước còn lỏng."
+    vi: "Chưa có nước đá. Toàn bộ nước còn lỏng."
   some:
     en: "Ice and a syrup, side by side."
-    vi: "Đá và xi-rô, nằm cạnh nhau."
+    vi: "Nước đá và si-rô, nằm cạnh nhau."
 checks:
   - in: {temp: -12, sugar: 20}
     out: {liquid: 9.05638329, ice: 52.94361671, begin: -1.752848379, share: 68.831691132, say: some}
