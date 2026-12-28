@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.65pt" height="152.86pt" viewBox="0 0 298.65 152.86">
 <!-- figure f3-04-known-volume-check from figs/F3/f3-04-known-volume-check.py, function known_volume_check; fig:tru-known-volume-check -->
-<metadata id="m3-figure">{"name": "f3-04-known-volume-check", "source": "figs/F3/f3-04-known-volume-check.py", "function": "known_volume_check", "labels": ["fig:tru-known-volume-check"], "sha256": "ca0e06328e1184d6f4e7dc33a2b391494f02e118c91118cb9fae8e2d09179b45", "kind": "graph", "sidecar": "d3b3d0572d2eae999a3f8d64f36c1a21af7e7858f489e148449f1c23fb9141e7", "alt": "Three points with bars on a graph of display minus expected display against the expected display. At 9.97 grams the deviation is 0.13, at 19.94 grams 0.36, and at 49.85 grams 0.85. A line through zero with a slope of 1.5 percent passes near all three."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-known-volume-check", "source": "figs/F3/f3-04-known-volume-check.py", "function": "known_volume_check", "labels": ["fig:tru-known-volume-check"], "sha256": "b8713ec438fa42d5e191b269f8be5f88a994004cd366c03ad0eeb81f1a65af62", "kind": "graph", "sidecar": "58bb00de1ab8dd19268770b4ff66e36c8c50f5a5cf379abd02c922b966ecbb67", "alt": "Three points with bars on a graph of display minus expected display against the expected display. At 9.97 grams the deviation is 0.13, at 19.94 grams 0.36, and at 49.86 grams 0.84. A line through zero with a slope of 1.5 percent passes near all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,12 +131,12 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="1.096" stroke="#b3471b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 22.34 -111.15 L 296.59 -48.64 " transform="matrix(0.999, 0, 0, -0.999, -5.377, 1.572)"/>
 </g>
-<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 72.97 -108.83 L 72.97 -93.4 " transform="matrix(0.999, 0, 0, -0.999, -5.377, 1.572)"/>
-<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 123.62 -94.28 L 123.62 -72.45 " transform="matrix(0.999, 0, 0, -0.999, -5.377, 1.572)"/>
-<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 275.53 -62.82 L 275.53 -28.29 " transform="matrix(0.999, 0, 0, -0.999, -5.377, 1.572)"/>
-<path fill="#4c7391" d="M 70.39 102.57 C 70.39 100.97 69.1 99.68 67.5 99.68 C 65.91 99.68 64.62 100.97 64.62 102.57 C 64.62 104.16 65.91 105.45 67.5 105.45 C 69.1 105.45 70.39 104.16 70.39 102.57 Z M 70.39 102.57 "/>
-<path fill="#4c7391" d="M 120.98 84.84 C 120.98 83.25 119.69 81.96 118.1 81.96 C 116.5 81.96 115.21 83.25 115.21 84.84 C 115.21 86.44 116.5 87.73 118.1 87.73 C 119.69 87.73 120.98 86.44 120.98 84.84 Z M 120.98 84.84 "/>
-<path fill="#4c7391" d="M 272.72 47.07 C 272.72 45.48 271.43 44.19 269.83 44.19 C 268.24 44.19 266.95 45.48 266.95 47.07 C 266.95 48.66 268.24 49.96 269.83 49.96 C 271.43 49.96 272.72 48.66 272.72 47.07 Z M 272.72 47.07 "/>
+<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 72.99 -108.99 L 72.99 -93.55 " transform="matrix(0.999, 0, 0, -0.999, -5.377, 1.572)"/>
+<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 123.62 -94.59 L 123.62 -72.77 " transform="matrix(0.999, 0, 0, -0.999, -5.377, 1.572)"/>
+<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 275.59 -63.58 L 275.59 -29.06 " transform="matrix(0.999, 0, 0, -0.999, -5.377, 1.572)"/>
+<path fill="#4c7391" d="M 70.42 102.71 C 70.42 101.11 69.12 99.82 67.53 99.82 C 65.94 99.82 64.64 101.11 64.64 102.71 C 64.64 104.3 65.94 105.59 67.53 105.59 C 69.12 105.59 70.42 104.3 70.42 102.71 Z M 70.42 102.71 "/>
+<path fill="#4c7391" d="M 120.98 85.15 C 120.98 83.56 119.69 82.27 118.1 82.27 C 116.5 82.27 115.21 83.56 115.21 85.15 C 115.21 86.75 116.5 88.04 118.1 88.04 C 119.69 88.04 120.98 86.75 120.98 85.15 Z M 120.98 85.15 "/>
+<path fill="#4c7391" d="M 272.77 47.84 C 272.77 46.24 271.48 44.95 269.89 44.95 C 268.29 44.95 267 46.24 267 47.84 C 267 49.43 268.29 50.72 269.89 50.72 C 271.48 50.72 272.77 49.43 272.77 47.84 Z M 272.77 47.84 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="15.083" y="129.415"/>
 </g>
