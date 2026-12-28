@@ -1,0 +1,11 @@
+key: handbooksylvite
+type: web
+title: "Sylvite (Handbook of Mineralogy)"
+publisher: Mineral Data Publishing and the Mineralogical Society of America
+year: 2005
+url: https://www.handbookofmineralogy.org/pdfs/sylvite.pdf
+accessed: 2026-12-28
+open: true
+note: "The measured density is 1.993, with an error of 0.005. All densities are in g/cm3."
+uses:
+  M2/01: "The measured density, to compare with the one of the cell."

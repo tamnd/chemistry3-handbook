@@ -1,0 +1,49 @@
+# T6, chapter 1. Two areas under the curve c0/r = (1-X)^(-n), in units of its value at the start. X is given in percent.
+# Tank: X (1-X)^(-n). Tube: ln(1/(1-X)) for n = 1, else (1-(1-X)^(1-n))/(1-n). The still picture is figs/T6/t6-01-two-areas.
+inputs:
+  - key: x
+    label: {en: "Conversion in percent", vi: "Độ chuyển hóa, %"}
+    min: 5
+    max: 95
+    step: 5
+    start: 80
+  - key: n
+    label: {en: "Order", vi: "Bậc"}
+    min: 0
+    max: 2
+    step: 0.5
+    start: 1
+readout:
+  - key: tank
+    label: {en: "Tank", vi: "Bình khuấy"}
+    digits: 2
+  - key: tube
+    label: {en: "Tube", vi: "Ống"}
+    digits: 2
+  - key: ratio
+    label: {en: "Tank divided by tube", vi: "Bình chia cho ống"}
+    digits: 1
+say:
+  same:
+    en: "Order zero: the curve is level, and both areas are the same."
+    vi: "Bậc không: đường nằm ngang, và hai diện tích bằng nhau."
+  near:
+    en: "The two vessels are close to each other. Other things decide."
+    vi: "Hai thiết bị gần bằng nhau. Những điều khác sẽ quyết định."
+  more:
+    en: "The tank pays for the part of the block above the curve."
+    vi: "Bình khuấy phải trả cho phần khối nằm trên đường cong."
+  far:
+    en: "The tank is five times as large as the tube, or more. The end of the curve is steep."
+    vi: "Bình khuấy lớn gấp năm lần ống, hoặc hơn. Cuối đường cong rất dốc."
+checks:
+  - in: {x: 80, n: 1}
+    out: {tank: 4.000000000000001, tube: 1.6094379124341005, ratio: 2.4853397382384474, say: more}
+  - in: {x: 80, n: 0}
+    out: {tank: 0.8, tube: 0.8, ratio: 1.0, say: same}
+  - in: {x: 90, n: 2}
+    out: {tank: 90.00000000000004, tube: 9.000000000000002, ratio: 10.000000000000004, say: far}
+  - in: {x: 50, n: 1}
+    out: {tank: 1.0, tube: 0.6931471805599453, ratio: 1.4426950408889634, say: near}
+  - in: {x: 60, n: 0.5}
+    out: {tank: 0.9486832980505137, tube: 0.7350889359326482, ratio: 1.2905694150420948, say: near}

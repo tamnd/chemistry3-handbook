@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t3-09-known-and-not-known from figs/T3/t3-09-known-and-not-known.py, function known; fig:dlt-known-and-not-known -->
-<metadata id="m3-figure">{"name": "t3-09-known-and-not-known", "source": "figs/T3/t3-09-known-and-not-known.py", "function": "known", "labels": ["fig:dlt-known-and-not-known"], "sha256": "0772925ec65e4783d6c9bb646822bc3e55d23dfcf1a09e6054856e5b9d688ed6", "kind": "drawing", "alt": "A single wide bar standing for 9912 environmental chemicals. About a quarter on the left has high-quality studies of its harm, a middle part has some information, and about a third on the right has little or none in any public source. Most substances have no full account of their harm."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-known-and-not-known", "source": "figs/T3/t3-09-known-and-not-known.py", "function": "known", "labels": ["fig:dlt-known-and-not-known"], "sha256": "086626f0b9dbddff82f7e11be03a7d78597848631aacb0a0cc11a9c6bd8ea575", "kind": "drawing", "alt": "A single wide bar standing for 9912 environmental chemicals. About a quarter on the left has high-quality studies of its harm, a middle part has some information, and about a third on the right has none in any public source. Most substances have no full account of their harm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,22 +181,10 @@
 <use xlink:href="#glyph-0-13" x="198.01" y="133.006"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-11" x="263.367" y="127.633"/>
-<use xlink:href="#glyph-0-9" x="265.729" y="127.633"/>
-<use xlink:href="#glyph-0-14" x="268.152" y="127.633"/>
-<use xlink:href="#glyph-0-14" x="270.979" y="127.633"/>
-<use xlink:href="#glyph-0-11" x="273.805" y="127.633"/>
-<use xlink:href="#glyph-0-7" x="276.167" y="127.633"/>
-</g>
-<g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="282.401" y="127.633"/>
-<use xlink:href="#glyph-0-16" x="286.909" y="127.633"/>
-</g>
-<g fill="#6b7280">
-<use xlink:href="#glyph-0-13" x="292.472" y="127.633"/>
-<use xlink:href="#glyph-0-0" x="297.32" y="127.633"/>
-<use xlink:href="#glyph-0-13" x="301.828" y="127.633"/>
-<use xlink:href="#glyph-0-7" x="306.676" y="127.633"/>
+<use xlink:href="#glyph-0-13" x="277.92" y="127.633"/>
+<use xlink:href="#glyph-0-0" x="282.768" y="127.633"/>
+<use xlink:href="#glyph-0-13" x="287.276" y="127.633"/>
+<use xlink:href="#glyph-0-7" x="292.123" y="127.633"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-5" x="151.258" y="172.113"/>

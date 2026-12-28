@@ -1,0 +1,12 @@
+key: maxwell1911
+type: web
+authors: [James Clerk Maxwell, Lord Rayleigh]
+title: "Capillary Action, in Encyclopaedia Britannica, 11th edition, volume 5"
+publisher: Wikisource
+year: 1911
+url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Capillary_Action
+accessed: 2026-12-28
+open: true
+note: "The article of Maxwell with the additions of Rayleigh in square brackets. Read in part: the history with Plateau and his ball of oil, the soap film with a sliding strip, the law of Tate with Rayleigh's table for drops from tubes of many sizes, Quincke's table of tensions at 20 °C, the lens of oil on water, and Rayleigh's values for clean water and for water with olive oil or sodium oleate. The tensions of Quincke are higher than those of today, for water by about a tenth."
+uses:
+  P8/01: "Plateau's ball, Tate's law with the table of Rayleigh, and the tensions of old measurements for the edge of two liquids."

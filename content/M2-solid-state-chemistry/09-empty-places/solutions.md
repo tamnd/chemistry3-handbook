@@ -21,7 +21,7 @@ title: Answers and Solutions
 1. A, for its line is steeper. The slope on this paper is $-\Delta H_\mathrm{S}/2R$, apart from a factor for the logarithm.
 2. At 900 K it is A, and at 600 K it is B. The lines cross at 800 K. The salt with the more expensive pair can well have more faults in the heat, when its pair also has more entropy.
 3. The shares are $3 \times 10^{-4}$ and $3 \times 10^{-10}$, and so the ratio is $10^6$. From @eq:vac-share $\ln 10^6 = \frac{\Delta H}{2k_\mathrm{B}}\left(\frac{1}{500} - \frac{1}{1000}\right)$, and $\Delta H = 2 \times 8.617 \times 10^{-5} \times 13.8/0.001 = \qty{2.4}{eV}$.
-4. Something in between. An empty place can vanish only if an ion walks into it from the surface, or if two empty places meet somewhere where the crystal can close. This takes time, and in the cold the ions hardly walk any more. So a part of the vacancies of the heat stays in the crystal.
+4. Something in between. An empty place inside a grain can vanish only when it has walked to the surface, to a border or to the end of a layer, where the crystal can close. This takes time, and in the cold the ions hardly walk any more. So a part of the vacancies of the heat stays in the crystal.
 :::
 
 ::: answer chk:vac-which-defect
@@ -87,7 +87,7 @@ $2.8 \times 10^{18}$; 4.7 µmol; 0.95 J; no.
 1. The share is $4.66 \times 10^{-6}$ (@ex:vac-table), and times $6.022 \times 10^{23}$ this is $2.8 \times 10^{18}$.
 2. $4.66 \times 10^{-6}$ mol, or 4.7 µmol.
 3. $4.66 \times 10^{-6} \times \qty{205000}{J} = \qty{0.95}{J}$. This is the same tiny share of the 205 kJ.
-4. No. All the faults together hold as much as fifty times less than one kelvin does. And when the salt cools by one kelvin, only about two percent of the faults vanish, with 0.02 J.
+4. No. All the faults together hold about 1 J, and one kelvin of cooling takes away fifty times as much. And when the salt cools by one kelvin, only about two percent of the faults vanish, with 0.02 J.
 :::
 
 ## Two ideas at once
@@ -126,7 +126,7 @@ See the solution; about 10.4 and 0.39 in a million; it does not change.
 :::
 
 ::: answer exr:vac-density-strontium
-1.992; 1.993; 2.003 g/cm³; yes, but only just for sure against the pure crystal.
+1.992; 1.993; 2.003 g/cm³; yes, but it does not tell the empty places from a pure crystal.
 :::
 
 ::: solution exr:vac-density-strontium

@@ -1,0 +1,16 @@
+key: kim2016
+type: article
+authors: [Hae-Lim Kim, Mi-Kyung Suk, Hye-Sook Park, Gyu-Won Lee, Jeong-Seok Ko]
+title: "Dual-polarization radar rainfall estimation in Korea according to raindrop shapes obtained by using a 2-D video disdrometer"
+journal: Atmospheric Measurement Techniques
+volume: 9
+number: 8
+pages: "3863-3878"
+year: 2016
+doi: 10.5194/amt-9-3863-2016
+url: https://amt.copernicus.org/articles/9/3863/2016/
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 3.0. Equation 4 gives the mean height of a falling raindrop, divided by its width, for drops from 0.5 to 7 mm, from pictures of rain in Korea."
+uses:
+  P8/01: "The shape of falling raindrops of 1, 3 and 6 mm."
