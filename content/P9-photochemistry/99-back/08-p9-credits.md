@@ -36,7 +36,7 @@ Where a source has an open licence, the folder names it. From the other papers w
 
 Each chapter ends with its own notes, where a claim or a story has its source, and with the list of the works that it cites. For many of the wrong ideas in the boxes we found no study with learners. They are our own guess, and the notes say so.
 
-The labs were written at a desk, and the volume says nowhere that somebody has done them. Two of them need daylight and days, and their times are estimates.
+The labs were written at a desk, and the volume says nowhere that somebody has done them. Three of them need daylight and days, and their times are estimates.
 
 ## Where to go next {#sec:p9-next}
 
@@ -54,4 +54,4 @@ Not all the volumes behind these doors are written yet. The plan of the series i
 - *How thin can a line be?* Volume T27 continues the noise of Chapter 13 in the chip factory.
 - *How does one put a glowing mark on one molecule in a cell?* Volume B4.
 
-Or go to a window. There is a newspaper, a leaf, a curtain, perhaps a plastic chair outside, and your own eye that sees them. You can now say of each one where the photon went. Of the hundred that fell on it in the time of this sentence, most became heat, and this is no failure of the world. It is what makes the few others worth counting.
+Or go to a window. There is a newspaper, a leaf, a curtain, perhaps a plastic chair outside, and your own eye that sees them. You can now say of each one where the photon went. Of each hundred that it took, most became heat, and this is no failure of the world. It is what makes the few others worth counting.

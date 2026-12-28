@@ -6,7 +6,7 @@ Each line has the plain meaning of a word and the place that explains it. The wo
 
 Three words of daily talk have one job each in this volume. The *glow* is quick light and ends with the lamp. The *afterglow* is late light and goes on. A *star* is an excited molecule, and on paper it is the small star behind the formula.
 
-## Counting photons {#sec:p9-words}
+## Counting photons
 
 | Word | Its meaning | Read | In Vietnamese |
 | :---------------- | :---------------------------------- | :------------- | :----------------- |

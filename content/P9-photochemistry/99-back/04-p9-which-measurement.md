@@ -4,7 +4,7 @@ title: Which measurement answers?
 
 Light leaves many traces, and each one answers its own question. This page has thirteen questions about a molecule in the light. Read the last column twice, since most quarrels in the chapters came from there.
 
-## Question, measurement, limit {#sec:p9-which-measurement}
+## Question, measurement, limit
 
 | What you want to know | What to measure | What it cannot say |
 | :-------------------------- | :--------------------------- | :---------------------------------------- |

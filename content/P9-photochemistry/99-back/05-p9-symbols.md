@@ -2,7 +2,7 @@
 title: Symbols
 ---
 
-## The list {#sec:p9-symbols}
+## The list
 
 The quantities of this volume, with their SI units and the chapter where they come in. The chapters mostly use handier units: nanometres for a colour, kJ/mol for the energy of a mole, nanoseconds for a lifetime, and L/(mol cm) for the strength of a dye.
 

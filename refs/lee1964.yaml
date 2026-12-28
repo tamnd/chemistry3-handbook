@@ -11,4 +11,5 @@ doi: "10.1063/1.1725147"
 open: false
 note: "Read as an abstract only."
 uses:
+  P9/99: "Numbers in the tables at the end."
   P9/05: "The yield of the ferrioxalate counter near 254 nm and at 365.6 nm against a detector for warmth."
