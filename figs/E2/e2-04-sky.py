@@ -27,7 +27,7 @@ from chb.figlib import MARK, photo
 
 COLOURS = "real"
 COLD = "#1D4ED8"
-MONTHS = "JFMAMJJASOND"
+MONTHS = ["J", "F", "M", "A", "M{}", "J{}", "J{}{}", "A{}", "S", "O", "N", "D"]      # the empty braces tell equal letters apart for the translations
 
 
 def column(path, key):

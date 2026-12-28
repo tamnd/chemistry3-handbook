@@ -166,7 +166,8 @@ def check(c):
 def breath(c):
     page(c, FULL, 3.3)
     p = Plot(c, (1.4, 1.2, 12.9, 7.5), (0.5, 18.5), (-6, 6.6))
-    months = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D", "J", "F", "M", "A", "M", "J"]
+    months = ["J", "F", "M", "A", "M{}", "J{}", "J{}{}", "A{}", "S", "O", "N", "D"]      # the empty braces tell equal letters apart for the translations
+    months += months[:6]
     p.axes(range(1, 19), range(-6, 7, 2), "", "difference from the mean of the year, ppm", fx=lambda v: months[round(v) - 1], zero=True)
     p.room(12.5, 18.5, GREY, 0.88)
     words(c, p.at(15.5, 0)[0], 0.42, "the same months again", GREY, size=FINE)
