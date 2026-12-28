@@ -26,7 +26,7 @@ Now to your prediction. Twenty pairs, one of them wrong, in the middle. In 0.05 
 
 The wrong pair makes the enthalpy less negative and the entropy too. For a quick answer put the whole price at $T_\mathrm{m}$ into the formula. The condition for melting was that a sum is zero, and now $\Delta\Delta G$ must be paid by a lower temperature. Each degree is worth $\Delta S$, with the term of the strands, 1955 J/(mol K):
 
-$$ \Delta T_\mathrm{m} \approx -\frac{\Delta\Delta G}{|\Delta S|} = -\frac{10{,}500}{1955} = -5.4\ \text{K} . $$ {#eq:dhm-tm-shift}
+$$ \Delta T_\mathrm{m} \approx -\frac{\Delta\Delta G}{|\Delta S|} = -\frac{\qty{10500}{}}{1955} = -\qty{5.4}{}\ \text{K} . $$ {#eq:dhm-tm-shift}
 
 With 8 kJ/mol it is −4.1 degrees, and with 24 it is −12.3. So the best of the four answers is *about 5 degrees*. If you wrote 1, you may have thought that one of twenty is little. If you wrote 50, you may have thought that a wrong pair cuts the helix in two. It does neither. But 5 degrees are enough to see it. In a longer helix the same mistake makes less difference, for there are more right pairs to share the bill.
 
