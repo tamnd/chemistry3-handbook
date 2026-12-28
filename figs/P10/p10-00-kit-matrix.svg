@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.73pt" height="104.47pt" viewBox="0 0 367.73 104.47">
-<!-- figure p10-00-kit-matrix from figs/P10/p10-00-kit-matrix.py, function views; no label -->
-<metadata id="m3-figure">{"name": "p10-00-kit-matrix", "source": "figs/P10/p10-00-kit-matrix.py", "function": "views", "labels": [], "sha256": "84b0b7ea56fe4cb32aa958276e78ab8c96e097e47fb83858b0c1b647b327be1e", "kind": "map", "alt": "A table with four rows of things against the ten labs on paper of the volume. sheets of paper: 2 in Chapter 3, 2 in Chapter 3, 1 in Chapter 6, 2 in Chapter 7, 3 in Chapter 8, 3 in Chapter 9, 2 in Chapter 10, 2 in Chapter 12, 2 in Chapter 13, 2 in Chapter 14; dice, 12 mm or more: 5 in Chapter 3, 5 in Chapter 3, 1 in Chapter 8; scissors, blunt ends: 1 in Chapter 7; roll of sticky tape: 1 in Chapter 7."}</metadata>
+<!-- figure p10-00-kit-matrix from figs/P10/p10-00-kit-matrix.py, function views; fig:p10-kit-matrix -->
+<metadata id="m3-figure">{"name": "p10-00-kit-matrix", "source": "figs/P10/p10-00-kit-matrix.py", "function": "views", "labels": ["fig:p10-kit-matrix"], "sha256": "84b0b7ea56fe4cb32aa958276e78ab8c96e097e47fb83858b0c1b647b327be1e", "kind": "map", "alt": "A table with four rows of things against the ten labs on paper of the volume. sheets of paper: 2 in Chapter 3, 2 in Chapter 3, 1 in Chapter 6, 2 in Chapter 7, 3 in Chapter 8, 3 in Chapter 9, 2 in Chapter 10, 2 in Chapter 12, 2 in Chapter 13, 2 in Chapter 14; dice, 12 mm or more: 5 in Chapter 3, 5 in Chapter 3, 1 in Chapter 8; scissors, blunt ends: 1 in Chapter 7; roll of sticky tape: 1 in Chapter 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

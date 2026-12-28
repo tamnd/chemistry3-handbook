@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.69pt" height="248.47pt" viewBox="0 0 372.69 248.47">
-<!-- figure p10-00-one-page from figs/P10/p10-00-one-page.py, function six; no label -->
-<metadata id="m3-figure">{"name": "p10-00-one-page", "source": "figs/P10/p10-00-one-page.py", "function": "six", "labels": [], "sha256": "fa6ed0f974d8effcfb187d9152a51d7dd4a3b298f448ba56ab5dda56b518a692", "kind": "graph", "alt": "Six small panels. 1, the same share: a falling curve that goes from all to a half, a quarter and an eighth in equal times. 2, a stock: a box with an arrow in and an arrow out. 3, two ways out: a stream that divides, three quarters go up and one quarter goes down. 4, the blank: a vessel with a sample and an empty one go through the same three steps. 5, two scatters: a triangle with the sides 3, 4 and 5. 6, the smallest thing: two bell curves, the blank and a small signal that stands a little more than three widths to the right."}</metadata>
+<!-- figure p10-00-one-page from figs/P10/p10-00-one-page.py, function six; fig:p10-one-page -->
+<metadata id="m3-figure">{"name": "p10-00-one-page", "source": "figs/P10/p10-00-one-page.py", "function": "six", "labels": ["fig:p10-one-page"], "sha256": "fa6ed0f974d8effcfb187d9152a51d7dd4a3b298f448ba56ab5dda56b518a692", "kind": "graph", "alt": "Six small panels. 1, the same share: a falling curve that goes from all to a half, a quarter and an eighth in equal times. 2, a stock: a box with an arrow in and an arrow out. 3, two ways out: a stream that divides, three quarters go up and one quarter goes down. 4, the blank: a vessel with a sample and an empty one go through the same three steps. 5, two scatters: a triangle with the sides 3, 4 and 5. 6, the smallest thing: two bell curves, the blank and a small signal that stands a little more than three widths to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

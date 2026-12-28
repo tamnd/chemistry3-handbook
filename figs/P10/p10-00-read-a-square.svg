@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.46pt" height="201.67pt" viewBox="0 0 352.46 201.67">
-<!-- figure p10-00-read-a-square from figs/P10/p10-00-read-a-square.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p10-00-read-a-square", "source": "figs/P10/p10-00-read-a-square.py", "function": "draw", "labels": [], "sha256": "fe39cce7d70b292621b6b9f1f1c3b6e27c152eb9893fa1d94421416cc52cb6bd", "kind": "map", "alt": "A piece of the map of nuclei with 17 to 20 protons upward and 19 to 22 neutrons to the right. Dark squares last. Potassium-40 stands at 19 and 21 with its two colours, blue and violet. A blue arrow goes one up and one to the left to calcium-40, a violet arrow one down and one to the right to argon-40. A dashed yellow arrow goes two down and two to the left: an alpha decay would go there, but potassium-40 does not do it. On the right a list explains the parts of the square and the four moves."}</metadata>
+<!-- figure p10-00-read-a-square from figs/P10/p10-00-read-a-square.py, function draw; fig:p10-read-a-square -->
+<metadata id="m3-figure">{"name": "p10-00-read-a-square", "source": "figs/P10/p10-00-read-a-square.py", "function": "draw", "labels": ["fig:p10-read-a-square"], "sha256": "fe39cce7d70b292621b6b9f1f1c3b6e27c152eb9893fa1d94421416cc52cb6bd", "kind": "map", "alt": "A piece of the map of nuclei with 17 to 20 protons upward and 19 to 22 neutrons to the right. Dark squares last. Potassium-40 stands at 19 and 21 with its two colours, blue and violet. A blue arrow goes one up and one to the left to calcium-40, a violet arrow one down and one to the right to argon-40. A dashed yellow arrow goes two down and two to the left: an alpha decay would go there, but potassium-40 does not do it. On the right a list explains the parts of the square and the four moves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
