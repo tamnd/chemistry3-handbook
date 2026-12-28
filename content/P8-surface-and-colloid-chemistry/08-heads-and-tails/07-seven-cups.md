@@ -74,7 +74,7 @@ In our runs that is $36.7/86.7 = 0.42$, and $0.42 \times 72 = 30$ mN/m for the l
 
 **You see:** the row climbs and then stays. **The particles:** at first each new portion of the liquid goes to the surface, too. Later the surface is full, and what you add makes balls in the water. **The signs:** the pull $\gamma$ follows the single molecules, and their number $c_1$ hardly grows any more.
 
-*Two lines.* Lay them through the two parts, as in @sec:mcl-find. In our runs they meet at about 4 to 5 drops in 100 mL.
+*Two lines.* Lay them through the two parts, as in @sec:mcl-find. In our runs they meet at 5 to 6 drops in 100 mL.
 
 **Why this is *not* the cmc of a soap.** You may not write "cmc" beside your bend, for three reasons.
 
