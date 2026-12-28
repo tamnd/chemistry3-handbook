@@ -76,7 +76,7 @@ A potato in boiling water is the same case with no end. Put 110 kJ/mol into the 
 Brown against time for a surface in three pans, from the model of this section. The curve waits at zero until the water has gone. On the screen you can choose the temperature of the pan, the water on the surface and the pH. A real pan has more variables: the thickness, the fat, the sugar, the air above.
 :::
 
-Compare the first and the second curve of @fig:mad-pan. The pan of 180 °C is hotter by 30 °C. Still, with much water on the surface, it gives away most of its lead. This is the reason for a habit of many cooks, who dry a surface before it goes into a hot pan.
+Compare the first and the second curve of @fig:mad-pan. The pan of 180 °C is hotter by 30 °C. Still, with much water on the surface, it starts no earlier, and the slice is pale for the first four minutes. Then compare the second and the third. The pan is the same, and the dry start wins about two minutes. This is the reason for a habit of many cooks, who dry a surface before it goes into a hot pan.
 
 ## A hill in the middle {#sec:mad-water-hill}
 

@@ -9,7 +9,7 @@ The name of a whole network is easy to say and explains nothing. So we take the 
 Take glucose with its chain open. Carbon 1 is an aldehyde. Its oxygen atom pulls at the shared electrons, and the carbon atom is short of them. The nitrogen atom of an amine has a free pair. You know what comes next from @def:imi-imine: the pair goes to the carbon atom, a proton moves from nitrogen to oxygen, and water leaves.
 
 ::: figure fig:mad-imine-forms {fig=e3-05-imine-forms width=1}
-The first station. *Left:* the pair of the nitrogen atom goes to carbon 1. *Middle:* after a proton has moved, carbon 1 holds an OH group and the nitrogen atom. The nitrogen atom pushes, and the OH group goes with a proton as water. *Right:* the imine. R is the rest of the sugar, carbon atoms 3 to 6. R′ is the rest of the amine.
+The first station. *Left:* the pair of the nitrogen atom goes to carbon 1. *Middle:* protons have moved, and the oxygen atom has got one more. The nitrogen atom pushes with its pair, and water leaves. *Right:* the imine, after the nitrogen atom has given a proton away. R is the rest of the sugar, carbon atoms 3 to 6. R′ is the rest of the amine.
 :::
 
 Every step of @fig:mad-imine-forms can run backwards. Pour in water, and the imine opens again to sugar and amine. In a dilute solution most of it does. The imine can also close to a ring, as the sugar did before, and then it waits as a ring. So far the mixture is white. The first station has no colour, no smell, and an open door behind it.

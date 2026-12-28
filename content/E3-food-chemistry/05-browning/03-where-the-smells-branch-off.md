@@ -21,7 +21,7 @@ Read @fig:mad-map from left to right and ask at each arrow: *does this still dep
 In 1862 the German chemist Adolph Strecker put amino acids together with a substance that has C=O groups side by side. He got an aldehyde, with the side chain of the amino acid on it [@wikipediastrecker2026]. That was fifty years before Maillard. Only later did people see that the second half of the kitchen reaction is an old acquaintance.
 
 ::: figure fig:mad-strecker {fig=e3-05-strecker width=1}
-The Strecker reaction. *Left:* the amino acid has formed an imine with a dicarbonyl. The bond to the acid group breaks, and carbon dioxide leaves. *Middle:* the double bond is now on the other side of the nitrogen atom. *Right:* water opens it. The side chain R leaves as an aldehyde, and the nitrogen atom stays with the other half.
+The Strecker reaction. *Left:* the amino acid has formed an imine with a dicarbonyl, here diacetyl. The bond to the acid group breaks, and carbon dioxide leaves. *Middle:* a proton has come, and the double bond is now on the other side of the nitrogen atom. *Right:* water opens it. The side chain R leaves as an aldehyde, and the nitrogen atom stays with the other half.
 :::
 
 Follow the nitrogen atom. It arrives with the amino acid, and it leaves with the other partner. Follow the carbon atoms, too. The acid group is lost as $\ce{CO2}$. The carbon atom that carried the amino group becomes the carbon atom of the new aldehyde. So *the aldehyde has one carbon atom less than the amino acid, and its side chain is the same.* This is a rule that you can use with a pencil. The smell of the crust carries the side chain of the amino acid to your nose.
@@ -56,7 +56,7 @@ At the end of the thick road stand large brown molecules. They have a name since
 What is known of the brown molecules. The parts on the left have been found when the brown matter was broken up by heat or studied with light and magnets. How the parts are joined is not known, and no two chains need be the same. The question marks belong to the picture.
 :::
 
-Why is it so hard? A protein has one order of its units, and all copies are the same. Here pieces of many kinds join in the order in which they happen to meet. There is no single molecule that one could draw. In a study of 2025 brown fractions from glucose with three amino acids had mean masses of about 6,000 to 20,000 g/mol, and the smaller ones had the deeper colour. Rings of the pyrrole, furan and pyridine kind and long rows of double bonds were found in them. The authors still write that the structure is known only in parts [@wang2025melanoidins].
+Why is it so hard? A protein has one order of its units, and all copies are the same. Here pieces of many kinds join in the order in which they happen to meet. There is no single molecule that one could draw. In a study of 2025 brown fractions from glucose with three amino acids had mean masses of about 6,000 to 20,000 g/mol. Rings of the pyrrole, furan and pyridine kind and long rows of double bonds were found in them. The authors still write that the structure is known only in parts [@wang2025melanoidins].
 
 So the thing that you see best in this chapter is the thing that is known least. *Colour is easy to measure and hard to draw.* The next section uses the easy half.
 
