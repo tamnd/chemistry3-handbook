@@ -13,7 +13,7 @@ Two metal atoms have a **metal-metal bond** when electrons that belong to both o
 You know one already. In $\ce{Mn2(CO)10}$ each half has 17 electrons, and no bridge holds the two halves (@sec:ctn-manganese-pair). Still they stay together, 290 pm apart [@cod2103865]. The only thing between them is one pair of electrons.
 
 ::: figure fig:cbl-ladder {fig=i3-14-ladder-of-lengths width=1}
-Distances between two metal atoms in crystals, with the number of pairs that chemists give them. The sources stand in the table of @lab:cbl-length-and-order.
+Distances between two metal atoms in crystals, with the number of pairs that chemists give them. The sources stand beside the numbers in @sec:cbl-order-question, @sec:cbl-order-change and @exr:cbl-one-pair-only.
 :::
 
 Now look at rhenium. In $\ce{Re2(CO)10}$, the big sister of the manganese pair, the metals are 304 pm apart [@cod4344214]. In the ion $\ce{[Re2Cl8]^2-}$ it is 224 pm [@cod4343761]. The same metal, no bridge in either, and 80 pm less. Something else must be at work.

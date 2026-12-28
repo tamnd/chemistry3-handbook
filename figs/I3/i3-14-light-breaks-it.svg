@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.1pt" height="172.87pt" viewBox="0 0 368.1 172.87">
 <!-- figure i3-14-light-breaks-it from figs/I3/i3-14-ways-to-break.py, function light; fig:cbl-light -->
-<metadata id="m3-figure">{"name": "i3-14-light-breaks-it", "source": "figs/I3/i3-14-ways-to-break.py", "function": "light", "labels": ["fig:cbl-light"], "sha256": "34d45e3f8f215293094e0009ffdd8f70ced39aa09fc959bc64c634e872f91842", "kind": "graph", "alt": "A mole of photons carries 315 kilojoules at 380 nanometres and 160 at 750, a falling curve above bands of colour. A straight line at 131, the strength of the bond in water, lies below the whole curve. Two marks: violet light of 400 nanometres with 299 and green light of 520 nanometres with 230."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-light-breaks-it", "source": "figs/I3/i3-14-ways-to-break.py", "function": "light", "labels": ["fig:cbl-light"], "sha256": "97a04b7721a6b644c739a903a79aa93144f70e18c1d548385858f4ba05cc03ad", "kind": "graph", "alt": "A mole of photons carries 315 kilojoules at 380 nanometres and 160 at 750, a falling curve above bands of colour. A straight line at 131, the strength of the bond in water, lies below the whole curve. Two marks: violet light of 400 nanometres with 299 and green light of 520 nanometres with 230."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
