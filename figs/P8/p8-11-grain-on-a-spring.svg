@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-11-grain-on-a-spring from figs/P8/p8-11-grain-on-a-spring.py, function grain_on_a_spring; fig:dlv-spring -->
-<metadata id="m3-figure">{"name": "p8-11-grain-on-a-spring", "source": "figs/P8/p8-11-grain-on-a-spring.py", "function": "grain_on_a_spring", "labels": ["fig:dlv-spring"], "sha256": "7d3ccb33bee7c1b40546ac5c7cc615ec758070fa3ce5779e117bac3cc6b69a02", "kind": "apparatus", "alt": "A thin beam sticks out from a block at the left. A ball hangs under its free end, and a second ball sits below it on a floor in water. A ray of light comes from a lamp, is turned back by the beam, and falls on a screen at the right. When the beam bends up, the spot of light moves on the screen."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-grain-on-a-spring", "source": "figs/P8/p8-11-grain-on-a-spring.py", "function": "grain_on_a_spring", "labels": ["fig:dlv-spring"], "sha256": "7dd638c5e1682ce41fcb00effed26f2497f29c3682e81278e7ebab29715ec2e7", "kind": "apparatus", "alt": "A thin beam sticks out from a block at the left. A ball hangs under its free end, and a second ball sits below it on a floor in water. A ray of light comes from a lamp, is turned back by the beam, and falls on a screen at the right. When the beam bends up, the spot of light moves on the screen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

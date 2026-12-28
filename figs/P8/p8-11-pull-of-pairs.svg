@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure p8-11-pull-of-pairs from figs/P8/p8-11-pull-of-pairs.py, function pull_of_pairs; fig:dlv-pull-of-pairs -->
-<metadata id="m3-figure">{"name": "p8-11-pull-of-pairs", "source": "figs/P8/p8-11-pull-of-pairs.py", "function": "pull_of_pairs", "labels": ["fig:dlv-pull-of-pairs"], "sha256": "4b7196ea9fb4b11408cdba8ad10c93c0bcee009be34a987d9827173764abe80d", "kind": "drawing", "alt": "Two balls, each filled with seven small pieces. Thin lines join each piece of the left ball with each piece of the right ball, forty-nine lines in all. The line between the two nearest pieces is thick."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-pull-of-pairs", "source": "figs/P8/p8-11-pull-of-pairs.py", "function": "pull_of_pairs", "labels": ["fig:dlv-pull-of-pairs"], "sha256": "d6e659859f1238c06bca908d0bf9ca5c8ff74e2b4b82b26b0fe58133eac70ab6", "kind": "drawing", "alt": "Two balls, each filled with seven small pieces. Thin lines join each piece of the left ball with each piece of the right ball, forty-nine lines in all. The line between the two nearest pieces is thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

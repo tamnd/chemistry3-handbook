@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p8-11-meeting-balls from figs/P8/p8-11-meeting-balls.py, function meeting_balls; fig:dlv-meeting-balls -->
-<metadata id="m3-figure">{"name": "p8-11-meeting-balls", "source": "figs/P8/p8-11-meeting-balls.py", "function": "meeting_balls", "labels": ["fig:dlv-meeting-balls"], "sha256": "aa6646f5eba3fd5b782e46e99a79024dd2fb0e4b7f99bc525ca27ad6ac9a4cdf", "kind": "particles", "alt": "Many small grey grains in water, simulated. A darker grain sits in the middle. Close around it hardly any other grains are left. Farther out the crowd becomes as dense as elsewhere. Arrows show that grains walk in from all sides."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-meeting-balls", "source": "figs/P8/p8-11-meeting-balls.py", "function": "meeting_balls", "labels": ["fig:dlv-meeting-balls"], "sha256": "d52d58509a88f121cce04c1aeea394828d19f712e74f270dfd7576906e8d48a3", "kind": "particles", "alt": "Many small grey grains in water, simulated. A darker grain sits in the middle. Close around it hardly any other grains are left. Farther out the crowd becomes as dense as elsewhere. Arrows show that grains walk in from all sides."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.55 3 L 26 3 L 26 29 L 2.55 29 Z M 2.55 3 "/>

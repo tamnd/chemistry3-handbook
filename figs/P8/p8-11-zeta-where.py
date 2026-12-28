@@ -28,7 +28,7 @@ def zeta_where(c):
     dot(c, (3.9, f(3.9)), "dot", VIOLET, 0.1)
     arrow(c, (5.6, 5.35), (4.05, f(3.9) + 0.1), VIOLET)
     words(c, 5.7, 5.4, "the zeta potential", pos="right", colour=VIOLET)
-    words(c, 6.1, 3.75, "electric potential", pos="right", colour=RED, size="small")
+    words(c, 6.1, 3.75, "size of the electric potential", pos="right", colour=RED, size="small")
     words(c, 1.0, 0.45, "grain", size="small")
     words(c, 3.05, 0.45, "goes along", size="small")
     words(c, 8.5, 0.45, "the water slips", size="small")

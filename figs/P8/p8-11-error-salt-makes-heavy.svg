@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p8-11-error-salt-makes-heavy from figs/P8/p8-11-error-salt-makes-heavy.py, function error_salt_makes_heavy; fig:dlv-error-heavy -->
-<metadata id="m3-figure">{"name": "p8-11-error-salt-makes-heavy", "source": "figs/P8/p8-11-error-salt-makes-heavy.py", "function": "error_salt_makes_heavy", "labels": ["fig:dlv-error-heavy"], "sha256": "b49035b34fc135d4b7f651282bda4ddf92456e6f51ef881836bba2b071f22271", "kind": "drawing", "alt": "Three pictures. At the left three grains with wide clouds stand apart. In the middle the same grains have thin clouds and touch. At the right many grains in one lump sink, with a long arrow down. The grains have the same size in all three."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-error-salt-makes-heavy", "source": "figs/P8/p8-11-error-salt-makes-heavy.py", "function": "error_salt_makes_heavy", "labels": ["fig:dlv-error-heavy"], "sha256": "20ebc2d0bcf693f1463fd381a927598bb1fa7549fc4714fae0e5a659298d2c2e", "kind": "drawing", "alt": "Three pictures. At the left three grains with wide clouds stand apart. In the middle the same grains have thin clouds and touch. At the right many grains in one lump sink, with a long arrow down. The grains have the same size in all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
