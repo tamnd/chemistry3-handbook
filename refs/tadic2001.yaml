@@ -1,0 +1,14 @@
+key: tadic2001
+type: article
+authors: [Jovan Tadić, Ivan Juranić, Geert K. Moortgat]
+title: "Photooxidation of n-Hexanal in Air"
+journal: "Molecules"
+year: 2001
+volume: "6"
+number: "4"
+pages: "287-299"
+doi: "10.3390/60400287"
+open: true
+note: "Read in full."
+uses:
+  P9/10: "Yields of hexanal in air at 100 and 700 Torr, the shares of the two roads, and what each road costs."

@@ -2704,7 +2704,7 @@
     vi: phản ứng Norrish
   forms:
     en: [Norrish type I, Norrish type II]
-  home: P9/10-bonds-that-break
+  home: P9/10-bonds-that-break/02-two-roads-of-a-ketone
   prerequisites: [photochemical-reaction, radical]
 - id: photodegradation
   term:
@@ -2712,7 +2712,7 @@
     vi: sự lão hoá do ánh sáng
   forms:
     en: [ageing in light]
-  home: P9/10-bonds-that-break
+  home: P9/10-bonds-that-break/05-a-chair-and-a-newspaper
   prerequisites: [autoxidation, chain-scission]
 - id: electrocyclic-reaction
   term:
