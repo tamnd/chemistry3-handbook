@@ -4,7 +4,7 @@ title: The kit and the rules
 
 **Nobody looks into the Sun, a lamp or a laser for this book.** This holds with the bare eye and also through a glass, a filter, a plastic sheet, a phone or a hole in a card. An eye can be hurt without any pain. Three labs use the daylight behind a closed window. No lab uses a lamp of any kind.
 
-**No child under six years and no pet is in the room while a lab runs, and until all is put away.** Dice, pieces of paper and seeds are small, and a small child can choke on them. Three labs leave something standing for days or weeks. It stands or hangs where no small child and no animal can reach it.
+**No child under six years and no pet is in the room while a lab runs, and until all is put away.** Dice, pieces of paper and seeds are small, and a small child can choke on them. Three labs leave something standing for days or weeks. It stands or hangs where no small child and no animal can reach it. If your home has no such place, take the form on paper.
 
 **No lab of this volume was done by a person yet.** We planned all of them at a desk. What you should find is our own forecast, and you may find something else.
 
@@ -14,7 +14,7 @@ title: The kit and the rules
 What the seven home labs need. A dot says that the lab of this chapter uses the thing.
 :::
 
-Most dots in @fig:p9-kit-matrix stand in the rows for paper and scissors. Four of the seven labs need no more than that and one ordinary die. For the other three you go to a food shop once, for a red cabbage and a packet of cress seeds. A ruler, a pencil, a cloth, an old newspaper, a bowl, a spoon and a clean empty cardboard box are not in the drawing. We guess that all you have to buy costs less than 10 US dollars. Nobody has checked this in a shop. Borrow the safety glasses if you can.
+Most dots in @fig:p9-kit-matrix stand in the rows for paper and scissors. Four of the seven labs need no more than that and one ordinary die. For the other three you go to a food shop once, for a red cabbage and a packet of cress seeds. A ruler, a pencil, a cloth, an old newspaper, a bowl, a spoon and a clean empty cardboard box are not in the drawing. We guess that all you have to buy costs less than 10 US dollars. Nobody has checked this in a shop. The safety glasses are for the lab of Chapter 13, one pair for each person at the table. You may borrow them.
 
 You can learn the whole book without any of it. The labs of Chapters 10, 13 and 14 have a form on paper, with numbers or a drawing in place of the thing. The data labs and the paper games need a pencil, paper, sometimes scissors, and a calculator.
 
@@ -24,16 +24,16 @@ Read them aloud once, with the person who sits at the table with you. The safety
 
 1. **Daylight only, and nobody looks at the Sun.** You set things up and look at them when the Sun does not shine into this window. No lamp, no lens and no mirror.
 2. **The window stays closed, and nobody climbs.** You stand with both feet on the floor. No chair stands below the window. Nothing hangs near a heater, a lamp or a flame.
-3. **An adult is at the table** when somebody cuts, for each work with cabbage or seeds, and always when a child under 14 plays with dice. Scissors have blunt ends, and you sit while you cut. In the labs of Chapters 10 and 13 the adult does the cutting that the page gives to the adult. Only the adult cuts and presses the cabbage and works with the plastic sheet.
+3. **An adult is at the table** when somebody cuts, for each work with cabbage or seeds, and always when a child under 14 plays with dice. Scissors have blunt ends, and you sit while you cut. In the labs of Chapters 10 and 13 the adult does the cutting that the page gives to the adult. Only the adult cuts, crushes and presses the cabbage and works with the plastic sheet. Everybody at that table wears safety glasses, because juice can splash.
 4. **First ask about allergies.** With an allergy to cabbage or a relative of it, nobody does the lab of Chapter 13. With an allergy to mustard or cress, nobody takes part in the lab of Chapter 14, and its dishes do not stand in that home.
 5. **Nothing from a lab is eaten, drunk or tasted.** Not the cress, not the juice, not the cabbage. Write "LAB, do not eat" on dishes and boxes and "NOT A DRINK" on the juice. A dish from a lab does not hold food again.
 6. **Take only what the page names.** Red cabbage and cress come from a food shop, and the packet of seeds says that they are for eating or for sprouting. Seeds for a garden or a field can carry a poison against moulds. Water is cold and from the tap. Nothing else goes into the juice.
 7. **Small parts are counted** before and after: the die, the squares, the strips. The die is a whole one, 12 mm or more, without a battery or a magnet. Nobody puts one into the mouth.
 8. **A box or a plastic sheet never goes over a head or a face.** The adult tapes the sheet down along all four sides. In a home with a child under six it does not stay on the sill.
 9. **Mould and a bad smell end a lab.** Do not open the pack or the dish, and do not smell at it. The adult puts it into a bag, closes the bag and puts it into the waste bin. A person with asthma, a lung disease or a weak immune system leaves this to somebody else.
-10. **At the end** the floor is dry, the scissors are closed and put away, and everybody washes their hands with soap.
+10. **At the end** the floor is dry, the scissors are closed and put away, and everybody washes their hands with soap. In the labs of Chapters 10, 13 and 14 you also wash them each time you have touched the newspaper, the juice, the seeds or a dish.
 
-Where do the things go? Paper from the cutting labs goes to the waste paper. The strips of the window lab go into the waste bin, with their tape, the paper cover and the bag. Cress, wet paper and its dishes go into a closed bag and then into the bin. The juice goes into the sink on the same day, and the cabbage into the waste bin.
+Where do the things go? Paper from the cutting labs goes to the waste paper. The strips of the window lab go into the waste bin, with their tape, the paper cover and the bag. Cress, wet paper and its dishes go into a closed bag and then into the bin. The juice goes into the sink on the same day, and the cabbage into the waste bin. The adult puts the plastic sheet into the bin too, or keeps it where no small child can reach it.
 
 **The numbers on the wall.** Find the number of the poison centre of your country before the first lab, and write it here: ______. Write the emergency number beside it: ______.
 

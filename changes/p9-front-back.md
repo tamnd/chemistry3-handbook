@@ -1,0 +1,2 @@
+- Added: P9 has its front matter and back matter: preface, how to use the book with four ways through it, the kit with the rules, six ideas from P4 and P5, a test of twelve questions, a table of the ways out, ten tables, a page that says which measurement answers which question, the symbols, the words with their Vietnamese names, eleven open questions and the credits.
+- Added: Six figures of P9 for these pages.
