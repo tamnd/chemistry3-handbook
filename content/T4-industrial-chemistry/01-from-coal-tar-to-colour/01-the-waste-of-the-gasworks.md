@@ -2,7 +2,7 @@
 title: The Waste of the Gasworks
 ---
 
-Light a match and look at it. The yellow light is not the wood that burns. It is gas that the heat drives out of the wood. Can you drive the gas out of a whole wagon of coal, and burn it a mile away?
+You have seen a match burn. The yellow light is not the wood that burns. It is gas that the heat drives out of the wood. Can you drive the gas out of a whole wagon of coal, and burn it a mile away?
 
 ## Light from coal {#sec:tar-light}
 

@@ -4,7 +4,7 @@ title: Twelve cards and six things
 
 **Not yet tested by a person.** The cards were written from the sources that they name. If you do this lab, tell us which card made you argue.
 
-You need two sheets of paper cut into twelve slips, a pen, and if you can one more person who disagrees with you. There is no substance in this lab.
+You need two sheets of paper torn into twelve slips, a pen, and if you can one more person who disagrees with you. There is no substance in this lab.
 
 <!-- chb:allow H003 benzene is named here only in the text of a card; the lab uses slips of paper and no substance -->
 ::: lab lab:tar-six-things (Which finding became an industry?) {kind=activity kit=kitchen materials="paper 2 pieces"}
