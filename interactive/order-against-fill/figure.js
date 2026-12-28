@@ -22,7 +22,7 @@ chbFigure("order-against-fill", (function () {
       [[0.1, MESS, "#C77700"], [1, BEST, "#BE123C"]].forEach(function (p) { out += '<circle cx="' + t.f2(x(p[0])) + '" cy="' + t.f2(y(p[1])) + '" r="5.5" fill="' + p[2] + '" stroke="#1F2328"/>'; });
       if (x(1) - x(edge(v.fill)) < 12) out += '<circle cx="' + t.f2(x(1)) + '" cy="' + t.f2(y(v.fill)) + '" r="9" fill="none" stroke="#C77700" stroke-width="3"/>';   // the line is shorter than the dot
       out += '<text class="lab" x="312" y="' + t.f2(y(BEST) + 5) + '">0' + (vi ? "," : ".") + "7405</text>";
-      (vi ? ["Vạch cam: các độ", "trật tự còn có thể.", "Đường viền chỉ", "là phác họa."] : ["Orange line: the", "orders that are", "still possible.", "The outline is", "a sketch."]).forEach(function (w, n) { out += '<text class="lab" x="312" y="' + (125 + 21 * n) + '">' + w + "</text>"; });
+      (vi ? ["Vạch cam: các độ", "trật tự còn có thể.", "Đường viền chỉ", "là phác hoạ."] : ["Orange line: the", "orders that are", "still possible.", "The outline is", "a sketch."]).forEach(function (w, n) { out += '<text class="lab" x="312" y="' + (125 + 21 * n) + '">' + w + "</text>"; });
       return out;
     },
   };

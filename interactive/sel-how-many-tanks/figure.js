@@ -32,7 +32,7 @@ chbFigure("sel-how-many-tanks", (function () {
       out += '<path class="path" d="' + d + '" fill="none"/>';
       out += '<path class="axis" d="M' + X0 + " " + Y1 + "V" + Y0 + "H" + X1 + '" fill="none"/>';
       out += '<text class="lab" x="' + X0 + '" y="20" text-anchor="start">' + (vi ? "c\u2080/r, tính theo 1/k" : "c\u2080/r, in units of 1/k") + "</text>";
-      out += '<text class="lab" x="' + X1 + '" y="' + (Y0 + 37) + '" text-anchor="end">' + (vi ? "độ chuyển hóa, phần trăm" : "conversion, percent") + "</text>";
+      out += '<text class="lab" x="' + X1 + '" y="' + (Y0 + 37) + '" text-anchor="end">' + (vi ? "độ chuyển hoá, phần trăm" : "conversion, percent") + "</text>";
       return out;
     }
   };

@@ -23,7 +23,7 @@ inputs:
     start: 0
 readout:
   - key: atoms
-    label: {en: "Atoms in the lit part, without hydrogen", vi: "Số nguyên tử của phần được tô, không kể hydro"}
+    label: {en: "Atoms in the lit part, without hydrogen", vi: "Số nguyên tử của phần được tô, không kể hydrogen"}
     unit: ""
     digits: 0
   - key: span

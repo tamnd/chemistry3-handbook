@@ -1,0 +1,32 @@
+# M3, chapter 10. A bond as a Morse curve; one hundredth of 1/a is the unit of length. The still picture is m3-10-valley-that-leans in figs/M3/m3-10-grow.py.
+inputs:
+  - key: e
+    label: {en: "Energy of the swing in % of the depth D", vi: "Năng lượng dao động, % của độ sâu D"}
+    min: 5
+    max: 60
+    step: 5
+    start: 20
+readout:
+  - key: inn
+    label: {en: "Swing inwards, in hundredths of 1/a", vi: "Dao động vào trong, phần trăm của 1/a"}
+    digits: 1
+  - key: out
+    label: {en: "Swing outwards, in hundredths of 1/a", vi: "Dao động ra ngoài, phần trăm của 1/a"}
+    digits: 1
+  - key: mid
+    label: {en: "Shift of the middle outwards, in hundredths of 1/a", vi: "Điểm giữa dời ra ngoài, phần trăm của 1/a"}
+    digits: 1
+say:
+  low:
+    en: "With little energy the two sides are nearly alike, and the middle has hardly moved. Give the swing more energy."
+    vi: "Khi năng lượng ít, hai phía gần như nhau và điểm giữa hầu như chưa dời. Hãy tăng năng lượng."
+  high:
+    en: "The swing goes farther out than in, so its middle lies outwards. In a solid all bonds do this together, and the solid grows."
+    vi: "Dao động ra ngoài xa hơn vào trong, nên điểm giữa dời ra ngoài. Trong chất rắn mọi liên kết đều như thế, và chất rắn nở ra."
+checks:
+  - in: {e: 5}
+    out: {inn: 20.18028888120161, out: 25.309618319956662, mid: 2.564664719377527, say: low}
+  - in: {e: 20}
+    out: {inn: 36.96400494024985, out: 59.27836007167082, mid: 11.157177565710485, say: high}
+  - in: {e: 60}
+    out: {inn: 57.35731685107027, out: 148.9863900384858, mid: 45.814536593707764, say: high}

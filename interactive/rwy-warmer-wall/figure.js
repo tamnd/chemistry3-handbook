@@ -1,6 +1,6 @@
 /* T6, chapter 6: the invented cube of 10 cm with a wall whose temperature the reader moves. See figure.yaml. */
 chbFigure("rwy-warmer-wall", (function () {
-  var W = 460, H = 300, L = 46, R = 420, FOOT = 240, TOP = 40, T0 = 294, T1 = 340, HIGH = 20, BAR = 80000 / 8.314, SLOPE = 0.6;
+  var W = 460, H = 300, L = 46, R = 420, FOOT = 240, TOP = 40, T0 = 294, T1 = 340, HIGH = 20, REACH = 22, BAR = 80000 / 8.314, SLOPE = 0.6;
   function sx(t) { return L + (R - L) * (t - T0) / (T1 - T0); }
   function sy(q) { return FOOT - (FOOT - TOP) * q / HIGH; }
   function made(t) { return Math.exp(-BAR * (1 / t - 1 / 300)); }
@@ -22,14 +22,14 @@ chbFigure("rwy-warmer-wall", (function () {
       return { n: s.length, left: LAST - v.w, say: s.length ? (LAST - v.w < 2 ? "near" : "two") : "none" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", i, a, top = HIGH, d = "", s = states(v.w), end = v.w + top / SLOPE, out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
+      var vi = t.lang === "vi", i, a, top = REACH, d = "", s = states(v.w), end = v.w + top / SLOPE, out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
       [0, 5, 10, 15, 20].forEach(function (q) {
         out += '<line class="grid" x1="' + L + '" y1="' + t.f2(sy(q)) + '" x2="' + R + '" y2="' + t.f2(sy(q)) + '"/>';
         out += '<text class="num" x="' + (L - 6) + '" y="' + t.f2(sy(q) + 4) + '" text-anchor="end">' + q + "</text>";
       });
       [300, 310, 320, 330].forEach(function (q) { out += '<text class="num" x="' + t.f2(sx(q)) + '" y="' + (FOOT + 16) + '" text-anchor="middle">' + q + "</text>"; });
       out += '<path class="axis" d="M' + L + " " + (TOP - 8) + "V" + FOOT + "H" + (R + 8) + '" fill="none"/>';
-      for (i = 0; i <= 120; i++) { a = T0 + 0.3 * i; if (made(a) <= HIGH) d += (i ? "L" : "M") + t.f2(sx(a)) + " " + t.f2(sy(made(a))); }
+      for (i = 0; i <= 120; i++) { a = T0 + 0.3 * i; if (made(a) <= REACH) d += (i ? "L" : "M") + t.f2(sx(a)) + " " + t.f2(sy(made(a))); }
       out += '<path d="' + d + '" fill="none" stroke-width="2.6" style="stroke:color-mix(in srgb, #B91C1C 78%, var(--ink, #1a1a1a))"/>';
       end = Math.min(end, T1);
       out += '<path d="M' + t.f2(sx(v.w)) + " " + FOOT + "L" + t.f2(sx(end)) + " " + t.f2(sy(SLOPE * (end - v.w))) + '" fill="none" stroke-width="2.2" style="stroke:color-mix(in srgb, #1D4ED8 78%, var(--ink, #1a1a1a))"/>';

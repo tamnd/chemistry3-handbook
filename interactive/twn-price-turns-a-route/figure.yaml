@@ -3,7 +3,7 @@
 # The numbers are those of figs/T4/_t4_13.py. The still picture is figs/T4/t4-13-price-turns-a-route.
 inputs:
   - key: p
-    label: {en: "Price of carbon dioxide, euros for a tonne", vi: "Giá cacbon đioxit, euro mỗi tấn"}
+    label: {en: "Price of carbon dioxide, euros for a tonne", vi: "Giá carbon dioxide, euro mỗi tấn"}
     min: 0
     max: 250
     step: 10
@@ -33,7 +33,7 @@ say:
     vi: "Nước rẻ hơn. Một nhà máy mới sẽ chọn con đường này."
   always:
     en: "Water is cheaper even without a price on carbon dioxide."
-    vi: "Nước rẻ hơn ngay cả khi cacbon đioxit không có giá."
+    vi: "Nước rẻ hơn ngay cả khi carbon dioxide không có giá."
 checks:
   - in: {p: 100, e: 50}
     out: {gas: 553.5822718548247, water: 693.8964241676942, turn: 191.36090423607163, say: gas}

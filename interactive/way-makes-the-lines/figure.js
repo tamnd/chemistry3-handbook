@@ -36,7 +36,7 @@ chbFigure("way-makes-the-lines", (function () {
       for (k = 0; k <= 4; k++) { out.push(line(x(2921 + 2 * k), Y0, x(2921 + 2 * k), Y0 + 5, GREY, 1.2), words(x(2921 + 2 * k), Y0 + 19, String(2921 + 2 * k), "middle")); }
       out.push(line(X0, Y0, X1, Y0, GREY, 1.4), line(X0, Y0, X0, Y1, GREY, 1.4));
       LINES.forEach(function (q, j) { out.push(line(x(q[0]), Y0, x(q[0]), Y1 + (j ? 90 : 6), GREY, 1, true)); });
-      out.push(words(x(LINES[1][0]) - 8, Y1 + 102, vi ? "clo 37" : "chlorine 37", "end"), words(x(LINES[0][0]) + 8, Y1 + 16, vi ? "clo 35" : "chlorine 35", "start"));
+      out.push(words(x(LINES[1][0]) - 8, Y1 + 102, vi ? "chlorine 37" : "chlorine 37", "end"), words(x(LINES[0][0]) + 8, Y1 + 16, vi ? "chlorine 35" : "chlorine 35", "start"));
       for (k = 0; k <= 200; k++) { a.push([x(2921 + k / 25), y(seen(2921 + k / 25, v.way))]); }
       out.push(path(a, ORANGE, 2.4));
       out.push(words(14, 22, vi ? "độ hấp thụ" : "absorbance", "start"));

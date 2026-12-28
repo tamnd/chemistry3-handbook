@@ -61,7 +61,7 @@ chbFigure("turn-the-three-places", (function () {
         all.push({ z: q.z + 2, svg: '<circle cx="' + f2(q.x) + '" cy="' + f2(q.y) + '" r="8" fill="#FBBF24" stroke="#78350F" stroke-width="1.5"/>' });
       });
       out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all);
-      [["E", "E", 20, 438], ["P", "P", 20, 459], ["A", "A", 80, 438], ["message", vi ? "bản tin" : "message", 80, 459], ["", vi ? "chỗ gắn axit amin" : "the place of the amino acid", 180, 448]].forEach(function (e) {
+      [["E", "E", 20, 438], ["P", "P", 20, 459], ["A", "A", 80, 438], ["message", vi ? "bản tin" : "message", 80, 459], ["", vi ? "chỗ gắn amino acid" : "the place of the amino acid", 180, 448]].forEach(function (e) {
         out += (e[0] ? '<line x1="' + (e[2] - 8) + '" x2="' + (e[2] + 8) + '" y1="' + (e[3] - 5) + '" y2="' + (e[3] - 5) + '" stroke="' + INK[e[0]] + '" stroke-width="5"/>'
           : '<circle cx="' + e[2] + '" cy="' + (e[3] - 5) + '" r="7" fill="#FBBF24" stroke="#78350F"/>') + '<text class="lab" x="' + (e[2] + 14) + '" y="' + e[3] + '">' + e[1] + "</text>";
       });
