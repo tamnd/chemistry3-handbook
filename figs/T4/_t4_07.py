@@ -8,6 +8,7 @@ What a figure tells about a real plant has a source in its caption. The curves o
 """
 
 import math
+import re
 
 from _t4 import BACK, ENERGY, FILL, GONE, GREY, LINE, MAIN, MARK, MASS, RIGHT, ROUND, STRUT, WRONG, arrow, cross, diamond, dot, dotted_box, hook, page, says, stream, tint, tonne, unit, words
 from _t4_numbers import FARADAY, molar, power
@@ -15,8 +16,8 @@ from _t4_numbers import FARADAY, molar, power
 from chb.figlib import physics as ph
 
 SALT_INK, CHLORINE_INK, SODA_INK, HYDROGEN_INK = "#2563A8", "#4D7C0F", "#B4452C", "#64748B"
-IONS = {"Na": ("$\\ce{Na+}$", SALT_INK), "Cl": ("$\\ce{Cl-}$", CHLORINE_INK), "OH": ("$\\ce{OH-}$", SODA_INK), "H": ("$\\ce{H+}$", "#7C3AED"),
-        "NH4": ("$\\ce{NH4+}$", "#0E7490"), "HCO3": ("$\\ce{HCO3-}$", "#8F5B00"), "Hg": ("$\\ce{Hg}$", "#6B7280")}
+IONS = {"Na": ("$\\mathrm{Na^+}$", SALT_INK), "Cl": ("$\\mathrm{Cl^-}$", CHLORINE_INK), "OH": ("$\\mathrm{OH^-}$", SODA_INK), "H": ("$\\mathrm{H^+}$", "#7C3AED"),
+        "NH4": ("$\\mathrm{NH_4^+}$", "#0E7490"), "HCO3": ("$\\mathrm{HCO_3^-}$", "#8F5B00"), "Hg": ("$\\mathrm{Hg}$", "#6B7280")}
 
 # ------------------------------------------------------------------------------------------ the numbers of the chapter
 FORMATION = {"H2O": (-285.83, -237.13), "OH": (-229.99, -157.24), "Cl": (-167.16, -131.23)}            # kJ/mol at 25 deg C, enthalpy and Gibbs energy [@wagman1968]
@@ -52,6 +53,13 @@ def falls_out(each):
 
 
 # ------------------------------------------------------------------------------------------ drawing
+def chem(text):
+    """A formula or an equation, written as in "2NaCl + H2O -> Cl2", as a formula of a figure."""
+    text = re.sub(r"(?<=[A-Za-z)])(\d+)", r"_{\1}", text)
+    text = text.replace("->", r"\;\rightarrow\;").replace(" + ", r"\,+\,")
+    return r"$\mathrm{" + text + "}$"
+
+
 def ion(c, x, y, name, r=0.27, ghost=False):
     """An ion as a disc with its formula. A ghost is an ion that was there before."""
     what, ink = IONS[name]
@@ -138,6 +146,19 @@ def house(c, x, y, s=1.0):
     c.polygon([(x, y), (x + 0.6 * s, y), (x + 0.6 * s, y + 0.45 * s), (x + 0.3 * s, y + 0.8 * s), (x, y + 0.45 * s)], fill=tint(GONE, 0.8), color="ink", width=0.8)
 
 
+def cell(c, x0, y0, x1, y1, wires=0.45, wall=True):
+    """A cell from the side: the side of the chlorine on the left, that of the soda on the right, two electrodes with their wires, and the wall in the middle."""
+    m = (x0 + x1) / 2
+    water(c, x0, y0, m, y1 - 0.25, CHLORINE_INK, 0.88)
+    water(c, m, y0, x1, y1 - 0.25, SODA_INK, 0.9)
+    c.path([(x0, y1), (x0, y0), (x1, y0), (x1, y1)], color="ink", width=1.4)
+    for x in (x0 + 0.35, x1 - 0.35):
+        c.segment((x, y0 + 0.3), (x, y1 + wires), color=GREY, width=2.6)
+    if wall:
+        c.segment((m, y0), (m, y1), color=ROUND, width=2.2, dash="dashed")
+    return m
+
+
 __all__ = ["A_DAY", "BACK", "CELL", "CHLORINE_INK", "ENERGY", "FARADAY", "FILL", "FITS", "GIBBS", "GONE", "GREY", "HEAT", "HYDROGEN_INK", "IONS", "LEAST", "LINE", "MAIN", "MARK", "MASS", "MOLAR",
-           "PER_VOLT", "RIGHT", "ROUND", "SALT_INK", "SHARE_USED", "SODA_INK", "SOLUBLE", "STRUT", "WRONG", "arrow", "band", "bars", "cell_volts", "cross", "diamond", "dot", "dotted_box", "electron",
+           "PER_VOLT", "RIGHT", "ROUND", "SALT_INK", "SHARE_USED", "SODA_INK", "SOLUBLE", "STRUT", "WRONG", "arrow", "band", "bars", "cell", "cell_volts", "chem", "cross", "diamond", "dot", "dotted_box", "electron",
            "falls_out", "graph", "hook", "house", "ion", "math", "molar", "page", "panel", "power", "says", "stream", "tint", "tonne", "tree", "two", "unit", "water", "words", "works"]
