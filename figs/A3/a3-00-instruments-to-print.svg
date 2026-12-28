@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.1pt" height="252.07pt" viewBox="0 0 367.1 252.07">
 <!-- figure a3-00-instruments-to-print from figs/A3/a3-00-instruments-to-print.py, function instruments_to_print; no label -->
-<metadata id="m3-figure">{"name": "a3-00-instruments-to-print", "source": "figs/A3/a3-00-instruments-to-print.py", "function": "instruments_to_print", "labels": [], "sha256": "832f3ace852b31291c45e6e99ef4ae12d5ce7cf5407e21ddd932e62c51f6209c", "kind": "drawing", "alt": "Fourteen cards, one for each instrument of the game in Chapter 14. Each card has the number and the name of an instrument, what it gives, the points to begin, the points for each run and the minutes for a run. A fifteenth field says that all numbers are a model."}</metadata>
+<metadata id="m3-figure">{"name": "a3-00-instruments-to-print", "source": "figs/A3/a3-00-instruments-to-print.py", "function": "instruments_to_print", "labels": ["fig:a3-instruments-to-print"], "sha256": "832f3ace852b31291c45e6e99ef4ae12d5ce7cf5407e21ddd932e62c51f6209c", "kind": "drawing", "alt": "Fourteen cards, one for each instrument of the game in Chapter 14. Each card has the number and the name of an instrument, what it gives, the points to begin, the points for each run and the minutes for a run. A fifteenth field says that all numbers are a model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
