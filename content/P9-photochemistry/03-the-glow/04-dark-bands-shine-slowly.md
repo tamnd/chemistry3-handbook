@@ -22,16 +22,16 @@ One thing is different on the two sides. Going up, the molecule needs light from
 **What we want.** The rate constant $k_\mathrm{f}$ of the glow, from the absorption of the same two states.
 
 **Step 1. Two old formulas.** For a jump at the wavenumber $\tilde\nu$ with the transition dipole $\mu$, P5 gave the rate down and the area of the line up. With $\tilde\nu$ in cm⁻¹ and $\mu$ in debye (@eq:jmp-handy and @eq:jmp-area):
-$$ k_\mathrm{f} = 3.136\times10^{-7}\,\mu^2\,\tilde\nu^3 , \qquad \text{area of } \sigma = 4.162\times10^{-19}\,\mu^2\,\tilde\nu . $$
+$$ k_\mathrm{f} = \qty{3.136e-7}{}\,\mu^2\,\tilde\nu^3 , \qquad \text{area of } \sigma = \qty{4.162e-19}{}\,\mu^2\,\tilde\nu . $$
 
 **Step 2. Divide.** The dipole drops out, as it should, for it is the door and we want only the two rooms:
-$$ k_\mathrm{f} = 7.535\times10^{11}\;\tilde\nu^2 \times \text{area of } \sigma . $$
+$$ k_\mathrm{f} = \qty{7.535e11}{}\;\tilde\nu^2 \times \text{area of } \sigma . $$
 
 **Step 3. Chemists' units.** The shadow $\sigma$ of one molecule is $3.82\times10^{-21}\,\varepsilon$ (@eq:wlt-shadow). So
-$$ k_\mathrm{f} = 2.88\times10^{-9}\;\tilde\nu^2 \int \varepsilon\,\mathrm{d}\tilde\nu . $$ {#eq:glo-one-line}
+$$ k_\mathrm{f} = \qty{2.88e-9}{}\;\tilde\nu^2 \int \varepsilon\,\mathrm{d}\tilde\nu . $$ {#eq:glo-one-line}
 
 **Step 4. From a line to a band.** A dye has a broad band up and another broad band down. Going up, each piece of the band counts with its own $\varepsilon/\tilde\nu$, because this is what belongs to the door. Going down, each piece of the glow counts with $\tilde\nu^3$, and one needs the right kind of mean. In a liquid, light is slower than in empty space, and the rate grows with the square of the refractive index $n$. Together:
-$$ k_\mathrm{f} \approx 2.88\times10^{-9}\; n^2\, \langle\tilde\nu_\mathrm{f}^{-3}\rangle^{-1} \int \frac{\varepsilon}{\tilde\nu}\,\mathrm{d}\tilde\nu . $$ {#eq:glo-strong-is-quick}
+$$ k_\mathrm{f} \approx \qty{2.88e-9}{}\; n^2\, \langle\tilde\nu_\mathrm{f}^{-3}\rangle^{-1} \int \frac{\varepsilon}{\tilde\nu}\,\mathrm{d}\tilde\nu . $$ {#eq:glo-strong-is-quick}
 
 **Check.** For a narrow line at one place, with $n = 1$, the mean is $\tilde\nu^3$ and the integral is $\frac{1}{\tilde\nu}\int\varepsilon\,\mathrm{d}\tilde\nu$. This gives step 3 back.
 :::
@@ -54,7 +54,7 @@ The way in of the green protein, with $\varepsilon/\tilde\nu$ up and the wavenum
 *The area.* From 350 nm to the end of the band the program adds up 7,890 L/(mol cm).
 
 *Put in.* With $n = 1.33$ for water:
-$$ k_\mathrm{f} = 2.88\times10^{-9} \times 1.33^2 \times 6.80\times10^{12} \times 7{,}890 = 2.7\times10^{8}\ \mathrm{s^{-1}} . $$
+$$ k_\mathrm{f} = \qty{2.88e-9}{} \times \qty{1.33}{}^2 \times \qty{6.80e12}{} \times \qty{7890}{} = \qty{2.7e8}{}\ \mathrm{s^{-1}} . $$
 
 *The time.* $\tau_\mathrm{n} = 1/k_\mathrm{f} = 3.7$ ns. This is the *natural lifetime*, the time with no other way out.
 

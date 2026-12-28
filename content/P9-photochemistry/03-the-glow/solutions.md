@@ -122,7 +122,7 @@ With $k\tau = 0.25$ and 1.0 this gives 0.40 and 0.25 again. Dyes with a short li
 ::: solution exr:glo-triangle-band
 1. The triangle is 4,000 cm⁻¹ wide and 40,000 L/(mol cm) high. Half of the product is $8.0\times10^{7}$. Divided by 22,000 this is 3,636 L/(mol cm).
 2. The units first: the constant $2.88\times10^{-9}$ is made for $\varepsilon$ in L/(mol cm) and wavenumbers in cm⁻¹. So
-$$ k_\mathrm{f} = 2.88\times10^{-9} \times 1.33^2 \times 19{,}000^3 \times 3{,}636 = 1.27\times10^{8}\ \mathrm{s^{-1}} , $$
+$$ k_\mathrm{f} = \qty{2.88e-9}{} \times \qty{1.33}{}^2 \times \qty{19000}{}^3 \times \qty{3636}{} = \qty{1.27e8}{}\ \mathrm{s^{-1}} , $$
 and $\tau_\mathrm{n} = 7.9$ ns.
 3. $\Phi_\mathrm{f} = \tau/\tau_\mathrm{n} = 3.2/7.9 = 0.41$.
 4. The area is the same, so the estimate is the same. In truth a little changes. A band that is 8,000 cm⁻¹ wide would reach down to 18,000, below the top of its own glow. Then one kind of door for the whole band is a poor assumption.
