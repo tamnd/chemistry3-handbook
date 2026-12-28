@@ -22,7 +22,7 @@ How long is the bond, if bottle A holds carbon monoxide?
 *A guess.* A triple bond is short. More than 100 pm and less than 120.
 
 *The sum.* Ten steps of the P side and ten of the R side make 75.7 cm⁻¹. So the mean step is 3.79, and $\tilde B$ is near half of it, 1.89 cm⁻¹. The reduced mass of $\ce{^{12}C^{16}O}$ is 6.856. With @eq:rgd-length
-$$ R^2 = \frac{168{,}576}{6.856 \times 1.89} = 13{,}010\ \mathrm{pm^2}, \qquad R = 114\ \mathrm{pm}. $$
+$$ R^2 = \frac{\qty{168576}{}}{\qty{6.856}{} \times \qty{1.89}{}} = \qty{13010}{}\ \mathrm{pm^2}, \qquad R = 114\ \mathrm{pm}. $$
 We can do better. Two lines that end on the same level know only the floor below (@law:hcl-same-upper). The report has R(3) at 2158.31 and P(5) at 2123.70. Their distance is 34.61 cm⁻¹, and it must be $18\tilde B_0$. So $\tilde B_0$ = 1.923 cm⁻¹ and $R$ = 113 pm.
 
 *What this means:* 113 pm is the known length of this bond. Of the other gases with two atoms on the list none comes near. Nitrogen and oxygen would have similar teeth, but they take no infrared light.
@@ -68,7 +68,7 @@ The teeth next to the hole at 2349 are 1.56 cm⁻¹ apart in the mean, and the h
 *A guess.* Half of 1.56, as in bottle A. That is 0.78.
 
 *The test.* In a full comb the hole is two teeth wide, $4\tilde B$ next to steps of $2\tilde B$. Here
-$$ \frac{2.34}{1.56} = 1.50 . $$
+$$ \frac{\qty{2.34}{}}{\qty{1.56}{}} = \qty{1.50}{} . $$
 Not two, but one and a half. So the guess is wrong. When every second tooth is missing, the first lines left are R(0) and P(2). They stand $6\tilde B$ apart, and the steps are $4\tilde B$. Six to four is 1.5.
 
 *The sum.* $\tilde B$ = 2.34/6 = 0.390 cm⁻¹. With two oxygen atoms at the ends and the carbon atom in the middle, $R$ = 116 pm (@sec:hcl-second-tooth).
@@ -92,7 +92,7 @@ Bottle D. Above, traced from the record of 1960. Below, the places of the measur
 The first teeth to the right of the needle at 3017 are 9.7 cm⁻¹ apart. How far is the hydrogen from the middle, if this is $\ce{CH4}$?
 
 *The sum, in haste.* Take $2\tilde B$ = 9.7. In a ball of four hydrogen atoms the moment of inertia is $\frac83 m_\mathrm{H}R^2$. So
-$$ R^2 = \frac{168{,}576}{\tfrac83 \times 1.008 \times 4.85} = 12{,}930\ \mathrm{pm^2}, \qquad R = 114\ \mathrm{pm}. $$
+$$ R^2 = \frac{\qty{168576}{}}{\tfrac83 \times \qty{1.008}{} \times \qty{4.85}{}} = \qty{12930}{}\ \mathrm{pm^2}, \qquad R = 114\ \mathrm{pm}. $$
 *The test.* The known length is 109 pm, and the sum misses it by 5 pm. Chapter 5 warned us: this dance carries some turn of its own, and its teeth do not have the plain distance (@sec:hcl-needle-rule). The true $2\tilde B$ is 10.5, and with it one gets 109.
 
 *What this means:* as a *size* 9.7 is good enough. It throws out all gases with teeth of 4 or of 20. As a *length* it is not good enough. A number may be a fine witness and a bad ruler.
@@ -120,7 +120,7 @@ On the plate some teeth stand out, at 59, 75, 91, 107 and 122 cm⁻¹ from the l
 *The teeth.* The strong ones are four steps from 59 to 122, so 15.8 each. Strong and weak ones take turns. That is a molecule with two equal ends whose nuclei allow both kinds of levels, but not equally often (@sec:ram-teeth-nitrogen). For oxygen every second tooth would be missing, and the steps would be 11.5 (@sec:ram-teeth-oxygen).
 
 *The sum.* From one strong tooth to the next are $8\tilde B$. So $\tilde B$ = 1.97 cm⁻¹, and with the reduced mass 7.00
-$$ R^2 = \frac{168{,}576}{7.00 \times 1.97} = 12{,}220\ \mathrm{pm^2}, \qquad R = 111\ \mathrm{pm}. $$
+$$ R^2 = \frac{\qty{168576}{}}{\qty{7.00}{} \times \qty{1.97}{}} = \qty{12220}{}\ \mathrm{pm^2}, \qquad R = 111\ \mathrm{pm}. $$
 *The place.* 2330 is the shaking of $\ce{N2}$. Oxygen would stand at 1553 [@rasetti1929].
 
 *What this means:* the silent bottle holds nitrogen. Place and teeth say so, and they do not know each other.

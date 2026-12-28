@@ -67,7 +67,7 @@ Kết quả hiếm khi là "có" hoặc "không". Phần lớn là những con s
 
 *Đếm bằng sai số.* Phép đo cách mô hình thứ nhất $(6{,}4 - 1{,}0)/0{,}3 = 18$ lần sai số. Nó cách mô hình thứ hai $(6{,}9 - 6{,}4)/0{,}3 = 1{,}7$ lần.
 
-*Nói ra.* Mô hình thứ nhất bị loại. Không ngày xui xẻo nào làm lệch đến 18 lần sai số. Mô hình thứ hai còn lại. Nếu nó đúng hoàn toàn, thì cứ mười lần đo lại có chừng một lần mà riêng sự ngẫu nhiên đã làm bạn lệch từ 1,7 lần sai số trở lên. Vậy không có gì phải lo, mà cũng chẳng có gì để ăn mừng.
+*Nói ra.* Mô hình thứ nhất bị loại. Không ngày xui xẻo nào làm lệch đến 18 lần sai số. Mô hình thứ hai còn lại. Nếu nó đúng hoàn toàn, thì cứ mười lần đo thì có chừng một lần mà riêng sự ngẫu nhiên đã làm bạn lệch từ 1,7 lần sai số trở lên. Vậy không có gì phải lo, mà cũng chẳng có gì để ăn mừng.
 
 *Nhìn lại.* Một mô hình thứ ba dự đoán 6,0 thì cách phép đo $(6{,}4 - 6{,}0)/0{,}3 = 1{,}3$ lần sai số. Nó cũng sẽ còn lại, và thậm chí trông còn khá hơn mô hình thứ hai một chút. Con số của bạn không phân biệt được hai mô hình ấy. Một sai số 0,1 thì có thể.
 :::

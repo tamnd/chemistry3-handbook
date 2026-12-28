@@ -1,0 +1,11 @@
+key: wikipediaozonelayer2026
+type: web
+title: "Ozone layer"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ozone_layer
+accessed: 2026-12-28
+open: true
+note: "Read in part: the discovery, and which light is taken by which gas. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  P9/12: "Who found the layer in 1913, which gas takes the light below 200 nm, and the factor of 350 million at 290 nm."

@@ -1,0 +1,45 @@
+# M3, Chapter 7. The cell of barium titanate at room temperature, record 2100858: edges 399.98 and 401.80 pm, titanium 13.7 pm above the middle, oxide ions at the middles of the faces.
+# The still picture is figs/M3/m3-07-choose.py. The checks were computed in Python. The shift is drawn four times too large, and the ions far too small.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: seen
+    label: {en: "The part of the shift that you see, pm", vi: "Phần độ dịch mà bạn thấy, pm"}
+    digits: 1
+  - key: up
+    label: {en: "Titanium to the upper oxide ion, pm", vi: "Titanium đến ion oxide phía trên, pm"}
+    digits: 1
+  - key: down
+    label: {en: "Titanium to the lower oxide ion, pm", vi: "Titanium đến ion oxide phía dưới, pm"}
+    digits: 1
+say:
+  side:
+    en: "You look from the side. Titanium stands above the middle, and you see the whole shift."
+    vi: "Bạn nhìn từ bên. Titanium ở phía trên tâm, và bạn thấy toàn bộ độ dịch."
+  above:
+    en: "You look along the shift. Titanium seems to stand in the middle. One view is not enough to know a crystal."
+    vi: "Bạn nhìn dọc theo độ dịch. Titanium dường như ở chính giữa. Một góc nhìn không đủ để biết một tinh thể."
+  space:
+    en: "Eight barium ions at the corners, six oxide ions at the faces, one titanium ion inside. Turn the cell until the shift is gone from sight."
+    vi: "Tám ion barium ở các góc, sáu ion oxide ở các mặt, một ion titanium bên trong. Xoay ô mạng cho đến khi không còn thấy độ dịch."
+checks:
+  - in: {turn: 25, tilt: 15}
+    out: {seen: 13.233183820, up: 187.200000000, down: 214.600000000, say: space}
+  - in: {turn: 0, tilt: 0}
+    out: {seen: 13.700000000, up: 187.200000000, down: 214.600000000, say: side}
+  - in: {turn: 0, tilt: 90}
+    out: {seen: 0.000000000, up: 187.200000000, down: 214.600000000, say: above}
+  - in: {turn: -90, tilt: 30}
+    out: {seen: 11.864548032, up: 187.200000000, down: 214.600000000, say: space}

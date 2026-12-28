@@ -1,0 +1,58 @@
+# P9, chapter 3. One photon in four steps, in two valleys with equal springs (a model): E00 is 20,000 cm⁻¹, one step of shaking is 1,200 cm⁻¹, and
+# each cooling takes as many steps as you choose. The still picture is p9-03-up-high-down-low in figs/P9/p9-03-maps.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: push
+    label: {en: "Size of each cooling, in rungs", vi: "Độ lớn mỗi lần nguội, tính bằng số bậc"}
+    min: 0
+    max: 5
+    step: 0.5
+    start: 3
+readout:
+  - key: up
+    label: {en: "Photon in", vi: "Photon vào"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: down
+    label: {en: "Photon out", vi: "Photon ra"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: shift
+    label: {en: "Stokes shift", vi: "Độ dịch Stokes"}
+    unit: "cm⁻¹"
+    digits: 0
+say:
+  one:
+    en: "Light lifts the molecule. The nuclei have not moved yet, so it arrives above the floor of the upper valley."
+    vi: "Ánh sáng nâng phân tử lên. Các hạt nhân chưa kịp dời chỗ, nên phân tử tới nơi ở phía trên đáy thung lũng trên."
+  two:
+    en: "The first cooling. The neighbours take the shaking within picoseconds, and the molecule rests on the lowest rung."
+    vi: "Lần nguội thứ nhất. Các phân tử lân cận nhận lấy dao động trong vài picô giây, và phân tử nghỉ ở bậc thấp nhất."
+  three:
+    en: "The glow. The way down is shorter than the way up, for it ends above the floor of the lower valley."
+    vi: "Phát quang. Đường xuống ngắn hơn đường lên, vì nó kết thúc ở phía trên đáy thung lũng dưới."
+  four:
+    en: "The second cooling. The molecule is back, and two pieces of heat are what the photon has lost."
+    vi: "Lần nguội thứ hai. Phân tử trở về chỗ cũ, và hai phần nhiệt chính là phần photon đã mất."
+  equal:
+    en: "The valleys stand exactly above each other. Nothing has to cool, and both photons are equal."
+    vi: "Hai thung lũng nằm thẳng trên nhau. Không có gì phải nguội, và hai photon bằng nhau."
+# The checks: 20,000 plus and minus 1,200 times the rungs.
+checks:
+  - in: {step: 1, push: 3}
+    out: {up: 23600.0, down: 16400.0, shift: 7200.0, say: one}
+  - in: {step: 2, push: 1}
+    out: {up: 21200.0, down: 18800.0, shift: 2400.0, say: two}
+  - in: {step: 3, push: 0.5}
+    out: {up: 20600.0, down: 19400.0, shift: 1200.0, say: three}
+  - in: {step: 4, push: 3}
+    out: {up: 23600.0, down: 16400.0, shift: 7200.0, say: four}
+  - in: {step: 4, push: 5}
+    out: {up: 26000.0, down: 14000.0, shift: 12000.0, say: four}
+  - in: {step: 2, push: 0}
+    out: {up: 20000.0, down: 20000.0, shift: 0.0, say: equal}

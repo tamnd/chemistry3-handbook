@@ -4,7 +4,7 @@ K. Mishra, Z. Wu, C. Erker, K. Müllen and T. Basché, "Suppressing non-radiativ
 
 ## What it is
 
-Dibenzoterrylene is a flat molecule of carbon and hydrogen that glows in the near infrared. The authors measured its yield and its lifetime in three liquids, with ordinary hydrogen and with all twenty hydrogen atoms replaced by deuterium. The two rate constants follow from these.
+Dibenzoterrylene is a flat molecule of carbon and hydrogen that glows in the near infrared. The authors measured its yield and its lifetime in three liquids, with ordinary hydrogen and with 18 to 20 of the twenty hydrogen atoms replaced by deuterium. The two rate constants follow from these.
 
 ## Files
 

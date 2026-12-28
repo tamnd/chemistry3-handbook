@@ -65,15 +65,15 @@ Còn một phép thử nữa chẳng tốn gì. Một liên kết mềm bị dã
 
 ## Chắc chắn đến đâu? {#sec:hcl-doubt}
 
-Một con số không kèm độ không chắc chắn chỉ là nửa con số. Vậy hãy đi dọc theo chuỗi phép tính một lần nữa và mang theo sự nghi ngờ.
+Một con số không kèm độ không đảm bảo chỉ là nửa con số. Vậy hãy đi dọc theo chuỗi phép tính một lần nữa và mang theo sự nghi ngờ.
 
 Bản báo cáo năm 1960 nói rằng các vạch của nó chính xác đến khoảng 0,02 cm⁻¹. Điều đó làm gì với các hằng số? Với cặp đầu tiên, hai sai số 0,02 làm hiệu số sai 0,03, rồi con số này được chia cho 6: $\tilde B_0$ sai 0,005. Cặp cuối, R(8) và P(10), được chia cho 38. Cùng sai số ấy, ở đó chỉ còn 0,0007. *Vạch ở xa là đòn bẩy dài.* Mọi cặp cùng nhau cho 0,001.
 
 ::: figure fig:hcl-doubt {fig=p5-05-each-step-and-its-doubt width=1}
-Mỗi bước của phép tính, với con số, độ không chắc chắn, và lí do của nó. Các độ không chắc chắn được tính cho những vạch chính xác đến 0,02 cm⁻¹.
+Mỗi bước của phép tính, với con số, độ không đảm bảo, và lí do của nó. Các độ không đảm bảo được tính cho những vạch chính xác đến 0,02 cm⁻¹.
 :::
 
-Bước cuối cùng thì tử tế. Độ dài đi theo $1/\sqrt{\tilde B_\mathrm{e}}$, nên độ không chắc chắn tính bằng phần trăm giảm một nửa. Một phần vạn ở $\tilde B_\mathrm{e}$ là nửa phần vạn ở độ dài. Rốt cuộc, vị trí của các vạch chỉ để lại một độ không chắc chắn 0,01 pm.
+Bước cuối cùng thì tử tế. Độ dài đi theo $1/\sqrt{\tilde B_\mathrm{e}}$, nên độ không đảm bảo tính bằng phần trăm giảm một nửa. Một phần vạn ở $\tilde B_\mathrm{e}$ là nửa phần vạn ở độ dài. Rốt cuộc, vị trí của các vạch chỉ để lại một độ không đảm bảo 0,01 pm.
 
 Và có một loại sai số chẳng gây hại gì. Giả sử thang đo của máy lệch 0,1 cm⁻¹, như nhau cho mọi vạch. Khi ấy điểm giữa sai 0,1. Nhưng mọi hiệu số giữ nguyên, và độ dài cũng vậy. Đó là một lí do tốt để thích các hiệu số.
 

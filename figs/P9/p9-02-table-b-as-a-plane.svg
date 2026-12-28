@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.32pt" height="248.47pt" viewBox="0 0 375.32 248.47">
 <!-- figure p9-02-table-b-as-a-plane from figs/P9/p9-02-graphs.py, function plane; fig:jab-plane -->
-<metadata id="m3-figure">{"name": "p9-02-table-b-as-a-plane", "source": "figs/P9/p9-02-graphs.py", "function": "plane", "labels": ["fig:jab-plane"], "sha256": "ca29d38b0468b6ac3c500afd8740d0e547e66420952ea35100004ac9d6e080b6", "kind": "graph", "alt": "A plane with the rate constant of the light to the right, from ten to the fourth to ten to the ninth per second, and of the loss upward, from ten to the sixth to ten to the ninth. Slanted lines of equal yield for 0.01, 0.1, 0.5 and 0.9. EGFP, mVenus and mTurquoise2 stand at the same place to the right, mTurquoise2 lower. Quinine lies near the line 0.5, lower and to the left. The complex of ruthenium stands far to the left between 0.01 and 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-table-b-as-a-plane", "source": "figs/P9/p9-02-graphs.py", "function": "plane", "labels": ["fig:jab-plane"], "sha256": "e1949543b93a4ad9572f6a7f6eaa615d02a430a6aaadb096db2aa4762ba0001b", "kind": "graph", "alt": "A plane with the rate constant of the light to the right, from ten to the fourth to ten to the ninth per second, and of the loss upward, from ten to the sixth to ten to the ninth. Slanted lines of equal yield for 0.01, 0.1, 0.5 and 0.9. EGFP, mVenus and mTurquoise2 stand at the same place to the right, mTurquoise2 lower. Quinine lies near the line 0.5, lower and to the left. The complex of ruthenium stands far to the left between 0.01 and 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -148,7 +148,7 @@
 <path fill="none" stroke-width="0.996" stroke="#9ca3af" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 109.42 -210.5 L 292.54 -24.35 " transform="matrix(0.998, 0, 0, -0.998, -1.685, 2.551)"/>
 <path fill="none" stroke-width="0.996" stroke="#9ca3af" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 167.67 -210.5 L 350.79 -24.35 " transform="matrix(0.998, 0, 0, -0.998, -1.685, 2.551)"/>
 <path fill="none" stroke-width="0.996" stroke="#9ca3af" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 225.92 -210.5 L 350.79 -83.57 " transform="matrix(0.998, 0, 0, -0.998, -1.685, 2.551)"/>
-<path fill="#ffffff" d="M 212.45 133.15 L 246.73 133.15 L 246.73 122.23 L 212.45 122.23 Z M 212.45 133.15 "/>
+<path fill="#ffffff" d="M 212.59 133.01 L 246.87 133.01 L 246.87 122.09 L 212.59 122.09 Z M 212.59 133.01 "/>
 <path fill="#ffffff" d="M 282.34 153.49 L 335.83 153.49 L 335.83 142.57 L 282.34 142.57 Z M 282.34 153.49 "/>
 <path fill="#ffffff" d="M 87.13 207.26 L 185.91 207.26 L 185.91 196.31 L 87.13 196.31 Z M 87.13 207.26 "/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 43.09 -210.5 L 45.55 -210.5 " transform="matrix(0.998, 0, 0, -0.998, -1.685, 2.551)"/>
@@ -163,7 +163,7 @@
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 350.79 -212.97 L 350.79 -210.5 " transform="matrix(0.998, 0, 0, -0.998, -1.685, 2.551)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 45.55 -210.5 L 45.55 -24.35 " transform="matrix(0.998, 0, 0, -0.998, -1.685, 2.551)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 45.55 -210.5 L 350.79 -210.5 " transform="matrix(0.998, 0, 0, -0.998, -1.685, 2.551)"/>
-<path fill="#1d4ed8" d="M 256.64 127.69 C 256.64 126.26 255.48 125.11 254.05 125.11 C 252.62 125.11 251.47 126.26 251.47 127.69 C 251.47 129.12 252.62 130.27 254.05 130.27 C 255.48 130.27 256.64 129.12 256.64 127.69 Z M 256.64 127.69 "/>
+<path fill="#1d4ed8" d="M 256.78 127.55 C 256.78 126.12 255.62 124.96 254.2 124.96 C 252.77 124.96 251.61 126.12 251.61 127.55 C 251.61 128.98 252.77 130.13 254.2 130.13 C 255.62 130.13 256.78 128.98 256.78 127.55 Z M 256.78 127.55 "/>
 <path fill="#1d4ed8" d="M 312.16 77.2 C 312.16 75.77 311.01 74.61 309.58 74.61 C 308.15 74.61 306.99 75.77 306.99 77.2 C 306.99 78.62 308.15 79.79 309.58 79.79 C 311.01 79.79 312.16 78.62 312.16 77.2 Z M 312.16 77.2 "/>
 <path fill="#1d4ed8" d="M 312.36 135.64 C 312.36 134.21 311.2 133.05 309.78 133.05 C 308.35 133.05 307.19 134.21 307.19 135.64 C 307.19 137.07 308.35 138.22 309.78 138.22 C 311.2 138.22 312.36 137.07 312.36 135.64 Z M 312.36 135.64 "/>
 <path fill="#1d4ed8" d="M 312.87 81.05 C 312.87 79.62 311.71 78.46 310.29 78.46 C 308.86 78.46 307.7 79.62 307.7 81.05 C 307.7 82.47 308.86 83.63 310.29 83.63 C 311.71 83.63 312.87 82.47 312.87 81.05 Z M 312.87 81.05 "/>
@@ -321,13 +321,13 @@
 <use xlink:href="#glyph-2-16" x="174.447" y="22.219"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-17" x="217.237" y="129.877"/>
-<use xlink:href="#glyph-2-18" x="221.737" y="129.877"/>
-<use xlink:href="#glyph-2-1" x="226.488" y="129.877"/>
-<use xlink:href="#glyph-2-6" x="228.913" y="129.877"/>
-<use xlink:href="#glyph-2-1" x="233.762" y="129.877"/>
-<use xlink:href="#glyph-2-6" x="236.187" y="129.877"/>
-<use xlink:href="#glyph-2-15" x="241.036" y="129.877"/>
+<use xlink:href="#glyph-2-17" x="217.378" y="129.736"/>
+<use xlink:href="#glyph-2-18" x="221.879" y="129.736"/>
+<use xlink:href="#glyph-2-1" x="226.63" y="129.736"/>
+<use xlink:href="#glyph-2-6" x="229.054" y="129.736"/>
+<use xlink:href="#glyph-2-1" x="233.904" y="129.736"/>
+<use xlink:href="#glyph-2-6" x="236.329" y="129.736"/>
+<use xlink:href="#glyph-2-15" x="241.178" y="129.736"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-19" x="281.515" y="71.947"/>

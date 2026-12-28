@@ -8,6 +8,9 @@ chbFigure("cbr-turns-to-grams", (function () {
   function grams(p, m) { return 1000 * PD / (m * Math.pow(10, p)); }
   function log(x) { return Math.log(x) / Math.LN10; }
   function short(g) { return g >= 10 ? g.toFixed(0) : g >= 1 ? g.toFixed(1) : g >= 0.1 ? g.toFixed(2) : g >= 0.01 ? g.toFixed(3) : g.toFixed(4); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -26,7 +29,7 @@ chbFigure("cbr-turns-to-grams", (function () {
       out += text(Math.round(x + (right ? 8 : 10)), Math.round(y - (right ? 25 : 10)), short(m.grams) + " g", right ? "end" : "start", MASS);
       out += text(X0 - 50, 296, vi ? "đá phía sau kim loại" : "rock behind the metal", "start", GONE);
       out += '<rect x="' + (X0 - 50) + '" y="304" width="' + t.f2(Math.max(m.rock / 42600 * 420, 1)) + '" height="16" style="fill:' + GONE + ";fill-opacity:.3;stroke:" + ink(GONE) + '"/>';
-      return out + text(X1, 296, m.rock.toFixed(m.rock < 10 ? 1 : 0) + " kg", "end", GONE);
+      return decimals(out + text(X1, 296, m.rock.toFixed(m.rock < 10 ? 1 : 0) + " kg", "end", GONE), t);
     }
   };
 })());

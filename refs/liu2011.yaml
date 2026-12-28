@@ -1,0 +1,14 @@
+key: liu2011
+type: article
+authors: [Zheyun Liu, Chuang Tan, Xunmin Guo, Ya-Ting Kao, Jiang Li, Lijuan Wang, Aziz Sancar, Dongping Zhong]
+title: "Dynamics and mechanism of cyclobutane pyrimidine dimer repair by DNA photolyase"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 108
+number: 36
+year: 2011
+pages: 14831-14836
+doi: 10.1073/pnas.1110927108
+open: false
+note: "The ring opens in two steps within 90 ps, and the whole repair takes 700 ps. We read the abstract only."
+uses:
+  P9/11: "The times of the repair."

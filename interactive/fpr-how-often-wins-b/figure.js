@@ -11,6 +11,9 @@ chbFigure("fpr-how-often-wins-b", (function () {
     return 0.5 + s * h / 3 / Math.sqrt(2 * Math.PI);
   }
   function hill(x, mid, s) { var u = Math.log(x / mid) / s; return Math.exp(-u * u / 2) / x; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -31,7 +34,7 @@ chbFigure("fpr-how-often-wins-b", (function () {
       out += '<line class="axis" x1="' + L + '" y1="' + FOOT + '" x2="' + R + '" y2="' + FOOT + '"/>';
       out += text(8, 18, vi ? "nét liền: A, trung vị 1" : "full line: A, middle 1", "start", MASS) + text(W - 8, 18, (vi ? "nét đứt: B, trung vị " : "broken line: B, middle ") + v.ratio.toFixed(2), "end", PAPER);
       out += text(W - 8, 42, (vi ? "B lớn hơn trong " : "B is larger in ") + Math.round(m.larger) + (vi ? " trên 100 cặp" : " of 100 pairs"), "end");
-      return out + text(Math.round((L + R) / 2), FOOT + 40, vi ? "kết quả, chia cho trung vị của A" : "result, divided by the middle of A", "middle");
+      return decimals(out + text(Math.round((L + R) / 2), FOOT + 40, vi ? "kết quả, chia cho trung vị của A" : "result, divided by the middle of A", "middle"), t);
     }
   };
 })());

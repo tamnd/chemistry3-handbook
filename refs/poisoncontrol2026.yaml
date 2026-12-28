@@ -42,6 +42,7 @@ uses:
   M1/01: "How to rinse an eye with salt water in it, in the lab with one bowl."
   M2/00: "How to rinse an eye, on the kit page."
   M2/03: "First aid for salt in an eye, in the lab with a cup of salt."
+  M3/11: "How long to rinse an eye."
   O2/00: "How to rinse an eye, on the kit page."
   O2/12: "First aid for the eye, in the lab with fish and lemon."
   P3/02: "First aid for a grain in an eye, in the lab with sand."
@@ -71,4 +72,4 @@ uses:
   T2/00: "How to rinse an eye, on the kit page."
   T3/00: "How to rinse an eye, on the kit page."
   T4/00: "How to rinse an eye, on the kit page."
-  M3/11: "How long to rinse an eye."
+  T6/00: "How to rinse an eye, on the kit page."

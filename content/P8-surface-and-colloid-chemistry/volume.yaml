@@ -5,7 +5,7 @@ description: >-
 slug: surface-and-colloid-chemistry
 level: undergraduate
 year: 4
-budget: 400                      # the number of the catalogue; the plan needs more and gets a new number from the built Chapters 1 and 8 (plan, Section 2.3)
+budget: 668                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 580, solutions 50, index 2; front matter 14 and back matter 22 are those of the plan
 prerequisites: [P7]
 math3: []
 phys3: []

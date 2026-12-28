@@ -4,6 +4,9 @@ chbFigure("spread-the-can", (function () {
   var W = 400, H = 220, PAINT = "#0F766E", WATER = "#0284C7", HAIR = "#7C2D12", FLOOR = 190, K = 0.38;
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 74%, var(--ink, #1a1a1a))"'; }
   function text(c, x, y, s, a) { return '<text class="' + c + '" x="' + x + '" y="' + y + '" text-anchor="' + (a || "middle") + '">' + s + "</text>"; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -32,7 +35,7 @@ chbFigure("spread-the-can", (function () {
       out.push('<circle cx="358" cy="' + (FLOOR - 35 * K) + '" r="' + 35 * K + '" fill="' + HAIR + '" fill-opacity="0.5" stroke-width="1" ' + ink("stroke", HAIR) + "/>");
       out.push(text("num", 215, FLOOR - wet - 6, Math.round(m.wet) + " µm"), text("num", 289, FLOOR - dry - 6, Math.round(m.dry) + " µm"), text("num", 358, FLOOR - 70 * K - 6, "70 µm"));
       out.push(text("lab", 215, 208, vi ? "ướt" : "wet"), text("lab", 289, 208, vi ? "khô" : "dry"), text("lab", 358, 208, vi ? "sợi tóc" : "a hair"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

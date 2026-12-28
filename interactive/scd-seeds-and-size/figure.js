@@ -6,6 +6,9 @@ chbFigure("scd-seeds-and-size", (function () {
     var r = MM * mm / 2;
     return '<circle class="' + cls + '" cx="' + x + '" cy="' + (FOOT - r).toFixed(2) + '" r="' + r.toFixed(2) + '" stroke="currentColor" stroke-width="0.8"/>';
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -28,7 +31,7 @@ chbFigure("scd-seeds-and-size", (function () {
       out.push('<line class="axis" x1="24" y1="38" x2="' + (24 + MM) + '" y2="38"/><line class="axis" x1="24" y1="34" x2="24" y2="42"/>');
       out.push('<line class="axis" x1="' + (24 + MM) + '" y1="34" x2="' + (24 + MM) + '" y2="42"/>');
       out.push('<text class="num" x="' + (24 + MM / 2) + '" y="28" text-anchor="middle">1 mm</text>');
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

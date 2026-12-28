@@ -20,7 +20,7 @@ assert round(GUIDE["Mn"] / PLASMA["Mn"][1]) == 36 == min(round(GUIDE[m] / PLASMA
 def limits(c):
     page(c, FULL, H)
     f = ph.Frame(c, (0, 4), (0, 8), box=(2.6, 1.1, 12.7, 6.9))
-    f.axes("", "", "", "", xticks=range(5), xticklabels=("1", "10", "100", "1,000", "10,000"), yticks=(), grid=True, over=(0.2, 0))
+    f.axes("", "", "", "", xticks=range(5), xticklabels=("1", "10", "100", "1{,}000", "10{,}000"), yticks=(), grid=True, over=(0.2, 0))
     for k, m in enumerate(ORDER):
         y, low = 7.5 - k, math.log10(PLASMA[m][1])
         words(c, 2.4, f(0, y)[1], METALS[m], pos="left")

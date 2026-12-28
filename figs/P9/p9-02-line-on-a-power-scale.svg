@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-02-line-on-a-power-scale from figs/P9/p9-02-graphs.py, function line; fig:jab-line-figure -->
-<metadata id="m3-figure">{"name": "p9-02-line-on-a-power-scale", "source": "figs/P9/p9-02-graphs.py", "function": "line", "labels": ["fig:jab-line-figure"], "sha256": "ca29d38b0468b6ac3c500afd8740d0e547e66420952ea35100004ac9d6e080b6", "kind": "graph", "alt": "The counts of the 5000 photons on a scale of powers of ten against the time. Open rings follow a straight line from about 800 down to a few. Dashed lines show that the line falls to a tenth in 6.9 nanoseconds. After 12 nanoseconds the rings scatter."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-line-on-a-power-scale", "source": "figs/P9/p9-02-graphs.py", "function": "line", "labels": ["fig:jab-line-figure"], "sha256": "e1949543b93a4ad9572f6a7f6eaa615d02a430a6aaadb096db2aa4762ba0001b", "kind": "graph", "alt": "The counts of the 5000 photons on a scale of powers of ten against the time. Open rings follow a straight line from about 800 down to a few. Dashed lines show that the line falls to a tenth in 6.9 nanoseconds. After 12 nanoseconds the rings scatter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

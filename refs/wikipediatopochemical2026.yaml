@@ -1,0 +1,11 @@
+key: wikipediatopochemical2026
+type: web
+title: "Topochemical polymerization"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Topochemical_polymerization"
+accessed: 2026-12-28
+open: true
+note: "For the rule of Schmidt: double bonds in a crystal join when they lie parallel, 3.5 to 4.2 Å apart. The page also says that there are exceptions."
+uses:
+  P9/11: "The distance of two double bonds in a crystal."

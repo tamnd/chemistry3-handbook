@@ -10,7 +10,7 @@ Nhà hoá học hỏi một phản ứng làm gì. Trong một cái cốc thì g
 
 ## Bốn câu hỏi {#sec:t1-four-questions}
 
-Hãy lấy một nhà máy và ở lại với nó. Một vòng làm ra ammonia từ nitơ và hydrogen. Trong một lượt qua lò phản ứng chỉ có một phần nhỏ phản ứng, nên phần còn lại quay về và thử lại. @fig:t1-four-parts-one-plant có những con số tròn của Chương 5.
+Hãy lấy một nhà máy và ở lại với nó. Một vòng làm ra ammonia từ nitơ và hydrogen (hiđro). Trong một lượt qua lò phản ứng chỉ có một phần nhỏ phản ứng, nên phần còn lại quay về và thử lại. @fig:t1-four-parts-one-plant có những con số tròn của Chương 5.
 
 ::: figure fig:t1-four-parts-one-plant {fig=t1-00-four-parts-one-plant width=1}
 Một nhà máy, và những chỗ mà bốn phần của sách này đặt câu hỏi của mình. Các con số là của một mô hình, tính cho mỗi 100 mol khí mới (@sec:rec-six-plants).

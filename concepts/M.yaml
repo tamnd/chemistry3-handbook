@@ -853,19 +853,19 @@
     vi: chất điện môi
   forms:
     en: [dielectrics]
-  home: M3/07-materials-that-answer-to-a-field
+  home: M3/07-materials-that-answer-to-a-field/02-charges-that-lean
   prerequisites: [band-gap]
 - id: electric-polarization
   term:
     en: electric polarization
     vi: độ phân cực điện
-  home: M3/07-materials-that-answer-to-a-field
+  home: M3/07-materials-that-answer-to-a-field/02-charges-that-lean
   prerequisites: [dielectric, polarizability]
 - id: dielectric-breakdown
   term:
     en: dielectric breakdown
     vi: sự đánh thủng điện môi
-  home: M3/07-materials-that-answer-to-a-field
+  home: M3/07-materials-that-answer-to-a-field/06-choosing-a-dielectric
   prerequisites: [dielectric]
 - id: ferromagnetism
   term:
@@ -981,13 +981,13 @@
     vi: vật liệu compozit
   forms:
     en: [composites]
-  home: M3/12-joining-unlike-things
+  home: M3/12-joining-unlike-things/01-a-bone-is-a-pair
   prerequisites: [microstructure]
 - id: rule-of-mixtures
   term:
     en: rule of mixtures
     vi: quy tắc trộn
-  home: M3/12-joining-unlike-things
+  home: M3/12-joining-unlike-things/02-two-limits
   prerequisites: [composite-material, young-modulus]
 - id: critical-fibre-length
   term:
@@ -995,13 +995,13 @@
     vi: chiều dài tới hạn của sợi
   forms:
     en: [critical lengths]
-  home: M3/12-joining-unlike-things
+  home: M3/12-joining-unlike-things/04-the-face-between
   prerequisites: [rule-of-mixtures, shear-stress]
 - id: crack-bridging
   term:
     en: bridging of a crack
     vi: sự bắc cầu qua vết nứt
-  home: M3/12-joining-unlike-things
+  home: M3/12-joining-unlike-things/05-a-crack-that-loses-its-way
   prerequisites: [composite-material, fracture-toughness]
 - id: fatigue
   term:

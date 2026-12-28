@@ -33,7 +33,7 @@ chbFigure("kie-opens", (function () {
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' +
         molecule(115, v, -19.47, STIFF, m.four, true, t) + molecule(335, v, 0, SOFT, m.three, false, t) +
         lab("lab", 115, 18, vi ? "bốn nhóm: chật" : "four neighbours: crowded") + lab("lab", 335, 18, vi ? "ba nhóm: có chỗ trống" : "three neighbours: room") +
-        lab("lab", 115, 250, (vi ? "cứng: 1.350" : "stiff: 1,350") + " cm⁻¹") + lab("lab", 335, 250, (vi ? "mềm: 800" : "soft: 800") + " cm⁻¹");
+        lab("lab", 115, 250, (vi ? "cứng: 1350" : "stiff: 1,350") + " cm⁻¹") + lab("lab", 335, 250, (vi ? "mềm: 800" : "soft: 800") + " cm⁻¹");
     },
   };
 })());

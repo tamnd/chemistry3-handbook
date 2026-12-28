@@ -16,7 +16,7 @@ You need about 45 minutes. Before the lab an adult cuts two squares of about 15 
 
 ::: safety
 
-- **Eyes:** everybody at the table wears safety glasses, because blue water splashes when you rinse. If it gets into an eye, rinse with much water from the tap and call the poison centre.
+- **Eyes:** everybody at the table wears safety glasses, because blue water splashes when you rinse. If it gets into an eye, rinse at once with much running water. Somebody calls the poison centre while you rinse, and you do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Only this.** Only food colour from a food shop, at most five drops, and water from the tap. No other dye, no cleaning product, nothing warm and nothing heated. No cloth that somebody still wants to wear.
 - **Allergy:** a person who does not tolerate food colours does not do this lab.
 - **Not for food.** Nobody drinks from a lab, and nobody eats at the table. Write "LAB, do not drink" on the bowls and the jug. The bowls, the jug, the spoon and the tray do not go back to the kitchen.

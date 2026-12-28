@@ -29,6 +29,9 @@ chbFigure("heat-the-liquid", (function () {
   };
   function text(c, x, y, s, anchor) { return '<text class="' + c + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (anchor || "middle") + '">' + s + "</text>"; }
   function ink(hex) { return "color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -49,7 +52,7 @@ chbFigure("heat-the-liquid", (function () {
       out += '<path class="axis" d="M' + X0 + " " + TOP + "V" + FOOT + "H" + X1 + '" style="fill:none"/>';
       [0.4, 0.6, 0.8, 1, 1.2].forEach(function (x) { out += '<line class="axis" x1="' + t.f2(X(x)) + '" x2="' + t.f2(X(x)) + '" y1="' + FOOT + '" y2="' + (FOOT + 4) + '"/>' + text("num", X(x) - (x > 1.1 ? 4 : 0), FOOT + 17, x); });
       out += text("lab", X(0.45), Y(0.25), D[v.T].near.toFixed(1)) + text("lab", 8, 22, "g(r)", "start") + text("lab", X1, 18, v.T + " K", "end") + text("lab", (X0 + X1) / 2, FOOT + 40, vi ? "khoảng cách r, nm" : "distance r, nm");
-      return out;
+      return decimals(out, t);
     }
   };
 })());

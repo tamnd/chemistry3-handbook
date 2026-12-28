@@ -14,6 +14,9 @@ chbFigure("shift-stays-when-the-lamp-changes", (function () {
     }
     return s + text("num", Math.max(40, Math.min(415, (a + b) / 2)), y - 57, below);
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -27,7 +30,7 @@ chbFigure("shift-stays-when-the-lamp-changes", (function () {
       for (k = 25000; k >= 10000; k -= 5000) out += '<path class="axis" d="M' + t.f2(up(k)) + ' 92v5"/>' + text("num", up(k), 109, k);
       for (k = 400; k <= 900; k += 100) out += '<path class="axis" d="M' + t.f2(low(k)) + ' 212v5"/>' + text("num", low(k), 229, k);
       out += text("lab", 24, 16, vi ? "đen: đèn, cam: vạch mới" : "black: the lamp, orange: the new line", "start");
-      return out + text("lab", 436, 127, vi ? "số sóng, cm⁻¹" : "wavenumber, cm⁻¹", "end") + text("lab", 436, 248, vi ? "bước sóng, nm" : "wavelength, nm", "end");
+      return decimals(out + text("lab", 436, 127, vi ? "số sóng, cm⁻¹" : "wavenumber, cm⁻¹", "end") + text("lab", 436, 248, vi ? "bước sóng, nm" : "wavelength, nm", "end"), t);
     }
   };
 })());
