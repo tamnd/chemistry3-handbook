@@ -30,7 +30,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. An aldehyde R–CH=O meets an amine $\ce{R'-NH2}$. Which bond do they form at the end, and what leaves?
+1. An aldehyde $\ce{R-CHO}$ meets an amine $\ce{R'-NH2}$. Which bond do they form at the end, and what leaves?
 2. Glucose is a ring most of the time. What do you find at carbon 1 when the ring is open?
 3. The rate constant of a reaction gets larger when it is warmer. Which quantity in the equation of Arrhenius says how much larger?
 4. A cracker and a cucumber stand on the table. In which of them is the water activity near 1?

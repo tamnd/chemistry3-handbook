@@ -50,7 +50,7 @@ Brown of a powder against time in two rooms. Invented numbers from the model of 
 - *(a)* What do you *see* in a tin that stood at 30 °C, and after how many months?
 - *(b)* And at 10 °C?
 - *(c)* Draw the particles that meet: a protein with its lysine side chains, lactose, and a few molecules of water. What does the warmth change in your drawing?
-- *(d)* Write the equation for the first step with R–$\ce{NH2}$ for the protein.
+- *(d)* Write the equation for the first step with $\ce{R-NH2}$ for the protein.
 :::
 
 ::: exercise exr:mad-draw-the-aldehyde {level=2 kind=context}
@@ -129,7 +129,7 @@ How fast the colour of dried longan got worse in bags with nitrogen, at four tem
 :::
 
 ::: exercise exr:mad-what-to-measure {level=3 kind=context}
-**"Now with less risk."** A maker has changed the potato and writes on the bag that the crisps are now healthier. He has one number: 30 percent less acrylamide.
+"Now with less risk." A maker has changed the potato and writes on the bag that the crisps are now healthier. He has one number: 30 percent less acrylamide.
 
 - *(a)* Which measurements would you want to see for the sentence "there is less acrylamide in it"? Think of varieties, months, bags and doubts.
 - *(b)* Which measurements would you want for the sentence "it is healthier"? Why is this a different kind of question?

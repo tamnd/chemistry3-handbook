@@ -70,7 +70,7 @@ The wrong picture (crossed out) and the better one. Wrong: from white to black i
 ::: misconception mis:mad-hotter-is-only-faster (Hotter is the same, only faster)
 "At 200 °C I get in ten minutes what I get at 150 °C in an hour." The colour, perhaps. What about the smell?
 
-Each branch of @fig:mad-map has its own activation energy. A branch with a high energy gains more from heat than one with a low energy. So the shares of the products shift. @exr:mad-two-branches gives an example: with 80 and 120 kJ/mol, the ratio of two smells changes by a factor of 1.7 from 150 to 170 °C. Equal brown does not mean equal in all things.
+Each branch of @fig:mad-map has its own activation energy. A branch with a high energy gains more from heat than one with a low energy. So the shares of the products shift. @exr:mad-two-branches gives an example: with 80 and 120 kJ/mol, the ratio of two smells changes by a factor of 1.7 from 150 to 170 °C. Equal brown does not mean equal in all things. @sec:mad-the-factor has the equation behind this.
 :::
 
 ::: misconception mis:mad-colour-shows-acrylamide (The colour shows the acrylamide)
