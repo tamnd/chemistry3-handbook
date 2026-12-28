@@ -54,7 +54,7 @@ A laboratory finds 0.53 g of nitrogen in 100 g of milk. How much protein is this
 :::
 
 ::: exercise exr:egg-one-hour {level=2 kind=computation}
-@fig:egg-problem-slabs shows the middle of two flat pieces, P and Q, that went into water of 60 °C at the same moment. P is 2 cm thick. How thick is Q? How thick may a piece be, if its middle has to have gone nine tenths of the way after one hour? Your piece should be ready in half an hour. How thick may it be then?
+@fig:egg-problem-slabs shows the middle of two flat pieces, P and Q, that went into water of 60 °C at the same moment. P is 2 cm thick. How thick is Q? How thick may a piece be, if its middle has to have gone nine tenths of the way after one hour? And after half an hour? These are times for the heat to walk in, and no cooking times (@sec:egg-two-questions).
 :::
 
 ::: figure fig:egg-problem-slabs {fig=e3-04-problem-two-slabs width=1}

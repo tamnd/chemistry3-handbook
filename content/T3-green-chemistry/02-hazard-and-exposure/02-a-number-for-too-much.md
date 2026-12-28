@@ -60,7 +60,7 @@ They wrote the first ones in a hurry.
 Sixty years of first limits. Dates from Borak and Brosseau [@borak2015].
 :::
 
-The first known limit for the air of a workplace is from 1883. The scientist Max Gruber studied carbon monoxide on animals and on himself. In 1921 an office for mines in the United States printed a paper with 33 substances. In 1945 Warren Cook collected 132 chemicals into one list. His reasons for all of them filled ten pages [@borak2015].
+The first known limit for the air of a workplace is from 1883. The scientist Max Gruber studied carbon monoxide on animals and on himself. Nobody should do that again: this gas has no colour and no smell, and it kills [@epaco2026]. In 1921 an office for mines in the United States printed a paper with 33 substances. In 1945 Warren Cook collected 132 chemicals into one list. His reasons for all of them filled ten pages [@borak2015].
 
 Some of these reasons are still worth reading. For one gas the animals had shown nothing after eight hours, and nobody had tested longer. So the list says that a value of 100 parts in a million "is arbitrarily suggested" [@borak2015]. That is honest. But in a table a suggestion looks the same as a measurement. A later study looked behind a well-known list of limits. For 15 substances the reasons rested only on unpublished messages from companies [@castleman1988].
 
