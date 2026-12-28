@@ -50,7 +50,7 @@ Phần carbon trong khối lượng là 0,856 với polyethylene, 0,625 với PE
 
 Chỉ một nhãn là sai theo nghĩa đơn giản, và đó là E. Máy đếm là một quan toà giỏi cho đúng một câu ấy, "từ thực vật". Phần lớn những rắc rối khác không nằm ở lời nói dối mà nằm ở chỗ bỏ trống.
 
-F và G là điều bất ngờ. Cái chai "một nửa từ thực vật" chứa nhiều carbon già hơn cái chai mỏng không có gì từ thực vật, 12,8 so với 12,0 gam. Một tỉ lệ không bao giờ đứng một mình mà thiếu khối lượng. Đó là quy tắc của Chương 1, và ở đây nó cắn thật.
+F và G là điều bất ngờ. Cái chai "một nửa từ thực vật" chứa nhiều carbon già hơn cái chai mỏng không có gì từ thực vật, 12,8 so với 12,0 gam. Đừng bao giờ nêu một tỉ lệ mà thiếu khối lượng. Đó là quy tắc của Chương 1, và ở đây ta thấy rõ nó quan trọng thế nào.
 
 Trong chai C, một phần năm của glycol đến từ thực vật: nếu là toàn bộ thì $f$ sẽ là 0,20. Một cái nhãn dám kí tên có thể là: "4 phần trăm carbon trong chai này đến từ thực vật." Câu ấy hơn mười từ, và chẳng ai chịu in nó. Có lẽ bạn đã tìm được câu ngắn hơn.
 

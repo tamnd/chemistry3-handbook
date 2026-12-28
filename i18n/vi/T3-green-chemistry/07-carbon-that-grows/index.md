@@ -35,10 +35,10 @@ Học xong chương này, bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-Bạn cần biết cân bằng một công thức, và ý rằng khối lượng không mất đi (@def:mbl-mass-balance). Bạn cần mức tiết kiệm nguyên tử (@def:cta-atom-economy). Từ tập P2, bạn cần chu kì bán huỷ (@def:fas-half-life), và từ tập M1 là các từ monomer và polymer (@def:gnt-monomer, @def:gnt-polymer). Tập E2 đã kể carbon của không khí đi về đâu (@sec:ghg-account).
+Bạn cần biết cân bằng một công thức, và ý rằng khối lượng không mất đi (@def:mbl-mass-balance). Bạn cần mức tiết kiệm nguyên tử (@def:cta-atom-economy). Từ tập P2, bạn cần chu kì bán huỷ (@def:fas-half-life), với chất phóng xạ thì gọi là chu kì bán rã, và từ tập M1 là các từ monomer và polymer (@def:gnt-monomer, @def:gnt-polymer). Tập E2 đã kể carbon của không khí đi về đâu (@sec:ghg-account).
 
 1. Carbon chiếm phần nào trong khối lượng của carbon dioxide?
-2. Một chất có chu kì bán huỷ 5700 năm. Sau 11 400 năm, còn lại bao nhiêu?
+2. Một chất phóng xạ có chu kì bán rã 5700 năm. Sau 11 400 năm, còn lại bao nhiêu?
 3. Mắt xích của polyethylene là gì, và một mol của nó nặng bao nhiêu?
 4. Một hecta có bao nhiêu mét vuông?
 
