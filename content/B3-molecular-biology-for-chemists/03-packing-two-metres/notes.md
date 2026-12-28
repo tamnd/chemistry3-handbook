@@ -31,7 +31,7 @@ No person has done @lab:pkg-a-strip-with-a-turn or @lab:pkg-round-the-bead yet. 
 
 ## Where it goes
 
-Chapter 4 meets the turning strand again at the fork. Chapter 5 tells why a marked C is a weak place. In Chapter 6 a bead can lie on a start, and a loop can bring a switch close to it. The marks as a code of their own are a subject of Volume B8. Knots and the proof that $Lk$ stays are in Math 3.0, and to pull one molecule with light is in Volume A13.
+Chapter 4 meets the turning strand again at the fork. Chapter 5 tells why a marked C is a weak place. In Chapter 6 a bead can lie on a start, and a loop can bring a switch close to it. The marks as a code of their own are a subject of Volume B8. Knots and the proof that $\mathrm{Lk}$ stays are in Math 3.0, and to pull one molecule with light is in Volume A13.
 
 ## Other books
 
@@ -40,5 +40,5 @@ The article of Maeshima and others on the loose heap is free to read, and it tel
 ## Talk about it
 
 1. A picture stood in schoolbooks for thirty years and is wrong for most cells. Who should have noticed, and how?
-2. Is a number like $Lk$ a property of a molecule, as its mass is? What speaks for it, and what against it?
+2. Is a number like $\mathrm{Lk}$ a property of a molecule, as its mass is? What speaks for it, and what against it?
 3. Where else do people pack something so that they can still find a page in it? Think of a library, a kitchen or a file on a computer.
