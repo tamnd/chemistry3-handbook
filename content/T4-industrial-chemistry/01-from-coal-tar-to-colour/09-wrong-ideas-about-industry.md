@@ -23,7 +23,7 @@ The same story twice. Above is the wrong idea: a boy, a flask, an industry. Belo
 
 **Why it feels right.** We know the names of the first ones. And a patent sounds like a prize for being first.
 
-**What is wrong.** Britain was first with dyes from tar, and 22 years later Germany made four times as much (@fig:tar-two-countries). Runge was first with a blue from tar and earned nothing from it. Perkin did get rich, and so the idea has a true example. But a patent ends, it does not cross each border, and a learning curve helps the one who has *made more*, not the one who began (@sec:tar-learning).
+**What is wrong.** Britain was first with dyes from tar, and 22 years later Germany made four times as much (@fig:tar-two-countries). Runge saw a blue from tar in 1834, and no industry came from it. Perkin did earn enough to live on when he was 36 (@sec:dye-one-room), and so the idea has a true example. But a patent ends, it does not cross each border, and a learning curve helps the one who has *made more*, not the one who began (@sec:tar-learning).
 
 **A test.** Firm X began ten years ago and has made 100 units. Firm Y began last year and has made 1000. Who is further to the right on the curve?
 :::

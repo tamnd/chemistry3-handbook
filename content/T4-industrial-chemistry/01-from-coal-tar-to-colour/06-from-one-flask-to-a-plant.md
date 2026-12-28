@@ -56,7 +56,7 @@ Roscoe's table makes 1.10 lb of aniline from 1.10 lb of benzene. How good is tha
 *Look back.* The other 0.16 t went somewhere. The table does not say where. This is the honest state of our box: a good number for the raw material, and four question marks.
 :::
 
-The question marks in @fig:tar-box-one-tonne are the most useful thing in it. In 1886 nobody printed how much heat a tonne took, what went into the river and how much smoke went up. Nobody hid it. *Nobody had asked.* A line in a table can be an old habit. Our box has a line for the waste because people learned to ask for it, and some of them had to live beside the river first.
+The question marks in @fig:tar-box-one-tonne are the most useful thing in it. Roscoe's table of 1886 does not say how much heat a tonne took, what went into the river and how much smoke went up. We do not think that he hid it. *It was not a question that such a table answered.* Our box has a line for the waste because people learned to ask for it, and some of them had to live beside the river first.
 
 When you read about a new material in the news, draw the empty box beside it. How many lines can you fill?
 
