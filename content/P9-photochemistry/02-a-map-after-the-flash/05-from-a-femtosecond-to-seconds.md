@@ -33,7 +33,7 @@ So here is the rule of the whole volume. *Whatever the photon was, the molecule 
 
 You can test the rule with the formula for shares. Let a molecule in S₂ have a strong glow of its own, $k_\mathrm{f} = 10^{9}\ \mathrm{s^{-1}}$. The state is empty after 180 fs. The share that glows from S₂ is
 
-$$ \Phi = k_\mathrm{f}\,\tau = (10^{9}\ \mathrm{s^{-1}})(1.8 \times 10^{-13}\ \mathrm{s}) = 1.8 \times 10^{-4} . $$
+$$ \Phi = k_\mathrm{f}\,\tau = (10^{9}\ \mathrm{s^{-1}})(\qty{1.8}{} \times 10^{-13}\ \mathrm{s}) = \qty{1.8}{} \times 10^{-4} . $$
 
 Two molecules of ten thousand manage it. The others have gone down the stairs. This is the reason behind [[kasha-rule>|Kasha's rule]], to which the next chapter belongs, together with a blue molecule that breaks it.
 
@@ -68,7 +68,7 @@ One warning belongs to the figure. Three points in three different liquids can a
 
 *Work.* By @eq:jab-decay
 
-$$ \frac{N}{N_0} = \mathrm{e}^{-442/19.2} = \mathrm{e}^{-23.0} = 1.0 \times 10^{-10} . $$
+$$ \frac{N}{N_0} = \mathrm{e}^{-442/\qty{19.2}{}} = \mathrm{e}^{-\qty{23.0}{}} = \qty{1.0}{} \times 10^{-10} . $$
 
 *Look back.* It is a ten-billionth. If the flash made a billion excited molecules, probably none of them is left. This is the way in which a slow glow is seen beside a quick one: you wait until the quick one is dead.
 :::
