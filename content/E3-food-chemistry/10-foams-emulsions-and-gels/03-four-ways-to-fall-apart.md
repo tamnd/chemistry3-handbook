@@ -26,7 +26,7 @@ Look at the square. *Half the size, a quarter of the speed.* A tenth of the size
 Oil is 80 kg/m³ lighter than water, and water has $\eta = 1.0$ mPa s. How far do drops of 1, 3 and 10 µm rise in an hour?
 
 For 3 µm:
-$$ v = \frac{(3\times10^{-6})^2 \times 80 \times 9.81}{18\times 1.0\times10^{-3}}\ \text{m/s} = 3.9\times10^{-7}\ \text{m/s} . $$
+$$ v = \frac{(3\times10^{-6})^2 \times 80 \times \qty{9.81}{}}{18\times \qty{1.0e-3}{}}\ \text{m/s} = \qty{3.9e-7}{}\ \text{m/s} . $$
 Times 3600 s this is 1.4 mm, or 0.14 cm.
 
 | Diameter | Way in an hour | Way in a day |
@@ -84,7 +84,7 @@ You can see where it comes from. Cut the drop in half in your mind. Along the ri
 
 ::: example ex:yol-pressure (Pressed like a tyre?)
 A drop of oil of 1 µm diameter has a skin with $\gamma = 10$ mN/m, which is a round number of ours. What is the pressure inside?
-$$ \Delta p = \frac{2\times0.010\ \text{N/m}}{0.5\times10^{-6}\ \text{m}} = 4.0\times10^{4}\ \text{Pa} = 40\ \text{kPa} . $$
+$$ \Delta p = \frac{2\times\qty{0.010}{}\ \text{N/m}}{\qty{0.5e-6}{}\ \text{m}} = \qty{4.0e4}{}\ \text{Pa} = 40\ \text{kPa} . $$
 This is two fifths of the pressure of the air. A drop of 10 µm has a tenth of it, 4 kPa.
 
 *Look back.* It also says why it is so hard to make drops of 1 µm with a whisk. A drop resists being pulled apart with about this pressure.

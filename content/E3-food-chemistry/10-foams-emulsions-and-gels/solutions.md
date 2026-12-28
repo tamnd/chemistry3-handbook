@@ -51,7 +51,7 @@ The mayonnaise is the case to think about. It has far more oil than milk has. If
 :::
 
 ::: solution exr:yol-five-micron
-$$ A = \frac{6V}{d} = \frac{6 \times 2.5\times10^{-4}\ \text{m}^3}{5\times10^{-6}\ \text{m}} = 300\ \text{m}^2 $$
+$$ A = \frac{6V}{d} = \frac{6 \times \qty{2.5e-4}{}\ \text{m}^3}{5\times10^{-6}\ \text{m}} = 300\ \text{m}^2 $$
 
 300 m² times 2 mg is 600 mg. Half the size gives twice the area, and so twice the skin. If you got 150 m², you put the diameter into the formula of the radius.
 :::
@@ -200,7 +200,7 @@ The formula of the law comes out. The number gets to 1 at about 0.28 mm.
 $$ \tfrac{4}{3}\pi r^3\,\Delta\varrho\,g = 6\pi\eta r v \quad\Rightarrow\quad v = \frac{2r^2\Delta\varrho\,g}{9\eta} . $$
 
 *The end of it.* With the diameter $v = d^2\Delta\varrho g/(18\eta)$. Then $\varrho v d/\eta = \varrho\,\Delta\varrho\, g\, d^3/(18\eta^2) = 1$, so
-$$ d^3 = \frac{18 \times (10^{-3})^2}{1000 \times 80 \times 9.81}\ \text{m}^3 = 2.3\times10^{-11}\ \text{m}^3, \qquad d = 0.28\ \text{mm} . $$
+$$ d^3 = \frac{18 \times (10^{-3})^2}{1000 \times 80 \times \qty{9.81}{}}\ \text{m}^3 = \qty{2.3e-11}{}\ \text{m}^3, \qquad d = \qty{0.28}{}\ \text{mm} . $$
 
 *The fork.* It makes drops of about a millimetre. They are above this size, and the liquid behind them begins to swirl. The drag is larger than the formula of Stokes says, so they rise more slowly than it says. For everything finer than 0.1 mm the formula is good.
 
