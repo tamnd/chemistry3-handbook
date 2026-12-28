@@ -45,7 +45,7 @@ After this chapter you can:
 4. A substance has a molar mass of 300 g/mol. About how many molecules are in one nanogram?
 5. You want to know the mean age of a town, and you ask ten people in front of a school. What is wrong?
 
-The answers are these. In question 1 the lion is a hazard, and the cage keeps the risk small (@sec:jdg-hazard). In question 2 more of it is whole, because the pH is lower than the $\mathrm{p}K_\mathrm{a}$ (@eq:hur-share). In question 3 the second one has one more neutron, and nearly the same chemistry. In question 4 there are $10^{-9}/300 \times 6 \times 10^{23}$, so $2 \times 10^{12}$. In question 5 the ten people were not drawn by chance, and ten are few for a town where ages differ so much. If question 5 is easy for you, you hold the key to @sec:poisons-of-a-mould already.
+The answers are these. In question 1 the lion is a hazard, and the cage keeps the risk small (@sec:jdg-hazard). In question 2 more of it is whole, because the pH is lower than the $\mathrm{p}K_\mathrm{a}$, by @eq:hur-share. In question 3 the second one has one more neutron, and nearly the same chemistry. In question 4 there are $10^{-9}/300 \times 6 \times 10^{23}$, so $2 \times 10^{12}$. In question 5 the ten people were not drawn by chance, and ten are few for a town where ages differ so much. If question 5 is easy for you, you hold the key to @sec:poisons-of-a-mould already.
 
 ## Predict
 

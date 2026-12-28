@@ -11,13 +11,13 @@ The chapter as four questions: what is it, how much of it, for whom, and who say
 - *A number says*: this substance was judged and was allowed for a job. It does not say harmless or harmful, and it can be taken back (@sec:enm-front-door).
 - *Origin and harm* are two questions. No corner of the square is empty (@sec:enm-square).
 - *An additive* is put in on purpose and has a job in the food (@def:enm-food-additive).
-- *A limit* is the highest dose without an effect that was found, divided by a factor, as a rule 100. The factor is an agreement (@eq:enm-limit).
+- *A limit* is the highest dose without an effect that was found, divided by a factor, as a rule 100. The factor is an agreement. The formula is @eq:enm-limit.
 - *No cliff.* The limit speaks about every day of a life. It is no promise for everybody (@sec:enm-no-cliff).
 - *No limit of this kind* exists for a substance that can change genes. There the rule is: as low as can reasonably be reached (@sec:enm-no-flat-piece).
 - *The preservative needs the acid*, because only whole molecules get into a cell (@sec:enm-needs-the-acid).
 - *One bad grain.* A mould poison is uneven, so a small sample calls a bad sack clean four times out of five (@ex:enm-miss).
 - *Four words.* Additive, residue, contaminant and fraud differ in who put it there, and why (@sec:enm-four-words).
-- *A witness.* The protein of a honey tells what its sugar should be. The test answers one question and no more (@eq:enm-honey).
+- *A witness.* The protein of a honey tells what its sugar should be. The test answers one question and no more. The formula is @eq:enm-honey.
 
 ## The formulas and their limits
 

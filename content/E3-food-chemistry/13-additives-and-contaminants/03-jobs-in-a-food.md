@@ -39,7 +39,7 @@ See what they share. One end can lose a proton. The other end is a piece that wo
 ::: example ex:enm-which-form (Lemonade or milk)
 **Where does benzoic acid have a chance?** *Its $\mathrm{p}K_\mathrm{a}$ is 4.20. Compare a lemonade at pH 3, a drink at pH 4.2 and milk at about pH 7.*
 
-*Solution.* The whole part is $1/(1 + 10^{\,\mathrm{pH} - \mathrm{p}K_\mathrm{a}})$ (@eq:hur-share).
+*Solution.* The whole part is $1/(1 + 10^{\,\mathrm{pH} - \mathrm{p}K_\mathrm{a}})$, by @eq:hur-share.
 $$ \text{pH 3: } \frac{1}{1 + 10^{-1.2}} = 0.94, \qquad \text{pH 4.2: } \frac{1}{2}, \qquad \text{pH 7: } \frac{1}{1 + 10^{2.8}} = 0.0016. $$
 
 *Check.* From pH 3 to pH 7 the share falls by a factor of about 600. The same amount in the milk is then as good as nothing. So a factory does not put benzoic acid into milk, and it does put an acid beside it in a drink. *The shares say where an acid can work. They give no amount for a food.*
