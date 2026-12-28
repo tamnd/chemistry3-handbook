@@ -42,25 +42,29 @@ The name for this is the *counterpoise* correction, and it goes back to a paper 
 $$ \Delta E_\mathrm{plain} = E_{AB}^{ab} - E_A^{a} - E_B^{b}. $$ {#eq:bas-plain}
 The difference of the two is the loan.
 
-::: example ex:bas-two-waters (The hydrogen bond in three ways)
-{{TWOWATERSEX}}
+::: example ex:bas-two-sums (One pair, two sums)
+A pair of molecules in a small set. The four energies are invented, and all are in $E_\mathrm{h}$. The pair has −200.0120. Each molecule with its own functions has −100.0010, and each one with the functions of the pair has −100.0025.
+
+*The plain sum.* $-200.0120 + 2 \times 100.0010 = -0.0100\ E_\mathrm{h}$, or −26.3 kJ/mol.
+
+*The counterpoise sum.* $-200.0120 + 2 \times 100.0025 = -0.0070\ E_\mathrm{h}$, or −18.4 kJ/mol.
+
+*The loan.* Each molecule borrows 0.0015 $E_\mathrm{h}$, or 3.9 kJ/mol. The two loans together are 7.9 kJ/mol, and this is the difference of the two sums.
+
+*Look at the digits.* In the energy of a molecule the loan is a change in the third place after the point. In the bond it is nearly a third of the plain number.
 :::
 
-::: figure fig:bas-with-without {fig=q2-03-binding-with-and-without width=1}
-The energy of the pair of water molecules by MP2 in seven sets, against the number of functions. Below: the plain difference. Above: with the loan taken off. The two rows come together. The triangle line is the reference value. Open circles are computed here.
+::: remark rem:bas-to-come (Numbers that are still to come)
+Our own runs for the pair of @fig:bas-pair have not ended yet: three methods and seven sets, each with and without the loan. When they have, two pictures here will show how the two sums come together. We leave their place open and put no number into it. The value to compare with is known: 20.9 kJ/mol for this shape, computed by others with a high method at the end of the ladder [@marshall2011].
 :::
 
 ## Why half is often better {#sec:bas-half}
 
-You would expect that the corrected number is the better one. Look at @fig:bas-with-without again. {{HALFTEXT}}
+You would expect that the corrected number is the better one. In a small set this is not sure at all.
 
-There are two errors in a small set, and only one of them is the loan. The other one is that the set cannot describe the attraction well. For this the clouds must lean toward each other, and it takes functions that lean and reach out. This error makes the pair too *weak*. The plain recipe has both errors, and they work against each other. The correction removes one of them, and the other one stays.
+There are two errors in a small set, and the loan is only one of them. The other one is that the set cannot describe the attraction well. For this the clouds must lean toward each other, and it takes functions that lean and reach out. This error makes the pair too *weak*. The plain recipe has both errors, and they work against each other. The correction removes one of them, and the other one stays.
 
-::: figure fig:bas-half {fig=q2-03-half-is-often-better width=1}
-The mean of the two sums, half of the loan taken off. The same runs as in @fig:bas-with-without.
-:::
-
-So many people take the mean of the two sums. Burns, Marshall and Sherrill compared all three ways in a paper of their own [@burns2014]. The mean has no deeper reason. It works as long as the two errors are about equally large. The two sums give you something better than a mean: they tell you how far the set is from the end. If they lie 5 kJ/mol apart, do not write a number with an error of 1 kJ/mol.
+So one can also take the mean of the two sums, with half of the loan taken off. In @ex:bas-two-sums it is −22.3 kJ/mol. Burns, Marshall and Sherrill compared all three ways in a paper of their own [@burns2014]. The mean has no deeper reason. It works as long as the two errors are about equally large. The two sums give you something better than a mean: they tell you how far the set is from the end. If they lie 5 kJ/mol apart, do not write a number with an error of 1 kJ/mol.
 
 There is a second case, and it is easy to miss. The two parts can belong to *one* large molecule that is folded. One end then borrows from the other, and the folded shape looks too good. No ghost helps here, because the parts are bound to each other and you cannot take one of them away. A larger set does help. Chapter 7 comes back to this with chains.
 

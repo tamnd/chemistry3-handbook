@@ -18,7 +18,7 @@ $$ E_X = E_\infty + \frac{A}{X^3}. $$ {#eq:bas-cube}
 For the HF energy the missing part falls much faster.
 :::
 
-Helgaker, Klopper, Koch and Noga studied this for water in 1997 [@helgaker1997]. Two rungs give two equations, and two equations give the two unknowns.
+Helgaker, Klopper, Koch and Noga studied this for water in 1997. They found the form useful for MP2 and for coupled cluster methods, from double zeta up to very large sets [@helgaker1997]. Two rungs give two equations, and two equations give the two unknowns.
 
 ::: derivation der:bas-two-rungs (From two rungs to the end)
 *Step 1. Write both rungs.* With $E_X$ on the lower rung and $E_{X+1}$ on the next one,
@@ -33,12 +33,16 @@ $$ E_\infty = \frac{(X+1)^3E_{X+1} - X^3E_X}{(X+1)^3 - X^3}. $$ {#eq:bas-two-run
 *Test.* If both rungs have the same energy $E$, the formula gives $E$. If $X$ is 3, it gives $(64E_4 - 27E_3)/37$, and the two factors have the difference one, as they must.
 :::
 
-::: figure fig:bas-two-rungs {fig=q2-03-two-rungs-one-limit width=1 interactive=two-rungs-one-limit}
-The correlation energy of water by MP2 against $1/X^3$. The end of the ladder is at the left edge, where $1/X^3$ is zero. A line through two rungs meets the edge at the estimate. Computed here in cc-pVDZ to cc-pV5Z.
-:::
+::: example ex:bas-limit (Three rungs and one end)
+The correlation energy of a molecule is −0.2010 on the rung 2, −0.2580 on the rung 3 and −0.2760 on the rung 4, all in $E_\mathrm{h}$. The numbers are invented.
 
-::: example ex:bas-limit (The MP2 energy of water)
-{{LIMITEX}}
+*The end from the rungs 3 and 4.*
+$$ E_\infty = \frac{64 \times (-0.2760) + 27 \times 0.2580}{37} = -0.2891\ E_\mathrm{h}. $$
+This is 34 kJ/mol below the rung 4. The step from 3 to 4 was 47 kJ/mol. So even after the rung 4 a large part is missing.
+
+*The test with the third rung.* With this end, $A = 27 \times (0.2891 - 0.2580) = 0.841\ E_\mathrm{h}$. On the rung 2 the rule then says $-0.2891 + 0.841/8 = -0.1841\ E_\mathrm{h}$. The table has −0.2010. The rule misses the rung 2 by 45 kJ/mol.
+
+*Read it.* Two rungs always fit, because two points always lie on one line. Only a third rung can tell you whether the rule holds. Here it does not hold for the rung 2, so do not build an end on it.
 :::
 
 Six lines of a program do the same.
@@ -55,19 +59,33 @@ func Limit(rung float64, lower float64, upper float64) float64 {
 
 ## A limit that lies {#sec:bas-lies}
 
-The formula always gives a number. It gives one also when the rule does not hold yet.
+The formula always gives a number. It gives one also when the rule does not hold.
 
-::: figure fig:bas-lies {fig=q2-03-limit-that-lies width=1}
-The same points, and a line through the first two rungs only. {{LIESCAP}}
+Let us do this on purpose. The rule of the cube is made for the correlation part. We put the HF energies of water into it, for which we know the end: −76.0676 $E_\mathrm{h}$, with a doubt of 0.0006 (@sec:bas-trust).
+
+::: figure fig:bas-lies {fig=q2-03-limit-that-lies width=1 interactive=cube-on-hf}
+The HF energy of water against $1/X^3$. The end of the ladder is at the left edge, where $1/X^3$ is zero. Each line goes through two rungs that follow each other, and its square is the estimate. The first line comes from cc-pVDZ, which lies far outside at the upper right. The green band is where the end lies. Computed here.
 :::
 
-{{LIESTEXT}}
+| Rungs | Last step, kJ/mol | The formula adds, kJ/mol | Estimate, $E_\mathrm{h}$ | Too low by, kJ/mol |
+| --- | --- | --- | --- | --- |
+| D and T | −79.7 | −33.6 | −76.0699 | 6 |
+| T and Q | −20.1 | −14.7 | −76.0704 | 7 |
+| Q and 5 | −5.9 | −6.2 | −76.0694 | 5 |
+
+Table: The rule of the cube on the HF energies of water. Computed here.
+
+All three estimates are too low, by 5 to 7 kJ/mol. They also agree with each other within 3 kJ/mol, and this makes the lie dangerous. Someone who sees only the three estimates would trust them. The steps give it away. By the rule of the cube the step from Q to 5 has 36 percent of the step from T to Q, or 7.2 kJ/mol. The real step is 5.9 kJ/mol. The missing part of HF falls faster than the cube says, so the formula adds something that is not there.
+
+::: remark rem:bas-mp2-to-come (Numbers that are still to come)
+The same picture for the MP2 part of water, where the rule should hold, needs a run on four rungs that has not ended yet. Until then you find no MP2 number of ours for water in this chapter.
+:::
 
 Three habits protect you.
 
-- Never use a rung with $X = 2$ if you can pay for $X = 3$ and 4.
+- Never use a rung with $X = 2$ if you can pay for $X = 3$ and 4, and test the rule with a third rung.
 - Treat HF and the correlation part apart. The two fall by different rules, and one formula for the sum mixes them.
-- Give the last step and the limit side by side. If the formula moves the number by more than the last rung did, do not believe it.
+- Give the last step and the limit side by side. Then everybody sees how much of your number was computed and how much comes from the formula.
 
 ## The rule for work {#sec:bas-one-more}
 
@@ -85,7 +103,7 @@ If the molecule is too large for one more rung, test a small relative of it. For
 
 **HF for water: the end is known well.** The last three steps of the ladder of Dunning are 79.7, 20.1 and 5.9 kJ/mol. Each is less than a third of the one before. Suppose that it goes on like this. Then all the steps that are still missing add up to at most half of the last one, because $\tfrac13 + \tfrac19 + \tfrac1{27} + \dots = \tfrac12$. So the end lies between −76.06705 and −76.06817 $E_\mathrm{h}$, and we write $-76.0676 \pm 0.0006\ E_\mathrm{h}$. The doubt is 1.5 kJ/mol. It rests on a supposition, and we say so.
 
-**A method with correlation: the end is far.** {{TRUSTMP2}}
+**A method with correlation: the end is far.** The part that such a method adds falls only with the cube. If the rule holds, 42 percent of the last step is still missing after cc-pVTZ, 73 percent after cc-pVQZ and 105 percent after cc-pV5Z. So for a total energy the last step is a fair measure of what is missing. In a difference most of it falls away, and this is why you test the difference.
 
 **The end is not the truth.** For HF the dipole moment settles at 1.98 D and the measured value is 1.855 D. The limit is the best answer of the method. How good the method is, was the question of Chapter 2.
 

@@ -116,7 +116,13 @@ title: Solutions
 :::
 
 ::: solution exr:bas-too-strong
-{{TOOSTRONGSOL}}
+*(a)* The loan is 14.5, 5.6 and 2.4 kJ/mol. The mean is −23.75, −22.2 and −21.6 kJ/mol.
+
+*(b)* Between −22.8 and −20.4 kJ/mol, if both sums go on in the direction in which they went so far. The plain sum rises and the counterpoise sum falls. In the mean the two movements work against each other, so it moves by 2.2 kJ/mol in all, and the plain sum by 8.2.
+
+*(c)* Plain: $(64 \times (-22.8) + 27 \times 25.0)/37 = -21.2$ kJ/mol. Counterpoise: $(64 \times (-20.4) + 27 \times 19.4)/37 = -21.1$ kJ/mol. They agree within 0.1 kJ/mol. We supposed that the missing part of a *binding* energy falls with the cube, too. The rule is made for the correlation part, and here HF is in the sum. That both ways meet speaks for it, but it is no certainty.
+
+*(d)* Ask first for the two single molecules with the functions of the pair, in the same set. The counterpoise sum then tells how large the loan is. Here it is nearly half of the number. A run on the next rung is worth more, and it also costs more.
 :::
 
 ::: solution exr:bas-one-rises-one-falls

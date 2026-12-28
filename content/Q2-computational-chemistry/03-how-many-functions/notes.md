@@ -4,13 +4,13 @@ title: Notes
 
 ## Sources and numbers
 
-All energies, dipole moments, shapes and densities are from our own runs with PySCF 2.15.1 [@sun2026]. They lie in the folders `water-ladder`, `set-trials` and `two-waters` of Q2, each with the program that made them. The exponents and weights of the sets are those that come with PySCF, and the ones that we print lie in the folder `set-trials`. The copies of $\mathrm e^{-r}$ from one, two and three bells were found by a small search of our own.
+All energies, dipole moments, shapes and densities of real molecules are from our own runs with PySCF 2.15.1 [@sun2026]. They lie in the folders `water-ladder` and `set-trials` of Q2, each with the program that made them. The runs for the pair of water molecules, and the ones for water by MP2, have not ended yet. @rem:bas-to-come and @rem:bas-mp2-to-come say what will come from them. The exponents and weights of the sets are those that come with PySCF, and the ones that we print lie in the folder `set-trials`. The copies of $\mathrm e^{-r}$ from one, two and three bells were found by a small search of our own.
 
 The measured dipole moment of water, 1.855 D, its measured polarizability, 1.50 Å³, and the measured angle of ammonia are from the database of the National Institute of Standards and Technology [@cccbdb2022; @cccbdbpolarizability2026; @cccbdbammonia2022]. We did not open the collections behind them. The energy that takes water apart into atoms is from the set W4-11 [@karton2011].
 
 The shape of the pair of water molecules is from the set S22, which we took from the collection GMTKN55 [@goerigk2017]. The reference value of 4.989 kcal/mol, or 20.9 kJ/mol, stands in the same file. It belongs to the revised values of Marshall, Burns and Sherrill [@marshall2011]. It is a computed value and no measured one.
 
-Of the papers on sets we opened the abstract of Weigend and Ahlrichs [@weigend2005] and of Marshall and others, and only the titles of the papers of Hehre and others, Dunning, Boys and Bernardi, Helgaker and others, and Burns and others. What the letters of a label mean was compared with [@wikipediabasis2026], and the number of functions with our own runs.
+Of the papers on sets we opened the abstracts of Weigend and Ahlrichs [@weigend2005], of Marshall and others, and of Helgaker and others [@helgaker1997]. Of the papers of Hehre and others, Dunning, Boys and Bernardi, and Burns and others we saw only the titles. What the letters of a label mean was compared with [@wikipediabasis2026], and the number of functions with our own runs.
 
 ## History
 

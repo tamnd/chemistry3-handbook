@@ -121,6 +121,13 @@ From the folder `examples`:
 
 ```text
 $ go run ./Q2/cmd/03-sets
+STO-3G     water   7  ethane  16
+6-31G      water  13  ethane  30
+6-31G*     water  18  ethane  40
+cc-pVDZ    water  24  ethane  58
+def2-TZVP  water  43  ethane  98
+cc-pVTZ    water  58  ethane 144
+cc-pVQZ    water 115  ethane 290
 ```
 
 ::: check chk:bas-count

@@ -16,5 +16,5 @@ def settled(c):
             y, v = 4.85 - 0.72 * i - 2.5 * j, 100 * values[s] / end
             c.text((x0 - 0.15, y + 0.25), STRUT + SET[s], pos="left", gap=0)
             bar(c, x0, y, x0 + k * v, y + 0.5, colour)
-            c.text((x0 + 100 * k + 0.2, y + 0.25), STRUT + num(v, digits) + " %", pos="right", gap=0, color=colour)
+            c.text((x0 + 100 * k + 0.2, y + 0.25), STRUT + num(v, digits) + r" \%", pos="right", gap=0, color=colour)
     c.text((x0 + 50 * k, 0.3), STRUT + "share of the value at the end of the ladder", color="muted")

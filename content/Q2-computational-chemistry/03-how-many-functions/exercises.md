@@ -85,11 +85,18 @@ Two friends quarrel about the dipole moment of water by HF. Both used "a triple 
 :::
 
 ::: exercise exr:bas-too-strong {level=2 kind=data}
-{{TOOSTRONGEX}}
-:::
+Two molecules are computed as a pair in three sets of one family. The table has the two sums for the binding energy in kJ/mol. The numbers are invented.
 
-::: figure fig:bas-problem-pair {fig=q2-03-problem-pair-in-a-small-set width=0.95}
-For @exr:bas-too-strong. The pair of water molecules, computed here.
+| Rung $X$ | Plain | Counterpoise |
+| --- | --- | --- |
+| 2 | −31.0 | −16.5 |
+| 3 | −25.0 | −19.4 |
+| 4 | −22.8 | −20.4 |
+
+- *(a)* Compute the loan and the mean on each rung.
+- *(b)* Between which two numbers would you look for the end? Why does the mean move so little?
+- *(c)* Put the plain sums of the rungs 3 and 4 into @eq:bas-two-rungs, and then the counterpoise sums. Do the two estimates agree? What did you suppose?
+- *(d)* A friend has only the plain sum of the rung 2 and writes "−31.0 kJ/mol". What do you ask for next, and what will it tell?
 :::
 
 ::: exercise exr:bas-one-rises-one-falls {level=2 kind=context views=true}

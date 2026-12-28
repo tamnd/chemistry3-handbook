@@ -15,7 +15,7 @@ The energy is one number of many. It is made mostly near the nuclei, where the d
 :::
 
 ::: figure fig:bas-energy-settled {fig=q2-03-error-energy-settled width=1}
-{{ERRSETTLEDCAP}}
+The energy of water by HF and its polarizability in three sets, as a share of the last value that we have. In cc-pVDZ the energy has reached 99.9 percent of it, and the polarizability 60 percent. The last value is from cc-pV5Z for the energy and from aug-cc-pVQZ for the polarizability. Computed here.
 :::
 
 **What should you do instead?** Test the number that stands in your report.

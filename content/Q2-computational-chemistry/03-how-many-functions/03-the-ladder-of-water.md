@@ -84,7 +84,7 @@ Three numbers of water by HF, each at the bottom of the valley of its own set. T
 :::
 
 ::: figure fig:bas-add-rung {fig=q2-03-add-one-rung width=1 interactive=add-one-rung}
-Step by step up the ladder of Dunning. After each step you see how far four numbers moved. The question of each number is whether the last step still matters for you.
+Step by step up the ladder of Dunning. After each step you see how far three numbers moved. The question of each number is whether the last step still matters for you.
 :::
 
 A large set costs time, and Chapter 2 tells you how much. So nobody asks for the largest set. The right question is: which is the smallest one in which *my* number stands still? You need no measured value for the answer. You need one more step.

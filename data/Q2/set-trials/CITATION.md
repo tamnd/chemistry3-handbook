@@ -14,7 +14,8 @@
 | `extract/chloride-cloud.csv` | Electrons of the chloride ion for each atomic unit of distance from the nucleus, along one direction, from 5 to 600 pm |
 | `extract/pulled.csv` | Polarizability of water along its axis in nine sets, from the dipole moments in two weak fields of 0.002 atomic units |
 | `extract/clouds.csv` | The cloud of water in the plane of the molecule in 6-31G and 6-31G**, and the change of the cloud in a field of 0.02 atomic units in 6-31G and aug-cc-pVTZ |
-| `extract/rungs.csv` | Energy of water by Hartree and Fock, and the part that MP2 adds, on four rungs of the ladder cc-pVXZ. The inner pair of oxygen is not lifted |
+
+A table `rungs.csv` with the part that MP2 adds on four rungs of the ladder cc-pVXZ is still to come. Its run had not ended on 28 December 2026.
 
 Water has O-H 95.78 pm and 104.48 degrees in all tables but `shapes.csv`.
 
@@ -22,5 +23,4 @@ Water has O-H 95.78 pm and 104.48 degrees in all tables but `shapes.csv`.
 
 - The numbers are exact to about the digits that are printed, for this method and this set. They are no measured numbers. The method of Hartree and Fock leaves out how two electrons keep apart.
 - The search for a valley stops when the length changes by less than 0.002 pm and the angle by less than 0.002 degrees. The waves are harmonic, and a measured wave is some percent lower.
-- The energies in `rungs.csv` use fitted integrals. They differ from the direct ones in `water-ladder` by less than 0.0002 hartree.
 - The chlorine atom is computed without the splitting by spin and orbit, which is a few kJ/mol.

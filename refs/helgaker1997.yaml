@@ -9,6 +9,6 @@ pages: "9639-9646"
 year: 1997
 doi: 10.1063/1.473863
 open: false
-note: "Only the title and the data of the paper were seen (Crossref)."
+note: "Only the abstract was read (Crossref). The energy that electrons gain by keeping apart, for water by MP2 and coupled cluster methods, with fits of the form a + b/X^3 from double zeta on."
 uses:
   Q2/03: "A study of how the correlation energy of water depends on the set."
