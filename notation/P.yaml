@@ -2443,13 +2443,13 @@ symbols:
   # P9 Photochemistry
   - latex: 'h\nu'
     macro: ""
-    meaning: "one photon in a reaction arrow, never a substance; its energy is E_\mathrm{ph}"
+    meaning: 'one photon in a reaction arrow, never a substance; its energy is E_\mathrm{ph}'
     concept: photon
     volume: P9
     local: false
   - latex: 'E_\mathrm{ph}'
     macro: ""
-    meaning: "energy of one photon, hc/\lambda; a mole of photons has N_\mathrm{A}E_\mathrm{ph}, and the text says for one mole"
+    meaning: 'energy of one photon, hc/\lambda; a mole of photons has N_\mathrm{A}E_\mathrm{ph}, and the text says for one mole'
     concept: photon
     volume: P9
     local: false
@@ -2533,7 +2533,7 @@ symbols:
     local: false
   - latex: '\tau_\mathrm{n}'
     macro: ""
-    meaning: "natural lifetime, 1/k_\mathrm{f}: the lifetime if light were the only way out"
+    meaning: 'natural lifetime, 1/k_\mathrm{f}: the lifetime if light were the only way out'
     concept: excited-state-lifetime
     volume: P9/02-a-map-after-the-flash
     local: false
@@ -2587,7 +2587,7 @@ symbols:
     local: false
   - latex: 'K_\mathrm{SV}'
     macro: ""
-    meaning: "slope of a line of Stern and Volmer, in L/mol; it is k_\mathrm{q}\tau_0 only for collisions"
+    meaning: 'slope of a line of Stern and Volmer, in L/mol; it is k_\mathrm{q}\tau_0 only for collisions'
     concept: stern-volmer-law
     volume: P9/06-putting-out-the-light
     local: false
@@ -2665,7 +2665,7 @@ symbols:
     local: false
   - latex: 'H_{12}'
     macro: ""
-    meaning: "half of the smallest distance of two surfaces; printed in kJ/mol and divided by N_\mathrm{A} before it stands in the formula"
+    meaning: 'half of the smallest distance of two surfaces; printed in kJ/mol and divided by N_\mathrm{A} before it stands in the formula'
     concept: landau-zener-formula
     volume: P9/09-bonds-that-turn
     local: false

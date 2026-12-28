@@ -1,0 +1,54 @@
+# M3, chapter 3. The cell of alumina, 6 Al2O3, to turn, with one kind of ion at a time, or one layer with its holes.
+# Places: entry 1000017 of the open database of crystals (cod1000017 in refs), a = 476.06 pm, c = 1299.4 pm, R -3 c. The balls are drawn small.
+# The still picture is figs/M3/m3-03-lines.py, m3-03-cell-of-alumina.
+uses: space
+inputs:
+  - key: show
+    label: {en: "Show: 0 all, 1 oxygen, 2 aluminium, 3 one layer", vi: "Hiện: 0 tất cả, 1 oxygen, 2 aluminium, 3 một lớp"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 8
+readout:
+  - key: ions
+    label: {en: "Ions of this choice in one cell", vi: "Số ion của lựa chọn này trong một ô mạng"}
+    digits: 0
+  - key: share
+    label: {en: "Share of the mass", vi: "Phần khối lượng"}
+    unit: "%"
+    digits: 1
+say:
+  all:
+    en: "All 30 ions of one cell, six times Al2O3. A ball on a face or an edge belongs to its neighbours as well, so you see more than 30."
+    vi: "Cả 30 ion của một ô mạng, sáu lần Al2O3. Quả cầu trên một mặt hoặc một cạnh còn thuộc về các ô bên cạnh, nên bạn thấy nhiều hơn 30."
+  oxygen:
+    en: "Oxygen only. Look from the side, with a tilt of 0: six level layers, one above the other."
+    vi: "Chỉ có oxygen. Hãy nhìn từ bên cạnh, với độ nghiêng 0: sáu lớp nằm ngang, lớp này trên lớp kia."
+  aluminium:
+    en: "Aluminium only. Its ions sit between the layers of oxygen, some a little higher and some a little lower."
+    vi: "Chỉ có aluminium. Các ion này nằm giữa các lớp oxygen, một số cao hơn một chút và một số thấp hơn một chút."
+  layer:
+    en: "One layer of oxygen in four cells, and the aluminium that lies on it. Tilt it to 90: two of three holes are filled, and the broken rings are the empty ones."
+    vi: "Một lớp oxygen trong bốn ô mạng, và aluminium nằm trên lớp đó. Hãy nghiêng đến 90: cứ ba hốc thì hai hốc có ion, và các vòng nét đứt là hốc trống."
+# By hand: O 47.997 and Al 53.964 of 101.961 g/mol; one layer has 3 oxygen and 2 aluminium of 18 and 12, one sixth of the mass.
+checks:
+  - in: {show: 0, turn: 20, tilt: 8}
+    out: {ions: 30, share: 100, say: all}
+  - in: {show: 1, turn: 20, tilt: 0}
+    out: {ions: 18, share: 47.073881189867, say: oxygen}
+  - in: {show: 2, turn: 0, tilt: 0}
+    out: {ions: 12, share: 52.926118810133, say: aluminium}
+  - in: {show: 3, turn: 0, tilt: 90}
+    out: {ions: 5, share: 16.666666666667, say: layer}
