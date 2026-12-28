@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.84pt" height="254.16pt" viewBox="0 0 370.84 254.16">
 <!-- figure q2-10-lab-four-unknowns from figs/Q2/q2-10-lab-four-unknowns.py, function fig; fig:irn-lab-unknowns -->
-<metadata id="m3-figure">{"name": "q2-10-lab-four-unknowns", "source": "figs/Q2/q2-10-lab-four-unknowns.py", "function": "fig", "labels": ["fig:irn-lab-unknowns"], "sha256": "5dee579c4204a79edc9def93d486efe6fbefc7627c5d62f4ec614476f88d3bd1", "kind": "spectrum", "alt": "Four infrared curves from 3500 to 600 wavenumbers. P has a broad band near 3260 and a tall one near 1030. Q has its tallest band near 910 and others near 990, 1450 and 1640. R has its tallest near 1712 and two near 1364 and 1228. S has a very broad hump around 3000 and a tall band near 1715."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-lab-four-unknowns", "source": "figs/Q2/q2-10-lab-four-unknowns.py", "function": "fig", "labels": ["fig:irn-lab-unknowns"], "sha256": "523f5299ea2a7ce7d6055d33cb4ec6d7e997c811f59d12f58600166eef3c8c2e", "kind": "spectrum", "alt": "Four infrared curves from 3500 to 600 wavenumbers. P has a broad band near 3260 and a tall one near 1030. Q has its tallest band near 910 and others near 990, 1450 and 1640. R has its tallest near 1712 and two near 1364 and 1228. S has a very broad hump around 3000 and a tall band near 1715."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

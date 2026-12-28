@@ -55,6 +55,14 @@ def frame(structure, i, j, k, method=MAIN):
     return np.array([x, y, np.cross(x, y)])
 
 
+def acetone_up():
+    """The turn that puts the two CH3 carbon atoms of acetone side by side and the oxygen atom above them."""
+    a = atoms("acetone")
+    o = next(i for i, (s, _) in enumerate(a) if s == "O")
+    far = sorted((np.linalg.norm(np.array(p) - np.array(a[o][1])), i) for i, (s, p) in enumerate(a) if s == "C")
+    return frame("acetone", far[1][1], far[2][1], o)
+
+
 def motion(structure, number, method=MAIN):
     """The arrows of a motion, one for each atom; the first motion has the number 1."""
     return np.array([[float(r[k]) for k in ("dx", "dy", "dz")] for r in _of("motions", structure, method) if int(r["number"]) == number])
@@ -98,6 +106,43 @@ def carbon(structure, method=MAIN):
 def tms(method=MAIN, symbol="C"):
     v = [x for s, x in sigma("tetramethylsilane", method) if s == symbol]
     return sum(v) / len(v)
+
+
+def strongest(structure, low, high, method=MAIN):
+    """The number of the strongest computed line between two waves; the first motion has the number 1."""
+    which = [(s, i + 1) for i, (w, s) in enumerate(lines(structure, method)) if low <= w <= high]
+    return max(which)[1]
+
+
+def ethanol_lines():
+    """One part of the anti shape and two parts of the gauche shape, as three stiff shapes of the same weight."""
+    return [(w, s / 3) for w, s in lines("ethanol-anti")] + [(w, 2 * s / 3) for w, s in lines("ethanol-gauche")]
+
+
+# ---------------------------------------------------------------------------------------------- shifts
+def thirteen():
+    """The carbon atoms with a measured shift: (molecule, kind, measured shift, computed shielding). Ethanol stands in its anti shape."""
+    return [(m, k, v, carbon("ethanol-anti" if m == "ethanol" else m)[k]) for m, kinds in CARBON.items() for k, v in kinds.items()]
+
+
+def shift_line(without=None):
+    """The best line through the known molecules, eq:irn-line: (a, b) in delta = a - b sigma. One molecule can be left out."""
+    slope, start = line_fit([(s, d) for m, _, d, s in thirteen() if m != without])
+    return start, -slope
+
+
+def rests(honest=False):
+    """Measured minus line for the thirteen atoms. If honest, each molecule is forecast by the line through the others."""
+    out = []
+    for m, k, d, s in thirteen():
+        a, b = shift_line(m if honest else None)
+        out.append((m, k, d - (a - b * s)))
+    return out
+
+
+def spread(honest=True):
+    r = [v for _, _, v in rests(honest)]
+    return sqrt(sum(v * v for v in r) / len(r))
 
 
 # ---------------------------------------------------------------------------------------------- from lines to a curve
@@ -184,7 +229,59 @@ def arrows(c, structure, number, at, scale, turn, tilt, long=1.0, size=0.8, colo
     return spots
 
 
-__all__ = ["BACK", "CARBON", "EXACT", "FACTOR", "FIELD", "FILL", "FORMALDEHYDE", "FORMALDEHYDE_STRENGTH", "FULL", "GRADIENT", "GREY", "HF", "HUE",
-           "HYBRID", "MAIN", "MARK", "MEASURED", "SMALL", "Strip", "WARN", "arrow", "arrows", "atoms", "best_factor", "bonds_of", "carbon", "card",
-           "computed", "curve", "films", "frame", "graph", "grid_table", "line_fit", "lines", "log", "measured", "models", "molecule", "motion", "np", "page",
-           "pi", "pl", "place_names", "record", "rect", "rows", "sigma", "sqrt", "table", "through", "tint", "tms", "words"]
+# ---------------------------------------------------------------------------------------------- three pictures that come back
+def dist3(p, q):
+    return float(np.linalg.norm(np.array(p) - np.array(q)))
+
+
+def acetone_three(method=MAIN):
+    """The places in the row of waves of the C=O stretch, the umbrella of the CH3 groups and the C-C-C stretch of acetone, from the motions of B3LYP."""
+    return [strongest("acetone", low, high) - 1 for low, high in ((1700, 1900), (1370, 1440), (1220, 1300))]
+
+
+def heap(c, y0, high, wide=None, names=False):
+    """The misfits of the thirteen atoms as blocks over a scale, each block one step wide."""
+    r = rests()
+    top = max(abs(v) for _, _, v in r) if wide is None else wide
+    step = 2 if wide is None else 5
+    top = step * (int(top / step) + 1)
+    f = pl.Frame(c, (-top, top), (0, 1), box=(1.0, y0, 13.0, y0 + 1))
+    c.segment((1.0, y0), (13.0, y0), width=0.9)
+    for t in range(-top, top + 1, step):
+        c.segment((f(t, 0)[0], y0), (f(t, 0)[0], y0 - 0.1), width=0.8)
+        words(c, f(t, 0)[0], y0 - 0.36, str(t).replace("-", "$-$"), size=SMALL)
+    words(c, 7.0, y0 - 0.92, "measured minus line / ppm")
+    seen = {}
+    for m, k, v in sorted(r, key=lambda t: t[2]):
+        i = int(np.floor(v))
+        n = seen.get(i, 0)
+        seen[i] = n + 1
+        (xa, _), (xb, _) = f(i, 0), f(i + 1, 0)
+        hue = GREY if wide is not None else HYBRID
+        rect(c, xa, y0 + high * n, xb, y0 + high * (n + 1), color=hue, fill=hue, k=0.7)
+        if names:
+            words(c, (xa + xb) / 2, y0 + high * (n + 0.5), {"CO": "CO", "CH": "CH", "CH2": "CH$_2$", "CH3": "CH$_3$"}[k], size=SMALL)
+    return f
+
+
+def dots(c, where, left, name, hues, step):
+    """Columns of misfits, one column for each way."""
+    top = step * (int(max(abs(v) for r in left.values() for v in r) / step) + 1)
+    f = pl.Frame(c, (0, len(left)), (-top, top), box=where)
+    for t in range(-top, top + 1, step):
+        c.segment(f(0, t), f(len(left), t), color=GREY, width=1.0 if t == 0 else 0.3)
+        words(c, where[0] - 0.2, f(0, t)[1], str(t).replace("-", "$-$"), pos="left", size=SMALL)
+    for i, (k, r) in enumerate(left.items()):
+        for j, v in enumerate(r):
+            computed(c, [f(i + 0.5 + 0.09 * (j - (len(r) - 1) / 2), v)], color=hues[k])
+        words(c, f(i + 0.5, 0)[0], where[1] - 0.45, k, color=hues[k])
+    words(c, where[0] - 0.9, where[3] + 0.45, name, pos="right", size=SMALL)
+    return f
+
+
+__all__ = ["BACK", "CARBON", "EXACT", "FACTOR", "FIELD", "FILL", "FORMALDEHYDE", "FORMALDEHYDE_STRENGTH", "FULL", "GRADIENT", "GREY", "HF",
+           "HUE", "HYBRID", "MAIN", "MARK", "MEASURED", "SMALL", "Strip", "WARN", "acetone_three", "acetone_up", "arrow", "arrows", "atoms",
+           "best_factor", "bonds_of", "carbon", "card", "computed", "curve", "dist3", "dots", "ethanol_lines", "films", "frame", "graph",
+           "grid_table", "heap", "line_fit", "lines", "log", "measured", "models", "molecule", "motion", "np", "page", "pi", "pl",
+           "place_names", "record", "rect", "rests", "rows", "shift_line", "sigma", "spread", "sqrt", "strongest", "table", "thirteen",
+           "through", "tint", "tms", "words"]

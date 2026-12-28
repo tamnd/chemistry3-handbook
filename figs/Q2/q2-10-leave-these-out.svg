@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure q2-10-leave-these-out from figs/Q2/q2-10-leave-these-out.py, function fig; fig:irn-leave-out -->
-<metadata id="m3-figure">{"name": "q2-10-leave-these-out", "source": "figs/Q2/q2-10-leave-these-out.py", "function": "fig", "labels": ["fig:irn-leave-out"], "sha256": "1177270f47bdb07ac26262f8ca3dc3086076341ab33c8907c9bd8dc7d974a4d1", "kind": "drawing", "alt": "Two columns. Leave out: bands of OH and NH bonds in a crowd, protons on oxygen and nitrogen, overtones, sums and Fermi pairs, bands of the solvent and of the air. Take a mean first: the three protons of a CH3 group, shapes that change into each other, groups that a mirror or a turn exchanges. Below: make this list before you compute any misfit."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-leave-these-out", "source": "figs/Q2/q2-10-leave-these-out.py", "function": "fig", "labels": ["fig:irn-leave-out"], "sha256": "b3d83066f9b89f5872c6cc405d347d8fbed4c14f54349def22eebe61b5b7673f", "kind": "drawing", "alt": "Two columns. Leave out: bands of OH and NH bonds in a crowd, protons on oxygen and nitrogen, overtones, sums and Fermi pairs, bands of the solvent and of the air. Take a mean first: the three protons of a CH3 group, shapes that change into each other, groups that a mirror or a turn exchanges. Below: make this list before you compute any misfit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

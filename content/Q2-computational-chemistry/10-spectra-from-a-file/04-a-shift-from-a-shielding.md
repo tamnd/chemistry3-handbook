@@ -18,7 +18,7 @@ The **chemical shielding** $\sigma$ is the part of the field of the magnet that 
 
 This is the shielding of @def:shi-nuclear-shielding, now as a number from a program. The program needs the cloud, and it needs the answer of the cloud to a weak field. For a round closed atom the electrons only shield. In a molecule there is a second part, and it does the opposite: where an empty orbital lies close above a full one, the field can mix them, and the nucleus feels *more*. Carbon in a C=O bond has such a pair of orbitals. Its $\sigma$ can even be less than zero.
 
-The carbon atoms of our ten molecules have shieldings between @siglow and @sighigh ppm in B3LYP/6-31G*. An instrument, though, gives you shifts from 0 to 220 ppm. The two scales run in opposite directions and have their zeros at different places.
+The carbon atoms of our nine molecules have shieldings between @siglow and @sighigh ppm in B3LYP/6-31G*. An instrument, though, gives you shifts from 0 to 220 ppm. The two scales run in opposite directions and have their zeros at different places.
 
 ## First way: take away a reference {#sec:irn-reference}
 
@@ -51,7 +51,7 @@ The CH₃ carbon atom of acetone by four ways to compute. Left: its shielding. R
 
 The rule behind it is an old friend from Chapter 2: an error that sits in both numbers falls out of the difference. It works as long as the two atoms are alike. *Tetramethylsilane and a CH₃ group are alike. Tetramethylsilane and a carbon atom of C=O are not.*
 
-## Ten molecules, thirteen lines {#sec:irn-thirteen}
+## Seven molecules, thirteen lines {#sec:irn-thirteen}
 
 ::: experiment xp:irn-thirteen-carbons (Thirteen measured lines) {source=fulmer2010}
 Fulmer and others measured the lines of many small molecules in the same solvent, chloroform with heavy hydrogen. Seven of them have thirteen kinds of carbon atom: ethane 6.89; propane 16.37 and 16.63; ethanol 18.41 and 58.28; propene 19.50, 115.74 and 133.91; acetic acid 20.81 and 175.99; acetone 30.92 and 207.07; methanol 50.41 ppm.

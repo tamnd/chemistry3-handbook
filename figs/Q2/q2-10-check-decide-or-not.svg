@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.54pt" height="160.97pt" viewBox="0 0 355.54 160.97">
 <!-- figure q2-10-check-decide-or-not from figs/Q2/q2-10-check-decide-or-not.py, function fig; fig:irn-check-decide -->
-<metadata id="m3-figure">{"name": "q2-10-check-decide-or-not", "source": "figs/Q2/q2-10-check-decide-or-not.py", "function": "fig", "labels": ["fig:irn-check-decide"], "sha256": "ebd0b44e4d6a81ed194cd018c2b17d4519e7aa888249f90d8d0602cab8e8ee35", "kind": "graph", "alt": "Three cases with a grey band of 2 ppm for the spread on known molecules. Case 1: A has a misfit of 1.8 and B of 9.5. Case 2: A 1.2 and B 2.1. Case 3: A 7.0 and B 10.5."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-check-decide-or-not", "source": "figs/Q2/q2-10-check-decide-or-not.py", "function": "fig", "labels": ["fig:irn-check-decide"], "sha256": "55c2f4c0356783d8d985ef74f3aaa0770762bc9c1bc71bdcd5b1db4500893730", "kind": "graph", "alt": "Three cases with a grey band of 2 ppm for the spread on known molecules. Case 1: A has a misfit of 1.8 and B of 9.5. Case 2: A 1.2 and B 2.1. Case 3: A 7.0 and B 10.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

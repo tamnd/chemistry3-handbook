@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-10-sentence-for-the-report from figs/Q2/q2-10-sentence-for-the-report.py, function fig; fig:irn-sentence -->
-<metadata id="m3-figure">{"name": "q2-10-sentence-for-the-report", "source": "figs/Q2/q2-10-sentence-for-the-report.py", "function": "fig", "labels": ["fig:irn-sentence"], "sha256": "a925224a56f8649b4763386686ce3304ae1596d608ff2d9d2e61d3bf5649563e", "kind": "drawing", "alt": "Two boxes. The poor sentence says that the computed spectrum agrees very well with the measured one, so the structure is proved. The good one names the method, the set and the line, gives the misfit of both candidates and the largest miss on known molecules, and says that no others were tried."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-sentence-for-the-report", "source": "figs/Q2/q2-10-sentence-for-the-report.py", "function": "fig", "labels": ["fig:irn-sentence"], "sha256": "0df080fc8635021869208731750f048d58392083c45e01e0b896a1937244ddf4", "kind": "drawing", "alt": "Two boxes. The poor sentence says that the computed spectrum agrees very well with the measured one, so the structure is proved. The good one names the method, the set and the line, gives the misfit of both candidates and the largest miss on known molecules, and says that no others were tried."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

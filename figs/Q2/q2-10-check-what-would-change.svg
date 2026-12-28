@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure q2-10-check-what-would-change from figs/Q2/q2-10-check-what-would-change.py, function fig; fig:irn-check-mind -->
-<metadata id="m3-figure">{"name": "q2-10-check-what-would-change", "source": "figs/Q2/q2-10-check-what-would-change.py", "function": "fig", "labels": ["fig:irn-check-mind"], "sha256": "084599f867a3a2bdc24d3e6539ad5dbe345f3f5e4e1d079485b3fd3ae4b73e47", "kind": "drawing", "alt": "Five cards. A: in a warm room the stuff of bottle A is a gas. B: Hartree-Fock with its own factor gives the same order. C: both bottles have a band near 1460. D: a new film from bottle B has a tall band near 1720. E: with a width of 80 all four numbers go up."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-check-what-would-change", "source": "figs/Q2/q2-10-check-what-would-change.py", "function": "fig", "labels": ["fig:irn-check-mind"], "sha256": "a5316901a318c2964d66403e640a1041437f79037b7d02773e7aed003d679660", "kind": "drawing", "alt": "Five cards. A: in a warm room the stuff of bottle A is a gas. B: Hartree-Fock with its own factor gives the same order. C: both bottles have a band near 1460. D: a new film from bottle B has a tall band near 1720. E: with a width of 80 all four numbers go up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure q2-10-factors-in-a-table from figs/Q2/q2-10-factors-in-a-table.py, function fig; fig:irn-factors -->
-<metadata id="m3-figure">{"name": "q2-10-factors-in-a-table", "source": "figs/Q2/q2-10-factors-in-a-table.py", "function": "fig", "labels": ["fig:irn-factors"], "sha256": "eb19021b6b76a495576eee93aede6447e12ca542e34b4ab0410029f2ce444a30", "kind": "graph", "alt": "A scale from 0.88 to 1.00 with a pair of marks for each of four methods. HF 0.899 and 0.910, MP2 0.943 and 0.950, B3LYP 0.960 and 0.967, PBE 0.986 and 0.993. The first of each pair is for the set 6-31G*, the second for cc-pVTZ."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-factors-in-a-table", "source": "figs/Q2/q2-10-factors-in-a-table.py", "function": "fig", "labels": ["fig:irn-factors"], "sha256": "97719b0cc6e8aa882ba21c086f9fdd8673052026c31fa9072667d88d08c5c2c2", "kind": "graph", "alt": "A scale from 0.88 to 1.00 with a pair of marks for each of four methods. HF 0.899 and 0.910, MP2 0.943 and 0.950, B3LYP 0.960 and 0.967, PBE 0.986 and 0.993. The first of each pair is for the set 6-31G*, the second for cc-pVTZ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
