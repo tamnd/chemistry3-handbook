@@ -57,7 +57,7 @@ The two equations carry the same number, once with a minus and once with a plus.
 *Work.* A mole of photons of 620 nm carries $119{,}627/620$ = 192.9 kJ. Divide by $F$ = 96.485 kJ/(mol V), and you get 2.00 V. Then
 $$ E^\circ(\ce{M+}/\ce{M}^*) = 1.10 - 2.00 = -0.90\ \mathrm{V}, \qquad E^\circ(\ce{M}^*/\ce{M-}) = -1.20 + 2.00 = +0.80\ \mathrm{V} . $$
 
-*Look back.* In the dark this dye is a dull thing. It gives an electron only to something above +1.10 V, and it takes one only from something below −1.20 V. In light it gives even better than zinc, whose potential is −0.76 V, and it takes as well as silver ions, with +0.80 V.
+*Look back.* In the dark this dye is a dull thing. It gives an electron only to a partner that is more positive than +1.10 V, and it takes one only from a partner that is more negative than −1.20 V. In light it gives even better than zinc, whose potential is −0.76 V, and it takes as well as silver ions, with +0.80 V.
 :::
 
 ::: figure fig:nap-better {fig=p9-08-better-giver-better-taker width=1}

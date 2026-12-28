@@ -49,7 +49,7 @@ which is 0.03 %. In light it is $10^{6 - 2.8} = 1600$, which is 99.9 %.
 *Look back.* An acid with 2.8 is as strong as the sour acids of a kitchen, or a little stronger. And 38 kJ/mol is a small part of what the photon brought: at 329 nm it was 364 kJ for a mole.
 :::
 
-Look at the last line again. The photon brings 364, and the acid becomes stronger by 38. Where is the rest? It is still in the molecule, and most of it will come out as light. The proton leaves an *excited acid* and what stays behind is an *excited base*. Both are up.
+Look at the last line again. The photon brings 364, and the acid becomes stronger by 38. Where is the rest? It is still in the molecule, until it comes out as light or goes into the water as heat. The proton leaves an *excited acid* and what stays behind is an *excited base*. Both are up.
 
 ## What the photon moved {#sec:nap-what-moved}
 
@@ -75,7 +75,7 @@ This is not what people see. The excited molecule sits on the lowest rung of Sâ‚
 A hot molecule on the left and an excited one on the right. The hot one has the old cloud and shakes. The excited one is calm and has a new cloud.
 :::
 
-*Heat changes how often. Light changes what.* Heat gives the same molecule more pushes, and it reaches the same places sooner. Light puts another molecule in its place, for a while, with other wishes. You could heat 2-naphthol until it falls to pieces, and it would never be a strong acid on the way.
+*Heat changes how often. Light changes what.* Heat gives the same molecule more pushes, and it reaches the same places sooner. Light puts another molecule in its place, for a while, with other wishes. In greater and greater heat 2-naphthol would fall to pieces before it became a strong acid.
 
 ::: misconception mis:nap-hot (An excited molecule is a hot molecule)
 *Why people think so.* Both have more energy than the molecule before, and at the end the energy of most photons does become heat.
