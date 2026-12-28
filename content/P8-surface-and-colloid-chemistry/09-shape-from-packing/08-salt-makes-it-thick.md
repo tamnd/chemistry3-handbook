@@ -12,7 +12,7 @@ The liquid is the washing-up liquid beside your sink. Many of them have soaps wi
 
 Write your prediction first. The thickest cup will be the one with ______ g of salt. It will need ______ times as long as the cup without salt, because ______.
 
-::: lab lab:pck-salt-makes-it-thick (Six cups and a slope) {kind=home kit=kitchen,measuring,pharmacy adult=true level=undergraduate materials="washing-up-liquid 30 mL, water 500 mL, salt 3 g, syringe 1 piece, safety-glasses 2 pieces, plastic-cup 7 pieces, plastic-dish 1 piece, tray 1 piece, pocket-scale 1 piece, paper 2 pieces"}
+::: lab lab:pck-salt-makes-it-thick (Six cups and a slope) {kind=home kit=kitchen,measuring,pharmacy adult=true level=undergraduate materials="washing-up-liquid 30 mL, water 500 mL, salt 4 g, syringe 1 piece, safety-glasses 2 pieces, plastic-cup 7 pieces, plastic-dish 1 piece, tray 1 piece, pocket-scale 1 piece, paper 10 pieces"}
 
 Take two hours. Half an hour of it is waiting.
 
@@ -37,7 +37,7 @@ Take two hours. Half an hour of it is waiting.
 
 :::
 
-**What you need.** 30 mL of washing-up liquid for washing by hand. 3 g of table salt. Tap water at the temperature of the room. Seven clean plastic cups and a pen that writes on them. A new syringe of 5 mL without a needle, from the pharmacy. A teaspoon. A pocket scale. A wide plastic dish with a low rim and a flat bottom, 20 cm or wider. A flat tray with an edge, larger than the dish. A clock with seconds. Two sheets of paper. Safety glasses, one pair for each person at the table. @fig:pck-lab-salt shows the table.
+**What you need.** 30 mL of washing-up liquid for washing by hand. 4 g of table salt. Tap water at the temperature of the room. Seven clean plastic cups and a pen that writes on them. A new syringe of 5 mL without a needle, from the pharmacy. A teaspoon. A pocket scale. A wide plastic dish with a low rim and a flat bottom, 20 cm or wider. A flat tray with an edge, larger than the dish. A clock with seconds. Up to ten sheets of paper, for weighing the salt and for wiping the dish. Safety glasses, one pair for each person at the table. @fig:pck-lab-salt shows the table.
 
 ::: figure fig:pck-lab-salt {fig=p8-09-lab-salt width=1}
 Left: six cups with the same water and the same liquid, and more salt from one to the next. Right: the dish on its slope. The lower edge lies inside the tray, and the upper edge rests on a cup that stands upside down.
@@ -48,9 +48,9 @@ Left: six cups with the same water and the same liquid, and more salt from one t
 3. **The salt.** Weigh the salt on a small piece of paper and put into each cup as many grams as its label says. Stir slowly until you see no grain any more. In the last cup this takes some minutes.
 4. **The liquid.** The adult pours washing-up liquid into the seventh cup up to the mark and closes the bottle. Draw it up with the same syringe and let 4 mL run into each of the six cups. A rest stays in the seventh, and nobody uses it for anything else. Stir each one slowly for two minutes, from cup 0 to cup 1.0, without foam. Rinse the teaspoon after each cup.
 5. **The rest.** Wait for 30 minutes. The cups stand open, and the bubbles go up.
-6. **The slope.** Draw two lines across the bottom of the dish with the pen, a start near one side and a finish 5 cm from it. Empty the seventh cup and rinse it. Stand it upside down in the tray and lay the upper edge of the dish on it. The lower edge lies in the tray, against its edge. Press lightly: the dish must not slide.
+6. **The slope.** Draw two lines across the bottom of the dish with the pen, a start near one side and a finish 5 cm from it. The adult empties the seventh cup into the empty sink, slowly and with much tap water, for some liquid is left in it, and rinses it. Stand it upside down in the tray and lay the upper edge of the dish on it. The lower edge lies in the tray, against its edge. Press lightly: the dish must not slide.
 7. **A run.** Rinse the syringe with tap water. Draw up 1 mL from cup 0 and let it out in one place on the start line. Measure the seconds until the front is at the finish. If it takes less than one second, write "under 1". If it is not there after five minutes, write down how far it came.
-8. **Between two runs.** Rinse the dish with tap water, slowly, wipe it dry with a piece of paper and lay it back in the same place.
+8. **Between two runs.** Rinse the dish with tap water, slowly, wipe it dry with a piece of paper and lay it back in the same place. Wet paper goes into the bin at once.
 9. **The next cup.** Go on with the next one, from 0 to 1.0, one run each. Then do all six a second time, and a third time.
 10. **The end.** The adult empties the cups. Rinse the dish, the tray, the cups and the syringe, and only then take off the glasses.
 
@@ -97,7 +97,7 @@ These are the causes that we expect, because nobody has sent us a result.
 
 ## Change one thing {#sec:pck-salt-change}
 
-The 30 mL are used, so these cost no more liquid.
+The 30 mL are used, so these cost no more liquid. If you do the second one, the safety glasses stay on, and all rules of the box still hold.
 
 - *From your own numbers.* Lay two straight lines through the climb and the fall on your drawing. At which salt do they meet? How far may the true top be from there?
 - *A blank with water and salt only.* Let 1 mL of tap water with 0.3 g of salt run down the clean slope, and then 1 mL without salt. Does salt by itself make water slower?
