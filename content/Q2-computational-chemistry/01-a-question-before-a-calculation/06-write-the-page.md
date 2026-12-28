@@ -17,10 +17,10 @@ You need a pencil, two sheets of paper and somebody who likes to ask. Nothing is
 **Take one question.**
 
 1. Which shape of ethanol is more common in the gas at room temperature?
-2. Does acetone take up infrared light near 1700 cm⁻¹, and which motion does it?
+2. Does the gas $\ce{CO2}$ take up infrared light near 2300 cm⁻¹, and which motion does it?
 3. How much of butane gas is bent at 0 °C?
-4. Is the dipole moment of a water molecule in a glass of water larger than in steam?
-5. How long is the C–C bond of ethane, right to 1 pm?
+4. Is the dipole moment of a molecule $\ce{H2O}$ larger in the liquid than in steam?
+5. How long is the $\ce{C-C}$ bond of ethane, right to 1 pm?
 
 **Fill in the form.** Copy the seven parts of @fig:pln-lab-form and write one or two sentences in each. Do not leave a part empty. If you do not know something, write "I do not know this yet". That is a good answer. An empty box is not.
 
@@ -37,7 +37,7 @@ You need a pencil, two sheets of paper and somebody who likes to ask. Nothing is
 9. Is there a test with a *measured* value, and does the value stand there?
 10. Could a result come out that makes you stop?
 
-**Alone?** Then put the page away and ask the ten questions tomorrow.
+**Nobody to ask?** Then put the page away and ask the ten questions tomorrow.
 
 :::
 
@@ -61,12 +61,12 @@ Do your own work first. There is no single right page, so here is one of ours fo
 
 Five holes in seven parts, and three of them are of a kind that you will meet again and again.
 
-*The error without a number.* Say which statement you need. "The share, right to five molecules in a hundred" leads to about half a kilojoule at 0 °C (@exr:pln-share-to-five shows how). No common method promises this. So the honest page says that a calculation of this kind alone will not do.
+*The error without a number.* Say which statement you need. "The share, right to five molecules in a hundred" leads to about half a kilojoule at 0 °C (@exr:pln-share-to-five shows how). No common method promises this. So the honest page says that a calculation of this kind will not do.
 
 *The test that is no test.* If you know the measured gap of butane, you may use it as a test of the method for *another* molecule, for example pentane. For butane itself it is the answer, and then you are only checking whether you can look something up.
 
 *The twin.* Two mirror images count twice. This is a factor of two, and it has nothing to do with the energy.
 
-For question 4 the most frequent hole should be the model. "A water molecule" in empty space is the steam. The glass needs neighbours, and one molecule by itself cannot answer the question, whatever the method. For question 2 the word "motion" tells you that you need more than one energy: a wave needs the slopes around the valley (Chapter 6).
+For question 4 the most frequent hole should be the model. "A water molecule" in empty space is the steam. The liquid needs neighbours, and one molecule by itself cannot answer the question, whatever the method. For question 2 the word "motion" tells you that you need more than one energy: a wave needs the slopes around the valley (Chapter 6).
 
 How many holes did you guess, and how many were found? Most plans have more than their writer expects, we think. We do not have counts for this. If your class does the activity, the counts of ten pairs would be worth sending to us.

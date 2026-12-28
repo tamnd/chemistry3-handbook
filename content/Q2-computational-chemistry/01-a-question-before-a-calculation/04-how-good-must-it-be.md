@@ -35,7 +35,7 @@ The same holds for a rate, because the height of a pass stands in the exponent i
 The factor against the error at 25 °C, with steps of ten on the vertical axis. Each further 5.7 kJ/mol costs another factor of ten.
 :::
 
-Many papers count in kilocalories. One kcal/mol is 4.184 kJ/mol, and it stands for a factor of 5.4. For a long time, "right to 1 kcal/mol" has been the aim of people who build methods, and they call it **chemical accuracy**. From here on this volume uses kJ/mol only, and "about 4 kJ/mol" is our word for a good calculation.
+Many papers count in kilocalories. One kcal/mol is 4.184 kJ/mol, and it stands for a factor of 5.4. For a long time, "right to 1 kcal/mol" has been the aim of people who build methods, and they call it *chemical accuracy*. From here on this volume uses kJ/mol only, and "about 4 kJ/mol" is our word for a good calculation.
 
 ## When 4 is enough {#sec:pln-four-is-enough}
 
@@ -49,7 +49,7 @@ Two gaps and the same band of ±4 kJ/mol around them. The upper band lies far to
 
 *Bent against straight.* The gap is about 0.5 kJ/mol. With an error of 4 it lies between −3.5 and 4.5. Which one is lower? You cannot say. The same method, with the same error, is good for the first question and worthless for the second.
 
-So "How good is this method?" has no answer alone. A method is good enough *for a question*, and the test is one line long: **does the answer change somewhere inside the band?**
+So "How good is this method?" has no answer by itself. A method is good enough *for a question*, and the test is one line long: **does the answer change somewhere inside the band?**
 
 ::: figure fig:pln-slide {fig=q2-01-slide-the-error width=1 interactive=slide-the-error}
 A gap and its band. On a screen you make the band wider and see when it reaches zero, and what happens to the share of the upper form.

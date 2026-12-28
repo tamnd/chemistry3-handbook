@@ -9,7 +9,7 @@ We start with the line itself. You learn what it counts, from which zero, and wh
 Every energy is counted from somewhere. The height of a mountain is counted from the sea, and the tables of heats in P3 are counted from the elements. A program for molecules has no sea and no table of elements. It has nuclei and electrons, so it takes the only zero that all molecules share: everything taken apart.
 
 ::: definition def:pln-total-energy (Total energy) {lean="none: a definition of words; the energy operator has its home in Q1"}
-The **total energy** $E$ of a molecule is the energy of all its electrons and nuclei, with the nuclei held still at given places. Its zero is the state in which all electrons and all nuclei are infinitely far from each other and at rest.
+The *total energy* $E$ of a molecule is the energy of all its electrons and nuclei, with the nuclei held still at given places. Its zero is the state in which all electrons and all nuclei are infinitely far from each other and at rest.
 :::
 
 For water these are 13 particles: ten electrons, one oxygen nucleus and two protons. Far apart and at rest they have the energy zero. Let them fall together and they give energy away, so the molecule lies far below zero. That is all that the minus sign says.
@@ -80,10 +80,10 @@ Now leave the program as it is and change the set of functions. The shape in the
 | cc-pVDZ | 24 | −76.02677 | 2.06 |
 | cc-pV5Z | 201 | −76.06705 | 2.00 |
 
-The second line is your friend's number. So now you know what she did: Hartree-Fock, one molecule, the set cc-pVDZ. Two programs agree in twelve decimals, and two sets disagree in the first one (@fig:pln-same-digits). Both facts are true at the same time, because they are about different things. The first is about the program, and the second is about the model that you gave to it.
+The second line is your friend's number. So now you know what she did: Hartree-Fock, one molecule, the set cc-pVDZ. Two programs agree in twelve decimals, and two sets already disagree in front of the decimal point (@fig:pln-same-digits). Both facts are true at the same time, because they are about different things. The first is about the program, and the second is about the model that you gave to it.
 
 ::: figure fig:pln-same-digits {fig=q2-01-same-digits-two-programs width=1}
-Left, one model in two programs. All digits agree. Right, one program and two models. The digits part ways in the first decimal.
+Left, one model in two programs. All digits agree. Right, one program and three sets of functions. The numbers part ways in front of the decimal point.
 :::
 
 And the molecule itself? You can estimate its true total energy from measurements. The energy of an atom is the price of taking all its electrons away, one after the other. For the three atoms the measured prices add up to 76.109 $E_\mathrm{h}$ [@kramida2024]. To take water apart into atoms costs 927 kJ/mol more, or 0.35 $E_\mathrm{h}$ (P2, Chapter 3). So water lies near −76.5 $E_\mathrm{h}$, and *every* number in our tables is too high by 0.4 $E_\mathrm{h}$ or more. That is over 1000 kJ/mol, more than the strength of both bonds of the molecule together.

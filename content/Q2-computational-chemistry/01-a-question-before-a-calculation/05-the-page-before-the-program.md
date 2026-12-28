@@ -51,10 +51,10 @@ The place of the files belongs into the same part. A calculation that you cannot
 ::: remark rem:pln-programs (Which program?)
 This volume prints what a program gave, and it gives the method and the set beside it. You need no program to read it. If you would like to have one, these four are free, and their source code is open to everyone.
 
-- **PySCF** computes energies of molecules from electrons. It is a library for the language Python. Licence Apache 2.0 [@pyscfprogram2026].
-- **Psi4** does the same kind of work and reads input files of its own. Licence LGPL 3.0 [@psi4program2026].
-- **xtb** is a fast and coarser method with fitted numbers, for larger molecules. Licence LGPL 3.0 [@xtbprogram2026].
-- **RDKit** builds shapes of molecules from a written formula. Licence BSD [@rdkit2026].
+- PySCF computes energies of molecules from electrons. It is a library for the language Python. Licence Apache 2.0 [@pyscfprogram2026].
+- Psi4 does the same kind of work and reads input files of its own. Licence LGPL 3.0 [@psi4program2026].
+- xtb is a fast and coarser method with fitted numbers, for larger molecules. Licence LGPL 3.0 [@xtbprogram2026].
+- RDKit builds shapes of molecules from a written formula. Licence BSD [@rdkit2026].
 
 Each project has a page that says how to install it, and it is more up to date than any book. Write down the version that you get. The numbers of this chapter come from PySCF 2.15.1.
 :::
@@ -78,7 +78,7 @@ The plan for the study of alanine. Chapters 4 to 8 do its parts, Chapter 12 give
 - *Model.* First the gas at 0 K, all shapes that a search finds. Then water as a smooth medium around the molecule.
 - *Method.* B3LYP-D4 with a set of medium size for the shapes, and one better method for the last energies.
 - *Allowed error.* The lowest shapes lie only a few kJ/mol apart. So 1 to 2 kJ/mol would be needed, and that is less than most methods promise. This is a warning, and it stands on the page before the first run.
-- *Test.* The constants of turning, which were measured for two shapes of the gas [@barone2023]. They depend on the shape alone, so they test the model without any energy.
+- *Test.* The constants of turning, which were measured for two shapes of the gas [@barone2023]. They depend only on the shape, so they test the model without any energy.
 - *End.* If two good methods put different shapes at the bottom, the study says so and gives no winner.
 
 The whole way, with the places where people fall, is in @fig:pln-flow.
@@ -95,7 +95,7 @@ From a question to a number that you can defend. Beside each step stands its mos
 :::
 
 ::: figure fig:pln-hole {fig=q2-01-check-find-the-hole width=0.95}
-For question 1 of @chk:pln-find-the-hole. The question is whether a methyl group makes a C–N bond turn more easily.
+For question 1 of @chk:pln-find-the-hole. The question is whether propane is harder to turn about a $\ce{C-C}$ bond than ethane.
 :::
 
 ## How far to trust it {#sec:pln-trust}

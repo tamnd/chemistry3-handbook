@@ -21,7 +21,7 @@ Name the two sides of each question, and say whether the atoms balance.
 - *(a)* How much energy does it cost to press a molecule of ammonia flat? (The gas burns skin and eyes and is toxic to breathe [@pubchemammonia2026].)
 - *(b)* How strongly do two water molecules hold each other?
 - *(c)* Does formaldehyde give off heat when it takes up hydrogen and becomes methanol? (Formaldehyde burns the skin and can cause cancer [@njformaldehyde2016], and methanol is a poison that can blind and kill [@pubchemmethanol2026]. Here they are only names in an equation.)
-- *(d)* Is the O–H bond of methanol longer than that of water?
+- *(d)* Is the $\ce{O-H}$ bond of methanol longer than that of water?
 :::
 
 ::: exercise exr:pln-size-of-a-vibration {level=1 kind=estimation}

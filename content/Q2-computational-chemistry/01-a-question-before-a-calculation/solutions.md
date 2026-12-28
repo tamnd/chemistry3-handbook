@@ -102,7 +102,7 @@ title: Solutions
 
 *(b)* $2.479 \times 0.693 = \qty{1.72}{kJ/mol}$.
 
-*(c)* The Gibbs energies of the steps add up, so the errors do, too: 6 kJ/mol. The factor is $\mathrm{e}^{6/2.479} = 11$. Each step alone has a factor of 3.35, and $3.35 \times 3.35 = 11$. Errors add, factors multiply.
+*(c)* The Gibbs energies of the steps add up, so the errors do, too: 6 kJ/mol. The factor is $\mathrm{e}^{6/2.479} = 11$. Each step by itself has a factor of 3.35, and $3.35 \times 3.35 = 11$. Errors add, factors multiply.
 
 *(d)* $RT = \qty{4.157}{kJ/mol}$ at 500 K, times 2.303 is 9.6 kJ/mol.
 :::
@@ -208,7 +208,7 @@ Go down from the measured atoms by 927 kJ/mol. Then subtract the computed values
 
 *(b)* Atoms: $-75.8188 + 76.1093 = 0.2905\,E_\mathrm{h}$ or 763 kJ/mol too high. Molecule: $-76.0670 + 76.4624 = 0.3954\,E_\mathrm{h}$ or 1038 kJ/mol too high. So the molecule is held together by $651.8 - 927 = \qty{-275}{kJ/mol}$ too little, an error of 30 %.
 
-*(c)* 763 of the 1038 kJ/mol have cancelled, not quite three quarters. An error of half a percent in the total has become one of 30 % in the difference.
+*(c)* 763 of the 1038 kJ/mol have cancelled, a little less than three quarters. An error of half a percent in the total has become one of 30 % in the difference.
 
 *(d)* Two shapes of ethanol have the same bonds. Here one side has two bonds and the other has none. Each bond is a pair of electrons in a small room, and Hartree-Fock does not let the two avoid each other. The free atoms do not have these two pairs, so nothing on their side cancels this error. With the 50 kJ/mol of the motion added, the error is 33 %, and the conclusion stays.
 
@@ -226,7 +226,7 @@ There is no single answer. Here is one way through.
 
 *Second try.* "How strongly does one sugar molecule hold on to its neighbours in the crystal, compared with water?" This has two sides, but the model needs a crystal and a liquid. It is a question for Chapters 8 and 9 and for people with much time.
 
-*Third try.* "Which O–H group of glucose holds a water molecule most strongly in the gas?" Now the two sides are pairs of two molecules, and the atoms balance. A known answer for the test could be the pair of two water molecules.
+*Third try.* "Which $\ce{O-H}$ group of glucose holds a water molecule most strongly in the gas?" Now the two sides are pairs of two molecules, and the atoms balance. A known answer for the test could be the pair of two water molecules.
 
 *What was lost.* Look at the first and the third question. The third can be answered, and it does not answer the first. To notice this is worth more than the calculation.
 :::

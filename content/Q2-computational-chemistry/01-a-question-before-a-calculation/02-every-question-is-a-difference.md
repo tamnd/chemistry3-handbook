@@ -20,7 +20,7 @@ We take two questions about ethanol through the whole chapter. Here it is only n
 
 **Question 1.** *Ethanol and dimethyl ether have the same formula, $\ce{C2H6O}$. Which of the two lies lower, and by how much?* You met this pair in S14 (@sec:shr-one-formula-two-molecules). Dimethyl ether is a gas that catches fire easily [@cameodimethylether2026]. The two runs are one molecule of each.
 
-**Question 2.** *The O–H group of ethanol can point away from the carbon chain, or it can be bent to the side. Which shape lies lower, and by how much?* The two runs are the same molecule in two shapes.
+**Question 2.** *The $\ce{O-H}$ group of ethanol can point away from the carbon chain, or it can be bent to the side. Which shape lies lower, and by how much?* The two runs are the same molecule in two shapes.
 
 Both questions have a measured answer. From the heats of formation of the two gases, dimethyl ether lies 49.9 ± 2.1 kJ/mol above ethanol at 25 °C [@nistethanolgas2026; @nistdimethylether2026]. And from the light that the gas takes up, the bent shape of ethanol lies about 0.5 kJ/mol above the straight one [@nandi2022]. A large gap and a tiny one, for the same nine atoms. Remember these two, because @sec:pln-four-is-enough turns them into a lesson.
 
@@ -58,7 +58,11 @@ Your friend writes again. "I have also computed ethanol. It has {{ETOH}} $E_\mat
 Two molecules and two energies. Before you read on: which one is "more stable", and compared with what?
 :::
 
-No, and the reason is in the zero. Ethanol has 26 electrons and nine nuclei. Water has 10 electrons and three nuclei. Each molecule is counted from its own heap of particles. A larger heap falls farther, whether its molecule is stable or not. A comparison needs the same heap on both sides, and this is what an equation of a reaction gives you (@fig:pln-balance).
+::: misconception mis:pln-lower-is-stabler (The lower number is the more stable molecule)
+It sounds right, because within one energy surface lower *is* more stable. So one carries the rule over to two different molecules. There it fails, as @sec:pln-what-it-counts lets you see. Each number is counted from its own heap of nuclei and electrons, and the heaps are different. We expect this error from anybody who sees a list of total energies for the first time. We found no study about it.
+:::
+
+Ethanol has 26 electrons and nine nuclei. Water has 10 electrons and three nuclei. Each molecule is counted from its own heap of particles. A larger heap falls farther, whether its molecule is stable or not. So the answer to your friend is no. A comparison needs the same heap on both sides, and this is what an equation of a reaction gives you (@fig:pln-balance).
 
 ::: figure fig:pln-balance {fig=q2-01-atoms-must-balance width=1}
 The same nuclei and the same number of electrons on both sides. Only then does the zero fall out, and the difference belongs to the reaction.

@@ -6,7 +6,7 @@ Chemists have questions about bottles. Programs have answers about a few nuclei 
 
 ## Four steps down {#sec:pln-four-steps}
 
-Take 100 g of ethanol in a glass. In it are $1.3 \times 10^{24}$ molecules. They bump into each other, they hold each other at their O–H groups, they turn and bend, and some water is in there too. No computer takes this. So we make the thing smaller, in four steps.
+Take 100 g of ethanol in a glass. In it are $1.3 \times 10^{24}$ molecules. They bump into each other, they hold each other at their $\ce{O-H}$ groups, they turn and bend, and some water is in there too. No computer takes this. So we make the thing smaller, in four steps.
 
 ::: figure fig:pln-bottle {fig=q2-01-from-bottle-to-model width=1}
 From a bottle to an input file. At each step something falls away, and it stands beside the arrow.
@@ -38,15 +38,15 @@ What fell away on the way down, and the chapter of this volume that brings it ba
 Nobody brings back all six at once for a molecule of any size. The art is to know which of them your question needs. For the question "ether or ethanol?" the method matters most. For "which shape does alanine have in water?" the neighbours decide, and the best method in the world fails without them.
 
 ::: figure fig:pln-crowd {fig=q2-01-ethanol-in-a-crowd width=1}
-The same molecule twice. On the left it has neighbours that hold its O–H group. On the right nobody is there, and this is the molecule that a program sees if you say nothing else.
+The same molecule twice. On the left it has neighbours that hold its $\ce{O-H}$ group. On the right nobody is there, and this is the molecule that a program sees if you say nothing else.
 :::
 
 ## Which ethanol? {#sec:pln-which-ethanol}
 
-Your friend types "ethanol" into a program with pictures, and a molecule appears. Which one? Turn the O–H group about the C–O bond, and three valleys come by (@fig:pln-three-shapes). In one of them the hydrogen atom points away from the CH₃ group. We call this shape *straight*. In the other two it is bent to one side, once to the left and once to the right. These two are mirror images, so their energies are equal.
+Your friend types "ethanol" into a program with pictures, and a molecule appears. Which one? Turn the $\ce{O-H}$ group about the $\ce{C-O}$ bond, and three valleys come by (@fig:pln-three-shapes). In one of them the hydrogen atom points away from the CH₃ group. We call this shape *straight*. In the other two it is bent to one side, once to the left and once to the right. These two are mirror images, so their energies are equal.
 
 ::: figure fig:pln-three-shapes {fig=q2-01-one-shape-of-three width=1}
-The three shapes of ethanol. The straight one has no twin. The two bent ones are mirror images of each other.
+The three shapes of ethanol. The straight one has no twin. The two bent ones are mirror images of each other. The round drawings look along the bond from the oxygen atom to the carbon atom.
 :::
 
 In the gas each molecule goes from one valley to the next all the time. A measurement on the gas gives a mean over all of them. A calculation gives *one*, namely the valley nearest to the place where you, or the program with the pictures, put the hydrogen atom at the start. For ethanol the gap is only half a kilojoule, so for many questions you will not notice a wrong choice. For a molecule with ten bonds that can turn, there are thousands of valleys, and Chapter 7 is about them.
@@ -58,7 +58,7 @@ A photograph and a single drawing. The gas at room temperature runs through many
 ::: misconception mis:pln-button (The computer gives the properties of the molecule)
 The picture in many heads is a machine with a slot. You throw in a molecule, press a button, and out come "its properties": boiling point, colour, acidity, melting point (@fig:pln-button).
 
-But no property on this list belongs to one still molecule in empty space. A boiling point needs many molecules. A colour needs an excited state and, for a liquid, the neighbours. Acidity needs water. What comes out are numbers of the *model*: the energy of one arrangement, its slopes, its dipole moment. The way from them to a property of the substance is work, and it is the larger part of this volume. We expect that many beginners have this wrong idea, but we found no study that counted them.
+But no property on this list belongs to one still molecule in empty space. A boiling point needs many molecules. A colour needs an excited state and, for a liquid, the neighbours. Acidity needs water. All of this was lost in @sec:pln-four-steps. What comes out are numbers of the *model*: the energy of one arrangement, its slopes, its dipole moment. The way from them to a property of the substance is work, and it is the larger part of this volume. We expect that many beginners have this wrong idea, but we found no study that counted them.
 :::
 
 ::: figure fig:pln-button {fig=q2-01-error-properties-button width=0.95}
@@ -73,7 +73,7 @@ Here is everything that your friend's program was told (@fig:pln-input). It is a
 The input file behind −76.02677, with a note at each line. It has ten lines, and five decisions stand in them.
 :::
 
-The first decision is the places of the three nuclei. Here the O–H distance is 95.78 pm and the angle 104.48°, close to the measured shape of water. Then come the set of functions, the charge of the whole molecule, and the number of unpaired electrons. The method stands in one word, and the last line asks for one number.
+The first decision is the places of the three nuclei. Here the $\ce{O-H}$ distance is 95.78 pm and the angle 104.48°, close to the measured shape of water. Then come the set of functions, the charge of the whole molecule, and the number of unpaired electrons. The method stands in one word, and the last line asks for one number.
 
 Now the more interesting part: what does the file *not* say?
 
@@ -81,11 +81,11 @@ Now the more interesting part: what does the file *not* say?
 Seven things about which the file is silent. For some of them the program has a value of its own. The others are not in the model at all.
 :::
 
-There are two kinds of silence, and they are not equally dangerous. *The program fills some gaps.* It has a rule for when the rounds of the calculation have come to rest, a first guess of the cloud, a unit for the distances. These are its **defaults**. They are usually sensible, they can differ from program to program, and they can change with the next version. A careful person looks them up and writes them down.
+There are two kinds of silence, and they are not equally dangerous. *The program fills some gaps.* It has a rule for when the rounds of the calculation have come to rest, a first guess of the cloud, a unit for the distances. These are its *defaults*. They are usually sensible, they can differ from program to program, and they can change with the next version. A careful person looks them up and writes them down.
 
 *Other gaps nobody fills.* The file does not say "gas". It does not say "at 0 K without any motion". It does not say "one shape of three". The program does not warn you either, because for the program nothing is missing. Those lines you have to add yourself, in words, next to the number.
 
-So to your friend's question we now have six of the seven boxes. One molecule in empty space. O–H 95.78 pm, angle 104.48°. Hartree-Fock. The set cc-pVDZ. Hartree. No temperature. Only the last box is empty: what for?
+So to your friend's question we now have six of the seven boxes. One molecule in empty space. $\ce{O-H}$ 95.78 pm, angle 104.48°. Hartree-Fock. The set cc-pVDZ. Hartree. No temperature. Only the last box is empty: what for?
 
 ## Questions that one molecule cannot answer {#sec:pln-cannot}
 
