@@ -33,7 +33,7 @@ Most of the smoke drifts away with the current. It makes no ore. This is the poo
 
 The hill is called TAG. It has 2.7 million tonnes with about 2 percent of copper, and below it are 1.2 million tonnes with about 1 percent [@shanks2012]. Together this is
 
-$$ 2.7 \times 0.02 + 1.2 \times 0.01 = 0.066 \text{ million tonnes, or } \qty{66000}{t} . $$
+$$ \qty{2.7}{} \times \qty{0.02}{} + \qty{1.2}{} \times \qty{0.01}{} = \qty{0.066}{} \text{ million tonnes, or } \qty{66000}{t} . $$
 
 If the basalt has 55 ppm like the average crust, @eq:vei-rock-searched gives $66000/(55 \times 10^{-6}) = \qty{1.2e9}{t}$. That is 0.4 km³ of rock, if every atom came along.
 
