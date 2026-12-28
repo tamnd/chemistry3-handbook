@@ -2,7 +2,7 @@
 # The still picture is e4-07-the-line-turns in figs/E4/e4-07-lines.py.
 inputs:
   - key: t
-    label: {en: "Time since the melt set", vi: "Thời gian từ khi dung thể đông đặc"}
+    label: {en: "Time since the melt set", vi: "Thời gian từ khi khối nóng chảy đông đặc"}
     unit: Ga
     min: 0
     max: 4.5
