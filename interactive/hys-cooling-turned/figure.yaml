@@ -1,0 +1,39 @@
+# T6, chapter 5. The line of a tank with a cooled wall gets steeper with w, the share of heat that the wall takes. Feed and wall have 310 K, the tank
+# is that of figs/T6/_t6_05.py. The thin line is the tank without cooling. The still picture is figs/T6/t6-05-cooling-turned.
+inputs:
+  - key: w
+    label: {en: "Cooling w", vi: "Mức làm mát w"}
+    min: 0
+    max: 2
+    step: 0.05
+    start: 0
+readout:
+  - key: n
+    label: {en: "Steady states", vi: "Số trạng thái dừng"}
+    digits: 0
+  - key: top
+    label: {en: "The hottest one, K", vi: "Trạng thái nóng nhất, K"}
+    digits: 0
+  - key: x
+    label: {en: "Percent of A that reacts there", vi: "Phần trăm A phản ứng ở đó"}
+    digits: 0
+say:
+  three:
+    en: "Two states can last. Which one it is depends on the past of the tank."
+    vi: "Có hai trạng thái bền được. Bình ở trạng thái nào là tùy quá khứ của nó."
+  one:
+    en: "Only the cold state is left. The tank cannot jump any more, and it does nearly nothing."
+    vi: "Chỉ còn trạng thái lạnh. Bình không nhảy vọt được nữa, nhưng cũng gần như không làm gì."
+checks:
+  - in: {w: 0}
+    out: {n: 3, top: 429.2552955072107, x: 99.3794129226756, say: three}
+  - in: {w: 0.5}
+    out: {n: 3, top: 383.2587733544026, x: 91.5734666930033, say: three}
+  - in: {w: 0.6}
+    out: {n: 3, top: 374.0847100428821, x: 85.44628005717612, say: three}
+  - in: {w: 0.65}
+    out: {n: 1, top: 312.61861938846323, x: 3.6006016591368954, say: one}
+  - in: {w: 1}
+    out: {n: 1, top: 312.0457092542116, x: 3.4095154236859737, say: one}
+  - in: {w: 2}
+    out: {n: 1, top: 311.26558374255467, x: 3.1639593563867314, say: one}
