@@ -62,3 +62,5 @@ uses:
   T3/10: "When to call the emergency number at once, in the lab with the packs of a week."
   T4/11: "When to call which number, in the lab with blue paper."
   T4/13: "When to call which number, in the lab with two customers."
+  T4/00: "When to call which number, on the kit page."
+  T4/02: "When to call which number, in the lab with ten things."
