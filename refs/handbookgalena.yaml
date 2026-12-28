@@ -8,5 +8,6 @@ accessed: 2026-12-24
 open: true
 note: "Lead sulfide, the most important ore mineral of lead."
 uses:
+  E4/02: "Galena as lead sulfide."
   I2/09: "The main ore of lead."
   M2/01: "The measured density of galena."
