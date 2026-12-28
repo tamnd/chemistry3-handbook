@@ -43,8 +43,8 @@ Where do the things go? Paper from the cutting labs goes to the waste paper. The
 - **A die that is gone** may have been swallowed. Call the emergency number at once, also when you are not sure. Do not wait for a sign.
 - **Call the poison centre** when somebody has swallowed anything else from a lab, or something with mould. Do not make the person vomit [@poisoncontrolfirstaid2026].
 - **In an eye:** do not rub. Rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
-- **A small cut:** rinse it with clean water and cover it. If it goes on bleeding, press a clean cloth on it and get help.
-- **Somebody has looked into the Sun or a laser:** call a doctor or an eye clinic on the same day, also when nothing hurts.
+- **A small cut:** press a clean, folded cloth on it until it stops bleeding. Then rinse it with tap water and cover it. If the bleeding does not stop, call the emergency number at once [@nhscuts2026].
+- **Somebody has looked into the Sun or a laser:** call a doctor or an eye clinic on the same day, also when nothing hurts. After a look at the Sun the first signs can come hours or days later [@poremba2026]. A girl whose eye was harmed by a laser pointer felt no pain [@ouacha2026]. The words "on the same day" are our own careful advice, and we found no source for them.
 - **If you are not sure, call.**
 
 ## Why so little is on the table {#sec:p9-why-so-little}
