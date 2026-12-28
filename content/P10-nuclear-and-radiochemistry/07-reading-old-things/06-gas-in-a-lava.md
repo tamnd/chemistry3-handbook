@@ -17,7 +17,7 @@ In a hot melt an argon atom moves until it comes to the surface and is gone. In 
 ## Only a tenth is a daughter {#sec:old-only-a-tenth}
 
 You could now put argon and potassium into @eq:old-daughter-to-mother. But then something would be missing. Behind each argon atom stand more decays than one: for 107 atoms of argon there have been 1,000 decays. So the number of decayed mothers is the number of argon atoms divided by 0.107:
-$$ t = \frac1\lambda\,\ln\!\left(1+\frac{1}{0.107}\,\frac{N(\ce{^{40}Ar})}{N(\ce{^{40}K})}\right) . $$ {#eq:old-argon}
+$$ t = \frac1\lambda\,\ln\!\left(1+\frac{1}{\qty{0.107}{}}\,\frac{N(\ce{^{40}Ar})}{N(\ce{^{40}K})}\right) . $$ {#eq:old-argon}
 Here $\lambda$ belongs to *all* decays of potassium-40, for both ways empty the same store. In the problem @exr:old-two-ways-out you derive this line by line.
 
 ::: example ex:old-lava (A lava between two layers of bones)
