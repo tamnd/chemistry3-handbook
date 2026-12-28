@@ -12,10 +12,10 @@ How large is a room? That is a question about balls, and it has an exact answer.
 Let equal balls of the radius $r$ touch each other, and let the guest have the radius $x$.
 
 *Large hole.* Cut through the four balls of the middle plane (@fig:hol-size-that-fits). Their middles form a square with the side $2r$. The guest sits in the middle of the square and touches all four when $r+x$ is half the diagonal:
-$$ r+x = \sqrt2\,r, \qquad \frac{x}{r} = \sqrt2-1 = 0.414 . $$ {#eq:hol-large}
+$$ r+x = \sqrt2\,r, \qquad \frac{x}{r} = \sqrt2-1 = \qty{0.414}{} . $$ {#eq:hol-large}
 
 *Small hole.* Put the four balls on four corners of a cube, so that no two are joined by an edge (@fig:hol-size-that-fits-four). Two balls touch along the diagonal of a face. So the diagonal of a face is $2r$ and the edge of the cube is $\sqrt2\,r$. The diagonal of the space is $\sqrt3\cdot\sqrt2\,r$, and half of it is $r+x$:
-$$ r+x = \sqrt{\tfrac32}\,r, \qquad \frac{x}{r} = \sqrt{\tfrac32}-1 = 0.225 . $$ {#eq:hol-small}
+$$ r+x = \sqrt{\tfrac32}\,r, \qquad \frac{x}{r} = \sqrt{\tfrac32}-1 = \qty{0.225}{} . $$ {#eq:hol-small}
 :::
 
 ::: figure fig:hol-size-that-fits {fig=m2-04-size-that-fits width=1}
