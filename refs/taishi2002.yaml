@@ -1,0 +1,12 @@
+key: taishi2002
+type: article
+authors: ["T. Taishi", "X. Huang", "K. Hoshikawa"]
+title: "Dislocation-free CZ-Si Crystal Growth without Thin Neck"
+journal: "Journal of the Japanese Association of Crystal Growth"
+volume: "29 (5)"
+year: 2002
+pages: "413-422"
+doi: "10.19009/jjacg.29.5_413"
+note: "The abstract was read. The order of the authors was not checked."
+uses:
+  M2/09: "Silicon crystals of 8 inches, 20 cm, without line faults."

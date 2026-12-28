@@ -1,0 +1,12 @@
+key: kroger1956
+type: article
+authors: ["F. A. Kröger", "H. J. Vink"]
+title: "Relations between the Concentrations of Imperfections in Crystalline Solids"
+journal: "Solid State Physics"
+volume: "3"
+year: 1956
+pages: "307-435"
+doi: "10.1016/S0081-1947(08)60135-6"
+note: "Only the title was read."
+uses:
+  M2/09: "The article behind the signs for defects."

@@ -1,0 +1,12 @@
+key: hooton1988
+type: article
+authors: ["I. E. Hooton", "P. W. M. Jacobs"]
+title: "Ionic conductivity of pure and doped sodium chloride crystals"
+journal: "Canadian Journal of Chemistry"
+volume: "66 (4)"
+year: 1988
+pages: "830-835"
+doi: "10.1139/v88-144"
+note: "The abstract was read."
+uses:
+  M2/09: "The model with Schottky pairs is adequate for salt, in contrast to potassium chloride."
