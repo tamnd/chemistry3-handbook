@@ -9,7 +9,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("b3-10-loop-of-dna", size=(FULL, 2.9), aspect="auto", kind="drawing",
-        alt="A line of DNA makes a loop, and a protein with two pairs of heads holds both feet of the loop. Beside it a list: main place only, 20 times; one extra place more, 300 to 500 times; all three places, 1000 times or more.")
+        alt="A line of DNA makes a loop, and a protein with two pairs of heads holds both feet of the loop. Beside it a list: main place only, 20 times; with one extra place, 300 to 500 times; all three places, 1000 times or more.")
 def loop(c):
     page(c, FULL, 2.9)
     y, x0, x1 = 1.7, 2.6, 5.0
@@ -34,7 +34,7 @@ def loop(c):
     words(c, x, 6.2, "places that are whole", "right", "mutedtext")
     words(c, 13.3, 6.2, "turned down", "left", "mutedtext")
     c.segment((x, 5.85), (13.3, 5.85), width=0.9)
-    for k, (a, b) in enumerate((("the main one", "20 times"), ("the main one and one more", "300 to 500 times"), ("all three", "1000 times or more"))):
+    for k, (a, b) in enumerate((("main place only", "20 times"), ("main and one more", "300 to 500 times"), ("all three", "1000 times or more"))):
         v = 5.3 - 1.05 * k
         words(c, x, v, a, "right")
         words(c, 13.3, v, b, "left", BRAKE)

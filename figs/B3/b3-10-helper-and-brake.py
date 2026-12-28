@@ -9,7 +9,7 @@ from chb.figlib import FULL, figure
 CASES = ((True, False, "off"), (True, True, "a little"), (False, False, "off"), (False, True, "much"))
 
 
-@figure("b3-10-helper-and-brake", size=(FULL, 3.6), aspect="auto", kind="table",
+@figure("b3-10-helper-and-brake", size=(FULL, 3.6), aspect="auto", kind="drawing",
         alt="Four rows. With grape sugar and without milk sugar the repressor sits on the DNA: off. With both sugars only a polymerase sits there loosely: a little. Without both the helper and the repressor sit there: off. With milk sugar only, the helper and the polymerase sit there: much.")
 def helper_brake(c):
     page(c, FULL, 3.6)
@@ -17,7 +17,7 @@ def helper_brake(c):
         words(c, x, 8.8, t, colour="mutedtext")
     c.segment((0.1, 8.5), (13.4, 8.5), color="ink", width=0.9)
     for j, (grape, milk, out) in enumerate(CASES):
-        y = 7.0 - 2.05 * j
+        y = 7.15 - 1.97 * j
         for x, yes in ((1.2, grape), (3.3, milk)):
             (hook if yes else cross)(c, x, y + 0.35, 0.18 if yes else 0.14)
         dna(c, 4.7, y - 0.3, 3.9)
@@ -32,7 +32,7 @@ def helper_brake(c):
         else:
             repressor(c, 7.75, y - 0.17, 0.72)
         words(c, 12.5, y + 0.35, out, colour=AID if out == "much" else "ink")
-        c.segment((0.1, y - 0.75), (13.4, y - 0.75), color="#D5D9DE", width=0.6)
+        c.segment((0.1, y - 0.68), (13.4, y - 0.68), color="#D5D9DE", width=0.6)
     for x, ink, t in ((0.4, AID, "helper"), (3.0, WORKER, "polymerase"), (6.4, BRAKE, "repressor")):
-        c.circle((x, -0.0 + 0.12), 0.12, fill=ink, color=ink, width=0.5)
-        words(c, x + 0.22, 0.12, t, "right")
+        c.circle((x, 0.14), 0.12, fill=ink, color=ink, width=0.5)
+        words(c, x + 0.22, 0.14, t, "right")

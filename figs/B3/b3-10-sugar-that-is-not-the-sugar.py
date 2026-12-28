@@ -26,8 +26,9 @@ def sugar(c, x, y, groups, s=1.0, over=False, leave=()):
             continue
         d = f * (1 if way == "u" else -1)
         p = at[k]
-        c.segment(p, (p[0], p[1] + 0.4 * s * d), width=1.0)
-        c.text((p[0], p[1] + 0.6 * s * d), r"$\mathrm{OH}$" if k != 4 else r"$\mathrm{HO}$", color="#B91C1C")
+        far = 0.35 * s if k == 1 else 0                      # clear of the ring atom beside it
+        c.segment(p, (p[0], p[1] + d * (0.4 * s + far)), width=1.0)
+        c.text((p[0], p[1] + d * (0.6 * s + far)), r"$\mathrm{OH}$" if k != 4 else r"$\mathrm{HO}$", color="#B91C1C")
     if 5 not in leave:
         p = at[5]
         c.segment(p, (p[0], p[1] + 0.42 * s * f), width=1.0)
@@ -35,20 +36,20 @@ def sugar(c, x, y, groups, s=1.0, over=False, leave=()):
     return at
 
 
-@figure("b3-10-sugar-that-is-not-the-sugar", size=(FULL, 2.6), aspect="auto", kind="structure",
+@figure("b3-10-sugar-that-is-not-the-sugar", size=(FULL, 2.3), aspect="auto", kind="structure",
         alt="Two molecules, each with a ring of galactose on the left and a ring of glucose on the right. In milk sugar an oxygen atom joins carbon 1 of galactose to carbon 4 of glucose. In allolactose it joins it to carbon 6 of glucose, outside the ring.")
 def other_sugar(c):
-    page(c, FULL, 2.6)
+    page(c, FULL, 2.3)
     s = 0.86
-    a = sugar(c, 1.6, 3.6, GALACTOSE, s, leave=(1,))
-    b = sugar(c, 4.75, 3.6, GLUCOSE, s, over=True, leave=(4,))
-    m = ((a[1][0] + b[4][0]) / 2, 4.15)
+    a = sugar(c, 1.6, 3.1, GALACTOSE, s, leave=(1,))
+    b = sugar(c, 4.75, 3.1, GLUCOSE, s, over=True, leave=(4,))
+    m = ((a[1][0] + b[4][0]) / 2, 3.65)
     for p in (a[1], b[4]):
         c.segment(p, (p[0] + 0.76 * (m[0] - p[0]), p[1] + 0.76 * (m[1] - p[1])), color=RED, width=1.6)
     c.text(m, r"$\mathrm{O}$", color="#B91C1C")
-    c.text((b[4][0] + 0.25, b[4][1]), "4", color=RED)
+    c.text((b[4][0] - 0.05, b[4][1] - 0.28), "4", color=RED)
     words(c, 3.1, 0.55, "milk sugar")
-    a = sugar(c, 8.2, 3.9, GALACTOSE, s, leave=(1,))
+    a = sugar(c, 8.2, 3.4, GALACTOSE, s, leave=(1,))
     o = (a[1][0], a[1][1] + 0.55)
     six = (o[0] + 0.85, o[1])
     five = (six[0], six[1] - 0.72)
@@ -59,7 +60,7 @@ def other_sugar(c):
     c.text(o, r"$\mathrm{O}$", color="#B91C1C")
     c.text((six[0] + 0.12, six[1] + 0.2), "6", color=RED)
     words(c, 9.9, 0.55, "allolactose")
-    words(c, 1.6, 5.75, "galactose", colour="mutedtext")
-    words(c, 4.75, 5.75, "glucose", colour="mutedtext")
-    words(c, 8.2, 5.75, "galactose", colour="mutedtext")
-    words(c, 10.9, 5.75, "glucose", colour="mutedtext")
+    words(c, 1.6, 5.25, "galactose", colour="mutedtext")
+    words(c, 4.75, 5.25, "glucose", colour="mutedtext")
+    words(c, 8.2, 5.25, "galactose", colour="mutedtext")
+    words(c, 10.9, 5.25, "glucose", colour="mutedtext")

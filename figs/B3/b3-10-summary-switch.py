@@ -9,7 +9,7 @@ CHANGES = (("more repressors", r"$w_\mathrm{R}$ rises", BRAKE), ("a better place
            ("sugar in the pocket", r"$w_\mathrm{R}$ falls", BRAKE), ("a helper beside it", r"$w_\mathrm{P}$ rises", AID))
 
 
-@figure("b3-10-summary-switch", size=(FULL, 3.4), aspect="auto", kind="ideas",
+@figure("b3-10-summary-switch", size=(FULL, 3.4), aspect="auto", kind="drawing",
         alt="Above, three states of the start of a gene with their weights: 1 for empty, w of the polymerase, and w of the repressor. Then the share of the polymerase as its weight over the sum. Below, a list: more repressors, a better place and a loop raise the weight of the repressor, sugar lowers it, and a helper raises the weight of the polymerase.")
 def summary(c):
     page(c, FULL, 3.4)

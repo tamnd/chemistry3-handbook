@@ -6,7 +6,7 @@ from _b3_10 import AID, BRAKE, GREY, WORKER, dna, gene, place
 from chb.figlib import FULL, figure
 
 LETTERS = (("splitting enzyme", 3 * 1024), ("door", 3 * 417), ("third", 3 * 203))
-CM = 0.00196                                                             # for one letter
+CM = 0.00191                                                             # for one letter
 
 
 @figure("b3-10-three-genes-in-a-row", size=(FULL, 2.1), aspect="auto", kind="drawing",
@@ -31,6 +31,6 @@ def three_genes(c):
         c.segment((u, y + 0.25), (u, v - 0.02), color=ink, width=0.9)
         words(c, u + 0.08, v, t, "right")
     c.path(wave(start, 1.85, x - start, 0.08, 14, n=280), color=RNA, width=1.6)
-    c.arrow((x - 0.05, 1.85), (x + 0.3, 1.85), color=RNA, width=1.6)
+    c.arrow((x - 0.05, 1.85), (x + 0.2, 1.85), color=RNA, width=1.6)
     words(c, (start + x) / 2, 1.35, "one message with three texts")
     words(c, 0.1, 0.45, "The numbers are letters.", "right", "mutedtext")

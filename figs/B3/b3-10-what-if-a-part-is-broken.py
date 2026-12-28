@@ -9,7 +9,7 @@ ROWS = [["", "What is broken?", "no milk sugar", "with milk sugar"], ["1", "noth
         ["4", "the pocket of the repressor", "hardly any", "hardly any"], ["5", "the promoter", "hardly any", "hardly any"], ["6", "the door", "hardly any", "hardly any"]]
 
 
-@figure("b3-10-what-if-a-part-is-broken", size=(FULL, 2.15), aspect="auto", kind="table",
+@figure("b3-10-what-if-a-part-is-broken", size=(FULL, 2.15), aspect="auto", kind="drawing",
         alt="A table with six cases. With all parts whole there is much enzyme only with milk sugar. With a broken repressor or a broken place there is always much. With a broken pocket, promoter or door there is hardly any in both cases.")
 def broken(c):
     page(c, FULL, 2.15)

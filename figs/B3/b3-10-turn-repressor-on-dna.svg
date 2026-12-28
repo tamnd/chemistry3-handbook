@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-10-turn-repressor-on-dna from figs/B3/b3-10-turn-repressor-on-dna.py, function turn_repressor; fig:swi-turn-repressor -->
-<metadata id="m3-figure">{"name": "b3-10-turn-repressor-on-dna", "source": "figs/B3/b3-10-turn-repressor-on-dna.py", "function": "turn_repressor", "labels": ["fig:swi-turn-repressor"], "sha256": "e8f432f92d29f68fa1dabe7791e0b2607249c16ee16196d8601f855ba9496369", "kind": "molecule-3d", "alt": "A protein of two chains on a short helix of DNA, on the left from the side and on the right along the DNA. Two small heads touch the DNA, and two large bodies stand above them. A large yellow dot in each body marks the pocket, far from the DNA."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-turn-repressor-on-dna", "source": "figs/B3/b3-10-turn-repressor-on-dna.py", "function": "turn_repressor", "labels": ["fig:swi-turn-repressor"], "sha256": "4e4303adb072df4375c7ced5fee6652a556ffe1be0eea1165bf0bfc21323ced8", "kind": "molecule-3d", "alt": "A protein of two chains on a short helix of DNA, on the left from the side and on the right along the DNA. Two small heads touch the DNA, and two large bodies stand above them. A large yellow dot in each body marks the pocket, far from the DNA."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -4522,7 +4522,7 @@
 <path fill="#c2410c" stroke-width="0.498" stroke="#7c2d12" stroke-miterlimit="10" d="M 265.38 -192.22 C 265.38 -190.61 264.06 -189.3 262.43 -189.3 C 260.81 -189.3 259.49 -190.61 259.49 -192.22 C 259.49 -193.83 260.81 -195.14 262.43 -195.14 C 264.06 -195.14 265.38 -193.83 265.38 -192.22 Z M 265.38 -192.22 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
 <path fill="#facc15" stroke-width="0.897" stroke="#78350f" stroke-miterlimit="10" d="M 318.36 -83.99 C 318.36 -79.53 314.7 -75.91 310.17 -75.91 C 305.65 -75.91 301.98 -79.53 301.98 -83.99 C 301.98 -88.45 305.65 -92.07 310.17 -92.07 C 314.7 -92.07 318.36 -88.45 318.36 -83.99 Z M 318.36 -83.99 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
 <path fill="#facc15" stroke-width="0.897" stroke="#78350f" stroke-miterlimit="10" d="M 266.86 -84.16 C 266.86 -79.7 263.19 -76.08 258.66 -76.08 C 254.14 -76.08 250.47 -79.7 250.47 -84.16 C 250.47 -88.62 254.14 -92.24 258.66 -92.24 C 263.19 -92.24 266.86 -88.62 266.86 -84.16 Z M 266.86 -84.16 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
-<path fill="none" stroke-width="0.697" stroke="#4b5563" stroke-miterlimit="10" d="M 173.31 -74.81 L 123.45 -80.82 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
+<path fill="none" stroke-width="0.697" stroke="#4b5563" stroke-miterlimit="10" d="M 173.31 -74.81 L 101.28 -82.46 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
 <path fill="none" stroke-width="0.697" stroke="#4b5563" stroke-miterlimit="10" d="M 209.34 -74.81 L 249.51 -81.38 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
 <path fill="none" stroke-width="0.697" stroke="#4b5563" stroke-miterlimit="10" d="M 180.26 -169.15 L 152.54 -167.79 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 11.25 -215.63 L 56.69 -215.63 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>

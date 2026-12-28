@@ -7,7 +7,7 @@ Now the milk sugar comes. The gene must open, and all that can open it is a smal
 ## A protein with two hands {#sec:swi-two-hands}
 
 ::: figure fig:swi-turn-repressor {fig=b3-10-turn-repressor-on-dna interactive=turn-repressor-on-dna width=1}
-The repressor on its place, from a crystal [@pdb1efa]. A dot is one amino acid or one phosphate of DNA. The two chains of the protein have two colours, and the two large dots are the pockets. In the moving figure you turn it.
+The repressor on its place, from a crystal [@pdb1efa]. Each corner of a line in the protein is one amino acid, and each small dot is a phosphate of the DNA. The two chains of the protein have two colours, and the two large dots are the pockets. In the moving figure you turn it.
 :::
 
 Take the moving figure and turn it until the DNA points at you. Two chains of protein stand on it like a person with two feet on a round beam. Each chain has a small head at the DNA and a large body away from it. The heads lie in the wide groove. Between head and body is a short piece that leans into the narrow groove at the middle.

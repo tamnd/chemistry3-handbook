@@ -44,7 +44,7 @@ def turn_repressor(c):
     words(c, 3.4, 0.3, "from the side")
     words(c, 10.1, 0.3, "along the DNA")
     words(c, 6.75, 5.95, "pocket")
-    c.segment((6.1, 5.9), (4.3, 5.68), color=EDGE, width=0.7)
+    c.segment((6.1, 5.9), (3.5, 5.62), color=EDGE, width=0.7)
     c.segment((7.4, 5.9), (8.85, 5.66), color=EDGE, width=0.7)
     words(c, 6.75, 2.45, "head")
     c.segment((6.35, 2.45), (5.35, 2.5), color=EDGE, width=0.7)
