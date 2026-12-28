@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure e4-06-problem-shell-and-stone from figs/E4/e4-06-memory.py, function shell_and_stone; no label -->
-<metadata id="m3-figure">{"name": "e4-06-problem-shell-and-stone", "source": "figs/E4/e4-06-memory.py", "function": "shell_and_stone", "labels": [], "sha256": "10ec632e20eff8f7c61551c8b7df7aa05e0215606cddf8f3666bd99b00610a26", "kind": "phase-map", "alt": "Temperature from 0 to 450 °C against pressure from 0 to 1.4 GPa. The line between calcite below and aragonite above rises from 0.40 GPa at 25 °C to 1.15 GPa at 427 °C. A ring at 20 °C near zero pressure is a shell on a beach."}</metadata>
+<!-- figure e4-06-problem-shell-and-stone from figs/E4/e4-06-memory.py, function shell_and_stone; fig:gba-problem-shell-and-stone -->
+<metadata id="m3-figure">{"name": "e4-06-problem-shell-and-stone", "source": "figs/E4/e4-06-memory.py", "function": "shell_and_stone", "labels": ["fig:gba-problem-shell-and-stone"], "sha256": "7363b0964fb48dccd80f6753abb455af2bbbf50e28d1e9b68e2bf409354edeff", "kind": "phase-map", "alt": "Temperature from 0 to 450 °C against pressure from 0 to 1.4 GPa. The line between calcite below and aragonite above rises from 0.40 GPa at 25 °C to 1.15 GPa at 427 °C. A ring at 20 °C near zero pressure is a shell on a beach."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

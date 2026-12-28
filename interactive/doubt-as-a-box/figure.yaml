@@ -1,0 +1,45 @@
+# E4, chapter 6. The reader chooses a temperature and its give or take, and the box of doubt follows. The still picture is
+# e4-06-doubt-as-a-box in figs/E4/e4-06-depth.py.
+inputs:
+  - key: T
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 600
+    max: 700
+    step: 10
+    start: 650
+  - key: d
+    label: {en: "Give or take", vi: "Sai lệch có thể"}
+    unit: "°C"
+    min: 10
+    max: 100
+    step: 5
+    start: 75
+readout:
+  - key: P
+    label: {en: "Pressure, GPa", vi: "Áp suất, GPa"}
+    digits: 2
+  - key: q
+    label: {en: "Its give or take, GPa", vi: "Sai lệch của áp suất, GPa"}
+    digits: 2
+  - key: h
+    label: {en: "Depth at 2.9 g/cm³, km", vi: "Độ sâu với 2,9 g/cm³, km"}
+    digits: 0
+  - key: e
+    label: {en: "Its give or take, km", vi: "Sai lệch của độ sâu, km"}
+    digits: 0
+say:
+  inside:
+    en: "The whole box lies in the field of kyanite. The crystal in the rock agrees with it."
+    vi: "Cả hộp nằm trong vùng của kyanite. Tinh thể trong đá khớp với kết quả này."
+  corner:
+    en: "One corner of the box lies in the field of sillimanite. The rock has kyanite, so this corner can be cut off."
+    vi: "Một góc của hộp nằm trong vùng của sillimanite. Trong đá có kyanite, nên có thể cắt bỏ góc này."
+# From a second calculation in Python. The doubt of the energies and of the analysis is 0.125 GPa and does not go away with a better thermometer.
+checks:
+  - in: {T: 650, d: 75}
+    out: {P: 0.895098589589393, q: 0.169008720005476, h: 31.4632707507959, e: 5.94076136263054, say: corner}
+  - in: {T: 650, d: 20}
+    out: {P: 0.895098589589393, q: 0.12865247337678, h: 31.4632707507959, e: 4.52221425627543, say: inside}
+  - in: {T: 700, d: 100}
+    out: {P: 0.971193058260051, q: 0.196358866326552, h: 34.1380385342209, e: 6.90213597407823, say: corner}

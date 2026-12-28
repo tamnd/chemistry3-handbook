@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
-<!-- figure e4-06-check-more-calcium from figs/E4/e4-06-gauge.py, function check_more_calcium; no label -->
-<metadata id="m3-figure">{"name": "e4-06-check-more-calcium", "source": "figs/E4/e4-06-gauge.py", "function": "check_more_calcium", "labels": [], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "drawing", "alt": "Two invented rocks at the same temperature of 650 °C. S: share of calcium in the garnet 0.06, activity of anorthite 0.30. T: 0.15 and 0.30."}</metadata>
+<!-- figure e4-06-check-more-calcium from figs/E4/e4-06-gauge.py, function check_more_calcium; fig:gba-check-more-calcium -->
+<metadata id="m3-figure">{"name": "e4-06-check-more-calcium", "source": "figs/E4/e4-06-gauge.py", "function": "check_more_calcium", "labels": ["fig:gba-check-more-calcium"], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "drawing", "alt": "Two invented rocks at the same temperature of 650 °C. S: share of calcium in the garnet 0.06, activity of anorthite 0.30. T: 0.15 and 0.30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

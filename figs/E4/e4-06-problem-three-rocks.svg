@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure e4-06-problem-three-rocks from figs/E4/e4-06-fields.py, function problem_three_rocks; no label -->
-<metadata id="m3-figure">{"name": "e4-06-problem-three-rocks", "source": "figs/E4/e4-06-fields.py", "function": "problem_three_rocks", "labels": [], "sha256": "0744944de99a97e224d9cb139a05e3855d381bb3c541e186621d5371c760e348", "kind": "phase-map", "alt": "The map of the three crystals with three open rings. P lies at 500 °C and 0.2 GPa, Q at 650 °C and 0.4 GPa, R at 550 °C and 0.6 GPa."}</metadata>
+<!-- figure e4-06-problem-three-rocks from figs/E4/e4-06-fields.py, function problem_three_rocks; fig:gba-problem-three-rocks -->
+<metadata id="m3-figure">{"name": "e4-06-problem-three-rocks", "source": "figs/E4/e4-06-fields.py", "function": "problem_three_rocks", "labels": ["fig:gba-problem-three-rocks"], "sha256": "0744944de99a97e224d9cb139a05e3855d381bb3c541e186621d5371c760e348", "kind": "phase-map", "alt": "The map of the three crystals with three open rings. P lies at 500 °C and 0.2 GPa, Q at 650 °C and 0.4 GPa, R at 550 °C and 0.6 GPa."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

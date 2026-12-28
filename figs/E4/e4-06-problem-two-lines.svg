@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure e4-06-problem-two-lines from figs/E4/e4-06-closing.py, function two_lines; no label -->
-<metadata id="m3-figure">{"name": "e4-06-problem-two-lines", "source": "figs/E4/e4-06-closing.py", "function": "two_lines", "labels": [], "sha256": "01ec46b4f50d7d5139f92194c9fed5ac6e23d3c237aea84bd06270d84c12f764", "kind": "graph", "alt": "A grid of temperature from 600 to 750 °C and pressure from 0 to 1.2 GPa with two lines. The steep one goes through 0.2 GPa at 650 °C and rises 0.0233 GPa for each kelvin. The flat one goes from 0.82 GPa at 600 °C to 1.05 GPa at 750 °C."}</metadata>
+<!-- figure e4-06-problem-two-lines from figs/E4/e4-06-closing.py, function two_lines; fig:gba-problem-two-lines -->
+<metadata id="m3-figure">{"name": "e4-06-problem-two-lines", "source": "figs/E4/e4-06-closing.py", "function": "two_lines", "labels": ["fig:gba-problem-two-lines"], "sha256": "01ec46b4f50d7d5139f92194c9fed5ac6e23d3c237aea84bd06270d84c12f764", "kind": "graph", "alt": "A grid of temperature from 600 to 750 °C and pressure from 0 to 1.2 GPa with two lines. The steep one goes through 0.2 GPa at 650 °C and rises 0.0233 GPa for each kelvin. The flat one goes from 0.82 GPa at 600 °C to 1.05 GPa at 750 °C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

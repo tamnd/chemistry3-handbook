@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure e4-06-three-views-garnet from figs/E4/e4-06-rocks.py, function three_views; no label -->
-<metadata id="m3-figure">{"name": "e4-06-three-views-garnet", "source": "figs/E4/e4-06-rocks.py", "function": "three_views", "labels": [], "sha256": "87e98060cb012018c7f3af51d8780e3d6ff084547bd6c82fa66fb291c13a890b", "kind": "three-views", "alt": "Three cards. What you see: red grains in a grey rock. What the ions do: iron, magnesium or calcium sits in a large seat with eight oxygen neighbours, aluminium in a small one with six. What you write: three anorthite become grossular, two kyanite and quartz."}</metadata>
+<!-- figure e4-06-three-views-garnet from figs/E4/e4-06-rocks.py, function three_views; fig:gba-three-views -->
+<metadata id="m3-figure">{"name": "e4-06-three-views-garnet", "source": "figs/E4/e4-06-rocks.py", "function": "three_views", "labels": ["fig:gba-three-views"], "sha256": "87e98060cb012018c7f3af51d8780e3d6ff084547bd6c82fa66fb291c13a890b", "kind": "three-views", "alt": "Three cards. What you see: red grains in a grey rock. What the ions do: iron, magnesium or calcium sits in a large seat with eight oxygen neighbours, aluminium in a small one with six. What you write: three anorthite become grossular, two kyanite and quartz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

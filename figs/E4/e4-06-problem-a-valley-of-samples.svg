@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
-<!-- figure e4-06-problem-a-valley-of-samples from figs/E4/e4-06-closing.py, function valley; no label -->
-<metadata id="m3-figure">{"name": "e4-06-problem-a-valley-of-samples", "source": "figs/E4/e4-06-closing.py", "function": "valley", "labels": [], "sha256": "01ec46b4f50d7d5139f92194c9fed5ac6e23d3c237aea84bd06270d84c12f764", "kind": "map", "alt": "A map of a valley 40 km long, seen from above, with five sample places A to E from west to east, 10 km apart. Under each stands a temperature and the share of calcium in the garnet. A 550 °C and 0.05. B 575 and 0.06. C 600 and 0.08. D 625 and 0.10. E 650 and 0.12."}</metadata>
+<!-- figure e4-06-problem-a-valley-of-samples from figs/E4/e4-06-closing.py, function valley; fig:gba-problem-a-valley-of-samples -->
+<metadata id="m3-figure">{"name": "e4-06-problem-a-valley-of-samples", "source": "figs/E4/e4-06-closing.py", "function": "valley", "labels": ["fig:gba-problem-a-valley-of-samples"], "sha256": "01ec46b4f50d7d5139f92194c9fed5ac6e23d3c237aea84bd06270d84c12f764", "kind": "map", "alt": "A map of a valley 40 km long, seen from above, with five sample places A to E from west to east, 10 km apart. Under each stands a temperature and the share of calcium in the garnet. A 550 °C and 0.05. B 575 and 0.06. C 600 and 0.08. D 625 and 0.10. E 650 and 0.12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

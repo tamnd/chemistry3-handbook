@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
-<!-- figure e4-06-three-structures from figs/E4/e4-06-fields.py, function three_structures; no label -->
-<metadata id="m3-figure">{"name": "e4-06-three-structures", "source": "figs/E4/e4-06-fields.py", "function": "three_structures", "labels": [], "sha256": "0744944de99a97e224d9cb139a05e3855d381bb3c541e186621d5371c760e348", "kind": "structure", "alt": "Three cards, one for each crystal. In all three one half of the aluminium has six oxygen ions round it. The other half has six in kyanite, five in andalusite and four in sillimanite. A mole takes 44.15, 51.52 and 49.86 cubic centimetres."}</metadata>
+<!-- figure e4-06-three-structures from figs/E4/e4-06-fields.py, function three_structures; fig:gba-three-structures -->
+<metadata id="m3-figure">{"name": "e4-06-three-structures", "source": "figs/E4/e4-06-fields.py", "function": "three_structures", "labels": ["fig:gba-three-structures"], "sha256": "0744944de99a97e224d9cb139a05e3855d381bb3c541e186621d5371c760e348", "kind": "structure", "alt": "Three cards, one for each crystal. In all three one half of the aluminium has six oxygen ions round it. The other half has six in kyanite, five in andalusite and four in sillimanite. A mole takes 44.15, 51.52 and 49.86 cubic centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

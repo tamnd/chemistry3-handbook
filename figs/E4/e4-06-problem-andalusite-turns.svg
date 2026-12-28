@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
-<!-- figure e4-06-problem-andalusite-turns from figs/E4/e4-06-fields.py, function andalusite_turns; no label -->
-<metadata id="m3-figure">{"name": "e4-06-problem-andalusite-turns", "source": "figs/E4/e4-06-fields.py", "function": "andalusite_turns", "labels": [], "sha256": "0744944de99a97e224d9cb139a05e3855d381bb3c541e186621d5371c760e348", "kind": "drawing", "alt": "Three pictures of one rock under a lens. First a large crystal of andalusite. Then the same outline with a rim of thin needles of sillimanite. Last the outline is full of needles, and no andalusite is left."}</metadata>
+<!-- figure e4-06-problem-andalusite-turns from figs/E4/e4-06-fields.py, function andalusite_turns; fig:gba-problem-andalusite-turns -->
+<metadata id="m3-figure">{"name": "e4-06-problem-andalusite-turns", "source": "figs/E4/e4-06-fields.py", "function": "andalusite_turns", "labels": ["fig:gba-problem-andalusite-turns"], "sha256": "0744944de99a97e224d9cb139a05e3855d381bb3c541e186621d5371c760e348", "kind": "drawing", "alt": "Three pictures of one rock under a lens. First a large crystal of andalusite. Then the same outline with a rim of thin needles of sillimanite. Last the outline is full of needles, and no andalusite is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

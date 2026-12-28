@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure e4-06-line-of-the-pure-minerals from figs/E4/e4-06-gauge.py, function line_of_the_pure_minerals; no label -->
-<metadata id="m3-figure">{"name": "e4-06-line-of-the-pure-minerals", "source": "figs/E4/e4-06-gauge.py", "function": "line_of_the_pure_minerals", "labels": [], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "graph", "alt": "A line that rises from 0.99 GPa at 500 °C to 1.57 GPa at 800 °C. Three open rings: 1.14 at 577 °C, 1.28 at 650 °C, 1.43 at 727 °C. Above the line garnet, kyanite and quartz are stable, below it anorthite."}</metadata>
+<!-- figure e4-06-line-of-the-pure-minerals from figs/E4/e4-06-gauge.py, function line_of_the_pure_minerals; fig:gba-line-of-the-pure-minerals -->
+<metadata id="m3-figure">{"name": "e4-06-line-of-the-pure-minerals", "source": "figs/E4/e4-06-gauge.py", "function": "line_of_the_pure_minerals", "labels": ["fig:gba-line-of-the-pure-minerals"], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "graph", "alt": "A line that rises from 0.99 GPa at 500 °C to 1.57 GPa at 800 °C. Three open rings: 1.14 at 577 °C, 1.28 at 650 °C, 1.43 at 727 °C. Above the line garnet, kyanite and quartz are stable, below it anorthite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

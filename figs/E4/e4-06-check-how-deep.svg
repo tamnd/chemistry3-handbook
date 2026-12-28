@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="118.87pt" viewBox="0 0 378.1 118.87">
-<!-- figure e4-06-check-how-deep from figs/E4/e4-06-depth.py, function check_how_deep; no label -->
-<metadata id="m3-figure">{"name": "e4-06-check-how-deep", "source": "figs/E4/e4-06-depth.py", "function": "check_how_deep", "labels": [], "sha256": "9a45c458238b4f65861d7e7ae13bfe36fe79e2ac8c56394666133f0190e3c377", "kind": "drawing", "alt": "A column of rock with an arrow down. At the foot stands 1.2 GPa. The density of the rock is 2.8 grams per cubic centimetre. The depth is a question mark."}</metadata>
+<!-- figure e4-06-check-how-deep from figs/E4/e4-06-depth.py, function check_how_deep; fig:gba-check-how-deep -->
+<metadata id="m3-figure">{"name": "e4-06-check-how-deep", "source": "figs/E4/e4-06-depth.py", "function": "check_how_deep", "labels": ["fig:gba-check-how-deep"], "sha256": "9a45c458238b4f65861d7e7ae13bfe36fe79e2ac8c56394666133f0190e3c377", "kind": "drawing", "alt": "A column of rock with an arrow down. At the foot stands 1.2 GPa. The density of the rock is 2.8 grams per cubic centimetre. The depth is a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

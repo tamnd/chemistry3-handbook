@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
-<!-- figure e4-06-three-become-four from figs/E4/e4-06-gauge.py, function three_become_four; no label -->
-<metadata id="m3-figure">{"name": "e4-06-three-become-four", "source": "figs/E4/e4-06-gauge.py", "function": "three_become_four", "labels": [], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "drawing", "alt": "Bars to scale. Three moles of anorthite take 302 cubic centimetres. One grossular of 125, two kyanite of 44 and one quartz of 23 take 236 together. The gap of 66 is what the pressure saves."}</metadata>
+<!-- figure e4-06-three-become-four from figs/E4/e4-06-gauge.py, function three_become_four; fig:gba-three-become-four -->
+<metadata id="m3-figure">{"name": "e4-06-three-become-four", "source": "figs/E4/e4-06-gauge.py", "function": "three_become_four", "labels": ["fig:gba-three-become-four"], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "drawing", "alt": "Bars to scale. Three moles of anorthite take 302 cubic centimetres. One grossular of 125, two kyanite of 44 and one quartz of 23 take 236 together. The gap of 66 is what the pressure saves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

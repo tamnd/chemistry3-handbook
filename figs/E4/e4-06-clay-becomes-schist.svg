@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.85pt" height="165.67pt" viewBox="0 0 377.85 165.67">
-<!-- figure e4-06-clay-becomes-schist from figs/E4/e4-06-rocks.py, function clay_becomes_schist; no label -->
-<metadata id="m3-figure">{"name": "e4-06-clay-becomes-schist", "source": "figs/E4/e4-06-rocks.py", "function": "clay_becomes_schist", "labels": [], "sha256": "87e98060cb012018c7f3af51d8780e3d6ff084547bd6c82fa66fb291c13a890b", "kind": "drawing", "alt": "Four rocks made from one mud. Slate, very fine grains. Phyllite, fine and shining. Schist, with mica that the eye can see and a garnet. Gneiss, with light and dark bands. An arrow below says: hotter."}</metadata>
+<!-- figure e4-06-clay-becomes-schist from figs/E4/e4-06-rocks.py, function clay_becomes_schist; fig:gba-clay-becomes-schist -->
+<metadata id="m3-figure">{"name": "e4-06-clay-becomes-schist", "source": "figs/E4/e4-06-rocks.py", "function": "clay_becomes_schist", "labels": ["fig:gba-clay-becomes-schist"], "sha256": "87e98060cb012018c7f3af51d8780e3d6ff084547bd6c82fa66fb291c13a890b", "kind": "drawing", "alt": "Four rocks made from one mud. Slate, very fine grains. Phyllite, fine and shining. Schist, with mica that the eye can see and a garnet. Gneiss, with light and dark bands. An arrow below says: hotter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

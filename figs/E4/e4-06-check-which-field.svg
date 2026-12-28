@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure e4-06-check-which-field from figs/E4/e4-06-fields.py, function check_which_field; no label -->
-<metadata id="m3-figure">{"name": "e4-06-check-which-field", "source": "figs/E4/e4-06-fields.py", "function": "check_which_field", "labels": [], "sha256": "0744944de99a97e224d9cb139a05e3855d381bb3c541e186621d5371c760e348", "kind": "phase-map", "alt": "The map of the three crystals with four open rings. A lies at 460 °C and 0.7 GPa, B on the line between kyanite and sillimanite at 650 °C, C at 480 °C and 0.15 GPa, D at 720 °C and 0.35 GPa."}</metadata>
+<!-- figure e4-06-check-which-field from figs/E4/e4-06-fields.py, function check_which_field; fig:gba-check-which-field -->
+<metadata id="m3-figure">{"name": "e4-06-check-which-field", "source": "figs/E4/e4-06-fields.py", "function": "check_which_field", "labels": ["fig:gba-check-which-field"], "sha256": "0744944de99a97e224d9cb139a05e3855d381bb3c541e186621d5371c760e348", "kind": "phase-map", "alt": "The map of the three crystals with four open rings. A lies at 460 °C and 0.7 GPa, B on the line between kyanite and sillimanite at 650 °C, C at 480 °C and 0.15 GPa, D at 720 °C and 0.35 GPa."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

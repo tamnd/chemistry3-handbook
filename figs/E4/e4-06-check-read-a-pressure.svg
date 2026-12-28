@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure e4-06-check-read-a-pressure from figs/E4/e4-06-gauge.py, function check_read_a_pressure; no label -->
-<metadata id="m3-figure">{"name": "e4-06-check-read-a-pressure", "source": "figs/E4/e4-06-gauge.py", "function": "check_read_a_pressure", "labels": [], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "graph", "alt": "The line of the pure minerals on a grid with lines at each 0.1 GPa. A dashed line stands at 700 °C. The pressure where it meets the line is not written."}</metadata>
+<!-- figure e4-06-check-read-a-pressure from figs/E4/e4-06-gauge.py, function check_read_a_pressure; fig:gba-check-read-a-pressure -->
+<metadata id="m3-figure">{"name": "e4-06-check-read-a-pressure", "source": "figs/E4/e4-06-gauge.py", "function": "check_read_a_pressure", "labels": ["fig:gba-check-read-a-pressure"], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "graph", "alt": "The line of the pure minerals on a grid with lines at each 0.1 GPa. A dashed line stands at 700 °C. The pressure where it meets the line is not written."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

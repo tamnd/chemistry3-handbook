@@ -1,0 +1,43 @@
+# E4, chapter 6. The reader chooses the recipe of a garnet and of the feldspar beside it and reads the pressure at 650 °C. The still
+# picture is e4-06-the-line-slides-down in figs/E4/e4-06-gauge.py.
+inputs:
+  - key: X
+    label: {en: "Share of calcium in the garnet", vi: "Phần calcium trong garnet"}
+    min: 0.02
+    max: 0.3
+    step: 0.01
+    start: 0.1
+  - key: a
+    label: {en: "Activity of anorthite in the feldspar", vi: "Hoạt độ của anorthite trong feldspar"}
+    min: 0.1
+    max: 1
+    step: 0.05
+    start: 0.3
+readout:
+  - key: lnK
+    label: {en: "Natural logarithm of K", vi: "Logarit tự nhiên của K"}
+    digits: 2
+  - key: P
+    label: {en: "Pressure at 650 °C, GPa", vi: "Áp suất ở 650 °C, GPa"}
+    digits: 2
+  - key: h
+    label: {en: "Depth at 2.9 g/cm³, km", vi: "Độ sâu với 2,9 g/cm³, km"}
+    digits: 0
+say:
+  low:
+    en: "The line lies low. Little calcium in the garnet and much in the feldspar mean a small pressure."
+    vi: "Đường nằm thấp. Garnet ít calcium và feldspar nhiều calcium nghĩa là áp suất nhỏ."
+  middle:
+    en: "Watch the slope: it hardly changes. The whole line moves up and down."
+    vi: "Hãy nhìn độ dốc: nó gần như không đổi. Cả đường chỉ dời lên và xuống."
+  high:
+    en: "The line lies high. Pressure has pushed calcium out of the feldspar and into the garnet."
+    vi: "Đường nằm cao. Áp suất đã đẩy calcium ra khỏi feldspar và vào garnet."
+# From a second calculation in Python, with the table of data/E4/mineral-energies.
+checks:
+  - in: {X: 0.02, a: 0.3}
+    out: {lnK: -8.12415060330663, P: 0.33443741594377, h: 11.7556826582225, say: low}
+  - in: {X: 0.1, a: 0.3}
+    out: {lnK: -3.29583686600433, P: 0.895098589589393, h: 31.4632707507959, say: middle}
+  - in: {X: 0.3, a: 0.2}
+    out: {lnK: 1.21639532432449, P: 1.41905654535488, h: 49.880717963896, say: high}

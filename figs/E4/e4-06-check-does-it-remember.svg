@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure e4-06-check-does-it-remember from figs/E4/e4-06-memory.py, function check_does_it_remember; no label -->
-<metadata id="m3-figure">{"name": "e4-06-check-does-it-remember", "source": "figs/E4/e4-06-memory.py", "function": "check_does_it_remember", "labels": [], "sha256": "10ec632e20eff8f7c61551c8b7df7aa05e0215606cddf8f3666bd99b00610a26", "kind": "drawing", "alt": "Three invented rocks as cards. U: hot for 5 million years, then quickly to the surface, dry. V: hot, then a slow way up with much water in its cracks. W: 150 °C for 100 years."}</metadata>
+<!-- figure e4-06-check-does-it-remember from figs/E4/e4-06-memory.py, function check_does_it_remember; fig:gba-check-does-it-remember -->
+<metadata id="m3-figure">{"name": "e4-06-check-does-it-remember", "source": "figs/E4/e4-06-memory.py", "function": "check_does_it_remember", "labels": ["fig:gba-check-does-it-remember"], "sha256": "7363b0964fb48dccd80f6753abb455af2bbbf50e28d1e9b68e2bf409354edeff", "kind": "drawing", "alt": "Three invented rocks as cards. U: hot for 5 million years, then quickly to the surface, dry. V: hot, then a slow way up with much water in its cracks. W: 150 °C for 100 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

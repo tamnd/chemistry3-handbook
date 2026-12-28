@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure e4-06-diamond-line from figs/E4/e4-06-memory.py, function diamond_line; no label -->
-<metadata id="m3-figure">{"name": "e4-06-diamond-line", "source": "figs/E4/e4-06-memory.py", "function": "diamond_line", "labels": [], "sha256": "10ec632e20eff8f7c61551c8b7df7aa05e0215606cddf8f3666bd99b00610a26", "kind": "phase-map", "alt": "Temperature from 0 to 1300 °C against pressure from 0 to 7 GPa. The line between graphite below and diamond above rises from 1.5 GPa at 25 °C to 4.4 GPa at 1227 °C. A ring at 950 °C and 4.5 GPa, about 150 km deep below a continent, lies above it. A ring at 25 °C and almost no pressure lies below it: that is a diamond in a jewel."}</metadata>
+<!-- figure e4-06-diamond-line from figs/E4/e4-06-memory.py, function diamond_line; fig:gba-diamond-line -->
+<metadata id="m3-figure">{"name": "e4-06-diamond-line", "source": "figs/E4/e4-06-memory.py", "function": "diamond_line", "labels": ["fig:gba-diamond-line"], "sha256": "7363b0964fb48dccd80f6753abb455af2bbbf50e28d1e9b68e2bf409354edeff", "kind": "phase-map", "alt": "Temperature from 0 to 1300 °C against pressure from 0 to 7 GPa. The line between graphite below and diamond above rises from 1.5 GPa at 25 °C to 4.4 GPa at 1227 °C. A ring at 950 °C and 4.5 GPa, about 150 km deep below a continent, lies above it. A ring at 25 °C and almost no pressure lies below it: that is a diamond in a jewel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure e4-06-the-line-slides-down from figs/E4/e4-06-gauge.py, function the_line_slides_down; no label -->
-<metadata id="m3-figure">{"name": "e4-06-the-line-slides-down", "source": "figs/E4/e4-06-gauge.py", "function": "the_line_slides_down", "labels": [], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "graph", "alt": "Five lines for five recipes of garnet beside a feldspar with the activity 0.3. Share of calcium in the garnet 1, 0.2, 0.1, 0.05 and 0.02. The less calcium, the lower the line. At 650 °C they give 1.70, 1.14, 0.90, 0.65 and 0.33 GPa."}</metadata>
+<!-- figure e4-06-the-line-slides-down from figs/E4/e4-06-gauge.py, function the_line_slides_down; fig:gba-the-line-slides-down -->
+<metadata id="m3-figure">{"name": "e4-06-the-line-slides-down", "source": "figs/E4/e4-06-gauge.py", "function": "the_line_slides_down", "labels": ["fig:gba-the-line-slides-down"], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "graph", "alt": "Five lines for five recipes of garnet beside a feldspar with the activity 0.3. Share of calcium in the garnet 1, 0.2, 0.1, 0.05 and 0.02. The less calcium, the lower the line. At 650 °C they give 1.70, 1.14, 0.90, 0.65 and 0.33 GPa."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

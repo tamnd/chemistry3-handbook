@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.89pt" height="172.87pt" viewBox="0 0 372.89 172.87">
-<!-- figure e4-06-rims-tell-the-way-back from figs/E4/e4-06-rocks.py, function rims; no label -->
-<metadata id="m3-figure">{"name": "e4-06-rims-tell-the-way-back", "source": "figs/E4/e4-06-rocks.py", "function": "rims", "labels": [], "sha256": "87e98060cb012018c7f3af51d8780e3d6ff084547bd6c82fa66fb291c13a890b", "kind": "drawing", "alt": "A large garnet cut through the middle, with a core, a ring and a thin rim. Beside it, the share of calcium: low in the core, 3 to 4 percent, high in the ring, 5 to 8 percent, and low again at the rim, 3 to 4 percent."}</metadata>
+<!-- figure e4-06-rims-tell-the-way-back from figs/E4/e4-06-rocks.py, function rims; fig:gba-rims-tell-the-way-back -->
+<metadata id="m3-figure">{"name": "e4-06-rims-tell-the-way-back", "source": "figs/E4/e4-06-rocks.py", "function": "rims", "labels": ["fig:gba-rims-tell-the-way-back"], "sha256": "87e98060cb012018c7f3af51d8780e3d6ff084547bd6c82fa66fb291c13a890b", "kind": "drawing", "alt": "A large garnet cut through the middle, with a core, a ring and a thin rim. Beside it, the share of calcium: low in the core, 3 to 4 percent, high in the ring, 5 to 8 percent, and low again at the rim, 3 to 4 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

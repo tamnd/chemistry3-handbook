@@ -91,7 +91,7 @@ def check_does_it_remember(c):
 
 
 @figure("e4-06-what-can-go-wrong", size=(FULL, 2.6), aspect="auto", kind="drawing",
-        alt="Four things that can go wrong. Grains that did not grow together, a rim that changed later, a table with a doubt, and a squeeze that is not only the weight above. For each one stands how we look for it.")
+        alt="Five things that can go wrong. Grains that did not grow together, a rim that changed later, a garnet that is no ideal mixture, a table with a doubt, and a squeeze that is not only the weight above. For each one stands how we look for it.")
 def what_can_go_wrong(c):
     """E4, Chapter 6, fig:gba-what-can-go-wrong."""
     page(c, FULL, 2.6)

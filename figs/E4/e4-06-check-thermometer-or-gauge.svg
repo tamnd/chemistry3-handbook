@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
-<!-- figure e4-06-check-thermometer-or-gauge from figs/E4/e4-06-slopes.py, function check_thermometer_or_gauge; no label -->
-<metadata id="m3-figure">{"name": "e4-06-check-thermometer-or-gauge", "source": "figs/E4/e4-06-slopes.py", "function": "check_thermometer_or_gauge", "labels": [], "sha256": "14af3d7acd1ab6ef23f1cce147f6fc905926265fb567c50cb102e95e1ccfe408", "kind": "drawing", "alt": "Three invented reactions. K: entropy 60, volume 1.5. L: entropy minus 50, volume minus 40. M: entropy 0.5, volume 0.02."}</metadata>
+<!-- figure e4-06-check-thermometer-or-gauge from figs/E4/e4-06-slopes.py, function check_thermometer_or_gauge; fig:gba-check-thermometer-or-gauge -->
+<metadata id="m3-figure">{"name": "e4-06-check-thermometer-or-gauge", "source": "figs/E4/e4-06-slopes.py", "function": "check_thermometer_or_gauge", "labels": ["fig:gba-check-thermometer-or-gauge"], "sha256": "14af3d7acd1ab6ef23f1cce147f6fc905926265fb567c50cb102e95e1ccfe408", "kind": "drawing", "alt": "Three invented reactions. K: entropy 60, volume 1.5. L: entropy minus 50, volume minus 40. M: entropy 0.5, volume 0.02."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

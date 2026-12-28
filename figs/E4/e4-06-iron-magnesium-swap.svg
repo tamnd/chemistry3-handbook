@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
-<!-- figure e4-06-iron-magnesium-swap from figs/E4/e4-06-slopes.py, function swap; no label -->
-<metadata id="m3-figure">{"name": "e4-06-iron-magnesium-swap", "source": "figs/E4/e4-06-slopes.py", "function": "swap", "labels": [], "sha256": "14af3d7acd1ab6ef23f1cce147f6fc905926265fb567c50cb102e95e1ccfe408", "kind": "particles", "alt": "Two pairs of boxes, garnet and mica, hot on the left and cooler on the right. When it cools, a magnesium ion goes from garnet to mica and an iron ion goes the other way. The number of seats stays the same."}</metadata>
+<!-- figure e4-06-iron-magnesium-swap from figs/E4/e4-06-slopes.py, function swap; fig:gba-iron-magnesium-swap -->
+<metadata id="m3-figure">{"name": "e4-06-iron-magnesium-swap", "source": "figs/E4/e4-06-slopes.py", "function": "swap", "labels": ["fig:gba-iron-magnesium-swap"], "sha256": "14af3d7acd1ab6ef23f1cce147f6fc905926265fb567c50cb102e95e1ccfe408", "kind": "particles", "alt": "Two pairs of boxes, garnet and mica, hot on the left and cooler on the right. When it cools, a magnesium ion goes from garnet to mica and an iron ion goes the other way. The number of seats stays the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

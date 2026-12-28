@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure e4-06-what-can-go-wrong from figs/E4/e4-06-memory.py, function what_can_go_wrong; no label -->
-<metadata id="m3-figure">{"name": "e4-06-what-can-go-wrong", "source": "figs/E4/e4-06-memory.py", "function": "what_can_go_wrong", "labels": [], "sha256": "10ec632e20eff8f7c61551c8b7df7aa05e0215606cddf8f3666bd99b00610a26", "kind": "drawing", "alt": "Four things that can go wrong. Grains that did not grow together, a rim that changed later, a table with a doubt, and a squeeze that is not only the weight above. For each one stands how we look for it."}</metadata>
+<!-- figure e4-06-what-can-go-wrong from figs/E4/e4-06-memory.py, function what_can_go_wrong; fig:gba-what-can-go-wrong -->
+<metadata id="m3-figure">{"name": "e4-06-what-can-go-wrong", "source": "figs/E4/e4-06-memory.py", "function": "what_can_go_wrong", "labels": ["fig:gba-what-can-go-wrong"], "sha256": "7363b0964fb48dccd80f6753abb455af2bbbf50e28d1e9b68e2bf409354edeff", "kind": "drawing", "alt": "Five things that can go wrong. Grains that did not grow together, a rim that changed later, a garnet that is no ideal mixture, a table with a doubt, and a squeeze that is not only the weight above. For each one stands how we look for it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

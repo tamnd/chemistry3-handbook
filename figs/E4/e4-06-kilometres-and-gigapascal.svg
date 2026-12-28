@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure e4-06-kilometres-and-gigapascal from figs/E4/e4-06-depth.py, function kilometres_and_gigapascal; no label -->
-<metadata id="m3-figure">{"name": "e4-06-kilometres-and-gigapascal", "source": "figs/E4/e4-06-depth.py", "function": "kilometres_and_gigapascal", "labels": [], "sha256": "9a45c458238b4f65861d7e7ae13bfe36fe79e2ac8c56394666133f0190e3c377", "kind": "graph", "alt": "Pressure against depth from 0 to 60 km for two densities. At 2.7 g/cm³ the line reaches 1.59 GPa at 60 km, at 3.3 g/cm³ it reaches 1.94 GPa. A ring marks 0.90 GPa on a middle line for 2.9 g/cm³ at 31 km."}</metadata>
+<!-- figure e4-06-kilometres-and-gigapascal from figs/E4/e4-06-depth.py, function kilometres_and_gigapascal; fig:gba-kilometres-and-gigapascal -->
+<metadata id="m3-figure">{"name": "e4-06-kilometres-and-gigapascal", "source": "figs/E4/e4-06-depth.py", "function": "kilometres_and_gigapascal", "labels": ["fig:gba-kilometres-and-gigapascal"], "sha256": "9a45c458238b4f65861d7e7ae13bfe36fe79e2ac8c56394666133f0190e3c377", "kind": "graph", "alt": "Pressure against depth from 0 to 60 km for two densities. At 2.7 g/cm³ the line reaches 1.59 GPa at 60 km, at 3.3 g/cm³ it reaches 1.94 GPa. A ring marks 0.90 GPa on a middle line for 2.9 g/cm³ at 31 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

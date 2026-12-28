@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.16pt" height="212.47pt" viewBox="0 0 367.16 212.47">
-<!-- figure e4-06-warm-and-cold-places from figs/E4/e4-06-depth.py, function warm_and_cold_places; no label -->
-<metadata id="m3-figure">{"name": "e4-06-warm-and-cold-places", "source": "figs/E4/e4-06-depth.py", "function": "warm_and_cold_places", "labels": [], "sha256": "9a45c458238b4f65861d7e7ae13bfe36fe79e2ac8c56394666133f0190e3c377", "kind": "graph", "alt": "The map of kyanite, andalusite and sillimanite with three straight ways from the surface down. Beside a body of melt the temperature rises 80 °C for each kilometre and the way runs through andalusite. In the crust of a mountain chain it rises 20 °C, through kyanite. In a cold plate that sinks it rises 8 °C, all in kyanite."}</metadata>
+<!-- figure e4-06-warm-and-cold-places from figs/E4/e4-06-depth.py, function warm_and_cold_places; fig:gba-warm-and-cold-places -->
+<metadata id="m3-figure">{"name": "e4-06-warm-and-cold-places", "source": "figs/E4/e4-06-depth.py", "function": "warm_and_cold_places", "labels": ["fig:gba-warm-and-cold-places"], "sha256": "9a45c458238b4f65861d7e7ae13bfe36fe79e2ac8c56394666133f0190e3c377", "kind": "graph", "alt": "The map of kyanite, andalusite and sillimanite with three straight ways from the surface down. Beside a body of melt the temperature rises 80 °C for each kilometre and the way runs through andalusite. In the crust of a mountain chain it rises 20 °C, through kyanite. In a cold plate that sinks it rises 8 °C, all in kyanite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure e4-06-doubt-as-a-box from figs/E4/e4-06-depth.py, function doubt_as_a_box; no label -->
-<metadata id="m3-figure">{"name": "e4-06-doubt-as-a-box", "source": "figs/E4/e4-06-depth.py", "function": "doubt_as_a_box", "labels": [], "sha256": "9a45c458238b4f65861d7e7ae13bfe36fe79e2ac8c56394666133f0190e3c377", "kind": "graph", "alt": "The map of kyanite and sillimanite with the result for our rock, 650 °C and 0.90 GPa, as a ring in a grey box. The box is 75 °C wide on each side and 0.17 GPa high on each side. It lies between 0.72 and 1.07 GPa and touches the field of sillimanite in one corner."}</metadata>
+<!-- figure e4-06-doubt-as-a-box from figs/E4/e4-06-depth.py, function doubt_as_a_box; fig:gba-doubt-as-a-box -->
+<metadata id="m3-figure">{"name": "e4-06-doubt-as-a-box", "source": "figs/E4/e4-06-depth.py", "function": "doubt_as_a_box", "labels": ["fig:gba-doubt-as-a-box"], "sha256": "9a45c458238b4f65861d7e7ae13bfe36fe79e2ac8c56394666133f0190e3c377", "kind": "graph", "alt": "The map of kyanite and sillimanite with the result for our rock, 650 °C and 0.90 GPa, as a ring in a grey box. The box is 75 °C wide on each side and 0.17 GPa high on each side. It lies between 0.72 and 1.07 GPa and touches the field of sillimanite in one corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

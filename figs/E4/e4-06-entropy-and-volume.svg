@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure e4-06-entropy-and-volume from figs/E4/e4-06-slopes.py, function entropy_and_volume; no label -->
-<metadata id="m3-figure">{"name": "e4-06-entropy-and-volume", "source": "figs/E4/e4-06-slopes.py", "function": "entropy_and_volume", "labels": [], "sha256": "14af3d7acd1ab6ef23f1cce147f6fc905926265fb567c50cb102e95e1ccfe408", "kind": "drawing", "alt": "Five reactions with entropy, volume and slope. Kyanite to andalusite 8.5, 7.37 and 1.1. Kyanite to sillimanite 11.6, 5.71 and 2.0. Andalusite to sillimanite 3.1, minus 1.66 and minus 1.9. Graphite to diamond minus 4.6, minus 1.88 and 2.4. Anorthite to garnet minus 127.0, minus 66.10 and 1.9."}</metadata>
+<!-- figure e4-06-entropy-and-volume from figs/E4/e4-06-slopes.py, function entropy_and_volume; fig:gba-entropy-and-volume -->
+<metadata id="m3-figure">{"name": "e4-06-entropy-and-volume", "source": "figs/E4/e4-06-slopes.py", "function": "entropy_and_volume", "labels": ["fig:gba-entropy-and-volume"], "sha256": "14af3d7acd1ab6ef23f1cce147f6fc905926265fb567c50cb102e95e1ccfe408", "kind": "drawing", "alt": "Five reactions with entropy, volume and slope. Kyanite to andalusite 8.5, 7.37 and 1.1. Kyanite to sillimanite 11.6, 5.71 and 2.0. Andalusite to sillimanite 3.1, minus 1.66 and minus 1.9. Graphite to diamond minus 4.6, minus 1.88 and 2.4. Anorthite to garnet minus 127.0, minus 66.10 and 1.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

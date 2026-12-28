@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure e4-06-error-it-was-born-here from figs/E4/e4-06-rocks.py, function born_here; no label -->
-<metadata id="m3-figure">{"name": "e4-06-error-it-was-born-here", "source": "figs/E4/e4-06-rocks.py", "function": "born_here", "labels": [], "sha256": "87e98060cb012018c7f3af51d8780e3d6ff084547bd6c82fa66fb291c13a890b", "kind": "drawing", "alt": "Two pictures of one cliff. On the left the sentence made here, at the surface, with a red cross. On the right the same cliff with an arrow that comes from 31 kilometres below."}</metadata>
+<!-- figure e4-06-error-it-was-born-here from figs/E4/e4-06-rocks.py, function born_here; fig:gba-error-it-was-born-here -->
+<metadata id="m3-figure">{"name": "e4-06-error-it-was-born-here", "source": "figs/E4/e4-06-rocks.py", "function": "born_here", "labels": ["fig:gba-error-it-was-born-here"], "sha256": "87e98060cb012018c7f3af51d8780e3d6ff084547bd6c82fa66fb291c13a890b", "kind": "drawing", "alt": "Two pictures of one cliff. On the left the sentence made here, at the surface, with a red cross. On the right the same cliff with an arrow that comes from 31 kilometres below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

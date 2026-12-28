@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure e4-06-problem-one-more-garnet from figs/E4/e4-06-gauge.py, function one_more_garnet; no label -->
-<metadata id="m3-figure">{"name": "e4-06-problem-one-more-garnet", "source": "figs/E4/e4-06-gauge.py", "function": "one_more_garnet", "labels": [], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "graph", "alt": "Pressure at 650 °C against the share of calcium in the garnet, from 0.02 to 0.2, for two feldspars with the activities 0.25 and 0.40. Both curves rise fast at first and then slowly. The curve for 0.25 lies above."}</metadata>
+<!-- figure e4-06-problem-one-more-garnet from figs/E4/e4-06-gauge.py, function one_more_garnet; fig:gba-problem-one-more-garnet -->
+<metadata id="m3-figure">{"name": "e4-06-problem-one-more-garnet", "source": "figs/E4/e4-06-gauge.py", "function": "one_more_garnet", "labels": ["fig:gba-problem-one-more-garnet"], "sha256": "b614a72f3d3ceb12477f6ac95e98c023bd3e5d2a1af2037da040656aeb7d7d54", "kind": "graph", "alt": "Pressure at 650 °C against the share of calcium in the garnet, from 0.02 to 0.2, for two feldspars with the activities 0.25 and 0.40. Both curves rise fast at first and then slowly. The curve for 0.25 lies above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

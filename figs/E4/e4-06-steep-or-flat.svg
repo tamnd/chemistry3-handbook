@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure e4-06-steep-or-flat from figs/E4/e4-06-slopes.py, function steep_or_flat; no label -->
-<metadata id="m3-figure">{"name": "e4-06-steep-or-flat", "source": "figs/E4/e4-06-slopes.py", "function": "steep_or_flat", "labels": [], "sha256": "14af3d7acd1ab6ef23f1cce147f6fc905926265fb567c50cb102e95e1ccfe408", "kind": "graph", "alt": "Temperature against pressure with two lines that cross at 650 °C. The steep line stands almost upright: it tells the temperature. The flat line rises slowly: it tells the pressure."}</metadata>
+<!-- figure e4-06-steep-or-flat from figs/E4/e4-06-slopes.py, function steep_or_flat; fig:gba-steep-or-flat -->
+<metadata id="m3-figure">{"name": "e4-06-steep-or-flat", "source": "figs/E4/e4-06-slopes.py", "function": "steep_or_flat", "labels": ["fig:gba-steep-or-flat"], "sha256": "14af3d7acd1ab6ef23f1cce147f6fc905926265fb567c50cb102e95e1ccfe408", "kind": "graph", "alt": "Temperature against pressure with two lines that cross at 650 °C. The steep line stands almost upright: it tells the temperature. The flat line rises slowly: it tells the pressure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
