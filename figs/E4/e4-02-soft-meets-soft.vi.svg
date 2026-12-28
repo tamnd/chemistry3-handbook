@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e4-02-soft-meets-soft from figs/E4/e4-02-trade.py, function soft; fig:gds-soft -->
-<metadata id="m3-figure">{"name": "e4-02-soft-meets-soft", "source": "figs/E4/e4-02-trade.py", "function": "soft", "labels": ["fig:gds-soft"], "sha256": "ef15b9d27e97d27b399bc19dc925f6007855751ccc6070d8ae560c848d14ad3c", "kind": "graph", "sidecar": "6a29fed674a9d7c41dab9068351c5d228044388cbc75596ab94b5611b916d3ac", "alt": "A scale from 0 to 240 kilojoules, what a metal loses by the trade. Mercury 17.8 and copper 58.6, soft; lead 92.1, zinc 120.8 and nickel 122.8, middle; iron is the border at 143.6; manganese 144.2 and magnesium 227.9, hard. Soft ions have a wide pale cloud, hard ones a small sharp one."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-soft-meets-soft", "source": "figs/E4/e4-02-trade.py", "function": "soft", "labels": ["fig:gds-soft"], "sha256": "ef15b9d27e97d27b399bc19dc925f6007855751ccc6070d8ae560c848d14ad3c", "kind": "graph", "sidecar": "d8339a5d3dbd720d357f35c980b8f7d87db92bd6761b4f8c2c1c55135b95e2eb", "alt": "A scale from 0 to 240 kilojoules, what a metal loses by the trade. Mercury 17.8 and copper 58.6, soft; lead 92.1, zinc 120.8 and nickel 122.8, middle; iron is the border at 143.6; manganese 144.2 and magnesium 227.9, hard. Soft ions have a wide pale cloud, hard ones a small sharp one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

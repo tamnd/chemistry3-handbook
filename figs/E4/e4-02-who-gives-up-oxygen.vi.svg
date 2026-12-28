@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure e4-02-who-gives-up-oxygen from figs/E4/e4-02-ladder.py, function gives_up; fig:gds-who-gives-up -->
-<metadata id="m3-figure">{"name": "e4-02-who-gives-up-oxygen", "source": "figs/E4/e4-02-ladder.py", "function": "gives_up", "labels": ["fig:gds-who-gives-up"], "sha256": "6751258304a39dac7117234ab5cc12403f6353adbdbc9c346a3ab48554b1fdc3", "kind": "drawing", "sidecar": "b8b741521a080cc64fca3a08432c7d822af590fd7ddec6bc88b4a92a8e2eba4d", "alt": "Two panels. MgO beside iron: nothing happens, the exchange would cost 324 kilojoules. NiO beside iron: iron takes the oxygen and wins 34 kilojoules."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-who-gives-up-oxygen", "source": "figs/E4/e4-02-ladder.py", "function": "gives_up", "labels": ["fig:gds-who-gives-up"], "sha256": "6751258304a39dac7117234ab5cc12403f6353adbdbc9c346a3ab48554b1fdc3", "kind": "drawing", "sidecar": "4a8bd802f49962ef48a921f4f332f3048aa1e6e6e9d589540858be6b73151cee", "alt": "Two panels. MgO beside iron: nothing happens, the exchange would cost 324 kilojoules. NiO beside iron: iron takes the oxygen and wins 34 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

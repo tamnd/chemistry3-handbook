@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure e4-02-check-oxide-or-sulfide from figs/E4/e4-02-trade.py, function check_trade; fig:gds-check-trade -->
-<metadata id="m3-figure">{"name": "e4-02-check-oxide-or-sulfide", "source": "figs/E4/e4-02-trade.py", "function": "check_trade", "labels": ["fig:gds-check-trade"], "sha256": "ef15b9d27e97d27b399bc19dc925f6007855751ccc6070d8ae560c848d14ad3c", "kind": "drawing", "sidecar": "6a29fed674a9d7c41dab9068351c5d228044388cbc75596ab94b5611b916d3ac", "alt": "A table of energies of formation in kilojoules for one mole, oxide and sulfide. A minus 450 and minus 150; B minus 300 and minus 200; C minus 100 and minus 80; D minus 400 and minus 290; iron minus 244.9 and minus 101.3."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-check-oxide-or-sulfide", "source": "figs/E4/e4-02-trade.py", "function": "check_trade", "labels": ["fig:gds-check-trade"], "sha256": "ef15b9d27e97d27b399bc19dc925f6007855751ccc6070d8ae560c848d14ad3c", "kind": "drawing", "sidecar": "d8339a5d3dbd720d357f35c980b8f7d87db92bd6761b4f8c2c1c55135b95e2eb", "alt": "A table of energies of formation in kilojoules for one mole, oxide and sulfide. A minus 450 and minus 150; B minus 300 and minus 200; C minus 100 and minus 80; D minus 400 and minus 290; iron minus 244.9 and minus 101.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

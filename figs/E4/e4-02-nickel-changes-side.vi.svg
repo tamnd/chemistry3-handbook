@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure e4-02-nickel-changes-side from figs/E4/e4-02-ladder.py, function nickel_changes; fig:gds-nickel-changes -->
-<metadata id="m3-figure">{"name": "e4-02-nickel-changes-side", "source": "figs/E4/e4-02-ladder.py", "function": "nickel_changes", "labels": ["fig:gds-nickel-changes"], "sha256": "6751258304a39dac7117234ab5cc12403f6353adbdbc9c346a3ab48554b1fdc3", "kind": "drawing", "sidecar": "b8b741521a080cc64fca3a08432c7d822af590fd7ddec6bc88b4a92a8e2eba4d", "alt": "Before: melted stone with 12 oxygen, 9 iron and 3 nickel over metal with 15 iron. After: stone with 12 oxygen and 12 iron over metal with 12 iron and 3 nickel. The number of each kind of atom is the same."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-nickel-changes-side", "source": "figs/E4/e4-02-ladder.py", "function": "nickel_changes", "labels": ["fig:gds-nickel-changes"], "sha256": "6751258304a39dac7117234ab5cc12403f6353adbdbc9c346a3ab48554b1fdc3", "kind": "drawing", "sidecar": "4a8bd802f49962ef48a921f4f332f3048aa1e6e6e9d589540858be6b73151cee", "alt": "Before: melted stone with 12 oxygen, 9 iron and 3 nickel over metal with 15 iron. After: stone with 12 oxygen and 12 iron over metal with 12 iron and 3 nickel. The number of each kind of atom is the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

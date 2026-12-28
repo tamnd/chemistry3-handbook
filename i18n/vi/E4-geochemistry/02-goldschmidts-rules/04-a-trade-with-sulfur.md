@@ -47,7 +47,7 @@ Hãy nhìn lại kẽm. Trên thang oxide nó đứng *dưới* sắt, nên sắ
 *Còn nickel?* Nó là bạn của sắt, và con số nói rằng nó cũng là bạn của lưu huỳnh. Nếu một khối nóng chảy có sulfide mà không có kim loại, nickel đi vào sulfide. Ở đây bạn lại thấy rằng nhóm không phải là một tính chất kiểu như khối lượng của nguyên tử. Nó là câu trả lời cho câu hỏi "có ai ở đó?".
 
 ::: remark rem:gds-calcium-trap (Chỗ phép tính đánh lừa ta)
-Với calcium, cũng phép tính ấy cho −10 kJ/mol. Calcium có phải là bạn của lưu huỳnh không? Không. Ta đã đưa vào calcium oxide nguyên chất, mà trong đá không có chất đó. Ở đó calcium liên kết trong các silicate, và chúng giữ nó chặt hơn oxide của nó. Con số nào cũng đúng, thế mà câu hỏi lại đặt cho nhầm chất. Với mọi kim loại đứng thấp trên thang oxide, bạn phải tính đến điều này. Với đồng và thuỷ ngân, phép tính còn dư chỗ cho sai lệch hàng chục kilojoule mà vẫn nói cùng một điều.
+Với calcium, cũng phép tính ấy cho −10 kJ/mol. Calcium có phải là bạn của lưu huỳnh không? Không. Ta đã đưa vào calcium oxide nguyên chất, mà trong đá không có chất đó. Ở đó calcium liên kết trong các silicate, và chúng giữ nó chặt hơn oxide của nó. Con số nào cũng đúng, thế mà câu hỏi lại đặt cho nhầm chất. Với mọi kim loại đứng thấp trên thang oxide, bạn phải tính đến điều này. Với đồng và thuỷ ngân, phép tính còn dư chỗ cho sai lệch hàng chục kilôjun mà vẫn nói cùng một điều.
 :::
 
 ## Mềm gặp mềm {#sec:gds-soft-meets-soft}

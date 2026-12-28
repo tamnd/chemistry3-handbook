@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure e4-02-trade-with-sulfur from figs/E4/e4-02-trade.py, function trades; fig:gds-trades -->
-<metadata id="m3-figure">{"name": "e4-02-trade-with-sulfur", "source": "figs/E4/e4-02-trade.py", "function": "trades", "labels": ["fig:gds-trades"], "sha256": "ef15b9d27e97d27b399bc19dc925f6007855751ccc6070d8ae560c848d14ad3c", "kind": "graph", "sidecar": "6a29fed674a9d7c41dab9068351c5d228044388cbc75596ab94b5611b916d3ac", "alt": "Seven bars around zero, in kilojoules for one mole. To the left, to the sulfur: mercury minus 125.8, copper minus 85.0, lead minus 51.5, zinc minus 22.8, nickel minus 20.8. Manganese is a mark at plus 0.6. To the right, stays with oxygen: magnesium plus 84.3."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-trade-with-sulfur", "source": "figs/E4/e4-02-trade.py", "function": "trades", "labels": ["fig:gds-trades"], "sha256": "ef15b9d27e97d27b399bc19dc925f6007855751ccc6070d8ae560c848d14ad3c", "kind": "graph", "sidecar": "d8339a5d3dbd720d357f35c980b8f7d87db92bd6761b4f8c2c1c55135b95e2eb", "alt": "Seven bars around zero, in kilojoules for one mole. To the left, to the sulfur: mercury minus 125.8, copper minus 85.0, lead minus 51.5, zinc minus 22.8, nickel minus 20.8. Manganese is a mark at plus 0.6. To the right, stays with oxygen: magnesium plus 84.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
