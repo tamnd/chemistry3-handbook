@@ -1,0 +1,14 @@
+key: munro1997
+type: article
+authors: ["R. G. Munro"]
+title: "Evaluated Material Properties for a Sintered alpha-Alumina"
+journal: "Journal of the American Ceramic Society"
+volume: "80"
+year: 1997
+pages: "1919-1928"
+url: https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos
+accessed: 2026-12-28
+open: true
+note: "The table of properties was read on the page of NIST, Standard Reference Database 150, doi 10.18434/T42G62, which names this article as its source. The article was not opened."
+uses:
+  M3/10: "Heat, conductivity, expansion, modulus and strength of dense alumina at 20 and at 1000 degrees Celsius."

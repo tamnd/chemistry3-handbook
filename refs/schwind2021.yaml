@@ -1,0 +1,15 @@
+key: schwind2021
+type: article
+authors: ["Gregor Schwind", "Fabian von Blücher", "Michael Drass", "Jens Schneider"]
+title: "Experimental investigations on the fracture strength of soda-lime silica glass at elevated temperatures"
+journal: "ce/papers"
+volume: "4 (6)"
+year: 2021
+pages: "123-"
+doi: "10.1002/cepa.1631"
+url: https://d-nb.info/1374947997/34
+accessed: 2026-12-28
+open: true
+note: "Read for the strength of float glass, 45 MPa, which it takes from the standard EN 572-1, and for Poisson's ratio."
+uses:
+  M3/10: "The strength of 45 MPa of float glass."

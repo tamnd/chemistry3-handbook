@@ -1,0 +1,41 @@
+# M3, chapter 10. A bar of 20 by 4 mm on a pan of 180 degrees, in air of 20 degrees that takes 10 W/(m2 K). The still picture is m3-10-handle-along-its-length in figs/M3/m3-10-lead.py.
+inputs:
+  - key: lam
+    label: {en: "Thermal conductivity in W/(m K)", vi: "Độ dẫn nhiệt, W/(m K)"}
+    min: 1
+    max: 400
+    step: 1
+    start: 16
+  - key: len
+    label: {en: "Length of the handle in mm", vi: "Chiều dài tay cầm, mm"}
+    min: 50
+    max: 300
+    step: 10
+    start: 150
+readout:
+  - key: decay
+    label: {en: "Way on which the extra heat falls to 37 %, in mm", vi: "Quãng mà phần nóng thêm còn 37 %, mm"}
+    digits: 0
+  - key: end
+    label: {en: "Temperature of the free end in °C", vi: "Nhiệt độ ở đầu tự do, °C"}
+    digits: 0
+  - key: room
+    label: {en: "Room for a hand, in mm", vi: "Chỗ cho bàn tay, mm"}
+    digits: 0
+say:
+  hot:
+    en: "Even the free end is above 43 °C. A longer bar helps, or a solid that leads less heat."
+    vi: "Ngay cả đầu tự do cũng nóng hơn 43 °C. Cần thanh dài hơn, hoặc chất rắn dẫn nhiệt kém hơn."
+  part:
+    en: "The end is cool enough, but there is less room than a hand needs, about 90 mm."
+    vi: "Đầu thanh đủ nguội, nhưng chỗ còn ít hơn bề ngang bàn tay, khoảng 90 mm."
+  cool:
+    en: "A hand has room on the cool part. Now try a better conductor and see how much longer the bar must be."
+    vi: "Bàn tay đủ chỗ ở phần nguội. Hãy thử chất dẫn nhiệt tốt hơn và xem thanh phải dài thêm bao nhiêu."
+checks:
+  - in: {lam: 16, len: 150}
+    out: {decay: 51.6398, end: 37.4718, room: 40.0666, say: part}
+  - in: {lam: 400, len: 150}
+    out: {decay: 258.1989, end: 156.3385, room: 0, say: hot}
+  - in: {lam: 16, len: 300}
+    out: {decay: 51.6398, end: 20.9597, room: 199.8134, say: cool}
