@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure b3-03-ring-open-and-coiled from figs/B3/b3-03-ring-open-and-coiled.py, function open_and_coiled; fig:pkg-open-and-coiled -->
-<metadata id="m3-figure">{"name": "b3-03-ring-open-and-coiled", "source": "figs/B3/b3-03-ring-open-and-coiled.py", "function": "open_and_coiled", "labels": ["fig:pkg-open-and-coiled"], "sha256": "7eaa19208928ed66e9c4930d2bb15d6b001423e35ee21a6d7f5425514d487256", "kind": "drawing", "alt": "Three closed lines of the same length. The first is an open ring. The second passes over itself once, like an eight. The third is slim and passes over itself three times."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-ring-open-and-coiled", "source": "figs/B3/b3-03-ring-open-and-coiled.py", "function": "open_and_coiled", "labels": ["fig:pkg-open-and-coiled"], "sha256": "5ef571d56d630c5fa986c7e14cc4e6d627ad76779aa209b5edecca8b2c5d0cfd", "kind": "drawing", "alt": "Three closed lines of the same length. The first is an open ring. The second passes over itself once, like an eight. The third is slim and passes over itself three times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

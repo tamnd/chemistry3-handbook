@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-10-check-which-part from figs/B3/b3-10-check-which-part.py, function which_part; fig:swi-check-part -->
-<metadata id="m3-figure">{"name": "b3-10-check-which-part", "source": "figs/B3/b3-10-check-which-part.py", "function": "which_part", "labels": ["fig:swi-check-part"], "sha256": "23b80e775348065892dcf082375f13848e76bcca28f0181ba057ae5c1d4a93c3", "kind": "drawing", "alt": "Bars of product for three cells, without and with milk sugar, first with one DNA and then with two. Cell A: much in all four cases. Cell B: much and much with one DNA, little and much with two. Cell C: little in all four cases."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-check-which-part", "source": "figs/B3/b3-10-check-which-part.py", "function": "which_part", "labels": ["fig:swi-check-part"], "sha256": "cbbdb5b21f94093edbb4a7a28e67f19b4ad1f2685a6363bf31ddc0e34ba975ae", "kind": "drawing", "alt": "Bars of product for three cells, without and with milk sugar, first with one DNA and then with two. Cell A: much in all four cases. Cell B: much and much with one DNA, little and much with two. Cell C: little in all four cases."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

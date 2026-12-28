@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure b3-03-check-tail-without-plus from figs/B3/b3-03-check-tail-without-plus.py, function tails; fig:pkg-check-tail -->
-<metadata id="m3-figure">{"name": "b3-03-check-tail-without-plus", "source": "figs/B3/b3-03-check-tail-without-plus.py", "function": "tails", "labels": ["fig:pkg-check-tail"], "sha256": "aa34fc1bd60527e1e4fba7fe48662d7e85d6ea9723adb83012c6d9d8ad447c52", "kind": "drawing", "alt": "Four panels. In each a tail of ten units hangs from a bead beside a double-stranded DNA with minus signs. Tail A has five plus charges, B has two, C has none and D has three."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-check-tail-without-plus", "source": "figs/B3/b3-03-check-tail-without-plus.py", "function": "tails", "labels": ["fig:pkg-check-tail"], "sha256": "e5bac6c31d614c24006c9297aa36ded04ceb64cb5f69208c54a36e1a2f9f280f", "kind": "drawing", "alt": "Four panels. In each a tail of ten units hangs from a bead beside a double-stranded DNA with minus signs. Tail A has five plus charges, B has two, C has none and D has three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

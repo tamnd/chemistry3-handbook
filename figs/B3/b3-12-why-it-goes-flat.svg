@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure b3-12-why-it-goes-flat from figs/B3/b3-12-why-it-goes-flat.py, function goes_flat; fig:pcr-goes-flat -->
-<metadata id="m3-figure">{"name": "b3-12-why-it-goes-flat", "source": "figs/B3/b3-12-why-it-goes-flat.py", "function": "goes_flat", "labels": ["fig:pcr-goes-flat"], "sha256": "b50e3bf1d84c3007c36af2dc3e6a88e39e5adb65893c4425252398f78ec2742b", "kind": "graph", "alt": "Two graphs against the cycle from 0 to 45. On the left the copies on a log scale: a dashed line climbs on for ever, the line of the model leaves it near cycle 27 and stays below ten to the thirteenth. On the right the share of strands that a primer gets first: it is 1 until cycle 24 and falls to a few hundredths at cycle 40."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-why-it-goes-flat", "source": "figs/B3/b3-12-why-it-goes-flat.py", "function": "goes_flat", "labels": ["fig:pcr-goes-flat"], "sha256": "a0c8a2e121bb7dfd863c0f24c80fa53a20043298e0db4423cb1737bfb2c12ff0", "kind": "graph", "alt": "Two graphs against the cycle from 0 to 45. On the left the copies on a log scale: a dashed line climbs on for ever, the line of the model leaves it near cycle 27 and stays below ten to the thirteenth. On the right the share of strands that a primer gets first: it is 1 until cycle 24 and falls to a few hundredths at cycle 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

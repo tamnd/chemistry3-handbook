@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-02-ball-and-cell from figs/B3/b3-02-ball-and-cell.py, function ball_and_cell; fig:dhm-ball-and-cell -->
-<metadata id="m3-figure">{"name": "b3-02-ball-and-cell", "source": "figs/B3/b3-02-ball-and-cell.py", "function": "ball_and_cell", "labels": ["fig:dhm-ball-and-cell"], "sha256": "630774402f7fe6d07c581f6cc2ff44bc4b5dd384aab51b8dd1a171106c85d36a", "kind": "drawing", "alt": "A large loose tangle of thread, more than ten micrometres wide, and beside it at the same scale a small rounded cell, 2 micrometres long."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-ball-and-cell", "source": "figs/B3/b3-02-ball-and-cell.py", "function": "ball_and_cell", "labels": ["fig:dhm-ball-and-cell"], "sha256": "43378981ef2e3ef62157a771466eac8ee137eb90aac5f96fe3b9a1ab5b33c521", "kind": "drawing", "alt": "A large loose tangle of thread, more than ten micrometres wide, and beside it at the same scale a small rounded cell, 2 micrometres long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

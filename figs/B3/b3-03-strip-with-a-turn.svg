@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-03-strip-with-a-turn from figs/B3/b3-03-strip-with-a-turn.py, function strip; fig:pkg-strip -->
-<metadata id="m3-figure">{"name": "b3-03-strip-with-a-turn", "source": "figs/B3/b3-03-strip-with-a-turn.py", "function": "strip", "labels": ["fig:pkg-strip"], "sha256": "f020c25453382e0c8a6cb2312f6e8f3d901f185cb672e6e8a230fe95fa91feb6", "kind": "drawing", "alt": "Above: a long strip with a red upper edge, a blue lower edge, a dashed line along its middle and a piece of tape at its right end. Below: after the cut, no turn gives two free rings, one turn gives two rings linked once, two turns give two rings linked twice, and half a turn gives one ring that is twice as long and changes from red to blue."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-strip-with-a-turn", "source": "figs/B3/b3-03-strip-with-a-turn.py", "function": "strip", "labels": ["fig:pkg-strip"], "sha256": "2a99232ac9e75e27be3e5731005ce4b130b683bb1f99d4e2d979acfbaa4e5082", "kind": "drawing", "alt": "Above: a long strip with a red upper edge, a blue lower edge, a dashed line along its middle and a piece of tape at its right end. Below: after the cut, no turn gives two free rings, one turn gives two rings linked once, two turns give two rings linked twice, and half a turn gives one ring that is twice as long and changes from red to blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

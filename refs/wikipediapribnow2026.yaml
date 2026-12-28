@@ -1,0 +1,11 @@
+key: wikipediapribnow2026
+type: web
+title: "Pribnow box"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Pribnow_box"
+accessed: 2026-12-28
+open: true
+note: "Read in parts. CC BY-SA 4.0. Its sources were not opened."
+uses:
+  B3/06: "How often each of the six letters stands in the box at -10."

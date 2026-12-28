@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.22pt" height="205.27pt" viewBox="0 0 366.22 205.27">
 <!-- figure b3-05-summary-damage from figs/B3/b3-05-summary-damage.py, function summary_damage; fig:dmg-summary -->
-<metadata id="m3-figure">{"name": "b3-05-summary-damage", "source": "figs/B3/b3-05-summary-damage.py", "function": "summary_damage", "labels": ["fig:dmg-summary"], "sha256": "aa6222bd6ff976e1ad7242fb26891740436a364945b0c5845b5aaa43753df1e5", "kind": "drawing", "alt": "Three rows. Water leaves a strand with an empty sugar and a U, oxygen leaves a marked G, and light leaves two joined T. Beside each stands the way of repair. An arrow at the foot says that a copying before the repair makes a mutation."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-summary-damage", "source": "figs/B3/b3-05-summary-damage.py", "function": "summary_damage", "labels": ["fig:dmg-summary"], "sha256": "deac4d51b34dafc40d2ea5731e771993e93e8ae23d18c9111be6c76c45cce068", "kind": "drawing", "alt": "Three rows. Water leaves a strand with an empty sugar and a U, oxygen leaves a marked G, and light leaves two joined T. Beside each stands the way of repair. An arrow at the foot says that a copying before the repair makes a mutation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
