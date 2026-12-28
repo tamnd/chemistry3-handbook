@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t3-12-gwr-ozone-or-climate from figs/T3/t3-12-gwr-ozone-or-climate.py, function views; fig:gwr-ozone-or-climate -->
-<metadata id="m3-figure">{"name": "t3-12-gwr-ozone-or-climate", "source": "figs/T3/t3-12-gwr-ozone-or-climate.py", "function": "views", "labels": ["fig:gwr-ozone-or-climate"], "sha256": "64a2547cd80c57b1b361f8fde0f37358b1793708b3de366b65d0b998bce89db3", "kind": "graph", "alt": "A graph with two axes. CFC-12 stands high on the right, at 1 for ozone and 10,200 for warming. HCFC-22 is at 0.055 and 1760, and HFC-134a at 0 and 1300. Two arrows lead from the first to the second and to the third."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-gwr-ozone-or-climate", "source": "figs/T3/t3-12-gwr-ozone-or-climate.py", "function": "views", "labels": ["fig:gwr-ozone-or-climate"], "sha256": "351cbdf7c419ac3010feeaca1a73db1cea3e426623f679fcb62584801b3b342d", "kind": "graph", "alt": "A graph with two axes. CFC-12 stands high on the right, at 1 for ozone and 10,200 for warming. HCFC-22 is at 0.055 and 1760, and HFC-134a at 0 and 1300. Two arrows lead from the first to the second and to the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
