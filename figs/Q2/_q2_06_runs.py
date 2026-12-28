@@ -116,7 +116,7 @@ def show():
     print("== butane (one shape, bent shape, share of the two bent ones, mixture)", {k: [round(x, 3) for x in v] for k, v in butane().items()})
     print("== acetone")
     for grid in ("coarse", "fine"):
-        for stop in ("loose", "usual", "tight"):
+        for stop in ("loose", "tight"):
             g = gas("acetone", stop=stop, grid=grid)
             print(grid, stop, g["waves"][:4], *(f"{k} S {climb(g, rule=k)['S']:.2f} TS {num.ROOM * climb(g, rule=k)['S'] / 1000:.2f}" for k in RULES))
     print("== one water, the pair, the shift")
