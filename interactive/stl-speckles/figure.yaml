@@ -18,25 +18,25 @@ readout:
     unit: "nm"
     digits: 0
   - key: half
-    label: {en: "Time in which the likeness falls to 1/e", vi: "Thời gian để độ giống nhau giảm còn 1/e"}
+    label: {en: "Time in which the likeness falls to 1/e", vi: "Thời gian để độ giống giảm còn 1/e"}
     unit: "ms"
     digits: 3
   - key: g
-    label: {en: "Likeness after this time", vi: "Độ giống nhau sau thời gian này"}
+    label: {en: "Likeness after this time", vi: "Độ giống sau thời gian này"}
     digits: 2
 say:
   start:
     en: "No time has gone by, so the two patterns are one."
-    vi: "Chưa có thời gian trôi qua, nên hai hình là một."
+    vi: "Chưa có thời gian trôi qua, nên hai mẫu hình là một."
   same:
     en: "The grains have hardly moved. You still find the bright points of the start."
     vi: "Các hạt hầu như chưa di chuyển. Bạn vẫn tìm thấy những điểm sáng lúc đầu."
   between:
     en: "Some bright points are still there, and others are new. The likeness fades."
-    vi: "Vài điểm sáng vẫn còn, những điểm khác là mới. Độ giống nhau đang giảm dần."
+    vi: "Vài điểm sáng vẫn còn, những điểm khác là mới. Độ giống đang giảm dần."
   new:
     en: "The pattern is a new one. The light has forgotten its start, because the grains have moved by a part of a wavelength."
-    vi: "Hình đã hoàn toàn mới. Ánh sáng đã quên lúc đầu, vì các hạt đã di chuyển một phần của bước sóng."
+    vi: "Mẫu hình đã hoàn toàn mới. Ánh sáng đã quên lúc đầu, vì các hạt đã di chuyển một phần của bước sóng."
 # computed again in Python
 checks:
   - in: {p: 1, t: 0.3}

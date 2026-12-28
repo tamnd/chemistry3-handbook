@@ -28,13 +28,13 @@ readout:
 say:
   cloud:
     en: "The formula gives a time, but the dance wins. In a glass of 10 cm such grains stay a cloud from top to bottom."
-    vi: "Công thức cho một thời gian, nhưng chuyển động Brown thắng. Trong cốc nước cao 10 cm, các hạt này vẫn là một đám mây từ trên xuống dưới."
+    vi: "Công thức cho một thời gian, nhưng điệu nhảy thắng. Trong một cốc nước cao 10 cm, các hạt như thế vẫn là một đám mây từ trên xuống dưới."
   layer:
     en: "The grains come down in the end, but they never lie flat. The dance keeps them in a layer that is millimetres or centimetres high."
-    vi: "Cuối cùng các hạt cũng xuống dưới, nhưng không nằm yên. Chuyển động Brown giữ chúng trong một lớp cao cỡ milimét hoặc xentimét."
+    vi: "Cuối cùng các hạt cũng xuống dưới, nhưng không bao giờ nằm yên. Điệu nhảy giữ chúng trong một lớp cao cỡ milimét hoặc xentimét."
   floor:
     en: "Such grains fall and gather in a thin layer on the floor. The only question is how long you wait."
-    vi: "Các hạt này rơi và tụ thành một lớp mỏng ở đáy. Câu hỏi duy nhất là phải chờ bao lâu."
+    vi: "Các hạt này rơi và tụ thành một lớp mỏng ở đáy. Câu hỏi duy nhất là phải đợi bao lâu."
 # computed again in Python
 checks:
   - in: {p: 1, rho: 2.65}

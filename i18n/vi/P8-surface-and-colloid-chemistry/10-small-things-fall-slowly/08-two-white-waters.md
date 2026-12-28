@@ -1,7 +1,7 @@
 ---
 title: Hai thứ nước trắng
 source: content/P8-surface-and-colloid-chemistry/10-small-things-fall-slowly/08-two-white-waters.md
-source_hash: b5503f2f
+source_hash: 34ded243
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ $$ d = \sqrt{\frac{18\,\eta s}{\Delta\rho\,g\,t}} . $$
 Giả sử mép trong S hạ 3,0 cm trong 10 phút, trong nước 20 °C. Các hạt ở mép rộng bao nhiêu?
 
 *Các con số.* Nước ở 20 °C có $\eta = 1{,}00\times10^{-3}$ Pa s và 998 kg/m³, còn tinh bột khô có khoảng 1500 kg/m³. Vậy
-$$ d = \sqrt{\frac{18 \times 1.00\times10^{-3} \times 0.030}{502 \times 9.81 \times 600}} = 1.35\times10^{-5}\ \mathrm{m} . $$
+$$ d = \sqrt{\frac{18 \times \qty{1.00}{}\times10^{-3} \times \qty{0.030}{}}{502 \times \qty{9.81}{} \times 600}} = \qty{1.35}{}\times10^{-5}\ \mathrm{m} . $$
 
 *Nhìn lại.* 14 µm nằm trong khoảng của ngô. Nhưng tinh bột hút nước và nở ra, nên một hạt ướt rộng hơn và có khối lượng riêng nhỏ hơn một hạt khô. Đồng hồ cho bề rộng mà một quả cầu *khô và cứng* sẽ cần có. Cỡ độ lớn thì đúng, vậy mà nó vẫn không phải là một kích thước đo được.
 :::

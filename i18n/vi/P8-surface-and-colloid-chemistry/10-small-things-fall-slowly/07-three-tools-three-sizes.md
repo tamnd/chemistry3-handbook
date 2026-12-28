@@ -1,7 +1,7 @@
 ---
 title: Ba dụng cụ, ba kích thước
 source: content/P8-surface-and-colloid-chemistry/10-small-things-fall-slowly/07-three-tools-three-sizes.md
-source_hash: 7d8a5e96
+source_hash: de667d94
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -68,14 +68,14 @@ Quy tắc cho một phiếu số liệu gồm ba câu hỏi. *Dụng cụ nào? 
 Các định luật của chương này cũng đúng trong chất khí. Độ nhớt của không khí chỉ bằng một phần năm mươi của nước, và nó hầu như không đẩy thứ gì lên. Vậy mọi thứ rơi nhanh hơn, và mọi thứ nhảy múa nhiều hơn.
 
 Nhưng những hạt nhỏ nhất cần thêm một ý nữa. Với một quả cầu lớn, không khí là một chất liền mạch. Với một quả cầu 0,1 µm, nó là một đám đông phân tử với nhiều khoảng trống, vì một phân tử không khí bay 67 nm rồi mới đụng một phân tử khác. Một quả cầu như thế lách qua được. Lực cản chia cho
-$$ C = 1 + K\left(1.165 + 0.483\,\mathrm{e}^{-0.997/K}\right) , \qquad K = \frac{2\ell}{d} , $$ {#eq:stl-slip}
+$$ C = 1 + K\left(\qty{1.165}{} + \qty{0.483}{}\,\mathrm{e}^{-\qty{0.997}{}/K}\right) , \qquad K = \frac{2\ell}{d} , $$ {#eq:stl-slip}
 với $\ell = 67{,}3$ nm cho không khí trong phòng. Các con số này đo bằng những quả cầu latex [@kim2005slip].
 
 ::: example ex:stl-air (Từ trần nhà xuống sàn)
 Không khí trong một căn phòng đóng kín đứng yên. Một quả cầu có khối lượng riêng của nước bắt đầu ở 2 m phía trên sàn. Nó ở lại trong không khí bao lâu, nếu nó rộng 10; 2,5 hoặc 1 µm? Độ nhớt là $1{,}83\times10^{-5}$ Pa s.
 
 *Với 1 µm.* $K = 0{,}135$, và $C = 1{,}16$. Vậy
-$$ u = 1.16 \times \frac{1000 \times 9.81 \times (1.0\times10^{-6})^2}{18 \times 1.83\times10^{-5}} = 3.4\times10^{-5}\ \mathrm{m/s} , $$
+$$ u = \qty{1.16}{} \times \frac{1000 \times \qty{9.81}{} \times (\qty{1.0}{}\times10^{-6})^2}{18 \times \qty{1.83}{}\times10^{-5}} = \qty{3.4}{}\times10^{-5}\ \mathrm{m/s} , $$
 và $2{,}0/(3{,}4\times10^{-5}) = 5{,}8\times10^{4}$ s, khoảng 16 giờ.
 
 *Với các hạt kia.* 2,5 µm cần 2,8 giờ và 10 µm cần 11 phút.

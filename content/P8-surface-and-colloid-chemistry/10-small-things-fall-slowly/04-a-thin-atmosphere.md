@@ -25,7 +25,7 @@ The third power stands below. Take a grain ten times smaller, and the length gro
 How high does the warmth lift the four grains of quartz?
 
 *For 1 µm.* The volume is $5.24\times10^{-19}$ m³. So $F = 1653 \times 9.81 \times 5.24\times10^{-19} = 8.5\times10^{-15}$ N, and
-$$ l_\mathrm{g} = \frac{4.12\times10^{-21}}{8.5\times10^{-15}}\ \mathrm{m} = 4.9\times10^{-7}\ \mathrm{m} . $$
+$$ l_\mathrm{g} = \frac{\qty{4.12}{}\times10^{-21}}{\qty{8.5}{}\times10^{-15}}\ \mathrm{m} = \qty{4.9}{}\times10^{-7}\ \mathrm{m} . $$
 That is 0.49 µm.
 
 *The others.* For 10 µm the length is 0.49 nm, for 100 nm it is 0.49 mm, and for 10 nm it is 0.49 m.

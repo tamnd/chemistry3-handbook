@@ -1,7 +1,7 @@
 ---
 title: Một bầu khí quyển mỏng
 source: content/P8-surface-and-colloid-chemistry/10-small-things-fall-slowly/04-a-thin-atmosphere.md
-source_hash: 8748abd8
+source_hash: b225134c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ l_\mathrm{g} = \frac{k_\mathrm{B}T}{F} = \frac{6\,k_\mathrm{B}T}{\pi\,(\rho_\
 Hơi ấm nâng bốn hạt thạch anh lên cao bao nhiêu?
 
 *Với 1 µm.* Thể tích là $5{,}24\times10^{-19}$ m³. Vậy $F = 1653 \times 9{,}81 \times 5{,}24\times10^{-19} = 8{,}5\times10^{-15}$ N, và
-$$ l_\mathrm{g} = \frac{4.12\times10^{-21}}{8.5\times10^{-15}}\ \mathrm{m} = 4.9\times10^{-7}\ \mathrm{m} . $$
+$$ l_\mathrm{g} = \frac{\qty{4.12}{}\times10^{-21}}{\qty{8.5}{}\times10^{-15}}\ \mathrm{m} = \qty{4.9}{}\times10^{-7}\ \mathrm{m} . $$
 Đó là 0,49 µm.
 
 *Các hạt còn lại.* Với 10 µm, độ dài là 0,49 nm, với 100 nm là 0,49 mm, và với 10 nm là 0,49 m.

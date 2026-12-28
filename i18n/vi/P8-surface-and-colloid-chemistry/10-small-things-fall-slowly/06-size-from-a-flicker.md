@@ -1,7 +1,7 @@
 ---
 title: Kích thước từ một sự nhấp nháy
 source: content/P8-surface-and-colloid-chemistry/10-small-things-fall-slowly/06-size-from-a-flicker.md
-source_hash: ded8e022
+source_hash: c09ee946
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -49,9 +49,9 @@ là thời gian để một hạt nhảy múa đi xa khoảng $1/q$. Độ sáng
 *(a)* $q = \frac{4\pi \times 1{,}332}{633\times10^{-9}} \times 0{,}707 = 1{,}87\times10^{7}$ 1/m, nên $1/q = 53$ nm.
 
 *(b)* Theo @eq:stl-flicker, $2Dq^2\tau = 1$. Vậy
-$$ D = \frac{1}{2 \times (1.87\times10^{7})^2 \times 2.9\times10^{-4}} = 4.9\times10^{-12}\ \mathrm{m^2/s} . $$
+$$ D = \frac{1}{2 \times (\qty{1.87}{}\times10^{7})^2 \times \qty{2.9}{}\times10^{-4}} = \qty{4.9}{}\times10^{-12}\ \mathrm{m^2/s} . $$
 Lật ngược @eq:stl-stokes-einstein:
-$$ d = \frac{k_\mathrm{B}T}{3\pi\eta D} = \frac{4.12\times10^{-21}}{3\pi \times 8.90\times10^{-4} \times 4.9\times10^{-12}} = 1.0\times10^{-7}\ \mathrm{m} . $$
+$$ d = \frac{k_\mathrm{B}T}{3\pi\eta D} = \frac{\qty{4.12}{}\times10^{-21}}{3\pi \times \qty{8.90}{}\times10^{-4} \times \qty{4.9}{}\times10^{-12}} = \qty{1.0}{}\times10^{-7}\ \mathrm{m} . $$
 Các hạt rộng 100 nm.
 
 *Nhìn lại.* Khi ấy $\tau_\mathrm{c} = 0{,}58$ ms. Trong thời gian này một hạt 100 nm dời đi khoảng 75 nm về một phía. Ánh sáng 633 nm thấy được bước ấy, dù ánh sáng trong một kính hiển vi thì không. Với hạt 10 nm nó sẽ là 0,058 ms, và với 1 µm nó sẽ là 5,8 ms.

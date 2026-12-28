@@ -45,9 +45,9 @@ Red laser light of 633 nm falls on grains in water at 25 °C, with $n = 1.332$. 
 *(a)* $q = \frac{4\pi \times 1.332}{633\times10^{-9}} \times 0.707 = 1.87\times10^{7}$ 1/m, so $1/q = 53$ nm.
 
 *(b)* From @eq:stl-flicker, $2Dq^2\tau = 1$. So
-$$ D = \frac{1}{2 \times (1.87\times10^{7})^2 \times 2.9\times10^{-4}} = 4.9\times10^{-12}\ \mathrm{m^2/s} . $$
+$$ D = \frac{1}{2 \times (\qty{1.87}{}\times10^{7})^2 \times \qty{2.9}{}\times10^{-4}} = \qty{4.9}{}\times10^{-12}\ \mathrm{m^2/s} . $$
 Turn @eq:stl-stokes-einstein around:
-$$ d = \frac{k_\mathrm{B}T}{3\pi\eta D} = \frac{4.12\times10^{-21}}{3\pi \times 8.90\times10^{-4} \times 4.9\times10^{-12}} = 1.0\times10^{-7}\ \mathrm{m} . $$
+$$ d = \frac{k_\mathrm{B}T}{3\pi\eta D} = \frac{\qty{4.12}{}\times10^{-21}}{3\pi \times \qty{8.90}{}\times10^{-4} \times \qty{4.9}{}\times10^{-12}} = \qty{1.0}{}\times10^{-7}\ \mathrm{m} . $$
 The grains are 100 nm wide.
 
 *Look back.* Then $\tau_\mathrm{c} = 0.58$ ms. In this time a grain of 100 nm moves about 75 nm to one side. The light of 633 nm sees this step, although the light in a microscope could not. For grains of 10 nm it would be 0.058 ms, and for 1 µm it would be 5.8 ms.

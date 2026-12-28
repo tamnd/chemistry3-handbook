@@ -1,7 +1,7 @@
 ---
 title: Nó rơi nhanh đến đâu?
 source: content/P8-surface-and-colloid-chemistry/10-small-things-fall-slowly/02-how-fast-does-it-fall.md
-source_hash: 167ef3be
+source_hash: 4201ddd0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Ta lấy nó từ @eq:vsc-settling, nơi nó đã được suy ra. Trọng lư�
 Thạch anh có 2650 kg/m³. Nước ở 25 °C có 997 kg/m³ và 0,890 mPa s [@iapws2011]. Các hạt 10 µm, 1 µm, 100 nm và 10 nm cần bao lâu cho 10 cm?
 
 *Hạt thứ nhất.*
-$$ u = \frac{1653 \times 9.81 \times (1.0\times10^{-5})^2}{18 \times 8.90\times10^{-4}}\ \mathrm{m/s} = 1.01\times10^{-4}\ \mathrm{m/s} . $$
+$$ u = \frac{1653 \times \qty{9.81}{} \times (\qty{1.0}{}\times10^{-5})^2}{18 \times \qty{8.90}{}\times10^{-4}}\ \mathrm{m/s} = \qty{1.01}{}\times10^{-4}\ \mathrm{m/s} . $$
 Đó là một phần mười milimét trong một giây, và $0{,}10/(1{,}01\times10^{-4}) = 990$ s cho quãng đường ấy, tức là 16 phút.
 
 *Các hạt còn lại.* Không cần phép tính mới. Nhỏ đi mười lần nghĩa là chậm đi một trăm lần.
@@ -59,7 +59,7 @@ $$ d = \sqrt{\frac{18\,\eta\,h}{(\rho_\mathrm{p}-\rho)\,g\,t}} . $$ {#eq:stl-clo
 ::: example ex:stl-clock (Tinh bột trong một cái cốc cao)
 Người ta khuấy tinh bột vào nước ở 20 °C. Sau 15 phút, mép trên của phần trắng đã xuống 6 cm. Các hạt ở mép này to bao nhiêu? Hãy lấy 1500 kg/m³ cho tinh bột, 998 kg/m³ và 1,00 mPa s cho nước.
 
-$$ d = \sqrt{\frac{18 \times 1.00\times10^{-3} \times 0.060}{502 \times 9.81 \times 900}}\ \mathrm{m} = 1.6\times10^{-5}\ \mathrm{m} . $$
+$$ d = \sqrt{\frac{18 \times \qty{1.00}{}\times10^{-3} \times \qty{0.060}{}}{502 \times \qty{9.81}{} \times 900}}\ \mathrm{m} = \qty{1.6}{}\times10^{-5}\ \mathrm{m} . $$
 Đó là 16 µm.
 
 *Nhìn lại.* Bằng ánh sáng laser, người ta tìm thấy một nửa lượng tinh bột ngô nằm dưới 15,5 µm và một nửa cao hơn [@domenelopez2019]. Cỡ độ lớn đúng. Nhưng "mép" là gì? Các hạt lớn đã rời khỏi đó từ lâu, còn các hạt mịn vẫn ở phía trên như một lớp mù mỏng. Cái đồng hồ cho một kích thước ứng với một đường mà mắt bạn vẽ ra.
