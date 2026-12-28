@@ -34,7 +34,7 @@ The blocked leaf glows more than three times as long. By $\Phi_\mathrm{f} = k_\m
 ## Energy that wanders {#sec:gma-energy-that-wanders}
 
 ::: figure fig:gma-antenna {fig=p9-14-antenna-to-trap interactive=antenna-to-trap width=1}
-**Step through it.** The energy of one photon goes from pigment to pigment. When the trap is open, the walk ends there. When the trap is busy, the energy wanders on, and at last it leaves as heat or as a red glow. The path is drawn with random numbers of a computer (simulated). The real antenna is no flat square.
+**Step through it.** The energy of one photon goes from pigment to pigment. When the trap is open, the walk ends there. When the trap is busy, the energy wanders on, and at last it leaves as heat or as a red glow. The path is simulated with random numbers, and we chose a short one: on this small square a mean walk has 65 jumps. The real antenna is no flat square.
 :::
 
 Look at @fig:gma-antenna. Two things decide the race.
