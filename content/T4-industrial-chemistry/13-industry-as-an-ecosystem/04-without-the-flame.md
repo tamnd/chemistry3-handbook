@@ -32,7 +32,7 @@ Take the second way for the product that needs it most.
 *The current.* A tonne of hydrogen from water takes about 50 MWh [@schueth2026]. So a tonne of ammonia takes $50 \times 0.178 = 8.9$ MWh.
 
 *The world.* In 2023 the world made 240 million tonnes of ammonia [@wikipediaammoniaproduction2026]. For them
-$$ 240\times10^{6}\ \mathrm{t} \times 8.88\ \mathrm{MWh/t} = 2130\times10^{6}\ \mathrm{MWh} = 2130\ \mathrm{TWh} . $$
+$$ 240\times10^{6}\ \mathrm{t} \times \qty{8.88}{}\ \mathrm{MWh/t} = 2130\times10^{6}\ \mathrm{MWh} = 2130\ \mathrm{TWh} . $$
 This is 7 percent of all electricity that the world made in 2024 [@wikipediaworldenergy2026].
 
 *What it means.* When this tonne burns, it gives back 18.6 GJ, or 5.2 MWh. So 8.9 went in and 5.2 are left, 58 percent. Hydrogen from water is no source of energy. It is a way to put electricity into a molecule, and a toll is paid at the door.
@@ -47,7 +47,7 @@ Carbon dioxide of one tonne of ammonia, made with hydrogen from water, against t
 :::
 
 Move along the line in @fig:twn-set-the-current. The two routes meet at
-$$ \frac{1540\ \mathrm{kg}}{8880\ \mathrm{kWh}} = 0.173\ \mathrm{kg/kWh} . $$ {#eq:twn-even}
+$$ \frac{1540\ \mathrm{kg}}{8880\ \mathrm{kWh}} = \qty{0.173}{}\ \mathrm{kg/kWh} . $$ {#eq:twn-even}
 On the left of this point the new route is better, and on the right it is worse. The numbers for 2025 are these [@owidcarbonintensity2026]:
 
 | Electricity of | g for 1 kWh | t for 1 t of ammonia | Against gas, 1.54 t |
