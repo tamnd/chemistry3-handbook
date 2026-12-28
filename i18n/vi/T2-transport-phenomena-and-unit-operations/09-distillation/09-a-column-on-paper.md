@@ -12,7 +12,7 @@ Hai chương vừa qua dẫn đến trang này. Bạn nhận bốn câu và mộ
 
 ::: lab lab:dst-a-column-on-paper (Một cái tháp trên một tờ giấy) {kind=activity materials=none}
 
-Bạn cần giấy kẻ ô, bút chì nhọn, thước và máy tính bỏ túi. Hãy gấp sách lại, chỉ để mở trang này.
+Bạn cần giấy kẻ ô, bút chì nhọn, thước và máy tính bỏ túi. Trong cuốn sách, bạn chỉ được mở trang này.
 
 **Nhiệm vụ.** Một chất lỏng đang sôi, có lượng A và B bằng nhau, đi vào với 100 mol mỗi phút. Sản phẩm đỉnh phải có 95 phần trăm A, và sản phẩm đáy phải có 5 phần trăm. Trên mỗi bậc, hơi giàu hơn 2,5 lần, hiểu theo nghĩa độ bay hơi tương đối. Muốn đun sôi một mol thì cần 32 kJ, cho cả hai chất.
 
@@ -55,9 +55,9 @@ Chỉ so với @sec:dst-solved khi tờ giấy của bạn đã đầy.
 
 *20 điểm.* Bạn ngồi xuống với một kĩ sư được rồi, và hai người nói cùng một thứ tiếng.
 
-*Từ 15 điểm.* Hãy xem mình mất điểm ở đâu. Về hai giới hạn, hãy đọc lại @sec:dst-all-back và @sec:dst-least-reflux.
+*Từ 15 điểm trở lên.* Hãy xem mình mất điểm ở đâu. Về hai giới hạn, hãy đọc lại @sec:dst-all-back và @sec:dst-least-reflux.
 
-*Từ 10 điểm.* Các phép cân bằng đã đúng, còn các bước thì chưa. Hãy quay lại @fig:dst-one-corner-one-tray và nói to từng góc là gì.
+*Từ 10 điểm trở lên.* Các phép cân bằng đã đúng, còn các bước thì chưa. Hãy quay lại @fig:dst-one-corner-one-tray và nói to từng góc là gì.
 
 *Dưới 10 điểm.* Trang này đến quá sớm. Hãy bắt đầu lại với @sec:eqs-steps và với ba tầng đầu tiên. Cái tháp sẽ đợi bạn.
 
@@ -114,7 +114,7 @@ Tờ giấy đã đầy cho trường hợp thứ nhất, với $R = 1{,}65$, m�
 
 *Số mâm.* $10{,}7/0{,}60 = 17{,}8$, vậy là 18, và nồi đun tính riêng. Nếu bạn ra 20, bạn đã quên rằng nồi đun là một trong các bậc.
 
-*Câu viết.* Đại khái như thế này: "Tôi mua mâm và mua nhiệt, và tôi được lấy nhiều thứ này hơn và ít thứ kia đi. 6,4 bậc và hồi lưu 1,10 là hai bức tường, vì chúng đến từ đường cong và từ điều khách hàng muốn." Ở bức tường thứ hai, nhiệt sẽ là $50\times2{,}10\times32 = 3360$ kJ mỗi phút, với một cái tháp không bao giờ hết. Vậy ngay ở đó hoá đơn cũng không nhỏ. Chương 12 hỏi hoá đơn thấp nhất trong mọi hoá đơn là bao nhiêu.
+*Câu viết.* Đại khái như thế này: "Tôi mua mâm và mua nhiệt, và tôi có thể lấy thứ này nhiều lên và thứ kia ít đi. 6,4 bậc và hồi lưu 1,10 là hai bức tường, vì chúng đến từ đường cong và từ điều khách hàng muốn." Ở bức tường thứ hai, nhiệt sẽ là $50\times2{,}10\times32 = 3360$ kJ mỗi phút, với một cái tháp cao vô tận. Vậy ngay ở đó hoá đơn cũng không nhỏ. Chương 12 hỏi hoá đơn thấp nhất trong mọi hoá đơn là bao nhiêu.
 
 ## Đã giải: trường hợp thứ hai {#sec:dst-solved-second}
 
@@ -126,7 +126,7 @@ Tờ giấy đã đầy cho trường hợp thứ nhất, với $R = 1{,}65$, m�
 
 Các số này được tính với những đoạn thẳng nối mọi điểm của `table-30`. Với chín hàng in ở trên thì cột cuối là 9,5; 3,09 và 16,7. Trên giấy của bạn, các số ở cột cuối có thể lệch nửa bậc. Đó không phải là lỗi.
 
-*Vì sao chúng khác nhau?* Ở giữa bảng, $\alpha$ khoảng 1,33 chứ không phải 1,30. Nhìn thì chẳng đáng gì. Nhưng một bậc làm được $\ln\alpha$, và $\ln1{,}33$ lớn hơn $\ln1{,}30$ đến 9 phần trăm. *Với những cặp gần giống nhau, từng phần trăm của $\alpha$ đều đáng kể.*
+*Vì sao chúng khác nhau?* Ở giữa bảng, $\alpha$ khoảng 1,33 chứ không phải 1,30. Nhìn thì chẳng đáng gì. Nhưng một bậc làm được $\ln\alpha$, và $\ln1{,}33$ lớn hơn $\ln1{,}30$ đến 9 phần trăm. *Với những cặp gần giống nhau, mỗi 0,01 của $\alpha$ đều quan trọng.*
 
 *Ở gần góc bạn tin cột nào?* Chưa nhìn lại lần thứ hai thì không tin cột nào cả. Ở gần góc, $\alpha$ đo được tụt xuống 0,34, vì ở đó ta chia cho một phần rất nhỏ (@sec:eqs-zaw-answers). Con số tròn thì chẳng biết gì về hai chất lỏng. Nhưng với hai chất lỏng giống nhau đến thế, ở đó nó là phỏng đoán tốt hơn.
 

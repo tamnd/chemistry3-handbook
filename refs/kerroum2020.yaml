@@ -1,0 +1,16 @@
+key: kerroum2020
+type: article
+authors: ["M. A. A. Kerroum", "C. Iacovita", "W. Baaziz", "D. Ihiawakrim", "G. Rogez", "M. Benaissa", "C. M. Lucaciu", "O. Ersen"]
+title: "Quantitative Analysis of the Specific Absorption Rate Dependence on the Magnetic Field Strength in ZnxFe3-xO4 Nanoparticles"
+journal: "International Journal of Molecular Sciences"
+volume: 21
+issue: 20
+pages: "7775"
+year: 2020
+doi: 10.3390/ijms21207775
+url: "https://www.mdpi.com/1422-0067/21/20/7775"
+accessed: 2026-12-28
+open: true
+note: "The licence is CC BY 4.0. The values are of particles of about 16 nm at 5 K."
+uses:
+  M2/13: "The moment of magnetite when a part of its iron is replaced by zinc, in a problem, and the value of 92 A m2 per kg for a large piece of magnetite."

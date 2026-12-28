@@ -1,0 +1,11 @@
+key: cod2100858
+type: web
+title: "Crystallography Open Database, entry 2100858: barium titanate, BaTiO3"
+publisher: "Crystallography Open Database"
+year: 1992
+url: "https://www.crystallography.net/cod/2100858.html"
+accessed: 2026-12-28
+open: true
+note: "From R. H. Buttner and E. N. Maslen, Acta Crystallographica B 48, 1992, pages 764 to 769. The cell is 399.98, 399.98 and 401.80 pm. The record lists no symmetry operations; we wrote the eight of its group P 4 m m by hand."
+uses:
+  M2/13: "A second measurement of the same solid, to show how far two records can lie apart."

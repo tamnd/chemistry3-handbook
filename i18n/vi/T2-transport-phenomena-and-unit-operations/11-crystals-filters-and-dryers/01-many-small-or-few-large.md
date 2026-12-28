@@ -1,7 +1,7 @@
 ---
 title: Nhiều hạt nhỏ hay ít hạt lớn
 source: content/T2-transport-phenomena-and-unit-operations/11-crystals-filters-and-dryers/01-many-small-or-few-large.md
-source_hash: 8e302783
+source_hash: e41421f0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,10 +21,10 @@ Hai ngả cùng ăn từ một mâm cơm (@fig:scd-birth-and-growth). Tinh thể
 Còn bao nhiêu tinh thể khởi đầu thì lại tuỳ dung dịch vượt giới hạn của nó bao xa. Sự lớn lên đáp lại từ tốn. Dung dịch vượt giới hạn xa gấp đôi thì tinh thể lớn nhanh khoảng gấp đôi. Sự ra đời thì đáp lại bằng một cú nhảy: rất lâu chẳng có gì, rồi bỗng có cả một đám đông.
 
 ::: figure fig:scd-growth-and-birth-curves {fig=t2-11-growth-and-birth-curves width=1}
-Một mô hình của hai tốc độ. Bên trái đường gạch, tinh thể đã có thì lớn lên, và hầu như không có tinh thể mới. Bên phải, sự ra đời thắng. Mỗi đường cong có thang đo riêng.
+Một mô hình của hai tốc độ. Bên trái đường nét gạch, tinh thể đã có thì lớn lên, và hầu như không có tinh thể mới. Bên phải, sự ra đời thắng. Mỗi đường cong có thang đo riêng.
 :::
 
-Hãy đọc @fig:scd-growth-and-birth-curves từ trái sang phải. Giữa số không và đường gạch có một dải, ở đó tinh thể cũ lớn lên mà tinh thể mới không đến. Ai muốn có tinh thể lớn thì ở lại trong dải này, từ đầu đến cuối.
+Hãy đọc @fig:scd-growth-and-birth-curves từ trái sang phải. Giữa 0 và đường nét gạch có một dải, ở đó tinh thể cũ lớn lên mà tinh thể mới không đến. Ai muốn có tinh thể lớn thì ở lại trong dải này, từ đầu đến cuối.
 
 Nhưng trong dải này, không có gì tự khởi đầu. Vì thế những tinh thể đầu tiên phải đến từ bên ngoài. Đó là những tinh thể nhỏ của chính chất rắn ấy, làm sẵn từ trước, và gọi là *mầm*. Nhà máy đường cho mầm vào nồi nấu đúng lúc si-rô vừa vượt giới hạn một chút [@epasugarcane1997].
 
@@ -60,11 +60,11 @@ Bề ngang phải tăng 10 lần. Khi ấy khối lượng tăng $10^3 = 1000$ l
 $$ \qty{1590}{kg/m^3}\times\frac{\pi}{6}\times(\qty{1.0e-4}{m})^3 = \qty{8.3e-10}{kg} . $$
 Vậy một gam có 1,2 triệu tinh thể.
 
-*Nhìn lại.* Một chút mầm đi được rất xa, vì khối lượng đi theo luỹ thừa ba. Cũng vì thế, sai một li khi cân mầm thì sai một dặm ở cỡ hạt.
+*Nhìn lại.* Một chút mầm đi được rất xa, vì khối lượng tỉ lệ với luỹ thừa ba của bề ngang. Cũng vì thế, không cần cân mầm chính xác đến từng hạt: lượng mầm gấp đôi chỉ làm tinh thể hẹp đi một phần năm.
 :::
 
 ::: figure fig:scd-seeds-and-size {fig=t2-11-seeds-and-size width=1 interactive=scd-seeds-and-size}
-Bề ngang lúc cuối theo phần mầm cho vào. Trên những trục đi theo từng nấc mười lần, nó là một đường thẳng: mầm ít đi một nghìn lần thì bề ngang lớn gấp mười. Trên màn hình, bạn chọn phần mầm và bề ngang của mầm.
+Bề ngang lúc cuối theo phần mầm cho vào. Trên những trục chia theo từng nấc mười lần, nó là một đường thẳng: mầm ít đi một nghìn lần thì bề ngang lớn gấp mười. Trên màn hình, bạn chọn phần mầm và bề ngang của mầm.
 :::
 
 ## Lúc đầu phải chậm {#sec:scd-slow-at-first}
@@ -76,20 +76,20 @@ Nhiều chất rắn tan trong nước nóng nhiều hơn trong nước lạnh. 
 Hãy nghĩ đến các mầm. Lúc đầu chúng bé xíu, và tất cả gộp lại cũng chỉ có một bề mặt bé xíu. Chúng chỉ nhận được một ít. Nếu lúc này nhiệt độ hạ nhanh thì dung dịch chạy ra khỏi dải, và cả một đám đông ra đời. Về sau, tinh thể đã lớn. Khi ấy chúng có bề mặt rộng, và nguội nhanh cho chúng bao nhiêu, chúng nuốt hết bấy nhiêu.
 
 ::: figure fig:scd-inside-the-band {fig=t2-11-inside-the-band width=1}
-Hai đường đi từ nóng đến lạnh trong một mô hình. Đường liền là giới hạn của độ tan. Phía trên đường gạch, tinh thể mới bắt đầu ra đời. Đường khởi đầu chậm ở lại trong dải, còn đường khởi đầu nhanh thì nhảy ra ngoài.
+Hai đường đi từ nóng đến lạnh trong một mô hình. Đường liền là giới hạn của độ tan. Phía trên đường nét gạch, tinh thể mới bắt đầu ra đời. Đường khởi đầu chậm ở lại trong dải, còn đường khởi đầu nhanh thì nhảy ra ngoài.
 :::
 
 ::: example ex:scd-cooling (Cách làm nguội giữ lời hứa)
 *Câu hỏi.* Mầm phải lớn với một tốc độ không đổi, để dung dịch luôn đứng ở đúng một chỗ trong dải. Nhiệt độ phải hạ ra sao?
 
-Gọi $\theta$ là phần thời gian đã trôi qua, từ 0 đến 1. Những mầm khởi đầu bé xíu và lớn với một tốc độ thì có bề ngang $\theta L$ sau phần thời gian $\theta$, trong đó $L$ là bề ngang lúc cuối. Khối lượng của chúng đi theo luỹ thừa ba của bề ngang. Vậy lượng chất rắn đã hiện ra là phần $\theta^3$ của cả lượng.
+Gọi $\theta$ là phần thời gian đã trôi qua, từ 0 đến 1. Những mầm khởi đầu bé xíu và lớn với một tốc độ thì có bề ngang $\theta L$ sau phần thời gian $\theta$, trong đó $L$ là bề ngang lúc cuối. Khối lượng của chúng tỉ lệ với luỹ thừa ba của bề ngang. Vậy lượng chất rắn đã hiện ra là phần $\theta^3$ của cả lượng.
 
 Nếu độ tan giảm đều theo nhiệt độ thì nhiệt độ phải hạ cùng một phần như thế:
 $$ \frac{T_0 - T}{T_0 - T_\mathrm{end}} = \theta^3 . $$
 
 Ở đây *end* là lúc cuối. Sau một phần tư thời gian, nhiệt độ mới hạ 1,6 phần trăm quãng đường của nó. Sau một nửa là 12,5 phần trăm, và sau ba phần tư là 42 phần trăm.
 
-*Nhìn lại.* Hơn một nửa phần làm nguội thuộc về một phần tư cuối. Trong nửa đầu, trông như gần như không có gì xảy ra, và như thế mới đúng.
+*Nhìn lại.* Hơn một nửa phần làm nguội thuộc về một phần tư cuối. Trong nửa đầu, có vẻ như chẳng có gì xảy ra, và như thế mới đúng.
 :::
 
 ::: figure fig:scd-three-ways-to-cool {fig=t2-11-three-ways-to-cool width=1}
@@ -128,6 +128,6 @@ Cho câu 2: bốn câu trả lời về bề ngang.
 
 ::: check chk:many-small-or-few-large
 1. Cho vào những mầm 0,2 mm, và lúc cuối khối lượng tinh thể gấp 27 lần khối lượng mầm. Tinh thể rộng bao nhiêu?
-2. Một nồi cho ra tinh thể 1 mm. Lần sau, có người cho vào lượng mầm gấp mười, vẫn loại mầm ấy, và khối lượng cuối không đổi. Hình nào trong @fig:scd-check-more-seeds là đúng?
+2. Một nồi cho ra tinh thể 1 mm. Lần sau, có người cho vào lượng mầm gấp mười, vẫn loại mầm ấy, và khối lượng cuối không đổi. Tinh thể nào trong @fig:scd-check-more-seeds là đúng?
 3. Vì sao làm nguội nhanh *lúc đầu* thì hại hơn làm nguội nhanh lúc cuối?
 :::

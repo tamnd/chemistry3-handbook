@@ -9,3 +9,4 @@ open: true
 note: "A small effect was found in all studied phases, from 1 pm/V down to 0.00001 pm/V, although the average crystal has a centre. For comparison it gives 2.31 and 0.727 pm/V for quartz and 466 for a ceramic of the kind PZT. We read the preprint."
 uses:
   F7/03: "The numbers of quartz and PZT, and the tiny effect in crystals with a centre, salt among them."
+  M2/14: "The number of quartz, 2.31 pC/N, for the push on a pair of twins."

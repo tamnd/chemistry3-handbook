@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t2-10-stages-against-solvent from figs/T2/t2-10-stages-against-solvent.py, function views; fig:abx-stages-against-solvent -->
-<metadata id="m3-figure">{"name": "t2-10-stages-against-solvent", "source": "figs/T2/t2-10-stages-against-solvent.py", "function": "views", "labels": ["fig:abx-stages-against-solvent"], "sha256": "0a07c1c70cde7f38e1934c83bf19728f84354a2f74072d4278e6c9b31be4b4bf", "kind": "graph", "sidecar": "b53acca9834412fb090b872645413e069b055e72cac05a81c90932d275f33e66", "alt": "A graph of the number of stages against the water for each mole of gas. Near 1.14 the curve goes up without an end, and beyond 2 it is almost flat."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-stages-against-solvent", "source": "figs/T2/t2-10-stages-against-solvent.py", "function": "views", "labels": ["fig:abx-stages-against-solvent"], "sha256": "0a07c1c70cde7f38e1934c83bf19728f84354a2f74072d4278e6c9b31be4b4bf", "kind": "graph", "sidecar": "71b05691111445348ab6c837eb42f354a215ba25bc432cc8d51a4b661f76afb3", "alt": "A graph of the number of stages against the water for each mole of gas. Near 1.14 the curve goes up without an end, and beyond 2 it is almost flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

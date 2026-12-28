@@ -47,7 +47,7 @@ $$ h = \frac{\qty{0.90e-9}{m^3}}{\qty{0.554}{m^2}} = \qty{1.6}{nm}. $$
 Agnes Pockels got 1.3 nm with a tin tray and a better way to say when the water is full [@wang2013]. The next section tells how. Three experiments, and each has less guess in it than the one before: 2.5, 1.6 and 1.3 nm.
 
 ::: figure fig:lyr-ladder-of-thickness {fig=p8-04-ladder-of-thickness width=1}
-Seven thin things on one ladder. Each step up is ten times thicker. The layer of oil stands between the wall of a cell and a molecule of water. The film of wine comes from @sec:lyr-tears-in-a-glass, the wall of a cell from [@bionumbersthickness2026].
+Seven thin things on one ladder. Each step up is ten times thicker. The layer of oil stands between the wall of a cell and a molecule of water. The film of wine comes from @sec:lyr-tears-in-a-glass, the wall of a cell from [@bionumbersthickness2026], the coat of a lens from [@wikipediaantireflective2026], and the sheet of paper from [@wikipediapaper2026], which has 0.07 to 0.18 mm.
 :::
 
 ## One layer or ten? {#sec:lyr-one-layer-or-ten}

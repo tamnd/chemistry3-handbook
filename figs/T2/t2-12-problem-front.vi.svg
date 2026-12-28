@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.23pt" height="176.47pt" viewBox="0 0 370.23 176.47">
 <!-- figure t2-12-problem-front from figs/T2/t2-12-problem-front.py, function views; fig:mbr-problem-front -->
-<metadata id="m3-figure">{"name": "t2-12-problem-front", "source": "figs/T2/t2-12-problem-front.py", "function": "views", "labels": ["fig:mbr-problem-front"], "sha256": "cfcd6e0b3c1372eff9707eedf75c03e9ffe2daa78e24542f632cce72230d4597", "kind": "graph", "sidecar": "eecb2bf4cc3b91d6a20bbd24f6216407f2ded1dcf6bd5be3aeb56ca0891110f1", "alt": "The exit of a bed against the time from 0 to 48 hours. The curve is at zero until about 20 hours, reaches 5 percent at 24 hours, half at 30 hours, and 95 percent at 36 hours."}</metadata>
+<metadata id="m3-figure">{"name": "t2-12-problem-front", "source": "figs/T2/t2-12-problem-front.py", "function": "views", "labels": ["fig:mbr-problem-front"], "sha256": "cfcd6e0b3c1372eff9707eedf75c03e9ffe2daa78e24542f632cce72230d4597", "kind": "graph", "sidecar": "26c0c9522f3ffb0ccd76dbe560b2978997c0938cc7a18c2610b1cfedbde19127", "alt": "The exit of a bed against the time from 0 to 48 hours. The curve is at zero until about 20 hours, reaches 5 percent at 24 hours, half at 30 hours, and 95 percent at 36 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

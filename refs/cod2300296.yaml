@@ -1,0 +1,11 @@
+key: cod2300296
+type: web
+title: "Crystallography Open Database, entry 2300296: zirconia, monoclinic"
+publisher: Crystallography Open Database
+year: 2010
+url: https://www.crystallography.net/cod/2300296.html
+accessed: 2026-12-28
+open: true
+note: "P 1 21/c 1, a = 5.1477 Å, b = 5.2096 Å, c = 5.3164 Å, beta = 99.215 degrees, 298 K. The entry takes them from T. Suzuki-Muresan and others, Journal of Applied Crystallography 43, 2010, pages 1092 to 1099."
+uses:
+  M2/14: "The cell of the cold form of zirconia."

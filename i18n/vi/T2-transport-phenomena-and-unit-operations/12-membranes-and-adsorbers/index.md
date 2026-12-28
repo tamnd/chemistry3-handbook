@@ -12,7 +12,7 @@ Hai cái giá cho cùng một mét khối nước ngọt lấy từ biển. Than
 
 Trên một bờ biển nóng, một cái bơm chạy rì rì sau bức tường. Nước biển vào ở đầu này của gian máy, nước ngọt ra ở đầu kia. Cứ mỗi mét khối, tức một nghìn lít, nhà máy dùng khoảng 3 kWh điện [@gude2020]. Với ngần ấy năng lượng, một ấm điện đun sôi được nước cho ba mươi lít trà.
 
-Nếu bạn *đun* cả mét khối ấy cho bay hơi hết rồi hứng lấy hơi, bạn cần 627 kWh nhiệt. Vậy là với phần của một cái ấm, cái bơm làm được việc của hai trăm cái. Mẹo nằm ở đâu?
+Nếu bạn *đun* cả mét khối ấy cho bay hơi hết rồi hứng lấy hơi, bạn cần 627 kWh nhiệt. Vậy là với phần năng lượng của một cái ấm, cái bơm làm được việc của hai trăm cái. Mẹo nằm ở đâu?
 
 | Một mét khối nước ngọt từ biển | Năng lượng, kWh |
 | --- | ---: |

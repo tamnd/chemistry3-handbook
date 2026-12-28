@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t2-12-check-change-over from figs/T2/t2-12-check-change-over.py, function views; fig:mbr-check-change-over -->
-<metadata id="m3-figure">{"name": "t2-12-check-change-over", "source": "figs/T2/t2-12-check-change-over.py", "function": "views", "labels": ["fig:mbr-check-change-over"], "sha256": "cfd7c88923c6a0301c014067160c8b6a7e52b68818d721e3fba815a472a1df8b", "kind": "graph", "sidecar": "6c89b20cdd221ccd9954e7fe3fd4a99137d91bc21ebd7a0abe2c3de66fb6d169", "alt": "Two exit curves against the time from 0 to 70 hours. Curve A is steep: 5 percent at 36 hours, half at 40, 95 percent at 44. Curve B is flat: 5 percent at 24 hours, half at 40, 95 percent at 56. A dashed line marks 5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t2-12-check-change-over", "source": "figs/T2/t2-12-check-change-over.py", "function": "views", "labels": ["fig:mbr-check-change-over"], "sha256": "cfd7c88923c6a0301c014067160c8b6a7e52b68818d721e3fba815a472a1df8b", "kind": "graph", "sidecar": "c8c5b51855cc1a5fd497fd8aef3ddeadeb811afb9d69ab378ba881ad3923b2bc", "alt": "Two exit curves against the time from 0 to 70 hours. Curve A is steep: 5 percent at 36 hours, half at 40, 95 percent at 44. Curve B is flat: 5 percent at 24 hours, half at 40, 95 percent at 56. A dashed line marks 5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

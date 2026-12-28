@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.46pt" height="215.87pt" viewBox="0 0 365.46 215.87">
 <!-- figure t2-11-dry-a-slab from figs/T2/t2-11-dry-a-slab.py, function views; fig:scd-dry-a-slab -->
-<metadata id="m3-figure">{"name": "t2-11-dry-a-slab", "source": "figs/T2/t2-11-dry-a-slab.py", "function": "views", "labels": ["fig:scd-dry-a-slab"], "sha256": "4db820ee2e18e1978561aa55e92fc437ca1a5362e4f5a6d27473c54807216138", "kind": "graph", "sidecar": "90493d4ca21d6ac97d335a87e3118138dc266503f47808f7c35ba8dac4c9f818", "alt": "Profiles of the water inside a slab. At the skin on the right the water falls at once to nearly zero. At the closed side on the left it stays at the start for a long time and falls only when half a clock has passed."}</metadata>
+<metadata id="m3-figure">{"name": "t2-11-dry-a-slab", "source": "figs/T2/t2-11-dry-a-slab.py", "function": "views", "labels": ["fig:scd-dry-a-slab"], "sha256": "4db820ee2e18e1978561aa55e92fc437ca1a5362e4f5a6d27473c54807216138", "kind": "graph", "sidecar": "a9bf429bc5ae0d0844332f1f98367402bd5a3fd38386b503e2a8d26d5922a72b", "alt": "Profiles of the water inside a slab. At the skin on the right the water falls at once to nearly zero. At the closed side on the left it stays at the start for a long time and falls only when half a clock has passed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

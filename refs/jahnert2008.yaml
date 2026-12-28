@@ -14,3 +14,4 @@ open: true
 note: "Read in the copy of the authors. Table of pore widths and of the temperatures of melting and freezing; the line with C = 52.4 K nm and a layer of 0.60 nm at the wall that does not freeze; the tension of 31.7 mJ/m² between ice and water. Single numbers only."
 uses:
   P8/02: "Four melting points of ice in narrow holes, the line through them, and the energy between ice and water."
+  P8/07: "Ice in narrow holes melts early."

@@ -69,7 +69,7 @@ Với (d), hãy chia cho 0,1 mol chất loãng: $0{,}81/0{,}1$ = 8,1 kJ/mol. Đ�
 - *(a)* −3, 12 và 30 L/(m² h). Dấu trừ có nghĩa là nước ngọt đi vào nước mặn.
 - *(b)* 0,083 g/L ở 8 bar và 0,033 g/L ở 14 bar.
 - *(c)* 20 m².
-- *(d)* Nó đi qua số không ở 4 bar. Nó bắt đầu xa hơn về bên trái và dốc gấp ba lần.
+- *(d)* Nó cắt mức 0 ở 4 bar. Nó bắt đầu xa hơn về bên trái và dốc gấp ba lần.
 :::
 
 ::: solution exr:mbr-three-pressures
@@ -110,13 +110,13 @@ Hãy kiểm tra (c) bằng độ dài. Phần mất là nửa ranh giới, 30 cm
 :::
 
 ::: solution exr:mbr-how-much-holds
-Một mol carbon dioxide có 44 g. Kết quả ở (c) trông nghèo nàn, và có lí do. Tầng hạt được nạp từ một khí *loãng* với 0,12 bar, và được làm trống vào khí *tinh khiết* với 1 bar. Áp suất cao hơn ấy chống lại hơi ấm. Ở 0,12 bar và 100 °C thì chỉ còn 0,48 mol/kg ở lại. Vậy một nhà máy muốn có khí tinh khiết thì phải trả tiền ở đây, cho bước từ loãng đến tinh khiết.
+Một mol carbon dioxide có 44 g. Kết quả ở (c) trông thấp, và có lí do. Tầng hạt được nạp từ một khí *loãng* với 0,12 bar, và được làm trống vào khí *tinh khiết* với 1 bar. Áp suất cao hơn ấy làm giảm tác dụng của việc làm ấm. Ở 0,12 bar và 100 °C thì chỉ còn 0,48 mol/kg ở lại. Vậy một nhà máy muốn có khí tinh khiết thì phải trả tiền ở đây, cho bước từ loãng đến tinh khiết.
 :::
 
 ## Hai ý cùng một lúc
 
 ::: answer exr:mbr-top-of-the-curve
-- *(a)* $\mathrm dW/\mathrm dx = RT\ln\frac{1-x}{x}$. Nó bằng không khi $1 - x = x$.
+- *(a)* $\mathrm dW/\mathrm dx = RT\ln\frac{1-x}{x}$. Nó bằng 0 khi $1 - x = x$.
 - *(b)* Đó là công cho một mol chất thứ nhất, nếu lấy hết chất ấy ra.
 - *(c)* Với 1 phần trăm, công thức cho 13,89 kJ, còn giá trị đúng là 13,88 kJ.
 - *(d)* @eq:mbr-first-drop dành cho giọt đầu tiên. Nếu bạn lấy hết ra, cái kho loãng dần, và những giọt sau tốn hơn. Tính trung bình, điều này thêm vào một $RT$.
@@ -141,7 +141,7 @@ Một mol carbon dioxide có 44 g. Kết quả ở (c) trông nghèo nàn, và c
 :::
 
 ::: answer exr:mbr-two-temperatures
-- *(a)* Hai đường cong bắt đầu từ số không. Đường lạnh dốc rồi phẳng. Đường ấm uốn ít hơn và nằm thấp hơn.
+- *(a)* Hai đường cong bắt đầu từ 0. Đường lạnh dốc rồi phẳng. Đường ấm uốn ít hơn và nằm thấp hơn.
 - *(b)* 1,95 mol/kg ở 21 °C và 2,03 mol/kg ở 100 °C.
 - *(c)* 2,33 mol/kg, và 3,82 mol/kg với cả hai.
 - *(d)* $q_\mathrm m$ là số chỗ. $b$ nói mỗi chỗ giữ chặt đến đâu. Khi ấm lên, $b$ giảm, còn các chỗ thì vẫn ở đó.
@@ -178,13 +178,13 @@ Mỗi tầng bị bỏ ra khi trong nó còn một ranh giới thì mất nửa 
 
 ::: answer exr:mbr-why-purer
 - *(a)* $J_\mathrm wc_\mathrm p = B(c_\mathrm w - c_\mathrm p)$. Hãy đưa hai số hạng có $c_\mathrm p$ về một bên.
-- *(b)* Nó tiến về không khi dòng nước lớn, và về $c_\mathrm w$ khi dòng nước gần bằng không. Điều này hợp lí: không có dòng nước thì muối có tất cả thời gian cần thiết để hai bên bằng nhau.
+- *(b)* Nó tiến về 0 khi dòng nước lớn, và về $c_\mathrm w$ khi dòng nước gần bằng 0. Điều này hợp lí: không có dòng nước thì muối có tất cả thời gian cần thiết để hai bên bằng nhau.
 - *(c)* Ở $J = k$, trong trường hợp này là 86 L/(m² h).
 - *(d)* Câu ấy chỉ đúng cho đến $J = k$. Vượt quá mức đó, muối ở sát mặt màng tăng nhanh hơn nước.
 :::
 
 ::: solution exr:mbr-why-purer
-*(c)* Hàm $\mathrm e^{J/k}/J$ có đạo hàm $\mathrm e^{J/k}\left(\frac1{kJ} - \frac1{J^2}\right)$. Nó bằng không ở $J = k$. Trước điểm ấy hàm giảm, sau điểm ấy hàm tăng. Ở đó hệ số dồn là $\mathrm e$ = 2,7. Với biển, mặt màng khi ấy sẽ gặp 71 bar, và các nhà máy ở dưới mức dòng nước này rất xa.
+*(c)* Hàm $\mathrm e^{J/k}/J$ có đạo hàm $\mathrm e^{J/k}\left(\frac1{kJ} - \frac1{J^2}\right)$. Nó bằng 0 ở $J = k$. Trước điểm ấy hàm giảm, sau điểm ấy hàm tăng. Ở đó hệ số dồn là $\mathrm e$ = 2,7. Với biển, mặt màng khi ấy sẽ gặp 71 bar, và các nhà máy ở dưới mức dòng nước này rất xa.
 :::
 
 ## Cho một buổi tối dài
@@ -208,7 +208,7 @@ Hãy đếm số mol của chất thứ nhất trước và sau. Với (b), hãy
 - *(a)* $J = A(\Delta p - \Pi\,\mathrm e^{J/k})$. Hãy giải ra $\Delta p$.
 - *(b)* $\mathrm d\Delta p/\mathrm dJ = 1/A + (\Pi/k)\,\mathrm e^{J/k}$, và $\mathrm dJ/\mathrm d\Delta p$ là nghịch đảo của nó.
 - *(c)* $1/A$ là của màng, và $(\Pi/k)\,\mathrm e^{J/k}$ là của màng đứng yên. Màng đứng yên có một trở lực tăng theo dòng nước.
-- *(d)* Trong cả hai trường hợp, màng có 1,0 bar cho mỗi L/(m² h). Màng đứng yên có 0,30 khi dòng nước gần bằng không và 0,64 ở 65 L/(m² h). Mỗi bar thêm vào cho thêm 0,77 rồi 0,61 L/(m² h).
+- *(d)* Trong cả hai trường hợp, màng có 1,0 bar cho mỗi L/(m² h). Màng đứng yên có 0,30 khi dòng nước gần bằng 0 và 0,64 ở 65 L/(m² h). Mỗi bar thêm vào cho thêm 0,77 rồi 0,61 L/(m² h).
 - *(e)* Ở $J = k\ln\left(k/(\Pi A)\right)$ = $86{,}4\times\ln 3{,}32$ = 104 L/(m² h). Dưới mức ấy, màng là trở lực lớn hơn.
 :::
 
@@ -242,7 +242,7 @@ Lấy công cho tất cả trừ đi công cho 90 phần trăm đầu. Với (b)
 ::: answer exr:mbr-hand-pump
 - *(a)* $1{,}0\times(3 - 26)$ = −23 L/(m² h). Nước đi từ phía nước ngọt vào nước biển.
 - *(b)* Nó để muối lọt qua. Khi ấy không có độ chênh áp suất thẩm thấu nào phải chống lại, và thứ đi ra gần như là nước biển. Lớp da là một cái lọc có lỗ, hoặc có vết nứt.
-- *(c)* 35 × 3/26 = 4 g/L, và ở giá trị này dòng nước bằng không.
+- *(c)* 35 × 3/26 = 4 g/L, và ở giá trị này dòng nước bằng 0.
 - *(d)* Trong nước có bao nhiêu muối, có vi trùng nào và những chất hoà tan nào. Mắt không thấy được thứ nào trong số ấy. Phòng thí nghiệm đo chúng. Bơm cho xuồng cứu sinh, làm ra nước ngọt từ biển, thì có thật. Chúng đạt áp suất cao nhờ một cái cần dài và một pít tông mảnh, và phải tốn nhiều công mới được một ít nước.
 :::
 

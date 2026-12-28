@@ -22,7 +22,7 @@ Nhà máy không nhìn được từng tinh thể. Người ta lắc một mẫu
 2. Mỗi mầm rộng thêm 0,40 mm. Ghi bề ngang mới dưới mỗi nhóm, và vẽ các cột mới vào cùng hình ấy.
 3. Hình dạng của đống cột đã thay đổi ra sao? Từ cột đầu đến cột cuối, nó rộng bao nhiêu, trước và sau?
 4. Chia tinh thể rộng nhất cho tinh thể hẹp nhất, trước và sau. Nhìn trong một cái thìa thì đống nào đều hơn?
-5. Khối lượng đi theo luỹ thừa ba của bề ngang. Hãy lấy bề ngang trung bình trước và sau, rồi ước lượng khối lượng của cả trăm hạt đã tăng bao nhiêu lần.
+5. Khối lượng tỉ lệ với luỹ thừa ba của bề ngang. Hãy lấy bề ngang trung bình trước và sau, rồi ước lượng khối lượng của cả trăm hạt đã tăng bao nhiêu lần.
 6. Bây giờ có người làm nguội quá nhanh. Khi các mầm đã lớn được một nửa thì 100 tinh thể mới ra đời. Từ đó, chúng lớn như những hạt khác, thêm 0,20 mm. Hãy vẽ chúng vào. Chúng chiếm bao nhiêu phần số tinh thể, và bao nhiêu phần khối lượng?
 
 :::
@@ -33,6 +33,6 @@ Hãy che phần này lại cho đến khi bạn vẽ xong.
 
 Đống cột có hình dạng y như trước. Nó chỉ dời sang phải, và trước hay sau thì cũng rộng 0,18 mm. Nhưng trước khi lớn, tinh thể rộng nhất gấp 4,6 lần tinh thể hẹp nhất, còn bây giờ chỉ gấp 1,4 lần. Vậy sự lớn lên làm cho một đống hạt đều hơn, mà không phải chọn lọc gì.
 
-Trung bình đi từ 0,13 lên 0,53 mm. Một tinh thể có bề ngang trung bình nặng thêm $(0{,}53/0{,}13)^3 = 68$ lần. Nếu cộng luỹ thừa ba của cả mười nhóm thì được 56 lần. Bề ngang trung bình hơi bất công với những mầm rộng, vì lúc đầu chính chúng mang phần lớn khối lượng.
+Bề ngang trung bình tăng từ 0,13 lên 0,53 mm. Một tinh thể có bề ngang trung bình nặng thêm $(0{,}53/0{,}13)^3 = 68$ lần. Nếu cộng luỹ thừa ba của cả mười nhóm thì được 56 lần. Bề ngang trung bình hơi bất công với những mầm rộng, vì lúc đầu chính chúng mang phần lớn khối lượng.
 
 Một trăm hạt đến muộn là *một nửa* số tinh thể, mà chỉ mang 5 phần trăm khối lượng. Trong chồng rây, chúng là lớp bụi ở đáy. Trong bộ lọc thì chúng tệ hơn thế, vì chúng chui vào những lối đi giữa các hạt lớn.

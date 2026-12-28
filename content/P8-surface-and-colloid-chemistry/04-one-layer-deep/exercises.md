@@ -31,7 +31,7 @@ Four molecules, A to D, drawn as standing or bent chains with their heads down.
 :::
 
 ::: exercise exr:lyr-salt-water {level=1 kind=data}
-In 1891 Agnes Pockels measured a full solution of table salt. The weight that lifted her disc was 1.154 of the weight on water [@pockels1891]. (a) Such a solution has about 5.4 mol/L. What do 1.6 mN/m for each mole in a litre predict for the ratio? (b) Which sign has the surface excess? (c) How much salt is missing at the top, in mol/m²? (d) She pushed the surface together as far as she could, and the weight stayed the same. Why does the salt behave so differently from a fat?
+In 1891 Agnes Pockels measured a full solution of table salt. The weight that lifted her disc was 1.154 of the weight on water [@pockels1891]. (a) Such a solution has about 5.4 mol/L [@wikipediasaltwaterdata2026]. What do 1.6 mN/m for each mole in a litre predict for the ratio? (b) Which sign has the surface excess? (c) How much salt is missing at the top, in mol/m²? (d) She pushed the surface together as far as she could, and the weight stayed the same. Why does the salt behave so differently from a fat?
 :::
 
 ## Two ideas in each {#sec:lyr-two-ideas}
@@ -101,7 +101,7 @@ A layer of oil that is pressed together. Left: the layer is full. Middle: the pr
 :::
 
 ::: exercise exr:lyr-crumple {level=3 kind=context}
-A drop of olive oil on water sends out molecules until the tension beside it has gone from 74 to 41 mN/m. (a) Which film pressure has a layer that is at rest beside a drop? (b) A layer without a drop is pressed up to 40 mN/m. One molecule of 1.2 nm² leaves it and goes into a drop. How much energy is won, in units of $kT$? (c) So the layer should break at once. Why can it stand for a while (@fig:lyr-problem-crumple)? Think of the drops that must begin small in Chapter 2. (d) Where in the layer would you look for the first drop? (e) Langmuir's layer of palmitic acid breaks at about 50 to 55 mN/m, and one of stearic acid measured in our time breaks at 53. Why should you not call this number a property of the acid?
+A drop of olive oil on water sends out molecules until the tension beside it has gone from 74 to 41 mN/m. (a) Which film pressure has a layer that is at rest beside a drop? (b) A layer without a drop is pressed up to 40 mN/m. One molecule of 1.2 nm² leaves it and goes into a drop. How much energy is won, in units of $kT$? (c) So the layer should break at once. Why can it stand for a while (@fig:lyr-problem-crumple)? Think of the drops that must begin small in Chapter 2. (d) Where in the layer would you look for the first drop? (e) Langmuir's layer of palmitic acid breaks at about 60 mN/m, and one of stearic acid measured in our time breaks at 53. Why should you not call this number a property of the acid?
 :::
 
 ::: figure fig:lyr-problem-bump {fig=p8-04-problem-bump width=0.8}

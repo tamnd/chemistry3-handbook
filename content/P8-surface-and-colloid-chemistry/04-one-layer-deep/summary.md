@@ -52,7 +52,7 @@ Four measurements and what each one gives: a spoon and a pond, a wall and a bala
 | height of a layer of stearic acid | 2.5 nm |
 | ground of one upright chain | 0.20 to 0.22 nm² |
 | one square metre of such a layer | 2.4 mg |
-| film pressure at which a good layer breaks | about 50 mN/m |
+| film pressure at which a good layer breaks | 50 to 60 mN/m |
 | flat gas with 10 nm² for each molecule | 0.4 mN/m |
 | area of a molecule of sodium dodecyl sulfate in a full surface | 0.49 nm² |
 | crowd in a full surface | 3 to 4 µmol/m² |

@@ -1,0 +1,30 @@
+code: M3
+title: Materials Chemistry
+description: >-
+  Your phone is a set of answers to questions that you did not ask. The front must be clear and hard and feel a finger. The speaker needs a strong small magnet, and the frame must not break when the phone falls. In this volume you take a phone apart on paper, and for each part you ask why it is made of this and not of something else. First you look at what an eye cannot see: grains, borders and pores. Then you learn why strong, stiff and tough are three different words, and you choose a tent pole with one line on a map. You follow an electron over a border until it gives red or blue light. You see why a magnet remembers, how a thin clear film can carry a current, and why some handles stay cool. You ask what a thing cost before you bought it, and what happens to it after you. One rule comes back in each chapter: a part has a job, and the job decides. The volume explains and chooses. It does not teach how to make, open or break a thing at home.
+slug: materials-chemistry
+level: undergraduate
+year: 4
+budget: 460                      # the number of the catalogue; the plan guesses 624 and gets a new number from the built Chapters 4 and 5 (plan, Section 2.3)
+prerequisites: [M1, M2]
+math3: []
+phys3: []
+cas: [57, 66, 76]
+units: SI
+lean_lib: M3
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-a-phone-in-pieces
+  - 02-structure-at-six-scales
+  - 03-how-to-look-inside
+  - 04-strong-stiff-and-tough
+  - 05-choosing-by-numbers
+  - 06-conductors-and-gaps
+  - 07-materials-that-answer-to-a-field
+  - 08-magnets
+  - 09-light-in-solids
+  - 10-heat
+  - 11-making-it
+  - 12-joining-unlike-things
+  - 13-how-things-fail
+  - 14-the-whole-life

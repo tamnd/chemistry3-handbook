@@ -34,7 +34,7 @@ $$ Jc - D\frac{\mathrm dc}{\mathrm dx} = Jc_\mathrm p . $$
 Vậy $c - c_\mathrm p$ có độ dốc bằng $J/D$ nhân với chính nó. Đại lượng nào có tính chất này thì tăng theo luỹ thừa của e. Từ dòng đến mặt màng, quãng đường là $\delta$, nên nó tăng $\mathrm e^{J\delta/D}$ lần, mà $\delta/D$ chính là $1/k$.
 :::
 
-Với một cái màng tốt, $c_\mathrm p$ gần bằng không. Khi ấy tỉ số chỉ còn là $\mathrm e^{J/k}$. Trong đó có hai tốc độ: nước đến nhanh bao nhiêu, và muối trở về được nhanh bao nhiêu.
+Với một cái màng tốt, $c_\mathrm p$ gần bằng 0. Khi ấy tỉ số chỉ còn là $\mathrm e^{J/k}$. Trong đó có hai tốc độ: nước đến nhanh bao nhiêu, và muối trở về được nhanh bao nhiêu.
 
 ::: example ex:mbr-pile (Chỗ dồn cao đến đâu?)
 Một dòng nước chảy dọc theo màng, và màng đứng yên của nó có $k$ = 2,4 × 10⁻⁵ m/s. Đó là số tròn của chúng tôi cho một dòng chảy tốt. Với 15, 30 và 60 L/(m² h), ở sát mặt màng có nhiều muối hơn bao nhiêu lần?
@@ -62,7 +62,7 @@ Dòng nước theo áp suất, khi có và khi không có chỗ dồn muối. T�
 
 Bước từ 40 lên 60 bar cho thêm 14,6 L/(m² h). Bước từ 100 lên 120 bar cho thêm 12,6. Đường này uốn cong, và sau mỗi bước lại uốn thêm.
 
-Chỗ dồn còn gây hại theo cách thứ hai. Lượng muối đi qua màng cũng tính theo muối ở sát mặt màng. Và cách thứ ba là tệ nhất. Trong biển không chỉ có muối ăn. Nếu một muối của calcium đã gần tới giới hạn ở trong dòng thì ở sát mặt màng nó vượt giới hạn, và rơi ra ngay tại đó thành một lớp vỏ cứng. Thế là màng mang một lớp đá trên mình.
+Chỗ dồn còn gây hại theo cách thứ hai. Lượng muối đi qua màng cũng tính theo muối ở sát mặt màng. Và cách thứ ba là tệ nhất. Trong biển không chỉ có muối ăn. Nếu một muối của calcium ở trong dòng đã gần tới giới hạn tan thì ở sát mặt màng nó vượt giới hạn ấy, và rơi ra ngay tại đó thành một lớp vỏ cứng. Thế là trên màng có một lớp cặn cứng như đá.
 
 ## Quét mặt màng {#sec:mbr-sweep}
 

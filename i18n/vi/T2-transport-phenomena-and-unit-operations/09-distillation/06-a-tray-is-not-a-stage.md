@@ -14,18 +14,18 @@ Trên giấy, hơi và chất lỏng ở bên nhau cho đến khi chúng đồng
 Một cái mâm cắt đôi. Chất lỏng xuống theo cái kênh bên trái, chảy ngang qua tấm và tràn qua cái gờ nhỏ bên phải. Hơi đi qua các lỗ và làm thành một lớp bọt. Vài giọt bay lên. Hình vẽ không theo tỉ lệ.
 :::
 
-Hãy nhìn @fig:dst-real-tray. Hơi từ dưới lên bị chia thành các bọt. Phân tử B đi từ bọt vào chất lỏng, còn phân tử A đi chiều ngược lại. Việc ấy cần thời gian, vì chúng phải đi bộ (@sec:eqs-how-long). Khi bọt vỡ ở mặt thoáng, nó mới đi được một phần của con đường. Nó giàu A hơn hơi ở dưới, nhưng chưa giàu bằng mức mà đường cong cho phép.
+Hãy nhìn @fig:dst-real-tray. Hơi từ dưới lên bị chia thành các bọt. Phân tử B đi từ bọt vào chất lỏng, còn phân tử A đi chiều ngược lại. Việc ấy cần thời gian, vì chúng phải đi bộ (@sec:eqs-how-long). Khi bọt vỡ ở mặt thoáng, nó mới đi được một phần của con đường. Nó giàu A hơn lúc còn ở dưới, nhưng chưa giàu bằng mức mà đường cong cho phép.
 
 Vậy một cái mâm làm được ít hơn một bậc. Ta cho phần làm được ấy một con số.
 
 ::: definition def:dst-stage-efficiency (Hiệu suất bậc) {lean="none: tỉ số của hai số đếm"}
-**Hiệu suất bậc** của một đoạn tháp là số bậc cân bằng mà đoạn ấy đáng giá, chia cho số mâm đứng trong đó.
+**Hiệu suất bậc** của một đoạn tháp là số bậc cân bằng mà đoạn ấy tương đương, chia cho số mâm đứng trong đó.
 :::
 
 Cũng có thể hỏi từng cái mâm: hơi đã đi được bao nhiêu phần của quãng đường đến đường cong? Đó là *hiệu suất của một mâm*. Nếu hơi đến với $y_{n+1}$, đi ra với $y_n$, còn đường cong đòi $y_n^*$, thì hiệu suất ấy là $(y_n - y_{n+1})/(y_n^* - y_{n+1})$. Khi ấy trên giản đồ, các bước dừng lại trước khi chạm đường cong (@fig:dst-real-steps).
 
 ::: figure fig:dst-real-steps {fig=t2-09-real-steps width=1}
-Cũng cái tháp ấy với các mâm chỉ đi được 60 phần trăm quãng đường. Bây giờ các bước dừng ở đường gạch. Trên nồi đun có 18,2 cái mâm như thế. Bước thấp nhất là nồi đun, và nó là một bậc trọn vẹn. Tính cho $R = 1{,}65$.
+Cũng cái tháp ấy với các mâm chỉ đi được 60 phần trăm quãng đường. Bây giờ các bước dừng ở đường cong nét gạch. Phía trên nồi đun có 18,2 cái mâm như thế. Bước thấp nhất là nồi đun, và nó là một bậc trọn vẹn. Tính cho $R = 1{,}65$.
 :::
 
 ::: example ex:dst-trays (Ta đặt mua bao nhiêu mâm?)
@@ -41,7 +41,7 @@ Nồi đun tự nó đã là một bậc. Ở đó chất lỏng và hơi ở b�
 Con số 60 phần trăm chỉ đúng khi mâm làm việc như nó phải làm. Mâm có hai kẻ thù (@fig:dst-weep-and-flood).
 
 ::: figure fig:dst-weep-and-flood {fig=t2-09-weep-and-flood width=1}
-Cùng một cái mâm khi hơi quá ít, khi vừa đủ và khi quá nhiều. Bên trái, chất lỏng rơi như mưa qua các lỗ. Bên phải, lớp bọt lên đến tầng trên và cái kênh đầy dần.
+Cùng một cái mâm khi thiếu hơi, khi đủ hơi và khi thừa hơi. Bên trái, chất lỏng rơi như mưa qua các lỗ. Bên phải, lớp bọt lên đến tầng trên và cái kênh đầy dần.
 :::
 
 *Hơi quá ít.* Không còn gì giữ chất lỏng ở trên các lỗ. Nó nhỏ giọt xuống mà không chảy ngang qua mâm. Người ta nói mâm *bị rò lỏng* (tiếng Anh: weeping). Chất lỏng hầu như chưa gặp hơi, và bậc ấy coi như mất.
@@ -72,5 +72,5 @@ Vì thế khi áp suất thấp, người ta bỏ các mâm ra và đổ vào th
 1. Một cái tháp cần 24 bậc, kể cả nồi đun. Các mâm của nó làm được 75 phần trăm. Trong thân tháp có bao nhiêu mâm?
 2. Một cái tháp có 40 mâm, và có người thấy rằng nó cùng với nồi đun làm được việc của 25 bậc. Hiệu suất bậc của nó là bao nhiêu?
 3. Nguyên liệu giảm còn một phần ba, và sản phẩm kém đi. Chuyện gì có thể đã xảy ra trên các mâm?
-4. Trong @fig:dst-real-steps, vì sao bước cuối cùng chạm đến đường cong đầy đủ?
+4. Trong @fig:dst-real-steps, vì sao bước cuối cùng chạm đến đường cong nét liền?
 :::

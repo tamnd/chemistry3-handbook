@@ -12,7 +12,7 @@ Bên trái là các tháp của một nhà máy thật, có thang, sàn đứng 
 
 Bên đường có một cái tháp thép. Nó cao bằng ngôi nhà tám tầng, mà mảnh đến mức hai người ôm là hết vòng. Bên ngoài có thang leo lên. Và có mười lăm cái cửa tròn, cái này ở trên cái kia, cửa nào cũng đóng bằng một vòng bu lông (@fig:dst-opening-tower).
 
-Khi tháp đã nguội, trống không và đầy không khí sạch, một người được huấn luyện có thể chui qua cửa ấy. Nhưng vì sao lại có người muốn vào ở mười lăm độ cao khác nhau? Sau mỗi cánh cửa có gì?
+Khi tháp đã nguội và bên trong không còn gì ngoài không khí sạch, một người được huấn luyện có thể chui qua cửa ấy. Nhưng vì sao lại có người muốn vào ở mười lăm độ cao khác nhau? Sau mỗi cánh cửa có gì?
 
 Ở đó có một thứ phải được xem, được làm sạch, và đôi khi phải thay. Và nó có mặt hết lần này đến lần khác, suốt từ dưới lên trên.
 
@@ -37,7 +37,7 @@ Học xong chương này, bạn có thể:
 - tìm số bậc ít nhất và tỉ số hồi lưu nhỏ nhất;
 - tính nhiệt cho mỗi mol nguyên liệu và bề ngang của tháp;
 - đổi số bậc thành số mâm;
-- nói việc đun sôi phải dừng ở đâu, và kể ba đường vòng qua chỗ ấy.
+- nói việc đun sôi phải dừng ở đâu, và kể ba đường vòng tránh chỗ ấy.
 
 ## Bạn đã sẵn sàng chưa?
 

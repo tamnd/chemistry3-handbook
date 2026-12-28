@@ -16,13 +16,13 @@ Nước biển bên trái, nước ngọt bên phải, và ba áp suất. Mũi t
 
 Nước đi *vào nước biển*. Ở 10 bar cũng như khi không ép gì cả, chỉ chậm hơn. Đến 26 bar thì dòng nước dừng. Phải vượt quá 26 bar, nó mới quay đầu và nước ngọt mới đi ra (@fig:mbr-osmosis-three-ways). Đó là **thẩm thấu ngược**.
 
-Vì sao một sức ép chưa đủ lại không cho lấy vài giọt? Vì điều đáng kể không phải áp suất, mà là thế hoá học của nước ở hai bên. Muối đã kéo nó xuống trong nước biển. 26 bar đầu tiên chỉ nâng nó trở lại ngang với nước ngọt.
+Vì sao một sức ép chưa đủ lại không cho nổi vài giọt? Vì điều quan trọng không phải là áp suất, mà là thế hoá học của nước ở hai bên. Muối đã kéo nó xuống trong nước biển. 26 bar đầu tiên chỉ nâng nó trở lại ngang với nước ngọt.
 
 ::: figure fig:mbr-push-against-the-salt {fig=t2-12-push-against-the-salt width=1 interactive=mbr-push-against-the-salt}
-Dòng nước qua màng theo áp suất, tính bằng mô hình của mục này. Dưới số không, nước chảy vào nước biển. Trên màn hình, bạn thay đổi được áp suất và lượng muối.
+Dòng nước qua màng theo áp suất, tính bằng mô hình của mục này. Dưới mức 0, nước chảy vào nước biển. Trên màn hình, bạn thay đổi được áp suất và lượng muối.
 :::
 
-Đường thẳng ở @fig:mbr-push-against-the-salt đi qua số không tại áp suất thẩm thấu, chứ không phải tại gốc. Tất cả sự khác nhau giữa một cái màng và một cái lọc nằm ở đó. Nước giếng ít muối có áp suất thẩm thấu nhỏ, và đường của nó bắt đầu xa về bên trái.
+Đường thẳng ở @fig:mbr-push-against-the-salt cắt mức 0 ở áp suất thẩm thấu, chứ không phải ở gốc toạ độ. Tất cả sự khác nhau giữa một cái màng và một cái lọc nằm ở đó. Nước giếng ít muối có áp suất thẩm thấu nhỏ, và đường của nó bắt đầu xa về bên trái.
 
 ## Hoà tan, đi, rời khỏi {#sec:mbr-dissolve-and-walk}
 
@@ -74,7 +74,7 @@ Một cái màng có $A$ = 1,0 L/(m² h bar) và $B$ = 0,050 L/(m² h). Đó là
 | nước, L/(m² h) | 4 | 14 | 29 | 34 |
 | muối, g/L | 0,44 | 0,13 | 0,060 | 0,051 |
 
-*Nó nói gì?* Từ 30 lên 60 bar, áp suất tăng gấp đôi còn nước tăng 8,5 lần. Chỉ phần vượt quá 26 bar mới được tính.
+*Nó nói gì?* Từ 30 lên 60 bar, áp suất tăng gấp đôi còn nước tăng 8,5 lần. Chỉ phần vượt quá 26 bar mới có tác dụng.
 :::
 
 Ở 60 bar, màng giữ lại 99,85 phần trăm muối. Các nhà máy thật dùng nước biển chạy ở khoảng 40 đến 82 bar, còn các nhà máy dùng nước ít muối hơn chạy ở 2 đến 17 bar [@wikipediareverseosmosis2026].
@@ -103,7 +103,7 @@ Như vậy đỡ được bao nhiêu? Hãy lấy một nửa lượng nước. �
 Công cho một mét khối nước ngọt theo phần nước biển được lấy. Tính khi bơm không mất mát gì. Đường thấp nhất là công tối thiểu.
 :::
 
-Hai đường trên ở @fig:mbr-price-against-recovery cho biết vì sao các nhà máy dừng ở gần một nửa. Lấy ít hơn thì phải làm sạch và ép rất nhiều nước biển mà chẳng được bao nhiêu. Lấy nhiều hơn thì những giọt cuối đòi một áp suất khổng lồ. Và một nhà máy thật với 3 kWh còn phải trả cho dòng chảy vượt trên cân bằng, cho bơm, cho việc làm sạch nước biển và cho quãng đường đến thị trấn. Trong một nghiên cứu truy cập mở, khâu có màng cần chưa đến 3 kWh, còn cả nhà máy thì cần nhiều hơn [@aumesquet2022].
+Hai đường trên ở @fig:mbr-price-against-recovery cho biết vì sao các nhà máy dừng ở gần một nửa. Lấy ít hơn thì phải làm sạch và ép rất nhiều nước biển mà chẳng được bao nhiêu. Lấy nhiều hơn thì những giọt cuối đòi một áp suất khổng lồ. Và một nhà máy thật với 3 kWh còn phải trả cho phần ép vượt quá mức cân bằng để nước chảy, cho bơm, cho việc làm sạch nước biển và cho quãng đường đến thị trấn. Trong một nghiên cứu truy cập mở, khâu có màng cần chưa đến 3 kWh, còn cả nhà máy thì cần nhiều hơn [@aumesquet2022].
 
 ::: check chk:push-against-the-salt
 1. Nước của một cái giếng có $\Pi$ = 3 bar. Bạn ép 10 bar, rồi ép 17 bar. Lượng nước thu được gấp mấy lần?

@@ -54,7 +54,7 @@ Hãy dùng @fig:scd-water-that-stays. Ở độ ẩm tương đối 30, 50, 65, 
 Phải lấy 100 kg nước ra khỏi một chất rắn ướt. Hãy tính nhiệt theo megajun và theo kilôoát giờ cho các cách sau. Dùng các con số của chương này.
 
 - *(a)* máy sấy của @ex:scd-heat-account
-- *(b)* cũng máy sấy ấy, có dùng lại không khí, 3,3 MJ cho mỗi kilôgam
+- *(b)* vẫn máy sấy ấy, nhưng dùng lại không khí, 3,3 MJ cho mỗi kilôgam
 - *(c)* năm nồi thành một hàng, nếu nước có thể đến đó
 - *(d)* Một máy ép ở 5 bar cần bao nhiêu công cho việc này?
 :::
@@ -125,7 +125,7 @@ Một nhà máy nhận 100 kg sợi khô cùng với 150 kg nước. Phải đư
 | huyền phù G, thời gian, phút | 40 | 35 | 30 | 26 |
 
 - *(a)* Huyền phù nào theo đúng @eq:scd-filtration với $r_\mathrm{c}$ không đổi?
-- *(b)* Với huyền phù kia, trở lực đi theo $\Delta p^{\,n}$. Hãy tìm $n$.
+- *(b)* Với huyền phù kia, trở lực tỉ lệ với $\Delta p^{\,n}$. Hãy tìm $n$.
 - *(c)* Nếu $n = 1$ thì người mua một cái bơm mạnh hơn được gì?
 - *(d)* Hãy nêu hai điều giúp được huyền phù G nhiều hơn là áp suất.
 :::
@@ -155,9 +155,9 @@ Một bộ lọc cần $t = aV^2 + bV$ cho thể tích $V$, rồi cần một l�
 ::: exercise exr:scd-half-lives-of-a-towel {level=3 kind=derivation}
 Trong mô hình của @thm:scd-drying-time, phần sau của một lần sấy là một hàm mũ. Vậy nó có một thời gian giảm một nửa.
 
-- *(a)* Chứng minh rằng chỗ nước ở trên $X^*$ giảm một nửa trong thời gian $t_{1/2} = \ln 2\; m_\mathrm{s}(X_\mathrm{c} - X^*)/(A\,w_0)$.
+- *(a)* Chứng minh rằng phần nước vượt quá $X^*$ giảm một nửa trong thời gian $t_{1/2} = \ln 2\; m_\mathrm{s}(X_\mathrm{c} - X^*)/(A\,w_0)$.
 - *(b)* Tính thời gian ấy cho cái khay của @ex:scd-dryer. Từ 0,15 xuống 0,05 thì cần bao nhiêu lần như thế?
-- *(c)* Thử mô hình trên bảng của @exr:scd-read-the-bend. Lấy $X^* = 0{,}05$, và vẽ logarit của chỗ nước ở trên mức ấy theo thời gian. Bạn thấy gì trước 3 h, và gì sau đó?
+- *(c)* Thử mô hình trên bảng của @exr:scd-read-the-bend. Lấy $X^* = 0{,}05$, và vẽ logarit của phần nước vượt quá mức ấy theo thời gian. Bạn thấy gì trước 3 h, và gì sau đó?
 - *(d)* Nếu bạn lấy nhầm $X^* = 0{,}055$ thì đồ thị trông ra sao?
 :::
 

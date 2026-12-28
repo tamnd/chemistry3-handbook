@@ -55,7 +55,7 @@ Với mỗi loại, hãy nói vì sao trong vài chữ. (Hai trong số các ch�
 
 ::: exercise exr:tac-three-areas {level=2 kind=data views=true}
 ::: figure fig:tac-problem-spectrum {fig=m1-11-problem-read-a-spectrum width=1}
-Các vạch methyl (metyl) của một polypropylene do chúng tôi bịa ra. Các con số là diện tích, theo một đơn vị tuỳ ý.
+Các vạch methyl (metyl) của một polypropylene do chúng tôi đặt ra. Các con số là diện tích, theo một đơn vị tuỳ ý.
 :::
 
 1. Đổi ba diện tích thành các phần.
@@ -104,7 +104,7 @@ Hãy nhìn @fig:tac-two-places. Mạch đưa từ bên này sang bên kia, nên 
 :::
 
 ::: exercise exr:tac-chains-per-metal {level=2 kind=computation}
-**Hãy đếm các mạch.** Các con số ở đây là bịa ra. Cuối cùng có 2000 kg polypropylene cho mỗi mol kim loại. Khối lượng mol trung bình số là 100 kg/mol.
+**Hãy đếm các mạch.** Các con số ở đây do chúng tôi đặt ra. Cuối cùng có 2000 kg polypropylene cho mỗi mol kim loại. Khối lượng mol trung bình số là 100 kg/mol.
 
 1. Có bao nhiêu mol mạch cho một mol kim loại?
 2. Điều này cho bạn biết gì về một nguyên tử kim loại?
@@ -135,7 +135,7 @@ Hãy viết $x$ thay cho $\sigma(1-\sigma)$.
 :::
 
 ::: exercise exr:tac-two-sites {level=3 kind=data}
-Một chất xúc tác rắn có hai loại tâm. Cả hai đều là bịa ra.
+Một chất xúc tác rắn có hai loại tâm. Cả hai đều do chúng tôi đặt ra.
 
 1. Một loại làm ra những mạch có khối lượng mol trung bình số 20 000 g/mol, loại kia 200 000 g/mol. Mỗi loại tự nó có độ đa phân tán 2. Mỗi loại làm ra một nửa khối lượng. Hãy tìm độ đa phân tán của hỗn hợp.
 2. Một chất xúc tác khác: chín phần mười các đơn vị đến từ những tâm có $\sigma = 0{,}99$ và một phần mười đến từ những tâm tung đồng xu. Hãy tìm $mm$, $mr$ và $rr$ của hỗn hợp.
