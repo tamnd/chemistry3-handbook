@@ -37,7 +37,7 @@ This is the first hard point of the chapter, so say it once in your own words. A
 ## From a tooth to a length {#sec:rgd-tooth-to-length}
 
 For two atoms the moment of inertia is $m_\mathrm{r}R^2$, with the reduced mass $m_\mathrm{r} = m_1m_2/(m_1+m_2)$ (@eq:vib-inertia). Put this into @eq:rgd-constant and take atomic mass units, picometres and cm⁻¹. All the constants together make one number:
-$$ R^2 = \frac{168{,}576}{m_\mathrm{r}\,\tilde B}. $$ {#eq:rgd-length}
+$$ R^2 = \frac{\qty{168576}{}}{m_\mathrm{r}\,\tilde B}. $$ {#eq:rgd-length}
 
 ::: example ex:rgd-co-length (The bond of carbon monoxide)
 The first line of $\ce{^{12}C^{16}O}$ stands at 115,271.202 MHz [@jplco2026]. How long is the bond?
@@ -45,7 +45,7 @@ The first line of $\ce{^{12}C^{16}O}$ stands at 115,271.202 MHz [@jplco2026]. Ho
 A guess first. The sum of the radii of two small atoms is between 100 and 150 pm.
 
 The sum. Divide the frequency by $c$ = 29,979.2458 MHz cm. The line is at 3.845033 cm⁻¹, so $\tilde B$ = 1.922517 cm⁻¹. The masses are 12 and 15.994915 u, and $m_\mathrm{r}$ = 6.856209 u. Then
-$$ R^2 = \frac{168{,}576}{\qty{6.856209}{} \times \qty{1.922517}{}} = \qty{12789}{}, \qquad R = \qty{113.09}{}\ \mathrm{pm}. $$
+$$ R^2 = \frac{\qty{168576}{}}{\qty{6.856209}{} \times \qty{1.922517}{}} = \qty{12789}{}, \qquad R = \qty{113.09}{}\ \mathrm{pm}. $$
 
 *What this means:* one line and two masses give the length with five digits. A line that is wrong by one part in a million would change $R$ by half a part in a million. The masses are as good as the line. What limits us is the model, and not the machine.
 :::

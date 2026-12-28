@@ -1,7 +1,7 @@
 ---
 title: Một chiếc lược gồm các vạch
 source: content/P5-molecular-spectroscopy/03-the-spinning-stick/01-a-comb-of-lines.md
-source_hash: 68e78c23
+source_hash: 57c7f805
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bên trái, phân tử ở bốn cách quay đầu tiên. Ở giữa, các mức
 ## Từ một cái răng đến một độ dài {#sec:rgd-tooth-to-length}
 
 Với hai nguyên tử, moment quán tính là $m_\mathrm{r}R^2$, trong đó khối lượng rút gọn là $m_\mathrm{r} = m_1m_2/(m_1+m_2)$ (@eq:vib-inertia). Hãy đưa nó vào @eq:rgd-constant, và dùng đơn vị khối lượng nguyên tử, picômét và cm⁻¹. Mọi hằng số gộp lại thành một con số:
-$$ R^2 = \frac{168{,}576}{m_\mathrm{r}\,\tilde B}. $$ {#eq:rgd-length}
+$$ R^2 = \frac{\qty{168576}{}}{m_\mathrm{r}\,\tilde B}. $$ {#eq:rgd-length}
 
 ::: example ex:rgd-co-length (Liên kết của carbon monoxide)
 Vạch đầu tiên của $\ce{^{12}C^{16}O}$ đứng ở 115 271,202 MHz [@jplco2026]. Liên kết dài bao nhiêu?
@@ -49,7 +49,7 @@ Vạch đầu tiên của $\ce{^{12}C^{16}O}$ đứng ở 115 271,202 MHz [@jplc
 Trước hết là ước đoán. Tổng bán kính của hai nguyên tử nhỏ nằm giữa 100 và 150 pm.
 
 Phép tính. Chia tần số cho $c$ = 29 979,2458 MHz cm. Vạch nằm ở 3,845033 cm⁻¹, nên $\tilde B$ = 1,922517 cm⁻¹. Hai khối lượng là 12 và 15,994915 u, và $m_\mathrm{r}$ = 6,856209 u. Khi ấy
-$$ R^2 = \frac{168{,}576}{\qty{6.856209}{} \times \qty{1.922517}{}} = \qty{12789}{}, \qquad R = \qty{113.09}{}\ \mathrm{pm}. $$
+$$ R^2 = \frac{\qty{168576}{}}{\qty{6.856209}{} \times \qty{1.922517}{}} = \qty{12789}{}, \qquad R = \qty{113.09}{}\ \mathrm{pm}. $$
 
 *Điều này nghĩa là:* một vạch và hai khối lượng cho độ dài với năm chữ số. Nếu vạch sai một phần triệu thì $R$ chỉ đổi nửa phần triệu. Các khối lượng cũng tốt như vạch. Cái giới hạn chúng ta là mô hình, chứ không phải máy.
 :::
