@@ -11,6 +11,14 @@
 
 `python3 -I fetch.py DIR` gets the two papers and looks for each number of the two tables in them. The numbers from the figure cannot be checked in this way. The second reader of the chapter, a program and no person, read them again from the same figure and found the same values within these limits. The straight line through our gamma values of the crude oil falls by 12.05 mg/kg a day, and the line that the authors print in the figure falls by 12.06.
 
+`SHA256SUMS` has the checksums of the two papers as they came on 2026-12-28. All 46 numbers of the two tables were in them on this day. The first is a web page, so its checksum can change while the paper stays the same.
+
+## Uncertainty
+
+- `two-oils.csv` gives the standard deviation of three tubes beside each value. For the peroxide value it is large, up to 22.5 meq/kg at 61.56, so most steps from one day to the next are smaller than it.
+- `tocopherol.csv` is read from a graph, to about 5 mg/kg for the crude oil and 0.3 mg/kg for the refined one. Only the values of day 0 are printed.
+- `walnut.csv` has the slopes of straight lines. The paper gives no error for a slope, only the correlation coefficient of each line, which is not in the file.
+
 ## What to know before you use them
 
 The cottonseed oils stood in capped tubes of 50 mL with 31 g of oil in each. The walnut oil stood in open dishes, 10 g in a dish of 80 mm. So the second one had far more air for each gram.
