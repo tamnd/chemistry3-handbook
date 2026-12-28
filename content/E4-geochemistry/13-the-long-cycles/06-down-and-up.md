@@ -68,6 +68,6 @@ These are the results of our program.
 
 **What it does not show.** Two ranges by two authors are not the same kind of thing. One may give the lowest and the highest value that he can defend, and another one two values that somebody once published. When you add three lowest values, you suppose that all three authors are wrong in the same direction. This is possible, and it is not likely. So the true sum is probably nearer to the middle than your bar shows, but nobody can tell you how much nearer.
 
-**Change one thing.** Take only the value of @aiuppa2019 for the volcanoes, $38.7\pm2.9$ million tonnes of carbon dioxide, instead of the second row. Which of the sentences change their answer?
+**Change one thing.** Instead of the second row take only the count of the 91 strongest volcanoes, $38.7\pm2.9$ million tonnes of carbon dioxide [@aiuppa2019]. Which of the sentences change their answer?
 
 Only D. The volcanoes have 9.8 to 11.4 million tonnes of carbon now. At the worst end they are $11.4/(11.4+8+4.0)$, which is 49 percent. So D holds, by a hair. A still fails at one end, because the other three ranges are wide enough.
