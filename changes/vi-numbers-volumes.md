@@ -1,1 +1,1 @@
-- Fixed: In Vietnamese, 89 moving figures write the numbers in their pictures with a decimal comma.
+- Fixed: In Vietnamese, 88 moving figures write the numbers in their pictures with a decimal comma.
