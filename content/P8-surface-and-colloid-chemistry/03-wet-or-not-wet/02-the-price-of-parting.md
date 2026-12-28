@@ -58,7 +58,7 @@ A dry glass on a table, a wet one, and what the ring of water between them looks
 
 Lift a wet glass from a smooth table, and the table holds it for a moment. It would be wrong to say that you pay $W_\mathrm{a}$ for the whole bottom of the glass. You do not lift the water off. It stays on both sides and is torn in the middle. So the price is that of the water itself, $2\gamma$ at most.
 
-And even this is not the force that you feel. A few square centimetres times 0.144 J/m² are about a ten thousandth of a joule. That is little work. But it is spread over a very short way. *A small work on a short way is a large force.* The way is the thickness of the film of water.
+And even this is not the force that you feel. A few square centimetres times 0.144 J/m² are about a ten thousandth of a joule. That is little work. But it is spread over a short way. *A small work on a short way is a large force.* The way is the thickness of the film of water.
 
 Look at the edge of the film in @fig:wtn-wet-sticks-dry-does-not. Between two plates that are wetted, the surface of the water is hollow. It is a half tunnel with the width $d$ of the gap. Behind a hollow surface the pressure is lower, and here it is lower by $2\gamma/d$. So the air outside presses the plates together.
 

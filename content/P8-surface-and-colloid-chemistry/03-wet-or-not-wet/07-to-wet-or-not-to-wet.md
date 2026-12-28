@@ -57,7 +57,7 @@ The threads of a jacket have a coat with 110°. The gaps between them are as wid
 
 *As a height of water.* $2.5\times10^{3}/(998\times9.81) = \qty{0.25}{m}$.
 
-*Look back.* A thin tent holds rain off, but where you press your elbow on it, it lets water in. With holes of 1 µm it would be 5 m of water. This is how the finest rain clothes work: they have a film with very small holes.
+*Look back.* A thin tent holds rain off, but where you press your elbow on it, it lets water in. With holes of 1 µm it would be 5 m of water. This is how the finest rain clothes work: they have a film with holes that are far smaller than a gap in cloth.
 :::
 
 This also tells you why old rain clothes leak. The coat is rubbed off or covered with skin fat and dust. Washing-up liquid that was not rinsed out does the same. The angle falls below 90°, the minus sign turns over, and the holes that kept the water out now *pull* it in.

@@ -28,7 +28,7 @@ Read this first. The lab uses a teaspoon of tap water. The dangers are a squirt,
 - **Eyes:** both wear safety glasses while the syringe is in use, because a hard push makes it squirt. It points down at the floor of the drop. Nobody bends over it.
 - **The syringe:** it is new and never had a needle. A small cap on its tip goes into the bin at once, because a small child can choke on it. Write "lab" on the syringe. It never goes back to food or medicine.
 - **The phone:** it lies on two books, an arm's length from the cup of water, and it is not plugged in. A cable and water must stay apart.
-- **The lamp:** only a cool LED lamp. It stands at least a hand's width from the white sheet and from every paper, and an arm's length from the cup of water.
+- **The light:** daylight from a window, without direct Sun on the table. No lamp stands behind the sheet, because a lamp near paper and water is a danger that the lab does not need.
 - **The cup under the drop:** it is of plastic, not of glass, because it stands upside down and may fall.
 - **The leaf:** it is lab material as soon as it lies on the table. Nobody eats it, and it does not go back to the rest of the cabbage.
 - **Drink:** write "lab, do not drink" on the cup of water before the water goes in.
@@ -37,7 +37,7 @@ Read this first. The lab uses a teaspoon of tap water. The dangers are a squirt,
 
 :::
 
-**On the table.** A new plastic syringe of 5 mL. A cup with a teaspoon of tap water. The five floors: a flat plastic dish turned over, a clear plastic cup turned over, a strip of baking paper, a strip of writing paper, and a flat piece of the outer side of a cabbage leaf. A ruler. A phone with a camera, two books, a cool LED lamp or a window, a sheet of white paper as a background, a dry cloth.
+**On the table.** A new plastic syringe of 5 mL. A cup with a teaspoon of tap water. The five floors: a flat plastic dish turned over, a clear plastic cup turned over, a strip of baking paper, a strip of writing paper, and a flat piece of the outer side of a cabbage leaf. A ruler. A phone with a camera, two books, a sheet of white paper as a background, a dry cloth.
 
 1. Wash the dish and the cup with water and let them dry. Do not touch the places where the drops will lie. Do not wipe the leaf.
 2. Put the first floor on the table near its edge. Stand the white sheet behind it. Lay the phone on the books, on its long side, so that the lens is at the height of the floor. It should look along the floor and not down on it.
@@ -79,7 +79,7 @@ We print no angle for your dish, your cup or your papers, because we have no mea
 ## What decides the result {#sec:wtn-what-decides}
 
 - **The height of the lens.** If the phone looks down on the drop, the front of the foot hides the edge, and the drop seems flatter or rounder than it is. Look for the mirror image of the drop in a shiny floor. The rim is where drop and mirror image meet.
-- **The foot of a round drop.** Above 90° the foot is narrower than the drop. It lies in the shadow. A cool LED lamp behind the white sheet, a hand's width away, helps.
+- **The foot of a round drop.** Above 90° the foot is narrower than the drop. It lies in the shadow. Turn the table so that the white sheet stands between the drop and the window. The bright sheet behind it helps.
 - **Dirt.** One touch of a finger changes the outermost molecules, and the drop sees nothing else.
 - **The way the drop came.** A drop that has just run out shows the large angle, and a drop that dries shows a smaller one (@def:wtn-hysteresis).
 

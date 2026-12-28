@@ -94,7 +94,7 @@ The place of the greasy plate is the least certain one. The angle depends on how
 
 (b) By 13 %.
 
-(c) A wall that is not quite clean, so that the cosine is below one. The water would also stand too low if the wall above it was dry and greasy. We do not know what it was.
+(c) A wall that is not clean everywhere, so that the cosine is below one. The water would also stand too low if the wall above it was dry and greasy. We do not know what it was.
 
 *Look back.* It is a number with one digit, from 1804, and it is right to a seventh.
 :::
@@ -188,7 +188,7 @@ Draw the old and the new surface of the water near the rim as two parallel lines
 
 (d) The step is along the floor. A force that stands at a right angle to the step does no work.
 
-*Look back.* We have left out that the rest of the surface must shift a little, because the volume stays the same. For a very small step of a large drop this costs a pressure times a volume that is zero in the first order.
+*Look back.* We have left out that the rest of the surface must shift a little, because the volume stays the same. For a small enough step of a large drop this costs a pressure times a volume that is zero in the first order.
 :::
 
 ::: hint exr:wtn-two-widths

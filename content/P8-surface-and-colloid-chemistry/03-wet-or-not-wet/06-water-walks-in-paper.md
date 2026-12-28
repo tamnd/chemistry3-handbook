@@ -57,7 +57,7 @@ The law gets the main thing right. The front takes minutes for what it did in se
 
 Why? We can name suspects. Water evaporates from the wet strip on its whole length. The strip hangs, so the weight pulls a little. The fibres drink and swell, and this makes the gaps narrower. The authors tried the simple law and a law with evaporation, and neither of the two hit the points. Only a longer computation did better [@patari2020].
 
-And one more number is of interest. Put the first minute into @eq:wtn-washburn and ask for the radius. You get half a micrometre. The gaps that you see between fibres in a microscope are much wider. This is what the winding costs. A real way is longer than it looks, it goes through narrow places and wide ones, and the narrow places set the speed. So the $r$ that you get from a strip is a number of the *strip*. It is good for comparing two papers. It is not the width of any gap.
+And one more number is of interest. Put the first minute into @eq:wtn-washburn and ask for the radius. You get half a micrometre. The gaps that you see between fibres in a microscope are much wider. This is what the winding costs. A real way is longer than it looks, it goes through narrow places and wide ones, and the narrow places set the speed. So the $r$ that you get from a strip is a number for the *strip*. It is good for comparing two papers. It is not the width of any gap.
 
 ::: figure fig:wtn-check-second-hour {fig=p8-03-check-second-hour width=0.85}
 A strip of another paper. Three points are drawn. Where will the front be after 36 minutes?

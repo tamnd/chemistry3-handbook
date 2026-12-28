@@ -62,7 +62,7 @@ Why does size decide? The weight grows as the cube of the width, and the hold gr
 The largest drop that a vertical wall holds, against the difference of the two cosines. Computed with $k = 1$ for a cap whose angle lies in the middle, for solids with about 80°. The points are three plastics with their own angles, measured in [@saini2026]. The band shows values of $k$ from 0.5 to 1.2.
 :::
 
-There is a fine test of this. On a very smooth piece of silicon with a greasy layer, a drop of 50 mm³ began to glide when the floor was tilted by 8.6°, and a drop of 20 mm³ at 15.1°. A drop of 3 mm³ did not glide at all, not even on a vertical wall [@beitollahpoor2022]. The drop with two and a half times the volume needed only a little more than half of the slope.
+There is a fine test of this. On a smooth piece of silicon with a greasy layer, a drop of 50 mm³ began to glide when the floor was tilted by 8.6°, and a drop of 20 mm³ at 15.1°. A drop of 3 mm³ did not glide at all, not even on a vertical wall [@beitollahpoor2022]. The drop with two and a half times the volume needed only a little more than half of the slope.
 
 And the lotus? A drop of 10 mm³ was pressed on a leaf and lifted off again. The leaf held it with 8 to 18 millionths of a newton at most [@ensikat2011]. That is a tenth to a fifth of the weight of the drop. A leaf that holds so little has nearly the same angle in front and behind. Then the bracket in @eq:wtn-hold is nearly zero, and the hold is nearly zero, too. *Drops run because the difference of the angles is small, and not because the angle is large.*
 
