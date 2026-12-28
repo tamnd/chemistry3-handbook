@@ -13,7 +13,7 @@ cas: [21, 60]
 units: SI
 lean_lib: T3
 thermo: codata
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft
 chapters:
   - 01-what-went-wrong
   - 02-hazard-and-exposure
