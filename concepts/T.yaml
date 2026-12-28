@@ -1298,7 +1298,7 @@
   term:
     en: thermal runaway
     vi: mất kiểm soát nhiệt
-  home: T6/06-runaway
+  home: T6/06-runaway/02-the-race
   prerequisites: [steady-state-multiplicity, overall-heat-transfer-coefficient]
 - id: semenov-number
   term:
@@ -1306,7 +1306,7 @@
     vi: số Semenov
   forms:
     en: [Semenov numbers]
-  home: T6/06-runaway
+  home: T6/06-runaway/03-the-last-steady-point
   prerequisites: [thermal-runaway, activation-energy]
 - id: residence-time-distribution
   term:
