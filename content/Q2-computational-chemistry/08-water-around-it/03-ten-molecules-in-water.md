@@ -90,13 +90,13 @@ For ions the same authors give a mean error of 17 kJ/mol (4 kcal/mol). Why does 
 Seen as a share, it does better. A chloride ion has 340 to 373 kJ/mol, and 17 of that is 5 percent. For acetone 5 percent would be 0.8 kJ/mol, and no smooth model comes that close. The trouble is that the flask does not care about percent. It asks for kilojoules, and 17 of them are a factor of a thousand.
 
 ::: figure fig:sur-ions-are-hard {fig=q2-08-ions-are-hard width=1}
-What a hole that is 5 percent too large does to the computed gain. A chloride ion loses 18 kJ/mol. {{HARDCAP}}
+What a hole that is 5 percent too large does to the computed gain. A chloride ion loses 18 kJ/mol. That is three times the 5.7 kJ/mol of a factor of ten.
 :::
 
 And now put the errors to work, in the most common task of all: how strong is an acid in water? The computer cannot do the step in water directly. It goes around, through the gas, as you did in O3 (@law:sup-solvent-cycle).
 
 ::: figure fig:sur-cycle {fig=q2-08-cycle-of-a-pair-of-charges width=1}
-The way around for methanol as an acid. The upper step makes two charges in empty space. The three steps down go into water. The error of each step stands beside it, and it is the ions that spoil the sum.
+The way around for methanol as an acid. The upper step makes two charges in empty space. The three steps down go into water. The errors of the steps that the model computes stand beside them. The ion spoils the sum.
 :::
 
 ::: example ex:sur-acid-cycle (Methanol gives a proton away)
