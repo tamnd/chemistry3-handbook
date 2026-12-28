@@ -8,7 +8,7 @@ Twelve questions, a sheet of paper and a calculator, about half an hour. Each on
 
 1. Egg white gets hard in hot water. Which bonds of its proteins stay whole, and what is lost? (@def:fld-denaturation)
 2. Where in a folded protein do you find most of the oily side chains, and why? (@sec:fld-inside)
-3. An enzyme makes a reaction a million times faster. How much more product is there at the very end, at equilibrium? (@def:enz-enzyme)
+3. An enzyme makes a reaction a million times faster. How much more product is there when the reaction has come to equilibrium? (@def:enz-enzyme)
 4. A phospholipid lies at the border between oil and water. Which part of it is on which side? (@def:lip-phospholipid)
 
 **From the volumes on organic chemistry**
