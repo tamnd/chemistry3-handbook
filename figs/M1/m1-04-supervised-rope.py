@@ -27,7 +27,7 @@ def rope(c):
     c.polygon([(x0 + 0.02, border + 0.05), (B - 0.2, border + 0.12), (tip[0] - 0.05, border + 0.5), (tip[0] - 0.05, tip[1]), (tip[0] + 0.05, tip[1]), (tip[0] + 0.05, border + 0.5), (B, border + 0.12),
                (x1 - 0.02, border + 0.05), (x1 - 0.02, border - 0.05), (x0 + 0.02, border - 0.05)], fill="white", color="ink", width=0.7, layer=MARK)
     c.segment(tip, (tip[0] - 0.62, tip[1] + 0.02), color="ink", width=2.0, layer=MARK)
-    words(c, 0.35, 6.35, "goggles", pos="right")
+    words(c, 0.35, 6.55, "goggles", pos="right")
     c.segment((1.8, 6.35), (X - 0.98 * S, Y + 3.0 * S), color="muted", width=0.6)
     words(c, 4.72, 1.7, "gloves")
     c.segment((5.1, 1.95), (tip[0] - 0.85, tip[1] - 0.14), color="muted", width=0.6)
