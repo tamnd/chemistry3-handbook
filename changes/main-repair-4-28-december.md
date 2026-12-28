@@ -1,0 +1,1 @@
+- Fixed: The list of materials: the Vietnamese word of the wide plastic dish is no longer the word for every plastic plate, so the labs of I1, P2 and S2 are right again.
