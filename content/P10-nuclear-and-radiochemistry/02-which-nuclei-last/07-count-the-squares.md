@@ -4,7 +4,7 @@ title: Count the Squares
 
 **Not yet tested by a person.** We planned this lab on paper and with a program, and no class has done it. It uses a table and no substance.
 
-::: lab lab:nls-count-the-squares (Count the squares) {kind=data data=P10/nuclides materials=none}
+::: lab lab:nls-count-the-squares (Count the squares) {kind=data data=P10/ground-states materials=none}
 
 *The question.* Do even numbers really make nuclides last? You count, and then you test the rule on nuclides that were picked by chance.
 

@@ -2,7 +2,7 @@
 title: Which Nuclei Last?
 ---
 
-A table of the year 2026 lists 3386 kinds of nuclei. Only 244 of them have never been seen to change. If you put each kind on a map, with its protons upward and its neutrons to the right, the few that last do not lie here and there. They form one narrow band, and the band bends. *What makes the band, and what happens to a nucleus beside it?*
+A table that we read in 2026 lists 3386 kinds of nuclei. Only 244 of them have never been seen to change. If you put each kind on a map, with its protons upward and its neutrons to the right, the few that last do not lie here and there. They form one narrow band, and the band bends. *What makes the band, and what happens to a nucleus beside it?*
 
 ::: figure fig:nls-opening {fig=p10-02-opening-narrow-band width=1}
 All nuclei of the table, one square for each kind [@iaealivechart2026]. The 244 black squares have never been seen to change. The grey ones change by themselves, some in less than a millionth of a second and some in billions of years.

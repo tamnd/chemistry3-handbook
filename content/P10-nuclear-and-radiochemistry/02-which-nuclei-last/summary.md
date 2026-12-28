@@ -27,7 +27,7 @@ The chapter in four pictures: the map with its band, the curve with its top, the
 | :--- | :--- |
 | $Q$ is a difference of masses of atoms | For a positron take off 1.022 MeV |
 | A change needs $Q > 0$ | It is a permission. It does not say when |
-| One stable nuclide for each odd mass number | None for 5, 147 and 151, and none from 209 on |
+| One stable nuclide for each odd mass number | None for 5, 147, 151 and 183, and none from 209 on |
 | A larger $Q$ of an alpha means a shorter time | Single points lie up to a hundred times off the line |
 | An odd number of neutrons means a shorter time | Right in 68 of 100 cases |
 | The push, the wall, the ladders | Models with round balls and invented steps |

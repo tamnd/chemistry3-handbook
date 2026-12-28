@@ -85,7 +85,7 @@ The top is nickel-62. The difference is 0.0042 MeV, one part in two thousand. Th
 
 *Where does the other sentence come from?* Ask another question: which atom has the smallest *mass* for each particle? For iron-56 it is 0.998838 u, for nickel-62 it is 0.998844 u. Now iron-56 wins. It has more protons among its particles, 26 of 56 against 28 of 62, and a hydrogen atom is lighter than a neutron.
 
-*Look back.* There are two questions, "hardest to take apart" and "lightest for each particle", with two answers. An encyclopedia tells the same story [@wikipedianickel622026]. Say which question you mean.
+*Look back.* There are two questions, "hardest to take apart" and "lightest for each particle", with two answers. An encyclopedia tells the same story [@wikipedianickelsixtytwo2026]. Say which question you mean.
 :::
 
 ## Joining and splitting {#sec:nls-join-split}
