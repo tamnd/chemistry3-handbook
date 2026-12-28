@@ -6,7 +6,7 @@ A hundred years ago the kitchens of many towns cooked with a gas made from coal.
 
 ## A gas that is a tool {#sec:rfm-tool}
 
-Think of a box of bricks with only two kinds of bricks. One kind brings a carbon atom with an oxygen atom. The other kind brings two hydrogen atoms. With these two you can build methanol, wax, diesel, and the first stage of many plastics. The box has a name.
+Think of a box of bricks with only two kinds of bricks. One kind brings a carbon atom with an oxygen atom. The other kind brings two hydrogen atoms. With these two a plant builds methanol, wax, diesel, and the first stage of many plastics. Methanol is not the alcohol of drinks. It is a poison that can make a person blind [@njmethanol2016]. The box has a name.
 
 ::: definition def:rfm-synthesis-gas (Synthesis gas) {lean="none: a definition, with nothing to prove"}
 **Synthesis gas** is a mixture of hydrogen and carbon monoxide that is made to build other substances from it. Its *ratio* is the number of moles of hydrogen for one mole of carbon monoxide, $n_{\mathrm{H_2}}/n_{\mathrm{CO}}$.
