@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e3-02-check-where-to-keep from figs/E3/e3-02-scenes.py, function where; fig:sta-check-keep -->
-<metadata id="m3-figure">{"name": "e3-02-check-where-to-keep", "source": "figs/E3/e3-02-scenes.py", "function": "where", "labels": ["fig:sta-check-keep"], "sha256": "80175cc7a2a53db053145756b96e5144d53224fe15ee2b58e99af5321dc1b2da", "kind": "drawing", "alt": "Four places in a row with a letter: A a bread box at 20 degrees, B a fridge at 4 degrees, C a freezer at minus 18 degrees, D a sunny window at 35 degrees. Under them a loaf of bread and a pot of cooked beans."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-check-where-to-keep", "source": "figs/E3/e3-02-scenes.py", "function": "where", "labels": ["fig:sta-check-keep"], "sha256": "029378b395aa80c29737e4bc10855080fb89b89045d9d8a157770e3a5462f27c", "kind": "drawing", "alt": "Four places in a row with a letter: A a bread box at 20 degrees, B a fridge at 4 degrees, C a freezer at minus 18 degrees, D a sunny window at 35 degrees. Under them a loaf of bread and a pot of cooked beans."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
