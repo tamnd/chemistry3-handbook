@@ -1,0 +1,5 @@
+"Two graphs over the same time from 0 to 40 minutes. Above, the temperature in the middle of a can: 40, 62, 88, 104, 113, 117, 119, 104 and 70 degrees. Below, bars for the worth of each five minutes at 121 degrees. Only the bars at 20, 25 and 30 minutes are large, and the one at 30 minutes is the largest. Invented data.": "Hai đồ thị trên cùng một khoảng thời gian từ 0 đến 40 phút. Ở trên, nhiệt độ ở chính giữa một cái lon: 40, 62, 88, 104, 113, 117, 119, 104 và 70 độ. Ở dưới, các cột cho biết mỗi năm phút đáng bao nhiêu ở 121 độ. Chỉ các cột ở 20, 25 và 30 phút là lớn, và cột ở 30 phút lớn nhất. Số liệu tự nghĩ ra."
+"middle of the can, °C": "chính giữa lon, °C"
+"time in minutes": "thời gian, phút"
+"worth in minutes at 121 °C": "đáng bao nhiêu phút ở 121 °C"
+"invented": "tự nghĩ ra"

@@ -1,0 +1,7 @@
+"D in minutes on a scale with powers of ten against the temperature from 45 to 75 degrees. Five dots for Salmonella fall from 92 to 0.80 minutes and five for Listeria from 96 to 0.90 minutes. A straight line runs through each set.": "D tính bằng phút, trên thang luỹ thừa của mười, theo nhiệt độ từ 45 đến 75 độ. Năm chấm của Salmonella giảm từ 92 xuống 0,80 phút, và năm chấm của Listeria từ 96 xuống 0,90 phút. Mỗi loạt có một đường thẳng đi qua."
+"temperature in °C": "nhiệt độ, °C"
+"$D$ in minutes": "$D$, phút"
+"\\textit{Salmonella}": "\\textit{Salmonella}"
+"\\textit{Listeria}": "\\textit{Listeria}"
+"one $z$ further:": "thêm một $z$:"
+"a tenth of $D$": "$D$ còn một phần mười"

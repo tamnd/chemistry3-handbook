@@ -17,7 +17,7 @@ How much faster a reaction goes than at 4 °C, for three activation energies. Co
 
 *Solution.* The absolute temperatures are 277.15 K and 293.15 K. So
 
-$$ \ln \frac{k_{20}}{k_4} = \frac{E_\mathrm{a}}{R}\left(\frac{1}{277.15} - \frac{1}{293.15}\right) = \frac{E_\mathrm{a}}{R} \times \qty{1.969e-4}{K^{-1}} $$
+$$ \ln \frac{k_{20}}{k_4} = \frac{E_\mathrm{a}}{R}\left(\frac{1}{\qty{277.15}{}} - \frac{1}{\qty{293.15}{}}\right) = \frac{E_\mathrm{a}}{R} \times \qty{1.969e-4}{K^{-1}} $$
 
 For 50 kJ/mol this is $6014 \times 1.969 \times 10^{-4} = 1.18$, and the factor is $e^{1.18} = 3.3$. For 100 kJ/mol it is 2.37, and the factor is 10.7.
 
