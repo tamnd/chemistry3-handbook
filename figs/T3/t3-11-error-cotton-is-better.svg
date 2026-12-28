@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure t3-11-error-cotton-is-better from figs/T3/t3-11-error-cotton-is-better.py, function fig; fig:fpr-wrong-cotton -->
-<metadata id="m3-figure">{"name": "t3-11-error-cotton-is-better", "source": "figs/T3/t3-11-error-cotton-is-better.py", "function": "fig", "labels": ["fig:fpr-wrong-cotton"], "sha256": "063cdf59cb2507fe25eae3412eae0afc096803e03e1de74891df57773a379654", "kind": "graph", "alt": "Straight falling lines on axes in steps of ten. To the right the trips of each bag from 1 to 1000, upwards the kilograms of carbon dioxide equivalent of one month from 1 to 300. A dotted level line at 2.08: thin bags for one trip. The line for paper meets it after 3 trips, the one for woven plastic after 11, the one for cotton after 131."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-error-cotton-is-better", "source": "figs/T3/t3-11-error-cotton-is-better.py", "function": "fig", "labels": ["fig:fpr-wrong-cotton"], "sha256": "d9d8f4090958ff391899a6b98a63a0bba9bf4b9716e7f0a243f908df71148c4a", "kind": "graph", "alt": "Straight falling lines on axes in steps of ten. To the right the trips of each bag from 1 to 1000, upwards the kilograms of carbon dioxide equivalent of one month from 1 to 300. A dotted level line at 2.08: thin bags for one trip. The line for paper meets it after 3 trips, the one for woven plastic after 11, the one for cotton after 131."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -193,28 +193,28 @@
 <use xlink:href="#glyph-0-3" x="207.909" y="206.946"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="158.169" y="157.902"/>
-<use xlink:href="#glyph-0-11" x="160.991" y="157.902"/>
-<use xlink:href="#glyph-0-14" x="165.796" y="157.902"/>
-<use xlink:href="#glyph-0-13" x="168.216" y="157.902"/>
+<use xlink:href="#glyph-0-10" x="166.894" y="157.902"/>
+<use xlink:href="#glyph-0-11" x="169.716" y="157.902"/>
+<use xlink:href="#glyph-0-14" x="174.521" y="157.902"/>
+<use xlink:href="#glyph-0-13" x="176.941" y="157.902"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-19" x="175.29" y="157.902"/>
-<use xlink:href="#glyph-0-17" x="179.692" y="157.902"/>
-<use xlink:href="#glyph-0-3" x="183.774" y="157.902"/>
-<use xlink:href="#glyph-0-16" x="188.239" y="157.902"/>
-<use xlink:href="#glyph-0-20" x="191.722" y="157.902"/>
+<use xlink:href="#glyph-0-19" x="184.014" y="157.902"/>
+<use xlink:href="#glyph-0-17" x="188.417" y="157.902"/>
+<use xlink:href="#glyph-0-3" x="192.499" y="157.902"/>
+<use xlink:href="#glyph-0-16" x="196.964" y="157.902"/>
+<use xlink:href="#glyph-0-20" x="200.447" y="157.902"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="195.92" y="157.902"/>
-<use xlink:href="#glyph-0-13" x="200.421" y="157.902"/>
-<use xlink:href="#glyph-0-6" x="205.262" y="157.902"/>
+<use xlink:href="#glyph-0-8" x="204.645" y="157.902"/>
+<use xlink:href="#glyph-0-13" x="209.146" y="157.902"/>
+<use xlink:href="#glyph-0-6" x="213.986" y="157.902"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="211.486" y="157.902"/>
-<use xlink:href="#glyph-0-9" x="214.309" y="157.902"/>
-<use xlink:href="#glyph-0-14" x="217.631" y="157.902"/>
-<use xlink:href="#glyph-0-15" x="220.051" y="157.902"/>
+<use xlink:href="#glyph-0-10" x="220.211" y="157.902"/>
+<use xlink:href="#glyph-0-9" x="223.033" y="157.902"/>
+<use xlink:href="#glyph-0-14" x="226.356" y="157.902"/>
+<use xlink:href="#glyph-0-15" x="228.776" y="157.902"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-21" x="92.431" y="141.046"/>

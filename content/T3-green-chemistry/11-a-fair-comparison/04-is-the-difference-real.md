@@ -38,7 +38,7 @@ In many comparisons the same cloud lies over both numbers. Both cups are washed 
 Each point is one pair of draws, with the middle of B at 1.1 times the middle of A. Above the line B is larger. Left, the two have nothing in common. Right, four fifths of the variance is shared. A few points of the left graph lie outside the frame.
 :::
 
-On the left the points fill a round cloud. On the right they lie along the line. Neither account has become any better, and each number alone is as unsure as before. But the *difference* is surer. B is now larger in 69 of 100 pairs, and not in 59.
+On the left the points fill a round cloud. On the right they lie along the line. Neither account has become any better, and each number by itself is as unsure as before. But the *difference* is surer. B is now larger in 69 of 100 pairs, and not in 59.
 
 This works in the other direction too. Take the number for A from one report and the number for B from another. Then nothing is shared, neither the table, nor the year, nor the line. The difference is worse than in any of the two reports. So compare inside one account when you can.
 

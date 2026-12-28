@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t3-11-opening-one-bag-against-a-stack from figs/T3/t3-11-opening-one-bag-against-a-stack.py, function fig; fig:fpr-opening -->
-<metadata id="m3-figure">{"name": "t3-11-opening-one-bag-against-a-stack", "source": "figs/T3/t3-11-opening-one-bag-against-a-stack.py", "function": "fig", "labels": ["fig:fpr-opening"], "sha256": "1f757ee2e77f41f94f1b8d9f56120103f79e79f7db65626c288f9678601be685", "kind": "drawing", "alt": "A balance that stands level. On the left pan lies one large cotton bag, 183 grams. On the right pan lie 22 small thin plastic bags in three rows and a piece of one more, 8.12 grams each. Both sides weigh the same."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-opening-one-bag-against-a-stack", "source": "figs/T3/t3-11-opening-one-bag-against-a-stack.py", "function": "fig", "labels": ["fig:fpr-opening"], "sha256": "40bcd1edc3308fcbfca043ab6eba3704e8a54e20060177bcf9eea60be7c0cab6", "kind": "drawing", "alt": "A balance that stands level. On the left pan lies one large cotton bag, 183 grams. On the right pan lie 22 small thin plastic bags in three rows and a piece of one more, 8.12 grams each. Both sides weigh the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

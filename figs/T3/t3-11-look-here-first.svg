@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t3-11-look-here-first from figs/T3/t3-11-look-here-first.py, function fig; fig:fpr-look-here -->
-<metadata id="m3-figure">{"name": "t3-11-look-here-first", "source": "figs/T3/t3-11-look-here-first.py", "function": "fig", "labels": ["fig:fpr-look-here"], "sha256": "3d912cb99c8c347935762b94b8ff0cb9efdba4528d765e1628bc7d07fde80044", "kind": "drawing", "alt": "At the top one box: one job. Two arrows go to: a thing for one use, and a thing that lasts. Both lead to a box in the middle: after how many uses do they tie? Under it three boxes that can move the answer: who carries what is shared? Is the difference real? Who drew the line?"}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-look-here-first", "source": "figs/T3/t3-11-look-here-first.py", "function": "fig", "labels": ["fig:fpr-look-here"], "sha256": "af2d0e3f01c306d2f99c7aedb8714bc950eb13cd24c10e916c10a79d7af4afeb", "kind": "drawing", "alt": "At the top one box: one job. Two arrows go to: a thing for one use, and a thing that lasts. Both lead to a box in the middle: after how many uses do they tie? Under it three boxes that can move the answer: who carries what is shared? Is the difference real? Who drew the line?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

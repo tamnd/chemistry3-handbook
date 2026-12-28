@@ -20,7 +20,7 @@ So far you were the reader who stands at the doors. In this section you go throu
 | washing or filling, and the way to the shop | 0.025 | 0.005 | 0.005 |
 | its end | 0.008 | 0.020 | 0.003 |
 
-The bottle is used 20 times. So its first row already holds a twentieth of its making. The board mill that makes the board for the carton also sells pulp to others. Here it carries everything alone.
+The bottle is used 20 times. So its first row already holds a twentieth of its making. The board mill that makes the board for the carton also sells pulp to others. Here the carton carries the whole burden of the mill.
 
 **Safety.** You need no bottle and no can for this. Stay at the table with the pencil.
 

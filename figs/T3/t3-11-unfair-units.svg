@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t3-11-unfair-units from figs/T3/t3-11-unfair-units.py, function fig; fig:fpr-unfair -->
-<metadata id="m3-figure">{"name": "t3-11-unfair-units", "source": "figs/T3/t3-11-unfair-units.py", "function": "fig", "labels": ["fig:fpr-unfair"], "sha256": "80af5fb88d30620f41f82baa6d9b00d1cd086e336dc72935e4be1a15d1a23730", "kind": "drawing", "alt": "Four boxes with a small red cross each. One bag against one bag: count the things that go in. One kilogram against one kilogram, 123 thin bags against 5 and a half cotton bags: count the bags that one needs. Making one bag against one trip: divide by the trips. An open cup against a cup with a lid: say if the lid is needed."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-unfair-units", "source": "figs/T3/t3-11-unfair-units.py", "function": "fig", "labels": ["fig:fpr-unfair"], "sha256": "a5a4b6bc42da420e246f919dbd663fde9e0c14120f7decfb6c17315b27b932ac", "kind": "drawing", "alt": "Four boxes with a small red cross each. One bag against one bag: count the things that go in. One kilogram against one kilogram, 123 thin bags against 5 and a half cotton bags: count the bags that one needs. Making one bag against one trip: divide by the trips. An open cup against a cup with a lid: say if the lid is needed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

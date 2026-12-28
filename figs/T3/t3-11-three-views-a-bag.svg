@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure t3-11-three-views-a-bag from figs/T3/t3-11-three-views-a-bag.py, function fig; fig:fpr-three-views -->
-<metadata id="m3-figure">{"name": "t3-11-three-views-a-bag", "source": "figs/T3/t3-11-three-views-a-bag.py", "function": "fig", "labels": ["fig:fpr-three-views"], "sha256": "10fecd00d4db6a342e74e2199e344698e5cbc56761b551e4c7b00ca0a83b3d70", "kind": "three-views", "alt": "Three boxes. You see: a cotton bag with 11 things in it, 183 grams. The particles: long chains side by side, joined by dotted lines, thousands of glucose rings in each chain. The symbols: a curve that falls with the number of trips, from 2 kilograms for 3 trips to 0.15 kilograms for 40 trips, and below it the thin bag with 0.025 kilograms for one trip."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-three-views-a-bag", "source": "figs/T3/t3-11-three-views-a-bag.py", "function": "fig", "labels": ["fig:fpr-three-views"], "sha256": "2247d5358d5bed45c0fa100883569572a5e2322c6e6f7c5717357e54ce23cae7", "kind": "three-views", "alt": "Three boxes. You see: a cotton bag with 11 things in it, 183 grams. The particles: long chains side by side, joined by dotted lines, thousands of glucose rings in each chain. The symbols: a curve that falls with the number of trips, from 2 kilograms for 3 trips to 0.15 kilograms for 40 trips, and below it the thin bag with 0.025 kilograms for one trip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

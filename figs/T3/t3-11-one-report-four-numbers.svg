@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.45pt" height="190.87pt" viewBox="0 0 370.45 190.87">
 <!-- figure t3-11-one-report-four-numbers from figs/T3/t3-11-one-report-four-numbers.py, function fig; fig:fpr-four -->
-<metadata id="m3-figure">{"name": "t3-11-one-report-four-numbers", "source": "figs/T3/t3-11-one-report-four-numbers.py", "function": "fig", "labels": ["fig:fpr-four"], "sha256": "8f1440dea7446416566faf89ce92cb6c92559872ceb76373a5f0f634b0f4d426", "kind": "graph", "alt": "Four lying bars with the uses of a cotton bag until the tie. If each thin bag makes one trip: 131 uses, 2.5 years. If 40.3 of 100 thin bags line a bin: 173 uses, 3.3 years. If each thin bag lines a bin: 327 uses, 6.3 years. If each thin bag makes three trips: 393 uses, 7.6 years."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-one-report-four-numbers", "source": "figs/T3/t3-11-one-report-four-numbers.py", "function": "fig", "labels": ["fig:fpr-four"], "sha256": "f580920a6c586778d83ea41b0b6db78a7be6ee64cb5bdfea9bd4b9163563f264", "kind": "graph", "alt": "Four lying bars with the uses of a cotton bag until the tie. If each thin bag makes one trip: 131 uses, 2.5 years. If 40.3 of 100 thin bags line a bin: 173 uses, 3.3 years. If each thin bag lines a bin: 327 uses, 6.3 years. If each thin bag makes three trips: 393 uses, 7.6 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

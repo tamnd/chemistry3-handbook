@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure t3-11-bags-for-a-month from figs/T3/t3-11-bags-for-a-month.py, function fig; fig:fpr-month -->
-<metadata id="m3-figure">{"name": "t3-11-bags-for-a-month", "source": "figs/T3/t3-11-bags-for-a-month.py", "function": "fig", "labels": ["fig:fpr-month"], "sha256": "46f3f1bcb9564ce915d4e1e872abbc384656e227558d7fe18daea7e2dcbe14bb", "kind": "graph", "alt": "Five lying bars for the mass of the bags of one month: thin plastic 0.67 kilograms, 82 bags. Paper 3.59 kilograms, 65 bags. Thick plastic 2.12 kilograms, 61 bags. Woven plastic 7.66 kilograms, 66 bags. Cotton 8.35 kilograms, 46 bags."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-bags-for-a-month", "source": "figs/T3/t3-11-bags-for-a-month.py", "function": "fig", "labels": ["fig:fpr-month"], "sha256": "5fa6e29bbc7e0f964e248921c76e17d79f080e96e751619ce4b69181f782c3c0", "kind": "graph", "alt": "Five lying bars for the mass of the bags of one month: thin plastic 0.67 kilograms, 82 bags. Paper 3.59 kilograms, 65 bags. Thick plastic 2.12 kilograms, 61 bags. Woven plastic 7.66 kilograms, 66 bags. Cotton 8.35 kilograms, 46 bags."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

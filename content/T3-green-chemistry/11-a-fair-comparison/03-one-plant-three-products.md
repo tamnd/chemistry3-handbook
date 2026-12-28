@@ -49,7 +49,7 @@ Share the 2.5 kWh for one kilogram of chlorine in the three ways. For the years 
 
 *One entry in full.* By money, the sum is $16.5 + 25.3 + 4.7 = 46.4$ cents. Chlorine has $16.5/46.4 = 0.355$ of it, and $0.355 \times 2.5 = 0.89$ kWh.
 
-*Look back.* For chlorine the largest number is not quite twice the smallest one. For hydrogen it is nineteen times. The small product feels the rule most. The shares are rounded, so a row need not add up to 100 on the page.
+*Look back.* For chlorine the largest number is a little less than twice the smallest one. For hydrogen it is nineteen times. The small product feels the rule most. The shares are rounded, so a row need not add up to 100 on the page.
 :::
 
 ::: figure fig:fpr-three-ways {fig=t3-11-three-ways-to-share width=1}

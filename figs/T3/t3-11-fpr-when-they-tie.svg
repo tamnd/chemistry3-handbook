@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure t3-11-fpr-when-they-tie from figs/T3/t3-11-fpr-when-they-tie.py, function fig; fig:fpr-when -->
-<metadata id="m3-figure">{"name": "t3-11-fpr-when-they-tie", "source": "figs/T3/t3-11-fpr-when-they-tie.py", "function": "fig", "labels": ["fig:fpr-when"], "sha256": "0819141a15c96206a1fad612569817492ec1c7e1ed23ba2fca37490fcabf64d2", "kind": "graph", "alt": "Two straight lines against the number of uses from 0 to 100. Paper cups climb from zero to 3 kilograms. The lasting cup starts at 0.40 kilograms and climbs to 1.4. They cross after 20 uses at 0.60 kilograms."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-fpr-when-they-tie", "source": "figs/T3/t3-11-fpr-when-they-tie.py", "function": "fig", "labels": ["fig:fpr-when"], "sha256": "84b6206a3eb4e1c1401ac7126c57aa7482ebeb4267a6595b0f785db588c06db0", "kind": "graph", "alt": "Two straight lines against the number of uses from 0 to 100. Paper cups climb from zero to 3 kilograms. The lasting cup starts at 0.40 kilograms and climbs to 1.4. They cross after 20 uses at 0.60 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

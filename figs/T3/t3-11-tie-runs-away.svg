@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t3-11-tie-runs-away from figs/T3/t3-11-tie-runs-away.py, function fig; fig:fpr-runs -->
-<metadata id="m3-figure">{"name": "t3-11-tie-runs-away", "source": "figs/T3/t3-11-tie-runs-away.py", "function": "fig", "labels": ["fig:fpr-runs"], "sha256": "e8cff3a03d141396bd7f23be2a7859c57ed67d8e49c1369c172bf69e74a82ec8", "kind": "graph", "alt": "A curve of the break-even number against the wash from 0 to 0.030 kilograms. It starts at 10 uses, passes 30 at 0.020, 150 at 0.028 and 300 at 0.029, and climbs beside an upright dashed line at 0.030 kilograms, the paper cup."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-tie-runs-away", "source": "figs/T3/t3-11-tie-runs-away.py", "function": "fig", "labels": ["fig:fpr-runs"], "sha256": "e4d707ca1b324c051d39a6bd20748db184d60028ab561c08697ff70aae6056bb", "kind": "graph", "alt": "A curve of the break-even number against the wash from 0 to 0.030 kilograms. It starts at 10 uses, passes 30 at 0.020, 150 at 0.028 and 300 at 0.029, and climbs beside an upright dashed line at 0.030 kilograms, the paper cup."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -30,7 +30,7 @@ def fig(c):
     words(c, X0 - 0.2, Y1 + 0.6, "kg CO$_2$e for the month", pos="right")
     words(c, (X0 + X1) / 2, Y0 - 0.95, "trips of each bag")
     c.segment(at(1, THIN), at(1000, THIN), width=1.5, dash="dotted")
-    words(c, at(40, THIN)[0], at(1, THIN)[1] - 0.3, "thin bags, one trip")
+    words(c, at(50, THIN)[0], at(1, THIN)[1] - 0.3, "thin bags, one trip")
     for name, label, dx in (("paper", "paper", 0), ("woven plastic", "woven plastic", 0), ("cotton", "cotton", 0)):
         i = BAG[name][2]
         end = min(1000, i / 0.5)

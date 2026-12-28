@@ -27,7 +27,7 @@ A tally for a month, as we imagine it. One stroke is one trip, and the fifth one
 5. Compute how many months 131, 173 and 393 trips take: $131/p$, $173/p$ and $393/p$. Turn them into years.
 6. Ask at home: what ended the life of the last bag of this kind? Was it a hole, a stain, a lost bag, or a drawer?
 
-**What you write down.** The number of strokes and of dots, your guess, the three times in years, and one sentence: "At this pace our bag ties after … years, if …". Behind the "if" stands the thing that must not happen before.
+**What you write down.** The number of strokes and of dots, your guess, the three times in years, and one sentence: "At this pace our bag ties after ______ years, if ______". Behind the "if" stands the thing that must not happen before.
 :::
 
 ## What to expect {#sec:fpr-tally-what}
