@@ -55,7 +55,7 @@ The third way has nothing to do with the sample. Look at the curve between 800 a
 The flat part. Over some three centuries the radiocarbon age changes hardly at all. One count of 2,450 ± 25 BP cannot say where it belongs. Drawn from IntCal20.
 :::
 
-In 740 BC the curve has a height of about 2,470, and in 420 BC still 2,417. In 320 years it has come down by less than 60. The air was losing carbon-14 nearly as fast as the wood did, so all plants from this time have the same share today. A count of 2,450 ± 25 BP gets four pieces between 751 and 414 BC. Just before this stretch the curve is steep. There a count of 2,600 ± 25 BP gives one short range, 808 to 774 BC. *The same work in the laboratory, and a result that is ten times as sharp, only because the plant was cut in a better century.*
+In 740 BC the curve has a height of about 2,470, and in 420 BC still 2,417. In 320 years it has come down by less than 60. The air was losing carbon-14 nearly as fast as the wood did, so all plants from this time have the same share today. A count of 2,450 ± 25 BP gets four pieces between 751 and 414 BC. Just before this stretch the curve is steep. There a count of 2,600 ± 25 BP gives one short range, 808 to 774 BC. *The same work in the laboratory, and a result that is eight times as sharp, only because the plant was cut in a better century.*
 
 ## The wrong piece {#sec:old-wrong-piece}
 
