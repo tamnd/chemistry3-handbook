@@ -3,7 +3,7 @@ title: Life Cycle Assessment
 ---
 
 ::: figure fig:lca-opening {fig=t3-10-opening-one-shirt-fifty-washes width=1}
-One shirt and five parts of its life. Each empty box waits for a number of kilograms.
+One shirt and five parts of its life. Each empty box waits for its kilograms.
 :::
 
 Two brothers own the same white T-shirt. It weighs 150 grams. One of them hangs it on a line after each wash. The other one puts it into the dryer, fifty times. After a year they quarrel. "Your dryer heats the planet," says the first. "Your shirt came from the other side of the world on a ship," says the second. "What are fifty warm hours against that?"

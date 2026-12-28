@@ -85,7 +85,7 @@ The first two lines need nothing but the formulas.
 First pass. For one kilogram of product, 1.50 kg of atoms have no place on the older road, and 0.29 kg on the newer one. This is before anybody has lost a drop.
 :::
 
-The atom economies are $206.3/515.0 = 40.1$ percent and $206.3/266.3 = 77.5$ percent. The waste on paper is $515.0 - 206.3 = 308.7$ g and 60.1 g for each mole.
+The atom economies are $206.3/515.0 = 40.1$ percent and $206.3/266.3 = 77.5$ percent. The waste on paper is $515.0 - 206.3 = 308.7$ g and 60.1 g for each mole. (With the rounded masses of the table you get 60.0 g on the newer road. This counts as right.)
 
 ## Then the yield {#sec:lca-yield}
 
@@ -153,7 +153,7 @@ Twenty points are possible. A line counts when both numbers are right within one
 
 ## What would a real study have? {#sec:lca-real-study}
 
-Put a published account beside ours. We take the shirt of 2021, because everybody can read it [@schmutz2021]. It has rows that ours has not. It counts the detergent, it says how the clothes are washed and at which temperature, and it asks what happens when the owner lets the shirt go early. For our two roads the same rows would be called "water and cleaning", "how the plant is really run" and "what happens to the batch that failed". A table is never full. The best one can do is to say which rows are empty.
+Put a published account beside ours. We take the shirt of 2021, because everybody can read it [@schmutz2021]. It has rows that ours has not. It counts the detergent, it says how the clothes are washed and at which temperature, and it asks what happens when the owner lets the shirt go early. For our two roads the same rows would be called "water and cleaning", "how the plant is run on a bad day" and "what happens to the batch that failed". A table is never full. The best one can do is to say which rows are empty.
 
 ::: check chk:lca-milestone (Check yourself)
 1. Why does the solvent count with 4.4 kg for each kilogram, and not with 2.0?

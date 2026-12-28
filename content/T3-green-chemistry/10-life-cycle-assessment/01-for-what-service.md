@@ -58,7 +58,7 @@ The two paints under three units. One kilogram is the easiest unit, and here it 
 The **functional unit** of an account is the service that it is about, with a number, a quality and a time: *how much* of *what*, *how good* and *for how long*. All things that are compared must give the same functional unit.
 :::
 
-"One litre of paint" is no service. "One square metre of wall, covered so that the old colour does not show, for ten years" is one. You can test your own unit with a short question: could something *quite different* give it too? For the wall this could be a wallpaper, or a wall that needs no paint at all. If a unit lets only your own product in, it is not a unit but an advertisement.
+"One litre of paint" is no service. "One square metre of wall, covered so that the old colour does not show, for ten years" is one. You can test your own unit with a short question: could something *of another kind* give it too? For the wall this could be a wallpaper, or a wall that needs no paint at all. If a unit lets only your own product in, it is not a unit but an advertisement.
 
 ## A pair of dry hands {#sec:lca-towel}
 
