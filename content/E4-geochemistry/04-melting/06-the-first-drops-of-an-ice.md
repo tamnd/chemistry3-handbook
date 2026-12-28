@@ -17,7 +17,7 @@ You will melt a rock that is made of ice, and catch its first melt. Food colour 
 - **Wear:** safety glasses, both of you, because cold salt water can splash when the ice falls into the filter. Wear old clothes too, for food colour stains cloth and skin.
 - **Nobody drinks or tastes anything,** also not the ice. The first drops are far saltier than the sea, and too much salt can poison a person, above all a small one [@poisoncontrolsalt2026]. Write "lab, do not drink" on each cup.
 - **The cups** are of plastic and open, and they are never more than half full. Water grows when it freezes. A full or closed cup can burst, and glass would break.
-- **The freezer:** the cups stand on a flat tray with a rim, on the lowest shelf, away from food. Touch the walls of the freezer only with dry hands or with a dry cloth, because wet skin sticks to cold metal.
+- **The freezer:** the labels are on both cups before they go in, and everybody at home knows of them. Coloured ice looks like something to eat. The cups stand on a flat tray with a rim, on the lowest shelf, away from food. Touch the walls of the freezer only with dry hands or with a dry cloth, because wet skin sticks to cold metal.
 - **The first drops and the slush can be as cold as −17 °C.** No finger goes into them. Take the cup with the ice in a dry cloth, and take the ice only with the spoon.
 - **No salt goes onto ice.** Salt goes only into water, at the table. Ice with much salt gets colder than your freezer, and this injures the skin like a burn.
 - **The floor:** wipe up each spill at once, because a wet floor is slippery.
@@ -33,9 +33,10 @@ You will melt a rock that is made of ice, and catch its first melt. Food colour 
 
 **The evening before.**
 
-1. Measure 245 mL of water into the jug. Stir in the salt, a little less than a level teaspoon, and 10 drops of food colour, until no grain is left. This is your rock.
-2. Pour half of it into the cup "A" and half into the cup "B". Both are less than half full now.
-3. Set both on the tray and the tray into the freezer, until the next day.
+1. Write "lab, do not drink" on two labels, with "A" on one and "B" on the other, and stick them on the two large cups.
+2. Measure 245 mL of water into the jug. Stir in the salt, a little less than a level teaspoon, and 10 drops of food colour, until no grain is left. This is your rock.
+3. Pour half of it into the cup "A" and half into the cup "B". Both are less than half full now.
+4. Tell everybody at home that the two coloured cups are no food. Then set both on the tray and the tray into the freezer, until the next day.
 
 **The next day.**
 
