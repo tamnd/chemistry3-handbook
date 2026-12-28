@@ -35,7 +35,7 @@ Hãy vẽ như thế cho mọi hỗn hợp, và sai số trở thành một dả
 
 Hãy nhớ cặp số này. Ở @sec:cop-data-lab bạn sẽ nhận được chính bảy điểm ấy, và bạn có thể hỏi chúng.
 
-## Độ ấm có làm nó thay đổi không? {#sec:cop-warmth}
+## Nhiệt độ có làm nó thay đổi không? {#sec:cop-warmth}
 
 ::: figure fig:cop-three-temperatures {fig=m1-09-three-temperatures width=1}
 Styrene và methyl methacrylate ở ba nhiệt độ. Để thấy được gì đó, chúng tôi đã vẽ *hiệu số* giữa mạch và hỗn hợp. Tính từ các tỉ số của bài báo.
@@ -76,7 +76,7 @@ Dibutyl itaconate với hai bạn ghép. Mỗi dấu thập là một công trì
 
 1. Hai công trình ở bên trái có mâu thuẫn với nhau không?
 2. Còn hai công trình ở bên phải?
-3. Các công trình ở bên phải dùng 70 °C và 50 °C. Bạn có nói rằng độ ấm giải thích được điều ấy không? Hãy nghĩ đến @fig:cop-three-temperatures.
+3. Các công trình ở bên phải dùng 70 °C và 50 °C. Bạn có nói rằng nhiệt độ giải thích được điều ấy không? Hãy nghĩ đến @fig:cop-three-temperatures.
 :::
 
 ## Một bước đi lùi {#sec:cop-step-back}
@@ -91,7 +91,7 @@ Hãy nhìn hai đường cong của methyl methacrylate và itaconate (@fig:cop-
 
 Nó có khớp không? Hãy lấy butyl acrylate với itaconate, cặp ở bên trái của @fig:cop-check-is-it-different. Một công trình ở 50 °C không tính bước ấy và cho itaconate tỉ số 0,76. Một công trình khác, ở 60 và 80 °C, có tính và cho 1,26. Đó là chiều đúng.
 
-Bây giờ đến hai đường cong của ta. Công trình không có bước ấy cho itaconate 0,71. Công trình có bước ấy cho nó 0,38. Đó là chiều *sai*. Bước lùi đáng lẽ phải làm con số lớn lên, thế mà nó lại nhỏ đi. Vậy bước lùi không giải thích được khoảng cách này. Các tác giả cũng xem xét độ ấm và lượng monomer, và những thứ ấy cũng không giải thích được. Họ chỉ viết rằng các tỉ số khác nhau, trong khi hỗn hợp trôi gần như theo cùng một cách ở cả hai công trình. Trong những gì chúng tôi đã đọc, chưa ai giải thích được điều này.
+Bây giờ đến hai đường cong của ta. Công trình không có bước ấy cho itaconate 0,71. Công trình có bước ấy cho nó 0,38. Đó là chiều *sai*. Bước lùi đáng lẽ phải làm con số lớn lên, thế mà nó lại nhỏ đi. Vậy bước lùi không giải thích được khoảng cách này. Các tác giả cũng xem xét nhiệt độ và lượng monomer, và những thứ ấy cũng không giải thích được. Họ chỉ viết rằng các tỉ số khác nhau, trong khi hỗn hợp trôi gần như theo cùng một cách ở cả hai công trình. Trong những gì chúng tôi đã đọc, chưa ai giải thích được điều này.
 
 Và còn một điều nữa mà mọi người đọc bảng số nên biết. Để tính bước lùi, bạn cần một hằng số, và có hai hằng số đã công bố. Với một hằng số, các tác giả được 0,68 và 0,68 cho butyl acrylate và itaconate. Với hằng số kia, họ được 0,71 và 1,36. Họ viết rằng cả hai cách khớp đều tương đối tốt. Các điểm không phân biệt được hai cách.
 
