@@ -25,7 +25,7 @@ Nửa đầu của gen. Nền nhạt đánh dấu các chữ ở lại trong l�
 :::
 
 ::: figure fig:b3-gene-print-2 {fig=b3-00-gene-print-2 width=1}
-Nửa thứ hai. Chữ V ở chữ số 1213 thuộc về một từ đã bắt đầu từ trước intron dài, với chữ G ở chữ số 425.
+Nửa thứ hai. Chữ V ở chữ thứ 1213 thuộc về một từ đã bắt đầu từ trước intron dài, với chữ G ở chữ thứ 425.
 :::
 
 Cả chuỗi trong một dòng, với bốn mảnh của nó: 1 đến 24 là một tín hiệu, 25 đến 54 là chuỗi B, 55 đến 89 là mảnh đi mất, 90 đến 110 là chuỗi A [@uniprotinsulinhuman2026].

@@ -27,15 +27,15 @@ reviewed_by: ""
 
 ## Cột mốc {#sec:b3-answers-milestone}
 
-**1. Lời nhắn.** $1431 - 179 - 787 = 465$ chữ, hay là $42 + 204 + 219$. Các ranh giới nằm ngay sau các chữ số 42, 221, 425 và 1212.
+**1. Lời nhắn.** $1431 - 179 - 787 = 465$ chữ, hay là $42 + 204 + 219$. Các ranh giới nằm ngay sau các chữ thứ 42, 221, 425 và 1212.
 
 **2. Các bản chép trong ống.** Đoạn mồi thứ nhất đứng trong văn bản ở các chữ 307 đến 326. Mạch bạn của đoạn thứ hai là GTACCAGCATCTGCTCCCT, và nó đứng ở 1312 đến 1330. Từ gen, các bản chép có $1330 - 307 + 1 = 1024$ cặp. Từ lời nhắn thì thiếu intron thứ hai, nên có $1024 - 787 = 237$. Từ 100 đến $10^{10}$, bạn cần một thừa số $10^8$. Mỗi chu kì cho một thừa số 1,9, vậy
 $$ n = \frac{\log 10^8}{\log \qty{1.9}{}} = \qty{28.7}{}, $$
 và 29 chu kì là đủ. Với hiệu suất hoàn hảo thì là 27.
 
-**3. Từ đầu tiên.** ATG đầu tiên ở chữ số 147, trong intron thứ nhất. Nó đã bị cắt ra trước khi một ribosome đến. Trong lời nhắn thì ATG đầu tiên là ATG đúng. Ở đó nó mang số 60, còn trong gen là 239. Từ kết thúc TAG có các chữ 1356 đến 1358. Văn bản có 333 chữ, làm thành 111 từ, tức là 110 amino acid và "hết".
+**3. Từ đầu tiên.** ATG đầu tiên ở chữ thứ 147, trong intron thứ nhất. Nó đã bị cắt ra trước khi một ribosome đến. Trong lời nhắn thì ATG đầu tiên là ATG đúng. Ở đó nó mang số 60, còn trong gen là 239. Từ kết thúc TAG có các chữ 1356 đến 1358. Văn bản có 333 chữ, làm thành 111 từ, tức là 110 amino acid và "hết".
 
-**4. Hormone.** Chuỗi B là FVNQHLCGSH LVEALYLVCG ERGFFYTPKT. Chuỗi A là GIVEQCCTSI CSLYQLENYC N. Từ nằm vắt qua một ranh giới là từ số 63. Chữ G của nó là chữ số 425, còn TG là các chữ 1213 và 1214. Nó là Val, và nó thuộc về 35 amino acid đi mất.
+**4. Hormone.** Chuỗi B là FVNQHLCGSH LVEALYLVCG ERGFFYTPKT. Chuỗi A là GIVEQCCTSI CSLYQLENYC N. Từ nằm vắt qua một ranh giới là từ số 63. Chữ G của nó là chữ thứ 425, còn TG là các chữ 1213 và 1214. Nó là Val, và nó thuộc về 35 amino acid đi mất.
 
 **5. Khối lượng.** Đây là các số đếm.
 

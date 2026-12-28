@@ -56,7 +56,7 @@ Những quy tắc này bảo vệ con người, không phải bảo vệ ngón t
 - **Gen ở đây là văn bản của một cơ sở dữ liệu.** Nó là văn bản chuẩn của gen insulin, dài 1431 chữ [@ensemblinsulin2026], và không phải là văn bản của một người mà bạn có thể tìm ra. Không bài nào hỏi đến DNA của chính bạn, của một người trong họ hàng hay của một người có tên.
 - **Không trang nào gợi ý một xét nghiệm mà bạn mua được.** DNA của bạn cũng nói điều gì đó về cha mẹ và con cái bạn, mà chưa ai hỏi ý họ.
 - **Bạn đọc một trang của cơ sở dữ liệu. Bạn không dùng nó làm công cụ.** Các bài thực hành không tìm chỗ nào để cắt, và không thiết kế gì.
-- **Các con số có nguồn.** Nếu một bài báo không có giấy phép mở, chúng tôi chỉ in vài con số lẻ và nêu tên bài báo. Chúng tôi không chép bảng của nó.
+- **Các con số có nguồn.** Nếu một bài báo không có giấy phép mở, chúng tôi chỉ in từng con số riêng và nêu tên bài báo. Chúng tôi không chép bảng của nó.
 
 ## Nếu có chuyện không hay {#sec:b3-first-aid}
 
