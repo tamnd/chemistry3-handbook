@@ -1,0 +1,11 @@
+key: wikipediazincoxide2026
+type: web
+title: "Zinc oxide"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Zinc_oxide
+accessed: 2026-12-28
+open: true
+note: "Only the refractive index was read, 2.01 to 2.03."
+uses:
+  T4/08: "The refractive index of a second white pigment."
