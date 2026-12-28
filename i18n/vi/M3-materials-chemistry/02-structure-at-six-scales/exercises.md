@@ -119,7 +119,7 @@ Quy tắc $x \approx 3\delta/d$ đến từ hình lập phương.
 Từ cỡ hạt nào thì cứ mười nguyên tử có một nằm ở biên giới? Lấy $\delta = \qty{0.6}{nm}$.
 
 - *Kí hiệu và con số:* giải @eq:spo-border-exact để tìm $d$. So với dạng ngắn.
-- *Hạt:* dọc theo cạnh của một hạt như thế có bao nhiêu nguyên tử, và cả hạt có bao nhiêu nguyên tử? Sắt có 85 nguyên tử trong mỗi nanomét khối.
+- *Hạt:* dọc theo cạnh của một hạt như thế có bao nhiêu nguyên tử, và cả hạt có bao nhiêu nguyên tử? Sắt có 85 nguyên tử trong mỗi nanômét khối.
 - *Đường cong:* tìm điểm ấy trên @fig:spo-share-at-the-border.
 - *Điều bạn thấy:* có người cho bạn xem hai tấm sắt sáng bóng, một tấm có hạt 50 µm và một tấm có hạt cỡ này. Cả hai cùng màu. Giữa chúng, thứ nào khác nhau trong các thứ sau: khối lượng, sự nóng chảy của cả tấm, lực làm nó lõm, đường đi của một nguyên tử lạ qua nó?
 - Ở một chỗ nóng, các hạt có giữ được cỡ nhỏ như thế không? Hãy dùng điều bạn biết về cái giá của biên giới.

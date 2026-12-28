@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 ## Các con số của chúng tôi
 
-Bề rộng của biên giới, 0,6 nm, và hạt 50 µm là những con số tròn do chúng tôi chọn. Bách khoa toàn thư nói rằng biên giới rộng nhiều nhất là vài nanomét [@wikipediacrystallite2026]. Mọi phần nguyên tử ở biên giới, mọi diện tích và số hạt đều suy ra từ chúng và từ khối lượng riêng của sắt, mà con số ấy lấy từ ô mạng của sắt [@swanson1955].
+Bề rộng của biên giới, 0,6 nm, và hạt 50 µm là những con số tròn do chúng tôi chọn. Bách khoa toàn thư nói rằng biên giới rộng nhiều nhất là vài nanômét [@wikipediacrystallite2026]. Mọi phần nguyên tử ở biên giới, mọi diện tích và số hạt đều suy ra từ chúng và từ khối lượng riêng của sắt, mà con số ấy lấy từ ô mạng của sắt [@swanson1955].
 
 Khối lượng riêng của alumina đặc lấy từ bách khoa toàn thư [@wikipediaaluminiumoxide2026]. Mọi khối, viên gạch và hòn đá đều do chúng tôi nghĩ ra. Các hình mẫu có hạt là do một chương trình vẽ. Nó rắc các mầm vào một cái khung, rồi giao mỗi chỗ cho mầm gần nhất. Tinh thể thật không lớn lên đều đặn như thế.
 

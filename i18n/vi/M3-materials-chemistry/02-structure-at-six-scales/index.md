@@ -9,7 +9,7 @@ reviewed_by: ""
 Một cái thìa và mười ô cửa. Mỗi ô cửa hẹp hơn ô đứng trước mười lần. Có gì sau những ô còn đóng?
 :::
 
-Trên bàn có một cái thìa thép, dài khoảng 10 cm. Bạn biết nó làm bằng gì: bằng nguyên tử, mỗi nguyên tử rộng vài phần mười nanomét. Từ cái thìa xuống đến 0,1 nm là chín bước, mỗi bước mười lần. Vậy bạn biết bức tranh đầu tiên, và bạn biết bức tranh cuối cùng. Ở những bước nằm giữa, bạn sẽ thấy gì?
+Trên bàn có một cái thìa thép, dài khoảng 10 cm. Bạn biết nó làm bằng gì: bằng nguyên tử, mỗi nguyên tử rộng vài phần mười nanômét. Từ cái thìa xuống đến 0,1 nm là chín bước, mỗi bước mười lần. Vậy bạn biết bức tranh đầu tiên, và bạn biết bức tranh cuối cùng. Ở những bước nằm giữa, bạn sẽ thấy gì?
 
 Phần lớn mọi người nói: lúc đầu là cái thìa, rồi đến một bức tường xám nhẵn, và bức tường ấy cứ kéo dài mãi cho đến khi nguyên tử hiện ra. Đoán như thế là có lí, nhưng sai. Vào khoảng một phần trăm milimét, bức tường xám vỡ thành những mảnh có mép sắc. Mỗi mảnh là một tinh thể. Cái thìa là một đám đông gồm hàng chục triệu tinh thể ép sát vào nhau, không có khe hở, và không có hai hàng xóm nào quay về cùng một hướng.
 
@@ -38,7 +38,7 @@ Sau chương này bạn có thể:
 
 Hãy so sánh. Câu 1: bốn bước, từ $10^{-2}$ m đến $10^{-6}$ m. Câu 2: ô mạng nặng $\qty{1.85e-22}{g}$ và có thể tích $\qty{2.36e-23}{cm^3}$, nên khối lượng riêng là 7,8 g/cm³, gần gấp tám lần nước. Câu 3: đó là trật tự bên trong, một hình mẫu lặp lại. Câu 4: khoảng 5. Nếu có câu nào làm bạn ngạc nhiên, hãy đọc khung thuộc về câu ấy.
 
-> **Những bước mười lần.** Một milimét là $10^{-3}$ m, một micrômét là $10^{-6}$ m và một nanomét là $10^{-9}$ m. Từ mỗi đơn vị này đến đơn vị sau có ba bước mười lần.
+> **Những bước mười lần.** Một milimét là $10^{-3}$ m, một micrômét là $10^{-6}$ m và một nanômét là $10^{-9}$ m. Từ mỗi đơn vị này đến đơn vị sau có ba bước mười lần.
 
 > **Ô mạng và khối lượng riêng.** Tinh thể lặp lại một cái hộp nhỏ, gọi là ô mạng cơ sở (@def:cub-unit-cell). Khối lượng của hộp chia cho thể tích của hộp là khối lượng riêng của chất rắn (@law:dbs-density).
 

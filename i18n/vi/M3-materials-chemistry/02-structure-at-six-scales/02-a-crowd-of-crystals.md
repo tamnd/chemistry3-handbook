@@ -23,7 +23,7 @@ Chúng lớn lên cho đến khi gặp nhau. Hai tinh thể nghiêng khác nhau 
 
 Trong chương này, ta nói gọn là *hạt*. Đừng lẫn nó với hạt muối trong lọ. Hạt muối nằm rời, và có thể cho bạn thấy những mặt phẳng của nó. Hạt trong kim loại thì có hàng xóm ở mọi phía.
 
-Phần lớn chất rắn mà bạn chạm được đều có cấu tạo như thế: các kim loại thường gặp, hầu hết các loại đá, gạch lát, và cả lớp băng trên mặt ao [@wikipediacrystallite2026]. Các hạt rộng từ vài nanomét đến vài milimét. Một tinh thể không có biên giới mà to bằng bàn tay thì hiếm. Người ta cố ý nuôi một số tinh thể như vậy, chẳng hạn silicon cho chip và cánh tuabin cho động cơ phản lực. Còn thuỷ tinh thì không có hạt nào cả, vì nó không có hình mẫu.
+Phần lớn chất rắn mà bạn chạm được đều có cấu tạo như thế: các kim loại thường gặp, hầu hết các loại đá, gạch lát, và cả lớp băng trên mặt ao [@wikipediacrystallite2026]. Các hạt rộng từ vài nanômét đến vài milimét. Một tinh thể không có biên giới mà to bằng bàn tay thì hiếm. Người ta cố ý nuôi một số tinh thể như vậy, chẳng hạn silicon cho chip và cánh tuabin cho động cơ phản lực. Còn thuỷ tinh thì không có hạt nào cả, vì nó không có hình mẫu.
 
 ::: figure fig:spo-one-grain-one-direction {fig=m3-02-one-grain-one-direction width=1}
 Ba hạt, và hình lập phương sắt trong mỗi hạt. Vẫn là hình lập phương ấy. Chỉ có hướng là khác.
