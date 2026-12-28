@@ -1,5 +1,5 @@
 # M3, chapter 11. A flat model: the solid comes from two cold walls of a bar of 40 mm, and its way goes with the root of the time, as in a melt that loses its heat through
-# the solid. From step 5 on round grains grow in the middle. The starts are invented. The still picture is figs/M3/m3-11-seeds-in-a-melt.py.
+# the solid. From step 5 on round grains grow in the middle, and step 10 is the end. The starts are invented. The still picture is figs/M3/m3-11-seeds-in-a-melt.py.
 inputs:
   - key: step
     label: {en: "Time, in steps", vi: "Thời gian, tính theo bước"}
@@ -47,4 +47,4 @@ checks:
   - in: {step: 8}
     out: {share: 91.3029324, crust: 14.8717948718, say: middle}
   - in: {step: 10}
-    out: {share: 97.7865805, crust: 14.8717948718, say: solid}
+    out: {share: 100, crust: 14.8717948718, say: solid}

@@ -11,6 +11,7 @@ Four routes, what moves in each of them, and the sign that stays behind.
 - *A hand can turn only the way of making.* Structure, properties and performance follow (@sec:rte-corner-moves).
 - *A melt gets solid from the wall.* Long grains point away from the place where the heat left (@sec:rte-race).
 - *Fast cooling gives small grains.* It gives a glass only when no crystal has time to start (@sec:rte-too-fast).
+- *Larger ions in the skin of a glass* press it, and a scratch in the skin is held shut (@sec:rte-larger-ions).
 - *The last liquid keeps the foreign atoms,* and it sits at the borders (@der:rte-last-liquid).
 - *A gel is mostly liquid.* It shrinks a lot, the water pulls its walls together, and thick pieces crack (@sec:rte-thick-cracks).
 - *A thin film lives on its ground* (@def:rte-film). When the surface counts, it is even in each corner, and you count rounds (@sec:rte-full-surface).

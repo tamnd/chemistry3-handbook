@@ -29,12 +29,12 @@ chbFigure("rte-two-grains-one-neck", (function () {
       for (k = -1; k < 2; k += 2) {
         out.push('<path d="M' + p(X + k * R, Y - 96) + "L" + p(X + k * R, Y + 122) + '" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="5 4"/>');
         out.push('<circle cx="' + t.f2(X + k * d) + '" cy="' + Y + '" r="4" fill="' + LINE + '"/>');
-        out.push('<path d="M' + p(X + k * d, Y) + "L" + p(X + k * d, Y + 108) + '" stroke="' + LINE + '" stroke-width="1.2"/>');
+        out.push('<path d="M' + p(X + k * d, Y) + "L" + p(X + k * d, Y + 98) + '" stroke="' + LINE + '" stroke-width="1.2"/>');
         if (n > 0 && v.way) tip(X, Y + k * 4, X, Y + k * Math.max(14, n - 2));
         if (n > 0 && !v.way) for (u = -1; u < 2; u += 2) { w = Math.atan2(n + f, d); tip(X + u * (d - (R + 10) * Math.cos(w + 0.45)), Y + k * (R + 10) * Math.sin(w + 0.45), X + u * (d - (R + 10) * Math.cos(w + 0.08)), Y + k * (R + 10) * Math.sin(w + 0.08)); }
       }
-      out.push('<path d="M' + p(X - d, Y + 104) + "L" + p(X + d, Y + 104) + '" stroke="' + LINE + '" stroke-width="1.6"/>');
-      out.push('<text class="lab" x="' + X + '" y="' + (Y + 96) + '" text-anchor="middle">' + (vi ? "khoảng cách hai tâm" : "from middle to middle") + "</text>");
+      out.push('<path d="M' + p(X - d, Y + 94) + "L" + p(X + d, Y + 94) + '" stroke="' + LINE + '" stroke-width="1.6"/>');
+      out.push('<text class="lab" x="' + X + '" y="' + (Y + 113) + '" text-anchor="middle">' + (vi ? "khoảng cách hai tâm" : "from middle to middle") + "</text>");
       out.push('<text class="num" x="' + X + '" y="262" text-anchor="middle">' + (vi ? "nét đứt: hai tâm lúc đầu" : "dashed: the middles at the start") + "</text>");
       return out.join("");
     },

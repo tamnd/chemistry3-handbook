@@ -50,8 +50,8 @@ chbFigure("rte-seeds-in-a-melt", (function () {
     }
     return CELLS;
   }
-  function front(s) { return 1.45 * Math.sqrt(s / 8); }   // how far the solid has come from each wall, in units of the drawing
-  function round(s) { return 0.16 * Math.max(0, s - 5); }
+  function front(s) { return s > 9 ? WIDE : 1.45 * Math.sqrt(s / 8); }   // how far the solid has come from each wall, in units of the drawing
+  function round(s) { return s > 9 ? WIDE : 0.16 * Math.max(0, s - 5); }
   function solid(s) {
     return cells().map(function (e) {
       var p = e.poly, j, a;

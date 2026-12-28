@@ -10,13 +10,13 @@ The growth of 0.1 nm in each round is from one paper that we read [@huang2026]. 
 
 The table of printed bars is from an overview that collects the work of others [@znidaric2026]. We did not open the papers behind it. The three positions come from one of them. The two numbers before and after the pressing come from another one, with a purer kind of the alloy, so do not compare them with the table.
 
-We found the powers 3 and 4 in @der:rte-scale with an argument of scale. We know that books have such laws, and we opened none of them for this. The prices of the mould and the printer are invented. So are all patterns of grains.
+We found the powers 3 and 4 in @der:rte-scale with an argument of scale. We know that books have such laws, and we opened none of them for this. The pressure and the thickness of the pressed skin of a glass are chosen, too. The prices of the mould and the printer are invented. So are all patterns of grains.
 
 Nobody has done the two labs yet.
 
 ## What we did not open
 
-We read general articles of an encyclopedia on sintering, on films, on printing, on metals that get solid and on clear ceramics, and not the works behind them. We did not read the patents of Kodama and Hull, or the first papers from Leningrad and Finland.
+We read general articles of an encyclopedia on sintering, on films, on printing, on metals that get solid, on strengthened glass and on clear ceramics, and not the works behind them. We did not read the patents of Kodama and Hull, or the first papers from Leningrad and Finland.
 
 We leave out much on purpose. The pages name no temperature, no time, no gas and no starting substance of a route. For the look at the ways you do not need them, and for the work itself this book would be a bad teacher.
 

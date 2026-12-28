@@ -57,6 +57,29 @@ Our clock tells you what shape such a piece must have. At this speed a fall by 1
 
 Note what this does *not* say. A drop of common steel that cools fast is still full of crystals. They are only small. Fast cooling makes small grains, and only for some alloys no grains.
 
+## A skin of larger ions {#sec:rte-larger-ions}
+
+A glass has no pattern, and still you can change it after it has got its form. Remember the glass of Chapter 1 that lay on the shelf until a phone needed it (@sec:phn-waiting). It was made strong by an exchange.
+
+Many glasses hold sodium ions. They sit in gaps of the net, and when the glass is hot they can hop from gap to gap. Now let the finished plate lie in a hot bath that holds potassium ions. At the face an ion of sodium leaves, and an ion of potassium takes its place. A sodium ion has a radius of 102 pm, one of potassium has 138 pm [@wikipediaionicradius2026]. So its volume is $(138/102)^3 = 2.5$ times as large. The gap was not made for such a guest, and the net is too stiff to give way.
+
+::: figure fig:rte-larger-ions {fig=m3-11-larger-ions-in-a-skin width=1}
+Left: a glass near its face. Larger ions have taken the places of smaller ones and press the skin sideways. Right: the stress through a plate of 0.7 mm, a model with chosen numbers.
+:::
+
+The skin wants to be wider than the inside allows. So the skin is under pressure, and the inside is under a pull that holds it. You have met this in a tempered pane (@sec:tou-glass-under-pressure). There the heat did it. Here the ions do it, and the plate need not cool fast at all. That is good for a thin plate. By the square of our clock the middle of a plate of 0.7 mm cools 73 times sooner than that of a pane of 6 mm. It is almost as quick as its face, so fast cooling would leave little stress in it.
+
+::: example ex:rte-pressed-skin (How much does the inside pull?)
+*Given.* A plate is 0.70 mm thick. On each side a skin of 0.05 mm has a pressure of 600 MPa. We chose these numbers. The largest pressure that one reads of is 690 MPa [@wikipediachemicalglass2026].
+
+*The balance.* Nobody holds the plate, so the forces of a cut must add up to zero. For each metre of the cut the two skins push with $2\times\qty{5e-5}{m}\times\qty{600e6}{Pa} = \qty{6.0e4}{N}$. The inside is 0.60 mm thick. Its pull is
+$$ \sigma = \frac{\qty{6.0e4}{N/m}}{\qty{6.0e-4}{m}} = \qty{100}{MPa} . $$
+
+*Look back.* The skin is a seventh of the plate, and it has six times the stress of the inside. A scratch that ends in the skin is held shut. A scratch deeper than 0.05 mm comes to a region that pulls. So the skin is worth much, and it is thin.
+:::
+
+One reads that such a glass is six to eight times as strong as the common glass of a window, and that it loses this at each deep scratch [@wikipediachemicalglass2026]. The formula of the whole plate has hardly changed. What has changed is a skin of a twentieth of a millimetre and the order in which things were done. That is the lesson of this chapter once more.
+
 ## What the last liquid keeps {#sec:rte-last-liquid}
 
 Put a carton of juice into the freezer and take it out when it is half solid. The ice at the outside is pale. The liquid in the middle is dark and sweeter than any juice. The ice has let the sugar out.
@@ -95,4 +118,5 @@ For the first question below. Three cuts through three bars, each from one wall 
 1. In @fig:rte-check-edge-or-middle you see bars P, Q and R. One cooled from both walls, one only from the wall on the left, and one everywhere at the same time. Which is which?
 2. A plate is made half as thick. By what factor does the time change in which heat gets out of its middle? What do you expect for the size of the grains?
 3. An ice cube from the freezer is clear at the outside and white in the middle. Where was the last liquid, and what did it keep?
+4. Somebody puts *smaller* ions into the places of the larger ones in the skin of a glass. Is the skin pressed or pulled then? Is the plate stronger or weaker?
 :::

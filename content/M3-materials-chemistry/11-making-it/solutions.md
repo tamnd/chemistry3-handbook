@@ -14,6 +14,7 @@ title: Answers
 1. Bar P cooled from both walls: long grains come from both sides and end at round ones in the middle. Bar Q cooled only from the left: its long grains go to the other side. Bar R cooled everywhere at once: all its grains are round and of one kind.
 2. By four, because the time goes with the square. The plate cools faster, so more crystals start, and the grains should be smaller.
 3. In the middle. The ice grew inwards and pushed the air of the water before it. The last water had more air than it could hold, and it made bubbles. They throw the light aside.
+4. The skin wants to be narrower than the inside allows, so it is pulled. Each scratch in it feels this pull at once. The plate is weaker.
 :::
 
 ::: answer chk:from-a-liquid-that-sets
