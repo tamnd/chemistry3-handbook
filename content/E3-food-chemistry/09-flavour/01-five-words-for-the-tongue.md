@@ -27,7 +27,7 @@ Pockets explain a strange thing. Table sugar and aspartame are both sweet, and t
 
 Take the factor 200. Then 1 g of aspartame does the work of 200 g of sucrose. In moles this is $1/294.3 = \qty{3.40e-3}{mol}$ against $200/342.3 = \qty{0.584}{mol}$. The ratio is
 
-$$ 200 \times \frac{294.3}{342.3} = 172 . $$
+$$ 200 \times \frac{\qty{294.3}{}}{\qty{342.3}{}} = 172 . $$
 
 One molecule of aspartame does as much as 172 molecules of sucrose. The factor is a little smaller than 200, because the molecule is a little lighter: a gram has more of them.
 

@@ -1,0 +1,8 @@
+"Three rows for three odorants and twelve columns for twelve receptors. Large rings are strong answers, small rings weak ones, and an empty place is no answer. Each column has at least two answers, and no two rows are the same.": "Ba hàng cho ba chất mùi và mười hai cột cho mười hai thụ thể. Vòng tròn lớn là câu trả lời mạnh, vòng tròn nhỏ là câu trả lời yếu, và chỗ trống là không trả lời. Cột nào cũng có ít nhất hai câu trả lời, và không có hai hàng nào giống nhau."
+"receptor": "thụ thể"
+"odorant 1": "chất mùi 1"
+"odorant 2": "chất mùi 2"
+"odorant 3": "chất mùi 3"
+"strong answer": "trả lời mạnh"
+"weak answer": "trả lời yếu"
+"empty: no answer": "trống: không trả lời"
