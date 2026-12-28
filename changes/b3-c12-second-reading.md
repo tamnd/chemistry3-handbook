@@ -1,1 +1,0 @@
-- Fixed: B3 Chapter 12 says that the glasses named 500,000 had more copies than that and not fewer, and one figure gives both folded shares for the same salt.

@@ -1,1 +1,0 @@
-- Fixed: The lab on the stairs in Chapter 3 of E2 in Vietnamese no longer uses a word that a checker reads as sugar.

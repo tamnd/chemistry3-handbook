@@ -91,7 +91,7 @@ title: Answers
 :::
 
 ::: answer exr:mdl-read-peclet
-*Curve:* near 0.98, 0.95, 0.87, 0.63 and 0.29 of the mean, for 200, 60, 20, 5 and 1. The top moves to the start. *Symbols:* 0.010, 0.10 and 0.74. The short formula gives 2 for $\mathrm{Pe} = 1$.
+*Curve:* near 0.99, 0.95, 0.87, 0.63 and 0.28 of the mean, for 200, 60, 20, 5 and 1. The top moves to the start. *Symbols:* 0.010, 0.10 and 0.74. The short formula gives 2 for $\mathrm{Pe} = 1$.
 :::
 
 ::: solution exr:mdl-read-peclet
@@ -328,7 +328,7 @@ Go through the four doubts of @sec:mdl-another-day and the three tests of @sec:m
 
 *(d)* The rate is then nearly of order zero. The sum over the ages with $\mathrm{e}^{-kt}$ is wrong. Each bag loses A along a straight line until it is empty. And the mixing counts: early is better than late.
 
-*(e)* One of many letters: "Dear Ms Oduya, your tank can clean a good part of the water, but not three quarters of it, as the report says. We expect between 45 and 70 percent at the flow that you need. The range is so wide because the test ran at half of your flow and because more than a quarter of the test salt was never found. Please do not buy anything on the strength of this test. We ask for one more day: we measure the flow with a drum and a watch, and we repeat the test at your full flow. What you can decide today is to leave the tank where it is. It is good enough to be worth the second test."
+*(e)* One of many letters: "Dear Ms Oduya, your tank can clean a good part of the water, but not three quarters of it, as the report says. We expect between 45 and 60 percent at the flow that you need. The range is so wide because the test ran at half of your flow and because more than a quarter of the test salt was never found. Please do not buy anything on the strength of this test. We ask for one more day: we measure the flow with a drum and a watch, and we repeat the test at your full flow. What you can decide today is to leave the tank where it is. It is good enough to be worth the second test."
 
 *Look back.* The client does not need $N$. He needs to know what he can do on Monday.
 :::

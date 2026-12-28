@@ -51,7 +51,7 @@ Trước hết là ước đoán. Tổng bán kính của hai nguyên tử nhỏ
 Phép tính. Chia tần số cho $c$ = 29 979,2458 MHz cm. Vạch nằm ở 3,845033 cm⁻¹, nên $\tilde B$ = 1,922517 cm⁻¹. Hai khối lượng là 12 và 15,994915 u, và $m_\mathrm{r}$ = 6,856209 u. Khi ấy
 $$ R^2 = \frac{\qty{168576}{}}{\qty{6.856209}{} \times \qty{1.922517}{}} = \qty{12789}{}, \qquad R = \qty{113.09}{}\ \mathrm{pm}. $$
 
-*Điều này nghĩa là:* một vạch và hai khối lượng cho độ dài với năm chữ số. Nếu vạch sai một phần triệu thì $R$ chỉ đổi nửa phần triệu. Các khối lượng cũng tốt như vạch. Cái giới hạn chúng ta là mô hình, chứ không phải máy.
+*Điều này nghĩa là:* một vạch và hai khối lượng cho độ dài với năm chữ số. Nếu vạch sai một phần triệu thì $R$ chỉ đổi nửa phần triệu. Các khối lượng cũng chính xác như vạch. Cái giới hạn chúng ta là mô hình, chứ không phải máy.
 :::
 
 ::: figure fig:rgd-from-gap-to-length {fig=p5-03-from-gap-to-length width=1}
@@ -66,9 +66,9 @@ Liên kết dài hơn, chiếc lược khít hơn. Ở trên là phân tử, ở
 
 ## Đó là độ dài nào? {#sec:rgd-which-length}
 
-Một bảng ghi 112,83 pm cho cùng liên kết ấy [@huberherzberg2026]. Có phải một trong hai con số sai không?
+Một bảng ghi 112,83 pm cho chính liên kết ấy [@huberherzberg2026]. Có phải một trong hai con số sai không?
 
-Không. Các nguyên tử không bao giờ đứng yên, kể cả ở trạng thái thấp nhất (@def:vib-zero-point-energy). Trong lúc phân tử quay một vòng, liên kết dao động nhiều lần, khoảng 75 lần ở $J$ = 7, nên chuyển động quay chỉ cảm thấy một giá trị trung bình. Và thung lũng thì dốc ở phía ngắn hơn là ở phía dài, nên giá trị trung bình nằm hơi ra ngoài điểm thấp nhất. Chúng ta viết $R_0$ cho độ dài lấy từ hằng số của trạng thái thấp nhất, và $R_\mathrm{e}$ cho điểm thấp nhất của thung lũng. Với carbon monoxide, $R_0$ = 113,09 pm và $R_\mathrm{e}$ = 112,83 pm.
+Không. Các nguyên tử không bao giờ đứng yên, kể cả ở trạng thái thấp nhất (@def:vib-zero-point-energy). Trong lúc phân tử quay một vòng, liên kết dao động nhiều lần, khoảng 75 lần ở $J$ = 7, nên chuyển động quay chỉ cảm thấy một giá trị trung bình. Sườn thung lũng ở phía ngắn lại dốc hơn ở phía dài, nên giá trị trung bình nằm hơi ra ngoài điểm thấp nhất. Chúng ta viết $R_0$ cho độ dài lấy từ hằng số của trạng thái thấp nhất, và $R_\mathrm{e}$ cho điểm thấp nhất của thung lũng. Với carbon monoxide, $R_0$ = 113,09 pm và $R_\mathrm{e}$ = 112,83 pm.
 
 Bạn không lấy được $R_\mathrm{e}$ từ một chiếc lược. Bạn còn cần chiếc lược của một phân tử dao động mạnh hơn, và Chương 5 sẽ tìm ra nó. Cho đến lúc ấy: khi có người nói với bạn độ dài của một liên kết với năm chữ số, hãy hỏi đó là độ dài *nào*.
 
@@ -84,7 +84,7 @@ Một cây gậy ném lên thì quay quanh khối tâm của nó. Điểm ấy n
 
 ## Thêm một neutron {#sec:rgd-one-neutron}
 
-Bây giờ trở lại dự đoán của bạn. Trong $\ce{^{13}C^{16}O}$, các electron vẫn như cũ, nên liên kết vẫn như cũ. Khối lượng rút gọn lớn hơn, 7,1724 thay vì 6,8562 u. Vậy $\tilde B$ nhỏ đi theo tỉ số $6{,}8562/7{,}1724 = 0{,}9559$, và vạch đầu tiên phải tụt từ 115,27 xuống 110,19 GHz. Các vạch *xích lại gần nhau*.
+Bây giờ trở lại dự đoán của bạn. Trong $\ce{^{13}C^{16}O}$, các electron vẫn như cũ, nên liên kết vẫn như cũ. Khối lượng rút gọn lớn hơn, 7,1724 thay vì 6,8562 u. Vậy $\tilde B$ nhỏ đi theo tỉ số $6{,}8562/7{,}1724 = 0{,}9559$, và vạch đầu tiên phải giảm từ 115,27 xuống 110,19 GHz. Các vạch *xích lại gần nhau*.
 
 Vạch thật đứng ở 110,201 GHz [@jplcatalog2026]. Ước đoán đúng đến một phần mười nghìn, và phần lệch nhỏ còn lại là thật: phân tử nặng hơn dao động ít hơn một chút, nên độ dài trung bình của nó ngắn hơn một chút, 0,006 pm. Các kính thiên văn vô tuyến nghe được cả hai vạch từ cùng một đám mây. Vì vậy chúng đếm được có bao nhiêu ¹³C bên cạnh ¹²C, ở rất xa, giữa các vì sao.
 

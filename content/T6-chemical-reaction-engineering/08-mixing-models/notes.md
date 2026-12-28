@@ -32,7 +32,7 @@ Chapter 9 looks into a grain, where molecules wander and react at the same time.
 
 ## Talk about it
 
-1. Anna in the dance hall wants many couples, and Bashir wants everybody to meet as many people as possible. Is one of them right?
+1. Bashir in the dance hall wants many couples, and Anna wants everybody to meet as many people as possible. Is one of them right?
 2. A company pays for a prediction and wants one number. You have a range. How do you explain to it that the range is worth more?
 3. In which other places do people hide a doubt behind digits? Look for one in a newspaper of this week.
 
