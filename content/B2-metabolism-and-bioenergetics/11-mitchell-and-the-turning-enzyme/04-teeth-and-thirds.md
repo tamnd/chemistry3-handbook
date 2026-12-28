@@ -10,7 +10,7 @@ $$ \frac{\ce{H+}}{\text{ATP}} = \frac{N_\mathrm{c}}{3} $$ {#eq:mtc-teeth}
 
 at the ring, where $N_\mathrm{c}$ is the number of teeth. For eight teeth it is $8/3 = 2.67$. Is your guess from the start of the chapter right?
 
-No H⁺ was cut into pieces. The ATP simply do not all cost the same. Turn the ring tooth by tooth and look when a third is full: after 3 teeth, after 6, and after 8. So the three ATP cost three, three and two H⁺, and the mean is 2.67 (@fig:mtc-teeth). A broken number in chemistry nearly always means this: somebody has taken a mean.
+No H⁺ was cut into pieces. The ATP do not all cost the same. Turn the ring tooth by tooth and look when a third is full: after 3 teeth, after 6, and after 8. So the three ATP cost three, three and two H⁺, and the mean is 2.67 (@fig:mtc-teeth). A broken number in chemistry nearly always means this: somebody has taken a mean.
 
 ::: figure fig:mtc-teeth {fig=b2-11-teeth-against-thirds width=1 interactive=teeth-against-thirds}
 Rings with 8, 10 and 14 teeth over the same three thirds. On the site you move a ring tooth by tooth, and the count runs along.

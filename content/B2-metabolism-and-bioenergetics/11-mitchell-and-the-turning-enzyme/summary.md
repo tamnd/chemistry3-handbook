@@ -9,7 +9,7 @@ A wall, a crowd, a wheel. The chain lifts H⁺, the H⁺ turns the ring, and the
 :::
 
 - *There is no molecule in between.* The chain and the ATP are joined by H⁺ on two sides of a closed wall (@law:mtc-chemiosmosis).
-- *One force, two parts.* A voltage and a difference of pH add up to the proton motive force. One unit of pH is worth about 60 mV (@eq:mtc-size).
+- *One force, two parts.* A voltage and a difference of pH add up to the proton motive force. One unit of pH is worth about 60 mV: this is @eq:mtc-size.
 - *Few make much.* Fifty thousand charges make the voltage of a small mitochondrion, and only about five H⁺ in it are free (@sec:mtc-few-make-much).
 - *The road of an H⁺:* in by one half passage, onto a tooth, nearly once around, out by the other half passage. A tooth with a charge cannot go into the oil, and that gives the direction (@sec:mtc-road).
 - *Three pockets,* open, loose, tight. Each third of a turn lets one ATP go. The work is paid when the ATP *leaves* (@sec:mtc-easy).

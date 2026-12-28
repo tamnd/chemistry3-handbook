@@ -35,7 +35,7 @@ In the middle of each tooth stands one acid group. It is a glutamate, the amino 
 In by one passage, once around with the ring, out by the other one. The two passages do not meet.
 :::
 
-Beside the ring the holder has two passages, and each of them goes only halfway through the wall. One is open to the outside, the other one to the inside [@zhou2015]. An H⁺ that wants to come in cannot go straight. This is what it does (@fig:mtc-road).
+Beside the ring the holder has two passages, and each of them goes only halfway through the wall. One is open to the outside, the other one to the inside [@zhou2015]. An H⁺ that comes in cannot go straight. This is what it does (@fig:mtc-road).
 
 1. It comes in from outside, down to the middle of the wall, and there it meets a tooth with $\ce{COO-}$.
 2. It sits down on it. Now the tooth has a $\ce{COOH}$ and no charge, so it may go out into the oil.

@@ -50,7 +50,7 @@ These numbers are computed. With a pencil line of one millimetre yours may diffe
 
 **The broken number.** You never cut a tooth, and still the mean is 2.67. Did your finger do anything strange? No. It took three steps, three steps and two.
 
-**The spring.** On the ring with eight teeth the finger stood up to 2 cm behind a mark, and that is 30° of a turn. A stiff shaft would have to break or slip there. The true one twists, and it hands the twist to the pocket a moment later. In a machine that turns without a stop the wheel need not "jump" at all.
+**The spring.** On the ring with eight teeth the finger stood up to 2 cm past a mark, and that is 30° of a turn. A stiff shaft would have to break or slip there. The true one twists, and it hands the twist to the pocket a moment later. In a machine that turns without a stop the wheel need not "jump" at all.
 
 **Many teeth or few?** Now pay. A mole of H⁺ is worth 17.4 kJ, so one ATP at the ring can cost up to 46 kJ/mol with eight teeth, 58 with ten and 81 with fourteen. That looks as if many teeth were better. But look at the other side of the bill: the ring with 14 teeth eats 14 H⁺ for the same three ATP.
 
