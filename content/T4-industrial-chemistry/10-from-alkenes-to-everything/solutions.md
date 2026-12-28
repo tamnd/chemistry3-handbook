@@ -175,7 +175,7 @@ Vinyl chloride causes cancer, and PVC is not known to; ethylene oxide, for polye
 :::
 
 ::: answer exr:ole-best-selectivity
-Old silver: $x = 0.116$, $S = 0.78$, 952 dollars. New silver: $x = 0.17$, $S = 0.83$, 852 dollars, so 100 dollars less.
+Old silver: $x = 0.116$, $S = 0.78$, 953 dollars. New silver: $x = 0.17$, $S = 0.83$, 853 dollars, so 100 dollars less.
 :::
 
 ::: hint exr:ole-best-selectivity
@@ -189,7 +189,7 @@ Write $C$ as a fraction, $(p + q/x)$ over $(S_0 - ax)$. At the lowest point the 
 
 *(c)* $x = \dfrac{-20 + \sqrt{400 + 18\,000}}{1000} = \dfrac{-20 + 135.6}{1000} = 0.116$. $S = 0.90 - 0.116 = 0.784$. $C = \dfrac{0.637}{0.784}\times\left(1000 + \dfrac{20}{0.116}\right) = 952$ dollars.
 
-*(d)* $x = \dfrac{-10 + \sqrt{100 + 9200}}{500} = 0.173$. $S = 0.834$ and $C = 852$ dollars. The plant pays 100 dollars less for each tonne. Notice that the better silver gives *two* gifts: less burns, and more may react in each pass, so less goes round.
+*(d)* $x = \dfrac{-10 + \sqrt{100 + 9200}}{500} = 0.173$. $S = 0.834$ and $C = 853$ dollars. The plant pays 100 dollars less for each tonne. Notice that the better silver gives *two* gifts: less burns, and more may react in each pass, so less goes round.
 :::
 
 ::: answer exr:ole-worth-of-a-ratio
