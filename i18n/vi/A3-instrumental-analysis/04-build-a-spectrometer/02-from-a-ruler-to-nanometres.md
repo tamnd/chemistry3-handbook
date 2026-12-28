@@ -68,7 +68,7 @@ Bạn đọc $x$ chính xác đến 0,5 mm. Chiều dài $L = 300$ mm được b
 
 *Gộp lại.* Ba sai số không liên quan gì đến nhau, nên bình phương của chúng cộng lại:
 
-$$ \sqrt{3.0^2 + 3.4^2 + 5.5^2} = 7.1 \text{ nm}. $$
+$$ \sqrt{\qty{3.0}{}^2 + \qty{3.4}{}^2 + \qty{5.5}{}^2} = \qty{7.1}{} \text{ nm}. $$
 
 Vậy kết quả là 546 nm ± 7 nm.
 
@@ -94,7 +94,7 @@ Trong một cái hộp 300 mm, vạch vàng của natri phải nằm ở 92,5 mm
 
 Đảo @eq:grt-scale lại:
 
-$$ d = \lambda\,\frac{\sqrt{x^2 + L^2}}{x} = 589.3 \times \frac{\sqrt{93.5^2 + 300^2}}{93.5} = 1980 \text{ nm}. $$
+$$ d = \lambda\,\frac{\sqrt{x^2 + L^2}}{x} = \qty{589.3}{} \times \frac{\sqrt{\qty{93.5}{}^2 + 300^2}}{\qty{93.5}{}} = 1980 \text{ nm}. $$
 
 Vậy có 505 khe trong một milimét chứ không phải 500. Từ giờ bạn dùng 1980 nm. Thang đo làm theo bao phim đã sai 4 nm ở vùng lam và 7 nm ở vùng đỏ (@fig:grt-known).
 
