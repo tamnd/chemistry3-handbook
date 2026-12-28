@@ -1100,6 +1100,36 @@ symbols:
     concept: fatigue
     volume: M3/13-how-things-fail
     local: true
+  - latex: 'a'
+    macro: ""
+    meaning: "edge of the cell, in pm; in Chapters 4, 10, 12 and 13 the same letter is the length of a crack"
+    concept: ""
+    volume: M3/03-how-to-look-inside
+    local: true
+  - latex: 'd_\mathrm{min}'
+    macro: ""
+    meaning: "smallest distance that can be told apart, in nm or pm"
+    concept: electron-microscope
+    volume: M3/03-how-to-look-inside
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "full width of a line at half of its height, without the part of the instrument, in radians in the equation and in degrees on the axis"
+    concept: ""
+    volume: M3/03-how-to-look-inside
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: "size of one crystal in a powder, in nm; elsewhere in this volume it is the length of a part"
+    concept: ""
+    volume: M3/03-how-to-look-inside
+    local: true
+  - latex: '\alpha'
+    macro: ""
+    meaning: "half the angle of the cone of light or of electrons that a lens takes in"
+    concept: electron-microscope
+    volume: M3/03-how-to-look-inside
+    local: true
   - latex: 'T_\mathrm{h}'
     macro: ""
     meaning: "temperature divided by the melting temperature, both in kelvin"

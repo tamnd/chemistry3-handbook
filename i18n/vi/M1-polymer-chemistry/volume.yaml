@@ -12,7 +12,7 @@ phys3: []
 cas: [35]
 units: SI
 lean_lib: M1
-status: draft                    # các chương tiếng Việt đến lần lượt; chưa có người nào làm thử các thí nghiệm
+status: draft                    # bản tiếng Việt đã đủ mọi chương; chưa có người nào làm thử các thí nghiệm
 chapters:
   - 01-the-bottle-the-bag-and-the-jacket
   - 02-the-fight-over-giant-molecules

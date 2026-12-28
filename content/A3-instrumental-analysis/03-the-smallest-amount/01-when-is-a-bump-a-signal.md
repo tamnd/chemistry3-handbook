@@ -41,7 +41,7 @@ Take the line that cuts off the upper 5 percent of the hill. For a bell curve it
 
 ::: law law:det-critical-level (The critical level) {evidence=lab:det-twenty-blanks lean="none: a rule that people chose; the factor is a number from the bell curve"}
 Let the readings of blanks have the mean $\bar y_\mathrm{B}$ and the well known standard deviation $s_\mathrm{B}$, and let them follow a bell curve. A line at
-$$ y_\mathrm{C} = \bar y_\mathrm{B} + 1.645\,s_\mathrm{B} $$ {#eq:det-critical-level}
+$$ y_\mathrm{C} = \bar y_\mathrm{B} + \qty{1.645}{}\,s_\mathrm{B} $$ {#eq:det-critical-level}
 gives a false alarm for 5 percent of all blanks.
 :::
 
@@ -72,7 +72,7 @@ Five percent does not sound like much. Now go back to the question from the star
 The line lets one blank pass quietly with a chance of 0.95. What is the chance that twenty blanks *all* pass quietly?
 
 The blanks do not know of each other, so the chances multiply:
-$$ 0.95 \times 0.95 \times \dots \times 0.95 = 0.95^{20} = 0.36 . $$
+$$ \qty{0.95}{} \times \qty{0.95}{} \times \dots \times \qty{0.95}{} = \qty{0.95}{}^{20} = \qty{0.36}{} . $$
 In 36 of 100 days nothing happens. On all other days, 64 of 100, there is at least one alarm.
 
 *Is it sensible?* On average $20 \times 0.05 = 1$ blank of the twenty crosses the line. So an alarm is what you should expect. It would be strange if there were almost never one.

@@ -711,7 +711,7 @@
     vi: cấu trúc tế vi
   forms:
     en: [microstructures]
-  home: M3/02-structure-at-six-scales
+  home: M3/02-structure-at-six-scales/01-nine-steps-into-a-spoon
   prerequisites: [phase, structure-property-link]
 - id: crystal-grain
   term:
@@ -719,7 +719,7 @@
     vi: hạt tinh thể
   forms:
     en: [grains]
-  home: M3/02-structure-at-six-scales
+  home: M3/02-structure-at-six-scales/02-a-crowd-of-crystals
   prerequisites: [unit-cell, point-defect]
 - id: grain-boundary
   term:
@@ -727,13 +727,13 @@
     vi: biên giới hạt
   forms:
     en: [grain boundaries]
-  home: M3/02-structure-at-six-scales
+  home: M3/02-structure-at-six-scales/03-borders
   prerequisites: [crystal-grain]
 - id: porosity
   term:
     en: porosity
     vi: độ xốp
-  home: M3/02-structure-at-six-scales
+  home: M3/02-structure-at-six-scales/04-pores
   prerequisites: [microstructure]
 - id: electron-microscope
   term:
@@ -741,13 +741,13 @@
     vi: kính hiển vi điện tử
   forms:
     en: [electron microscopes]
-  home: M3/03-how-to-look-inside
+  home: M3/03-how-to-look-inside/03-seeing-with-electrons
   prerequisites: [microstructure]
 - id: thermogravimetry
   term:
     en: thermogravimetry
     vi: phân tích nhiệt trọng lượng
-  home: M3/03-how-to-look-inside
+  home: M3/03-how-to-look-inside/04-a-balance-in-an-oven
   prerequisites: [solid-state-reaction]
 - id: mechanical-stress
   term:
@@ -813,7 +813,7 @@
     vi: bản đồ tính chất
   forms:
     en: [property maps]
-  home: M3/05-choosing-by-numbers
+  home: M3/05-choosing-by-numbers/03-a-map-of-all-solids
   prerequisites: [young-modulus]
 - id: performance-index
   term:
@@ -821,7 +821,7 @@
     vi: chỉ số hiệu năng
   forms:
     en: [performance indices]
-  home: M3/05-choosing-by-numbers
+  home: M3/05-choosing-by-numbers/02-taking-out-the-free-size
   prerequisites: [young-modulus]
 - id: dopant
   term:

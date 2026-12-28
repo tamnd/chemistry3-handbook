@@ -1,0 +1,6 @@
+solid,order,left,parts,gas,gas_count,middle_c,width_c
+Al(OH)3,1,AlO(OH),1,H2O,1,270,9
+Al(OH)3,2,Al2O3,0.5,H2O,0.5,330,14
+AlO(OH),1,Al2O3,0.5,H2O,0.5,480,16
+CaCO3,1,CaO,1,CO2,1,750,20
+Mg(OH)2,1,MgO,1,H2O,1,390,12

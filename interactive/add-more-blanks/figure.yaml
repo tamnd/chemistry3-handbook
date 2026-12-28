@@ -21,23 +21,23 @@ readout:
     unit: ""
     digits: 3
   - key: low
-    label: {en: "Lowest of the hundred limits", vi: "Giới hạn thấp nhất trong một trăm"}
+    label: {en: "Lowest of the hundred limits", vi: "Thấp nhất trong một trăm giới hạn"}
     unit: "µg/L"
     digits: 2
   - key: high
-    label: {en: "Highest of the hundred limits", vi: "Giới hạn cao nhất trong một trăm"}
+    label: {en: "Highest of the hundred limits", vi: "Cao nhất trong một trăm giới hạn"}
     unit: "µg/L"
     digits: 2
 say:
   three:
     en: "The highest limit is more than three times the lowest one."
-    vi: "Giới hạn cao nhất lớn hơn ba lần giới hạn thấp nhất."
+    vi: "Giới hạn cao nhất gấp hơn ba lần giới hạn thấp nhất."
   two:
     en: "The highest limit is more than twice the lowest one."
-    vi: "Giới hạn cao nhất lớn hơn hai lần giới hạn thấp nhất."
+    vi: "Giới hạn cao nhất gấp hơn hai lần giới hạn thấp nhất."
   near:
     en: "The highest limit is less than twice the lowest one."
-    vi: "Giới hạn cao nhất chưa đến hai lần giới hạn thấp nhất."
+    vi: "Giới hạn cao nhất chưa bằng hai lần giới hạn thấp nhất."
 checks:
   - in: {n: 5, drawing: 1}
     out: {factor: 2.131846786327, low: 0.8732604776322, high: 4.442186876959, say: three}
