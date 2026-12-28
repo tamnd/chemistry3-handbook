@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure p10-14-in-and-out-of-the-body from figs/P10/p10-14-amounts.py, function inout; no label -->
-<metadata id="m3-figure">{"name": "p10-14-in-and-out-of-the-body", "source": "figs/P10/p10-14-amounts.py", "function": "inout", "labels": [], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "Units in the body against days. The curve rises to a half of the level after 100 days and comes near the level of 144 units after 400 days. After that it falls to a half every 100 days."}</metadata>
+<!-- figure p10-14-in-and-out-of-the-body from figs/P10/p10-14-amounts.py, function inout; fig:fal-in-and-out -->
+<metadata id="m3-figure">{"name": "p10-14-in-and-out-of-the-body", "source": "figs/P10/p10-14-amounts.py", "function": "inout", "labels": ["fig:fal-in-and-out"], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "Units in the body against days. The curve rises to a half of the level after 100 days and comes near the level of 144 units after 400 days. After that it falls to a half every 100 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

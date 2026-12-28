@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="191.07pt" viewBox="0 0 368.18 191.07">
-<!-- figure p10-14-moving-away-has-a-price from figs/P10/p10-14-field.py, function moving; no label -->
-<metadata id="m3-figure">{"name": "p10-14-moving-away-has-a-price", "source": "figs/P10/p10-14-field.py", "function": "moving", "labels": [], "sha256": "a50aee2e2cc262155eb99aff4f45a957c53045ace7dde276a928233bd8063a97", "kind": "drawing", "alt": "A plain house at dusk with dark windows and a closed door. Around it stand words: home, work, neighbours, school friends, care for the old, sleep, a good name."}</metadata>
+<!-- figure p10-14-moving-away-has-a-price from figs/P10/p10-14-field.py, function moving; fig:fal-moving -->
+<metadata id="m3-figure">{"name": "p10-14-moving-away-has-a-price", "source": "figs/P10/p10-14-field.py", "function": "moving", "labels": ["fig:fal-moving"], "sha256": "a50aee2e2cc262155eb99aff4f45a957c53045ace7dde276a928233bd8063a97", "kind": "drawing", "alt": "A plain house at dusk with dark windows and a closed door. Around it stand words: home, work, neighbours, school friends, care for the old, sleep, a good name."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

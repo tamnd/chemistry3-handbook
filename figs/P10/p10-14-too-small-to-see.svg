@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure p10-14-too-small-to-see from figs/P10/p10-14-counts.py, function small; no label -->
-<metadata id="m3-figure">{"name": "p10-14-too-small-to-see", "source": "figs/P10/p10-14-counts.py", "function": "small", "labels": [], "sha256": "6991d38da7d247da720782f7eea2b28f673ad027d0c54b704fbb81496d761e39", "kind": "graph", "alt": "Two bell curves over the number of cases among 100,000 people. The first has its middle at 39,000, the second at 39,100. Each is so wide, 154 to each side, that they nearly cover each other."}</metadata>
+<!-- figure p10-14-too-small-to-see from figs/P10/p10-14-counts.py, function small; fig:fal-too-small -->
+<metadata id="m3-figure">{"name": "p10-14-too-small-to-see", "source": "figs/P10/p10-14-counts.py", "function": "small", "labels": ["fig:fal-too-small"], "sha256": "9a6fdab52f23434be04d694209469a6d151daad3216b6d69b8160f7a36878fa8", "kind": "graph", "alt": "Two bell curves over the number of cases among 100,000 people. The first has its middle at 39,000, the second at 39,100. Each is so wide, 154 to each side, that they nearly cover each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

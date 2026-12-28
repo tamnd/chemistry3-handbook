@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.62pt" height="219.87pt" viewBox="0 0 370.62 219.87">
-<!-- figure p10-14-opening-two-springs from figs/P10/p10-14-field.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "p10-14-opening-two-springs", "source": "figs/P10/p10-14-field.py", "function": "opening", "labels": [], "sha256": "5fa00abbc40f85878dc1898561edcee11aea0bcfcd2cc535d7e7d63ee962e7e6", "kind": "drawing", "alt": "A meadow with a cow under a pale cloud, and below it the soil cut open. In the upper soil lie two bands of small dots that overlap: grey ones, marked 1963, a little deeper, and red ones, marked 1986, above them."}</metadata>
+<!-- figure p10-14-opening-two-springs from figs/P10/p10-14-field.py, function opening; fig:fal-opening -->
+<metadata id="m3-figure">{"name": "p10-14-opening-two-springs", "source": "figs/P10/p10-14-field.py", "function": "opening", "labels": ["fig:fal-opening"], "sha256": "a50aee2e2cc262155eb99aff4f45a957c53045ace7dde276a928233bd8063a97", "kind": "drawing", "alt": "A meadow with a cow under a pale cloud, and below it the soil cut open. In the upper soil lie two bands of small dots that overlap: grey ones, marked 1963, a little deeper, and red ones, marked 1986, above them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

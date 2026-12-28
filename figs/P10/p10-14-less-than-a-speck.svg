@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.77pt" height="169.47pt" viewBox="0 0 365.77 169.47">
-<!-- figure p10-14-less-than-a-speck from figs/P10/p10-14-amounts.py, function speck; no label -->
-<metadata id="m3-figure">{"name": "p10-14-less-than-a-speck", "source": "figs/P10/p10-14-amounts.py", "function": "speck", "labels": [], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "Three flat bars on an axis with steps of ten, from 0.1 to 100,000 nanograms. Caesium-137 on the middle field 0.73 nanograms, on the highest field 16 nanograms, a grain of table salt 60,000 nanograms. Between the bars: times 22 and times 3700."}</metadata>
+<!-- figure p10-14-less-than-a-speck from figs/P10/p10-14-amounts.py, function speck; fig:fal-speck -->
+<metadata id="m3-figure">{"name": "p10-14-less-than-a-speck", "source": "figs/P10/p10-14-amounts.py", "function": "speck", "labels": ["fig:fal-speck"], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "Three flat bars on an axis with steps of ten, from 0.1 to 100,000 nanograms. Caesium-137 on the middle field 0.73 nanograms, on the highest field 16 nanograms, a grain of table salt 60,000 nanograms. Between the bars: times 22 and times 3700."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

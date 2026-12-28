@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure p10-14-check-who-is-who from figs/P10/p10-14-amounts.py, function who; no label -->
-<metadata id="m3-figure">{"name": "p10-14-check-who-is-who", "source": "figs/P10/p10-14-amounts.py", "function": "who", "labels": [], "sha256": "a5edd78f984fbfeeca5fc3dec93a73f4b790e39b037eb9672a058e79529e4702", "kind": "drawing", "alt": "A table of shares left. Row P: 0.973 after 30 days, 0.715 after a year, 0.035 after ten years. Row Q: 0.075, 2 times ten to the minus 14, 0. Row R: 0.998, 0.977, 0.794."}</metadata>
+<!-- figure p10-14-check-who-is-who from figs/P10/p10-14-amounts.py, function who; fig:fal-check-who -->
+<metadata id="m3-figure">{"name": "p10-14-check-who-is-who", "source": "figs/P10/p10-14-amounts.py", "function": "who", "labels": ["fig:fal-check-who"], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "drawing", "alt": "A table of shares left. Row P: 0.973 after 30 days, 0.715 after a year, 0.035 after ten years. Row Q: 0.075, 2 times ten to the minus 14, 0. Row R: 0.998, 0.977, 0.794."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

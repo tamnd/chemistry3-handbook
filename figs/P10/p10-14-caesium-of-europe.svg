@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure p10-14-caesium-of-europe from figs/P10/p10-14-amounts.py, function europe; no label -->
-<metadata id="m3-figure">{"name": "p10-14-caesium-of-europe", "source": "figs/P10/p10-14-amounts.py", "function": "europe", "labels": [], "sha256": "50b17a549df2888035f6a2f341a2f338e2f3265a6e938a37c5825220ad0bad66", "kind": "graph", "alt": "Four columns in petabecquerel. 1963: 3.9 from the tests. April 1986 before the rain: 2.3. After the rain: 2.3 from the tests and 3.1 from the accident, together 5.4. 2009: 1.4 and 1.8, together 3.2. Thin lines show the doubts."}</metadata>
+<!-- figure p10-14-caesium-of-europe from figs/P10/p10-14-amounts.py, function europe; fig:fal-europe -->
+<metadata id="m3-figure">{"name": "p10-14-caesium-of-europe", "source": "figs/P10/p10-14-amounts.py", "function": "europe", "labels": ["fig:fal-europe"], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "Four columns in petabecquerel. 1963: 3.9 from the tests. April 1986 before the rain: 2.3. After the rain: 2.3 from the tests and 3.1 from the accident, together 5.4. 2009: 1.4 and 1.8, together 3.2. Thin lines show the doubts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

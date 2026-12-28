@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure p10-14-curve-that-turned-in-1963 from figs/P10/p10-14-rock.py, function carbon; no label -->
-<metadata id="m3-figure">{"name": "p10-14-curve-that-turned-in-1963", "source": "figs/P10/p10-14-rock.py", "function": "carbon", "labels": [], "sha256": "6772d0cc996fcd9cc9d1b7060d0dfcc07d14f7d9acded2d9136536fa2126d7fc", "kind": "graph", "alt": "Points for each year from 1950 to 2015. The difference of carbon-14 is near zero until 1955, climbs to 836 parts per thousand in 1964 and falls after that, to 265 in 1980 and near 20 in 2015. A line at August 1963 marks the treaty."}</metadata>
+<!-- figure p10-14-curve-that-turned-in-1963 from figs/P10/p10-14-rock.py, function carbon; fig:fal-carbon -->
+<metadata id="m3-figure">{"name": "p10-14-curve-that-turned-in-1963", "source": "figs/P10/p10-14-rock.py", "function": "carbon", "labels": ["fig:fal-carbon"], "sha256": "6772d0cc996fcd9cc9d1b7060d0dfcc07d14f7d9acded2d9136536fa2126d7fc", "kind": "graph", "alt": "Points for each year from 1950 to 2015. The difference of carbon-14 is near zero until 1955, climbs to 836 parts per thousand in 1964 and falls after that, to 265 in 1980 and near 20 in 2015. A line at August 1963 marks the treaty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

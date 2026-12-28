@@ -1,0 +1,13 @@
+key: nobeljoliot1935
+type: web
+authors: ["Frédéric Joliot"]
+last_names: [Joliot]
+title: "Chemical evidence of the transmutation of elements (Nobel Lecture, December 12, 1935)"
+publisher: "The Nobel Foundation"
+year: 1935
+url: "https://www.nobelprize.org/uploads/2018/06/joliot-fred-lecture.pdf"
+accessed: 2026-12-28
+open: true
+note: "How the activity of 1934 was shown to belong to a new element."
+uses:
+  P10/10: "The chemical proof of 1934 and what was known of the new nuclides."

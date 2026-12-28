@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.36pt" height="198.07pt" viewBox="0 0 370.36 198.07">
-<!-- figure p10-14-hard-to-see from figs/P10/p10-14-chemistry.py, function hard; no label -->
-<metadata id="m3-figure">{"name": "p10-14-hard-to-see", "source": "figs/P10/p10-14-chemistry.py", "function": "hard", "labels": [], "sha256": "88840c7d43cfef0d76dd44715ca25477ad41eb2da54bffca7ddb10513f04dae9", "kind": "spectrum", "alt": "Two spectra over the energy. Left: a flat, low ground and one narrow line at 662 kiloelectronvolts, named caesium-137. Right: two broad hills, one that ends at 546 and one that ends at 2280 kiloelectronvolts, without any line."}</metadata>
+<!-- figure p10-14-hard-to-see from figs/P10/p10-14-chemistry.py, function hard; fig:fal-hard -->
+<metadata id="m3-figure">{"name": "p10-14-hard-to-see", "source": "figs/P10/p10-14-chemistry.py", "function": "hard", "labels": ["fig:fal-hard"], "sha256": "88840c7d43cfef0d76dd44715ca25477ad41eb2da54bffca7ddb10513f04dae9", "kind": "spectrum", "alt": "Two spectra over the energy. Left: a flat, low ground and one narrow line at 662 kiloelectronvolts, named caesium-137. Right: two broad hills, one that ends at 546 and one that ends at 2280 kiloelectronvolts, without any line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

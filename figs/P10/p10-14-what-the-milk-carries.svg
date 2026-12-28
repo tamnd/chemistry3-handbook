@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure p10-14-what-the-milk-carries from figs/P10/p10-14-amounts.py, function milk; no label -->
-<metadata id="m3-figure">{"name": "p10-14-what-the-milk-carries", "source": "figs/P10/p10-14-amounts.py", "function": "milk", "labels": [], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "A curve that rises steeply from zero and flattens towards 100 percent. After one half-life, 8 days, the milk has carried 50 percent, after two 75 percent, after three 87.5 percent."}</metadata>
+<!-- figure p10-14-what-the-milk-carries from figs/P10/p10-14-amounts.py, function milk; fig:fal-milk -->
+<metadata id="m3-figure">{"name": "p10-14-what-the-milk-carries", "source": "figs/P10/p10-14-amounts.py", "function": "milk", "labels": ["fig:fal-milk"], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "A curve that rises steeply from zero and flattens towards 100 percent. After one half-life, 8 days, the milk has carried 50 percent, after two 75 percent, after three 87.5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

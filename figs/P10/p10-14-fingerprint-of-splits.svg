@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.99pt" height="205.47pt" viewBox="0 0 366.99 205.47">
-<!-- figure p10-14-fingerprint-of-splits from figs/P10/p10-14-rock.py, function neodymium; no label -->
-<metadata id="m3-figure">{"name": "p10-14-fingerprint-of-splits", "source": "figs/P10/p10-14-rock.py", "function": "neodymium", "labels": [], "sha256": "6772d0cc996fcd9cc9d1b7060d0dfcc07d14f7d9acded2d9136536fa2126d7fc", "kind": "graph", "alt": "Seven groups of three columns, one group for each isotope of neodymium. For 142: nature 27, splits 0, Oklo 1.4 percent. For 143: 12, 29, 22. For 144: 24, 27, 32. For 145: 8, 19, 18. For 146: 17, 14, 16. For 148: 6, 8, 8. For 150: 6, 3, 3."}</metadata>
+<!-- figure p10-14-fingerprint-of-splits from figs/P10/p10-14-rock.py, function neodymium; fig:fal-neodymium -->
+<metadata id="m3-figure">{"name": "p10-14-fingerprint-of-splits", "source": "figs/P10/p10-14-rock.py", "function": "neodymium", "labels": ["fig:fal-neodymium"], "sha256": "6772d0cc996fcd9cc9d1b7060d0dfcc07d14f7d9acded2d9136536fa2126d7fc", "kind": "graph", "alt": "Seven groups of three columns, one group for each isotope of neodymium. For 142: nature 27, splits 0, Oklo 1.4 percent. For 143: 12, 29, 22. For 144: 24, 27, 32. For 145: 8, 19, 18. For 146: 17, 14, 16. For 148: 6, 8, 8. For 150: 6, 3, 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

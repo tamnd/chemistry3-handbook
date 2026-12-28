@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
-<!-- figure p10-14-two-accidents-two-tables from figs/P10/p10-14-counts.py, function two; no label -->
-<metadata id="m3-figure">{"name": "p10-14-two-accidents-two-tables", "source": "figs/P10/p10-14-counts.py", "function": "two", "labels": [], "sha256": "9a6fdab52f23434be04d694209469a6d151daad3216b6d69b8160f7a36878fa8", "kind": "drawing", "alt": "A table with the columns 1986 and 2011. Iodine-131 into the air 1760 and 120 petabecquerel, caesium-137 85 and 10. Came down: over much of Europe; mostly on the sea. Milk: in many villages not controlled in time; controlled within days. Had to leave: 115,000 and later 220,000 more; 118,000. Seen in the health of residents: more cancers of the thyroid; no rise that can be traced to the radiation."}</metadata>
+<!-- figure p10-14-two-accidents-two-tables from figs/P10/p10-14-counts.py, function two; fig:fal-two-accidents -->
+<metadata id="m3-figure">{"name": "p10-14-two-accidents-two-tables", "source": "figs/P10/p10-14-counts.py", "function": "two", "labels": ["fig:fal-two-accidents"], "sha256": "9a6fdab52f23434be04d694209469a6d151daad3216b6d69b8160f7a36878fa8", "kind": "drawing", "alt": "A table with the columns 1986 and 2011. Iodine-131 into the air 1760 and 120 petabecquerel, caesium-137 85 and 10. Came down: over much of Europe; mostly on the sea. Milk: in many villages not controlled in time; controlled within days. Had to leave: 115,000 and later 220,000 more; 118,000. Seen in the health of residents: more cancers of the thyroid; no rise that can be traced to the radiation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

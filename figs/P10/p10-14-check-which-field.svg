@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure p10-14-check-which-field from figs/P10/p10-14-chemistry.py, function field; no label -->
-<metadata id="m3-figure">{"name": "p10-14-check-which-field", "source": "figs/P10/p10-14-chemistry.py", "function": "field", "labels": [], "sha256": "cc8942eedabd79885340bf29233feb52ee41f90af170a80a9d37b27e417215f2", "kind": "drawing", "alt": "A table of two fields. Deposit: 10 and 10 kilobecquerel per square metre. Clay: much, little. Potassium in the soil: much, little. Slope: flat, flat. Used as: meadow, meadow."}</metadata>
+<!-- figure p10-14-check-which-field from figs/P10/p10-14-chemistry.py, function field; fig:fal-check-field -->
+<metadata id="m3-figure">{"name": "p10-14-check-which-field", "source": "figs/P10/p10-14-chemistry.py", "function": "field", "labels": ["fig:fal-check-field"], "sha256": "88840c7d43cfef0d76dd44715ca25477ad41eb2da54bffca7ddb10513f04dae9", "kind": "drawing", "alt": "A table of two fields. Deposit: 10 and 10 kilobecquerel per square metre. Clay: much, little. Potassium in the soil: much, little. Slope: flat, flat. Used as: meadow, meadow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

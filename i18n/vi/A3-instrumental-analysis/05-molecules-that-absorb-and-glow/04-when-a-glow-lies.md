@@ -65,7 +65,7 @@ Một loại nước tonic có 65 mg quinine trong một lít. Nó nằm trong c
 *Nhìn lại.* 92 phần trăm ánh sáng mất trước khi đến vách bên kia, và phần lớn mất trước chỗ giữa. Giá trị $\varepsilon$ này là của acid mạnh trong phòng thí nghiệm. Trong chai, acid yếu hơn, nên con số thật là một con số khác. Dù vậy, cái đầu tối vẫn có ở đó.
 :::
 
-@fig:glw-bends vẽ ánh huỳnh quang mà ba đầu dò sẽ thấy. Đường thẳng là lời hứa của @law:glw-little. Đường này cong đi, rồi nằm ngang là của cả cái cốc. Đường thứ ba là của một phần năm ở giữa. Nó có đỉnh ở độ hấp thụ 0,88, với quinine là 53 mg/L. *Từ đó trở đi, nhiều hơn lại cho ít hơn.*
+@fig:glw-bends vẽ ánh huỳnh quang mà ba đầu dò sẽ thấy. Đường thẳng là lời hứa của @law:glw-little. Đường cong đi rồi nằm ngang là của cả cái cốc. Đường thứ ba là của một phần năm ở giữa. Nó có đỉnh ở độ hấp thụ 0,88, với quinine là 53 mg/L. *Từ đó trở đi, nhiều hơn lại cho ít hơn.*
 
 ::: figure fig:glw-bends {fig=a3-05-glow-bends-down width=1}
 Ánh huỳnh quang theo nồng độ quinine, tính cho một cuvette 1 cm. Đường nét đứt là điều bạn mong. Hai lượng khác nhau có thể cho cùng một ánh huỳnh quang.

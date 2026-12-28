@@ -6,7 +6,7 @@ The table on the wall ends with 118. Did matter stop there, or did we?
 
 ## Fifty years, fifteen elements {#sec:edg-new-elements}
 
-Nature gives us elements up to uranium in amounts that one can hold. Everything beyond it is made by people, apart from traces. In the first decades after 1940 the new elements came in amounts for a balance, then in amounts for a counter. From element 104 on it is atoms.
+Nature gives us most of the elements up to uranium in amounts that one can hold. Everything beyond it is made by people, apart from traces. In the first decades after 1940 the new elements came in amounts for a balance, then in amounts for a counter. From element 104 on it is atoms.
 
 ::: definition def:edg-superheavy (Superheavy element) {lean="none: a definition"}
 A **superheavy element** is an element with 104 or more protons. These are the elements that stand behind the actinides in the table, and today they go from rutherfordium (104) to oganesson (118).

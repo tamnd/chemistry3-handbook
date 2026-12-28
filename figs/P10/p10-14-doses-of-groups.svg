@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.8pt" height="169.47pt" viewBox="0 0 365.8 169.47">
-<!-- figure p10-14-doses-of-groups from figs/P10/p10-14-counts.py, function doses; no label -->
-<metadata id="m3-figure">{"name": "p10-14-doses-of-groups", "source": "figs/P10/p10-14-counts.py", "function": "doses", "labels": [], "sha256": "9a6fdab52f23434be04d694209469a6d151daad3216b6d69b8160f7a36878fa8", "kind": "graph", "alt": "Four flat bars in millisievert. Workers of 1986 to 1990: 120. People who had to leave in 1986: 30. Residents of regions with a deposit, in 20 years: 9. Nature, in 20 years: 48."}</metadata>
+<!-- figure p10-14-doses-of-groups from figs/P10/p10-14-counts.py, function doses; fig:fal-doses -->
+<metadata id="m3-figure">{"name": "p10-14-doses-of-groups", "source": "figs/P10/p10-14-counts.py", "function": "doses", "labels": ["fig:fal-doses"], "sha256": "9a6fdab52f23434be04d694209469a6d151daad3216b6d69b8160f7a36878fa8", "kind": "graph", "alt": "Four flat bars in millisievert. Workers of 1986 to 1990: 120. People who had to leave in 1986: 30. Residents of regions with a deposit, in 20 years: 9. Nature, in 20 years: 48."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

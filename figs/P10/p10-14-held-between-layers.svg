@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure p10-14-held-between-layers from figs/P10/p10-14-chemistry.py, function clay; no label -->
-<metadata id="m3-figure">{"name": "p10-14-held-between-layers", "source": "figs/P10/p10-14-chemistry.py", "function": "clay", "labels": [], "sha256": "88840c7d43cfef0d76dd44715ca25477ad41eb2da54bffca7ddb10513f04dae9", "kind": "drawing", "alt": "Two thick layers of a mica that open to the right like a wedge. Between them potassium ions sit deep inside, then a caesium ion that touches both layers. Outside, where the wedge is wide, a calcium ion with six water molecules around it, too large to get in."}</metadata>
+<!-- figure p10-14-held-between-layers from figs/P10/p10-14-chemistry.py, function clay; fig:fal-clay -->
+<metadata id="m3-figure">{"name": "p10-14-held-between-layers", "source": "figs/P10/p10-14-chemistry.py", "function": "clay", "labels": ["fig:fal-clay"], "sha256": "88840c7d43cfef0d76dd44715ca25477ad41eb2da54bffca7ddb10513f04dae9", "kind": "drawing", "alt": "Two thick layers of a mica that open to the right like a wedge. Between them potassium ions sit deep inside, then a caesium ion that touches both layers. Outside, where the wedge is wide, a calcium ion with six water molecules around it, too large to get in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

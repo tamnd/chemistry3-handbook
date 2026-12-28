@@ -103,7 +103,7 @@ $$ \kappa = \frac{I\,d}{A\,(U - U_0)}. $$ {#eq:mob-lab}
 3. *Loãng.* Chia $\kappa$ của giấm loãng cho $\kappa$ của giấm. Bề rộng của hộp, độ sâu và khoảng cách tự mất đi trong tỉ số này, vì chúng giống nhau ở cả hai. Đây là con số trả lời câu hỏi.
 4. *Muối.* Chia $\kappa$ của giấm có muối cho $\kappa$ của giấm.
 
-Từ các tổng của chương này, chúng tôi chờ đợi những giá trị sau, cho một căn phòng từ 18 đến 25 °C.
+Từ các tổng của chương này, chúng tôi dự đoán những giá trị sau, cho một căn phòng từ 18 đến 25 °C.
 
 | | giấm loãng | giấm | giấm có muối |
 | --- | --- | --- | --- |
@@ -120,7 +120,7 @@ Với muối, các viên gạch giới hạn sẽ cho 12 lần. Chúng tôi đã
 Chín phần nước làm gì với giấm và với hydrochloric acid loãng 0,01 mol/L. Tính từ các giá trị giới hạn. Acid mạnh giảm còn một phần mười, acid yếu còn khoảng một phần ba.
 :::
 
-Chúng tôi không ghi chính cường độ dòng điện, vì không ai tính được nó từ chương này. Nó tuỳ thuộc vào bề mặt của hai kim loại. Nếu hai kim loại cho trọn một vôn, các điện trở sẽ cho phép 0,4 mA trong giấm loãng, 1 mA trong giấm và 5 mA trong giấm có muối. Hãy chờ đợi ít hơn thế.
+Chúng tôi không ghi chính cường độ dòng điện, vì không ai tính được nó từ chương này. Nó tuỳ thuộc vào bề mặt của hai kim loại. Nếu hai kim loại cho trọn một vôn, các điện trở sẽ cho phép 0,4 mA trong giấm loãng, 1 mA trong giấm và 5 mA trong giấm có muối. Con số thật sẽ nhỏ hơn thế.
 
 Bạn đã đạt mục tiêu khi có ba thứ. Đó là cùng một $\kappa$ ở hai khoảng cách, một tỉ số cho giấm loãng gấp mười, và một câu nói ai mang điện sau khi có muối.
 

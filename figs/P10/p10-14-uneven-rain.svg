@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.84pt" height="162.27pt" viewBox="0 0 364.84 162.27">
-<!-- figure p10-14-uneven-rain from figs/P10/p10-14-amounts.py, function uneven; no label -->
-<metadata id="m3-figure">{"name": "p10-14-uneven-rain", "source": "figs/P10/p10-14-amounts.py", "function": "uneven", "labels": [], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "Four flat bars in becquerel per square metre in 2009: lowest fields in the plain of the Po less than 600, middle field 2349, Friuli Venezia Giulia 35,920, Ticino 52,370."}</metadata>
+<!-- figure p10-14-uneven-rain from figs/P10/p10-14-amounts.py, function uneven; fig:fal-uneven -->
+<metadata id="m3-figure">{"name": "p10-14-uneven-rain", "source": "figs/P10/p10-14-amounts.py", "function": "uneven", "labels": ["fig:fal-uneven"], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "Four flat bars in becquerel per square metre in 2009: lowest fields in the plain of the Po less than 600, middle field 2349, Friuli Venezia Giulia 35,920, Ticino 52,370."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

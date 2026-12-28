@@ -10,7 +10,7 @@ The bottle of the opening page has come back, four times over. Somebody has coun
 
 *The story.* Four equal bottles were filled with one pipette from the same clear liquid, which held a trace of lanthanum-140. Bottle 0 was opened at once, and the others after one, two and three days. Each time the liquid was poured through a filter. Then four things were counted: the liquid, the emptied bottle, the filter and the pipette. Each bottle had received 10,000 counts per minute at the beginning. All this is *invented*, and so are the counts.
 
-*Before you start.* After three days the liquid shows about an eighth of what it had. How much of this is decay, and how much is loss? My guess: ______.
+*Before you start.* After three days the liquid shows about an eighth of what it had. Of what is gone, how much is decay, and how much is loss? My guess: ______.
 
 | Day | Liquid | Bottle | Filter | Pipette |
 | ---: | ---: | ---: | ---: | ---: |
@@ -52,11 +52,11 @@ The bottle of the opening page has come back, four times over. Somebody has coun
 
 ## What the books say {#sec:inv-books}
 
-Of the eighth that was left after three days, decay explains the greater part: 29 percent have not decayed. Of these the liquid holds only 42 of 100. The wall did most of its work on the first day. Then the curve gets flat, as if the wall and the water had come to an agreement. The seats are not full, for a trace never fills them. It is the *share* that has settled (@sec:inv-gram).
+Of what is gone from the liquid after three days, decay explains the greater part: 71 percent of all atoms have decayed. Of the 29 percent that have not, the liquid holds only 42 of 100. The wall did most of its work on the first day. Then the curve gets flat, as if the wall and the water had come to an agreement. The seats are not full, for a trace never fills them. It is the *share* that has settled (@sec:inv-gram).
 
 The pipette has held about three percent since the first minute. It touched the liquid once, before the clock began, and it says the same thing each day. The filter catches more each day. A filter that takes more and more from a clear liquid tells that something in the liquid has changed: the trace has found dust, and the dust stays on the filter.
 
-And the books do not close. About four percent are missing, in every row. The scatter of the counts makes about one percent of it, up and down. But the loss is there each time, and it does not grow. So it happened once and at the start, before the bottles stood. We have not counted the vessel from which all four were filled, nor the stoppers. *A balance that does not close is a result.* It says that there is one more place to look at.
+And the books do not close. About four percent are missing, in every row. The scatter of the counts makes one or two percent of it, up and down. But the loss is there each time, and it does not grow. So it happened once and at the start, before the bottles stood. We have not counted the vessel from which all four were filled, nor the stoppers. *A balance that does not close is a result.* It says that there is one more place to look at.
 
 ::: check chk:inv-books
 1. A colleague forgets the correction for decay. What does he say about the bottle on day 3, compared with day 1?

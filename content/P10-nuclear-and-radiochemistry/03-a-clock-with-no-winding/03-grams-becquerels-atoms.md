@@ -48,7 +48,7 @@ A balance gives grams. The law needs atoms. The bridge is the mole: mass over mo
 
 $$ \mathcal{A} = \frac{\ln 2}{t_{1/2}}\,\frac{m\,N_\mathrm{A}}{M}. $$ {#eq:clk-grams}
 
-Here $M$ is the molar mass of the nuclide. In g/mol it is the mass number, to better than one in a thousand for a heavy nuclide.
+Here $M$ is the molar mass of the nuclide, as in P1. In Chapters 1 and 2 of this volume $M$ is the mass number. Mixing them up does little harm here: for a heavy nuclide the molar mass in g/mol is the mass number, to better than one in a thousand.
 
 ::: example ex:clk-caesium-gram (One gram of caesium-137)
 Caesium-137 has the half-life 30.08 years [@iaealivechart2026]. How many decays per second has one gram?

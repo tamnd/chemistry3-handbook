@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure p10-14-problem-lake-mud from figs/P10/p10-14-rock.py, function lake; no label -->
-<metadata id="m3-figure">{"name": "p10-14-problem-lake-mud", "source": "figs/P10/p10-14-rock.py", "function": "lake", "labels": [], "sha256": "6772d0cc996fcd9cc9d1b7060d0dfcc07d14f7d9acded2d9136536fa2126d7fc", "kind": "graph", "alt": "Flat bars of caesium-137 for each centimetre of mud, from 0 at the top to 32 centimetres. There is a high peak at 12 centimetres and a lower one at 21 centimetres. Between them the bars are low but not zero. A grey layer of ash lies at 30 centimetres."}</metadata>
+<!-- figure p10-14-problem-lake-mud from figs/P10/p10-14-rock.py, function lake; fig:fal-problem-mud -->
+<metadata id="m3-figure">{"name": "p10-14-problem-lake-mud", "source": "figs/P10/p10-14-rock.py", "function": "lake", "labels": ["fig:fal-problem-mud"], "sha256": "6772d0cc996fcd9cc9d1b7060d0dfcc07d14f7d9acded2d9136536fa2126d7fc", "kind": "graph", "alt": "Flat bars of caesium-137 for each centimetre of mud, from 0 at the top to 32 centimetres. There is a high peak at 12 centimetres and a lower one at 21 centimetres. Between them the bars are low but not zero. A grey layer of ash lies at 30 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

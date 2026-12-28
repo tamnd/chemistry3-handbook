@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure p10-14-check-which-word from figs/P10/p10-14-counts.py, function word; no label -->
-<metadata id="m3-figure">{"name": "p10-14-check-which-word", "source": "figs/P10/p10-14-counts.py", "function": "word", "labels": [], "sha256": "9a6fdab52f23434be04d694209469a6d151daad3216b6d69b8160f7a36878fa8", "kind": "drawing", "alt": "Five numbered sentences. 1: 30 workers died within weeks. 2: The mean dose of the 115,000 was 30 millisievert. 3: Until 2015 there were 19,233 cancers of the thyroid. 4: About a quarter of them is due to the radiation. 5: Nobody will ever be healthy here again."}</metadata>
+<!-- figure p10-14-check-which-word from figs/P10/p10-14-counts.py, function word; fig:fal-check-word -->
+<metadata id="m3-figure">{"name": "p10-14-check-which-word", "source": "figs/P10/p10-14-counts.py", "function": "word", "labels": ["fig:fal-check-word"], "sha256": "9a6fdab52f23434be04d694209469a6d151daad3216b6d69b8160f7a36878fa8", "kind": "drawing", "alt": "Five numbered sentences. 1: 30 workers died within weeks. 2: The mean dose of the 115,000 was 30 millisievert. 3: Until 2015 there were 19,233 cancers of the thyroid. 4: About a quarter of them is due to the radiation. 5: Nobody will ever be healthy here again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

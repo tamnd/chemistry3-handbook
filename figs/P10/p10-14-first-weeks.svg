@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure p10-14-first-weeks from figs/P10/p10-14-amounts.py, function weeks; no label -->
-<metadata id="m3-figure">{"name": "p10-14-first-weeks", "source": "figs/P10/p10-14-amounts.py", "function": "weeks", "labels": [], "sha256": "a5edd78f984fbfeeca5fc3dec93a73f4b790e39b037eb9672a058e79529e4702", "kind": "graph", "alt": "The share of iodine-131 left against the days. It falls from 100 percent to a half after 8 days, to a tenth after 27 days and to a thousandth after 80 days, where the curve lies on the axis."}</metadata>
+<!-- figure p10-14-first-weeks from figs/P10/p10-14-amounts.py, function weeks; fig:fal-first-weeks -->
+<metadata id="m3-figure">{"name": "p10-14-first-weeks", "source": "figs/P10/p10-14-amounts.py", "function": "weeks", "labels": ["fig:fal-first-weeks"], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "The share of iodine-131 left against the days. It falls from 100 percent to a half after 8 days, to a tenth after 27 days and to a thousandth after 80 days, where the curve lies on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

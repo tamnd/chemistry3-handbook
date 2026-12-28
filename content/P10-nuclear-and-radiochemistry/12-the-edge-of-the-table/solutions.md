@@ -115,7 +115,7 @@ title: Answers and Solutions
 ::: solution exr:edg-can-one-buy-it
 1. Single atoms, some hundreds of them in all by our guess, for a second or two each.
 2. $0.001/289 \times 6.02 \times 10^{23} = 2 \times 10^{18}$ atoms. With one in a week this is $4 \times 10^{16}$ years, millions of times the age of the Earth.
-3. A minute has 25 half-lives. $2^{-25} = 3 \times 10^{-8}$ of it is left. After two minutes not one atom is.
+3. A minute has 25 half-lives. $2^{-25} = 3 \times 10^{-8}$ of it is left. After two minutes about 2000 atoms are left, and after three minutes most likely none.
 4. "Scientists have seen single atoms of element 114, and each of them was gone after a few seconds."
 :::
 

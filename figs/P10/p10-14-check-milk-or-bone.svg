@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure p10-14-check-milk-or-bone from figs/P10/p10-14-chemistry.py, function samples; no label -->
-<metadata id="m3-figure">{"name": "p10-14-check-milk-or-bone", "source": "figs/P10/p10-14-chemistry.py", "function": "samples", "labels": [], "sha256": "cc8942eedabd79885340bf29233feb52ee41f90af170a80a9d37b27e417215f2", "kind": "drawing", "alt": "A table with four lines. 1: milk of a goat in summer, iodine. 2: bone of a deer, strontium. 3: bone of a reindeer, caesium. 4: mushroom of the forest, caesium."}</metadata>
+<!-- figure p10-14-check-milk-or-bone from figs/P10/p10-14-chemistry.py, function samples; fig:fal-check-milk -->
+<metadata id="m3-figure">{"name": "p10-14-check-milk-or-bone", "source": "figs/P10/p10-14-chemistry.py", "function": "samples", "labels": ["fig:fal-check-milk"], "sha256": "88840c7d43cfef0d76dd44715ca25477ad41eb2da54bffca7ddb10513f04dae9", "kind": "drawing", "alt": "A table with four lines. 1: milk of a goat in summer, iodine. 2: bone of a deer, strontium. 3: bone of a reindeer, caesium. 4: mushroom of the forest, caesium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

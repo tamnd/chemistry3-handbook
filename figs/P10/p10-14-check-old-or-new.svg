@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
-<!-- figure p10-14-check-old-or-new from figs/P10/p10-14-amounts.py, function old_new; no label -->
-<metadata id="m3-figure">{"name": "p10-14-check-old-or-new", "source": "figs/P10/p10-14-amounts.py", "function": "old_new", "labels": [], "sha256": "a5edd78f984fbfeeca5fc3dec93a73f4b790e39b037eb9672a058e79529e4702", "kind": "graph", "alt": "A line from 0.53, only the rain of 1986, to 1.99, only the tests. On it three open rings: A at 0.60 close to the end of 1986, B at 1.26 in the middle, C at 1.90 close to the end of the tests."}</metadata>
+<!-- figure p10-14-check-old-or-new from figs/P10/p10-14-amounts.py, function old_new; fig:fal-check-old-new -->
+<metadata id="m3-figure">{"name": "p10-14-check-old-or-new", "source": "figs/P10/p10-14-amounts.py", "function": "old_new", "labels": ["fig:fal-check-old-new"], "sha256": "952e50ef2c249f7bb73e25b7e2d89ea53855f4c016b7e5243c200ab3db7c19e3", "kind": "graph", "alt": "A line from 0.53, only the rain of 1986, to 1.99, only the tests. On it three open rings: A at 0.60 close to the end of 1986, B at 1.26 in the middle, C at 1.90 close to the end of the tests."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

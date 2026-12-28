@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure p10-14-bone-takes-its-kind from figs/P10/p10-14-chemistry.py, function bone; no label -->
-<metadata id="m3-figure">{"name": "p10-14-bone-takes-its-kind", "source": "figs/P10/p10-14-chemistry.py", "function": "bone", "labels": [], "sha256": "cc8942eedabd79885340bf29233feb52ee41f90af170a80a9d37b27e417215f2", "kind": "drawing", "alt": "A flat lattice of small calcium ions between phosphate groups. One of the calcium places holds a strontium ion, a little larger. Beside the lattice lies a much larger caesium ion with one charge, which fits no place."}</metadata>
+<!-- figure p10-14-bone-takes-its-kind from figs/P10/p10-14-chemistry.py, function bone; fig:fal-bone -->
+<metadata id="m3-figure">{"name": "p10-14-bone-takes-its-kind", "source": "figs/P10/p10-14-chemistry.py", "function": "bone", "labels": ["fig:fal-bone"], "sha256": "88840c7d43cfef0d76dd44715ca25477ad41eb2da54bffca7ddb10513f04dae9", "kind": "drawing", "alt": "A flat lattice of small calcium ions between phosphate groups. One of the calcium places holds a strontium ion, a little larger. Beside the lattice lies a much larger caesium ion with one charge, which fits no place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

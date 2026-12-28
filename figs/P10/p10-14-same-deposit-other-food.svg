@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure p10-14-same-deposit-other-food from figs/P10/p10-14-chemistry.py, function food; no label -->
-<metadata id="m3-figure">{"name": "p10-14-same-deposit-other-food", "source": "figs/P10/p10-14-chemistry.py", "function": "food", "labels": [], "sha256": "cc8942eedabd79885340bf29233feb52ee41f90af170a80a9d37b27e417215f2", "kind": "graph", "alt": "Two cards with two columns each. Maize: leaves and stems 1, grain 0.16. Needles of cypress: without potassium 1, with potassium one eighth."}</metadata>
+<!-- figure p10-14-same-deposit-other-food from figs/P10/p10-14-chemistry.py, function food; fig:fal-same-deposit -->
+<metadata id="m3-figure">{"name": "p10-14-same-deposit-other-food", "source": "figs/P10/p10-14-chemistry.py", "function": "food", "labels": ["fig:fal-same-deposit"], "sha256": "88840c7d43cfef0d76dd44715ca25477ad41eb2da54bffca7ddb10513f04dae9", "kind": "graph", "alt": "Two cards with two columns each. Maize: leaves and stems 1, grain 0.16. Needles of cypress: without potassium 1, with potassium one eighth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

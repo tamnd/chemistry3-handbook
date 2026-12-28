@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure p10-14-stayed-or-moved from figs/P10/p10-14-rock.py, function stayed; no label -->
-<metadata id="m3-figure">{"name": "p10-14-stayed-or-moved", "source": "figs/P10/p10-14-rock.py", "function": "stayed", "labels": [], "sha256": "6772d0cc996fcd9cc9d1b7060d0dfcc07d14f7d9acded2d9136536fa2126d7fc", "kind": "drawing", "alt": "A table. Uranium and most rare earths: hardly moved. Most pieces that are not volatile: some centimetres. Xenon: a part is still shut in in minerals. Caesium, strontium, barium: our sources say nothing."}</metadata>
+<!-- figure p10-14-stayed-or-moved from figs/P10/p10-14-rock.py, function stayed; fig:fal-stayed -->
+<metadata id="m3-figure">{"name": "p10-14-stayed-or-moved", "source": "figs/P10/p10-14-rock.py", "function": "stayed", "labels": ["fig:fal-stayed"], "sha256": "6772d0cc996fcd9cc9d1b7060d0dfcc07d14f7d9acded2d9136536fa2126d7fc", "kind": "drawing", "alt": "A table. Uranium and most rare earths: hardly moved. Most pieces that are not volatile: some centimetres. Xenon: a part is still shut in in minerals. Caesium, strontium, barium: our sources say nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

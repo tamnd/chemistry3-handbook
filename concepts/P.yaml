@@ -3035,7 +3035,7 @@
     vi: phản ứng hạt nhân
   forms:
     en: [nuclear reactions]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/01-the-first-new-nuclei
   prerequisites: [nuclide, nuclear-binding-energy]
 - id: nuclear-cross-section
   term:
@@ -3043,7 +3043,7 @@
     vi: tiết diện hạt nhân
   forms:
     en: [nuclear cross-sections]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/02-hits-are-rare
   prerequisites: [nuclear-reaction]
 - id: nuclear-isomer
   term:
@@ -3051,7 +3051,7 @@
     vi: đồng phân hạt nhân
   forms:
     en: [nuclear isomers]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/04-a-cow-for-technetium
   prerequisites: [nuclide]
 - id: radionuclide-generator
   term:
@@ -3059,7 +3059,7 @@
     vi: máy phát nuclit phóng xạ
   forms:
     en: [radionuclide generators]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/04-a-cow-for-technetium
   prerequisites: [decay-chain, nuclear-isomer]
 - id: nuclear-fission
   term:
@@ -3089,11 +3089,11 @@
     vi: dược chất phóng xạ
   forms:
     en: [radiopharmaceuticals]
-  home: P10/13-seeing-and-healing
+  home: P10/13-seeing-and-healing/01-a-sugar-that-stays
   prerequisites: [radioactive-tracer]
 - id: positron-emission-tomography
   term:
     en: positron emission tomography
     vi: chụp cắt lớp phát xạ positron
-  home: P10/13-seeing-and-healing
+  home: P10/13-seeing-and-healing/02-two-photons-one-line
   prerequisites: [beta-decay, radiopharmaceutical]

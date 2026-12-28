@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure p10-14-summary-element-road-time from figs/P10/p10-14-rock.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "p10-14-summary-element-road-time", "source": "figs/P10/p10-14-rock.py", "function": "summary", "labels": [], "sha256": "6772d0cc996fcd9cc9d1b7060d0dfcc07d14f7d9acded2d9136536fa2126d7fc", "kind": "drawing", "alt": "A table with three columns. Iodine-131: partner chlorine, road grass, milk, thyroid, half-life 8 days, counted by its gamma line, only in the first weeks. Caesium-137: partner potassium, road clay, plant, muscle, 30 years, gamma line at 662. Strontium-90: partner calcium, road soil, milk, bone, 29 years, no gamma line, chemistry first."}</metadata>
+<!-- figure p10-14-summary-element-road-time from figs/P10/p10-14-rock.py, function summary; fig:fal-summary -->
+<metadata id="m3-figure">{"name": "p10-14-summary-element-road-time", "source": "figs/P10/p10-14-rock.py", "function": "summary", "labels": ["fig:fal-summary"], "sha256": "6772d0cc996fcd9cc9d1b7060d0dfcc07d14f7d9acded2d9136536fa2126d7fc", "kind": "drawing", "alt": "A table with three columns. Iodine-131: partner chlorine, road grass, milk, thyroid, half-life 8 days, counted by its gamma line, only in the first weeks. Caesium-137: partner potassium, road clay, plant, muscle, 30 years, gamma line at 662. Strontium-90: partner calcium, road soil, milk, bone, 29 years, no gamma line, chemistry first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
