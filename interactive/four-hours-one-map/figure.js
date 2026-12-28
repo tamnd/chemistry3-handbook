@@ -41,7 +41,7 @@ chbFigure("four-hours-one-map", (function () {
           ink("stroke", up ? RED : alive[k] ? INK : PALE) + ' x="' + (s[0] - WIDE[k]) + '" y="' + (s[1] - 14) + '" width="' + 2 * WIDE[k] + '" height="28" rx="6"/>';
         out += "<g" + (alive[k] ? "" : ' opacity="0.45"') + ">" + text("num", s[0], s[1] + 4, s[vi ? 3 : 2]) + "</g>";
       });
-      return out + text("lab", W / 2, 22, (vi ? ["sau bữa ăn", "khi chạy", "buổi sáng", "thiếu insulin"] : ["after a meal", "on a run", "in the morning", "without insulin"])[n - 1]);
+      return out + text("lab", W / 2, 22, (vi ? ["sau bữa ăn", "lúc chạy", "buổi sáng", "không có insulin"] : ["after a meal", "on a run", "in the morning", "without insulin"])[n - 1]);
     },
   };
 })());

@@ -1,0 +1,1 @@
+- Fixed: O3 in Vietnamese, Chapters 1 and 2: words after the second reading ("nét đứt" for a dashed line, "hướng vào" where "chỉ" could be read as "only").

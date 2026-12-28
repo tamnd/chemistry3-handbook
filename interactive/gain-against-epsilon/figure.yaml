@@ -1,0 +1,42 @@
+# Q2, chapter 8. The gain of a ball with one charge and a radius of 181 pm, by the formula of Born, against the relative permittivity.
+# The still picture is figs/Q2/q2-08-gain-against-epsilon.py.
+inputs:
+  - key: eps
+    label: {en: "Relative permittivity", vi: "Hằng số điện môi tương đối"}
+    min: 1
+    max: 80
+    step: 1
+    start: 2
+readout:
+  - key: gain
+    label: {en: "Gain, kJ/mol", vi: "Độ lợi, kJ/mol"}
+    unit: ""
+    digits: 1
+  - key: share
+    label: {en: "Share of the largest gain, percent", vi: "Phần của độ lợi lớn nhất, phần trăm"}
+    unit: ""
+    digits: 1
+say:
+  empty:
+    en: "Empty space gives nothing back."
+    vi: "Khoảng không không trả lại gì."
+  steep:
+    en: "Here each step of the slider still changes much."
+    vi: "Ở đây mỗi bước của thanh trượt vẫn làm thay đổi nhiều."
+  flat:
+    en: "More than nine tenths are there. The rest of the slider changes little."
+    vi: "Đã có hơn chín phần mười. Phần còn lại của thanh trượt làm thay đổi ít."
+# The numbers of the checks were computed in Python from the formula with 138935.458 kJ/mol times pm.
+checks:
+  - in: {eps: 1}
+    out: {gain: 0.0, share: 0.0, say: empty}
+  - in: {eps: 2}
+    out: {gain: 191.89980386740334, share: 50.0, say: steep}
+  - in: {eps: 5}
+    out: {gain: 307.03968618784535, share: 80.0, say: steep}
+  - in: {eps: 10}
+    out: {gain: 345.419646961326, share: 90.0, say: steep}
+  - in: {eps: 20}
+    out: {gain: 364.60962734806634, share: 95.0, say: flat}
+  - in: {eps: 78}
+    out: {gain: 378.8790999433348, share: 98.71794871794873, say: flat}

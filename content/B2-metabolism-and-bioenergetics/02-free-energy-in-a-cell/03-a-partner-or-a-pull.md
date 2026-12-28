@@ -8,7 +8,7 @@ There are two honest ways to run a step that goes uphill in the table. The first
 
 Ammonia in a cell is a thing that has to be put somewhere safe. The cell hangs it on glutamate, an amino acid, and makes glutamine out of it. The books of the volume on amino acids know both of them. In the table this goes far uphill. Two laboratories measured the whole reaction with ATP at pH 7 and 37 °C, and without the share of ATP some +12 kJ/mol remain from the one and +16 from the other [@noor2013]. We take the middle:
 
-$$ \text{glutamate} + \ce{NH3} \to \text{glutamine} + \ce{H2O} \qquad \Delta G^{\circ\prime} = +14.1\ \text{kJ/mol}. $$ {#eq:fre-glutamine}
+$$ \text{glutamate} + \ce{NH3} \to \text{glutamine} + \ce{H2O} \qquad \Delta G^{\circ\prime} = \qty{+14.1}{kJ/mol}. $$ {#eq:fre-glutamine}
 
 The cell uses ATP for it. And now comes the sentence that sounds so good and explains nothing: "ATP splits, and the energy drives the reaction." How? Think of two reactions in one beaker (@fig:fre-side-by-side). In the one, water takes a phosphate from ATP. In the other, glutamate and ammonia should join. The first one gives off heat, and the beaker gets a little warmer. The second one notices nothing. No molecule of the one has ever met a molecule of the other. Each of them goes to its own place of rest, as if the beaker were two beakers.
 
@@ -35,7 +35,7 @@ The joining of ammonia to glutamate has +14.1 kJ/mol, and ATP with water has −
 *Without ATP:* $K' = e^{-14.1/2.579} = 0.0042$. At rest there is next to no glutamine.
 
 *With ATP:* the sum is $14.1 - 30.5 = -16.4$ kJ/mol, and water drops out:
-$$ \text{glutamate} + \ce{NH3} + \text{ATP} \to \text{glutamine} + \text{ADP} + \text{phosphate}, \qquad K' = e^{16.4/2.579} = 580. $$
+$$ \text{glutamate} + \ce{NH3} + \text{ATP} \to \text{glutamine} + \text{ADP} + \text{phosphate}, \qquad K' = e^{\qty{16.4}{}/\qty{2.579}{}} = 580. $$
 
 The place of rest has moved by a factor of $580/0.0042$, about 140,000.
 

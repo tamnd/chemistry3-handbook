@@ -24,7 +24,7 @@ One letter gives four words at most. For the other 60 you need two or three lett
 A message is made from three parts of U and one part of G. How often does each word come?
 
 The chance of a U is 3/4 and of a G 1/4. A word of three letters has the product of three chances.
-$$ P(\text{UUU}) = \left(\tfrac{3}{4}\right)^{3} = 0.422 , \qquad P(\text{UUG}) = \left(\tfrac{3}{4}\right)^{2} \cdot \tfrac{1}{4} = 0.141 . $$
+$$ P(\text{UUU}) = \left(\tfrac{3}{4}\right)^{3} = \qty{0.422}{} , \qquad P(\text{UUG}) = \left(\tfrac{3}{4}\right)^{2} \cdot \tfrac{1}{4} = \qty{0.141}{} . $$
 Each word with one G has 14.1 %, each with two has 4.7 %, and GGG has 1.6 %.
 
 *Back.* There is one word without G, three have one G, three have two, and one has three. The sum is $42.2 + 3 \times 14.1 + 3 \times 4.7 + 1.6 = 100.2$. The 0.2 comes from rounding.

@@ -1,0 +1,14 @@
+key: kruse2012
+type: article
+authors: [Holger Kruse, Lars Goerigk, Stefan Grimme]
+title: "Why the Standard B3LYP/6-31G* Model Chemistry Should Not Be Used in DFT Calculations of Molecular Thermochemistry: Understanding and Correcting the Problem"
+journal: Journal of Organic Chemistry
+volume: 77
+number: "23"
+pages: "10824-10834"
+year: 2012
+doi: 10.1021/jo302156p
+open: false
+note: "Only the abstract was read. It explains the good numbers of B3LYP/6-31G* by errors that compensate each other: the missing dispersion and the error of the small set."
+uses:
+  Q2/02: "Two errors of B3LYP/6-31G* that help each other out."

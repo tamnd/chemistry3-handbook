@@ -1,0 +1,2 @@
+- Safety: the kit pages of F2, P6, Q1, T1, T2 and T3 now give the same usual sentences on how to rinse an eye, in English and in Vietnamese.
+- Safety: the Vietnamese kit page of M1 now says what to do with salt water in an eye.

@@ -66,7 +66,7 @@ Hãy làm phần của bạn trước. Đây là các con số của chúng tôi
 
 *Dấu đỏ.* 428 kJ/mol là 35 760 cm⁻¹, và đó là 1430 mm. Cái thang của bạn cao hơn đến trên 20 cm.
 
-*Các thanh ngang phía trên dấu đỏ.* Đỉnh của bậc 17 ở 1391 mm và đỉnh của bậc 18 ở 1435 mm. Vậy trong 28 thanh ngang bạn đã dựng, 11 thanh nằm trên độ cao mà ở đó phân tử đã vỡ.
+*Các thanh ngang phía trên dấu đỏ.* Đỉnh của bậc 17 ở 1391 mm và đỉnh của bậc 18 ở 1435 mm. Vậy trong 28 thanh ngang bạn đã dựng, 11 thanh nằm cao hơn chỗ mà ở đó phân tử đã vỡ.
 
 ::: figure fig:shk-lab-valley {fig=p5-04-lab-valley-from-strips width=1}
 Các dải giấy dựng nên gì: độ cao của mỗi thanh ngang theo số thứ tự của nó, vạch dấu từ các phép đo nhiệt, và bốn thanh ngang đầu tiên, là các thanh đo được.
@@ -74,7 +74,7 @@ Các dải giấy dựng nên gì: độ cao của mỗi thanh ngang theo số t
 
 **Cái thang nói gì.** Bốn thanh ngang đo được lên đến 437 mm. Chưa đến một phần ba quãng đường tới dấu đỏ. Tất cả phần còn lại, bạn dựng theo một quy tắc. Quy tắc ấy không tồi: chỉ từ phần thấp nhất của cái thang, nó cho đúng cỡ độ lớn. Nhưng nó không biết gì về đoạn cuối.
 
-**Cái thang không nói gì.** Nó không cho biết các thanh ngang thật ở đâu. Gần cuối, các bậc thật ngắn đi nhanh hơn 4,2 mm mỗi lần, nên có những thanh ngang khác với của bạn. Có bao nhiêu thanh thì không đọc được từ cái thang này. Các phép đo trong Chương 8 lên tới đó.
+**Điều mà cái thang không nói.** Nó không cho biết các thanh ngang thật ở đâu. Gần cuối, các bậc thật ngắn đi nhanh hơn 4,2 mm mỗi lần, nên có những thanh ngang khác với của bạn. Có bao nhiêu thanh thì không đọc được từ cái thang này. Các phép đo trong Chương 8 lên tới đó.
 
 **Nếu số của bạn khác.** Nếu bạn tìm ra 23 hay 33 bậc, hãy xem lại mức ngắn đi: 5 mm hay 3,5 mm thay cho 4,2 làm đoạn cuối thay đổi nhiều. Đó cũng là một kết quả. Một sai lệch nhỏ ở dưới trở thành một sai lệch lớn ở trên.
 

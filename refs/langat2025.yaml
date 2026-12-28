@@ -1,0 +1,15 @@
+key: langat2025
+type: article
+authors: ["Purity Chepkorir Lang'at", "Dorcus Mbithe David-Kigaru", "Zipporah W. Ndung'u", "Pamela Kimeto"]
+title: "Hormonal contraceptives and body composition by use of stable isotope dilution techniques among women of reproductive age in Nyeri County, Kenya"
+journal: "PLOS One"
+volume: 20
+year: 2025
+pages: e0332299
+doi: 10.1371/journal.pone.0332299
+url: "https://europepmc.org/article/PMC/PMC12431291"
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read in parts at Europe PMC: body water by dilution with heavy water, measured in saliva."
+uses:
+  P10/08: "Body water by dilution with a mark that does not decay."

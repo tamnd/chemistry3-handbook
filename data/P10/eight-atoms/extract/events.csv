@@ -1,0 +1,9 @@
+event,run,mass_number,counter,temperature_C,wall,alpha_MeV,next_step_s,next_step,second_step_s,chance_of_accident,daughter_counter,daughter_temperature_C
+1,I,288,9,21,gold,9.65,0.65,split,,6.3e-6,9,21
+2,I,289,9,21,gold,9.78,11.6,alpha,25.3,1.3e-6,52,-32
+3,II,289,62,-134,ice,9.80,62.6,alpha,3.6,1.0e-6,62,-134
+4,III,288,2,21,gold,9.47,0.22,split,,1.6e-5,2,21
+5,III,288,61,-121,ice,10.02,0.45,split,,3.1e-4,61,-121
+6,III,288,7,21,gold,10.29,0.18,split,,8.3e-6,15,21
+7,III,289,62,-136,ice,9.70,78.4,alpha,39.7,9.1e-9,62,-136
+8,III,289,13,21,gold,9.92,80.0,alpha,40.3,1.9e-6,31,21

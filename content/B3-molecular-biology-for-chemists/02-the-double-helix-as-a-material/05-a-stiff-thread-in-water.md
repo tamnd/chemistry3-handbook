@@ -50,7 +50,7 @@ The loose ball of the DNA of *E. coli* and the cell it comes from, at one scale.
 
 Pull at the two ends of the ball. At first the thread gives way at almost no force. You are not stretching the material. You are taking away its choice of ways to lie, as you do with a rubber band. The force that matters is $kT/P$, the energy of heat divided by the persistence length:
 
-$$ \frac{kT}{P} = \frac{4.1\times10^{-21}\ \text{J}}{50\times10^{-9}\ \text{m}} = 8\times10^{-14}\ \text{N} = 0.08\ \text{pN} . $$
+$$ \frac{kT}{P} = \frac{\qty{4.1}{}\times10^{-21}\ \text{J}}{50\times10^{-9}\ \text{m}} = 8\times10^{-14}\ \text{N} = \qty{0.08}{}\ \text{pN} . $$
 
 This is about the weight of ten cells of *E. coli*. With some piconewtons the thread is nearly straight. Then for a long time nothing much happens. And at 65 pN it gives way at once, and gets 70 percent longer [@smithcui1996].
 

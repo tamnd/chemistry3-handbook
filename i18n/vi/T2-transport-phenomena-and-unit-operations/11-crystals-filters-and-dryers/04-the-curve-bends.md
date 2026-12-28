@@ -14,7 +14,7 @@ Chừng nào mặt còn ướt thì đống hạt cư xử như một vũng nư�
 
 Bay hơi thì tốn nhiệt, và mặt ướt lấy nhiệt ấy từ không khí. Vì thế chất rắn ướt vẫn mát. Nó có nhiệt độ bầu ướt mà bạn đã gặp ở Chương 5, như mọi miếng vải ướt khác.
 
-Có một phép đo cho thấy cả hai điều. Năm 2018, một nhóm ở Algeria và Pháp treo những lát khoai tây trong luồng không khí 51 °C và cứ nửa giờ lại cân. Các lát dày 5, 10 và 15 mm [@boutelba2018]. Trong giờ đầu, lát nào cũng mất khoảng 0,8 kg nước trên một mét vuông, lát dày cũng như lát mỏng. Và sau nửa giờ trong không khí 51 °C, mặt của chúng chỉ có 25 hoặc 26 °C. Khoai tây là một ca khó, vì vỏ ngoài của nó không ướt được lâu: ngay trong giờ ấy, việc sấy đã chậm đi một ít, và về sau thì chậm đi nhiều. Cát ướt hay khăn ướt giữ được phần đầu này lâu hơn hẳn.
+Có một phép đo cho thấy cả hai điều. Năm 2018, một nhóm ở Algeria và Pháp treo những lát khoai tây trong luồng không khí 51 °C và cứ nửa giờ lại cân. Các lát dày 5, 10 và 15 mm [@boutelba2018]. Trong giờ đầu, lát nào cũng mất khoảng 0,8 kg nước trên một mét vuông, lát dày cũng như lát mỏng. Và sau nửa giờ trong không khí 51 °C, mặt của chúng chỉ có 25 hoặc 26 °C. Khoai tây là một ca khó, vì mặt lát khoai không ướt được lâu: ngay trong giờ ấy, việc sấy đã chậm đi một ít, và về sau thì chậm đi nhiều. Cát ướt hay khăn ướt giữ được phần đầu này lâu hơn hẳn.
 
 Vậy trong phần đầu, câu hỏi "trở lực nào?" có câu trả lời rõ ràng: không khí. Thêm gió thì giúp được, không khí ấm hơn và khô hơn thì giúp được, còn cắt lát mỏng hơn thì không làm cho mặt khô nhanh hơn chút nào.
 
@@ -44,12 +44,12 @@ Một tầng cát ở ba thời điểm, nhìn từ bên cạnh. Lúc đầu, nh
 
 Vì thế độ ẩm tới hạn không phải là hằng số của một chất rắn. Nó phụ thuộc vào hạt, vào độ dày của tầng và vào gió. Con số nào về nó cũng là số đo, cho một trường hợp.
 
-## Từ bên trong ra ngoài vỏ {#sec:scd-from-inside}
+## Từ bên trong ra mặt ngoài {#sec:scd-from-inside}
 
-Củ khoai tây không có lối đi giữa các hạt. Nước của nó nằm trong tế bào, và phải đi ra vỏ bằng khuếch tán. Ở đây, bạn vẽ được phía bên trong.
+Củ khoai tây không có lối đi giữa các hạt. Nước của nó nằm trong tế bào, và phải đi ra mặt ngoài bằng khuếch tán. Ở đây, bạn vẽ được phía bên trong.
 
 ::: figure fig:scd-dry-a-slab {fig=t2-11-dry-a-slab width=1 interactive=scd-dry-a-slab}
-Nước bên trong một tấm phẳng chỉ khô ở một mặt. Mặt ngoài khô trước, còn phía trong rất lâu vẫn chẳng hay biết gì. Đây là mô hình với một hệ số khuếch tán. Con số ở mỗi đường là thời gian, tính theo số lần của đồng hồ. Trên màn hình, bạn chọn thời gian và gió.
+Nước bên trong một tấm phẳng chỉ khô ở một mặt. Mặt ngoài khô trước, còn phía trong rất lâu vẫn chẳng hay biết gì. Đây là mô hình với một hệ số khuếch tán. Con số ở mỗi đường là thời gian, tính bằng số lần thời gian của đồng hồ khuếch tán. Trên màn hình, bạn chọn thời gian và gió.
 :::
 
 Đồng hồ của Chương 1 cai quản phần thứ hai này: $t_L = L^2/2D$. Khoảng cách nào? Là bề dày nếu chất rắn khô ở một mặt, và là *nửa* bề dày nếu nó khô ở cả hai mặt. Lát dày gấp đôi cần thời gian gấp bốn, và gió nào cũng chịu.
@@ -66,7 +66,7 @@ Vậy hai phần cần hai phương thuốc khác nhau.
 Chữ "kiên nhẫn" là nói thật lòng. Ở phần sau, gió nóng không lôi được nước ra. Nó chỉ làm nóng lớp vỏ.
 
 ::: figure fig:scd-hard-skin {fig=t2-11-hard-skin width=0.9}
-Lúc đầu quá nhanh. Lớp vỏ đã co và khép lại, còn bên trong vẫn ướt. Bên phải là cũng lát ấy, nhưng sấy chậm.
+Lúc đầu quá nhanh. Lớp vỏ đã co và khép lại, còn bên trong vẫn ướt. Bên phải vẫn là lát ấy, nhưng sấy chậm.
 :::
 
 Và nó có thể gây hại (@fig:scd-hard-skin). Khi phía ngoài của một lát khoai hay một miếng gỗ khô nhanh hơn phía trong rất nhiều thì nó co lại trước. Nó nứt ra, hoặc khép lại như cái nắp. Bánh mì cho thấy rõ điều này: vỏ thì khô và cứng, ruột thì ẩm.
@@ -76,7 +76,7 @@ Và nó có thể gây hại (@fig:scd-hard-skin). Khi phía ngoài của một 
 Hãy để một miếng vải ướt trên dây phơi một tuần. Khi ấy nó khô chưa? Nó khô đến mức mà *không khí* cho phép. Vải, gỗ và hạt ngũ cốc lúc nào cũng giữ một ít nước, và trao đổi nước với không khí. Khi vào bao nhiêu ra bấy nhiêu thì chất rắn có *độ ẩm cân bằng* $X^*$ của nó. Không khí càng ẩm thì $X^*$ càng lớn.
 
 ::: figure fig:scd-water-that-stays {fig=t2-11-water-that-stays width=1}
-Lượng nước ở lại trong một chất rắn khi nó đã chờ đủ lâu trong không khí 21 °C, theo độ ẩm tương đối. Các điểm của ngô và lúa mì là đo được, còn đường của gỗ là một công thức khớp với các phép đo [@wikipediaemc2026]. Muối ăn không nhận gì cho đến 75 phần trăm, rồi sau đó nhận nhiều nước đến mức tan luôn trong nước ấy [@greenspan1977].
+Lượng nước ở lại trong một chất rắn khi nó đã chờ đủ lâu trong không khí 21 °C, theo độ ẩm tương đối. Các điểm của ngô và lúa mì là số đo được, còn đường cong của gỗ là một công thức khớp với các phép đo [@wikipediaemc2026]. Muối ăn không nhận gì cho đến 75 phần trăm, rồi sau đó nhận nhiều nước đến mức tan luôn trong nước ấy [@greenspan1977].
 :::
 
 Hãy đọc @fig:scd-water-that-stays ở 50 phần trăm. Gỗ giữ khoảng 9 phần trăm khối lượng khô của nó, và ngô khoảng 12 phần trăm. Trong một tháng mưa với 80 phần trăm, gỗ giữ 16 phần trăm. Gỗ của cánh cửa nhận chỗ nước này, nở ra, và cửa bị kẹt. Cát thì gần như không giữ gì, chưa đến một phần trăm. Vì thế, trên bàn của bạn, cát có thể khô thật sự, còn cái khăn thì không.

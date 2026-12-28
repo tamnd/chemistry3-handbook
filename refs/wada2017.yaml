@@ -1,0 +1,14 @@
+key: wada2017
+type: article
+authors: [S. Wada, N. Ito, M. Watanabe, T. Kakizaki, M. Natsuhori, J. Kawamata, Y. Urayama]
+title: "Whole-Body Counter Evaluation of Internal Radioactive Cesium in Dogs and Cats Exposed to the Fukushima Nuclear Disaster"
+journal: "PLOS ONE"
+year: 2017
+volume: "12"
+pages: "e0169365"
+doi: "10.1371/journal.pone.0169365"
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. The full text was read in the open archive Europe PMC."
+uses:
+  P10/14: "The half-life of caesium in the bodies of dogs and cats."

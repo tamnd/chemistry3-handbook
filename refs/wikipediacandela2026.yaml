@@ -9,3 +9,4 @@ open: true
 note: "Read for this: a common wax candle sends out light of about one candela, and one watt of light at 540 THz has 683 lumens."
 uses:
   A3/02: "The light of a candle, for an estimate."
+  P9/01: "The light of a candle, for a count of its photons."

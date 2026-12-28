@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure f7-12-benzene-stays from figs/F7/f7-12-benzene-stays.py, function two; fig:brk-benzene -->
-<metadata id="m3-figure">{"name": "f7-12-benzene-stays", "source": "figs/F7/f7-12-benzene-stays.py", "function": "two", "labels": ["fig:brk-benzene"], "sha256": "c099bfd7450c43bca706a0fdc5b4dc28b7e1f58a87d6bd1e465cb3a26a9d26c6", "kind": "graph", "sidecar": "9cfcb5d631683410adf78f1478b6cd51770e1a8f59ed871b4185c644d01eb470", "alt": "Two graphs of the energy over the shift q between two sets of double bonds. Left, a ring of six: the curve has one round valley in the middle. Right, a ring of four: the curve has a corner that points up in the middle and a valley on each side. Under each graph stand three rings, with double bonds, with equal bonds, and with double bonds at the other places."}</metadata>
+<metadata id="m3-figure">{"name": "f7-12-benzene-stays", "source": "figs/F7/f7-12-benzene-stays.py", "function": "two", "labels": ["fig:brk-benzene"], "sha256": "c099bfd7450c43bca706a0fdc5b4dc28b7e1f58a87d6bd1e465cb3a26a9d26c6", "kind": "graph", "sidecar": "15eba64635304567ddd1835161a4f6a376c9666e98263f26a9d7c1cf59dc6a3d", "alt": "Two graphs of the energy over the shift q between two sets of double bonds. Left, a ring of six: the curve has one round valley in the middle. Right, a ring of four: the curve has a corner that points up in the middle and a valley on each side. Under each graph stand three rings, with double bonds, with equal bonds, and with double bonds at the other places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

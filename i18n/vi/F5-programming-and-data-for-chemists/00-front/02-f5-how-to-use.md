@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy đọc chậm, tay cầm bút chì, và đoán trước khi lật trang. Một chương trình làm điều đã viết, không phải điều người viết muốn. Bạn thấy rõ chỗ khác nhau ấy nhất khi đã nói to điều mình chờ đợi.
+Hãy đọc chậm, tay cầm bút chì, và đoán trước khi lật trang. Một chương trình làm điều đã viết, không phải điều người viết muốn. Bạn thấy rõ chỗ khác nhau ấy nhất khi đã nói to điều mình dự đoán.
 
 ## Ba con đường đi qua sách {#sec:f5-three-ways}
 

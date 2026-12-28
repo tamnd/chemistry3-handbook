@@ -1,0 +1,11 @@
+key: wikipediafrankkamenetskiitheory2026
+type: web
+title: "Frank-Kamenetskii theory"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Frank-Kamenetskii_theory"
+accessed: 2026-12-28
+open: true
+note: "Read: the equation for a body that nobody stirs, and the limits for a slab, a cylinder and a sphere. We computed the three limits again. The page changes with time, so the year is the year of reading."
+uses:
+  T6/06: "The theory of a heap that nobody stirs, and its limits for three shapes."

@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 2
   - key: by
-    label: {en: "Turn the rings, degrees", vi: "Quay các vòng tròn, độ"}
+    label: {en: "Turn the rings, degrees", vi: "Quay các vòng, độ"}
     min: 0
     max: 360
     step: 30
@@ -21,20 +21,20 @@ inputs:
     step: 1
     start: 0
   - key: turn
-    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
     min: -180
     max: 180
     step: 5
     start: 0
   - key: tilt
-    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
     min: -90
     max: 90
     step: 5
     start: 15
 readout:
   - key: climb
-    label: {en: "Push, percent of the cell", vi: "Đẩy, phần trăm của ô"}
+    label: {en: "Push, percent of the cell", vi: "Phép đẩy, phần trăm của ô"}
     digits: 1
   - key: gap
     label: {en: "From a ring to the nearest body, percent of the cell", vi: "Từ một vòng đến vật gần nhất, phần trăm của ô"}
@@ -42,16 +42,16 @@ readout:
 say:
   start:
     en: "Each blue ring lies round its own body. Turn the rings, and then push them."
-    vi: "Mỗi vòng xanh nằm quanh vật của nó. Hãy quay các vòng, rồi đẩy chúng."
+    vi: "Mỗi vòng xanh dương nằm quanh vật của nó. Hãy quay các vòng, rồi đẩy chúng."
   fits:
     en: "Each ring lies round a body again. This turn with this push is a move of the crystal."
-    vi: "Mỗi vòng lại nằm quanh một vật. Phép quay này cùng với lần đẩy này là một phép của tinh thể."
+    vi: "Mỗi vòng lại nằm quanh một vật. Phép quay này cùng với phép đẩy này là một phép của tinh thể."
   turnonly:
     en: "You have only turned. The rings hang beside the bodies. They need a push along the axis."
-    vi: "Bạn mới chỉ quay. Các vòng treo cạnh các vật. Chúng cần một lần đẩy dọc theo trục."
+    vi: "Bạn mới chỉ quay. Các vòng nằm bên cạnh các vật. Chúng cần một phép đẩy dọc theo trục."
   wrong:
     en: "The rings do not fit. Try another push, or another turn."
-    vi: "Các vòng không khớp. Hãy thử lần đẩy khác hoặc góc quay khác."
+    vi: "Các vòng không khớp. Hãy thử một phép đẩy khác hoặc một phép quay khác."
 checks:
   - in: {axis: 1, by: 180, up: 6, turn: 0, tilt: 15}
     out: {climb: 50, gap: 0, say: fits}

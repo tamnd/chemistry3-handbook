@@ -4,15 +4,15 @@ chbFigure("rule-them-out", (function () {
   var W = 460, H = 322;
   var ROWS = {
     en: ["scale", "coloured light", "glow", "flame", "plasma", "X-ray fluorescence", "infrared light", "Raman light", "thin layer", "gas column", "liquid column", "mass spectrometer", "electrode", "two pans"],
-    vi: ["cân", "ánh sáng màu", "huỳnh quang", "ngọn lửa", "plasma", "huỳnh quang tia X", "ánh sáng hồng ngoại", "ánh sáng Raman", "lớp mỏng", "cột khí", "cột lỏng", "khối phổ kế", "điện cực", "hai đĩa nhỏ"]
+    vi: ["cái cân", "ánh sáng màu", "huỳnh quang", "ngọn lửa", "plasma", "huỳnh quang tia X", "ánh sáng hồng ngoại", "ánh sáng Raman", "lớp mỏng", "cột khí", "cột lỏng", "máy đo phổ khối lượng", "điện cực", "hai cái khay"]
   };
   var ASK = {
     en: ["No question is asked yet.", "Atoms, molecules or the whole?", "Does the sample fit in?", "May a part be used up?", "Does it see our substance among the others?", "Is it good enough, and what does it cost?"],
-    vi: ["Chưa hỏi câu nào.", "Nguyên tử, phân tử hay cả mẫu?", "Mẫu có đưa vào được không?", "Có được dùng hết một phần không?", "Nó có thấy chất ta cần giữa các chất khác không?", "Có đủ tốt không, và giá bao nhiêu?"]
+    vi: ["Chưa hỏi câu nào.", "Nguyên tử, phân tử hay cả mẫu?", "Mẫu có đưa vào được không?", "Có được dùng hết một phần không?", "Máy có thấy chất của ta giữa những chất khác không?", "Có đủ tốt không, và giá bao nhiêu?"]
   };
   var NAME = {
     en: ["tea: how much caffeine?", "old coin: nickel or steel?", "tonic water: how much quinine?", "tap water of one house: how much iron?", "honey: is syrup from maize in it?", "crumb of plastic: which plastic?", "sea salt: how much magnesium?", "old coloured paper: what is the blue?"],
-    vi: ["trà: có bao nhiêu caffeine?", "đồng xu cũ: nickel hay thép?", "nước tonic: có bao nhiêu quinine?", "nước máy của một nhà: có bao nhiêu sắt?", "mật ong: có si-rô ngô không?", "mảnh nhựa vụn: nhựa gì?", "muối biển: có bao nhiêu magnesium?", "giấy màu cũ: màu xanh là gì?"]
+    vi: ["trà: có bao nhiêu caffeine?", "đồng xu cũ: nickel hay thép?", "nước tonic: có bao nhiêu quinine?", "nước máy của một nhà: có bao nhiêu sắt?", "mật ong: có si-rô ngô không?", "mẩu nhựa vụn: loại nhựa nào?", "muối biển: có bao nhiêu magnesium?", "giấy màu cũ: màu xanh lam là chất gì?"]
   };
   // for each sample, the question that throws out the rows 1 to 14, and 9 for a row that stays
   var OUT = [

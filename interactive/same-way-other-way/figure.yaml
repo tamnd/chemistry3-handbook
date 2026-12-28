@@ -1,0 +1,54 @@
+# P9, chapter 11. The two ends of a chain from the front. Both turn like the hands of a clock, or the right end turns against them. The black mark is the
+# outer group. Its height over the plane of the chain is the sine of the turn, in percent of the length of its arm. Geometry, no measurement.
+# The still picture is figs/P9/p9-11-turns.py.
+inputs:
+  - key: way
+    label: {en: "1 = the same way, 2 = against each other", vi: "1 = cùng chiều, 2 = ngược chiều nhau"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn of each end, degrees", vi: "Góc quay của mỗi đầu, độ"}
+    min: 0
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: left
+    label: {en: "Height of the left mark", vi: "Độ cao của dấu bên trái"}
+    unit: "%"
+    digits: 0
+  - key: right
+    label: {en: "Height of the right mark", vi: "Độ cao của dấu bên phải"}
+    unit: "%"
+    digits: 0
+say:
+  flat:
+    en: "The flat chain. Both marks lie in the plane, and nobody can say which way the ends will turn."
+    vi: "Mạch phẳng. Cả hai dấu nằm trong mặt phẳng, và chưa ai nói được hai đầu sẽ quay theo chiều nào."
+  split:
+    en: "The same way: one mark goes up while the other goes down."
+    vi: "Cùng chiều: một dấu đi lên còn dấu kia đi xuống."
+  together:
+    en: "Against each other: both marks go up together."
+    vi: "Ngược chiều nhau: cả hai dấu cùng đi lên."
+  trans:
+    en: "The ring. The marks are on different sides: trans."
+    vi: "Vòng đã đóng. Hai dấu ở hai phía khác nhau: trans."
+  cis:
+    en: "The ring. The marks are on one side: cis."
+    vi: "Vòng đã đóng. Hai dấu ở cùng một phía: cis."
+checks:
+  - in: {way: 1, turn: 0}
+    out: {left: 0, right: 0, say: flat}
+  - in: {way: 1, turn: 30}
+    out: {left: 50, right: -50, say: split}
+  - in: {way: 1, turn: 90}
+    out: {left: 100, right: -100, say: trans}
+  - in: {way: 2, turn: 0}
+    out: {left: 0, right: 0, say: flat}
+  - in: {way: 2, turn: 40}
+    out: {left: 64.2787609687, right: 64.2787609687, say: together}
+  - in: {way: 2, turn: 90}
+    out: {left: 100, right: 100, say: cis}

@@ -1,0 +1,13 @@
+molecule,formula,kind,measured_kJ_per_mol,moving_water_kJ_per_mol
+methane,CH4,no partner,8.37,10.25
+ethane,C2H6,no partner,7.66,10.29
+butane,C4H10,no partner,8.79,10.84
+benzene,C6H6,no partner,-3.77,-3.39
+toluene,C7H8,no partner,-3.77,-3.31
+dimethyl ether,C2H6O,one side only,-7.99,-3.56
+ethanal,C2H4O,one side only,-14.64,-14.10
+acetone,C3H6O,one side only,-15.90,-14.69
+methanol,CH4O,both sides,-21.34,-14.60
+ethanol,C2H6O,both sides,-20.92,-14.18
+acetic acid,C2H4O2,both sides,-27.99,-30.46
+acetamide,C2H5NO,both sides,-40.63,-36.90

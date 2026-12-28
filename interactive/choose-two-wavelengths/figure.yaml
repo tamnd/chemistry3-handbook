@@ -16,11 +16,11 @@ inputs:
     start: 450
 readout:
   - key: q
-    label: {en: "Glow of Q, of its highest", vi: "Huỳnh quang của Q, so với mức cao nhất"}
+    label: {en: "Glow of Q, of its highest", vi: "Ánh huỳnh quang của Q, so với mức cao nhất"}
     unit: "%"
     digits: 1
   - key: r
-    label: {en: "Glow of R, of its highest", vi: "Huỳnh quang của R, so với mức cao nhất"}
+    label: {en: "Glow of R, of its highest", vi: "Ánh huỳnh quang của R, so với mức cao nhất"}
     unit: "%"
     digits: 1
 say:

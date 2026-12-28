@@ -1,0 +1,16 @@
+key: sebilo2013
+type: article
+authors: [Mathieu Sebilo, Bernhard Mayer, Bernard Nicolardot, Gilles Pinay, Andre Mariotti]
+title: "Long-term fate of nitrate fertilizer in agricultural soils"
+journal: "Proceedings of the National Academy of Sciences of the United States of America"
+volume: 110
+number: "45"
+pages: "18185-18189"
+year: 2013
+doi: 10.1073/pnas.1305372110
+url: https://doi.org/10.1073/pnas.1305372110
+accessed: 2026-12-28
+open: true
+note: "We read the summary only."
+uses:
+  P10/09: "The shares of marked nitrogen of 1982 in plants, in soil and in the water after 25 to 30 years."

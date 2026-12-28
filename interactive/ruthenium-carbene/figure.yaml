@@ -1,0 +1,44 @@
+# I3, chapter 13. RuCl2(PR3)2(=CHR) with ideal places: typical distances, no crystal. The groups on phosphorus are left out. The still picture is
+# figs/I3/i3-13-space.py, i3-13-ruthenium-carbene.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+  - key: phosphines
+    label: {en: "Phosphines on the metal", vi: "Số phosphine trên kim loại"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+readout:
+  - key: count
+    label: {en: "Electron count", vi: "Tổng số electron"}
+    unit: ""
+    digits: 0
+  - key: near
+    label: {en: "Neighbours of the metal", vi: "Số láng giềng của kim loại"}
+    unit: ""
+    digits: 0
+say:
+  bottle:
+    en: "The complex from the bottle: five neighbours, 16 electrons. Turn it and look for the free side opposite the carbene. Then take a phosphine away."
+    vi: "Phức lấy từ trong lọ: năm láng giềng, 16 electron. Hãy xoay nó và tìm phía còn trống đối diện carbene. Sau đó bỏ đi một phosphine."
+  work:
+    en: "The complex that works: four neighbours, 14 electrons. The dashed square marks the place that the phosphine has left."
+    vi: "Phức làm việc: bốn láng giềng, 14 electron. Hình vuông nét đứt đánh dấu chỗ mà phosphine đã rời đi."
+# By hand: ruthenium 8, two chlorine atoms 1 each, the carbene 2, each phosphine 2.
+checks:
+  - in: {turn: 25, tilt: 15, phosphines: 2}
+    out: {count: 16, near: 5, say: bottle}
+  - in: {turn: 0, tilt: 0, phosphines: 1}
+    out: {count: 14, near: 4, say: work}

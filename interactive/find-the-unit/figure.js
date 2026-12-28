@@ -16,6 +16,9 @@ chbFigure("find-the-unit", (function () {
     DROP.forEach(function (q) { s += off(q, u) * off(q, u); });
     return Math.sqrt(s / DROP.length);
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -54,7 +57,7 @@ chbFigure("find-the-unit", (function () {
       out.push('<circle r="4.5" ' + ink("fill", POS) + ' cx="' + x + '" cy="' + t.f2(YB - m.misfit * KM) + '"/>');
       out.push(text("lab", X0 + 4, YT - 6, vi ? "độ lệch" : "misfit", "start"));
       out.push(text("lab", X1, YB + 25, vi ? "độ lớn của đơn vị" : "size of the unit", "end"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

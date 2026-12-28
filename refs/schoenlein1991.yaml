@@ -1,0 +1,14 @@
+key: schoenlein1991
+type: article
+authors: [R. W. Schoenlein, L. A. Peteanu, R. A. Mathies, C. V. Shank]
+title: "The first step in vision: femtosecond isomerization of rhodopsin"
+journal: "Science"
+volume: 254
+number: 5030
+year: 1991
+pages: 412-415
+doi: 10.1126/science.1925597
+open: false
+note: "A pulse of 35 fs starts the turn and one of 10 fs looks at it. The first product is there after 200 fs. We read the abstract."
+uses:
+  P9/09: "The turn is over after 200 fs."

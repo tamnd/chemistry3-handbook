@@ -124,7 +124,7 @@ Write a move as a matrix $W$ and a push $\mathbf w$: it sends $\mathbf r$ to $W\
 
 ::: exercise exr:rpt-missing-word {level=3 kind=data}
 Somebody spilled coffee on a record. You can still read "$P2_1/$" and the four places of one atom in the cell:
-$$ (0.10, 0.20, 0.30), \quad (0.40, 0.70, 0.20), \quad (0.90, 0.80, 0.70), \quad (0.60, 0.30, 0.80) . $$
+$$ (\qty{0.10}{}\text{, }\qty{0.20}{}\text{, }\qty{0.30}{}), \quad (\qty{0.40}{}\text{, }\qty{0.70}{}\text{, }\qty{0.20}{}), \quad (\qty{0.90}{}\text{, }\qty{0.80}{}\text{, }\qty{0.70}{}), \quad (\qty{0.60}{}\text{, }\qty{0.30}{}\text{, }\qty{0.80}{}) . $$
 
 - *(a)* Which move leads from the first place to the third?
 - *(b)* Which leads from the first to the second? Where does this axis stand?

@@ -1,0 +1,55 @@
+# M3, chapter 11. Two equal round grains of the radius r with a neck of the half width x. When the atoms come out of the border, each grain loses x^2/(4r) of its radius, and a body
+# of such grains gets shorter by the same share in all directions, from 60 percent of the full density. When they come over the surface, nothing gets shorter.
+# The still picture is figs/M3/m3-11-two-grains-one-neck.py.
+inputs:
+  - key: neck
+    label: {en: "Half width of the neck, in radii of a grain", vi: "Nửa bề rộng của cổ, so với bán kính hạt"}
+    min: 0
+    max: 0.6
+    step: 0.05
+    start: 0.5
+  - key: way
+    label: {en: "Atoms come from: 0 the surface, 1 the border", vi: "Nguyên tử đến từ: 0 bề mặt, 1 biên hạt"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: half
+    label: {en: "Width of the neck against the grain", vi: "Bề rộng cổ so với bề rộng hạt"}
+    unit: "%"
+    digits: 0
+  - key: shorter
+    label: {en: "The body gets shorter by", vi: "Vật ngắn đi"}
+    unit: "%"
+    digits: 1
+  - key: density
+    label: {en: "Share of the full density", vi: "Khối lượng riêng so với vật không có lỗ"}
+    unit: "%"
+    digits: 1
+say:
+  touch:
+    en: "The grains only touch. The heap falls apart in the hand."
+    vi: "Các hạt chỉ chạm nhau. Khối bột rời ra ngay trong tay."
+  surface:
+    en: "The neck holds the grains together, but their middles stay where they were. The body is stronger and has all its pores."
+    vi: "Cổ giữ các hạt với nhau, nhưng tâm của chúng vẫn ở chỗ cũ. Vật bền hơn mà vẫn còn đủ các lỗ rỗng."
+  border:
+    en: "Atoms left the border, so the middles came nearer. The body is stronger and denser."
+    vi: "Nguyên tử đã rời khỏi biên hạt, nên hai tâm lại gần nhau. Vật bền hơn và đặc hơn."
+# A second calculation: by hand and in Python.
+checks:
+  - in: {neck: 0, way: 0}
+    out: {half: 0, shorter: 0, density: 60, say: touch}
+  - in: {neck: 0, way: 1}
+    out: {half: 0, shorter: 0, density: 60, say: touch}
+  - in: {neck: 0.5, way: 0}
+    out: {half: 50, shorter: 0, density: 60, say: surface}
+  - in: {neck: 0.5, way: 1}
+    out: {half: 50, shorter: 6.25, density: 72.8177777778, say: border}
+  - in: {neck: 0.3, way: 1}
+    out: {half: 30, shorter: 2.25, density: 64.2393225254, say: border}
+  - in: {neck: 0.6, way: 1}
+    out: {half: 60, shorter: 9, density: 79.6208983626, say: border}
+  - in: {neck: 0.6, way: 0}
+    out: {half: 60, shorter: 0, density: 60, say: surface}

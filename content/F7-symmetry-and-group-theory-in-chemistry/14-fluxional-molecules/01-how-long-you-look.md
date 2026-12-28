@@ -30,7 +30,7 @@ This is the case of the fluorine atoms. A fluorine atom in the triangle answers 
 
 ::: proposition prop:flx-shutter (The shutter rule) {lean="none: stated, its home is Volume A2 and the calculation belongs to Volume P15"}
 Two lines of equal strength lie $\Delta\nu$ apart, counted in waves per second. The atoms jump between the two places, and each jumps $k$ times in a second on the average. When $k$ grows, the two lines become wide and move together. They are one line when $k$ is larger than
-$$ \frac{\pi\,\Delta\nu}{\sqrt 2} \approx 2.22\,\Delta\nu . $$ {#eq:flx-shutter}
+$$ \frac{\pi\,\Delta\nu}{\sqrt 2} \approx \qty{2.22}{}\,\Delta\nu . $$ {#eq:flx-shutter}
 **This is stated here and not shown.** Chapter 9 of Volume A2 measures with it. We use it as a rule of thumb for other methods and for lines of unequal strength too.
 :::
 

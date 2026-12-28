@@ -10,7 +10,7 @@ reviewed_by: ""
 
 1. Khối lượng tăng 5,0 − 3,2 = 1,8 kg/s. Ở trạng thái dừng thì nó không tăng nữa, nên con số ấy bằng 0. Lát mỏng nào trong sách này cũng có một phép cân bằng như thế.
 2. $0{,}50\times4{,}18\times40 = 84$ kW. Khoảng bốn mươi cái ấm điện dùng chừng ấy.
-3. $2454/4{,}18 = 587$ độ. Vì thế da ướt mát rất nhanh, và vì thế máy sấy tốn kém.
+3. $2454/4{,}18 = 587$ độ. Vì thế da ướt mát đi rất nhanh, và vì thế máy sấy tốn kém.
 4. Một nửa của 2,34 kPa, tức là 1,17 kPa.
 5. Nguyên liệu có 50 mol A. Hơi lấy đi $0{,}62\times40 = 24{,}8$ mol. Trong chất lỏng còn 25,2 mol trên 60 mol, vậy phần của A là 42 %.
 6. A cho $0{,}5\times100 = 50$ kPa và B cho 20 kPa, cộng lại là 70 kPa. Trong hơi, phần của A là $50/70 = 0{,}71$. Hơi giàu A hơn chất lỏng, và Chương 8 sống nhờ điều này.

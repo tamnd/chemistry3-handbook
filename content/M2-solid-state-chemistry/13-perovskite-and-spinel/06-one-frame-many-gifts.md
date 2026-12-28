@@ -26,7 +26,7 @@ Some relatives hold lead, as in lead titanate and in the halides that people tes
 
 *Light into current.* Take away the oxide ions and use iodide or bromide, with only one charge each. Then A needs +1 and B needs +2. Such halides take up light strongly, and they are studied for solar cells and for lamps [@wikipediaperovskite2026]. Their frame is soft and leans easily. M14 tells this story, with its open problems.
 
-*Current without loss.* In $\ce{YBa2Cu3O7}$ three cubes of the perovskite kind stand on top of each other, with yttrium and barium in turn as A ions. Two of the nine oxide ions are missing. What is left are floors of copper with oxide, and in the cold they carry current without any resistance. M20 is about this and about the question why.
+*Current without loss.* In $\ce{YBa2Cu3O7}$ three cubes of the perovskite kind stand on top of each other, with barium, yttrium and barium as A ions. Two of the nine oxide ions are missing. What is left are floors of copper with oxide, and in the cold they carry current without any resistance. M20 is about this and about the question why.
 
 Do you see the pattern? The frame is always the same. The gift comes from the ion that one puts into it, and from a few picometres. Goldschmidt asked: does it fit? The better question may be: *how badly* does it fit, and what does the crystal do about it?
 

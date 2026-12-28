@@ -22,13 +22,13 @@ Họ thì hỏi vì sao, và câu trả lời là một vết rất nhỏ nickel
 
 Họ tìm những thứ làm *dừng* một mạch. Và họ tìm được vài thứ làm điều ngược lại. Có chúng, các mạch không dừng lại nữa.
 
-Ziegler kể chuyện đã diễn ra thế nào trong bài diễn từ Nobel của ông [@zieglerlecture1963]. Gần cuối năm 1953, ông cùng Holzkamp, Breil và Martin bỏ dần áp suất đi, từng bước một: 100 atmosphere, 20, 5, và sau cùng là áp suất của căn phòng.
+Ziegler kể chuyện đã diễn ra thế nào trong bài diễn từ Nobel của ông [@zieglerlecture1963]. Gần cuối năm 1953, ông cùng Holzkamp, Breil và Martin bỏ dần áp suất đi, từng bước một: 100 atmôtphe, 20, 5, và sau cùng là áp suất của căn phòng.
 
 ::: figure fig:tac-pressure {fig=m1-11-pressure-then-and-now width=1}
 Các áp suất mà Ziegler nêu trong bài diễn từ. Thang đo tăng mười lần ở mỗi vạch.
 :::
 
-Suốt mười bảy năm, ai cũng nghĩ rằng ethene cần 1000 đến 2000 atmosphere mới thành được chất dẻo (@fig:tac-pressure). Muốn dùng nước mà ép mạnh như thế, bạn cần một cột nước cao mười đến hai mươi kilômét. Về sau Ziegler nói rằng một giáo điều đã bị phá đổ. Năm 1955 ông công bố kết quả, và nhan đề bài báo có những chữ "áp suất thường", viết bằng tiếng Đức [@ziegler1955].
+Suốt mười bảy năm, ai cũng nghĩ rằng ethene cần 1000 đến 2000 atmôtphe mới thành được chất dẻo (@fig:tac-pressure). Muốn dùng nước mà ép mạnh như thế, bạn cần một cột nước cao mười đến hai mươi kilômét. Về sau Ziegler nói rằng một giáo điều đã bị phá đổ. Năm 1955 ông công bố kết quả, và nhan đề bài báo có những chữ "áp suất thường", viết bằng tiếng Đức [@ziegler1955].
 
 ## Bụi cây và sợi chỉ {#sec:tac-bush}
 

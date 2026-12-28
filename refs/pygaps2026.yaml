@@ -12,3 +12,5 @@ uses:
   P8/05: "Butane on a carbon, methane and ethane on MOF-5."
   P8/06: "Nitrogen on a silica, a zeolite, a carbon and MCM-41; the rules for the window as the program uses them."
   P8/07: "Nitrogen on a zeolite, a carbon, MCM-41 and a silica, up and down; the formula for the layer on a wall."
+  P8/13: "The points of nitrogen on silica for the first prediction."
+  P8/99: "The source of six folders of data/P8, on the page with the data."

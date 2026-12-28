@@ -1,0 +1,8 @@
+stage,kwh_per_kg,source,place
+alumina from ore,7.90,doe2007,Table F.4 as energy with the losses of power plants for one kilogram of aluminium
+carbon blocks,5.96,doe2007,Table F.4
+the electric cell,46.54,doe2007,Table F.4
+casting,1.46,doe2007,Table F.4
+all to the ingot,62.2,doe2007,Table F.6
+ingot from scrap,2.81,doe2007,Table F.4
+extrusion,1.52,doe2007,Table F.2

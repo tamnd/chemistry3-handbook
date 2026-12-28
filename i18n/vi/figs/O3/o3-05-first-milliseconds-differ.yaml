@@ -1,0 +1,7 @@
+"time, ms": "thời gian, ms"
+"product, percent of A": "sản phẩm, phần trăm của A"
+"10 ms": "10 ms"
+"2.5\\,\\% at 20 ms": "2,5\\,\\% ở 20 ms"
+"1.5\\,\\% at 20 ms": "1,5\\,\\% ở 20 ms"
+"model": "mô hình"
+"Product against time from 0 to 20 milliseconds. The line of model A starts flat and lags behind. The line of model B starts steep and runs ahead. Later both have the same slope, and they lie 10 milliseconds apart.": "Sản phẩm theo thời gian từ 0 đến 20 mili giây. Đường của mô hình A bắt đầu nằm ngang và tụt lại sau. Đường của mô hình B bắt đầu dốc và chạy trước. Về sau hai đường có cùng độ dốc, và chúng cách nhau 10 mili giây."

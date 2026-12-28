@@ -1,0 +1,37 @@
+title: Gas and Liquid
+budget: 38
+concepts: [hatta-number, enhancement-factor]
+figures:
+  - t6-12-opening-fish-tank
+  - t6-12-three-views-bubble
+  - t6-12-cut-a-bubble
+  - t6-12-bubble-size
+  - t6-12-check-same-air
+  - t6-12-shape-by-size
+  - t6-12-edge-of-a-bubble
+  - t6-12-filling-up
+  - t6-12-take-up-and-need
+  - t6-12-check-narrow-gate
+  - t6-12-where-it-happens
+  - t6-12-film-with-reaction
+  - t6-12-enhancement
+  - t6-12-pore-and-film
+  - t6-12-check-read-ha
+  - t6-12-partner-runs-out
+  - t6-12-much-liquid-much-surface
+  - t6-12-four-vessels
+  - t6-12-choice-by-ha
+  - t6-12-check-choose
+  - t6-12-gas-curve-liquid-curve
+  - t6-12-power-and-surface
+  - t6-12-tender-cells
+  - t6-12-chimney-wash
+  - t6-12-error-whole-tank
+  - t6-12-lab-count-bubbles
+  - t6-12-lab-size-histogram
+  - t6-12-problem-deep-tank
+  - t6-12-problem-ha-line
+  - t6-12-summary-small-thin-fast
+sims: []
+data: []
+sources: [fakhari2023, kirk2013, kizhisseri2025, li2025c, link2026, puxty2025, rounds2020, sander2023, strobl2021, uyar2024, wikipediadiffusivity2026, wikipediahattanumber2026, wikipediasautermeandiameter2026, wikipediawateraeration2026]

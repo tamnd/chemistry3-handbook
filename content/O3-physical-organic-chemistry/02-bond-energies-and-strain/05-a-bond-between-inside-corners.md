@@ -48,7 +48,7 @@ The strain of the propellane is estimated at 427 kJ/mol [@wikipediapropellane202
 *At 114 °C half of the propellane turns within 5 minutes into a molecule with a ring of four and a double bond [@wikipediapropellane2026]. How high is the hill?*
 
 *Solution.* For a reaction of the first order (@def:fas-half-life)
-$$ k = \frac{\ln 2}{t_{1/2}} = \frac{0.693}{\qty{300}{s}} = \qty{2.31e-3}{s^{-1}}. $$
+$$ k = \frac{\ln 2}{t_{1/2}} = \frac{\qty{0.693}{}}{\qty{300}{s}} = \qty{2.31e-3}{s^{-1}}. $$
 At $T = \qty{387}{K}$ the law of Eyring (@law:pas-eyring) gives
 $$ \Delta G^\ddagger = RT \ln\frac{k_\text{B}T}{hk} = \qty{115}{kJ/mol}. $$
 

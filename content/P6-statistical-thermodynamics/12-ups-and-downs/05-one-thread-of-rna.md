@@ -35,7 +35,7 @@ Table: Work in $kT$. For closing it is the work that the machine *gets back*.
 Read the first column of work from the top. The faster the pull, the more it costs. The closing gives back less and less. Between the two lies a number that does not care about the speed. This is the free energy. (The authors write $\Delta G$. For a thread in water the two differ by a trace.)
 
 Their best numbers come from both directions together, with a rule that we do not derive. Can you find the same number from *one* direction, with @eq:ups-bell? The authors say that the bars of the work can be fitted with bells. Take the third row:
-$$ 115.7 - \tfrac12\times3.2^2 = 115.7 - 5.1 = 110.6. $$
+$$ \qty{115.7}{} - \tfrac12\times\qty{3.2}{}^2 = \qty{115.7}{} - \qty{5.1}{} = \qty{110.6}{}. $$
 From pulls that waste more than 5 $kT$ in the mean you get a number that is off by 0.4 $kT$. You do the other rows yourself in @lab:ups-six-rows.
 
 What does the number mean? 110.3 $kT$ is 454 pN nm. Divide by the 25 nm, and the mean force is 18 pN. Most of the work went into the handles and into stretching the open thread. The authors take off 23.8 and 23.7 $kT$ for them, and 62.8 $kT$ or 156 kJ/mol are left for the zip itself. A program that predicts the energy of a fold from its letters gives 159 kJ/mol, for water with a little more salt.

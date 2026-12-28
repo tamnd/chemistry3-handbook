@@ -58,7 +58,7 @@ Where ions stay between the rods, computed by us. Each ion is one point. With a 
 
 ::: law law:msp-quadrupole-tip (Only the tip passes) {lean="none: the edges come from a computer"}
 Keep the ratio of the two voltages fixed. Then the points of all ions lie on one straight line through zero, $a/q = 2U/V$. If this line runs just below the tip at $a = 0.237$ and $q = 0.706$, only the ions pass whose points lie at the tip:
-$$ \frac{m}{z} = \frac{4eV}{0.706\;r_0^2\,\Omega^2\,u} . $$
+$$ \frac{m}{z} = \frac{4eV}{\qty{0.706}{}\;r_0^2\,\Omega^2\,u} . $$
 Here $u$ is the atomic mass unit in kilograms. The $m/z$ that passes goes with the voltage $V$, unit by unit.
 :::
 
@@ -68,7 +68,7 @@ Where does the triangle end when there is no steady voltage, $a = 0$? At $q = 0.
 The rods stand 4.0 mm from the middle, and the voltage makes 1.5 million swings in one second. Which voltages let $m/z = 195.0877$ pass?
 
 $\Omega = 2\pi \times \qty{1.5e6}{1/s} = \qty{9.425e6}{1/s}$. The mass is $195.0877 \times \qty{1.6605e-27}{kg} = \qty{3.239e-25}{kg}$. From $q = 0.706$ it follows that
-$$ V = \frac{0.706 \times \qty{3.239e-25}{} \times (\qty{4.0e-3}{})^2 \times (\qty{9.425e6}{})^2}{4 \times \qty{1.602e-19}{}} = \qty{507}{V} . $$
+$$ V = \frac{\qty{0.706}{} \times \qty{3.239e-25}{} \times (\qty{4.0e-3}{})^2 \times (\qty{9.425e6}{})^2}{4 \times \qty{1.602e-19}{}} = \qty{507}{V} . $$
 From $a = 0.237$ the same way gives $U = \qty{85}{V}$. The ratio $U/V$ is 0.168.
 
 For $m/z = 138.0662$ all is smaller by the factor $138.07/195.09$: 359 V and 60 V. For each unit of $m/z$ you need 2.6 V more.

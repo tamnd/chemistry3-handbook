@@ -1,0 +1,48 @@
+# T6, chapter 12. Two model vessels with k_m = 1.0e-4 m/s and D = 2.0e-9 m2/s: a bubble column with 200 m2 of surface and 0.90 m3 of liquid in each cubic metre,
+# and a column with a film with 500 m2 and 0.050 m3. The rate is that of film and bulk together. The still picture is figs/T6/t6-12-choice-by-ha.py.
+inputs:
+  - key: power
+    label: {en: "Hatta number, as a power of ten (0 stands for 1)", vi: "Số Hatta, viết theo luỹ thừa của mười (0 ứng với 1)"}
+    min: -1.5
+    max: 1
+    step: 0.05
+    start: -1
+readout:
+  - key: hatta
+    label: {en: "Hatta number", vi: "Số Hatta"}
+    unit: ""
+    digits: 2
+  - key: column
+    label: {en: "Bubble column, rate over concentration at the skin", vi: "Tháp sủi bọt, tốc độ chia cho nồng độ ở bề mặt"}
+    unit: "1/s"
+    digits: 4
+  - key: films
+    label: {en: "Column with a film, rate over concentration at the skin", vi: "Tháp có màng, tốc độ chia cho nồng độ ở bề mặt"}
+    unit: "1/s"
+    digits: 4
+say:
+  liquid:
+    en: "The reaction is slow and needs liquid. The bubble column has more of it, and it makes more."
+    vi: "Phản ứng chậm nên cần nhiều chất lỏng. Tháp sủi bọt có nhiều chất lỏng hơn và tạo ra nhiều hơn."
+  near:
+    en: "The two vessels are close to each other. Here price, heat and cleaning decide."
+    vi: "Hai thiết bị gần ngang nhau. Ở đây giá tiền, nhiệt và việc làm sạch sẽ quyết định."
+  surface:
+    en: "The reaction is over before the bulk begins. The column with a film has more surface, and it makes more."
+    vi: "Phản ứng xong trước khi tới khối chất lỏng. Tháp có màng có bề mặt lớn hơn và tạo ra nhiều hơn."
+# A second calculation: the two exponentials of the film solved with the balance of the bulk, with 60 digits.
+checks:
+  - in: {power: -1.5}
+    out: {hatta: 0.03162277660168, column: 0.003676689340172, films: 0.0002489877209643, say: liquid}
+  - in: {power: -1}
+    out: {hatta: 0.1, column: 0.01392063662214, films: 0.002402556767143, say: liquid}
+  - in: {power: -0.5}
+    out: {hatta: 0.3162277660168, column: 0.01983666073056, films: 0.01790665525496, say: near}
+  - in: {power: -0.45}
+    out: {hatta: 0.3548133892336, column: 0.02017635794004, films: 0.02104663209198, say: near}
+  - in: {power: 0}
+    out: {hatta: 1, column: 0.0261964340925, films: 0.05883775286662, say: surface}
+  - in: {power: 0.5}
+    out: {hatta: 3.162277660168, column: 0.06347196077837, films: 0.1585982043185, say: surface}
+  - in: {power: 1}
+    out: {hatta: 10, column: 0.2000000008237, films: 0.5000000019606, say: surface}

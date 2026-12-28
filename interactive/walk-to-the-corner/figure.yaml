@@ -1,0 +1,51 @@
+# Q2, chapter 2. Two roads over the map of water. The error of the energy of H2 + 1/2 O2 -> H2O for three methods in four sets, against -263.9 kJ/mol from W4-11.
+# The energies are from data/Q2/many-levels/extract/water-map.csv (CCCBDB). One hartree is 2625.4996 kJ/mol. The checks were computed by an own program with exact fractions.
+# The still picture is figs/Q2/q2-02-walk-to-the-corner.py.
+inputs:
+  - key: road
+    label: {en: "Road (0 set first, 1 method first)", vi: "Đường đi (0 bộ hàm trước, 1 phương pháp trước)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 5
+    step: 1
+    start: 2
+readout:
+  - key: error
+    label: {en: "Error at this place", vi: "Sai số tại vị trí này"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  start:
+    en: "The poorest place of the map: HF in the smallest set. Both the method and the set are to blame."
+    vi: "Vị trí kém nhất của bản đồ: HF với bộ hàm nhỏ nhất. Sai số đến từ cả phương pháp lẫn bộ hàm."
+  better:
+    en: "This step made the error smaller."
+    vi: "Bước này làm sai số nhỏ đi."
+  worse:
+    en: "This step made the error larger, although the calculation became better. Before it, two errors had cancelled in part."
+    vi: "Bước này làm sai số lớn lên, dù phép tính đã tốt hơn. Trước đó hai sai số đã bù trừ nhau một phần."
+  corner:
+    en: "The corner. Both roads end here, with an error below 1 kJ/mol."
+    vi: "Góc trên cùng bên phải. Cả hai đường đều kết thúc ở đây, với sai số dưới 1 kJ/mol."
+checks:
+  - in: {road: 0, step: 0}
+    out: {error: 181.696920274, say: start}
+  - in: {road: 0, step: 1}
+    out: {error: 48.1482576202, say: better}
+  - in: {road: 0, step: 3}
+    out: {error: 36.4503441524, say: worse}
+  - in: {road: 0, step: 4}
+    out: {error: -11.6803145148, say: better}
+  - in: {road: 1, step: 1}
+    out: {error: 253.768197044, say: worse}
+  - in: {road: 1, step: 2}
+    out: {error: 239.624630698, say: better}
+  - in: {road: 1, step: 4}
+    out: {error: 3.4924476736, say: better}
+  - in: {road: 1, step: 5}
+    out: {error: 0.3470991528, say: corner}

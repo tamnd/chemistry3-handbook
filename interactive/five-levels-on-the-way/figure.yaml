@@ -48,7 +48,7 @@ say:
     vi: "Hai phối tử trên z đẩy yếu hơn. Cặp mức tách ra, và z² đi xuống. Trong bộ ba, xz và yz cùng đi xuống."
   near:
     en: "The two ligands on z push more. Now z² lies over x² − y², and xz and yz lie over xy."
-    vi: "Hai phối tử trên z đẩy mạnh hơn. Bây giờ z² nằm trên x² − y², còn xz và yz nằm trên xy."
+    vi: "Hai phối tử trên z đẩy mạnh hơn. Bây giờ z² nằm cao hơn x² − y², còn xz và yz nằm cao hơn xy."
 checks:
   - in: {w: 0, side: 0, turn: 0, tilt: 0}
     out: {xx: 3, zz: 1, xy: 0, xz: 0, say: away}

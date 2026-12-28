@@ -1,5 +1,5 @@
 title: Rate from Data
-budget: 42
+budget: 44
 concepts: [differential-reactor]
 figures: [t6-02-opening-one-table-two-lines, t6-02-three-views-rate, t6-02-from-reading-to-vessel, t6-02-difference-eats-digits, t6-02-three-tools, t6-02-check-what-is-measured, t6-02-try-first-order, t6-02-try-second-order, t6-02-how-far-to-run, t6-02-left-over, t6-02-check-pattern, t6-02-choose-the-order, t6-02-thin-bed, t6-02-error-against-step, t6-02-how-little, t6-02-tank-at-rest, t6-02-points-from-a-tank, t6-02-check-has-it-settled, t6-02-arrhenius-two-points, t6-02-arrhenius-ten-points, t6-02-bend-means, t6-02-spread-the-points, t6-02-order-of-the-day, t6-02-next-point, t6-02-dye-data, t6-02-enzyme-data, t6-02-parity, t6-02-error-good-fit, t6-02-how-the-laws-end, t6-02-problem-slope, t6-02-problem-four-temperatures, t6-02-problem-drift, t6-02-problem-same-dye-later, t6-02-summary-from-numbers-to-law]
 data: [P4/crystal-violet-2020, P4/frere-enzyme]

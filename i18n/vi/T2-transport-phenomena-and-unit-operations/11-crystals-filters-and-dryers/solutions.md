@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Các câu hỏi ở từng mục
 
 ::: answer chk:many-small-or-few-large
-1. Khối lượng đi theo luỹ thừa ba của bề ngang, và $27 = 3^3$. Vậy chúng rộng 0,6 mm.
+1. Khối lượng tỉ lệ với luỹ thừa ba của bề ngang, và $27 = 3^3$. Vậy chúng rộng 0,6 mm.
 2. Nồi có 0,46 mm. Số tinh thể nhiều gấp mười chia nhau cùng một khối lượng, nên mỗi tinh thể được một phần mười. Bề ngang của nó giảm $10^{1/3} = 2{,}15$ lần, chứ không giảm mười lần.
 3. Lúc đầu, mầm còn nhỏ và có ít bề mặt. Chúng không nhận kịp những gì mà việc làm nguội nhanh đưa ra. Vì thế độ quá bão hoà leo lên và tinh thể mới ra đời. Về cuối thì có nhiều bề mặt.
 :::
@@ -24,7 +24,7 @@ reviewed_by: ""
 ::: answer chk:wash-what-you-keep
 1. Lần nào cũng còn một nửa, nên $\tfrac12\times\tfrac12\times\tfrac12 = \tfrac18$, tức là 12,5 phần trăm.
 2. Khi ấy nước sạch trước hết *đẩy* chất lỏng cũ ra và gần như không trộn với nó. Bạn dùng được phần lớn nước trước khi việc pha loãng bắt đầu.
-3. Phần lớn nước chảy qua vết nứt và không rửa được gì, dù có gấp đôi. Phải bít vết nứt trước, hoặc khuấy bánh lọc lên lại.
+3. Phần lớn nước chảy qua vết nứt và không rửa được gì, dù có gấp đôi. Phải bít vết nứt trước, hoặc khuấy tơi bánh lọc lên lần nữa.
 :::
 
 ::: answer chk:the-curve-bends
@@ -168,7 +168,7 @@ K bị không khí giữ lại và cần cái quạt. M bị chính bên trong c
 ::: solution exr:scd-wind-or-patience
 *Đường cong.* Với K, một nửa đã đi sau 2 h và sau 4 h, gấp 2 lần. Với M, một nửa đã đi sau 2 h và sau 8 h, gấp 4 lần.
 
-*Kí hiệu.* $m_\mathrm{s}/(A\,w_0)$ đi theo bề dày, vì bề dày gấp đôi là khối lượng gấp đôi trên cùng một diện tích. Đó là K, và trở lực của nó là không khí. $L^2/2D$ đi theo bình phương. Đó là M, và trở lực của nó là bên trong.
+*Kí hiệu.* $m_\mathrm{s}/(A\,w_0)$ tỉ lệ với bề dày, vì bề dày gấp đôi là khối lượng gấp đôi trên cùng một diện tích. Đó là K, và trở lực của nó là không khí. $L^2/2D$ tỉ lệ với bình phương của bề dày. Đó là M, và trở lực của nó là bên trong.
 
 *Các hạt.* Trong K, nước trải đều suốt bề dày, và chỗ nào cũng ít đi. Trong M, lớp vỏ đã khô còn phần giữa ướt gần như lúc đầu.
 
@@ -196,7 +196,7 @@ F là bánh lọc cứng. Với G, $n$ vào khoảng 0,8.
 ::: solution exr:scd-a-cake-that-packs
 *(a)* Huyền phù F. Lần nào áp suất gấp đôi thì thời gian cũng còn một nửa.
 
-*(b)* Thời gian cho một thể tích đi theo $r_\mathrm{c}/\Delta p$, nên đi theo $\Delta p^{\,n-1}$. Với G, mỗi lần tăng gấp đôi thì thời gian nhân với khoảng 0,87. Từ 50 đến 400 kPa, áp suất tăng 8 lần và thời gian nhân với $26/40 = 0{,}65$. Vậy $n - 1 = \ln 0{,}65/\ln 8 = -0{,}21$, và $n$ vào khoảng 0,8.
+*(b)* Thời gian cho một thể tích tỉ lệ với $r_\mathrm{c}/\Delta p$, nên tỉ lệ với $\Delta p^{\,n-1}$. Với G, mỗi lần tăng gấp đôi thì thời gian nhân với khoảng 0,87. Từ 50 đến 400 kPa, áp suất tăng 8 lần và thời gian nhân với $26/40 = 0{,}65$. Vậy $n - 1 = \ln 0{,}65/\ln 8 = -0{,}21$, và $n$ vào khoảng 0,8.
 
 *(c)* Ở áp suất nào thời gian cũng như nhau. Cái bơm mạnh hơn đẩy chất lỏng thêm bao nhiêu thì cũng nén bánh lọc chặt thêm đúng bấy nhiêu.
 
@@ -212,7 +212,7 @@ Lúc nào mọi tinh thể cũng có bề ngang như nhau, và số của chúng
 
 *(b)* Các bề ngang là 0,2; 0,3 và 0,4 mm. Các phần là $(8-1)/124 = 5{,}6$ phần trăm, $(27-1)/124 = 21$ phần trăm và $(64-1)/124 = 51$ phần trăm.
 
-*(c)* Nồi nguội đi cũng những phần ấy của 40 K: xuống 67,7; 61,6 và 49,7 °C. Vậy trong một phần tư cuối, nó giảm gần 20 K. Đường cong uốn xuống suốt thời gian ấy.
+*(c)* Nồi nguội đi đúng những phần ấy của 40 K: xuống 67,7; 61,6 và 49,7 °C. Vậy trong một phần tư cuối, nó giảm gần 20 K. Đường cong uốn xuống suốt thời gian ấy.
 
 *(d)* Khi không tính mầm, các phần là 1,6; 12,5 và 42 phần trăm. Nồi có mầm thật được phép bắt đầu nhanh hơn, vì mầm của nó đã có sẵn một ít bề mặt. Nhiều mầm hơn thì tự do hơn.
 :::
@@ -222,7 +222,7 @@ Thể tích trong mỗi giờ là $V/(aV^2 + bV + t_\mathrm{c})$. Hỏi khi nào
 :::
 
 ::: answer exr:scd-when-to-stop
-*(a)* Thời gian cho mỗi lít là $aV + b + t_\mathrm{c}/V$. Số hạng đầu tăng theo $V$, số hạng cuối giảm, còn $b$ đứng yên. Tích $aV\times t_\mathrm{c}/V = a\,t_\mathrm{c}$ của chúng không đổi. Tổng của hai số có tích không đổi thì nhỏ nhất khi hai số bằng nhau. Vậy $aV = t_\mathrm{c}/V$, và $aV^2 = t_\mathrm{c}$.
+*(a)* Thời gian cho mỗi lít là $aV + b + t_\mathrm{c}/V$. Số hạng đầu tăng theo $V$, số hạng cuối giảm, còn $b$ không đổi. Tích $aV\times t_\mathrm{c}/V = a\,t_\mathrm{c}$ của chúng không đổi. Tổng của hai số có tích không đổi thì nhỏ nhất khi hai số bằng nhau. Vậy $aV = t_\mathrm{c}/V$, và $aV^2 = t_\mathrm{c}$.
 
 *(b)* "Cứ lọc cho đến khi bánh lọc đã làm bạn mất nhiều thời gian bằng một lần rửa." Tấm vải không liên quan gì đến việc này. Với mỗi lít, nó mất cùng một thời gian, dù bạn dừng khi nào.
 
@@ -238,10 +238,10 @@ Trong chứng minh của @thm:scd-drying-time có phương trình cho $y = X - X
 ::: answer exr:scd-half-lives-of-a-towel
 *(a)* Nghiệm là $y = y_0\,\mathrm e^{-t/\tau}$ với $\tau = m_\mathrm{s}(X_\mathrm{c} - X^*)/(A\,w_0)$. Nó còn một nửa khi $\mathrm e^{-t/\tau} = \tfrac12$, tức là khi $t = \tau\ln 2$.
 
-*(b)* $\tau = 20\times0{,}13/1{,}5 = 1{,}73$ h, và thời gian giảm một nửa là 1,2 h. Chỗ nước ở trên $X^*$ giảm từ 0,13 xuống 0,03. Như thế là giảm 4,3 lần, hay 2,1 lần giảm một nửa, và nó cho 2,5 h của ví dụ.
+*(b)* $\tau = 20\times0{,}13/1{,}5 = 1{,}73$ h, và thời gian giảm một nửa là 1,2 h. Phần nước vượt quá $X^*$ giảm từ 0,13 xuống 0,03. Như thế là giảm 4,3 lần, hay 2,1 lần giảm một nửa, và nó cho 2,5 h của ví dụ.
 
 ::: figure fig:scd-solution-half-lives {fig=t2-11-solution-half-lives width=0.9}
-Chỗ nước ở trên $X^*$, trên một trục đi theo luỹ thừa của mười. Đường thẳng ở đây là một hàm mũ.
+Phần nước vượt quá $X^*$, trên một trục chia theo luỹ thừa của mười. Đường thẳng ở đây là một hàm mũ.
 :::
 
 *(c)* @fig:scd-solution-half-lives cho đồ thị ấy. Sau 3 h, các điểm nằm trên một đường thẳng, cứ 1,4 h lại giảm một nửa. Trước 3 h, chúng uốn ra khỏi đường ấy, vì ở đó tốc độ không đổi chứ không tỉ lệ với lượng nước.

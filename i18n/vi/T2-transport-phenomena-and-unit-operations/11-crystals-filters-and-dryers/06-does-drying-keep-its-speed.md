@@ -66,7 +66,7 @@ Chúng tôi không biết chỗ uốn của bạn nằm ở đâu. Cát chỉ d�
 
 ## Không thành công? {#sec:scd-lab-trouble}
 
-- *Cả hai cái bát đều nặng thêm.* Phòng ẩm và mát hơn trước, hoặc cân bị trôi. Lần nào cũng hãy cân thêm một cái cốc rỗng để kiểm tra.
+- *Cả hai cái bát đều nặng thêm.* Phòng ẩm và mát hơn trước, hoặc số chỉ của cân bị trôi. Lần nào cũng hãy cân thêm một cái cốc rỗng để kiểm tra.
 - *Các điểm nhảy lên nhảy xuống.* Có người mở cửa sổ, hoặc bật máy sưởi, máy lạnh. Hãy ghi những chuyện như thế vào bảng. Chúng cũng là kết quả.
 - *Bạn lỡ mất chỗ uốn trong đêm.* Lần sau hãy bắt đầu vào buổi tối. Khi ấy chỗ uốn rơi vào ban ngày.
 - *Cân chỉ hiện số gam nguyên.* Khi ấy chỉ cần đọc ba giờ một lần. Các bước như thế đủ lớn.

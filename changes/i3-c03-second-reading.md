@@ -1,0 +1,1 @@
+- Fixed: In I3 Chapters 2 and 3 the lengths in the molecule with two iron atoms and nine carbon monoxide are now those of 1974, in which the bridges are longer than the ends and not shorter.

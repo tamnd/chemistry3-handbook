@@ -1,0 +1,58 @@
+# P10, chapter 1. The fourteen steps from uranium-238 to lead-206, each with its two sums. The still picture is figs/P10/p10-01-guests.py (sums).
+# The way of most atoms, after the IAEA Live Chart of Nuclides (refs/iaealivechart2026): alpha, beta, beta, then five times alpha, beta, beta, alpha, beta, beta, alpha.
+inputs:
+  - key: step
+    label: {en: "Step on the row that begins with uranium-238", vi: "Bước trên dãy bắt đầu từ urani-238"}
+    min: 1
+    max: 14
+    step: 1
+    start: 1
+  - key: show
+    label: {en: "Daughter: 0 hidden, 1 shown", vi: "Hạt nhân con: 0 ẩn, 1 hiện"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: alphas
+    label: {en: "Alphas so far", vi: "Số hạt alpha tới lúc này"}
+    unit: ""
+    digits: 0
+  - key: betas
+    label: {en: "Betas so far", vi: "Số hạt beta tới lúc này"}
+    unit: ""
+    digits: 0
+say:
+  ask:
+    en: "Do both sums in your head. What is left? Then show the daughter."
+    vi: "Hãy tính nhẩm cả hai phép cộng. Còn lại gì? Sau đó hiện hạt nhân con."
+  alpha:
+    en: "Alpha: the mass number falls by 4 and the charge number by 2. What is left is {name}."
+    vi: "Alpha: số khối giảm 4 và số điện tích giảm 2. Còn lại {name}."
+  beta:
+    en: "Beta: the mass number stays. The electron counts minus 1, so the charge number of {name} is higher by 1."
+    vi: "Beta: số khối không đổi. Electron được tính là trừ 1, nên số điện tích của {name} lớn hơn 1."
+  back:
+    en: "After one alpha and two betas it is uranium again, now {name}. The atom is four units lighter."
+    vi: "Sau một alpha và hai beta lại là urani, bây giờ là {name}. Nguyên tử nhẹ hơn bốn đơn vị."
+  last:
+    en: "Lead-206 is stable. The row ends here: 8 alphas and 6 betas from 238 down to 206."
+    vi: "Chì-206 bền. Dãy kết thúc ở đây: 8 alpha và 6 beta, từ 238 xuống 206."
+# By hand: 238 - 8 * 4 = 206 and 92 - 8 * 2 + 6 = 82, lead.
+checks:
+  - in: {step: 1, show: 0}
+    out: {a2: 234, z2: 90, alphas: 1, betas: 0, say: ask}
+  - in: {step: 1, show: 1}
+    out: {a2: 234, z2: 90, alphas: 1, betas: 0, say: alpha}
+  - in: {step: 2, show: 1}
+    out: {a2: 234, z2: 91, alphas: 1, betas: 1, say: beta}
+  - in: {step: 3, show: 1}
+    out: {a2: 234, z2: 92, alphas: 1, betas: 2, say: back}
+  - in: {step: 8, show: 1}
+    out: {a2: 214, z2: 82, alphas: 6, betas: 2, say: alpha}
+  - in: {step: 10, show: 1}
+    out: {a2: 214, z2: 84, alphas: 6, betas: 4, say: beta}
+  - in: {step: 13, show: 1}
+    out: {a2: 210, z2: 84, alphas: 7, betas: 6, say: beta}
+  - in: {step: 14, show: 1}
+    out: {a2: 206, z2: 82, alphas: 8, betas: 6, say: last}

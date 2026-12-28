@@ -1,0 +1,11 @@
+key: cod2202247
+type: web
+title: "Crystallography Open Database, entry 2202247: tetramethyllead at 150 K"
+publisher: "Crystallography Open Database"
+year: 2003
+url: https://www.crystallography.net/cod/2202247.html
+accessed: 2026-12-28
+open: true
+note: "From H. Fleischer, S. Parsons and C. R. Pulham, Acta Crystallographica E 59, 2003, pages m11 to m13, doi 10.1107/S1600536802022201. The file may be used within the scientific community with credit to the paper."
+uses:
+  I3/09: "The four bonds of 219.5 and 221.6 pm, computed from the record."

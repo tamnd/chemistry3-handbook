@@ -1,0 +1,57 @@
+# P10, Chapter 13. The share left of a nuclide after the time since six in the morning, 2^(-t / half-life). Half-lives in minutes from the data service of the IAEA: 20.364, 67.71, 109.77, 360.432.
+# The still picture is figs/P10/p10-13-race.py. The checks were computed in Python with the exponential function and the decay constants.
+inputs:
+  - key: hour
+    label: {en: "Hour of the day", vi: "Giờ trong ngày"}
+    min: 6
+    max: 18
+    step: 0.25
+    start: 9
+readout:
+  - key: c
+    label: {en: "Carbon-11 left, percent", vi: "Cacbon-11 còn lại, phần trăm"}
+    digits: 1
+  - key: g
+    label: {en: "Gallium-68 left, percent", vi: "Gali-68 còn lại, phần trăm"}
+    digits: 1
+  - key: f
+    label: {en: "Fluorine-18 left, percent", vi: "Flo-18 còn lại, phần trăm"}
+    digits: 1
+  - key: t
+    label: {en: "Technetium-99m left, percent", vi: "Tecneti-99m còn lại, phần trăm"}
+    digits: 1
+  - key: parts
+    label: {en: "Parts of fluorine-18 at six for one part now", vi: "Số phần flo-18 lúc sáu giờ để bây giờ còn một phần"}
+    digits: 2
+say:
+  start:
+    en: "Six o'clock. All four portions are full."
+    vi: "Sáu giờ. Cả bốn phần đều còn nguyên."
+  early:
+    en: "More than half of the fluorine-18 is still there. Carbon-11 is already going fast."
+    vi: "Hơn một nửa flo-18 vẫn còn. Cacbon-11 thì đã giảm nhanh."
+  morning:
+    en: "Between a half and a tenth of the fluorine-18 is left. Each new hour takes the same share, about a third."
+    vi: "Flo-18 còn từ một nửa đến một phần mười. Mỗi giờ mới lại lấy đi cùng một tỉ lệ, khoảng một phần ba."
+  late:
+    en: "Less than a tenth of the fluorine-18 is left. Of technetium-99m there is still much."
+    vi: "Flo-18 còn chưa đến một phần mười. Tecneti-99m vẫn còn nhiều."
+checks:
+  - in: {hour: 6}
+    out: {c: 100.000000000000, g: 100.000000000000, f: 100.000000000000, t: 100.000000000000, parts: 1.000000000000, say: start}
+  - in: {hour: 7}
+    out: {c: 12.973359662450, g: 54.106280259570, f: 68.463291957200, t: 89.102208343974, parts: 1.460636746222, say: early}
+  - in: {hour: 7.75}
+    out: {c: 2.804411904370, g: 34.133705414235, f: 51.528928409205, t: 81.715570823765, parts: 1.940657473136, say: early}
+  - in: {hour: 8}
+    out: {c: 1.683080609313, g: 29.274895635271, f: 46.872223456168, t: 79.392035317730, parts: 2.133459704413, say: morning}
+  - in: {hour: 9.5}
+    out: {c: 0.078647261294, g: 11.651098453058, f: 26.552304630010, t: 66.774345150538, parts: 3.766151428038, say: morning}
+  - in: {hour: 12}
+    out: {c: 0.000476776399, g: 2.508915684309, f: 10.297852484301, t: 50.041556243704, parts: 9.710762525726, say: morning}
+  - in: {hour: 12.25}
+    out: {c: 0.000286139533, g: 2.151780591193, f: 9.367228422250, t: 48.618653221215, parts: 10.675516331220, say: late}
+  - in: {hour: 15.75}
+    out: {c: 0.000000225041, g: 0.250706075174, f: 2.487215026065, t: 32.464787309478, parts: 40.205611075863, say: late}
+  - in: {hour: 18}
+    out: {c: 0.000000002273, g: 0.062946579110, f: 1.060457657884, t: 25.041573512918, parts: 94.298908831042, say: late}

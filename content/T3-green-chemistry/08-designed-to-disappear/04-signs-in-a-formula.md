@@ -72,7 +72,7 @@ The rule says yes 387 times, and 263 of these were ready. How often is it right,
 *Fill the four fields.* Wrong yes: $387 - 263 = 124$. Ready ones that got a no: $356 - 263 = 93$. The rest are right noes: $1055 - 263 - 124 - 93 = 575$.
 
 *Right answers.*
-$$ \frac{263 + 575}{1055} = 0.794 $$
+$$ \frac{263 + 575}{1055} = \qty{0.794}{} $$
 
 *No rule at all.* Somebody who says "no" each time, without a look, is right $699/1055 = 66.3$ percent of the time.
 

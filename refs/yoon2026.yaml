@@ -1,0 +1,12 @@
+key: yoon2026
+type: article
+authors: [Wonjoong Yoon, Sheraz Ahmed, Heuntae Jo, Jiyeon Lee, Noritatsu Tsubaki, Jaehoon Kim]
+title: "Axial-time mapping: A diagnostic method to reveal concealed long-term catalyst deactivation mechanism in CO2 hydrogenation"
+journal: Science Advances
+year: 2026
+doi: 10.1126/sciadv.aec8813
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY-NC. Read as the text of Europe PMC (PMC13170667), in parts: the bed that looks unchanged for 200 hours, and the shares of its slices. The way the catalyst was made is not used."
+uses:
+  T6/13: "A full bed that looks steady while its first tenth dies: the shares of the slices at the start and after 200 hours."

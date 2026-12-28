@@ -1,0 +1,15 @@
+key: hunter2020
+type: article
+authors: [Heather A. Hunter, Florence T. Ling, Catherine A. Peters]
+title: "Metals Coprecipitation with Barite: Nano-XRF Observation of Enhanced Strontium Incorporation"
+journal: "Environmental Engineering Science"
+volume: 37
+year: 2020
+pages: 235-245
+doi: 10.1089/ees.2019.0447
+url: "https://europepmc.org/article/PMC/PMC7175618"
+accessed: 2026-12-28
+open: true
+note: "Read in parts at Europe PMC: radium goes into barite although the water is below the limit of radium sulfate, and the solubility product of barite."
+uses:
+  P10/08: "Radium in barium sulfate below the limit of its own sulfate."

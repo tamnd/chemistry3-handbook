@@ -26,7 +26,7 @@ chbFigure("liquid-that-is-left", (function () {
         out += '<circle r="3.2" ' + ink("fill", OCHRE) + ' cx="' + t.f2(35 + 76 * a) + '" cy="' + t.f2(low + 5 + (Y0 - low - 10) * (i + 0.5) / n) + '"/>';
       }
       out += '<path fill="none" stroke-width="2" ' + ink("stroke", INK) + ' d="M28 ' + t.f2(Y0 - full - 8) + "V" + Y0 + "H118V" + t.f2(Y0 - full - 8) + '"/>';
-      out += text("num", 73, Y0 + 18, m.ice > 0.05 ? (vi ? "đá và xi-rô" : "ice and syrup") : (vi ? "xi-rô" : "syrup"));
+      out += text("num", 73, Y0 + 18, m.ice > 0.05 ? (vi ? "nước đá và si-rô" : "ice and syrup") : (vi ? "si-rô" : "syrup"));
       for (k = 0; k <= 60; k += 20) out += line(k ? "grid" : "axis", X0, py(k), X1, py(k)) + text("num", X0 - 6, py(k) + 4, t.num(k, 0), "end");
       for (k = 0; k >= COLD; k -= 5) out += line("tick", px(k), Y0, px(k), Y0 + 4) + text("num", px(k), Y0 + 18, t.num(k, 0));
       for (c = 0; c >= COLD; c -= 0.1) d += (d ? "L" : "M") + t.f2(px(c)) + " " + t.f2(py(liquid(v, c)));

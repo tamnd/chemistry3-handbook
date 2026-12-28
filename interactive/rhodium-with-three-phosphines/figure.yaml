@@ -1,0 +1,47 @@
+# I3, chapter 10. The complex IrCl(PPh3)3 from the crystal of record 4102955 of the Crystallography Open Database, to turn. The complex of rhodium has the
+# same build. The still picture is figs/I3/i3-10-drawings.py, i3-10-rhodium-with-three-phosphines.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the square of the four neighbours, degrees", vi: "Góc giữa hướng nhìn và hình vuông của bốn hàng xóm, độ"}
+    unit: ""
+    digits: 0
+say:
+  front:
+    en: "From the front: chlorine and three phosphorus atoms stand round the metal. Count the rings of six that crowd round it."
+    vi: "Nhìn từ phía trước: chlorine và ba nguyên tử phosphorus đứng quanh kim loại. Hãy đếm các vòng sáu cạnh chen chúc xung quanh."
+  edge:
+    en: "On edge: the four neighbours do not lie in one plane. The square is bent, and the rings crowd each other."
+    vi: "Nhìn từ cạnh: bốn hàng xóm không nằm trên một mặt phẳng. Hình vuông bị cong, và các vòng chen chúc nhau."
+  other:
+    en: "Turn until you see the four neighbours of the metal on edge. Do they lie in one plane?"
+    vi: "Hãy xoay đến khi bạn nhìn bốn hàng xóm của kim loại từ cạnh. Chúng có nằm trên một mặt phẳng không?"
+# By hand: the square lies in x and y, and the eye is on z. The sine of the angle is |cos(turn) cos(tilt)|.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: front}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, say: edge}
+  - in: {turn: 0, tilt: 90}
+    out: {angle: 0, say: edge}
+  - in: {turn: 20, tilt: 15}
+    out: {angle: 65.1857830954, say: other}
+  - in: {turn: 60, tilt: 0}
+    out: {angle: 30, say: other}
+  - in: {turn: 80, tilt: 10}
+    out: {angle: 9.84655193983, say: edge}
+  - in: {turn: -150, tilt: -40}
+    out: {angle: 41.5607625702, say: other}

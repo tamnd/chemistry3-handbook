@@ -1,0 +1,15 @@
+key: goldsmid2014
+type: article
+authors: ["H. Julian Goldsmid"]
+title: "Bismuth Telluride and Its Alloys as Materials for Thermoelectric Generation"
+journal: "Materials"
+volume: "7 (4)"
+year: 2014
+pages: "2577-2592"
+doi: "10.3390/ma7042577"
+url: https://doi.org/10.3390/ma7042577
+accessed: 2026-12-28
+open: true
+note: "Read as a whole."
+uses:
+  M3/10: "The voltage, the conductivities and zT of the solids in thermoelectric modules."

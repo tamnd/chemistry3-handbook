@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p6-07-from-a-to-k from figs/P6/p6-07-from-a-to-k.py, function f; fig:keq-from-a -->
-<metadata id="m3-figure">{"name": "p6-07-from-a-to-k", "source": "figs/P6/p6-07-from-a-to-k.py", "function": "f", "labels": ["fig:keq-from-a"], "sha256": "556f46da59bbc7b04665a6829881313c44b5c9d978e3b0a129ebfc261b9e86d5", "kind": "drawing", "sidecar": "00cbf38ca986095c00b8d6abbad3b5b6e3a4900a49a2620ca48203f2d9215e8e", "alt": "Six boxes in a ring of arrows: the levels of each molecule, q counted from its own floor, Q for each gas, A as small as it can be, one more step changes nothing, and K. The arrows say add, put on one floor, take the logarithm, let one step go, solve."}</metadata>
+<metadata id="m3-figure">{"name": "p6-07-from-a-to-k", "source": "figs/P6/p6-07-from-a-to-k.py", "function": "f", "labels": ["fig:keq-from-a"], "sha256": "556f46da59bbc7b04665a6829881313c44b5c9d978e3b0a129ebfc261b9e86d5", "kind": "drawing", "sidecar": "64fc8a7b737e5f1c00cd20586d76edf506e724a82a86f0fbf65ed1957880b854", "alt": "Six boxes in a ring of arrows: the levels of each molecule, q counted from its own floor, Q for each gas, A as small as it can be, one more step changes nothing, and K. The arrows say add, put on one floor, take the logarithm, let one step go, solve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -507,7 +507,7 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-40" x="278.482" y="92.828"/>
-<use xlink:href="#glyph-0-37" x="280.843" y="92.828"/>
+<use xlink:href="#glyph-0-29" x="280.843" y="92.828"/>
 <use xlink:href="#glyph-0-17" x="285.35" y="92.828"/>
 <use xlink:href="#glyph-0-5" x="289.821" y="92.828"/>
 <use xlink:href="#glyph-0-44" x="293.908" y="92.828"/>

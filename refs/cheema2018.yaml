@@ -12,3 +12,4 @@ open: true
 note: "An open paper, read in parts through Europe PMC. A model of a converter with three beds, 150 to 300 bar and 350 to 500 degrees Celsius, 25 to 35 percent of the gas that reacts in one pass, and a German converter that swung in 1989."
 uses:
   T4/04: "The range of pressure and temperature, the share of one pass, and the converter that swung."
+  T6/05: "The converter that warms its own feed, and the incident of 1989."

@@ -1,0 +1,51 @@
+# P10, chapter 7. The age is -8033 ln F. The doubt of the share is always 0.3 percent points, and the band shows what it makes of the age.
+# The still picture is figs/P10/p10-07-share-to-age.
+inputs:
+  - key: f
+    label: {en: "Share that is left, %", vi: "Tỉ phần còn lại, %"}
+    min: 0.5
+    max: 100
+    step: 0.5
+    start: 75.5
+readout:
+  - key: age
+    label: {en: "Radiocarbon age BP", vi: "Tuổi cacbon phóng xạ BP"}
+    digits: 0
+  - key: young
+    label: {en: "Youngest age in the band", vi: "Tuổi nhỏ nhất trong dải"}
+    digits: 0
+  - key: old
+    label: {en: "Oldest age in the band", vi: "Tuổi lớn nhất trong dải"}
+    digits: 0
+say:
+  fresh:
+    en: "Nothing has gone yet. The age is zero, and that means the year 1950."
+    vi: "Chưa có gì mất đi. Tuổi bằng không, và số không ấy là năm 1950."
+  near:
+    en: "The band in the share is narrow, and so is the band in the age."
+    vi: "Dải của tỉ phần hẹp, và dải của tuổi cũng hẹp."
+  wide:
+    en: "The curve is steep here. The same doubt in the share makes hundreds of years."
+    vi: "Ở đây đường cong dốc. Cùng độ bất định của tỉ phần cho ra hàng trăm năm."
+  end:
+    en: "Few atoms are left. The same doubt in the share makes a thousand years and more."
+    vi: "Còn lại rất ít nguyên tử. Cùng độ bất định của tỉ phần cho ra một nghìn năm hoặc hơn."
+checks:
+  - in: {f: 100}
+    out: {age: -0.0, young: -24.062923634720313, old: 24.13522096005965, say: fresh}
+  - in: {f: 75.5}
+    out: {age: 2257.5744763460916, young: 2225.7185191983353, old: 2289.5572657744437, say: near}
+  - in: {f: 50}
+    out: {age: 5568.05130143804, young: 5519.9973196523015, old: 5616.394476429287, say: near}
+  - in: {f: 20}
+    out: {age: 12928.614750583127, young: 12809.01452642083, old: 13050.022603111245, say: wide}
+  - in: {f: 10}
+    out: {age: 18496.666052021166, young: 18259.220193614845, old: 18741.344865745836, say: wide}
+  - in: {f: 5}
+    out: {age: 24064.717353459208, young: 23596.643214499312, old: 24561.762471526607, say: wide}
+  - in: {f: 4.5}
+    out: {age: 24911.07837573853, young: 24392.64043544042, old: 25465.29811239321, say: end}
+  - in: {f: 1}
+    out: {age: 36993.33210404233, young: 34885.75996757498, old: 39858.50192870218, say: end}
+  - in: {f: 0.5}
+    out: {age: 42561.383405480374, young: 38785.84425174939, old: 49921.946854625465, say: end}

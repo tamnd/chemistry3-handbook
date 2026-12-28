@@ -1,0 +1,11 @@
+key: wikipediatem2026
+type: web
+title: "Transmission electron microscopy"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Transmission_electron_microscopy
+accessed: 2026-12-28
+open: true
+note: "Read for the thickness of the piece, most often under 100 nm, for the limit of a lens as half a wavelength over the aperture, and for the wavelength of a fast electron. The papers that the page cites were not opened."
+uses:
+  M3/03: "How thin the piece is, and the rule for the smallest distance."

@@ -14,6 +14,9 @@ chbFigure("fuel-mixer", (function () {
   }
   function X(r) { return X0 + (r - 0.7) / 0.3 * (X1 - X0); }
   function Y(s) { return Y0 - s * (Y0 - Y1); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -38,7 +41,7 @@ chbFigure("fuel-mixer", (function () {
       h = 148 / 32;
       out += bar(336, Y0 - m.sugar * h, 40, m.sugar * h, BROWN) + bar(398, Y0 - m.fat * h, 40, m.fat * h, SLATE);
       out += text(356, Y0 - m.sugar * h - 6, m.sugar.toFixed(1) + " g") + text(418, Y0 - m.fat * h - 6, m.fat.toFixed(1) + " g");
-      return out + text(284, 205, vi ? "cả hai" : "both") + text(356, 205, vi ? "đường" : "sugar") + text(418, 205, vi ? "chất béo" : "fat");
+      return decimals(out + text(284, 205, vi ? "cả hai" : "both") + text(356, 205, vi ? "đường" : "sugar") + text(418, 205, vi ? "chất béo" : "fat"), t);
     },
   };
 })());

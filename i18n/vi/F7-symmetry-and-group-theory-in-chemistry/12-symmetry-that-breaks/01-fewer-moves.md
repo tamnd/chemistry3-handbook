@@ -1,7 +1,7 @@
 ---
 title: Ít phép hơn
 source: content/F7-symmetry-and-group-theory-in-chemistry/12-symmetry-that-breaks/01-fewer-moves.md
-source_hash: d4f503e2
+source_hash: a0f76252
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -9,12 +9,12 @@ reviewed_by: ""
 Hai cái xích đu treo cạnh nhau, và hai đứa trẻ nặng bằng nhau ngồi trên đó. Đổi chỗ hai đứa trẻ, và không có gì thay đổi. Bây giờ hãy đưa cho một đứa một túi cát. Hai cái xích đu không còn như nhau nữa, dù không ai chạm vào cái kia.
 
 ::: figure fig:brk-bag {fig=f7-12-bag-on-one-swing width=1}
-Hai cái xích đu như nhau, và cũng hai cái ấy sau khi một cái nhận thêm túi cát. Thứ trước đây là một cặp thì nay là hai thứ riêng lẻ.
+Hai cái xích đu như nhau, và vẫn hai cái ấy sau khi một cái nhận thêm túi cát. Thứ trước đây là một cặp thì nay là hai thứ riêng lẻ.
 :::
 
 ## Còn lại những gì {#sec:brk-lost}
 
-Hình bát diện có 48 phép. Hãy kéo hai phối tử trên trục $z$ ra ngoài một chút, cả hai bằng nhau. Những phép nào còn lại? Phép nào để trục $z$ ở nguyên chỗ thì vẫn dùng được. Phép nào đưa trục ấy đến $x$ hay $y$ thì mất.
+Hình bát diện có 48 phép. Hãy kéo hai phối tử trên trục $z$ ra ngoài một chút, cả hai một đoạn như nhau. Những phép nào còn lại? Phép nào để trục $z$ ở nguyên chỗ thì vẫn dùng được. Phép nào đưa trục ấy đến $x$ hay $y$ thì mất.
 
 ::: figure fig:brk-gets-long {fig=f7-12-octahedron-gets-long width=1 interactive=octahedron-gets-long}
 Một hình bát diện bị kéo dọc theo $z$. Phép quay một phần tư vòng quanh $z$ vẫn còn. Phép quay một phần tư vòng quanh $x$ sẽ đưa một phối tử ở xa đến một chỗ ở gần, nên nó mất.
@@ -65,7 +65,7 @@ Tên $\mathrm{E_g}$ có mặt trong cả hai ví dụ, và nó chỉ hai thứ k
 
 ## Bảng đi xuống {#sec:brk-table}
 
-Bạn có thể làm việc này một lần cho mỗi hàng và cho mỗi nhóm nhỏ hơn, rồi viết các kết quả vào một cái bảng. Các cuốn sách in những bảng như thế ở cuối. Bạn đã tự tay làm hai ô trong cột của hình vuông. Hình vẽ làm ô thứ ba, còn chương trình của tập này đã làm tất cả các ô.
+Bạn có thể làm việc này một lần cho mỗi hàng và cho mỗi nhóm nhỏ hơn, rồi viết các kết quả vào một cái bảng. Nhiều cuốn sách in những bảng như thế ở cuối sách. Bạn đã tự tay làm hai ô trong cột của hình vuông. Hình vẽ làm ô thứ ba, còn chương trình của tập này đã làm tất cả các ô.
 
 ::: figure fig:brk-by-hand {fig=f7-12-table-j-column-by-hand width=1}
 Hàng $\mathrm{T_{1u}}$ trên đường đến hình vuông, với mọi bước: chép, nhân, cộng, chia.
@@ -86,7 +86,7 @@ Hàng $\mathrm{T_{1u}}$ trên đường đến hình vuông, với mọi bước
 
 Trong $\mathrm{D_{4h}}$ và $\mathrm{C_{4v}}$, các trục $C_2'$ và các gương $\sigma_\mathrm{v}$ đi qua các phối tử. $\mathrm{C_{4v}}$ là phần còn lại khi một trong sáu phối tử là loại khác, còn $\mathrm{D_3}$ là nhóm của ba cánh quạt quanh một kim loại.
 
-Hãy đọc bảng thật chậm, và bốn điều hiện ra.
+Hãy đọc bảng thật chậm, rồi bạn sẽ thấy bốn điều.
 
 - *Hàng đơn vẫn là hàng đơn.* Nó không thể tách ra. Nó chỉ có thể nhận một tên mới.
 - *Hàng thứ nhất vẫn là hàng thứ nhất.* Một thứ mà mọi phép đều để yên thì không nhận ra rằng vài phép đã mất.
@@ -109,10 +109,10 @@ Các tên $\mathrm{B_1}$ và $\mathrm{B_2}$ phụ thuộc vào một lựa chọ
 Vài nhóm nằm trong nhóm của hình bát diện, kèm số phép của chúng. Một đường nối nghĩa là nhóm ở dưới là nhóm con của nhóm ở trên. Bên cạnh mỗi đường nối là một cách để đến đó.
 :::
 
-Hãy đi xuống dọc theo một đường nối bất kì trong hình. Số ở dưới chia hết số ở trên. Đó không phải là tình cờ (@der:mtb-lagrange). Và thương của chúng có một ý nghĩa mà bạn có thể cầm trong tay.
+Hãy đi xuống dọc theo một đường nối bất kì trong hình. Số ở trên chia hết cho số ở dưới. Đó không phải là tình cờ (@der:mtb-lagrange). Và thương của chúng có một ý nghĩa mà bạn có thể cầm trong tay.
 
 ::: proposition prop:brk-number-of-ways (Có bao nhiêu cách) {lean="none: đó là quy tắc về quỹ đạo của Chương 2, dùng cho cả hình dạng"}
-Một hình dạng có $h$ phép đổi thành một hình dạng có $h'$ phép, và nó mất phép mà không nhận thêm phép mới nào. Khi ấy sự thay đổi này có thể xảy ra theo $h/h'$ cách. Các cách đều tốt như nhau, và những phép đã mất đưa chúng vào nhau.
+Một hình dạng có $h$ phép biến thành một hình dạng có $h'$ phép, và nó mất phép mà không nhận thêm phép mới nào. Khi ấy sự thay đổi này có thể xảy ra theo $h/h'$ cách. Các cách đều tốt như nhau, và những phép đã mất đưa cách này thành cách kia.
 :::
 
 Lí do là @prop:knd-count, dùng cho cả hình dạng thay vì cho nguyên tử. Một phép của hình bát diện đầy đủ đưa hình bát diện dài theo $z$ thành hình dài theo $x$, $y$ hoặc $z$. Có bao nhiêu phép để yên nó? 16 phép của chính nó. Vậy có $48/16 = 3$ cách.

@@ -1,0 +1,12 @@
+key: steiner2024
+type: web
+authors: [Miguel Steiner, Markus Reiher]
+title: "Navigating chemical reaction space with a steering wheel"
+publisher: arXiv
+year: 2024
+url: https://arxiv.org/abs/2308.16499
+accessed: 2026-12-28
+open: true
+note: "The second version of 10 February 2024 was read in the part on the rhodium complex. The licence of arXiv lets one read it, and no picture is copied."
+uses:
+  I3/10: "Two wheels stand side by side in the literature, with the two phosphines opposite each other or side by side, and with another slow step."

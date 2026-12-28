@@ -1,0 +1,47 @@
+# Q2, chapter 2. The energy of water by HF/STO-3G after each round, and its distance from the end, on a scale with steps of ten.
+# Round 0 is the start without any push (printed by examples/Q2/cmd/02-water), the rounds after it are data/Q2/water-ladder/extract/rounds.csv.
+# The end is the energy of the last round there. One hartree is 2625.5 kJ/mol. The still picture is figs/Q2/q2-02-rounds-of-water.py.
+inputs:
+  - key: round
+    label: {en: "Round", vi: "Vòng"}
+    min: 0
+    max: 11
+    step: 1
+    start: 4
+readout:
+  - key: energy
+    label: {en: "Energy after this round", vi: "Năng lượng sau vòng này"}
+    unit: "hartree"
+    digits: 6
+  - key: rest
+    label: {en: "Distance from the end", vi: "Khoảng cách tới điểm cuối"}
+    unit: "kJ/mol"
+    digits: 5
+say:
+  start:
+    en: "The start: the electrons do not push each other yet. The energy is far too high."
+    vi: "Điểm bắt đầu: các electron chưa đẩy nhau. Năng lượng còn cao hơn nhiều."
+  coarse:
+    en: "The first rounds take away most of the error, but the rest is still larger than 1 kJ/mol."
+    vi: "Những vòng đầu lấy đi phần lớn sai lệch, nhưng phần còn lại vẫn lớn hơn 1 kJ/mol."
+  line:
+    en: "The rest is smaller than 1 kJ/mol. From round 4 on each round takes away the same share of it."
+    vi: "Phần còn lại nhỏ hơn 1 kJ/mol. Từ vòng 4 trở đi, mỗi vòng lấy đi cùng một tỉ lệ của nó."
+  done:
+    en: "The rest is smaller than 0.001 kJ/mol. For a question of chemistry you could stop here."
+    vi: "Phần còn lại nhỏ hơn 0,001 kJ/mol. Với một câu hỏi hóa học, ta có thể dừng ở đây."
+checks:
+  - in: {round: 0}
+    out: {energy: -73.285796, rest: 4348.57345349, say: start}
+  - in: {round: 1}
+    out: {energy: -74.8281253797, rest: 299.187667087, say: coarse}
+  - in: {round: 3}
+    out: {energy: -74.9414777425, rest: 1.58103855535, say: coarse}
+  - in: {round: 4}
+    out: {energy: -74.9419719961, rest: 0.28337572855, say: line}
+  - in: {round: 5}
+    out: {energy: -74.9420560614, rest: 0.0626622834, say: line}
+  - in: {round: 8}
+    out: {energy: -74.9420796301, rest: 0.00078266155, say: done}
+  - in: {round: 11}
+    out: {energy: -74.9420799244, rest: 9.9769e-06, say: done}

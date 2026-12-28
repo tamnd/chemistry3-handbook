@@ -48,7 +48,7 @@ No lab of this volume has a flame, a hot plate, a gas or a stretched band. If yo
 - **Call the emergency number at once** if somebody cannot breathe, does not wake up or has a fit. Do the same if somebody may have swallowed a button battery. Do not wait for signs, and do not make the person vomit [@poisoncontrolfirstaid2026].
 - **Somebody has swallowed a magnet, a bead or a coin, or one sticks in a nose or an ear:** go to a doctor at once, and do not try to pull it out.
 - **Somebody has drunk salt water from the lab:** call the poison centre at once.
-- **Salt water in an eye:** rinse with clean running water. If the eye still hurts afterwards, ask a doctor.
+- **Salt water in an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026]. If the eye still hurts afterwards, ask a doctor.
 - **If you are not sure, call.**
 
 ## The gases that you only read about {#sec:p6-only-names}

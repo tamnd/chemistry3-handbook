@@ -21,7 +21,7 @@ Hai tấm nước đá phẳng trong đó không có gì chuyển động. Tấm
 ::: misconception mis:lef-bad-measurement (Entropy dư chỉ là một phép đo tồi)
 Hai con số cho cùng một thứ không khớp nhau. Vậy có ai đó đã đo tồi phải không?
 
-Đó là câu hỏi *đầu tiên* rất đúng, và bạn đã hỏi nó từng dòng một (@sec:lef-which-line). Nhưng khoảng hụt lại hiện ra ở những phòng thí nghiệm khác, với những dụng cụ khác, và ở mọi nhiệt độ mà bạn đã thử. Nó lớn gấp mười lăm lần độ không chắc chắn. Và một phép đếm không biết gì về dây đốt lại cho cùng con số ấy. Một phép đo tồi thì không biết logarit của một rưỡi. Chúng tôi không tìm thấy nghiên cứu nào về cách hiểu này.
+Đó là câu hỏi *đầu tiên* rất đúng, và bạn đã hỏi nó từng dòng một (@sec:lef-which-line). Nhưng khoảng hụt lại hiện ra ở những phòng thí nghiệm khác, với những dụng cụ khác, và ở mọi nhiệt độ mà bạn đã thử. Nó lớn gấp mười lăm lần độ không đảm bảo. Và một phép đếm không biết gì về dây đốt lại cho cùng con số ấy. Một phép đo tồi thì không biết logarit của một rưỡi. Chúng tôi không tìm thấy nghiên cứu nào về cách hiểu này.
 :::
 
 Hai câu này có điểm gì chung? Cả hai nghe chữ "không" mà nghĩ đến sự đứng yên. Entropy không hỏi có gì đang chuyển động hay không. Nó hỏi có thể có bao nhiêu cách.

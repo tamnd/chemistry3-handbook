@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-02-limits-move from figs/T3/t3-02-limits-move.py, function views; fig:hzx-limits-move -->
-<metadata id="m3-figure">{"name": "t3-02-limits-move", "source": "figs/T3/t3-02-limits-move.py", "function": "views", "labels": ["fig:hzx-limits-move"], "sha256": "611245165d6e724a454ba97a9063716e93d935abf055cc8f431f65a893718476", "kind": "graph", "alt": "A graph with years from 1940 to 2000 and parts in a million on a scale with steps of ten. Filled points: 100 in 1946, 35 in 1948, 10 in 1969, 0.5 in 1997. A ring at 1 in 1978 with the words stopped by a court. Each point has the name of its body."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-limits-move", "source": "figs/T3/t3-02-limits-move.py", "function": "views", "labels": ["fig:hzx-limits-move"], "sha256": "62b0cca0850a307e36bb8fa1fc6e3bd21808ef0953f3865fb148b6c4cbe81703", "kind": "graph", "alt": "A graph with years from 1940 to 2000 and parts in a million on a scale with steps of ten. Filled points: 100 in 1946, 35 in 1948, 10 in 1969, 0.5 in 1997. A ring at 1 in 1978 with the words stopped by a court. Each point has the name of its body."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

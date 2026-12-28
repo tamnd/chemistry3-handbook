@@ -1,0 +1,14 @@
+key: merino2012
+type: article
+authors: [Estíbaliz Merino, María Ribagorda]
+title: "Control over molecular motion using the cis-trans photoisomerization of the azo group"
+journal: "Beilstein Journal of Organic Chemistry"
+volume: 8
+year: 2012
+pages: 1071-1090
+doi: 10.3762/bjoc.8.119
+url: https://www.beilstein-journals.org/bjoc/articles/8/119
+open: true
+note: "A review, CC BY 2.0. We read the introduction and the parts with the absorption coefficients, the distances, the barrier and the mixtures in light."
+uses:
+  P9/09: "The numbers of azobenzene and the mixtures of two real switches."

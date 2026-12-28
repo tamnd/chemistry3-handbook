@@ -15,7 +15,7 @@ Ammonium has a p$K_\mathrm{a}$ of 9.24 at 25 °C [@bates1949]. Which share is NH
 
 By @eq:wat-share, which Volume B1 has for every weak acid, the ratio is
 
-$$ \frac{[\ce{NH3}]}{[\ce{NH4+}]} = 10^{\,\mathrm{pH} - \mathrm{p}K_\mathrm{a}} = 10^{\,7.4 - 9.24} = 0.0145 $$
+$$ \frac{[\ce{NH3}]}{[\ce{NH4+}]} = 10^{\,\mathrm{pH} - \mathrm{p}K_\mathrm{a}} = 10^{\,\qty{7.4}{} - \qty{9.24}{}} = \qty{0.0145}{} $$
 
 The share is $0.0145/1.0145 = 1.4$ percent. So 1 of 70 has no charge.
 

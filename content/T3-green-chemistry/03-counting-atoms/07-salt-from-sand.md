@@ -58,7 +58,7 @@ Read this first. The dangers are salt water that looks like water, a small child
 Take 100 g of sand, 10 g of salt and 100 g of water. We guess that wet sand holds on to 25 g of water. How much salt comes out, and what are the E factors?
 
 *The product.* All the salt is in 100 g of water, spread evenly. A quarter of this water stays in the sand, and a quarter of the salt with it. So
-$$ m_\mathrm{P} = 10 \times \frac{100 - 25}{100} = 7.5\ \text{g}, $$
+$$ m_\mathrm{P} = 10 \times \frac{100 - 25}{100} = \qty{7.5}{}\ \text{g}, $$
 a yield of 75 percent.
 
 *E with everything.* What went in is $100 + 10 + 100 = 210$ g. The waste is $210 - 7.5 = 202.5$ g, so $E = 202.5/7.5 = 27$, and PMI is 28.

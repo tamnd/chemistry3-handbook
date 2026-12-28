@@ -1,0 +1,11 @@
+key: wikipediamems2026
+type: web
+title: "MEMS"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/MEMS"
+accessed: 2026-12-28
+open: true
+note: "The page was read for the size of the parts, 1 to 100 micrometres, and for silicon as the usual solid. The works that it cites were not opened."
+uses:
+  M3/07: "How large the parts of such small machines are, and that most are made from silicon."

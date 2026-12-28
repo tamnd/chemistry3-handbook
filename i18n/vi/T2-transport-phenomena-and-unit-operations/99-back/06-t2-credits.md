@@ -41,9 +41,9 @@ Chương nào cũng kết thúc bằng phần ghi chú riêng, nơi một lời 
 Không phải tập nào ở sau những cánh cửa này cũng đã viết xong. Kế hoạch của bộ sách nằm ở github.com/tamnd/chemistry3-handbook, và ở đó có ghi tập nào đã sẵn sàng.
 
 - *Nếu dọc đường các phân tử còn phản ứng nữa thì sao?* Tập T6, về kĩ thuật phản ứng hoá học, đưa phản ứng vào trong lát mỏng.
-- *Ai giữ cho cái tháp ở đúng trạng thái của nó?* Tập T8, về thiết kế, điều khiển và an toàn của quy trình, có các bộ điều khiển, tiền bạc và an toàn của cả một nhà máy.
+- *Ai giữ cho cái tháp luôn chạy đúng mức?* Tập T8, về thiết kế, điều khiển và an toàn của quy trình, có các bộ điều khiển, tiền bạc và an toàn của cả một nhà máy.
 - *Người ta làm việc này ở cỡ một thị trấn bằng cách nào?* Tập T4, về hoá học công nghiệp, đi qua các quy trình lớn.
-- *Nếu cái bể sống thì sao?* Tập T13, về kĩ thuật sinh học, khuấy những tế bào cần không khí.
+- *Nếu thứ ở trong bể là vật sống thì sao?* Tập T13, về kĩ thuật sinh học, khuấy những tế bào cần không khí.
 - *Chất khí vào hồ thế nào, và muối ra khỏi nước uống của một thị trấn thế nào?* Tập E2 và Tập E6 làm việc ấy ở ngoài trời và trong nhà máy nước.
 - *Bên trong một cái hạt giữ khí này mà cho khí kia đi qua có gì?* Tập M10, về vật liệu xốp, mở nó ra.
 - *Có bắt được carbon dioxide không, và tốn bao nhiêu?* Tập T21, về thu giữ và sử dụng carbon dioxide, bắt đầu từ công tối thiểu của Chương 12.

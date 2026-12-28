@@ -1,0 +1,17 @@
+key: munro1997
+type: article
+authors: [Ronald G. Munro]
+title: "Evaluated Material Properties for a Sintered alpha-Alumina"
+journal: Journal of the American Ceramic Society
+volume: 80
+year: 1997
+pages: 1919-1928
+doi: 10.1111/j.1151-2916.1997.tb03074.x
+url: https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos
+accessed: 2026-12-28
+open: false
+note: "The paper was not opened. We read the property summary that the National Institute of Standards and Technology made from it: at 20 degrees Celsius a density of 3.984 g/cm3, a modulus of 416 GPa, a tensile strength of 267 MPa and a fracture toughness of 3.5 MPa m^(1/2), for alumina of at least 99.5 percent and 98 percent of the full density. The table with values from 20 to 1500 degrees Celsius on the same page (Standard Reference Database 150) was read for heat, conductivity and expansion."
+uses:
+  M3/05: "Density, modulus and strength of dense alumina."
+  M3/10: "Heat, conductivity, expansion, modulus and strength of dense alumina at 20 and at 1000 degrees Celsius."
+  M3/99: "Alumina in Tables B and G."

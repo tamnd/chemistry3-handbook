@@ -65,7 +65,7 @@ def rect(c, x0, y0, x1, y1, colour="ink", fill=None, k=0.85, width=1.0, layer=FI
 def liquid_map(c, where):
     """The map of the liquids: the limit to the right, the vapour pressure upwards, both in steps of ten."""
     return graph(c, where, (0, 4), (-2, 3), range(5), range(-2, 4), "limit in the air, ppm", "vapour pressure, mbar",
-                 xticklabels=["1", "10", "100", "1000", "10,000"], yticklabels=["0.01", "0.1", "1", "10", "100", "1000"])
+                 xticklabels=["1", "10", "100", "1000", "10{,}000"], yticklabels=["0.01", "0.1", "1", "10", "100", "1000"])
 
 
 def same_quotient(c, f, q, colour, dash="solid", width=1.1):

@@ -1,0 +1,1 @@
+- Fixed: The table of perovskites at the end of volume M2 gives the tolerance factors 1.002, 0.966 and 1.062, computed from the radii of the same volume, as Chapter 13 does.

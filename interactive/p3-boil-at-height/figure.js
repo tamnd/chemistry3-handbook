@@ -33,6 +33,9 @@ chbFigure("p3-boil-at-height", (function () {
     return a[1] * Math.pow(b[1] / a[1], (1 / a[0] - 1 / T) / (1 / a[0] - 1 / b[0]));
   }
   function side(h) { return [30 + 78 * Math.pow(h / 8.85, 1.25), 214 - 178 * h / 8.85]; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 476 250",
     model: function (v) { var p = air(v.h); return { p: p, t: boil(p), say: v.h < 0.5 ? "sea" : v.h < 3.75 ? "city" : v.h < 7.5 ? "high" : "top" }; },
@@ -51,7 +54,7 @@ chbFigure("p3-boil-at-height", (function () {
       [[378, 186, 3], [392, 170, 5], [384, 150, 6], [404, 184, 3], [414, 158, 5], [420, 142, 6], [398, 141, 5]].forEach(function (b) { out += '<circle class="bg" cx="' + b[0] + '" cy="' + b[1] + '" r="' + b[2] + '" stroke-width="1.2" style="' + ink("stroke", WATER) + '"/>'; });
       k = 60 + 100 * (m.t - 60) / 45;
       out += '<rect class="bg" x="434" y="40" width="8" height="134" rx="4" stroke-width="1.2" style="' + ink("stroke", "#111827") + '"/>' + path([[438, 172], [438, 172 - k * 0.8]], HOT, 4) + dot([438, 174], 6.5, HOT);
-      return out + text(428, 172 - k * 0.8 + 4, m.t.toFixed(0) + " °C", 'text-anchor="end"', HOT) + text(408, 220, vi ? "nồi nước đang sôi" : "the boiling pot", 'text-anchor="middle"');
+      return decimals(out + text(428, 172 - k * 0.8 + 4, m.t.toFixed(0) + " °C", 'text-anchor="end"', HOT) + text(408, 220, vi ? "nồi nước đang sôi" : "the boiling pot", 'text-anchor="middle"'), t);
     }
   };
 })());

@@ -4674,6 +4674,211 @@ entries:
     home: P10
     source: GDPT 2018
     note: "only for radioactive decay; the half-life of a reaction is chu kì bán huỷ"
+  - en: ionizing radiation
+    vi: bức xạ ion hoá
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclide
+    vi: nuclit
+    home: P10
+    source: choice of this project
+    note: "a kind of atom, named by its numbers of protons and neutrons; no textbook was opened for this term yet"
+  - en: valley of stability
+    vi: thung lũng bền
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclear binding energy
+    vi: năng lượng liên kết hạt nhân
+    home: P10
+    source: choice of this project
+    note: "here for each particle in the nucleus; no textbook was opened for this term yet"
+  - en: mass defect
+    vi: độ hụt khối
+    home: P10
+    source: choice of this project
+    note: "the mass that is missing in a nucleus beside its separate protons and neutrons; no textbook was opened for this term yet"
+  - en: beta decay
+    vi: phân rã beta
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electron capture
+    vi: sự bắt electron
+    home: P10
+    source: choice of this project
+    note: "the nucleus takes an electron of its own atom; no textbook was opened for this term yet"
+  - en: alpha decay
+    vi: phân rã alpha
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: magic number
+    vi: số magic
+    home: P10
+    source: choice of this project
+    note: "a number of protons or neutrons that fills a shell of the nucleus; no textbook was opened for this term yet"
+  - en: decay constant
+    vi: hằng số phân rã
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: activity of a sample
+    vi: độ phóng xạ
+    home: P10
+    source: choice of this project
+    note: "decays in each second, in becquerel; the activity of a solution is hoạt độ and another word; no textbook was opened for this term yet"
+  - en: branching ratio
+    vi: tỉ số phân nhánh
+    home: P10
+    source: choice of this project
+    note: "the share of the decays that takes one way; no textbook was opened for this term yet"
+  - en: decay chain
+    vi: chuỗi phân rã
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: secular equilibrium
+    vi: cân bằng phóng xạ lâu dài
+    home: P10
+    source: choice of this project
+    note: "a daughter with a short life has the activity of its mother with a long one; no textbook was opened for this term yet"
+  - en: counting statistics
+    vi: thống kê đếm
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: background count
+    vi: số đếm nền
+    home: P10
+    source: choice of this project
+    note: "what a counter shows with no sample; no textbook was opened for this term yet"
+  - en: counting efficiency
+    vi: hiệu suất đếm
+    home: P10
+    source: choice of this project
+    note: "the share of the decays that the counter sees; no textbook was opened for this term yet"
+  - en: dead time of a counter
+    vi: thời gian chết của máy đếm
+    home: P10
+    source: choice of this project
+    note: "the time after one count in which a counter is blind; the dead time of P4 belongs to the mixing of two streams; no textbook was opened for this term yet"
+  - en: gamma spectrum
+    vi: phổ gamma
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: range of a charged particle
+    vi: quãng chạy
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: half-value layer
+    vi: bề dày giảm một nửa
+    home: P10
+    source: choice of this project
+    note: "the layer that halves a beam; no textbook was opened for this term yet"
+  - en: photoelectric effect
+    vi: hiệu ứng quang điện
+    home: P10
+    source: choice of this project
+    note: "here a photon with much energy is taken whole by an electron of an atom; no textbook was opened for this term yet"
+  - en: Compton scattering
+    vi: tán xạ Compton
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: absorbed dose
+    vi: liều hấp thụ
+    home: P10
+    source: choice of this project
+    note: "energy for each kilogram, in gray; no textbook was opened for this term yet"
+  - en: effective dose
+    vi: liều hiệu dụng
+    home: P10
+    source: choice of this project
+    note: "in sievert; no textbook was opened for this term yet"
+  - en: linear no-threshold model
+    vi: mô hình tuyến tính không ngưỡng
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radiometric dating
+    vi: định tuổi bằng phóng xạ
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radiocarbon age
+    vi: tuổi carbon phóng xạ
+    home: P10
+    source: choice of this project
+    note: "in radiocarbon years before 1950, with the half-life of 5,568 years; no textbook was opened for this term yet"
+  - en: radiocarbon calibration
+    vi: hiệu chỉnh carbon phóng xạ
+    home: P10
+    source: choice of this project
+    note: "from a radiocarbon age to ranges of calendar years on a measured curve; no textbook was opened for this term yet"
+  - en: carrier of a trace
+    vi: chất mang
+    home: P10
+    source: choice of this project
+    note: "an amount that can be weighed of the same element, or of one like it, that takes the trace along; no textbook was opened for this term yet"
+  - en: radiochemical separation
+    vi: sự tách hoá phóng xạ
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radioactive tracer
+    vi: chất đánh dấu phóng xạ
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclear reaction
+    vi: phản ứng hạt nhân
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclear cross-section
+    vi: tiết diện hạt nhân
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclear isomer
+    vi: đồng phân hạt nhân
+    home: P10
+    source: choice of this project
+    note: "an excited nucleus that lives long enough to be counted; no textbook was opened for this term yet"
+  - en: radionuclide generator
+    vi: máy phát nuclit phóng xạ
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclear fission
+    vi: sự phân hạch
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fission yield
+    vi: hiệu suất phân hạch
+    home: P10
+    source: choice of this project
+    note: "atoms of one product for a hundred splits; the sum over all products is 200; no textbook was opened for this term yet"
+  - en: superheavy element
+    vi: nguyên tố siêu nặng
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radiopharmaceutical
+    vi: dược chất phóng xạ
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: positron emission tomography
+    vi: chụp cắt lớp phát xạ positron
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # Q1 Quantum Chemistry
   - en: Pauli principle
     vi: nguyên lí Pauli
@@ -5610,6 +5815,21 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: side cloud
     vi: đám mây ngang
+    home: F7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: crystal class
+    vi: lớp tinh thể
+    home: F7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: glide
+    vi: phép trượt gương
+    home: F7
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: motif
+    vi: hoạ tiết
     home: F7
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -10917,3 +11137,440 @@ entries:
     home: I3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  # M3 Materials Chemistry
+  - en: process, structure, property and performance
+    vi: bốn góc của vật liệu
+    home: M3
+    source: choice of this project
+    note: "process, structure, property and performance: gia công, cấu trúc, tính chất, hiệu năng; no textbook was opened for this term yet"
+  - en: microstructure
+    vi: cấu trúc tế vi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: grain
+    vi: hạt tinh thể
+    home: M3
+    source: choice of this project
+    note: "a block of a solid with one direction of its lattice, not a grain of sand; no textbook was opened for this term yet"
+  - en: grain boundary
+    vi: biên giới hạt
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: porosity
+    vi: độ xốp
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electron microscope
+    vi: kính hiển vi điện tử
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermogravimetry
+    vi: phân tích nhiệt trọng lượng
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: stress
+    vi: ứng suất
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: strain
+    vi: biến dạng tương đối
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Young's modulus
+    vi: môđun Young
+    home: M3
+    source: choice of this project
+    note: "môđun đàn hồi is also in use; no textbook was opened for this term yet"
+  - en: yield strength
+    vi: giới hạn chảy
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tensile strength
+    vi: độ bền kéo
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hardness
+    vi: độ cứng
+    home: M3
+    source: choice of this project
+    note: "the resistance to a scratch or a dent; the stiffness of a spring has the same Vietnamese word in F1, so M3 says môđun for the stiffness of a material; no textbook was opened for this term yet"
+  - en: concentration of stress
+    vi: sự tập trung ứng suất
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fracture toughness
+    vi: độ dai phá huỷ
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: property map
+    vi: bản đồ tính chất
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: performance index
+    vi: chỉ số hiệu năng
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dopant
+    vi: chất pha tạp
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: p-n junction
+    vi: lớp tiếp giáp p-n
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: light-emitting diode
+    vi: điôt phát quang
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dielectric
+    vi: chất điện môi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electric polarization
+    vi: độ phân cực điện
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dielectric breakdown
+    vi: sự đánh thủng điện môi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ferromagnetism
+    vi: tính sắt từ
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: domain
+    vi: đômen
+    home: M3
+    source: choice of this project
+    note: "miền is also in use; a block of a ferroelectric or of a magnet with one direction; no textbook was opened for this term yet"
+  - en: hysteresis
+    vi: hiện tượng trễ
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: coercivity
+    vi: lực kháng từ
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: energy product of a magnet
+    vi: tích năng lượng của nam châm
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: refractive index
+    vi: chiết suất
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: total reflection
+    vi: phản xạ toàn phần
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: optical fibre
+    vi: sợi quang
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: transparent conductor
+    vi: chất dẫn điện trong suốt
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: emissivity
+    vi: độ phát xạ
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermal expansion
+    vi: sự nở nhiệt
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermal shock
+    vi: sốc nhiệt
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermoelectric effect
+    vi: hiệu ứng nhiệt điện
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thin film
+    vi: màng mỏng
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sintering
+    vi: sự thiêu kết
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: printing in layers
+    vi: chế tạo đắp lớp
+    home: M3
+    source: choice of this project
+    note: "in 3D is the everyday name; no textbook was opened for this term yet"
+  - en: composite
+    vi: vật liệu compozit
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: rule of mixtures
+    vi: quy tắc trộn
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: critical length of a fibre
+    vi: chiều dài tới hạn của sợi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: bridging of a crack
+    vi: sự bắc cầu qua vết nứt
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fatigue
+    vi: sự mỏi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fatigue curve
+    vi: đường cong mỏi
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: creep
+    vi: sự rão
+    home: M3
+    source: choice of this project
+    note: "từ biến is also in use; no textbook was opened for this term yet"
+  - en: ageing
+    vi: sự lão hoá vật liệu
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: embodied energy
+    vi: năng lượng hàm chứa
+    home: M3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  # P9 Photochemistry
+  - en: photochemical reaction
+    vi: phản ứng quang hoá
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: laws of photochemistry
+    vi: các định luật quang hoá
+    home: P9
+    source: choice of this project
+    note: "two laws: only light that is absorbed works, and one photon lifts one molecule; no textbook was opened for this term yet"
+  - en: Jabłoński diagram
+    vi: giản đồ Jabłoński
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: internal conversion
+    vi: sự chuyển nội
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: lifetime of an excited state
+    vi: thời gian sống của trạng thái kích thích
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: vibrational relaxation
+    vi: sự hồi phục dao động
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Stokes shift
+    vi: độ dịch chuyển Stokes
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mirror-image rule
+    vi: quy tắc đối xứng gương
+    home: P9
+    source: choice of this project
+    note: "the absorption and the glow are mirror images on a scale of energy; no textbook was opened for this term yet"
+  - en: Kasha's rule
+    vi: quy tắc Kasha
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: intersystem crossing
+    vi: sự chuyển giữa các hệ
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heavy-atom effect
+    vi: hiệu ứng nguyên tử nặng
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: phosphorescence
+    vi: sự lân quang
+    home: P9
+    source: choice of this project
+    note: "phosphor is a word of E1 for a solid and is another thing; no textbook was opened for this term yet"
+  - en: singlet oxygen
+    vi: oxy đơn bội
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: persistent luminescence
+    vi: sự phát quang kéo dài
+    home: P9
+    source: choice of this project
+    note: "light from traps in a solid; no textbook was opened for this term yet"
+  - en: actinometer
+    vi: quang lượng kế hoá học
+    home: P9
+    source: choice of this project
+    note: "in P9 only as published data; no textbook was opened for this term yet"
+  - en: Stern-Volmer law
+    vi: định luật Stern-Volmer
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: static quenching
+    vi: sự dập tắt tĩnh
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: excimer
+    vi: excime
+    home: P9
+    source: choice of this project
+    note: "with two different partners it is an exciplex; no textbook was opened for this term yet"
+  - en: Förster energy transfer
+    vi: sự truyền năng lượng Förster
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Förster distance
+    vi: khoảng cách Förster
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Dexter exchange
+    vi: sự trao đổi Dexter
+    home: P9
+    source: choice of this project
+    note: "transfer of energy by an exchange of two electrons; no textbook was opened for this term yet"
+  - en: photosensitizer
+    vi: chất nhạy quang
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photoacid
+    vi: axit quang
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Förster cycle
+    vi: chu trình Förster
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: redox of an excited state
+    vi: tính oxi hoá khử của trạng thái kích thích
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photoisomerization
+    vi: sự đồng phân hoá quang
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photostationary state
+    vi: trạng thái quang dừng
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: conical intersection
+    vi: giao điểm nón
+    home: P9
+    source: choice of this project
+    note: "first contact in P9; Q6 computes it; no textbook was opened for this term yet"
+  - en: Landau-Zener formula
+    vi: công thức Landau-Zener
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Norrish reactions
+    vi: phản ứng Norrish
+    home: P9
+    source: choice of this project
+    note: "type I breaks a bond beside the carbonyl group, type II moves a hydrogen atom first; no textbook was opened for this term yet"
+  - en: photodegradation
+    vi: sự lão hoá do ánh sáng
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electrocyclic reaction
+    vi: phản ứng điện vòng
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photocycloaddition
+    vi: phản ứng cộng vòng quang hoá
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: excited oxygen atom
+    vi: nguyên tử oxy kích thích
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: latent image
+    vi: ảnh ẩn
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photoresist
+    vi: chất cản quang
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photoredox catalyst
+    vi: xúc tác quang oxi hoá khử
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: solar fuel
+    vi: nhiên liệu mặt trời
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quantum requirement
+    vi: số photon cần cho một biến cố
+    home: P9
+    source: choice of this project
+    note: "how many absorbed photons one event needs, the reciprocal of a yield; no textbook was opened for this term yet"

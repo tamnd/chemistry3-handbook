@@ -19,11 +19,11 @@ readout:
     unit: "V"
     digits: 2
   - key: energy
-    label: {en: "Electricity for 1 t of chlorine", vi: "Điện cho 1 t clo"}
+    label: {en: "Electricity for 1 t of chlorine", vi: "Điện cho 1 t chlorine"}
     unit: "kWh"
     digits: 0
   - key: made
-    label: {en: "Chlorine from one square metre in a day", vi: "Clo từ một mét vuông trong một ngày"}
+    label: {en: "Chlorine from one square metre in a day", vi: "Chlorine từ một mét vuông trong một ngày"}
     unit: "kg"
     digits: 0
   - key: lost
@@ -33,13 +33,13 @@ readout:
 say:
   slow:
     en: "Slow and cheap: few volts, but little chlorine. You need many cells."
-    vi: "Chậm và rẻ: ít vôn, nhưng ít clo. Cần nhiều bình."
+    vi: "Chậm và rẻ: ít vôn, nhưng ít chlorine. Cần nhiều bình."
   middle:
     en: "Move the gap. The chlorine of the day stays the same, and only the bill changes."
-    vi: "Hãy đổi khe. Lượng clo trong ngày không đổi, chỉ hóa đơn điện thay đổi."
+    vi: "Hãy đổi khe. Lượng chlorine trong ngày không đổi, chỉ hoá đơn điện thay đổi."
   fast:
     en: "Fast and dear: much chlorine from few cells, and each tonne takes more electricity."
-    vi: "Nhanh và đắt: nhiều clo từ ít bình, và mỗi tấn tốn nhiều điện hơn."
+    vi: "Nhanh và đắt: nhiều chlorine từ ít bình, và mỗi tấn tốn nhiều điện hơn."
 checks:
   - in: {current: 5, gap: 2}
     out: {volts: 3.07, energy: 2321.03094819, made: 158.722571229, lost: 28.664495114, say: middle}

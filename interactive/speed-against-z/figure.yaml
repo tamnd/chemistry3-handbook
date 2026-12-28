@@ -1,0 +1,40 @@
+# P10, chapter 12. A model for the innermost electron only: speed / speed of light = Z / 137, factor = 1 / sqrt(1 - (Z/137)^2), and the cloud smaller by the same factor.
+# The still picture is figs/P10/p10-12-shells.py (speed).
+inputs:
+  - key: z
+    label: {en: "Number of protons", vi: "Số proton"}
+    min: 1
+    max: 120
+    step: 1
+    start: 29
+readout:
+  - key: speed
+    label: {en: "Speed, as a share of the speed of light", vi: "Tốc độ, so với tốc độ ánh sáng"}
+    unit: "%"
+    digits: 0
+  - key: factor
+    label: {en: "Factor", vi: "Hệ số"}
+    unit: ""
+    digits: 2
+  - key: size
+    label: {en: "Size of the cloud, without the effect 100 %", vi: "Cỡ của đám mây, không kể ảnh hưởng là 100 %"}
+    unit: "%"
+    digits: 0
+say:
+  slow:
+    en: "The electron is slow enough. The old rules of the table hold."
+    vi: "Electron còn đủ chậm. Các quy tắc cũ của bảng tuần hoàn vẫn đúng."
+  gold:
+    en: "The cloud draws in, and one can see it with the eye: gold is yellow."
+    vi: "Đám mây co lại, và mắt nhìn thấy được hệ quả: vàng có màu vàng."
+  edge:
+    en: "The factor climbs fast. Here the column above is a poor guide."
+    vi: "Hệ số tăng nhanh. Ở đây cột phía trên không còn là người dẫn đường tốt."
+# By hand: 79/137 = 0.577, 1/sqrt(1 - 0.3325) = 1.224; 114/137 = 0.832, 1/sqrt(1 - 0.6924) = 1.803.
+checks:
+  - in: {z: 29}
+    out: {speed: 21.1678832, factor: 1.0231861324651044, size: 97.7339282, say: slow}
+  - in: {z: 79}
+    out: {speed: 57.6642336, factor: 1.2239951439398158, size: 81.6996705, say: gold}
+  - in: {z: 114}
+    out: {speed: 83.2116788, factor: 1.8030998963171956, size: 55.4600442, say: edge}

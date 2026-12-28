@@ -6,14 +6,14 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một chiếc lược còn kể được nhiều hơn chỗ đứng của các răng. Hãy nhìn một cái răng trong điện trường, và nó cho bạn biết lưỡng cực. Hãy theo chiếc lược lên $J$ cao, và các răng xích lại gần nhau một chút: liên kết đang nhượng bộ.
+Một chiếc lược còn kể được nhiều hơn chỗ đứng của các răng. Hãy nhìn một cái răng trong điện trường, và nó cho bạn biết lưỡng cực. Hãy theo chiếc lược lên $J$ cao, và các răng xích lại gần nhau một chút: liên kết đang dãn ra.
 
 ## Chỗ này chậm, chỗ kia nhanh {#sec:rgd-field}
 
 Một phân tử đang quay đi vào giữa hai tấm kim loại, một tấm dương và một tấm âm. Điện trường kéo đầu cộng và đầu trừ theo hai hướng ngược nhau. Trong lúc lưỡng cực quay về phía điện trường, nó nhanh lên, và trong lúc nó quay đi, nó chậm lại (@fig:rgd-field-and-dipole). Một phân tử lộn nhào nhanh thì đi qua cả hai nửa rất nhiều lần, và gần như toàn bộ lực kéo triệt tiêu nhau. Còn sót lại một chút, và chút ấy không tỉ lệ với điện trường. Nó tỉ lệ với *bình phương* của điện trường.
 
 ::: figure fig:rgd-field-and-dipole {fig=p5-03-field-and-dipole width=1}
-Một lưỡng cực quay giữa hai tấm kim loại, vẽ ở tám thời điểm cách đều nhau. Nó nhanh ở chỗ chỉ dọc theo điện trường và chậm ở chỗ chỉ ngược lại. Vì vậy nó mất nhiều thời gian hơn ở tư thế quay nhầm đầu về phía tấm kim loại. Hiệu ứng được vẽ to hơn thật rất nhiều.
+Một lưỡng cực quay giữa hai tấm kim loại, vẽ ở tám thời điểm cách đều nhau. Nó quay nhanh khi nằm dọc theo điện trường và quay chậm khi nằm ngược lại. Vì vậy nó mất nhiều thời gian hơn ở tư thế quay nhầm đầu về phía tấm kim loại. Hiệu ứng được vẽ to hơn thật rất nhiều.
 :::
 
 Thật lạ, vì phần chậm là phần *ngược* với điện trường. Vậy phân tử đang quay trong hình không được lợi năng lượng từ điện trường như một phân tử đứng yên. Nó phải trả thêm, và mức của nó đi lên. Một phân tử quay trong mặt phẳng song song với hai tấm thì được lợi một chút, còn trạng thái $J$ = 0, vốn không quay, thì được lợi nhiều nhất. Vì vậy hai trạng thái của một vạch dời đi khác nhau, và vạch cũng dời đi. Và vì $J$ = 1 có hai kiểu quay so với điện trường, một vạch trở thành hai.
@@ -33,7 +33,7 @@ Vạch từ $J$ = 0 lên 1 trở thành hai vạch:
 $$ \Delta\nu_{M=0} = \frac{4}{15}\,\frac{x^2}{B}, \qquad \Delta\nu_{M=\pm1} = \frac{7}{60}\,\frac{x^2}{B}, \qquad x = \frac{\mu\mathcal E}{h}. $$ {#eq:rgd-field}
 :::
 
-Một vạch trở thành hai, và khoảng cách của chúng lớn lên theo bình phương của điện trường. Bây giờ hãy đo khoảng cách ấy, biết điện trường, và lưỡng cực rơi ra. Cũng cần hằng số $B$, và chính vạch ấy cho biết nó. Có bao nhiêu khí thì không quan trọng.
+Một vạch trở thành hai, và khoảng cách của chúng lớn lên theo bình phương của điện trường. Bây giờ hãy đo khoảng cách ấy, biết thêm điện trường, là bạn tính ra được lưỡng cực. Cũng cần hằng số $B$, và chính vạch ấy cho biết nó. Có bao nhiêu khí thì không quan trọng.
 
 ::: example ex:rgd-field-on-ocs (Vạch đầu tiên của OCS trong điện trường)
 Lưỡng cực của carbonyl sulfide là 0,7152 D [@nisttriatomic]. Một điện trường 1000 V/cm làm vạch đầu tiên của nó, ở 12,163 GHz, dời đi bao xa?
@@ -62,13 +62,13 @@ Trong một cái máy như thế có gì: một nguồn phát, một ống dài 
 
 ## Quay nhanh thì liên kết dãn ra {#sec:rgd-stretching}
 
-Q1 đã tìm thấy một chỗ sai nhỏ trong chiếc lược của carbon monoxide (@sec:vib-stretch). Các răng của nó đứng hơi quá sát nhau, chưa đến một phần nghìn. Ở một phân tử nhẹ, chỗ sai ấy lớn hơn, nên hãy lấy hydrogen chloride. (Đó là chất khí làm bỏng da, mắt và phổi. Chúng ta dùng các vạch của nó.) Vạch thứ nhất và vạch thứ mười hai của nó đứng ở
+Q1 đã tìm thấy một chỗ lệch nhỏ trong chiếc lược của carbon monoxide (@sec:vib-stretch). Các răng của nó đứng hơi quá sát nhau, chưa đến một phần nghìn. Ở một phân tử nhẹ, chỗ lệch ấy lớn, nên hãy lấy hydrogen chloride. (Đó là chất khí làm bỏng da, mắt và phổi. Chúng ta dùng các vạch của nó.) Vạch thứ nhất và vạch thứ mười hai của nó đứng ở
 $$ \qty{20.878}{}\ \mathrm{cm^{-1}} \quad\text{và}\quad \qty{246.939}{}\ \mathrm{cm^{-1}} \quad \text{[@jplcatalog2026]}. $$
 Một cây gậy cứng sẽ có vạch thứ mười hai ở $12 \times 20{,}878 = 250{,}5$ cm⁻¹. Thiếu mất hơn 3 cm⁻¹.
 
-Lí do là một lực kéo mà bạn đã biết từ vòng đu quay. Vật nào đang quay cũng muốn tự mình đi thẳng, và liên kết phải giữ nó lại. Liên kết là một lò xo, và nó nhượng bộ. Phân tử dài hơn có moment quán tính lớn hơn, và các mức của nó nằm thấp hơn so với một phân tử cứng. Đó là **sự biến dạng li tâm** (@fig:rgd-turns-and-stretches).
+Lí do là một lực kéo mà bạn đã biết từ vòng đu quay. Vật nào đang quay cũng muốn tự mình đi thẳng, và liên kết phải giữ nó lại. Liên kết là một lò xo, và nó dãn ra. Phân tử dài hơn có moment quán tính lớn hơn, và các mức của nó nằm thấp hơn so với một phân tử cứng. Đó là **sự biến dạng li tâm** (@fig:rgd-turns-and-stretches).
 
-::: law law:rgd-stretching (Chiếc lược của một cây gậy biết nhượng bộ) {evidence=lab:vib-co-and-its-lines lean="none: công thức đã được dẫn ra ở Q1, Chương 4"}
+::: law law:rgd-stretching (Chiếc lược của một cây gậy dãn được) {evidence=lab:vib-co-and-its-lines lean="none: công thức đã được dẫn ra ở Q1, Chương 4"}
 Một phân tử thẳng dãn ra được một chút thì hấp thụ ở
 $$ \tilde\nu = 2\tilde B\,(J+1) - 4\tilde D\,(J+1)^3 . $$ {#eq:rgd-stretching}
 Hằng số dãn $\tilde D$ nhỏ hơn $\tilde B$ rất nhiều. Nó không phải là độ sâu của một thung lũng.
@@ -98,4 +98,4 @@ Khoảng cách từ mỗi vạch của hydrogen chloride đến vạch kế ti�
 
 Với một dụng cụ sắc nét, vạch đầu tiên của hydrogen chloride không phải là một vạch đơn. Đó là một nhóm ba vạch, ở 625 901,6; 625 918,8 và 625 932,0 MHz [@jplcatalog2026]. Hạt nhân chlorine không phải là một quả cầu tròn. Nó nằm trong điện trường không đều của các electron, và có vài hướng với năng lượng hơi khác nhau. Vậy là phân tử đang quay biết cả hình dạng của một hạt nhân.
 
-Ở mỗi bước của chương này, quy tắc vẫn là một. Một mô hình cho ta bức tranh lớn. Thứ mà mô hình bỏ sót không phải là rác. Đó là tin nhắn tiếp theo. Phần lệch của chiếc lược cho độ cứng, sự tách vạch cho lưỡng cực và hình dạng của một hạt nhân, còn các độ dài cho nhiệt độ.
+Ở mỗi bước của chương này, quy tắc vẫn là một. Một mô hình cho ta bức tranh lớn. Thứ mà mô hình bỏ sót không phải là rác. Đó là lời nhắn tiếp theo. Phần lệch của chiếc lược cho độ cứng, sự tách vạch cho lưỡng cực và hình dạng của một hạt nhân, còn các độ dài cho nhiệt độ.

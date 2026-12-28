@@ -1,0 +1,11 @@
+key: wikipediasternvolmer2026
+type: web
+title: "Stern-Volmer-Gleichung"
+publisher: "Wikipedia, in German"
+year: 2026
+url: https://de.wikipedia.org/wiki/Stern-Volmer-Gleichung
+accessed: 2026-12-28
+open: true
+note: "Read for the history and for the title data of the paper of 1919, which we could not open: Otto Stern, Max Volmer, Über die Abklingungszeit der Fluoreszenz, Physikalische Zeitschrift 20, 183 to 188. The paper gong2026 names the same volume and pages."
+uses:
+  P9/06: "Where Stern and Volmer worked, and the paper of 1919."

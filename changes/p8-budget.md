@@ -1,0 +1,1 @@
+- Fixed: the page budget of P8 is counted in a built draft of the whole volume, 668 pages in place of the 400 of the roadmap; 36 of them, for the front and back matter, are still a guess.

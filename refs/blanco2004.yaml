@@ -1,0 +1,14 @@
+key: blanco2004
+type: article
+authors: [Susana Blanco, Alberto Lesarri, Juan C. López, José L. Alonso]
+title: "The Gas-Phase Structure of Alanine"
+journal: Journal of the American Chemical Society
+volume: 126
+number: "37"
+pages: "11675-11683"
+year: 2004
+doi: "10.1021/ja048317c"
+open: false
+note: "Only the abstract was read: two shapes of neutral alanine in a cold jet, and how their lines were assigned."
+uses:
+  Q2/07: "The two shapes of alanine that were seen in the gas."

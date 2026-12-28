@@ -2,7 +2,7 @@
 # The old bottle has a body of 16 g and a cap of 4 g. The still picture is figs/T3/t3-12-gwr-build-a-claim.py.
 inputs:
   - key: parts
-    label: {en: "Number of parts that the claim has gained", vi: "Số phần đã thêm vào câu quảng cáo"}
+    label: {en: "Number of parts that the claim has gained", vi: "Số phần đã thêm vào lời khẳng định"}
     min: 0
     max: 4
     step: 1
@@ -15,10 +15,10 @@ inputs:
     start: 10
 readout:
   - key: fits
-    label: {en: "Bottles that fit the claim", vi: "Số chai hợp với câu quảng cáo"}
+    label: {en: "Bottles that fit the claim", vi: "Số chai hợp với lời khẳng định"}
     digits: 0
   - key: out
-    label: {en: "Bottles that the claim throws out", vi: "Số chai bị câu quảng cáo loại ra"}
+    label: {en: "Bottles that the claim throws out", vi: "Số chai bị lời khẳng định loại ra"}
     digits: 0
 say:
   empty:

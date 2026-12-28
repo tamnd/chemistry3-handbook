@@ -32,7 +32,7 @@ Electron có điện tích. Khi vị trí trung bình của đám mây đung đ�
 
 ## Nhịp là một hiệu {#sec:jmp-pace}
 
-Nó sóng sánh nhanh đến đâu? @eq:jmp-slosh chỉ chứa $E_2 - E_1$. Đám mây trở về lúc đầu sau thời gian $h/(E_2 - E_1)$, nên nó đung đưa với tần số
+Nó sóng sánh nhanh đến đâu? @eq:jmp-slosh chỉ chứa $E_2 - E_1$. Đám mây trở về hình dạng ban đầu sau thời gian $h/(E_2 - E_1)$, nên nó đung đưa với tần số
 $$ \nu = \frac{E_2 - E_1}{h}. $$ {#eq:jmp-beat}
 
 Bạn biết công thức này rồi: một vạch thuộc về *hiệu* của hai mức (@sec:box-jump). Trong Chương 1, photon phải mang đến đúng phần năng lượng còn thiếu. Ở đây, chính con số ấy hiện ra làm nhịp của một đám mây. Hai bức tranh khớp nhau, và bức này giải thích điều mà bức kia để ngỏ. Photon nói vì sao năng lượng phải vừa. Đám mây nói ánh sáng bám vào đâu.
@@ -40,7 +40,7 @@ Bạn biết công thức này rồi: một vạch thuộc về *hiệu* của h
 Hãy nghĩ đến hai cái đồng hồ. Một cái kim đi hết một vòng trong 11,0 fs, đó là kim của trạng thái 1 trong cái hộp 1 nm. Kim kia đi hết một vòng trong 2,75 fs. Không ai thấy được riêng một cái kim nào. Nhưng thời gian từ lần hai kim gặp nhau đến lần gặp tiếp theo thì thấy được, và đó là 3,67 fs (@fig:jmp-beat).
 
 ::: figure fig:jmp-beat {fig=p5-02-beat-gives-the-colour width=1}
-Hai cái kim của trạng thái 1 và 2 trong cái hộp. Sau 3,67 fs, kim nhanh đã quay hơn kim chậm đúng một vòng, và cả hai lại chỉ cùng một hướng. Thời gian này cho ta tần số của ánh sáng.
+Hai cái kim của trạng thái 1 và 2 trong cái hộp. Sau 3,67 fs, kim nhanh đã quay hơn kim chậm đúng một vòng, và cả hai lại trỏ về cùng một hướng. Thời gian này cho ta tần số của ánh sáng.
 :::
 
 Mốc 0 của năng lượng cũng tự mất đi. Nếu bạn đếm mọi năng lượng từ một sàn khác, cả hai kim quay nhanh thêm như nhau, và các lần gặp nhau vẫn ở chỗ cũ.

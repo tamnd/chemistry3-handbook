@@ -1,0 +1,42 @@
+title: Chất béo
+budget: 46
+concepts: [triglyceride, solid-fat-content, fat-polymorph]
+figures:
+  - e3-03-opening-two-bars
+  - e3-03-three-views-chocolate
+  - e3-03-one-triglyceride
+  - e3-03-straight-and-bent
+  - e3-03-six-fats-as-bars
+  - e3-03-count-the-places
+  - e3-03-check-solid-or-liquid
+  - e3-03-melting-as-a-range
+  - e3-03-sand-in-oil
+  - e3-03-hard-fat-in-oil
+  - e3-03-check-butter
+  - e3-03-tuning-forks
+  - e3-03-six-ways-to-pack
+  - e3-03-stairs-of-stability
+  - e3-03-cool-with-and-without-seed
+  - e3-03-tempering-curve
+  - e3-03-bloom
+  - e3-03-check-which-form
+  - e3-03-hydrogen-on-nickel
+  - e3-03-trans-fits-in
+  - e3-03-trans-fat-in-time
+  - e3-03-oil-splits-in-water
+  - e3-03-water-in-hot-oil
+  - e3-03-lab-two-coolings
+  - e3-03-data-two-histories
+  - e3-03-error-one-melting-point
+  - e3-03-problem-two-fats
+  - e3-03-problem-old-crystals
+  - e3-03-problem-three-powders
+  - e3-03-answer-count
+  - e3-03-summary-packing
+sims: []
+data: [cocoa-butter-cooling, solid-share-of-four-fats, O1/fat-chains]
+sources: [declerck2021, desouza2015, diezbetriu2025, fda2024, fiore2025, lfbpanfires2026, mensink1990, nuneschocolate2026, poisoncontrolbattery2026, seilert2025, stobbs2025, usdafdc2025, wikipediaacrolein2026, wikipediachocolatebloom2026, wikipediachocolatetempering2026, wikipediacocoabutter2026, wikipediacoconutoil2026, wikipediaelaidicacid2026, wikipediafathydrogenation2026, wikipediainteresterifiedfat2026, wikipediaoleicacid2026, wikipediaostwaldsrule2026, wikipediapalmiticacid2026, wikipediasmokepoint2026, wikipediastearicacid2026, wikipediatheobrominepoisoning2026, wikipediatransfat2026, wikipediatriglyceride2026, wikipediatriolein2026, wikipediatristearin2026, wille1966, zampouni2026]
+source: content/E3-food-chemistry/03-fats/chapter.yaml
+source_hash: 7ed85b2b
+translator: agent:vi-2026-12
+reviewed_by: ""

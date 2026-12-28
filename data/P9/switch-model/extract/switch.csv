@@ -1,0 +1,7 @@
+switch,colour_nm,eps_straight,eps_bent,yield_to_bent,yield_to_straight
+lab,340,20000,1500,0.15,0.35
+lab,390,1000,1000,0.20,0.40
+lab,440,400,1500,0.25,0.50
+check,,8000,2000,0.30,0.40
+problem-first,,12000,3000,0.20,0.40
+problem-second,,500,1000,0.30,0.50

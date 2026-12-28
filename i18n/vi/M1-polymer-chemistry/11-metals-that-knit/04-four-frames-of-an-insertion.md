@@ -95,5 +95,5 @@ Một kim loại có một bức tường ở bên dưới mỗi chỗ trong hai
 1. Ở chỗ bên phải, nhóm methyl hướng về đâu? Còn ở chỗ bên trái?
 2. Nửa vòng quay hay tấm gương nối hai chỗ ấy?
 3. Từ đó suy ra kiểu sắp xếp nào?
-4. Bỏ cả hai bức tường đi. Bạn chờ đợi loại mạch nào?
+4. Bỏ cả hai bức tường đi. Bạn dự đoán loại mạch nào?
 :::

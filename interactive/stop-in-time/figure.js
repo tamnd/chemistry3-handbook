@@ -32,8 +32,8 @@ chbFigure("stop-in-time", (function () {
       out += '<path class="line" style="stroke-width:2.4" d="' + all + '"/>';
       out += line("", px(m.best), Y0, px(m.best), py(m.lowest), ' stroke-width="1.4" stroke-dasharray="3 3" ' + ink("stroke", GREY)) + '<circle r="4.5" fill="none" stroke-width="2" ' + ink("stroke", GREY) + ' cx="' + t.f2(px(m.best)) + '" cy="' + t.f2(py(m.lowest)) + '"/>';
       out += '<circle r="5" ' + ink("fill", ORANGE) + ' cx="' + t.f2(px(v.n)) + '" cy="' + t.f2(py(m.yours)) + '"/>';
-      out += text("num", X0, 18, vi ? "sai số của trung bình" : "error of the mean", "start") + text("num", X1, 18, vi ? "xanh: nhiễu; cam, nét đứt: trôi" : "blue: noise; orange, broken: drift", "end");
-      return out + text("num", X0, 262, vi ? "chấm cam: số lần đo của bạn; vòng xám: tốt nhất" : "orange dot: your number; grey ring: the best", "start") + text("num", X1, 262, vi ? "số lần đo" : "readings", "end");
+      out += text("num", X0, 18, vi ? "sai số của trung bình" : "error of the mean", "start") + text("num", X1, 18, vi ? "xanh lam: nhiễu; cam, nét đứt: trôi" : "blue: noise; orange, broken: drift", "end");
+      return out + text("num", X0, 262, vi ? "chấm cam: số lần đọc của bạn; vòng xám: tốt nhất" : "orange dot: your number; grey ring: the best", "start") + text("num", X1, 262, vi ? "số lần đọc" : "readings", "end");
     },
   };
 })());
