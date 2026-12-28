@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i3-03-nickel-three-views from figs/I3/i3-03-nickel.py, function three; fig:cbo-three-views -->
-<metadata id="m3-figure">{"name": "i3-03-nickel-three-views", "source": "figs/I3/i3-03-nickel.py", "function": "three", "labels": ["fig:cbo-three-views"], "sha256": "722be7c6317007563d969ae5864901f6bc6965d58f36c3ff13882032ff9832df", "kind": "three-views", "alt": "Nickel in three views. Left a thin mirror of metal on a plate of glass, with a face of light. In the middle the molecule Ni(CO)4, a tetrahedron. Right the equation Ni plus 4 CO in balance with Ni(CO)4."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-nickel-three-views", "source": "figs/I3/i3-03-nickel.py", "function": "three", "labels": ["fig:cbo-three-views"], "sha256": "0caaf8f3c301e018cbb3d4af6f576da0b927024691df0d07ea5da8d2a1e70a9e", "kind": "three-views", "alt": "Nickel in three views. Left a thin mirror of metal on a plate of glass, with a face of light. In the middle the molecule Ni(CO)4, a tetrahedron. Right the equation Ni plus 4 CO in balance with Ni(CO)4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

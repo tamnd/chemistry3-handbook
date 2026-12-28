@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và các quy tắc
 source: content/T1-chemical-engineering-principles/00-front/04-t1-kit.md
-source_hash: 5a952101
+source_hash: fc4d1cf2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Hãy đọc các quy tắc này một lần cùng với những người sẽ �
 - **Gọi số cấp cứu ngay lập tức** nếu có người khó thở hoặc gọi không tỉnh. Cũng làm như vậy nếu có người đã nuốt phải, hoặc có thể đã nuốt phải, một viên pin hay một cái đinh ghim. Không đợi đến khi có dấu hiệu, và không gây nôn cho người ấy [@poisoncontrolfirstaid2026].
 - **Nước nóng lên da:** đưa chỗ bỏng vào dưới vòi nước mát đang chảy trong 20 phút. Không dùng nước đá, không bôi bơ [@nhsburns2026]. Nếu trẻ em bị bỏng, nếu vết bỏng rộng hoặc ở mặt, hãy gọi số cấp cứu hoặc hỏi bác sĩ ngay.
 - **Có người uống nước muối,** nhiều hơn một chút nếm thử: gọi trung tâm chống độc ngay, cả khi người ấy thấy khoẻ.
-- **Muối hay cát vào mắt:** rửa ngay với thật nhiều nước đang chảy, và không dụi. Nếu sau đó vẫn đau thì phải để bác sĩ khám.
+- **Muối hay cát vào mắt:** không dụi. Rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026]. Nếu sau đó vẫn đau thì phải để bác sĩ khám.
 - **Không chắc thì gọi.**
 
 ## Vì sao ở đây không có nhà máy nào để xây {#sec:t1-no-plant}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.54pt" height="140.47pt" viewBox="0 0 373.54 140.47">
 <!-- figure i3-12-check-single-site from figs/I3/i3-12-chance.py, function single; fig:zng-check-single -->
-<metadata id="m3-figure">{"name": "i3-12-check-single-site", "source": "figs/I3/i3-12-chance.py", "function": "single", "labels": ["fig:zng-check-single"], "sha256": "d7c9c85effc8258673a5424087cf9ee2aac52d48c5d2a0184078e64322b80e7b", "kind": "graph", "alt": "Three graphs A, B and C of the share of the mass against the number of units, with the same axis. A has one hump. B has two humps, far apart. C has one hump that is about twice as wide as that of A."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-check-single-site", "source": "figs/I3/i3-12-chance.py", "function": "single", "labels": ["fig:zng-check-single"], "sha256": "91560550d75c47e76399b0d7ca028e50606252a7353dd807ce12710418753a44", "kind": "graph", "alt": "Three graphs A, B and C of the share of the mass against the number of units, with the same axis. A has one hump. B has two humps, far apart. C has one hump that is about twice as wide as that of A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

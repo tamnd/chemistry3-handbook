@@ -52,7 +52,7 @@ This part comes back when the load goes. The rest does not. It has moved rows of
 ## Four materials side by side {#sec:tou-four-materials}
 
 ::: figure fig:tou-four-materials {fig=m3-04-four-materials width=1}
-Four solids, each on its own axes. Look at the numbers on the axes before you compare. The numbers in the areas are the work before the end of the curve. Data from [@schuster2026; @holthusen2026; @su2026]; the line of the glass is a model with a modulus of 70 GPa and a strength of 41 MPa.
+Four solids, each on its own axes. Look at the numbers on the axes before you compare. The numbers in the areas are the work before the end of the curve. Data from [@schuster2026; @holthusen2026; @su2026]; the line of the glass is a model with a modulus of 70 GPa and a strength of 41 MPa, two values from tables that serve as an orientation [@wikipediayoungsmodulus2026; @wikipediatensilestrength2026].
 :::
 
 If you drew all four on the axes of the steel, the rubber would be a line on the floor and the glass a line on the wall. So read @fig:tou-four-materials with care.

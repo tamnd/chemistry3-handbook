@@ -996,6 +996,30 @@ symbols:
     concept: semenov-number
     volume: T6/06-runaway
     local: true
+  - latex: \Delta T_e
+    macro: ""
+    meaning: "one step, $RT_0^2/E_\\mathrm{a}$: the rise that makes the reaction $e$ times faster"
+    concept: semenov-number
+    volume: T6/06-runaway
+    local: true
+  - latex: q_0
+    macro: ""
+    meaning: "heat made in each litre at the temperature of the wall"
+    concept: thermal-runaway
+    volume: T6/06-runaway
+    local: true
+  - latex: a
+    macro: ""
+    meaning: "heat that the wall takes from each litre for each degree"
+    concept: overall-heat-transfer-coefficient
+    volume: T6/06-runaway
+    local: true
+  - latex: \delta
+    macro: ""
+    meaning: "the number of a heap that nobody stirs, $q_0b^2/(\\lambda\\,\\Delta T_e)$, with $b$ half of its thickness"
+    concept: semenov-number
+    volume: T6/06-runaway
+    local: true
   - latex: E
     macro: ""
     meaning: "residence time distribution, always with its bracket as $E(t)$: share of the molecules that leave at the age $t$, for each unit of time"

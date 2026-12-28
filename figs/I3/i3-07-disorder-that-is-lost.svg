@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="155.07pt" viewBox="0 0 378.1 155.07">
 <!-- figure i3-07-disorder-that-is-lost from figs/I3/i3-07-iodomethane.py, function parts; fig:oxa-parts -->
-<metadata id="m3-figure">{"name": "i3-07-disorder-that-is-lost", "source": "figs/I3/i3-07-iodomethane.py", "function": "parts", "labels": ["fig:oxa-parts"], "sha256": "53eab44c32a2aefc5f7876566c97f0089974f73d8c8cfeba9f1bf51c6f7040b9", "kind": "graph", "alt": "Three bars in two parts, energy and entropy, in kilojoules per mole. Hydrogen on the iridium complex at 25 degrees: 42 and 15.8. Iodomethane on the rhodium ion at 25 degrees: 50 and 49.2. The same at 185 degrees: 50 and 75.6."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-disorder-that-is-lost", "source": "figs/I3/i3-07-iodomethane.py", "function": "parts", "labels": ["fig:oxa-parts"], "sha256": "5d28bae891b8ae17cc5f883c9fa009bb2ee70c4b8dc360f0a4c5e939a195bace", "kind": "graph", "alt": "Three bars in two parts, energy and entropy, in kilojoules per mole. Hydrogen on the iridium complex at 25 degrees: 42 and 15.8. Iodomethane on the rhodium ion at 25 degrees: 50 and 49.2. The same at 185 degrees: 50 and 75.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

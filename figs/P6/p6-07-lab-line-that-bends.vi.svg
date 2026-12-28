@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-07-lab-line-that-bends from figs/P6/p6-07-lab-line-that-bends.py, function f; fig:keq-bends -->
-<metadata id="m3-figure">{"name": "p6-07-lab-line-that-bends", "source": "figs/P6/p6-07-lab-line-that-bends.py", "function": "f", "labels": ["fig:keq-bends"], "sha256": "f6661c2190067b6fa9fe43d92d929b18e54d7835d82ccd2ca5bc7465b95c693a", "kind": "graph", "sidecar": "f1a498f144b6efc9119de318301226a22a7254c28d480252de5d3b84ce428e8a", "alt": "The logarithm of K against 1000 kelvin over T from 0 to 13. Fifteen points lie on a straight line that falls from 1.44. At 12 the line is at 0.55, but the two points at 83 kelvin lie at 0.78 and 0.86. The computed curve bends and goes near to them."}</metadata>
+<metadata id="m3-figure">{"name": "p6-07-lab-line-that-bends", "source": "figs/P6/p6-07-lab-line-that-bends.py", "function": "f", "labels": ["fig:keq-bends"], "sha256": "f6661c2190067b6fa9fe43d92d929b18e54d7835d82ccd2ca5bc7465b95c693a", "kind": "graph", "sidecar": "6a998f549f0c3b493ecce7b49bc0e584a1cce36684df492362a47fe6ffdd924c", "alt": "The logarithm of K against 1000 kelvin over T from 0 to 13. Fifteen points lie on a straight line that falls from 1.44. At 12 the line is at 0.55, but the two points at 83 kelvin lie at 0.78 and 0.86. The computed curve bends and goes near to them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

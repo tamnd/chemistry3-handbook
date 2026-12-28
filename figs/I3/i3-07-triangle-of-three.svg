@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i3-07-triangle-of-three from figs/I3/i3-07-hydrogen.py, function triangle; fig:oxa-triangle -->
-<metadata id="m3-figure">{"name": "i3-07-triangle-of-three", "source": "figs/I3/i3-07-hydrogen.py", "function": "triangle", "labels": ["fig:oxa-triangle"], "sha256": "ffe2ed14a5d09bd70610a3493dac61db670bf397c8964048cb52e2ff5c911c80", "kind": "mechanism", "alt": "Three stages. Before, a hydrogen molecule with 74 pm above the metal. At the top of the hill a triangle of metal and two hydrogen atoms, 94 pm apart, with three dashed lines. After, two hydrogen atoms far apart, each with a full line to the metal."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-triangle-of-three", "source": "figs/I3/i3-07-hydrogen.py", "function": "triangle", "labels": ["fig:oxa-triangle"], "sha256": "fb500bb19d758f139357342832037b8efcc58faa5c2d94d5f06dc03fae7712d2", "kind": "mechanism", "alt": "Three stages. Before, a hydrogen molecule with 74 pm above the metal. At the top of the hill a triangle of metal and two hydrogen atoms, 94 pm apart, with three dashed lines. After, two hydrogen atoms far apart, each with a full line to the metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

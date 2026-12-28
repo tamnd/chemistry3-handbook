@@ -1,0 +1,47 @@
+# Q2, chapter 4. The reader chooses the start of a walk on the test surface. The walk learns the curvatures (BFGS) as in data/Q2/muller-brown/fetch.py: a
+# first guess of 1000 in each direction, no step longer than 0.2, half of the step when the height does not fall enough, and the end at a slope below
+# 0.001. The still picture is figs/Q2/q2-04-five-starts-three-valleys.py.
+inputs:
+  - key: x
+    label: {en: "Start, x", vi: "Điểm bắt đầu, x"}
+    min: -1.5
+    max: 1.2
+    step: 0.05
+    start: -0.75
+  - key: y
+    label: {en: "Start, y", vi: "Điểm bắt đầu, y"}
+    min: -0.2
+    max: 2
+    step: 0.05
+    start: 0.55
+readout:
+  - key: steps
+    label: {en: "Steps", vi: "Số bước"}
+    unit: ""
+    digits: 0
+  - key: height
+    label: {en: "Height of the end", vi: "Độ cao của điểm cuối"}
+    unit: ""
+    digits: 1
+say:
+  left:
+    en: "The walk ends in the left valley, the lowest one. The walker does not know that it is the lowest."
+    vi: "Cuộc đi kết thúc ở thung lũng trái, nơi thấp nhất. Người đi không biết đó là nơi thấp nhất."
+  middle:
+    en: "The walk ends in the middle valley. All slopes are zero, and there are two lower valleys."
+    vi: "Cuộc đi kết thúc ở thung lũng giữa. Mọi độ dốc đều bằng 0, và còn hai thung lũng thấp hơn."
+  right:
+    en: "The walk ends in the right valley. All slopes are zero, and there is a lower valley."
+    vi: "Cuộc đi kết thúc ở thung lũng phải. Mọi độ dốc đều bằng 0, và còn một thung lũng thấp hơn."
+# The numbers of the checks were computed with data/Q2/muller-brown/fetch.py in Python.
+checks:
+  - in: {x: -1.0, y: 0.8}
+    out: {steps: 9, height: -146.69951720986643, say: left}
+  - in: {x: -0.75, y: 0.55}
+    out: {steps: 10, height: -80.76781812960135, say: middle}
+  - in: {x: 0.0, y: 1.5}
+    out: {steps: 7, height: -146.6995172092988, say: left}
+  - in: {x: 0.5, y: 0.5}
+    out: {steps: 15, height: -108.16672411685147, say: right}
+  - in: {x: 1.0, y: 1.0}
+    out: {steps: 14, height: -108.1667241168388, say: right}

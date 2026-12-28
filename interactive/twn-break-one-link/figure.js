@@ -2,7 +2,7 @@
 chbFigure("twn-break-one-link", (function () {
   var W = 440, H = 300, BW = 118, BH = 30, MASS = "#475569", STEAM = "#B91C1C", WARM = "#1D4ED8", STOP = "#BE123C";
   var EN = ["", "ammonia plant", "acid plant", "power station", "urea works", "drinks works", "paper mill", "greenhouses", "board works"];
-  var VI = ["", "xưởng amoniac", "xưởng axit", "nhà máy điện", "xưởng urê", "xưởng nước ngọt", "xưởng giấy", "nhà kính", "xưởng tấm ốp"];
+  var VI = ["", "xưởng ammonia", "xưởng acid", "nhà máy điện", "xưởng urê", "xưởng nước ngọt", "xưởng giấy", "nhà kính", "xưởng tấm ốp"];
   var AT = [null, [8, 34], [8, 108], [8, 246], [314, 88], [314, 34], [314, 160], [8, 178], [314, 246]];
   var NEED = { 4: ["ammonia", "gas", "steam"], 5: ["gas"], 6: ["steam"], 7: ["warm"], 8: ["gypsum"] };
   function text(x, y, s, side, look) { return '<text class="num" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (side || "middle") + '"' + (look ? ' style="' + look + '"' : "") + ">" + s + "</text>"; }
@@ -29,8 +29,8 @@ chbFigure("twn-break-one-link", (function () {
       function runs(k) { return k !== v.rest && !down[k]; }
       var fed = v.rest !== 2 || v.second === 1;
       out += box(214, 100, 9, 166, STEAM, 'fill-opacity="' + (fed ? 0.5 : 0.15) + '"');
-      out += line([[126, 42], [314, 42]], "#925F00", runs(1) && runs(5)) + text(220, 36, vi ? "cacbon đioxit" : "carbon dioxide");
-      out += line([[126, 56], [290, 56], [290, 96], [314, 96]], MASS, runs(1) && runs(4)) + text(206, 72, vi ? "amoniac, cacbon đioxit" : "ammonia, carbon dioxide");
+      out += line([[126, 42], [314, 42]], "#925F00", runs(1) && runs(5)) + text(220, 36, vi ? "carbon dioxide" : "carbon dioxide");
+      out += line([[126, 56], [290, 56], [290, 96], [314, 96]], MASS, runs(1) && runs(4)) + text(206, 72, vi ? "ammonia, carbon dioxide" : "ammonia, carbon dioxide");
       out += line([[126, 123], [214, 123]], STEAM, runs(2)) + text(170, 117, vi ? "hơi nước" : "steam");
       if (v.second) out += line([[126, 254], [214, 254]], STEAM, runs(3)) + text(170, 248, vi ? "hơi nước" : "steam");
       out += line([[223, 110], [314, 110]], STEAM, fed && runs(4)) + line([[223, 175], [314, 175]], STEAM, fed && runs(6)) + text(268, 190, vi ? "hơi nước" : "steam");

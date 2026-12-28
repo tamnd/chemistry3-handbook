@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 340
   - key: x
-    label: {en: "Start: conversion", vi: "Xuất phát: độ chuyển hóa"}
+    label: {en: "Start: conversion", vi: "Xuất phát: độ chuyển hoá"}
     min: 0
     max: 1
     step: 0.05

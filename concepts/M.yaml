@@ -741,13 +741,13 @@
     vi: kính hiển vi điện tử
   forms:
     en: [electron microscopes]
-  home: M3/03-how-to-look-inside
+  home: M3/03-how-to-look-inside/03-seeing-with-electrons
   prerequisites: [microstructure]
 - id: thermogravimetry
   term:
     en: thermogravimetry
     vi: phân tích nhiệt trọng lượng
-  home: M3/03-how-to-look-inside
+  home: M3/03-how-to-look-inside/04-a-balance-in-an-oven
   prerequisites: [solid-state-reaction]
 - id: mechanical-stress
   term:
@@ -829,7 +829,7 @@
     vi: chất pha tạp
   forms:
     en: [dopants]
-  home: M3/06-conductors-and-gaps
+  home: M3/06-conductors-and-gaps/02-a-few-foreign-atoms
   prerequisites: [semiconductor, electron-hole]
 - id: p-n-junction
   term:
@@ -837,7 +837,7 @@
     vi: lớp tiếp giáp p-n
   forms:
     en: [p-n junctions]
-  home: M3/06-conductors-and-gaps
+  home: M3/06-conductors-and-gaps/03-a-border-inside-a-crystal
   prerequisites: [dopant, energy-band]
 - id: light-emitting-diode
   term:
@@ -845,7 +845,7 @@
     vi: điôt phát quang
   forms:
     en: [light-emitting diodes]
-  home: M3/06-conductors-and-gaps
+  home: M3/06-conductors-and-gaps/04-first-glow
   prerequisites: [p-n-junction, band-gap]
 - id: dielectric
   term:
@@ -941,19 +941,19 @@
   term:
     en: thermal expansion
     vi: sự nở nhiệt
-  home: M3/10-heat
+  home: M3/10-heat/03-solids-that-grow
   prerequisites: [heat-capacity]
 - id: thermal-shock
   term:
     en: thermal shock
     vi: sốc nhiệt
-  home: M3/10-heat
+  home: M3/10-heat/04-a-jump-of-temperature
   prerequisites: [thermal-expansion, thermal-conductivity, tensile-strength]
 - id: thermoelectric-effect
   term:
     en: thermoelectric effect
     vi: hiệu ứng nhiệt điện
-  home: M3/10-heat
+  home: M3/10-heat/05-voltage-from-warm-and-cold
   prerequisites: [thermal-conductivity, semiconductor]
 - id: thin-film
   term:
