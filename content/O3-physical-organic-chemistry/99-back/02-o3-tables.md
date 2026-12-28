@@ -131,7 +131,7 @@ How many times faster a C−H bond breaks than a C−D bond, if all of the energ
 Measured values, for comparison. The number in brackets is the uncertainty of the last digit.
 
 | What was measured | Effect | Source |
-| :--------------------------------------- | :-------- | :------- |
+| :----------------------------------- | :-------- | :------------- |
 | glucose changes its ring form, in water and in heavy water, 20 °C | 3.87 | [@isbell1967] |
 | the same at 25 °C, by a later group | 2.97 ± 0.09 | [@lewis2006] |
 | glucose with one D on the first carbon atom | 1.119(4) | [@lewis2006] |
