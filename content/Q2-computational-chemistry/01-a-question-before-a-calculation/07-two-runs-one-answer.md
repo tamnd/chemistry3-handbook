@@ -47,7 +47,7 @@ Do your own work first. These are our numbers.
 
 **So when are you done?** Neither number watches over the other. A total energy that is still falling by 20 kJ/mol can go with a dipole moment that is long at rest. And an energy that is as good as that of a neighbour says nothing about the dipole moment. The reason is where the functions sit. The energy gains most from functions near the nuclei, where the electrons are fast. The dipole moment needs functions far outside, where the cloud is thin, and the sets with "aug" have these.
 
-The rule is short. **Watch the number that you need.** Make the set larger, and see whether *this* number moves by less than you allow. For the friend with 0.05 D, aug-cc-pVDZ is good enough, and he sees it because the next larger set changes his number by only 0.016 D.
+The rule is short. **Watch the number that you need.** Make the set larger, and see whether *this* number moves by less than you allow. For the friend with 0.05 D, aug-cc-pVDZ is good enough *as a set*, and he sees it because the next larger set of the same family changes his number by only 0.016 D. But he is not done. At the end of the ladder this method still misses the measured value by 0.15 D, three times his limit. He needs a better method, and no larger set can give him that.
 
 **And the smallest set?** It has the best value and the worst reason. Its next larger neighbour jumps to 2.44 D, so nothing is at rest there. Two errors have cancelled by accident: the set is too small, and the method makes the cloud of water too lopsided. With 201 functions the first error is gone and the second stays, 0.15 D or 8 percent. If you recommend STO-3G because it "fits", you will be punished at the next molecule.
 
