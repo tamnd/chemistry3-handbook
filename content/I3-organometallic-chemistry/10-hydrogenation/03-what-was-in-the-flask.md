@@ -50,9 +50,11 @@ Here is the trick, and it is a good one. Do not look at the whole reaction. Take
 One step at a time. Two liquids are pushed together, they mix in thousandths of a second, and light tells what is in the tube behind. The drawing shows the idea and not an apparatus that somebody used.
 :::
 
-Mix the red complex with hydrogen, and leave the alkene out. Watch how fast the colour changes. Then add phosphine from the beginning and watch again. If the change gets slower, a phosphine had to leave first. From the way in which it gets slower one can compute the speed of $\ce{RhClL2}$ with hydrogen, although nobody saw it. It leaves a footprint in the numbers.
+Mix the red complex with hydrogen, and leave the alkene out. Watch how fast the colour changes. Then add phosphine from the beginning and watch again. If the change gets slower, a phosphine had to leave first. From the way in which it gets slower one can compute the speed of $\ce{RhClL2}$ with hydrogen, although nobody saw it in these runs. It leaves a footprint in the numbers.
 
-How often does the door open? In another liquid somebody measured how fast free and held phosphines change places. The energy of activation is $\Delta H^\ddagger = 77.4$ kJ/mol, and $\Delta S^\ddagger = +18$ J/(K mol) [@goodman2010rhodium]. This gives about 1.6 per second at 25 °C. So each red complex loses a phosphine more than once in a second. Nearly always it gets one back at once. The sign of the entropy fits: one body becomes two.
+Later there was a second way to it. In a relative of the red complex one phosphine is replaced by carbon monoxide. A flash of light drives the carbon monoxide off, and what is left is $\ce{RhClL2}$. One can then watch how it finds its next partner [@wink1987].
+
+How often does the door open? In another liquid somebody measured how fast free and held phosphines change places. The energy of activation is $\Delta H^\ddagger = 77.4$ kJ/mol, and $\Delta S^\ddagger = +18$ J/(K mol) [@goodman2010rhodium]. This gives about 1.5 per second at 25 °C. So each red complex loses a phosphine more than once in a second. Nearly always it gets one back at once. The sign of the entropy fits: one body becomes two.
 
 Compare this with one turn in five seconds. The door opens often enough. It is not the thing that holds up the work.
 
@@ -61,7 +63,7 @@ Compare this with one turn in five seconds. The door opens often enough. It is n
 So let us be honest with the wheel and give each species a mark.
 
 ::: figure fig:hyg-seen {fig=i3-10-seen-foretold-computed width=1}
-Each species and how we know of it. *Seen* means that lines or a crystal of this species exist. *Foretold* means that the speeds ask for it. *Computed* means that somebody solved equations for it.
+Each species and how we know of it. *Seen* means that lines or a crystal of this species exist, or that a flash of light made it and it was followed while it reacted. *Foretold* means that the speeds ask for it. *Computed* means that somebody solved equations for it.
 :::
 
 The marks can change. For cyclohexene nobody saw the station with 18 electrons. With styrene, a relative of the alkene, somebody did, many years later, by a trick with the magnetism of hydrogen that makes its weak lines stronger. In that complex the two phosphines stand side by side [@orocarmona2007]. That is one point for the second of the two mechanisms from the last section, at least for styrene.
