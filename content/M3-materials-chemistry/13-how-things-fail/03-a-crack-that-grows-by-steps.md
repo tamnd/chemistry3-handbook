@@ -50,7 +50,7 @@ Read it. When $a_2$ is large, $1/a_2$ is almost nothing. Then the number of load
 
 ## How long is too long? {#sec:tir-last-length}
 
-The steps end when the crack has the length at which it runs by itself. We found this length in Chapter 4 (@eq:tou-k). Solve it for $a$, and take the highest stress that will ever come:
+The steps end when the crack has the length at which it runs by itself. We found this length in Chapter 4 @eq:tou-k. Solve it for $a$, and take the highest stress that will ever come:
 $$ a_\mathrm{last} = \frac{1}{\pi}\Bigl(\frac{K_\mathrm{Ic}}{\sigma}\Bigr)^2 . $$ {#eq:tir-last-length}
 
 ::: example ex:tir-window (The last crack beside a window)

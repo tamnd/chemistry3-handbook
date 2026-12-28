@@ -37,7 +37,7 @@ It stays bent, or goes back only a little. The glue, the clip and the plastic ho
 
 **Why it feels right.** You can *see* the crystals. In the nineteenth century engineers believed it, too, when the axles of railway carriages broke [@wikipediafatigue2026].
 
-**What is wrong.** The metal was made of crystals from the first day (Chapter 2). The last part of the break only shows them, for it tore all at once. What is new is the crack.
+**What is wrong.** The metal was made of crystals from the first day (Chapter 2). The last part of the break only shows them, for it tore all at once. What is new is the crack (@sec:tir-one-step).
 
 **A test.** Cut a piece from the *unbroken* end of a tired axle, and pull it in the machine. Will it be brittle?
 :::

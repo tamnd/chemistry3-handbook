@@ -54,7 +54,7 @@ So ice creeps, and whole glaciers do. A typical one moves by about a metre each 
 
 How can a solid flow without breaking? Some of it is the gliding of Chapter 3, only that heat helps the stuck places over their hill. But there is a second way, and it needs no gliding at all.
 
-Pull at a grain from above and below. At its upper and lower border there is now a little more room than at its sides. An atom that leaves the side and settles at the top makes the grain longer. Each jump goes by chance, as in all diffusion (Volume T2, @def:stw-diffusion-coefficient). But jumps that lengthen the grain win by a hair. Billions of them, over years, are a sag that you can see.
+Pull at a grain from above and below. At its upper and lower border there is now a little more room than at its sides. An atom that leaves the side and settles at the top makes the grain longer. Each jump goes by chance, as in all diffusion (@def:stw-diffusion-coefficient). But jumps that lengthen the grain win by a hair. Billions of them, over years, are a sag that you can see.
 
 ::: figure fig:tir-atoms-walk-round-a-grain {fig=m3-13-atoms-walk-round-a-grain width=1}
 A grain that is pulled up and down. Atoms walk from the sides to the ends, most easily along the border.

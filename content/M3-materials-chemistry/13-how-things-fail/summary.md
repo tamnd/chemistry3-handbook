@@ -12,10 +12,10 @@ The chapter in one sketch: often, long, hot, eaten, changed. Each has its own cl
 - *Fatigue* breaks a part with loads that are far below its strength (@def:tir-fatigue).
 - *A little less load is much more life.* Ten percent less gave two times the life for an aluminium alloy and four times for a steel (@der:tir-ten-percent).
 - *A life scatters by a factor,* so a promise belongs far below the middle (@rem:tir-promise).
-- *A crack grows by steps,* one for each load, and it is short for most of its life (@eq:tir-loads-to-grow).
-- *It ends at a length* that the toughness and the highest stress decide (@eq:tir-last-length). So somebody looks several times before that (@sec:tir-when-to-look).
-- *Creep* is a slow flow under a steady load (@def:tir-creep). A solid is "hot" from about 0.35 of its melting point in kelvin (@eq:tir-homologous).
-- *Heat pays with time.* One number joins the two for a given stress (@eq:tir-larson).
+- *A crack grows by steps,* one for each load, and it is short for most of its life @eq:tir-loads-to-grow.
+- *It ends at a length* that the toughness and the highest stress decide @eq:tir-last-length. So somebody looks several times before that (@sec:tir-when-to-look).
+- *Creep* is a slow flow under a steady load (@def:tir-creep). A solid is "hot" from about 0.35 of its melting point in kelvin @eq:tir-homologous.
+- *Heat pays with time.* One number joins the two for a given stress @eq:tir-larson.
 - *Ageing* needs no load (@def:tir-ageing). An oven makes it faster, and it may show the wrong reaction (@sec:tir-trap).
 - *Three rules:* out in time, look in time, or a second path (@sec:tir-three-rules).
 
