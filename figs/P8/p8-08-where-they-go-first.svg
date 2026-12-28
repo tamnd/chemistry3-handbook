@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.21pt" height="208.87pt" viewBox="0 0 371.21 208.87">
 <!-- figure p8-08-where-they-go-first from figs/P8/p8-08-where-they-go-first.py, function first; fig:mcl-where-first -->
-<metadata id="m3-figure">{"name": "p8-08-where-they-go-first", "source": "figs/P8/p8-08-where-they-go-first.py", "function": "first", "labels": ["fig:mcl-where-first"], "sha256": "cb011f48c40e35456a3041d4e3d58a13766e0795d74f5c677281eb4a5ac5335a", "kind": "particles", "alt": "Three panels of water with its surface. Little soap: three molecules at the surface with the tails in the air and one single in the water. More soap: ten at the surface side by side and three single below. Still more: the surface has the same ten, there are three singles as before, and two balls have formed in the water."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-where-they-go-first", "source": "figs/P8/p8-08-where-they-go-first.py", "function": "first", "labels": ["fig:mcl-where-first"], "sha256": "55733d7d195d1ba49a945c15c4a2520ccffaf0b53594f90b7a136654b90ca8c7", "kind": "particles", "alt": "Three panels of water with its surface. Little soap: three molecules at the surface with the tails in the air and one single in the water. More soap: ten at the surface side by side and three single below. Still more: the surface has the same ten, there are three singles as before, and two balls have formed in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

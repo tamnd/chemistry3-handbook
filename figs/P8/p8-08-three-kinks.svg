@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-08-three-kinks from figs/P8/p8-08-three-kinks.py, function three; fig:mcl-three-kinks -->
-<metadata id="m3-figure">{"name": "p8-08-three-kinks", "source": "figs/P8/p8-08-three-kinks.py", "function": "three", "labels": ["fig:mcl-three-kinks"], "sha256": "8c9b40d1523d295bc27df4b0fbc72c979793170c568ed60593625e073d106490", "kind": "graph", "alt": "Three graphs against the amount of soap, each with the same upright band from 6.5 to 9.2 millimoles per litre. Left, measured: the surface tension falls from 49 to 40 millinewtons per metre and then stays nearly level. Middle, drawn: the current rises on a straight line and goes on less steeply after the band. Right, drawn: the scattered light stays near zero and rises after the band."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-three-kinks", "source": "figs/P8/p8-08-three-kinks.py", "function": "three", "labels": ["fig:mcl-three-kinks"], "sha256": "7611e22c7e5e8c351cdf98310e7596a963d54a207a95ae37efbcc346a7516ac6", "kind": "graph", "alt": "Three graphs against the amount of soap, each with the same upright band from 6.5 to 9.2 millimoles per litre. Left, measured: the surface tension falls from 49 to 40 millinewtons per metre and then stays nearly level. Middle, drawn: the current rises on a straight line and goes on less steeply after the band. Right, drawn: the scattered light stays near zero and rises after the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
