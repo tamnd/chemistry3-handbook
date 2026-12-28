@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="169.27pt" viewBox="0 0 320.84 169.27">
 <!-- figure p9-05-check-unknown-dye from figs/P9/p9-05-reference.py, function unknown; fig:qyd-check-unknown -->
-<metadata id="m3-figure">{"name": "p9-05-check-unknown-dye", "source": "figs/P9/p9-05-reference.py", "function": "unknown", "labels": ["fig:qyd-check-unknown"], "sha256": "b64a60443bd97438594dbfd78f15d2fbc4b97ef82a8076169d8143ede29b39ce", "kind": "graph", "alt": "Two straight lines through zero with open marks. At the share 0.10 the reference stands at 300 counts and the other dye at 120 counts."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-check-unknown-dye", "source": "figs/P9/p9-05-reference.py", "function": "unknown", "labels": ["fig:qyd-check-unknown"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "graph", "alt": "Two straight lines through zero with open marks. At the share 0.10 the reference stands at 300 counts and the other dye at 120 counts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

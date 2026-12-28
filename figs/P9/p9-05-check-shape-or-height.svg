@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="180.07pt" viewBox="0 0 359 180.07">
 <!-- figure p9-05-check-shape-or-height from figs/P9/p9-05-acetone.py, function check; fig:qyd-check-shape -->
-<metadata id="m3-figure">{"name": "p9-05-check-shape-or-height", "source": "figs/P9/p9-05-acetone.py", "function": "check", "labels": ["fig:qyd-check-shape"], "sha256": "a0ceaadcd81d435b3593f3868654528e2580bdee707c499cde6869ad954b9c65", "kind": "graph", "alt": "Six wavelengths from 305.5 to 320 nm on three scales, with a plain axis. The scale 0.535 runs from 1.27 to 0.16, the scale 0.45 from 1.07 to 0.13, the scale 0.37 from 0.88 to 0.11."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-check-shape-or-height", "source": "figs/P9/p9-05-acetone.py", "function": "check", "labels": ["fig:qyd-check-shape"], "sha256": "989ac09fb0d9c74ef66098113e438b77543f356cb1f42dd8538017b9cc75c590", "kind": "graph", "alt": "Six wavelengths from 305.5 to 320 nm on three scales, with a plain axis. The scale 0.535 runs from 1.27 to 0.16, the scale 0.45 from 1.07 to 0.13, the scale 0.37 from 0.88 to 0.11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

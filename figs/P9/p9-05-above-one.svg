@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.45pt" height="180.07pt" viewBox="0 0 337.45 180.07">
 <!-- figure p9-05-above-one from figs/P9/p9-05-acetone.py, function above; fig:qyd-above-one -->
-<metadata id="m3-figure">{"name": "p9-05-above-one", "source": "figs/P9/p9-05-acetone.py", "function": "above", "labels": ["fig:qyd-above-one"], "sha256": "a0ceaadcd81d435b3593f3868654528e2580bdee707c499cde6869ad954b9c65", "kind": "graph", "alt": "Three marks with bars for 302 nm: 1.07 on the scale 0.37, 1.30 on the scale 0.45, 1.55 on the scale 0.535. All stand above a dashed line at 1. On the axis below an arrow marks the largest scale that is allowed, 0.346."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-above-one", "source": "figs/P9/p9-05-acetone.py", "function": "above", "labels": ["fig:qyd-above-one"], "sha256": "989ac09fb0d9c74ef66098113e438b77543f356cb1f42dd8538017b9cc75c590", "kind": "graph", "alt": "Three marks with bars for 302 nm: 1.07 on the scale 0.37, 1.30 on the scale 0.45, 1.55 on the scale 0.535. All stand above a dashed line at 1. On the axis below an arrow marks the largest scale that is allowed, 0.346."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
