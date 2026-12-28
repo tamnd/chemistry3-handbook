@@ -54,7 +54,7 @@ We have been hard on the old sentence. To be fair, let us look at two places whe
 
 Vitamin B₁₂ has a bond from cobalt to carbon [@wikipediametalalkyl2026]. In relatives of the vitamin this bond costs only 71 to 105 kJ/mol (17 to 25 kcal/mol) [@halpern1986]. Such a bond can break in the middle, and the pieces are radicals. In a living cell a protein helps it to break. This weakness is its work. It is one more exit, and it needs no beta hydrogen.
 
-And lead. Tetraethyllead kills when it is swallowed, breathed in or on the skin [@pubchem2026], and it harms the brain. In the 1920s 17 workers died of it [@wikipediatetraethyllead2026]. Yet for decades a small part of it was in the petrol of nearly every car.
+And lead. Tetraethyllead kills when it is swallowed, breathed in or on the skin [@pubchem2026], and it harms the brain. In October 1924 five workers of one plant died of it, and 35 more fell ill [@umeda2022]. Yet for decades a small part of it was in the petrol of nearly every car.
 
 ::: figure fig:mca-lead {fig=i3-05-lead-in-petrol width=1}
 A bond that is weak indeed, and the years in which some countries took leaded petrol for road cars out of the pumps. The harm was known in the 1920s [@wikipediatetraethyllead2026].

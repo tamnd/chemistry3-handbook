@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure i3-05-two-families from figs/I3/i3-05-carbenes.py, function families; fig:mca-families -->
-<metadata id="m3-figure">{"name": "i3-05-two-families", "source": "figs/I3/i3-05-carbenes.py", "function": "families", "labels": ["fig:mca-families"], "sha256": "4a820b5efce6de82cf61dba3d9250db6f538b26ecff460a883b1d0bf7f610405", "kind": "drawing", "alt": "A table with two columns, Fischer and Schrock. The metal: from the middle or the right, with many d electrons, against from the left in a high oxidation state. On the carbon: O or N, against H or alkyl. The other neighbours: carbon monoxide, against Cp and alkyls. The carbon: plus end, against minus end. It meets a base, or it is one."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-two-families", "source": "figs/I3/i3-05-carbenes.py", "function": "families", "labels": ["fig:mca-families"], "sha256": "973ec31a110496c0757d16e24f6736a69aec1c46c29538f160466f226dceafb9", "kind": "drawing", "alt": "A table with two columns, Fischer and Schrock. The metal: from the middle or the right, with many d electrons, against from the left in a high oxidation state. On the carbon: O or N, against H or alkyl. The other neighbours: carbon monoxide, against Cp and alkyls. The carbon: plus end, against minus end. It meets a base, or it is one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
