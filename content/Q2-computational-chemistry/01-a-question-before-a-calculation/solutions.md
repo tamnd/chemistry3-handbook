@@ -160,7 +160,7 @@ title: Solutions
 
 *(c)* "Where?" is the hidden question. In the gas and in water the answers are different. Each of them is a difference of two runs, and the second pair needs a model of the water.
 
-*(d)* "Against what, and in which time?" Water lies far lower, so the mixture is not stable against water. But nothing happens without a spark, because the way leads over a pass. Two energies tell you the first part. The second part is a question about the height of the pass.
+*(d)* "Against what, and in which time?" Water lies far lower, so the mixture is not stable against water. At room temperature you see nothing happen, because the way leads over a pass. One spark is enough, and then the vessel explodes. Nobody should make this mixture at home. Two energies tell you the first part. The second part is a question about the height of the pass.
 :::
 
 ## An evening

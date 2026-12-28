@@ -117,7 +117,7 @@ def fits(c):
 
 @figure("i3-01-step-through-the-overlap", size=(FULL, 2.35), aspect="auto", kind="orbital",
         alt="The five d clouds of iron, each between two rings. Under each the number at a carbon atom: xz and yz 0.83, z squared 0.47, x squared minus y squared and "
-            "xy 0.30.")
+            "xy 0.31.")
 def step(c):
     page(c, FULL, 2.35)
     k = 1.05

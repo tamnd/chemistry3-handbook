@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-01-step-through-the-overlap from figs/I3/i3-01-clouds.py, function step; fig:snd-step -->
-<metadata id="m3-figure">{"name": "i3-01-step-through-the-overlap", "source": "figs/I3/i3-01-clouds.py", "function": "step", "labels": ["fig:snd-step"], "sha256": "badc43be0f3deb2ea15f8de346bee9a3da0464c509b9ca85801a089e09575d5b", "kind": "orbital", "alt": "The five d clouds of iron, each between two rings. Under each the number at a carbon atom: xz and yz 0.83, z squared 0.47, x squared minus y squared and xy 0.30."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-step-through-the-overlap", "source": "figs/I3/i3-01-clouds.py", "function": "step", "labels": ["fig:snd-step"], "sha256": "9fd4828ca1ebfd4bc619caa4a6421a876149375cad069e12d6b0d8ef3fa77e0a", "kind": "orbital", "alt": "The five d clouds of iron, each between two rings. Under each the number at a carbon atom: xz and yz 0.83, z squared 0.47, x squared minus y squared and xy 0.31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

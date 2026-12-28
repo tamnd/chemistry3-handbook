@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-01-cards-of-evidence from figs/I3/i3-01-tables.py, function cards; fig:snd-cards -->
-<metadata id="m3-figure">{"name": "i3-01-cards-of-evidence", "source": "figs/I3/i3-01-tables.py", "function": "cards", "labels": ["fig:snd-cards"], "sha256": "286fc80cfedd478285a96580b9229df6b06b903a2674a168906751c4e5cf3234", "kind": "drawing", "alt": "An empty sheet with six lines, one for each card, three columns for the drawings A, B and C, and a column for how sure you are."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-cards-of-evidence", "source": "figs/I3/i3-01-tables.py", "function": "cards", "labels": ["fig:snd-cards"], "sha256": "20eec9cb429d8f5ff6ac5eba504368b64e128010f186a7f2fc9ef8f1c417c5d0", "kind": "drawing", "alt": "An empty sheet with six lines, one for each card, three columns for the drawings A, B and C, and a column for how sure you are."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

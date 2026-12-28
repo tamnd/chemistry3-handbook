@@ -793,3 +793,292 @@
     en: [relative risks]
   home: E3/14-food-and-health/04-eighteen-percent-of-what
   prerequisites: [risk]
+- id: chondrite
+  term:
+    en: chondrite
+    vi: chondrit
+  forms:
+    en: [chondrites]
+  home: E4/01-the-recipe-of-the-earth
+- id: bulk-silicate-earth
+  term:
+    en: bulk silicate Earth
+    vi: phần silicate của Trái Đất
+  home: E4/01-the-recipe-of-the-earth
+  prerequisites: [chondrite, mass-balance]
+- id: enrichment-factor
+  term:
+    en: enrichment factor
+    vi: hệ số làm giàu
+  forms:
+    en: [enrichment factors]
+  home: E4/02-goldschmidts-rules
+  prerequisites: [mass-fraction, chondrite]
+- id: goldschmidt-classification
+  term:
+    en: classes of Goldschmidt
+    vi: phân loại Goldschmidt
+  home: E4/02-goldschmidts-rules
+  prerequisites: [enrichment-factor]
+- id: siderophile-element
+  term:
+    en: siderophile element
+    vi: nguyên tố ưa sắt
+  forms:
+    en: [siderophile elements]
+  home: E4/02-goldschmidts-rules
+  prerequisites: [goldschmidt-classification]
+- id: lithophile-element
+  term:
+    en: lithophile element
+    vi: nguyên tố ưa đá
+  forms:
+    en: [lithophile elements]
+  home: E4/02-goldschmidts-rules
+  prerequisites: [goldschmidt-classification]
+- id: chalcophile-element
+  term:
+    en: chalcophile element
+    vi: nguyên tố ưa đồng
+  forms:
+    en: [chalcophile elements]
+  home: E4/02-goldschmidts-rules
+  prerequisites: [goldschmidt-classification]
+- id: atmophile-element
+  term:
+    en: atmophile element
+    vi: nguyên tố ưa khí
+  forms:
+    en: [atmophile elements]
+  home: E4/02-goldschmidts-rules
+  prerequisites: [goldschmidt-classification]
+- id: rock-forming-mineral
+  term:
+    en: rock-forming mineral
+    vi: khoáng vật tạo đá
+  forms:
+    en: [rock-forming minerals]
+  home: E4/03-minerals-as-structures
+  prerequisites: [silicate]
+- id: ionic-substitution
+  term:
+    en: ionic substitution
+    vi: sự thay thế ion
+  forms:
+    en: [ionic substitutions]
+  home: E4/03-minerals-as-structures
+  prerequisites: [rock-forming-mineral, solid-solution]
+- id: coupled-substitution
+  term:
+    en: coupled substitution
+    vi: sự thay thế cặp đôi
+  forms:
+    en: [coupled substitutions]
+  home: E4/03-minerals-as-structures
+  prerequisites: [ionic-substitution]
+- id: solidus-and-liquidus
+  term:
+    en: solidus and liquidus
+    vi: đường rắn và đường lỏng
+  home: E4/04-melting
+  prerequisites: [phase-diagram, eutectic]
+- id: partial-melting
+  term:
+    en: partial melting
+    vi: nóng chảy từng phần
+  home: E4/04-melting
+  prerequisites: [solidus-and-liquidus]
+- id: decompression-melting
+  term:
+    en: decompression melting
+    vi: nóng chảy do giảm áp
+  home: E4/04-melting
+  prerequisites: [partial-melting, clapeyron-equation]
+- id: crystal-fractionation
+  term:
+    en: crystal fractionation of a melt
+    vi: phân dị kết tinh
+  home: E4/04-melting
+  prerequisites: [solidus-and-liquidus]
+- id: trace-element
+  term:
+    en: trace element
+    vi: nguyên tố vết
+  forms:
+    en: [trace elements]
+  home: E4/05-trace-elements
+  prerequisites: [mass-fraction]
+- id: incompatible-element
+  term:
+    en: incompatible element
+    vi: nguyên tố không tương hợp
+  forms:
+    en: [incompatible elements]
+  home: E4/05-trace-elements
+  prerequisites: [trace-element, ionic-substitution, partition-coefficient]
+- id: batch-melting
+  term:
+    en: batch melting
+    vi: nóng chảy theo mẻ
+  home: E4/05-trace-elements
+  prerequisites: [partial-melting, incompatible-element]
+- id: rare-earth-pattern
+  term:
+    en: rare-earth pattern
+    vi: biểu đồ đất hiếm
+  forms:
+    en: [rare-earth patterns]
+  home: E4/05-trace-elements
+  prerequisites: [trace-element, chondrite]
+- id: europium-anomaly
+  term:
+    en: europium anomaly
+    vi: dị thường europium
+  forms:
+    en: [europium anomalies]
+  home: E4/05-trace-elements
+  prerequisites: [rare-earth-pattern]
+- id: metamorphism
+  term:
+    en: metamorphism
+    vi: biến chất
+  home: E4/06-thermobarometers
+  prerequisites: [rock-forming-mineral, polymorph]
+- id: geothermometer
+  term:
+    en: geothermometer
+    vi: địa nhiệt kế
+  forms:
+    en: [geothermometers]
+  home: E4/06-thermobarometers
+  prerequisites: [metamorphism, equilibrium-constant]
+- id: geobarometer
+  term:
+    en: geobarometer
+    vi: địa áp kế
+  forms:
+    en: [geobarometers]
+  home: E4/06-thermobarometers
+  prerequisites: [metamorphism, equilibrium-constant]
+- id: isochron
+  term:
+    en: isochron
+    vi: đường đẳng thời
+  forms:
+    en: [isochrons]
+  home: E4/07-radioactive-clocks
+  prerequisites: [radiometric-dating, decay-constant, least-squares]
+- id: uranium-lead-dating
+  term:
+    en: uranium-lead dating
+    vi: định tuổi uranium-chì
+  home: E4/07-radioactive-clocks
+  prerequisites: [radiometric-dating]
+- id: closure-temperature
+  term:
+    en: closure temperature
+    vi: nhiệt độ đóng
+  forms:
+    en: [closure temperatures]
+  home: E4/07-radioactive-clocks
+  prerequisites: [radiometric-dating]
+- id: isotope-thermometer
+  term:
+    en: isotope thermometer
+    vi: nhiệt kế đồng vị
+  forms:
+    en: [isotope thermometers]
+  home: E4/08-stable-isotopes
+  prerequisites: [isotope-delta]
+- id: mineral-weathering
+  term:
+    en: mineral weathering
+    vi: phong hoá khoáng vật
+  home: E4/09-weathering
+  prerequisites: [weathering, rock-forming-mineral]
+- id: clay-mineral
+  term:
+    en: clay mineral
+    vi: khoáng vật sét
+  forms:
+    en: [clay minerals]
+  home: E4/09-weathering
+  prerequisites: [mineral-weathering]
+- id: silicate-thermostat
+  term:
+    en: silicate thermostat
+    vi: bộ điều nhiệt silicate
+  home: E4/09-weathering
+  prerequisites: [mineral-weathering, greenhouse-effect]
+- id: oxygen-fugacity
+  term:
+    en: oxygen fugacity
+    vi: hoạt áp của oxygen
+  forms:
+    en: [oxygen fugacities]
+  home: E4/10-redox-in-the-earth
+  prerequisites: [fugacity]
+- id: mineral-buffer
+  term:
+    en: mineral buffer
+    vi: bộ đệm khoáng vật
+  forms:
+    en: [mineral buffers]
+  home: E4/10-redox-in-the-earth
+  prerequisites: [oxygen-fugacity, phase-rule]
+- id: banded-iron-formation
+  term:
+    en: banded iron formation
+    vi: quặng sắt dải
+  forms:
+    en: [banded iron formations]
+  home: E4/10-redox-in-the-earth
+- id: great-oxidation
+  term:
+    en: Great Oxidation Event
+    vi: sự kiện oxi hoá lớn
+  home: E4/10-redox-in-the-earth
+  prerequisites: [banded-iron-formation]
+- id: aquifer
+  term:
+    en: aquifer
+    vi: tầng chứa nước
+  forms:
+    en: [aquifers]
+  home: E4/11-water-underground
+- id: saturation-index
+  term:
+    en: saturation index
+    vi: chỉ số bão hoà
+  forms:
+    en: [saturation indices]
+  home: E4/11-water-underground
+  prerequisites: [solubility-product]
+- id: ore-deposit
+  term:
+    en: ore deposit
+    vi: mỏ quặng
+  forms:
+    en: [ore deposits]
+  home: E4/12-ores
+  prerequisites: [enrichment-factor]
+- id: hydrothermal-fluid
+  term:
+    en: hydrothermal fluid
+    vi: dung dịch nhiệt dịch
+  forms:
+    en: [hydrothermal fluids]
+  home: E4/12-ores
+  prerequisites: [ore-deposit]
+- id: rock-carbon-cycle
+  term:
+    en: rock carbon cycle
+    vi: chu trình carbon chậm
+  home: E4/13-the-long-cycles
+  prerequisites: [silicate-thermostat, residence-time]
+- id: runaway-greenhouse
+  term:
+    en: runaway greenhouse
+    vi: hiệu ứng nhà kính mất kiểm soát
+  home: E4/14-the-earth-and-its-neighbours
+  prerequisites: [greenhouse-effect]
