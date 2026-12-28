@@ -26,7 +26,7 @@ No chemical is used here, so there is no pictogram. The danger is strong light.
 - **You stand or sit on the floor**, and not on a chair to reach the lamp. The room is dim, so nothing lies on the floor between the lamp and the box.
 - **Wear safety glasses when the box is cut or repaired.** An adult does this work. For the look through the film you do not need them.
 - **No child under six years and no animal** is in the room until all is put away.
-- **Afterwards** the leaf goes to the food waste, and nobody eats it. The tape and the paper towel go into the waste bin.
+- When the lab is over, the leaf goes to the food waste, and nobody eats it. The tape and the paper towel go into the waste bin.
 - **If you see a spot that stays, or see worse than before,** stop and get medical help at once, also when nothing hurts.
 - **Before you start, write both numbers here.** Emergency number: ______ Poison centre: ______
 

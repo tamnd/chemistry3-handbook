@@ -1,0 +1,31 @@
+food,amount,measure,grams
+white sugar,1,serving packet,2.8
+white sugar,1,tsp,4.2
+white sugar,1,cup,200
+white sugar,1,serving 1 cube,2.3
+brown sugar,1,tsp unpacked,3
+brown sugar,1,cup packed,220
+brown sugar,1,cup unpacked,145
+brown sugar,1,tsp packed,4.6
+brown sugar,1,tsp brownulated,3.2
+honey,1,cup,339
+honey,1,tbsp,21
+honey,1,packet (0.5 oz),14
+maple syrup,1,tbsp,20
+maple syrup,1,serving 1/4 cup,83
+maple syrup,1,cup,315
+jam,1,tbsp,20
+jam,1,packet (0.5 oz),14
+corn starch,1,cup,128
+white bread,1,slice,29
+white bread,1,oz,28.35
+white bread,1,"cup, crumbs",45
+white bread,1,"cup, cubes",35
+white bread,1,"slice, large",30
+white bread,1,slice,25
+white bread,1,slice crust not eaten,12
+white bread,1,"slice, thin",20
+white bread,1,"slice thin, crust not eaten",9
+white bread,1,"slice, very thin",15
+"long-grain rice, cooked",1,cup,158
+"short-grain rice, cooked",1,cup,205

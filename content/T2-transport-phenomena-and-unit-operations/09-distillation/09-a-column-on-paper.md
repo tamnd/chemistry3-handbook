@@ -120,7 +120,7 @@ The full sheet of the first case, with $R = 1.65$, twelve corners and the feed o
 | least reflux | 3.60 | 3.09 |
 | stages at one and a half times the least reflux | 18.4 | 17.0 |
 
-These are computed with straight lines between the points. On your paper the numbers in the last column may differ by half a stage. That is no fault.
+These are computed with straight lines between all points of `table-30`. With the nine rows printed above, the last column has 9.5, 3.09 and 16.7. On your paper the numbers in the last column may differ by half a stage. That is no fault.
 
 *Why do they differ?* In the middle of the table $\alpha$ is about 1.33 and not 1.30. That looks like nothing. But a stage does $\ln\alpha$, and $\ln1.33$ is 9 percent larger than $\ln1.30$. *With close pairs each hundredth of $\alpha$ counts.*
 

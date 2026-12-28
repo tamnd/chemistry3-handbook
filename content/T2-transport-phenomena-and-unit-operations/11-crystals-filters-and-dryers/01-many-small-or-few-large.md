@@ -85,7 +85,7 @@ $$ \frac{T_0 - T}{T_0 - T_\mathrm{end}} = \theta^3 . $$
 
 After a quarter of the time the temperature has fallen by 1.6 percent of its whole way. After a half it is 12.5 percent, and after three quarters 42 percent.
 
-*Look back.* More than half of the cooling belongs into the last quarter. In the first half hardly anything seems to happen, and that is right so.
+*Look back.* More than half of the cooling belongs into the last quarter. In the first half hardly anything seems to happen, and that is how it should be.
 :::
 
 ::: figure fig:scd-three-ways-to-cool {fig=t2-11-three-ways-to-cool width=1}

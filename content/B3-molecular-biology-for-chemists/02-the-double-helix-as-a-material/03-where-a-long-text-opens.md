@@ -36,7 +36,7 @@ What does one see in the glass? The light at 260 nm cannot tell *which* pairs ar
 The share of open pairs of the gene between 78 and 94 °C. The lower picture shows how steep the curve is. A top stands for a piece that opens as a whole. Computed, and not measured.
 :::
 
-Read the two pictures side by side. At 80 °C only the last sixteen letters fray. At 86 °C the weak place around letter 560 is open, and so are both ends. Two degrees later this bubble has grown from 37 letters to more than two hundred. Then for two degrees not much happens. Near 91 °C the big rest goes. *One text, three stories, twelve degrees.*
+Read the two pictures side by side. At 80 °C only the last sixteen letters fray. At 86 °C the weak place around letter 560 is open, a short piece near letter 750 is open too, and so are both ends. Two degrees later the two bubbles have become one, and the 37 letters of the first have grown to more than two hundred. Then for two degrees not much happens. Near 91 °C the big rest goes. *One text, three stories, twelve degrees.*
 
 The computation needs one thing that the ten steps do not give: the price of a loop. It is not well known, and we took a usual form with a round number in it. So do not trust the tenth of a degree. What you can trust is the order: the bubble first, the ends with it, the strong piece at last. *A model is good for the question it can answer.*
 

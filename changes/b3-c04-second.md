@@ -1,0 +1,1 @@
+- Fixed: Volume B3, Chapter 4 now sends you to Chapter 3 for the twist in front of a fork.

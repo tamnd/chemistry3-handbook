@@ -51,7 +51,7 @@ Lactose. Một cánh cửa khoá và một cánh mở được. Carbon 1 còn t�
 Một loại đường có cánh cửa tự do là một aldehyde ở một phần nhỏ, và aldehyde thì cho electron đi được. Khi làm thế, nó thành một acid. Hơn một trăm năm nay, người ta dùng điều này để biết trong một chất lỏng có đường hay không. Các ion đồng màu xanh lam nhận electron, và một chất rắn màu đỏ gạch lắng xuống [@wikipediareducingsugar2026].
 
 ::: figure fig:sug-reacts {fig=o2-13-sugar-that-reacts width=1}
-Một phép thử đường đã cũ, vẽ thành ý tưởng. Mạch hở hiếm hoi cho các ion đồng electron và thành một acid. Thêm nhiều vòng mở ra, vì những vòng đã mở bị lấy đi. Một loại đường đã khoá thì không có gì để cho.
+Một phép thử đường đã cũ, vẽ thành ý tưởng. Mạch hở hiếm hoi nhường electron cho các ion đồng và thành một acid. Thêm nhiều vòng mở ra, vì những vòng đã mở bị lấy đi. Một loại đường đã khoá thì không có gì để cho.
 :::
 
 Nhưng trong 10 000 phân tử glucose chỉ có một phân tử hở. Làm sao phép thử tìm ra được tất cả? Đó là cùng một mẹo như với enzyme và dạng β. Vừa khi một mạch hở được dùng hết, một vòng khác mở ra. Một phần nhỏ không cản trở gì, nếu nó cứ được tạo ra mãi. Những loại đường qua được phép thử này gọi là *đường khử* (reducing sugar). Glucose, fructose, lactose và maltose là đường khử. Sucrose và trehalose thì không. Phép thử là một câu hỏi dành cho carbon 1: bạn còn giữ OH của mình không?
@@ -92,7 +92,7 @@ Sự thay đổi ánh sáng này là một trong những phép đo nổi tiếng
 
 Bây giờ ta trở lại giá bếp được rồi. Hai chiếc lọ chứa gần như cùng một thứ.
 
-Một nghiên cứu lớn trên 490 loại mật ong cho các số trung bình là 17,2% nước, 38,2% fructose, 31,3% glucose, 7,3% maltose và các chất họ hàng của nó, và chỉ 1,3% sucrose [@white1962]. Sucrose của hoa bị cắt gần đến hết. Vậy mật ong là siro của đường đã cắt, do ong làm ra. Nó có phải là một thứ khác với siro của thợ bánh không? Với ánh sáng và với carbon 1 thì không. Trong nó có thêm một ít thứ, như acid, chất thơm và dấu vết của enzyme, và vì thế nó có vị của đồng cỏ.
+Một nghiên cứu lớn trên 490 loại mật ong cho các số trung bình là 17,2% nước, 38,2% fructose, 31,3% glucose, 7,3% maltose và các chất họ hàng của nó, và chỉ 1,3% sucrose [@white1962]. Sucrose của hoa bị cắt gần đến hết. Vậy mật ong là si-rô của đường đã cắt, do ong làm ra. Nó có phải là một thứ khác với si-rô của thợ bánh không? Với ánh sáng và với carbon 1 thì không. Trong nó có thêm một ít thứ, như acid, chất thơm và dấu vết của enzyme, và vì thế nó có vị của đồng cỏ.
 
 ::: figure fig:sug-honey-turn {fig=o2-13-honey-jar-turn width=1 interactive=honey-jar-turn}
 Sucrose, và bên cạnh là glucose và fructose, hai nửa của nó. Hãy xoay chúng và tìm nguyên tử oxygen trước kia ở giữa. Bây giờ nó nằm trên nửa nào? Hình vẽ không nói cho bạn, vì nước đã mang đến một nguyên tử khác, và hai nguyên tử trông như nhau.
@@ -116,7 +116,7 @@ Mật ong lúc trước và lúc sau. Các phân tử glucose rời chất lỏn
 
 Các tác giả nói điều đó trong một câu: mật ong có tỉ số 1,7 trở xuống thường vẫn trong, còn mật ong có tỉ số 2,1 trở lên cứng lại nhanh [@white1962]. Mật ong trung bình có 1,82. Nó đứng ở giữa, và nó có thể làm bạn bất ngờ.
 
-Còn siro của thợ bánh? Một thứ siro thông dụng của đường đã cắt có khoảng 70% đường và 30% nước [@wikipediainvertsugar2026]. Một nửa số đường là glucose, nên tỉ số là 35 trên 30, tức 1,2. Con số ấy nằm rất xa về phía chắc chắn. Đường ăn *chưa* cắt thì không may như vậy. Nó là một chất, phân tử nào cũng khớp vào cùng một tinh thể, và siro đặc của nó sớm mọc tinh thể. Đó là điều thợ bánh đã biết từ lâu: siro có đường đã cắt thì khó kết tinh hơn và giữ cho bánh ẩm [@wikipediainvertsugar2026]. Một hỗn hợp khó trở thành tinh thể.
+Còn si-rô của thợ bánh? Một thứ si-rô thông dụng của đường đã cắt có khoảng 70% đường và 30% nước [@wikipediainvertsugar2026]. Một nửa số đường là glucose, nên tỉ số là 35 trên 30, tức 1,2. Con số ấy nằm rất xa về phía chắc chắn. Đường ăn *chưa* cắt thì không may như vậy. Nó là một chất, phân tử nào cũng khớp vào cùng một tinh thể, và si-rô đặc của nó sớm mọc tinh thể. Đó là điều thợ bánh đã biết từ lâu: si-rô có đường đã cắt thì khó kết tinh hơn và giữ cho bánh ẩm [@wikipediainvertsugar2026]. Một hỗn hợp khó trở thành tinh thể.
 
 Một lời cảnh báo phải đứng ở đây. Mật ong có thể mang những mầm vi khuẩn sinh ra chất độc trong ruột của em bé. Không cho trẻ dưới một tuổi ăn mật ong, dù chỉ nếm một chút [@nhshoney2026]. Với người lớn tuổi hơn, nó là thức ăn.
 

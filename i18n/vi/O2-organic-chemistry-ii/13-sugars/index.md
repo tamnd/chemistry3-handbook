@@ -7,12 +7,12 @@ reviewed_by: ""
 ---
 
 ::: figure fig:sug-opening {fig=o2-13-opening-two-jars width=1}
-Hai chiếc lọ trên cùng một giá bếp. Bên trái: mật ong đã trắng ra và cứng lại. Bên phải: siro làm bánh, nấu từ đường ăn đã cắt, và vẫn trong như ngày đầu. Cả hai đều là đường trong một ít nước.
+Hai chiếc lọ trên cùng một giá bếp. Bên trái: mật ong đã trắng ra và cứng lại. Bên phải: si-rô làm bánh, nấu từ đường ăn đã cắt, và vẫn trong như ngày đầu. Cả hai đều là đường trong một ít nước.
 :::
 
 Ở phía trong giá bếp có một chiếc lọ. Khi bạn mới mua, mật ong chảy từ thìa xuống thành một sợi vàng óng. Bây giờ chiếc thìa đứng được trong lọ. Mật ong nhạt màu và lổn nhổn hạt, nhưng nó không hỏng. Nó đã thành tinh thể trong lúc bạn không để ý.
 
-Bên cạnh là một chai siro mua ở tiệm bánh. Người ta làm nó từ đường ăn và nước, và nó còn cũ hơn lọ mật ong. Nó vẫn trong.
+Bên cạnh là một chai si-rô mua ở tiệm bánh. Người ta làm nó từ đường ăn và nước, và nó còn cũ hơn lọ mật ong. Nó vẫn trong.
 
 Vậy đây là hai chất lỏng ngọt và đặc. Một thứ cứng lại, thứ kia thì không. Bạn sẽ gặp lí do trong chương này, và đó không phải là lí do mà phần lớn mọi người đoán.
 

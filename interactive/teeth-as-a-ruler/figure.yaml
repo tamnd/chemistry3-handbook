@@ -1,0 +1,53 @@
+# P5, chapter 14. A ruler under the left side of the band of carbon monoxide. The reader chooses the distance of its marks. The still picture is figs/P5/p5-14-teeth-as-a-ruler.py.
+inputs:
+  - key: step
+    label: {en: "Distance of the marks, cm⁻¹", vi: "Khoảng cách các vạch, cm⁻¹"}
+    min: 3
+    max: 6
+    step: 0.05
+    start: 5
+readout:
+  - key: share
+    label: {en: "Marks that meet a tooth within 1 cm⁻¹", vi: "Vạch gặp một răng trong vòng 1 cm⁻¹"}
+    unit: "%"
+    digits: 0
+  - key: miss
+    label: {en: "A mark misses its tooth, in the mean, by", vi: "Trung bình một vạch lệch khỏi răng"}
+    unit: "cm⁻¹"
+    digits: 2
+  - key: turn
+    label: {en: "Half of the distance", vi: "Một nửa khoảng cách"}
+    unit: "cm⁻¹"
+    digits: 2
+say:
+  fits:
+    en: "Every mark meets a tooth. The match is not perfect, because the teeth get a little wider apart to the left. On the right side of the hole they are closer, and the mean of both sides is 3.8."
+    vi: "Vạch nào cũng gặp một răng. Chưa khớp hoàn toàn, vì về bên trái các răng xa nhau dần một chút. Ở bên phải khe trống chúng sát nhau hơn, và trung bình hai bên là 3,8."
+  narrow:
+    en: "The marks stand too close together. Some still meet a tooth, but that is chance: about half of them do so with any ruler."
+    vi: "Các vạch quá sát nhau. Vẫn có vạch gặp răng, nhưng đó là tình cờ: thước nào cũng được chừng một nửa."
+  wide:
+    en: "The marks run away from the teeth. Some still meet one, but that is chance: about half of them do so with any ruler."
+    vi: "Các vạch chạy xa dần khỏi các răng. Vẫn có vạch gặp răng, nhưng đó là tình cờ: thước nào cũng được chừng một nửa."
+# From a second program in Python.
+checks:
+  - in: {step: 3}
+    out: {share: 52.380952380952, miss: 1.013648594286, turn: 1.5, say: narrow}
+  - in: {step: 3.5}
+    out: {share: 44.444444444444, miss: 1.022242382222, turn: 1.75, say: narrow}
+  - in: {step: 3.95}
+    out: {share: 68.75, miss: 0.65040927, turn: 1.975, say: narrow}
+  - in: {step: 4.05}
+    out: {share: 100.0, miss: 0.37790592, turn: 2.025, say: fits}
+  - in: {step: 4.1}
+    out: {share: 100.0, miss: 0.5164937, turn: 2.05, say: fits}
+  - in: {step: 4.15}
+    out: {share: 50.0, miss: 0.8702744, turn: 2.075, say: wide}
+  - in: {step: 4.2}
+    out: {share: 26.666666666667, miss: 1.239609653333, turn: 2.1, say: wide}
+  - in: {step: 4.3}
+    out: {share: 20.0, miss: 1.340864053333, turn: 2.15, say: wide}
+  - in: {step: 5}
+    out: {share: 38.461538461538, miss: 1.064625513846, turn: 2.5, say: wide}
+  - in: {step: 6}
+    out: {share: 54.545454545455, miss: 1.016931010909, turn: 3.0, say: wide}

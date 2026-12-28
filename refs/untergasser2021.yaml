@@ -1,0 +1,13 @@
+key: untergasser2021
+type: article
+authors: ["Andreas Untergasser", "Jan M. Ruijter", "Vladimir Benes", "Maurice J. B. van den Hoff"]
+title: "Web-based LinRegPCR: application for the visualization and analysis of (RT)-qPCR amplification and melting data"
+journal: "BMC Bioinformatics"
+volume: "22"
+year: 2021
+pages: "398"
+doi: 10.1186/s12859-021-04306-1
+open: true
+note: "Read in parts. CC BY 4.0."
+uses:
+  B3/12: "The yield from the straight piece of each single curve."

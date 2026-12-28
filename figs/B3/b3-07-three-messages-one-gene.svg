@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-07-three-messages-one-gene from figs/B3/b3-07-three-messages-one-gene.py, function three_messages_one_gene; fig:rnp-three-messages -->
-<metadata id="m3-figure">{"name": "b3-07-three-messages-one-gene", "source": "figs/B3/b3-07-three-messages-one-gene.py", "function": "three_messages_one_gene", "labels": ["fig:rnp-three-messages"], "sha256": "2d95fbb676445993b418f65ade1fd1203edfa4f924501eadba109af42341e46e", "kind": "drawing", "alt": "Three messages along the same line. INS-201 and INS-202 have three boxes each with two thin lines between them, and the first box of INS-201 is longer. INS-203 has two boxes, for its first one goes on through intron 1. The dark part is the same in all three."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-three-messages-one-gene", "source": "figs/B3/b3-07-three-messages-one-gene.py", "function": "three_messages_one_gene", "labels": ["fig:rnp-three-messages"], "sha256": "838a0a34f0741fb1f9941ca85f18bd84eb3dddc0a494955c46fbc91ad656aa2f", "kind": "drawing", "alt": "Three messages along the same line. INS-201 and INS-202 have three boxes each with two thin lines between them, and the first box of INS-201 is longer. INS-203 has two boxes, for its first one goes on through intron 1. The dark part is the same in all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

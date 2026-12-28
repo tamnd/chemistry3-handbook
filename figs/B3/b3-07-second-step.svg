@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="234.07pt" viewBox="0 0 373.2 234.07">
 <!-- figure b3-07-second-step from figs/B3/b3-07-second-step.py, function second_step; fig:rnp-second-step -->
-<metadata id="m3-figure">{"name": "b3-07-second-step", "source": "figs/B3/b3-07-second-step.py", "function": "second_step", "labels": ["fig:rnp-second-step"], "sha256": "b9addaef5c57d9823f03a9c752b801052091496c69977664fee3c610ec00990c", "kind": "mechanism", "alt": "Two panels. On the left the phosphorus atom at the second border holds the last letter of the intron and the first letter of exon 2. An arrow goes from the oxygen at 3 prime of exon 1 to phosphorus, and a second one from the bond to the oxygen of the intron. On the right the phosphate joins exon 1 and exon 2, and the intron has a free OH group."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-second-step", "source": "figs/B3/b3-07-second-step.py", "function": "second_step", "labels": ["fig:rnp-second-step"], "sha256": "079d6a81db5f2373782eed78c084aac5236b6a0bfb1e22101280b5300370d739", "kind": "mechanism", "alt": "Two panels. On the left the phosphorus atom at the second border holds the last letter of the intron and the first letter of exon 2. An arrow goes from the oxygen at 3 prime of exon 1 to phosphorus, and a second one from the bond to the oxygen of the intron. On the right the phosphate joins exon 1 and exon 2, and the intron has a free OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

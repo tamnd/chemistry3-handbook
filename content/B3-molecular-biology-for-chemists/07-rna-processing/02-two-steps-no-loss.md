@@ -97,4 +97,4 @@ Two magnesium ions at a phosphate. On the left a chain grows by one letter, as i
 
 Compare the two halves of @fig:rnp-two-ions. A free 3′-OH group attacks a phosphorus atom, on the left and on the right. On the left two phosphates leave as one piece, and on the right the end of the intron leaves. The two ions stand at the same places. It is one piece of chemistry with two uses.
 
-When crystals of an intron came, the ions could be looked for. In the entry 4R0D of the Protein Data Bank two of them stand at the seam, and we measured 3.7 Å between them [@pdb4r0d]. At a resolution of 3.68 Å one should not trust the last digit. But the guess of 1993 was 3.9 Å.
+When crystals of an intron came, the ions could be looked for. In the entry 4R0D of the Protein Data Bank two of them stand at the seam, and we measured 3.6 Å between them [@pdb4r0d]. At a resolution of 3.68 Å one should not trust the last digit. But the guess of 1993 was 3.9 Å.
