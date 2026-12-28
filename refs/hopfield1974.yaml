@@ -1,0 +1,13 @@
+key: hopfield1974
+type: article
+authors: ["J. J. Hopfield"]
+title: "Kinetic proofreading: a new mechanism for reducing errors in biosynthetic processes requiring high specificity"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "71"
+year: 1974
+pages: "4135-4139"
+doi: 10.1073/pnas.71.10.4135
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "One difference used twice, with a paid step between."

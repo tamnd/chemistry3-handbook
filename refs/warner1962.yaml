@@ -1,0 +1,13 @@
+key: warner1962
+type: article
+authors: ["J. R. Warner", "A. Rich", "C. E. Hall"]
+title: "Electron microscope studies of ribosomal clusters synthesizing hemoglobin"
+journal: "Science"
+volume: "138"
+year: 1962
+pages: "1399-1403"
+doi: 10.1126/science.138.3548.1399
+open: false
+note: "Known by its title and from other pages; the paper was not read."
+uses:
+  B3/09: "Many ribosomes on one message."
