@@ -63,5 +63,5 @@ Answer them with the book closed, a day from now. If one does not come, go to th
 2. A surface is half full at 1 bar. How full is it at 2 bar, and why not more? (@sec:sts-half)
 3. Which four sentences are in the law of Langmuir? (@sec:sts-four)
 4. How can a line with $R^2 = 0.97$ be wrong, and how do you find out? (@sec:sts-three-witnesses)
-5. Which three numbers do you need for the heat of a seat at one uptake, as a minimum of measurements? (@sec:sts-same-amount)
+5. Which four numbers do you need, as a minimum, for the heat of a seat at one uptake? (@sec:sts-same-amount)
 6. A weakly held gas has a high pressure, and a strongly held one has a low pressure. Who wins? (@sec:sts-one-line-more)
