@@ -34,7 +34,7 @@ Các khoảng này do chúng tôi tự chọn. Con số năng lượng là trung
 
 1. Gieo ba con xúc xắc. Đọc A, B và C từ bảng.
 2. Tính khối lượng ATP theo kilôgam: $m = 0{,}507 \times 1000\,A \times B / C$. Số 0,507 là khối lượng của một mol, tính bằng kilôgam.
-3. Ghi lại thành số nguyên. Đánh một dấu chéo ở số ấy trên một đường thẳng từ 15 đến 65.
+3. Ghi lại thành số nguyên. Đánh một dấu chéo ở số ấy trên một trục số từ 15 đến 65.
 4. Làm như thế 20 lần.
 5. Tìm khoảng nhỏ nhất chứa *một nửa* số dấu chéo của bạn. Rồi tìm khoảng chứa *tất cả*.
 
