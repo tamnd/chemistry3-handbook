@@ -21,7 +21,7 @@ reviewed_by: ""
 ::: answer chk:jab-two-ways-out
 1. $3/4$ cho sự phát sáng và $1/4$ cho lối hẹp.
 2. Lối hẹp có $k = 1/12\ \mathrm{ns^{-1}}$, còn lối rộng gấp ba lần thế. Tổng là $4/12\ \mathrm{ns^{-1}}$, vậy $\tau$ = 3 ns.
-3. Không, trong khoảnh khắc đầu tiên, số phân tử đi theo lối ấy mỗi giây vẫn bằng trước, vì cơ hội của nó không thay đổi. Nhưng trạng thái trống sớm hơn. Phần của lối hẹp giảm xuống $1/7$.
+3. Không, trong khoảnh khắc đầu tiên, số phân tử đi theo lối ấy mỗi giây vẫn bằng trước, vì xác suất của nó không thay đổi. Nhưng trạng thái trống sớm hơn. Phần của lối hẹp giảm xuống $1/7$.
 :::
 
 ::: answer chk:jab-which-dye
@@ -57,13 +57,13 @@ Tổng các hằng số tốc độ là $5{,}0 \times 10^{8}\ \mathrm{s^{-1}}$, 
 :::
 
 ::: answer exr:jab-read-a-lifetime
-3,5 ns. Chu kì bán huỷ là 2,4 ns. Mức một phần mười đạt đến ở 8,1 ns.
+3,5 ns. Chu kì bán huỷ là 2,4 ns. Đường cong xuống đến một phần mười ở 8,1 ns.
 :::
 
 ::: solution exr:jab-read-a-lifetime
 Hãy đi từ 1000 xuống $1000/\mathrm{e} = 368$. Đường cong ở đó lúc 3,5 ns. Thêm một chỗ thứ hai thì chắc hơn: ở 7,0 ns, nó phải ở $1000/\mathrm{e}^2 = 135$, và đúng là thế.
 
-Một nửa của 1000 đạt đến ở 2,4 ns. Điều này khớp, vì $0{,}693 \times 3{,}5\ \mathrm{ns} = 2{,}4$ ns.
+Đường cong xuống đến một nửa của 1000 ở 2,4 ns. Điều này khớp, vì $0{,}693 \times 3{,}5\ \mathrm{ns} = 2{,}4$ ns.
 
 Trên thang luỹ thừa của mười, đường cong là một đường thẳng. Nó cắt mức một phần mười ở $2{,}303 \times 3{,}5\ \mathrm{ns} = 8{,}1$ ns.
 :::
@@ -75,11 +75,11 @@ Khoảng 6700. Khoảng 6,9 thời gian sống. Khoảng 13,8 thời gian sống
 ::: solution exr:jab-five-lifetimes
 $\mathrm{e}^{-5} = 0{,}0067$, vậy trong một triệu còn lại khoảng 6700. Một nghìn trong một triệu là một phần nghìn, và $\ln 1000 = 6{,}9$. Một trong một triệu: $\ln 10^{6} = 13{,}8$.
 
-"Trung bình một" không nói rằng có đúng một phân tử ở đó. Có thể là không phân tử nào, hoặc hai. Với từng phân tử riêng lẻ thì chỉ còn các cơ hội.
+"Trung bình một" không nói rằng có đúng một phân tử ở đó. Có thể là không phân tử nào, hoặc hai. Với từng phân tử riêng lẻ thì ta chỉ nói được bằng xác suất.
 :::
 
 ::: answer exr:jab-who-loses-more
-mVenus mất trong bóng tối nhanh gấp 7,6 lần. Thế mà nó vẫn sáng gấp 2,4 lần.
+mVenus mất năng lượng theo lối tối nhanh gấp 7,6 lần. Thế mà nó vẫn sáng gấp 2,4 lần.
 :::
 
 ::: solution exr:jab-who-loses-more
@@ -152,7 +152,7 @@ Mười triệu. Khoảng 90 phần trăm. Khoảng một giây hoặc vài giâ
 
 2. $\mathrm{e}^{-0{,}2/2} = 0{,}90$.
 
-3. Sai số 0,2 s là một phần mười của 2 s. Vậy ít nhất phải là một thời gian sống vài giây. Nếu tay bạn luôn muộn cùng một khoảng thời gian thì sai số nhỏ hơn, vì bạn muộn cả lúc bắt đầu lẫn lúc kết thúc. Khi ấy *độ tản mát* của sự muộn mới đáng kể, và có thể đo được cả một giây.
+3. Sai số 0,2 s là một phần mười của 2 s. Vậy ít nhất phải là một thời gian sống vài giây. Nếu tay bạn luôn muộn cùng một khoảng thời gian thì sai số nhỏ hơn, vì bạn muộn cả lúc bắt đầu lẫn lúc kết thúc. Khi ấy *độ phân tán* của sự muộn mới đáng kể, và có thể đo được cả một giây.
 :::
 
 ::: answer exr:jab-glows-longer
@@ -182,7 +182,7 @@ Sau 10 ns, chất màu nhanh đã tắt hẳn. Với chất chậm, hai điểm 
 
 2. Từ 10 ns quay về 0: $27{,}1 \times \mathrm{e}^{10/5} = 200$.
 
-3. Phần chậm là $200\,\mathrm{e}^{-t/5}$: 164 ở 1 ns, 134 ở 2 ns và 110 ở 3 ns. Còn lại $458 - 164 = 294$, rồi 108, rồi 40. Lúc đầu là 800. Từ 800 xuống 294 là một hệ số 2,72 trong 1 ns, vậy thời gian sống ngắn là 1,0 ns. Các bước sau nói như thế.
+3. Phần chậm là $200\,\mathrm{e}^{-t/5}$: 164 ở 1 ns, 134 ở 2 ns và 110 ở 3 ns. Còn lại $458 - 164 = 294$, rồi 108, rồi 40. Lúc đầu là 800. Từ 800 xuống 294 là một hệ số 2,72 trong 1 ns, vậy thời gian sống ngắn là 1,0 ns. Các bước sau cũng cho như thế.
 
 4. Số photon là độ cao lúc đầu nhân với thời gian sống. Đó là $800 \times 1{,}0 = 800$ so với $200 \times 5{,}0 = 1000$. Chất màu chậm đã gửi đi $1000/1800 = 0{,}56$ số photon, dù trong hình nó trông nhỏ.
 :::
@@ -198,7 +198,7 @@ Hãy nhìn đầu xa của bản ghi trước. Ở đó còn lại gì khi chấ
 ::: solution exr:jab-dark-counts
 1. Ở 40 ns, bản ghi đứng ở 20,0 và không giảm nữa. Đó là các số đếm tối.
 
-2. $8\ \mathrm{ns}/\ln(69{,}8/26{,}7) = 8{,}3$ ns, dài quá hai lần.
+2. $8\ \mathrm{ns}/\ln(69{,}8/26{,}7) = 8{,}3$ ns, dài gấp hai lần.
 
 3. Bỏ 20 đi, các số đếm là 1000; 368; 135; 49,8; 18,3; 6,7 và 2,5. Từ 0 đến 12 ns: $12\ \mathrm{ns}/\ln(1000/49{,}8) = 4{,}0$ ns. Mọi cặp điểm cạnh nhau đều cho như thế.
 
@@ -206,7 +206,7 @@ Hãy nhìn đầu xa của bản ghi trước. Ở đó còn lại gì khi chấ
 :::
 
 ::: hint exr:jab-chain
-Hãy viết một phương trình cho mỗi trạng thái, như ở @sec:ste-read-a-row. Với câu 2, bạn không cần giải gì. Hãy đặt công thức vào phương trình và xem hai vế có bằng nhau không. Với cực đại, hãy cho tốc độ của S₁ bằng 0.
+Hãy viết một phương trình cho mỗi trạng thái, như ở @sec:ste-read-a-row. Với câu 2, bạn không cần giải gì. Hãy đặt công thức vào phương trình và xem hai vế có bằng nhau không. Với cực đại, hãy cho tốc độ thay đổi của S₁ bằng 0.
 :::
 
 ::: answer exr:jab-chain
@@ -246,7 +246,7 @@ Hãy đếm từ 0 đến 2 ns và từ 2 đến 4 ns: mỗi phân tử còn b�
 :::
 
 ::: hint exr:jab-one-percent
-Độ tản mát của một số đếm $N$ là phần $1/\sqrt{N}$.
+Độ phân tán của một số đếm $N$, so với chính số đếm ấy, là $1/\sqrt{N}$.
 :::
 
 ::: answer exr:jab-one-percent
@@ -260,5 +260,5 @@ Hãy đếm từ 0 đến 2 ns và từ 2 đến 4 ns: mỗi phân tử còn b�
 
 3. $128 \times 128 = 16\,384$ điểm cần 16 384 s, tức 4,6 giờ. Một tế bào sống sẽ không đứng yên lâu đến thế.
 
-4. Laser chớp nhiều gấp 80 lần. $16\,384/80 = 205$ s. Nhưng bây giờ cứ mỗi 12,5 ns lại có một ánh chớp. Một thời gian sống từ mười nanô giây trở lên không vừa vào khoảng giữa hai ánh chớp, và sự phát sáng của quinine sẽ tràn từ ánh chớp này sang ánh chớp kia. *Ánh chớp dày mua được tốc độ và bán đi những thời gian sống dài.*
+4. Laser chớp nhiều gấp 80 lần. $16\,384/80 = 205$ s. Nhưng bây giờ cứ mỗi 12,5 ns lại có một ánh chớp. Một thời gian sống từ mười nanô giây trở lên không vừa vào khoảng giữa hai ánh chớp, và sự phát sáng của quinine sẽ tràn từ ánh chớp này sang ánh chớp kia. *Ánh chớp dày cho ta tốc độ, nhưng lấy mất những thời gian sống dài.*
 :::

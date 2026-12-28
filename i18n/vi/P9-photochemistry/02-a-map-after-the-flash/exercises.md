@@ -40,8 +40,8 @@ Ba sự phát sáng sau một ánh chớp. A thuộc về @exr:jab-read-a-lifeti
 ::: exercise exr:jab-who-loses-more {level=1 kind=data}
 **Vàng với xanh ngọc.** mVenus có $\Phi_\mathrm{f}$ = 0,64, $\tau$ = 2,7 ns và $\varepsilon$ = 104 000 L/(mol cm). mTurquoise2 có 0,93; 4,0 ns và 30 000 L/(mol cm) [@fpbasemvenus2026; @fpbasemturquoise2026].
 
-1. Protein nào mất nhiều hơn trong bóng tối, và nhiều gấp mấy lần?
-2. Dưới một ngọn đèn yếu có màu hợp nhất với nó, một protein sáng đến đâu là tuỳ theo $\varepsilon\,\Phi_\mathrm{f}$. Protein nào sáng hơn, và gấp mấy lần?
+1. Protein nào mất năng lượng theo lối tối nhanh hơn, và nhanh gấp mấy lần?
+2. Dưới một ngọn đèn yếu có màu hợp nhất với nó, độ sáng của một protein tỉ lệ với $\varepsilon\,\Phi_\mathrm{f}$. Protein nào sáng hơn, và gấp mấy lần?
 3. Hãy gói các câu trả lời của 1 và 2 vào một câu mà một nhà sinh học dùng được.
 :::
 
@@ -87,7 +87,7 @@ Cho @exr:jab-map-to-streams. Các mũi tên dày 2, 1 và 1 đơn vị.
 **Đồng hồ của bàn tay.** Bạn bấm nút của một đồng hồ bấm giờ khi thấy một ánh sáng tắt đi. Tay bạn muộn khoảng 0,2 s.
 
 1. 0,2 s là bao nhiêu thời gian sống của quinine?
-2. Với một ánh lưu quang có thời gian sống 2 s, sau 0,2 s còn lại phần nào?
+2. Với một ánh lưu quang có thời gian sống 2 s, sau 0,2 s phần còn lại là bao nhiêu?
 3. Thời gian sống ngắn nhất mà bạn đo được bằng tay với sai số chừng một phần mười là bao nhiêu? Hãy cho một luỹ thừa của mười và lí do của bạn.
 :::
 
@@ -142,7 +142,7 @@ $$ \frac{N_1}{N_0} = \frac{k_2}{k_2 - k_1}\left(\mathrm{e}^{-k_1t} - \mathrm{e}^
 
 1. Hãy chứng tỏ rằng tỉ số giữa số đếm thứ hai và số đếm thứ nhất là $\mathrm{e}^{-2\,\mathrm{ns}/\tau}$, và tính nó cho cả hai protein.
 2. Điểm P cho 800 và 370 số đếm, điểm Q cho 2000 và 270. Protein nào nằm ở đâu?
-3. Điểm Q sáng hơn. Điều đó có làm phiền câu trả lời của bạn không? Hãy nói vì sao ở đây một bức ảnh thời gian sống an toàn hơn một bức ảnh độ sáng.
+3. Điểm Q sáng hơn. Điều đó có làm câu trả lời của bạn lung lay không? Hãy nói vì sao ở đây một bức ảnh thời gian sống an toàn hơn một bức ảnh độ sáng.
 4. Điểm R cho 1000 và 300. Hãy nêu hai cách giải thích.
 :::
 
