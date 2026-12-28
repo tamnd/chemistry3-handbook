@@ -21,7 +21,7 @@ Methane, steam and a little oxygen come in at the top (@fig:rfm-fire-inside). A 
 How much oxygen does it take? Let $x$ mol of oxygen come with one mole of methane. Burning takes two oxygen for each methane,
 $$ \ce{CH4 + 2 O2 -> CO2 + 2 H2O} , \qquad \Delta H^\circ = \qty{-802.3}{kJ/mol} , $$ {#eq:rfm-burning}
 so $x/2$ mol of methane burns, and $1 - x/2$ mol is left for the steam. The heat that goes into the gas is
-$$ q(x) = 206.1 \left(1 - \frac{x}{2}\right) - 802.3 \cdot \frac{x}{2} \quad \text{in kJ} . $$ {#eq:rfm-sum}
+$$ q(x) = \qty{206.1}{} \left(1 - \frac{x}{2}\right) - \qty{802.3}{} \cdot \frac{x}{2} \quad \text{in kJ} . $$ {#eq:rfm-sum}
 
 ::: figure fig:rfm-sum-of-two-heats {fig=t4-03-sum-of-two-heats width=1 interactive=rfm-sum-of-two-heats}
 The two heats and their sum, for one mole of methane. Where the sum crosses zero, no fire is needed outside. In the moving version you set the oxygen and see what comes out.
@@ -56,7 +56,7 @@ A gas for ammonia. First the tubes, then a fire inside, and it burns with air. T
 So the plant puts two reactors in a row (@fig:rfm-air-brings-nitrogen). In the tubes most of the methane reacts. Then air comes in. Its oxygen burns away and gives heat for the rest of the methane. Its nitrogen passes through and is already the partner for Chapter 4 [@schueth2026].
 
 How much air? Now the *nitrogen* decides. Air has 3.73 nitrogen for each oxygen (with 78.1 and 20.9 percent). If $x$ mol of oxygen come in, there are $3.73\,x$ mol of nitrogen and $4 - 2x$ mol of hydrogen, and the ratio must be 3:
-$$ 4 - 2x = 3 \times 3.73\,x , \qquad x = \frac{4}{13.2} = 0.30 . $$
+$$ 4 - 2x = 3 \times \qty{3.73}{}\,x , \qquad x = \frac{4}{\qty{13.2}{}} = \qty{0.30}{} . $$
 With it come 1.13 mol of nitrogen, and 3.40 mol of hydrogen are left.
 
 That is less oxygen than the 0.41 of the example. So the air cannot pay for all the heat, and the tubes in front of it have to do the rest. This is why such a plant has both.
