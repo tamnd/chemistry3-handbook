@@ -63,7 +63,7 @@ Look at the three steps in @fig:stl-from-time and ask what goes in.
 
 *The viscosity and the temperature.* An error of one degree makes about 2 percent in the size, because the viscosity of water changes so fast [@wishard2019].
 
-*One grain alone.* The law of the dance holds for a ball that is far from others. In a crowd the grains get in each other's way.
+*One grain by itself.* The law of the dance holds for a ball that is far from others. In a crowd the grains get in each other's way.
 
 *A ball.* The flicker measures how a piece *dances*. If a rod dances like a ball of 80 nm, the instrument writes 80 nm. And a grain with a coat of molecules or water on it is as large as with its coat. This size has its own name, the *hydrodynamic diameter*.
 

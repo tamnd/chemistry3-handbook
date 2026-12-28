@@ -3,10 +3,10 @@ title: Small Things Fall Slowly
 ---
 
 ::: figure fig:stl-opening {fig=p8-10-opening-ruby width=1}
-A bottle of ruby water, and a beam of light through it. The gold in it is as heavy as the coin on the table. Our drawing after a description; the shape of the bottle is ours.
+A bottle of ruby water, and a beam of light through it. The gold in it is nineteen times as dense as the water. Our drawing after a description; the shape of the bottle is ours.
 :::
 
-In 1856 Michael Faraday had bottles with a red liquid in his laboratory in London. The red came from gold. No drop of dye was in it, only water and very little metal, in pieces too small for his best microscope. He held that the gold was not dissolved but only *spread* in the water [@faraday1857].
+In 1856 Michael Faraday had bottles with a red liquid in his laboratory in London. The red came from gold. No drop of dye was in it, only water and a trace of metal, in pieces too small for his best microscope. He held that the gold was not dissolved but only *spread* in the water [@faraday1857].
 
 Gold is nineteen times as heavy as water. A gold ring that falls into a lake is gone in a second. Faraday saw something go down in his bottles as well: a part of the gold lay on the floor after a day or two. But a part stayed up. After six or eight months it was still there [@faraday1857].
 

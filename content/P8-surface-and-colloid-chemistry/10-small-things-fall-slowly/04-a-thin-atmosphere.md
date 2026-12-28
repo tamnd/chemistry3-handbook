@@ -51,6 +51,10 @@ $$ n(z) = n(0)\,\mathrm{e}^{-z/l_\mathrm{g}} . $$ {#eq:stl-height}
 
 Each step of $l_\mathrm{g}$ divides the crowd by 2.72, and each step of $l_\mathrm{g}\ln 2 = 0.69\,l_\mathrm{g}$ halves it. The law does not say where a grain *is*. It says where the crowd is. A single grain goes all the way up and down, now and then.
 
+::: figure fig:stl-three-views {fig=p8-10-three-views-colloid width=1}
+One glass in three views: what you see, what the grains do, and what the symbols say.
+:::
+
 You can find the same law without the word energy. A crowd that is dense below spreads upward by its dance, and at the same time each grain falls. In the steady state the two flows cancel at each height. Perrin told it in this way in Stockholm [@perrin1926], and you will do it in @exr:stl-two-flows.
 
 ## Perrin's ladder once more {#sec:stl-perrins-ladder}
@@ -85,7 +89,7 @@ The law holds for few grains. At the bottom of a glass they are not few. There a
 Hard balls in a tall box, from the open data of a simulation [@macdowellnoya2026]. The weight is such that $l_\mathrm{g}$ is one diameter. The dots are means over one diameter, and the line is the simple law, drawn through the thin top. Simulated.
 :::
 
-In @fig:stl-crowded-bottom the thin top follows the law. Further down the balls are packed, and going deeper makes the crowd hardly any denser. The lowest balls even stand in rows and form a crystal. You will read $l_\mathrm{g}$ from this figure in @lab:stl-crowded-bottom.
+In @fig:stl-crowded-bottom the thin top follows the law. Further down the balls are packed, and going deeper makes the crowd hardly any denser. The lowest balls even stand in rows and form a crystal. You will read $l_\mathrm{g}$ from such numbers in @lab:stl-crowded-bottom.
 
 ## Back to the bottle {#sec:stl-back-to-the-bottle}
 
