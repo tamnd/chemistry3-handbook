@@ -29,7 +29,7 @@ Trong một thời gian dài, các nhà hoá học đi tìm *cái* bước đị
 
 ## Các cuốn khác
 
-Nhiều cuốn sách gọi bước 3 là *committed step* (bước đã quyết) hoặc *rate-limiting step* (bước giới hạn tốc độ) của sự đường phân. Cái tên thứ nhất nói về lối đi: sau bước này, đường gần như không còn lối nào khác. Cái tên thứ hai chính là ý của @mis:trf-slowest-step. Trong phần lớn các cuốn sách, $C_i$ của chúng ta có thêm một chữ nữa, $C^J_i$, chỉ thông lượng đang nói đến. Vài cuốn viết *chu trình cơ chất* (substrate cycle) thay cho chu trình vô ích.
+Nhiều cuốn sách gọi bước 3 là *committed step* (bước đã quyết) hoặc *rate-limiting step* (bước giới hạn tốc độ) của sự đường phân. Cái tên thứ nhất nói về lối đi: sau bước này, phân tử đường gần như không còn lối nào khác. Cái tên thứ hai chính là ý của @mis:trf-slowest-step. Trong phần lớn các cuốn sách, $C_i$ của chúng ta có thêm một chữ nữa, $C^J_i$, chỉ thông lượng đang nói đến. Vài cuốn viết *chu trình cơ chất* (substrate cycle) thay cho chu trình vô ích.
 
 ## Chương này dẫn đến đâu
 

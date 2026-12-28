@@ -61,5 +61,5 @@ Cả chương trong ba bức hình: một bước cách chỗ nghỉ bao xa, m�
 2. Hai bước có cùng một $Q$. Một bước ở gần chỗ nghỉ, và bước kia ở xa. Sao lại thế được?
 3. Hãy giải thích vì sao tế bào nghe AMP mà không chỉ nghe ATP.
 4. Con đường đi lên đi vòng qua ba chỗ nào, và ở đó người ta làm gì?
-5. Cả hai con đường của gan có $\Delta G$ âm. Vì sao đường không chạy vòng tròn?
+5. Cả hai con đường của gan có $\Delta G$ âm. Vì sao các phân tử đường không chạy vòng tròn?
 6. Có người làm cho lượng của một enzyme gấp đôi, và thông lượng tăng một phần mười. Bạn nói gì về các enzyme khác?

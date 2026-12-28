@@ -12,7 +12,7 @@ Một ngọn đồi có hai con đường. Glucose ở trên đỉnh và pyruvat
 
 Gan của bạn cắt được đường thành pyruvate, và nó cũng dựng được đường từ pyruvate. Nó có enzyme cho cả hai con đường, trong cùng những tế bào nhỏ ấy.
 
-Con đường đi xuống làm ra một ít ATP. Con đường đi lên tốn nhiều ATP hơn số mà đường xuống làm ra. Nếu cả hai cùng mở một lúc, đường sẽ chạy xuống rồi chạy lên theo vòng tròn. Chẳng có gì thay đổi ngoài kho ATP, và tế bào nóng lên mà không được gì.
+Con đường đi xuống làm ra một ít ATP. Con đường đi lên tốn nhiều ATP hơn số mà đường xuống làm ra. Nếu cả hai cùng mở một lúc, các phân tử đường sẽ chạy xuống rồi chạy lên theo vòng tròn. Chẳng có gì thay đổi ngoài kho ATP, và tế bào nóng lên mà không được gì.
 
 Vậy khi con đường này mở thì con đường kia phải đóng. Ai chặn một trong hai? Tế bào không có con mắt nào nhìn thấy kho, và không có bàn tay nào vặn van. Nó chỉ có những phân tử gặp những phân tử khác.
 
