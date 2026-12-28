@@ -3,12 +3,12 @@
 chbFigure("seven-boxes", (function () {
   var S = chbSpace, W = 440, H = 290, D = Math.PI / 180, RED = "#BE123C";
   var KINDS = [
-    { say: "tric", en: "triclinic", vi: "ba nghiêng", cell: [430, 350, 500, 80, 72, 68], free: 6, axes: [] },
-    { say: "mono", en: "monoclinic", vi: "một nghiêng", cell: [450, 480, 340, 90, 112, 90], up: "b", free: 4, axes: [[[0.5, 0, 0.5], [0.5, 1, 0.5], 2]] },
+    { say: "tric", en: "triclinic", vi: "tam tà", cell: [430, 350, 500, 80, 72, 68], free: 6, axes: [] },
+    { say: "mono", en: "monoclinic", vi: "đơn tà", cell: [450, 480, 340, 90, 112, 90], up: "b", free: 4, axes: [[[0.5, 0, 0.5], [0.5, 1, 0.5], 2]] },
     { say: "orth", en: "orthorhombic", vi: "trực thoi", cell: [330, 440, 520, 90, 90, 90], free: 3, axes: [[[0.5, 0.5, 0], [0.5, 0.5, 1], 2], [[0, 0.5, 0.5], [1, 0.5, 0.5], 2], [[0.5, 0, 0.5], [0.5, 1, 0.5], 2]] },
-    { say: "tetr", en: "tetragonal", vi: "bốn phương", cell: [370, 370, 520, 90, 90, 90], free: 2, axes: [[[0.5, 0.5, 0], [0.5, 0.5, 1], 4]] },
-    { say: "trig", en: "trigonal", vi: "ba phương", cell: [400, 400, 480, 90, 90, 120], free: 2, axes: [[[0, 0, 0], [0, 0, 1], 3]] },
-    { say: "hexa", en: "hexagonal", vi: "sáu phương", cell: [400, 400, 480, 90, 90, 120], free: 2, axes: [[[0, 0, 0], [0, 0, 1], 6]] },
+    { say: "tetr", en: "tetragonal", vi: "tứ phương", cell: [370, 370, 520, 90, 90, 90], free: 2, axes: [[[0.5, 0.5, 0], [0.5, 0.5, 1], 4]] },
+    { say: "trig", en: "trigonal", vi: "tam phương", cell: [400, 400, 480, 90, 90, 120], free: 2, axes: [[[0, 0, 0], [0, 0, 1], 3]] },
+    { say: "hexa", en: "hexagonal", vi: "lục phương", cell: [400, 400, 480, 90, 90, 120], free: 2, axes: [[[0, 0, 0], [0, 0, 1], 6]] },
     { say: "cube", en: "cubic", vi: "lập phương", cell: [420, 420, 420, 90, 90, 90], free: 1, axes: [[[0, 0, 0], [1, 1, 1], 3], [[1, 0, 0], [0, 1, 1], 3], [[0, 1, 0], [1, 0, 1], 3], [[1, 1, 0], [0, 0, 1], 3]] },
   ];
   // x to the right, y up, z towards the reader. The edge c stands upright, or b in the monoclinic box.

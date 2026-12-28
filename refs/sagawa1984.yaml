@@ -1,0 +1,14 @@
+key: sagawa1984
+type: article
+authors: [M. Sagawa, S. Fujimura, N. Togawa, H. Yamamoto, Y. Matsuura]
+title: "New material for permanent magnets on a base of Nd and Fe"
+journal: Journal of Applied Physics
+volume: 55
+year: 1984
+pages: "2083-2087"
+doi: 10.1063/1.333572
+open: false
+note: "Only the abstract was read. A magnet with 15 atoms of neodymium, 8 of boron and 77 of iron in 100 has a remanence of 1.23 T, a coercivity of 960 kA/m and an energy product of 290 kJ/m3. The Curie temperature is 585 K."
+uses:
+  M3/08: "The four numbers of the first magnet with neodymium that was pressed from powder."
+  M3/99: "Magnets, Table F."

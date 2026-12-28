@@ -81,7 +81,7 @@ $$ q = \int_{-1}^{1}\mathrm{e}^{yc}\,\mathrm{d}c = \frac{\mathrm{e}^{y} - \mathr
 3. The mean of $c$ is the derivative of $\ln q$ with respect to $y$. That is @eq:ups-chain-space.
 :::
 
-The table has both chains. For a small pull the first column is $y$ and the second $y/3$. In space the pull acts along one of three directions, and the mean of $\cos^2\theta$ is one third.
+The table has both chains. For a small pull the first row is $y$ and the second $y/3$. In space the pull acts along one of three directions, and the mean of $\cos^2\theta$ is one third.
 
 | $fb/(kT)$ | 0.1 | 0.5 | 1 | 2 | 3 | 5 | 10 |
 | ------------------------- | --: | --: | --: | --: | --: | --: | --: |

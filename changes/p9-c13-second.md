@@ -1,0 +1,1 @@
+- Fixed: Volume P9, Chapter 13: the bath makes about a billion atoms of silver for each photon in the text and in both tables, the question before the chapter speaks of a redox pair, old plates saw a little green, the ruthenium complex is from 1981, and one picture that repeated another one is gone.

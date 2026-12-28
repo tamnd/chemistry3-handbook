@@ -1,0 +1,12 @@
+key: cfr201003
+type: web
+authors: ["United States Nuclear Regulatory Commission"]
+title: "10 CFR 20.1003, Definitions"
+publisher: "Legal Information Institute, Cornell Law School"
+year: 2026
+url: "https://www.law.cornell.edu/cfr/text/10/20.1003"
+accessed: 2026-12-28
+open: true
+note: "Read for one entry: the dose to the skin is taken at a depth of 0.007 cm. The year is the year of reading."
+uses:
+  P10/05: "The depth at which the law counts a dose to the skin."

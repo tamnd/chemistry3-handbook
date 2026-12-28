@@ -1,0 +1,53 @@
+# P8, chapter 12. Two grains among free coils: the reader moves the gap and the number of coils. The energy is that of eq:fom-depletion for
+# grains of radius 500 nm and coils of radius 10 nm at 25 °C. The still picture is p8-12-left-out-room in figs/P8/p8-12-coats.py.
+inputs:
+  - key: gap
+    label: {en: "Gap between the grains", vi: "Khe giữa hai hạt"}
+    unit: "nm"
+    min: 0
+    max: 40
+    step: 1
+    start: 30
+  - key: fill
+    label: {en: "Coils, 100 % is when they begin to touch", vi: "Lượng cuộn, 100 % là khi chúng bắt đầu chạm nhau"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+readout:
+  - key: energy
+    label: {en: "Energy of the two grains", vi: "Năng lượng của hai hạt"}
+    unit: "kT"
+    digits: 1
+say:
+  none:
+    en: "No coils, no pull. The grains do not feel one another."
+    vi: "Không có cuộn thì không có lực kéo. Hai hạt không cảm thấy nhau."
+  far:
+    en: "The rims do not overlap. Coils go in and out of the gap, and they push from all sides alike."
+    vi: "Hai vành chưa chồng lên nhau. Các cuộn ra vào khe, và chúng đẩy như nhau từ mọi phía."
+  weak:
+    en: "The rims overlap, and the coils win a little room. Heat still parts the grains with ease."
+    vi: "Hai vành chồng lên nhau, và các cuộn được thêm một ít chỗ. Nhiệt vẫn dễ dàng tách hai hạt ra."
+  strong:
+    en: "The rims overlap, and the coils win room. Heat seldom parts the grains now."
+    vi: "Hai vành chồng lên nhau, và các cuộn được thêm chỗ. Bây giờ nhiệt hiếm khi tách được hai hạt."
+# Computed again in Python from van 't Hoff's law and the volume of the lens. By hand: at full coils and gap 0 the text finds -75.
+checks:
+  - in: {gap: 0, fill: 100}
+    out: {energy: -75, say: strong}
+  - in: {gap: 5, fill: 100}
+    out: {energy: -42.1875, say: strong}
+  - in: {gap: 10, fill: 40}
+    out: {energy: -7.5, say: strong}
+  - in: {gap: 10, fill: 10}
+    out: {energy: -1.875, say: weak}
+  - in: {gap: 19, fill: 100}
+    out: {energy: -0.1875, say: weak}
+  - in: {gap: 20, fill: 100}
+    out: {energy: 0, say: far}
+  - in: {gap: 40, fill: 100}
+    out: {energy: 0, say: far}
+  - in: {gap: 0, fill: 0}
+    out: {energy: 0, say: none}

@@ -1,0 +1,47 @@
+# P9, chapter 9. Two streams between the two forms of a switch in light of one colour. The numbers are chosen: data/P9/switch-model/extract/switch.csv,
+# first colour. Coefficient times yield is 20000 x 0.15 = 3000 for the straight form and 1500 x 0.35 = 525 for the bent form.
+# The still picture is figs/P9/p9-09-mixtures.py, p9-09-two-streams-at-rest.
+inputs:
+  - key: bent
+    label: {en: "Share of the bent form, %", vi: "Phần của dạng cong, %"}
+    min: 0
+    max: 100
+    step: 0.1
+    start: 30
+readout:
+  - key: go
+    label: {en: "Out of the straight form", vi: "Rời dạng thẳng"}
+    unit: ""
+    digits: 0
+  - key: back
+    label: {en: "Out of the bent form", vi: "Rời dạng cong"}
+    unit: ""
+    digits: 0
+  - key: net
+    label: {en: "Difference", vi: "Hiệu số"}
+    unit: ""
+    digits: 0
+say:
+  more:
+    en: "More molecules go to the bent form than come back. The share of the bent form grows."
+    vi: "Số phân tử sang dạng cong nhiều hơn số trở lại. Phần của dạng cong tăng."
+  rest:
+    en: "Both arrows are equally wide. The mixture stays as it is, and the molecules go on turning."
+    vi: "Hai mũi tên rộng bằng nhau. Hỗn hợp giữ nguyên, còn các phân tử vẫn tiếp tục xoay."
+  less:
+    en: "More molecules come back than go out. The share of the bent form gets smaller."
+    vi: "Số phân tử trở lại nhiều hơn số đi. Phần của dạng cong giảm."
+# From 3000 x (100 - share) / 100 and 525 x share / 100, in Python. At rest the share is 3000 / 3525 = 85.1 %.
+checks:
+  - in: {bent: 0}
+    out: {go: 3000, back: 0, net: 3000, say: more}
+  - in: {bent: 30}
+    out: {go: 2100, back: 157.5, net: 1942.5, say: more}
+  - in: {bent: 50}
+    out: {go: 1500, back: 262.5, net: 1237.5, say: more}
+  - in: {bent: 85.1}
+    out: {go: 447, back: 446.775, net: 0.225, say: rest}
+  - in: {bent: 90}
+    out: {go: 300, back: 472.5, net: -172.5, say: less}
+  - in: {bent: 100}
+    out: {go: 0, back: 525, net: -525, say: less}

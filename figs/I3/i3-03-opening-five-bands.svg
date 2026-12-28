@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-03-opening-five-bands from figs/I3/i3-03-nickel.py, function opening; fig:cbo-opening -->
-<metadata id="m3-figure">{"name": "i3-03-opening-five-bands", "source": "figs/I3/i3-03-nickel.py", "function": "opening", "labels": ["fig:cbo-opening"], "sha256": "722be7c6317007563d969ae5864901f6bc6965d58f36c3ff13882032ff9832df", "kind": "graph", "alt": "A ruler of wavenumbers from 2250 to 1700. A grey mark at 2143 is free carbon monoxide. Five marks are octahedra with six carbon monoxide: the iron ion with charge 2+ at 2204, the manganese ion with 1+ at 2098, chromium without a charge at 2000, the vanadium ion with 1- at 1860 and the titanium ion with 2- at 1747."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-opening-five-bands", "source": "figs/I3/i3-03-nickel.py", "function": "opening", "labels": ["fig:cbo-opening"], "sha256": "0caaf8f3c301e018cbb3d4af6f576da0b927024691df0d07ea5da8d2a1e70a9e", "kind": "graph", "alt": "A ruler of wavenumbers from 2250 to 1700. A grey mark at 2143 is free carbon monoxide. Five marks are octahedra with six carbon monoxide: the iron ion with charge 2+ at 2204, the manganese ion with 1+ at 2098, chromium without a charge at 2000, the vanadium ion with 1- at 1860 and the titanium ion with 2- at 1747."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

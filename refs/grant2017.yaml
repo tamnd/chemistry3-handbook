@@ -1,0 +1,15 @@
+key: grant2017
+type: article
+authors: ["Eric J. Grant", "Alina Brenner", "Hiromi Sugiyama", "Ritsu Sakata", "Atsuko Sadakane", "Mai Utada", "Elizabeth K. Cahoon", "Caitlin M. Milder", "Midori Soda", "Harry M. Cullings", "Dale L. Preston", "Kiyohiko Mabuchi", "Kotaro Ozasa"]
+title: "Solid Cancer Incidence among the Life Span Study of Atomic Bomb Survivors: 1958-2009"
+journal: "Radiation Research"
+volume: "187"
+pages: "513-537"
+year: 2017
+doi: 10.1667/RR14492.1
+url: https://doi.org/10.1667/RR14492.1
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read."
+uses:
+  P10/06: "The number of people and of first cancers, the share that goes with the radiation, and the doubt about the form of the line."

@@ -1,7 +1,7 @@
 # B3, chapter 6. The first letters of the gene of insulin with the bubble of the RNA polymerase. The still picture is figs/B3/b3-06-walk-along-the-gene.py.
 inputs:
   - key: n
-    label: {en: "Letters in the message", vi: "Số chữ trong bản tin"}
+    label: {en: "Letters in the message", vi: "Số chữ trong lời nhắn"}
     min: 1
     max: 36
     step: 1
@@ -12,7 +12,7 @@ readout:
     unit: ""
     digits: 0
   - key: hold
-    label: {en: "Letters of the message still on the read strand", vi: "Số chữ của bản tin còn bám mạch được đọc"}
+    label: {en: "Letters of the message still on the read strand", vi: "Số chữ của lời nhắn còn bám mạch được đọc"}
     unit: ""
     digits: 0
   - key: open
@@ -25,7 +25,7 @@ say:
     vi: "Chữ đầu tiên chỉ ngồi vào chỗ. Không có mạch nào để tấn công nên nó giữ nguyên ba nhóm phosphate."
   short:
     en: "The message is short, and all of it still sits on the read strand. Open pairs before letter 1 are not drawn."
-    vi: "Bản tin còn ngắn, toàn bộ vẫn bám trên mạch được đọc. Các cặp mở trước chữ số 1 không được vẽ."
+    vi: "Lời nhắn còn ngắn, toàn bộ vẫn bám trên mạch được đọc. Các cặp mở trước chữ số 1 không được vẽ."
   walk:
     en: "One pair opens in front and one closes behind. The bubble moves, but it does not grow."
     vi: "Một cặp mở ra phía trước, một cặp khép lại phía sau. Bong bóng di chuyển chứ không to lên."

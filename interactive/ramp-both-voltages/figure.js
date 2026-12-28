@@ -59,10 +59,10 @@ chbFigure("ramp-both-voltages", (function () {
           }
         }
         out.push('<path fill="none" stroke-width="2.2"' + (ion[3] ? ' stroke-dasharray="' + ion[3] + '"' : "") + " " + ink("stroke", ion[2]) + ' d="M374 ' + (46 + 44 * i) + 'h26"/>');
-        out.push(text("num", 408, 50 + 44 * i, ion[1], "start"), text("lab", 374, 66 + 44 * i, m.ways[i].stays ? (vi ? "còn lại" : "stays") : (vi ? "bị mất" : "lost"), "start"));
+        out.push(text("num", 408, 50 + 44 * i, ion[1], "start"), text("lab", 374, 66 + 44 * i, m.ways[i].stays ? (vi ? "ở lại" : "stays") : (vi ? "bị mất" : "lost"), "start"));
       });
       for (n = 0; n <= SWINGS; n += 2) out.push(text("num", X(n), TOP[1] + HIGH + 15, String(n)));
-      out.push(text("lab", X0 + LONG / 2, TOP[1] + HIGH + 34, vi ? "số lần điện áp dao động" : "swings of the voltage"), text("lab", 374, 316, vi ? "mô hình" : "model", "start"));
+      out.push(text("lab", X0 + LONG / 2, TOP[1] + HIGH + 34, vi ? "số dao động của điện áp" : "swings of the voltage"), text("lab", 374, 316, vi ? "mô hình" : "model", "start"));
       return out.join("");
     },
   };

@@ -1,0 +1,16 @@
+key: bergmann2009
+type: article
+authors: [Olaf Bergmann, Ratan D. Bhardwaj, Samuel Bernard, Sofia Zdunek, Fanie Barnabe-Heider, Stuart Walsh, and others]
+title: "Evidence for cardiomyocyte renewal in humans"
+journal: "Science"
+volume: 324
+number: "5923"
+pages: "98-102"
+year: 2009
+doi: 10.1126/science.1164680
+url: https://europepmc.org/article/MED/19342590
+accessed: 2026-12-28
+open: true
+note: "The manuscript of the authors is free to read in Europe PMC. We read the summary only."
+uses:
+  P10/09: "The share of heart muscle cells that is replaced in a year at 25 and at 75, and in a life."

@@ -18,7 +18,7 @@ chbFigure("three-rulers", (function () {
       var k = v.t + ZERO, m = 1000 / k;
       return { kelvin: Math.round(k * 100) / 100, mark: Math.round(m * 1000) / 1000, step: Math.round((m - 1000 / (k + 10)) * 1000) / 1000, say: m > (LOW + HIGH) / 2 ? "cold" : "warm" };
     },
-    draw: function (v) {
+    draw: function (v, now, tools) {
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', t, m, x;
       ["°C", "K", "10³ K/T"].forEach(function (name, i) {
         out += word(8, Y[i] + 5, name, i === 2 ? UNIT : NUMBER, "start") + line(X0 - 5, Y[i], X0 + WIDE + 5, Y[i], i === 2 ? UNIT : NUMBER, 1.5);
@@ -30,7 +30,7 @@ chbFigure("three-rulers", (function () {
       }
       for (m = 27; m <= 36; m += 1) {
         x = X0 + WIDE * (m / 10 - LOW) / (HIGH - LOW);
-        out += line(x, Y[2], x, Y[2] + 5, UNIT, 1.2) + word(x, Y[2] + 22, (m / 10).toFixed(1), UNIT);
+        out += line(x, Y[2], x, Y[2] + 5, UNIT, 1.2) + word(x, Y[2] + 22, tools.num(m / 10, 1), UNIT);
       }
       out += line(even(v.t), Y[0], even(v.t), Y[1], WHOLE, 2) + line(even(v.t), Y[1], back(v.t), Y[2], WHOLE, 2.5);
       return out + dot(even(v.t), Y[0]) + dot(even(v.t), Y[1]) + dot(back(v.t), Y[2]);

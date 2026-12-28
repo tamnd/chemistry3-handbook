@@ -10,3 +10,4 @@ open: true
 note: "The file itself (CC BY 4.0). It has one line for each molecule with the measured and the computed energy, their uncertainties, two sources and a note. Many of the measured energies have the uncertainty 0.6 kcal/mol, and the notes say that this value was put in by default."
 uses:
   Q2/08: "The measured energies of hydration of twelve molecules, and those computed in a box of moving water."
+  Q2/12: "The measured and computed energies of 74 molecules, the line of the opening, and the uncertainties put in by default."

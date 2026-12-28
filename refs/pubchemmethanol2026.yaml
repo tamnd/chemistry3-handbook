@@ -9,3 +9,6 @@ open: true
 note: "Toxic if swallowed, in contact with skin or if inhaled (H301, H311, H331). Poisoning can cause blindness and death."
 uses:
   O3/11: "The hazard of methanol at its first mention."
+  Q2/01: "The hazard of methanol in a problem."
+  Q2/04: "The hazard, in one clause at the first mention."
+  Q2/12: "The hazard of methanol, in one clause at the first mention."

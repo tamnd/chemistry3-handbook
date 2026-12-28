@@ -34,7 +34,7 @@ chbFigure("tnk-place-the-cut", (function () {
       if (c > 0) out.push('<path class="ref" d="M' + L + " " + FOOT + (top > HIGH ? "V" + (TOP - 8) + "M" + t.f2(px(c)) + " " + (TOP - 8) : "V" + t.f2(py(top)) + "H" + t.f2(px(c))) + "V" + FOOT + 'Z"/>');
       if (top <= HIGH) out.push('<circle class="dot" r="5" cx="' + t.f2(px(c)) + '" cy="' + t.f2(py(top)) + '"/>');
       out.push('<text class="lab" x="6" y="15" text-anchor="start">' + (vi ? "c₀/r, đơn vị 1/(kC)" : "c₀/r, in units of 1/(kC)") + "</text>");
-      out.push('<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 36) + '" text-anchor="middle">' + (vi ? "độ chuyển hóa, %" : "conversion, %") + "</text>");
+      out.push('<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 36) + '" text-anchor="middle">' + (vi ? "độ chuyển hoá, %" : "conversion, %") + "</text>");
       return out.join("");
     },
   };

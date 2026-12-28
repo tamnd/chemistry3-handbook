@@ -74,7 +74,7 @@ Nobody stirs in there. So what happened? Try the model line in @fig:bds-cape-tow
 The slow run again, with a model line. The line fits well. What it tells about the column is another matter.
 :::
 
-Look at what the liquid does. It drips onto one place. It wets some channels, and some of them are short and wide, and others long and thin. It fills only a tenth of the room, and between lumps it stands still in corners. Water that takes the short way is out after two hours, and water in a corner waits for a day. *Many ways of different length, side by side, look like one stirred tank.* Cherkaev himself warns of this trap. The curve tells you how long the parts stay. It does not tell you why (@sec:rtd-short-cut, @sec:rtd-dead).
+Look at what the liquid does. It drips onto one place. It wets some channels, and some of them are short and wide, and others long and thin. It fills only a tenth of the room, and between lumps it stands still in corners. Water that takes the short way is out after two hours, and water in a corner waits for a day. *Many ways of different length, side by side, look like one stirred tank.* Cherkaev himself warns of this trap. The curve tells you how long the parts stay. It does not tell you why (@sec:rtd-short-cut).
 
 And how sure is the number? We tried three things with the same data.
 

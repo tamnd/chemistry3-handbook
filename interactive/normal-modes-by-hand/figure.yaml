@@ -30,7 +30,7 @@ readout:
     unit: "%"
     digits: 1
   - key: bend
-    label: {en: "Energy in the bend", vi: "Năng lượng trong điệu múa gập"}
+    label: {en: "Energy in the bend", vi: "Năng lượng trong điệu múa uốn"}
     unit: "%"
     digits: 1
 say:
@@ -45,7 +45,7 @@ say:
     vi: "Một điệu múa: ngược nhau. Một liên kết dài ra trong khi liên kết kia ngắn lại, theo một nhịp."
   bend:
     en: "One dance: the bend. The angle swings and the bonds have almost nothing to do."
-    vi: "Một điệu múa: gập. Góc dao động, còn các liên kết hầu như không làm gì."
+    vi: "Một điệu múa: uốn. Góc dao động, còn các liên kết hầu như không làm gì."
   mix:
     en: "More than one dance. Each has its own beat, so the curves of the bonds do not keep their height."
     vi: "Nhiều hơn một điệu múa. Mỗi điệu có nhịp riêng, nên đường cong của các liên kết không giữ nguyên độ cao."

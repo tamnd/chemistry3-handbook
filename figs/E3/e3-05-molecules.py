@@ -133,7 +133,7 @@ def find(c):
 
 
 @figure("e3-05-strecker", size=(FULL, 2.75), aspect="auto", kind="mechanism",
-        alt="Left, the imine of an amino acid and a dicarbonyl. Arrows go from the oxygen of the acid group to its C-O bond, from the C-C bond to the C=N bond, "
+        alt="Left, the imine of an amino acid and a dicarbonyl. Arrows go from the oxygen of the acid group to its C-O bond, from the C-C bond to the C-N bond, "
             "and from the C=N bond to the next carbon atom. Middle, the double bond lies between nitrogen and the carbon atom with the side chain R. "
             "Right, the aldehyde R-CH=O and an amine with a C=O group.")
 def strecker(c):

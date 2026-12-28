@@ -1,0 +1,64 @@
+# P9, chapter 13. A grain of silver bromide in half rounds: a photon frees an electron, then a silver ion comes and an atom is there. In weak light a
+# single atom falls apart before the next photon. Counted, no data. The still picture is p9-13-atoms-gather in figs/P9/p9-13-silver.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 8
+    step: 1
+    start: 8
+  - key: light
+    label: {en: "Light (1 strong, 2 very weak)", vi: "Ánh sáng (1 mạnh, 2 rất yếu)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: photons
+    label: {en: "Photons so far", vi: "Số photon đã đến"}
+    digits: 0
+  - key: atoms
+    label: {en: "Atoms of silver in the trap", vi: "Số nguyên tử bạc trong bẫy"}
+    digits: 0
+  - key: loose
+    label: {en: "Loose silver ions", vi: "Số ion bạc tự do"}
+    digits: 0
+say:
+  start:
+    en: "No light yet. Some silver ions have left their places and wander."
+    vi: "Chưa có ánh sáng. Một số ion bạc đã rời chỗ và đi lang thang."
+  electron:
+    en: "A photon has set an electron free, and the trap holds it. The trap is negative now and pulls a silver ion."
+    vi: "Một photon đã giải phóng một electron, và bẫy giữ nó lại. Bẫy nay mang điện âm và hút một ion bạc."
+  atom:
+    en: "The ion has taken the electron. There is one atom of silver more, and it makes the trap better."
+    vi: "Ion đã nhận electron. Có thêm một nguyên tử bạc, và nó làm cho bẫy tốt hơn."
+  enough:
+    en: "Four atoms in one place. This is enough for the bath, and you still see nothing."
+    vi: "Bốn nguyên tử ở cùng một chỗ. Chừng này đủ cho thuốc hiện, mà ta vẫn chưa thấy gì."
+  lonely:
+    en: "One atom by itself. It does not last, and the next photon is far away."
+    vi: "Một nguyên tử đơn độc. Nó không bền, mà photon tiếp theo còn lâu mới tới."
+  lost:
+    en: "Too late. The atom has fallen apart, and the round begins again from nothing."
+    vi: "Quá muộn. Nguyên tử đã rã ra, và vòng lặp bắt đầu lại từ đầu."
+# Counted by hand and in Python.
+checks:
+  - in: {step: 0, light: 1}
+    out: {photons: 0.0, atoms: 0.0, loose: 6.0, say: start}
+  - in: {step: 1, light: 1}
+    out: {photons: 1.0, atoms: 0.0, loose: 6.0, say: electron}
+  - in: {step: 2, light: 1}
+    out: {photons: 1.0, atoms: 1.0, loose: 5.0, say: atom}
+  - in: {step: 5, light: 1}
+    out: {photons: 3.0, atoms: 2.0, loose: 4.0, say: electron}
+  - in: {step: 8, light: 1}
+    out: {photons: 4.0, atoms: 4.0, loose: 2.0, say: enough}
+  - in: {step: 1, light: 2}
+    out: {photons: 1.0, atoms: 0.0, loose: 6.0, say: electron}
+  - in: {step: 2, light: 2}
+    out: {photons: 1.0, atoms: 1.0, loose: 5.0, say: lonely}
+  - in: {step: 3, light: 2}
+    out: {photons: 2.0, atoms: 0.0, loose: 6.0, say: lost}
+  - in: {step: 8, light: 2}
+    out: {photons: 4.0, atoms: 1.0, loose: 5.0, say: lonely}

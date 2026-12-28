@@ -14,7 +14,7 @@ Chemists have counted molecules in this way for much longer than there have been
 The two discs with five marks each, the small one on the large one. On the right, one of the pairs beside its picture in a mirror.
 :::
 
-::: lab lab:snd-two-rings (Two rings that turn) {kind=home kit=kitchen,models,pharmacy adult=true materials="paper 2 pieces, scissors 1 piece, plastic-mirror 1 piece, safety-glasses 1 piece"}
+::: lab lab:snd-two-rings (Two rings that turn) {kind=home kit=kitchen,models,pharmacy adult=true materials="paper 2 pieces, scissors 1 piece, plastic-mirror 1 piece, safety-glasses 2 pieces"}
 
 You need two sheets of paper, scissors with blunt ends, a pencil, an eraser, a protractor from school and one flat plastic mirror with tape on all edges.
 
@@ -22,7 +22,7 @@ You need two sheets of paper, scissors with blunt ends, a pencil, an eraser, a p
 
 - **Scissors.** They have blunt ends and cut paper only. They lie closed on the table when nobody cuts.
 - **Mirror.** Only a flat one of plastic that does not break. No glass mirror and no broken piece. The table stands away from the window, so that no direct sun falls on the mirror. Nobody looks at the sun or a lamp in it. Do not bend it.
-- **Glasses.** Wear safety glasses while the mirror is on the table, because plastic that cracks can throw a sharp piece.
+- **Glasses.** Everybody at the table wears safety glasses while the mirror is on it, because plastic that cracks can throw a sharp piece.
 - **Children and animals.** No child under six years and no animal is in the room. The marks are drawn with a pencil, so there are no small pieces that somebody could swallow.
 - **Throw away and keep:** the paper goes to the waste paper. The mirror goes into a drawer or an envelope, never on a window sill, because a thin mirror bends and can then collect the light of the sun and start a fire.
 - **Help:** when somebody cannot breathe, call the emergency number at once. Write it here before you begin: ____________.

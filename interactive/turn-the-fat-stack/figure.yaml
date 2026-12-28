@@ -30,7 +30,7 @@ readout:
     unit: "nm"
     digits: 1
   - key: melts
-    label: {en: "Melting point", vi: "Điểm nóng chảy"}
+    label: {en: "Melting point", vi: "Nhiệt độ nóng chảy"}
     unit: "°C"
     digits: 1
 say:

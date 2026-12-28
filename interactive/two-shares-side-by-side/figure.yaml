@@ -1,0 +1,63 @@
+# P9, chapter 13. Two shares for one powder: the share of the photons it takes that work (you choose it), and the share of the energy of the standard
+# sunlight (data/P9/sun-for-water, 1000 W on a square metre) that the hydrogen keeps: half the photons times 237.13 kJ/mol. The field has 100 square
+# metres. The still picture is p9-13-two-shares-side-by-side in figs/P9/p9-13-water.py.
+inputs:
+  - key: nm
+    label: {en: "Longest wavelength that the powder takes", vi: "Bước sóng dài nhất mà bột nhận"}
+    unit: "nm"
+    min: 350
+    max: 800
+    step: 10
+    start: 380
+  - key: works
+    label: {en: "Photons that do their work, of 100", vi: "Số photon làm được việc, trên 100"}
+    min: 5
+    max: 100
+    step: 5
+    start: 100
+readout:
+  - key: energy
+    label: {en: "Smallest photon that it takes", vi: "Photon nhỏ nhất mà bột nhận"}
+    unit: "eV"
+    digits: 2
+  - key: share
+    label: {en: "Share of the energy of sunlight in the hydrogen", vi: "Phần năng lượng của nắng nằm trong hydro"}
+    unit: "%"
+    digits: 2
+  - key: grams
+    label: {en: "Hydrogen from 100 m² in an hour of full sun", vi: "Hydro từ 100 m² trong một giờ nắng gắt"}
+    unit: "g"
+    digits: 0
+say:
+  violet:
+    en: "The powder takes ultraviolet light only, or little more. Even if every photon works, the share of the energy stays small."
+    vi: "Bột chỉ nhận tia tử ngoại, hoặc thêm chút ít. Dù mọi photon đều làm việc, phần năng lượng vẫn nhỏ."
+  good:
+    en: "Much more sunlight counts, and each photon still brings 2.4 eV or more. Powders of this kind are what people look for."
+    vi: "Nhiều ánh nắng hơn được tính, mà mỗi photon vẫn mang từ 2,4 eV trở lên. Người ta đang tìm loại bột như thế."
+  tight:
+    en: "The share is large on paper. But the smallest photons bring less than 2.4 eV, so little is left for the push."
+    vi: "Trên giấy thì phần này lớn. Nhưng photon nhỏ nhất mang chưa tới 2,4 eV, nên còn ít năng lượng để đẩy phản ứng."
+  short:
+    en: "The smallest photons bring less than 1.6 eV. In practice this does not split water."
+    vi: "Photon nhỏ nhất mang chưa tới 1,6 eV. Trong thực tế chừng đó không tách được nước."
+# The checks: the same sum in Python, from the same table.
+checks:
+  - in: {nm: 380, works: 100}
+    out: {energy: 3.26274210526, share: 1.12660463, grams: 34.4808576, say: violet}
+  - in: {nm: 350, works: 100}
+    out: {energy: 3.54240571429, share: 0.45623812, grams: 13.9636224, say: violet}
+  - in: {nm: 500, works: 100}
+    out: {energy: 2.479684, share: 7.933539845, grams: 242.8138944, say: good}
+  - in: {nm: 510, works: 50}
+    out: {energy: 2.4310627451, share: 4.352639715, grams: 133.2168768, say: good}
+  - in: {nm: 520, works: 50}
+    out: {energy: 2.38431153846, share: 4.7331740825, grams: 144.8635104, say: tight}
+  - in: {nm: 600, works: 95}
+    out: {energy: 2.06640333333, share: 15.3516005677, grams: 469.85103648, say: tight}
+  - in: {nm: 770, works: 100}
+    out: {energy: 1.61018441558, share: 30.85464421, grams: 944.3371392, say: tight}
+  - in: {nm: 780, works: 100}
+    out: {energy: 1.58954102564, share: 31.7564496, grams: 971.937792, say: short}
+  - in: {nm: 800, works: 5}
+    out: {energy: 1.5498025, share: 1.67556650825, grams: 51.28238304, say: short}

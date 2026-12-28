@@ -1,0 +1,15 @@
+key: candela2024
+type: article
+authors: [Andrea Candela, Giulia Sandrini, Marco Gadola, Daniel Chindamo, Paolo Magri]
+title: "Lightweighting in the automotive industry as a measure for energy efficiency: Review of the main materials and methods"
+journal: Heliyon
+year: 2024
+volume: 10
+number: 8
+pages: "e29728"
+doi: 10.1016/j.heliyon.2024.e29728
+accessed: 2026-12-28
+open: true
+note: "Read in parts: a petrol car saves 0.159 to 0.237 L for each 100 kg and 100 km, and 0.252 to 0.477 L when its engine is made smaller too; an electric car 0.47 to 1.17 kWh."
+uses:
+  M3/14: "The fuel that a lighter car saves."

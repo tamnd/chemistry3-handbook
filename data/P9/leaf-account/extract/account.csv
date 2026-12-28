@@ -1,0 +1,9 @@
+light,kJ_per_mol_photons,photons_per_O2,kJ_light_per_O2,stored_percent
+red 680 nm,175.9,8.00,1407,34.1
+red 680 nm,175.9,9.43,1660,28.9
+red 660 nm,181.3,8.00,1450,33.1
+red 660 nm,181.3,9.43,1710,28.1
+blue 450 nm,265.8,8.00,2127,22.6
+blue 450 nm,265.8,9.43,2508,19.1
+visible sunlight,217.3,8.00,1739,27.6
+visible sunlight,217.3,9.43,2050,23.4

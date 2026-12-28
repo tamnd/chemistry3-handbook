@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i3-02-octahedron-says-twelve from figs/I3/i3-02-clusters.py, function twelve; fig:ctn-octahedron -->
-<metadata id="m3-figure">{"name": "i3-02-octahedron-says-twelve", "source": "figs/I3/i3-02-clusters.py", "function": "twelve", "labels": ["fig:ctn-octahedron"], "sha256": "99c00d6b916f7385d5d83e1c92a270dcf855c8fb04aa11c17ba73204a93fac39", "kind": "drawing", "alt": "Six rhodium atoms at the corners of an octahedron. Its edges carry the numbers 1 to 12. Beside it: electrons 54 + 32 = 86, bonds by the sum 11, edges 12."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-octahedron-says-twelve", "source": "figs/I3/i3-02-clusters.py", "function": "twelve", "labels": ["fig:ctn-octahedron"], "sha256": "555072cede384b268874f1be59e70f2461b04f469a49bfbb0f6e9e4774682bdd", "kind": "drawing", "alt": "Six rhodium atoms at the corners of an octahedron. Its edges carry the numbers 1 to 12. Beside it: electrons 54 + 32 = 86, bonds by the sum 11, edges 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

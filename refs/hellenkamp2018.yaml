@@ -1,0 +1,16 @@
+key: hellenkamp2018
+type: article
+authors: [Björn Hellenkamp, Sonja Schmid, Olga Doroshenko, others]
+title: "Precision and accuracy of single-molecule FRET measurements: a multi-laboratory benchmark study"
+journal: "Nature Methods"
+year: 2018
+volume: "15"
+number: "9"
+pages: "669-676"
+doi: "10.1038/s41592-018-0085-0"
+url: "https://europepmc.org/articles/PMC6121742"
+open: true
+note: "CC BY 4.0. The main text was read in the archive Europe PMC. The paper has 63 authors in the record of Crossref."
+uses:
+  P9/99: "Numbers in the tables at the end."
+  P9/07: "The blind test: strings of 11, 15 and 23 base pairs, spread of the shares below 0.05, reach with a doubt of 7 percent, the range from 0.6 to 1.6 times the reach within 0.6 nm."

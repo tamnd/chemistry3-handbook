@@ -9,4 +9,7 @@ accessed: 2026-12-28
 open: true
 note: "The data sheet of ethanol for fire crews. The liquid is highly flammable, and the vapour may explode if it is ignited in an enclosed area."
 uses:
+  Q2/01: "The hazard, in one clause at the first mention."
+  Q2/04: "The hazard, in one clause at the first mention."
   Q2/08: "The hazard, in one clause at the first mention."
+  Q2/12: "The hazard of ethanol, in one clause at the first mention."

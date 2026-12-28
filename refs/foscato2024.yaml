@@ -1,0 +1,13 @@
+key: foscato2024
+type: article
+authors: [Marco Foscato, Giovanni Occhipinti, Sondre H. Hopen Eliasson, Vidar R. Jensen]
+title: "Automated de Novo Design of Olefin Metathesis Catalysts: Computational and Experimental Analysis of a Simple Thermodynamic Design Criterion"
+journal: Journal of Chemical Information and Modeling
+year: 2024
+volume: "64"
+pages: "412-424"
+doi: 10.1021/acs.jcim.3c01649
+open: true
+note: "CC BY 4.0. The abstract was read at Europe PMC (PMC10806812)."
+uses:
+  I3/13: "A catalyst that a program proposed was slower than a known one, because the square is the species that waits."

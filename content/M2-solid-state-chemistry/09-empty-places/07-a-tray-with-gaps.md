@@ -6,7 +6,7 @@ title: A tray with gaps
 
 An ion is too small to see. A bead is not, and beads of one size in a tray make rows as ions do. So here you can look for a border and for an empty place with your own eyes. There are two ways. The *paper way* needs one printed page and about 30 minutes, as we think. The *bead way* needs beads, a tray and a photograph, and about an hour. If there is a child under six in your home, or an animal, or if you have no beads, take the paper way. You lose nothing.
 
-::: lab lab:vac-tray-with-gaps (A tray with gaps) {kind=home kit=kitchen materials="beads 250 piece, tray 1 piece, paper 4 piece, cloth 1 piece"}
+::: lab lab:vac-tray-with-gaps (A tray with gaps) {kind=home kit=kitchen adult=true materials="beads 250 piece, tray 1 piece, paper 4 piece, cloth 1 piece"}
 
 **The question.** How do beads arrange themselves when nobody tells them how? Of ten beads in the middle of the tray, I expect that ______ have six neighbours that touch them.
 

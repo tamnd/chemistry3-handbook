@@ -1,0 +1,4 @@
+"changed before the test: 8 of 16": "thay đổi trước phép thử: 8 trên 16"
+"changed at the test: 3 of 16": "thay đổi lúc thử: 3 trên 16"
+"test": "thử"
+"Two trees of cells, each from one cell to sixteen in five rows. In the upper tree one cell of the second row is red, and so are all its daughters: eight of sixteen in the last row. In the lower tree all cells are white until the last row, where three single cells are red.": "Hai cây tế bào, mỗi cây đi từ một tế bào đến mười sáu trong năm hàng. Ở cây phía trên, một tế bào của hàng hai màu đỏ, và mọi con cháu của nó cũng vậy: tám trong mười sáu ở hàng cuối. Ở cây phía dưới, mọi tế bào đều trắng cho đến hàng cuối, nơi có ba tế bào riêng lẻ màu đỏ."

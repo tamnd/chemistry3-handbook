@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:brk-theorem
 1. Cách thứ hai, thứ tư và thứ sáu. Chúng có một, ba và một electron ở ngăn trên. Các cách kia không có electron nào ở đó, hoặc có hai electron độc thân.
-2. Một phần tư. $A$ có mặt trong một bình phương.
+2. Còn một phần tư. Trong công thức có $A^2$.
 3. Không. Hai trạng thái chỉ khác nhau ở spin, và không sự dịch chuyển nào của các nguyên tử tách được chúng. Orbital ấy là một mức đơn.
 4. "Không có độ dốc" nói rằng đường cong phẳng. Một chỗ phẳng có thể là đỉnh đồi. @sec:brk-top có những trường hợp như thế.
 :::
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:brk-close
 1. Ngay bên cạnh chóp nhọn của cái mũ, đường cong đi xuống liền với một độ dốc không nhỏ. Đỉnh của mặt kia thì phẳng, và độ dốc bắt đầu từ 0 rồi lớn dần.
-2. Với $\Delta = 2$: $\lambda^2 = 1$ nhỏ hơn $k\Delta = 2$, và hình dạng đều ở lại. Với $\Delta = 0{,}5$ thì $\lambda^2$ lớn hơn 0,5, và hình dạng rời đi. Nó đi đến $q^2 = 1 - 0{,}25 = 0{,}75$, vậy $q = \pm0{,}87$.
+2. Với $\Delta = 2$: $\lambda^2 = 1$ nhỏ hơn $k\Delta = 2$, và vật giữ được hình dạng đều. Với $\Delta = 0{,}5$ thì $\lambda^2$ lớn hơn 0,5, và vật rời hình dạng đều. Nó đi đến $q^2 = 1 - 0{,}25 = 0{,}75$, vậy $q = \pm0{,}87$.
 3. Có. Một electron trong cặp có hai trạng thái cùng năng lượng, và chúng thuộc về một hàng có hai thành viên. Hình vuông không phải là một đường thẳng, nên định lí đúng ở đây.
 4. Cả hai đứng trên một đỉnh đồi phẳng. Cây bút chì không có mức nào cả, còn ion titanium có các ngăn d trống, nên không có gì được điền không đều. Ion đồng thì có một độ dốc ngay từ đầu.
 :::
@@ -193,7 +193,7 @@ reviewed_by: ""
 ::: solution exr:brk-three-long-ones
 (a) Nhìn từ phía trước, $y$ hướng sang phải và $z$ hướng lên: bên phải và bên trái ở 4, trên và dưới ở 5, một quả cầu ở giữa. Nhìn từ bên phải, bạn thấy $x$ và $z$: lại là 4 ở hai bên và 5 ở trên dưới. Nhìn từ trên xuống, bạn thấy $x$ và $y$: cả bốn ở 4.
 
-(b) Nhìn từ phía trước, $x$ chỉ về phía bạn: cả bốn ở 4. Nhìn từ bên phải và từ trên xuống, trục $x$ nằm trong tờ giấy, và hai phối tử của nó ở 5, hai phối tử kia ở 4.
+(b) Nhìn từ phía trước, $x$ hướng về phía bạn: cả bốn ở 4. Nhìn từ bên phải và từ trên xuống, trục $x$ nằm trong tờ giấy, và hai phối tử của nó ở 5, hai phối tử kia ở 4.
 
 (c) Hình bát diện có thể đều, hoặc dài, hoặc dẹt dọc theo hướng nhìn của bạn. Một hình nhìn cho thấy hai trong ba trục. Bạn cần một hình nhìn thứ hai.
 
@@ -215,7 +215,7 @@ reviewed_by: ""
 ## Khó hơn
 
 ::: answer exr:brk-one-or-two-changed
-(a) 11 chỗ, 8 chỗ trong số đó trong ánh sáng hồng ngoại. (b) 11 và 5. (c) 13. (d) Bằng số dải hồng ngoại: nhiều nhất 5 so với nhiều nhất 13.
+(a) 11 chỗ, trong đó 8 chỗ hấp thụ được ánh sáng hồng ngoại. (b) 11 và 5. (c) 13. (d) Bằng số dải hồng ngoại: nhiều nhất 5 so với nhiều nhất 13.
 :::
 
 ::: hint exr:brk-one-or-two-changed
@@ -251,7 +251,7 @@ Trong $\mathrm{C_2}$, một dãy có hai số, $a$ cho $E$ và $b$ cho phép n�
 :::
 
 ::: answer exr:brk-pencil-and-its-ring
-(a) Một phép của $G$ không làm thay đổi năng lượng. (b) $h/h'$. (d) Chúng đưa các hình dạng thấp nhất vào nhau. (e) Vô số cách, mỗi hướng một cách.
+(a) Một phép của $G$ không làm thay đổi năng lượng. (b) $h/h'$. (d) Chúng đưa hình dạng thấp nhất này thành hình dạng thấp nhất kia. (e) Vô số cách, mỗi hướng một cách.
 :::
 
 ::: hint exr:brk-pencil-and-its-ring

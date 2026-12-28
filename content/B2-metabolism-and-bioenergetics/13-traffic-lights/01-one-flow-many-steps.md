@@ -43,7 +43,7 @@ In a red blood cell the amounts in mmol/L are: glucose 6-phosphate 0.083, fructo
 *Solution.* Step 2, glucose 6-phosphate → fructose 6-phosphate: $Q = 0.014/0.083 = 0.169$ and $K' = e^{-1.67/2.579} = 0.523$. So $Q/K' = 0.32$, about one third.
 
 Step 3, fructose 6-phosphate + ATP → fructose 1,6-bisphosphate + ADP:
-$$ Q = \frac{0.031 \times 0.14}{0.014 \times 1.85} = 0.168, \qquad K' = e^{14.2/2.579} = 246. $$
+$$ Q = \frac{\qty{0.031}{} \times \qty{0.14}{}}{\qty{0.014}{} \times \qty{1.85}{}} = \qty{0.168}{}, \qquad K' = e^{\qty{14.2}{}/\qty{2.579}{}} = 246. $$
 So $Q/K' = 0.168/246 = 6.8 \times 10^{-4}$, about 1/1500.
 
 *Check.* With @eq:trf-distance step 2 has $2.579 \times \ln 0.32 = -2.9$ kJ/mol and step 3 has −18.8. The two quotients are the same to two digits. Only the constants differ. So $Q$ by itself says nothing about the distance.

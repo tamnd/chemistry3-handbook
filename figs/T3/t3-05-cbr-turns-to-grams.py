@@ -12,7 +12,7 @@ def grams_(c):
     page(c, 5.3, 3.3)
     p = Paper(c, (1.6, 12.6), (1.5, 7.2), (10, 100000), (0.001, 1000), True, True)
     p.left([10.0 ** k for k in range(-3, 4)], "palladium for 1 kg of product, in grams", ["0.001", "0.01", "0.1", "1", "10", "100", "1000"], grid=True)
-    p.bottom([10 ** k for k in range(1, 6)], "turns", ["10", "100", "1000", "10,000", "100,000"], grid=False)
+    p.bottom([10 ** k for k in range(1, 6)], "turns", ["10", "100", "1000", "10{,}000", "100{,}000"], grid=False)
     for m, w, t in ((100, 0.8, ""), (500, 0.8, ""), (150, 1.9, "150 g for a mole")):
         c.segment(p.at(10, grams(PD, m, 10)), p.at(100000, grams(PD, m, 100000)), color=MASS, width=w, dash="solid" if m == 150 else "dashed")
     for t in (10, 100, 1000, 10000):

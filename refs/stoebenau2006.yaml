@@ -1,0 +1,14 @@
+key: stoebenau2006
+type: article
+authors: [Edward J. Stoebenau, Richard F. Jordan]
+title: "Nonchelated d0 Zirconium-Alkoxide-Alkene Complexes"
+journal: "Journal of the American Chemical Society"
+year: 2006
+volume: "128"
+number: "25"
+pages: "8162-8175"
+doi: "10.1021/ja0575225"
+open: false
+note: "Only the abstract was read."
+uses:
+  I3/12: "Alkenes held by zirconium(IV) without giving back: the constants at -89 degrees Celsius, and the charge at the inner carbon atom."

@@ -63,7 +63,7 @@ You read $x$ to 0.5 mm. The length $L = 300$ mm is known to 2 mm, because the fi
 *The film.* The wavelength is proportional to $d$. One percent of 546 nm is 5.5 nm.
 
 *Together.* The three have nothing to do with one another, so their squares add:
-$$ \sqrt{3.0^2 + 3.4^2 + 5.5^2} = 7.1 \text{ nm}. $$
+$$ \sqrt{\qty{3.0}{}^2 + \qty{3.4}{}^2 + \qty{5.5}{}^2} = \qty{7.1}{} \text{ nm}. $$
 So the result is 546 nm ± 7 nm.
 
 *Is it sensible?* Green light of 539 nm and of 553 nm look much the same to you. So the box is about as good as your feeling for colour, and the number says honestly what you have. Which part would you repair first?
@@ -87,7 +87,7 @@ Atoms send out such light. A lamp with sodium gas of low pressure is yellow, wit
 In a box of 300 mm the yellow line of sodium should stand at 92.5 mm. You read 93.5 mm. What is the spacing of the film?
 
 Turn @eq:grt-scale around:
-$$ d = \lambda\,\frac{\sqrt{x^2 + L^2}}{x} = 589.3 \times \frac{\sqrt{93.5^2 + 300^2}}{93.5} = 1980 \text{ nm}. $$
+$$ d = \lambda\,\frac{\sqrt{x^2 + L^2}}{x} = \qty{589.3}{} \times \frac{\sqrt{\qty{93.5}{}^2 + 300^2}}{\qty{93.5}{}} = 1980 \text{ nm}. $$
 So there are 505 slits in a millimetre and not 500. From now on you use 1,980 nm. The scale made from the packet was wrong by 4 nm in the blue and 7 nm in the red (@fig:grt-known).
 
 *Is it sensible?* A difference of 1 percent is what we had allowed for. If you had found 1,800 nm, you would first look for a mistake with the ruler.

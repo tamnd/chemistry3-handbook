@@ -9,3 +9,4 @@ open: true
 note: "The columns for the crust of the Earth and for sea water from the CRC Handbook."
 uses:
   I1/05: "The five metals in the crust and in the sea."
+  I3/14: "How much of ten metals the crust of the Earth has, first column of the table."

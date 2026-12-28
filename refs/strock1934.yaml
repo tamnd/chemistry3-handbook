@@ -1,0 +1,12 @@
+key: strock1934
+type: article
+authors: ["Lester W. Strock"]
+title: "Kristallstruktur des Hochtemperatur-Jodsilbers a-AgJ"
+journal: "Zeitschrift für Physikalische Chemie"
+volume: "25B (1)"
+year: 1934
+pages: "441-459"
+doi: "10.1515/zpch-1934-2535"
+note: "Only the title was read. Crossref spells the first name Leater."
+uses:
+  M2/11: "The first paper on the structure of hot silver iodide."

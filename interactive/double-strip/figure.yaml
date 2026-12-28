@@ -1,0 +1,32 @@
+# M3, chapter 10. Two strips of 100 by 0.5 mm, tied and straight at 20 degrees. The still picture is m3-10-double-strip in figs/M3/m3-10-grow.py.
+inputs:
+  - key: t
+    label: {en: "Temperature in °C", vi: "Nhiệt độ, °C"}
+    min: -80
+    max: 200
+    step: 10
+    start: 20
+readout:
+  - key: free
+    label: {en: "The upper strip wants to be longer by, in µm", vi: "Dải trên muốn dài hơn, µm"}
+    digits: 0
+  - key: end
+    label: {en: "The free end goes down by, in mm", vi: "Đầu tự do hạ xuống, mm"}
+    digits: 2
+say:
+  cold:
+    en: "Below 20 °C the upper strip shrinks more. It becomes the short, inner side, and the end goes up."
+    vi: "Dưới 20 °C dải trên co lại nhiều hơn. Nó thành phía ngắn ở trong, và đầu tự do nhích lên."
+  straight:
+    en: "At 20 °C the two strips have one length, and the pair is straight. Make it warmer or colder."
+    vi: "Ở 20 °C hai dải dài bằng nhau và cặp dải thẳng. Hãy làm nóng hoặc làm lạnh nó."
+  warm:
+    en: "The upper strip grows more. It takes the long, outer side of the bow, and the end goes down."
+    vi: "Dải trên nở nhiều hơn. Nó nằm ở phía ngoài, phía dài hơn, và đầu tự do hạ xuống."
+checks:
+  - in: {t: -80}
+    out: {free: -50, end: -3.75, say: cold}
+  - in: {t: 20}
+    out: {free: 0, end: 0, say: straight}
+  - in: {t: 200}
+    out: {free: 90, end: 6.75, say: warm}

@@ -1,0 +1,12 @@
+key: wikipediahdpe2026
+type: web
+title: "High-density polyethylene"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/High-density_polyethylene
+accessed: 2026-12-28
+open: true
+note: "Read for the range of the density, 930 to 970 kg/m3."
+uses:
+  M3/05: "The density of polyethylene."
+  M3/99: "Values of Table B, the map."

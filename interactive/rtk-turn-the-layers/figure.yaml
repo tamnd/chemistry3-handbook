@@ -21,7 +21,7 @@ inputs:
     start: 0
 readout:
   - key: through
-    label: {en: "Of 10,000 dangers, so many arrive", vi: "Trong 10.000 mối nguy, số lọt tới nhà"}
+    label: {en: "Of 10,000 dangers, so many arrive", vi: "Trong 10 000 mối nguy, số lọt tới nhà"}
     digits: 3
   - key: alone
     label: {en: "So many without a common cause", vi: "Số lọt tới nhà nếu không có nguyên nhân chung"}

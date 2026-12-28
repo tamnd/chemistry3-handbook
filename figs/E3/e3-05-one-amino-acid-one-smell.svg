@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure e3-05-one-amino-acid-one-smell from figs/E3/e3-05-molecules.py, function four; fig:mad-four-aldehydes -->
-<metadata id="m3-figure">{"name": "e3-05-one-amino-acid-one-smell", "source": "figs/E3/e3-05-molecules.py", "function": "four", "labels": ["fig:mad-four-aldehydes"], "sha256": "3dcb537ddefe2ddf0cf2ca84ed21a660a642494ab6a74e83d8dd04649b5382d9", "kind": "structure", "alt": "Four rows. Leucine gives 3-methylbutanal, which smells of malt. Isoleucine gives 2-methylbutanal, malt too. Methionine gives methional, baked potato. Phenylalanine gives phenylacetaldehyde, flowers. In each row the side chain on a green field is the same on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-one-amino-acid-one-smell", "source": "figs/E3/e3-05-molecules.py", "function": "four", "labels": ["fig:mad-four-aldehydes"], "sha256": "e11a88832f9857f2bb458a067eb8a5a5d0ce3b61f070815574c047a53b5674c0", "kind": "structure", "alt": "Four rows. Leucine gives 3-methylbutanal, which smells of malt. Isoleucine gives 2-methylbutanal, malt too. Methionine gives methional, baked potato. Phenylalanine gives phenylacetaldehyde, flowers. In each row the side chain on a green field is the same on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

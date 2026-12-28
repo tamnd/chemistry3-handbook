@@ -1,0 +1,1 @@
+- Fixed: E3 in Vietnamese, Chapter 1, Water: the text now uses the same words as the figures for the types of *Clostridium botulinum* and for a saturated salt solution.

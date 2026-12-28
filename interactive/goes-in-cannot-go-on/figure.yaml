@@ -1,0 +1,49 @@
+# P10, Chapter 13. A counting model, not a measurement: in each step one glucose and one double come in. A glucose is used after two more steps, and the double stays.
+# The still picture is figs/P10/p10-13-sugar.py.
+inputs:
+  - key: k
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 10
+    step: 1
+    start: 4
+readout:
+  - key: glucose
+    label: {en: "Glucose in the cell", vi: "Glucozơ trong tế bào"}
+    digits: 0
+  - key: used
+    label: {en: "Glucose used by the cell", vi: "Glucozơ tế bào đã dùng"}
+    digits: 0
+  - key: double
+    label: {en: "Doubles in the cell", vi: "Phân tử thay thế trong tế bào"}
+    digits: 0
+say:
+  none:
+    en: "Nothing has come in yet. The cell is dark."
+    vi: "Chưa có gì đi vào. Tế bào còn tối."
+  same:
+    en: "Up to now both do the same. The door and the first enzyme see no difference."
+    vi: "Đến lúc này cả hai giống nhau. Cánh cửa và enzim đầu tiên không thấy khác biệt."
+  apart:
+    en: "Now glucose leaves by the next enzyme as fast as it comes. The double finds no way on and no way back."
+    vi: "Bây giờ glucozơ đi tiếp qua enzim kế sau nhanh như lúc đi vào. Phân tử thay thế không có đường tiến cũng không có đường lùi."
+  bright:
+    en: "The store grows with each step. Its size tells how much sugar the cell has taken in."
+    vi: "Kho dự trữ lớn lên sau mỗi bước. Độ lớn của nó cho biết tế bào đã lấy vào bao nhiêu đường."
+checks:
+  - in: {k: 0}
+    out: {glucose: 0, used: 0, double: 0, say: none}
+  - in: {k: 1}
+    out: {glucose: 1, used: 0, double: 1, say: same}
+  - in: {k: 2}
+    out: {glucose: 2, used: 0, double: 2, say: same}
+  - in: {k: 3}
+    out: {glucose: 2, used: 1, double: 3, say: apart}
+  - in: {k: 5}
+    out: {glucose: 2, used: 3, double: 5, say: apart}
+  - in: {k: 7}
+    out: {glucose: 2, used: 5, double: 7, say: apart}
+  - in: {k: 8}
+    out: {glucose: 2, used: 6, double: 8, say: bright}
+  - in: {k: 10}
+    out: {glucose: 2, used: 8, double: 10, say: bright}

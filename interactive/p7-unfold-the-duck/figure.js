@@ -41,7 +41,7 @@ chbFigure("p7-unfold-the-duck", (function () {
       if (late) [1.5 * N, 2 * N].forEach(function (q) { out += middle(X(q, u) - (q > 1.6 * N ? 8 : 0), 202, t.num(mv(q), 0), PRODUCT) + middle(X(q, u) - (q > 1.6 * N ? 8 : 0), 220, t.num(4 * q / N, 0), PRODUCT); });
       return out + text(8, 202, "mV") + text(8, 220, "s") + text(8, 13, vi ? "mật độ dòng điện, µA/cm²" : "current density, µA/cm²") +
         text(456, 243, late ? (vi ? "thời gian, và điện thế ở lúc đó" : "the time, and the potential then") : (vi ? "điện thế tính từ điểm giữa, và thời gian khi đi" : "potential past the middle, and the time on the way there"), 'text-anchor="end"') +
-        text(456, 13, vi ? "đường đi" : "way there", 'text-anchor="end"', CURVE) + text(456, 28, vi ? "đường về" : "way back", 'text-anchor="end"', PRODUCT);
+        text(456, 13, vi ? "lượt đi" : "way there", 'text-anchor="end"', CURVE) + text(456, 28, vi ? "lượt về" : "way back", 'text-anchor="end"', PRODUCT);
     }
   };
 })());

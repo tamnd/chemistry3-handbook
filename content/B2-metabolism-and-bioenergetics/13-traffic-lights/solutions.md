@@ -96,7 +96,7 @@ Two alanine give two pyruvate, with $2 \times 3 = 6$ carbon atoms, and glucose h
 
 ::: solution exr:trf-more-of-one
 Let the whole resistance be 1. Then the enzyme had the share $C$, and with ten times the enzyme it has $C/10$. The new flux is
-$$ \frac{1}{1 - C + C/10} = \frac{1}{1 - 0.9\,C} = 1.22. $$
+$$ \frac{1}{1 - C + C/10} = \frac{1}{1 - \qty{0.9}{}\,C} = 1.22. $$
 So $0.9\,C = 1 - 1/1.22 = 0.180$ and $C = 0.20$. The largest flux is $1/(1 - 0.20) = 1.25$ times the old one. Nearly all of this gain has been reached. The coefficient is now $0.020/0.820 = 0.024$.
 :::
 

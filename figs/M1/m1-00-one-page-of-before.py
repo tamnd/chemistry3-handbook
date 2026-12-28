@@ -57,4 +57,4 @@ def before(c):
     c.arrow((x - 0.75, 4.1), (x - 0.75, 3.3), color=ONE, width=1.8)
     c.arrow((x + 0.95, 2.35), (x + 0.95, 1.4), color=RADICAL, width=1.8)
     c.path([(x - 1.45 + 2.9 * k / 60, 3.15 + 0.03 * math.sin(k / 2)) for k in range(61)], color=ONE, width=1.0)
-    c.text((x + 0.1, 3.42), STRUT + "it stands", pos="right", size="small", color="mutedtext", gap=0)
+    c.text((x - 0.12, 3.42), STRUT + "it stands", pos="right", size="small", color="mutedtext", gap=0)

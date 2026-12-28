@@ -1,0 +1,53 @@
+# T6, chapter 8. A stirred tank with a dead part d of the volume and a short path for the share s of the stream. First order, two chances.
+# X = (1-s)(1 - 1/(1 + 2(1-d)/(1-s))). Mean 1 - d, ceiling 1 - s. The still picture is figs/T6/t6-08-pieces-to-curve.
+inputs:
+  - key: s
+    label: {en: "Short path, percent of the stream", vi: "Đường tắt, % của dòng"}
+    min: 0
+    max: 30
+    step: 1
+    start: 5
+  - key: d
+    label: {en: "Dead part, percent of the volume", vi: "Phần chết, % của thể tích"}
+    min: 0
+    max: 50
+    step: 1
+    start: 30
+readout:
+  - key: conv
+    label: {en: "X for two chances", vi: "X với hai cơ hội"}
+    digits: 3
+  - key: mean
+    label: {en: "Mean in space times", vi: "Trung bình, đơn vị τ"}
+    digits: 2
+  - key: top
+    label: {en: "Highest X with a fast reaction", vi: "X cao nhất khi phản ứng nhanh"}
+    digits: 2
+say:
+  ideal:
+    en: "An ideal tank. No fault at all."
+    vi: "Một bình lý tưởng, không lỗi nào."
+  hit:
+    en: "This pair gives 0.615 too. The analysis at the outlet cannot tell it from the others."
+    vi: "Cặp này cũng cho 0,615. Phân tích ở lối ra không phân biệt được nó với các cặp khác."
+  high:
+    en: "More reacts than 0.615. The faults are smaller than in the example."
+    vi: "Phản ứng nhiều hơn 0,615. Lỗi nhỏ hơn trong ví dụ."
+  low:
+    en: "Less reacts than 0.615. The faults are larger than in the example."
+    vi: "Phản ứng ít hơn 0,615. Lỗi lớn hơn trong ví dụ."
+checks:
+  - in: {s: 0, d: 0}
+    out: {conv: 0.6666666666666667, mean: 1.0, top: 1.0, say: ideal}
+  - in: {s: 0, d: 20}
+    out: {conv: 0.6153846153846154, mean: 0.8, top: 1.0, say: hit}
+  - in: {s: 11, d: 0}
+    out: {conv: 0.615916955017301, mean: 1.0, top: 0.89, say: hit}
+  - in: {s: 5, d: 30}
+    out: {conv: 0.5659574468085106, mean: 0.7, top: 0.95, say: low}
+  - in: {s: 5, d: 12}
+    out: {conv: 0.6169741697416974, mean: 0.88, top: 0.95, say: high}
+  - in: {s: 30, d: 50}
+    out: {conv: 0.4117647058823529, mean: 0.5, top: 0.7, say: low}
+  - in: {s: 3, d: 5}
+    out: {conv: 0.6421602787456446, mean: 0.95, top: 0.97, say: high}

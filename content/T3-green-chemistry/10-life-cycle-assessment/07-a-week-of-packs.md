@@ -28,7 +28,7 @@ Read this first. The dangers are a sharp edge, glass that breaks, a plastic bag 
 - **Plastic bags:** a bag over the face stops the breath. During the whole week the bags lie where no small child can reach them, and so do small lids, because a child can choke on them.
 - **The scale:** the lid of the battery stays closed, because a button battery that sticks in the throat does severe damage within two hours [@poisoncontrolbattery2026]. After the lab the scale goes where no small child can reach it.
 - **Throw away:** all packs go to the collections for paper, plastic and glass on the same day. Broken glass goes into the bin, wrapped in thick paper. Wash your hands.
-- **If something goes wrong:** press a clean cloth on a cut until it stops bleeding, and get medical help for a deep cut, or for one that still has glass in it [@nhscuts2026]. Call the poison centre when somebody has swallowed something, and the emergency number at once for a swallowed battery or when somebody cannot breathe [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
+- **If something goes wrong:** look first whether there is glass in the cut. If there is none, press a clean cloth on it until it stops bleeding, and get medical help for a deep cut. If glass is still in it, leave it there, do not press on it, and get medical help at once [@nhscuts2026]. Call the poison centre when somebody has swallowed something, and the emergency number at once for a swallowed battery or when somebody cannot breathe [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 
 :::
 

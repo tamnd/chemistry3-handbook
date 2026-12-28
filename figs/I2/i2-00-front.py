@@ -66,7 +66,7 @@ def four_questions(c):
     c.label((x + 0.78, y), r"\mathrm{Ni}", pos="center", size="footnotesize", tick=True)
 
 
-ASKS = (("What is held, and by whom?", "1"), ("How many, and in which shape?", "1, 3"), ("What charge is on the metal?", "1, 2"), ("How many are left outside?", "4"),
+ASKS = (("What is held, and by whom?", "1"), ("How many, and in which shape?", "1, 3"), ("What charge does the rule give?", "1, 2"), ("How many are left outside?", "4"),
         ("How far apart are the shelves?", "4, 5"), ("Single or in pairs?", "6"), ("Who holds it best, how strongly?", "9 to 11"), ("How soon does one go?", "12"))
 
 

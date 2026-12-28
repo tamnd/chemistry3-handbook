@@ -74,7 +74,7 @@ reviewed_by: ""
 *(d)* Khi ấy khối nước có nhiệt độ trung bình khác với kho. Thế thì nhiệt sẽ chảy, và khối nước chưa yên.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:ups-cubes-of-air
 *(a)* Chừng $\sqrt{2{,}43\times10^7} = 4930$, tức là 0,020 %.

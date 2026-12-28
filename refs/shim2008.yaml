@@ -1,0 +1,15 @@
+key: shim2008
+type: article
+title: "Development of a tunable femtosecond stimulated Raman apparatus and its application to β-carotene"
+authors: [S. Shim, R. A. Mathies]
+journal: "Journal of Physical Chemistry B"
+year: 2008
+volume: "112"
+issue: "15"
+pages: "4826-4832"
+doi: 10.1021/jp710518y
+accessed: 2026-12-28
+open: false
+note: "Only the abstract read. The step from S2 to S1 in 180 fs, the cooling in about 5 ps and the step to the ground state in 9 ps."
+uses:
+  P9/02: "The three times of the orange of carrots, on the scale and in a problem."

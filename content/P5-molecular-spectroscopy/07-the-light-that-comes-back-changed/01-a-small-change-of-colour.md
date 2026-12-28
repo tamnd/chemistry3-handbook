@@ -48,8 +48,8 @@ Nitrogen takes a step of 2330 cm⁻¹. Where does its new line stand for light o
 A guess first. Is the new light redder or more violet than the lamp? It lost energy, so it is redder, and its wavelength is longer.
 
 The sum. Go to wavenumbers, subtract, and come back.
-$$ \frac{10^7}{404.66} = 24{,}712, \quad 24{,}712 - 2330 = 22{,}382, \quad \frac{10^7}{22{,}382} = 446.8\ \text{nm}. $$
-$$ \frac{10^7}{435.83} = 22{,}945, \quad 22{,}945 - 2330 = 20{,}615, \quad \frac{10^7}{20{,}615} = 485.1\ \text{nm}. $$
+$$ \frac{10^7}{\qty{404.66}{}} = \qty{24712}{}, \quad \qty{24712}{} - 2330 = \qty{22382}{}, \quad \frac{10^7}{\qty{22382}{}} = \qty{446.8}{}\ \text{nm}. $$
+$$ \frac{10^7}{\qty{435.83}{}} = \qty{22945}{}, \quad \qty{22945}{} - 2330 = \qty{20615}{}, \quad \frac{10^7}{\qty{20615}{}} = \qty{485.1}{}\ \text{nm}. $$
 
 *Look back.* The first distance is 42.1 nm, the second 49.3 nm. If you subtract nanometres, you get a wrong "vibration" that changes with the lamp. So always go through the wavenumbers. (A careful laboratory also corrects for the air. Light in air has a wave that is shorter by 3 parts in 10,000 than in empty space. Here this changes nothing that you would see.)
 :::

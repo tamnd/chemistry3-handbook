@@ -1,0 +1,11 @@
+key: nistpieces2026
+type: web
+title: "NIST Chemistry WebBook: gas phase thermochemistry of the methyl radical, the acetyl radical, acetone and carbon monoxide"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/chemistry/
+accessed: 2026-12-28
+open: true
+note: "Four pages opened. Heats of formation at 298 K: acetone -217.1 ± 0.5 kJ/mol (Chao and Zwolinski 1976), methyl 147 ± 1 and acetyl -12 ± 3 (Tsang 1996), carbon monoxide -110.53 ± 0.17 (CODATA). The works named there were not opened."
+uses:
+  P9/10: "The price of the bond between the CO group and a methyl group of acetone, 352 kJ/mol, and of the break of acetyl, 48.5 kJ/mol."

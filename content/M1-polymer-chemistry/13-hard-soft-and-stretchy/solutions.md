@@ -47,7 +47,7 @@ For the last part start from the volumes: 0.40 g of crystal and 0.60 g of tangle
 
 ::: solution exr:hrd-share-of-a-cap
 By @eq:hrd-share,
-$$ \frac{0.946}{0.900}\cdot\frac{0.045}{0.091} = 0.52 \qquad\text{and}\qquad \frac{0.946}{0.905}\cdot\frac{0.050}{0.091} = 0.57. $$
+$$ \frac{\qty{0.946}{}}{\qty{0.900}{}}\cdot\frac{\qty{0.045}{}}{\qty{0.091}{}} = \qty{0.52}{} \qquad\text{and}\qquad \frac{\qty{0.946}{}}{\qty{0.905}{}}\cdot\frac{\qty{0.050}{}}{\qty{0.091}{}} = \qty{0.57}{}. $$
 
 *Backwards.* One gram with 40 percent has the volume $0.40/0.946 + 0.60/0.855 = 0.4228 + 0.7018 = 1.1246$ cm³. Its density is $1/1.1246 = 0.889$ g/cm³.
 :::
@@ -114,7 +114,7 @@ The mass of the water that is pushed away gives you the volume.
 
 ::: solution exr:hrd-two-bottles
 *A.* It pushes $8.400 - 2.135 = 6.265$ g of water away, which is $6.265/0.998 = 6.278$ cm³. The density is $8.400/6.278 = 1.338$ g/cm³, and
-$$ w_\mathrm{c} = \frac{1.455}{1.338}\cdot\frac{0.003}{0.120} = 0.027. $$
+$$ w_\mathrm{c} = \frac{\qty{1.455}{}}{\qty{1.338}{}}\cdot\frac{\qty{0.003}{}}{\qty{0.120}{}} = \qty{0.027}{}. $$
 
 *B.* The volume is $6.986/0.998 = 7.000$ cm³ and the density 1.400 g/cm³. The share is $\frac{1.455}{1.400}\cdot\frac{0.065}{0.120} = 0.56$.
 

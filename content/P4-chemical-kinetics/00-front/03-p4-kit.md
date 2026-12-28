@@ -17,6 +17,7 @@ What the home labs need. The numbers on top are the chapters, and a large dot sa
 - **The thermometer** has no mercury in it.
 - **The peroxide** has 3 percent on its label and no more. Peroxide for hair or for a pool is stronger and burns the skin.
 - **The tincture of iodine** has 2 percent of iodine, and about half of it is alcohol. Somebody with an allergy to iodine is not at the table of this lab, the adult included.
+- **The dry yeast** is for Chapter 11 only. Somebody with an allergy to yeast or to moulds does not do this lab and is not in the room, the adult included.
 - **The syringes** are new, have no needle, and are never used again for a medicine or for food.
 - **The phone** films the scale, the cups and the clock. It is the best instrument of this kit, because you can look at a second as often as you want.
 
@@ -42,7 +43,7 @@ The rules in ten pictures.
 
 ## If something goes wrong {#sec:p4-first-aid}
 
-- **Call the emergency number at once** if somebody has trouble breathing, does not wake up or has a fit. Do the same if somebody may have swallowed a button battery. Do not wait for signs, and do not make the person vomit [@poisoncontrolfirstaid2026].
+- **Call the emergency number at once** if somebody has trouble breathing, does not wake up or has a fit. Do the same when lips, face or tongue swell [@nhsanaphylaxis2026], or if somebody may have swallowed a button battery. Do not wait for signs, and do not make the person vomit [@poisoncontrolfirstaid2026].
 - **Somebody has swallowed something else from a lab:** call the poison centre at once, and do not make the person vomit.
 - **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **On the skin:** rinse with running water.

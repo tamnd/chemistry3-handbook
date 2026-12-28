@@ -37,7 +37,7 @@ The program that drew the slices knows the answer. Do not read on before you hav
 | 150 | 0.7, 2.1, 3.5, 5.0 | 8.0 |
 
 The quotients are $35.0/16.4 = 2.13$ and $16.4/8.0 = 2.05$. The model has an activation energy of 105 kJ/mol. From the first quotient you get
-$$E_\mathrm{a} = \frac{8.314 \times 403.15 \times 413.15 \times \ln 2.13}{10}\ \mathrm{J/mol} = 105\ \mathrm{kJ/mol}.$$
+$$E_\mathrm{a} = \frac{\qty{8.314}{} \times \qty{403.15}{} \times \qty{413.15}{} \times \ln \qty{2.13}{}}{10}\ \mathrm{J/mol} = 105\ \mathrm{kJ/mol}.$$
 
 *How good can an eye be?* Say you are wrong by half a field at 130 °C. There the brown grows by about 0.11 fields a minute, so the time is wrong by 4.5 minutes, or 13 percent. For the quotient of two neighbours this makes the energy wrong by about 17 percent. Now use the first and the last row together. The step is 20 degrees and not 10, and the same slip makes only half of the error. *So measure over a wide range.* It costs nothing and helps more than sharper eyes.
 

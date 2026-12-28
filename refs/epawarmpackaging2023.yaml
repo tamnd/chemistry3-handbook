@@ -1,0 +1,12 @@
+key: epawarmpackaging2023
+type: report
+title: "Documentation for Greenhouse Gas Emission and Energy Factors Used in the Waste Reduction Model (WARM): Containers, Packaging, and Non-Durable Good Materials Chapters"
+publisher: U.S. Environmental Protection Agency
+number: EPA-530-R-23-021
+year: 2023
+url: https://www.epa.gov/system/files/documents/2023-12/warm_containers_packaging_and_non-durable_goods_materials_v16_dec.pdf
+accessed: 2026-12-28
+open: true
+note: "Version 16, December 2023. Energy of process and transport for one short ton of new and of recycled metal, glass, plastic and paper, in million Btu, and what a round of recycling keeps. United States. Our rows are in data/M3/embodied-energy."
+uses:
+  M3/14: "The energy of new material and of material from scrap, and what one round keeps."

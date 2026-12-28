@@ -42,7 +42,7 @@ From a step in volts to kJ/mol, for one electron and for two. The marks are thre
 Two electrons go from NADH to oxygen. What is it worth, and how many ATP would that be?
 
 *Solution.* The step is $\Delta E^{\circ\prime} = 0.82 - (-0.32) = 1.14$ V. So
-$$ \Delta G^{\circ\prime} = -2 \times 96.485 \times 1.14 = -220\ \mathrm{kJ/mol}. $$
+$$ \Delta G^{\circ\prime} = -2 \times \qty{96.485}{} \times \qty{1.14}{} = -220\ \mathrm{kJ/mol}. $$
 In a cell, ATP costs about 50 kJ/mol (Chapter 2). Four of them cost 200, and 20 are left.
 
 *Check.* The reaction is $\ce{NADH + H+ + 1/2 O2 -> NAD+ + H2O}$. Half a molecule of $\ce{O2}$ takes two electrons, so the count agrees. And the number is a ceiling. No machine gets everything, and Chapter 11 will find about two and a half ATP.
@@ -56,7 +56,7 @@ Now you can also see *why there are steps*. No reaction makes four ATP at one bl
 Succinate becomes fumarate and gives two electrons away. How much is its fall to oxygen worth? And could it fill NAD⁺ on the way?
 
 *Solution.* From +0.03 V to +0.82 V there are 0.79 V, and
-$$ \Delta G^{\circ\prime} = -2 \times 96.485 \times 0.79 = -152\ \mathrm{kJ/mol}. $$
+$$ \Delta G^{\circ\prime} = -2 \times \qty{96.485}{} \times \qty{0.79}{} = -152\ \mathrm{kJ/mol}. $$
 To NAD⁺ the step is $-0.32 - 0.03 = -0.35$ V. This gives +67.5 kJ/mol, a climb.
 
 *Check.* The fall from NADH and the fall from succinate differ by $220 - 152 = 68$ kJ/mol, which is exactly the climb. So succinate cannot fill NAD⁺. It needs another carrier, one that stands lower, and @sec:nad-flavin has it.

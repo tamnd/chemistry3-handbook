@@ -36,9 +36,9 @@ How often does a letter fall? Here you must keep two questions apart. How long d
 
 ::: example ex:dmg-one-letter-one-cell (One letter, one cell)
 A human cell has about 6.2 thousand million pairs, and each pair has one purine. Some 5000 of them fall off in a day. So for one purine the chance in a day is
-$$ k = \frac{5000}{6.2 \times 10^{9}} = 8.1 \times 10^{-7}\ \text{per day}. $$
+$$ k = \frac{5000}{\qty{6.2}{} \times 10^{9}} = \qty{8.1}{} \times 10^{-7}\ \text{per day}. $$
 The fall is a reaction of order one, and its half-life is
-$$ t_{1/2} = \frac{\ln 2}{k} = \frac{0.693}{8.1 \times 10^{-7}} = 8.6 \times 10^{5}\ \text{days} = 2350\ \text{years} . $$
+$$ t_{1/2} = \frac{\ln 2}{k} = \frac{\qty{0.693}{}}{\qty{8.1}{} \times 10^{-7}} = \qty{8.6}{} \times 10^{5}\ \text{days} = 2350\ \text{years} . $$
 
 *In a life.* A letter that you watch for 80 years stays with a chance of 98 percent. And still your cell loses 5000 before tomorrow.
 :::

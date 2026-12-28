@@ -62,7 +62,7 @@ Một chuỗi có 100 mắt xích, mỗi mắt xích dài 0,5 nm.
 Một khối nước hay có nhiệt độ nào, với ba kích thước. Các đường cong được vẽ cao bằng nhau. Tính từ @eq:ups-sigma-t.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: exercise exr:ups-cubes-of-air {level=2 kind=computation}
 Một micrômét khối không khí ở 25 °C và 1 bar chứa $2{,}43\times10^7$ phân tử.

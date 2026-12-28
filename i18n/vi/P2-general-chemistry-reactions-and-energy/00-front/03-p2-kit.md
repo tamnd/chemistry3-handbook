@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và trang an toàn
 source: content/P2-general-chemistry-reactions-and-energy/00-front/03-p2-kit.md
-source_hash: 3d0f4a9d
+source_hash: 1a209bbe
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -25,12 +25,13 @@ Bộ đồ dùng cho các bài thực hành ở nhà. Một chấm nghĩa là b�
 
 Số tiền là do chúng tôi ước tính cho cả bộ, chưa ai kiểm tra ở cửa hàng. Với các Chương 1 đến 10 và 13 thì ba bộ đầu là đủ. Mỗi bài có danh sách riêng với lượng chính xác, và danh sách ấy mới là danh sách để làm theo.
 
-Bốn điều cần nhớ khi đi mua:
+Năm điều cần nhớ khi đi mua:
 
 - **Baking soda và soda giặt** là hai chất với hai việc khác nhau. *Bột nở* lại là một thứ nữa, và nó làm hỏng bài thực hành.
 - **Hydrogen peroxide** yếu dần khi chai đã mở. Hãy mua một chai nhỏ, mới.
 - **Giấy pH** phải đo được từ 1 đến 14. Loại que thử dùng cho bể bơi đo được quá ít.
 - **Cồn iodine** chỉ dùng cho Chương 5 và Chương 6. Người dị ứng với iodine không làm hai bài này, và không ngồi ở bàn làm hai bài ấy. Uống phải cồn iodine thì bị ngộ độc: hãy đậy kín nó và để ngoài tầm với của trẻ em.
+- **Men nở khô** chỉ dùng cho Chương 3 và Chương 7. Người dị ứng với men hay nấm mốc không làm hai bài này, và không ở trong phòng khi làm hai bài ấy.
 
 ## An toàn trong mọi bài thực hành ở nhà
 
@@ -68,7 +69,7 @@ Mọi thứ trong các bài này đi ra theo bồn rửa của bếp hoặc theo
 
 Ở Việt Nam, số cấp cứu là 115, và nếu không gọi được thì gọi 113.
 
-- **Gọi số cấp cứu ngay lập tức** nếu có người gọi không tỉnh, khó thở hoặc co giật, hoặc đã nuốt phải pin cúc áo. Với các trường hợp còn lại, hãy gọi trung tâm chống độc.
+- **Gọi số cấp cứu ngay lập tức** nếu có người gọi không tỉnh, khó thở hoặc co giật, hoặc đã nuốt phải pin cúc áo. Cũng gọi số ấy khi có người bị sưng môi, sưng mặt hoặc sưng lưỡi [@nhsanaphylaxis2026]. Với các trường hợp còn lại, hãy gọi trung tâm chống độc.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026]. Nếu có một mảnh thép trong mắt, không dụi, và đi khám bác sĩ.
 - **Có mùi như ở bể bơi:** đó là chlorine. Hãy tháo pin nếu bạn làm được mà không phải cúi mặt trên cái cốc, rồi ra khỏi phòng và để không khí trong phòng thoát hết ra ngoài.
 - **Nuốt phải thứ gì:** gọi trung tâm chống độc ngay, và không gây nôn cho người ấy [@kasilo1991].

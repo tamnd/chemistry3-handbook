@@ -15,7 +15,8 @@ The surface is no molecule. It is a sum of four terms of two coordinates, and it
 | `extract/paths.csv` | Each step of these fifteen walks |
 | `extract/factors.csv` | One start and eight factors of the fixed step |
 | `extract/guesses.csv` | The curvatures that the learned walk from (−1.0, 0.8) guesses before each step |
-| `extract/basins.csv` | 2475 starts on a grid. The first line has $x$, the first column has $y$, and the letter names the valley where the learned walk ends: D deep, M middle, R right |
+| `extract/basins.csv` | 2475 starts on a grid. The first line has $x$, the first column has $y$, and the letter names the valley where the learned walk ends: L left, M middle, R right |
+| `extract/lab-fields.csv` | The sheet of the paper lab: 400 fields with height and slopes, and where a careful walker from each field ends. Columns A to T go with $y$ from −0.10 to 1.80, rows 1 to 20 with $x$ from −1.45 to 0.925 |
 
 The three rules are: `fixed`, a step of 0.0002 times the slope; `search`, a length that is halved until the height falls enough; `learned`, the rule of Broyden, Fletcher, Goldfarb and Shanno with no step longer than 0.2. A walk stops when the slope is below 0.001.
 

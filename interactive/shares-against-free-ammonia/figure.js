@@ -28,7 +28,7 @@ chbFigure("shares-against-free-ammonia", (function () {
       return { free: Math.pow(10, v.x), mean: mean, which: best, share: 100 * s[best], say: s[best] > 0.9 ? (best ? "full" : "bare") : s[best] > 0.6 ? "main" : "mixed" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", logs = LOGS[v.metal - 1], out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], i, k, n, d, s = shares(logs, v.x), top = [], names = [];
+      var vi = t.lang === "vi", logs = LOGS[v.metal - 1], out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], i, k, n, d, y, s = shares(logs, v.x), top = [], names = [];
       [0, 25, 50, 75, 100].forEach(function (a) { out.push(line("grid", X, py(a / 100), X + WIDE, py(a / 100)), text("num", X - 6, py(a / 100) + 4, String(a), "end")); });
       for (k = A; k <= B; k++) out.push(line("axis", px(k), Y, px(k), Y + 4), text("num", px(k), Y + 18, k === 0 ? "1" : k === 1 ? "10" : '10<tspan dy="-5" style="font-size:75%">−' + -k + "</tspan>"));
       out.push(line("axis", X, Y, X + WIDE, Y), text("lab", X, 22, (vi ? NAME.vi : NAME.en)[v.metal - 1], "start", ' style="font-weight:bold"'));
@@ -43,7 +43,10 @@ chbFigure("shares-against-free-ammonia", (function () {
         out.push('<path d="' + d + '" fill="none" stroke-width="2.2" ' + ink("stroke", INK[n]) + "/>");
         if (top[1] > 0.1) {
           k = Math.min(X + WIDE - 10, Math.max(X + 14, px(A + (B - A) * top[0] / 140)));
-          names.push(text("lab", k, py(top[1]) - 6, String(n), "middle", ' font-weight="bold" ' + ink("fill", INK[n])));
+          y = top[1];
+          // zinc: the tops of 2 and 3 lie on other curves, so their numbers stand on the free side of the falling part
+          if (v.metal === 4 && (n === 2 || n === 3)) { d = n === 2 ? -1.9 : -1.5; k = px(d) + 8; y = shares(logs, d)[n]; }
+          names.push(text("lab", k, py(y) - 6, String(n), "middle", ' font-weight="bold" ' + ink("fill", INK[n])));
         }
       }
       out.push('<line x1="' + px(v.x).toFixed(1) + '" y1="' + py(1) + '" x2="' + px(v.x).toFixed(1) + '" y2="' + Y + '" stroke-width="1.4" stroke-dasharray="5 4" ' + ink("stroke", "#B45309") + "/>");

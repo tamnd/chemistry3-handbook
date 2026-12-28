@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-04-too-hot-custard from figs/E3/e3-04-too-hot-custard.py, function custard; fig:egg-custard -->
-<metadata id="m3-figure">{"name": "e3-04-too-hot-custard", "source": "figs/E3/e3-04-too-hot-custard.py", "function": "custard", "labels": ["fig:egg-custard"], "sha256": "d9057cca4e71f8a2eec94c7a5beb1d01f0683f588ab9409d57e766af73c10349", "kind": "drawing", "alt": "Three equal cups filled to the same height. First, blue liquid with separate red balls. Second, a red net that fills the whole cup, with water in its gaps. Third, the red net has shrunk to the middle, its gaps are narrow, and clear water stands around it and above it."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-too-hot-custard", "source": "figs/E3/e3-04-too-hot-custard.py", "function": "custard", "labels": ["fig:egg-custard"], "sha256": "7aefce5dc5f9c3094a4ec70c19fd4258e3da36c83e96ce73e372c942a383a436", "kind": "drawing", "alt": "Three equal cups filled to the same height. First, blue liquid with separate red balls. Second, a red net that fills the whole cup, with water in its gaps. Third, the red net has shrunk to the middle, its gaps are narrow, and clear water stands around it and above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

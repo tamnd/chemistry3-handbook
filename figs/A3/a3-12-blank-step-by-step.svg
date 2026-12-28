@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-12-blank-step-by-step from figs/A3/a3-12-iron.py, function steps; fig:pre-blank-steps -->
-<metadata id="m3-figure">{"name": "a3-12-blank-step-by-step", "source": "figs/A3/a3-12-iron.py", "function": "steps", "labels": ["fig:pre-blank-steps"], "sha256": "1bff0316b96aabfd76a8f750a42b7486f724eed479c6be979c6026db27010815", "kind": "graph", "alt": "Five bars with iron in micrograms per litre: pure water 0.2, after a week in the bottle 0.4, with the cap 2.4, after the filter 2.9, after the vial 3.0. The step to the cap is by far the largest."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-blank-step-by-step", "source": "figs/A3/a3-12-iron.py", "function": "steps", "labels": ["fig:pre-blank-steps"], "sha256": "2c42ab1277c5764d72a556735e187632f6d6f57fc63001d87bb253a514e42d6e", "kind": "graph", "alt": "Five bars with iron in micrograms per litre: pure water 0.2, after a week in the bottle 0.4, with the cap 2.4, after the filter 2.9, after the vial 3.0. The step to the cap is by far the largest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure e3-05-amadori-shift from figs/E3/e3-05-molecules.py, function amadori; fig:mad-amadori-shift -->
-<metadata id="m3-figure">{"name": "e3-05-amadori-shift", "source": "figs/E3/e3-05-molecules.py", "function": "amadori", "labels": ["fig:mad-amadori-shift"], "sha256": "3dcb537ddefe2ddf0cf2ca84ed21a660a642494ab6a74e83d8dd04649b5382d9", "kind": "mechanism", "alt": "Left, the imine with a proton on nitrogen. A water molecule takes the hydrogen atom of carbon 2, its bond becomes the double bond from carbon 1 to carbon 2, and the C=N electrons go to nitrogen. Middle, a C=C bond with OH on carbon 2; an arrow goes from the oxygen pair to the C-O bond and one from the C=C bond to a proton at carbon 1. Right, the Amadori product with C=O at carbon 2 and CH2 at carbon 1."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-amadori-shift", "source": "figs/E3/e3-05-molecules.py", "function": "amadori", "labels": ["fig:mad-amadori-shift"], "sha256": "e11a88832f9857f2bb458a067eb8a5a5d0ce3b61f070815574c047a53b5674c0", "kind": "mechanism", "alt": "Left, the imine with a proton on nitrogen. A water molecule takes the hydrogen atom of carbon 2, its bond becomes the double bond from carbon 1 to carbon 2, and the C=N electrons go to nitrogen. Middle, a C=C bond with OH on carbon 2; an arrow goes from the oxygen pair to the C-O bond and one from the C=C bond to a proton at carbon 1. Right, the Amadori product with C=O at carbon 2 and CH2 at carbon 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

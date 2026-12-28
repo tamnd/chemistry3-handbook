@@ -1,0 +1,11 @@
+key: psi4program2026
+type: web
+title: "Psi4: Open-source quantum chemistry, licence file"
+publisher: Psi4 developers
+year: 2026
+url: https://github.com/psi4/psi4/blob/master/COPYING.LESSER
+accessed: 2026-12-28
+open: true
+note: "GNU Lesser General Public License, version 3."
+uses:
+  Q2/01: "The licence of a program that the box on installing names."

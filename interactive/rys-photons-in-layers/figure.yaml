@@ -1,0 +1,54 @@
+# P10, Chapter 5. A hundred photons at layers of water, each one half layer thick. How deep a photon gets, in half layers, is the logarithm to the base two of a number that chance draws, so each layer lets one half through in the mean.
+# The numbers of chance come from a fixed start for each group: s(k+1) = 16807 s(k) mod 2147483647. The still picture is figs/P10/p10-05-layers.py, with another start. The checks were computed in Python.
+inputs:
+  - key: layers
+    label: {en: "Half layers", vi: "Số lớp, mỗi lớp giảm một nửa"}
+    min: 0
+    max: 8
+    step: 1
+    start: 4
+  - key: group
+    label: {en: "Another hundred photons", vi: "Một trăm photon khác"}
+    min: 1
+    max: 30
+    step: 1
+    start: 1
+readout:
+  - key: left
+    label: {en: "Photons that got through", vi: "Số photon đi qua"}
+    digits: 0
+  - key: mean
+    label: {en: "Expected in the mean", vi: "Số mong đợi trung bình"}
+    digits: 1
+say:
+  none:
+    en: "Nothing stands in the way. All hundred get through."
+    vi: "Không có gì chắn đường. Cả một trăm photon đều đi qua."
+  many:
+    en: "Each layer stops about a half of what reaches it. Choose another hundred: the number moves a little."
+    vi: "Mỗi lớp chặn khoảng một nửa số photon tới nó. Chọn một trăm photon khác, con số sẽ thay đổi một chút."
+  few:
+    en: "Few are left, and chance is loud. Nobody can say which photon gets through."
+    vi: "Còn lại ít photon, và ngẫu nhiên hiện rõ. Không ai nói trước được photon nào đi qua."
+  empty:
+    en: "This time none got through. With a thousand times as many photons some would."
+    vi: "Lần này không photon nào đi qua. Với số photon nhiều gấp nghìn lần thì sẽ có vài photon đi qua."
+checks:
+  - in: {layers: 4, group: 1}
+    out: {left: 7, mean: 6.25000000000, say: few}
+  - in: {layers: 0, group: 1}
+    out: {left: 100, mean: 100.000000000, say: none}
+  - in: {layers: 1, group: 1}
+    out: {left: 53, mean: 50.0000000000, say: many}
+  - in: {layers: 1, group: 9}
+    out: {left: 52, mean: 50.0000000000, say: many}
+  - in: {layers: 3, group: 17}
+    out: {left: 13, mean: 12.5000000000, say: many}
+  - in: {layers: 8, group: 1}
+    out: {left: 1, mean: 0.390625000000, say: few}
+  - in: {layers: 8, group: 30}
+    out: {left: 0, mean: 0.390625000000, say: empty}
+  - in: {layers: 6, group: 12}
+    out: {left: 0, mean: 1.56250000000, say: empty}
+  - in: {layers: 8, group: 2}
+    out: {left: 0, mean: 0.390625000000, say: empty}

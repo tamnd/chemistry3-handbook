@@ -1,1 +1,0 @@
-- Fixed: T2 Chapter 7: the answer on cold oil now says that co-flow cannot reach the four given temperatures, the summary names milk on both sides of the thin plates, and the share of the measured box falls by one or two percent.

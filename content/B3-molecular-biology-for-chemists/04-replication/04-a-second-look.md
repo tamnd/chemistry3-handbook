@@ -56,7 +56,7 @@ Take round numbers. A right end goes on 1000 times in a second and is cut 50 tim
 If two things can happen with the rates $a$ and $b$, the first one happens in the share $a/(a + b)$ of all cases. So of the wrong ends
 $$ \frac{1}{1 + 99} = \frac{1}{100} $$
 goes on and stays in. The second look makes the copy 100 times better. And of the right ends
-$$ \frac{50}{1000 + 50} = 4.8\ \text{percent} $$
+$$ \frac{50}{1000 + 50} = \qty{4.8}{}\ \text{percent} $$
 are cut for nothing.
 
 *What does this cost?* About one letter in twenty goes in, is cut out and goes in again. For each of them the cell pays a full set of three phosphates.

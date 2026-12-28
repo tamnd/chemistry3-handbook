@@ -18,7 +18,7 @@ Ba nguyên tử xếp thành hàng, hai độ dài chưa biết, và một con s
 
 Moment ấy phụ thuộc hai độ dài ra sao? Với các nguyên tử xếp thành hàng, có một công thức không cần đến khối tâm. Lấy từng *cặp* nguyên tử, nhân hai khối lượng với bình phương khoảng cách của chúng, cộng lại, rồi chia cho toàn bộ khối lượng $M$:
 $$ I = \frac{m_\mathrm{O}m_\mathrm{C}\,r_1^2 + m_\mathrm{C}m_\mathrm{S}\,r_2^2 + m_\mathrm{O}m_\mathrm{S}\,(r_1+r_2)^2}{M} . $$ {#eq:rgd-three-in-a-row}
-Hãy thử nó với hai nguyên tử. Khi ấy chỉ có một cặp, và $m_1m_2r^2/(m_1+m_2)$ chính là $m_\mathrm{r}r^2$, đúng như phải thế.
+Hãy thử nó với hai nguyên tử. Khi ấy chỉ có một cặp, và $m_1m_2r^2/(m_1+m_2)$ chính là $m_\mathrm{r}r^2$, đúng như mong muốn.
 
 Nếu $I$ đã cố định, O-C dài hơn thì phải trả bằng C-S ngắn hơn. Mọi cặp độ dài được phép nằm trên một đường cong. Phân tử thật là một điểm của đường ấy, và một chiếc lược không nói được là điểm nào.
 
@@ -57,7 +57,7 @@ Rút $z_\mathrm{O}$ từ phương trình thứ nhất rồi đưa vào phương 
 
 Mẹo này là công việc hằng ngày của những người đo hình dạng phân tử. Muốn tìm chỗ của nguyên tử nào, bạn cần một lần thay nguyên tử ấy.
 
-## Vì sao một cặp khác nói khác đi {#sec:rgd-pairs-disagree}
+## Vì sao một cặp khác lại cho kết quả khác {#sec:rgd-pairs-disagree}
 
 Bây giờ là phép thử. Vẫn lấy phân tử thường gặp ấy, nhưng thay một nguyên tử khác.
 
@@ -68,7 +68,7 @@ Bây giờ là phép thử. Vẫn lấy phân tử thường gặp ấy, nhưng 
 | ³³S thay ³²S | 6004,922 | 116,31 | 155,95 |
 | ¹⁸O thay ¹⁶O | 5704,861 | 115,51 | 156,59 |
 
-Ba dòng đầu khớp nhau trong vòng 0,02 pm. Dòng cuối lệch 0,8 pm. Các tần số tốt đến bảy chữ số hoặc hơn, nên đó không phải lỗi của máy (@fig:rgd-crossings).
+Ba dòng đầu khớp nhau trong vòng 0,02 pm. Dòng cuối lệch 0,8 pm. Các tần số chính xác đến bảy chữ số hoặc hơn, nên đó không phải lỗi của máy (@fig:rgd-crossings).
 
 ::: figure fig:rgd-crossings {fig=p5-03-crossings-that-miss width=1}
 Các chỗ cắt, phóng to nhiều lần. Đường nằm ngang là đường cong của phân tử thường gặp, và bốn đường kia được vẽ bằng khoảng cách của chúng đến đường ấy, tính bằng phần nghìn picômét. Chúng không cắt nó ở cùng một điểm. Cả hình chỉ rộng 2 pm. Tính từ các hằng số đo được [@nisttriatomic].
@@ -80,7 +80,7 @@ Lỗi nằm trong câu "cả hai liên kết dài như cũ". *Thung lũng* thì 
 Một thung lũng, hai phân tử. Phân tử nặng hơn nằm sâu hơn, và điểm giữa của chuyển động nằm lệch sang trái một chút. Chênh lệch được vẽ to hơn thật rất nhiều.
 :::
 
-Chừng ấy có đủ gây ra 0,8 pm không? Đủ, vì cách tính của chúng ta biến một thứ nhỏ thành lớn. Chúng ta tìm chỗ đứng từ một *hiệu* nhỏ của hai moment lớn. Chỉ cần thêm một phần 20 000 vào moment quán tính của phân tử có ¹⁸O, kết quả đã dời từ 115,51 sang 115,74 pm. Làm như thế với ³⁴S thì O-C dời cả một picômét.
+Chừng ấy có đủ gây ra 0,8 pm không? Đủ, vì cách tính của chúng ta biến một thứ nhỏ thành lớn. Chúng ta tìm chỗ đứng từ một *hiệu* nhỏ của hai moment lớn. Moment quán tính của phân tử có ¹⁸O chỉ cần tăng thêm một phần hai mươi nghìn là kết quả đã dời từ 115,51 sang 115,74 pm. Làm như thế với ³⁴S thì O-C dời cả một picômét.
 
 Vậy "độ dài của liên kết" là gì? Mỗi phân tử có một độ dài trung bình ở trạng thái thấp nhất, và các giá trị trung bình này khác nhau ở chữ số thứ năm hoặc thứ sáu. Nằm dưới tất cả là một điểm thấp nhất của thung lũng. Một độ dài có sáu chữ số không có nghĩa gì cho đến khi có người nói đó là độ dài nào.
 

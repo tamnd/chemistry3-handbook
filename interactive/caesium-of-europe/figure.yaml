@@ -1,0 +1,52 @@
+# P10, chapter 14. The region of the paper meusburger2020: 3.9 PBq from the tests on the ground in 1963 and 3.1 PBq from the end of April 1986. Decay only, with the
+# half-life of 30.08 years. The time runs from the middle of 1963 (1963.5) and from the end of April 1986 (1986.3) to the end of the chosen year.
+# "half": the sum is less than a half of what it was at the end of 1986. The checks come from a second program in Python.
+# By hand, end of 2026: 3.9 * 2^-(63.5/30.08) = 0.90 and 3.1 * 2^-(40.7/30.08) = 1.21; share of the newer part 0.57.
+inputs:
+  - key: year
+    label: {en: "End of the year", vi: "Cuối năm"}
+    min: 1963
+    max: 2060
+    step: 1
+    start: 2009
+readout:
+  - key: old
+    label: {en: "From the tests, in PBq", vi: "Từ các vụ thử, tính bằng PBq"}
+    digits: 2
+  - key: fresh
+    label: {en: "From April 1986, in PBq", vi: "Từ tháng 4 năm 1986, tính bằng PBq"}
+    digits: 2
+  - key: share
+    label: {en: "Share of the part from 1986, in percent", vi: "Phần có từ năm 1986, tính bằng phần trăm"}
+    digits: 0
+say:
+  one:
+    en: "One spring only. The caesium of the tests decays, a half in 30 years."
+    vi: "Chỉ có một mùa xuân. Xesi từ các vụ thử phân rã, một nửa trong 30 năm."
+  two:
+    en: "Two springs in one soil. Both parts shrink by the same factor, so the share of each stays as it is."
+    vi: "Hai mùa xuân trong một lớp đất. Cả hai phần giảm theo cùng một hệ số, nên tỉ phần của mỗi phần giữ nguyên."
+  half:
+    en: "Less than a half of the sum of 1986 is left. The share of each part is still the same as in 1986."
+    vi: "Còn lại chưa tới một nửa tổng lượng của năm 1986. Tỉ phần của mỗi phần vẫn như năm 1986."
+checks:
+  - in: {year: 1963}
+    out: {old: 3.855323130853, fresh: 0.000000000000, share: 0.000000000000, say: one}
+  - in: {year: 1975}
+    out: {old: 2.923943863369, fresh: 0.000000000000, share: 0.000000000000, say: one}
+  - in: {year: 1985}
+    out: {old: 2.322162294542, fresh: 0.000000000000, share: 0.000000000000, say: one}
+  - in: {year: 1986}
+    out: {old: 2.269263474616, fresh: 3.050396834204, share: 57.341947739522, say: two}
+  - in: {year: 2000}
+    out: {old: 1.643530912872, fresh: 2.209272545748, share: 57.341947739522, say: two}
+  - in: {year: 2009}
+    out: {old: 1.335700417954, fresh: 1.795479622330, share: 57.341947739522, say: two}
+  - in: {year: 2016}
+    out: {old: 1.136725333457, fresh: 1.528012677824, share: 57.341947739522, say: two}
+  - in: {year: 2017}
+    out: {old: 1.110830748543, fresh: 1.493204573464, share: 57.341947739522, say: half}
+  - in: {year: 2026}
+    out: {old: 0.902774072264, fresh: 1.213529941692, share: 57.341947739522, say: half}
+  - in: {year: 2060}
+    out: {old: 0.412400429689, fresh: 0.554358266116, share: 57.341947739522, say: half}

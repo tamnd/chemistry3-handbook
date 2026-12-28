@@ -32,7 +32,7 @@ It goes with one over the pressure. Nothing else in the formula can be changed m
 How far does a molecule fly between two hits at 25 °C, with $\sigma = \qty{0.50}{nm^2}$: in air of $10^5$ Pa, and at $10^{-3}$ Pa?
 
 *In air.* $k_\mathrm{B}T = \qty{1.381e-23}{J/K} \times \qty{298}{K} = \qty{4.12e-21}{J}$. So
-$$ \ell = \frac{\qty{4.12e-21}{J}}{1.414 \times \qty{0.50e-18}{m^2} \times \qty{1e5}{Pa}} = \qty{5.8e-8}{m} . $$
+$$ \ell = \frac{\qty{4.12e-21}{J}}{\qty{1.414}{} \times \qty{0.50e-18}{m^2} \times \qty{1e5}{Pa}} = \qty{5.8e-8}{m} . $$
 This is 58 nm, less than a thousandth of the thickness of a hair.
 
 *In the vacuum.* The pressure is $10^8$ times smaller, so the way is $10^8$ times longer: 5.8 m.

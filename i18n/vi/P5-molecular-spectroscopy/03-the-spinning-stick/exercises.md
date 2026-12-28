@@ -56,7 +56,7 @@ Hydrogen chloride ở 298 K có $\theta/T = 0{,}0504$.
 :::
 
 ::: exercise exr:rgd-warm-or-cold {level=2 kind=data}
-Từ độ cao các vạch, có người đã tính ra đám đông của một khí carbon monoxide. Số phân tử có $J$ = 3 gấp 1,80 lần số phân tử có $J$ = 1. Con số này do chúng tôi tự nghĩ ra.
+Từ độ cao các vạch, có người đã tính ra đám đông của một mẫu khí carbon monoxide. Số phân tử có $J$ = 3 gấp 1,80 lần số phân tử có $J$ = 1. Con số này do chúng tôi tự nghĩ ra.
 
 - *(a)* Hãy chứng tỏ rằng $N_3/N_1 = \tfrac73\,\mathrm{e}^{-10\,\theta/T}$.
 - *(b)* Khí ấm đến đâu?
@@ -79,7 +79,7 @@ Vạch thứ nhất của hydrogen chloride đứng ở 20,878 cm⁻¹ và vạc
 - *(a)* Vạch đầu tiên của $\ce{^{13}C^{16}O}$ nằm cao hơn hay thấp hơn? Viết ước đoán của bạn bằng phần trăm.
 - *(b)* Tính chỗ của nó khi liên kết vẫn dài như cũ.
 - *(c)* Bây giờ hãy lật đến phần lời giải và lấy con số đo được ở đó. Nó cách số của bạn bao xa, và về phía nào?
-- *(d)* Phía của sự khác nhau ấy dạy gì về độ dài liên kết?
+- *(d)* Số đo lệch về phía ấy cho biết gì về độ dài liên kết?
 :::
 
 ::: exercise exr:rgd-how-often {level=2 kind=estimation}
@@ -96,8 +96,8 @@ Trong một cái máy nào đó, vạch đầu tiên của carbonyl sulfide rộ
 
 - *(a)* Độ dời lớn lên theo điện trường như thế nào?
 - *(b)* Điện trường nào làm vạch dời đi đúng bằng bề rộng của nó?
-- *(c)* Một phân tử khác có cùng $B$ và nửa lưỡng cực. Nó cần điện trường nào?
-- *(d)* Lưỡng cực của carbon monoxide là 0,110 D và $B$ của nó là 57 636 MHz; carbonyl sulfide có 0,715 D và 6081 MHz. Trong 1000 V/cm, vạch của carbon monoxide dời đi bao xa? Vì sao người ta đo lưỡng cực của nó trong những điện trường mạnh hơn nhiều?
+- *(c)* Một phân tử khác có cùng $B$ nhưng lưỡng cực chỉ bằng một nửa. Nó cần điện trường nào?
+- *(d)* Lưỡng cực của carbon monoxide là 0,110 D và $B$ của nó là 57 636 MHz; carbonyl sulfide có 0,715 D và 6081 MHz. Trong điện trường 1000 V/cm, vạch của carbon monoxide dời đi bao xa? Vì sao người ta đo lưỡng cực của nó trong những điện trường mạnh hơn nhiều?
 :::
 
 ::: exercise exr:rgd-comb-to-ladder {level=2 kind=derivation views=true}
@@ -146,10 +146,10 @@ Hydrogen cyanide là một phân tử thẳng, H-C-N, và là một trong nhữn
 :::
 
 ::: exercise exr:rgd-why-oxygen-is-short {level=3 kind=derivation}
-Trong bảng của @sec:rgd-pairs-disagree, việc thay oxygen cho một liên kết O-C ngắn hơn 0,8 pm và một liên kết C-S dài hơn 0,6 pm so với đúng ra. Hãy giải thích cả hai dấu.
+Trong bảng của @sec:rgd-pairs-disagree, việc thay oxygen cho ra một liên kết O-C quá ngắn, thiếu 0,8 pm, và một liên kết C-S quá dài, thừa 0,6 pm. Hãy giải thích vì sao một bên thiếu và một bên thừa.
 
 - *(a)* Phân tử nặng có các liên kết hơi ngắn hơn. So với một cây gậy cứng, moment đo được của nó quá lớn hay quá nhỏ?
-- *(b)* Điều đó làm gì với $\Delta I$ và với $z_\mathrm{O}$?
+- *(b)* Điều đó làm $\Delta I$ và $z_\mathrm{O}$ lệch về phía nào?
 - *(c)* Việc thay lưu huỳnh đặt oxygen ở 168,43 pm. $\Delta I$ nào ứng với chỗ này, và còn thiếu mấy phần vạn của moment (885 874 u pm²)?
 - *(d)* Vì sao liên kết C-S tính ra lại quá dài?
 :::

@@ -21,25 +21,25 @@ readout:
     unit: "mV"
     digits: 1
   - key: share
-    label: {en: "Share of the perfect slope", vi: "Tỉ lệ so với độ dốc hoàn hảo"}
+    label: {en: "Share of the perfect slope", vi: "Bằng bao nhiêu phần của độ dốc hoàn hảo"}
     unit: "%"
     digits: 0
   - key: cup
-    label: {en: "pH that the cup is given", vi: "pH được gán cho cốc"}
+    label: {en: "pH that the cup is given", vi: "pH ghi cho cái cốc"}
     digits: 2
 say:
   good:
     en: "The line has nearly the perfect slope. The cup never moved, but its pH moves with each of your two readings."
-    vi: "Đường thẳng có độ dốc gần bằng độ dốc hoàn hảo. Cốc không hề đổi, nhưng pH của nó đổi theo từng số đọc của bạn."
+    vi: "Đường thẳng có độ dốc gần bằng độ dốc hoàn hảo. Cái cốc không hề thay đổi, nhưng pH ghi cho nó dời theo từng số đọc của bạn."
   tired:
     en: "The line is a little too flat. An old glass gives such a line, and the two buffers still correct for it."
-    vi: "Đường thẳng hơi quá thoải. Màng thuỷ tinh cũ cho đường như thế, và hai dung dịch đệm vẫn hiệu chỉnh được."
+    vi: "Đường thẳng thoải hơn mức đúng một chút. Thuỷ tinh cũ cho một đường như thế, và hai dung dịch đệm vẫn hiệu chỉnh được."
   flat:
     en: "The line is much too flat. Something is wrong with the glass or with a buffer."
-    vi: "Đường thẳng quá thoải. Có điều gì đó không ổn ở màng thuỷ tinh hoặc ở một dung dịch đệm."
+    vi: "Đường thẳng thoải quá nhiều. Có gì đó không ổn ở thuỷ tinh hoặc ở một dung dịch đệm."
   steep:
     en: "The line is steeper than nature allows at 25 °C. One of the two readings must be wrong."
-    vi: "Đường thẳng dốc hơn mức tự nhiên cho phép ở 25 °C. Một trong hai số đọc phải sai."
+    vi: "Đường thẳng dốc hơn mức tự nhiên cho phép ở 25 °C. Chắc chắn một trong hai số đọc đã sai."
 # Computed with Python from the law of Nernst.
 checks:
   - in: {four: 177.5, seven: 0}

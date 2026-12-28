@@ -1,0 +1,16 @@
+key: sulzner2025
+type: article
+title: "A dual experimental-theoretical perspective on ESPT photoacids and their challenges ahead"
+authors: [N. Sülzner, G. Jung, P. Nuernberger]
+journal: "Chemical Science"
+year: 2025
+volume: "16"
+issue: "4"
+pages: "1560-1596"
+doi: 10.1039/d4sc07148d
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY-NC 3.0. Read in parts at Europe PMC (PMC11697080): the strength of the naphthols, the times of pyranine and of the strong photoacid B in five liquids, and the three ways to a pKa*."
+uses:
+  P9/99: "A line in the list of the data, on the page of credits."
+  P9/08: "How quickly a proton leaves, in five liquids, and the second value for 2-naphthol."

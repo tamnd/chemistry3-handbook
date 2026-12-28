@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p8-01-error-drop-tail from figs/P8/p8-01-error-drop-tail.py, function drop_tail; fig:dro-error-drop-tail -->
-<metadata id="m3-figure">{"name": "p8-01-error-drop-tail", "source": "figs/P8/p8-01-error-drop-tail.py", "function": "drop_tail", "labels": ["fig:dro-error-drop-tail"], "sha256": "e0957f7c624502ff5903ba31a6df49fdb10c0e14ecbc9ba88ffef6b5ae231d30", "kind": "drawing", "alt": "Left, a drop with a sharp tail, crossed out. Middle, the same drop with blue arrows that pull its tail down and in. Right, three real raindrops of 1, 3 and 6 millimetres: a ball, a slightly flat one, and one like a bun."}</metadata>
+<metadata id="m3-figure">{"name": "p8-01-error-drop-tail", "source": "figs/P8/p8-01-error-drop-tail.py", "function": "drop_tail", "labels": ["fig:dro-error-drop-tail"], "sha256": "c7957205b2a4baa2b99d394565a28decce19141d2783c15ce005f6f4a176d9b0", "kind": "drawing", "alt": "Left, a drop with a sharp tail, crossed out. Middle, the same drop with blue arrows that pull its tail down and in. Right, three real raindrops of 1, 3 and 6 millimetres: a ball, a slightly flat one, and one like a bun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

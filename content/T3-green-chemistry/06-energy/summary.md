@@ -24,7 +24,7 @@ Warm, stir, part, dry, and the plug. Beside each stands the number that decides 
 
 | Formula | Meaning | Where |
 | ------------------------------ | ------------------------------------------ | ---------------- |
-| $Q_\mathrm{dry} = 2.59\,(1-w)/w$ | MJ to dry one kilogram from the share $w$ in water | @eq:nrj-drying |
+| $Q_\text{dry} = 2.59\,(1-w)/w$ | MJ to dry one kilogram from the share $w$ in water | @eq:nrj-drying |
 | $2.59\,(1/w_1 - 1/w_2)$ | MJ to boil down from $w_1$ to $w_2$ | @exr:nrj-drying-law |
 | $W = 119{,}627/(\lambda\Phi\eta M)$ | MJ of current for one kilogram with a lamp | @eq:nrj-lamp |
 | $W = zFU/(\eta M)$ | current for a product with $z$ electrons | @eq:nrj-current |

@@ -12,7 +12,7 @@ chbFigure("twn-set-the-current", (function () {
     model: function (v) { var w = GREEN * v.g / 1000, d = w - ROUTE; return { water: w, more: d, say: Math.abs(d) < 0.1 ? "same" : d < 0 ? "less" : "more" }; },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', x = X(v.g);
-      out += text(8, 18, vi ? "tấn cacbon đioxit cho 1 tấn amoniac" : "t of carbon dioxide for 1 t of ammonia", "start");
+      out += text(8, 18, vi ? "tấn carbon dioxide cho 1 tấn ammonia" : "t of carbon dioxide for 1 t of ammonia", "start");
       out += box(300, 9, 11, 11, WATER) + text(316, 19, vi ? "từ nước" : "from water", "start") + box(300, 25, 11, 11, GAS) + text(316, 35, vi ? "từ khí" : "from gas", "start");
       [0, 1, 2, 3, 4, 5, 6, 7].forEach(function (p) { out += '<line class="grid" x1="' + L + '" y1="' + Y(p).toFixed(1) + '" x2="' + R + '" y2="' + Y(p).toFixed(1) + '"/>' + text(L - 6, Y(p) + 4, String(p), "end"); });
       [0, 100, 200, 300, 400, 500, 600, 700].forEach(function (p) { out += text(p === 700 ? R - 10 : X(p), FOOT + 16, String(p)); });
@@ -20,7 +20,7 @@ chbFigure("twn-set-the-current", (function () {
       out += '<line x1="' + X(0) + '" y1="' + Y(0) + '" x2="' + X(700) + '" y2="' + Y(0.7 * GREEN).toFixed(1) + '" stroke="' + WATER + '" stroke-width="2.4"/>';
       out += '<line class="ref" x1="' + x.toFixed(1) + '" y1="' + FOOT + '" x2="' + x.toFixed(1) + '" y2="' + TOP + '"/>';
       out += box(x - 4, Y(ROUTE) - 4, 8, 8, GAS) + '<circle cx="' + x.toFixed(1) + '" cy="' + Y(m.water).toFixed(1) + '" r="5.5" fill="' + WATER + '"/>';
-      return out + text((L + R) / 2, FOOT + 38, vi ? "g cacbon đioxit cho 1 kWh điện" : "g of carbon dioxide for 1 kWh of electricity");
+      return out + text((L + R) / 2, FOOT + 38, vi ? "g carbon dioxide cho 1 kWh điện" : "g of carbon dioxide for 1 kWh of electricity");
     },
   };
 })());

@@ -1,0 +1,11 @@
+key: nhschemicalburns2026
+type: web
+title: "Acid and chemical burns"
+publisher: NHS
+year: 2026
+url: https://www.nhs.uk/conditions/acid-and-chemical-burns/
+accessed: 2026-12-28
+open: true
+note: First aid for a chemical burn. Call for help, take off clothes with the chemical on them, brush dry chemicals off the skin, then running water for about 1 hour, and no cream on the burn. The year is the year of reading.
+uses:
+  P8/07: "First aid for quicklime from a drying bag on the skin."

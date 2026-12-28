@@ -44,7 +44,7 @@ $$ \qty{144.91}{} + \qty{43.77}{} + \qty{0.03}{} = \qty{188.71}{} $$
 tính bằng J/(K mol). Khoảng hụt so với cuốn sổ thứ nhất là
 $$ \qty{188.71}{J/(K mol)} - \qty{185.44}{J/(K mol)} = \qty{3.27}{J/(K mol)}. $$
 
-*Nhìn lại.* Khoảng hụt chưa đến 2 % của tổng. Bạn có thể nhún vai bỏ qua. Nhưng độ không chắc chắn của cuốn sổ nhiệt chỉ chừng 0,2 J/(K mol) [@feistel2006, section 4.2]. Vậy khoảng hụt lớn gấp hơn mười lăm lần độ không chắc chắn.
+*Nhìn lại.* Khoảng hụt chưa đến 2 % của tổng. Bạn có thể nhún vai bỏ qua. Nhưng độ không đảm bảo của cuốn sổ nhiệt chỉ chừng 0,2 J/(K mol) [@feistel2006, section 4.2]. Vậy khoảng hụt lớn gấp hơn mười lăm lần độ không đảm bảo.
 :::
 
 ::: figure fig:lef-from-spectrum {fig=p6-09-steam-from-its-spectrum width=1}
