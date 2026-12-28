@@ -165,6 +165,6 @@ def table(c, x, y, widths, rows, step=0.62, head=True, colours=None):
         c.segment((x, y - 0.33), (x + sum(widths), y - 0.33), color=GREY, width=0.8)
 
 
-__all__ = ["ALL", "BAG", "BLUE", "BY", "COTTON", "COUNT", "CUP", "CURRENT", "FOUR", "GREY", "HANDS", "LINED", "MASS", "MONTH", "NAPPIES", "ONE_COTTON", "ONE_THIN", "OUT", "PAPER",
+__all__ = ["ALL", "BAG", "BLUE", "BY", "COTTON", "COUNT", "CL2", "CUP", "CURRENT", "FOUR", "GREY", "H2", "HANDS", "LINED", "MASS", "MONTH", "NAOH", "NAPPIES", "ONE_COTTON", "ONE_THIN", "OUT", "PAPER",
            "PAPER_CUP", "PER_KG", "PER_KG_KWH", "PRICE", "REPORT", "SAVED", "THIN", "TIES", "UK", "WARM", "bag", "bar", "graph", "money_share", "mug", "pairs", "phi", "rect", "right", "shares",
            "table", "tie", "words"]
