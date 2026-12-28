@@ -15,7 +15,7 @@ def prices():
 
 
 @figure("q2-02-error-against-price", size=(FULL, 3.3), aspect="auto", kind="graph",
-        alt="A graph with the processor time for twenty molecules to the right and the mean size of the error upwards, both on scales with equal steps for equal factors. Eleven points. They fall from the upper left to the lower right, but not on one line.")
+        alt="A graph with the processor time for eighteen molecules to the right and the mean size of the error upwards, both on scales with equal steps for equal factors. Nine points. They fall from the upper left to the lower right, but not on one line.")
 def price(c):
     page(c, FULL, 3.3)
     data = prices()
@@ -34,4 +34,4 @@ def price(c):
         computed(c, at, COLOUR[m], r=2.8)
         c.text(at, STRUT + level(m, basis), pos=WHERE.get((m, basis), "right"), gap=4, color=COLOUR[m], size="small")
     c.text((0.05, 8.0), STRUT + "mean size of the error, kJ/mol", pos="right", gap=0)
-    c.text((7.3, 0.25), STRUT + "processor time for twenty molecules, s")
+    c.text((7.3, 0.25), STRUT + "processor time for eighteen molecules, s")

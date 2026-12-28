@@ -12,13 +12,13 @@ def mean(folder):
 
 
 @figure("q2-02-same-method-other-question", size=(FULL, 3.0), kind="drawing",
-        alt="Two upright scales. The left one has the mean error for fifteen reactions, the right one for fifteen gaps between shapes. A line joins the two places of each method, and some of the lines cross.")
+        alt="Two upright scales. The left one has the mean error for fifteen reactions, the right one for four gaps between shapes. A line joins the two places of each method, and some of the lines cross.")
 def other(c):
     page(c, FULL, 3.0)
     left, right = mean("methods-15"), mean("alkane-shapes")
     both = [k for k in right if k in left]
     top, x0, x1 = [max(s[k] for k in both) for s in (left, right)], 4.4, 9.0
-    for x, high, words in ((x0, top[0], "fifteen reactions"), (x1, top[1], "fifteen gaps")):
+    for x, high, words in ((x0, top[0], "fifteen reactions"), (x1, top[1], "four gaps")):
         c.arrow((x, 0.6), (x, 6.6), color="muted", width=1.0)
         c.text((x, 7.1), STRUT + words)
         c.text((x, 0.3), STRUT + "0", color="muted")

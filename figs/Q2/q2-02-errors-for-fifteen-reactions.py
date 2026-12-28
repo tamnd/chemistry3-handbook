@@ -1,4 +1,4 @@
-"""Q2, Chapter 2, fig:lev-errors. The errors of eleven methods for fifteen reactions. Data: data/Q2/methods-15, errors.csv."""
+"""Q2, Chapter 2, fig:lev-errors. The errors of nine methods for fifteen reactions. Data: data/Q2/methods-15, errors.csv."""
 from _q2_02 import COLOUR, FULL, INK, STRUT, computed, figure, frame, level, page, table
 
 EDGE = 130
@@ -12,7 +12,7 @@ def boxes():
 
 
 @figure("q2-02-errors-for-fifteen-reactions", size=(FULL, 3.6), aspect="auto", kind="graph",
-        alt="Eleven rows, one for each method with its set. In each row fifteen points for the errors of fifteen reactions, to the left and to the right of zero. In the upper rows the points lie far apart, and in the lowest row they lie close to zero.")
+        alt="Nine rows, one for each method with its set. In each row fifteen points for the errors of fifteen reactions, to the left and to the right of zero. In the upper rows the points lie far apart, and in the lowest row they lie close to zero.")
 def errors(c):
     page(c, FULL, 3.6)
     f = frame(c, (-EDGE, EDGE), (0, 11), (3.5, 1.05, 12.3, 8.75))

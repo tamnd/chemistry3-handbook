@@ -2,11 +2,11 @@
 title: The Map of Methods
 ---
 
-::: figure fig:lev-opening {fig=q2-02-opening-eleven-boxes width=1}
-The shop of this chapter. Eleven boxes, one and the same thing in each. On each box stand the time that one energy of ethanol took, and how far the box was wrong, on average, for fifteen reactions. Both were computed here.
+::: figure fig:lev-opening {fig=q2-02-opening-nine-boxes width=1}
+The shop of this chapter. Nine boxes, one and the same thing in each. On each box stand the time that one energy of ethanol took, and how far the box was wrong, on average, for fifteen reactions. Both were computed here.
 :::
 
-A shop sells the same thing in eleven boxes. In each of them is the energy of a molecule. The cheapest box costs {{CHEAPEST}} of computer time, and the dearest one {{DEAREST}}. On each box stands how far it was wrong for fifteen reactions whose answers are known.
+A shop sells the same thing in nine boxes. In each of them is the energy of a molecule. The cheapest box costs {{CHEAPEST}} of computer time, and the dearest one {{DEAREST}}. On each box stands how far it was wrong for fifteen reactions whose answers are known.
 
 {{SHOP}}
 
@@ -18,7 +18,7 @@ It would be easy if the boxes stood on a ladder, each step dearer and better tha
 Ethanol in three views. You see a clear liquid in a bottle. It is made of molecules with nine atoms. And one of these molecules, always in the same shape, gets a different total energy from each method.
 :::
 
-Ethanol, a liquid that catches fire easily [@cameoethanol2026], is one of the twenty molecules behind the boxes. @fig:lev-three-views has its total energy by some of the methods. They differ by {{SPREAD}}. The molecule has only one energy, so most of these numbers must be wrong by a great deal. This is no reason to despair: a question is a difference, and in a difference much of the error cancels, as Chapter 1 has shown. How much of it cancels is what separates a good box from a bad one.
+Ethanol, a liquid that catches fire easily [@cameoethanol2026], is one of the eighteen molecules behind the boxes. @fig:lev-three-views has its total energy by some of the methods. They differ by {{SPREAD}}. The molecule has only one energy, so most of these numbers must be wrong by a great deal. This is no reason to despair: a question is a difference, and in a difference much of the error cancels, as Chapter 1 has shown. How much of it cancels is what separates a good box from a bad one.
 
 ## Goals
 

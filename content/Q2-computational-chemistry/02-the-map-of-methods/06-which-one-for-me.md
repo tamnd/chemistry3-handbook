@@ -2,16 +2,16 @@
 title: Which one for me?
 ---
 
-Back to the shop with the eleven boxes. By now you can read the names. What remains is the second line on each box: how far was it wrong?
+Back to the shop with the nine boxes. By now you can read the names. What remains is the second line on each box: how far was it wrong?
 
 ## Fifteen reactions {#sec:lev-fifteen-reactions}
 
-For the energy that takes a small molecule apart into its atoms there are reference values that are much better than anything in our shop. The set W4-11 has them for many molecules [@karton2011]. We took the twenty molecules of it that this chapter needs, and wrote fifteen reactions with them: ammonia from its elements, ethanol from ethene and water, the burning of methane, and others. The page of the data has all of them. One is a ring of two carbon atoms and one oxygen atom that opens to acetaldehyde. This ring, oxirane, is poisonous and it burns [@wikipediaethyleneoxide2026]. Many of the other gases burn too, and several are poisonous, carbon monoxide among them [@epaco2026]. Here all of them are only names in an equation.
+For the energy that takes a small molecule apart into its atoms there are reference values that are much better than anything in our shop. The set W4-11 has them for many molecules [@karton2011]. We took the eighteen molecules of it that this chapter needs, and wrote fifteen reactions with them: ammonia from its elements, ethanol from ethene and water, the burning of methane, and others. The page of the data has all of them. One is a ring of two carbon atoms and one oxygen atom that opens to acetaldehyde. This ring, oxirane, is poisonous and it burns [@wikipediaethyleneoxide2026]. Many of the other gases burn too, and several are poisonous, carbon monoxide among them [@epaco2026]. Here all of them are only names in an equation.
 
-For each reaction we computed the energy by eleven methods. The error is the computed energy minus the reference.
+For each reaction we computed the energy by nine methods. The error is the computed energy minus the reference.
 
 ::: figure fig:lev-errors {fig=q2-02-errors-for-fifteen-reactions width=1}
-The errors of eleven methods for fifteen reactions, in kJ/mol. Each point is one reaction. Zero is the reference from W4-11 [@karton2011]. Computed here.
+The errors of nine methods for fifteen reactions, in kJ/mol. Each point is one reaction. Zero is the reference from W4-11 [@karton2011]. Computed here.
 :::
 
 ::: example ex:lev-fifteen (Mean, mean size, worst case)
@@ -23,7 +23,7 @@ The errors of eleven methods for fifteen reactions, in kJ/mol. Each point is one
 {{ERRTEXT}}
 
 ::: figure fig:lev-price-error {fig=q2-02-error-against-price width=1}
-The mean size of the error for the fifteen reactions, against the processor time for all twenty molecules. Both scales have equal steps for equal factors. Left and low is good. Computed and measured here.
+The mean size of the error for the fifteen reactions, against the processor time for all eighteen molecules. Both scales have equal steps for equal factors. Left and low is good. Computed and measured here.
 :::
 
 {{PRICETEXT}}
@@ -49,7 +49,7 @@ It sounds like a rule that nobody would break. It is broken when a large molecul
 Is the best method for reactions also the best for shapes? In a reaction bonds break and form. In a turn of a chain no bond changes, and the ends of the chain come near each other and pull a little.
 
 ::: figure fig:lev-other {fig=q2-02-same-method-other-question width=1}
-Six methods, two questions. Left, the mean size of the error for our fifteen reactions. Right, the mean size of the error for fifteen gaps between shapes of butane, pentane and hexane [@goerigk2017]. A line joins the two places of one method. Computed here.
+Six methods, two questions. Left, the mean size of the error for our fifteen reactions. Right, the mean size of the error for four gaps between shapes of butane and pentane [@goerigk2017]. A line joins the two places of one method. Computed here.
 :::
 
 {{OTHERTEXT}}

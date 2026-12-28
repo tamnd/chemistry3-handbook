@@ -38,10 +38,10 @@ This also answers the question at the beginning of the chapter. One minute, the 
 
 ## Our own clock {#sec:lev-chains}
 
-Is it true? We took the unbranched alkanes from methane to hexane. Each further carbon atom brings 24 functions of the set def2-SVP. Each run had one processor for itself, and we count the time in which this processor worked.
+Is it true? We took the unbranched alkanes from methane to pentane. Each further carbon atom brings 24 functions of the set def2-SVP. Each run had one processor for itself, and we count the time in which this processor worked.
 
 ::: figure fig:lev-chains {fig=q2-02-time-for-growing-chains width=1}
-The processor time of one energy for the alkanes with one to six carbon atoms, by five methods in the set def2-SVP. Both scales have equal steps for equal factors. The slope of a line is the power. Measured here, one thread; the fastest of several runs.
+The processor time of one energy for the alkanes with one to five carbon atoms, by five methods in the set def2-SVP. Both scales have equal steps for equal factors. The slope of a line is the power. Measured here, one thread; the fastest of several runs.
 :::
 
 {{CHAINTEXT}}
@@ -96,7 +96,7 @@ What has to be kept, against the number of functions: the cloud, the fitted push
 The double lifts of coupled cluster are worse, because the program cannot make them again. There is one number for each two full and two empty levels, and all of them are changed in each round. A run that asks for more memory than the computer has stops, often after hours. So estimate this number first.
 
 ::: figure fig:lev-guess-time {fig=q2-02-guess-the-time width=1 interactive=guess-the-time}
-From our lines to your job. You choose the number of carbon atoms and the method, and read the time off the line through our measured points. Beyond hexane the lines are an estimate and no measurement.
+From our lines to your job. You choose the number of carbon atoms and the method, and read the time off the line through our measured points. Beyond pentane the lines are an estimate and no measurement.
 :::
 
 ## Cheap first, dear last {#sec:lev-gates}

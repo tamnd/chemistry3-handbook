@@ -1,7 +1,7 @@
 """Q2, Chapter 2, fig:lev-map. The errors of one water molecule on the map of method and set. Data: data/Q2/water-map, map.csv."""
 from _q2_02 import BACK, COLOUR, FULL, INK, STRUT, WAVE, figure, lines, math, num, page, table, tint
 
-SETS = ("sto-3g", "6-31g", "6-31g*", "cc-pvdz", "aug-cc-pvdz", "cc-pvtz", "aug-cc-pvtz", "cc-pvqz")
+SETS = ("sto-3g", "6-31g", "6-31g*", "cc-pvdz", "aug-cc-pvdz", "cc-pvtz", "cc-pvqz")
 METHODS = ("HF", "LDA", "PBE", "B3LYP", "PBE0", "MP2", "CCSD(T)")
 SIDE, HIGH = 0.73, 0.66
 
@@ -33,7 +33,7 @@ def water(c):
     for j, method in enumerate(METHODS):
         c.text((1.35, 2.0 + (j + 0.5) * HIGH), STRUT + method, pos="left", gap=0, color=COLOUR[method])
     lines(c, 0.1, 1.72, "functions", pos="right", size="small")
-    lines(c, 0.1, 1.1, "7 STO-3G, 13 6-31G, 18 6-31G*, 24 cc-pVDZ, 41 aug-cc-pVDZ,", "58 cc-pVTZ, 92 aug-cc-pVTZ, 115 cc-pVQZ", pos="right", size="small", color="muted")
+    lines(c, 0.1, 1.1, "7 STO-3G, 13 6-31G, 18 6-31G*, 24 cc-pVDZ, 41 aug-cc-pVDZ,", "58 cc-pVTZ, 115 cc-pVQZ", pos="right", size="small", color="muted")
     c.text((11.3, 1.12), STRUT + "processor time", size="small", color="muted")
     for k in range(5):
         t = low * (high / low) ** (k / 4)

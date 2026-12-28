@@ -5,12 +5,12 @@ PARTS = (("integrals_s", "integrals", FORCE), ("matrix_s", "matrices", HYBRID), 
 
 
 @figure("q2-02-where-the-time-goes", size=(FULL, 2.35), kind="drawing",
-        alt="Three bars of equal length for ethane, butane and hexane. Each is cut into the shares of integrals, matrices, levels and the rest. Beside each bar stands the whole processor time.")
+        alt="Three bars of equal length for methane, propane and pentane. Each is cut into the shares of integrals, matrices, levels and the rest. Beside each bar stands the whole processor time.")
 def where(c):
     page(c, FULL, 2.35)
     data = {int(r["carbon"]): r for r in table("chain-times", "times") if r["method"] == "HF"}
     x0, wide = 2.6, 8.6
-    for row, (n, name) in enumerate(((2, "ethane"), (4, "butane"), (6, "hexane"))):
+    for row, (n, name) in enumerate(((1, "methane"), (3, "propane"), (5, "pentane"))):
         r, y, x = data[n], 4.35 - 1.3 * row, x0
         whole = float(r["total_s"])
         part = {k: float(r[k]) for k in ("integrals_s", "matrix_s", "levels_s")}

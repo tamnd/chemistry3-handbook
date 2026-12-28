@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SET = "def2-svp"
 METHODS = ("PBE", "HF", "B3LYP", "MP2", "CCSD(T)")
 CC, CH = 1.53, 1.09                               # the bonds of our chain in angstrom, chosen; all angles are those of a tetrahedron
-REPEATS = {1: 5, 2: 5, 3: 3, 4: 3, 5: 2, 6: 2}
+REPEATS = {1: 2, 2: 2, 3: 2, 4: 1, 5: 1}
 
 
 def table(name):
@@ -103,7 +103,7 @@ def make():
     parts = ["total", "integrals", "matrix", "grid", "levels", "lifts", "triples"]
     run(chain(1), "PBE")                          # the first run loads the program and is not counted
     rows = []
-    for n in range(1, 7):
+    for n in range(1, 6):
         for method in METHODS:
             best = min((run(chain(n), method) for _ in range(REPEATS[n])), key=lambda r: r[3]["total"])
             rows.append([n, method, best[0], best[1], best[2]] + ["%.3f" % best[3].get(p, 0) for p in parts] + [REPEATS[n], "%.1f" % os.getloadavg()[0]])
@@ -119,7 +119,7 @@ def slope(method, first=3):
 
 
 def check():
-    for n in range(1, 7):
+    for n in range(1, 6):
         a = chain(n)
         d = [math.dist(p[1], q[1]) for i, p in enumerate(a) for q in a[:i]]
         assert len(a) == 3 * n + 2 and sum(x < 1.10 for x in d) == 2 * n + 2 and sum(1.10 < x < 1.60 for x in d) == n - 1

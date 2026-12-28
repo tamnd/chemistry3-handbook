@@ -13,7 +13,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KJ = 2625.4996                                    # kJ/mol for one hartree
-NEON = (260, 270, 280, 290, 300, 310, 320, 330, 340, 360, 380, 400, 450, 500, 600)
+NEON = (260, 280, 300, 320, 340, 380, 450, 500, 600)
 HYDROGEN = (50, 60, 70, 74, 80, 90, 100, 120, 140, 160, 180, 200, 250, 300, 350, 400, 500, 600)
 
 
@@ -34,7 +34,7 @@ def make():
     from pyscf import cc, dft, fci, gto, lib, mp, scf
     from pyscf.dispersion import dftd4
 
-    lib.num_threads(2)
+    lib.num_threads(1)
 
     # Water in 6-31G at the shape of data/Q1/bonds-hf, all ten electrons in play
     half = math.radians(52.24)
@@ -57,7 +57,7 @@ def make():
     # Neon: the energy of the pair minus two atoms, each atom with the functions of the other one
     def neon(r, kept):
         a = [("Ne" if i in kept else "ghost-Ne", (0, 0, i * r / 100)) for i in (0, 1)]
-        m = gto.M(atom=a, basis="aug-cc-pvqz", verbose=0)
+        m = gto.M(atom=a, basis="aug-cc-pvtz", verbose=0)
         f = scf.RHF(m).run(conv_tol=1e-12)
         c = cc.CCSD(f, frozen=len(kept)).run(conv_tol=1e-10)
         k = dft.RKS(m)

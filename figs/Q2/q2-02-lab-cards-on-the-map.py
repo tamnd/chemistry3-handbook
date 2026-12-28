@@ -1,14 +1,14 @@
-"""Q2, Chapter 2, fig:lev-lab. The eleven cards of the activity on their map. Data: data/Q2/methods-15."""
+"""Q2, Chapter 2, fig:lev-lab. The nine cards of the activity on their map. Data: data/Q2/methods-15."""
 from _q2_02 import COLOUR, FULL, HF, HYBRID, INK, SET, SLOPE, STRUT, WAVE, card, figure, method, page, tint
 from _q2_02_shop import clock, shop
 
 SETS = ("sto-3g", "6-31g*", "def2-tzvp", "cc-pvtz")
-ROWS = (("HF", ("HF",), HF), ("LDA", ("LDA",), SLOPE), ("PBE", ("PBE",), SLOPE), ("hybrids", ("B3LYP", "B3LYP-D4", "PBE0", "wB97X-V"), HYBRID), ("MP2", ("MP2",), WAVE), ("CCSD(T)", ("CCSD(T)",), WAVE))
+ROWS = (("HF", ("HF",), HF), ("PBE", ("PBE",), SLOPE), ("hybrids", ("B3LYP", "B3LYP-D4", "wB97X-V"), HYBRID), ("MP2", ("MP2",), WAVE), ("CCSD(T)", ("CCSD(T)",), WAVE))
 
 
 @figure("q2-02-lab-cards-on-the-map", size=(FULL, 3.3), kind="drawing",
-        alt="A map with four sets from left to right, STO-3G, 6-31G*, def2-TZVP and cc-pVTZ, and the methods from HF at the bottom to CCSD(T) at the top. Eleven cards with a name and a time lie on it. "
-            "Four cards with hybrids lie in one field. Most fields are empty.")
+        alt="A map with four sets from left to right, STO-3G, 6-31G*, def2-TZVP and cc-pVTZ, and the methods from HF at the bottom to CCSD(T) at the top. Nine cards with a name and a time lie on it. "
+            "Three cards with hybrids lie in one field. Most fields are empty.")
 def cards(c):
     page(c, FULL, 3.3)
     b, x0, w, y = shop(), 1.7, (2.25, 2.25, 4.8, 2.25), 1.15

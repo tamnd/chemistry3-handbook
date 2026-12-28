@@ -10,7 +10,7 @@ A mean says that one method is better than another. Is it better for *every* rea
 
 ::: lab lab:lev-which-box (Two methods, fifteen reactions) {kind=data data=methods-15}
 
-The table has the errors of three of our eleven methods, computed minus reference, in kJ/mol. The file `errors.csv` in the folder `data/Q2/methods-15` has all eleven. The reference values are from the set W4-11 [@karton2011], which we took from the collection GMTKN55 [@goerigk2017].
+The table has the errors of three of our nine methods, computed minus reference, in kJ/mol. The file `errors.csv` in the folder `data/Q2/methods-15` has all nine. The reference values are from the set W4-11 [@karton2011], which we took from the collection GMTKN55 [@goerigk2017].
 
 {{LABTABLE}}
 

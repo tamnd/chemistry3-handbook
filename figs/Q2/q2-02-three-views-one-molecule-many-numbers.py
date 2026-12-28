@@ -2,7 +2,7 @@
 from _q2_02 import COLOUR, FORCE, FULL, INK, STRUT, card, figure, level, molecule, num, page, structure, tint
 from _q2_02_shop import shop
 
-TAKEN = (("HF", "sto-3g"), ("HF", "def2-tzvp"), ("LDA", "def2-tzvp"), ("PBE", "def2-tzvp"), ("B3LYP", "def2-tzvp"), ("MP2", "cc-pvtz"), ("CCSD(T)", "cc-pvtz"))
+TAKEN = (("HF", "sto-3g"), ("HF", "def2-tzvp"), ("PBE", "def2-tzvp"), ("B3LYP", "def2-tzvp"), ("wB97X-V", "def2-tzvp"), ("MP2", "cc-pvtz"), ("CCSD(T)", "cc-pvtz"))
 
 
 @figure("q2-02-three-views-one-molecule-many-numbers", size=(FULL, 2.5), kind="drawing",

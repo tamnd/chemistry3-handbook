@@ -1,4 +1,4 @@
-"""Shared by the figures of Q2, Chapter 2, that show the eleven boxes: times and errors out of data/Q2/methods-15 and data/Q2/chain-times."""
+"""Shared by the figures of Q2, Chapter 2, that show the nine boxes: times and errors out of data/Q2/methods-15 and data/Q2/chain-times."""
 
 import re
 
@@ -8,7 +8,7 @@ POWERS = ("PBE", "HF", "B3LYP", "MP2", "CCSD(T)")
 
 
 def shop():
-    """For each method and set, in the order of the runs: the seconds of ethanol, those of all twenty molecules, the errors by reaction."""
+    """For each method and set, in the order of the runs: the seconds of ethanol, those of all eighteen molecules, the errors by reaction."""
     out = {}
     for r in table("methods-15", "energies"):
         b = out.setdefault((r["method"], r["set"]), {"all": 0.0, "errors": {}})
@@ -42,7 +42,7 @@ def formula(text):
 
 
 def chain_line(method):
-    """The times of the six chains and the line through the last three: seconds for K functions."""
+    """The times of the five chains and the line through the last three: seconds for K functions."""
     p = [(int(r["functions"]), float(r["total_s"])) for r in table("chain-times", "times") if r["method"] == method]
     x, y = [math.log10(k) for k, _ in p[-3:]], [math.log10(t) for _, t in p[-3:]]
     slope, start = np.polyfit(x, y, 1)

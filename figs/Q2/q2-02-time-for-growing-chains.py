@@ -5,7 +5,7 @@ METHODS = ("PBE", "HF", "B3LYP", "MP2", "CCSD(T)")
 
 
 @figure("q2-02-time-for-growing-chains", size=(FULL, 3.4), aspect="auto", kind="graph",
-        alt="A graph with the number of functions of the alkanes from methane to hexane to the right and the processor time upwards, both on scales with equal steps for equal factors. Five rising lines. "
+        alt="A graph with the number of functions of the alkanes from methane to pentane to the right and the processor time upwards, both on scales with equal steps for equal factors. Five rising lines. "
             "The line of CCSD(T) is the steepest and ends far above the others.")
 def chains(c):
     page(c, FULL, 3.4)
@@ -14,11 +14,11 @@ def chains(c):
     times = [math.log10(float(r["total_s"])) for r in data]
     low, high = math.floor(min(times)), math.ceil(max(times))
     f = frame(c, (math.log10(28), math.log10(170)), (low, high), (1.6, 1.75, 9.9, 8.1))
-    f.axes("", "", grid=True, xticks=[math.log10(size[n]) for n in range(1, 7)], xticklabels=[str(size[n]) for n in range(1, 7)], yticks=[], yticklabels=[])
+    f.axes("", "", grid=True, xticks=[math.log10(size[n]) for n in range(1, 6)], xticklabels=[str(size[n]) for n in range(1, 6)], yticks=[], yticklabels=[])
     for k in range(low, high + 1):
         c.segment(f(math.log10(28), k), f(math.log10(170), k), color="light", width=0.7)
     tens(c, "y", low, high, lambda k: f(0, k)[1], 1.6)
-    for n, word in enumerate(("methane", "ethane", "propane", "butane", "pentane", "hexane"), 1):
+    for n, word in enumerate(("methane", "ethane", "propane", "butane", "pentane"), 1):
         c.text((f(math.log10(size[n]), 0)[0], 0.95 if n % 2 else 0.6), STRUT + word, size="small", color="muted")
     for m in METHODS:
         x, y = zip(*[(math.log10(int(r["functions"])), math.log10(float(r["total_s"]))) for r in data if r["method"] == m], strict=True)

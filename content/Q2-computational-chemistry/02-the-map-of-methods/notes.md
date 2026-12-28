@@ -6,7 +6,7 @@ title: Notes
 
 All energies, errors and times of this chapter are from our own runs with PySCF 2.15.1 [@sun2026]. They lie in the folders `water-ladder`, `water-map`, `methods-15`, `alkane-shapes`, `chain-times` and `small-pairs` of Q2, each with the program that made them. The exact energy of water for 13 functions is from the folder `bonds-hf` of Q1. The times are processor times on a shared server.
 
-The structures and the reference energies of the fifteen reactions are from the set W4-11 [@karton2011], and those of the shapes of alkanes from the set ACONF. We took both from the collection GMTKN55 [@goerigk2017]. We opened the abstract of the paper of 2017 and only the title of the paper of 2011. From W4-11 we took the twenty molecules that stand in our reactions.
+The structures and the reference energies of the fifteen reactions are from the set W4-11 [@karton2011], and those of the shapes of alkanes from the set ACONF. We took both from the collection GMTKN55 [@goerigk2017]. We opened the abstract of the paper of 2017 and only the title of the paper of 2011. From W4-11 we took the eighteen molecules that stand in our reactions.
 
 The paper of Bursch and others was read in large part [@bursch2022], the one of Liang and Head-Gordon in part [@liang2025]. Of the papers on B3LYP/6-31G* [@kruse2012], GFN2-xTB [@bannwarth2019], ωB97X-V [@mardirossian2014], D4 [@caldeweyher2019] and of Becke's paper of 1993 [@becke1993] we read the abstracts. The constants of B3LYP and the words about the exact functional are from Wikipedia [@wikipediahybrid2026; @wikipediadft2026].
 

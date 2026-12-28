@@ -1,6 +1,6 @@
 /* Q2, chapter 2: the time of one energy, read off the lines through the measured times of the alkanes; see figure.yaml. */
 chbFigure("guess-the-time", (function () {
-  /* processor times in seconds for one to six carbon atoms: data/Q2/chain-times, times.csv */
+  /* processor times in seconds for one to five carbon atoms: data/Q2/chain-times, times.csv */
   var NAMES = ["PBE", "HF", "B3LYP", "MP2", "CCSD(T)"], TIMES = [];
   var COLOUR = ["#166534", "#6B7280", "#1D4ED8", "#BE123C", "#BE123C"], W = 460, H = 290, X0 = 66, X1 = 440, Y0 = 236, Y1 = 26, LOW = -1, HIGH = 9;
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
@@ -9,7 +9,7 @@ chbFigure("guess-the-time", (function () {
   function count(n) { return 24 * n + 10; }                 /* functions of a chain with n carbon atoms in def2-SVP: 14 for C, 5 for H */
   function power(j) {                                         /* the slope of the best line through the three longest chains */
     var x = [], y = [], n, a, b, s = 0, q = 0;
-    for (n = 4; n <= 6; n += 1) { x.push(Math.log(count(n))); y.push(Math.log(TIMES[j][n - 1])); }
+    for (n = 3; n <= 5; n += 1) { x.push(Math.log(count(n))); y.push(Math.log(TIMES[j][n - 1])); }
     a = (x[0] + x[1] + x[2]) / 3;
     b = (y[0] + y[1] + y[2]) / 3;
     for (n = 0; n < 3; n += 1) { s += (x[n] - a) * (y[n] - b); q += (x[n] - a) * (x[n] - a); }
@@ -21,8 +21,8 @@ chbFigure("guess-the-time", (function () {
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
-      var n = Math.round(v.carbon), j = Math.round(v.method) - 1, l = power(j), s = n <= 6 ? TIMES[j][n - 1] : l.at(count(n));
-      return { functions: count(n), power: l.p, hours: s / 3600, say: n <= 6 ? "measured" : s < 3600 ? "hour" : s < 86400 ? "day" : s < 3.156e7 ? "year" : "never" };
+      var n = Math.round(v.carbon), j = Math.round(v.method) - 1, l = power(j), s = n <= 5 ? TIMES[j][n - 1] : l.at(count(n));
+      return { functions: count(n), power: l.p, hours: s / 3600, say: n <= 5 ? "measured" : s < 3600 ? "hour" : s < 86400 ? "day" : s < 3.156e7 ? "year" : "never" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", j, n, l, me = Math.round(v.method) - 1, out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', marks, s = m.hours * 3600;
@@ -33,8 +33,8 @@ chbFigure("guess-the-time", (function () {
       out += text("num", (X0 + X1) / 2, 280, vi ? "số nguyên tử cacbon" : "number of carbon atoms") + text("num", 6, 13, vi ? "thời gian bộ xử lí" : "processor time", "start");
       for (j = 0; j < 5; j += 1) {
         l = power(j);
-        out += line("", px(count(4)), py(l.at(count(4))), px(count(40)), py(l.at(count(40))), ' stroke-dasharray="5 4" stroke-width="' + (j === me ? 2.4 : 1) + '" stroke-opacity="' + (j === me ? 1 : 0.5) + '" ' + ink("stroke", COLOUR[j]));
-        for (n = 1; n <= 6; n += 1) out += '<circle cx="' + px(count(n)).toFixed(1) + '" cy="' + py(TIMES[j][n - 1]).toFixed(1) + '" r="' + (j === me ? 3.6 : 2) + '" fill="var(--bg, #ffffff)" stroke-width="1.4" ' + ink("stroke", COLOUR[j]) + "/>";
+        out += line("", px(count(3)), py(l.at(count(3))), px(count(40)), py(l.at(count(40))), ' stroke-dasharray="5 4" stroke-width="' + (j === me ? 2.4 : 1) + '" stroke-opacity="' + (j === me ? 1 : 0.5) + '" ' + ink("stroke", COLOUR[j]));
+        for (n = 1; n <= 5; n += 1) out += '<circle cx="' + px(count(n)).toFixed(1) + '" cy="' + py(TIMES[j][n - 1]).toFixed(1) + '" r="' + (j === me ? 3.6 : 2) + '" fill="var(--bg, #ffffff)" stroke-width="1.4" ' + ink("stroke", COLOUR[j]) + "/>";
       }
       out += '<circle cx="' + px(m.functions).toFixed(1) + '" cy="' + py(s).toFixed(1) + '" r="6" ' + ink("fill", COLOUR[me]) + "/>";
       out += text("num", X0 + 14, 34, NAMES[me] + "/def2-SVP", "start", " " + ink("fill", COLOUR[me]));

@@ -1,10 +1,10 @@
-"""Q2, Chapter 2, fig:lev-opening. The shop with eleven boxes. Data: data/Q2/methods-15."""
+"""Q2, Chapter 2, fig:lev-opening. The shop with nine boxes. Data: data/Q2/methods-15."""
 from _q2_02 import COLOUR, FULL, INK, STRUT, card, figure, level, lines, page, tint
 from _q2_02_shop import clock, shop, two
 
 
-@figure("q2-02-opening-eleven-boxes", size=(FULL, 3.0), kind="drawing",
-        alt="Eleven parcels on three shelves, in the order of their price. On each stand the name of a method and a set, the time of one energy of ethanol, and the mean size of the error for fifteen reactions. "
+@figure("q2-02-opening-nine-boxes", size=(FULL, 3.0), kind="drawing",
+        alt="Nine parcels on three shelves, in the order of their price. On each stand the name of a method and a set, the time of one energy of ethanol, and the mean size of the error for fifteen reactions. "
             "The errors do not fall from box to box in the same order as the price rises.")
 def boxes(c):
     page(c, FULL, 3.0)

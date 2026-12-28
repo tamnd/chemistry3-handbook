@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""The errors of six methods for fifteen gaps between the shapes of butane, pentane and hexane. For Chapters 2, 7 and 12 of volume Q2.
+"""The errors of six methods for the four gaps between the shapes of butane and of pentane. For Chapters 2, 7 and 12 of volume Q2.
 
 usage:
   python fetch.py --check        check the tables. Only the standard library, no network
   python fetch.py --cut FOLDER   take the shapes and the reference gaps from the folder ACONF of GMTKN55
-  python fetch.py --make         compute the energies with PySCF, about two hours on two threads; an ended line is not computed again
+  python fetch.py --make         compute the energies with PySCF, about half an hour of processor time; an ended line is not computed again
 """
 
 import csv
@@ -38,7 +38,7 @@ def cut(folder):
     with open(os.path.join(folder, ".res"), encoding="utf-8") as f:
         for line in f:
             m = re.match(r"\$tmer (\w)_\{([^,]+),([^}]+)\}/\$f\s+x\s+-1 1\s+\$w\s+([\d.]+)", line)
-            if m:
+            if m and m[1] in "BP":          # butane and pentane
                 gaps.append([m[1] + "_" + m[2], m[1] + "_" + m[3], m[4]])
     write("reference", ["lowest", "shape", "gap_kcal_mol"], gaps)
     rows = []
@@ -70,7 +70,7 @@ def make():
     os.environ["OMP_WAIT_POLICY"] = "passive"
     from pyscf import lib
 
-    lib.num_threads(2)
+    lib.num_threads(1)
     shapes = {}
     for r in table("shapes"):
         shapes.setdefault(r["shape"], []).append((r["atom"], tuple(float(r[a + "_angstrom"]) for a in "xyz")))
@@ -100,14 +100,14 @@ def errors():
 
 
 def check():
-    assert len(table("reference")) == 15 and len(METHODS) == 6 and len({r["shape"] for r in table("shapes")}) == 18
-    assert len(table("energies")) == 6 * 18
+    assert len(table("reference")) == 4 and len(METHODS) == 6 and len({r["shape"] for r in table("shapes")}) == 6
+    assert len(table("energies")) == 6 * 6
     old = [[r[h] for h in ("method", "set", "shape", "reference_kJ_mol", "error_kJ_mol")] for r in table("errors")]
     assert old == errors()
     for method, basis in METHODS:
         x = [float(r[4]) for r in old if r[:2] == [method, basis]]
-        print("%-9s %-10s mean %6.2f  absolute %5.2f  worst %6.2f" % (method, basis, sum(x) / 15, sum(map(abs, x)) / 15, max(x, key=abs)))
-    print("alkane-shapes: 15 gaps, 6 methods, all right")
+        print("%-9s %-10s mean %6.2f  absolute %5.2f  worst %6.2f" % (method, basis, sum(x) / len(x), sum(map(abs, x)) / len(x), max(x, key=abs)))
+    print("alkane-shapes: 4 gaps, 6 methods, all right")
 
 
 if __name__ == "__main__":

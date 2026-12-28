@@ -10,7 +10,7 @@ def count(n):
 
 
 @figure("q2-02-guess-the-time", size=(FULL, 3.2), aspect="auto", kind="graph",
-        alt="A graph with the number of carbon atoms from 1 to 40 to the right and the processor time from less than one second to more than a year upwards. Five methods have open circles for one to six carbon atoms and a dashed "
+        alt="A graph with the number of carbon atoms from 1 to 40 to the right and the processor time from less than one second to more than a year upwards. Five methods have open circles for one to five carbon atoms and a dashed "
             "line that goes on to forty. The dashed lines spread far apart, and that of CCSD(T) is far above all others.")
 def guess(c):
     page(c, FULL, 3.2)

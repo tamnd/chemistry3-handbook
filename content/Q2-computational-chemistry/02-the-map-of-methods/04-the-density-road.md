@@ -55,7 +55,7 @@ The ladder of functionals, with our four on it. A step up means that the recipe 
 Two neon atoms attract each other weakly. The clouds do not have to touch: when one cloud leans to the left for a moment, the other one leans with it. This is the dispersion force (@fig:sti-clouds-lean). Which method sees this?
 
 ::: figure fig:lev-neon {fig=q2-02-two-neon-far-apart width=1}
-Two neon atoms by four methods. The energy is counted from two atoms far apart, in joules per mole. Computed here in the set aug-cc-pVQZ.
+Two neon atoms by four methods. The energy is counted from two atoms far apart, in joules per mole. Computed here in the set aug-cc-pVTZ.
 :::
 
 {{NEONTEXT}}

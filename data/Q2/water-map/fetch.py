@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 KJ = 2625.4996                                    # kJ/mol for one hartree
 DEBYE = 2.541746                                  # debye for one atomic unit
 LENGTH, ANGLE = 0.9578, 104.48                    # the shape of data/Q2/water-ladder: angstrom and degrees
-SETS = ("sto-3g", "6-31g", "6-31g*", "cc-pvdz", "aug-cc-pvdz", "cc-pvtz", "aug-cc-pvtz", "cc-pvqz")
+SETS = ("sto-3g", "6-31g", "6-31g*", "cc-pvdz", "aug-cc-pvdz", "cc-pvtz", "cc-pvqz")
 METHODS = ("HF", "LDA", "PBE", "B3LYP", "PBE0", "MP2", "CCSD(T)")
 FIELD = 0.002                                     # a weak field in atomic units: the dipole moment is the slope of the energy
 

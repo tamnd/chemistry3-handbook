@@ -8,11 +8,11 @@ title: Ten hours for five questions
 
 You have ten hours of one processor and five questions. Can you pay for all five, and will the answers be good enough?
 
-::: lab lab:lev-cards-on-the-map (Eleven cards and ten hours) {kind=activity materials=none}
+::: lab lab:lev-cards-on-the-map (Nine cards and ten hours) {kind=activity materials=none}
 
 You need paper, scissors, a pencil and a calculator. Nothing in this activity can hurt you, if you are careful with the scissors.
 
-**Make the cards.** Cut eleven cards and copy one line of the table on each. The time is that of one energy of ethanol on our computer. The error is the mean size for the fifteen reactions of @fig:lev-errors.
+**Make the cards.** Cut nine cards and copy one line of the table on each. The time is that of one energy of ethanol on our computer. The error is the mean size for the fifteen reactions of @fig:lev-errors.
 
 {{CARDS}}
 
@@ -44,4 +44,4 @@ Do your own work first. Here is one way to pay.
 
 {{CARDSANSWER}}
 
-**Order 5 is a trap.** No card is good for a bond that is pulled far apart, because all eleven begin with one determinant (@law:lev-one-determinant). The right answer is to keep the money.
+**Order 5 is a trap.** No card is good for a bond that is pulled far apart, because all nine begin with one determinant (@law:lev-one-determinant). The right answer is to keep the money.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The errors of eleven methods for fifteen reactions of small molecules. For Chapters 2 and 12 of volume Q2.
+"""The errors of nine methods for fifteen reactions of small molecules. For Chapters 2 and 12 of volume Q2.
 
 usage:
   python fetch.py --check        check the tables. Only the standard library, no network
@@ -19,14 +19,14 @@ REACTIONS = {
     "ammonia": "N2 + 3 H2 -> 2 NH3", "shift": "CO + H2O -> CO2 + H2", "methane": "CO + 3 H2 -> CH4 + H2O", "methanol": "CO + 2 H2 -> CH3OH",
     "ethane": "C2H4 + H2 -> C2H6", "ethene": "C2H2 + H2 -> C2H4", "ethanol": "C2H4 + H2O -> C2H5OH", "ring-open": "C2H4O -> CH3CHO",
     "burning": "CH4 + 2 O2 -> CO2 + 2 H2O", "formaldehyde": "CH2O + H2 -> CH3OH", "split": "C2H6 + H2 -> 2 CH4", "ring-to-ethanol": "C2H4O + H2 -> C2H5OH",
-    "propane": "C3H6 + H2 -> C3H8", "allene": "CH2CCH2 -> CH3CCH", "water": "2 H2 + O2 -> 2 H2O",
+    "ethanal": "CH3CHO + H2 -> C2H5OH", "allene": "CH2CCH2 -> CH3CCH", "water": "2 H2 + O2 -> 2 H2O",
 }
 # The formula in a reaction and the name of the molecule in the set W4-11
 NAMES = {"N2": "n2", "H2": "h2", "NH3": "nh3", "CO": "co", "H2O": "h2o", "CO2": "co2", "CH4": "ch4", "CH3OH": "methanol", "C2H4": "c2h4", "C2H6": "c2h6",
-         "C2H2": "c2h2", "C2H5OH": "ethanol", "C2H4O": "oxirane", "CH3CHO": "acetaldehyde", "O2": "o2", "CH2O": "h2co", "C3H6": "propene",
-         "C3H8": "propane", "CH2CCH2": "allene", "CH3CCH": "propyne"}
-METHODS = [("HF", "sto-3g"), ("HF", "def2-tzvp"), ("LDA", "def2-tzvp"), ("PBE", "def2-tzvp"), ("B3LYP", "6-31g*"), ("B3LYP", "def2-tzvp"),
-           ("B3LYP-D4", "def2-tzvp"), ("PBE0", "def2-tzvp"), ("wB97X-V", "def2-tzvp"), ("MP2", "cc-pvtz"), ("CCSD(T)", "cc-pvtz")]
+         "C2H2": "c2h2", "C2H5OH": "ethanol", "C2H4O": "oxirane", "CH3CHO": "acetaldehyde", "O2": "o2", "CH2O": "h2co",
+          "CH2CCH2": "allene", "CH3CCH": "propyne"}
+METHODS = [("HF", "sto-3g"), ("HF", "def2-tzvp"), ("PBE", "def2-tzvp"), ("B3LYP", "6-31g*"), ("B3LYP", "def2-tzvp"),
+           ("B3LYP-D4", "def2-tzvp"), ("wB97X-V", "def2-tzvp"), ("MP2", "cc-pvtz"), ("CCSD(T)", "cc-pvtz")]
 
 
 def table(name):
@@ -96,7 +96,7 @@ def make():
     os.environ["OMP_WAIT_POLICY"] = "passive"
     from pyscf import lib
 
-    lib.num_threads(2)
+    lib.num_threads(1)
     shapes = {}
     for r in table("shapes"):
         shapes.setdefault(r["molecule"], []).append((r["atom"], tuple(float(r[a + "_angstrom"]) for a in "xyz")))
@@ -128,13 +128,13 @@ def errors():
 
 
 def check():
-    assert len(REACTIONS) == 15 and len(METHODS) == 11 and len(table("reference")) == len(NAMES) == 20
+    assert len(REACTIONS) == 15 and len(METHODS) == 9 and len(table("reference")) == len(NAMES) == 18
     atoms = {}
     for r in table("shapes"):
         atoms.setdefault(r["molecule"], []).append(r["atom"])
     for name, text in REACTIONS.items():          # each kind of atom stands as often on the left side as on the right side
         assert all(sum(c * atoms[s].count(a) for s, c in sides(text).items()) == 0 for a in "HCNO"), name
-    assert len(table("energies")) == 11 * 20
+    assert len(table("energies")) == 9 * 18
     old = [[r[h] for h in ("method", "set", "reaction", "reference_kJ_mol", "error_kJ_mol")] for r in table("errors")]
     assert old == errors()
     for method, basis in METHODS:
@@ -142,7 +142,7 @@ def check():
         worst = max(x, key=abs)
         seconds = sum(float(r["processor_s"]) for r in table("energies") if (r["method"], r["set"]) == (method, basis))
         print("%-9s %-10s mean %7.1f  absolute %6.1f  worst %7.1f  %8.0f s" % (method, basis, sum(x) / 15, sum(map(abs, x)) / 15, worst, seconds))
-    print("methods-15: 15 reactions, 11 methods, all right")
+    print("methods-15: 15 reactions, 9 methods, all right")
 
 
 if __name__ == "__main__":
