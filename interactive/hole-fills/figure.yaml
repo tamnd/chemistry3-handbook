@@ -16,25 +16,25 @@ inputs:
     start: 0.7
 readout:
   - key: t
-    label: {en: "Thickness of the coat", vi: "Độ dày của lớp phủ"}
+    label: {en: "Thickness of the coat", vi: "Độ dày của lớp áo"}
     unit: "nm"
     digits: 2
   - key: up
-    label: {en: "On the way up it fills at <var>x</var> =", vi: "Trên đường lên, lỗ đầy ở <var>x</var> ="}
+    label: {en: "On the way up it fills at <var>x</var> =", vi: "Trên lượt lên, lỗ đầy ở <var>x</var> ="}
     digits: 2
   - key: down
-    label: {en: "On the way down it empties at <var>x</var> =", vi: "Trên đường xuống, lỗ cạn ở <var>x</var> ="}
+    label: {en: "On the way down it empties at <var>x</var> =", vi: "Trên lượt xuống, lỗ cạn ở <var>x</var> ="}
     digits: 2
 say:
   open:
     en: "The hole is open on both ways. Its wall wears a coat."
-    vi: "Lỗ mở trên cả hai đường. Thành lỗ mang một lớp phủ."
+    vi: "Lỗ còn trống trên cả hai lượt. Thành lỗ mang một lớp áo."
   between:
     en: "The same pressure, and two answers. On the way up the hole is still open, on the way down it is still full."
-    vi: "Cùng một áp suất mà có hai câu trả lời. Trên đường lên lỗ vẫn mở, trên đường xuống lỗ vẫn đầy."
+    vi: "Cùng một áp suất mà có hai câu trả lời. Trên lượt lên lỗ vẫn trống, trên lượt xuống lỗ vẫn đầy."
   full:
     en: "The hole is full on both ways, although the vapour outside is not yet at its full pressure."
-    vi: "Lỗ đầy trên cả hai đường, dù hơi bên ngoài chưa tới áp suất bão hoà."
+    vi: "Lỗ đầy trên cả hai lượt, dù hơi bên ngoài chưa tới áp suất bão hoà."
 checks:
   - in: {d: 10, x: 0.7}
     out: {t: 0.853563292, up: 0.881900960, down: 0.789023185, filled: 31.228250497, kept: 31.228250497, say: open}

@@ -37,7 +37,7 @@ chbFigure("step-to-list", (function () {
       out.push(room(px(m.low), px(m.high), A0, A1), room(pd(v.d - v.s), pd(v.d + v.s), B0, B1));
       [0, 5, 10, 15].forEach(function (q) { out.push('<line class="grid" x1="' + X0 + '" x2="' + X1 + '" y1="' + pn(q).toFixed(1) + '" y2="' + pn(q).toFixed(1) + '"/>', text("num", X0 - 5, pn(q) + 4, t.num(q, 0), "end")); });
       [0.4, 0.6, 0.8, 1].forEach(function (q) { out.push(text("num", px(q), A0 + 14, t.num(q, 1))); });
-      out.push(text("lab", (X0 + X1) / 2, A0 + 30, vi ? "áp suất tương đối x, đi xuống từ bên phải" : "relative pressure x, down from the right"));
+      out.push(text("lab", (X0 + X1) / 2, A0 + 30, vi ? "áp suất tương đối x, giảm dần từ phải sang" : "relative pressure x, down from the right"));
       for (k = 0; k <= 300; k += 1) {
         x = 0.3 + 0.69 * k / 300;
         n = 0;
@@ -45,7 +45,7 @@ chbFigure("step-to-list", (function () {
         d.push((k ? "L" : "M") + px(x).toFixed(1) + " " + pn(n).toFixed(1));
       }
       out.push('<path fill="none" stroke-width="2.2" ' + ink("stroke", WATER) + ' d="' + d.join("") + '"/>');
-      out.push(text("lab", 4, B1 - 12, vi ? "danh sách: thể tích cho mỗi nanomét, mL/(g nm)" : "the list: volume for each nanometre, mL/(g nm)", "start"));
+      out.push(text("lab", 4, B1 - 12, vi ? "danh sách: thể tích cho mỗi nanômét, mL/(g nm)" : "the list: volume for each nanometre, mL/(g nm)", "start"));
       [0, 0.4, 0.8].forEach(function (q) { out.push('<line class="grid" x1="' + X0 + '" x2="' + X1 + '" y1="' + pq(q).toFixed(1) + '" y2="' + pq(q).toFixed(1) + '"/>', text("num", X0 - 5, pq(q) + 4, t.num(q, 1), "end")); });
       for (i in m.bars) out.push('<rect x="' + pd(i / 2 - 0.25).toFixed(1) + '" y="' + pq(m.bars[i]).toFixed(1) + '" width="' + (pd(0.5) - pd(0)).toFixed(1) + '" height="' + (B0 - pq(m.bars[i])).toFixed(1) + '" fill-opacity="0.65" stroke-width="0.8" stroke="' + SEAT + '" ' + ink("fill", SEAT) + "/>");
       [4, 8, 12, 16].forEach(function (q) { out.push(text("num", pd(q), B0 + 14, t.num(q, 0))); });
