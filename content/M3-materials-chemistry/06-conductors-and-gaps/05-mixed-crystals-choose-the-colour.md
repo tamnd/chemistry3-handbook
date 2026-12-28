@@ -11,7 +11,7 @@ Gallium and indium stand in the same group. They bring the same number of electr
 So here is a knob. Turn $x$, and the gap slides from one end to the other. A dopant changes *how many* carriers there are, at one atom in a million or in a thousand. Mixing changes the *gap*, and for this you need many atoms in a hundred. These are two crafts, and a diode uses both of them.
 
 ::: figure fig:jnc-family {fig=m3-06-gaps-of-the-family width=1}
-Gap against the distance between neighbours for some crystals of one element from group 13 and one from group 15. The coloured band is what an eye can see. A line joins two crystals that can be mixed. The gaps are from [@strehlow1973] and [@talwar2025], and the distances come from the cells in [@wikipedialatticeconstant2026].
+Gap against the distance between neighbours for some crystals of one element from group 13 and one from group 15. The coloured band is what an eye can see. A line joins two crystals that can be mixed. The square stands for a gap of a bad kind, which comes further down. The gaps are from [@strehlow1973] and [@talwar2025], and the distances come from the cells in [@wikipedialatticeconstant2026].
 :::
 
 Look at @fig:jnc-family. A large gap goes with short bonds, as you know from diamond, silicon and germanium. The red and orange lamps come from the phosphides, and the blue and most of the green ones from the nitrides. Gallium arsenide lies in the infrared. It holds arsenic, which is poisonous when it gets out of the crystal [@ntparsenic2021]. In the lamp it stays locked in, and no diode is broken open.
@@ -27,7 +27,7 @@ $$ {#eq:jnc-mix}
 Here $E_\mathrm{A}$ and $E_\mathrm{B}$ are the gaps of the two ends, and $b$ is one number that fits the measurements, the *bend*. At both ends the last term is zero, and in the middle it is largest, $b/4$.
 
 ::: figure fig:jnc-slide {fig=m3-06-slide-the-mixture width=1 interactive=slide-the-mixture}
-Gap of indium gallium nitride against the share of indium, a model with 3.42 and 0.70 eV at the ends. The two rings are lamps that somebody built. In the moving picture you choose the share and the bend.
+Gap of indium gallium nitride against the share of indium, a model with 3.42 and 0.70 eV at the ends. The two dots are lamps that somebody built [@gorczyca2026]. In the moving picture you choose the share and the bend.
 :::
 
 ::: example ex:jnc-mixture (How much indium makes blue?)

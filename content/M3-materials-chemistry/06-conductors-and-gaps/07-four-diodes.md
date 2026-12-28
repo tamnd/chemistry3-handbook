@@ -39,11 +39,11 @@ A colour gives one number for a gap, and a voltage gives another. Do the two agr
 | red | 1.990 | −0.21 |
 | orange | 2.116 | −0.22 |
 | green | 2.187 | −0.19 |
-| blue | 2.655 | −0.21 |
+| blue | 2.655 | −0.20 |
 
 All four agree within 0.3 eV. All four are too low, and that is no accident. If the errors were chance, some would be too high.
 
-*Steps 4 and 5.* The best straight line has the slope 1.007 and lies 0.20 to 0.21 V below. With a ruler, a slope from 0.95 to 1.07 is good work.
+*Steps 4 and 5.* The best straight line has the slope 1.007 and lies 0.20 V below. With a ruler, a slope from 0.95 to 1.07 is good work.
 
 *Step 6.* From one lamp by itself you get 5.93, 5.95, 6.06 and $6.11 \times 10^{-34}$ J s. These are 8 to 11 percent too low, because the shift sits in each voltage. The slope gives $6.67 \times 10^{-34}$ J s, and that is only 0.7 percent too high. The slope looks at *differences*, and there the shift goes away.
 

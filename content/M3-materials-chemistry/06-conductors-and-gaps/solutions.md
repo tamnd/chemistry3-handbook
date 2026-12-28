@@ -77,7 +77,7 @@ Infrared, orange, green, violet. The violet lamp begins near 2.85 V.
 1. The voltage goes with the photon energy: infrared, orange, green, violet.
 2. The distance of the two lines grows in the same order. For your drawing you may take 1.4, 2.1, 2.2 and 3.1 eV.
 3. The infrared one lies to the right of the red end, outside the light that an eye sees.
-4. $1239.84/405 = 3.06$ eV. The shift is about 0.21, so 2.85 V.
+4. $1239.84/405 = 3.06$ eV. The shift is about 0.20, so 2.86 V.
 :::
 
 ::: answer exr:jnc-a-little-less
@@ -88,7 +88,7 @@ Infrared, orange, green, violet. The violet lamp begins near 2.85 V.
 1. $10/\mathrm{e}^{0.120/0.02585} = 10/103.7 = 0.096$ mA.
 2. $120/59.5 = 2.02$ steps, so a little more than a factor of a hundred.
 3. $\mathrm{e}^{0.120/0.0517} = 10.2$, and the current is 0.98 mA.
-4. The light goes with the current, and the current goes with the exponential of the voltage. It falls far more than 4 percent. At full light a part of the voltage falls on the plain resistance of the lamp, so the factor is smaller than in part 1. But the lamp gets clearly darker.
+4. The light goes with the current, and the current goes with the exponential of the voltage. It falls far more than 4 percent. At full light a part of the voltage falls on the plain resistance of the lamp, so the factor is smaller than in part 1. But the lamp gets much darker.
 :::
 
 ## Two ideas at once
@@ -225,7 +225,7 @@ With two borders in a row it can be true, and the lamp then needs twice the volt
 1. An electron falls once at one border, and one fall gives at most one photon.
 2. The electron falls at the first border, goes on and falls at the second one. Now 200 photons for 100 electrons are the limit, and 120 are possible. The two steps are in a row, so the voltage is twice as high.
 3. No. 120 photons of 2.75 eV are 330 eV. 100 electrons at 6.0 V cost 600 eV. The share is 55 percent.
-4. Warmth. At a very small current the voltage lies below the photon energy, and the carriers take the rest from the crystal. If nearly each electron gave a photon that gets out, more light could leave than the source pays for. The lamp would then *cool* its surroundings a little. To test it, measure all of the light, the current and the voltage, and look for the cooling. No energy comes from nothing.
+4. Warmth. At a tiny current the voltage lies below the photon energy, and the carriers take the rest from the crystal. If nearly each electron gave a photon that gets out, more light could leave than the source pays for. The lamp would then *cool* its surroundings a little. To test it, measure all of the light, the current and the voltage, and look for the cooling. No energy comes from nothing.
 5. "Percent of what?" Photons for each electron and energy for each energy are two different numbers.
 :::
 

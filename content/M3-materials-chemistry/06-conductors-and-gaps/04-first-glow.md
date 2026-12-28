@@ -27,7 +27,7 @@ Now the table from the first section. How high is the voltage of the first glow,
 ::: example ex:jnc-first-glow (The voltages lie too low)
 *The four diodes have photons of 1.99, 2.12, 2.19 and 2.65 eV, and they begin to glow at 1.78, 1.90, 2.00 and 2.45 V [@andre2014]. Does an electron get as much energy from the source as it gives to the photon?*
 
-*Compare.* An electron that crosses 1.78 V gets 1.78 eV. The red photon has 1.99 eV. The difference is $1.78 - 1.99 = -0.21$ eV. For the others it is $-0.22$, $-0.19$ and $-0.21$ eV.
+*Compare.* An electron that crosses 1.78 V gets 1.78 eV. The red photon has 1.99 eV. The difference is $1.78 - 1.99 = -0.21$ eV. For the others it is $-0.22$, $-0.19$ and $-0.20$ eV.
 
 *The slope.* Draw the voltage against the photon energy. The best straight line has the slope 1.007 V for each electronvolt, and it lies about 0.2 V too low.
 
@@ -35,7 +35,7 @@ Now the table from the first section. How high is the voltage of the first glow,
 :::
 
 ::: figure fig:jnc-line {fig=m3-06-line-of-four-diodes width=1}
-Voltage of the first glow against the energy of a photon. The dots are the typical values of [@andre2014]. The upper line is what you would expect if the source paid for everything. The lower line has the same slope and lies 0.21 V lower.
+Voltage of the first glow against the energy of a photon. The dots are the typical values of [@andre2014]. The upper line is what you would expect if the source paid for everything. The lower line has the same slope and lies 0.20 V lower.
 :::
 
 The authors of the table went one step further. The energy of a photon is Planck's constant times its frequency. So the slope of such a line gives Planck's constant, and they found it 0.7 percent too large [@andre2014]. That is a lovely result for four small lamps and a voltmeter. Such a small error is also luck, as you will see in @lab:jnc-four-diodes.
@@ -61,7 +61,7 @@ $$ I = A\,\mathrm{e}^{(eU - E_\mathrm{g})/k_\mathrm{B}T} . $$
 *Ask for the voltage.* You see the first glow when the current reaches some small value $I_1$. Solve for the voltage:
 $$ eU = E_\mathrm{g} - k_\mathrm{B}T\,\ln\frac{A}{I_1} . $$ {#eq:jnc-shift}
 
-*Back.* The gap stands there with the factor 1, and this is the slope. The second term has no gap in it, so it is the same for each colour. A shift of 0.21 eV is $8.1\,k_\mathrm{B}T$, and that means $A/I_1 = \mathrm{e}^{8.1} \approx 3400$.
+*Back.* The gap stands there with the factor 1, and this is the slope. The second term has no gap in it, so it is the same for each colour. A shift of 0.20 eV is $7.7\,k_\mathrm{B}T$, and that means $A/I_1 = \mathrm{e}^{7.7} \approx 2200$.
 :::
 
 Now you can answer the question from the start of the chapter. The first glow comes *a little below* 2.65 V. If you had written "exactly", you thought of the energy of one electron and forgot the warm crystal. If you had written "far below", ask yourself who should pay.

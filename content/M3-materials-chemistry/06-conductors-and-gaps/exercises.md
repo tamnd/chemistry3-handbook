@@ -38,7 +38,7 @@ An ideal junction carries 10 mA at 300 K. Now the voltage falls by 120 mV.
 
 1. How large is the current now?
 2. How many steps of 59.5 mV are that?
-3. A real lamp has a number of 2 below the voltage, $\mathrm{e}^{eU/2k_\mathrm{B}T}$. How large is its current after the same fall?
+3. A real lamp has the number 2 below the voltage, $\mathrm{e}^{eU/2k_\mathrm{B}T}$. How large is its current after the same fall?
 4. A friend turns the voltage of a lamp down by 4 percent, from 3.00 to 2.88 V, and expects 4 percent less light. What do you say?
 :::
 
@@ -161,7 +161,7 @@ You read: "Our new lamp gives 120 photons for 100 electrons." The sentence is in
 1. Why can a single border not do this?
 2. Think of a crystal with *two* borders, one above the other. How can the sentence be true now? What happens to the voltage?
 3. Would such a lamp give more energy as light than the source pays? Compute an example with photons of 2.75 eV and 6.0 V.
-4. You read in another place: "120 percent of the electrical energy becomes light, at a very small current." Which other source of energy could there be? How would you test it?
+4. You read in another place: "120 percent of the electrical energy becomes light, at a tiny current." Which other source of energy could there be? How would you test it?
 5. Which question would you ask before you believe either of the two?
 :::
 
