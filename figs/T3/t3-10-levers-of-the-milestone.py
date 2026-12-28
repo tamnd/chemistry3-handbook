@@ -12,7 +12,7 @@ def fig(c):
     page(c, 5.3, 3.0)
     for i, (t, v) in enumerate(LEVERS.items()):
         y, d = 5.7 - 1.0 * i, OLD["climate"] - v["climate"] + 1e-6
-        words(c, 6.0, y + 0.35, t.replace("%", "\\%"), pos="left")
+        words(c, 6.0, y + 0.35, t.replace(" %", "\\%"), pos="left")
         bar(c, 6.2, y, d * 0.28, 0.7, MASS if i in (0, 1) else GREY, hatch=i > 1)
         words(c, 6.32 + d * 0.28, y + 0.35, f"$-{d:.1f}$", pos="right")
     c.segment((6.2, 1.5), (6.2, 6.6), width=0.8)

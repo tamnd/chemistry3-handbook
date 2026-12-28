@@ -1,0 +1,11 @@
+key: eurochlor2026
+type: report
+title: "Chlorine Industry Review 2025-2026"
+publisher: "Euro Chlor"
+year: 2026
+url: https://www.chlorineindustryreview.com/competitive-supplier
+accessed: 2026-12-28
+open: true
+note: "A report of the makers of chlorine about themselves. Shares of the cells in 2024 and 2025, chlorine made in Europe, and the share of the capacity that was in use."
+uses:
+  T4/07: "Shares of the cells in 2025, and how full the plants were."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o2-01-notes-of-a-spice from figs/O2/o2-01-notes-of-a-spice.py, function notes; fig:mov-notes -->
-<metadata id="m3-figure">{"name": "o2-01-notes-of-a-spice", "source": "figs/O2/o2-01-notes-of-a-spice.py", "function": "notes", "labels": ["fig:mov-notes"], "sha256": "61e2ac637e3468f24d2afa917a3a0cf45fd98add1d3d797b0594a8894fcdc0d3", "kind": "drawing", "alt": "A table with the columns cup, three words for the smell, which food, and its card with C=O in red. The first row is an example: cup X, the words green, wet, like a lawn, the guess fresh grass, and a small card. The rows 1 to 4 are empty."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-notes-of-a-spice", "source": "figs/O2/o2-01-notes-of-a-spice.py", "function": "notes", "labels": ["fig:mov-notes"], "sha256": "f06fd5e68a5c3478416ae5e816ffa0ff9a7e4bd94f907029a5a77cfa356aedb6", "kind": "drawing", "alt": "A table with the columns cup, three words for the smell, which food, and its card with C=O in red. The first row is an example: cup X, the words green, wet, like a lawn, the guess fresh grass, and a small card. The rows 1 to 4 are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

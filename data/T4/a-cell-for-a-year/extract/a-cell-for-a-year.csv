@@ -1,0 +1,14 @@
+# MADE UP: our own model of a row of 160 cells with errors of chance. Nobody measured it, and the prices are invented.
+month,volts_per_cell,current_kA,hours,caustic_soda_t,price_euro_per_MWh
+January,3.01,16.0,744,2767,104
+February,3.01,16.0,672,2496,96
+March,3.02,16.0,732,2722,82
+April,3.02,16.0,720,2674,66
+May,3.06,16.0,744,2732,58
+June,3.10,16.0,696,2534,55
+July,3.14,16.0,744,2677,60
+August,3.07,13.0,744,2151,63
+September,3.22,16.0,720,2537,70
+October,3.00,16.0,672,2504,78
+November,3.00,16.0,720,2680,92
+December,3.01,16.0,736,2735,98

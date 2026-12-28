@@ -1,0 +1,14 @@
+key: crutzen2008
+type: article
+authors: [P. J. Crutzen, A. R. Mosier, K. A. Smith, W. Winiwarter]
+title: "N2O release from agro-biofuel production negates global warming reduction by replacing fossil fuels"
+journal: "Atmospheric Chemistry and Physics"
+volume: 8
+number: 2
+year: 2008
+pages: "389-395"
+doi: 10.5194/acp-8-389-2008
+open: true
+note: "The abstract was read. It gives 3 to 5 percent of new nitrogen as nitrous oxide for the whole globe, and 1 percent as the factor of the climate panel for the field itself."
+uses:
+  T3/07: "How much of the nitrogen of a fertiliser leaves as nitrous oxide."

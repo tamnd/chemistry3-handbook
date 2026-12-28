@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a2-03-opening-twins from figs/A2/a2-03-opening-twins.py, function opening_twins; fig:twp-opening -->
-<metadata id="m3-figure">{"name": "a2-03-opening-twins", "source": "figs/A2/a2-03-opening-twins.py", "function": "opening_twins", "labels": ["fig:twp-opening"], "sha256": "cc0f0f665295dd4db76c67feb1c41f811c1ce09fbfd43b2094cf8de4e6d53310", "kind": "spectrum", "alt": "A white sheet of paper with an axis from 90 to 100. Two bars stand on it: one at 94 with 100 percent, one at 96 with 97 percent. No name and no other mark is on the sheet."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-opening-twins", "source": "figs/A2/a2-03-opening-twins.py", "function": "opening_twins", "labels": ["fig:twp-opening"], "sha256": "673e1e5d54c64edff86e4846479b5d7eca192aad58a8be3f4f5d769b5fb199d2", "kind": "spectrum", "alt": "A white sheet of paper with an axis from 90 to 100. Two bars stand on it: one at 94 with 100 percent, one at 96 with 97 percent. No name and no other mark is on the sheet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

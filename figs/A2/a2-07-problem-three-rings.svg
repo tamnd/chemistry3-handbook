@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a2-07-problem-three-rings from figs/A2/a2-07-problem-three-rings.py, function rings; fig:shi-other-count -->
-<metadata id="m3-figure">{"name": "a2-07-problem-three-rings", "source": "figs/A2/a2-07-problem-three-rings.py", "function": "rings", "labels": ["fig:shi-other-count"], "sha256": "dd91150a1f25925d577df4aa02df182fb1499edfbe7f14b5c3be8dddf8c33df8", "kind": "structure", "alt": "Three rings. The first is a ring of eight carbon atoms with four double bonds, bent like a tub. The second is the large flat ring of eighteen carbon atoms with its hydrogens. The third is the same large ring in square brackets with the charge two minus."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-problem-three-rings", "source": "figs/A2/a2-07-problem-three-rings.py", "function": "rings", "labels": ["fig:shi-other-count"], "sha256": "1b72ad0c2fdf0068b7854b5f17efe7e545d3d1f65d4f2d16d8458dc6a9bc7bf5", "kind": "structure", "alt": "Three rings. The first is a ring of eight carbon atoms with four double bonds, bent like a tub. The second is the large flat ring of eighteen carbon atoms with its hydrogens. The third is the same large ring in square brackets with the charge two minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

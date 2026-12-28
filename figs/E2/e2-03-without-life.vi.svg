@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-03-without-life from figs/E2/e2-03-taps.py, function closed; fig:atm-without-life -->
-<metadata id="m3-figure">{"name": "e2-03-without-life", "source": "figs/E2/e2-03-taps.py", "function": "closed", "labels": ["fig:atm-without-life"], "sha256": "291f0fcb56cec35fcbf70597cd41a48ebef367879da7c6ef6bfa59776ebafe5e", "kind": "graph", "sidecar": "a8ea06b7b48a23a7525298c001b0d190c70de243dc066c1c9ae00a8719d42d4d", "alt": "A scale of time in powers of ten from one year to a thousand million years after the taps are closed. Water goes round the whole time. Methane ends at about 800 years. Oxygen would last 20 to 200 million years if only lightning took it, and less with the rocks. A tenth of the nitrogen goes along by lightning. Argon stays."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-without-life", "source": "figs/E2/e2-03-taps.py", "function": "closed", "labels": ["fig:atm-without-life"], "sha256": "e9baea63b1a2008771f78ca36922e2125ed718107ef3b8becccdbb87ff34e737", "kind": "graph", "sidecar": "ebd3331351823a71f949a57227c9454f75b52bd7d1919d0088f7c775aba87975", "alt": "A scale of time in powers of ten from one year to a thousand million years after the taps are closed. Water goes round the whole time. Methane ends at about 800 years. Oxygen would last 20 to 200 million years if only lightning took it, and less with the rocks. A tenth of the nitrogen goes along by lightning. Argon stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

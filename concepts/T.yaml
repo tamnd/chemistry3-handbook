@@ -780,13 +780,13 @@
     vi: nguyên liệu sinh khối
   forms:
     en: [biomass feedstocks]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/01-old-carbon-young-carbon
   prerequisites: []
 - id: biogenic-carbon
   term:
     en: biogenic carbon
     vi: carbon có nguồn gốc sinh học
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/02-borrowed-from-the-air
   prerequisites: [biomass-feedstock, isotope]
 - id: platform-molecule
   term:
@@ -794,7 +794,7 @@
     vi: phân tử nền
   forms:
     en: [platform molecules]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/03-too-much-oxygen
   prerequisites: [biomass-feedstock]
 - id: land-use-change
   term:
@@ -802,7 +802,7 @@
     vi: thay đổi sử dụng đất
   forms:
     en: [land use changes]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/04-a-field-for-a-tonne
   prerequisites: [biomass-feedstock]
 - id: design-for-degradation
   term:
@@ -1072,7 +1072,7 @@
   term:
     en: chlor-alkali process
     vi: quá trình điện phân xút-clo
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/01-three-products-in-a-fixed-ratio
   prerequisites: [electrolysis, co-product]
 - id: ion-exchange-membrane
   term:
@@ -1080,19 +1080,19 @@
     vi: màng trao đổi ion
   forms:
     en: [ion-exchange membranes]
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/02-a-wall-for-one-ion
   prerequisites: [electrolysis]
 - id: leblanc-process
   term:
     en: Leblanc process
     vi: quá trình Leblanc
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/04-the-soda-that-stank
   prerequisites: [co-product]
 - id: solvay-process
   term:
     en: Solvay process
     vi: quá trình Solvay
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/05-a-ring-for-ammonia
   prerequisites: [recycle, solubility-product]
 - id: superphosphate
   term:

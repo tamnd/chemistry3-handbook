@@ -11,3 +11,4 @@ open: true
 note: "By Bates and others. Tables 130 to 133 give the viscosity of sugar water. We read them in the text layer of the scan, with OCR; only these pages were read."
 uses:
   T2/02: "The viscosity of sugar water with 20 to 60 percent of sugar from 0 to 40 °C."
+  T2/99: "The viscosity of a syrup from 0 to 40 °C, in the tables."
