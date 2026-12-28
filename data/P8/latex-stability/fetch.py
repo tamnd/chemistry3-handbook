@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grains of latex with a plus charge in three salts, and how fast they clump: get the source and check the numbers.
+"""Two kinds of grains of latex in salt water, and how fast they clump: get the source and check the numbers.
 
 usage:
   python fetch.py           get the files of the source, check their sums and compare them with extract/
@@ -25,11 +25,17 @@ FILES = (
     ("Fig2d_K4Exp.txt", "stability ratio", "K4Fe(CN)6", 1, 0, 1.0),
     ("Fig2c_K4Exp.txt", "mobility", "K4Fe(CN)6", 1, 0, 1.0),
 )
+# the second latex, with a minus charge
+SULFATE = (
+    ("Fig1b_SulfateExp.txt", "stability ratio", "NaCl", 1, 0, 1.0),
+    ("Fig1a_SulfateExp.txt", "mobility", "NaCl", 1, 0, 1.0),
+)
+TABLES = (("amidine.csv", FILES), ("sulfate.csv", SULFATE))
 
 
-def table():
+def table(file):
     with open(
-        os.path.join(HERE, "extract", "amidine.csv"), newline="", encoding="utf-8"
+        os.path.join(HERE, "extract", file), newline="", encoding="utf-8"
     ) as f:
         return [
             (r["quantity"], r["salt"], float(r["concentration"]), float(r["value"]))
@@ -61,38 +67,45 @@ def fetch():
             for line in f
             if line.strip()
         }
-    found = []
-    for name, *rest in FILES:
-        with urllib.request.urlopen(URL + name, timeout=60) as answer:
-            data = answer.read()
-        if hashlib.sha256(data).hexdigest() != sums[name]:
-            print("fault: another sum than in SHA256SUMS:", name)
-            return 1
-        found += rows(data.decode("utf-8", "replace"), *rest)
-    same = found == table()
-    print(
-        "same numbers as in extract"
-        if same
-        else "fault: other numbers than in extract"
-    )
-    return 0 if same else 1
+    faults = 0
+    for file, sources in TABLES:
+        found = []
+        for name, *rest in sources:
+            with urllib.request.urlopen(URL + name, timeout=60) as answer:
+                data = answer.read()
+            if hashlib.sha256(data).hexdigest() != sums[name]:
+                print("fault: another sum than in SHA256SUMS:", name)
+                return 1
+            found += rows(data.decode("utf-8", "replace"), *rest)
+        same = found == table(file)
+        print(
+            file,
+            "same numbers as in extract"
+            if same
+            else "fault: other numbers than in extract",
+        )
+        faults += not same
+    return 1 if faults else 0
 
 
 def check():
     faults = 0
-    for name, quantity, salt, *_ in FILES:
-        points = [(c, v) for q, s, c, v in table() if (q, s) == (quantity, salt)]
-        if not points or points != sorted(points) or points[0][0] <= 0:
-            faults += 1
-            print("fault: no points or a wrong order", name)
-            continue
-        if quantity == "stability ratio" and min(v for _, v in points) < 0.5:
-            faults += 1
-            print("fault: a stability ratio far below 1", name)
-        print(
-            f"{salt}, {quantity}: {len(points)} points from {points[0][0]:g} to {points[-1][0]:g} mol/L, "
-            f"values from {min(v for _, v in points):g} to {max(v for _, v in points):g}"
-        )
+    for file, sources in TABLES:
+        for name, quantity, salt, *_ in sources:
+            points = [
+                (c, v) for q, s, c, v in table(file) if (q, s) == (quantity, salt)
+            ]
+            if not points or points != sorted(points) or points[0][0] <= 0:
+                faults += 1
+                print("fault: no points or a wrong order", name)
+                continue
+            if quantity == "stability ratio" and min(v for _, v in points) < 0.5:
+                faults += 1
+                print("fault: a stability ratio far below 1", name)
+            print(
+                f"{file}, {salt}, {quantity}: {len(points)} points from {points[0][0]:g} to {points[-1][0]:g} mol/L, "
+                f"values from {min(v for _, v in points):g} to {max(v for _, v in points):g}"
+            )
     return faults
 
 

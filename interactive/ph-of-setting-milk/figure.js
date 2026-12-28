@@ -27,7 +27,7 @@ chbFigure("ph-of-setting-milk", (function () {
       out += '<circle cx="' + u(v.time).toFixed(1) + '" cy="' + w(m.ph).toFixed(1) + '" r="8" fill="none" stroke-width="2.5" ' + ink("stroke", RED) + "/>";
       out += '<circle cx="' + CX + '" cy="' + CY + '" r="' + R + '" fill-opacity="0.2" stroke-width="1.2" fill="' + WATER + '" ' + ink("stroke", GREY) + "/>";
       out += '<path d="M' + CX + " " + CY + "L" + CX + " " + (CY - R) + "A" + R + " " + R + " 0 " + (a > Math.PI ? 1 : 0) + " 1 " + (CX + R * Math.sin(a)).toFixed(2) + " " + (CY - R * Math.cos(a)).toFixed(2) + 'Z" ' + ink("fill", ACID) + "/>";
-      out += text(CX, CY - R - 12, vi ? "axit lactic" : "lactic acid") + text(CX, CY + R + 20, (vi ? "chưa phân li: " : "not split: ") + t.num(m.whole, 0) + " %") + text(CX, CY + R + 38, (vi ? "đã phân li: " : "split: ") + t.num(100 - Math.round(m.whole), 0) + " %");
+      out += text(CX, CY - R - 12, vi ? "lactic acid" : "lactic acid") + text(CX, CY + R + 20, (vi ? "chưa phân li: " : "not split: ") + t.num(m.whole, 0) + " %") + text(CX, CY + R + 38, (vi ? "đã phân li: " : "split: ") + t.num(100 - Math.round(m.whole), 0) + " %");
       return out;
     },
   };

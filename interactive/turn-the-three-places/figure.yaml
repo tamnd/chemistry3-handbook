@@ -15,7 +15,7 @@ inputs:
     start: 0
 readout:
   - key: ends
-    label: {en: "Between the loaded ends in A and P, as you see it", vi: "Giữa hai đầu mang axit amin ở A và P, theo hướng nhìn này"}
+    label: {en: "Between the loaded ends in A and P, as you see it", vi: "Giữa hai đầu mang amino acid ở A và P, theo hướng nhìn này"}
     unit: "nm"
     digits: 1
   - key: words
@@ -25,10 +25,10 @@ readout:
 say:
   apart:
     en: "You look at the three from the front. The words stand apart, and the loaded ends in A and P meet."
-    vi: "Bạn đang nhìn ba phân tử từ phía trước. Các từ đứng cách nhau, còn hai đầu mang axit amin ở A và P gặp nhau."
+    vi: "Bạn đang nhìn ba phân tử từ phía trước. Các từ đứng cách nhau, còn hai đầu mang amino acid ở A và P gặp nhau."
   partly:
     en: "Now one stands partly behind the other. Do the loaded ends in A and P ever come apart?"
-    vi: "Giờ phân tử này che một phần phân tử kia. Có khi nào hai đầu mang axit amin ở A và P rời xa nhau không?"
+    vi: "Giờ phân tử này che một phần phân tử kia. Có khi nào hai đầu mang amino acid ở A và P rời xa nhau không?"
   behind:
     en: "You look along the message. The transfer RNAs stand one behind the other, as people in a line."
     vi: "Bạn đang nhìn dọc theo bản tin. Các RNA vận chuyển đứng nối nhau như người xếp hàng."

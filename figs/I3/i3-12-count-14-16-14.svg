@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i3-12-count-14-16-14 from figs/I3/i3-12-clouds.py, function count; fig:zng-count -->
-<metadata id="m3-figure">{"name": "i3-12-count-14-16-14", "source": "figs/I3/i3-12-clouds.py", "function": "count", "labels": ["fig:zng-count"], "sha256": "77ba492d2fa90f1abe88f1429faa7cc4c49c9f004357e88b323780df5a8941b6", "kind": "structure", "alt": "Three stations. A cation with a methyl group and an empty place, count 14. The same with ethene, count 16. A cation with a propyl group on the other side and an empty place, count 14."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-count-14-16-14", "source": "figs/I3/i3-12-clouds.py", "function": "count", "labels": ["fig:zng-count"], "sha256": "32dcdc2843a000f1af7d57f08db70bfdd7ffaf698822d7fb81c4754c1cd1e6e2", "kind": "structure", "alt": "Three stations. A cation with a methyl group and an empty place, count 14. The same with ethene, count 16. A cation with a propyl group on the other side and an empty place, count 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

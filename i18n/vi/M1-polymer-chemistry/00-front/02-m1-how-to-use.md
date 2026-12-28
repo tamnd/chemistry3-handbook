@@ -76,4 +76,4 @@ Các ngôi sao cho biết đường đi dài bao nhiêu. ★ cần một ý củ
 - **Khối lượng mol** tính bằng g/mol. Nhiều bài báo viết "phân tử lượng" cùng với đơn vị dalton, và con số thì vẫn thế.
 - **Độ dài** của một mạch là số đơn vị của nó. Với một polymer làm từ một loại monomer, đó là số mắt xích. Trong nylon 6,6 và trong PET, một mắt xích có hai đơn vị, mỗi đơn vị từ một monomer (@sec:stg-four-numbers).
 - **Nồng độ của monomer** tính bằng mol/L. **Nhiệt độ** tính bằng °C trong lời văn và bằng K trong mọi công thức.
-- **Độ không chắc chắn** đứng sau dấu ±. Nếu không có nó thì nguồn đã không cho.
+- **Độ không đảm bảo** đứng sau dấu ±. Nếu không có nó thì nguồn đã không cho.

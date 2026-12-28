@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i3-03-equilibrium-of-four-to-one from figs/I3/i3-03-nickel.py, function balance; fig:cbo-equilibrium -->
-<metadata id="m3-figure">{"name": "i3-03-equilibrium-of-four-to-one", "source": "figs/I3/i3-03-nickel.py", "function": "balance", "labels": ["fig:cbo-equilibrium"], "sha256": "722be7c6317007563d969ae5864901f6bc6965d58f36c3ff13882032ff9832df", "kind": "particles", "alt": "Left an atom of nickel in the solid and four molecules of carbon monoxide in the gas. Right one molecule of nickel carbonyl. Between them two arrows, one each way. Four particles of gas on the left, one on the right."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-equilibrium-of-four-to-one", "source": "figs/I3/i3-03-nickel.py", "function": "balance", "labels": ["fig:cbo-equilibrium"], "sha256": "0caaf8f3c301e018cbb3d4af6f576da0b927024691df0d07ea5da8d2a1e70a9e", "kind": "particles", "alt": "Left an atom of nickel in the solid and four molecules of carbon monoxide in the gas. Right one molecule of nickel carbonyl. Between them two arrows, one each way. Four particles of gas on the left, one on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

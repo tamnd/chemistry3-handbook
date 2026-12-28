@@ -44,7 +44,7 @@ Read the rules once with the people who will be in the kitchen with you. The saf
 - **Call the emergency number at once** if somebody has trouble breathing or does not wake up. Do the same if somebody has swallowed, or may have swallowed, a battery or a drawing pin. Do not wait for signs, and do not make the person vomit [@poisoncontrolfirstaid2026].
 - **Hot water on the skin:** hold the place under cool running water for 20 minutes. No ice and no butter [@nhsburns2026]. For a scald of a child, for a large one, or for one on the face, call the emergency number or ask a doctor at once.
 - **Somebody drank salt water,** more than a taste: call the poison centre at once, also when the person feels well.
-- **Salt or sand in an eye:** rinse at once with much running water, and do not rub. If it still hurts after that, a doctor must look at it.
+- **Salt or sand in an eye:** do not rub. Rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026]. If it still hurts after that, a doctor must look at it.
 - **If you are not sure, call.**
 
 ## Why there is no plant to build {#sec:t1-no-plant}

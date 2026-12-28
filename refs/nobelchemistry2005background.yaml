@@ -1,0 +1,11 @@
+key: nobelchemistry2005background
+type: web
+title: "Advanced information on the Nobel Prize in Chemistry 2005: Development of the metathesis method in organic synthesis"
+publisher: Royal Swedish Academy of Sciences
+year: 2005
+url: https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2005-1.pdf
+accessed: 2026-12-28
+open: true
+note: "Read as far as the catalysts. Its sentence that the newer ruthenium catalysts lose their phosphine faster does not agree with later measurements."
+uses:
+  I3/13: "The history from 1957 to 1999, the carbenes that did nothing, and the tantalum catalyst of 1980."

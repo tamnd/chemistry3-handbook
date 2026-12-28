@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
 <!-- figure m3-06-check-which-gap from figs/M3/m3-06-check-which-gap.py, function marks; fig:jnc-check-gap -->
-<metadata id="m3-figure">{"name": "m3-06-check-which-gap", "source": "figs/M3/m3-06-check-which-gap.py", "function": "marks", "labels": ["fig:jnc-check-gap"], "sha256": "fdbf7be80f09db589434814bc00e9a3b469c124a3cad38ed228afc6aa58a225d", "kind": "spectrum", "alt": "A scale of energy from 1.0 to 4.0 electronvolts. The colours that an eye sees lie between about 1.7 and 3.2, red on the left and violet on the right. Three marks: A at 1.32 left of the red, B at 2.3 in the green, C at 3.42 right of the violet."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-check-which-gap", "source": "figs/M3/m3-06-check-which-gap.py", "function": "marks", "labels": ["fig:jnc-check-gap"], "sha256": "7b631bd04fff7c536f517f05e27d769ea90f2bf5d2b30515d17442570a35b5d5", "kind": "spectrum", "alt": "A scale of energy from 1.0 to 4.0 electronvolts. The colours that an eye sees lie between about 1.7 and 3.2, red on the left and violet on the right. Three marks: A at 1.32 left of the red, B at 2.3 in the green, C at 3.42 right of the violet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -300,18 +300,18 @@
 <use xlink:href="#glyph-0-21" x="221.146" y="112.965"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-22" x="54.063" y="72.247"/>
-<use xlink:href="#glyph-0-11" x="56.475" y="72.247"/>
-<use xlink:href="#glyph-0-16" x="61.299" y="72.247"/>
-<use xlink:href="#glyph-0-12" x="64.058" y="72.247"/>
-<use xlink:href="#glyph-0-23" x="67.369" y="72.247"/>
-<use xlink:href="#glyph-0-12" x="71.437" y="72.247"/>
+<use xlink:href="#glyph-0-22" x="62.413" y="49.933"/>
+<use xlink:href="#glyph-0-11" x="64.825" y="49.933"/>
+<use xlink:href="#glyph-0-16" x="69.649" y="49.933"/>
+<use xlink:href="#glyph-0-12" x="72.408" y="49.933"/>
+<use xlink:href="#glyph-0-23" x="75.719" y="49.933"/>
+<use xlink:href="#glyph-0-12" x="79.787" y="49.933"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="74.686" y="72.247"/>
+<use xlink:href="#glyph-0-10" x="83.036" y="49.933"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-24" x="78.718" y="72.247"/>
+<use xlink:href="#glyph-0-24" x="87.068" y="49.933"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-25" x="286.176" y="72.247"/>

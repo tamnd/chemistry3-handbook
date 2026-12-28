@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-07-check-which-can-add from figs/I3/i3-07-squares.py, function can; fig:oxa-check-can -->
-<metadata id="m3-figure">{"name": "i3-07-check-which-can-add", "source": "figs/I3/i3-07-squares.py", "function": "can", "labels": ["fig:oxa-check-can"], "sha256": "9f24f1603b800be3cc6172950903700e9404c0c731d4c5d8cf493f8bd66b36f9", "kind": "drawing", "alt": "A table with four complexes, their totals and their d electrons. Rhodium with two CO and two iodide, 16 and 8. Chromium with six CO, 18 and 6. Zirconium with two rings and two chloride, 16 and 0. Palladium with two phosphines, 14 and 10. The last column is empty."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-check-which-can-add", "source": "figs/I3/i3-07-squares.py", "function": "can", "labels": ["fig:oxa-check-can"], "sha256": "f3cf3d938a13e194034b3054cf8b78d8f160368bca86be0b1866163c2ae08f2c", "kind": "drawing", "alt": "A table with four complexes, their totals and their d electrons. Rhodium with two CO and two iodide, 16 and 8. Chromium with six CO, 18 and 6. Zirconium with two rings and two chloride, 16 and 0. Palladium with two phosphines, 14 and 10. The last column is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,10 +12,10 @@ readout:
     label: {en: "Electrons", vi: "Số electron"}
     digits: 0
   - key: chlorine
-    label: {en: "Molecules of chlorine", vi: "Số phân tử clo"}
+    label: {en: "Molecules of chlorine", vi: "Số phân tử chlorine"}
     digits: 0
   - key: hydrogen
-    label: {en: "Molecules of hydrogen", vi: "Số phân tử hydro"}
+    label: {en: "Molecules of hydrogen", vi: "Số phân tử hydrogen"}
     digits: 0
   - key: soda
     label: {en: "Pairs of caustic soda", vi: "Số cặp xút"}
@@ -23,13 +23,13 @@ readout:
 say:
   start:
     en: "No electron has moved. There is no chlorine, and there is no caustic soda."
-    vi: "Chưa có electron nào di chuyển. Chưa có clo, và cũng chưa có xút."
+    vi: "Chưa có electron nào di chuyển. Chưa có chlorine, và cũng chưa có xút."
   going:
     en: "Look for a step that gives only chlorine. There is none."
-    vi: "Hãy tìm một bước chỉ cho ra clo. Không có bước nào như thế."
+    vi: "Hãy tìm một bước chỉ cho ra chlorine. Không có bước nào như thế."
   empty:
     en: "All chloride of this small cell is used. For six chlorine you have twelve caustic soda and six hydrogen."
-    vi: "Clorua trong bình nhỏ này đã hết. Có sáu phân tử clo thì cũng có mười hai cặp xút và sáu phân tử hydro."
+    vi: "Chloride trong bình nhỏ này đã hết. Có sáu phân tử chlorine thì cũng có mười hai cặp xút và sáu phân tử hydrogen."
 checks:
   - in: {steps: 0}
     out: {electrons: 0, chlorine: 0, hydrogen: 0, soda: 0, say: start}

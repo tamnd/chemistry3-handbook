@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-07-attack-from-behind from figs/I3/i3-07-iodomethane.py, function behind; fig:oxa-behind -->
-<metadata id="m3-figure">{"name": "i3-07-attack-from-behind", "source": "figs/I3/i3-07-iodomethane.py", "function": "behind", "labels": ["fig:oxa-behind"], "sha256": "53eab44c32a2aefc5f7876566c97f0089974f73d8c8cfeba9f1bf51c6f7040b9", "kind": "mechanism", "alt": "Three stages. A flat square of rhodium with two carbon monoxide and two iodide. Above it a methyl group, and above that iodine, all in one line. A bent arrow goes from rhodium to carbon, another from the bond to iodine. Then methyl sits on rhodium and iodide is free. At the end iodide stands below, opposite methyl."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-attack-from-behind", "source": "figs/I3/i3-07-iodomethane.py", "function": "behind", "labels": ["fig:oxa-behind"], "sha256": "5d28bae891b8ae17cc5f883c9fa009bb2ee70c4b8dc360f0a4c5e939a195bace", "kind": "mechanism", "alt": "Three stages. A flat square of rhodium with two carbon monoxide and two iodide. Above it a methyl group, and above that iodine, all in one line. A bent arrow goes from rhodium to carbon, another from the bond to iodine. Then methyl sits on rhodium and iodide is free. At the end iodide stands below, opposite methyl."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

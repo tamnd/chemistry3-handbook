@@ -16,7 +16,7 @@ The chapter on one page.
 - *A property map* shows two properties on scales with powers of ten (@def:idx-map). The families sit in regions. A job is a line, and its slope is the root in the index (@eq:idx-line).
 - *Strength is a second limit.* For a bent pole it brings the index $\sigma_\mathrm{y}^{2/3}/\rho$ (@eq:idx-m4). Compute both masses, and take the larger one. Light loads ask for stiffness, heavy loads for strength.
 - *Shape counts like a material.* A tube of aluminium alloy does the work of a rod with a third of its mass (@ex:idx-tube). Folds do the same for paper (@ex:idx-fold). The thin wall that folds in is the end of it.
-- *A foam* moves down and to the left with the slope 2 (@eq:idx-foam). It makes a better plate, and no better pole.
+- *A foam* moves down and to the left with the slope 2 (@eq:idx-foam). In this model it makes a better plate, and no better pole.
 - *Two aims* have no single winner. Throw out what is beaten in both, and then say what a gram less is worth to you. Write down the reason, the price and the doubt (@sec:idx-write).
 
 ## What goes wrong, and what helps

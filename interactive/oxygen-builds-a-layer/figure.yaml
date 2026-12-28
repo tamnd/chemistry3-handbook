@@ -19,22 +19,22 @@ readout:
 say:
   land:
     en: "Half an oxygen molecule comes down: one atom, and it has no charge."
-    vi: "Nửa phân tử oxi đáp xuống: một nguyên tử, và nó không mang điện tích."
+    vi: "Nửa phân tử oxygen đáp xuống: một nguyên tử, và nó không mang điện tích."
   first:
     en: "The atom takes one electron from an iron ion inside. This ion now has three charges."
     vi: "Nguyên tử lấy một electron của một ion sắt bên trong. Ion này bây giờ mang ba điện tích."
   second:
     en: "It takes a second electron from another iron ion. The oxide ion is complete."
-    vi: "Nó lấy electron thứ hai của một ion sắt khác. Ion oxit đã đủ."
+    vi: "Nó lấy electron thứ hai của một ion sắt khác. Ion oxide đã đủ."
   leaves:
     en: "An iron ion leaves its place inside and goes to the new oxide ion."
-    vi: "Một ion sắt rời nút của nó ở bên trong và đi tới ion oxit mới."
+    vi: "Một ion sắt rời nút của nó ở bên trong và đi tới ion oxide mới."
   sits:
     en: "The top row has one more pair of places, and inside one place for iron is empty."
     vi: "Hàng trên cùng có thêm một cặp nút, còn bên trong có một nút sắt để trống."
   count:
     en: "No iron went away. The layer has one oxygen more, so the formula is short of iron."
-    vi: "Không ion sắt nào mất đi. Lớp có thêm một oxi, vì thế trong công thức thiếu sắt."
+    vi: "Không ion sắt nào mất đi. Lớp có thêm một oxygen, vì thế trong công thức thiếu sắt."
 # Counted by hand in the drawing.
 checks:
   - in: {step: 0}

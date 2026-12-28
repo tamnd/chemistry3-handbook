@@ -4,13 +4,13 @@
 # The still picture is figs/T4/t4-06-move-the-gas.
 inputs:
   - key: s
-    label: {en: "Sulfur dioxide in percent", vi: "Lưu huỳnh đioxit, %"}
+    label: {en: "Sulfur dioxide in percent", vi: "Sulfur dioxide, %"}
     min: 3
     max: 14
     step: 1
     start: 5
   - key: o
-    label: {en: "Oxygen in percent", vi: "Oxy, %"}
+    label: {en: "Oxygen in percent", vi: "Oxygen, %"}
     min: 8
     max: 18
     step: 1
@@ -23,21 +23,21 @@ inputs:
     start: 600
 readout:
   - key: conversion
-    label: {en: "Conversion in percent", vi: "Độ chuyển hóa, %"}
+    label: {en: "Conversion in percent", vi: "Độ chuyển hoá, %"}
     digits: 1
   - key: ratio
-    label: {en: "Oxygen for each SO₂", vi: "Số oxy cho mỗi SO₂"}
+    label: {en: "Oxygen for each SO₂", vi: "Số oxygen cho mỗi SO₂"}
     digits: 2
 say:
   usual:
     en: "The reaction needs half an oxygen molecule for each dioxide. This gas has more, and the curve is high."
-    vi: "Mỗi phân tử đioxit cần nửa phân tử oxy. Khí này có nhiều hơn, và đường cong nằm cao."
+    vi: "Mỗi phân tử dioxide cần nửa phân tử oxygen. Khí này có nhiều hơn, và đường cong nằm cao."
   little:
     en: "There is hardly more oxygen than the reaction needs. The curve sinks."
-    vi: "Oxy chỉ hơn mức phản ứng cần một chút. Đường cong hạ xuống."
+    vi: "Oxygen chỉ hơn mức phản ứng cần một chút. Đường cong hạ xuống."
   much:
     en: "Much oxygen for each dioxide. The curve is higher, but there is little to make acid from."
-    vi: "Rất nhiều oxy cho mỗi phân tử đioxit. Đường cong cao hơn, nhưng có ít chất để làm axit."
+    vi: "Rất nhiều oxygen cho mỗi phân tử dioxide. Đường cong cao hơn, nhưng có ít chất để làm acid."
 checks:
   - in: {s: 5, o: 16, t: 600}
     out: {conversion: 75.9275133764101, ratio: 3.2, say: much}

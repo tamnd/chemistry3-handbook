@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-07-leaves-as-one from figs/I3/i3-07-way-back.py, function leaves; fig:oxa-leaves -->
-<metadata id="m3-figure">{"name": "i3-07-leaves-as-one", "source": "figs/I3/i3-07-way-back.py", "function": "leaves", "labels": ["fig:oxa-leaves"], "sha256": "b90957428c1172f9d60794174ffb84931feda87131795e5c17aed34c219c6844", "kind": "mechanism", "alt": "Three stages. A metal with two methyl groups side by side and two other neighbours. At the top of the hill the two methyl groups are close, with dashed lines between them and to the metal. After it ethane is free, and the metal has two neighbours left."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-leaves-as-one", "source": "figs/I3/i3-07-way-back.py", "function": "leaves", "labels": ["fig:oxa-leaves"], "sha256": "e161e8bc03fdf2858a7e61739e440540c7bcb06eb21f258b2292b3d725ab7cc3", "kind": "mechanism", "alt": "Three stages. A metal with two methyl groups side by side and two other neighbours. At the top of the hill the two methyl groups are close, with dashed lines between them and to the metal. After it ethane is free, and the metal has two neighbours left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

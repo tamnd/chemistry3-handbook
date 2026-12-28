@@ -18,7 +18,8 @@ Lodgepole pine has its name from the lodges of people of the Rocky Mountains, wh
 - *Wood has a direction.* All our values are along the grain. Across the grain the modulus is many times smaller, and a round pole does not ask for it. A plate that is held on four sides does.
 - *Two kinds of strength.* For metals we took the stress at which they stay bent, for woods the stress at which they break when they are bent. The second one is measured with a formula for a beam that is still elastic, though the wood no longer is. A pole of wood is therefore compared with more kindness than a pole of metal.
 - *The wall that folds in* has a theory, and it is an old one. We did not give its formula, because we had no source open that says how far a real wall stays below it.
-- *The foam of aluminium* lies four times below our model. The value has no state beside it in our source, and we do not know the reason.
+- *Foams that do not obey.* The foam of aluminium lies four times below our model, and two extruded foams of polystyrene lie 3.8 and 5.6 times above it [@wikipediaspecificmodulus2026]. The table says little about how they were made, and we do not know the reasons.
+- *Two tables, two numbers.* Chapter 4 takes 7.8 g/cm³ for steel and 68 GPa for aluminium from the encyclopedia. The handbook has 7.86 g/cm³ and, for the alloy 6061-T6, 68.3 GPa. The two differ by less than one percent. For glass Chapter 4 takes 70 GPa, and we take 63.1, the middle of a wide range.
 - *A pole of a tent* is a tube in most tents, and it stands under a bend from both ends. Our job, two supports and a load in the middle, is simpler. The index is the same.
 
 ## The data

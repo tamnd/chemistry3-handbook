@@ -23,7 +23,7 @@ One more rule. We write no names. When a sentence says that nobody had asked, it
 
 ## T2 Laboratories, 2007 {#sec:rwy-t2-laboratories}
 
-On 19 December 2007 a vessel ran away at the firm T2 Laboratories in Jacksonville, Florida. Four people died, and 32 were injured [@csbreactor2009]. Volume F2 told of a smaller firm a year before, at Morganton (@sec:bat-twelve-percent). This is another case. The Chemical Safety Board, an authority of the United States, looked for the causes. It names one root and two more [@csbreactor2009]:
+On 19 December 2007 a vessel ran away at the firm T2 Laboratories in Jacksonville, Florida. Four people died, and 32 were injured [@csbreactor2009]. Volume F2 told of a smaller firm nearly two years before, at Morganton (@sec:bat-twelve-percent). This is another case. The Chemical Safety Board, an authority of the United States, looked for the causes. It names one root and two more [@csbreactor2009]:
 
 - The firm did not recognise that its reaction could run away.
 - The cooling had no second source.

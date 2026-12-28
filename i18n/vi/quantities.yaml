@@ -1525,3 +1525,8 @@ slope of an energy surface: độ dốc của mặt năng lượng
 rate constant of a reaction with sunlight: hằng số tốc độ của phản ứng dưới ánh sáng mặt trời
 molecules of a gas above an area: số phân tử khí phía trên một đơn vị diện tích
 photons for each area, time and step of wavelength: số photon tính cho mỗi đơn vị diện tích, thời gian và bước sóng
+photons that reach a flask while it stands in the light: số photon chiếu tới bình trong thời gian bình được chiếu sáng
+events that are counted in a flask: số sự kiện đếm được trong một bình
+share of the light that a surface throws back: tỉ lệ ánh sáng bị một bề mặt phản xạ
+share of the acetyl radicals that break again: tỉ lệ gốc axetyl bị vỡ tiếp
+yield at the wavelength with which the others are compared: hiệu suất ở bước sóng dùng làm mốc so sánh
