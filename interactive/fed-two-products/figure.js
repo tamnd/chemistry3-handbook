@@ -26,7 +26,7 @@ chbFigure("fed-two-products", (function () {
       out.push('<text class="lab" x="' + (LEFT + WIDE / 2) + '" y="' + (FOOT + 34) + '" text-anchor="middle">' + (vi ? "giá một tấn B" : "price of one tonne of B") + "</text>");
       out.push('<path class="path" d="M' + px(-40) + " " + t.f2(py(COST + 40 * v.much)) + "L" + px(100) + " " + t.f2(py(COST - 100 * v.much)) + '"/>');
       out.push('<circle class="dot-a" r="4.5" cx="' + t.f2(px(v.price)) + '" cy="' + t.f2(py(m.a)) + '"/>');
-      out.push('<text class="lab" x="' + t.f2(px(v.price) + (v.price > 70 ? -8 : 8)) + '" y="' + t.f2(py(m.a) - 9) + '" text-anchor="' + (v.price > 70 ? "end" : "start") + '">' + m.a.toFixed(0) + "</text>");
+      out.push('<text class="lab" x="' + t.f2(px(v.price) + 8) + '" y="' + t.f2(py(m.a) - 9) + '" text-anchor="start">' + m.a.toFixed(0) + "</text>");
       out.push('<rect class="fill-soft" x="' + x0 + '" y="' + t.f2(py(m.a)) + '" width="' + (x1 - x0) + '" height="' + t.f2(FOOT - py(m.a)) + '"/>');
       out.push('<rect class="line" x="' + x0 + '" y="' + t.f2(py(m.a)) + '" width="' + (x1 - x0) + '" height="' + t.f2(FOOT - py(m.a)) + '"/>');
       if (m.b > 0) out.push('<rect class="fill-a" x="' + x0 + '" y="' + t.f2(line) + '" width="' + (x1 - x0) + '" height="' + t.f2(py(m.a) - line) + '"/>');
