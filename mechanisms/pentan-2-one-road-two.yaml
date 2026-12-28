@@ -1,0 +1,19 @@
+# Norrish type II of pentan-2-one. The excited ketone is drawn with one single electron on the carbon atom and one on the oxygen atom.
+id: pentan-2-one-road-two
+name: excited pentan-2-one hands over a hydrogen atom and breaks into ethene and an enol
+states:
+  - smiles: "[CH3:1][C:2]([O:3])[CH2:4][CH2:5][CH2:6][H:7]"
+    xy: {1: [-1.73, -1.0], 2: [-0.87, -0.5], 3: [-0.87, 0.5], 4: [0, -1.0], 5: [0.87, -0.5], 6: [0.87, 0.5], 7: [0.1, 1.0]}
+    arrows:
+      - {from: 3, to: 3-7, electrons: 1}
+      - {from: 6-7, to: 3-7, electrons: 1}
+      - {from: 6-7, to: 6, electrons: 1}
+  - smiles: "[CH3:1][C:2]([O:3][H:7])[CH2:4][CH2:5][CH2:6]"
+    xy: {1: [-1.73, -1.0], 2: [-0.87, -0.5], 3: [-0.87, 0.5], 4: [0, -1.0], 5: [0.87, -0.5], 6: [0.87, 0.5], 7: [-0.1, 1.0]}
+    arrows:
+      - {from: 2, to: 2-4, electrons: 1}
+      - {from: 4-5, to: 2-4, electrons: 1}
+      - {from: 4-5, to: 5-6, electrons: 1}
+      - {from: 6, to: 5-6, electrons: 1}
+  - smiles: "[CH3:1][C:2]([O:3][H:7])=[CH2:4].[CH2:5]=[CH2:6]"
+    xy: {1: [-1.73, -1.0], 2: [-0.87, -0.5], 3: [-0.87, 0.5], 4: [0, -1.0], 5: [1.2, -0.5], 6: [1.2, 0.5], 7: [-0.1, 1.0]}

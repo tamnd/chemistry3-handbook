@@ -16,7 +16,7 @@ How the material gets there differs. A nozzle lays down a soft thread of plastic
 A part that is built line by line. Left: the lines lie beside each other and form a layer. Right: a slope made of layers has steps. Drawn, with layers that are much too thick.
 :::
 
-The first patents are from the 1980s. Hideo Kodama wrote down in 1980 how light can build a body from a liquid, and Charles Hull filed his patent in 1984 [@wikipedia3dprinting2026]. For a long time people used such machines only to look at a shape before the real part was made. Today some of the printed parts *are* the real ones.
+A patent of 1971 already describes a machine that builds with drops of liquid metal. Most of the ways in use began in the 1980s. Hideo Kodama wrote down in 1980 how light can build a body from a liquid, and Charles Hull filed his patent in 1984 [@wikipedia3dprinting2026]. For a long time people used such machines only to look at a shape before the real part was made. Today some of the printed parts *are* the real ones.
 
 ::: example ex:rte-print (How long is the thread?)
 *Given.* A printer lays threads that are 0.1 mm wide and 0.05 mm high. The part is 50 mm high and has a volume of 10 cm³. How many layers does it have, and how long is all its thread?

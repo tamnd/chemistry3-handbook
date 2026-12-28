@@ -1,0 +1,12 @@
+key: manson1959
+type: report
+authors: [S. S. Manson, A. Mendelson]
+title: "Optimization of parametric constants for creep-rupture data by means of least squares"
+publisher: "NASA Memorandum 3-10-59E"
+year: 1959
+url: https://ntrs.nasa.gov/citations/19980230599
+accessed: 2026-12-28
+open: true
+note: "Read in part, with the page picture of Table III. Free for public use. It says that the constant 20 was the first choice and that other values fit better for many metals."
+uses:
+  M3/13: "The nickel alloy under a steady load at three temperatures; the data set M3/fatigue-naca."

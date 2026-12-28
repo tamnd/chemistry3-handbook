@@ -127,7 +127,7 @@ $$ \ce{C6H12O6} + \ce{2 NAD+} \to \ce{2 C3H3O3-} + \text{2 NADH} + \ce{4 H+}. $$
 
 *(c)* Phosphate duy nhất ngồi ở carbon số 1. Sau nhát cắt, nó ở nửa trên. Nửa dưới là carbon số 4, 5 và 6, và không có gì được gắn vào carbon số 6.
 
-*(d)* Theo lối này, đường vào con đường ở phía sau bước 3. Một tế bào đóng bước 3 lại thì chặn được glucose, mà không chặn được fructose này.
+*(d)* Theo lối này, phân tử đường đi vào con đường ở phía sau bước 3. Một tế bào đóng bước 3 lại thì chặn được glucose, mà không chặn được fructose này.
 :::
 
 ::: answer exr:gly-share-cut
