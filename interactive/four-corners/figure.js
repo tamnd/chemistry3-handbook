@@ -4,7 +4,7 @@ chbFigure("four-corners", (function () {
   var DATA = [[113, 130], [197, 207]], NAMES = ["process", "structure", "property", "performance"];
   var BOX = [[150, 232, 140, 52], [8, 110, 140, 82], [292, 110, 140, 82], [150, 18, 140, 52]];
   var WAY = [[146, 250, 92, 200], [156, 151, 284, 151], [350, 102, 296, 52]];
-  var EN = ["process", "structure", "property", "performance"], VI = ["quá trình", "cấu trúc", "tính chất", "công dụng"];
+  var EN = ["process", "structure", "property", "performance"], VI = ["gia công", "cấu trúc", "tính chất", "hiệu năng"];
 
   return {
     view: "0 0 " + W + " " + H,
@@ -30,7 +30,7 @@ chbFigure("four-corners", (function () {
           out.push('<path fill="' + c + '" d="M' + t.f2(x[2] + 5 * Math.cos(a)) + " " + t.f2(x[3] + 5 * Math.sin(a)) + "L" + t.f2(x[2] - 8 * Math.cos(a - 0.5)) + " " + t.f2(x[3] - 8 * Math.sin(a - 0.5)) + "L" + t.f2(x[2] - 8 * Math.cos(a + 0.5)) + " " + t.f2(x[3] - 8 * Math.sin(a + 0.5)) + 'Z"/>');
         }
       }
-      out.push('<text class="num" x="220" y="270" text-anchor="middle">' + (hard ? (vi ? "nhiệt luyện cho cứng" : "treated to be hard") : (vi ? "nhiệt luyện cho mềm" : "treated to be soft")) + "</text>");
+      out.push('<text class="num" x="220" y="270" text-anchor="middle">' + (hard ? (vi ? "xử lí cho cứng" : "treated to be hard") : (vi ? "xử lí cho mềm" : "treated to be soft")) + "</text>");
       /* The structure: the same dark area, 24 small grains or 6 grains with twice the radius. */
       for (i = 0; i < (hard ? 8 : 4); i++) for (j = 0; j < (hard ? 3 : 2); j++) {
         if (!hard && (i + j) % 2 === 0 && i === 0) continue;
