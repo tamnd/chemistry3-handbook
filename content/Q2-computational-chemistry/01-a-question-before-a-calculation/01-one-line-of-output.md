@@ -19,7 +19,7 @@ From nothing to a molecule in two steps. The first step makes atoms from 13 part
 :::
 
 The unit is the hartree, $E_\mathrm{h}$. One hartree for each molecule is 2625.5 kJ for each mole. So your friend's −76.02677 is
-$$ E = -76.02677 \times \qty{2625.5}{kJ/mol} = \qty{-199608}{kJ/mol}. $$ {#eq:pln-water-kj}
+$$ E = \qty{-76.02677}{} \times \qty{2625.5}{kJ/mol} = \qty{-199608}{kJ/mol}. $$ {#eq:pln-water-kj}
 Two hundred thousand kilojoules for 18 grams of water. No reaction that you know comes near this number, and there is a good reason.
 
 ## Why it is so large {#sec:pln-why-large}
