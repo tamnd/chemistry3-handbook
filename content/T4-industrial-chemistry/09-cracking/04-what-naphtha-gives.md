@@ -57,7 +57,7 @@ Now read the row of propene. Ethane gives next to none. Propane and naphtha give
 
 *Ethane.* $1/0.76 = 1.3$ t of ethane go in. With the ethene come its hydrogen, 0.07 t by the equation, then 0.08 t of methane, 0.04 t of propene and 0.03 t of molecules with four carbon atoms.
 
-*Look back.* A naphtha cracker makes 2.2 t of company for each tonne of ethene. If nobody buys the company, the ethene gets dear. So such a plant stands in the middle of its customers, and an ethane cracker can stand nearly alone.
+*Look back.* A naphtha cracker makes 2.2 t of company for each tonne of ethene. If nobody buys the company, the ethene gets dear. So such a plant stands in the middle of its customers, and an ethane cracker can stand with few neighbours.
 :::
 
 ## Mild and hard {#sec:crk-mild-and-hard}
@@ -78,7 +78,7 @@ Ethene, methane and benzene go up. Propene and butadiene go *down*, although mor
 
 So a plant that wants propene cracks its naphtha mildly, and one that wants ethene cracks it hard. It cannot have both. Severity is a knob with a price on each side.
 
-::: figure fig:crk-check-more-propene {fig=t4-09-check-more-propene width=0.8}
+::: figure fig:crk-check-more-propene {fig=t4-09-check-more-propene width=0.87}
 For question 3. Two knobs, and four ways to turn them.
 :::
 

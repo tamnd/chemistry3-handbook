@@ -102,7 +102,7 @@ A tube on its first day and after some weeks, cut across. The layer is drawn too
 
 After a few months the furnace has to stop and get rid of it [@wikipediasteamcracking2026]. That is one more reason for the steam, for a short time, and for a feed that is not too heavy. It also tells you what you see in a large plant: a row of furnaces side by side. One of them can rest while the others work.
 
-::: figure fig:crk-check-stay-longer {fig=t4-09-check-stay-longer width=0.8}
+::: figure fig:crk-check-stay-longer {fig=t4-09-check-stay-longer width=0.9}
 For question 3. The ethene from one tube, against the time in the tube, drawn as a model.
 :::
 

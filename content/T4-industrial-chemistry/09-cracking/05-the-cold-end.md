@@ -14,7 +14,7 @@ The boiling points at the pressure of the air. Data: [@rossini1952] for methane,
 
 Look at the gaps. Between methane and ethene there are 58 degrees, so this cut is easy, once it is cold. Between ethene and ethane there are only 15, and between propene and propane 5.5. Two that boil so close need a tall column and much liquid that runs back (@sec:dst-close).
 
-Cold is dear, and very cold is dearer. The plant has two tricks. It *squeezes* the gas first, because under pressure everything boils at a higher temperature. And it makes its cold in steps: water cools propene, cold propene cools ethene, and ethene cools the rest [@doeethylene2000]. So the products of the plant serve as the liquids of its refrigerators.
+Cold is dear, and deep cold is dearer. The plant has two tricks. It *squeezes* the gas first, because under pressure everything boils at a higher temperature. And it makes its cold in steps: water cools propene, cold propene cools ethene, and ethene cools the rest [@doeethylene2000]. So the products of the plant serve as the liquids of its refrigerators.
 
 This costs work. In one plant for 680,000 t of ethene a year the large compressors take 34, 22 and 11 MW [@wikipediasteamcracking2026]. A government report puts squeezing and cooling at 30 to 40 percent of the energy that the plant uses [@doeethylene2000].
 
@@ -63,7 +63,7 @@ The report from the United States gives 76 percent of ethene by mass for ethane,
 
 ::: check chk:the-cold-end
 1. A gas holds methane, ethene and propane. You cool it slowly at the pressure of the air. Which one gets liquid first?
-2. Why does the plant not put the hard cut between ethene and ethane at the very beginning?
+2. Why does the plant not put the hard cut between ethene and ethane at the beginning?
 3. In one pass 50 percent of the ethane reacts. How much ethane goes round for each tonne of fresh ethane?
 4. The column for propene and propane is one of the tallest of the plant. Which two numbers of the ladder tell you why?
 :::

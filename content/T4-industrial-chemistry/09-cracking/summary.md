@@ -14,11 +14,11 @@ The chapter in five pictures: start, chain, stop, sort, and back to the fire.
 - *It has to be hot, or it cannot go far.* The reaction turns at about 862 °C (@ex:crk-where-it-turns).
 - *It has to be thin.* One molecule becomes two, so a low pressure and steam help (@sec:crk-thin).
 - *Ethene is a station.* At the end of the line are soot and hydrogen (@sec:crk-end-of-the-line).
-- *Very hot, very short.* At 850 °C the half-life of ethane is hundredths of a second in our model (@sec:crk-clock).
+- *Hot, and short.* At 850 °C the half-life of ethane is hundredths of a second in our model (@sec:crk-clock).
 - *The brake is a cooler.* A quench takes the heat out, and its steam drives the plant (@sec:crk-quench).
 - *The feed decides the company.* Ethane gives nearly only ethene. Naphtha gives propene, dienes and aromatics as well (@sec:crk-four-feeds).
 - *Sort by size, then by kind.* Six columns in a row, and the ethane goes back to the fire (@sec:crk-train).
-- *One tonne costs 1 to 1.6 t of carbon dioxide.* The reaction alone would need the fuel for 0.27 t (@sec:crk-least-and-real).
+- *One tonne costs 1 to 1.6 t of carbon dioxide.* The reaction itself would need the fuel for 0.27 t (@sec:crk-least-and-real).
 
 Two questions decide nearly everything:
 

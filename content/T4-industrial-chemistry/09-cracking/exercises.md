@@ -82,7 +82,7 @@ Propane has two kinds of hydrogen. So it has two kinds of radicals, and two chai
 ::: exercise exr:crk-megawatts {level=2 kind=computation}
 A plant makes one million tonnes of ethene from ethane in a year.
 
-- *(a)* Which power in megawatts does the reaction alone take?
+- *(a)* Which power in megawatts does the reaction itself take?
 - *(b)* In a furnace 45 percent of the heat of the fuel goes into the reaction (our number). Which power does the fuel bring?
 - *(c)* A home uses 10 kWh of electricity in a day (our number). How many homes would use as much as the reaction?
 :::
@@ -111,7 +111,7 @@ Check a sentence. We invented it, but you can meet sentences like it: "Steam cra
 1 mol of ethane and $n$ mol of steam stand at a total pressure $P$.
 
 - *(a)* Derive @eq:crk-steam from the pressures of the three gases.
-- *(b)* Show that $x$ goes to 1 when $n$ gets very large, at any temperature.
+- *(b)* Show that $x$ goes to 1 when $n$ grows without end, at any temperature.
 - *(c)* How much steam do you need at 850 °C and 2 bar, so that 90 percent of the ethane can become ethene?
 - *(d)* Somebody says: "Then take ten steam for each ethane." Name two things that this would cost.
 :::

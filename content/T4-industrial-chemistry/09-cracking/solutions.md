@@ -145,7 +145,7 @@ Ethene and methane; propene and hydrogen. At 500 °C the line of ethene lies bel
 ::: solution exr:crk-two-chains-of-propane
 *End carbon.* $\ce{CH3-CH2-CH2^. -> CH3^. + CH2=CH2}$. Then $\ce{CH3^. + C3H8 -> CH4 + C3H7^.}$. The sum is $\ce{C3H8 -> C2H4 + CH4}$.
 
-*Middle carbon.* $\ce{CH3-CH^.-CH3 -> CH3-CH=CH2 + H^.}$. Then $\ce{H^. + C3H8 -> H2 + C3H7^.}$. The sum is $\ce{C3H8 -> C3H6 + H2}$.
+*Middle carbon.* $\ce{CH3CH^.CH3 -> CH3CH=CH2 + H^.}$. Then $\ce{H^. + C3H8 -> H2 + C3H7^.}$. The sum is $\ce{C3H8 -> C3H6 + H2}$.
 
 *Curve.* The lower line belongs to ethene with methane, because this way needs only 82 kJ/mol. It crosses zero at about 360 °C, and the other one at about 690 °C. At 500 °C only the first way can go far. Notice that this says nothing about the speed.
 
@@ -189,16 +189,18 @@ The first half is about speed. The second half is about the end of the reaction,
 
 *(c)* 4.9 GJ, because 136.9 kJ/mol lie between ethane and its products.
 
-*(d)* For example: "A catalyst could make other products from the same feed, or work at a somewhat lower temperature. The heat of the reaction it cannot save." Another good answer removes the hydrogen while it forms, so that the equilibrium moves. But then it is no longer the catalyst alone that helps.
+*(d)* For example: "A catalyst could make other products from the same feed, or work at a somewhat lower temperature. The heat of the reaction it cannot save." Another good answer removes the hydrogen while it forms, so that the equilibrium moves. But then it is no longer only the catalyst that helps.
 :::
 
 ::: answer exr:crk-how-much-steam
 2.7 mol of steam for each mole of ethane.
 :::
 
-::: solution exr:crk-how-much-steam
-*Hint.* Begin with a table of moles. The pressure of each gas is its share of the moles, times $P$.
+::: hint exr:crk-how-much-steam
+Begin with a table of moles. The pressure of each gas is its share of the moles, times $P$.
+:::
 
+::: solution exr:crk-how-much-steam
 *(a)* There are $1 - x$, $x$, $x$ and $n$ mol, together $N = 1 + x + n$. So $K = \dfrac{(xP/N)(xP/N)}{(1 - x)P/N} = \dfrac{x^2P}{(1 - x)N}$, with $P$ in bar.
 
 *(b)* $\dfrac{x^2}{1 - x} = \dfrac{K(1 + x + n)}{P}$. The right side grows without a limit when $n$ grows. The left side can only grow so if $1 - x$ goes to 0.
@@ -212,9 +214,11 @@ The first half is about speed. The second half is about the end of the reaction,
 0.27 s and 80 percent. The way back is missing. With both constants doubled the time halves, and the share stays.
 :::
 
-::: solution exr:crk-best-moment
-*Hint.* On the top the slope is zero. Differentiate the bracket.
+::: hint exr:crk-best-moment
+On the top the slope is zero. Differentiate the bracket.
+:::
 
+::: solution exr:crk-best-moment
 *(a)* The slope is zero when $k_1\mathrm{e}^{-k_1 t} = k_2\mathrm{e}^{-k_2 t}$. So $\mathrm{e}^{(k_1 - k_2)t} = k_1/k_2$, and the logarithm gives the time.
 
 *(b)* $t = \ln(12.5)/9.2 = 0.27$ s. There $b = 1.087\times(\mathrm{e}^{-0.220} - \mathrm{e}^{-2.745}) = 1.087\times(0.803 - 0.064) = 0.80$.
@@ -228,23 +232,27 @@ The first half is about speed. The second half is about the end of the reaction,
 Between 200 and 300 MW; between 110 and 170 turbines.
 :::
 
-::: solution exr:crk-without-a-flame
-*Hint.* Take the 155 MW of @exr:crk-megawatts, and ask what else gets hot.
+::: hint exr:crk-without-a-flame
+Take the 155 MW of @exr:crk-megawatts, and ask what else gets hot.
+:::
 
+::: solution exr:crk-without-a-flame
 *(a)* The gas and the steam have to get some 250 degrees hotter, and not all of the ethane reacts. Half as much again for this is a fair guess. That gives 155 MW × 1.5 = 230 MW. Anything between 200 and 300 MW is a good answer.
 
 *(b)* One turbine gives $0.35\times5 = 1.75$ MW as a mean. So 230 MW need about 130 turbines.
 
-*(c)* A battery or a store of heat for one day: 230 MW for 24 h are 5500 MWh, which is a very large store. Or current from the grid, which may come from a fuel at that hour. Or gas burners that stand ready beside the electric heat, so the plant pays for two furnaces.
+*(c)* A battery or a store of heat for one day: 230 MW for 24 h are 5500 MWh, which is a huge store. Or current from the grid, which may come from a fuel at that hour. Or gas burners that stand ready beside the electric heat, so the plant pays for two furnaces.
 :::
 
 ::: answer exr:crk-who-closes-first
 847 and 634 dollars; 785 and 271 dollars for each tonne of ethene. The naphtha cracker closes first. It gains more from propene.
 :::
 
-::: solution exr:crk-who-closes-first
-*Hint.* Make a table with one row for each product, and multiply percent by price.
+::: hint exr:crk-who-closes-first
+Make a table with one row for each product, and multiply percent by price.
+:::
 
+::: solution exr:crk-who-closes-first
 *(a)* Ethane: $684 + 24 + 14 + 82.5 + 12 + 30 = 847$ dollars. Naphtha: $279 + 128 + 63 + 30 + 34 + 100 = 634$ dollars.
 
 *(b)* Ethane: $847 - 250 = 597$ dollars for each tonne of feed, and divided by 0.76 this is 785 for each tonne of ethene. Naphtha: $634 - 550 = 84$, and divided by 0.31 this is 271. From this both have to pay for energy, people and the plant.
@@ -258,9 +266,11 @@ Between 200 and 300 MW; between 110 and 170 turbines.
 26 and 2 million tonnes; about 31 million tonnes of propane; molecules with four carbon atoms, and aromatics.
 :::
 
-::: solution exr:crk-missing-propene
-*Hint.* Use the ratio P/E of the two feeds.
+::: hint exr:crk-missing-propene
+Use the ratio P/E of the two feeds.
+:::
 
+::: solution exr:crk-missing-propene
 *(a)* Naphtha: $50\times16/31 = 26$ million tonnes. Ethane: $50\times3/76 = 2$ million tonnes. So 24 are missing.
 
 *(b)* One mole of propane, 44.1 g, gives one mole of propene, 42.08 g. $23.8\times(44.1/42.08)/0.80 = 31$ million tonnes.
@@ -272,9 +282,11 @@ Between 200 and 300 MW; between 110 and 170 turbines.
 Yes; 0.29 and 0.80 s⁻¹; about 200 kJ/mol. The hill is lower, so hot and short is better.
 :::
 
-::: solution exr:crk-rate-of-the-soot
-*Hint.* For the first order, $\ln(100/\text{left})$ divided by the time must be the same in each column.
+::: hint exr:crk-rate-of-the-soot
+For the first order, $\ln(100/\text{left})$ divided by the time must be the same in each column.
+:::
 
+::: solution exr:crk-rate-of-the-soot
 *(a)* At 800 °C this gives 0.294, 0.293, 0.296 and 0.294 s⁻¹. At 850 °C it gives 0.801, 0.801, 0.798 and 0.801 s⁻¹. So yes. A straight line of $\ln$ against the time says the same.
 
 *(b)* $k$ = 0.294 and 0.80 s⁻¹. Then $E_\mathrm{a} = R\,\ln(0.801/0.294)/(1/1073.15 - 1/1123.15) = 201$ kJ/mol. We made the data with 200.

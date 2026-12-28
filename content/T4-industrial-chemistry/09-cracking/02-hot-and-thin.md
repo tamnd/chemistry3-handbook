@@ -43,7 +43,7 @@ Twelve molecules of ethane at 850 °C: in a small box, in a box four times as la
 There are two ways to make a gas thin. One can work at a low pressure. Or one can fill it up with something that does not react. A pressure below that of the air would draw air into a red-hot tube full of fuel through every leak, and nobody wants that. So the plant fills up with steam. In the cooler the steam turns to water, and the water is easy to take away. Nitrogen would do the same for the equilibrium, but then somebody would have to get the nitrogen out again.
 
 ::: example ex:crk-steam (How much does steam help?)
-*The question.* At 850 °C the constant of the equilibrium is $K = 3.49$, with pressures in bar. How far can ethane go at 2 bar, alone and with one steam for each ethane?
+*The question.* At 850 °C the constant of the equilibrium is $K = 3.49$, with pressures in bar. How far can ethane go at 2 bar, without steam and with one steam for each ethane?
 
 *The plan.* Begin with 1 mol of ethane and $n$ mol of steam. When the share $x$ has reacted, there are $1 - x$ of ethane, $x$ of ethene, $x$ of hydrogen and $n$ of steam, together $1 + x + n$. The pressure of each gas is its share of the total pressure $P$. So
 

@@ -6,7 +6,7 @@ title: Few radicals, much work
 
 In a cracker only one ethane in many breaks at the start, and still nearly all of the ethane is used. How can so few do so much? You can find out at a table, with paper cards and two dice. Nothing is heated here, and nothing is mixed. The cards are made of paper, and the hot tube stays in your head.
 
-::: lab lab:crk-chain-with-cards (Few radicals, much work) {kind=activity materials=none}
+::: lab lab:crk-chain-with-cards (Few radicals, much work) {kind=activity kit=kitchen adult=true materials="paper 2 pieces, dice 2 pieces"}
 
 ::: figure fig:crk-lab-chain-with-cards {fig=t4-09-lab-chain-with-cards width=1}
 The cards to copy. A dot is a single electron. A card with a dot can never lie still: it has to act in every round.

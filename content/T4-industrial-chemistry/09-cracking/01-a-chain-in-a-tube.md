@@ -43,7 +43,7 @@ $$\ce{C2H5^. -> C2H4 + H^.}$$
 
 One electron of the C−H bond pairs up with the single electron, and this makes the second bond of ethene. The other electron leaves with the hydrogen atom. Look at the three half-arrows in the figure, and check that you find all three electrons again on the right.
 
-*Step 2.* The hydrogen atom is small, fast and alone. It takes a hydrogen from the next ethane:
+*Step 2.* The hydrogen atom is small and fast, and it has no partner. It takes a hydrogen from the next ethane:
 
 $$\ce{H^. + C2H6 -> H2 + C2H5^.}$$
 
@@ -70,7 +70,7 @@ So the chain is a way *around* a hill. To pull ethane apart in one piece you wou
 > **The word for the whole thing.** Heavy or light hydrocarbons, a little steam, great heat, a short time and no catalyst: this is steam cracking.
 
 ::: definition def:crk-steam-cracking (Steam cracking) {lean="none: a definition"}
-**Steam cracking** is the breaking of hydrocarbons into smaller molecules with double bonds, by heat alone, in a gas that is made thin with steam. The gas goes through tubes in a furnace at about 750 to 900 °C, and it is cooled again after a part of a second. The steps are radical chains.
+**Steam cracking** is the breaking of hydrocarbons into smaller molecules with double bonds, by heat without a catalyst, in a gas that is made thin with steam. The gas goes through tubes in a furnace at about 750 to 900 °C, and it is cooled again after a part of a second. The steps are radical chains.
 :::
 
 ## Two radicals meet {#sec:crk-ends}
@@ -99,7 +99,7 @@ How often does a chain turn before it ends? A table of products gives a hint.
 
 The same thought explains the first surprise of the table: why does ethane give any methane at all? Methane is what is left of the *starts*. It is the receipt for the bonds between carbon atoms that broke.
 
-::: figure fig:crk-check-which-bond {fig=t4-09-check-which-bond width=0.8}
+::: figure fig:crk-check-which-bond {fig=t4-09-check-which-bond width=0.92}
 For question 3. Butane with its three bonds between carbon atoms.
 :::
 
