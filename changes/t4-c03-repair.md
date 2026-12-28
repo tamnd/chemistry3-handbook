@@ -1,0 +1,1 @@
+- Safety: T4 Chapter 3 no longer says to mix methane and steam in a room, and it says at the first methanol that it is a poison.

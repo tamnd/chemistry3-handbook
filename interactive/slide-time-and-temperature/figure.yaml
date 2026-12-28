@@ -1,0 +1,50 @@
+# E3, chapter 11. Salmonella in curd: log10 D = 6.339802244635915 - 0.09348538698765249 T, the straight line through the five
+# measured values of data/E3/curd-survivors; share left = 10^(-t/D), law:hur-survivors.
+# The still picture is figs/E3/e3-11-survivors-four-temperatures.py. A model of one curd, and nobody may heat a food after it.
+inputs:
+  - key: temp
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: 48
+    max: 70
+    step: 1
+    start: 58
+  - key: time
+    label: {en: "Time, min", vi: "Thời gian, phút"}
+    min: 0
+    max: 40
+    step: 0.5
+    start: 15
+readout:
+  - key: d
+    label: {en: "D by the line", vi: "D theo đường thẳng"}
+    unit: "min"
+    digits: 2
+  - key: lost
+    label: {en: "Powers of ten lost", vi: "Số bậc mười đã mất"}
+    unit: ""
+    digits: 1
+say:
+  many:
+    en: "Of ten million cells more than a thousand are left. A model of one curd, no rule for a food."
+    vi: "Trong mười triệu tế bào còn hơn một nghìn. Mô hình của một mẻ sữa đông, không phải quy tắc cho thực phẩm."
+  few:
+    en: "Of ten million cells between a thousand and one are left. A model of one curd, no rule for a food."
+    vi: "Trong mười triệu tế bào còn từ một đến một nghìn. Mô hình của một mẻ sữa đông, không phải quy tắc cho thực phẩm."
+  under:
+    en: "Fewer than one of ten million is left on average. That is not zero. A model of one curd, no rule for a food."
+    vi: "Trung bình còn chưa đến một trong mười triệu. Đó chưa phải là số không. Mô hình của một mẻ sữa đông, không phải quy tắc cho thực phẩm."
+checks:
+  - in: {temp: 60, time: 15}
+    out: {d: 5.378721097, lost: 2.788767019, say: many}
+  - in: {temp: 58, time: 15}
+    out: {d: 8.272748077, lost: 1.813182253, say: many}
+  - in: {temp: 48, time: 40}
+    out: {d: 71.203881578, lost: 0.561767127, say: many}
+  - in: {temp: 54, time: 40}
+    out: {d: 19.570023506, lost: 2.043942358, say: many}
+  - in: {temp: 65, time: 10}
+    out: {d: 1.833378316, lost: 5.454411626, say: few}
+  - in: {temp: 70, time: 0}
+    out: {d: 0.624921052, lost: 0.000000000, say: many}
+  - in: {temp: 70, time: 40}
+    out: {d: 0.624921052, lost: 64.008085251, say: under}
