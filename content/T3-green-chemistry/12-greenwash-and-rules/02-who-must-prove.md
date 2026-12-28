@@ -17,13 +17,15 @@ The first sieve has a list. What stands on it is stopped, and everything else fa
 The second sieve asks for papers. Nothing falls through without data. The burden lies on the one who wants to sell. In the chemicals law of the European Union the heading of one article says it in five words: "No data, no market" [@eureach2014].
 
 ::: figure fig:gwr-what-passes {fig=t3-12-what-passes width=1}
-Twenty invented substances and two rules. A cross does harm, a dot does none, and an open mark means that nobody has tested it.
+Twenty invented substances and two rules. A cross does harm and a dot does none. A dashed ring means that nobody has tested it.
 :::
 
 What do the two sieves do with the same twenty substances? In @fig:gwr-what-passes seven of them do harm. For three of the seven this is known, and they stand on the list. Four are harmful and nobody knows it. Thirteen are harmless, and five of these thirteen have been tested.
 
 - *The list* stops 3 and lets 17 pass. Among the 17 are the four that nobody knew.
-- *The duty to show data* stops 15 and lets 5 pass. Among the 15 are eight that would do no harm to anybody.
+- *The duty to show data* stops 12 and lets 8 pass. Among the 12 are eight that would do no harm to anybody. Among the 8 are the three of the list, for data can be bad news.
+
+Put one sieve under the other, and 15 are stopped. The five that pass have been tested, and they do no harm. That is why a law needs both.
 
 No sieve is free of faults. The first one makes its mistakes in the body of a user. The second one makes them on the desk of a chemist who has a good new idea and no money for tests. A person who praises one of the two should say which mistake seems smaller to him, and why.
 

@@ -68,7 +68,7 @@ Three curves in @fig:gwr-stores-still-leak have their top at three times. The us
 
 So the people who made the rule could not see it work in the sky for almost twenty years. They had only the account. A rule for a thing with a store needs patience, and it needs a sentence on the store too. Who takes the gas out of the old machines, and who pays for it?
 
-::: figure fig:gwr-hole-small-picture {fig=t3-12-hole-small-picture width=0.8}
+::: figure fig:gwr-hole-small-picture {fig=t3-12-hole-small-picture width=1}
 The size of the hole at its largest in 2006, drawn as a round cap over the South Pole. The real hole has no round edge. The maps are in Volume E2.
 :::
 
