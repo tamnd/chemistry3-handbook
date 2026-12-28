@@ -35,22 +35,22 @@ say:
     vi: "Trong chì, phần lớn photon giờ kết thúc bằng một cặp. Trong nước, phần lớn vẫn trao một phần cho một electron."
 checks:
   - in: {step: 56}
-    out: {energy: 649.311654492, water: 0.086509367, lead: 0.113346078, ratio: 1.310217396, say: part}
+    out: {energy: 649.311654492, water: 0.0865093674518, lead: 0.113346078153, ratio: 1.31021739601, say: part}
   - in: {step: 0}
-    out: {energy: 20.000000000, water: 0.809800000, lead: 86.370000000, ratio: 106.655964436, say: low}
+    out: {energy: 20.0000000000, water: 0.809800000000, lead: 86.3700000000, ratio: 106.655964436, say: low}
   - in: {step: 5}
-    out: {energy: 27.288426606, water: 0.508408045, lead: 38.548637022, ratio: 75.822240386, say: low}
+    out: {energy: 27.2884266064, water: 0.508408045258, lead: 38.5486370216, ratio: 75.8222403859, say: low}
   - in: {step: 23}
-    out: {energy: 83.520502128, water: 0.179883806, lead: 2.181155676, ratio: 12.125358711, say: all}
+    out: {energy: 83.5205021285, water: 0.179883806191, lead: 2.18115567632, ratio: 12.1253587108, say: all}
   - in: {step: 24}
-    out: {energy: 88.875651372, water: 0.177044139, lead: 7.491593086, ratio: 42.314832445, say: all}
+    out: {energy: 88.8756513719, water: 0.177044139207, lead: 7.49159308598, ratio: 42.3148324453, say: all}
   - in: {step: 40}
-    out: {energy: 240.224886796, water: 0.128424917, lead: 0.651877694, ratio: 5.075944035, say: all}
+    out: {energy: 240.224886796, water: 0.128424917435, lead: 0.651877693603, ratio: 5.07594403501, say: all}
   - in: {step: 54}
-    out: {energy: 573.421269666, water: 0.091386696, lead: 0.132918903, ratio: 1.454466660, say: part}
+    out: {energy: 573.421269666, water: 0.0913866961458, lead: 0.132918902716, ratio: 1.45446666005, say: part}
   - in: {step: 70}
-    out: {energy: 1549.918987548, water: 0.056562216, lead: 0.051219250, ratio: 0.905538249, say: part}
+    out: {energy: 1549.91898755, water: 0.0565622160546, lead: 0.0512192501099, ratio: 0.905538249429, say: part}
   - in: {step: 88}
-    out: {energy: 4743.769729400, water: 0.031112139, lead: 0.042582415, ratio: 1.368675246, say: part}
+    out: {energy: 4743.76972940, water: 0.0311121393831, lead: 0.0425824150259, ratio: 1.36867524607, say: part}
   - in: {step: 100}
-    out: {energy: 10000.000000000, water: 0.022190000, lead: 0.049720000, ratio: 2.240648941, say: pair}
+    out: {energy: 10000.0000000, water: 0.0221900000000, lead: 0.0497200000000, ratio: 2.24064894096, say: pair}

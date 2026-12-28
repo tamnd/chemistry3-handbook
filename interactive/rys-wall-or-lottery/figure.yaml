@@ -33,18 +33,18 @@ say:
     vi: "Không hạt alpha nào tới được đây. Với photon không có độ sâu như vậy: luôn có một số đi qua."
 checks:
   - in: {depth: 8}
-    out: {alpha: 100.000000000, photon: 50.354610601, one: 1.985915466, say: before}
+    out: {alpha: 100.000000000, photon: 50.3546106007, one: 1.98591546647, say: before}
   - in: {depth: 0}
-    out: {alpha: 100.000000000, photon: 100.000000000, one: 1.000000000, say: start}
+    out: {alpha: 100.000000000, photon: 100.000000000, one: 1.00000000000, say: start}
   - in: {depth: 41}
-    out: {alpha: 100.000000000, photon: 2.971331551, one: 33.654945026, say: before}
+    out: {alpha: 100.000000000, photon: 2.97133155093, one: 33.6549450259, say: before}
   - in: {depth: 42}
-    out: {alpha: 96.500000000, photon: 2.727131123, one: 36.668570555, say: edge}
+    out: {alpha: 96.5000000000, photon: 2.72713112311, one: 36.6685705549, say: edge}
   - in: {depth: 43}
-    out: {alpha: 56.142857143, photon: 2.503000434, one: 39.952050598, say: edge}
+    out: {alpha: 56.1428571429, photon: 2.50300043437, one: 39.9520505977, say: edge}
   - in: {depth: 44}
-    out: {alpha: 5.250000000, photon: 2.297290043, one: 43.529549225, say: edge}
+    out: {alpha: 5.25000000000, photon: 2.29729004277, one: 43.5295492246, say: edge}
   - in: {depth: 45}
-    out: {alpha: 0.000000000, photon: 2.108486067, one: 47.427394273, say: behind}
+    out: {alpha: 0.00000000000, photon: 2.10848606662, one: 47.4273942726, say: behind}
   - in: {depth: 80}
-    out: {alpha: 0.000000000, photon: 0.104807514, one: 954.130066304, say: behind}
+    out: {alpha: 0.00000000000, photon: 0.104807513704, one: 954.130066304, say: behind}

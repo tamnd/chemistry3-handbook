@@ -35,20 +35,20 @@ say:
     vi: "Lần này không photon nào đi qua. Với số photon nhiều gấp nghìn lần thì sẽ có vài photon đi qua."
 checks:
   - in: {layers: 4, group: 1}
-    out: {left: 7.000000000, mean: 6.250000000, say: few}
+    out: {left: 7, mean: 6.25000000000, say: few}
   - in: {layers: 0, group: 1}
-    out: {left: 100.000000000, mean: 100.000000000, say: none}
+    out: {left: 100, mean: 100.000000000, say: none}
   - in: {layers: 1, group: 1}
-    out: {left: 53.000000000, mean: 50.000000000, say: many}
+    out: {left: 53, mean: 50.0000000000, say: many}
   - in: {layers: 1, group: 9}
-    out: {left: 52.000000000, mean: 50.000000000, say: many}
+    out: {left: 52, mean: 50.0000000000, say: many}
   - in: {layers: 3, group: 17}
-    out: {left: 13.000000000, mean: 12.500000000, say: many}
+    out: {left: 13, mean: 12.5000000000, say: many}
   - in: {layers: 8, group: 1}
-    out: {left: 1.000000000, mean: 0.390625000, say: few}
+    out: {left: 1, mean: 0.390625000000, say: few}
   - in: {layers: 8, group: 30}
-    out: {left: 0.000000000, mean: 0.390625000, say: empty}
+    out: {left: 0, mean: 0.390625000000, say: empty}
   - in: {layers: 6, group: 12}
-    out: {left: 0.000000000, mean: 1.562500000, say: empty}
+    out: {left: 0, mean: 1.56250000000, say: empty}
   - in: {layers: 8, group: 2}
-    out: {left: 0.000000000, mean: 0.390625000, say: empty}
+    out: {left: 0, mean: 0.390625000000, say: empty}
