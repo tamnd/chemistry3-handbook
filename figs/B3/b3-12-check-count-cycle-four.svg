@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure b3-12-check-count-cycle-four from figs/B3/b3-12-check-count-cycle-four.py, function check_four; fig:pcr-check-four -->
-<metadata id="m3-figure">{"name": "b3-12-check-count-cycle-four", "source": "figs/B3/b3-12-check-count-cycle-four.py", "function": "check_four", "labels": ["fig:pcr-check-four"], "sha256": "fc04ac571b932b99ec3bd84631b9a767807ded07ecffe12a5fa6702f0258fb7a", "kind": "drawing", "alt": "Above a pale strand that begins at the place of the red primer and goes on far past the place of the blue one; a blue primer sits on it and points to the left. Below a dark strand between the two places; a red primer sits on its left end and points to the right."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-check-count-cycle-four", "source": "figs/B3/b3-12-check-count-cycle-four.py", "function": "check_four", "labels": ["fig:pcr-check-four"], "sha256": "6d450d82ee031dc9369545b8dfce86ceafbfaca8421f84bdfb11876fb6218dd0", "kind": "drawing", "alt": "Above a pale strand that begins at the place of the red primer and goes on far past the place of the blue one; a blue primer sits on it and points to the left. Below a dark strand between the two places; a red primer sits on its left end and points to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

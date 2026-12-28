@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o2-10-chance-forty-forty-twenty from figs/O2/o2-10-chance-forty-forty-twenty.py, function chance; fig:dir-chance -->
-<metadata id="m3-figure">{"name": "o2-10-chance-forty-forty-twenty", "source": "figs/O2/o2-10-chance-forty-forty-twenty.py", "function": "chance", "labels": ["fig:dir-chance"], "sha256": "86add2182de200f466c66bf6ddd2f662e06d895287abe8852d76ab9106721293", "kind": "graph", "sidecar": "7c225df2accd800aaed379a6cdbd97223ab93f33f9ab063b3abb6e7ad6c27399", "alt": "On the left toluene with five coloured places: two beside CH3 with the letter o, two further on with m, one opposite with p. On the right three rows of boxes, 20 % for each box: ortho two boxes, 40 %, meta two boxes, 40 %, para one box, 20 %."}</metadata>
+<metadata id="m3-figure">{"name": "o2-10-chance-forty-forty-twenty", "source": "figs/O2/o2-10-chance-forty-forty-twenty.py", "function": "chance", "labels": ["fig:dir-chance"], "sha256": "86add2182de200f466c66bf6ddd2f662e06d895287abe8852d76ab9106721293", "kind": "graph", "sidecar": "868194770f30297faf610d7ef1e75bcfaf0423fc91cc564fdd72bfdf75e60db5", "alt": "On the left toluene with five coloured places: two beside CH3 with the letter o, two further on with m, one opposite with p. On the right three rows of boxes, 20 % for each box: ortho two boxes, 40 %, meta two boxes, 40 %, para one box, 20 %."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -147,9 +147,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="319.333" y="41.959"/>
 <use xlink:href="#glyph-0-3" x="323.493" y="41.959"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="329.137" y="41.959"/>
+<use xlink:href="#glyph-0-4" x="327.652" y="41.959"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="165.556" y="76.714"/>
@@ -160,9 +158,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="319.333" y="76.714"/>
 <use xlink:href="#glyph-0-3" x="323.493" y="76.714"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="329.137" y="76.714"/>
+<use xlink:href="#glyph-0-4" x="327.652" y="76.714"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="166.979" y="111.469"/>
@@ -173,9 +169,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="258.532" y="111.469"/>
 <use xlink:href="#glyph-0-3" x="262.692" y="111.469"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="268.336" y="111.469"/>
+<use xlink:href="#glyph-0-4" x="266.851" y="111.469"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-6" x="192.189" y="142.237"/>

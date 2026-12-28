@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.38pt" height="234.07pt" viewBox="0 0 372.38 234.07">
 <!-- figure b3-12-first-seen-in-cycle-three from figs/B3/b3-12-first-seen-in-cycle-three.py, function cycle_three; fig:pcr-cycle-three -->
-<metadata id="m3-figure">{"name": "b3-12-first-seen-in-cycle-three", "source": "figs/B3/b3-12-first-seen-in-cycle-three.py", "function": "cycle_three", "labels": ["fig:pcr-cycle-three"], "sha256": "0ee63bbceaa8ff14daafc56e1798a654ae1f06a86a8ea8f4d24152990305c5c2", "kind": "structure", "alt": "Four columns of double strands. At the start one, grey. After cycle 1 two, each with a grey and a pale strand. After cycle 2 four, two of them with a short dark strand on a pale one. After cycle 3 eight, and two of these consist of two short dark strands. They have a frame."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-first-seen-in-cycle-three", "source": "figs/B3/b3-12-first-seen-in-cycle-three.py", "function": "cycle_three", "labels": ["fig:pcr-cycle-three"], "sha256": "00bcb0b274577f73b1a011b993346934d379c610fc0a370dd0cacc9da582517b", "kind": "structure", "alt": "Four columns of double strands. At the start one, grey. After cycle 1 two, each with a grey and a pale strand. After cycle 2 four, two of them with a short dark strand on a pale one. After cycle 3 eight, and two of these consist of two short dark strands. They have a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
