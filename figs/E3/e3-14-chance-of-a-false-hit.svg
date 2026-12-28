@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="192.07pt" viewBox="0 0 378.1 192.07">
 <!-- figure e3-14-chance-of-a-false-hit from figs/E3/e3-14-lots.py, function false_hit; fig:trl-false-hit -->
-<metadata id="m3-figure">{"name": "e3-14-chance-of-a-false-hit", "source": "figs/E3/e3-14-lots.py", "function": "false_hit", "labels": ["fig:trl-false-hit"], "sha256": "8a0e2a0afc5cca8cb100dc9c4c4d8260709cad2216109af26eb55239a4b84a6e", "kind": "graph", "alt": "A curve that rises from 0.05 at one test to 0.51 at 14 tests, 0.64 at 20 tests, 0.87 at 40 tests and 0.99 at 100 tests."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-chance-of-a-false-hit", "source": "figs/E3/e3-14-lots.py", "function": "false_hit", "labels": ["fig:trl-false-hit"], "sha256": "76ecf070c7646dddc0909a73d3a6173c0877f4c7eeaed5f8a09fa2b9df690e71", "kind": "graph", "alt": "A curve that rises from 0.05 at one test to 0.51 at 14 tests, 0.64 at 20 tests, 0.87 at 40 tests and 0.99 at 100 tests."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

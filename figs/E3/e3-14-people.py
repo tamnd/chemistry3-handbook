@@ -2,18 +2,17 @@
 the three pairs of the check, and the umbrellas in the rain."""
 
 from _e3_14 import (
+    AMBER,
     CALM,
     FULL,
     GREY,
     ILL,
     INK,
-    AMBER,
     MORE,
     SMOKE,
     SUGAR,
     W,
     WATER,
-
     arrow,
     bold,
     card,
@@ -27,7 +26,8 @@ from _e3_14 import (
     panel,
     person,
     tint,
-    words,)
+    words,
+)
 
 TOWN = {"with": ((500, 0.10), (500, 0.01)), "without": ((100, 0.10), (900, 0.01))}      # (people, share ill): smokers, others
 ILLS = {k: tuple(n * p for n, p in v) for k, v in TOWN.items()}

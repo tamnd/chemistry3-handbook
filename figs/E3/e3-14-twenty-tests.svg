@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-14-twenty-tests from figs/E3/e3-14-lots.py, function tests; fig:trl-twenty -->
-<metadata id="m3-figure">{"name": "e3-14-twenty-tests", "source": "figs/E3/e3-14-lots.py", "function": "tests", "labels": ["fig:trl-twenty"], "sha256": "f1f1259b23d647192dbcb614695ea701a38d4b16644e6b419033c60ab5d59c31", "kind": "graph", "alt": "Twenty marks, one for each food, on a scale from minus 3 to 3 uncertainties. A band from minus 1.96 to 1.96 is shaded. Nineteen marks lie in the band, and one, red, lies outside of it."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-twenty-tests", "source": "figs/E3/e3-14-lots.py", "function": "tests", "labels": ["fig:trl-twenty"], "sha256": "76ecf070c7646dddc0909a73d3a6173c0877f4c7eeaed5f8a09fa2b9df690e71", "kind": "graph", "alt": "Twenty marks, one for each food, on a scale from minus 3 to 3 uncertainties. A band from minus 1.96 to 1.96 is shaded. Nineteen marks lie in the band, and one, red, lies outside of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

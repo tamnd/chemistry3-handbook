@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure e3-14-hundred-people from figs/E3/e3-14-lots.py, function hundred; fig:trl-hundred -->
-<metadata id="m3-figure">{"name": "e3-14-hundred-people", "source": "figs/E3/e3-14-lots.py", "function": "hundred", "labels": ["fig:trl-hundred"], "sha256": "f1f1259b23d647192dbcb614695ea701a38d4b16644e6b419033c60ab5d59c31", "kind": "drawing", "alt": "Two squares of a hundred people drawn as circles. Left, without the food, 5 are dark. Right, with the food, 5 are dark and one more is red for nine tenths."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-hundred-people", "source": "figs/E3/e3-14-lots.py", "function": "hundred", "labels": ["fig:trl-hundred"], "sha256": "76ecf070c7646dddc0909a73d3a6173c0877f4c7eeaed5f8a09fa2b9df690e71", "kind": "drawing", "alt": "Two squares of a hundred people drawn as circles. Left, without the food, 5 are dark. Right, with the food, 5 are dark and one more is red for nine tenths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

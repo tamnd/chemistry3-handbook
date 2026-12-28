@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure e3-14-check-vitamin-or-not from figs/E3/e3-14-vitamins.py, function check; fig:trl-check-vitamin -->
-<metadata id="m3-figure">{"name": "e3-14-check-vitamin-or-not", "source": "figs/E3/e3-14-vitamins.py", "function": "check", "labels": ["fig:trl-check-vitamin"], "sha256": "2dd209c714e41c6386bd2c63d4d38a7c6d053218aa201baa8d0b5432f9c10e45", "kind": "drawing", "alt": "A table with four rows, ascorbic acid, iron, glucose and cholesterol, and three columns: is it organic, can people make it, is it a vitamin. The fields hold question marks, and the formulas stand beside the names."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-check-vitamin-or-not", "source": "figs/E3/e3-14-vitamins.py", "function": "check", "labels": ["fig:trl-check-vitamin"], "sha256": "9e5888e3a37fd5e754cfb787e6def41b9ac6c910319c6ab95005ac436503cd8b", "kind": "drawing", "alt": "A table with four rows, ascorbic acid, iron, glucose and cholesterol, and three columns: is it organic, can people make it, is it a vitamin. The fields hold question marks, and the formulas stand beside the names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -17,7 +17,7 @@ Left, the wrong picture: umbrellas make the street wet. Right, the picture with 
 ::: misconception mis:trl-eighteen-more (18 percent more risk means 18 more ill people of 100)
 Of 100 people 5 get an illness without the food. The risk rises by 18 percent. How many of 100 are ill now?
 
-About 6. The 18 percent are taken of the 5 and not of the 100, and this gives 0.9 (@ex:trl-eighteen-percent). The mistake is common among people who work with such numbers too. In the trial with the dentists 34 of the 49 who saw only a percentage thought that ten times as many patients are helped, or more. Of the 52 who saw the numbers of people, 23 did [@nadanovsky2024]. A better form of the number helps. It does not help everybody.
+About 6. The 18 percent are taken of the 5 and not of the 100, and this gives 0.9 (@sec:trl-of-what). The mistake is common among people who work with such numbers too. In the trial with the dentists 34 of the 49 who saw only a percentage thought that ten times as many patients are helped, or more. Of the 52 who saw the numbers of people, 23 did [@nadanovsky2024]. A better form of the number helps. It does not help everybody.
 :::
 
 ::: misconception mis:trl-more-is-better (If a little of a vitamin is needed, more is better)

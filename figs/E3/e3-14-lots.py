@@ -12,7 +12,6 @@ from _e3_14 import (
     PAPER,
     SMOKE,
     SUGAR,
-    W,
     bold,
     card,
     dashed,

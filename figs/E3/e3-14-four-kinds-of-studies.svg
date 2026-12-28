@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e3-14-four-kinds-of-studies from figs/E3/e3-14-people.py, function four; fig:trl-four-studies -->
-<metadata id="m3-figure">{"name": "e3-14-four-kinds-of-studies", "source": "figs/E3/e3-14-people.py", "function": "four", "labels": ["fig:trl-four-studies"], "sha256": "6d8ecc2b1218a59845e6586a13947ded986cc0f18a9355d6aecf94c98c55eee0", "kind": "drawing", "alt": "Four columns from left to right: cells in a dish, a mouse, people who are watched, people who draw a lot. Under each stands what it can show and what stays open. Cells: what happens inside; the meal and the body stay open. Animals: what one change does; whether it holds for people. Watched: what goes together, for many years; what is the cause. Lot: the cause; the long run."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-four-kinds-of-studies", "source": "figs/E3/e3-14-people.py", "function": "four", "labels": ["fig:trl-four-studies"], "sha256": "041ac38cb056c972bb8102408912f3251a0b858ce9a36b1125f0601a23bc609d", "kind": "drawing", "alt": "Four columns from left to right: cells in a dish, a mouse, people who are watched, people who draw a lot. Under each stands what it can show and what stays open. Cells: what happens inside; the meal and the body stay open. Animals: what one change does; whether it holds for people. Watched: what goes together, for many years; what is the cause. Lot: the cause; the long run."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

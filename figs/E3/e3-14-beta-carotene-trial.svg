@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure e3-14-beta-carotene-trial from figs/E3/e3-14-lots.py, function carotene; fig:trl-pill -->
-<metadata id="m3-figure">{"name": "e3-14-beta-carotene-trial", "source": "figs/E3/e3-14-lots.py", "function": "carotene", "labels": ["fig:trl-pill"], "sha256": "f1f1259b23d647192dbcb614695ea701a38d4b16644e6b419033c60ab5d59c31", "kind": "graph", "alt": "Three lines with a mark on a scale from 0.8 to 2.0. Lung cancer 1.28, from 1.04 to 1.57. Death by any cause 1.17, from 1.03 to 1.33. Death by lung cancer 1.46, from 1.07 to 2.00. A dashed line at 1 says no difference, and all three lie to the right of it."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-beta-carotene-trial", "source": "figs/E3/e3-14-lots.py", "function": "carotene", "labels": ["fig:trl-pill"], "sha256": "76ecf070c7646dddc0909a73d3a6173c0877f4c7eeaed5f8a09fa2b9df690e71", "kind": "graph", "alt": "Three lines with a mark on a scale from 0.8 to 2.0. Lung cancer 1.28, from 1.04 to 1.57. Death by any cause 1.17, from 1.03 to 1.33. Death by lung cancer 1.46, from 1.07 to 2.00. A dashed line at 1 says no difference, and all three lie to the right of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

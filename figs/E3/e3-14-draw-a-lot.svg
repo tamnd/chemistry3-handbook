@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-14-draw-a-lot from figs/E3/e3-14-lots.py, function lots; fig:trl-lots -->
-<metadata id="m3-figure">{"name": "e3-14-draw-a-lot", "source": "figs/E3/e3-14-lots.py", "function": "lots", "labels": ["fig:trl-lots"], "sha256": "8a0e2a0afc5cca8cb100dc9c4c4d8260709cad2216109af26eb55239a4b84a6e", "kind": "story", "alt": "Left, a crowd of 40 people, 12 of them dark, the smokers. A hat with lots stands in the middle. Right, two groups of 20 people. In group A 8 are dark and in group B 4."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-draw-a-lot", "source": "figs/E3/e3-14-lots.py", "function": "lots", "labels": ["fig:trl-lots"], "sha256": "76ecf070c7646dddc0909a73d3a6173c0877f4c7eeaed5f8a09fa2b9df690e71", "kind": "story", "alt": "Left, a crowd of 40 people, 12 of them dark, the smokers. A hat with lots stands in the middle. Right, two groups of 20 people. In group A 8 are dark and in group B 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

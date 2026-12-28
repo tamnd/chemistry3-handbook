@@ -10,7 +10,7 @@ This is the last page of the volume, and you are the one who works on it. Three 
 The sheet. Three parts, and for each of them four things that you write. A drawing.
 :::
 
-::: lab lab:trl-three-predictions (Three predictions) {kind=activity kit=kitchen materials="paper 2 pieces"}
+::: lab lab:trl-three-predictions (Three predictions) {kind=data data=none}
 
 **Before you start.** Take a pencil, paper and a calculator. This is work on paper. Allow yourself an evening. You may look into all chapters. *The sums on this page change no rule of a dairy and no rule of a kitchen. Nobody heats milk or meat after them, and nobody keeps a food after them.*
 

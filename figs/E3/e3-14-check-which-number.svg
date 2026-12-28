@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure e3-14-check-which-number from figs/E3/e3-14-lots.py, function which; fig:trl-check-number -->
-<metadata id="m3-figure">{"name": "e3-14-check-which-number", "source": "figs/E3/e3-14-lots.py", "function": "which", "labels": ["fig:trl-check-number"], "sha256": "f1f1259b23d647192dbcb614695ea701a38d4b16644e6b419033c60ab5d59c31", "kind": "drawing", "alt": "Three headlines on paper. 1: porridge cuts the risk by 30 percent. 2: two more ill people in 1000 with fries. 3: soup from a tin doubles the risk."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-check-which-number", "source": "figs/E3/e3-14-lots.py", "function": "which", "labels": ["fig:trl-check-number"], "sha256": "76ecf070c7646dddc0909a73d3a6173c0877f4c7eeaed5f8a09fa2b9df690e71", "kind": "drawing", "alt": "Three headlines on paper. 1: porridge cuts the risk by 30 percent. 2: two more ill people in 1000 with fries. 3: soup from a tin doubles the risk."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

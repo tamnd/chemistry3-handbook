@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure e3-14-arrows-of-a-confounder from figs/E3/e3-14-people.py, function arrows; fig:trl-arrows -->
-<metadata id="m3-figure">{"name": "e3-14-arrows-of-a-confounder", "source": "figs/E3/e3-14-people.py", "function": "arrows", "labels": ["fig:trl-arrows"], "sha256": "0ce9ca91fdc2808ccdf5ad650ba2b3621fb8ff3913796ff667f05128b95bca1a", "kind": "drawing", "alt": "Three cards. Above, smoking. Below left, coffee, and below right, the illness. From smoking a line goes to coffee, goes together with, and an arrow goes to the illness, causes. Between coffee and the illness stands a dashed arrow with a red cross."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-arrows-of-a-confounder", "source": "figs/E3/e3-14-people.py", "function": "arrows", "labels": ["fig:trl-arrows"], "sha256": "041ac38cb056c972bb8102408912f3251a0b858ce9a36b1125f0601a23bc609d", "kind": "drawing", "alt": "Three cards. Above, smoking. Below left, coffee, and below right, the illness. From smoking a line goes to coffee, goes together with, and an arrow goes to the illness, causes. Between coffee and the illness stands a dashed arrow with a red cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

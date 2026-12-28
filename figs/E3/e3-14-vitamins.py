@@ -2,31 +2,29 @@
 the amount, and the four substances of the check."""
 
 from _e3_14 import (
+    AMBER,
     CALM,
     FULL,
     GREY,
     INK,
-    AMBER,
     MORE,
     PROTEIN,
     SUGAR,
     W,
     WATER,
-
     arrow,
     bold,
     figure,
     graph,
     grid,
-    hook,
     lines,
     molecules,
     np,
     page,
-    panel,
     record,
     tint,
-    words,)
+    words,
+)
 
 FATTY = "#A16207"
 

@@ -32,7 +32,7 @@ Here is a report as it could stand in a newspaper on any day of the week. The be
 3. **Compare like with like.** Compute the four risks in the table. What is the relative risk among those who walk much, and among those who walk little?
 4. **Count the questions.** 30 foods and 6 illnesses: how many pairs did the team have? How many false hits would a limit of 0.05 give, if no food did anything?
 5. **Judge.** Which of these three sentences do the data allow? "Beans protect from gallstones." "In this study bean eaters had gallstones less often." "Walking protects from gallstones."
-6. **Write** a headline of at most 15 words that is right.
+6. **Write.** Find a headline of at most 15 words that is right.
 :::
 
 ## Compare {#sec:trl-report-compare}
