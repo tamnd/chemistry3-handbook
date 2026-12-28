@@ -1,7 +1,7 @@
 """P10, Chapter 13: the pictures of the problems, the wrong picture of the chapter and its summary."""
 
-from _p10_pet import (BACK, BAD, BETA, CAPTURE, DARK, FILL, FULL, GAMMA, GREY, INK, LABEL, MARK, MOTHER, PALE, SHINE, Plot, W, atom, body, bold, card, cross, ellipse, field,
-                      figure, left, lines, math, np, organs, page, rect, says, seat, spot, tint, wave, way, words)
+from _p10_pet import (BACK, BAD, BETA, CAPTURE, DARK, FILL, FULL, GAMMA, GREY, INK, LABEL, MARK, MOTHER, PALE, Plot, atom, body, bold, card, cross, ellipse, field,
+                      figure, left, lines, math, np, page, rect, says, spot, tint, wave, way, words)
 
 BROWN = "#B45309"
 

@@ -1,7 +1,7 @@
 """P10, Chapter 13: the opening, the chapter in three views, a sugar and its double, and where the double collects."""
 
-from _p10_pet import (BACK, BAD, BODY, DARK, FILL, FLUOR, FULL, GAMMA, GOOD, GREY, INK, LABEL, MARK, MOTHER, OXY, PALE, SHINE, Plot, W, body, bold, card, cross, ellipse, figure,
-                      lines, math, organs, page, rect, ring, says, seat, spot, tint, way, wave, words)
+from _p10_pet import (BACK, BAD, DARK, FILL, FLUOR, FULL, GAMMA, GOOD, GREY, INK, LABEL, MARK, OXY, PALE, SHINE, Plot, body, bold, card, cross, ellipse, figure,
+                      lines, math, organs, page, rect, says, spot, tint, way, wave, words)
 
 GLUCOSE = "#0F6868"
 

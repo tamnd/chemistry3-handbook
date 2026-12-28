@@ -3,7 +3,7 @@
 import csv
 from pathlib import Path
 
-from _p10_pet import (BACK, BAD, BETA, FILL, FINE, FULL, GAMMA, GREY, INK, LABEL, MARK, MOTHER, PALE, SHINE, bold, card, figure, lines, math, np, page, rect, says, tint, words)
+from _p10_pet import (BACK, BAD, BETA, FILL, FINE, FULL, GAMMA, GREY, INK, LABEL, PALE, SHINE, bold, figure, lines, math, page, rect, says, tint, words)
 
 HERE = Path(__file__).resolve().parents[2] / "data/P10/ring-model/extract"
 

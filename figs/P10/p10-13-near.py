@@ -1,7 +1,7 @@
 """P10, Chapter 13: a cage, a chain and an address, the short ways of electrons and alpha particles in tissue, and two ways of loss at the same time."""
 
-from _p10_pet import (ALPHA, BACK, BETA, CAPTURE, DARK, FILL, FULL, GAMMA, GREY, INK, LABEL, LUTETIUM, MARK, MOTHER, PALE, SHINE, Plot, W, body, bold, card, ellipse, figure,
-                      left, lines, math, np, page, rect, says, spot, tint, wave, words)
+from _p10_pet import (ALPHA, BACK, BETA, CAPTURE, FILL, FULL, GAMMA, GREY, INK, LABEL, LUTETIUM, MARK, MOTHER, PALE, SHINE, Plot, bold, card, ellipse, figure,
+                      left, lines, math, np, page, says, tint, wave, words)
 
 WALL = "#B45309"
 

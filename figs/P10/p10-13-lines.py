@@ -1,7 +1,7 @@
 """P10, Chapter 13: from the decay to two photons, lines in a ring of detectors, the time on a line, and what makes a picture soft."""
 
-from _p10_pet import (BACK, BAD, BETA, FILL, FULL, GAMMA, GREY, INK, LABEL, MARK, MOTHER, PALE, SHINE, Plot, W, bold, card, ellipse, figure, lines, math, np, page,
-                      rect, ring, says, seat, spot, tint, way, wave, words)
+from _p10_pet import (BACK, BAD, BETA, FILL, FULL, GAMMA, GREY, INK, LABEL, MARK, MOTHER, PALE, SHINE, Plot, bold, card, figure, lines, math, np, page,
+                      rect, ring, says, seat, tint, wave, words)
 
 N = 40
 
@@ -141,7 +141,6 @@ def true_or_chance(c):
         c.text((x - 1.75, 5.75), r"\textbf{" + tag + "}", size="large")
         if tag == "A":
             a, b = 3, 23
-            s = [(0.0, 0.0)]
             p, q = seat(x, y, r, a, N), seat(x, y, r, b, N)
             m = (x + 0.35 * (p[0] - x), y + 0.35 * (p[1] - y))
             wave(c, m, p)

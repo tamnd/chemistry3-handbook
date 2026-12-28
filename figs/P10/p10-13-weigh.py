@@ -1,6 +1,6 @@
 """P10, Chapter 13: two groups of an invented trial, what a middle value hides, and a dose against an answer."""
 
-from _p10_pet import (BACK, BETA, FILL, FULL, GAMMA, GREY, INK, LABEL, MARK, MOTHER, PALE, SHINE, Plot, W, bold, card, ellipse, figure, lines, math, np, page, rect, says,
+from _p10_pet import (BACK, FILL, FULL, GAMMA, GREY, INK, MARK, MOTHER, PALE, SHINE, Plot, bold, card, figure, lines, math, np, page, rect, says,
                       tint, words)
 
 NEW = (1, 2, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18, 20, 22, 24)      # months of twenty invented people with the new treatment

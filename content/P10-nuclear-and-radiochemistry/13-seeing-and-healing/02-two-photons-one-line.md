@@ -54,7 +54,7 @@ A real picture has many spots of many strengths and millions of lines. The compu
 The photons have to pass the body, and not all of them do. Water lets half of the photons of 511 keV through 7.2 cm (Chapter 5). A pair counts only if *both* get out.
 
 ::: example ex:pet-through-twenty (Through twenty centimetres)
-A line runs through 20 cm of tissue. We take the tissue as water, with $\mu = 0.096\ \mathrm{cm}^{-1}$ for this energy [@nistattenuation2026]. What share of the pairs gets out on both sides, if the spot is in the middle? And if it is 5 cm below the skin?
+A line runs through 20 cm of tissue. We take the tissue as water, with $\mu = 0.096\ \mathrm{cm}^{-1}$ for this energy [@nistwaterattenuation2026]. What share of the pairs gets out on both sides, if the spot is in the middle? And if it is 5 cm below the skin?
 
 *In the middle* each photon has 10 cm to go:
 $$ \mathrm{e}^{-0.096\times 10}\times \mathrm{e}^{-0.096\times 10} = 0.383\times 0.383 = 0.147. $$
