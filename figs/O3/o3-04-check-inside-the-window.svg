@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure o3-04-check-inside-the-window from figs/O3/o3-04-check-inside-the-window.py, function check; fig:sup-check-window -->
-<metadata id="m3-figure">{"name": "o3-04-check-inside-the-window", "source": "figs/O3/o3-04-check-inside-the-window.py", "function": "check", "labels": ["fig:sup-check-window"], "sha256": "c969ffb33a4938e54294ec78b3a28e4d63e430163926fa29fd8a0909df2cf882", "kind": "graph", "alt": "A ruler of pKa from -8 to 32 with five acids: A at -4, B at -1, C at 5, D at 13 and E at 24. Liquid 1 has its walls at 2 and 16. Liquid 2 has its walls at 10 and 30."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-check-inside-the-window", "source": "figs/O3/o3-04-check-inside-the-window.py", "function": "check", "labels": ["fig:sup-check-window"], "sha256": "a62247116c83b703a798eee8fc652af84e884c8a7dc11787e562f76ef185aa67", "kind": "graph", "alt": "A ruler of pKa from -8 to 32 with five acids: A at -4, B at -1, C at 5, D at 13 and E at 24. Liquid 1 has its walls at 2 and 16. Liquid 2 has its walls at 10 and 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

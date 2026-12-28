@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-12-problem-two-wells from figs/E2/e2-12-graphs.py, function two_wells; fig:wst-two-wells -->
-<metadata id="m3-figure">{"name": "e2-12-problem-two-wells", "source": "figs/E2/e2-12-graphs.py", "function": "two_wells", "labels": ["fig:wst-two-wells"], "sha256": "fb82ce2629aee5d6ef046bbf6954a6e1b30f8312015aff5f33782484543c1213", "kind": "map", "alt": "A map. The old works lies at the left, and a red plume goes from it to the right along the arrow of the ground water. In its way lies the village with its well, 600 metres from the works. A farm with a well lies below, beside the plume. A school lies above and to the left of the works, up the slope."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-problem-two-wells", "source": "figs/E2/e2-12-graphs.py", "function": "two_wells", "labels": ["fig:wst-two-wells"], "sha256": "0bff91a6fac39edb53b378792aec803e630f01f5ce83d55c832cccb437dca3dd", "kind": "map", "alt": "A map. The old works lies at the left, and a red plume goes from it to the right along the arrow of the ground water. In its way lies the village with its well, 600 metres from the works. A farm with a well lies below, beside the plume. A school lies above and to the left of the works, up the slope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

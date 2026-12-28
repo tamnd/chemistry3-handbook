@@ -1,0 +1,33 @@
+# B3, chapter 4. The shares are those of the review of Fijalkowska and others for E. coli: 1 in 100,000, 1 in 100, 1 in 1000. The still picture is figs/B3/b3-04-three-tests.py.
+inputs:
+  - key: step
+    label: {en: "Gates that are passed", vi: "Số cổng đã qua"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: wrong
+    label: {en: "Wrong letters left in 100 million", vi: "Số chữ sai còn lại trong 100 triệu chữ"}
+    digits: 2
+  - key: one
+    label: {en: "One wrong letter in", vi: "Cứ bao nhiêu chữ thì có một chữ sai"}
+    digits: 0
+say:
+  s1:
+    en: "The pocket puts in one wrong letter in 100,000. That makes a thousand. How many will be left behind the third gate?"
+    vi: "Trong 100.000 chữ, túi chọn chữ đặt sai một chữ. Tổng cộng là một nghìn chữ sai. Sau cổng thứ ba sẽ còn bao nhiêu?"
+  s2:
+    en: "The second look lets one wrong letter in 100 pass. Ten are left."
+    vi: "Lần nhìn thứ hai chỉ để lọt một trong 100 chữ sai. Còn lại mười chữ."
+  s3:
+    en: "The repair lets one wrong letter in 1000 pass. A hundredth of a letter is left: one wrong letter in a hundred such batches."
+    vi: "Khâu sửa chữa chỉ để lọt một trong 1000 chữ sai. Còn lại một phần trăm chữ: cứ một trăm mẻ như vậy mới có một chữ sai."
+# From a second program (Python): 100 million letters times the shares that pass.
+checks:
+  - in: {step: 1}
+    out: {wrong: 1000, one: 100000, say: s1}
+  - in: {step: 2}
+    out: {wrong: 10, one: 10000000, say: s2}
+  - in: {step: 3}
+    out: {wrong: 0.01, one: 10000000000, say: s3}

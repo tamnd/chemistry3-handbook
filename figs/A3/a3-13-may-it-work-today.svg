@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-13-may-it-work-today from figs/A3/a3-13-machine.py, function five_days; fig:vad-may-it-work -->
-<metadata id="m3-figure">{"name": "a3-13-may-it-work-today", "source": "figs/A3/a3-13-machine.py", "function": "five_days", "labels": ["fig:vad-may-it-work"], "sha256": "00ee427367ba3eab660972f6f791edee02c9ad5243f64f926a05edd502e613d5", "kind": "graph", "alt": "A table of five mornings with time, plates, tail, scatter of the areas and a decision. Limits: 3.30 to 3.50 minutes, at least 2,000 plates, tail at most 2, areas at most 2 percent. Monday 3.40, 2,502, 1.3, 0.8: yes. Tuesday 3.41, 2,480, 1.3, 0.7: yes. Wednesday 3.62, 2,510, 1.3, 0.9: no, the flow. Thursday 3.40, 2,470, 1.3, 3.1: no, the injection. Friday 3.39, 1,760, 2.2, 0.9: no, the column."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-may-it-work-today", "source": "figs/A3/a3-13-machine.py", "function": "five_days", "labels": ["fig:vad-may-it-work"], "sha256": "e6ff731e919b292f37791fb924479fec809dd6c0fa96647187846de1290788bc", "kind": "graph", "alt": "A table of five mornings with time, plates, tail, scatter of the areas and a decision. Limits: 3.30 to 3.50 minutes, at least 2,000 plates, tail at most 2, areas at most 2 percent. Monday 3.40, 2,502, 1.3, 0.8: yes. Tuesday 3.41, 2,480, 1.3, 0.7: yes. Wednesday 3.62, 2,510, 1.3, 0.9: no, the flow. Thursday 3.40, 2,470, 1.3, 3.1: no, the injection. Friday 3.39, 1,760, 2.2, 0.9: no, the column."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

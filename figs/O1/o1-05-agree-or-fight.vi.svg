@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure o1-05-agree-or-fight from figs/O1/o1-05-agree-or-fight.py, function agree; fig:trn-agree -->
-<metadata id="m3-figure">{"name": "o1-05-agree-or-fight", "source": "figs/O1/o1-05-agree-or-fight.py", "function": "agree", "labels": ["fig:trn-agree"], "sha256": "034857158bb2175e664d1805a5cb525fa78ea3c7fbc0a7bf24dd16ea6a8a6632", "kind": "drawing", "sidecar": "4fc77d6cf9de152f0de5bdfabaf333a44dfc9d4718a8790087d3bf0385868018", "alt": "Four chairs with two methyl groups on neighbour corners. trans: both outward, one gauche pair, 3.8 kilojoules per mole; and both upright, four pairs, 15.2. cis: one outward and one upright in both chairs, three pairs, 11.4 each."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-agree-or-fight", "source": "figs/O1/o1-05-agree-or-fight.py", "function": "agree", "labels": ["fig:trn-agree"], "sha256": "0b80b57776e6b4140b6198eb99535fa3ef89d77693192ba652812dab0d91df2d", "kind": "drawing", "sidecar": "4fc77d6cf9de152f0de5bdfabaf333a44dfc9d4718a8790087d3bf0385868018", "alt": "Four chairs with two methyl groups on neighbour corners. trans: both outward, one gauche pair, 3.8 kilojoules per mole; and both upright, four pairs, 15.2. cis: one outward and one upright in both chairs, three pairs, 11.4 each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

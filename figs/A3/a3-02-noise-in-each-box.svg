@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure a3-02-noise-in-each-box from figs/A3/a3-02-things.py, function boxes; fig:noi-boxes -->
-<metadata id="m3-figure">{"name": "a3-02-noise-in-each-box", "source": "figs/A3/a3-02-things.py", "function": "boxes", "labels": ["fig:noi-boxes"], "sha256": "bc835000e248fa4a6a8fd7782e52c4ae43d25169c81f4381b29b698282937d24", "kind": "drawing", "alt": "The five boxes in a row: source, sample, selector, detector, number. Under each box stands what trembles there: the lamp flickers and warms up; bubbles, dust and warmth; vibration; shot noise, dark current and the warm wire; the mains and too few steps. In a last line stands what helps: a second beam, a clean and warm cup, a firm table, light and cold, whole waves."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-noise-in-each-box", "source": "figs/A3/a3-02-things.py", "function": "boxes", "labels": ["fig:noi-boxes"], "sha256": "d29792cac40d09e7310cc24c90cf7f0dc4ee6a6c1e1d455939daa6cd6916092b", "kind": "drawing", "alt": "The five boxes in a row: source, sample, selector, detector, number. Under each box stands what trembles there: the lamp flickers and warms up; bubbles, dust and warmth; vibration; shot noise, dark current and the warm wire; the mains and too few steps. In a last line stands what helps: a second beam, a clean and warm cup, a firm table, light and cold, whole waves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: wikipediaazeotrope2026
+type: web
+title: "Azeotrope"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Azeotrope
+accessed: 2026-12-26
+open: true
+note: "Read: the part on two towers at two pressures, with tetrahydrofuran and water at 1 and 8 atmospheres as the example, and the remark that the azeotrope of ethanol and water hardly moves with the pressure."
+uses:
+  T2/09: "Which azeotropes move with the pressure, and which hardly do."

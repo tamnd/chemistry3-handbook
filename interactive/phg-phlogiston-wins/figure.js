@@ -6,10 +6,10 @@ chbFigure("phg-phlogiston-wins", (function () {
       ["the candle", "It has filled the air.", "Closed air loses its spring."], ["the mouse", "It has filled the air.", "Bad vapours kill it."],
       ["the mint", "It goes into the plant.", "Green things sweeten air."], ["the calx", "It leaves the metal.", "Parts of fire stick to it."],
       ["the ore", "It comes into the earth.", "Coal keeps heat together."], ["the sulfur", "It goes out and comes in.", "Sulfur hides in the acid."]],
-    vi: [["khúc gỗ", "Nó rời khỏi gỗ.", "Lửa đuổi thứ dễ bay đi."], ["than củi", "Nó rời khỏi than.", "Than là khói khô."],
-      ["ngọn nến", "Nó đã làm đầy không khí.", "Khí bị nhốt mất sức đàn hồi."], ["con chuột", "Nó đã làm đầy không khí.", "Hơi độc giết chuột."],
-      ["cây bạc hà", "Nó đi vào cây.", "Cây xanh làm khí trong lành."], ["tro kim loại", "Nó rời khỏi kim loại.", "Hạt lửa dính vào."],
-      ["quặng", "Nó đi vào đất.", "Than giữ nhiệt lại."], ["lưu huỳnh", "Nó đi ra rồi đi vào.", "Lưu huỳnh trốn trong axit."]]
+    vi: [["khúc gỗ", "Nó rời gỗ.", "Lửa đuổi thứ dễ bay đi."], ["than củi", "Nó rời than.", "Than là khói khô lại."],
+      ["ngọn nến", "Nó đã làm đầy không khí.", "Khí bị nhốt mất sức bật."], ["con chuột", "Nó đã làm đầy không khí.", "Hơi độc giết chuột."],
+      ["cây bạc hà", "Nó đi vào cây.", "Cây xanh làm khí trong lành."], ["calx", "Nó rời kim loại.", "Hạt lửa bám vào."],
+      ["quặng", "Nó đi vào đất.", "Than giữ nhiệt lại."], ["lưu huỳnh", "Nó đi ra rồi đi vào.", "Lưu huỳnh nấp trong acid."]]
   };
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
@@ -31,8 +31,8 @@ chbFigure("phg-phlogiston-wins", (function () {
           else words(X[i] + WIDE[i] / 2, y + 15, "?", 'text-anchor="middle" ' + ink("fill", GREY));
         });
       });
-      words(X[1] + 8, H - 14, (vi ? "ý tưởng: " : "ideas: ") + m.one, 'font-weight="bold" ' + ink("fill", BLUE));
-      words(X[2] + 8, H - 14, (vi ? "ý tưởng: " : "ideas: ") + m.many, 'font-weight="bold" ' + ink("fill", ORANGE));
+      words(X[1] + 8, H - 14, (vi ? "ý: " : "ideas: ") + m.one, 'font-weight="bold" ' + ink("fill", BLUE));
+      words(X[2] + 8, H - 14, (vi ? "ý: " : "ideas: ") + m.many, 'font-weight="bold" ' + ink("fill", ORANGE));
       return out.join("");
     },
   };

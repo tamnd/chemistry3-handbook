@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure o3-04-how-the-gas-ladder-is-built from figs/O3/o3-04-how-the-gas-ladder-is-built.py, function build; fig:sup-build -->
-<metadata id="m3-figure">{"name": "o3-04-how-the-gas-ladder-is-built", "source": "figs/O3/o3-04-how-the-gas-ladder-is-built.py", "function": "build", "labels": ["fig:sup-build"], "sha256": "951982bde9d2f64247523b485beef5ed42d7708b0b7ac8323ca6f3521d91ec22", "kind": "graph", "alt": "Three steps. In a trap an anion A and an acid HB pass a proton back and forth. Two bars show how much of each anion is there in the end. A chain of rungs with arrows from pair to pair ends in a rung that is fastened: HCl, 1395 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-how-the-gas-ladder-is-built", "source": "figs/O3/o3-04-how-the-gas-ladder-is-built.py", "function": "build", "labels": ["fig:sup-build"], "sha256": "0fe12324319fb12ff50794e9a5bcc410f4d26be5c589b431988c273fccc52992", "kind": "graph", "alt": "Three steps. In a trap an anion A and an acid HB pass a proton back and forth. Two bars show how much of each anion is there in the end. A chain of rungs with arrows from pair to pair ends in a rung that is fastened: HCl, 1395 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

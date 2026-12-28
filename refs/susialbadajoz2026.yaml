@@ -1,0 +1,16 @@
+key: susialbadajoz2026
+type: article
+authors: [Pedro Susial Badajoz, Isabel Garcia Montesdeoca, Dunia E. Santiago]
+title: "A Novel Equipment for VLE Studies: Ethanol and Water System at Moderate Pressures and Data Verification with a Direct Point-to-Point Test"
+journal: ACS Omega
+volume: 11
+issue: 32
+year: 2026
+pages: "48295"
+doi: 10.1021/acsomega.6c04827
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13491997/
+accessed: 2026-12-26
+open: true
+note: "Read in the copy of PubMed Central, with the licence CC BY 4.0: the table of 43 points of ethanol and water at 101 kPa, its uncertainties, and the azeotrope at 0.899 and 351.3 K. The table is in data/T2/ethanol-water-2026."
+uses:
+  T2/09: "The curve of ethanol and water at 101 kPa, and the place of the azeotrope."

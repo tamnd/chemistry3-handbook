@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.64pt" height="233.31pt" viewBox="0 0 371.64 233.31">
 <!-- figure o3-04-error-bars-of-the-ladder from figs/O3/o3-04-error-bars-of-the-ladder.py, function errors; fig:sup-errors -->
-<metadata id="m3-figure">{"name": "o3-04-error-bars-of-the-ladder", "source": "figs/O3/o3-04-error-bars-of-the-ladder.py", "function": "errors", "labels": ["fig:sup-errors"], "sha256": "8839a157f726b72b9a5b4de7172b1a48c697e0db7aa0268a246c8d95478ef00c", "kind": "graph", "alt": "Twelve acids on a level scale from 1400 to 1640 kJ/mol, each with its error. Benzoic acid and benzenethiol overlap, so do acetic acid and phenol, and ethanol, methanol and toluene. Water stands at 1635 without an error."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-error-bars-of-the-ladder", "source": "figs/O3/o3-04-error-bars-of-the-ladder.py", "function": "errors", "labels": ["fig:sup-errors"], "sha256": "d55164433654d613547fdff7a419c00abfa100ba22aa458f3c4b2f3c570722a6", "kind": "graph", "alt": "Twelve acids on a level scale from 1400 to 1640 kJ/mol, each with its error. Benzoic acid and benzenethiol overlap, so do acetic acid and phenol, and ethanol, methanol and toluene. Water stands at 1635 without an error."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

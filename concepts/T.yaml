@@ -478,7 +478,7 @@
     vi: hệ số ma sát
   forms:
     en: [friction factors]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/02-one-chart-for-all-pipes
   prerequisites: [reynolds-number, shear-stress]
 - id: pump-curve
   term:
@@ -486,13 +486,13 @@
     vi: đường đặc tính bơm
   forms:
     en: [pump curves]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/03-a-pump-meets-a-pipe
   prerequisites: [friction-factor]
 - id: cavitation
   term:
     en: cavitation
     vi: sự xâm thực
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/04-why-you-cannot-suck-from-the-moon
   prerequisites: [vapour-pressure, pump-curve]
 - id: packed-bed
   term:
@@ -500,7 +500,7 @@
     vi: tầng hạt cố định
   forms:
     en: [packed beds]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/05-a-bed-of-grains
   prerequisites: [friction-factor]
 - id: fluidized-bed
   term:
@@ -508,13 +508,13 @@
     vi: tầng sôi
   forms:
     en: [fluidized beds]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/06-when-the-bed-begins-to-float
   prerequisites: [packed-bed, settling-velocity]
 - id: counter-current-flow
   term:
     en: counter-current flow
     vi: dòng ngược chiều
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/01-milk-heats-milk
   prerequisites: [energy-balance]
 - id: overall-heat-transfer-coefficient
   term:
@@ -522,7 +522,7 @@
     vi: hệ số truyền nhiệt tổng
   forms:
     en: [overall coefficients, overall heat transfer coefficient]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/02-the-largest-resistance-wins
   prerequisites: [heat-transfer-coefficient, thermal-resistance]
 - id: log-mean-temperature-difference
   term:
@@ -530,7 +530,7 @@
     vi: hiệu nhiệt độ trung bình logarit
   forms:
     en: [log mean temperature difference]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/03-how-large-must-it-be
   prerequisites: [counter-current-flow, overall-heat-transfer-coefficient]
 - id: transfer-unit
   term:
@@ -538,13 +538,13 @@
     vi: đơn vị truyền
   forms:
     en: [transfer units]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/03-how-large-must-it-be
   prerequisites: [log-mean-temperature-difference]
 - id: fouling
   term:
     en: fouling
     vi: sự bám cặn
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/04-dirt-that-grows
   prerequisites: [overall-heat-transfer-coefficient]
 - id: vapour-liquid-diagram
   term:
@@ -582,7 +582,7 @@
   term:
     en: minimum reflux
     vi: hồi lưu tối thiểu
-  home: T2/09-distillation
+  home: T2/09-distillation/04-two-edges
   prerequisites: [operating-line, reflux-ratio]
 - id: stage-efficiency
   term:
@@ -590,7 +590,7 @@
     vi: hiệu suất bậc
   forms:
     en: [stage efficiencies]
-  home: T2/09-distillation
+  home: T2/09-distillation/06-a-tray-is-not-a-stage
   prerequisites: [equilibrium-stage]
 - id: azeotrope
   term:
@@ -598,7 +598,7 @@
     vi: hỗn hợp đẳng phí
   forms:
     en: [azeotropes]
-  home: T2/09-distillation
+  home: T2/09-distillation/07-where-the-curve-crosses
   prerequisites: [vapour-liquid-diagram, relative-volatility]
 - id: gas-absorption
   term:
@@ -662,7 +662,7 @@
   term:
     en: atom economy
     vi: mức tiết kiệm nguyên tử
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/01-atoms-that-leave
   prerequisites: [chemical-equation, molar-mass]
 - id: life-cycle-assessment
   term:
@@ -712,7 +712,7 @@
   term:
     en: reaction mass efficiency
     vi: hiệu suất khối lượng phản ứng
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/02-yield-is-not-enough
   prerequisites: [atom-economy, yield]
 - id: e-factor
   term:
@@ -720,7 +720,7 @@
     vi: hệ số E
   forms:
     en: [E factors]
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/03-the-heap
   prerequisites: [atom-economy, yield]
 - id: process-mass-intensity
   term:
@@ -728,7 +728,7 @@
     vi: cường độ khối lượng quy trình
   forms:
     en: [process mass intensities]
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/04-what-did-you-count
   prerequisites: [e-factor]
 - id: hansen-parameters
   term:

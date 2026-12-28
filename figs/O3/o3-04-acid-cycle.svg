@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o3-04-acid-cycle from figs/O3/o3-04-acid-cycle.py, function cycle; fig:sup-cycle -->
-<metadata id="m3-figure">{"name": "o3-04-acid-cycle", "source": "figs/O3/o3-04-acid-cycle.py", "function": "cycle", "labels": ["fig:sup-cycle"], "sha256": "d1c7881b256a8a50996b688513ade24f1aca080aa46a0e320a6940545c045f52", "kind": "graph", "alt": "A square of four states. Below, in the liquid: HA, and H+ with A-. Above, in the gas: the same two. The lower arrow is the way of the flask. The other three go up, over and down: out of the liquid, apart in the gas, back into the liquid."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-acid-cycle", "source": "figs/O3/o3-04-acid-cycle.py", "function": "cycle", "labels": ["fig:sup-cycle"], "sha256": "355f020d83a66ee50ddccd1209f4eb10d90de60e1a93f41e1d92b700460dff67", "kind": "graph", "alt": "A square of four states. Below, in the liquid: HA, and H+ with A-. Above, in the gas: the same two. The lower arrow is the way of the flask. The other three go up, over and down: out of the liquid, apart in the gas, back into the liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

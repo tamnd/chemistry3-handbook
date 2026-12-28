@@ -1,0 +1,59 @@
+# T2, chapter 7. Hot water enters with 60 °C, cold water with 20 °C. The unit of the area is one transfer unit for the hot water.
+# The formulas of the effectiveness stand in figs/T2/_t2_07.py (counter, co_flow, profile). The still picture is figs/T2/t2-07-hxr-slide-the-area.py.
+inputs:
+  - key: area
+    label: {en: "Area of the wall, in transfer units of the hot water", vi: "Diện tích vách, tính bằng đơn vị truyền của nước nóng"}
+    min: 0
+    max: 10
+    step: 0.25
+    start: 4
+  - key: flow
+    label: {en: "Flow of the cold water, hot water = 1", vi: "Lưu lượng nước lạnh, nước nóng = 1"}
+    min: 0.5
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: shareco
+    label: {en: "Co-flow, percent of the most heat that is possible", vi: "Cùng chiều, phần trăm của lượng nhiệt lớn nhất có thể"}
+    digits: 3
+  - key: sharecounter
+    label: {en: "Counter-flow, percent of the most heat that is possible", vi: "Ngược chiều, phần trăm của lượng nhiệt lớn nhất có thể"}
+    digits: 3
+  - key: co
+    label: {en: "Co-flow: cold water leaves, in °C", vi: "Cùng chiều: nước lạnh ra, tính bằng °C"}
+    digits: 3
+  - key: against
+    label: {en: "Counter-flow: cold water leaves, in °C", vi: "Ngược chiều: nước lạnh ra, tính bằng °C"}
+    digits: 3
+  - key: back
+    label: {en: "Counter-flow: hot water leaves, in °C", vi: "Ngược chiều: nước nóng ra, tính bằng °C"}
+    digits: 3
+say:
+  none:
+    en: "No wall, no heat. Both waters leave as they came."
+    vi: "Không có vách thì không có nhiệt truyền qua. Cả hai dòng nước đi ra như lúc đi vào."
+  small:
+    en: "A small wall. The direction makes nearly no difference here."
+    vi: "Vách nhỏ. Ở đây chiều chảy gần như không tạo ra khác biệt."
+  more:
+    en: "Counter-flow takes more heat out of the same wall."
+    vi: "Với cùng một vách, dòng ngược chiều truyền được nhiều nhiệt hơn."
+  pass:
+    en: "Counter-flow: the cold water leaves hotter than the hot water leaves. Co-flow can never do this."
+    vi: "Ngược chiều: nước lạnh đi ra nóng hơn nước nóng lúc đi ra. Dòng cùng chiều không bao giờ làm được điều này."
+checks:
+  - in: {area: 4, flow: 1}
+    out: {shareco: 49.9832268686, sharecounter: 80, co: 39.9932907474, against: 52, back: 28, say: pass}
+  - in: {area: 0, flow: 1}
+    out: {shareco: 0, sharecounter: 0, co: 20, against: 20, back: 60, say: none}
+  - in: {area: 0.25, flow: 1}
+    out: {shareco: 19.6734670144, sharecounter: 20, co: 27.8693868057, against: 28, back: 52, say: small}
+  - in: {area: 10, flow: 2}
+    out: {shareco: 66.6666462732, sharecounter: 99.6619638151, co: 33.3333292546, against: 39.932392763, back: 20.135214474, say: pass}
+  - in: {area: 10, flow: 0.5}
+    out: {shareco: 66.6666666667, sharecounter: 99.997729952, co: 46.6666666667, against: 59.9990919808, back: 40.0004540095, say: pass}
+  - in: {area: 1, flow: 1.5}
+    out: {shareco: 48.6674638297, sharecounter: 54.271860494, co: 32.9779903546, against: 34.4724961317, back: 38.2912558024, say: more}
+  - in: {area: 0.25, flow: 0.5}
+    out: {shareco: 35.1755631506, sharecounter: 36.2265572828, co: 34.0702252602, against: 34.4906229131, back: 52.7546885434, say: more}

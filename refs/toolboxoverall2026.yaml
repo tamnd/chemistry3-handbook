@@ -1,0 +1,11 @@
+key: toolboxoverall2026
+type: web
+title: "Heat exchangers: overall heat transfer coefficients"
+publisher: "The Engineering ToolBox"
+year: 2026
+url: https://www.engineeringtoolbox.com/overall-heat-transfer-coefficients-d_284.html
+accessed: 2026-12-27
+open: true
+note: "In W/(m2 K), through mild steel: air to air 7.9, water to air 11.3, steam to air 14.2, water to water 340 to 400, steam to water 1050. Through copper: water to water 340 to 455, steam to water 1160. The page names no measurement. The year is the year of reading."
+uses:
+  T2/07: "Usual overall coefficients for five pairs of fluids."

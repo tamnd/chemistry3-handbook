@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure o1-07-two-steps from figs/O1/o1-07-two-steps.py, function steps; fig:hil-two-steps -->
-<metadata id="m3-figure">{"name": "o1-07-two-steps", "source": "figs/O1/o1-07-two-steps.py", "function": "steps", "labels": ["fig:hil-two-steps"], "sha256": "4ef82ed5f1e439efdaaf75e8442903ad1dc547e32512c6bbb0819fec01ff90d4", "kind": "energy-profile", "sidecar": "71e8d6450418d220c2931283ee798fe0a0241ce72cbc11eab5d2b2e35ebe0e36", "alt": "A profile with two passes. From the bromide up to the first pass, 93 kilojoule per mole, down into a small valley with the cation and the bromide ion, over a slightly lower second pass, where water comes in, and down to the alcohol with a hydrogen ion and a bromide ion."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-two-steps", "source": "figs/O1/o1-07-two-steps.py", "function": "steps", "labels": ["fig:hil-two-steps"], "sha256": "4373ccf536179bf8bf6afb3395354a8ba9f7a1d666cc2925617dfaeafc3cf73d", "kind": "energy-profile", "sidecar": "71e8d6450418d220c2931283ee798fe0a0241ce72cbc11eab5d2b2e35ebe0e36", "alt": "A profile with two passes. From the bromide up to the first pass, 93 kilojoule per mole, down into a small valley with the cation and the bromide ion, over a slightly lower second pass, where water comes in, and down to the alcohol with a hydrogen ion and a bromide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

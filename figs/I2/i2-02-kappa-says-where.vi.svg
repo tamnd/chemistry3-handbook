@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure i2-02-kappa-says-where from figs/I2/i2-02-kappa-says-where.py, function kappa_says_where; fig:lig-kappa -->
-<metadata id="m3-figure">{"name": "i2-02-kappa-says-where", "source": "figs/I2/i2-02-kappa-says-where.py", "function": "kappa_says_where", "labels": ["fig:lig-kappa"], "sha256": "b0a739cc9b02c97c6527f4099b9dd66f8d04499d76c36d8023c4ada8c8ea5809", "kind": "structure", "sidecar": "7e8859c2556a5ee2e6800ed2f42b61ff786044cbe6e18df51837e5d7ddaf05f5", "alt": "Left a metal M joined to the nitrogen atom of nitrite, whose two oxygen atoms look away from the metal: nitrito-kappa-N. Right a metal M joined to one oxygen atom of nitrite, then nitrogen, then the other oxygen: nitrito-kappa-O."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-kappa-says-where", "source": "figs/I2/i2-02-kappa-says-where.py", "function": "kappa_says_where", "labels": ["fig:lig-kappa"], "sha256": "976d570b02a71898cd1755435584db32ecbb7b4e2cc9692c8bfa11bf6e3a2c8d", "kind": "structure", "sidecar": "7e8859c2556a5ee2e6800ed2f42b61ff786044cbe6e18df51837e5d7ddaf05f5", "alt": "Left a metal M joined to the nitrogen atom of nitrite, whose two oxygen atoms look away from the metal: nitrito-kappa-N. Right a metal M joined to one oxygen atom of nitrite, then nitrogen, then the other oxygen: nitrito-kappa-O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

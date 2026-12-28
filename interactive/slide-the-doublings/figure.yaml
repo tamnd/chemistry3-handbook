@@ -1,0 +1,51 @@
+# B3, chapter 4. The shares of the three kinds of DNA after the move to light nitrogen. The still picture is figs/B3/b3-04-slide-the-doublings.py.
+inputs:
+  - key: g
+    label: {en: "Generations after the move", vi: "Số thế hệ sau khi chuyển"}
+    min: 0
+    max: 5
+    step: 0.1
+    start: 1.5
+readout:
+  - key: h
+    label: {en: "Heavy", vi: "Nặng"}
+    unit: "%"
+    digits: 0
+  - key: m
+    label: {en: "Half and half", vi: "Nửa nặng nửa nhẹ"}
+    unit: "%"
+    digits: 0
+  - key: l
+    label: {en: "Light", vi: "Nhẹ"}
+    unit: "%"
+    digits: 0
+say:
+  start:
+    en: "The move has just happened. All DNA is heavy, and there is one band."
+    vi: "Vừa mới chuyển môi trường. Toàn bộ DNA đều nặng, và chỉ có một dải."
+  first:
+    en: "Some helices are copied, others are not yet. The copied ones are half old and half new."
+    vi: "Một số chuỗi xoắn đã được sao chép, số khác thì chưa. Những chuỗi đã sao chép có một nửa cũ và một nửa mới."
+  one:
+    en: "One generation. The heavy band has gone, and everything stands in the middle."
+    vi: "Một thế hệ. Dải nặng đã biến mất, và tất cả nằm ở giữa."
+  later:
+    en: "The light band grows. The old strands are still there, one in each helix of the middle band."
+    vi: "Dải nhẹ lớn dần. Các mạch cũ vẫn còn, mỗi chuỗi xoắn ở dải giữa giữ một mạch."
+  end:
+    en: "The middle band is faint, but it is never empty. The old strands are only spread among more and more helices."
+    vi: "Dải giữa đã mờ, nhưng không bao giờ trống. Các mạch cũ chỉ bị chia ra giữa ngày càng nhiều chuỗi xoắn."
+# From a second program (Python): 2 ** (1 - g) and what is left over.
+checks:
+  - in: {g: 0}
+    out: {h: 100, m: 0, l: 0, say: start}
+  - in: {g: 0.5}
+    out: {h: 41.42135623730952, m: 58.57864376269048, l: 0, say: first}
+  - in: {g: 1}
+    out: {h: 0, m: 100, l: 0, say: one}
+  - in: {g: 1.5}
+    out: {h: 0, m: 70.71067811865476, l: 29.28932188134524, say: later}
+  - in: {g: 3}
+    out: {h: 0, m: 25.0, l: 75.0, say: later}
+  - in: {g: 5}
+    out: {h: 0, m: 6.25, l: 93.75, say: end}

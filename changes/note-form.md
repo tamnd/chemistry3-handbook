@@ -1,0 +1,1 @@
+- Fixed: The change note of Chapter 9 of volume T2 has the form that the release needs.

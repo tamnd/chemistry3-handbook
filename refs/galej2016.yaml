@@ -1,0 +1,13 @@
+key: galej2016
+type: article
+authors: ["Wojciech P. Galej", "Max E. Wilkinson", "Sebastian M. Fica", "Chris Oubridge", "Andrew J. Newman", "Kiyoshi Nagai"]
+title: "Cryo-EM structure of the spliceosome immediately after branching"
+journal: "Nature"
+volume: "537"
+year: 2016
+pages: "197-201"
+doi: 10.1038/nature19316
+open: true
+note: "Read in the version of the authors at Europe PMC: the introduction and the overview of the structure."
+uses:
+  B3/07: "The order in which the parts come and go, and the helicases of yeast."

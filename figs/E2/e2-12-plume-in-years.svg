@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-12-plume-in-years from figs/E2/e2-12-graphs.py, function years; fig:wst-plume-years -->
-<metadata id="m3-figure">{"name": "e2-12-plume-in-years", "source": "figs/E2/e2-12-graphs.py", "function": "years", "labels": ["fig:wst-plume-years"], "sha256": "fb82ce2629aee5d6ef046bbf6954a6e1b30f8312015aff5f33782484543c1213", "kind": "map", "alt": "Three strips of the same scale, seen from above, each with the source at the left. After 1 year the water has gone 53 metres and the solvent 33. After 10 years it is 0.53 and 0.32 kilometres. After 50 years it is 2.6 and 1.6 kilometres. A village lies at 2 kilometres."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-plume-in-years", "source": "figs/E2/e2-12-graphs.py", "function": "years", "labels": ["fig:wst-plume-years"], "sha256": "0bff91a6fac39edb53b378792aec803e630f01f5ce83d55c832cccb437dca3dd", "kind": "map", "alt": "Three strips of the same scale, seen from above, each with the source at the left. After 1 year the water has gone 53 metres and the solvent 33. After 10 years it is 0.53 and 0.32 kilometres. After 50 years it is 2.6 and 1.6 kilometres. A village lies at 2 kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -39,7 +39,7 @@ The small tank has 1.0 L. It is 10.8 cm wide, and its stirrer has 3.6 cm and 10 
 What happens to seven quantities when each length grows ten times and the power for each litre stays. The axis goes in powers of ten. One line stays at 1, because we chose it.
 :::
 
-What if you want the same mixing *time*? Then $N$ must stay, and the power for each litre is 100 times as large. The small tank had 0.31 W. The large one would need 31 kW, as much as a small car on a road. Nobody pays for that, and the blades would run with 11 m/s (@fig:cnv-choose-what-stays).
+What if you want the same mixing *time*? Then $N$ must stay, and the power for each litre is 100 times as large. The small tank had 0.31 W. The large one would need 31 kW, as much as fifteen electric kettles. Nobody pays for that, and the blades would run with 11 m/s (@fig:cnv-choose-what-stays).
 
 ::: figure fig:cnv-choose-what-stays {fig=t2-05-choose-what-stays width=1 interactive=cnv-choose-what-stays}
 Four choices for the same step from 1 L to 1000 L. Each group of bars has a one where the choice is. Computed with the three rules. On screen you choose what stays and how much larger the tank gets.

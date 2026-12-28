@@ -1,0 +1,14 @@
+key: inman1966
+type: article
+authors: ["Ross B. Inman"]
+title: "A denaturation map of the λ phage DNA molecule determined by electron microscopy"
+journal: "Journal of Molecular Biology"
+volume: "18"
+issue: "3"
+year: 1966
+pages: "464"
+doi: 10.1016/s0022-2836(66)80037-2
+open: false
+note: "Only the title and the place were read, not the article."
+uses:
+  B3/02: "The first map of the weak places of a long DNA."

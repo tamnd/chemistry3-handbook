@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p6-08-stop-at-3n from figs/P6/p6-08-stop-at-3n.py, function f; fig:qui-stop -->
-<metadata id="m3-figure">{"name": "p6-08-stop-at-3n", "source": "figs/P6/p6-08-stop-at-3n.py", "function": "f", "labels": ["fig:qui-stop"], "sha256": "c807aac199b2146203d25cc7831555326d52fca6820bbf30be31a29595dc4d73", "kind": "graph", "alt": "Frequency on the lower axis, number of tones on the upright one. The line grows with the third power up to 3N at the last frequency and runs flat from there. A broken line shows that the third power would go on without an end."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-stop-at-3n", "source": "figs/P6/p6-08-stop-at-3n.py", "function": "f", "labels": ["fig:qui-stop"], "sha256": "b6e565696f0960ce99e95ebd445f3b5ab30d0d4c1c6d29b2106a97b52a033d71", "kind": "graph", "alt": "Frequency on the lower axis, number of tones on the upright one. The line grows with the third power up to 3N at the last frequency and runs flat from there. A broken line shows that the third power would go on without an end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

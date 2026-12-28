@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p6-08-check-one-hundredth from figs/P6/p6-08-check-one-hundredth.py, function f; fig:qui-check-hundredth -->
-<metadata id="m3-figure">{"name": "p6-08-check-one-hundredth", "source": "figs/P6/p6-08-check-one-hundredth.py", "function": "f", "labels": ["fig:qui-check-hundredth"], "sha256": "35c5dacb8474e5fbdac8e2041df46c798c68ec9d792fd2200d4d8058de4d3cb3", "kind": "graph", "alt": "T divided by the Debye temperature from 0.01 to 2 and the heat from 0.001 to 100, both by powers of ten. The curve is a straight line at the left and bends flat above 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-check-one-hundredth", "source": "figs/P6/p6-08-check-one-hundredth.py", "function": "f", "labels": ["fig:qui-check-hundredth"], "sha256": "de8a65b79aa435f3164c28840b9dfac09dbf375eb38b0f96edc858c699639e70", "kind": "graph", "alt": "T divided by the Debye temperature from 0.01 to 2 and the heat from 0.001 to 100, both by powers of ten. The curve is a straight line at the left and bends flat above 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
