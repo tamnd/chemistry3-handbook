@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-14-coffee-and-smoke from figs/E3/e3-14-people.py, function coffee; fig:trl-coffee -->
-<metadata id="m3-figure">{"name": "e3-14-coffee-and-smoke", "source": "figs/E3/e3-14-people.py", "function": "coffee", "labels": ["fig:trl-coffee"], "sha256": "041ac38cb056c972bb8102408912f3251a0b858ce9a36b1125f0601a23bc609d", "kind": "graph", "alt": "Two bar charts of the invented town. Left, all together: 55 of 1000 coffee drinkers are ill and 19 of 1000 others. Right, in two groups. Smokers: 50 of 500 with coffee and 10 of 100 without, both 10 percent. Others: 5 of 500 with coffee and 9 of 900 without, both 1 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-coffee-and-smoke", "source": "figs/E3/e3-14-people.py", "function": "coffee", "labels": ["fig:trl-coffee"], "sha256": "6c986918d42ce68aba0da5866b31d13a8c74040ff30c9061bdd327148d7d9677", "kind": "graph", "alt": "Two bar charts of the invented town. Left, all together: 55 of 1000 coffee drinkers are ill and 19 of 1000 others. Right, in two groups. Smokers: 50 of 500 with coffee and 10 of 100 without, both 10 percent. Others: 5 of 500 with coffee and 9 of 900 without, both 1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
