@@ -85,5 +85,5 @@ Three bottles and what the counter shows for each. The names have been covered.
 ::: check chk:cgr-which-bottle (Check yourself)
 1. In @fig:cgr-which-bottle one bottle is polyethylene from cane, one is polyethylene from oil, and one is PET with a glycol from plants. Which is which?
 2. A fourth bottle shows 0.50. Its maker says: "It is polyethylene that was half made from cane." Can the counter confirm this? Can it say anything about how much land was needed?
-3. Old bottles of the second kind are melted and made into new ones. What will the counter show for a bottle that is "100 percent recycled"?
+3. Old bottles from oil are melted and made into new ones. What will the counter show for a bottle that is "100 percent recycled"?
 :::

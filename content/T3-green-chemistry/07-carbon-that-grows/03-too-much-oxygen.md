@@ -48,7 +48,7 @@ A guess first. The plastic of a bag is so light. Perhaps a half?
 $$ w = \frac{4 \times 28.05}{342.3} = 0.328. $$
 One tonne of ethene needs at least $1/0.328 = 3.05$ t of sugar.
 
-*Look back.* Two tonnes of each three leave as carbon dioxide and water. The gas alone is nearly half of the glucose, 48.9 percent. No engineer can change this. They can only choose another product.
+*Look back.* Two tonnes of each three leave as carbon dioxide and water. The gas is nearly half of the glucose, 48.9 percent. No engineer can change this. They can only choose another product.
 :::
 
 ::: figure fig:cgr-where-mass-goes {fig=t3-07-cgr-where-the-mass-goes width=1 interactive=cgr-where-the-mass-goes}
