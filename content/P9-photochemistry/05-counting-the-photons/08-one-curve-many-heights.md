@@ -2,7 +2,7 @@
 title: One Curve, Many Heights
 ---
 
-Eleven measured numbers, one strip of paper, and a dispute between good laboratories. You need squared paper, a pencil, a ruler and a pocket calculator with a key for "log".
+Eleven measured numbers, one strip of paper, and a dispute between good laboratories. You need squared paper, a pencil, a ruler, scissors and a pocket calculator with a key for "log".
 
 ## The question {#sec:qyd-heights-question}
 

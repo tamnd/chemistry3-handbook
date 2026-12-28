@@ -19,7 +19,7 @@ Các phân tử không có bản đồ, nhưng rồi cũng đi đến kết qu�
 :::
 
 ::: figure fig:evi-same-pass-both-ways {fig=o3-01-same-pass-both-ways width=1}
-Hai ngọn đèo giữa hai thung lũng. Nhìn từ bên trái, ngọn đèo nét liền thấp hơn, và nhìn từ bên phải cũng vậy. Nếu nó thấp hơn 20 kJ/mol, thì cứ một phân tử đi qua ngọn đèo nét gạch lại có khoảng 3200 phân tử đi qua ngọn đèo nét liền, theo cả hai chiều.
+Hai ngọn đèo giữa hai thung lũng. Nhìn từ bên trái, ngọn đèo nét liền thấp hơn, và nhìn từ bên phải cũng vậy. Nếu nó thấp hơn 20 kJ/mol, thì cứ một phân tử đi qua ngọn đèo nét đứt lại có khoảng 3200 phân tử đi qua ngọn đèo nét liền, theo cả hai chiều.
 :::
 
 Ý tưởng này đã lâu đời. Năm 1901, Rudolf Wegscheider cho thấy các hằng số của một vòng phản ứng phụ thuộc lẫn nhau, và năm 1925 Gilbert Lewis phát biểu nguyên lí ở dạng tổng quát [@wikipediamicroscopic2026; @lewis1925].

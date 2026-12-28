@@ -10,7 +10,7 @@ You need paper, a pencil and a calculator. The numbers were measured by others. 
 
 | Molecule | $\Phi_\mathrm{f}$ | $\tau$, ns | $k_\mathrm{f}$, s⁻¹ | $k_\mathrm{nr}$, s⁻¹ | $\tau_\mathrm{n}$, ns |
 | --- | --- | --- | --- | --- | --- |
-| quinine in acid | 0.546 | 19.3 | ______ | ______ | ______ |
+| quinine in acid | 0.546 | 19.2 | ______ | ______ | ______ |
 | EGFP | 0.60 | 2.6 | ______ | ______ | ______ |
 | mTurquoise2 | 0.93 | 4.0 | ______ | ______ | ______ |
 | mVenus | 0.64 | 2.7 | ______ | ______ | ______ |

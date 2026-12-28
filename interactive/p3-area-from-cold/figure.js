@@ -52,6 +52,9 @@ chbFigure("p3-area-from-cold", (function () {
   var LEFT = box(38, 226, 26, 214, 400, 0.9), RIGHT = box(276, 464, 26, 214, 400, 225);
   function cp(T) { var p = pair(DATA, T), x = (T - p[0][0]) / (p[1][0] - p[0][0]); return p[0][1] + x * (p[1][1] - p[0][1]); }
   function over(T) { var p = pair(DATA, T), x = (T - p[0][0]) / (p[1][0] - p[0][0]); return ratio(p[0]) + x * (ratio(p[1]) - ratio(p[0])); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 476 250",
     model: function (v) {
@@ -62,11 +65,11 @@ chbFigure("p3-area-from-cold", (function () {
       for (k = 0; k <= 120; k++) area.push([v.T * k / 120, over(v.T * k / 120)]);
       area.push([v.T, 0]);
       for (k = 0; k <= 100; k++) s.push([3.95 * k, entropy(DATA, 3.95 * k)]);
-      return '<rect class="bg" x="0" y="0" width="476" height="250"/>' + frame(LEFT, [0, 100, 200, 300, 400], [0, 0.2, 0.4, 0.6, 0.8]) + frame(RIGHT, [0, 100, 200, 300, 400], [0, 50, 100, 150, 200]) +
+      return decimals('<rect class="bg" x="0" y="0" width="476" height="250"/>' + frame(LEFT, [0, 100, 200, 300, 400], [0, 0.2, 0.4, 0.6, 0.8]) + frame(RIGHT, [0, 100, 200, 300, 400], [0, 50, 100, 150, 200]) +
         '<polygon points="' + way(LEFT, area) + '" fill="' + ENTROPY + '" fill-opacity="0.35"/>' + line(LEFT, DATA.map(function (r) { return [r[0], ratio(r)]; }), ENTROPY) +
         line(RIGHT, s, ENTROPY) + line(RIGHT, [[v.T, 0], [v.T, m.s], [0, m.s]], "#475569", 'stroke-dasharray="4 4"') + dot(LEFT, [v.T, m.ratio], ENTROPY) + dot(RIGHT, [v.T, m.s], ENTROPY) +
         '<text class="num" x="8" y="13">C/T, J/(mol K²)</text><text class="num" x="246" y="13">S, J/(mol K)</text>' +
-        [132, 370].map(function (x) { return '<text class="num" x="' + x + '" y="246" text-anchor="middle">' + (vi ? "nhiệt độ, K" : "temperature in K") + "</text>"; }).join("");
+        [132, 370].map(function (x) { return '<text class="num" x="' + x + '" y="246" text-anchor="middle">' + (vi ? "nhiệt độ, K" : "temperature in K") + "</text>"; }).join(""), t);
     }
   };
 })());

@@ -4,6 +4,9 @@ chbFigure("cta-draw-your-own-line", (function () {
   function ink(hex) { return "color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }
   function text(x, y, s, anchor, hex, dim) { return '<text class="lab" x="' + x + '" y="' + y + '" text-anchor="' + anchor + '" style="' + (hex ? "fill:" + ink(hex) + ";" : "") + (dim ? "opacity:.45" : "") + '">' + s + "</text>"; }
   function arrow(x1, y, x2) { return '<path class="axis" d="M' + x1 + " " + y + "H" + x2 + '"/><path d="M' + x2 + " " + y + 'l-7 -3.5v7z" style="fill:var(--ink, #1a1a1a)"/>'; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -30,7 +33,7 @@ chbFigure("cta-draw-your-own-line", (function () {
       }
       out += text(Math.round(x + 8), 194, "E = " + m.e.toFixed(1), "start");
       out += text(X, 230, (vi ? "chất phản ứng 1.2" : "reagents 1.2"), "start", GONE) + text(X + 130, 230, (vi ? "dung môi " : "solvent ") + lost.toFixed(1), "start", GREY, !v.solvent) + text(X + 250, 230, (vi ? "nước 25" : "water 25"), "start", WATER, !v.water);
-      return out + text(X, 256, vi ? "chữ mờ: không được tính" : "pale: not counted", "start");
+      return decimals(out + text(X, 256, vi ? "chữ mờ: không được tính" : "pale: not counted", "start"), t);
     }
   };
 })());

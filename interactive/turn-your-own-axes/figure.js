@@ -29,6 +29,9 @@ chbFigure("turn-your-own-axes", (function () {
       (dash ? ' stroke-dasharray="5 4"' : "") + '/><path d="M' + t.f2(q[0]) + " " + t.f2(q[1]) + "L" + back(0.42) + "L" + back(-0.42) + 'Z" fill="' + colour + '"/>';
   }
   function clean(x) { return Math.abs(x) < 1e-12 ? 0 : x; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -46,7 +49,7 @@ chbFigure("turn-your-own-axes", (function () {
         out.push(arrow([X, Y], tip(v.by + d, 1), COLOUR[j], 3, false, t), word(tip(v.by + d, 1.16), "xy"[j], COLOUR[j]));
       });
       out.push(numbers(345, Y, [[m.a, m.b], [m.b, m.d]], ["x", "y"], COLOUR, 56, 44, t));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

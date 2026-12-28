@@ -38,7 +38,7 @@ chbFigure("smallest-visible", (function () {
       out.push('<path class="axis" d="M' + X0 + " " + (YT - 6) + "V" + Y0 + "H" + X1 + '"/>');
       for (k = 0; k <= 9; k += 3) out.push('<path class="tick" d="M' + X0 + " " + t.f2(Y(k)) + 'h-4"/>', text("num", X0 - 7, Y(k) + 4, String(k), "end"));
       out.push('<path fill="none" stroke="' + BLUE + '" stroke-width="1.5" d="M' + t.f2(X(30)) + " " + (Y0 - 4) + "v-12m-4 5l4 -5l4 5" + '"/>');
-      out.push(text("lab", 8, 18, vi ? "ánh sáng bị mất; 1 là nhiễu của một lần đo" : "missing light; 1 is the noise of one measurement", "start"));
+      out.push(text("lab", 8, 18, vi ? "ánh sáng bị thiếu; 1 là nhiễu của một lần đo" : "missing light; 1 is the noise of one measurement", "start"));
       out.push(text("lab", X1, Y0 + 18, vi ? "số sóng, không có thang" : "wavenumber, without a scale", "end"));
       out.push(text("lab", 8, Y0 + 38, vi ? "nét đứt: ba lần nhiễu" : "dashed: three times the noise", "start", RED));
       return out.join("");

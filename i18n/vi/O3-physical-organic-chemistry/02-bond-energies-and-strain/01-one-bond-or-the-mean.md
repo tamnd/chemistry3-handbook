@@ -21,7 +21,7 @@ $$ \ce{CH4 -> CH3 + H}, \quad \ce{CH3 -> CH2 + H}, \quad \ce{CH2 -> CH + H}, \qu
 Bốn liên kết như nhau thì bốn cái giá có như nhau không? Hãy nói có hoặc không trước khi nhìn vào @fig:str-four-steps.
 
 ::: figure fig:str-four-steps {fig=o3-02-first-bond-and-mean-bond width=1}
-Bốn bước của methane, tính ra từ nhiệt tạo thành của methane, của ba mảnh của nó và của hai loại nguyên tử [@linstrom2026]. Đường nét gạch là giá trị trung bình. Không bước nào nằm trên đường ấy.
+Bốn bước của methane, tính ra từ nhiệt tạo thành của methane, của ba mảnh của nó và của hai loại nguyên tử [@linstrom2026]. Đường nét đứt là giá trị trung bình. Không bước nào nằm trên đường ấy.
 :::
 
 Các bước tốn 438, 459, 426 và 341 kJ/mol. Nguyên tử hydrogen cuối cùng rời ra với cái giá thấp hơn nguyên tử đầu tiên gần một trăm. Và hãy nhìn giá trị trung bình, 416 kJ/mol. Đó là con số trong các bảng năng lượng liên kết (@def:bon-bond-energy), vậy mà *không bước nào* trong bốn bước có con số ấy.
@@ -68,7 +68,7 @@ $$ D = \qty{48.0}{} + \qty{218.0}{} - (\qty{-134.2}{}) = \qty{400.2}{kJ/mol}. $$
 :::
 
 ::: figure fig:str-ladder {fig=o3-02-ladder-of-c-h width=1}
-Liên kết C−H thứ nhất của sáu phân tử theo hai cách: dấu đặc từ các giá trị nhiệt của WebBook [@linstrom2026], dấu rỗng từ một bài tổng quan [@blanksby2003]. Hai cách không bao giờ lệch nhau quá 4 kJ/mol. Đường nét gạch là trung bình của bốn liên kết trong methane.
+Liên kết C−H thứ nhất của sáu phân tử theo hai cách: dấu đặc từ các giá trị nhiệt của WebBook [@linstrom2026], dấu rỗng từ một bài tổng quan [@blanksby2003]. Hai cách không bao giờ lệch nhau quá 4 kJ/mol. Đường nét đứt là trung bình của bốn liên kết trong methane.
 :::
 
 Cái thang ở @fig:str-ladder đi từ 375 kJ/mol đến 474. Đầu thấp là toluene, một chất lỏng dễ bắt lửa và có thể gây hại cho thai nhi [@pubchem2026]. Nguyên tử hydrogen của nó rời ra từ nhóm $\ce{CH3}$. Đầu cao là benzene, một chất lỏng có thể gây ung thư [@pubchem2026]. Nếu chỉ dùng một "năng lượng của liên kết C−H" thì có thể sai đến 60 kJ/mol. Với tốc độ ở nhiệt độ phòng, đó là một thừa số mười tỉ.

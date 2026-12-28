@@ -101,7 +101,7 @@ $$ \ce{CH3CHO + H2O -> CH3COO- + H+} . $$
 ::: exercise exr:nad-missing-rung {level=2 kind=data}
 **Where does X stand?** X is a carrier that we have invented. Its full form is $\ce{XH2}$, and it gives two electrons. A laboratory measured two balances at 25 °C and pH 7, each with a neighbour on the ladder (@fig:nad-missing-rung):
 
-$$ \ce{XH2 + NAD+ <=> X + NADH + H+}, \qquad K' = 2.0 \times 10^{-3} ; $$
+$$ \ce{XH2 + NAD+ <=> X + NADH + H+}, \qquad K' = \qty{2.0}{} \times 10^{-3} ; $$
 $$ \ce{XH2} + \text{pyruvate} \rightleftharpoons \ce{X} + \text{lactate}, \qquad K' = 60 . $$
 
 - *(a)* Compute the potential of X from the first balance.

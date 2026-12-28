@@ -41,6 +41,9 @@ chbFigure("turn-the-kink", (function () {
     var a = across(minus(r[2], r[0]), minus(r[3], r[1])), b = across(minus(s[2], s[0]), minus(s[3], s[1]));
     return Math.acos(Math.min(1, Math.abs(a[0] * b[0] + a[1] * b[1] + a[2] * b[2]) / size(a) / size(b))) * 180 / Math.PI;
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -68,9 +71,9 @@ chbFigure("turn-the-kink", (function () {
       if (v.show === 1) [4, 5].forEach(function (k) { piece([RINGS[0][k], RINGS[1][k]], HOT, 5); });
       var rows = v.show === 0 ? [[ONE, vi ? "mạch 1" : "strand 1"], [TWO, vi ? "mạch 2" : "strand 2"], [HOT, vi ? "khối hai T" : "the block"], [SOUND, vi ? "hai T lành" : "two sound T"]]
         : v.show === 1 ? [[HOT, vi ? "khối hai T" : "the block"]] : [[SOUND, vi ? "hai T lành" : "two sound T"]];
-      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all) + rows.map(function (e, k) {
+      return decimals('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all) + rows.map(function (e, k) {
         return '<line x1="12" y1="' + (24 + 22 * k) + '" x2="34" y2="' + (24 + 22 * k) + '" stroke="' + e[0] + '" stroke-width="7"/><text class="lab" x="42" y="' + (28 + 22 * k) + '">' + e[1] + "</text>";
-      }).join("") + '<line class="axis" x1="12" y1="322" x2="' + f2(12 + (big ? 1 : 10) * o.scale) + '" y2="322"/><text class="lab" x="12" y="340">' + (big ? "0.1 nm" : "1 nm") + "</text>";
+      }).join("") + '<line class="axis" x1="12" y1="322" x2="' + f2(12 + (big ? 1 : 10) * o.scale) + '" y2="322"/><text class="lab" x="12" y="340">' + (big ? "0.1 nm" : "1 nm") + "</text>", t);
     },
   };
 })());

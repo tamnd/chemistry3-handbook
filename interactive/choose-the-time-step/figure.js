@@ -19,6 +19,9 @@ chbFigure("choose-the-time-step", (function () {
   function ink(hex) { return "color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }
   function X(s) { return X0 + (X1 - X0) * s / 10; }
   function Y(e) { return FOOT - (FOOT - TOP) * (e - LOW) / (HIGH - LOW); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -38,7 +41,7 @@ chbFigure("choose-the-time-step", (function () {
       out += '<path class="axis" d="M' + X0 + " " + TOP + "V" + FOOT + "H" + X1 + '" style="fill:none"/>';
       [0, 2, 4, 6, 8, 10].forEach(function (x) { out += '<line class="axis" x1="' + t.f2(X(x)) + '" x2="' + t.f2(X(x)) + '" y1="' + FOOT + '" y2="' + (FOOT + 4) + '"/>' + text("num", X(x) - (x > 9 ? 4 : 0), FOOT + 17, x); });
       out += text("lab", 8, 20, vi ? "năng lượng toàn phần trừ lúc đầu, kJ/mol" : "total energy minus start, kJ/mol", "start") + text("lab", X1, 20, v.dt + " fs", "end", HUE[v.dt]);
-      return out + text("lab", (X0 + X1) / 2, FOOT + 40, vi ? "thời gian, ps" : "time, ps");
+      return decimals(out + text("lab", (X0 + X1) / 2, FOOT + 40, vi ? "thời gian, ps" : "time, ps"), t);
     }
   };
 })());

@@ -93,7 +93,7 @@ Hỗn hợp lật được con dốc của bước 2, và với độ không đ�
 Chưa có người nào làm hết bài thực hành này theo bài viết. Nếu bạn làm, hãy cho chúng tôi biết bạn bị mắc ở đâu.
 
 ::: check chk:fre-liar
-@fig:fre-check-liar có một con đường trong một tế bào tự đặt ra, từ A sang B, sang C, sang D. Con đường chạy xuôi. Một trong bốn nồng độ đã bị ghi sai mười lần.
+@fig:fre-check-liar có một con đường trong một tế bào tự đặt ra, từ A sang B, sang C, sang D. Con đường chạy xuôi. Một trong bốn nồng độ đã bị ghi lệch đi mười lần.
 
 1. Tính $Q$ cho ba bước, và so mỗi số với $K'$. Bước nào không thể có được?
 2. Hai nồng độ nào có thể là kẻ nói dối?

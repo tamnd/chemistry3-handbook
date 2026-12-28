@@ -10,6 +10,9 @@ chbFigure("lca-round-and-round", (function () {
   }
   function box(x, y, w, s) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="34" rx="5" class="axis" style="fill:none"/>' + text(x + w / 2, y + 22, s, "middle"); }
   function head(x, y, dx, hex) { return '<path d="M' + x + " " + y + "l" + -7 * dx + " -4v8z" + '" style="fill:' + ink(hex) + '"/>'; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -33,7 +36,7 @@ chbFigure("lca-round-and-round", (function () {
       }
       out += '<path class="axis" d="M' + t.f2(end) + ' 180V228" style="stroke-width:2"/>' + text(Math.round(end), 244, "5.68", "middle");
       out += text(X, 268, (vi ? "vòng này thêm " : "this round adds ") + (v.step ? r.all[v.step].toFixed(4) : "0") + " kWh", "start", ROUND);
-      return out + text(X, 288, vi ? "Số tròn của chúng tôi." : "Our round numbers.", "start");
+      return decimals(out + text(X, 288, vi ? "Số tròn của chúng tôi." : "Our round numbers.", "start"), t);
     }
   };
 })());

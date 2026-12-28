@@ -131,7 +131,7 @@ Thêm một nhóm thì nhiệt hoá hơi tăng bao nhiêu?
 1. Từ bảy đến chín nhóm nó tăng 11,2, vậy mỗi nhóm 5,6. Như thế được khoảng 55 kJ/mol. Hai lần tăng là 4,9 và 6,4, nên hãy lấy sai số 2.
 2. Chất khí có khoảng $-207{,}2 + 55 = -152$. Sức căng là $-152 + 207 = 55$ kJ/mol, tức là 5,5 cho mỗi nhóm.
 3. 51,9 và $55 \pm 2$ gần như chạm nhau. Bảng ấy có thể dùng một bước khác cho nhóm tự do, và mười nhóm thì nhân mọi chỗ chênh lên mười lần. Nó cũng có thể dùng một ngọn lửa khác.
-4. Các nguyên tử hydrogen chỉ vào trong vòng chèn ép nhau qua lòng vòng, và vài hàng xóm che nhau. Một vòng mười không thể thoát khỏi cả hai chuyện cùng một lúc.
+4. Các nguyên tử hydrogen hướng vào trong vòng chèn ép nhau qua lòng vòng, và vài hàng xóm che nhau. Một vòng mười không thể thoát khỏi cả hai chuyện cùng một lúc.
 :::
 
 ::: hint exr:str-clock

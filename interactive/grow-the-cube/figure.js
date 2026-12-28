@@ -18,6 +18,9 @@ chbFigure("grow-the-cube", (function () {
   }
   function X(k) { return X0 + (X1 - X0) * (k - 0.5) / 8; }
   function Y(s) { return FOOT - (FOOT - TOP) * (Math.max(LOW, Math.min(HIGH, s)) - LOW) / (HIGH - LOW); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -50,7 +53,7 @@ chbFigure("grow-the-cube", (function () {
         var c = s.split(",");
         out.push('<circle cx="' + c[0] + '" cy="' + c[1] + '" r="' + (j === p.length - 1 ? 5 : 3) + '" style="stroke:none;' + ink("fill", hex) + '"/>');
       });
-      return out.join("");
+      return decimals(out.join(""), t);
     }
   };
 })());

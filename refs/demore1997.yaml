@@ -14,6 +14,7 @@ year: 1997
 url: https://ntrs.nasa.gov/citations/19970037557
 accessed: 2026-12-24
 open: true
-note: "Tables 1, 2, 42 and 43 and Appendix 1 were read in parts. Later evaluations exist, and we did not compare with them."
+note: "Tables 1, 2, 8, 14, 42 and 43 and Appendix 1 were read in parts. Later evaluations exist, and we did not compare with them."
 uses:
   E2/04: "The rate constants of oxygen atoms, chlorine and nitrogen monoxide with ozone, the light that a CFC takes, and the heats of formation of the pieces."
+  P9/12: "The rate constants of the oxygen atom in both states and of hydroxyl, the yields of the excited atom, the light that CFC-11 takes, and the heats of formation of the pieces."

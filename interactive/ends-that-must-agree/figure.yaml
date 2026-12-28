@@ -1,0 +1,63 @@
+# P9, chapter 11. The two ends of a chain from the front, with the signs of the highest orbital that holds an electron. The left end has turned by 90 degrees like
+# the hands of a clock. The reader turns the right end. The product is c(1) c(N) times the part of the right lobe that points to the partner, -sin(turn).
+# The coefficients are those of a chain in which all atoms count the same: c(j, r) = sqrt(2/(N+1)) sin(j r pi/(N+1)). The still picture is figs/P9/p9-11-signs.py.
+inputs:
+  - key: light
+    label: {en: "0 = in the dark, 1 = after a photon", vi: "0 = trong tối, 1 = sau một photon"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn of the right end, degrees (+ like a clock)", vi: "Góc quay của đầu phải, độ (+ theo chiều kim đồng hồ)"}
+    min: -90
+    max: 90
+    step: 10
+    start: 30
+  - key: atoms
+    label: {en: "Carbon atoms in the chain", vi: "Số nguyên tử carbon trong mạch"}
+    min: 4
+    max: 6
+    step: 2
+    start: 4
+readout:
+  - key: orbital
+    label: {en: "Orbital that decides", vi: "Orbital quyết định"}
+    unit: ""
+    digits: 0
+  - key: product
+    label: {en: "Product of the lobes that meet", vi: "Tích của hai thùy gặp nhau"}
+    unit: ""
+    digits: 2
+say:
+  bond:
+    en: "Equal signs meet. Here a new bond can grow."
+    vi: "Hai dấu giống nhau gặp nhau. Ở đây một liên kết mới có thể hình thành."
+  partly:
+    en: "Equal signs begin to meet. Turn on in this direction."
+    vi: "Hai dấu giống nhau bắt đầu gặp nhau. Hãy quay tiếp theo chiều này."
+  nothing:
+    en: "The right end is still flat. Nothing meets yet."
+    vi: "Đầu phải vẫn còn phẳng. Chưa có gì gặp nhau."
+  apart:
+    en: "Opposite signs meet. There is a zero between them, and no bond."
+    vi: "Hai dấu ngược nhau gặp nhau. Giữa chúng sóng bằng không, và không có liên kết."
+checks:
+  - in: {light: 0, turn: 90, atoms: 4}
+    out: {orbital: 2, product: 0.361803398875, say: bond}
+  - in: {light: 0, turn: -90, atoms: 4}
+    out: {orbital: 2, product: -0.361803398875, say: apart}
+  - in: {light: 1, turn: -90, atoms: 4}
+    out: {orbital: 3, product: 0.361803398875, say: bond}
+  - in: {light: 1, turn: 30, atoms: 4}
+    out: {orbital: 3, product: -0.180901699437, say: apart}
+  - in: {light: 0, turn: 0, atoms: 4}
+    out: {orbital: 2, product: 0, say: nothing}
+  - in: {light: 0, turn: 50, atoms: 4}
+    out: {orbital: 2, product: 0.27715748321, say: partly}
+  - in: {light: 0, turn: -90, atoms: 6}
+    out: {orbital: 3, product: 0.271566981129, say: bond}
+  - in: {light: 1, turn: 90, atoms: 6}
+    out: {orbital: 4, product: 0.271566981129, say: bond}
+  - in: {light: 1, turn: -40, atoms: 6}
+    out: {orbital: 4, product: -0.17455989067, say: apart}

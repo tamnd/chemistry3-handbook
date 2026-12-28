@@ -17,7 +17,7 @@ Năm 1960, một nhóm ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ (National Bur
 :::
 
 ::: note {for=history}
-Với nhiều phân tử, một người cẩn thận phải quyết định vạch nào thuộc về điệu múa nào. Takehiko Shimanouchi đã gom những quyết định này lại, từng phân tử một, và ghi cho mỗi con số một dấu chỉ độ không chắc chắn [@shimanouchi1972]. Phần lớn các con số của chương này lấy từ các bảng của ông, ngày nay nằm trong WebBook [@nistvibtables2026].
+Với nhiều phân tử, một người cẩn thận phải quyết định vạch nào thuộc về điệu múa nào. Takehiko Shimanouchi đã gom những quyết định này lại, từng phân tử một, và ghi cho mỗi con số một dấu chỉ độ không đảm bảo [@shimanouchi1972]. Phần lớn các con số của chương này lấy từ các bảng của ông, ngày nay nằm trong WebBook [@nistvibtables2026].
 :::
 
 ## Các con số của chúng tôi

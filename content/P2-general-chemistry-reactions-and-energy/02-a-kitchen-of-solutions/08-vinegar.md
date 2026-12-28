@@ -20,7 +20,7 @@ The acid on its way. The flask makes the vinegar ten times thinner, and one fill
 - **Hazard:** phenolphthalein. Most companies that report it in the EU label the pure substance H350 (may cause cancer), H341 (suspected of causing genetic defects) and H361 (suspected of damaging fertility or the unborn child) [@pubchem2026]. Its pictogram is health hazard (GHS08). You use a few drops of a thin solution. Keep it off your skin, and do not taste it. The solution contains alcohol, which burns, so keep the bottle away from flames.
 - **Wear:** safety glasses or goggles the whole time, and the gloves that your laboratory names. Fill the burette below the height of your eyes, through a funnel.
 - **Use a pipette filler.** Nobody sucks at a pipette.
-- **In an eye:** rinse at once with plenty of water, take out contact lenses if that is easy, and get a doctor [@pubchem2026]. **On the skin:** take off wet clothes and rinse for at least 15 minutes [@pubchem2026].
+- **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026]. Then a doctor looks at the eye [@pubchem2026]. **On the skin:** take off wet clothes and rinse for at least 15 minutes [@pubchem2026].
 - **Throw away:** the laboratory collects the waste. Nothing with phenolphthalein goes down the sink.
 
 :::

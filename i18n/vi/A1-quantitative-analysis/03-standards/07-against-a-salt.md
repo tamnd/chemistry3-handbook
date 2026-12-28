@@ -1,7 +1,7 @@
 ---
 title: So với một loại muối
 source: content/A1-quantitative-analysis/03-standards/07-against-a-salt.md
-source_hash: 98bf07a7
+source_hash: a79cb9d0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 - **Mối nguy hiểm:** phenolphthalein. Phần lớn các công ty khai báo chất này ở EU ghi nhãn chất tinh khiết là H350 (có thể gây ung thư) [@pubchem2026]. Một phép chuẩn độ dùng vài giọt dung dịch loãng, và không để dung dịch ấy dính vào da. Cồn trong đó cháy được, nên phải để xa ngọn lửa.
 - **Muối:** một số nhà sản xuất potassium hydrogen phthalate cảnh báo về tổn thương mắt [@pubchem2026]. Không ai chạm vào nó bằng tay trần hay làm bụi của nó bay lên.
 - **Đồ bảo hộ:** đeo kính bảo hộ suốt thời gian đó, và dùng loại găng tay mà phòng thí nghiệm chỉ định.
-- **Vào mắt:** rửa ngay với thật nhiều nước, tháo kính áp tròng nếu tháo được dễ dàng, và tìm bác sĩ [@pubchem2026].
+- **Vào mắt:** rửa ngay bằng thật nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026]. Sau đó đi khám bác sĩ [@pubchem2026]. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Chất thải:** phòng thí nghiệm thu gom.
 
 :::
