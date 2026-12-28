@@ -1,7 +1,7 @@
 ---
 title: Cái bát trên bàn của bạn
 source: content/F2-laboratory-practice-and-safety/07-solids-from-liquids/07-the-bowl-on-your-table.md
-source_hash: 54e8742b
+source_hash: 286053fa
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Trước khi bắt đầu, hãy viết ra điều bạn đoán: trong 32,0 g, t�
 
 @fig:rsk-ramp-lab ở Chương 1 có tờ giấy bốn câu hỏi cho bài này. Hãy chép lại, và điền tên của các bạn, căn phòng của bạn và những lí do khiến bạn dừng lại.
 
-::: lab lab:cry-three-parts (Cái bát trên bàn của bạn) {kind=home kit=kitchen,pharmacy,measuring materials="water, sand 20 g, salt 10 g, paper-clips 6 pieces, magnet 1 piece, coffee-filter 1 piece, measuring-jug 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:cry-three-parts (Cái bát trên bàn của bạn) {kind=home kit=kitchen,pharmacy,measuring materials="water, sand 20 g, salt 10 g, paper-clips 6 pieces, magnet 1 piece, coffee-filter 1 piece, measuring-jug 1 piece, plastic-dish 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 Bạn tách hỗn hợp bằng nam châm, nước, giấy và không khí, và bạn cân lúc đầu rồi cân lúc cuối. Phần việc mất khoảng một giờ, sau đó ba phần khô dần trong vài ngày. @fig:cry-lab-steps vẽ các bước.
 

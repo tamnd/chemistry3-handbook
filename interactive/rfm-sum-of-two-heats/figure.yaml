@@ -1,0 +1,50 @@
+# T4, chapter 3. Oxygen in the gas: a part of the methane burns and pays for the rest. The still picture is figs/T4/t4-03-sum-of-two-heats.py.
+inputs:
+  - key: oxygen
+    label: {en: "Oxygen for one mole of methane", vi: "Oxygen cho một mol methane"}
+    unit: "mol"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.41
+readout:
+  - key: take
+    label: {en: "The reforming takes, kJ", vi: "Phản ứng reforming thu, kJ"}
+    digits: 0
+  - key: give
+    label: {en: "The burning gives, kJ", vi: "Phản ứng cháy tỏa, kJ"}
+    digits: 0
+  - key: sum
+    label: {en: "The sum, kJ", vi: "Tổng, kJ"}
+    digits: 0
+  - key: hydrogen
+    label: {en: "Hydrogen, mol, with all carbon monoxide shifted", vi: "Hydrogen, mol, khi toàn bộ carbon monoxide đã phản ứng với hơi nước"}
+    digits: 2
+say:
+  fire:
+    en: "The sum is positive. Heat must still come in from outside, through the wall of a tube."
+    vi: "Tổng là số dương. Nhiệt vẫn phải đi từ ngoài vào, qua thành ống."
+  even:
+    en: "The sum is about zero. No fire is needed outside."
+    vi: "Tổng gần bằng không. Không cần lửa ở bên ngoài."
+  over:
+    en: "The sum is negative. There is heat to spare: it warms the gas, and each more mole of oxygen costs two moles of hydrogen."
+    vi: "Tổng là số âm. Có nhiệt dư: nhiệt này làm nóng khí, và mỗi mol oxygen thêm vào làm mất hai mol hydrogen."
+# From a Python program with the heats at 25 °C. By hand: half of 0.41 burns, 0.205 x 802.3 = 164.5, and 0.795 x 206.1 = 163.9.
+checks:
+  - in: {oxygen: 0.41}
+    out: {take: 163.85745, give: -164.4797, sum: -0.62225, hydrogen: 3.18, say: even}
+  - in: {oxygen: 0}
+    out: {take: 206.11, give: 0, sum: 206.11, hydrogen: 4, say: fire}
+  - in: {oxygen: 0.2}
+    out: {take: 185.499, give: -80.234, sum: 105.265, hydrogen: 3.6, say: fire}
+  - in: {oxygen: 0.4}
+    out: {take: 164.888, give: -160.468, sum: 4.42, hydrogen: 3.2, say: even}
+  - in: {oxygen: 0.42}
+    out: {take: 162.8269, give: -168.4914, sum: -5.6645, hydrogen: 3.16, say: over}
+  - in: {oxygen: 0.6}
+    out: {take: 144.277, give: -240.702, sum: -96.425, hydrogen: 2.8, say: over}
+  - in: {oxygen: 0.85}
+    out: {take: 118.51325, give: -340.9945, sum: -222.48125, hydrogen: 2.3, say: over}
+  - in: {oxygen: 1}
+    out: {take: 103.055, give: -401.17, sum: -298.115, hydrogen: 2, say: over}

@@ -60,6 +60,6 @@ Các câu trả lời là: 5,0; 100, vì $10^{1{,}7}$ bằng 50; 2,1; một phâ
 Trong cốc có mười ion nickel, mỗi ion có sáu chỗ. Ammonia đi vào, cho đến khi mười ion giữ cả thảy ba mươi phân tử ammonia.
 
 - Trong mười ion nickel, bao nhiêu ion mang *đúng* ba phân tử: cả mười, chừng bốn, hay không ion nào?
-- Viết ra bao nhiêu ion mang không, một, hai, ba, bốn, năm và sáu phân tử. Các số phải cộng lại thành mười.
+- Viết ra bao nhiêu ion mang 0, 1, 2, 3, 4, 5 và 6 phân tử. Các số phải cộng lại thành mười.
 
 Giữ lấy bảy con số của bạn. Ở @sec:stb-ten-ions, chúng sẽ gặp những con số đo được.

@@ -1,0 +1,62 @@
+number,region,year,group,separates_laboratory_and_use,temporary_ban,not_allowed_now,technical_worries,safety_worries,no_enhancement_now,consent_is_difficult,asks_for_public_input,asks_for_broad_agreement
+1,Australia,2018,Australian Council of Learned Academies,+,0,0,+,+,0,0,+,0
+2,Canada,2018,"Centre of Genomics and Policy, McGill University and Génome Québec Innovation Centre",+,0,0,+,+,0,0,+,0
+3,Canada,2016,Canadian Institutes of Health Research,+,0,0,+,+,0,0,+,0
+4,Denmark,2016,Danish Council on Ethics,+,0,+,+,+,+,+,0,0
+5,France,2017,Alliance VITA,+,0,+,+,+,+,+,0,0
+6,France,2016,Académie Nationale de Médecine,+,0,+,+,+,0,0,+,0
+7,France,2016,Institut National de la Santé et de la Recherche Médicale,+,0,+,+,+,0,0,+,0
+8,Germany,2017,German Ethics Council,+,0,0,+,+,+,0,+,0
+9,Germany,2017,"Leopoldina, Nationale Akademie der Wissenschaften",+,0,+,0,+,+,0,0,0
+10,Germany,2015,Berlin-Brandenburg Academy of Sciences and Humanities,+,+,+,+,+,0,+,+,0
+11,Germany,2015,German Stem Cell Network,+,+,+,+,+,0,0,+,0
+12,Greece,2016,Hellenic National Bioethics Commission,+,0,+,+,+,0,0,+,0
+13,India,2017,India Council of Medical Research,+,0,+,+,+,0,0,+,0
+14,Japan,2017,Science Council of Japan,+,0,+,+,+,0,0,+,0
+15,Multinational,2018,European Society of Human Genetics & European Society of Human Reproduction and Embryology,+,0,+,+,+,0,0,+,0
+16,Multinational,2017,American Society of Human Genetics et al.,+,0,+,+,+,0,+,+,0
+17,Multinational,2017,Chneiweiss et al.,+,-,0,+,+,0,0,+,0
+18,Multinational,2017,Council of Europe,+,0,+,+,+,+,+,+,0
+19,Multinational,2017,European Academies Science Advisory Council,+,0,+,+,+,0,0,+,+
+20,Multinational,2017,European Society of Human Genetics,+,0,0,+,+,0,0,+,0
+21,Multinational,2017,Federation of European Academies of Medicine,+,-,+,+,+,+,0,+,0
+22,Multinational,2016,European Group on Ethics in Science and New Technologies,0,+,+,+,+,0,0,+,0
+23,Multinational,2016,"Federation of European Academies of Medicine, UK Academy of Medical Sciences, & French Academy of Medicine Workshop",+,0,0,+,+,0,0,+,0
+24,Multinational,2016,Latin America Workshop,+,-,0,+,+,0,0,+,+
+25,Multinational,2015,American Society of Gene & Cell Therapy and Japan Society of Gene Therapy,+,0,+,+,+,+,0,+,+
+26,Multinational,2015,European Society of Gene & Cell Therapy,0,+,+,0,+,0,0,0,0
+27,Multinational,2015,Hinxton Group,+,0,+,+,+,0,0,+,0
+28,Multinational,2015,Hinxton Steering Committee,+,0,0,+,+,0,0,+,0
+29,Multinational,2015,Intellia Therapeutics & CRISPR Therapeutics,+,0,+,+,+,0,0,+,0
+30,Multinational,2015,"International Bioethics Committee, United Nations Educational, Scientific and Cultural Organization",+,+,+,+,+,0,0,+,0
+31,Multinational,2015,International Institute of Advanced Studies,+,0,0,+,+,0,+,0,0
+32,Multinational,2015,International Society for Stem Cell Research,+,+,+,+,+,0,0,+,0
+33,Multinational,2015,International Summit on Human Genome Editing,+,0,+,+,+,0,0,+,+
+34,Netherlands,2017,Commission on Genetic Modification and Health Council of the Netherlands,+,0,-,+,+,+,0,+,0
+35,Netherlands,2016,Royal Netherlands Academy of Arts and Sciences,+,0,+,+,+,0,0,+,+
+36,New Zealand,2017,Royal Society of New Zealand,+,0,0,+,+,0,+,+,0
+37,Norway,2016,Norwegian Biotechnology Advisory Board,+,0,+,+,+,0,+,0,0
+38,Spain,2016,Bioethics and Law Observatory of the University of Barcelona,+,0,-,+,+,+,0,+,0
+39,United Kingdom,2017,Academy of Medical Sciences,+,0,-,+,+,0,0,+,0
+40,United Kingdom,2017,Genetic Alliance UK & Progress Educational Trust,+,0,0,+,+,+,0,+,0
+41,United Kingdom,2017,House of Commons Science and Technology Committee,+,0,0,+,+,0,+,+,0
+42,United Kingdom,2017,Royal Society,+,0,0,0,+,0,+,+,0
+43,United Kingdom,2016,Cambridge Public Policy SRI,+,0,0,+,+,0,+,+,0
+44,United Kingdom,2016,Muslim Council of Britain,+,+,+,0,0,+,0,+,0
+45,United Kingdom,2016,Nuffield Council,+,0,0,+,+,0,0,+,0
+46,United Kingdom,2015,UK Joint Statement,+,0,0,0,0,0,0,+,0
+47,United States,2017,Alliance for Regenerative Medicine,0,0,+,0,+,0,0,0,0
+48,United States,2017,American College of Medical Genetics and Genomics,+,0,+,+,+,0,0,+,0
+49,United States,2017,Biotechnology Innovation Organization,+,0,+,0,+,+,0,+,0
+50,United States,2017,Merck,+,0,+,+,+,0,0,0,0
+51,United States,2017,"National Academies of Sciences, Engineering, and Medicine",+,0,+,+,+,0,+,+,0
+52,United States,2016,California Institute for Regenerative Medicine,+,0,+,+,+,0,0,+,-
+53,United States,2016,National Society for Genetic Counselors,+,0,+,+,+,0,0,0,0
+54,United States,2015,American Society for Investigative Pathology,0,+,+,+,+,0,0,+,0
+55,United States,2015,Baltimore et al.,+,0,+,+,+,0,0,+,0
+56,United States,2015,Center for Genetics and Society,0,0,+,+,+,+,0,+,0
+57,United States,2015,Editas Medicine,0,0,0,0,0,0,0,+,0
+58,United States,2015,National Institutes of Health,+,0,+,0,+,0,+,0,0
+59,United States,2015,Nature Institute,+,0,+,+,+,0,0,0,0
+60,United States,2015,Society for Developmental Biology,+,+,+,+,+,+,0,0,0
+61,United States,2015,White House,+,0,+,0,0,+,0,0,0

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-13-story-of-a-current from figs/I2/i2-13-platinum.py, function current; fig:wrk-current -->
-<metadata id="m3-figure">{"name": "i2-13-story-of-a-current", "source": "figs/I2/i2-13-platinum.py", "function": "current", "labels": ["fig:wrk-current"], "sha256": "66b0791d08266ca9978782c88fa190184cb32f73b60e7cb3482cb86ca36da793", "kind": "story", "sidecar": "522b9e7ffdb56c45d7ed4bad2af0f280419140e0f8e7c8ba3b26e226a13ef9b2", "alt": "Two glasses with two wires each and bacteria below them in a circle. Left: the current is off, and there are twelve short rods, some of them in pairs. Right: the current is on, and there are three long threads."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-story-of-a-current", "source": "figs/I2/i2-13-platinum.py", "function": "current", "labels": ["fig:wrk-current"], "sha256": "66b0791d08266ca9978782c88fa190184cb32f73b60e7cb3482cb86ca36da793", "kind": "story", "sidecar": "baf5481baffc0a612bb241e0320838859f683380d3097576dbb906cfd8350996", "alt": "Two glasses with two wires each and bacteria below them in a circle. Left: the current is off, and there are twelve short rods, some of them in pairs. Right: the current is on, and there are three long threads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

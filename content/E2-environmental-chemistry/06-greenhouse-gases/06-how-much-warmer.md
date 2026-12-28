@@ -14,7 +14,7 @@ How much warmer does the earth get by one W/m², and by a doubling of the CO₂,
 A guess first. A doubling pushes with 3.7 W/m², and that is 1.5 percent of 240. So 1.5 percent of 255 K, about 4 degrees?
 
 The sum.
-$$ 4\sigma T^3 = 4 \times 5.67\times 10^{-8} \times 255^3 = 3.76\ \mathrm{W\,m^{-2}\,K^{-1}}. $$
+$$ 4\sigma T^3 = 4 \times \qty{5.67e-8}{} \times 255^3 = \qty{3.76}{}\ \mathrm{W\,m^{-2}\,K^{-1}}. $$
 So 1 W/m² gives $1/3.76 = 0.27$ K, and a doubling gives $3.71/3.76 = 1.0$ K.
 
 *What this means:* the guess forgot the fourth power. A little warmth sends out much light, and this makes the earth steady. One degree for a doubling is the answer of the bare physics. A full calculation, with the real air, gives 3.2 W/m² for each degree in place of 3.76 [@sherwood2020], and so 1.2 degrees.

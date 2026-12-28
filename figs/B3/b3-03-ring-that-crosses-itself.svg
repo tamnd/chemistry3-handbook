@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure b3-03-ring-that-crosses-itself from figs/B3/b3-03-ring-that-crosses-itself.py, function rings; fig:pkg-paper-rings -->
-<metadata id="m3-figure">{"name": "b3-03-ring-that-crosses-itself", "source": "figs/B3/b3-03-ring-that-crosses-itself.py", "function": "rings", "labels": ["fig:pkg-paper-rings"], "sha256": "e31383420ef38ff29236e603c7d7905bf8fe703e20fec0b4cc7d4ae6acf84c29", "kind": "drawing", "alt": "Three rings of paper with one red and one blue edge. The first stands like a round fence. The second lies as an eight and passes over itself once. The third lies as a chain of three loops and passes over itself twice."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-ring-that-crosses-itself", "source": "figs/B3/b3-03-ring-that-crosses-itself.py", "function": "rings", "labels": ["fig:pkg-paper-rings"], "sha256": "ccae43faf887de838b3772153221a8bcb882ea739ac8fb04e1297d58661ce63c", "kind": "drawing", "alt": "Three rings of paper with one red and one blue edge. The first stands like a round fence. The second lies as an eight and passes over itself once. The third lies as a chain of three loops and passes over itself twice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-12-summary-pcr from figs/B3/b3-12-summary-pcr.py, function summary; fig:pcr-summary -->
-<metadata id="m3-figure">{"name": "b3-12-summary-pcr", "source": "figs/B3/b3-12-summary-pcr.py", "function": "summary", "labels": ["fig:pcr-summary"], "sha256": "345717134869cb7b19fbda7d1807332cccf32a4554544dc1c485170c4e18f3b9", "kind": "drawing", "alt": "A chain of four boxes: two primers say which text, a copy with two set ends from cycle three on, growth by one plus the yield, and a curve that crosses a line. From the curve two arrows go on. One goes to a sentence: a text was in the glass. The other goes through the yield and a ladder to an amount."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-summary-pcr", "source": "figs/B3/b3-12-summary-pcr.py", "function": "summary", "labels": ["fig:pcr-summary"], "sha256": "a978ebc7b5c91058c9778b13ed5ca7c62a4d5924181183b900e7c505d0782058", "kind": "drawing", "alt": "A chain of four boxes: two primers say which text, a copy with two set ends from cycle three on, growth by one plus the yield, and a curve that crosses a line. From the curve two arrows go on. One goes to a sentence: a text was in the glass. The other goes through the yield and a ladder to an amount."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

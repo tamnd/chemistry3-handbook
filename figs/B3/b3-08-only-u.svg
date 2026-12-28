@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure b3-08-only-u from figs/B3/b3-08-only-u.py, function only_u; fig:cdn-only-u -->
-<metadata id="m3-figure">{"name": "b3-08-only-u", "source": "figs/B3/b3-08-only-u.py", "function": "only_u", "labels": ["fig:cdn-only-u"], "sha256": "7fdfb20de0f24a114901f8e9f47c9deab0a070b463623a95ab56d55d31c71b60", "kind": "drawing", "alt": "A message of the letter U only goes into a machine, and a chain of six equal beads comes out, all phenylalanine. At the right two bars show the counts of the label in the protein: 70 without the message, too low to see, and 38,000 with it."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-only-u", "source": "figs/B3/b3-08-only-u.py", "function": "only_u", "labels": ["fig:cdn-only-u"], "sha256": "ca55618e441505ac66620f55b4b12f31691354aec50da9a1091f3c35fd3f10a6", "kind": "drawing", "alt": "A message of the letter U only goes into a machine, and a chain of six equal beads comes out, all phenylalanine. At the right two bars show the counts of the label in the protein: 70 without the message, too low to see, and 38,000 with it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

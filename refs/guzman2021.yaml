@@ -1,0 +1,14 @@
+key: guzman2021
+type: article
+authors: ["Noemí M. Guzmán", "Belén Esquerra-Ruvira", "Francisco J. M. Mojica"]
+title: "Digging into the lesser-known aspects of CRISPR biology"
+journal: "International Microbiology"
+volume: "24"
+issue: "4"
+year: 2021
+pages: "473-498"
+doi: 10.1007/s10123-021-00208-7
+open: true
+note: "Read in parts: the three stages, the fixed letters and the end at which new pieces go in."
+uses:
+  B3/14: "The three stages, the fixed letters, and why the list is not cut."

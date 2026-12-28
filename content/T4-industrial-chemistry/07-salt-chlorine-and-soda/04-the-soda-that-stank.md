@@ -9,7 +9,7 @@ Let us go back to a time without cells. In the eighteenth century glass, soap an
 There is sodium in the sea, more than anybody can use. It only has the wrong partner. In 1783 the king of France and his academy offered 2400 livres to whoever made soda from sea salt. In 1791 the doctor Nicolas Leblanc had a way and a patent. His works near Paris made 320 tonnes a year. Then came the revolution, the works was taken from him, and he never got the prize [@wikipedialeblanc2026].
 
 ::: definition def:brn-leblanc (Leblanc process) {lean="none: a definition"}
-The **Leblanc process** made soda ash from salt, sulfuric acid, coal and limestone. For each soda ash it left hydrogen chloride and calcium sulfide.
+The **Leblanc process** made soda ash from salt, sulfuric acid, coal and limestone. With the soda ash it left hydrogen chloride and calcium sulfide.
 :::
 
 His way needs two reactions, and here we want only their balance:
@@ -24,7 +24,7 @@ Follow the partners. Sodium leaves chloride and takes sulfate. Then it leaves su
 What goes in and what comes out for one tonne of soda ash, by the equations. The width of each band is its mass. Computed. The two dark bands on the right had no buyer.
 :::
 
-One sentence on each of the two things that nobody wanted. Hydrogen chloride is a gas that burns eyes, skin and lungs, and with water it is hydrochloric acid [@njhydrogenchloride2016]. Calcium sulfide is a black, stinking mass, and in rain it slowly gives off a gas that smells of rotten eggs.
+One sentence on each of the two things that nobody wanted. Hydrogen chloride is a gas that burns eyes, skin and lungs, and with water it is hydrochloric acid [@njhydrogenchloride2016]. Calcium sulfide is a black, stinking mass, and in rain it slowly gives off hydrogen sulfide. This gas smells of rotten eggs and is a strong poison: it can stop the breathing, and the nose soon tires of its smell [@nioshh2s]. Chapter 6 has met it in @exr:cnt-battery-acid.
 
 ::: example ex:brn-two-sodas (Two ways, two heaps)
 How much waste does one tonne of soda ash leave? Do it for Leblanc now, and for the way of the next section at the same time. That one has the sum $\ce{2NaCl + CaCO3 -> Na2CO3 + CaCl2}$.
@@ -52,7 +52,7 @@ The cure was not hard. Hydrogen chloride dissolves in water like few other gases
 
 The end of the story is worth more than its beginning. First the works let the acid run from the tower into the next river, and there it killed the fish. Out of the air is not out of the world. Later people learned to make chlorine from the acid and sold it for bleaching. The waste became the product that paid, and it held the old process alive for some years after a better one had come [@wikipedialeblanc2026].
 
-And the black heaps? Rain and air changed them slowly into limestone. A few are left in the north of England, and on some of them orchids grow that love lime. One is a nature reserve today. That took a hundred years.
+And the black heaps? Rain and air changed them slowly into limestone. A few are left in the north of England, and on some of them orchids grow that love lime. Three of them are nature reserves today. That took a hundred years.
 
 ::: check chk:brn-what-was-new (What was new in 1863?)
 1. The act did not say *how* a works must hold the acid back. It named only the share. What is good about this?

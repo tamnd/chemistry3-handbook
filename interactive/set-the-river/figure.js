@@ -37,7 +37,7 @@ chbFigure("set-the-river", (function () {
       for (k = 0; k <= 200; k += 1) d += (k ? "L" : "M") + t.f2(px(k / 20)) + " " + t.f2(py(Math.max(m.full - lack(r, k / 20), 0)));
       out += '<path fill="none" stroke-width="2.4" ' + ink("stroke", RED) + ' d="' + d + '"/>';
       out += line("", px(m.day), Y0, px(m.day), py(m.oxygen), ' stroke-width="1" ' + ink("stroke", BROWN)) + '<circle r="5" ' + ink("fill", RED) + ' cx="' + t.f2(px(m.day)) + '" cy="' + t.f2(py(m.oxygen)) + '"/>';
-      return out + text("num", X0, 18, vi ? "oxy, mg/L" : "oxygen, mg/L", "start") + text("num", X1, 242, vi ? "số ngày sau ống xả" : "days after the pipe", "end");
+      return out + text("num", X0, 18, vi ? "oxygen, mg/L" : "oxygen, mg/L", "start") + text("num", X1, 242, vi ? "số ngày sau đường ống" : "days after the pipe", "end");
     },
   };
 })());

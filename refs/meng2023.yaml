@@ -1,0 +1,15 @@
+key: meng2023
+type: article
+authors: [Fanran Meng, Andreas Wagner, Alexandre B. Kremer, Daisuke Kanazawa, Jane J. Leung, Peter Goult, Min Guan, Sophie Herrmann, Eveline Speelman, Pim Sauter, Shajeeshan Lingeswaran, Martin M. Stuchtey, Katja Hansen, Eric Masanet, André C. Serrenho, Naoko Ishii, Yasunori Kikuchi, Jonathan M. Cullen]
+title: "Planet-compatible pathways for transitioning the chemical industry"
+journal: Proceedings of the National Academy of Sciences
+volume: 120
+number: 8
+year: 2023
+pages: e2218294120
+doi: 10.1073/pnas.2218294120
+accessed: 2026-12-28
+open: true
+note: "An open paper (CC BY 4.0), read through Europe PMC. It gives the tonnes of the primary chemicals of the world for 2020 and what they are used for. It gives sums and shares; we computed the tonnes of single substances from them."
+uses:
+  T4/02: "The tonnes of the seven carriers in 2020 and the shares of their uses."

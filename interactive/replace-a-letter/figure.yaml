@@ -30,7 +30,7 @@ say:
     vi: "Hai chữ H: đây là nước."
   alcohol:
     en: "One H is left, and the other piece has only carbon and hydrogen: an alcohol."
-    vi: "Còn lại một chữ H, và mảnh kia chỉ có carbon và hydrogen: một alcohol."
+    vi: "Còn lại một chữ H, và mảnh kia chỉ có carbon và hydrogen: một loại rượu."
   acid:
     en: "One H is left, and the other piece has an oxygen of its own: an acid."
     vi: "Còn lại một chữ H, và mảnh kia có oxygen của riêng nó: một acid."
@@ -42,7 +42,7 @@ say:
     vi: "Không còn chữ H nào, và một trong hai mảnh có oxygen của riêng nó: một ester."
   anhydride:
     en: "No H is left, and both pieces have an oxygen of their own: an acid anhydride."
-    vi: "Không còn chữ H nào, và cả hai mảnh đều có oxygen của riêng chúng: một anhydride acid."
+    vi: "Không còn chữ H nào, và cả hai mảnh đều có oxygen của riêng chúng: một acid anhydride."
 checks:
   - in: {up: 1, down: 1}
     out: {letters: 0, carbon: 0, hydrogen: 2, say: water}

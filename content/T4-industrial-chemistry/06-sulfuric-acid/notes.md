@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-The curve of equilibrium was computed from the enthalpies and entropies of the three gases at 25 °C, with heat capacities that change with the temperature. With heat capacities the reaction turns at 756 °C, and with only the values at 25 °C it turns at 779 °C. We take the gases as ideal. The staircase uses one heat capacity, 33 J/(mol K), for all temperatures and all mixtures, and every bed goes up to the curve. A real bed stops before it.
+The curve of equilibrium was computed from the enthalpies and entropies of the three gases at 25 °C, with the heat capacities that they have at 25 °C. So computed, the reaction turns at 756 °C, and without heat capacities it turns at 779 °C. In truth the heat capacities grow with the temperature. We made the sum once more with the values of NIST that do so. The share of sulfur trioxide is then 0.1 of a percentage point higher at 400 °C, 1 at 500 °C, 3 at 600 °C and 5 at 700 °C, and the reaction turns at 779 °C again. The steps of the staircase move a little, and its shape stays. We take the gases as ideal. The staircase uses one heat capacity, 33 J/(mol K), for all temperatures and all mixtures, and every bed goes up to the curve. A real bed stops before it.
 
 The gas from the fire has 10 percent of dioxide and 11 percent of oxygen. Real plants choose other numbers near these. The curve for the speed of the catalyst uses a barrier of 90 kJ/mol, and this number is invented. The heat of @sec:cnt-all-that-heat is for a gas that goes to the absorber at 200 °C and for an acid that is cooled from 100 to 70 °C. We say that a turbine turns a quarter of the heat into power, which is a round number. The streams for the town, the metal works with its changing gas and all prices are invented.
 

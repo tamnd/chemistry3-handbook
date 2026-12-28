@@ -106,8 +106,8 @@ Có người viết một chữ lên mỗi dải trong ba dải của cùng mộ
 | Lọ | Chứa | Sau một ngày |
 | --- | --- | --- |
 | A | không khí | đen |
-| B | nitrogen, không có oxygen | nhạt |
-| C | nitrogen một ngày, rồi không khí | nhạt, rồi hôm sau thì đen |
+| B | khí nitơ, không có oxygen | nhạt |
+| C | khí nitơ một ngày, rồi không khí | nhạt, rồi hôm sau thì đen |
 
 1. Lọ B loại được ý nào trong các ý này: "nét chữ sẫm lại vì khô đi", "sẫm lại vì sắt mất một electron cho không khí", "sẫm lại vì phối tử đến với sắt chậm"?
 2. Lọ C thêm được điều gì?

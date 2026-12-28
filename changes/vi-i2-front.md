@@ -1,0 +1,2 @@
+- Added: The front pages and the back pages of I2 in Vietnamese, with their six figures. The whole volume is now in Vietnamese.
+- Added: Four Vietnamese words in the list of words of I2: ionic strength, aquation, extractant and the theorem of Jahn and Teller.
