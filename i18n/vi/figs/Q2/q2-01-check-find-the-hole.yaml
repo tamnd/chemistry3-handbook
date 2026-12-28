@@ -1,6 +1,6 @@
 "A filled form. Question: is propane harder to turn about a C-C bond than ethane? Difference: top minus valley of propane, and top minus valley of ethane. Model: one molecule in empty space, 0 kelvin, nuclei at rest. Method: B3LYP-D4 with cc-pVTZ for all four runs. Test: ethane, because its barrier has been measured. End: if ethane misses by more than 1 kilojoule per mole, I stop; files in the folder propane-turn.": "Một mẫu đã điền. Câu hỏi: xoay quanh một liên kết C-C của propane có khó hơn của ethane không? Hiệu số: đỉnh trừ thung lũng của propane, và đỉnh trừ thung lũng của ethane. Mô hình: một phân tử trong khoảng không, 0 kelvin, hạt nhân đứng yên. Phương pháp: B3LYP-D4 với cc-pVTZ cho cả bốn lần chạy. Phép thử: ethane, vì hàng rào của nó đã được đo. Kết thúc: nếu ethane lệch hơn 1 kilôjun trên mol thì tôi dừng; tệp nằm trong thư mục propane-turn."
 "Question": "Câu hỏi"
-"Is propane harder to turn about a C–C bond than ethane?": "Xoay quanh liên kết C–C của propane có khó hơn ethane?"
+"Is propane harder to turn about a C\u2013C bond than ethane?": "Xoay quanh liên kết C-C của propane có khó hơn ethane?"
 "Difference": "Hiệu số"
 "top minus valley of propane, and top minus valley of ethane": "đỉnh trừ thung lũng của propane, và của ethane"
 "Model": "Mô hình"
