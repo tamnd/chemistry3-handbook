@@ -7,7 +7,7 @@ You cannot see one layer of molecules. No ruler can reach it, and no light micro
 ## A sum with two numbers {#sec:lyr-a-sum-with-two-numbers}
 
 ::: figure fig:lyr-look-here-first {fig=p8-04-look-here-first width=0.9}
-The same oil two times. In the drop almost all molecules are inside. In the film each molecule is at the edge. The volume is the same, so a larger area means a smaller height.
+The same oil two times. In this small drop half of the molecules are inside, and in a real drop almost all of them are. In the film each molecule is at the edge. The volume is the same, so a larger area means a smaller height.
 :::
 
 Oil has a volume, and spreading does not change it. A film with the area $A$ and the height $h$ holds the volume $V=Ah$. So

@@ -24,20 +24,20 @@ Two people take about 45 minutes. One touches the water. The other looks, measur
 
 Read this first. The liquid irritates the eyes, and water with this liquid makes a floor slippery.
 
-- **Who:** an adult takes part and carries the tray. No child under six and no pet is in the room, because an open tray of water is a danger for a small child, and the liquid makes both sick.
+- **Who:** an adult takes part and carries the tray, level and with both hands. No child under six and no pet is in the room, because an open tray of water is a danger for a small child, and the liquid makes both sick.
 - **Eyes:** everybody at the table wears safety glasses from the first pouring to the last wipe of the table, because a drop can jump into an eye. Nobody bends down over the tray.
 - **No breath and no foam:** nobody blows at the boat or at the water, and nobody uses a straw or a spray, because the drops then fly into a face. Nobody stirs up a foam.
 - **The liquid:** only washing-up liquid for washing by hand, never tablets, powder or capsules for a machine, because those can burn the skin and the eyes. Its bottle has no word of bleach or chlorine and no sign for corrosion. It meets water and paper here and nothing else: no other cleaner, no bleach and no vinegar stands on the table or in the sink, because mixed cleaners can give off dangerous fumes. Leave the lab out if your skin is broken or reacts to it. Wash your hands afterwards.
 - **The floor:** a towel lies under the tray. Wipe up drops at once, because this liquid makes a floor slippery. Keep a phone and all cables away from the water.
 - **Drink:** write "lab, do not drink" on the cup before the liquid goes in. Nobody tastes anything.
-- **Throw away:** empty the tray into the sink as soon as the last run is over, and let much water run after it. The boats go into the bin. The cup never holds food or drink again. Wash the tray and keep it with the lab things, because it does not go back to food.
-- **If something goes wrong:** liquid in an eye: rinse at once with water that runs gently, and call the poison centre. Swallowed: rinse the mouth, take small sips of water, and call the poison centre [@poisoncontroldishsoap2026]. Do not make the person vomit. When somebody chokes, collapses, cannot breathe, has a seizure or cannot be awakened, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______
+- **Throw away:** empty the tray into the sink as soon as the last run is over, and let much water run after it. The boats and the strips go into the bin. The cup never holds food or drink again. Wash the tray and keep it with the lab things, because it does not go back to food.
+- **If something goes wrong:** liquid in an eye: rinse at once with water that runs gently, and the other person calls the poison centre meanwhile. Swallowed: rinse the mouth, take small sips of water, and call the poison centre [@poisoncontroldishsoap2026]. Do not make the person vomit. When somebody chokes, collapses, cannot breathe, has a seizure or cannot be awakened, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______
 
 :::
 
-**On the table.** A flat tray with an edge, at least 30 cm long, of plastic or metal and not of glass. A litre of tap water for each filling. A plastic cup with a few drops of washing-up liquid. Paper, scissors with blunt ends, a ruler, a pencil and a clock. A towel under the tray.
+**On the table.** A flat tray with an edge at least 3 cm high, because a litre stands about 1.7 cm deep in it. It is at least 30 cm long, of plastic or metal and not of glass. A litre of tap water for each filling. A plastic cup with a few drops of washing-up liquid. Paper, scissors with blunt ends, a ruler, a pencil and a clock. A towel under the tray.
 
-1. The adult cuts five boats from writing paper, 3 cm wide and 5 cm long, with a point in front and a small notch in the middle of the stern. Cut also ten strips of paper, 1 cm wide.
+1. The adult cuts five boats from writing paper, 3 cm wide and 5 cm long, with a point in front and a small notch in the middle of the stern. The adult also cuts ten strips of paper, 1 cm wide.
 2. Rinse the tray with much water, wipe it with clean paper, and rinse it again. An old trace of fat or soap spoils the run.
 3. Put the tray on the towel, and pour one litre of water into it. Wait until the water is at rest.
 4. Lay a boat on the water, close to one short side, with its point to the other side. Mark the place of the stern with a pencil on a sheet of paper beside the tray.
