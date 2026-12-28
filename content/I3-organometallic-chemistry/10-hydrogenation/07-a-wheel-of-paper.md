@@ -11,7 +11,7 @@ title: A Wheel of Paper
 You need paper, scissors and a pencil. We think that it takes 40 minutes. No substance of this chapter is used.
 
 ::: figure fig:hyg-paper {fig=i3-10-wheel-of-paper width=1}
-The two circles, the sheet with three pockets, and the dots. Copy it by hand. The upper circle has one window, a quarter of the circle.
+The two circles, the sheet with three pockets, and the twenty squares. Copy it by hand. The upper circle has one window, a quarter of the circle.
 :::
 
 ::: lab lab:hyg-wheel-of-paper (A wheel with a window) {kind=home kit=kitchen,models adult=true materials="paper 4 pieces, scissors 1 piece"}

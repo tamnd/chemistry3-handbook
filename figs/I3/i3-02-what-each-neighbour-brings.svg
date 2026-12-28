@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.66pt" height="194.47pt" viewBox="0 0 376.66 194.47">
 <!-- figure i3-02-what-each-neighbour-brings from figs/I3/i3-02-neutral.py, function tiles; fig:ctn-tiles -->
-<metadata id="m3-figure">{"name": "i3-02-what-each-neighbour-brings", "source": "figs/I3/i3-02-neutral.py", "function": "tiles", "labels": ["fig:ctn-tiles"], "sha256": "1317ad6160fcaf708129914e2b1aacf09f88de84a9d67f94e3eb1fa1fe9a472e", "kind": "structure", "alt": "Tiles with neighbours and filled dots. One dot: hydrogen, chlorine, methyl. Two dots: carbon monoxide, phosphine, amine, water, ethene. Three: allyl. Five: the ring Cp. Six: benzene."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-what-each-neighbour-brings", "source": "figs/I3/i3-02-neutral.py", "function": "tiles", "labels": ["fig:ctn-tiles"], "sha256": "bb3182cb9661aa25fa727d39c6163fb2fa72657e8d1c69b8aee77381eb09945f", "kind": "structure", "alt": "Tiles with neighbours and filled dots. One dot: hydrogen, chlorine, methyl. Two dots: carbon monoxide, phosphine, amine, water, ethene. Three: allyl. Five: the ring Cp. Six: benzene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
