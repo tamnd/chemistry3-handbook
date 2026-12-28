@@ -62,7 +62,7 @@ Bây giờ đến những căn phòng khác. Mọi quả bóng có bán kính $r
 - *(a)* Chứng tỏ rằng vị khách lớn nhất giữa ba quả bóng trong một mặt phẳng có bán kính $0{,}155\,r$.
 - *(b)* Chứng tỏ rằng giữa một khối lập phương gồm tám quả bóng có chỗ cho $0{,}732\,r$.
 - *(c)* Sáu quả bóng cũng có thể đứng thành một hình lăng trụ: ba quả làm thành tam giác và ba quả *ngay* trên chúng. Bây giờ vị khách to bao nhiêu?
-- *(d)* So câu *(c)* với hình bát diện. Cả hai vị khách đều có sáu hàng xóm. Vì sao phần lớn thời gian người ta gặp các ion ở trong hình bát diện?
+- *(d)* So câu *(c)* với hình bát diện. Cả hai vị khách đều có sáu hàng xóm. Vì sao người ta thường gặp các ion ở trong hình bát diện hơn?
 :::
 
 ::: exercise exr:hol-zinc-telluride {level=2 kind=computation}
