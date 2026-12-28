@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="191.07pt" viewBox="0 0 378.1 191.07">
 <!-- figure i3-07-answer-rate-table from figs/I3/i3-07-problems.py, function answer; fig:oxa-pressures-answer -->
-<metadata id="m3-figure">{"name": "i3-07-answer-rate-table", "source": "figs/I3/i3-07-problems.py", "function": "answer", "labels": ["fig:oxa-pressures-answer"], "sha256": "53b9fa0b5506a5540cfe3b37a7728282844f6d8fed2e864c5a5615babd73fb9c", "kind": "graph", "alt": "The four points with two lines. One goes through zero and has the slope 0.76. The other fits the points without this demand, has the slope 0.96 and meets the axis at one bar."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-answer-rate-table", "source": "figs/I3/i3-07-problems.py", "function": "answer", "labels": ["fig:oxa-pressures-answer"], "sha256": "242d38a8a32faeb32759008e92b7e94f7e3464fc37fc37b24fc0335fd7b20be4", "kind": "graph", "alt": "The four points with two lines. One goes through zero and has the slope 0.76. The other fits the points without this demand, has the slope 0.96 and meets the axis at one bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

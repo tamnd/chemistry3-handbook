@@ -61,7 +61,7 @@ Methane có tám electron ở các mức $\mathrm{a_1}$ và $\mathrm{t_2}$ (@sec
 
 (a) Bây giờ bao nhiêu chỗ của $\mathrm t_2$ có electron? Định lí có nói gì về một hình tứ diện đều không?
 
-(b) Ba thành viên của $\mathrm t_2$ đi vào nhau như $x$, $y$ và $z$. Vậy tích của hai thành viên cư xử như $x^2$, $y^2$, $z^2$, $xy$, $xz$ và $yz$. Hãy tìm đặc biểu của sáu hàm này cho một phép của mỗi loại.
+(b) Các phép đổi ba thành viên của $\mathrm t_2$ cho nhau như đổi $x$, $y$ và $z$. Vậy tích của hai thành viên cư xử như $x^2$, $y^2$, $z^2$, $xy$, $xz$ và $yz$. Hãy tìm đặc biểu của sáu hàm này cho một phép của mỗi loại.
 
 (c) Hãy tách dãy số ra. Những hình mẫu nào có thể cho một độ dốc? Methane có dao động thuộc các loại ấy không?
 

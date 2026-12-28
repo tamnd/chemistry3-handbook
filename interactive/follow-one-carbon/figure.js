@@ -3,7 +3,7 @@ chbFigure("follow-one-carbon", (function () {
   var W = 460, H = 420, RED = "#BE123C", INK = "#374151", CX = 300, CY = 310, R = 66;
   var WORDS = {
     en: ["glucose", "pyruvate", "acetyl", "citrate", "ketoglutarate", "the four", "door", "round"],
-    vi: ["glucose", "pyruvat", "acetyl", "citrat", "ketoglutarat", "phân tử 4 C", "cửa", "vòng"]
+    vi: ["glucose", "pyruvate", "acetyl", "citrate", "ketoglutarate", "phân tử 4 C", "cửa", "lượt"]
   };
   function sum(a) { return a.reduce(function (x, y) { return x + y; }, 0); }
   /* Shares of the mark on the carbon atoms, in the order of the chain. The four is [1, 2, 3, 4] of oxaloacetate; the two is [CH3, CO]. */

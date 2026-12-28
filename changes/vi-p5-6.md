@@ -1,0 +1,1 @@
+- Added: Chapter 6 of P5, "Many Atoms, Many Dances", in Vietnamese ("Nhiều nguyên tử, nhiều điệu múa"), with its figures.

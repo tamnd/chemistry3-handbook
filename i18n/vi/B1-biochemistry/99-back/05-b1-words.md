@@ -13,7 +13,7 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và chỗ giải thích từ
 | Từ | Nghĩa của nó | Đọc ở | Tiếng Anh |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
 | phân tử sinh học | phân tử do sinh vật làm ra | @def:cel-biomolecule | biomolecule |
-| sự chật chội phân tử | điều xảy ra với một phân tử khi hàng xóm chiếm gần hết chỗ | @def:cel-crowding | crowding |
+| sự chật chội phân tử | điều xảy ra với một phân tử khi hàng xóm chiếm quá nhiều chỗ | @def:cel-crowding | crowding |
 | hiệu ứng kị nước | các bề mặt như dầu tụ lại trong nước, vì khi ấy ít mặt dầu gặp nước hơn | @def:wat-hydrophobic-effect | hydrophobic effect |
 
 ## Protein {#sec:b1-words-proteins}

@@ -1,0 +1,15 @@
+key: kirk2013
+type: article
+authors: [Timothy V. Kirk, Nicolas Szita]
+title: "Oxygen Transfer Characteristics of Miniaturized Bioreactor Systems"
+journal: Biotechnology and Bioengineering
+volume: 110
+number: 4
+year: 2013
+pages: "1005"
+doi: 10.1002/bit.24824
+accessed: 2026-12-28
+open: true
+note: "CC BY. Read in parts: the ways to measure the coefficient, the delay of the probe, and the ranges of the coefficient for vessels from shaken flasks to tanks for production. The measurements that the review collects were not opened."
+uses:
+  T6/12: "The ranges of the coefficient, the filling of water with air as a method, the slow probe, and the oxygen that yeast uses."

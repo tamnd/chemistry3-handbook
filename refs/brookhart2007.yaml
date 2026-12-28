@@ -1,0 +1,14 @@
+key: brookhart2007
+type: article
+authors: [Maurice Brookhart, Malcolm L. H. Green, Gerard Parkin]
+title: "Agostic interactions in transition metal compounds"
+journal: "Proceedings of the National Academy of Sciences of the United States of America"
+year: 2007
+volume: "104"
+number: "17"
+pages: "6908-6914"
+doi: "10.1073/pnas.0610747104"
+open: true
+note: "Read in part. Free to read, without an open licence."
+uses:
+  I3/12: "The hydrogen that leans on the metal: distances, angles, the coupling; the step with and without it; walking nickel and palladium."

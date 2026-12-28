@@ -35,7 +35,7 @@ Left: the molecule begins in the lowest state and ends one step higher. The ligh
 :::
 
 Light can only gain a step from a molecule that already has one. At room temperature nearly no molecule of nitrogen does. The share is
-$$ \mathrm{e}^{-hc\tilde\nu/kT} = \mathrm{e}^{-2330/207} = 1.3\cdot10^{-5}. $$
+$$ \mathrm{e}^{-hc\tilde\nu/kT} = \mathrm{e}^{-2330/207} = \qty{1.3}{}\cdot10^{-5}. $$
 So behind each photon on the gain side there are tens of thousands on the loss side. After two days Rasetti's plate had just enough light for the loss side.
 
 For small steps it is different. The turning steps of a gas are smaller than $kT/hc$, and then both sides are strong. You see this in the next section.
@@ -65,9 +65,9 @@ A lamp of 488 nm shines on a sample at 298 K. What is the ratio of the two sides
 A guess first. Compare both steps with 207 cm⁻¹, the heat of the room. One is half of it, the other nearly seven times as large.
 
 The sum. The lamp has $10^7/488 = 20{,}492$ cm⁻¹, and $hc/k$ = 1.4388 cm K. For 100 cm⁻¹
-$$ \left(\frac{20{,}592}{20{,}392}\right)^4 \mathrm{e}^{-143.88/298} = 1.040 \cdot 0.617 = 0.64. $$
+$$ \left(\frac{\qty{20592}{}}{\qty{20392}{}}\right)^4 \mathrm{e}^{-\qty{143.88}{}/298} = \qty{1.040}{} \cdot \qty{0.617}{} = \qty{0.64}{}. $$
 For 1388 cm⁻¹
-$$ \left(\frac{21{,}880}{19{,}104}\right)^4 \mathrm{e}^{-1997/298} = 1.72 \cdot 0.00123 = 0.0021. $$
+$$ \left(\frac{\qty{21880}{}}{\qty{19104}{}}\right)^4 \mathrm{e}^{-1997/298} = \qty{1.72}{} \cdot \qty{0.00123}{} = \qty{0.0021}{}. $$
 
 *Look back.* For the small step the gain side is nearly as strong as the other. For the large one it is 500 times weaker. The bonus from the colour is not small there: 1.72. If you forget it, your temperature is wrong.
 :::

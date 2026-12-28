@@ -87,7 +87,7 @@ A longer tail is thinner in proportion, so it should make a more pointed cone. S
 | 12 | 0.350 | 1.67 | 0.63 | 56 |
 | 16 | 0.458 | 2.17 | 0.63 | 94 |
 
-*Look back.* The third column does not move. Each new CH₂ brings the same volume and the same length, so the quotient $v/l$ is the thickness of a chain, 0.21 nm², and a chain is as thick at the end as at the beginning. *The tail sets the size. The head sets the shape.*
+*Look back.* The column with the head area does not move. Each new CH₂ brings the same volume and the same length, so the quotient $v/l$ is the thickness of a chain, 0.21 nm², and a chain is as thick at the end as at the beginning. *The tail sets the size. The head sets the shape.*
 :::
 
 ::: figure fig:pck-chain-cancels {fig=p8-09-chain-cancels width=1}

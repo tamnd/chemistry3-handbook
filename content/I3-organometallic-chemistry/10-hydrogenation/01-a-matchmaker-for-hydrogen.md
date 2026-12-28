@@ -29,7 +29,7 @@ $$2.479 \times \ln\frac{6.2 \times 10^{12}}{3.2 \times 10^{-11}} = 2.479 \times 
 :::
 
 ::: figure fig:hyg-wall {fig=i3-10-wall-without-a-metal width=1}
-One hill without a metal and a path of several low hills with one. The shape is a sketch. The two heights are those of the example, and the left one is only a lower limit.
+One hill without a metal and a path of several low hills with one. The shape is a sketch. The two heights are those of the example, and the left one is only a lower limit. They are Gibbs energies, and the 136 kJ/mol on the way down are heat, so do not subtract one from the other.
 :::
 
 ## Why they do not meet {#sec:hyg-why-not}

@@ -74,7 +74,7 @@ reviewed_by: ""
 *(c)* Vòng xa rộng chỗ hơn. Tính trên những phần chỗ bằng nhau thì vòng gần có nhiều hơn: $2/1{,}22 = 1{,}6$ so với $5/5{,}4 = 0{,}9$. Một số đếm mà không chia thì không nói gì về việc các hạt làm.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:rdf-first-shell-table
 *(a)* $4\pi r^2\rho\,\mathrm{d}r$ tính ở giữa mỗi lớp: 1,13; 1,42; 1,73; 2,08 và 2,45.

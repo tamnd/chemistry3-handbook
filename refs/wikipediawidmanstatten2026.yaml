@@ -1,0 +1,11 @@
+key: wikipediawidmanstatten2026
+type: web
+title: "Widmanstätten pattern"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Widmanst%C3%A4tten_pattern
+accessed: 2026-12-28
+open: true
+note: "Long crystals of nickel and iron in some iron meteorites, which grew while the metal cooled over millions of years."
+uses:
+  M3/02: "Large crystals after slow cooling."

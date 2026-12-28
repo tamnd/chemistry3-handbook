@@ -31,6 +31,7 @@ uses:
   F7/12: "When a person chokes or has swallowed a thing, in the lab with beads on six straws."
   F7/13: "When a person chokes or has swallowed a thing, in the lab with ten wallpapers."
   F7/14: "The line about choking in the lab with clay and toothpicks."
+  M2/00: "What to do after a swallowed battery, on the kit page."
   M2/03: "No vomiting after salt was swallowed, and when to call the emergency number, in the lab with a cup of salt."
   M2/04: "Whom to call when a child has swallowed clay."
   O3/11: "An eye with paprika is rinsed for 15 to 20 minutes, and when to call the emergency number, in the lab with a drop of colour."
@@ -39,7 +40,9 @@ uses:
   P5/11: "What to do if a person chokes, on the page of the lab with small cards."
   P7/00: "When to call the emergency number at once, on the page with the kit and the rules."
   P8/02: "No vomiting after washing-up liquid, and when to call the emergency number, in the lab with films on a wire."
+  P8/04: "When to call the emergency number, in the lab with a boat of paper."
   P8/05: "No vomiting after something was swallowed, for the coins of the game."
+  P8/07: "No vomiting after quicklime was swallowed, and when to call the emergency number."
   P8/09: "When to call the emergency number, for the labs with paper cones and with washing-up liquid."
   S1/09: Nobody makes a child vomit after salt, in the lab with closed jars.
   S1/10: A child who chokes needs the emergency number at once, in the lab with clothes.
@@ -68,5 +71,4 @@ uses:
   T4/02: "When to call which number, in the lab with ten things."
   T4/11: "When to call which number, in the lab with blue paper."
   T4/13: "When to call which number, in the lab with two customers."
-  P8/04: "When to call the emergency number, in the lab with a boat of paper."
   T6/06: "A child who chokes needs the emergency number at once, in the lab with six cards."

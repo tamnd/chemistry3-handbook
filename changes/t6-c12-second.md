@@ -1,0 +1,1 @@
+- Fixed: T6 Chapter 12, table in Section 5: a tank with 9000 W/m³ takes up 2960 g of oxygen in an hour, not 2970.

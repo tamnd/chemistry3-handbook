@@ -70,7 +70,7 @@ Count the ways in @fig:oxa-six-ways. Two hydrogen atoms, two phosphines, one car
 - One has each hydrogen atom opposite a phosphine. Hydrogen would lead there if it came over the line of the two phosphines. But the big rings stand on this line like two bushes at a gate.
 - The last two have the phosphines side by side and the hydrogen atoms opposite two different neighbours, one of them a phosphine. From a square with the phosphines opposite each other no single step in a triangle goes there. An old neighbour would have to move as well.
 
-After many flashes of light the magnet did find one of these last two shapes, with a percent or two of the whole [@procacci2016]. Even there the two hydrogen atoms were *cis*. So "only one forms" is a sentence about the dark and about the first moments.
+After many flashes of light the magnet did find one of these last two shapes [@procacci2016]. Its signal had about 2 percent of the strength of the main one. That is a strength of signals and not a share of molecules, because parahydrogen makes some signals stronger than others. Even there the two hydrogen atoms were *cis*. The same paper names earlier work on the complex with chloride in place of iodide. There a little of a second *cis* shape was found without any light. So read "only one forms" as "one forms, and at most a little of another".
 
 ## The solvent hardly matters {#sec:oxa-solvent}
 

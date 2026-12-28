@@ -37,7 +37,7 @@ chbFigure("strength-of-the-coupling", (function () {
       [m.one, m.two].forEach(function (s, i) { out += '<circle cx="' + t.f2(X(v.t)) + '" cy="' + t.f2(138 + 80 * i - 0.32 * s) + '" r="4.5" style="fill:' + ink(i ? TURN : SHAKE) + '"/>'; });
       out += '<path class="axis" d="M60 256H440" style="fill:none"/>';
       [0, 3, 6, 9, 12].forEach(function (s) { out += '<line class="axis" x1="' + t.f2(X(s)) + '" x2="' + t.f2(X(s)) + '" y1="256" y2="260"/>' + text("num", X(s), 273, s); });
-      return out + text("lab", 250, 292, vi ? "số lần dao động của một quả cầu" : "swings of one ball by itself");
+      return out + text("lab", 250, 292, vi ? "số lượt đung đưa của một quả cầu" : "swings of one ball by itself");
     }
   };
 })());

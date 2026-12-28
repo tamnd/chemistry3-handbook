@@ -110,7 +110,7 @@ If you drew the signs of one partner all the other way round, you have drawn the
 
 2. 1 cm⁻¹ of 2000 is 0.05 percent in the band, so 0.1 percent in the stiffness.
 
-3. $143/1.2 = 119$. It is a rough number, from one complex.
+3. $143/1.2 = 119$. It is a rough number, from one complex. With the 114.2 pm of @sec:cbo-two-bonds the bond is longer by 1.4 pm, and you get about 100 for each pm. Two crystals of one substance differ by 0.2 pm, and here you see what that does.
 
 4. 0.3 pm is as much as $0.3 \times 119 = 36$ cm⁻¹. The spectrum sees 1. So it sees a change that is about 36 times smaller. But do not forget what each one tells: the crystal shows where the atoms are, and the band is one number for a whole pattern.
 :::

@@ -107,7 +107,7 @@ Các logarit là −1,83; −1,31; −0,87; −0,48 và −0,12, và các giá t
 Với styrene, nhiệt lớn gấp ba và sự tự do mất đi lớn gấp đôi. Chiếc vòng này đứng giữa hai chất, nhưng cả hai con số của nó đều nhỏ, như thường thấy ở một chiếc vòng. Cái trần chỉ nằm cao hơn điểm cuối bảy độ, nên bạn tin nó được.
 
 ::: figure fig:rop-answer-line {fig=m1-12-answer-line-of-a-ring width=1}
-Cho @exr:rop-line-of-a-ring. Đường thẳng qua năm điểm đặt ra, và chỗ nó gặp 1 mol/L.
+Cho @exr:rop-line-of-a-ring. Đường thẳng qua năm điểm do chúng tôi đặt ra, và chỗ nó gặp 1 mol/L.
 :::
 :::
 

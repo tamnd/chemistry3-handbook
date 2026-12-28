@@ -44,7 +44,7 @@ chbFigure("normal-modes-by-hand", (function () {
       });
       out += '<path class="axis" d="M196 226H446" style="fill:none"/>';
       [0, 100, 200, 300].forEach(function (f) { var x = 196 + 250 * f / SPAN; out += '<line class="axis" x1="' + t.f2(x) + '" x2="' + t.f2(x) + '" y1="226" y2="230"/>' + text("num", x, 242, f + (f === 300 ? " fs" : "")); });
-      [[vi ? "cùng nhịp, 3657" : "in step, 3657", m.step], [vi ? "ngược nhau, 3756" : "against each other, 3756", m.against], [vi ? "gập, 1595" : "bend, 1595", m.bend]].forEach(function (w, k) {
+      [[vi ? "cùng nhịp, 3657" : "in step, 3657", m.step], [vi ? "ngược nhau, 3756" : "against each other, 3756", m.against], [vi ? "uốn, 1595" : "bend, 1595", m.bend]].forEach(function (w, k) {
         var y = 254 + 24 * k;
         out += text("lab", 188, y + 13, w[0], "end") + '<rect x="196" y="' + y + '" width="250" height="16" style="fill:none;stroke:' + ink(GREY) + ';stroke-width:0.8"/><rect x="196" y="' + y + '" width="' + t.f2(2.5 * w[1]) + '" height="16" style="fill:' + ink(GREY) + ';fill-opacity:0.75"/>';
       });
