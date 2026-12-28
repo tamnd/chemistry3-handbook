@@ -25,7 +25,7 @@ The idea does harm where the early ones matter. A water works that trusts the me
 
 **Why it feels right.** It is true for a garden hose. The new water pushes the old one out in front of it.
 
-**What is wrong.** In a tank with a stirrer new water leaves as well. After one space time 37 percent of the old water is still there, and after three it is five percent (@ex:rtd-gone-after-one). To get to one percent you need 4.6 tanks of water. If you want to use less, let the tank run empty first, and then fill it.
+**What is wrong.** In a tank with a stirrer new water leaves as well. After one space time 37 percent of the old water is still there, and after three it is five percent (@ex:rtd-gone-after-one). To get to one percent you need 4.6 tanks of water. @lab:rtd-one-cup shows it in ten rounds. If you want to use less, let the tank run empty first, and then fill it.
 
 **A test.** You wash a cup with 250 mL of clear water, in five gulps of 50 mL, and a second cup by emptying it to the last tenth and filling it once. In which of them is more colour left?
 :::

@@ -22,7 +22,7 @@ The mean has not moved at all! What the fast ones save, the slow ones pay for. S
 The other fault is a place that the stream does not reach. Behind a pipe, under a plate, in a corner without a stirrer the water turns slowly round itself, or it lies under a layer of sand and does not move (@fig:rtd-dead-corner).
 
 ::: definition def:rtd-dead-zone (Dead zone)
-A dead zone of a vessel is a part of its volume that exchanges so little with the stream that in the time of the process it counts as lost. In a corner it is also called a dead corner.
+A **dead zone** of a vessel is a part of its volume that exchanges so little with the stream that in the time of the process it counts as lost. In a corner it is also called a dead corner.
 :::
 
 ::: figure fig:rtd-dead-corner {fig=t6-07-dead-corner width=1}

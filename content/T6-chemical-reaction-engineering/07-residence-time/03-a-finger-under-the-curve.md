@@ -101,7 +101,7 @@ A probe that shows a little salt in clear water adds a strip under the whole rec
 For the first question below. Two records of twenty minutes.
 :::
 
-::: check chk:mean-and-spread
+::: check chk:a-finger-under-the-curve
 1. Which record in @fig:rtd-check-is-it-all-there is complete? What would you do about the other one, and is its true mean longer or shorter than the mean of the record?
 2. A vessel of 12 L gets 4 L/min. A test gives a mean of 2.2 min, and all the salt came out. What do you think of, and what do you look at first?
 3. Somebody puts bricks into a tank. The pump stays as it is. What happens to the mean?

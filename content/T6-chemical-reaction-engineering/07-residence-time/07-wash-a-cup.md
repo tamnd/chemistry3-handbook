@@ -10,7 +10,7 @@ A tap that runs all the time is hard to measure, so we cut the stream into gulps
 
 **Guess first.** After how many rounds has the cup lost half of its colour? ______ And after how many is only an eighth left? ______
 
-::: lab lab:rtd-one-cup (How fast is a cup washed out?) {kind=home kit=kitchen,pharmacy adult=true materials="food-colour 1 mL, water, plastic-cup 6 pieces, measuring-jug 1 piece, tray 1 piece"}
+::: lab lab:rtd-one-cup (How fast is a cup washed out?) {kind=home kit=kitchen,pharmacy adult=true materials="food-colour 1 mL, water, plastic-cup 6 pieces, measuring-jug 1 piece, tray 1 piece, safety-glasses 2 pieces"}
 
 An adult mixes and pours, or stands beside you all the time. Plan half an hour. Read the safety box to its end first.
 
@@ -19,11 +19,11 @@ An adult mixes and pours, or stands beside you all the time. Plan half an hour. 
 - **Not for food or drink.** Write "LAB, do not drink" on each cup before you fill it. Coloured water looks like juice. Nobody drinks from a cup or the jug, and nobody eats at the table. The cups and the tray never go back to food.
 - **Small children and pets:** no child under six years and no pet is in the room until all is empty and put away. The bottle of colour stands where no small child can reach it.
 - **Allergy:** a person who does not tolerate food colours does not do this lab.
-- **Stains and splashes:** the colour stains cloth, skin and wood. Wear an old shirt, work on the tray, and pour slowly and low over the cup.
+- **Wear:** safety glasses, everybody at the table, because coloured water can splash. The colour stains cloth, skin and wood, so wear an old shirt, work on the tray, and pour slowly and low over the cup.
 - **The floor:** wipe up water at once, because a wet floor is slippery.
 - **The phone,** if you take photographs, stands on something firm beside the tray and not over the water.
 - **In an eye:** rinse at once with running water. Take contact lenses out after that, and rinse on for 15 to 20 minutes [@poisoncontrol2026]. Somebody calls the poison centre while you rinse.
-- **Afterwards:** empty all cups into the sink straight after the lab, with water after it. Wash the measuring jug with soap before food goes in again. Wash your hands with soap.
+- **Throw away:** all coloured water goes into the sink straight after the lab, with water after it. Broken cups and used tape go into the waste bin. Wash the measuring jug with soap before food goes in again. Wash your hands with soap.
 - **If something goes wrong,** call the poison centre of your country. If somebody collapses, has a seizure, cannot breathe or cannot be woken, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 :::
 
@@ -79,17 +79,18 @@ So the working cup is equal to *1/2* after the third round, to *1/4* after the s
 
 **Guess first.** All the colour starts in the first of three cups. In which round is the *third* cup at its darkest? ______ How dark is it then, compared with the first cup at the start? ______
 
-::: lab lab:rtd-three-cups (What do three cups in a row do?) {kind=home kit=kitchen,pharmacy adult=true materials="food-colour 1 mL, water, plastic-cup 8 pieces, measuring-jug 1 piece, tray 1 piece"}
+::: lab lab:rtd-three-cups (What do three cups in a row do?) {kind=home kit=kitchen,pharmacy adult=true materials="food-colour 1 mL, water, plastic-cup 8 pieces, measuring-jug 1 piece, tray 1 piece, safety-glasses 2 pieces"}
 
 An adult mixes and pours, or stands beside you all the time. Plan an hour.
 
 ::: safety
-- **All the rules of the first lab hold here too.** Read them once more: cold tap water and five drops of food colour, open cups, an old shirt, a tray, slow pouring, nobody who does not tolerate food colours.
+- **All the rules of the first lab hold here too.** Read them once more: cold tap water and five drops of food colour, open cups, an old shirt, a tray, slow pouring. A person who does not tolerate food colours does not do this lab.
+- **Wear:** safety glasses, everybody at the table, because coloured water can splash.
 - **Not for food or drink.** Write "LAB, do not drink" on each of the eight cups before you fill it. Nobody drinks from a cup or the jug, and nobody eats at the table. The cups and the tray never go back to food.
 - **Small children and pets:** no child under six years and no pet is in the room until all is empty and put away. Eight cups are more to watch than four, so nobody leaves them standing.
 - **The floor:** wipe up water at once, because a wet floor is slippery.
 - **In an eye:** rinse at once with running water for 15 to 20 minutes [@poisoncontrol2026]. Somebody calls the poison centre while you rinse.
-- **Afterwards:** empty all cups into the sink straight after the lab, with water after it. Wash the measuring jug with soap before food goes in again. Wash your hands with soap.
+- **Throw away:** all coloured water goes into the sink straight after the lab, with water after it. Broken cups and used tape go into the waste bin. Wash the measuring jug with soap before food goes in again. Wash your hands with soap.
 - **If something goes wrong,** call the poison centre of your country. If somebody collapses, has a seizure, cannot breathe or cannot be woken, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 :::
 

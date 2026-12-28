@@ -14,7 +14,7 @@ Three clocks for one vessel. The first needs two meters and no molecule. The sec
 
 *The clock of the pump.* It is the space time, $\tau = V/\dot V$. For the pool it is $300/50 = 6$ h. You can compute it before the first drop of water is in, and it says nothing about the way that the water takes.
 
-*The clock of one molecule.* It starts when the molecule comes in, and it stops when the molecule leaves. This is the **residence time** $t$ of the molecule. Each molecule has one, and no two need be the same.
+*The clock of one molecule.* It starts when the molecule comes in, and it stops when the molecule leaves. This is the *residence time* $t$ of the molecule. Each molecule has one, and no two need be the same.
 
 *The clock of the crowd.* Add up the residence times of many molecules, and divide by their number. This is the mean residence time $\bar t$.
 
@@ -51,7 +51,7 @@ So we need the whole crowd: which share of the molecules stays for how long. How
 For the first question below. Which clock does each sentence read: the one of the pump, of a molecule, or of the crowd?
 :::
 
-::: check chk:how-long
+::: check chk:three-clocks
 1. Give each sentence of @fig:rtd-check-which-clock its clock.
 2. A library lends out 400 books each day, and at each moment 8000 of its books are in the homes of readers. How long does a reader keep a book on average? Do you know now how long the fastest reader keeps one?
 3. The pump of a tank is set to half its flow. What happens to the clock of the pump? Does the molecule that came in one minute ago notice it?

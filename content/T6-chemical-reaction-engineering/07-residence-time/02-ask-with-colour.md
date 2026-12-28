@@ -9,7 +9,7 @@ Water does not answer. But you can send in a friend whom you will know again.
 ## One drop, or a new feed {#sec:rtd-pulse-and-step}
 
 ::: definition def:rtd-tracer-experiment (Tracer experiment) {lean="none: a definition"}
-In a **tracer experiment** something that can be measured goes into the inlet of a vessel at a known time, and its concentration in the outlet is measured from then on. The thing that is added is the **tracer**. It moves as the liquid moves, it does not react, and it does not stick to the wall.
+In a **tracer experiment** something that can be measured goes into the inlet of a vessel at a known time, and its concentration in the outlet is measured from then on. The thing that is added is the *tracer*. It moves as the liquid moves, it does not react, and it does not stick to the wall.
 :::
 
 A tracer can be a dye, a little salt or a gas that nothing touches. It takes the same way as the water in which it swims, so its time is the time of the water. There are two good ways to add it (@fig:rtd-pulse-and-step).
@@ -56,7 +56,7 @@ One pulse through three vessels with the same space time. The shaded part has le
 The area has a second use. In each minute 2 L leave, and a litre carries $c$ grams. So the salt that came out is the flow times the area:
 $$ m_\text{found} = \dot V\int_0^\infty c\,\mathrm{d}t = \qty{2}{L/min}\times\qty{40}{g.min/L} = \qty{80}{g} . $$ {#eq:rtd-found}
 
-Eighty grams went in, and eighty came out. This is the balance of the salt, and it is the first thing to look at after each test. A curve from which half of the salt is missing can look lovely. It is still the curve of something else: the salt sank to the floor, or the flow meter lied, or the record stopped too early. We shall meet such a curve that was really measured (@sec:rtd-sheffield).
+Eighty grams went in, and eighty came out. This is the balance of the salt, and it is the first thing to look at after each test. A curve from which half of the salt is missing can look lovely. It is still the curve of something else: the salt sank to the floor, or the flow meter lied, or the record stopped too early. We shall meet such a curve from a true test (@sec:rtd-sheffield).
 
 ::: pitfall pit:rtd-divide-by-what (Divide by the salt that came out, or by the salt that went in?)
 @eq:rtd-e divides by the area that you *measured*. So each $E(t)$ gets the area 1, also when half of the salt is lost. The division hides the loss. Compute @eq:rtd-found first, and write the share that was found beside the curve.
