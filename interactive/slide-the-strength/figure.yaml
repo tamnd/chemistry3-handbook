@@ -1,0 +1,43 @@
+# I3, chapter 14. The half-life of a bond at 37 °C when its strength is taken as the free energy of activation (Eyring), and the longest wave whose
+# photon has the energy of one bond. The still picture is figs/I3/i3-14-ways-to-break.py, i3-14-slide-the-strength.
+inputs:
+  - key: strength
+    label: {en: "Strength of the bond", vi: "Độ bền của liên kết"}
+    unit: kJ/mol
+    min: 40
+    max: 200
+    step: 1
+    start: 131
+readout:
+  - key: log
+    label: {en: "Power of ten of the half-life in seconds", vi: "Lũy thừa của mười của chu kì bán rã tính bằng giây"}
+    unit: ""
+    digits: 1
+  - key: wave
+    label: {en: "Longest wave of light with enough energy", vi: "Bước sóng dài nhất của ánh sáng có đủ năng lượng"}
+    unit: nm
+    digits: 0
+say:
+  blink:
+    en: "Half of the bonds are open within a second."
+    vi: "Trong vòng một giây, một nửa số liên kết đã đứt."
+  watch:
+    en: "Half of the bonds open within a day."
+    vi: "Trong vòng một ngày, một nửa số liên kết đứt."
+  keep:
+    en: "The bond keeps for days, years or centuries. A step of 20 kJ/mol makes the time about 2300 times longer."
+    vi: "Liên kết giữ được nhiều ngày, nhiều năm hay nhiều thế kỉ. Thêm 20 kJ/mol thì thời gian dài hơn khoảng 2300 lần."
+  stone:
+    en: "By heat of 37 °C this bond practically never opens. A photon of visible light can still have enough energy."
+    vi: "Ở 37 °C, liên kết này thực tế không bao giờ đứt vì nhiệt. Một photon của ánh sáng nhìn thấy vẫn có thể đủ năng lượng."
+checks:
+  - in: {strength: 67}
+    out: {log: -1.68583168461, wave: 1785.47112894, say: blink}
+  - in: {strength: 90}
+    out: {log: 2.18769165182, wave: 1329.18406265, say: watch}
+  - in: {strength: 131}
+    out: {log: 9.09266803416, wave: 913.179890372, say: keep}
+  - in: {strength: 172}
+    out: {log: 15.9976444165, wave: 695.503288597, say: stone}
+  - in: {strength: 199}
+    out: {log: 20.5448239854, wave: 601.138520797, say: stone}

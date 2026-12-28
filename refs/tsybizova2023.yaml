@@ -1,0 +1,14 @@
+key: tsybizova2023
+type: article
+authors: [Alexandra Tsybizova, Lukas Fritsche, Larisa Miloglyadova, Bernhard Kräutler, Peter Chen]
+title: "Cryogenic Ion Vibrational Predissociation (CIVP) Spectroscopy of Aryl Cobinamides in the Gas Phase: How Good Are the Calculations for Vitamin B12 Derivatives?"
+journal: "Journal of the American Chemical Society"
+year: 2023
+volume: "145"
+number: "36"
+pages: "19561-19570"
+doi: "10.1021/jacs.3c03001"
+open: true
+note: "Read in part, for the strengths of the bond from cobalt to carbon in its introduction. CC BY 4.0."
+uses:
+  I3/14: "31.4 kcal/mol in water, 41 in the gas, and less than 16 in an enzyme."
