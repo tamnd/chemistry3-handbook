@@ -42,7 +42,7 @@ Có một bước cần cẩn thận. Một lớp của $G$ có thể vỡ thàn
 *Những phép nào còn lại?* Chỉ cần lấy các phép quay, vì $\mathrm{E_g}$ là chẵn và vẫn chẵn. Trong 24 phép quay còn lại tám: $E$, hai phép quay một phần tư vòng $C_4$ quanh $z$, phép nửa vòng $C_2$ quanh $z$, các phép nửa vòng $2C_2'$ quanh $x$ và $y$, và các phép nửa vòng $2C_2''$ quanh hai đường nằm giữa chúng.
 
 *Chép lại các đặc biểu.* Trong hình bát diện, $\mathrm{E}$ có 2 cho $E$, 0 cho phép quay một phần tư vòng, 2 cho phép nửa vòng quanh một trục đi qua các phối tử, và 0 cho phép nửa vòng quanh một đường nằm giữa chúng:
-$$ 2;\ 0;\ 2;\ 2;\ 0 . $$
+$$ 2,\ 0,\ 2,\ 2,\ 0 . $$
 
 *Tách ra.* Các hàng của hình vuông nằm ở @fig:apt-square-table. Với $\mathrm{A_1}$: $(2 + 0 + 2 + 4 + 0)/8 = 1$. Với $\mathrm{B_1}$, có 1; −1; 1; 1; −1: $(2 + 0 + 2 + 4 + 0)/8 = 1$. Với $\mathrm{A_2}$, có 1; 1; 1; −1; −1: $(2 + 0 + 2 - 4 + 0)/8 = 0$. Bạn đã tìm được hai hàng đơn, mà cặp có hai thành viên, nên thế là xong:
 $$ \mathrm{E_g} \to \mathrm{A_{1g}} + \mathrm{B_{1g}} . $$
