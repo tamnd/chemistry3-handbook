@@ -39,7 +39,7 @@ And where is the water under the ground, which so many people drink? It has no c
 A laboratory gives milligrams, because a balance weighs. But an ion does not know its weight. What it takes part in goes by its number and its charge. A calcium ion of 40 units holds two charges, and a hydrogencarbonate ion of 61 units holds one. So milligrams hide what belongs together.
 
 Therefore you count charges. Divide the mass by the molar mass, and you have millimoles. Multiply by the charge of the ion, and you have *millimoles of charge*. Old papers and many laboratories write meq for it, the milliequivalent. For the 38 mg of calcium of the Mississippi this is
-$$ \frac{38\ \mathrm{mg}}{\qty{40.08}{}\ \mathrm{mg/mmol}} \times 2 = \qty{1.90}{}\ \mathrm{mmol\ of\ charge} . $$ {#eq:rvr-into-charge}
+$$ \frac{38\ \mathrm{mg}}{\qty{40.08}{}\ \mathrm{mg/mmol}} \times 2 = \qty{1.90}{}\ \text{mmol of charge} . $$ {#eq:rvr-into-charge}
 
 Do this with each row, stack the plus ions into one column and the minus ions into another, and you have a picture that you can read at a glance (@fig:rvr-bars). The two columns come out equally high. That is no accident, and @sec:rvr-no-instrument makes a tool of it.
 

@@ -101,7 +101,7 @@ Mỗi năm, mỗi con sông lấy bao nhiêu gam ion từ một mét vuông đ�
 Trước hết hãy đoán. Trong một lít, Mississippi có gấp tám lần. Nó có lấy từ đất của mình gấp tám lần không?
 
 Phép tính. Một năm có $3{,}156\times 10^{7}$ s. Lượng nước rời một mét vuông trong một năm là
-$$ \frac{16{,}790 \times \qty{3.156e7}{}}{\qty{2.98e12}{}} = \qty{0.178}{}\ \mathrm{m} \quad\text{và}\quad \frac{188{,}000 \times \qty{3.156e7}{}}{\qty{4.7e12}{}} = \qty{1.26}{}\ \mathrm{m}. $$
+$$ \frac{16\,790 \times \qty{3.156e7}{}}{\qty{2.98e12}{}} = \qty{0.178}{}\ \mathrm{m} \quad\text{và}\quad \frac{188\,000 \times \qty{3.156e7}{}}{\qty{4.7e12}{}} = \qty{1.26}{}\ \mathrm{m}. $$
 Một mét khối có 262 g hoặc 31,4 g. Vậy Mississippi lấy $0{,}178 \times 262 = 47$ g từ một mét vuông, còn Amazon lấy $1{,}26 \times 31{,}4 = 40$ g.
 
 *Điều này có nghĩa là:* hai vùng đất cho gần như bằng nhau. Amazon loãng vì lượng nước mang những ion ấy nhiều gấp bảy lần. Với Amazon ta chỉ có một mẫu duy nhất, nên đừng dựa vào khác biệt giữa 40 và 47.

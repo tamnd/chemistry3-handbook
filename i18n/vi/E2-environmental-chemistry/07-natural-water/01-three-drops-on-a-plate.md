@@ -1,7 +1,7 @@
 ---
 title: Ba giọt nước trên một cái đĩa
 source: content/E2-environmental-chemistry/07-natural-water/01-three-drops-on-a-plate.md
-source_hash: e4a43c01
+source_hash: c08be902
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
