@@ -1,7 +1,7 @@
 ---
 title: Một liên kết giữa hai đỉnh bên trong
 source: content/O3-physical-organic-chemistry/02-bond-energies-and-strain/05-a-bond-between-inside-corners.md
-source_hash: 2d6c1037
+source_hash: b7b80aa4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

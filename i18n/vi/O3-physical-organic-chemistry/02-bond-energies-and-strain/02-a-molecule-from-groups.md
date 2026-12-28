@@ -1,7 +1,7 @@
 ---
 title: Một phân tử ghép từ các nhóm
 source: content/O3-physical-organic-chemistry/02-bond-energies-and-strain/02-a-molecule-from-groups.md
-source_hash: 27d8ce52
+source_hash: d61036e1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

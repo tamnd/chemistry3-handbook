@@ -1,7 +1,7 @@
 ---
 title: Một liên kết, hay trung bình của bốn
 source: content/O3-physical-organic-chemistry/02-bond-energies-and-strain/01-one-bond-or-the-mean.md
-source_hash: f27fb5f7
+source_hash: 4f837356
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

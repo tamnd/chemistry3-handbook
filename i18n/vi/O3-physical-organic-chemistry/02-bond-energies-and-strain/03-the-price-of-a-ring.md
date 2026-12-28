@@ -1,7 +1,7 @@
 ---
 title: Giá của một vòng
 source: content/O3-physical-organic-chemistry/02-bond-energies-and-strain/03-the-price-of-a-ring.md
-source_hash: f7c8da5b
+source_hash: ca42ae55
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
