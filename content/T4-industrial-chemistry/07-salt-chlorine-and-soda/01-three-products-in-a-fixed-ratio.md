@@ -25,7 +25,7 @@ Add both halves and the sodium, and you have the whole cell:
 $$ \ce{2NaCl + 2H2O -> Cl2 + H2 + 2NaOH} $$ {#eq:brn-cell}
 
 ::: definition def:brn-chlor-alkali (Chlor-alkali process) {lean="none: a definition"}
-The *chlor-alkali process* splits a strong solution of salt in water with an electric current. Its three products are chlorine, caustic soda (sodium hydroxide in water) and hydrogen, always in the ratio of @eq:brn-cell.
+The **chlor-alkali process** splits a strong solution of salt in water with an electric current. Its three products are chlorine, caustic soda (sodium hydroxide in water) and hydrogen, always in the ratio of @eq:brn-cell.
 :::
 
 A word about words, for "soda" means two things in this trade. *Caustic soda* is sodium hydroxide, $\ce{NaOH}$, the soda of this cell. *Soda ash* is sodium carbonate, $\ce{Na2CO3}$, the soda of glass and of washing powder, and it comes in @sec:brn-stank. Where only "soda" stands in this section, it is the caustic one.
@@ -86,4 +86,4 @@ The works made 300 t of chlorine a day, and all of it went to the maker of pipes
 3. The paper mill needs 300 t of soda a day. How much of it must come from somewhere else? Name one place from which soda could come without chlorine. (You may guess. @sec:brn-ring gives the answer.)
 :::
 
-At home chlorine meets you in one place: bleach is made from it, by plants. Bleach has one rule, and it has no exception. **It is never mixed with anything**, with no other cleaner, no acid and no ammonia. People have died from such mixtures in kitchens and bathrooms [@njbleach2026]. Bleach is used by itself, as its label says, with a window open.
+At home chlorine meets you in one place: bleach is made from it, by plants. Bleach has one rule, and it has no exception. *It is never mixed with anything*, with no other cleaner, no acid and no ammonia. People have died from such mixtures in kitchens and bathrooms [@njbleach2026]. Bleach is used by itself, as its label says, with a window open.

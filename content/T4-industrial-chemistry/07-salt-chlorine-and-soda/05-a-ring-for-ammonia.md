@@ -30,7 +30,7 @@ $$ \ce{NaCl + NH3 + CO2 + H2O -> NaHCO3 + NH4Cl} $$ {#eq:brn-tower}
 Now add them, with the tower two times. Ammonia goes in twice and comes out twice. It cancels. Lime cancels, water cancels, and one of the two carbon dioxides cancels. What is left is @eq:brn-wish, the wish.
 
 ::: definition def:brn-solvay (Solvay process) {lean="none: a definition"}
-The *Solvay process* makes soda ash from salt and limestone. Ammonia goes round in it and is not used up. Its waste is calcium chloride in water.
+The **Solvay process** makes soda ash from salt and limestone. Ammonia goes round in it and is not used up. Its waste is calcium chloride in water.
 :::
 
 ::: figure fig:brn-ring-steps {fig=t4-07-ring-step-by-step interactive=ring-for-ammonia width=1}

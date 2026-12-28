@@ -31,7 +31,7 @@ Each molecule of chlorine takes two electrons, however hard they were pushed. Th
 
 Table salt has 61 percent of chlorine by mass, as chloride, and you cannot live without it. Carbon monoxide has no chlorine at all, and it poisons people in their homes [@nhscarbonmonoxide2025]. An atom in a molecule does not carry the properties of the element with it. Chloride has the electron that chlorine lacks, and that is the whole difference.
 
-This does not make every compound of chlorine harmless. Some of them stay in the world for a long time and gather in animals (Volumes E1 and E2 tell about them). It means that the name of an atom does not decide it.
+This does not make every compound of chlorine harmless. Some of them stay in the world for a long time and gather in animals (Volumes E1 and E2 tell about them). It means that the name of an atom does not decide it (@sec:brn-stays).
 
 *Better:* ask what the *substance* does, how much of it there is, and how long it stays.
 :::

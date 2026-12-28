@@ -12,7 +12,7 @@ William Cruikshank split salt water with a current in 1800, soon after the first
 Three kinds of cell and what stands between chlorine and soda: a layer of fibres, a stream of mercury, a sheet of plastic. Below each: what is wrong with it. Drawn, not to scale, after: [@wikipediachloralkali2026].
 :::
 
-*A wall with holes.* The first answer is a **diaphragm**, a mat of fibres. Salt water seeps through it from the side of the chlorine to the side of the soda, always in one direction, and so it washes the soda away from the chlorine. This works, but look at what comes out: soda *with salt in it*, and thin. Each tonne of it needs about three tonnes of steam until most of the water and the salt are out [@wikipediachloralkali2026]. And the fibres were mostly asbestos. Its dust gets deep into the lungs and stays there, and many years later it can cause cancer [@epaasbestos2026]. The people who made and changed the mats breathed it.
+*A wall with holes.* The first answer is a *diaphragm*, a mat of fibres. Salt water seeps through it from the side of the chlorine to the side of the soda, always in one direction, and so it washes the soda away from the chlorine. This works, but look at what comes out: soda *with salt in it*, and thin. Each tonne of it needs about three tonnes of steam until most of the water and the salt are out [@wikipediachloralkali2026]. And the fibres were mostly asbestos. Its dust gets deep into the lungs and stays there, and many years later it can cause cancer [@epaasbestos2026]. The people who made and changed the mats breathed it.
 
 *A wall of liquid metal.* The second answer came in the 1890s from Hamilton Castner and Carl Kellner, each on his own [@wikipediacastnerkellner2026]. Here the cathode is a stream of mercury. Sodium dissolves in it, and the stream carries the sodium out into a second vessel. Only there does water take it, and only there do soda and hydrogen form. Chlorine and soda never see each other. The soda is strong and has no salt in it. The price was several tonnes of mercury in each works, and some of it got lost every year.
 
@@ -47,7 +47,7 @@ Inside a cell with a membrane. Sodium ions cross. Chloride ions stay on the left
 :::
 
 ::: definition def:brn-membrane (Ion-exchange membrane) {lean="none: a definition"}
-An *ion-exchange membrane* is a sheet of plastic with charged groups that are fixed to its chains. Ions of the opposite charge can move through it from group to group. Ions of the same charge are pushed back.
+An **ion-exchange membrane** is a sheet of plastic with charged groups that are fixed to its chains. Ions of the opposite charge can move through it from group to group. Ions of the same charge are pushed back.
 :::
 
 The plastic is a cousin of Teflon. Side chains hang on its main chain, and at the end of each there is a group $\ce{SO3-}$ [@wikipedianafion2026]. This minus is tied to the chain and cannot leave. Now the sheet as a whole must be neutral. So for each fixed minus there is a sodium ion in the water between the chains, and this one is free (@fig:brn-charges).

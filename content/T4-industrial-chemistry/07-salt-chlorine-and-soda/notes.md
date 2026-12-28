@@ -44,6 +44,6 @@ The next chapter uses chlorine for a white pigment and gives it back. Chapter 10
 
 ## Talk about it
 
-1. The law of 1863 named a share. Which would you rather have beside your house: a law with a share, a law with a number of tonnes, or a tax on each tonne?
+1. The law of 1863 named a share. Which would you rather have beside your house: a law with a share, a law with a limit in tonnes, or a tax on each tonne?
 2. The people downstream of Dryden waited for sixteen years from the closing of the fishery to a settlement. What would have made it faster?
 3. If a product cannot be made without its twin, who should answer for what the twin does?

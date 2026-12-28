@@ -85,7 +85,7 @@ Three cells and the meters on them. All three have the same size, and in all of 
 How much is this for the whole world?
 
 ::: example ex:brn-world (All cells of the world)
-Take 112 million tonnes of chlorine for 2025 [@wikipediachlorine2026] and about 2500 kWh for a tonne of caustic soda [@wikipediachloralkali2026]. With the chlorine come $112 \cdot 1.128 = 126$ million tonnes of soda. They need $126 \cdot 10^6 \cdot 2500 = 3.16 \cdot 10^{11}$ kWh, or 316\ \text{TWh} in one year. That is a power of 36 gigawatts, all day and all night, as from three dozen large power stations.
+Take 112 million tonnes of chlorine for 2025 [@wikipediachlorine2026] and about 2500 kWh for a tonne of caustic soda [@wikipediachloralkali2026]. With the chlorine come $112 \cdot 1.128 = 126$ million tonnes of soda. They need $126 \cdot 10^6 \cdot 2500 = 3.16 \cdot 10^{11}$ kWh, or 316 TWh in one year. That is a power of 36 gigawatts, all day and all night, as from three dozen large power stations.
 
 *Look back.* This is our round number and no count. Not all chlorine comes from such cells, and the newer ones take less than 2500 kWh. It says how large the thing is, within some tens of percent.
 :::

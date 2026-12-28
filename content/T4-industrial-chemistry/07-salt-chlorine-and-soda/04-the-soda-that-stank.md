@@ -9,7 +9,7 @@ Let us go back to a time without cells. In the eighteenth century glass, soap an
 There is sodium in the sea, more than anybody can use. It only has the wrong partner. In 1783 the king of France and his academy offered 2400 livres to whoever made soda from sea salt. In 1791 the doctor Nicolas Leblanc had a way and a patent. His works near Paris made 320 tonnes a year. Then came the revolution, the works was taken from him, and he never got the prize [@wikipedialeblanc2026].
 
 ::: definition def:brn-leblanc (Leblanc process) {lean="none: a definition"}
-The *Leblanc process* made soda ash from salt, sulfuric acid, coal and limestone. For each soda ash it left hydrogen chloride and calcium sulfide.
+The **Leblanc process** made soda ash from salt, sulfuric acid, coal and limestone. For each soda ash it left hydrogen chloride and calcium sulfide.
 :::
 
 His way needs two reactions, and here we want only their balance:

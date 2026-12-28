@@ -6,9 +6,9 @@ Two labs, and both need only a pencil. The first builds the ring of @sec:brn-rin
 
 ## Which salt falls out? {#sec:brn-lab-ring}
 
-::: lab lab:brn-solvay-on-paper (The ring on paper) {kind=activity materials=none}
+::: lab lab:brn-solvay-on-paper (The ring on paper) {kind=data data=T4/four-salts materials=none}
 
-Take @fig:brn-lab-ring, or draw it. In the text the water held 6 mol of each ion. Here it holds less.
+Nothing is dissolved here. You only read a table that others have measured. Take @fig:brn-lab-ring, or draw it. In the text the water held 6 mol of each ion. Here it holds less.
 
 1. *Guess first.* One kilogram of water holds 4 mol each of $\ce{Na+}$, $\ce{NH4+}$, $\ce{Cl-}$ and $\ce{HCO3-}$. How many of the four salts are over their limit?
 2. Read from the curves how many grams of each salt dissolve in 100 g of water at 20 °C. Compute the moles in one kilogram of water. The molar masses are 58.44, 53.49, 84.01 and 79.06 g/mol for $\ce{NaCl}$, $\ce{NH4Cl}$, $\ce{NaHCO3}$ and $\ce{NH4HCO3}$.
