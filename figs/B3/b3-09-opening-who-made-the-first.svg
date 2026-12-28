@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure b3-09-opening-who-made-the-first from figs/B3/b3-09-opening-who-made-the-first.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "b3-09-opening-who-made-the-first", "source": "figs/B3/b3-09-opening-who-made-the-first.py", "function": "opening", "labels": [], "sha256": "74e4f4dcbe08d475c2f068056da1d9c8ba6f59428f0b6005c0897c7f6a8bb87e", "kind": "drawing", "alt": "A circle of two boxes. An arrow goes from a box with the words the machine that makes proteins to a chain of beads with the word protein. A second arrow, with a question mark, goes from the protein back to the machine."}</metadata>
+<!-- figure b3-09-opening-who-made-the-first from figs/B3/b3-09-opening-who-made-the-first.py, function opening; fig:rbs-opening -->
+<metadata id="m3-figure">{"name": "b3-09-opening-who-made-the-first", "source": "figs/B3/b3-09-opening-who-made-the-first.py", "function": "opening", "labels": ["fig:rbs-opening"], "sha256": "74e4f4dcbe08d475c2f068056da1d9c8ba6f59428f0b6005c0897c7f6a8bb87e", "kind": "drawing", "alt": "A circle of two boxes. An arrow goes from a box with the words the machine that makes proteins to a chain of beads with the word protein. A second arrow, with a question mark, goes from the protein back to the machine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

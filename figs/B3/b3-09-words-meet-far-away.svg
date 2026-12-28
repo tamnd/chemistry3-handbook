@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure b3-09-words-meet-far-away from figs/B3/b3-09-words-meet-far-away.py, function far_away; no label -->
-<metadata id="m3-figure">{"name": "b3-09-words-meet-far-away", "source": "figs/B3/b3-09-words-meet-far-away.py", "function": "far_away", "labels": [], "sha256": "c75dcda5a8704366a3f7cac42bdaee5c6149e3b41f2cee55678909be617664ac", "kind": "drawing", "alt": "A ribosome with a message. Two transfer RNAs stand side by side on their words CUG and UGG in the small half. Their loaded ends meet in the large half, where a chain of three beads and a single bead are. A line beside them says 8 nanometres."}</metadata>
+<!-- figure b3-09-words-meet-far-away from figs/B3/b3-09-words-meet-far-away.py, function far_away; fig:rbs-far-away -->
+<metadata id="m3-figure">{"name": "b3-09-words-meet-far-away", "source": "figs/B3/b3-09-words-meet-far-away.py", "function": "far_away", "labels": ["fig:rbs-far-away"], "sha256": "c75dcda5a8704366a3f7cac42bdaee5c6149e3b41f2cee55678909be617664ac", "kind": "drawing", "alt": "A ribosome with a message. Two transfer RNAs stand side by side on their words CUG and UGG in the small half. Their loaded ends meet in the large half, where a chain of three beads and a single bead are. A line beside them says 8 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
