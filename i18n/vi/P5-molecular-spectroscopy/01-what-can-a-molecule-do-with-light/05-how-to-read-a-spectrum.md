@@ -22,7 +22,7 @@ và trên đường cong này, chính vạch ấy đứng lên. Với 40 phần 
 Cùng ba vạch, vẽ hai lần. Ở trên là phần đi qua. Ở dưới là độ hấp thụ. Vạch thứ ba có số phân tử trong ánh sáng nhiều gấp mười vạch thứ hai, và chỉ đường cong ở dưới nói điều đó. Các vạch là tự nghĩ ra.
 :::
 
-Cách nào tốt hơn? Đường ở trên cho thấy điều mà đầu dò thấy. Nhưng số phân tử gấp đôi không lấy lượng ánh sáng gấp đôi, vì nửa thứ hai đứng trong bóng của nửa thứ nhất. Lôgarit sửa chuyện ấy: số phân tử gấp đôi, độ hấp thụ gấp đôi. Vì vậy, từ đây về sau, tập sách này vẽ các dải hồng ngoại đứng lên, theo độ hấp thụ.
+Cách nào tốt hơn? Đường ở trên cho thấy điều mà đầu dò thấy. Nhưng số phân tử gấp đôi không lấy lượng ánh sáng gấp đôi, vì nửa thứ hai đứng trong bóng của nửa thứ nhất. Logarit sửa chuyện ấy: số phân tử gấp đôi, độ hấp thụ gấp đôi. Vì vậy, từ đây về sau, tập sách này vẽ các dải hồng ngoại đứng lên, theo độ hấp thụ.
 
 Có một giới hạn, và máy giấu nó đi. Ở độ hấp thụ 3, chỉ một photon trong một nghìn đi qua. Khi ấy đầu dò thấy chủ yếu là nhiễu của chính nó và ánh sáng đi lạc (@def:bee-stray-light), và ngọn của một đỉnh như thế không nói gì với bạn.
 
@@ -37,7 +37,7 @@ Hãy nghĩ mỗi phân tử là một cái đĩa đen nhỏ trong chùm sáng. N
 $$ I = I_0\,\mathrm{e}^{-n\sigma l}. $$ {#eq:wlt-cross-section}
 :::
 
-Đây là định luật Beer và Lambert (@law:bee-beer-lambert) dành cho những người đếm phân tử thay vì đếm mol. Muốn đổi qua lại, hãy so hai định luật. Một mol trong một lít là $6{,}022\times 10^{20}$ phân tử trong một xentimét khối, và giữa hai loại lôgarit có hệ số $\ln 10 = 2{,}303$. Vậy
+Đây là định luật Beer và Lambert (@law:bee-beer-lambert) dành cho những người đếm phân tử thay vì đếm mol. Muốn đổi qua lại, hãy so hai định luật. Một mol trong một lít là $6{,}022\times 10^{20}$ phân tử trong một xentimét khối, và giữa hai loại logarit có hệ số $\ln 10 = 2{,}303$. Vậy
 $$ \sigma = \frac{1000\,\ln 10}{N_\mathrm{A}}\;\varepsilon = \qty{3.82e-21}{}\,\varepsilon , $$ {#eq:wlt-shadow}
 với $\sigma$ tính bằng cm² và $\varepsilon$ tính bằng L/(mol cm).
 
@@ -106,7 +106,7 @@ Dùng cho câu hỏi 1. Một phổ không có lời nào nói nó là gì.
 Đây là bốn câu hỏi cho mọi phổ mà bạn sẽ gặp:
 
 1. Dưới trục ghi gì, và photon giàu nằm ở đầu nào?
-2. Vạch đứng lên hay treo xuống, và độ cao là một tỉ lệ hay một lôgarit?
+2. Vạch đứng lên hay treo xuống, và độ cao là một tỉ lệ hay một logarit?
 3. Cái gì được so với cái gì?
 4. Trong bốn việc, việc nào có gói cỡ này?
 

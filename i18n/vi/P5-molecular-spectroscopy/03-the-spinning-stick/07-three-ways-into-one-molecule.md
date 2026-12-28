@@ -6,11 +6,11 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Các hằng số là đo được. Các độ dài của chúng tôi ở cuối bài thì được tính ra. Chưa có bạn đọc nào làm bài thực hành này giúp chúng tôi.
+**Chưa có người nào làm thử.** Các hằng số là số đo. Các độ dài của chúng tôi ở cuối bài thì được tính ra. Chưa có bạn đọc nào làm bài thực hành này giúp chúng tôi.
 
 ## Câu hỏi
 
-Hai liên kết của carbonyl sulfide dài bao nhiêu? Bạn có năm hằng số vô tuyến với bảy chữ số trở lên. Ba lần thay nguyên tử dẫn đến một câu trả lời. Cả ba có dẫn đến cùng một câu trả lời không?
+Hai liên kết của carbonyl sulfide dài bao nhiêu? Bạn có năm hằng số vô tuyến với bảy chữ số trở lên. Có ba lần thay nguyên tử, và lần nào cũng dẫn đến một câu trả lời. Ba câu trả lời ấy có giống nhau không?
 
 Trước hết hãy viết một ước đoán. Ba câu trả lời sẽ khớp nhau trong khoảng ______ pm.
 
@@ -19,7 +19,7 @@ Trước hết hãy viết một ước đoán. Ba câu trả lời sẽ khớp 
 Bạn cần một cây bút chì và một máy tính bỏ túi có bộ nhớ. Công việc mất khoảng một tiếng rưỡi. Carbonyl sulfide là chất độc và cháy được, và trong bài này không có gì cần đến chất khí ấy.
 
 ::: figure fig:rgd-data-table {fig=p5-03-data-ocs-table width=1}
-Năm loại carbonyl sulfide. Các hằng số $B$ của trạng thái thấp nhất là đo được [@nisttriatomic]. Vạch đầu tiên đứng ở $2B$, và chúng tôi tính nó từ đó. Nguyên tử được đánh dấu là nguyên tử đã thay.
+Năm loại carbonyl sulfide. Các hằng số $B$ của trạng thái thấp nhất là số đo [@nisttriatomic]. Vạch đầu tiên đứng ở $2B$, và chúng tôi tính nó từ đó. Nguyên tử được đánh dấu là nguyên tử đã thay.
 :::
 
 Các khối lượng tính bằng u: ¹⁶O 15,99491; ¹⁸O 17,99916; ¹²C đúng bằng 12; ¹³C 13,00335; ³²S 31,97207; ³⁴S 33,96787.
@@ -51,7 +51,7 @@ Hãy làm phần của bạn trước.
 | chỉ vị trí của lưu huỳnh | 116,29 | 155,96 |
 | chỉ vị trí của oxygen | 115,51 | 156,59 |
 
-*Thế cân bằng.* Một bên cho 3315,8 và bên kia cho 3319,6. Với một phân tử cứng, hai bên sẽ bằng nhau. Chúng lệch nhau một phần nghìn, trong khi các hằng số tốt hơn thế một nghìn lần.
+*Thế cân bằng.* Một bên cho 3315,8 và bên kia cho 3319,6. Với một phân tử cứng, hai bên sẽ bằng nhau. Chúng lệch nhau một phần nghìn, trong khi các hằng số chính xác hơn thế một nghìn lần.
 
 **Dữ liệu nói gì.** O-C là 116 pm và C-S là 156 pm, dù bạn đi lối nào. Chữ số tiếp theo thì tuỳ lối đi. Lỗi không ở các tần số. Chúng ta đã giả định rằng thay một nguyên tử thì liên kết vẫn dài như cũ. Điều này đúng với thung lũng, nhưng không đúng với độ dài trung bình của một phân tử đang dao động (@sec:rgd-pairs-disagree).
 

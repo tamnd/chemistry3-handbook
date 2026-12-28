@@ -12,7 +12,7 @@ reviewed_by: ""
 Quay trước, dao động sau:
 
 - $\ce{Ar}$: không, không. Nó chỉ có một nguyên tử, nên không có liên kết nào để dao động.
-- $\ce{N2}$, $\ce{O2}$, $\ce{H2}$: không, không. Hai đầu bằng nhau.
+- $\ce{N2}$, $\ce{O2}$, $\ce{H2}$: không, không. Hai đầu giống nhau.
 - $\ce{CO}$, $\ce{HCl}$: có, có.
 - $\ce{H2O}$, $\ce{NH3}$: có, có.
 - $\ce{CO2}$, $\ce{CH4}$: không, có.
@@ -32,7 +32,7 @@ Hai phân tử có "không" và "có" có các liên kết phân cực cân bằ
 
 ::: answer chk:jmp-find-the-zero
 1. A là chẵn sang lẻ: có nối. B là chẵn sang chẵn: không nối. C là lẻ sang lẻ: không nối.
-2. D. Một trong hai hàm của nó không chẵn cũng không lẻ. Đối xứng không nói gì, và bạn phải cộng cả tích lại.
+2. D. Một trong hai hàm của nó không chẵn cũng không lẻ. Đối xứng không nói gì, và bạn phải cộng tích ấy trên mọi vị trí.
 :::
 
 ::: answer chk:jmp-which-door
@@ -67,7 +67,7 @@ Hai phân tử có "không" và "có" có các liên kết phân cực cân bằ
 ::: solution exr:jmp-direction-of-a-moment
 - *(a)* 1; 0 và $\cos^2 45^\circ = \tfrac12$. Để tính một phần thì không cần đến độ lớn 8 D.
 - *(b)* Khi $\cos\theta = \tfrac12$, tức là ở 60°.
-- *(c)* Một phần ba. Trong nước, các mũi tên chỉ theo mọi hướng, và với cả đám đông thì không hướng nào của trường là đặc biệt.
+- *(c)* Một phần ba. Trong nước, các mũi tên hướng về mọi phía, và với cả đám đông thì không hướng nào của trường là đặc biệt.
 :::
 
 ::: solution exr:jmp-line-of-two-steps
@@ -82,14 +82,14 @@ Hai phân tử có "không" và "có" có các liên kết phân cực cân bằ
 ::: solution exr:jmp-two-to-three
 - *(a)* Cửa mở. Trạng thái 2 là lẻ và trạng thái 3 là chẵn.
 - *(b)* $8 \cdot 2 \cdot 3/(\pi^2 \cdot 25) = 0{,}1945$ chiều dài. Với 1 nm, đó là $0{,}1945 \cdot 48{,}03 = 9{,}34$ D.
-- *(c)* Các moment lưỡng cực cho $(0{,}1945/0{,}1801)^2 = 1{,}17$. Màu cho $(5/3)^3 = 4{,}63$. Cộng cả hai tác dụng, đường xuống từ 3 về 2 nhanh gấp 5,4 lần.
+- *(c)* Các moment lưỡng cực cho $(0{,}1945/0{,}1801)^2 = 1{,}17$. Màu cho $(5/3)^3 = 4{,}63$. Gộp cả hai tác dụng, đường xuống từ 3 về 2 nhanh gấp 5,4 lần.
 :::
 
 ::: solution exr:jmp-why-weak
-- *(a)* @fig:jmp-areas chỉ cách làm với những cặp khác. Tích cho bước 1 lên 4 có bốn mảnh: một mảnh âm ở mỗi bức tường, và hai mảnh dương ở giữa chúng. Hai mảnh ở trong chạm 0 ở chỗ vị trí bằng 0.
+- *(a)* @fig:jmp-areas cho thấy cách làm với những cặp khác. Tích cho bước 1 lên 4 có bốn mảnh: một mảnh âm ở mỗi bức tường, và hai mảnh dương ở giữa chúng. Hai mảnh ở trong chạm 0 ở chỗ vị trí bằng 0.
 - *(b)* Tính trọn cả nửa, hai nửa cùng dấu, nên chúng không triệt tiêu nhau. Nhưng bên trong mỗi nửa, phần dương và phần âm gần như triệt tiêu nhau.
 - *(c)* Còn yếu hơn, vì các mảnh nhỏ hơn và nhiều hơn. Công thức cho $8 \cdot 6/(\pi^2 \cdot 35^2) = 0{,}0040$.
-- *(d)* "... các mảnh của tích triệt tiêu nhau càng khéo, và vạch càng yếu." Bước nhảy đến trạng thái kề bên là dễ nhất.
+- *(d)* "... các mảnh của tích triệt tiêu nhau càng gần hết, và vạch càng yếu." Bước nhảy đến trạng thái kề bên là dễ nhất.
 :::
 
 ::: solution exr:jmp-sum-of-strengths
@@ -107,7 +107,7 @@ Hai phân tử có "không" và "có" có các liên kết phân cực cân bằ
 
 ::: solution exr:jmp-one-unit
 - *(a)* $J$ = 1. Không thể là $J$ = 2, vì chỉ có một đơn vị.
-- *(b)* Moment động lượng có hướng. Khi đơn vị ấy chỉ ngược với chuyển động quay của phân tử, tổng ngắn hơn.
+- *(b)* Moment động lượng có hướng. Khi đơn vị ấy hướng ngược với chuyển động quay của phân tử, tổng ngắn hơn.
 - *(c)* Có hai photon tham gia, và mỗi photon có một đơn vị. Cùng nhau, chúng đổi được $J$ đi 2. Đây là ánh sáng của Chương 7.
 - *(d)* Photon mang nó đi.
 :::
@@ -120,7 +120,7 @@ Hai phân tử có "không" và "có" có các liên kết phân cực cân bằ
 
 ::: solution exr:jmp-the-odd-twin
 - *(a)* Neutron không có điện tích. Hai hạt nhân kéo đám mây như nhau, nên đám mây phải nằm đều quanh cả hai.
-- *(b)* Nguyên tử nhẹ. Trong dao động, nó đi xa gấp đôi nguyên tử nặng. Đám mây đi theo cả hai hạt nhân, nhưng không hoàn hảo, và hai đầu không còn bằng nhau nữa.
+- *(b)* Nguyên tử nhẹ. Trong dao động, nó đi xa gấp đôi nguyên tử nặng. Đám mây đi theo cả hai hạt nhân, nhưng không hoàn hảo, và hai đầu không còn giống nhau nữa.
 - *(c)* Điều kiện rằng hệ giống nhau ở bên trái và bên phải. Với các điện tích thì điều này gần đúng, với các khối lượng thì không.
 - *(d)* Một phần nghìn debye. Lí do là các electron đi theo những hạt nhân chậm chạp gần như hoàn hảo, và chỉ phần dư nhỏ mới tạo ra lưỡng cực. Giá trị suy ra từ cường độ các vạch của nó là 0,0006 D [@kamaya2002].
 :::
@@ -140,7 +140,7 @@ Viết $q^2 = \tfrac12(2q^2 - 1) + \tfrac12$. Các trạng thái khác nhau thì
 
 ::: solution exr:jmp-rule-of-the-spring
 - *(a)* $q\psi_0 = \psi_1$. Và $q\psi_1 = q^2\,\mathrm{e}^{-q^2/2} = \tfrac12\psi_2 + \tfrac12\psi_0$.
-- *(b)* Từ 0, chỉ có đường lên 1 mở. Từ 1, các đường về 0 và lên 2 mở. Giữa hai trạng thái khác nhau, con số $\mu_0$ không cho gì. Tất cả đều có thừa số $\mu'$, tức là độ dốc.
+- *(b)* Từ 0, chỉ có đường lên 1 mở. Từ 1, các đường về 0 và lên 2 mở. Giữa hai trạng thái khác nhau, con số $\mu_0$ không đóng góp gì. Tất cả đều có thừa số $\mu'$, tức là độ dốc.
 - *(c)* $q^2\psi_0 = \tfrac12\psi_2 + \tfrac12\psi_0$. Vậy đường từ 0 lên 2 mở ra, với thừa số $\mu''$. Đây là một dải hai bậc trong một lò xo hoàn hảo.
 - *(d)* Không. Một lò xo méo trộn một phần của trạng thái 1 vào trạng thái 2 và vào trạng thái 0, và khi ấy moment lưỡng cực thẳng cũng mở được cửa. Vị trí của dải thì giúp được: chỉ lò xo méo mới dời nó khỏi chỗ gấp đôi dải thứ nhất. Trong một liên kết thật, cả hai cùng tác dụng, và chúng còn có thể tác dụng ngược nhau.
 :::
@@ -164,7 +164,7 @@ Hãy đi theo ánh sáng: từ ngọn đèn đến trạng thái dưới, qua di
 - *(a)* Yếu hơn bước 1 lên 2 là 156 lần, tuy không quy tắc nào đóng cửa.
 - *(b)* $\mathrm{e}^{-2143/207} = 3\times10^{-5}$. Một vạch bắt đầu từ $v$ = 1 thì yếu vì thiếu phân tử.
 - *(c)* Khi trạng thái trên có nhiều phân tử bằng trạng thái dưới, ánh sáng gọi xuống bao nhiêu thì nâng lên bấy nhiêu. Với các vạch quay trong chất khí ấm, chuyện gần như là thế.
-- *(d)* Vạch có thể nằm ngoài khoảng của ngọn đèn hoặc của đầu dò. Nó có thể hẹp hơn mức mà khe cho thấy được. Hoặc một vạch mạnh của nước che mất nó.
+- *(d)* Vạch có thể nằm ngoài khoảng bước sóng của ngọn đèn hoặc của đầu dò. Nó có thể hẹp hơn mức mà khe cho thấy được. Hoặc một vạch mạnh của nước che mất nó.
 
 Còn nhiều lí do nữa. Thời gian sống của trạng thái trên có thể ngắn đến mức vạch nhoè ra và không ai thấy nó. Một vạch vắng mặt là chuyện của cả thí nghiệm, không phải chỉ của phân tử.
 :::
