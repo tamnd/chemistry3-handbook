@@ -73,7 +73,7 @@ One hour later 1.7 lanthanum decays come with each hundred of barium. One day la
 Barium-140 is freed of its daughter at the time zero. The full discs follow the mother, the open ones the daughter. After 5.7 days both have the same activity. From then on the daughter is a little ahead. Computed from the two half-lives, 12.75 days and 1.68 days.
 :::
 
-This is the chain of two decays from F1 (@eq:req-chain). The mother has a half-life of 12.75 days, the daughter of 1.68 days [@iaealivechart2026]. The daughter grows until its activity is as large as that of the mother (@eq:req-tmax), and then the two fall together. After three days it stands at 0.65 of the first activity of the barium, after 5.7 days at 0.74, and after ten days at 0.65 again.
+This is the chain of two decays from F1 (@eq:req-chain). The mother has a half-life of 12.75 days, the daughter of 1.68 days [@iaealivechart2026]. The daughter grows until its activity is as large as that of the mother (@eq:req-tmax), and then the two fall together. After three days it stands at 0.64 of the first activity of the barium, after 5.7 days at 0.74, and after ten days at 0.65.
 
 Now read the paper of 1939 with these eyes. One of the activities in the barium behaved in an odd way. It "increases gradually for several days, reaches a maximum, and then decreases". The authors read the growth as a half-life of less than 40 hours, and the fall as about 300 hours [@hahnstrassmann1939]. Today's values are 40.3 hours and 306 hours. *They had seen barium-140 and lanthanum-140, and they knew the times before they knew the names.* A sample that gets more active while it lies in a closed drawer is not dirty and not haunted. It has a daughter.
 
