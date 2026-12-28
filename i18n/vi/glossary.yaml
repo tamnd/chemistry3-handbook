@@ -11581,7 +11581,7 @@ entries:
     note: "how many absorbed photons one event needs, the reciprocal of a yield; no textbook was opened for this term yet"
   # E4 Geochemistry
   - en: chondrite
-    vi: chondrit
+    vi: chondrite
     home: E4
     source: choice of this project
     note: "a stony meteorite that never melted; no textbook was opened for this term yet"
@@ -11736,12 +11736,12 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: mineral buffer
-    vi: bộ đệm khoáng vật
+    vi: hệ đệm khoáng vật
     home: E4
     source: choice of this project
     note: "minerals that fix the oxygen fugacity at each temperature; no textbook was opened for this term yet"
   - en: banded iron formation
-    vi: quặng sắt dải
+    vi: thành hệ sắt dải
     home: E4
     source: choice of this project
     note: "no textbook was opened for this term yet"
