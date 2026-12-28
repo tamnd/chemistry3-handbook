@@ -19,4 +19,4 @@ A *value* is the signal at 248 nm divided by the signal at the other wavelength,
 - The row for 310.5 nm with 1.0 × 10¹⁷ helium atoms has the value 7571. This is an error of the file. It stands here as it was found and is not used in the fit.
 - The series at 302 nm stands twice in the sheet, number for number. Each point is used once.
 - The yield at 248 nm is not in these files. The laboratories do not agree on it: 0.37, 0.45 and 0.535 are named in the archive.
-- At 308 nm the points bend, and the line at no helium lies far from the lowest point.
+- The authors of the measurements report that the points bend for light above 300 nm, and all eleven wavelengths lie there. So the straight line gives too low a yield at no helium for most of them. A line through the points below 4 × 10¹⁷ atoms in a cubic centimetre alone changes the yield at 302 nm by 2 percent and raises those from 308 to 325 nm by 20 to 50 percent. At 308 nm the line lies far from the lowest point.

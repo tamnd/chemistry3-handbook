@@ -1,0 +1,48 @@
+# M3, chapter 9. What a stack of faces of paper fibre lets pass, with all ways to and fro between the faces: 1/(1 + N R/(1 - R)).
+# The index of the fibres is 1.56 (yang2022cellulose), of water 1.333, of oil 1.47 (chahdoura2023).
+# The still picture is figs/M3/m3-09-twenty-faces.py.
+inputs:
+  - key: faces
+    label: {en: "Number of faces", vi: "Số mặt"}
+    min: 0
+    max: 100
+    step: 1
+    start: 20
+readout:
+  - key: air
+    label: {en: "Passes, with air between the fibres", vi: "Đi qua, khi giữa các sợi là không khí"}
+    unit: "%"
+    digits: 0
+  - key: water
+    label: {en: "Passes, with water", vi: "Đi qua, khi có nước"}
+    unit: "%"
+    digits: 0
+  - key: oil
+    label: {en: "Passes, with oil", vi: "Đi qua, khi có dầu"}
+    unit: "%"
+    digits: 0
+say:
+  none:
+    en: "No face, no loss. All the light passes."
+    vi: "Không có mặt nào thì không mất gì. Toàn bộ ánh sáng đi qua."
+  few:
+    en: "A few faces. With air between the fibres the light already gets weaker. With oil nothing is to be seen."
+    vi: "Mới có vài mặt. Khi giữa các sợi là không khí, ánh sáng đã yếu đi. Khi có dầu thì chưa thấy gì."
+  paper:
+    en: "About as many as in a sheet of paper. With air a large part of the light turns back, and the sheet is white. With oil nearly all of it passes."
+    vi: "Cỡ số mặt trong một tờ giấy. Khi có không khí, phần lớn ánh sáng quay lại và tờ giấy có màu trắng. Khi có dầu, gần như toàn bộ ánh sáng đi qua."
+  thick:
+    en: "A thick sheet. The curve for air falls more and more slowly, for light that was thrown back is thrown forward again."
+    vi: "Một tờ giấy dày. Đường cong ứng với không khí giảm ngày càng chậm, vì ánh sáng bị hắt lại rồi lại bị hắt về phía trước."
+# The numbers of the checks were computed in Python by adding one face after the other.
+checks:
+  - in: {faces: 0}
+    out: {air: 100, water: 100, oil: 100, say: none}
+  - in: {faces: 10}
+    out: {air: 66.5529010239, water: 94.1664468523, oil: 99.1246839136, say: few}
+  - in: {faces: 20}
+    out: {air: 49.8721227621, water: 88.9759854522, oil: 98.2645584265, say: paper}
+  - in: {faces: 40}
+    out: {air: 33.2197614991, water: 80.1412071205, oil: 96.5883244882, say: paper}
+  - in: {faces: 100}
+    out: {air: 16.5957446809, water: 61.7476887079, oil: 91.8860439957, say: thick}

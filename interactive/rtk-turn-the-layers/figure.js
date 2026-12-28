@@ -5,7 +5,7 @@ chbFigure("rtk-turn-the-layers", (function () {
   function comma(x, vi) { return vi ? x.replace(".", ",") : x; }
   function many(x, vi) {
     if (x <= 0) return "0";
-    if (x >= 9.95) return String(Math.round(x)).replace(/(\d)(\d{3})$/, vi ? "$1.$2" : "$1,$2");
+    if (x >= 9.95) return String(Math.round(x)).replace(vi ? /(\d\d)(\d{3})$/ : /(\d)(\d{3})$/, vi ? "$1\u202f$2" : "$1,$2");
     if (x >= 0.995) return comma(x.toFixed(1).replace(/\.0$/, ""), vi);
     return comma(x.toPrecision(1), vi);
   }

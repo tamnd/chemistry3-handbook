@@ -18,7 +18,7 @@ title: A Drop on the Crystal
 - **Hazard:** a laser inside. The housing stays closed, and nobody opens a lid that the maker has screwed down.
 - **Nothing is eaten.** What has been in the laboratory is a chemical, even if it is sugar from the kitchen. Nobody tastes it, and nobody takes the rest home.
 - **Wear:** safety glasses the whole time, and the gloves that the laboratory names.
-- **In an eye:** rinse at once with plenty of water, take out contact lenses if that is easy, and get medical help.
+- **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026]. Then a doctor looks at the eye.
 - **Waste:** wipes with solvent go into the closed container that the laboratory has for them, and not into a paper basket.
 
 :::

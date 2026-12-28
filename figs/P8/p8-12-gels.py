@@ -1,4 +1,4 @@
-"""P8, Chapter 12: gels, and liquids that stand until they are pushed (sections 12.6 and 12.7, the lab of gelatine)."""
+"""P8, Chapter 13: gels, and liquids that stand until they are pushed (sections 13.2 and 13.3, the lab of gelatine)."""
 
 from _p8_12 import (BACK, BLUE, COAT, FILL, FULL, MAIN, MARK, MUD, ORANGE, RED, WATER, Paper, arrow, dot, figure, math, page, polar, random, says, scatter, smooth, tint, tumbler, words)
 

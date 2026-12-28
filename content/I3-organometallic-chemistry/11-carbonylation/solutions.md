@@ -214,7 +214,7 @@ Look at the second carbon atom of the chain and at what it carries. For question
 ::: solution exr:cbn-ethyl-has-a-choice
 1. It is the elimination of @def:mig-beta-elimination. It needs a hydrogen on the second carbon atom. Methyl has no second carbon atom.
 2. The step needs an empty place, and 18 electrons mean that there is none. An iodide or a carbon monoxide leaves first.
-3. A hydrogen of $\ce{CH3}$ goes to the metal, and $\ce{CH2=CD2}$ lies there. If the hydrogen goes back to the same carbon atom, nothing has changed: $\ce{CH3CD2COOH}$. If it goes to the $\ce{CD2}$ end, the metal gets the $\ce{CH2}$ end, and the chain is $\ce{CHD2CH2}$, held by its second carbon atom. The acid is $\ce{CHD2CH2COOH}$.
+3. A hydrogen of $\ce{CH3}$ goes to the metal, and $\ce{CH2=CD2}$ lies there. If the hydrogen goes back to the same carbon atom, nothing has changed: $\ce{CH3CD2COOH}$. If it goes to the $\ce{CD2}$ end, the metal gets the $\ce{CH2}$ end, and the chain is $\ce{CHD2CH2}$, held by its second carbon atom. The acid is $\ce{CHD2CH2COOH}$. If the step goes forward and back many times, a heavy hydrogen can go to the metal too. Then the two of them spread over both carbon atoms, and more kinds of the acid appear.
 4. The metal sits on the middle carbon atom: $\ce{(CH3)2CHCOOH}$. After a hydrogen has gone off and on again, it can sit at the end: $\ce{CH3CH2CH2COOH}$.
 5. One alcohol gives one acid. The metal cannot wander along a chain that is one atom long. That is a part of the reason why more than 99 percent of the methanol become acetic acid.
 
@@ -242,7 +242,7 @@ The gain with the helper Z, computed. The three points are those of question 3.
 5. "Put Z where iodide must leave before the slow step. That is the reactor with iridium. In the one with rhodium it costs money and does nothing."
 6. The square would be $\ce{[Rh(CO)2I]}$, with $9 + 4 + 1 = 14$ electrons and no charge. A metal without the charge of the ion has less to give, and the first step is the one in which it must give. So Z would harm. This is a guess from the rules, and one would have to measure it.
 
-*Look back.* The gain is small for a small $z$, because the free iodide falls slowly at first. A real list of helpers has more in it than one constant.
+*Look back.* The gain is small for a small $z$, because the rate goes nearly with one divided by the free iodide. From 1 to 0.57 this brings 0.64 more, and from 0.57 to 0.27 it brings 1.64 more. A real list of helpers has more in it than one constant.
 :::
 
 ::: hint exr:cbn-fast-out-or-fast-back
@@ -268,14 +268,14 @@ At equal times the two heights are equal, because there is 1 mol/L of iodomethan
 :::
 
 ::: answer exr:cbn-the-pass-moves
-2 : at 91 °C. 3 : at 25 °C 11 hours and 35 days, at 185 °C 22 s and 0.36 s. 4 : about 0, about 1, and one half. 5 : the order, the species that waits, and the speed.
+2 : at 90.5 °C. 3 : at 25 °C 11 hours and 35 days, at 185 °C 22 s and 0.36 s. 4 : about 0, about 1, and one half. 5 : the order, the species that waits, and the speed.
 :::
 
 ::: solution exr:cbn-the-pass-moves
 1. The steps come one after the other and never at the same time. So the mean waiting times add.
-2. $50 + 0.165\,T = 110$ gives $T = 60/0.165 = 363.6$ K, and this is 91 °C.
+2. $50 + 0.165\,T = 110$ gives $T = 60/0.165 = 363.6$ K, and this is 90.5 °C.
 3. At 25 °C: $\Delta G^\ddagger$ is 99.2 and 110 kJ/mol, $k_1 = 2.6 \times 10^{-5}$ and $k_2 = 3.3 \times 10^{-7}\ \mathrm{s^{-1}}$. The times are $3.8 \times 10^4$ s (11 hours) and $3.0 \times 10^6$ s (35 days). The methyl complex waits. At 185 °C the heights are 125.6 and 110, and the times are 22 s and 0.36 s. The square waits.
-4. The order is the share of the metal that waits for iodomethane (@exr:cbn-from-one-to-zero): $0.38/30.4 = 0.01$ at 25 °C, $21.8/22.2 = 0.98$ at 185 °C, and 0.5 at 91 °C.
+4. The order is the share of the metal that waits for iodomethane (@exr:cbn-from-one-to-zero): $0.38/30.4 = 0.01$ at 25 °C, $21.8/22.2 = 0.98$ at 185 °C, and 0.5 at 90.5 °C.
 5. He will say that iodomethane does not matter, and that the methyl complex fills the reactor. Both are wrong for the plant. If he takes the barrier of 110 kJ/mol for the whole reaction, he also foretells a speed 60 times too large.
 
 *Look back.* The step with the larger heat wins at low temperature, and the one with the larger loss of disorder wins at high temperature. So "the slow step of a metal" is an incomplete sentence. It needs a temperature and the amounts.

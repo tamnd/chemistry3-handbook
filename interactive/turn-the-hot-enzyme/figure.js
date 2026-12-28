@@ -58,6 +58,9 @@ chbFigure("turn-the-hot-enzyme", (function () {
     return out;
   }
   var BONDS = bonds();
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -103,7 +106,7 @@ chbFigure("turn-the-hot-enzyme", (function () {
         out += '<circle cx="18" cy="' + (20 + 21 * i) + '" r="6" fill="' + e[0] + '"/><text class="lab" x="30" y="' + (24 + 21 * i) + '">' + e[1] + "</text>";
       });
       var bar = close ? 5 : 20;
-      return out + '<line class="axis" x1="12" y1="322" x2="' + f2(12 + bar * o.scale) + '" y2="322"/><text class="lab" x="12" y="340">' + (close ? "0.5 nm" : "2 nm") + "</text>";
+      return decimals(out + '<line class="axis" x1="12" y1="322" x2="' + f2(12 + bar * o.scale) + '" y2="322"/><text class="lab" x="12" y="340">' + (close ? "0.5 nm" : "2 nm") + "</text>", t);
     },
   };
 })());

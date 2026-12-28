@@ -13,6 +13,9 @@ chbFigure("fill-the-determinant", (function () {
     return m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1]) - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0]) + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]);
   }
   function same(st, k) { return st.filter(function (j) { return j === st[k]; }).length > 1; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -36,7 +39,7 @@ chbFigure("fill-the-determinant", (function () {
       }
       out += line("axis", 216, 58, 216, 154) + line("axis", 380, 58, 380, 154) + text("num", 394, 111, "=");
       z = m.value;
-      return out + text("lab", 426, 112, Math.abs(z) < 0.005 ? "0" : (z < 0 ? "\u2212" : "") + Math.abs(z).toFixed(2)) + text("num", 298, 190, vi ? "một hàng cho mỗi electron" : "a row for each electron") + text("num", 298, 208, vi ? "một cột cho mỗi trạng thái" : "a column for each state");
+      return decimals(out + text("lab", 426, 112, Math.abs(z) < 0.005 ? "0" : (z < 0 ? "\u2212" : "") + Math.abs(z).toFixed(2)) + text("num", 298, 190, vi ? "một hàng cho mỗi electron" : "a row for each electron") + text("num", 298, 208, vi ? "một cột cho mỗi trạng thái" : "a column for each state"), t);
     },
   };
 })());

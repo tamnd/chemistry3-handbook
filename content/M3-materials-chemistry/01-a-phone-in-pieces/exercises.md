@@ -11,7 +11,7 @@ The phone of @ex:phn-fall falls again, this time from a low table, 0.80 m high.
 
 - *(a)* How much energy does it bring down?
 - *(b)* A thin carpet stops it within 8.0 mm. Find the mean force.
-- *(c)* The stone beside the carpet stops it within 0.40 mm. Do you need the energy again, or is there a shorter way?
+- *(c)* The stone beside the carpet stops it within 0.40 mm. Do you need the energy again, or is there a shorter way? The line in @fig:phn-way-to-stop has the idea.
 :::
 
 ::: exercise exr:phn-door-handle {level=1 kind=context}
@@ -27,7 +27,7 @@ The phone of @ex:phn-fall falls again, this time from a low table, 0.80 m high.
 A drinking glass, a coin, a comb, a brick, a bone and a bicycle tyre.
 
 - *(a)* *What you see.* Which of them are clear, which ones shine, and which ones give way under your thumb?
-- *(b)* *What is inside.* Put each one into a family by what holds it.
+- *(b)* *What is inside.* Put each one into a family by what holds it. The four small pictures of @fig:phn-families help.
 - *(c)* *What we write.* For three of them you can write one formula or one repeat unit. Which three, and why not for the others?
 :::
 
@@ -46,7 +46,7 @@ Three soft bars and three cold drawn bars of steel 304 ELC came from one melt [@
 
 - *(a)* Which quotient is larger, that of the yields or that of the strengths?
 - *(b)* For each of the two states, find strength over yield. What does this number tell a person who fears that a part bends slowly and then more and more?
-- *(c)* A frame may get no dent that stays. Which of the four numbers do you look at?
+- *(c)* A frame may get no dent that stays (look at the two frames in @fig:phn-same-job). Which of the four numbers do you look at?
 - *(d)* A colleague writes "304: 745 MPa" on a note. Why is this note dangerous, although the number is right twice?
 :::
 
@@ -67,7 +67,7 @@ Two cups and one floor. The cups are invented, and so are the areas.
 A box shall protect what lies in it. The maker says: the mean force may be 50 times the weight and not more.
 
 - *(a)* Find a formula for the way of stopping $d$ that the box needs for a fall from the height $h$.
-- *(b)* Which quantity is missing in your formula? Does this surprise you?
+- *(b)* Which quantity is missing in your formula?
 - *(c)* What is $d$ for 1.0 m and for 1.5 m?
 - *(d)* Foam can be pressed to about a third of its thickness, and then it is hard. How thick must the foam be for 1.0 m?
 :::

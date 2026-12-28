@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-03-dirty-blank from figs/A3/a3-03-lower.py, function dirty; fig:det-dirty -->
-<metadata id="m3-figure">{"name": "a3-03-dirty-blank", "source": "figs/A3/a3-03-lower.py", "function": "dirty", "labels": ["fig:det-dirty"], "sha256": "8616065d1d3bc3b3c02d79aedc4bac50cf9badd9f8e1b759932fa90c31486436", "kind": "graph", "sidecar": "7a9581c564f07b2d8a2460019331843f6845fa7bf035225855dd92c1ef1e065f", "alt": "Four bars, each with a blue part for the instrument and a hatched orange part for the iron in the blank. As it is: 4 and 9, limit 11.9 micrograms in a litre. A quieter instrument: 1 and 9, limit 10.4. A clean hood: 4 and 1, limit 7.4. No iron in the blank: 4 and nothing, limit 6.6."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-dirty-blank", "source": "figs/A3/a3-03-lower.py", "function": "dirty", "labels": ["fig:det-dirty"], "sha256": "8616065d1d3bc3b3c02d79aedc4bac50cf9badd9f8e1b759932fa90c31486436", "kind": "graph", "sidecar": "26689fddf15642de0e3569351d8aab7f2b0654992e6e567e7035f14192acd0a8", "alt": "Four bars, each with a blue part for the instrument and a hatched orange part for the iron in the blank. As it is: 4 and 9, limit 11.9 micrograms in a litre. A quieter instrument: 1 and 9, limit 10.4. A clean hood: 4 and 1, limit 7.4. No iron in the blank: 4 and nothing, limit 6.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 # The substances of film, lamps, board, cell, speaker and motor are from USGS General Information Product 167; frame and back are our own choice.
 inputs:
   - key: gap
-    label: {en: "Gap between two layers, mm", vi: "Khe giữa hai lớp, mm"}
+    label: {en: "Distance between two layers, mm", vi: "Khe giữa hai lớp, mm"}
     min: 0
     max: 20
     step: 1
@@ -42,7 +42,7 @@ say:
     en: "The cell with lithium and graphite, the speaker with a magnet of rare earths, and the heavy bit of tungsten that shakes the phone."
     vi: "Pin có liti và than chì, loa có nam châm đất hiếm, và mẩu vonfram nặng làm điện thoại rung."
   back:
-    en: "The back. Radio waves must go through it, so it is glass or plastic. A back of one piece of metal would need gaps."
+    en: "The back. Radio waves must go through it, so it is glass or plastic. A back of one piece of metal would need openings."
     vi: "Mặt lưng. Sóng vô tuyến phải đi qua được, nên nó bằng kính hoặc nhựa. Một mặt lưng liền bằng kim loại sẽ cần có khe hở."
 # A second calculation: the layers summed one by one, 8/7 mm each, with a gap before each layer but the first.
 checks:

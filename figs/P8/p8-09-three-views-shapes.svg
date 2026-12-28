@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure p8-09-three-views-shapes from figs/P8/p8-09-three-views-shapes.py, function three; fig:pck-three-views -->
-<metadata id="m3-figure">{"name": "p8-09-three-views-shapes", "source": "figs/P8/p8-09-three-views-shapes.py", "function": "three", "labels": ["fig:pck-three-views"], "sha256": "ba5604ab35d53b555ea689dcaaee40ffac9701bc6f155a48ee48b167ba8e74f7", "kind": "three-views", "alt": "Three panels. You see: a tilted glass with a jelly that does not run to the lower side. The particles: the ends of many rods of soap side by side in a honeycomb, with water between them. The signs: a line for the packing number p from 0 to 1, with ball up to a third, rod up to a half and sheet up to one, and a mark at 0.42 among the rods."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-three-views-shapes", "source": "figs/P8/p8-09-three-views-shapes.py", "function": "three", "labels": ["fig:pck-three-views"], "sha256": "6940875e9f599a5ed225e95a612e599a3430f91073abe1ba9ff358f8514ff224", "kind": "three-views", "alt": "Three panels. You see: a tilted glass with a jelly that does not run to the lower side. The particles: the ends of many rods of soap side by side in a honeycomb, with water between them. The signs: a line for the packing number p from 0 to 1, with ball up to a third, rod up to a half and sheet up to one, and a mark at 0.42 among the rods."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

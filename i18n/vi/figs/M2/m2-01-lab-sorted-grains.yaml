@@ -1,0 +1,5 @@
+"Four dark fields with four drawn grains in each. Box: grains with right angles. Broken box: boxes with a piece cut off. Other angles: flat grains with slanted corners. Not clear: round grains without a corner.": "Bốn ô sẫm màu, mỗi ô vẽ bốn hạt. Hộp: hạt có góc vuông. Hộp vỡ: hộp bị mất một mẩu. Góc khác: hạt dẹt có góc xiên. Không rõ: hạt tròn không có góc."
+"\\textbf{box}": "\\textbf{hộp}"
+"\\textbf{broken box}": "\\textbf{hộp vỡ}"
+"\\textbf{other angles}": "\\textbf{góc khác}"
+"\\textbf{not clear}": "\\textbf{không rõ}"

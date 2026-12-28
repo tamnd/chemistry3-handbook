@@ -19,6 +19,7 @@ You pour a little yeast in water into a cup of peroxide on a pocket scale, and a
 An adult stays at the table from the first cup to the last rinse. No child under six years is in the room.
 
 - **Wear:** safety glasses for everybody at the table, the whole time, gloves for the one who pours, and an old shirt. Foam throws small drops, and peroxide irritates the eyes and takes the colour out of cloth. Open the bag of yeast slowly, so that you breathe no dust.
+- **Allergy:** ask everybody first. A person with an allergy to yeast or to moulds does not do this lab and is not in the room, and this holds for the adult too. If lips, face or tongue swell, or if somebody struggles to breathe, call the emergency number at once [@nhsanaphylaxis2026].
 - **Open cups only.** The first cup makes about 400 mL of oxygen, and a closed vessel can burst. Take light, wide cups that hold half a litre. They have room for all the foam.
 - **It gets warm.** The first cup can get 15 degrees warmer. Do not put your face over a cup, and open a window. Oxygen makes a flame burn faster, so there is no flame near.
 - **Do not mix:** no vinegar, no other acid and no cleaner comes near the peroxide, also not afterwards in the sink. Take peroxide of 3 percent and no stronger.

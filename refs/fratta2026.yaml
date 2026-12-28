@@ -1,0 +1,15 @@
+key: fratta2026
+type: article
+title: "High-Performance SiPM Detection Module for Ultra-Fast Time-Resolved Measurements"
+authors: [G. Fratta, P. Daniele, I. Labanca, M. Penna, G. Acconcia, A. Gola, I. Rech]
+journal: "Sensors"
+year: 2026
+volume: "26"
+issue: "10"
+pages: "3072"
+doi: 10.3390/s26103072
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Only the abstract read, for the usual limit of 5 percent of the flashes."
+uses:
+  P9/02: "At most five flashes of a hundred may give a photon."

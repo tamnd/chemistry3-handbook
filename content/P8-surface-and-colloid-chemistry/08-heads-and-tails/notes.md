@@ -22,7 +22,7 @@ We say *ball* for the micelle from the second section on, and a pupil may think 
 
 ## Where it goes
 
-Chapter 9 of this volume asks which shapes tails and heads can make, and the number $4\pi l^3/3v$ of @sec:mcl-why-not-larger is where it begins. Chapter 11 has the push between two charged drops, and Chapter 12 has foams and emulsions, where the free soap comes back twice. The scum of hard water is in Volume E1 (@sec:soa-one-takes-two). How medicines travel in such carriers belongs to Volume B12, and products for the house to Volume T12.
+Chapter 9 of this volume asks which shapes tails and heads can make, and the number $4\pi l^3/3v$ of @sec:mcl-why-not-larger is where it begins. Chapter 11 has the push between two charged drops, and Chapter 12 has films and foams, where the free soap comes back twice. Emulsions are in Chapter 13. The scum of hard water is in Volume E1 (@sec:soa-one-takes-two). How medicines travel in such carriers belongs to Volume B12, and products for the house to Volume T12.
 
 ## Other books
 

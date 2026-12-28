@@ -1,0 +1,5 @@
+"bicyclo[2.1.0]pentane": "bicyclo[2{.}1{.}0]pentane"
+"bicyclo[3.1.0]hexane": "bicyclo[3{.}1{.}0]hexane"
+"bicyclo[4.1.0]heptane": "bicyclo[4{.}1{.}0]heptane"
+"spiropentane": "spiropentane"
+"Four molecules as plain lines. A ring of four, a ring of five and a ring of six each share one side with a ring of three. In spiropentane two rings of three have only one corner in common.": "Bốn phân tử vẽ bằng các nét đơn giản. Một vòng bốn, một vòng năm và một vòng sáu, mỗi vòng có chung một cạnh với một vòng ba. Trong spiropentane, hai vòng ba chỉ có chung một đỉnh."

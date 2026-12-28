@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p8-05-swing-the-pressure from figs/P8/p8-05-pictures.py, function swing; fig:sts-swing -->
-<metadata id="m3-figure">{"name": "p8-05-swing-the-pressure", "source": "figs/P8/p8-05-pictures.py", "function": "swing", "labels": ["fig:sts-swing"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "apparatus", "alt": "A bed of grains, two times. On the left the pressure is high: a mixture goes in below, the strongly held gas stays, and the other gas leaves above. On the right the pressure is low: the held gas leaves the grains and goes out."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-swing-the-pressure", "source": "figs/P8/p8-05-pictures.py", "function": "swing", "labels": ["fig:sts-swing"], "sha256": "974959056018cb95a2c508c016f8db9a62136ac9fed370af9c5385a5068ade92", "kind": "apparatus", "alt": "A bed of grains, two times. On the left the pressure is high: a mixture goes in below, the strongly held gas stays, and the other gas leaves above. On the right the pressure is low: the held gas leaves the grains and goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

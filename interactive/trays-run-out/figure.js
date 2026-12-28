@@ -13,6 +13,9 @@ chbFigure("trays-run-out", (function () {
     var loss = 2 * (100 - back) / 100, end = loss > 0 ? STOCK / loss : Infinity, ran = Math.min(time, end);
     return { empty: time >= end - 1e-9 ? 0 : STOCK - loss * time, ran: ran, end: end };
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -31,7 +34,7 @@ chbFigure("trays-run-out", (function () {
         out += text(X1, 18, (vi ? "dừng sau " : "stops after ") + end.toFixed(2) + " s", "end", STOP);
       }
       out += '<line x1="' + X(v.time).toFixed(1) + '" y1="' + Y0 + '" x2="' + X(v.time).toFixed(1) + '" y2="' + Y1 + '" stroke-width="1" ' + ink("stroke", "#6B7280") + "/>";
-      return out + '<circle cx="' + X(v.time).toFixed(1) + '" cy="' + Y(m.empty).toFixed(1) + '" r="5" ' + ink("fill", m.empty > 0 ? LINE : STOP) + "/>";
+      return decimals(out + '<circle cx="' + X(v.time).toFixed(1) + '" cy="' + Y(m.empty).toFixed(1) + '" r="5" ' + ink("fill", m.empty > 0 ? LINE : STOP) + "/>", t);
     },
   };
 })());

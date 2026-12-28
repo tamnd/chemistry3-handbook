@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-04-check-egg-map from figs/E3/e3-04-check-egg-map.py, function check; fig:egg-check-map -->
-<metadata id="m3-figure">{"name": "e3-04-check-egg-map", "source": "figs/E3/e3-04-check-egg-map.py", "function": "check", "labels": ["fig:egg-check-map"], "sha256": "db7b7365bea74e52f92dc3a12eabc4b641bc1d1b3d55ba79ad4af81ea0d8853e", "kind": "map", "alt": "The map of time and temperature with the solid line of the yolk and the dashed line of the white, and three dots. P is at 67 degrees Celsius and 60 minutes, between the lines. Q is at 75 degrees and 30 minutes, right of both. R is at 65 degrees and 10 minutes, left of both."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-check-egg-map", "source": "figs/E3/e3-04-check-egg-map.py", "function": "check", "labels": ["fig:egg-check-map"], "sha256": "63509ffbd6e4fe8ed0ddec36b38633babfcb65835e34730d7ebe5d2180d61b13", "kind": "map", "alt": "The map of time and temperature with the solid line of the yolk and the dashed line of the white, and three dots. P is at 67 degrees Celsius and 60 minutes, between the lines. Q is at 75 degrees and 30 minutes, right of both. R is at 65 degrees and 10 minutes, left of both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

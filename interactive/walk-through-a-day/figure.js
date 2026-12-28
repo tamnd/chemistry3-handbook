@@ -9,6 +9,9 @@ chbFigure("walk-through-a-day", (function () {
   function X(h) { return X0 + h / 24 * (X1 - X0); }
   function Y(p) { return Y0 - p / 500 * (Y0 - Y1); }
   function sum(v) { return 8 * v.a + 13 * v.b + 3 * v.c; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -29,7 +32,7 @@ chbFigure("walk-through-a-day", (function () {
       for (k = 0; k <= 500; k += 100) out += axis(X0 - 4, Y(k), X0, Y(k)) + text(X0 - 7, Y(k) + 3.5, k, "end");
       out += '<line x1="' + X0 + '" y1="' + Y(m.mean).toFixed(1) + '" x2="' + X1 + '" y2="' + Y(m.mean).toFixed(1) + '" stroke-width="1.5" stroke-dasharray="6 4" ' + ink("stroke", DARK) + "/>";
       out += text(12, 16, vi ? "công suất, W" : "power, W", "start") + text((X0 + X1) / 2, 230, vi ? "thời gian, h" : "time, h");
-      return out + text(X0 + 8, Y1 + 14, (vi ? "diện tích: " : "area: ") + m.area.toFixed(1) + " MJ", "start");
+      return decimals(out + text(X0 + 8, Y1 + 14, (vi ? "diện tích: " : "area: ") + m.area.toFixed(1) + " MJ", "start"), t);
     },
   };
 })());

@@ -17,6 +17,9 @@ chbFigure("group-builder", (function () {
     return out;
   }
   function number(x) { return (x < 0 ? MINUS : "+") + Math.abs(x).toFixed(1); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -63,7 +66,7 @@ chbFigure("group-builder", (function () {
       var above = up <= cy;
       text("num", 318, (above ? cy + 12 : cy - 4), (vi ? "đo được " : "measured ") + number(m.heat), "start", ORANGE);
       text("num", 318, (above ? up - 4 : up + 12), (vi ? "hoá đơn " : "bill ") + number(m.bill), "start", BLUE);
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());
