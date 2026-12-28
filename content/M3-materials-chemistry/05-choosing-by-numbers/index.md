@@ -41,7 +41,7 @@ After this chapter you can:
 The answers are these. In question 1 it is the rubber, and the number is Young's modulus $E$. In question 2, *stiff* tells how little a thing gives way, and *strong* tells which stress it can bear at all. In question 3 it is $r^2 = (S/c)^{1/2}$. In question 4 the slope is 2, and $y = c\,x^2$ (@sec:plt-ticks-log).
 
 ::: informal (What you need about modulus and strength)
-Pull a rod with the force $F$. The stress is the force divided by the section, $\sigma = F/A$. The strain is the stretch divided by the length. For a small pull the two are proportional, and the factor is Young's modulus: $\sigma = E\,\varepsilon$. We give $E$ in GPa, a billion newtons on a square metre. The yield strength $\sigma_\mathrm{y}$ is the stress at which a metal stays bent. We give it in MPa. A ceramic or a wood does not stay bent, it breaks, and then we take the stress at which it breaks. All three belong to the *material*, and not to the size of the piece.
+Pull a rod with the force $F$. The stress is the force divided by the section, $\sigma = F/A$. The strain is the stretch divided by the length. For a small pull the two are proportional, and the factor is Young's modulus: $\sigma = E\,\varepsilon$ (@def:tou-young-modulus). We give $E$ in GPa, a billion newtons on a square metre. The yield strength $\sigma_\mathrm{y}$ is the stress at which a metal stays bent (@def:tou-yield). We give it in MPa. A ceramic or a wood does not stay bent, it breaks, and then we take the stress at which it breaks. All three belong to the *material*, and not to the size of the piece.
 :::
 
 ## Predict

@@ -77,7 +77,7 @@ Strength against density, with the line of the slope 1.5 through steel 1025. For
 
 Look how the dots have moved. On the map of stiffness the metals sit close together. Here copper, with 70 MPa, lies far below the titanium alloy, with 827. The strength of a metal depends on what somebody did to it, by alloying, rolling or heating. The modulus depends on the bonds, and those hardly care.
 
-And look at glass and concrete. In a pull concrete bears 2 to 5 MPa. A ceramic has strong bonds, but it also has small cracks, and a crack opens in a pull. That is the subject of the fracture toughness, and no line on *this* map shows it.
+And look at glass and concrete. In a pull concrete bears 2 to 5 MPa. A ceramic has strong bonds, but it also has small cracks, and a crack opens in a pull. That is the subject of the fracture toughness (@def:tou-fracture-toughness), and no line on *this* map shows it.
 
 ## Two limits at once {#sec:idx-two-limits}
 
