@@ -68,11 +68,11 @@ The levels of a pair of metals, drawn for the order only. Eight electrons fill t
 
 ## Five, and a warning {#sec:cbl-five}
 
-Can one go further? In a quadruple bond the fifth d orbital of each metal is busy, for it holds the chlorides. Take most of the neighbours away, and it becomes free for a second δ bond. In 2005 a pair of chromium atoms was made with only one large carbon group on each. Five electrons from each chromium atom, five pairs, and a distance of 183.5 pm [@wikipediaquintuplebond2026; @hlincik2025]. In a pair of 2007 it is 180.3 pm [@wikipediaquintuplebond2026].
+Can one go further? In a quadruple bond the fifth d orbital of each metal is busy, for it holds the chlorides. Take most of the neighbours away, and it becomes free for a second δ bond. In 2005 a pair of chromium atoms was made with only one large carbon group on each, which also touches the other chromium atom loosely. Five electrons from each chromium atom, five pairs, and a distance of 183.5 pm [@wikipediaquintuplebond2026; @hlincik2025]. In a pair of 2007 it is 180.3 pm [@wikipediaquintuplebond2026].
 
 So there it is, a quintuple bond. Is it five times a bond?
 
-An answer of 2025: a large computation counts how many electrons are really in the clouds that bind, and how many in those that loosen. It gives an effective bond order of 3.4 and not 5 [@hlincik2025]. The electrons in the weak δ clouds do not stay where the simple picture puts them. They spend much of their time in the clouds that loosen.
+An answer of 2025: a large computation counts how many electrons are really in the clouds that bind, and how many in those that loosen. It gives an effective bond order of 3.4 and not 5 [@hlincik2025]. The electrons in the weak δ clouds do not stay where the simple picture puts them. A part of them is in the clouds that loosen.
 
 Nobody is wrong here. "Five" is a count of pairs in a simple picture. "3.4" is a result of a better one. "183.5 pm" is a measurement. *Three sentences of three kinds.* Whoever says "quintuple bond" should know which of the three he means.
 
@@ -82,7 +82,7 @@ Nobody is wrong here. "Five" is a count of pairs in a simple picture. "3.4" is a
 Two pairs of bare atoms in the gas, chromium with chromium and copper with copper: length, pairs, and the energy to part them [@hlincik2025].
 :::
 
-Two chromium atoms alone in the gas are 168 pm apart, and one counts six pairs between them. Two copper atoms are 222 pm apart with a single pair. Which is harder to part? Copper: 201 kJ/mol against 148 [@hlincik2025]. The shorter bond with the many pairs is the weaker one.
+Two bare chromium atoms in the gas are 168 pm apart, and one counts six pairs between them. Two copper atoms are 222 pm apart with a single pair. Which is harder to part? Copper: 201 kJ/mol against 148 [@hlincik2025]. The shorter bond with the many pairs is the weaker one.
 
 With carbon you are used to something else. There a shorter bond is a stronger one, nearly always. Metals do not keep to it. The clouds that bind have different sizes, and what is best for one pair is too far or too near for another.
 
@@ -101,7 +101,7 @@ So here is a rule for reading. Before you say "short, so many pairs", ask three 
 Four pairs of metals on one axis. The small drawing beside each mark shows the neighbours and the bridges.
 :::
 
-1. Pairs B and C are of the same metal and have the same bond order by the count. Give a reason why B is shorter.
+1. Pairs B and C are both of tungsten. B has three pairs and C has four. Give a reason why B is still the shorter one.
 2. Pair D is longer than pair A. Does it have fewer pairs?
 3. For which pair would you trust the sentence "the metals hold each other" most, and why?
 4. What would you ask before you compare A with C?
