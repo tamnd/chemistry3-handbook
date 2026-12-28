@@ -1,7 +1,7 @@
 ---
 title: Cân bằng là một bài toán tuyến tính
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/03-balancing-is-linear.md
-source_hash: dd23b108
+source_hash: 8906f51c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -96,6 +96,8 @@ Hãy đọc bảng (d) theo từng hàng. Nó nói $3\nu_1 + \nu_4 = 0$, rồi $
 ::: simulation sim:eqp-balance (Cân bằng bằng số nguyên) {sim=balance}
 Bạn đưa cho chương trình một danh sách công thức kèm điện tích, và nó trả lại mọi nghiệm của $A\nu = 0$. Nó không bao giờ dùng số thập phân, nên không có gì bị làm tròn. Chúng tôi đã thử nó với 20 phương trình có một số tự do, trong đó có cái cốc của chương này. Ở mỗi phương trình, mọi nguyên tử và mọi điện tích đều ra đúng bằng không. Có một dòng mà ít ai cân bằng được bằng cách thử:
 $$ \ce{K4Fe(CN)6 + 6H2SO4 + 6H2O -> 2K2SO4 + FeSO4 + 3(NH4)2SO4 + 6CO} $$
+
+Đây là một bài tập đếm, không phải một thí nghiệm để làm thử: carbon monoxide, CO, là một chất khí độc.
 :::
 
 ## Không có đáp án, hoặc có quá nhiều {#sec:eqp-free-numbers}

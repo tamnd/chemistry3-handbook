@@ -37,7 +37,8 @@ Read the rules once with the person who will sit at the table with you. The safe
 ## If something goes wrong {#sec:m2-first-aid}
 
 - **Call the emergency number at once** when somebody chokes, cannot breathe, has a seizure or cannot be awakened. Do the same when somebody has swallowed, or may have swallowed, a battery. Do not wait for signs [@poisoncontrolfirstaid2026; @poisoncontrolbattery2026].
-- **Call the poison centre** when anything else was swallowed or is in an eye, and also when a child has eaten salt by the spoon. Do not make the person vomit [@poisoncontrolfirstaid2026].
+- **Call the poison centre** when anything else was swallowed, and also when a child has eaten salt by the spoon. Do not make the person vomit [@poisoncontrolfirstaid2026].
+- **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **If you are not sure, call.**
 
 ## Why so little is on the table {#sec:m2-why-so-little}
