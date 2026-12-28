@@ -16,7 +16,7 @@ A knocking engine wastes petrol and wears out. An engine that can squeeze harder
 
 Did nobody ask about the lead? Somebody did, and this makes the story worth telling. That lead is a poison has been known for two thousand years. In 1924 workers who made the additive fell ill, and 15 of them died. In May 1925 the sale was stopped, and a panel of experts got seven months for its answer [@lewis1985].
 
-Seven months were too short, the panel wrote, to see a slow poisoning. It found "no good grounds for prohibiting" the petrol. And then it wrote the sentence that should have saved the case: if the use spreads, "longer experience may show" a harm that seven months could not show. The study "must not be allowed to lapse" [@lewis1985].
+Seven months were too short, the panel wrote, to see a slow poisoning. It found "no good grounds for prohibiting" the petrol, as long as "proper regulations" control how it is sold and used. And then it wrote the sentence that should have saved the case: if the use spreads, "longer experience may show" a harm that seven months could not show. The study "must not be allowed to lapse" [@lewis1985].
 
 It lapsed. A rule that the makers had to obey came in the 1970s, almost fifty years later.
 
@@ -24,13 +24,13 @@ It lapsed. A rule that the makers had to obey came in the 1970s, almost fifty ye
 
 ## Up and down {#sec:www-up-and-down}
 
-How much lead was it? In 1973 about 200,000 tons a year went into the petrol of the United States [@epa1996]. These are short tons, so it is 181,000 t. All of it left through the exhaust pipes, as fine dust, beside the houses and the schools.
+How much lead was it? In 1973 about 200,000 tons a year went into the petrol of the United States [@epa1996]. These are short tons, so it is 181,000 t. Some of it stayed in the engines and the exhaust pipes. The rest came out as fine dust, beside the houses and the schools.
 
 ::: figure fig:www-lead-goes-up-and-down {fig=t3-01-lead-goes-up-and-down width=1}
 Lead in the petrol of the United States. Filled points: counted for the transport of the country [@sznopek2006]. Open squares: the round numbers of the environment office for 1973 and 1995 [@epa1996], in tonnes. For the years before 1973 we found no table, so the climb is dotted and has no shape that you may trust.
 :::
 
-The law took the lead out in steps: 1.7 g in a gallon from 1975, then less each year [@epalead1973]. In 1985 the limit fell to 0.5 g, and in 1986 to 0.1 g [@epalead1985]. On 1 January 1996 the last litre for cars was sold [@epa1996].
+The law took the lead out in steps: 1.7 g in a gallon from 1975, then less each year [@epalead1973]. In 1985 the limit fell to 0.5 g, and in 1986 to 0.1 g [@epalead1985]. From 1 January 1996 on it was forbidden to sell it for cars on the road [@epa1996].
 
 Something odd had helped. From 1975 on new cars had a catalyst in the exhaust, and lead spoils it. So these cars needed petrol without lead, for the sake of the *machine* [@epalead1973; @epa1996]. The machine could not wait fifty years. It failed at once, and in front of its owner.
 
@@ -80,7 +80,7 @@ Compare the two columns of @fig:www-tested-and-not-tested. Left stand the questi
 *Look back.* The whole sentence accuses nobody. It is a list of the next tests.
 :::
 
-Is this fair to the people of 1928? They could not measure one part in a billion in the air. The gas was first found over the open sea in 1973 [@cotton2019], more than forty years later. So we do not say that they should have *known* the answer. We say that they could have written down the *question*. A panel did it in 1926, and this one sentence is the best thing in that report.
+Is this fair to the people of 1928? They could not measure one part in a billion in the air. The first report that such gases are in the air over the open sea came in 1973 [@cotton2019], more than forty years later. So we do not say that they should have *known* the answer. We say that they could have written down the *question*. A panel did it in 1926, and this one sentence is the best thing in that report.
 
 ::: figure fig:www-check-the-missing-column {fig=t3-01-check-the-missing-column width=1}
 For question 2. Three products with their tests. The products are invented.
