@@ -12,9 +12,9 @@ A rock has forty squares, and all have the same mass. A part of the rock is melt
 
 Before you begin, write down your guess. A tenth of the rock is melted, and twenty guests look for a place. How many of them end up in the melt? My guess: ______
 
-::: lab lab:ppm-beads-and-seats (Twenty guests look for a place) {kind=activity kit=kitchen adult=true materials="paper 2 pieces"}
+::: lab lab:ppm-beads-and-seats (Twenty guests look for a place) {kind=activity kit=kitchen,models adult=true materials="paper 2 pieces, scissors 1 piece"}
 
-**Before you start.** This takes about 40 minutes. You need two sheets of paper, blunt scissors and a pencil. Small slips can choke a small child, so no child under six years and no animal is in the room until all slips are put away. A child cuts beside an adult. Cut at a table, sitting, and put the scissors away before the first draw.
+**Before you start.** This takes about 40 minutes. You need two sheets of paper, blunt scissors and a pencil. Small slips can choke a small child, so no child under six years and no animal is in the room until all slips are put away. An adult cuts for a child. Cut at a table, sitting, and put the scissors away before the first draw.
 
 **Help.** Call the emergency number at once when somebody chokes or cannot breathe. Write the number here before you begin: ____________.
 
