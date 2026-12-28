@@ -36,7 +36,7 @@ $$ Lk = Tw + Wr . $$ {#eq:pkg-lk-tw-wr}
 A ring of 5250 pairs with three missing turns. At rest it would have 500. Its three missing turns can sit in the twist or in the coil, and the sum is 497 in each picture.
 :::
 
-Step through @fig:pkg-twist-to-writhe. In the first picture the ring lies open, and the helix is 497 turns wide and strained. In the last one it has all 500 turns, and it passes over itself three times, −1 each. *The missing turns can move, and they cannot leave.*
+Step through @fig:pkg-twist-to-writhe. In the first picture the ring lies open, and the helix has only 497 turns and is strained. In the last one it has all 500 turns, and it passes over itself three times, −1 each. *The missing turns can move, and they cannot leave.*
 
 How many turns should be there? Take the number of pairs and divide by 10.5. We call this $Lk_0$, the number at rest. The missing part is usually given as a share, $(Lk - Lk_0)/Lk_0$, for a share does not depend on the size of the ring.
 
@@ -47,9 +47,9 @@ How many turns should be there? Take the number of pairs and divide by 10.5. We 
 
 *Missing:* $0.06 \times 476 = 29$ turns. So $Lk = 447$.
 
-*The coil:* $Wr = -29$. Two parts of the ring wind round each other and make 29 crossings, one for each 172 pairs, or for each 57 nm of thread.
+*The coil:* $Wr = -29$. Two halves of the ring wind round each other and make 29 crossings. Between two crossings lie $5000/(2\times29) = 86$ pairs of each half, or 29 nm.
 
-*Is this easy to bend?* The arms between two crossings are about as long as the persistence length. A slim coil is just what a thread of this stiffness can do.
+*Is this easy to bend?* 29 nm is less than the persistence length of 50 nm. So each short piece bends only a little, and only the two ends of the coil must turn round sharply. A slim coil is cheap.
 :::
 
 The six percent are a measured value: rings from cells have shares close to $-0.06$ [@courey1983]. For a whole chromosome the numbers get large.
