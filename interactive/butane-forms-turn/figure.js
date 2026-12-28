@@ -41,7 +41,7 @@ chbFigure("butane-forms-turn", (function () {
       out.push('<line class="axis" x1="' + X(0) + '" x2="' + X(0) + '" y1="36" y2="178"/><line class="axis" x1="' + X(0) + '" x2="' + X(360) + '" y1="178" y2="178"/>');
       [0, 5, 10, 15].forEach(function (s) { text("num", X(0) - 5, Y(s) + 3.5, String(s), "end"); });
       [0, 60, 120, 180, 240, 300, 360].forEach(function (s) { text("num", X(s), 192, String(s), "middle"); });
-      text("num", X(180), 210, vi ? "góc giữa hai nhóm metyl, độ" : "angle between the methyl groups, degrees", "middle");
+      text("num", X(180), 210, vi ? "góc giữa hai nhóm methyl, độ" : "angle between the methyl groups, degrees", "middle");
       text("num", X(0) - 18, 22, vi ? "năng lượng, kJ/mol" : "energy, kJ/mol", "start");
       for (a = 0; a <= 360; a += 3) d.push((a ? "L" : "M") + t.f2(X(a)) + " " + t.f2(Y(energy(a))));
       out.push('<path d="' + d.join(" ") + '" fill="none" stroke="' + BLUE + '" stroke-width="2"/>');
