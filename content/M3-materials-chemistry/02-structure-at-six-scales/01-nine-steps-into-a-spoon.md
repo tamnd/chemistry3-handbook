@@ -22,7 +22,7 @@ Now look back at the ten pictures. The first three belong to the spoon, and the 
 The **microstructure** of a material is all that lies between the unit cell and the shape of the part: how large its crystals are and how they lie, where they meet, which other solids and which pores are among them.
 :::
 
-We draw one honest line under this. Our spoon is a model of plain iron. A real table spoon is mostly stainless steel, which has chromium in it and often nickel, and the most common kind has a face-centred cell [@wikipediastainlesssteel2026]. The steps stay the same. The words on the last two change a little.
+We draw one honest line under this. Our spoon is a model of plain iron. A real table spoon is mostly stainless steel, which has chromium in it and often nickel, and the most common kind has a face-centred cell [@wikipediastainless2026]. The steps stay the same. The words on the last two change a little.
 
 ## A line of lengths {#sec:spo-line-of-lengths}
 

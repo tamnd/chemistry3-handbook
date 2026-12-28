@@ -1,0 +1,11 @@
+key: wikipediagranite2026
+type: web
+title: "Granite"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Granite
+accessed: 2026-12-28
+open: true
+note: "Granite is made mostly of quartz, feldspars and mica. The word comes from the Latin granum, a grain."
+uses:
+  M3/02: "The minerals of granite and its name."

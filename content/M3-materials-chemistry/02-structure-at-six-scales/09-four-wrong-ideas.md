@@ -21,7 +21,7 @@ Four ideas stand in the way of this chapter. We found no study that counts how c
 
 **What is wrong.** A face appears where a crystal grows freely. In the spoon each one ran into its neighbours (@sec:spo-where-is-the-glitter). The order inside is there all the same, and X-rays show it.
 
-**A test.** Break a loaf sugar into bits. The lump had no shining faces as a whole. What do you see on its broken side with a lens?
+**A test.** A lump of sugar has no shining faces as a whole. Let it fall apart. What do you see on its broken side with a lens?
 :::
 
 ::: misconception mis:spo-a-border-is-a-crack (A grain boundary is a crack)
