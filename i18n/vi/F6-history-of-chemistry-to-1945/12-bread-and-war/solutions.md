@@ -109,7 +109,7 @@ Hermann Staudinger đã viết trước công chúng trong năm ấy, và ông k
 
 ::: solution exr:brd-one-acre
 1. $11{,}9/4{,}5 = 2{,}6$ và $36{,}4/4{,}5 = 8{,}1$ người ăn bánh mì.
-2. $4047/2{,}64 = 1530$ m² khi không có và $4047/8{,}09 = 500$ m² khi có. Đó là khoảng cách giữa sáu sân quần vợt và hai sân.
+2. $4047/2{,}64 = 1530$ m² khi không có và $4047/8{,}09 = 500$ m² khi có. Khác nhau như sáu sân quần vợt và hai sân.
 3. $24{,}5/5 = 4{,}9$ bushel cho mỗi hundredweight.
 4. Tính bằng bushel thì không có gì thay đổi: giới hạn vẫn là 4,9 cho mỗi hundredweight. Tính bằng tiền thì giới hạn chỉ còn một nửa. Nếu giá muối ở đâu cũng như nhau thì nhà nông ở nước có giá rẻ sẽ dừng trước. Vậy là muối đi đến những thửa ruộng ở nơi bánh mì đắt, mà đó không phải lúc nào cũng là nơi người ta đói.
 :::
