@@ -73,7 +73,7 @@ Two beds that change their work. The valves are the only parts that move.
 Who does what in which minute. The times are our round numbers for a swing of the pressure.
 :::
 
-A pressure can change in seconds, so a pressure swing has short turns, and a small bed does a lot. To warm a tonne of beads takes hours, because heat goes slowly through a bed of grains (Chapter 6). So a temperature swing has long turns and large beds. It is the right choice when there is only a trace to remove, and the bed lasts for a day.
+A pressure can change in seconds, so a pressure swing has short turns, and a small bed does a lot. To warm a tonne of beads takes hours, because heat goes slowly through a bed of grains (Chapter 3 has the times). So a temperature swing has long turns and large beds. It is the right choice when there is only a trace to remove, and the bed lasts for a day.
 
 The machine in the room of a patient who needs more oxygen works in this way. A zeolite holds the nitrogen of the air, and the rest goes on to the patient. We say this as an example of the swing. How such a machine is set is the work of a doctor.
 

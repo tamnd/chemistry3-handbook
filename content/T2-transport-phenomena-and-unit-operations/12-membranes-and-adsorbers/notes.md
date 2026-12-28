@@ -10,7 +10,7 @@ The membrane with 1 L/(m² h bar) for water and 0.05 L/(m² h) for salt is ours.
 
 The loading curves are equations that were fitted to measurements at 21 °C [@buchner2026]. Below 0.1 bar they go beyond the measured range. The curve for 100 °C is a model. It uses a heat of adsorption from other papers, which the same study names. The run with the bed of 273 mm is measured, by the same people. They looked at pure gases and at mixtures without water.
 
-The numbers for real plants come from open papers: 3 kWh for sea water [@gude2020], and the heat and the electricity for carbon dioxide [@lizhang2024]. A study of plants in one country has 2.5 kWh or more for sea water, 0.48 kWh for salty water from wells and 0.37 kWh for water from rivers and lakes [@aumesquet2022].
+The numbers for real plants come from open papers: 3 kWh for sea water [@gude2020], and the heat and the electricity for carbon dioxide [@lizhang2024]. The introduction of one study gives 2.5 kWh or more for sea water, 0.48 kWh for ground water and 0.37 kWh for water from rivers and lakes [@aumesquet2022].
 
 The rule in the two upper curves of @fig:mbr-price-against-recovery is one pump at the last pressure, with no loss anywhere. Real pumps and real exchangers lose some percent each.
 
@@ -38,7 +38,7 @@ The front in this chapter keeps its shape. For a linear loading curve it does no
 
 The theory of the curves in @fig:mbr-loading-curves belongs to Volume P8. Channels that let water through and hold ions back are in Volume B1, and drinking water as a public work is in Volume E6. Volume E16 takes up the price of carbon dioxide from air, and Volume T8 puts pumps, columns and beds into one plant.
 
-This is the last chapter of the volume. It has used the coin of Chapter 1, the film of Chapter 4, the coefficient of Chapter 5, the bed of Chapter 6 and the column of Chapter 8. If one of them felt strange here, go back to it now. It will look simpler than the first time.
+This is the last chapter of the volume. It has used the coin of Chapter 1, the film of Chapter 4, the coefficient of Chapter 5, the bed of Chapter 6 and the column of Chapter 9. If one of them felt strange here, go back to it now. It will look simpler than the first time.
 
 ## Other books
 
