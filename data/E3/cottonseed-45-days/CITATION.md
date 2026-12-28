@@ -9,7 +9,7 @@
 - `extract/tocopherol.csv`: alpha- and gamma-tocopherol of the two oils in mg/kg. The values of day 0 are in the text of the paper. All others are read by eye from Figure 3, to about 5 mg/kg for the crude oil and 0.3 mg/kg for the refined one.
 - `extract/walnut.csv`: Table 1 of Caño-Ochoa and others. Rates of loss in mmol for each mole of triglyceride and day, in two stages, with the first and the last day of each stage. W is the walnut oil, W02 and W2 are the same oil with 0.2 and 2 percent of added alpha-tocopherol. An empty place means that the paper gives only one stage.
 
-`python3 -I fetch.py DIR` gets the two papers and looks for each number of the two tables in them. The numbers from the figure cannot be checked in this way, and no person has read them a second time.
+`python3 -I fetch.py DIR` gets the two papers and looks for each number of the two tables in them. The numbers from the figure cannot be checked in this way. The second reader of the chapter, a program and no person, read them again from the same figure and found the same values within these limits. The straight line through our gamma values of the crude oil falls by 12.05 mg/kg a day, and the line that the authors print in the figure falls by 12.06.
 
 ## What to know before you use them
 
