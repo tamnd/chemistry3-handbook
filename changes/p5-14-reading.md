@@ -1,0 +1,1 @@
+- Fixed: P5 Chapter 14: the first tooth of oxygen is read from a line through all ten teeth, one rounded number, and the sentence on argon in the summary.

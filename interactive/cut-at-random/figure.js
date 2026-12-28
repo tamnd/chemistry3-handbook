@@ -29,7 +29,7 @@ chbFigure("cut-at-random", (function () {
         var y = 34 + 21.5 * i, k = 0;
         parts.forEach(function (n, j) {
           var x = 14 + STEP * k, hue = INKS[j % 4];
-          if (n > 1) out.push('<line x1="' + t.f2(x) + '" y1="' + t.f2(y) + '" x2="' + t.f2(x + STEP * (n - 1)) + '" y2="' + t.f2(y) + '" style="stroke-width:1.2"/>');
+          if (n > 1) out.push('<line class="line" x1="' + t.f2(x) + '" y1="' + t.f2(y) + '" x2="' + t.f2(x + STEP * (n - 1)) + '" y2="' + t.f2(y) + '" style="stroke-width:1.2"/>');
           for (var b = 0; b < n; b++) out.push('<circle cx="' + t.f2(x + STEP * b) + '" cy="' + t.f2(y) + '" r="3.3" style="stroke:none;' + ink("fill", hue) + '"/>');
           k += n;
           if (j < parts.length - 1) out.push('<line x1="' + t.f2(14 + STEP * (k - 0.5) - 1.5) + '" y1="' + t.f2(y + 8) + '" x2="' + t.f2(14 + STEP * (k - 0.5) + 1.5) + '" y2="' + t.f2(y - 8) + '" style="stroke-width:1.8;' + ink("stroke", RED) + '"/>');

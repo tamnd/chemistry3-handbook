@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
-<!-- figure p5-14-library-always-answers from figs/P5/p5-14-library-always-answers.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-library-always-answers", "source": "figs/P5/p5-14-library-always-answers.py", "function": "draw", "labels": [], "sha256": "b05023185029585308da7127dd66b8f801d4cb8c50703c56270208f455656e71", "kind": "drawing", "alt": "A table with three columns: the gas in the tube, the best name of a library that does not have this gas, and the match number. Hydrogen chloride is called methane with 0.42, carbon monoxide is called nitrous oxide with 0.23, ammonia is called water with 0.14, acetylene is called methane with 0.04, hydrogen bromide is called carbon dioxide with 0.01."}</metadata>
+<!-- figure p5-14-library-always-answers from figs/P5/p5-14-library-always-answers.py, function draw; fig:unk-library -->
+<metadata id="m3-figure">{"name": "p5-14-library-always-answers", "source": "figs/P5/p5-14-library-always-answers.py", "function": "draw", "labels": ["fig:unk-library"], "sha256": "2c38b3e4a9bdc5a8a2f95cf959ad51aa81ed6910dfa5f485f5f21d4a7c223dba", "kind": "drawing", "alt": "A table with three columns: the gas in the tube, the best name of a library that does not have this gas, and the match number. Hydrogen chloride is called methane with 0.42, carbon monoxide is called nitrous oxide with 0.23, ammonia is called water with 0.14, acetylene is called carbon dioxide with 0.01, hydrogen bromide is called carbon dioxide with 0.01."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -275,19 +275,31 @@
 <use xlink:href="#glyph-0-4" x="45.929" y="95.705"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="137.994" y="95.705"/>
-<use xlink:href="#glyph-0-4" x="145.044" y="95.705"/>
-<use xlink:href="#glyph-0-2" x="149.032" y="95.705"/>
-<use xlink:href="#glyph-0-3" x="151.852" y="95.705"/>
-<use xlink:href="#glyph-0-10" x="156.653" y="95.705"/>
-<use xlink:href="#glyph-0-1" x="160.731" y="95.705"/>
-<use xlink:href="#glyph-0-4" x="165.567" y="95.705"/>
+<use xlink:href="#glyph-0-14" x="137.994" y="95.705"/>
+<use xlink:href="#glyph-0-10" x="141.813" y="95.705"/>
+<use xlink:href="#glyph-0-8" x="145.891" y="95.705"/>
+<use xlink:href="#glyph-0-6" x="149.211" y="95.705"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-12" x="153.699" y="95.705"/>
+<use xlink:href="#glyph-0-1" x="158.197" y="95.705"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-16" x="165.264" y="95.705"/>
+<use xlink:href="#glyph-0-0" x="169.779" y="95.705"/>
+<use xlink:href="#glyph-0-12" x="172.197" y="95.705"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-22" x="176.641" y="95.705"/>
+<use xlink:href="#glyph-0-0" x="181.014" y="95.705"/>
+<use xlink:href="#glyph-0-16" x="183.432" y="95.705"/>
+<use xlink:href="#glyph-0-4" x="187.947" y="95.705"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-18" x="271.177" y="95.705"/>
 <use xlink:href="#glyph-0-19" x="275.326" y="95.705"/>
 <use xlink:href="#glyph-0-18" x="277.289" y="95.705"/>
-<use xlink:href="#glyph-0-20" x="281.438" y="95.705"/>
+<use xlink:href="#glyph-0-25" x="281.438" y="95.705"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="15.447" y="114.352"/>

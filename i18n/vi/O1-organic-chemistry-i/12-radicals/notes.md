@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/O1-organic-chemistry-i/12-radicals/notes.md
-source_hash: 58f12457
+source_hash: ce18f673
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure b3-12-four-things-not-said from figs/B3/b3-12-four-things-not-said.py, function four_things; fig:pcr-four-things -->
-<metadata id="m3-figure">{"name": "b3-12-four-things-not-said", "source": "figs/B3/b3-12-four-things-not-said.py", "function": "four_things", "labels": ["fig:pcr-four-things"], "sha256": "69c52649e4132c1f5c38168a86fe6d7d6c16b43186f3ff07ee81f6fb44d2c89e", "kind": "drawing", "alt": "Above a box with a short double strand and its two primers. It says: there was a text between these two primers in the glass. Below four boxes with questions that the curve does not answer: living or dead, much or little, here or elsewhere, the whole or a piece."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-four-things-not-said", "source": "figs/B3/b3-12-four-things-not-said.py", "function": "four_things", "labels": ["fig:pcr-four-things"], "sha256": "7b9b694af2fbf5ffe6aa53960a856331f9dec05da587553ed5cbe86aa05e490d", "kind": "drawing", "alt": "Above a box with a short double strand and its two primers. It says: there was a text between these two primers in the glass. Below four boxes with questions that the curve does not answer: living or dead, much or little, here or elsewhere, the whole or a piece."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

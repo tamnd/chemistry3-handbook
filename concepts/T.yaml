@@ -634,19 +634,19 @@
     vi: công tách tối thiểu
   forms:
     en: [minimum work of separation]
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/01-the-lowest-price
   prerequisites: [chemical-potential]
 - id: reverse-osmosis
   term:
     en: reverse osmosis
     vi: sự thẩm thấu ngược
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/02-push-against-the-salt
   prerequisites: [osmotic-pressure]
 - id: concentration-polarization
   term:
     en: concentration polarization
     vi: phân cực nồng độ
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/03-salt-piles-up
   prerequisites: [stagnant-film, reverse-osmosis]
 - id: breakthrough-curve
   term:
@@ -654,7 +654,7 @@
     vi: đường cong thoát
   forms:
     en: [breakthrough curves]
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/05-a-front-that-walks
   prerequisites: [packed-bed]
 
 # T3 Green Chemistry
@@ -1054,19 +1054,19 @@
   term:
     en: contact process
     vi: quá trình tiếp xúc
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/02-three-steps-three-heats
   prerequisites: [chemical-equilibrium, catalyst]
 - id: interstage-absorption
   term:
     en: absorption between two beds
     vi: hấp thụ trung gian
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/05-taking-the-product-away
   prerequisites: [contact-process, gas-absorption]
 - id: heat-integration
   term:
     en: heat integration
     vi: tích hợp nhiệt
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/06-a-power-station-that-makes-acid
   prerequisites: [energy-balance, counter-current-flow]
 - id: chlor-alkali-process
   term:
@@ -1116,13 +1116,13 @@
   term:
     en: steam cracking
     vi: cracking hơi nước
-  home: T4/09-cracking
+  home: T4/09-cracking/01-a-chain-in-a-tube
   prerequisites: [radical, chain-reaction, feedstock]
 - id: quench
   term:
     en: quench
     vi: làm lạnh đột ngột
-  home: T4/09-cracking
+  home: T4/09-cracking/03-a-quarter-of-a-second
   prerequisites: [steam-cracking]
 - id: cracking-severity
   term:
@@ -1130,7 +1130,7 @@
     vi: độ khắc nghiệt của cracking
   forms:
     en: [cracking severity]
-  home: T4/09-cracking
+  home: T4/09-cracking/04-what-naphtha-gives
   prerequisites: [steam-cracking, selectivity]
 - id: wacker-process
   term:

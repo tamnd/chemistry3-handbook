@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure p5-14-wrong-match-is-proof from figs/P5/p5-14-wrong-match-is-proof.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-wrong-match-is-proof", "source": "figs/P5/p5-14-wrong-match-is-proof.py", "function": "draw", "labels": [], "sha256": "119b718ba2189d9eade4ae4b12a568c623077f85e36bfb0db924233c38df5016", "kind": "graph", "alt": "On the left a card with the words best match carbon monoxide 0.23, crossed out. On the right two bands over one axis: the measured one has two smooth hills around 2224, the one of carbon monoxide two hills with teeth around 2143. They hardly touch."}</metadata>
+<!-- figure p5-14-wrong-match-is-proof from figs/P5/p5-14-wrong-match-is-proof.py, function draw; fig:unk-wrong-match -->
+<metadata id="m3-figure">{"name": "p5-14-wrong-match-is-proof", "source": "figs/P5/p5-14-wrong-match-is-proof.py", "function": "draw", "labels": ["fig:unk-wrong-match"], "sha256": "043a2ae3e7010744c6e2dd7e7ef73cf9f79dc6b63d82c2580a560c28fa76359e", "kind": "graph", "alt": "On the left a card with the words best match carbon monoxide 0.23, crossed out. On the right two bands over one axis: the measured one has two smooth hills around 2224, the one of carbon monoxide two hills with teeth around 2143. They hardly touch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

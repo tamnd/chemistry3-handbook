@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.13pt" height="227.07pt" viewBox="0 0 371.13 227.07">
-<!-- figure p5-14-three-suspects-one-line from figs/P5/p5-14-three-suspects-one-line.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-three-suspects-one-line", "source": "figs/P5/p5-14-three-suspects-one-line.py", "function": "draw", "labels": [], "sha256": "f231b27c0df1458ae5db445cfbb450ce30dce2411bb83d876cf23b04060dabee", "kind": "graph", "alt": "Four rows over one axis from 1400 to 2400. The first has a single line at 2150. Carbon monoxide would show a comb of lines around it. Nitrous oxide would show a hill at 2224 many times as strong. Water would show many strong lines from 1400 to 1900. Only the row of carbon monoxide has a hook."}</metadata>
+<!-- figure p5-14-three-suspects-one-line from figs/P5/p5-14-three-suspects-one-line.py, function draw; fig:unk-three-suspects -->
+<metadata id="m3-figure">{"name": "p5-14-three-suspects-one-line", "source": "figs/P5/p5-14-three-suspects-one-line.py", "function": "draw", "labels": ["fig:unk-three-suspects"], "sha256": "029a036a12893fb91f3b8b05a999d3344aaa178f13928a776a088e875514b537", "kind": "graph", "alt": "Four rows over one axis from 1400 to 2400. The first has a single line at 2150. Carbon monoxide would show a comb of lines around it. Nitrous oxide would show a hill at 2224 many times as strong. Water would show many strong lines from 1400 to 1900. Only the row of carbon monoxide has a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -41,7 +41,7 @@ Some sizes that are good to remember:
 | air and air | 8 |
 | water and air | 11 |
 | water and water, slow | 400 |
-| milk and water, thin plates | 5000 |
+| milk and milk, thin plates | 5000 |
 
 Five questions for tomorrow:
 

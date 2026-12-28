@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="252.27pt" viewBox="0 0 369.43 252.27">
-<!-- figure p5-14-opening-five-bottles from figs/P5/p5-14-opening-five-bottles.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-opening-five-bottles", "source": "figs/P5/p5-14-opening-five-bottles.py", "function": "draw", "labels": [], "sha256": "9b2bbb17caf11b195960969916f1b5f51e62d69d0cb1d1caa04b24f1216af105", "kind": "graph", "alt": "Five strips under each other. A has two hills of teeth with a hole near 2143. B has groups of teeth and two deep places near 931 and 966. C has one deep place near 668 with fine teeth on both sides. D has a deep place near 1306 and groups of teeth. E is a flat line from 600 to 4000."}</metadata>
+<!-- figure p5-14-opening-five-bottles from figs/P5/p5-14-opening-five-bottles.py, function draw; fig:unk-opening -->
+<metadata id="m3-figure">{"name": "p5-14-opening-five-bottles", "source": "figs/P5/p5-14-opening-five-bottles.py", "function": "draw", "labels": ["fig:unk-opening"], "sha256": "0c2040f6cad640142d7c420ee7042fedfd76fb470fd1154e36289aaed52e9ed2", "kind": "graph", "alt": "Five strips under each other. A has two hills of teeth with a hole near 2143. B has groups of teeth and two deep places near 931 and 966. C has one deep place near 668 with fine teeth on both sides. D has a deep place near 1306 and groups of teeth. E is a flat line from 600 to 4000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

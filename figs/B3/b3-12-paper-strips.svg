@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.52pt" height="234.07pt" viewBox="0 0 343.52 234.07">
 <!-- figure b3-12-paper-strips from figs/B3/b3-12-paper-strips.py, function paper_strips; fig:pcr-paper-strips -->
-<metadata id="m3-figure">{"name": "b3-12-paper-strips", "source": "figs/B3/b3-12-paper-strips.py", "function": "paper_strips", "labels": ["fig:pcr-paper-strips"], "sha256": "8efc287b937c7bbb150749e7ccaf128247c62af3e74c67dfcf7d9210c4070d61", "kind": "drawing", "alt": "Strips of 30 numbered fields. Above, the two old strips with the places of the primers: the red one covers the fields 8 to 11, the blue one 20 to 23. Below, the table after cycle 1: the upper old strip with a new strip from 23 down to 1 that begins with blue, and the lower old strip with a new strip from 8 to 30 that begins with red."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-paper-strips", "source": "figs/B3/b3-12-paper-strips.py", "function": "paper_strips", "labels": ["fig:pcr-paper-strips"], "sha256": "47034a8e1ac426c3e03c914b6ec81b8ff88b211c6c04a8e5f4998982fb0b68d3", "kind": "drawing", "alt": "Strips of 30 numbered fields. Above, the two old strips with the places of the primers: the red one covers the fields 8 to 11, the blue one 20 to 23. Below, the table after cycle 1: the upper old strip with a new strip from 23 down to 1 that begins with blue, and the lower old strip with a new strip from 8 to 30 that begins with red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

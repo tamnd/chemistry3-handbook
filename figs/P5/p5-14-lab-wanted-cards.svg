@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.99pt" height="255.67pt" viewBox="0 0 373.99 255.67">
-<!-- figure p5-14-lab-wanted-cards from figs/P5/p5-14-lab-wanted-cards.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-lab-wanted-cards", "source": "figs/P5/p5-14-lab-wanted-cards.py", "function": "draw", "labels": [], "sha256": "f81ef521dfc603fbfb0d6cb30dce384c5d062095306f105d513db740d604bbc7", "kind": "drawing", "alt": "Twelve cards in three rows. Eleven have the name of a gas, the distance of its teeth, whether it has a needle, and its strongest places. The cards of nitrogen and oxygen say no infrared light and give one Raman place. The twelfth card has the rules: one question each turn, only yes or no."}</metadata>
+<!-- figure p5-14-lab-wanted-cards from figs/P5/p5-14-lab-wanted-cards.py, function draw; fig:unk-cards -->
+<metadata id="m3-figure">{"name": "p5-14-lab-wanted-cards", "source": "figs/P5/p5-14-lab-wanted-cards.py", "function": "draw", "labels": ["fig:unk-cards"], "sha256": "f9510692b374dc8c91a5dc336ae63b4501f729140d6361a0c5e61504511b18e3", "kind": "drawing", "alt": "Twelve cards in three rows. Eleven have the name of a gas, the distance of its teeth, whether it has a needle, and its strongest places. The cards of nitrogen and oxygen say no infrared light and give one Raman place. The twelfth card has the rules: one question each turn, only yes or no."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

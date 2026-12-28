@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.18pt" height="208.93pt" viewBox="0 0 347.18 208.93">
 <!-- figure b1-13-small-ones-take-longer from figs/B1/b1-13-sieves.py, function longer; fig:wgh-small-longer -->
-<metadata id="m3-figure">{"name": "b1-13-small-ones-take-longer", "source": "figs/B1/b1-13-sieves.py", "function": "longer", "labels": ["fig:wgh-small-longer"], "sha256": "51088b23a63ff8d7d1c06d354babe81789a8f7fcc1cfd0c7329ed10a931d7084", "kind": "particles", "sidecar": "d3f004d8e196647c1f5578aa12a639e53ab9f662046ec9b04f811319fa67ed19", "alt": "Three large beads with narrow tunnels. A grey path of a large protein runs nearly straight down between the beads. A green path of a small protein goes from bead to bead, into a tunnel and out again each time, so that it is much longer."}</metadata>
+<metadata id="m3-figure">{"name": "b1-13-small-ones-take-longer", "source": "figs/B1/b1-13-sieves.py", "function": "longer", "labels": ["fig:wgh-small-longer"], "sha256": "51088b23a63ff8d7d1c06d354babe81789a8f7fcc1cfd0c7329ed10a931d7084", "kind": "particles", "sidecar": "d672b09895641ff8ec1b9efcda5ccc62c287532676c44b189e8988633c64a172", "alt": "Three large beads with narrow tunnels. A grey path of a large protein runs nearly straight down between the beads. A green path of a small protein goes from bead to bead, into a tunnel and out again each time, so that it is much longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

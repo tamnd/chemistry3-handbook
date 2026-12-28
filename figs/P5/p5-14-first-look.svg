@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure p5-14-first-look from figs/P5/p5-14-first-look.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-first-look", "source": "figs/P5/p5-14-first-look.py", "function": "draw", "labels": [], "sha256": "d35a8bae31a2e79422e71ad38bfdd93448c2232640f71a072c58dd2a3a568a42", "kind": "graph", "alt": "A spectrum from 450 to 4000 with two sharp gaps at 667 and 2349 and weak wide ones near 1600 and 3750. Six numbered pale fields: 1 the floor near 2700, 2 the bottom of the deepest gap at 2349, 3 from 550 to 1350, 4 from 2000 to 2400, 5 from 2500 to 3400, 6 the two places of water."}</metadata>
+<!-- figure p5-14-first-look from figs/P5/p5-14-first-look.py, function draw; fig:unk-first-look -->
+<metadata id="m3-figure">{"name": "p5-14-first-look", "source": "figs/P5/p5-14-first-look.py", "function": "draw", "labels": ["fig:unk-first-look"], "sha256": "d63a4bece9a11663f1216a7c95b21911bd8833ea46c6cbc298681fbd848c3891", "kind": "graph", "alt": "A spectrum from 450 to 4000 with two sharp gaps at 667 and 2349 and weak wide ones near 1600 and 3750. Six numbered pale fields: 1 the floor near 2700, 2 the bottom of the deepest gap at 2349, 3 from 550 to 1350, 4 from 2000 to 2400, 5 from 2500 to 3400, 6 the two places of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

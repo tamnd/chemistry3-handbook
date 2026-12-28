@@ -1,0 +1,14 @@
+key: blanc2024
+type: article
+authors: [Florian E. C. Blanc, Gerhard Hummer]
+title: "Mechanism of proton-powered c-ring rotation in a mitochondrial ATP synthase"
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 121
+year: 2024
+doi: "10.1073/pnas.2314199121"
+url: https://doi.org/10.1073/pnas.2314199121
+accessed: 2026-12-26
+open: true
+note: "Parts of the paper were read. It is open under CC BY."
+uses:
+  B2/11: "A computed ring that goes to and fro and gets on in one direction."

@@ -31,7 +31,7 @@ chbFigure("atw-heat-against-weight", (function () {
       out.push('<path d="' + way.join("") + '" fill="none" stroke-width="2.2" ' + ink("stroke", GREEN) + "/>");
       words(X(450), 12, vi ? "trên đường cong, tích bằng 6,0" : "on the curve the product is 6.0", 'text-anchor="end" ' + ink("fill", GREEN));
       words(X(0) - 40, 12, vi ? "nhiệt dung riêng, nước = 1" : "specific heat, water = 1", ink("fill", GREY));
-      words(X(225), 256, vi ? "khối lượng nguyên tử, oxygen = 16" : "weight of the atom, oxygen = 16", 'text-anchor="middle" ' + ink("fill", GREY));
+      words(X(225), 256, vi ? "trọng lượng của nguyên tử, oxygen = 16" : "weight of the atom, oxygen = 16", 'text-anchor="middle" ' + ink("fill", GREY));
       line(X(0), Y(b[2]), X(450), Y(b[2]), ink("stroke", BLUE) + ' stroke-width="1" stroke-dasharray="6 4"');
       words(X(450), Y(b[2]) + (v.metal === 1 ? -26 : 17), b[vi ? 1 : 0] + ", " + t.num(b[2], 4), 'text-anchor="end" font-weight="bold" ' + ink("fill", BLUE));
       PART.forEach(function (p, k) {
