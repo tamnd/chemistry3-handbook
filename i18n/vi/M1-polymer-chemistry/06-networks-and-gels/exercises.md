@@ -23,7 +23,7 @@ Trong những thứ sau, cái nào là tấm lưới có liên kết hoá học,
 :::
 
 ::: exercise exr:gel-mean-number {level=1 kind=computation}
-Một hỗn hợp có 2 phân tử glycerol, 1 phân tử ethane-1,2-diol và 4 phân tử hexanedioic acid. Hai loại nhóm có cân đối không? Số cánh tay trung bình là bao nhiêu? Phép ước lượng cũ chờ đợi một gel ở độ chuyển hoá nào? Gel thật đến trước hay sau đó?
+Một hỗn hợp có 2 phân tử glycerol, 1 phân tử ethane-1,2-diol và 4 phân tử hexanedioic acid. Hai loại nhóm có cân đối không? Số cánh tay trung bình là bao nhiêu? Phép ước lượng cũ dự đoán gel xuất hiện ở độ chuyển hoá nào? Gel thật đến trước hay sau đó?
 :::
 
 ## Mỗi bài hai ý {#sec:gel-two-ideas}
@@ -51,11 +51,11 @@ Các đơn vị có $f$ cánh tay như nhau. Hãy chứng tỏ rằng phép ư�
 :::
 
 ::: exercise exr:gel-two-samples-swell {level=2 kind=context views=true}
-Hai mẩu lưới được làm từ cùng những mạch, và mỗi mẩu khi khô có khối lượng \qty{1}{g}. Trong nước tinh khiết, mẩu A thành \qty{200}{g} và mẩu B thành \qty{40}{g}. Mẩu nào có nhiều nút hơn? Hãy vẽ cả hai tấm lưới, lúc khô và lúc phồng. Lúc đã phồng thì mẩu nào chắc hơn? Trong nước muối thì bạn chờ đợi điều gì? Các mạch mang điện tích âm.
+Hai mẩu lưới được làm từ cùng những mạch, và mỗi mẩu khi khô có khối lượng \qty{1}{g}. Trong nước tinh khiết, mẩu A thành \qty{200}{g} và mẩu B thành \qty{40}{g}. Mẩu nào có nhiều nút hơn? Hãy vẽ cả hai tấm lưới, lúc khô và lúc phồng. Lúc đã phồng thì mẩu nào chắc hơn? Trong nước muối thì bạn dự đoán điều gì? Các mạch mang điện tích âm.
 :::
 
 ::: exercise exr:gel-rings-share {level=2 kind=data}
-**Những liên kết nối bị phí.** Ba hỗn hợp gồm các nút và một bạn có hai cánh tay, khi cân đối. Các nút có đúng bốn cánh tay thành gel ở 0,62. Các nút ba cánh tay với một bạn cứng thành gel ở 0,71. Các nút ba cánh tay với một bạn ngắn và mềm dẻo thành gel ở 0,80. Các con số là bịa ra. Với mỗi hỗn hợp, hãy tính phần nào của các cánh tay đã phản ứng bị phí trong các vòng. Xếp thứ tự ba hỗn hợp.
+**Những liên kết nối bị phí.** Ba hỗn hợp gồm các nút và một bạn có hai cánh tay, khi cân đối. Các nút có đúng bốn cánh tay thành gel ở 0,62. Các nút ba cánh tay với một bạn cứng thành gel ở 0,71. Các nút ba cánh tay với một bạn ngắn và mềm dẻo thành gel ở 0,80. Các con số do chúng tôi đặt ra. Với mỗi hỗn hợp, hãy tính phần nào của các cánh tay đã phản ứng bị phí trong các vòng. Xếp thứ tự ba hỗn hợp.
 :::
 
 ## Những con đường dài hơn {#sec:gel-longer-ones}

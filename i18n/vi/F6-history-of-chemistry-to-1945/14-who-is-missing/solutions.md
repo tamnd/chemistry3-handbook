@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-history-of-chemistry-to-1945/14-who-is-missing/solutions.md
-source_hash: e707ba5a
+source_hash: 14083078
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:wim-door
-(a) Ở cửa thứ hai, bản in. Công việc đã được làm, và Boyle có kể rằng có người làm, nhưng không cái tên nào được in ra. (b) Ở cửa thứ ba, trích dẫn. Tên có trên bài báo, và bài giảng đã không chép lại. (c) Ở cửa thứ nhất. Không tìm được công việc nào của bà, và về sau có tìm nữa cũng không giúp được. (d) Ở cửa thứ tư. Bài nào cũng có ba cái tên, còn tấm áp phích chỉ đủ chỗ cho một.
+(a) Ở cửa thứ hai, bản in. Công việc đã được làm, và Boyle có kể rằng có người làm, nhưng không cái tên nào được in ra. (b) Ở cửa thứ ba, trích dẫn. Tên có trên bài báo, và bài giảng đã không chép lại. (c) Ở cửa thứ nhất. Không tìm được công việc nào của bà, và về sau có tìm nữa cũng không giúp được. (d) Ở cửa thứ tư. Bài nào cũng có bốn cái tên, còn tấm áp phích chỉ đủ chỗ cho một.
 :::
 
 ::: answer chk:wim-forbidden
@@ -95,7 +95,7 @@ Tỉ lệ phụ nữ trong hai cuốn sách, và với cuốn B thêm một lầ
 :::
 
 ::: solution exr:wim-hands-of-salt
-1. Ngày đầu tiên là một chất lỏng trong. Sau một tuần là một lớp cặn trắng, và nhìn qua kính lúp thì thấy những khối lập phương nhỏ. *Các hạt:* ion sodium và ion chloride, trước đó được các phân tử nước giữ cho rời nhau. Nước đã đi vào không khí, và các ion đã xếp lại với nhau thành một mạng tinh thể. *Kí hiệu:* $\ce{Na+ + Cl- -> NaCl}$, các ion ở trong nước còn muối là chất rắn.
+1. Ngày đầu tiên là một chất lỏng trong. Sau một tuần là một lớp cặn trắng, và nhìn qua kính lúp thì thấy những khối lập phương nhỏ. *Các hạt:* ion natri và ion chloride, trước đó được các phân tử nước giữ cho rời nhau. Nước đã đi vào không khí, và các ion đã xếp lại với nhau thành một mạng tinh thể. *Kí hiệu:* $\ce{Na+ + Cl- -> NaCl}$, các ion ở trong nước còn muối là chất rắn.
 2. Ví dụ: đập muối hoặc bơm nước muối, làm sạch, đóng gói, chở đi, đặt mua cho trường, làm ra cái đĩa, lấy nước và giữ cho đường ống chạy tốt, viết bản hướng dẫn, cân và rót, dọn rửa, xem mỗi ngày, viết câu ấy vào vở. Như thế là mười hai việc.
 3. Với việc đặt mua, dọn rửa và viết hướng dẫn thì chỉ cần hỏi một câu. Với người lái xe thì bạn cần tờ phiếu giao hàng, mà vài năm nữa người ta sẽ vứt nó đi. Với những đôi tay trong mỏ thì không ai nói được cho *chính* thìa muối này, vì muối của nhiều người đã trộn lẫn. Vậy ở đây, nêu cả nhóm là câu trả lời chính xác nhất, chứ không phải câu trả lời lười biếng.
 4. Ví dụ: "Lớp của cô Okafor đã nuôi các tinh thể. Chú Lind đã đặt mua muối và rửa đĩa. Bản hướng dẫn do các giáo viên hoá của trường viết. Muối đến từ mỏ ở Heilbronn. Chúng tôi không biết tên ai trong số những người làm ở đó." (Tên người ở đây là tự nghĩ ra.)

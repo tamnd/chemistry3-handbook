@@ -23,7 +23,7 @@ readout:
 say:
   power:
     en: "The same power for each litre. The mixing gets slower, but the motor stays payable."
-    vi: "Cùng công suất cho mỗi lít. Trộn chậm hơn, nhưng động cơ vẫn trả nổi."
+    vi: "Cùng công suất cho mỗi lít. Trộn chậm hơn, nhưng động cơ vẫn kham nổi."
   tip:
     en: "The same speed of the tip. It is gentle for cells, and the large tank mixes slowly."
     vi: "Cùng tốc độ đầu cánh. Êm cho tế bào, và bình lớn trộn chậm."

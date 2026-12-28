@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e2-13-two-limits from figs/E2/e2-13-limit.py, function two_limits; fig:trc-two-limits -->
-<metadata id="m3-figure">{"name": "e2-13-two-limits", "source": "figs/E2/e2-13-limit.py", "function": "two_limits", "labels": ["fig:trc-two-limits"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "drawing", "sidecar": "4a5c0d71428c1d6d1ab5db01bad6acec264617132c698e71b8671863842fb0ed", "alt": "A ruler for mercury in water from 0 to 1 nanogram per litre with two lines. From 0 to 0.2: not detected. From 0.2 to 0.5: found, but no number. From 0.5 on: a number."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-two-limits", "source": "figs/E2/e2-13-limit.py", "function": "two_limits", "labels": ["fig:trc-two-limits"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "drawing", "sidecar": "9836d20f1a546fdd2d92d8d9c27366ea8f112ad523ca07a9e6c69719b9ffbedb", "alt": "A ruler for mercury in water from 0 to 1 nanogram per litre with two lines. From 0 to 0.2: not detected. From 0.2 to 0.5: found, but no number. From 0.5 on: a number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

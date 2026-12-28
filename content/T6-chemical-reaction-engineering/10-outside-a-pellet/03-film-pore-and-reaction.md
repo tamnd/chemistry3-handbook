@@ -6,7 +6,7 @@ Most catalysts are full of holes. A molecule that has crossed the film has not a
 
 ## Count in seconds {#sec:coa-count-in-seconds}
 
-Chapter 9 has done the hard part. It put the way through the pores and the reaction together into one number, the effectiveness factor $\eta_\mathrm{eff}$. A grain with the volume $V$ uses up $\eta_\mathrm{eff}\,k\,V c_\mathrm{s}$ in each second. Here $k$ is the rate constant for each volume of the grain, in 1/s.
+Chapter 9 has done the hard part. It put the way through the pores and the reaction together into one number, the effectiveness factor $\eta_\mathrm{eff}$ (@def:pel-effectiveness-factor). A grain with the volume $V$ uses up $\eta_\mathrm{eff}\,k\,V c_\mathrm{s}$ in each second. Here $k$ is the rate constant for each volume of the grain, in 1/s.
 
 ::: derivation der:coa-three-blocks (Film, pore and reaction) {lean="none: a balance of model fluxes"}
 1. Through the film around the grain, with its outer surface $S$, comes $k_\mathrm{m}S\,(c - c_\mathrm{s})$.
@@ -20,7 +20,7 @@ $$ \frac1{k_\mathrm{obs}} = \underbrace{\frac{V/S}{k_\mathrm{m}}}_\text{film} + 
 Each term is a time in seconds. That is a good unit for a resistance: it says how long a molecule of the stream waits, on average, for this part of the job. For a ball $V/S$ is a sixth of the diameter.
 
 ::: example ex:coa-bead-in-water (Which block is the longest?)
-*The question.* The bead of @ex:coa-film-around-a-bead is a model grain with $k$ = 1.0 s⁻¹. In its pores $D_\mathrm{eff}$ is also $1.0\times10^{-9}$ m²/s, as in a soft gel. Chapter 9 gives $\eta_\mathrm{eff}$ = 0.0467 for 4 mm. A second bead in the same stream has 0.2 mm, and there $\eta_\mathrm{eff}$ is 0.652. Compute the three blocks.
+*The question.* The bead of @ex:coa-film-around-a-bead is a model grain with $k$ = 1.0 s⁻¹. In its pores $D_\mathrm{eff}$ is also $1.0\times10^{-9}$ m²/s, as in a soft gel. @eq:pel-sphere-share gives $\eta_\mathrm{eff}$ = 0.0467 for 4 mm. A second bead in the same stream has 0.2 mm, and there $\eta_\mathrm{eff}$ is 0.652. Compute the three blocks.
 
 *The large bead.* $V/S = 0.0040/6$ m = $6.67\times10^{-4}$ m. The film needs
 $$ \frac{\qty{6.67e-4}{m}}{\qty{3.05e-5}{m/s}} = \qty{21.9}{s} , $$
@@ -55,7 +55,7 @@ Warm the grain. The reaction feels it most. With a barrier of 80 kJ/mol it gets 
 Who has the largest block? A map for a model grain in a gas, with its size to the right and its temperature upwards. Small and cool grains belong to the reaction. Large and hot ones belong to the film, and between them the pores rule.
 :::
 
-In a line of Arrhenius you see the three rulers as three slopes (@fig:coa-three-slopes). On the right, where it is cool, the slope is that of the reaction, 80 kJ/mol. In the middle it is a little more than half of it, 44 kJ/mol here. Chapter 9 explains the half: when it gets warmer, the reaction runs faster but in a thinner shell. On the left the line is much flatter, about 15 kJ/mol in this model. That is no barrier of any reaction. It is the small gain of diffusion in a warmer gas.
+In a line of Arrhenius you see the three rulers as three slopes (@fig:coa-three-slopes). On the right, where it is cool, the slope is that of the reaction, 80 kJ/mol. In the middle it is a little more than half of it, 44 kJ/mol here. The half has its reason in @prop:pel-large-modulus: when it gets warmer, the reaction runs faster but in a thinner shell. On the left the line is much flatter, about 15 kJ/mol in this model. That is no barrier of any reaction. It is the small gain of diffusion in a warmer gas.
 
 ::: figure fig:coa-three-slopes {fig=t6-10-three-slopes width=1}
 One grain, one reaction, three slopes. The line is computed for a model grain of 4 mm. The dashed line is what the catalyst could do with neither film nor pores in its way.

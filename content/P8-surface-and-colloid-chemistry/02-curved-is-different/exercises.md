@@ -75,9 +75,9 @@ where $v = \qty{0.0300}{nm^3}$ is the volume of one molecule of water. (b) The c
 :::
 
 ::: exercise exr:crv-hill-on-a-grain {level=3 kind=derivation}
-**Half a hill.** A drop sits on a flat floor and meets it at the angle $\theta$, measured through the water. It is a piece of a ball with the radius $r$, and its volume is that of the whole ball times
+**Half a hill.** A drop sits on a flat floor and meets it at the angle $\theta_\mathrm{c}$, measured through the water. It is a piece of a ball with the radius $r$, and its volume is that of the whole ball times
 
-$$ f = \frac{(2+\cos\theta)(1-\cos\theta)^2}{4}. $$
+$$ f = \frac{(2+\cos\theta_\mathrm{c})(1-\cos\theta_\mathrm{c})^2}{4}. $$
 
 The price of all its edges, with what the floor saves, is also that of the whole ball times $f$. (a) Where is the top of the hill now, and how high is it? (b) Compute $f$ for 60°, and test the formula at 90° and 180°. (c) In clean vapour the hill has 45.5 $kT$ at $x = 4$ and 182 $kT$ at $x = 2$. What does the floor make of them? (d) What does this say about the windows in winter?
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p8-08-sixty-or-none from figs/P8/p8-08-sixty-or-none.py, function share; fig:mcl-sixty-or-none -->
-<metadata id="m3-figure">{"name": "p8-08-sixty-or-none", "source": "figs/P8/p8-08-sixty-or-none.py", "function": "share", "labels": ["fig:mcl-sixty-or-none"], "sha256": "e51e9a2c973170c930b7aaaffc0c17d73b990793e53fba3bcea30039160b67c1", "kind": "graph", "alt": "The percent of the soap in balls against all the soap from 0 to 40 millimoles per litre. For groups of sixty the line stays at zero up to nearly 8 and then turns up in a sharp corner. For twenty the corner is rounder. For five there is no corner: the line rises slowly from about 3 on. All three pass 50 percent at 16."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-sixty-or-none", "source": "figs/P8/p8-08-sixty-or-none.py", "function": "share", "labels": ["fig:mcl-sixty-or-none"], "sha256": "dfc46b6b6d1f84ffea39facb26a78258edd7285ac3d98bf24ec9704ce8620e82", "kind": "graph", "alt": "The percent of the soap in balls against all the soap from 0 to 40 millimoles per litre. For groups of sixty the line stays at zero up to nearly 8 and then turns up in a sharp corner. For twenty the corner is rounder. For five there is no corner: the line rises slowly from about 3 on. All three pass 50 percent at 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

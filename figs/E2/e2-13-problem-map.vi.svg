@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-13-problem-map from figs/E2/e2-13-rest.py, function country; fig:trc-problem-map -->
-<metadata id="m3-figure">{"name": "e2-13-problem-map", "source": "figs/E2/e2-13-rest.py", "function": "country", "labels": ["fig:trc-problem-map"], "sha256": "6a7a3f33b8074981e222052dd7589ec5cf94687429d5da83df765d6ac5497394", "kind": "map", "sidecar": "a5e4c9321db0fc2b8afa55fe228975028d19daa16776204e52b4d85bcae28e5f", "alt": "One invented country with 100 water works, drawn three times. With a limit of 40 nanograms per litre no dot is dark, with a limit of 10 four dots, and with a limit of 4 eighteen dots."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-problem-map", "source": "figs/E2/e2-13-rest.py", "function": "country", "labels": ["fig:trc-problem-map"], "sha256": "6a7a3f33b8074981e222052dd7589ec5cf94687429d5da83df765d6ac5497394", "kind": "map", "sidecar": "95a94c1ce5a951351ede0670cbf0209688fb2e31615e62b11b9d34853efc1d23", "alt": "One invented country with 100 water works, drawn three times. With a limit of 40 nanograms per litre no dot is dark, with a limit of 10 four dots, and with a limit of 4 eighteen dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

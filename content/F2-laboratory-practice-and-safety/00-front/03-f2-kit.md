@@ -9,7 +9,7 @@ Fourteen labs of this volume are for the home. Two of them need only your eyes, 
 @fig:f2-kit-matrix shows which chapter uses what. Buy only what your chapters need.
 
 ::: figure fig:f2-kit-matrix {fig=f2-00-kit-matrix width=1.0}
-The kit of the home labs. A dot means that a lab of this chapter uses the thing. The last column gives the amount for one run of all labs, rounded up. Not in the picture: water, safety glasses for everybody at the table, plastic cups and bowls, spoons, old plates, kitchen paper, white paper and scissors.
+The kit of the home labs. A dot means that a lab of this chapter uses the thing. The last column gives the amount for one run of all labs, rounded up. Not in the picture: water, safety glasses for everybody at the table, plastic cups, wide plastic dishes and bowls, spoons, old plates, kitchen paper, white paper and scissors.
 :::
 
 | Kit | What it holds for this volume | Our estimate |

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p8-08-why-not-larger from figs/P8/p8-08-why-not-larger.py, function larger; fig:mcl-why-not-larger -->
-<metadata id="m3-figure">{"name": "p8-08-why-not-larger", "source": "figs/P8/p8-08-why-not-larger.py", "function": "larger", "labels": ["fig:mcl-why-not-larger"], "sha256": "de5ad79c44bba39dbaf7610f78dd736257847933da4de54a856e60d50985a9f6", "kind": "particles", "alt": "Two panels. Left, a part of the outside of a ball with five heads close together, each with a minus, and orange arrows that push them apart. Right, a ball that is too large, cut open: the tails reach inwards for 1.67 nanometres and a grey hole stays in the middle, crossed out."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-why-not-larger", "source": "figs/P8/p8-08-why-not-larger.py", "function": "larger", "labels": ["fig:mcl-why-not-larger"], "sha256": "03160eb440843fd814bc164a5153f64223981558e3decfca9f4f75ebea938c4a", "kind": "particles", "alt": "Two panels. Left, a part of the outside of a ball with five heads close together, each with a minus, and orange arrows that push them apart. Right, a ball that is too large, cut open: the tails reach inwards for 1.67 nanometres and a grey hole stays in the middle, crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

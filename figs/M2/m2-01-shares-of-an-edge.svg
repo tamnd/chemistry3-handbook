@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure m2-01-shares-of-an-edge from figs/M2/m2-01-shares-of-an-edge.py, function f; fig:cub-shares -->
-<metadata id="m3-figure">{"name": "m2-01-shares-of-an-edge", "source": "figs/M2/m2-01-shares-of-an-edge.py", "function": "f", "labels": ["fig:cub-shares"], "sha256": "dc04aa9393cb324d230fccec01887aa1e89cb1ec234444985985b9b1f55ac8d2", "kind": "drawing", "alt": "The floor of a cell three times, as a square with the edges a and b. In the first picture arrows go half of a and then half of b, in the second one half of b and then half of a, in the third one straight along the diagonal. All end in the middle of the square."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-shares-of-an-edge", "source": "figs/M2/m2-01-shares-of-an-edge.py", "function": "f", "labels": ["fig:cub-shares"], "sha256": "945bfc6dacae8b5cdbf93d230923039f586ad82ddb4565da51a3a4a781584d39", "kind": "drawing", "alt": "The floor of a cell three times, as a square with the edges a and b. In the first picture arrows go half of a and then half of b, in the second one half of b and then half of a, in the third one straight along the diagonal. All end in the middle of the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

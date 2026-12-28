@@ -13,7 +13,7 @@ title: Solutions
 
 ::: answer chk:bet-stairs
 1. There are 8 molecules on 8 seats, so $n/n_\mathrm{m} = 1$. Four seats are empty.
-2. It is an assumption. Each later layer is taken to be like the liquid. No one has looked.
+2. It is an assumption. Each later layer is taken to be like the liquid, and nothing in the equation tests this.
 3. At $1/(1+10) = 0.091$ and at $1/(1+3) = 0.25$. The same numbers are the shares of the empty seats.
 4. A half. At $x = 0.5$ half of the molecules on the first floor carry another one.
 5. $C$ tells how well the solid holds, and $n_\mathrm{m}$ tells how many seats there are. A small solid can hold well.

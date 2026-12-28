@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure m2-01-lab-sorted-grains from figs/M2/m2-01-lab-sorted-grains.py, function f; fig:cub-lab-sheet -->
-<metadata id="m3-figure">{"name": "m2-01-lab-sorted-grains", "source": "figs/M2/m2-01-lab-sorted-grains.py", "function": "f", "labels": ["fig:cub-lab-sheet"], "sha256": "1a0032faa9a66fc59d84a6572791213eda403cecabd434429decc6cd3233aa60", "kind": "drawing", "alt": "Four dark fields with four drawn grains in each. Box: grains with right angles. Broken box: boxes with a piece cut off. Other angles: flat grains with slanted corners. Not clear: round grains without a corner."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-lab-sorted-grains", "source": "figs/M2/m2-01-lab-sorted-grains.py", "function": "f", "labels": ["fig:cub-lab-sheet"], "sha256": "e9e0084d3163fd1d7182da3fe6a25386a2a9b7ddbfe4087ded1a9d6baf021fb4", "kind": "drawing", "alt": "Four dark fields with four drawn grains in each. Box: grains with right angles. Broken box: boxes with a piece cut off. Other angles: flat grains with slanted corners. Not clear: round grains without a corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

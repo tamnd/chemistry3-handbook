@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure p8-11-look-here-first from figs/P8/p8-11-look-here-first.py, function look_here_first; fig:dlv-look-here-first -->
-<metadata id="m3-figure">{"name": "p8-11-look-here-first", "source": "figs/P8/p8-11-look-here-first.py", "function": "look_here_first", "labels": ["fig:dlv-look-here-first"], "sha256": "bb4fbf75209163cddaf6bc73f863549f5d825c56d0264b7a459e9421bc340d0e", "kind": "drawing", "alt": "Two equal grey balls stand side by side in blue water. The radius r goes from the middle of the left ball to its surface. The gap h goes from the surface of one ball to the surface of the other."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-look-here-first", "source": "figs/P8/p8-11-look-here-first.py", "function": "look_here_first", "labels": ["fig:dlv-look-here-first"], "sha256": "9f993519c02a3e266be06755ec781aab7ece411f9c7e611bd80c89e146244973", "kind": "drawing", "alt": "Two equal grey balls stand side by side in blue water. The radius r goes from the middle of the left ball to its surface. The gap h goes from the surface of one ball to the surface of the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

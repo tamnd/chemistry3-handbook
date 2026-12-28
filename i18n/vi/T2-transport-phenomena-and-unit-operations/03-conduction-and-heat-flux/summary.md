@@ -20,7 +20,7 @@ Cả chương trong bốn hình: độ dốc, bàn tay, hàng các lớp và chi
 - *Nhiệt trở xếp thành hàng thì cộng lại.* Mỗi lớp lấy phần của mình trong độ giảm (@thm:cdc-series).
 - *Nhiệt trở lớn nhất quyết định.* Ở cửa sổ đó là không khí, ở bức tường đó là bông (@sec:cdc-window).
 - *Chiếc áo nằm ở phía ngoài.* Khi ấy bức tường ấm và khô (@sec:cdc-wall).
-- *Quanh ống, chỉ tỉ số của hai bán kính là đáng kể.* Mỗi xentimét mới bớt được ít hơn (@thm:cdc-pipe).
+- *Quanh ống, chỉ tỉ số của hai bán kính là quan trọng.* Mỗi xentimét mới bớt được ít hơn (@thm:cdc-pipe).
 - *Nhiệt có đồng hồ của đường,* $L^2/2a$, và trong nước nó nhanh hơn 280 lần (@sec:cdc-clock).
 - *Năm vào sâu trong đất hơn ngày 19 lần,* vì độ sâu đi theo căn của chu kì (@sec:cdc-ground-wave).
 - *Một vật chỉ có một nhiệt độ* khi bên trong nó giữ nhiệt lại ít hơn hẳn không khí quanh nó (@sec:cdc-one-or-many).

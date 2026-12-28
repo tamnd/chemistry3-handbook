@@ -39,7 +39,7 @@ It is named after Frank Mayo and Frederick Lewis, who published it in 1944 [@may
 
 ::: example ex:cop-first-chains (The first chains of the opening)
 Equal amounts, so $f_1 = f_2 = 0.5$, with $r_1 = 4$ and $r_2 = 0.25$. All squares are 0.25, and the factor 0.25 drops out:
-$$ F_1 = \frac{4 + 1}{4 + 2 + 0.25} = \frac{5}{6.25} = 0.80 . $$
+$$ F_1 = \frac{4 + 1}{4 + 2 + \qty{0.25}{}} = \frac{5}{\qty{6.25}{}} = \qty{0.80}{} . $$
 Four A of five units. This is what we read from the two ratios without an equation.
 
 *Now a mixture with little A,* $f_1 = 0.1$: on top $4 \times 0.01 + 0.09 = 0.13$, below $0.04 + 0.18 + 0.25 \times 0.81 = 0.4225$. So $F_1 = 0.31$. From one A in ten comes a chain with nearly one A in three.

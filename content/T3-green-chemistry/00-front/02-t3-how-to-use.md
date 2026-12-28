@@ -53,7 +53,7 @@ The twelve chapters and three ways through them. A grey line on the left goes fr
 - A **definition** says what a word means. A **law** says what experiments show.
 - A **derivation** goes from the assumptions to a result, with a reason for each step.
 - An **example** does one task from the start to the end.
-- **Safety** stands in each lab that can hurt you, and beside each story of an accident. It is the one box that you never skip.
+- **Safety** stands in each lab with salt, sand, dice or packs. It is the one box that you never skip.
 - **Where it often goes wrong** marks a step where many people slip.
 - **A note** tells a story or gives an exception. You can skip it the first time.
 

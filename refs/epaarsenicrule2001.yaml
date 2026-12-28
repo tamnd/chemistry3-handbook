@@ -9,3 +9,4 @@ open: true
 note: "66 FR 6976, 22 January 2001. Read in parts: the choice of the limit, the tables of costs, benefits and costs for a household, and the estimate of the risk."
 uses:
   E2/14: "Four possible limits for arsenic, each with its costs and with the deaths avoided."
+  M2/04: "One sentence that compounds of arsenic are poisonous."

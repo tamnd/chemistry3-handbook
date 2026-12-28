@@ -1,0 +1,2 @@
+- Added: the Vietnamese text of P7 Chapter 11, "Lắng nghe một điện cực", with the words of its 28 figures.
+- Changed: two display equations of P7 Chapter 11 write their decimals so that the Vietnamese page prints a comma. The English page looks the same.

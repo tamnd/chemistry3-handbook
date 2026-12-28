@@ -38,7 +38,7 @@ Học sinh thích nói rằng thiết bị "làm ra" nhiệt. Nó chẳng làm r
 
 ## Chương này dẫn đến đâu
 
-Chương 8 giặt và chiết với cũng hai vạch ấy. Các tháp ở những chương sau thay nhiệt độ bằng lượng của một chất, và ở đó đơn vị truyền quay lại với một bức vách mới: mặt phân cách giữa khí và lỏng. Tập T8 lập kế hoạch cho mạng của cả một nhà máy.
+Chương 8 giặt và chiết, vẫn với hai vạch ấy. Các tháp ở những chương sau thay nhiệt độ bằng lượng của một chất, và ở đó đơn vị truyền quay lại với một bức vách mới: mặt phân cách giữa khí và lỏng. Tập T8 lập kế hoạch cho mạng của cả một nhà máy.
 
 ## Các sách khác
 

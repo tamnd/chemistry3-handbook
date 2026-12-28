@@ -22,7 +22,7 @@ Các hạt nhấc lên một chút. Lối đi giữa chúng rộng ra, nên nư�
 **Tầng sôi** là một tầng hạt mà chất lỏng hay chất khí từ dưới lên nâng đỡ, nên các hạt có thể lách qua nhau. Áp suất mà dòng chảy mất trong đó bằng trọng lượng của các hạt ở trong dòng, tính cho mỗi mét vuông.
 :::
 
-::: derivation der:pum-floating (Tốc độ làm nó bắt đầu lơ lửng) {lean="none: cân bằng lực, bên trong có một công thức thực nghiệm"}
+::: derivation der:pum-floating (Tốc độ khi tầng hạt bắt đầu lơ lửng) {lean="none: cân bằng lực, bên trong có một công thức thực nghiệm"}
 1. Trong một tầng cao $L$, trên mỗi mét vuông có lượng hạt $(1-\varepsilon)L$. Trọng lượng của chúng, trừ đi phần chất lỏng tự đỡ, là $(1-\varepsilon)(\rho_\mathrm{p} - \rho)gL$.
 2. Sức đẩy trên mỗi mét vuông là $\Delta p$. Lúc bắt đầu lơ lửng thì
 $$ \frac{\Delta p}{L} = (1-\varepsilon)(\rho_\mathrm{p} - \rho)\,g . $$ {#eq:pum-weight}
@@ -30,7 +30,7 @@ $$ \frac{\Delta p}{L} = (1-\varepsilon)(\rho_\mathrm{p} - \rho)\,g . $$ {#eq:pum
 $$ u_\mathrm{mf} \approx \frac{\varepsilon^3}{150\,(1-\varepsilon)}\,\frac{(\rho_\mathrm{p} - \rho)\,g\,d_\mathrm{p}^2}{\eta} . $$ {#eq:pum-umf}
 :::
 
-Dòng 2 là một định luật, một cân bằng lực. Dòng 3 có một công thức thực nghiệm bên trong, nên nó là một ước lượng. Chỉ số mf viết tắt của "minimum of fluidization", nghĩa là chỗ thấp nhất để tầng hạt sôi. Hãy nhìn bình phương của cỡ hạt và độ nhớt ở mẫu số: lại là định luật Stokes (@eq:vsc-settling), chỉ có con số đứng trước là khác.
+Dòng 2 là một định luật, một cân bằng lực. Dòng 3 có một công thức thực nghiệm bên trong, nên nó là một ước lượng. Chỉ số mf viết tắt của "minimum of fluidization", nghĩa là mức tối thiểu để có tầng sôi. Hãy nhìn bình phương của cỡ hạt và độ nhớt ở mẫu số: lại là định luật Stokes (@eq:vsc-settling), chỉ có con số đứng trước là khác.
 
 ::: example ex:pum-floating (Cát trong nước, cát trong không khí)
 Cát xốp có $\varepsilon = 0{,}42$ và 2650 kg/m³.

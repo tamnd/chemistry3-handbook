@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p8-11-grains-walk-in-a-field from figs/P8/p8-11-grains-walk-in-a-field.py, function grains_walk_in_a_field; fig:dlv-walk -->
-<metadata id="m3-figure">{"name": "p8-11-grains-walk-in-a-field", "source": "figs/P8/p8-11-grains-walk-in-a-field.py", "function": "grains_walk_in_a_field", "labels": ["fig:dlv-walk"], "sha256": "e64ae1d176eec57041512378f7b3f0d7297f9d4fde28e6ced9a77967285142d6", "kind": "drawing", "alt": "A box of water between a minus plate at the left and a plus plate at the right. Three grains with minus charges move to the right. Around them small plus ions move to the left."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-grains-walk-in-a-field", "source": "figs/P8/p8-11-grains-walk-in-a-field.py", "function": "grains_walk_in_a_field", "labels": ["fig:dlv-walk"], "sha256": "86882bea85e275b2ad3bfc6addcdcae0579a97812b212e2973664b27878f4992", "kind": "drawing", "alt": "A box of water between a minus plate at the left and a plus plate at the right. Three grains with minus charges move to the right. Around them small plus ions move to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

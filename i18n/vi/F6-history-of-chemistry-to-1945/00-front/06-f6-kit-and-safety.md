@@ -42,7 +42,7 @@ Trước bài thực hành đầu tiên, hãy tìm số của trung tâm chống
 
 ## Đồ cũ thì để yên
 
-Đây là quy tắc thuộc về tập này hơn mọi tập khác. Bạn đọc thích hoá học xưa có thể tìm thấy hoá học xưa thật: một cái đồng hồ có kim phát sáng, một hộp sơn màu xanh lục, một cái chai nâu của một hiệu thuốc đã đóng cửa, một thứ bột xám trong nhà kho. **Đừng mở, đừng cạo, đừng nghiền và đừng đun nóng nó**, vì bụi của nó có thể chứa chì, arsenic, thuỷ ngân hoặc radium, và bạn không nhìn ra được là chất nào. Hãy để nó nằm yên ở chỗ cũ, giữ trẻ em và vật nuôi tránh xa, rửa tay, rồi hỏi cơ quan phụ trách chất thải nguy hại ở nơi bạn sống, hoặc cơ quan an toàn bức xạ nếu vật ấy đang phát sáng hay đã từng phát sáng. Họ đã gặp những thứ như vậy rồi.
+Đây là quy tắc thuộc về tập này hơn mọi tập khác. Bạn đọc thích hoá học xưa có thể tìm thấy hoá học xưa thật: một cái đồng hồ có kim phát sáng, một hộp sơn màu xanh lục, một cái chai nâu của một hiệu thuốc đã đóng cửa, một thứ bột xám trong nhà kho. **Đừng mở, đừng cạo, đừng nghiền và đừng đun nóng nó**, vì bụi của nó có thể chứa chì, arsenic (asen), thuỷ ngân hoặc radium, và bạn không nhìn ra được là chất nào. Hãy để nó nằm yên ở chỗ cũ, giữ trẻ em và vật nuôi tránh xa, rửa tay, rồi hỏi cơ quan phụ trách chất thải nguy hại ở nơi bạn sống, hoặc cơ quan an toàn bức xạ nếu vật ấy đang phát sáng hay đã từng phát sáng. Họ đã gặp những thứ như vậy rồi.
 
 Các cuộc chiến tranh của thế kỉ hai mươi cũng để lại nhiều thứ trong lòng đất, và đến nay một số thứ vẫn trồi lên trên đồng ruộng. Ai tìm thấy một quả đạn cũ, hoặc một vật kim loại mà không ai biết là gì, thì không chạm vào, vì nó vẫn có thể gây chết người. Hãy đi ra theo đúng con đường bạn đã đi vào, giữ người khác ở xa, và gọi công an.
 

@@ -79,10 +79,10 @@ Các hỗn hợp này còn một điều đặc biệt nữa. Các liên kết n
 ::: check chk:gel-a-measured-gel
 1. Vì sao mục này có hai con số cho phép đếm, 0,577 và 0,593?
 2. Trong @fig:gel-check-why-later bạn thấy bốn hỗn hợp vào lúc chúng trở thành gel. Hỗn hợp nào làm phí phần lớn nhất các liên kết nối?
-3. Một hỗn hợp được pha loãng đi nhiều bằng một dung môi. Bạn chờ đợi nhiều vòng hơn hay ít vòng hơn? Gel đến sớm hơn hay muộn hơn?
+3. Một hỗn hợp được pha loãng đi nhiều bằng một dung môi. Bạn dự đoán sẽ có nhiều vòng hơn hay ít vòng hơn? Gel đến sớm hơn hay muộn hơn?
 4. Có người đo được điểm gel 0,50 cho một hỗn hợp có bốn cánh tay và một bạn. Các vòng có giải thích được điều đó không?
 :::
 
 ::: figure fig:gel-check-why-later {fig=m1-06-check-why-later width=1}
-Độ chuyển hoá ở điểm gel của bốn hỗn hợp, theo phép đếm và trong thí nghiệm. Các con số là bịa ra.
+Độ chuyển hoá ở điểm gel của bốn hỗn hợp, theo phép đếm và trong thí nghiệm. Các con số do chúng tôi đặt ra.
 :::

@@ -4,6 +4,8 @@ title: Data lab, reading the classes
 
 The European Union keeps a list of substances with their official hazard classes. Each line in it was decided by people with data on the table. What does such a line tell you, and where does it fall silent?
 
+**Not yet tested by a person.** This lab needs paper and a pencil, and nobody opens a bottle. No class has tried it.
+
 ::: lab lab:hzx-read-the-classes (Seven solvents, line by line) {kind=data data=F2/ghs-registry}
 **Question.** Do the official classes tell you which solvent reaches you first?
 

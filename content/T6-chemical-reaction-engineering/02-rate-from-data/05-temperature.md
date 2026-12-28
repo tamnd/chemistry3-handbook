@@ -95,7 +95,21 @@ But the two constants belong to two *laws*. At 21 °C the paper has the order 0.
 
 What happens if you do it all the same? We took the measured fading rates of Table 1 at 0.016 mol/L of hydroxide, 0.230 and 0.147 per minute. With concentrations in mol/L and the two orders of the paper we get constants of 5.3 and 1.9. (We could not find out how the paper has 7.2.) They give 47 kJ/mol. Now count the same concentrations in *milli*moles per litre. The same data give 2.7 kJ/mol!
 
-A barrier that depends on the unit of a concentration is no barrier. Compare rates at the *same* mixture instead. At 0.016 mol/L the ratio is $0.230/0.147$, and this gives 20 kJ/mol. At 0.024 it is 23. The numbers are small and they are honest.
+A barrier that depends on the unit of a concentration is no barrier. Compare rates at the *same* mixture instead. At 0.016 mol/L the ratio is $0.230/0.147$, and this gives 20 kJ/mol. At 0.024 it is 23. These two do not change with the unit.
+
+So our numbers are not the number of the paper. Here is how far they lie apart.
+
+| What is compared | $E_\mathrm{a}$, kJ/mol |
+| --- | ---: |
+| the two constants of the paper, 7.2 and 1.9 | 60.57 |
+| our constants from its Table 1, with its orders, in mol/L | 47 |
+| the same, in mmol/L | 2.7 |
+| the fading rates at 0.016 mol/L of hydroxide | 20 |
+| the fading rates at 0.024 mol/L of hydroxide | 23 |
+
+Between the first line and the second stands the constant 7.2, and we do not know the cause. The slip may be ours. Between the second line and the last two the cause is plain: constants with two units were divided.
+
+What may you conclude? In one mixture the dye fades 1.6 to 1.7 times as fast at 21 °C as at 6 °C. That was measured. A barrier of 60.57 kJ/mol would ask for 3.8 times. So do not use this barrier to carry a fading rate to another temperature. You may *not* conclude that the readings are poor. And you may not call 20 kJ/mol the barrier of one step, because two temperatures cannot show a bend. The paper itself names an earlier study with 15.60 kJ/mol, at 25 and 40 °C and with less hydroxide. We did not open that study.
 
 ::: pitfall pit:rfd-one-law-for-all-temperatures (One law for all temperatures)
 Before you compute an activation energy, look at the units of the constants. They must be the same. Fit all temperatures with one order, or compare rates at one mixture.

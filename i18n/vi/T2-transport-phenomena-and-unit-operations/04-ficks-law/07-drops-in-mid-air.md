@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Giọt nước trên lá thì chạm vào lá, và giọt nước trên sợi chỉ thì nhận nhiệt từ sợi chỉ. Có thể treo một giọt vào khoảng không không? Có thể, nếu có siêu âm thật mạnh giữ nó. Hai nhà nghiên cứu ở gần Tokyo đã cho từng giọt lơ lửng như thế và quay phim trong lúc chúng khô đi [@niimura2019]. Không ai nghe thấy âm thanh ấy. Các bình phương có giảm theo đường thẳng không?
+Giọt nước trên lá thì chạm vào lá, và giọt nước trên sợi chỉ thì nhận nhiệt từ sợi chỉ. Có thể treo một giọt mà nó không chạm vào gì cả không? Có thể, nếu có siêu âm thật mạnh giữ nó. Hai nhà nghiên cứu ở gần Tokyo đã cho từng giọt lơ lửng như thế và quay phim trong lúc chúng khô đi [@niimura2019]. Không ai nghe thấy âm thanh ấy. Các bình phương có giảm theo đường thẳng không?
 
 ::: lab lab:mfx-drops (Ba giọt lơ lửng) {kind=data data=T2/drops}
 
@@ -44,7 +44,7 @@ Hãy che phần này lại cho đến khi bạn có bảng của riêng mình.
 
 *Hexane* là học trò ngoan nhất. Mỗi giây, bình phương của nó giảm 0,020, theo một đường thẳng. Vậy $b = 0{,}020\times(1{,}6\times10^{-3})^2 = 5{,}1\times10^{-8}$ m²/s, và giọt hết sau 50 s.
 
-*Nước* cũng giảm đều, nhưng chậm hơn ba mươi lần. Độ dốc là 6,4 × 10⁻⁴ trong một giây, nên $b = 1{,}3\times10^{-9}$ m²/s, và giọt nước cần khoảng 26 phút. Định lí với giọt nước 25 °C cho $2{,}3\times10^{-9}$, gần gấp đôi. Lí do là cái lạnh. Một máy ảnh nhiệt cho thấy bề mặt ở 20 đến 23 °C, chính xác đến 2 °C. Với 22 °C, định lí cho $1{,}6\times10^{-9}$, với 21 °C thì cho $1{,}4\times10^{-9}$. Độ ẩm chỉ được biết đến 10 phần trăm, và điều đó làm $b$ thay đổi khoảng 30 phần trăm. Vậy định luật và giọt nước khớp với nhau, trong chừng mực có thể nói được.
+*Nước* cũng giảm đều, nhưng chậm hơn ba mươi lần. Độ dốc là 6,4 × 10⁻⁴ trong một giây, nên $b = 1{,}3\times10^{-9}$ m²/s, và giọt nước cần khoảng 26 phút. Định lí với giọt nước 25 °C cho $2{,}3\times10^{-9}$, gần gấp đôi. Lí do là cái lạnh. Một máy ảnh nhiệt cho thấy bề mặt ở 20 đến 23 °C, chính xác đến 2 °C. Với 22 °C, định lí cho $1{,}6\times10^{-9}$, với 21 °C thì cho $1{,}4\times10^{-9}$. Độ ẩm chỉ được biết chính xác đến 10 phần trăm, và điều đó làm $b$ thay đổi khoảng 30 phần trăm. Vậy định luật và giọt nước khớp với nhau, trong chừng mực có thể nói được.
 
 Có một điều không khớp. Theo @eq:mfx-cold-drop, giọt nước trong không khí đứng yên 25 °C phải lạnh xuống 17 °C. Máy ảnh thì nói rằng nó ấm hơn thế. Chúng tôi không biết vì sao.
 

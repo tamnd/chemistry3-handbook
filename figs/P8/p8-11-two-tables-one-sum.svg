@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p8-11-two-tables-one-sum from figs/P8/p8-11-two-tables-one-sum.py, function two_tables_one_sum; fig:dlv-two-tables -->
-<metadata id="m3-figure">{"name": "p8-11-two-tables-one-sum", "source": "figs/P8/p8-11-two-tables-one-sum.py", "function": "two_tables_one_sum", "labels": ["fig:dlv-two-tables"], "sha256": "aa070f70c3a0c7554092368c013327fab1cce07f3e98da50edb843c7dd8d476e", "kind": "graph", "alt": "A graph with the gap in steps of ten. At nine gaps from 0.3 to 20 nanometres an orange stick goes up for the push and a blue stick goes down for the pull. Black points are the sums. The points rise from 14 at 0.3 to 45 at 1 nanometre and then fall to nearly zero."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-two-tables-one-sum", "source": "figs/P8/p8-11-two-tables-one-sum.py", "function": "two_tables_one_sum", "labels": ["fig:dlv-two-tables"], "sha256": "c0e1397bf81ec2ed38b659790d29a1e06224d2177b94c038935c66c8be336606", "kind": "graph", "alt": "A graph with the gap in steps of ten. At nine gaps from 0.3 to 20 nanometres an orange stick goes up for the push and a blue stick goes down for the pull. Black points are the sums. The points rise from 14 at 0.3 to 45 at 1 nanometre and then fall to nearly zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -65,7 +65,7 @@
 <path d="M 2.27 -2.25 C 2.27 -2.66 2.23 -4.72 0.38 -6.33 C 0.28 -6.31 0.22 -6.25 0.19 -6.17 C 0.48 -5.84 1.53 -4.61 1.53 -2.25 C 1.53 0.09 0.47 1.33 0.19 1.66 C 0.22 1.75 0.28 1.81 0.38 1.81 C 1.44 0.91 2.27 -0.59 2.27 -2.25 Z M 2.27 -2.25 "/>
 </g>
 <g id="glyph-0-20">
-<path d="M 2.42 -2 C 2.53 -2 2.66 -2.25 2.66 -2.34 C 2.66 -2.44 2.62 -2.53 2.53 -2.53 L 0.58 -2.53 C 0.47 -2.53 0.36 -2.33 0.36 -2.16 C 0.36 -2.08 0.41 -2 0.48 -2 Z M 2.42 -2 "/>
+<path d="M 4.14 -2.02 C 4.25 -2.02 4.38 -2.22 4.38 -2.31 C 4.38 -2.39 4.34 -2.47 4.25 -2.47 L 0.77 -2.47 C 0.66 -2.47 0.53 -2.3 0.53 -2.16 C 0.53 -2.09 0.59 -2.02 0.67 -2.02 Z M 4.14 -2.02 "/>
 </g>
 <g id="glyph-0-21">
 <path d="M 3.52 -4.33 C 3.52 -4.98 3.02 -5.45 2.14 -5.45 C 1.22 -5.45 0.64 -4.91 0.64 -4.22 C 0.64 -3.72 0.88 -3.36 1.42 -3.02 L 1.66 -2.88 C 1.39 -2.73 1.16 -2.58 0.92 -2.38 C 0.56 -2.06 0.41 -1.66 0.41 -1.31 C 0.41 -0.39 1.05 0.09 2 0.09 C 3.17 0.09 3.75 -0.77 3.75 -1.45 C 3.75 -1.97 3.52 -2.42 3.05 -2.7 L 2.41 -3.09 C 2.83 -3.3 3.52 -3.77 3.52 -4.33 Z M 2.02 -0.22 C 1.62 -0.22 1.02 -0.5 1.02 -1.31 C 1.02 -1.58 1.12 -2.2 1.89 -2.7 L 2.31 -2.45 C 2.88 -2.12 3.09 -1.7 3.09 -1.27 C 3.09 -0.38 2.42 -0.22 2.02 -0.22 Z M 2.09 -5.14 C 2.67 -5.14 2.89 -4.75 2.89 -4.34 C 2.89 -3.86 2.41 -3.45 2.17 -3.28 L 1.89 -3.45 C 1.33 -3.81 1.27 -4.11 1.27 -4.39 C 1.27 -4.8 1.56 -5.14 2.09 -5.14 Z M 2.09 -5.14 "/>
@@ -236,12 +236,12 @@
 <use xlink:href="#glyph-0-19" x="241.987" y="214.268"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="24.362" y="192.151"/>
+<use xlink:href="#glyph-0-20" x="22.465" y="192.151"/>
 <use xlink:href="#glyph-0-21" x="27.385" y="192.151"/>
 <use xlink:href="#glyph-0-0" x="31.544" y="192.151"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="24.362" y="152.758"/>
+<use xlink:href="#glyph-0-20" x="22.465" y="152.758"/>
 <use xlink:href="#glyph-0-22" x="27.385" y="152.758"/>
 <use xlink:href="#glyph-0-0" x="31.544" y="152.758"/>
 </g>

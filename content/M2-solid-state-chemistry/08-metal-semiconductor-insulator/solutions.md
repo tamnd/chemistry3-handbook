@@ -34,7 +34,7 @@ title: Answers and Solutions
 1. Arsenic has five outer electrons and is a donor. Aluminium has three and is an acceptor.
 2. About as badly as pure silicon. The electrons of the phosphorus fall into the empty seats that the boron brings.
 3. Nothing of this kind. Carbon brings as many electrons as the silicon that it replaces. There is no electron too many and no empty seat.
-4. The jump over 5.47 eV never happens at room temperature. The jump from the full band to a boron level is small.
+4. The jump over 5.47 eV never happens at room temperature. The jump from the full band to a boron level is much smaller, and at room temperature some of the boron atoms get their electron.
 :::
 
 ::: answer chk:mse-refuses
@@ -74,7 +74,7 @@ a is a metal, b an insulator, c a semiconductor.
 ::: solution exr:mse-colour-from-gap
 1. BP $1240/2.0 = 620$ nm, ZnO 370 nm, SnS₂ 564 nm, InP 925 nm, Cu₂O 614 nm.
 2. White or colourless: ZnO. Yellow to orange: SnS₂. Red: BP and Cu₂O. Dark grey: InP.
-3. By its edge you would call it orange. Yellow is the next shade, so the rule is good to one neighbour in the row. The edge of a real powder is soft, and light that comes back from the outer layers of the grains has not gone far.
+3. By its edge you would call it orange. Yellow is the next shade, so the rule is good to one neighbour in the row. The edge of a real powder is soft, and light that comes back from the outer layers of the grains has not gone far. (The same table has a second value for SnS₂, 2.07 eV, and marks it as the more reliable one. With it the edge lies at 599 nm, and the rule does worse. The gap of this solid is of the gentle kind of @sec:mse-row, and its strong absorption begins only at 2.88 eV.)
 4. BP and Cu₂O let only red pass. SnS₂ stops blue too, but green light beyond 564 nm comes through with the red.
 :::
 
@@ -219,7 +219,7 @@ Both sides can be defended. The point is to see which definition does the work.
 ::: solution exr:mse-is-nickel-oxide
 1. For yes: it has a gap. Its conductivity grows with the temperature, and strongly. A small change of its composition changes its colour and its carriers, as foreign atoms do in silicon.
 2. For no: a gap of 3.7 eV is wider than that of zinc blende, so warmth makes practically no pairs. The pure solid is an insulator. And the picture with a full and an empty band that defines the word does not even give this gap.
-3. They measure two steps. Light lifts an electron over the whole gap. Heat finds the cheapest way to a carrier, and in a crystal with a few faults this is a level *in* the gap, or a charge that must be pushed from ion to ion. The slope then has nothing to do with the gap. (In @lab:mse-gap-from-heat the two agreed, because the crystal was clean and its own pairs carried the current.)
+3. They measure two steps. Light lifts an electron over the whole gap. Heat finds the cheapest way to a carrier, and in a crystal with a few faults this is a level *in* the gap, or a charge that must be pushed from ion to ion. The slope then has nothing to do with the gap. The table even has a third number, from heat at 700 K, and it is 3.7 eV again: there the whole step was found. (In @lab:mse-gap-from-heat the two agreed, because the crystal was clean and its own pairs carried the current.)
 4. If a semiconductor is "a solid whose conductivity grows with warmth", nickel oxide is one, and zinc blende, glass and diamond are too. If it is "a solid with a gap that warmth can cross at room temperature", none of them is one. Our @def:mse-semiconductor goes with the second. With the first one the word means hardly more than "no metal".
 :::
 

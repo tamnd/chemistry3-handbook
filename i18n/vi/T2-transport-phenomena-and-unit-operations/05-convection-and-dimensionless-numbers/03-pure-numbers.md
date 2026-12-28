@@ -99,7 +99,7 @@ Màng là 25 mm chia cho 121, tức là 0,21 mm.
 Bây giờ hãy thổi không khí qua chính cái ống ấy với cùng $\mathrm{Re}$ = 20 000. Muốn thế, không khí phải chạy 12 m/s. Dòng chảy có những cái xoáy như trước ở những chỗ như trước. Chỉ $\mathrm{Pr}$ là khác, 0,71:
 $$ \mathrm{Nu} = \qty{0.023}{}\times20000^{\qty{0.8}{}}\times\qty{0.71}{}^{1/3} = 57 , \qquad h = \frac{57\times\qty{0.0257}{}}{\qty{0.025}{}} = \qty{58}{W/(m^2 K)} . $$
 
-*Nhìn lại.* Màng trong không khí dày 0,44 mm, chỉ gấp đôi trong nước. Nhưng $h$ nhỏ hơn 50 lần. Phần lớn là do độ dẫn nhiệt, vì của không khí nhỏ hơn 23 lần. Đó là lí do bộ tản nhiệt của ô tô có những lá mỏng ở phía không khí và không có lá nào ở phía nước.
+*Nhìn lại.* Màng trong không khí dày 0,44 mm, chỉ gấp đôi trong nước. Nhưng $h$ nhỏ hơn 50 lần. Phần lớn là vì độ dẫn nhiệt của không khí nhỏ hơn 23 lần. Đó là lí do bộ tản nhiệt của ô tô có những lá mỏng ở phía không khí và không có lá nào ở phía nước.
 :::
 
 ::: figure fig:cnv-card-of-numbers {fig=t2-05-card-of-numbers width=1}

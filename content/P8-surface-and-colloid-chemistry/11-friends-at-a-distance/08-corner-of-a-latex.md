@@ -31,7 +31,7 @@ The balls are of latex with a plus charge, and the salt is table salt. $W$ is th
 
 ## What the ten points say {#sec:dlv-what-ten-points-say}
 
-A straight line by the rule of the smallest squares through the seven points that fall gives a slope of −7.4 and a corner at 0.20 mol/L. With the four points up to 0.12 mol/L the corner is at 0.21. So the bend moves it by five percent or so. The authors write that such a number is uncertain by 10 to 20 percent anyway [@galli2020].
+A straight line by the rule of the smallest squares through the six points up to 0.18 mol/L gives a slope of −7.4 and a corner at 0.20 mol/L. With the four points up to 0.12 mol/L the corner is at 0.21. So the bend moves it by five percent or so. The authors write that such a number is uncertain by 10 to 20 percent anyway [@galli2020].
 
 The slope means: twice the salt, about 170 times faster. Try to find another thing in a kitchen that answers so sharply to a dose.
 

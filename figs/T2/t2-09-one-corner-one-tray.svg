@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t2-09-one-corner-one-tray from figs/T2/t2-09-one-corner-one-tray.py, function views; fig:dst-one-corner-one-tray -->
-<metadata id="m3-figure">{"name": "t2-09-one-corner-one-tray", "source": "figs/T2/t2-09-one-corner-one-tray.py", "function": "views", "labels": ["fig:dst-one-corner-one-tray"], "sha256": "37328faa92cb38663310588fce56758ed424a47cbade0e5f842920df5763cf52", "kind": "graph", "alt": "On the left four floors with the numbers 1 to 4, liquid down and vapour up between them. On the right the upper part of the square with the curve, the upper line and four steps. The corners on the curve carry the numbers 1 to 4, and rings mark the corners on the line."}</metadata>
+<metadata id="m3-figure">{"name": "t2-09-one-corner-one-tray", "source": "figs/T2/t2-09-one-corner-one-tray.py", "function": "views", "labels": ["fig:dst-one-corner-one-tray"], "sha256": "d2cef1d498ab340dfaf5be4b9d1cd496304bea11b09bd45c1b1d4c07a96f1122", "kind": "graph", "alt": "On the left four floors with the numbers 1 to 4, liquid down and vapour up between them. On the right the upper part of the square with the curve, the upper line and four steps. The corners on the curve carry the numbers 1 to 4, and rings mark the corners on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -457,14 +457,14 @@
 <use xlink:href="#glyph-0-21" x="294.818" y="157.881"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-25" x="209.105" y="97.913"/>
-<use xlink:href="#glyph-0-11" x="212.934" y="97.913"/>
-<use xlink:href="#glyph-0-6" x="217.685" y="97.913"/>
+<use xlink:href="#glyph-0-25" x="199.714" y="73.559"/>
+<use xlink:href="#glyph-0-11" x="203.543" y="73.559"/>
+<use xlink:href="#glyph-0-6" x="208.294" y="73.559"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-10" x="221.148" y="97.913"/>
+<use xlink:href="#glyph-0-10" x="211.757" y="73.559"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-21" x="225.532" y="97.913"/>
+<use xlink:href="#glyph-0-21" x="216.141" y="73.559"/>
 </g>
 </svg>

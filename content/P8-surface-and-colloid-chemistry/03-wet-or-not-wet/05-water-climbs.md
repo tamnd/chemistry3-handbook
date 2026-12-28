@@ -19,7 +19,7 @@ If $\theta_\mathrm{c}$ is larger than 90°, $h$ is negative, and the liquid stan
 :::
 
 ::: proof
-In a narrow tube the surface is a piece of a ball. It meets the wall at $\theta_\mathrm{c}$, so the ball has the radius $R = r/\cos\theta_\mathrm{c}$. The pressure below the surface is lower than in the air by $2\gamma/R = 2\gamma\cos\theta_\mathrm{c}/r$. The column has the weight pressure $\rho g h$. At rest both are the same.
+In a narrow tube the surface is a piece of a ball. It meets the wall at $\theta_\mathrm{c}$, so the ball has the radius $R = r/\cos\theta_\mathrm{c}$. The pressure below the surface is lower than in the air (@thm:crv-laplace), by $2\gamma/R = 2\gamma\cos\theta_\mathrm{c}/r$. The column has the weight pressure $\rho g h$. At rest both are the same.
 :::
 
 ::: figure fig:wtn-why-it-stops {fig=p8-03-why-it-stops width=1}
