@@ -96,7 +96,7 @@ At the bottom stands liquid nitrogen with 8.9 mN/m. Its molecules have only the 
 
 Water is far above them, at 72. No oil and no alcohol comes near. Each molecule of water is small and has up to four hydrogen bonds, so there are many bonds under each square metre.
 
-Then there is a wide gap, and far to the right stands mercury with 485. A metal is held together by electrons that belong to all atoms. There is no good side that an atom could keep in the liquid. This has nothing to do with the weight of mercury: carbon disulfide is denser than water, and its tension is only 32 mN/m [@maxwell1911].
+Then there is a wide gap, and far to the right stands mercury with 485. (Mercury is a poison that harms the nerves [@atsdrmercury2024], so its number comes from a table here and never from a lab at home.) A metal is held together by electrons that belong to all atoms. There is no good side that an atom could keep in the liquid. This has nothing to do with the weight of mercury: carbon disulfide is denser than water, and its tension is only 32 mN/m [@maxwell1911].
 
 What do you gain from the number 72? Compare it with things you know. One square metre of water surface costs 72 mJ. With this energy you can lift an apple of 100 g by 7 cm. That is not much. A surface becomes important only when there is a great deal of it, or when the thing beside it is small. How small? The next section asks a drop.
 
