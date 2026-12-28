@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.19pt" height="183.67pt" viewBox="0 0 370.19 183.67">
 <!-- figure m2-10-proust-and-berthollet from figs/M2/m2-10-the-formula.py, function time; fig:fex-timeline -->
-<metadata id="m3-figure">{"name": "m2-10-proust-and-berthollet", "source": "figs/M2/m2-10-the-formula.py", "function": "time", "labels": ["fig:fex-timeline"], "sha256": "703ad72bcbfdf94cb3bf1acd0afcdaf751563e0254ec2fd281e915c27aadf017", "kind": "story", "sidecar": "454fcfec2489fe4ba46a06d22cccdb62a9c0d7211f83105bef76e86656f3baac", "alt": "A line of time with seven events. 1799: Proust, fixed proportions. After 1800: Berthollet says any proportion can be. 1805: Dalton, whole atoms. Around 1912: Kurnakov names daltonides and berthollides. 1921: Vegard, the edge follows the mixture. 1933: Jette and Foote weigh and measure wüstite. 1956: Kröger and Vink, signs for faults."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-proust-and-berthollet", "source": "figs/M2/m2-10-the-formula.py", "function": "time", "labels": ["fig:fex-timeline"], "sha256": "703ad72bcbfdf94cb3bf1acd0afcdaf751563e0254ec2fd281e915c27aadf017", "kind": "story", "sidecar": "2915b46aa996cc16cf44040e47b407f31b1f57ce7c3db34d3eee6a6da0ee8a05", "alt": "A line of time with seven events. 1799: Proust, fixed proportions. After 1800: Berthollet says any proportion can be. 1805: Dalton, whole atoms. Around 1912: Kurnakov names daltonides and berthollides. 1921: Vegard, the edge follows the mixture. 1933: Jette and Foote weigh and measure wüstite. 1956: Kröger and Vink, signs for faults."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

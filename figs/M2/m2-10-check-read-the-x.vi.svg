@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.36pt" height="115.27pt" viewBox="0 0 302.36 115.27">
 <!-- figure m2-10-check-read-the-x from figs/M2/m2-10-the-formula.py, function read; fig:fex-check-x -->
-<metadata id="m3-figure">{"name": "m2-10-check-read-the-x", "source": "figs/M2/m2-10-the-formula.py", "function": "read", "labels": ["fig:fex-check-x"], "sha256": "703ad72bcbfdf94cb3bf1acd0afcdaf751563e0254ec2fd281e915c27aadf017", "kind": "drawing", "sidecar": "454fcfec2489fe4ba46a06d22cccdb62a9c0d7211f83105bef76e86656f3baac", "alt": "A table with four columns: x, empty places among 100 places for iron, ions with three charges for 100 oxide ions, percent of iron by mass. For x equal to 0.05 the row says 5, 10 and 76.8. For x equal to 0.10 three question marks stand there."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-check-read-the-x", "source": "figs/M2/m2-10-the-formula.py", "function": "read", "labels": ["fig:fex-check-x"], "sha256": "703ad72bcbfdf94cb3bf1acd0afcdaf751563e0254ec2fd281e915c27aadf017", "kind": "drawing", "sidecar": "2915b46aa996cc16cf44040e47b407f31b1f57ce7c3db34d3eee6a6da0ee8a05", "alt": "A table with four columns: x, empty places among 100 places for iron, ions with three charges for 100 oxide ions, percent of iron by mass. For x equal to 0.05 the row says 5, 10 and 76.8. For x equal to 0.10 three question marks stand there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
