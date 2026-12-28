@@ -109,7 +109,7 @@ Hai phức, hai đường. Các đoạn nét liền nằm trong khoảng đã đ
 
 *Cách dễ.* Hai entropy gần bằng nhau, nên chỉ có 9 kJ/mol là đáng kể:
 $$
-\frac{k_2}{k_1} \approx e^{9000/(8{,}314 \times 298{,}15)} = e^{3{,}63} = 38.
+\frac{k_2}{k_1} \approx e^{9000/(8.314 \times 298.15)} = e^{3.63} = 38.
 $$
 Tính cả chỗ khác nhau nhỏ của entropy thì được 33 lần ở 25 °C.
 
