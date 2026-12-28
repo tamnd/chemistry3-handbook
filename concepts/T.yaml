@@ -1286,13 +1286,13 @@
   term:
     en: steady-state multiplicity
     vi: đa trạng thái dừng
-  home: T6/05-two-steady-states
+  home: T6/05-two-steady-states/01-two-days
   prerequisites: [steady-state, stirred-tank-reactor, adiabatic-line]
 - id: ignition-and-extinction
   term:
     en: ignition and extinction
     vi: bắt cháy và tắt
-  home: T6/05-two-steady-states
+  home: T6/05-two-steady-states/04-lighting-and-going-out
   prerequisites: [steady-state-multiplicity]
 - id: thermal-runaway
   term:

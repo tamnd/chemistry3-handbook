@@ -14,6 +14,7 @@ uses:
   T6/02: "The vessels in which a rate is measured, and the loop that comes near to a stirred tank."
   T6/03: "Tanks in a row, the tube with a loop, the semi-batch vessel, and two reactions in a row and side by side."
   T6/04: "A vessel with a perfect wall for heat and one with none as the two limits."
+  T6/05: "The heat made and the heat removed in a stirred tank, one or three states, and the start that decides between them."
   T6/07: "The two tests with a tracer, the curve of the stirred tank, and the layered flow."
   T6/08: "The mean over fluid elements, early and late mixing with a tank and a tube in a row, dispersion as a walk, and how long a tube must be."
   T6/09: "Diffusion in the pores of a pellet: with the walls, with bends, the false order, half of the energy and heat inside."
