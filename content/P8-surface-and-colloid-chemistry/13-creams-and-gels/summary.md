@@ -33,7 +33,7 @@ Four guards: a charge, a coat of chains, a skin of grains, and a net from wall t
 | "A jelly is mostly gelatine." | It is mostly water (@mis:fom-jelly-is-gelatine). |
 | "Nano goes deeper." | A large skin in the jar says nothing on depth (@exr:fom-nano-cream). |
 | "What stands is a solid, and a solid is full of solid stuff." | A net from wall to wall is enough (@sec:fom-net). |
-| "Ketchup is thick." | It has a start. Above it, it runs (@eq:fom-herschel). |
+| "Ketchup is thick." | It has a start. Above it, it runs, by @eq:fom-herschel. |
 
 ## Symbols
 

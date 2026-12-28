@@ -10,7 +10,7 @@ A glass of oil and a glass of water, both tilted, and both run to the low side. 
 
 A jelly asks the same, and louder. Of 100 grams in the glass 97 are water. Turn the glass over, and the water stays up there.
 
-There are two ways to it, and both of them begin with a guard. The first is a **crowd**. In mayonnaise there are so many drops of oil that they press on each other. None can move without its neighbours, and each has a skin that keeps it a drop of its own. The second is a **net**. Here the guards themselves join hands, thread to thread or grain to grain, until one piece goes from wall to wall. Then a little is enough to hold very much.
+There are two ways to it, and both of them begin with a guard. The first is a *crowd*. In mayonnaise there are so many drops of oil that they press on each other. None can move without its neighbours, and each has a skin that keeps it a drop of its own. The second is a *net*. Here the guards themselves join hands, thread to thread or grain to grain, until one piece goes from wall to wall. Then a little is enough to hold a whole glass.
 
 So the question of Chapter 12 goes on: what stands between two that would like to be one? For drops you will choose the guard yourself. In a net you will want the opposite, and let the grains meet *on purpose*.
 
