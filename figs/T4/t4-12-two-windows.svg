@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
 <!-- figure t4-12-two-windows from figs/T4/t4-12-two-windows.py, function way; fig:mtl-two-windows -->
-<metadata id="m3-figure">{"name": "t4-12-two-windows", "source": "figs/T4/t4-12-two-windows.py", "function": "way", "labels": ["fig:mtl-two-windows"], "sha256": "17326550f4a1ccdfc558942470f5e1fbe609521ae28f9fe1e067b7b9becdfef1", "kind": "phase-map", "alt": "A map with the temperature from 150 to 450 degrees Celsius to the right and the pressure from 10 to 500 bar upwards, each step of the scale ten times. Three rising lines join points with the same share of methanol, 20, 50 and 80 percent. The box of 1923 lies at 300 to 400 degrees and 250 to 350 atmospheres. The box of 1966 lies at 250 degrees and 50 to 100 atmospheres. The line of 50 percent goes through both."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-two-windows", "source": "figs/T4/t4-12-two-windows.py", "function": "way", "labels": ["fig:mtl-two-windows"], "sha256": "65e90fa5b859fc584e4fcc84ece7361fc4289a80d1db2783e079b08a325525cf", "kind": "phase-map", "alt": "A map with the temperature from 150 to 450 degrees Celsius to the right and the pressure from 10 to 500 bar upwards, each step of the scale ten times. Three rising lines join points with the same share of methanol, 20, 50 and 80 percent. The box of 1923 lies at 300 to 400 degrees and 250 to 350 atmospheres. The box of 1966 lies at 250 degrees and 50 to 100 atmospheres. The line of 50 percent goes through both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

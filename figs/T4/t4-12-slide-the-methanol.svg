@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t4-12-slide-the-methanol from figs/T4/t4-12-slide-the-methanol.py, function way; fig:mtl-slide-the-methanol -->
-<metadata id="m3-figure">{"name": "t4-12-slide-the-methanol", "source": "figs/T4/t4-12-slide-the-methanol.py", "function": "way", "labels": ["fig:mtl-slide-the-methanol"], "sha256": "736eb7c9d389495a9c38eccbb74b3ddc950122da3711a89098553465fd34f89f", "kind": "graph", "alt": "A graph of the share of carbon in methanol at equilibrium at 50 bar against the temperature from 150 to 350 degrees Celsius. The curve from carbon monoxide falls from 93 percent through 52 at 250 degrees to 4 percent. The curve from carbon dioxide lies below it and falls from 49 through 21 at 250 to 8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-slide-the-methanol", "source": "figs/T4/t4-12-slide-the-methanol.py", "function": "way", "labels": ["fig:mtl-slide-the-methanol"], "sha256": "c15890125af38d7d11461d21bba0e659ebf902e4171fe55a0dcec96670384468", "kind": "graph", "alt": "A graph of the share of carbon in methanol at equilibrium at 50 bar against the temperature from 150 to 350 degrees Celsius. The curve from carbon monoxide falls from 93 percent through 52 at 250 degrees to 4 percent. The curve from carbon dioxide lies below it and falls from 49 through 21 at 250 to 8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

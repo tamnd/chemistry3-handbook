@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.31pt" height="224.58pt" viewBox="0 0 352.31 224.58">
 <!-- figure t4-12-ladder-of-one-carbon from figs/T4/t4-12-ladder-of-one-carbon.py, function way; fig:mtl-ladder-of-one-carbon -->
-<metadata id="m3-figure">{"name": "t4-12-ladder-of-one-carbon", "source": "figs/T4/t4-12-ladder-of-one-carbon.py", "function": "way", "labels": ["fig:mtl-ladder-of-one-carbon"], "sha256": "0209c553f54bed5d3545dd43a85d9031f4e2ff2cd9afb7f8c34c17cdb5894a5b", "kind": "energy-profile", "alt": "A ladder with five rungs. From the bottom to the top: methane with the oxidation number minus 4, methanol minus 2, formaldehyde 0, carbon monoxide plus 2, carbon dioxide plus 4. Beside each rung a bar shows the heat that one mole still gives when it burns: 802, 676, 527, 283 and 0 kilojoules. An arrow up says: gives electrons. An arrow down says: takes electrons."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-ladder-of-one-carbon", "source": "figs/T4/t4-12-ladder-of-one-carbon.py", "function": "way", "labels": ["fig:mtl-ladder-of-one-carbon"], "sha256": "6eb1139c7d8d95386c57caa0cd8b4a51f7e96455b63234fdf064b0229b462382", "kind": "energy-profile", "alt": "A ladder with five rungs. From the bottom to the top: methane with the oxidation number minus 4, methanol minus 2, formaldehyde 0, carbon monoxide plus 2, carbon dioxide plus 4. Beside each rung a bar shows the heat that one mole still gives when it burns: 802, 676, 527, 283 and 0 kilojoules. An arrow up says: gives electrons. An arrow down says: takes electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
