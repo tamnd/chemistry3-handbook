@@ -31,7 +31,7 @@ You do not have to learn six pictures. Ask three questions, from the left to the
 
 ## Three real ones {#sec:por-three-real-ones}
 
-Real curves are seldom as clean as in a textbook. Here are three solids of Chapter 6 with their whole curves [@pygaps2026].
+Real curves are seldom as clean as in a textbook. Here are three solids with their whole curves [@pygaps2026]. The zeolite and the silica of solid balls are those of Chapter 6. The MCM-41 is new. It is a different batch from the one of Chapter 6, and its step lies at a higher pressure.
 
 ::: figure fig:por-real-three {fig=p8-07-real-three width=1}
 Nitrogen at 77 K on a zeolite, on a silica with even holes, and on a silica of solid balls. All points are on the way up. The scale is the same for all three.

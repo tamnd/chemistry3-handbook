@@ -18,6 +18,8 @@ If the air has to be *dry*, not just less damp, holes of the middle class do not
 
 *If you have such a bag at home:* leave the beads in their bag, and keep the bag away from children, because it looks like a sweet and a small child can choke on it. Nobody eats them. When somebody has eaten some, rinse the mouth and ask the poison centre [@poisoncontrolsilicagel2026]. The bag is not for a lab.
 
+**Not each drying bag holds silica gel.** Some bags in packets of food hold quicklime, calcium oxide. In contact with water or saliva it gets as hot as 100 °C within a minute, and it burns the mouth [@hagiwara2020]. It can also burn the eyes and the skin badly [@njcalciumoxide2003]. From outside you cannot tell the two for sure. So nobody opens such a bag, and nobody puts one in water.
+
 ## A brick in the rain {#sec:por-brick}
 
 Hold two holes side by side, one of 2 µm and one of 20 nm, both open to the rain. Which one drinks better? You have both laws.
