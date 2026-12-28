@@ -96,5 +96,5 @@ Phép thử nhìn từ bên cạnh. Cây thước đứng bên ngoài túi. *Bê
 
 ## Thay đổi một điều
 
-- *Một loại bánh khác.* Vào một tuần khác, hãy làm bài này với bánh mì lúa mạch đen hoặc bánh mì men chua. Trong nghiên cứu, bánh loại ấy cứng hơn ngay từ ngày đầu, và tốc độ của nó tính theo newton mỗi ngày lớn gấp 2,5 đến 5 lần.
+- *Một loại bánh khác.* Vào một tuần khác, hãy làm bài này với bánh mì lúa mạch đen hoặc bánh mì men chua. Trong nghiên cứu, bánh loại ấy cứng hơn ngay từ ngày đầu, và tốc độ của nó tính theo niutơn mỗi ngày lớn gấp 2,5 đến 5 lần.
 - *Một cách nhìn khác.* Đặt sau lát bánh một tờ giấy có in một đường kẻ, và chụp ảnh từ bên cạnh khi cái hộp còn ở trên. Trên màn hình lớn, bạn đọc được chiều cao đến một phần mười milimét. Khi ấy hộp và tủ lạnh có tách nhau ra không?

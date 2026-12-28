@@ -23,7 +23,7 @@ Bạn cần bút chì và giấy kẻ ô. Bài này mất khoảng 40 phút.
 | phòng, túi nhựa | 21,9 | 3,5 | 0,29 ± 0,03 | 5,7 | 0,92 ± 0,05 |
 | tủ lạnh, túi nhựa | 8,2 | 3,1 | 0,41 ± 0,08 | 5,5 | 1,38 ± 0,16 |
 
-Table: Nước mất trong mười ngày, tính bằng gam cho mỗi 100 g bánh, và tốc độ cứng thêm, tính bằng newton mỗi ngày. Mỗi con số là trung bình của ba lần đo. Dấu ± chỉ một độ lệch chuẩn. Mỗi ngày các túi được mở một lần để lấy một lát.
+Table: Nước mất trong mười ngày, tính bằng gam cho mỗi 100 g bánh, và tốc độ cứng thêm, tính bằng niutơn mỗi ngày. Mỗi con số là trung bình của ba lần đo. Dấu ± chỉ một độ lệch chuẩn. Mỗi ngày các túi được mở một lần để lấy một lát.
 
 1. **Đoán.** Che các cột tốc độ lại. Ở chỗ nào bánh mì bột mì cứng nhanh nhất?
 2. **Chỉ có nước.** So ba dòng có chữ *phòng*. Ở đây nhiệt độ như nhau, và chỉ có nước là khác. Mất nhiều nước hơn có đi cùng tốc độ lớn hơn không?

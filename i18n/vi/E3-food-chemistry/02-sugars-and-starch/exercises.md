@@ -140,7 +140,7 @@ Một ổ bánh mì trên xe tải qua một đêm lạnh. *Trên:* nhiệt đ�
 ::: exercise exr:sta-lorry {level=3 kind=data}
 **Một đêm lạnh trên đường.** Buổi tối, người thợ làm bánh chất lên xe những ổ bánh còn ấm trong túi kín. Sáng ra, cửa tiệm nói đó là bánh "của hôm qua".
 
-- *(a)* Trong những giờ nào bánh ở @fig:sta-lorry cứng nhanh nhất? Đọc độ dốc ở đó theo newton mỗi giờ, và độ dốc trong giờ đầu tiên.
+- *(a)* Trong những giờ nào bánh ở @fig:sta-lorry cứng nhanh nhất? Đọc độ dốc ở đó theo niutơn mỗi giờ, và độ dốc trong giờ đầu tiên.
 - *(b)* Nếu độ dốc đầu tiên giữ nguyên thì sau 14 giờ ổ bánh sẽ cứng đến đâu? Phần nào của độ cứng tăng thêm là do cái lạnh?
 - *(c)* Từ giờ thứ 10 trở đi, xe ấm trở lại. Độ cứng không giảm. Vì sao không? Muốn thế thì ổ bánh cần nhiệt độ bao nhiêu?
 - *(d)* Người thợ có hai ý: sưởi xe lên 20 °C, hoặc làm đông thật nhanh các ổ bánh. Mỗi ý có điều gì hay? Túi dày hơn có giúp được không?
