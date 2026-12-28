@@ -19,7 +19,7 @@ chbFigure("methylcobalamin-in-space", (function () {
       return { angle: a, say: a <= 35 ? "above" : a >= 145 ? "below" : a >= 65 && a <= 115 ? "side" : "other" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 26 }, out = S.molecule({ atoms: ATOMS, bonds: BONDS }, o, t.f2), a = S.place(COBALT, o), r = R * o.scale * a.f;
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 25 }, out = S.molecule({ atoms: ATOMS, bonds: BONDS }, o, t.f2), a = S.place(COBALT, o), r = R * o.scale * a.f;
       ARMS.forEach(function (k) {
         var q = ATOMS[k].slice(1), d = Math.hypot(q[0] - COBALT[0], q[1] - COBALT[1], q[2] - COBALT[2]), red = k === METHYL;
         var e = [R / d, 1 - 0.36 / d].map(function (s) { return S.place([0, 1, 2].map(function (i) { return COBALT[i] + s * (q[i] - COBALT[i]); }), o); });
