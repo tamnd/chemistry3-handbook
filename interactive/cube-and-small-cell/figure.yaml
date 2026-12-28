@@ -45,10 +45,10 @@ say:
     vi: "Ô này có các góc vuông và hai cặp. Nhưng một cạnh của nó dài hơn hai cạnh kia."
 checks:
   - in: {which: 1, turn: 25, tilt: 15}
-    out: {pairs: 4, edge: 564.0100, angle: 90, volume: 0.179416, say: cube}
+    out: {pairs: 4, edge: 564.0100, angle: 90, volume: 0.179415687049, say: cube}
   - in: {which: 2, turn: 25, tilt: 15}
-    out: {pairs: 1, edge: 398.8153, angle: 60, volume: 0.044854, say: small}
+    out: {pairs: 1, edge: 398.815295657, angle: 60, volume: 0.0448539217623, say: small}
   - in: {which: 3, turn: 25, tilt: 15}
-    out: {pairs: 2, edge: 398.8153, angle: 90, volume: 0.089708, say: half}
+    out: {pairs: 2, edge: 398.815295657, angle: 90, volume: 0.0897078435246, say: half}
   - in: {which: 2, turn: -100, tilt: 40}
-    out: {pairs: 1, edge: 398.8153, angle: 60, volume: 0.044854, say: small}
+    out: {pairs: 1, edge: 398.815295657, angle: 60, volume: 0.0448539217623, say: small}

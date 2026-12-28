@@ -55,7 +55,7 @@ chbFigure("three-cuts-of-an-edge", (function () {
       return { d: q ? A / Math.sqrt(q) : 0, sets: v.h + v.k + v.l, say: z === 3 ? "none" : gcd(gcd(v.h, v.k), v.l) > 1 ? "common" : ["zero", "one", "two"][z] };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 220, cy: 165, scale: 72 }, n = [v.h, v.k, v.l], pieces = box([0, 0, 0], CUBE, o, t, 'stroke="#64748B" stroke-width="1.5"'), s, pts, z;
+      var o = { turn: v.turn, tilt: v.tilt, cx: 220, cy: 165, scale: 60 }, n = [v.h, v.k, v.l], pieces = box([0, 0, 0], CUBE, o, t, 'stroke="#64748B" stroke-width="1.5"'), s, pts, z;
       CUBE.forEach(function (e) { pieces = pieces.concat(seg([0, 0, 0], e, o, t, 'stroke="#111827" stroke-width="3"')); });
       for (s = 1; s <= m.sets; s++) {
         pts = cut(n, s).map(function (p) { return S.place(at(p), o); });

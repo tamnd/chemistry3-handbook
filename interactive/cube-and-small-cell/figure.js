@@ -50,7 +50,7 @@ chbFigure("cube-and-small-cell", (function () {
       return { pairs: 4 * vol, edge: A * Math.min.apply(null, l), angle: Math.acos(dot(e[0], e[1]) / l[0] / l[1]) * 180 / Math.PI, volume: vol * Math.pow(A / 1000, 3), say: c.say };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 220, cy: 160, scale: 72 }, c = CELLS[v.which], pieces = ions(o, t, 2);
+      var o = { turn: v.turn, tilt: v.tilt, cx: 220, cy: 160, scale: 60 }, c = CELLS[v.which], pieces = ions(o, t, 2);
       pieces = pieces.concat(box([0, 0, 0], CUBE, o, t, 'stroke="#64748B" stroke-width="1.5"'), box(c.o, c.e, o, t, 'stroke="#1D4ED8" stroke-width="4"'));
       pieces.push(mark(c.o, o, t, "#B45309"));
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(pieces);

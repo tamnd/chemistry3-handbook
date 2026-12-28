@@ -57,16 +57,16 @@ say:
     vi: "Ba số có một ước chung. Các mặt này quay về cùng một hướng như các mặt có số nhỏ hơn, nhưng chúng nằm sát nhau hơn."
 checks:
   - in: {h: 2, k: 1, l: 1, turn: 30, tilt: 20}
-    out: {d: 230.2561, sets: 4, say: zero}
+    out: {d: 230.256118305, sets: 4, say: zero}
   - in: {h: 1, k: 0, l: 0, turn: 30, tilt: 20}
-    out: {d: 564.0100, sets: 1, say: two}
+    out: {d: 564.01, sets: 1, say: two}
   - in: {h: 1, k: 1, l: 0, turn: 30, tilt: 20}
-    out: {d: 398.8153, sets: 2, say: one}
+    out: {d: 398.815295657, sets: 2, say: one}
   - in: {h: 1, k: 1, l: 1, turn: 30, tilt: 20}
-    out: {d: 325.6313, sets: 3, say: zero}
+    out: {d: 325.631325326, sets: 3, say: zero}
   - in: {h: 2, k: 0, l: 0, turn: 30, tilt: 20}
-    out: {d: 282.0050, sets: 2, say: common}
+    out: {d: 282.005, sets: 2, say: common}
   - in: {h: 3, k: 2, l: 1, turn: -50, tilt: 35}
-    out: {d: 150.7380, sets: 6, say: zero}
+    out: {d: 150.738013051, sets: 6, say: zero}
   - in: {h: 0, k: 0, l: 0, turn: 30, tilt: 20}
     out: {d: 0.0000, sets: 0, say: none}

@@ -44,7 +44,7 @@ chbFigure("one-lattice-three-places", (function () {
       return { points: 4, far: far * A, say: far > 1e-6 ? "nothing" : n % 2 ? "sodium" : "chloride" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 175, cy: 160, scale: 56 }, s = v.first, pieces = ions(o, t, 4);
+      var o = { turn: v.turn, tilt: v.tilt, cx: 175, cy: 160, scale: 45 }, s = v.first, pieces = ions(o, t, 4);
       pieces = pieces.concat(box([s, 0, 0], CUBE, o, t, 'stroke="#0F766E" stroke-width="2.5"'));
       F.forEach(function (p) { [0, 1].forEach(function (i) { [0, 1].forEach(function (j) { [0, 1].forEach(function (k) {
         var q = [p[0] + i, p[1] + j, p[2] + k];
