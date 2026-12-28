@@ -21,7 +21,7 @@ Giờ phân tử ở giữa một đám đông phân tử nước, và chúng x�
 Photon này phải nhỏ hơn photon đầu. Một phần đã mất ở các nấc phía trên. Một phần nữa mất ở phía dưới, vì bước nhảy hiếm khi dừng đúng ở nấc thấp nhất của mức cơ bản.
 
 ::: example ex:glw-loss (Bao nhiêu ở lại trong chất lỏng?)
-Một photon 347,5 nm đi vào và một photon 450 nm đi ra. Phần năng lượng nào mất dọc đường?
+Một photon 347,5 nm đi vào và một photon 450 nm đi ra. Bao nhiêu phần năng lượng mất dọc đường?
 
 *Nghĩ.* Năng lượng của một photon là $hc/\lambda$ (@law:lin-photon). Với một mol photon, nó là $N_\mathrm{A} h c/\lambda$, và $N_\mathrm{A} h c$ bằng 119 627 kJ nm/mol.
 

@@ -13,7 +13,7 @@ Mỗi chỗ nóng dùng tốt vào việc gì, và phải hỏi gì trước khi
 :::
 
 1. *Trước hết là nguyên tử tự do.* Một giọt trở thành hạt khô, thành khí, thành nguyên tử, và cuối cùng thành ion. Ở mỗi bước, nguyên tử có thể mất đi, và con số trở nên quá nhỏ (@sec:flm-where-lost).
-2. *Ít nguyên tử phát sáng, gần như tất cả có thể hấp thụ* (@law:flm-excited-share). Trong ngọn lửa 2500 K, một hoặc hai trong 10 000 nguyên tử natri (sodium) bị kích thích, còn với kẽm thì trong một trăm nghìn triệu nguyên tử chưa được một.
+2. *Ít nguyên tử phát sáng, gần như tất cả có thể hấp thụ* (@law:flm-excited-share). Trong ngọn lửa 2500 K, một hoặc hai trong 10 000 nguyên tử natri (sodium) bị kích thích, còn với kẽm thì trong một trăm tỉ nguyên tử chưa được một.
 3. *Nóng thêm mười độ* làm ánh sáng phát ra thay đổi vài phần trăm, và số nguyên tử hấp thụ thì gần như không đổi (@ex:flm-ten-degrees).
 4. *Một vạch hẹp hơn một cái khe* (@law:flm-line-in-a-band). Vì vậy ngọn đèn dùng cho phép hấp thụ được làm bằng chính nguyên tố ấy (@def:flm-hollow-cathode-lamp).
 5. *Plasma nâng tất cả lên* (@def:flm-plasma). Nhìn một lần là đọc được nhiều kim loại, nhờ các vạch của nguyên tử và của ion.
