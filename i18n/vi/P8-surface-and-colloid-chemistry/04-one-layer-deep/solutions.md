@@ -278,7 +278,7 @@ $$ \mathrm{d}\gamma = -\Gamma RT\,\mathrm{d}\ln c-\Gamma RT\,\mathrm{d}\ln(c+c_\
 
 (d) Ở một chỗ đã có sẵn khuyết tật: một hạt bụi, rìa của thanh chắn, hay ranh giới giữa hai hòn đảo.
 
-(e) Vì nó tuỳ vào thời gian và sự ngẫu nhiên. Một thanh chắn đi chậm và một cái máng có bụi cho một số nhỏ hơn so với một thanh chắn đi nhanh và một cái máng sạch. Cái thuộc về chất là áp suất ở câu (a). Hai con số của hai acid cho biết các lớp đã cầm cự được đến đâu, chứ không cho biết đáng lẽ chúng phải vỡ ở đâu.
+(e) Vì nó tuỳ vào thời gian và sự ngẫu nhiên. Một thanh chắn đi chậm và một cái máng có bụi cho một số nhỏ hơn so với một thanh chắn đi nhanh và một cái máng sạch. Cái thuộc về chất là áp suất ở câu (a). Hai con số của hai acid cho biết các lớp đã cầm cự được bao lâu, chứ không cho biết đáng lẽ chúng phải vỡ ở đâu.
 :::
 
 ::: solution exr:lyr-bump
