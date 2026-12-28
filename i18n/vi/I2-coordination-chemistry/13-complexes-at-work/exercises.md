@@ -29,13 +29,13 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một bức hì
 ::: exercise exr:wrk-free-metal {level=1 kind=computation}
 Một phức chất ML được hoà tan, 0,50 mmol/L. Không có gì khác lấy kim loại hay phối tử.
 
-1. Tính kim loại tự do với $\log K$ = 17,0, 19,0 và 22,5.
+1. Tính kim loại tự do với $\log K$ = 17,0; 19,0 và 22,5.
 2. Khi $\log K$ tăng hai đơn vị thì kim loại tự do giảm bao nhiêu lần?
 3. Bây giờ pha loãng dung dịch thứ nhất một trăm lần. Kim loại tự do tính bằng mol/L thay đổi thế nào, và *phần* tự do thay đổi thế nào?
 :::
 
 ::: exercise exr:wrk-which-donor {level=1 kind=context}
-Bạn cần một phối tử cho mỗi công việc sau. Hãy chọn trong: *sáu nguyên tử oxygen*, *hai nitrogen và hai oxygen trên một hình vuông phẳng*, *hai nguyên tử sulfur*, *một vòng khép kín có tám tay*. Mỗi việc nêu lí do trong một câu, và nói lí do ấy từ chương nào.
+Bạn cần một phối tử cho mỗi công việc sau. Hãy chọn trong: *sáu nguyên tử oxygen*, *hai nitơ và hai oxygen trên một hình vuông phẳng*, *hai nguyên tử sulfur*, *một vòng khép kín có tám tay*. Mỗi việc nêu lí do trong một câu, và nói lí do ấy từ chương nào.
 
 1. Giữ sắt(III) trong nước có không khí.
 2. Lấy đồng(II) ra khỏi nước, nhưng để kẽm(II) ở lại.
@@ -152,7 +152,7 @@ Cho @exr:wrk-blood. Sáu electron d của sắt và hai electron ngoài của ox
 ::: exercise exr:wrk-counting-blue {level=2 kind=computation}
 Hãy lấy xanh Phổ là $\ce{Fe4[Fe(CN)6]3}$ và bỏ qua nước của nó.
 
-1. Bảy sắt có những điện tích nào? Hãy cho thấy tổng bằng không.
+1. Bảy sắt có những điện tích nào? Hãy cho thấy tổng bằng 0.
 2. Công thức này có bao nhiêu electron độc thân? Sắt có carbon vây quanh có spin thấp, sắt kia có spin cao.
 3. Phải đưa vào bao nhiêu electron để mọi sắt đều ở +2 và màu biến mất? Còn cái gì phải vào lưới để nó vẫn không có điện tích?
 4. Trong 1 kg chất màu lam này có bao nhiêu gam sắt?

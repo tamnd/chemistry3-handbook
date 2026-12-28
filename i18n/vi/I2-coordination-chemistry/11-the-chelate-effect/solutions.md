@@ -113,7 +113,7 @@ Phối tử mạch hở khép được số vòng ít hơn số tay một đơn 
 ::: solution exr:che-cadmium-unit
 1. Hai en đến và bốn methylamine đi. Thêm hai.
 2. $2 \times 9{,}96 = 19{,}9$ kJ/mol. Phần lợi là $-19{,}1 + 19{,}9 = +0{,}8$ kJ/mol. Nhiệt vẫn là $+3{,}0$, và tự do là $-22{,}1 + 19{,}9 = -2{,}2$ kJ/mol.
-3. Phần lợi chỉ bằng không với những dung dịch 55,5 mol/L, mà không ai có dung dịch như thế. Trong mọi cốc loãng hơn, en thắng, càng loãng càng thắng xa, và không cách chọn đơn vị nào đổi được điều đó.
+3. Phần lợi chỉ bằng 0 với những dung dịch 55,5 mol/L, mà không ai có dung dịch như thế. Trong mọi cốc loãng hơn, en thắng, càng loãng càng thắng xa, và không cách chọn đơn vị nào đổi được điều đó.
 :::
 
 ::: solution exr:che-choosy
@@ -140,7 +140,7 @@ Một picômét là $10^{-11}$ dm, và một đềximét khối là một lít. 
 :::
 
 ::: answer exr:che-ball-and-chain
-1. 12,6, 3,9 và 1,1 mol/L.
+1. 12,6; 3,9 và 1,1 mol/L.
 2. Quả cầu giảm 11 lần, tức là $(710/316)^3$. Mô hình giảm khoảng 45 lần.
 3. Chẳng hạn: bàn tay phải *hướng* về kim loại, chứ không chỉ ở gần. Hai nguyên tử của mạch không thể ở cùng một chỗ. Ở mỗi liên kết, mạch chỉ quay được vào ba tư thế. Kim loại đứng cạnh nitơ thứ nhất, không phải ở tâm quả cầu.
 4. Chỉ để biết một con số lớn cỡ nào. Với hai nguyên tử carbon, nó đúng trong khoảng hai lần, với tám thì nó sai sáu lần, nên lấy nó để so các mạch với nhau sẽ làm bạn lạc hướng.

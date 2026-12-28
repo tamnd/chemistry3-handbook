@@ -71,7 +71,7 @@ Dành cho @exr:hmp-judge.
 ::: exercise exr:hmp-low-spin-hump {level=2 kind=derivation}
 Mọi phức trong chương này đều có spin cao. Bây giờ hãy lấy sáu phối tử có khe rộng, để kệ dưới đầy trước.
 
-1. Tính năng lượng bền hoá theo khe cho từ không đến mười electron d với spin thấp.
+1. Tính năng lượng bền hoá theo khe cho từ 0 đến 10 electron d với spin thấp.
 2. Vẽ thành đồ thị. Có mấy bướu, và đỉnh ở đâu?
 3. Với những số electron nào thì nó giống như khi spin cao?
 4. Sắt(II) có khe $\qty{32800}{cm^-1}$ với sáu ion cyanide. Tính năng lượng bền hoá theo kJ/mol. Vì sao khi so với spin cao thì con số này chưa phải là tất cả?
