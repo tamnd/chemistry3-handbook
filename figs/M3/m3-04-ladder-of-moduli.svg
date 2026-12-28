@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.31pt" height="213.78pt" viewBox="0 0 358.31 213.78">
 <!-- figure m3-04-ladder-of-moduli from figs/M3/m3-04-ladder-of-moduli.py, function ladder; fig:tou-ladder-of-moduli -->
-<metadata id="m3-figure">{"name": "m3-04-ladder-of-moduli", "source": "figs/M3/m3-04-ladder-of-moduli.py", "function": "ladder", "labels": ["fig:tou-ladder-of-moduli"], "sha256": "5750fbd16f67669ca8b369f4f6834bd63f1720257905ba575efd1cad1fc2ced5", "kind": "graph", "alt": "Twelve materials on a line with powers of ten from 0.001 to 1000 gigapascals. Polymers: rubber 0.001, dense polyethylene about 1.2, polystyrene about 3. Composites: beech about 11, mother of pearl 70. Metals: aluminium 68, brass 106, copper 110, steel 200. Ceramics and glass: window glass 48 to 84, tungsten carbide 600 to 686, diamond 1050 to 1210."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-ladder-of-moduli", "source": "figs/M3/m3-04-ladder-of-moduli.py", "function": "ladder", "labels": ["fig:tou-ladder-of-moduli"], "sha256": "94b249fbb3f8fb0042f6ff4602ca6d454c9aaecd3fc32ab3cfe7c4c3bce868f7", "kind": "graph", "alt": "Twelve materials on a line with powers of ten from 0.001 to 1000 gigapascals. Polymers: rubber 0.001, dense polyethylene about 1.2, polystyrene about 3. Composites: beech about 11, mother of pearl 70. Metals: aluminium 68, brass 106, copper 110, steel 200. Ceramics and glass: window glass 48 to 84, tungsten carbide 600 to 686, diamond 1050 to 1210."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m3-04-check-which-wire from figs/M3/m3-04-check-which-wire.py, function wires; fig:tou-check-which-wire -->
-<metadata id="m3-figure">{"name": "m3-04-check-which-wire", "source": "figs/M3/m3-04-check-which-wire.py", "function": "wires", "labels": ["fig:tou-check-which-wire"], "sha256": "d16695b9abe6f928e707f8129f5214a0d8f55cb47ac2caa838d7d32a88d52945", "kind": "drawing", "alt": "Three wires of the same length hang from a beam. Wire a is 1 millimetre wide and carries 5 kilograms. Wire b is 2 millimetres wide and carries 10 kilograms. Wire c is 2 millimetres wide and carries 16 kilograms."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-check-which-wire", "source": "figs/M3/m3-04-check-which-wire.py", "function": "wires", "labels": ["fig:tou-check-which-wire"], "sha256": "fd84cc2949217ebb764c92ab7ae490f955601eb7c89b371ecd093d608ca5c498", "kind": "drawing", "alt": "Three wires of the same length hang from a beam. Wire a is 1 millimetre wide and carries 5 kilograms. Wire b is 2 millimetres wide and carries 10 kilograms. Wire c is 2 millimetres wide and carries 16 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

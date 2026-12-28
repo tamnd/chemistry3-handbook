@@ -35,7 +35,7 @@ def words(c, x, y, lines, pos="center", colour="ink", line=0.4, **kw):
 
 def says(c, x, y, what, pos="left"):
     """Where the numbers of a figure come from, with the right end of the words at (x, y)."""
-    if what.split()[0].rstrip(",:") not in FIRST:
+    if what.split()[0].rstrip(",;:") not in FIRST:
         raise ValueError(f"{what}: the first word is one of {', '.join(FIRST)}")
     c.text((x, y), STRUT + what, pos=pos, color="mutedtext", gap=0)
 

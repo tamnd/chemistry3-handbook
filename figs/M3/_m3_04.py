@@ -69,9 +69,16 @@ def flat_bar(c, x, y0, y1, w, colour=METAL, neck=None, gap=0.0, share=0.55):
         return
     h, left = neck
     n, s = 14, 0.9 * w
+    halves = []
     for sign, end in ((-1, y0), (1, y1)):
         side = [(w / 2 - (w / 2 - left / 2) * math.exp(-((i / n * 2.4) ** 2)), h + sign * (gap / 2 + s * i / n * 1.6)) for i in range(n + 1)]
         side = [p for p in side if (p[1] - end) * sign < 0] + [(w / 2, end)]
+        halves.append(side)
+    if gap:
+        for side in halves:
+            c.path([(x + a, b) for a, b in side] + [(x - a, b) for a, b in reversed(side)], closed=True, color=colour, width=1.0, fill=fill, layer=MAIN)
+    else:
+        side = [*reversed(halves[0]), *halves[1][1:]]
         c.path([(x + a, b) for a, b in side] + [(x - a, b) for a, b in reversed(side)], closed=True, color=colour, width=1.0, fill=fill, layer=MAIN)
 
 

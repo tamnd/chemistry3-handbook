@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure m3-04-springs-between-atoms from figs/M3/m3-04-springs-between-atoms.py, function rows; fig:tou-springs-between-atoms -->
-<metadata id="m3-figure">{"name": "m3-04-springs-between-atoms", "source": "figs/M3/m3-04-springs-between-atoms.py", "function": "rows", "labels": ["fig:tou-springs-between-atoms"], "sha256": "6a1bbd1047b4e8ca665e4a62d9de940f8e148fe1bd6ca4fc9b271831d3f46455", "kind": "particles", "alt": "Two rows of eight atoms with a spring in each gap. In the upper row nothing pulls, and a gap is r-nought wide. In the lower row two arrows pull at the ends, and each of the seven gaps is wider by the same small way x, so the last atom has moved seven times as far."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-springs-between-atoms", "source": "figs/M3/m3-04-springs-between-atoms.py", "function": "rows", "labels": ["fig:tou-springs-between-atoms"], "sha256": "912485aa26d2fdf7a840a8d684c24f09264b2d44cf01061d936a6117ffa0543d", "kind": "particles", "alt": "Two rows of eight atoms with a spring in each gap. In the upper row nothing pulls, and a gap is r-nought wide. In the lower row two arrows pull at the ends, and each of the seven gaps is wider by the same small way x, so the last atom has moved seven times as far."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
