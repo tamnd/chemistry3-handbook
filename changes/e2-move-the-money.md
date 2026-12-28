@@ -1,0 +1,1 @@
+- Fixed: E2 Chapter 14: in the moving figure of the money for two measures the curve no longer runs through the number of lives saved.
