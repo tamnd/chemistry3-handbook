@@ -9055,6 +9055,21 @@ entries:
     home: T2
     source: choice of this project
     note: "liquid falls through the holes of a tray, because the vapour is too slow to hold it. No textbook was opened for this term yet"
+  - en: stripping of a gas
+    vi: nhả khí
+    home: T2
+    source: choice of this project
+    note: "a gas or steam takes a dissolved substance out of a liquid; the way back of sự hấp thụ khí. No textbook was opened for this term yet"
+  - en: wash factor
+    vi: hệ số rửa
+    home: T2
+    source: choice of this project
+    note: "the slope of the operating line by the slope of the equilibrium line; the absorption factor of other books. No textbook was opened for this term yet"
+  - en: mole ratio
+    vi: tỉ số mol
+    home: T2
+    source: choice of this project
+    note: "moles of one substance for each mole of the carrier, not of the whole; phần mol is the mole fraction. No textbook was opened for this term yet"
   - en: tray of a column
     vi: mâm
     home: T2
