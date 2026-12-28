@@ -30,25 +30,25 @@ The sheet for one part, still empty. Draw it three times, once on each page, and
 | pine | 9.2 | 0.46 | 65 | 8.5 |
 | carbon fibre in resin | 181 | 1.6 | 1240 | 153 |
 
-1. **Write** the job in five lines: what it does, what is fixed, what is the aim, what is free, and how long it serves and what then.
-2. **Order** the five solids with $E^{1/2}/\rho$. No other number is needed for this.
-3. **Compute** the diameter and the mass of the poles of aluminium alloy, pine and carbon fibre. Use $S = F/\delta = 48EI/L^3$ and $I = \pi r^4/4$.
-4. **Check** the stress at the skin with @eq:idx-skin-bend, and compare it with the strength.
-5. **Compute** the bill of the three. Then replace the rod of aluminium alloy by a tube whose wall is a tenth of its outer radius thick. Its mass is 0.324 of the rod and its stress 1.31 times as large (@ex:idx-tube).
-6. **Choose**, and give your reason in one sentence.
+1. *Write* the job in five lines: what it does, what is fixed, what is the aim, what is free, and how long it serves and what then.
+2. *Order* the five solids with $E^{1/2}/\rho$. No other number is needed for this.
+3. *Compute* the diameter and the mass of the poles of aluminium alloy, pine and carbon fibre. Use $S = F/\delta = 48EI/L^3$ and $I = \pi r^4/4$.
+4. *Check* the stress at the skin with @eq:idx-skin-bend, and compare it with the strength.
+5. *Compute* the bill of the three. Then replace the rod of aluminium alloy by a tube whose wall is a tenth of its outer radius thick. Its mass is 0.324 of the rod and its stress 1.31 times as large (@ex:idx-tube).
+6. *Choose*, and give your reason in one sentence.
 
 **Part 2. The handle of a pan.** The pan has 180 °C and the kitchen 20 °C. The handle is a bar, 15 mm wide, 5 mm thick and 180 mm long. The air takes 10 W from each square metre for each kelvin. The candidates are copper with 401 W/(m K), stainless steel with 16.3 and wood with 0.16.
 
-7. **Write** the five lines. The aim is no small mass this time. What is it?
-8. **Compute** for each solid the length $\ell$ over which the heat dies away (@eq:xpn-decay).
-9. **Compute** the temperature at the end with @eq:xpn-handle. If your calculator has no cosh: $\cosh y = (\mathrm{e}^{y} + \mathrm{e}^{-y})/2$.
-10. **Compare** with 43 °C, where heat begins to hurt [@caterina1997], and ask what else a handle must stand. Choose.
+7. *Write* the five lines. The aim is no small mass this time. What is it?
+8. *Compute* for each solid the length $\ell$ over which the heat dies away (@eq:xpn-decay).
+9. *Compute* the temperature at the end with @eq:xpn-handle. If your calculator has no cosh: $\cosh y = (\mathrm{e}^{y} + \mathrm{e}^{-y})/2$.
+10. *Compare* with 43 °C, where heat begins to hurt [@caterina1997], and ask what else a handle must stand. Choose.
 
 **Part 3. The film on a window.** Two panes stand 12 mm apart with still air between them. The window has 1.2 m², and it is 25 K colder outside. The mean temperature in the opening is 283 K. The outer faces together resist with 0.17 m² K/W, and still air has 0.025 W/(m K). One inner face is bare glass with $\epsilon = 0.83$. The other is bare too, or it has a clear conductor with 0.15, or a film of silver with 0.03.
 
-11. **Write** the five lines for the film. It has two jobs at once.
-12. **Compute** the radiation for the three cases with @eq:lum-gap-of-a-window, add the way through the air, and find the heat in watts, as in @ex:lum-window.
-13. **Choose** a film, and say on which face it sits and why.
+11. *Write* the five lines for the film. It has two jobs at once.
+12. *Compute* the radiation for the three cases with @eq:lum-gap-of-a-window, add the way through the air, and find the heat in watts, as in @ex:lum-window.
+13. *Choose* a film, and say on which face it sits and why.
 
 **Part 4. Three colours.** Somebody has written down for three lamps the wavelength of the light and the voltage at which the first glow was seen.
 
@@ -58,12 +58,12 @@ The sheet for one part, still empty. Draw it three times, once on each page, and
 | green | 530 | 2.12 |
 | blue | 460 | 2.50 |
 
-14. **Compute** the gap in eV from the colour, with 1240 eV nm divided by the wavelength.
-15. **Read** the gap from the voltage, and subtract. Is the difference an accident, or does it have a sign and a reason? (@sec:jnc-two-ways)
+14. *Compute* the gap in eV from the colour, with 1240 eV nm divided by the wavelength.
+15. *Read* the gap from the voltage, and subtract. Is the difference an accident, or does it have a sign and a reason? (@sec:jnc-two-ways)
 
-**The routes.** 16. **Name** for the pole, the handle, the film and the crystal in a lamp one sentence each: how does it get the structure that its job needs?
+**The routes.** 16. *Name* for the pole, the handle, the film and the crystal in a lamp one sentence each: how does it get the structure that its job needs?
 
-**The letter.** 17. **Write** five sentences to your friend. The first one answers the question for "the best material". The next three give one choice each, with a number and its unit. The last one says what you do not know.
+**The letter.** 17. *Write* five sentences to your friend. The first one answers the question for "the best material". The next three give one choice each, with a number and its unit. The last one says what you do not know.
 :::
 
 ## Compare {#sec:las-milestone-compare}

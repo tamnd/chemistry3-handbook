@@ -26,14 +26,14 @@ Write down first: I think that the winner for each summer will be ______, and th
 
 **Your work.**
 
-1. **Compute** the five bills. Do not forget that the mass must be in kilograms.
-2. **Guess** the summers. Do not ask when the material is worn out. Ask what happens to a tent pole. It is lost in the grass, somebody steps on it, it stands wet in a cellar, or the tent is torn. Write one reason beside each number.
-3. **Divide** the bill by the summers. A pole uses nothing while it stands, so in @eq:las-year only the first part is left.
-4. **Order** the five poles, first by the bill, then by the summer. Which ones have changed places?
+1. *Compute* the five bills. Do not forget that the mass must be in kilograms.
+2. *Guess* the summers. Do not ask when the material is worn out. Ask what happens to a tent pole. It is lost in the grass, somebody steps on it, it stands wet in a cellar, or the tent is torn. Write one reason beside each number.
+3. *Divide* the bill by the summers. A pole uses nothing while it stands, so in @eq:las-year only the first part is left.
+4. *Order* the five poles, first by the bill, then by the summer. Which ones have changed places?
 5. **Turn it round.** The pole of pine breaks after one summer, and you make a new one each year. How many summers must each of the other four last, to be as good as pine?
 6. **Push.** Take the pole that is second in your list. Change *one* guess until it is the first. By which factor did you have to change it? Could you defend the new number before a friend who camps a lot?
 7. **Another metal.** Somebody makes the tube from scrap, with 5.5 MJ/kg [@epawarmpackaging2023]. Compute its bill. This number comes from another list than the 155. Does this matter here?
-8. **Write** two sentences: which pole you choose for a school that lends out twenty tents, and what you do not know.
+8. *Write* two sentences: which pole you choose for a school that lends out twenty tents, and what you do not know.
 :::
 
 ## Compare {#sec:las-pole-compare}

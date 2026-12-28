@@ -47,11 +47,11 @@ The energy behind one kilogram of eleven materials, on a scale with powers of te
 
 @fig:las-energy-of-a-kilogram runs from bricks with 6 MJ/kg to titanium with 703. Look at the order and ask your chemistry about it.
 
-- **Brick and glass** come from earth and sand. They have their oxygen already and keep it. One only pays for the heat.
-- **Steel** must lose its oxygen, but carbon can do this.
-- **Aluminium, magnesium and titanium** hold their oxygen or chlorine so hard that current or another costly metal must take it away.
-- **Plastic** is made of oil. Here the counting gets tricky. Does the oil *inside* the plastic belong to the bill, though nobody burned it?
-- **Wood** grew in the sun, and the sun sends no bill. What stands in the number is sawing, drying and driving.
+- *Brick and glass* come from earth and sand. They have their oxygen already and keep it. One only pays for the heat.
+- *Steel* must lose its oxygen, but carbon can do this.
+- *Aluminium, magnesium and titanium* hold their oxygen or chlorine so hard that current or another costly metal must take it away.
+- *Plastic* is made of oil. Here the counting gets tricky. Does the oil *inside* the plastic belong to the bill, though nobody burned it?
+- *Wood* grew in the sun, and the sun sends no bill. What stands in the number is sawing, drying and driving.
 
 So the list is not a list of good and bad materials. It is, for a large part, a list of how hard an atom is to free.
 
