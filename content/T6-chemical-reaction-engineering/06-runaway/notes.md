@@ -22,7 +22,7 @@ The papers of Semenov of 1928 and of Frank-Kamenetskii we did not see. The theor
 
 ## What is missing
 
-Relief, control and the plan of a cooling are arts of their own, and Volume T8 has them. How one measures the heat of a mixture in a small sample belongs there as well. The tube with its hot place is in Section 11.4. Cells in a large tank make heat, too, and Section 13.5 counts it. The history of Bhopal is in Volume F2 and in Volume T4, and it is no story of a chapter about size.
+Relief, control and the plan of a cooling are arts of their own, and Volume T8 has them. How one measures the heat of a mixture in a small sample belongs there as well. The tube with its hot place is in Section 11.4. Cells in a large tank make heat, too, and Section 13.4 counts it. The history of Bhopal is in Volume T3 and in Volume T4, and it is no story of a chapter about size.
 
 ## Words that sound alike
 
