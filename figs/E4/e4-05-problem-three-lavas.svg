@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-05-problem-three-lavas from figs/E4/e4-05-tasks.py, function lavas; fig:ppm-three-lavas -->
-<metadata id="m3-figure">{"name": "e4-05-problem-three-lavas", "source": "figs/E4/e4-05-tasks.py", "function": "lavas", "labels": ["fig:ppm-three-lavas"], "sha256": "5fd8afc96273bef9981a0d0905735366dbc6ed3e91835971e588e385485d60b4", "kind": "graph", "alt": "A plot with powers of ten on both axes, P from 50 to 1000 ppm and Q from 20 to 200 ppm. Three rings: lava 1 at 402 and 85, lava 2 at 118 and 58, lava 3 at 200 and 40."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-problem-three-lavas", "source": "figs/E4/e4-05-tasks.py", "function": "lavas", "labels": ["fig:ppm-three-lavas"], "sha256": "d6b0d86a43ec3a59784ffadd29f149351fe4a4eaed0b6670ead13db8efeddfda", "kind": "graph", "alt": "A plot with powers of ten on both axes, P from 50 to 1000 ppm and Q from 20 to 200 ppm. Three rings: lava 1 at 402 and 85, lava 2 at 118 and 58, lava 3 at 200 and 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.39pt" height="190.87pt" viewBox="0 0 377.39 190.87">
 <!-- figure p9-12-area-is-the-rate from figs/P9/p9-12-plots.py, function area; fig:chp-area -->
-<metadata id="m3-figure">{"name": "p9-12-area-is-the-rate", "source": "figs/P9/p9-12-plots.py", "function": "area", "labels": ["fig:chp-area"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "a9d36c2e404fe541a74914caebce15b579de35877acbaa4b89afc390ecee39e7", "alt": "Six blocks side by side over the wavelength from 290 to 322.5 nanometres. Their areas are 0.06, 0.43, 1.29, 0.92, 0.47 and 0.11 in units of ten to the minus 5 per second. The third block, from 303 to 307.7, is the highest. The sum is 3.3."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-area-is-the-rate", "source": "figs/P9/p9-12-plots.py", "function": "area", "labels": ["fig:chp-area"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "8f594388a2ca9145c83aaf39581ab2a56ea0edf1f08c64b1a2a767eb1f968185", "alt": "Six blocks side by side over the wavelength from 290 to 322.5 nanometres. Their areas are 0.06, 0.43, 1.29, 0.92, 0.47 and 0.11 in units of ten to the minus 5 per second. The third block, from 303 to 307.7, is the highest. The sum is 3.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

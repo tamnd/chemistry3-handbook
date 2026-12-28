@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.54pt" height="176.47pt" viewBox="0 0 376.54 176.47">
 <!-- figure p8-05-three-views-seats from figs/P8/p8-05-pictures.py, function views; fig:sts-three-views -->
-<metadata id="m3-figure">{"name": "p8-05-three-views-seats", "source": "figs/P8/p8-05-pictures.py", "function": "views", "labels": ["fig:sts-three-views"], "sha256": "974959056018cb95a2c508c016f8db9a62136ac9fed370af9c5385a5068ade92", "kind": "three-views", "sidecar": "b7c9252cda1b89ecd5615bcc519764d06eb8baefd94480201d80c1a884cf46e0", "alt": "Left: a heap of black grains in a glass tube. Middle: a row of seats on a solid, five of nine with a molecule, and molecules in the gas above. Right: the curve of the law, the share of the seats against the pressure."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-three-views-seats", "source": "figs/P8/p8-05-pictures.py", "function": "views", "labels": ["fig:sts-three-views"], "sha256": "974959056018cb95a2c508c016f8db9a62136ac9fed370af9c5385a5068ade92", "kind": "three-views", "sidecar": "5c649771d482200f4cf733d503b675d4e018c2b0e7a3d3a38b95a17ddd4a9ae2", "alt": "Left: a heap of black grains in a glass tube. Middle: a row of seats on a solid, five of nine with a molecule, and molecules in the gas above. Right: the curve of the law, the share of the seats against the pressure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

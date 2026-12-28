@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p9-03-strong-is-quick from figs/P9/p9-03-curves.py, function quick; fig:glo-strong-quick -->
-<metadata id="m3-figure">{"name": "p9-03-strong-is-quick", "source": "figs/P9/p9-03-curves.py", "function": "quick", "labels": ["fig:glo-strong-quick"], "sha256": "286cfd2a30878315b1d90ad33682b0641e36f353cdeaf994505b6d2d820e1de1", "kind": "graph", "sidecar": "0502a31604c22b8b2552faa89d0207cc2a9b631e7b1353b02966d85c5aed19a9", "alt": "A square plot. To the right the rate constant from yield and lifetime, up the rate constant from the area, both from 1 to 4 times ten to the eighth per second. The three proteins lie near 2.3 to the right. The green one is at 2.7, the yellow one at 2.3 and the blue one at 1.8, with bars. A line marks equal values, and two thin lines are a factor of 1.5 away."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-strong-is-quick", "source": "figs/P9/p9-03-curves.py", "function": "quick", "labels": ["fig:glo-strong-quick"], "sha256": "286cfd2a30878315b1d90ad33682b0641e36f353cdeaf994505b6d2d820e1de1", "kind": "graph", "sidecar": "787a9166f58d6776409529df792ba1b8a57492b2cfb31c95b2bf81cf7339f949", "alt": "A square plot. To the right the rate constant from yield and lifetime, up the rate constant from the area, both from 1 to 4 times ten to the eighth per second. The three proteins lie near 2.3 to the right. The green one is at 2.7, the yellow one at 2.3 and the blue one at 1.8, with bars. A line marks equal values, and two thin lines are a factor of 1.5 away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

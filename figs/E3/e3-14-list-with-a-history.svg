@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure e3-14-list-with-a-history from figs/E3/e3-14-vitamins.py, function letters; fig:trl-letters -->
-<metadata id="m3-figure">{"name": "e3-14-list-with-a-history", "source": "figs/E3/e3-14-vitamins.py", "function": "letters", "labels": ["fig:trl-letters"], "sha256": "9e5888e3a37fd5e754cfb787e6def41b9ac6c910319c6ab95005ac436503cd8b", "kind": "graph", "alt": "A line of time from 1900 to 1940 with thirteen marks. Open marks, in water: B1 in 1906, C in 1907, B3, B7 and B12 in 1926, B5 and B9 in 1931, B2 in 1933, B6 in 1934. Filled marks, in fat: A in 1915, D in 1919, E in 1922, K in 1929."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-list-with-a-history", "source": "figs/E3/e3-14-vitamins.py", "function": "letters", "labels": ["fig:trl-letters"], "sha256": "3de7493065909c944b4d6141f8015fa236fb335dfb1768b1627a5e20afd4403a", "kind": "graph", "alt": "A line of time from 1900 to 1940 with thirteen marks. Open marks, in water: B1 in 1906, C in 1907, B3, B7 and B12 in 1926, B5 and B9 in 1931, B2 in 1933, B6 in 1934. Filled marks, in fat: A in 1915, D in 1919, E in 1922, K in 1929."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

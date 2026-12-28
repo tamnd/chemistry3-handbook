@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-05-opening-black-stone-with-numbers from figs/E4/e4-05-guests.py, function opening; fig:ppm-opening -->
-<metadata id="m3-figure">{"name": "e4-05-opening-black-stone-with-numbers", "source": "figs/E4/e4-05-guests.py", "function": "opening", "labels": ["fig:ppm-opening"], "sha256": "0a9989b673bf055b8ae0c382b63c6b5f1329f263c6d95e81df7b95ef2ec7741b", "kind": "drawing", "alt": "A black stone on the left. An arrow leads to a sheet with seven numbers in milligrams for one kilogram: lanthanum 9.8, cerium 22.6, neodymium 13.4, samarium 3.37, europium 1.19, ytterbium 2.45, lutetium 0.42. Cerium and ytterbium are marked."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-opening-black-stone-with-numbers", "source": "figs/E4/e4-05-guests.py", "function": "opening", "labels": ["fig:ppm-opening"], "sha256": "058109a27808a25cc8ed722a8b4335af21f03bc7e2f6909d2b6d579e238e114c", "kind": "drawing", "alt": "A black stone on the left. An arrow leads to a sheet with seven numbers in milligrams for one kilogram: lanthanum 9.8, cerium 22.6, neodymium 13.4, samarium 3.37, europium 1.19, ytterbium 2.45, lutetium 0.42. Cerium and ytterbium are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

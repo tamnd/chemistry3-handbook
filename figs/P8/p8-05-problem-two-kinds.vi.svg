@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.93pt" height="176.47pt" viewBox="0 0 367.93 176.47">
 <!-- figure p8-05-problem-two-kinds from figs/P8/p8-05-problems.py, function two_kinds; fig:sts-problem-two -->
-<metadata id="m3-figure">{"name": "p8-05-problem-two-kinds", "source": "figs/P8/p8-05-problems.py", "function": "two_kinds", "labels": ["fig:sts-problem-two"], "sha256": "b903688610e7c9b32e5416edf4e070f05ec21e9542a0bb3960e09fcb9dde391c", "kind": "graph", "sidecar": "c8e61412d297c3bf4cb96e31f50c10972c7f19ba745d874e6ae1af2630a21908", "alt": "Uptake against pressure with nine invented points. The uptake jumps to nearly 3 millimoles per gram below 0.3 bar. Then it climbs slowly to 7 at 8 bar."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-problem-two-kinds", "source": "figs/P8/p8-05-problems.py", "function": "two_kinds", "labels": ["fig:sts-problem-two"], "sha256": "b903688610e7c9b32e5416edf4e070f05ec21e9542a0bb3960e09fcb9dde391c", "kind": "graph", "sidecar": "0ed8056f90f2f12e379d8e576e4381a8ba7f57ed9d0d166f5a961a82756f9de8", "alt": "Uptake against pressure with nine invented points. The uptake jumps to nearly 3 millimoles per gram below 0.3 bar. Then it climbs slowly to 7 at 8 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

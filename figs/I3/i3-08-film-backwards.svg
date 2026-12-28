@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="148.1pt" viewBox="0 0 378.1 148.1">
 <!-- figure i3-08-film-backwards from figs/I3/i3-08-back.py, function film; fig:mig-backwards -->
-<metadata id="m3-figure">{"name": "i3-08-film-backwards", "source": "figs/I3/i3-08-back.py", "function": "film", "labels": ["fig:mig-backwards"], "sha256": "cbca6395e96676a0a95359e6c6eb548c3e68f2ef59b56d5010c11acf1475c8fb", "kind": "mechanism", "alt": "Four frames with arrows in both directions. A metal with an ethyl group and an empty place, a hydrogen atom of the second carbon atom that comes near the metal, four atoms in one plane, and a metal with a hydrogen atom and ethene."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-film-backwards", "source": "figs/I3/i3-08-back.py", "function": "film", "labels": ["fig:mig-backwards"], "sha256": "a42fb7a47ea63552bac3926ed2f6bcaaa4f7a3a7f2036d59a0ba04efca0cf457", "kind": "mechanism", "alt": "Four frames with arrows in both directions. A metal with an ethyl group and an empty place, a hydrogen atom of the second carbon atom that comes near the metal, four atoms in one plane, and a metal with a hydrogen atom and ethene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

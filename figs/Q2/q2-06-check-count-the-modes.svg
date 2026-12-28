@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure q2-06-check-count-the-modes from figs/Q2/q2-06-check-count-the-modes.py, function f; fig:ens-check-count-the-modes -->
-<metadata id="m3-figure">{"name": "q2-06-check-count-the-modes", "source": "figs/Q2/q2-06-check-count-the-modes.py", "function": "f", "labels": ["fig:ens-check-count-the-modes"], "sha256": "d1bbb8d7acfd415c5331f04a787f9a2cef3c980c575587376cc297466d2898b7", "kind": "drawing", "alt": "A table of five molecules with their pictures. Carbon monoxide has 2 atoms, carbon dioxide 3, water 3, ammonia 4 and butane 14. The columns for the shape, on one line or not, and for the number of waves are empty."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-check-count-the-modes", "source": "figs/Q2/q2-06-check-count-the-modes.py", "function": "f", "labels": ["fig:ens-check-count-the-modes"], "sha256": "e5742169352415702e3e758745fb4cac861a9e19975cdcea2ddacc069481d408", "kind": "drawing", "alt": "A table of five molecules with their pictures. Carbon monoxide has 2 atoms, carbon dioxide 3, water 3, ammonia 4 and butane 14. The columns for the shape, on one line or not, and for the number of waves are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

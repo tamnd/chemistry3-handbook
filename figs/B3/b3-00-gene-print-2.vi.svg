@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="237.67pt" viewBox="0 0 372.91 237.67">
 <!-- figure b3-00-gene-print-2 from figs/B3/b3-00-gene-print.py, function lower; fig:b3-gene-print-2 -->
-<metadata id="m3-figure">{"name": "b3-00-gene-print-2", "source": "figs/B3/b3-00-gene-print.py", "function": "lower", "labels": ["fig:b3-gene-print-2"], "sha256": "491aec3ba22a5bb1be4e7c1e4e0c1cf500bde7d7eac3592ae14be2fa11a61214", "kind": "map", "sidecar": "e930c1b79a0820d59001d757c8abd07e9f019b958b9802980b1e5cfb6b396809", "alt": "Letters 721 to 1431 of the insulin gene, sixty in a line. The letters 1213 to 1431 stay in the message. The text ends with TAG at letter 1358, and one amino acid stands under each word. The letters are those of the table on the milestone page."}</metadata>
+<metadata id="m3-figure">{"name": "b3-00-gene-print-2", "source": "figs/B3/b3-00-gene-print.py", "function": "lower", "labels": ["fig:b3-gene-print-2"], "sha256": "491aec3ba22a5bb1be4e7c1e4e0c1cf500bde7d7eac3592ae14be2fa11a61214", "kind": "map", "sidecar": "3b80357cdb75c8a37a7828601121adf65815404229ec245451a326a400380964", "alt": "Letters 721 to 1431 of the insulin gene, sixty in a line. The letters 1213 to 1431 stay in the message. The text ends with TAG at letter 1358, and one amino acid stands under each word. The letters are those of the table on the milestone page."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

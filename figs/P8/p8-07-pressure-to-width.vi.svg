@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.75pt" height="205.27pt" viewBox="0 0 372.75 205.27">
 <!-- figure p8-07-pressure-to-width from figs/P8/p8-07-plots.py, function widths; fig:por-pressure-to-width -->
-<metadata id="m3-figure">{"name": "p8-07-pressure-to-width", "source": "figs/P8/p8-07-plots.py", "function": "widths", "labels": ["fig:por-pressure-to-width"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "f5ea2ccf0363c8f372aad749f126bd77aabf11a224f33ffa456b10635e1cde50", "alt": "The width of the hole at rest against the relative pressure, with equal steps for equal factors. The line goes from 2 nanometres at 0.15 through 4.1 at 0.5 and 21 at 0.9 and gets steep at the end."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-pressure-to-width", "source": "figs/P8/p8-07-plots.py", "function": "widths", "labels": ["fig:por-pressure-to-width"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "562433b53069be0307b9be2fc345076c4828ff734fc0d7e17d1ba2b5eb1c5e24", "alt": "The width of the hole at rest against the relative pressure, with equal steps for equal factors. The line goes from 2 nanometres at 0.15 through 4.1 at 0.5 and 21 at 0.9 and gets steep at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

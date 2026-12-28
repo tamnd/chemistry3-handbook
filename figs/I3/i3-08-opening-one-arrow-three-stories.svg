@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i3-08-opening-one-arrow-three-stories from figs/I3/i3-08-stories.py, function opening; fig:mig-opening -->
-<metadata id="m3-figure">{"name": "i3-08-opening-one-arrow-three-stories", "source": "figs/I3/i3-08-stories.py", "function": "opening", "labels": ["fig:mig-opening"], "sha256": "a50d9affe01701d8bd6d4f418e50571c8cbc1f7c0cdd9eb08a73ef4382fe0e96", "kind": "mechanism", "alt": "Left a manganese atom with a methyl group and five carbon monoxide, and one more carbon monoxide beside it. An arrow with a question mark leads to a manganese atom with an acetyl group and five carbon monoxide."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-opening-one-arrow-three-stories", "source": "figs/I3/i3-08-stories.py", "function": "opening", "labels": ["fig:mig-opening"], "sha256": "c7da94838c57708814cef0b70c8a20c6fe203cbcad7f0035eebb6b2dd3c453ef", "kind": "mechanism", "alt": "Left a manganese atom with a methyl group and five carbon monoxide, and one more carbon monoxide beside it. An arrow with a question mark leads to a manganese atom with an acetyl group and five carbon monoxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

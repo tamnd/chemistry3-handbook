@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.17pt" height="176.47pt" viewBox="0 0 377.17 176.47">
 <!-- figure p8-06-history-1938 from figs/P8/p8-06-pictures.py, function history; fig:bet-history -->
-<metadata id="m3-figure">{"name": "p8-06-history-1938", "source": "figs/P8/p8-06-pictures.py", "function": "history", "labels": ["fig:bet-history"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "story", "sidecar": "66bc941ece188a616be823c860745c7380d362a73dcaf84244d23670b27758c4", "alt": "A line of time. 1926: Emmett comes to the laboratory for ammonia. Then: two kinks in a curve, which were an error. Then: point B on their own curves. 1938: Brunauer, Emmett and Teller print the equation. 2022: 61 laboratories fit it to the same points."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-history-1938", "source": "figs/P8/p8-06-pictures.py", "function": "history", "labels": ["fig:bet-history"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "story", "sidecar": "712f81384a593bcad5763815a592283d9f23697a2d8d2dcfbc9e2e0a5e535091", "alt": "A line of time. 1926: Emmett comes to the laboratory for ammonia. Then: two kinks in a curve, which were an error. Then: point B on their own curves. 1938: Brunauer, Emmett and Teller print the equation. 2022: 61 laboratories fit it to the same points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

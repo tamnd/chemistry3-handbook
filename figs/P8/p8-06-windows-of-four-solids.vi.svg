@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p8-06-windows-of-four-solids from figs/P8/p8-06-plots.py, function four; fig:bet-four-windows -->
-<metadata id="m3-figure">{"name": "p8-06-windows-of-four-solids", "source": "figs/P8/p8-06-plots.py", "function": "four", "labels": ["fig:bet-four-windows"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "sidecar": "478be1b4d9f1369b3949198cb5ab0c4d964307828e65cda4cc70b460915b780c", "alt": "Four bars over a scale of the relative pressure with equal steps for equal factors. From their left ends the allowed windows end at 0.035 for the zeolite, 0.093 for the carbon, 0.34 for the silica and 0.37 for MCM-41. The usual window from 0.05 to 0.30 is a stripe."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-windows-of-four-solids", "source": "figs/P8/p8-06-plots.py", "function": "four", "labels": ["fig:bet-four-windows"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "sidecar": "c51cfdb4dcc2cb3b5772be65be40b1c29a01973addbae89d5efbc02012c37c40", "alt": "Four bars over a scale of the relative pressure with equal steps for equal factors. From their left ends the allowed windows end at 0.035 for the zeolite, 0.093 for the carbon, 0.34 for the silica and 0.37 for MCM-41. The usual window from 0.05 to 0.30 is a stripe."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

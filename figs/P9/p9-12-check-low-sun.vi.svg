@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-12-check-low-sun from figs/P9/p9-12-plots.py, function low_sun; fig:chp-check-low -->
-<metadata id="m3-figure">{"name": "p9-12-check-low-sun", "source": "figs/P9/p9-12-plots.py", "function": "low_sun", "labels": ["fig:chp-check-low"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "a9d36c2e404fe541a74914caebce15b579de35877acbaa4b89afc390ecee39e7", "alt": "The share of the light at the ground against the angle of the Sun from straight above, 0 to 80 degrees. The upper curve starts at 0.79 and falls to 0.26 at 80. The lower one starts at 0.16, is 0.04 at 55 and nearly zero from 75 on."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-check-low-sun", "source": "figs/P9/p9-12-plots.py", "function": "low_sun", "labels": ["fig:chp-check-low"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "8f594388a2ca9145c83aaf39581ab2a56ea0edf1f08c64b1a2a767eb1f968185", "alt": "The share of the light at the ground against the angle of the Sun from straight above, 0 to 80 degrees. The upper curve starts at 0.79 and falls to 0.26 at 80. The lower one starts at 0.16, is 0.04 at 55 and nearly zero from 75 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

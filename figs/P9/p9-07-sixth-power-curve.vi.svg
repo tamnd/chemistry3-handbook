@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-07-sixth-power-curve from figs/P9/p9-07-models.py, function curve; fig:rul-curve -->
-<metadata id="m3-figure">{"name": "p9-07-sixth-power-curve", "source": "figs/P9/p9-07-models.py", "function": "curve", "labels": ["fig:rul-curve"], "sha256": "7f8db201bcaad995eb81be5c3c8c6368ee1cbb8e25b9a3aa66f6239a16703ec1", "kind": "graph", "sidecar": "09ed78afc12b907d0fdb1e7fe9592cab4c59f1aa8de5494995a53345d7bf9d11", "alt": "The share that jumps against the distance from 0 to 14 nanometres. The curve is flat near one up to about 4, falls steeply, is one half at 5.85 and is flat near zero from about 9 on. Dots at one half, one and two times the distance of one half have the shares 0.98, 0.50 and 0.02."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-sixth-power-curve", "source": "figs/P9/p9-07-models.py", "function": "curve", "labels": ["fig:rul-curve"], "sha256": "7f8db201bcaad995eb81be5c3c8c6368ee1cbb8e25b9a3aa66f6239a16703ec1", "kind": "graph", "sidecar": "5291fcaf54f5f916f9f42d252ea96db2025e49cb56c6234bf580ee240f05cf18", "alt": "The share that jumps against the distance from 0 to 14 nanometres. The curve is flat near one up to about 4, falls steeply, is one half at 5.85 and is flat near zero from about 9 on. Dots at one half, one and two times the distance of one half have the shares 0.98, 0.50 and 0.02."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

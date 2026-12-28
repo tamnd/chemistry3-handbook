@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i3-02-nine-clouds from figs/I3/i3-02-clouds.py, function nine; fig:ctn-nine -->
-<metadata id="m3-figure">{"name": "i3-02-nine-clouds", "source": "figs/I3/i3-02-clouds.py", "function": "nine", "labels": ["fig:ctn-nine"], "sha256": "0e601c2d09d6003430b33f5543e0dcf18dfdd9b66ea74f43024e8186a50b9aea", "kind": "orbital", "sidecar": "4bb3455a756fb39ba404a131b64983e5cbe70f149884ff1ec3017b6d9b639d03", "alt": "Nine clouds of a metal. Above the five d clouds: four clover leaves and one with two lobes and a ring. Below one round s cloud and three p clouds with two lobes each. Under each cloud two seats."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-nine-clouds", "source": "figs/I3/i3-02-clouds.py", "function": "nine", "labels": ["fig:ctn-nine"], "sha256": "0e601c2d09d6003430b33f5543e0dcf18dfdd9b66ea74f43024e8186a50b9aea", "kind": "orbital", "sidecar": "f852291e9206707a57e6f7890c83ba76d5405cb95d21593b0af3ae73639b20b4", "alt": "Nine clouds of a metal. Above the five d clouds: four clover leaves and one with two lobes and a ring. Below one round s cloud and three p clouds with two lobes each. Under each cloud two seats."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

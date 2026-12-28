@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p9-12-street-at-noon from figs/P9/p9-12-plots.py, function street; fig:chp-street -->
-<metadata id="m3-figure">{"name": "p9-12-street-at-noon", "source": "figs/P9/p9-12-plots.py", "function": "street", "labels": ["fig:chp-street"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "a9d36c2e404fe541a74914caebce15b579de35877acbaa4b89afc390ecee39e7", "alt": "Four bars by powers of ten for the events in a cubic centimetre and second. Nitrogen dioxide breaks: 3.9 times ten to the 9. Ozone breaks and is made again: 4 times ten to the 8. Ozone gives an excited atom: 3.2 times ten to the 7. Two radicals are born: 3.5 times ten to the 6."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-street-at-noon", "source": "figs/P9/p9-12-plots.py", "function": "street", "labels": ["fig:chp-street"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "8f594388a2ca9145c83aaf39581ab2a56ea0edf1f08c64b1a2a767eb1f968185", "alt": "Four bars by powers of ten for the events in a cubic centimetre and second. Nitrogen dioxide breaks: 3.9 times ten to the 9. Ozone breaks and is made again: 4 times ten to the 8. Ozone gives an excited atom: 3.2 times ten to the 7. Two radicals are born: 3.5 times ten to the 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

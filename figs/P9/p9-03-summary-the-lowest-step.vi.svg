@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p9-03-summary-the-lowest-step from figs/P9/p9-03-maps.py, function summary; fig:glo-summary -->
-<metadata id="m3-figure">{"name": "p9-03-summary-the-lowest-step", "source": "figs/P9/p9-03-maps.py", "function": "summary", "labels": ["fig:glo-summary"], "sha256": "48a37c1ce9b5abe5592e39f35304ad1fb928c8248a6905a7666903ab97a7d90d", "kind": "energy-profile", "sidecar": "dec3216f4bc0f401f545da73fe4655b3ab757ddcf6006dd51c799034e0cf44bc", "alt": "Three arrows of light go up from S0 to three heights. From each height a wavy arrow of heat leads to the lowest rung of S1, a long one from the highest place and a short one from the lowest. From this one rung a fan of arrows goes down as the glow."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-summary-the-lowest-step", "source": "figs/P9/p9-03-maps.py", "function": "summary", "labels": ["fig:glo-summary"], "sha256": "48a37c1ce9b5abe5592e39f35304ad1fb928c8248a6905a7666903ab97a7d90d", "kind": "energy-profile", "sidecar": "fe69bf9ba5d9beb79db4c53a97b2bc504086a234f0a5c5012a4d2654779bee5d", "alt": "Three arrows of light go up from S0 to three heights. From each height a wavy arrow of heat leads to the lowest rung of S1, a long one from the highest place and a short one from the lowest. From this one rung a fan of arrows goes down as the glow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

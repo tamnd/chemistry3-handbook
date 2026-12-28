@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-10-titanium-dioxide-has-two-faces from figs/P9/p9-10-plastic.py, function faces; fig:ktn-two-faces -->
-<metadata id="m3-figure">{"name": "p9-10-titanium-dioxide-has-two-faces", "source": "figs/P9/p9-10-plastic.py", "function": "faces", "labels": ["fig:ktn-two-faces"], "sha256": "767186a70ef783ef0d69c265edb6125ae4fe35da486ef99fec24c5580a19d1ad", "kind": "drawing", "sidecar": "4b68ed447e7123b968aa61eee3b9bdf4096fb9175e68114b22c397c67bf8a563", "alt": "Three grains of titanium dioxide in light. The first takes ultraviolet light and there is shade behind it. The second is bare: the energy goes to the surface, and water and oxygen become radicals. The third has a coat, and the energy becomes heat inside."}</metadata>
+<metadata id="m3-figure">{"name": "p9-10-titanium-dioxide-has-two-faces", "source": "figs/P9/p9-10-plastic.py", "function": "faces", "labels": ["fig:ktn-two-faces"], "sha256": "767186a70ef783ef0d69c265edb6125ae4fe35da486ef99fec24c5580a19d1ad", "kind": "drawing", "sidecar": "40933ab6cfb9401c5e1982bf46ef395d584ea4a86e8bca0ed1b48b4f42dc2225", "alt": "Three grains of titanium dioxide in light. The first takes ultraviolet light and there is shade behind it. The second is bare: the energy goes to the surface, and water and oxygen become radicals. The third has a coat, and the energy becomes heat inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p8-05-problem-three-rests from figs/P8/p8-05-problems.py, function three_rests; fig:sts-problem-rests -->
-<metadata id="m3-figure">{"name": "p8-05-problem-three-rests", "source": "figs/P8/p8-05-problems.py", "function": "three_rests", "labels": ["fig:sts-problem-rests"], "sha256": "b903688610e7c9b32e5416edf4e070f05ec21e9542a0bb3960e09fcb9dde391c", "kind": "graph", "sidecar": "c8e61412d297c3bf4cb96e31f50c10972c7f19ba745d874e6ae1af2630a21908", "alt": "Three small plots of what is left over after a fit, each against the pressure. In A the points jump above and below zero with no order. In B they form a smile. In C they lie near zero up to 6 bar and then fall away with each point."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-problem-three-rests", "source": "figs/P8/p8-05-problems.py", "function": "three_rests", "labels": ["fig:sts-problem-rests"], "sha256": "b903688610e7c9b32e5416edf4e070f05ec21e9542a0bb3960e09fcb9dde391c", "kind": "graph", "sidecar": "0ed8056f90f2f12e379d8e576e4381a8ba7f57ed9d0d166f5a961a82756f9de8", "alt": "Three small plots of what is left over after a fit, each against the pressure. In A the points jump above and below zero with no order. In B they form a smile. In C they lie near zero up to 6 bar and then fall away with each point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

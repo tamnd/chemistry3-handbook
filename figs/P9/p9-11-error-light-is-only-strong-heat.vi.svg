@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure p9-11-error-light-is-only-strong-heat from figs/P9/p9-11-roads.py, function table; fig:rcl-strong-heat -->
-<metadata id="m3-figure">{"name": "p9-11-error-light-is-only-strong-heat", "source": "figs/P9/p9-11-roads.py", "function": "table", "labels": ["fig:rcl-strong-heat"], "sha256": "40ae886db31420ee37bb4663505018a3e8998415e48db294b23844f948a2d93c", "kind": "drawing", "sidecar": "223e552862d19068987b7f180aac1b8714c3574981dbdc2481f15c2a9aa04172", "alt": "A table with three rows. The chain with four electrons, both marks outside: trans ring in warmth, cis ring in light. The chain with six electrons, both marks outside: cis ring in warmth, trans ring in light. Two double bonds of two molecules: nothing in warmth, ring of four in light."}</metadata>
+<metadata id="m3-figure">{"name": "p9-11-error-light-is-only-strong-heat", "source": "figs/P9/p9-11-roads.py", "function": "table", "labels": ["fig:rcl-strong-heat"], "sha256": "40ae886db31420ee37bb4663505018a3e8998415e48db294b23844f948a2d93c", "kind": "drawing", "sidecar": "e7d299165a750fe13282a2c93c803570b872700d6636a3f7a1a20eae9c909060", "alt": "A table with three rows. The chain with four electrons, both marks outside: trans ring in warmth, cis ring in light. The chain with six electrons, both marks outside: cis ring in warmth, trans ring in light. Two double bonds of two molecules: nothing in warmth, ring of four in light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

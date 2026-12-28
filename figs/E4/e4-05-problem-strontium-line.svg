@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure e4-05-problem-strontium-line from figs/E4/e4-05-tasks.py, function strontium; fig:ppm-strontium-line -->
-<metadata id="m3-figure">{"name": "e4-05-problem-strontium-line", "source": "figs/E4/e4-05-tasks.py", "function": "strontium", "labels": ["fig:ppm-strontium-line"], "sha256": "5fd8afc96273bef9981a0d0905735366dbc6ed3e91835971e588e385485d60b4", "kind": "graph", "alt": "A straight line from 0.014 at no plagioclase to 1.83 at 100 percent plagioclase. The upright axis is the partition coefficient of strontium from 0 to 2."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-problem-strontium-line", "source": "figs/E4/e4-05-tasks.py", "function": "strontium", "labels": ["fig:ppm-strontium-line"], "sha256": "d6b0d86a43ec3a59784ffadd29f149351fe4a4eaed0b6670ead13db8efeddfda", "kind": "graph", "alt": "A straight line from 0.014 at no plagioclase to 1.83 at 100 percent plagioclase. The upright axis is the partition coefficient of strontium from 0 to 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

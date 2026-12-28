@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m2-05-a-record-with-notes from figs/M2/m2-05-width-mixture-glass.py, function record; fig:pdr-a-record-with-notes -->
-<metadata id="m3-figure">{"name": "m2-05-a-record-with-notes", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "record", "labels": ["fig:pdr-a-record-with-notes"], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "drawing", "sidecar": "b941adc1794de992f378021e5c2c2ba77f0d91e3013432bac8dd107c2b6b66f2", "alt": "A record of sodium chloride with six lines, group, edge, places, filled share, error and source. An arrow leads from each line to a question that a reader asks."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-a-record-with-notes", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "record", "labels": ["fig:pdr-a-record-with-notes"], "sha256": "954da07f31013491594a45b695a36d2e9192e18500c44d4fe8b62630f0d4fe09", "kind": "drawing", "sidecar": "d26370e6bd30e861b4121ef7eedce8be79033bb70385efeee8bb9d30e73b5df8", "alt": "A record of sodium chloride with six lines, group, edge, places, filled share, error and source. An arrow leads from each line to a question that a reader asks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

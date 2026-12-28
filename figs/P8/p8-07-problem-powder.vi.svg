@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p8-07-problem-powder from figs/P8/p8-07-plots.py, function powder; fig:por-problem-powder -->
-<metadata id="m3-figure">{"name": "p8-07-problem-powder", "source": "figs/P8/p8-07-plots.py", "function": "powder", "labels": ["fig:por-problem-powder"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "f5ea2ccf0363c8f372aad749f126bd77aabf11a224f33ffa456b10635e1cde50", "alt": "Three curves. A has a knee, a slope and a step up near 0.79 and down at 0.65. B has a knee and a slope and shoots up at the end. C is a cliff and a flat line at 7 millimoles per gram."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-problem-powder", "source": "figs/P8/p8-07-plots.py", "function": "powder", "labels": ["fig:por-problem-powder"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "562433b53069be0307b9be2fc345076c4828ff734fc0d7e17d1ba2b5eb1c5e24", "alt": "Three curves. A has a knee, a slope and a step up near 0.79 and down at 0.65. B has a knee and a slope and shoots up at the end. C is a cliff and a flat line at 7 millimoles per gram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

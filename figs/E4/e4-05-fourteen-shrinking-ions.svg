@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure e4-05-fourteen-shrinking-ions from figs/E4/e4-05-patterns.py, function shrink; fig:ppm-fourteen-shrinking-ions -->
-<metadata id="m3-figure">{"name": "e4-05-fourteen-shrinking-ions", "source": "figs/E4/e4-05-patterns.py", "function": "shrink", "labels": ["fig:ppm-fourteen-shrinking-ions"], "sha256": "85d7dc018f04d034dd61738dbc55e5c032b77eb2a4883133e939f09b41d5a343", "kind": "graph", "alt": "The radius of fourteen ions against the number of the element from 57 to 71. It falls evenly from 116 picometres for lanthanum to 97.7 for lutetium. There is a gap at number 61."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-fourteen-shrinking-ions", "source": "figs/E4/e4-05-patterns.py", "function": "shrink", "labels": ["fig:ppm-fourteen-shrinking-ions"], "sha256": "1315c0a5289c400873f9d9d32b6eb63e01a65de0456f367132d8a3c2e8859d29", "kind": "graph", "alt": "The radius of fourteen ions against the number of the element from 57 to 71. It falls evenly from 116 picometres for lanthanum to 97.7 for lutetium. There is a gap at number 61."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-12-atom-with-a-choice from figs/P9/p9-12-pictures.py, function choice; fig:chp-atom-choice -->
-<metadata id="m3-figure">{"name": "p9-12-atom-with-a-choice", "source": "figs/P9/p9-12-pictures.py", "function": "choice", "labels": ["fig:chp-atom-choice"], "sha256": "2df502601158d92980a43b8e24fa7bd05ae1fb556d9183c91da7ea73d778eaa1", "kind": "drawing", "sidecar": "339dddda8e1d416d6405f6494641ed8bf4b9d5c2ba56f3035ddc6e473c63f589", "alt": "A broad stream of a hundred excited atoms splits into three. 63 go to nitrogen and end as plain atoms, 26 go to oxygen and end as plain atoms, and 11 go to water and give 22 hydroxyl radicals."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-atom-with-a-choice", "source": "figs/P9/p9-12-pictures.py", "function": "choice", "labels": ["fig:chp-atom-choice"], "sha256": "2df502601158d92980a43b8e24fa7bd05ae1fb556d9183c91da7ea73d778eaa1", "kind": "drawing", "sidecar": "f693c74f74a2f751878c5ea18aa7b6a2948cabe396dc575597f4c6ace78b139c", "alt": "A broad stream of a hundred excited atoms splits into three. 63 go to nitrogen and end as plain atoms, 26 go to oxygen and end as plain atoms, and 11 go to water and give 22 hydroxyl radicals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

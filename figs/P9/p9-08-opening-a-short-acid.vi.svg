@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure p9-08-opening-a-short-acid from figs/P9/p9-08-acids.py, function opening; fig:nap-opening -->
-<metadata id="m3-figure">{"name": "p9-08-opening-a-short-acid", "source": "figs/P9/p9-08-acids.py", "function": "opening", "labels": ["fig:nap-opening"], "sha256": "7b6f8cf4b0a00a4a263bf69ec93e72715e62e68ef472a9304fd0815e892a7409", "kind": "particles", "sidecar": "763a063c23ba850125ce07020f9c4fd2d7addb62680f4f2a050235f96c4c73d6", "alt": "Three fields with one dye molecule each. In the dark the molecule holds its proton. After a flash it is excited, and the proton sits on the water beside it, within a tenth of a nanosecond. Some nanoseconds later the molecule is dark again and the proton is back."}</metadata>
+<metadata id="m3-figure">{"name": "p9-08-opening-a-short-acid", "source": "figs/P9/p9-08-acids.py", "function": "opening", "labels": ["fig:nap-opening"], "sha256": "7b6f8cf4b0a00a4a263bf69ec93e72715e62e68ef472a9304fd0815e892a7409", "kind": "particles", "sidecar": "2900c1382528f120d81696188e5e3778bf5ba57f997e56af313934dfc465aeda", "alt": "Three fields with one dye molecule each. In the dark the molecule holds its proton. After a flash it is excited, and the proton sits on the water beside it, within a tenth of a nanosecond. Some nanoseconds later the molecule is dark again and the proton is back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

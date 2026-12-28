@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-12-check-which-colours-count from figs/P9/p9-12-plots.py, function colours_count; fig:chp-check-colours -->
-<metadata id="m3-figure">{"name": "p9-12-check-which-colours-count", "source": "figs/P9/p9-12-plots.py", "function": "colours_count", "labels": ["fig:chp-check-colours"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "a9d36c2e404fe541a74914caebce15b579de35877acbaa4b89afc390ecee39e7", "alt": "Three panels for the invented gases A, B and C, with the wavelength from 270 to 380 nanometres. In all three the light begins near 310. Gas A has its shadow around 285 and a yield of 1. Gas B has its shadow around 350 and a yield of 0.6. Gas C has a shadow that falls slowly from 300 on, and a yield that falls near 340."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-check-which-colours-count", "source": "figs/P9/p9-12-plots.py", "function": "colours_count", "labels": ["fig:chp-check-colours"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "8f594388a2ca9145c83aaf39581ab2a56ea0edf1f08c64b1a2a767eb1f968185", "alt": "Three panels for the invented gases A, B and C, with the wavelength from 270 to 380 nanometres. In all three the light begins near 310. Gas A has its shadow around 285 and a yield of 1. Gas B has its shadow around 350 and a yield of 0.6. Gas C has a shadow that falls slowly from 300 on, and a yield that falls near 340."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

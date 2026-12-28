@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-07-three-views-a-jump from figs/P9/p9-07-pictures.py, function views; fig:rul-three-views -->
-<metadata id="m3-figure">{"name": "p9-07-three-views-a-jump", "source": "figs/P9/p9-07-pictures.py", "function": "views", "labels": ["fig:rul-three-views"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "sidecar": "eb39f6038713d1f178f10a4994571934099feb6318e1dff6c0099e39ad76c3a5", "alt": "Three panels. What you see: a violet ray goes into a tube, and a blue and an ochre ray come out. What is there: a blue giver and an ochre taker 5 nanometres apart with a bent arrow between them. What we write: two energy maps side by side. In the giver a wavy arrow goes down, in the taker a wavy arrow goes up, and a bent arrow joins them."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-three-views-a-jump", "source": "figs/P9/p9-07-pictures.py", "function": "views", "labels": ["fig:rul-three-views"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "sidecar": "a01d3e872472b80a1fafdf462393dd730e98cc1b86ff4e7c947f1db72c91e93b", "alt": "Three panels. What you see: a violet ray goes into a tube, and a blue and an ochre ray come out. What is there: a blue giver and an ochre taker 5 nanometres apart with a bent arrow between them. What we write: two energy maps side by side. In the giver a wavy arrow goes down, in the taker a wavy arrow goes up, and a bent arrow joins them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-12-cross-section-of-ozone from figs/P9/p9-12-plots.py, function shadows; fig:chp-cross-section -->
-<metadata id="m3-figure">{"name": "p9-12-cross-section-of-ozone", "source": "figs/P9/p9-12-plots.py", "function": "shadows", "labels": ["fig:chp-cross-section"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "a9d36c2e404fe541a74914caebce15b579de35877acbaa4b89afc390ecee39e7", "alt": "The shadow of a molecule in square centimetres against the wavelength from 175 to 340 nanometres, by powers of ten. The line of ozone dips to 3 times ten to the minus 19 near 200, rises to ten to the minus 17 at 255 and falls to 3 times ten to the minus 21 at 340. The line of oxygen falls from 5 times ten to the minus 24 at 175 to ten to the minus 24 at 240."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-cross-section-of-ozone", "source": "figs/P9/p9-12-plots.py", "function": "shadows", "labels": ["fig:chp-cross-section"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "8f594388a2ca9145c83aaf39581ab2a56ea0edf1f08c64b1a2a767eb1f968185", "alt": "The shadow of a molecule in square centimetres against the wavelength from 175 to 340 nanometres, by powers of ten. The line of ozone dips to 3 times ten to the minus 19 near 200, rises to ten to the minus 17 at 255 and falls to 3 times ten to the minus 21 at 340. The line of oxygen falls from 5 times ten to the minus 24 at 175 to ten to the minus 24 at 240."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

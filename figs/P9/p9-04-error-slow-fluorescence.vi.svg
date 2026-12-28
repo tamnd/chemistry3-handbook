@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-04-error-slow-fluorescence from figs/P9/p9-04-maps.py, function three; fig:aft-slow-error -->
-<metadata id="m3-figure">{"name": "p9-04-error-slow-fluorescence", "source": "figs/P9/p9-04-maps.py", "function": "three", "labels": ["fig:aft-slow-error"], "sha256": "42b6d6d4b28d7d49d90115bd7d081c7fb971dd7ccc8716c7c3b6633d1e5d3782", "kind": "energy-profile", "sidecar": "4078c9e4d8b3257e2ae62d01e2eab23818a6540743231107248f9957d640fa8f", "alt": "Three maps, each with S0, S1 and T1. A, glow: a straight arrow from S1 to S0. B, afterglow: a dashed arrow from S1 to T1 and a shorter straight arrow from T1 to S0. C, late glow: a dashed arrow from T1 back up to S1 and a straight arrow from S1 to S0, as long as in A."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-error-slow-fluorescence", "source": "figs/P9/p9-04-maps.py", "function": "three", "labels": ["fig:aft-slow-error"], "sha256": "42b6d6d4b28d7d49d90115bd7d081c7fb971dd7ccc8716c7c3b6633d1e5d3782", "kind": "energy-profile", "sidecar": "7ce7e81bb6facd7b25e229c03573516f31ca04485c8a5da2d5a5f10ad50d9d9c", "alt": "Three maps, each with S0, S1 and T1. A, glow: a straight arrow from S1 to S0. B, afterglow: a dashed arrow from S1 to T1 and a shorter straight arrow from T1 to S0. C, late glow: a dashed arrow from T1 back up to S1 and a straight arrow from S1 to S0, as long as in A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

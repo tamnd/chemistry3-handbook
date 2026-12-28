@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure e4-05-three-views-guest-in-the-melt from figs/E4/e4-05-guests.py, function views; fig:ppm-three-views -->
-<metadata id="m3-figure">{"name": "e4-05-three-views-guest-in-the-melt", "source": "figs/E4/e4-05-guests.py", "function": "views", "labels": ["fig:ppm-three-views"], "sha256": "faae5d8c77764bcc1d450288b2040f4ac03e98db617b6f0b40d95eb80dbf9288", "kind": "three-views", "alt": "Three panels. What you see: a black stone. The model: green and brown crystals with a film of orange melt between them, and most of the red guests are in the melt. In signs: D is the content of the crystal over the content of the melt."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-three-views-guest-in-the-melt", "source": "figs/E4/e4-05-guests.py", "function": "views", "labels": ["fig:ppm-three-views"], "sha256": "058109a27808a25cc8ed722a8b4335af21f03bc7e2f6909d2b6d579e238e114c", "kind": "three-views", "alt": "Three panels. What you see: a black stone. The model: green and brown crystals with a film of orange melt between them, and most of the red guests are in the melt. In signs: D is the content of the crystal over the content of the melt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

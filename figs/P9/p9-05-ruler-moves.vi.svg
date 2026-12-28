@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.64pt" height="183.67pt" viewBox="0 0 375.64 183.67">
 <!-- figure p9-05-ruler-moves from figs/P9/p9-05-reference.py, function moves; fig:qyd-ruler-moves -->
-<metadata id="m3-figure">{"name": "p9-05-ruler-moves", "source": "figs/P9/p9-05-reference.py", "function": "moves", "labels": ["fig:qyd-ruler-moves"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "graph", "sidecar": "f442d92f212a75362dcaebda5039e47a913c4c68c87c1d83160ff2a69454e70c", "alt": "Two panels with yields of iron. On the left, between 238 and 258 nm, dots with bars at 1.38 to 1.45, a diamond for the recommended 1.39, and one lone dot of 1956 at 1.25. On the right a dot at 366 nm at 1.26."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-ruler-moves", "source": "figs/P9/p9-05-reference.py", "function": "moves", "labels": ["fig:qyd-ruler-moves"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "graph", "sidecar": "08109039a9542a3cc3d2d47cb628a52d1d60fa4a54a540d22ad2df6e3e8c15b2", "alt": "Two panels with yields of iron. On the left, between 238 and 258 nm, dots with bars at 1.38 to 1.45, a diamond for the recommended 1.39, and one lone dot of 1956 at 1.25. On the right a dot at 366 nm at 1.26."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

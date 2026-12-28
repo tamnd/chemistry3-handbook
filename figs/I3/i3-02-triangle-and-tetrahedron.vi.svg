@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i3-02-triangle-and-tetrahedron from figs/I3/i3-02-clusters.py, function three; fig:ctn-triangle -->
-<metadata id="m3-figure">{"name": "i3-02-triangle-and-tetrahedron", "source": "figs/I3/i3-02-clusters.py", "function": "three", "labels": ["fig:ctn-triangle"], "sha256": "555072cede384b268874f1be59e70f2461b04f469a49bfbb0f6e9e4774682bdd", "kind": "molecule-3d", "sidecar": "ba276c388490a0c2961e88bec8769fdeeaf48402c70fd3fdbe0fb2d19fb5de7e", "alt": "Left a molecule from a crystal: three osmium atoms in a triangle, each with four carbon monoxide. Right four rhodium atoms at the corners of a tetrahedron with its six edges, without the carbon monoxide."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-triangle-and-tetrahedron", "source": "figs/I3/i3-02-clusters.py", "function": "three", "labels": ["fig:ctn-triangle"], "sha256": "555072cede384b268874f1be59e70f2461b04f469a49bfbb0f6e9e4774682bdd", "kind": "molecule-3d", "sidecar": "a8e7ecfbb8c18a35a88b597c61675225727b40d37c21804ae8b84c24bbcaec06", "alt": "Left a molecule from a crystal: three osmium atoms in a triangle, each with four carbon monoxide. Right four rhodium atoms at the corners of a tetrahedron with its six edges, without the carbon monoxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

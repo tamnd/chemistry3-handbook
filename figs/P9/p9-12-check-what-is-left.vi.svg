@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-12-check-what-is-left from figs/P9/p9-12-plots.py, function stops; fig:chp-check-left -->
-<metadata id="m3-figure">{"name": "p9-12-check-what-is-left", "source": "figs/P9/p9-12-plots.py", "function": "stops", "labels": ["fig:chp-check-left"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "a9d36c2e404fe541a74914caebce15b579de35877acbaa4b89afc390ecee39e7", "alt": "Three lines a, b and c for the photons for each nanometre from 280 to 340 nanometres, on a scale by powers of ten. Line a is the highest and nearly level. Line b falls to ten to the 10 at 280. Line c falls below ten to the 7 near 287. All three meet near 330."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-check-what-is-left", "source": "figs/P9/p9-12-plots.py", "function": "stops", "labels": ["fig:chp-check-left"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "8f594388a2ca9145c83aaf39581ab2a56ea0edf1f08c64b1a2a767eb1f968185", "alt": "Three lines a, b and c for the photons for each nanometre from 280 to 340 nanometres, on a scale by powers of ten. Line a is the highest and nearly level. Line b falls to ten to the 10 at 280. Line c falls below ten to the 7 near 287. All three meet near 330."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

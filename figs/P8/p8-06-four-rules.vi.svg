@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.56pt" height="241.27pt" viewBox="0 0 371.56 241.27">
 <!-- figure p8-06-four-rules from figs/P8/p8-06-pictures.py, function rules; fig:bet-four-rules -->
-<metadata id="m3-figure">{"name": "p8-06-four-rules", "source": "figs/P8/p8-06-pictures.py", "function": "rules", "labels": ["fig:bet-four-rules"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "drawing", "sidecar": "0c9bedcf3c73e0721c7570a8f87953a5e2e1fe69d22a14f1a1ac9f5a6107594f", "alt": "A table with four rows: the rule, its reason, and a window that breaks it. Rule 1 is broken by the zeolite from 0.05 to 0.30, rule 2 by the carbon from 0.05 to 0.30, rule 3 by the silica from 0.01 to 0.10, rule 4 by the carbon from 0.002 to 0.02."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-four-rules", "source": "figs/P8/p8-06-pictures.py", "function": "rules", "labels": ["fig:bet-four-rules"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "drawing", "sidecar": "712f81384a593bcad5763815a592283d9f23697a2d8d2dcfbc9e2e0a5e535091", "alt": "A table with four rows: the rule, its reason, and a window that breaks it. Rule 1 is broken by the zeolite from 0.05 to 0.30, rule 2 by the carbon from 0.05 to 0.30, rule 3 by the silica from 0.01 to 0.10, rule 4 by the carbon from 0.002 to 0.02."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

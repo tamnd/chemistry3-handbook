@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-09-a-hinge-in-light from figs/P9/p9-09-curves.py, function hinge; fig:ret-hinge -->
-<metadata id="m3-figure">{"name": "p9-09-a-hinge-in-light", "source": "figs/P9/p9-09-curves.py", "function": "hinge", "labels": ["fig:ret-hinge"], "sha256": "26ca3d70823bd9c2f2fe41af12cb3a094cef82555044f4ca51956212657cfab4", "kind": "graph", "sidecar": "904d49acf10bedd0c545ff3327b6d87cc3826ba50dcff651c04942f7d858a119", "alt": "Two curves of energy over the angle from 0 to 180 degrees. The lower one begins at 50, has its top of 150 near 84 degrees and ends at 0. The upper one begins at 325, has its lowest point of 160 at 90 degrees and ends at 325. A straight arrow goes up at 0 degrees, a row of dots rolls down to 90 degrees, and from there two arrows go down on both sides of the lower curve."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-a-hinge-in-light", "source": "figs/P9/p9-09-curves.py", "function": "hinge", "labels": ["fig:ret-hinge"], "sha256": "26ca3d70823bd9c2f2fe41af12cb3a094cef82555044f4ca51956212657cfab4", "kind": "graph", "sidecar": "7b6aa358485f9b4aabb74b90edca139a15dd995ddd40b3f22c1ded8e3bba5894", "alt": "Two curves of energy over the angle from 0 to 180 degrees. The lower one begins at 50, has its top of 150 near 84 degrees and ends at 0. The upper one begins at 325, has its lowest point of 160 at 90 degrees and ends at 325. A straight arrow goes up at 0 degrees, a row of dots rolls down to 90 degrees, and from there two arrows go down on both sides of the lower curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

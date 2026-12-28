@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-14-too-little-enough-too-much from figs/E3/e3-14-vitamins.py, function curve; fig:trl-too-much -->
-<metadata id="m3-figure">{"name": "e3-14-too-little-enough-too-much", "source": "figs/E3/e3-14-vitamins.py", "function": "curve", "labels": ["fig:trl-too-much"], "sha256": "9e5888e3a37fd5e754cfb787e6def41b9ac6c910319c6ab95005ac436503cd8b", "kind": "graph", "sidecar": "c3ceecaa18fea5c0a644387a6156df6cab82a214ec0cce7a86a53c2ee5b96df7", "alt": "A graph without numbers. How well the body works, against the amount of a vitamin. The line rises from the left, stays flat over a wide middle, and then splits: one branch stays flat, the other one falls. The three parts are named too little, enough and too much."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-too-little-enough-too-much", "source": "figs/E3/e3-14-vitamins.py", "function": "curve", "labels": ["fig:trl-too-much"], "sha256": "3de7493065909c944b4d6141f8015fa236fb335dfb1768b1627a5e20afd4403a", "kind": "graph", "sidecar": "c8b00caa0bc07b62bbdc90846b939a5a140434635fd9cda5d24f64beba9f1203", "alt": "A graph without numbers. How well the body works, against the amount of a vitamin. The line rises from the left, stays flat over a wide middle, and then splits: one branch stays flat, the other one falls. The three parts are named too little, enough and too much."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

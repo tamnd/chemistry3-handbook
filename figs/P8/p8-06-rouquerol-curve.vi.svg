@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p8-06-rouquerol-curve from figs/P8/p8-06-plots.py, function rouquerol; fig:bet-rouquerol -->
-<metadata id="m3-figure">{"name": "p8-06-rouquerol-curve", "source": "figs/P8/p8-06-plots.py", "function": "rouquerol", "labels": ["fig:bet-rouquerol"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "sidecar": "478be1b4d9f1369b3949198cb5ab0c4d964307828e65cda4cc70b460915b780c", "alt": "n times one minus x against x for three solids, each divided by its top. The zeolite has its top at 0.035, the carbon at 0.093 and the silica at 0.34. After the top each curve falls."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-rouquerol-curve", "source": "figs/P8/p8-06-plots.py", "function": "rouquerol", "labels": ["fig:bet-rouquerol"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "sidecar": "c51cfdb4dcc2cb3b5772be65be40b1c29a01973addbae89d5efbc02012c37c40", "alt": "n times one minus x against x for three solids, each divided by its top. The zeolite has its top at 0.035, the carbon at 0.093 and the silica at 0.34. After the top each curve falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

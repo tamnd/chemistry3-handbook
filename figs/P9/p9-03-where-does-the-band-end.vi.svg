@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p9-03-where-does-the-band-end from figs/P9/p9-03-curves.py, function edge; fig:glo-band-end -->
-<metadata id="m3-figure">{"name": "p9-03-where-does-the-band-end", "source": "figs/P9/p9-03-curves.py", "function": "edge", "labels": ["fig:glo-band-end"], "sha256": "286cfd2a30878315b1d90ad33682b0641e36f353cdeaf994505b6d2d820e1de1", "kind": "graph", "sidecar": "0502a31604c22b8b2552faa89d0207cc2a9b631e7b1353b02966d85c5aed19a9", "alt": "Above: four bars for the rate constant of the green protein with the blue edge at 320, 350, 380 and 420 nanometres: 2.8, 2.7, 2.6 and 2.3 times ten to the eighth per second. A level line at 2.3 is the value from yield and lifetime. Below: the way in of the protein with the four edges as upright lines."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-where-does-the-band-end", "source": "figs/P9/p9-03-curves.py", "function": "edge", "labels": ["fig:glo-band-end"], "sha256": "286cfd2a30878315b1d90ad33682b0641e36f353cdeaf994505b6d2d820e1de1", "kind": "graph", "sidecar": "787a9166f58d6776409529df792ba1b8a57492b2cfb31c95b2bf81cf7339f949", "alt": "Above: four bars for the rate constant of the green protein with the blue edge at 320, 350, 380 and 420 nanometres: 2.8, 2.7, 2.6 and 2.3 times ten to the eighth per second. A level line at 2.3 is the value from yield and lifetime. Below: the way in of the protein with the four edges as upright lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

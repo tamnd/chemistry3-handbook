@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-04-oxygen-has-two-lonely-spins from figs/P9/p9-04-spins.py, function oxygen; fig:aft-oxygen -->
-<metadata id="m3-figure">{"name": "p9-04-oxygen-has-two-lonely-spins", "source": "figs/P9/p9-04-spins.py", "function": "oxygen", "labels": ["fig:aft-oxygen"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "energy-profile", "sidecar": "0bdf96a974e42e6cb33fe5c98f0d0825a7b6b232af6bd7e069b8116fde0b81ad", "alt": "Three levels of the oxygen molecule on one scale. At the bottom, zero: two boxes side by side with one arrow each, both up. At 94.3 kilojoules per mole: both arrows in the left box, one up and one down, and the right box is empty. At 157.0: one arrow in each box, one up and one down."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-oxygen-has-two-lonely-spins", "source": "figs/P9/p9-04-spins.py", "function": "oxygen", "labels": ["fig:aft-oxygen"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "energy-profile", "sidecar": "d260df596425e2d338bbc2b7265a1669b727b23a1975310d683212d1ac3a5e6d", "alt": "Three levels of the oxygen molecule on one scale. At the bottom, zero: two boxes side by side with one arrow each, both up. At 94.3 kilojoules per mole: both arrows in the left box, one up and one down, and the right box is empty. At 157.0: one arrow in each box, one up and one down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p8-07-volume-or-area from figs/P8/p8-07-plots.py, function area; fig:por-volume-or-area -->
-<metadata id="m3-figure">{"name": "p8-07-volume-or-area", "source": "figs/P8/p8-07-plots.py", "function": "area", "labels": ["fig:por-volume-or-area"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "f5ea2ccf0363c8f372aad749f126bd77aabf11a224f33ffa456b10635e1cde50", "alt": "Four squares drawn to one scale. Holes of 2 nanometres give 1000 square metres, 10 nanometres 200, 100 nanometres 20 and 10 micrometres 0.2 square metres, a dot."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-volume-or-area", "source": "figs/P8/p8-07-plots.py", "function": "area", "labels": ["fig:por-volume-or-area"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "562433b53069be0307b9be2fc345076c4828ff734fc0d7e17d1ba2b5eb1c5e24", "alt": "Four squares drawn to one scale. Holes of 2 nanometres give 1000 square metres, 10 nanometres 200, 100 nanometres 20 and 10 micrometres 0.2 square metres, a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
