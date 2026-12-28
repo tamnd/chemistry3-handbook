@@ -33,13 +33,13 @@ say:
     vi: "Đường cong là một hình tròn. Cứ xoay hướng kéo tuỳ ý: tấm ghép không có hướng yếu trong mặt phẳng của nó."
   along:
     en: "Many threads lie along this pull or close to it. They carry it."
-    vi: "Nhiều sợi nằm dọc theo hướng kéo này hoặc gần như thế. Chính chúng chịu tải."
+    vi: "Nhiều sợi nằm dọc theo hướng kéo này hoặc gần như thế. Chính chúng gánh tải."
   some:
     en: "A part of the threads lies near this pull. The stack is good here, but it has a better direction."
-    vi: "Một phần sợi nằm gần hướng kéo này. Ở đây tấm ghép khá cứng, nhưng còn hướng khác tốt hơn."
+    vi: "Một phần sợi nằm gần hướng kéo này. Ở đây tấm ghép khá tốt, nhưng còn hướng khác tốt hơn."
   resin:
     en: "Hardly any thread lies near this direction. The soft resin decides."
-    vi: "Hầu như không có sợi nào nằm gần hướng này. Phần nhựa mềm quyết định."
+    vi: "Hầu như không có sợi nào nằm gần hướng này. Chất nhựa mềm quyết định."
 # A second calculation: the matrix of one sheet is turned, inverted, added over the four sheets and inverted again.
 checks:
   - in: {turn: 0, pull: 0}

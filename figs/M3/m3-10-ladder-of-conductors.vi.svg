@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure m3-10-ladder-of-conductors from figs/M3/m3-10-lead.py, function ladder; fig:xpn-ladder -->
-<metadata id="m3-figure">{"name": "m3-10-ladder-of-conductors", "source": "figs/M3/m3-10-lead.py", "function": "ladder", "labels": ["fig:xpn-ladder"], "sha256": "141734c6fcb2c92a51c37b5869456960644b496889ff7499fbb956e9a21d953d", "kind": "graph", "sidecar": "42fbdd308876e1ec949440178a672faf94820c9a8e6a2b2f07832a2e7c25b203", "alt": "Twelve solids on a line of powers of ten for the thermal conductivity in watts for a metre and a kelvin: diamond 2320, silver 429, copper 401, aluminium nitride 272, aluminium 237, silicon 149, carbon steel 46, alumina 33, stainless steel 14, fused silica 1.4, soda-lime glass 0.7 to 1.3, acrylic glass about 0.2. Metals and ceramics are mixed."}</metadata>
+<metadata id="m3-figure">{"name": "m3-10-ladder-of-conductors", "source": "figs/M3/m3-10-lead.py", "function": "ladder", "labels": ["fig:xpn-ladder"], "sha256": "141734c6fcb2c92a51c37b5869456960644b496889ff7499fbb956e9a21d953d", "kind": "graph", "sidecar": "9c2b3005bebcfb9357e4cc3cc722e120c3b63c60cee322e128c7bae20d480bed", "alt": "Twelve solids on a line of powers of ten for the thermal conductivity in watts for a metre and a kelvin: diamond 2320, silver 429, copper 401, aluminium nitride 272, aluminium 237, silicon 149, carbon steel 46, alumina 33, stainless steel 14, fused silica 1.4, soda-lime glass 0.7 to 1.3, acrylic glass about 0.2. Metals and ceramics are mixed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -497,14 +497,15 @@
 <use xlink:href="#glyph-0-21" x="93.125" y="152.85"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-38" x="342.607" y="152.85"/>
+<use xlink:href="#glyph-0-38" x="339.28" y="152.85"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-27" x="347.312" y="152.85"/>
-<use xlink:href="#glyph-0-26" x="351.821" y="152.85"/>
-<use xlink:href="#glyph-0-44" x="354.182" y="152.85"/>
-<use xlink:href="#glyph-0-15" x="358.789" y="152.85"/>
-<use xlink:href="#glyph-0-32" x="365.856" y="152.85"/>
+<use xlink:href="#glyph-0-27" x="343.985" y="152.85"/>
+<use xlink:href="#glyph-0-26" x="348.493" y="152.85"/>
+<use xlink:href="#glyph-0-44" x="350.855" y="152.85"/>
+<use xlink:href="#glyph-0-15" x="355.461" y="152.85"/>
+<use xlink:href="#glyph-0-32" x="362.528" y="152.85"/>
+<use xlink:href="#glyph-0-31" x="366.526" y="152.85"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-3" x="265.446" y="200.049"/>

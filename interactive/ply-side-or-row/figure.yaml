@@ -2,31 +2,31 @@
 # as the unit; the stretch is drawn far too large. The still picture is figs/M3/m3-12-side-by-side-or-in-a-row.py.
 inputs:
   - key: times
-    label: {en: "The grey partner is stiffer by the factor", vi: "Phần màu xám cứng hơn gấp"}
+    label: {en: "The grey partner is stiffer by the factor", vi: "Chất màu xám cứng vững hơn gấp"}
     min: 1
     max: 100
     step: 1
     start: 10
 readout:
   - key: side
-    label: {en: "Side by side, against the soft one", vi: "Xếp cạnh nhau, so với phần mềm"}
+    label: {en: "Side by side, against the soft one", vi: "Xếp cạnh nhau, so với chất mềm"}
     unit: ""
     digits: 1
   - key: row
-    label: {en: "In a row, against the soft one", vi: "Xếp nối tiếp, so với phần mềm"}
+    label: {en: "In a row, against the soft one", vi: "Xếp nối tiếp, so với chất mềm"}
     unit: ""
     digits: 2
   - key: load
-    label: {en: "Load on the grey partner, side by side", vi: "Phần tải do phần xám chịu khi xếp cạnh nhau"}
+    label: {en: "Load on the grey partner, side by side", vi: "Phần tải mà chất màu xám gánh khi xếp cạnh nhau"}
     unit: "%"
     digits: 0
 say:
   same:
     en: "Both partners are alike. Then it does not matter how they lie."
-    vi: "Hai phần giống hệt nhau. Khi đó xếp kiểu nào cũng như nhau."
+    vi: "Hai thành phần giống hệt nhau. Khi đó xếp kiểu nào cũng như nhau."
   split:
     en: "Side by side the grey partner takes over the load. In a row both feel the same stress, and the soft one stretches."
-    vi: "Khi xếp cạnh nhau, phần xám gánh gần hết tải. Khi xếp nối tiếp, cả hai chịu cùng ứng suất, và phần mềm dãn ra."
+    vi: "Khi xếp cạnh nhau, chất màu xám nhận lấy tải. Khi xếp nối tiếp, cả hai chịu cùng ứng suất, và chất mềm dãn ra."
   ceiling:
     en: "In a row the pair has nearly reached its ceiling, the factor 2. Half of the length is still soft."
     vi: "Khi xếp nối tiếp, cặp này gần chạm trần là gấp 2 lần. Một nửa chiều dài vẫn còn mềm."
