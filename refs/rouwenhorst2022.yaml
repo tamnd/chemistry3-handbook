@@ -1,0 +1,16 @@
+key: rouwenhorst2022
+type: article
+authors: [Kevin H. R. Rouwenhorst, Anthony S. Travis, Leon Lefferts]
+title: "1921 to 2021: A Century of Renewable Ammonia Synthesis"
+journal: Sustainable Chemistry
+volume: 3
+number: 2
+year: 2022
+pages: 149-171
+doi: 10.3390/suschem3020011
+url: https://www.mdpi.com/2673-4079/3/2/11
+accessed: 2026-12-28
+open: true
+note: "An open paper, read in parts. The energy for a tonne of ammonia: in the 1920s 95 to 100 GJ with coal and 48 to 50 GJ with electrolysis, about 55 GJ in the first plants for natural gas, and at best 26 GJ with gas and 33 GJ with electrolysis now. The printed title has a dash between the two years."
+uses:
+  T4/04: "The energy for one tonne of ammonia through a hundred years."
