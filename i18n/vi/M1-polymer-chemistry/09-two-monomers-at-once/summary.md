@@ -19,7 +19,7 @@ Hai con số, và những gì chúng báo trước.
 - *Chỗ cắt.* Nếu cả hai tỉ số dưới 1, hoặc cả hai trên 1, thì có một hỗn hợp không trôi.
 - *Sự trôi.* Monomer được nhận dễ hơn thì đi trước. Hỗn hợp, và cùng với nó là các mạch mới, nghèo dần monomer ấy, lúc đầu chậm rồi nhanh.
 - *Các đoạn.* Đoạn A trung bình có $1 + r_1 f_1/f_2$ đơn vị. Tích của hai tỉ số gần 0 nghĩa là luân phiên, tích bằng 1 nghĩa là không có trí nhớ.
-- *Độ không chắc chắn.* Một tỉ số đi ra từ các điểm, một bức tranh và một cách khớp. Nó có sai số, và sai số của hai tỉ số dính vào nhau.
+- *Độ không đảm bảo.* Một tỉ số đi ra từ các điểm, một bức tranh và một cách khớp. Nó có sai số, và sai số của hai tỉ số dính vào nhau.
 
 ## Cái gì hỏng, và cái gì giúp được
 

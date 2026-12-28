@@ -94,4 +94,4 @@ Một quy tắc ước chừng cho việc này: *giới hạn nên thấp hơn k
 
 Một giới hạn thấp hơn nữa ít ra cũng vô hại chứ? Không phải lúc nào cũng vậy. Khi giới hạn hạ xuống, càng ngày càng nhiều mẫu vượt vạch. Thứ nước mà suốt hai mươi năm "không tìm thấy gì" bỗng có "vết" của một chất nào đó. Trong nước chẳng có gì thay đổi. Cái máy thì có. Ai so bản báo cáo mới với bản cũ phải biết điều này, và bản báo cáo phải nói ra. Chữ "vết" chỉ nói rằng có người đã nhìn thấy được chất ấy. Có bao nhiêu, và bao nhiêu thì đáng kể, lại là hai câu hỏi khác.
 
-*Từ đây tập sách đi về đâu.* Trong @lab:det-twenty-blanks bạn tìm lượng nhỏ nhất mà điện thoại của chính bạn thấy được. Máy quang phổ của Chương 4 có giới hạn của nó theo cùng cách ấy. Trong Chương 12 bạn đi tìm chỗ mà sắt lọt vào mẫu trắng, và trong Chương 13 giới hạn là một trong các cột để bạn so sánh các máy.
+*Từ đây tập sách đi về đâu.* Trong @lab:det-twenty-blanks bạn tìm lượng nhỏ nhất mà điện thoại của chính bạn thấy được. Máy đo phổ của Chương 4 có giới hạn của nó theo cùng cách ấy. Trong Chương 12 bạn đi tìm chỗ mà sắt lọt vào mẫu trắng, và trong Chương 13 giới hạn là một trong các cột để bạn so sánh các máy.

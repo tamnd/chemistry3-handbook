@@ -22,7 +22,7 @@ A **property map** is a plot of one property of materials against another one, b
 
 Many people call such a map an *Ashby plot*, after the engineer Michael Ashby [@wikipediamaterialselection2026].
 
-The families show you something that a list hides. All metals are heavy. No solid polymer is stiffer than 4 GPa on our map, and all of them have a density near 1. Woods are as stiff as good plastics or stiffer, and they are lighter than water. Between the foams and the ceramics lie six powers of ten in the modulus, but only a little more than two in the density. *Bonds differ far more than atoms do.*
+The families show you something that a list hides. Metals lie on the right, and even the lightest of them, magnesium, is heavier than each solid plastic. No solid polymer is stiffer than 4 GPa on our map, and all of them have a density near 1. Woods are as stiff as good plastics or stiffer, and they are lighter than water. Between the foams and the ceramics lie six powers of ten in the modulus, but only a little more than two in the density. *Bonds differ far more than atoms do.*
 
 ## A line for a job {#sec:idx-line}
 
@@ -62,7 +62,7 @@ For a rod in a pull $E = M_1\rho$, and the slope is 1. For a plate $E = M_3^3\rh
 Three lines through steel. What lies above a line is better than steel for its job.
 :::
 
-@fig:idx-three-lines shows the whole of @sec:idx-no-list in one picture. The flat line is the pull. Three light metals lie on it, and the woods lie a little below. Turn the line steeper about the dot of steel, and one light solid after the other passes from the right side to the left. First the woods come over, then, for the plate, the plastics too. On the slope 3 only copper is worse than steel.
+@fig:idx-three-lines shows the whole of @sec:idx-no-list in one picture. The flat line is the pull. Three light metals lie on it, and the woods lie a little below. Turn the line steeper about the dot of steel, and one light solid after the other passes from the right side to the left. First the woods come over, then, for the plate, the plastics too. On the slope 3 only copper is worse than steel in this picture. (Rubber is worse too, and we left it out here.)
 
 So the steeper line favours the light ones. It is one good reason why a shelf is made of wood, and why nobody misses the shelf of steel.
 

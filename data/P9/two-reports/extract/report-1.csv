@@ -1,0 +1,3 @@
+cell,absorbance_365_nm,product_umol,doubt_umol
+reference R,2.00,3.00,0.06
+substance S,0.25,0.55,0.01

@@ -42,14 +42,14 @@ Gap of indium gallium nitride against the share of indium, a model with 3.42 and
 *Back.* 28 percent or 20 percent? Look at lamps. One blue lamp with 15 percent indium in its thin layer gives 435 nm [@gorczyca2026]. The bend gives 438 nm for this share, and the straight line 412 nm. So the bend is needed.
 :::
 
-How sure is the result? Less sure than the two digits look. The same study needs a larger bend, 1.94 eV, for a crystal with half indium. Before 2003 people even believed that the gap of indium nitride was near 2 eV, because their crystals were not good enough [@talwar2025]. And there is a green lamp with 25 percent indium that gives 530 nm [@gorczyca2026], where the bend of 1.43 eV says 502. The shining layer in a lamp is only a few nanometres thick, and in this crystal a strong inner field tilts its bands. That makes the photon smaller than the gap. So read @eq:jnc-mix as a map with an error of 0.1 to 0.2 eV. It tells you the direction and the first digit.
+How sure is the result? Less sure than the two digits look. The same study reads a gap of 1.94 eV from films with half indium. There the bend of 1.43 eV gives 1.70 eV, and a bend near 0.5 eV would fit. Before 2003 people even believed that the gap of indium nitride was near 2 eV, because their crystals were not good enough [@talwar2025]. And there is a green lamp with 25 percent indium that gives 530 nm [@gorczyca2026], where the bend of 1.43 eV says 502. The shining layer in a lamp is only a few nanometres thick, and in this crystal a strong inner field tilts its bands. That makes the photon smaller than the gap. So read @eq:jnc-mix as a map with an error of 0.1 to 0.2 eV. It tells you the direction and the first digit.
 
 ## Why green is hard {#sec:jnc-green}
 
 So take a little more indium and you have green, more still, and you have red. On paper that is all. @fig:jnc-green shows what happened in the laboratories.
 
 ::: figure fig:jnc-green {fig=m3-06-green-is-hard width=1}
-Photons out for 100 electrons in, against the wavelength, for single lamps of indium gallium nitride from papers of 2006 to 2025. The values were collected in [@gorczyca2026]. Each dot is one lamp, and they are not all of the same size.
+Photons out for 100 electrons in, against the wavelength, for single lamps of indium gallium nitride from papers of 2006 to 2025. The values were collected in [@gorczyca2026]. Each mark is one lamp. Open rings are the tiny lamps of the collection: micro-LEDs, nano-LEDs and nanowires.
 :::
 
 Near 450 nm the best lamps turn more than 80 of 100 electrons into photons that get out. Beyond 600 nm it is about 10 or fewer. There are three reasons, and each one is chemistry.

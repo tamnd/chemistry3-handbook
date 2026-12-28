@@ -1,0 +1,11 @@
+key: wikipediasafelight2026
+type: web
+title: "Safelight"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Safelight
+accessed: 2026-12-28
+open: true
+note: "Red and amber lamps for papers that do not take these colours, and the remark that safe is relative."
+uses:
+  P9/01: "The red lamp of the darkroom."

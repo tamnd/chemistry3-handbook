@@ -19,13 +19,13 @@ readout:
     unit: ""
     digits: 2
   - key: left
-    label: {en: "Solids above the ruler", vi: "Số chất rắn nằm trên thước"}
+    label: {en: "Solids above the ruler", vi: "Số chất rắn nằm phía trên thước"}
     unit: ""
     digits: 0
 say:
   many:
     en: "Many solids lie above the ruler. All of them do this job with less mass than a solid on the ruler."
-    vi: "Nhiều chất rắn nằm trên thước. Tất cả làm việc này nhẹ hơn một chất nằm ngay trên vạch thước."
+    vi: "Nhiều chất rắn nằm phía trên thước. Tất cả làm việc này nhẹ hơn một chất nằm đúng trên vạch thước."
   few:
     en: "Only a few are left, and they carry their letters. Now ask what the map does not know."
     vi: "Chỉ còn vài chất, có ghi chữ cái. Giờ hãy hỏi điều mà bản đồ không biết."

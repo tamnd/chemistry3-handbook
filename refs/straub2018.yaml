@@ -1,0 +1,14 @@
+key: straub2018
+type: article
+authors: [Steffen Straub, Paul Brünker, Jörg Lindner, Peter Vöhringer]
+title: "Femtosecond infrared spectroscopy reveals the primary events of the ferrioxalate actinometer"
+journal: "Physical Chemistry Chemical Physics"
+year: 2018
+volume: "20"
+number: "33"
+pages: "21390-21403"
+doi: "10.1039/c8cp03824d"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/05: "What happens in the ferrioxalate ion in the first moments after the photon."

@@ -1,0 +1,15 @@
+key: skomski2001
+type: chapter
+authors: [R. Skomski]
+title: "Micromagnetic Spin Structure"
+booktitle: "Spin Electronics (Lecture Notes in Physics 569)"
+publisher: Springer
+year: 2001
+pages: "204-231"
+doi: 10.1007/3-540-45258-3_10
+url: https://boulderschool.yale.edu/sites/default/files/files/heinonen_skomski.pdf
+accessed: 2026-12-28
+open: true
+note: "Table 10.1 has moments, saturation, Curie temperature and anisotropy of seven magnets, and Table 10.2 the width and the energy of a wall and the radius below which a grain has one domain. Real coercivities lie far below the limit that the anisotropy sets."
+uses:
+  M3/08: "Widths and energies of walls, the size of a grain with one domain, and the four rivals."

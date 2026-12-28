@@ -1,0 +1,14 @@
+key: hatchard1956
+type: article
+authors: [C. G. Hatchard, C. A. Parker]
+title: "A new sensitive chemical actinometer - II. Potassium ferrioxalate as a standard chemical actinometer"
+journal: "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences"
+year: 1956
+volume: "235"
+number: "1203"
+pages: "518-536"
+doi: "10.1098/rspa.1956.0102"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/05: "How the ferrioxalate counter was tied to an older counter and to a detector for warmth."
