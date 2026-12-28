@@ -25,8 +25,8 @@ def shake(name):
 
 FLY = 3 * H**2 / (8 * 39.95 * DALTON * 0.1**2) / (K_B * T)           # argon in a box with an edge of 10 cm, from 1 to 2 in one direction
 LIGHT = H * C_CM / 500e-7 / (K_B * T)                                # 500 nm
-MARKS = [(FLY, "an argon atom", "that flies in a litre", WAY, 0), (turn("N2"), "$\\mathrm{N_2}$", "turns", FACTOR, 0), (shake("I2"), "$\\mathrm{I_2}$", "shakes", MANY, 1),
-         (shake("N2"), "$\\mathrm{N_2}$", "shakes", MANY, 0), (LIGHT, "green", "light", ENERGY, 1)]
+MARKS = [(FLY, "an argon atom", "that flies in a litre", WAY, 0), (turn("N2"), "$\\mathrm{N_2}$", "turns", FACTOR, 0), (shake("I2"), "$\\mathrm{I_2}$", "shakes", MANY, 2),
+         (shake("N2"), "$\\mathrm{N_2}$", "shakes", MANY, 1), (LIGHT, "green", "light", ENERGY, 0)]
 assert [f"{v:.1g}" for v, *_ in MARKS] == ["6e-20", "0.02", "1", "1e+01", "1e+02"], [v for v, *_ in MARKS]
 LO, HI = -20, 3
 X0, X1 = 0.6, W - 0.6
@@ -36,11 +36,11 @@ def at(v):
     return X0 + (X1 - X0) * (math.log10(v) - LO) / (HI - LO)
 
 
-@figure("p6-00-kt-ruler", size=(FULL, 1.9), aspect="auto", kind="graph",
+@figure("p6-00-kt-ruler", size=(FULL, 2.0), aspect="auto", kind="graph",
         alt="A long ruler with powers of ten from ten to the minus 20 to 1000. A red line stands at 1, where a step is as large as kT. A flying argon atom has a step near ten to the minus 19, far on the left. The turning of nitrogen is at 0.02, "
             "the shaking of iodine at 1, the shaking of nitrogen at 11 and green light at 97.")
 def ruler(c):
-    page(c, FULL, 1.9)
+    page(c, FULL, 2.0)
     y = 1.55
     c.polygon([(X0, y - 0.2), (at(1), y - 0.2), (at(1), y + 0.2), (X0, y + 0.2)], fill=tint(WAY, 0.85), color=None)
     c.polygon([(at(1), y - 0.2), (X1, y - 0.2), (X1, y + 0.2), (at(1), y + 0.2)], fill=tint(ENERGY, 0.85), color=None)
@@ -53,10 +53,9 @@ def ruler(c):
     c.text((at(1) - 0.2, 0.3), STRUT + "small steps: many levels in use", pos="left", size="small", color=WAY, gap=0)
     c.text((X1 + 0.5, 0.3), STRUT + "large steps", pos="left", size="small", color=ENERGY, gap=0)
     for v, one, two, ink, up in MARKS:
-        x, top = at(v), 2.35 + 1.15 * up
+        x, top = at(v), 2.35 + 0.95 * up
         c.arrow((x, top), (x, y + 0.24), color=ink, width=1.2)
-        side = {"an argon atom": 0.0}.get(one, 0.0)
-        shift = 0.75 if one == "an argon atom" else side
+        shift = {"an argon atom": 0.75, "green": 0.35}.get(one, 0.1 if up == 1 else 0.0)
         c.text((x + shift, top + 0.62), STRUT + one, size="small", color=ink, gap=0)
         c.text((x + shift, top + 0.24), STRUT + two, size="small", color=ink, gap=0)
     c.text((X0, 4.45), "first step divided by $kT$, at 25 °C", pos="right", size="small", color=GREY, gap=0)
