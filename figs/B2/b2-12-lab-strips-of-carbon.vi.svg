@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b2-12-lab-strips-of-carbon from figs/B2/b2-12-lab-strips-of-carbon.py, function strips; fig:psn-lab-strips -->
-<metadata id="m3-figure">{"name": "b2-12-lab-strips-of-carbon", "source": "figs/B2/b2-12-lab-strips-of-carbon.py", "function": "strips", "labels": ["fig:psn-lab-strips"], "sha256": "ea06af4ea09ed5958337e5ae4586927082669d904c2cb629617038285373971e", "kind": "drawing", "sidecar": "df4603a8c50e649869d9321563a8df07c9d0f7bf7d9970e7a6d8a1b14df90746", "alt": "Left: five rows of three squares. Middle: the move join, two rows of three become one row of six. Right: the move hand on two, a row of six gives two squares to a row of three, and there are a four and a five."}</metadata>
+<metadata id="m3-figure">{"name": "b2-12-lab-strips-of-carbon", "source": "figs/B2/b2-12-lab-strips-of-carbon.py", "function": "strips", "labels": ["fig:psn-lab-strips"], "sha256": "ea06af4ea09ed5958337e5ae4586927082669d904c2cb629617038285373971e", "kind": "drawing", "sidecar": "c88e23122617de1650b19c133a9ad460cd8740c775a239e715fbdeb58fd18a0d", "alt": "Left: five rows of three squares. Middle: the move join, two rows of three become one row of six. Right: the move hand on two, a row of six gives two squares to a row of three, and there are a four and a five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

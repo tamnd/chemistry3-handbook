@@ -22,26 +22,26 @@ Hãy dành ba mươi phút. Bạn cần một tờ giấy khổ A4, một cái t
 - **Ai ở trong phòng:** không để trẻ dưới sáu tuổi và con vật nào ở trong phòng, từ bước đầu tiên cho đến khi mọi thứ đã cất đi. Trẻ nhỏ có thể hóc một mẩu giấy.
 - **Mắt:** giấy thì không cần kính bảo hộ. Kính dành cho mọi bài thực hành có thứ gì có thể bắn, bật ra hoặc vỡ.
 - **Vứt đi:** cuối buổi, đếm đủ 15 ô vuông. Bỏ chúng vào thùng giấy vụn.
-- **Nếu có chuyện không ổn:** ép một miếng vải sạch lên vết cắt. Nếu máu không ngừng chảy, hãy gọi số cấp cứu của nước bạn. Hãy gọi ngay nếu có người bị hóc hoặc không thở được (@sec:b2-first-aid). **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Hãy viết các số vào đây trước khi bắt đầu. Cấp cứu: ______. Trung tâm chống độc: ______.
+- **Nếu có chuyện không ổn:** ép một miếng vải sạch lên vết cắt. Nếu máu không ngừng chảy, hãy gọi số cấp cứu nơi bạn ở. Hãy gọi ngay nếu có người bị hóc hoặc không thở được (@sec:b2-first-aid). **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Hãy viết các số vào đây trước khi bắt đầu. Cấp cứu: ______. Trung tâm chống độc: ______.
 
 :::
 
 1. Vẽ năm dải, dài 9 cm và rộng 3 cm. Chia mỗi dải thành ba ô vuông. Cắt rời 15 ô vuông, rồi đặt chúng lên bàn thành năm hàng ba ô. Một hàng là một mạch, và một ô vuông là một nguyên tử carbon (@fig:psn-lab-strips).
-2. *Hãy đoán trước.* Bạn cần bao nhiêu nước đi để có ba hàng năm ô?
-3. Chỉ có hai nước đi này. *Nối:* đẩy hai hàng lại thành một. *Chuyển hai:* lấy hai ô ở đầu một hàng rồi đặt vào một hàng khác. Không hàng nào được có ít hơn ba ô.
-4. Chơi. Viết ra từng nước đi và độ dài các hàng sau nước đi ấy.
+2. *Hãy đoán trước.* Bạn cần bao nhiêu lượt đi để có ba hàng năm ô?
+3. Chỉ có hai lượt đi này. *Nối:* đẩy hai hàng lại thành một. *Chuyển hai:* lấy hai ô ở đầu một hàng rồi đặt vào một hàng khác. Không hàng nào được có ít hơn ba ô.
+4. Chơi. Viết ra từng lượt đi và độ dài các hàng sau lượt đi ấy.
 5. Khi đã có ba hàng năm ô, hãy tìm một cách thứ hai.
 6. Bây giờ đến sổ sách. Mỗi hàng năm ô mới cần một ATP rồi mới bắt được CO₂. Mỗi hàng trong *sáu* hàng ba ô có trước ván chơi của bạn cần một ATP và một NADPH. Cả vòng cần bao nhiêu?
 
 :::
 
 ::: figure fig:psn-lab-strips {fig=b2-12-lab-strips-of-carbon width=1}
-Mặt bàn lúc đầu, và hai nước đi. Ngoài ra không được làm gì khác.
+Mặt bàn lúc đầu, và hai lượt đi. Ngoài ra không được làm gì khác.
 :::
 
 ### Các dải giấy cho bạn biết gì {#sec:psn-strips-found}
 
-*Bốn nước đi là đủ, và ít hơn thì không đủ.* Bạn bắt đầu với năm hàng và kết thúc với ba. Vậy bạn phải nối hai lần. Sau hai lần nối, các độ dài vẫn là bội của ba, và chỉ có chuyển hai mới đưa bạn đến năm. Một chương trình nhỏ đã đi qua mọi ván chơi. Nó tìm ra đúng hai cách với bốn nước đi.
+*Bốn lượt đi là đủ, và ít hơn thì không đủ.* Bạn bắt đầu với năm hàng và kết thúc với ba. Vậy bạn phải nối hai lần. Sau hai lần nối, các độ dài vẫn là bội của ba, và chỉ có chuyển hai mới đưa bạn đến năm. Một chương trình nhỏ đã đi qua mọi ván chơi. Nó tìm ra đúng hai cách với bốn lượt đi.
 
 *Cách thứ nhất:* 3 + 3 = 6. Mạch sáu chuyển đi hai, và có 4 và 5. Rồi 4 + 3 = 7. Mạch bảy chuyển đi hai, và có 5 và 5. Đây là cách của chiếc lá.
 
@@ -51,7 +51,7 @@ Mặt bàn lúc đầu, và hai nước đi. Ngoài ra không được làm gì 
 
 *Mô hình này sai ở đâu?* Các ô vuông trông giống hệt nhau. Trong một mạch thật, đầu mạch không giống giữa mạch, và các enzyme biết chỗ khác nhau ấy.
 
-*Đổi một thứ.* Hãy cho phép nước đi thứ ba, chuyển *một* ô. Bây giờ bạn cần bao nhiêu nước đi? (Vẫn là bốn. Chỉ có thêm nhiều cách để làm.)
+*Đổi một thứ.* Hãy cho phép lượt đi thứ ba, chuyển *một* ô. Bây giờ bạn cần bao nhiêu lượt đi? (Vẫn là bốn. Chỉ có thêm nhiều cách để làm.)
 
 ## Rau xà lách dưới bốn ngọn đèn {#sec:psn-lettuce-question}
 
