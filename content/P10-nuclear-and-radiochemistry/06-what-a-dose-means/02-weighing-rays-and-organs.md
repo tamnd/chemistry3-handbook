@@ -50,7 +50,7 @@ When a newspaper or a report says millisievert, it nearly always means this numb
 *First weight.* For X-rays it is 1. The equivalent doses are 10 mSv and 5 mSv.
 
 *Second weight.* Lungs and stomach have 0.12 each:
-$$ E = 0.12\times\qty{10}{mSv} + 0.12\times\qty{5}{mSv} = \qty{1.8}{mSv} $$
+$$ E = \qty{0.12}{}\times\qty{10}{mSv} + \qty{0.12}{}\times\qty{5}{mSv} = \qty{1.8}{mSv} $$
 
 *Look back.* The result is smaller than both doses, and it has to be: the rest of the body got nothing. If all organs had 5 mSv, the shares would add up to one and the effective dose would be 5 mSv.
 :::

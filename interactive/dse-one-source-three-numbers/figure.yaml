@@ -2,7 +2,7 @@
 # The weight of the ray is a slide of its own, as a thought: the same joules, but from another kind of ray. The still picture is figs/P10/p10-06-stone.py.
 inputs:
   - key: activity
-    label: {en: "Activity, Bq", vi: "Hoạt độ, Bq"}
+    label: {en: "Activity, Bq", vi: "Độ phóng xạ, Bq"}
     min: 500
     max: 20000
     step: 500

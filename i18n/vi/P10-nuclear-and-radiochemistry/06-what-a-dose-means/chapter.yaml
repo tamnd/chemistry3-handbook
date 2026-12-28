@@ -1,0 +1,11 @@
+title: Một liều nghĩa là gì
+budget: 38
+concepts: [absorbed-dose, effective-dose, linear-no-threshold]
+figures: [p10-06-opening-three-labels, p10-06-three-views-a-dose, p10-06-energy-over-mass, p10-06-warming-that-nobody-feels, p10-06-few-breaks-in-the-wrong-place, p10-06-check-which-unit, p10-06-same-gray-other-sievert, p10-06-weights-for-rays, p10-06-weights-for-organs, p10-06-one-source-three-numbers, p10-06-check-gray-to-sievert, p10-06-hundred-people, p10-06-dots-and-a-line, p10-06-why-more-people-are-needed, p10-06-four-lines-to-zero, p10-06-check-what-does-the-line-say, p10-06-dose-ladder, p10-06-where-a-year-comes-from, p10-06-potassium-has-a-level, p10-06-check-two-doses, p10-06-lamp-and-paint, p10-06-leaving-the-body, p10-06-strawberries-in-a-beam, p10-06-check-wash-or-wait, p10-06-headline-taken-apart, p10-06-becquerels-look-large, p10-06-own-year, p10-06-error-three-names-for-one, p10-06-problem-year-of-a-pilot, p10-06-summary-three-questions]
+sims: []
+data: [year-of-doses, accident-reports]
+sources: [cfrorganweights2026, cfrrayweights2026, epacalculator2026, epacosmic2026, epadose2026, epafacts2026, epafoodradioactivity2026, eparadonrisk2026, epaunits2026, fdafood2026, grant2017, iaealivechart2026, millar1996, ncistatistics2026, prather2005, richardson2023, unscear2024annexb, unscearchernobyl2026, wikipediabanana2026, wikipediaeffectivedose2026, wikipediaequivalentdose2026, wikipedialnt2026, yasuda2026]
+source: content/P10-nuclear-and-radiochemistry/06-what-a-dose-means/chapter.yaml
+source_hash: 24e9d99a
+translator: agent:vi-2026-12
+reviewed_by: ""
