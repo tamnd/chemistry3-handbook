@@ -8,7 +8,7 @@ Two straight lines, ten measured numbers, one ruler. In this lab you get $z$ out
 
 **What was done.** A group in Honduras and Costa Rica put *Salmonella* or *Listeria* into the curd of a fresh cheese, about ten million cells to a gram [@marquezgonzalez2022]. They kept small samples at five fixed temperatures and counted the living cells after different times. They did it three times. From each set they took the slope of the line and from the slope the value $D$.
 
-**The numbers.** The rate is the number of powers of ten that are lost in a minute, with its standard error. $R^2$ says how well the counts lie on a line. A value of 1 would be perfect.
+**The numbers.** The rate is the number of powers of ten that are lost in a minute, as the mean of the three rounds with its standard deviation. $R^2$ says how well the counts lie on a line. A value of 1 would be perfect.
 
 | Temperature | *Salmonella*: rate, 1/min | $R^2$ | $D$, min | *Listeria*: rate, 1/min | $R^2$ | $D$, min |
 | ------ | ------------------ | ------ | ------ | ------------------ | ------ | ------ |
@@ -24,7 +24,7 @@ Two straight lines, ten measured numbers, one ruler. In this lab you get $z$ out
 2. **Draw.** Take a sheet with squares. Put the temperature from 45 to 75 °C to the right, and $\log_{10} D$ from −0.5 to 2.5 upwards. Mark the ten points, with a filled ring for *Salmonella* and an open one for *Listeria*.
 3. **The ruler.** Lay a line through each set by eye, so that the points lie on both sides of it. Read at which temperatures the line crosses 0 and 1. The distance is $z$.
 4. **Compare.** The authors print 11.3 °C for *Listeria*. What do you get? Now cover the point at 48 °C with a finger, and lay the line again.
-5. **Doubt.** Look at the rates at 48 °C and their errors. How sure is this $D$?
+5. **Doubt.** Look at the rates at 48 °C and their standard deviations. How sure is this $D$?
 6. **The milk.** Take your $z$ for *Salmonella*, and turn 30 minutes at 63 °C into a time at 72 °C. Compare it with the 93 seconds of @ex:hur-nine-degrees. What does the choice of $z$ do?
 
 *These are measurements in one curd in one laboratory. Nobody may heat a food after them, or after a line that you drew.*
@@ -40,7 +40,7 @@ Do your own work first. These are our numbers.
 - **Without the point at 48 °C** the lines get flatter. Then $z$ is 12.1 °C for *Salmonella* and 11.3 °C for *Listeria*.
 - **The milk.** With $z = 10.7$ °C the 30 minutes become $30 \times 10^{-9/10.7} = \qty{4.3}{min}$. With $z = 7$ °C they were 1.55 minutes. From the same half hour we get two answers that differ by nearly three.
 
-**Why 11.3?** Our line through four points gives the number of the paper. It would be easy to say that the authors left out the first point, and there would be a reason for it, because at 48 °C the error is half as large as the rate. But the paper does not say so. Its own table of values from the line has $D_{60} = \qty{7.19}{min}$, and our line through four points gives 6.6. So this is not the whole story. They may have used each of the three repetitions, or another kind of line. We do not know, and we leave it open.
+**Why 11.3?** Our line through four points gives the number of the paper. It would be easy to say that the authors left out the first point, and there would be a reason for it, because at 48 °C the standard deviation is half as large as the rate. But the paper does not say so. Its own table of values from the line has $D_{60} = \qty{7.19}{min}$, and our line through four points gives 6.6. So this is not the whole story. They may have used each of the three repetitions, or another kind of line. We do not know, and we leave it open.
 
 **What the data rule out.** That one more degree always takes away the same number of minutes. From 48 to 54 °C the value $D$ fell by 76 minutes, and from 65 to 70 °C by less than one.
 

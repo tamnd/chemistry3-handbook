@@ -2,6 +2,7 @@
 scales with powers of ten."""
 
 import math
+from itertools import pairwise
 
 import numpy as np
 from _e3 import FAT_LIGHT, GREY, INK, PROTEIN, SUGAR, WATER, coil, page, tint, words
@@ -100,7 +101,7 @@ def spread(values, gap):
     order = sorted(range(len(values)), key=lambda i: values[i])
     out = [float(v) for v in values]
     for _ in range(500):
-        for i, j in zip(order, order[1:], strict=False):
+        for i, j in pairwise(order):
             d = gap - (out[j] - out[i])
             if d > 1e-6:
                 out[i] -= d / 2

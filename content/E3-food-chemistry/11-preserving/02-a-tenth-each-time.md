@@ -39,7 +39,7 @@ In the industry one says "a fall by six logs" or "6D". It means that one cell ou
 A group in Honduras and Costa Rica measured this in the curd of *quesillo*, a fresh cheese [@marquezgonzalez2022]. They put about ten million cells of *Salmonella* or of *Listeria* into each gram, warmed small samples to a fixed temperature, and counted what was still alive after different times.
 
 ::: figure fig:hur-survivors {fig=e3-11-survivors-four-temperatures width=1 interactive=slide-time-and-temperature}
-What is left of *Salmonella* in curd at four temperatures. The lines are drawn from the measured rates [@marquezgonzalez2022]. Slide the temperature and the time. Between the measured temperatures the moving picture uses the straight line of @fig:hur-d-against-temperature.
+What is left of *Salmonella* in curd at four temperatures. The lines are drawn from the measured rates [@marquezgonzalez2022]. Slide the temperature and the time. The moving picture takes $D$ from the straight line of @fig:hur-d-against-temperature, so its numbers differ a little from the table.
 :::
 
 On the scale with powers of ten each temperature gives a straight line. At 54 °C it goes down slowly, and at 70 °C it falls like a stone. Here is the whole table.
