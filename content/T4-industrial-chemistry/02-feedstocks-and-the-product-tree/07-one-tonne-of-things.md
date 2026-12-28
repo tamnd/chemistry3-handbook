@@ -8,18 +8,18 @@ title: Ten things and one tree
 
 *How many trunks do ten things from a home hang on?* You need a pencil, paper and ten things with a label. You measure nothing and you open nothing. The answer is in small print.
 
-:::: lab lab:fed-one-tonne-of-things (Ten things and one tree) {kind=home kit=kitchen materials=none}
+:::: lab lab:fed-one-tonne-of-things (Ten things and one tree) {kind=home kit=kitchen materials="flour 1 kg, salt 500 g, baking-soda 100 g"}
 
-The lab takes about half an hour. Take ten things from this list, no others: a drink bottle, a milk or juice bottle, a freezer bag, a kitchen sponge, a T-shirt, a jumper, a towel, a bag of flour, a pack of salt, a pack of baking soda.
+The lab takes about half an hour. Take ten things from this list, no others: a drink bottle, a juice bottle, a freezer bag, a kitchen sponge, a T-shirt, a jumper, a towel, a bag of flour, a pack of salt, a pack of baking soda.
 
 ::: safety
 
 - **Only the ten kinds of things of the list.** Cleaners, medicines and products for the garden stay where they are. You do not read their labels for this lab.
 - **Everything stays closed.** Nothing is opened, cut, heated, mixed or eaten. So you need no safety glasses.
 - **A container without a label** is not opened, and nobody smells at it. Put it aside and tell an adult.
-- **High shelves and closed cupboards** are for an adult. Nobody climbs on a chair.
+- *High shelves and closed cupboards* are for an adult. Nobody climbs on a chair.
 - **No child under six years and no pet** is in the room. A bag can cover a mouth and a nose.
-- **Afterwards** each thing goes back to its place, and you wash your hands. There is nothing to throw away.
+- *Afterwards* each thing goes back to its place, and you wash your hands. There is nothing to throw away.
 - *If somebody has swallowed something that is not food, or cannot breathe,* call for help at once. Emergency number: ______ Poison centre: ______
 
 :::
