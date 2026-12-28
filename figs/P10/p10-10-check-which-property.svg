@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-10-check-which-property from figs/P10/p10-10-element.py, function which; fig:mkn-check-property -->
-<metadata id="m3-figure">{"name": "p10-10-check-which-property", "source": "figs/P10/p10-10-element.py", "function": "which", "labels": ["fig:mkn-check-property"], "sha256": "6ff53e65320e397db545518257569609ec196d3b8abb7bc45b6f83b0f6c35350", "kind": "drawing", "alt": "Two columns with five boxes each and no lines between them. Left the properties: half-life six hours; gamma ray of 140 keV; a mother with 66 hours; many oxidation states; almost no beta rays. Right the needs: it can travel; it fits into many cages; it spares a dose that gives no picture; it lasts a morning's work and is over next day; it leaves the body and stops in the detector."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-check-which-property", "source": "figs/P10/p10-10-element.py", "function": "which", "labels": ["fig:mkn-check-property"], "sha256": "92396b54d2b0d461b0a35b0bf1a19c2d2126db05116450a5eb2b19d970b02cbe", "kind": "drawing", "alt": "Two columns with five boxes each and no lines between them. Left the properties: half-life six hours; gamma ray of 140 keV; a mother with 66 hours; many oxidation states; almost no beta rays. Right the needs: it can travel; it fits into many cages; it spares a dose that gives no picture; it lasts a morning's work and is over next day; it leaves the body and stops in the detector."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p10-10-why-140-is-good from figs/P10/p10-10-element.py, function good; fig:mkn-140 -->
-<metadata id="m3-figure">{"name": "p10-10-why-140-is-good", "source": "figs/P10/p10-10-element.py", "function": "good", "labels": ["fig:mkn-140"], "sha256": "6ff53e65320e397db545518257569609ec196d3b8abb7bc45b6f83b0f6c35350", "kind": "graph", "alt": "Pairs of bars for three energies of photons. At 140.5 keV, technetium-99m, 22 percent pass 10 cm of water and 6.8 percent pass 1 mm of lead. At 511 keV, a positron, it is 38 and 84 percent. At 662 keV, caesium-137, it is 42 and 88 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-why-140-is-good", "source": "figs/P10/p10-10-element.py", "function": "good", "labels": ["fig:mkn-140"], "sha256": "92396b54d2b0d461b0a35b0bf1a19c2d2126db05116450a5eb2b19d970b02cbe", "kind": "graph", "alt": "Pairs of bars for three energies of photons. At 140.5 keV, technetium-99m, 22 percent pass 10 cm of water and 6.8 percent pass 1 mm of lead. At 511 keV, a positron, it is 38 and 84 percent. At 662 keV, caesium-137, it is 42 and 88 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

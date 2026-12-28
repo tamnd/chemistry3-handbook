@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p10-10-opening-grey-box from figs/P10/p10-10-reactions.py, function opening; fig:mkn-opening -->
-<metadata id="m3-figure">{"name": "p10-10-opening-grey-box", "source": "figs/P10/p10-10-reactions.py", "function": "opening", "labels": ["fig:mkn-opening"], "sha256": "66a86c90dbb8838977f72aaa0f4293143bd66cf026c78c5cd7b50387bffba5c4", "kind": "story", "alt": "Two halves. Monday at eight: a closed grey box with the sign for radiation, an arrow, and a small bottle with 16 orange dots. Tuesday at eight: the bottle of Monday has one orange dot of 16 left, and the same box gives a new bottle with 12 orange dots."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-opening-grey-box", "source": "figs/P10/p10-10-reactions.py", "function": "opening", "labels": ["fig:mkn-opening"], "sha256": "b4a40319a260ca9b4b25b10e6f204347db851e70125662deae7372532dcb2c70", "kind": "story", "alt": "Two halves. Monday at eight: a closed grey box with the sign for radiation, an arrow, and a small bottle with 16 orange dots. Tuesday at eight: the bottle of Monday has one orange dot of 16 left, and the same box gives a new bottle with 12 orange dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

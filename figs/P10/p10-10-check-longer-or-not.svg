@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p10-10-check-longer-or-not from figs/P10/p10-10-stock.py, function longer; fig:mkn-check-longer -->
-<metadata id="m3-figure">{"name": "p10-10-check-longer-or-not", "source": "figs/P10/p10-10-stock.py", "function": "longer", "labels": ["fig:mkn-check-longer"], "sha256": "f7229b1bc6dcd52a601b1e1f693f2f1d0391aa847cabe35b78509d58bd03c40c", "kind": "graph", "alt": "Two stocks against time in hours, made at the same rate. P, with the half-life 2 hours, bends early and is nearly flat after 10 hours. S, with the half-life 20 hours, still climbs at 40 hours and is by then far higher than P."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-check-longer-or-not", "source": "figs/P10/p10-10-stock.py", "function": "longer", "labels": ["fig:mkn-check-longer"], "sha256": "4a8f3aa0028c19e7841e8f1d2ebe02dcbec7a69dda0ad53c90447da6af298b15", "kind": "graph", "alt": "Two stocks against time in hours, made at the same rate. P, with the half-life 2 hours, bends early and is nearly flat after 10 hours. S, with the half-life 20 hours, still climbs at 40 hours and is by then far higher than P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

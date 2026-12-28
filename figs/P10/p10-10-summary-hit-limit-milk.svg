@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.83pt" height="248.47pt" viewBox="0 0 376.83 248.47">
 <!-- figure p10-10-summary-hit-limit-milk from figs/P10/p10-10-element.py, function summary; fig:mkn-summary -->
-<metadata id="m3-figure">{"name": "p10-10-summary-hit-limit-milk", "source": "figs/P10/p10-10-element.py", "function": "summary", "labels": ["fig:mkn-summary"], "sha256": "6ff53e65320e397db545518257569609ec196d3b8abb7bc45b6f83b0f6c35350", "kind": "drawing", "alt": "Four pictures. Two sums: nitrogen-14 and helium-4 with 9 protons and 9 neutrons on both sides. A rare hit: a wide field with a few dots and particles that miss. The limit: a curve that climbs and stays under a dashed line. The mother stays: a molybdate ion on a surface and a pertechnetate ion that leaves."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-summary-hit-limit-milk", "source": "figs/P10/p10-10-element.py", "function": "summary", "labels": ["fig:mkn-summary"], "sha256": "92396b54d2b0d461b0a35b0bf1a19c2d2126db05116450a5eb2b19d970b02cbe", "kind": "drawing", "alt": "Four pictures. Two sums: nitrogen-14 and helium-4 with 9 protons and 9 neutrons on both sides. A rare hit: a wide field with a few dots and particles that miss. The limit: a curve that climbs and stays under a dashed line. The mother stays: a molybdate ion on a surface and a pertechnetate ion that leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,6 +1,6 @@
 """P10, Chapter 10: the generator as a principle, and the activities of mother and daughter after a wash. No apparatus is shown, and the liquid has no name."""
 
-from _p10_mkn import DAUGHTER, FILL, FULL, GRAIN, GREY, INK, L1, L2, MARK, MOTHER, PALE, SHARE, TOP, WATER, Plot, box, card, cross, daughter, figure, ion, lines, math, mother, np, page, rect, tint, washed, way, words
+from _p10_mkn import DAUGHTER, FILL, FULL, GRAIN, GREY, INK, L1, L2, MARK, MOTHER, PALE, SHARE, TOP, WATER, Plot, cross, daughter, figure, ion, lines, math, mother, np, page, rect, tint, washed, way, words
 
 LEAD, GLASS = "#6B7280", "#7B8794"
 

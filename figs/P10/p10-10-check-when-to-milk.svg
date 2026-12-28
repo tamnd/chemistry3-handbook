@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-10-check-when-to-milk from figs/P10/p10-10-box.py, function milk; fig:mkn-check-milk -->
-<metadata id="m3-figure">{"name": "p10-10-check-when-to-milk", "source": "figs/P10/p10-10-box.py", "function": "milk", "labels": ["fig:mkn-check-milk"], "sha256": "b5900036d39ab3002066a96249e4ab11585a6f45b2f27cac963ce3b88b0df57f", "kind": "graph", "alt": "Two graphs of the activity over a day. In the first the technetium-99m climbs for 24 hours and is washed out once. In the second it is washed out after 12 hours, climbs again from zero and is washed out after 24 hours. Filled dots mark the washes."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-check-when-to-milk", "source": "figs/P10/p10-10-box.py", "function": "milk", "labels": ["fig:mkn-check-milk"], "sha256": "36f30e23e3957cf23c1d136053465dfe80fc6df9426079fe738f7de71b06afa8", "kind": "graph", "alt": "Two graphs of the activity over a day. In the first the technetium-99m climbs for 24 hours and is washed out once. In the second it is washed out after 12 hours, climbs again from zero and is washed out after 24 hours. Filled dots mark the washes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

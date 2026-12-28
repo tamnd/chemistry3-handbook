@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.49pt" height="248.47pt" viewBox="0 0 376.49 248.47">
 <!-- figure p10-10-excited-for-six-hours from figs/P10/p10-10-element.py, function excited; fig:mkn-excited -->
-<metadata id="m3-figure">{"name": "p10-10-excited-for-six-hours", "source": "figs/P10/p10-10-element.py", "function": "excited", "labels": ["fig:mkn-excited"], "sha256": "6ff53e65320e397db545518257569609ec196d3b8abb7bc45b6f83b0f6c35350", "kind": "graph", "alt": "A scheme of levels. Molybdenum-99 stands high on the left. A thick arrow marked beta leads to the step of technetium-99 at 142.7 keV, spin one half, half-life 6 hours. From there a step of 2.2 keV goes to a level at 140.5 keV, spin seven halves, and a gamma ray of 140.5 keV goes to the ground state, spin nine halves, half-life 211,000 years. A last beta decay leads to stable ruthenium-99."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-excited-for-six-hours", "source": "figs/P10/p10-10-element.py", "function": "excited", "labels": ["fig:mkn-excited"], "sha256": "92396b54d2b0d461b0a35b0bf1a19c2d2126db05116450a5eb2b19d970b02cbe", "kind": "graph", "alt": "A scheme of levels. Molybdenum-99 stands high on the left. A thick arrow marked beta leads to the step of technetium-99 at 142.7 keV, spin one half, half-life 6 hours. From there a step of 2.2 keV goes to a level at 140.5 keV, spin seven halves, and a gamma ray of 140.5 keV goes to the ground state, spin nine halves, half-life 211,000 years. A last beta decay leads to stable ruthenium-99."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.02pt" height="212.47pt" viewBox="0 0 359.02 212.47">
 <!-- figure p10-10-still-clicking from figs/P10/p10-10-reactions.py, function clicking; fig:mkn-still-clicking -->
-<metadata id="m3-figure">{"name": "p10-10-still-clicking", "source": "figs/P10/p10-10-reactions.py", "function": "clicking", "labels": ["fig:mkn-still-clicking"], "sha256": "66a86c90dbb8838977f72aaa0f4293143bd66cf026c78c5cd7b50387bffba5c4", "kind": "graph", "alt": "Counts in each half minute against time. For three minutes with the source they scatter around 100. After the source is taken away at time zero they fall along a curve to 50 at 2.5 minutes, 25 at 5 and 12 at 7.5 minutes. A dashed line falls to zero at once."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-still-clicking", "source": "figs/P10/p10-10-reactions.py", "function": "clicking", "labels": ["fig:mkn-still-clicking"], "sha256": "b4a40319a260ca9b4b25b10e6f204347db851e70125662deae7372532dcb2c70", "kind": "graph", "alt": "Counts in each half minute against time. For three minutes with the source they scatter around 100. After the source is taken away at time zero they fall along a curve to 50 at 2.5 minutes, 25 at 5 and 12 at 7.5 minutes. A dashed line falls to zero at once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

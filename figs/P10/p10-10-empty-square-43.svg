@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-10-empty-square-43 from figs/P10/p10-10-element.py, function empty; fig:mkn-empty-square -->
-<metadata id="m3-figure">{"name": "p10-10-empty-square-43", "source": "figs/P10/p10-10-element.py", "function": "empty", "labels": ["fig:mkn-empty-square"], "sha256": "6ff53e65320e397db545518257569609ec196d3b8abb7bc45b6f83b0f6c35350", "kind": "map", "alt": "Three rows of boxes for the mass numbers 94 to 102. Ruthenium, above, has stable nuclei at 96, 98, 99, 100, 101, 102. Molybdenum, below, has them at 94, 95, 96, 97, 98 and nearly at 100. The row of technetium in the middle is empty."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-empty-square-43", "source": "figs/P10/p10-10-element.py", "function": "empty", "labels": ["fig:mkn-empty-square"], "sha256": "92396b54d2b0d461b0a35b0bf1a19c2d2126db05116450a5eb2b19d970b02cbe", "kind": "map", "alt": "Three rows of boxes for the mass numbers 94 to 102. Ruthenium, above, has stable nuclei at 96, 98, 99, 100, 101, 102. Molybdenum, below, has them at 94, 95, 96, 97, 98 and nearly at 100. The row of technetium in the middle is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

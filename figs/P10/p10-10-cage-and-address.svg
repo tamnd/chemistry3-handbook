@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-10-cage-and-address from figs/P10/p10-10-element.py, function cage; fig:mkn-cage -->
-<metadata id="m3-figure">{"name": "p10-10-cage-and-address", "source": "figs/P10/p10-10-element.py", "function": "cage", "labels": ["fig:mkn-cage"], "sha256": "6ff53e65320e397db545518257569609ec196d3b8abb7bc45b6f83b0f6c35350", "kind": "drawing", "alt": "Three columns: heart, bone, kidney. In each an orange dot for technetium-99m sits in another cage: an ion with six ligands for the heart, a cage with phosphorus groups for the bone, a cage with four arms for the kidney. An arrow goes to a simple drawing of the organ, and from each the same green gamma ray leaves."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-cage-and-address", "source": "figs/P10/p10-10-element.py", "function": "cage", "labels": ["fig:mkn-cage"], "sha256": "92396b54d2b0d461b0a35b0bf1a19c2d2126db05116450a5eb2b19d970b02cbe", "kind": "drawing", "alt": "Three columns: heart, bone, kidney. In each an orange dot for technetium-99m sits in another cage: an ion with six ligands for the heart, a cage with phosphorus groups for the bone, a cage with four arms for the kidney. An arrow goes to a simple drawing of the organ, and from each the same green gamma ray leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

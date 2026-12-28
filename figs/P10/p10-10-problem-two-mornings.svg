@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-10-problem-two-mornings from figs/P10/p10-10-box.py, function mornings; fig:mkn-problem-mornings -->
-<metadata id="m3-figure">{"name": "p10-10-problem-two-mornings", "source": "figs/P10/p10-10-box.py", "function": "mornings", "labels": ["fig:mkn-problem-mornings"], "sha256": "b5900036d39ab3002066a96249e4ab11585a6f45b2f27cac963ce3b88b0df57f", "kind": "graph", "alt": "Two graphs of the activity over a day. In plan A the technetium-99m is washed out after 24 hours. In plan B it is washed out after 6 hours and again after 24 hours. Filled dots mark the washes."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-problem-two-mornings", "source": "figs/P10/p10-10-box.py", "function": "mornings", "labels": ["fig:mkn-problem-mornings"], "sha256": "36f30e23e3957cf23c1d136053465dfe80fc6df9426079fe738f7de71b06afa8", "kind": "graph", "alt": "Two graphs of the activity over a day. In plan A the technetium-99m is washed out after 24 hours. In plan B it is washed out after 6 hours and again after 24 hours. Filled dots mark the washes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

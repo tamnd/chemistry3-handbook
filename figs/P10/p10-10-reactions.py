@@ -1,6 +1,6 @@
 """P10, Chapter 10: the sums of a reaction, the proof of 1934, hits as areas, and who pays. The energies come from the masses in data/P10/making-nuclei."""
 
-from _p10_mkn import ALPHA, BACK, DAUGHTER, FILL, FULL, GREY, INK, MARK, MOTHER, NEUTRON, PALE, PROTON, Plot, box, card, figure, heap, lines, math, neutron, np, page, proton, rect, table, tint, way, words
+from _p10_mkn import ALPHA, DAUGHTER, FILL, FULL, GREY, INK, MARK, MOTHER, NEUTRON, PALE, PROTON, Plot, box, card, figure, heap, lines, math, neutron, np, page, proton, rect, table, tint, way, words
 
 Q = {(r["before"], r["after"]): float(r["Q_MeV"]) for r in table("making-nuclei", "energies.csv")}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p10-10-check-new-or-dirty from figs/P10/p10-10-reactions.py, function dirty; fig:mkn-check-dirty -->
-<metadata id="m3-figure">{"name": "p10-10-check-new-or-dirty", "source": "figs/P10/p10-10-reactions.py", "function": "dirty", "labels": ["fig:mkn-check-dirty"], "sha256": "66a86c90dbb8838977f72aaa0f4293143bd66cf026c78c5cd7b50387bffba5c4", "kind": "drawing", "alt": "A table with four findings and three ideas: old dirt, active aluminium, phosphorus. The findings are: before the experiment the sheet does not click; the activity falls by half in about three minutes each time; after the sheet is dissolved the activity is in the gas; boron treated the same way has another half-life, about eleven minutes. The twelve boxes are empty."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-check-new-or-dirty", "source": "figs/P10/p10-10-reactions.py", "function": "dirty", "labels": ["fig:mkn-check-dirty"], "sha256": "b4a40319a260ca9b4b25b10e6f204347db851e70125662deae7372532dcb2c70", "kind": "drawing", "alt": "A table with four findings and three ideas: old dirt, active aluminium, phosphorus. The findings are: before the experiment the sheet does not click; the activity falls by half in about three minutes each time; after the sheet is dissolved the activity is in the gas; boron treated the same way has another half-life, about eleven minutes. The twelve boxes are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.21pt" height="241.27pt" viewBox="0 0 358.21 241.27">
 <!-- figure p10-10-cow-of-each-morning from figs/P10/p10-10-box.py, function cow; fig:mkn-cow -->
-<metadata id="m3-figure">{"name": "p10-10-cow-of-each-morning", "source": "figs/P10/p10-10-box.py", "function": "cow", "labels": ["fig:mkn-cow"], "sha256": "b5900036d39ab3002066a96249e4ab11585a6f45b2f27cac963ce3b88b0df57f", "kind": "graph", "alt": "Six days from Monday to Saturday, with a wash each morning at eight. The molybdenum falls from 1 to 0.28. The technetium-99m climbs from zero during each day and falls to zero at each wash. The washes give 0.69, 0.53, 0.42, 0.32 and 0.25 from Tuesday to Saturday."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-cow-of-each-morning", "source": "figs/P10/p10-10-box.py", "function": "cow", "labels": ["fig:mkn-cow"], "sha256": "36f30e23e3957cf23c1d136053465dfe80fc6df9426079fe738f7de71b06afa8", "kind": "graph", "alt": "Six days from Monday to Saturday, with a wash each morning at eight. The molybdenum falls from 1 to 0.28. The technetium-99m climbs from zero during each day and falls to zero at each wash. The washes give 0.69, 0.53, 0.42, 0.32 and 0.25 from Tuesday to Saturday."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

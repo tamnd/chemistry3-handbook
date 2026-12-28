@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.61pt" height="198.07pt" viewBox="0 0 371.61 198.07">
 <!-- figure p10-10-charge-holds-and-lets-go from figs/P10/p10-10-box.py, function charge; fig:mkn-charge -->
-<metadata id="m3-figure">{"name": "p10-10-charge-holds-and-lets-go", "source": "figs/P10/p10-10-box.py", "function": "charge", "labels": ["fig:mkn-charge"], "sha256": "b5900036d39ab3002066a96249e4ab11585a6f45b2f27cac963ce3b88b0df57f", "kind": "mechanism", "alt": "Three pictures of a surface with positive charges and a stream of liquid above it. First a molybdate ion with two negative charges sits on the surface. Then it decays, sends out an electron and becomes pertechnetate with one charge. Last the pertechnetate ion leaves with the stream, and a second molybdate ion, which has not decayed, stays."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-charge-holds-and-lets-go", "source": "figs/P10/p10-10-box.py", "function": "charge", "labels": ["fig:mkn-charge"], "sha256": "36f30e23e3957cf23c1d136053465dfe80fc6df9426079fe738f7de71b06afa8", "kind": "mechanism", "alt": "Three pictures of a surface with positive charges and a stream of liquid above it. First a molybdate ion with two negative charges sits on the surface. Then it decays, sends out an electron and becomes pertechnetate with one charge. Last the pertechnetate ion leaves with the stream, and a second molybdate ion, which has not decayed, stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

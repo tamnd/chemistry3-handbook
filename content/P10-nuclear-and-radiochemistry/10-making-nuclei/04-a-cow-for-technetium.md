@@ -97,7 +97,7 @@ Now the opening question can be answered. On Monday the wash took the technetium
 Each day is like the day before, with one difference. The mother has only 77.7 percent of what she had. So each morning gives 77.7 percent of the morning before (@fig:mkn-cow).
 
 ::: figure fig:mkn-cow {fig=p10-10-cow-of-each-morning width=1 interactive=cow-of-each-morning}
-A week with a wash each morning at eight, from Monday to Saturday. The daughter falls to zero at each wash and climbs back. Its tops follow the mother down. On the website you can move the hour of the wash. A model.
+A week with a wash each morning at eight, from Monday to Saturday. The daughter falls to zero at each wash and climbs back. Its tops follow the mother down. On the website you can move the time between two washes. A model.
 :::
 
 ::: example ex:mkn-friday (What is a week worth?)

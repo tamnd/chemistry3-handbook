@@ -1,6 +1,6 @@
 """P10, Chapter 10: the stock of something that is made and that decays. All curves are models with the equation of the chapter."""
 
-from _p10_mkn import BACK, BETA, DAUGHTER, FILL, FULL, GREY, INK, MARK, MOTHER, PALE, WATER, Plot, figure, heap, lines, math, neutron, np, page, proton, rect, tint, way, words
+from _p10_mkn import BACK, DAUGHTER, FILL, FULL, GREY, INK, MOTHER, WATER, Plot, figure, heap, math, neutron, np, page, proton, rect, tint, way, words
 
 ORANGE = DAUGHTER
 

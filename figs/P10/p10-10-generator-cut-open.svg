@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.66pt" height="212.47pt" viewBox="0 0 372.66 212.47">
 <!-- figure p10-10-generator-cut-open from figs/P10/p10-10-box.py, function cut; fig:mkn-generator -->
-<metadata id="m3-figure">{"name": "p10-10-generator-cut-open", "source": "figs/P10/p10-10-box.py", "function": "cut", "labels": ["fig:mkn-generator"], "sha256": "b5900036d39ab3002066a96249e4ab11585a6f45b2f27cac963ce3b88b0df57f", "kind": "drawing", "alt": "A sketch of the principle. A column of grains holds teal mothers. An arrow for the liquid enters above, and below the liquid leaves with orange daughters. A thick grey frame around the column stands for the lead."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-generator-cut-open", "source": "figs/P10/p10-10-box.py", "function": "cut", "labels": ["fig:mkn-generator"], "sha256": "36f30e23e3957cf23c1d136053465dfe80fc6df9426079fe738f7de71b06afa8", "kind": "drawing", "alt": "A sketch of the principle. A column of grains holds teal mothers. An arrow for the liquid enters above, and below the liquid leaves with orange daughters. A thick grey frame around the column stands for the lead."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

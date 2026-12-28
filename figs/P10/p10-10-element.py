@@ -1,7 +1,7 @@
 """P10, Chapter 10: technetium, its excited state, its states of oxidation, its cages, and the way to the hospital. Half-lives and energies come from
 data/P10/making-nuclei. The coefficients of attenuation are those of NIST, read between the lines of the table on a scale of powers of ten."""
 
-from _p10_mkn import BACK, BETA, DAUGHTER, FILL, FULL, GAMMA, GREY, HALF_MO, HALF_TC, INK, L1, L2, MARK, MOTHER, PALE, ROWS, SHARE, WATER, Plot, box, card, daughter, figure, heap, ion, lines, math, mother, np, page, proton, rect, tint, way, words
+from _p10_mkn import BETA, DAUGHTER, FILL, FULL, GAMMA, GREY, HALF_MO, HALF_TC, INK, L1, L2, MARK, MOTHER, ROWS, SHARE, WATER, Plot, card, daughter, figure, heap, ion, lines, math, mother, np, page, proton, rect, tint, way, words
 
 # mass attenuation, cm2/g, at five energies in keV: water and lead (NIST, X-ray mass attenuation coefficients, read on 2026-12-28)
 KEV = (100, 150, 500, 600, 800)

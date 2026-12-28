@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p10-10-target-board from figs/P10/p10-10-reactions.py, function board; fig:mkn-target -->
-<metadata id="m3-figure">{"name": "p10-10-target-board", "source": "figs/P10/p10-10-reactions.py", "function": "board", "labels": ["fig:mkn-target"], "sha256": "66a86c90dbb8838977f72aaa0f4293143bd66cf026c78c5cd7b50387bffba5c4", "kind": "drawing", "alt": "Left a wide board with fifteen tiny dots and twelve crosses where particles came down. No cross lies on a dot. Right one nucleus drawn large as a disc with the radius 3.6 femtometres and the area 0.41 barn. One particle comes down inside, a hit, and one outside, a miss."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-target-board", "source": "figs/P10/p10-10-reactions.py", "function": "board", "labels": ["fig:mkn-target"], "sha256": "b4a40319a260ca9b4b25b10e6f204347db851e70125662deae7372532dcb2c70", "kind": "drawing", "alt": "Left a wide board with fifteen tiny dots and twelve crosses where particles came down. No cross lies on a dot. Right one nucleus drawn large as a disc with the radius 3.6 femtometres and the area 0.41 barn. One particle comes down inside, a hit, and one outside, a miss."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
