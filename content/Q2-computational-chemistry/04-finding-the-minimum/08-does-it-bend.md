@@ -36,20 +36,20 @@ The energies at the end, in $E_\mathrm{h}$, and the wavenumbers at the end, in c
 | Lowest wave | 1776 | −1769 | 1776 | 1775 |
 | The others | 4113, 4212 | −1769, 4285, 4702 | 4114, 4212 | 4115, 4214 |
 
-**Your work.**
-
-1. **Guess.** Cover the second table. Which walks ended at a minimum? Write it down.
-2. **Draw** the angle against the number of the calculation, all four walks in one picture.
-3. **Find** the walk that never leaves its angle. What was special about its start?
-4. **Count** the waves of each end. Does the number fit the shape?
-5. **Name the motion.** For the end of Walk 2 the program prints how the atoms move in the two waves with a minus. The molecule lies along $x$.
+For the end of Walk 2 the program also prints how far each atom goes in the two waves with a minus. The molecule lies along $x$, and nothing moves in this direction.
 
 | Wave | Oxygen, $y$ | First $\ce{H}$, $y$ | Second $\ce{H}$, $y$ | Oxygen, $z$ | First $\ce{H}$, $z$ | Second $\ce{H}$, $z$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | First | −0.08 | 0.63 | 0.63 | −0.03 | 0.21 | 0.21 |
 | Second | 0.03 | −0.21 | −0.21 | −0.08 | 0.63 | 0.63 |
 
-   Draw the arrows. What do the atoms do?
+**Your work.**
+
+1. **Guess.** Cover the second table. Which walks ended at a minimum? Write it down.
+2. **Draw** the angle against the number of the calculation, all four walks in one picture.
+3. **Find** the walk that never leaves its angle. What was special about its start?
+4. **Count** the waves of each end. Does the number fit the shape?
+5. **Name the motion.** Take the last table and draw the arrows. What do the atoms do?
 6. **Follow Walk 3.** Write down 180° minus the angle for each calculation. By which factor does it grow from one to the next?
 7. **Decide.** A friend shows you only the energies of her four walks. What can you tell her, and what not?
 
