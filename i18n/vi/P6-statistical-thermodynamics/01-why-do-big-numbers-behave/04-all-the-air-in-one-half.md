@@ -79,7 +79,7 @@ Với 30 và 10 nguyên tử, vách đứng ở ba phần tư ống, như @fig:t
 
 Không nguyên tử nào biết áp suất ở bên kia, và không có gì "muốn" bằng nhau. Vách bị đẩy ngẫu nhiên từ cả hai phía, và nó dừng ở chỗ có nhiều cách nhất.
 
-Hai chất khí ở hai bên một tấm vách cần có cùng độ dốc của $\ln W$ theo thể tích. Vậy độ dốc này phải có liên quan đến áp suất. P3 cho biết liên quan thế nào. Ở nhiệt độ không đổi, áp suất là trừ độ dốc của $A = U - TS$ theo thể tích (@eq:gib-slopes). Năng lượng $U$ của khí lí tưởng không thay đổi theo thể tích. Còn lại là $T$ nhân với độ dốc của $S$:
+Hai chất khí ở hai bên một tấm vách cần có cùng độ dốc của $\ln W$ theo thể tích. Vậy độ dốc này phải có liên quan đến áp suất. P3 cho biết liên quan thế nào. Ở nhiệt độ không đổi, áp suất bằng độ dốc của $A = U - TS$ theo thể tích, đổi dấu (@eq:gib-slopes). Năng lượng $U$ của khí lí tưởng không thay đổi theo thể tích. Còn lại là $T$ nhân với độ dốc của $S$:
 $$ p = T\left(\frac{\partial S}{\partial V}\right)_T = kT\,\frac{\partial\ln W}{\partial V} = \frac{NkT}{V}. $$ {#eq:thr-gas-law}
 
 Hãy đọc lại phần cuối của dòng này: đó là $pV = NkT$, phương trình khí lí tưởng. Ta chỉ đưa vào một điều, là chỗ của mỗi nguyên tử tỉ lệ với $V$. Ta chưa hề nói một nguyên tử đập vào thành mạnh bao nhiêu. Bạn đã biết định luật này từ hồi đi học, và ở đây nó là một câu nói về việc đếm chỗ.

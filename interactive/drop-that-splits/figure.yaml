@@ -2,7 +2,7 @@
 # The still picture is figs/F6/f6-11-drop-that-splits.py.
 inputs:
   - key: stage
-    label: {en: "The drop: 0 whole, 1 swings, 2 has a waist, 3 parts", vi: "Giọt: 0 nguyên vẹn, 1 dao động, 2 thắt lại, 3 tách đôi"}
+    label: {en: "The drop: 0 whole, 1 swings, 2 has a waist, 3 parts", vi: "Giọt: 0 nguyên vẹn, 1 rung, 2 thắt eo, 3 tách đôi"}
     min: 0
     max: 3
     step: 1
@@ -26,16 +26,16 @@ readout:
 say:
   whole:
     en: "A neutron comes. It has no charge, so the nucleus does not push it away, and 92 stays 92."
-    vi: "Một nơtron bay tới. Nó không có điện tích nên hạt nhân không đẩy nó, và 92 vẫn là 92."
+    vi: "Một neutron bay tới. Nó không có điện tích, nên hạt nhân không đẩy nó, và 92 vẫn là 92."
   swing:
     en: "The drop swings and gets long."
-    vi: "Giọt dao động và dài ra."
+    vi: "Giọt rung và dài ra."
   waist:
     en: "The drop has a waist. The two ends push each other, for both have a positive charge."
-    vi: "Giọt thắt lại ở giữa. Hai đầu đẩy nhau vì cả hai đều mang điện dương."
+    vi: "Giọt thắt eo lại. Hai đầu đẩy nhau, vì cả hai đều mang điện tích dương."
   barium:
     en: "Barium and krypton. Barium is what the chemists had in the glass and did not want to believe."
-    vi: "Bari và krypton. Bari chính là thứ các nhà hóa học có trong cốc mà không dám tin."
+    vi: "Barium và krypton. Barium chính là thứ các nhà hoá học có trong cốc mà không muốn tin."
   equal:
     en: "Two equal parts, palladium twice. Here the product of the charges is largest."
     vi: "Hai phần bằng nhau, hai lần palladium. Ở đây tích của hai điện tích là lớn nhất."
@@ -44,7 +44,7 @@ say:
     vi: "Một phần rơi vào ô 43 hoặc 61. Trong lần điểm danh năm 1914, ở đó không ai trả lời."
   other:
     en: "The sum is right. A sum alone cannot say which pair comes. That needs a chemist and a glass."
-    vi: "Tổng thì đúng. Nhưng chỉ phép cộng không nói được cặp nào sinh ra. Việc đó cần một nhà hóa học và một chiếc cốc."
+    vi: "Tổng thì đúng. Nhưng riêng cái tổng không nói được cặp nào sinh ra. Việc đó cần một nhà hoá học và một cái cốc."
 # Counted in Python with whole numbers.
 checks:
   - in: {part: 56, stage: 0}

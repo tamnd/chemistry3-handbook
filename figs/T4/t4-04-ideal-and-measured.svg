@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-04-ideal-and-measured from figs/T4/t4-04-ideal-and-measured.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-ideal-and-measured", "source": "figs/T4/t4-04-ideal-and-measured.py", "function": "way", "labels": [], "sha256": "423b20de14bf5499fab97b17995a615c739788c12bf71390582548daa552db9b", "kind": "graph", "alt": "A graph of measured ammonia divided by computed ammonia against the pressure from 10 to 100 atmospheres, for four temperatures. All points lie above 1. At 375 degrees they go from 1.01 to 1.06, at 400 degrees from 1.05 to 1.07, at 450 degrees from 1.05 to 1.12, and at 500 degrees from 1.12 to 1.15."}</metadata>
+<!-- figure t4-04-ideal-and-measured from figs/T4/t4-04-ideal-and-measured.py, function way; fig:hab-ideal-and-measured -->
+<metadata id="m3-figure">{"name": "t4-04-ideal-and-measured", "source": "figs/T4/t4-04-ideal-and-measured.py", "function": "way", "labels": ["fig:hab-ideal-and-measured"], "sha256": "57523d027782fbc748abbf7ac4a681ab67f0f279bb0ca3017c751b199c672b62", "kind": "graph", "alt": "A graph of measured ammonia divided by computed ammonia against the pressure from 10 to 100 atmospheres, for four temperatures. All points lie above 1. At 375 degrees they go from 1.01 to 1.06, at 400 degrees from 1.05 to 1.07, at 450 degrees from 1.05 to 1.12, and at 500 degrees from 1.12 to 1.15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

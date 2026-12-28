@@ -1,0 +1,1 @@
+- Added: The working plan of volume Q2 Computational Chemistry, with thirteen chapters, shared tables of numbers, the milestone study of alanine and limits for its examples.

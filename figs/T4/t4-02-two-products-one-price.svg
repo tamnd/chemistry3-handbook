@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.64pt" height="219.5pt" viewBox="0 0 371.64 219.5">
-<!-- figure t4-02-two-products-one-price from figs/T4/t4-02-two-products-one-price.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-two-products-one-price", "source": "figs/T4/t4-02-two-products-one-price.py", "function": "views", "labels": [], "sha256": "ad5c62bf270a1551de34963c38226740942a491124067f286b2f6be13015c29c", "kind": "graph", "alt": "On the left a falling straight line: the price that A must bring against the price of B. It goes through 156 at minus 40, 131 at 0 and 100 at 50. On the right three bars that show how A and B share the cost of 131."}</metadata>
+<!-- figure t4-02-two-products-one-price from figs/T4/t4-02-two-products-one-price.py, function views; fig:fed-two-products-one-price -->
+<metadata id="m3-figure">{"name": "t4-02-two-products-one-price", "source": "figs/T4/t4-02-two-products-one-price.py", "function": "views", "labels": ["fig:fed-two-products-one-price"], "sha256": "46ac1147cffb3bf582157d56667bab03526a0e2f6ab6233669e0f9d649f4c442", "kind": "graph", "alt": "On the left a falling straight line: the price that A must bring against the price of B. It goes through 156 at minus 40, 131 at 0 and 100 at 50. On the right three bars that show how A and B share the cost of 131."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

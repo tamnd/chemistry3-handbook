@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t4-04-molecules-in-a-crowd from figs/T4/t4-04-molecules-in-a-crowd.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-molecules-in-a-crowd", "source": "figs/T4/t4-04-molecules-in-a-crowd.py", "function": "way", "labels": [], "sha256": "608a22ae9fbec2423f37675cb4a5a1c6d003c07c019d147456f7047ed1f23559", "kind": "particles", "alt": "Two boxes of the same size. Left, at low pressure, six molecules fly far from each other. Right, at high pressure, thirty molecules are crowded, and dotted lines show that ammonia molecules pull at their neighbours."}</metadata>
+<!-- figure t4-04-molecules-in-a-crowd from figs/T4/t4-04-molecules-in-a-crowd.py, function way; fig:hab-crowd -->
+<metadata id="m3-figure">{"name": "t4-04-molecules-in-a-crowd", "source": "figs/T4/t4-04-molecules-in-a-crowd.py", "function": "way", "labels": ["fig:hab-crowd"], "sha256": "488624fda3a78047b96ee769a38dd586cac175d2b6c89cf69c079042512ffd91", "kind": "particles", "alt": "Two boxes of the same size. Left, at low pressure, six molecules fly far from each other. Right, at high pressure, thirty molecules are crowded, and dotted lines show that ammonia molecules pull at their neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
-<!-- figure t3-10-summary-service-line-table-factor from figs/T3/t3-10-summary-service-line-table-factor.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-summary-service-line-table-factor", "source": "figs/T3/t3-10-summary-service-line-table-factor.py", "function": "fig", "labels": [], "sha256": "5234bf995958d663ae6dab8ec4e01b09cd6255105aff2ad6f6607e16a1f0a063", "kind": "drawing", "alt": "Four rows. Service: one unit for both things, 100 days with a shirt. Line: say what stays outside, to the shop 3.35 or to the end 4.26. Table: each process a column, loops go round until they stand still. Factor: name the table and the year. Below them: the sentence begins with the words with this unit, this line and these factors."}</metadata>
+<!-- figure t3-10-summary-service-line-table-factor from figs/T3/t3-10-summary-service-line-table-factor.py, function fig; fig:lca-summary -->
+<metadata id="m3-figure">{"name": "t3-10-summary-service-line-table-factor", "source": "figs/T3/t3-10-summary-service-line-table-factor.py", "function": "fig", "labels": ["fig:lca-summary"], "sha256": "5234bf995958d663ae6dab8ec4e01b09cd6255105aff2ad6f6607e16a1f0a063", "kind": "drawing", "alt": "Four rows. Service: one unit for both things, 100 days with a shirt. Line: say what stays outside, to the shop 3.35 or to the end 4.26. Table: each process a column, loops go round until they stand still. Factor: name the table and the year. Below them: the sentence begins with the words with this unit, this line and these factors."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

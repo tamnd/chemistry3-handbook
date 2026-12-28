@@ -27,7 +27,7 @@ No person has done @lab:gtl-puzzle-of-ends or @lab:gtl-count-the-places yet. A p
 
 ## Where it goes
 
-Chapter 12 uses the count of places again. There it says how long a primer must be. In Chapter 14 a protein finds a word with the help of an RNA. Tools that join groups to proteins are in Volume B4, and medicines in Volume B20.
+Chapter 12 uses the count of places again. There it says how long a primer must be. In Chapter 14 a protein finds a word with the help of an RNA. Tools that join groups to proteins are in Volume B4, and hormones as medicines in Volume B26.
 
 ## Other books
 

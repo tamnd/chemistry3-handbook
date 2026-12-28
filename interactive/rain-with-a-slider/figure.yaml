@@ -3,7 +3,7 @@
 # figs/E2/e2-07-rain-from-seven-to-five-six.py.
 inputs:
   - key: e
-    label: {en: "CO₂ in ppm, as a power of ten", vi: "CO₂ theo ppm, dưới dạng lũy thừa của mười"}
+    label: {en: "CO₂ in ppm, as a power of ten", vi: "CO₂ theo ppm, dưới dạng luỹ thừa của mười"}
     min: 1
     max: 6
     step: 0.01
@@ -26,13 +26,13 @@ readout:
 say:
   thin:
     en: "Less of the gas than in any air of the last 800,000 years. The water is still a little sour."
-    vi: "Ít khí này hơn trong bất kỳ bầu không khí nào của 800.000 năm qua. Nước vẫn hơi chua."
+    vi: "Ít khí này hơn trong bất kì bầu không khí nào của 800 000 năm qua. Nước vẫn hơi chua."
   air:
     en: "Near the air of 1750 to 2025. The rain has a pH between 5.5 and 5.7."
     vi: "Gần với không khí từ năm 1750 đến năm 2025. Nước mưa có pH từ 5,5 đến 5,7."
   between:
     en: "More than in any open air. One step of a power of ten moves the pH by one half."
-    vi: "Nhiều hơn trong mọi không khí ngoài trời. Mỗi bước một lũy thừa của mười làm pH đổi nửa đơn vị."
+    vi: "Nhiều hơn trong mọi không khí ngoài trời. Mỗi bước một luỹ thừa của mười làm pH đổi nửa đơn vị."
   soil:
     en: "The air between the grains of a soil. The water has five to ten times the hydrogen ions of rain."
     vi: "Không khí giữa các hạt đất. Nước có số ion hydrogen gấp năm đến mười lần nước mưa."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.7pt" height="219.67pt" viewBox="0 0 367.7 219.67">
 <!-- figure t4-08-phosphorus-one-way from figs/T4/t4-08-phosphorus-one-way.py, function f; fig:ore-one-way -->
-<metadata id="m3-figure">{"name": "t4-08-phosphorus-one-way", "source": "figs/T4/t4-08-phosphorus-one-way.py", "function": "f", "labels": ["fig:ore-one-way"], "sha256": "3e2ec6ed94b0f4cacd1ef80edea58ce0a957707f2fa11557430049478af8274d", "kind": "drawing", "alt": "Bands from left to right, in million tonnes of phosphorus in a year. Dug: 17.5. Of it 14.9 become fertilizer. 14 reach the fields, and 8 more come from manure. Plants take up 12, and people eat 3. All that is eaten goes into the sewer. Grey arrows go down: into the heap, into the soil and the lakes, and into the sea."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-phosphorus-one-way", "source": "figs/T4/t4-08-phosphorus-one-way.py", "function": "f", "labels": ["fig:ore-one-way"], "sha256": "b07596ea2c74f1a4bde964a50aa669b72f64d03b2d4fcc239476c73f7ba8d26e", "kind": "drawing", "alt": "Bands from left to right, in million tonnes of phosphorus in a year. Dug: 17.5. Of it 14.9 become fertilizer. 14 reach the fields, and 8 more come from manure. Plants take up 12, and people eat 3. All that is eaten goes into the sewer. Grey arrows go down: into the heap, into the soil and the lakes, and into the sea."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

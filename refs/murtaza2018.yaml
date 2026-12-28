@@ -1,0 +1,15 @@
+key: murtaza2018
+type: article
+authors: [Ayesha Murtaza, Zafarullah Muhammad, Aamir Iqbal, Rabia Ramzan, Yan Liu, Siyi Pan, Wanfeng Hu]
+title: "Aggregation and Conformational Changes in Native and Thermally Treated Polyphenol Oxidase From Apple Juice (Malus domestica)"
+journal: "Frontiers in Chemistry"
+volume: "6"
+year: 2018
+pages: "203"
+doi: "10.3389/fchem.2018.00203"
+url: "https://doi.org/10.3389/fchem.2018.00203"
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the enzyme of apple juice keeps most of its activity at up to 50 °C for 60 min, has 178 to 181 percent of it after 10 min at 60 to 70 °C, and is almost inactive after a time at 80 °C."
+uses:
+  E3/06: "Warm apple juice is first more active, and then less."

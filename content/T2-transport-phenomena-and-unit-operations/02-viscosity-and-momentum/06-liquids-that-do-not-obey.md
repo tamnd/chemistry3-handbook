@@ -48,7 +48,7 @@ How thick a layer can stay on a wall? You have the formula already. At the wall 
 
 ::: example ex:vsc-start-stress (How thick may the paint be?)
 A paint has 1300 kg/m³ and a start stress of 2.0 Pa. Both are our own numbers. Up to which thickness does it stay on an upright wall? The film begins to slip when $\rho g\delta = \tau_0$, so
-$$ \delta = \frac{2.0}{1300\times9.81}\ \text{m} = \qty{0.16}{mm} . $$
+$$ \delta = \frac{\qty{2.0}{}}{1300\times\qty{9.81}{}}\ \text{m} = \qty{0.16}{mm} . $$
 
 *Look back.* It has nothing to do with the viscosity. Below this thickness the paint does not run slowly. It does not run.
 :::

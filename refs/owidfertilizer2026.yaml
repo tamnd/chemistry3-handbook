@@ -1,0 +1,11 @@
+key: owidfertilizer2026
+type: web
+title: "Fertilizer use by nutrient"
+publisher: "Our World in Data"
+year: 2026
+url: "https://ourworldindata.org/grapher/fertilizer-use-nutrient"
+accessed: 2026-12-28
+open: true
+note: "Numbers of the Food and Agriculture Organization. Nitrogen on the fields of the world: 11.5 million tonnes in 1961 and 112.0 in 2023."
+uses:
+  T4/05: "Nitrogen of fertilizer in the world, year by year."

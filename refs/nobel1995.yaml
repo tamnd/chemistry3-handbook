@@ -1,0 +1,11 @@
+key: nobel1995
+type: "web"
+title: "The Nobel Prize in Chemistry 1995: press release"
+publisher: "Nobel Foundation"
+year: 1995
+url: "https://www.nobelprize.org/prizes/chemistry/1995/press-release/"
+accessed: 2026-12-28
+open: true
+note: "Paul J. Crutzen, Mario J. Molina and F. Sherwood Rowland, for their work on the forming and the breaking of ozone."
+uses:
+  T3/12: "The prize for the warning of 1974."

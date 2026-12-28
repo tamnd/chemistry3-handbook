@@ -1315,3 +1315,66 @@ Hamaker constant: hằng số Hamaker
 zeta potential: thế zeta
 stability ratio: tỉ số bền
 disjoining pressure of a thin film: áp suất tách của một màng mỏng
+
+# Q2 Computational Chemistry
+energy of a molecule with its nuclei at rest: năng lượng của phân tử khi các hạt nhân đứng yên
+hartree for one mole of molecules: hartree, tính cho một mol phân tử
+energy with the zero-point energy: năng lượng kể cả năng lượng điểm không
+height of a pass above the start: độ cao của đèo so với điểm đầu
+number of atoms of a molecule: số nguyên tử của một phân tử
+number of functions of a basis set: số hàm của một bộ hàm cơ sở
+equilibrium constant with pressures in bar: hằng số cân bằng theo áp suất
+slope of the energy along one coordinate: độ dốc của năng lượng theo một toạ độ
+second derivative of the energy: đạo hàm bậc hai của năng lượng
+length of a step along one coordinate: độ dài một bước theo một toạ độ
+wavenumber of a vibration: số sóng của một dao động
+imaginary wavenumber at a pass: số sóng ảo tại một đèo
+share of one shape of a molecule: tỉ phần của một cấu dạng
+relative permittivity of a solvent: hằng số điện môi tương đối của dung môi
+Gibbs energy of hydration: năng lượng Gibbs hiđrat hoá
+constant of a stretch in a force field: hằng số dãn liên kết trong trường lực
+constant of a bend in a force field: hằng số uốn góc trong trường lực
+constant of a twist in a force field: hằng số xoắn trong trường lực
+height of one part of a twist: độ cao của một thành phần xoắn
+depth of the pair potential: độ sâu của thế cặp
+size of a ball in the pair potential: kích thước quả cầu trong thế cặp
+time step of a simulation: bước thời gian của mô phỏng
+charge that a rule gives to an atom: điện tích mà một quy tắc gán cho nguyên tử
+shielding of a nucleus: độ chắn từ của một hạt nhân
+scale factor of a wavenumber: hệ số hiệu chỉnh số sóng
+computed value minus reference: giá trị tính trừ giá trị tham chiếu
+mean error: sai số trung bình
+mean absolute error: sai số tuyệt đối trung bình
+root of the mean square of the errors: căn của trung bình bình phương sai số
+persistence length: độ dài bền
+share of wrong letters, or of the errors that pass a test: phần chữ sai, hoặc phần lỗi lọt qua một lần kiểm tra
+chance that a letter of a read is wrong: xác suất để một chữ của một đoạn đọc bị sai
+
+# T6 Chemical Reaction Engineering
+
+volume of the vessel: thể tích thiết bị
+space time: thời gian thể tích
+conversion of A in one pass: độ chuyển hoá của A trong một lượt
+selectivity by moles of A: độ chọn lọc tính theo số mol A
+yield by moles of A: hiệu suất tính theo số mol A
+rate for each kilogram of catalyst: tốc độ phản ứng tính cho mỗi kilôgam xúc tác
+amount concentration in the feed: nồng độ mol trong dòng vào
+Damköhler number: số Damköhler
+reaction enthalpy for one mole of A: enthalpy phản ứng tính cho một mol A
+rise of temperature in steps of the model of Semenov: độ tăng nhiệt độ tính theo bậc của mô hình Semenov
+Semenov number: số Semenov
+residence time distribution: phân bố thời gian lưu
+share of the molecules that have left: phần phân tử đã ra khỏi thiết bị
+mean residence time: thời gian lưu trung bình
+spread of the residence time: độ phân tán của thời gian lưu
+number of equal tanks in a row: số bình bằng nhau mắc nối tiếp
+dispersion coefficient along a vessel: hệ số phân tán dọc thiết bị
+Péclet number of the vessel: số Péclet của thiết bị
+effective diffusivity: hệ số khuếch tán hiệu dụng
+Thiele modulus: môđun Thiele
+effectiveness factor: hệ số hiệu dụng
+empty share of a bed or share of gas in a bubbling liquid: phần rỗng của tầng hạt hoặc phần khí trong chất lỏng sủi bọt
+surface between gas and liquid for each volume of the vessel: diện tích tiếp xúc khí lỏng tính cho mỗi đơn vị thể tích thiết bị
+Hatta number: số Hatta
+activity of a catalyst: hoạt độ của xúc tác
+dilution rate: tốc độ pha loãng

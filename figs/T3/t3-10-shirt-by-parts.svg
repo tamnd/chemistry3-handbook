@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure t3-10-shirt-by-parts from figs/T3/t3-10-shirt-by-parts.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-shirt-by-parts", "source": "figs/T3/t3-10-shirt-by-parts.py", "function": "fig", "labels": [], "sha256": "d95cf91b2d61e2ba77ea477dceba39e0d4a2f577b509ce271c15f66b522a8f45", "kind": "graph", "alt": "Two stacked bars for one shirt with fifty washes and fifty turns in the dryer. United Kingdom: cloth 3.35, washes 0.16, dryer 0.66, together 4.26 kilograms. Puerto Rico: cloth 3.35, washes 0.63, dryer 2.63, together 6.70. The way and the end are too thin to read, together 0.09."}</metadata>
+<!-- figure t3-10-shirt-by-parts from figs/T3/t3-10-shirt-by-parts.py, function fig; fig:lca-by-parts -->
+<metadata id="m3-figure">{"name": "t3-10-shirt-by-parts", "source": "figs/T3/t3-10-shirt-by-parts.py", "function": "fig", "labels": ["fig:lca-by-parts"], "sha256": "d95cf91b2d61e2ba77ea477dceba39e0d4a2f577b509ce271c15f66b522a8f45", "kind": "graph", "alt": "Two stacked bars for one shirt with fifty washes and fifty turns in the dryer. United Kingdom: cloth 3.35, washes 0.16, dryer 0.66, together 4.26 kilograms. Puerto Rico: cloth 3.35, washes 0.63, dryer 2.63, together 6.70. The way and the end are too thin to read, together 0.09."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

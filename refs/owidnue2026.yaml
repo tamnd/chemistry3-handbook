@@ -1,0 +1,11 @@
+key: owidnue2026
+type: web
+title: "Nitrogen use efficiency"
+publisher: "Our World in Data"
+year: 2026
+url: "https://ourworldindata.org/grapher/nitrogen-use-efficiency"
+accessed: 2026-12-28
+open: true
+note: "Numbers of Lassaletta and others, 2014, for each country from 1961 to 2014. The paper was not opened."
+uses:
+  T4/05: "The use of nitrogen of some countries."

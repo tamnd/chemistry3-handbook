@@ -30,7 +30,7 @@ $$ J_{\ce{K}} + J_{\ce{Na}} - J_{\ce{Cl}} = 0. $$ {#eq:wal-zero-current}
 Mất bao lâu để đến đó? Bức tường là một cái kho nhỏ, như bạn đã đếm. Nó đầy trong vài phần nghìn giây (@exr:wal-which-part-is-slow).
 
 ::: figure fig:wal-zero-total-current {fig=p7-08-zero-total-current width=1}
-Ý tưởng trong một dòng: nhiều dòng ion, một tổng phải bằng không, một điện áp. Chương 12 dùng cùng ý tưởng ấy cho một miếng sắt đang gỉ.
+Ý tưởng trong một dòng: nhiều dòng ion, một tổng phải bằng 0, một điện áp. Chương 12 dùng cùng ý tưởng ấy cho một miếng sắt đang gỉ.
 :::
 
 ## Một ion qua dễ đến đâu? {#sec:wal-how-easily}
@@ -45,10 +45,10 @@ Hệ số $P_\mathrm{B}$ là [[membrane-permeability>|độ thấm]] của bức
 
 Độ thấm thuộc về ion *và* về bức tường. Nó gộp hai điều: có bao nhiêu cửa mở, và ion vừa với cửa đến đâu. Nếu tế bào mở thêm cửa cho ion sodium thì $P_{\ce{Na}}$ tăng, còn bản thân ion sodium không hề đổi.
 
-Khi có điện áp, thông lượng không đơn giản như thế, vì điện áp giúp cho một chiều. @fig:wal-flux-against-voltage cho thấy kết quả với hai ion của ta. Mỗi đường cong cắt mức không ở điện áp cân bằng của chính nó. Tổng cắt mức không ở đâu đó giữa hai chỗ ấy, và đó là điện áp của tế bào.
+Khi có điện áp, thông lượng không đơn giản như thế, vì điện áp giúp cho một chiều. @fig:wal-flux-against-voltage cho thấy kết quả với hai ion của ta. Mỗi đường cong cắt mức 0 ở điện áp cân bằng của chính nó. Tổng cắt mức 0 ở đâu đó giữa hai chỗ ấy, và đó là điện áp của tế bào.
 
 ::: figure fig:wal-flux-against-voltage {fig=p7-08-flux-against-voltage width=1}
-Thông lượng đi ra của ion potassium và của ion sodium theo điện áp, cùng tổng của chúng, khi ion sodium khó qua hơn một trăm lần. Tổng bằng không ở −78 mV. Tính ở 37 °C với các thông lượng của trường không đổi. Đơn vị là độ thấm của ion potassium nhân 1 mmol/L.
+Thông lượng đi ra của ion potassium và của ion sodium theo điện áp, cùng tổng của chúng, khi ion sodium khó qua hơn một trăm lần. Tổng bằng 0 ở −78 mV. Tính ở 37 °C với các thông lượng của trường không đổi. Đơn vị là độ thấm của ion potassium nhân 1 mmol/L.
 :::
 
 ## Phương trình Goldman {#sec:wal-goldman}
@@ -57,20 +57,20 @@ Muốn vẽ những đường cong ấy, ta phải biết chuyện gì xảy ra 
 $$ J = P\,u\,\frac{c^\mathrm{in} - c^\mathrm{out}\,\mathrm{e}^{-u}}{1 - \mathrm{e}^{-u}}, $$ {#eq:wal-flux-plus}
 và của một ion âm có một điện tích là
 $$ J = P\,u\,\frac{c^\mathrm{in}\,\mathrm{e}^{-u} - c^\mathrm{out}}{1 - \mathrm{e}^{-u}}. $$ {#eq:wal-flux-minus}
-Bạn không cần học thuộc. Thay vào đó, hãy thử chúng. Khi $u \to 0$, phân số $u/(1-\mathrm{e}^{-u})$ tiến đến 1, và @eq:wal-permeability trở lại. Còn thông lượng của ion dương bằng không khi $\mathrm{e}^{u} = c^\mathrm{out}/c^\mathrm{in}$, và đó là @eq:pot-balance-voltage. Hai đầu đều đúng. @exr:wal-flux-in-a-field suy ra phần nằm ở giữa.
+Bạn không cần học thuộc. Thay vào đó, hãy thử chúng. Khi $u \to 0$, phân số $u/(1-\mathrm{e}^{-u})$ tiến đến 1, và @eq:wal-permeability trở lại. Còn thông lượng của ion dương bằng 0 khi $\mathrm{e}^{u} = c^\mathrm{out}/c^\mathrm{in}$, và đó là @eq:pot-balance-voltage. Hai đầu đều đúng. @exr:wal-flux-in-a-field suy ra phần nằm ở giữa.
 
 ::: law law:wal-goldman (Phương trình Goldman)
-Một bức tường cho $\ce{K+}$, $\ce{Na+}$ và $\ce{Cl-}$ qua với các độ thấm $P_{\ce{K}}$, $P_{\ce{Na}}$ và $P_{\ce{Cl}}$. Tổng dòng điện qua nó bằng không. Khi đó
+Một bức tường cho $\ce{K+}$, $\ce{Na+}$ và $\ce{Cl-}$ qua với các độ thấm $P_{\ce{K}}$, $P_{\ce{Na}}$ và $P_{\ce{Cl}}$. Tổng dòng điện qua nó bằng 0. Khi đó
 $$ \Delta\varphi = \frac{RT}{F}\ln\frac{P_{\ce{K}}c_{\ce{K}}^\mathrm{out} + P_{\ce{Na}}c_{\ce{Na}}^\mathrm{out} + P_{\ce{Cl}}c_{\ce{Cl}}^\mathrm{in}}{P_{\ce{K}}c_{\ce{K}}^\mathrm{in} + P_{\ce{Na}}c_{\ce{Na}}^\mathrm{in} + P_{\ce{Cl}}c_{\ce{Cl}}^\mathrm{out}}. $$ {#eq:wal-goldman}
 Phương trình đúng cho những ion có một điện tích và không quấy rầy nhau, trong một bức tường có trường không đổi.
 :::
 
 ::: lean law:wal-goldman
-**Máy tính đã kiểm tra điều này.** Lean đưa ba thông lượng của trường không đổi vào tổng. Tổng bằng không ở điện áp của @eq:wal-goldman, và không ở điện áp nào khác. Nó cũng kiểm tra rằng với hai ion dương và không có chloride, điện áp này nằm giữa hai điện áp cân bằng. Các thông lượng thì đưa vào nguyên như thế. Chúng thuộc về một mô hình của bức tường mà chưa ai nhìn được từ bên trong.
+**Máy tính đã kiểm tra điều này.** Lean đưa ba thông lượng của trường không đổi vào tổng. Tổng bằng 0 ở điện áp của @eq:wal-goldman, và không ở điện áp nào khác. Nó cũng kiểm tra rằng với hai ion dương và không có chloride, điện áp này nằm giữa hai điện áp cân bằng. Các thông lượng thì đưa vào nguyên như thế. Chúng thuộc về một mô hình của bức tường mà chưa ai nhìn được từ bên trong.
 :::
 
 ::: derivation der:wal-goldman (Từ các thông lượng đến phương trình) {lean="none: biến đổi đại số trên các thông lượng của mô hình"}
-Đưa các thông lượng vào @eq:wal-zero-current. Cái nào cũng có cùng thừa số $u/(1-\mathrm{e}^{-u})$, và nó biến mất vì tổng bằng không:
+Đưa các thông lượng vào @eq:wal-zero-current. Cái nào cũng có cùng thừa số $u/(1-\mathrm{e}^{-u})$, và nó biến mất vì tổng bằng 0:
 $$ P_{\ce{K}}(c_{\ce{K}}^\mathrm{in} - c_{\ce{K}}^\mathrm{out}\mathrm{e}^{-u}) + P_{\ce{Na}}(c_{\ce{Na}}^\mathrm{in} - c_{\ce{Na}}^\mathrm{out}\mathrm{e}^{-u}) - P_{\ce{Cl}}(c_{\ce{Cl}}^\mathrm{in}\mathrm{e}^{-u} - c_{\ce{Cl}}^\mathrm{out}) = 0. $$
 Đưa mọi số hạng có $\mathrm{e}^{-u}$ sang một vế:
 $$ P_{\ce{K}}c_{\ce{K}}^\mathrm{in} + P_{\ce{Na}}c_{\ce{Na}}^\mathrm{in} + P_{\ce{Cl}}c_{\ce{Cl}}^\mathrm{out} = \mathrm{e}^{-u}\,(P_{\ce{K}}c_{\ce{K}}^\mathrm{out} + P_{\ce{Na}}c_{\ce{Na}}^\mathrm{out} + P_{\ce{Cl}}c_{\ce{Cl}}^\mathrm{in}). $$
@@ -124,7 +124,7 @@ Cả hai mô hình đều nói "ở giữa hai đầu, gần ion dễ qua hơn".
 Bây giờ hãy so sánh hai kiểu đứng yên.
 
 ::: figure fig:wal-rest-is-not-equilibrium {fig=p7-08-rest-is-not-equilibrium width=1}
-Donnan và Goldman đứng cạnh nhau: ở mỗi bên cái gì bằng không, và giữ được như thế thì tốn gì.
+Donnan và Goldman đứng cạnh nhau: ở mỗi bên cái gì bằng 0, và giữ được như thế thì tốn gì.
 :::
 
 Trong gel, từng ion đều nghỉ. Bạn có thể đậy nắp lại và một năm sau mới quay về. Trong tế bào, chỉ cái *tổng* là nghỉ. Ion potassium rò ra và ion sodium rò vào, suốt ngày. Nếu không có ai giúp, cuối cùng các nồng độ sẽ bằng nhau, và điện áp sẽ tắt. Một cái máy ở trong tường, bơm sodium, đưa cả hai trở về. Với mỗi phân tử ATP, nó đưa ba $\ce{Na+}$ ra và hai $\ce{K+}$ vào [@wikipediapump2026].

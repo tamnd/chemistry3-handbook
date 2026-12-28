@@ -1,0 +1,31 @@
+# M2, chapter 5. Grains of salt with random turns in one ray of 154.06 pm. A set of planes sends a beam when it stands within 1.2
+# degrees of the angle of Bragg's law. The random numbers are those of the still picture figs/M2/m2-05-a-powder-has-every-direction.py.
+inputs:
+  - key: n
+    label: {en: "Crystals in the ray", vi: "Số tinh thể trong chùm tia"}
+    min: 1
+    max: 800
+    step: 1
+    start: 10
+readout:
+  - key: spots
+    label: {en: "Spots on the screen", vi: "Số vết trên màn"}
+    digits: 0
+  - key: rings
+    label: {en: "Distances from the middle that have a spot", vi: "Số vòng đã có vết"}
+    digits: 0
+say:
+  few:
+    en: "The spots stand far apart. At how many crystals does each of the five rings have a spot?"
+    vi: "Các vết còn thưa. Cần bao nhiêu tinh thể để cả năm vòng đều có vết?"
+  full:
+    en: "Each new spot falls on one of five rings, because each kind of plane has one angle."
+    vi: "Mỗi vết mới đều rơi vào một trong năm vòng, vì mỗi loại mặt có một góc riêng."
+# From the program of the still picture (Python).
+checks:
+  - in: {n: 1}
+    out: {spots: 1, rings: 1, say: few}
+  - in: {n: 10}
+    out: {spots: 9, rings: 4, say: few}
+  - in: {n: 800}
+    out: {spots: 889, rings: 5, say: full}

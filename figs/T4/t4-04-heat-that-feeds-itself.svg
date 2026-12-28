@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t4-04-heat-that-feeds-itself from figs/T4/t4-04-heat-that-feeds-itself.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-heat-that-feeds-itself", "source": "figs/T4/t4-04-heat-that-feeds-itself.py", "function": "way", "labels": [], "sha256": "55008576245b51b9c0a3a66803a2d55b26f22863a55a4f3b5e11a29e02aea91c", "kind": "graph", "alt": "A graph of heat against the temperature in the converter, without numbers. The heat that the reaction makes rises like an S. The heat that leaves with the gas is a straight line. They cross three times: at a low temperature, where the converter is out; in the middle, at the edge; and at a high temperature, where it runs."}</metadata>
+<!-- figure t4-04-heat-that-feeds-itself from figs/T4/t4-04-heat-that-feeds-itself.py, function way; fig:hab-lit -->
+<metadata id="m3-figure">{"name": "t4-04-heat-that-feeds-itself", "source": "figs/T4/t4-04-heat-that-feeds-itself.py", "function": "way", "labels": ["fig:hab-lit"], "sha256": "9f6ba5747b61bd82fa2bb113ef5ce45668a791ff91e6b962acc199637129567d", "kind": "graph", "alt": "A graph of heat against the temperature in the converter, without numbers. The heat that the reaction makes rises like an S. The heat that leaves with the gas is a straight line. They cross three times: at a low temperature, where the converter is out; in the middle, at the edge; and at a high temperature, where it runs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

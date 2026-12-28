@@ -25,7 +25,7 @@ chbFigure("brd-two-roads", (function () {
       out.push('<path d="M196 112L262 160H322" fill="none" stroke-linecap="round" ' + (ROAD[s] === 2 ? 'stroke-width="7" ' : 'stroke-width="2.4" stroke-dasharray="' + (ROAD[s] === 1 ? "9 7" : "1 8") + '" ') + ink("stroke", ROAD[s] === 1 || ROAD[s] === 2 ? ARMY : GREY) + "/>");
       out.push('<circle cx="196" cy="112" r="' + (s === 1 || s === 5 ? 11 : 7) + '" ' + ink("fill", BLUE) + "/>");
       words(214, 117, s === 1 || s === 5 ? (vi ? "một quyết định" : "a decision") : "", 'font-weight="bold"');
-      words(334, 60, vi ? "cánh đồng" : "the field", 'font-weight="bold"');
+      words(334, 60, vi ? "ruộng" : "the field", 'font-weight="bold"');
       words(334, 78, vi ? (ROAD[s] === 2 ? "phần: ?" : s < 2 ? "tất cả" : "") : (ROAD[s] === 2 ? "share: ?" : s < 2 ? "all of it" : ""));
       words(334, 158, vi ? "quân đội" : "the army", 'font-weight="bold"');
       words(334, 176, vi ? ["chưa mở", "đã hứa", "phần: ?", "phần: ?", "chiến tranh kết thúc", ""][s] : ["not open", "promised", "share: ?", "share: ?", "the war ends", ""][s]);

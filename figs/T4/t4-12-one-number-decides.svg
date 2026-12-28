@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t4-12-one-number-decides from figs/T4/t4-12-one-number-decides.py, function way; fig:mtl-one-number-decides -->
-<metadata id="m3-figure">{"name": "t4-12-one-number-decides", "source": "figs/T4/t4-12-one-number-decides.py", "function": "way", "labels": ["fig:mtl-one-number-decides"], "sha256": "bec046ba94fc341dffe3e65a000d3fc2080b0375b22b815ceba0d4395ebd70a6", "kind": "graph", "alt": "A graph of the share of the mass in percent against the chance alpha from 0 to 1. Methane falls from 100 percent to 0. C2 to C4 has its highest point, 57 percent, near 0.46. C5 to C11 has its highest point, 48 percent, near 0.76. C12 to C20 has its highest point, 30 percent, near 0.88. The share above C20 is near 0 up to 0.7 and then rises steeply to 100 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-one-number-decides", "source": "figs/T4/t4-12-one-number-decides.py", "function": "way", "labels": ["fig:mtl-one-number-decides"], "sha256": "96b44ffad6dc09df2dc9a8ae77f68c118c81c3f778523e6f204ab22cfc93e1b8", "kind": "graph", "alt": "A graph of the share of the mass in percent against the chance alpha from 0 to 1. Methane falls from 100 percent to 0. C2 to C4 has its highest point, 57 percent, near 0.46. C5 to C11 has its highest point, 48 percent, near 0.76. C12 to C20 has its highest point, 30 percent, near 0.88. The share above C20 is near 0 up to 0.7 and then rises steeply to 100 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

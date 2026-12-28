@@ -1,0 +1,4 @@
+"temperature / K": "nhiệt độ / K"
+"entropy / (J/(K mol))": "entropy / (J/(K mol))"
+"one way in the cold, $2^N$ ways in the heat": "lạnh: một cách; nóng: $2^N$ cách"
+"The entropy of a mole with two states against the temperature from 0 to 1000 K. It starts at zero, climbs fast between 20 and 150 K and bends towards 5.76 J/(K mol), a dashed line. Points stand at 2.37, 4.49, 5.40, 5.60 and 5.75.": "Entropy của một mol có hai trạng thái theo nhiệt độ từ 0 đến 1000 K. Đường cong bắt đầu ở không, tăng nhanh giữa 20 và 150 K và uốn về 5,76 J/(K mol), là một đường đứt. Các điểm nằm ở 2,37; 4,49; 5,40; 5,60 và 5,75."

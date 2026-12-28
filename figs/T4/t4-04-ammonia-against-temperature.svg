@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t4-04-ammonia-against-temperature from figs/T4/t4-04-ammonia-against-temperature.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-ammonia-against-temperature", "source": "figs/T4/t4-04-ammonia-against-temperature.py", "function": "way", "labels": [], "sha256": "673df7c8965fb97bae817e263b28b641c47af4f6ac4f7bc7abb65c848f3ca704", "kind": "graph", "alt": "A graph of the ammonia at equilibrium in percent against the temperature from 300 to 600 degrees Celsius. Five falling curves: at 300 degrees 27 percent for 10 atmospheres and 68 for 300 bar, at 600 degrees less than 10 percent for all of them. Filled points of the table of 1923 lie on the curves for 10 and 30 atmospheres and a little above the one for 100 atmospheres."}</metadata>
+<!-- figure t4-04-ammonia-against-temperature from figs/T4/t4-04-ammonia-against-temperature.py, function way; fig:hab-against-temperature -->
+<metadata id="m3-figure">{"name": "t4-04-ammonia-against-temperature", "source": "figs/T4/t4-04-ammonia-against-temperature.py", "function": "way", "labels": ["fig:hab-against-temperature"], "sha256": "0dc9ac8d0458d78599574e9affb57ce38df032d6367132311413a18e36f35ee5", "kind": "graph", "alt": "A graph of the ammonia at equilibrium in percent against the temperature from 300 to 600 degrees Celsius. Five falling curves: at 300 degrees 27 percent for 10 atmospheres and 68 for 300 bar, at 600 degrees less than 10 percent for all of them. Filled points of the table of 1923 lie on the curves for 10 and 30 atmospheres and a little above the one for 100 atmospheres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

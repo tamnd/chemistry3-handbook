@@ -1,0 +1,15 @@
+key: contrerasmontoya2021
+type: article
+authors: ["Rafael Contreras-Montoya", "María Arredondo-Amador", "Guillermo Escolano-Casado", "Mari C. Mañas-Torres", "Mercedes González", "Mayte Conejero-Muriel", "Vaibhav Bhatia", "Juan J. Díaz-Mochón", "Olga Martínez-Augustin", "Fermín Sánchez de Medina", "Modesto T. Lopez-Lopez", "Francisco Conejero-Lara", "José A. Gavira", "Luis Álvarez de Cienfuegos"]
+title: "Insulin Crystals Grown in Short-Peptide Supramolecular Hydrogels Show Enhanced Thermal Stability and Slower Release Profile"
+journal: "ACS Applied Materials & Interfaces"
+volume: "13"
+number: "10"
+year: 2021
+pages: "11672-11682"
+doi: 10.1021/acsami.1c00639
+accessed: 2026-12-28
+open: true
+note: "Read in parts on PubMed Central, only for the mass of the insulin molecule as it was weighed, 5808 g/mol. The rest of the paper is not used."
+uses:
+  B3/00: "A second measured mass of human insulin, for the answer to the milestone."
