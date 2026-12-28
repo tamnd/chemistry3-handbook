@@ -70,7 +70,7 @@ Dao động uốn có bậc thấp nhất, nên đường cong của nó đi lê
 *(d)* Trên cái thước này, các thừa số bằng nhau có chiều dài bằng nhau. Quãng từ chlorine đến vạch của ngày ấm dài bằng quãng từ nitơ đến vạch 1252 K. Hãy dời cái vạch đi, và nitơ sẽ đứng ở đúng nơi chlorine đã đứng.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:stp-co-hot
 *(a)* $x = 3{,}084$, $\mathrm{e}^x = 21{,}85$ và $9{,}511\times21{,}85/20{,}85^2 = 0{,}478$. Vậy dao động nhận 0,478 $R$.
@@ -99,7 +99,7 @@ Dao động uốn có bậc thấp nhất, nên đường cong của nó đi lê
 
 *(c)* Phân tử trung bình có $\theta_\mathrm{r}$ nhỏ hơn, theo thừa số 69,94/70,90. Điều này thêm $R\ln(70{,}90/69{,}94) = 0{,}11$. $\theta_\mathrm{v}$ của nó cũng nhỏ hơn, nhưng số phần trăm chỉ bằng một nửa, và điều này thêm 0,03. Khoảng hở còn chừng 0,04.
 
-*(d)* Không. Bảng số đã đi cũng con đường ấy. Muốn có một phép thử, bạn cần các lượng nhiệt: chlorine rắn từ gần không độ trở lên, lúc nóng chảy, chất lỏng, lúc sôi, rồi chất khí.
+*(d)* Không. Bảng số đã đi cũng con đường ấy. Muốn có một phép thử, bạn cần các lượng nhiệt: chlorine rắn từ gần 0 K trở lên, lúc nóng chảy, chất lỏng, lúc sôi, rồi chất khí.
 :::
 
 ::: solution exr:stp-nitrogen-two

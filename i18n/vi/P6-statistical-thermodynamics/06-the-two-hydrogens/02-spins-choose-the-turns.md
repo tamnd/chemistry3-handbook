@@ -23,7 +23,7 @@ Hình vẽ còn một bước thứ hai. Nửa vòng quay tráo hai *chỗ*. Cá
 Chuyển động quay thì làm gì? Ở Q1, bạn đã thấy các hàm của một phân tử quay. Hàm của $J = 0$ như nhau theo mọi hướng. Các hàm của $J = 1$ mang dấu cộng ở một phía và dấu trừ ở phía kia. Quay chúng nửa vòng, thì dấu cộng đứng vào chỗ của dấu trừ. Các hàm của $J = 2$ có cùng một dấu ở hai phía đối nhau, và nửa vòng quay chẳng thay đổi gì (@fig:oph-signs). Cứ thế mà đi tiếp. *$J$ chẵn thì giữ nguyên dấu, $J$ lẻ thì đổi dấu.*
 
 ::: figure fig:oph-signs {fig=p6-06-sign-of-even-and-odd width=1 interactive=sign-of-even-and-odd}
-Mỗi giá trị $J$ = 0, 1 và 2 một hàm, trước và sau nửa vòng quay. Màu xanh với đường liền là dấu cộng, màu đỏ với đường gạch là dấu trừ. Trong hình động, bạn tự tay quay.
+Mỗi giá trị $J$ = 0, 1 và 2 một hàm, trước và sau nửa vòng quay. Màu xanh lam với đường liền là dấu cộng, màu đỏ với đường gạch là dấu trừ. Trong hình động, bạn tự tay quay.
 :::
 
 ## Bốn trạng thái của hai spin {#sec:oph-four-spins}
