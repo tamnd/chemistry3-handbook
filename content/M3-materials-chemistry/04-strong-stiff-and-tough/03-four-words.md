@@ -23,7 +23,7 @@ A bar has the cross section $A$ and the length $L$. The force $F$ pulls it longe
 
 *The work of the step* is $F\,\mathrm{d}L$.
 
-*Divide by the volume* $AL$ of the bar, for we want a number of the material:
+*Divide by the volume* $AL$ of the bar, for we want a number that belongs to the material:
 $$ \frac{F\,\mathrm{d}L}{A\,L} = \frac{F}{A}\cdot\frac{\mathrm{d}L}{L} = \sigma\,\mathrm{d}\varepsilon . $$
 
 This is a thin strip below the curve, as high as the stress and as wide as the step of the strain. *Add up all strips.* The work in each cubic metre is

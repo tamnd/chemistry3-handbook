@@ -12,7 +12,7 @@ At the start of the chapter you guessed which strip gives way first. Now one str
 The narrow strip and the wide one. In each of them both shapes take away the same width of paper.
 :::
 
-::: lab lab:tou-cut-or-hole (Where does the strip tear?) {kind=home kit=kitchen adult=true materials="paper 3 pieces, scissors 1 piece"}
+::: lab lab:tou-cut-or-hole (Where does the strip tear?) {kind=home kit=kitchen,models adult=true materials="paper 3 pieces, scissors 1 piece"}
 
 An adult and you, about 40 minutes. The adult gets the strips ready before the lab, and you pull.
 
@@ -25,7 +25,8 @@ Read this first. The lab uses only paper. The dangers are a cut from the scissor
 - **Scissors:** they have blunt ends, and they lie closed on the table when nobody cuts.
 - **Round pieces:** the adult empties the punch into the bin and sweeps up the small round pieces at once. They can choke a small child.
 - **Pulling:** you sit at a table, with free room on both sides. Pull slowly with your fingers, never with a weight, a hook or your foot. When the strip gives way, your hands move apart quickly.
-- **After the lab:** all paper goes into the paper recycling, and you wash your hands.
+- **Eyes:** safety glasses are not needed, for only thin paper is torn, and nothing flies.
+- **Throw away:** all paper goes into the waste bin or the paper recycling. Then you wash your hands.
 - **If something goes wrong:** when somebody chokes or cannot breathe, call the emergency number at once. Write it here before you start: ______. For a piece in a nose or an ear, call a doctor: ______.
 
 :::
@@ -133,10 +134,10 @@ You need paper with powers of ten on both axes, or a calculator with a log butto
 | 33.5 | 686 | 4.2 | 3,434 |
 | 29.2 | 612 | 3.3 | 3,385 |
 
-1. **Draw** all twenty points.
-2. **Lay a ruler** through them, once with the rod of 1016 µm and once without it. How many powers does the strength climb while the width falls by one power?
-3. **Turn five strengths into cracks,** with $a = (K_\mathrm{Ic}/\sigma)^2/\pi$ and $\qty{0.75}{MPa.m^{1/2}}$. Take the widths 1016, 107, 24.1, 9.7 and 3.3 µm.
-4. **Divide** each crack by the width of its thread. Is it always the same share?
+1. *Draw* all twenty points.
+2. *Lay a ruler* through them, once with the rod of 1016 µm and once without it. How many powers does the strength climb while the width falls by one power?
+3. *Turn five strengths into cracks,* with $a = (K_\mathrm{Ic}/\sigma)^2/\pi$ and $\qty{0.75}{MPa.m^{1/2}}$. Take the widths 1016, 107, 24.1, 9.7 and 3.3 µm.
+4. *Divide* each crack by the width of its thread. Is it always the same share?
 
 :::
 

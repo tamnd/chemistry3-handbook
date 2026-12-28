@@ -41,7 +41,7 @@ It balances, to the last newton. Nothing is lost at a hole. It is only paid by t
 Press the round hole flat, until it is a slit across the pull. The lines have to turn round a sharp end, and in @fig:tou-lines-of-force they crowd there even more. The rule is named after Inglis [@wikipediastressconcentration2026]. It needs two lengths: the half length $a$ of the slit, and the radius $r$ at its end.
 
 ::: definition def:tou-stress-concentration (Stress concentration) {lean="none: a definition, with a stated result of elasticity"}
-The **stress concentration** at a hole is the largest stress at its edge, divided by the stress far away. For a slit across the pull, with the half length $a$ and the radius $r$ at its end,
+The **concentration of stress** at a hole is the largest stress at its edge, divided by the stress far away. For a slit across the pull, with the half length $a$ and the radius $r$ at its end,
 $$ \frac{\sigma_\text{edge}}{\sigma} = 1 + 2\sqrt{\frac{a}{r}} . $$ {#eq:tou-inglis}
 :::
 
@@ -86,6 +86,6 @@ For check question 1. In each plate one of the two places tears first. The plate
 
 ::: check chk:tou-where-the-stress-crowds
 1. In each plate of @fig:tou-check-where-it-tears, does it begin to tear at 1 or at 2? Give your reason in one sentence each.
-2. A round hole of 5 mm is drilled larger, to 10 mm, in a very wide plate. What happens to the largest stress? And in a narrow strip?
+2. A round hole of 5 mm is drilled larger, to 10 mm, in a plate of one metre width. What happens to the largest stress? And in a narrow strip?
 3. A slit is 8 mm long and has ends with a radius of 0.5 mm. What is its factor? By how much does it go down when the ends are drilled out to a radius of 2 mm and the length grows to 11 mm?
 :::
