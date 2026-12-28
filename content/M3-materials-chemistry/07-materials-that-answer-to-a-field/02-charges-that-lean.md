@@ -8,7 +8,7 @@ Two flat plates of metal stand close together, and a battery is joined to them. 
 
 The number that tells how much more charge the plates take is the **relative permittivity** $\varepsilon_\mathrm{r}$. For a layer that fills the whole space between the plates
 $$ C = \frac{\varepsilon_0 \varepsilon_\mathrm{r} A}{d} . $$ {#eq:fie-capacitor}
-Empty space has $\varepsilon_\mathrm{r} = 1$, and air is so near to it that only the fourth figure differs. Polyethylene, the plastic of thin bags, has 2.25 [@wikipediapermittivity2026]. With plates of 1 cm², a sheet of 0.1 mm and a battery of 9 V there are 80 pC on each plate in air, and 179 pC with the plastic between them.
+Empty space has $\varepsilon_\mathrm{r} = 1$, and air has 1.0006. Polyethylene, the plastic of thin bags, has 2.25 [@wikipediapermittivity2026]. With plates of 1 cm², a sheet of 0.1 mm and a battery of 9 V there are 80 pC on each plate in air, and 179 pC with the plastic between them.
 
 ::: definition def:fie-dielectric (Dielectric) {lean="none: a word for a job"}
 A **dielectric** is a solid, liquid or gas that carries no current and is used for what it does in an electric field.
@@ -41,7 +41,7 @@ Left, two plates in air. Right, the same plates at the same voltage with a diele
 :::
 
 ::: definition def:fie-polarization (Polarization) {lean="none: a definition of a measured quantity"}
-The **polarization** $P$ of a solid is its electric moment for each unit of volume. Its unit is C m/m³, which is C/m². It is also the charge on each square metre of a face that stands across the leaning.
+The **electric polarization** $P$ of a solid, for short its polarization, is its electric moment for each unit of volume. Its unit is C m/m³, which is C/m². It is also the charge on each square metre of a face that stands across the leaning.
 :::
 
 ::: derivation der:fie-permittivity (From leaning to the permittivity) {lean="none: two charges on a face are added"}
@@ -57,7 +57,7 @@ $$ \varepsilon_\mathrm{r} = 1 + \frac{P}{\varepsilon_0 \mathcal{E}} . $$ {#eq:fi
 *Where it stops.* The solid has to lean in step with the field: twice the field, twice the lean. In @sec:fie-two-bottoms you meet solids that do not.
 :::
 
-*A test with water.* Its number is 80 at 20 °C [@wikipediapermittivity2026]. In a field of 1 MV/m the polarization is $79 \times 8.85 \times 10^{-12} \times 10^6 = 7 \times 10^{-4}$ C/m². If *all* molecules pointed one way, their moments of 1.855 D [@wikipediawaterproperties2026] would make 0.21 C/m². So the field wins only a third of one percent. The rest goes on tumbling in the warmth. And warmer water leans less: 88 at 0 °C, and 56 at 100 °C.
+*A test with water.* Its number is 80 at 20 °C [@wikipediapermittivity2026]. In a field of 1 MV/m the polarization is $79 \times 8.85 \times 10^{-12} \times 10^6 = 7 \times 10^{-4}$ C/m². If *all* molecules pointed one way, their moments of 1.855 D [@cccbdb2022] would make 0.21 C/m². So the field wins only a third of one percent. The rest goes on tumbling in the warmth. And warmer water leans less: 88 at 0 °C, and 56 at 100 °C.
 
 ## Up the ladder {#sec:fie-ladder}
 
@@ -67,7 +67,7 @@ Relative permittivities in slow fields, near room temperature [@wikipediapermitt
 
 Read @fig:fie-ladder from the left. The plastics made of carbon and hydrogen stand between 2 and 3. They have only electrons that lean, and electrons in short bonds are held tightly. Glass, silicon nitride and sapphire follow, from 4 to 11: here ions join in. Silicon with 11.7 is an exception to that story. It has no ions. Its electrons are held more loosely, and you know that from its small band gap.
 
-Far to the right stand water, titanium dioxide and strontium titanate, and then barium titanate with some thousands. How can a solid lean a thousand times more than plastic? Its ions sit in a cell that hardly holds them. One of them has nearly as much liking for a place beside the middle as for the middle. This is a story of its own, and @sec:fie-shifted tells it.
+Far to the right stand water, titanium dioxide and strontium titanate, and then barium titanate with some thousands. How can a solid lean a thousand times more than plastic? Its ions sit in a cell that hardly holds them. For one of them a place beside the middle costs hardly more energy than the middle. This is a story of its own, and @sec:fie-shifted tells it.
 
 ::: example ex:fie-tiny-capacitor (A capacitor smaller than a grain of rice)
 *The question.* A chip is built of 100 layers. Each has an area of 0.5 mm² and is 1 µm thick, with thin metal between the layers, joined to the left end and to the right end by turns. How much does it hold with polyethylene, and how much with a ceramic of $\varepsilon_\mathrm{r} = 3000$? The sizes are chosen by us.
@@ -78,14 +78,14 @@ Far to the right stand water, titanium dioxide and strontium titanate, and then 
 
 *With the ceramic.* $3000/2.25 = 1333$ times more: 1.3 µF.
 
-*Look back.* With air in place of the ceramic you would need two plates of 0.15 m², as large as an open book, held one thousandth of a millimetre apart. Real chips do still more with less. About $10^{12}$ ceramic capacitors are made in a year, some with 500 layers and more, and since about 2010 with layers of half a micrometre [@wikipediaceramiccapacitor2026].
+*Look back.* With air in place of the ceramic you would need two plates of 0.15 m², as large as an open book, held one thousandth of a millimetre apart. Real chips do still more with less. About $10^{12}$ ceramic capacitors are made in a year, and since about 2010 some have layers of only half a micrometre [@wikipediaceramiccapacitor2026].
 :::
 
 ## Who can keep up? {#sec:fie-keep-up}
 
 Turn the field round, and all that leans must lean the other way. Turn it round a billion times in a second. Who can still follow?
 
-A molecule of water has to push its neighbours aside when it turns. At some ten billion changes in a second, $10^{10}$ Hz, it comes too late. Ions are quicker. They follow up to the infrared, near $10^{13}$ Hz, and then stop too. The electrons keep up through all visible light, to about $10^{15}$ Hz [@wikipediadielectricmaterial2026]. So for light water has a number of 1.77 and not 80 [@wikipediapermittivity2026].
+A molecule of water has to push its neighbours aside when it turns. At some ten billion changes in a second, $10^{10}$ Hz, it comes too late. Ions are quicker. They follow up to the infrared, near $10^{13}$ Hz, and then stop too. The electrons keep up through all visible light, to about $10^{15}$ Hz [@wikipediadielectricmaterial2026]. So for light water has the number 1.77 and not 80 [@wikipediapermittivity2026].
 
 ::: figure fig:fie-fast-field {fig=m3-07-fast-field-slow-ions width=0.9}
 A sketch of the permittivity against the frequency of the field. At each step down one kind of leaning has dropped out. Heights and places are drawn by hand and belong to no real solid.
@@ -96,7 +96,7 @@ Take the square root of 1.77. It is 1.33, and this is the refractive index of wa
 *What does this mean for a choice?* The number in a table belongs to a frequency. A solid that is good for the slow job beside a battery can be poor in a radio that works a billion times faster.
 
 ::: figure fig:fie-check-leans {fig=m3-07-check-who-leans width=1}
-For the check questions. Four solids and three ways to lean. The fields of the table are for you.
+For the check questions. Four substances and three ways to lean. The fields of the table are for you.
 :::
 
 ::: check chk:fie-charges-that-lean

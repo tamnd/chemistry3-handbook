@@ -36,13 +36,13 @@ Energy against the place of the titanium ion, from the model with two terms in @
 
 Up and down are equally good for titanium. So its energy has two valleys, with a hill in the middle where the ion would sit in a perfect cube (@der:pvk-two-bottoms). A field tips the whole picture. One valley gets deeper, the other one shallower. When the field is strong enough, the shallow one is gone, and the ion rolls to the other side. This is a switch.
 
-But now compute the push. In a field of 1 MV/m, one cell with its moment of about $1.7 \times 10^{-29}$ C m gains $1.7 \times 10^{-23}$ J when it points along the field. The warmth of a room brings $kT = 4.1 \times 10^{-21}$ J to each place, about 250 times as much. A cell on its own would flicker up and down and would not care about our field at all. *So how can a crystal keep a direction for years?*
+But now compute the push. In a field of 1 MV/m, one cell with its moment of about $1.7 \times 10^{-29}$ C m gains $1.7 \times 10^{-23}$ J when it points along the field. The warmth of a room brings $k_\mathrm{B}T = 4.1 \times 10^{-21}$ J to each place, about 250 times as much. A cell on its own would flicker up and down and would not care about our field at all. *So how can a crystal keep a direction for years?*
 
-Because no cell is on its own. The plus end of one cell pulls the minus end of the next. Where one titanium goes, its neighbours like to go too. A field does not talk to one cell. It talks to thousands that hold each other, and for them together it is strong. You can play this with paper in @lab:fie-ions-that-choose: each square listens to its neighbours, and blocks of one direction grow from a random start.
+Because no cell is on its own. The plus end of one cell pulls the minus end of the next. Where one titanium ion sits high, it costs its neighbours less energy to sit high too. A field does not talk to one cell. It talks to thousands that hold each other, and for them together it is strong. You can play this with paper in @lab:fie-ions-that-choose: each square listens to its neighbours, and blocks of one direction grow from a random start.
 
 ## Blocks {#sec:fie-blocks}
 
-Take a fresh crystal of barium titanate from the oven and let it cool. Its cells choose, and in one place they choose up, in another place down or to the side. A region in which all of them point one way is called a [[ferroic-domain|domain]]. Chapter 8 tells more about domains, with magnets.
+A crystal of barium titanate comes from the oven and gets cool. Its cells choose, and in one place they choose up, in another place down or to the side. A region in which all of them point one way is called a [[ferroic-domain|domain]]. Chapter 8 tells more about domains, with magnets.
 
 ::: figure fig:fie-blocks {fig=m3-07-blocks-of-one-direction width=1}
 Domains in a drawn crystal: fresh from the oven, in a strong field, and after the field is gone.
@@ -66,7 +66,7 @@ Raise the field, lower it, turn it round, and draw the polarization each time. Y
 
 The area inside the loop is lost as heat in each round.
 
-*Which loop is a good loop?* It depends on the job. A memory needs a large rest at zero field, so that one can tell up from down, and a coercive field that no small disturbance can reach. Such memories exist. They write in less than 150 billionths of a second, and they keep what was written for more than ten years at 85 °C without any battery [@wikipediaferam2026]. But they are read by writing: one pushes the cell up and looks whether a pulse of charge comes. After that the old answer has to be written back. A capacitor wants nearly the opposite, a loop as thin as a line. It should give back what it took, and not heat up.
+*Which loop is a good loop?* It depends on the job. A memory needs a large rest at zero field, so that one can tell up from down, and a coercive field that no small disturbance can reach. Such memories exist. They can be written ten billion times and more, and they keep what was written for more than ten years at 85 °C without any battery [@wikipediaferam2026]. But they are read by writing: one pushes the cell up and looks whether a pulse of charge comes. After that the old answer has to be written back. A capacitor needs nearly the opposite, a loop as thin as a line. It should give back what it took, and not heat up.
 
 ## Too warm to choose {#sec:fie-too-warm}
 

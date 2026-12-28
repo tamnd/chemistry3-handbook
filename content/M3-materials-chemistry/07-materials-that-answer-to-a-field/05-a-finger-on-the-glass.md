@@ -2,7 +2,7 @@
 title: A finger on the glass
 ---
 
-Nothing moves when you draw on a phone. The glass does not give way, no switch closes, and warmth is not asked for. Yet the line follows your finger. What does the glass feel?
+Nothing moves when you draw on a phone. The glass does not give way, no switch closes, and no part of it asks for warmth. Yet the line follows your finger. What does the glass feel?
 
 ## You are the other plate {#sec:fie-other-plate}
 
@@ -12,7 +12,7 @@ A cut through the glass of a screen. Two stripes lie below it, and field lines g
 
 Under the glass lies a grid of thin stripes, rows and columns, of a solid that conducts and lets light through [@wikipediatouchscreen2026]. Where a row crosses a column, the two make a small capacitor. A screen with 12 rows and 16 columns has 192 of them [@wikipediacapacitivesensing2026]. Some of the field between row and column takes the long way: up through the glass, out into the air and back.
 
-Now a finger comes. There is much salt water in you, and salt water conducts. So a part of the field that wanted to come back ends on your skin. It is lost for the other stripe. The capacitance between row and column gets smaller, and a chip that asks all the crossings, one after the other, sees where.
+Now a finger comes. There is much salt water in you, and salt water conducts. So a part of the field that would have come back ends on your skin. It is lost for the other stripe. The capacitance between row and column gets smaller, and a chip that asks all the crossings, one after the other, sees where.
 
 One question stays. A capacitor needs a way back for its charge, and you do not hold the other wire. How can you be a plate?
 

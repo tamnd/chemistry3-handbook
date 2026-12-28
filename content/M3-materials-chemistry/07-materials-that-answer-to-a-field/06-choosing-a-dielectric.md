@@ -47,7 +47,7 @@ That leads to the last question of this chapter. How large may the field be?
 ## The field that breaks {#sec:fie-breaks}
 
 ::: definition def:fie-breakdown (Dielectric breakdown) {lean="none: a definition"}
-**Dielectric breakdown** is what happens when the field in an insulator gets so large that it begins to conduct, all at once and along a narrow path. The field at which it happens is the **dielectric strength**, in megavolts per metre.
+**Dielectric breakdown** is what happens when the field in an insulator gets so large that it begins to conduct, all at once and along a narrow path. The field at which it happens is the *dielectric strength*, in megavolts per metre.
 :::
 
 ::: figure fig:fie-field-breaks {fig=m3-07-field-that-breaks width=1}
@@ -58,7 +58,7 @@ In every solid there are a few loose electrons. In a small field they bump along
 
 A chain breaks at its weakest link (you met this in Chapter 4 with cracks). A layer breaks at its worst spot. So a thin film has a much larger strength than a thick block of the same solid, for it has less room for bad spots. A film of silica of about a thousandth of a millimetre stands about 500 MV/m, and air only 3 MV/m [@wikipediadielectric2026].
 
-| Solid | $\varepsilon_\mathrm{r}$ | Largest field, MV/m | Energy, kJ in 1 dm³ |
+| Solid | $\varepsilon_\mathrm{r}$ | Largest field, MV/m | Energy, J in 1 dm³ |
 | :-------------------- | --: | --: | --: |
 | air | 1 | 3 | 0.04 |
 | polyethylene, thick piece | 2.25 | 19 | 3.6 |
@@ -71,9 +71,9 @@ A chain breaks at its weakest link (you met this in Chapter 4 with cracks). A la
 
 The first and the last line differ by a factor of a hundred thousand. Nearly all of this comes from the field.
 
-*And barium titanate?* The page on ceramic capacitors has layers of about half a thousandth of a millimetre at 35 MV/m [@wikipediaceramiccapacitor2026]. With a permittivity that stayed at 3000, one would compute 16 000 kJ in 1 dm³. But you saw above that it cannot stay. When all cells point one way, no more than about $\tfrac12 \times 0.26 \times 35 \times 10^{6} = 4.6 \times 10^6$ J can have gone into one cubic metre by leaning, or 4600 kJ in 1 dm³. The true number lies below that. A formula was right, a number in it was right, and the product is nonsense, because the number was measured in another place.
+*And barium titanate?* The page on ceramic capacitors has layers of about half a thousandth of a millimetre at 35 MV/m [@wikipediaceramiccapacitor2026]. With a permittivity that stayed at 3000, one would compute 16 000 J in 1 dm³. But you saw above that it cannot stay. When all cells point one way, no more than about $\tfrac12 \times 0.26 \times 35 \times 10^{6} = 4.6 \times 10^6$ J can have gone into one cubic metre by leaning, or 4600 J in 1 dm³. The true number lies below that. A formula was right, a number in it was right, and the product is nonsense, because the number was measured in another place.
 
-So where are the capacitors that replace a battery? The table is about the solid at its last moment. A part for sale works far below it, for years, and has to carry its metal and its case. What a capacitor does better than a battery is something else: it gives all that it has in a moment (@sec:pwr-energy-and-power). That is useful, and it is a danger. The capacitors in a device can still be full after the plug is out. Nobody opens a device to look at them.
+So where are the capacitors that replace a battery? Look at the unit. The best line of the table is 4.3 kJ for one litre of solid, at its last moment. A lithium cell in a shop gives 540 kJ for each *kilogram* (@sec:pwr-energy-and-power). A litre of silica weighs 2.2 kg, so by mass the cell holds more than two hundred times as much. And a part for sale works far below the field that breaks it, for years, and has to carry its metal and its case. What a capacitor does better than a battery is something else: it gives all that it has in a moment. That is useful, and it is a danger. The capacitors in a device can still be full after the plug is out. Nobody opens a device to look at them.
 
 ## Four questions {#sec:fie-four-questions}
 

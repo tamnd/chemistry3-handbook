@@ -12,7 +12,7 @@ Why some crystals do this and others cannot was a question of symmetry (@sec:fbd
 Three minus charges round a plus charge, at rest and under a push from above. At rest the plus sits in the middle of the three. Under the push it does not. Drawn, and far too large.
 :::
 
-Here we want to know something else: how much, and for which job. The measure is one number, $d_{33}$. The two small threes say that push and charge both go along the same special direction of the solid. Press with one newton, and $d_{33}$ is the charge that comes to the plates. Quartz gives 2.31 pC, and one sort of the ceramic PZT gives 466 pC [@aktas2021].
+Here we want to know something else: how much, and for which job. The measure is one number, $d_{33}$. The two small threes say that push and charge both go along the same special direction of the solid. Press with one newton, and $d_{33}$ is the charge that comes to the plates. Quartz gives 2.31 pC, and one sort of the ceramic PZT gives 466 pC [@aktas2021]. (In quartz the special direction has another number in the tables, and there the 2.31 is called $d_{11}$. We keep one sign.) PZT is a mixed oxide of lead, zirconium and titanium with the structure of a perovskite.
 
 Now the other way. The Curies found the charge from a push in 1880. They did not think of the reverse. Gabriel Lippmann deduced it a year later from the laws of energy, and the Curies saw it at once in their crystals [@wikipediapiezoelectricity2026]. A field $\mathcal{E}$ along the special direction makes the solid longer or shorter by the strain
 $$ \varepsilon = d_{33}\, \mathcal{E} , $$ {#eq:fie-strain}
@@ -41,12 +41,12 @@ Why does the height not matter in @fig:fie-longer? A block that is twice as high
 A loudspeaker has to push air, and half a micrometre is not much of a push. How does the watch do it?
 
 ::: figure fig:fie-speaker {fig=m3-07-a-speaker-that-bends width=1}
-Two layers that are glued together. One wants to get longer in the field, the other does not. The pair has only one way out: it bends. Change the direction of the field, and it bends the other way.
+Two layers that are glued together. One gets longer in the field, the other does not. Glued together they can do only one thing: bend. Change the direction of the field, and it bends the other way.
 :::
 
 The white disc is glued to a disc of metal. In a field the ceramic gets a little wider or narrower, and the metal does not. So the pair must bend, like a strip of two metals that turns with the heat in an old thermostat. A small difference in length becomes a large movement in the middle.
 
-*How large?* Let two layers of 0.1 mm lie on each other, and let one of them want to be longer by one part in 10 000 (chosen). The growth of a strip of 20 mm is then 2 µm. Now bend it. The two middle planes of the layers are 0.1 mm apart, and their lengths differ by $10^{-4}$. If each layer kept the length that it wants, they would lie on circles with a radius of $0.1\ \mathrm{mm}/10^{-4} = 1$ m. The middle of the strip would stand up by $L^2/8R = 50$ µm. In truth each layer holds the other one back a little. The full sum, which we do not show, gives three quarters of it, 38 µm. This is almost twenty times the growth.
+*How large?* Let two layers of 0.1 mm lie on each other, and let one of them grow by one part in 10 000 (chosen). The growth of a strip of 20 mm is then 2 µm. Now bend it. The two middle planes of the layers are 0.1 mm apart, and their lengths differ by $10^{-4}$. If each layer kept its own length, they would lie on circles with a radius of $0.1\ \mathrm{mm}/10^{-4} = 1$ m. The middle of the strip would stand up by $L^2/8R = 50$ µm. In truth each layer holds the other one back a little. The full sum, which we do not show, gives three quarters of it, 38 µm. This is almost twenty times the growth.
 
 What the disc gains in way it loses in force. That suits a beep. A disc of this kind works best between about 1 and 5 kHz, and that is why the watch, the oven and the signal at a crossing sound so much alike [@wikipediapiezospeaker2026]. For the deep notes of a cello it is the wrong material, or better, the wrong shape.
 

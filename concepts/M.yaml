@@ -853,19 +853,19 @@
     vi: chất điện môi
   forms:
     en: [dielectrics]
-  home: M3/07-materials-that-answer-to-a-field
+  home: M3/07-materials-that-answer-to-a-field/02-charges-that-lean
   prerequisites: [band-gap]
 - id: electric-polarization
   term:
     en: electric polarization
     vi: độ phân cực điện
-  home: M3/07-materials-that-answer-to-a-field
+  home: M3/07-materials-that-answer-to-a-field/02-charges-that-lean
   prerequisites: [dielectric, polarizability]
 - id: dielectric-breakdown
   term:
     en: dielectric breakdown
     vi: sự đánh thủng điện môi
-  home: M3/07-materials-that-answer-to-a-field
+  home: M3/07-materials-that-answer-to-a-field/06-choosing-a-dielectric
   prerequisites: [dielectric]
 - id: ferromagnetism
   term:
