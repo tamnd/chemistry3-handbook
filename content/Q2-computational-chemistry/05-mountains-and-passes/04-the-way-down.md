@@ -112,7 +112,7 @@ The steepest way is a line on a map. Is it the way that a molecule takes? Let a 
 Two balls start on the high pass with a gentle push, one to each side. The thin black line is the steepest way. The balls have mass 1 and no friction. Computed for the test surface.
 :::
 
-At first it follows the line. Then the line turns, and the ball does not. It has gained speed, and speed goes straight on. To the left it swings from one wall of the valley to the other and gets as far as 0.55 from the line. To the right it is stranger still. It runs through the middle valley without a stop, over the low pass and down into the right valley. The gate at the low pass is 31.6 units lower than its start, so nothing holds it back.
+At first it follows the line. Then the line turns, and the ball does not. It has gained speed, and speed goes straight on. To the left it swings from one wall of the valley to the other and gets as far as 0.55 from the line. To the right it is stranger still. It runs through the middle valley without a stop, past the low pass and down into the right valley. The gate at the low pass is 31.6 units lower than its start, so nothing holds it back.
 
 The steepest way is the path of a ball in thick honey. It stops at each moment and starts again. A real molecule has no honey around it, and in a gas nobody takes its energy away for a long time. For many reactions the difference is harmless, because each valley is deep and its walls send the molecule back often enough. When it is not harmless, you need the picture of Volume O3: balls that run over a land (@def:dyn-trajectory), and a valley that behaves as if it had not been there (@sec:dyn-twins).
 

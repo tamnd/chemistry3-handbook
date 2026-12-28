@@ -36,8 +36,8 @@ Count the curvatures below zero. The numbers belong to the test surface of Chapt
 *First guess.* Both numbers $b_{xx}$ and $b_{yy}$ are below zero, so the land falls to the left and to the right, and it falls up and down on the map as well. This looks like a peak. Wait with your answer.
 
 *The main directions.* The mixed number 612.6 is large. For a table of two rows, the two curvatures along the main directions are (@def:eig-value)
-$$ b = \frac{b_{xx} + b_{yy}}{2} \pm \sqrt{\Big(\frac{b_{xx} - b_{yy}}{2}\Big)^2 + b_{xy}^2} = -130.3 \pm \sqrt{99.0^2 + 612.6^2} = -130.3 \pm 620.5. $$
-So $b_1 = -750.8$ and $b_2 = 490.2$. One is below zero and one is above. It is a pass.
+$$ b = \frac{b_{xx} + b_{yy}}{2} \pm \sqrt{\Big(\frac{b_{xx} - b_{yy}}{2}\Big)^2 + b_{xy}^2} = -130.3 \pm \sqrt{99.0^2 + 612.6^2} = -130.3 \pm 620.55. $$
+So $b_1 = -750.9$ and $b_2 = 490.2$. One is below zero and one is above. It is a pass.
 
 *Compare.* The land falls to four sides of the map and still has a wall. The wall stands aslant. It goes from the lower left to the upper right, and there the ground rises with 490. Looking along the axes of the map is not enough.
 :::
