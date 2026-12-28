@@ -343,13 +343,13 @@
     vi: mức lí thuyết
   forms:
     en: [levels of theory]
-  home: Q2/02-the-map-of-methods
+  home: Q2/02-the-map-of-methods/01-two-ways-to-cut-corners
   prerequisites: [hartree-fock-method, basis-set, correlation-energy]
 - id: cost-scaling
   term:
     en: cost scaling
     vi: độ tăng chi phí tính
-  home: Q2/02-the-map-of-methods
+  home: Q2/02-the-map-of-methods/05-the-price-list
   prerequisites: [level-of-theory]
 - id: density-functional
   term:
@@ -357,7 +357,7 @@
     vi: phiếm hàm mật độ
   forms:
     en: [density functionals]
-  home: Q2/02-the-map-of-methods
+  home: Q2/02-the-map-of-methods/04-the-density-road
   prerequisites: [electron-density, level-of-theory]
 - id: semiempirical-method
   term:
@@ -365,7 +365,7 @@
     vi: phương pháp bán thực nghiệm
   forms:
     en: [semiempirical methods]
-  home: Q2/02-the-map-of-methods
+  home: Q2/02-the-map-of-methods/02-the-family-of-one-determinant
   prerequisites: [hartree-fock-method, level-of-theory]
 - id: polarization-function
   term:

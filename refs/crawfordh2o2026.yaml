@@ -1,0 +1,12 @@
+key: crawfordh2o2026
+type: web
+authors: [Crawford Group]
+title: "Programming Projects, Project 3: The Hartree-Fock self-consistent field procedure, output for water with the set STO-3G"
+publisher: Crawford Group, Virginia Tech
+year: 2026
+url: https://github.com/CrawfordGroup/ProgrammingProjects/blob/master/Project%2303/output/h2o/STO-3G/output.txt
+accessed: 2026-12-28
+open: true
+note: "A teaching project in C++ with test outputs. The last line of the rounds gives the total energy -74.942079928192 hartree for a water molecule of a given shape. The page gives no licence, so only single numbers are cited."
+uses:
+  Q2/02: "The energy of water in STO-3G from a second program."

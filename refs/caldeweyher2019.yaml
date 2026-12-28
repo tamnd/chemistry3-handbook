@@ -1,0 +1,14 @@
+key: caldeweyher2019
+type: article
+authors: [Eike Caldeweyher, Sebastian Ehlert, Andreas Hansen, Hagen Neugebauer, Sebastian Spicher, Christoph Bannwarth, Stefan Grimme]
+title: "A generally applicable atomic-charge dependent London dispersion correction"
+journal: Journal of Chemical Physics
+volume: 150
+number: "15"
+pages: "154122"
+year: 2019
+doi: 10.1063/1.5090222
+open: false
+note: "Only the abstract was read."
+uses:
+  Q2/02: "The constants of D4 depend on the charge, and their mean error is 3.8 percent."

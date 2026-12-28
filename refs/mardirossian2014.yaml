@@ -1,0 +1,14 @@
+key: mardirossian2014
+type: article
+authors: [Narbe Mardirossian, Martin Head-Gordon]
+title: "ωB97X-V: A 10-parameter, range-separated hybrid, generalized gradient approximation density functional with nonlocal correlation, designed by a survival-of-the-fittest strategy"
+journal: Physical Chemistry Chemical Physics
+volume: 16
+number: "21"
+pages: "9904"
+year: 2014
+doi: 10.1039/c3cp54374a
+open: false
+note: "Only the abstract was read."
+uses:
+  Q2/02: "The ten constants of the functional."
