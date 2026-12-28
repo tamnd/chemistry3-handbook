@@ -12,7 +12,7 @@ from chb.figlib import figure
      alt="Four rows with a picture on the left and a law on the right. Two balls that fall unequally far: the speed goes with d squared. Two tangled paths: the diffusion goes with one over d. Two crowds of unequal height: the length goes with one over d cubed. Two grains with rays, one of them with many: the light goes with d to the sixth power.")
 def summary_small(c):
     page(c, 5.3, 3.6)
-    rng = random.Random(5)
+    rng = random.Random(2)
     for k, (n, f, w) in enumerate((("fall", "$u \\propto d^{\\,2}$", "twice as large: 4 times as fast"), ("dance", "$D \\propto 1/d$", "twice as large: half of it"), ("height", "$l_\\mathrm{g} \\propto 1/d^{\\,3}$", "twice as large: an eighth"), ("light", "$I \\propto d^{\\,6}$", "twice as large: 64 times"))):
         y = 6.95 - 2.25 * k
         if k:
