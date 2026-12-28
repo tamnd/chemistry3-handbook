@@ -199,7 +199,7 @@ The factor is 1.53, and the power is 0.61. For ten times the size it is 0.63. Un
 
 *Money:* with size $s$ the cost is $0.9\,s^{2/3} + 0.1$, in units of the first plant. For $s = 2$ it is $0.9\times1.587 + 0.1 = 1.529$. The power is $\ln 1.529/\ln 2 = 0.61$.
 
-*Curve:* for $s = 10$ the cost is $0.9\times4.642 + 0.1 = 4.278$, and the power is $\ln 4.278/\ln 10 = 0.63$. So this plant has no fixed power at all. The power creeps upward to $2/3$ when the fixed part stops to count. A rule with one power is a line drawn through a bend.
+*Curve:* for $s = 10$ the cost is $0.9\times4.6416 + 0.1 = 4.277$, and the power is $\ln 4.277/\ln 10 = 0.63$. So this plant has no fixed power at all. The power creeps upward to $2/3$ when the fixed part stops to count. A rule with one power is a line drawn through a bend.
 
 *Limit:* the wall gets thicker in step with $d$. Then the steel grows as $d^2\times d = d^3$, just as the volume. The power is 1, and the large tank saves no steel. It still saves pipes, valves and control. This is why the walls of a plant without pressure win more from size than those of a plant with pressure.
 
@@ -265,17 +265,17 @@ For a rule by any property $w$, a tonne of A gets $131\,w_{\text{A}}/(w_{\text{A
 :::
 
 ::: answer exr:fed-no-right-price
-(a) 80.9 for each. (b) 87.3 and 70.6. (c) 100 and 50. (d) The question has no answer without a rule.
+(a) 80.9 for each. (b) 87.2 and 70.6. (c) 100 and 50. (d) The question has no answer without a rule.
 :::
 
 ::: solution exr:fed-no-right-price
 *(a)* $131/1.62 = 80.9$ for a tonne of either.
 
-*(b)* The carbon is $0.766 + 0.62\times0.620 = 1.150$ t. Each tonne of carbon costs $131/1.150 = 113.9$. Phenol: $113.9\times0.766 = 87.3$. Propanone: $113.9\times0.620 = 70.6$.
+*(b)* The carbon is $0.766 + 0.62\times0.620 = 1.150$ t. Each tonne of carbon costs $131/1.150 = 113.9$. Phenol: $113.9\times0.766 = 87.2$. Propanone: $113.9\times0.620 = 70.6$.
 
 *(c)* The market pays $100 + 0.62\times50 = 131$ for the run. So phenol gets 100 and propanone 50.
 
-*(d)* $80.9 + 0.62\times80.9 = 131$, $87.3 + 0.62\times70.6 = 131$ and $100 + 31 = 131$. In general a rule gives a tonne of A the cost $c\,w_{\text{A}}$ and a tonne of B the cost $c\,w_{\text{B}}$, and $c$ is chosen as $131/(w_{\text{A}} + 0.62\,w_{\text{B}})$. Then $c\,w_{\text{A}} + 0.62\,c\,w_{\text{B}} = 131$, whatever $w$ is. So each rule picks a point on the line, and the plant says nothing about which point is the right one. "What does the *run* cost" has an answer. "What does phenol cost" has one only together with a rule.
+*(d)* $80.9 + 0.62\times80.9 = 131$, $87.2 + 0.62\times70.6 = 131$ and $100 + 31 = 131$. In general a rule gives a tonne of A the cost $c\,w_{\text{A}}$ and a tonne of B the cost $c\,w_{\text{B}}$, and $c$ is chosen as $131/(w_{\text{A}} + 0.62\,w_{\text{B}})$. Then $c\,w_{\text{A}} + 0.62\,c\,w_{\text{B}} = 131$, whatever $w$ is. So each rule picks a point on the line, and the plant says nothing about which point is the right one. "What does the *run* cost" has an answer. "What does phenol cost" has one only together with a rule.
 
 *(e)* By mass, by carbon and by money the same plant gives three different numbers for the same product. A label without its rule can be made to look better by choosing the rule. With the rule beside it, two labels can be compared.
 :::

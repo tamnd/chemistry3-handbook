@@ -44,7 +44,7 @@ chbFigure("rfm-steam-helps", (function () {
       return { share: 100 * g[0], hydrogen: 3 * g[0] + g[1], monoxide: 100 * (g[0] - g[1]), say: v.steam < 2 ? "soot" : v.steam > 4 ? "dear" : "usual" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', k = constants(v.celsius), points = [], i, s, low = m.share < 50;
+      var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', k = constants(v.celsius), points = [], i, s;
       out += text(10, 20, vi ? "methane đã phản ứng, %" : "methane that has reacted, %", "start") + text(X1, 20, v.celsius + " °C, " + v.bar + " bar", "end", MAIN);
       [0, 20, 40, 60, 80, 100].forEach(function (p) { out += line(X0, Y(p), X1, Y(p), "stroke-opacity:" + (p ? 0.2 : 1)) + text(X0 - 6, Y(p) + 4, String(p), "end"); });
       out += line(X0, Y1, X0, Y0);
@@ -52,7 +52,7 @@ chbFigure("rfm-steam-helps", (function () {
       for (i = 0; i <= 32; i++) { s = 1 + i / 8; points.push(X(s).toFixed(1) + " " + Y(100 * gas(s, k, v.bar)[0]).toFixed(1)); }
       out += '<path d="M' + points.join(" L") + '" fill="none" stroke="' + MAIN + '" stroke-width="2.4"/>';
       out += line(X(v.steam), Y0, X(v.steam), Y(m.share), "stroke-dasharray:3 3;stroke-opacity:0.6") + '<circle cx="' + X(v.steam).toFixed(1) + '" cy="' + Y(m.share).toFixed(1) + '" r="5" fill="' + MAIN + '"/>';
-      out += text(Math.min(Math.max(X(v.steam) + 10, X0 + 10), X1 - 30), Y(m.share) + (low ? -14 : 24), m.share.toFixed(0) + " %", "start", MAIN);
+      out += text(Math.min(Math.max(X(v.steam) + 10, X0 + 10), X1 - 30), Y(m.share) + 24, m.share.toFixed(0) + " %", "start", MAIN);
       return out + text((X0 + X1) / 2, Y0 + 35, vi ? "mol hơi nước cho một mol methane, S/C" : "moles of steam for one mole of methane, S/C");
     },
   };
