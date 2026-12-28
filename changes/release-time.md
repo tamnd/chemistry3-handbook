@@ -1,1 +1,0 @@
-- Changed: the runs that build the books and the website of a release may take up to 350 minutes; the books of a growing handbook came near the old limit of 180.

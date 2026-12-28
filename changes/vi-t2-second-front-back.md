@@ -1,1 +1,0 @@
-- Fixed: Volume T2 in Vietnamese, front pages and tables at the end: sentences that were hard to follow or could be read wrongly are repaired after the second reading.

@@ -1,1 +1,0 @@
-- Fixed: Volume P10: the Nobel lecture of Marie Curie of 1911 stood twice in the list of sources; Chapters 1 and 8 now use one entry.

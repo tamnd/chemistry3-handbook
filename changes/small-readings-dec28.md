@@ -1,1 +1,0 @@
-- Fixed: the notes of T6 Chapter 4 say where the bed ends when hydrogen and carbon dioxide take the place of the nitrogen: at 377 °C, because both are products of the reaction. The picture of the passport in I2 asks which charge the rule of counting gives, and no longer which charge is on the metal.

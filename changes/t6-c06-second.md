@@ -1,1 +1,0 @@
-- Fixed: T6 Chapter 6 names the volumes that tell of Bhopal, dates the accident at Morganton and gives the wall that touches the curve as 307.8 K.

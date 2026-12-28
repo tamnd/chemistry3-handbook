@@ -1,1 +1,0 @@
-- Fixed: The Vietnamese words of 81 moving figures use the same names of elements and compounds and the same spelling as the pages: hydrogen, oxygen, carbon, chlorine, ammonia, acid, hoá, luỹ.

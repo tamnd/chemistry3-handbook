@@ -1,2 +1,0 @@
-- Added: the front and back pages of B2: a preface, ways through the book with the four books and the signs of the maps, one page for those who had the subject once and twelve questions before Chapter 1; at the end the milestone "The ledger of one glucose" with its answers, the whole map, the numbers of the volume, a time line, its symbols and words, and the sources of its pictures and data.
-- Fixed: the notes of three chapters of B2 named the wrong volume for a subject that comes later. Machines that copy a leaf are in T22, and how enzymes work is in B6.

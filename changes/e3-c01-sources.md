@@ -1,1 +1,0 @@
-- Changed: E3 Chapter 1, the notes and the source files say where the values of four papers were read, and that the constants of two powders come from earlier papers.

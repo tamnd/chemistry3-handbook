@@ -1,1 +1,0 @@
-- Added: The front and back pages of E2 in Vietnamese: preface, how to use the book, introduction, kit, answers, tables, words, open questions and credits. All of E2 is now in Vietnamese.

@@ -1,1 +1,0 @@
-- Safety: P8, Chapter 7, "Holes": the text on drying bags with quicklime now says what to do when the powder gets into an eye, on the skin or into the mouth, and that children stay away from both kinds of bag.

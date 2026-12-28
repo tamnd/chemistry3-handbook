@@ -1,2 +1,0 @@
-- Added: the Vietnamese text of P7 Chapter 10, "Đường cong có hai đỉnh", with the words of its 34 figures.
-- Changed: some display equations of P7 Chapter 10 write their decimals so that the Vietnamese page prints a comma. The English page looks the same.

@@ -1,1 +1,0 @@
-- Fixed: The Vietnamese text of Instrumental Analysis, Chapter 11: the usual word for the response of an electrode, clearer sentences on errors in percent, and one name for a used electrode.

@@ -1,1 +1,0 @@
-- Fixed: Moving figures of M2, T3 and I3: numbers in the balls of the solvent room can be read, a charge shows its own sign beside its electrons, the three real ions stand on their curve, and two captions fit paper and screen.

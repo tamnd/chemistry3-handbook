@@ -1,2 +1,0 @@
-- Fixed: I3 Chapter 4 now says why the flat ring of eight brings 10 electrons in the count with ions, as its table shows.
-- Fixed: I3 Chapter 4 sends the reader to I7 and no longer to Chapter 6 for the effect across a square.

@@ -1,1 +1,0 @@
-- Fixed: I3, Chapter 7 and the page of the nine steps: how to tell two steps apart that have the same three numbers.

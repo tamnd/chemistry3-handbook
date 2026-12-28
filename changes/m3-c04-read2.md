@@ -1,1 +1,0 @@
-- Fixed: M3 Chapter 4 after its second reading: the figure of hardness and strength shows the full range of the steel bars, 394 to 486 MPa, the opening compares the twin bars rightly, and the numbers from tables of an encyclopedia are called an orientation where they stand.

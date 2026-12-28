@@ -1,1 +1,0 @@
-- Changed: Three Vietnamese names in the word table of P5 agree with the Vietnamese chapters.

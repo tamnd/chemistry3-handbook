@@ -1,1 +1,0 @@
-- Fixed: Chapter 1 of P6 names the right rows of the lab table, and four places of the Vietnamese text are clearer.

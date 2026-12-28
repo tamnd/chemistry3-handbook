@@ -1,2 +1,0 @@
-- Fixed: B3 Chapter 13, the paper lab says what happens to the three pieces that are cut off first, and its numbers fit to this.
-- Fixed: B3 Chapter 13, four sentences about the errors of a ladder and a pore and about the method of 1977.

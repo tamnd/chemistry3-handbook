@@ -1,1 +1,0 @@
-- Changed: Two equations of Chapter 1 of T3 write their numbers so that each language can print them its own way.

@@ -1,1 +1,0 @@
-- Fixed: The second reading of the chapter on carbonylation (I3) repaired three answers: a temperature that was rounded wrongly, a question on heavy hydrogen that had more than two answers, and the reason why a little of a helper gains little.

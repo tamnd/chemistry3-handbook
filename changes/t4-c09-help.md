@@ -1,1 +1,0 @@
-- Safety: The card game of T4 Chapter 9 now says where to cut, who stays out of the room, and when to call for help.

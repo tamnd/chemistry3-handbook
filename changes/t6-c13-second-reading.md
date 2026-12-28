@@ -1,1 +1,0 @@
-- Fixed: Chapter 13 of T6 says that the activity of the invented plant fell to 0.63 of what it was in the bad month (it said 0.70), that the heat was turned up by about four degrees every month (it said every week), and which things its labs need.

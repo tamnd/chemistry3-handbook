@@ -1,1 +1,0 @@
-- Added: The last front pages and the back pages of F6 in Vietnamese: the long strip, the maps, the test, its answers, the tables, the people, the words and the credits, with the words of eight figures.

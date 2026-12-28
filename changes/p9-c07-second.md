@@ -1,1 +1,0 @@
-- Fixed: Chapter 7 of P9 has the right first letter of an author, the two energies of giver and taker on DNA as in the paper, and a clearer answer on the string of twenty laboratories.

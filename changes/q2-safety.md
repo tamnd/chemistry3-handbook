@@ -1,1 +1,0 @@
-- Changed: the plan of Q2 has the answers of the safety reader, an AI agent, and the names of the 74 molecules of the data lab in Chapter 12.

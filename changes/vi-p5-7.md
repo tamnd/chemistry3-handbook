@@ -1,1 +1,0 @@
-- Added: Chapter 7 of P5, "The Light That Comes Back Changed", in Vietnamese ("Ánh sáng trở về đã đổi khác"), with its figures.

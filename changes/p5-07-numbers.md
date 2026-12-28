@@ -1,1 +1,0 @@
-- Changed: Seven equations of Chapter 7 of P5 write their numbers so that each language can print them its own way.

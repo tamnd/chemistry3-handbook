@@ -1,3 +1,0 @@
-- Added: the Vietnamese text of P7 Chapter 13, "Những chiếc hộp điện tích", with the words of its 32 figures.
-- Changed: the display equations on two pages of P7 Chapter 13 write their decimals so that the Vietnamese page prints a comma. The English page looks the same.
-- Changed: the Vietnamese words of the two moving figures of P7 Chapter 13 are the words of the text.

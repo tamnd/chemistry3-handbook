@@ -1,1 +1,0 @@
-- Fixed: Ten sentences of M2 Chapter 1 in Vietnamese after the second reading.

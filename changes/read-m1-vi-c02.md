@@ -1,1 +1,0 @@
-- Fixed: M1 Chapter 2, one answer agrees with its solution (the fourth argument had no answer in 1925), and small repairs in the Vietnamese text.

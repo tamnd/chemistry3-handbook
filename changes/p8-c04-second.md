@@ -1,1 +1,0 @@
-- Fixed: P8 Chapter 4 has the right film pressures of palmitic acid, the right tension of water with a tenth of alcohol, and smaller repairs from its second reading.

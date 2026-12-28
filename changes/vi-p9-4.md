@@ -1,1 +1,0 @@
-- Added: Chapter 4 of P9, "Forbidden Afterglow", in Vietnamese ("Ánh lưu quang bị cấm"), with its figures.

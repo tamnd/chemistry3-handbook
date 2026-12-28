@@ -1,1 +1,0 @@
-- Changed: a list (`i18n/vi/hold.txt`) keeps a translated volume out of the books of a release while it is still being read.

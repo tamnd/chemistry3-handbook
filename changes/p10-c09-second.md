@@ -1,1 +1,0 @@
-- Fixed: P10 Chapter 9: a share of decayed carbon-14 in a solution (23 of a million), the fouled reactor and the traffic counters after their sources.

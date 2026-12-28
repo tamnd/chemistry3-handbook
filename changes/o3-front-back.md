@@ -1,2 +1,0 @@
-- Added: Volume O3 has its front and back pages: a preface, three ways through the book, the kit and the rules for the home labs, one page of what Volumes O1, O2 and P4 taught, twelve questions, tables of constants, a list of signs, a glossary, ten questions for a paper on a mechanism, and the sources of the data.
-- Fixed: The notes of Chapter 9 of Volume O3 sent the reader to the wrong volume for catalysts that choose. It is Volume O9.

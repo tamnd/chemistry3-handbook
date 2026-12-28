@@ -1,1 +1,0 @@
-- Fixed: P9 Chapter 4, Forbidden Afterglow: a check of the first lab asked for two rows where all computed lifetimes change, and large numbers have their comma.

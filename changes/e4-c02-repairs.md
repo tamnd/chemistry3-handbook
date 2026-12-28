@@ -1,2 +1,0 @@
-- Fixed: E4 Chapter 2 says how much oxygen the Earth misses for its iron, about 30 percent and not a little, and reads 1 percent of nickel in a rock against the recipe of the Earth.
-- Fixed: the oxygen auction asks for 28 slips of paper, and the lab with the ten elements draws its line at 0.1.

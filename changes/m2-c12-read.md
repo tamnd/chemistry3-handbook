@@ -1,1 +1,0 @@
-- Changed: M2 Chapter 12 now gives the measured quarter and three quarters of a layer of spinel, names kyanite, and has smaller repairs of its second reading.

@@ -1,1 +1,0 @@
-- Fixed: B3 Chapter 11 says that the scissors walk back and forth, so a million steps along the DNA carry them only about 1000 pairs.

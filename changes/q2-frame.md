@@ -1,2 +1,0 @@
-- Added: the frame of Volume Q2, Computational Chemistry, with thirteen chapters, 31 concepts, the signs and the quantities.
-- Added: Vietnamese terms for the concepts and the quantities of Q2. They are choices of this project.

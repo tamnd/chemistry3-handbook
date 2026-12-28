@@ -1,2 +1,0 @@
-- Fixed: I3 Chapter 5 has two bond lengths of a tantalum molecule from a source that fits its relatives, and it says which numbers rest on an encyclopedia.
-- Safety: The lead in I3 Chapter 5 to hydrides with carbon monoxide says that nobody can smell this gas.

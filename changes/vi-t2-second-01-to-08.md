@@ -1,1 +1,0 @@
-- Fixed: Volume T2 in Vietnamese, Chapters 1 to 8: sentences that were hard to follow or could be read wrongly are repaired after the second reading.

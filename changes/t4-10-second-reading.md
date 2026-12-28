@@ -1,3 +1,0 @@
-- Fixed: T4 Chapter 10 says that three of the six dead routes went from acetylene to ethene, not four, and that a loss of about seven percent more in speed would eat up the gain of a better ratio, not one or two.
-- Changed: T4 Chapter 10 gives the difference between butanal and 2-methylpropanal as 4 to 11 kJ/mol, since the measurements in the NIST tables do not agree well.
-- Changed: T4 Chapter 10 has clearer sentences on the oxygen in the Wacker process, commas in large numbers, and two figures with bonds that no longer touch the letters.

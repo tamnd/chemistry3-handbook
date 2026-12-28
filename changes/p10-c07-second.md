@@ -1,1 +1,0 @@
-- Fixed: P10, Chapter 7, after the second reading: the dead carbon of 1950 is 1.9 percent and not 1.3, the age of a granite, some numbers and ranges in the solutions, the steps of two axes, the kinds of wood in Libby's figure, and what the arrows and the known ages of that figure mean.

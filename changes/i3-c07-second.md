@@ -1,2 +1,0 @@
-- Fixed: I3 Chapter 7, after its second reading. A signal strength is no longer called a share, the second shape that was found without light is named, and the test for methyl radicals is told as it was done.
-- Added: one more way to the constant that does not fit, from the second graph of the same poster.

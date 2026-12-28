@@ -1,1 +1,0 @@
-- Fixed: in P7 Chapter 10 in Vietnamese, the answer about the four pictures now gives numbers to the pictures and letters to the places, as the figure does.

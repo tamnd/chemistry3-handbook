@@ -1,2 +1,0 @@
-- Added: P9 Chapter 10, Bonds That Break, with six sections, a data lab on eleven yields of acetone, a paper lab that cuts chains with chance numbers, a home lab with a newspaper in a window, 15 problems and 29 figures, three of which move.
-- Changed: the plan of P9 Chapter 10 counts the fates of hexanal, for which shares of both roads are published, and names the sources that were opened.

@@ -1,1 +1,0 @@
-- Safety: T4 Chapter 6 says how the paper strip is cut, that nobody copies strong acid meeting water, and what hydrogen sulfide does.

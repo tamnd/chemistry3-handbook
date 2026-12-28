@@ -1,1 +1,0 @@
-- Fixed: Q2 Chapter 6 shows that the page used for ethane holds two structures that do not agree, and what each of them gives for the entropy.

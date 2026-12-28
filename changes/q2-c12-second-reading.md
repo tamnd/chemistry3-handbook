@@ -1,1 +1,0 @@
-- Fixed: Computational Chemistry, Chapter 12: an example with impossible numbers and the direction of an error in the solutions, and the comparison of alcohols with benzene in Section 4.

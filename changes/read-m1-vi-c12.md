@@ -1,1 +1,0 @@
-- Fixed: M1 Chapters 12 and 13, small repairs of words in the Vietnamese text.

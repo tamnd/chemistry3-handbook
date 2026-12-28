@@ -1,1 +1,0 @@
-- Fixed: in Chapter 3 of P9 the text says that the blue protein leaves the band of a factor of 1.5 when the area ends at 410 nm, and in the moving fold no curve runs through the name of the way out any more.

@@ -1,1 +1,0 @@
-- Added: Chapter 9 of T4, "Cracking", in Vietnamese ("Cracking"), with its figures. Small repairs in English as well: Sections 9.2 and 9.3; the scissors now stand in the list of things of the paper lab. A LaTeX draft of the chapter (40 pages) was built and every page was looked at.

@@ -1,1 +1,0 @@
-- Added: Chapter 3 of P9, "The Glow", in Vietnamese ("Sự phát sáng"), with its figures.

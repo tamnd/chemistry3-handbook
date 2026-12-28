@@ -1,1 +1,0 @@
-- Changed: The page budget of P9 is counted in a built draft of the whole volume: 645 pages, of which 538 are the fourteen chapters, 16 the front matter, 28 the back matter, 62 the solutions and 1 the index.

@@ -1,1 +1,0 @@
-- Fixed: B2 Chapter 10 now says that tags of 2.0 cm stop two machines of the lab, and it no longer says what most learners think where no study shows it.

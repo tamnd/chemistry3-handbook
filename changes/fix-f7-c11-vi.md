@@ -1,1 +1,0 @@
-- Fixed: Chapter 11 of F7 in Vietnamese says "the same" in seven places as a Vietnamese reader expects it.

@@ -1,1 +1,0 @@
-- Added: Chapter 1 of P9, "The Meal of Light", in Vietnamese ("Bữa ăn của ánh sáng"), with its figures.

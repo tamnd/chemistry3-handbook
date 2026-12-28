@@ -1,1 +1,0 @@
-- Fixed: the label "100%" of the moving figure "add one rung" (Q2 Chapter 3) stays inside the picture. A picture of P9 Chapter 8 in Vietnamese has the words of its label file again. 438 pictures have new records, and their drawings are the same.

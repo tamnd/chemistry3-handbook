@@ -1,1 +1,0 @@
-- Fixed: in the Vietnamese text of P7 Chapter 14, an answer says that aluminium has the higher potential outside, not the lower one, and three headings have the words that a figure gives for them.

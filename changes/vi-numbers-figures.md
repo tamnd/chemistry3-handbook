@@ -1,1 +1,0 @@
-- Fixed: Four moving figures of M1 in Vietnamese write large numbers with a space (10 000), and one axis title of one-cut-per-chain says what it means.

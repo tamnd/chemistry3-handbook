@@ -1,1 +1,0 @@
-- Safety: Where this list names a second reading, a second reader or a safety reader, an AI agent did the reading. No person has read the volumes from the first page to the last, no person with training in safety has reviewed them, and no person has done the labs.

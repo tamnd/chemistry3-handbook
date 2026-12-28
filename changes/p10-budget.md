@@ -1,1 +1,0 @@
-- Changed: The page budget of P10 is counted in a built draft of the whole volume: 683 pages, of which 582 are the fourteen chapters, 14 the front matter, 28 the back matter, 58 the solutions and 1 the index.

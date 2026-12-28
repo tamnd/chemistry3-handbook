@@ -1,1 +1,0 @@
-- Fixed: The moving figures of B1 in Vietnamese use the same names for pyruvate, citrate, phosphate and the two ends of a protein as the text, and the word list says better what crowding is.

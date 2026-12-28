@@ -1,1 +1,0 @@
-- Fixed: the picture of light that splits chlorine (O1 Chapter 12) has the same colours when it is drawn on another computer.

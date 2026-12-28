@@ -1,1 +1,0 @@
-- Added: Chapter 3 of T4, "Hydrogen and Synthesis Gas", in Vietnamese ("Hydrogen và khí tổng hợp"), with its figures. Small repairs in English as well: Sections 3.2 to 3.5, one solution, and the picture of the error that cannot go. A LaTeX draft of the chapter (41 pages) was built and every page was looked at.

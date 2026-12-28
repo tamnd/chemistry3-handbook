@@ -1,1 +1,0 @@
-- Fixed: P8 Chapter 10: three pictures and one moving picture with labels in a better place, the answer to question 6 of the lab with the balls, the guess of 10 nm for the gold named again in the summary, and four signs in the table.

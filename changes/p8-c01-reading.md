@@ -1,2 +1,0 @@
-- Safety: P8 Chapter 1 says that mercury is a poison where it first names its tension, and no sentence tells the reader to heat a pot of water.
-- Fixed: P8 Chapter 1 gives one time for the tail of a drop, the right error of the straight line in the solution on 60 °C, and the sign of the contact angle that the volume uses. A table and a note that said something twice are gone.

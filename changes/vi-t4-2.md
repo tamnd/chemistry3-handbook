@@ -1,1 +1,0 @@
-- Added: Chapter 2 of T4, "Feedstocks and the Product Tree", in Vietnamese ("Nguyên liệu đầu vào và cây sản phẩm"), with its figures. Small repairs in English as well: two pages, the picture of the lab with the tree, and the scissors now stand in the list of things of the lab with paper strips. A LaTeX draft of the chapter (41 pages) was built and every page was looked at.

@@ -1,1 +1,0 @@
-- Fixed: T4 Chapter 8 says what sorts the two salts of a potash mine (one ion is larger than the other), that some water can leak out below a gypsum heap, that the 95 percent are of the rock mined in the United States, and that the works at Huelva went on after it stopped dumping its waste into the sea.

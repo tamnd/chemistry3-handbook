@@ -1,1 +1,0 @@
-- Fixed: Volume T2 in Vietnamese, Chapters 9 and 10: sentences and labels that were hard to follow or could be read wrongly are repaired after the second reading. Three small slips in the English text are repaired too.

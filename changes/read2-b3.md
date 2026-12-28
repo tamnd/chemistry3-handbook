@@ -1,1 +1,0 @@
-- Fixed: B3 Chapter 10 draws milk sugar with the near edge of the turned ring as the thick one, and the message of the three genes begins before the place of the repressor. Two rounded numbers in Chapters 3 and 10 now fit their tables, and Chapter 3 no longer says what most people see in a nucleus.

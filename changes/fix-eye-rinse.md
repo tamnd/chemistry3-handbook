@@ -1,3 +1,0 @@
-- Safety: the kit pages of M1, M2, T4 and O2, and the lab with one bowl in M1 Chapter 1, now say how to rinse an eye, in the words that the other volumes use.
-- Safety: the exercise in P2 Chapter 1 that has carbon monoxide in its answer now says that the gas is poisonous and that nobody tries the reaction.
-- Fixed: the lab with two cups in F2 Chapter 6 lists its thermometer, and the bead lab in M2 Chapter 9 says that an adult is at the table.

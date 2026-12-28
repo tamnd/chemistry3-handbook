@@ -1,1 +1,0 @@
-- Fixed: the Vietnamese text of B2 Chapter 13 says "phân tử đường" where "đường" alone could mean the sugar or the road, places the test of the data lab after the right step, and says that a rate is in proportion to the drop and the enzyme.

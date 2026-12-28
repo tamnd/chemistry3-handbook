@@ -1,1 +1,0 @@
-- Fixed: T4 Chapter 4: in Vietnamese the points of 1923 lie above their curves, not on them. The forward speed at 504 °C in the answer on the two hills is 3.18, in English and in Vietnamese.

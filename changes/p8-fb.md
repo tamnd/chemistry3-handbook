@@ -1,3 +1,0 @@
-- Added: P8 has its front matter and back matter: preface, how to use the book, introduction, kit with the rules, a test, tables, a table of tools, a card with ten laws, symbols, words and credits.
-- Changed: The page budget of P8 is counted in a built draft of the whole volume: 668 pages, with the front matter and the back matter counted in place of a guess.
-- Fixed: Chapter 1 of P8 names the number of the chapters after it as twelve.

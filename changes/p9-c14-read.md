@@ -1,1 +1,0 @@
-- Fixed: P9 Chapters 10 and 14: the doubt of the helium line at 302 nm is 10 L/mol, as in Chapter 6, and not 5; in Chapter 14 the stream at noon is 22.5 in the picture and in the solution.

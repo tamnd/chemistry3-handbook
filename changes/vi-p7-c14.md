@@ -1,2 +1,0 @@
-- Added: the Vietnamese text of P7 Chapter 14, "Câu hỏi tuyệt đối", with the words of its 26 figures.
-- Changed: the display equations on two pages of P7 Chapter 14 write their decimals so that the Vietnamese page prints a comma. The English page looks the same.

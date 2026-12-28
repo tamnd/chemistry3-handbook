@@ -1,1 +1,0 @@
-- Added: seven data sets for Chapters 5 to 7 of P8, all under open licences: butane on a carbon at three temperatures, methane and ethane on MOF-5, nitrogen on a silica, a zeolite, a carbon and MCM-41, and the isotherms that 61 laboratories worked on.

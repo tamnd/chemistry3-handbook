@@ -1,1 +1,0 @@
-- Fixed: T3 Chapter 11 counts the chance results for the free drying times with the right spread (4.5 of 100, not 14) and its answers about the pile and the towel agree with the numbers of the text, and Chapter 8 says what "gone" means for a bag in the sea.

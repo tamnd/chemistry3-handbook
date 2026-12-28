@@ -1,1 +1,0 @@
-- Added: Volume E3 has its front pages and its back pages in Vietnamese, with six figures. All of E3 now has a Vietnamese text. No person has read it yet.

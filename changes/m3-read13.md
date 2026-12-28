@@ -1,2 +1,0 @@
-- Fixed: Chapter 10 of M3 no longer lets aluminium nitride pass a limit for which the table has no value, takes the Seebeck coefficients of bismuth telluride as those of two samples, and has three numbers of the handle lab as the sheet gives them.
-- Fixed: Chapter 13 of M3 says which bars were pulled and never pushed, and how a cold crystal of lead creeps.

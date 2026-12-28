@@ -1,2 +1,0 @@
-- Fixed: M2 Chapter 5 in Vietnamese calls a database entry by the word of the glossary, and nine sentences read better.
-- Fixed: Two picture descriptions of M2 Chapter 5 give the shifts of the copper edge and the peaks of the mixture as the text does.

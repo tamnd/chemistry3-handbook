@@ -1,1 +1,0 @@
-- Changed: Chapter 12 of Computational Chemistry says how to read the signs in the table of three ways, and why a better set of functions can give a worse energy.

@@ -1,1 +1,0 @@
-- Fixed: In T4 Chapter 14 the counts of the dead of Bhopal now say who counted, one sentence says no more than the reports about common causes, the lab on quiet years names the rule of its list, and two figures are repaired.

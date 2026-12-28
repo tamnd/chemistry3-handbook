@@ -1,3 +1,0 @@
-- Added: the front and back pages of E3: a preface, four ways through the book, the kit and the rules of its labs, one page on the four molecules that the book takes over from B1, and twelve questions before Chapter 1; at the end the answers, nine tables, the six questions for a headline on one card, the symbols, the words in English and Vietnamese, what nobody knows yet, and the sources of the pictures and data.
-- Safety: the lab "Wash a dough" of E3 Chapter 4 now lists the safety glasses that its box tells you to wear.
-- Fixed: the notes of six chapters of E3 named the wrong volume for a subject at home elsewhere. Half-lives and the law of Arrhenius are in P2, mirror images in O1, and fermentation in B1.

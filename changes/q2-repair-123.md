@@ -1,2 +1,0 @@
-- Changed: Chapter 3 of Computational Chemistry finds the limit of water by MP2 from two ladders of a public database, with a new figure, in place of invented numbers.
-- Fixed: Small faults that the second readings of Chapters 1, 2 and 3 of Computational Chemistry found, among them the energy of methane in a problem and the year of the star sets.

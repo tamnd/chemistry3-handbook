@@ -1,1 +1,0 @@
-- Fixed: In E3 Chapter 6 the Vietnamese words of the moving figure with the hill now say clearly whether the test lies before or after the top.

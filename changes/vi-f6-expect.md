@@ -1,1 +1,0 @@
-- Changed: The Vietnamese text of F6 says "nghĩ sẽ" or "dự đoán" where the English text says that somebody expects something. Two drawings follow.

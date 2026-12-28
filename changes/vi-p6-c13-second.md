@@ -1,1 +1,0 @@
-- Fixed: The Vietnamese text of P6 has the right headings above the problems with two ideas in Chapters 13 and 14, one hint of Chapter 13 says better what to write, the legend of the grid as liquid and vapour names the colours that one sees (in English too), and two moving figures of Chapter 14 use the words of the text.

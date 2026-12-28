@@ -1,1 +1,0 @@
-- Fixed: M2 Chapters 13 and 14 have four corrected sentences from the second reading: the chapter of the stack of balls, the A ions of the copper oxide superconductor, the soft vibration, and the length of the shift of titanium.

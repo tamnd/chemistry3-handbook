@@ -1,1 +1,0 @@
-- Fixed: E3 Chapter 8, Colour: the green of beans now stands on two measured values, and the lines of the coriander puree show only the effect of the acid.

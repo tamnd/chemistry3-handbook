@@ -1,1 +1,0 @@
-- Fixed: I3 Chapter 1, two hazard lines are fuller (ferrocene H360, cobaltocene H341), and one short answer lost a condition that does not belong there.

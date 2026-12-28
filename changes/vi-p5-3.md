@@ -1,1 +1,0 @@
-- Added: Chapter 3 of P5, "The Spinning Stick", in Vietnamese ("Cây gậy quay"), with its figures.

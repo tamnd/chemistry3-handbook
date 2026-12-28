@@ -1,2 +1,0 @@
-- Fixed: B2 vi Chapter 7, "(Histidine được bỏ ra" made "(Histidine được lược đi" for "The histidine is left out".
-- Fixed: B2 vi Chapter 6, the foam-bar caption said "cái cân" (the balance); now "thang đo" for "the scale has an upper end", the capped axis of the bar in figure b2-06-lab-foam-curves.

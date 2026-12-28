@@ -1,2 +1,0 @@
-- Fixed: The preface of T6 rounds its worst vessel to 0.62 and not to 0.61, and no longer says that the second reading of Chapter 13 is open.
-- Changed: The preface of P8 no longer says that long lines are still to be read for safety, because two safety readers, both AI agents, have read them.

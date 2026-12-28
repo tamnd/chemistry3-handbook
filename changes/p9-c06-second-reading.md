@@ -1,2 +1,0 @@
-- Fixed: P9 Chapter 6: the share of the meetings between quinine and chloride that count now uses the two charges of quinine in strong acid. A hidden row of squares in one figure can be seen, and the notes say how Chapter 7 uses the same arithmetic.
-- Added: P9 Chapters 7 and 9: the notes name what nobody has checked.

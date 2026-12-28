@@ -1,2 +1,0 @@
-- Fixed: I3 back matter, the page of the nine steps no longer says that two numbers give the name of a step. Two pairs of steps have the same three numbers, as Chapters 7 and 10 say.
-- Fixed: I3 back matter, the share for the chromium cation in the table of bands is 95 %, not 96 %.

@@ -1,1 +1,0 @@
-- Safety: T4 Chapter 10 says at its first mention that coolant is poisonous to drink, with a source.

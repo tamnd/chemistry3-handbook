@@ -1,1 +1,0 @@
-- Fixed: P10 Chapter 10 after its second reading: the hour of the top as the guide gives it, how number 43 was known, and six sentences. Chapter 3 names Chapter 10 among those in which $M$ is the mass number.

@@ -1,1 +1,0 @@
-- Fixed: The first aid for choking has the same Vietnamese words in M1 and S2, "vỗ lưng" and "ép bụng", as in the guides of the Vietnamese health service, and the glossary now has the term.

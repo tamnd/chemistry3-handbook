@@ -1,1 +1,0 @@
-- Changed: The lab "Can you still see it?" of E2 Chapter 13 no longer speaks of a person who works alone, as rule 1 of the kit asks for two people.

@@ -1,1 +1,0 @@
-- Fixed: B2 Chapters 2 and 3 in Vietnamese say more clearly that one concentration is wrong by a factor of ten and that the hydrogen is bound in the water molecule before ATP reacts, and four moving figures of Chapters 3 and 4 use the same words as the text.

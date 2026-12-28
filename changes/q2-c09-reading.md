@@ -1,1 +1,0 @@
-- Fixed: Q2 Chapter 9, five small points of the second reading: the size of a pair in its figure, the 15 degrees between the points of a fit, what MMFF94 shares with our four terms, two programs that share only their means, and a word in a moving figure.

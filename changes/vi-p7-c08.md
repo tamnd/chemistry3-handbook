@@ -1,2 +1,0 @@
-- Added: Chapter 8 of P7, Walls That Choose, in Vietnamese, with its figures.
-- Changed: The moving figure on the ease of sodium and potassium uses the names sodium and potassium in Vietnamese too.

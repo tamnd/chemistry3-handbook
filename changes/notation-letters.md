@@ -1,1 +1,0 @@
-- Changed: the notation files say what a letter means in one chapter or one volume where another volume uses it for something else, such as y in P6, k in Q1 and P7, and θ in B3. The table of quantities at the back needs this to show the right rows.

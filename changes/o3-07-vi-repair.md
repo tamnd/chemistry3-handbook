@@ -1,3 +1,0 @@
-- Fixed: In O3 Chapter 7 the lab asks for the steepest and the flattest line that still fit, no longer for the two steepest.
-- Fixed: In Vietnamese, O3 Chapter 7 says by how much a pass goes down, not down to what height, and calls a liquid without colour colourless.
-- Changed: In Vietnamese, volume O3 uses the word of volume F3 for the scatter of measured values.

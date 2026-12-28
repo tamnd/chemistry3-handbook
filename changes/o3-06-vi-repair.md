@@ -1,2 +1,0 @@
-- Fixed: O3 Chapter 6 in Vietnamese: two sentences, one word in a figure and two names in the moving figures, from the second reading.
-- Fixed: O3 Chapter 6: 10 cm³ is a little more than half the room of a mole of water, and not half of it.

@@ -1,1 +1,0 @@
-- Fixed: Chapters 8, 9 and 10 of P6 in Vietnamese use the same headings for their problems as the other chapters, and three sentences of Chapter 10 are clearer after the second reading.

@@ -1,1 +1,0 @@
-- Safety: T3 Chapter 2 says at the first mention of carbon monoxide that it has no colour and no smell and kills. A problem of E3 Chapter 4 says that its times are for heat and no cooking times.

@@ -1,2 +1,0 @@
-- Safety: T6 Chapter 7 says that nobody goes into a tank before the air in it is measured.
-- Fixed: the caption of the basin with walls counts five walls, as the picture does.

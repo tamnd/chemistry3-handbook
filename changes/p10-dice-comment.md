@@ -1,1 +1,0 @@
-- Fixed: the comment in the program of the moving figure "thousand dice" (P10 Chapter 3) names the 1, as the text does.

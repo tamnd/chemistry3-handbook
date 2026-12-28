@@ -1,1 +1,0 @@
-- Changed: Chapter 6 of E2 in Vietnamese says again, as the English text does, where the new carbon-14 of the years before 1965 came from.
