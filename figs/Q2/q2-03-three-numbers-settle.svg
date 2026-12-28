@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.54pt" height="227.07pt" viewBox="0 0 372.54 227.07">
 <!-- figure q2-03-three-numbers-settle from figs/Q2/q2-03-three-numbers-settle.py, function settle; fig:bas-three-settle -->
-<metadata id="m3-figure">{"name": "q2-03-three-numbers-settle", "source": "figs/Q2/q2-03-three-numbers-settle.py", "function": "settle", "labels": ["fig:bas-three-settle"], "sha256": "0045f5551125a40bb14b65583f73135ea73e2d73bc4209890f674538207fa683", "kind": "graph", "alt": "A graph with nine sets from STO-3G to aug-cc-pVTZ to the right and the distance from the value in the last set in percent upwards. The line of the bond length starts 5 percent too high and lies close to zero from the third set on. The line of the bending wave starts 24 percent too high. The line of the dipole moment swings the most, up to 29 percent, and stays near zero only in the last two sets."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-three-numbers-settle", "source": "figs/Q2/q2-03-three-numbers-settle.py", "function": "settle", "labels": ["fig:bas-three-settle"], "sha256": "9afe2d8d08f7b774376836d98c6be2ea928b561667a645b5b36b3d5145411f57", "kind": "graph", "alt": "A graph with nine sets from STO-3G to aug-cc-pVTZ to the right and the distance from the value in the last set in percent upwards. The line of the bond length starts 5 percent too high and lies close to zero from the third set on. The line of the bending wave starts 24 percent too high. The line of the dipole moment swings the most, up to 29 percent, and stays near zero only in the last two sets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

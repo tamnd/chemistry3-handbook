@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="237.67pt" viewBox="0 0 378.1 237.67">
 <!-- figure q2-03-ladder-of-dipoles from figs/Q2/q2-03-ladder-of-dipoles.py, function dipoles; fig:bas-ladder-dipole -->
-<metadata id="m3-figure">{"name": "q2-03-ladder-of-dipoles", "source": "figs/Q2/q2-03-ladder-of-dipoles.py", "function": "dipoles", "labels": ["fig:bas-ladder-dipole"], "sha256": "1d3a298d1d567071771eacf7e73adff37f0ac1f7b1cc100926f740abefbb5423", "kind": "graph", "alt": "A graph with the number of functions from 7 to 201 to the right and the dipole moment from 1.6 to 2.7 D upwards. The points go up from 1.73 to 2.63 D and come down in a zigzag. From 40 functions on the sets with wide functions lie at 1.98 to 2.00 D. A black line at 1.855 D is the measured value, and no family ends there."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-ladder-of-dipoles", "source": "figs/Q2/q2-03-ladder-of-dipoles.py", "function": "dipoles", "labels": ["fig:bas-ladder-dipole"], "sha256": "c65b5038c63d18f5e9a3cc5683bc2edeb7dd05f3e908437cf94d7366cc8bb31b", "kind": "graph", "alt": "A graph with the number of functions from 7 to 201 to the right and the dipole moment from 1.6 to 2.7 D upwards. The points go up from 1.73 to 2.63 D and come down in a zigzag. From 40 functions on the sets with wide functions lie at 1.98 to 2.00 D. A black line at 1.855 D is the measured value, and no family ends there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

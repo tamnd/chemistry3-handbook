@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.05pt" height="219.87pt" viewBox="0 0 367.05 219.87">
 <!-- figure q2-02-two-axes-of-saving from figs/Q2/q2-02-two-axes-of-saving.py, function axes; fig:lev-two-axes -->
-<metadata id="m3-figure">{"name": "q2-02-two-axes-of-saving", "source": "figs/Q2/q2-02-two-axes-of-saving.py", "function": "axes", "labels": ["fig:lev-two-axes"], "sha256": "f691d58b4ee5e743ad093bba5ec0a97f0bc6a72edadccd98f171cc370f6ebc33", "kind": "drawing", "alt": "A map with two arrows. To the right: more functions, 7, 24, 115, infinitely many. Upwards: how the electrons feel each other, from the mean cloud of all others to two at a time, three at a time and all at once. A box in the corner at the top on the right is the exact answer. The place at the bottom on the left is the cheapest."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-two-axes-of-saving", "source": "figs/Q2/q2-02-two-axes-of-saving.py", "function": "axes", "labels": ["fig:lev-two-axes"], "sha256": "d93568995c92dbf446b26079b84b1a0f55853450e0007793b58538607c1c8dce", "kind": "drawing", "alt": "A map with two arrows. To the right: more functions, 7, 24, 115, infinitely many. Upwards: how the electrons feel each other, from the mean cloud of all others to two at a time, three at a time and all at once. A box in the corner at the top on the right is the exact answer. The place at the bottom on the left is the cheapest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

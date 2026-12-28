@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure q2-02-repair-for-the-far-pull from figs/Q2/q2-02-repair-for-the-far-pull.py, function repair; fig:lev-repair -->
-<metadata id="m3-figure">{"name": "q2-02-repair-for-the-far-pull", "source": "figs/Q2/q2-02-repair-for-the-far-pull.py", "function": "repair", "labels": ["fig:lev-repair"], "sha256": "8e4cc67a0676a691de5dffc7a83172a38eeb28c2da1e6814ad38eaad6108dc34", "kind": "drawing", "alt": "Left, two water molecules with green lines from each atom of one to each atom of the other, thicker for the pairs that are near. Right, a graph of the pull of one pair against the distance: a dashed curve falls without end at short distances, and a solid curve follows it at long distances and becomes flat at short ones."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-repair-for-the-far-pull", "source": "figs/Q2/q2-02-repair-for-the-far-pull.py", "function": "repair", "labels": ["fig:lev-repair"], "sha256": "d2557530e8b8662ea4a63f4b8c80460960b74b521112f3567e0ffe35107fe6db", "kind": "drawing", "alt": "Left, two water molecules with green lines from each atom of one to each atom of the other, thicker for the pairs that are near. Right, a graph of the pull of one pair against the distance: a dashed curve falls without end at short distances, and a solid curve follows it at long distances and becomes flat at short ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

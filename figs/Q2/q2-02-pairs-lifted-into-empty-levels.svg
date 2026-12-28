@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.73pt" height="192.29pt" viewBox="0 0 367.73 192.29">
 <!-- figure q2-02-pairs-lifted-into-empty-levels from figs/Q2/q2-02-pairs-lifted-into-empty-levels.py, function lifted; fig:lev-lifted -->
-<metadata id="m3-figure">{"name": "q2-02-pairs-lifted-into-empty-levels", "source": "figs/Q2/q2-02-pairs-lifted-into-empty-levels.py", "function": "lifted", "labels": ["fig:lev-lifted"], "sha256": "51cf79137464ce6bc2ce8cd5b94ca9239852a2a83d6662a3e139b5521bb94039", "kind": "drawing", "alt": "Five stacks of six levels. In the first the three lower levels hold a pair each and the three upper ones are empty. In the second one electron stands in an empty level, in the third a pair, in the fourth two pairs, and in the fifth three electrons. Dashed rings mark the places that they left."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-pairs-lifted-into-empty-levels", "source": "figs/Q2/q2-02-pairs-lifted-into-empty-levels.py", "function": "lifted", "labels": ["fig:lev-lifted"], "sha256": "651cb362dceaa6de1cc8ac5209e78378e1e3ac8216c5ac5d2a2b729bd3c1d4be", "kind": "drawing", "alt": "Five stacks of six levels. In the first the three lower levels hold a pair each and the three upper ones are empty. In the second one electron stands in an empty level, in the third a pair, in the fourth two pairs, and in the fifth three electrons. Dashed rings mark the places that they left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

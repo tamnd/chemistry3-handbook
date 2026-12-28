@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.78pt" height="122.47pt" viewBox="0 0 342.78 122.47">
 <!-- figure q2-02-check-what-is-missing from figs/Q2/q2-02-check-what-is-missing.py, function table; fig:lev-missing -->
-<metadata id="m3-figure">{"name": "q2-02-check-what-is-missing", "source": "figs/Q2/q2-02-check-what-is-missing.py", "function": "table", "labels": ["fig:lev-missing"], "sha256": "278a93e63d34a1322c2785804efb4f21fdbbc6f702fb1dd6844d8cb7ffce2afb", "kind": "drawing", "alt": "A table with five lines and an empty column for the answer. A: the nuclei pull on each electron. B: each electron feels the mean cloud of the others. C: electrons with equal spins keep apart. D: electrons with opposite spins keep out of each other's way at each moment. E: two clouds far apart lean together."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-check-what-is-missing", "source": "figs/Q2/q2-02-check-what-is-missing.py", "function": "table", "labels": ["fig:lev-missing"], "sha256": "9a9a30620de64265f01245ade80106e00cfaf753d3519d4d7e0d4847d600db48", "kind": "drawing", "alt": "A table with five lines and an empty column for the answer. A: the nuclei pull on each electron. B: each electron feels the mean cloud of the others. C: electrons with equal spins keep apart. D: electrons with opposite spins keep out of each other's way at each moment. E: two clouds far apart lean together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure q2-02-memory-is-a-price-too from figs/Q2/q2-02-memory-is-a-price-too.py, function memory; fig:lev-memory -->
-<metadata id="m3-figure">{"name": "q2-02-memory-is-a-price-too", "source": "figs/Q2/q2-02-memory-is-a-price-too.py", "function": "memory", "labels": ["fig:lev-memory"], "sha256": "19d843b6de3889034b56a2e3f1ff39d3a3531b56fb0e2f16745b56c977b22d79", "kind": "graph", "alt": "A graph with the number of functions from 10 to 10 000 to the right and the memory upwards, from a kilobyte to a petabyte, both on scales with steps of ten. Four straight lines: the cloud with slope 2, the fitted pushes with slope 3, the double lifts and all pushes with slope 4. Two dashed lines mark 16 gigabytes and 1 terabyte. All pushes pass 16 gigabytes near 360 functions."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-memory-is-a-price-too", "source": "figs/Q2/q2-02-memory-is-a-price-too.py", "function": "memory", "labels": ["fig:lev-memory"], "sha256": "57d0abe6486b5eedc7887940d7b5c53342055c5d3af7bd6763c1f7a83351e1d2", "kind": "graph", "alt": "A graph with the number of functions from 10 to 10 000 to the right and the memory upwards, from a kilobyte to a petabyte, both on scales with steps of ten. Four straight lines: the cloud with slope 2, the fitted pushes with slope 3, the double lifts and all pushes with slope 4. Two dashed lines mark 16 gigabytes and 1 terabyte. All pushes pass 16 gigabytes near 360 functions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

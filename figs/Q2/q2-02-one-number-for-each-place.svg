@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-02-one-number-for-each-place from figs/Q2/q2-02-one-number-for-each-place.py, function density; fig:lev-density -->
-<metadata id="m3-figure">{"name": "q2-02-one-number-for-each-place", "source": "figs/Q2/q2-02-one-number-for-each-place.py", "function": "density", "labels": ["fig:lev-density"], "sha256": "e12d6b2a7f1007b9c6a8a257af1ab0639aa681248c78c01ba987682bcdc17108", "kind": "drawing", "alt": "Left, a cloud of dots in the shape of a water molecule, dense around the oxygen and less dense around the two hydrogens. Right, the same cloud cut into square boxes, darker where the density is larger. An arrow leads from one box to the words: density in, energy of this box out. Under it stands: add all boxes."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-one-number-for-each-place", "source": "figs/Q2/q2-02-one-number-for-each-place.py", "function": "density", "labels": ["fig:lev-density"], "sha256": "26ee7b758bc80ca7e5861672d7ff22ea92a5372865f55adfe8ddf282b2d315d9", "kind": "drawing", "alt": "Left, a cloud of dots in the shape of a water molecule, dense around the oxygen and less dense around the two hydrogens. Right, the same cloud cut into square boxes, darker where the density is larger. An arrow leads from one box to the words: density in, energy of this box out. Under it stands: add all boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

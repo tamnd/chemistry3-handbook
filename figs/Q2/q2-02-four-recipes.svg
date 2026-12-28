@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure q2-02-four-recipes from figs/Q2/q2-02-four-recipes.py, function recipes; fig:lev-recipes -->
-<metadata id="m3-figure">{"name": "q2-02-four-recipes", "source": "figs/Q2/q2-02-four-recipes.py", "function": "recipes", "labels": ["fig:lev-recipes"], "sha256": "1800b0ef020a2289254eac5c0485f1e0290e30659963ed31edcd604df76bd99b", "kind": "drawing", "alt": "A table with four lines. LDA looks at the density, takes nothing from HF and has no constant fitted to molecules. PBE looks also at the slope, takes nothing from HF, no fitted constant. B3LYP takes 20 percent of the exchange from HF and has three constants. wB97X-V takes a small share near an electron and all of it far away, looks at two places at once, and has ten constants."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-four-recipes", "source": "figs/Q2/q2-02-four-recipes.py", "function": "recipes", "labels": ["fig:lev-recipes"], "sha256": "6613d447766890d908e28d0145c8de69baae18a52d0215fa70b5988c3532670b", "kind": "drawing", "alt": "A table with four lines. LDA looks at the density, takes nothing from HF and has no constant fitted to molecules. PBE looks also at the slope, takes nothing from HF, no fitted constant. B3LYP takes 20 percent of the exchange from HF and has three constants. wB97X-V takes a small share near an electron and all of it far away, looks at two places at once, and has ten constants."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

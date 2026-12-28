@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure q2-03-functions-on-oxygen from figs/Q2/q2-03-functions-on-oxygen.py, function grid; fig:bas-functions-on-oxygen -->
-<metadata id="m3-figure">{"name": "q2-03-functions-on-oxygen", "source": "figs/Q2/q2-03-functions-on-oxygen.py", "function": "grid", "labels": ["fig:bas-functions-on-oxygen"], "sha256": "1f3289295a4edd72313e69de3405aaf31058ddc6e7f8b0dcf9b143e8d4ba2910", "kind": "orbital", "alt": "A grid with small clouds. The rows are the kinds s, p, d, f and g with 1, 3, 5, 7 and 9 functions. The first column has three s, two p and one d, 14 functions, cc-pVDZ. The second adds one each of s, p, d and f, 16 functions, for cc-pVTZ. The third adds one each of s, p, d, f and g, 25 functions, for cc-pVQZ."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-functions-on-oxygen", "source": "figs/Q2/q2-03-functions-on-oxygen.py", "function": "grid", "labels": ["fig:bas-functions-on-oxygen"], "sha256": "927c7a47d5d86ded37ae37b90fd81b11d3ced9a963535a009cc75847a3b1e029", "kind": "orbital", "alt": "A grid with small clouds. The rows are the kinds s, p, d, f and g with 1, 3, 5, 7 and 9 functions. The first column has three s, two p and one d, 14 functions, cc-pVDZ. The second adds one each of s, p, d and f, 16 functions, for cc-pVTZ. The third adds one each of s, p, d, f and g, 25 functions, for cc-pVQZ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

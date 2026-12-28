@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.9pt" height="172.87pt" viewBox="0 0 349.9 172.87">
 <!-- figure q2-02-check-defend-a-choice from figs/Q2/q2-02-check-defend-a-choice.py, function cards; fig:lev-defend -->
-<metadata id="m3-figure">{"name": "q2-02-check-defend-a-choice", "source": "figs/Q2/q2-02-check-defend-a-choice.py", "function": "cards", "labels": ["fig:lev-defend"], "sha256": "006e3f96921a8148e17a3f6b9633f7b0182ab85ca6101ab0e3d33d56995f5721", "kind": "drawing", "alt": "Three cards. 1: the structure of hexane by PBE-D4/def2-SVP, because the same level gave a good structure for butane, which is known. 2: the pull between two water molecules by B3LYP/6-31G*, because everybody uses it. 3: a reaction energy by B3LYP-D4/def2-TZVP for both sides, because the errors for similar reactions are known."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-check-defend-a-choice", "source": "figs/Q2/q2-02-check-defend-a-choice.py", "function": "cards", "labels": ["fig:lev-defend"], "sha256": "8bc093d29f93301ad188e80d062c1b67e0d24f6a5fce91f2035f28a5fec226f6", "kind": "drawing", "alt": "Three cards. 1: the structure of hexane by PBE-D4/def2-SVP, because the same level gave a good structure for butane, which is known. 2: the pull between two water molecules by B3LYP/6-31G*, because everybody uses it. 3: a reaction energy by B3LYP-D4/def2-TZVP for both sides, because the errors for similar reactions are known."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

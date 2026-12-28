@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.47pt" viewBox="0 0 378.1 205.47">
 <!-- figure q2-03-loose-electron-of-an-ion from figs/Q2/q2-03-loose-electron-of-an-ion.py, function chloride; fig:bas-chloride -->
-<metadata id="m3-figure">{"name": "q2-03-loose-electron-of-an-ion", "source": "figs/Q2/q2-03-loose-electron-of-an-ion.py", "function": "chloride", "labels": ["fig:bas-chloride"], "sha256": "7ad600995d49196a401a8f123a7945e2645ee52bf39fd4ed6c9def864466ce26", "kind": "graph", "alt": "A graph with the distance from the nucleus from 200 to 500 picometres to the right and the electrons in a thin shell upwards. Four falling curves. The curves of the two sets without wide functions fall to zero sooner than the curves of the two sets with them."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-loose-electron-of-an-ion", "source": "figs/Q2/q2-03-loose-electron-of-an-ion.py", "function": "chloride", "labels": ["fig:bas-chloride"], "sha256": "3a71f04d2f14b8a9a5db25702f457714fd1a651a984feb8660f86340b67af392", "kind": "graph", "alt": "A graph with the distance from the nucleus from 200 to 500 picometres to the right and the electrons in a thin shell upwards. Four falling curves. The curves of the two sets without wide functions fall to zero sooner than the curves of the two sets with them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

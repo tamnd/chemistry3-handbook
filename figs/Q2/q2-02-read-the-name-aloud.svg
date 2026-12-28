@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure q2-02-read-the-name-aloud from figs/Q2/q2-02-read-the-name-aloud.py, function name; fig:lev-read-aloud -->
-<metadata id="m3-figure">{"name": "q2-02-read-the-name-aloud", "source": "figs/Q2/q2-02-read-the-name-aloud.py", "function": "name", "labels": ["fig:lev-read-aloud"], "sha256": "f83abee7498e8e1a63f589ffe98396bc2d0f86f58205e2cc98060164621d08ce", "kind": "drawing", "alt": "The name B3LYP-D4/def2-TZVP//GFN2-xTB in large letters, cut into four coloured pieces. Under each piece stands its meaning: the method B3LYP, the correction D4 for the far pull, the set def2-TZVP, and GFN2-xTB, which found the structure. A bracket over the first three says energy, one over the last says structure."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-read-the-name-aloud", "source": "figs/Q2/q2-02-read-the-name-aloud.py", "function": "name", "labels": ["fig:lev-read-aloud"], "sha256": "7b3a0eb0f4cb8df315709736df0ec45edcb7cd9630e45449b245fade056414f3", "kind": "drawing", "alt": "The name B3LYP-D4/def2-TZVP//GFN2-xTB in large letters, cut into four coloured pieces. Under each piece stands its meaning: the method B3LYP, the correction D4 for the far pull, the set def2-TZVP, and GFN2-xTB, which found the structure. A bracket over the first three says energy, one over the last says structure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

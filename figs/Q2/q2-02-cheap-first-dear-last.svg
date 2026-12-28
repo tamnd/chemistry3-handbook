@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure q2-02-cheap-first-dear-last from figs/Q2/q2-02-cheap-first-dear-last.py, function gates; fig:lev-gates -->
-<metadata id="m3-figure">{"name": "q2-02-cheap-first-dear-last", "source": "figs/Q2/q2-02-cheap-first-dear-last.py", "function": "gates", "labels": ["fig:lev-gates"], "sha256": "f59b8bd6d6f40572e972ee1cc37c8205a3a1ce9261f0625b0d6a66a3a54851ce", "kind": "drawing", "alt": "Points stream from the left through three gates. 2000 shapes reach the first gate, GFN2-xTB. 20 reach the second, a functional, and 3 reach the third, CCSD(T). Under the gates stand bars for the price of one shape: a thin one, a middle one and a high one."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-cheap-first-dear-last", "source": "figs/Q2/q2-02-cheap-first-dear-last.py", "function": "gates", "labels": ["fig:lev-gates"], "sha256": "11311e2a32ec017fb2a532dd1561e685a4f347839c97e5d9ff7b8f368d04a094", "kind": "drawing", "alt": "Points stream from the left through three gates. 2000 shapes reach the first gate, GFN2-xTB. 20 reach the second, a functional, and 3 reach the third, CCSD(T). Under the gates stand bars for the price of one shape: a thin one, a middle one and a high one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

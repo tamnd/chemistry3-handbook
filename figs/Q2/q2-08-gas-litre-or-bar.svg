@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure q2-08-gas-litre-or-bar from figs/Q2/q2-08-gas-litre-or-bar.py, function chart; fig:sur-gas-litre-or-bar -->
-<metadata id="m3-figure">{"name": "q2-08-gas-litre-or-bar", "source": "figs/Q2/q2-08-gas-litre-or-bar.py", "function": "chart", "labels": ["fig:sur-gas-litre-or-bar"], "sha256": "cafaf3035b73f36aa4ab4ad22982c97f5c732c58435e2fef2b37885faeafe2f5", "kind": "energy-profile", "alt": "Three levels of the Gibbs energy of methane. Lowest, gas at 1 bar with 0.040 mol/L, drawn as a box with one dot. Above it by 7.96 kJ/mol, gas at 1 mol/L, a box with 25 dots. Above that by 8.37, methane in water at 1 mol/L, a blue box with 25 dots. A long arrow from the lowest to the highest level is marked 16.33."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-gas-litre-or-bar", "source": "figs/Q2/q2-08-gas-litre-or-bar.py", "function": "chart", "labels": ["fig:sur-gas-litre-or-bar"], "sha256": "1c1570957b19c48f22db343f4e5c1244ebfcfc3ec37fdfedb697bb1308b158ba", "kind": "energy-profile", "alt": "Three levels of the Gibbs energy of methane. Lowest, gas at 1 bar with 0.040 mol/L, drawn as a box with one dot. Above it by 7.96 kJ/mol, gas at 1 mol/L, a box with 25 dots. Above that by 8.37, methane in water at 1 mol/L, a blue box with 25 dots. A long arrow from the lowest to the highest level is marked 16.33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

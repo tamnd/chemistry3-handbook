@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure q2-02-twice-as-large from figs/Q2/q2-02-twice-as-large.py, function squares; fig:lev-twice -->
-<metadata id="m3-figure">{"name": "q2-02-twice-as-large", "source": "figs/Q2/q2-02-twice-as-large.py", "function": "squares", "labels": ["fig:lev-twice"], "sha256": "2d88236e73a285d0493292d42700a1ab2173e61c91bc128b4075de6e8e5971b0", "kind": "drawing", "alt": "Five squares whose areas stand for times: 1 for the small molecule, then 8, 16, 32 and 128 for a molecule of twice the size with the powers 3, 4, 5 and 7. The last square is by far the largest."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-twice-as-large", "source": "figs/Q2/q2-02-twice-as-large.py", "function": "squares", "labels": ["fig:lev-twice"], "sha256": "798a4ee3cd19ca27bd07397ca85e54a60cb58eec438b680928a7192a2ae494e0", "kind": "drawing", "alt": "Five squares whose areas stand for times: 1 for the small molecule, then 8, 16, 32 and 128 for a molecule of twice the size with the powers 3, 4, 5 and 7. The last square is by far the largest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

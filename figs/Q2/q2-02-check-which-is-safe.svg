@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="174.32pt" viewBox="0 0 367.64 174.32">
 <!-- figure q2-02-check-which-is-safe from figs/Q2/q2-02-check-which-is-safe.py, function four; fig:lev-safe -->
-<metadata id="m3-figure">{"name": "q2-02-check-which-is-safe", "source": "figs/Q2/q2-02-check-which-is-safe.py", "function": "four", "labels": ["fig:lev-safe"], "sha256": "c975c4e7a41565d2e119a0550cb1c3a50719f51f12916799fb80e16980bae954", "kind": "molecule-3d", "alt": "Four panels with ball and stick models. A: ethanol in its own shape. B: water in its own shape. C: two hydrogen atoms at a distance of 300 pm, joined by a dashed line. D: ethene, with one half turned by a right angle against the other."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-check-which-is-safe", "source": "figs/Q2/q2-02-check-which-is-safe.py", "function": "four", "labels": ["fig:lev-safe"], "sha256": "e175b9d83903202dee7fa0e24da55f09ed34ace611d7bf10fa747cce76380d86", "kind": "molecule-3d", "alt": "Four panels with ball and stick models. A: ethanol in its own shape. B: water in its own shape. C: two hydrogen atoms at a distance of 300 pm, joined by a dashed line. D: ethene, with one half turned by a right angle against the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

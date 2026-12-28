@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.04pt" height="226.87pt" viewBox="0 0 354.04 226.87">
 <!-- figure q2-02-ladder-of-functionals from figs/Q2/q2-02-ladder-of-functionals.py, function ladder; fig:lev-ladder -->
-<metadata id="m3-figure">{"name": "q2-02-ladder-of-functionals", "source": "figs/Q2/q2-02-ladder-of-functionals.py", "function": "ladder", "labels": ["fig:lev-ladder"], "sha256": "1b0f0e8092f0cc6564bcf6771e25858d05b7876f1887be8f32ac9a9ae6cd6567", "kind": "drawing", "alt": "A ladder with five rungs. On the ground stands HF without correlation. The rungs from the bottom: the density, with LDA; its slope, with PBE; the motion in the orbitals, without one of ours; exchange from HF, with B3LYP and wB97X-V; the empty levels, without one of ours. A dashed line at the top is the exact answer."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-ladder-of-functionals", "source": "figs/Q2/q2-02-ladder-of-functionals.py", "function": "ladder", "labels": ["fig:lev-ladder"], "sha256": "5407be91ca98f02f36a7bb75c31dafc6448ef0d3a1b30ad6156e3533715fceab", "kind": "drawing", "alt": "A ladder with five rungs. On the ground stands HF without correlation. The rungs from the bottom: the density, with LDA; its slope, with PBE; the motion in the orbitals, without one of ours; exchange from HF, with B3LYP and wB97X-V; the empty levels, without one of ours. A dashed line at the top is the exact answer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure q2-02-mp2-in-one-picture from figs/Q2/q2-02-mp2-in-one-picture.py, function sums; fig:lev-mp2 -->
-<metadata id="m3-figure">{"name": "q2-02-mp2-in-one-picture", "source": "figs/Q2/q2-02-mp2-in-one-picture.py", "function": "sums", "labels": ["fig:lev-mp2"], "sha256": "1378352778c2330bc50b468bfb57019e513f2694020b1e62c0931ab8774c6119", "kind": "drawing", "alt": "Four lifts of a pair side by side. Each has a lower level, an empty upper level and an arrow for the gap between them, with the numbers of the tie and the gap. Under each a red bar hangs down, as long as the tie squared over the gap: 2.5, 1.0, 1.8 and 0.4 thousandths of a hartree. On the right the four bars hang under each other, together 5.7."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-mp2-in-one-picture", "source": "figs/Q2/q2-02-mp2-in-one-picture.py", "function": "sums", "labels": ["fig:lev-mp2"], "sha256": "e8e6fb75670c7ed3e31864f1971e54b1c82c81ab99b558c581877f4d8b4778a6", "kind": "drawing", "alt": "Four lifts of a pair side by side. Each has a lower level, an empty upper level and an arrow for the gap between them, with the numbers of the tie and the gap. Under each a red bar hangs down, as long as the tie squared over the gap: 2.5, 1.0, 1.8 and 0.4 thousandths of a hartree. On the right the four bars hang under each other, together 5.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-08-problem-first-layer from figs/Q2/q2-08-problem-first-layer.py, function chart; fig:sur-problem-first-layer -->
-<metadata id="m3-figure">{"name": "q2-08-problem-first-layer", "source": "figs/Q2/q2-08-problem-first-layer.py", "function": "chart", "labels": ["fig:sur-problem-first-layer"], "sha256": "dcdb13d1c8f427284837003de20b559518a605befcd0b4b81f686971500f4e66", "kind": "drawing", "alt": "Left, a chloride ion with a radius of 181 pm inside a blue ring that ends at 362 pm. Right, one water molecule on the same scale: a red ball of 152 pm with two hydrogen balls of 120 pm that stick out of it. It is about as large as the ring is wide. A bar shows 200 pm."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-problem-first-layer", "source": "figs/Q2/q2-08-problem-first-layer.py", "function": "chart", "labels": ["fig:sur-problem-first-layer"], "sha256": "d03bbcdb3fbdcb6616a492dd63fcc782a59b5c9d5217d612584c05efacdf9d8f", "kind": "drawing", "alt": "Left, a chloride ion with a radius of 181 pm inside a blue ring that ends at 362 pm. Right, one water molecule on the same scale: a red ball of 152 pm with two hydrogen balls of 120 pm that stick out of it. It is about as large as the ring is wide. A bar shows 200 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

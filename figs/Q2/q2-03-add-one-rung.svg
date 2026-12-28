@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure q2-03-add-one-rung from figs/Q2/q2-03-add-one-rung.py, function rung; fig:bas-add-rung -->
-<metadata id="m3-figure">{"name": "q2-03-add-one-rung", "source": "figs/Q2/q2-03-add-one-rung.py", "function": "rung", "labels": ["fig:bas-add-rung"], "sha256": "256e2c8099b2979d9b6e53fbab70928d4c22243d9b8e104368b58d9fa7ea05f4", "kind": "graph", "alt": "Three groups of bars on a scale with equal steps for equal factors: the HF energy, the dipole moment and the polarizability. Each group has a bar for the step from D to T, from T to Q and from Q to 5. The bars of the HF energy are by far the shortest."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-add-one-rung", "source": "figs/Q2/q2-03-add-one-rung.py", "function": "rung", "labels": ["fig:bas-add-rung"], "sha256": "08658584b229d6c2dfad96f71afb7a5bd3ab0aa0f7106ed5f696b9e45503f2aa", "kind": "graph", "alt": "Three groups of bars on a scale with equal steps for equal factors: the HF energy, the dipole moment and the polarizability. Each group has a bar for the step from D to T, from T to Q and from Q to 5. The bars of the HF energy are by far the shortest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

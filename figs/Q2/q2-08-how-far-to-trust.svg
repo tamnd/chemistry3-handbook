@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-08-how-far-to-trust from figs/Q2/q2-08-how-far-to-trust.py, function chart; fig:sur-how-far -->
-<metadata id="m3-figure">{"name": "q2-08-how-far-to-trust", "source": "figs/Q2/q2-08-how-far-to-trust.py", "function": "chart", "labels": ["fig:sur-how-far"], "sha256": "276825818e5b1ce1107f0f7b921215b141692906e686fc5f5e3095f5672fc8a4", "kind": "graph", "alt": "Bars on a scale from 0 to 50 kJ/mol. A small neutral molecule: 2.5 to 4. A difference between two similar ones: no fixed number, the errors cancel in part. A single ion: 17. A reaction in which the charge moves: 49, the gap between two calculations with a box of water. Below, a factor of ten in an equilibrium constant: 5.7."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-how-far-to-trust", "source": "figs/Q2/q2-08-how-far-to-trust.py", "function": "chart", "labels": ["fig:sur-how-far"], "sha256": "2354935a809c1c734183cd9ccd78435435c7cfb8fc394ff0f9060259fd206780", "kind": "graph", "alt": "Bars on a scale from 0 to 50 kJ/mol. A small neutral molecule: 2.5 to 4. A difference between two similar ones: no fixed number, the errors cancel in part. A single ion: 17. A reaction in which the charge moves: 49, the gap between two calculations with a box of water. Below, a factor of ten in an equilibrium constant: 5.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

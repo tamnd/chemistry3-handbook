@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="151.27pt" viewBox="0 0 359 151.27">
 <!-- figure q2-03-check-which-has-more-bells from figs/Q2/q2-03-check-which-has-more-bells.py, function more; fig:bas-more-bells -->
-<metadata id="m3-figure">{"name": "q2-03-check-which-has-more-bells", "source": "figs/Q2/q2-03-check-which-has-more-bells.py", "function": "more", "labels": ["fig:bas-more-bells"], "sha256": "9d125aab7c39e6509f69056cf4792da459df038f8e6692584ece86a534244998", "kind": "graph", "alt": "Two graphs, A and B, each with the function of hydrogen dashed and one copy solid, from 0 to 250 pm. At the nucleus copy A reaches 0.69 and copy B 0.80 of the height of the function."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-check-which-has-more-bells", "source": "figs/Q2/q2-03-check-which-has-more-bells.py", "function": "more", "labels": ["fig:bas-more-bells"], "sha256": "ed30fdde916707381f0c4053b65023d1c39b3f78467b33142a8a9eccb6c43ae0", "kind": "graph", "alt": "Two graphs, A and B, each with the function of hydrogen dashed and one copy solid, from 0 to 250 pm. At the nucleus copy A reaches 0.69 and copy B 0.80 of the height of the function."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

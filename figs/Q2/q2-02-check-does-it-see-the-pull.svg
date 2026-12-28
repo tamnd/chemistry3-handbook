@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="194.47pt" viewBox="0 0 359 194.47">
 <!-- figure q2-02-check-does-it-see-the-pull from figs/Q2/q2-02-check-does-it-see-the-pull.py, function four; fig:lev-pull -->
-<metadata id="m3-figure">{"name": "q2-02-check-does-it-see-the-pull", "source": "figs/Q2/q2-02-check-does-it-see-the-pull.py", "function": "four", "labels": ["fig:lev-pull"], "sha256": "c9a947293b4281414ed730d92a8dd111a8ffaf5df97899b9af78773ecf683e24", "kind": "graph", "alt": "Four curves of the energy against the distance of two argon atoms. All rise steeply at short distances. A and C go under zero and have a valley near 400 pm. B and D stay above zero and fall evenly to it."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-check-does-it-see-the-pull", "source": "figs/Q2/q2-02-check-does-it-see-the-pull.py", "function": "four", "labels": ["fig:lev-pull"], "sha256": "36e639a9d80444cad309000b661aa1efcf0dc04f45130caeab8af80314d3f153", "kind": "graph", "alt": "Four curves of the energy against the distance of two argon atoms. All rise steeply at short distances. A and C go under zero and have a valley near 400 pm. B and D stay above zero and fall evenly to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

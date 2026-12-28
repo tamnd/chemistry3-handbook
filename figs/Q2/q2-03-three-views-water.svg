@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure q2-03-three-views-water from figs/Q2/q2-03-three-views-water.py, function views; fig:bas-three-views -->
-<metadata id="m3-figure">{"name": "q2-03-three-views-water", "source": "figs/Q2/q2-03-three-views-water.py", "function": "views", "labels": ["fig:bas-three-views"], "sha256": "d407a6cded53ffee8a3e68dcb22169f7e9ae69d79a6108ec43ec9419acf2602c", "kind": "three-views", "alt": "Three panels. What you see: a drop of water that hangs from a tap. What the particles do: seven water molecules in all directions. What the symbols say: the three nuclei of one molecule with small clouds of functions on them, and under it psi equals c1 chi 1 plus c2 chi 2 and so on to cK chi K."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-three-views-water", "source": "figs/Q2/q2-03-three-views-water.py", "function": "views", "labels": ["fig:bas-three-views"], "sha256": "b1a43d9d9c092e747b0a59860719b842b37fd6f95cc65da6324eb9d0182fc82a", "kind": "three-views", "alt": "Three panels. What you see: a drop of water that hangs from a tap. What the particles do: seven water molecules in all directions. What the symbols say: the three nuclei of one molecule with small clouds of functions on them, and under it psi equals c1 chi 1 plus c2 chi 2 and so on to cK chi K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

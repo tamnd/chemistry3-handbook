@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.71pt" height="162.07pt" viewBox="0 0 348.71 162.07">
 <!-- figure q2-02-gold-with-a-label from figs/Q2/q2-02-gold-with-a-label.py, function gold; fig:lev-gold -->
-<metadata id="m3-figure">{"name": "q2-02-gold-with-a-label", "source": "figs/Q2/q2-02-gold-with-a-label.py", "function": "gold", "labels": ["fig:lev-gold"], "sha256": "72ae58b4ba47440a21bf8f71c749ddf7dc8286bd55d5d5d552a6dd58a12e6d61", "kind": "drawing", "alt": "A bar of gold with the name CCSD(T) on it. A label hangs on it by a string and says: good for one leading determinant, with a large set, for a small molecule. Under it stands: not for stretched bonds."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-gold-with-a-label", "source": "figs/Q2/q2-02-gold-with-a-label.py", "function": "gold", "labels": ["fig:lev-gold"], "sha256": "44b80e83bcf616e2283dcd606d8393cafe58abdb452d888cf839ccefa4ef2768", "kind": "drawing", "alt": "A bar of gold with the name CCSD(T) on it. A label hangs on it by a string and says: good for one leading determinant, with a large set, for a small molecule. Under it stands: not for stretched bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

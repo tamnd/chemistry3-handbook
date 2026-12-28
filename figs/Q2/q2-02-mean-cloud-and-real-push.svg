@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-02-mean-cloud-and-real-push from figs/Q2/q2-02-mean-cloud-and-real-push.py, function clouds; fig:lev-mean-cloud -->
-<metadata id="m3-figure">{"name": "q2-02-mean-cloud-and-real-push", "source": "figs/Q2/q2-02-mean-cloud-and-real-push.py", "function": "clouds", "labels": ["fig:lev-mean-cloud"], "sha256": "d88924563bd4b38830e16c5863ebeacb9b48de19b74a6d0aff7fbe5dabb29cda", "kind": "drawing", "alt": "Four small atoms with a nucleus in the middle. In the two on the left one electron is a point, first on the left and then on the right of the nucleus, and the cloud of the other electron is the same round cloud both times. In the two on the right the cloud lies on the side away from the electron."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-mean-cloud-and-real-push", "source": "figs/Q2/q2-02-mean-cloud-and-real-push.py", "function": "clouds", "labels": ["fig:lev-mean-cloud"], "sha256": "c27166d6658521dc660308301666f0b0fdee73f7c807ca137534995504618b21", "kind": "drawing", "alt": "Four small atoms with a nucleus in the middle. In the two on the left one electron is a point, first on the left and then on the right of the nucleus, and the cloud of the other electron is the same round cloud both times. In the two on the right the cloud lies on the side away from the electron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.79pt" height="162.07pt" viewBox="0 0 366.79 162.07">
 <!-- figure q2-03-error-energy-settled from figs/Q2/q2-03-error-energy-settled.py, function settled; fig:bas-energy-settled -->
-<metadata id="m3-figure">{"name": "q2-03-error-energy-settled", "source": "figs/Q2/q2-03-error-energy-settled.py", "function": "settled", "labels": ["fig:bas-energy-settled"], "sha256": "dc141bb164b2e5464ef2a8c16a439950cd4b321c0afb6603c0ac50ba1958a64d", "kind": "graph", "alt": "Six bars. The three upper ones, for the energy in cc-pVDZ, cc-pVTZ and cc-pVQZ, all reach the line at 100 percent. The three lower ones, for the polarizability in the same sets, end before the line, the first of them far before it."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-error-energy-settled", "source": "figs/Q2/q2-03-error-energy-settled.py", "function": "settled", "labels": ["fig:bas-energy-settled"], "sha256": "6b8d496ef5d667e58b3562e059899ca9c612dfefa92046c9e830d46113521943", "kind": "graph", "alt": "Six bars. The three upper ones, for the energy in cc-pVDZ, cc-pVTZ and cc-pVQZ, all reach the line at 100 percent. The three lower ones, for the polarizability in the same sets, end before the line, the first of them far before it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

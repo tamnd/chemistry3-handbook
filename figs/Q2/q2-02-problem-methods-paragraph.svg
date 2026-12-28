@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure q2-02-problem-methods-paragraph from figs/Q2/q2-02-problem-methods-paragraph.py, function paragraph; fig:lev-paragraph -->
-<metadata id="m3-figure">{"name": "q2-02-problem-methods-paragraph", "source": "figs/Q2/q2-02-problem-methods-paragraph.py", "function": "paragraph", "labels": ["fig:lev-paragraph"], "sha256": "b4b37e14a95e8b4134039463f2cd52759053d633a08d1b7e271b9f3f06a33d10", "kind": "drawing", "alt": "A page with a paragraph: All structures were found by B3LYP-D4 in the set def2-SVP. Their energies were computed by B3LYP-D4 in the set def2-TZVP. For the product, which has more atoms, the smaller set was used also for the energy. All molecules have the charge 0 and no unpaired electrons. We used the program PySCF, version 2.14."}</metadata>
+<metadata id="m3-figure">{"name": "q2-02-problem-methods-paragraph", "source": "figs/Q2/q2-02-problem-methods-paragraph.py", "function": "paragraph", "labels": ["fig:lev-paragraph"], "sha256": "6b011b799a52e628fec59122186017405abe1acee66bf6d5392c819379eb632c", "kind": "drawing", "alt": "A page with a paragraph: All structures were found by B3LYP-D4 in the set def2-SVP. Their energies were computed by B3LYP-D4 in the set def2-TZVP. For the product, which has more atoms, the smaller set was used also for the energy. All molecules have the charge 0 and no unpaired electrons. We used the program PySCF, version 2.14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
