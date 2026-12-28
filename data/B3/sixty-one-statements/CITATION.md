@@ -8,6 +8,7 @@ Carolyn Brokowski, "Do CRISPR Germline Ethics Statements Cut It?", *The CRISPR J
 
 - `extract/statements.csv`: one row for each statement, in the order and with the numbers of the article. The columns are the number, the region, the year, the group and nine questions. In these, `+` means "expressly stated", `-` means "expressly denied" and `0` means "not expressly addressed or ambiguous".
 - `fetch.py` checks the counts. With a folder it gets the page of the article and compares its table with ours.
+- `SHA256SUMS` has the checksums of these two files and none of the page of the article. The page around the table can change while the table stays the same, so `fetch.py` compares the table.
 
 ## What we changed
 
