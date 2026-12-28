@@ -6,7 +6,7 @@ The window with its crack is still in the frame. The stress at the end of the cr
 
 ## Two accounts {#sec:tou-two-accounts}
 
-A crack that grows makes new surface, and surface costs energy. It has to come from somewhere. Look at the plate. It has been pulled, so it is a loaded spring, with $\sigma^2/2E$ in every cubic metre (@eq:tou-spring-energy). When the crack opens, the glass beside it can no longer be pulled across the gap. This part of the spring relaxes and gives its energy back.
+A crack that grows makes new surface, and surface costs energy. It has to come from somewhere. Look at the plate. It has been pulled, so it is a loaded spring, with $\sigma^2/2E$ in every cubic metre @eq:tou-spring-energy. When the crack opens, the glass beside it can no longer be pulled across the gap. This part of the spring relaxes and gives its energy back.
 
 So there are two accounts. How does each of them grow with the length of the crack?
 

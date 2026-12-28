@@ -10,3 +10,4 @@ open: true
 note: "Read, with the page pictures of Tables I and II. Free for public use. The numbers of loads are means of repeated tests."
 uses:
   M3/13: "The crack that grows with the number of loads; the toughness of thin sheet; the data set M3/fatigue-naca."
+  M3/99: "A line in the list of the data, on the page of credits."

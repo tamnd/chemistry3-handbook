@@ -11,3 +11,4 @@ open: true
 note: "CC BY 4.0. Two of the files are in data/P8/latex-forces. The paper to the data is not open and was not read."
 uses:
   P8/11: "A latex with a plus charge and a minus ion that sticks to it, which turns the charge around."
+  P8/99: "The source of data/P8/latex-forces, on the page with the data."

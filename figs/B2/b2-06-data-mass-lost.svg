@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-06-data-mass-lost from figs/B2/b2-06-labs.py, function lost; fig:fer-mass-lost -->
-<metadata id="m3-figure">{"name": "b2-06-data-mass-lost", "source": "figs/B2/b2-06-labs.py", "function": "lost", "labels": ["fig:fer-mass-lost"], "sha256": "455561e401f7e71db351651c84a2f42a40e8277a08328140f5a05dc8b8292c47", "kind": "graph", "alt": "Two graphs against the time in minutes. Left, the foam: 0, 1.0, 3.2, 5.0, 5.6, 5.4 and 5.0 centimetres. Right, the gas that has gone: it rises all the time to 1.0 gram at 40 minutes and 1.8 grams at 60. A dashed line stands at 5.1 grams."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-data-mass-lost", "source": "figs/B2/b2-06-labs.py", "function": "lost", "labels": ["fig:fer-mass-lost"], "sha256": "04b5bc2de93ee6bdeddb512f6bc3d5e9ad9d95c0f7cd4d4fdfac326bd37deb1b", "kind": "graph", "alt": "Two graphs against the time in minutes. Left, the foam: 0, 1.0, 3.2, 5.0, 5.6, 5.4 and 5.0 centimetres. Right, the gas that has gone: it rises all the time to 1.0 gram at 40 minutes and 1.8 grams at 60. A dashed line stands at 5.1 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t3-02-first-step-first from figs/T3/t3-02-first-step-first.py, function views; fig:hzx-first-step-first -->
-<metadata id="m3-figure">{"name": "t3-02-first-step-first", "source": "figs/T3/t3-02-first-step-first.py", "function": "views", "labels": ["fig:hzx-first-step-first"], "sha256": "ca0ac8757279d082025fed73062a780e3e736b3e4403ae294b78cd8c20749551", "kind": "graph", "alt": "A graph over 15 years with hours of work upwards. A level line at 1000 hours is the change of the substance, done once. A straight line from zero grows by 110 hours a year and ends at 1650. They meet at 9.1 years."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-first-step-first", "source": "figs/T3/t3-02-first-step-first.py", "function": "views", "labels": ["fig:hzx-first-step-first"], "sha256": "a2c5a4a24fbf2f98145b795b43c5d3778ec8dadae0bcf87ab7853126dc352b61", "kind": "graph", "alt": "A graph over 15 years with hours of work upwards. A level line at 1000 hours is the change of the substance, done once. A straight line from zero grows by 110 hours a year and ends at 1650. They meet at 9.1 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

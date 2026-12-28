@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-14-three-oxidation-numbers from figs/I3/i3-14-ways-to-break.py, function three; fig:cbl-three-numbers -->
-<metadata id="m3-figure">{"name": "i3-14-three-oxidation-numbers", "source": "figs/I3/i3-14-ways-to-break.py", "function": "three", "labels": ["fig:cbl-three-numbers"], "sha256": "34d45e3f8f215293094e0009ffdd8f70ced39aa09fc959bc64c634e872f91842", "kind": "story", "alt": "A table with four rows. Before the break cobalt +3, six d electrons, count 18. In halves +2, seven, 17 with the base and 15 without. The pair to the metal +1, eight, 18 and 16. The pair to carbon +3, six, 16 and 14."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-three-oxidation-numbers", "source": "figs/I3/i3-14-ways-to-break.py", "function": "three", "labels": ["fig:cbl-three-numbers"], "sha256": "97a04b7721a6b644c739a903a79aa93144f70e18c1d548385858f4ba05cc03ad", "kind": "story", "alt": "A table with four rows. Before the break cobalt +3, six d electrons, count 18. In halves +2, seven, 17 with the base and 15 without. The pair to the metal +1, eight, 18 and 16. The pair to carbon +3, six, 16 and 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

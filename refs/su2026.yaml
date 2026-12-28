@@ -11,3 +11,4 @@ open: true
 note: "Licence CC BY. Only the section on the tensile test and the sheet S2 were read. An extract stands in data/M3/soft-solids."
 uses:
   M3/04: "Five curves of polyethylene wire."
+  M3/99: "A line in the list of the data, on the page of credits."

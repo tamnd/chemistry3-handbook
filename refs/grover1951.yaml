@@ -13,3 +13,4 @@ note: "The table of the static tests was read: a sheet of steel 4130 has 117 000
 uses:
   M3/01: "The strength of one sheet of steel 4130 in two directions."
   M3/13: "The lives of the bars, their scatter and the two stresses in a row; the data set M3/fatigue-naca."
+  M3/99: "The lives of the bars of Table C, and a line in the list of the data."

@@ -1,0 +1,12 @@
+key: li2025pyrene
+type: article
+authors: [Wenlong Li, Stephen Awuku, Jenna N. Merk, Marc R. MacKinnon, Amy L. Stevens]
+title: "Excimer-Suppressed and Oxygen-Tolerant Photophysics of 'Arm-like' Substituted Pyrene Derivatives"
+journal: arXiv
+year: 2025
+url: "https://arxiv.org/abs/2509.14417"
+accessed: 2026-12-28
+open: true
+note: "The manuscript was read, not the version of the journal."
+uses:
+  P9/06: "Pyrene in toluene: the two bands, the concentration at which the second one appears, 332 ns without air, and a glow 17 times weaker with air."

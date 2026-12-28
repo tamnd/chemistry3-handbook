@@ -138,7 +138,7 @@ For @exr:nap-glow-in-two-steps. The numbers are invented.
 :::
 
 ::: exercise exr:nap-star-and-speed {level=3 kind=data}
-**Stronger and quicker?** Three photoacids lose their proton to water. The numbers are from two papers and a review [@hurley2021; @sulzner2025; @kaiser2021].
+**Stronger and quicker?** Three photoacids lose their proton to water. The numbers are from two reviews and a paper [@hurley2021; @sulzner2025; @kaiser2021].
 
 | Photoacid | p$K_\mathrm{a}^*$ | $k_\mathrm{PT}$, s⁻¹ |
 | --- | --- | --- |

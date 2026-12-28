@@ -128,7 +128,7 @@ A piece of dense alumina has grains of 0.5 µm. In the heat they grow to 5 µm. 
 - *(b)* How much energy gets free?
 - *(c)* If all of it stayed in the piece as heat, by how much would the piece get warmer? One mole takes up about 100 J for each kelvin.
 - *(d)* Someone says: "Then the piece could heat itself and go on without a furnace." What is wrong?
-- *(e)* At which grain size is the energy in the borders as large as in (b), but for growing to a single crystal?
+- *(e)* Another piece grows until it is one single crystal, and it sets free as much energy as you found in (b). How wide were its grains at the start?
 :::
 
 ::: exercise exr:rte-slope-of-a-line {level=3 kind=data}

@@ -203,7 +203,7 @@ Divide by the number of bars *minus one* in the standard deviation.
 
 *(c)* Mean 4.411, standard deviation 0.205. This gives 6,000 loads, while the shortest life was 15,900.
 
-*(d)* Eight of the ten bars lie close together, and one lies far away at 362,000. On a bell curve this bar would hardly ever come. Perhaps two different things broke these bars.
+*(d)* Nine of the ten bars lie between 54,000 and 117,000, and one lies far away at 362,000. On a bell curve this bar would hardly ever come. Perhaps two different things broke these bars.
 
 *(e)* From four bars the standard deviation itself is only a rough guess, and it is multiplied by three.
 :::

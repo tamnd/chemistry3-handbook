@@ -1,0 +1,68 @@
+# P9, chapter 14. The energy of one photon on a square of 7 by 7 pigments with the trap in the middle. The walk between neighbours is simulated in Python with a fixed seed (2688),
+# and it was chosen because it is short. The square is no picture of a real antenna. That the busy case ends as heat after 22 jumps is a choice of the figure.
+# The still picture is figs/P9/p9-14-way.py, p9-14-antenna-to-trap.
+inputs:
+  - key: n
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 22
+    step: 1
+    start: 0
+  - key: trap
+    label: {en: "Trap: 0 open, 1 busy", vi: "Bẫy: 0 mở, 1 bận"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: jumps
+    label: {en: "Jumps", vi: "Số bước nhảy"}
+    digits: 0
+  - key: pigments
+    label: {en: "Different pigments visited", vi: "Số sắc tố khác nhau đã ghé qua"}
+    digits: 0
+  - key: away
+    label: {en: "Jumps to the trap by the shortest way", vi: "Số bước tới bẫy theo đường ngắn nhất"}
+    digits: 0
+say:
+  start:
+    en: "A photon has just excited this pigment."
+    vi: "Một photon vừa kích thích sắc tố này."
+  wander:
+    en: "The energy jumps to a neighbour, and chance chooses which one. It does not know the way."
+    vi: "Năng lượng nhảy sang một sắc tố bên cạnh, và sự ngẫu nhiên quyết định đó là sắc tố nào. Nó không biết đường."
+  caught:
+    en: "It has met the open trap. An electron moves, and the walk is over."
+    vi: "Nó đã gặp bẫy mở. Một electron đi, và cuộc đi lang thang kết thúc."
+  past:
+    en: "It has met the trap, but the trap is busy with an electron from before. The energy wanders on."
+    vi: "Nó đã gặp bẫy, nhưng bẫy còn bận với một electron từ trước. Năng lượng đi lang thang tiếp."
+  heat:
+    en: "In this drawing it now ends as heat. It could also have ended as a red glow or as a triplet."
+    vi: "Trong hình này, nó kết thúc thành nhiệt. Nó cũng có thể đã thành ánh sáng đỏ hoặc trạng thái triplet."
+# From the same walk in Python.
+checks:
+  - in: {n: 0, trap: 0}
+    out: {jumps: 0, pigments: 1, away: 5, say: start}
+  - in: {n: 1, trap: 0}
+    out: {jumps: 1, pigments: 2, away: 4, say: wander}
+  - in: {n: 6, trap: 0}
+    out: {jumps: 6, pigments: 6, away: 5, say: wander}
+  - in: {n: 12, trap: 0}
+    out: {jumps: 12, pigments: 12, away: 1, say: wander}
+  - in: {n: 13, trap: 0}
+    out: {jumps: 13, pigments: 13, away: 0, say: caught}
+  - in: {n: 22, trap: 0}
+    out: {jumps: 13, pigments: 13, away: 0, say: caught}
+  - in: {n: 0, trap: 1}
+    out: {jumps: 0, pigments: 1, away: 5, say: start}
+  - in: {n: 12, trap: 1}
+    out: {jumps: 12, pigments: 12, away: 1, say: wander}
+  - in: {n: 13, trap: 1}
+    out: {jumps: 13, pigments: 13, away: 0, say: past}
+  - in: {n: 15, trap: 1}
+    out: {jumps: 15, pigments: 14, away: 0, say: past}
+  - in: {n: 21, trap: 1}
+    out: {jumps: 21, pigments: 18, away: 4, say: past}
+  - in: {n: 22, trap: 1}
+    out: {jumps: 22, pigments: 19, away: 3, say: heat}

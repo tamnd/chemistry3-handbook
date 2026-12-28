@@ -33,7 +33,7 @@ chbFigure("go-and-stop", (function () {
       [0, v.front].forEach(function (d) { out.push('<line class="axis" x1="' + S + '" x2="' + (S + 48) + '" y1="' + t.f2(y(d)) + '" y2="' + t.f2(y(d)) + '"/>'); });
       out.push('<ellipse rx="13" ry="7.8" cx="' + (S + 24) + '" cy="' + t.f2(y(m.first)) + '" fill-opacity="0.8" ' + ink("fill", BLUE) + "/>");
       out.push('<ellipse rx="9" ry="5" cx="' + (S + 24) + '" cy="' + t.f2(y(m.second)) + '" fill="#FFFFFF" fill-opacity="0.75" stroke-width="5" ' + ink("stroke", OCHRE) + "/>");
-      out.push(text("num", S + 54, y(v.front) + 4, vi ? "mép nước" : "front", "start"), text("num", S + 54, y(0) + 4, vi ? "vạch chì" : "start", "start"));
+      out.push(text("num", S + 54, y(v.front) + 4, vi ? "mép trước" : "front", "start"), text("num", S + 54, y(0) + 4, vi ? "xuất phát" : "start", "start"));
       return out.join("");
     },
   };

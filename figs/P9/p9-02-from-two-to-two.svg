@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p9-02-from-two-to-two from figs/P9/p9-02-streams.py, function pair; fig:jab-two-to-two -->
-<metadata id="m3-figure">{"name": "p9-02-from-two-to-two", "source": "figs/P9/p9-02-streams.py", "function": "pair", "labels": ["fig:jab-two-to-two"], "sha256": "8545644d5578d3faccfeca8bbdb89809229979fd56787dd003791f45836668e2", "kind": "drawing", "alt": "On the left two cards with what is measured: the yield of the glow and the lifetime. Arrows go from both cards to each of two cards on the right: the rate constant of the light is yield over lifetime, and the rate constant of the loss is one minus yield, over lifetime."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-from-two-to-two", "source": "figs/P9/p9-02-streams.py", "function": "pair", "labels": ["fig:jab-two-to-two"], "sha256": "6083f5bf812bbbf22fe207a273c4f8f5f357a424b62227f0d82ee6fbfea1b296", "kind": "drawing", "alt": "On the left two cards with what is measured: the yield of the glow and the lifetime. Arrows go from both cards to each of two cards on the right: the rate constant of the light is yield over lifetime, and the rate constant of the loss is one minus yield, over lifetime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

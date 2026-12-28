@@ -1,0 +1,1 @@
+- Fixed: in M3 Chapter 11 three answers (the lighter tile, the piece for the balance, the time of a printed line), one unclear question about grains, and the date of the first patent of printing in layers.

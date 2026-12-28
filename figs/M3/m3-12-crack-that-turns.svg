@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="227.07pt" viewBox="0 0 378.1 227.07">
 <!-- figure m3-12-crack-that-turns from figs/M3/m3-12-crack-that-turns.py, function turns; fig:ply-turning-crack -->
-<metadata id="m3-figure">{"name": "m3-12-crack-that-turns", "source": "figs/M3/m3-12-crack-that-turns.py", "function": "turns", "labels": ["fig:ply-turning-crack"], "sha256": "01af19c9dd254a5ac9f36a2690d4ef1bc1e4c01bd266e8ab37de877b4e5d2463", "kind": "drawing", "alt": "Two pieces that are pulled up and down, with a crack from the left edge. In the tile the crack runs straight through to the other side. In the wall of long flat plates with green layers between them the crack goes through no plate: it runs along the layers up and down in many steps, and has got only half as far."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-crack-that-turns", "source": "figs/M3/m3-12-crack-that-turns.py", "function": "turns", "labels": ["fig:ply-turning-crack"], "sha256": "8dd7e45af97c3385c06f809b490e9f34494959b4bdb10134d8938a8170e358b0", "kind": "drawing", "alt": "Two pieces that are pulled up and down, with a crack from the left edge. In the tile the crack runs straight through to the other side. In the wall of long flat plates with green layers between them the crack goes through no plate: it runs along the layers up and down in many steps, and has got only half as far."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

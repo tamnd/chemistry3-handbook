@@ -71,7 +71,7 @@ Three proteins. To the right the rate constant from yield and lifetime, up the o
 
 ## How far to trust it {#sec:glo-trust}
 
-@fig:glo-strong-quick has three proteins, and all three are nearer to the line than a factor of 1.5. The yellow one sits on the line, the green one is above it, and the blue one is below. Why are they not better?
+@fig:glo-strong-quick has three proteins. With the edge at 350 nm all three dots are nearer to the line than a factor of 1.5. The yellow one sits on the line, the green one is above it, and the blue one is below. With the edge at 410 nm the blue one would fall to 1.4, and that is farther away. Why are they not better?
 
 *The edge.* Where does a band end? On the red side it is easy, for there the curve goes down to nothing. On the blue side the next band begins before the first has ended. Someone must draw a line. @fig:glo-band-end shows what the choice does.
 

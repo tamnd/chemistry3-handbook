@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure m3-12-too-strong-a-face from figs/M3/m3-12-too-strong-a-face.py, function peak; fig:ply-too-strong -->
-<metadata id="m3-figure">{"name": "m3-12-too-strong-a-face", "source": "figs/M3/m3-12-too-strong-a-face.py", "function": "peak", "labels": ["fig:ply-too-strong"], "sha256": "49bd927bf284202d3e1a8005a828b582f20b7d5331435571307cf9c0261b5861", "kind": "graph", "alt": "The price of a crack in kilojoules for each square metre against the shear stress that the face bears, from 0 to 100 megapascals. The line rises straight from zero to a sharp peak of 132 at 27 megapascals and then falls fast, to 37 at 50.7 and to 9 at 100. Left of the peak the threads slip out, right of it more and more of them break."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-too-strong-a-face", "source": "figs/M3/m3-12-too-strong-a-face.py", "function": "peak", "labels": ["fig:ply-too-strong"], "sha256": "fd0dcdeb844a8418ea5b7454edfcc26041ada604d995668c04dfe4e55d58ac5d", "kind": "graph", "alt": "The price of a crack in kilojoules for each square metre against the shear stress that the face bears, from 0 to 100 megapascals. The line rises straight from zero to a sharp peak of 132 at 27 megapascals and then falls fast, to 37 at 50.7 and to 9 at 100. Left of the peak the threads slip out, right of it more and more of them break."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

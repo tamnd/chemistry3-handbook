@@ -70,7 +70,7 @@ $$ \frac{k_\text{enzyme}}{k_\text{water}} = \mathrm{e}^{(131 - 67) \times 1000/(
 *Compare.* The paper from which we took the two numbers speaks of roughly $10^{12}$ for these enzymes [@tsybizova2023]. Our estimate is smaller. The 67 is an upper limit, so the true factor can be larger than ours.
 :::
 
-How can a protein make a bond cheap? It cannot change what cobalt and carbon are. But it can hold the *whole* molecule in a strained shape before the break, and the strain is gone after it. Computations for one enzyme give the largest share to the protein, which bends the sugar at its bond to the cobalt [@marsh2012]. In that computation the break costs only about 4 kcal/mol. And measurements say that in this enzyme the bond and its two halves are in balance, nearly one to one [@marsh2012]. No person has seen the free radical of the sugar in an enzyme so far, says the same review of 2012. It is there for too short a time.
+How can a protein make a bond cheap? It cannot change what cobalt and carbon are. But it can hold the *whole* molecule in a strained shape before the break, and the strain is gone after it. Computations for one enzyme give the largest share to the protein, which bends the sugar at its bond to the cobalt [@marsh2012]. In that computation the break costs only about 4 kcal/mol. And measurements say that in this enzyme the bond and its two halves are in balance, nearly one to one [@marsh2012]. Up to then nobody had seen the free radical of the sugar in an enzyme, says the same review of 2012. It is there for too short a time.
 
 ## A cork in a bottle {#sec:cbl-cork}
 
@@ -104,7 +104,9 @@ What a mole of photons carries, for each colour, beside the strength of the bond
 
 Now be careful. *Having enough is a condition. It is no promise.* First the molecule must take the photon up, and then the energy must find its way into this one bond. It has other ways: into heat, or back out as light.
 
-The experiments show how much this matters. Methylcobalamin in water was hit with a short flash of violet light, 400 nm. In 27 percent of the products the bond had broken in halves, and the cobalt had the number +2. In the other 73 percent it was +3, so the pair had gone to one side. With green light of 520 nm no +2 was found at all, only a short-lived form of +3 [@liuhui2014]. Yet a green photon carries 230 kJ/mol, nearly twice what the break in halves needs. In the sister with the sugar both colours lead to the same products.
+The experiments show how much this matters. Methylcobalamin in water was hit with a short flash of violet light, 400 nm. In 27 percent of the products the bond had broken in halves, and the cobalt had the number +2. In the other 73 percent it was still +3. With green light of 520 nm the flash made only this second form [@liuhui2014].
+
+What is it? One paper calls it a break to one side [@liuhui2014]. The group that measured it with green light writes of a short-lived state in which the methyl group is still bound. Out of this state the bond then breaks in halves [@cole2002]. So a green photon carries 230 kJ/mol, nearly twice what the break in halves needs, and still the molecule takes a detour. In the sister with the sugar both colours lead to the same products [@liuhui2014].
 
 So the colour chooses the *way*, and not only whether anything happens. The people who found this do not explain it by the strength of the bond. They ask which electron the light has lifted, and into which cloud.
 

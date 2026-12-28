@@ -8,7 +8,7 @@ Up to now our molecule was in a thin gas. A bond opened, and the two pieces flew
 
 You have met this story in P4. In 1934 James Franck and Eugene Rabinowitch thought about iodine. Light splits an iodine molecule into two atoms, and in a liquid the yield of free atoms is lower than in a gas. They saw why. The neighbours stand around the pair like a wall, the two atoms bump into each other again and again, and many pairs close their bond (@sec:cro-light).
 
-The same happens to the two radicals of road one. In a cage they stay together for about $10^{-11}$ s [@wikipediacageeffect2026]. This sounds short. For a molecule it is long: more than a thousand shakes of a bond [@qiu2024].
+The same happens to the two radicals of road one. In a cage they stay together for about $10^{-11}$ s [@wikipediacageeffect2026]. This sounds short. For a molecule it is long: a bond between two carbon atoms shakes some three hundred times in it.
 
 ::: figure fig:ktn-cage {fig=p9-10-cage-in-a-liquid width=1}
 A pair of radicals in a liquid, two stories. In the upper row the pair meets again in its cage, and the old molecule is back. In the lower row a gap opens in time, and the two go their ways. The photon was the same in both.
@@ -30,9 +30,9 @@ In common liquids 30 to 80 of 100 pairs get away. In a solid plastic it is 1 to 
 
 What makes a cage strong? A review of 2024 collects the evidence [@qiu2024].
 
-- *A thick liquid.* The slower the neighbours move, the longer the pair stays together. When a liquid is cooled, and once more when it freezes, more pairs close again.
+- *A thick liquid.* The slower the neighbours move, the longer the pair stays together. In benzene, a thin liquid, only 4 of 100 pairs of one ketone closed in the cage. When a liquid is cooled, and once more when it freezes, more pairs close again.
 - *A wall of another kind.* In water with soap the radicals sit inside a tiny ball of soap molecules. With short soap chains, six carbon atoms long, about 4 of 100 pairs closed in the ball. With chains of fourteen carbon atoms it was about 50.
-- *The spin of the pair.* Two radicals make a bond only when their two spins are opposite. After a change of spin in the excited molecule they are born *parallel*. Such a pair has to wait until one spin has turned, and in the meantime the two may lose each other. For one ketone in benzene only 4 of 100 pairs closed in the cage.
+- *The spin of the pair.* Two radicals make a bond only when their two spins are opposite. After a change of spin in the excited molecule they are born *parallel*. Such a pair has to wait until one spin has turned, and in the meantime the two may lose each other.
 
 The third point may surprise you. Two radicals side by side, each with a single electron, and they do *not* join? They cannot, for a pair in one bond has opposite spins (@law:orb-spin-pair). So one can tell from the products whether the bond opened before or after the change of spin. Chapter 4 follows such changes.
 

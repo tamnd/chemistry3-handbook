@@ -20,7 +20,7 @@ The effect carries the name of Thomas Johann Seebeck. In 1821 he saw a needle of
 
 In metals the voltage is small. Copper has 1.5 µV/K at room temperature [@wikipediaseebeck2026]. A wire of copper and a wire of constantan, an alloy of copper and nickel, together make about 41 µV/K. That is 4 mV for 100 K. It is little, but a meter reads it well, and so two thin wires make a thermometer for an oven.
 
-In a semiconductor the number is a hundred times larger. A doped semiconductor (@sec:mse-one-more) has few carriers. Each one takes along more energy, and so the push is larger. Bismuth telluride, $\ce{Bi2Te3}$, reaches 160 to 170 µV/K where it works best, with one sign or the other [@goldsmid2014].
+In a semiconductor the number is a hundred times larger. A doped semiconductor (@sec:mse-one-more) has few carriers. Each one takes along more energy, and so the push is larger. Two samples of bismuth telluride, $\ce{Bi2Te3}$, have 160 and −170 µV/K, one with electron holes and one with electrons [@goldsmid2014].
 
 ## Is it a good leg? {#sec:xpn-zt}
 
@@ -60,7 +60,7 @@ $$ \frac{P}{\Phi} = \frac{\alpha_\mathrm{S}^2\kappa}{4\lambda_\mathrm{th}}\,\Del
 The best share of the heat that becomes work between 100 and 20 °C, against $zT$. The exact formula is a model of a perfect module, and the line on top is the limit of nature.
 :::
 
-Look how slowly the curve climbs. With $zT = 1$ it is 4.0 percent, with 3 it is 7.7. The best bulk solids near room temperature have about 1 [@goldsmid2014]. So a leg is a poor engine. It wins where nobody can come for a repair and where the heat costs nothing. The space probe is such a place: its warm lump is a radioactive metal, and it stays warm for decades [@wikipediateg2026].
+Look how slowly the curve climbs. With $zT = 1$ it is 4.0 percent, with 3 it is 7.7. The best bulk solids near room temperature have about 1 [@goldsmid2014]. So a leg is a poor engine. It wins where nobody can come for a repair and where the heat costs nothing. The space probe is such a place: its warm lump holds a radioactive element, and it stays warm for decades [@wikipediateg2026].
 
 ## Three numbers that hang together {#sec:xpn-hang}
 

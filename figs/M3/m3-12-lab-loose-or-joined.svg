@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.45pt" height="219.67pt" viewBox="0 0 375.45 219.67">
 <!-- figure m3-12-lab-loose-or-joined from figs/M3/m3-12-lab-loose-or-joined.py, function piles; fig:ply-lab-piles -->
-<metadata id="m3-figure">{"name": "m3-12-lab-loose-or-joined", "source": "figs/M3/m3-12-lab-loose-or-joined.py", "function": "piles", "labels": ["fig:ply-lab-piles"], "sha256": "4b7f4ca1e3dd8675d1b6cd431f3d88c159cd1eebcfb8ec6f9c523a8bc0f0b495", "kind": "apparatus", "alt": "Two piles of paper strips on two tables, seen from the side. A book lies on the near end of each pile, and 15 centimetres stick out over the edge. The loose pile hangs down in a deep bend, and its end is 107 millimetres below the table top. The joined pile sticks out nearly level, and its end is 3 millimetres below. An upright ruler stands beside each free end."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-lab-loose-or-joined", "source": "figs/M3/m3-12-lab-loose-or-joined.py", "function": "piles", "labels": ["fig:ply-lab-piles"], "sha256": "ab8fda5cded0864827ab958cd094da8ef846bd9d2adeea23fc3c7aa56840327a", "kind": "apparatus", "alt": "Two piles of paper strips on two tables, seen from the side. A book lies on the near end of each pile, and 15 centimetres stick out over the edge. The loose pile hangs down in a deep bend, and its end is 107 millimetres below the table top. The joined pile sticks out nearly level, and its end is 3 millimetres below. An upright ruler stands beside each free end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

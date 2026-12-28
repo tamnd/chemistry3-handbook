@@ -55,9 +55,11 @@ Table: Lengths from the records A [@cod2010320], B [@cod4344214], C [@cod2103865
 
 Table: What we got. The row of I is 0.6545, so 0.65.
 
-The two quintuple bonds stand at the short end and three single ones at the long end. That much of the idea survives. Dividing has helped too: the two with five pairs were 18 pm apart, and now they are together.
+The two quintuple bonds stand at the short end and three single ones at the long end. That much of the idea survives.
 
-But three rows disturb the order. H has three pairs and is shorter than F, of the same metal with four. It has three bridges, and F has none. D has one pair and stands among the multiple ones. It too has bridges, and small ones of oxygen. And E has four pairs and is *longer* than D with one. Four bridges do not always make a pair short.
+By the length itself the order breaks only once. H has three pairs and is shorter than F and G with four. Dividing does not cure this. H still stands before F, of the same metal. It has three bridges, and F has none.
+
+Dividing has helped in one place: the two with five pairs were 18 pm apart, and now they are together. But it has made a new break. D has one pair, and now it stands before E with four. D is the longer of the two, but tungsten is also the larger metal. D has bridges too, small ones of oxygen. And four bridges, as in E, do not always make a pair short.
 
 An uncertainty of 5 pm in the radius moves the ratio of E between 0.82 and 0.88. This is not enough to bring it back to its place.
 

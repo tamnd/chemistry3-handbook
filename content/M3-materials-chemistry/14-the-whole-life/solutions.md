@@ -148,7 +148,7 @@ Ratios 4.6, 7.7 and 8.4. Mixed: 6.6 and 6.7.
 1. $134.6/29.2 = 4.6$; $155/20.1 = 7.7$; $194/23.1 = 8.4$.
 2. $194/29.2 = 6.6$, and $134.6/20.1 = 6.7$. These two look good, since they lie in the middle. But neither of them compares the same rules, so nobody can say what they mean.
 3. The second row has scrap in the aluminium. The third has raw iron, which still has to be made into steel, and it gives a range. The first is for the United States, where much of the new metal is made with power from falling water, and its steel is for beams, a finished product.
-4. For example: aluminium "130 to 250, from scrap about 10", steel "20 to 30, from scrap about 15". Footnote: "Energy from the ground to the factory in MJ/kg. Sources count differently. From scrap: one source for the United States." A range is an honest number.
+4. For example: aluminium "130 to 250, from scrap 5 to 25", steel "20 to 30, from scrap about 15". Footnote: "Energy from the ground to the factory in MJ/kg. Sources count differently. Steel from scrap: one source, United States." A range is an honest number.
 :::
 
 ::: answer exr:las-a-sentence
@@ -241,7 +241,7 @@ We get about 110 kg, 39,000 MJ, and a little more than 0.01 L of petrol for each
 
 ::: solution exr:las-magnets-of-a-town
 1. We guessed 150,000 phones and 50,000 notebooks. Phones: $150{,}000 \times 0.050 = 7500$ g. Notebooks: $50{,}000 \times 2.14 = 107{,}000$ g. Together about 115 kg.
-2. $115 \times 344 = 39{,}000$ MJ, the heat of 1150 L of petrol. For each person this is 0.012 L, one spoon.
+2. $115 \times 344 = 39{,}000$ MJ, the heat of 1150 L of petrol. For each person this is 0.012 L, one spoon. The metal needs more than its oxide, so the true number is larger. With three times as much it is still less than a small glass.
 3. The number of the notebooks. The phones could be wrong by a factor of three, and the sum would move by 15 kg at most.
 4. The metal is dug and cleaned in few places, so a buyer depends on them. And digging leaves waste that no megajoule shows. A magnet in one piece also holds the work of making it a magnet, and not only its metal.
 5. "The magnet can be taken out in one piece by the plant that gets the device at the end." It belongs into the fifth line, and the maker must write it before the first drawing is made.
