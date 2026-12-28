@@ -14,7 +14,7 @@ A solid stays behind like tea leaves in a bag. A dissolved complex swims among t
 
 *The dissolved.* Here each atom of the metal wears its coat of ligands, and all of them are alike. Every atom is at work, and the coat can be cut to leave only one road open. For a mirror form in a medicine this is worth much. But the complex is dissolved in the same liquid as the product. If the product is a gas or boils easily, one lets it fly off, and the metal stays behind. If not, somebody must fish the metal out, millionth by millionth (@sec:cbr-dust).
 
-*The enzyme.* It is a protein, made by living cells. It is not alive itself, although the title of this page says so. It works in water and mostly near the warmth of a hand, and many enzymes choose more strictly than any metal.
+*The enzyme.* It is a protein, made by living cells. It is not alive itself, although the title of this page says so. It works in water and mostly near the warmth of a hand, and many enzymes choose more strictly than most metals.
 
 ::: figure fig:cbr-pocket {fig=t3-05-pocket-that-fits width=1}
 A small molecule in a pocket. The shape is invented. The mirror form of the same molecule meets the wall and does not fit.

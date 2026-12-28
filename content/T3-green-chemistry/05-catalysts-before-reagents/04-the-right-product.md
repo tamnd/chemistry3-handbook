@@ -11,7 +11,7 @@ $$ \mathrm{C_5H_{12}O \rightarrow C_5H_{10}O + H_2}. $$
 Over the oxide it lost water:
 $$ \mathrm{C_5H_{12}O \rightarrow C_5H_{10} + H_2O}. $$
 
-Same vapour, same heat, and two quite different things came out at the other end. Copper pulls hydrogen to itself. The oxide pulls water. Each opens a low road to its own valley, and the other valley stays behind its high hill.
+Same vapour, same heat, and two different things came out at the other end. Copper pulls hydrogen to itself. The oxide pulls water. Each opens a low road to its own valley, and the other valley stays behind its high hill.
 
 ::: figure fig:cbr-side-road {fig=t3-05-side-road width=1}
 From one start two roads lead to two products. The catalyst makes one of the hills lower. How much more goes there hangs on the *difference* of the two heights.

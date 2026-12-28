@@ -56,7 +56,7 @@ A medicine is made by the tonne, a plastic by the million tonnes. Can a rare met
 Metal for 100,000 t of a product with 150 g for a mole, at 1000 turns and with nothing coming back, beside the mine production of 2025. The scale goes up in steps of ten.
 :::
 
-One product of a middle size, 100,000 t in a year, would take 71 t of palladium. That is more than a third of what the world digs up. For nickel (may cause an allergy of the skin, suspected of causing cancer) the same sum gives one part in a hundred thousand of a year. So a chemist who has a noble metal and a cheap product must do one of two things: reach very many turns, or bring the metal back each time. In a converter under a car, or in a tower with a hundred tonnes of grains, both are done.
+One product of a middle size, 100,000 t in a year, would take 71 t of palladium. That is more than a third of what the world digs up. For nickel (may cause an allergy of the skin, suspected of causing cancer) the same sum gives one part in a hundred thousand of a year. So a chemist who has a noble metal and a cheap product must do one of two things: reach many thousands of turns, or bring the metal back each time. In a converter under a car, or in a tower with a hundred tonnes of grains, both are done.
 
 You will do this sum for six metals in @lab:cbr-how-much-metal.
 

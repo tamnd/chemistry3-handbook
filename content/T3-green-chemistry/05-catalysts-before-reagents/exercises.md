@@ -132,7 +132,7 @@ Left: the work of each batch, the same for A and B. Right: one batch in which th
 - *(a)* In which workshop has the metal left the grains? What in the picture shows it?
 - *(b)* What has probably happened in the other workshop?
 - *(c)* Both have a problem. Whose problem goes on in the product, and which measurement would you order first?
-- *(d)* The owner of B says: "But my filter is clean, and my grains weigh as much as before." The grains weigh 20 kg and held 1 percent of palladium by mass. Half of the metal is gone. By how much has the weight changed? What do you say?
+- *(d)* The owner of A says: "But my filter is clean, and my grains weigh as much as before." The grains weigh 20 kg and held 1 percent of palladium by mass. Half of the metal is gone. By how much has the weight changed? What do you say?
 :::
 
 ::: exercise exr:cbr-what-was-not-counted {level=3 kind=context}
