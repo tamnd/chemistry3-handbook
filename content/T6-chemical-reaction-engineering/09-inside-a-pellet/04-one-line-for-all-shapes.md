@@ -77,7 +77,7 @@ $$ \eta_\mathrm{eff} = \frac{1.0014 - 0.2743}{1.215} = 0.598 . $$
 
 *Check the size.* $D_\mathrm{eff} = \qty{2.7e-10}{m^2/s}$, so the reach is $\sqrt{2.7\times10^{-10}/(1.4\times10^{-3})} = \qty{0.44}{mm}$. The modulus says that $L$ is 1.215 reaches, 0.53 mm. A sphere has three times this as its radius, so it is 3.2 mm wide, as they say.
 
-*Look back.* Be careful with the first agreement. The modulus was *computed* from 0.598 with this same formula. So it had to come back, and it is no proof that the model is right. A proof would need beads of a second size. What the numbers do tell us is the scale: a slow reaction, a thousand times slower than our invented one, forgives a bead of 3 mm, and six tenths of it work.
+*Look back.* Be careful with the first agreement. The modulus was *computed* from 0.598 with this same formula. So it had to come back, and it is no proof that the model is right. A proof would need beads of a second size. What the numbers do tell us is the scale: a slow reaction, seven hundred times slower than our invented one, forgives a bead of 3 mm, and six tenths of it work.
 :::
 
 ::: check chk:pel-one-line-for-all-shapes
