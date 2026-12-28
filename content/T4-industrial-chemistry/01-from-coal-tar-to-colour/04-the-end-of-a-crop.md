@@ -21,10 +21,10 @@ In the season of 1894 to 1895 the indigo fields of British India had 1,688,042 a
 Seventeen kilograms: keep this number. It is the weak place of the plant. A works does not need a better blue. It needs a cheaper one.
 
 ::: figure fig:tar-fields-of-indigo {fig=t4-01-fields-of-indigo width=1}
-What a hectare gave, season by season, in kilograms of dye. Each dot is computed from the land and the crop in the records [@indiacrops1913; @indiacrops1919; @indiacrops1925]. Some seasons are missing in the tables that we could read.
+What a hectare gave, season by season, in kilograms of dye. Each dot is computed from the land and the crop in the records [@indiacrops1913; @indiacrops1919; @indiacrops1925]. The grey stripe is the war.
 :::
 
-@fig:tar-fields-of-indigo goes up and down with the rain. A bad year gave 13 kg and a good one 22. A farmer lives with such numbers. A works has the same number every week.
+@fig:tar-fields-of-indigo goes up and down from year to year. The worst season gave 13 kg and the best one 26. A farmer lives with such numbers. A works has the same number every week. There is also a slow climb in the dots, and you will soon see where it can come from.
 
 ## Seventeen years {#sec:tar-seventeen-years}
 
@@ -50,7 +50,7 @@ The land was 148,400 acres in the season of 1914 to 1915. Two years later it was
 
 *This is about as good as evidence from history can get.* The office itself wrote that the area grew because of the high price. It is not perfect. War changes many things at once, and not only the ships. In @lab:tar-end-of-a-crop you will test four rival causes against the same records.
 
-There is a second thing in the numbers. While the land grew fivefold, the yield fell from 21.3 to 15.6 kg. What does it tell you? The best fields had never stopped. Those that came back were the poorer ones.
+There is a second thing in the numbers. While the land grew fivefold, the yield fell from 21.3 to 15.6 kg. What does it tell you? Our reading is this. The best fields had never stopped, and those that came back were the poorer ones. It explains a part of the slow climb in @fig:tar-fields-of-indigo too, because the poor fields go first while the crop shrinks. How large a part? You can compute it in @lab:tar-end-of-a-crop.
 
 ## Land for the jeans of today {#sec:tar-land-for-jeans}
 
