@@ -103,11 +103,11 @@ Chìa khoá: beta. Đồng xu: gamma. Không tấm kính nào cho bạn biết g
 ## Hai ý cùng một lúc
 
 ::: answer exr:fog-granite
-Một microgam. Như vậy là $2{,}7\times 10^{15}$ nguyên tử, và đằng sau mỗi nguyên tử có 2,8 triệu nguyên tử uranium.
+Một micrôgam. Như vậy là $2{,}7\times 10^{15}$ nguyên tử, và đằng sau mỗi nguyên tử có 2,8 triệu nguyên tử uranium.
 :::
 
 ::: solution exr:fog-granite
-*(b)* Một tấn uranium giữ 0,34 g radium. Như vậy là $3{,}4\times 10^{-7}$ g cho mỗi gam, nên 3 g giữ $1{,}0\times 10^{-6}$ g, một microgam. Trong một giây, mỗi loại trong hai loại có $3\times 1{,}24\times 10^{4} = 37\,000$ nguyên tử phân rã.
+*(b)* Một tấn uranium giữ 0,34 g radium. Như vậy là $3{,}4\times 10^{-7}$ g cho mỗi gam, nên 3 g giữ $1{,}0\times 10^{-6}$ g, một micrôgam. Trong một giây, mỗi loại trong hai loại có $3\times 1{,}24\times 10^{4} = 37\,000$ nguyên tử phân rã.
 
 *(c)* Radium: $1{,}02\times 10^{-6}/226\times 6{,}022\times 10^{23} = 2{,}7\times 10^{15}$ nguyên tử. Uranium: $3/238\times 6{,}022\times 10^{23} = 7{,}6\times 10^{21}$. Tỉ số là $2{,}8\times 10^{6}$.
 
@@ -129,7 +129,7 @@ Năm ngày. Bốn ngày trước ngày 1, độ phóng xạ khoảng 1100. Nó l
 :::
 
 ::: answer exr:fog-mass-of-the-heat
-Nhiệt của một năm nặng 0,010 microgam. Trong cùng năm ấy có 0,43 mg radium phân rã, gấp 43 000 lần.
+Nhiệt của một năm nặng 0,010 micrôgam. Trong cùng năm ấy có 0,43 mg radium phân rã, gấp 43 000 lần.
 :::
 
 ::: solution exr:fog-mass-of-the-heat

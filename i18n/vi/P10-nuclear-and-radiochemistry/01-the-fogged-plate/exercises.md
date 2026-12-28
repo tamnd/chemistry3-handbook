@@ -55,7 +55,7 @@ Hai tấm kính ảnh đã tráng, dành cho @exr:fog-two-plates. Mỗi tấm đ
 ::: exercise exr:fog-granite {level=2 kind=estimation}
 **Radium trong một khối granit.** Hãy lấy một tấn granit có 3 g uranium (urani), rải khắp trong đá. Tảng đá đã già và không gì xáo động nó.
 
-- *(a)* Đoán thử: radium trong đó là một gam, một miligam hay một microgam?
+- *(a)* Đoán thử: radium trong đó là một gam, một miligam hay một micrôgam?
 - *(b)* Tính khối lượng của nó từ @ex:fog-a-few-decigrams.
 - *(c)* Như vậy là bao nhiêu nguyên tử radium? Đằng sau mỗi nguyên tử ấy có bao nhiêu nguyên tử uranium?
 - *(d)* Con số của bạn ở câu *(c)* là tỉ số của hai chu kì bán rã. Hãy so sánh, và nói trong một câu vì sao phải như vậy.
