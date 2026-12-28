@@ -11,4 +11,5 @@ uses:
   I1/12: "The share of argon-40 in argon and of potassium-40 in potassium."
   P10/03: "The half-lives, shares and masses of 28 nuclides, in data/P10/nuclides."
   P10/04: "The energies and shares of the gamma lines."
+  P10/08: "The half-lives of the nuclides of the chapter, barium-140 and lanthanum-140 among them. Read on 2026-12-28."
   P10/12: "The longest known half-life of each element from 90 to 118, and the isotopes of flerovium and copernicium."
