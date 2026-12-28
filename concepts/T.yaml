@@ -1098,19 +1098,19 @@
   term:
     en: superphosphate
     vi: superphosphate
-  home: T4/08-phosphorus-potash-and-titanium-white
+  home: T4/08-phosphorus-potash-and-titanium-white/01-a-rock-that-will-not-dissolve
   prerequisites: [contact-process]
 - id: phosphogypsum
   term:
     en: phosphogypsum
     vi: thạch cao phospho
-  home: T4/08-phosphorus-potash-and-titanium-white
+  home: T4/08-phosphorus-potash-and-titanium-white/02-the-white-heap
   prerequisites: [superphosphate, co-product]
 - id: chloride-process
   term:
     en: chloride process for titanium dioxide
     vi: quá trình chloride
-  home: T4/08-phosphorus-potash-and-titanium-white
+  home: T4/08-phosphorus-potash-and-titanium-white/05-white
   prerequisites: [recycle]
 - id: steam-cracking
   term:
