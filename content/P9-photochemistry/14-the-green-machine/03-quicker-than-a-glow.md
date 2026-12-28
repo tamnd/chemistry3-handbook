@@ -39,7 +39,7 @@ The blocked leaf glows more than three times as long. By $\Phi_\mathrm{f} = k_\m
 
 Look at @fig:gma-antenna. Two things decide the race.
 
-*The jumps are short.* The pigments stand a few nanometres apart or less. The share that jumps falls with the sixth power of the distance, and this makes near partners so much better than far ones. A jump takes much less time than a glow. So the energy can visit many pigments before a photon has a chance to leave.
+*The jumps are short.* The pigments stand a few nanometres apart or less. The rate constant of a jump falls with the sixth power of the distance (@sec:rul-share), and this makes near partners so much better than far ones. A jump takes much less time than a glow. So the energy can visit many pigments before a photon has a chance to leave.
 
 *The last step cannot be undone.* All the jumps between equal pigments go both ways. If this were all, the energy would wander until it dies. At the centre an electron moves, within picoseconds, then further away within some hundred picoseconds (@sec:psn-parted). After that the excited state is gone. A trap is a place where the energy stops being energy of excitation.
 

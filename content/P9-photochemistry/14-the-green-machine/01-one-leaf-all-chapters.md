@@ -28,11 +28,11 @@ Follow @fig:gma-chapter-numbers with a finger.
 
 *It falls to the ground floor.* A blue photon lifts chlorophyll higher than a red one. After about a picosecond the molecule has lost the difference as heat and stands on its lowest excited step (@sec:jab-stairs). From here on nobody can tell whether the photon was blue or red. Keep this in mind, because it costs a leaf a lot of energy and not one photon.
 
-*It wanders.* The energy goes from pigment to pigment over distances of nanometres, without any light in between. Chapter 7 measures with such jumps.
+*It wanders.* The energy goes from pigment to pigment over distances of nanometres, without any light in between. Chapter 7 measures with such jumps (@sec:rul-antennas).
 
-*It moves an electron.* At the centre an excited chlorophyll gives an electron away. An excited molecule is a much better giver than the same molecule in its ground state. Chapter 8 is about this.
+*It moves an electron.* At the centre an excited chlorophyll gives an electron away. An excited molecule is a much better giver than the same molecule in its ground state. Chapter 8 is about this (@sec:nap-boxes).
 
-*Or it is lost.* Some of the energy comes out as a red glow, the subject of Chapter 3. More of it becomes heat. A part takes the long way through a triplet (Chapter 4), and in the presence of oxygen this is dangerous.
+*Or it is lost.* Some of the energy comes out as a red glow, the subject of Chapter 3. More of it becomes heat. A part takes the long way through a triplet (@sec:aft-sideways), and in the presence of oxygen this is dangerous.
 
 *It is counted.* How many oxygens for how many photons? This is a yield, with all the small print of Chapter 5.
 

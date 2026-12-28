@@ -80,7 +80,7 @@ The long pale stem is no illness. It is a plan. In nature a dark place is most o
 
 *The account.* Let a cress seed hold 1.5 mg of store (invented), as if it were all $\ce{CH2O}$. This is 0.050 mmol. If the seedling in the dark burns 40 percent of it, it takes up 0.020 mmol of oxygen and gives off as much carbon dioxide. Its photon count is zero, and so is its income.
 
-*How would light know?* A pigment in the seedling absorbs a photon and changes its shape. The plant reads the shape. This is not the photochemistry that makes sugar. Chapter 9 of this volume is about a molecule in your own eye that does nearly the same.
+*How would light know?* A pigment in the seedling absorbs a photon and changes its shape. The plant reads the shape. This is not the photochemistry that makes sugar. A molecule in your own eye does nearly the same (@sec:ret-dye).
 
 ## Change one thing {#sec:gma-cress-change}
 
