@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.72pt" height="169.27pt" viewBox="0 0 346.72 169.27">
 <!-- figure m3-07-shifted-ion-three-views from figs/M3/m3-07-choose.py, function cell; fig:fie-shifted-ion -->
-<metadata id="m3-figure">{"name": "m3-07-shifted-ion-three-views", "source": "figs/M3/m3-07-choose.py", "function": "cell", "labels": ["fig:fie-shifted-ion"], "sha256": "b85b0baa4e06427b9803407e5761db878c0e6ff611fc6af33b35faeda6e50bde", "kind": "crystal", "alt": "The cell of barium titanate three times: from the front, from above and in space. Barium sits at the corners, oxide in the middle of the faces. From the front, titanium lies above the middle, 187 picometres from the upper oxide ion and 215 from the lower one. From above it lies in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-shifted-ion-three-views", "source": "figs/M3/m3-07-choose.py", "function": "cell", "labels": ["fig:fie-shifted-ion"], "sha256": "f36b03e01484a9b7de75ed4cf7cba33930afc34ba3dda3315ee0025060661e67", "kind": "crystal", "alt": "The cell of barium titanate three times: from the front, from above and in space. Barium sits at the corners, oxide in the middle of the faces. From the front, titanium lies above the middle, 187 picometres from the upper oxide ion and 215 from the lower one. From above it lies in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

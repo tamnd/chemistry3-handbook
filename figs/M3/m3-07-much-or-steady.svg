@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m3-07-much-or-steady from figs/M3/m3-07-pick.py, function steady; fig:fie-much-or-steady -->
-<metadata id="m3-figure">{"name": "m3-07-much-or-steady", "source": "figs/M3/m3-07-pick.py", "function": "steady", "labels": ["fig:fie-much-or-steady"], "sha256": "890f4262c7272d7bc32907f4a753cfc2f691011642c3d2b78e040a93d1e766ef", "kind": "graph", "alt": "The change of the capacitance that three classes allow, against temperature. C0G is a thin line at zero from minus 55 to 125 degrees. X7R is a band of plus and minus 15 percent over the same temperatures. Y5V may go from plus 22 to minus 82 percent between minus 30 and 85 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-much-or-steady", "source": "figs/M3/m3-07-pick.py", "function": "steady", "labels": ["fig:fie-much-or-steady"], "sha256": "20daffeeebfb7a8f9ef2ab720475e59debb89e46e6cd4f2f061d8c14909090f2", "kind": "graph", "alt": "The change of the capacitance that three classes allow, against temperature. C0G is a thin line at zero from minus 55 to 125 degrees. X7R is a band of plus and minus 15 percent over the same temperatures. Y5V may go from plus 22 to minus 82 percent between minus 30 and 85 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

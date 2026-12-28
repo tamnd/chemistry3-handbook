@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.27pt" viewBox="0 0 378.1 180.27">
 <!-- figure m3-07-problem-lighter-and-scale from figs/M3/m3-07-pick.py, function two_jobs; fig:fie-problem-lighter -->
-<metadata id="m3-figure">{"name": "m3-07-problem-lighter-and-scale", "source": "figs/M3/m3-07-pick.py", "function": "two_jobs", "labels": ["fig:fie-problem-lighter"], "sha256": "890f4262c7272d7bc32907f4a753cfc2f691011642c3d2b78e040a93d1e766ef", "kind": "graph", "alt": "Two graphs of the push against time. In the lighter a sharp push lasts a hundredth of a second. On the scale the bowl presses with the same weight from the start to the end of a minute."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-problem-lighter-and-scale", "source": "figs/M3/m3-07-pick.py", "function": "two_jobs", "labels": ["fig:fie-problem-lighter"], "sha256": "20daffeeebfb7a8f9ef2ab720475e59debb89e46e6cd4f2f061d8c14909090f2", "kind": "graph", "alt": "Two graphs of the push against time. In the lighter a sharp push lasts a hundredth of a second. On the scale the bowl presses with the same weight from the start to the end of a minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

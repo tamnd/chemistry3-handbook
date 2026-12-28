@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m3-07-lab-sixteen-squares from figs/M3/m3-07-choose.py, function board; fig:fie-lab-squares -->
-<metadata id="m3-figure">{"name": "m3-07-lab-sixteen-squares", "source": "figs/M3/m3-07-choose.py", "function": "board", "labels": ["fig:fie-lab-squares"], "sha256": "b85b0baa4e06427b9803407e5761db878c0e6ff611fc6af33b35faeda6e50bde", "kind": "drawing", "alt": "Two boards of four by four squares. The left one is numbered row by row from 1 to 16. In the right one arrows point up and down in turn, so that no two neighbours agree."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-lab-sixteen-squares", "source": "figs/M3/m3-07-choose.py", "function": "board", "labels": ["fig:fie-lab-squares"], "sha256": "f36b03e01484a9b7de75ed4cf7cba33930afc34ba3dda3315ee0025060661e67", "kind": "drawing", "alt": "Two boards of four by four squares. The left one is numbered row by row from 1 to 16. In the right one arrows point up and down in turn, so that no two neighbours agree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

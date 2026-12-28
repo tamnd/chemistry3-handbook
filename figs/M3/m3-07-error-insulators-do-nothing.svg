@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure m3-07-error-insulators-do-nothing from figs/M3/m3-07-pick.py, function nothing; fig:fie-error-insulators -->
-<metadata id="m3-figure">{"name": "m3-07-error-insulators-do-nothing", "source": "figs/M3/m3-07-pick.py", "function": "nothing", "labels": ["fig:fie-error-insulators"], "sha256": "890f4262c7272d7bc32907f4a753cfc2f691011642c3d2b78e040a93d1e766ef", "kind": "particles", "alt": "Two pairs of plates with polyethylene between them. Left, crossed out: the charges in the solid stand still, and each plate holds four charges as in air. Right, with a hook: the charges in the solid lean, and each plate holds nine."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-error-insulators-do-nothing", "source": "figs/M3/m3-07-pick.py", "function": "nothing", "labels": ["fig:fie-error-insulators"], "sha256": "20daffeeebfb7a8f9ef2ab720475e59debb89e46e6cd4f2f061d8c14909090f2", "kind": "particles", "alt": "Two pairs of plates with polyethylene between them. Left, crossed out: the charges in the solid stand still, and each plate holds four charges as in air. Right, with a hook: the charges in the solid lean, and each plate holds nine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

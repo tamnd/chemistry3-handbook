@@ -71,6 +71,8 @@ At which sheet does a phone stop? The table cannot say. That depends on the nois
 Five things over a screen, and why each of them works or does not. Our reading, not a test.
 :::
 
+The foil is only drawn: no metal goes on your screen, for it can scratch the glass.
+
 What must a thing have to be felt? Two properties, and both are needed. It has to *conduct*, so that charges can come to the spot. And it has to be joined to *something large*, so that there are charges to come. A finger has both. The wooden end of a pencil has neither. The wood leans a little in the field, but no charges come through it. A pen for a screen has a tip and a shaft that conduct, and through them your hand takes part [@wikipediacapacitivesensing2026].
 
 A cloth or a glove is a layer more, with a permittivity not far from 1, because it is full of air. A thin one takes away a half, a thick one nearly all. Some gloves have a thread that conducts in the tip of the finger [@wikipediatouchscreen2026]. Then the finger ends outside the glove.

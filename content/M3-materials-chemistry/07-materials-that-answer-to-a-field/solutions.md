@@ -28,7 +28,7 @@ title: Answers and Solutions
 ::: answer chk:fie-an-ion-that-can-choose
 1. A and D. They lie at zero field.
 2. You raise a field in the other direction until the loop is flat at the lower end, and then take the field away. From A the piece passes B, where $P$ is zero, then C at the lower end, and it comes back to D.
-3. Nothing of what was written. The chip was warmer than 120 °C, so all cells lost their direction. In the cold they chose anew, half of them up and half down.
+3. Nothing of what was written. The chip was warmer than 120 °C, so all cells lost their direction. In the cold they chose anew, as many up as down.
 4. A straight line through zero, nearly flat: at 1 MV/m only $10^{-5}$ C/m².
 :::
 

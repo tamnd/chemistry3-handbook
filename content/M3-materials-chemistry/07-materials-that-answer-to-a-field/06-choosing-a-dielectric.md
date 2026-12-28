@@ -24,7 +24,7 @@ The room that each promise leaves, against temperature. The lines are limits fro
 
 Read the last line twice. Down to minus 82 percent is allowed. A part that is sold as 100 nF may have 18 nF on a hot day and still be good. Why does somebody buy it? Because it is small, and because there are jobs that do not mind.
 
-The section before last told you where both sides come from. In barium titanate the ion lies loosely, near a change, and so a small field moves it far. That gives the thousands. But "near a change" means that a few degrees matter. *The same looseness makes it strong and makes it unsteady.* You cannot buy one without the other.
+Where do both sides come from? @sec:fie-too-warm has told you. In barium titanate the ion lies loosely, near a change, and so a small field moves it far. That gives the thousands. But "near a change" means that a few degrees matter. *The same looseness makes it strong and makes it unsteady.* You cannot buy one without the other.
 
 There is a second price. The large permittivity is a promise for small fields. An ion in a valley can go to the side of the valley and not much further. Let us see how far one could trust the number 3000. At 35 MV/m it would mean a polarization of 0.93 C/m². A crystal in which *all* cells point one way has only about 0.26 (@ex:fie-polarization). So at this field the number must have become much smaller. Class 2 capacitors do lose capacitance when the voltage goes up, and a careful maker of circuits looks at the curve before the print.
 
@@ -62,7 +62,7 @@ A chain breaks at its weakest link (you met this in Chapter 4 with cracks). A la
 | :-------------------- | --: | --: | --: |
 | air | 1 | 3 | 0.04 |
 | polyethylene, thick piece | 2.25 | 19 | 3.6 |
-| polyethylene, best film | 2.25 | 160 | 260 |
+| polyethylene, best film | 2.25 | 160 | 255 |
 | PTFE, best film | 2.1 | 173 | 280 |
 | mica | 5 | 118 | 310 |
 | silica, film of 1 µm | 3.9 | 500 | 4300 |

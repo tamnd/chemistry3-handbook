@@ -18,7 +18,7 @@ Capacitors of radios were made with mica, a mineral that splits into thin sheets
 - *The spring of the moving plate.* The voltage that counts the charge also pulls the plates together a little. A real circuit keeps this pull small or uses it to hold the weight in the middle.
 - *The field in a solid.* We wrote one field for the whole solid. Close to an atom the field is far larger, and it changes from place to place. The permittivity is a mean over many cells.
 - *One number $d_{33}$.* A crystal has a whole table of such numbers, for each direction of the push and of the field. A disc that bends uses another one, $d_{31}$, which says how much the solid gets narrower.
-- *A polarization of a crystal* is not the moment of one cell. The cut of the cell can be chosen, and the moment changes with it. What can be measured is the *change* when titanium moves, and this has one value. Problem @exr:fie-which-ion-stays shows a piece of it.
+- *A polarization of a crystal* is not the moment of one cell. The cut of the cell can be chosen, and the moment changes with it. What can be measured is the *change* when titanium moves, and this has one value. @exr:fie-which-ion-stays shows a piece of it.
 - *The peak at 120 °C.* In a real crystal the change is a jump and not smooth. Our model joins one valley and two valleys without a jump.
 - *Measured permittivities* of barium titanate depend on the size of the grains, on the direction and on the field. The page gives a range from 1200 to 10,000 [@wikipediapermittivity2026].
 - *A screen of a phone* may measure between row and column, or between a stripe and the ground. Our stack of layers fits the second kind better. For the first one the share that a finger takes needs a computer.

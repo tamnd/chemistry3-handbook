@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m3-07-summary-field from figs/M3/m3-07-pick.py, function summary; fig:fie-summary -->
-<metadata id="m3-figure">{"name": "m3-07-summary-field", "source": "figs/M3/m3-07-pick.py", "function": "summary", "labels": ["fig:fie-summary"], "sha256": "890f4262c7272d7bc32907f4a753cfc2f691011642c3d2b78e040a93d1e766ef", "kind": "drawing", "alt": "Three cards. Lean: a solid between two plates, its charges shifted. Press: a block under a push with plus and minus on its faces. Choose: a loop of polarization against field."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-summary-field", "source": "figs/M3/m3-07-pick.py", "function": "summary", "labels": ["fig:fie-summary"], "sha256": "20daffeeebfb7a8f9ef2ab720475e59debb89e46e6cd4f2f061d8c14909090f2", "kind": "drawing", "alt": "Three cards. Lean: a solid between two plates, its charges shifted. Press: a block under a push with plus and minus on its faces. Choose: a loop of polarization against field."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

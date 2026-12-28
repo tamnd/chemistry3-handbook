@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m3-07-too-warm-to-choose from figs/M3/m3-07-choose.py, function warm; fig:fie-too-warm -->
-<metadata id="m3-figure">{"name": "m3-07-too-warm-to-choose", "source": "figs/M3/m3-07-choose.py", "function": "warm", "labels": ["fig:fie-too-warm"], "sha256": "b85b0baa4e06427b9803407e5761db878c0e6ff611fc6af33b35faeda6e50bde", "kind": "graph", "alt": "A model of the permittivity against temperature from 20 to 220 degrees Celsius. It rises to a sharp peak at 120 degrees and falls on the other side. Below the peak a small picture shows two valleys, above it one valley."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-too-warm-to-choose", "source": "figs/M3/m3-07-choose.py", "function": "warm", "labels": ["fig:fie-too-warm"], "sha256": "f36b03e01484a9b7de75ed4cf7cba33930afc34ba3dda3315ee0025060661e67", "kind": "graph", "alt": "A model of the permittivity against temperature from 20 to 220 degrees Celsius. It rises to a sharp peak at 120 degrees and falls on the other side. Below the peak a small picture shows two valleys, above it one valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

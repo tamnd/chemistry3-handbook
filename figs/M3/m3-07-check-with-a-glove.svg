@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure m3-07-check-with-a-glove from figs/M3/m3-07-touch.py, function glove; fig:fie-check-glove -->
-<metadata id="m3-figure">{"name": "m3-07-check-with-a-glove", "source": "figs/M3/m3-07-touch.py", "function": "glove", "labels": ["fig:fie-check-glove"], "sha256": "86cd270090525e31b4d9794ed94be284644b927b2776aac2c92c02592db308b6", "kind": "drawing", "alt": "Left, a finger on glass that counts as 0.10 millimetres of empty space. Right, a finger in a glove 1 millimetre thick with a permittivity of 1.6 on the same glass."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-check-with-a-glove", "source": "figs/M3/m3-07-touch.py", "function": "glove", "labels": ["fig:fie-check-glove"], "sha256": "ac9d217b9b7bc318a068a6f7eabcf056f71197f9b40604c9b6b9e8ad975f1567", "kind": "drawing", "alt": "Left, a finger on glass that counts as 0.10 millimetres of empty space. Right, a finger in a glove 1 millimetre thick with a permittivity of 1.6 on the same glass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

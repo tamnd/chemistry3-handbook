@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.67pt" viewBox="0 0 378.1 176.67">
 <!-- figure m3-07-check-read-the-loop from figs/M3/m3-07-choose.py, function readit; fig:fie-check-loop -->
-<metadata id="m3-figure">{"name": "m3-07-check-read-the-loop", "source": "figs/M3/m3-07-choose.py", "function": "readit", "labels": ["fig:fie-check-loop"], "sha256": "b85b0baa4e06427b9803407e5761db878c0e6ff611fc6af33b35faeda6e50bde", "kind": "graph", "alt": "A loop of polarization against field with five points. A: zero field, above. B: no polarization, field to the left. C: the lower left end. D: zero field, below. E: no polarization, field to the right."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-check-read-the-loop", "source": "figs/M3/m3-07-choose.py", "function": "readit", "labels": ["fig:fie-check-loop"], "sha256": "f36b03e01484a9b7de75ed4cf7cba33930afc34ba3dda3315ee0025060661e67", "kind": "graph", "alt": "A loop of polarization against field with five points. A: zero field, above. B: no polarization, field to the left. C: the lower left end. D: zero field, below. E: no polarization, field to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

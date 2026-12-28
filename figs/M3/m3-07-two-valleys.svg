@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.87pt" viewBox="0 0 378.1 183.87">
 <!-- figure m3-07-two-valleys from figs/M3/m3-07-choose.py, function valleys; fig:fie-two-valleys -->
-<metadata id="m3-figure">{"name": "m3-07-two-valleys", "source": "figs/M3/m3-07-choose.py", "function": "valleys", "labels": ["fig:fie-two-valleys"], "sha256": "b85b0baa4e06427b9803407e5761db878c0e6ff611fc6af33b35faeda6e50bde", "kind": "energy-profile", "alt": "Energy against the place of the titanium ion in three pictures. Cool and at rest there are two equal valleys with a hill between them. In a field the right valley is deeper and the left one shallow. Warm, there is one valley in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-two-valleys", "source": "figs/M3/m3-07-choose.py", "function": "valleys", "labels": ["fig:fie-two-valleys"], "sha256": "f36b03e01484a9b7de75ed4cf7cba33930afc34ba3dda3315ee0025060661e67", "kind": "energy-profile", "alt": "Energy against the place of the titanium ion in three pictures. Cool and at rest there are two equal valleys with a hill between them. In a field the right valley is deeper and the left one shallow. Warm, there is one valley in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

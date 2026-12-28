@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m3-07-sheets-of-paper from figs/M3/m3-07-touch.py, function sheets; fig:fie-sheets -->
-<metadata id="m3-figure">{"name": "m3-07-sheets-of-paper", "source": "figs/M3/m3-07-touch.py", "function": "sheets", "labels": ["fig:fie-sheets"], "sha256": "86cd270090525e31b4d9794ed94be284644b927b2776aac2c92c02592db308b6", "kind": "graph", "alt": "The capacitance of a finger against the number of sheets of paper. It falls from 4.43 picofarads on the bare glass to 2.58 with one sheet, 1.82 with two, 0.97 with five and 0.54 with ten."}</metadata>
+<metadata id="m3-figure">{"name": "m3-07-sheets-of-paper", "source": "figs/M3/m3-07-touch.py", "function": "sheets", "labels": ["fig:fie-sheets"], "sha256": "ac9d217b9b7bc318a068a6f7eabcf056f71197f9b40604c9b6b9e8ad975f1567", "kind": "graph", "alt": "The capacitance of a finger against the number of sheets of paper. It falls from 4.43 picofarads on the bare glass to 2.58 with one sheet, 1.82 with two, 0.97 with five and 0.54 with ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
