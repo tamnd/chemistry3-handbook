@@ -1,0 +1,6 @@
+solid,a_angstrom,b_angstrom,c_angstrom,angle_deg,formulas,molar_mass,temperature_c,volume,page
+Al2O3,4.758,4.758,12.991,120,6,101.961,26,9,3
+CaCO3-calcite,4.989,4.989,17.062,120,6,100.086,26,II,52
+CaCO3-aragonite,4.959,7.968,5.741,90,4,100.086,26,III,54
+SiO2-quartz,4.913,4.913,5.405,120,3,60.083,25,III,25
+Cr2O3,4.954,4.954,13.584,120,6,151.989,26,V,23
