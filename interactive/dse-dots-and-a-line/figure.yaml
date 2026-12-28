@@ -1,0 +1,56 @@
+# P10, chapter 6. Seven invented groups. Without a dose 39 of 100 people get a cancer, and each mSv adds 0.01 percentage points: this is the rule that the program puts in.
+# Each dot is the rule plus chance; the bar is two standard uncertainties on each side. The still picture is figs/P10/p10-06-line.py.
+inputs:
+  - key: people
+    label: {en: "People in each group, thousands", vi: "Số người trong mỗi nhóm, nghìn"}
+    min: 1
+    max: 200
+    step: 1
+    start: 10
+  - key: play
+    label: {en: "Throw", vi: "Lần gieo"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: bar
+    label: {en: "Half of a bar, of each 100 people", vi: "Nửa thanh, trong mỗi 100 người"}
+    unit: ""
+    digits: 2
+  - key: edge
+    label: {en: "Effect as large as the bar, from", vi: "Ảnh hưởng bằng nửa thanh, từ"}
+    unit: "mSv"
+    digits: 0
+  - key: low
+    label: {en: "Dots under the line without a dose", vi: "Số điểm nằm dưới đường không có liều"}
+    unit: ""
+    digits: 0
+say:
+  none:
+    en: "Everything is grey. These groups are too small to show the rule, though the program has put it in."
+    vi: "Tất cả đều xám. Các nhóm này quá nhỏ để cho thấy quy luật, dù chương trình đã đặt nó vào."
+  part:
+    en: "At the right the dots climb with the line. In the grey part chance is larger than the effect."
+    vi: "Ở bên phải, các điểm đi lên cùng đường thẳng. Trong phần xám, ngẫu nhiên lớn hơn ảnh hưởng."
+  many:
+    en: "More people, shorter bars. The grey part is narrow now, but it has not gone."
+    vi: "Nhiều người hơn thì thanh ngắn hơn. Phần xám đã hẹp lại, nhưng không mất đi."
+# A second calculation: the variance of the number of cases, in Python.
+checks:
+  - in: {people: 10, play: 1}
+    out: {bar: 0.9754998719, edge: 97.5499871861, low: 2, say: part}
+  - in: {people: 1, play: 1}
+    out: {bar: 3.0848014523, edge: 308.4801452282, low: 2, say: none}
+  - in: {people: 17, play: 1}
+    out: {bar: 0.7481742483, edge: 74.8174248342, low: 1, say: many}
+  - in: {people: 18, play: 2}
+    out: {bar: 0.7270946752, edge: 72.7094675174, low: 0, say: many}
+  - in: {people: 100, play: 1}
+    out: {bar: 0.3084801452, edge: 30.8480145228, low: 0, say: many}
+  - in: {people: 200, play: 5}
+    out: {bar: 0.2181284026, edge: 21.8128402552, low: 0, say: many}
+  - in: {people: 1, play: 4}
+    out: {bar: 3.0848014523, edge: 308.4801452282, low: 2, say: none}
+  - in: {people: 10, play: 4}
+    out: {bar: 0.9754998719, edge: 97.5499871861, low: 1, say: part}

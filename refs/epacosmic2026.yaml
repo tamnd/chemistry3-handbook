@@ -1,0 +1,11 @@
+key: epacosmic2026
+type: web
+title: "Cosmic Radiation"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: https://www.epa.gov/radtown/cosmic-radiation
+accessed: 2026-12-28
+open: true
+note: "A work of the government of the United States. The year is the year of reading."
+uses:
+  P10/06: "The dose of a flight from New York to Los Angeles."

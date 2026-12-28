@@ -1,0 +1,15 @@
+key: yasuda2026
+type: article
+authors: ["Hiroshi Yasuda", "Kazuaki Yajima", "Tatsuhiko Sato"]
+title: "In-flight cosmic radiation doses along the current alternative routes between Tokyo and Frankfurt"
+journal: "Frontiers in Public Health"
+volume: "14"
+pages: "1968494"
+year: 2026
+doi: 10.3389/fpubh.2026.1968494
+url: https://doi.org/10.3389/fpubh.2026.1968494
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY. Read in Europe PMC."
+uses:
+  P10/06: "Two flights between Tokyo and Frankfurt, their times and doses, and the dose of aircraft crew in a year."
