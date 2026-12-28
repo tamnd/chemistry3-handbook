@@ -83,7 +83,7 @@ There are three kinds of digits. Some would be the same for everybody who uses t
 ::: example ex:aga-print-it (From eleven decimals to one)
 *Guess first: how many decimals of the gap between two shapes would you print, in kJ/mol?*
 
-*The total energy.* The three programs of the table differ by up to $\qty{2.4e-7}{hartree}$. So the sixth decimal is good and the seventh is not. We print five.
+*The total energy.* The three programs of the table differ by up to $2.4\times10^{-7}$ hartree. So the sixth decimal is good and the seventh is not. We print five.
 
 *In kJ/mol.* $2.4\times10^{-7} \times 2625.5 = \qty{0.0006}{kJ/mol}$. If both energies of a gap are off by that much, the gap is off by 0.0013 at the most. A stranger would get two decimals of it.
 
