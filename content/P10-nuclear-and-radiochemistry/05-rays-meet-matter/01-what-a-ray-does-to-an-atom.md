@@ -30,7 +30,7 @@ Energies of one packet, each step ten times the last. A pair of ions costs ten t
 *Plan.* It stops in the air, so it spends everything. Divide what it has by the price of one pair.
 
 *Work.*
-$$ \frac{5.49\times10^{6}\ \mathrm{eV}}{34\ \mathrm{eV}} = 161{,}000 . $$
+$$ \frac{\qty{5.49e6}{}\ \mathrm{eV}}{34\ \mathrm{eV}} = \qty{161000}{} . $$
 
 *Check.* Count the charge. In 161,000 electrons there are $161{,}000\times1.602\times10^{-19}\ \mathrm{C} = 2.6\times10^{-14}$ C. If one alpha comes in each second, this is a current of 26 femtoampere. It is tiny. With many decays at once it can be measured, and from just such a current Ernest Rutherford read the first half-life in 1900 (@sec:the-curve-of-1900).
 
