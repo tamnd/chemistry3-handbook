@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p8-11-latex-corner from figs/P8/p8-11-latex-corner.py, function latex_corner; fig:dlv-latex-corner -->
-<metadata id="m3-figure">{"name": "p8-11-latex-corner", "source": "figs/P8/p8-11-latex-corner.py", "function": "latex_corner", "labels": ["fig:dlv-latex-corner"], "sha256": "94e58cef3fd706a9b0a73e5cb528c5f1e13f325f88e9e6b12b3a536789fdb535", "kind": "graph", "alt": "A graph with steps of ten on both axes. The points fall steeply from 21,500 at 0.05 moles per litre to about 1 at 0.2 and then stay near 1 up to 1 mole per litre. A steep line and a level line meet at 0.20 moles per litre."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-latex-corner", "source": "figs/P8/p8-11-latex-corner.py", "function": "latex_corner", "labels": ["fig:dlv-latex-corner"], "sha256": "86e4af26b43034165c0b53b8c2f414359bf52a2eb778bd9dcf8d05299cd951e0", "kind": "graph", "alt": "A graph with steps of ten on both axes. The points fall steeply from 21,500 at 0.05 moles per litre to about 1 at 0.2 and then stay near 1 up to 1 mole per litre. A steep line and a level line meet at 0.20 moles per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

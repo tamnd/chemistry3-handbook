@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p8-11-history-1941-1948 from figs/P8/p8-11-history-1941-1948.py, function history_1941_1948; fig:dlv-history -->
-<metadata id="m3-figure">{"name": "p8-11-history-1941-1948", "source": "figs/P8/p8-11-history-1941-1948.py", "function": "history_1941_1948", "labels": ["fig:dlv-history"], "sha256": "65dbf02f1b47d0ba9c6f75bc182f0d0f9e0917ccc16e3c54b5584366efd00f83", "kind": "story", "alt": "A line of years from 1939 to 1949. The years of the war are shaded. Above the line stand Derjaguin and Landau in Moscow at 1941. Below the line stand Verwey and Overbeek in the Netherlands, with papers in 1946 and a book in 1948."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-history-1941-1948", "source": "figs/P8/p8-11-history-1941-1948.py", "function": "history_1941_1948", "labels": ["fig:dlv-history"], "sha256": "2a6da20f2d47d2617dd74b415fa1a15bf7e5db372738fa2229d66f1db13000fd", "kind": "story", "alt": "A line of years from 1939 to 1949. The years of the war are shaded. Above the line stand Derjaguin and Landau in Moscow at 1941. Below the line stand Verwey and Overbeek in the Netherlands, with papers in 1946 and a book in 1948."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
