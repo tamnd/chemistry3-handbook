@@ -11,7 +11,7 @@ Trước hết là các con số, và chỉ các con số thôi. Mấy trang t�
 ## Từ thể khí vào nước {#sec:hmp-into-water}
 
 ::: figure fig:hmp-three-views {fig=i2-07-three-views-ion-goes-in-water width=1}
-Một ion nickel đi từ thể khí vào nước, trong ba góc nhìn. Con số bên phải được tính với quy ước ion hydrogen trong nước bằng không, xem bên dưới.
+Một ion nickel đi từ thể khí vào nước, theo ba cách nhìn. Con số bên phải được tính với quy ước ion hydrogen trong nước bằng không, xem bên dưới.
 :::
 
 Hãy lấy một mol ion nickel bay lẻ loi trong một chất khí, cách xa nhau và xa mọi thứ khác. Chẳng ai có một cái bình như thế, nhưng ta cứ tưởng tượng được. Bây giờ cho chúng vào thật nhiều nước. Mỗi ion kéo sáu phân tử nước lại sát mình, và ở phía ngoài còn nhiều phân tử nữa tụ lại. Tất cả những việc ấy giải phóng nhiệt, và rất nhiều nhiệt.
