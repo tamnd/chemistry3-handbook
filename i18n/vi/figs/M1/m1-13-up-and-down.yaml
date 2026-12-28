@@ -1,0 +1,6 @@
+"Length of a rubber band against the mass of card, simulated. Circles for the growing load go from 81 to 121 millimetres. Squares for the way back lie 2 to 5 millimetres higher and end at 83 millimetres without card. The surface between the two lines is tinted.": "Chiều dài của một sợi dây thun theo khối lượng bìa, mô phỏng. Các vòng tròn cho tải đang tăng đi từ 81 đến 121 milimét. Các hình vuông cho đường về nằm cao hơn 2 đến 5 milimét và kết thúc ở 83 milimét khi không còn bìa. Diện tích giữa hai đường được tô màu."
+"mass of the card, g": "khối lượng bìa, g"
+"length of the band, mm": "chiều dài sợi dây, mm"
+"back: the load gets smaller": "về: tải giảm đi"
+"up: the load grows": "đi: tải tăng lên"
+"simulated": "mô phỏng"
