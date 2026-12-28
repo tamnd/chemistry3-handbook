@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p7-14-hydration-is-the-largest from figs/P7/p7-14-hydration-is-the-largest.py, function bars; fig:abs-hydration-is-the-largest -->
-<metadata id="m3-figure">{"name": "p7-14-hydration-is-the-largest", "source": "figs/P7/p7-14-hydration-is-the-largest.py", "function": "bars", "labels": ["fig:abs-hydration-is-the-largest"], "sha256": "42e0da82a316c78e19a33738b2e959e11b8bf603a047af35dbbfa53500f5026c", "kind": "graph", "sidecar": "d3d9dc66fb3f4591c395e9fb9dd1a4a07f8326a07b45aeb46d62ceac94d4dd2e", "alt": "Four bars in kilojoules for one mole: split +203.3, tear off the electron +1313.8, into the water -1104.5 with a small mark of 8 to each side, and what is left, 412.5."}</metadata>
+<metadata id="m3-figure">{"name": "p7-14-hydration-is-the-largest", "source": "figs/P7/p7-14-hydration-is-the-largest.py", "function": "bars", "labels": ["fig:abs-hydration-is-the-largest"], "sha256": "42e0da82a316c78e19a33738b2e959e11b8bf603a047af35dbbfa53500f5026c", "kind": "graph", "sidecar": "61e812d8a76206216d669ee6036aa2cddef37fbad1c6db4d5ec0c93ebe29a023", "alt": "Four bars in kilojoules for one mole: split +203.3, tear off the electron +1313.8, into the water -1104.5 with a small mark of 8 to each side, and what is left, 412.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

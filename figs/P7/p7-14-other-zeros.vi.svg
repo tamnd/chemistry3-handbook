@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure p7-14-other-zeros from figs/P7/p7-14-other-zeros.py, function zeros; fig:abs-other-zeros -->
-<metadata id="m3-figure">{"name": "p7-14-other-zeros", "source": "figs/P7/p7-14-other-zeros.py", "function": "zeros", "labels": ["fig:abs-other-zeros"], "sha256": "3cfef30623ca8a27f4188d13a9da71f77a664395ef7569160a3d54e65a8f4975", "kind": "map", "sidecar": "c5d27c138ee5a70dbeb8bb41a07a1d1d7b16d1de7be2492444869829675908f9", "alt": "A table with six scales. Height: zero at the sea, set by people, no lowest value. Temperature in degrees Celsius: freezing water, people, -273.15. Temperature in kelvin: 0 K, nature, 0 K. Energy of formation: the elements, people, none. Table of potentials: hydrogen electrode, people, none. Absolute potential: an electron at rest outside, people, none."}</metadata>
+<metadata id="m3-figure">{"name": "p7-14-other-zeros", "source": "figs/P7/p7-14-other-zeros.py", "function": "zeros", "labels": ["fig:abs-other-zeros"], "sha256": "3cfef30623ca8a27f4188d13a9da71f77a664395ef7569160a3d54e65a8f4975", "kind": "map", "sidecar": "6949b0fa040275c8eff52930c6e8f32294fffd3183cab596877108e558791884", "alt": "A table with six scales. Height: zero at the sea, set by people, no lowest value. Temperature in degrees Celsius: freezing water, people, -273.15. Temperature in kelvin: 0 K, nature, 0 K. Energy of formation: the elements, people, none. Table of potentials: hydrogen electrode, people, none. Absolute potential: an electron at rest outside, people, none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
