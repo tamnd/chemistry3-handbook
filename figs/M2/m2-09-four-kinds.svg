@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
-<!-- figure m2-09-four-kinds from figs/M2/m2-09-four-kinds.py, function kinds; no label -->
-<metadata id="m3-figure">{"name": "m2-09-four-kinds", "source": "figs/M2/m2-09-four-kinds.py", "function": "kinds", "labels": [], "sha256": "1ee870935ddc6d5b369340a5b3bae0d2d3bd7031439d38b907490e7787ccc2af", "kind": "drawing", "alt": "Four small layers. First: a layer of salt with one empty sodium place, a dashed ring. Second: a silver ion sits between the places, and its own place is empty. Third: a potassium ion on a sodium place. Fourth: a pattern of two metals A and B in which one A and one B have changed places."}</metadata>
+<!-- figure m2-09-four-kinds from figs/M2/m2-09-four-kinds.py, function kinds; fig:vac-four-kinds -->
+<metadata id="m3-figure">{"name": "m2-09-four-kinds", "source": "figs/M2/m2-09-four-kinds.py", "function": "kinds", "labels": ["fig:vac-four-kinds"], "sha256": "7114e2051cf802dd8571a5972cc50d162a19b425164873443362c2c86b1e824e", "kind": "drawing", "alt": "Four small layers. First: a layer of salt with one empty sodium place, a dashed ring. Second: a silver ion sits between the places, and its own place is empty. Third: a potassium ion on a sodium place. Fourth: a pattern of two metals A and B in which one A and one B have changed places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

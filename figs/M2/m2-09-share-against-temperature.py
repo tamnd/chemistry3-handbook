@@ -17,7 +17,7 @@ def table_e(c):
         for t in (298, 500, 800, 1000, 1074):
             c.circle(at(1000 / t, math.log10(share(t, shake))), 0.085, fill=ink, color=ink)
     words(c, *at(1.9, -6.3), "with the entropy of the neighbours", "right", AMBER)
-    words(c, *at(1.72, -11.6), "from the cost alone", "left", BLUE)
+    words(c, *at(1.72, -11.6), "from the cost only", "left", BLUE)
     c.segment(at(1000 / 1074, -18), at(1000 / 1074, -2), color=GREY, width=1.0, dash="dashed")
     words(c, *at(1000 / 1074, -16.8), "salt melts", "right", GREY, gap=4)
     note(c, 1.6, 0.47, "computed from the pair in salt, model", "right")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure m2-09-share-against-temperature from figs/M2/m2-09-share-against-temperature.py, function table_e; no label -->
-<metadata id="m3-figure">{"name": "m2-09-share-against-temperature", "source": "figs/M2/m2-09-share-against-temperature.py", "function": "table_e", "labels": [], "sha256": "6783b87db28b23d246ec1f2de5dabdb6a1262ef159e4399f1600d262c8c1af0d", "kind": "graph", "alt": "Two straight, parallel lines on log paper. The axis shows the temperature from 1074 to 298 kelvin, spaced as one over the temperature. The lower line, without the entropy of the neighbours, falls from 1 in 100,000 to 1 in a million million million. The upper line, with it, lies 22 times higher."}</metadata>
+<!-- figure m2-09-share-against-temperature from figs/M2/m2-09-share-against-temperature.py, function table_e; fig:vac-table -->
+<metadata id="m3-figure">{"name": "m2-09-share-against-temperature", "source": "figs/M2/m2-09-share-against-temperature.py", "function": "table_e", "labels": ["fig:vac-table"], "sha256": "41aa5e2195ac623af016a503a778aa217bc2527411d6c1e4f2174558c87ff1ef", "kind": "graph", "alt": "Two straight, parallel lines on log paper. The axis shows the temperature from 1074 to 298 kelvin, spaced as one over the temperature. The lower line, without the entropy of the neighbours, falls from 1 in 100,000 to 1 in a million million million. The upper line, with it, lies 22 times higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -360,30 +360,29 @@
 <use xlink:href="#glyph-2-19" x="296.179" y="71.601"/>
 </g>
 <g fill="#1e6091">
-<use xlink:href="#glyph-2-22" x="75.304" y="122.928"/>
-<use xlink:href="#glyph-2-13" x="78.077" y="122.928"/>
+<use xlink:href="#glyph-2-22" x="78.783" y="122.928"/>
+<use xlink:href="#glyph-2-13" x="81.556" y="122.928"/>
 </g>
 <g fill="#1e6091">
-<use xlink:href="#glyph-2-21" x="81.342" y="122.928"/>
-<use xlink:href="#glyph-2-11" x="85.85" y="122.928"/>
+<use xlink:href="#glyph-2-21" x="84.821" y="122.928"/>
+<use xlink:href="#glyph-2-11" x="89.33" y="122.928"/>
 </g>
 <g fill="#1e6091">
-<use xlink:href="#glyph-2-9" x="95.144" y="122.928"/>
-<use xlink:href="#glyph-2-20" x="97.97" y="122.928"/>
-<use xlink:href="#glyph-2-10" x="102.783" y="122.928"/>
+<use xlink:href="#glyph-2-9" x="98.624" y="122.928"/>
+<use xlink:href="#glyph-2-20" x="101.45" y="122.928"/>
+<use xlink:href="#glyph-2-10" x="106.263" y="122.928"/>
 </g>
 <g fill="#1e6091">
-<use xlink:href="#glyph-2-25" x="109.018" y="122.928"/>
-<use xlink:href="#glyph-2-21" x="112.846" y="122.928"/>
-<use xlink:href="#glyph-2-19" x="117.354" y="122.928"/>
-<use xlink:href="#glyph-2-9" x="120.843" y="122.928"/>
+<use xlink:href="#glyph-2-25" x="112.497" y="122.928"/>
+<use xlink:href="#glyph-2-21" x="116.326" y="122.928"/>
+<use xlink:href="#glyph-2-19" x="120.834" y="122.928"/>
+<use xlink:href="#glyph-2-9" x="124.323" y="122.928"/>
 </g>
 <g fill="#1e6091">
-<use xlink:href="#glyph-2-14" x="125.906" y="122.928"/>
-<use xlink:href="#glyph-2-24" x="129.994" y="122.928"/>
-<use xlink:href="#glyph-2-21" x="132.355" y="122.928"/>
-<use xlink:href="#glyph-2-17" x="136.864" y="122.928"/>
-<use xlink:href="#glyph-2-10" x="141.712" y="122.928"/>
+<use xlink:href="#glyph-2-21" x="129.386" y="122.928"/>
+<use xlink:href="#glyph-2-17" x="133.894" y="122.928"/>
+<use xlink:href="#glyph-2-24" x="138.742" y="122.928"/>
+<use xlink:href="#glyph-2-23" x="141.104" y="122.928"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-2-19" x="55.174" y="173.265"/>

@@ -37,6 +37,18 @@ def gain(x, t):
     return 0.0 if x <= 0 else -2 * R * t * (x * math.log(x) + (1 - x) * math.log(1 - x))
 
 
+def current(t, dirt):
+    """The conductivity of salt times the temperature, against that of a pure crystal at 1000 K: the share of empty places times the chance of a jump."""
+    return with_dirt(share(t), dirt) / share(1000) * math.exp(-JUMP / KB * (1 / t - 1 / 1000))
+
+
+def density(cell, plus, minus, x, foreign, model):
+    """Density in g/cm3 of a salt of the NaCl type with the edge cell in pm when a share x of the positive ions is a foreign ion with two charges:
+    model "empty" leaves one place empty for each of them, model "between" puts one more negative ion between the places."""
+    m = plus + minus + x * (foreign - 2 * plus if model == "empty" else foreign - plus + minus)
+    return 4 * m / 6.02214076e23 / (cell * 1e-10) ** 3
+
+
 def plot(c, x, y, w, h, xs, ys, xticks, yticks, xlabel="", ylabel="", grid=True, xwords=None, ywords=None, below=0.78):
     """The frame of a graph with its lower left corner at (x, y). Gives a function from numbers to places."""
     def at(a, b):
@@ -84,4 +96,4 @@ def electron(c, x, y, r=0.16):
 
 
 __all__ = ["AMBER", "BLUE", "EDGE", "EV", "FULL", "GREY", "INK2", "IONS", "JUMP", "KB", "NEG", "OTHER", "OTHERNEG", "PAIR", "POS", "R", "RIGHT", "ROSE", "SHAKE", "TEAL", "WRONG",
-           "arrow", "cost", "cross", "curve", "electron", "empty", "figure", "gain", "hook", "ion", "layer", "lines", "math", "note", "page", "plot", "salt_cube", "share", "table", "tens", "tint", "with_dirt", "words"]
+           "arrow", "cost", "cross", "current", "curve", "density", "electron", "empty", "figure", "gain", "hook", "ion", "layer", "lines", "math", "note", "page", "plot", "salt_cube", "share", "table", "tens", "tint", "with_dirt", "words"]

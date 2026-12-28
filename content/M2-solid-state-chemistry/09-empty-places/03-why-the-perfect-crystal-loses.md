@@ -93,9 +93,9 @@ For the pair in salt the enthalpy is 2.12 eV and the entropy $6.2\,k_\mathrm{B}$
 *1000 K.* For one pair $k_\mathrm{B}T = 8.617 \times 10^{-5} \times 1000 = \qty{0.08617}{eV}$. The exponent is $-2.12/(2 \times 0.08617) = -12.30$, and $\mathrm{e}^{-12.30} = 4.6 \times 10^{-6}$. The neighbours give the factor $\mathrm{e}^{6.2/2} = \mathrm{e}^{3.1} = 22$. Together
 $$ x_\mathrm{v} = 22 \times 4.6 \times 10^{-6} = 1.0 \times 10^{-4} . $$
 
-*298 K.* Now the exponent is $-2.12/(2 \times 0.02568) = -41.3$. The share is $1.2 \times 10^{-18}$ from the cost alone, and $2.6 \times 10^{-17}$ with the factor 22.
+*298 K.* Now the exponent is $-2.12/(2 \times 0.02568) = -41.3$. The share is $1.2 \times 10^{-18}$ from the cost only, and $2.6 \times 10^{-17}$ with the factor 22.
 
-| Temperature | From the cost alone | With the entropy of the neighbours |
+| Temperature | From the cost only | With the entropy of the neighbours |
 | --- | ---: | ---: |
 | 298 K | $1.2 \times 10^{-18}$ | $2.6 \times 10^{-17}$ |
 | 500 K | $2.1 \times 10^{-11}$ | $4.6 \times 10^{-10}$ |
@@ -103,7 +103,7 @@ $$ x_\mathrm{v} = 22 \times 4.6 \times 10^{-6} = 1.0 \times 10^{-4} . $$
 | 1000 K | $4.6 \times 10^{-6}$ | $1.0 \times 10^{-4}$ |
 | 1074 K, salt melts | $1.1 \times 10^{-5}$ | $2.4 \times 10^{-4}$ |
 
-*Look back.* The table can be trusted for the powers of ten, not for the second digit. The uncertainty of the entropy alone is a factor of 2.5 up or down.
+*Look back.* The table can be trusted for the powers of ten, not for the second digit. The uncertainty of the entropy by itself is a factor of 2.5 up or down.
 :::
 
 ::: figure fig:vac-table {fig=m2-09-share-against-temperature width=1}

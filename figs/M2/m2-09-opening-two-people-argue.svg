@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
-<!-- figure m2-09-opening-two-people-argue from figs/M2/m2-09-opening-two-people-argue.py, function argue; no label -->
-<metadata id="m3-figure">{"name": "m2-09-opening-two-people-argue", "source": "figs/M2/m2-09-opening-two-people-argue.py", "function": "argue", "labels": [], "sha256": "a77631953841ece84c553e7b2307480f491b1cd71f136faa51adbf31926df9bb", "kind": "drawing", "alt": "Two people stand on both sides of a clear cube of salt. The one on the left says: with enough patience I can grow a crystal without one fault. The one on the right says: the second law forbids it."}</metadata>
+<!-- figure m2-09-opening-two-people-argue from figs/M2/m2-09-opening-two-people-argue.py, function argue; fig:vac-opening -->
+<metadata id="m3-figure">{"name": "m2-09-opening-two-people-argue", "source": "figs/M2/m2-09-opening-two-people-argue.py", "function": "argue", "labels": ["fig:vac-opening"], "sha256": "7cd18902c62497df1cb59d719582e5f6dc26b1bb799e2594ad06659bd699fc09", "kind": "drawing", "alt": "Two people stand on both sides of a clear cube of salt. The one on the left says: with enough patience I can grow a crystal without one fault. The one on the right says: the second law forbids it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
