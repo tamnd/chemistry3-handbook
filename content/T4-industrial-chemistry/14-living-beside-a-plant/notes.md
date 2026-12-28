@@ -18,7 +18,7 @@ title: Notes
 
 ## What we did not open
 
-The books of the inquiries on Flixborough and Seveso were not opened. We know them from an encyclopedia and from the study of others. For West we read parts of the public report of the board that investigates chemical accidents [@csbwestreport2016]. For Bhopal we read a medical review in parts [@murthy2014].
+The books of the inquiries on Flixborough and Seveso were not opened. We know them from an encyclopedia. For West we read parts of the public report of the board that investigates chemical accidents [@csbwestreport2016]. For Bhopal we read a medical review in parts [@murthy2014].
 
 We looked for a study that counts how many people take quiet years for safety, or a cluster for a proof, in a talk about a plant. We found none.
 

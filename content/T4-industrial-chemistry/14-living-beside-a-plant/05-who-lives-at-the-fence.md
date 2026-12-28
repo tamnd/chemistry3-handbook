@@ -90,7 +90,7 @@ Hardly any study has all five. Each one that is missing leaves a door open, and 
 
 So more illness beside a plant is a reason to look. And one need not wait for the last study to repair a leaking valve.
 
-> **Your own health** is not a question for this book. If you feel ill, or if you are worried about your place, talk to a doctor, and tell him or her where you live and work.
+> *Your own health* is not a question for this book. If you feel ill, or if you are worried about your place, talk to a doctor, and tell him or her where you live and work.
 
 ::: check chk:who-lives-at-the-fence
 1. A newspaper writes: "The town beside the plant has eight cases in place of five. The plant makes people ill." Name two reasons for care.

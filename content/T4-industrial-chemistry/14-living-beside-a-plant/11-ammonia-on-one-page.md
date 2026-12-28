@@ -10,14 +10,14 @@ This is the last page of the volume, and it is yours. You take one plant from th
 
 The plant makes ammonia, $\ce{1/2 N2 + 3/2 H2 <=> NH3}$. Everything here is a calculation on paper. Take one sheet, and draw three boxes on it, one for each part. Leave room below for a letter.
 
-**Part 1. How much ammonia is there at equilibrium,** at 400 °C and 100 atm (101.3 bar)?
+**Part 1. How much ammonia is there at equilibrium,** at 400 °C and 100 atm (101.3 bar)? The gas starts with one part of nitrogen and three of hydrogen. In the end the share $y$ of its molecules is ammonia. Then
+
+$$ \frac{y}{(1-y)^2} = k , \qquad k = K\,\frac{p}{p^\circ}\cdot0.25^{0.5}\cdot0.75^{1.5} . $$ {#eq:rtk-share}
 
 1. *Guess first.* I expect ______ percent of the molecules.
 2. For one mole of ammonia the heat of the reaction at 25 °C is $-46.1$ kJ, the entropy is $-99.4$ J/K, and the change of the heat capacity is $-22.7$ J/K. Bring heat and entropy to 673 K. Take the heat capacity as fixed.
 3. Compute $\Delta G^\circ$ and then $K$ (@eq:far-gibbs-constant).
-4. The gas starts with one part of nitrogen and three of hydrogen, and $y$ is the share of ammonia in the end. Then
-$$ \frac{y}{(1-y)^2} = k , \qquad k = K\,\frac{p}{p^\circ}\,0.25^{0.5}\cdot0.75^{1.5} . $$ {#eq:rtk-share}
-Compute $k$, and then $y = \bigl(2k+1-\sqrt{4k+1}\bigr)/(2k)$.
+4. Compute $k$ (@eq:rtk-share), and then $y = \bigl(2k+1-\sqrt{4k+1}\bigr)/(2k)$.
 5. In 1923 Larson and Dodge measured this gas [@larson1923]. Compare. In which direction does your model miss? What do you expect at 300 atm?
 
 | At 400 °C | 10 atm | 30 atm | 50 atm | 100 atm |
@@ -51,7 +51,7 @@ The map for part 2, with three lines. The curve comes from the model of part 1. 
 
 Cover this part until your sheet is full.
 
-**Part 1.** At 673 K the heat is $-46.1 - 0.0227\times375 = -54.6$ kJ, and the entropy is $-99.4 - 22.7\,\ln(673/298) = -117.9$ J/K. So $\Delta G^\circ = -54.6 + 79.4 = +24.8$ kJ and $K = 0.012$. With 101.3 bar this gives $k = 0.40$ and $y = 0.233$, or **23.3 percent**. Without step 2 it would have been 34.5 percent.
+**Part 1.** At 673 K the heat is $-46.1 - 0.0227\times375 = -54.6$ kJ, and the entropy is $-99.4 - 22.7\,\ln(673/298) = -117.9$ J/K. So $\Delta G^\circ = -54.6 + 79.4 = +24.8$ kJ and $K = 0.012$. With 101.3 bar this gives $k = 0.40$ and $y = 0.233$, or 23.3 percent. Without step 2 it would have been 34.5 percent.
 
 The measurement has 24.9 percent. The model gives *too little*, and the gap of 1.6 is larger than the scatter of such a measurement. Look along the row. At 10, 30 and 50 atm the measured value is 1.04 times the model, always the same. A factor that does not care about the pressure points to $K$, that is, to our three numbers and to the fixed heat capacity. At 100 atm the factor is 1.07. There something new begins: the molecules are so close that they feel each other, and the gas is no longer an ideal one (@sec:sqz-factor). At 300 atm the gap will be larger still.
 

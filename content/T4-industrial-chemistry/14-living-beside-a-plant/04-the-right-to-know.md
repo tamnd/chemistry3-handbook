@@ -7,7 +7,7 @@ In all four places somebody near the danger did not know of it. After some of th
 ## A law after each accident {#sec:rtk-law-after}
 
 ::: figure fig:rtk-law-after-accident {fig=t4-14-law-after-accident width=1}
-Accidents above the line, laws below it. The distance between them is two to eight years.
+Accidents above the line, laws below it. The distance between them is one to eight years.
 :::
 
 @fig:rtk-law-after-accident has a pattern, and it is not a happy one. The directive of the European Community of 1982 came after Flixborough and Seveso [@wikipediaseveso2026]. The right-to-know act of the United States of 1986 came after Bhopal, and after a leak at Institute in West Virginia in 1985, where 134 people had to be treated [@wikipediaepcra2026]. The law of Texas on stores of ammonium nitrate came two years after West [@wikipediawestfertilizer2026]. *The knowledge was there before. The will came after.*
@@ -35,7 +35,7 @@ For the larger ones the directive goes a step further. The people who could be h
 
 Compare this with Seveso. Nobody there would have been spared the cloud by a leaflet. But the first of the 15 days would have looked different.
 
-> **What to do in an alarm** is not in this book. The signal, the station on the radio and the place to go differ from town to town. Look for the leaflet of *your* town, read it once on a quiet day, and put it where all can see it.
+> *What to do in an alarm* is not in this book. The signal, the station on the radio and the place to go differ from town to town. Look for the leaflet of *your* town, read it once on a quiet day, and put it where all can see it.
 
 ## One line of a record {#sec:rtk-one-line}
 
