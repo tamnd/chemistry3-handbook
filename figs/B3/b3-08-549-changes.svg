@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure b3-08-549-changes from figs/B3/b3-08-549-changes.py, function all_changes; no label -->
-<metadata id="m3-figure">{"name": "b3-08-549-changes", "source": "figs/B3/b3-08-549-changes.py", "function": "all_changes", "labels": [], "sha256": "7137365e2f0639010c1cc4079ad84aefb92573a6c890c5d1dc0c56a6b396c58b", "kind": "graph", "alt": "Three bars of 183 changes each. First letter: 8 the same, 166 another amino acid, 9 a stop word. Second letter: 0, 176 and 7. Third letter: 126, 50 and 7. All together: 134 the same, 392 another one, 23 a stop word."}</metadata>
+<!-- figure b3-08-549-changes from figs/B3/b3-08-549-changes.py, function all_changes; fig:cdn-changes -->
+<metadata id="m3-figure">{"name": "b3-08-549-changes", "source": "figs/B3/b3-08-549-changes.py", "function": "all_changes", "labels": ["fig:cdn-changes"], "sha256": "7137365e2f0639010c1cc4079ad84aefb92573a6c890c5d1dc0c56a6b396c58b", "kind": "graph", "alt": "Three bars of 183 changes each. First letter: 8 the same, 166 another amino acid, 9 a stop word. Second letter: 0, 176 and 7. Third letter: 126, 50 and 7. All together: 134 the same, 392 another one, 23 a stop word."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

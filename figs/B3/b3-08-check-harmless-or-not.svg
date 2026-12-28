@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure b3-08-check-harmless-or-not from figs/B3/b3-08-check-harmless-or-not.py, function harmless; no label -->
-<metadata id="m3-figure">{"name": "b3-08-check-harmless-or-not", "source": "figs/B3/b3-08-check-harmless-or-not.py", "function": "harmless", "labels": [], "sha256": "e1ac2fb0f17247e04bccca13a7735492ce6d7c0dfb4235f3f1804cdfbd93e7e0", "kind": "drawing", "alt": "The message AUG CUC GAA UUA AUC CAG with the chain Met Leu Glu Leu Ile Gln. Four changes are marked. A: the sixth letter C becomes A. B: the eighth letter A becomes U. C: the eleventh letter U becomes A. D: the thirteenth letter A becomes G. Below the blocks CU, GU, UA and AU of the square."}</metadata>
+<!-- figure b3-08-check-harmless-or-not from figs/B3/b3-08-check-harmless-or-not.py, function harmless; fig:cdn-check-harmless -->
+<metadata id="m3-figure">{"name": "b3-08-check-harmless-or-not", "source": "figs/B3/b3-08-check-harmless-or-not.py", "function": "harmless", "labels": ["fig:cdn-check-harmless"], "sha256": "e1ac2fb0f17247e04bccca13a7735492ce6d7c0dfb4235f3f1804cdfbd93e7e0", "kind": "drawing", "alt": "The message AUG CUC GAA UUA AUC CAG with the chain Met Leu Glu Leu Ile Gln. Four changes are marked. A: the sixth letter C becomes A. B: the eighth letter A becomes U. C: the eleventh letter U becomes A. D: the thirteenth letter A becomes G. Below the blocks CU, GU, UA and AU of the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.86pt" height="147.67pt" viewBox="0 0 370.86 147.67">
-<!-- figure b3-08-other-dialects from figs/B3/b3-08-other-dialects.py, function dialects; no label -->
-<metadata id="m3-figure">{"name": "b3-08-other-dialects", "source": "figs/B3/b3-08-other-dialects.py", "function": "dialects", "labels": [], "sha256": "7176ea520ecdafa329c6fbbb8ff1ab7c34da73b59e499209fecd577aee270c9c", "kind": "drawing", "alt": "Three blocks, each in two forms. Usual: UGA is stop, AUA is isoleucine, AGA and AGG are arginine. In the mitochondria of vertebrates UGA is tryptophan, AUA is methionine, AGA and AGG are stop words. The four words have a frame."}</metadata>
+<!-- figure b3-08-other-dialects from figs/B3/b3-08-other-dialects.py, function dialects; fig:cdn-dialects -->
+<metadata id="m3-figure">{"name": "b3-08-other-dialects", "source": "figs/B3/b3-08-other-dialects.py", "function": "dialects", "labels": ["fig:cdn-dialects"], "sha256": "7176ea520ecdafa329c6fbbb8ff1ab7c34da73b59e499209fecd577aee270c9c", "kind": "drawing", "alt": "Three blocks, each in two forms. Usual: UGA is stop, AUA is isoleucine, AGA and AGG are arginine. In the mitochondria of vertebrates UGA is tryptophan, AUA is methionine, AGA and AGG are stop words. The four words have a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
