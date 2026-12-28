@@ -1,5 +1,5 @@
 ---
-title: Khi khuyết tật xếp thứ tự
+title: Khi khuyết tật xếp có trật tự
 source: content/M2-solid-state-chemistry/10-formulas-that-are-not-whole/06-when-faults-order.md
 source_hash: 7043b935
 translator: agent:vi-2026-12
@@ -26,7 +26,7 @@ Năm 1969, F. Koch và J. B. Cohen tìm thấy những nhóm lớn hơn trong $\
 
 Khi các chỗ trống xếp thành hàng, các hàng ấy có thể trở nên hoàn hảo. Khi đó các chỗ trống không còn là khuyết tật nữa. Chúng thuộc về hình mẫu, ô mạng lớn hơn, và công thức lại có số nguyên.
 
-*Sắt và lưu huỳnh.* Pyrrhotite là $\mathrm{Fe_{1-x}S}$, với $x$ từ 0 đến 0,125. Ở đầu có nhiều chỗ trống nhất, chúng xếp có thứ tự, và khoáng vật ấy là $\ce{Fe7S8}$ [@wikipediapyrrhotite2026]. Bảy phần tám là 0,875, nên $x = 0{,}125$. Cái công thức lạ ấy là công thức của một thứ tự.
+*Sắt và lưu huỳnh.* Pyrrhotite là $\mathrm{Fe_{1-x}S}$, với $x$ từ 0 đến 0,125. Ở đầu có nhiều chỗ trống nhất, chúng xếp có trật tự, và khoáng vật ấy là $\ce{Fe7S8}$ [@wikipediapyrrhotite2026]. Bảy phần tám là 0,875, nên $x = 0{,}125$. Cái công thức lạ ấy là công thức của một trật tự.
 
 *Magnetite bị mất sắt.* Maghemite có hình mẫu của magnetite, nhưng cứ chín chỗ của sắt thì một chỗ trống, và mọi ion sắt của nó đều là $+3$ [@wikipediamaghemite2026]. Bài 13 để bạn tự tính ra một phần chín ấy.
 
