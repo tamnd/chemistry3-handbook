@@ -1,0 +1,16 @@
+key: bartel2019
+type: article
+authors: ["C. J. Bartel", "C. Sutton", "B. R. Goldsmith", "R. Ouyang", "C. B. Musgrave", "L. M. Ghiringhelli", "M. Scheffler"]
+title: "New tolerance factor to predict the stability of perovskite oxides and halides"
+journal: "Science Advances"
+volume: 5
+issue: 2
+pages: "eaav0693"
+year: 2019
+doi: 10.1126/sciadv.aav0693
+url: "https://arxiv.org/abs/1801.07700"
+accessed: 2026-12-28
+open: true
+note: "We read the preprint, arXiv 1801.07700, in parts, and the table of the 576 solids at github.com/CJBartel/perovskite-stability, which has the MIT licence."
+uses:
+  M2/13: "The 576 solids with their radii, the limits 0.825 and 1.059, the share of 74 percent that we counted again, and the sentence that fewer than one in ten perovskites is a cube."

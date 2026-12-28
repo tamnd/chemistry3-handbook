@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc cần số liệu. Ba sao có thể mất cả một buổi tối, và mỗi bài ba sao đều có gợi ý ở phần lời giải. Ở mỗi góc, hãy hỏi hai điều: cặp này ra khỏi một tầng, hay nó đi qua nhau giữa hai tầng? *Cái tháp của chúng ta* luôn là cái tháp ở @sec:dst-how-much với $R = 1{,}65$. Mọi cái tháp ở đây đều đứng trên giấy. Số nào là bịa ra thì đề bài có nói.
+Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc cần số liệu. Ba sao có thể mất cả một buổi tối, và mỗi bài ba sao đều có gợi ý ở phần lời giải. Ở mỗi góc, hãy hỏi hai điều: hai dòng của cặp này cùng ra khỏi một tầng, hay chúng đi ngược qua nhau giữa hai tầng? *Cái tháp của chúng ta* luôn là cái tháp ở @sec:dst-how-much với $R = 1{,}65$. Mọi cái tháp ở đây đều đứng trên giấy. Số nào là bịa ra thì đề bài có nói.
 
 ## Những bước đầu tiên
 
@@ -114,7 +114,7 @@ Mười nhiệt kế trên mười mâm, vào một ngày tốt (vòng tròn r�
 :::
 
 ::: exercise exr:dst-two-percents {level=2 kind=data}
-Young viết rằng hỗn hợp ethanol và nước có điểm sôi thấp nhất chứa 95,57 phần trăm ethanol theo khối lượng [@young1903, p. 218]. Nhóm ở Las Palmas cho phần mol 0,899, với độ không chắc chắn 0,003 [@susialbadajoz2026]. Ethanol có 46,07 g/mol và nước có 18,02 g/mol.
+Young viết rằng hỗn hợp ethanol và nước có điểm sôi thấp nhất chứa 95,57 phần trăm ethanol theo khối lượng [@young1903, p. 218]. Nhóm ở Las Palmas cho phần mol 0,899, với độ không đảm bảo 0,003 [@susialbadajoz2026]. Ethanol có 46,07 g/mol và nước có 18,02 g/mol.
 
 - *(a)* Đổi con số của Young thành phần mol.
 - *(b)* Hai kết quả có khớp nhau trong phạm vi 0,003 không?
@@ -133,7 +133,7 @@ Trong một cái tháp thật, $\alpha$ không như nhau ở mọi tầng. Gọi
 :::
 
 ::: exercise exr:dst-vapour-feed {level=3 kind=derivation}
-Nguyên liệu là hơi vừa sắp ngưng, và nó có phần mol A là $y_\mathrm{F}$.
+Nguyên liệu là hơi đúng lúc sắp ngưng, và nó có phần mol A là $y_\mathrm{F}$.
 
 - *(a)* Chứng minh rằng
 $$ R_\mathrm{min} = \frac{1}{\alpha - 1}\left[\frac{\alpha\,x_\mathrm{D}}{y_\mathrm{F}} - \frac{1 - x_\mathrm{D}}{1 - y_\mathrm{F}}\right] - 1 . $$
@@ -151,7 +151,7 @@ Mỗi giây một cái tháp nhận 100 mol nguyên liệu. Ở đỉnh, nó cho
 :::
 
 ::: exercise exr:dst-your-prices {level=3 kind=context}
-Đây là một phép tính trên giấy với giá bịa ra, như ở @sec:dst-cheapest. Cái tháp tốn $a$ đơn vị một năm ở $R = 1{,}65$ và đi theo $N\,(R + 1)$. Nhiệt tốn $b$ đơn vị ở $R = 1{,}65$ và đi theo $R + 1$.
+Đây là một phép tính trên giấy với giá bịa ra, như ở @sec:dst-cheapest. Cái tháp tốn $a$ đơn vị một năm ở $R = 1{,}65$ và tỉ lệ với $N\,(R + 1)$. Nhiệt tốn $b$ đơn vị ở $R = 1{,}65$ và tỉ lệ với $R + 1$.
 
 | $R$ | 1,15 | 1,2 | 1,25 | 1,3 | 1,4 | 1,5 | 1,65 | 1,8 | 2 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

@@ -7,7 +7,7 @@ Two lumps, one formula, the same bonds. Why does one stick to your finger, and w
 Take out your prediction. By a coin one piece of five in sixteen has all its groups on one side. In the plastic for the box it is about eight in ten.
 
 ::: figure fig:tac-summary-patterns {fig=m1-11-summary-three-patterns width=1}
-Three patterns, who makes them, and what follows.
+Three patterns, their letters, and what follows.
 :::
 
 - *Three patterns.* All groups on one side is isotactic, in turn is syndiotactic, without a rule is atactic. No turning about bonds changes one into another.

@@ -47,7 +47,7 @@ Phần của màng nước trong toàn bộ trở lực, theo tỉ số hoà tan
 Một cái máy có thể khuấy tốt một bên và khuấy kém bên kia (@fig:abx-spray-or-bubble).
 
 ::: figure fig:abx-spray-or-bubble {fig=t2-10-spray-or-bubble width=1}
-Bên trái là một vòi phun sương: những giọt nhỏ rơi qua khí. Khí chảy quanh chúng suốt, còn nước ở trong giọt thì gần như đứng yên. Bên phải là một bể có bọt: nước chảy quanh các bọt, còn khí ở trong thì gần như đứng yên.
+Bên trái là một vòi phun sương: những giọt nhỏ rơi qua khí. Khí lúc nào cũng chảy quanh chúng, còn nước ở trong giọt thì gần như đứng yên. Bên phải là một bể có bọt: nước chảy quanh các bọt, còn khí ở trong thì gần như đứng yên.
 :::
 
 - *Giọt trong khí.* Khí lướt qua các giọt, và màng của nó mỏng. Ở trong giọt, nước hầu như không động. Cách này tốt khi *khí* là bên giữ lại, như với ammonia.

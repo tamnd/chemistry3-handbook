@@ -56,7 +56,7 @@ Một chất khí đi đường riêng, đó là helium (heli). Nó đổi dấu
 
 ## Khi chỉ có các cặp là chưa đủ {#sec:vir-not-enough}
 
-Tất cả những điều này đi được bao xa? @fig:vir-not-enough có argon ở 300 K đến 1000 bar. Đường có một số hạng chỉ đi theo các điểm ở đầu bên trái. Ở 100 bar nó thấp hơn các điểm 2 %, và ở 200 bar là 9 %.
+Tất cả những điều này đi được bao xa? @fig:vir-not-enough có argon ở 300 K đến 1000 bar. Đường tính với một số hạng chỉ bám theo các điểm ở đầu bên trái. Ở 100 bar nó thấp hơn các điểm 2 %, và ở 200 bar là 9 %.
 
 ::: figure fig:vir-not-enough {fig=p6-10-when-pairs-are-not-enough width=1}
 Argon ở 300 K. Các điểm là giá trị đo, đã làm trơn [@nistgas2026]. Đường thứ nhất có các cặp. Đường thứ hai có thêm các nhóm ba, với 1090 cm⁶/mol², con số mà chúng tôi đọc ra từ chính các điểm.

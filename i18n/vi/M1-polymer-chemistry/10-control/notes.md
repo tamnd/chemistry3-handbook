@@ -16,9 +16,9 @@ Cuộc nói chuyện với Samuel Weissman về styrene (stiren) được kể t
 
 - *Màu đỏ.* Bài tổng quan gọi nó là "bền bỉ". Chúng tôi không biết cái bình đầu tiên đỏ đến mức nào, và bức tranh ở trang đầu chỉ là một bức tranh.
 - *Một cặp và một kim loại.* Carbanion bao giờ cũng có một ion kim loại ở gần. Gần đến mức nào thì tuỳ dung môi, và tốc độ phụ thuộc mạnh vào điều đó. Chúng tôi bỏ chuyện này ra ngoài.
-- *Đơn vị đầu tiên.* Định luật về cùng một tuổi đếm các đơn vị sau lúc khởi đầu. Chính chất khơi mào có mang một đơn vị trong nó hay không thì chỉ làm khác đi một đơn vị.
+- *Đơn vị đầu tiên.* Định luật của đám đông cùng tuổi đếm các đơn vị sau lúc khởi đầu. Chính chất khơi mào có mang một đơn vị trong nó hay không thì chỉ làm khác đi một đơn vị.
 - *Những lượt ngắn.* Chúng tôi chưa nói Đ tăng bao nhiêu khi một mạch nhận nhiều đơn vị trong mỗi lượt. Nếu một lượt có trung bình $b$ đơn vị và kết thúc ngẫu nhiên thì Đ vào khoảng $1 + (1 + 2b)/X_\mathrm{n}$. Với ba đơn vị trong một lượt và một trăm đơn vị trong mạch, đó là 1,07 thay cho 1,01.
-- *Các hằng số bịa ra.* Trong @fig:ctl-extra, các hằng số do chúng tôi chọn, sao cho các con số có độ lớn như người ta gặp trong các bài tổng quan. Mọi đồ thị của phần tự kiểm tra đều là bịa ra, và lời chú thích có nói thế.
+- *Các hằng số do chúng tôi đặt ra.* Trong @fig:ctl-extra, chúng tôi chọn các hằng số sao cho các con số có độ lớn như người ta gặp trong các bài tổng quan. Mọi đồ thị của phần tự kiểm tra đều do chúng tôi đặt ra, và lời chú thích có nói thế.
 - *Tác nhân chậm chạp.* Trong bài báo của bài thực hành, phản ứng không bắt đầu ngay. Càng nhiều tác nhân thì quãng nghỉ càng dài. Chúng tôi bỏ điều này ra ngoài, vì nó không động đến độ dài.
 - *Thứ tự của các khối.* @fig:ctl-order là một quy tắc nói bằng lời. Chúng tôi lập ra nó từ độ mạnh của các base (bazơ), không phải từ một bảng tốc độ.
 
@@ -42,4 +42,4 @@ Chương 11 để độ dài lại và chuyển sang "bàn tay" của từng đ�
 
 1. "Muốn ít tai nạn thì mỗi lúc chỉ cho ít xe chạy." Quy tắc này của các gốc tự do đúng ở đâu trong đời sống con người, và nó tốn những gì?
 2. Người đồng nghiệp nói "vô ích thôi, nó bị polymer hoá". Bạn đã bao giờ vứt đi một kết quả vì nó cản đường chưa?
-3. "Sống" có phải là một từ hay không? Nếu là bạn, bạn đã gọi nó là gì?
+3. Dùng chữ "sống" ở đây có khéo không? Nếu là bạn, bạn đã gọi nó là gì?

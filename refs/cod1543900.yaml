@@ -9,3 +9,4 @@ open: true
 note: "F d -3 m, a = 832.88 pm, measured at 293 K. From S. C. Tarantino and others, IUCrJ 3, 2016, pages 354 to 366."
 uses:
   I2/07: "The spinel cell of the chapter: four oxygen at 196.6 pm from magnesium, six at 199.3 pm from chromium, computed from the cell."
+  M2/13: "The two kinds of distances in a normal spinel."

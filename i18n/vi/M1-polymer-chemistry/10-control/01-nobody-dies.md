@@ -79,14 +79,14 @@ Hai phép thử cho trường hợp 100 đơn vị monomer cho mỗi phân tử 
 Vì sao một đường thẳng là chưa đủ? Giả sử các mạch trao electron của mình cho một phân tử khác, và phân tử này khởi đầu một mạch mới. Số đầu *đang lớn* giữ nguyên, và đường thẳng thứ nhất không nhận ra điều gì. Nhưng số mạch ngày càng nhiều, và đường thứ hai cong xuống. Bây giờ giả sử các mạch chết mà không làm ra mạch mới, vì một vết nước lọt vào. *Tổng* số mạch giữ nguyên, và đường thứ hai vẫn thẳng. Nhưng số đầu đang lớn ngày càng ít, và đường thứ nhất cong đi.
 
 ::: figure fig:ctl-three-ways {fig=m1-10-three-ways-to-fail width=1}
-Ba cách hỏng, trên hai đồ thị. Vạch mảnh màu xám là sự lớn lên sống. Cái chết làm đường thứ nhất cong xuống. Sự chuyển mạch làm đường thứ hai cong xuống. Khởi đầu chậm thì làm đường thứ nhất cong lên, và những mạch đầu tiên dài hơn mức chúng nên có. Kết quả tính với các con số bịa ra.
+Ba cách hỏng, trên hai đồ thị. Vạch mảnh màu xám là sự lớn lên sống. Cái chết làm đường thứ nhất cong xuống. Sự chuyển mạch làm đường thứ hai cong xuống. Khởi đầu chậm thì làm đường thứ nhất cong lên, và những mạch đầu tiên dài hơn mức chúng nên có. Kết quả tính với các con số do chúng tôi đặt ra.
 :::
 
 Khởi đầu chậm là trường hợp thứ ba. Nếu các phân tử chất khơi mào bắt đầu lần lượt, những mạch đầu tiên lấy mất phần dành cho tất cả. Vậy ở độ chuyển hoá nhỏ, các mạch quá dài, và về sau, khi tất cả đã khởi đầu, đồ thị thứ hai trở về với đường của nó (@fig:ctl-three-ways).
 
 ::: check chk:ctl-is-it-living (Có phải là sống không?)
 ::: figure fig:ctl-check-living {fig=m1-10-check-is-it-living width=1}
-Hai mẫu, mỗi mẫu có cả hai đồ thị. Các điểm là bịa ra.
+Hai mẫu, mỗi mẫu có cả hai đồ thị. Các điểm do chúng tôi đặt ra.
 :::
 
 1. Ở mẫu P, đồ thị thứ nhất thẳng, và đồ thị thứ hai cong xuống. Chuyện gì xảy ra trong bình?

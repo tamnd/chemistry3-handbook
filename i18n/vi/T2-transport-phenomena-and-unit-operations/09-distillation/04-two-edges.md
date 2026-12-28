@@ -1,7 +1,7 @@
 ---
 title: Hai giới hạn
 source: content/T2-transport-phenomena-and-unit-operations/09-distillation/04-two-edges.md
-source_hash: 9c98759b
+source_hash: fa2ea9b8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Bây giờ hãy đi theo chiều kia. Gửi về ít dần, ít dần. Đường
 ::: theorem thm:dst-minimum-reflux (Hồi lưu nhỏ nhất) {lean="none: hình học của mô hình một cái tháp"}
 Cho $\alpha$ như nhau ở mọi chỗ, và cho đường nguyên liệu gặp đường cong ở $(x_\mathrm{p}, y_\mathrm{p})$. Khi ấy tháp cần tỉ số hồi lưu lớn hơn
 $$ R_\mathrm{min} = \frac{x_\mathrm{D} - y_\mathrm{p}}{y_\mathrm{p} - x_\mathrm{p}} . $$ {#eq:dst-rmin}
-Ở **hồi lưu tối thiểu** này, số bậc lớn vô hạn. Với nguyên liệu là chất lỏng đang sôi, nó là
+Ở **hồi lưu nhỏ nhất** (hồi lưu tối thiểu) này, số bậc lớn vô hạn. Với nguyên liệu là chất lỏng đang sôi, nó là
 $$ R_\mathrm{min} = \frac{1}{\alpha - 1}\left[\frac{x_\mathrm{D}}{x_\mathrm{F}} - \alpha\,\frac{1 - x_\mathrm{D}}{1 - x_\mathrm{F}}\right] . $$ {#eq:dst-rmin-liquid}
 :::
 

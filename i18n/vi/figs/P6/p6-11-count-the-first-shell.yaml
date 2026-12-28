@@ -1,0 +1,6 @@
+"distance $r$ / nm": "khoảng cách $r$, nm"
+"neighbours for each nm": "số láng giềng cho mỗi nm"
+"up to $r$ / nm": "cho đến $r$, nm"
+"neighbours": "số láng giềng"
+"valley": "thung lũng"
+"Two graphs. Left: the neighbours for each nanometre against the distance; the area under the first hill, from 0.32 to 0.519 nanometre, is coloured and marked 12.1. Right: the number of neighbours up to a distance; it rises from zero, passes 12.1 at 0.519 and reaches 54 at 0.85.": "Hai đồ thị. Trái: số láng giềng cho mỗi nanômét theo khoảng cách; phần dưới ngọn đồi đầu tiên, từ 0,32 đến 0,519 nanômét, được tô màu và ghi 12,1. Phải: số láng giềng cho đến một khoảng cách; nó đi lên từ không, qua 12,1 ở 0,519 và đến 54 ở 0,85."

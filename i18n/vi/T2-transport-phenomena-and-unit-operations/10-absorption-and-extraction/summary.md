@@ -9,18 +9,18 @@ reviewed_by: ""
 Một đường thẳng, một đường cong, và một cái tháp đầy vòng ướt. Hãy đếm các cơ hội, rồi hỏi một cơ hội cao bao nhiêu.
 
 ::: figure fig:abx-summary-wash {fig=t2-10-summary-wash width=1}
-Cả chương trong năm hình: đường thẳng ở trên đường cong, lượng dung môi ít nhất, số cơ hội nhân với mét, bên giữ lại, và lúc tháp bị sặc.
+Cả chương trong năm hình: đường thẳng ở phía trên đường cong, lượng dung môi ít nhất, số cơ hội nhân với mét, bên giữ lại, và lúc tháp bị sặc.
 :::
 
 - *Sự hấp thụ xảy ra ở chỗ chất lỏng có ít hơn lượng nó sẽ có khi cân bằng* (@def:abx-absorption). Nhả khí cũng là việc ấy, với mũi tên quay ngược lại.
-- *Trên đường cong thì vào chất lỏng; dưới đường cong thì ra khỏi nó* (@sec:abx-balance).
+- *Phía trên đường cong thì vào chất lỏng; phía dưới đường cong thì ra khỏi nó* (@sec:abx-balance).
 - *Phép rửa dời chất đi chỗ khác, không làm nó mất.*
-- *Có một lượng dung môi ít nhất.* Ở đó đường thẳng chạm đường cong, và tháp không có điểm cuối (@thm:abx-least-solvent).
+- *Có một lượng dung môi ít nhất.* Ở đó đường thẳng chạm đường cong, và tháp phải cao vô tận (@thm:abx-least-solvent).
 - *Hệ số rửa là cái mà dung môi giữ được, chia cho cái đi đến.* Dưới 1 thì bao nhiêu bậc cũng không giúp được (@thm:abx-kremser).
 - *Chiều cao là một tích:* số đơn vị truyền nhân với chiều cao của một đơn vị (@thm:abx-height).
 - *Cứ giảm bằng ấy lần thì tốn bằng ấy chiều cao,* nếu chất lỏng giữ khí thật chặt. Nếu chất lỏng đẩy lại thì tốn nhiều hơn (@sec:abx-each-nine).
 - *Tỉ số hoà tan cho biết màng nào giữ lại.* Khí giữ lại thì dùng giọt, chất lỏng giữ lại thì dùng bọt (@sec:abx-spray-or-bubble).
-- *Hai chất lỏng theo cùng những quy tắc ấy,* và ngược chiều thắng các phần mới (@ex:abx-acid).
+- *Hai chất lỏng theo cùng những quy tắc ấy,* và ngược chiều thắng cách dùng từng phần mới (@ex:abx-acid).
 - *Một dung môi tốt nhận nhiều, chỉ nhận thứ này, chịu trả lại, và không hại ai* (@sec:abx-solvent-card).
 - *Lượng khí định ra bề ngang, còn độ tinh khiết định ra chiều cao.* Quá nhiều khí thì tháp bị sặc (@def:abx-flooding).
 
@@ -55,7 +55,7 @@ Phép rửa từ 2 xuống 0,1 phần trăm, với $K$ = 1,2 và 0,6 m một đ�
 
 Hãy gấp sách lại và trả lời, sau một ngày kể từ hôm nay. Nếu có câu nào không nhớ ra, hãy đến mục ghi trong ngoặc.
 
-1. Vì sao khi hấp thụ, đường làm việc nằm trên đường cong? (@sec:abx-balance)
+1. Vì sao khi hấp thụ, đường làm việc nằm phía trên đường cong? (@sec:abx-balance)
 2. Một phép rửa có $\Phi$ = 0,7. Thêm năm mươi mâm thì được gì? (@sec:abx-stages)
 3. Câu hỏi nào có câu trả lời không đơn vị, và câu hỏi nào có câu trả lời tính bằng mét? (@sec:abx-split)
 4. Bạn muốn đưa oxygen vào nước. Giọt hay bọt, và vì sao? (@sec:abx-spray-or-bubble)

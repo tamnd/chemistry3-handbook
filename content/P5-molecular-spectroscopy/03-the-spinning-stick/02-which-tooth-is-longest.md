@@ -26,7 +26,7 @@ At 100 K, which share of the molecules is in $J$ = 3, 4 and 5?
 A guess first. Is the lowest level the fullest?
 
 The sum. Divide $hc\tilde B$ by $k$, and you get a temperature: 2.766 K. So the energy factor is $\mathrm{e}^{-2.766\,J(J+1)/100}$.
-$$ J=3:\ 7 \times 0.7175 = 5.02, \qquad J=4:\ 9 \times 0.5751 = 5.18, \qquad J=5:\ 11 \times 0.4361 = 4.80 . $$
+$$ J=3:\ 7 \times \qty{0.7175}{} = \qty{5.02}{}, \qquad J=4:\ 9 \times \qty{0.5751}{} = \qty{5.18}{}, \qquad J=5:\ 11 \times \qty{0.4361}{} = \qty{4.80}{} . $$
 The sum of these numbers over *all* levels is 36.5. So the shares are 13.8, 14.2 and 13.1 percent.
 
 *What this means:* the top is at $J$ = 4, and it is flat. The lowest level holds only $1/36.5$, or 2.7 percent. At 298 K the top is at $J$ = 7 with 8.3 percent (@ex:vib-most-frequent-turn). In a cloud with 10 K it is at $J$ = 1 with 43 percent.
@@ -38,7 +38,7 @@ The number 36.5 is worth a second look. It is the sum over states, and it says h
 How many turning states does carbon monoxide use at 298 K?
 
 The sum. If the levels lie close to each other, the sum over $J$ becomes an area. With $x = J(J+1)$ it is
-$$ \sum_J (2J+1)\,\mathrm{e}^{-\theta J(J+1)/T} \approx \int_0^\infty \mathrm{e}^{-\theta x/T}\,\mathrm{d}x = \frac{T}{\theta}, \qquad \theta = \frac{hc\tilde B}{k} = 2.766\ \mathrm{K}. $$
+$$ \sum_J (2J+1)\,\mathrm{e}^{-\theta J(J+1)/T} \approx \int_0^\infty \mathrm{e}^{-\theta x/T}\,\mathrm{d}x = \frac{T}{\theta}, \qquad \theta = \frac{hc\tilde B}{k} = \qty{2.766}{}\ \mathrm{K}. $$
 At 298 K this is 107.7. Adding all the terms one by one gives 108.1.
 
 *What this means:* the thermal energy $kT$ is as large as 108 states can use. At 10 K the short formula gives 3.6 and the true sum is 4.0. The area is a bad picture when only a few levels count.
