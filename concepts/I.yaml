@@ -610,7 +610,7 @@
   term:
     en: Schlenk equilibrium
     vi: cân bằng Schlenk
-  home: I3/09-polar-metals
+  home: I3/09-polar-metals/04-what-is-a-grignard-reagent
   prerequisites: [equilibrium-constant]
 - id: transmetalation
   term:
@@ -618,7 +618,7 @@
     vi: chuyển kim loại
   forms:
     en: [transmetalations]
-  home: I3/09-polar-metals
+  home: I3/09-polar-metals/05-handing-carbon-over
   prerequisites: [electron-count]
 - id: catalytic-cycle
   term:

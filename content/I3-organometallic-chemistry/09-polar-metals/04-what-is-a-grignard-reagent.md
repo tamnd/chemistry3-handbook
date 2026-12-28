@@ -66,7 +66,7 @@ What would you expect if magnesium did not care at all who sits on it?
 
 *The first group* is R in half of the cases, and so is the second. Both are R in one case out of four, both X in one out of four. One of each remains for two cases out of four: R first or X first.
 
-*The constant.* $K = \dfrac{0.25 \times 0.25}{0.5^2} = 0.25$, and half of the magnesium is $\ce{RMgX}$.
+*The constant.* $K = 0.25 \times 0.25 / 0.5^2 = 0.25$, and half of the magnesium is $\ce{RMgX}$.
 
 *Look back.* So $\ce{RMgX}$ has a head start that has nothing to do with bonds. There are two ways to deal it, and one way for each of the others. The paper lab of this chapter does it with cards.
 :::
