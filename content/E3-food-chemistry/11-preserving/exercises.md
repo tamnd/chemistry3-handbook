@@ -85,7 +85,7 @@ Derive @eq:hur-equal. Start from two things only: @eq:hur-survivors at each of t
 ::: exercise exr:hur-z-and-energy {level=3 kind=derivation}
 The food industry uses $z$, and chemists use the activation energy $E_\mathrm{a}$. Show that between the absolute temperatures $T_1$ and $T_2$
 
-$$ z = \frac{2.303\,R\,T_1 T_2}{E_\mathrm{a}} $$
+$$ z = \frac{\qty{2.303}{}\,R\,T_1 T_2}{E_\mathrm{a}} $$
 
 holds. Compute $E_\mathrm{a}$ for *Salmonella* in curd between 48 and 70 °C from $z = 10.7$ °C. Then show with the formula that $z$ and $E_\mathrm{a}$ cannot both be constant over a wide range of temperatures.
 :::

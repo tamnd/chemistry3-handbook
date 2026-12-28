@@ -83,7 +83,7 @@ The line passes through 10 minutes at 60 °C and through 1 minute at 66 °C. Thi
 :::
 
 ::: solution exr:hur-two-refrigerators
-$$ \ln \frac{k_8}{k_4} = \frac{60\,000}{8.314}\left(\frac{1}{277.15} - \frac{1}{281.15}\right) = 7217 \times 5.133 \times 10^{-5} = 0.370 $$
+$$ \ln \frac{k_8}{k_4} = \frac{60\,000}{\qty{8.314}{}}\left(\frac{1}{\qty{277.15}{}} - \frac{1}{\qty{281.15}{}}\right) = 7217 \times \qty{5.133}{} \times 10^{-5} = \qty{0.370}{} $$
 
 The factor is $e^{0.370} = 1.45$, and $10/1.45 = 6.9$ weeks. *Listeria* grows down to about 0 °C, and near its limit a small rise in temperature speeds it up more than this law says. Also its number doubles, and a taste fades. The days on the label come from tests with the food.
 :::
@@ -165,7 +165,7 @@ $E_\mathrm{a} = \qty{197}{kJ/mol}$. For constant $E_\mathrm{a}$ the value $z$ gr
 ::: solution exr:hur-z-and-energy
 With $D = 2.303/k$ we have $\log_{10}(D_1/D_2) = \log_{10}(k_2/k_1)$. Arrhenius gives
 
-$$ \log_{10} \frac{k_2}{k_1} = \frac{E_\mathrm{a}}{2.303\,R} \cdot \frac{T_2 - T_1}{T_1 T_2} $$
+$$ \log_{10} \frac{k_2}{k_1} = \frac{E_\mathrm{a}}{\qty{2.303}{}\,R} \cdot \frac{T_2 - T_1}{T_1 T_2} $$
 
 By the definition of $z$ the left side is $(T_2 - T_1)/z$. Divide both sides by $T_2 - T_1$, and turn the fraction over. This is the formula.
 
