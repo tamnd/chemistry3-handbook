@@ -1,0 +1,4 @@
+"coverage": "độ phủ"
+"unread letters, percent": "số chữ chưa đọc, phần trăm"
+"real reads": "đoạn đọc thật"
+"A blue curve of the unread share in percent against the coverage from 0 to 6. It falls from 100 to 37 at coverage 1, to 14 at 2 and to under 1 at 5. Five orange points of real reads lie near it: a little below at 0.5, 1, 2 and 3, and nearly on it at 5.": "Một đường cong màu xanh dương cho tỉ lệ chưa đọc, tính bằng phần trăm, theo độ phủ từ 0 đến 6. Nó giảm từ 100 xuống 37 ở độ phủ 1, xuống 14 ở 2 và xuống dưới 1 ở 5. Năm điểm màu cam của các đoạn đọc thật nằm gần nó: thấp hơn một chút ở 0,5; 1; 2 và 3, và gần như đúng trên nó ở 5."
