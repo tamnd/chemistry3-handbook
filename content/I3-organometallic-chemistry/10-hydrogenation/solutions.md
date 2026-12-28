@@ -166,9 +166,11 @@ Both double bonds see the same rhodium. If the first falls as $\mathrm{e}^{-30u}
 1 : $[\mathrm{M}] = \frac{K}{4}\left(\sqrt{1 + 8[\mathrm{Rh}]/K} - 1\right)$. 2 : $k\sqrt{K[\mathrm{Rh}]/2}$, order one half. 3 : $k[\mathrm{Rh}]$. 4 : twice as fast, and half as fast per atom. 5 : a run with more rhodium and a run with more phosphine.
 :::
 
-::: solution exr:hyg-side-road
-*Hint.* Put $[\mathrm{M_2}] = [\mathrm{M}]^2/K$ into the sum and solve the quadratic equation.
+::: hint exr:hyg-side-road
+Put $[\mathrm{M_2}] = [\mathrm{M}]^2/K$ into the sum and solve the quadratic equation.
+:::
 
+::: solution exr:hyg-side-road
 1. $2[\mathrm{M}]^2/K + [\mathrm{M}] - [\mathrm{Rh}] = 0$. The positive root is the one in the answer.
 2. If $[\mathrm{Rh}] \gg K$, the 1 does not matter. Then $[\mathrm{M}] = \sqrt{K[\mathrm{Rh}]/2}$.
 3. If $[\mathrm{Rh}] \ll K$, the root is about $1 + 4[\mathrm{Rh}]/K$, and $[\mathrm{M}] = [\mathrm{Rh}]$.
@@ -186,9 +188,11 @@ The speed against the rhodium, both on ladders of factors of ten. At first the l
 1 : $S : R = K k_Y/k_X = 20$, that is, 95 to 5. 2 : 1 to 10. 3 : it turns the first ratio towards the second. 4 : valleys 0 and 5.7; the pass of Y is 7.4 lower.
 :::
 
-::: solution exr:hyg-rare-one
-*Hint.* Write the two rates and divide them.
+::: hint exr:hyg-rare-one
+Write the two rates and divide them.
+:::
 
+::: solution exr:hyg-rare-one
 1. *S* forms at the rate $k_Y[\mathrm{Y}]$ and *R* at $k_X[\mathrm{X}]$. The fast exchange keeps $[\mathrm{Y}]/[\mathrm{X}] = K$ all the time. So the ratio is $K k_Y/k_X = 0.1 \times 200 = 20$, and *S* has $20/21 = 95\ \%$.
 2. Whoever has formed reacts before it can change. Then the ratio is that of the formation: 10 of *R* with 1 of *S*.
 3. With little hydrogen case 1 holds, with much hydrogen case 2. In this model *S* falls from 95 % to 9 %. A real complex need not go so far. That the choice falls with pressure was measured [@mendelsohn2026].
@@ -199,9 +203,11 @@ The speed against the rhodium, both on ladders of factors of ten. At first the l
 1 : the first two are observations, the third is a conclusion. 2 and 3 : see the solution. 4 : ask for a rate.
 :::
 
-::: solution exr:hyg-called-active
-*Hint.* Ask of each sentence whether another wheel could have led to it.
+::: hint exr:hyg-called-active
+Ask of each sentence whether another wheel could have led to it.
+:::
 
+::: solution exr:hyg-called-active
 1. "Got the alkane" and "crystals show Z" are observations. "Z is the active species" is a conclusion, and nothing in the first two sentences demands it. Z has 18 electrons, so an alkene cannot come before something leaves. That should make one careful.
 2. In the first drawing hydrogen comes to Q, Z stands on the ring, and the alkene pushes a neighbour out. In the second one Z hangs on the ring by a side road, with a phosphine that comes and goes. Both make alkane, and both give crystals of Z.
 3. For example:
@@ -221,9 +227,11 @@ The third row is a warning. Not each experiment tells the two apart.
 1 : on the two carbon atoms of the old double bond, one on each. 2 : none, one, two, three and more. 3 : none, one and two, in the ratio 1 to 2 to 1. 4 : step 5 is much faster than the way back of step 4.
 :::
 
-::: solution exr:hyg-where-labels-go
-*Hint.* Follow the two atoms through the stations of @fig:hyg-turn.
+::: hint exr:hyg-where-labels-go
+Follow the two atoms through the stations of @fig:hyg-turn.
+:::
 
+::: solution exr:hyg-where-labels-go
 1. Both come from the same $\ce{D2}$ and go to the same side of the alkene: $\ce{C4H9-CHD-CH2D}$, 1,2-dideuteriohexane.
 2. When step 4 goes back, the metal can take an H from the chain in place of the D that it gave. The alkene now has one D, and the metal holds one H and one D. If this alkene leaves, it can come back later and get more. So you find molecules with none, one, two, three and more D atoms, although two D for each molecule were used on the average.
 3. If the two atoms are picked by chance from equal stocks, HH comes with 1/4, HD with 1/2 and DD with 1/4.
@@ -234,9 +242,11 @@ The third row is a warning. Not each experiment tells the two apart.
 2 : 27 % and 3.1 %. 3 : one half. 4 : add phosphine. 5 : 27 %; in the flask of the prediction much free phosphine must be there.
 :::
 
-::: solution exr:hyg-own-phosphine
-*Hint.* Divide everything by $K$ before you begin.
+::: hint exr:hyg-own-phosphine
+Divide everything by $K$ before you begin.
+:::
 
+::: solution exr:hyg-own-phosphine
 1. $[\mathrm{A}][\mathrm{P}]/[\mathrm{W}] = K$ with $[\mathrm{P}] = [\mathrm{A}]$ gives $[\mathrm{A}]^2 = K[\mathrm{W}]$. Divide by $K^2$: $x^2 = c - x$.
 2. $x = (\sqrt{1 + 4c} - 1)/2$. For $c = 10$ it is 2.70, so 27 %. For $c = 1000$ it is 31.1, so 3.1 %.
 3. For large $c$ we have $x \approx \sqrt{c}$, so the order is one half.

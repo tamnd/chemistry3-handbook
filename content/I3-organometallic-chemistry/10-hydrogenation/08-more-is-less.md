@@ -8,7 +8,7 @@ Eight runs lie on the table. Somebody has changed one thing at a time, and once 
 
 *Which species waits, what has to come to it, and what has to leave?*
 
-The runs are **computed, not measured**. A program took a rate law, chose its numbers, and put small errors on the results. Which law it was stands below in the comparison. All amounts are multiples of those in run 1, so the table has no real amounts.
+The runs are *computed, not measured*. A program took a rate law, chose its numbers, and put small errors on the results. Which law it was stands below in the comparison. All amounts are multiples of those in run 1, so the table has no real amounts.
 
 ::: figure fig:hyg-runs {fig=i3-10-runs-of-the-data-lab width=1}
 The eight computed runs. An empty square has the same value as run 1.

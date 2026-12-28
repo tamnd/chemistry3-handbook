@@ -67,7 +67,7 @@ What goes in, what goes out, and what cancels. Step 1 is not in the sum, because
 How do you say whether a catalyst is good? One way is to count the turns.
 
 ::: definition def:hyg-turn-of-the-wheel (Turns of the wheel) {lean="none: a definition"}
-The number of **turns for each metal atom** is the number of molecules of product divided by the number of metal atoms in the flask. Divided by the time, it gives the turns in an hour or in a second.
+The number of *turns for each metal atom* is the number of molecules of product divided by the number of metal atoms in the flask. Divided by the time, it gives the turns in an hour or in a second.
 :::
 
 In one course the number 700 stands for cyclohexene at 25 °C, and 650 for hex-1-ene [@watsonhydrogenation2013]. That is one turn in about five seconds. Such numbers depend on the pressure of hydrogen, on the concentrations and on the temperature, and the page of the course does not give all of them. How one compares two catalysts fairly is a question of its own, and T5 treats it.

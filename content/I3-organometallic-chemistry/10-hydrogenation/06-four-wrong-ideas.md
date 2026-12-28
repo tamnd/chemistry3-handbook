@@ -19,7 +19,7 @@ It is unchanged *after the turn*. During the turn it goes from rhodium(I) to rho
 ::: misconception mis:hyg-isolated-is-active (What one can isolate is what works)
 "They made a crystal of it and saw each atom. So this is the catalyst."
 
-A crystal shows what is stable. For the red complex all that was seen stood beside the road, and with the two hands the crystal even had the wrong face (@prop:hyg-seen-is-not-active). Ask one more question of such a paper: does this complex give product as fast as the flask does?
+A crystal shows what is stable. For the red complex all that was seen stood beside the road, and with the two hands the crystal even had the wrong face (@prop:hyg-seen-is-not-active, @sec:hyg-rare-one). Ask one more question of such a paper: does this complex give product as fast as the flask does?
 :::
 
 ::: misconception mis:hyg-holds-more-strongly (A better catalyst holds its partners more strongly)
