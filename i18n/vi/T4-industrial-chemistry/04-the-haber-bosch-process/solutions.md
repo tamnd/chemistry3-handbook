@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T4-industrial-chemistry/04-the-haber-bosch-process/solutions.md
-source_hash: daf96313
+source_hash: a2a3483e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -251,7 +251,7 @@ reviewed_by: ""
 | 440 | 0,79 | 0,50 | 0,40 |
 | 465 | 1,40 | 0,66 | 0,47 |
 | 490 | 2,39 | 0,87 | 0,32 |
-| 504 | 3,20 | 1 | 0 |
+| 504 | 3,18 | 1 | 0 |
 
 *(e)* Nóng quá 25 độ thì mất một phần ba tốc độ, và nóng quá 39 độ thì mất tất cả. Lạnh quá 25 độ chỉ mất một phần sáu. Vậy hơi lạnh quá thì tốt hơn. Chỉ có điều đừng lạnh quá nhiều, vì khi ấy tầng xúc tác tắt (@sec:hab-lit).
 :::
