@@ -28,7 +28,7 @@ reviewed_by: ""
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Phần, phần trăm | 22 | 33 | 25 | 13 | 7 |
 
-: Các phần này đúng cho cả đường lên lẫn đường xuống, nếu hai lò xo bằng nhau.
+: Các phần này đúng cho cả lượt lên lẫn lượt xuống, nếu hai lò xo bằng nhau.
 
 *Các bước.*
 
@@ -52,6 +52,6 @@ reviewed_by: ""
 
 ## Thay đổi một điều {#sec:glo-slips-change}
 
-*Lò xo khác.* Hãy cho bước là 1000 cm⁻¹ ở trên và 1400 ở dưới, và giữ nguyên các phần. Bây giờ đường vào có 20 000, 21 000, 22 000 và 23 000. Đường ra có 20 000, 18 600, 17 200 và 15 800. Các nét không còn rơi chồng lên nhau, và sự phát sáng là bên rộng hơn. (Với lò xo khác, các phần cũng sẽ đổi một chút. Các mảnh giấy bỏ qua điều này.)
+*Lò xo khác.* Hãy cho bước là 1000 cm⁻¹ ở trên và 1400 ở dưới, và giữ nguyên các phần. Bây giờ lượt vào có 20 000, 21 000, 22 000 và 23 000. Lượt ra có 20 000, 18 600, 17 200 và 15 800. Các nét không còn rơi chồng lên nhau, và sự phát sáng là bên rộng hơn. (Với lò xo khác, các phần cũng sẽ đổi một chút. Các mảnh giấy bỏ qua điều này.)
 
 *Khởi đầu ấm.* Đặt "ánh sáng đi vào" cạnh L1 thay cho L0 rồi đi đến U0. Photon có 18 800 cm⁻¹, ít hơn khoảng cách của hai bậc thấp nhất. Phân tử vay một bước. Điều này xảy ra thường xuyên đến đâu? Ở 298 K, hơi ấm của căn phòng đáng giá 207 cm⁻¹ (@eq:wlt-heat-of-a-room), và phần các phân tử nằm ở L1 là khoảng $\mathrm{e}^{-1200/207} = 0{,}003$. Ba trong một nghìn. Đây chính là photon ở @sec:glo-two-coolings nhỏ hơn photon đi ra.
