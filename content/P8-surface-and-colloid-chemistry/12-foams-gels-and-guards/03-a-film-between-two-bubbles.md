@@ -99,7 +99,7 @@ So thick and lasting are two things. A good film gets thin, stops and stays for 
 
 When a hole does open, it is over fast. The edge runs at $\sqrt{2\gamma/\rho h}$ [@wikipediasoapfilm2026]: 8 m/s for a film of 1 µm, and 24 m/s for one of 100 nm. A bubble as large as an apple is gone in about a hundredth of a second.
 
-::: check chk:fom-film (Check yourself)
+::: check chk:fom-film
 1. A film shows, from the top down, black, white, straw yellow, purple, blue. How thick is it at the purple band?
 2. Table salt goes into the soap water. Does the last film become thicker or thinner?
 3. Why does the film look black in the light that comes back, and what do you see when you look *through* it?

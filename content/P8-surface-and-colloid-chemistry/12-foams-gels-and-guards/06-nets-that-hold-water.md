@@ -73,7 +73,7 @@ Table: Two kinds of net.
 
 Look at the third line once more. It is the subject of the next section.
 
-::: check chk:fom-net (Check yourself)
+::: check chk:fom-net
 1. At 1 percent the jelly has 2.5 Pa. What do you expect for 2 percent, if the fourth power holds?
 2. Why can sugar wander out of a jelly, and the gelatine cannot?
 3. In @eq:fom-thin-net the balls become half as large, and the cubes stay. What happens to the share of grain?

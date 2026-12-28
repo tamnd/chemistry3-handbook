@@ -15,7 +15,7 @@ You had cream, butter and mayonnaise in *Food Chemistry* (@sec:yol-outside). Her
 ::: example ex:fom-cream (A skin as large as a table)
 *Question.* In a small glass there is 0.8 mL of oil, in drops 5 µm wide. How large is the skin between oil and water, and how much guard does it need?
 
-*Plan.* The area for each volume is $3/r$ (@eq:dro-area-per-volume). Then divide by the place that one molecule takes.
+*Plan.* The area for each volume is $3/r$, by @eq:dro-area-per-volume. Then divide by the place that one molecule takes.
 
 *Work.* With $r = \qty{2.5}{µm}$ we have
 $$ A = \frac{3V}{r} = \frac{3\times\qty{0.8e-6}{m^3}}{\qty{2.5e-6}{m}} = \qty{0.96}{m^2} . $$
@@ -116,7 +116,7 @@ Four ends of an emulsion. After rising and sticking a stir brings everything bac
 
 Which of them do you stop with which guard? Smaller drops rise more slowly, with the square of the size. A charge stops the sticking until salt comes. A coat of chains stops it also in salt, as in milk (@sec:fom-no-salt). A firm skin of protein or grains stops the joining. *Feeding is the hard one,* because no skin of soap keeps single molecules of oil inside. There it helps only that a cooking oil hardly dissolves in water. A dressing from the kitchen dies of rising and joining, long before it could die of feeding.
 
-::: check chk:fom-emulsion (Check yourself)
+::: check chk:fom-emulsion
 1. A cream leaves a film of fat on the finger that water does not take away. Which liquid is outside?
 2. A guard dissolves only in oil. You shake it with 70 percent of water and 30 percent of oil. What does Bancroft's rule expect?
 3. In @eq:fom-grain, what happens at an angle of 0°, and where is the grain then?

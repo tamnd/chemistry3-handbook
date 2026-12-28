@@ -62,7 +62,7 @@ How long do the grains stay apart? A sketch and no measurement. With no chains t
 
 So the amount of a guard has a window (@fig:fom-little-much). Below it there are bare places and bridges. Above it there is the push from behind. *Whoever wants to help a mixture by adding more should first ask on which side of the window he stands.* At still higher amounts the free coils touch and tangle all over the place, and theory says that they can then even keep the grains apart again [@shvets2020]. Then the liquid is a syrup, and nothing moves fast anyway.
 
-::: check chk:fom-out (Check yourself)
+::: check chk:fom-out
 1. The free coils are twice as large in radius, and their number in a litre is the same. By which factor does the pull at touch change?
 2. A cream has parted after more soap went in. Somebody wants to add salt, somebody else wants to add water. Who has a reason?
 3. The grains are 5 nm small and the coils have a radius of 10 nm. Why may you not use @eq:fom-depletion?

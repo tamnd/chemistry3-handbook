@@ -46,7 +46,7 @@ In stories people sink in it up to the hat. They cannot. Quicksand has a density
 
 Chapter 10 asked who wins, weight or warmth. Quicksand is a colloid only in its fine part. Its large grains feel no warmth at all. They stand on each other or they do not. It is in this chapter because it obeys the same sentence: *it is solid as long as there is a way from wall to wall.*
 
-::: check chk:fom-push (Check yourself)
+::: check chk:fom-push
 1. A cream has a start stress of 40 Pa and the density of water. How thick a layer stays on an upright wall?
 2. Two paints have the same start stress. One runs down the wall, the other does not. What else can be different?
 3. In @eq:fom-herschel, what would the curve be with $\tau_0 = 0$ and $n = 1$?

@@ -116,7 +116,7 @@ In @lab:fom-life-of-a-foam you watch the first way with a pen and the second wit
 Three glasses for the questions below. Each had the same foam at the start.
 :::
 
-::: check chk:fom-beer (Check yourself)
+::: check chk:fom-beer
 1. Which of the three ways rules in each glass of @fig:fom-check-beer? Say what you look at.
 2. The water of a foam is made twice as thick. Which of the three ways does this change at once?
 3. Somebody draws a foam with four walls that meet in one line. What is wrong, and what would happen?

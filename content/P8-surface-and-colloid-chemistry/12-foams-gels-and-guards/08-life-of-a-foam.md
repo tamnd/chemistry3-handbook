@@ -75,7 +75,7 @@ Table: Invented heights and empty places for yours. The other times go on your o
 The invented heights of the table. The lower lines are the liquid, the upper ones are the foam. The liquid comes back in the first minutes. The top of the foam hardly moves in this time.
 :::
 
-**You see:** the liquid comes first, and fast. The foam keeps its height while this goes on. Then the bubbles in your photos get larger and take corners. Last of all the top sinks. **The particles:** water runs down through the borders between the bubbles. Gas goes from small bubbles into large ones. In the end films tear. **The signs:** the speed in a border goes with $\rho g r^2/\eta$ (@eq:fom-border-speed), and the sugar changes only $\eta$ by much.
+**You see:** the liquid comes first, and fast. The foam keeps its height while this goes on. Then the bubbles in your photos get larger and take corners. Last of all the top sinks. **The particles:** water runs down through the borders between the bubbles. Gas goes from small bubbles into large ones. In the end films tear. **The signs:** the speed in a border goes with $\rho g r^2/\eta$, by @eq:fom-border-speed, and the sugar changes only $\eta$ by much.
 
 **What sugar should do.** Our sugar water has about 17 percent of sugar by mass and is about 1.7 times as thick as water. We read this between the printed values for no sugar and for 20 percent [@nbs440]. So we expect a half time that is about 1.7 times as long, if the bubbles have the same size. *We wrote 2 into the table on purpose.* A fork makes smaller bubbles in a thicker liquid, or larger ones, and nobody knows it before the photo. Compare the bubbles in the two photos of the first minute before you believe your factor.
 

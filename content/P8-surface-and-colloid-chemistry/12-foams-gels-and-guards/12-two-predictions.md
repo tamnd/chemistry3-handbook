@@ -59,7 +59,7 @@ Water has $\varepsilon_\mathrm{r} = 78.4$ and $\eta = \qty{0.89}{mPa.s}$, and $\
 
 *Now the balls.*
 
-6. **From speed to potential.** Compute the zeta potential for each salt from 0.05 mol/L upwards, for both kinds (@eq:dlv-walk). Is the cloud thin beside a ball there?
+6. **From speed to potential.** Compute the zeta potential for each salt from 0.05 mol/L upwards, for both kinds, with @eq:dlv-walk. Is the cloud thin beside a ball there?
 7. **From potential to salt.** At the corner the cloud has the thickness of @eq:dlv-corner. Take your zeta potential for $\varphi_*$. For each potential compute this thickness, and from it the salt that would be needed to melt the hill. *Be careful with the letter in the formula: it is the number 2.718 and no charge.* All factors but one are the same for each point, so compute them only once.
 8. **Where they cross.** Draw the salt that is *needed* and the salt that is *there* into one picture, for both kinds. Below the crossing the glass has less salt than it needs, and the balls stay apart. Read both crossings. These are your two predictions. Write each one down with a range.
 9. **The test.** Only now go on to the second half of the page and compare.

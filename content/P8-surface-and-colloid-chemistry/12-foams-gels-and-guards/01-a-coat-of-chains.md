@@ -98,7 +98,7 @@ And why did the ink of the scribe not sink? Now you can say it. The chains of th
 For the check: three glasses with the same grains. In the first they have a charge, in the second a coat without a charge, in the third a coat that is too thin. In each one somebody stirs a spoonful of table salt.
 :::
 
-::: check chk:fom-coat (Check yourself)
+::: check chk:fom-coat
 1. In which of the three glasses of @fig:fom-check-coat will the grains lie at the bottom tomorrow?
 2. A coat of 10 nm keeps grains of 100 nm radius apart. Is it enough for grains of 1 µm radius?
 3. The same coat has $\chi = 0.45$ at 20 °C and $\chi = 0.55$ at 60 °C. What do you see in the glass when it is warmed?

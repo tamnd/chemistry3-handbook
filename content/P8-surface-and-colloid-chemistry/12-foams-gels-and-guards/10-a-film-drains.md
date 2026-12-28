@@ -47,7 +47,7 @@ The steps are the rings. From a dark ring to the bright one beside it the thickn
 
 **Change one thing.** The file has a second place, `border`, with 27 points. Draw them into the same picture. Are they thicker or thinner than the edge at the same time, and by which factor?
 
-::: check chk:fom-drains (Check yourself)
+::: check chk:fom-drains
 1. Another group measures only from 200 to 500 s. Which power would they print, and what would they not see?
 2. Why did the authors close the box and keep it humid?
 3. With the line of step 5, how long does it take from 1.0 to 0.5 µm?

@@ -25,7 +25,7 @@ There is a true core in it. Fat takes away the soap that holds the walls. So a f
 ::: misconception mis:fom-thick-lasts (A thicker film lasts longer)
 A thick wall is stronger than a thin one. So a film that is about to break must have become too thin.
 
-For a hole that opens by chance the sentence is right, and a film of 50 nm asks a higher price than one of 4 nm (@eq:fom-hole). But both prices are far beyond what warm water can pay. What decides is whether the film is *at rest* (@sec:fom-why-not-break). A thick film is still running out, and each stream can tear it. A black film has stopped, because its two faces push each other apart (@def:fom-disjoining-pressure). It is the thinnest of all, and it can be the last one that is left.
+For a hole that opens by chance the sentence is right, and a film of 50 nm asks a higher price than one of 4 nm, by @eq:fom-hole. But both prices are far beyond what warm water can pay. What decides is whether the film is *at rest* (@sec:fom-why-not-break). A thick film is still running out, and each stream can tear it. A black film has stopped, because its two faces push each other apart (@def:fom-disjoining-pressure). It is the thinnest of all, and it can be the last one that is left.
 
 *A better sentence:* a film lasts when something stops it from getting thinner.
 :::
