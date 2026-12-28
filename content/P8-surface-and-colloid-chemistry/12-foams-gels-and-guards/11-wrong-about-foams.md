@@ -9,7 +9,7 @@ Four sentences that one hears in kitchens and bathrooms. We looked for a study t
 ::: misconception mis:fom-foam-cleans (Foam is what cleans)
 The sink is full of white foam, so the plates will be clean. When the foam is gone, the water has lost its force.
 
-Ask what a foam is made of. It is nearly all gas, with a little water in the walls. The fat sits on the plate, and the plate is in the water below. There the heads and tails lift it off (@sec:mcl-wash). A machine for dishes even needs a detergent that hardly foams, and makers add stuff that keeps the foam down, because foam would get in the way of its jets [@wikipediadefoamer2026]. The plates come out clean without any foam.
+Ask what a foam is made of. It is nearly all gas, with a little water in the walls. The fat sits on the plate, and the plate is in the water below. There the heads and tails lift it off (@sec:mcl-wash). A machine for dishes even *needs* a detergent that hardly foams, because foam would stop it from working well, and makers add something that keeps the foam down [@wikipediadefoamer2026]. The plates come out clean all the same.
 
 *A better sentence:* the soap in the water cleans, and foam is the part of the soap that went to the air.
 :::
