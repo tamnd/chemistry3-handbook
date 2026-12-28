@@ -69,7 +69,7 @@ With $p = 0.005$ it is $0.995^{100} = 0.61$ and $0.995^{500} = 0.08$. The first 
 The share of the chains that still grow. Computed for two chances of a stop.
 :::
 
-There is a second limit, and it has nothing to do with the stopper. The gel must tell $n$ from $n + 1$. Between 20 and 21 letters the difference is five percent. Between 800 and 801 it is an eighth of a percent. The rungs come closer and closer, and at last they flow into one another. That is why the letters get poor after 700 to 900 [@wikipediasangersequencing2026]. The first 15 to 40 are poor as well, for chains that are hardly longer than the primer do not run as they should.
+There is a second limit, and it has nothing to do with the stopper. The gel must tell $n$ from $n + 1$. Between 20 and 21 letters the difference is five percent. Between 800 and 801 it is an eighth of a percent. The rungs come closer and closer, and at last they flow into one another. That is why the letters get poor after 700 to 900 [@wikipediasangersequencing2026]. The first 15 to 40 are poor as well.
 
 ## Four colours in one lane {#sec:sqc-four-colours}
 

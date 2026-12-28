@@ -26,7 +26,7 @@ How the stiffness of an emulsion of equal drops goes with the share of oil. Up t
 
 This has been measured with drops that were all alike. Below a share of 0.64 there is hardly any stiffness. Near 0.64 it rises abruptly [@xu2023jamming]. It is the same 0.64 as for balls in a box.
 
-Now the cup of oil. In the shop a mayonnaise has often about 80 percent of oil by mass [@wikipediamayonnaise2026]. By volume this is 82 percent, because oil is lighter. So it is far behind the corner, and the drops are pressed flat. *A mayonnaise is a solid made of two liquids.* It is stiff because it is full.
+Now the cup of oil. In the shop a mayonnaise has often about 80 percent of oil by mass [@wikipediamayonnaise2026]. By volume this is 82 percent, because oil is lighter: 0.92 g/mL, against about 1.03 g/mL for the rest. So it is far behind the corner, and the drops are pressed flat. *A mayonnaise is a solid made of two liquids.* It is stiff because it is full.
 
 That gives the answers for the kitchen.
 
@@ -34,7 +34,7 @@ That gives the answers for the kitchen.
 
 *Too stiff?* A spoon of water makes room. A sauce with 82 mL of oil in 100 mL becomes a liquid that pours when about 28 mL of water have come in, since then the oil has only 64 percent.
 
-*Too much oil?* The water has to go around all drops. With more and more oil the films get thinner. At some point they tear in many places at once, and the drops join. The mayonnaise breaks, and oil stands on a thin yellow sauce. One yolk with a spoon of vinegar brings about 32 mL of watery liquid. With 200 mL of oil the oil has 86 percent. This is near the end, and what is short is room and not skin.
+*Too much oil?* The water has to go around all drops. With more and more oil the films get thinner. At some point they tear in many places at once, and the drops join. The mayonnaise breaks, and oil stands on a thin yellow sauce. One yolk with a spoon of vinegar makes about 32 mL, and all of this is outside the drops. With 200 mL of oil the oil has 86 percent. This is near the end, and what is short is room and not skin.
 
 ::: example ex:yol-film (How thick is a film?)
 An emulsion has 80 mL of oil in 100 mL, in drops of 3.4 µm. Suppose that all the water lies in even films on the drops. How thick are they?

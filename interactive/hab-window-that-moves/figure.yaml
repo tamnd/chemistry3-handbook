@@ -1,0 +1,63 @@
+# T4, chapter 4. The window of temperature and pressure: a better catalyst moves the cold side, stronger or cheaper steel the upper side, a
+# buyer who wants more in one pass the lower side. The still picture is figs/T4/t4-04-operating-window.py. The sides are round numbers of our own.
+inputs:
+  - key: cold
+    label: {en: "The catalyst is fast enough from", vi: "Chất xúc tác đủ nhanh từ"}
+    unit: "°C"
+    min: 300
+    max: 450
+    step: 10
+    start: 400
+  - key: top
+    label: {en: "Highest pressure that we pay for", vi: "Áp suất cao nhất mà ta chịu chi"}
+    unit: "bar"
+    min: 100
+    max: 400
+    step: 10
+    start: 300
+  - key: want
+    label: {en: "Ammonia wanted at equilibrium, percent", vi: "Ammonia cần có khi cân bằng, phần trăm"}
+    unit: "%"
+    min: 10
+    max: 30
+    step: 1
+    start: 15
+readout:
+  - key: low
+    label: {en: "Lowest pressure on the cold side, bar", vi: "Áp suất thấp nhất ở phía nguội, bar"}
+    digits: 0
+  - key: hot
+    label: {en: "Hottest place under the highest pressure, °C", vi: "Chỗ nóng nhất ở áp suất cao nhất, °C"}
+    digits: 0
+say:
+  open:
+    en: "There is room to work. A plant can choose a place in the window and has some reserve on each side."
+    vi: "Có chỗ để vận hành. Nhà máy có thể chọn một điểm trong cửa sổ và còn dự trữ ở mỗi phía."
+  narrow:
+    en: "The window is narrower than 50 °C. The gas heats itself by more than that in one bed."
+    vi: "Cửa sổ hẹp hơn 50 °C. Khí tự nóng lên nhiều hơn mức đó chỉ trong một tầng xúc tác."
+  none:
+    en: "There is no window. Where the catalyst works, this pressure does not allow so much ammonia."
+    vi: "Không còn cửa sổ. Ở nơi chất xúc tác hoạt động, áp suất này không cho phép nhiều ammonia như vậy."
+# From the Python program of the still pictures (_t4_04.py). The hot side stays at 530 °C, where our model catalyst suffers.
+checks:
+  - in: {cold: 400, top: 300, want: 15}
+    out: {low: 52.9585811636, hot: 530, say: open}
+  - in: {cold: 400, top: 300, want: 20}
+    out: {low: 79.71369768896, hot: 503.3072467636, say: open}
+  - in: {cold: 400, top: 300, want: 30}
+    out: {low: 156.1737750641, hot: 447.7477338765, say: narrow}
+  - in: {cold: 350, top: 300, want: 20}
+    out: {low: 36.72882774766, hot: 503.3072467636, say: open}
+  - in: {cold: 300, top: 100, want: 15}
+    out: {low: 10.01126330876, hot: 446.4196156324, say: open}
+  - in: {cold: 450, top: 100, want: 20}
+    out: {low: 157.6252601409, hot: 415.9532157795, say: none}
+  - in: {cold: 400, top: 150, want: 15}
+    out: {low: 52.9585811636, hot: 478.9692179167, say: open}
+  - in: {cold: 300, top: 400, want: 30}
+    out: {low: 29.52301118603, hot: 470.6603805559, say: open}
+  - in: {cold: 440, top: 400, want: 10}
+    out: {low: 54.69153072468, hot: 530, say: open}
+  - in: {cold: 390, top: 200, want: 25}
+    out: {low: 97.8828469503, hot: 441.1950498876, say: open}

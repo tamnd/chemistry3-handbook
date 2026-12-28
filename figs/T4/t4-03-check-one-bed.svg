@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t4-03-check-one-bed from figs/T4/t4-03-check-one-bed.py, function way; fig:rfm-check-one-bed -->
-<metadata id="m3-figure">{"name": "t4-03-check-one-bed", "source": "figs/T4/t4-03-check-one-bed.py", "function": "way", "labels": ["fig:rfm-check-one-bed"], "sha256": "75542947d9fef4f646e305433e9fe297c3974aa3a09cae00ee1a80be65cf9ec9", "kind": "graph", "alt": "A graph of the carbon monoxide in the dry gas after a bed at equilibrium, in percent, against the temperature at the end of the bed from 200 to 500 degrees Celsius. The curve rises from 0.2 percent at 200 degrees through 0.5 at 250, 1.0 at 300, 1.8 at 350, 2.8 at 400 and 4.0 at 450 to 5.4 percent at 500 degrees. A dashed line marks the 13.2 percent of the gas that comes in."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-check-one-bed", "source": "figs/T4/t4-03-check-one-bed.py", "function": "way", "labels": ["fig:rfm-check-one-bed"], "sha256": "701dc7772ef8ecd53eafbbe98b376c951c1f5ce02718d99ab698d6e8476cdf48", "kind": "graph", "alt": "A graph of the carbon monoxide in the dry gas after a bed at equilibrium, in percent, against the temperature at the end of the bed from 200 to 500 degrees Celsius. The curve rises from 0.2 percent at 200 degrees through 0.5 at 250, 1.0 at 300, 1.8 at 350, 2.8 at 400 and 4.0 at 450 to 5.4 percent at 500 degrees. A dashed line marks the 13.2 percent of the gas that comes in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

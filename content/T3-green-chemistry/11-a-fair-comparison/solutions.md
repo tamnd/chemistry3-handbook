@@ -94,7 +94,7 @@ title: Solutions
 - *(a)* Making: $0.5 \times 22.31 = 11.2$ kg. Wash: $0.5 \times 0.12 \times 0.177 = 0.0106$ kg. Dryer: $0.5 \times 0.50 \times 0.177 = 0.0443$ kg. Together 0.055 kg.
 - *(b)* $11.2/0.0549 = 203$ washes. Without the dryer $11.2/0.0106 = 1050$ washes.
 - *(c)* If a towel is used four times between two washes, 203 washes are about 800 uses. With one use a day, this takes a little more than two years. Another home will have another number.
-- *(d)* On this grid it is the life. Take four years and one use a day, with a wash after each fourth use. These are 365 washes: 20 kg with the dryer, and the towel 11 kg. Half the washes save 10 kg. Twice the life saves half a towel in the four years, and this is 5.6 kg. So with a dryer it is the washing. Without a dryer the 365 washes count only 3.9 kg, and then the longer life saves more. The answer hangs on the dryer.
+- *(d)* It depends on the dryer. Take four years and one use a day, with a wash after each fourth use. These are 365 washes: 20 kg with the dryer, and the towel 11 kg. Half the washes save 10 kg. Twice the life saves half a towel in the four years, and this is 5.6 kg. So with a dryer it is the washing. Without a dryer the 365 washes count only 3.9 kg. Half of them save 1.9 kg, and then the longer life saves more.
 :::
 
 ::: solution exr:fpr-shared-farm

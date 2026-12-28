@@ -95,9 +95,9 @@ Each part has six points, and the letter has two.
 
 A lost point is a hint where to read again.
 
-- *Part 1, the number:* Volume P2 on $K$ and the heat (@eq:far-gibbs-constant). *The comparison and the limit:* Volume P3 on this same table (@sec:sqz-three-tables).
-- *Part 2, the lines:* why nobody works in the cold (@sec:sqz-cold), and what stops the size of a plant (@sec:fed-what-stops).
-- *Part 3, the equation:* the hydrogen from methane (@sec:rfm-two-carbons). *The two efficiencies:* the same place, where the energy of one tonne is added up.
+- *Part 1, the number:* how far this reaction goes (@sec:hab-how-far), and Volume P2 on $K$ and the heat (@eq:far-gibbs-constant). *The comparison and the limit:* the same table of 1923 as a lab (@lab:hab-against-1923), and Volume P3 on it (@sec:sqz-three-tables).
+- *Part 2, the lines:* the four sides of the window (@sec:hab-four-sides), why nobody works in the cold (@sec:sqz-cold), and what stops the size of a plant (@sec:fed-what-stops).
+- *Part 3, the equation:* the hydrogen from methane (@sec:rfm-two-carbons). *The two efficiencies:* the energy of one tonne, added up (@sec:hab-energy).
 - *The letter:* what a neighbour must be told (@sec:rtk-must-be-told).
 
 Here the volume ends. It began with atoms from the earth, and it ends with a sheet of paper that somebody next door can read.

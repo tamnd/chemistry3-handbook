@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure t4-02-check-cut-a-twig from figs/T4/t4-02-check-cut-a-twig.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-check-cut-a-twig", "source": "figs/T4/t4-02-check-cut-a-twig.py", "function": "views", "labels": [], "sha256": "50d2d9f8643fa0f28114b2926c3c3cc299b61b686ca3849b00634aa46f3148e9", "kind": "drawing", "alt": "An invented tree. The trunk X has 10 million tonnes. It gives A with 5, B with 3 and C with 2. The branch B comes apart into D with 2 and E with 1. A dashed red line cuts the branch D."}</metadata>
+<!-- figure t4-02-check-cut-a-twig from figs/T4/t4-02-check-cut-a-twig.py, function views; fig:fed-check-cut-a-twig -->
+<metadata id="m3-figure">{"name": "t4-02-check-cut-a-twig", "source": "figs/T4/t4-02-check-cut-a-twig.py", "function": "views", "labels": ["fig:fed-check-cut-a-twig"], "sha256": "844bc227652f7cf8f9c8df022daee12f98fa55ff97a610b49c4542ec3dbf6073", "kind": "drawing", "alt": "An invented tree. The trunk X has 10 million tonnes. It gives A with 5, B with 3 and C with 2. The branch B comes apart into D with 2 and E with 1. A dashed red line cuts the branch D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure t4-07-three-views-a-cell from figs/T4/t4-07-three-views-a-cell.py, function f; fig:brn-three-views -->
-<metadata id="m3-figure">{"name": "t4-07-three-views-a-cell", "source": "figs/T4/t4-07-three-views-a-cell.py", "function": "f", "labels": ["fig:brn-three-views"], "sha256": "c81e47ab499c12a2356fd795a69e7796b3ae863fd3b94c2694dbe06281f66438", "kind": "three-views", "alt": "Three panels. Left: a hall with rows of flat cells and thick bars for the current. Middle: sodium ions cross a dashed wall, chloride ions stay on the left, hydroxide ions on the right. Right: two sodium chloride and two water give chlorine, hydrogen and two sodium hydroxide."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-three-views-a-cell", "source": "figs/T4/t4-07-three-views-a-cell.py", "function": "f", "labels": ["fig:brn-three-views"], "sha256": "57d7735f1c71cbba548bd69788455040b688a5d2dedbcc08d3f7fb3462e596ad", "kind": "three-views", "alt": "Three panels. Left: a hall with rows of flat cells and thick bars for the current. Middle: sodium ions cross a dashed wall, chloride ions stay on the left, hydroxide ions on the right. Right: two sodium chloride and two water give chlorine, hydrogen and two sodium hydroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

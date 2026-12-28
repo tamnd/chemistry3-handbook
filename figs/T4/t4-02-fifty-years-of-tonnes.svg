@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t4-02-fifty-years-of-tonnes from figs/T4/t4-02-fifty-years-of-tonnes.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-fifty-years-of-tonnes", "source": "figs/T4/t4-02-fifty-years-of-tonnes.py", "function": "views", "labels": [], "sha256": "0734d58f4c6fd973a6ac8dd8b5de6d4c58eca033efa6c62174258817d155edfd", "kind": "graph", "alt": "Four rising lines from 1970 to about 2020 in million tonnes. Salt goes from 146 to 282, phosphate rock from 95 to 221, ammonia counted as nitrogen from 39 to 150, sulfur from 42 to 80."}</metadata>
+<!-- figure t4-02-fifty-years-of-tonnes from figs/T4/t4-02-fifty-years-of-tonnes.py, function views; fig:fed-fifty-years -->
+<metadata id="m3-figure">{"name": "t4-02-fifty-years-of-tonnes", "source": "figs/T4/t4-02-fifty-years-of-tonnes.py", "function": "views", "labels": ["fig:fed-fifty-years"], "sha256": "9c35f13c730e814ebef5e4e04c5c32cd4f6dc04bad717ade4b44add048b8f50d", "kind": "graph", "alt": "Four rising lines from 1970 to about 2020 in million tonnes. Salt goes from 146 to 282, phosphate rock from 95 to 221, ammonia counted as nitrogen from 39 to 150, sulfur from 42 to 80."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

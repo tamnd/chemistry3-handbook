@@ -9,7 +9,7 @@ Four sentences that sound right. For the first one there is a review of what buy
 ::: misconception mis:dgr-anywhere (Biodegradable means that it goes away anywhere)
 It says so on the bag. So I can leave it on the beach, in the field or under a bush.
 
-A bag with the word "compostable" was gone in the sea within three months. In the soil the same kind of bag was still there after 27 months, although it could not carry anything any more [@napper2019]. The word was made for hot compost, and nobody had promised anything about a field. @sec:dgr-place says why the place decides.
+A bag with the word "compostable" was gone in the sea within three months. *Gone* means here that nobody saw any of it any more, and not that all its carbon had become carbon dioxide. In the soil the same kind of bag was still there after 27 months, although it could not carry anything any more [@napper2019]. The word was made for hot compost, and nobody had promised anything about a field. @sec:dgr-place says why the place decides.
 
 *A better sentence:* biodegradable *where*, at which temperature, in which time, and how much of it?
 :::

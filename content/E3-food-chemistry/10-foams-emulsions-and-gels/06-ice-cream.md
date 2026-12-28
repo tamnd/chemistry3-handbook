@@ -36,7 +36,7 @@ Take one of them away, and see what you get. Without air: a hard lump. Without f
 | Syrup | 43.5 g | 33.6 mL | 24 % |
 | Fat | 10 g | 10.9 mL | 8 % |
 
-The mix had 91 mL before the freezing: 62 of water, 10.9 of fat and 18.1 of dissolved things. Half of this is the air, 45.5 mL. The whole has 141 mL and weighs 100 g, so its density is 0.71 g/mL. It floats on water.
+The mix had 91 mL before the freezing: 62 of water, 10.9 of fat and 18.1 of dissolved things. Half of this is the air, 45.5 mL. The whole has 141 mL and weighs 100 g, so its density is 0.71 g/mL. It floats on water. Somebody who compares the volumes of the frozen scoop and the liquid mix finds 141 mL against 91 mL, and so an overrun of 55 percent and not 50. The ice makes the difference: it takes 4 mL more than its water did.
 
 *What this means.* The fat is the smallest part, and it does the hardest work: it holds up the air, which has four times its volume.
 :::

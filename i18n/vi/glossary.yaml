@@ -1053,6 +1053,11 @@ entries:
     home: F2
     source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
     note: "the text says câu cảnh báo for short. The sentences H200 to H420 are those of the circular, with the spelling of this project. H272 and H304 are fuller than in the circular, and the notes of F2 Chapter 2 say why"
+  - en: abdominal thrust
+    vi: ép bụng
+    home: S2
+    source: Sức khoẻ và Đời sống, the newspaper of the Ministry of Health of Vietnam
+    note: "first aid for choking, from the age of one year on. The blows between the shoulder blades are vỗ lưng, with the heel of the hand, gót bàn tay. The name thủ thuật Heimlich can stand beside it"
   - en: precautionary statement
     vi: câu phòng ngừa
     home: F2
@@ -7886,6 +7891,11 @@ entries:
     home: F6
     source: choice of this project
     note: testing a shape by the number of isomers that it allows. No school or university textbook was opened for this term yet
+  - en: research laboratory
+    vi: phòng thí nghiệm nghiên cứu
+    home: F6
+    source: choice of this project
+    note: a room and its people paid by a firm to look for new substances, a word of history here. No school or university textbook was opened for this term yet
   - en: phlogiston
     vi: phlogiston
     home: F6
@@ -9035,6 +9045,11 @@ entries:
     home: T2
     source: choice of this project
     note: "salt that gathers before a membrane. No textbook was opened for this term yet"
+  - en: Péclet number
+    vi: số Péclet
+    home: T2
+    source: choice of this project
+    note: "how the flow and diffusion compare over one length. No textbook was opened for this term yet"
   - en: breakthrough curve
     vi: đường cong thoát
     home: T2
@@ -10027,3 +10042,493 @@ entries:
     home: M2
     source: choice of this project
     note: "no textbook was opened for this term yet; also seen: xếp cầu chặt nhất"
+  - en: surface energy
+    vi: năng lượng bề mặt
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: capillary length
+    vi: độ dài mao dẫn
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: surface entropy
+    vi: entropy bề mặt
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: interfacial tension
+    vi: sức căng liên diện
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: spreading coefficient
+    vi: hệ số lan
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Laplace pressure
+    vi: áp suất Laplace
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: minimal surface
+    vi: mặt cực tiểu
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Kelvin equation
+    vi: phương trình Kelvin
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Ostwald ripening
+    vi: sự chín Ostwald
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: critical nucleus
+    vi: mầm tới hạn
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Gibbs-Thomson effect
+    vi: hiệu ứng Gibbs-Thomson
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Young equation
+    vi: phương trình Young
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: wetting
+    vi: sự thấm ướt
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: work of adhesion
+    vi: công bám dính
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: superhydrophobic surface
+    vi: bề mặt siêu kị nước
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: contact angle hysteresis
+    vi: độ trễ góc tiếp xúc
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: capillary rise
+    vi: sự dâng mao dẫn
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: monolayer
+    vi: đơn lớp
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: film pressure
+    vi: áp suất màng
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: surface excess
+    vi: lượng dư bề mặt
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Marangoni flow
+    vi: dòng Marangoni
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: desorption
+    vi: sự giải hấp
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: surface coverage
+    vi: độ che phủ bề mặt
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Langmuir isotherm
+    vi: đường đẳng nhiệt Langmuir
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isosteric heat of adsorption
+    vi: nhiệt hấp phụ đẳng lượng
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: competitive adsorption
+    vi: hấp phụ cạnh tranh
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Freundlich isotherm
+    vi: đường đẳng nhiệt Freundlich
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: multilayer adsorption
+    vi: hấp phụ đa lớp
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: BET isotherm
+    vi: đường đẳng nhiệt BET
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: monolayer capacity
+    vi: dung lượng đơn lớp
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: BET area
+    vi: diện tích BET
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: micropore
+    vi: vi mao quản
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mesopore
+    vi: mao quản trung bình
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: capillary condensation
+    vi: ngưng tụ mao quản
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: adsorption hysteresis
+    vi: trễ hấp phụ
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pore size distribution
+    vi: phân bố kích thước mao quản
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mercury porosimetry
+    vi: phép đo mao quản bằng thuỷ ngân
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: micelle
+    vi: mixen
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: critical micelle concentration
+    vi: nồng độ mixen tới hạn
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: aggregation number
+    vi: số tập hợp
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: solubilization
+    vi: sự hoà tan hoá trong mixen
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: self-assembly
+    vi: sự tự sắp xếp
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: wormlike micelle
+    vi: mixen dạng sợi
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: lyotropic liquid crystal
+    vi: tinh thể lỏng lyotropic
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: vesicle
+    vi: túi lipid
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: bending energy
+    vi: năng lượng uốn
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: microemulsion
+    vi: vi nhũ tương
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: colloid
+    vi: hệ keo
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: gravitational length
+    vi: độ dài trọng trường
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Tyndall effect
+    vi: hiệu ứng Tyndall
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Rayleigh scattering
+    vi: tán xạ Rayleigh
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dynamic light scattering
+    vi: tán xạ ánh sáng động
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: polydispersity
+    vi: độ đa phân tán
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hamaker constant
+    vi: hằng số Hamaker
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: zeta potential
+    vi: thế zeta
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DLVO theory
+    vi: thuyết DLVO
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: critical coagulation concentration
+    vi: nồng độ keo tụ tới hạn
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Schulze-Hardy rule
+    vi: quy tắc Schulze-Hardy
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: stability ratio
+    vi: tỉ số bền
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steric stabilization
+    vi: sự làm bền không gian
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: depletion attraction
+    vi: lực hút do thiếu hụt
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: disjoining pressure
+    vi: áp suất tách
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: foam drainage
+    vi: sự rút nước của bọt
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: foam coarsening
+    vi: sự thô hoá bọt
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Pickering emulsion
+    vi: nhũ tương Pickering
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: colloidal gel
+    vi: gel keo
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thixotropy
+    vi: tính xúc biến
+    home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: level of theory
+    vi: mức lí thuyết
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: cost scaling
+    vi: độ tăng chi phí tính
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: density functional
+    vi: phiếm hàm mật độ
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: semiempirical method
+    vi: phương pháp bán thực nghiệm
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: polarization function
+    vi: hàm phân cực
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diffuse function
+    vi: hàm khuếch tán
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: basis set limit
+    vi: giới hạn bộ hàm cơ sở
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: basis set superposition error
+    vi: sai số chồng chập bộ hàm cơ sở
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: geometry optimization
+    vi: tối ưu hoá cấu trúc
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hessian
+    vi: ma trận Hesse
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quasi-Newton method
+    vi: phương pháp tựa Newton
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: convergence criterion
+    vi: tiêu chuẩn hội tụ
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: saddle point
+    vi: điểm yên ngựa
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: imaginary frequency
+    vi: tần số ảo
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: intrinsic reaction coordinate
+    vi: toạ độ phản ứng nội tại
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quasi harmonic correction
+    vi: hiệu chỉnh giả điều hoà
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: conformer search
+    vi: tìm kiếm cấu dạng
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: conformational entropy
+    vi: entropy cấu dạng
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: continuum solvation
+    vi: mô hình dung môi liên tục
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: explicit solvent
+    vi: dung môi tường minh
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: force field
+    vi: trường lực
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: molecular dynamics
+    vi: động lực học phân tử
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: time step
+    vi: bước thời gian
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: periodic boundary condition
+    vi: điều kiện biên tuần hoàn
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: scale factor
+    vi: hệ số hiệu chỉnh
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chemical shielding
+    vi: độ chắn từ
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: atomic charge
+    vi: điện tích nguyên tử riêng phần
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electrostatic potential
+    vi: thế tĩnh điện
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: benchmark set
+    vi: bộ dữ liệu chuẩn
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: error cancellation
+    vi: sự triệt tiêu sai số
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isodesmic reaction
+    vi: phản ứng isodesmic
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"

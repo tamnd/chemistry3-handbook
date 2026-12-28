@@ -1,0 +1,12 @@
+key: usgsplatinum2026
+type: report
+authors: [Ruth F. Schulte]
+title: "Mineral Commodity Summaries 2026: Platinum-Group Metals"
+publisher: U.S. Geological Survey
+year: 2026
+url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf
+accessed: 2026-12-28
+open: true
+note: "The world mined 217,000 kg of palladium and 179,000 kg of platinum in 2024, and an estimated 190,000 and 170,000 kg in 2025. About 140,000 kg of the two came back from scrap in 2025. Price of palladium in 2025, an estimate: 1,100 dollars per troy ounce."
+uses:
+  T3/05: "Two rows of the data lab, the metal from scrap, and the price of palladium."

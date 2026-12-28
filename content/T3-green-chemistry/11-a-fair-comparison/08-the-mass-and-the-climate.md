@@ -49,10 +49,10 @@ Cotton has the largest number in the bag report. Is this because a cotton bag is
 
 *Both reasons are there.* The cotton pile is 12.5 times as heavy as the thin one, and each kilogram of it counts 10.4 times as much. The product is 131. So the large number has two parents, and they are about equally strong.
 
-*The plastics agree.* For thin and thick plastic the report has 3.1 and 3.3, and the table has 3.17. The woven bag has 2.8. It is made of another plastic, and the table has only an average. Paper has 1.5 against 1.35.
+*The plastics agree.* For thin and thick plastic the report has 3.1 and 3.3, and the table has 3.17. That is within a tenth. The woven bag, with 2.8, lies a little further off. It is made of another plastic, and the table has only an average. Paper has 1.5 against 1.35, about a seventh more.
 
 *Cotton does not agree.* 32.5 stands against 22.3. But the table has no row for cotton. It has "clothing", a mixture of all fibres, and many of them are plastic. The two offices also work with other years and other fields. No instrument was wrong here.
 
 *What survives.* The order of the five bags is the same in both columns, from thin plastic to cotton. The sentence "a cotton bag must be used many times before it ties" survives too. The sentence "it must be used 131 times" does not. With the other table it is 88, from the same bag. Take such a number as "about a hundred", and you will seldom be wrong.
 
-Look also at paper. For each kilogram it is the best of the five, and in the month it is only the second. The bag needs six and a half times as many grams as the thin one. In Chapter 10 the packs on the table said the same (@mis:lca-paper).
+Look also at paper. For each kilogram it is the best of the five, and in the month it is only the second. Its pile has 5.4 times as many grams as the pile of thin bags. In Chapter 10 the packs on the table said the same (@mis:lca-paper).

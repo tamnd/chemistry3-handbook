@@ -1,0 +1,2 @@
+- Added: Chapter 2 of P6, The Boltzmann Factor, in Vietnamese, with its figures.
+- Fixed: The picture description of the iodine ladder in P6 Chapter 2 now gives no dot for the sixth level, as it is drawn.

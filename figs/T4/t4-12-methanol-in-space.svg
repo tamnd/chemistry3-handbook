@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure t4-12-methanol-in-space from figs/T4/t4-12-methanol-in-space.py, function way; fig:mtl-methanol-in-space -->
-<metadata id="m3-figure">{"name": "t4-12-methanol-in-space", "source": "figs/T4/t4-12-methanol-in-space.py", "function": "way", "labels": ["fig:mtl-methanol-in-space"], "sha256": "092563a056bfff79313d08c8390f4ae697b8322ac93ecb6d274f75469810ba5b", "kind": "molecule-3d", "alt": "Two molecules of methanol as balls and sticks. Each has a carbon atom with three hydrogen atoms and an oxygen atom with one. The hydrogen atom on the oxygen of the left molecule points to the oxygen atom of the right one, and a dotted line joins them. The two oxygen atoms are 0.28 nanometres apart."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-methanol-in-space", "source": "figs/T4/t4-12-methanol-in-space.py", "function": "way", "labels": ["fig:mtl-methanol-in-space"], "sha256": "d1b5895642d01e640c6588806731cc97bfb0dd0c4be62a52f5f890010dd68ea0", "kind": "molecule-3d", "alt": "Two molecules of methanol as balls and sticks. Each has a carbon atom with three hydrogen atoms and an oxygen atom with one. The hydrogen atom on the oxygen of the left molecule points to the oxygen atom of the right one, and a dotted line joins them. The two oxygen atoms are 0.28 nanometres apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

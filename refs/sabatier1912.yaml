@@ -1,0 +1,12 @@
+key: sabatier1912
+type: web
+authors: [Paul Sabatier]
+title: "The Method of Direct Hydrogenation by Catalysis, Nobel Lecture, December 11, 1912"
+publisher: The Nobel Foundation
+year: 1912
+url: https://www.nobelprize.org/prizes/chemistry/1912/sabatier/lecture/
+accessed: 2026-12-28
+open: true
+note: "The lecture in English. The vapour of one alcohol gives an aldehyde and hydrogen over copper, and an alkene and water over thorium oxide, at the same temperature. The page has no page numbers."
+uses:
+  T3/05: "One vapour, two catalysts, two pairs of products."

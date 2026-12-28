@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t4-06-share-against-temperature from figs/T4/t4-06-share-against-temperature.py, function way; fig:cnt-share-against-temperature -->
-<metadata id="m3-figure">{"name": "t4-06-share-against-temperature", "source": "figs/T4/t4-06-share-against-temperature.py", "function": "way", "labels": ["fig:cnt-share-against-temperature"], "sha256": "82897a39e748f04d9bc6f9b13edf0900fecfbe2f2bf792ad3d49258981c69f56", "kind": "graph", "alt": "A graph of the conversion of sulfur dioxide at equilibrium in percent against the temperature from 400 to 700 degrees Celsius. At 1 bar the curve falls from 99 percent at 400 degrees through 97 at 450, 93 at 500, 84 at 550, 70 at 600 and 53 at 650 to 38 percent at 700 degrees. The curve for 10 bar lies above it and falls to 94 percent at 550 and 77 at 650 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-share-against-temperature", "source": "figs/T4/t4-06-share-against-temperature.py", "function": "way", "labels": ["fig:cnt-share-against-temperature"], "sha256": "4ecde6b8736fdffb3edd06b4b0b31ff9c8d297e5d3360084bdbb9538ebb66198", "kind": "graph", "alt": "A graph of the conversion of sulfur dioxide at equilibrium in percent against the temperature from 400 to 700 degrees Celsius. At 1 bar the curve falls from 99 percent at 400 degrees through 97 at 450, 93 at 500, 84 at 550, 70 at 600 and 53 at 650 to 38 percent at 700 degrees. The curve for 10 bar lies above it and falls to 94 percent at 550 and 77 at 650 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

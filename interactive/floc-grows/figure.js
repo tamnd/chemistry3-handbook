@@ -70,7 +70,7 @@ chbFigure("floc-grows", (function () {
           "L" + t.f2(x) + " " + t.f2(y) + "L" + t.f2(x - 5 * u[0] + 4 * u[1]) + " " + t.f2(y - 5 * u[1] - 4 * u[0]) + '"/>');
       });
       out.push('<text class="num" x="2" y="' + (H - 8) + '">' + (v.salt ? (vi ? "vòng tròn đỏ: ion của muối, điện tích 3+" : "red circles: ions of the salt, charge 3+")
-        : (vi ? "vòng nét đứt: đám ion dương quanh mỗi hạt" : "dashed circles: the cloud of positive ions around each grain")) + "</text>");
+        : (vi ? "vòng nét đứt: đám mây ion dương quanh mỗi hạt" : "dashed circles: the cloud of positive ions around each grain")) + "</text>");
       return out.join("");
     },
   };

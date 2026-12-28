@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure t4-07-check-read-the-meter from figs/T4/t4-07-check-read-the-meter.py, function f; fig:brn-check-meter -->
-<metadata id="m3-figure">{"name": "t4-07-check-read-the-meter", "source": "figs/T4/t4-07-check-read-the-meter.py", "function": "f", "labels": ["fig:brn-check-meter"], "sha256": "8e4f5e5225a97ba9e1d8ccf31d59e207589e3d50ace0bb2c1669e0854aa3845a", "kind": "apparatus", "alt": "Three cells of the same size, each with two meters. Cell A: 2.9 volts, 10 kiloamperes. Cell B: 2.7 volts, 8 kiloamperes. Cell C: 3.2 volts, 14 kiloamperes."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-check-read-the-meter", "source": "figs/T4/t4-07-check-read-the-meter.py", "function": "f", "labels": ["fig:brn-check-meter"], "sha256": "a44aeda3143421a9631755fd1773abff13d04e0961d2c0e5195ad4f3c613846c", "kind": "apparatus", "alt": "Three cells of the same size, each with two meters. Cell A: 2.9 volts, 10 kiloamperes. Cell B: 2.7 volts, 8 kiloamperes. Cell C: 3.2 volts, 14 kiloamperes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

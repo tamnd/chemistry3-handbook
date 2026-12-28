@@ -1281,3 +1281,68 @@ height of the hill between two sites: độ cao của rào giữa hai vị trí
 tolerance factor of Goldschmidt: thừa số dung sai Goldschmidt
 place of the oxygen in a spinel: vị trí của oxygen trong spinel
 temperature at which a solid changes into another: nhiệt độ mà tại đó chất rắn chuyển sang dạng khác
+
+# P8 Surface and Colloid Chemistry
+area of a surface: diện tích của một bề mặt
+capillary length: độ dài mao dẫn
+pressure inside minus pressure outside: áp suất bên trong trừ áp suất bên ngoài
+radius of a drop, a hole or a grain: bán kính của giọt, của lỗ hoặc của hạt
+diameter of a drop, a hole or a grain: đường kính của giọt, của lỗ hoặc của hạt
+vapour pressure of the flat liquid: áp suất hơi trên mặt chất lỏng phẳng
+relative pressure: áp suất tương đối
+work of adhesion: công bám dính
+height of a drop or of a liquid in a tube: chiều cao của giọt hoặc của chất lỏng trong ống
+film pressure: áp suất màng
+area for one molecule: diện tích ứng với một phân tử
+surface excess: lượng dư bề mặt
+uptake for one gram of solid: lượng chất bị giữ trên một gam chất rắn
+uptake of one full layer: lượng chất ứng với một lớp đầy
+constant of Langmuir: hằng số Langmuir
+heat of adsorption at a fixed uptake: nhiệt hấp phụ ở lượng giữ không đổi
+constant of the BET equation: hằng số của phương trình BET
+area of one gram: diện tích bề mặt của một gam
+volume of the holes in one gram: thể tích lỗ trong một gam
+critical micelle concentration: nồng độ mixen tới hạn
+number of molecules in a micelle: số phân tử trong một mixen
+volume of one tail: thể tích của một đuôi
+length of one tail: chiều dài của một đuôi
+bending stiffness of a sheet: độ cứng uốn của một màng
+gravitational length: độ dài trọng trường
+share of the volume: phần thể tích
+gap between two surfaces: khe giữa hai bề mặt
+energy of two grains at a gap: năng lượng của hai hạt cách nhau một khe
+Hamaker constant: hằng số Hamaker
+zeta potential: thế zeta
+stability ratio: tỉ số bền
+disjoining pressure of a thin film: áp suất tách của một màng mỏng
+
+# Q2 Computational Chemistry
+energy of a molecule with its nuclei at rest: năng lượng của phân tử khi các hạt nhân đứng yên
+hartree for one mole of molecules: hartree, tính cho một mol phân tử
+energy with the zero-point energy: năng lượng kể cả năng lượng điểm không
+height of a pass above the start: độ cao của đèo so với điểm đầu
+number of atoms of a molecule: số nguyên tử của một phân tử
+number of functions of a basis set: số hàm của một bộ hàm cơ sở
+equilibrium constant with pressures in bar: hằng số cân bằng theo áp suất
+slope of the energy along one coordinate: độ dốc của năng lượng theo một toạ độ
+second derivative of the energy: đạo hàm bậc hai của năng lượng
+length of a step along one coordinate: độ dài một bước theo một toạ độ
+wavenumber of a vibration: số sóng của một dao động
+imaginary wavenumber at a pass: số sóng ảo tại một đèo
+share of one shape of a molecule: tỉ phần của một cấu dạng
+relative permittivity of a solvent: hằng số điện môi tương đối của dung môi
+Gibbs energy of hydration: năng lượng Gibbs hiđrat hoá
+constant of a stretch in a force field: hằng số dãn liên kết trong trường lực
+constant of a bend in a force field: hằng số uốn góc trong trường lực
+constant of a twist in a force field: hằng số xoắn trong trường lực
+height of one part of a twist: độ cao của một thành phần xoắn
+depth of the pair potential: độ sâu của thế cặp
+size of a ball in the pair potential: kích thước quả cầu trong thế cặp
+time step of a simulation: bước thời gian của mô phỏng
+charge that a rule gives to an atom: điện tích mà một quy tắc gán cho nguyên tử
+shielding of a nucleus: độ chắn từ của một hạt nhân
+scale factor of a wavenumber: hệ số hiệu chỉnh số sóng
+computed value minus reference: giá trị tính trừ giá trị tham chiếu
+mean error: sai số trung bình
+mean absolute error: sai số tuyệt đối trung bình
+root of the mean square of the errors: căn của trung bình bình phương sai số

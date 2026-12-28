@@ -54,7 +54,7 @@ But the words come in a row, and here is the help. When the strand moves on by o
 
 Think of the text AAAAAAAAAA. The word in the narrow place is AAAAA. The strand moves on, and the word is AAAAA. And again. *The current does not change.* So all ten letters are one flat stretch, and only its *time* can say how many they are.
 
-The instrument takes 4000 readings in a second. The strand goes by with 450 letters a second, so there are about nine readings for each letter. If the hand on the rope were as even as a clock, one could divide the time. But it is not even. In a study of such reads the most common speed was near 450 letters in a second, and it changed from read to read and within a read. Where letters were lost, the strand had passed at least twice as fast [@delahaye2021].
+The instrument takes 4000 readings in a second. The strand goes by with 450 letters a second, so there are about nine readings for each letter. If the hand on the rope were as even as a clock, one could divide the time. But it is not even. In a study of such reads the most common speed was near 450 letters in a second, and it changed from read to read and within a read. Where five letters or more were lost in a row, the strand had passed at least twice as fast [@delahaye2021].
 
 ::: figure fig:sqc-same-letter {fig=b3-13-same-letter-ten-times width=1}
 A flat stretch in a computed trace. Did ten letters pass here, or eight, or twelve?

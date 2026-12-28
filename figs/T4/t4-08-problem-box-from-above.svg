@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.73pt" height="234.07pt" viewBox="0 0 374.73 234.07">
 <!-- figure t4-08-problem-box-from-above from figs/T4/t4-08-problem-box-from-above.py, function f; fig:ore-from-above -->
-<metadata id="m3-figure">{"name": "t4-08-problem-box-from-above", "source": "figs/T4/t4-08-problem-box-from-above.py", "function": "f", "labels": ["fig:ore-from-above"], "sha256": "fd4cae1092d2b0f411fd7a87575275d8a255a8463faea31210a6165c486cdb20", "kind": "crystal", "alt": "A rhombus with sides of 0.939 nanometres and angles of 60 and 120 degrees. Violet calcium ions, brown phosphate groups and green fluoride ions, each with its height as a share of the box. Fluoride sits at the four corners at 1/4 and 3/4. Two columns of calcium inside have the heights 0, 1/2 and 1. Around the corners stand six more calcium ions and six phosphate groups, at 1/4 or 3/4."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-problem-box-from-above", "source": "figs/T4/t4-08-problem-box-from-above.py", "function": "f", "labels": ["fig:ore-from-above"], "sha256": "c942d2a1bb708ba8745c0527b924f05acdfc2be46ba5ea59b4c8f62ac4cf58a4", "kind": "crystal", "alt": "A rhombus with sides of 0.939 nanometres and angles of 60 and 120 degrees. Violet calcium ions, brown phosphate groups and green fluoride ions, each with its height as a share of the box. Fluoride sits at the four corners at 1/4 and 3/4. Two columns of calcium inside have the heights 0, 1/2 and 1. Around the corners stand six more calcium ions and six phosphate groups, at 1/4 or 3/4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
