@@ -7,7 +7,7 @@ A leaf in weak red light stores 29 percent of the energy. A field of wheat keeps
 ## Colours that count for nothing {#sec:gma-colours}
 
 ::: figure fig:gma-colours {fig=p9-14-colours-it-cannot-use width=1}
-Sunlight on the ground on a clear day, in bands of colour. The green part, from 400 to 700 nm, is what leaves use for sugar. It has 43 of 100 parts of the energy. Computed from a standard spectrum [@pvlibspectrum2026].
+Sunlight on the ground on a clear day, in bands of colour. The coloured part, from 400 to 700 nm, is what leaves use for sugar. It has 43 of 100 parts of the energy. Computed from a standard spectrum [@pvlibspectrum2026].
 :::
 
 A solar panel of silicon can use light up to about 1100 nm. A leaf stops near 700. In @fig:gma-colours you see what this costs: 57 of 100 parts of the energy arrive in colours that make no sugar. Most of it is infrared light. Its photons are many and small, and a leaf lets them pass or throws them back.
