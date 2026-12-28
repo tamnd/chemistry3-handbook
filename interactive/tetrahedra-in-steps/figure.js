@@ -3,7 +3,7 @@ chbFigure("tetrahedra-in-steps", (function () {
   var W = 440, H = 270, FACE = "#E5E7EB", INK = "#1a1a1a", R = 1 / Math.sqrt(3), P = Math.PI / 180, TILT = 14;
   var SHARED = [0, 2, 3, 4], NAMES = ["single", "chain", "sheet", "frame"], SIZE = [92, 66, 40, 70];
   var LIST = [[[-1.5, 0.35, 90], [0, -0.35, 30], [1.5, 0.35, 90]], [], [], []], i, j, a;
-  for (i = 0; i < 6; i++) LIST[1].push([(i - 2.5) / 2, i % 2 ? -R / 2 : R / 2, i % 2 ? -90 : 90]);
+  for (i = 0; i < 6; i++) LIST[1].push([i - 2.5, i % 2 ? -R / 2 : R / 2, i % 2 ? -90 : 90]);
   // a sheet: a ring of six and the six that hang on it
   for (i = 0; i < 6; i++) {
     a = 60 * i;

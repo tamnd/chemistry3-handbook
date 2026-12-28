@@ -86,7 +86,7 @@ Plagioclase shows one way. In minerals you find four:
 3. a guest in a hole that was empty before, as potassium in the frame of feldspar;
 4. a seat that stays empty (@def:vac-vacancy), as when two ions 3+ replace three ions 2+.
 
-M2 has made the third and the fourth with calcium in zirconia and with nickel oxide (@sec:vac-calcium, @sec:mse-nickel-oxide). In a rock nobody chooses. What is present in the melt decides, and an exchange that needs a rare partner stays rare.
+M2 has shown the fourth with calcium in salt (@sec:vac-calcium). Lithium in nickel oxide is near to the second: for each lithium ion one nickel ion goes from 2+ to 3+ (@sec:fex-three-rules). In a rock nobody chooses. What is present in the melt decides, and an exchange that needs a rare partner stays rare.
 
 ::: figure fig:gst-balance {fig=e4-03-check-balance-the-charge width=1}
 Four exchanges for @chk:gst-balance. What leaves is on the left, what comes is on the right.
