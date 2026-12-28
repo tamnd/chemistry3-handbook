@@ -10,7 +10,9 @@ Of the paper with the fifteen programs [@lejaeghere2016] we read the abstract. O
 
 The study of the 108 balls is our own, made with the programs of Chapter 9. The folders in `examples/Q2/folder/testdata` are the real ones that the text shows. The paragraph with nine holes, the folder with one file missing, the four runs in @exr:aga-digits, the two versions in @exr:aga-old-version and the two tables in @exr:aga-two-tables are invented, and it says so beside each of them.
 
-{{SMALLMOVES}}
+The energies of water with the two forms of B3LYP are from a test of the program Psi4 [@psi4b3lyp2026]. Its authors collected them from users and from other programs, and they note where the settings were not the same. We took only the pairs with one molecule and one basis. The helium atom is from a test of PySCF [@pyscfhelium2026]. The step for each electron and the estimate for alanine are ours. The energies of the shapes of alanine are from Tables 3 and 4 of an open paper [@barone2023], and we turned them into kJ/mol and into shares. The shares by GFN2-xTB are from the folder `alanine-shapes` of Chapter 7.
+
+Our own runs with PySCF [@sun2026], for the grid, the start, the threads, the better energies of the shapes of alanine and alanine in water, have not ended. @rem:aga-to-come says so in the text, and no number stands in the chapter for them.
 
 ## History
 
@@ -30,7 +32,7 @@ Expect the sentence "but all programs agree". @fig:aga-check-agreement was made 
 
 ## One open question
 
-How do you compare programs when nobody has the exact answer of the equations? For small crystals several programs without potentials agree closely, and one takes them as the judge. For large and mixed things, a drop of water at a surface or a protein, there is no such judge, and every program is alone with its answer. A comparison in the manner of the fifteen programs, for energies of molecules in water, would need a common starting structure, a common force field to the last digit and very long walks.
+How do you compare programs when nobody has the exact answer of the equations? For small crystals several programs without potentials agree closely, and one takes them as the judge. For large and mixed things, a drop of water at a surface or a protein, there is no such judge, and every program stands there with its own answer. A comparison in the manner of the fifteen programs, for energies of molecules in water, would need a common starting structure, a common force field to the last digit and long walks.
 
 ## Where to read on
 

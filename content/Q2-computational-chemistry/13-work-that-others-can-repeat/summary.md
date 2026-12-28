@@ -14,8 +14,8 @@ Six sheets, and the question of a stranger that each one answers. If one is miss
 - *Holes.* A paragraph tells what you did. Only the files tell how to do it (@sec:aga-paragraph-folder).
 - *Raw output.* It stays as it came, and all tables are made from it (@law:aga-raw-first).
 - *One command* makes the tables again, and a list of sums tells if a file has changed (@law:aga-one-command).
-- *Versions.* {{VERSIONS}} (@sec:aga-two-versions).
-- *Digits.* {{DIGITS}} (@sec:aga-last-digits).
+- *Versions.* One name can stand for two functionals. The two B3LYPs are 97 kJ/mol apart for one molecule of water, so subtract only energies from one version (@sec:aga-two-versions).
+- *Digits.* Three programs agree to six decimals for water, and the last digits of the output are rounding. Print five decimals in hartree and one in kJ/mol (@sec:aga-how-many).
 
 ## The formulas and their limits
 

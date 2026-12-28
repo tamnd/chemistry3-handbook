@@ -1,30 +1,26 @@
-"""Q2, Chapter 13, fig:aga-shares. The shares of the families of alanine at 298 K by five lists. Data: data/Q2/alanine-shapes."""
-from _q2_13 import FAMILIES, FORCE, FULL, HYBRID, INK, SHAPES, WAVE, above, alanine, bar, family, figure, gibbs, lines, num, page, shares, study_shares
+"""Q2, Chapter 13, fig:aga-shares. The shares of the families of alanine at 298 K by three lists. Data: data/Q2/alanine-shapes."""
+from _q2_13 import CM, FAMILIES, FORCE, FULL, INK, above, alanine, bar, family, figure, lines, num, page, shares, study_shares
 
-FIELD = {r["shape"]: float(r["MMFF94_kJ_mol"]) for r in alanine("cheap")}
-LISTS = (("MMFF94, $E$", FORCE, shares((family(n), FIELD[n]) for n, _, _ in SHAPES)),
-         ("GFN2-xTB", "#0F766E", shares((family(n), e) for n, e in above("GFN2_G298_Eh", "cheap").items())),
-         ("B3LYP-D4", HYBRID, shares((family(n), e) for n, e in gibbs("B3LYP_D4_def2_TZVP_Eh").items())),
-         ("MP2", WAVE, shares((family(n), e) for n, e in gibbs("MP2_def2_TZVP_Eh").items())),
-         ("study of 2023", INK, study_shares()))
-for row, want in ((4, (49.7, 28.7, 6.7, 11.6, 3.3, 0.0)), (1, (78.4, 1.0, 9.6, 8.7, 2.3, 0.0))):    # the table of Chapter 7
-    assert all(abs(100 * LISTS[row][2][k] - v) < 0.11 for k, v in zip(FAMILIES, want)), LISTS[row]
-for name, _, s in LISTS:
-    print(name, {k: round(100 * v, 1) for k, v in s.items()})
+OF = {"I": "I", "IIm": "II, IIa", "II": "II, IIa", "IIIm": "III", "I'": "I′", "I'm": "I′", "III'": "III′", "III'm": "III′"}
+REST = shares((OF.get(r["shape"], "far"), CM * float(r["E_ChS_cm1"])) for r in alanine("study") if r["G298_cm1"])
+LISTS = (("study, $E$ at rest", FORCE, REST), ("study, $G$", INK, study_shares()), ("GFN2-xTB, $G$", "#0F766E", shares((family(n), e) for n, e in above("GFN2_G298_Eh", "cheap").items())))
+WANT = ((30.7, 55.1, 3.8, 8.1, 2.3, 0.0), (49.7, 28.7, 6.7, 11.6, 3.4, 0.0), (78.4, 1.0, 9.6, 8.7, 2.3, 0.0))
+for (name, _, s), want in zip(LISTS, WANT):
+    assert all(abs(100 * s[k] - v) < 0.11 for k, v in zip(FAMILIES, want)), (name, s)
 
 
-@figure("q2-13-alanine-shares", size=(FULL, 3.1), kind="graph", alt="TODO")
+@figure("q2-13-alanine-shares", size=(FULL, 2.5), kind="graph",
+        alt="Shares in percent of the families I, II with IIa, III, I prime, III prime and far side, in three rows of bars. Study with E at rest: 31, 55, 4, 8, 2, 0. Study with G at 298 K: 50, 29, 7, 12, 3, 0. GFN2-xTB with G: 78, 1, 10, 9, 2, 0.")
 def chart(c):
-    page(c, FULL, 3.1)
+    page(c, FULL, 2.5)
     for j, k in enumerate(FAMILIES):
-        lines(c, 4.0 + 1.75 * j, 7.35, "far side" if k == "far" else k, size="footnotesize")
+        lines(c, 4.2 + 1.72 * j, 5.95, "far side" if k == "far" else k, size="footnotesize")
     for i, (name, col, s) in enumerate(LISTS):
-        y = 5.75 - 1.32 * i
+        y = 3.95 - 1.8 * i
         lines(c, 0.15, y + 0.42, name, pos="right", color=col, size="footnotesize")
-        c.segment((3.2, y), (13.3, y), color="light", width=0.7)
+        c.segment((3.3, y), (13.3, y), color="light", width=0.7)
         for j, k in enumerate(FAMILIES):
-            x = 4.0 + 1.75 * j
-            h = 0.95 * s[k]
+            x, h = 4.2 + 1.72 * j, 2.0 * s[k]
             if h > 0.004:
                 bar(c, x - 0.62, y, x - 0.02, y + h, col, k=0.45)
             lines(c, x + 0.36, y + 0.24, num(100 * s[k], 0) if s[k] >= 0.005 else "0", color=col if s[k] >= 0.005 else "muted", size="footnotesize")

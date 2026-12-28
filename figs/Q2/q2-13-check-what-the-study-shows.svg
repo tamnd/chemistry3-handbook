@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure q2-13-check-what-the-study-shows from figs/Q2/q2-13-check-what-the-study-shows.py, function chart; fig:aga-check-study -->
-<metadata id="m3-figure">{"name": "q2-13-check-what-the-study-shows", "source": "figs/Q2/q2-13-check-what-the-study-shows.py", "function": "chart", "labels": ["fig:aga-check-study"], "sha256": "1028ade1819746f580e8e3daef70c06f51a1ded20d7ffaa4dbd22740f206d6ff", "kind": "drawing", "alt": "Five sentences. A: in the gas at 298 K alanine is a mixture of several shapes. B: shape I has 49.7 percent. C: the shapes with a free hydrogen on the far side are absent with every method. D: our calculation shows that the measurement of 2004 missed ten shapes. E: by E shape IIa may be the lowest, by G at 298 K it is shape I."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-check-what-the-study-shows", "source": "figs/Q2/q2-13-check-what-the-study-shows.py", "function": "chart", "labels": ["fig:aga-check-study"], "sha256": "e8b91870d5219ca12ee8b00bc7ed9a730b14f281349209d49d96ae107096607b", "kind": "drawing", "alt": "Five sentences. A: in the gas at 298 K alanine is a mixture of several shapes. B: shape I has 49.7 percent. C: the shapes with a free hydrogen on the far side lie too high to be seen. D: our calculation shows that the measurement of 2004 missed ten shapes. E: by E shape IIa may be the lowest, by G at 298 K it is shape I."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -367,49 +367,41 @@
 <use xlink:href="#glyph-0-5" x="200.168" y="70.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="206.394" y="70.812"/>
-<use xlink:href="#glyph-0-18" x="210.476" y="70.812"/>
+<use xlink:href="#glyph-0-13" x="206.394" y="70.812"/>
+<use xlink:href="#glyph-0-14" x="208.752" y="70.812"/>
+<use xlink:href="#glyph-0-5" x="211.173" y="70.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="213.736" y="70.812"/>
+<use xlink:href="#glyph-0-3" x="217.399" y="70.812"/>
+<use xlink:href="#glyph-0-19" x="220.221" y="70.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="219.953" y="70.812"/>
-<use xlink:href="#glyph-0-34" x="224.036" y="70.812"/>
-<use xlink:href="#glyph-0-8" x="228.439" y="70.812"/>
-<use xlink:href="#glyph-0-5" x="231.923" y="70.812"/>
-<use xlink:href="#glyph-0-2" x="235.916" y="70.812"/>
-<use xlink:href="#glyph-0-3" x="240.758" y="70.812"/>
+<use xlink:href="#glyph-0-19" x="224.786" y="70.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-31" x="245.813" y="70.812"/>
-<use xlink:href="#glyph-0-14" x="252.486" y="70.812"/>
-<use xlink:href="#glyph-0-3" x="254.907" y="70.812"/>
-<use xlink:href="#glyph-0-4" x="257.73" y="70.812"/>
+<use xlink:href="#glyph-0-4" x="231.521" y="70.812"/>
+<use xlink:href="#glyph-0-14" x="236.327" y="70.812"/>
+<use xlink:href="#glyph-0-6" x="238.748" y="70.812"/>
+<use xlink:href="#glyph-0-4" x="243.214" y="70.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="264.769" y="70.812"/>
+<use xlink:href="#glyph-0-3" x="250.253" y="70.812"/>
+<use xlink:href="#glyph-0-19" x="253.076" y="70.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="268.708" y="70.812"/>
+<use xlink:href="#glyph-0-34" x="259.811" y="70.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="273.076" y="70.812"/>
-<use xlink:href="#glyph-0-18" x="277.069" y="70.812"/>
+<use xlink:href="#glyph-0-5" x="264.304" y="70.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-32" x="280.517" y="70.812"/>
+<use xlink:href="#glyph-0-8" x="270.53" y="70.812"/>
+<use xlink:href="#glyph-0-5" x="274.014" y="70.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="287.35" y="70.812"/>
-<use xlink:href="#glyph-0-5" x="294.407" y="70.812"/>
-<use xlink:href="#glyph-0-3" x="298.4" y="70.812"/>
-<use xlink:href="#glyph-0-4" x="301.223" y="70.812"/>
-<use xlink:href="#glyph-0-19" x="306.029" y="70.812"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-33" x="310.593" y="70.812"/>
-<use xlink:href="#glyph-0-23" x="315.113" y="70.812"/>
+<use xlink:href="#glyph-0-5" x="278.069" y="70.812"/>
+<use xlink:href="#glyph-0-2" x="282.062" y="70.812"/>
+<use xlink:href="#glyph-0-23" x="286.904" y="70.812"/>
 </g>
 <g fill="#ffffff">
 <use xlink:href="#glyph-0-35" x="11.954" y="96.85"/>

@@ -1,0 +1,12 @@
+key: psi4b3lyp2026
+type: web
+authors: [Psi4 Developers]
+title: "Psi4: the test dft-b3lyp, with energies of water from five programs"
+publisher: "GitHub, psi4"
+year: 2026
+url: https://github.com/psi4/psi4/blob/master/tests/dft-b3lyp/input.dat
+accessed: 2026-12-28
+open: true
+note: "Input file of a test, LGPL-3.0. It has the energies of a water molecule and its positive ion with two forms of B3LYP from Psi4, NWChem, Turbomole, Gaussian and GAMESS, collected from a public forum."
+uses:
+  Q2/13: "The two forms of B3LYP for water and its positive ion, by several programs."

@@ -16,7 +16,7 @@ What came out? Before you read on, put yourself in the chair of the person who o
 A crystal in three views. You see a piece of metal. Its atoms stand in order. And each of the fifteen programs has a curve for its energy, drawn here for silver.
 :::
 
-This is the last chapter of the volume, and it has no new method in it. You have learned how to get a number. Now you learn how to leave it to somebody else, in such a way that he can get it again when you are not in the room. You also hand in your study of alanine.
+This is the last chapter of the volume, and it has no new method in it. You have learned how to get a number. Now you learn how to leave it to somebody else, in such a way that he can get it again when you are not in the room. You also put your study of alanine into a folder, and you mark what is still open in it.
 
 ## Goals
 
@@ -27,7 +27,7 @@ After this chapter you can:
 - find the holes in a paragraph about a calculation;
 - keep inputs, versions, seeds, raw output and the way from the output to the table in one folder, and check the folder with a program;
 - say how many decimals of an energy you may print;
-- hand in the study of alanine.
+- hand in a study with an open part, and say on the first page what is open.
 
 ## Are you ready?
 

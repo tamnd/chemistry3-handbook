@@ -33,7 +33,7 @@ title: Solutions
 :::
 
 ::: answer chk:aga-study
-1. A, C and E. B has three digits, and the methods do not agree about the first one. D is wrong: the jet was cold, and most shapes had slid into other valleys before anybody looked.
+1. A, C and E. C has room to spare: these shapes lie about 20 kJ/mol up, and an error of 2 does not bring them back. B has three digits, and one kilojoule moves the first one (@ex:aga-one-kilojoule). D is wrong: the jet was cold, and most shapes had slid into other valleys before anybody looked.
 2. That the column is the energy at rest. With the smallest motion of the nuclei and in $G$ at 298 K shape I is lower. The bar is missing, too.
 3. No. The constants hang on the places of the atoms, and they test the shape. A method can have good shapes and poor energies.
 4. It is not wrong as long as it says how it searched. It is now known to be incomplete, and the shares must be made again if the new shape lies low.

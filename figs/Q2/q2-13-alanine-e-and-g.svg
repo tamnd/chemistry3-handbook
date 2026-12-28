@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure q2-13-alanine-e-and-g from figs/Q2/q2-13-alanine-e-and-g.py, function chart; fig:aga-e-and-g -->
-<metadata id="m3-figure">{"name": "q2-13-alanine-e-and-g", "source": "figs/Q2/q2-13-alanine-e-and-g.py", "function": "chart", "labels": ["fig:aga-e-and-g"], "sha256": "c3bda9896a370359593beef50603b2e1f02affd7a28640ab1275c18740363bc4", "kind": "graph", "alt": "Energies of eight shapes of alanine in kJ/mol above shape I in three columns: at rest, with the smallest motion, and G at 298 K. Shape I stays at 0. Shape IIa goes from minus 0.4 to 2.1 and to 2.9. Shape II goes from 1.2 to 3.3. The five others lie between 4.7 and 9.6 in all three columns."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-alanine-e-and-g", "source": "figs/Q2/q2-13-alanine-e-and-g.py", "function": "chart", "labels": ["fig:aga-e-and-g"], "sha256": "1bfe090d7093add7ac566a1305824ef59d64df6ce7fa3b111fb4cada788fa3d9", "kind": "graph", "alt": "Energies of eight shapes of alanine in kJ/mol above shape I in three columns: at rest, with the smallest motion, and G at 298 K. Shape I stays at 0. Shape IIa goes from minus 0.4 to 2.1 and to 2.9. Shape II goes from 1.2 to 3.3. The five others lie between 4.7 and 9.6 in all three columns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
