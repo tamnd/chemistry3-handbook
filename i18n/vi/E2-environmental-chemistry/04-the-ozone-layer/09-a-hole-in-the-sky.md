@@ -11,13 +11,13 @@ Một cái tên hay có thể dẫn bạn đi lạc. "Lỗ thủng tầng ozone"
 ::: misconception mis:ozn-warms (Lỗ thủng tầng ozone làm Trái Đất nóng lên)
 Hai chuyện này hay đi cùng nhau trong một bản tin và trên một tấm áp phích. Cả hai đều do các chất khí con người thải vào không khí, và cả hai đều là tin xấu. Thế là chúng thành một câu chuyện: qua lỗ thủng, nắng lọt vào, và trời nóng lên. Jane Dove hỏi các sinh viên sư phạm trong một cuộc khảo sát nhỏ, và thấy đó là một hiểu lầm hay gặp: hiệu ứng nhà kính là kết quả của việc mất ozone [@dove1996]. Trong các cuộc phỏng vấn về khí hậu, người ta cũng hay lẫn hai chuyện này [@bostrom1994].
 
-Nhưng đó là hai chuyện (@fig:ozn-error). Ozone chặn *tia cực tím đến từ Mặt Trời*. Các khí nhà kính giữ lại *tia nhiệt đi ra từ Trái Đất*. Phần tia cực tím mà lỗ thủng để lọt vào chỉ là một phần rất nhỏ của ánh sáng Mặt Trời. Dù vậy, giữa hai chuyện có một mối nối: CFC làm cả hai việc. Chúng mang chlorine lên cao, và chúng giữ tia nhiệt lại. Chương 6 có phép tính.
+Nhưng đó là hai chuyện (@fig:ozn-error). Ozone chặn *tia tử ngoại đến từ Mặt Trời*. Các khí nhà kính giữ lại *tia nhiệt đi ra từ Trái Đất*. Phần tia tử ngoại mà lỗ thủng để lọt vào chỉ là một phần rất nhỏ của ánh sáng Mặt Trời. Dù vậy, giữa hai chuyện có một mối nối: CFC làm cả hai việc. Chúng mang chlorine lên cao, và chúng giữ tia nhiệt lại. Chương 6 có phép tính.
 
 *Một câu đúng hơn:* ít ozone hơn thì cháy nắng nhiều hơn, còn nhiều khí nhà kính hơn thì ấm hơn (@sec:ozn-light).
 :::
 
 ::: figure fig:ozn-error {fig=e2-04-error-hole-warms width=1}
-Hai chuyện hay bị coi là một. Trái: tia cực tím từ Mặt Trời, và ozone chặn phần lớn. Phải: tia nhiệt từ mặt đất, và carbon dioxide cùng các chất khí khác giữ lại một phần. Hình vẽ, không theo tỉ lệ.
+Hai chuyện hay bị coi là một. Trái: tia tử ngoại từ Mặt Trời, và ozone chặn phần lớn. Phải: tia nhiệt từ mặt đất, và carbon dioxide cùng các chất khí khác giữ lại một phần. Hình vẽ, không theo tỉ lệ.
 :::
 
 ::: misconception mis:ozn-opening (Lỗ thủng là một chỗ hở)
