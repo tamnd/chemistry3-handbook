@@ -17,7 +17,7 @@ All numbers are in ODP tonnes: the tonnes of the gas, times its harm to ozone fo
 | `carbon_tetrachloride`, `methyl_chloroform`, `methyl_bromide` | one substance in each column |
 | `hcfc` | hydrochlorofluorocarbons, the first substitutes |
 
-## Uncertainty and gaps
+## Uncertainty
 
 - The numbers are the reports of the states, added up. The table gives no uncertainty.
 - There are no rows for 1987 and 1988. In 1986 only CFCs and halons were reported well. The small numbers of the other groups in 1986 do not mean that nobody used them.
