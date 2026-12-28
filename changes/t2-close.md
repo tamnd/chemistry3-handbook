@@ -1,0 +1,3 @@
+- Added: T2, the front matter and the back matter: a preface, how to use the book, an introduction with the three fluxes, the kit with a page of safety, and the test at the start; then the answers, the tables, the card with the three fluxes, the symbols, the words, and the pictures and data. Six figures.
+- Changed: The page budget of T2 is counted in the draft of the whole volume: 604 pages, of which 514 are the twelve chapters, 36 the front matter, the back matter and the index, and 54 the solutions.
+- Fixed: T2, Chapter 12: the times at which nitrogen and carbon dioxide leave the bed are now given with the units of the paper, 7.7 and 94.1. The text says how these units become hours, and that the paper and the size of its bed give two answers.

@@ -222,7 +222,7 @@ E18|Planets, Exoplanets and the Deep Earth|research||400|E9,E10||A9,A17|53
 E19|Future Food Systems|research||400|E3,E7,B15|||17,18,19,5
 E20|Smell, Taste and the Chemical Senses|research||380|E11,B7,F10|||62,17
 T1|Chemical Engineering Principles|undergraduate|2|634|P2,F1|||48
-T2|Transport Phenomena and Unit Operations|undergraduate|3|577|T1,P3|N4||48,47
+T2|Transport Phenomena and Unit Operations|undergraduate|3|604|T1,P3|N4||48,47
 T3|Green Chemistry|undergraduate|3|380|O2,P3,E2|||60,21
 T4|Industrial Chemistry|undergraduate|3|440|T1,I1,O2|||45,49
 T5|Catalysis|undergraduate|4|420|I2,O3|||67
