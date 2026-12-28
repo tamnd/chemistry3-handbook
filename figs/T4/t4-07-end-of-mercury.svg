@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.09pt" height="183.67pt" viewBox="0 0 357.09 183.67">
 <!-- figure t4-07-end-of-mercury from figs/T4/t4-07-end-of-mercury.py, function f; fig:brn-end-of-mercury -->
-<metadata id="m3-figure">{"name": "t4-07-end-of-mercury", "source": "figs/T4/t4-07-end-of-mercury.py", "function": "f", "labels": ["fig:brn-end-of-mercury"], "sha256": "14d1689ccf8ac737c66f307e427089897e15dc8976134482b006ebb0b2b3ba99", "kind": "graph", "alt": "Three stacked bars for Europe. 2011: membrane 51, mercury 32, diaphragm 14, others 3 percent. 2015: membrane 64, mercury 20, diaphragm and others 16. 2025: membrane 82, diaphragm 10, others 8, mercury 0."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-end-of-mercury", "source": "figs/T4/t4-07-end-of-mercury.py", "function": "f", "labels": ["fig:brn-end-of-mercury"], "sha256": "02c077ba9eeb7d7a67f2c478c32cd222fe21ca08228afbd4bb4c51dccf55f5eb", "kind": "graph", "alt": "Three stacked bars for Europe. 2011: membrane 51, mercury 32, diaphragm 14, others 3 percent. 2015: membrane 64, mercury 20, diaphragm and others 16. 2025: membrane 82, diaphragm 10, others 8, mercury 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

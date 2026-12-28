@@ -40,7 +40,7 @@ $$ P = 0.01 + 0.99\times0.0001 = 0.0101 . $$ {#eq:rtk-common}
 *Look back.* One danger in a hundred gets through, and not one in ten thousand. The common cause is rare, and still it gives nearly the whole result. A fifth layer of the same kind would change almost nothing. *Layers help as much as they are different.*
 :::
 
-In the reports the layers were not independent. At Bhopal several systems stood still for reasons that had to do with each other: less money, fewer trained people, less care. One cause, five holes. @fig:rtk-turn-the-layers lets you try this with numbers.
+In real plants the layers are often not independent. At Bhopal five things were off, too small or out of order in the same night (@sec:rtk-five-off). Such a thing is hard to believe of five layers that fail by chance, each for itself. A firm that saves money, or a shift that is too small, touches all the layers at once. @fig:rtk-turn-the-layers lets you try this with numbers.
 
 ::: figure fig:rtk-turn-the-layers {fig=t4-14-turn-the-layers width=1 interactive=rtk-turn-the-layers}
 One closed hole is enough to stop the line. In the moving figure 10,000 dangers meet the layers. Choose how many layers there are, how much each lets through, and how many dangers have one common cause.

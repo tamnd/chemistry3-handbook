@@ -758,7 +758,7 @@
     vi: tác nhân dùng theo tỉ lệ mol
   forms:
     en: [stoichiometric reagents]
-  home: T3/05-catalysts-before-reagents
+  home: T3/05-catalysts-before-reagents/01-used-up-by-design
   prerequisites: [chemical-equation]
 - id: catalyst-loading
   term:
@@ -766,7 +766,7 @@
     vi: lượng xúc tác
   forms:
     en: [catalyst loadings]
-  home: T3/05-catalysts-before-reagents
+  home: T3/05-catalysts-before-reagents/03-a-crumb-with-a-heap-behind-it
   prerequisites: [catalyst, turnover-number]
 - id: process-energy
   term:

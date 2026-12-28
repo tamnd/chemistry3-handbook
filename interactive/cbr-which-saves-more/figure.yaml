@@ -1,0 +1,59 @@
+# T3, chapter 5. Two heaps for one kilogram of product: the catalyst, loading by mass times its past (100 kg for 1 kg), and the mistakes,
+# (1/S - 1) times (1 + 5) with 5 kg of lost solvent for 1 kg of side product. Both are our numbers. What does it save to halve one of them?
+# The still picture is figs/T3/t3-05-cbr-which-saves-more.py.
+inputs:
+  - key: choice
+    label: {en: "Selectivity, percent", vi: "Độ chọn lọc, phần trăm"}
+    min: 80
+    max: 99
+    step: 1
+    start: 90
+  - key: load
+    label: {en: "Loading by mass, percent", vi: "Lượng xúc tác theo khối lượng, phần trăm"}
+    min: 0.05
+    max: 1.5
+    step: 0.05
+    start: 0.5
+readout:
+  - key: catalyst
+    label: {en: "The catalyst adds", vi: "Xúc tác thêm vào"}
+    unit: "kg"
+    digits: 2
+  - key: mistakes
+    label: {en: "The mistakes add", vi: "Phần sai thêm vào"}
+    unit: "kg"
+    digits: 2
+  - key: halfload
+    label: {en: "Half of the catalyst saves", vi: "Giảm nửa xúc tác tiết kiệm"}
+    unit: "kg"
+    digits: 2
+  - key: halfwrong
+    label: {en: "Half of the mistakes saves", vi: "Giảm nửa phần sai tiết kiệm"}
+    unit: "kg"
+    digits: 2
+say:
+  choose:
+    en: "The mistakes are the larger heap. A catalyst that chooses better saves more here."
+    vi: "Phần sai là đống lớn hơn. Ở đây xúc tác chọn lọc tốt hơn tiết kiệm nhiều hơn."
+  turn:
+    en: "The catalyst is the larger heap. Less of it, or more turns, saves more here."
+    vi: "Xúc tác là đống lớn hơn. Ở đây dùng ít đi, hoặc nhiều vòng hơn, tiết kiệm nhiều hơn."
+  close:
+    en: "Near the line. Both saves are nearly equal, so take the one that is easier to reach."
+    vi: "Gần đường ranh. Hai cách tiết kiệm gần bằng nhau, vậy hãy chọn cách dễ đạt hơn."
+# From Python: the two heaps before and after, each computed in full.
+checks:
+  - in: {choice: 90, load: 0.5}
+    out: {catalyst: 0.5000000000, mistakes: 0.6666666667, halfload: 0.2500000000, halfwrong: 0.3508771930, say: choose}
+  - in: {choice: 90, load: 1}
+    out: {catalyst: 1.0000000000, mistakes: 0.6666666667, halfload: 0.5000000000, halfwrong: 0.3508771930, say: turn}
+  - in: {choice: 80, load: 1.5}
+    out: {catalyst: 1.5000000000, mistakes: 1.5000000000, halfload: 0.7500000000, halfwrong: 0.8333333333, say: close}
+  - in: {choice: 80, load: 0.05}
+    out: {catalyst: 0.0500000000, mistakes: 1.5000000000, halfload: 0.0250000000, halfwrong: 0.8333333333, say: choose}
+  - in: {choice: 99, load: 1.5}
+    out: {catalyst: 1.5000000000, mistakes: 0.0606060606, halfload: 0.7500000000, halfwrong: 0.0304553068, say: turn}
+  - in: {choice: 99, load: 0.05}
+    out: {catalyst: 0.0500000000, mistakes: 0.0606060606, halfload: 0.0250000000, halfwrong: 0.0304553068, say: close}
+  - in: {choice: 95, load: 0.3}
+    out: {catalyst: 0.3000000000, mistakes: 0.3157894737, halfload: 0.1500000000, halfwrong: 0.1619433198, say: close}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t4-06-staircase from figs/T4/t4-06-staircase.py, function way; fig:cnt-staircase -->
-<metadata id="m3-figure">{"name": "t4-06-staircase", "source": "figs/T4/t4-06-staircase.py", "function": "way", "labels": ["fig:cnt-staircase"], "sha256": "661dc5f6ee229b074d1ce3584a235bb68afecb46d2e7c9019947b741aeb83f82", "kind": "graph", "alt": "The map of conversion against temperature from 400 to 700 degrees Celsius with a staircase under the falling curve of equilibrium. Bed 1 goes from 420 degrees and 0 percent to 615 degrees and 65.1 percent. A cooler brings the gas back to 440 degrees. Bed 2 ends at 516 degrees and 90.5 percent, bed 3 at 459 degrees and 96.8 percent, and bed 4 at 434 degrees and 98.2 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-staircase", "source": "figs/T4/t4-06-staircase.py", "function": "way", "labels": ["fig:cnt-staircase"], "sha256": "649834814288e187d6a59a3d43f7f0e39be5dea1f96aafb00a933de9bf5c905a", "kind": "graph", "alt": "The map of conversion against temperature from 400 to 700 degrees Celsius with a staircase under the falling curve of equilibrium. Bed 1 goes from 420 degrees and 0 percent to 615 degrees and 65.1 percent. A cooler brings the gas back to 440 degrees. Bed 2 ends at 516 degrees and 90.5 percent, bed 3 at 459 degrees and 96.8 percent, and bed 4 at 434 degrees and 98.2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

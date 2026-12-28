@@ -1,0 +1,16 @@
+key: taylor1988sulfite
+type: article
+authors: [S L Taylor, R K Bush, J C Selner, J A Nordlee, M B Wiener, K Holden, J W Koepke, W W Busse]
+title: "Sensitivity to sulfited foods among sulfite-sensitive subjects with asthma"
+journal: "Journal of Allergy and Clinical Immunology"
+volume: "81"
+number: "6"
+year: 1988
+pages: "1159-1167"
+doi: "10.1016/0091-6749(88)90885-8"
+url: "https://doi.org/10.1016/0091-6749(88)90885-8"
+accessed: 2026-12-28
+open: false
+note: "The summary was read, the paper was not: eight persons with asthma who react to sulfite got food with sulfite. Four of them reacted to lettuce."
+uses:
+  E3/06: "Sulfite in food and people with asthma."

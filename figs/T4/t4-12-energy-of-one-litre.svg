@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t4-12-energy-of-one-litre from figs/T4/t4-12-energy-of-one-litre.py, function way; fig:mtl-energy-of-one-litre -->
-<metadata id="m3-figure">{"name": "t4-12-energy-of-one-litre", "source": "figs/T4/t4-12-energy-of-one-litre.py", "function": "way", "labels": ["fig:mtl-energy-of-one-litre"], "sha256": "c5bec8f926264d56d6ab869a6dc8eaa6461b1515068849a55af4d4d0aa9f3282", "kind": "graph", "alt": "A picture of bands whose width is the energy. 7.5 kilowatt hours of electricity come in from the left. 2.5 leave as heat at the electrolyser. 5.0 go on as hydrogen. 0.6 leave as heat at the reactor. 4.4 are left in one litre of methanol. A thin line for carbon dioxide comes into the reactor from below with the number 0."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-energy-of-one-litre", "source": "figs/T4/t4-12-energy-of-one-litre.py", "function": "way", "labels": ["fig:mtl-energy-of-one-litre"], "sha256": "cd675a3dccb80f178d0f024c5e00690c288691c26952b1a054e00f37f3d31010", "kind": "graph", "alt": "A picture of bands whose width is the energy. 7.5 kilowatt hours of electricity come in from the left. 2.5 leave as heat at the electrolyser. 5.0 go on as hydrogen. 0.6 leave as heat at the reactor. 4.4 are left in one litre of methanol. A thin line for carbon dioxide comes into the reactor from below with the number 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

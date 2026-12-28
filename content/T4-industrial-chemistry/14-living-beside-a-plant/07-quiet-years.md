@@ -8,7 +8,7 @@ The Predict question asked if ten quiet years mean anything. The answer was a fo
 
 ::: lab lab:rtk-quiet-years (Quiet years on a list) {kind=data data=T4/accidents-by-year materials=none}
 
-The list has 23 accidents with ammonium nitrate, a fertilizer, from 1916 to 2020 [@wikipediaammoniumnitratelist2026]. People died in each of them. The table holds only the years.
+The list has 23 accidents with ammonium nitrate, a fertilizer, from 1916 to 2020 [@wikipediaammoniumnitratelist2026]. People died in each of them. Attacks, and fires that somebody set, are left out. In one case, West in 2013, the cause is disputed. Another rule would give another count. The table holds only the years.
 
 | Years | Accidents in |
 | :--- | :--- |
@@ -43,7 +43,7 @@ Left, the accidents in each decade. Right, how many decades have 0, 1, 2, 3, 4 o
 | counted | 2 | 3 | 0 | 4 | 0 | 1 |
 | the rule | 1.4 | 2.7 | 2.7 | 1.8 | 0.9 | 0.4 |
 
-The two rows do not agree well. No decade has two accidents, though the rule expects most of them there. But ten decades are few. A count of 0 where 2.7 is expected happens by luck too. The rule gets the *kind* of the picture right: some empty decades, many with a few, now and then a full one.
+The two rows do not agree well. No decade has two accidents, though the rule expects most of them there. But ten decades are few. A count of 0 where 2.7 is expected happens by luck about four times in a hundred. The rule gets the *kind* of the picture right: some empty decades, many with a few, now and then a full one.
 
 *The two halves.* The difference is 4. The first count strays by about 3, and the second one by about 3.5. A difference of two counts strays more than each of them, here by $\sqrt{8+12} = 4.5$. So a 4 is no sign of a change. The study with the longer list came to the same answer [@sin2026].
 

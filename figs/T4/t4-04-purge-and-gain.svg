@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t4-04-purge-and-gain from figs/T4/t4-04-purge-and-gain.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-purge-and-gain", "source": "figs/T4/t4-04-purge-and-gain.py", "function": "way", "labels": [], "sha256": "1b82bc216b5adc81f7e4b6a6040afb24a34c718e9e3895e244b11b0a79e18260", "kind": "graph", "alt": "Two graphs side by side against the purge from 0 to 10 percent of the unreacted gas. Left, the share of the fresh gas that becomes ammonia falls from 100 to 64 percent. Right, the flow into the converter falls from 6.7 to 4.3 times the fresh gas. Squares mark 1, 2 and 5 percent: 95, 90 and 78 percent, and 6.3, 6.0 and 5.2 times."}</metadata>
+<!-- figure t4-04-purge-and-gain from figs/T4/t4-04-purge-and-gain.py, function way; fig:hab-purge -->
+<metadata id="m3-figure">{"name": "t4-04-purge-and-gain", "source": "figs/T4/t4-04-purge-and-gain.py", "function": "way", "labels": ["fig:hab-purge"], "sha256": "91aa80aa9a1498ed013dd61e8d5d697c9a5e84e8c0022c65bd8e8064b3e8be78", "kind": "graph", "alt": "Two graphs side by side against the purge from 0 to 10 percent of the unreacted gas. Left, the share of the fresh gas that becomes ammonia falls from 100 to 64 percent. Right, the flow into the converter falls from 6.7 to 4.3 times the fresh gas. Squares mark 1, 2 and 5 percent: 95, 90 and 78 percent, and 6.3, 6.0 and 5.2 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

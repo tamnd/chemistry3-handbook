@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p6-01-summary-count-and-logarithm from figs/P6/p6-01-summary-count-and-logarithm.py, function f; fig:thr-summary -->
-<metadata id="m3-figure">{"name": "p6-01-summary-count-and-logarithm", "source": "figs/P6/p6-01-summary-count-and-logarithm.py", "function": "f", "labels": ["fig:thr-summary"], "sha256": "aa336b64e2ad5ecdf42ad2a1cd5e67d14380f211c07a81dc66c524ef248afa7d", "kind": "map", "sidecar": "90d0a9caef2899ee255e2cc4b9c07497d08fbf49ec72c8fa566091f82fcc98a3", "alt": "Two columns with five rows. Two samples: ways multiply, logarithms add. Marked things over states: N factorial over the factorials, and minus N times the sum of p ln p. A gap of the size delta: a factor e to the minus 2 N delta squared, and a parabola. Twice the room: 2 to the N, and N ln 2, which is 5.76 joule per mole and kelvin. All ways together: a sum over N plus 1 distributions, and the largest one is enough."}</metadata>
+<metadata id="m3-figure">{"name": "p6-01-summary-count-and-logarithm", "source": "figs/P6/p6-01-summary-count-and-logarithm.py", "function": "f", "labels": ["fig:thr-summary"], "sha256": "aa336b64e2ad5ecdf42ad2a1cd5e67d14380f211c07a81dc66c524ef248afa7d", "kind": "map", "sidecar": "404ddc286e2ae0da51625bdf94ecc22e47eeb0cfef5de50b6f3251d44bc1e9c2", "alt": "Two columns with five rows. Two samples: ways multiply, logarithms add. Marked things over states: N factorial over the factorials, and minus N times the sum of p ln p. A gap of the size delta: a factor e to the minus 2 N delta squared, and a parabola. Twice the room: 2 to the N, and N ln 2, which is 5.76 joule per mole and kelvin. All ways together: a sum over N plus 1 distributions, and the largest one is enough."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -534,27 +534,33 @@
 <use xlink:href="#glyph-0-8" x="186.736" y="186.34"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-33" x="264.919" y="187.172"/>
-<use xlink:href="#glyph-0-34" x="268.41" y="187.172"/>
+<use xlink:href="#glyph-0-33" x="254.681" y="186.165"/>
+<use xlink:href="#glyph-0-34" x="258.173" y="186.165"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="275.161" y="187.172"/>
-<use xlink:href="#glyph-0-35" x="277.524" y="187.172"/>
-<use xlink:href="#glyph-0-15" x="282.009" y="187.172"/>
+<use xlink:href="#glyph-0-1" x="264.923" y="186.165"/>
+<use xlink:href="#glyph-0-22" x="269.74" y="186.165"/>
+<use xlink:href="#glyph-0-15" x="273.831" y="186.165"/>
+<use xlink:href="#glyph-0-8" x="278.683" y="186.165"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="289.1" y="187.172"/>
-<use xlink:href="#glyph-0-1" x="293.952" y="187.172"/>
-<use xlink:href="#glyph-0-29" x="298.769" y="187.172"/>
-<use xlink:href="#glyph-0-12" x="302.86" y="187.172"/>
+<use xlink:href="#glyph-0-6" x="285.398" y="186.165"/>
+<use xlink:href="#glyph-0-35" x="287.761" y="186.165"/>
+<use xlink:href="#glyph-0-15" x="292.247" y="186.165"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="307.927" y="187.172"/>
-<use xlink:href="#glyph-0-21" x="310.291" y="187.172"/>
+<use xlink:href="#glyph-0-15" x="299.337" y="186.165"/>
+<use xlink:href="#glyph-0-1" x="304.19" y="186.165"/>
+<use xlink:href="#glyph-0-29" x="309.006" y="186.165"/>
+<use xlink:href="#glyph-0-12" x="313.097" y="186.165"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="316.62" y="187.172"/>
-<use xlink:href="#glyph-0-14" x="321.151" y="187.172"/>
+<use xlink:href="#glyph-0-6" x="318.165" y="186.165"/>
+<use xlink:href="#glyph-0-21" x="320.528" y="186.165"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-3" x="326.858" y="186.165"/>
+<use xlink:href="#glyph-0-14" x="331.388" y="186.165"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-36" x="120.455" y="215.241"/>

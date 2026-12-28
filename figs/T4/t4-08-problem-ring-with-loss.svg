@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.53pt" height="190.87pt" viewBox="0 0 359.53 190.87">
 <!-- figure t4-08-problem-ring-with-loss from figs/T4/t4-08-problem-ring-with-loss.py, function f; fig:ore-ring-loss -->
-<metadata id="m3-figure">{"name": "t4-08-problem-ring-with-loss", "source": "figs/T4/t4-08-problem-ring-with-loss.py", "function": "f", "labels": ["fig:ore-ring-loss"], "sha256": "84de6bd2c76907ab2214323e440f87198c03c53411481298bf7111ea8316ce67", "kind": "drawing", "alt": "Two boxes with a ring of chlorine between them. From the right box comes 200,000 tonnes of white pigment a year. In the ring stands a question mark for the chlorine that goes round. Three percent of it leaves at the bottom with a bar, and a second question mark stands at the new chlorine that comes in."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-problem-ring-with-loss", "source": "figs/T4/t4-08-problem-ring-with-loss.py", "function": "f", "labels": ["fig:ore-ring-loss"], "sha256": "f2f76c27aed64ae850e25e77fd96ba0f7192adc848a9149a805f1778a328100d", "kind": "drawing", "alt": "Two boxes with a ring of chlorine between them. From the right box comes 200,000 tonnes of white pigment a year. In the ring stands a question mark for the chlorine that goes round. Three percent of it leaves at the bottom with a bar, and a second question mark stands at the new chlorine that comes in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

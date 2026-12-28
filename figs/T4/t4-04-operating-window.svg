@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
-<!-- figure t4-04-operating-window from figs/T4/t4-04-operating-window.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-operating-window", "source": "figs/T4/t4-04-operating-window.py", "function": "way", "labels": [], "sha256": "76f630ee8288600a61986c2235752f2147e3bfb9b56857d3081a0f92141bb855", "kind": "graph", "alt": "A map with the temperature from 300 to 600 degrees Celsius to the right and the pressure from 0 to 400 bar upwards. A green field is left over between four sides: on the left below 400 degrees the reaction is too slow, on the right above 530 degrees the catalyst suffers, above 300 bar steel and work cost too much, and below a rising curve there is less than 15 percent of ammonia at equilibrium."}</metadata>
+<!-- figure t4-04-operating-window from figs/T4/t4-04-operating-window.py, function way; fig:hab-operating-window -->
+<metadata id="m3-figure">{"name": "t4-04-operating-window", "source": "figs/T4/t4-04-operating-window.py", "function": "way", "labels": ["fig:hab-operating-window"], "sha256": "2aca9513fcd7d2705bd2c4940e20bb4cfde7ad0319e06d1d7d71ea97d19e2993", "kind": "graph", "alt": "A map with the temperature from 300 to 600 degrees Celsius to the right and the pressure from 0 to 400 bar upwards. A green field is left over between four sides: on the left below 400 degrees the reaction is too slow, on the right above 530 degrees the catalyst suffers, above 300 bar steel and work cost too much, and below a rising curve there is less than 15 percent of ammonia at equilibrium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

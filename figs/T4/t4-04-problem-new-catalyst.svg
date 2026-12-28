@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t4-04-problem-new-catalyst from figs/T4/t4-04-problem-new-catalyst.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-problem-new-catalyst", "source": "figs/T4/t4-04-problem-new-catalyst.py", "function": "way", "labels": [], "sha256": "9f4c795c7708d517dc3359bc78bf8458741fdd7a619938b14c011316a05252d6", "kind": "graph", "alt": "A graph of the ammonia at equilibrium in percent against the pressure from 0 to 200 bar for two temperatures. At 300 degrees Celsius it reaches 24 percent at 20 bar, 39 at 50 bar and 61 at 200 bar. At 450 degrees it reaches 8 percent at 50 bar and 23 at 200 bar."}</metadata>
+<!-- figure t4-04-problem-new-catalyst from figs/T4/t4-04-problem-new-catalyst.py, function way; fig:hab-problem-new-catalyst -->
+<metadata id="m3-figure">{"name": "t4-04-problem-new-catalyst", "source": "figs/T4/t4-04-problem-new-catalyst.py", "function": "way", "labels": ["fig:hab-problem-new-catalyst"], "sha256": "cc753c529a9a651fcc0ac0cbed876ddbc76770aecc83363ad4fe7a51fdbdc9e1", "kind": "graph", "alt": "A graph of the ammonia at equilibrium in percent against the pressure from 0 to 200 bar for two temperatures. At 300 degrees Celsius it reaches 24 percent at 20 bar, 39 at 50 bar and 61 at 200 bar. At 450 degrees it reaches 8 percent at 50 bar and 23 at 200 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
