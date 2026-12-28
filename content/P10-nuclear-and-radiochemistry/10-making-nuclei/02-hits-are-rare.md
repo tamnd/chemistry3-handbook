@@ -22,7 +22,7 @@ The nucleus covers the area of a disc, $\pi r^2$. For aluminium this is $\pi \ti
 *Guess first.* The sheet is some 50,000 atoms thick, so perhaps it is full?
 
 *Work.* A square centimetre of the sheet has a mass of $0.0015\ \mathrm{cm} \times 2.70\ \mathrm{g/cm^3}$ = 4.05 mg. This is $1.50 \times 10^{-4}$ mol, or $9.0 \times 10^{19}$ nuclei. Each one covers $4.1 \times 10^{-25}$ cm². Together they cover
-$$ 9.0 \times 10^{19} \times 4.1 \times 10^{-25}\ \mathrm{cm^2} = 3.7 \times 10^{-5}\ \mathrm{cm^2} . $$
+$$ \qty{9.0}{} \times 10^{19} \times \qty{4.1}{} \times 10^{-25}\ \mathrm{cm^2} = \qty{3.7}{} \times 10^{-5}\ \mathrm{cm^2} . $$
 This is one part in 27,000 of the square centimetre.
 
 *Look back.* The sheet lets no light through, and it is nearly empty. Light meets the electrons. This is geometry only. Whether a particle that comes near a nucleus does something to it is the next question.
@@ -58,7 +58,7 @@ This is why the first reactions were made with light elements. Nitrogen has 7 pr
 There is one more reason why a hit can be in vain. In a chemical reaction you ask for $\Delta H$. Here you ask the scale. If the nuclei after the reaction are lighter than those before it, the missing mass has become energy. If they are heavier, somebody has to bring energy: the projectile, with its speed.
 
 We write $Q$ for the energy that is set free by one reaction. With masses in atomic mass units
-$$ Q = (m_\text{before} - m_\text{after}) \times 931.494\ \mathrm{MeV/u} . $$ {#eq:mkn-q}
+$$ Q = (m_\text{before} - m_\text{after}) \times \qty{931.494}{}\ \mathrm{MeV/u} . $$ {#eq:mkn-q}
 You may put in the masses of whole atoms from the table. The electrons cancel, because the charges on both sides are the same.
 
 ::: example ex:mkn-energy-in-and-out (One gives, one takes)

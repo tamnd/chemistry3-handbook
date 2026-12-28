@@ -73,7 +73,7 @@ $$ t_\mathrm{max} = \frac{\ln(\lambda_2/\lambda_1)}{\lambda_2 - \lambda_1} . $$ 
 *Guess first.* You wrote a guess at the start of the chapter. Take it out.
 
 *Work.* The ratio of the constants is $0.115386/0.010514$ = 10.974, with the logarithm 2.3956. The difference is 0.104872 per hour. So
-$$ t_\mathrm{max} = \frac{2.3956}{0.104872\ \mathrm{h^{-1}}} = 22.8\ \mathrm{h} . $$
+$$ t_\mathrm{max} = \frac{\qty{2.3956}{}}{\qty{0.104872}{}\ \mathrm{h^{-1}}} = \qty{22.8}{}\ \mathrm{h} . $$
 With @eq:mkn-daughter the activity, as a share of the activity of the molybdenum at eight o'clock, is
 
 | Hours after the wash | 3 | 6 | 12 | 22.8 | 24 | 48 | 72 |
@@ -106,7 +106,7 @@ A week with a wash each morning at eight, from Monday to Saturday. The daughter 
 *Guess first.* Is the box dead on Friday?
 
 *Work.* Tuesday gives 0.688. Friday comes three days later, and each day brings the factor 0.777:
-$$ 0.688 \times 0.777^3 = 0.323 . $$
+$$ \qty{0.688}{} \times \qty{0.777}{}^3 = \qty{0.323}{} . $$
 After 168 hours the mother has $\mathrm{e}^{-0.010514 \times 168}$ = 0.171, or 17 percent.
 
 *Look back.* On Friday the box still gives almost half of what it gave on Tuesday. After a week it is weak and not empty. It will never be empty on a certain day. It only becomes too weak for its work.

@@ -16,16 +16,16 @@ readout:
 say:
   held:
     en: "Two molybdate ions sit on the surface. Two negative charges hold each of them, and the stream runs past."
-    vi: "Hai ion molypdat nằm trên bề mặt. Hai điện tích âm giữ chặt mỗi ion, còn dòng chất lỏng chảy qua."
+    vi: "Hai ion molybdate nằm trên bề mặt. Hai điện tích âm giữ chặt mỗi ion, còn dòng chất lỏng chảy qua."
   decay:
     en: "In the right one a neutron becomes a proton, and an electron flies out. The ion is pertechnetate now, with one charge."
-    vi: "Ở ion bên phải, một neutron biến thành proton và một electron bay ra. Giờ nó là ion pertecnetat, chỉ còn một điện tích."
+    vi: "Ở ion bên phải, một neutron biến thành proton và một electron bay ra. Giờ nó là ion pertechnetate, chỉ còn một điện tích."
   weak:
     en: "One charge holds only weakly. The neighbour with two charges stays."
     vi: "Một điện tích chỉ giữ được yếu. Ion bên cạnh có hai điện tích thì vẫn ở lại."
   gone:
     en: "The stream takes the pertechnetate along. The molybdate stays, and it will be the next one some day."
-    vi: "Dòng chất lỏng mang ion pertecnetat đi. Ion molypdat ở lại, rồi sẽ có lúc đến lượt nó."
+    vi: "Dòng chất lỏng mang ion pertechnetate đi. Ion molybdate ở lại, rồi sẽ có lúc đến lượt nó."
 checks:
   - in: {step: 1}
     out: {protons: 42, charge: -2, say: held}

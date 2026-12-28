@@ -22,7 +22,7 @@ How long can it hold out? Technetium-97 and technetium-98 last longest, and they
 *Guess first.* So many atoms. Surely some would be left?
 
 *Work.* We need the number of halvings that bring $3.7 \times 10^{49}$ down to 1:
-$$ \frac{\ln(3.7 \times 10^{49})}{\ln 2} = 165 . $$
+$$ \frac{\ln(\qty{3.7}{} \times 10^{49})}{\ln 2} = 165 . $$
 165 half-lives of 4.21 million years are 690 million years.
 
 *Look back.* An Earth of pure technetium would have lost it before a sixth of its time was over. *Halving is stronger than any stock.* What one finds today, a fifth of a billionth of a gram in a kilogram of one ore, is new. Uranium splits by itself now and then, and technetium is among the pieces [@wikipediatechnetium2026].

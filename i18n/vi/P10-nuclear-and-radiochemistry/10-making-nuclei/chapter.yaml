@@ -1,0 +1,11 @@
+title: Tạo ra hạt nhân
+budget: 42
+concepts: [nuclear-reaction, nuclear-cross-section, radionuclide-generator, nuclear-isomer]
+figures: [p10-10-opening-grey-box, p10-10-sums-in-a-reaction, p10-10-still-clicking, p10-10-a-chemists-proof, p10-10-check-new-or-dirty, p10-10-target-board, p10-10-size-that-is-not-a-size, p10-10-pay-or-gain, p10-10-check-does-it-need-energy, p10-10-carbon-from-the-sky, p10-10-bath-with-tap-and-drain, p10-10-up-to-the-limit, p10-10-check-longer-or-not, p10-10-charge-holds-and-lets-go, p10-10-generator-cut-open, p10-10-three-views-a-generator, p10-10-top-after-a-day, p10-10-cow-of-each-morning, p10-10-error-box-as-a-store, p10-10-check-when-to-milk, p10-10-excited-for-six-hours, p10-10-empty-square-43, p10-10-states-of-technetium, p10-10-cage-and-address, p10-10-why-140-is-good, p10-10-check-which-property, p10-10-melting-ice-on-the-road, p10-10-problem-two-mornings, p10-10-summary-hit-limit-milk]
+sims: []
+data: [P10/making-nuclei]
+sources: [dailymed2026b, eanm2019, iaealivechart2026, iaeasealedsources2013, lnhb, nistattenuation2026, nobelchemistry1935, nobeljoliot1935, nobeljoliotcurie1935, nobellibby1960, poisoncontrolfirstaid2026, segre1959, wikipediabarn2026, wikipediacarbon142026, wikipedianuclearisomer2026, wikipedianuclearreaction2026, wikipediatechnetium2026]
+source: content/P10-nuclear-and-radiochemistry/10-making-nuclei/chapter.yaml
+source_hash: 4319ab72
+translator: agent:vi-2026-12
+reviewed_by: ""
