@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure i2-13-strong-and-slow-map from figs/I2/i2-13-cage.py, function map_; fig:wrk-map -->
-<metadata id="m3-figure">{"name": "i2-13-strong-and-slow-map", "source": "figs/I2/i2-13-cage.py", "function": "map_", "labels": ["fig:wrk-map"], "sha256": "c0e9a0ac6f4117a666a4a9f6bad01ed5e2c5b498a1a7ac078804bc1a90cfddc9", "kind": "graph", "sidecar": "3bfc28c86ce0a6473faa4c13d09783b433d336252613be0f7d5d87d61e4fbddd", "alt": "A map. To the right log K from 16 to 26, up the half-life from a millisecond to a thousand years. Four red squares C1 to C4 lie at the bottom, between 8 milliseconds and 5 seconds. Three green discs R1 to R3 lie at the top, at 36 to 65 years. Both kinds reach from about 22 to 24 in log K."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-strong-and-slow-map", "source": "figs/I2/i2-13-cage.py", "function": "map_", "labels": ["fig:wrk-map"], "sha256": "c0e9a0ac6f4117a666a4a9f6bad01ed5e2c5b498a1a7ac078804bc1a90cfddc9", "kind": "graph", "sidecar": "20eec540d56fde1ef975b64d40632fc89e1cf6e473047ead0985e8127633748d", "alt": "A map. To the right log K from 16 to 26, up the half-life from a millisecond to a thousand years. Four red squares C1 to C4 lie at the bottom, between 8 milliseconds and 5 seconds. Three green discs R1 to R3 lie at the top, at 36 to 65 years. Both kinds reach from about 22 to 24 in log K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

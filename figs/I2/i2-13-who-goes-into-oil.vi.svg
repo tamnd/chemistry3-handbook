@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure i2-13-who-goes-into-oil from figs/I2/i2-13-oil.py, function goes; fig:wrk-who-goes -->
-<metadata id="m3-figure">{"name": "i2-13-who-goes-into-oil", "source": "figs/I2/i2-13-oil.py", "function": "goes", "labels": ["fig:wrk-who-goes"], "sha256": "9c9d634c8d04b561386cd7b8c9ef705d1628d0b321424ae0391c86da7d7e73b3", "kind": "graph", "sidecar": "da02be3538d7f93cd7a7a16700f60c6d8ca94eceb44fa32f476d6d479bb2b260", "alt": "Two graphs, one above the other: the share in the oil against pH from 0 to 9. With extractant A the curves rise at 2.75 for zinc, 3.3 for copper, 5.0 for cobalt and 6.7 for nickel. With B at 1.8, 3.1, 3.6 and 4.2, much closer together."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-who-goes-into-oil", "source": "figs/I2/i2-13-oil.py", "function": "goes", "labels": ["fig:wrk-who-goes"], "sha256": "9c9d634c8d04b561386cd7b8c9ef705d1628d0b321424ae0391c86da7d7e73b3", "kind": "graph", "sidecar": "fe1c23a171e727db064f8b7eb9f5fce00abb5564b48643a9b45267bc87408523", "alt": "Two graphs, one above the other: the share in the oil against pH from 0 to 9. With extractant A the curves rise at 2.75 for zinc, 3.3 for copper, 5.0 for cobalt and 6.7 for nickel. With B at 1.8, 3.1, 3.6 and 4.2, much closer together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

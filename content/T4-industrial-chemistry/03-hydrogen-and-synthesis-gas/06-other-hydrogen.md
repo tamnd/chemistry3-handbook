@@ -31,16 +31,16 @@ So the equation has no carbon, and the question moves: *which power plant ran fo
 
 *The gas.* We take 9.3 t of carbon dioxide for one tonne. That is the worst plant in the range of the encyclopedia [@wikipediahydrogenproduction2026], so our answer is kind to the electricity.
 
-*The electricity.* 50 MWh are 50 000 kWh. If each kWh stands for $g$ kilograms of carbon dioxide, there are $50\,000\,g$ kg.
+*The electricity.* 50 MWh are 50,000 kWh. If each kWh stands for $g$ kilograms of carbon dioxide, there are $50{,}000\,g$ kg.
 
-*Equal.* $50\,000\,g = 9300$, so $g = 0.19$ kg for a kWh.
+*Equal.* $50{,}000\,g = 9300$, so $g = 0.19$ kg for a kWh.
 
 *Compare.* One mole of methane gives 802.3 kJ and 44.01 g of carbon dioxide. That is 0.20 kg for a kWh of *heat*. Suppose the power plant turns half of the heat into electricity. Then it is 0.39 kg for a kWh, twice too much. With coal, counted as carbon with 393.5 kJ, and two fifths of the heat, it is 1.0 kg, five times too much. Wind, sun and running water burn nothing.
 
 *Look back.* With current from a gas plant one would burn methane to make electricity and then use it to make hydrogen, and hydrogen could have been made from that methane at once. That way is the longer one. *Water and electricity pay when the electricity has no smoke.*
 :::
 
-How much electricity is that? The makers of ammonia need about 33 million tonnes of hydrogen in a year [@schueth2026]. At 50 MWh for each tonne these are 1650 TWh, and the whole world makes about 25 000. It is one part in fifteen, for one single product. It can be done, and it is a great deal.
+How much electricity is that? The makers of ammonia need about 33 million tonnes of hydrogen in a year [@schueth2026]. At 50 MWh for each tonne these are 1650 TWh, and the whole world made about 31,000 in 2024 [@wikipediaworldenergy2026]. It is one part in nineteen, for one single product. It can be done, and it is a great deal.
 
 ## Colours that are no colours {#sec:rfm-colours}
 
@@ -50,7 +50,7 @@ In the newspaper hydrogen has a colour.
 Four names, and one question for each.
 :::
 
-Hydrogen has no colour, and a molecule of it does not know its origin. The names say where it came from (@fig:rfm-names-of-colours). They are names of trade, and different people draw the borders at different places. So read behind them. *How many tonnes of carbon dioxide for one tonne of hydrogen, counted from where to where?* If somebody can answer this, you need no colour any more.
+Hydrogen has no colour, and nobody can read its origin from a molecule of it. The names say where it came from (@fig:rfm-names-of-colours). They are names of trade, and different people draw the borders at different places. So read behind them. *How many tonnes of carbon dioxide for one tonne of hydrogen, counted from where to where?* If somebody can answer this, you need no colour any more.
 
 With blue hydrogen there are two questions. One is how much is caught. The other one looks backwards: methane itself warms the air, molecule for molecule about 30 times as much as carbon dioxide (@sec:ghg-others), and what leaks on the way from the well never reaches the plant and stands in no bill of the plant.
 

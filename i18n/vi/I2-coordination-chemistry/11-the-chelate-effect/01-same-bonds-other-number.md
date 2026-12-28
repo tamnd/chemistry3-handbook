@@ -32,7 +32,7 @@ Bây giờ đến các hằng số. Với nickel(II) trong nước, ở lực io
 - ba en: $\log\beta_3 = 17{,}60$ [@phreeqcminteq2024].
 
 ::: figure fig:che-towers {fig=i2-11-two-towers-of-log-beta width=1}
-Hai phức chất vẽ thành cầu thang. Các bậc của en là 7,32, 6,18 và 4,10. Với ammonia, tệp miễn phí chỉ có bậc thứ hai và bậc thứ sáu, 5,06 và 8,73.
+Hai phức chất vẽ thành cầu thang. Các bậc của en là 7,32; 6,18 và 4,10. Với ammonia, tệp miễn phí chỉ có bậc thứ hai và bậc thứ sáu, 5,06 và 8,73.
 :::
 
 Ta muốn hằng số của phép đổi, trong đó ba en đến và sáu ammonia đi. Không ai phải đo nó. Nó nằm sẵn trong hai số ta đang có.

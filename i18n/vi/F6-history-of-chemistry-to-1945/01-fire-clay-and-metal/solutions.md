@@ -72,7 +72,7 @@ Cả ba đều lùi về quá khứ. Một phát hiện mới chỉ có thể th
 
 ::: solution exr:fcm-read-table
 1. Trong văn bản: một cái bàn dài, ngồi gần như suốt cả ngày, việc lựa, các khay, các thùng, đường ra lò. Chỉ có trong tranh: có bao nhiêu người, họ mặc gì, họ ở gần nhau thế nào, gian phòng trông ra sao. Văn bản nói rằng họ ngồi, còn trong tranh hai người ở phía trước đứng. Chúng ta cũng không nói chắc được rằng một trong số họ là một em trai. Người khắc bức tranh không nhất thiết đã có mặt bên cái bàn.
-2. Ông chờ đợi người đọc nghĩ đến đàn ông. Chữ "mà cả" thêm vào điều mà người đọc sẽ không tự nghĩ tới.
+2. Ông cho rằng người đọc sẽ nghĩ đến đàn ông. Chữ "mà cả" thêm vào điều mà người đọc sẽ không tự nghĩ tới.
 3. Chẳng hạn: buổi tối thì lưng và tay thấy thế nào; được trả bao nhiêu, và phụ nữ có được trả bằng thế không; ai trông coi cái bàn; trẻ em làm gì khi không ở bên bàn. Agricola kể về công việc chứ không kể về người làm.
 4. Nó đứng được trên trang sách với những nơi mà Agricola biết, ở giữa châu Âu. Chính xác hơn: "Năm 1556 Agricola viết rằng phụ nữ và trẻ em trai lựa quặng bên những mỏ mà ông biết." Có bao nhiêu người, và ở nơi khác có thường như thế không, thì cần những nguồn khác.
 :::
@@ -129,7 +129,7 @@ Chỉ việc thiếu oxalate là hợp hơn với một câu chuyện, cái kho 
 1. Hình thứ nhất có một hạt tròn với một cái hố hoặc một rãnh đi từ mép vào giữa. Hình thứ hai có những chuỗi dài gồm các đơn vị glucose, bị cắt thành những đoạn ngắn ở vài chỗ, với một thứ dùng để cắt ở bên cạnh. Thứ dùng để cắt ấy là một enzyme, và nó có thể đến từ chính hạt giống hoặc từ một loại mốc.
 2. Đại mạch và những hạt có lỗ hợp với cả hai: hạt giống cũng nảy mầm trong một cái kho ẩm. Các bào tử hợp với cái kho, nhưng nhà của người nấu bia cũng có góc ẩm. Việc thiếu oxalate hợp với cái kho hơn.
 3. Chưa bao giờ có nó, hoặc đã có nó và nước trong đất đã mang nó đi.
-4. Trong hũ: men, hoặc một loại cây thứ hai không có việc gì trong một kho đại mạch. Câu chuyện "bia" chờ đợi điều đó. Bên cạnh hũ: một cái bếp, một cái phễu và một cái nồi rộng với "bia"; những cái hũ khác đựng hạt, xương chuột và một nền nhà khô với "kho".
+4. Trong hũ: men, hoặc một loại cây thứ hai không có việc gì trong một kho đại mạch. Câu chuyện "bia" dự đoán điều đó. Bên cạnh hũ: một cái bếp, một cái phễu và một cái nồi rộng với "bia"; những cái hũ khác đựng hạt, xương chuột và một nền nhà khô với "kho".
 5. Chẳng hạn: "Cái hũ đã đựng đại mạch, và một phần tinh bột của nó đã bị phân cắt trước khi cái hũ bị bỏ lại."
 :::
 

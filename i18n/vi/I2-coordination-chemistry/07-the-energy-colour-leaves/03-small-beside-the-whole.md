@@ -11,7 +11,7 @@ Một khi đã thấy các bướu thì nhìn đâu bạn cũng thấy bướu. 
 ## Nickel đứng trước kẽm {#sec:hmp-order}
 
 ::: figure fig:hmp-without {fig=i2-07-nickel-without-its-hump width=1}
-Bên trái là nhiệt của nickel và kẽm như đã đo. Bên phải là nickel khi bỏ bướu đi, nằm trên đường bút chì. Thang bắt đầu từ 2800, không phải từ không.
+Bên trái là nhiệt của nickel và kẽm như đã đo. Bên phải là nickel khi bỏ bướu đi, nằm trên đường bút chì. Thang bắt đầu từ 2800, không phải từ 0.
 :::
 
 Nickel toả ra 2984 kJ/mol, kẽm 2937. Nickel hơn 47. So với độ lớn của toàn bộ thì chẳng là bao, nhưng lớn hơn hẳn độ bất định của các con số.
@@ -38,15 +38,15 @@ Bây giờ hãy nhìn theo hướng ngược lại. Nếu hoàn toàn không có
 Bốn ion không được lợi gì từ các kệ: nhiệt toả ra, vẽ theo bán kính. Bán kính là của ion có sáu láng giềng [@wikipediaionicradius2026], nhiệt được tính từ [@wagman1968; @wagman1969; @parker1971].
 :::
 
-Còn lại gần như tất cả. Bốn ion trong @fig:hmp-size có năng lượng bền hoá bằng không, thế mà vào nước chúng vẫn toả nhiệt như mọi ion khác. Từ calcium đến kẽm, bán kính giảm từ 100 xuống 74 pm, và nhiệt tăng 468 kJ/mol. Cùng một điện tích, ion nhỏ hơn thì kéo nước lại gần hơn. Đó cũng là quy tắc của các ion kiềm (@fig:cyc-hydration-over-size), và nó chẳng cần đến electron d nào. Bướu cao nhất, 126 kJ/mol, bằng chừng một phần tư mức tăng ấy.
+Còn lại gần như tất cả. Bốn ion trong @fig:hmp-size có năng lượng bền hoá bằng 0, thế mà vào nước chúng vẫn toả nhiệt như mọi ion khác. Từ calcium đến kẽm, bán kính giảm từ 100 xuống 74 pm, và nhiệt tăng 468 kJ/mol. Cùng một điện tích, ion nhỏ hơn thì kéo nước lại gần hơn. Đó cũng là quy tắc của các ion kiềm (@fig:cyc-hydration-over-size), và nó chẳng cần đến electron d nào. Bướu cao nhất, 126 kJ/mol, bằng chừng một phần tư mức tăng ấy.
 
 Điểm thứ tư, magnesium, có mặt ở đó để bạn đừng vội chắc quá. Nó nhỏ hơn kẽm một chút, 72 pm so với 74, vậy mà lại toả ra *ít hơn* 121 kJ/mol. Cả hai đều không có năng lượng bền hoá. Vậy kích thước cũng chưa kể hết câu chuyện. Lớp ngoài của ion kẽm có mười tám electron, của ion magnesium có tám. Ion kẽm giữ electron của các phối tử nhiều hơn, và Chương 8 sẽ nói đến kiểu giữ này. Bán kính là một con số, còn một ion thì không chỉ là một con số.
 
 ::: figure fig:hmp-error-holds {fig=i2-07-error-holds-the-complex width=1}
-Manganese(II) và sáu phân tử nước của nó. Cột nhiệt được tính với ion hydrogen bằng không, nên đừng coi chiều dài của nó là một tỉ lệ. Chỉ có điều này là quan trọng: một cột thì dài, còn cột kia chẳng có gì.
+Manganese(II) và sáu phân tử nước của nó. Cột nhiệt được tính với ion hydrogen bằng 0, nên đừng coi chiều dài của nó là một tỉ lệ. Chỉ có điều này là quan trọng: một cột thì dài, còn cột kia chẳng có gì.
 :::
 
-Thế bên cạnh *toàn bộ* thì bướu lớn đến đâu? Với nhiệt của từng ion riêng lẻ thì không nói được, vì số không của ion hydrogen là do quy ước. Với một cặp trung hoà thì nói được. Trong @fig:cfs-holds, một ion nickel đi vào nước cùng với hai ion chloride. Nhiệt ấy là nhiệt thật, 2853 kJ/mol (lấy từ bảng in sau, năm 1982 [@wagman1982]), và 122 trong số đó là nhờ các kệ. Tức là 4 phần trăm.
+Thế bên cạnh *toàn bộ* thì bướu lớn đến đâu? Với nhiệt của từng ion riêng lẻ thì không nói được, vì số 0 của ion hydrogen là do quy ước. Với một cặp trung hoà thì nói được. Trong @fig:cfs-holds, một ion nickel đi vào nước cùng với hai ion chloride. Nhiệt ấy là nhiệt thật, 2853 kJ/mol (lấy từ bảng in sau, năm 1982 [@wagman1982]), và 122 trong số đó là nhờ các kệ. Tức là 4 phần trăm.
 
 Manganese(II) nói điều ấy còn gọn hơn. Nó có khe, electron của nó ngồi trên hai kệ, và tính gộp lại chúng chẳng được lợi gì. Vậy mà nó vẫn giữ sáu phân tử nước, không hề có nguy cơ mất hết.
 
@@ -59,7 +59,7 @@ Năm câu hỏi về một phức, và ở mỗi câu các kệ có tiếng nói
 @fig:hmp-decides là một cách công bằng để giữ cả hai điều trong đầu. Với màu của các ion này, khe là tất cả. Với câu hỏi phức có giữ được hay không, nó gần như chẳng là gì. Ở giữa là những câu hỏi mà mọi thứ lớn lao đều gần như bằng nhau ở hai đối thủ. Khi ấy một thứ nhỏ sẽ quyết định, giống như một lá phiếu quyết định khi các phiếu khác chia đều. Nhưng chẳng ai nói rằng một lá phiếu ấy đã làm nên cả quốc hội.
 
 ::: remark rem:hmp-second-effect (Đây có đúng là đường không có kệ không?)
-Chúng ta đã coi đường bút chì như thể có người đo được nó. Năm 1999, một nhóm nghiên cứu các ion 3+ của chính hàng này đã tìm thấy lí do để nghi ngờ [@johnson1999]. Khi nước lại gần, các electron d được rộng chỗ hơn một chút, và chúng đẩy nhau ít hơn so với khi ở thể khí tự do. Việc này cũng toả nhiệt, và nó không bằng không ở năm electron. Với các ion 3+, các tác giả gọi phần ấy là đáng kể, và khi đó đường không có kệ không còn đi qua điểm của ion không có electron d nữa. Chính các tác giả ấy nói rằng nước chỉ ảnh hưởng yếu đến các electron của ion 2+ [@johnson1995]. Chúng tôi mới chỉ đọc phần tóm tắt của cả hai bài báo. Vậy đường thẳng qua ba điểm là một bản vẽ đầu tiên tốt. Nó chưa phải lời cuối cùng.
+Chúng ta đã coi đường bút chì như thể có người đo được nó. Năm 1999, một nhóm nghiên cứu các ion 3+ của chính hàng này đã tìm thấy lí do để nghi ngờ [@johnson1999]. Khi nước lại gần, các electron d được rộng chỗ hơn một chút, và chúng đẩy nhau ít hơn so với khi ở thể khí tự do. Việc này cũng toả nhiệt, và nó không bằng 0 ở năm electron. Với các ion 3+, các tác giả gọi phần ấy là đáng kể, và khi đó đường không có kệ không còn đi qua điểm của ion không có electron d nữa. Chính các tác giả ấy nói rằng nước chỉ ảnh hưởng yếu đến các electron của ion 2+ [@johnson1995]. Chúng tôi mới chỉ đọc phần tóm tắt của cả hai bài báo. Vậy đường thẳng qua ba điểm là một bản vẽ đầu tiên tốt. Nó chưa phải lời cuối cùng.
 :::
 
 ::: figure fig:hmp-check-explains {fig=i2-07-check-what-explains width=1}

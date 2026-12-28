@@ -29,7 +29,7 @@ The constant of the shift. Each line of the grid stands for ten times as much. A
 
 At 850 °C, in the tube, $K$ is 0.91 (@fig:rfm-shift-equilibrium). Much of the carbon monoxide stays what it is. At 400 °C it is 12, and at 200 °C it is 236. So the plant should do the shift as cold as possible.
 
-But in the cold everything is slow. That is the old quarrel of chemistry: *the equilibrium wants it cool, and the clock wants it hot.* A catalyst helps the clock, and it cannot change the equilibrium. Every catalyst has its own lowest temperature at which it still works fast enough.
+But in the cold everything is slow. That is the old quarrel of chemistry: *for the equilibrium it should be cool, and for the clock it should be hot.* A catalyst helps the clock, and it cannot change the equilibrium. Every catalyst has its own lowest temperature at which it still works fast enough.
 
 There is a second difficulty. The shift makes heat. If the bed loses none, the gas gets hotter while it reacts, and by getting hotter it spoils its own equilibrium.
 
@@ -48,7 +48,7 @@ Why not only the cool bed? Copper works at 200 °C, and it suffers when it gets 
 
 *The heat.* $0.356 \times 38.2 = 13.6$ kJ.
 
-*The rise.* $13\,600 / 191 = 71$ K. So the gas leaves at 421 °C.
+*The rise.* $13{,}600 / 191 = 71$ K. So the gas leaves at 421 °C.
 
 *Is it at rest?* Now there is $0.311 + 0.356 = 0.667$ mol of carbon dioxide, $2.717 + 0.356 = 3.073$ mol of hydrogen, and $1.887 - 0.356 = 1.531$ mol of steam. The volume and the pressure cancel, so moles are enough:
 $$ \frac{0.667 \times 3.073}{0.135 \times 1.531} = 9.9 . $$
@@ -67,5 +67,5 @@ Check question. The carbon monoxide that is left, if the gas of the tube comes t
 1. A plant has only one bed, and the gas leaves it at 400 °C. Read from @fig:rfm-check-one-bed how much carbon monoxide is left. How much would it be at 250 °C?
 2. Somebody proposes to raise the pressure so that more carbon monoxide reacts in the shift. What do you say?
 3. Somebody else proposes more steam. Does this help? Look at @eq:rfm-shift-law.
-4. Reforming wants heat and the shift wants it cool. Why does a plant not put both catalysts into one tube at 600 °C?
+4. Reforming needs heat, and the shift goes far only when it is cool. Why does a plant not put both catalysts into one tube at 600 °C?
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-12-check-which-way from figs/I2/i2-12-ways.py, function check; fig:exg-check-way -->
-<metadata id="m3-figure">{"name": "i2-12-check-which-way", "source": "figs/I2/i2-12-ways.py", "function": "check", "labels": ["fig:exg-check-way"], "sha256": "5550d38988308da141bdae9c58a3babf45b4dafa0af2dadadc065a5030c4b5ca", "kind": "graph", "sidecar": "9ce2ba41ec5286ffb4f5fddfc1da234e1ec7a6bb1cb302017375589c337fa2ae", "alt": "A graph of the rate against the concentration of the newcomer with three straight lines. P is flat. Q starts at zero and climbs. R starts above zero and climbs."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-check-which-way", "source": "figs/I2/i2-12-ways.py", "function": "check", "labels": ["fig:exg-check-way"], "sha256": "5550d38988308da141bdae9c58a3babf45b4dafa0af2dadadc065a5030c4b5ca", "kind": "graph", "sidecar": "6d4d05695800ea1ae954d36b81a8fae6360669493370e2297c4098ab36641eef", "alt": "A graph of the rate against the concentration of the newcomer with three straight lines. P is flat. Q starts at zero and climbs. R starts above zero and climbs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

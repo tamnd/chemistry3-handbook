@@ -1004,17 +1004,17 @@
   term:
     en: CRISPR
     vi: CRISPR
-  home: B3/14-crispr
+  home: B3/14-crispr/01-a-pattern-nobody-ordered
   prerequisites: [nucleic-acid]
 - id: cas9
   term:
     en: Cas9
     vi: Cas9
-  home: B3/14-crispr
+  home: B3/14-crispr/02-a-protein-with-a-guide
   prerequisites: [crispr, enzyme]
 - id: genome-editing
   term:
     en: genome editing
     vi: sự chỉnh sửa bộ gen
-  home: B3/14-crispr
+  home: B3/14-crispr/04-the-cell-does-the-rest
   prerequisites: [cas9, genome]

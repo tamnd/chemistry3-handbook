@@ -36,7 +36,7 @@ Bạn cần khoảng một giờ, và nửa giờ trong đó là đợi nước 
 5. Nhìn, rồi ghi cho từng cốc bạn đã *làm* gì và đã *thấy* gì. Chừa một chỗ trống bên cạnh mỗi dòng.
 6. Quay mặt đi. Người kia lấy cốc thứ sáu và cho vào đó một trong năm chất lỏng của danh sách, không gì khác, cùng với nước máy và nước bắp cải như trước. Người ấy viết tên chất lỏng lên một mẩu giấy và gấp lại.
 7. Nhìn cốc thứ sáu và so nó với cả hàng. Ghi điều bạn thấy, rồi ghi bạn *nghĩ* trong đó có gì. Chỉ sau đó mới mở mẩu giấy.
-8. Thay đổi một điều. Làm lại cốc giấm trong cốc thứ bảy, và lần này chỉ lấy một giọt giấm thay cho một thìa. Trước hết hãy ghi điều bạn chờ đợi, rồi ghi điều bạn thấy.
+8. Thay đổi một điều. Làm lại cốc giấm trong cốc thứ bảy, và lần này chỉ lấy một giọt giấm thay cho một thìa. Trước hết hãy ghi điều bạn dự đoán, rồi ghi điều bạn thấy.
 9. Đổ tất cả đi và rửa sạch, như trong khung đã nói. Bây giờ mới được bỏ kính ra.
 10. Đi qua trang ghi chép của bạn và viết L, T hoặc N bên cạnh mỗi dòng.
 
@@ -71,4 +71,4 @@ Một trang ghi chép cho một cốc, với những ghi chép tự nghĩ ra. Ba
 
 ## Thay đổi một điều {#sec:scp-violets-change}
 
-Bước 8 đã thay đổi một điều: trong cốc có một giọt giấm thay cho một thìa. Hãy nhìn hai dòng của bạn. Bạn đã chờ đợi cùng một màu đỏ, một màu đỏ nhạt hơn hay một màu khác, và bạn đã thấy gì? Nếu hầu như không có gì thay đổi, hãy nghĩ đến nước máy ở trong cốc: nước cứng dùng hết một ít acid trước khi nước bắp cải kịp nhận ra. Khi ấy bạn nói được gì về việc trong cốc có *bao nhiêu* acid, và bạn cần gì để nói được điều đó?
+Bước 8 đã thay đổi một điều: trong cốc có một giọt giấm thay cho một thìa. Hãy nhìn hai dòng của bạn. Bạn đã dự đoán cùng một màu đỏ, một màu đỏ nhạt hơn hay một màu khác, và bạn đã thấy gì? Nếu hầu như không có gì thay đổi, hãy nghĩ đến nước máy ở trong cốc: nước cứng dùng hết một ít acid trước khi nước bắp cải kịp nhận ra. Khi ấy bạn nói được gì về việc trong cốc có *bao nhiêu* acid, và bạn cần gì để nói được điều đó?

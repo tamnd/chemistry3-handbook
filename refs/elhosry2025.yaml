@@ -1,0 +1,15 @@
+key: elhosry2025
+type: article
+authors: [Leina El Hosry, Vanessa Elias, Vanessa Chamoun, Malda Halawi, Philippe Cayot, Anthony Nehme, Elias Bou-Maroun]
+title: "Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review"
+journal: "Foods"
+volume: 14
+number: "11"
+pages: "1881"
+year: 2025
+doi: 10.3390/foods14111881
+url: https://doi.org/10.3390/foods14111881
+open: true
+note: "A review. It has the three stages, activation energies from 109 to 145 kJ/mol, and the range of water activity, 0.5 to 0.8, in which browning is fastest. CC BY 4.0. Read as the open full text of Europe PMC on 2026-12-28."
+uses:
+  E3/05: "The stages of the reaction, the activation energies and the hill over the water activity."

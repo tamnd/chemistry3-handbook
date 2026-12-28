@@ -1,0 +1,19 @@
+key: lee2025cups
+type: article
+title: "Comparative life cycle GHG emissions of single-use plastic cups and reusable cups for beverages"
+authors:
+  - "Chonghee Lee"
+  - "Howon Lee"
+  - "Yong-Chul Jang"
+  - "Kyunghoon Choi"
+journal: "Environmental Engineering Research"
+year: 2025
+volume: "30"
+number: "5"
+pages: "240722"
+doi: 10.4491/eer.2024.722
+accessed: 2026-12-28
+open: true
+note: "CC BY-NC 3.0."
+uses:
+  T3/11: "The electricity and the water for one cup in a machine, and how often a cup comes back."
