@@ -55,7 +55,7 @@ How many turns should be there? Take the number of pairs and divide by 10.5. We 
 The six percent are a measured value: rings from cells have shares close to $-0.06$ [@courey1983]. For a whole chromosome the numbers get large.
 
 ::: example ex:pkg-a-bacterium (A whole bacterium)
-**The DNA of *E. coli* is one ring of 4.64 million pairs. How many turns does it have at rest, and how many are missing at 6 percent?**
+**The DNA of *E. coli* is one ring of 4.64 million pairs [@wikipediaecoli2026]. How many turns does it have at rest, and how many are missing at 6 percent?**
 
 *At rest:* $4.64\times10^6/10.5 = 442{,}000$ turns.
 

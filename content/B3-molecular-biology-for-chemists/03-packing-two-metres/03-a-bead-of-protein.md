@@ -17,10 +17,10 @@ A *nucleosome* is the repeating piece of packed DNA: eight histones, two of each
 :::
 
 ::: figure fig:pkg-turn-the-bead {fig=b3-03-turn-the-bead interactive=turn-the-bead width=1}
-The path of the DNA round a **nucleosome**, made from the 292 phosphorus atoms and the 974 protein units of entry 1KX5. Turn it, and follow the thread with the slider: it goes round to the left. Atoms: Davey and others 2002, Protein Data Bank, CC0 1.0. We kept two sorts of atoms and turned the whole thing upright.
+The path of the DNA round a nucleosome, made from the 292 phosphorus atoms and the 974 protein units of entry 1KX5. Turn it, and follow the thread with the slider: it goes round to the left. Atoms: Davey and others 2002, Protein Data Bank, CC0 1.0. We kept two sorts of atoms and turned the whole thing upright.
 :::
 
-Turn the bead of @fig:pkg-turn-the-bead until you look along its axis. The two turns of DNA lie one behind the other, 2.7 nm apart. Now look from the side. The DNA itself is a right-handed screw. The path round the bead goes to the *left*.
+So a **nucleosome** is a spool with a little less than two turns of thread. Turn the bead of @fig:pkg-turn-the-bead until you look along its axis. The two turns of DNA lie one behind the other, 2.7 nm apart. Now look from the side. The DNA itself is a right-handed screw. The path round the bead goes to the *left*.
 
 ::: figure fig:pkg-from-above {fig=b3-03-bead-from-above width=1}
 The bead seen along its axis. Each small number stands at a pair, counted from the middle, which is 0. After 77 pairs the thread is once round. Places computed from entry 1KX5 [@davey2002], CC0 1.0, seen along the axis that we fitted.
@@ -74,7 +74,7 @@ The tails deserve a second look. At the end of each histone, some 15 to 35 units
 The price to bend 146 pairs to a circle, against its radius. Computed from the persistence length of 50 nm at 25 °C. The two crosses mark the two radii of the example.
 :::
 
-A stiff thread can be bent, and we know the price from its persistence length $P$. For a length $L$ on a circle of radius $r$ it is
+A stiff thread can be bent, and we know the price from its persistence length $P$ [@geggier2011]. For a length $L$ on a circle of radius $r$ it is
 
 $$ E = RT\,\frac{PL}{2r^2} , $$ {#eq:pkg-bend}
 

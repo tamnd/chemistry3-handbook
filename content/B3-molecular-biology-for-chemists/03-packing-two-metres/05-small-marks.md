@@ -26,7 +26,7 @@ In mammals the mark sits where G follows C. Between 70 and 80 percent of these p
 The end of a lysine before and after. The nitrogen takes an acetyl group from acetyl-CoA. It has no proton left to give a plus: the charge falls from +1 to 0.
 :::
 
-The second mark sits on the tails. An enzyme takes the acetyl group of acetyl-CoA (@def:cit-coenzyme-a) and puts it on the nitrogen of a lysine. You know the product: it is an *amide*. The nitrogen of an amide shares its pair of electrons with the C=O and takes no proton at pH 7. So the plus is gone. Another enzyme takes the acetyl off again with water, and the plus is back. Vincent Allfrey and his group saw in 1964 that histones carry such groups, and that they go together with more reading [@allfrey1964].
+The second mark sits on the tails. An enzyme takes the acetyl group of acetyl-CoA (@def:cit-coenzyme-a) and puts it on the nitrogen of a lysine. You know the product: it is an *amide*. The nitrogen of an amide shares its pair of electrons with the C=O and takes no proton at pH 7. So the plus is gone. Another enzyme takes the acetyl off again with water, and the plus is back [@wikipediahistoneacetylation2026]. Vincent Allfrey and his group saw in 1964 that histones carry such groups, and that they go together with more reading [@allfrey1964].
 
 What does the loss of a plus do? The first 20 units of H4 have eight plus charges. Three acetyl groups leave five. The tail holds the DNA next door less well, and the heap becomes looser. The bead itself stays: most of its hold comes from the folded middle and not from the tails [@fenley2010]. The second effect is as important. Some proteins have a pocket that fits an acetylated lysine, and they come and bring others with them. So the mark is a change of charge *and* a sign to read.
 
@@ -50,7 +50,7 @@ You will read that food, thoughts or a way of life "write" these marks and that 
 
 ::: check chk:pkg-half-a-mark
 ::: figure fig:pkg-check-half {fig=b3-03-check-half-a-mark width=1}
-Four pieces of DNA with one place CG each. A filled dot is a methyl group.
+Four short pieces of DNA with their letters. A filled dot is a methyl group.
 :::
 
 1. Which piece of @fig:pkg-check-half has just been copied and not yet been visited by the enzyme?

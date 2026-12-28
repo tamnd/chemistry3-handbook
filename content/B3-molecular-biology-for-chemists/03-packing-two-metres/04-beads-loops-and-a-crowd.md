@@ -43,13 +43,13 @@ And the X that you know from pictures? That is a chromosome in a cell that divid
 ## How full is it? {#sec:pkg-how-full}
 
 ::: example ex:pkg-how-full (How full is a nucleus?)
-**What share of a nucleus of 10 µm is DNA? What share is taken by the beads?** *Volumes of cylinders and a ball.*
+**What share of a nucleus of 10 µm is DNA? What share is taken by the beads?** *Volumes of cylinders and a ball. Nuclei are 2 to 10 µm wide [@bionumbersnuclei2026], so ours is a large one.*
 
 *The ball:* $\tfrac{4}{3}\pi(5\ \text{µm})^3 = 524\ \text{µm}^3$.
 
 *The thread:* radius 1 nm and length 2.06 m, so $\pi(10^{-3}\ \text{µm})^2 \times 2.06\times10^6\ \text{µm} = 6.5\ \text{µm}^3$. That is 1.2 percent.
 
-*The beads:* there are $6.2\times10^9/200 = 31$ million. Each is a flat drum of 11 nm by 5.5 nm, so 523 nm³. Together they take 16 µm³, or 3 percent. The free thread between them adds 0.3 percent.
+*The beads:* a cell has 6.2 thousand million pairs [@bionumbersgenomes2026]. With one bead for 200 pairs there are 31 million. Each is a flat drum of 11 nm by 5.5 nm, so 523 nm³. Together they take 16 µm³, or 3 percent. The free thread between them adds 0.3 percent.
 
 *What does it mean?* Of the nucleus 97 parts in 100 are something else: water, other proteins, RNA. If the nucleus were a football of 5.6 litres, all its beads would fill one small cup of 0.17 litres. *Room is not the difficulty.*
 :::

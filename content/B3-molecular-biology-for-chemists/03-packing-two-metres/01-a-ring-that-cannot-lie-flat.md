@@ -45,6 +45,6 @@ Four rings with the same number of pairs, all closed. Each lies as it likes best
 
 1. Which ring of @fig:pkg-check-fewer has the largest number of missing turns, if all of them have too few?
 2. Which one runs fastest through a gel?
-3. Can you say from the drawing of ring A whether it has too few or too many turns?
+3. How does the drawing of ring A show that it has too few turns and not too many?
 4. Somebody cuts *one* strand of ring C. How does the ring look a moment later?
 :::

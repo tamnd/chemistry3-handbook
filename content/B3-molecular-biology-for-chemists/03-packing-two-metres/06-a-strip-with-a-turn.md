@@ -4,7 +4,7 @@ title: A strip with a turn
 
 **Not yet tested by a person.** What should happen follows from the count of @sec:pkg-count. No person has done this lab yet.
 
-::: lab lab:pkg-a-strip-with-a-turn (A strip with a turn) {kind=activity materials="paper 4 sheets" kit=kitchen adult=true}
+::: lab lab:pkg-a-strip-with-a-turn (A strip with a turn) {kind=activity materials="paper 1 piece" kit=kitchen adult=true}
 
 **The question.** You close a strip of paper to a ring and turn one end round twice before you tape it. Then you cut it along its middle. How often are the two new rings linked? I expect ______.
 
@@ -16,11 +16,11 @@ title: A strip with a turn
 - *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______
 :::
 
-You need four sheets of paper, a ruler, a pencil, two coloured pencils, adhesive tape and scissors. The lab takes about 40 minutes.
+You need one sheet of paper, a ruler, a pencil, two coloured pencils, adhesive tape and scissors. The lab takes about 40 minutes.
 
 **The steps.**
 
-1. Cut eight strips, 2 cm wide and 27 cm long. Tape two together end to end, with 4 cm on top of each other. This gives four strips of 50 cm.
+1. Cut eight strips from the long side of the sheet, 2 cm wide and 27 cm long. Tape two together end to end, with 4 cm on top of each other. This gives four strips of 50 cm.
 2. Draw a line along the middle of each strip, on both sides. Colour one long edge red and the other one blue, on both sides too. The edges are the two strands of the DNA.
 3. *Ring 0.* Bring the ends together, red to red, and tape them over the whole width.
 4. *Ring 1.* Turn one end round by one full turn, and tape red to red.

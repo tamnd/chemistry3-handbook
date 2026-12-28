@@ -15,7 +15,7 @@ The idea has a good core. The X is the one form that you can see with a simple m
 ::: misconception mis:pkg-thirty-nanometres (The neat fibre of 30 nm)
 DNA, then beads, then a fibre of 30 nm wound like a spring, then thicker and thicker cords. Which step of this picture has been seen in most cells?
 
-The first two. The neat fibre forms in a tube with little salt. In nearly all cells where people looked for it, they found beads in an irregular heap [@maeshima2025]. The mistake is not yours, for the picture stood in good books for a long time.
+The first two. The neat fibre forms in a tube with little salt. In nearly all cells where people looked for it, they found beads in an irregular heap [@maeshima2025], as @sec:pkg-ten-steps tells. The mistake is not yours, for the picture stood in good books for a long time.
 
 The good core: the beads do touch each other, their tails do reach across, and small groups of beads form. Only the perfect order is missing. A crystal could not be read.
 :::
@@ -25,7 +25,7 @@ Does a cell of your skin have the gene of insulin?
 
 Yes. Nearly every cell of a body has the whole text. Many learners say no, and a list of common ideas about genes has this one in it [@smithknight2012]. It sounds sensible: why should a cell carry what it never uses? But at each division *all* the text is copied. What differs from cell to cell is which pages lie open, which are wound up and marked, and which proteins are there to read (@sec:pkg-copied).
 
-The good core: the cell of the skin really makes no insulin. It has the page and does not open it.
+The good core: the cell of the skin makes no insulin. It has the page and does not open it.
 :::
 
 ::: figure fig:pkg-error {fig=b3-03-error-loose-spaghetti width=1}

@@ -662,7 +662,7 @@
   term:
     en: supercoiling
     vi: sự siêu xoắn
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/01-a-ring-that-cannot-lie-flat
   prerequisites: [double-helix]
 - id: linking-number
   term:
@@ -670,7 +670,7 @@
     vi: số liên kết vòng
   forms:
     en: [linking numbers]
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/02-a-number-that-stays
   prerequisites: [dna-supercoiling]
 - id: topoisomerase
   term:
@@ -678,7 +678,7 @@
     vi: topoisomerase
   forms:
     en: [topoisomerases]
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/02-a-number-that-stays
   prerequisites: [linking-number, enzyme]
 - id: histone
   term:
@@ -686,7 +686,7 @@
     vi: histone
   forms:
     en: [histones]
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/03-a-bead-of-protein
   prerequisites: [protein]
 - id: nucleosome
   term:
@@ -694,19 +694,19 @@
     vi: nucleosome
   forms:
     en: [nucleosomes]
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/03-a-bead-of-protein
   prerequisites: [histone, double-helix]
 - id: chromatin
   term:
     en: chromatin
     vi: chất nhiễm sắc
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/04-beads-loops-and-a-crowd
   prerequisites: [nucleosome]
 - id: dna-methylation
   term:
     en: DNA methylation
     vi: sự methyl hoá DNA
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/05-small-marks
   prerequisites: [double-helix]
 - id: dna-replication
   term:
