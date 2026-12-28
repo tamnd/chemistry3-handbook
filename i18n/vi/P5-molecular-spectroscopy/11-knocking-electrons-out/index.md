@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy mở gần như bất cứ sách hoá học nào ở trang về nitơ. Ở đó có một cái thang gồm những vạch ngắn, vạch này trên vạch kia, và trên mỗi vạch có hai mũi tên nhỏ. Các vạch có tên: $\sigma$, $\pi$, $\sigma^*$. Trang sách nói rằng các electron sống ở đó, và electron ở trên cùng bị giữ yếu nhất.
+Hãy mở gần như bất cứ sách hoá học nào ở trang về nitơ. Ở đó có một cái thang gồm những vạch ngắn, vạch này ở phía trên vạch kia, và trên mỗi vạch có hai mũi tên nhỏ. Các vạch có tên: $\sigma$, $\pi$, $\sigma^*$. Trang sách nói rằng các electron sống ở đó, và electron ở trên cùng bị giữ yếu nhất.
 
 ::: figure fig:pes-opening {fig=p5-11-opening-order-of-orbitals width=1}
 Cái thang của các electron ngoài của nitơ, vẽ như trong P1. Ai đã nhìn thấy thứ tự này?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-13-error-catalyst-gets-used from figs/P9/p9-13-cycle.py, function used; fig:lgt-error-catalyst -->
-<metadata id="m3-figure">{"name": "p9-13-error-catalyst-gets-used", "source": "figs/P9/p9-13-cycle.py", "function": "used", "labels": ["fig:lgt-error-catalyst"], "sha256": "e027d1f6edce9c7b90943c64678b65e40bcb27f60920160a7c2486708e3a64b7", "kind": "particles", "alt": "Two fields. Before: ten blue arrows for photons, one orange ion in the middle, ten discs D and ten discs A. After ten rounds: no photons, the same orange ion, ten discs D plus and ten discs A minus."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-error-catalyst-gets-used", "source": "figs/P9/p9-13-cycle.py", "function": "used", "labels": ["fig:lgt-error-catalyst"], "sha256": "a9a85da105c93dd8063349800f82a429058e2f6c4f7eaabb0cac0bd8c2af10ae", "kind": "particles", "alt": "Two fields. Before: ten blue arrows for photons, one orange ion in the middle, ten discs D and ten discs A. After ten rounds: no photons, the same orange ion, ten discs D plus and ten discs A minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -41,7 +41,7 @@ Bạn đọc nhỏ tuổi làm bài này cùng một người lớn.
 
 **Vẽ thang đo.**
 
-4. Trên tờ thứ ba, vẽ một vạch thẳng dài 20 cm, nằm ngang trang giấy. Viết 15 ở đầu bên trái và 20 ở đầu bên phải. Bây giờ 4 cm là 1 eV. Đây là thang của *cái giá*.
+4. Trên tờ thứ ba, vẽ một đoạn thẳng dài 20 cm, nằm ngang trang giấy. Viết 15 ở đầu bên trái và 20 ở đầu bên phải. Bây giờ 4 cm là 1 eV. Đây là thang của *cái giá*.
 
 **Dự đoán.**
 
@@ -86,7 +86,7 @@ Thang đo với cả ba mươi dấu nhân. Các năng lượng được tính t
 
 *Sau mười tấm thẻ*, có thể bạn đã bỏ sót một nhóm, hoặc một dấu nhân đứng lẻ mà bạn tưởng là cả một nhóm. Vì lí do này, một máy đo thật đếm hàng nghìn, hàng nghìn electron.
 
-**Bài thực hành này không cho thấy điều gì.** Các tấm thẻ không phải là một phép đo. Các vị trí đến từ các hằng số đo được. Các phần trong một nhóm theo @eq:pes-simple-sum, làm tròn đến số thẻ nguyên. Việc ba nhóm có 12, 12 và 6 tấm thẻ là do chúng tôi chọn. Trong một phổ thật, độ mạnh của cả một dải tuỳ thuộc vào ánh sáng và vào orbital, và hai orbital $\pi$ không đơn giản cho số electron gấp đôi một orbital $\sigma$.
+**Điều mà bài thực hành này không cho thấy.** Các tấm thẻ không phải là một phép đo. Các vị trí đến từ các hằng số đo được. Các phần trong một nhóm theo @eq:pes-simple-sum, làm tròn đến số thẻ nguyên. Việc ba nhóm có 12, 12 và 6 tấm thẻ là do chúng tôi chọn. Trong một phổ thật, độ mạnh của cả một dải tuỳ thuộc vào ánh sáng và vào orbital, và hai orbital $\pi$ không đơn giản cho số electron gấp đôi một orbital $\sigma$.
 
 ## Thay đổi một điều {#sec:pes-cards-change}
 

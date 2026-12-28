@@ -91,6 +91,6 @@ Bảng vẽ thành đường cong, cho mọi số đo, một phần tư và mộ
 
 **Dữ liệu nói gì.** Quãng đường quyết định bạn tách được cái gì, và số lượt quét quyết định phổ yên đến đâu.
 
-**Dữ liệu không nói gì.** Một cái máy thật cư xử ra sao. Máy thật có một tấm tách chùm làm các màu chậm lại những lượng khác nhau, một tấm gương run rẩy, và không khí có nước trong đó. Thư viện của cơ quan bảo vệ môi trường có những tín hiệu với tất cả những điều ấy [@epaftir2026]. Bài thực hành của chúng tôi không cần đến chúng.
+**Điều mà dữ liệu không nói.** Một cái máy thật cư xử ra sao. Máy thật có một tấm tách chùm làm các màu chậm lại những lượng khác nhau, một tấm gương run rẩy, và không khí có nước trong đó. Thư viện của cơ quan bảo vệ môi trường có những tín hiệu với tất cả những điều ấy [@epaftir2026]. Bài thực hành của chúng tôi không cần đến chúng.
 
 **Thay đổi một điều.** Hãy dùng một nửa số đo, nhưng không có kết thúc êm: trọng số nào cũng là 1, và chỉ hàng đầu tiên giữ một phần hai của nó. Trước khi tính: con số ở 2926,0 sẽ lớn hơn hay nhỏ hơn 222? Và bạn được gì ở 2924,6 và ở 2925,0? (Bạn được 360, và *nhỏ hơn 0* ở cả hai chỗ kia. Đó là những cái tai của @sec:ftr-windows.)

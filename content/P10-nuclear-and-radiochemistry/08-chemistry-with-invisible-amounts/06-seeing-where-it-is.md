@@ -18,7 +18,7 @@ In 2026 a group in Japan published such pictures of grains of rice. The plants h
 
 A film counts decays, not atoms. This is easy to say and easy to forget.
 
-Suppose that a dot on the plate stands for 1,000 decays, and that the plate has lain there for 10 hours. How many atoms are under it? For iodine-131 with its 8.0 days the share that decays in 10 hours is 3.5 percent, and so there were 28,000 atoms. For nickel-63 with its 100 years the share is $8 \times 10^{-6}$. Under the same dot there were $1.3 \times 10^{8}$ atoms. *The same black, and nearly five thousand times as many atoms.* Whoever compares two elements on one plate must compute, not look.
+Suppose that a dot on the plate stands for 1,000 decays, and that the plate has lain there for 10 hours. How many atoms are under it? For iodine-131 with its 8.0 days the share that decays in 10 hours is 3.5 percent, and so there were 28,000 atoms. For nickel-63 with its 100 years the share is $8 \times 10^{-6}$. Under the same dot there were $1.3 \times 10^{8}$ atoms. *The same black, and about 4,500 times as many atoms.* Whoever compares two elements on one plate must compute, not look.
 
 A picture is a count, too, and so it has the doubt of a count (@sec:dec-many-atoms). A point with 9 decays has a doubt of 3, a third of its value. A grey grain in the background may be nothing at all. The remedy is a longer time on the plate, and it helps only with the root.
 

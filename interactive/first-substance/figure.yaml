@@ -1,0 +1,49 @@
+# P10, chapter 9. Shares of the whole mark in three substances of a chain, from the time zero on. Invented: data/P10/pools-model, function three,
+# with 12 s for the first pool and 30 s for the second. The third one keeps all that comes.
+# The still picture is figs/P10/p10-09-sugar.py, p10-09-first-substance.
+inputs:
+  - key: time
+    label: {en: "Time after the mark, s", vi: "Thời gian sau khi đánh dấu, s"}
+    min: 0
+    max: 60
+    step: 1
+    start: 10
+readout:
+  - key: first
+    label: {en: "First substance", vi: "Chất thứ nhất"}
+    unit: "%"
+    digits: 0
+  - key: second
+    label: {en: "Second substance", vi: "Chất thứ hai"}
+    unit: "%"
+    digits: 0
+  - key: third
+    label: {en: "Third substance", vi: "Chất thứ ba"}
+    unit: "%"
+    digits: 0
+say:
+  first:
+    en: "At this time the first substance has the largest share. Make the time shorter, and its share grows."
+    vi: "Lúc này chất thứ nhất có phần lớn nhất. Rút ngắn thời gian thì phần của nó tăng."
+  second:
+    en: "At this time the second substance has the largest share. One look now would name the wrong one."
+    vi: "Lúc này chất thứ hai có phần lớn nhất. Chỉ nhìn một lần thì sẽ chọn nhầm."
+  third:
+    en: "At this time the last substance has the largest share. One look now would name the wrong one."
+    vi: "Lúc này chất cuối có phần lớn nhất. Chỉ nhìn một lần thì sẽ chọn nhầm."
+# From the program of the data folder, in Python.
+checks:
+  - in: {time: 0}
+    out: {first: 100, second: 0, third: 0, say: first}
+  - in: {time: 5}
+    out: {first: 81.782248751894, second: 17.214527189563, third: 1.003224058543, say: first}
+  - in: {time: 10}
+    out: {first: 67.848214979151, second: 28.653986414521, third: 3.497798606328, say: first}
+  - in: {time: 24}
+    out: {first: 43.233235838169, second: 42.667739411963, third: 14.099024749867, say: first}
+  - in: {time: 30}
+    out: {first: 36.716600055044, second: 44.159093046353, third: 19.124306898603, say: second}
+  - in: {time: 57}
+    out: {first: 20.870490627303, second: 39.815092882334, third: 39.314416490363, say: second}
+  - in: {time: 60}
+    out: {first: 19.865241060018, second: 38.946657963585, third: 41.188100976397, say: third}

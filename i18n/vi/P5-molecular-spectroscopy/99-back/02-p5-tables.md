@@ -1,7 +1,7 @@
 ---
 title: Các bảng
 source: content/P5-molecular-spectroscopy/99-back/02-p5-tables.md
-source_hash: 0de5e7ab
+source_hash: ceef9cef
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Các vị trí đo được tính bằng cm⁻¹, đúng đến khoảng 0,02 cm
 | 9 | không ghi trong bảng | không ghi trong bảng | 2677,74 | 2675,96 |
 | 10 | không ghi trong bảng | không ghi trong bảng | 2651,98 | 2650,23 |
 
-Tính ra từ các vạch này, mỗi vạch sinh đôi một phép làm khớp:
+Tính ra từ các vạch này, mỗi phân tử trong cặp sinh đôi một phép làm khớp:
 
 | | H³⁵Cl | H³⁷Cl |
 | --- | ---: | ---: |

@@ -82,7 +82,7 @@ Phần còn lại của mỗi vạch nhẹ khi trừ đi vị trí lấy từ ph
 
 **Dữ liệu nói gì.** Ở đáy thung lũng, liên kết dài 127,47 pm. Các vạch sinh đôi nặng cũng cho 127,47.
 
-**Dữ liệu không nói gì.** Không phân tử nào từng ở đáy. Độ dài ấy là mắt xích cuối của một chuỗi suy nghĩ (@sec:hcl-doubt), và "đó là một cây gậy dao động một chút" là một trong các mắt xích.
+**Điều mà dữ liệu không nói.** Không phân tử nào từng ở đáy. Độ dài ấy là mắt xích cuối của một chuỗi suy nghĩ (@sec:hcl-doubt), và "đó là một cây gậy dao động một chút" là một trong các mắt xích.
 
 **Cái bẫy của một con số.** Máy tính có thể làm khớp công thức chung ở @sec:hcl-places, thêm cả độ dãn, với bất cứ dãy số $n$ nào bạn đưa cho nó. Trước hết hãy coi khoảng trống giữa 2843,63 và 2865,10 là cái hố. Lần này phép làm khớp kêu to: một vạch đứng cách chỗ của nó 18 cm⁻¹. Lỗi thứ hai thì lặng lẽ. Hãy coi vạch ở 2865,10 chính là điểm giữa, $n$ = 0, vạch kế tiếp bên trái là −1, và vạch đầu tiên bên phải khoảng trống rộng là +2. Vạch nào cũng mang con số sai một đơn vị. Phép làm khớp vẫn trơn tru y như phép đúng, và không phần còn lại nào lớn hơn trước. Nhưng độ dài là 125,7 pm. *Khớp đẹp không chứng minh rằng tên gọi đúng.* Khoảng trống nói rằng thiếu một con số. Nó không nói thiếu số nào. Rằng số đó là $n$ = 0 thì phải nhờ quy tắc ở @sec:hcl-hole: phân tử phải thay đổi chuyển động quay của nó, nên ở giữa trống không.
 

@@ -40,7 +40,7 @@ Methane có các vạch 2917, 1534, 3019 và 1306 cm⁻¹. Trong $\ce{CD4}$, ch�
 
 - *(a)* Vạch của một liên kết C-H phải tụt theo thừa số nào khi H thành D? Chỉ nghĩ đến hai nguyên tử của liên kết.
 - *(b)* Tính bốn thừa số đo được.
-- *(c)* Trong hai của bốn điệu múa, nguyên tử carbon không thể chuyển động, vì cả bốn nguyên tử H kéo nó đều nhau. Bạn dự đoán thừa số nào cho chúng, và đó là những vạch nào?
+- *(c)* Ở hai trong bốn điệu múa, nguyên tử carbon không thể chuyển động, vì cả bốn nguyên tử H kéo nó đều nhau. Bạn dự đoán thừa số nào cho chúng, và đó là những vạch nào?
 - *(d)* Ngay cả hai vạch này cũng không đạt tới thừa số dự đoán. Hãy nêu lí do.
 :::
 

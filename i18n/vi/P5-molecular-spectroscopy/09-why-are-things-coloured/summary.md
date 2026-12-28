@@ -29,7 +29,7 @@ Từ cấu trúc đến bước nhảy, từ bước nhảy đến dải, và t�
 | $T = 10^{-A}$ | @eq:cfl-passes | vật lấy ánh sáng và không tán xạ nó |
 | $\sigma = \qty{3.82e-21}{cm^2} \times \varepsilon$ | @eq:cfl-shadow | ε tính bằng L/(mol cm) |
 | $f = 4{,}32 \times 10^{-9} \int \varepsilon\,\mathrm{d}\tilde\nu$ | @def:cfl-oscillator-strength | dải đứng tách khỏi các láng giềng |
-| $f = 4{,}70 \times 10^{-7}\,\tilde\nu\,\mu^2$ | @eq:cfl-strength-from-dipole | μ tính bằng debye, phân tử chỉ về mọi hướng |
+| $f = 4{,}70 \times 10^{-7}\,\tilde\nu\,\mu^2$ | @eq:cfl-strength-from-dipole | μ tính bằng debye, phân tử nằm theo mọi hướng |
 | $E(q) \approx E_\infty + b/q$ | @eq:cfl-gap-that-stays | các chuỗi cùng một họ, từ 3 đến 15 liên kết đôi |
 | $\lambda = 2nd/(m + \tfrac12)$ | @eq:cfl-film | một màng trong không khí, ánh sáng rơi thẳng xuống |
 

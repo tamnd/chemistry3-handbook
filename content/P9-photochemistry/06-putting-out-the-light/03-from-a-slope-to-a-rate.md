@@ -11,7 +11,7 @@ You cannot say it. The slope mixes two things.
 By @law:qch-stern-volmer the slope is $K_\mathrm{SV} = k_\mathrm{q}\tau_0$. The first factor says how quickly the partner finds and robs a molecule. The second one says how long the molecule stands there with its purse open.
 
 ::: figure fig:qch-product {fig=p9-06-slope-is-a-product width=1}
-Three invented pairs with the same slope of 100 L/mol. In the first the molecule lives long and the partner is slow. In the last one the molecule lives for 1 ns only, and the partner would have to be faster than a liquid allows.
+Three invented pairs with the same slope of 100 L/mol. In the first the molecule lives long and the partner is slow. In the last one the molecule lives for 1 ns only, and the partner would have to be faster than a liquid allows. In each column a factor of ten adds the same piece to a bar.
 :::
 
 A molecule that lives ten times as long loses as much light to a partner that is ten times as slow. The glow is the same in all three cases, and the chemistry is not. So the slope by itself says little about the partner. *Measure the lifetime too, and divide.*
@@ -31,10 +31,10 @@ $$ k_\mathrm{q} = \frac{100\ \mathrm{L/mol}}{19.3 \times 10^{-9}\ \mathrm{s}} = 
 
 The limit from @eq:cro-limit is $7.4 \times 10^{9}$ L/(mol s). The ratio is $5.2/7.4 = 0.70$.
 
-*Look back.* If you take the formula at its word, seven of ten meetings end the glow. Chloride is a good thief. It nearly never misses.
+*Look back.* If you take the formula at its word, seven of ten meetings end the glow. Chloride is a good thief. It misses three times in ten.
 :::
 
-But should we take the formula at its word? It is for two neutral balls of one size. Quinine in acid carries positive charge, and chloride is negative. They pull at each other, and so they meet more often than two neutral partners. For one positive and one negative charge that touch at 0.5 nm, @law:cro-charge-factor gives a factor of 1.9. Then the limit is $1.4 \times 10^{10}$, and not seven but four of ten meetings count. The acid holds other ions too, and they make the pull weaker. So the honest answer is a range. *About half of the meetings count, and the partner is close to the best that a liquid allows.*
+But should we take the formula at its word? It is for two neutral balls of one size. Quinine in strong acid carries two positive charges (@fig:glw-quinine), and chloride carries a negative one. They pull at each other, and so they meet more often than two neutral partners. For ions that touch at 0.5 nm, @law:cro-charge-factor gives a factor of 1.9 for one charge on each side and of 3.0 for two charges against one. Then the limit is $1.4 \times 10^{10}$ or $2.2 \times 10^{10}$, and the share of the meetings that count falls to 0.37 or 0.23. The acid holds other ions too, and they make the pull weaker. So the honest answer is a range. *Between a quarter and seven tenths of the meetings count, and the partner is close to the best that a liquid allows.*
 
 ## The walk of a partner {#sec:qch-the-walk}
 

@@ -61,7 +61,7 @@ Hai vạch mảnh sáng như nhau đứng ở 2100 và 2125 cm⁻¹.
 
 - *(a)* Hãy vẽ ba hình cạnh nhau: phổ với vết cắt của nó, tín hiệu thô khi không có chất khí, và *hiệu* của hai tín hiệu thô. Hiệu ấy bắt đầu về phía nào, lên hay xuống?
 - *(b)* Với một vạch của chất khí có $\Gamma$ = 0,15 cm⁻¹, ở $\delta$ nào sóng còn cao bằng một nửa lúc đầu?
-- *(c)* Cũng câu hỏi ấy cho một dải của chất lỏng có $\Gamma$ = 10 cm⁻¹. Hãy so nó với @fig:ftr-gas-or-not.
+- *(c)* Vẫn câu hỏi ấy cho một dải của chất lỏng có $\Gamma$ = 10 cm⁻¹. Hãy so nó với @fig:ftr-gas-or-not.
 - *(d)* Ở 4,15 cm, sóng của câu (b) còn lại bao nhiêu? Phép cộng làm gì với nó, nếu tín hiệu cứ thế dừng lại ở đó?
 :::
 
@@ -84,7 +84,7 @@ Gương dời 1 mm trong một giây. Bạn muốn có 0,5 cm⁻¹.
 :::
 
 ::: exercise exr:ftr-weaker-lamp {level=2 kind=data}
-Buổi sáng có người ghi chùm sáng trống. Đến chiều, đèn chỉ còn 90 phần trăm độ sáng, ở mọi màu như nhau. Một dải có độ hấp thụ đúng là 0,300, và một dải thứ hai là 0,100.
+Buổi sáng có người ghi chùm sáng trống. Đến chiều, đèn chỉ còn 90 phần trăm độ sáng, ở mọi màu như nhau. Một dải có độ hấp thụ thật là 0,300, và một dải thứ hai là 0,100.
 
 - *(a)* Máy cho thấy gì ở đỉnh của hai dải, và cho thấy gì ở bên cạnh chúng?
 - *(b)* Có người chia hai con số ở đỉnh cho nhau và được tỉ số của hai dải. Tỉ số ấy là bao nhiêu, và đáng lẽ phải là bao nhiêu?
@@ -140,7 +140,7 @@ Bây giờ cho chính tín hiệu ấy một kết thúc êm $\tfrac12 + \tfrac1
 :::
 
 ::: exercise exr:ftr-when-all-at-once-wins {level=3 kind=derivation}
-Một phổ có $m$ mảnh, sáng như nhau. Trong thời gian $T$, một mảnh sẽ gửi $R$ photon vào đầu dò. Một cái máy dùng khe nhìn lần lượt từng mảnh, mỗi mảnh trong thời gian $T/m$. Một cái máy có gương để mọi mảnh trên đầu dò trong suốt thời gian. Hãy bỏ qua mọi thừa số gần bằng một.
+Một phổ có $m$ mảnh, sáng như nhau. Trong thời gian $T$, một mảnh sẽ gửi $R$ photon vào đầu dò. Một cái máy dùng khe nhìn lần lượt từng mảnh, mỗi mảnh trong thời gian $T/m$. Một cái máy có gương để mọi mảnh trên đầu dò trong suốt thời gian. Hãy bỏ qua mọi thừa số gần bằng 1.
 
 - *(a)* Nhiễu đến từ đầu dò và bằng $e\sqrt t$ sau thời gian $t$. Hãy tính tín hiệu chia cho nhiễu của một mảnh, trong cả hai máy. Tấm gương được lợi bao nhiêu?
 - *(b)* Bây giờ đầu dò là hoàn hảo, và nhiễu là căn bậc hai của số photon mà nó đã đếm. Hãy làm như vậy.

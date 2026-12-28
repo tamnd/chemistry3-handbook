@@ -1,0 +1,7 @@
+title: "Which Nuclei Last?"
+budget: 43
+concepts: [nuclide, valley-of-stability, nuclear-binding-energy, mass-defect, beta-decay, electron-capture, alpha-decay, magic-number]
+figures: [p10-02-opening-narrow-band, p10-02-three-views-a-nucleus-too-rich, p10-02-isotopes-isobars, p10-02-one-square, p10-02-chart-of-nuclides, p10-02-check-find-the-square, p10-02-two-forces, p10-02-neutrons-as-spacers, p10-02-two-ladders, p10-02-band-that-bends, p10-02-check-which-side, p10-02-the-missing-mass, p10-02-binding-curve, p10-02-join-or-split, p10-02-million-times-fire, p10-02-check-glue-from-masses, p10-02-inside-a-beta-decay, p10-02-parabola-of-mass-99, p10-02-three-hills-and-a-valley, p10-02-a-nucleus-takes-an-electron, p10-02-potassium-goes-both-ways, p10-02-check-which-way, p10-02-helium-leaves, p10-02-recoil, p10-02-through-the-wall, p10-02-energy-and-half-life, p10-02-even-and-odd, p10-02-two-parabolas-of-64, p10-02-ten-kinds-of-tin, p10-02-error-broken-nucleus, p10-02-summary-the-valley, p10-02-problem-mass-137]
+sims: []
+data: [P10/masses-2020, P10/ground-states]
+sources: [codata2022, demarcillac2003, erler2012, iaealivechart2026, wang2021b, wikipediaalphadecay2026, wikipediaargon2026, wikipediabetadecay2026, wikipediaelectroncapture2026, wikipediageigernuttall2026, wikipediagoeppertmayer2026, wikipediamagicnumber2026, wikipedianickelsixtytwo2026, wikipedianuclearforce2026, wikipediastablenuclide2026]

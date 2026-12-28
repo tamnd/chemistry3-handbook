@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p10-08-price-of-a-carrier from figs/P10/p10-08-carrier.py, function price; fig:inv-price -->
-<metadata id="m3-figure">{"name": "p10-08-price-of-a-carrier", "source": "figs/P10/p10-08-carrier.py", "function": "price", "labels": ["fig:inv-price"], "sha256": "b2abeade5f61d13566b7f758149b9b1b6fa1f22547c16518dbc772af3a3a6b57", "kind": "drawing", "alt": "Two dishes and three rows of numbers. Without a carrier the dish looks empty, with a carrier a white heap lies in it. Decays per second: 1000 and 1000. Mass of the barium: 0.37 picogram and 20 milligrams. Decays per second in one gram: 2.7 times ten to the 15 and 5 times ten to the 4."}</metadata>
+<metadata id="m3-figure">{"name": "p10-08-price-of-a-carrier", "source": "figs/P10/p10-08-carrier.py", "function": "price", "labels": ["fig:inv-price"], "sha256": "09eabe2c5a15ea35a25ca0cede6b01b4fe5b12f7b75f0fb49de198f23fbd48f0", "kind": "drawing", "alt": "Two dishes and three rows of numbers. Without a carrier the dish looks empty, with a carrier a white heap lies in it. Decays per second: 1000 and 1000. Mass of the barium: 0.37 picogram and 20 milligrams. Decays per second in one gram: 2.7 times ten to the 15 and 5 times ten to the 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

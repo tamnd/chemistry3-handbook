@@ -115,13 +115,13 @@ def first(c):
 
 
 @figure("p9-13-summary-first-step-and-gain", size=(FULL, 3.45), aspect="auto", kind="drawing",
-        alt="A table with four columns. Film: an atom of silver, the bath up to a billion times, the wall of the grain. Chip: an acid, a hundred cuts and more, the way that the acid walks. Print: a bond is cut, no gain, most photons only warm the dye. Synthesis: an electron jumps, no gain, the electron can go home. Body: a spin or a ring, no gain, singlet oxygen lives three microseconds in water. Fuel: electron and hole, no gain, the colour of the powder.")
+        alt="A table with four columns. Film: an atom of silver, the bath about a billion times, the wall of the grain. Chip: an acid, a hundred cuts and more, the way that the acid walks. Print: a bond is cut, no gain, most photons only warm the dye. Synthesis: an electron jumps, no gain, the electron can go home. Body: a spin or a ring, no gain, singlet oxygen lives three microseconds in water. Fuel: electron and hole, no gain, the colour of the powder.")
 def table(c):
     """P9, Chapter 13, fig:lgt-summary."""
     page(c, FULL, 3.45)
     none = "none"
     grid(c, (0.2, 2.3, 5.4, 9.1), 8.4, ("tool", "first step", "gain", "what sets the limit"), (
-        ("film", "an atom of silver", ("the bath: up to", "a billion times"), ("the end of the grain", "stops the bath")),
+        ("film", "an atom of silver", ("the bath: about", "a billion times"), ("the end of the grain", "stops the bath")),
         ("chip", "an acid is born", ("the acid: many cuts", "for one photon"), ("few photons scatter,", "and the acid walks")),
         ("print", "a bond is cut", none, ("most photons only", "warm the dye")),
         ("synthesis", "an electron jumps", (none + ", unless a", "chain begins"), ("the electron can", "go home")),

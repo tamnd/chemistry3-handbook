@@ -89,7 +89,7 @@ Hai lò xo giống nhau có hai đáy cách nhau một khoảng $d$. Đám mây 
 Các photon tia X 1487 eV giải phóng một electron trong cùng của oxygen, và electron này tốn 543 eV.
 
 - *(a)* Hãy ước đoán vận tốc của electron mà không dùng máy tính bỏ túi. Một electronvôn ứng với khoảng 600 km/s.
-- *(b)* Đó là phần nào của vận tốc ánh sáng? Công thức không có thuyết tương đối có đủ tốt không?
+- *(b)* Đó là bao nhiêu phần của vận tốc ánh sáng? Công thức không có thuyết tương đối có đủ tốt không?
 - *(c)* Electron này cần bao lâu cho quãng đường 1 m qua máy đo?
 :::
 

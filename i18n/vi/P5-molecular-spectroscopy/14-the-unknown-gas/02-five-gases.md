@@ -99,7 +99,7 @@ Các răng đầu tiên ở bên phải cái kim 3017 cách nhau 9,7 cm⁻¹. Hy
 $$ R^2 = \frac{\qty{168576}{}}{\tfrac83 \times \qty{1.008}{} \times \qty{4.85}{}} = \qty{12930}{}\ \mathrm{pm^2}, \qquad R = 114\ \mathrm{pm}. $$
 *Phép thử.* Độ dài đã biết là 109 pm, và phép tính lệch 5 pm. Chương 5 đã cảnh báo ta: điệu múa này mang theo một chút chuyển động quay của riêng nó, và các răng của nó không có khoảng cách đơn giản (@sec:hcl-needle-rule). Giá trị đúng của $2\tilde B$ là 10,5, và với nó ta được 109.
 
-*Điều này nghĩa là:* làm *kích thước* thì 9,7 đủ tốt. Nó loại mọi chất khí có răng 4 hoặc 20. Làm *độ dài* thì nó không đủ tốt. Một con số có thể là một nhân chứng giỏi mà là một cây thước tồi.
+*Điều này nghĩa là:* làm *kích thước* thì 9,7 đủ tốt. Nó loại mọi chất khí có răng 4 hoặc 20. Làm *độ dài* thì nó không đủ tốt. Một con số có thể là một nhân chứng giỏi mà vẫn là một cây thước tồi.
 :::
 
 *Nghi phạm.* Hydrogen trên một nguyên tử nặng hơn, không thẳng. Ammonia sẽ có hai cái kim gần 950. Nước sẽ không có trật tự và có một dải ở 1595. Methane thì khớp.

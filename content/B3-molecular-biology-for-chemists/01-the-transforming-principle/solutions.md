@@ -88,7 +88,7 @@ T 27.3, G and C 22.7 each; C 30, A and T 20 each; a single strand; no.
 
 ::: solution exr:tfp-five-percent
 1. Take one gram of the mixture. The DNA in it weighs $1 - w$. Pure DNA of this kind has 16.8 percent nitrogen and 10.0 percent phosphorus. So
-$$ \frac{0.168\,(1 - w) + 0.16\,w}{0.100\,(1 - w)} = 1.67 + \frac{0.16}{0.100}\,\frac{w}{1 - w} = 1.67 + 1.60\,\frac{w}{1 - w} . $$
+$$ \frac{\qty{0.168}{}\,(1 - w) + \qty{0.16}{}\,w}{\qty{0.100}{}\,(1 - w)} = \qty{1.67}{} + \frac{\qty{0.16}{}}{\qty{0.100}{}}\,\frac{w}{1 - w} = \qty{1.67}{} + \qty{1.60}{}\,\frac{w}{1 - w} . $$
 2. $w/(1 - w) = (1.90 - 1.67)/1.60 = 0.14$, and $w = 0.12$. With more digits it is 12.4 percent.
 3. Pure, this DNA has 1.70. Now $w/(1 - w) = 0.20/1.60$, and $w = 0.11$. With more digits 11.3 percent.
 4. One percent of protein raises the ratio by 0.016. Between no G and C and nothing else the ratio goes from 1.58 to 1.81. So 0.016 is also what you get when the share of G and C is wrong by 7 percent. You must know this share better than that, and you must know both elements to better than one percent.

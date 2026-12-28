@@ -14,11 +14,11 @@ Bây giờ năm cái chai đã có tên, và việc đó gần như quá dễ. C
 Bảy mét không khí của một căn phòng, và không có cái chai nào cả. Vẽ lại theo bản ghi năm 1960 [@plyler1960]. Hình tam giác đánh dấu một vạch thuộc về carbon dioxide của căn phòng.
 :::
 
-Phổ này trông thật phong phú. Hàng chục vạch mạnh, vài vạch xuống tận đáy. Nếu bạn đã đặt một cái chai vào chùm sáng, bạn sẽ tự hào về nó. Nhưng không có chai nào. Ánh sáng đi qua bảy mét không khí của một căn phòng, và nước của không khí đã viết ra tất cả những thứ này [@plyler1960].
+Phổ này trông thật phong phú. Hàng chục vạch mạnh, vài vạch xuống tận đáy. Giá mà bạn có đặt một cái chai vào chùm sáng thì hẳn bạn đã tự hào về nó. Nhưng không có chai nào. Ánh sáng đi qua bảy mét không khí của một căn phòng, và nước của không khí đã viết ra tất cả những thứ này [@plyler1960].
 
 Cái máy đứng trong một căn phòng, và bên trong máy cũng có không khí. Vì vậy phổ *nào* cũng có nước, trừ khi có người làm khô không khí hoặc hút nó ra. Carbon dioxide đi cùng, với một dải ở 2349 và một dải ở 668. Đó chính là chỗ chai C có dải của nó.
 
-**Phép thử.** Hãy đo một lần khi không có chất khí trong chùm sáng, trong cùng ngày và bằng cùng cái máy. Cái gì có trong phổ trống ấy thì không tính. Chương 12 chia cho nó, và phần lớn nước biến mất (@sec:ftr-empty). Nhưng nếu giữa hai phép đo có người thở ở gần máy thì vẫn còn lại một chút. Chút ấy có thể là một ngọn đồi hoặc một thung lũng. Một dải carbon dioxide chỉ *lên trên* là hơi thở của người ngồi bên máy.
+**Phép thử.** Hãy đo một lần khi không có chất khí trong chùm sáng, trong cùng ngày và bằng cùng cái máy. Cái gì có trong phổ trống ấy thì không tính. Chương 12 chia cho nó, và phần lớn nước biến mất (@sec:ftr-empty). Nhưng nếu giữa hai phép đo có người thở ở gần máy thì vẫn còn lại một chút. Chút ấy có thể là một ngọn đồi hoặc một thung lũng. Một dải carbon dioxide hướng *lên trên* là hơi thở của người ngồi bên máy.
 
 Vì vậy câu nói thành thật về chai C cần thêm một bước. Dải ấy có lớn hơn dải trong phổ trống không? Với các dải năm 1960, báo cáo nêu tên chất khí và quãng đường của ánh sáng. Với một dải không có lời nào như thế, bạn phải hỏi.
 
@@ -68,7 +68,7 @@ Tên thứ nhất trong danh sách không phải là chất khí trong ống. Ha
 
 ## Con số ấy không phải là xác suất {#sec:unk-score}
 
-"Khớp 0,95, vậy 95 phần trăm đó là nước." Câu này sai hai lần, và người ta hay nói nó.
+"Khớp 0,95, vậy chắc chắn đến 95 phần trăm đó là nước." Câu này sai hai lần, và người ta hay nói nó.
 
 ::: figure fig:unk-score {fig=p5-14-score-is-not-a-chance width=1}
 Con số khớp của ba cái tên khi ngày càng nhiều nước của căn phòng lẫn vào phổ. Chất khí trong ống lúc nào cũng là carbon monoxide. Tính ra bằng thư viện nhỏ của chúng tôi.
@@ -92,4 +92,4 @@ Mỗi hình trong bốn hình có một cái bẫy của phần này. Chất kh�
 Cho @chk:unk-four-traps. P được vẽ lại theo bản ghi năm 1960 [@plyler1960]. Các hình kia là tính ra.
 :::
 
-Còn một cái bẫy thứ năm, và không hình nào cho thấy nó được. Nó ngồi trước tờ giấy. Ai biết dải giấy *phải* cho thấy gì thì sẽ tìm ra đúng thứ ấy. Vì vậy những phòng thí nghiệm tốt đặt cho mẫu một con số chứ không phải một cái tên, và một người thứ hai đọc dải giấy mà không được nghe câu trả lời thứ nhất. Trong chương này, bạn là người thứ hai ấy, chừng nào bạn còn che phần chữ bên dưới các hình.
+Còn một cái bẫy thứ năm, và không hình nào cho thấy nó được. Nó ngồi trước tờ giấy. Ai biết dải giấy *phải* cho thấy gì thì sẽ tìm ra đúng thứ ấy. Vì vậy những phòng thí nghiệm tốt ghi cho mẫu một mã số chứ không ghi tên, và một người thứ hai đọc dải giấy mà không được nghe câu trả lời thứ nhất. Trong chương này, bạn là người thứ hai ấy, chừng nào bạn còn che phần chữ bên dưới các hình.

@@ -65,7 +65,7 @@ def crowd(c):
     """P10, Chapter 8, fig:inv-crowd."""
     page(c, FULL, 2.9)
     rng = np.random.default_rng(6)
-    for k, (head, foot) in enumerate((("the trace by itself", "no crystal, for they do not meet"), ("with plain barium", "the crystal takes both kinds"))):
+    for k, (head, foot) in enumerate((("the trace by itself", "no crystal, for they are too few"), ("with plain barium", "the crystal takes both kinds"))):
         x0, x1 = 0.1 + 6.78 * k, 6.55 + 6.78 * k
         c.polygon([(x0, 1.0), (x1, 1.0), (x1, 6.5), (x0, 6.5)], fill=WATER, color=INK, width=1.0, layer=1)
         words(c, (x0 + x1) / 2, 6.95, bold(head))

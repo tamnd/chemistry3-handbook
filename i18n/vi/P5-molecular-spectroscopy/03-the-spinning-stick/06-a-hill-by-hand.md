@@ -60,6 +60,6 @@ Cộng 14 số lại được 36,3, còn tổng theo tất cả các mức là 3
 
 **Các con số nói gì.** Khi chất khí ấm lên, các phân tử trải ra trên nhiều trạng thái hơn. Mỗi trạng thái ở gần đáy mất bớt phân tử, còn những trạng thái ở cao thì được thêm. Đỉnh dời đi chậm, nhưng chân đồi ở phía xa dâng lên nhanh. Vì vậy một vạch từ $J$ cao là nhiệt kế tốt nhất.
 
-**Nếu số của bạn khác.** Nếu số phần trăm nào cũng sai cùng một số lần thì tổng bị sai. Nếu chỉ các hàng cao bị sai thì hãy nhìn số mũ: ở đó cần $J(J+1)$ chứ không phải $J^2$. Nếu các số phần trăm không giảm ở cuối bảng thì bạn đã quên dấu trừ.
+**Nếu số của bạn khác.** Nếu số phần trăm nào cũng sai theo cùng một tỉ lệ thì tổng bị sai. Nếu chỉ các hàng cao bị sai thì hãy nhìn số mũ: ở đó cần $J(J+1)$ chứ không phải $J^2$. Nếu các số phần trăm không giảm ở cuối bảng thì bạn đã quên dấu trừ.
 
 **Thay đổi một điều.** Hãy làm các hàng 0 đến 5 cho hydrogen chloride ở 298 K. Con số của nó trong số mũ là $15{,}02/298 = 0{,}0504$. $J$ nào dẫn đầu? (@exr:rgd-hill-of-hcl)

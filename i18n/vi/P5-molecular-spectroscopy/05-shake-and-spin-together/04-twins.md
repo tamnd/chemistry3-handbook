@@ -54,7 +54,7 @@ Từ các vạch nặng, bạn có thể tính lại cả chương này. Chúng 
 
 **Chúng đo một hỗn hợp.** Tỉ số các diện tích là tỉ số các nguyên tử. Ai biết rõ tỉ số ấy có thể nói một mẫu đến từ đâu, hay mẫu ấy bao nhiêu tuổi, vì thiên nhiên không trộn các đồng vị giống nhau ở mọi nơi.
 
-Nhưng hãy nhìn lại bản ghi năm 1960 một lần nữa. Ở đó, vạch sinh đôi sâu hơn một phần ba láng giềng lớn của nó. Có phải chất khí chứa quá nhiều ³⁷Cl không? Không. Ở các vạch mạnh, gần như toàn bộ ánh sáng của màu ấy đã mất rồi. Một vạch không thể nuốt nhiều hơn tất cả. Vậy vạch mạnh bị cắt cụt, còn vạch yếu thì không. Độ cao không phải là lượng chất. Mục tiếp theo nói về điều đó.
+Nhưng hãy nhìn lại bản ghi năm 1960 một lần nữa. Ở đó, độ sâu của vạch sinh đôi lớn hơn một phần ba độ sâu của láng giềng lớn. Có phải chất khí chứa quá nhiều ³⁷Cl không? Không. Ở các vạch mạnh, gần như toàn bộ ánh sáng của màu ấy đã mất rồi. Một vạch không thể nuốt nhiều hơn tất cả. Vậy vạch mạnh bị cắt cụt, còn vạch yếu thì không. Độ cao không phải là lượng chất. Mục tiếp theo nói về điều đó.
 
 ::: check chk:hcl-twin-of-dcl
 Trong $\ce{DCl}$, một nguyên tử deuterium thay chỗ cho hydrogen, và nó nặng gấp đôi. Dải đứng gần 2091 cm⁻¹. @fig:hcl-check-dcl cho thấy ba hình vẽ, X, Y và Z.

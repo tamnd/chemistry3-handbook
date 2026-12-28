@@ -24,7 +24,7 @@ This is the limit. Compare it with what is there: $1.1 \times 10^{-8} / 2.6 \tim
 The trace and the limit on one scale. Each step is a factor of ten. The upper bar shows where barium sulfate begins to fall in pure water, the middle one with 0.01 mol/L of sulfate. The point far below is 1 kBq of barium-140 in 10 mL.
 :::
 
-More sulfate does not save you. With a hundred times as much the limit would come down by a factor of a hundred, and it would still be four hundred times too high. And even if the limit were passed, a crystal needs a meeting of many ions in one place. The atoms of the trace are on average a fifth of a millimetre apart. They do not meet.
+More sulfate does not save you. With a hundred times as much the limit would come down by a factor of a hundred, and it would still be four hundred times too high. And even if the limit were passed, a crystal needs a meeting of many ions in one place. The atoms of the trace are on average a fiftieth of a millimetre apart. This is more than forty thousand times the distance between two neighbours in a crystal. Two of them may meet by chance, but not many at one time.
 
 ::: misconception mis:inv-not-there (What does not precipitate is not there)
 "I have added sulfate, and nothing has come down. So there is no barium in the water."
@@ -77,7 +77,7 @@ Barium with barium, and radium with barium. On the left the crystal cannot tell 
 In December 1938 Otto Hahn and Fritz Strassmann had a new activity from uranium that had met neutrons. "Barium was of course always used as a carrier", they write, and they took the new thing for radium. Then they made the old test. They tried to pull it away from the barium. With true radium it worked. With the new activity it did not, for it was spread evenly over all portions [@hahnstrassmann1939]. An equal share in each portion means the *same element*. It was barium, and uranium had split (@sec:irb-fragments).
 
 ::: remark rem:inv-cannot-part
-**When the hand never lets go.** What the same element has brought together no chemistry can part again. In 1911 Rutherford asked the young George de Hevesy to separate radium D from "all that lead". He tried for two years and failed, since radium D *is* lead, a kind that decays (@sec:sto-paint). From this failure came the tracer, and Chapter 9 is about it [@hevesy1944].
+**When the hand never lets go.** What the same element has brought together no chemistry can part again. In 1911 Rutherford asked the young George de Hevesy to separate radium D from "all that lead". He tried for almost two years and failed, since radium D *is* lead, a kind that decays (@sec:sto-paint). From this failure came the tracer, and Chapter 9 is about it [@hevesy1944].
 :::
 
 ## The price {#sec:inv-price}

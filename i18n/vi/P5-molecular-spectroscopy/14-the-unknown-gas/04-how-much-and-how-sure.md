@@ -30,7 +30,7 @@ Bây giờ đến đầu kia. Lượng khí ngày càng nhỏ. Khi nào thì v�
 Nó không biến mất ngay một lúc. Nó chìm vào nhiễu, và có một thời gian hôm thì bạn thấy nó, hôm thì không (@fig:unk-smallest).
 
 ::: figure fig:unk-smallest {fig=p5-14-smallest-visible width=1 interactive=smallest-visible}
-Một vạch ở một nửa giới hạn, ở đúng giới hạn và ở gấp đôi giới hạn. Vạch nét đứt nằm ở ba lần nhiễu. Tính ra, với nhiễu tự nghĩ ra.
+Một vạch ở một nửa giới hạn, ở đúng giới hạn và ở gấp đôi giới hạn. Đường nét đứt nằm ở mức ba lần nhiễu. Tính ra, với nhiễu tự nghĩ ra.
 :::
 
 Trên màn hình, bạn có thể đổi độ cao của vạch và số lần đo, rồi xem khi nào vạch hiện ra.
@@ -70,7 +70,7 @@ Làm sao thấy được ít hơn nữa? Công thức có hai cái tay nắm. Đ
 Bốn cách viết rằng không thấy một vạch. Vẽ phỏng.
 :::
 
-Chỉ cách cuối cùng cho người kế tiếp biết phải làm gì. Cô ấy có thể đến đúng vạch ấy, đo với ít nhiễu hơn và tìm thấy 0,05 đơn vị. Khi ấy cả hai báo cáo đều đúng. Với câu "nó không có ở đó", một trong hai báo cáo sẽ phải sai.
+Chỉ cách cuối cùng cho người kế tiếp biết phải làm gì. Người ấy có thể đến đúng vạch ấy, đo với ít nhiễu hơn và tìm thấy 0,05 đơn vị. Khi ấy cả hai báo cáo đều đúng. Với câu "nó không có ở đó", một trong hai báo cáo sẽ phải sai.
 
 Với lượng khí cũng vậy. "5,3" chưa đủ. Năm điểm đã biết nằm sát đường thẳng của chúng đến đâu? Diện tích của mẫu chưa biết đọc được chính xác đến đâu? Trong hình, các điểm lệch khỏi đường thẳng khoảng 0,003, tức là 0,06 đơn vị. Vì thế người ta viết 5,3 chứ không viết 5,2590. Làm sao rút ra một độ không đảm bảo đúng cách từ độ tản thì tập A1 có kể.
 

@@ -71,7 +71,7 @@ Look at the four films in @fig:lgt-check-taken. A film that shows a picture has 
 
 ## Colours that silver does not see {#sec:lgt-borrowed}
 
-The gap of 2.5 eV has another side. A grain takes blue, violet and ultraviolet light, and nothing else. The plates of the 19th century were blind for green, yellow and red. On such a plate a yellow flower looks as dark as its leaves.
+The gap of 2.5 eV has another side. A grain takes blue, violet and ultraviolet light, and nothing else. The first plates of the 19th century saw a little green, and yellow and red hardly at all. On such a plate a yellow flower looks as dark as its leaves.
 
 In 1873 Hermann Wilhelm Vogel found that a plate with a dye in it also saw the colour that the dye takes [@wikipediahwvogel2026]. How can a dye give its colour to a crystal?
 

@@ -10,10 +10,10 @@ A good chemist reads the paper of 1944 and says: "Your DNA is 99 percent pure. I
 A glass holds $\qty{1}{\micro g}$ of DNA. One percent of it is protein, with 30,000 g/mol. How many molecules of protein are this?
 
 The protein has a mass of $\qty{1e-8}{g}$. So
-$$ N = \frac{\qty{1e-8}{g}}{\qty{30000}{g/mol}} \times \qty{6.022e23}{mol^{-1}} = 2.0 \times 10^{11} . $$
+$$ N = \frac{\qty{1e-8}{g}}{\qty{30000}{g/mol}} \times \qty{6.022e23}{mol^{-1}} = \qty{2.0}{} \times 10^{11} . $$
 
 *Two hundred billion.* And how many molecules of DNA are in the glass? Say that a thread has 5000 pairs of 617 g/mol each. Then one microgram has
-$$ N = \frac{\qty{1e-6}{g}}{5000 \times \qty{617}{g/mol}} \times \qty{6.022e23}{mol^{-1}} = 2.0 \times 10^{11} . $$
+$$ N = \frac{\qty{1e-6}{g}}{5000 \times \qty{617}{g/mol}} \times \qty{6.022e23}{mol^{-1}} = \qty{2.0}{} \times 10^{11} . $$
 It is the same number. One percent by *mass* is here one to one by *number*, for a protein is light beside such a thread.
 :::
 
@@ -35,7 +35,7 @@ How does one find a rest of protein at all? An old way is to measure two element
 
 ::: example ex:tfp-nitrogen-and-phosphorus (Nitrogen for each phosphorus)
 Take DNA with 40 percent G and C. A pair of A and T has $5 + 2 = 7$ nitrogen atoms, and a pair of G and C has $5 + 3 = 8$. A pair has two phosphorus atoms. So for each phosphorus atom there are
-$$ \frac{0.6 \times 7 + 0.4 \times 8}{2} = 3.70 $$
+$$ \frac{\qty{0.6}{} \times 7 + \qty{0.4}{} \times 8}{2} = \qty{3.70}{} $$
 nitrogen atoms. In grams this is $3.70 \times 14.01/30.97 = 1.67$ to 1.
 
 *With protein in it.* Such DNA is 16.8 percent nitrogen and 10.0 percent phosphorus. Mix 95 parts of it with 5 parts of protein. The nitrogen is $0.95 \times 16.8 + 0.05 \times 16 = 16.8$ parts and the phosphorus $0.95 \times 10.03 = 9.53$ parts. The ratio is 1.76.

@@ -32,7 +32,7 @@ Was this a silly bet? Not with what was known. A protein has twenty kinds of uni
 Suppose that the order of the letters is free. Then a chain of ten units has $4^{10} = 1{,}048{,}576$ forms. With twenty kinds of units it has $20^{10} = 1.0 \times 10^{13}$. So protein wins by far, for the same length.
 
 But the length is free too. How long must a chain of DNA be to have as many forms as ten units of protein? We need $4^n = 20^{10}$, so
-$$ n = 10\,\frac{\ln 20}{\ln 4} = 21.6 . $$
+$$ n = 10\,\frac{\ln 20}{\ln 4} = \qty{21.6}{} . $$
 Twenty-two letters do it. Four letters are not too few. They need a chain that is about twice as long, and DNA is one of the longest chains that exist.
 :::
 

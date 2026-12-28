@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-13-problem-which-station from figs/P9/p9-13-cycle.py, function stations; fig:lgt-problem-station -->
-<metadata id="m3-figure">{"name": "p9-13-problem-which-station", "source": "figs/P9/p9-13-cycle.py", "function": "stations", "labels": ["fig:lgt-problem-station"], "sha256": "e027d1f6edce9c7b90943c64678b65e40bcb27f60920160a7c2486708e3a64b7", "kind": "energy-profile", "alt": "Four levels with letters and an axis in volts for one electron, in no order: P at 2.30, Q at 0, R at 1.40, S at 2.60."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-problem-which-station", "source": "figs/P9/p9-13-cycle.py", "function": "stations", "labels": ["fig:lgt-problem-station"], "sha256": "a9a85da105c93dd8063349800f82a429058e2f6c4f7eaabb0cac0bd8c2af10ae", "kind": "energy-profile", "alt": "Four levels with letters and an axis in volts for one electron, in no order: P at 2.30, Q at 0, R at 1.40, S at 2.60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -76,7 +76,7 @@ Các quãng đường của ánh sáng: 0,25; 0,05 và 10 cm. Câu hỏi của C
 
 ::: solution exr:ftr-every-second-wave
 1. *(a)* Số sóng lớn nhất bằng một nửa số lần đọc trong một xentimét: 7899, 3950 (đã làm tròn) và 15 798 cm⁻¹.
-2. *(b)* Cả ba, và cách thứ hai chỉ vừa đủ. Khi ấy phải chặn mọi ánh sáng ở trên 3950 cm⁻¹.
+2. *(b)* Cả ba, và cách thứ hai chỉ vừa đủ. Khi ấy phải chặn mọi ánh sáng có số sóng cao hơn 3950 cm⁻¹.
 3. *(c)* 15 798, 7899 và 31 596.
 4. *(d)* Các số đo thêm chỉ cho thấy một đoạn của thang mà ở đó hầu như không có dải nào đáng quan tâm. Chúng tốn chỗ và thời gian, và không làm các vạch mịn hơn.
 :::
@@ -113,7 +113,7 @@ Nó bắt đầu đi xuống. 1,5 cm cho chất khí và 0,2 mm cho chất lỏn
 1. *(a)* $\delta_\text{max} = 1/0{,}5 = 2$ cm. Gương đi 1 cm, và việc ấy mất 10 s.
 2. *(b)* Trong một giây $\delta$ tăng 0,2 cm: $0{,}2\times15\,798 = 3160$ số đo.
 3. *(c)* Mỗi lượt quét có $30/16 = 1{,}9$ s, nên $10\ \mathrm{mm}/1{,}9\ \mathrm s = 5{,}3$ mm/s. (Thời gian cho đường về được bỏ qua.)
-4. *(d)* $2\times0{,}533\ \mathrm{cm/s}\times4000\ \mathrm{cm^{-1}} = 4270$ Hz. 2000 Hz ứng với 1900 cm⁻¹. Mọi thứ ở trên đó yếu đi. Tỉ số khử được điều này, nhưng nhiễu ở đó lớn lên.
+4. *(d)* $2\times0{,}533\ \mathrm{cm/s}\times4000\ \mathrm{cm^{-1}} = 4270$ Hz. 2000 Hz ứng với 1900 cm⁻¹. Mọi màu có số sóng cao hơn thế đều yếu đi. Tỉ số khử được điều này, nhưng nhiễu ở đó lớn lên.
 :::
 
 ::: answer exr:ftr-the-ghost
@@ -124,7 +124,7 @@ Dùng được đến 2633 cm⁻¹. Bóng ma của 2950 đứng ở 2316 cm⁻¹
 1. *(a)* Trong một xentimét có $15\,798/3 = 5266$ số đo. Giới hạn là một nửa con số ấy, 2633 cm⁻¹.
 2. *(b)* $5266 - 2950 = 2316$ cm⁻¹.
 3. *(c)* Hãy dùng mọi số đo. Khi ấy dải nhảy về đúng chỗ của nó ở 2950, còn carbon dioxide thì sẽ ở yên. Ngoài ra, 2316 không phải là 2349, và bóng ma rộng như một dải của chất lỏng. Với carbon dioxide, bạn sẽ thấy hai cái bướu.
-4. *(d)* Một tấm lọc không cho gì ở trên 2633 cm⁻¹ đi qua. Sau đó, khi các số đo đã mất rồi, không tấm lọc nào giúp được nữa.
+4. *(d)* Một tấm lọc không cho ánh sáng có số sóng cao hơn 2633 cm⁻¹ đi qua. Sau đó, khi các số đo đã mất rồi, không tấm lọc nào giúp được nữa.
 :::
 
 ::: answer exr:ftr-weaker-lamp
@@ -209,14 +209,14 @@ Trong trường hợp (b), hãy đếm *mọi* photon rơi vào đầu dò, khô
 :::
 
 ::: answer exr:ftr-when-all-at-once-wins
-Cái lợi là $\sqrt m$ nếu nhiễu là của đầu dò, và là một nếu nhiễu là của ánh sáng. Với 3600 mảnh, nó là 60.
+Cái lợi là $\sqrt m$ nếu nhiễu là của đầu dò, và bằng 1 nếu nhiễu là của ánh sáng. Với 3600 mảnh, nó là 60.
 :::
 
 ::: solution exr:ftr-when-all-at-once-wins
 1. *(a)* Khe: tín hiệu là $R/m$ và nhiễu là $e\sqrt{T/m}$, nên tỉ số là $R/(e\sqrt{T}\sqrt{m})$. Gương: tín hiệu là $R$ và nhiễu là $e\sqrt T$, nên tỉ số là $R/(e\sqrt T)$. Tấm gương được lợi thừa số $\sqrt m$.
 2. *(b)* Khe: tín hiệu là $R/m$ và nhiễu là $\sqrt{R/m}$, nên tỉ số là $\sqrt{R/m}$. Gương: tín hiệu là $R$, nhưng đầu dò đếm $mR$ photon và có nhiễu $\sqrt{mR}$. Tỉ số lại là $\sqrt{R/m}$. Không được lợi gì.
 3. *(c)* $m$ = 3600, và cái lợi là 60.
-4. *(d)* Cái máy dùng khe. Với gương, nhiễu của một vạch sáng duy nhất nằm trên mọi màu và che các vạch mờ. Một cái khe giữ vạch sáng ở ngoài trong khi bạn nhìn một vạch mờ.
+4. *(d)* Cái máy dùng khe. Với gương, nhiễu của một vạch sáng duy nhất phủ lên mọi màu và che các vạch mờ. Một cái khe giữ vạch sáng ở ngoài trong khi bạn nhìn một vạch mờ.
 :::
 
 ::: hint exr:ftr-askew-mirror

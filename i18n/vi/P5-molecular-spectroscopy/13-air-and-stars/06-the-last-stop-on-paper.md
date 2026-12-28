@@ -22,7 +22,7 @@ Bạn cần một con xúc xắc, hai tờ giấy, một cây thước và hai c
 Tờ phiếu. Mỗi dải ngang chứa một phần mười không khí, và con số trên đó là nhiệt độ của nó trong một ngày trung bình [@noaa1976]. Trong tự nhiên, càng lên cao các dải càng dày, vì ở đó không khí loãng hơn.
 :::
 
-1. **Tờ phiếu.** Vẽ mười dải ngang, dải này trên dải kia, và mặt đất ở dưới cùng. Ghi lên đó các nhiệt độ của @fig:sky-lab-sheet.
+1. **Tờ phiếu.** Vẽ mười dải ngang, dải này ở phía trên dải kia, và mặt đất ở dưới cùng. Ghi lên đó các nhiệt độ của @fig:sky-lab-sheet.
 2. **Luật chơi.** Một màu bị bắt *kém* chỉ bị chặn lại trong một dải khi ra mặt 6. Một màu bị bắt *giỏi* thì bị chặn lại khi ra 1, 2, 3, 4 hoặc 5.
 3. **Từ trên xuống.** Chúng ta hỏi trạm cuối. Vậy hãy đi ngược lối đi của ánh sáng, từ vũ trụ xuống. Bắt đầu ở dải trên cùng và gieo. Nếu xúc xắc chặn ánh sáng, trạm cuối của nó là dải này. Nếu không, xuống một dải và gieo lại. Nếu không dải nào chặn, ánh sáng đến từ mặt đất.
 4. **Hai mươi ánh sáng, bị bắt kém.** Mỗi trạm cuối thì ghi một dấu vào dải của nó.
