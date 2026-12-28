@@ -69,7 +69,7 @@ title: Solutions
 :::
 
 ::: solution exr:min-which-walk
-*(a)* {{WHICHWALK}}
+*(a)* Walk 1 looks along the line. It goes until the ground rises again, then it turns, and so it runs to and fro across the valley. Walk 2 learns. It has the fewest points, it takes long steps, and after the first few it follows the valley. Walk 3 has the fixed factor. Its points lie closer and closer together, because a flat place gives a short step.
 
 *(b)* The one that learns. Its table of curvatures is right to one percent at the end. The other two know nothing but their last slope.
 
@@ -133,7 +133,7 @@ title: Solutions
 :::
 
 ::: solution exr:min-does-not-settle
-*(a)* {{FAILMARKS}}
+*(a)* Both marks for the slope are fulfilled, the mean one (1.2 against 3.0) and the largest one (3.8 against 4.5). The change of the energy is not (7.4 against 1.0). The two marks for the step are not fulfilled either: 0.9 pm against 0.12 pm, and 3.1 pm against 0.18 pm.
 
 *(b)* It swings between two groups of places and does not come nearer. In @fig:min-to-and-fro a walk with a large factor goes to and fro in the same way.
 

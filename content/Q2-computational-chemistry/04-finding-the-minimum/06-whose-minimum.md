@@ -25,7 +25,7 @@ Five starts on the test surface and their ends, for the walk that learns. On a s
 
 *As shares.* That is 50, 31 and 19 percent. If you throw a dart at the map, you find the lowest valley every second time.
 
-*Look at the borders* (@fig:min-basins). They run along the ridges, but not neatly. At some places a colour lies like an island in another one. There the first step was long and jumped over a pass. With the fixed factor you get another map, and with another program a third one. The valleys are the same in all of them.
+*Look at the borders* (@fig:min-basins). They run roughly along the ridges, but they belong to the walk too. The place (0.50, 0.50) lies near a border. The walk that learns goes from there to the right valley, and the walk with the fixed factor ends in the middle one. A long first step can cross a ridge. So another rule or another program gives a map with other borders. The valleys are the same in all of them.
 :::
 
 ::: figure fig:min-basins {fig=q2-04-basins-as-colours width=1}

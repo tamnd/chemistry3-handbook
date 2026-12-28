@@ -1,0 +1,49 @@
+# Q2, chapter 4. The walk of a water molecule from an angle of 179 degrees, HF/cc-pVDZ. Angle, two lengths in pm, energy above the end in kJ/mol and
+# largest slope in hartree/bohr of each of the 13 calculations come from data/Q2/walks/extract (steps.csv and places.csv). The still picture is
+# figs/Q2/q2-04-push-it-off-the-ridge.py.
+inputs:
+  - key: call
+    label: {en: "Number of the calculation", vi: "Phép tính thứ"}
+    min: 1
+    max: 13
+    step: 1
+    start: 1
+readout:
+  - key: angle
+    label: {en: "Angle", vi: "Góc"}
+    unit: "°"
+    digits: 1
+  - key: height
+    label: {en: "Energy above the end", vi: "Năng lượng so với điểm cuối"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: slope
+    label: {en: "Largest slope", vi: "Độ dốc lớn nhất"}
+    unit: "Eh/bohr"
+    digits: 4
+say:
+  ridge:
+    en: "The molecule is still near the ridge. The bend is small and grows from step to step."
+    vi: "Phân tử vẫn ở gần sống núi. Độ gập còn nhỏ và lớn dần qua từng bước."
+  falls:
+    en: "Now it goes down. Each step bends the molecule about twice as far as before."
+    vi: "Bây giờ nó đi xuống. Mỗi bước gập phân tử xa khoảng gấp đôi trước đó."
+  over:
+    en: "The step was too long. The angle is too small, and the program has to come back."
+    vi: "Bước đi quá dài. Góc bị nhỏ quá, và chương trình phải quay lại."
+  end:
+    en: "The molecule is near the lowest place, and the steps are small."
+    vi: "Phân tử ở gần chỗ thấp nhất, và các bước đi nhỏ."
+checks:
+  - in: {call: 1}
+    out: {angle: 179.0, height: 150.2, slope: 0.0306, say: ridge}
+  - in: {call: 4}
+    out: {angle: 171.95, height: 142.19, slope: 0.02546, say: ridge}
+  - in: {call: 7}
+    out: {angle: 123.09, height: 21.75, slope: 0.05506, say: falls}
+  - in: {call: 8}
+    out: {angle: 63.8, height: 142.62, slope: 0.09694, say: over}
+  - in: {call: 9}
+    out: {angle: 93.52, height: 9.39, slope: 0.02408, say: over}
+  - in: {call: 13}
+    out: {angle: 104.61, height: 0.0, slope: 0.00002, say: end}

@@ -108,6 +108,18 @@ def angle(xyz):
     return math.degrees(math.acos(max(-1, min(1, a @ b / np.linalg.norm(a) / np.linalg.norm(b)))))
 
 
+def middle(c, mol, turn, tilt, scale, at, xyz=None, **kw):
+    """A molecule with the middle of its drawing at `at`. It gives the places of the atoms on the page."""
+    from chb.figlib.models import EYE, mo, view
+    xyz = np.array(mo.solid(mol)[1] if xyz is None else xyz, float)
+    xyz = xyz - (xyz.max(axis=0) + xyz.min(axis=0)) / 2
+    q = view(xyz, turn, tilt)
+    q = q[:, :2] * (EYE / (EYE - q[:, 2]))[:, None]
+    at = np.asarray(at, float) - scale * (q.max(axis=0) + q.min(axis=0)) / 2
+    molecule(c, mol, turn=turn, tilt=tilt, scale=scale, at=at, xyz=xyz, **kw)
+    return [at + scale * p for p in q]
+
+
 def ball(c, p, symbol, r=0.3):
     from chb.figlib import elements
     c.fixed = 1.0
@@ -153,4 +165,4 @@ def table(c, x0, y1, widths, body, h=0.5, head=True, colors=None, lines_at=None,
 
 __all__ = ["AMMONIA", "BACK", "BAD", "BOHR", "Camera", "FILL", "FORCE", "FULL", "GOOD", "HF", "HYBRID", "INK", "KJ", "LEFT", "MAIN", "MARK", "MB", "MEASURED",
            "MIDDLE", "RIGHT", "SLOPE", "STRUT", "WATER", "WAVE", "angle", "ball", "bar", "box", "by_others", "card", "computed", "figure", "frame", "height",
-           "inside", "land", "lines", "math", "measured", "molecule", "np", "num", "page", "pl", "rows", "structure", "table", "tint", "track", "walk", "water"]
+           "inside", "land", "lines", "math", "measured", "middle", "molecule", "np", "num", "page", "pl", "rows", "structure", "table", "tint", "track", "walk", "water"]

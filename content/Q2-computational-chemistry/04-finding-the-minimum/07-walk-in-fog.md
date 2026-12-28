@@ -33,7 +33,7 @@ You need two pencils and squared paper. Nothing in this activity can hurt you.
 :::
 
 ::: figure fig:min-lab-sheet {fig=q2-04-lab-map-to-walk-on width=1}
-The sheet of the land. Each field has its height, and the arrow points downhill. The walker must not look at it.
+The sheet of the land. Each field has its height, and the arrow points to the neighbour that lies downhill. The numbers are small, so enlarge the sheet on a screen or on a copy. The walker must not look at it.
 :::
 
 ## Compare
