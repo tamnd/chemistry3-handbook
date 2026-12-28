@@ -32,7 +32,7 @@ chbFigure("crust-in-eight-elements", (function () {
       });
       name = v.body === 1 ? (vi ? "Vỏ Trái Đất" : "The crust") : (vi ? "Chondrite CI" : "The CI chondrite");
       out += text("lab", 450, 24, name + (v.count === 1 ? (vi ? ", % khối lượng" : ", percent by mass") : (vi ? ", % số nguyên tử" : ", percent of the atoms")), "end");
-      return out + text("axis", 450, 42, v.count === 1 ? (vi ? "nét đứt: đếm theo nguyên tử" : "dashed: counted by atoms") : (vi ? "nét đứt: đếm theo khối lượng" : "dashed: counted by mass"), "end");
+      return out + text("lab", 450, 42, v.count === 1 ? (vi ? "nét đứt: đếm theo nguyên tử" : "dashed: counted by atoms") : (vi ? "nét đứt: đếm theo khối lượng" : "dashed: counted by mass"), "end");
     }
   };
 })());

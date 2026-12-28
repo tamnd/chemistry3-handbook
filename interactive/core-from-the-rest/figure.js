@@ -25,13 +25,13 @@ chbFigure("core-from-the-rest", (function () {
       out += text("lab", 61, foot - 200 + 24, vi ? "lớp phủ" : "mantle") + text("lab", 61, foot - core / 2 + 4, vi ? "lõi" : "core");
       out += line(98, foot - core, 196, foot - core, ink(IRON), true) + box(118, foot - fill, 60, fill, hex, 0.62);
       out += text("lab", 148, foot - Math.max(fill, core) - 24, vi ? "sắt còn lại" : "iron left") + text("lab", 148, foot - Math.max(fill, core) - 8, vi ? "cho lõi" : "for the core");
-      out += text("axis", 61, 250, vi ? "100 kg Trái Đất" : "100 kg of Earth");
+      out += text("lab", 61, 250, vi ? "100 kg Trái Đất" : "100 kg of Earth");
       for (s = 20; s <= 50; s += 10) out += line(px(s), py(40), px(s), py(140), "var(--rule, #9aa3af)") + text("num", px(s), 238, s);
       for (p = 40; p <= 140; p += 20) out += line(px(20), py(p), px(50), py(p), "var(--rule, #9aa3af)") + text("num", px(20) - 5, py(p) + 4, p, "end");
       out += line(px(20), py(100), px(50), py(100), ink(BAD), true) + text("lab", px(50), py(100) - 8, vi ? "không thể" : "impossible", "end");
       for (s = 20; s <= 50; s += 0.5) d += (s > 20 ? "L" : "M") + t.f2(px(s)) + " " + t.f2(py(iron(s)));
       out += '<path d="' + d + '" style="fill:none;stroke:' + ink(IRON) + ';stroke-width:2.2"/>';
-      out += text("axis", px(20) - 26, 24, vi ? "% sắt trong lõi" : "% iron in the core", "start") + text("axis", px(35), 258, vi ? "% khối lượng trong lõi" : "% of the mass in the core");
+      out += text("lab", px(20) - 26, 24, vi ? "% sắt trong lõi" : "% iron in the core", "start") + text("lab", px(35), 258, vi ? "% khối lượng trong lõi" : "% of the mass in the core");
       return out + '<rect x="' + (px(v.share) - 5).toFixed(1) + '" y="' + (py(m.iron) - 5).toFixed(1) + '" width="10" height="10" style="fill:' + ink(hex) + '"/>';
     }
   };
