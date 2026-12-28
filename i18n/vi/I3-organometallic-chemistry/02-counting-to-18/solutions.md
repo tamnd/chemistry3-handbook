@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/I3-organometallic-chemistry/02-counting-to-18/solutions.md
-source_hash: 8e5ebc06
+source_hash: 7ae7466a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ reviewed_by: ""
 
 Năm phức không có 18. Hai phức rhodium là hình vuông có tám electron d. Phức tungsten bị chật chỗ. Zirconium chỉ có bốn electron, và nó đã tiêu hết cả bốn. Cobaltocene thừa một electron, và electron này ở trong một mức có dấu sao.
 
-Hai người học chỉ so được với nhau ở tổng. Mọi cột khác đều khác nhau, hễ có một X. Thế là đúng chứ không phải lỗi.
+Hai người học chỉ so được với nhau ở tổng. Hễ có một X thì mọi cột khác đều khác nhau. Thế là đúng chứ không phải lỗi.
 :::
 
 ::: answer exr:ctn-oxidation-numbers
@@ -133,7 +133,7 @@ Các mảnh trung hoà 2, 3 và 5 thiếu một. Mỗi mảnh có thể dùng ch
 2. $e = 36 + 24 = 60$, $b = (72 - 60)/2 = 6$. Một hình tứ diện.
 3. $e = 40 + 32 = 72$, $b = (90 - 72)/2 = 9$.
 4. Hình chóp đáy vuông có $4 + 4 = 8$ cạnh. Hai hình tứ diện chung một mặt có $6 + 6 - 3 = 9$. Phép tính chọn hình thứ hai. Cho cuốn sách này, chúng tôi chưa mở tinh thể nào của phân tử ấy, nên hãy coi đây là một dự đoán mà bạn kiểm tra được.
-5. Mỗi nguyên tử hydrogen mang đến một, dù nó nằm ở đâu, và điện tích lấy đi $q$. Với $g$ là số nhóm của kim loại và $c$ carbon monoxide, $e = ng + 2c + h - q$. Vậy $b = (18n - ng - 2c - h + q)/2$. Nếu $b$ ra một số lẻ nửa thì phân tử có một electron độc thân, hoặc công thức sai.
+5. Mỗi nguyên tử hydrogen mang đến một, dù nó nằm ở đâu, và điện tích lấy đi $q$. Với $g$ là số nhóm của kim loại và $c$ carbon monoxide, $e = ng + 2c + h - q$. Vậy $b = (18n - ng - 2c - h + q)/2$. Nếu $b$ lẻ một nửa, như 2,5, thì phân tử có một electron độc thân, hoặc công thức sai.
 
 ::: figure fig:ctn-answer-cluster {fig=i3-02-answer-cluster width=1}
 Dùng cho @exr:ctn-three-clusters, câu hỏi 4. Hai cách ghép năm nguyên tử lại với nhau.

@@ -50,7 +50,7 @@ Trang này đáng được đánh dấu trong sách. Chương nào bạn cũng c
 Một phức có điện tích 1+ đã mất một electron, nên bạn trừ 1. Với điện tích 2−, nó có nhiều hơn các mảnh của nó hai electron, và trừ đi −2 nghĩa là cộng 2.
 
 ::: figure fig:ctn-four-lines {fig=i3-02-count-in-four-lines width=1}
-$\ce{CpMn(CO)3}$ được đếm từng dòng. Hình vẽ được dựng từ một tinh thể [@cod1516366]. Năm nguyên tử carbon của vòng cách manganese từ 214 đến 215 pm, gần như bằng nhau cả, nên vòng giữ bằng cả năm.
+$\ce{CpMn(CO)3}$ được đếm từng dòng. Hình vẽ được dựng từ một tinh thể [@cod1516366]. Năm nguyên tử carbon của vòng cách manganese từ 214 đến 215 pm, gần như bằng nhau cả, nên vòng giữ kim loại bằng cả năm nguyên tử.
 :::
 
 @fig:ctn-four-lines cho một phép đếm đầy đủ. Hãy viết nó thành bốn dòng, luôn theo cùng một thứ tự: kim loại, láng giềng, liên kết với kim loại khác, điện tích. Viết như thế lâu hơn mười giây so với tính nhẩm, và nhờ nó mà hôm sau bạn tìm ra lỗi của mình.

@@ -110,7 +110,7 @@ Dùng cho @exr:ctn-another-list. Mười bốn ion có sáu phân tử nước: 
 :::
 
 ::: exercise exr:ctn-how-many-fit {level=2 kind=estimation}
-Quanh một kim loại có chỗ cho bao nhiêu carbon monoxide? Hai nguyên tử carbon của hai phân tử khác nhau không đến gần nhau hơn chừng 250 pm bao nhiêu. Ta hãy lấy số này làm ranh giới. Cách tốt nhất để rải các điểm trên một mặt cầu cho những góc nhỏ nhất giữa các láng giềng như sau: với bốn điểm 109,5°, sáu điểm 90°, bảy điểm 77,9°, tám điểm 74,9°, chín điểm 70,5°.
+Quanh một kim loại có chỗ cho bao nhiêu carbon monoxide? Hai nguyên tử carbon của hai phân tử khác nhau khó đến gần nhau hơn chừng 250 pm. Ta hãy lấy số này làm ranh giới. Cách tốt nhất để rải các điểm trên một mặt cầu cho những góc nhỏ nhất giữa các láng giềng như sau: với bốn điểm 109,5°, sáu điểm 90°, bảy điểm 77,9°, tám điểm 74,9°, chín điểm 70,5°.
 
 1. Ở khoảng cách $r$ tính từ kim loại và với góc $\alpha$ giữa chúng, hai nguyên tử carbon cách nhau $2r\sin(\alpha/2)$. Hãy dẫn ra điều này với một hình phác.
 2. Từ chromium đến carbon là 191 pm. Hãy tính khoảng cách cho sáu, bảy và tám. Bao nhiêu thì vừa?
@@ -125,7 +125,7 @@ Quanh một kim loại có chỗ cho bao nhiêu carbon monoxide? Hai nguyên t�
 1. Tờ nào đúng, và mỗi người viết đã dùng cách nào?
 2. Một tờ có hai lỗi triệt tiêu nhau. Hãy tìm chúng.
 3. Vì sao một tổng đúng không chứng minh được rằng phép đếm đúng?
-4. Hãy viết cho chính mình một quy tắc, trong một câu, mà nhờ nó đã bắt được lỗi này.
+4. Hãy viết cho chính mình một quy tắc, trong một câu, mà ai làm theo thì đã bắt được lỗi này.
 :::
 
 ::: figure fig:ctn-problem-counts {fig=i3-02-problem-three-counts width=1}
@@ -147,7 +147,7 @@ Các mảnh $\ce{Mn(CO)5}$, $\ce{Co(CO)4}$, $\ce{CpFe(CO)2}$ và $\ce{CpMo(CO)3}
 **Hai công thức đã sai.** Suốt nhiều năm, hai chất rắn mang các công thức $\ce{Rh4(CO)11}$ và $\ce{Os2(CO)9}$. Tinh thể cho thấy chúng là $\ce{Rh6(CO)16}$ và $\ce{Os3(CO)12}$ [@coreydahlbeck1963; @coreydahl1961]. Khối lượng mol theo g/mol: Rh 102,91; Os 190,23; C 12,011; O 15,999.
 
 1. Hãy tính phần khối lượng của kim loại cho cả bốn công thức.
-2. Một phép phân tích kim loại chắc chắn đến 0,4 điểm phần trăm. Nó phân biệt được hai công thức rhodium không? Còn hai công thức osmium?
+2. Một phép phân tích kim loại có sai số 0,4 điểm phần trăm. Nó phân biệt được hai công thức rhodium không? Còn hai công thức osmium?
 3. Hãy tính cả phần của carbon. Nếu phép đo carbon có cùng sai số ấy thì nó phân biệt được cặp nào?
 4. Hãy dùng phép tính với 18 cho hai công thức *sai*. Nó có cảnh báo bạn không?
 5. Phép đo nào tìm ra công thức đúng, và vì sao nó làm được?

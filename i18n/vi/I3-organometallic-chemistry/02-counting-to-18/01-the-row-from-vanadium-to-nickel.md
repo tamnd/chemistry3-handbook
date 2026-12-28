@@ -54,7 +54,7 @@ Số electron lẻ có một hệ quả đo được. Những electron cùng ở
 Bên trái là manganese với năm láng giềng, và ở chỗ thứ sáu còn khoảng trống cho một bạn ghép. Ở giữa là vanadium với sáu láng giềng: một kim loại thứ hai sẽ phải là láng giềng thứ bảy. Bên phải là ion có thêm một electron, nó có 18.
 :::
 
-Vì sao nó không ghép đôi? Câu trả lời thường gặp là vì chỗ [@wikipediaeighteenelectronrule2026]. Manganese có năm láng giềng, và ở chỗ thứ sáu của hình bát diện nó còn chỗ cho một manganese khác. Vanadium đã dùng hết cả sáu chỗ. Bạn ghép sẽ phải chen vào giữa chúng làm láng giềng thứ bảy, lại còn mang theo sáu láng giềng của riêng mình.
+Vì sao nó không ghép đôi? Câu trả lời thường gặp là vì thiếu chỗ [@wikipediaeighteenelectronrule2026]. Manganese có năm láng giềng, và ở chỗ thứ sáu của hình bát diện nó còn chỗ cho một manganese khác. Vanadium đã dùng hết cả sáu chỗ. Bạn ghép sẽ phải chen vào giữa chúng làm láng giềng thứ bảy, lại còn mang theo sáu láng giềng của riêng mình.
 
 Nhưng còn một cách khác để đi từ 17 đến 18, và cách này không cần chút chỗ nào: thêm một electron. Ion $\ce{[V(CO)6]^-}$ có $5 + 12 + 1 = 18$. Bạn sẽ gặp nó ở Chương 3, nơi carbon monoxide của nó được đo.
 
