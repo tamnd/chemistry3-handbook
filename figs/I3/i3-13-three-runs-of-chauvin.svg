@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-13-three-runs-of-chauvin from figs/I3/i3-13-tables.py, function runs; fig:mts-runs -->
-<metadata id="m3-figure">{"name": "i3-13-three-runs-of-chauvin", "source": "figs/I3/i3-13-tables.py", "function": "runs", "labels": ["fig:mts-runs"], "sha256": "b7cf19f96ad10d6ac153bbcce63ae30a63d0eb2204034d176b469649dc1646de", "kind": "drawing", "alt": "A table of three runs. 7 minutes, tin: chains without a ring with 4, 5 and 6 carbon atoms 9.3, 58 and 8.8, chains with one ring and 9, 10 and 11 carbon atoms 4.5, 9.5 and 4.3. 14 minutes, tin: 18.7, 31.3, 17.7 and 8.1, 18.1, 8.2. 24 hours, aluminium: only the sum of the three chains, 159, and 16.8, 36.8, 16.8."}</metadata>
+<metadata id="m3-figure">{"name": "i3-13-three-runs-of-chauvin", "source": "figs/I3/i3-13-tables.py", "function": "runs", "labels": ["fig:mts-runs"], "sha256": "507734b204c3f4e149da01576973acbe253da9ebcec62fc5900762bc9bf696ce", "kind": "drawing", "alt": "A table of three runs. 7 minutes, tin: chains without a ring with 4, 5 and 6 carbon atoms 9.3, 58 and 8.8, chains with one ring and 9, 10 and 11 carbon atoms 4.5, 9.5 and 4.3. 14 minutes, tin: 18.7, 31.3, 17.7 and 8.1, 18.1, 8.2. 24 hours, aluminium: only the sum of the three chains, 159, and 16.8, 36.8, 16.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-13-two-families-compared from figs/I3/i3-13-tables.py, function families; fig:mts-families -->
-<metadata id="m3-figure">{"name": "i3-13-two-families-compared", "source": "figs/I3/i3-13-tables.py", "function": "families", "labels": ["fig:mts-families"], "sha256": "b7cf19f96ad10d6ac153bbcce63ae30a63d0eb2204034d176b469649dc1646de", "kind": "drawing", "alt": "A table with two columns. Molybdenum: four neighbours and 14 electrons in the bottle, the first step is that the alkene sits down, it stands a gas that does nothing, and air, water and alcohols stop it. Ruthenium: five neighbours and 16 electrons, the first step is that a phosphine leaves, it stands air, water and alcohols, and free phosphine stops it. Both work with four neighbours and 14 electrons."}</metadata>
+<metadata id="m3-figure">{"name": "i3-13-two-families-compared", "source": "figs/I3/i3-13-tables.py", "function": "families", "labels": ["fig:mts-families"], "sha256": "507734b204c3f4e149da01576973acbe253da9ebcec62fc5900762bc9bf696ce", "kind": "drawing", "alt": "A table with two columns. Molybdenum: four neighbours and 14 electrons in the bottle, the first step is that the alkene sits down, it stands a gas that does nothing, and air, water and alcohols stop it. Ruthenium: five neighbours and 16 electrons, the first step is that a phosphine leaves, it stands air, water and alcohols, and free phosphine stops it. Both work with four neighbours and 14 electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure i3-13-nobel-2005-and-2010 from figs/I3/i3-13-tables.py, function nobel; fig:mts-nobel -->
-<metadata id="m3-figure">{"name": "i3-13-nobel-2005-and-2010", "source": "figs/I3/i3-13-tables.py", "function": "nobel", "labels": ["fig:mts-nobel"], "sha256": "b7cf19f96ad10d6ac153bbcce63ae30a63d0eb2204034d176b469649dc1646de", "kind": "story", "alt": "A line of years from 1955 to 2012. Above it the exchange of halves: Eleuterio 1957, Banks and Bailey 1964, Chauvin 1971, Schrock 1980 with tantalum and 1990 with molybdenum and tungsten, Grubbs 1992 with ruthenium, prize 2005. Below it the couplings: Heck 1968, Kumada and Tamao 1972, Murahashi 1975, Negishi 1977, Stille 1978, Suzuki 1979, prize 2010."}</metadata>
+<metadata id="m3-figure">{"name": "i3-13-nobel-2005-and-2010", "source": "figs/I3/i3-13-tables.py", "function": "nobel", "labels": ["fig:mts-nobel"], "sha256": "507734b204c3f4e149da01576973acbe253da9ebcec62fc5900762bc9bf696ce", "kind": "story", "alt": "A line of years from 1955 to 2012. Above it the exchange of halves: Eleuterio 1957, Banks and Bailey 1964, Chauvin 1971, Schrock 1980 with tantalum and 1990 with molybdenum and tungsten, Grubbs 1992 with ruthenium, prize 2005. Below it the couplings: Heck 1968, Kumada and Tamao 1972, Murahashi 1975, Negishi 1977, Stille 1978, Suzuki 1979, prize 2010."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -277,21 +277,21 @@
 <use xlink:href="#glyph-0-3" x="287.556" y="110.4"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-7" x="9.786" y="73.439"/>
-<use xlink:href="#glyph-0-8" x="14.768" y="73.439"/>
-<use xlink:href="#glyph-0-9" x="17.13" y="73.439"/>
-<use xlink:href="#glyph-0-10" x="21.128" y="73.439"/>
-<use xlink:href="#glyph-0-11" x="25.878" y="73.439"/>
-<use xlink:href="#glyph-0-9" x="28.705" y="73.439"/>
-<use xlink:href="#glyph-0-12" x="32.703" y="73.439"/>
-<use xlink:href="#glyph-0-13" x="36.031" y="73.439"/>
-<use xlink:href="#glyph-0-14" x="38.455" y="73.439"/>
+<use xlink:href="#glyph-0-7" x="9.277" y="73.439"/>
+<use xlink:href="#glyph-0-8" x="14.259" y="73.439"/>
+<use xlink:href="#glyph-0-9" x="16.621" y="73.439"/>
+<use xlink:href="#glyph-0-10" x="20.619" y="73.439"/>
+<use xlink:href="#glyph-0-11" x="25.369" y="73.439"/>
+<use xlink:href="#glyph-0-9" x="28.196" y="73.439"/>
+<use xlink:href="#glyph-0-12" x="32.194" y="73.439"/>
+<use xlink:href="#glyph-0-13" x="35.522" y="73.439"/>
+<use xlink:href="#glyph-0-14" x="37.946" y="73.439"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="45.2" y="73.439"/>
-<use xlink:href="#glyph-0-1" x="49.359" y="73.439"/>
-<use xlink:href="#glyph-0-15" x="53.518" y="73.439"/>
-<use xlink:href="#glyph-0-4" x="57.678" y="73.439"/>
+<use xlink:href="#glyph-0-0" x="44.69" y="73.439"/>
+<use xlink:href="#glyph-0-1" x="48.85" y="73.439"/>
+<use xlink:href="#glyph-0-15" x="53.009" y="73.439"/>
+<use xlink:href="#glyph-0-4" x="57.169" y="73.439"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-16" x="68.155" y="53.049"/>
@@ -333,30 +333,30 @@
 <use xlink:href="#glyph-0-0" x="155.757" y="73.439"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-27" x="163.598" y="53.049"/>
-<use xlink:href="#glyph-0-28" x="167.936" y="53.049"/>
-<use xlink:href="#glyph-0-25" x="171.765" y="53.049"/>
-<use xlink:href="#glyph-0-12" x="176.577" y="53.049"/>
+<use xlink:href="#glyph-0-27" x="153.361" y="53.049"/>
+<use xlink:href="#glyph-0-28" x="157.699" y="53.049"/>
+<use xlink:href="#glyph-0-25" x="161.528" y="53.049"/>
+<use xlink:href="#glyph-0-12" x="166.34" y="53.049"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-14" x="179.842" y="53.049"/>
+<use xlink:href="#glyph-0-14" x="169.605" y="53.049"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-28" x="184.404" y="53.049"/>
-<use xlink:href="#glyph-0-19" x="188.233" y="53.049"/>
-<use xlink:href="#glyph-0-29" x="192.813" y="53.049"/>
+<use xlink:href="#glyph-0-28" x="174.167" y="53.049"/>
+<use xlink:href="#glyph-0-19" x="177.996" y="53.049"/>
+<use xlink:href="#glyph-0-29" x="182.575" y="53.049"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-30" x="197.902" y="53.049"/>
+<use xlink:href="#glyph-0-30" x="187.665" y="53.049"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-17" x="202.813" y="53.049"/>
+<use xlink:href="#glyph-0-17" x="192.576" y="53.049"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="209.128" y="53.049"/>
-<use xlink:href="#glyph-0-1" x="213.288" y="53.049"/>
-<use xlink:href="#glyph-0-5" x="217.447" y="53.049"/>
-<use xlink:href="#glyph-0-3" x="221.607" y="53.049"/>
+<use xlink:href="#glyph-0-0" x="198.891" y="53.049"/>
+<use xlink:href="#glyph-0-1" x="203.051" y="53.049"/>
+<use xlink:href="#glyph-0-5" x="207.21" y="53.049"/>
+<use xlink:href="#glyph-0-3" x="211.37" y="53.049"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-27" x="223.239" y="32.66"/>

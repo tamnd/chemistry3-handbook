@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-13-check-molybdenum-or-ruthenium from figs/I3/i3-13-tables.py, function check; fig:mts-check-family -->
-<metadata id="m3-figure">{"name": "i3-13-check-molybdenum-or-ruthenium", "source": "figs/I3/i3-13-tables.py", "function": "check", "labels": ["fig:mts-check-family"], "sha256": "b7cf19f96ad10d6ac153bbcce63ae30a63d0eb2204034d176b469649dc1646de", "kind": "drawing", "alt": "Four observations with two empty columns, molybdenum and ruthenium: goes on after a short time in air; slower with free phosphine; faster when two O-R pull more; four neighbours and 14 electrons in the bottle."}</metadata>
+<metadata id="m3-figure">{"name": "i3-13-check-molybdenum-or-ruthenium", "source": "figs/I3/i3-13-tables.py", "function": "check", "labels": ["fig:mts-check-family"], "sha256": "507734b204c3f4e149da01576973acbe253da9ebcec62fc5900762bc9bf696ce", "kind": "drawing", "alt": "Four observations with two empty columns, molybdenum and ruthenium: goes on after a short time in air; slower with free phosphine; faster when two O-R pull more; four neighbours and 14 electrons in the bottle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
