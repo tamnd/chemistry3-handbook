@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-three-shapes from figs/T6/t6-06-three-shapes.py, function views; fig:rwy-three-shapes -->
-<metadata id="m3-figure">{"name": "t6-06-three-shapes", "source": "figs/T6/t6-06-three-shapes.py", "function": "views", "labels": ["fig:rwy-three-shapes"], "sha256": "b5b7c7e738a9552b18d4c6f992aab52cb66fc14155760a51bd87e8c6456a9b9a", "kind": "drawing", "alt": "Three grey bodies with the same half-width b, marked by an arrow from the middle to the nearest side. A wide flat slab has the limit 0.88, a long cylinder 2.00 and a sphere 3.32. Blue wavy arrows show where heat leaves: the slab above and below, the cylinder all around its side, the sphere in all directions."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-three-shapes", "source": "figs/T6/t6-06-three-shapes.py", "function": "views", "labels": ["fig:rwy-three-shapes"], "sha256": "68debbf212e6b444b45a95617db0c44fea06337719c8f06d135eedc1e542f43f", "kind": "drawing", "alt": "Three grey bodies with the same half-width b, marked by an arrow from the middle to the nearest side. A wide flat slab has the limit 0.88, a long cylinder 2.00 and a sphere 3.32. Blue wavy arrows show where heat leaves: the slab above and below, the cylinder all around its side, the sphere in all directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

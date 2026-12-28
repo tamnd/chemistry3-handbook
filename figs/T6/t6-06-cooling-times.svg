@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-cooling-times from figs/T6/t6-06-cooling-times.py, function views; fig:rwy-cooling-times -->
-<metadata id="m3-figure">{"name": "t6-06-cooling-times", "source": "figs/T6/t6-06-cooling-times.py", "function": "views", "labels": ["fig:rwy-cooling-times"], "sha256": "e2355b2cf1fd269feb51fb02bca472a6c499b763670b8f87142d61fed84daf31", "kind": "graph", "alt": "A graph of the share of warmth that is left against the time from 0 to 48 hours. The curve of a cube of 7 centimetres falls to almost nothing in 5 hours. The curve of a cube of 55 centimetres is at one half after 7 hours and near zero after 40. The curve of a cube of 3 metres is still at 44 percent after 48 hours."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-cooling-times", "source": "figs/T6/t6-06-cooling-times.py", "function": "views", "labels": ["fig:rwy-cooling-times"], "sha256": "9bed061c6bda1a2d38fd5bf388134c59ee49f63d8dd3a4931986d0c7d92b2ee4", "kind": "graph", "alt": "A graph of the share of warmth that is left against the time from 0 to 48 hours. The curve of a cube of 7 centimetres falls to almost nothing in 5 hours. The curve of a cube of 55 centimetres is at one half after 7 hours and near zero after 40. The curve of a cube of 3 metres is still at 44 percent after 48 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-boundary from figs/T6/t6-06-boundary.py, function views; fig:rwy-boundary -->
-<metadata id="m3-figure">{"name": "t6-06-boundary", "source": "figs/T6/t6-06-boundary.py", "function": "views", "labels": ["fig:rwy-boundary"], "sha256": "4d230a3f848dcbe06605a8e2ef3cb719e25db2729067a443154e02175ca7260d", "kind": "graph", "alt": "A graph of the heat made at the temperature of the wall, in watts for each litre, against what the wall takes, in watts for each litre and degree. A straight line from the corner parts two fields. Above it nothing can stand still, below it a steady state exists. Three open rings at a height of 1 watt stand for the cubes of 10, 20 and 30 centimetres. The first two are below the line, the third is above it."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-boundary", "source": "figs/T6/t6-06-boundary.py", "function": "views", "labels": ["fig:rwy-boundary"], "sha256": "3a15e5a516d96f129cf5f1e5db296f81bbced022560499f41c8d463ccfcdcac4", "kind": "graph", "alt": "A graph of the heat made at the temperature of the wall, in watts for each litre, against what the wall takes, in watts for each litre and degree. A straight line from the corner parts two fields. Above it nothing can stand still, below it a steady state exists. Three open rings at a height of 1 watt stand for the cubes of 10, 20 and 30 centimetres. The first two are below the line, the third is above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

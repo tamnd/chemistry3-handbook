@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-heap-inside from figs/T6/t6-06-heap-inside.py, function views; fig:rwy-heap-inside -->
-<metadata id="m3-figure">{"name": "t6-06-heap-inside", "source": "figs/T6/t6-06-heap-inside.py", "function": "views", "labels": ["fig:rwy-heap-inside"], "sha256": "080a5de0ef85ed027e91ebd6b56b832e0eb7e8169ac34b4b0602a6715131d41e", "kind": "graph", "alt": "A graph of the rise above the surface, in steps, across a flat heap from one side to the other. Three curves like hills, all zero at both sides and highest in the middle. The middle is 0.17 steps warmer for the lowest one, 0.43 for the second one, and 1.19 for the last heap that can stand still."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-heap-inside", "source": "figs/T6/t6-06-heap-inside.py", "function": "views", "labels": ["fig:rwy-heap-inside"], "sha256": "8fb07fe6a8c36688fe77ed9fdce865a5a17423571993e5c6b10232f825faf463", "kind": "graph", "alt": "A graph of the rise above the surface, in steps, across a flat heap from one side to the other. Three curves like hills, all zero at both sides and highest in the middle. The middle is 0.17 steps warmer for the lowest one, 0.43 for the second one, and 1.19 for the last heap that can stand still."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

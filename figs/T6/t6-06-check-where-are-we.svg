@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-06-check-where-are-we from figs/T6/t6-06-check-where-are-we.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t6-06-check-where-are-we", "source": "figs/T6/t6-06-check-where-are-we.py", "function": "views", "labels": [], "sha256": "c47b07765e49c84c5c25af107bd69747e84b5cd32b18b8ff4a29a1226d75a8b7", "kind": "graph", "alt": "One red curve and three blue lines that start at the same point of the axis. P is steep and crosses the curve twice. Q is flat and lies below the curve everywhere. R is between them and touches the curve once."}</metadata>
+<!-- figure t6-06-check-where-are-we from figs/T6/t6-06-check-where-are-we.py, function views; fig:rwy-check-where-are-we -->
+<metadata id="m3-figure">{"name": "t6-06-check-where-are-we", "source": "figs/T6/t6-06-check-where-are-we.py", "function": "views", "labels": ["fig:rwy-check-where-are-we"], "sha256": "4939831941f3542e8ab12ee1e15975ce836b717caa5398fed081ab2b45f7e0de", "kind": "graph", "alt": "One red curve and three blue lines that start at the same point of the axis. P is steep and crosses the curve twice. Q is flat and lies below the curve everywhere. R is between them and touches the curve once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

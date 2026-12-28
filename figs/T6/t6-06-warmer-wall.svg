@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-warmer-wall from figs/T6/t6-06-warmer-wall.py, function views; fig:rwy-warmer-wall -->
-<metadata id="m3-figure">{"name": "t6-06-warmer-wall", "source": "figs/T6/t6-06-warmer-wall.py", "function": "views", "labels": ["fig:rwy-warmer-wall"], "sha256": "f5a300432cde9d7b904bd0eb0f706e63381df152b15d0c50da4c86e45a5b3ec8", "kind": "graph", "alt": "One red curve and three parallel blue lines, for walls at 300, 307.8 and 315 kelvins. The left line crosses the curve twice, the middle one touches it, and the right one stays below it."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-warmer-wall", "source": "figs/T6/t6-06-warmer-wall.py", "function": "views", "labels": ["fig:rwy-warmer-wall"], "sha256": "bafdf3faa3b749ce353c83b776d0c169dc85856962f6c4044ce21935c7b5067e", "kind": "graph", "alt": "One red curve and three parallel blue lines, for walls at 300, 307.8 and 315 kelvins. The left line crosses the curve twice, the middle one touches it, and the right one stays below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-cup-and-room from figs/T6/t6-06-cup-and-room.py, function views; fig:rwy-cup-and-room -->
-<metadata id="m3-figure">{"name": "t6-06-cup-and-room", "source": "figs/T6/t6-06-cup-and-room.py", "function": "views", "labels": ["fig:rwy-cup-and-room"], "sha256": "b42ab2e030a85ac764c6a673a05abf8b059ca923ef9670888bcad2b283fbd74f", "kind": "drawing", "alt": "A small cube with an edge of 10 centimetres beside a cube with an edge of 1 metre, not to scale. The small one makes 1 heat and has a wall of 1. The large one makes 1000 times the heat and has 100 times the wall. For each litre the large one has a tenth of the wall."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-cup-and-room", "source": "figs/T6/t6-06-cup-and-room.py", "function": "views", "labels": ["fig:rwy-cup-and-room"], "sha256": "2735c5c0539f267bff5a9c0b8c1f5c1e30312989df2c0a3d776a3812c54e7df7", "kind": "drawing", "alt": "A small cube with an edge of 10 centimetres beside a cube with an edge of 1 metre, not to scale. The small one makes 1 heat and has a wall of 1. The large one makes 1000 times the heat and has 100 times the wall. For each litre the large one has a tenth of the wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

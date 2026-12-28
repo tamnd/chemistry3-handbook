@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-line-and-exponential from figs/T6/t6-06-line-and-exponential.py, function views; fig:rwy-line-and-exponential -->
-<metadata id="m3-figure">{"name": "t6-06-line-and-exponential", "source": "figs/T6/t6-06-line-and-exponential.py", "function": "views", "labels": ["fig:rwy-line-and-exponential"], "sha256": "7431b3860b3c9a94f2f9a74d34880ccde75f944d84b3879c1db3fcd40262f1ba", "kind": "graph", "alt": "A graph of heat for each litre against the temperature of the mixture from 295 to 335 kelvins. A red curve starts near 1 watt at 300 kelvins and gets steeper and steeper. A blue wavy straight line starts at zero at 300 kelvins and climbs by 0.6 watts for each kelvin. They cross at 302 kelvins and at 330 kelvins. Between the crossings the blue line is above."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-line-and-exponential", "source": "figs/T6/t6-06-line-and-exponential.py", "function": "views", "labels": ["fig:rwy-line-and-exponential"], "sha256": "696bddae11b94ec4d89bb8e7cc87cbd4a2ab07178135d997f06d3f9b2220d569", "kind": "graph", "alt": "A graph of heat for each litre against the temperature of the mixture from 295 to 335 kelvins. A red curve starts near 1 watt at 300 kelvins and gets steeper and steeper. A blue wavy straight line starts at zero at 300 kelvins and climbs by 0.6 watts for each kelvin. They cross at 302 kelvins and at 330 kelvins. Between the crossings the blue line is above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

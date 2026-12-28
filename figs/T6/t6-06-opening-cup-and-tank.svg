@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-opening-cup-and-tank from figs/T6/t6-06-opening-cup-and-tank.py, function views; fig:rwy-opening-cup-and-tank -->
-<metadata id="m3-figure">{"name": "t6-06-opening-cup-and-tank", "source": "figs/T6/t6-06-opening-cup-and-tank.py", "function": "views", "labels": ["fig:rwy-opening-cup-and-tank"], "sha256": "bfec9ecfd038f8048617fe1a35da535c9a840b62aab683af49d643f72cbabd7c", "kind": "drawing", "alt": "Three open vessels with warm water in a row, not to scale. A small cup loses half of its warmth in about one hour. A bath loses it in about seven hours. A tank as large as a room, much taller than the person who stands beside it, loses it in about forty hours."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-opening-cup-and-tank", "source": "figs/T6/t6-06-opening-cup-and-tank.py", "function": "views", "labels": ["fig:rwy-opening-cup-and-tank"], "sha256": "0188e69c8b591f91e18f96a11395053582a1afb76dc4870ce98e0aef25ea13b0", "kind": "drawing", "alt": "Three open vessels with warm water in a row, not to scale. A small cup loses half of its warmth in about one hour. A bath loses it in about seven hours. A tank as large as a room, much taller than the person who stands beside it, loses it in about forty hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

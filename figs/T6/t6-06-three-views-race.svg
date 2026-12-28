@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure t6-06-three-views-race from figs/T6/t6-06-three-views-race.py, function views; fig:rwy-three-views-race -->
-<metadata id="m3-figure">{"name": "t6-06-three-views-race", "source": "figs/T6/t6-06-three-views-race.py", "function": "views", "labels": ["fig:rwy-three-views-race"], "sha256": "d5f704cbc23b42a83c0adc889afa334e311088f3d3e63183f5d6761e902891a7", "kind": "three-views", "alt": "Three views of a vessel that warms itself. What you see: a closed vessel with a thermometer that rises, with blue wavy arrows of heat that leave through the wall. What the molecules do: a cool box with short arrows and one new B, a warm box with long arrows and four new B. What the symbols say: a red curve of the heat made that gets steeper, and a straight blue line of the heat removed that it leaves below."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-three-views-race", "source": "figs/T6/t6-06-three-views-race.py", "function": "views", "labels": ["fig:rwy-three-views-race"], "sha256": "baeca07e40b924b919809ae826d4743a6c0111a7b5e48f99ed0b34636c7069f6", "kind": "three-views", "alt": "Three views of a vessel that warms itself. What you see: a closed vessel with a thermometer that rises, with blue wavy arrows of heat that leave through the wall. What the molecules do: a cool box with short arrows and one new B, a warm box with long arrows and four new B. What the symbols say: a red curve of the heat made that gets steeper, and a straight blue line of the heat removed that it leaves below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

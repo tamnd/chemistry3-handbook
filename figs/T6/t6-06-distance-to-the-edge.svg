@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-distance-to-the-edge from figs/T6/t6-06-distance-to-the-edge.py, function views; fig:rwy-distance-to-the-edge -->
-<metadata id="m3-figure">{"name": "t6-06-distance-to-the-edge", "source": "figs/T6/t6-06-distance-to-the-edge.py", "function": "views", "labels": ["fig:rwy-distance-to-the-edge"], "sha256": "5318d14fac0118bf00c27d6813d29554db4b07c38f779f529376f710f5c5947b", "kind": "graph", "alt": "A graph of the rise in steps against the Semenov number from 0 to 0.4. The curve starts at zero, stays nearly straight up to 0.2, and then turns up. At 0.10 the rise is 0.11 steps, at 0.20 it is 0.26, at 0.30 it is 0.49, at 0.36 it is 0.81 and at 0.368 the curve ends at 1 step with an upright tangent. Beyond the end is a grey zone."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-distance-to-the-edge", "source": "figs/T6/t6-06-distance-to-the-edge.py", "function": "views", "labels": ["fig:rwy-distance-to-the-edge"], "sha256": "719de1236e31e6b92413cd0d0e9a6515ca4c36c10baa46ca3dc945079c9bafb8", "kind": "graph", "alt": "A graph of the rise in steps against the Semenov number from 0 to 0.4. The curve starts at zero, stays nearly straight up to 0.2, and then turns up. At 0.10 the rise is 0.11 steps, at 0.20 it is 0.26, at 0.30 it is 0.49, at 0.36 it is 0.81 and at 0.368 the curve ends at 1 step with an upright tangent. Beyond the end is a grey zone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

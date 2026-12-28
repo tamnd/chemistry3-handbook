@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t6-06-error-safe-at-one-litre from figs/T6/t6-06-error-safe-at-one-litre.py, function views; fig:rwy-error-one-litre -->
-<metadata id="m3-figure">{"name": "t6-06-error-safe-at-one-litre", "source": "figs/T6/t6-06-error-safe-at-one-litre.py", "function": "views", "labels": ["fig:rwy-error-one-litre"], "sha256": "4537a89779a5c6d0759d7b3024a60e1181efa9ec5a89f79e0bf8b5b449348d50", "kind": "graph", "alt": "A graph of the rise above the wall against the edge of a cube from 0 to 40 centimetres. The curve is flat at first, 2.1 K at 10 centimetres, climbs to 6.8 K at 20 and stands upright at 21.3 centimetres. To the right of it the field is grey with the words no state."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-error-safe-at-one-litre", "source": "figs/T6/t6-06-error-safe-at-one-litre.py", "function": "views", "labels": ["fig:rwy-error-one-litre"], "sha256": "4aaa1ed0b0f7fcc3e7969d4631d5d956cd4e5d02506b4f705e6bdd51444fb0a4", "kind": "graph", "alt": "A graph of the rise above the wall against the edge of a cube from 0 to 40 centimetres. The curve is flat at first, 2.1 K at 10 centimetres, climbs to 6.8 K at 20 and stands upright at 21.3 centimetres. To the right of it the field is grey with the words no state."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

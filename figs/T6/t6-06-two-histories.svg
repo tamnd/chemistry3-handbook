@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-two-histories from figs/T6/t6-06-two-histories.py, function views; fig:rwy-two-histories -->
-<metadata id="m3-figure">{"name": "t6-06-two-histories", "source": "figs/T6/t6-06-two-histories.py", "function": "views", "labels": ["fig:rwy-two-histories"], "sha256": "88ee88e412aefcc2af1a1261818d8bd7e0ba605b7ca05d81454dfb075157c502", "kind": "graph", "alt": "A graph of temperature against time without numbers on the axes. Two curves start together and stay together for a long time. The lower one bends over and stays flat. The upper one creeps along nearly flat and then turns up and goes off the graph."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-two-histories", "source": "figs/T6/t6-06-two-histories.py", "function": "views", "labels": ["fig:rwy-two-histories"], "sha256": "e570737c946af15e88a22f748b4fe5a9436d4aab230ed1cc5d13b7d41322479b", "kind": "graph", "alt": "A graph of temperature against time without numbers on the axes. Two curves start together and stay together for a long time. The lower one bends over and stays flat. The upper one creeps along nearly flat and then turns up and goes off the graph."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

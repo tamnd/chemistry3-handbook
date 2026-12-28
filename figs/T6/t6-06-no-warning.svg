@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-no-warning from figs/T6/t6-06-no-warning.py, function views; fig:rwy-no-warning -->
-<metadata id="m3-figure">{"name": "t6-06-no-warning", "source": "figs/T6/t6-06-no-warning.py", "function": "views", "labels": ["fig:rwy-no-warning"], "sha256": "cdc077df082c2ce3ffd7a387957a00c9a96e5f136e17b14e9e9641b66caffdb8", "kind": "graph", "alt": "A graph of the rise in steps against the share of the time that has gone by. The curve is nearly flat at first. After half of the time the rise is 0.7 steps, after three quarters 1.4 steps, after nine tenths 2.3 steps, and then it goes straight up."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-no-warning", "source": "figs/T6/t6-06-no-warning.py", "function": "views", "labels": ["fig:rwy-no-warning"], "sha256": "f9c571479086f6cb7f5480e8da04eea2580f632e9693adc55879ac39d206a541", "kind": "graph", "alt": "A graph of the rise in steps against the share of the time that has gone by. The curve is nearly flat at first. After half of the time the rise is 0.7 steps, after three quarters 1.4 steps, after nine tenths 2.3 steps, and then it goes straight up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-06-touch from figs/T6/t6-06-touch.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t6-06-touch", "source": "figs/T6/t6-06-touch.py", "function": "views", "labels": [], "sha256": "c19d4829136a94080576b36b846761eabb135345182bad8635393b287d35c253", "kind": "graph", "alt": "The same red curve with a flatter blue line. The line meets the curve at one single point, at 310 kelvins and 2.8 watts, and is below the curve everywhere else."}</metadata>
+<!-- figure t6-06-touch from figs/T6/t6-06-touch.py, function views; fig:rwy-touch -->
+<metadata id="m3-figure">{"name": "t6-06-touch", "source": "figs/T6/t6-06-touch.py", "function": "views", "labels": ["fig:rwy-touch"], "sha256": "b3a9ee1475da36767d8357fd6324243968625a0de88cf90a56c473497589a67c", "kind": "graph", "alt": "The same red curve with a flatter blue line. The line meets the curve at one single point, at 310 kelvins and 2.8 watts, and is below the curve everywhere else."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

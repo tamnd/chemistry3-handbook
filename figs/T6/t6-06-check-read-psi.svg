@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-check-read-psi from figs/T6/t6-06-check-read-psi.py, function views; fig:rwy-check-read-psi -->
-<metadata id="m3-figure">{"name": "t6-06-check-read-psi", "source": "figs/T6/t6-06-check-read-psi.py", "function": "views", "labels": ["fig:rwy-check-read-psi"], "sha256": "d0bc28c0f41098b1851092703dee83322e1115d797c23b7bae65f6a8421e6e53", "kind": "graph", "alt": "The hump with its top at 1 step and 0.368. Two level lines. The line of P at 0.15 meets the left side of the hump at 0.18 steps. The line of Q at 0.34 meets the left side at 0.65 steps, close to the top."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-check-read-psi", "source": "figs/T6/t6-06-check-read-psi.py", "function": "views", "labels": ["fig:rwy-check-read-psi"], "sha256": "a6504bf21452b5d2ebe66792e9241781b93a4a5e61c88cad865da2018f0dfecf", "kind": "graph", "alt": "The hump with its top at 1 step and 0.368. Two level lines. The line of P at 0.15 meets the left side of the hump at 0.18 steps. The line of Q at 0.34 meets the left side at 0.65 steps, close to the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

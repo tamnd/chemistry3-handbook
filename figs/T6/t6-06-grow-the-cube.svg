@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-06-grow-the-cube from figs/T6/t6-06-grow-the-cube.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t6-06-grow-the-cube", "source": "figs/T6/t6-06-grow-the-cube.py", "function": "views", "labels": [], "sha256": "40d6b7fff2c9b9064b716a4dd3261c5c6f09b1abdee2d66202313903aa24bed4", "kind": "graph", "alt": "A graph against the edge of a cube from 5 to 100 centimetres. The heat made in each litre is a flat red line at 10 watts. The blue curve is what the wall takes from each litre when the content is 20 degrees warmer. It falls from 24 watts at 5 centimetres through 12 at 10 centimetres to 1.2 at 100 centimetres and crosses the red line at 12 centimetres."}</metadata>
+<!-- figure t6-06-grow-the-cube from figs/T6/t6-06-grow-the-cube.py, function views; fig:rwy-grow-the-cube -->
+<metadata id="m3-figure">{"name": "t6-06-grow-the-cube", "source": "figs/T6/t6-06-grow-the-cube.py", "function": "views", "labels": ["fig:rwy-grow-the-cube"], "sha256": "25115760e8f4d4b603e1372ca7d19a8d416119b913dbd708078a4b678baf62ca", "kind": "graph", "alt": "A graph against the edge of a cube from 5 to 100 centimetres. The heat made in each litre is a flat red line at 10 watts. The blue curve is what the wall takes from each litre when the content is 20 degrees warmer. It falls from 24 watts at 5 centimetres through 12 at 10 centimetres to 1.2 at 100 centimetres and crosses the red line at 12 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

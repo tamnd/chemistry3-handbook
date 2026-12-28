@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-06-no-crossing from figs/T6/t6-06-no-crossing.py, function views; fig:rwy-no-crossing -->
-<metadata id="m3-figure">{"name": "t6-06-no-crossing", "source": "figs/T6/t6-06-no-crossing.py", "function": "views", "labels": ["fig:rwy-no-crossing"], "sha256": "af136ad45f13f6f8165dbeb31e08e85a8f101e8ee77981f41a93a0996b6785b8", "kind": "graph", "alt": "The red curve lies above the blue line everywhere. The gap between them, shaded, is narrow near 306 kelvins, where it is 0.7 watts, and then opens wider and wider."}</metadata>
+<metadata id="m3-figure">{"name": "t6-06-no-crossing", "source": "figs/T6/t6-06-no-crossing.py", "function": "views", "labels": ["fig:rwy-no-crossing"], "sha256": "a665a8a662b0db630741ce188f90ba4feec89b3e16bae1c123a99069389a56ea", "kind": "graph", "alt": "The red curve lies above the blue line everywhere. The gap between them, shaded, is narrow near 306 kelvins, where it is 0.7 watts, and then opens wider and wider."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
