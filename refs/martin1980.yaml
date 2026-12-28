@@ -1,0 +1,13 @@
+key: martin1980
+type: article
+authors: ["Francis H. Martin", "Ignacio Tinoco Jr."]
+title: "DNA-RNA hybrid duplexes containing oligo(dA:rU) sequences are exceptionally unstable and may facilitate termination of transcription"
+journal: "Nucleic Acids Research"
+volume: "8"
+year: 1980
+pages: "2295-2299"
+doi: 10.1093/nar/8.10.2295
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/06: "The row of U at the end of a message is held worse than any other row."
