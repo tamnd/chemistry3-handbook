@@ -54,7 +54,7 @@ The measured curve of butane as a sum. The term with three hills has 13.7 kJ/mol
 The third term makes the three hills of every bond between two $\ce{CH2}$ groups. The first one is low at 180° and high at 0°: it says that the two ends rather stay apart. What the terms stand for in the molecule is a question of its own, and O3 asks it (@sec:eth-pizza). For a search you need one thing only. The formula costs almost nothing, so a program can compute it for a thousand shapes while a functional does one.
 
 ::: check chk:cnf-curves
-1. @fig:cnf-check-method has three curves for the same angle of butane, without names. One is a force field without any term for the turn, one is B3LYP-D4, and one is @eq:cnf-terms with only the third term. Which is which?
+1. @fig:cnf-check-method has three curves for the same angle of butane, without names. One is the force field MMFF94 without its term for the turn, one is the curve that was fitted to measurements, and one is @eq:cnf-terms with only the third term. Which is which?
 2. Which two points of a curve do you need for the shares at 298 K? Which third one tells you how fast the shapes change into each other?
 3. A colleague holds the angle at 60° and calls the result "the gauche shape". What is wrong, and how large is the mistake in degrees?
 :::

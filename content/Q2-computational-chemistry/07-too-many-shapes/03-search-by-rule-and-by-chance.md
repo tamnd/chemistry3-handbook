@@ -124,9 +124,19 @@ Three pairs of results, laid over each other. Left: the same shape from two star
 
 If the limits are too wide, two shapes become one, and a share is lost. If they are too narrow, one shape is counted twice. Then its share is doubled. The second mistake is easy to make with a sloppy optimizer, because the runs stop at slightly different places.
 
-A small program puts the law of the lottery and the two shares of this chapter into code.
+Two short functions put @law:cnf-missed into code. The second one answers the question of the example.
 
 ```go file=examples/Q2/shapes/shapes.go region=missed
+// Missed is the probability that a number of tries never ends in a shape
+// that one try reaches with the probability p.
+func Missed(p float64, tries int) float64 {
+    return math.Pow(1-p, float64(tries))
+}
+
+// Tries is how many tries push this probability to the limit or lower.
+func Tries(p, limit float64) int {
+    return int(math.Ceil(math.Log(limit) / math.Log(1-p)))
+}
 ```
 
 ::: check chk:cnf-stop

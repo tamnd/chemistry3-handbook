@@ -4,12 +4,15 @@
 usage:
   python fetch.py --check        check the tables. Only the standard library, no network
   python fetch.py --cheap XTB    the curves by MMFF94 (RDKit) and GFN2-xTB (the program XTB), every 15 degrees, some minutes
+  python fetch.py --cut FOLDER   take the shapes of butane, pentane and hexane and their fifteen gaps from the folder ACONF of GMTKN55
+  python fetch.py --chains XTB   the same gaps by MMFF94 and GFN2-xTB, and the curve of MMFF94 without its term for the turn, one minute
   python fetch.py --make         six angles with PySCF. A stopped run goes on where it ended
 """
 
 import csv
 import math
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -73,28 +76,108 @@ def angle(x):
     return abs(math.degrees(math.atan2(math.sqrt(dot[0]) * dot[1], dot[2])))
 
 
-def cheap(program):
+def molecule(kinds, bonds):
     from rdkit import Chem
-    from rdkit.Chem import rdForceFieldHelpers as F
-    from rdkit.Geometry import Point3D
 
     q = Chem.RWMol()
-    for a, _ in chain(180):
+    for a in kinds:
         q.AddAtom(Chem.Atom(a))
-    for i, j in BONDS:
+    for i, j in bonds:
         q.AddBond(i, j, Chem.BondType.SINGLE)
     for a in q.GetAtoms():
         a.SetNoImplicit(True)
     q = q.GetMol()
     Chem.SanitizeMol(q)
+    return q
+
+
+def put(q, places):
+    from rdkit import Chem
+    from rdkit.Geometry import Point3D
+
+    c = Chem.Conformer(len(places))
+    for i, x in enumerate(places):
+        c.SetAtomPosition(i, Point3D(*x))
+    q.RemoveAllConformers()
+    q.AddConformer(c)
+
+
+def cut(folder):
+    gaps, rows = [], []
+    with open(os.path.join(folder, ".res"), encoding="utf-8") as f:
+        for line in f:
+            m = re.match(r"\$tmer (\w)_\{([^,]+),([^}]+)\}/\$f\s+x\s+-1 1\s+\$w\s+([\d.]+)", line)
+            if m:
+                gaps.append([m[1] + "_" + m[2], m[1] + "_" + m[3], m[4]])
+    for n in sorted({x for g in gaps for x in g[:2]}):
+        with open(os.path.join(folder, n, "struc.xyz"), encoding="utf-8") as f:
+            lines = f.read().split("\n")
+        rows += [[n] + line.split() for line in lines[2:2 + int(lines[0])]]
+    write("reference", ["lowest", "shape", "gap_kcal_mol"], gaps)
+    write("chains", ["shape", "atom", "x_angstrom", "y_angstrom", "z_angstrom"], rows)
+
+
+def chains(program):
+    from rdkit.Chem import rdForceFieldHelpers as F
+
+    shapes, energy = {}, {}
+    for r in table("chains"):
+        shapes.setdefault(r["shape"], []).append((r["atom"].capitalize(), tuple(float(r[a + "_angstrom"]) for a in "xyz")))
+    for n, atoms in shapes.items():
+        kinds, x = [a for a, _ in atoms], [p for _, p in atoms]
+        bonds = [(i, j) for i in range(len(x)) for j in range(i) if math.dist(x[i], x[j]) < (1.7 if kinds[i] == kinds[j] == "C" else 1.25 if "C" in (kinds[i], kinds[j]) else 0)]
+        assert len(bonds) == len(x) - 1
+        q = molecule(kinds, bonds)
+        put(q, x)
+        energy[n] = F.MMFFGetMoleculeForceField(q, F.MMFFGetMoleculeProperties(q)).CalcEnergy() * CAL, xtb(program, x, [], None, kinds)[0] * KJ
+    write("gaps", ["lowest", "shape", "reference_kJ_mol", "MMFF94_kJ_mol", "GFN2_kJ_mol"],
+          [[r["lowest"], r["shape"], "%.2f" % (float(r["gap_kcal_mol"]) * CAL)] + ["%.2f" % (energy[r["shape"]][k] - energy[r["lowest"]][k]) for k in (0, 1)] for r in table("reference")])
+    q, rows = molecule([a for a, _ in chain(180)], BONDS), []
+    p = F.MMFFGetMoleculeProperties(q)
+    p.SetMMFFTorsionTerm(False)
+    for v in range(0, 181, 15):
+        put(q, [x for _, x in chain(v)])
+        f = F.MMFFGetMoleculeForceField(q, p)
+        f.MMFFAddTorsionConstraint(0, 1, 2, 3, False, float(v), float(v), 5000.0)
+        f.Minimize(maxIts=20000, forceTol=1e-6, energyTol=1e-9)
+        rows.append([v, "%.3f" % (F.MMFFGetMoleculeForceField(q, p).CalcEnergy() * CAL)])
+    write("without-term", ["held_deg", "MMFF94_without_the_turn_kJ_mol"], rows)
+    write("ring", ["ring", "turn_of_CH3_deg", "starts_of_200", "MMFF94_kJ_mol", "GFN2_kJ_mol"], ring(program))
+    for name in ("gaps", "without-term", "ring"):
+        for r in table(name):
+            print(*r.values())
+
+
+def ring(program):
+    """Methylcyclohexane, two hundred starts by chance: how many end in each valley of MMFF94, and the energy of the valleys by both methods."""
+    from rdkit import Chem
+    from rdkit.Chem import AllChem
+    from rdkit.Chem import rdForceFieldHelpers as F
+    from rdkit.Chem import rdMolTransforms as T
+
+    q = Chem.AddHs(Chem.MolFromSmiles("CC1CCCCC1"))
+    ends = {}
+    for i in AllChem.EmbedMultipleConfs(q, 200, randomSeed=5):
+        f = F.MMFFGetMoleculeForceField(q, F.MMFFGetMoleculeProperties(q), confId=i)
+        f.Minimize(maxIts=20000, forceTol=1e-6, energyTol=1e-9)
+        c = q.GetConformer(i)
+        inside = [abs(T.GetDihedralDeg(c, *t)) for t in ((1, 2, 3, 4), (2, 3, 4, 5), (3, 4, 5, 6), (4, 5, 6, 1), (5, 6, 1, 2), (6, 1, 2, 3))]
+        ends.setdefault(round(f.CalcEnergy() * CAL, 1), []).append((abs(T.GetDihedralDeg(c, 0, 1, 2, 3)), min(inside) > 45, [tuple(x) for x in c.GetPositions()]))
+    kinds, rows = [a.GetSymbol() for a in q.GetAtoms()], []
+    for e in sorted(ends):
+        turn, chair, x = ends[e][0]
+        rows.append([("chair" if chair else "twist"), "%.0f" % turn, len(ends[e]), e, xtb(program, x, ["--opt", "tight"], None, kinds)[0] * KJ])
+    return [r[:3] + ["%.1f" % (r[3] - rows[0][3]), "%.2f" % (r[4] - rows[0][4])] for r in rows]
+
+
+def cheap(program):
+    from rdkit.Chem import rdForceFieldHelpers as F
+
+    q = molecule([a for a, _ in chain(180)], BONDS)
     p, rows = F.MMFFGetMoleculeProperties(q), []
     for v in [*range(0, 181, 15), "valley", "far valley"]:
         first = {"valley": 65, "far valley": 180}.get(v, v)
-        atoms, c = chain(first), Chem.Conformer(14)
-        for i, (_, x) in enumerate(atoms):
-            c.SetAtomPosition(i, Point3D(*x))
-        q.RemoveAllConformers()
-        q.AddConformer(c)
+        put(q, [x for _, x in chain(first)])
         f = F.MMFFGetMoleculeForceField(q, p)
         if v == first:
             f.MMFFAddTorsionConstraint(0, 1, 2, 3, False, float(v), float(v), 5000.0)
@@ -107,11 +190,11 @@ def cheap(program):
     write("cheap", ["held_deg", "MMFF94_deg", "MMFF94_kJ_mol", "GFN2_deg", "GFN2_Eh"], rows)
 
 
-def xtb(program, x, args, hold=None):
+def xtb(program, x, args, hold=None, kinds=None):
     """The energy in hartree and the places after the run."""
     with tempfile.TemporaryDirectory() as d:
         with open(os.path.join(d, "a.xyz"), "w", encoding="utf-8") as f:
-            f.write("14\n\n" + "".join("%s %.8f %.8f %.8f\n" % (a, *p) for (a, _), p in zip(chain(180), x)))
+            f.write("%d\n\n" % len(x) + "".join("%s %.8f %.8f %.8f\n" % (a, *p) for a, p in zip(kinds or [a for a, _ in chain(180)], x)))
         if hold is not None:
             with open(os.path.join(d, "hold.inp"), "w", encoding="utf-8") as f:
                 f.write("$constrain\n  force constant=5.0\n  dihedral: 1, 2, 3, 4, %.3f\n$end\n" % hold)
@@ -173,12 +256,21 @@ def check():
         t = [(float(r[k + "_Eh"]) - float(good[0][k + "_Eh"])) * KJ for k in METHODS]
         assert all(v > -1e-9 for v in t)                                       # the flat zigzag is the lowest by each method
         print("%5s " % r["angle_deg"] + " ".join("%7.1f" % v for v in t))
+    gaps = table("gaps")
+    assert len(gaps) == 15 and len(table("without-term")) == 13 and len({r["shape"] for r in table("chains")}) == 18
+    for k in ("MMFF94", "GFN2"):
+        off = [float(r[k + "_kJ_mol"]) - float(r["reference_kJ_mol"]) for r in gaps]
+        print("fifteen gaps, %s: mean of the errors %.2f, of their sizes %.2f, worst %.2f kJ/mol" % (k, sum(off) / 15, sum(map(abs, off)) / 15, max(off, key=abs)))
     print("butane-turn: 6 angles, %d methods, all right" % (2 + len(METHODS)))
 
 
 if __name__ == "__main__":
     if "--cheap" in sys.argv:
         cheap(sys.argv[sys.argv.index("--cheap") + 1])
+    elif "--cut" in sys.argv:
+        cut(sys.argv[sys.argv.index("--cut") + 1])
+    elif "--chains" in sys.argv:
+        chains(sys.argv[sys.argv.index("--chains") + 1])
     else:
         if "--make" in sys.argv:
             make()

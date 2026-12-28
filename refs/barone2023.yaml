@@ -1,0 +1,14 @@
+key: barone2023
+type: article
+authors: [Vincenzo Barone, Marco Fusè, Federico Lazzari, Giordano Mancini]
+title: "Benchmark Structures and Conformational Landscapes of Amino Acids in the Gas Phase: A Joint Venture of Machine Learning, Quantum Chemistry, and Rotational Spectroscopy"
+journal: Journal of Chemical Theory and Computation
+volume: 19
+number: "4"
+pages: "1243-1260"
+year: 2023
+doi: "10.1021/acs.jctc.2c01143"
+open: true
+note: "The part on alanine was read, with its Tables 3 and 4. License CC BY 4.0."
+uses:
+  Q2/07: "Twelve computed shapes of alanine, their energies, and why only two of them are left in the cold beam."
