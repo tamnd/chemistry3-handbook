@@ -8,12 +8,12 @@ Who takes the rest of the bill? You can now name each of them. The falls that ke
 
 - *A leaf has the same ways out as each molecule of this volume.* It is special because it can open and close some of them.
 - *The quantum requirement* is the number of absorbed photons for one event (@def:gma-quantum-requirement). For one $\ce{O2}$ the machine needs eight, and leaves in weak light pay 9.4.
-- *Two bills.* 85 of 100 photons do their work. Of the energy, 29 of 100 parts are stored in red light and 23 in the visible light of the Sun (@eq:gma-energy-share).
+- *Two bills.* 85 of 100 photons do their work. Of the energy, 29 of 100 parts are stored in red light and 23 in the visible light of the Sun, see @eq:gma-energy-share.
 - *Quicker than a glow.* The traps take the energy in about half a nanosecond. With blocked traps the glow lives more than three times as long and is brighter.
 - *A small glow has two meanings:* open traps or an open valve. One needs a second measurement.
 - *Too much light* leaves excited chlorophyll without a place to go. Out come triplets and singlet oxygen. Carotenoids and the valve for heat protect the leaf.
 - *The valve* costs little at noon and something after each cloud, because it closes slowly.
-- *A chain of losses* is a product (@eq:gma-chain-of-losses). From 100 parts of sunlight about 5 could stay at best, and crops keep 1 or 2.
+- *A chain of losses* is a product, see @eq:gma-chain-of-losses. From 100 parts of sunlight about 5 could stay at best, and crops keep 1 or 2.
 - *Leaf and panel* can be compared only with the same product over the same time.
 
 ::: figure fig:gma-summary {fig=p9-14-summary-count-the-photons width=1}

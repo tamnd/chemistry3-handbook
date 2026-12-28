@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-14-carotene-puts-it-out from figs/P9/p9-14-pictures.py, function carotene; fig:gma-carotene -->
-<metadata id="m3-figure">{"name": "p9-14-carotene-puts-it-out", "source": "figs/P9/p9-14-pictures.py", "function": "carotene", "labels": ["fig:gma-carotene"], "sha256": "40c2e2fdf838feb01a128e64d98cd4a46cd910f2c61890b4247983d1ac9562e4", "kind": "mechanism", "alt": "Three molecules in a row with their excited levels. In the middle a triplet chlorophyll. An arrow to the left leads to oxygen, which becomes singlet oxygen and attacks fats, proteins and pigments. An arrow to the right leads to a carotenoid with a lower level, and from there a wavy arrow goes down: heat."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-carotene-puts-it-out", "source": "figs/P9/p9-14-pictures.py", "function": "carotene", "labels": ["fig:gma-carotene"], "sha256": "5ecaaaeffc5e8ea083508ea8bf9dbb5220b2adbc85c29e44397af5bfec816dcd", "kind": "mechanism", "alt": "Three molecules in a row with their excited levels. In the middle a triplet chlorophyll. An arrow to the left leads to oxygen, which becomes singlet oxygen and attacks fats, proteins and pigments. An arrow to the right leads to a carotenoid with a lower level, and from there a wavy arrow goes down: heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

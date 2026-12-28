@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="183.67pt" viewBox="0 0 359 183.67">
 <!-- figure p9-14-glow-tells-the-traffic from figs/P9/p9-14-graphs.py, function traffic; fig:gma-traffic -->
-<metadata id="m3-figure">{"name": "p9-14-glow-tells-the-traffic", "source": "figs/P9/p9-14-graphs.py", "function": "traffic", "labels": ["fig:gma-traffic"], "sha256": "1e18d8da47c8538f00f2648fb4852620ab02a14df9b3893faf4742479ba5c771", "kind": "graph", "alt": "A sketch of the glow against time. The glow of the rested leaf is low. When the light goes on it rises within a second to a hill and falls over the next minutes to a low level. Two thin spikes stand for strong short flashes: a high one on the rested leaf and a lower one after some minutes, when the valve is open."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-glow-tells-the-traffic", "source": "figs/P9/p9-14-graphs.py", "function": "traffic", "labels": ["fig:gma-traffic"], "sha256": "d45c83cd045b64005e723140141f1a4a05f2559df2ee42bd6cf5ccec6ec3817f", "kind": "graph", "alt": "A sketch of the glow against time. The glow of the rested leaf is low. When the light goes on it rises within a second to a hill and falls over the next minutes to a low level. Two thin spikes stand for strong short flashes: a high one on the rested leaf and a lower one after some minutes, when the valve is open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

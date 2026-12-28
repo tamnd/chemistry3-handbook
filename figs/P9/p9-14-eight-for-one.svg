@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.85pt" height="162.07pt" viewBox="0 0 358.85 162.07">
 <!-- figure p9-14-eight-for-one from figs/P9/p9-14-way.py, function eight; fig:gma-eight -->
-<metadata id="m3-figure">{"name": "p9-14-eight-for-one", "source": "figs/P9/p9-14-way.py", "function": "eight", "labels": ["fig:gma-eight"], "sha256": "68c7ebd549909b471157658d0cc55f1d8d95c45e75f837db5062bae2c367c1f8", "kind": "drawing", "alt": "On the left two molecules of water. Four electrons leave them in four rows, and each row has two stars, one for photosystem II and one for photosystem I. On the right the electrons go into sugar. Below, one molecule of oxygen leaves the water. A line says four times two is eight photons."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-eight-for-one", "source": "figs/P9/p9-14-way.py", "function": "eight", "labels": ["fig:gma-eight"], "sha256": "fc9be43b090c032e6c58dd609d264038588e217e6301a2bc6eb09ccbfeb5c8b5", "kind": "drawing", "alt": "On the left two molecules of water. Four electrons leave them in four rows, and each row has two stars, one for photosystem II and one for photosystem I. On the right the electrons go into sugar. Below, one molecule of oxygen leaves the water. A line says four times two is eight photons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

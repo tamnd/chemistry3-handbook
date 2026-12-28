@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-14-milestone-sheet from figs/P9/p9-14-tables.py, function milestone; fig:gma-milestone -->
-<metadata id="m3-figure">{"name": "p9-14-milestone-sheet", "source": "figs/P9/p9-14-tables.py", "function": "milestone", "labels": ["fig:gma-milestone"], "sha256": "14c6856b79bb9c74e0a2ff1972931ffc156cb001fba25f4635d646d2192b1cb3", "kind": "drawing", "alt": "An empty sheet with four lines: the line of acetone and helium, the rate of quinine, the yield at 302 nanometres, the ruler that moves. Each line has empty boxes for the number, its unit, its doubt and the limit of the model."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-milestone-sheet", "source": "figs/P9/p9-14-tables.py", "function": "milestone", "labels": ["fig:gma-milestone"], "sha256": "56b086e93092a87e3243ad937fcb14cf5269c352a7466acdd7facbbda17ad001", "kind": "drawing", "alt": "An empty sheet with four lines: the line of acetone and helium, the rate of quinine, the yield at 302 nanometres, the ruler that moves. Each line has empty boxes for the number, its unit, its doubt and the limit of the model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

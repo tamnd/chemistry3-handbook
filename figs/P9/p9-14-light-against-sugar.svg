@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.88pt" height="205.27pt" viewBox="0 0 369.88 205.27">
 <!-- figure p9-14-light-against-sugar from figs/P9/p9-14-graphs.py, function flat; fig:gma-light-sugar -->
-<metadata id="m3-figure">{"name": "p9-14-light-against-sugar", "source": "figs/P9/p9-14-graphs.py", "function": "flat", "labels": ["fig:gma-light-sugar"], "sha256": "1e18d8da47c8538f00f2648fb4852620ab02a14df9b3893faf4742479ba5c771", "kind": "graph", "alt": "Carbon dioxide taken up against light from 0 to 1400. Three filled dots: minus 0.45 in the dark, 0 at 8.8, and 9.0 with an error of 0.8 at 1200. A smooth curve rises quickly and bends to a flat line. A dashed straight line goes on steeply from the start and leaves the picture near 230."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-light-against-sugar", "source": "figs/P9/p9-14-graphs.py", "function": "flat", "labels": ["fig:gma-light-sugar"], "sha256": "d45c83cd045b64005e723140141f1a4a05f2559df2ee42bd6cf5ccec6ec3817f", "kind": "graph", "alt": "Carbon dioxide taken up against light from 0 to 1400. Three filled dots: minus 0.45 in the dark, 0 at 8.8, and 9.0 with an error of 0.8 at 1200. A smooth curve rises quickly and bends to a flat line. A dashed straight line goes on steeply from the start and leaves the picture near 230."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

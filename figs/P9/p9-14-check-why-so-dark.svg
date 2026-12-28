@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="162.07pt" viewBox="0 0 359 162.07">
 <!-- figure p9-14-check-why-so-dark from figs/P9/p9-14-streams.py, function dark; fig:gma-check-dark -->
-<metadata id="m3-figure">{"name": "p9-14-check-why-so-dark", "source": "figs/P9/p9-14-streams.py", "function": "dark", "labels": ["fig:gma-check-dark"], "sha256": "24032c4a30e41c55ce941835d9a7d4cb1dd22bc8f2dc98fc4026ac70256bd42b", "kind": "drawing", "alt": "Three leaves as streams of 100. Leaf A: 80 to the traps, 4 glow, 16 heat. Leaf B: 40 to the traps, 12 glow, 48 heat. Leaf C: 10 to the traps, 70 through the valve, 4 glow, 16 heat."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-check-why-so-dark", "source": "figs/P9/p9-14-streams.py", "function": "dark", "labels": ["fig:gma-check-dark"], "sha256": "26644b473805980c887b21bb297b31be603207192e27114336034661b2411bae", "kind": "drawing", "alt": "Three leaves as streams of 100. Leaf A: 80 to the traps, 4 glow, 16 heat. Leaf B: 40 to the traps, 12 glow, 48 heat. Leaf C: 10 to the traps, 70 through the valve, 4 glow, 16 heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

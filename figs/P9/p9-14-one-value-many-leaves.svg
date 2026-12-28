@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="140.47pt" viewBox="0 0 359 140.47">
 <!-- figure p9-14-one-value-many-leaves from figs/P9/p9-14-graphs.py, function price; fig:gma-one-value -->
-<metadata id="m3-figure">{"name": "p9-14-one-value-many-leaves", "source": "figs/P9/p9-14-graphs.py", "function": "price", "labels": ["fig:gma-one-value"], "sha256": "1e18d8da47c8538f00f2648fb4852620ab02a14df9b3893faf4742479ba5c771", "kind": "graph", "alt": "A line from 0 to 16 photons for one molecule of oxygen. A dashed line at 8 is the limit of the machine. A filled dot at 9.4 with a tiny error stands for 37 plants with C3. A filled dot at 14.5 with an error of 0.8 stands for five plants with C4."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-one-value-many-leaves", "source": "figs/P9/p9-14-graphs.py", "function": "price", "labels": ["fig:gma-one-value"], "sha256": "d45c83cd045b64005e723140141f1a4a05f2559df2ee42bd6cf5ccec6ec3817f", "kind": "graph", "alt": "A line from 0 to 16 photons for one molecule of oxygen. A dashed line at 8 is the limit of the machine. A filled dot at 9.4 with a tiny error stands for 37 plants with C3. A filled dot at 14.5 with an error of 0.8 stands for five plants with C4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

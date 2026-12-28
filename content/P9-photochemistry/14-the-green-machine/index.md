@@ -34,9 +34,9 @@ After this chapter you can:
 
 You need four things.
 
-*Shares.* Each way out of an excited state has a rate constant. Its share is this rate constant divided by the sum of all of them (@eq:jab-shares).
+*Shares.* Each way out of an excited state has a rate constant. Its share is this rate constant divided by the sum of all of them, see @eq:jab-shares.
 
-*A mole of photons.* Its energy is $119{,}627\ \mathrm{kJ\,nm/mol}$ divided by the wavelength (@eq:mea-mole-of-photons).
+*A mole of photons.* Its energy is $119{,}627\ \mathrm{kJ\,nm/mol}$ divided by the wavelength, see @eq:mea-mole-of-photons.
 
 *A yield with its small print.* It names the event, the wavelength, and the photons that were *absorbed* (@sec:qyd-four-words).
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-14-colours-it-cannot-use from figs/P9/p9-14-graphs.py, function colours; fig:gma-colours -->
-<metadata id="m3-figure">{"name": "p9-14-colours-it-cannot-use", "source": "figs/P9/p9-14-graphs.py", "function": "colours", "labels": ["fig:gma-colours"], "sha256": "6c1c810b99ed3db1af1f90899b6182aab6ad9723e46daeaf8ac2be8fcb5071d4", "kind": "graph", "alt": "Bars of sunlight from 280 to 2500 nanometres, in watts for each nanometre. The bars between 400 and 700 are the highest, coloured from violet to red, and a bracket says 43 of 100 parts. The grey bars to the right, infrared, get lower and lower and have 52 of 100, and those to the left have 5."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-colours-it-cannot-use", "source": "figs/P9/p9-14-graphs.py", "function": "colours", "labels": ["fig:gma-colours"], "sha256": "d45c83cd045b64005e723140141f1a4a05f2559df2ee42bd6cf5ccec6ec3817f", "kind": "graph", "alt": "Bars of sunlight from 280 to 2500 nanometres, in watts for each nanometre. The bars between 400 and 700 are the highest, coloured from violet to red, and a bracket says 43 of 100 parts. The grey bars to the right, infrared, get lower and lower and have 52 of 100, and those to the left have 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="176.47pt" viewBox="0 0 359 176.47">
 <!-- figure p9-14-check-which-chapter from figs/P9/p9-14-tables.py, function which; fig:gma-check-chapter -->
-<metadata id="m3-figure">{"name": "p9-14-check-which-chapter", "source": "figs/P9/p9-14-tables.py", "function": "which", "labels": ["fig:gma-check-chapter"], "sha256": "14c6856b79bb9c74e0a2ff1972931ffc156cb001fba25f4635d646d2192b1cb3", "kind": "drawing", "alt": "Five numbered lines, each with an empty box. 1. A blue photon has lifted a chlorophyll, and a picosecond later it stands as low as after a red one. 2. One pigment is on the ground again, and its neighbour is excited. 3. The centre has lost an electron, and a carrier has one more. 4. Deep red light leaves a chlorophyll. 5. An excited chlorophyll suddenly lives a million times longer."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-check-which-chapter", "source": "figs/P9/p9-14-tables.py", "function": "which", "labels": ["fig:gma-check-chapter"], "sha256": "56b086e93092a87e3243ad937fcb14cf5269c352a7466acdd7facbbda17ad001", "kind": "drawing", "alt": "Five numbered lines, each with an empty box. 1. A blue photon has lifted a chlorophyll, and a picosecond later it stands as low as after a red one. 2. One pigment is on the ground again, and its neighbour is excited. 3. The centre has lost an electron, and a carrier has one more. 4. Deep red light leaves a chlorophyll. 5. An excited chlorophyll suddenly lives a million times longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

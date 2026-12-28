@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="169.27pt" viewBox="0 0 339.92 169.27">
 <!-- figure p9-14-problem-two-colours from figs/P9/p9-14-graphs.py, function colours2; fig:gma-problem-colours -->
-<metadata id="m3-figure">{"name": "p9-14-problem-two-colours", "source": "figs/P9/p9-14-graphs.py", "function": "colours2", "labels": ["fig:gma-problem-colours"], "sha256": "6c1c810b99ed3db1af1f90899b6182aab6ad9723e46daeaf8ac2be8fcb5071d4", "kind": "graph", "alt": "Three bars of oxygen in units that do not matter. Light of 650 nanometres 4.0, light of 700 nanometres 1.0, both together 7.5."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-problem-two-colours", "source": "figs/P9/p9-14-graphs.py", "function": "colours2", "labels": ["fig:gma-problem-colours"], "sha256": "d45c83cd045b64005e723140141f1a4a05f2559df2ee42bd6cf5ccec6ec3817f", "kind": "graph", "alt": "Three bars of oxygen in units that do not matter. Light of 650 nanometres 4.0, light of 700 nanometres 1.0, both together 7.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

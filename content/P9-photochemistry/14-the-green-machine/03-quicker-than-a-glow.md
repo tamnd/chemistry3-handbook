@@ -24,7 +24,7 @@ The blocked leaf glows more than three times as long. By $\Phi_\mathrm{f} = k_\m
 ::: example ex:gma-trap-rate (How fast is the trap?)
 *The question.* Find the rate constant of the trap from the two lifetimes. What share of the energy does it get?
 
-*The sums.* The reciprocal of a lifetime is the sum of all ways out (@eq:jab-decay). With the traps blocked the sum is $1/2.00 = 0.50\ \mathrm{ns^{-1}}$. At work it is $1/0.56 = 1.79\ \mathrm{ns^{-1}}$. The difference belongs to the traps: $1.29\ \mathrm{ns^{-1}}$.
+*The sums.* The reciprocal of a lifetime is the sum of all ways out, see @eq:jab-decay. With the traps blocked the sum is $1/2.00 = 0.50\ \mathrm{ns^{-1}}$. At work it is $1/0.56 = 1.79\ \mathrm{ns^{-1}}$. The difference belongs to the traps: $1.29\ \mathrm{ns^{-1}}$.
 
 *The share.* $1.29/1.79 = 0.72$.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.63pt" height="205.27pt" viewBox="0 0 376.63 205.27">
 <!-- figure p9-14-antenna-to-trap from figs/P9/p9-14-way.py, function trap; fig:gma-antenna -->
-<metadata id="m3-figure">{"name": "p9-14-antenna-to-trap", "source": "figs/P9/p9-14-way.py", "function": "trap", "labels": ["fig:gma-antenna"], "sha256": "68c7ebd549909b471157658d0cc55f1d8d95c45e75f837db5062bae2c367c1f8", "kind": "drawing", "alt": "Two squares of 7 by 7 green pigments with a trap in the middle. An orange path begins at the same pigment in both. On the left the trap is open, and the path ends there after 13 jumps: an electron moves. On the right the trap is busy. The path goes past it, wanders on, and after 22 jumps the energy leaves as heat."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-antenna-to-trap", "source": "figs/P9/p9-14-way.py", "function": "trap", "labels": ["fig:gma-antenna"], "sha256": "fc9be43b090c032e6c58dd609d264038588e217e6301a2bc6eb09ccbfeb5c8b5", "kind": "drawing", "alt": "Two squares of 7 by 7 green pigments with a trap in the middle. An orange path begins at the same pigment in both. On the left the trap is open, and the path ends there after 13 jumps: an electron moves. On the right the trap is busy. The path goes past it, wanders on, and after 22 jumps the energy leaves as heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

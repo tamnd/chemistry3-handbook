@@ -30,7 +30,7 @@ Table: Acetone and helium with light of 302 nm at 295 K, rounded from an open fi
 
 *How strongly does helium keep acetone from giving this radical?* The answer is a number $K$ in L/mol: the slope of the line divided by its value at zero.
 
-**Part 2. A rate.** Quinine in acid glows with a lifetime of 19.3 ns [@velapoldi1980]. Chloride puts the glow out, and $F_0/F$ is a straight line with the slope 100 L/mol (@sec:glw-partner). In water at 25 °C two partners of the same size meet with 7.4 × 10⁹ L/(mol s) (@eq:cro-limit). *Which share of the meetings puts out the glow?*
+**Part 2. A rate.** Quinine in acid glows with a lifetime of 19.3 ns [@velapoldi1980]. Chloride puts the glow out, and $F_0/F$ is a straight line with the slope 100 L/mol (@sec:glw-partner). In water at 25 °C two partners of the same size meet with 7.4 × 10⁹ L/(mol s), see @eq:cro-limit. *Which share of the meetings puts out the glow?*
 
 **Part 3. A yield.** The value of your line at zero is the reciprocal of the yield without helium, on a scale where the yield at 248 nm is 1. For the true yield at 248 nm three groups have 0.37, 0.45 and 0.535. *What is the yield at 302 nm?*
 

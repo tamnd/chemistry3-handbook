@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p9-14-valve-for-heat from figs/P9/p9-14-streams.py, function valve; fig:gma-valve -->
-<metadata id="m3-figure">{"name": "p9-14-valve-for-heat", "source": "figs/P9/p9-14-streams.py", "function": "valve", "labels": ["fig:gma-valve"], "sha256": "33e08bd7ad41e422278d11024bbda79b815510d49d5b37687c44290baef5bd8b", "kind": "drawing", "alt": "A stream of 100 excited states of photosystem II parts into three. A thin green one to the traps, 12.5. A wide dark one through the valve as heat, 65. A grey one for ordinary heat and glow, 23."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-valve-for-heat", "source": "figs/P9/p9-14-streams.py", "function": "valve", "labels": ["fig:gma-valve"], "sha256": "26644b473805980c887b21bb297b31be603207192e27114336034661b2411bae", "kind": "drawing", "alt": "A stream of 100 excited states of photosystem II parts into three. A thin green one to the traps, 12.5. A wide dark one through the valve as heat, 65. A grey one for ordinary heat and glow, 23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

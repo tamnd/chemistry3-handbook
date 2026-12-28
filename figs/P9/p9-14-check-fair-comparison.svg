@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-14-check-fair-comparison from figs/P9/p9-14-tables.py, function fair; fig:gma-check-fair -->
-<metadata id="m3-figure">{"name": "p9-14-check-fair-comparison", "source": "figs/P9/p9-14-tables.py", "function": "fair", "labels": ["fig:gma-check-fair"], "sha256": "14c6856b79bb9c74e0a2ff1972931ffc156cb001fba25f4635d646d2192b1cb3", "kind": "drawing", "alt": "Three scraps of a newspaper with invented sentences. 1: At noon in June our panel makes 22 percent, and the field next to it makes 1 percent in a year. 2: Over one year the panel with its water splitter stores 9 percent as hydrogen, and the pond with algae gives 1 percent as hydrogen. 3: A leaf uses 85 percent of its photons, and a panel only 20 percent of the energy of sunlight."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-check-fair-comparison", "source": "figs/P9/p9-14-tables.py", "function": "fair", "labels": ["fig:gma-check-fair"], "sha256": "56b086e93092a87e3243ad937fcb14cf5269c352a7466acdd7facbbda17ad001", "kind": "drawing", "alt": "Three scraps of a newspaper with invented sentences. 1: At noon in June our panel makes 22 percent, and the field next to it makes 1 percent in a year. 2: Over one year the panel with its water splitter stores 9 percent as hydrogen, and the pond with algae gives 1 percent as hydrogen. 3: A leaf uses 85 percent of its photons, and a panel only 20 percent of the energy of sunlight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-14-error-green-light-is-useless from figs/P9/p9-14-graphs.py, function green; fig:gma-green -->
-<metadata id="m3-figure">{"name": "p9-14-error-green-light-is-useless", "source": "figs/P9/p9-14-graphs.py", "function": "green", "labels": ["fig:gma-green"], "sha256": "9ca092675fc5e9f2ef4fdac2cc7e01cb2aaa41d424ea0525dc2a480f5b5ba101", "kind": "graph", "alt": "The share of the light that a layer of chlorophyll takes, from 400 to 700 nanometres. The thin line, a weak solution, is high in the blue and at 660 in the red and nearly zero in the green. The thick line, thirty times as many meetings, is near one in the blue and the red and stays above about one third in the green."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-error-green-light-is-useless", "source": "figs/P9/p9-14-graphs.py", "function": "green", "labels": ["fig:gma-green"], "sha256": "d45c83cd045b64005e723140141f1a4a05f2559df2ee42bd6cf5ccec6ec3817f", "kind": "graph", "alt": "The share of the light that a layer of chlorophyll takes, from 400 to 700 nanometres. The thin line, a weak solution, is high in the blue and at 660 in the red and nearly zero in the green. The thick line, thirty times as many meetings, is near one in the blue and the red and stays above about one third in the green."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

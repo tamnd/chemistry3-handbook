@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-14-chain-of-losses from figs/P9/p9-14-graphs.py, function chain; fig:gma-chain -->
-<metadata id="m3-figure">{"name": "p9-14-chain-of-losses", "source": "figs/P9/p9-14-graphs.py", "function": "chain", "labels": ["fig:gma-chain"], "sha256": "6c1c810b99ed3db1af1f90899b6182aab6ad9723e46daeaf8ac2be8fcb5071d4", "kind": "graph", "alt": "Six bars under each other. Sunlight 100. Visible light 43. Absorbed by the leaf 36. Stored in sugar 8.4. Left after the breath 5.2. The last bar is hatched in another colour and has 1 to 2, what crops keep in the field. Beside each step stands what was lost."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-chain-of-losses", "source": "figs/P9/p9-14-graphs.py", "function": "chain", "labels": ["fig:gma-chain"], "sha256": "d45c83cd045b64005e723140141f1a4a05f2559df2ee42bd6cf5ccec6ec3817f", "kind": "graph", "alt": "Six bars under each other. Sunlight 100. Visible light 43. Absorbed by the leaf 36. Stored in sugar 8.4. Left after the breath 5.2. The last bar is hatched in another colour and has 1 to 2, what crops keep in the field. Beside each step stands what was lost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

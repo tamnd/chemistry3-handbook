@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-14-two-bills from figs/P9/p9-14-streams.py, function bills; fig:gma-two-bills -->
-<metadata id="m3-figure">{"name": "p9-14-two-bills", "source": "figs/P9/p9-14-streams.py", "function": "bills", "labels": ["fig:gma-two-bills"], "sha256": "33e08bd7ad41e422278d11024bbda79b815510d49d5b37687c44290baef5bd8b", "kind": "drawing", "alt": "Two streams from left to right. Above: 100 photons come in, a wide green stream of 85 works and a thin grey one of 15 is lost. Below: 100 parts of energy come in, a green stream of 29 is stored and a wide grey one of 71 becomes heat."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-two-bills", "source": "figs/P9/p9-14-streams.py", "function": "bills", "labels": ["fig:gma-two-bills"], "sha256": "26644b473805980c887b21bb297b31be603207192e27114336034661b2411bae", "kind": "drawing", "alt": "Two streams from left to right. Above: 100 photons come in, a wide green stream of 85 works and a thin grey one of 15 is lost. Below: 100 parts of energy come in, a green stream of 29 is stored and a wide grey one of 71 becomes heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

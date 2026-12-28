@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="176.47pt" viewBox="0 0 339.92 176.47">
 <!-- figure p9-14-check-red-or-blue from figs/P9/p9-14-pictures.py, function lamps; fig:gma-check-red-blue -->
-<metadata id="m3-figure">{"name": "p9-14-check-red-or-blue", "source": "figs/P9/p9-14-pictures.py", "function": "lamps", "labels": ["fig:gma-check-red-blue"], "sha256": "40c2e2fdf838feb01a128e64d98cd4a46cd910f2c61890b4247983d1ac9562e4", "kind": "drawing", "alt": "Two equal leaves. Six red arrows fall on the left one, light of 660 nanometres, 181 kilojoules for a mole. Six blue arrows fall on the right one, light of 450 nanometres, 266 kilojoules for a mole."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-check-red-or-blue", "source": "figs/P9/p9-14-pictures.py", "function": "lamps", "labels": ["fig:gma-check-red-blue"], "sha256": "5ecaaaeffc5e8ea083508ea8bf9dbb5220b2adbc85c29e44397af5bfec816dcd", "kind": "drawing", "alt": "Two equal leaves. Six red arrows fall on the left one, light of 660 nanometres, 181 kilojoules for a mole. Six blue arrows fall on the right one, light of 450 nanometres, 266 kilojoules for a mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

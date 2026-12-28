@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="190.87pt" viewBox="0 0 359 190.87">
 <!-- figure p9-14-wrong-gas from figs/P9/p9-14-pictures.py, function guests; fig:gma-wrong-gas -->
-<metadata id="m3-figure">{"name": "p9-14-wrong-gas", "source": "figs/P9/p9-14-pictures.py", "function": "guests", "labels": ["fig:gma-wrong-gas"], "sha256": "40c2e2fdf838feb01a128e64d98cd4a46cd910f2c61890b4247983d1ac9562e4", "kind": "drawing", "alt": "In the middle the enzyme RuBisCO with a pocket. From above a molecule of carbon dioxide comes in, and an arrow leads to sugar: the plant gains carbon. From below a molecule of oxygen comes in, and an arrow leads to: costs energy, and carbon goes off again."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-wrong-gas", "source": "figs/P9/p9-14-pictures.py", "function": "guests", "labels": ["fig:gma-wrong-gas"], "sha256": "5ecaaaeffc5e8ea083508ea8bf9dbb5220b2adbc85c29e44397af5bfec816dcd", "kind": "drawing", "alt": "In the middle the enzyme RuBisCO with a pocket. From above a molecule of carbon dioxide comes in, and an arrow leads to sugar: the plant gains carbon. From below a molecule of oxygen comes in, and an arrow leads to: costs energy, and carbon goes off again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

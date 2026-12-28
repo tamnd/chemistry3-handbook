@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure p9-02-straight-and-wavy from figs/P9/p9-02-maps.py, function arrows; fig:jab-arrows -->
-<metadata id="m3-figure">{"name": "p9-02-straight-and-wavy", "source": "figs/P9/p9-02-maps.py", "function": "arrows", "labels": ["fig:jab-arrows"], "sha256": "a267e387d1d100d77c66e832a4b2fa0080bb544343f47e77dcd6d40b6ba4a462", "kind": "drawing", "alt": "Four arrows in four fields. A straight arrow up: a photon is taken. A straight arrow down: a photon is given. A wavy arrow: heat, no photon. A dashed arrow to the side: a spin turns, no photon."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-straight-and-wavy", "source": "figs/P9/p9-02-maps.py", "function": "arrows", "labels": ["fig:jab-arrows"], "sha256": "17f21fd34f8cc2acf57ca57a1911f7a860e38db6f9ced30c9c42d0806d09e700", "kind": "drawing", "alt": "Four arrows in four fields. A straight arrow up: a photon is taken. A straight arrow down: a photon is given. A wavy arrow: heat, no photon. A dashed arrow to the side: a spin turns, no photon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

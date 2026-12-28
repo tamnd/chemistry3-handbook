@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.49pt" height="154.87pt" viewBox="0 0 354.49 154.87">
 <!-- figure p9-14-check-noon from figs/P9/p9-14-streams.py, function noon; fig:gma-check-noon -->
-<metadata id="m3-figure">{"name": "p9-14-check-noon", "source": "figs/P9/p9-14-streams.py", "function": "noon", "labels": ["fig:gma-check-noon"], "sha256": "24032c4a30e41c55ce941835d9a7d4cb1dd22bc8f2dc98fc4026ac70256bd42b", "kind": "drawing", "alt": "Three columns of streams, each from 100. First: traps 15, valve 60, others 25. Second: traps 75, others 25, no valve. Third: traps 57, valve 29, others 14."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-check-noon", "source": "figs/P9/p9-14-streams.py", "function": "noon", "labels": ["fig:gma-check-noon"], "sha256": "26644b473805980c887b21bb297b31be603207192e27114336034661b2411bae", "kind": "drawing", "alt": "Three columns of streams, each from 100. First: traps 15, valve 60, others 25. Second: traps 75, others 25, no valve. Third: traps 57, valve 29, others 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

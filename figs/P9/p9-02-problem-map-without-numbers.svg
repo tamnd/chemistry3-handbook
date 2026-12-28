@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="169.27pt" viewBox="0 0 359 169.27">
 <!-- figure p9-02-problem-map-without-numbers from figs/P9/p9-02-maps.py, function unnamed; fig:jab-problem-map -->
-<metadata id="m3-figure">{"name": "p9-02-problem-map-without-numbers", "source": "figs/P9/p9-02-maps.py", "function": "unnamed", "labels": ["fig:jab-problem-map"], "sha256": "a267e387d1d100d77c66e832a4b2fa0080bb544343f47e77dcd6d40b6ba4a462", "kind": "drawing", "alt": "A map with S1, S0 and T1. Three arrows leave S1. The blue one down to S0 is two units thick. The grey one down to S0 is one unit thick. The orange one to T1 is one unit thick. A bar at the side shows one unit."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-problem-map-without-numbers", "source": "figs/P9/p9-02-maps.py", "function": "unnamed", "labels": ["fig:jab-problem-map"], "sha256": "17f21fd34f8cc2acf57ca57a1911f7a860e38db6f9ced30c9c42d0806d09e700", "kind": "drawing", "alt": "A map with S1, S0 and T1. Three arrows leave S1. The blue one down to S0 is two units thick. The grey one down to S0 is one unit thick. The orange one to T1 is one unit thick. A bar at the side shows one unit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

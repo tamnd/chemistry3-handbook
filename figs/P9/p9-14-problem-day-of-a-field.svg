@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="183.67pt" viewBox="0 0 359 183.67">
 <!-- figure p9-14-problem-day-of-a-field from figs/P9/p9-14-graphs.py, function field; fig:gma-problem-field -->
-<metadata id="m3-figure">{"name": "p9-14-problem-day-of-a-field", "source": "figs/P9/p9-14-graphs.py", "function": "field", "labels": ["fig:gma-problem-field"], "sha256": "6c1c810b99ed3db1af1f90899b6182aab6ad9723e46daeaf8ac2be8fcb5071d4", "kind": "graph", "alt": "Five bars under each other, energy on one square metre in a day. Sunlight 20 megajoules, visible 8.6, falls on leaves 6.88, stored 0.688, left after the breath 0.413."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-problem-day-of-a-field", "source": "figs/P9/p9-14-graphs.py", "function": "field", "labels": ["fig:gma-problem-field"], "sha256": "d45c83cd045b64005e723140141f1a4a05f2559df2ee42bd6cf5ccec6ec3817f", "kind": "graph", "alt": "Five bars under each other, energy on one square metre in a day. Sunlight 20 megajoules, visible 8.6, falls on leaves 6.88, stored 0.688, left after the breath 0.413."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

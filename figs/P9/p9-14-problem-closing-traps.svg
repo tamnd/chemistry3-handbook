@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="205.27pt" viewBox="0 0 359 205.27">
 <!-- figure p9-14-problem-closing-traps from figs/P9/p9-14-graphs.py, function closing; fig:gma-problem-traps -->
-<metadata id="m3-figure">{"name": "p9-14-problem-closing-traps", "source": "figs/P9/p9-14-graphs.py", "function": "closing", "labels": ["fig:gma-problem-traps"], "sha256": "6c1c810b99ed3db1af1f90899b6182aab6ad9723e46daeaf8ac2be8fcb5071d4", "kind": "graph", "alt": "The shares of three ways against the rate constant of the open traps from 0 to 2.00 per nanosecond. The traps rise from 0 over 71 percent at 1.00 to 83 percent. Heat falls from 87.5 over 25 to 15 percent. The glow falls from 12.5 over 4 to 2 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p9-14-problem-closing-traps", "source": "figs/P9/p9-14-graphs.py", "function": "closing", "labels": ["fig:gma-problem-traps"], "sha256": "d45c83cd045b64005e723140141f1a4a05f2559df2ee42bd6cf5ccec6ec3817f", "kind": "graph", "alt": "The shares of three ways against the rate constant of the open traps from 0 to 2.00 per nanosecond. The traps rise from 0 over 71 percent at 1.00 to 83 percent. Heat falls from 87.5 over 25 to 15 percent. The glow falls from 12.5 over 4 to 2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
