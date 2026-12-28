@@ -1,0 +1,1 @@
+- Added: Chapter 8 of T4, "Phosphorus, Potash and Titanium White", in Vietnamese ("Phosphorus, potash và trắng titan"), with its figures. A small repair in English as well, in Section 8.5. A LaTeX draft of the chapter (41 pages) was built and every page was looked at.
