@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m2-05-glass-has-a-hump from figs/M2/m2-05-width-mixture-glass.py, function glass; fig:pdr-glass-has-a-hump -->
-<metadata id="m3-figure">{"name": "m2-05-glass-has-a-hump", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "glass", "labels": ["fig:pdr-glass-has-a-hump"], "sha256": "81a62d84249489be660d59e9315ab650b02bdfc69fe7402e39822d6a4b170c55", "kind": "graph", "alt": "Above, the computed pattern of quartz with a strong peak at 26.6 degrees and many smaller ones. Below, a wide hump with its top at 21.6 degrees for silica glass, drawn as a sketch."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-glass-has-a-hump", "source": "figs/M2/m2-05-width-mixture-glass.py", "function": "glass", "labels": ["fig:pdr-glass-has-a-hump"], "sha256": "954da07f31013491594a45b695a36d2e9192e18500c44d4fe8b62630f0d4fe09", "kind": "graph", "alt": "Above, the computed pattern of quartz with a strong peak at 26.6 degrees and many smaller ones. Below, a wide hump with its top at 21.6 degrees for silica glass, drawn as a sketch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

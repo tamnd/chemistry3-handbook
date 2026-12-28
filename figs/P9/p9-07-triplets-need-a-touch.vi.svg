@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p9-07-triplets-need-a-touch from figs/P9/p9-07-pictures.py, function triplets; fig:rul-triplets -->
-<metadata id="m3-figure">{"name": "p9-07-triplets-need-a-touch", "source": "figs/P9/p9-07-pictures.py", "function": "triplets", "labels": ["fig:rul-triplets"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "sidecar": "eb39f6038713d1f178f10a4994571934099feb6318e1dff6c0099e39ad76c3a5", "alt": "Above: a giver in its triplet with two electrons of the same spin and a taker with a pair. Beside them the state after the exchange: the giver has a pair, and the taker has two electrons of the same spin. No arrow has turned. Below: for the way of Förster the giver and the taker would each have to turn a spin, and this is crossed out."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-triplets-need-a-touch", "source": "figs/P9/p9-07-pictures.py", "function": "triplets", "labels": ["fig:rul-triplets"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "sidecar": "a01d3e872472b80a1fafdf462393dd730e98cc1b86ff4e7c947f1db72c91e93b", "alt": "Above: a giver in its triplet with two electrons of the same spin and a taker with a pair. Beside them the state after the exchange: the giver has a pair, and the taker has two electrons of the same spin. No arrow has turned. Below: for the way of Förster the giver and the taker would each have to turn a spin, and this is crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

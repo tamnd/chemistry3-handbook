@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p9-06-lifetime-against-oxygen from figs/P9/p9-06-twins.py, function against; fig:qch-lifetime-oxygen -->
-<metadata id="m3-figure">{"name": "p9-06-lifetime-against-oxygen", "source": "figs/P9/p9-06-twins.py", "function": "against", "labels": ["fig:qch-lifetime-oxygen"], "sha256": "91c85d7ca1272e11cdb0d63da29312aa1189bee0ff2bf76a73bd00d97b3c8f3c", "kind": "graph", "sidecar": "0898bcfdf6cce5cc59411a15a5864ca1123f3218cac7892c08a93cada9038e0f", "alt": "The lifetime of the glow of a fibre in microseconds against the pressure of oxygen from 0 to 160 millimetres of mercury. Filled dots and curves for two temperatures. At 24.9 degrees the curve falls from 94 through 48 at 20 to 16.5 at 150. The curve at 34.6 degrees lies below it and ends near 13."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-lifetime-against-oxygen", "source": "figs/P9/p9-06-twins.py", "function": "against", "labels": ["fig:qch-lifetime-oxygen"], "sha256": "91c85d7ca1272e11cdb0d63da29312aa1189bee0ff2bf76a73bd00d97b3c8f3c", "kind": "graph", "sidecar": "13911a7fd94aada7fb0d96d0c100f14825aaf1249167fac5f51c4d40420fdfb7", "alt": "The lifetime of the glow of a fibre in microseconds against the pressure of oxygen from 0 to 160 millimetres of mercury. Filled dots and curves for two temperatures. At 24.9 degrees the curve falls from 94 through 48 at 20 to 16.5 at 150. The curve at 34.6 degrees lies below it and ends near 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -55,7 +55,7 @@ Hãy che phần này lại cho đến khi bảng của bạn đã đầy.
 | ammonia, nước | 0,25 | 4,07 | 5,95 |
 | chlorine | 0,08 | 1,29 | 1,89 |
 
-Với điện của thế giới, ammonia từ nước là cách tệ nhất trong năm cách, và tệ hơn rất xa. Ở Na Uy nó đứng thứ hai từ trên xuống. Không dòng nào khác xê dịch nhiều đến thế, vì không cách nào khác cần nhiều điện đến thế.
+Với điện của thế giới, ammonia từ nước là cách tệ nhất trong năm cách, và tệ hơn rất xa. Ở Na Uy nó là cách tốt thứ hai. Không dòng nào khác xê dịch nhiều đến thế, vì không cách nào khác cần nhiều điện đến thế.
 
 Chữ số cuối của bạn có thể lệch một đơn vị, vì bảng thứ nhất đã được làm tròn.
 

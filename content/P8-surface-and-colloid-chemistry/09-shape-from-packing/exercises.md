@@ -24,7 +24,7 @@ You are to choose a surfactant for balls, and for balls only.
 
 - *(a)* How large must the head be for one tail, and how large for two?
 - *(b)* Which of the two is easier to find? Think of the size of a sulfate, a phosphate or a sugar.
-- *(c)* A lipid of a cell wall loses one of its two tails. What does the piece that is left like to make, and why is a cell in danger from it?
+- *(c)* A lipid of a cell membrane loses one of its two tails. What does the piece that is left like to make, and why is a cell in danger from it?
 - *(d)* Why does the length of the tail stand nowhere in your answers?
 :::
 

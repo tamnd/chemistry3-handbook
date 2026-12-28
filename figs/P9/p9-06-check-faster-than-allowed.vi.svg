@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="183.67pt" viewBox="0 0 339.92 183.67">
 <!-- figure p9-06-check-faster-than-allowed from figs/P9/p9-06-rates.py, function faster; fig:qch-check-faster -->
-<metadata id="m3-figure">{"name": "p9-06-check-faster-than-allowed", "source": "figs/P9/p9-06-rates.py", "function": "faster", "labels": ["fig:qch-check-faster"], "sha256": "5d29eda202a9cb0d98d218188783b4c6b2979509a5f6054096d72796a0ca2eb4", "kind": "graph", "sidecar": "b286d2af341bf67f94fd7dcfa90b52eb23e91d9a76da6485172c6495ff20c7a1", "alt": "Two lines of open rings that begin at 1. Dye A with a lifetime of 20 nanoseconds reaches 2 at 10 millimoles in a litre. Dye B with a lifetime of 2 nanoseconds reaches 3 at 10 millimoles in a litre."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-check-faster-than-allowed", "source": "figs/P9/p9-06-rates.py", "function": "faster", "labels": ["fig:qch-check-faster"], "sha256": "5d29eda202a9cb0d98d218188783b4c6b2979509a5f6054096d72796a0ca2eb4", "kind": "graph", "sidecar": "25e8817b676c7f6dcefecb876c2ee84a278fc56710bcd34e75a79af9e7a256ec", "alt": "Two lines of open rings that begin at 1. Dye A with a lifetime of 20 nanoseconds reaches 2 at 10 millimoles in a litre. Dye B with a lifetime of 2 nanoseconds reaches 3 at 10 millimoles in a litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="169.27pt" viewBox="0 0 320.84 169.27">
 <!-- figure p9-05-check-unknown-dye from figs/P9/p9-05-reference.py, function unknown; fig:qyd-check-unknown -->
-<metadata id="m3-figure">{"name": "p9-05-check-unknown-dye", "source": "figs/P9/p9-05-reference.py", "function": "unknown", "labels": ["fig:qyd-check-unknown"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "graph", "sidecar": "f442d92f212a75362dcaebda5039e47a913c4c68c87c1d83160ff2a69454e70c", "alt": "Two straight lines through zero with open marks. At the share 0.10 the reference stands at 300 counts and the other dye at 120 counts."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-check-unknown-dye", "source": "figs/P9/p9-05-reference.py", "function": "unknown", "labels": ["fig:qyd-check-unknown"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "graph", "sidecar": "08109039a9542a3cc3d2d47cb628a52d1d60fa4a54a540d22ad2df6e3e8c15b2", "alt": "Two straight lines through zero with open marks. At the share 0.10 the reference stands at 300 counts and the other dye at 120 counts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

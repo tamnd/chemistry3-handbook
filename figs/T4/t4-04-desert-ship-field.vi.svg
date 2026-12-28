@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="226.87pt" viewBox="0 0 372.4 226.87">
 <!-- figure t4-04-desert-ship-field from figs/T4/t4-04-desert-ship-field.py, function way; fig:hab-desert-ship-field -->
-<metadata id="m3-figure">{"name": "t4-04-desert-ship-field", "source": "figs/T4/t4-04-desert-ship-field.py", "function": "way", "labels": ["fig:hab-desert-ship-field"], "sha256": "7ae4ceaf5d414d791515aa78cedea48b47d393e7546414294cfd995638b31e2f", "kind": "map", "sidecar": "63b68a6f4aa6025d0c589739fe81c7d7a0382eb6d5c13e21948aa82460edfa27", "alt": "A map of the Atlantic Ocean with South America, Africa and Europe. A line begins at the desert coast of northern Chile, goes south round Cape Horn, then north through the whole Atlantic to the mouth of the Elbe in Germany."}</metadata>
+<metadata id="m3-figure">{"name": "t4-04-desert-ship-field", "source": "figs/T4/t4-04-desert-ship-field.py", "function": "way", "labels": ["fig:hab-desert-ship-field"], "sha256": "1004029a9de1a3028a8adca9d947430cfdfa823ff9c05b297f109bdd7aed691a", "kind": "map", "sidecar": "63b68a6f4aa6025d0c589739fe81c7d7a0382eb6d5c13e21948aa82460edfa27", "alt": "A map of the Atlantic Ocean with South America, Africa and Europe. A line begins at the desert coast of northern Chile, goes south round Cape Horn, then north through the whole Atlantic to the mouth of the Elbe in Germany."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

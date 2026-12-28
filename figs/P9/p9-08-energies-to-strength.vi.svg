@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-08-energies-to-strength from figs/P9/p9-08-squares.py, function strength; fig:nap-energies-to-strength -->
-<metadata id="m3-figure">{"name": "p9-08-energies-to-strength", "source": "figs/P9/p9-08-squares.py", "function": "strength", "labels": ["fig:nap-energies-to-strength"], "sha256": "1f3d64374fe47403d440981402f1c711f76e2a6c18565663033fb87760b6aea8", "kind": "graph", "sidecar": "c92b2c0e6f46c200c3fea3afdd29015cdd3ab0265fc7cc23cc550390752e3765", "alt": "The fall of the acid constant in units against the difference of the energies of light from 0 to 50 kilojoules per mole. A straight line rises from zero to 8.8. Four measured dots: fluorescein at 10 and 0.1, 2-naphthol at 36 and 6.7, 7-hydroxycoumarin at 40 and 7.4, pyranine at 42 and 6.8."}</metadata>
+<metadata id="m3-figure">{"name": "p9-08-energies-to-strength", "source": "figs/P9/p9-08-squares.py", "function": "strength", "labels": ["fig:nap-energies-to-strength"], "sha256": "1f3d64374fe47403d440981402f1c711f76e2a6c18565663033fb87760b6aea8", "kind": "graph", "sidecar": "39e727b5f67019ba9c71d815b72aadc7758224ee11ed7a7c8e3c3fcad00d45ca", "alt": "The fall of the acid constant in units against the difference of the energies of light from 0 to 50 kilojoules per mole. A straight line rises from zero to 8.8. Four measured dots: fluorescein at 10 and 0.1, 2-naphthol at 36 and 6.7, 7-hydroxycoumarin at 40 and 7.4, pyranine at 42 and 6.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

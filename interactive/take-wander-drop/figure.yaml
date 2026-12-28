@@ -1,0 +1,65 @@
+# E4, chapter 12. The same 48 dots of metal in three steps: take, wander, drop. The reader goes from step to step and can take one step away.
+# The numbers are invented: 40 of the 48 dots move, 8 stay in the rock. The sum is 48 each time. The still picture is figs/E4/e4-12-opening.py (take wander drop).
+inputs:
+  - key: step
+    label: {en: "Step: 1 take, 2 wander, 3 drop", vi: "Bước: 1 lấy, 2 đi, 3 rơi"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: missing
+    label: {en: "Missing: 0 nothing, 1 take, 2 wander, 3 drop", vi: "Bước bị thiếu: 0 không thiếu, 1 lấy, 2 đi, 3 rơi"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: rock
+    label: {en: "Dots in the rock", vi: "Số chấm trong đá"}
+    digits: 0
+  - key: way
+    label: {en: "Dots on the way", vi: "Số chấm trên đường đi"}
+    digits: 0
+  - key: place
+    label: {en: "Dots in one place", vi: "Số chấm ở một chỗ"}
+    digits: 0
+  - key: sea
+    label: {en: "Dots in the sea", vi: "Số chấm trong biển"}
+    digits: 0
+say:
+  start:
+    en: "The metal is spread through the rock. The water comes and begins to take it up."
+    vi: "Kim loại nằm rải rác trong đá. Nước đi tới và bắt đầu lấy nó."
+  wander:
+    en: "The water has taken 40 dots and carries them up. The rock keeps 8."
+    vi: "Nước đã lấy 40 chấm và mang chúng lên. Đá giữ lại 8 chấm."
+  ore:
+    en: "The metal falls in one place. No dot was made. This place is an ore."
+    vi: "Kim loại rơi xuống ở một chỗ. Không có chấm nào được tạo ra thêm. Chỗ này là quặng."
+  not-taken:
+    en: "Nothing takes up the metal. The water goes by, and the metal stays spread."
+    vi: "Không có gì lấy kim loại. Nước chảy qua, còn kim loại vẫn nằm rải rác."
+  not-carried:
+    en: "The open dots are loose, but nothing carries them. They stay where they were let go."
+    vi: "Các chấm rỗng đã rời ra, nhưng không có gì mang chúng đi. Chúng nằm lại nơi được thả ra."
+  not-dropped:
+    en: "Nothing makes the metal fall. It goes on to the sea and gets thinner and thinner."
+    vi: "Không có gì làm kim loại rơi xuống. Nó đi tiếp ra biển và ngày càng loãng."
+# By hand: 48 = 8 + 40. With all three steps 40 / 48 = five sixths of the metal end in one place, and with one step missing none does.
+checks:
+  - in: {step: 1, missing: 0}
+    out: {rock: 48, way: 0, place: 0, sea: 0, say: start}
+  - in: {step: 2, missing: 0}
+    out: {rock: 8, way: 40, place: 0, sea: 0, say: wander}
+  - in: {step: 3, missing: 0}
+    out: {rock: 8, way: 0, place: 40, sea: 0, say: ore}
+  - in: {step: 3, missing: 1}
+    out: {rock: 48, way: 0, place: 0, sea: 0, say: not-taken}
+  - in: {step: 1, missing: 2}
+    out: {rock: 48, way: 0, place: 0, sea: 0, say: start}
+  - in: {step: 3, missing: 2}
+    out: {rock: 48, way: 0, place: 0, sea: 0, say: not-carried}
+  - in: {step: 2, missing: 3}
+    out: {rock: 8, way: 40, place: 0, sea: 0, say: wander}
+  - in: {step: 3, missing: 3}
+    out: {rock: 8, way: 0, place: 0, sea: 40, say: not-dropped}

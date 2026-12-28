@@ -96,12 +96,12 @@ Hai dung dịch chứa một ít aspirin. Một dung dịch có pH 2,0, dung d�
 :::
 
 ::: exercise exr:nbr-string-lengths {level=2 kind=data}
-Hãy dùng @fig:nbr-chain-length và luỹ thừa −1,46 của nó. Mọi giá trị đều là phần của giá trị ở 20 mắt xích.
+Hãy dùng @fig:nbr-chain-length và số mũ −1,46 của nó. Mọi giá trị đều là phần của giá trị ở 20 mắt xích.
 
 1. Ở 60 mắt xích còn lại bao nhiêu?
 2. Ở bao nhiêu mắt xích thì còn lại một phần mười?
-3. Một mạch đi lang thang không theo kế hoạch sẽ có luỹ thừa −1,5. Câu trả lời của bạn cho câu 2 thay đổi bao nhiêu?
-4. Một mạch có nhiều điện tích cùng dấu có những luỹ thừa xuống đến −2,1. Còn lại bao nhiêu khi đi từ 20 đến 40 mắt xích? Vì sao điện tích lại làm mất nhiều hơn?
+3. Một mạch đi lang thang không theo kế hoạch sẽ có số mũ −1,5. Câu trả lời của bạn cho câu 2 thay đổi bao nhiêu?
+4. Một mạch có nhiều điện tích cùng dấu có những số mũ xuống đến −2,1. Còn lại bao nhiêu khi đi từ 20 đến 40 mắt xích? Vì sao điện tích lại làm mất nhiều hơn?
 :::
 
 ::: exercise exr:nbr-cleaning-bottle {level=2 kind=context}

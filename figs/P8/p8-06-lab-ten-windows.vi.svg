@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p8-06-lab-ten-windows from figs/P8/p8-06-plots.py, function sheet; fig:bet-lab-sheet -->
-<metadata id="m3-figure">{"name": "p8-06-lab-ten-windows", "source": "figs/P8/p8-06-plots.py", "function": "sheet", "labels": ["fig:bet-lab-sheet"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "sidecar": "478be1b4d9f1369b3949198cb5ab0c4d964307828e65cda4cc70b460915b780c", "alt": "An empty sheet for the data lab. Below is the relative pressure from 0 to 0.4, at the left the area from 140 to 240 square metres per gram. Ten rows wait for ten windows."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-lab-ten-windows", "source": "figs/P8/p8-06-plots.py", "function": "sheet", "labels": ["fig:bet-lab-sheet"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "sidecar": "c51cfdb4dcc2cb3b5772be65be40b1c29a01973addbae89d5efbc02012c37c40", "alt": "An empty sheet for the data lab. Below is the relative pressure from 0 to 0.4, at the left the area from 140 to 240 square metres per gram. Ten rows wait for ten windows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

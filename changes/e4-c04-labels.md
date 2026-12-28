@@ -1,0 +1,1 @@
+- Safety: In the lab with the salt ice of E4 Chapter 4 the cups get their warning labels before they go into the freezer, and everybody at home is told.

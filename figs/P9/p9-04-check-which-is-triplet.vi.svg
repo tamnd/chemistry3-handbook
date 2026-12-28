@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure p9-04-check-which-is-triplet from figs/P9/p9-04-spins.py, function which; fig:aft-check-triplet -->
-<metadata id="m3-figure">{"name": "p9-04-check-which-is-triplet", "source": "figs/P9/p9-04-spins.py", "function": "which", "labels": ["fig:aft-check-triplet"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "drawing", "sidecar": "0bdf96a974e42e6cb33fe5c98f0d0825a7b6b232af6bd7e069b8116fde0b81ad", "alt": "Four pictures, each with a lower and an upper line for two orbitals. A: two arrows on the lower line, one up and one down. B: one arrow up on each line. C: two arrows up on the lower line. D: one arrow up on the lower line and one arrow down on the upper line."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-check-which-is-triplet", "source": "figs/P9/p9-04-spins.py", "function": "which", "labels": ["fig:aft-check-triplet"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "drawing", "sidecar": "d260df596425e2d338bbc2b7265a1669b727b23a1975310d683212d1ac3a5e6d", "alt": "Four pictures, each with a lower and an upper line for two orbitals. A: two arrows on the lower line, one up and one down. B: one arrow up on each line. C: two arrows up on the lower line. D: one arrow up on the lower line and one arrow down on the upper line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

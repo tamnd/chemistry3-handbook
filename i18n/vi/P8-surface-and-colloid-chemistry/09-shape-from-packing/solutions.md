@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:pck-shapes
 1. A có $p = 0{,}21/0{,}75 = 0{,}28$: một quả cầu. B có $0{,}21/0{,}48 = 0{,}44$: một cái que. C có $0{,}42/0{,}60 = 0{,}70$: một tấm phẳng. D có $0{,}42/1{,}00 = 0{,}42$: một cái que, dù nó có hai đuôi.
 2. Hình dạng giữ nguyên, vì $v/l$ giữ nguyên. Quả cầu to ra, bán kính có thể đến 2,43 nm thay cho 1,67, và nó có chỗ cho 117 cái đuôi chứ không phải 56.
-3. Nửa quả cầu, với 0,63 nm² trở lên cho mỗi đầu. Nhưng các đầu ở đâu trong chất lỏng cũng như nhau, nên đầu que luôn phải tốn một cái giá.
+3. Nửa quả cầu, với 0,63 nm² trở lên cho mỗi đầu. Nhưng các đầu ở đâu trong chất lỏng cũng như nhau, nên hai đầu que lúc nào cũng tốn năng lượng.
 4. Giới hạn cho biết các đuôi cho phép điều gì. Với 0,30 thì tấm phẳng được phép, và que cũng vậy. Quả cầu thắng vì nó nhỏ nhất trong ba hình.
 :::
 
@@ -300,7 +300,7 @@ Trên giấy mà mỗi bước bằng nhau ứng với một số lần như nha
 :::
 
 ::: answer exr:pck-time-to-forget
-*(a)* Có, nên một khoảng thời gian là đủ. *(b)* 80 Pa và 0,40 s. *(c)* 32 Pa·s. *(d)* 37 nm. *(e)* Tấm lưới vẫn dày như trước và gỡ ra nhanh gấp năm lần.
+*(a)* Có, nên một khoảng thời gian là đủ. *(b)* 80 Pa và 0,40 s. *(c)* 32 Pa·s. *(d)* 37 nm. *(e)* Tấm lưới vẫn có số mắt như trước và gỡ ra nhanh gấp năm lần.
 :::
 
 ::: solution exr:pck-time-to-forget

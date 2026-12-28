@@ -6,7 +6,7 @@ title: A Reaction with a Warm Heart
 
 Our rock has garnet, kyanite, feldspar and quartz, and it has dark mica too. Kyanite by itself tells us little. We want two numbers, so we need two reactions that crossed in this rock.
 
-Which reactions are good? Imagine a reaction as a line on the map of temperature and pressure. On the line it is in balance. If the line stands upright, then the balance says "about 650 °C", whatever the pressure was. If the line lies flat, it says "about 0.9 GPa" and does not care much about the heat. Lines that run across the map at an angle of the third kind say a little about both, and that is worth less.
+Which reactions are good? Imagine a reaction as a line on the map of temperature and pressure. On the line it is in balance. If the line stands upright, then the balance says "about 650 °C", whatever the pressure was. If the line lies flat, it says "about 0.9 GPa" and does not care much about the heat. A line somewhere between the two says a little about both, and that is worth less.
 
 ::: definition def:gba-geothermometer (Geothermometer) {lean="none: a definition, with nothing to prove"}
 A **geothermometer** is a balance between minerals that depends strongly on temperature and only a little on pressure. From the recipes of the minerals one computes the temperature at which they were last in balance.
@@ -33,7 +33,7 @@ You know the answer from ice and steam. The slope of a line of balance is $\Delt
 Entropy, volume and slope for five reactions of this chapter, for the moles in the equation as written, computed from [@robie1995].
 :::
 
-The unit needs a moment. One J/K over one cm³ is one MPa for each kelvin. The reactions in @fig:gba-entropy-and-volume have slopes near 2 MPa/K. An error of 50 °C moves them by 0.1 GPa, and that is not much. All five are better pressure gauges than thermometers. This surprises many people for graphite and diamond. Its two numbers are both small, but only their ratio counts.
+The unit needs a moment. One J/K over one cm³ is one MPa for each kelvin. The reactions in @fig:gba-entropy-and-volume have slopes of 1 to 2.5 MPa/K, up or down. An error of 50 °C moves them by about 0.1 GPa, and that is not much. All five are better pressure gauges than thermometers. This surprises many people for graphite and diamond. Its two numbers are both small, but only their ratio counts.
 
 Look at the signs too. Andalusite becomes sillimanite with more entropy and *less* volume. So its line falls to the right in @fig:gba-three-fields. It is the only one in the table that does.
 
@@ -53,7 +53,7 @@ For the check above. The numbers belong to no real minerals.
 
 Now we need a reaction with hardly any change of volume. The best idea is one in which nothing new is built. Two crystals only swap guests.
 
-Iron and magnesium are such guests. Both ions have the charge 2+ and nearly the same size, so they can sit in the same seats. Garnet has seats for them, and so has biotite, the dark mica. If one magnesium ion goes from garnet to mica, one iron ion comes back:
+Iron and magnesium are such guests. Both ions have the charge 2+ and nearly the same size, so they can sit in the same seats. Garnet has seats for them, and so has biotite, the dark mica. If one magnesium ion goes from garnet to mica, one iron ion comes back. That is the way of cooling. Heat drives the trade the other way, and we write it in that direction:
 $$ \ce{Fe3Al2Si3O12 + KMg3AlSi3O10(OH)2 <=> Mg3Al2Si3O12 + KFe3AlSi3O10(OH)2}. $$ {#eq:gba-trade}
 On the left stand the iron garnet and the magnesium mica, on the right the magnesium garnet and the iron mica. The volume grows by only 2.45 cm³, less than one percent [@robie1995].
 

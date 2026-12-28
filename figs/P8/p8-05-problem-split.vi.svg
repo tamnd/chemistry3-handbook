@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure p8-05-problem-split from figs/P8/p8-05-problems.py, function split; fig:sts-problem-split -->
-<metadata id="m3-figure">{"name": "p8-05-problem-split", "source": "figs/P8/p8-05-problems.py", "function": "split", "labels": ["fig:sts-problem-split"], "sha256": "b903688610e7c9b32e5416edf4e070f05ec21e9542a0bb3960e09fcb9dde391c", "kind": "mechanism", "sidecar": "c8e61412d297c3bf4cb96e31f50c10972c7f19ba745d874e6ae1af2630a21908", "alt": "A molecule of two atoms comes down to a row of seats. Beside it, the same molecule has split, and its two atoms sit on two seats next to each other."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-problem-split", "source": "figs/P8/p8-05-problems.py", "function": "split", "labels": ["fig:sts-problem-split"], "sha256": "b903688610e7c9b32e5416edf4e070f05ec21e9542a0bb3960e09fcb9dde391c", "kind": "mechanism", "sidecar": "0ed8056f90f2f12e379d8e576e4381a8ba7f57ed9d0d166f5a961a82756f9de8", "alt": "A molecule of two atoms comes down to a row of seats. Beside it, the same molecule has split, and its two atoms sit on two seats next to each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

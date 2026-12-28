@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure p9-05-check-old-paper from figs/P9/p9-05-reference.py, function old_paper; fig:qyd-check-old -->
-<metadata id="m3-figure">{"name": "p9-05-check-old-paper", "source": "figs/P9/p9-05-reference.py", "function": "old_paper", "labels": ["fig:qyd-check-old"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "drawing", "sidecar": "f442d92f212a75362dcaebda5039e47a913c4c68c87c1d83160ff2a69454e70c", "alt": "Four notes. A: 0.72 at 254 nm against the iron counter with 1.25. B: 0.72 at 254 nm with a detector. C: 0.40 at 366 nm against the iron counter with 1.26. D: 0.95 at 254 nm against the iron counter with 1.25, for a first step that can happen once for each photon."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-check-old-paper", "source": "figs/P9/p9-05-reference.py", "function": "old_paper", "labels": ["fig:qyd-check-old"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "drawing", "sidecar": "08109039a9542a3cc3d2d47cb628a52d1d60fa4a54a540d22ad2df6e3e8c15b2", "alt": "Four notes. A: 0.72 at 254 nm against the iron counter with 1.25. B: 0.72 at 254 nm with a detector. C: 0.40 at 366 nm against the iron counter with 1.26. D: 0.95 at 254 nm against the iron counter with 1.25, for a first step that can happen once for each photon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,13 @@
+key: shanks2012
+type: report
+authors: [W.C. Pat Shanks, Roland Thurston]
+title: "Volcanogenic Massive Sulfide Occurrence Model, Chapter C of Mineral Deposit Models for Resource Assessment"
+publisher: U.S. Geological Survey
+number: Scientific Investigations Report 2010-5070-C
+year: 2012
+url: https://pubs.usgs.gov/sir/2010/5070/c/SIR10-5070-C.pdf
+accessed: 2026-12-28
+open: true
+note: "A public report, edited by the two named. Read in the parts on vents, chimneys, the TAG field, the time a deposit needs and the fluid inclusions of Table 14-2."
+uses:
+  E4/12: "The way of sea water through the floor of the sea, the tonnes and grades of the TAG mound, zinc in fluid inclusions, and how long an average deposit takes."

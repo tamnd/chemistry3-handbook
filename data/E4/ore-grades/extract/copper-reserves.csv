@@ -1,0 +1,8 @@
+edition,reserves_Mt,year,mined_Mt,mined_is
+2020,870,2019,20.4,count
+2021,870,2020,20.6,count
+2022,880,2021,21.2,count
+2023,890,2022,21.9,count
+2024,1000,2023,22.6,count
+2025,980,2024,23.0,count
+2026,980,2025,23.0,estimate

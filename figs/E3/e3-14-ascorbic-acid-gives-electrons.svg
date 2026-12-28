@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure e3-14-ascorbic-acid-gives-electrons from figs/E3/e3-14-vitamins.py, function electrons; fig:trl-two-forms -->
-<metadata id="m3-figure">{"name": "e3-14-ascorbic-acid-gives-electrons", "source": "figs/E3/e3-14-vitamins.py", "function": "electrons", "labels": ["fig:trl-two-forms"], "sha256": "9e5888e3a37fd5e754cfb787e6def41b9ac6c910319c6ab95005ac436503cd8b", "kind": "structure", "alt": "Left, the structure of ascorbic acid: a ring of five with one oxygen, a C=O group, a double bond with two OH groups, and a side chain with two OH groups. An arrow to the right with minus two electrons and minus two hydrogen ions. Right, dehydroascorbic acid: the double bond in the ring has gone and three C=O groups stand side by side. Under them the formulas C6H8O6 and C6H6O6."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-ascorbic-acid-gives-electrons", "source": "figs/E3/e3-14-vitamins.py", "function": "electrons", "labels": ["fig:trl-two-forms"], "sha256": "3de7493065909c944b4d6141f8015fa236fb335dfb1768b1627a5e20afd4403a", "kind": "structure", "alt": "Left, the structure of ascorbic acid: a ring of five with one oxygen, a C=O group, a double bond with two OH groups, and a side chain with two OH groups. An arrow to the right with minus two electrons and minus two hydrogen ions. Right, dehydroascorbic acid: the double bond in the ring has gone and three C=O groups stand side by side. Under them the formulas C6H8O6 and C6H6O6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

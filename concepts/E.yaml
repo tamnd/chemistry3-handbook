@@ -1060,7 +1060,7 @@
     vi: mỏ quặng
   forms:
     en: [ore deposits]
-  home: E4/12-ores
+  home: E4/12-ores/01-how-many-times
   prerequisites: [enrichment-factor]
 - id: hydrothermal-fluid
   term:
@@ -1068,7 +1068,7 @@
     vi: dung dịch nhiệt dịch
   forms:
     en: [hydrothermal fluids]
-  home: E4/12-ores
+  home: E4/12-ores/03-hot-salt-water
   prerequisites: [ore-deposit]
 - id: rock-carbon-cycle
   term:

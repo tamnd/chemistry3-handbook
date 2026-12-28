@@ -17,11 +17,11 @@ Why does nobody see it happen? In diamond each carbon atom holds four neighbours
 ::: example ex:gba-diamond (How deep does a diamond begin?)
 Below an old continent it is 950 °C at 150 km. Is diamond stable there? And from which depth on?
 
-*The line.* The tables give 3.68 GPa at 950 °C, with constant volumes.
+*The line.* The tables give 3.67 GPa at 950 °C, with constant volumes. Measurements put the line a little higher, near 4.2 GPa (@sec:gba-notes-differ).
 
-*The depth.* Most of this column is mantle rock, so we take 3.3 g/cm³: $h = 102 \times 3.68/3.3 = \qty{114}{km}$.
+*The depth.* Most of this column is mantle rock, so we take 3.3 g/cm³: $h = 102 \times 3.67/3.3 = \qty{113}{km}$. With 4.2 GPa it is 130 km.
 
-*The place.* At 150 km the pressure is about 4.5 GPa [@wikipediadiamond2026]. This is above 3.68, so diamond is the stable form there.
+*The place.* At 150 km the pressure is about 4.5 GPa [@wikipediadiamond2026]. This is above both numbers, so diamond is the stable form there.
 
 *What does it tell us?* A stone that carries a diamond, grown in the usual way, has seen more than 100 km of depth. Most natural diamonds come from 150 to 250 km. They are one to three and a half billion years old [@wikipediadiamond2026], older than most of the ground that we walk on.
 :::

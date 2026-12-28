@@ -1,0 +1,62 @@
+title: Những liên kết đứt ra
+budget: 42
+concepts: [norrish-reactions, photodegradation]
+figures:
+  - p9-10-opening-a-brittle-chair
+  - p9-10-three-views-a-ketone-breaks
+  - p9-10-photons-against-bonds
+  - p9-10-enough-is-not-always
+  - p9-10-a-gas-that-calms
+  - p9-10-check-has-it-enough
+  - p9-10-where-the-light-goes-in
+  - p9-10-road-one
+  - p9-10-road-two
+  - p9-10-which-road
+  - p9-10-check-products
+  - p9-10-cage-in-a-liquid
+  - p9-10-gas-liquid-solid
+  - p9-10-check-cage
+  - p9-10-light-only-at-the-door
+  - p9-10-dark-after-the-flash
+  - p9-10-where-plastic-takes-light
+  - p9-10-round-with-oxygen
+  - p9-10-one-cut-half-the-length
+  - p9-10-chalk-and-cracks
+  - p9-10-check-old-newspaper
+  - p9-10-three-protectors
+  - p9-10-titanium-dioxide-has-two-faces
+  - p9-10-summary-ticket-road-cage
+  - p9-10-error-heat-did-it
+  - p9-10-lab-three-strips
+  - p9-10-lab-scale
+  - p9-10-problem-two-ketones
+  - p9-10-problem-lines-that-bend
+sources:
+  - nistpieces2026
+  - cox1989
+  - wagman1968
+  - link2025
+  - wikipedianorrish2026
+  - tadic2001
+  - wikipediacageeffect2026
+  - qiu2024
+  - wikipediaquantumyield2026
+  - norrish1949
+  - norrish1967
+  - wikipediaphotooxidation2026
+  - sciscione2025
+  - wikipedianewsprint2026
+  - feller1982
+  - wikipediapolymerstabilizer2026
+  - wikipediahals2026
+  - wikipediatitaniumdioxide2026
+  - blitz2006
+  - blitz2004
+  - pubchem2026
+  - nhscarbonmonoxide2025
+sims: []
+data: [acetone-helium]
+source: content/P9-photochemistry/10-bonds-that-break/chapter.yaml
+source_hash: 288a4375
+translator: agent:vi-2026-12
+reviewed_by: ""

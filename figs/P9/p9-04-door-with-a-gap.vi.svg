@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-04-door-with-a-gap from figs/P9/p9-04-maps.py, function door; fig:aft-door -->
-<metadata id="m3-figure">{"name": "p9-04-door-with-a-gap", "source": "figs/P9/p9-04-maps.py", "function": "door", "labels": ["fig:aft-door"], "sha256": "42b6d6d4b28d7d49d90115bd7d081c7fb971dd7ccc8716c7c3b6633d1e5d3782", "kind": "drawing", "sidecar": "4078c9e4d8b3257e2ae62d01e2eab23818a6540743231107248f9957d640fa8f", "alt": "Three doors with light behind them. An open door: singlet to singlet, 10 to the 6 to 10 to the 9 per second. A shut door: the pure rule for a change of spin, zero. A door with a small gap: a real molecule, 10 to the minus 1 to 10 to the 2 per second."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-door-with-a-gap", "source": "figs/P9/p9-04-maps.py", "function": "door", "labels": ["fig:aft-door"], "sha256": "42b6d6d4b28d7d49d90115bd7d081c7fb971dd7ccc8716c7c3b6633d1e5d3782", "kind": "drawing", "sidecar": "7ce7e81bb6facd7b25e229c03573516f31ca04485c8a5da2d5a5f10ad50d9d9c", "alt": "Three doors with light behind them. An open door: singlet to singlet, 10 to the 6 to 10 to the 9 per second. A shut door: the pure rule for a change of spin, zero. A door with a small gap: a real molecule, 10 to the minus 1 to 10 to the 2 per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

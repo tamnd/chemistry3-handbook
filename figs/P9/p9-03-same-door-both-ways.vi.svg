@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p9-03-same-door-both-ways from figs/P9/p9-03-pictures.py, function door; fig:glo-same-door -->
-<metadata id="m3-figure">{"name": "p9-03-same-door-both-ways", "source": "figs/P9/p9-03-pictures.py", "function": "door", "labels": ["fig:glo-same-door"], "sha256": "9bc2e49b84ac0d7a857c66e573a8490546fc556f955ac0f1ec170d4f14a3a364", "kind": "story", "sidecar": "0c1376a784c96049525c49462ab79bfacb67a675408dc6018b1f3ccc1b9aec85", "alt": "Two pairs of rooms, one above the other in each pair. Left, a wide door between them: thick arrows go up and down, with the words strong absorption and short wait. Right, a narrow door: thin arrows go up and down, with the words weak absorption and long wait."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-same-door-both-ways", "source": "figs/P9/p9-03-pictures.py", "function": "door", "labels": ["fig:glo-same-door"], "sha256": "9bc2e49b84ac0d7a857c66e573a8490546fc556f955ac0f1ec170d4f14a3a364", "kind": "story", "sidecar": "482c0fc79b94643a9c8f4b461d4b87544e527e6f1e906e283eb7de527aa98ba5", "alt": "Two pairs of rooms, one above the other in each pair. Left, a wide door between them: thick arrows go up and down, with the words strong absorption and short wait. Right, a narrow door: thin arrows go up and down, with the words weak absorption and long wait."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

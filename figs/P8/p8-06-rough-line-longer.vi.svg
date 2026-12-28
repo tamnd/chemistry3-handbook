@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p8-06-rough-line-longer from figs/P8/p8-06-pictures.py, function coast; fig:bet-coast -->
-<metadata id="m3-figure">{"name": "p8-06-rough-line-longer", "source": "figs/P8/p8-06-pictures.py", "function": "coast", "labels": ["fig:bet-coast"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "drawing", "sidecar": "0c9bedcf3c73e0721c7570a8f87953a5e2e1fe69d22a14f1a1ac9f5a6107594f", "alt": "The same rough line two times. Above, five long rulers cut across the bays. Below, 28 short rulers go into the bays, and laid in a row they are longer."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-rough-line-longer", "source": "figs/P8/p8-06-pictures.py", "function": "coast", "labels": ["fig:bet-coast"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "drawing", "sidecar": "712f81384a593bcad5763815a592283d9f23697a2d8d2dcfbc9e2e0a5e535091", "alt": "The same rough line two times. Above, five long rulers cut across the bays. Below, 28 short rulers go into the bays, and laid in a row they are longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

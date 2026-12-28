@@ -14,7 +14,7 @@ So from the first years on, everybody in the field could know that radium harms 
 
 Dust from the work lay on everything in the shed. Marie Curie's papers from the 1890s are still kept in boxes lined with lead [@wikipediacurie2026]. *After so long a time?* You can do this sum now. From 1898 to 2026 it is 128 years, and radium has 1,600:
 
-$$\left(\frac{1}{2}\right)^{128/1600} = 0.946.$$
+$$\left(\frac{1}{2}\right)^{128/1600} = \qty{0.946}{}.$$
 
 Of a hundred radium atoms that fell on a page in 1898, about 95 are still there. She died in 1934 of an illness of the blood that is put down to the rays [@nobelcurie1911; @wikipediacurie2026]. No source can say which of the rays it was, those of radium or the X-rays of her years in the war hospitals.
 

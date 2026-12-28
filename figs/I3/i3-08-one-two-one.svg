@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-08-one-two-one from figs/I3/i3-08-label.py, function bars; fig:mig-one-two-one -->
-<metadata id="m3-figure">{"name": "i3-08-one-two-one", "source": "figs/I3/i3-08-label.py", "function": "bars", "labels": ["fig:mig-one-two-one"], "sha256": "3043ef04372a33a416a6f45f42aca184c53a0da6d6406dc6e3da1a37922f3564", "kind": "graph", "alt": "Two groups of bars. If the methyl group walks, 25 percent have no mark, 50 percent have it cis and 25 percent trans. If carbon monoxide moves, it is 25, 75 and 0 percent."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-one-two-one", "source": "figs/I3/i3-08-label.py", "function": "bars", "labels": ["fig:mig-one-two-one"], "sha256": "d430200782e5d2193c583ae8a85414935eabe93f990748fc7aeb08a9dc58890d", "kind": "graph", "alt": "Two groups of bars. If the methyl group walks, 25 percent have no mark, 50 percent have it cis and 25 percent trans. If carbon monoxide moves, it is 25, 75 and 0 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

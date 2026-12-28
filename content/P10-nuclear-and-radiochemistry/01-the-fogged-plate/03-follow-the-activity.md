@@ -18,7 +18,7 @@ Marie Curie began to work in this way in 1897 [@curielecture1911]. Her plates we
 
 *Is this a lot or a little?* An ampere is a coulomb in each second, and an electron carries $1.602\times 10^{-19}$ coulomb. So
 
-$$\frac{2.3\times 10^{-11}}{1.602\times 10^{-19}} = 1.4\times 10^{8}$$
+$$\frac{\qty{2.3e-11}{}}{\qty{1.602e-19}{}} = \qty{1.4e8}{}$$
 
 electrons reach the plate in each second. For a lamp that is nothing. For somebody who wants to notice single changes in a lump of metal it is a gift, because each ray is made louder many thousand times.
 
@@ -78,7 +78,7 @@ One gram of uranium has $1.24\times 10^{4}$ decays in each second, and one gram 
 
 A tonne is $10^{6}$ g, so the uranium has $10^{6}\times 1.24\times 10^{4} = 1.24\times 10^{10}$ decays in a second. The radium must have the same number:
 
-$$m = \frac{1.24\times 10^{10}\ \text{decays per second}}{3.66\times 10^{10}\ \text{decays per second and gram}} = 0.34\ \text{g}.$$
+$$m = \frac{\qty{1.24e10}{}\ \text{decays per second}}{\qty{3.66e10}{}\ \text{decays per second and gram}} = \qty{0.34}{}\ \text{g}.$$
 
 *Check:* in the lecture of 1911 it is "a few decigrams per ton" [@curielecture1911]. Her ton is not ours. It is a ton of what a factory leaves over when it has taken the uranium out of an ore, and that ore was not pure uranium. So only the size can agree, and it does: tenths of a gram, and neither grams nor milligrams.
 :::

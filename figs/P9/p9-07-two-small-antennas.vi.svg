@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-07-two-small-antennas from figs/P9/p9-07-pictures.py, function antennas; fig:rul-antennas -->
-<metadata id="m3-figure">{"name": "p9-07-two-small-antennas", "source": "figs/P9/p9-07-pictures.py", "function": "antennas", "labels": ["fig:rul-antennas"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "sidecar": "eb39f6038713d1f178f10a4994571934099feb6318e1dff6c0099e39ad76c3a5", "alt": "The giver stands at the left with an arrow for its dipole and curved field lines around it that are thick near it and thin farther away. The taker stands in the field with its own arrow. Under the picture a bar of 5 nanometres is compared with a wave of 500 nanometres, which would be one hundred times as long."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-two-small-antennas", "source": "figs/P9/p9-07-pictures.py", "function": "antennas", "labels": ["fig:rul-antennas"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "sidecar": "a01d3e872472b80a1fafdf462393dd730e98cc1b86ff4e7c947f1db72c91e93b", "alt": "The giver stands at the left with an arrow for its dipole and curved field lines around it that are thick near it and thin farther away. The taker stands in the field with its own arrow. Under the picture a bar of 5 nanometres is compared with a wave of 500 nanometres, which would be one hundred times as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

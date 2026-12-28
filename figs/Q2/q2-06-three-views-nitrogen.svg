@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure q2-06-three-views-nitrogen from figs/Q2/q2-06-three-views-nitrogen.py, function f; fig:ens-three-views -->
-<metadata id="m3-figure">{"name": "q2-06-three-views-nitrogen", "source": "figs/Q2/q2-06-three-views-nitrogen.py", "function": "f", "labels": ["fig:ens-three-views"], "sha256": "a3608e075dbfca484d65b125439392b38886557bc09b59b637490e23d0218322", "kind": "three-views", "alt": "Three fields. Left: a glass bottle that looks empty and is full of air. Middle: molecules of nitrogen; one flies along an arrow, one turns about its middle, and in one the two atoms swing on a spring. Right: a sheet with three lines: mass 28.0061 u, constant of turning 1.9896 per centimetre, wave 2330 per centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-three-views-nitrogen", "source": "figs/Q2/q2-06-three-views-nitrogen.py", "function": "f", "labels": ["fig:ens-three-views"], "sha256": "5752c6ca09d03ecadd78a9a412270dd9e0f78cb1a9db56a06ab6e35af1f5f66e", "kind": "three-views", "alt": "Three fields. Left: a glass bottle that looks empty and is full of air. Middle: molecules of nitrogen; one flies along an arrow, one turns about its middle, and in one the two atoms swing on a spring. Right: a sheet with three lines: mass 28.0061 u, constant of turning 1.9896 per centimetre, wave 2330 per centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

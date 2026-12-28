@@ -1,0 +1,13 @@
+key: cox1986
+type: report
+authors: [Dennis P. Cox, Donald A. Singer]
+title: "Mineral Deposit Models"
+publisher: U.S. Geological Survey
+number: Bulletin 1693
+year: 1986
+url: https://pubs.usgs.gov/bul/1693/report.pdf
+accessed: 2026-12-28
+open: true
+note: "A public report with 85 descriptions of types of deposits, and with grades and sizes for many of them. Appendix B, on pages 293 to 301, has means, standard deviations and numbers of deposits. Twelve types are in data/E4/ore-grades."
+uses:
+  E4/12: "Typical grades and sizes of the ore types, and the rocks, minerals and temperatures on the ten cards."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-02-nuclei-stand-still from figs/P9/p9-02-times.py, function nuclei; fig:jab-nuclei -->
-<metadata id="m3-figure">{"name": "p9-02-nuclei-stand-still", "source": "figs/P9/p9-02-times.py", "function": "nuclei", "labels": ["fig:jab-nuclei"], "sha256": "6d2306438dfe99d08f7fc5f8c7a5e2d8a371658c1d90cd0c38c1f5eb0b39abff", "kind": "drawing", "sidecar": "905db61441b74f050f6d99eaa3d4c866a86e4c49b0a68f4af3d01ce713005752", "alt": "Three fields with two atoms and a cloud. Before: a narrow cloud between the atoms. One femtosecond after: the cloud is wide and has a new shape, and the atoms stand on the same two dashed lines. Some hundred femtoseconds after: the atoms have moved apart from the dashed lines, and arrows show their swing."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-nuclei-stand-still", "source": "figs/P9/p9-02-times.py", "function": "nuclei", "labels": ["fig:jab-nuclei"], "sha256": "6d2306438dfe99d08f7fc5f8c7a5e2d8a371658c1d90cd0c38c1f5eb0b39abff", "kind": "drawing", "sidecar": "1954c2be5c8ca1f303de0db38173506778abdc530909c8ad76a87b254647c82e", "alt": "Three fields with two atoms and a cloud. Before: a narrow cloud between the atoms. One femtosecond after: the cloud is wide and has a new shape, and the atoms stand on the same two dashed lines. Some hundred femtoseconds after: the atoms have moved apart from the dashed lines, and arrows show their swing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

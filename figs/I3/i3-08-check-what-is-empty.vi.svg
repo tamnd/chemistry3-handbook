@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="97.27pt" viewBox="0 0 378.1 97.27">
 <!-- figure i3-08-check-what-is-empty from figs/I3/i3-08-stories.py, function check_empty; fig:mig-check-empty -->
-<metadata id="m3-figure">{"name": "i3-08-check-what-is-empty", "source": "figs/I3/i3-08-stories.py", "function": "check_empty", "labels": ["fig:mig-check-empty"], "sha256": "a50d9affe01701d8bd6d4f418e50571c8cbc1f7c0cdd9eb08a73ef4382fe0e96", "kind": "mechanism", "sidecar": "1154c7e562dfc4219a476871c75423eb84f6cd623e38041f6c8bc3515820b895", "alt": "Three complexes A, B and C. A has a methyl group, four carbon monoxide and a free corner. B has an acetyl group and five carbon monoxide. C has an acetyl group, four carbon monoxide and a free corner."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-check-what-is-empty", "source": "figs/I3/i3-08-stories.py", "function": "check_empty", "labels": ["fig:mig-check-empty"], "sha256": "c7da94838c57708814cef0b70c8a20c6fe203cbcad7f0035eebb6b2dd3c453ef", "kind": "mechanism", "sidecar": "1154c7e562dfc4219a476871c75423eb84f6cd623e38041f6c8bc3515820b895", "alt": "Three complexes A, B and C. A has a methyl group, four carbon monoxide and a free corner. B has an acetyl group and five carbon monoxide. C has an acetyl group, four carbon monoxide and a free corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

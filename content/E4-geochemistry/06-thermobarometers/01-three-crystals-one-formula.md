@@ -52,7 +52,7 @@ Which crystal of $\ce{Al2SiO5}$ has the lowest Gibbs energy at each temperature 
 
 @fig:gba-three-fields is the result. We call 1 GPa what weather people would call 10,000 bar. Kyanite has the high pressures, sillimanite the high temperatures, and andalusite the corner with little depth and little heat.
 
-The three lines meet at 532 °C and 0.41 GPa. This is a triple point, as you know it from ice, water and steam (@def:ice-triple-point). There all three crystals can stay together. With one more degree or one more bar, one of them must go. The phase rule says the same (@eq:ice-phase-rule): one component, three phases, no freedom left.
+The three lines meet at 532 °C and 0.41 GPa. This is a triple point, as you know it from ice, water and steam (@def:ice-triple-point). There all three crystals can stay together. With one more degree or one more bar, at least one of them must go, and mostly two. The phase rule says the same (@eq:ice-phase-rule): one component, three phases, no freedom left.
 
 ::: example ex:gba-three-side-by-side (Three crystals side by side)
 In a rock all three crystals lie side by side, and no one of them eats another. How deep was the rock, and how fast did it get warmer on the way down?

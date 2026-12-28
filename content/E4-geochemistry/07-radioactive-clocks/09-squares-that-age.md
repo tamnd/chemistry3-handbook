@@ -82,7 +82,7 @@ Table: The lines without chance. The slope is $(1/0.75)^n - 1$ after $n$ rounds.
 
 Table: Twenty readers in a computer. The starts of single readers lie mostly within 0.5 of the mean.
 
-So two things should show in your graph, and two should not surprise you. The line gets steeper in each round, and it stays near 1 at the left end. But the four points do not lie exactly on a line, and your slope can be wrong by a third of its size.
+So two things should show in your graph, and two should not surprise you. The line gets steeper in each round, and it stays near 1 at the left end. But the four points do not lie exactly on a line, and your slope can be wrong by half of its size, in the first round even by more.
 
 *How do real clocks do better?* They have more atoms. One millionth of a gram of strontium holds almost $7 \times 10^{15}$ of them. The jumps of chance grow only like the root of the number (@law:prp-squares). So with a hundred times as many atoms the jumps are ten times smaller, compared with the whole.
 

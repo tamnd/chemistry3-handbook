@@ -1,7 +1,7 @@
 ---
 title: Một acid trong vài nanô giây
 source: content/P9-photochemistry/08-excited-molecules-are-new-molecules/01-an-acid-for-nanoseconds.md
-source_hash: 492fb76d
+source_hash: 5d0feb1f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Vậy độ mạnh của một acid không được viết trong công thức. N
 
 Có một cách nghĩ về ánh sáng nghe thì đúng mà dẫn ta đi lạc. *Ánh sáng là năng lượng. Nhiệt là năng lượng. Vậy một phân tử kích thích là một phân tử nóng.* Hãy thử điều đó bằng các con số.
 
-Giả sử photon chỉ làm phân tử nóng lên. Phân tử tối muốn giữ proton của mình: ở 25 °C, bước ấy tốn $9{,}5 \times 5{,}708$ = 54 kJ/mol. Một phân tử nóng sẽ lắc liên kết OH của mình mạnh hơn. Nó sẽ ném proton ra thường xuyên hơn một chút, và cũng nhận lại thường xuyên hơn một chút. Nó vẫn là một acid yếu, chỉ vội vàng hơn. Và trong khoảng mười picô giây, các phân tử bên cạnh trong chất lỏng đã lấy hết nhiệt đi (@sec:jab-stairs), rất lâu trước khi ánh sáng đi ra.
+Giả sử photon chỉ làm phân tử nóng lên. Phân tử tối giữ chặt proton của mình: ở 25 °C, bước ấy tốn $9{,}5 \times 5{,}708$ = 54 kJ/mol. Một phân tử nóng sẽ lắc liên kết OH của mình mạnh hơn. Nó sẽ ném proton ra thường xuyên hơn một chút, và cũng nhận lại thường xuyên hơn một chút. Nó vẫn là một acid yếu, chỉ vội vàng hơn. Và trong khoảng mười picô giây, các phân tử bên cạnh trong chất lỏng đã lấy hết nhiệt đi (@sec:jab-stairs), rất lâu trước khi ánh sáng đi ra.
 
 Người ta không thấy như thế. Phân tử kích thích nằm ở bậc thấp nhất của S₁, mát như nước quanh nó, và nó là một acid *mạnh*.
 
@@ -79,7 +79,7 @@ Người ta không thấy như thế. Phân tử kích thích nằm ở bậc th
 Một phân tử nóng ở bên trái và một phân tử kích thích ở bên phải. Phân tử nóng có đám mây cũ và rung lắc. Phân tử kích thích thì yên và có một đám mây mới.
 :::
 
-*Nhiệt thay đổi việc xảy ra thường đến đâu. Ánh sáng thay đổi chính cái gì đang ở đó.* Nhiệt cho cùng một phân tử nhiều cú đẩy hơn, và phân tử đến cùng những chỗ cũ sớm hơn. Ánh sáng đặt một phân tử khác vào chỗ ấy, trong một lúc, với những ý muốn khác. Nếu nóng mãi lên, 2-naphthol sẽ vỡ ra từng mảnh trước khi trở thành một acid mạnh.
+*Nhiệt thay đổi việc xảy ra thường đến đâu. Ánh sáng thay đổi chính cái gì đang ở đó.* Nhiệt cho cùng một phân tử nhiều cú đẩy hơn, và phân tử đến cùng những chỗ cũ sớm hơn. Ánh sáng đặt một phân tử khác vào chỗ ấy, trong một lúc, với những đối tác khác. Nếu nóng mãi lên, 2-naphthol sẽ vỡ ra từng mảnh trước khi trở thành một acid mạnh.
 
 ::: misconception mis:nap-hot (Phân tử kích thích là phân tử nóng)
 *Vì sao người ta nghĩ vậy.* Cả hai có nhiều năng lượng hơn phân tử lúc trước, và cuối cùng thì năng lượng của phần lớn photon đúng là trở thành nhiệt.

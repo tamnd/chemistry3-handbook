@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p8-07-problem-filter-plate from figs/P8/p8-07-plots.py, function plate; fig:por-problem-plate -->
-<metadata id="m3-figure">{"name": "p8-07-problem-filter-plate", "source": "figs/P8/p8-07-plots.py", "function": "plate", "labels": ["fig:por-problem-plate"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "f5ea2ccf0363c8f372aad749f126bd77aabf11a224f33ffa456b10635e1cde50", "alt": "Volume of mercury against the pressure. A first step at 0.03 megapascals reaches 0.30 millilitres per gram, a second one at 15 megapascals reaches 0.40."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-problem-filter-plate", "source": "figs/P8/p8-07-plots.py", "function": "plate", "labels": ["fig:por-problem-plate"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "562433b53069be0307b9be2fc345076c4828ff734fc0d7e17d1ba2b5eb1c5e24", "alt": "Volume of mercury against the pressure. A first step at 0.03 megapascals reaches 0.30 millilitres per gram, a second one at 15 megapascals reaches 0.40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

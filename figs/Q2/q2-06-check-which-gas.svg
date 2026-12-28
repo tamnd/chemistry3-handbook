@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-06-check-which-gas from figs/Q2/q2-06-check-which-gas.py, function f; fig:ens-check-which-gas -->
-<metadata id="m3-figure">{"name": "q2-06-check-which-gas", "source": "figs/Q2/q2-06-check-which-gas.py", "function": "f", "labels": ["fig:ens-check-which-gas"], "sha256": "cef8e7bfe01efbb4851ca60318d167bfcc8d4a3b1f1ca1a1685c0f1eeff22c06", "kind": "graph", "alt": "Four bars without names. A has flight 144.9 and turning 43.8. B has flight 154.8 and nothing else. C has flight 156.0, turning 54.7 and a small part of shaking, 3.0. D has flight 150.4 and turning 41.2."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-check-which-gas", "source": "figs/Q2/q2-06-check-which-gas.py", "function": "f", "labels": ["fig:ens-check-which-gas"], "sha256": "119c103fd7a6872e427af37d482255fc188f785443b6c324a47dbd2d7bc3fad6", "kind": "graph", "alt": "Four bars without names. A has flight 144.9 and turning 43.8. B has flight 154.8 and nothing else. C has flight 156.0, turning 54.7 and a small part of shaking, 3.0. D has flight 150.4 and turning 41.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

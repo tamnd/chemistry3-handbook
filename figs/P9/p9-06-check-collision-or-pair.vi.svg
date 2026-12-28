@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-06-check-collision-or-pair from figs/P9/p9-06-pairs.py, function which; fig:qch-check-pair -->
-<metadata id="m3-figure">{"name": "p9-06-check-collision-or-pair", "source": "figs/P9/p9-06-pairs.py", "function": "which", "labels": ["fig:qch-check-pair"], "sha256": "8f02c819ca2ab095b4e380d67aad3046c1f0c9819026c7d0f5f205e7d4308939", "kind": "graph", "sidecar": "742f91eb8c3a5610d0f3d25d3f9c88caf757151b2db7d807252a42ec1eec6419", "alt": "Two plots against the partner from 0 to 20 millimoles in a litre. Left the filled squares of the brightness and the open rings of the lifetime both rise along one line from 1 to 1.6 at 20. Right the squares rise from 1 to 3 at 20, and the rings stay at 1."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-check-collision-or-pair", "source": "figs/P9/p9-06-pairs.py", "function": "which", "labels": ["fig:qch-check-pair"], "sha256": "8f02c819ca2ab095b4e380d67aad3046c1f0c9819026c7d0f5f205e7d4308939", "kind": "graph", "sidecar": "8806d72cbfc5e6ff97dc74ad676902ea3287aa903fe7757306d73b056b58cebd", "alt": "Two plots against the partner from 0 to 20 millimoles in a litre. Left the filled squares of the brightness and the open rings of the lifetime both rise along one line from 1 to 1.6 at 20. Right the squares rise from 1 to 3 at 20, and the rings stay at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

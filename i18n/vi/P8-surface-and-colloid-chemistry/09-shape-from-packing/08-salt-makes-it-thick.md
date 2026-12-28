@@ -47,7 +47,7 @@ Hãy dành hai giờ. Trong đó có nửa giờ chỉ để đợi.
 Bên trái: sáu cốc có cùng lượng nước và cùng lượng nước rửa bát, cốc sau nhiều muối hơn cốc trước. Bên phải: cái đĩa nằm nghiêng. Cạnh thấp nằm trong khay, còn cạnh cao gác lên một cái cốc úp ngược.
 :::
 
-1. **Các nhãn.** Viết THÍ NGHIỆM, KHÔNG UỐNG lên cả bảy cốc. Trên sáu cốc, viết 0, 0,2, 0,4, 0,6, 0,8 và 1,0. Cốc thứ bảy dành cho nước rửa bát. Dùng ống tiêm cho 30 mL nước máy vào cốc này, dùng bút đánh dấu mực nước, rồi đổ nước đi.
+1. **Các nhãn.** Viết THÍ NGHIỆM, KHÔNG UỐNG lên cả bảy cốc. Trên sáu cốc, viết 0; 0,2; 0,4; 0,6; 0,8 và 1,0. Cốc thứ bảy dành cho nước rửa bát. Dùng ống tiêm cho 30 mL nước máy vào cốc này, dùng bút đánh dấu mực nước, rồi đổ nước đi.
 2. **Nước.** Dùng ống tiêm cho 3 mL nước máy vào mỗi cốc trong sáu cốc.
 3. **Muối.** Cân muối trên một mảnh giấy nhỏ và cho vào mỗi cốc đúng số gam ghi trên nhãn. Khuấy chậm cho đến khi bạn không còn thấy hạt nào. Ở cốc cuối, việc này mất vài phút.
 4. **Nước rửa bát.** Người lớn rót nước rửa bát vào cốc thứ bảy đến vạch đã đánh dấu rồi đóng chai lại. Hút nó lên bằng chính ống tiêm ấy và cho 4 mL chảy vào mỗi cốc trong sáu cốc. Trong cốc thứ bảy còn lại một ít, và không ai dùng nó vào việc gì khác. Khuấy chậm từng cốc trong hai phút, từ cốc 0 đến cốc 1,0, không làm bọt. Tráng thìa trà sau mỗi cốc.

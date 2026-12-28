@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.28pt" height="205.27pt" viewBox="0 0 377.28 205.27">
 <!-- figure i3-08-answer-two-labels from figs/I3/i3-08-problems.py, function answer; fig:mig-two-labels-answer -->
-<metadata id="m3-figure">{"name": "i3-08-answer-two-labels", "source": "figs/I3/i3-08-problems.py", "function": "answer", "labels": ["fig:mig-two-labels-answer"], "sha256": "08434076f3beff769d8fe25eef717ee49e9d227e57deed78a7a5ddb609e5e144", "kind": "mechanism", "alt": "Two rows with four products each. In row A one mark opposite the methyl group or two marks beside it. In row B one mark beside the methyl group, or two marks of which one is opposite."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-answer-two-labels", "source": "figs/I3/i3-08-problems.py", "function": "answer", "labels": ["fig:mig-two-labels-answer"], "sha256": "1ab7566f062b9ff6edd73b0c321c396c07edce74458d46fd79c5c48b7998b929", "kind": "mechanism", "alt": "Two rows with four products each. In row A one mark opposite the methyl group or two marks beside it. In row B one mark beside the methyl group, or two marks of which one is opposite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

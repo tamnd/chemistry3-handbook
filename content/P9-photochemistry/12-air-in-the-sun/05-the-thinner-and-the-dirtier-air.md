@@ -65,7 +65,7 @@ How many of a hundred rounds of NO end ozone, at 40 km and at 20 km?
 *The rates.* At 40 km and 250 K, $k[\ce{O}] = 1.1\times 10^{-2}$ s⁻¹. At 20 km and 217 K it is $2.8\times 10^{-5}$ s⁻¹.
 
 *The shares.*
-$$ \frac{1.1\times 10^{-2}}{1.1\times 10^{-2} + 0.8\times 10^{-2}} = 0.58, \qquad \frac{2.8\times 10^{-5}}{2.8\times 10^{-5} + 8\times 10^{-3}} = 0.0035. $$
+$$ \frac{\qty{1.1e-2}{}}{\qty{1.1e-2}{} + \qty{0.8e-2}{}} = \qty{0.58}{}, \qquad \frac{\qty{2.8e-5}{}}{\qty{2.8e-5}{} + 8\times 10^{-3}} = \qty{0.0035}{}. $$
 
 *What this means.* At 40 km more than half of the rounds end ozone. At 20 km it is one in three hundred, and in the other 299 a violet photon has undone the work. *Whether a molecule is an enemy of ozone depends on the floor and on the light, and not only on the molecule.*
 :::

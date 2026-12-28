@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-08-same-face from figs/I3/i3-08-alkene.py, function face; fig:mig-same-face -->
-<metadata id="m3-figure">{"name": "i3-08-same-face", "source": "figs/I3/i3-08-alkene.py", "function": "face", "labels": ["fig:mig-same-face"], "sha256": "e5ec27fa546b1e4341b60506b4d78b66da93886a192f23f332a22e3eb0a42aa7", "kind": "mechanism", "sidecar": "beace28eb9a63dfdfe29403b4a115c05153e42cc1a63e11ede9c4de7da67fc8e", "alt": "Two flat alkenes. On the left the metal and the hydrogen atom both come from above. On the right the metal comes from above and the hydrogen atom from below, and this drawing has a cross."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-same-face", "source": "figs/I3/i3-08-alkene.py", "function": "face", "labels": ["fig:mig-same-face"], "sha256": "0630604d71cb3fa34bc62d6bc3fd9dc9df7ac8001ba77865a439a72a30f092f0", "kind": "mechanism", "sidecar": "beace28eb9a63dfdfe29403b4a115c05153e42cc1a63e11ede9c4de7da67fc8e", "alt": "Two flat alkenes. On the left the metal and the hydrogen atom both come from above. On the right the metal comes from above and the hydrogen atom from below, and this drawing has a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
