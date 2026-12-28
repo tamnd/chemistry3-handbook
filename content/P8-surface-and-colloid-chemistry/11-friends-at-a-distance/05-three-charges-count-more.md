@@ -62,10 +62,12 @@ Then why do the measured points lie so low? Because the ions do more than fill t
 An ion with three or four charges near a surface with many opposite charges feels a strong pull, and it may sit down *on* the skin. Then the charge of the grain itself gets smaller. The hill sinks for two reasons at once.
 
 ::: figure fig:dlv-ions-that-stick {fig=p8-11-ions-that-stick width=1}
-A plus grain and an ion that sticks to it. With a little of it, some charge is left. With more, the charge is gone, and grains clump. With still more, the grain has turned to the other sign, and grains push each other off again.
+A plus grain and an ion that sticks to it. With a little of it, some charge is left. With more, the charge is gone, and grains clump. With still more, the grain has turned to the other sign, and grains push each other off again. Below: the zeta potential of plastic balls against the amount of an ion that sticks. Measured, data from [@cao2018data].
 :::
 
 One can see it in the walk of the plastic balls. In a salt with $\ce{Fe(CN)6^3-}$ they go to the minus side at first, as plus grains do. Near 0.0004 mol/L they hardly move. In 0.003 mol/L they walk the other way [@galli2020data]. And where they do not move, there they clump, for they have no charge left to push with.
+
+It does not even take three charges. Tianchi Cao and his colleagues gave plastic balls with a plus charge an ion with a single minus charge that is large and greasy, tetraphenylborate. It likes the skin of the plastic better than the water. With 0.001 mmol/L of it the balls had about +78 mV. Near 0.025 mmol/L they had none, and there they clumped at each meeting. With 10 mmol/L they had −77 mV and stayed apart, and only at several hundred mmol/L they clumped again [@cao2018data].
 
 So there can be *too much* of a good thing. A salt that sticks clears the water at one dose and leaves it cloudy at a higher one, and only a great deal more salt clears it again. A works that doses its water must find the narrow place between too little and too much. This is one more reason for the row of jars.
 

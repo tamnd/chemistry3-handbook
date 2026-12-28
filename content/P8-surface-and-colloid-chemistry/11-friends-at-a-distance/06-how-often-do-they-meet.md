@@ -42,7 +42,7 @@ Look at the time once more: ten times fewer grains need ten times longer. This i
 
 In a river and in a works the dance gets help. A slow stirring brings large pieces together that dance too little (@def:tap-flocculation).
 
-## A hill is a number of knocks {#sec:dlv-number-of-knocks}
+## A hill is a count of knocks {#sec:dlv-number-of-knocks}
 
 With a hill most meetings end in nothing. The grains come near, turn round and dance away.
 
@@ -57,7 +57,7 @@ For the model grain the top of the hill counts as about 0.33 nm wide. That makes
 | Salt in mmol/L | Hill in $k_\mathrm{B}T$ | $W$ | Half time with $10^{16}$ grains in 1 m³ |
 | ---: | ---: | ---: | --- |
 | 200 | 3.6 | 1.1 | 17 s |
-| 150 | 8.3 | 7.6 | 2 minutes |
+| 150 | 8.3 | 7.5 | 2 minutes |
 | 120 | 12 | 230 | 1 hour |
 | 100 | 15 | 4100 | 19 hours |
 | 50 | 25 | $1.3\times10^8$ | 66 years |

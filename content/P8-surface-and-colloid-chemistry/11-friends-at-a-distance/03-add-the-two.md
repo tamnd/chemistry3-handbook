@@ -42,7 +42,7 @@ Do not trust a formula that you have not added up once. Take our model grain: $r
 The table as a graph. Each stick of the push goes up, each stick of the pull goes down, and the points are the sums. Join the points and you have the curve of this chapter.
 :::
 
-What happened? Far out both are small, and the pull wins by a little, because one over $h$ outlives every exponential. In the middle the push wins. Very near the pull wins again, because one over $h$ grows without end and the push does not. So there is a *hill*, and behind the hill a deep *hole*.
+What happened? Far out both are small, and the pull wins by a little, because one over $h$ outlives every exponential. In the middle the push wins. Close to the touch the pull wins again, because one over $h$ grows without end and the push does not. So there is a *hill*, and behind the hill a deep *hole*.
 
 ::: theorem thm:dlv-sum (The energy of two grains) {lean="none: the sum of two models"}
 For two equal grains with the radius $r$ and the gap $h \ll r$
