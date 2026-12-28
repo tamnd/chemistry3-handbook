@@ -6,7 +6,7 @@ title: Paper lab, squares that agree
 
 This is a game with the logic of a magnet and no magnet in it. Each square of a net is a small moment, and it has two directions: a cross is up, an empty square is down. A square knows only its near neighbours. Can order come from this?
 
-::: lab lab:dom-squares-that-agree (Squares that agree) {kind=activity materials="paper, pencil, eraser"}
+::: lab lab:dom-squares-that-agree (Squares that agree) {kind=activity materials="paper 1 piece" kit=kitchen}
 **Guess first.** At the start 28 of the 60 pairs of neighbours agree. After 60 tries with the cold rule there are ______ pairs. With the hot rule there are ______ pairs.
 
 You need paper, a pencil and an eraser. Draw two nets of 6 by 6 squares and copy the crosses of @fig:dom-lab-squares-that-agree into both.
