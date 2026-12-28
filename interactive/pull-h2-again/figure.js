@@ -44,7 +44,7 @@ chbFigure("pull-h2-again", (function () {
       var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', i, e, r, x;
       for (i = 0; i < 5; i++) {
         e = -1.2 + i / 10;
-        out += '<line class="grid" x1="46" x2="289" y1="' + py(e).toFixed(1) + '" y2="' + py(e).toFixed(1) + '"/>' + text("num", 42, py(e) + 4, e.toFixed(1).replace("-", "\u2212"), "end");
+        out += '<line class="grid" x1="46" x2="289" y1="' + py(e).toFixed(1) + '" y2="' + py(e).toFixed(1) + '"/>' + text("num", 42, py(e) + 4, e.toFixed(1).replace("-", "\u2212").replace(".", vi ? "," : "."), "end");
       }
       for (r = 2; r <= 10; r += 2) out += text("num", px(r), 199, String(r));
       out += '<line class="axis" x1="46" x2="289" y1="183" y2="183"/><line class="axis" x1="46" x2="46" y1="30" y2="183"/>';
@@ -52,7 +52,7 @@ chbFigure("pull-h2-again", (function () {
       out += line(0, RED, "6 3") + line(1, BROWN, "7 2 2 2") + line(2, GREEN, "");
       [[m.one, RED], [m.two, BROWN], [m.all, GREEN]].forEach(function (q) { out += '<circle cx="' + px(v.R).toFixed(1) + '" cy="' + py(q[0]).toFixed(1) + '" r="4" fill="' + q[1] + '"/>'; });
       out += text("num", 46, 18, vi ? "năng lượng, hartree" : "energy, hartree", "start") + text("num", 167, 218, vi ? "khoảng cách, bohr" : "distance, bohr");
-      out += text("num", 375, 18, vi ? "tỉ phần của hai cấu hình" : "shares of the two");
+      out += text("num", 375, 18, vi ? "phần góp của hai cấu hình" : "shares of the two");
       [100 - m.share, m.share].forEach(function (s, k) {
         x = 325 + 60 * k;
         out += '<rect x="' + x + '" y="' + (183 - 1.3 * s).toFixed(1) + '" width="40" height="' + (1.3 * s).toFixed(1) + '" fill="' + BROWN + '" fill-opacity="' + (k ? 0.75 : 0.45) + '"/>';

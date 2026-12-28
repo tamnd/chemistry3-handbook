@@ -1,0 +1,12 @@
+key: pdb4y4p
+type: dataset
+authors: ["Yury S. Polikanov", "Sergey V. Melnikov", "Dieter Söll", "Thomas A. Steitz"]
+title: "4Y4P: Crystal structure of the Thermus thermophilus 70S ribosome with rRNA modifications and bound to mRNA and A-, P- and E-site tRNAs at 2.5 Å resolution"
+publisher: Protein Data Bank
+year: 2015
+url: https://www.rcsb.org/structure/4Y4P
+accessed: 2026-12-28
+open: true
+note: "The entry was read, and lengths and counts of atoms were computed from the file. CC0. The three transfer RNAs carry no amino acids in this crystal."
+uses:
+  B3/09: "The three places, the distances between them, and who stands near the new bond."

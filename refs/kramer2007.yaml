@@ -1,0 +1,13 @@
+key: kramer2007
+type: article
+authors: ["E. B. Kramer", "P. J. Farabaugh"]
+title: "The frequency of translational misreading errors in E. coli is largely determined by tRNA competition"
+journal: "RNA"
+volume: "13"
+year: 2007
+pages: "87-96"
+doi: 10.1261/rna.294907
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "One wrong word in 1000 to 10,000, and why words differ."

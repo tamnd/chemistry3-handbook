@@ -1,0 +1,13 @@
+key: steitzjakes1975
+type: article
+authors: ["J. A. Steitz", "K. Jakes"]
+title: "How ribosomes select initiator regions in mRNA: base pair formation between the 3' terminus of 16S rRNA and the mRNA during initiation of protein synthesis in Escherichia coli"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "72"
+year: 1975
+pages: "4734-4738"
+doi: 10.1073/pnas.72.12.4734
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "Message and RNA of the ribosome were found as a pair."

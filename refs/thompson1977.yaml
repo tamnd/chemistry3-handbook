@@ -1,0 +1,13 @@
+key: thompson1977
+type: article
+authors: ["R. C. Thompson", "P. J. Stone"]
+title: "Proofreading of the codon-anticodon interaction on ribosomes"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "74"
+year: 1977
+pages: "198-202"
+doi: 10.1073/pnas.74.1.198
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "An experiment on the ribosome that found the second test and its price in GTP."
