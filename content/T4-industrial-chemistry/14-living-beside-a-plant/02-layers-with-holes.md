@@ -29,13 +29,13 @@ No layer is perfect. A gauge drifts, a person gets tired, a siren is heard by no
 
 *The plan.* If the layers fail independently of each other, the chances are multiplied (@sec:cha-chance).
 
-$$ P = 0.1\times0.1\times0.1\times0.1 = 0.0001 . $$ {#eq:rtk-independent}
+$$ P = \qty{0.1}{}\times\qty{0.1}{}\times\qty{0.1}{}\times\qty{0.1}{} = \qty{0.0001}{} . $$ {#eq:rtk-independent}
 
 One danger in ten thousand gets through. Four poor layers make one good wall.
 
 Now let there be a common cause. In 1 case of 100 one single event takes all four layers away, for instance a cut in the budget or a night without power. The other 99 cases are as before.
 
-$$ P = 0.01 + 0.99\times0.0001 = 0.0101 . $$ {#eq:rtk-common}
+$$ P = \qty{0.01}{} + \qty{0.99}{}\times\qty{0.0001}{} = \qty{0.0101}{} . $$ {#eq:rtk-common}
 
 *Look back.* One danger in a hundred gets through, and not one in ten thousand. The common cause is rare, and still it gives nearly the whole result. A fifth layer of the same kind would change almost nothing. *Layers help as much as they are different.*
 :::
@@ -77,7 +77,7 @@ This is the law for rare events with the count zero (@eq:cha-poisson). In $t$ ye
 
 *The plan.* Put the numbers into @eq:rtk-none.
 
-$$ \mathrm{e}^{-0.23\times10} = \mathrm{e}^{-2.3} = 0.10 . $$
+$$ \mathrm{e}^{-\qty{0.23}{}\times10} = \mathrm{e}^{-\qty{2.3}{}} = \qty{0.10}{} . $$
 
 So 1 in 10. This is the solution of the question from the beginning. For twenty years it is $\mathrm{e}^{-4.6} = 0.01$, 1 in 100.
 
