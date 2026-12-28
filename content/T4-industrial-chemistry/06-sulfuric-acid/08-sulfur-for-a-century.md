@@ -40,13 +40,13 @@ The lines cross between 1978 and 1985. Year by year, the mines gave 6.4 million 
 
 Look at how it happened. The new line did not jump. It was the old one that fell by a third in one year. When less sulfur is needed, a mine stops. A refinery cannot stop. Whoever has no choice stays on the market, and whoever has one leaves it.
 
-The clean-up grew fastest between 1970 and 1980, by about 2.6 million tonnes. A law for clean air was passed in the United States in 1970, and more gas and oil with sulfur in it was used. Our table cannot tell which of these did more. A curve shows when, and seldom why.
+In the 1950s the clean-up grew by 0.6 million tonnes in ten years. From the end of the 1960s on it grew by about 2.5 in each ten years, four times as fast. The first law for clean air in the whole United States is from 1963, and stricter rules came from 1970 on [@ober2002]. But more oil and gas with sulfur in it was used in these years, too. A curve shows when, and seldom why.
 
 Together there were 10.7 million tonnes in 1974 and 9.3 in 2000. So the sulfur did not become more. *It changed its source.* In the whole world 82 million tonnes were produced in 2022 [@usgsds140], and the 32 kg of acid for each of us are made from them.
 
 ## It did not work? {#sec:cnt-century-trouble}
 
-- *Your lines cross in 1979 or 1980.* You drew a straight line from 1978 to 1985. In between, the mines stayed high for three years. A table with gaps can move a crossing by some years.
+- *Your lines cross in 1983 or 1984.* You drew a straight line from 1978 to 1985. But the mines stayed high for three more years and then fell all at once. A table with gaps can move a crossing by some years.
 - *You found the numbers in another source, and they are larger.* Look for the word "forms". Sulfur in the acid of the metal works and in pyrites is counted there, too.
 
 ## Change one thing {#sec:cnt-century-change}
