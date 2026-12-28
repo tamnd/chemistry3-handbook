@@ -1,0 +1,11 @@
+title: Sự phiên mã
+budget: 36
+concepts: [transcription, messenger-rna, rna-polymerase, promoter, transcription-factor]
+figures: [b3-06-opening-books-without-gaps, b3-06-three-views-transcription, b3-06-what-goes-in-what-comes-out, b3-06-three-uses-of-the-word-copy, b3-06-check-what-came-out, b3-06-bubble, b3-06-same-step-two-differences, b3-06-turn-the-machine, b3-06-two-strands-one-message, b3-06-walk-along-the-gene, b3-06-check-write-the-message, b3-06-beginnings-under-one-another, b3-06-picture-of-letters, b3-06-check-score-a-place, b3-06-chance-against-need, b3-06-a-part-that-finds-and-leaves, b3-06-closed-then-open, b3-06-hairpin-and-u, b3-06-weak-end, b3-06-check-remove-the-hairpin, b3-06-helpers-on-the-line, b3-06-many-weak-make-one-strong, b3-06-bead-in-the-way, b3-06-check-far-place, b3-06-paper-boxes, b3-06-data-errors-of-messages, b3-06-error-dna-becomes-rna, b3-06-problem-find-the-start, b3-06-summary-reading]
+sources: [banerjee2020, harley1987, martin1980, milo2015degrade, milo2015errors, milo2015faster, newman2016, nobelchemistry2006, pdb6alh, smithknight2012, traverse2016, uminski2026, wikipediabacterialtranscription2026, wikipediabubble2026, wikipediaecoli2026, wikipediaenhancer2026, wikipedianucleosome2026, wikipediapribnow2026, wikipediarnapolymerase2026, wikipediasigma2026, wikipediatatabox2026, wikipediatranscriptionfactor2026]
+sims: []
+data: [errors-of-messages, reading-machine]
+source: content/B3-molecular-biology-for-chemists/06-transcription/chapter.yaml
+source_hash: bb028758
+translator: agent:vi-2026-12
+reviewed_by: ""

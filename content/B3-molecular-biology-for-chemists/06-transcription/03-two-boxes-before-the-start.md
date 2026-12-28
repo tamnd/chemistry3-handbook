@@ -36,7 +36,7 @@ How often each letter of the word TATAAT stands at its place in front of the gen
 
 The first two letters and the last one are the faithful ones. The three in the middle are there in only about half of the beginnings. How many beginnings have all six? If the letters did not depend on each other, it would be
 
-$$ 0.82 \times 0.89 \times 0.52 \times 0.59 \times 0.49 \times 0.89 = 0.098 , $$
+$$ \qty{0.82}{} \times \qty{0.89}{} \times \qty{0.52}{} \times \qty{0.59}{} \times \qty{0.49}{} \times \qty{0.89}{} = \qty{0.098}{} , $$
 
 one in ten. On average a beginning has 4.2 of the six letters right. *A perfect box is the exception.* Why would a cell live with badly spelled titles? Because the spelling is a volume knob. A place that fits well is found often, and its gene is read often. A place that fits badly is found now and then. A cell does not need the same number of slips from each recipe.
 
@@ -63,7 +63,7 @@ $$ \text{chance places} = \frac{\text{letters on both strands}}{4^n} . $$ {#eq:t
 ::: example ex:trx-chance-boxes (A bag of false titles)
 *One box.* The two strands of *E. coli* have $2 \times 4.64 = 9.28$ million letters. So we expect
 
-$$ \frac{9.28 \times 10^6}{4096} = 2266 $$
+$$ \frac{\qty{9.28}{} \times 10^6}{4096} = 2266 $$
 
 places that read TATAAT and mean nothing. The right answer of the prediction was *about 2000*.
 
