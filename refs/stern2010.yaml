@@ -1,0 +1,16 @@
+key: stern2010
+type: article
+authors: [Petr Štern, Zdeňka Panovská, Jan Pokorný]
+title: "Psychorheology of Food Dispersions"
+journal: "Journal of Hydrology and Hydromechanics"
+volume: 58
+number: 1
+year: 2010
+pages: "29-35"
+doi: 10.2478/v10098-010-0004-2
+url: "https://reference-global.com/download/article/10.2478/v10098-010-0004-2.pdf"
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the three numbers of the fit for a tomato ketchup at 23 °C."
+uses:
+  P8/13: "The curve of a ketchup with a start stress."

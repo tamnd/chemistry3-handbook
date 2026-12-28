@@ -1,0 +1,12 @@
+what,value,error,unit,kind,source
+"O2 for each absorbed photon, 37 plants with C3",0.106,0.001,mol/mol,measured,bjorkman1987
+"O2 for each absorbed photon, five plants with C4",0.0692,0.004,mol/mol,measured,bjorkman1987
+"share of the photons that open traps use, 44 plants",0.832,0.004,1,measured,bjorkman1987
+share of a white lamp that one lettuce leaf takes,0.838,,1,measured,zhen2020
+share of a red and blue lamp that one lettuce leaf takes,0.927,,1,measured,zhen2020
+yield of glow of chlorophyll a in ether,0.32,,1,measured,omlcchlorophylla2026
+lifetime of the glow of a wheat leaf at work,560,30,ps,measured,noble2017
+lifetime of the glow of a wheat leaf with its traps blocked,2000,440,ps,measured,noble2017
+largest share of sunlight that plants with C3 can store,0.046,,1,computed there,zhu2008
+largest share of sunlight that plants with C4 can store,0.06,,1,computed there,zhu2008
+best share as hydrogen of 100 m2 of panels,0.0076,,1,measured,nishiyama2021

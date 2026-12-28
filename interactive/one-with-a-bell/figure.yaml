@@ -1,0 +1,57 @@
+# P10, chapter 9. A flock of 60 atoms goes from the water into a leaf. In each step each atom that is still in the water goes with the chance 0.18.
+# Six atoms are marked, and the rule is the same for them. Another flock is another start of the generator. The numbers are invented.
+# The still picture is figs/P10/p10-09-bell.py, p10-09-one-with-a-bell (flock 2, step 3).
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 12
+    step: 1
+    start: 3
+  - key: run
+    label: {en: "Flock number", vi: "Đàn số"}
+    min: 1
+    max: 20
+    step: 1
+    start: 2
+readout:
+  - key: all
+    label: {en: "All atoms, arrived", vi: "Mọi nguyên tử, đã tới"}
+    unit: "%"
+    digits: 0
+  - key: marked
+    label: {en: "Marked ones, arrived", vi: "Có đánh dấu, đã tới"}
+    unit: "%"
+    digits: 0
+  - key: gap
+    label: {en: "Difference", vi: "Hiệu số"}
+    unit: "%"
+    digits: 0
+say:
+  start:
+    en: "Nobody has gone yet. All sixty atoms are in the water."
+    vi: "Chưa nguyên tử nào đi. Cả sáu mươi nguyên tử đều ở trong nước."
+  near:
+    en: "The marked ones tell nearly the truth about the whole flock."
+    vi: "Các nguyên tử có đánh dấu cho biết gần đúng về cả đàn."
+  far:
+    en: "The marked ones are off by more than 10 percent. Six are few, and chance shows."
+    vi: "Các nguyên tử có đánh dấu lệch hơn 10 phần trăm. Sáu là ít, nên thấy rõ sự ngẫu nhiên."
+# From the same generator in Python.
+checks:
+  - in: {step: 0, run: 2}
+    out: {all: 0, marked: 0, gap: 0, say: start}
+  - in: {step: 3, run: 2}
+    out: {all: 45, marked: 50, gap: 5, say: near}
+  - in: {step: 3, run: 1}
+    out: {all: 36.666666666667, marked: 33.333333333333, gap: -3.333333333333, say: near}
+  - in: {step: 6, run: 2}
+    out: {all: 71.666666666667, marked: 66.666666666667, gap: -5, say: near}
+  - in: {step: 3, run: 9}
+    out: {all: 50, marked: 33.333333333333, gap: -16.666666666667, say: far}
+  - in: {step: 5, run: 11}
+    out: {all: 60, marked: 50, gap: -10, say: near}
+  - in: {step: 12, run: 1}
+    out: {all: 90, marked: 100, gap: 10, say: near}
+  - in: {step: 12, run: 20}
+    out: {all: 91.666666666667, marked: 100, gap: 8.333333333333, say: near}

@@ -1,0 +1,39 @@
+# T6, chapter 6. The mixture is invented: 1 W in each litre at 300 K and a barrier of 80 kJ/mol. The wall of the cube of 10 cm takes 0.6 W for each
+# litre and each degree. The filled ring is the state that lasts. The still picture is figs/T6/t6-06-warmer-wall.
+inputs:
+  - key: w
+    label: {en: "Temperature of the wall, K", vi: "Nhiệt độ của thành bình, K"}
+    min: 296
+    max: 314
+    step: 1
+    start: 300
+readout:
+  - key: n
+    label: {en: "Crossings", vi: "Số giao điểm"}
+    digits: 0
+  - key: left
+    label: {en: "Degrees left to the last wall", vi: "Số độ còn lại đến thành bình cuối cùng"}
+    digits: 1
+say:
+  two:
+    en: "Two crossings. The mixture rests at the lower one."
+    vi: "Có hai giao điểm. Hỗn hợp dừng ở giao điểm thấp hơn."
+  near:
+    en: "The two crossings come close to each other. A warmer day is enough to lose both."
+    vi: "Hai giao điểm tiến lại gần nhau. Chỉ cần một ngày nóng hơn là mất cả hai."
+  none:
+    en: "No crossing. The mixture cannot stand still at any temperature."
+    vi: "Không có giao điểm. Hỗn hợp không thể đứng yên ở nhiệt độ nào."
+checks:
+  - in: {w: 296}
+    out: {n: 2, left: 11.763163692228886, say: two}
+  - in: {w: 300}
+    out: {n: 2, left: 7.763163692228886, say: two}
+  - in: {w: 306}
+    out: {n: 2, left: 1.7631636922288862, say: near}
+  - in: {w: 307}
+    out: {n: 2, left: 0.7631636922288862, say: near}
+  - in: {w: 308}
+    out: {n: 0, left: -0.23683630777111375, say: none}
+  - in: {w: 314}
+    out: {n: 0, left: -6.236836307771114, say: none}

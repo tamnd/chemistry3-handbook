@@ -1,0 +1,13 @@
+key: wikipediafracturetoughness2026
+type: web
+title: "Fracture toughness"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Fracture_toughness"
+accessed: 2026-12-28
+open: true
+note: "Read for the table of the fracture toughness in MPa m^1/2, as aluminium 14 to 28, the alloy 7075 20 to 35, steel 4340 50, maraging steel 175, titanium alloy 84 to 107, alumina 3 to 5, soda-lime glass 0.7 to 0.8, concrete 0.2 to 1.4, PMMA 0.7 to 1.6 and polystyrene 0.7 to 1.1. The sources that the page cites were not opened."
+uses:
+  M3/04: "The toughness of glass, of aluminium and of steel."
+  M3/01: "The toughness of window glass, for the energy of a fresh crack."
+  M3/99: "The toughness of glass and of alloys of aluminium, under Table B."

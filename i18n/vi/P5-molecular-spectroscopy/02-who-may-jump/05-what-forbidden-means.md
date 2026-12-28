@@ -20,7 +20,7 @@ Năm cách mở một vạch bị cấm, mỗi cách có một ví dụ và mộ
 
 **Một điện trường.** Một điện trường từ bên ngoài làm cho bên trái và bên phải khác nhau. Khi ấy quy tắc chẵn lẻ không còn chỗ đứng. Trong một cái hộp có đáy dốc, cánh cửa từ 1 lên 3 hé ra một khe, và khe ấy lớn lên theo bình phương của trường (@exr:jmp-box-in-a-field).
 
-**Một sóng không dài vô tận.** Sóng dài hơn phân tử rất nhiều, nhưng không dài hơn vô tận. Trường ở đầu này của phân tử khác trường ở đầu kia một chút xíu. Sự khác nhau ấy kéo được vào một phân bố điện tích dương ở hai đầu và âm ở giữa. Một phân bố như thế gọi là *tứ cực*. Lực kéo yếu đến đâu? Yếu khoảng bằng tỉ số giữa chiều dài phân tử và chiều dài sóng, và với tốc độ thì bạn bình phương nó lên. Carbon monoxide: 113 pm so với 4,67 µm, bình phương lên, là 6 × 10⁻¹⁰.
+**Một sóng không dài vô tận.** Sóng dài hơn phân tử rất nhiều, nhưng không phải dài hơn đến vô tận. Trường ở đầu này của phân tử khác trường ở đầu kia một chút xíu. Sự khác nhau ấy kéo được vào một phân bố điện tích dương ở hai đầu và âm ở giữa. Một phân bố như thế gọi là *tứ cực*. Lực kéo yếu đến đâu? Yếu khoảng bằng tỉ số giữa chiều dài phân tử và chiều dài sóng, và với tốc độ thì bạn bình phương nó lên. Carbon monoxide: 113 pm so với 4,67 µm, bình phương lên, là 6 × 10⁻¹⁰.
 
 ::: example ex:jmp-door-by-a-crack (Dải tứ cực của carbon monoxide)
 Danh sách của ExoMol có cả hai loại vạch của carbon monoxide [@exomolco]. Dải nhờ lưỡng cực có diện tích 1,032 × 10⁻¹⁷ cm. Dải nhờ tứ cực, ở cùng vị trí, có 1,39 × 10⁻²⁶ cm. Tỉ số là
@@ -30,7 +30,7 @@ $$ \frac{\qty{1.39e-26}{}}{\qty{1.032e-17}{}} = \qty{1.3e-9}{}. $$
 *Nhìn lại.* Nitơ có cùng cánh cửa tứ cực ấy, và không có cánh cửa lưỡng cực nào bên cạnh. Vậy nó cũng có những vạch như thế, yếu ngang với các vạch này.
 :::
 
-**Nam châm của ánh sáng.** Sóng ánh sáng cũng có từ trường. Từ trường kéo vào các nam châm nhỏ của electron, tức là spin và quỹ đạo. Lực kéo này yếu: nam châm của một electron, đổi về cùng một đơn vị, giống như một moment lưỡng cực 0,0093 D. Bình phương lên, nó bằng 10⁻⁴ lần chỗ bám của ánh sáng ở 1 D.
+**Nam châm của ánh sáng.** Sóng ánh sáng cũng có từ trường. Từ trường kéo vào các nam châm nhỏ của electron, tức là spin và quỹ đạo. Lực kéo này yếu: nam châm của một electron, đổi về cùng một đơn vị, giống như một moment lưỡng cực 0,0093 D. Bình phương lên, nó chỉ bằng 10⁻⁴ của chỗ bám mà ánh sáng có ở 1 D.
 
 **Một dao động đúng lúc.** Một phân tử có điểm giữa hoàn hảo thì có những màu bị cấm. Nhưng nó dao động, và ở hầu hết các thời điểm nó hơi méo. Trong những lúc ấy cửa mở. Nhiều màu nhạt của các ion kim loại trong nước đến từ đây, và I2 kể chuyện của chúng.
 
@@ -44,7 +44,7 @@ Diện tích các dải của carbon monoxide, từ danh sách của ExoMol. M�
 
 Vậy làm sao thấy được một vạch yếu? Có hai cách (@fig:jmp-long).
 
-*Một đường dài.* Nếu tấm bia nhỏ đi 135 lần, hãy đặt 135 lần nhiều phân tử hơn vào đường đi của ánh sáng. Không khí ở trên đầu chúng ta dày nhiều kilômét, nên nó cho thấy những vạch mà không cái ống nào trên bàn cho thấy được.
+*Một đường dài.* Nếu tấm bia nhỏ đi 135 lần, hãy đặt số phân tử nhiều gấp 135 lần vào đường đi của ánh sáng. Không khí ở trên đầu chúng ta dày nhiều kilômét, nên nó cho thấy những vạch mà không cái ống nào trên bàn cho thấy được.
 
 *Một thời gian dài.* Cánh cửa hẹp cũng dùng được cho đường đi xuống. Một nguyên tử chỉ có con đường này thì chờ. Trong chất khí đặc nó không có thời gian, vì một nguyên tử bên cạnh va vào nó trước và lấy mất năng lượng. Trong một đám mây giữa các vì sao, nó có tất cả thời gian mà nó cần [@wikipediaforbiddenmechanism2026].
 
@@ -61,9 +61,9 @@ Giá trị trong bách khoa toàn thư là 2,9 × 10⁻¹⁵ s⁻¹ [@wikipediah
 $$ \tau = \frac{1}{\qty{2.87e-15}{s^{-1}}} = \qty{3.5e14}{s}, $$
 tức là 11 triệu năm.
 
-Trong đó, bao nhiêu là do nam châm yếu, và bao nhiêu là do màu? Với moment lưỡng cực 1 D và cùng một số sóng, chính công thức ấy cho 3,3 × 10⁻¹¹ s⁻¹, tức là một nghìn năm. Nam châm làm mất 11 600 lần. Tất cả phần còn lại là luỹ thừa ba của một con số nhỏ.
+Trong đó, bao nhiêu là do nam châm yếu, và bao nhiêu là do màu? Với moment lưỡng cực 1 D và chính số sóng ấy, chính công thức ấy cho 3,3 × 10⁻¹¹ s⁻¹, tức là một nghìn năm. Vì nam châm yếu, tốc độ giảm 11 600 lần. Tất cả phần còn lại là luỹ thừa ba của một con số nhỏ.
 
-*Nhìn lại.* Vậy mà các kính thiên văn vô tuyến nghe được vạch này từ khắp Dải Ngân Hà. Ở đó có quá nhiều nguyên tử.
+*Nhìn lại.* Vậy mà các kính thiên văn vô tuyến nghe được vạch này từ khắp Dải Ngân Hà. Ở đó có rất nhiều nguyên tử.
 :::
 
 ## Một nam châm bên trong nguyên tử {#sec:jmp-inner-magnet}

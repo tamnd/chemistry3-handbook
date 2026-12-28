@@ -1,0 +1,69 @@
+# P9, chapter 8. Which form of 2-naphthol takes the light and which one gives it, against the pH. A model with pKa 9.5 and pKa* 2.8.
+# K is the number of losses of a proton in one lifetime. The way back has K times 10 to the power of pKa* - pH.
+# The still picture is figs/P9/p9-08-acids.py, p9-08-two-glows-of-naphthol.
+inputs:
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 0
+    max: 12
+    step: 0.1
+    start: 6
+  - key: lose
+    label: {en: "Losses of the proton in one lifetime, as a power of ten", vi: "Số lần mất proton trong một thời gian sống, tính theo lũy thừa của mười"}
+    min: -2
+    max: 3
+    step: 0.1
+    start: 0
+readout:
+  - key: dark
+    label: {en: "Light that the base takes", vi: "Phần ánh sáng do bazơ hấp thụ"}
+    unit: "%"
+    digits: 1
+  - key: glow
+    label: {en: "Glow that the base gives", vi: "Phần phát sáng của bazơ"}
+    unit: "%"
+    digits: 1
+  - key: flat
+    label: {en: "Height of the flat piece", vi: "Độ cao của đoạn nằm ngang"}
+    unit: "%"
+    digits: 1
+say:
+  kept:
+    en: "The water is so acid that even most of the excited acids keep their proton or get it back. Most of the glow is from the acid."
+    vi: "Nước axit đến mức phần lớn axit kích thích vẫn giữ proton hoặc nhận lại proton. Phần lớn ánh sáng phát ra là của dạng axit."
+  slow:
+    en: "The excited acid could lose its proton, but the light comes out first. Most of the glow is from the acid."
+    vi: "Axit kích thích có thể mất proton, nhưng ánh sáng đi ra trước. Phần lớn ánh sáng phát ra là của dạng axit."
+  race:
+    en: "The loss of the proton and the light are about equally quick. You see both glows."
+    vi: "Việc mất proton và việc phát sáng nhanh gần như nhau. Bạn thấy cả hai màu phát sáng."
+  quick:
+    en: "Most of the light goes to the acid, and most of the glow is from the base. The proton left in between."
+    vi: "Axit hấp thụ phần lớn ánh sáng, còn bazơ cho phần lớn ánh sáng phát ra. Proton đã rời đi ở giữa hai bước đó."
+  ready:
+    en: "More than half of the molecules were a base before the light came. The base takes the light and gives it."
+    vi: "Hơn một nửa số phân tử đã là bazơ trước khi có ánh sáng. Bazơ vừa hấp thụ vừa phát sáng."
+# From the same formulas in Python with 40 digits.
+checks:
+  - in: {ph: 6, lose: 0}
+    out: {dark: 0.03161277976296, glow: 50.00003244603, flat: 50, say: race}
+  - in: {ph: 6, lose: 2}
+    out: {dark: 0.03161277976296, glow: 98.94839990906, flat: 99.0099009901, say: quick}
+  - in: {ph: 6, lose: -1.5}
+    out: {dark: 0.03161277976296, glow: 3.095926864459, flat: 3.065343003172, say: slow}
+  - in: {ph: 1, lose: 2}
+    out: {dark: 0.0000003162277650168, glow: 1.559922850338, flat: 99.0099009901, say: kept}
+  - in: {ph: 11, lose: -2}
+    out: {dark: 96.93465699683, glow: 96.9650069215, flat: 0.990099009901, say: ready}
+  - in: {ph: 2.8, lose: 0}
+    out: {dark: 0.00001995261916862, glow: 33.33333998421, flat: 50, say: race}
+  - in: {ph: 9.5, lose: 0.5}
+    out: {dark: 50, glow: 87.98733299445, flat: 75.9746926648, say: race}
+  - in: {ph: 0, lose: 3}
+    out: {dark: 0.00000003162277659168, glow: 0.1582382776863, flat: 99.9000999001, say: kept}
+  - in: {ph: 12, lose: -2}
+    out: {dark: 99.68476908167, glow: 99.68789017925, flat: 0.990099009901, say: ready}
+  - in: {ph: 4.3, lose: 0.6}
+    out: {dark: 0.0006309533634336, glow: 77.9539041737, flat: 79.92399910869, say: quick}
+  - in: {ph: 3.1, lose: -0.7}
+    out: {dark: 0.00003981070120642, glow: 15.35379777398, flat: 16.63375308166, say: slow}

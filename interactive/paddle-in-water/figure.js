@@ -10,6 +10,9 @@ chbFigure("paddle-in-water", (function () {
   }
   function line(c, x1, y1, x2, y2) { return '<line class="' + c + '" x1="' + x1.toFixed(1) + '" y1="' + y1.toFixed(1) + '" x2="' + x2.toFixed(1) + '" y2="' + y2.toFixed(1) + '"/>'; }
   function rect(x, y, w, h, hex, o) { return '<rect x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + h.toFixed(1) + '" fill="' + hex + '" fill-opacity="' + o + '"/>'; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -33,7 +36,7 @@ chbFigure("paddle-in-water", (function () {
       if (h > 0) out.push(rect(238, low - h, 50, h, WORK, 0.7), rect(320, low - h, 50, h, HOT, 0.7));
       out.push(text("num", 263, low - h - 6, Math.round(m.work) + " J"), text("num", 345, low - h - 6, "+" + m.rise.toFixed(3) + " K"));
       out.push(text("lab", 263, 214, vi ? "chì mất" : "lead: lost"), text("lab", 345, 214, vi ? "nước nhận" : "water: gained"));
-      return out.join("");
+      return decimals(out.join(""), t);
     }
   };
 })());

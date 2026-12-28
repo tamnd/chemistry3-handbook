@@ -1,0 +1,16 @@
+key: hurley2021
+type: article
+title: "Hydroxyaromatic Fluorophores"
+authors: [J. J. M. Hurley, Q. J. Meisner, C. Huang, L. Zhu]
+journal: "ACS Omega"
+year: 2021
+volume: "6"
+issue: "5"
+pages: "3447-3462"
+doi: 10.1021/acsomega.0c04611
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY-NC-ND 4.0: single numbers and a few words only. Read at Europe PMC (PMC7876677): wavelengths, pKa and pKa* of 2-naphthol, 7-hydroxycoumarin, pyranine and fluorescein in Table 1, and the text on 2-naphthol and pyranine."
+uses:
+  P9/99: "A line in the list of the data, on the page of credits."
+  P9/08: "The wavelengths and acid constants of four dyes in the dark and in light, the one glow of pyranine in water and its other glow in ethanol."

@@ -1,0 +1,11 @@
+key: wikipediaeffectivedose2026
+type: web
+title: "Effective dose (radiation)"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Effective_dose_(radiation)
+accessed: 2026-12-28
+open: true
+note: "Read for the weights of the International Commission on Radiological Protection of 2007 and its earlier sets. We did not open the report of the commission. The year is the year of reading."
+uses:
+  P10/06: "The weights for organs of 2007."

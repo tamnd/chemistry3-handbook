@@ -1,0 +1,16 @@
+key: yang2022alon
+type: article
+authors: [Guojian Yang, Peng Sun, Yuezhong Wang, Zitao Shi, Qingwei Yan, Shasha Li, Guoyong Yang, Ke Yang, Shijie Dun, Peng Shang, Lifen Deng, He Li, Nan Jiang]
+title: "Effects of Y2O3 and LiAl5O8 on the Microstructure and Optical Properties of Reactively Sintered AlON Based Transparent Ceramics"
+journal: Materials
+volume: 15
+number: 22
+year: 2022
+pages: 8036
+doi: 10.3390/ma15228036
+url: https://doi.org/10.3390/ma15228036
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Plates of AlON, 2 mm thick, from four mixtures: pores, grains, and the share of light that passes."
+uses:
+  M3/09: "A ceramic that lets light through when its pores are gone."

@@ -1,0 +1,11 @@
+key: wikipediageigermullertube2026
+type: web
+title: "Geiger-Müller tube"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Geiger%E2%80%93M%C3%BCller_tube"
+accessed: 2026-12-28
+open: true
+note: "The papers that the page cites were not opened."
+uses:
+  P10/04: "The usual dead time of 50 to 100 microseconds, and that a tube says nothing about the energy."

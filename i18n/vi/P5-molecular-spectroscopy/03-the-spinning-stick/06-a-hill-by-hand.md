@@ -1,7 +1,7 @@
 ---
 title: Một ngọn đồi làm bằng tay
 source: content/P5-molecular-spectroscopy/03-the-spinning-stick/06-a-hill-by-hand.md
-source_hash: ba9fbffa
+source_hash: b7b70abf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Một công thức về đám đông thì dễ tin mà khó cảm thấy. Vậy bạn hãy tự làm ra đám đông ấy. Ở 100 K, phần lớn phân tử carbon monoxide ở trạng thái quay nào? Đó là −173 °C.
+Một công thức về đám đông thì dễ tin mà khó cảm thấy. Vậy bạn hãy tự làm ra đám đông ấy. Ở 100 K, tức −173 °C, trạng thái quay nào có nhiều phân tử carbon monoxide nhất?
 
 Hãy viết hai dự đoán trước khi bắt đầu. Đỉnh của ngọn đồi nằm ở $J$ = ______. Ở trạng thái thấp nhất, $J$ = 0, có ______ phần trăm số phân tử.
 
@@ -60,6 +60,6 @@ Cộng 14 số lại được 36,3, còn tổng theo tất cả các mức là 3
 
 **Các con số nói gì.** Khi chất khí ấm lên, các phân tử trải ra trên nhiều trạng thái hơn. Mỗi trạng thái ở gần đáy mất bớt phân tử, còn những trạng thái ở cao thì được thêm. Đỉnh dời đi chậm, nhưng chân đồi ở phía xa dâng lên nhanh. Vì vậy một vạch từ $J$ cao là nhiệt kế tốt nhất.
 
-**Nếu số của bạn khác.** Nếu số phần trăm nào cũng sai cùng một số lần thì tổng bị sai. Nếu chỉ các hàng cao bị sai thì hãy nhìn số mũ: ở đó cần $J(J+1)$ chứ không phải $J^2$. Nếu các số phần trăm không giảm ở cuối bảng thì bạn đã quên dấu trừ.
+**Nếu số của bạn khác.** Nếu số phần trăm nào cũng sai theo cùng một tỉ lệ thì tổng bị sai. Nếu chỉ các hàng cao bị sai thì hãy nhìn số mũ: ở đó cần $J(J+1)$ chứ không phải $J^2$. Nếu các số phần trăm không giảm ở cuối bảng thì bạn đã quên dấu trừ.
 
 **Thay đổi một điều.** Hãy làm các hàng 0 đến 5 cho hydrogen chloride ở 298 K. Con số của nó trong số mũ là $15{,}02/298 = 0{,}0504$. $J$ nào dẫn đầu? (@exr:rgd-hill-of-hcl)

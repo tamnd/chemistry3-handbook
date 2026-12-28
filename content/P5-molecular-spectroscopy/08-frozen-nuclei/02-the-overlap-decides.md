@@ -91,7 +91,7 @@ These numbers are old friends of statistics. They tell how often a rare thing ha
 
 ::: example ex:fcp-mean-one (A mean of one step)
 Let $\bar v = 1$. *How strong are the first five bands?* The factor $\mathrm{e}^{-1}$ is 0.368. So
-$$ P_0 = 0.368, \quad P_1 = 0.368, \quad P_2 = \frac{0.368}{2} = 0.184, \quad P_3 = \frac{0.368}{6} = 0.061, \quad P_4 = \frac{0.368}{24} = 0.015. $$
+$$ P_0 = \qty{0.368}{}, \quad P_1 = \qty{0.368}{}, \quad P_2 = \frac{\qty{0.368}{}}{2} = \qty{0.184}{}, \quad P_3 = \frac{\qty{0.368}{}}{6} = \qty{0.061}{}, \quad P_4 = \frac{\qty{0.368}{}}{24} = \qty{0.015}{}. $$
 
 *Look back.* The five add up to 0.996, so hardly anything is left for the rest. The first two bands are equal. In general $P_{v+1}/P_v = \bar v/(v+1)$. The bands grow as long as $v + 1$ is smaller than the mean, and then they fall. So the strongest band is near $v = \bar v$.
 :::

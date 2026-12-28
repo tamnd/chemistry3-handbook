@@ -1,0 +1,14 @@
+key: wikipediayoungsmodulus2026
+type: web
+title: "Young's modulus"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Young%27s_modulus
+accessed: 2026-12-28
+open: true
+note: "Read for the table of moduli, as rubber 0.01 to 0.1 GPa, low density polyethylene 0.228, high density polyethylene 0.97 to 1.38, polystyrene 2.5 to 3.5, beech 9.5 to 11.9, float glass 47.7 to 83.6, aluminium 68, mother of pearl 70, brass 106, high-strength concrete 30, nylon 66 2.93, annealed copper 110, titanium 116, steel A36 200, tungsten carbide 600 to 686 and synthetic diamond 1,050 to 1,210 GPa. The sources that the page cites were not opened. It also gives human cortical bone 14 and polypropylene 1.68 GPa."
+uses:
+  M3/04: "The moduli of the ladder and of the examples."
+  M3/05: "Moduli of copper, window glass, concrete, polyethylene and nylon."
+  M3/12: "Moduli of bone, polypropylene, concrete and steel."
+  M3/99: "Values of Table B, the map."

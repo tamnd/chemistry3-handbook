@@ -11,4 +11,7 @@ doi: 10.1039/c7cp04913g
 open: false
 note: "Only the abstract was read: 1505 relative energies, 217 variations of functionals, and the sentence that many popular methods, such as B3LYP, are not part of the recommendations."
 uses:
+  Q2/02: "A large test of functionals, and the collection from which our structures and reference energies come."
+  Q2/03: "The collection from which the shape of the pair of water molecules comes."
   Q2/07: "The collection from which fifteen energies of alkane shapes and their places come."
+  Q2/12: "How large the collections of test energies are, and how many functionals ran on them."

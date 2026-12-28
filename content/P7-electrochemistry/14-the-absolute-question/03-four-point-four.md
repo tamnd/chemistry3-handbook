@@ -11,7 +11,7 @@ Look at how the two get at the proton. Through the door with mercury, the soluti
 A group of an ion and a few water molecules has no such surface. What you get, after the assumption, is the pull of much water around the ion, and the skin is left out. The authors of 2025 say it in this way: take the part of the surface out of the first number, and you get the second kind [@jinnouchi2025].
 
 If both numbers are right, then their difference *is* the skin:
-$$ \alpha - \Delta_\mathrm{hyd}G(\ce{H+}) = -1088.4 + 1104.5 = \qty{+16.1}{kJ/mol}, \quad\text{or}\quad \qty{+0.17}{eV}. $$ {#eq:abs-skin-of-water}
+$$ \alpha - \Delta_\mathrm{hyd}G(\ce{H+}) = -\qty{1088.4}{} + \qty{1104.5}{} = \qty{+16.1}{kJ/mol}, \quad\text{or}\quad \qty{+0.17}{eV}. $$ {#eq:abs-skin-of-water}
 The proton pays 0.17 eV to cross the skin. So the inside of water lies 0.17 V higher than the space just outside. Give this number its error at once: 8 kJ/mol are 0.08 V, so it is $0.17 \pm 0.08$ V. We used exactly this value in @fig:abs-inside-outside-skin.
 
 Do not be too sure of it. How one cuts the skin away from the rest has been "a topic of debate for years" [@jinnouchi2025]. The measured values that people have published lie between 4.28 and 4.80 V, and older computations between 4.18 and 4.56 V [@jinnouchi2025].
@@ -90,7 +90,7 @@ Now the honest part. We put the levels that silicon has in empty space beside a 
 ## An electron in water, with no atom {#sec:abs-electron-in-water}
 
 There is one couple that touches our question directly: an electron that sits in water, with no atom at all. You met it as the blue guest of Volume I1 (@sec:alm-in-water). In water it lives for less than a thousandth of a second. Its potential is −2.88 V [@wikipediasolvatedelectron2026]. So its level is
-$$ -(-2.88 + 4.44) = \qty{-1.56}{eV}. $$
+$$ -(-\qty{2.88}{} + \qty{4.44}{}) = \qty{-1.56}{eV}. $$
 That is not deep. The electron in water lies a little higher than the electrons of sodium.
 
 Then take light and pull it out. That was done with a thin jet of water in an empty chamber. The price is not 1.56 but $3.7 \pm 0.1$ eV [@luckhaus2017]. More than twice as much! Who is wrong?

@@ -1,0 +1,48 @@
+# P9, chapter 7. The glow of mTurquoise2 and the band of mVenus (data/P9/glowing-spectra, every 2 nm, 104,000 L/(mol cm) at the top). The band is
+# moved, and eq:rul-overlap and eq:rul-r0 give the reach with a yield of 0.93, n = 1.33 and kappa^2 = 2/3. Two proteins like the moved one need not exist.
+# The still picture is p9-07-slide-the-taker in figs/P9/p9-07-spectra.py.
+inputs:
+  - key: shift
+    label: {en: "The band of the taker is moved by", vi: "Dịch dải hấp thụ của chất nhận đi"}
+    unit: "nm"
+    min: -60
+    max: 120
+    step: 2
+    start: 0
+readout:
+  - key: j
+    label: {en: "Overlap", vi: "Độ chồng phổ"}
+    unit: "10¹⁵ L nm⁴/(mol cm)"
+    digits: 2
+  - key: r0
+    label: {en: "Förster distance", vi: "Khoảng cách Förster"}
+    unit: "nm"
+    digits: 2
+say:
+  best:
+    en: "The band lies under the glow. The overlap is within 5 percent of the best that this pair can reach."
+    vi: "Dải hấp thụ nằm dưới phổ phát quang. Độ chồng phổ chỉ kém mức tốt nhất của cặp này không quá 5 phần trăm."
+  blue:
+    en: "The band has moved to the blue side of the glow. The overlap falls, and the reach falls far less."
+    vi: "Dải hấp thụ đã dịch sang phía lam của phổ phát quang. Độ chồng phổ giảm, còn tầm với giảm ít hơn nhiều."
+  red:
+    en: "The band has moved to the red side of the glow. The overlap falls, and the reach falls far less."
+    vi: "Dải hấp thụ đã dịch sang phía đỏ của phổ phát quang. Độ chồng phổ giảm, còn tầm với giảm ít hơn nhiều."
+# From the same sums in Python.
+checks:
+  - in: {shift: 0}
+    out: {j: 2.29852108494, r0: 5.84713170281, say: best}
+  - in: {shift: -60}
+    out: {j: 0.40866365399, r0: 4.38459142115, say: blue}
+  - in: {shift: 120}
+    out: {j: 0.289063445459, r0: 4.13872899824, say: red}
+  - in: {shift: -10}
+    out: {j: 2.37708009651, r0: 5.87997432993, say: best}
+  - in: {shift: 30}
+    out: {j: 1.62683093197, r0: 5.51982358391, say: red}
+  - in: {shift: 100}
+    out: {j: 0.412672790779, r0: 4.39173135965, say: red}
+  - in: {shift: -40}
+    out: {j: 1.60194696593, r0: 5.50566120426, say: blue}
+  - in: {shift: 60}
+    out: {j: 0.913652798701, r0: 5.01377675239, say: red}

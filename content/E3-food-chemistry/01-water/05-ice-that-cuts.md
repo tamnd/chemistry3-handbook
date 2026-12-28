@@ -28,9 +28,9 @@ A mixture for ice cream has 20 g of sucrose in 62 g of water. We leave out the m
 A guess first: at −12 °C everything is hard, so perhaps one gram?
 
 The sum: 20 g of sucrose are $20/342.3 = 0.0584$ mol. In 0.062 kg of water this gives
-$$ \Delta T = 1.86 \times \frac{0.0584}{0.062} = 1.75\ \text{°C}, $$
+$$ \Delta T = \qty{1.86}{} \times \frac{\qty{0.0584}{}}{\qty{0.062}{}} = \qty{1.75}{}\ \text{°C}, $$
 so the first ice comes at −1.75 °C. At −12 °C @eq:jam-liquid gives
-$$ m_\text{liquid} = \frac{1.86 \times 0.0584}{12} = 0.0091\ \text{kg} = 9.1\ \text{g}. $$
+$$ m_\text{liquid} = \frac{\qty{1.86}{} \times \qty{0.0584}{}}{12} = \qty{0.0091}{}\ \text{kg} = \qty{9.1}{}\ \text{g}. $$
 
 *What this means:* 53 g of the 62 g are ice, and one seventh is not. The 9 g of water hold 20 g of sugar. This is a syrup with 69 percent of sugar, thicker than the jam. The crystals of ice swim in it, and so the spoon goes in.
 :::

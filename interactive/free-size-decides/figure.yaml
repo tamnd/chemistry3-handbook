@@ -1,0 +1,53 @@
+# M3, chapter 5. More mass goes into the free size: section (S = m), radius (S = m^2) or thickness (S = m^3), a model.
+# "enough" is the mass that gives twice the stiffness, 2^(1/part). The still picture is figs/M3/m3-05-free-size-decides.py.
+inputs:
+  - key: part
+    label: {en: "Part: 1 rod in a pull, 2 bent pole, 3 bent plate", vi: "Bộ phận: 1 thanh bị kéo, 2 sào bị uốn, 3 tấm bị uốn"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: mass
+    label: {en: "Mass, first part = 1", vi: "Khối lượng, lúc đầu = 1"}
+    min: 0.5
+    max: 2
+    step: 0.25
+    start: 2
+readout:
+  - key: stiffness
+    label: {en: "Stiffness, first part = 1", vi: "Độ cứng, lúc đầu = 1"}
+    unit: ""
+    digits: 2
+  - key: enough
+    label: {en: "Mass that gives twice the stiffness", vi: "Khối lượng cho độ cứng gấp đôi"}
+    unit: ""
+    digits: 2
+say:
+  rod:
+    en: "A rod that is pulled: the section grows, and mass and stiffness grow together."
+    vi: "Thanh bị kéo: mặt cắt lớn lên, khối lượng và độ cứng tăng như nhau."
+  pole:
+    en: "A bent pole: it grows in width and in height, and the stiffness goes with the square of the mass."
+    vi: "Sào bị uốn: nó lớn lên cả chiều rộng lẫn chiều cao, độ cứng tăng theo bình phương khối lượng."
+  plate:
+    en: "A bent plate: all new material goes on top, and the stiffness goes with the third power of the mass."
+    vi: "Tấm bị uốn: mọi vật liệu thêm vào đều nằm phía trên, độ cứng tăng theo lũy thừa ba của khối lượng."
+checks:
+  - in: {part: 1, mass: 2}
+    out: {stiffness: 2, enough: 2, say: rod}
+  - in: {part: 2, mass: 2}
+    out: {stiffness: 4, enough: 1.41421356237, say: pole}
+  - in: {part: 3, mass: 2}
+    out: {stiffness: 8, enough: 1.25992104989, say: plate}
+  - in: {part: 1, mass: 0.5}
+    out: {stiffness: 0.5, enough: 2, say: rod}
+  - in: {part: 2, mass: 0.5}
+    out: {stiffness: 0.25, enough: 1.41421356237, say: pole}
+  - in: {part: 3, mass: 0.5}
+    out: {stiffness: 0.125, enough: 1.25992104989, say: plate}
+  - in: {part: 2, mass: 1.25}
+    out: {stiffness: 1.5625, enough: 1.41421356237, say: pole}
+  - in: {part: 3, mass: 1.75}
+    out: {stiffness: 5.359375, enough: 1.25992104989, say: plate}
+  - in: {part: 3, mass: 1}
+    out: {stiffness: 1, enough: 1.25992104989, say: plate}

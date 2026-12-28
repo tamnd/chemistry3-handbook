@@ -3,7 +3,7 @@
 # The still picture is figs/B2/b2-05-energy.py (b2-05-dilution-helps-the-cut).
 inputs:
   - key: n
-    label: {en: "Amount at the start in mol/L, as a power of ten", vi: "Lượng ban đầu theo mol/L, lũy thừa của mười"}
+    label: {en: "Amount at the start in mol/L, as a power of ten", vi: "Lượng ban đầu theo mol/L, luỹ thừa của mười"}
     min: -7
     max: 0
     step: 0.1

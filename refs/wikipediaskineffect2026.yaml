@@ -1,0 +1,11 @@
+key: wikipediaskineffect2026
+type: web
+title: "Skin effect"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Skin_effect"
+accessed: 2026-12-28
+open: true
+note: "The table with the skin depth of metals at 10 GHz, 0.80 micrometres for aluminium."
+uses:
+  M3/01: "How far a radio wave gets into aluminium."

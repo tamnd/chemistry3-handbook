@@ -1,0 +1,15 @@
+key: katsamenis2013
+type: article
+authors: [Orestis L. Katsamenis, Thomas Jenkins, Federico Quinci, Sofia Michopoulou, Ian Sinclair, Philipp J. Thurner]
+title: "A novel videography method for generating crack-extension resistance curves in small bone samples"
+journal: "PLoS ONE"
+volume: "8"
+pages: "e55641"
+year: 2013
+doi: 10.1371/journal.pone.0055641
+url: https://doi.org/10.1371/journal.pone.0055641
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read for the toughness of human bone that it quotes from Koester and colleagues: up to 25 MPa m^(1/2) across the long axis and 2.5 along it, after 950 micrometres of crack."
+uses:
+  M3/12: "How much harder it is to break a bone across than to split it."

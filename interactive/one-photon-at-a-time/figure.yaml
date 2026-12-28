@@ -1,0 +1,61 @@
+# P9, chapter 2. One photon at a time: flash, wait, stop, one more mark. The times are invented: t = -3 ln u ns, with u from a simple rule for random numbers
+# (x becomes 16807 x modulo 2147483647, and the first x is 20262767). The still picture is figs/P9/p9-02-times.py, p9-02-one-photon-at-a-time.
+inputs:
+  - key: step
+    label: {en: "Step: 1 flash, 2 wait, 3 stop, 4 mark", vi: "Bước: 1 chớp, 2 đợi, 3 dừng, 4 đánh dấu"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: photon
+    label: {en: "Number of the photon", vi: "Photon thứ mấy"}
+    min: 2
+    max: 200
+    step: 1
+    start: 2
+readout:
+  - key: clock
+    label: {en: "The clock shows", vi: "Đồng hồ chỉ"}
+    unit: "ns"
+    digits: 2
+  - key: marks
+    label: {en: "Marks in the boxes", vi: "Số dấu trong các ô"}
+    unit: ""
+    digits: 0
+  - key: mean
+    label: {en: "Mean of all marks", vi: "Trung bình của mọi dấu"}
+    unit: "ns"
+    digits: 2
+say:
+  flash:
+    en: "The flash lifts a molecule, and the clock starts."
+    vi: "Chớp sáng nâng một phân tử lên, và đồng hồ chạy."
+  wait:
+    en: "The molecule is excited. The clock runs, and nobody knows for how long."
+    vi: "Phân tử đang ở trạng thái kích thích. Đồng hồ chạy, và không ai biết trong bao lâu."
+  stop:
+    en: "The photon reaches the detector, and the clock stops."
+    vi: "Photon tới đầu dò, và đồng hồ dừng."
+  mark:
+    en: "One mark goes into the box of this time. Now comes the next flash."
+    vi: "Một dấu được đặt vào ô của thời gian này. Rồi đến chớp sáng tiếp theo."
+# From the same rule in Python.
+checks:
+  - in: {step: 1, photon: 2}
+    out: {clock: 0, marks: 1, mean: 1.614093279333, say: flash}
+  - in: {step: 2, photon: 2}
+    out: {clock: 0.8890290522944, marks: 1, mean: 1.614093279333, say: wait}
+  - in: {step: 3, photon: 2}
+    out: {clock: 1.778058104589, marks: 1, mean: 1.614093279333, say: stop}
+  - in: {step: 4, photon: 2}
+    out: {clock: 1.778058104589, marks: 2, mean: 1.696075691961, say: mark}
+  - in: {step: 1, photon: 10}
+    out: {clock: 0, marks: 9, mean: 1.997373613847, say: flash}
+  - in: {step: 4, photon: 10}
+    out: {clock: 3.007145667002, marks: 10, mean: 2.098350819162, say: mark}
+  - in: {step: 3, photon: 57}
+    out: {clock: 2.955101607199, marks: 56, mean: 2.757270035223, say: stop}
+  - in: {step: 4, photon: 100}
+    out: {clock: 3.528502108637, marks: 100, mean: 3.079690919915, say: mark}
+  - in: {step: 4, photon: 200}
+    out: {clock: 0.01382789151734, marks: 200, mean: 2.951006248006, say: mark}

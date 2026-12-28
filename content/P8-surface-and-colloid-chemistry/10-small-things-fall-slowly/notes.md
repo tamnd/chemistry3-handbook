@@ -38,7 +38,7 @@ Why are the bottles still red? The people who keep them write that nobody knows.
 
 ## Where it goes
 
-The next chapter asks why two grains that meet do not stick. Chapter 12 builds with grains and threads: foams, gels and films. The gold as a metal with swinging electrons comes back in M5. Dust in the air and what it means for people is in E5, and a works that lets clay settle out of a river is in E2.
+The next chapter asks why two grains that meet do not stick. Chapter 12 guards them and goes on to films and foams, and Chapter 13 builds with grains and threads: creams and gels. The gold as a metal with swinging electrons comes back in M5. Dust in the air and what it means for people is in E5, and a works that lets clay settle out of a river is in E2.
 
 ## Other books
 

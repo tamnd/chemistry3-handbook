@@ -17,12 +17,12 @@ chbFigure("order-against-fill", (function () {
       [0.5, 0.55, 0.6, 0.65, 0.7, 0.75].forEach(function (f) {
         out += '<line x1="57" x2="62" y1="' + t.f2(y(f)) + '" y2="' + t.f2(y(f)) + '" stroke="currentColor"/><text class="lab" text-anchor="end" x="52" y="' + t.f2(y(f) + 5) + '">' + t.num(f, 2) + "</text>";
       });
-      out += '<text class="lab" x="20" y="22">' + (vi ? "phần được lấp" : "filled share") + '</text><text class="lab" text-anchor="middle" x="180" y="272">' + (vi ? "độ trật tự" : "order") + "</text>";
+      out += '<text class="lab" x="20" y="22">' + (vi ? "phần được lấp" : "filled share") + '</text><text class="lab" text-anchor="middle" x="180" y="272">' + (vi ? "trật tự" : "order") + "</text>";
       out += '<line x1="' + t.f2(x(edge(v.fill))) + '" x2="' + t.f2(x(1)) + '" y1="' + t.f2(y(v.fill)) + '" y2="' + t.f2(y(v.fill)) + '" stroke="#C77700" stroke-width="4" stroke-linecap="round"/>';
       [[0.1, MESS, "#C77700"], [1, BEST, "#BE123C"]].forEach(function (p) { out += '<circle cx="' + t.f2(x(p[0])) + '" cy="' + t.f2(y(p[1])) + '" r="5.5" fill="' + p[2] + '" stroke="#1F2328"/>'; });
       if (x(1) - x(edge(v.fill)) < 12) out += '<circle cx="' + t.f2(x(1)) + '" cy="' + t.f2(y(v.fill)) + '" r="9" fill="none" stroke="#C77700" stroke-width="3"/>';   // the line is shorter than the dot
       out += '<text class="lab" x="312" y="' + t.f2(y(BEST) + 5) + '">0' + (vi ? "," : ".") + "7405</text>";
-      (vi ? ["Vạch cam: các độ", "trật tự còn có thể.", "Đường viền chỉ", "là phác họa."] : ["Orange line: the", "orders that are", "still possible.", "The outline is", "a sketch."]).forEach(function (w, n) { out += '<text class="lab" x="312" y="' + (125 + 21 * n) + '">' + w + "</text>"; });
+      (vi ? ["Vạch cam: những", "trật tự còn có thể.", "Đường viền chỉ", "là hình phác."] : ["Orange line: the", "orders that are", "still possible.", "The outline is", "a sketch."]).forEach(function (w, n) { out += '<text class="lab" x="312" y="' + (125 + 21 * n) + '">' + w + "</text>"; });
       return out;
     },
   };

@@ -20,6 +20,9 @@ chbFigure("pattern-builder", (function () {
     return parts;
   }
   function mean(atom) { return atom[0][1] * atom[0][2] + atom[1][1] * atom[1][2]; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -50,7 +53,7 @@ chbFigure("pattern-builder", (function () {
       });
       out.push(text("lab", X0 - 26, 16, vi ? "phần trăm phân tử" : "percent of the molecules", "start"));
       out.push(text("lab", X1, YB + 32, vi ? "số khối của phân tử" : "mass number of the molecule", "end"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

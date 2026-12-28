@@ -1,0 +1,16 @@
+key: mishra2024
+type: article
+title: "Suppressing non-radiative relaxation in a NIR single photon emitter: the impact of deuteration and temperature"
+authors: [K. Mishra, Z. Wu, C. Erker, K. Müllen, T. Basché]
+journal: "Chemical Science"
+year: 2025
+volume: "16"
+issue: "1"
+pages: "90-97"
+doi: 10.1039/d4sc05517a
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 3.0. Published on 27 November 2024 and printed in the issue of 2025. Table 1 read: dibenzoterrylene in three liquids, with ordinary and with heavy hydrogen."
+uses:
+  P9/99: "A line in the list of the data, on the page of credits."
+  P9/02: "The loss without light against the size of the gap, and what heavy hydrogen does to it."

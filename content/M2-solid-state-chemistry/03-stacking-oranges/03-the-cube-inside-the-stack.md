@@ -35,7 +35,7 @@ Now use the rule with three steps on the cube.
 $$ 4r = \sqrt2\,a, \qquad r = \frac{a}{2\sqrt2} . $$ {#eq:ccp-touch-face}
 
 *The share.*
-$$ \varphi = \frac{4\cdot\frac43\pi r^3}{a^3} = \frac{16\pi}{3}\cdot\frac{1}{(2\sqrt2)^3} = \frac{\pi}{3\sqrt2} = \frac{\pi}{\sqrt{18}} = 0.7405 . $$ {#eq:ccp-seventy-four}
+$$ \varphi = \frac{4\cdot\frac43\pi r^3}{a^3} = \frac{16\pi}{3}\cdot\frac{1}{(2\sqrt2)^3} = \frac{\pi}{3\sqrt2} = \frac{\pi}{\sqrt{18}} = \qty{0.7405}{} . $$ {#eq:ccp-seventy-four}
 The edge has gone, as it must. And because all close packings are equally dense (@sec:ccp-equally-dense), this is the share of every one of them.
 :::
 
@@ -51,7 +51,7 @@ The cell of copper is a cube of 361.5 pm [@cod5000216], and the molar mass is 63
 *Radius.* $r = 361.5/(2\sqrt2) = 127.8$ pm.
 
 *Density.* Four atoms in $361.5^3 = 4.724\times10^7$ pm³:
-$$ \varrho = \frac{4\times63.55}{4.724\times10^{7}\times6.022\times10^{-7}} = \qty{8.94}{g/cm^3} . $$
+$$ \varrho = \frac{4\times\qty{63.55}{}}{\qty{4.724e7}{}\times\qty{6.022e-7}{}} = \qty{8.94}{g/cm^3} . $$
 
 *Does it fit?* A table of densities has 8.96 for copper [@hubbell2004]. The difference is 0.3 percent. A piece of copper from the shop is built like this, and no part of it is hollow in a way that a balance would see.
 
@@ -63,7 +63,7 @@ $$ \varrho = \frac{4\times63.55}{4.724\times10^{7}\times6.022\times10^{-7}} = \q
 Iron on your table has another cube: atoms at the corners and one in the middle. This is *body-centred cubic*, bcc. The word sounds like the other one, and the two are mixed up more often than anything else in this chapter.
 
 Where do the balls touch? The one in the middle sits between all eight corners. The touch is along the space diagonal (@fig:ccp-body-centred-touch):
-$$ 4r = \sqrt3\,a, \qquad \varphi = \frac{2\cdot\frac43\pi r^3}{a^3} = \frac{\sqrt3\,\pi}{8} = 0.680 . $$ {#eq:ccp-body-centred}
+$$ 4r = \sqrt3\,a, \qquad \varphi = \frac{2\cdot\frac43\pi r^3}{a^3} = \frac{\sqrt3\,\pi}{8} = \qty{0.680}{} . $$ {#eq:ccp-body-centred}
 
 ::: figure fig:ccp-body-centred-touch {fig=m2-03-body-centred-touch width=1}
 The body-centred cell with touching balls, and the cut through two opposite edges. The balls touch along the long diagonal. Along the edge there is a gap of 13 percent of the edge.

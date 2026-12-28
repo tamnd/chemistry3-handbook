@@ -1,7 +1,7 @@
 ---
 title: Một giọt trên tinh thể
 source: content/A2-structure-determination-by-spectroscopy/05-singing-bond/10-a-drop-on-the-crystal.md
-source_hash: 6f30c263
+source_hash: 4550e182
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 - **Mối nguy:** một tia laser ở bên trong. Vỏ máy luôn đóng, và không ai mở một cái nắp mà nhà sản xuất đã bắt vít.
 - **Không ăn gì cả.** Thứ gì đã vào phòng thí nghiệm thì là hoá chất, dù đó là đường từ nhà bếp. Không ai nếm nó, và không ai mang phần còn lại về nhà.
 - **Đeo:** kính bảo hộ suốt thời gian, và loại găng mà phòng thí nghiệm quy định.
-- **Vào mắt:** rửa ngay với thật nhiều nước, tháo kính áp tròng nếu tháo được dễ dàng, và đi khám ngay.
+- **Vào mắt:** rửa ngay bằng thật nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026]. Sau đó đi khám bác sĩ. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Chất thải:** khăn lau có dung môi bỏ vào thùng kín mà phòng thí nghiệm dành cho chúng, không bỏ vào sọt giấy.
 
 :::

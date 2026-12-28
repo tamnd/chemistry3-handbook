@@ -1,0 +1,12 @@
+key: doran2026
+type: web
+authors: [Ioana Doran, and others]
+title: "Ionization and Dissociation Energies of Molecular Hydrogen"
+publisher: arXiv
+year: 2026
+url: https://arxiv.org/abs/2610.40359
+accessed: 2026-12-28
+open: true
+note: "Only the introduction was read. It gives the best value of today, 36118.0696646(58) per centimetre, and quotes the measurement of about 1960 as 36113.0(3)."
+uses:
+  Q2/12: "The energy that parts the hydrogen molecule today, and a second form of the old measured value."

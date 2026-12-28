@@ -1,0 +1,11 @@
+key: wikipediadelesse2026
+type: web
+title: "Achille Delesse"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Achille_Delesse
+accessed: 2026-12-28
+open: true
+note: "French geologist and mineralogist, 1817 to 1881. The page credits him with the principle that relates shares of area to shares of volume."
+uses:
+  M3/02: "The name behind the rule of areas and volumes."

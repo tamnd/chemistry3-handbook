@@ -26,7 +26,7 @@ readout:
 say:
   well:
     en: "A healthy tank. It starts at zero, and its mean is the space time."
-    vi: "Một bình khỏe. Đường bắt đầu từ 0, và trung bình bằng thời gian thể tích."
+    vi: "Một bình khoẻ. Đường bắt đầu từ 0, và trung bình bằng thời gian thể tích."
   short:
     en: "A short cut. The curve starts above zero, and the mean is still one."
     vi: "Có đường tắt. Đường cong bắt đầu trên 0, mà trung bình vẫn là một."
@@ -38,7 +38,7 @@ say:
     vi: "Có cả hai lỗi. Đọc điểm đầu để biết đường tắt, đọc trung bình để biết phần chết."
   hide:
     en: "Both faults, and the rest falls at the speed of a healthy tank. Only the start and the mean tell."
-    vi: "Có cả hai lỗi, và phần còn lại giảm nhanh y như bình khỏe. Chỉ điểm đầu và trung bình mới nói thật."
+    vi: "Có cả hai lỗi, và phần còn lại giảm nhanh y như bình khoẻ. Chỉ điểm đầu và trung bình mới nói thật."
 checks:
   - in: {s: 0, d: 0}
     out: {first: 0.0, mean: 1.0, one: 63.212055882855765, say: well}

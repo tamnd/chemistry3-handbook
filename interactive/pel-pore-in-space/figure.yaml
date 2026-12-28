@@ -28,6 +28,9 @@ readout:
     label: {en: "What still goes through, of each 100", vi: "Lượng còn đi qua được, trên mỗi 100"}
     digits: 1
 say:
+  open:
+    en: "Each pore is open. Nine straight ways of six steps lie side by side, and all that can go through does."
+    vi: "Mọi lỗ đều mở. Chín đường thẳng sáu bước nằm cạnh nhau, và lượng đi qua đạt mức cao nhất."
   straight:
     en: "There is still a straight way with six steps. Less goes through all the same, because fewer ways are open."
     vi: "Vẫn còn một đường thẳng sáu bước. Nhưng lượng đi qua vẫn ít hơn, vì số đường mở ít hơn."
@@ -40,7 +43,7 @@ say:
 # A second calculation: the same balances in Python, solved by repeated averaging instead of elimination.
 checks:
   - in: {closed: 0, turn: 24, tilt: 20}
-    out: {steps: 6, through: 100, say: straight}
+    out: {steps: 6, through: 100, say: open}
   - in: {closed: 20, turn: 0, tilt: 0}
     out: {steps: 6, through: 71.77303750517, say: straight}
   - in: {closed: 40, turn: 24, tilt: 20}

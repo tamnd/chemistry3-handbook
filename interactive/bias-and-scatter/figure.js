@@ -42,9 +42,9 @@ chbFigure("bias-and-scatter", (function () {
       out += line("ref", px(LOW), py(LOW), px(HIGH), py(HIGH)) + line("grid", px(MIDDLE), py(LOW), px(MIDDLE), py(HIGH)) + line("grid", px(LOW), py(MIDDLE), px(HIGH), py(MIDDLE));
       out += line("axis", X0, Y0, X0 + SIDE, Y0) + line("axis", X0, Y0, X0, Y0 - SIDE);
       for (k = 50; k <= 80; k += 10) out += line("tick", px(k), Y0, px(k), Y0 + 4) + text("num", px(k), Y0 + 17, t.num(k, 0)) + line("tick", X0 - 4, py(k), X0, py(k)) + text("num", X0 - 7, py(k) + 4, t.num(k, 0), "end");
-      out += text("num", X0, 16, vi ? "đồ uống B, mg/L" : "drink B, mg/L", "start") + text("num", X0 + SIDE / 2, 266, vi ? "đồ uống A, mg/L" : "drink A, mg/L");
+      out += text("num", X0, 16, vi ? "loại nước B, mg/L" : "drink B, mg/L", "start") + text("num", X0 + SIDE / 2, 266, vi ? "loại nước A, mg/L" : "drink A, mg/L");
       dots.forEach(function (d) { out += '<circle cx="' + t.f2(px(d[0])) + '" cy="' + t.f2(py(d[1])) + '" r="3.6" fill-opacity="0.75" ' + ink("fill", BLUE) + "/>"; });
-      out += bar(80, sum, ORANGE, vi ? "chiều dài: tổng A + B" : "length: the sums A + B") + bar(146, gap, BLUE, vi ? "chiều rộng: hiệu A \u2212 B" : "width: the gaps A \u2212 B");
+      out += bar(80, sum, ORANGE, vi ? "chiều dài: tổng A + B" : "length: the sums A + B") + bar(146, gap, BLUE, vi ? "bề rộng: hiệu A \u2212 B" : "width: the gaps A \u2212 B");
       return out + line("axis", X, 62, X, 172) + text("num", X + 6, 200, vi ? "độ lệch chuẩn, mô hình" : "standard deviations, a model", "start");
     },
   };

@@ -1,0 +1,2 @@
+- Safety: four more labs (M3 9, M2 1, E3 1, T6 10) now say how long to rinse an eye: until the poison centre says stop, or at least 15 to 20 minutes when nobody can call.
+- Fixed: nine chapters that cite the page on eye rinsing now list it as a source.

@@ -1,0 +1,53 @@
+# P10, chapter 6. Nine published doses; the sources stand in the table under the still picture (figs/P10/p10-06-ladder.py).
+# "days" is the time in which the mean person of the world gets the first dose from natural sources, 3.0 mSv in a year.
+inputs:
+  - key: first
+    label: {en: "First rung, counted from below", vi: "Bậc thứ nhất, đếm từ dưới lên"}
+    min: 1
+    max: 9
+    step: 1
+    start: 3
+  - key: second
+    label: {en: "Second rung", vi: "Bậc thứ hai"}
+    min: 1
+    max: 9
+    step: 1
+    start: 5
+readout:
+  - key: times
+    label: {en: "The larger is so many times the smaller", vi: "Liều lớn gấp liều nhỏ"}
+    unit: ""
+    digits: 1
+  - key: days
+    label: {en: "Days of natural sources that give the first", vi: "Số ngày để nguồn tự nhiên cho liều thứ nhất"}
+    unit: ""
+    digits: 1
+say:
+  same:
+    en: "One rung with itself. Choose another."
+    vi: "Một bậc so với chính nó. Hãy chọn bậc khác."
+  fair:
+    en: "Both are doses of one year, so the two numbers may stand beside each other."
+    vi: "Cả hai đều là liều của một năm, nên có thể đặt hai con số cạnh nhau."
+  differ:
+    en: "The times differ. Name them when you name the numbers."
+    vi: "Thời gian khác nhau. Khi nêu con số, hãy nêu cả thời gian."
+  banana:
+    en: "The banana is counted as if its potassium came on top. The body holds its potassium at a level, so in truth nearly nothing is added."
+    vi: "Quả chuối được tính như thể kali của nó cộng thêm vào. Cơ thể giữ kali ở một mức, nên thật ra gần như không thêm gì."
+# A second calculation: whole fractions in Python.
+checks:
+  - in: {first: 3, second: 5}
+    out: {times: 30.0, days: 12.175, say: differ}
+  - in: {first: 1, second: 9}
+    out: {times: 1200000.0, days: 0.012175, say: banana}
+  - in: {first: 4, second: 5}
+    out: {times: 17.6470588235, days: 20.6975, say: fair}
+  - in: {first: 5, second: 6}
+    out: {times: 2.0666666667, days: 365.25, say: fair}
+  - in: {first: 7, second: 7}
+    out: {times: 1.0, days: 1095.75, say: same}
+  - in: {first: 9, second: 8}
+    out: {times: 4.0, days: 14610.0, say: differ}
+  - in: {first: 2, second: 3}
+    out: {times: 1.9607843137, days: 6.20925, say: differ}

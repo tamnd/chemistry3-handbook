@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure e3-05-asparagine-to-acrylamide from figs/E3/e3-05-molecules.py, function asparagine; fig:mad-asparagine -->
-<metadata id="m3-figure">{"name": "e3-05-asparagine-to-acrylamide", "source": "figs/E3/e3-05-molecules.py", "function": "asparagine", "labels": ["fig:mad-asparagine"], "sha256": "3dcb537ddefe2ddf0cf2ca84ed21a660a642494ab6a74e83d8dd04649b5382d9", "kind": "structure", "alt": "Asparagine on the left and acrylamide on the right. The amide group and the two carbon atoms beside it lie on the same coloured field in both. The acid group leaves as carbon dioxide and the other amino group leaves too."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-asparagine-to-acrylamide", "source": "figs/E3/e3-05-molecules.py", "function": "asparagine", "labels": ["fig:mad-asparagine"], "sha256": "e11a88832f9857f2bb458a067eb8a5a5d0ce3b61f070815574c047a53b5674c0", "kind": "structure", "alt": "Asparagine on the left and acrylamide on the right. The amide group and the two carbon atoms beside it lie on the same coloured field in both. The acid group leaves as carbon dioxide and the other amino group leaves too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

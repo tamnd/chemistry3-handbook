@@ -60,7 +60,7 @@ There is a second look here, too. When a wrong letter is in place, the machine g
 ::: example ex:trx-wrong-messages (How many messages are without a mistake?)
 Take a message of 1000 letters and a share of errors of $4.6 \times 10^{-5}$ for each letter. Every letter must be right:
 
-$$ (1 - 4.6 \times 10^{-5})^{1000} = 0.955 . $$
+$$ (1 - \qty{4.6}{} \times 10^{-5})^{1000} = \qty{0.955}{} . $$
 
 So 95.5 percent of these messages are whole, and 4.5 percent have at least one wrong letter.
 

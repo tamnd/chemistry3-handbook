@@ -8,7 +8,7 @@ chbFigure("cut-into-strips", (function () {
   function path(points, hex, wide, dash) { return '<path fill="none" d="M' + points.map(function (q) { return q[0].toFixed(1) + " " + q[1].toFixed(1); }).join("L") + '" stroke-width="' + wide + '"' + (dash ? ' stroke-dasharray="4 3"' : "") + " " + ink("stroke", hex) + "/>"; }
   function disc(x, y) { return '<circle r="5" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" ' + ink("fill", BLUE) + "/>"; }
   function diamond(x, y) { return '<path class="bg" stroke-width="2" d="M' + (x - 6).toFixed(1) + " " + y.toFixed(1) + 'l6 -6l6 6l-6 6z" ' + ink("stroke", ORANGE) + "/>"; }
-  function number(v, vi) { return String(Math.round(v / 100) * 100).replace(/(\d)(?=(\d{3})+$)/g, vi ? "$1." : "$1,"); }
+  function number(v, vi) { return String(Math.round(v / 100) * 100).replace(/(\d)(?=(\d{3})+$)/g, vi ? "$1\u202f" : "$1,"); }
   function below(x) {
     var i, a, b;
     if (x <= ROWS[0][0]) { return 0; }
@@ -29,20 +29,20 @@ chbFigure("cut-into-strips", (function () {
       return { mn: mass / down, mw: up / mass, say: v.n < 8 ? "rough" : v.n < 20 ? "better" : "still" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="540" height="290"/>'], soft = [], k, a, b, h, x, dot = vi ? "." : ",";
+      var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="540" height="290"/>'], soft = [], k, a, b, h, x, gap = vi ? "\u202f" : ",";
       for (k = 0; k < v.n; k++) {
         a = edge(k, v.n); b = edge(k + 1, v.n); h = py(0.05 * (below(b) - below(a)) / (b - a));
         out.push('<rect x="' + px(a).toFixed(1) + '" y="' + h.toFixed(1) + '" width="' + (px(b) - px(a)).toFixed(1) + '" height="' + (Y0 - h).toFixed(1) + '" fill-opacity="0.25" fill="' + ORANGE + '" stroke-width="1" ' + ink("stroke", ORANGE) + "/>");
       }
       for (x = 2.7; x <= 6; x += 0.02) { soft.push([px(x), py((below(x + 0.045) - below(x - 0.045)) * 0.05 / 0.09)]); }
       out.push(path(soft, GREY, 1.4), line(X0, Y0, X1, Y0, GREY, 1.4));
-      ["1000", "10" + dot + "000", "100" + dot + "000"].forEach(function (s, i) { out.push(line(px(3 + i), Y0, px(3 + i), Y0 + 5, GREY, 1.2), words(px(3 + i), Y0 + 19, s, "middle")); });
+      ["1000", "10" + gap + "000", "100" + gap + "000"].forEach(function (s, i) { out.push(line(px(3 + i), Y0, px(3 + i), Y0 + 5, GREY, 1.2), words(px(3 + i), Y0 + 19, s, "middle")); });
       out.push(words(X1, 280, vi ? "khối lượng mol, g/mol, thang logarit" : "molar mass in g/mol, logarithmic", "end"));
       out.push(words(X0, 24, v.n + (vi ? " dải rộng bằng nhau" : " equal strips"), "start", true));
       [[400, BLUE, 10, 20, m.mn, 18310, vi ? "theo số mạch" : "by number"], [494, ORANGE, 45, 60, m.mw, 53070, vi ? "theo khối lượng" : "by mass"]].forEach(function (s, i) {
         function y(q) { return Y0 - (Y0 - 56) * (q / 1000 - s[2]) / (s[3] - s[2]); }
         var q;
-        for (q = s[2]; q <= s[3]; q += 5) { out.push(line(s[0] - 5, y(1000 * q), s[0], y(1000 * q), GREY, 1.2), words(s[0] - 8, y(1000 * q) + 4, q + dot + "000", "end")); }
+        for (q = s[2]; q <= s[3]; q += 5) { out.push(line(s[0] - 5, y(1000 * q), s[0], y(1000 * q), GREY, 1.2), words(s[0] - 8, y(1000 * q) + 4, q + gap + "000", "end")); }
         out.push(line(s[0], y(1000 * s[2]), s[0], y(1000 * s[3]), GREY, 1.4), line(s[0], y(s[5]), s[0] + 34, y(s[5]), GREY, 1.6, true));
         out.push(i ? diamond(s[0] + 17, y(s[4])) : disc(s[0] + 17, y(s[4])), words(i ? 536 : s[0] - 8, 38, s[6], i ? "end" : "middle", true));
       });

@@ -1,0 +1,13 @@
+key: miller2009
+type: report
+authors: ["Robert A. Miller"]
+title: "History of Thermal Barrier Coatings for Gas Turbine Engines: Emphasizing NASA's Role From 1942 to 1990"
+publisher: "NASA Glenn Research Center"
+number: "NASA/TM-2009-215459"
+year: 2009
+url: https://ntrs.nasa.gov/api/citations/20090018047/downloads/20090018047.pdf
+accessed: 2026-12-28
+open: true
+note: "The summary and the first sections were read."
+uses:
+  M3/10: "Ceramic coats on the blades of turbines, and their history."

@@ -1,0 +1,16 @@
+key: monier2026
+type: article
+authors: [Antoine Monier, Kévin Gutierrez, Cyrille Claudet, Franck Celestini, Christophe Brouzet, Christophe Raufaste]
+title: "Soap Film Drainage Using a Centrifugal Thin Film Balance"
+journal: "Soft Matter"
+volume: 22
+number: 12
+year: 2026
+pages: "2339-2349"
+doi: 10.1039/d5sm01129a
+url: "https://arxiv.org/abs/2511.08194"
+accessed: 2026-12-28
+open: true
+note: "Read as the preprint: how the film is turned and measured, and the powers with time."
+uses:
+  P8/12: "The turning soap film of the data lab."

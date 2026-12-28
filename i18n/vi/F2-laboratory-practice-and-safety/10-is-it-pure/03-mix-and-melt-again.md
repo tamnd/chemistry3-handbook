@@ -14,7 +14,7 @@ Bây giờ hãy lấy một chất rắn thứ hai không phải benzoic acid. P
 Nhiệt độ mà ở đó hỗn hợp của hai thứ bột trở nên trong. (a) Cả hai thứ bột đều là urea: đường nằm ngang. (b) Urea và cinnamic acid: tỉ lệ thế nào thì điểm cuối cũng thấp hơn so với chất rắn tinh khiết. Tỉ lệ ở đây đếm số phân tử. Khối lượng bằng nhau thì ứng với 29 phần trăm (@ex:mel-two-bottles). Tính bằng định luật đơn giản nhất từ nhiệt nóng chảy. Chúng tôi không tìm được giản đồ đo thật nào của hai chất này mà chúng tôi mở ra đọc được.
 :::
 
-Nhiều người chờ đợi điều khác ở bên phải. Nếu một chất rắn nóng chảy ở 133 °C và chất kia cũng ở 133 °C thì hỗn hợp chẳng phải cũng nên như thế sao? Còn nếu chúng nóng chảy ở 100 và 140 °C thì chẳng phải nó nên ở đâu đó giữa hai số ấy sao? Nước lạnh trộn với nước nóng thì có nhiệt độ ở giữa kia mà. Nhưng nhiệt độ nóng chảy không phải là thứ mà bột mang theo mình rồi chia cho nhau. Nó là điểm mà ở đó tinh thể và chất lỏng của nó đứng yên bên nhau, và phân tử lạ nào trong chất lỏng cũng làm sự yên ấy lệch về cùng một phía. Hai chất rắn không gặp nhau ở giữa. Chúng kéo nhau xuống.
+Nhiều người nghĩ sẽ thấy điều khác ở bên phải. Nếu một chất rắn nóng chảy ở 133 °C và chất kia cũng ở 133 °C thì hỗn hợp chẳng phải cũng nên như thế sao? Còn nếu chúng nóng chảy ở 100 và 140 °C thì chẳng phải nó nên ở đâu đó giữa hai số ấy sao? Nước lạnh trộn với nước nóng thì có nhiệt độ ở giữa kia mà. Nhưng nhiệt độ nóng chảy không phải là thứ mà bột mang theo mình rồi chia cho nhau. Nó là điểm mà ở đó tinh thể và chất lỏng của nó đứng yên bên nhau, và phân tử lạ nào trong chất lỏng cũng làm sự yên ấy lệch về cùng một phía. Hai chất rắn không gặp nhau ở giữa. Chúng kéo nhau xuống.
 
 ## Một câu hỏi có hai câu trả lời {#sec:mel-plan}
 

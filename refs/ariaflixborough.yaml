@@ -1,0 +1,14 @@
+key: ariaflixborough
+type: report
+authors: [BARPI]
+title: "Accident of 1 June 1974 at Flixborough, United Kingdom: sheet of the ARIA register"
+publisher: "Bureau for Analysis of Industrial Risks and Pollution (BARPI), Ministry of the Environment of France"
+number: "ARIA 5611"
+year: 2026
+url: "https://www.aria.developpement-durable.gouv.fr/fiche_detaillee/5611_en/"
+accessed: 2026-12-28
+open: true
+note: "Read for the causes in the organisation. Nothing on the process is taken from the sheet. One number is: the six months of the empty post. The sheet carries no year of its own on the page that we read, so the year is the year of reading."
+uses:
+  T6/06: "Flixborough: a change without a calculation, an empty post, and more in store than was allowed."
+  T6/99: "The six layers at Flixborough, in the table of three reports."

@@ -1,0 +1,10 @@
+# potential of the pair Q/Q- against the same electrode in V, and the rate constant of quenching in L/(mol s)
+volts,kq
+-0.52,9.2e9
+-0.69,8.6e9
+-0.81,3.1e9
+-0.90,1.6e9
+-0.95,6.6e8
+-1.02,4.9e7
+-1.06,8.0e6
+-1.15,2.2e5

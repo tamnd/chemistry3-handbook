@@ -9,19 +9,19 @@ inputs:
     step: 1
     start: 7
   - key: filter
-    label: {en: "True effect of the filter G, mg/L", vi: "Ảnh hưởng thật của màng lọc G, mg/L"}
+    label: {en: "True effect of the filter G, mg/L", vi: "Tác động thật của cái lọc G, mg/L"}
     min: 0
     max: 6
     step: 0.5
     start: 3
   - key: scatter
-    label: {en: "Scatter of one run, mg/L", vi: "Độ phân tán của một lần chạy, mg/L"}
+    label: {en: "Scatter of one run, mg/L", vi: "Độ phân tán của một lượt, mg/L"}
     min: 0.5
     max: 3
     step: 0.5
     start: 2
   - key: both
-    label: {en: "Common effect of A and B, mg/L", vi: "Ảnh hưởng chung của A và B, mg/L"}
+    label: {en: "Common effect of A and B, mg/L", vi: "Tác động chung của A và B, mg/L"}
     min: 0
     max: 6
     step: 0.5
@@ -34,7 +34,7 @@ inputs:
     start: 27
 readout:
   - key: effect
-    label: {en: "Effect that the plan shows", vi: "Ảnh hưởng mà kế hoạch cho thấy"}
+    label: {en: "Effect that the plan shows", vi: "Tác động mà kế hoạch cho thấy"}
     unit: "mg/L"
     digits: 1
   - key: border
@@ -44,10 +44,10 @@ readout:
 say:
   real:
     en: "Above the border, and real: this is the filter."
-    vi: "Vượt ranh giới, và có thật: đó là màng lọc."
+    vi: "Vượt ranh giới, và có thật: đó là cái lọc."
   missed:
     en: "The filter does something, but it stays below the border. The scatter hides it."
-    vi: "Màng lọc có ảnh hưởng, nhưng chưa vượt ranh giới. Độ phân tán che mất nó."
+    vi: "Cái lọc có tác động, nhưng chưa vượt ranh giới. Độ phân tán che mất nó."
   wrong:
     en: "Above the border, but the switch D does nothing. A and B together did this."
     vi: "Vượt ranh giới, nhưng công tắc D không làm gì cả. Đó là do A và B cùng gây ra."

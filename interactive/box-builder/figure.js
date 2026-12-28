@@ -34,7 +34,7 @@ chbFigure("box-builder", (function () {
       out += line("line", X0 - 14, BASE, end, BASE) + line("", X0, up, X0, BASE - 3, ' stroke="currentColor" stroke-width="4"') + sight(BLUE, m.blue) + sight(RED, m.red);
       out += line("", end, BASE - 14, end, BASE + 8, ' stroke="currentColor" stroke-width="4"');
       out += text("num", end + 6, BASE + 2, vi ? "màng" : "film", "start") + text("num", X0 - 5, BASE - 8, vi ? "khe" : "slit", "end") + text("num", (X0 + end) / 2, 135, t.num(v.length, 0) + " mm");
-      out += text("num", X0, 18, vi ? "hộp nhìn từ trên xuống, thước 130 mm bên trái" : "the box from above, its scale of 130 mm at the left", "start");
+      out += text("num", X0, 18, vi ? "hộp nhìn từ trên xuống, thang đo 130 mm bên trái" : "the box from above, its scale of 130 mm at the left", "start");
       for (k = 0; k < STRIPS; k += 1) {
         x = a + (b - a) * k / STRIPS; w = Math.min(PAPER, x + (b - a) / STRIPS) - x;
         if (w > 0) out += '<rect x="' + t.f2(S0 + S * x) + '" width="' + t.f2(S * w + 0.3) + '" y="176" height="26" style="fill:' + colour(1e6 / v.lines * (x + w / 2) / Math.hypot(x + w / 2, v.length)) + '"/>';
@@ -44,7 +44,7 @@ chbFigure("box-builder", (function () {
       [[BLUE, m.blue], [RED, m.red]].forEach(function (c) {
         if (c[1] <= PAPER) out += line("line", S0 + S * c[1], 170, S0 + S * c[1], 206) + text("num", S0 + S * c[1], 165, String(c[0]));
       });
-      return out + text("num", X0, 262, vi ? "màu: nm; thước: mm" : "colours: nm; scale: mm", "start") + text("num", 440, 262, vi ? "mép thước: 130 mm" : "the scale ends at 130 mm", "end");
+      return out + text("num", X0, 262, vi ? "màu: nm; thang đo: mm" : "colours: nm; scale: mm", "start") + text("num", 440, 262, vi ? "thang đo hết ở 130 mm" : "the scale ends at 130 mm", "end");
     },
   };
 })());

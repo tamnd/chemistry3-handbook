@@ -1,0 +1,62 @@
+# M3, chapter 1. A phone as seven layers. The phone is ours, 8 mm thick with seven layers, and the slider sets one gap between two layers. The still picture is figs/M3/m3-01-phone-in-layers.py.
+# The substances of film, lamps, board, cell, speaker and motor are from USGS General Information Product 167; frame and back are our own choice.
+inputs:
+  - key: gap
+    label: {en: "Distance between two layers, mm", vi: "Khe giữa hai lớp, mm"}
+    min: 0
+    max: 20
+    step: 1
+    start: 12
+  - key: part
+    label: {en: "Layer, from the front to the back", vi: "Lớp, từ mặt trước ra mặt sau"}
+    min: 1
+    max: 7
+    step: 1
+    start: 1
+readout:
+  - key: height
+    label: {en: "Height of the drawn pile", vi: "Chiều cao của chồng đang vẽ"}
+    unit: "mm"
+    digits: 0
+  - key: times
+    label: {en: "That many times the phone", vi: "Gấp bao nhiêu lần điện thoại"}
+    unit: ""
+    digits: 1
+say:
+  glass:
+    en: "Cover glass. Its job is to show the picture and to stay without scratches. So it is clear, and it is harder than a key."
+    vi: "Kính mặt trước. Việc của nó là cho thấy hình và không bị xước. Vì thế nó trong suốt và cứng hơn chìa khóa."
+  film:
+    en: "The film that feels a finger. It must conduct, and light must go through it. Few solids can do both, and indium tin oxide is one of them."
+    vi: "Màng cảm nhận ngón tay. Nó phải dẫn điện, và ánh sáng phải đi qua được. Ít chất rắn làm được cả hai việc, và oxit thiếc inđi là một trong số đó."
+  screen:
+    en: "The screen with its lights. The small lamps behind it hold gallium."
+    vi: "Màn hình và các đèn của nó. Những đèn nhỏ phía sau có chứa gali."
+  frame:
+    en: "The frame. It holds all other parts and must not stay bent. Here it is an alloy of aluminium, because it is light."
+    vi: "Khung máy. Nó giữ mọi phần khác và không được cong mãi. Ở đây khung là hợp kim nhôm, vì hợp kim này nhẹ."
+  board:
+    en: "The board. Copper lines carry the current, chips of silicon count, and small capacitors with tantalum hold charge near them."
+    vi: "Bo mạch. Các đường đồng dẫn dòng điện, các chip silic tính toán, và những tụ điện nhỏ có tantan giữ điện tích ở gần chip."
+  cell:
+    en: "The cell with lithium and graphite, the speaker with a magnet of rare earths, and the heavy bit of tungsten that shakes the phone."
+    vi: "Pin có liti và than chì, loa có nam châm đất hiếm, và mẩu vonfram nặng làm điện thoại rung."
+  back:
+    en: "The back. Radio waves must go through it, so it is glass or plastic. A back of one piece of metal would need openings."
+    vi: "Mặt lưng. Sóng vô tuyến phải đi qua được, nên nó bằng kính hoặc nhựa. Một mặt lưng liền bằng kim loại sẽ cần có khe hở."
+# A second calculation: the layers summed one by one, 8/7 mm each, with a gap before each layer but the first.
+checks:
+  - in: {gap: 0, part: 1}
+    out: {height: 8, times: 1, say: glass}
+  - in: {gap: 12, part: 2}
+    out: {height: 80, times: 10, say: film}
+  - in: {gap: 5, part: 3}
+    out: {height: 38, times: 4.75, say: screen}
+  - in: {gap: 1, part: 4}
+    out: {height: 14, times: 1.75, say: frame}
+  - in: {gap: 20, part: 5}
+    out: {height: 128, times: 16, say: board}
+  - in: {gap: 10, part: 6}
+    out: {height: 68, times: 8.5, say: cell}
+  - in: {gap: 3, part: 7}
+    out: {height: 26, times: 3.25, say: back}

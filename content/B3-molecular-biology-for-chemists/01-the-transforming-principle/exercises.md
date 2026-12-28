@@ -28,7 +28,7 @@ Six tests on one substance that changes cells. Invented for this page.
 1. What part of ³²P is left after three weeks? And of ³⁵S?
 2. A tube with ³²P gives 2500 counts in a minute after three weeks. How many did it give on the first day?
 3. After how many days is one tenth of the ³²P left?
-4. Both labels began with 10,000 counts. Somebody counts them after three weeks and says that the sample lost twice as much phosphorus as sulfur. What would you say?
+4. Both labels began with 10,000 counts. Somebody counts them after three weeks and says that the sample lost four times as much phosphorus as sulfur. What would you say?
 :::
 
 ::: exercise exr:tfp-missing-number {level=1 kind=computation}
@@ -44,7 +44,7 @@ Six tests on one substance that changes cells. Invented for this page.
 A sample is DNA with a share $w$ of protein by mass.
 
 1. Show that for DNA with 40 percent G and C the ratio of nitrogen to phosphorus in grams is
-$$ 1.67 + 1.60\,\frac{w}{1 - w} . $$
+$$ \qty{1.67}{} + \qty{1.60}{}\,\frac{w}{1 - w} . $$
 2. A sample has the ratio 1.90. How much protein does it have?
 3. In truth its DNA has 50 percent G and C, and pure it would have 1.70. How much protein is it then?
 4. How well must you know the DNA before this test can find one percent of protein?

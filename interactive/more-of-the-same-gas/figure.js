@@ -28,8 +28,8 @@ chbFigure("more-of-the-same-gas", (function () {
       for (k = 0; k <= 4; k++) { out.push(line(X0, y(5 * k), X1, y(5 * k), GREY, 0.4), words(X0 - 8, y(5 * k) + 4, String(5 * k), "end")); }
       for (k = -3; k <= 3; k++) { out.push(line(x(k / 10), Y0, x(k / 10), Y0 + 5, GREY, 1.2), words(x(k / 10), Y0 + 19, (k ? say(k / 10, 1, vi) : "0").replace("-", "−"), "middle")); }
       out.push(line(X0, Y0, X1, Y0, GREY, 1.4), line(X0, Y0, X0, Y1, GREY, 1.4));
-      out.push(words(14, 22, vi ? "phần ánh sáng bị mất, %" : "light that is missing, %", "start"));
-      out.push(words(X1, 280, vi ? "khoảng cách tới giữa vạch, cm⁻¹" : "distance from the middle, cm⁻¹", "end"));
+      out.push(words(14, 22, vi ? "ánh sáng bị thiếu, %" : "light that is missing, %", "start"));
+      out.push(words(X1, 280, vi ? "khoảng cách tới điểm giữa, cm⁻¹" : "distance from the middle, cm⁻¹", "end"));
       OLD.forEach(function (p) { if (p < v.p) { out.push(path(curve(p), GREY, 1, true)); } });
       out.push(path(curve(v.p), ORANGE, 2.6));
       out.push(line(x(-0.3), y(m.lost), x(0), y(m.lost), BLUE, 1.2, true));

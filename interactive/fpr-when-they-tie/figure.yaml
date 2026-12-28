@@ -2,7 +2,7 @@
 # smaller than a paper cup. Our round numbers. The still picture is figs/T3/t3-11-fpr-when-they-tie.py.
 inputs:
   - key: make
-    label: {en: "Making the lasting cup, kg CO₂e", vi: "Làm ra chiếc cốc dùng lâu, kg CO₂e"}
+    label: {en: "Making the lasting cup, kg CO₂e", vi: "Làm ra chiếc cốc bền, kg CO₂e"}
     min: 0.1
     max: 1
     step: 0.05
@@ -15,11 +15,11 @@ inputs:
     start: 10
 readout:
   - key: pay
-    label: {en: "One instalment: paper cup minus wash", vi: "Một lần trả: cốc giấy trừ lần rửa"}
+    label: {en: "One instalment: paper cup minus wash", vi: "Khoản trả mỗi lần: cốc giấy trừ lần rửa"}
     unit: "g"
     digits: 0
   - key: last
-    label: {en: "The lasting cup after 100 uses", vi: "Chiếc cốc dùng lâu sau 100 lần"}
+    label: {en: "The lasting cup after 100 uses", vi: "Chiếc cốc bền sau 100 lần"}
     unit: "kg"
     digits: 2
   - key: paper
@@ -29,13 +29,13 @@ readout:
 say:
   soon:
     en: "The lines cross within the picture. After the tie the lasting cup is ahead."
-    vi: "Hai đường cắt nhau trong hình. Sau điểm hoà vốn, chiếc cốc dùng lâu có lợi hơn."
+    vi: "Hai đường cắt nhau trong hình. Sau chỗ hoà, chiếc cốc bền đi trước."
   late:
     en: "The lines do cross, but behind the right edge. Will the cup live so long?"
     vi: "Hai đường có cắt nhau, nhưng ở ngoài mép phải. Chiếc cốc có sống lâu đến thế không?"
   never:
     en: "One wash counts as much as a paper cup or more. There is no tie."
-    vi: "Một lần rửa tính bằng hoặc hơn một chiếc cốc giấy. Không có điểm hoà vốn."
+    vi: "Một lần rửa tính bằng hoặc hơn một chiếc cốc giấy. Không có chỗ hoà."
 # From Python, twice: as making / (once - wash), and by adding use after use until the lasting cup is not above the paper cups.
 checks:
   - in: {make: 0.4, wash: 10}

@@ -89,7 +89,7 @@ Bạn đo cái gì, và đo từ vạch nào. Đỉnh thứ nhất đo từ dòn
 
 ## Đo từ vạch nào? {#sec:duk-which-line}
 
-Hãy đo cả hai đỉnh của đường cong đã tính từ số 0. Khi quay đầu ở 200 mV quá điểm giữa, đỉnh thứ hai chỉ cao bằng 0,69 lần đỉnh thứ nhất. Có phải một phần sản phẩm đã mất không?
+Hãy lấy số 0 làm mốc và đo cả hai đỉnh của đường cong tính ra. Khi quay đầu ở 200 mV quá điểm giữa, đỉnh thứ hai chỉ cao bằng 0,69 lần đỉnh thứ nhất. Có phải một phần sản phẩm đã mất không?
 
 Không. Trong lúc đỉnh thứ hai mọc lên, cái đuôi của đỉnh thứ nhất vẫn còn đó ở bên dưới. Một lần quét không bao giờ quay đầu sẽ có dòng điện 70 µA/cm² vào lúc này. Hãy đo đỉnh thứ hai từ chỗ ấy: từ +70 xuống −155 là 225 µA/cm². Đó đúng là đỉnh thứ nhất. @exr:duk-second-peak-is-a-copy chứng tỏ rằng phải như thế.
 

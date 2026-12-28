@@ -20,7 +20,7 @@ That test asks whether a substance breaks down in water in 28 days, which is not
 
 ## The molecular-weight rules
 
-The two thresholds in the first gate come from the literature and from guidance, not from us. The rule of thumb that a molecule much heavier than about 500 daltons hardly crosses healthy skin is a well-known one [@bosmeinardi2000]. The treatment of long chains heavier than about 1000 daltons as of lower concern, because so little is taken up, is written into regulators' guidance [@epapolymerguidance1997; @epancpcategories2024]. The story of the drink colour tied to a long chain, so that the unchanged colour was not taken up, is from a study on rats of 1977 [@honohan1977]. We read parts of the guidance pages and only the abstract of the study on rats for these facts; we opened no study of any substance's harm.
+The two thresholds at the second gate come from the literature and from guidance, not from us. The rule of thumb that a molecule much heavier than about 500 daltons hardly crosses healthy skin is a well-known one [@bosmeinardi2000]. The treatment of long chains heavier than about 1000 daltons as of lower concern, because so little is taken up, is written into regulators' guidance [@epapolymerguidance1997; @epancpcategories2024]. The story of the drink colour tied to a long chain, so that the unchanged colour was not taken up, is from a study on rats of 1977 [@honohan1977]. We read parts of the guidance pages and only the abstract of the study on rats for these facts; we opened no study of any substance's harm.
 
 For the four wrong ideas at the end of the chapter we found no study. We do not know how many people hold them, or how often a yes is read as a verdict. The misconception pages say so.
 

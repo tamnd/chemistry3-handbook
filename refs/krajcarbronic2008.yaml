@@ -1,0 +1,12 @@
+key: krajcarbronic2008
+type: report
+authors: [Ines Krajcar Bronić]
+title: "Mean Energy Required to Form an Ion Pair for Various Ionizing Particles in Air"
+publisher: "Croatian Radiation Protection Association"
+year: 2008
+url: "https://www.osti.gov/etdeweb/biblio/21115301"
+accessed: 2026-12-28
+open: true
+note: "Only the abstract was read. Report INIS-HR-08003 of the 7th symposium of the Croatian Radiation Protection Association, Opatija, May 2008. Dry air: 33.97 eV for electrons above 10 keV, 34.5 eV recommended for heavier ions."
+uses:
+  P10/05: "The energy for one pair of ions in air."

@@ -8,7 +8,7 @@ H = 2.7
 
 
 @figure("b2-13-small-loss-large-sign", size=(FULL, H), kind="graph",
-        alt="Three curves against the loss of ATP from 0 to 20 percent. ATP divided by its start falls from 1 to 0.8. ADP rises to about 3. AMP rises steeply to more than 10. At a loss of 10 percent AMP has 4.4 times its start.")
+        alt="Three curves against the loss of ATP from 0 to 20 percent. ATP divided by its start falls from 1 to 0.8. ADP rises to about 3. AMP rises steeply to more than 10. At a loss of 10 percent AMP has 4.7 times its start.")
 def f(c):
     page(c, FULL, H)
     f = graph(c, (0, 20), (0, 12), (1.3, 1.3, 11.4, 5.9), (0, 5, 10, 15, 20), range(0, 13, 2), "loss of ATP, percent", "times the value at the start", down=0.9)

@@ -85,7 +85,7 @@ Trung bình là 15, với độ phân tán $\tfrac12\sqrt{30} = 2{,}7$. Ở đâ
 
 *(d)* Lấy $N$ chỗ và hỏi những chỗ nào có helium. Đó là một phân bố với các tỉ lệ $x_1$ và $x_2$, và @eq:thr-shares đếm số cách của nó.
 
-*(e)* Phép tính cho cùng một phần tăng thêm khi cả hai bên là helium. Nhưng bỏ tấm vách giữa hai chất khí như nhau thì không có gì xảy ra, và bạn chờ đợi số không. Các nguyên tử đã được đếm như thể có đánh dấu. Chương 4 xoá các dấu ấy đi.
+*(e)* Phép tính cho cùng một phần tăng thêm khi cả hai bên là helium. Nhưng bỏ tấm vách giữa hai chất khí như nhau thì không có gì xảy ra, và bạn nghĩ kết quả sẽ là số không. Các nguyên tử đã được đếm như thể có đánh dấu. Chương 4 xoá các dấu ấy đi.
 :::
 
 ::: solution exr:thr-election

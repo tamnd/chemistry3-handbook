@@ -12,3 +12,4 @@ open: true
 note: "Read in PubMed Central, PMC7495729."
 uses:
   P8/03: "How far water climbs in a strip of filter paper in ten minutes. We read the points from its Figure 1."
+  P8/99: "The source of data/P8/water-in-paper, on the page with the data."

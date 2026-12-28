@@ -1,0 +1,13 @@
+key: nistatomiclevels2026
+type: web
+authors: [J. E. Sansonetti, W. C. Martin]
+title: "Handbook of Basic Atomic Spectroscopic Data, NIST Standard Reference Database 108"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://physics.nist.gov/PhysRefData/Handbook/
+accessed: 2026-12-28
+open: true
+note: "The pages Energy Levels of Neutral Fluorine, Chlorine, Bromine and Iodine. Four single values."
+uses:
+  P9/99: "Numbers in the tables at the end."
+  P9/04: "The distance of the two lowest levels of the four halogen atoms, in data/P9/halogen-levels."

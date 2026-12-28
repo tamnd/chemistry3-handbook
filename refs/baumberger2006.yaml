@@ -1,0 +1,12 @@
+key: baumberger2006
+type: preprint
+authors: [Tristan Baumberger, Christiane Caroli, David Martina]
+title: "Fracture of a biopolymer gel as a viscoplastic disentanglement process"
+publisher: "arXiv cond-mat/0607113"
+year: 2006
+url: "https://arxiv.org/abs/cond-mat/0607113"
+accessed: 2026-12-28
+open: true
+note: "Read in parts, as the preprint of July 2006: the stiffness of gels with 5 percent of gelatine, between 1 and 10 kPa."
+uses:
+  P8/13: "The stiffness of a gelatine jelly by a second group."

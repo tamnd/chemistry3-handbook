@@ -1,0 +1,15 @@
+key: tabrizian2023
+type: article
+authors: [Parinaz Tabrizian, Huijun Sun, Urangua Jargalsaikhan, Tan Sui, Sean Davis, Bo Su]
+title: "Biomimetic nacre-like hydroxyapatite/polymer composites for bone implants"
+journal: "Journal of Functional Biomaterials"
+volume: "14"
+pages: "393"
+year: 2023
+doi: 10.3390/jfb14080393
+url: https://doi.org/10.3390/jfb14080393
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read for modulus and bending strength of a made composite with 60, 70 and 80 percent of ceramic by volume, and for the molecules at the face: one end binds to glass, metal or ceramic, the other to the polymer."
+uses:
+  M3/12: "A coat with two ends between a ceramic and a polymer."

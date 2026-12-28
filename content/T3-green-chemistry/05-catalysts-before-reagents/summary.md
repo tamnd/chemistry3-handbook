@@ -24,9 +24,9 @@ One page of the ledger. A reagent has only the first line, and a catalyst needs 
 | Formula | Number | It holds when |
 | ------------------------------------ | ------------ | ------------------------------ |
 | $\mathrm{TON} = \frac{\text{moles of product}}{\text{moles of catalyst}}$ | @eq:cbr-ton | one counts a whole life, or says that it is one filling |
-| $m_\mathrm{metal} = 1\ \mathrm{kg} \times \frac{M_\mathrm{metal}}{M_\mathrm{product} \cdot \mathrm{TON}}$ | @eq:cbr-metal | all product reaches the bottle, and no metal comes back |
-| $L = n_\mathrm{catalyst}/n_\mathrm{start}$ | @eq:cbr-loading | one filling, in moles |
-| $m_\mathrm{side} = 1\ \mathrm{kg} \times (1/S - 1)$ | @eq:cbr-side | the side product weighs as much for a mole as the product |
+| $m_\text{metal} = 1\ \mathrm{kg} \times \frac{M_\text{metal}}{M_\text{product} \cdot \mathrm{TON}}$ | @eq:cbr-metal | all product reaches the bottle, and no metal comes back |
+| $L = n_\text{catalyst}/n_\text{start}$ | @eq:cbr-loading | one filling, in moles |
+| $m_\text{side} = 1\ \mathrm{kg} \times (1/S - 1)$ | @eq:cbr-side | the side product weighs as much for a mole as the product |
 | $m = L_m P + (1/S - 1)(1 + k)$ | @eq:cbr-two-heaps | the catalyst is lost after one filling |
 
 ## What goes wrong

@@ -5,6 +5,9 @@ chbFigure("count-the-water", (function () {
 
   function ball(x, y, r, fill, faint) { return '<circle class="atom" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + r + '" fill="' + fill + '"' + (faint ? ' opacity="0.25"' : "") + "/>"; }
   function word(x, y, s, size, anchor) { return '<text x="' + x + '" y="' + y + '" font-size="' + (size || 12) + '" text-anchor="' + (anchor || "middle") + '" fill="currentColor">' + s + "</text>"; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -29,7 +32,7 @@ chbFigure("count-the-water", (function () {
       out.push(word(402, 32, "CuSO₄·5H₂O", 14), word(338, 70, "CuSO₄", 13, "start"), word(466, 70, SALT.toFixed(3), 13, "end"));
       if (v.n) out.push(word(338, 96, v.n + " × H₂O", 13, "start"), word(466, 96, (v.n * WATER).toFixed(3), 13, "end"));
       out.push('<path d="M392 108H468" stroke="currentColor" stroke-width="1"/>', word(466, 130, m.mass.toFixed(3), 13, "end"), word(466, 150, "g/mol", 11, "end"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

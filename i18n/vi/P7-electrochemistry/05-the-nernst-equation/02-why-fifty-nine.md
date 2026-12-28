@@ -26,7 +26,7 @@ Vậy nó phải tăng theo nhiệt độ, thành một đường thẳng đi qu
 
 Bảng số năm 1954 trả lời được. Nó có cái pin này ở 0,001 và ở 0,01 mol/kg, cách nhau một hệ số mười. Acid đứng ở cả hai điện cực. Như @sec:nst-two-borders sẽ cho thấy, mỗi điện cực cộng thêm một lần hệ số. Vậy một nửa hiệu của hai hàng phải là số milivôn của hệ số mười. Ở 25 °C ta được
 $$ \tfrac12\,(\qty{579.09}{} - \qty{464.12}{}) = \qty{57.49}{mV}. $$
-Số này nhỏ hơn 1,7 mV. Bạn biết vì sao: trong acid đặc hơn, đám mây của các ion dày hơn, nên chúng không được tính là mười. Định luật có cỡ ion (@law:com-with-size) nói rằng chúng chỉ được tính là 9,37. Logarit của số này nhỏ hơn một, theo hệ số 0,9715, và $57{,}49/0{,}9715 = \qty{59.17}{mV}$.
+Số này nhỏ hơn 1,7 mV. Bạn biết vì sao: trong acid đặc hơn, đám mây của các ion dày đặc hơn, nên chúng không được tính là mười. Định luật có cỡ ion (@law:com-with-size) nói rằng chúng chỉ được tính là 9,37. Logarit của số này nhỏ hơn một, theo hệ số 0,9715, và $57{,}49/0{,}9715 = \qty{59.17}{mV}$.
 
 | $t$, °C | một nửa của hiệu, mV | có kể đám mây, mV | $\frac{RT}{F}\ln10$, mV |
 | --- | --- | --- | --- |

@@ -1,0 +1,14 @@
+key: graven2017
+type: article
+authors: [H. Graven, C. E. Allison, D. M. Etheridge, S. Hammer, R. F. Keeling, I. Levin, H. A. J. Meijer, M. Rubino, P. P. Tans, C. M. Trudinger, B. H. Vaughn, J. W. C. White]
+title: "Compiled records of carbon isotopes in atmospheric CO2 for historical simulations in CMIP6"
+journal: "Geoscientific Model Development"
+year: 2017
+volume: "10"
+pages: "4405-4417"
+doi: "10.5194/gmd-10-4405-2017"
+accessed: 2026-12-28
+open: true
+note: "CC BY. The page of the paper and Table S1 of its supplement were read. One column is in the data folder bomb-carbon."
+uses:
+  P10/14: "Yearly means of carbon-14 in the air of the northern band from 1950 to 2015."

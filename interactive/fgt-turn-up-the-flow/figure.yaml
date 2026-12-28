@@ -1,0 +1,60 @@
+# T6, chapter 13. A tank with cells runs steadily at the dilution rate 0.45 1/h; at the time 0 the flow is set to a new value. Growth after Monod with
+# 0.50 1/h and 0.10 g/L, feed 10 g/L, half a gram of cells from a gram of food. All numbers are invented. The still picture is figs/T6/t6-13-turn-up-the-flow.py.
+inputs:
+  - key: flow
+    label: {en: "New flow (dilution rate), 1/h", vi: "Dòng chảy mới (tốc độ pha loãng), 1/h"}
+    min: 0.3
+    max: 0.9
+    step: 0.01
+    start: 0.55
+readout:
+  - key: shift
+    label: {en: "Cells after 8 hours", vi: "Lượng tế bào sau 8 giờ"}
+    unit: "g/L"
+    digits: 2
+  - key: day
+    label: {en: "Cells after one day", vi: "Lượng tế bào sau một ngày"}
+    unit: "g/L"
+    digits: 2
+  - key: days
+    label: {en: "Cells after four days", vi: "Lượng tế bào sau bốn ngày"}
+    unit: "g/L"
+    digits: 2
+say:
+  less:
+    en: "Less flow than before. The cells have more time, and a few more of them live on the same feed."
+    vi: "Dòng chảy chậm hơn trước. Tế bào có nhiều thời gian hơn, và trong bể có thêm một ít tế bào với cùng nguồn dinh dưỡng."
+  same:
+    en: "The old flow. Nothing changes: growth and outflow are in balance."
+    vi: "Vẫn là dòng chảy cũ. Không có gì thay đổi, vì tế bào sinh ra vừa bằng tế bào trôi đi."
+  holds:
+    en: "The tank finds a new steady state with fewer cells. The food that is left over lets them grow faster."
+    vi: "Bể đạt một trạng thái dừng mới với ít tế bào hơn. Thức ăn còn lại nhiều hơn nên tế bào lớn nhanh hơn."
+  slow:
+    en: "Above 0.495 1/h the cells cannot keep up. The tank empties, but it takes days, and the first hours look harmless."
+    vi: "Trên 0,495 1/h tế bào không sinh kịp. Bể cạn dần tế bào, nhưng phải mất nhiều ngày, và những giờ đầu trông vẫn ổn."
+  fast:
+    en: "The flow is far above the fastest growth. The tank is washed out within a day or two."
+    vi: "Dòng chảy vượt xa tốc độ lớn nhanh nhất. Tế bào bị cuốn trôi hết chỉ trong một hai ngày."
+# A second calculation: the time for a given amount of food as a sum of logarithms (partial fractions), solved for the food by halving an interval.
+checks:
+  - in: {flow: 0.3}
+    out: {shift: 4.925, day: 4.925, days: 4.925, say: less}
+  - in: {flow: 0.4}
+    out: {shift: 4.799999842812, day: 4.8, days: 4.8, say: less}
+  - in: {flow: 0.47}
+    out: {shift: 4.285509262466, day: 4.222211394896, days: 4.216666765239, say: holds}
+  - in: {flow: 0.48}
+    out: {shift: 4.103938578696, day: 3.8928197666, days: 3.801058326097, say: holds}
+  - in: {flow: 0.49}
+    out: {shift: 3.900261360619, day: 3.439955926327, days: 2.839908206494, say: holds}
+  - in: {flow: 0.52}
+    out: {shift: 3.247185311991, day: 2.001455321899, days: 0.3057866900392, say: slow}
+  - in: {flow: 0.55}
+    out: {shift: 2.63706261106, day: 1.048503464972, days: 0.01965444014059, say: slow}
+  - in: {flow: 0.6}
+    out: {shift: 1.821328567769, day: 0.3337824436847, days: 0.0001739191368344, say: slow}
+  - in: {flow: 0.75}
+    out: {shift: 0.5685129606737, day: 0.009597828067332, days: 1.023430229452e-10, say: fast}
+  - in: {flow: 0.9}
+    out: {shift: 0.1735370174317, day: 0.0002662701902549, days: 8.881784197001e-16, say: fast}

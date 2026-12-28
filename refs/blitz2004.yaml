@@ -1,0 +1,15 @@
+key: blitz2004
+type: article
+authors: [M. A. Blitz, D. E. Heard, M. J. Pilling, S. R. Arnold, M. P. Chipperfield]
+title: "Pressure and temperature-dependent quantum yields for the photodissociation of acetone between 279 and 327.5 nm"
+journal: "Geophysical Research Letters"
+year: 2004
+volume: "31"
+number: "6"
+pages: "2003GL018793"
+doi: "10.1029/2003gl018793"
+open: true
+note: "Read as an abstract only."
+uses:
+  P9/05: "That the time that acetone lives high in the air became 2.5 to 10 times as long in the models after the yields were measured again."
+  P9/10: "That acetone lived 2.5 to 10 times as long high in the air in the models after its yields were measured again."

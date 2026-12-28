@@ -119,7 +119,7 @@ Một phản ứng dây chuyền. Bậc là một phần hai theo $\ce{X2}$ và 
 
 *Năm.* Độ dốc của $\ln r$ theo $1/T$ cho 126 kJ/mol. Một nửa liên kết là 95, nên còn khoảng 31 kJ/mol cho một vòng. Đó là một rào năng lượng hợp lí, và đó là một phép thử mà danh sách đã có thể trượt.
 
-*Sáu.* Một đối thủ: việc khởi đầu xảy ra ở thành bình. Trong bóng tối, nó cho cùng một định luật. Các con số thậm chí còn nói giúp nó. Nếu một liên kết 190 kJ/mol chỉ mở ra nhờ những cú va đập trong khí, thì ở 500 K bạn chỉ có thể chờ đợi khoảng $10^{-8}$ µmol/(L s), còn bảng thì cần 0,002. Vậy trước hết hãy đổi bình. Cũng hãy chiếu một thứ ánh sáng mở được $\ce{X2}$, và xem dây chuyền kết thúc ra sao. Rồi cho XY vào từ đầu, để xem sản phẩm có phải là một cái phanh không.
+*Sáu.* Một đối thủ: việc khởi đầu xảy ra ở thành bình. Trong bóng tối, nó cho cùng một định luật. Các con số thậm chí còn nói giúp nó. Nếu một liên kết 190 kJ/mol chỉ mở ra nhờ những cú va đập trong khí, thì ở 500 K bạn chỉ có thể mong được khoảng $10^{-8}$ µmol/(L s), còn bảng thì cần 0,002. Vậy trước hết hãy đổi bình. Cũng hãy chiếu một thứ ánh sáng mở được $\ce{X2}$, và xem dây chuyền kết thúc ra sao. Rồi cho XY vào từ đầu, để xem sản phẩm có phải là một cái phanh không.
 :::
 
 ::: solution exr:clo-five-sentences

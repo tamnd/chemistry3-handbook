@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Đây là những con số trở lại trong nhiều chương. Mỗi bảng ghi nguồn của nó và chỗ giải thích nó. Nếu một cuốn sách khác cho bạn một con số khác, trước hết hãy xem đơn vị, rồi xem nhiệt độ của con số ấy.
 
-## A. Ba chất lỏng và khí {#sec:t2-table-fluids}
+## A. Nước, không khí và si-rô {#sec:t2-table-fluids}
 
 Nước, không khí và một loại si-rô có 60 phần trăm đường, ở 20 °C và 1 bar. Chương nào cũng tính với những con số đã làm tròn này. Phần ghi chú của Chương 2 và Chương 3 nói chúng từ đâu ra. @sec:cnv-races giải thích $\mathrm{Pr}$.
 
@@ -18,7 +18,7 @@ Nước, không khí và một loại si-rô có 60 phần trăm đường, ở 
 | không khí | 1,20 | 0,018 | 1,006 | 0,026 | 0,71 |
 | si-rô | 1286 | 58,5 | | | |
 
-Chất lỏng ấm lên thì độ nhớt giảm (@sec:vsc-warm). Các con số tính bằng mPa s, của nước lấy từ [@iapws2011] và của si-rô lấy từ [@nbs440]. Một bộ số cũ hơn của chính phòng thí nghiệm ấy cho si-rô 56,5 ở 20 °C, và con số 58,5 ở trên nằm giữa hai số.
+Chất lỏng ấm lên thì độ nhớt giảm (@sec:vsc-warm). Các con số tính bằng mPa s, của nước lấy từ [@iapws2011] và của si-rô lấy từ [@nbs440]. Một bộ số cũ hơn của chính phòng thí nghiệm ấy cho si-rô 56,5 ở 20 °C, và con số 58,5 ở trên nằm giữa 56,5 và 58,9.
 
 | Nhiệt độ, °C | 0 | 10 | 20 | 30 | 40 |
 | ------------------------ | ---: | ---: | ---: | ---: | ---: |
@@ -27,7 +27,7 @@ Chất lỏng ấm lên thì độ nhớt giảm (@sec:vsc-warm). Các con số 
 
 ## B. Các thứ dẫn nhiệt tốt đến đâu {#sec:t2-table-solids}
 
-Độ dẫn nhiệt $\lambda$ (@sec:cdc-conductivity) và hệ số khuếch tán nhiệt $a$ (@def:cdc-thermal-diffusivity), ở gần 20 °C. Số thứ nhất nói bao nhiêu nhiệt đi qua một bức tường, số thứ hai nói bức tường ấm lên nhanh đến đâu. Cả hai đều làm tròn từ các bảng tập hợp [@wikipediathermalconductivities2026; @wikipediathermaldiffusivity2026]. Ô trống nghĩa là sách này không cần đến con số ấy. Hai bảng tập hợp không đo cùng những mẫu như nhau. Vì vậy ở đây không khí có 19, còn trong Bảng C nó có 21, tính từ các con số của Bảng A.
+Độ dẫn nhiệt $\lambda$ (@sec:cdc-conductivity) và hệ số khuếch tán nhiệt $a$ (@def:cdc-thermal-diffusivity), ở gần 20 °C. Số thứ nhất nói bao nhiêu nhiệt đi qua một bức tường, số thứ hai nói bức tường ấm lên nhanh đến đâu. Cả hai đều làm tròn từ các bảng tập hợp [@wikipediathermalconductivities2026; @wikipediathermaldiffusivity2026]. Ô trống nghĩa là sách này không cần đến con số ấy. Hai bảng tập hợp ấy không đo trên cùng những mẫu. Vì vậy ở đây không khí có 19, còn trong Bảng C nó có 21, tính từ các con số của Bảng A.
 
 | Vật liệu | $\lambda$, W/(m K) | $a$, 10⁻⁶ m²/s |
 | ------------------------ | ---: | ---: |
@@ -56,7 +56,7 @@ Các phân tử cần bao lâu để đi hết quãng đường $L$ khi không c
 | 10 cm, một cái cốc | 111 ngày | 200 s |
 | 1 m, một cái bể | 30 năm | 5,6 h |
 
-Cũng cái đồng hồ ấy chạy cho nhiệt và cho động lượng. Bạn chỉ việc đặt một số khác vào chỗ của $D$ (@sec:mfx-three-cards). Các con số tính bằng 10⁻⁶ m²/s, ở 20 °C.
+Chính cái đồng hồ ấy cũng chạy cho nhiệt và cho động lượng. Bạn chỉ việc đặt một số khác vào chỗ của $D$ (@sec:mfx-three-cards). Các con số tính bằng 10⁻⁶ m²/s, ở 20 °C.
 
 | Cái gì lan ra | Con số | Trong không khí | Trong nước |
 | ------------------ | ---------------- | ---: | ---: |
@@ -107,13 +107,13 @@ Một phía cho được bao nhiêu, và cả bức vách cho qua bao nhiêu. S�
 
 ## F. Cái giá của một ngọn tháp {#sec:t2-table-column}
 
-Đây là cái tháp của sách: nguyên liệu có hai chất bằng nhau, 95 phần trăm ở đỉnh, 5 phần trăm ở đáy, $\alpha$ = 2,5. Mọi con số đều là tính ra (@sec:dst-between).
+Đây là cái tháp của sách: nguyên liệu có hai chất bằng nhau, 95 phần trăm ở đỉnh, 5 phần trăm ở đáy, $\alpha$ = 2,5. Mọi con số đều do tính ra (@sec:dst-between).
 
 | Tỉ số hồi lưu $R$, thấp nhất là 1,10 | 1,15 | 1,5 | 2 | 3 | 5 | quay về hết |
 | -------------------------------- | ---: | ---: | ---: | ---: | ---: | ---: |
 | số bậc | 20,2 | 12,7 | 10,4 | 8,8 | 7,8 | 6,4 |
 
-Tháp đắt là do hai chất khác nhau quá ít, hơn là do đòi độ tinh khiết cao (@sec:dst-close). Nhiệt tính cho một mol nguyên liệu, ở mức gấp rưỡi tỉ số hồi lưu tối thiểu.
+Tháp đắt chủ yếu vì hai chất khác nhau quá ít. Đòi độ tinh khiết cao thì tốn thêm ít hơn (@sec:dst-close). Nhiệt tính cho một mol nguyên liệu, ở mức gấp rưỡi tỉ số hồi lưu tối thiểu.
 
 | Độ bay hơi tương đối $\alpha$ | 1,05 | 1,2 | 1,5 | 2,5 | 5 |
 | -------------------------------- | ---: | ---: | ---: | ---: | ---: |

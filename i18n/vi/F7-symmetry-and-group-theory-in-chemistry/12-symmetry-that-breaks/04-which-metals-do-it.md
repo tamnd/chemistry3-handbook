@@ -27,7 +27,7 @@ reviewed_by: ""
 *Electron ghép cặp.* Khi khoảng cách giữa hai ngăn lớn, ngăn dưới được điền trước. d⁴ và d⁵ có bốn và năm electron ở đó: không đều. d⁶ có sáu: đều. d⁷ có sáu và *một ở trên*: cặp không đều.
 :::
 
-Bây giờ hãy xếp các trường hợp theo độ mạnh. Hãy nhìn những đám mây của phối tử hướng thẳng vào kim loại, vì chúng đẩy mạnh nhất. Cặp $\mathrm{e_g}$ có độ mạnh 3 và chỉ vào các phối tử. Khi một phối tử dịch đi, cặp cảm thấy ngay, và độ dốc lớn. Bộ ba $\mathrm{t_{2g}}$ có độ mạnh 0. Nó nhìn vào giữa các phối tử và chỉ gặp các đám mây ngang của chúng. Độ dốc của nó không bằng 0, nhưng nhỏ. Bài giảng cũng nói như vậy: hiệu ứng của một ngăn $\mathrm{t_{2g}}$ chưa đầy nhỏ hơn nhiều [@ceulemans2023].
+Bây giờ hãy xếp các trường hợp theo độ mạnh. Hãy nhìn những đám mây của phối tử hướng thẳng vào kim loại, vì chúng đẩy mạnh nhất. Cặp $\mathrm{e_g}$ có độ mạnh 3 và hướng thẳng vào các phối tử. Khi một phối tử dịch đi, cặp cảm thấy ngay, và độ dốc lớn. Bộ ba $\mathrm{t_{2g}}$ có độ mạnh 0. Nó nhìn vào giữa các phối tử và chỉ gặp các đám mây ngang của chúng. Độ dốc của nó không bằng 0, nhưng nhỏ. Bài giảng cũng nói như vậy: hiệu ứng của một ngăn $\mathrm{t_{2g}}$ chưa đầy nhỏ hơn nhiều [@ceulemans2023].
 
 ::: figure fig:brk-row {fig=f7-12-fillings-in-a-row width=1}
 Hiệu ứng trong hình bát diện, từ một electron d đến mười: không có, yếu và mạnh. Chữ *yếu* không có nghĩa là định lí không đúng ở đó. Nó có nghĩa là có thể bạn không thấy được hiệu ứng.
@@ -65,7 +65,7 @@ Mọi phép đo nhìn nhiều phân tử cùng lúc đều có một cái bẫy.
 Cho một hình dạng có nhiều phép thay đổi theo vài cách như nhau, và mọi cách đều xảy ra thường xuyên như nhau. Khi ấy trung bình trên tất cả các cách có các phép của hình dạng cũ.
 :::
 
-Đây lại là @prop:chr-mean-is-zero. Một phép của hình bát diện đều đổi chỗ ba hình dài cho nhau. Phép ấy đổi thứ tự trong tổng chứ không đổi tổng. Vậy không phép nào làm thay đổi trung bình.
+Đây lại là @prop:chr-mean-is-zero. Mỗi phép của hình bát diện đều chỉ làm ba hình dài đổi chỗ cho nhau. Nó đổi thứ tự trong tổng chứ không đổi tổng. Vậy không phép nào làm thay đổi trung bình.
 
 ::: figure fig:brk-over {fig=f7-12-mean-over-directions width=1}
 Ba hình bát diện dài, nhìn từ trên xuống, và cả ba chồng lên nhau. Tổng lại có phép quay một phần tư vòng. Không hình nào trong ba hình trông giống tổng.

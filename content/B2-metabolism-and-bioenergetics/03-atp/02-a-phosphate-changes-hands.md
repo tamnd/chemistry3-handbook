@@ -20,7 +20,7 @@ The group $\ce{PO3}$ at the end of a phosphate is the *phosphoryl group*. In a *
 
 For glucose the whole step is
 
-$$ \text{glucose} + \text{ATP} \to \text{glucose 6-phosphate} + \text{ADP}, \qquad \Delta G^{\circ\prime} = -16.7\ \text{kJ/mol}. $$ {#eq:adp-glucose}
+$$ \text{glucose} + \text{ATP} \to \text{glucose 6-phosphate} + \text{ADP}, \qquad \Delta G^{\circ\prime} = \qty{-16.7}{kJ/mol}. $$ {#eq:adp-glucose}
 
 You can get this number from two others. ATP with water has −30.5 kJ/mol. Glucose 6-phosphate with water has −13.8 kJ/mol, so its making from glucose and phosphate has +13.8 [@bettendorff2026]. The sum is −16.7. *But the cell does neither of the two!* No water splits ATP here, and no free phosphate meets glucose. The two lines are bookkeeping. A state function does not ask for the road, so you may compute along a road that nobody walks (@sec:hea-adding-equations).
 

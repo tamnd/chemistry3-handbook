@@ -4,13 +4,13 @@
 # still picture is figs/T3/t3-09-value-of-a-yes.py.
 inputs:
   - key: finds
-    label: {en: "Finds, of 100 harmful, how many", vi: "Bắt được, trong 100 có hại, bao nhiêu"}
+    label: {en: "Finds, of 100 harmful, how many", vi: "Tìm ra bao nhiêu trong 100 có hại"}
     min: 50
     max: 100
     step: 5
     start: 80
   - key: clears
-    label: {en: "Clears, of 100 harmless, how many", vi: "Tha đúng, trong 100 vô hại, bao nhiêu"}
+    label: {en: "Clears, of 100 harmless, how many", vi: "Cho qua bao nhiêu trong 100 vô hại"}
     min: 50
     max: 100
     step: 5
@@ -23,23 +23,23 @@ inputs:
     start: 10
 readout:
   - key: yesworth
-    label: {en: "A yes is worth", vi: "Một tiếng có đáng"}
+    label: {en: "A yes is worth", vi: "Giá trị của câu có"}
     unit: "%"
     digits: 0
   - key: noworth
-    label: {en: "A no is worth", vi: "Một tiếng không đáng"}
+    label: {en: "A no is worth", vi: "Giá trị của câu không"}
     unit: "%"
     digits: 0
 say:
   weak:
     en: "Harm is rare or the test is dull, so most alarms are false: a yes is weak, and marks a molecule only for a closer look."
-    vi: "Hại thì hiếm hoặc phép thử cùn, nên phần lớn báo động là sai: một tiếng có thì yếu, chỉ đánh dấu để xem kỹ hơn."
+    vi: "Cái hại hiếm hoặc phép thử kém, nên phần lớn báo động là giả: câu có thì yếu, và chỉ đánh dấu một phân tử để xem kĩ hơn."
   fair:
     en: "A yes now carries real weight, but it is still a question, not a verdict."
-    vi: "Một tiếng có bây giờ có sức nặng thật, nhưng vẫn là câu hỏi, không phải phán quyết."
+    vi: "Giờ câu có đã có sức nặng thật, nhưng nó vẫn là một câu hỏi, không phải phán quyết."
   strong:
     en: "Harm is common or the test is sharp, so a yes is strong. This is the easy case."
-    vi: "Hại phổ biến hoặc phép thử sắc bén, nên một tiếng có thì mạnh. Đây là trường hợp dễ."
+    vi: "Cái hại phổ biến hoặc phép thử tốt, nên câu có thì mạnh. Đây là trường hợp dễ."
 # From Python: right_alarms and its mirror for the worth of a no, rounded to whole percents.
 checks:
   - in: {finds: 80, clears: 80, rare: 10}

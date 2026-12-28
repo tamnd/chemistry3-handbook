@@ -11,3 +11,4 @@ open: true
 note: "Licence CC BY 4.0. Four runs with two columns were taken from three files into data/T6/packed-rock-columns. The means, spreads and numbers of Peclet in this book are computed again from the readings, with the last reading of each run as the zero."
 uses:
   T6/11: "Salt that is washed out of two columns of crushed rock, slow and fast."
+  T6/99: "The columns of rock, in the list of the data."

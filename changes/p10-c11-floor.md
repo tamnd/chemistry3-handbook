@@ -1,0 +1,1 @@
+- Fixed: P10 Chapter 11 says how good its activity formula is for iodine-131, lists all three of its data tables, and is exact on the end of the lead of cerium-144, on the floor between the two humps, on the chain of mass number 95 and in the caption of the skin and the charge.

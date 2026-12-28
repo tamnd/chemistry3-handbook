@@ -1,0 +1,8 @@
+"kg for 1 kWh on the grid": "kg cho 1 kWh của lưới điện"
+"kg for 1 kWh of heat": "kg cho 1 kWh nhiệt"
+"gas boiler": "lò hơi đốt khí"
+"heating wire": "dây đốt nóng"
+"heat pump": "bơm nhiệt"
+"New York": "New York"
+"Puerto Rico": "Puerto Rico"
+"To the right the factor of the grid from 0 to 0.8, upwards kilograms for one kilowatt hour of heat. The gas boiler is a level line at 0.215. The heating wire is a line that rises with the grid, and crosses the boiler at 0.215. The heat pump rises a third as steeply and crosses at 0.645. Three marks on the lower axis are upstate New York, the United Kingdom and Puerto Rico.": "Theo chiều ngang là hệ số của lưới điện từ 0 đến 0,8; theo chiều dọc là số kilôgam cho một kilôoát giờ nhiệt. Lò hơi đốt khí là một đường nằm ngang ở 0,215. Dây đốt nóng là một đường đi lên theo lưới điện, và cắt lò hơi ở 0,215. Bơm nhiệt đi lên thoải bằng một phần ba và cắt ở 0,645. Ba dấu trên trục dưới là vùng bắc bang New York, Vương quốc Anh và Puerto Rico."

@@ -373,7 +373,7 @@
     vi: hàm phân cực
   forms:
     en: [polarization functions]
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/04-leaning-and-loose-clouds
   prerequisites: [basis-set]
 - id: diffuse-function
   term:
@@ -381,7 +381,7 @@
     vi: hàm khuếch tán
   forms:
     en: [diffuse functions]
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/04-leaning-and-loose-clouds
   prerequisites: [basis-set]
 - id: basis-set-limit
   term:
@@ -389,13 +389,13 @@
     vi: giới hạn bộ hàm cơ sở
   forms:
     en: [basis set limits]
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/06-to-the-end-of-the-ladder
   prerequisites: [basis-set]
 - id: basis-set-superposition-error
   term:
     en: basis set superposition error
     vi: sai số chồng chập bộ hàm cơ sở
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/05-borrowed-functions
   prerequisites: [basis-set-limit, intermolecular-force]
 - id: geometry-optimization
   term:
@@ -403,7 +403,7 @@
     vi: tối ưu hoá cấu trúc
   forms:
     en: [geometry optimizations]
-  home: Q2/04-finding-the-minimum
+  home: Q2/04-finding-the-minimum/01-one-lamp-in-the-fog
   prerequisites: [potential-energy-surface, derivative]
 - id: hessian
   term:
@@ -411,13 +411,13 @@
     vi: ma trận Hesse
   forms:
     en: [Hessians]
-  home: Q2/04-finding-the-minimum
+  home: Q2/04-finding-the-minimum/03-a-walk-that-learns
   prerequisites: [geometry-optimization, eigenvalue]
 - id: quasi-newton-method
   term:
     en: quasi-Newton method
     vi: phương pháp tựa Newton
-  home: Q2/04-finding-the-minimum
+  home: Q2/04-finding-the-minimum/03-a-walk-that-learns
   prerequisites: [geometry-optimization, hessian]
 - id: convergence-criterion
   term:
@@ -425,7 +425,7 @@
     vi: tiêu chuẩn hội tụ
   forms:
     en: [convergence criteria]
-  home: Q2/04-finding-the-minimum
+  home: Q2/04-finding-the-minimum/05-is-it-a-minimum
   prerequisites: [geometry-optimization]
 - id: saddle-point
   term:
@@ -545,13 +545,13 @@
     vi: bộ dữ liệu chuẩn
   forms:
     en: [benchmark sets]
-  home: Q2/12-how-wrong-is-it
+  home: Q2/12-how-wrong-is-it/04-the-list-is-not-your-molecule
   prerequisites: [level-of-theory, bias]
 - id: error-cancellation
   term:
     en: error cancellation
     vi: sự triệt tiêu sai số
-  home: Q2/12-how-wrong-is-it
+  home: Q2/12-how-wrong-is-it/03-errors-that-go-away
   prerequisites: [benchmark-set]
 - id: isodesmic-reaction
   term:
@@ -559,5 +559,5 @@
     vi: phản ứng isodesmic
   forms:
     en: [isodesmic reactions]
-  home: Q2/12-how-wrong-is-it
+  home: Q2/12-how-wrong-is-it/03-errors-that-go-away
   prerequisites: [error-cancellation, enthalpy]

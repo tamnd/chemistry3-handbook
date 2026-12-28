@@ -32,7 +32,7 @@ For glucose it is $6/6 = 1.00$. For palmitic acid it is $16/23 = 0.70$. For alan
 
 A living person burns a mixture nearly always. Suppose that it is only fat and sugar, and forget the protein for a moment. Let $x$ be the share of the *oxygen* that goes to sugar. The rest, $1-x$, goes to fat. Each mole of oxygen that goes to sugar gives 1.00 mol of carbon dioxide, and each one that goes to fat gives 0.70. So
 
-$$ \mathrm{RQ} = 1.00\,x + 0.70\,(1-x) \qquad\text{and}\qquad x = \frac{\mathrm{RQ} - 0.70}{0.30} . $$ {#eq:nut-share}
+$$ \mathrm{RQ} = \qty{1.00}{}\,x + \qty{0.70}{}\,(1-x) \qquad\text{and}\qquad x = \frac{\mathrm{RQ} - \qty{0.70}{}}{\qty{0.30}{}} . $$ {#eq:nut-share}
 
 ::: example ex:nut-mixture (Half and half)
 The air shows an RQ of 0.85. What is burning?

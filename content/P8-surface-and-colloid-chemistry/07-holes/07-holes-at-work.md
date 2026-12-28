@@ -18,7 +18,14 @@ If the air has to be *dry*, not just less damp, holes of the middle class do not
 
 *If you have such a bag at home:* leave the beads in their bag, and keep the bag away from children, because it looks like a sweet and a small child can choke on it. Nobody eats them. When somebody has eaten some, rinse the mouth and ask the poison centre [@poisoncontrolsilicagel2026]. The bag is not for a lab.
 
-**Not each drying bag holds silica gel.** Some bags in packets of food hold quicklime, calcium oxide. In contact with water or saliva it gets as hot as 100 °C within a minute, and it burns the mouth [@hagiwara2020]. It can also burn the eyes and the skin badly [@njcalciumoxide2003]. From outside you cannot tell the two for sure. So nobody opens such a bag, and nobody puts one in water.
+**Not each drying bag holds silica gel.** Some bags in packets of food hold quicklime, calcium oxide. In contact with water or saliva it gets as hot as 100 °C within a minute, and it burns the mouth [@hagiwara2020]. It can also burn the eyes and the skin badly [@njcalciumoxide2003]. From outside you cannot tell the two for sure. So nobody opens such a bag, and nobody puts one in water. Keep both kinds away from children.
+
+If a bag has come open, or a child has had one in the mouth, do not wait for signs. When you do not know what was in the bag, act as if it was quicklime.
+
+- **In an eye:** do not rub, and rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
+- **On the skin:** take off clothes with powder on them, and brush the dry grains off the skin. Then rinse with much running water, and call the emergency number. The water goes on for about an hour, or until they tell you to stop. No cream goes on the burn [@nhschemicalburns2026].
+- **In the mouth or swallowed:** if the person is awake, let the person spit out what is there, rinse the mouth with much water and spit again. Call the poison centre at once, also when the bag still looks closed, and ask them about drinking. Do not make the person vomit, because the lime would burn the throat a second time [@hagiwara2020; @poisoncontrolfirstaid2026]. Keep the bag, so that you can read out what is on it.
+- **Trouble breathing, a fit, or a person who does not wake up:** call the emergency number at once [@poisoncontrolfirstaid2026].
 
 ## A brick in the rain {#sec:por-brick}
 

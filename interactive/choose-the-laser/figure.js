@@ -36,13 +36,13 @@ chbFigure("choose-the-laser", (function () {
       for (k = 500; k <= 1200; k += 100) out += line("tick", px(k), 52, px(k), 56) + text(px(k), 69, t.num(k, 0));
       out += line("", px(nm), 52, px(nm), 16, ' stroke-width="3" ' + ink("stroke", hue)) + line("", px(m.place), 52, px(m.place), 32, ' stroke-width="3" ' + ink("stroke", LINE));
       out += text(px(nm) - 6, 26, vi ? "laser" : "laser", "end") + text(px(m.place) + 6, 42, vi ? "vạch" : "line", "start") + text(X1, 12, "nm", "end");
-      out += bar(92, m.line, LINE, vi ? "vạch" : "line") + bar(112, m.shine, GLOW, vi ? "ánh phát sáng" : "glow");
+      out += bar(92, m.line, LINE, vi ? "vạch" : "line") + bar(112, m.shine, GLOW, vi ? "huỳnh quang" : "glow");
       out += line("grid", X0, 232, X1, 232);
       for (k = 0; k <= 210; k++) {
         x = X0 + 2 * k; y = Math.exp(-Math.pow((k - 105) / 4, 2)) + noise * dice(k + 1);
         d += (k ? "L" : "M") + t.f2(x) + " " + t.f2(Math.max(134, Math.min(262, 232 - 58 * y)));
       }
-      return out + curve("#1F2328", 1.2, d) + text(X0 + 210, 275, vi ? "sau khi trừ ánh phát sáng" : "after the glow is taken off");
+      return out + curve("#1F2328", 1.2, d) + text(X0 + 210, 275, vi ? "sau khi trừ ánh huỳnh quang" : "after the glow is taken off");
     },
   };
 })());

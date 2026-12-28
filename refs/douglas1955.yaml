@@ -10,3 +10,5 @@ pages: 315-323
 doi: 10.1063/1.1741959
 open: false
 note: "Ethene with two heavy hydrogen atoms turns its ends between 450 and 550 °C, with an activation energy of 65 kcal/mol. We read the abstract."
+uses:
+  P9/09: "The hill of ethene in the dark, 272 kJ/mol."

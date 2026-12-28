@@ -26,7 +26,7 @@ The cell of sucrose at 293 K [@cod3500015], without the hydrogen atoms. The dark
 *The volume.* $V = a\,b\,c\,\sin\beta = 722.8\times 10^6$ pm³.
 
 *The mass.* One molecule has 342.30 g/mol, two have 684.6. So
-$$ \varrho = \frac{2\times 342.30\ \mathrm{g/mol}}{722.8\times 10^{6}\times 6.022\times 10^{-7}\ \mathrm{cm^3/mol}} = 1.573\ \mathrm{g/cm^3} . $$
+$$ \varrho = \frac{2\times \qty{342.30}{}\ \mathrm{g/mol}}{\qty{722.8e6}{}\times \qty{6.022e-7}{}\ \mathrm{cm^3/mol}} = \qty{1.573}{}\ \mathrm{g/cm^3} . $$
 
 *Look back.* Had we forgotten the second molecule, we would have 0.79 g/cm³, and sugar would float on water. Drop a grain into a glass, and you see that it sinks. So the check is worth its minute.
 :::

@@ -1,0 +1,14 @@
+key: polli2010
+type: article
+authors: [Dario Polli, Piero Altoè, Oliver Weingart, Katelyn M. Spillane, Cristian Manzoni, Daniele Brida, Gaia Tomasello, Giorgio Orlandi, Philipp Kukura, Richard A. Mathies, Marco Garavelli, Giulio Cerullo]
+title: "Conical intersection dynamics of the primary photoisomerization event in vision"
+journal: "Nature"
+volume: 467
+number: 7314
+year: 2010
+pages: 440-443
+doi: 10.1038/nature09346
+open: false
+note: "Flashes shorter than 20 fs see the loss of the emission and then the absorption of the product, and calculations with a conical intersection agree. We read the abstract."
+uses:
+  P9/09: "The traces of a conical intersection in rhodopsin."

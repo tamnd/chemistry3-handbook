@@ -1,0 +1,11 @@
+key: cod1540077
+type: dataset
+title: "Crystallography Open Database, entry 1540077: Nd2Fe14B"
+publisher: Crystallography Open Database
+year: 1984
+url: https://www.crystallography.net/cod/1540077.html
+accessed: 2026-12-28
+open: true
+note: "A tetragonal cell of 880 by 880 by 1219 pm with four units Nd2Fe14B, 68 atoms. The entry takes the places from Herbst, Croat, Pinkerton and Yelon, Physical Review B 29, 1984, pages 4176 to 4178, doi 10.1103/PhysRevB.29.4176."
+uses:
+  M3/08: "The cell with one long axis."

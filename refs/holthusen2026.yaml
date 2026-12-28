@@ -1,0 +1,14 @@
+key: holthusen2026
+type: dataset
+authors: [Hagen Holthusen, Moritz Flaschel, "Denisa Martonová", Ellen Kuhl]
+title: "Benchmarking data-driven material models on the classic Treloar dataset (source code and results)"
+publisher: Zenodo
+year: 2026
+doi: 10.5281/zenodo.21915635
+url: https://zenodo.org/records/21915635
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. It holds the readings of L. R. G. Treloar (1944) on natural rubber at 20 °C. The paper of 1944 was not read. An extract stands in data/M3/soft-solids."
+uses:
+  M3/04: "The curve of natural rubber in a pull."
+  M3/99: "A line in the list of the data, on the page of credits."

@@ -1,0 +1,11 @@
+key: wikipedia3dprinting2026
+type: web
+title: "3D printing"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/3D_printing
+accessed: 2026-12-28
+open: true
+note: "Parts with hollow rooms and lattices inside, usual layers of about 100 micrometres, steps on tilted faces, supports, vapours and fine particles from printers, and the patents of the 1980s. The works that the page cites were not opened."
+uses:
+  M3/11: "Layers, steps and inner shapes of printed parts, and the first patents."

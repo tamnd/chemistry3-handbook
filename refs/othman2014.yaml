@@ -1,0 +1,15 @@
+key: othman2014
+type: article
+authors: [Noraishah Othman, Siti Kartom Kamarudin]
+title: "Radiotracer technology in mixing processes for industrial applications"
+journal: "The Scientific World Journal"
+volume: 2014
+pages: "768604"
+year: 2014
+doi: 10.1155/2014/768604
+url: https://europepmc.org/article/PMC/PMC3925587
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 3.0. We read the sections on the distribution of times and on the vessels, and not the papers behind them."
+uses:
+  P10/09: "Two vessels in which a pulse of a tracer found dead room and a fouled reactor."

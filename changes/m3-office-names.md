@@ -1,0 +1,1 @@
+- Fixed: Citations in M3 print the whole name of an office, "U.S. Department of Defense" and "Forest Products Laboratory", and no longer its last word.

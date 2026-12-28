@@ -938,6 +938,90 @@ symbols:
     concept: p-n-junction
     volume: M3/06-conductors-and-gaps
     local: true
+  - latex: '\kappa'
+    macro: ""
+    meaning: "electric conductivity, in S/cm or S/m, as in M2; the thermal conductivity is \\lambda_\\mathrm{th}"
+    concept: ""
+    volume: M3
+    local: false
+  - latex: 'N_\mathrm{D}'
+    macro: ""
+    meaning: "number of donors in one cubic centimetre"
+    concept: dopant
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: 'N_\mathrm{A}'
+    macro: ""
+    meaning: "number of acceptors in one cubic centimetre; no Avogadro constant in this chapter"
+    concept: dopant
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: "number of foreign atoms in one cubic centimetre, the same on both sides of a junction"
+    concept: dopant
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: 'n_\mathrm{i}'
+    macro: ""
+    meaning: "number of electrons in one cubic centimetre of the pure crystal"
+    concept: ""
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: '\mu_\mathrm{e}'
+    macro: ""
+    meaning: "mobility of the electrons: their speed divided by the field, in cm²/(V s)"
+    concept: ""
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: 'I'
+    macro: ""
+    meaning: "electric current through a junction; $I_0$ is the small stream down the step"
+    concept: p-n-junction
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: "factor in front of the current of a junction, about the same for crystals that are alike"
+    concept: p-n-junction
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: 'x'
+    macro: ""
+    meaning: "share of the seats that the second element has taken in a mixed crystal"
+    concept: ""
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "bend of the gap of a mixed crystal, in eV"
+    concept: ""
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: 'E_\mathrm{A}'
+    macro: ""
+    meaning: "band gap of the first of two crystals that are mixed, in eV"
+    concept: ""
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: 'E_\mathrm{B}'
+    macro: ""
+    meaning: "band gap of the second of two crystals that are mixed, in eV"
+    concept: ""
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: '\eta'
+    macro: ""
+    meaning: "external quantum efficiency: photons that leave a lamp for each electron through it"
+    concept: light-emitting-diode
+    volume: M3/06-conductors-and-gaps
+    local: true
+  - latex: '\theta'
+    macro: ""
+    meaning: "angle between a ray and the upright of a face"
+    concept: ""
+    volume: M3/06-conductors-and-gaps
+    local: true
   - latex: '\varepsilon_\mathrm{r}'
     macro: ""
     meaning: "relative permittivity of a solid"
@@ -994,7 +1078,7 @@ symbols:
     local: true
   - latex: 'H_\mathrm{c}'
     macro: ""
-    meaning: "coercivity: the field against the magnet that brings its flux density to zero"
+    meaning: "coercivity: the field against the magnet that brings its magnetization to zero"
     concept: coercivity
     volume: M3/08-magnets
     local: true
@@ -1022,6 +1106,36 @@ symbols:
     concept: emissivity
     volume: M3/09-light-in-solids
     local: false
+  - latex: 'R_\square'
+    macro: ""
+    meaning: "resistance of a square of film, in ohm; it does not depend on the size of the square"
+    concept: transparent-conductor
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: '\lambda_\mathrm{m}'
+    macro: ""
+    meaning: "wavelength at which a clear conductor turns into a mirror"
+    concept: ""
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: 'h_\mathrm{r}'
+    macro: ""
+    meaning: "heat carried by radiation for each area and kelvin, in W/(m² K)"
+    concept: ""
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: 'U_\mathrm{w}'
+    macro: ""
+    meaning: "loss of heat of a window for each area and kelvin, in W/(m² K)"
+    concept: ""
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "loss of a fibre, in dB/km; only in Chapter 9, in Chapter 3 the width of a line"
+    concept: optical-fibre
+    volume: M3/09-light-in-solids
+    local: true
   - latex: '\lambda_\mathrm{th}'
     macro: ""
     meaning: "thermal conductivity, in W/(m K); T2 writes it without the index"
@@ -1088,6 +1202,18 @@ symbols:
     concept: critical-fibre-length
     volume: M3/12-joining-unlike-things
     local: true
+  - latex: 'E_\parallel'
+    macro: ""
+    meaning: "modulus of a composite when both partners stretch alike, the upper limit"
+    concept: rule-of-mixtures
+    volume: M3/12-joining-unlike-things
+    local: true
+  - latex: 'E_\perp'
+    macro: ""
+    meaning: "modulus of a composite when both partners feel the same stress, the lower limit"
+    concept: rule-of-mixtures
+    volume: M3/12-joining-unlike-things
+    local: true
   - latex: N
     macro: ""
     meaning: "number of loads until a bar breaks"
@@ -1099,6 +1225,36 @@ symbols:
     meaning: "height of the swing of the stress in one load"
     concept: fatigue
     volume: M3/13-how-things-fail
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: "edge of the cell, in pm; in Chapters 4, 10, 12 and 13 the same letter is the length of a crack"
+    concept: ""
+    volume: M3/03-how-to-look-inside
+    local: true
+  - latex: 'd_\mathrm{min}'
+    macro: ""
+    meaning: "smallest distance that can be told apart, in nm or pm"
+    concept: electron-microscope
+    volume: M3/03-how-to-look-inside
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "full width of a line at half of its height, without the part of the instrument, in radians in the equation and in degrees on the axis"
+    concept: ""
+    volume: M3/03-how-to-look-inside
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: "size of one crystal in a powder, in nm; elsewhere in this volume it is the length of a part"
+    concept: ""
+    volume: M3/03-how-to-look-inside
+    local: true
+  - latex: '\alpha'
+    macro: ""
+    meaning: "half the angle of the cone of light or of electrons that a lens takes in"
+    concept: electron-microscope
+    volume: M3/03-how-to-look-inside
     local: true
   - latex: 'T_\mathrm{h}'
     macro: ""
@@ -1116,6 +1272,108 @@ symbols:
     macro: ""
     meaning: "embodied energy of one kilogram, in MJ/kg"
     concept: embodied-energy
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'Q_\mathrm{make}'
+    macro: ""
+    meaning: "the energy that is spent once, before a thing works"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "the energy that a thing uses for each step of its work, or for each year"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'q_\mathrm{year}'
+    macro: ""
+    meaning: "energy for one year of a thing, with its share of the making"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'q_0'
+    macro: ""
+    meaning: "the use of a new thing in its first year"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 't'
+    macro: ""
+    meaning: "time in years"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'T_\ast'
+    macro: ""
+    meaning: "the life in years at which the energy for each year is smallest"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "how much the use grows from year to year"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: "how often a thing is used or carried"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'N_\ast'
+    macro: ""
+    meaning: "the number of uses after which two bills are equal"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'c'
+    macro: ""
+    meaning: "share of a metal that is collected"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: "share of a metal that is lost in the melt"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "number of rounds through the melt"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'x'
+    macro: ""
+    meaning: "mole fraction of a guest; in the sum of the guests its share"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'x_\infty'
+    macro: ""
+    meaning: "the share of a guest after many rounds"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: "share of a guest that each round adds"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "share of new metal in each round"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'w_\mathrm{least}'
+    macro: ""
+    meaning: "the least work that unmixes one mole of a guest"
+    concept: ""
     volume: M3/14-the-whole-life
     local: true
   - latex: '(BH)_\mathrm{max}'

@@ -1,0 +1,15 @@
+key: stricklerberg1962
+type: article
+title: "Relationship between Absorption Intensity and Fluorescence Lifetime of Molecules"
+authors: [S. J. Strickler, Robert A. Berg]
+journal: The Journal of Chemical Physics
+year: 1962
+volume: 37
+number: 4
+pages: "814-822"
+doi: 10.1063/1.1733166
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read, at Crossref. It prints the relation with the number 2.880e-9 and says for which bands it should hold."
+uses:
+  P9/03: "The relation between the area of an absorption and the rate constant of the glow."

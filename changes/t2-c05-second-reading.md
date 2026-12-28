@@ -1,1 +1,0 @@
-- Fixed: T2 Chapter 5: a faster wind changes the heat and the vapour at a wet cloth by the same factor, and not by the factor of the wind. The measured speeds in two tables have one more digit, so that a reader gets the printed answers.

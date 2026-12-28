@@ -1,0 +1,14 @@
+marks_beside_the_acetyl_group,story,marks_seen_from_the_methyl_group,share,percent
+one,walk,cis,1/2,50
+one,walk,none,1/4,25
+one,walk,trans,1/4,25
+one,push,cis,3/4,75
+one,push,none,1/4,25
+two neighbours,walk,cis,1/2,50
+two neighbours,walk,cis and trans,1/2,50
+two neighbours,push,cis,1/2,50
+two neighbours,push,cis and cis,1/2,50
+two opposite,walk,cis and cis,1/2,50
+two opposite,walk,trans,1/2,50
+two opposite,push,cis,1/2,50
+two opposite,push,cis and cis,1/2,50

@@ -1,7 +1,7 @@
 ---
 title: Mười câu hỏi và bảy tập sách
 source: content/Q1-quantum-chemistry/14-what-is-missing/07-ten-questions.md
-source_hash: f5710303
+source_hash: 2e01cadf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nhà hoá học không hỏi về "năng lượng tương quan". Nhà hoá học
 
 ::: lab lab:mis-ten-questions (Bạn mở tập nào?) {kind=activity materials=none}
 
-Bạn cần một cây bút chì và một tờ giấy. Nếu làm theo nhóm, hãy viết mỗi câu hỏi lên một mảnh giấy riêng. Trong hoạt động này không có gì làm bạn bị thương được.
+Bạn cần một cây bút chì và một tờ giấy. Nếu làm theo nhóm, hãy viết mỗi câu hỏi lên một mảnh giấy riêng. Hãy để bút chì và các mảnh giấy xa tầm với của trẻ dưới sáu tuổi, vì trẻ nhỏ có thể bị hóc.
 
 **Các tập sách.**
 

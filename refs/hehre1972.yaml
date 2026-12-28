@@ -1,0 +1,14 @@
+key: hehre1972
+type: article
+authors: [W. J. Hehre, R. Ditchfield, J. A. Pople]
+title: "Self-Consistent Molecular Orbital Methods. XII. Further Extensions of Gaussian-Type Basis Sets for Use in Molecular Orbital Studies of Organic Molecules"
+journal: The Journal of Chemical Physics
+volume: 56
+number: "5"
+pages: "2257-2261"
+year: 1972
+doi: 10.1063/1.1677527
+open: false
+note: "Only the title and the data of the paper were seen (Crossref)."
+uses:
+  Q2/03: "The sets of the group of Pople."

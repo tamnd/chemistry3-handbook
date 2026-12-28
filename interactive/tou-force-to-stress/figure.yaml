@@ -1,0 +1,56 @@
+# M3, chapter 4. A steel wire of 2.00 m with a load at its end: E = 200 GPa, 9.81 N for each kilogram. The still picture is figs/M3/m3-04-force-to-stress.py.
+# The limit is the yield strength of the first bar of steel 1018 of the class, 390 MPa.
+inputs:
+  - key: load
+    label: {en: "Load, kg", vi: "Tải, kg"}
+    min: 1
+    max: 40
+    step: 1
+    start: 10
+  - key: width
+    label: {en: "Width of the wire, mm", vi: "Đường kính dây, mm"}
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 1
+readout:
+  - key: stress
+    label: {en: "Stress", vi: "Ứng suất"}
+    unit: "MPa"
+    digits: 0
+  - key: strain
+    label: {en: "Strain", vi: "Biến dạng tương đối"}
+    unit: "%"
+    digits: 3
+  - key: stretch
+    label: {en: "Two metres get longer by", vi: "Hai mét dây dài thêm"}
+    unit: "mm"
+    digits: 2
+say:
+  small:
+    en: "Each square millimetre bears little. The wire is a stiff spring, and nothing in it changes for good."
+    vi: "Mỗi milimét vuông chỉ chịu ít. Sợi dây là một lò xo cứng, và không có gì trong dây thay đổi mãi mãi."
+  high:
+    en: "The wire is still a spring, but it has come near the limit of a plain steel. Twice the width would make the stress four times smaller."
+    vi: "Dây vẫn là lò xo, nhưng đã gần tới giới hạn của thép thường. Dây to gấp đôi sẽ làm ứng suất nhỏ đi bốn lần."
+  beyond:
+    en: "Beyond 390 MPa the first bar of steel 1018 would stay long for good. The numbers for the strain do not hold any more."
+    vi: "Vượt quá 390 MPa, thanh thép 1018 thứ nhất sẽ bị dài ra vĩnh viễn. Các số về biến dạng không còn đúng nữa."
+# A second calculation: with the radius in metres and pascals, and the way as force times length over modulus and area.
+checks:
+  - in: {load: 10, width: 1}
+    out: {stress: 124.9047993385, strain: 0.06245239966926, stretch: 1.249047993385, say: small}
+  - in: {load: 10, width: 2}
+    out: {stress: 31.22619983463, strain: 0.01561309991731, stretch: 0.3122619983463, say: small}
+  - in: {load: 1, width: 3}
+    out: {stress: 1.387831103761, strain: 0.0006939155518807, stretch: 0.01387831103761, say: small}
+  - in: {load: 16, width: 2}
+    out: {stress: 49.96191973541, strain: 0.0249809598677, stretch: 0.4996191973541, say: small}
+  - in: {load: 20, width: 1}
+    out: {stress: 249.809598677, strain: 0.1249047993385, stretch: 2.49809598677, say: high}
+  - in: {load: 40, width: 1}
+    out: {stress: 499.6191973541, strain: 0.249809598677, stretch: 4.996191973541, say: beyond}
+  - in: {load: 40, width: 0.5}
+    out: {stress: 1998.476789416, strain: 0.9992383947082, stretch: 19.98476789416, say: beyond}
+  - in: {load: 5, width: 0.5}
+    out: {stress: 249.809598677, strain: 0.1249047993385, stretch: 2.49809598677, say: high}

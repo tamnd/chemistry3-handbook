@@ -9,19 +9,19 @@ inputs:
     step: 1
     start: 1
   - key: step
-    label: {en: "How far, percent", vi: "Đi bao xa, phần trăm"}
+    label: {en: "How far, percent", vi: "Đã đi bao xa, phần trăm"}
     min: 0
     max: 100
     step: 5
     start: 0
   - key: turn
-    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
     min: -180
     max: 180
     step: 5
     start: 5
   - key: tilt
-    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
     min: -90
     max: 90
     step: 5
@@ -31,18 +31,18 @@ readout:
     label: {en: "Red bond that opens, Å", vi: "Liên kết đỏ mở ra, Å"}
     digits: 2
   - key: close
-    label: {en: "Green bond that closes, Å", vi: "Liên kết xanh lục đóng lại, Å"}
+    label: {en: "Green bond that closes, Å", vi: "Liên kết xanh lá đóng lại, Å"}
     digits: 2
 say:
   rest:
     en: "Before the step. The orange atoms 8, 9 and 10 make the ring of three."
-    vi: "Trước bước này. Ba nguyên tử cam 8, 9 và 10 tạo thành vòng ba."
+    vi: "Trước bước này. Ba nguyên tử màu cam 8, 9 và 10 làm thành vòng ba."
   way:
     en: "Each atom moves only a little. The way is drawn straight here, and the real one is not known from this picture."
-    vi: "Mỗi nguyên tử chỉ đi một chút. Ở đây quãng đường được vẽ thẳng, và hình này không cho biết đường đi thật."
+    vi: "Mỗi nguyên tử chỉ chuyển động một chút. Ở đây con đường được vẽ thẳng, và hình này không cho biết con đường thật."
   end:
     en: "The same cage again, with other atoms in the ring of three. The atom at the top has a new role too."
-    vi: "Lại đúng cái lồng ấy, với những nguyên tử khác trong vòng ba. Nguyên tử ở đỉnh cũng có vai trò mới."
+    vi: "Vẫn là cái lồng ấy, với những nguyên tử khác trong vòng ba. Nguyên tử ở đỉnh cũng có vai mới."
 checks:
   - in: {bond: 1, step: 0, turn: 5, tilt: 15}
     out: {open: 1.529920478326, close: 2.471116887159, say: rest}

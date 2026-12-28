@@ -8,7 +8,9 @@ number: "4"
 pages: "1243-1260"
 year: 2023
 doi: "10.1021/acs.jctc.2c01143"
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9979611/
 open: true
-note: "The part on alanine was read, with its Tables 3 and 4. License CC BY 4.0."
+note: "Read in part: the part on alanine, with its Tables 3 and 4. The paper gives the measured constants of turning of two shapes of alanine in the gas, from earlier microwave work, and computed energies of twelve shapes. License CC BY 4.0."
 uses:
+  Q2/01: "Two shapes of alanine in the gas are known from their turning, with three measured numbers each."
   Q2/07: "Twelve computed shapes of alanine, their energies, and why only two of them are left in the cold beam."
