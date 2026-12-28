@@ -12,7 +12,7 @@ This handbook stopped on a day in December 2026, and these questions were open f
 
 4. **How large is the yield of acetone at 248 nm?** *We know* the shape of the curve against the colour, and it is good. *We do not know* its height: three groups have 0.37, 0.45 and 0.535 (@sec:qyd-shape-and-height). *What would close it:* a fourth way of counting the radicals that shares no reference with the other three.
 
-5. **How does chloride take the energy of quinine?** *We know* the rate constant, and that it lies near the limit of meeting. *We do not know* what happens in the moment of contact, whether an electron comes over or the spin turns. *What would close it:* the colours of what is there in the first nanoseconds afterwards.
+5. **How does chloride take the energy of quinine?** *We know* the rate constant. Compared with the limit of meeting, it says that between a quarter and seven tenths of the meetings work (@sec:qch-how-often). *We do not know* what happens in the moment of contact, whether an electron comes over or the spin turns. *What would close it:* the colours of what is there in the first nanoseconds afterwards.
 
 6. **What is the little rest in the fibre?** *We know* a formula that fits the lifetime against oxygen, and it needs a term of 7.5 µs that no oxygen takes away (@sec:qch-glow-with-a-clock). *We do not know* if this is dye in a corner that oxygen does not reach, or the electronics. *What would close it:* the same dye in a liquid, measured with the same clock.
 
