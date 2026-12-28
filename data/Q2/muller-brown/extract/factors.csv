@@ -1,0 +1,9 @@
+start_x,start_y,factor,steps,end
+-0.75,0.8,0.0001,319,deep valley
+-0.75,0.8,0.0002,157,deep valley
+-0.75,0.8,0.0003,103,deep valley
+-0.75,0.8,0.0004,76,deep valley
+-0.75,0.8,0.00045,67,deep valley
+-0.75,0.8,0.0005,1000,not settled
+-0.75,0.8,0.0006,1000,not settled
+-0.75,0.8,0.0008,1000,not settled
