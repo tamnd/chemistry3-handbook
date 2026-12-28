@@ -1,7 +1,7 @@
 ---
 title: Dải yếu phát sáng chậm
 source: content/P9-photochemistry/03-the-glow/04-dark-bands-shine-slowly.md
-source_hash: 29cc3b2e
+source_hash: e0230b52
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

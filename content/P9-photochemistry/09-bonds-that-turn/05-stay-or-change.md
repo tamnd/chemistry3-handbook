@@ -47,7 +47,7 @@ We give the formula and do not derive it. But you can see that it must look like
 *Work.* The slopes: $200\,000\ \mathrm{J/mol} / 6.022 \times 10^{23}\ \mathrm{mol^{-1}} / 10^{-10}\ \mathrm{m} = 3.32 \times 10^{-9}$ N.
 
 A coupling of 1 kJ/mol is $1.661 \times 10^{-21}$ J. The exponent is
-$$ \frac{2\pi \times (1.661 \times 10^{-21})^2}{1.055 \times 10^{-34} \times 1000 \times 3.32 \times 10^{-9}} = 0.0495 , $$
+$$ \frac{2\pi \times (\qty{1.661}{} \times 10^{-21})^2}{\qty{1.055}{} \times 10^{-34} \times 1000 \times \qty{3.32}{} \times 10^{-9}} = \qty{0.0495}{} , $$
 and $P_\mathrm{LZ} = \mathrm{e}^{-0.0495} = 0.95$.
 
 The coupling stands in a square. For 2 kJ/mol the exponent is four times as large, for 5 it is 25 times, and so on:

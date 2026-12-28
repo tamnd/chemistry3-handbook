@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-09-ball-through-the-funnel from figs/P9/p9-09-surfaces.py, function ball; fig:ret-ball -->
-<metadata id="m3-figure">{"name": "p9-09-ball-through-the-funnel", "source": "figs/P9/p9-09-surfaces.py", "function": "ball", "labels": ["fig:ret-ball"], "sha256": "478b21f39fc3014e93daae2f5d361b26d7c49b1e1e5e3396cc8cf6ef1c8940f1", "kind": "story", "alt": "Four small pictures of the same two curves. One: a straight arrow lifts a ball to the upper curve. Two: the ball rolls down the upper curve. Three: it stands in the narrow place between the curves. Four: on the lower curve 65 of 100 have gone to the right and 35 to the left."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-ball-through-the-funnel", "source": "figs/P9/p9-09-surfaces.py", "function": "ball", "labels": ["fig:ret-ball"], "sha256": "f3fd26ea00aaa914ef80b88ef159ddcf64a7b9ba472fe8d8dafe4e41089598e5", "kind": "story", "alt": "Four small pictures of the same two curves. One: a straight arrow lifts a ball to the upper curve. Two: the ball rolls down the upper curve. Three: it stands in the narrow place between the curves. Four: on the lower curve 65 of 100 have gone to the right and 35 to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p9-09-summary-hinge-and-funnel from figs/P9/p9-09-surfaces.py, function summary; fig:ret-summary -->
-<metadata id="m3-figure">{"name": "p9-09-summary-hinge-and-funnel", "source": "figs/P9/p9-09-surfaces.py", "function": "summary", "labels": ["fig:ret-summary"], "sha256": "478b21f39fc3014e93daae2f5d361b26d7c49b1e1e5e3396cc8cf6ef1c8940f1", "kind": "drawing", "alt": "Five cards in a row. Light: the colour and the coefficient decide. Slope: the shape of the upper curve. Funnel: a place where two surfaces touch. Two sides: speed and coupling. A mixture at rest: four numbers and the colour."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-summary-hinge-and-funnel", "source": "figs/P9/p9-09-surfaces.py", "function": "summary", "labels": ["fig:ret-summary"], "sha256": "f3fd26ea00aaa914ef80b88ef159ddcf64a7b9ba472fe8d8dafe4e41089598e5", "kind": "drawing", "alt": "Five cards in a row. Light: the colour and the coefficient decide. Slope: the shape of the upper curve. Funnel: a place where two surfaces touch. Two sides: speed and coupling. A mixture at rest: four numbers and the colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.56pt" height="183.67pt" viewBox="0 0 374.56 183.67">
 <!-- figure p9-09-check-more-coupling from figs/P9/p9-09-surfaces.py, function more; fig:ret-check-coupling -->
-<metadata id="m3-figure">{"name": "p9-09-check-more-coupling", "source": "figs/P9/p9-09-surfaces.py", "function": "more", "labels": ["fig:ret-check-coupling"], "sha256": "478b21f39fc3014e93daae2f5d361b26d7c49b1e1e5e3396cc8cf6ef1c8940f1", "kind": "energy-profile", "alt": "Two graphs with the same two broken lines that cross. In A the solid curves leave a gap of 4 kJ/mol in the middle, in B the gap is 10 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-check-more-coupling", "source": "figs/P9/p9-09-surfaces.py", "function": "more", "labels": ["fig:ret-check-coupling"], "sha256": "f3fd26ea00aaa914ef80b88ef159ddcf64a7b9ba472fe8d8dafe4e41089598e5", "kind": "energy-profile", "alt": "Two graphs with the same two broken lines that cross. In A the solid curves leave a gap of 4 kJ/mol in the middle, in B the gap is 10 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -218,7 +218,7 @@
 <use xlink:href="#glyph-2-3" x="85.379" y="26.443"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="103.46" y="21.038"/>
+<use xlink:href="#glyph-3-0" x="139.085" y="21.038"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="203.193" y="137.392"/>
@@ -311,6 +311,6 @@
 <use xlink:href="#glyph-2-3" x="271.68" y="26.443"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="290.118" y="21.038"/>
+<use xlink:href="#glyph-3-1" x="325.742" y="21.038"/>
 </g>
 </svg>

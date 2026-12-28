@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-09-funnel-between-surfaces from figs/P9/p9-09-surfaces.py, function funnel; fig:ret-conical-intersection -->
-<metadata id="m3-figure">{"name": "p9-09-funnel-between-surfaces", "source": "figs/P9/p9-09-surfaces.py", "function": "funnel", "labels": ["fig:ret-conical-intersection"], "sha256": "478b21f39fc3014e93daae2f5d361b26d7c49b1e1e5e3396cc8cf6ef1c8940f1", "kind": "energy-profile", "alt": "Left, two cones tip to tip, an orange one above and a dark one below. Two lines on them mark two cuts, one through the tips and one beside them. Right, the two cuts as graphs: through the tip two lines cross, beside the tip two curves come near and leave a gap."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-funnel-between-surfaces", "source": "figs/P9/p9-09-surfaces.py", "function": "funnel", "labels": ["fig:ret-conical-intersection"], "sha256": "f3fd26ea00aaa914ef80b88ef159ddcf64a7b9ba472fe8d8dafe4e41089598e5", "kind": "energy-profile", "alt": "Left, two cones tip to tip, an orange one above and a dark one below. Two lines on them mark two cuts, one through the tips and one beside them. Right, the two cuts as graphs: through the tip two lines cross, beside the tip two curves come near and leave a gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
