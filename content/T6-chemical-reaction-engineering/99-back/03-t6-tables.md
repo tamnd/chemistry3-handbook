@@ -52,7 +52,7 @@ The reaction is $\ce{CO + H2O <=> CO2 + H2}$. It gives heat. The gas has 10 perc
 
 *Table: The constant and the end of the reaction, computed from tables of heat and entropy [@wagman1968; @nistheats2026; @nistcarbonmonoxide2026].*
 
-A bed without cooling that starts at 300 °C stops at 415 °C with 0.957. A second bed that starts at 200 °C stops at 205 °C with 0.998 (@sec:wrm-one-bed, @sec:wrm-start-colder). Carbon monoxide is poisonous, and you cannot smell it. These are numbers on paper.
+A bed without cooling that starts at 300 °C stops at 415 °C with 0.957. A second bed that starts at 200 °C stops at 205 °C with 0.998 (@sec:wrm-one-bed). Carbon monoxide is poisonous, and you cannot smell it. These are numbers on paper.
 
 ## E. How much of a grain works {#sec:t6-table-grain}
 

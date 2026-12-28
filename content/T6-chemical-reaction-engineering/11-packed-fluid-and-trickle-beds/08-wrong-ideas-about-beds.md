@@ -9,7 +9,7 @@ We know of no study that asked learners about beds of catalyst. These three idea
 
 **Why it feels right.** Chapter 9 says it, nearly in these words. For one grain in a wide stream it is true.
 
-**What is wrong.** The gas has to get between the grains, too. Below the reach a smaller grain does not work any better, and it goes on to cost more pressure (@sec:bds-both, @sec:bds-dilemma).
+**What is wrong.** The gas has to get between the grains, too. Below the reach a smaller grain does not work any better, and it goes on to cost more pressure (@sec:bds-both).
 
 **A test.** You go from 0.3 mm to 0.1 mm. How many metres of bed do you save, and what do you pay?
 :::
