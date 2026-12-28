@@ -11,7 +11,7 @@ Phản ứng của pin lithium-ion quay lại được, và không bộ phận n
 ## Bao nhiêu trở về? {#sec:pwr-comes-back}
 
 ::: definition def:pwr-return-of-charge (Tỉ lệ trở về của điện tích) {lean="none: một định nghĩa, không có gì để chứng minh"}
-Tỉ lệ trở về của điện tích trong một chu kì là điện tích đi ra khỏi pin, chia cho điện tích vừa đi vào ngay trước đó. Các sách khác gọi nó là [hiệu suất coulomb]{.idx}:
+Tỉ lệ trở về của điện tích trong một chu kì là điện tích đi ra khỏi pin, chia cho điện tích vừa đi vào ngay trước đó. Các sách khác gọi nó là [hiệu suất culông]{.idx}:
 $$ r = \frac{Q_\text{ra}}{Q_\text{vào}}. $$ {#eq:pwr-return}
 :::
 

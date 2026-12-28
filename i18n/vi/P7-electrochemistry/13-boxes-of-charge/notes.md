@@ -33,7 +33,7 @@ Không có bài thực hành nào với pin lithium, với hydrogen hay với �
 
 ## Những cuốn sách khác
 
-"Bước qua", "đi xuyên" và "quãng đường" của chúng ta là các phần mất, hay các quá thế, *hoạt hoá*, *ôm* và *nồng độ* (tiếng Anh: *activation*, *ohmic*, *concentration*). Đường cong của một pin có tải là *đường cong phân cực* (*polarization curve*). Điện áp lúc nghỉ là *điện áp mạch hở* (*open-circuit voltage*). Tỉ lệ trở về của điện tích là *hiệu suất coulomb*, và nhiều cuốn thêm một *hiệu suất năng lượng* cho cả đi lẫn về. Một chất chủ nhận khách vào giữa các lớp của nó là một điện cực *xen kẽ* (*intercalation* hoặc *insertion*). Sách về pin gọi phía oxide là *cathode* cả khi pin đang được sạc, dù khi ấy ở đó xảy ra sự oxi hoá. Chúng ta nói cực dương và cực âm.
+"Bước qua", "đi xuyên" và "quãng đường" của chúng ta là các phần mất, hay các quá thế, *hoạt hoá*, *ôm* và *nồng độ* (tiếng Anh: *activation*, *ohmic*, *concentration*). Đường cong của một pin có tải là *đường cong phân cực* (*polarization curve*). Điện áp lúc nghỉ là *điện áp mạch hở* (*open-circuit voltage*). Tỉ lệ trở về của điện tích là *hiệu suất culông*, và nhiều cuốn thêm một *hiệu suất năng lượng* cho cả đi lẫn về. Một chất chủ nhận khách vào giữa các lớp của nó là một điện cực *xen kẽ* (*intercalation* hoặc *insertion*). Sách về pin gọi phía oxide là *cathode* cả khi pin đang được sạc, dù khi ấy ở đó xảy ra sự oxi hoá. Chúng ta nói cực dương và cực âm.
 
 ## Cùng trao đổi
 
