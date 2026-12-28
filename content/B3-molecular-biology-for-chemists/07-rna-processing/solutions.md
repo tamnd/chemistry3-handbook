@@ -107,7 +107,7 @@ CAG UGG GGC AGG UG; 464 letters; one word is gone and none is new.
 1. GAG GAC CUG CAG UGG GGC AGG UG. The first four words stay. From the fifth word on all are new.
 2. $465 - 1 = 464$.
 3. GAG GAC CUG CAG GGG CAG GUG. The word GUG in the middle is gone, and no word is new.
-4. The second one. A protein that lacks one amino acid often still folds. In the first slip everything behind the seam is another text, and here this is more than half of the protein's end piece. In both cases one has to test it. A single amino acid can also be the one that matters.
+4. The second one. A protein that lacks one amino acid often still folds. In the first slip everything behind the seam is another text, and here this is 48 of the 110 amino acids. In both cases one has to test it. A single amino acid can also be the one that matters.
 :::
 
 ::: answer exr:rnp-gt-by-chance

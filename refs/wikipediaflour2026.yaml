@@ -1,0 +1,11 @@
+key: wikipediaflour2026
+type: web
+title: "Flour"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Flour
+accessed: 2026-12-27
+open: true
+note: "Read for the protein in percent of kinds of wheat flour."
+uses:
+  E3/04: "The protein of five kinds of flour."

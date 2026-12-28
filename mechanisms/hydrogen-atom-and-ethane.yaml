@@ -1,0 +1,12 @@
+# A hydrogen atom takes a hydrogen atom of ethane. The new radical is an ethyl radical.
+id: hydrogen-atom-and-ethane
+name: hydrogen atom and ethane
+states:
+  - smiles: "[H:1].[H:2][CH2:3][CH3:4]"
+    xy: {1: [0, 0], 2: [1.5, 0], 3: [2.6, 0], 4: [3.8, 0]}
+    arrows:
+      - {from: 1, to: 1-2, electrons: 1}
+      - {from: 2-3, to: 1-2, electrons: 1}
+      - {from: 2-3, to: 3, electrons: 1}
+  - smiles: "[H:1][H:2].[CH2:3][CH3:4]"
+    xy: {1: [0, 0], 2: [1.0, 0], 3: [2.6, 0], 4: [3.8, 0]}

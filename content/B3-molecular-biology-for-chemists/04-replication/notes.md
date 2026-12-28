@@ -27,7 +27,7 @@ No person has done @lab:rpl-three-gates yet. Its numbers come from a program. Th
 
 ## Where it goes
 
-The twist in front of the fork belongs to Chapter 2. What remains when all three tests fail is a mutation, and Chapter 5 follows it. Chapter 6 copies DNA into RNA, with the same two ions and without a second look as strong as this one. In Chapter 9 the idea of the second look comes back for amino acids. In Chapter 11 the tailor of the seams works in a glass, and in Chapter 12 two primers choose one piece of a genome.
+The twist in front of the fork belongs to Chapter 3. What remains when all three tests fail is a mutation, and Chapter 5 follows it. Chapter 6 copies DNA into RNA, with the same two ions and without a second look as strong as this one. In Chapter 9 the idea of the second look comes back for amino acids. In Chapter 11 the tailor of the seams works in a glass, and in Chapter 12 two primers choose one piece of a genome.
 
 ## Other books
 

@@ -17,7 +17,7 @@ M. Straková and others, "Effects of Repeated Thermo-Mechanical Processing on th
 
 ## Two readings
 
-The paper has no table of these values. They were read from the graphs. `extract/` was read by an AI agent with the eye. `typed-again/` is a second reading by a program that finds the middle of each point and measures its height between two grid lines. The two agree within half a percent. No person has compared them with the graphs.
+The paper has no table of these values. They were read from the graphs. `extract/rounds.csv` was read by an AI agent with the eye. `extract/rounds-second-reading.csv` is a second reading by a program that finds the middle of each point and measures its height between two grid lines. The two agree within half a percent, which is about one point of the picture, so neither of them is a fault of the other. `fetch.py --check` fails when they differ by more. `SHA256SUMS` has the checksums of the four pictures, `polymers-18-00416-g003.jpg` for Figure 3 and so on, as the page of the article gave them on 2026-12-28. No person has compared them with the graphs.
 
 ## Uncertainty
 

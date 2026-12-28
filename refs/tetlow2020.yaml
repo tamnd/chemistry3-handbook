@@ -1,0 +1,16 @@
+key: tetlow2020
+type: article
+authors: [Ian J. Tetlow, Eric Bertoft]
+title: "A Review of Starch Biosynthesis in Relation to the Building Block-Backbone Model"
+journal: International Journal of Molecular Sciences
+volume: 21
+number: 19
+pages: "7011"
+year: 2020
+doi: 10.3390/ijms21197011
+url: https://doi.org/10.3390/ijms21197011
+accessed: 2026-12-26
+open: true
+note: "Read in the open text. Double helix with 2.1 nm for one turn of a strand and six units in it, 1.05 nm wide. Layers that repeat after 9 to 10 nm. Sizes and shapes of the grains of potato, rice, maize and wheat."
+uses:
+  E3/02: "The double helix, the layers and the sizes of the grains of starch."

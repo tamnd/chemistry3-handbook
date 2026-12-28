@@ -1,0 +1,15 @@
+key: chen2025starch
+type: article
+authors: [Zhiguang Chen, Haixia Zhong, Min Chen, Fayong Gong, Jing Li]
+title: "The fine structure of starch: a review"
+journal: npj Science of Food
+volume: 9
+number: 1
+year: 2025
+doi: 10.1038/s41538-025-00414-x
+url: https://doi.org/10.1038/s41538-025-00414-x
+accessed: 2026-12-26
+open: true
+note: "Read in the open text for one number: a ring in a grain is about 400 nm thick. The licence allows no changed copies, and nothing was copied."
+uses:
+  E3/02: "How thick a ring in a grain of starch is."

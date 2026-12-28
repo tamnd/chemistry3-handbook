@@ -1,0 +1,14 @@
+key: zhou2015
+type: article
+authors: [Anna Zhou, Alexis Rohou, Daniel G. Schep, John V. Bason, Martin G. Montgomery, John E. Walker, Nikolaus Grigorieff, John L. Rubinstein]
+title: "Structure and conformational states of the bovine mitochondrial ATP synthase by cryo-EM"
+journal: eLife
+volume: 4
+year: 2015
+doi: "10.7554/eLife.10180"
+url: https://doi.org/10.7554/eLife.10180
+accessed: 2026-12-26
+open: true
+note: "Parts of the paper were read, and the places of the atoms in entry 5ARA of the Protein Data Bank. The paper is open under CC BY."
+uses:
+  B2/11: "The two half channels, the road of a proton with the ring, the shaft and the holder."

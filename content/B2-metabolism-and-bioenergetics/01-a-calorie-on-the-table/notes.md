@@ -37,7 +37,7 @@ What do learners think that the number on a packet *is*? We looked for a study t
 - *Chapter 2* asks how much of a fall can lift something else. Heat is not the right number for that, and free energy is.
 - *Chapter 5* takes the first ten steps of the staircase with their real heights.
 - *Chapter 10* brings the oxygen to its place and turns the 116 W into a current.
-- *Chapter 11* makes the urea.
+- *Chapter 9* makes the urea.
 - *Chapter 14* takes the day of an invented person again, now with the streets of the map.
 
 ## Talk about it

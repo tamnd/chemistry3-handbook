@@ -274,5 +274,5 @@ The step changes evenly with the heat that has gone over.
 - *(b)* In m²/kW: 0.200, 0.147, 0.124, 0.121 and 0.139.
 - *(c)* Four strips of 30 kW: $30\times\left(\dfrac{0.200+0.139}2+0.147+0.124+0.121\right) = 16.9$ m².
 - *(d)* The mean step is $30/\ln2.5 = 32.7$ K. With $U = 230$ you get $120{,}000/(230\times32.7) = 15.9$ m². This is 6 % too small. With the $U$ of the cold end it would be 37 m².
-- *(e)* The first strip needs 5.2 m², the most of all, though the step is largest there. Cold oil is a poor side. In co-flow the cold oil would meet the hottest water. Then the wall gets hotter there and the oil flows more easily. This is one of the few reasons to choose co-flow.
+- *(e)* The first strip needs 5.2 m², the most of all, though the step is largest there. Cold oil is a poor side. In co-flow the cold oil would meet the hottest water. Then the wall gets hotter there and the oil flows more easily. This is one of the few reasons to choose co-flow. But these four temperatures are not possible in co-flow, because the oil would leave with 80 °C beside water of 70 °C. You would need more water, or you must stop at a cooler oil.
 :::

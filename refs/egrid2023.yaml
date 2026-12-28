@@ -1,0 +1,11 @@
+key: egrid2023
+type: web
+title: "eGRID Summary Data, eGRID2023 revision 2"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: https://www.epa.gov/egrid/summary-data
+accessed: 2026-12-27
+open: true
+note: "Last changed on 20 May 2026. Rates at the power stations for the year 2023. Our table is in data/T3/grid-factors."
+uses:
+  T3/10: "The electricity of other regions, for the shirt in the dryer."

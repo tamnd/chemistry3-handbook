@@ -24,8 +24,8 @@ def factor(energy, low, high):
     return math.exp(1000 * energy / GAS * (1 / a - 1 / b))
 
 
-def norrish(water, k=6.47):
-    """Water activity of a syrup from the mole fraction of water, with the constant of Norrish (for sucrose)."""
+def norrish(water, k=6.777):
+    """Water activity of a syrup from the mole fraction of water, with the constant of Norrish for sucrose (Zuorro 2021)."""
     return water * math.exp(-k * (1 - water) ** 2)
 
 
@@ -55,7 +55,7 @@ if __name__ == "__main__":
         assert all(abs(g - r) < (0.006 if r < 5 and k < 4 else 0.06) for k, (g, r) in enumerate(zip(got, row, strict=True))), (energy, got)
     sugar, water = 65 / 342.30, 35 / 18.015
     x = water / (water + sugar)
-    assert abs(x - 0.911) < 0.0006 and abs(norrish(x) - 0.865) < 0.0006, (x, norrish(x))
+    assert abs(x - 0.911) < 0.0006 and abs(norrish(x) - 0.863) < 0.0006, (x, norrish(x))
     assert [round(gab(a), 1) for a in (0.1, 0.2, 0.4, 0.6, 0.8, 0.9)] == [4.2, 6.0, 8.7, 11.8, 16.8, 20.9]
     assert round(60 * equal_time(30, 63, 72, 7)) == 93
     assert round(z_from([(t, s) for t, s, _ in CURD]), 1) == 10.7 and round(z_from([(t, m) for t, _, m in CURD]), 1) == 10.8

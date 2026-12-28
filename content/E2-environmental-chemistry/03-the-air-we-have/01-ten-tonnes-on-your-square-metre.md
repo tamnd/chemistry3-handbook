@@ -42,7 +42,7 @@ How much does all the air weigh? Of the 985.5 hPa about 2.4 are the weight of th
 A guess first: ten tonnes times five hundred million million square metres is five thousand million million tonnes.
 
 The sum:
-$$ m = \frac{p}{g}\,A = \frac{98{,}300}{9.81} \times 5.1\times 10^{14} = 5.1\times 10^{18}\ \text{kg}. $$
+$$ m = \frac{p}{g}\,A = \frac{98{,}300}{\qty{9.81}{}} \times \qty{5.1e14}{} = \qty{5.1e18}{}\ \text{kg}. $$
 
 A mole of air has 28.97 g. So there are $5.1\times 10^{18}/0.02897 = 1.8\times 10^{20}$ mol.
 

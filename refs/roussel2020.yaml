@@ -1,0 +1,14 @@
+key: roussel2020
+type: article
+authors: [Damien Roussel, Yann Voituron]
+title: "Mitochondrial costs of being hot: effects of acute thermal change on liver bioenergetics in toads (Bufo bufo)"
+journal: Frontiers in Physiology
+volume: 11
+year: 2020
+doi: "10.3389/fphys.2020.00153"
+url: https://www.frontiersin.org/articles/10.3389/fphys.2020.00153/full
+accessed: 2026-12-26
+open: true
+note: "The methods and the results were read. The paper is open under CC BY."
+uses:
+  B2/11: "Oxygen and ATP at three temperatures, for the data lab."

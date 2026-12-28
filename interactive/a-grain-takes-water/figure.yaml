@@ -1,0 +1,41 @@
+# E3, chapter 2, section 3. One grain of wheat starch in water that gets warmer: a model of this book. The part of grains without order goes from 0 to 1 round 62 degrees Celsius,
+# q = 1/(1 + exp(-(T - 62)/2)). The mass of the swollen grain is 1.5 g for each gram of starch in cold water (chosen) and 14 g at 95 degrees (renzetti2025):
+# s = 1.5 + 12.5 q (0.12 + 0.88 (T - 55)/40), where the bracket stays between 0.12 and 1. The width comes from the volumes 1/1.5 cm3 for a gram of starch and 1 cm3 for a gram of water.
+# The still picture is figs/E3/e3-02-grains.py (e3-02-grain-in-hot-water).
+inputs:
+  - key: temp
+    label: {en: "Temperature of the water, °C", vi: "Nhiệt độ của nước, °C"}
+    min: 20
+    max: 95
+    step: 1
+    start: 20
+readout:
+  - key: open
+    label: {en: "Grains without order", vi: "Hạt đã mất trật tự"}
+    unit: "%"
+    digits: 0
+  - key: mass
+    label: {en: "Swollen grain from 1 g of starch", vi: "Hạt trương nở từ 1 g tinh bột"}
+    unit: "g"
+    digits: 1
+  - key: wide
+    label: {en: "Width, dry grain = 1", vi: "Bề rộng, hạt khô = 1"}
+    digits: 2
+say:
+  raw:
+    en: "The grain keeps its rings. A little water sits in the loose layers and nothing gets thick."
+    vi: "Hạt giữ các vòng của nó. Một ít nước nằm trong các lớp lỏng và không có gì đặc lại."
+  opens:
+    en: "The helices come apart, and that can happen only with water beside them. The rings fade."
+    vi: "Các vòng xoắn tách ra, và điều đó chỉ xảy ra khi có nước bên cạnh. Các vòng mờ dần."
+  swells:
+    en: "The order is gone. The grain takes up more and more water, and loose chains leave it."
+    vi: "Trật tự đã mất. Hạt hút ngày càng nhiều nước, và các mạch lỏng rời khỏi nó."
+# By hand at 95 degrees: q is 1, so s = 1.5 + 12.5 = 14.0 g. Volume (0.667 + 13)/0.667 = 20.5, and the third root is 2.74.
+checks:
+  - in: {temp: 20}
+    out: {open: 7.582560422162385e-8, mass: 1.500000001137384, wide: 1.2050711324792232, say: raw}
+  - in: {temp: 62}
+    out: {open: 50.0, mass: 3.2125000000000004, wide: 1.628493470450813, say: opens}
+  - in: {temp: 95}
+    out: {open: 99.99999317439709, mass: 13.999999146799636, wide: 2.7368517804459693, say: swells}

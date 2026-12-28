@@ -1,0 +1,14 @@
+key: sherwood1938
+type: article
+authors: [T. K. Sherwood, G. H. Shipley, F. A. L. Holloway]
+title: "Flooding Velocities in Packed Columns"
+journal: Industrial & Engineering Chemistry
+volume: 30
+number: 7
+year: 1938
+pages: 765-769
+doi: 10.1021/ie50343a008
+open: false
+note: "Only the title was read, in the record of Crossref, so no sentence on its content rests on it."
+uses:
+  T2/10: "Named as a paper on the speeds of flooding; its title says so."

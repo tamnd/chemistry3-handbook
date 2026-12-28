@@ -17,3 +17,4 @@ uses:
   P3/11: The osmotic coefficient of salt water, for the correction of the count of pieces.
   P6/08: "The enthalpy of strong salt water between 20 and 30 °C, for the heat that the brine of the lab gives."
   T1/05: "The density of salt water, for the bottle that gets heavier in the home lab."
+  T2/12: "The osmotic coefficient of salt water at 25 °C, for a problem on strong brines."

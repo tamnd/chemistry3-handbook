@@ -1,0 +1,11 @@
+key: wikipediawateractivity2026
+type: web
+title: "Water activity"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Water_activity
+accessed: 2026-12-27
+open: true
+note: "Tables of the water activity of foods and of the lowest water activity for microbes."
+uses:
+  E3/01: "The limit of most moulds, 0.80, and the activity at which breakfast flakes lose their crunch, 0.65."
