@@ -45,4 +45,4 @@ Học xong chương này, bạn có thể:
 
 ## Dự đoán
 
-Bạn pha hai cốc. Chúng giống hệt nhau, chỉ khác lượng hydrogen peroxide: cốc thứ hai có *ít hơn năm lần*. Nếu định luật năm 2019 đúng, cốc thứ hai chờ lâu gấp mấy lần? Nếu định luật năm 2025 đúng thì gấp mấy lần? Hãy viết cả hai số ra. Rồi viết số thứ ba: *bạn* chờ đợi điều gì? Hai số đầu có ở @sec:two-ends-of-one-law. Muốn có số thứ ba, bạn cần hai hàng cốc.
+Bạn pha hai cốc. Chúng giống hệt nhau, chỉ khác lượng hydrogen peroxide: cốc thứ hai có *ít hơn năm lần*. Nếu định luật năm 2019 đúng, cốc thứ hai chờ lâu gấp mấy lần? Nếu định luật năm 2025 đúng thì gấp mấy lần? Hãy viết cả hai số ra. Rồi viết số thứ ba: *bạn* dự đoán điều gì? Hai số đầu có ở @sec:two-ends-of-one-law. Muốn có số thứ ba, bạn cần hai hàng cốc.
