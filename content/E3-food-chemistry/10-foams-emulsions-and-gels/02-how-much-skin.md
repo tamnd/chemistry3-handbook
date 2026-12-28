@@ -74,7 +74,7 @@ One can see the same in a test. In an emulsion with 70 percent of oil, 1 percent
 ## What if it is too little? {#sec:yol-too-little}
 
 ::: figure fig:yol-enough {fig=e3-10-enough-skin-or-not width=1}
-Left: enough emulsifier, and each drop has a whole skin. Right: the same drops with a third of it. Where two bare places meet, the oil runs together. The larger drops have less surface, and soon the skin that is there is enough for them.
+Left: enough emulsifier, and each of the 27 drops has a whole skin. Middle: the same drops with a third of it. Where two bare places meet, the oil runs together. Right: the same oil in one ball, three times as wide. It has a third of the surface, so the skin that is there is enough.
 :::
 
 With too little emulsifier the drops have bare places. Two bare places that meet are oil against oil, and the drops join. A joined pair has less area than two drops. So the same skin covers more of it. The joining goes on until what is left is covered, and then it stops (@fig:yol-enough). So an emulsion with too little skin is not no emulsion. It is a coarse one.

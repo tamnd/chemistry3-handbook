@@ -59,7 +59,7 @@ Your finger notices only what is outside. Cream mixes with water, and it rinses 
 What decides? The amounts have a say, but the skin has more. A surfactant that goes better into water makes drops of oil, and one that goes better into oil makes drops of water [@wikipediaemulsion2026]. That is why the oil can be the larger part by far and still be the part in the drops.
 
 ::: figure fig:yol-check-outside {fig=e3-10-check-which-is-outside width=1}
-For the check below. Three mixtures of oil and water, each drawn at the same scale.
+For the check below. Three mixtures of oil and water, each drawn at the same scale. Yellow is oil, blue is water, and a red line is a skin.
 :::
 
 ::: check chk:yol-outside

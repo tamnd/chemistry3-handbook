@@ -105,13 +105,13 @@ The milk in the shop has no layer of cream, not even after a week. What has been
 It was pressed through a narrow gap under high pressure. This is called *homogenization*, and Auguste Gaulin showed a machine for it in Paris in 1900. It tears the drops of fat. From 2 to 4 µm in the mean they come down to about 0.4 µm [@wikipediamilk2026].
 
 ::: figure fig:yol-milk {fig=e3-10-milk-before-and-after width=1}
-Fat in milk before and after the press, drawn to one scale. The fat is the same amount in both pictures. The old skins do not reach for the new area, and protein of the milk fills the gaps.
+Fat in milk before and after the press, drawn to one scale. The fat is the same amount in both pictures. The old skins do not reach for the new area, and protein of the milk fills the gaps. In a space there are even more small drops than on the paper: about 420 for each large one.
 :::
 
 Now compute. Take fat that is 110 kg/m³ lighter than the milk around it, and a viscosity of 1.5 mPa s. A drop of 3 µm rises 3.1 cm in a day. One of 0.4 µm rises half a millimetre. And the same fat has $3/0.4 = 7.5$ times the area. The old skins cannot cover it. Casein and other proteins of the milk go to the bare places, and the new skin does not gather the drops in clusters. So both things that make cream rise are gone.
 
 ::: figure fig:yol-check-jar {fig=e3-10-check-which-jar width=1}
-For the check below. Three jars, some time after somebody put them down.
+For the check below. On the left the emulsion at the start, then three jars of it, some time after somebody put them down.
 :::
 
 ::: check chk:yol-which-way
