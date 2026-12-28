@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-01-straight-part-and-roof from figs/A3/a3-01-straight-part-and-roof.py, function roof; fig:ins-roof -->
-<metadata id="m3-figure">{"name": "a3-01-straight-part-and-roof", "source": "figs/A3/a3-01-straight-part-and-roof.py", "function": "roof", "labels": ["fig:ins-roof"], "sha256": "9f9373f01adfe2403f1bbdb32cc80ecf0d61e9f12f6ff1d4edcfac60768c606c", "kind": "graph", "alt": "A curve of the reading against the concentration from 0 to 60 milligrams in a litre. Up to about 20 it is straight, then it bends, and from about 40 it is nearly level at 1.2. A dashed line shows how the straight part would go on. A small triangle marks the slope, 0.04 for each milligram in a litre. A model."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-straight-part-and-roof", "source": "figs/A3/a3-01-straight-part-and-roof.py", "function": "roof", "labels": ["fig:ins-roof"], "sha256": "31f4bbfdb5f5b7383bf05addc84ec8dc61297b995fb3f652ef7cf4e027523844", "kind": "graph", "alt": "A curve of the reading against the concentration from 0 to 60 milligrams in a litre. Up to about 20 it is straight, then it bends, and from about 40 it is nearly level at 1.2. A dashed line shows how the straight part would go on. A small triangle marks the slope, 0.04 for each milligram in a litre. A model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

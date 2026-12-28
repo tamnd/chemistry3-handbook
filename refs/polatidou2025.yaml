@@ -1,0 +1,15 @@
+key: polatidou2025
+type: article
+authors: [Kerasia Polatidou, Chrysanthi Nouska, Chrysoula Tananaki, Costas G. Biliaderis, Athina Lazaridou]
+title: "Physicochemical and Rheological Characteristics of Monofloral Honeys: Kinetics of Creaming-Crystallization"
+journal: "Foods"
+volume: 14
+number: "10"
+pages: "1835"
+year: 2025
+doi: 10.3390/foods14101835
+url: https://doi.org/10.3390/foods14101835
+open: true
+note: "Measures the water, the water activity and the glass transition of six Greek honeys. The water activities are from 0.53 to 0.60 at 20 °C."
+uses:
+  E3/01: "The water and the water activity of six honeys."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure o1-05-answer-sums from figs/O1/o1-05-answer-sums.py, function answer_sums; fig:trn-answer-sums -->
-<metadata id="m3-figure">{"name": "o1-05-answer-sums", "source": "figs/O1/o1-05-answer-sums.py", "function": "answer_sums", "labels": ["fig:trn-answer-sums"], "sha256": "7b7b3e529b90449dfdb216fbdd8f012b3cc0d6a9f3c2f33f6ddacdb2c4a55087", "kind": "drawing", "sidecar": "8f7955540cf6a4442e565c7cdfbd45b57be837a18e0fb0e2d3332be15eb252d9", "alt": "Six Newman circles of 2-methylbutane. The eclipsed ones at 0, 120 and 240 degrees have the sums 20.8, 20.8 and 17.8 kilojoules per mole. The staggered ones at 60, 180 and 300 degrees have 7.6, 3.8 and 3.8."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-answer-sums", "source": "figs/O1/o1-05-answer-sums.py", "function": "answer_sums", "labels": ["fig:trn-answer-sums"], "sha256": "3cb6b5a40ee1480f0a1f22389fae3b8b5671b20efa3e710e269f952a6d5060b4", "kind": "drawing", "sidecar": "8f7955540cf6a4442e565c7cdfbd45b57be837a18e0fb0e2d3332be15eb252d9", "alt": "Six Newman circles of 2-methylbutane. The eclipsed ones at 0, 120 and 240 degrees have the sums 20.8, 20.8 and 17.8 kilojoules per mole. The staggered ones at 60, 180 and 300 degrees have 7.6, 3.8 and 3.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

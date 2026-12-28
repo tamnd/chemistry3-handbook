@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a3-02-check-mean-of-means from figs/A3/a3-02-mean.py, function days; fig:noi-check-days -->
-<metadata id="m3-figure">{"name": "a3-02-check-mean-of-means", "source": "figs/A3/a3-02-mean.py", "function": "days", "labels": ["fig:noi-check-days"], "sha256": "8fb0202f5e8495bd3c49c214635925cdb6cae7567c7018ca12fc25d8892efbf4", "kind": "graph", "alt": "Plan 1 at the top: four wide boxes with 25 dots each. Plan 2 below: 25 narrow boxes with 4 dots each. In each box a short bar marks the mean of the day, and the bars of the boxes lie at different heights."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-check-mean-of-means", "source": "figs/A3/a3-02-mean.py", "function": "days", "labels": ["fig:noi-check-days"], "sha256": "d59129ed801a5971fe3925a331fc4a917e35abe566d33d76c1b98a2327aca61e", "kind": "graph", "alt": "Plan 1 at the top: four wide boxes with 25 dots each. Plan 2 below: 25 narrow boxes with 4 dots each. In each box a short bar marks the mean of the day, and the bars of the boxes lie at different heights."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

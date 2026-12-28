@@ -1,0 +1,12 @@
+key: pdb3ktq
+type: dataset
+authors: [Y. Li, S. Korolev, G. Waksman]
+title: "3KTQ: Crystal structure of an active ternary complex of the large fragment of DNA polymerase I from Thermus aquaticus"
+publisher: Protein Data Bank
+year: 1998
+url: https://www.rcsb.org/structure/3KTQ
+accessed: 2026-12-27
+open: true
+note: "The paper is li1998polymerase. The header was read, and the distances in the book were measured in the file. Resolution 2.30 Å. CC0."
+uses:
+  B3/12: "The enzyme from a hot spring with primer, template, the next letter and two metal ions."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i2-03-check-draw-all from figs/I2/i2-03-check-draw-all.py, function check_draw_all; fig:cis-check-draw-all -->
-<metadata id="m3-figure">{"name": "i2-03-check-draw-all", "source": "figs/I2/i2-03-check-draw-all.py", "function": "check_draw_all", "labels": ["fig:cis-check-draw-all"], "sha256": "584eb41d1502e7b4673724fda81eec106eb333b2989b143d090beed7bad7ced7", "kind": "structure", "text": "ticks", "sidecar": "fa733ee7158b2b7c2a2ddc31c101ccdec39d6fbfb1aead03a9be290a393b3d53", "alt": "Three octahedra with three A, two B and one C. In the first one C is above, A below, and both B in front. In the second one the two B are above and below, and C is in front on the left. In the third one B is above, C in front on the right and the other B behind on the right."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-check-draw-all", "source": "figs/I2/i2-03-check-draw-all.py", "function": "check_draw_all", "labels": ["fig:cis-check-draw-all"], "sha256": "80f71c5d2af2734b7f5243d4d2934e21c5b1dec16bfa46ff067cf6c7d261402e", "kind": "structure", "text": "ticks", "sidecar": "fa733ee7158b2b7c2a2ddc31c101ccdec39d6fbfb1aead03a9be290a393b3d53", "alt": "Three octahedra with three A, two B and one C. In the first one C is above, A below, and both B in front. In the second one the two B are above and below, and C is in front on the left. In the third one B is above, C in front on the right and the other B behind on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

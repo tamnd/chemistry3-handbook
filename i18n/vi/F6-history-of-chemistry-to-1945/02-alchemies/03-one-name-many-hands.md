@@ -1,7 +1,7 @@
 ---
 title: Một cái tên, nhiều bàn tay
 source: content/F6-history-of-chemistry-to-1945/02-alchemies/03-one-name-many-hands.md
-source_hash: 4e6d0461
+source_hash: 44898748
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Chúng ta đừng quên mở sách ra. Dù ai viết các văn bản Jabir, ngư
 | kim loại | nóng chảy, rèn được, sáng bóng, và kêu vang khi bị gõ | vàng, bạc, đồng, sắt, thiếc, chì |
 | các thể khác | không rèn được, nhưng nghiền được thành bột | mica, vỏ ốc, mã não vân |
 
-: Ba nhóm chất trong các văn bản Jabir [@haq1990, page 249; @plessnerjabir].
+: Ba nhóm chất trong các văn bản Jabir [@haq1990, page 249] [@plessnerjabir].
 
 ::: figure fig:alc-tables-of-spirits {fig=f6-02-tables-of-spirits width=1}
 Lại ba nhóm ấy, với những câu hỏi dẫn đến chúng, và tên ngày nay bên cạnh tên cũ. Thuỷ ngân không chịu ngồi yên trong nhóm nào.

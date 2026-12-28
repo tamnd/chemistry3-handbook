@@ -12,3 +12,4 @@ open: false
 note: "The energies to break C-H bonds into two radicals at 298 K, with uncertainties, in Table 1. We read a copy on the pages of a university. The numbers are in kcal/mol there; we multiplied by 4.184."
 uses:
   O3/02: "The first C-H bond of six molecules, as a second way."
+  E3/07: "The O-H bond of a new peroxide."

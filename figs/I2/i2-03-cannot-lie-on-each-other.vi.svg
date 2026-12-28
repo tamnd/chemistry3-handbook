@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-03-cannot-lie-on-each-other from figs/I2/i2-03-cannot-lie-on-each-other.py, function cannot_lie_on_each_other; fig:cis-lie -->
-<metadata id="m3-figure">{"name": "i2-03-cannot-lie-on-each-other", "source": "figs/I2/i2-03-cannot-lie-on-each-other.py", "function": "cannot_lie_on_each_other", "labels": ["fig:cis-lie"], "sha256": "cbe57de5590513f18d0e9d3d2daf2df50c62c7dd1f77d60bf5974e97c4c7399d", "kind": "molecule-3d", "sidecar": "09da9d23cc4c71912bd4226c552651c3e00bb9c0c43301e5628a9f7640cf8e28", "alt": "Two trials. In both the full blue blades of the left hand and the dashed amber blades of the right hand are drawn on the same six corners. In the first trial all atoms fit, but no blade lies on another. In the second trial one blade fits and the two others do not."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-cannot-lie-on-each-other", "source": "figs/I2/i2-03-cannot-lie-on-each-other.py", "function": "cannot_lie_on_each_other", "labels": ["fig:cis-lie"], "sha256": "997a171f786f358dc99f42479191aab3a01c4ce8d50bbb2eccd7d38f770e510f", "kind": "molecule-3d", "sidecar": "09da9d23cc4c71912bd4226c552651c3e00bb9c0c43301e5628a9f7640cf8e28", "alt": "Two trials. In both the full blue blades of the left hand and the dashed amber blades of the right hand are drawn on the same six corners. In the first trial all atoms fit, but no blade lies on another. In the second trial one blade fits and the two others do not."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

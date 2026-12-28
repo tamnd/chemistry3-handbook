@@ -1,0 +1,13 @@
+key: nikuradse1950
+type: report
+authors: [Johann Nikuradse]
+title: "Laws of Flow in Rough Pipes"
+publisher: "National Advisory Committee for Aeronautics"
+number: "Technical Memorandum 1292"
+year: 1950
+url: https://ntrs.nasa.gov/citations/19930093938
+accessed: 2026-12-27
+open: true
+note: "A translation of a German report of 1933. We read the part on the making of the pipes, the three ranges and Tables 2 to 7, from a scan with many faults of print."
+uses:
+  T2/06: "273 measured points of six pipes with sand of one size on the wall, how the sand was glued, and the law of the fully rough pipe."

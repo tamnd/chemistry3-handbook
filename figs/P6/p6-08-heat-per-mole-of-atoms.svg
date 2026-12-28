@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure p6-08-heat-per-mole-of-atoms from figs/P6/p6-08-heat-per-mole-of-atoms.py, function f; fig:qui-ten-solids -->
-<metadata id="m3-figure">{"name": "p6-08-heat-per-mole-of-atoms", "source": "figs/P6/p6-08-heat-per-mole-of-atoms.py", "function": "f", "labels": ["fig:qui-ten-solids"], "sha256": "29515cae3c501cb74d04ec476fedd0444b66c66ba33be2e851a6ec9387392209", "kind": "graph", "alt": "Twelve solids side by side with a dot for each heat. A broken line lies at 24.9. Lead, the two salts, iron, magnesium, copper, tungsten and aluminium lie between 24.2 and 26.8. Silicon has 20.0, beryllium 16.4, boron 11.3 and diamond 6.1."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-heat-per-mole-of-atoms", "source": "figs/P6/p6-08-heat-per-mole-of-atoms.py", "function": "f", "labels": ["fig:qui-ten-solids"], "sha256": "4d6d93253788d72a0fe908c5554bb21bfcdc4d0b4422db4c4766f11c86639196", "kind": "graph", "alt": "Twelve solids side by side with a dot for each heat. A broken line lies at 24.9. Lead, the two salts, iron, magnesium, copper, tungsten and aluminium lie between 24.2 and 26.8. Silicon has 20.0, beryllium 16.4, boron 11.3 and diamond 6.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

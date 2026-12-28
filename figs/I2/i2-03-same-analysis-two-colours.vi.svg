@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure i2-03-same-analysis-two-colours from figs/I2/i2-03-same-analysis-two-colours.py, function same_analysis_two_colours; fig:cis-two-colours -->
-<metadata id="m3-figure">{"name": "i2-03-same-analysis-two-colours", "source": "figs/I2/i2-03-same-analysis-two-colours.py", "function": "same_analysis_two_colours", "labels": ["fig:cis-two-colours"], "sha256": "b68e0780e54c9ee3bd407dbf70bcbb11e3231078e3d81190f7a3240da639dcc7", "kind": "three-views", "sidecar": "60713b93b94d4b60c9a6ec3fc3dff5a781822c4495af5c520e17d058ddb8a9cc", "alt": "Two rows. Above a green solution and an ion with one chloride above and one below the cobalt. Below a violet solution and an ion with two chlorides side by side. In both ions two arcs join four nitrogen atoms in pairs. On the right the same formula stands twice."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-same-analysis-two-colours", "source": "figs/I2/i2-03-same-analysis-two-colours.py", "function": "same_analysis_two_colours", "labels": ["fig:cis-two-colours"], "sha256": "24d0436d47ddd5553e5ca039d618049fa8f20f24a81b9bd3284fc348a35478a5", "kind": "three-views", "sidecar": "60713b93b94d4b60c9a6ec3fc3dff5a781822c4495af5c520e17d058ddb8a9cc", "alt": "Two rows. Above a green solution and an ion with one chloride above and one below the cobalt. Below a violet solution and an ion with two chlorides side by side. In both ions two arcs join four nitrogen atoms in pairs. On the right the same formula stands twice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

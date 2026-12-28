@@ -1,0 +1,1 @@
+- Fixed: Volume O2 in Vietnamese says compa, si-rô and moment lưỡng cực like the other volumes, and three sentences in Chapters 8, 9 and 13 read better.

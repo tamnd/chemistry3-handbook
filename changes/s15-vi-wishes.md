@@ -1,0 +1,1 @@
+- Fixed: Seven sentences of Volume S15 in Vietnamese read better, in Chapters 1, 5 and 9.

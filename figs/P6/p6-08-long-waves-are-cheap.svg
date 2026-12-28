@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-08-long-waves-are-cheap from figs/P6/p6-08-long-waves-are-cheap.py, function f; fig:qui-long-waves -->
-<metadata id="m3-figure">{"name": "p6-08-long-waves-are-cheap", "source": "figs/P6/p6-08-long-waves-are-cheap.py", "function": "f", "labels": ["fig:qui-long-waves"], "sha256": "662fe77631797a7689c285182d2b250252a1cb76f5db535ba83a4fa310f28125", "kind": "energy-profile", "alt": "Left: a ladder whose first step is twice as high as kT. Right: six ladders side by side, from steps of a fifth of kT up to more than two and a half kT. Three of them have a level below kT above the lowest one."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-long-waves-are-cheap", "source": "figs/P6/p6-08-long-waves-are-cheap.py", "function": "f", "labels": ["fig:qui-long-waves"], "sha256": "5eec3789c0d8d5662a21cfe3a1026b229f6014ac91676b46e2f5b70249c0c8e6", "kind": "energy-profile", "alt": "Left: a ladder whose first step is twice as high as kT. Right: six ladders side by side, from steps of a fifth of kT up to more than two and a half kT. Three of them have a level below kT above the lowest one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
