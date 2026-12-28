@@ -2720,7 +2720,7 @@
     vi: phản ứng điện vòng
   forms:
     en: [electrocyclic reactions]
-  home: P9/11-rings-from-light/01-two-strips-of-paper
+  home: P9/11-rings-from-light/01-two-ways-to-close
   prerequisites: [conjugation, orbital]
 - id: photocycloaddition
   term:

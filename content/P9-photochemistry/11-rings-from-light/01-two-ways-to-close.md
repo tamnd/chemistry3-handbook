@@ -1,5 +1,5 @@
 ---
-title: Two Strips of Paper
+title: Two Ways to Close
 ---
 
 A door with one hinge has one way to open. The end of a carbon chain has two, a turn to the left and a turn to the right. A chain has two ends, and so there are four cases. For a chemist they are only two. *Which two?*

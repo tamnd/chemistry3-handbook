@@ -52,7 +52,7 @@ The same two molecules after one of them has taken a photon. Now the orbital wit
 
 And the place that the electron left? It has equal signs, and the full orbital of the partner has equal signs too. So this pair agrees as well. With a photon, everything fits.
 
-This is the same law as before, @law:rcl-ends-must-agree, for two molecules in place of two ends. Real molecules of ethene are not the best example, because light of a very short wavelength does other things to them too. But for the double bonds of larger molecules it is the normal case: with light they make rings of four, and with warmth they do not [@wikipediawoodwardhoffmann2026].
+This is the same law as before, @law:rcl-ends-must-agree, for two molecules in place of two ends. Real molecules of ethene are not the best example, because light of such a short wavelength does other things to them too. But for the double bonds of larger molecules it is the normal case: with light they make rings of four, and with warmth they do not [@wikipediawoodwardhoffmann2026].
 
 ## Held in place {#sec:rcl-held-in-place}
 
