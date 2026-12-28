@@ -1,0 +1,5 @@
+"temperature / K": "nhiệt độ / K"
+"slope at 300 K:": "độ dốc ở 300 K:"
+"$5.36\\times10^{-4}$ for 1 K": "$5{,}36\\times10^{-4}$ cho 1 K"
+"times $RT^2$:": "nhân $RT^2$:"
+"The logarithm of q for two states against the temperature from 0 to 600 K. It climbs from zero, steep at first, and bends towards 0.69. A straight line touches the curve at 300 K, where the logarithm is 0.513.": "Logarit của q cho hai trạng thái theo nhiệt độ từ 0 đến 600 K. Đường cong đi lên từ không, lúc đầu dốc, rồi uốn về 0,69. Một đường thẳng tiếp xúc với đường cong ở 300 K, nơi logarit bằng 0,513."
