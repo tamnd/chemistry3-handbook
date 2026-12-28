@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o3-02-twist-in-the-flat-ring from figs/O3/o3-02-twist-in-the-flat-ring.py, function twist_in_the_flat_ring; fig:str-twist -->
-<metadata id="m3-figure">{"name": "o3-02-twist-in-the-flat-ring", "source": "figs/O3/o3-02-twist-in-the-flat-ring.py", "function": "twist_in_the_flat_ring", "labels": ["fig:str-twist"], "sha256": "e38be12f83631534692e2f98adfb7261a3c86d15c045d4a8d764af074f83b6e2", "kind": "molecule-3d", "sidecar": "0859ba95faa6df88c0936ad2411adc81c5be96c174fc1fb029fd6e54e47906d1", "alt": "Cyclopropane as balls and sticks in three positions. From above, the ring is a triangle and each hydrogen atom hides its partner. Turned, dashed lines join the six pairs of neighbours. Along one side, one carbon atom hides another, and two hydrogen atoms hide two more."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-twist-in-the-flat-ring", "source": "figs/O3/o3-02-twist-in-the-flat-ring.py", "function": "twist_in_the_flat_ring", "labels": ["fig:str-twist"], "sha256": "e38be12f83631534692e2f98adfb7261a3c86d15c045d4a8d764af074f83b6e2", "kind": "molecule-3d", "sidecar": "a6cf1837e35d5d257e0eacafbc046692bce4725c93194fa480bba513361c6037", "alt": "Cyclopropane as balls and sticks in three positions. From above, the ring is a triangle and each hydrogen atom hides its partner. Turned, dashed lines join the six pairs of neighbours. Along one side, one carbon atom hides another, and two hydrogen atoms hide two more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

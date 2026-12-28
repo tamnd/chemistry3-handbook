@@ -79,7 +79,7 @@ Ester ở @fig:evi-problem-label-in-a-ring uốn lại thành một vòng bảy 
 
 - *(a)* Có bao nhiêu sản phẩm, và so với ethyl ethanoate thì ở đây có gì đặc biệt?
 - *(b)* Vẽ sản phẩm cho mô hình A và cho mô hình B, kèm theo dấu.
-- *(c)* Một cái cân dành cho phân tử cho thấy một pic, cao hơn hai đơn vị khối lượng. Mô hình nào bị loại?
+- *(c)* Một cái cân dành cho phân tử cho thấy một pic nằm ở khối lượng lớn hơn hai đơn vị. Mô hình nào bị loại?
 - *(d)* Bạn phải làm gì với sản phẩm thì cái cân mới giúp được bạn?
 - *(e)* Đặt dấu lên nguyên tử oxygen *trong* vòng thì có tốt hơn không?
 :::
@@ -140,7 +140,7 @@ Bạn ngờ rằng cứ một trăm phân tử ester thì có một phân tử b
 :::
 
 ::: exercise exr:evi-a-letter {level=3 kind=context}
-Hai nhóm tranh cãi với nhau trên trang thư bạn đọc của một tạp chí. Chuyện này được bịa ra, nhưng các câu thì thuộc loại mà bạn sẽ gặp.
+Hai nhóm tranh cãi với nhau trên trang thư bạn đọc của một tạp chí. Chuyện này do chúng tôi đặt ra, nhưng các câu thì thuộc loại mà bạn sẽ gặp.
 
 *Nhóm X:* "Cơ chế của chúng tôi có một chất ở giữa. Nó giải thích được bậc 1 cho mỗi chất tham gia. Nó giải thích được mọi sản phẩm. Và máy tính của chúng tôi tìm thấy một thung lũng cho chất ở giữa. Vậy cơ chế đã được xác lập."
 
