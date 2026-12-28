@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-10-check-cream from figs/P8/p8-10-check-cream.py, function check_cream; fig:stl-check-cream -->
-<metadata id="m3-figure">{"name": "p8-10-check-cream", "source": "figs/P8/p8-10-check-cream.py", "function": "check_cream", "labels": ["fig:stl-check-cream"], "sha256": "f2bef178ff5106a91c54526b92ef16842163597d7e57216e627810d5cf69b3c2", "kind": "drawing", "alt": "A glass of raw milk. Large yellow drops crowd at the top, small grey balls are everywhere, and tiny dots between them are milk sugar."}</metadata>
+<metadata id="m3-figure">{"name": "p8-10-check-cream", "source": "figs/P8/p8-10-check-cream.py", "function": "check_cream", "labels": ["fig:stl-check-cream"], "sha256": "fb79dd7c50b6b75722d9622a006fc25e01d28514ea225d22eeb4d3d3ce975667", "kind": "drawing", "alt": "A glass of raw milk. Large yellow drops crowd at the top, small grey balls are everywhere, and tiny dots between them are milk sugar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

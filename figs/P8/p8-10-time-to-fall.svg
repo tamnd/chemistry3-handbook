@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="234.07pt" viewBox="0 0 376 234.07">
 <!-- figure p8-10-time-to-fall from figs/P8/p8-10-time-to-fall.py, function time_to_fall; fig:stl-time-to-fall -->
-<metadata id="m3-figure">{"name": "p8-10-time-to-fall", "source": "figs/P8/p8-10-time-to-fall.py", "function": "time_to_fall", "labels": ["fig:stl-time-to-fall"], "sha256": "c221152b323b95c949e2342b12de1555d9126c4c4a0a830fe334d93f7ecbc46d", "kind": "graph", "alt": "Two falling straight lines on paper with steps of ten: the time for 10 cm against the diameter, for quartz and below it for gold. At 10 µm quartz needs 16 minutes, at 1 µm 27 hours, at 100 nm 114 days. Below 100 nm the paper is shaded, because the dance wins there."}</metadata>
+<metadata id="m3-figure">{"name": "p8-10-time-to-fall", "source": "figs/P8/p8-10-time-to-fall.py", "function": "time_to_fall", "labels": ["fig:stl-time-to-fall"], "sha256": "567d6152bbc8465d118586d839f2a3d5ac243651b001b20986fac8fec50e7c7b", "kind": "graph", "alt": "Two falling straight lines on paper with steps of ten: the time for 10 cm against the diameter, for quartz and below it for gold. At 10 µm quartz needs 16 minutes, at 1 µm 27 hours, at 100 nm 114 days. Below 100 nm the paper is shaded, because the dance wins there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

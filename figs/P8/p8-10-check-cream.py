@@ -14,7 +14,7 @@ def check_cream(c):
     page(c, 5.3, 3.0)
     rng = random.Random(12)
     vessel(c, 1.6, 0.6, 4.8, 6.2, 5.6, WATER, 0.9)
-    fat = crowd(rng, 26, 1.95, 6.05, 4.75, 5.95, apart=0.5) if False else crowd(rng, 18, 1.95, 6.05, 4.8, 5.9, apart=0.44) + crowd(rng, 3, 2.0, 6.0, 1.2, 4.3, apart=1.0)
+    fat = crowd(rng, 18, 1.95, 6.05, 4.8, 5.9, apart=0.44) + crowd(rng, 3, 2.0, 6.0, 1.2, 4.3, apart=1.0)
     for x, y in fat:
         c.circle((x, y), 0.2, fill=tint(OIL, 0.45), color=OIL, width=0.9)
     small = [q for q in crowd(rng, 80, 1.75, 6.25, 0.75, 6.0, apart=0.3) if all(math.hypot(q[0] - f[0], q[1] - f[1]) > 0.32 for f in fat)]

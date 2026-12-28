@@ -10,7 +10,7 @@ from chb.figlib import figure
 def time_to_fall(c):
     page(c, 5.3, 3.3)
     p = Paper(c, (2.2, 12.9), (1.5, 7.3), (1e-8, 1e-4), (3, 3e9), xlog=True, ylog=True)
-    a, b, d, e = p.at(1e-8, 3), p.at(equal(DAY), 3e9), 0, 0
+    a, b = p.at(1e-8, 3), p.at(equal(DAY), 3e9)
     c.polygon([a, (b[0], a[1]), b, (a[0], b[1])], fill=tint(GRAIN, 0.86), color=None, width=0, layer=BACK)
     p.bottom([1e-8, 1e-7, 1e-6, 1e-5, 1e-4], "diameter", ["10 nm", "100 nm", "1 µm", "10 µm", "100 µm"], grid=True)
     p.left([10, 60, 3600, DAY, YEAR, 100 * YEAR], "time for 10 cm", ["10 s", "1 min", "1 h", "1 day", "1 year", "100 years"], grid=True)
