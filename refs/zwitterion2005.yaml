@@ -14,3 +14,4 @@ open: true
 note: "The open copy was read. It gives 7.27 kcal/mol for the zwitterion against the form without charges, from an earlier measurement."
 uses:
   B1/03: "How rare the form of glycine without charges is."
+  Q2/08: "The measured difference between the two forms of glycine in water, beside our numbers for alanine."

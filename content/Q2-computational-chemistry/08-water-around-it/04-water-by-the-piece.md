@@ -12,7 +12,7 @@ The smooth body has no hydrogen bonds. So put some back: take one, three or six 
 The same chloride ion, twice. Left: real water molecules, each with one hydrogen atom pointed at the ion, and each also holding on to its neighbours. Right: the smooth body, with the same permittivity all round.
 :::
 
-Look at the left side of @fig:sur-hydrogen-bond-lost. A hydrogen bond has a direction and a partner. The hydrogen atom of the water comes much closer to the ion than the middle of the molecule, and a little of the ion's cloud goes over to the water. Then the number of partners counts. A water molecule has two hydrogen atoms to give, in a very small volume. A molecule of ethanol has one, and it brings two carbon atoms with it that take up room and give nothing.
+Look at the left side of @fig:sur-hydrogen-bond-lost. A hydrogen bond has a direction and a partner. The hydrogen atom of the water comes much closer to the ion than the middle of the molecule, and a little of the ion's cloud goes over to the water. Then the number of partners counts. A water molecule has two hydrogen atoms to give, in a small volume. A molecule of ethanol has one, and it brings two carbon atoms with it that take up room and give nothing.
 
 None of this is in $\varepsilon_\mathrm{r}$. A fitted model such as SMD hides a part of it in its radii and in the first-layer part, and for many neutral molecules this is enough. It fails first where a small place holds much charge: at ions, at a pass where a charge moves, and at a group that holds one certain water molecule.
 

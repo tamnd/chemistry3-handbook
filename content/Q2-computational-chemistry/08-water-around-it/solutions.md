@@ -221,7 +221,7 @@ Ask which molecules had a part in the 40 numbers.
 
 *(c)* Without nitrogen. By lots, each molecule of the test has relatives in the fit, so the test tells how good the model is for a molecule *like* those of the list. The other tells what happens with a kind that the model has never met.
 
-*(d)* "The mean size of the error is ... kJ/mol for molecules of the kinds in the fit, and 6 kJ/mol for a kind that was left out." Both numbers have to be there.
+*(d)* "The mean size of the error is 2.5 kJ/mol (take your own number) for molecules of the kinds in the fit, and 6 kJ/mol for a kind that was left out." Both numbers have to be there.
 
 *(e)* Tell the reader that the model has no list for this. Then look for one or two measured values of molecules with two charges and test it on them. Or compute the molecule in two ways that fail differently, for example with and without some water molecules by the piece.
 :::

@@ -17,7 +17,7 @@ You need the table of @sec:sur-table. All its numbers are $\Delta G_\mathrm{hyd}
 1. *Compute* the ten errors of SMD, computed minus measured. Do the same for the model with the electric part only.
 2. *Draw* both sets on the empty graph of @fig:sur-lab-graph: across the measured value, up the error.
 3. *Find* the mean error, the mean size of the error and the worst molecule, for each model.
-4. *Say* for which kind the electric part alone fails most, and in which direction.
+4. *Say* for which kind the electric part by itself fails most, and in which direction.
 5. *Predict.* The programs give {{ETHPCM}} (electric part only) and {{ETHSMD}} (SMD) for ethane, and {{ACIDPCM}} and {{ACIDSMD}} for acetic acid. From your graph, write down the *measured* value that you expect for each, with a range.
 6. **Stop.** Do not change your ranges any more. Now read the comparison.
 7. *Decide.* Your friend has a molecule with an O-H group and a ring of benzene. Which correction do you give him, and what do you say about it?

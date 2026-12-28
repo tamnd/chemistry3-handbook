@@ -10,7 +10,7 @@ In @sec:sur-radius the ball of Born came out well for negative ions and badly fo
 
 ::: lab lab:sur-ball-with-a-calculator (A rule for the radius, and its test) {kind=activity materials=none}
 
-You need a pencil, squared paper and a calculator. You handle numbers and no salt.
+You need a pencil, squared paper and a calculator. You handle numbers only.
 
 For a ball with one charge in $\ce{H2O}$, @eq:sur-born becomes one short line:
 $$ \Delta G = -\frac{68\,580}{r}\ \text{kJ/mol}, \qquad r\ \text{in pm}. $$
