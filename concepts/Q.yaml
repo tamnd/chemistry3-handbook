@@ -335,3 +335,229 @@
     vi: tương quan tĩnh
   home: Q1/14-what-is-missing/03-two-kinds-of-missing
   prerequisites: [correlation-energy, configuration-interaction]
+
+# Q2 Computational Chemistry (docs/plan/volumes/Q2.md, section 4.2). The home is the folder of the chapter until its text comes; the writer then moves it to the section.
+- id: level-of-theory
+  term:
+    en: level of theory
+    vi: mức lí thuyết
+  forms:
+    en: [levels of theory]
+  home: Q2/02-the-map-of-methods
+  prerequisites: [hartree-fock-method, basis-set, correlation-energy]
+- id: cost-scaling
+  term:
+    en: cost scaling
+    vi: độ tăng chi phí tính
+  home: Q2/02-the-map-of-methods
+  prerequisites: [level-of-theory]
+- id: density-functional
+  term:
+    en: density functional
+    vi: phiếm hàm mật độ
+  forms:
+    en: [density functionals]
+  home: Q2/02-the-map-of-methods
+  prerequisites: [electron-density, level-of-theory]
+- id: semiempirical-method
+  term:
+    en: semiempirical method
+    vi: phương pháp bán thực nghiệm
+  forms:
+    en: [semiempirical methods]
+  home: Q2/02-the-map-of-methods
+  prerequisites: [hartree-fock-method, level-of-theory]
+- id: polarization-function
+  term:
+    en: polarization function
+    vi: hàm phân cực
+  forms:
+    en: [polarization functions]
+  home: Q2/03-how-many-functions
+  prerequisites: [basis-set]
+- id: diffuse-function
+  term:
+    en: diffuse function
+    vi: hàm khuếch tán
+  forms:
+    en: [diffuse functions]
+  home: Q2/03-how-many-functions
+  prerequisites: [basis-set]
+- id: basis-set-limit
+  term:
+    en: basis set limit
+    vi: giới hạn bộ hàm cơ sở
+  forms:
+    en: [basis set limits]
+  home: Q2/03-how-many-functions
+  prerequisites: [basis-set]
+- id: basis-set-superposition-error
+  term:
+    en: basis set superposition error
+    vi: sai số chồng chập bộ hàm cơ sở
+  home: Q2/03-how-many-functions
+  prerequisites: [basis-set-limit, intermolecular-force]
+- id: geometry-optimization
+  term:
+    en: geometry optimization
+    vi: tối ưu hoá cấu trúc
+  forms:
+    en: [geometry optimizations]
+  home: Q2/04-finding-the-minimum
+  prerequisites: [potential-energy-surface, derivative]
+- id: hessian
+  term:
+    en: Hessian
+    vi: ma trận Hesse
+  forms:
+    en: [Hessians]
+  home: Q2/04-finding-the-minimum
+  prerequisites: [geometry-optimization, eigenvalue]
+- id: quasi-newton-method
+  term:
+    en: quasi-Newton method
+    vi: phương pháp tựa Newton
+  home: Q2/04-finding-the-minimum
+  prerequisites: [geometry-optimization, hessian]
+- id: convergence-criterion
+  term:
+    en: convergence criterion
+    vi: tiêu chuẩn hội tụ
+  forms:
+    en: [convergence criteria]
+  home: Q2/04-finding-the-minimum
+  prerequisites: [geometry-optimization]
+- id: saddle-point
+  term:
+    en: saddle point
+    vi: điểm yên ngựa
+  forms:
+    en: [saddle points]
+  home: Q2/05-mountains-and-passes
+  prerequisites: [potential-energy-surface, hessian]
+- id: imaginary-frequency
+  term:
+    en: imaginary frequency
+    vi: tần số ảo
+  forms:
+    en: [imaginary frequencies]
+  home: Q2/05-mountains-and-passes
+  prerequisites: [saddle-point, normal-mode]
+- id: intrinsic-reaction-coordinate
+  term:
+    en: intrinsic reaction coordinate
+    vi: toạ độ phản ứng nội tại
+  home: Q2/05-mountains-and-passes
+  prerequisites: [saddle-point]
+- id: quasi-harmonic-correction
+  term:
+    en: quasi harmonic correction
+    vi: hiệu chỉnh giả điều hoà
+  home: Q2/06-from-one-molecule-to-a-mole
+  prerequisites: [partition-function, harmonic-oscillator]
+- id: conformer-search
+  term:
+    en: conformer search
+    vi: tìm kiếm cấu dạng
+  forms:
+    en: [conformer searches]
+  home: Q2/07-too-many-shapes
+  prerequisites: [conformer, geometry-optimization]
+- id: conformational-entropy
+  term:
+    en: conformational entropy
+    vi: entropy cấu dạng
+  home: Q2/07-too-many-shapes
+  prerequisites: [conformer, entropy, boltzmann-distribution]
+- id: continuum-solvation
+  term:
+    en: continuum solvation
+    vi: mô hình dung môi liên tục
+  home: Q2/08-water-around-it
+  prerequisites: [gibbs-energy, dipole-moment]
+- id: explicit-solvent
+  term:
+    en: explicit solvent
+    vi: dung môi tường minh
+  home: Q2/08-water-around-it
+  prerequisites: [hydrogen-bond, continuum-solvation]
+- id: force-field
+  term:
+    en: force field
+    vi: trường lực
+  forms:
+    en: [force fields]
+  home: Q2/09-balls-and-springs
+  prerequisites: [torsional-strain, pair-potential]
+- id: molecular-dynamics
+  term:
+    en: molecular dynamics
+    vi: động lực học phân tử
+  home: Q2/09-balls-and-springs
+  prerequisites: [force-field]
+- id: time-step
+  term:
+    en: time step
+    vi: bước thời gian
+  forms:
+    en: [time steps]
+  home: Q2/09-balls-and-springs
+  prerequisites: [molecular-dynamics]
+- id: periodic-boundary-condition
+  term:
+    en: periodic boundary condition
+    vi: điều kiện biên tuần hoàn
+  forms:
+    en: [periodic boundary conditions]
+  home: Q2/09-balls-and-springs
+  prerequisites: [molecular-dynamics]
+- id: scale-factor
+  term:
+    en: scale factor
+    vi: hệ số hiệu chỉnh
+  forms:
+    en: [scale factors]
+  home: Q2/10-spectra-from-a-file
+  prerequisites: [normal-mode, anharmonicity]
+- id: chemical-shielding
+  term:
+    en: chemical shielding
+    vi: độ chắn từ
+  home: Q2/10-spectra-from-a-file
+  prerequisites: [chemical-shift]
+- id: atomic-charge
+  term:
+    en: atomic charge
+    vi: điện tích nguyên tử riêng phần
+  forms:
+    en: [atomic charges]
+  home: Q2/11-charges-orbitals-and-stories
+  prerequisites: [electron-density, dipole-moment]
+- id: electrostatic-potential
+  term:
+    en: electrostatic potential
+    vi: thế tĩnh điện
+  home: Q2/11-charges-orbitals-and-stories
+  prerequisites: [electron-density, atomic-charge]
+- id: benchmark-set
+  term:
+    en: benchmark set
+    vi: bộ dữ liệu chuẩn
+  forms:
+    en: [benchmark sets]
+  home: Q2/12-how-wrong-is-it
+  prerequisites: [level-of-theory, bias]
+- id: error-cancellation
+  term:
+    en: error cancellation
+    vi: sự triệt tiêu sai số
+  home: Q2/12-how-wrong-is-it
+  prerequisites: [benchmark-set]
+- id: isodesmic-reaction
+  term:
+    en: isodesmic reaction
+    vi: phản ứng isodesmic
+  forms:
+    en: [isodesmic reactions]
+  home: Q2/12-how-wrong-is-it
+  prerequisites: [error-cancellation, enthalpy]
