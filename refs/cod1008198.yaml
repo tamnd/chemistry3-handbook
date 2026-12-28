@@ -1,0 +1,11 @@
+key: cod1008198
+type: web
+title: "Crystallography Open Database, entry 1008198: Ti9O17"
+publisher: Crystallography Open Database
+year: 1982
+url: https://www.crystallography.net/cod/1008198.html
+accessed: 2026-12-28
+open: true
+note: "A stack of layers of the rutile type with a step after each ninth layer of titanium. After Y. Le Page and P. Strobel, 1982. Its neighbours 1008195, 1008196 and 1008197 are Ti6O11, Ti7O13 and Ti8O15."
+uses:
+  M2/10: "One member of a row of oxides with whole numbers."

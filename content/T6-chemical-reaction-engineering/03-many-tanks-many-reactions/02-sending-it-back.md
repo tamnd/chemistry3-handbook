@@ -46,7 +46,7 @@ In a loop the pipe carries more than the plant receives. Here $\tau$ is the volu
 :::
 
 ::: figure fig:sel-loop-to-tank {fig=t6-03-loop-to-tank width=1}
-The conversion of a tube with a loop, for two chances. The more goes back, the closer it comes to a tank. The dots are the values of @ex:sel-loop.
+The conversion of a tube with a loop, for two chances. The more goes back, the closer it comes to a tank. The squares are the values of @ex:sel-loop.
 :::
 
 So for a reaction that gets slower as A gets less, *a loop of unseparated outlet costs conversion*. It never brings any. It is easy to expect the opposite: what has not reacted gets a second chance, so more must react. But the second chance is not free. It takes the place of fresh feed in the same tube.
@@ -55,7 +55,7 @@ So for a reaction that gets slower as A gets less, *a loop of unseparated outlet
 
 Then why do people build them? There are three good reasons.
 
-*The reaction makes its own helper.* A tube without a loop starves at its door, because the feed brings no helper (@sec:tnk-valley). A loop brings some. In the example of Chapter 1, with 1 percent of helper in the feed and 90 percent at the end, the tube needs 6.8 units. With a loop of 0.4 it needs 4.5. With a loop of 5 it needs 6.6, for then it is nearly a tank. So there is a best loop, and it is a small one. A tank with a tube behind it is a little better still, with 4.2.
+*The reaction makes its own helper.* A tube without a loop starves at its door, because the feed brings no helper (@sec:tnk-valley). A loop brings some. In the example of Chapter 1, with 1 percent of helper in the feed and 90 percent at the end, the tube needs 6.8 units. With a loop of 0.4 it needs 4.5. With a loop of 5 it needs 6.6, for then it is on its way to a tank, which needs 10. So there is a best loop, and it is a small one. A tank with a tube behind it is a little better still, with 4.2.
 
 *The heat must go.* If the feed is thinned with liquid that has reacted already, less heat is made in each metre, and the fast flow carries it to the wall. Chapter 4 uses this.
 

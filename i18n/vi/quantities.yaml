@@ -1431,3 +1431,42 @@ chance that a chain ends at a letter: xác suất một chuỗi dừng lại ở
 stiffness of a carbon-oxygen bond: độ cứng của liên kết carbon oxygen
 cone angle, or the angle between two neighbours: góc nón, hoặc góc giữa hai phối tử
 wavenumber of a band: số sóng của một dải hấp thụ
+# M3 Materials Chemistry
+
+mechanical stress: ứng suất
+mechanical strain: biến dạng tương đối
+stress intensity at a crack: cường độ ứng suất tại vết nứt
+energy for each area of a crack: năng lượng tính cho mỗi đơn vị diện tích vết nứt
+length of a crack: chiều dài vết nứt
+index of a rod that must be stiff in a pull: chỉ số hiệu năng của thanh chịu kéo cần cứng vững
+index of a pole that must be stiff when it is bent: chỉ số hiệu năng của cột chịu uốn cần cứng vững
+index of a plate that must be stiff when it is bent: chỉ số hiệu năng của tấm chịu uốn cần cứng vững
+index of a pole that must be strong when it is bent: chỉ số hiệu năng của cột chịu uốn cần bền
+length of a part: chiều dài của chi tiết
+radius of a part or of a notch: bán kính của chi tiết hoặc của đầu vết khía
+stiffness of a part: độ cứng vững của chi tiết
+second moment of area: mômen quán tính của tiết diện
+free electrons for each volume: số electron tự do trong một đơn vị thể tích
+electron holes for each volume: số lỗ trống trong một đơn vị thể tích
+width of the empty zone at a junction: bề rộng vùng nghèo của lớp tiếp giáp
+capacitance: điện dung
+electric field in a solid: cường độ điện trường trong chất rắn
+strain for each electric field: biến dạng tính cho mỗi đơn vị điện trường
+magnetic field strength: cường độ từ trường
+saturation magnetization: độ từ hoá bão hoà
+remanence: cảm ứng từ dư
+share of light that is thrown back: phần ánh sáng bị phản xạ
+share of light that goes through: phần ánh sáng truyền qua
+linear thermal expansion: hệ số nở dài
+Seebeck coefficient: hệ số Seebeck
+share of the volume that is fibre: phần thể tích là sợi
+share of the volume that is pore: phần thể tích là lỗ xốp
+shear stress at a face between two materials: ứng suất tiếp tại mặt phân cách hai vật liệu
+modulus of the fibre: môđun của sợi
+modulus of the matrix of a composite: môđun của vật liệu nền
+strength of the fibre: độ bền của sợi
+number of loads until a bar breaks: số lần tải cho tới khi gãy
+swing of the stress in one load: biên độ dao động của ứng suất trong một lần tải
+temperature divided by the melting temperature: nhiệt độ chia cho nhiệt độ nóng chảy
+melting temperature of a solid: nhiệt độ nóng chảy của chất rắn
+embodied energy of one kilogram: năng lượng hàm chứa của một kilôgam

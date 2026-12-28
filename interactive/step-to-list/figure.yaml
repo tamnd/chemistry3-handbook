@@ -1,0 +1,55 @@
+# P8, chapter 7. A computed solid with 0.50 mL/g in round holes. The widths lie around d with the spread s (a bell curve, cut at 2.5 s). Nitrogen at 77 K,
+# way down: a hole empties at the x of d = 2 (r + t), r = 0.953 nm / (-ln x), t = 0.354 nm (5 / (-ln x))^(1/3). Bars 0.5 nm wide.
+# The still picture is figs/P8/p8-07-plots.py (to_list). The area of the bars is always 0.50 mL/g.
+inputs:
+  - key: d
+    label: {en: "Width in the middle of the list, nm", vi: "Bề rộng ở giữa danh sách, nm"}
+    min: 6
+    max: 14
+    step: 0.5
+    start: 8
+  - key: s
+    label: {en: "Spread of the widths, nm", vi: "Độ rải của các bề rộng, nm"}
+    min: 0.2
+    max: 1.2
+    step: 0.1
+    start: 0.7
+readout:
+  - key: mid
+    label: {en: "Middle of the step at <var>x</var> =", vi: "Giữa bậc ở <var>x</var> ="}
+    digits: 2
+  - key: low
+    label: {en: "Lower end of the green piece, <var>x</var> =", vi: "Đầu dưới của phần xanh, <var>x</var> ="}
+    digits: 2
+  - key: high
+    label: {en: "Upper end of the green piece, <var>x</var> =", vi: "Đầu trên của phần xanh, <var>x</var> ="}
+    digits: 2
+  - key: top
+    label: {en: "Highest bar", vi: "Cột cao nhất"}
+    unit: "mL/(g nm)"
+    digits: 2
+say:
+  alike:
+    en: "The holes are nearly alike. The curve has a steep step, and the list has one or two high bars."
+    vi: "Các lỗ gần như giống nhau. Đường cong có một bậc dốc, và danh sách có một hai cột cao."
+  some:
+    en: "The widths differ a little. The step leans, and the list is a small hill."
+    vi: "Các bề rộng khác nhau một chút. Bậc nghiêng đi, và danh sách là một ngọn đồi nhỏ."
+  spread:
+    en: "The widths differ a lot. The step has become a slope, and the list is low and broad. The volume is the same."
+    vi: "Các bề rộng khác nhau nhiều. Bậc đã thành một con dốc, và danh sách thấp và rộng. Thể tích vẫn như cũ."
+checks:
+  - in: {d: 8, s: 0.7}
+    out: {mid: 0.735547433, low: 0.710178176, high: 0.756983632, top: 0.280082652, say: some}
+  - in: {d: 6, s: 0.2}
+    out: {mid: 0.648439813, low: 0.636696996, high: 0.659492043, top: 0.797971987, say: alike}
+  - in: {d: 14, s: 1.2}
+    out: {mid: 0.850592236, low: 0.836155502, high: 0.862737807, top: 0.166961486, say: spread}
+  - in: {d: 6, s: 1.2}
+    out: {mid: 0.648439813, low: 0.565187546, high: 0.706171677, top: 0.166961486, say: spread}
+  - in: {d: 14, s: 0.2}
+    out: {mid: 0.850592236, low: 0.848361193, high: 0.852760075, top: 0.797971987, say: alike}
+  - in: {d: 10, s: 0.4}
+    out: {mid: 0.789023185, low: 0.780070393, high: 0.797297289, top: 0.473510451, say: alike}
+  - in: {d: 9.5, s: 0.9}
+    out: {mid: 0.777716528, low: 0.754128135, high: 0.797297289, top: 0.216023686, say: spread}

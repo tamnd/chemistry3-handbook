@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 3
   - key: shift
-    label: {en: "Shift of the titanium ion", vi: "Độ dịch của ion titan"}
+    label: {en: "Shift of the titanium ion", vi: "Độ dịch của ion titanium"}
     min: -0.3
     max: 0.3
     step: 0.05
@@ -31,18 +31,18 @@ readout:
     label: {en: "Moves that are left, of 48", vi: "Số phép còn lại, trong 48"}
     digits: 0
   - key: near
-    label: {en: "Distance to the nearest oxygen, percent of the start", vi: "Khoảng cách đến oxi gần nhất, phần trăm so với lúc đầu"}
+    label: {en: "Distance to the nearest oxygen, percent of the start", vi: "Khoảng cách đến oxygen gần nhất, phần trăm so với lúc đầu"}
     digits: 0
   - key: far
-    label: {en: "Distance to the farthest oxygen, percent of the start", vi: "Khoảng cách đến oxi xa nhất, phần trăm so với lúc đầu"}
+    label: {en: "Distance to the farthest oxygen, percent of the start", vi: "Khoảng cách đến oxygen xa nhất, phần trăm so với lúc đầu"}
     digits: 0
 say:
   middle:
     en: "The titanium ion sits at the centre, and the middle of the plus charges is the middle of the minus charges."
-    vi: "Ion titan nằm ở tâm, và tâm của các điện tích dương trùng với tâm của các điện tích âm."
+    vi: "Ion titanium ngồi ở tâm, và điểm giữa của các điện tích dương trùng với điểm giữa của các điện tích âm."
   away:
     en: "The titanium ion has left the centre. Now the crystal has a plus side and a minus side. There are six ways for this."
-    vi: "Ion titan đã rời tâm. Bây giờ tinh thể có một phía dương và một phía âm. Có sáu cách như vậy."
+    vi: "Ion titanium đã rời tâm. Bây giờ tinh thể có một phía dương và một phía âm. Có sáu cách như thế."
 checks:
   - in: {axis: 1, shift: -0.3, turn: 0, tilt: 0}
     out: {left: 8, near: 70, far: 130, say: away}

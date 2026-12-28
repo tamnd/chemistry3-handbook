@@ -1,0 +1,42 @@
+# I3, chapter 4. A slider between the held alkene and the ring of three. The ends are the measured distances of free ethene, 133.9 pm, and of cyclopropane, 150.1 pm, both
+# from the CCCBDB. Between them the numbers run in equal steps: a picture of the thought, not the calculation of a molecule. The still picture is
+# figs/I3/i3-04-arrows.py, i3-04-slide-between-two-drawings.
+inputs:
+  - key: share
+    label: {en: "How much the metal gives back, on a scale from 0 to 100", vi: "Kim loại cho ngược lại bao nhiêu, trên thang từ 0 đến 100"}
+    min: 0
+    max: 100
+    step: 1
+    start: 30
+readout:
+  - key: distance
+    label: {en: "Distance C to C in the picture", vi: "Khoảng cách C đến C trong hình"}
+    unit: "pm"
+    digits: 1
+  - key: lean
+    label: {en: "How far the groups lean back in the picture, degrees", vi: "Các nhóm ngả ra sau bao nhiêu trong hình, độ"}
+    unit: ""
+    digits: 0
+say:
+  left:
+    en: "The held alkene: a double bond, with the hydrogen atoms in one plane with carbon. In the count ethene is an L and brings 2."
+    vi: "Alkene được giữ: một liên kết đôi, các nguyên tử hydrogen cùng mặt phẳng với carbon. Khi đếm, ethene là một L và góp 2."
+  near-left:
+    en: "Nearer to the held alkene. The C to C bond is a little longer, and the groups begin to lean away from the metal."
+    vi: "Gần phía alkene được giữ. Liên kết C đến C dài hơn một chút, và các nhóm bắt đầu ngả ra xa kim loại."
+  near-right:
+    en: "Nearer to the ring of three. The C to C bond is almost a single bond, and the groups lean far back."
+    vi: "Gần phía vòng ba. Liên kết C đến C gần như là liên kết đơn, và các nhóm ngả nhiều ra sau."
+  right:
+    en: "The ring of three: single bonds, with the groups bent away from the metal. In the count there are two X, and they bring 1 each."
+    vi: "Vòng ba: các liên kết đơn, các nhóm ngả ra xa kim loại. Khi đếm có hai X, mỗi X góp 1."
+# By hand: 133.9 + 0.162 times the share, and 0.3 times the share.
+checks:
+  - in: {share: 0}
+    out: {distance: 133.9, lean: 0, say: left}
+  - in: {share: 100}
+    out: {distance: 150.1, lean: 30, say: right}
+  - in: {share: 37}
+    out: {distance: 139.894, lean: 11.1, say: near-left}
+  - in: {share: 50}
+    out: {distance: 142, lean: 15, say: near-right}

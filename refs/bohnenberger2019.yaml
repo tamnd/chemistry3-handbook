@@ -1,0 +1,15 @@
+key: bohnenberger2019
+type: article
+authors: [Jan Bohnenberger, Wolfram Feuerstein, Daniel Himmel, Michael Daub, Frank Breher, Ingo Krossing]
+title: "Stable salts of the hexacarbonyl chromium(I) cation and its pentacarbonyl-nitrosyl chromium(I) analogue"
+journal: Nature Communications
+year: 2019
+volume: "10"
+pages: "624"
+doi: 10.1038/s41467-019-08517-2
+url: "https://europepmc.org/article/PMC/PMC6367395"
+accessed: 2026-12-28
+open: true
+note: "An open paper, CC BY 4.0. Read for the bands."
+uses:
+  I3/03: "The band of the cation of chromium hexacarbonyl, 2094 per centimetre, and the measured step from a carbon 12 to a carbon 13 in one of five CO, 33 to 36 per centimetre."

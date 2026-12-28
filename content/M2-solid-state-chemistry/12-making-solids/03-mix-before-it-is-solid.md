@@ -21,7 +21,7 @@ $$ \frac{\qty{5e4}{s}}{10^8} = \qty{5e-4}{s} . $$
 The distance that ions have to walk in six ways of making a solid, and the time for it with $D_\mathrm{eff} = \qty{1e-15}{m^2/s}$. The distances are typical sizes that we chose, and the times are a model.
 :::
 
-@fig:mks-ladder is the map of this chapter. The first three steps down are ground, the next two are mixed before they are solid, and the last one belongs to Section 12.5.
+@fig:mks-ladder is the map of this chapter. In the first three ways the partners are two solids. In the next two they are mixed before they are solid, and the last one belongs to Section 12.5.
 
 ## Out of the water together {#sec:mks-together}
 

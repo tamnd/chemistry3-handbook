@@ -119,7 +119,7 @@ Lấy một cặp giống như cặp mô hình, với $r_2 = 1/r_1$. Nhưng bây
 
 ::: exercise exr:cop-one-false-point {level=3 kind=data}
 ::: figure fig:cop-problem-unknown {fig=m1-09-problem-unknown-pair width=1}
-Sáu điểm của một cặp do chúng tôi bịa ra. Một điểm đã được cố ý đặt sai.
+Sáu điểm của một cặp do chúng tôi đặt ra. Một điểm đã được cố ý đặt sai.
 :::
 
 Các điểm của @fig:cop-problem-unknown là 0,10 và 0,21; 0,25 và 0,43; 0,40 và 0,47; 0,55 và 0,72; 0,70 và 0,83; 0,85 và 0,92 (hỗn hợp trước).

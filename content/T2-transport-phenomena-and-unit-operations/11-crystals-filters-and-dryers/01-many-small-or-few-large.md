@@ -56,7 +56,7 @@ The width has to grow by a factor of 10. Then the mass grows by a factor of $10^
 $$ \qty{1590}{kg/m^3}\times\frac{\pi}{6}\times(\qty{1.0e-4}{m})^3 = \qty{8.3e-10}{kg} . $$
 So one gram holds 1.2 million of them.
 
-*Look back.* A small amount of seed goes a long way, because the mass goes with the cube. For the same reason a small mistake with the seed is a large mistake with the size of the crystals.
+*Look back.* A small amount of seed goes a long way, because the mass goes with the cube. For the same reason you need not weigh the seed to the last grain: twice as much seed makes the crystals only a fifth narrower.
 :::
 
 ::: figure fig:scd-seeds-and-size {fig=t2-11-seeds-and-size width=1 interactive=scd-seeds-and-size}
@@ -124,6 +124,6 @@ For question 2: four answers for the width.
 
 ::: check chk:many-small-or-few-large
 1. Seeds of 0.2 mm go in, and at the end the crystals have 27 times the mass of the seeds. How wide are they?
-2. A pan gives crystals of 1 mm. Next time somebody puts in ten times as much of the same seed, and the final mass is the same. Which line of @fig:scd-check-more-seeds is right?
+2. A pan gives crystals of 1 mm. Next time somebody puts in ten times as much of the same seed, and the final mass is the same. Which crystal of @fig:scd-check-more-seeds is right?
 3. Why does a fast cooling *at the start* do more harm than at the end?
 :::

@@ -1,0 +1,11 @@
+key: cccbdbethane2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental data for C2H6, ethane"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/exp2x.asp?casno=74840&charge=0
+accessed: 2026-12-28
+open: true
+note: "The measured lengths and angles of the free molecule, each with its source."
+uses:
+  I3/04: "The C to C bond of ethane, 1.536 angstrom."

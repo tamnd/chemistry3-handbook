@@ -17,7 +17,7 @@ readout:
 say:
   start:
     en: "All six chains sleep. Each one has two units."
-    vi: "Cả sáu mạch đều đang ngủ. Mỗi mạch có hai mắt xích."
+    vi: "Cả sáu mạch đều đang ngủ. Mỗi mạch có hai đơn vị."
   apart:
     en: "Some chains had a turn and some had none yet. The lengths go apart."
     vi: "Có mạch đã đến lượt, có mạch thì chưa. Các độ dài tách xa nhau."

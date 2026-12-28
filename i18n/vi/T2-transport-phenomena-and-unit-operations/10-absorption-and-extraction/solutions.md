@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Các câu hỏi ở từng mục
 
 ::: answer chk:wash-a-gas
-1. Điểm ở trên đường cong thì nhận vào, điểm ở dưới thì nhả ra. Trên đường cong, khí và chất lỏng đồng ý với nhau, và không có gì đi sang.
+1. Ở điểm nằm phía trên đường cong, chất lỏng nhận vào; ở điểm nằm phía dưới, nó nhả ra. Ở điểm nằm đúng trên đường cong, khí và chất lỏng đồng ý với nhau, và không có gì đi sang.
 2. $0{,}027/1{,}35 = 0{,}020$, tức 2 phần trăm.
 3. $K$ giảm một nửa, nên đường cong bớt dốc một nửa. Đường thẳng ở nguyên chỗ cũ, và khoảng cách giữa hai đường tăng lên.
 4. $0{,}25/0{,}75 = 0{,}33$.
@@ -19,7 +19,7 @@ reviewed_by: ""
 1. $(0{,}05-0{,}005)/(0{,}05/0{,}5) = 0{,}45$ mol.
 2. Nó dừng lại ở gần 20 phần trăm. Thêm mâm không giúp gì. Thêm nước, nước lạnh hơn hoặc áp suất cao hơn thì giúp, vì chúng làm $\Phi$ tăng.
 3. Khoảng 2 lần, đúng bằng $\Phi$.
-4. Nó không có điểm cuối. Nước ở đáy đồng ý với khí, và đường thẳng chạm đường cong.
+4. Nó cao vô tận. Nước ở đáy đồng ý với khí, và đường thẳng chạm đường cong.
 :::
 
 ::: answer chk:a-tower-without-trays
@@ -37,7 +37,7 @@ reviewed_by: ""
 
 ::: answer chk:a-better-solvent
 1. Nó tăng gấp đôi, từ 125 lên 250 L.
-2. Bớt áp suất và thêm nhiệt. Mỗi cách đều làm $K$ lớn lên, nên đường cong dốc hơn và lên nằm trên đường thẳng.
+2. Bớt áp suất và thêm nhiệt. Mỗi cách đều làm $K$ lớn lên, nên đường cong dốc hơn và chuyển lên phía trên đường thẳng.
 3. $\Phi = 4\times0{,}5 = 2$, và $1/(1+2+4) = 14$ phần trăm.
 4. Các giọt nhỏ hơn, nên chúng có nhiều bề mặt hơn, và chúng nổi lên chậm hơn. Bây giờ chính việc nổi chậm gây rắc rối.
 :::
@@ -51,7 +51,7 @@ reviewed_by: ""
 ## Những bước đầu tiên
 
 ::: answer exr:abx-two-drawings
-1,5 phần trăm, $\Phi$ = 1, ba bậc; trong hộp khí có 4 ở dưới và 1 ở trên, trong hộp chất lỏng có 3 ở dưới và không có ở trên. Khi nhả khí, đường thẳng nằm dưới đường cân bằng.
+1,5 phần trăm, $\Phi$ = 1, ba bậc; hộp khí ở đáy có 4 và ở đỉnh có 1, hộp chất lỏng ở đáy có 3 và ở đỉnh không có. Khi nhả khí, đường thẳng nằm phía dưới đường cân bằng.
 :::
 
 ::: solution exr:abx-two-drawings
@@ -77,7 +77,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:abx-read-the-chart
-- *(a)* Đi dọc theo vạch 1 phần trăm cho đến khi bạn ở trên các điểm của $\Phi$ = 2. Năm bậc để lại 1,6 phần trăm và sáu bậc để lại 0,8.
+- *(a)* Đi dọc theo vạch 1 phần trăm cho đến khi các điểm của $\Phi$ = 2 nằm phía dưới vạch. Năm bậc để lại 1,6 phần trăm và sáu bậc để lại 0,8.
 - *(b)* Năm bậc để lại 4,8 phần trăm.
 - *(c)* Với $\Phi$ = 1, phần còn lại là $1/(N+1)$. Một phần mười ứng với chín bậc.
 - *(d)* Các điểm của 0,8 dừng lại ở $1 - 0{,}8 = 20$ phần trăm. Hãy tăng $\Phi$: thêm nước, nước lạnh hơn hoặc áp suất cao hơn.
@@ -186,7 +186,7 @@ Bắt đầu với $\Phi^{N+1} = 1 + (\Phi-1)\,y_\mathrm{in}/y_\mathrm{out}$ và
 ::: solution exr:abx-count-of-stages
 - *(a)* Từ $y_\mathrm{out}/y_\mathrm{in} = (\Phi-1)/(\Phi^{N+1}-1)$ suy ra $\Phi^{N+1} = 1 + (\Phi-1)\,y_\mathrm{in}/y_\mathrm{out}$. Chia cho $\Phi$: $\Phi^N = 1/\Phi + (1-1/\Phi)\,y_\mathrm{in}/y_\mathrm{out}$. Lấy logarit rồi chia cho $\ln\Phi$.
 - *(b)* Với $\Phi$ = 1, dãy có $N+1$ số một, nên $y_\mathrm{in}/y_\mathrm{out} = N+1$. Bây giờ đặt $\Phi = 1+\epsilon$ và gọi tỉ số là $r$. Khi ấy $1 - 1/\Phi \approx \epsilon$ và $1/\Phi \approx 1-\epsilon$. Logarit ở trên là $\ln(1 + \epsilon(r-1)) \approx \epsilon(r-1)$, và logarit ở dưới là $\epsilon$. Thương là $r-1$.
-- *(c)* Cái ngoặc phải lớn hơn không: $1/\Phi > (1/\Phi-1)\,y_\mathrm{in}/y_\mathrm{out}$. Vậy $y_\mathrm{out}/y_\mathrm{in} > 1-\Phi$. Phần $1-\Phi$ là phần không có chỗ trong nước. Ngay cả một cái tháp vô tận cũng để nó lại trong khí.
+- *(c)* Cái ngoặc phải lớn hơn không: $1/\Phi > (1/\Phi-1)\,y_\mathrm{in}/y_\mathrm{out}$. Vậy $y_\mathrm{out}/y_\mathrm{in} > 1-\Phi$. Phần $1-\Phi$ là phần không có chỗ trong nước. Ngay cả một cái tháp cao vô tận cũng để nó lại trong khí.
 - *(d)* Phần còn lại được nhân với $\frac{\Phi^{N+1}-1}{\Phi^{N+2}-1}$. Khi các luỹ thừa lớn, số một bên cạnh chúng không đáng kể, và con số này là $1/\Phi = 1/2$.
 :::
 
@@ -222,7 +222,7 @@ Hãy lập một bảng với các cột: số lần của lượng ít nhất, 
 | tổng | 10 840 | 8620 | 7240 | 7180 | 7480 | 9230 |
 
 - *(b)* 1,5 cho 7240; 1,6 cho 7180; và 1,7 cho 7200. Điểm thấp nhất ở gần 1,6.
-- *(c)* Ở 1,4, tổng là 7410, tức đắt thêm 3 phần trăm. Ở 1,8, nó là 7260, tức đắt thêm 1 phần trăm. Cái đáy thì phẳng. Biết giá đến mười phần trăm là đủ tốt, và lấy hơi dư nước thì khôn hơn là lấy hơi thiếu.
+- *(c)* Ở 1,4, tổng là 7410, tức đắt thêm 3 phần trăm. Ở 1,8, nó là 7260, tức đắt thêm 1 phần trăm. Cái đáy thì phẳng. Biết giá đến mười phần trăm là đủ tốt, và lấy dư nước một chút thì khôn hơn là lấy thiếu.
 - *(d)* Với giá năng lượng gấp đôi, tổng thấp nhất ở gần 1,4. Với giá tháp gấp ba, nó thấp nhất ở gần 2,2. Năng lượng đắt thì xây tháp cao, còn thép đắt thì mở vòi.
 - *(e)* Ở đó, tháp là số mâm, còn "nước" là hồi lưu cùng với nhiệt cho nó. Đường cong có cùng dáng, với một cạnh dốc ở bên trái và một đoạn lên thoai thoải ở bên phải.
 :::
@@ -263,7 +263,7 @@ Phép cân bằng của một lát là $-\mathrm{d}(\dot n_\mathrm{G}\,y) = \dot
 :::
 
 ::: answer exr:abx-break-the-thin-gas
-(a) 61 mol; còn 61 phần trăm; (b) 3,0; (d) 2,5 đơn vị, nên công thức cho khí loãng xây cao quá 21 phần trăm; (e) từ khoảng giữa 12 và 13 phần trăm trở lên.
+(a) 61 mol; còn 61 phần trăm; (b) 3,0; (d) 2,5 đơn vị, nên công thức cho khí loãng xây cao thừa 21 phần trăm; (e) từ khoảng giữa 12 và 13 phần trăm trở lên.
 :::
 
 ::: solution exr:abx-break-the-thin-gas
@@ -271,5 +271,5 @@ Phép cân bằng của một lát là $-\mathrm{d}(\dot n_\mathrm{G}\,y) = \dot
 - *(b)* $\ln(0{,}40/0{,}02) = \ln20 = 3{,}0$.
 - *(c)* Với một mét vuông tháp, $\mathrm{d}(\dot n_\mathrm{G}\,y) = k_\mathrm{o}c_\mathrm{t}\,y\,a_\mathrm{p}\,\mathrm{d}z$, trong đó $z$ tính từ đỉnh. Với $\dot n_\mathrm{G}\,y = \dot n_\mathrm{i}\,y/(1-y)$, vế trái là $\dot n_\mathrm{i}\,\mathrm{d}y/(1-y)^2$. Ở đáy, $\dot n_\mathrm{i} = (1-y_\mathrm{in})\,c_\mathrm{t}u$, với $u$ là tốc độ ở đáy. Chia ra, và chiều dài $u/(k_\mathrm{o}a_\mathrm{p})$ đứng trước tích phân.
 - *(d)* Ở 0,40: $\ln0{,}667 + 1{,}667 = 1{,}261$. Ở 0,02: $\ln0{,}0204 + 1{,}020 = -2{,}871$. Hiệu là 4,13, và $0{,}6\times4{,}13 = 2{,}5$. Công thức cho khí loãng cho 3,0, nên nó nằm về phía an toàn: trên đường đi lên, khí chậm lại và ở trong tháp lâu hơn.
-- *(e)* Với $y_\mathrm{in}$ = 12 phần trăm, công thức cho khí loãng cao quá 4,8 phần trăm, và với 13 phần trăm thì 5,3. Vậy dưới khoảng 12 phần trăm, bạn có thể quên chuyện này. Việc bỏ qua hệ số trôi cũng kéo về cùng một phía, vì dòng đi về phía nước cuốn theo một ít chất ấy.
+- *(e)* Với $y_\mathrm{in}$ = 12 phần trăm, công thức cho khí loãng cao thừa 4,8 phần trăm, và với 13 phần trăm thì 5,3. Vậy dưới khoảng 12 phần trăm, bạn có thể quên chuyện này. Việc bỏ qua hệ số trôi cũng kéo về cùng một phía, vì dòng đi về phía nước cuốn theo một ít chất ấy.
 :::

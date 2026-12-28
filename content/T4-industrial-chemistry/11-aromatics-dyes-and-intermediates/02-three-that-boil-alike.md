@@ -32,13 +32,13 @@ This answers the question of the prediction, and it was the third answer. A crys
 Straight pieces and bent pieces in a box, drawn flat. The heat of melting below each box is measured, and the pieces are only a picture.
 :::
 
-Is this more than a picture? The heat of melting tells. It is the price for taking the crystal apart. For para-xylene it is 17.1 kJ/mol, and for meta-xylene 11.4 [@linstrom2026]. So the crystal of para holds together half as strongly again. Where do these numbers lead? At the melting point the price in heat and the gain in disorder are equal:
+Is this more than a picture? The heat of melting tells. It is the price for taking the crystal apart. For para-xylene it is 17.1 kJ/mol, and for meta-xylene 11.6 [@linstrom2026]. So the crystal of para holds together half as strongly again. Where do these numbers lead? At the melting point the price in heat and the gain in disorder are equal:
 
 $$ T_\text{melt} = \frac{\Delta H_\text{melt}}{\Delta S_\text{melt}} $$ {#eq:btx-melting}
 
-The heat of para is 1.50 times that of meta. Its gain in disorder is 1.15 times as large, because a neat crystal has more to lose. Together they give $1.50/1.15 = 1.30$. And the melting points are 286 K and 220 K, which is a ratio of 1.30 too.
+The heat of para is 1.48 times that of meta. Its gain in disorder is 1.16 times as large, because a neat crystal has more to lose. Together they give $1.48/1.16 = 1.28$. And the melting points are 286 K and 225 K, which is a ratio of 1.27.
 
-*By crystal.* So cool the mixture. The first crystals are crystals of para-xylene, and they are almost pure, because a bent molecule finds no place in them. But there is an end to this. As para leaves, the liquid holds more and more of the others, and at some point the next isomer begins to freeze out as well. This point is called the *eutectic*. In our own estimate, one cooling of a mixture with 24 percent para can give at most about 79 percent of the para in it. The rest stays in the liquid.
+*By crystal.* So cool the mixture. The first crystals are crystals of para-xylene, and they are almost pure, because a bent molecule finds no place in them. But there is an end to this. As para leaves, the liquid holds more and more of the others, and at some point the next isomer begins to freeze out as well. This point is called the *eutectic*. In our own estimate for an ideal mixture, one cooling of a mixture with 24 percent para can give at most about 75 percent of the para in it. The rest stays in the liquid.
 
 *By pore.* Another way needs no cold. Some solids are full of pores that are hardly wider than a molecule. Para-xylene is 6.6 ångström wide, and its two sisters are 7.3 [@li2026xylene]. (One ångström is a tenth of a nanometre.) A pore between the two sizes lets one in and keeps the others out. The *zeolites*, the solids in use, are not so strict. All of the xylenes get in, but para is held more tightly and stays longer [@perezbotella2022].
 

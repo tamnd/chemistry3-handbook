@@ -19,7 +19,7 @@ readout:
     unit: "%"
     digits: 1
   - key: skin
-    label: {en: "Left at the skin", vi: "Còn lại ở mặt khô"}
+    label: {en: "Left at the skin", vi: "Còn lại ở mặt ngoài"}
     unit: "%"
     digits: 1
   - key: closed

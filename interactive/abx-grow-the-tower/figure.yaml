@@ -15,20 +15,20 @@ inputs:
     step: 0.1
     start: 1.5
   - key: unit
-    label: {en: "Height of one transfer unit in metres", vi: "Chiều cao của một đơn vị chuyển, tính bằng mét"}
+    label: {en: "Height of one transfer unit in metres", vi: "Chiều cao của một đơn vị truyền, tính bằng mét"}
     min: 0.3
     max: 1.2
     step: 0.1
     start: 0.6
 readout:
   - key: top
-    label: {en: "Share in the gas at the top, in percent", vi: "Phần của khí tan ở đỉnh, phần trăm"}
+    label: {en: "Share in the gas at the top, in percent", vi: "Phần mol trong khí ở đỉnh, phần trăm"}
     digits: 2
   - key: rest
-    label: {en: "Share at rest with the water at the bottom, in percent", vi: "Phần cân bằng với nước ở đáy, phần trăm"}
+    label: {en: "Share at rest with the water at the bottom, in percent", vi: "Phần mol cân bằng với nước ở đáy, phần trăm"}
     digits: 2
   - key: chances
-    label: {en: "Number of transfer units", vi: "Số đơn vị chuyển"}
+    label: {en: "Number of transfer units", vi: "Số đơn vị truyền"}
     digits: 1
 say:
   clean:
@@ -36,7 +36,7 @@ say:
     vi: "Khí ra còn 0,1 phần trăm hoặc ít hơn. Tháp làm xong việc."
   short:
     en: "Not clean enough. A higher tower, more water or a better packing can help."
-    vi: "Chưa đủ sạch. Tháp cao hơn, nhiều nước hơn hoặc vật chèn tốt hơn đều có ích."
+    vi: "Chưa đủ sạch. Tháp cao hơn, nhiều nước hơn hoặc vật đệm tốt hơn đều có ích."
   starved:
     en: "Not clean enough, and no height helps. The water is no more than the least amount."
     vi: "Chưa đủ sạch, và tháp cao mấy cũng không đủ. Nước không nhiều hơn lượng ít nhất."

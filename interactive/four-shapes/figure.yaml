@@ -21,30 +21,30 @@ inputs:
     start: 20
 readout:
   - key: a
-    label: {en: "Smallest moment", vi: "Mômen nhỏ nhất"}
+    label: {en: "Smallest moment", vi: "Moment nhỏ nhất"}
     unit: "u Å²"
     digits: 2
   - key: b
-    label: {en: "Middle one", vi: "Mômen ở giữa"}
+    label: {en: "Middle one", vi: "Moment ở giữa"}
     unit: "u Å²"
     digits: 2
   - key: c
-    label: {en: "Largest moment", vi: "Mômen lớn nhất"}
+    label: {en: "Largest moment", vi: "Moment lớn nhất"}
     unit: "u Å²"
     digits: 2
 say:
   stick:
     en: "A stick. All atoms lie on the dashed axis, so the moment around it is zero. The other two are equal."
-    vi: "Một cây gậy. Mọi nguyên tử nằm trên trục nét gạch, nên mômen quanh trục này bằng không. Hai mômen kia bằng nhau."
+    vi: "Một cây gậy. Mọi nguyên tử nằm trên trục nét gạch, nên moment quanh trục này bằng 0. Hai moment kia bằng nhau."
   top:
     en: "A top. Look along the dashed axis: a third of a turn brings the molecule back to itself."
     vi: "Một con quay. Hãy nhìn dọc theo trục nét gạch: xoay một phần ba vòng là phân tử trùng với chính nó."
   ball:
     en: "A ball for all turning: three equal moments, although the molecule looks like a pyramid."
-    vi: "Khi quay, nó như một quả cầu: ba mômen bằng nhau, dù phân tử trông như một hình chóp."
+    vi: "Khi quay, nó như một quả cầu: ba moment bằng nhau, dù phân tử trông như một hình chóp."
   crooked:
     en: "Three different moments. No turn of less than a half brings the molecule back to itself."
-    vi: "Ba mômen khác nhau. Không phép xoay nào nhỏ hơn nửa vòng đưa phân tử về trùng với chính nó."
+    vi: "Ba moment khác nhau. Không phép xoay nào nhỏ hơn nửa vòng đưa phân tử về trùng với chính nó."
 # From a second program in Python, _p5_03_shapes.py, which was written before this one.
 checks:
   - in: {n: 1, turn: 25, tilt: 20}

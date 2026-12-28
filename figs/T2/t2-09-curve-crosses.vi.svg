@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t2-09-curve-crosses from figs/T2/t2-09-curve-crosses.py, function views; fig:dst-curve-crosses -->
-<metadata id="m3-figure">{"name": "t2-09-curve-crosses", "source": "figs/T2/t2-09-curve-crosses.py", "function": "views", "labels": ["fig:dst-curve-crosses"], "sha256": "b231998d1801efa0ae41a435ccaeac2b79ab24c1677dbf84e9feac3269b63532", "kind": "graph", "sidecar": "f0aee7e9e0aa90b41689f2c8f071e2675ce71fc60149da41195283509c6927ec", "alt": "The square for ethanol and water with 43 measured points. The curve climbs steeply at the left, then runs flat and comes down to the diagonal at 0.90. In the enlarged corner from 0.85 to 0.95 the points lie above the diagonal on the left of 0.90 and below it on the right."}</metadata>
+<metadata id="m3-figure">{"name": "t2-09-curve-crosses", "source": "figs/T2/t2-09-curve-crosses.py", "function": "views", "labels": ["fig:dst-curve-crosses"], "sha256": "b231998d1801efa0ae41a435ccaeac2b79ab24c1677dbf84e9feac3269b63532", "kind": "graph", "sidecar": "7abaaf9e133ca4002fb89929cab11818e5f8e9f273f970b1210d13722a67370e", "alt": "The square for ethanol and water with 43 measured points. The curve climbs steeply at the left, then runs flat and comes down to the diagonal at 0.90. In the enlarged corner from 0.85 to 0.95 the points lie above the diagonal on the left of 0.90 and below it on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

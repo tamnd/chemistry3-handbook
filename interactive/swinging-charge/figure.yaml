@@ -4,7 +4,7 @@
 # Huber and Herzberg. The still picture is figs/P5/p5-02-swinging-charge.py.
 inputs:
   - key: pair
-    label: {en: "Molecule: 1 is nitrogen, 2 is carbon monoxide", vi: "Phân tử: 1 là nitrogen, 2 là carbon monoxide"}
+    label: {en: "Molecule: 1 is nitrogen, 2 is carbon monoxide", vi: "Phân tử: 1 là nitơ, 2 là carbon monoxide"}
     min: 1
     max: 2
     step: 1
@@ -28,7 +28,7 @@ readout:
 say:
   same:
     en: "Both ends are the same at each length. The dipole is zero, and it stays zero. Light finds no grip."
-    vi: "Ở mọi độ dài, hai đầu đều như nhau. Lưỡng cực bằng không và vẫn bằng không. Ánh sáng không bám được."
+    vi: "Ở mọi độ dài, hai đầu đều như nhau. Lưỡng cực bằng 0 và vẫn bằng 0. Ánh sáng không bám được."
   rest:
     en: "The bond is at rest. Move it, and watch the ring."
     vi: "Liên kết đang ở độ dài cân bằng. Hãy kéo thanh trượt và nhìn chấm tròn."
