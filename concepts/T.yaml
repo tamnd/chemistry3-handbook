@@ -808,7 +808,7 @@
   term:
     en: design for degradation
     vi: thiết kế để phân huỷ
-  home: T3/08-designed-to-disappear
+  home: T3/08-designed-to-disappear/01-foam-on-a-river
   prerequisites: [persistence, half-life]
 - id: ready-biodegradability
   term:
@@ -816,7 +816,7 @@
     vi: khả năng phân huỷ sinh học nhanh
   forms:
     en: [readily biodegradable]
-  home: T3/08-designed-to-disappear
+  home: T3/08-designed-to-disappear/02-twenty-eight-days
   prerequisites: [design-for-degradation]
 - id: structural-alert
   term:
@@ -916,7 +916,7 @@
   term:
     en: coal tar
     vi: nhựa than đá
-  home: T4/01-from-coal-tar-to-colour
+  home: T4/01-from-coal-tar-to-colour/01-the-waste-of-the-gasworks
   prerequisites: [distillation]
 - id: patent
   term:
@@ -924,7 +924,7 @@
     vi: bằng sáng chế
   forms:
     en: [patents]
-  home: T4/01-from-coal-tar-to-colour
+  home: T4/01-from-coal-tar-to-colour/05-what-a-patent-buys
   prerequisites: [research-laboratory]
 - id: feedstock
   term:

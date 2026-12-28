@@ -1,12 +1,16 @@
 key: blattner1997
 type: article
-authors: ["Frederick R. Blattner", "Guy Plunkett", "Craig A. Bloch", "others"]
-title: "The Complete Genome Sequence of Escherichia coli K-12"
+authors: ["Frederick R. Blattner", "Guy Plunkett", "Craig A. Bloch", "Nicole T. Perna", "Valerie Burland", "Monica Riley", "Julio Collado-Vides", "Jeremy D. Glasner", "Christopher K. Rode", "George F. Mayhew", "Jason Gregor", "Nelson Wayne Davis", "Heather A. Kirkpatrick", "Michael A. Goeden", "Debra J. Rose", "Bob Mau", "Ying Shao"]
+title: "The complete genome sequence of Escherichia coli K-12"
 journal: "Science"
 volume: "277"
+number: "5331"
 year: 1997
 pages: "1453-1462"
-doi: "10.1126/science.277.5331.1453"
-note: "The abstract was read."
+doi: 10.1126/science.277.5331.1453
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read. The text in the archive has been corrected since and is a little longer."
 uses:
+  B3/11: "The genome in which we counted the words."
   B3/13: "The text of E. coli with 4,639,221 pairs."

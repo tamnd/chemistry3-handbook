@@ -1,0 +1,13 @@
+key: manickam2014
+type: article
+authors: ["N. Manickam", "N. Nag", "A. Abbasi", "K. Patel", "P. J. Farabaugh"]
+title: "Studies of translational misreading in vivo show that the ribosome very efficiently discriminates against most potential errors"
+journal: "RNA"
+volume: "20"
+year: 2014
+pages: "9-15"
+doi: 10.1261/rna.039792.113
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "Some errors come only once in 500,000 words."
