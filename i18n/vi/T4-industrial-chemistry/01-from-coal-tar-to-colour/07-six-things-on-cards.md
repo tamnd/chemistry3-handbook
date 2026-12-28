@@ -19,14 +19,14 @@ Bạn cần hai tờ giấy xé thành mười hai mảnh, một cây bút, và 
 - **B, 1847.** Một sinh viên có bằng sáng chế cho một cách lấy benzene ra khỏi nhựa than. Benzene là một dung môi tốt, và hầu như chẳng ai hỏi mua thêm [@gardner1915, pages 108 and 300].
 - **C, 1856.** Một sinh viên có một màu tím bền. Một thợ nhuộm lụa thích nó. Cha của cậu bỏ tiền ra, và nhà máy khí đốt nào cũng có nhựa than [@gardner1915, pages 150 to 155].
 - **D, 1869.** Hai nhà hoá học biết công thức của thuốc nhuộm đỏ trong rễ cây thiên thảo, và họ làm được nó từ anthracene. Mỗi năm nông dân bán khoảng 70 000 tấn rễ cây này. Mỡ anthracene giá vài shilling một tấn [@gardner1915, pages 48, 56 and 113].
-- **E, 1880.** Một giáo sư có bằng sáng chế cho một con đường làm ra chàm. Cả thế giới mua chàm. Nguyên liệu đầu của ông thì đắt [@gardner1915, pages 269 and 270].
-- **F, 1897.** Một hãng có con đường mới làm ra chàm, đi từ naphthalene, thứ mà nhựa than có quá nhiều. Hãng đã bỏ vào đó £900 000 và có 148 nhà hoá học làm việc [@gardner1915, pages 198 and 218].
+- **E, 1880.** Một giáo sư có bằng sáng chế cho một cách làm ra chàm. Cả thế giới mua chàm. Nguyên liệu đầu của ông thì đắt [@gardner1915, pages 269 and 270].
+- **F, 1897.** Một hãng có cách mới làm ra chàm, đi từ naphthalene, thứ mà nhựa than có quá nhiều. Hãng đã bỏ vào đó £900 000 và có 148 nhà hoá học làm việc [@gardner1915, pages 198 and 218].
 - **G, 1898.** Một nhà hoá học thấy một chất rắn trắng như sáp ở đáy bình của mình. Ông không đi tìm nó. Những người khác tìm ra nó gồm những gì, và họ không biết dùng nó vào việc gì [@wikipediapolyethylene2026].
 - **H, 1908.** Một sinh viên làm ra một chất mới không màu để lấy bằng. Nó trở thành một mảnh ghép để dựng nên các thuốc nhuộm. Không ai hỏi nó làm gì với vi khuẩn [@wikipediabayerfirm2026; @wikipediaaniline2026].
 - **I, 1909.** Một giáo sư cho thấy nitơ và hydrogen có thể thành ammonia dưới áp suất cao. Đồng ruộng cần nitơ. Một hãng thuốc nhuộm có kĩ sư, có tiền và có than [@wikipediahaberprocess2026; @basfbosch2026].
 - **J, 1935.** Một hãng đem các thuốc nhuộm của mình thử với những bệnh nhiễm khuẩn, hết năm này đến năm khác. Một thuốc nhuộm đỏ có tác dụng. Các bệnh viện đầy người bị nhiễm khuẩn [@wikipediaaniline2026; @wikipediabayerfirm2026].
 - **K, 1976.** Các nhà nghiên cứu của một hãng sống nhờ xăng dầu giới thiệu một loại pin nhẹ nạp lại được. Vật liệu của nó đắt và khó làm, và có những viên pin bốc cháy [@wikipedialiionhistory2026].
-- **L, 1991.** Hai hãng bán một loại pin lithium mà trong đó không còn kim loại lithium nữa. Nhiều máy móc mang theo người cần một viên pin nhẹ, và các nhà hoá học ở nhiều nước đã làm việc với loại pin này suốt mười lăm năm [@wikipedialiionhistory2026].
+- **L, 1991.** Hai hãng bán một loại pin lithium mà trong đó không còn kim loại lithium nữa. Nhiều máy móc mang theo người cần một viên pin nhẹ, và các nhà hoá học ở nhiều quốc gia đã làm việc với loại pin này suốt mười lăm năm [@wikipedialiionhistory2026].
 
 **Xếp hai chồng.** Trong mười hai thứ ấy, những thứ nào đã được bán với lượng lớn trong vòng khoảng mười năm? Đặt chúng bên trái. Đặt những tấm còn lại bên phải. Đừng tra cứu gì cả. Hãy viết ra bạn chắc đến đâu, từ "đoán mò" đến "tôi dám cá".
 
