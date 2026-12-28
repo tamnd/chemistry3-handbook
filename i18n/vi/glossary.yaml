@@ -9070,6 +9070,16 @@ entries:
     home: T2
     source: choice of this project
     note: "moles of one substance for each mole of the carrier, not of the whole; phần mol is the mole fraction. No textbook was opened for this term yet"
+  - en: critical moisture
+    vi: độ ẩm tới hạn
+    home: T2
+    source: choice of this project
+    note: "the water content of a solid at which the drying speed begins to fall. No textbook was opened for this term yet"
+  - en: equilibrium moisture
+    vi: độ ẩm cân bằng
+    home: T2
+    source: choice of this project
+    note: "the water that stays in a solid when it has waited long enough in one air. No textbook was opened for this term yet"
   - en: tray of a column
     vi: mâm
     home: T2
