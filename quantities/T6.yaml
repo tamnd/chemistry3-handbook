@@ -189,7 +189,7 @@
   dim: 1
   unit: 1
   home: T6/13-reactors-that-forget
-- symbol: D_\mathrm{w}
+- symbol: D_\mathrm{dil}
   name: dilution rate
   dim: T^-1
   unit: s^-1

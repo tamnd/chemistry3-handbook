@@ -1080,7 +1080,7 @@ symbols:
     concept: catalyst-deactivation
     volume: T6/13-reactors-that-forget
     local: true
-  - latex: D_\mathrm{w}
+  - latex: D_\mathrm{dil}
     macro: ""
     meaning: "dilution rate, $1/\\tau$; books write $D$"
     concept: chemostat
