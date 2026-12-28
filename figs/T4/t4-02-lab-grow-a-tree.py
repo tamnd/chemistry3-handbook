@@ -4,7 +4,7 @@ from _t4_02 import BACK, ETHENE97, FULL, GREY, MASS, figure, page, rect, words
 
 
 @figure("t4-02-lab-grow-a-tree", size=(FULL, 3.0), kind="drawing",
-        alt="A sheet of paper with five strips glued side by side. Together they are as wide as the trunk. The strips are 61, 13, 10, 8 and 17 millimetres wide. A scale shows 5 millimetres for one million tonnes.")
+        alt="A sheet of paper with five strips laid side by side. Together they are as wide as the trunk. The strips are 61, 13, 10, 8 and 17 millimetres wide. A scale shows 5 millimetres for one million tonnes.")
 def views(c):
     page(c, FULL, 3.0)
     rect(c, 0.3, 0.3, 9.7, 7.2, colour=GREY, fill="#FFFFFF", k=0, width=1.0, layer=BACK)
