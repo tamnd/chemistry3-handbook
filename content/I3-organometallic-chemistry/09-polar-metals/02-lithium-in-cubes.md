@@ -72,7 +72,7 @@ You see the same three causes each time: how many empty places the metal has, wh
 1. How many pairs hold the metals and the carbon groups together in each?
 2. In which of them can each line of the drawing stand for a pair?
 3. In the group of six each carbon has three lithium neighbours again. How many electrons are there for one contact?
-4. Somebody writes: "Lithium has four bonds in the cube with ether, three to carbon and one to oxygen, so it has eight electrons." Which part of the sentence is wrong?
+4. Somebody writes: "In the cube each of the four lithium atoms has three bonds to carbon, so there are $4 \times 3 = 12$ pairs." Where is the mistake?
 :::
 
 ::: figure fig:slk-check-cube {fig=i3-09-check-count-the-cube width=1}

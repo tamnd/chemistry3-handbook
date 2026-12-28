@@ -6,7 +6,7 @@ title: Polar Metals
 Three labels, and what was found when somebody looked. The question marks stand for the rest of this chapter. Many of these substances catch fire in air by themselves or react with water with violence, and those with lead and mercury are deadly poisons that go through the skin [@pubchem2026].
 :::
 
-The danger stands first, and it settles how you work here. A substance with a bond from carbon to lithium, magnesium, aluminium or zinc belongs in the hands of trained people, and one with lead or mercury in nobody's hands without need. You need paper, a pencil and forty bits of card. This chapter gives no way to make, keep or use such a substance.
+The danger stands first, and it settles how you work here. A substance with a bond from carbon to lithium, magnesium, aluminium or zinc belongs in the hands of trained people, and one with lead or mercury in nobody's hands without need. You need a pencil and forty bits of paper. This chapter gives no way to make, keep or use such a substance.
 
 Now read the labels. The first bottle says $\ce{CH3Li}$, one carbon atom with its hydrogens and one lithium atom. Somebody grew a crystal, sent X-rays through it, and found no such pair. There are cubes in it, with four lithium atoms and four carbon atoms at the corners.
 
