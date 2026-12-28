@@ -51,7 +51,7 @@ def hundred(c):
 
 @figure("i3-10-seen-foretold-computed", size=(FULL, 2.75), aspect="auto", kind="drawing",
         alt="A table of eight species with three columns. Beside the wheel, RhClL3, RhH2ClL3, RhCl(S)L2 and the pair Rh2Cl2L4 are seen. On the wheel, RhClL2, RhH2ClL2, RhH2Cl(S)L2 "
-            "and RhH(R)ClL2 are foretold and computed, and the third one was seen with styrene.")
+            "and RhH(R)ClL2 are foretold and computed, the first one was seen after a flash of light, and the third one with styrene.")
 def seen(c):
     page(c, FULL, 2.75)
     names = [DOOR[0], "RhH2ClL3", "RhCl(S)L2", "Rh2Cl2L4", *(s[0] for s in HYDROGEN_WHEEL)]
@@ -66,6 +66,8 @@ def seen(c):
                 c.circle((x, y), 0.13, fill=PHOSPHINE if k < 4 else GIFT, color=PHOSPHINE if k < 4 else GIFT, width=1.0)
         if k == 6:
             say(c, 7.75, y, "with styrene")
+        if k == 4:
+            say(c, 7.75, y, "after a flash")
 
 
 @figure("i3-10-check-seen-or-not", size=(FULL, 1.75), aspect="auto", kind="drawing",
