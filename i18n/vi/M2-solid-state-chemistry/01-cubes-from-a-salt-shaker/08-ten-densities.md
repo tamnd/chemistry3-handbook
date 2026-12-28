@@ -48,7 +48,7 @@ Hãy làm phần của mình trước. Đây là các con số của chúng tôi
 Khối lượng riêng tính từ ô mạng chia cho số đo được, cho mười chất rắn của bài thực hành. Dải màu cho thấy một phần trăm về mỗi phía. Các ô mạng lấy từ các tệp, còn các số đo lấy từ những trang sách tra cứu ứng với bảng.
 :::
 
-- **Dự báo.** Một phần trăm là một ranh giới hợp lí. Cạnh đúng đến hơn một phần nghìn, nên ô mạng cho khối lượng riêng đúng đến khoảng 0,3 phần trăm. Một khối lượng riêng trong sách tra cứu có thể lệch vài phần nghìn vì tạp chất, lỗ rỗng hoặc làm tròn.
+- **Dự báo.** Một phần trăm là một ranh giới hợp lí. Cạnh sai không đến một phần nghìn, nên ô mạng cho khối lượng riêng đúng đến khoảng 0,3 phần trăm. Một khối lượng riêng trong sách tra cứu có thể lệch vài phần nghìn vì tạp chất, lỗ rỗng hoặc làm tròn.
 - **Tính.** Theo thứ tự của bảng: 2,164; 4,249; 2,803; 6,110; 5,816; 10,50; 19,29; 5,010; 5,197 và 7,597 g/cm³.
 - **So sánh.** Chín tỉ số nằm giữa 0,995 và 1,005. Silver chloride thì được 1,047.
 - **Kiểm tra phép đếm.** Nếu có 3 hoặc 5 đơn vị công thức thay vì 4, tỉ số sẽ thay đổi một phần tư. Vậy phép đếm vô tội.
@@ -59,7 +59,7 @@ Trong tệp ghi 547 pm. Số ấy nhỏ hơn 1,5 phần trăm, và luỹ thừa 
 
 **Dữ liệu loại trừ được điều gì.** Rằng mọi con số trong một cơ sở dữ liệu đều đúng vì nó nằm trong cơ sở dữ liệu.
 
-**Chúng không nói được điều gì.** Rằng trong tệp có một chỗ viết nhầm, một mẫu khác hay một nhiệt độ khác. Muốn biết, bạn phải mở nguồn đứng sau nó.
+**Chúng không nói được điều gì.** Vì sao tệp ấy lệch: do viết nhầm, do đo một mẫu khác hay do đo ở một nhiệt độ khác. Muốn biết, bạn phải mở nguồn đứng sau nó.
 
 Từ nay bạn có một thói quen chỉ tốn một phút: trước khi dùng một ô mạng, hãy tính khối lượng riêng của nó.
 
