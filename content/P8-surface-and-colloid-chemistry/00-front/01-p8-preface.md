@@ -7,7 +7,7 @@ A small jar holds 50 mL of cream. Thirty percent of it is oil, in drops that are
 Two questions are in this jar. *What does an edge cost?* And if it costs something, *what holds the drops apart?* The first half of this book answers the first question, and the second half answers the other one.
 
 ::: figure fig:p8-one-idea {fig=p8-00-one-idea width=1}
-One idea, four times. On the left of each pair the edge is dear, and on the right it costs less. In the last pair a coat stands in the way, and the grains stay apart.
+One idea, four times. In the first three pairs the edge is dear on the left and costs less on the right. In the last pair the bare grains will stick, and a coat keeps the others apart.
 :::
 
 The first idea fits in one line: **an edge costs energy, and things move until the edge costs less** (@fig:p8-one-idea). A drop gets round. A gas covers a wall. Soap goes to the surface, and when the surface is full, it hides its tails in small balls. Grains that touch lose a piece of their edge, and so they stick.

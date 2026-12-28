@@ -16,7 +16,7 @@ How we draw water, oil, a soap, a ball of soap, a solid with seats, and two grai
 - **Oil** is yellow, with a brown edge.
 - **A soap molecule** has a red head that likes water and a yellow tail that does not. The sign in the head is its charge.
 - **A ball of soap** is cut through the middle, so that you see the tails.
-- **A seat** is a green hollow in a solid, and a gas molecule sits in it or not.
+- **A seat** is a small hollow in a grey solid, and a green gas molecule sits in it or not.
 - **A grain** is grey. A blue arrow pulls it to its neighbour, and an orange arrow pushes it away.
 
 A word stands beside each colour, so you can read the pictures in grey, too. If you do not know how to begin a problem, draw one of the six, and ask where its edge is.

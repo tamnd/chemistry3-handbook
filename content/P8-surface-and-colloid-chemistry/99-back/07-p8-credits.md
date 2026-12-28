@@ -20,7 +20,7 @@ Each set of numbers stands in `data/P8` with a script that gets it, a note on th
 | `four-solids` | drops of four liquids on glass and three plastics | [@saini2026] |
 | `hanging-drops` | the tension of water and of a soap solution from pictures, second by second | [@pfeufer2023] |
 | `hard-ball-sediment` | balls that sink in a computer, a simulation | [@macdowellnoya2026] |
-| `latex-forces` | the force between two plastic balls in salt water | [@cao2018data] |
+| `latex-forces` | how fast plastic balls clump when an ion of the salt sticks to them | [@cao2018data] |
 | `latex-stability` | how fast such balls walk in a field and how fast they clump | [@galli2020data] |
 | `mercury-porogram` | mercury pushed into a solid and let out again | [@bazaikin2026] |
 | `methane-on-mof5` | methane and ethane on an open crystal, up to a high pressure | [@pygaps2026] |
