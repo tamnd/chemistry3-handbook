@@ -24,7 +24,7 @@ Follow the partners. Sodium leaves chloride and takes sulfate. Then it leaves su
 What goes in and what comes out for one tonne of soda ash, by the equations. The width of each band is its mass. Computed. The two dark bands on the right had no buyer.
 :::
 
-One sentence on each of the two things that nobody wanted. Hydrogen chloride is a gas that burns eyes, skin and lungs, and with water it is hydrochloric acid [@njhydrogenchloride2016]. Calcium sulfide is a black, stinking mass, and in rain it slowly gives off a gas that smells of rotten eggs.
+One sentence on each of the two things that nobody wanted. Hydrogen chloride is a gas that burns eyes, skin and lungs, and with water it is hydrochloric acid [@njhydrogenchloride2016]. Calcium sulfide is a black, stinking mass, and in rain it slowly gives off hydrogen sulfide. This gas smells of rotten eggs and is a strong poison: it can stop the breathing, and the nose soon tires of its smell [@nioshh2s]. Chapter 6 has met it in @exr:cnt-battery-acid.
 
 ::: example ex:brn-two-sodas (Two ways, two heaps)
 How much waste does one tonne of soda ash leave? Do it for Leblanc now, and for the way of the next section at the same time. That one has the sum $\ce{2NaCl + CaCO3 -> Na2CO3 + CaCl2}$.
