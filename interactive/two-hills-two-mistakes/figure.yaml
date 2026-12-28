@@ -2,7 +2,7 @@
 # The still picture is figs/P10/p10-04-limits.py. The checks were computed in Python with erfc; the script of the figure adds up the area.
 inputs:
   - key: line
-    label: {en: "The line, net clicks", vi: "Vạch quyết định, số đếm sau khi trừ phông"}
+    label: {en: "The line, net clicks", vi: "Vạch, số đếm thực"}
     min: -20
     max: 100
     step: 1
@@ -15,7 +15,7 @@ inputs:
     start: 40
 readout:
   - key: alarm
-    label: {en: "False alarms, percent of samples without a source", vi: "Báo động nhầm, phần trăm các mẫu không có nguồn"}
+    label: {en: "False alarms, percent of samples without a source", vi: "Báo động giả, phần trăm các mẫu không có nguồn"}
     digits: 1
   - key: miss
     label: {en: "Misses, percent of samples with this source", vi: "Bỏ sót, phần trăm các mẫu có nguồn này"}
@@ -29,7 +29,7 @@ say:
     vi: "Ít nguồn bị bỏ sót, nhưng quá nhiều mẫu không có nguồn gây báo động. Hãy đẩy vạch sang phải."
   misses:
     en: "Few false alarms, but too many sources stay below the line. Push the line to the left, or take a stronger source."
-    vi: "Ít báo động nhầm, nhưng quá nhiều nguồn nằm dưới vạch. Hãy đẩy vạch sang trái, hoặc chọn nguồn mạnh hơn."
+    vi: "Ít báo động giả, nhưng quá nhiều nguồn nằm dưới vạch. Hãy đẩy vạch sang trái, hoặc chọn nguồn mạnh hơn."
   both:
     en: "Both mistakes are at most 5 percent. How weak can the source get before this ends?"
     vi: "Cả hai loại sai đều không quá 5 phần trăm. Nguồn có thể yếu đến mức nào thì điều này còn đúng?"

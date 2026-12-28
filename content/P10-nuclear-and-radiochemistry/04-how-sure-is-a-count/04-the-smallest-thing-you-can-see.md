@@ -27,11 +27,11 @@ We allow a false alarm in five percent of the cases. This number is a habit and 
 *We need:* sample and background are counted for the same time, in which the background gives $B$ clicks on the average. $B$ is at least about 20, so that a bell curve will do. On a bell curve five percent lie further than 1.645 spreads above the mean.
 
 1. *Without a source* both counts have the mean $B$. The net count has the mean 0, and by @eq:sur-net its spread is $\sqrt{B + B}$. Five percent lie above
-$$ L_\mathrm{C} = 1.645\,\sqrt{2B} . $$ {#eq:sur-critical}
+$$ L_\mathrm{C} = \qty{1.645}{}\,\sqrt{2B} . $$ {#eq:sur-critical}
 2. *With a source* that gives $x$ clicks on the average, the net count has the mean $x$ and the spread $\sqrt{x + 2B}$. Its hill is a little wider.
 3. We want only five percent of this hill below the line. So the line must lie 1.645 spreads below $x$: $x - L_\mathrm{C} = 1.645\,\sqrt{x + 2B}$.
 4. Square both sides and use $1.645^2 = 2.71$. On the right stands $2.71\,x + 2.71 \cdot 2B$, and the last part is $L_\mathrm{C}^2$. It cancels against the same square on the left. What stays is $x^2 - 2\,L_\mathrm{C}\,x = 2.71\,x$. Divide by $x$ and call this $x$ the detection level:
-$$ L_\mathrm{D} = 2.71 + 2\,L_\mathrm{C} = 2.71 + 3.29\,\sqrt{2B} . $$ {#eq:sur-detect}
+$$ L_\mathrm{D} = \qty{2.71}{} + 2\,L_\mathrm{C} = \qty{2.71}{} + \qty{3.29}{}\,\sqrt{2B} . $$ {#eq:sur-detect}
 
 *What it says.* Both lines depend on the background and on nothing else. Even without any background you need about three clicks on the average, for otherwise silence is too common. You know this number from @ex:sur-none-seen.
 :::
