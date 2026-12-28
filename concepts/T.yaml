@@ -1150,13 +1150,13 @@
     vi: nhóm BTX (benzene, toluene, xylene)
   forms:
     en: [BTX]
-  home: T4/11-aromatics-dyes-and-intermediates
+  home: T4/11-aromatics-dyes-and-intermediates/01-three-rings
   prerequisites: [steam-cracking, coal-tar]
 - id: cumene-process
   term:
     en: cumene process
     vi: quá trình cumene
-  home: T4/11-aromatics-dyes-and-intermediates
+  home: T4/11-aromatics-dyes-and-intermediates/03-two-products-from-one
   prerequisites: [btx, co-product]
 - id: c1-chemistry
   term:
