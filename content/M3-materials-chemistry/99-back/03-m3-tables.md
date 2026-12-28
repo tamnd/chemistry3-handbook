@@ -177,10 +177,10 @@ What was spent until one kilogram of new material was ready. Two honest counts c
 | Material of a pole | MJ/kg | Metal in a device | MJ/kg |
 | :------------------------ | ---: | :---------------- | ---: |
 | steel | 20.1 | cobalt | 128 |
-| titanium alloy | 703 | neodymium | 344 |
+| new titanium | 703 | neodymium, as its oxide | 344 |
 | aluminium alloy | 155 | indium | 1720 |
-| magnesium alloy | 265 | silver | 3280 |
+| new magnesium | 265 | silver | 3280 |
 | pine | 8.5 | palladium | 72,700 |
 | carbon fibre in resin | 153 | gold | 208,000 |
 
-Steel, aluminium and pine are as sold [@wikipediaembodiedenergy2026]. Magnesium, titanium and the whole right side are for new metal [@nuss2014]. In the carbon fibre we count two thirds of new fibre and leave out the resin [@eslamifarsani2026].
+Steel, aluminium and pine are as sold [@wikipediaembodiedenergy2026]. Magnesium, titanium and the whole right side are from one large study [@nuss2014]. Its gold, silver and palladium are metal as it is sold, with some old metal in it, and neodymium metal needs more than its oxide. In the carbon fibre we count two thirds of new fibre and leave out the resin [@eslamifarsani2026].
