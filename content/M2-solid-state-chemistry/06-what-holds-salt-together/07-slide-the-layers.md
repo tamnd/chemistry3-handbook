@@ -11,7 +11,7 @@ Salt breaks when one half slides by a step, and a metal does not. How much does 
 ::: lab lab:hld-slide-the-layers (One half goes aside) {kind=activity kit=kitchen materials="paper 2 pieces"}
 
 ::: figure fig:hld-strips {fig=m2-06-strips-to-slide width=1}
-How the two rows of salt and the two rows of a metal look at the start. The small marks are quarters of a step.
+How the two rows of ions and the two rows of a metal look at the start. The small marks are quarters of a step.
 :::
 
 **Draw the two halves.**

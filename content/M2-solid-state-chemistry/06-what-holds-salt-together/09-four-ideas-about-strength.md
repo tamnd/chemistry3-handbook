@@ -21,7 +21,7 @@ They are the same. The constant counts signs and *ratios* of distances (@sec:hld
 ::: misconception mis:hld-strong-cannot-break (A strong lattice does not break)
 It takes 787 kJ to take one mole of salt apart into ions. How can a knock break a grain?
 
-The knock does not take the grain apart into ions. It makes two faces. For a face of 1 cm² the least price is $\qty{5.7e-5}{J}$ (@ex:hld-split), because only the ions at the cut lose a part of their pull, and a small part. Whether a thing breaks easily depends on *where* the work goes, and not only on the sum.
+The knock does not take the grain apart into ions. It makes two faces. For a face of 1 cm² the least price is $\qty{5.7e-5}{J}$ (@sec:hld-two-halves), because only the ions at the cut lose a part of their pull, and a small part. Whether a thing breaks easily depends on *where* the work goes, and not only on the sum.
 :::
 
 ::: misconception mis:hld-four-times (Four times the charge, four times everything)

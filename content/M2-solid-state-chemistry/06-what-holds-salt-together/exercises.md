@@ -16,7 +16,7 @@ One star is a first step. Two stars need two ideas. Three stars can take an even
 :::
 
 ::: exercise exr:hld-one-distance {level=1 kind=context views=true}
-Look at @fig:hld-same-distance. A friend says: "The CsCl type has more neighbours and a larger constant, so it is always the better one." Answer from three sides. What would you measure on a crystal in order to test this? How do the ions stand in the two types? What does the formula for the pull say?
+Look at @fig:hld-same-distance. A friend says: "The CsCl type has more neighbours and a larger constant, so it is always the better one." Answer from three sides. What would you measure on a crystal to test this? How do the ions stand in the two types? What does the formula for the pull say?
 :::
 
 ::: exercise exr:hld-own-row {level=1 kind=computation}

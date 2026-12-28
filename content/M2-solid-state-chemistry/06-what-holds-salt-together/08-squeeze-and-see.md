@@ -8,14 +8,14 @@ title: Squeeze and See
 
 A table says at which pressure salt has lost 5, 10, 15 % of its volume. Can you get from it the push between two ions, and the energy of the whole crystal?
 
-::: lab lab:hld-squeeze (From a press to an exponent) {kind=data}
+::: lab lab:hld-squeeze (From a press to an exponent) {kind=data data=squeeze}
 
 **The table.** Salt at 25 °C [@decker1972]. $V/V_0$ is the volume as a part of the volume at the start. The second row comes from X-rays: they measure the cell in a press. The third row comes from shock waves that run through a crystal.
 
 | $V/V_0$ | 0.95 | 0.90 | 0.85 | 0.80 | 0.75 | 0.70 | 0.65 |
 | --- | --: | --: | --: | --: | --: | --: | --: |
 | X-rays, GPa | 1.4 | 3.2 | 5.8 | 9.3 | 14.1 | 20.2 | 29.0 |
-| shocks, GPa | 1.40 | 3.31 | 5.9 | 9.40 | 14.09 | 20.32 | 29.21 |
+| shocks, GPa | 1.40 | 3.31 | 5.9 | 9.4 | 14.09 | 20.32 | 29.21 |
 
 The last number of the X-rays lies beyond what had been measured.
 
