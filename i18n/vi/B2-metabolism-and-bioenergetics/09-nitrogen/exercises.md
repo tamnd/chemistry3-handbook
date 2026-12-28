@@ -29,13 +29,13 @@ Leucine, và một khung trống cho bạn sinh đôi của nó.
 **Các con số này có thể đúng không?** Trên một trang, bạn đọc thấy: "Một người ăn 50 g protein trong một ngày và không giữ lại chút nào thì thải ra khoảng 50 g urea."
 
 1. Hãy tính khối lượng N trong 50 g protein có 16 phần trăm N.
-2. Chỗ N này làm ra được bao nhiêu mol urea, và đó là khối lượng nào?
+2. Chỗ N này làm ra được bao nhiêu mol urea, và khối lượng của chừng ấy urea là bao nhiêu?
 3. Câu ấy có thể đúng không? Nếu không có N nào khác ngoài chỗ này, 50 g protein cho được nhiều nhất bao nhiêu urea?
 4. Một người khác ăn 50 g và giữ lại 10 g ở dạng cơ mới. Người này làm ra bao nhiêu urea?
 :::
 
 ::: exercise exr:ure-share-at-seven {level=1 kind=computation}
-Phần nào của toàn bộ ammonia là NH₃?
+NH₃ chiếm bao nhiêu phần trong toàn bộ ammonia?
 
 1. Hãy tính cho pH 7,0.
 2. Hãy tính cho pH 8,0. Phần này lớn hơn bao nhiêu lần?
@@ -48,7 +48,7 @@ Một lá gan đã làm ra 10 g urea.
 1. Đó là bao nhiêu mol?
 2. Nó đã tốn bao nhiêu mol liên kết phosphate?
 3. Hãy lấy 50 kJ cho mỗi mol liên kết. Đó là bao nhiêu năng lượng?
-4. Toàn bộ nitơ đến từ alanine, 89,09 g/mol. Đó là khối lượng alanine nào?
+4. Toàn bộ nitơ đến từ alanine, 89,09 g/mol. Khối lượng alanine ấy là bao nhiêu?
 :::
 
 ## Hai ý cùng một lúc
@@ -98,7 +98,7 @@ Một con gà con lớn lên ba tuần trong vỏ trứng đóng kín. Nó xây 
 ::: exercise exr:ure-change-one-atom {level=2 kind=context views=true}
 **Đổi một nguyên tử.** Hãy lấy alanine ở dạng ion, tẩy $\ce{-NH3+}$ đi và viết OH.
 
-1. Bạn có phân tử nào của một chương trước? Hãy vẽ nó cạnh alanine và pyruvate.
+1. Bạn được phân tử nào của một chương trước? Hãy vẽ nó cạnh alanine và pyruvate.
 2. Cả hai đều có thể thành pyruvate. Phải lấy gì đi khỏi phân tử này, và gì khỏi phân tử kia?
 3. Trong mỗi trường hợp, hai electron đi đâu?
 4. Vì sao pyridoxal phosphate không nhận được nhóm OH như nó nhận nhóm amino? Hãy xem bước đầu tiên buộc những gì vào nhau.
@@ -114,7 +114,7 @@ Hai amino acid khác nhau có thể có cùng một bạn sinh đôi không?
 :::
 
 ::: exercise exr:ure-after-a-meal {level=2 kind=data}
-@fig:ure-problem-after-a-meal có hai đường cong cho những giờ sau bữa ăn của một người tự đặt ra. Một đường là glucose trong máu, và một đường là tốc độ làm ra urea. Cả hai bắt đầu ở 100.
+@fig:ure-problem-after-a-meal có hai đường cong cho những giờ sau bữa ăn của một người tưởng tượng. Một đường là glucose trong máu, và một đường là tốc độ làm ra urea. Cả hai bắt đầu ở 100.
 
 ::: figure fig:ure-problem-after-a-meal {fig=b2-09-problem-after-a-meal width=1}
 Hai đường cong của một mô hình, tính theo phần trăm của giá trị trước bữa ăn. Tên của chúng để trống.

@@ -1,0 +1,1 @@
+- Fixed: Ten sentences of B2 Chapter 9 in Vietnamese say more clearly what the English page says, among them the answer that no free ammonia molecule is in the blood and the height of argininosuccinate in the problem with a missing enzyme.
