@@ -9,13 +9,13 @@ inputs:
     step: 5
     start: 0
   - key: turn
-    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
     min: -180
     max: 180
     step: 5
     start: -20
   - key: tilt
-    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
     min: -90
     max: 90
     step: 5
@@ -33,10 +33,10 @@ say:
     vi: "Dạng 12+. Hai nguyên tử 1 và 2 ở trên trục. Vòng tròn đánh dấu nguyên tử trụ."
   way:
     en: "One pair closes and the other one opens. The pivot stays, and no bond breaks."
-    vi: "Một cặp khép lại và cặp kia mở ra. Nguyên tử trụ đứng yên, và không liên kết nào đứt."
+    vi: "Một cặp khép lại và cặp kia mở ra. Nguyên tử trụ ở nguyên chỗ, và không liên kết nào đứt."
   half:
     en: "Halfway. The two angles are equal, and four atoms make a square."
-    vi: "Nửa đường. Hai góc bằng nhau, và bốn nguyên tử tạo thành một hình vuông."
+    vi: "Nửa đường. Hai góc bằng nhau, và bốn nguyên tử làm thành một hình vuông."
   end:
     en: "The form 45 minus. Now 4 and 5 stand on an axis, and 1 and 2 belong to the triangle."
     vi: "Dạng 45 trừ. Bây giờ 4 và 5 ở trên một trục, còn 1 và 2 thuộc về tam giác."

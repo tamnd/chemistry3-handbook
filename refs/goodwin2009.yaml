@@ -1,0 +1,15 @@
+key: goodwin2009
+type: article
+authors: [J. R. Goodwin, V. V. Golovko, V. E. Iacob, J. C. Hardy]
+title: "Half-life of the electron-capture decay of 97Ru: Precision measurement shows no temperature dependence"
+journal: Physical Review C
+volume: 80
+number: 4
+year: 2009
+pages: 045501
+doi: 10.1103/PhysRevC.80.045501
+accessed: 2026-12-28
+open: true
+note: "Only the abstract was read. The text is also at arXiv, 0910.4338. Ruthenium-97 at room temperature and at 19 K, with ruthenium-103 and rhodium-105 beside it."
+uses:
+  P10/03: "That cold does not change a half-life."

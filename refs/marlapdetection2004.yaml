@@ -1,0 +1,14 @@
+key: marlapdetection2004
+type: report
+authors: ["U.S. Environmental Protection Agency", "U.S. Department of Defense", "U.S. Department of Energy", "U.S. Department of Homeland Security", "U.S. Nuclear Regulatory Commission", "U.S. Food and Drug Administration", "U.S. Geological Survey", "National Institute of Standards and Technology"]
+last_names: [U.S. Environmental Protection Agency]
+title: "Multi-Agency Radiological Laboratory Analytical Protocols Manual, Chapter 20: Detection and Quantification Capabilities"
+publisher: U.S. Environmental Protection Agency
+number: EPA 402-B-04-001C
+year: 2004
+url: https://www.epa.gov/sites/default/files/2015-05/documents/402-b-04-001c-20_final.pdf
+accessed: 2026-12-28
+open: true
+note: Read for the critical value and the minimum detectable value of a net count.
+uses:
+  P10/04: "The same two formulas for the two lines."

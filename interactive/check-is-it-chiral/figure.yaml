@@ -3,25 +3,25 @@
 uses: space
 inputs:
   - key: centre
-    label: {en: "Atom in the centre (1 nitrogen, 2 phosphorus)", vi: "Nguyên tử ở tâm (1 nitơ, 2 photpho)"}
+    label: {en: "Atom in the centre (1 nitrogen, 2 phosphorus)", vi: "Nguyên tử ở giữa (1 nitơ, 2 phosphorus)"}
     min: 1
     max: 2
     step: 1
     start: 1
   - key: way
-    label: {en: "Way of the central atom, percent", vi: "Vị trí của nguyên tử tâm, phần trăm"}
+    label: {en: "Way of the central atom, percent", vi: "Nguyên tử ở giữa đã đi bao xa, phần trăm"}
     min: -100
     max: 100
     step: 5
     start: 100
   - key: turn
-    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
     min: -180
     max: 180
     step: 5
     start: 26
   - key: tilt
-    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
     min: -90
     max: 90
     step: 5
@@ -33,13 +33,13 @@ readout:
 say:
   one:
     en: "Seen from the central atom, a, b and c go against the clock."
-    vi: "Nhìn từ nguyên tử tâm, a, b và c đi ngược chiều kim đồng hồ."
+    vi: "Nhìn từ nguyên tử ở giữa, a, b và c xếp ngược chiều kim đồng hồ."
   flat:
     en: "All atoms lie in one plane. This is the top of the hill. Compare its height for the two centres."
-    vi: "Mọi nguyên tử nằm trong một mặt phẳng. Đây là đỉnh đồi. Hãy so sánh độ cao của nó cho hai nguyên tử tâm."
+    vi: "Mọi nguyên tử nằm trong một mặt phẳng. Đây là đỉnh đồi. Hãy so sánh độ cao của đỉnh này khi ở giữa là nitơ và khi ở giữa là phosphorus."
   two:
     en: "Seen from the central atom, a, b and c go with the clock. This is the mirror image."
-    vi: "Nhìn từ nguyên tử tâm, a, b và c đi theo chiều kim đồng hồ. Đây là ảnh gương."
+    vi: "Nhìn từ nguyên tử ở giữa, a, b và c xếp theo chiều kim đồng hồ. Đây là ảnh trong gương."
 checks:
   - in: {centre: 1, way: 100, turn: 26, tilt: 16}
     out: {hill: 0, say: one}

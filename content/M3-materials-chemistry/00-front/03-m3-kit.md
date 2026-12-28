@@ -30,7 +30,7 @@ Read them aloud once, together with the person who sits at the table with you. T
 6. **Small parts are counted** before and after: coins, squares of paper, cards. The round pieces from the punch go into the bin at once.
 7. **The hand lens** never points at the Sun or at a lamp, and it never lies in sunlight. It can burn an eye, and it can set paper on fire. An adult covers it and puts it away after the look.
 8. **The phone** is your own, whole and dry. Nobody opens it, and nothing goes into its openings. Nothing of metal and nothing with a point touches the glass. A phone that is cracked, hot or swollen is not used for a lab. If a phone smokes, go away from it, close the door and call the emergency number.
-9. **Oil is cooking oil, cold, and never linseed oil.** Oily paper goes wet into a closed bag, and the bag goes into the bin on the same day. Rags with some oils can heat themselves until they burn [@npsrags2016].
+9. **Oil is cooking oil, cold, and never linseed oil.** Oily paper goes wet into a closed bag, and the bag goes into the bin on the same day, away from anything hot. Rags with some oils can heat themselves until they burn [@npsrags2016].
 10. **The floor stays dry.** Water, oil and salt on the floor are wiped up at once. At the end all is put away, and everybody washes their hands with soap.
 
 **The numbers on the wall.** Find the number of the poison centre of your country before the first lab, and write it here: ______. Write the emergency number beside it: ______.

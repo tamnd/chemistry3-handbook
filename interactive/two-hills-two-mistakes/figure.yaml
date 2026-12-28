@@ -1,0 +1,54 @@
+# P10, Chapter 4. Net counts for a background of 200 counts in the time of the sample and again in the time of the empty counter. Spread sqrt(400) without a source, sqrt(x + 400) with x clicks from a source.
+# The still picture is figs/P10/p10-04-limits.py. The checks were computed in Python with erfc; the script of the figure adds up the area.
+inputs:
+  - key: line
+    label: {en: "The line, net clicks", vi: "Vạch quyết định, số đếm sau khi trừ phông"}
+    min: -20
+    max: 100
+    step: 1
+    start: 20
+  - key: source
+    label: {en: "Clicks from the source, on the average", vi: "Số đếm trung bình do nguồn"}
+    min: 0
+    max: 150
+    step: 1
+    start: 40
+readout:
+  - key: alarm
+    label: {en: "False alarms, percent of samples without a source", vi: "Báo động nhầm, phần trăm các mẫu không có nguồn"}
+    digits: 1
+  - key: miss
+    label: {en: "Misses, percent of samples with this source", vi: "Bỏ sót, phần trăm các mẫu có nguồn này"}
+    digits: 1
+say:
+  neither:
+    en: "Both mistakes are above 5 percent. Pushing the line only trades one for the other. Move the hills apart."
+    vi: "Cả hai loại sai đều trên 5 phần trăm. Đẩy vạch chỉ đổi loại sai này lấy loại sai kia. Hãy tách hai ngọn đồi ra."
+  alarms:
+    en: "Few sources are missed, but too many samples without a source raise the alarm. Push the line to the right."
+    vi: "Ít nguồn bị bỏ sót, nhưng quá nhiều mẫu không có nguồn gây báo động. Hãy đẩy vạch sang phải."
+  misses:
+    en: "Few false alarms, but too many sources stay below the line. Push the line to the left, or take a stronger source."
+    vi: "Ít báo động nhầm, nhưng quá nhiều nguồn nằm dưới vạch. Hãy đẩy vạch sang trái, hoặc chọn nguồn mạnh hơn."
+  both:
+    en: "Both mistakes are at most 5 percent. How weak can the source get before this ends?"
+    vi: "Cả hai loại sai đều không quá 5 phần trăm. Nguồn có thể yếu đến mức nào thì điều này còn đúng?"
+checks:
+  - in: {line: 33, source: 69}
+    out: {alarm: 4.947146803, miss: 4.822375902, say: both}
+  - in: {line: 0, source: 69}
+    out: {alarm: 50.000000000, miss: 0.072096399, say: alarms}
+  - in: {line: 33, source: 20}
+    out: {alarm: 4.947146803, miss: 73.706890566, say: misses}
+  - in: {line: 60, source: 69}
+    out: {alarm: 0.134989803, miss: 33.885817455, say: misses}
+  - in: {line: 20, source: 120}
+    out: {alarm: 15.865525393, miss: 0.000579157, say: alarms}
+  - in: {line: 33, source: 0}
+    out: {alarm: 4.947146803, miss: 95.052853197, say: misses}
+  - in: {line: 15, source: 25}
+    out: {alarm: 22.662735238, miss: 31.381290251, say: neither}
+  - in: {line: -20, source: 150}
+    out: {alarm: 84.134474607, miss: 0.000000000, say: alarms}
+  - in: {line: 100, source: 150}
+    out: {alarm: 0.000028665, miss: 1.650312883, say: both}
