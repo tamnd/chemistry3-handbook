@@ -33,8 +33,8 @@ say:
 # From the Python helper figs/M2/_m2_06.py, which counts more waves.
 checks:
   - in: {shift: 0}
-    out: {push: 19.3, clouds: -7.4, pull: -32.1, all: -20.3, say: holds}
+    out: {push: 19.310572130, clouds: -7.446980397, pull: -32.145454543, all: -20.281862810, say: holds}
   - in: {shift: 0.5}
-    out: {push: 15.9, clouds: -8.8, pull: 0.0, all: 7.1, say: edge}
+    out: {push: 15.903074805, clouds: -8.826315402, pull: 0.000000000, all: 7.076759403, say: edge}
   - in: {shift: 1}
-    out: {push: 27.7, clouds: -12.4, pull: 32.1, all: 47.5, say: apart}
+    out: {push: 27.689758549, clouds: -12.376052600, pull: 32.145454543, all: 47.459160492, say: apart}

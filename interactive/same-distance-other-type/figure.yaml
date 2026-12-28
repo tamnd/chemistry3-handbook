@@ -32,11 +32,11 @@ say:
   six:
     en: "Six neighbours win. The larger constant does not pay for the longer way."
     vi: "Sáu láng giềng thắng. Hằng số lớn hơn không bù được đường dài hơn."
-# Divided by hand on a calculator program that is not this figure.
+# Computed in Python with the constants of figs/M2/_m2_06.py.
 checks:
   - in: {r: 282, longer: 0}
-    out: {salt: -861.0, caesium: -868.4, gain: 7.4, say: eight}
+    out: {salt: -860.983151064, caesium: -868.427505142, gain: 7.444354078, say: eight}
   - in: {r: 282, longer: 0.9}
-    out: {salt: -861.0, caesium: -860.7, gain: -0.3, say: even}
+    out: {salt: -860.983151064, caesium: -860.681372787, gain: -0.301778277, say: even}
   - in: {r: 282, longer: 4}
-    out: {salt: -861.0, caesium: -835.0, gain: -26.0, say: six}
+    out: {salt: -860.983151064, caesium: -835.026447252, gain: -25.956703812, say: six}

@@ -23,11 +23,11 @@ say:
   far:
     en: "From here the layer is almost not there. Each more step takes away about 99 parts of 100."
     vi: "Từ đây trở ra lớp ion gần như không còn tác dụng. Mỗi bước nữa lấy đi khoảng 99 phần trong 100."
-# From a second program, with the sum over the distances in blocks without charge.
+# From the Python helper figs/M2/_m2_06.py. A second program, with the sum over the distances in blocks without charge, gave the same numbers to three digits.
 checks:
   - in: {h: 0.5}
-    out: {kj: 321.488, part: 32.627, say: near}
+    out: {kj: 321.487565141, part: 32.626585587, say: near}
   - in: {h: 1}
-    out: {kj: 32.903, part: 6.678, say: step}
+    out: {kj: 32.903202997, part: 6.678449091, say: step}
   - in: {h: 2}
-    out: {kj: 0.386, part: 0.157, say: far}
+    out: {kj: 0.385571618, part: 0.156520958, say: far}
