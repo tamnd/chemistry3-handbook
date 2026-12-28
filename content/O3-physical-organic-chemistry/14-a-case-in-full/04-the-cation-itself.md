@@ -66,10 +66,10 @@ Put one atom of heavy hydrogen on C1 or C2. If the two forms exist, it matters n
 
 ::: example ex:nor-splitting (How far apart should the lines go?)
 *The model.* Let the two places of model A lie $D = 250$ ppm apart, and let the heavy atom make a difference of 0.25 kJ/mol between the two forms. At 123 K the ratio of the forms is
-$$ K = \mathrm{e}^{250/(8.314 \times 123)} = 1.28. $$
+$$ K = \mathrm{e}^{250/(\qty{8.314}{} \times 123)} = \qty{1.28}{}. $$
 
 *The gap.* One carbon atom carries the plus sign in a part $K/(1+K)$ of the time, and the other one in a part $1/(1+K)$. Their lines lie apart by
-$$ \delta = D\,\frac{K-1}{K+1} = 250 \times 0.122 = 30 \text{ ppm}. $$
+$$ \delta = D\,\frac{K-1}{K+1} = 250 \times \qty{0.122}{} = 30 \text{ ppm}. $$
 
 *How safe is it?* With 0.10 kJ/mol it is 12 ppm, and with 0.50 it is 60. So a fast pair gives a gap between about 10 and 100 ppm.
 
@@ -106,7 +106,7 @@ In 1982 Costantino Yannoni, Volker Macho and Philip Myhre took the frozen sample
 *The rate.* $k_\mathrm{c} = 2.22 \times 2500 = \qty{5550}{1/s}$.
 
 *The pass.* With @eq:nor-limit at 5 K:
-$$ \Delta G^\ddagger_\mathrm{max} = 0.0416 \times \ln (1.04 \times 10^{11} / 5550) = 0.0416 \times 16.7 = \qty{0.70}{kJ/mol}. $$
+$$ \Delta G^\ddagger_\mathrm{max} = \qty{0.0416}{} \times \ln (\qty{1.04}{} \times 10^{11} / 5550) = \qty{0.0416}{} \times \qty{16.7}{} = \qty{0.70}{kJ/mol}. $$
 
 *What is left of model A?* A pass of at most 0.70 kJ/mol. At −159 °C it could still have been 19 kJ/mol. A soft bend of a molecule holds about 1.2 kJ/mol already in its lowest state. So a pass this low cannot keep the ion in one of the two valleys. There is no "left form" and no "right form" any more.
 :::
