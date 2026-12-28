@@ -84,7 +84,7 @@ Bốn loại lời khẳng định mà chỉ thị đưa vào danh sách các c�
 
 Đó là các dòng 4a, 2a, 4b và 4c của danh sách, theo lời của chúng tôi [@eudirective825].
 
-- *Một từ chung chung không có chứng minh.* Chỉ thị nêu "thân thiện với môi trường", "xanh" và "phân huỷ sinh học được" làm ví dụ. Một từ như thế nằm trong danh sách khi hãng không chỉ ra được một thành tích xuất sắc đã được công nhận, chẳng hạn bằng một nhãn sinh thái chính thức.
+- *Một từ chung chung không có chứng minh.* Chỉ thị nêu "thân thiện sinh thái", "xanh" và "phân huỷ sinh học được" làm ví dụ. Một từ như thế nằm trong danh sách khi hãng không chỉ ra được một thành tích xuất sắc đã được công nhận, chẳng hạn bằng một nhãn sinh thái chính thức.
 - *Một con dấu tự trao cho mình.* Nằm trong danh sách là một nhãn về tính bền vững không dựa trên một hệ thống chứng nhận nào, cũng không do cơ quan công nào đặt ra.
 - *Một phần đưa ra như là toàn thể.* Nằm trong danh sách là một lời khẳng định về cả sản phẩm khi nó chỉ đúng cho một phần. Ví dụ của chỉ thị là "làm từ vật liệu tái chế", khi chỉ có bao bì là như thế.
 - *Trung hoà nhờ trả tiền.* Nằm trong danh sách là lời khẳng định rằng một *sản phẩm* có tác động trung hoà, giảm bớt hoặc tích cực với khí hậu, khi nó dựa vào việc bù trừ phát thải. Phần lí do ở đầu chỉ thị nói thêm rằng hãng vẫn được kể về các khoản mình trả cho những dự án như thế, nếu lời kể không gây hiểu sai.
@@ -99,7 +99,7 @@ Chỉ thị cũng cho thấy làm tốt hơn thì thế nào. "Bao bì thân thi
 Một quy định về các lời khẳng định phán xét câu nói chứ không phán xét vật. Khi một lời khẳng định bị cấm, ta không biết rằng sản phẩm xấu. Khi nó được phép, ta không biết rằng sản phẩm tốt.
 :::
 
-Người ta có trả thêm tiền cho những lời hay hơn không? Trong một thí nghiệm, 465 người quản lí mua hàng của các hãng nhận những lời chào hàng về máy tính xách tay, găng tay và giấy [@khan2025]. Một nửa trong số họ thấy những lời mơ hồ, nửa kia thấy các giấy chứng nhận. Nhóm thứ nhất sẵn lòng trả thêm ngang với nhóm thứ hai. Không hiệu nào lớn hơn mức mà sự ngẫu nhiên có thể tạo ra. Mua hàng là nghề của những người này. Vậy bị một lời mềm mỏng bắt được thì không có gì phải xấu hổ, và ngồi mong thị trường tự gỡ chuyện này thì vô ích.
+Người ta có trả thêm tiền cho những lời hay hơn không? Trong một thí nghiệm, 465 người quản lí mua hàng của các hãng nhận những lời chào hàng về máy tính xách tay, găng tay và giấy [@khan2025]. Một nửa trong số họ thấy những lời mơ hồ, nửa kia thấy các giấy chứng nhận. Nhóm thứ nhất sẵn lòng trả thêm ngang với nhóm thứ hai. Không khác biệt nào lớn hơn mức mà sự ngẫu nhiên có thể tạo ra. Mua hàng là nghề của những người này. Vậy xiêu lòng vì một lời êm tai thì không có gì phải xấu hổ, và ngồi mong thị trường tự gỡ chuyện này thì vô ích.
 
 ::: figure fig:gwr-check-label {fig=t3-12-check-mark-the-label width=1}
 Cho câu 1. Sáu cái nhãn, đều do chúng tôi đặt ra.

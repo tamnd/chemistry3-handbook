@@ -10,7 +10,7 @@ Bốn câu mà người ta hay nghe, hai câu về lời nói và hai câu về 
 
 ## Những chữ nghe như nhiều hơn {#sec:gwr-wrong-words}
 
-::: misconception mis:gwr-free-of (Không có nghĩa là tốt hơn)
+::: misconception mis:gwr-free-of ("Không có chất ấy" nghĩa là tốt hơn)
 Cái chai mới không có chất xấu. Vậy cái chai mới tốt hơn.
 
 Có thể lắm. Nhưng cái nhãn gọi tên cái *không* có mặt, còn công việc của chất ấy thì vẫn có một thứ gì đó làm. Nếu thứ ấy là một người anh em họ thì cái lỗi có thể đã đi theo (@sec:gwr-one-bridge). Và nếu chất ấy chưa bao giờ có trong loại sản phẩm này thì mấy chữ kia chỉ cho bạn biết rằng trên nhãn còn chỗ trống.
@@ -23,7 +23,7 @@ Hai gói hàng có chữ "không có". Ở gói này, một người anh em họ
 :::
 
 ::: misconception mis:gwr-allowed (Cái gì được phép thì vô hại)
-Nếu nó gây hại thì đã có người cấm rồi. Nó đứng trong cửa hàng, vậy nó vô hại.
+Nếu nó gây hại thì đã có người cấm rồi. Nó được bày trong cửa hàng, vậy nó vô hại.
 
 Một quy định chặn những gì đã có người tìm ra và đưa vào quy định. Trong bức hình hai mươi chất, danh sách để bốn chất có hại đi qua, vì không ai biết chúng (@sec:gwr-two-sieves). Điều ngược lại cũng sai. Một thứ chưa được thử thì không vì thế mà có hại.
 
