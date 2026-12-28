@@ -1,0 +1,50 @@
+# P10, chapter 10. Molybdenum-99 (65.924 h) starts with the activity 1. At each wash all the technetium-99m (6.0072 h) goes out, a simplification. The share of the
+# decays that lead to it is 0.876. Half-lives and share as in data/P10/making-nuclei. For the checks the sum of the washes is a geometric series, with 40 digits.
+# From the chapter: a wash each 24 hours gives 0.69, 0.53, 0.42, 0.32 and 0.25, together 2.21.
+inputs:
+  - key: gap
+    label: {en: "Hours from one wash to the next", vi: "Số giờ từ lần rửa này đến lần rửa sau"}
+    min: 4
+    max: 48
+    step: 2
+    start: 24
+readout:
+  - key: first
+    label: {en: "The first wash gives", vi: "Lần rửa đầu cho"}
+    digits: 2
+  - key: washes
+    label: {en: "Washes in five days", vi: "Số lần rửa trong năm ngày"}
+  - key: sum
+    label: {en: "All washes together", vi: "Tổng các lần rửa"}
+    digits: 2
+say:
+  often:
+    en: "Many small washes. Together they give more, and each one gives less."
+    vi: "Nhiều lần rửa nhỏ. Cộng lại thì được nhiều hơn, còn mỗi lần được ít hơn."
+  day:
+    en: "About one day apart, the daughter is close to its top at each wash."
+    vi: "Cách nhau chừng một ngày, mỗi lần rửa hạt nhân con ở gần đỉnh."
+  rare:
+    en: "The top is past, and the daughter falls with its mother. The wait brings nothing more."
+    vi: "Đỉnh đã qua, hạt nhân con giảm theo mẹ. Chờ thêm không được gì nữa."
+checks:
+  - in: {gap: 4}
+    out: {first: 0.316622212472, washes: 30, sum: 5.510848199411, say: often}
+  - in: {gap: 6}
+    out: {first: 0.422587153105, washes: 20, sum: 4.954826033184, say: often}
+  - in: {gap: 12}
+    out: {first: 0.608220505545, washes: 10, sum: 3.678121926865, say: often}
+  - in: {gap: 16}
+    out: {first: 0.662458001150, washes: 7, sum: 2.960543779948, say: often}
+  - in: {gap: 18}
+    out: {first: 0.676858021649, washes: 6, sum: 2.664431384867, say: day}
+  - in: {gap: 24}
+    out: {first: 0.688431965225, washes: 5, sum: 2.212739903039, say: day}
+  - in: {gap: 30}
+    out: {first: 0.672842709322, washes: 4, sum: 1.782890022759, say: day}
+  - in: {gap: 32}
+    out: {first: 0.664444949425, washes: 3, sum: 1.478066499955, say: rare}
+  - in: {gap: 40}
+    out: {first: 0.623376557213, washes: 3, sum: 1.301539031463, say: rare}
+  - in: {gap: 48}
+    out: {first: 0.578066253515, washes: 2, sum: 0.927041255138, say: rare}

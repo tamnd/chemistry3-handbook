@@ -3035,7 +3035,7 @@
     vi: phản ứng hạt nhân
   forms:
     en: [nuclear reactions]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/01-the-first-new-nuclei
   prerequisites: [nuclide, nuclear-binding-energy]
 - id: nuclear-cross-section
   term:
@@ -3043,7 +3043,7 @@
     vi: tiết diện hạt nhân
   forms:
     en: [nuclear cross-sections]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/02-hits-are-rare
   prerequisites: [nuclear-reaction]
 - id: nuclear-isomer
   term:
@@ -3051,7 +3051,7 @@
     vi: đồng phân hạt nhân
   forms:
     en: [nuclear isomers]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/04-a-cow-for-technetium
   prerequisites: [nuclide]
 - id: radionuclide-generator
   term:
@@ -3059,7 +3059,7 @@
     vi: máy phát nuclit phóng xạ
   forms:
     en: [radionuclide generators]
-  home: P10/10-making-nuclei
+  home: P10/10-making-nuclei/04-a-cow-for-technetium
   prerequisites: [decay-chain, nuclear-isomer]
 - id: nuclear-fission
   term:
