@@ -1,0 +1,27 @@
+"""T6, Chapter 1, section 5. The curve of a reaction that makes its own helper has a valley."""
+
+from _t6 import REAL, TANK, TUBE, block, curve, mark, page, plot, says, under, words
+from _t6_01 import BEST, FULL, OWN, figure, same, tank_need, tube_need
+
+H = 3.1
+
+
+@figure("t6-01-valley-in-the-curve", size=(FULL, H), kind="graph",
+        alt="The curve of c zero over r for a reaction that makes its own helper. It falls steeply from above, has its lowest value of 4.0 at 50 percent, and rises again. For half conversion the blue rectangle of the tank has the area 2.0 and the orange area of the tube, which goes high up at the left, has 4.6.")
+def way(c):
+    page(c, FULL, H)
+    top = 14
+    at = plot(c, (1.6, 1.4, 9.6, 6.7), (0, 1), (0, top), (0, 0.2, 0.4, 0.6, 0.8, 1), (0, 4, 8, 12), "conversion", r"$c_0/r$, in units of $1/(kC)$")
+    start = 0.0688
+    assert abs(OWN(start) - top) < 0.05
+    under(c, at, lambda x: min(OWN(x), top), 0, 0.5, TUBE, share=0.6, n=300)
+    block(c, at, 0, 0.5, OWN(0.5), TANK, share=0.6, width=1.8)
+    curve(c, at, OWN, start, 0.922, colour=REAL, width=2.2, n=300)
+    mark(c, *at(BEST, OWN(BEST)), "ink")
+    same(tank_need(OWN, 0.5), 1.98, 2)
+    same(tube_need(OWN, 0.5), 4.62, 2)
+    words(c, *at(0.25, 1.9), ["tank to half:", "2.0"], colour=TANK)
+    words(c, 10.0, 5.4, ["tube to half:", "the block and all", "that stands on it, 4.6"], pos="right", colour=TUBE)
+    c.segment((9.9, 5.1), at(0.16, 7.3), color=TUBE, width=0.8)
+    words(c, *at(BEST + 0.02, 3.1), "the fastest mixture", pos="right")
+    says(c, 13.3, 7.4, "computed, invented reaction")
