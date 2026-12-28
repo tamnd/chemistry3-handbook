@@ -1,0 +1,43 @@
+# T6, chapter 10. A square channel with a smooth stream, whose walls take each molecule that reaches them. D = 1.0e-4 m2/s, Sh = 2.98 all the
+# way, so 1 - exp(-4 Sh D z / (u w^2)) is gone after the length z. The film at the start of the channel is thinner; this is left out.
+# The two lines above the graph are the walls; the width is drawn larger than the length. The still picture is figs/T6/t6-10-channel-width.
+inputs:
+  - key: w
+    label: {en: "Width of the channel, mm", vi: "Bề rộng kênh, mm"}
+    min: 0.6
+    max: 2.4
+    step: 0.1
+    start: 1.2
+  - key: u
+    label: {en: "Speed of the gas, m/s", vi: "Tốc độ khí, m/s"}
+    min: 2
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: mm
+    label: {en: "Length for 95 percent, mm", vi: "Chiều dài để hết 95 phần trăm, mm"}
+    digits: 0
+  - key: ten
+    label: {en: "Gone after 100 mm, percent", vi: "Đã hết sau 100 mm, phần trăm"}
+    digits: 1
+  - key: channels
+    label: {en: "Channels in a square centimetre, without walls", vi: "Số kênh trên một xăng-ti-mét vuông, chưa kể thành"}
+    digits: 0
+say:
+  short:
+    en: "Thin channels. No molecule is far from a wall, and a short block is enough."
+    vi: "Kênh hẹp. Không phân tử nào ở xa thành, nên một khối ngắn là đủ."
+  middle:
+    en: "Half the width would need a quarter of this length."
+    vi: "Nếu bề rộng còn một nửa thì chỉ cần một phần tư chiều dài này."
+  long:
+    en: "Wide channels or a fast gas. Many molecules pass without meeting a wall."
+    vi: "Kênh rộng hoặc khí nhanh. Nhiều phân tử đi qua mà không gặp thành."
+checks:
+  - in: {w: 1.2, u: 10}
+    out: {mm: 36.19005431139048, ten: 99.97458987574834, channels: 69.44444444444444, say: middle}
+  - in: {w: 0.6, u: 10}
+    out: {mm: 9.04751357784762, ten: 99.99999999999957, channels: 277.77777777777777, say: short}
+  - in: {w: 2.4, u: 20}
+    out: {mm: 289.52043449112386, ten: 64.46749313743567, channels: 17.36111111111111, say: long}
