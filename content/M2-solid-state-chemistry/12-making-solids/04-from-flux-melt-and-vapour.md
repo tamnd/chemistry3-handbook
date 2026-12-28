@@ -34,7 +34,7 @@ Slices of silicon in one scale, with the year in which each size came into use. 
 *A rod of silicon*, 300 mm wide and 2 m long, has the volume $\pi \times 0.15^2 \times 2 = \qty{0.141}{m^3}$. With 2330 kg/m³ [@robie1995] it weighs 329 kg.
 
 *A crystal of a protein* that serves for an X-ray picture may be a cube of 0.3 mm. We chose this size and a density of 1.2 g/cm³. Then it weighs
-$$ 0.03^3 \times 1.2 = \qty{3.2e-5}{g} = \qty{0.03}{mg} . $$
+$$ \qty{0.03}{}^3 \times \qty{1.2}{} = \qty{3.2e-5}{g} = \qty{0.03}{mg} . $$
 
 *Look back.* Ten thousand million times lighter. Why? Silicon melts and does not fall apart, so it can be pulled from its own liquid, and strong bonds hold each new atom. A protein does not bear being melted. It must come out of water, slowly. Each molecule is huge, it has to arrive in just the right position, and only a few weak contacts hold it.
 :::

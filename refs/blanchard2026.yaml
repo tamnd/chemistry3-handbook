@@ -1,0 +1,14 @@
+key: blanchard2026
+type: article
+authors: ["Ingrid Blanchard", "Julien Siebert", "Lucas Calvo", "Sergey S. Lobanov", "Coline Pinchon", "Edith Kubik", "Max Wilke", "Anja Schreiber", "Valentina Bonino", "François Guyot", "Sylvain Petitgirard", "Paraskevas Parisiades", "Nicolas Guignot"]
+title: "Core formation resolves Earth's siderophile excess without a late veneer"
+journal: "Science Advances"
+volume: "12"
+number: "39"
+year: 2026
+pages: "eaef0411"
+doi: "10.1126/sciadv.aef0411"
+open: true
+note: "Read in Europe PMC, PMC13614371, licence CC BY 4.0. Metal and stone between two diamonds at 40 to 81 GPa with rhenium, osmium, iridium, palladium and gold. For gold the model gives 11.00 ppb, and 1.7 +- 0.5 ppb are found."
+uses:
+  E4/02: "The gold in the rocks of the Earth, how gold parts between metal and stone, and the view that no late stones are needed."

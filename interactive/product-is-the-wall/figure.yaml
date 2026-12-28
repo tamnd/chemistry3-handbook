@@ -1,17 +1,17 @@
 # M2, chapter 12. A model: the thickness is the root of 2 D t with D = 1e-15 m2/s. The still picture is figs/M2/m2-12-product-is-the-wall.py.
 inputs:
   - key: h
-    label: {en: "Time in hours", vi: "Thời gian, giờ"}
+    label: {en: "Time in hours", vi: "Thời gian (giờ)"}
     min: 1
     max: 100
     step: 1
     start: 14
 readout:
   - key: thick
-    label: {en: "Thickness in µm", vi: "Bề dày, µm"}
+    label: {en: "Thickness in µm", vi: "Bề dày (µm)"}
     digits: 1
   - key: speed
-    label: {en: "It grows by so many µm in an hour", vi: "Mỗi giờ dày thêm, µm"}
+    label: {en: "It grows by so many µm in an hour", vi: "Mỗi giờ dày thêm (µm)"}
     digits: 2
   - key: more
     label: {en: "Hours more until it is twice as thick", vi: "Số giờ nữa để dày gấp đôi"}
@@ -19,13 +19,13 @@ readout:
 say:
   thin:
     en: "The layer is thin, and the ions are through in a short time. It grows fast."
-    vi: "Lớp còn mỏng, các ion đi qua trong thời gian ngắn. Nó dày lên nhanh."
+    vi: "Lớp còn mỏng, các ion đi qua trong thời gian ngắn. Lớp dày lên nhanh."
   mid:
     en: "The layer is in its own way. Each new micrometre takes longer than the last one."
-    vi: "Lớp này tự cản đường mình. Mỗi micromet mới mất nhiều thời gian hơn micromet trước."
+    vi: "Lớp này tự chắn lối của mình. Mỗi micrômét mới cần nhiều thời gian hơn micrômét trước."
   thick:
     en: "The wall is thick now. To make it twice as thick you would wait three times as long as you have waited so far."
-    vi: "Bức tường nay đã dày. Muốn nó dày gấp đôi, bạn phải chờ thêm gấp ba lần thời gian đã chờ."
+    vi: "Bức tường nay đã dày. Muốn nó dày gấp đôi, bạn phải đợi thêm gấp ba lần thời gian đã qua."
 # Computed with a second program, by the root of 2 D t.
 checks:
   - in: {h: 1}

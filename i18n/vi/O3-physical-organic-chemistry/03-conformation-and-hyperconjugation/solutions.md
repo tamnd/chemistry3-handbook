@@ -75,7 +75,7 @@ reviewed_by: ""
 ::: solution exr:eth-propane
 1. 12,5 với ethane và 13,8 kJ/mol với propane.
 2. $4{,}0 \times 10^{10}$ và $2{,}4 \times 10^{10}$ trong một giây. Tỉ số là $\mathrm{e}^{1{,}3/2{,}48} = 1{,}7$.
-3. $4{,}3 \times 10^{10}$ và $1{,}2 \times 10^{10}$, hơn kém nhau 3,5 lần. Độ tản mát của các báo cáo làm tốc độ lệch nhiều hơn cả bước từ ethane sang propane. Vì thế chương này hỏi ai đã đo cái gì.
+3. $4{,}3 \times 10^{10}$ và $1{,}2 \times 10^{10}$, hơn kém nhau 3,5 lần. Độ phân tán của các báo cáo làm tốc độ lệch nhiều hơn cả bước từ ethane sang propane. Vì thế chương này hỏi ai đã đo cái gì.
 4. Ngọn đồi cao thêm một phần mười, và propane vẫn xoay hơn mười tỉ lần trong một giây. "Khó hơn một chút" mới là chữ đúng. Hai trong ba cặp che nhau trên đỉnh thì giống nhau ở cả hai phân tử.
 :::
 

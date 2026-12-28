@@ -1,0 +1,47 @@
+# E4, chapter 2. 17 oxides stand on a ladder, each with its Gibbs energy of formation for 1 mol of oxygen atoms at 25 °C. The reader sets one of them beside metallic iron.
+# change = energy of iron oxide - energy of the other oxide. A negative change means that iron takes the oxygen.
+# The numbers are those of data/E4/oxides-and-sulfides (Robie and Hemingway 1995). The still picture is figs/E4/e4-02-ladder.py (who gives up oxygen).
+inputs:
+  - key: metal
+    label: {en: "Metal, from the bottom of the ladder", vi: "Kim loại, tính từ chân thang"}
+    min: 0
+    max: 16
+    step: 1
+    start: 1
+readout:
+  - key: energy
+    label: {en: "Oxide, for 1 mol of oxygen atoms", vi: "Oxide, tính cho 1 mol nguyên tử oxygen"}
+    unit: "kJ"
+    digits: 0
+  - key: change
+    label: {en: "If iron took the oxygen", vi: "Nếu sắt lấy oxygen"}
+    unit: "kJ"
+    digits: 0
+say:
+  keeps:
+    en: "This metal holds oxygen harder than iron. Nothing happens, and it stays in the stone."
+    vi: "Kim loại này giữ oxygen chặt hơn sắt. Không có gì xảy ra, và nó ở lại trong đá."
+  iron:
+    en: "This is iron beside itself. Nobody gains."
+    vi: "Đây là sắt nằm cạnh chính nó. Không bên nào có lợi."
+  gives:
+    en: "Iron takes the oxygen, and this metal becomes free. It can go into the core."
+    vi: "Sắt lấy oxygen, và kim loại này được tự do. Nó có thể đi vào lõi."
+# By hand: nickel oxide has -211.1 kJ and iron oxide -244.9 kJ, so iron gains 33.8 kJ when it takes the oxygen of nickel.
+checks:
+  - in: {metal: 0}
+    out: {energy: -603.1, change: 358.2, say: keeps}
+  - in: {metal: 2}
+    out: {energy: -527.433333333, change: 282.533333333, say: keeps}
+  - in: {metal: 8}
+    out: {energy: -351.033333333, change: 106.133333333, say: keeps}
+  - in: {metal: 10}
+    out: {energy: -320.4, change: 75.5, say: keeps}
+  - in: {metal: 11}
+    out: {energy: -244.9, change: 0, say: iron}
+  - in: {metal: 12}
+    out: {energy: -214.1, change: -30.8, say: gives}
+  - in: {metal: 13}
+    out: {energy: -211.1, change: -33.8, say: gives}
+  - in: {metal: 16}
+    out: {energy: -58.5, change: -186.4, say: gives}

@@ -52,7 +52,7 @@ def map_with_stones(c):
     m.text(7.85, 0.47, r"\textbf{hematite}, " + HEM, pos="right")
     m.text(7.85, 0.36, "red stone", pos="right")
     pebble(9.55, -0.50, BLACK, 5)
-    m.text(10.15, -0.50, r"\textbf{magnetite}", pos="right")
+    m.text(10.05, -0.535, r"\textbf{magnetite}", pos="right")
     c.circle(m.at(1.0, 0.14), 0.36, color=GREEN, fill=tint(WATER, 0.8), width=3.0, layer=MARK)
     m.text(1.6, 0.19, r"\textbf{" + ion(2) + "}: clear water,", pos="right")
     m.text(1.6, 0.08, "green minerals", pos="right")

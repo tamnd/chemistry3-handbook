@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.68pt" height="255.67pt" viewBox="0 0 376.68 255.67">
 <!-- figure e4-10-map-with-stones from figs/E4/e4-10-maps.py, function map_with_stones; fig:rbd-map-with-stones -->
-<metadata id="m3-figure">{"name": "e4-10-map-with-stones", "source": "figs/E4/e4-10-maps.py", "function": "map_with_stones", "labels": ["fig:rbd-map-with-stones"], "sha256": "3c495524d84ee491cc83c7fe4853e009f6e104a56c77e1739a21252cf1fef10b", "kind": "phase-map", "alt": "The map of iron with pH from 0 to 12 and the potential from -0.8 to 1.2 volts, and a stone for each field. Lowest field: iron metal, a meteorite. Middle left: iron with charge 2+, dissolved, with a green ring for clear water and green minerals. Top left corner: iron with charge 3+ in acid water. A narrow wedge from pH 6.75 on: magnetite, a black stone. The large field above it: hematite, a red stone. Dashed lines for water."}</metadata>
+<metadata id="m3-figure">{"name": "e4-10-map-with-stones", "source": "figs/E4/e4-10-maps.py", "function": "map_with_stones", "labels": ["fig:rbd-map-with-stones"], "sha256": "f05df02449b872c1775b671c81ca1cfcd22aaa59b704b1215f62c28f930ff634", "kind": "phase-map", "alt": "The map of iron with pH from 0 to 12 and the potential from -0.8 to 1.2 volts, and a stone for each field. Lowest field: iron metal, a meteorite. Middle left: iron with charge 2+, dissolved, with a green ring for clear water and green minerals. Top left corner: iron with charge 3+ in acid water. A narrow wedge from pH 6.75 on: magnetite, a black stone. The large field above it: hematite, a red stone. Dashed lines for water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -403,15 +403,15 @@
 <use xlink:href="#glyph-0-3" x="284.547" y="107.621"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="317.612" y="193.543"/>
-<use xlink:href="#glyph-3-3" x="325.716" y="193.543"/>
-<use xlink:href="#glyph-3-6" x="330.247" y="193.543"/>
-<use xlink:href="#glyph-3-7" x="334.913" y="193.543"/>
-<use xlink:href="#glyph-3-1" x="340.429" y="193.543"/>
-<use xlink:href="#glyph-3-4" x="344.808" y="193.543"/>
-<use xlink:href="#glyph-3-5" x="348.014" y="193.543"/>
-<use xlink:href="#glyph-3-4" x="350.897" y="193.543"/>
-<use xlink:href="#glyph-3-1" x="354.103" y="193.543"/>
+<use xlink:href="#glyph-3-2" x="314.894" y="197.025"/>
+<use xlink:href="#glyph-3-3" x="322.998" y="197.025"/>
+<use xlink:href="#glyph-3-6" x="327.529" y="197.025"/>
+<use xlink:href="#glyph-3-7" x="332.195" y="197.025"/>
+<use xlink:href="#glyph-3-1" x="337.711" y="197.025"/>
+<use xlink:href="#glyph-3-4" x="342.09" y="197.025"/>
+<use xlink:href="#glyph-3-5" x="345.296" y="197.025"/>
+<use xlink:href="#glyph-3-4" x="348.179" y="197.025"/>
+<use xlink:href="#glyph-3-1" x="351.385" y="197.025"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-8" x="83.911" y="124.608"/>

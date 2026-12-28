@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure e4-10-check-oxygen-in-two-stones from figs/E4/e4-10-colours.py, function two_stones; fig:rbd-check-two-stones -->
-<metadata id="m3-figure">{"name": "e4-10-check-oxygen-in-two-stones", "source": "figs/E4/e4-10-colours.py", "function": "two_stones", "labels": ["fig:rbd-check-two-stones"], "sha256": "d9c1ef26c9d01369c8785370f8b132b746f43453b10e974fa04b645443d50f0f", "kind": "drawing", "alt": "Two stones with a label each. Stone A, red: in one kilogram 60 grams of Fe2O3 and 10 grams of FeO. Stone B, green: in one kilogram 10 grams of Fe2O3 and 54 grams of FeO."}</metadata>
+<metadata id="m3-figure">{"name": "e4-10-check-oxygen-in-two-stones", "source": "figs/E4/e4-10-colours.py", "function": "two_stones", "labels": ["fig:rbd-check-two-stones"], "sha256": "e3e943ab5b2920f3b5ab65c1ab614f723ccf0569797378e0f470646e250e4645", "kind": "drawing", "alt": "Two stones with a label each. Stone A, red: in one kilogram 60 grams of Fe2O3 and 10 grams of FeO. Stone B, green: in one kilogram 10 grams of Fe2O3 and 54 grams of FeO."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

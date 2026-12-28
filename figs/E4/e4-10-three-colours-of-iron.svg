@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e4-10-three-colours-of-iron from figs/E4/e4-10-colours.py, function three_colours; fig:rbd-three-colours -->
-<metadata id="m3-figure">{"name": "e4-10-three-colours-of-iron", "source": "figs/E4/e4-10-colours.py", "function": "three_colours", "labels": ["fig:rbd-three-colours"], "sha256": "d9c1ef26c9d01369c8785370f8b132b746f43453b10e974fa04b645443d50f0f", "kind": "drawing", "alt": "Three stones side by side. Green: Fe2+ in silicates such as olivine and chlorite. Red: Fe3+ in hematite. Black: organic carbon and iron sulfide. Under each stands what it tells: no oxygen reached the iron, oxygen reached it, carbon used the oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "e4-10-three-colours-of-iron", "source": "figs/E4/e4-10-colours.py", "function": "three_colours", "labels": ["fig:rbd-three-colours"], "sha256": "e3e943ab5b2920f3b5ab65c1ab614f723ccf0569797378e0f470646e250e4645", "kind": "drawing", "alt": "Three stones side by side. Green: Fe2+ in silicates such as olivine and chlorite. Red: Fe3+ in hematite. Black: organic carbon and iron sulfide. Under each stands what it tells: no oxygen reached the iron, oxygen reached it, carbon used the oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

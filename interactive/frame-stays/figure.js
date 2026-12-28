@@ -21,7 +21,7 @@ chbFigure("frame-stays", (function () {
           y = 240 - 21 - j * gap; out += sheet(X, y, L);
           if (j < 3) for (i = 0; i < 5; i++) out += '<circle cx="' + (X + 30 + 50 * i) + '" cy="' + (y + 10.5 - gap / 2) + '" r="' + r + '" ' + mix("fill", hex, 40) + " " + ink("stroke", hex) + ' stroke-width="1.2"/>';
         }
-        out += word(W / 2, 272, v.step === 1 ? (vi ? "ion kali giữa các lớp" : "potassium ions between the layers") : (vi ? "ion H\u2083O\u207a giữa các lớp" : "H\u2083O\u207a ions between the layers"));
+        out += word(W / 2, 272, v.step === 1 ? (vi ? "ion potassium giữa các lớp" : "potassium ions between the layers") : (vi ? "ion H\u2083O\u207a giữa các lớp" : "H\u2083O\u207a ions between the layers"));
       } else if (v.step === 3) {
         for (j = 0; j < 4; j++) out += sheet(X, 219 - 24 * j, L);
         out += word(W / 2, 272, vi ? "các lớp đã khép lại" : "the layers have closed");
@@ -30,7 +30,7 @@ chbFigure("frame-stays", (function () {
           y = 219 - 24 * j;
           out += j > 2 && j < 6 ? sheet(X, y, 80) + sheet(X + L - 80, y, 80) : sheet(X, y, L);
         }
-        out += word(X + L / 2, 138, vi ? "chỗ trống" : "void") + word(W / 2, 272, vi ? "cả tinh thể, với dáng ngoài như cũ" : "the whole crystal, with its old outline");
+        out += word(X + L / 2, 138, vi ? "khoảng rỗng" : "void") + word(W / 2, 272, vi ? "cả tinh thể, với đường viền cũ" : "the whole crystal, with its old outline");
       }
       return out;
     },
