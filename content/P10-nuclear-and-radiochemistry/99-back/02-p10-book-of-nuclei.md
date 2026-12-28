@@ -61,7 +61,7 @@ The column "in 1 g" is a way to compare, as one compares cities by "people for e
 
 Divide 13 million billion by the half-life in years, and then by the mass number. You get the decays per second in one gram:
 
-$$ \frac{\mathcal{A}}{m} \approx \frac{1.3 \times 10^{16}}{t_{1/2}\ \text{in years} \times M}\ \text{Bq/g} $$ {#eq:p10-rule-for-a-gram}
+$$ \frac{\mathcal{A}}{m} \approx \frac{\qty{1.3}{} \times 10^{16}}{t_{1/2}\ \text{in years} \times M}\ \text{Bq/g} $$ {#eq:p10-rule-for-a-gram}
 
 *Example.* Uranium-238 gives $1.3 \times 10^{16}/(4.47 \times 10^{9} \times 238) = 12{,}000$ Bq/g, and this is the number of the table. The factor is $\ln 2$ times Avogadro's number, divided by the seconds in a year.
 

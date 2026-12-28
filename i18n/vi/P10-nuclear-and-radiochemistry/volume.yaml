@@ -1,0 +1,35 @@
+code: P10
+title: Hoá học hạt nhân và hoá phóng xạ
+description: >-
+  Bình thường thì hoá học để hạt nhân yên. Ở đây thì không, và ba cánh cửa mở ra: một chiếc đồng hồ định tuổi một cuộn sách cổ, một chất đánh dấu tìm ra một khối u, và một nguồn năng lượng lớn gấp một triệu lần ngọn lửa. Không ai nói được khi nào một nguyên tử sẽ phân rã. Vậy mà một gam những nguyên tử giống nhau giữ nhịp tốt đến mức người ta định tuổi xương và núi bằng nó. Bạn học vì sao như thế, và bạn học một số đếm chắc đến đâu, vì con số nào trong tập này cũng bắt đầu từ một số đếm. Rồi bạn đi theo các tia vào vật chất, đổi năng lượng của chúng thành một liều, và xem một liều nói gì và không nói gì. Bạn đọc các tuổi carbon phóng xạ, nhìn một lượng vết của một nguyên tố dính vào thuỷ tinh, đi theo những nguyên tử có dấu qua một chiếc lá, và hỏi làm sao một nhà hoá học làm việc được với từng nguyên tử một. Hai chương nhìn vào sự phân hạch và vào những gì một tai nạn để lại trong đất. Bạn nói về bức xạ bằng những con số, không sợ hãi và cũng không vỗ về. Một câu hỏi trở lại ở mỗi chương: bao nhiêu nguyên tử đã đổi khác, và làm sao chúng ta biết? Không ai chạm vào chất phóng xạ vì tập này. Nó không đưa ra công thức nào để làm một nguồn, và không đưa ra lời khuyên nào về một lần chụp chiếu.
+slug: nuclear-and-radiochemistry
+level: undergraduate
+year: 4
+budget: 683
+prerequisites: [P4, A1]
+math3: []
+phys3: [H1]
+cas: [8, 70]
+units: SI
+lean_lib: P10
+thermo: codata
+status: draft                    # đủ các chương, phần đầu sách và phần cuối sách
+chapters:
+  - 01-the-fogged-plate
+  - 02-which-nuclei-last
+  - 03-a-clock-with-no-winding
+  - 04-how-sure-is-a-count
+  - 05-rays-meet-matter
+  - 06-what-a-dose-means
+  - 07-reading-old-things
+  - 08-chemistry-with-invisible-amounts
+  - 09-follow-the-atom
+  - 10-making-nuclei
+  - 11-splitting
+  - 12-the-edge-of-the-table
+  - 13-seeing-and-healing
+  - 14-after-the-accident
+source: content/P10-nuclear-and-radiochemistry/volume.yaml
+source_hash: 8fdfc855
+translator: agent:vi-2026-12
+reviewed_by: ""
