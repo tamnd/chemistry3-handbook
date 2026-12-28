@@ -1,7 +1,7 @@
 ---
 title: Thuỷ ngân nói sự thật
 source: content/P6-statistical-thermodynamics/04-a-gas-from-its-mass/05-mercury-tells-the-truth.md
-source_hash: b34403b7
+source_hash: 6d6b7c88
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
