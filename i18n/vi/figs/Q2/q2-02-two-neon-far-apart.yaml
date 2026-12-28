@@ -1,0 +1,3 @@
+"Seven bars for the energy that is needed to part two neon atoms, in joules per mole. The bar of HF is almost nothing. LDA has a bar that leaves the picture, with the number 2570. PBE has a long bar. The bar of B3LYP goes to the other side of zero. wB97X-D, MP2 and CCSD(T) have bars from 260 to 450.": "Bảy thanh cho năng lượng cần để tách hai nguyên tử neon, tính bằng jun trên mol. Thanh của HF gần như không có gì. LDA có một thanh vượt ra ngoài hình, với con số 2570. PBE có một thanh dài. Thanh của B3LYP đi sang phía bên kia số không. wB97X-D, MP2 và CCSD(T) có các thanh từ 260 đến 450."
+"energy to part the two atoms, J/mol": "năng lượng để tách hai nguyên tử, J/mol"
+"they do not hold": "chúng không giữ nhau"

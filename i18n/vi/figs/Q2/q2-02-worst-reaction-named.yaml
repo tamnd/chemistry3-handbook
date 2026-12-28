@@ -1,0 +1,3 @@
+"Nine lines, one for each method. Each has the name, a bar for the largest error of the method in kJ/mol, to the left when it is negative, and the equation of the reaction where it happened. The bar of the first line is much longer than the others.": "Chín dòng, mỗi phương pháp một dòng. Mỗi dòng có cái tên, một thanh cho sai số lớn nhất của phương pháp tính bằng kJ/mol, sang trái khi nó âm, và phương trình của phản ứng nơi điều đó xảy ra. Thanh của dòng đầu dài hơn các thanh khác rất nhiều."
+"largest error, kJ/mol": "sai số lớn nhất, kJ/mol"
+"where it happened": "nó xảy ra ở đâu"

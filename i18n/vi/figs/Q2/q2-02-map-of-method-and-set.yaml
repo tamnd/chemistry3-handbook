@@ -1,0 +1,5 @@
+"Two maps with seven columns for sets with 7 to 172 functions and seven rows for methods from HF to CCSD(T). Left stand the errors of the energy of making water from its gases, right the errors of the dipole moment. Large errors have a dark field. The fields become lighter to the right, but not evenly. The row of CCSD(T) has no dipole moments.": "Hai bản đồ có bảy cột cho các bộ từ 7 đến 172 hàm và bảy hàng cho các phương pháp từ HF đến CCSD(T). Bên trái là sai số của năng lượng khi tạo ra nước từ các khí của nó, bên phải là sai số của moment lưỡng cực. Sai số lớn thì ô có màu đậm. Các ô nhạt dần sang bên phải, nhưng không đều. Hàng CCSD(T) không có moment lưỡng cực."
+"energy of making water, kJ/mol": "năng lượng khi tạo ra nước, kJ/mol"
+"dipole moment, 0.01 D": "moment lưỡng cực, 0.01 D"
+"functions": "số hàm"
+"92 aug-cc-pVTZ, 172 aug-cc-pVQZ. A dark field has a large error.": "92 aug-cc-pVTZ, 172 aug-cc-pVQZ. Ô đậm có sai số lớn."

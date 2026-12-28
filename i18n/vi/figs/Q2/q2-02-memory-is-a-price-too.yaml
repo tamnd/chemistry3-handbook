@@ -1,0 +1,8 @@
+"A graph with the number of functions from 10 to 10 000 to the right and the memory upwards, from a kilobyte to a petabyte, both on scales with steps of ten. Four straight lines: the cloud with slope 2, the fitted pushes with slope 3, the double lifts and all pushes with slope 4. Two dashed lines mark 16 gigabytes and 1 terabyte. All pushes pass 16 gigabytes near 360 functions.": "Một đồ thị có số hàm từ 10 đến 10 000 theo chiều sang phải và bộ nhớ theo chiều lên trên, từ một kilobyte đến một petabyte, cả hai trên thang có bước mười lần. Bốn đường thẳng: đám mây có độ dốc 2, các lực đẩy đã khớp có độ dốc 3, các cú nâng đôi và mọi lực đẩy có độ dốc 4. Hai đường đứt nét đánh dấu 16 gigabyte và 1 terabyte. Mọi lực đẩy vượt 16 gigabyte ở gần 360 hàm."
+"memory": "bộ nhớ"
+"number of functions": "số hàm"
+"16 GB, a usual laptop": "16 GB, máy xách tay"
+"the cloud": "đám mây"
+"fitted pushes": "lực đẩy đã khớp"
+"double lifts": "nâng đôi"
+"all pushes": "mọi lực đẩy"

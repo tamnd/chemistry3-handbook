@@ -1,0 +1,7 @@
+"A table of four jobs. 1: PBE, power 3, 5 minutes for the small molecule, 3 times as large. 2: B3LYP, power 4, 5 minutes, 3 times. 3: MP2, power 5, 2 minutes, 4 times. 4: CCSD(T), power 7, 1 minute, 3 times.": "Một bảng bốn việc. 1: PBE, luỹ thừa 3, 5 phút cho phân tử nhỏ, lớn gấp 3. 2: B3LYP, luỹ thừa 4, 5 phút, gấp 3. 3: MP2, luỹ thừa 5, 2 phút, gấp 4. 4: CCSD(T), luỹ thừa 7, 1 phút, gấp 3."
+"3 times as large": "lớn gấp 3 lần"
+"4 times as large": "lớn gấp 4 lần"
+"method": "phương pháp"
+"power": "luỹ thừa"
+"time of the small run": "lần chạy nhỏ mất"
+"the new molecule": "phân tử mới"

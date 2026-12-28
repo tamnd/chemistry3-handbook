@@ -1,0 +1,34 @@
+code: Q2
+title: Hoá học tính toán
+description: >-
+  Một chương trình cho ra một con số với gần như mọi câu hỏi bạn gõ vào. Nó không nói bạn đã hỏi đúng câu hay chưa. Tập này nói về công việc quanh con số ấy. Bạn viết kế hoạch trước khi khởi động chương trình, và chọn phương pháp trên một tấm bản đồ có ghi giá và sai số của từng phương pháp. Bạn học cách nhận ra khi nào một cấu trúc đã yên chỗ, khi nào nó là thung lũng, khi nào nó là con đèo, và vì sao chỉ một dao động mềm cũng đủ làm hỏng một năng lượng Gibbs. Bạn đi săn mọi hình dạng của một phân tử nhỏ, đưa nó vào nước bằng ba cách, và để 108 quả bóng chuyển động dưới những lực viết vừa một trang giấy. Rồi bạn hỏi các bức tranh của một chương trình đáng giá bao nhiêu: tranh nào đo được, tranh nào chỉ là một lựa chọn. Những chương trình nhỏ bằng Go làm các phần vừa một trang, còn kết quả của các chương trình lớn nằm trong một thư mục cạnh bài. Cuối sách, bạn nộp một nghiên cứu về alanine, có thanh sai số, và một người lạ có thể làm lại nó từ các tệp của bạn.
+slug: computational-chemistry
+level: undergraduate
+year: 4
+budget: 440                      # the number of the catalogue; the plan needs more and gets a new number from a built and counted draft (plan, Section 2.3)
+prerequisites: [P6, F5]
+math3: []
+phys3: []
+cas: [65]
+units: SI
+lean_lib: Q2
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-a-question-before-a-calculation
+  - 02-the-map-of-methods
+  - 03-how-many-functions
+  - 04-finding-the-minimum
+  - 05-mountains-and-passes
+  - 06-from-one-molecule-to-a-mole
+  - 07-too-many-shapes
+  - 08-water-around-it
+  - 09-balls-and-springs
+  - 10-spectra-from-a-file
+  - 11-charges-orbitals-and-stories
+  - 12-how-wrong-is-it
+  - 13-work-that-others-can-repeat
+source: content/Q2-computational-chemistry/volume.yaml
+source_hash: "9c2f1937"
+translator: agent:vi-2026-12
+reviewed_by: ""

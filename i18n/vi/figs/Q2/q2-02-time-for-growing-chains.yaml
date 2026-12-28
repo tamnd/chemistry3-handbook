@@ -1,0 +1,5 @@
+"A graph with the number of carbon atoms of a chain from 1 to 256 to the right and the time upwards, both on scales with equal steps for equal factors. Three groups of points: a functional at the top from 7 to 166 seconds, a semiempirical method about a thousand times lower, and a force field about a thousand times lower again. A dashed line shows how steep the fourth power is. The points of the functional rise less steeply.": "Một đồ thị có số nguyên tử carbon của một mạch từ 1 đến 256 theo chiều sang phải và thời gian theo chiều lên trên, cả hai trên thang mà những bước bằng nhau là những thừa số bằng nhau. Ba nhóm điểm: trên cùng là một phiếm hàm, từ 7 đến 166 giây, thấp hơn khoảng một nghìn lần là một phương pháp bán thực nghiệm, và lại thấp hơn khoảng một nghìn lần nữa là một trường lực. Một đường đứt nét cho thấy luỹ thừa bốn dốc đến đâu. Các điểm của phiếm hàm đi lên thoải hơn."
+"the force field": "trường lực"
+"so steep is the power 4": "luỹ thừa 4 dốc như thế này"
+"time on one thread, s": "thời gian trên một luồng, s"
+"number of carbon atoms": "số nguyên tử carbon"
