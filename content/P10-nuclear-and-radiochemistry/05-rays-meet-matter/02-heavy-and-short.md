@@ -51,7 +51,7 @@ And then? With two electrons it is an atom of helium, at rest among the others. 
 A cloud chamber is a box with a cold vapour that would like to become a mist. Where ions are, the drops begin, and so the way of one particle stands there as a white line for a moment. Charles Wilson had the idea on a Scottish mountain in 1894, from the light in the clouds, and in 1927 he shared a Nobel Prize for it [@wikipediacloudchamber2026].
 
 ::: figure fig:rys-tracks {fig=p10-05-tracks-in-a-cloud-chamber width=1}
-Tracks in a cloud chamber on the Pic du Midi, 2877 m high in the Pyrenees. The author of the picture has named them: *a* is an alpha particle, *b* a proton, and *c* electrons [@cloudylabs2014].
+Tracks in a cloud chamber on the Pic du Midi, 2877 m high in the Pyrenees. The author of the picture has named them: *a* is an alpha particle, *b* a proton, and *c* electrons that the proton threw out. Photograph: Cloudylabs, CC BY-SA 3.0, changed [@cloudylabs2014].
 :::
 
 You read three things from such a line. How *thick* it is says how many pairs there are on each millimetre. How *long* it is says the range. And how *straight* it is says how heavy the particle was. The alpha particle has the shortest and thickest track of all. In @sec:rys-lab-tracks you will read a whole picture like this one.
