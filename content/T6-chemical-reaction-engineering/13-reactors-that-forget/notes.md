@@ -32,7 +32,7 @@ The papers of Monod and that of Novick and Szilard we know only from encyclopedi
 
 This is the last chapter of the volume. In Chapter 8 you chose a vessel for a colour that fades. Take out your answer once more, and add one page: *what would this vessel do in a year?* What in it would get old, what would grow on its walls, and which number would show it first?
 
-Volume T7 looks at a whole plant, where the vessel stands between others. Volume T9 keeps it steady with instruments, and it asks what they do when the vessel changes. Volume T18 takes the cells to work. Volumes T5 and P9 look at the places on the metal, and Volume P5 at the light.
+Volume T8 looks at a whole plant, where the vessel stands between others. It keeps the vessel steady with instruments, and it asks what they do when the vessel changes. Volume T13 takes the cells to work. Volumes T5, T7 and P8 look at the places on the metal, and Volume P9 at the light.
 
 ## Talk about it
 
