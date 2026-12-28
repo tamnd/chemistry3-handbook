@@ -52,7 +52,7 @@ A power station uses 0.06 kWh of its own electricity for each kilowatt hour that
 ::: exercise exr:lca-three-firms-one-jar {level=2 kind=data views=true}
 **Who drew which line?** Three firms print the footprint of the same jar of jam. @fig:lca-three-accounts shows the parts of its life, and the three numbers.
 
-- *(a)* Which boxes did each firm count? For one of the firms there are two answers. Which one would you believe, and why?
+- *(a)* Which boxes did each firm count? The boxes of one firm stand side by side in the chain. For one of the firms there are still two answers. Which one would you believe, and why?
 - *(b)* Draw the chain, and draw the three lines around it.
 - *(c)* Choose the box "fridge". What can you *see* there? What do the *particles* in the jam do more slowly? And with which *symbols* does this box come into the account?
 - *(d)* Firm A says: "We are better than firm B." Write the answer of firm B in one sentence.
