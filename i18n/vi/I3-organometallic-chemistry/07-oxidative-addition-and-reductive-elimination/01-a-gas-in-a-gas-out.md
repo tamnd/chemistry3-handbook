@@ -54,7 +54,7 @@ Khi cả hai đầu của X−Y đến với *một* kim loại và là láng gi
 Với chiều ngược lại, hãy đọc mỗi dấu cộng thành dấu trừ.
 :::
 
-Chữ "một" ở dòng đầu là quan trọng. Có những trường hợp X đến với một nguyên tử kim loại và Y đến với một nguyên tử khác. Khi đó, mỗi kim loại trong hai kim loại nhận một phần của mỗi thứ. Chúng tôi để các trường hợp ấy sang một bên.
+Chữ "một" ở dòng đầu là quan trọng. Có những trường hợp X đến với một nguyên tử kim loại và Y đến với một nguyên tử khác. Khi đó, ở mỗi kim loại trong hai kim loại, mỗi con số chỉ tăng một. Chúng tôi để các trường hợp ấy sang một bên.
 
 Còn oxygen, thứ mà ta đã bắt đầu, thì sao? $\ce{O2}$ cũng đến với phức Vaska và cho một phức có 18 electron. Nhưng hai nguyên tử của nó vẫn ở bên nhau và nằm áp cạnh vào kim loại như một cái que [@cottonvaska2013]. Quy tắc đếm chúng là ion $\ce{O2^2-}$, nên số oxi hoá vẫn tăng hai. Vẫn còn một liên kết giữa hai nguyên tử oxygen, yếu hơn trước. Hydrogen thì chỉ có một liên kết để cho, và khi đã cho rồi thì hai nguyên tử rời nhau.
 

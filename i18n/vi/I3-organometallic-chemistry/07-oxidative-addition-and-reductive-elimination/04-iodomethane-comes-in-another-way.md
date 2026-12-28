@@ -96,7 +96,7 @@ Các tác giả của tấm áp phích nói điều này một cách thận tr�
 *Điều ta phải tin.* Hàng rào được đo giữa 10 và 35 °C. Con số cho 185 °C nằm xa ngoài khoảng ấy. Nếu $\Delta S^\ddagger$ sai 4 J/(mol K) thì hằng số sai 1,6 lần.
 :::
 
-Với một nhà máy, 7,4 giờ là một thời gian dài, còn 15 giây là một thời gian tốt. Bước duy nhất này là bước chậm nhất của cả chu trình làm ra acetic acid từ methanol, hơn năm triệu tấn mỗi năm vào lúc tấm áp phích được viết [@haynesectoc3]. Chương 11 theo chân chu trình ấy. Ở đây ta chỉ cần chiếc răng đầu tiên của bánh xe.
+Với một nhà máy, 7,4 giờ là một thời gian dài, còn 15 giây là một thời gian tốt. Riêng bước này là bước chậm nhất của cả chu trình làm ra acetic acid từ methanol, hơn năm triệu tấn mỗi năm vào lúc tấm áp phích được viết [@haynesectoc3]. Chương 11 theo chân chu trình ấy. Ở đây ta chỉ cần chiếc răng đầu tiên của bánh xe.
 
 Và bây giờ là một câu hỏi của nhà hoá học: có thể làm cho kim loại tấn công tốt hơn không? Nó cần nhiều electron hơn. Hãy cho nó một láng giềng biết cho.
 
@@ -109,7 +109,7 @@ Hai phức, hai đường. Các đoạn nét liền nằm trong khoảng đã đ
 
 *Cách dễ.* Hai entropy gần bằng nhau, nên chỉ có 9 kJ/mol là đáng kể:
 $$
-\frac{k_2}{k_1} \approx e^{9000/(8.314 \times 298.15)} = e^{3.63} = 38.
+\frac{k_2}{k_1} \approx e^{9000/(8{,}314 \times 298{,}15)} = e^{3{,}63} = 38.
 $$
 Tính cả chỗ khác nhau nhỏ của entropy thì được 33 lần ở 25 °C.
 
