@@ -9,7 +9,7 @@ inputs:
     step: 0.5
     start: 2
   - key: power
-    label: {en: "Tries, as a power of ten", vi: "Số lần thử, theo lũy thừa của mười"}
+    label: {en: "Tries, as a power of ten", vi: "Số lần thử, theo luỹ thừa của mười"}
     min: 0
     max: 4
     step: 1

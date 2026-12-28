@@ -27,7 +27,7 @@ chbFigure("sixth-root", (function () {
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + s +
         '<text class="lab" x="' + X + '" y="24">' + (vi ? "tỉ lệ nút sắt để trống" : "share of empty places for iron") + (v.q === 2 ? (vi ? "; nét đứt: Fe\u00B3\u207A" : "; broken line: Fe\u00B3\u207A") : "") + "</text>" +
         '<text class="lab" x="' + (X + 8) + '" y="' + (py(-0.8) + 17).toFixed(1) + '">' + (vi ? "quá đông" : "too crowded") + "</text>" +
-        '<text class="lab" text-anchor="end" x="' + px(-2) + '" y="' + (Y + 44) + '">' + (vi ? "áp suất oxi (bar)" : "pressure of oxygen (bar)") + "</text>";
+        '<text class="lab" text-anchor="end" x="' + px(-2) + '" y="' + (Y + 44) + '">' + (vi ? "áp suất oxygen (bar)" : "pressure of oxygen (bar)") + "</text>";
     },
   };
 })());

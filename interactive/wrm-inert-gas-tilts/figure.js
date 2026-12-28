@@ -23,7 +23,7 @@ chbFigure("wrm-inert-gas-tilts", (function () {
       out.push('<path class="ref" d="M' + t.f2(px(v.u)) + " " + FOOT + "L" + t.f2(px(v.u + 120)) + " " + TOP + '"/>');
       out.push('<path class="path" d="M' + t.f2(px(v.u)) + " " + FOOT + "L" + t.f2(px(v.u + m.rise)) + " " + TOP + '"/>');
       out.push('<circle class="dot" r="5" cx="' + t.f2(px(m.half)) + '" cy="' + t.f2(py(0.5)) + '"/>');
-      out.push('<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hóa" : "conversion") + "</text>");
+      out.push('<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hoá" : "conversion") + "</text>");
       out.push('<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 36) + '" text-anchor="middle">' + (vi ? "nhiệt độ, °C" : "temperature, °C") + "</text>");
       return out.join("");
     },

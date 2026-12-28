@@ -53,7 +53,7 @@ chbFigure("turn-transfer-rna", (function () {
       all.push({ z: q.z + 1, svg: '<circle cx="' + f2(q.x) + '" cy="' + f2(q.y) + '" r="12" fill="' + FOOD + '" stroke="#FFFFFF" stroke-width="1.5"/>' });
       var w = at(WORD[1]), out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all) +
         '<line class="axis" x1="' + f2(w.x) + '" y1="' + f2(w.y) + '" x2="' + f2(q.x) + '" y2="' + f2(q.y) + '" stroke-dasharray="5 4"/>';
-      [[HOT, vi ? "ba chữ của anticodon" : "the three letters of the anticodon", 368], [FOOD, vi ? "chỗ gắn axit amin" : "the place of the amino acid", 390]].forEach(function (e) {
+      [[HOT, vi ? "ba chữ của anticodon" : "the three letters of the anticodon", 368], [FOOD, vi ? "chỗ gắn amino acid" : "the place of the amino acid", 390]].forEach(function (e) {
         out += '<circle cx="20" cy="' + (e[2] - 5) + '" r="7" fill="' + e[0] + '"/><text class="lab" x="34" y="' + e[2] + '">' + e[1] + "</text>";
       });
       return out + '<line class="axis" x1="362" y1="364" x2="' + f2(362 + 20 * o.scale / 2) + '" y2="364"/><text class="lab" x="378" y="384" text-anchor="middle">1 nm</text>';
