@@ -28,13 +28,13 @@ We take a smaller sister. In methylcobalamin the carbon atom on the cobalt belon
 The heart of methylcobalamin, from a crystal [@cod4321144]. Cobalt sits in the middle of a large flat ring that holds it with four nitrogen atoms. The methyl group is above and a nitrogen atom of the base below. The long side chains are left out. On the screen you can turn it.
 :::
 
-The ring is called *corrin*. It is a relative of the ring in the red of your blood, with one carbon atom less [@wikipediavitaminb122026]. Four nitrogen atoms point to its middle. Below hangs a base, held by a chain that comes from the edge of the ring and goes round. Above is the place that matters. There sits a methyl group, or the carbon atom of a sugar, or cyanide, or water.
+The ring is called *corrin*. It is a relative of the ring in the red of your blood. Go round the inside of that one and you pass 16 atoms, and here only 15, for one carbon atom is lacking [@wikipediacorrin2026]. Four nitrogen atoms point to its middle. Below hangs a base, held by a chain that comes from the edge of the ring and goes round. Above is the place that matters. There sits a methyl group, or the carbon atom of a sugar, or cyanide, or water.
 
 ::: figure fig:cbl-neighbours {fig=i3-14-six-neighbours-of-cobalt width=1}
 The six neighbours of cobalt in methylcobalamin, their distances in pm, and what each brings to the count. Computed from the crystal [@cod4321144].
 :::
 
-Look at the two ends of the vertical line. The methyl group is 198 pm away, and the nitrogen atom across from it 216 pm. That is much more than the 187 to 192 pm of the four in the ring. The strong giver above makes the place below loose. You know this from Chapter 5: an alkyl group pushes away what stands across from it.
+Look at the two ends of the vertical line. The methyl group is 198 pm away, and the nitrogen atom across from it 216 pm. That is much more than the 187 to 192 pm of the four in the ring. A neighbour that gives strongly stretches the bond of the one across from it, and chemists call this the *trans influence* [@wikipediatranseffect2026]. The nitrogen atom below also hangs on a chain, and one crystal does not tell us how much each of the two does.
 
 ## Count it {#sec:cbl-count}
 

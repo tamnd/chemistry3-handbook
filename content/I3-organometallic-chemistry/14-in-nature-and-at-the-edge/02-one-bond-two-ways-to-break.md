@@ -20,7 +20,7 @@ The first way is the homolysis of O1 (@def:rad-homolysis). It leaves a radical o
 Cobalt after each of the three endings: its oxidation number, its d electrons and its count, when the base stays where it is and when it goes.
 :::
 
-Living cells use the first two. An enzyme with the sugar form breaks the bond in halves, and the carbon radical takes a hydrogen atom from another molecule. So begins a reaction that would be hopeless with acids and bases. An enzyme with the methyl form gives the methyl group away as if it were $\ce{CH3+}$, and both electrons stay on the cobalt [@liuhui2014]. The third way, with $\ce{CH3-}$, is that of the polar metals of Chapter 9. With cobalt in water it plays no part that we know of.
+Living cells use the first two [@wikipediacobalamin2026]. An enzyme with the sugar form breaks the bond in halves, and the carbon radical takes a hydrogen atom from another molecule. So begins a chain of steps that a radical can do and an acid or a base cannot start so easily. An enzyme with the methyl form gives the methyl group away as if it were $\ce{CH3+}$, and both electrons stay on the cobalt. The third way, with $\ce{CH3-}$, is that of the polar metals of Chapter 9. We found no enzyme that is said to use it.
 
 You have met the second way from the other side. It is an oxidative addition, run backwards (@def:oxa-oxidative-addition). Cobalt goes from +3 to +1, and the carbon atom looks for the pair of a new partner.
 
