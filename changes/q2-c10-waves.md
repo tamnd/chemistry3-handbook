@@ -1,0 +1,3 @@
+- Added: Q2 Chapter 10 has the computed waves of Hartree-Fock, B3LYP and PBE for formaldehyde, and the computed curves of dimethyl ether and ethanol under the two bottles, with the likeness of each pair and its limits.
+- Added: the data set Q2/waves-6-31gs (waves and strengths of eleven small molecules, computed by others) and the program 10-labels.
+- Changed: the lab with four unknowns uses computed rows with strengths in place of measured ones.

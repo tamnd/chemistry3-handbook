@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-If a problem does not say it, computed numbers come from B3LYP/6-31G*, our own run for formaldehyde, and the factor is 0.960. Problems with other molecules and with shieldings need runs that are still to come (@rem:irn-to-come).
+If a problem does not say it, the computed waves come from B3LYP/6-31G*, and the factor is 0.960. Those of formaldehyde are our own run, and those of other molecules were computed by others [@cccbdbwaves2022]. More problems with shieldings will follow (@rem:irn-shifts-to-come).
 
 ::: exercise exr:irn-scale-six {level=1 kind=computation}
 Take the six computed waves of formaldehyde from the table in Section 2.
@@ -36,6 +36,23 @@ In @der:irn-best-factor each misfit counts in cm⁻¹. Somebody says that each m
 *(c)* Which way do you choose if you care about the band near 1000? What is its misfit in both ways?
 
 *(d)* When do both ways give the same factor?
+:::
+
+::: exercise exr:irn-acetone-to-formaldehyde {level=2 kind=data}
+**Guess the error first.** You fit a factor to five bands of acetone, and then use it for formaldehyde. How large will the largest misfit be: 10, 30 or 100 cm⁻¹? Write down your guess.
+
+| acetone | | | | | |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| band of the gas [@shimanouchi1972] | 3018.5 | 1731 | 1363.5 | 1215.5 | 777 |
+| computed [@cccbdbwaves2022] | 3166 | 1824 | 1411 | 1245 | 786 |
+
+*(a)* Find $f$ for acetone.
+
+*(b)* Use it for the six B3LYP waves of formaldehyde (table in Section 2). What are the misfits?
+
+*(c)* Compare with your guess, and with the misfits after formaldehyde's own factor.
+
+*(d)* Why is *(b)* a fairer test than @ex:irn-formaldehyde? And why should one more molecule not make you sure?
 :::
 
 ::: exercise exr:irn-mean-over-shapes {level=2 kind=computation}

@@ -1,5 +1,5 @@
-"""Shared by the figures of Q2, Chapter 10: the waves, strengths, motions and shieldings of data/Q2/spectra-5, the measured curves
-of data/Q2/frozen-films, the measured bands and shifts of the text, the way from lines to a curve, and the axis of a spectrum.
+"""Shared by the figures of Q2, Chapter 10: the waves, strengths, motions and shieldings of data/Q2/spectra-5, the waves
+of data/Q2/waves-6-31gs that were computed by others, the measured curves of data/Q2/frozen-films, the measured bands and shifts of the text, the way from lines to a curve, and the axis of a spectrum.
 
 All numbers of the chapter are computed here or in the figure, and an `assert` compares them with the text.
 """
@@ -29,7 +29,20 @@ def films(name):
 
 
 def _of(name, structure, method):
-    return [r for r in rows(f"Q2/spectra-5/extract/{name}.csv") if (r["method"], r["set"], r["structure"]) == (*method, structure)]
+    """Rows of our own run if there are some, and else rows of CCCBDB."""
+    for folder in ("spectra-5", "waves-6-31gs"):
+        if folder == "waves-6-31gs" and name not in ("waves", "places"):
+            break
+        got = [r for r in rows(f"Q2/{folder}/extract/{name}.csv") if (r["method"], r["set"].lower(), r["structure"]) == (*method, structure)]
+        if got:
+            return got
+    return []
+
+
+def triangle(c, p, color="ink", r=0.13):
+    """Computed by others."""
+    c.path([(p[0] + r * np.cos(pi * a / 180), p[1] + r * np.sin(pi * a / 180)) for a in (90, 210, 330)], closed=True, color=color, width=1.1,
+           fill="white", layer=MARK)
 
 
 def lines(structure, method=MAIN):
@@ -284,4 +297,4 @@ __all__ = ["BACK", "CARBON", "EXACT", "FACTOR", "FIELD", "FILL", "FORMALDEHYDE",
            "best_factor", "bonds_of", "carbon", "card", "computed", "curve", "dist3", "dots", "ethanol_lines", "films", "frame", "graph",
            "grid_table", "heap", "line_fit", "lines", "log", "measured", "models", "molecule", "motion", "np", "page", "pi", "pl",
            "place_names", "record", "rect", "rests", "rows", "shift_line", "sigma", "spread", "sqrt", "strongest", "table", "thirteen",
-           "through", "tint", "tms", "words"]
+           "through", "tint", "tms", "triangle", "words"]

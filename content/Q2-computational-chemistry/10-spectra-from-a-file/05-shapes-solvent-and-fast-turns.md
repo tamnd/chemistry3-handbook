@@ -25,7 +25,7 @@ How fast is "much faster"? Say that the two lines of the group would stand 1 ppm
 Now the same rule for the molecule as a whole. Ethanol goes back and forth between the anti shape and the two gauche shapes, and it does so far too fast for the instrument.
 
 ::: example ex:irn-two-shapes (The mean over two shapes)
-Take the shares as in Chapter 7: each shape counts $e^{-\Delta E/RT}$, and gauche counts twice, because there are two of them. *Say* that gauche lies 2 kJ/mol above anti. (This is a number for the exercise. That of our own run is still to come.) Where does the line of the CH₃ carbon stand at 298 K?
+Take the shares as in Chapter 7: each shape counts $e^{-\Delta E/RT}$, and gauche counts twice, because there are two of them. *Say* that gauche lies 2 kJ/mol above anti. (This is a number for the exercise. Computed ones lie between 0.3 and 0.7, see @sec:irn-candidates.) Where does the line of the CH₃ carbon stand at 298 K?
 
 <!-- chb:allow U003 the text gives the unit of RT, kJ/mol, after the number -->
 *The shares.* $RT = 2.478$ kJ/mol. Each gauche shape counts $e^{-2/2.478} = 0.446$, and both together 0.892. So anti has the share $1/1.892 = 0.53$, and gauche has 0.47.

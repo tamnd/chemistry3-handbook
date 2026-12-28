@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.54pt" height="169.27pt" viewBox="0 0 372.54 169.27">
 <!-- figure q2-10-three-views-acetone from figs/Q2/q2-10-three-views-acetone.py, function fig; fig:irn-three-views -->
-<metadata id="m3-figure">{"name": "q2-10-three-views-acetone", "source": "figs/Q2/q2-10-three-views-acetone.py", "function": "fig", "labels": ["fig:irn-three-views"], "sha256": "e8b4abe31a1ba26552c03eed6e22f8209288c37e9f5fceb9358c810b5884b98e", "kind": "three-views", "alt": "Three parts. Left a flask with a clear liquid. Middle a drawn acetone molecule with one arrow on the carbon and one on the oxygen atom of the C=O bond, pointing away from each other. Right the part of a measured curve from 1900 to 1100 wavenumbers with a tall band at 1712 and three lower ones."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-three-views-acetone", "source": "figs/Q2/q2-10-three-views-acetone.py", "function": "fig", "labels": ["fig:irn-three-views"], "sha256": "4dbe50cb469727e0f1c0f7b1057d3042138c9af037a1431147c649c62e7161e4", "kind": "three-views", "alt": "Three parts. Left a flask with a clear liquid. Middle a drawn acetone molecule with one arrow on the carbon and one on the oxygen atom of the C=O bond, pointing away from each other. Right the part of a measured curve from 1900 to 1100 wavenumbers with a tall band at 1712 and three lower ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
