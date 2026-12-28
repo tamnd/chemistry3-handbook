@@ -1,0 +1,6 @@
+# wavelengths in nm of the maxima, in water where the paper gives no other liquid; pka in the dark, pka_star in light
+dye,acid_absorbs,base_absorbs,acid_glows,base_glows,pka,pka_star
+2-naphthol,329,350,360,425,9.5,2.8
+7-hydroxycoumarin,324,366,397,453,7.8,0.4
+pyranine,400,450,418,510,7.2,0.4
+fluorescein,453,490,515,515,6.4,6.3

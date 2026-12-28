@@ -32,7 +32,7 @@ chbFigure("both-at-once", (function () {
       out += curve("#1F2328", 1.2, path(function (um) { return [qx(um), 68 - 21 * (Math.cos(2 * Math.PI * 0.1 * um) + v.height * Math.cos(2 * Math.PI * v.place * 1e-4 * um))]; }, 0, 400, 1600, t));
       out += line("axis", X0, 118, X1, 118);
       for (k = 0; k <= 400; k += 100) out += line("tick", qx(k), 118, qx(k), 122) + text(qx(k), 134, t.num(k, 0), k === 400 ? "end" : "middle");
-      out += text(X0, 14, vi ? "đầu dò ghi" : "written by the detector", "start") + text(X1, 14, vi ? "hiệu đường đi, µm" : "path difference, µm", "end");
+      out += text(X0, 14, vi ? "đầu dò ghi được" : "written by the detector", "start") + text(X1, 14, vi ? "hiệu đường đi, µm" : "path difference, µm", "end");
       out += line("grid", X0, 248, X1, 248);
       out += curve(ONE, 1.8, path(function (nu) { return [px(nu), 248 - 80 * hill((nu - 1000) * FAR)]; }, 950, 1300, 500, t));
       if (v.height > 0) out += curve(TWO, 1.8, path(function (nu) { return [px(nu), 248 - 80 * v.height * hill((nu - v.place) * FAR)]; }, 950, 1300, 500, t));

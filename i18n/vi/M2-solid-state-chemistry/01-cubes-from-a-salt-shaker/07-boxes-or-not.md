@@ -1,7 +1,7 @@
 ---
 title: Có phải là hộp không
 source: content/M2-solid-state-chemistry/01-cubes-from-a-salt-shaker/07-boxes-or-not.md
-source_hash: 0be680e9
+source_hash: 07587ebf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -19,11 +19,11 @@ Trước hết hãy viết dự báo của bạn. Trong năm mươi hạt muối
 ::: safety
 - *Kính lúp và Mặt Trời.* Kính lúp có thể gom ánh nắng vào một điểm, và ở đó nó làm bỏng mắt, bỏng da hoặc cháy giấy. Vì vậy các tờ giấy nằm trên một cái bàn xa mọi cửa sổ có nắng. Không ai nhìn Mặt Trời hay nhìn đèn qua kính lúp. Ánh sáng trong phòng là đủ.
 - *Một người lớn* mang kính lúp đến và ở lại. Sau bài thực hành, người lớn cất kính đi, để ở chỗ không có nắng chiếu vào.
-- *Mắt.* Không ai thổi vào các hạt, và không ai cúi mặt sát xuống chúng khi không có kính lúp ở giữa. Không cần kính bảo hộ, vì ở đây không có gì bị đun nóng, bị ném hay bị đập vỡ. Nếu có hạt rơi vào mắt, hãy rửa mắt dưới vòi nước chảy, và đừng dụi mắt.
+- *Mắt.* Không ai thổi vào các hạt, và không ai cúi mặt sát xuống chúng khi không có kính lúp ở giữa. Không cần kính bảo hộ, vì ở đây không có gì bị đun nóng, bị ném hay bị đập vỡ. Nếu có hạt rơi vào mắt, đừng dụi mắt. Rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026].
 - *Không để ăn.* Muối và đường của bài này đã nằm trên bàn và trên giấy. Không ai ăn chúng, và không ai liếm ngón tay.
 - *Trẻ nhỏ và con vật.* Quanh bàn không có trẻ dưới sáu tuổi và không có con vật nào.
 - *Dọn dẹp.* Đổ muối và đường vào bồn rửa rồi xả nước. Các tờ giấy cho vào chỗ giấy bỏ. Rửa tay.
-- *Khi cần giúp đỡ.* Gọi khi mắt vẫn còn đau sau khi rửa, hoặc khi có người nuốt phải thứ không phải đồ ăn. **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi cả hai số vào đây trước khi bắt đầu. Cấp cứu: ______ Trung tâm chống độc: ______
+- *Khi cần giúp đỡ.* Gọi khi có người nuốt phải thứ không phải đồ ăn. **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi cả hai số vào đây trước khi bắt đầu. Cấp cứu: ______ Trung tâm chống độc: ______
 :::
 
 **Bạn cần gì.** Muối ăn và đường ăn, mỗi thứ một nhúm, nhiều nhất là 1 g. Hai tờ giấy sẫm màu không bóng, và một tờ giấy trắng để lót bàn. Một cái kính lúp to bằng nhựa. Một chiếc điện thoại có máy ảnh, và một cây bút chì. Bài này mất khoảng 40 phút.

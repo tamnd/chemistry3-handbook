@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-*Measured by others, typed in by us.* The nine bars of carbon threads are from a table in a report of the year 1978 [@chamis1978]. We typed it twice, and the folder `data/M3/turned-fibre` has both copies. The text of the scan had some wrong signs, and we read them from the picture of the page. The critical length, the strength and the face of the glass fibre are from one paper [@rodricks2022].
+*Measured by others, typed in by us.* The nine bars of carbon threads are from a table in a report of the year 1978 [@chamis1978]. We typed it once. Then a script read it a second time out of the text of the report, and the folder `data/M3/turned-fibre` has both copies. The text of the scan had some wrong signs, and we read them from the picture of the page. The critical length, the strength and the face of the glass fibre are from one paper [@rodricks2022].
 
 *Typical values from tables.* The moduli of the parts with carbon, glass and aramid threads come from a table of the encyclopedia, and so do the moduli of bone, enamel, concrete and plastics. They have no error beside them. They are good for a place between two limits, and nobody should build with them.
 

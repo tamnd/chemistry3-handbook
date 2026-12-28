@@ -31,7 +31,7 @@ A mirror stays cold in the Sun, and the light is still there afterwards. Ozone t
 ::: misconception mis:chp-hole-and-heat (Through the hole more warmth comes in)
 *"The ozone hole lets the heat of the Sun in, and so the Earth gets warmer."*
 
-Many learners say so, and student teachers too [@dove1996; @bostrom1994]. (We read only the summaries.) Now you can put a number to it. Of the photons that ozone could stop there are few: below 310 nm the Sun sends $2.7\times 10^{15}$ for each cm² and second, against $1.5\times 10^{17}$ in visible light. In energy it is about 1 to 30 against the visible light, and most of this strip is stopped even by thin ozone. The greenhouse is about light that goes *out*, thirty times longer in its waves (@mis:ozn-warms).
+Many grown people say so, and student teachers too [@dove1996; @bostrom1994]. (We read only the summaries.) Now you can put a number to it. Of the photons that ozone could stop there are few: below 310 nm the Sun sends $2.7\times 10^{15}$ for each cm² and second, against $1.5\times 10^{17}$ in visible light. In energy it is about 1 to 30 against the visible light, and most of this strip is stopped even by thin ozone. The greenhouse is about light that goes *out*, thirty times longer in its waves (@mis:ozn-warms).
 
 *A better sentence.* "Less ozone lets a little more hard light in. That matters for living cells and for radicals, and hardly for the warmth" (@sec:chp-few-can).
 :::

@@ -212,7 +212,7 @@ $$ V_\mathrm{p} = \frac{\sqrt3}{4}a^2 \times \frac{a}{\sqrt3} = \frac{a^3}{4}. $
 :::
 
 ::: answer exr:cub-missing-lattice
-Đó là bốn phương I với đáy $a/\sqrt2$, xoay đi 45°, cùng chiều cao $c$ và một nửa thể tích. Với khối lập phương, hộp nhỏ hơn sẽ che mất việc cả ba hướng là như nhau.
+Đó là tứ phương I với đáy $a/\sqrt2$, xoay đi 45°, cùng chiều cao $c$ và một nửa thể tích. Với khối lập phương, hộp nhỏ hơn sẽ che mất việc cả ba hướng là như nhau.
 :::
 
 ::: hint exr:cub-missing-lattice
@@ -222,7 +222,7 @@ Hãy vẽ bốn cái hộp nhìn từ trên xuống. Đánh dấu các điểm �
 ::: solution exr:cub-missing-lattice
 Ở độ cao 0 có các điểm ở các góc và ở giữa đáy. Cùng nhau, chúng làm thành một lưới gồm những hình vuông nhỏ hơn, xoay đi 45°, có cạnh $a/\sqrt2$. Ở độ cao $\tfrac12c$ là các điểm giữa của bốn mặt đứng, nhìn từ trên xuống thì ở $(\tfrac12, 0)$ và $(0, \tfrac12)$. Mỗi điểm ấy nằm ngay trên tâm của một hình vuông nhỏ.
 
-Vậy hình vuông nhỏ với chiều cao $c$ có điểm ở các đỉnh và một điểm ở tâm. Đó là bốn phương I. Thể tích của nó là $\tfrac{a}{\sqrt2} \times \tfrac{a}{\sqrt2} \times c = \tfrac12a^2c$. Nó có hai điểm, còn hộp lớn có bốn. Quy tắc của @sec:cub-small-box nói: hãy lấy hộp nhỏ nhất mà vẫn cho thấy tính đối xứng. Cả hai hộp đều cho thấy một hướng đặc biệt với một hình vuông quanh nó. Vậy hộp nhỏ hơn thắng, và hộp lớn không có trong danh sách.
+Vậy hình vuông nhỏ với chiều cao $c$ có điểm ở các đỉnh và một điểm ở tâm. Đó là tứ phương I. Thể tích của nó là $\tfrac{a}{\sqrt2} \times \tfrac{a}{\sqrt2} \times c = \tfrac12a^2c$. Nó có hai điểm, còn hộp lớn có bốn. Quy tắc của @sec:cub-small-box nói: hãy lấy hộp nhỏ nhất mà vẫn cho thấy tính đối xứng. Cả hai hộp đều cho thấy một hướng đặc biệt với một hình vuông quanh nó. Vậy hộp nhỏ hơn thắng, và hộp lớn không có trong danh sách.
 
 Bây giờ cho $c = a$. Hộp nhỏ có đáy $a/\sqrt2$ và chiều cao $a$. Nó không phải là khối lập phương, và nó trông như có một hướng đặc biệt, dù cả ba hướng là như nhau. Nó phạm quy tắc, và khối lập phương tâm mặt ở lại trong danh sách.
 
