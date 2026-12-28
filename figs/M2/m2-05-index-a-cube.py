@@ -78,7 +78,7 @@ def three(c):
 
 
 @figure("m2-05-index-copper", size=(FULL, 2.2), kind="graph",
-        alt="The measured lines of copper from 40 to 100 degrees: 111 at 43.3, 200 at 50.5, 220 at 74.1, 311 at 89.9 and 222 at 95.2 degrees. "
+        alt="The measured lines of copper from 40 to 100 degrees: 111 at 43.3, 200 at 50.4, 220 at 74.1, 311 at 89.9 and 222 at 95.1 degrees. "
             "Under the axis stand the sums 3, 4, 8, 11 and 12.")
 def copper(c):
     page(c, FULL, 2.2)
