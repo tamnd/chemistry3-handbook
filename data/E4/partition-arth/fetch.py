@@ -15,7 +15,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCE = "https://pubs.usgs.gov/journal/1976/vol4issue1/report.pdf"
 NAME = "jres-1976-4-1.pdf"
-FILES = ["basalt-and-andesite.csv"]
+FILES = ["basalt-and-andesite.csv", "low-and-high.csv"]
 
 faults = []
 
@@ -37,6 +37,9 @@ def check():
         line = [float(rows[e][mineral]) for e in earths]
         if line != sorted(line):
             fault(f"{mineral}: the coefficient does not rise from cerium to lutetium")
+    for r in table("extract", "low-and-high.csv"):
+        if not float(r["low"]) <= float(rows[r["element"]][r["mineral"]]) <= float(r["high"]):
+            fault(f"{r['element']} in {r['mineral']}: the average does not lie between the lowest and the highest pair")
     eu = float(rows["Eu"]["plagioclase"])
     if not eu > 3 * float(rows["Sm"]["plagioclase"]):
         fault("plagioclase does not hold europium more than its neighbours")

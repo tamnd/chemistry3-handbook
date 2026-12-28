@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Six rare earths in three basalts of the Atlantic floor (Hertogen and others 1985, Table 1): check the typed numbers.
+"""Rare earths in four basalts of the Atlantic floor (Hertogen and others 1985, Table 1): check the typed numbers.
 
 usage:
   python3 -I fetch.py DIR       download the source to DIR and compare its checksum, then check the numbers
@@ -15,7 +15,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCE = "http://deepseadrilling.org/82/volume/dsdp82_22.pdf"
 NAME = "dsdp82_22.pdf"
-FILES = ["three-basalts.csv"]
+FILES = ["three-basalts.csv", "nine-elements.csv"]
 
 faults = []
 
@@ -39,6 +39,11 @@ def check():
         print(r["sample"], ", ".join(f"{e} {v:.1f}" for e, v in times.items()), "times the chondrite")
         if (times["Ce"] > times["Yb"]) != (r["sample"] == "558-29-1"):
             fault(f"{r['sample']}: the slope of its pattern is not the one that the book tells")
+    old = {r["sample"]: r for r in table("extract", "three-basalts.csv")}
+    for r in table("extract", "nine-elements.csv"):
+        for e in CHONDRITE:
+            if r["sample"] in old and r[e] != old[r["sample"]][e]:
+                fault(f"{r['sample']}: {e} differs between the two files")
 
 
 def fetch(out):
