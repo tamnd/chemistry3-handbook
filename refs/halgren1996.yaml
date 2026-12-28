@@ -1,0 +1,14 @@
+key: halgren1996
+type: article
+authors: [Thomas A. Halgren]
+title: "Merck molecular force field. I. Basis, form, scope, parameterization, and performance of MMFF94"
+journal: Journal of Computational Chemistry
+volume: 17
+number: "5-6"
+pages: "490-519"
+year: 1996
+doi: "10.1002/(SICI)1096-987X(199604)17:5/6<490::AID-JCC1>3.0.CO;2-P"
+open: false
+note: "Only the title was seen."
+uses:
+  Q2/07: "The force field MMFF94 of our searches."

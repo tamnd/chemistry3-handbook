@@ -3,7 +3,7 @@
 # ours, for in the measurements the effect falls little by little.
 inputs:
   - key: n
-    label: {en: "Letters that have changed their partner", vi: "Số chữ đã đổi bạn cặp"}
+    label: {en: "Letters that have changed their partner", vi: "Số chữ đã đổi mạch ghép đôi"}
     min: 0
     max: 20
     step: 1
@@ -27,16 +27,16 @@ readout:
 say:
   shut:
     en: "The helix is shut. The protein feels GG and loosens the pairs beside it."
-    vi: "Chuỗi xoắn còn khép. Protein chạm thấy GG và nới lỏng các cặp bên cạnh."
+    vi: "Chuỗi xoắn còn khép. Protein dò thấy GG và nới lỏng các cặp bên cạnh."
   first:
     en: "The first steps are the dear ones. The RNA has little to hold on to, and the helix often shuts again."
     vi: "Những bước đầu là khó nhất. RNA chưa có gì nhiều để bám, và chuỗi xoắn thường khép lại."
   run:
     en: "One pair of DNA opens, one pair with RNA closes. Each step costs little, and the way back gets longer."
-    vi: "Một cặp DNA mở ra, một cặp với RNA khép lại. Mỗi bước tốn rất ít, và đường quay lại dài thêm."
+    vi: "Một cặp DNA mở ra, một cặp với RNA khép lại. Mỗi bước tốn rất ít, và lối quay về dài thêm."
   near:
     en: "A wrong letter near GG. Few good pairs hold the RNA there, and most often the strand goes back to its old partner."
-    vi: "Một chữ sai ở gần GG. Ở đó ít cặp đúng giữ RNA, và thường thì mạch quay về với bạn cũ."
+    vi: "Một chữ sai ở gần GG. Ở đó ít cặp đúng giữ RNA, và thường thì mạch quay về với mạch bạn cũ."
   far:
     en: "A wrong letter far from GG. Many good pairs hold already, and the opening can often go on."
     vi: "Một chữ sai ở xa GG. Đã có nhiều cặp đúng giữ rồi, và chuỗi xoắn thường mở tiếp được."

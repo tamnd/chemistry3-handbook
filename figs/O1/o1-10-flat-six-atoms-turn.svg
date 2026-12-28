@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o1-10-flat-six-atoms-turn from figs/O1/o1-10-flat-six-atoms-turn.py, function flat_six; fig:alk-flat-six -->
-<metadata id="m3-figure">{"name": "o1-10-flat-six-atoms-turn", "source": "figs/O1/o1-10-flat-six-atoms-turn.py", "function": "flat_six", "labels": ["fig:alk-flat-six"], "sha256": "b336974ba794565548bc052c92474717e65685821437d718e0a2c8a827b7b1c1", "kind": "molecule-3d", "alt": "Four pictures. Above, ethene and propene seen from above: the cloud covers the two carbon atoms of the double bond, and the group CH3 of propene stands beside it. Below, both from the side: six atoms lie on one line, one half of the cloud is above and one below, and two hydrogen atoms of the group CH3 stand out of the line."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-flat-six-atoms-turn", "source": "figs/O1/o1-10-flat-six-atoms-turn.py", "function": "flat_six", "labels": ["fig:alk-flat-six"], "sha256": "f6175bed12feca3635a4796359d9be487df77a7fe9ba601064b44427c9410c02", "kind": "molecule-3d", "alt": "Four pictures. Above, ethene and propene seen from above: the cloud covers the two carbon atoms of the double bond, and the group CH3 of propene stands beside it. Below, both from the side: six atoms lie on one line, one half of the cloud is above and one below, and two hydrogen atoms of the group CH3 stand out of the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

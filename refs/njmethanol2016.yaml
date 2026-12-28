@@ -9,6 +9,8 @@ open: true
 note: "Revision of April 2016. It can harm the sight and lead to blindness."
 uses:
   P5/06: "The hazard of methanol."
+  Q2/10: "The hazard of methanol, in one sentence."
   T4/02: "Methanol can lead to blindness."
   T4/03: "Methanol can lead to blindness."
   T4/12: "The hazard of methanol."
+  Q2/08: "The hazard of methanol, in one clause at the first mention."

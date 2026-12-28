@@ -50,7 +50,7 @@ Our gene is a small one with small introns. The mean human gene for a protein ha
 
 ::: example ex:rnp-share-of-the-genome (What is left of three billion)
 There are about 20,000 human genes for proteins, and the text for a protein has about 1300 letters. How large a part of one set of the genome is this text?
-$$ \frac{20{,}000 \times 1300}{3.055 \times 10^{9}} = \frac{2.6 \times 10^{7}}{3.055 \times 10^{9}} = 0.0085 , $$
+$$ \frac{\qty{20000}{} \times 1300}{\qty{3.055}{} \times 10^{9}} = \frac{\qty{2.6}{} \times 10^{7}}{\qty{3.055}{} \times 10^{9}} = \qty{0.0085}{} , $$
 or about 0.9 percent. The sources say 1 to 2 percent [@wikipediahumangenome2026]. So our two round numbers are of the right size, and perhaps a little small. The introns take many times more, because they are so long.
 :::
 

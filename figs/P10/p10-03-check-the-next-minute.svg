@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure p10-03-check-the-next-minute from figs/P10/p10-03-atoms.py, function next_minute; fig:clk-next-minute -->
-<metadata id="m3-figure">{"name": "p10-03-check-the-next-minute", "source": "figs/P10/p10-03-atoms.py", "function": "next_minute", "labels": ["fig:clk-next-minute"], "sha256": "f3dce0e50ae3bb61789838b25f178998834a094c5b1387f4f6e235f2534fa80b", "kind": "mechanism", "alt": "Two cards, each with 32 full discs in four rows of eight. Under the left one: made a moment ago. Under the right one: made ten hours ago, 1024 at that time. Between them: half-life 2 hours."}</metadata>
+<metadata id="m3-figure">{"name": "p10-03-check-the-next-minute", "source": "figs/P10/p10-03-atoms.py", "function": "next_minute", "labels": ["fig:clk-next-minute"], "sha256": "354b29131fddd169519fe125bf12fe62fc65b00438641e47ec53a9a3c1017309", "kind": "mechanism", "alt": "Two cards, each with 32 full discs in four rows of eight. Under the left one: made a moment ago. Under the right one: made ten hours ago, 1024 at that time. Between them: half-life 2 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -23,13 +23,13 @@ readout:
 say:
   sharp:
     en: "The hill is narrow and stands close to the line of the pure solid. An oven with an error of half a degree would hide the difference."
-    vi: "Ngọn đồi hẹp và đứng sát vạch của chất nguyên chất. Một lò sai nửa độ sẽ che mất khác biệt này."
+    vi: "Ngọn đồi hẹp và đứng sát vạch của chất tinh khiết. Một cái lò sai nửa độ sẽ che mất chỗ khác nhau này."
   leans:
     en: "The hill leans to the left. The end moved by about a degree or less, and the foot by many degrees."
     vi: "Ngọn đồi nghiêng về bên trái. Điểm cuối chỉ dời khoảng một độ hoặc ít hơn, còn chân đồi dời nhiều độ."
   early:
     en: "A part has melted long before. At the foot the melt is full of strangers, and there the simple law begins to fail."
-    vi: "Một phần đã chảy từ rất sớm. Ở chân đồi, chất lỏng chứa rất nhiều phân tử lạ, và ở đó định luật đơn giản bắt đầu sai."
+    vi: "Một phần đã chảy từ rất sớm. Ở chân đồi, phần lỏng chứa rất nhiều phân tử lạ, và ở đó định luật đơn giản bắt đầu sai."
 checks:
   - in: {share: 0.2}
     out: {end: 395.3754797934, half: 395.2309595868, before: 2.6181196849, say: sharp}

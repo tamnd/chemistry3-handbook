@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="68.47pt" viewBox="0 0 378.1 68.47">
 <!-- figure p10-05-check-pairs-or-energy from figs/P10/p10-05-first.py, function check; fig:rys-check-pairs -->
-<metadata id="m3-figure">{"name": "p10-05-check-pairs-or-energy", "source": "figs/P10/p10-05-first.py", "function": "check", "labels": ["fig:rys-check-pairs"], "sha256": "5ce7cf301607edb099a22149305bd4060012f370708fc3470e0f0e2806998b11", "kind": "drawing", "alt": "A table with two particles of 1 MeV each. The way of the alpha particle in air is 5.5 millimetres long, that of the electron 4 metres. The boxes for the pairs of ions in all are empty."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-check-pairs-or-energy", "source": "figs/P10/p10-05-first.py", "function": "check", "labels": ["fig:rys-check-pairs"], "sha256": "b81510d517c3793e422602a8503e57982d5813d66ca89d356f1acf907e9b868a", "kind": "drawing", "alt": "A table with two particles of 1 MeV each. The way of the alpha particle in air is 5.5 millimetres long, that of the electron 4 metres. The boxes for the pairs of ions in all are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

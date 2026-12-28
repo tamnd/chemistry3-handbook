@@ -110,9 +110,9 @@ The lowest fields of the study lie in the plain of the Po and have less than 600
 
 *Strontium-90.* $2^{-40.7/28.91} = 0.38$, so 38 percent.
 
-*Caesium-134.* $2^{-40.7/2.065} = 1.2\times10^{-6}$, about one part in a million.
+*Caesium-134.* $2^{-40.7/2.065} = 1.17\times10^{-6}$, about one part in a million.
 
-*The prediction.* At the start there were 0.55 Bq of caesium-134 for each becquerel of caesium-137. Now there are $0.55 \times 1.2\times10^{-6}/0.39 = 1.7\times10^{-6}$. That is less than a hundred-thousandth, and much less.
+*The prediction.* At the start there were 0.55 Bq of caesium-134 for each becquerel of caesium-137. Now there are $0.55 \times 1.17\times10^{-6}/0.39 \approx 1.6\times10^{-6}$. That is less than a hundred-thousandth, and much less.
 
 *Look back.* Nobody took the caesium-134 out of the soil. It was there in April 1986 with half the activity of its brother, and it went by itself.
 :::

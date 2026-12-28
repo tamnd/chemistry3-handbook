@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t4-09-where-the-heat-goes from figs/T4/t4-09-where-the-heat-goes.py, function views; fig:crk-where-the-heat-goes -->
-<metadata id="m3-figure">{"name": "t4-09-where-the-heat-goes", "source": "figs/T4/t4-09-where-the-heat-goes.py", "function": "views", "labels": ["fig:crk-where-the-heat-goes"], "sha256": "cf8833e49c3718fcdf666feb1e36a8dffb7c8a7addda93bf230af53e2367f241", "kind": "graph", "alt": "A wide band of 18.9 gigajoules of fuel and electricity comes in from the left. It splits. 14.1 gigajoules leave as steam and fuel gas for others, and 4.7 are left for the ethene. A bar beside it shows the 4.9 gigajoules that the reaction of ethane needs."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-where-the-heat-goes", "source": "figs/T4/t4-09-where-the-heat-goes.py", "function": "views", "labels": ["fig:crk-where-the-heat-goes"], "sha256": "74782a405ac43b9306b5f88433f2ff825861ec2c8a1b96d46a57e9d6529cca2f", "kind": "graph", "alt": "A wide band of 18.9 gigajoules of fuel and electricity comes in from the left. It splits. 14.1 gigajoules leave as steam and fuel gas for others, and 4.7 are left for the ethene. A bar beside it shows the 4.9 gigajoules that the reaction of ethane needs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

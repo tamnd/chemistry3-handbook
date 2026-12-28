@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-05-loss-along-the-way from figs/P10/p10-05-heavy.py, function loss; fig:rys-loss -->
-<metadata id="m3-figure">{"name": "p10-05-loss-along-the-way", "source": "figs/P10/p10-05-heavy.py", "function": "loss", "labels": ["fig:rys-loss"], "sha256": "f560e17763ba2cd76f518ed55f1148f018ba4b7269f37d6be08305a2331bde35", "kind": "graph", "alt": "A curve over the way in air from 0 to 4.1 centimetres. It begins at 2,500 pairs of ions for each millimetre, rises slowly to 4,700 at 3 centimetres, then steeply to 7,200 at 3.75, and falls to nothing at 4.1."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-loss-along-the-way", "source": "figs/P10/p10-05-heavy.py", "function": "loss", "labels": ["fig:rys-loss"], "sha256": "5f5a5a3e822d485de03a81a294b9803efe42a900f128fd81096935159d6409b4", "kind": "graph", "alt": "A curve over the way in air from 0 to 4.1 centimetres. It begins at 2,500 pairs of ions for each millimetre, rises slowly to 4,700 at 3 centimetres, then steeply to 7,200 at 3.75, and falls to nothing at 4.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

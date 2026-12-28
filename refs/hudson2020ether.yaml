@@ -1,0 +1,14 @@
+key: hudson2020ether
+type: article
+authors: [Reggie L. Hudson, Yukiko Y. Yarnall, Falvia M. Coleman]
+title: "Infrared band strengths and other properties of amorphous and crystalline dimethyl ether"
+journal: "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
+volume: 233
+pages: "118217"
+year: 2020
+doi: 10.1016/j.saa.2020.118217
+accessed: 2026-12-28
+open: false
+note: "The workbook with the measured curve was read, see data/Q2/frozen-films. The paper was not opened."
+uses:
+  Q2/10: "The curve of a frozen film of dimethyl ether."

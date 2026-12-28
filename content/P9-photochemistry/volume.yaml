@@ -5,7 +5,7 @@ description: >-
 slug: photochemistry
 level: undergraduate
 year: 4
-budget: 654                      # from the built Chapters 1 to 12; the parts stand in the plan, Section 2.3
+budget: 645                      # counted in the draft of the whole volume; the parts stand in the plan, Section 2.3
 prerequisites: [P4, P5]
 math3: []
 phys3: []

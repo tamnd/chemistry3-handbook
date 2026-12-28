@@ -2,7 +2,7 @@
 # more and more portions it comes near exp(-0.3 D). Computed and not measured. The still picture is figs/A3/a3-12-two-liquids.py.
 inputs:
   - key: much
-    label: {en: "D: how much better X likes liquid B", vi: "D: X thích chất lỏng B hơn nước bao nhiêu lần"}
+    label: {en: "D: how much better X likes liquid B", vi: "D: X thích chất lỏng B gấp bao nhiêu lần nước"}
     min: 1
     max: 20
     step: 1
@@ -19,19 +19,19 @@ readout:
     unit: "%"
     digits: 1
   - key: floor
-    label: {en: "The floor", vi: "Mức sàn"}
+    label: {en: "The floor", vi: "Mặt sàn"}
     unit: "%"
     digits: 1
 say:
   one:
     en: "One large portion. Now cut it into two or three and watch the blue dots."
-    vi: "Một phần lớn. Hãy chia nó thành hai hoặc ba phần và nhìn các chấm xanh."
+    vi: "Một phần lớn. Hãy chia nó thành hai hoặc ba phần và nhìn các chấm xanh lam."
   few:
     en: "The first cuts help most. The volume of B is the same all the time."
     vi: "Những lần chia đầu giúp nhiều nhất. Thể tích của B lúc nào cũng như nhau."
   many:
     en: "Each new cut helps less. No number of portions gets below the floor."
-    vi: "Mỗi lần chia thêm lại giúp ít hơn. Dù chia bao nhiêu phần, cũng không xuống dưới mức sàn được."
+    vi: "Mỗi lần chia thêm lại giúp ít hơn. Dù chia bao nhiêu phần, cũng không xuống thấp hơn mặt sàn được."
 checks:
   - in: {much: 5, n: 1}
     out: {left: 40.0, floor: 22.313016014842983, say: one}

@@ -26,11 +26,11 @@ The second sentence has a condition inside. It holds if the carbon comes back as
 How much carbon dioxide had to be in the air, so that 1 kg of polyethylene from sugar can stand on the table?
 
 *What the plastic holds.* Each CH₂ has one carbon atom, and this was one molecule of CO₂.
-$$ \frac{44.01}{14.03} = 3.14\ \text{kg of}\ \mathrm{CO_2}\ \text{for each kilogram.} $$
+$$ \frac{\qty{44.01}{}}{\qty{14.03}{}} = \qty{3.14}{}\ \text{kg of}\ \mathrm{CO_2}\ \text{for each kilogram.} $$
 The plastic is lighter than what it was made from, because the oxygen is gone.
 
 *What went back on the way.* One molecule of sugar gives two molecules of ethanol and two of CO₂ (you see the equation in @sec:cgr-too-much). The two of ethanol become two of ethene. So for each ethene one CO₂ left:
-$$ \frac{44.01}{28.05} = 1.57\ \text{kg.} $$
+$$ \frac{\qty{44.01}{}}{\qty{28.05}{}} = \qty{1.57}{}\ \text{kg.} $$
 
 *The plant.* It took $3.14 + 1.57 = 4.71$ kg, and that is the least. All that gets lost on the way comes on top.
 

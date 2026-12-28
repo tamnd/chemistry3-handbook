@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-14-protease-acts from figs/O2/o2-14-protease-acts.py, function stops; fig:ser-protease-acts -->
-<metadata id="m3-figure">{"name": "o2-14-protease-acts", "source": "figs/O2/o2-14-protease-acts.py", "function": "stops", "labels": ["fig:ser-protease-acts"], "sha256": "29740416edd8a4c50d706c55b171d82c985902421e163c1f81da7968f97ab0a9", "kind": "energy-profile", "alt": "Left: the third stop. The acyl group with a teal carbon atom sits on the oxygen atom of the serine, and an amine floats away. Right: a road of energy with four hills and five stops, with the moves A, L, A and L over the hills, and a mark in the valley of the acyl enzyme in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-protease-acts", "source": "figs/O2/o2-14-protease-acts.py", "function": "stops", "labels": ["fig:ser-protease-acts"], "sha256": "6d243329e90f82d8c92848fa0b9bd0ac30b834006f839e2c6b31d73b86a4b10d", "kind": "energy-profile", "alt": "Left: the third stop. The acyl group with a teal carbon atom sits on the oxygen atom of the serine, and an amine floats away. Right: a road of energy with four hills and five stops, with the moves A, L, A and L over the hills, and a mark in the valley of the acyl enzyme in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

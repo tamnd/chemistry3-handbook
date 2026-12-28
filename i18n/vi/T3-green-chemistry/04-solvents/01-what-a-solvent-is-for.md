@@ -14,9 +14,9 @@ Hãy hỏi mười người xem nước trong máy giặt để làm gì. Phần
 Một thìa đường, ba cách nhìn. Điều bạn thấy, điều các phân tử làm, và điều đứng trên giấy tờ của một nhà máy.
 :::
 
-Bạn thấy một viên đường nhỏ dần. Các phân tử thì thấy chuyện khác. Một phân tử đường ở mép viên đường bị các phân tử bên cạnh trong tinh thể giữ lại. Các phân tử nước đến gần và cũng giữ nó, bằng nhiều lực kéo nhỏ cùng một lúc. Khi các lực kéo của nước gộp lại mạnh gần bằng lực kéo của tinh thể, phân tử đường có thể đi. Không có gì ở trong nó bị gãy. Nếu nước khô đi, chính đường ấy trở lại.
+Bạn thấy một viên đường nhỏ dần. Các phân tử thì thấy chuyện khác. Một phân tử đường ở mép viên đường bị các phân tử bên cạnh trong tinh thể giữ lại. Các phân tử nước đến gần và cũng giữ nó, bằng nhiều lực kéo nhỏ cùng một lúc. Khi các lực kéo của nước gộp lại mạnh gần bằng lực kéo của tinh thể, phân tử đường có thể đi. Trong nó không có gì bị đứt gãy. Nếu nước khô đi, chính đường ấy trở lại.
 
-Một chất lỏng gỡ một chất khác ra theo cách này gọi là dung môi. Bạn biết từ ấy từ P2. Ở đây chúng ta hỏi nó *tốn* những gì. Vì vậy chúng ta ghi dung môi vào bản tính, bên cạnh các chất phản ứng và sản phẩm.
+Một chất lỏng gỡ một chất khác ra theo cách này gọi là dung môi. Bạn biết từ ấy từ P2. Ở đây chúng ta hỏi nó *tốn* những gì. Vì vậy chúng ta ghi dung môi vào bảng cân đối, bên cạnh các chất phản ứng và sản phẩm.
 
 ::: figure fig:svt-look-here {fig=t3-04-look-here-first width=1}
 Chiếc hộp của tập này, với một mũi tên mới. Dung môi đi vòng quanh. Phần nào không quay lại thì rơi xuống đống.

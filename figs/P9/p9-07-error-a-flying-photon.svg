@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-07-error-a-flying-photon from figs/P9/p9-07-pictures.py, function error; fig:rul-error-photon -->
-<metadata id="m3-figure">{"name": "p9-07-error-a-flying-photon", "source": "figs/P9/p9-07-pictures.py", "function": "error", "labels": ["fig:rul-error-photon"], "sha256": "87e2ce9edbbb4ffdafa481d344cedf5dc25693c32551cb47f3a97e40f4220889", "kind": "story", "alt": "Left, crossed out: a photon as a straight arrow flies from the giver to the taker. Under it stands: 9 of 100,000 would hit at 5.85 nanometres. Right: the bent arrow of the jump. Under it stands: 50 of 100 arrive, and the giver gets twice as fast."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-error-a-flying-photon", "source": "figs/P9/p9-07-pictures.py", "function": "error", "labels": ["fig:rul-error-photon"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "alt": "Left, crossed out: a photon as a straight arrow flies from the giver to the taker. Under it stands: 9 of 100,000 would hit at 5.85 nanometres. Right: the bent arrow of the jump. Under it stands: 50 of 100 arrive, and the giver gets twice as fast."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,7 +15,7 @@ Một bài học nói: "Cuối cùng chất xúc tác lại có mặt với đú
 
 Một nhà máy thấy hàng tỉ vòng. Mỗi vòng có một cửa phụ nhỏ (@sec:cbr-round). Nếu ở mỗi mẻ có 2 phần trăm số hạt chết, và người ta thêm vào đúng bằng phần đã mất, thì bình lúc nào cũng đầy. Nhưng sau 200 mẻ, nhà máy đã mua lượng nạp của nó năm lần.
 
-*Một câu tốt hơn:* chất xúc tác không bị *phương trình* dùng hết. Nó mất dọc đường, và bản tính phải có một dòng cho nó.
+*Một câu tốt hơn:* chất xúc tác không bị *phương trình* dùng hết. Nó mất dọc đường, và bảng cân đối phải có một dòng cho nó.
 :::
 
 ::: figure fig:cbr-wrong-not-used-up {fig=t3-05-error-not-used-up width=1}

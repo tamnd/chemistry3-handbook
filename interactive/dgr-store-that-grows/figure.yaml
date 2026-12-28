@@ -2,7 +2,7 @@
 # dashed curve shows the store with no stop. The still picture is figs/T3/t3-08-dgr-store-that-grows.py.
 inputs:
   - key: half
-    label: {en: "Half-life, in days", vi: "Thời gian bán huỷ, tính bằng ngày"}
+    label: {en: "Half-life, in days", vi: "Chu kì bán huỷ, tính bằng ngày"}
     min: 5
     max: 365
     step: 5

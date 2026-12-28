@@ -1,0 +1,16 @@
+key: karton2011
+type: article
+authors: [Amir Karton, Shauli Daon, Jan M. L. Martin]
+title: "W4-11: A high-confidence benchmark dataset for computational thermochemistry derived from first-principles W4 data"
+journal: Chemical Physics Letters
+volume: 510
+number: "4-6"
+pages: "165-178"
+year: 2011
+doi: 10.1016/j.cplett.2011.05.007
+open: false
+note: "The paper itself was not opened. Its energies were taken from the collection GMTKN55."
+uses:
+  Q2/02: "The reference energies of eighteen molecules."
+  Q2/03: "The energy that takes water apart into atoms."
+  Q2/12: "The reference energies of the molecules in the three ways to one heat."

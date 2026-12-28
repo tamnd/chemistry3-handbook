@@ -60,10 +60,10 @@ PET is made from two parts, a glycol with two carbon atoms and an acid with eigh
 A guess first: two parts, so one half?
 
 *By carbon.* The unit of PET is C₁₀H₈O₄. Two of the ten carbon atoms are young.
-$$ f = \frac{2}{10} = 0.20. $$
+$$ f = \frac{2}{10} = \qty{0.20}{}. $$
 
 *By mass.* The part that comes from the glycol is C₂H₄O₂ with 60.05 g in 192.2 g.
-$$ \frac{60.05}{192.2} = 0.31. $$
+$$ \frac{\qty{60.05}{}}{\qty{192.2}{}} = \qty{0.31}{}. $$
 
 *Look back.* The young part has two atoms of oxygen, and they are heavy. So its share of the mass is larger than its share of the carbon. The counter only sees carbon, and it says 20. The label of the bottle said 30. Nobody lied. But a number "from plants" without the word *carbon* or *mass* beside it is only half a number.
 :::
@@ -73,7 +73,7 @@ A museum sends a crumb of this bottle to a laboratory for old bones and forgets 
 
 From $f = (1/2)^{t/5700}$ comes
 <!-- chb:allow U003 years are words here -->
-$$ t = -\frac{5700 \text{ years}}{\ln 2} \ln 0.20 = 13{,}200 \text{ years}. $$
+$$ t = -\frac{5700 \text{ years}}{\ln 2} \ln \qty{0.20}{} = \qty{13200}{} \text{ years}. $$
 
 *Look back.* The bottle is one week old. The sum is right and its first step is wrong: the clerk took a mixture for an old thing. Laboratories print such ages with an older value of the mean life, 8033 years [@wikipediaradiocarbon2026]. Then the report says about 12,900 years. Both numbers are nonsense for the same reason. A count of atoms is a fact. An age, or a share, is a *reading* of the fact, and it needs a story.
 :::

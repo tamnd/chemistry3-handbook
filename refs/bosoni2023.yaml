@@ -1,0 +1,15 @@
+key: bosoni2023
+type: article
+authors: [Emanuele Bosoni, Louis Beal, Marnik Bercx, and others]
+title: "How to verify the precision of density-functional-theory implementations via reproducible and universal workflows"
+journal: Nature Reviews Physics
+volume: 6
+pages: "45-58"
+year: 2023
+doi: 10.1038/s42254-023-00655-3
+url: https://arxiv.org/abs/2305.17274
+accessed: 2026-12-28
+open: true
+note: "We read the free copy at arXiv (CC BY 4.0), without its supplement. Two programs with all electrons computed 960 crystals, and nine others were compared with them."
+uses:
+  Q2/13: "What a user has to write down, 960 crystals, and the potentials that were mended after the comparison."

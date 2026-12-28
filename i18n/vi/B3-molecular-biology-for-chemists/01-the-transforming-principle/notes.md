@@ -24,7 +24,7 @@ Hershey và Chase đặt tên bài báo của mình là "Independent Functions o
 - *Các tỉ lệ năm 1952.* Bốn điểm trong @fig:tfp-equal-pairs đến với chúng tôi qua một trang bách khoa toàn thư, từ một bài báo mà chúng tôi chưa mở.
 - *Một triệu tế bào và một sợi 5000 cặp* trong @sec:tfp-count-the-rest là do chúng tôi tự chọn, để có cái mà tính.
 - *DNA trong thức ăn và trong cây.* Một số người học nghĩ rằng chỉ động vật mới có DNA, hoặc thức ăn không có gen. Chúng tôi không tìm được nghiên cứu nào về chuyện này mà chúng tôi đọc được, nên chương này không có ô nào về nó. Cả hai ý nghĩ đều sai: quả cà chua nào cũng có gen, trong từng tế bào của nó.
-- *Những thứ tự đặt ra.* Các số đếm trong @lab:tfp-two-labels, các tấm thẻ, các mẫu trong bài tập và tờ báo đều là tự đặt ra.
+- *Những thứ tự đặt ra.* Các số đếm trong @lab:tfp-two-labels, các tấm thẻ, các mẫu trong bài tập và tờ báo đều do chúng tôi đặt ra.
 
 ## Các bài thực hành
 

@@ -1,0 +1,14 @@
+key: luna2018
+type: article
+authors: [Ramón Luna, Germán Molpeceres, Juan Ortigoso, Miguel Angel Satorre, Manuel Domingo, Belén Maté]
+title: "Densities, infrared band strengths, and optical constants of solid methanol"
+journal: "Astronomy & Astrophysics"
+volume: 617
+pages: "A116"
+year: 2018
+doi: 10.1051/0004-6361/201833463
+accessed: 2026-12-28
+open: false
+note: "The workbook with the measured curve was read, see data/Q2/frozen-films. The paper was not opened."
+uses:
+  Q2/10: "The curve of a frozen film of methanol."

@@ -11,7 +11,7 @@ Nấu dâu tây một lúc, để nguội, và bạn có một thứ nước sú
 ## Một mạch mang dấu trừ {#sec:sta-pectin-chain}
 
 ::: definition def:sta-pectin (Pectin) {lean="none: một định nghĩa"}
-**Pectin** là một nhóm các mạch dài giữ các tế bào của trái cây lại với nhau. Mắt xích của chúng là vòng acid galacturonic. Đó là một vòng đường có nhóm $\ce{COOH}$ ở chỗ mà galactose có nhóm $\ce{CH2OH}$.
+**Pectin** là một nhóm các mạch dài giữ các tế bào của trái cây lại với nhau. Mắt xích của chúng là vòng galacturonic acid (axit galacturonic). Đó là một vòng đường có nhóm $\ce{COOH}$ ở chỗ mà galactose có nhóm $\ce{CH2OH}$.
 :::
 
 Trong pectin, một số nhóm acid mang nhóm $\ce{CH3}$, dưới dạng ester (este). Ở những nhóm khác, acid còn tự do, và trong nước nhiều nhóm tự do ấy đã mất proton: $\ce{COO-}$. Vậy là dọc theo mạch có những dấu trừ.

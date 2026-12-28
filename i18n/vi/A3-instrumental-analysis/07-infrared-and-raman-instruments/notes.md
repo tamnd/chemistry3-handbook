@@ -41,7 +41,7 @@ Các chất trong chương này chỉ là những vạch và những con số. B
 | Chất hoặc đồ vật | Các dòng ghi trên nhãn |
 | --- | --- |
 | benzene | chất lỏng và hơi dễ cháy (H225); có thể gây chết người khi bị nuốt phải và lọt vào đường thở (H304); gây kích ứng da và mắt (H315, H319); có thể làm biến đổi gen và gây ung thư (H340, H350); gây hại cho các cơ quan khi tiếp xúc lâu dài (H372) [@pubchem2026]; làm tăng nguy cơ mắc bệnh bạch cầu [@ncibenzene2024] |
-| formic acid | cháy được (H226); có hại khi nuốt phải (H302); gây bỏng nặng cho da và mắt (H314); độc khi hít phải (H331) [@pubchem2026] |
+| formic acid | dễ cháy (H226); có hại khi nuốt phải (H302); gây bỏng nặng cho da và mắt (H314); độc khi hít phải (H331) [@pubchem2026] |
 | citric acid monohydrate, sodium acetate trihydrate | ở đây là hai kết quả đã in; chúng tôi không tra nhãn của chúng cho chương này |
 | tia laser trong máy | có thể làm mù mắt trong khoảnh khắc; máy luôn đóng kín [@wikipedialasersafety2026] |
 | nam châm | làm rối loạn máy tạo nhịp tim và các thiết bị cấy ghép khác, và hút sắt; nó lúc nào cũng hoạt động, và máy luôn đóng kín [@standrewsnmr2026; @udelnmr2026] |

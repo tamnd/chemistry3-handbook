@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p8-12-problem-two-heads from figs/P8/p8-12-foam.py, function two_heads; fig:fom-problem-heads -->
-<metadata id="m3-figure">{"name": "p8-12-problem-two-heads", "source": "figs/P8/p8-12-foam.py", "function": "two_heads", "labels": ["fig:fom-problem-heads"], "sha256": "a3214753c85c540fe9a5d5054784d79c63e50d08ba699cb1037781bc12916422", "kind": "graph", "alt": "Two graphs of height against time from 0 to 16 minutes. In glass A the liquid rises fast to 29 mm and the top of the foam sinks from 90 to 80 mm. In glass B the liquid rises slowly to 28 mm and the top falls from 90 to 34 mm."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-problem-two-heads", "source": "figs/P8/p8-12-foam.py", "function": "two_heads", "labels": ["fig:fom-problem-heads"], "sha256": "bf8514fcfb098c9d5d229a018da99827c15daa1dfa55b58caa0cf3b1d3730b6f", "kind": "graph", "alt": "Two graphs of height against time from 0 to 16 minutes. In glass A the liquid rises fast to 29 mm and the top of the foam sinks from 90 to 80 mm. In glass B the liquid rises slowly to 28 mm and the top falls from 90 to 34 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

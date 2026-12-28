@@ -20,7 +20,7 @@ Green teas in a study of 2025 had 11 to 28 mg of caffeine in 200 mL. The detecti
 *The limit.* A litre is five times 200 mL, so the teas have 55 to 140 mg/L. Even the weakest is $55/0.13 = 420$ times above the limit. The limit does not matter. A column with a limit ten times lower would give the same answer.
 
 *The chain.* Our budget is a model: 1 percent for the volume of the cup, 1 percent for the small part, 2 percent for the line of standards, 1 percent for the area. Squares add (@sec:pre-squares):
-$$ u = \sqrt{1^2 + 1^2 + 2^2 + 1^2} = 2.6\ \text{percent} . $$
+$$ u = \sqrt{1^2 + 1^2 + 2^2 + 1^2} = \qty{2.6}{}\ \text{percent} . $$
 
 *The answer.* That is far below 10 percent, so one run of the cup and a line of standards are enough. A second run is still wise. It does not make the number much better, but it catches a blunder.
 
@@ -63,7 +63,7 @@ A five-cent coin of the United States weighs 5.000 g, and the law gives it 75 pe
 *The nickel.* $5.000 \times 0.25 = 1.25$ g.
 
 *The depth.* The X-rays of nickel must come out through the metal above them. One gram of this alloy on one square centimetre weakens them as a strong filter does: the table of NIST gives 62 cm²/g at 7.48 keV [@hubbell2004]. With 8.93 g/cm³ the depth from which a share of $1/e$ still comes out is
-$$ \frac{1}{62 \times 8.93} = 0.0018\ \text{cm} = 18\ \text{µm} . $$
+$$ \frac{1}{62 \times \qty{8.93}{}} = \qty{0.0018}{}\ \text{cm} = 18\ \text{µm} . $$
 
 *Read it.* Nine tenths of the signal come from the upper 41 µm. The coin is 1.95 mm thick, so the instrument sees about a fiftieth of it. For a coin that is the same all through, this is enough. For a coin with layers it is a trap.
 :::

@@ -343,13 +343,13 @@
     vi: mức lí thuyết
   forms:
     en: [levels of theory]
-  home: Q2/02-the-map-of-methods
+  home: Q2/02-the-map-of-methods/01-two-ways-to-cut-corners
   prerequisites: [hartree-fock-method, basis-set, correlation-energy]
 - id: cost-scaling
   term:
     en: cost scaling
     vi: độ tăng chi phí tính
-  home: Q2/02-the-map-of-methods
+  home: Q2/02-the-map-of-methods/05-the-price-list
   prerequisites: [level-of-theory]
 - id: density-functional
   term:
@@ -357,7 +357,7 @@
     vi: phiếm hàm mật độ
   forms:
     en: [density functionals]
-  home: Q2/02-the-map-of-methods
+  home: Q2/02-the-map-of-methods/04-the-density-road
   prerequisites: [electron-density, level-of-theory]
 - id: semiempirical-method
   term:
@@ -365,7 +365,7 @@
     vi: phương pháp bán thực nghiệm
   forms:
     en: [semiempirical methods]
-  home: Q2/02-the-map-of-methods
+  home: Q2/02-the-map-of-methods/02-the-family-of-one-determinant
   prerequisites: [hartree-fock-method, level-of-theory]
 - id: polarization-function
   term:
@@ -373,7 +373,7 @@
     vi: hàm phân cực
   forms:
     en: [polarization functions]
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/04-leaning-and-loose-clouds
   prerequisites: [basis-set]
 - id: diffuse-function
   term:
@@ -381,7 +381,7 @@
     vi: hàm khuếch tán
   forms:
     en: [diffuse functions]
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/04-leaning-and-loose-clouds
   prerequisites: [basis-set]
 - id: basis-set-limit
   term:
@@ -389,13 +389,13 @@
     vi: giới hạn bộ hàm cơ sở
   forms:
     en: [basis set limits]
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/06-to-the-end-of-the-ladder
   prerequisites: [basis-set]
 - id: basis-set-superposition-error
   term:
     en: basis set superposition error
     vi: sai số chồng chập bộ hàm cơ sở
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/05-borrowed-functions
   prerequisites: [basis-set-limit, intermolecular-force]
 - id: geometry-optimization
   term:
@@ -453,7 +453,7 @@
   term:
     en: quasi harmonic correction
     vi: hiệu chỉnh giả điều hoà
-  home: Q2/06-from-one-molecule-to-a-mole
+  home: Q2/06-from-one-molecule-to-a-mole/05-the-soft-ones
   prerequisites: [partition-function, harmonic-oscillator]
 - id: conformer-search
   term:
@@ -461,25 +461,25 @@
     vi: tìm kiếm cấu dạng
   forms:
     en: [conformer searches]
-  home: Q2/07-too-many-shapes
+  home: Q2/07-too-many-shapes/03-search-by-rule-and-by-chance
   prerequisites: [conformer, geometry-optimization]
 - id: conformational-entropy
   term:
     en: conformational entropy
     vi: entropy cấu dạng
-  home: Q2/07-too-many-shapes
+  home: Q2/07-too-many-shapes/04-shares-and-means
   prerequisites: [conformer, entropy, boltzmann-distribution]
 - id: continuum-solvation
   term:
     en: continuum solvation
     vi: mô hình dung môi liên tục
-  home: Q2/08-water-around-it
+  home: Q2/08-water-around-it/02-a-hole-in-a-smooth-sea
   prerequisites: [gibbs-energy, dipole-moment]
 - id: explicit-solvent
   term:
     en: explicit solvent
     vi: dung môi tường minh
-  home: Q2/08-water-around-it
+  home: Q2/08-water-around-it/04-water-by-the-piece
   prerequisites: [hydrogen-bond, continuum-solvation]
 - id: force-field
   term:
@@ -517,13 +517,13 @@
     vi: hệ số hiệu chỉnh
   forms:
     en: [scale factors]
-  home: Q2/10-spectra-from-a-file
+  home: Q2/10-spectra-from-a-file/02-too-high-by-the-same-part
   prerequisites: [normal-mode, anharmonicity]
 - id: chemical-shielding
   term:
     en: chemical shielding
     vi: độ chắn từ
-  home: Q2/10-spectra-from-a-file
+  home: Q2/10-spectra-from-a-file/04-a-shift-from-a-shielding
   prerequisites: [chemical-shift]
 - id: atomic-charge
   term:
@@ -531,13 +531,13 @@
     vi: điện tích nguyên tử riêng phần
   forms:
     en: [atomic charges]
-  home: Q2/11-charges-orbitals-and-stories
+  home: Q2/11-charges-orbitals-and-stories/02-five-ways-to-cut
   prerequisites: [electron-density, dipole-moment]
 - id: electrostatic-potential
   term:
     en: electrostatic potential
     vi: thế tĩnh điện
-  home: Q2/11-charges-orbitals-and-stories
+  home: Q2/11-charges-orbitals-and-stories/04-the-field-around
   prerequisites: [electron-density, atomic-charge]
 - id: benchmark-set
   term:
@@ -545,13 +545,13 @@
     vi: bộ dữ liệu chuẩn
   forms:
     en: [benchmark sets]
-  home: Q2/12-how-wrong-is-it
+  home: Q2/12-how-wrong-is-it/04-the-list-is-not-your-molecule
   prerequisites: [level-of-theory, bias]
 - id: error-cancellation
   term:
     en: error cancellation
     vi: sự triệt tiêu sai số
-  home: Q2/12-how-wrong-is-it
+  home: Q2/12-how-wrong-is-it/03-errors-that-go-away
   prerequisites: [benchmark-set]
 - id: isodesmic-reaction
   term:
@@ -559,5 +559,5 @@
     vi: phản ứng isodesmic
   forms:
     en: [isodesmic reactions]
-  home: Q2/12-how-wrong-is-it
+  home: Q2/12-how-wrong-is-it/03-errors-that-go-away
   prerequisites: [error-cancellation, enthalpy]

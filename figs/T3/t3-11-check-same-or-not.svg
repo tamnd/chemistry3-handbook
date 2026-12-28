@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure t3-11-check-same-or-not from figs/T3/t3-11-check-same-or-not.py, function fig; fig:fpr-check-same -->
-<metadata id="m3-figure">{"name": "t3-11-check-same-or-not", "source": "figs/T3/t3-11-check-same-or-not.py", "function": "fig", "labels": ["fig:fpr-check-same"], "sha256": "385845b52a72d5ca3d763c5f4ae6607430042990e92ec802d84f10fef778181f", "kind": "graph", "alt": "Three pairs of upright bars with thin range lines. Pair 1: 2.0 and 2.2 kilograms, the ranges reach from 1.2 to 3.6 and overlap nearly completely. Pair 2: 1.0 and 2.6 kilograms, the ranges do not meet. Pair 3: 2.2 and 2.8 kilograms, the ranges overlap by about half."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-check-same-or-not", "source": "figs/T3/t3-11-check-same-or-not.py", "function": "fig", "labels": ["fig:fpr-check-same"], "sha256": "208064c10be974d289ab655764378ede45fd16ec946c09af2ae21c26c3f9485e", "kind": "graph", "alt": "Three pairs of upright bars with thin range lines. Pair 1: 2.0 and 2.2 kilograms, the ranges reach from 1.2 to 3.6 and overlap nearly completely. Pair 2: 1.0 and 2.6 kilograms, the ranges do not meet. Pair 3: 2.2 and 2.8 kilograms, the ranges overlap by about half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

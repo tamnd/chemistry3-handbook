@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p9-04-singlet-triplet-gap from figs/P9/p9-04-spins.py, function gap; fig:aft-gap -->
-<metadata id="m3-figure">{"name": "p9-04-singlet-triplet-gap", "source": "figs/P9/p9-04-spins.py", "function": "gap", "labels": ["fig:aft-gap"], "sha256": "daab64706ac787f02d466fa4e6ce7ee91e793c184bcd92ca57862f31f00bed01", "kind": "energy-profile", "alt": "Three pairs of levels on one scale in electronvolts. The triplets stand on one line. The singlet lies 2.018 above it for carbon monoxide, 0.56 for NPB and 0.29 for (BzP)PB. A dotted line close to the bottom shows 0.026, a warm push at 25 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-singlet-triplet-gap", "source": "figs/P9/p9-04-spins.py", "function": "gap", "labels": ["fig:aft-gap"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "energy-profile", "alt": "Three pairs of levels on one scale in electronvolts. The triplets stand on one line. The singlet lies 2.018 above it for carbon monoxide, 0.56 for NPB and 0.29 for (BzP)PB. A dotted line close to the bottom shows 0.026, a warm push at 25 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

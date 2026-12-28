@@ -1,0 +1,14 @@
+key: chai2008
+type: article
+authors: [Jeng-Da Chai, Martin Head-Gordon]
+title: "Long-range corrected hybrid density functionals with damped atom-atom dispersion corrections"
+journal: Physical Chemistry Chemical Physics
+volume: 10
+number: "44"
+pages: "6615-6620"
+year: 2008
+doi: 10.1039/b810189b
+open: false
+note: "Only the abstract was read: a long-range corrected hybrid with an empirical pull between pairs of atoms added, much better than the functional without it for pairs that do not bond."
+uses:
+  Q2/02: "What the functional ωB97X-D is made of."

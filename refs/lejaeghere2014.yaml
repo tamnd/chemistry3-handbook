@@ -1,0 +1,16 @@
+key: lejaeghere2014
+type: article
+authors: [K. Lejaeghere, V. Van Speybroeck, G. Van Oost, S. Cottenier]
+title: "Error Estimates for Solid-State Density-Functional Theory Predictions: An Overview by Means of the Ground-State Elemental Crystals"
+journal: Critical Reviews in Solid State and Materials Sciences
+volume: 39
+number: 1
+pages: "1-24"
+year: 2014
+doi: 10.1080/10408436.2013.772503
+url: https://arxiv.org/abs/1204.2733
+accessed: 2026-12-28
+open: true
+note: "We read the free copy at arXiv in part: the rule for the gap between two energy curves, the first tables with VASP, GPAW and WIEN2k, and the volume that PBE makes too large by 3.6 percent."
+uses:
+  Q2/13: "One number for the gap between two energy curves, and the volumes that PBE makes too large."

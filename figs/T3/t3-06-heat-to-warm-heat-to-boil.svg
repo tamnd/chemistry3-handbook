@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t3-06-heat-to-warm-heat-to-boil from figs/T3/t3-06-heat-to-warm-heat-to-boil.py, function views; fig:nrj-heat-to-warm-heat-to-boil -->
-<metadata id="m3-figure">{"name": "t3-06-heat-to-warm-heat-to-boil", "source": "figs/T3/t3-06-heat-to-warm-heat-to-boil.py", "function": "views", "labels": ["fig:nrj-heat-to-warm-heat-to-boil"], "sha256": "736bc3519852f1a9033d6780dd729e48a696cb44b2da612069294cfd707c3995", "kind": "graph", "alt": "A graph with minutes to the right and the temperature upwards. The line climbs from 20 to 100 °C in 2.8 minutes, then it is flat until 21.6 minutes. The steep part is marked 334 kilojoules, the flat part 2257 kilojoules."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-heat-to-warm-heat-to-boil", "source": "figs/T3/t3-06-heat-to-warm-heat-to-boil.py", "function": "views", "labels": ["fig:nrj-heat-to-warm-heat-to-boil"], "sha256": "51e4e284988b7cc070ae638d0b488398481fef991df73c631effcd22131cb05d", "kind": "graph", "alt": "A graph with minutes to the right and the temperature upwards. The line climbs from 20 to 100 °C in 2.8 minutes, then it is flat until 21.6 minutes. The steep part is marked 334 kilojoules, the flat part 2257 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

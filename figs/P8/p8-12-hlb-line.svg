@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p8-12-hlb-line from figs/P8/p8-12-emulsions.py, function hlb; fig:fom-hlb -->
-<metadata id="m3-figure">{"name": "p8-12-hlb-line", "source": "figs/P8/p8-12-emulsions.py", "function": "hlb", "labels": ["fig:fom-hlb"], "sha256": "c87ecf63dad6064a4cd84ddfb2146afcc2c402db2b44077aa7e8c252c157e560", "kind": "drawing", "alt": "A line from 0 to 20. Bars show the uses: 3 to 6 water in oil, 7 to 9 wetting, 8 to 16 oil in water, 13 to 16 washing, 16 to 18 makes oils dissolve. The left end likes oil, the right end likes water."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-hlb-line", "source": "figs/P8/p8-12-emulsions.py", "function": "hlb", "labels": ["fig:fom-hlb"], "sha256": "68a1be3aaaafcf9d88daa2c22134ef4f2eebcf46a88c4fd8f191cddeb5d428dc", "kind": "drawing", "alt": "A line from 0 to 20. Bars show the uses: 3 to 6 water in oil, 7 to 9 wetting, 8 to 16 oil in water, 13 to 16 washing, 16 to 18 makes oils dissolve. The left end likes oil, the right end likes water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

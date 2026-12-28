@@ -105,7 +105,7 @@ Sort the five sentences in @fig:fal-check-word. For each estimated one, say what
 After both accidents people had to go. In 1986 whole towns were emptied, some of them for good. In 2011 it was 118,000 people who had to go.
 
 ::: figure fig:fal-moving {fig=p10-14-moving-away-has-a-price width=1}
-A house with its lights off, and around it what a person loses who has to leave. The reports name home, work and a good name; the others are ours. A drawing; we show no real house and no real person.
+A house with its lights off, and around it what a person loses who has to leave. The words in bold are named in the report on Japan, the others are ours [@unscear2020annexb]. A drawing; we show no real house and no real person.
 :::
 
 In Japan the consequences for one group were counted. In the nursing homes of the town of Minamisoma lived old people, many of them ill. The staff could not stay, and the residents were taken away in a hurry. In the half year after this 2.7 times as many of them died as in the years before. For them the loss of life through the move was several hundred times that which one would expect from the radiation if they had stayed [@zhao2024].

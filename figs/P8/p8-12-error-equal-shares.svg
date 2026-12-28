@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-12-error-equal-shares from figs/P8/p8-12-end.py, function shares; fig:fom-error-shares -->
-<metadata id="m3-figure">{"name": "p8-12-error-equal-shares", "source": "figs/P8/p8-12-end.py", "function": "shares", "labels": ["fig:fom-error-shares"], "sha256": "5641c53007527b7b89592fa93ac998c91cc30ca02f4206918d4867a91ca54816", "kind": "drawing", "alt": "Three squares. Milk: a few yellow drops in blue water, 4 percent. Mayonnaise: yellow drops pressed into boxes with thin blue walls, 80 percent. Butter: a few blue drops in yellow fat, about 16 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-error-equal-shares", "source": "figs/P8/p8-12-end.py", "function": "shares", "labels": ["fig:fom-error-shares"], "sha256": "8ae006f0176baa9ea4134cc6d91c756e1884cff3238550a72ca233331b9f4001", "kind": "drawing", "alt": "Three squares. Milk: a few yellow drops in blue water, 4 percent. Mayonnaise: yellow drops pressed into boxes with thin blue walls, 80 percent. Butter: a few blue drops in yellow fat, about 16 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

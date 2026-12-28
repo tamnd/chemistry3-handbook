@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
 <!-- figure t3-06-error-electric-is-clean from figs/T3/t3-06-error-electric-is-clean.py, function views; fig:nrj-error-electric-is-clean -->
-<metadata id="m3-figure">{"name": "t3-06-error-electric-is-clean", "source": "figs/T3/t3-06-error-electric-is-clean.py", "function": "views", "labels": ["fig:nrj-error-electric-is-clean"], "sha256": "59d0bf03c77e1649a6f9e546f63dc73ef107336cdb4dc9f1415798096d5b6e5b", "kind": "graph", "alt": "To the right the factor of the grid from 0 to 0.8, upwards kilograms for one kilowatt hour of heat. The gas boiler is a level line at 0.215. The heating wire is a line that rises with the grid, and crosses the boiler at 0.215. The heat pump rises a third as steeply and crosses at 0.645. Three marks on the lower axis are upstate New York, the United Kingdom and Puerto Rico."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-error-electric-is-clean", "source": "figs/T3/t3-06-error-electric-is-clean.py", "function": "views", "labels": ["fig:nrj-error-electric-is-clean"], "sha256": "a88acfe5795490ac068e84fe73359a622120992d8f85b5464fb883ba683a5295", "kind": "graph", "alt": "To the right the factor of the grid from 0 to 0.8, upwards kilograms for one kilowatt hour of heat. The gas boiler is a level line at 0.215. The heating wire is a line that rises with the grid, and crosses the boiler at 0.215. The heat pump rises a third as steeply and crosses at 0.645. Three marks on the lower axis are upstate New York, the United Kingdom and Puerto Rico."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

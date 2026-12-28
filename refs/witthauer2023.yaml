@@ -10,4 +10,5 @@ accessed: 2026-12-28
 open: true
 note: "CC BY 4.0. Only the calibration files of three fibres and one record of the pressure were read. The measurements in animals in the same archive were not opened. The paper was not read."
 uses:
+  P9/99: "Numbers in the tables at the end."
   P9/06: "The lifetimes of a glowing fibre at 14 pressures of oxygen and three temperatures, and seven fits."

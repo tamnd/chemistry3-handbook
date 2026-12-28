@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i3-11-lost-disorder from figs/I3/i3-11-curves.py, function disorder; fig:cbn-disorder -->
-<metadata id="m3-figure">{"name": "i3-11-lost-disorder", "source": "figs/I3/i3-11-curves.py", "function": "disorder", "labels": ["fig:cbn-disorder"], "sha256": "f90f384b502144b4eb39a016b57b4424ecb0830a1b24a3d1d284d920ab66d32c", "kind": "graph", "alt": "Five bars, each of two parts, computed at 185 degrees Celsius in kJ per mol. Heat and lost disorder: first group 64 and 53, second group 57 and 62, in methanol 60 and 55, in dichloromethane 53 and 69, in iodomethane 50 and 76."}</metadata>
+<metadata id="m3-figure">{"name": "i3-11-lost-disorder", "source": "figs/I3/i3-11-curves.py", "function": "disorder", "labels": ["fig:cbn-disorder"], "sha256": "2735c9fc700a9fc5b72ca6edc481aa2f6de62ff88f7c48d4211fec81e5262184", "kind": "graph", "alt": "Five bars, each of two parts, computed at 185 degrees Celsius in kJ per mol. Heat and lost disorder: first group 64 and 53, second group 57 and 62, in methanol 60 and 55, in dichloromethane 53 and 69, in iodomethane 50 and 76."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-12-coat-against-charge from figs/P8/p8-12-coats.py, function coat_against_charge; fig:fom-coat-against-charge -->
-<metadata id="m3-figure">{"name": "p8-12-coat-against-charge", "source": "figs/P8/p8-12-coats.py", "function": "coat_against_charge", "labels": ["fig:fom-coat-against-charge"], "sha256": "f9b6b0d388fff1a476c566e118d2657b532c8e28ae475c30aee9528f3cc723ae", "kind": "graph", "alt": "A graph of energy in kT against the gap between two grains from 0 to 30 nm. The red line, a charge in much salt, goes down all the way to small gaps. The dotted line, the charge in little salt, has a hill of 47 kT near 2 nm. The green line, a coat of 10 nm, rises steeply like a wall when the gap falls below 20 nm."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-coat-against-charge", "source": "figs/P8/p8-12-coats.py", "function": "coat_against_charge", "labels": ["fig:fom-coat-against-charge"], "sha256": "0354c10060e6ce3270d3cdb4ce62ea6999d1b373ef484f66b66246ba59ec5a79", "kind": "graph", "alt": "A graph of energy in kT against the gap between two grains from 0 to 30 nm. The red line, a charge in much salt, goes down all the way to small gaps. The dotted line, the charge in little salt, has a hill of 47 kT near 2 nm. The green line, a coat of 10 nm, rises steeply like a wall when the gap falls below 20 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

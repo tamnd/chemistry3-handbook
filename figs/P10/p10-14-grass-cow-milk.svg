@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="191.07pt" viewBox="0 0 368.18 191.07">
 <!-- figure p10-14-grass-cow-milk from figs/P10/p10-14-field.py, function road; fig:fal-grass -->
-<metadata id="m3-figure">{"name": "p10-14-grass-cow-milk", "source": "figs/P10/p10-14-field.py", "function": "road", "labels": ["fig:fal-grass"], "sha256": "a50aee2e2cc262155eb99aff4f45a957c53045ace7dde276a928233bd8063a97", "kind": "drawing", "alt": "From left to right: a cloud with rain over a wide meadow, a cow that grazes, a milk can, and a throat with the thyroid marked. Arrows join them. Under the meadow: many square metres. Under the can: a few litres. Under the throat: one small gland."}</metadata>
+<metadata id="m3-figure">{"name": "p10-14-grass-cow-milk", "source": "figs/P10/p10-14-field.py", "function": "road", "labels": ["fig:fal-grass"], "sha256": "692208249f5cf1e9a085bdc5b4152d2095b5d201bee820295320b120226c3ea7", "kind": "drawing", "alt": "From left to right: a cloud with rain over a wide meadow, a cow that grazes, a milk can, and a throat with the thyroid marked. Arrows join them. Under the meadow: many square metres. Under the can: a few litres. Under the throat: one small gland."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

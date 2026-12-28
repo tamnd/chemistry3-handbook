@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i3-11-opening-four-doublings from figs/I3/i3-11-curves.py, function opening; fig:cbn-opening -->
-<metadata id="m3-figure">{"name": "i3-11-opening-four-doublings", "source": "figs/I3/i3-11-curves.py", "function": "opening", "labels": ["fig:cbn-opening"], "sha256": "f90f384b502144b4eb39a016b57b4424ecb0830a1b24a3d1d284d920ab66d32c", "kind": "graph", "alt": "Four bars for the speed of a reactor when one partner is doubled. Twice the methanol gives speed 1, twice the carbon monoxide 1, twice the rhodium 2, twice the iodomethane 2. The speed at the start was 1."}</metadata>
+<metadata id="m3-figure">{"name": "i3-11-opening-four-doublings", "source": "figs/I3/i3-11-curves.py", "function": "opening", "labels": ["fig:cbn-opening"], "sha256": "2735c9fc700a9fc5b72ca6edc481aa2f6de62ff88f7c48d4211fec81e5262184", "kind": "graph", "alt": "Four bars for the speed of a reactor when one partner is doubled. Twice the methanol gives speed 1, twice the carbon monoxide 1, twice the rhodium 2, twice the iodomethane 2. The speed at the start was 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

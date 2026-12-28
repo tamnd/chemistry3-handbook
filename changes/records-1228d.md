@@ -1,0 +1,2 @@
+- Fixed: two drawings are what their programs draw today: the pairs of ions in P10 Chapter 5 ("1,000" on the axis) and the empty graph of the lab in Q2 Chapter 8 (a lighter band).
+- Changed: the records of 1,436 drawings are renewed, and the drawings of glycolysis in B2 Chapter 5 come out the same each time. No other drawing changed.

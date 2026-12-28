@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
 <!-- figure t4-09-ladder-of-boiling-points from figs/T4/t4-09-ladder-of-boiling-points.py, function views; fig:crk-ladder-of-boiling-points -->
-<metadata id="m3-figure">{"name": "t4-09-ladder-of-boiling-points", "source": "figs/T4/t4-09-ladder-of-boiling-points.py", "function": "views", "labels": ["fig:crk-ladder-of-boiling-points"], "sha256": "b86aeb358555199b1f1b49fca75ff7ad1f829d4cb836b46f2c581e4d4766c1c1", "kind": "graph", "alt": "An upright scale of temperature from -180 to 20 degrees with the boiling points of methane, ethene, ethane, propene, propane and butane. Hydrogen lies far below at -253. Arrows show the gap of 58 degrees between methane and ethene, of 15 between ethene and ethane and of 5.5 between propene and propane."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-ladder-of-boiling-points", "source": "figs/T4/t4-09-ladder-of-boiling-points.py", "function": "views", "labels": ["fig:crk-ladder-of-boiling-points"], "sha256": "f9bd0d597e91c8b5f67cea60da1756221336575b34b3d5c52c64e4174c7f3781", "kind": "graph", "alt": "An upright scale of temperature from -180 to 20 degrees with the boiling points of methane, ethene, ethane, propene, propane and butane. Hydrogen lies far below at -253. Arrows show the gap of 58 degrees between methane and ethene, of 15 between ethene and ethane and of 5.5 between propene and propane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

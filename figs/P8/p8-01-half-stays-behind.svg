@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p8-01-half-stays-behind from figs/P8/p8-01-half-stays-behind.py, function stays_behind; fig:dro-half-stays-behind -->
-<metadata id="m3-figure">{"name": "p8-01-half-stays-behind", "source": "figs/P8/p8-01-half-stays-behind.py", "function": "stays_behind", "labels": ["fig:dro-half-stays-behind"], "sha256": "09f11b1aada4b3545749bf2cdf754c55c479c22710747f44a12bb1dbf99327b5", "kind": "drawing", "alt": "A large drop hangs from a tube by a thin neck. A dashed line goes through the neck. The part above it is marked as water that stays at the tube, the part below as water that falls on the scale. The outer radius r of the tube is marked."}</metadata>
+<metadata id="m3-figure">{"name": "p8-01-half-stays-behind", "source": "figs/P8/p8-01-half-stays-behind.py", "function": "stays_behind", "labels": ["fig:dro-half-stays-behind"], "sha256": "7f0877a20be7f5f960e3db72e5483717f261d3ce34485e580da4edefe76dbf4b", "kind": "drawing", "alt": "A large drop hangs from a tube by a thin neck. A dashed line goes through the neck. The part above it is marked as water that stays at the tube, the part below as water that falls on the scale. The outer radius r of the tube is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

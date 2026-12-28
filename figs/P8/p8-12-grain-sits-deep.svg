@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-12-grain-sits-deep from figs/P8/p8-12-emulsions.py, function sits; fig:fom-grain-deep -->
-<metadata id="m3-figure">{"name": "p8-12-grain-sits-deep", "source": "figs/P8/p8-12-emulsions.py", "function": "sits", "labels": ["fig:fom-grain-deep"], "sha256": "c87ecf63dad6064a4cd84ddfb2146afcc2c402db2b44077aa7e8c252c157e560", "kind": "graph", "alt": "A graph of the energy to take a ball out of the skin, in thousand kT, against its angle from 0 to 180 degrees. The curve is nearly zero at the ends and has a pointed top of 3.8 at 90 degrees. Three small pictures show a ball mostly in the water at 30 degrees, half and half at 90, and mostly in the oil at 150."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-grain-sits-deep", "source": "figs/P8/p8-12-emulsions.py", "function": "sits", "labels": ["fig:fom-grain-deep"], "sha256": "68a1be3aaaafcf9d88daa2c22134ef4f2eebcf46a88c4fd8f191cddeb5d428dc", "kind": "graph", "alt": "A graph of the energy to take a ball out of the skin, in thousand kT, against its angle from 0 to 180 degrees. The curve is nearly zero at the ends and has a pointed top of 3.8 at 90 degrees. Three small pictures show a ball mostly in the water at 30 degrees, half and half at 90, and mostly in the oil at 150."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

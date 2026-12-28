@@ -49,11 +49,11 @@ Một người học vẽ một chuỗi xoắn ngắn. Bên trên là 5′-AATAA
 ## Hai ý cùng một lúc
 
 ::: exercise exr:dhm-first-bubble {level=2 kind=context views=true}
-Đây là 60 chữ của gen insulin, từ chữ số 530 đến chữ số 589:
+Đây là 60 chữ của gen insulin, từ chữ thứ 530 đến chữ thứ 589:
 
 AGGGGGTCAG GTGCACTTTT TTAAAAAGAA GTTCTCTTGG TCACGTCCTA AAAGTGACCA
 
-1. Đánh dấu dãy dài nhất chỉ gồm A và T. Dãy ấy có bao nhiêu chữ, và là những chữ số mấy?
+1. Đánh dấu dãy dài nhất chỉ gồm A và T. Dãy ấy có bao nhiêu chữ, và là những chữ thứ mấy?
 2. Tính giá trị trung bình của một bậc bên trong dãy này. Làm như thế cho mười một chữ đầu tiên.
 3. Vẽ đoạn này ở 86 °C, với phần mở là hai cung. So nó với @fig:dhm-long-opens.
 4. Xa hơn về bên phải còn một dãy ngắn chỉ gồm A và T. Vì sao chuỗi xoắn không mở ra ở đó trước?
@@ -103,7 +103,7 @@ Tỉ lệ các chuỗi xoắn đã mở cho hai chuỗi xoắn hai mươi cặp 
 :::
 
 ::: exercise exr:dhm-hairpin {level=2 kind=context views=true}
-*Kẹp tóc* là một mạch đơn ghép đôi với chính nó. Gen có các chữ GCATTGTGGAACAATGC, từ chữ số 1294 đến 1310.
+*Kẹp tóc* là một mạch đơn ghép đôi với chính nó. Gen có các chữ GCATTGTGGAACAATGC, từ chữ thứ 1294 đến 1310.
 
 1. Tìm hai đoạn đầu vừa với nhau, và vẽ cái kẹp tóc. Nó có bao nhiêu cặp, và những chữ nào nằm trong vòng?
 2. Cộng các bậc của thân nó. Bỏ qua hai đầu và cái vòng.

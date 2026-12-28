@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure t3-11-three-ways-to-share from figs/T3/t3-11-three-ways-to-share.py, function fig; fig:fpr-three-ways -->
-<metadata id="m3-figure">{"name": "t3-11-three-ways-to-share", "source": "figs/T3/t3-11-three-ways-to-share.py", "function": "fig", "labels": ["fig:fpr-three-ways"], "sha256": "29fd101d008783117316b9b879a91944d3b088265eeb682f64b96339637c9894", "kind": "graph", "alt": "Three bars of the same length, 2.5 kilowatt hours, each cut into chlorine, sodium hydroxide and hydrogen. By mass: 46, 52 and 1 percent. By money: 36, 54 and 10 percent. By moles: 25, 50 and 25 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-three-ways-to-share", "source": "figs/T3/t3-11-three-ways-to-share.py", "function": "fig", "labels": ["fig:fpr-three-ways"], "sha256": "9259620759866a5ecf4f7b3846006a8b1daa49c05c1bae7adb3467f7449c0dd1", "kind": "graph", "alt": "Three bars of the same length, 2.5 kilowatt hours, each cut into chlorine, sodium hydroxide and hydrogen. By mass: 46, 52 and 1 percent. By money: 36, 54 and 10 percent. By moles: 25, 50 and 25 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

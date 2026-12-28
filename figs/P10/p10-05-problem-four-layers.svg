@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p10-05-problem-four-layers from figs/P10/p10-05-problems.py, function four; fig:rys-problem-layers -->
-<metadata id="m3-figure">{"name": "p10-05-problem-four-layers", "source": "figs/P10/p10-05-problems.py", "function": "four", "labels": ["fig:rys-problem-layers"], "sha256": "3362efcdcfa947de5e80bf0bb44171efa70190bd7b1827d210533b671a48b213", "kind": "drawing", "alt": "Four panels with a photon that meets a layer. A: 511 keV, 10 centimetres of water, half layer 7.2 centimetres. B: 662 keV, 1.0 centimetre of lead, half layer 5.5 millimetres. C: 662 keV, 24 centimetres of water, half layer 8.1 centimetres. D: 140.5 keV, 1.0 millimetre of lead, half layer 0.26 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-problem-four-layers", "source": "figs/P10/p10-05-problems.py", "function": "four", "labels": ["fig:rys-problem-layers"], "sha256": "25cf7348a59fe8ccb9a41ada9109313c7667d87ca7d40922e587be69f7e3fa46", "kind": "drawing", "alt": "Four panels with a photon that meets a layer. A: 511 keV, 10 centimetres of water, half layer 7.2 centimetres. B: 662 keV, 1.0 centimetre of lead, half layer 5.5 millimetres. C: 662 keV, 24 centimetres of water, half layer 8.1 centimetres. D: 140.5 keV, 1.0 millimetre of lead, half layer 0.26 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

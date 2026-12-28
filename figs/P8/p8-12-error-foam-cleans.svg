@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p8-12-error-foam-cleans from figs/P8/p8-12-end.py, function cleans; fig:fom-error-foam -->
-<metadata id="m3-figure">{"name": "p8-12-error-foam-cleans", "source": "figs/P8/p8-12-end.py", "function": "cleans", "labels": ["fig:fom-error-foam"], "sha256": "5641c53007527b7b89592fa93ac998c91cc30ca02f4206918d4867a91ca54816", "kind": "drawing", "alt": "Two pictures of a plate with a yellow spot of fat under water with foam on top. Left, arrows go from the foam to the fat, with a red cross. Right, soaps from the water stand at the edge of the fat, which rolls up and lets drops go, with a green hook."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-error-foam-cleans", "source": "figs/P8/p8-12-end.py", "function": "cleans", "labels": ["fig:fom-error-foam"], "sha256": "8ae006f0176baa9ea4134cc6d91c756e1884cff3238550a72ca233331b9f4001", "kind": "drawing", "alt": "Two pictures of a plate with a yellow spot of fat under water with foam on top. Left, arrows go from the foam to the fat, with a red cross. Right, soaps from the water stand at the edge of the fat, which rolls up and lets drops go, with a green hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

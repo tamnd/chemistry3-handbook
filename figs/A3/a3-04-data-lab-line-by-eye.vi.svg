@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-04-data-lab-line-by-eye from figs/A3/a3-04-lab.py, function yellow; fig:grt-by-eye -->
-<metadata id="m3-figure">{"name": "a3-04-data-lab-line-by-eye", "source": "figs/A3/a3-04-lab.py", "function": "yellow", "labels": ["fig:grt-by-eye"], "sha256": "e742d888c739cc16a4056094d854cb5f52260887941aee0a0df91400023d6c45", "kind": "spectrum", "sidecar": "8782fa7181fe85a740b75a6ee037b1eb1da8682d4dc28968cf46929e342c0ac3", "alt": "Dots from 576 to 580 nanometres show two sharp lines. The first has its top at 576.86 and the second at 579.09 nanometres, and they reach about 57,000 and 59,000. Between them the light falls to 32,000, and beside them it lies between 31,000 and 34,000."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-data-lab-line-by-eye", "source": "figs/A3/a3-04-lab.py", "function": "yellow", "labels": ["fig:grt-by-eye"], "sha256": "e742d888c739cc16a4056094d854cb5f52260887941aee0a0df91400023d6c45", "kind": "spectrum", "sidecar": "d89c301df4f46905fe6baa31fa242cf4e3a5148f9c44f3d54c6b632ebbc7c36e", "alt": "Dots from 576 to 580 nanometres show two sharp lines. The first has its top at 576.86 and the second at 579.09 nanometres, and they reach about 57,000 and 59,000. Between them the light falls to 32,000, and beside them it lies between 31,000 and 34,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

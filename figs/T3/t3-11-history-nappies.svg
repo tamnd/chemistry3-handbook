@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure t3-11-history-nappies from figs/T3/t3-11-history-nappies.py, function fig; fig:fpr-history -->
-<metadata id="m3-figure">{"name": "t3-11-history-nappies", "source": "figs/T3/t3-11-history-nappies.py", "function": "fig", "labels": ["fig:fpr-history"], "sha256": "7905e8b5ae86d0a63372d96eb4a371201629aa00cee38df4e0a2a16ffa4ce8cd", "kind": "graph", "alt": "Four lying bars for the first two and a half years of a child, in kilograms of carbon dioxide equivalent. Thrown away 550. Cloth, washed as people did on the average, 570. Cloth with all good habits together 342. Cloth washed at 90 degrees and always dried in the dryer 998. A dashed line goes down from the first bar."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-history-nappies", "source": "figs/T3/t3-11-history-nappies.py", "function": "fig", "labels": ["fig:fpr-history"], "sha256": "6656639168f7a749a7986846fc85662ba7bac4609eec9b38e6fee06e3bede67e", "kind": "graph", "alt": "Four lying bars for the first two and a half years of a child, in kilograms of carbon dioxide equivalent. Thrown away 550. Cloth, washed as people did on the average, 570. Cloth with all good habits together 342. Cloth washed at 90 degrees and always dried in the dryer 998. A dashed line goes down from the first bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

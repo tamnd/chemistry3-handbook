@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-05-problem-four-photons from figs/P10/p10-05-problems.py, function photons; fig:rys-problem-crystal -->
-<metadata id="m3-figure">{"name": "p10-05-problem-four-photons", "source": "figs/P10/p10-05-problems.py", "function": "photons", "labels": ["fig:rys-problem-crystal"], "sha256": "a76ace2473e0dd13b5d78ae8d98ddc763aa17fd503c387a408e2aaf5e803854e", "kind": "drawing", "alt": "A crystal with four photons that come from the left. Photon 1 ends at once and gives 662. Photon 2 is thrown straight back out and gives 477. Photon 3 gives 100 and leaves downwards. Photon 4 gives 300 at one place and 200 at another and leaves on the right."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-problem-four-photons", "source": "figs/P10/p10-05-problems.py", "function": "photons", "labels": ["fig:rys-problem-crystal"], "sha256": "25cf7348a59fe8ccb9a41ada9109313c7667d87ca7d40922e587be69f7e3fa46", "kind": "drawing", "alt": "A crystal with four photons that come from the left. Photon 1 ends at once and gives 662. Photon 2 is thrown straight back out and gives 477. Photon 3 gives 100 and leaves downwards. Photon 4 gives 300 at one place and 200 at another and leaves on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,7 +20,7 @@ A gene with five exons. The first and the last one always stay, and each of the 
 In @fig:rnp-keep there are three exons that may stay or go. Each choice is free of the others. How many messages are possible?
 $$ 2 \times 2 \times 2 = 2^{3} = 8 . $$
 With ten such exons there are $2^{10} = 1024$. In another plan one of several exons is chosen. A gene of the fruit fly has four such groups, with 12, 48, 33 and 2 exons [@schmucker2000; @wikipediaalternativesplicing2026]. It can give
-$$ 12 \times 48 \times 33 \times 2 = 38{,}016 $$
+$$ 12 \times 48 \times 33 \times 2 = \qty{38016}{} $$
 messages. That is more than the fly has genes.
 :::
 

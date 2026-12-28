@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure p8-00-four-parts from figs/P8/p8-00-four-parts.py, function views; fig:p8-four-parts -->
-<metadata id="m3-figure">{"name": "p8-00-four-parts", "source": "figs/P8/p8-00-four-parts.py", "function": "views", "labels": ["fig:p8-four-parts"], "sha256": "9e2ed279338fd6725114ea521cb22d8092498e0534da1c9b8a46b7ca7854ab23", "kind": "map", "alt": "Four boxes from left to right. Part I, Edges, Chapters 1 to 4: a round drop on a line. Part II, Gas on a solid, Chapters 5 to 7: a block with seats, most of them taken, and some molecules on a second layer. Part III, Soap, Chapters 8 and 9: a layer of soap on water and a ball of soap below it. Part IV, Grains in water, Chapters 10 to 13: eleven grains in water."}</metadata>
+<metadata id="m3-figure">{"name": "p8-00-four-parts", "source": "figs/P8/p8-00-four-parts.py", "function": "views", "labels": ["fig:p8-four-parts"], "sha256": "3efc0c40c09c1ab9b1e0af64009d9eed1860597086cf2d0cc48282f978bc5c3d", "kind": "map", "alt": "Four boxes from left to right. Part I, Edges, Chapters 1 to 4: a round drop on a line. Part II, Gas on a solid, Chapters 5 to 7: a block with seats, most of them taken, and some molecules on a second layer. Part III, Soap, Chapters 8 and 9: a layer of soap on water and a ball of soap below it. Part IV, Grains in water, Chapters 10 to 13: eleven grains in water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

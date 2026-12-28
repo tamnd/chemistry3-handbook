@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p10-14-error-one-stuff from figs/P10/p10-14-field.py, function error; fig:fal-error -->
-<metadata id="m3-figure">{"name": "p10-14-error-one-stuff", "source": "figs/P10/p10-14-field.py", "function": "error", "labels": ["fig:fal-error"], "sha256": "a50aee2e2cc262155eb99aff4f45a957c53045ace7dde276a928233bd8063a97", "kind": "drawing", "alt": "Left: a cloud with the words the radioactivity, crossed out. Right: a cloud with four names and their half-lives: xenon-133, 5 days; iodine-131, 8 days; caesium-137, 30 years; strontium-90, 29 years."}</metadata>
+<metadata id="m3-figure">{"name": "p10-14-error-one-stuff", "source": "figs/P10/p10-14-field.py", "function": "error", "labels": ["fig:fal-error"], "sha256": "692208249f5cf1e9a085bdc5b4152d2095b5d201bee820295320b120226c3ea7", "kind": "drawing", "alt": "Left: a cloud with the words the radioactivity, crossed out. Right: a cloud with four names and their half-lives: xenon-133, 5 days; iodine-131, 8 days; caesium-137, 30 years; strontium-90, 29 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

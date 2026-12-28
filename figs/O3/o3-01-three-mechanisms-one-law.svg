@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-01-three-mechanisms-one-law from figs/O3/o3-01-three-mechanisms-one-law.py, function three_mechanisms_one_law; fig:evi-three-mechanisms-one-law -->
-<metadata id="m3-figure">{"name": "o3-01-three-mechanisms-one-law", "source": "figs/O3/o3-01-three-mechanisms-one-law.py", "function": "three_mechanisms_one_law", "labels": ["fig:evi-three-mechanisms-one-law"], "sha256": "ca2f222ea576e61af4eda9ee839c36a544901d1e2be628fcf080df11102f0700", "kind": "energy-profile", "alt": "Three energy profiles that are drawn and not measured. One step: A and B go over one pass to P. A balance first: A and B go over a low pass to the valley of a hidden species I, and then over a high pass to P. A dead end: from A and B a high pass leads to P on the right, and a low pass leads to the valley D on the left, with no way on."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-three-mechanisms-one-law", "source": "figs/O3/o3-01-three-mechanisms-one-law.py", "function": "three_mechanisms_one_law", "labels": ["fig:evi-three-mechanisms-one-law"], "sha256": "cda63b752a4eec790502cf836245bfd5abd3b8ef32116e9e8f08962d5e4b093a", "kind": "energy-profile", "alt": "Three energy profiles that are drawn and not measured. One step: A and B go over one pass to P. A balance first: A and B go over a low pass to the valley of a hidden species I, and then over a high pass to P. A dead end: from A and B a high pass leads to P on the right, and a low pass leads to the valley D on the left, with no way on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

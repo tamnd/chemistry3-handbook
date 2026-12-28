@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-06-check-turn-the-verdict from figs/T3/t3-06-check-turn-the-verdict.py, function views; fig:nrj-check-turn-the-verdict -->
-<metadata id="m3-figure">{"name": "t3-06-check-turn-the-verdict", "source": "figs/T3/t3-06-check-turn-the-verdict.py", "function": "views", "labels": ["fig:nrj-check-turn-the-verdict"], "sha256": "4c6be303a7ecf21a56fccdd33c1e4700dfba7735370d27fc36ea5482c002a6ac", "kind": "graph", "alt": "A falling full curve for a cold way against the strength from 5 to 20 percent. A level broken line stands at 27.5 megajoules, the hot way at 10 percent. The curve crosses the line a little below 10 percent. The crossing is not marked."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-check-turn-the-verdict", "source": "figs/T3/t3-06-check-turn-the-verdict.py", "function": "views", "labels": ["fig:nrj-check-turn-the-verdict"], "sha256": "b4eb2bca02bd111e9db7333b2ffdf911438bd2e9121200ed62f4d56bbe804676", "kind": "graph", "alt": "A falling full curve for a cold way against the strength from 5 to 20 percent. A level broken line stands at 27.5 megajoules, the hot way at 10 percent. The curve crosses the line a little below 10 percent. The crossing is not marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

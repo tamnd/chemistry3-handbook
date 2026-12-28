@@ -1,0 +1,7 @@
+"text 1": "văn bản 1"
+"text 2": "văn bản 2"
+"short reads": "đoạn đọc ngắn"
+"the same heap": "cùng một đống"
+"a long read": "một đoạn đọc dài"
+"B, then R, then C: only text 1 has this": "B, rồi R, rồi C: chỉ văn bản 1 có"
+"Two long bars. The first one has the pieces A, R, B, R, C, R, D, and the second one A, R, C, R, B, R, D; the three pieces R are grey and alike. Between them lies one heap of short snips with arrows to both texts and an equals sign. Below, one long read goes from B through R into C; it has a check mark for the first text and a cross for the second.": "Hai thanh dài. Thanh thứ nhất có các đoạn A, R, B, R, C, R, D, và thanh thứ hai có A, R, C, R, B, R, D; ba đoạn R màu xám và giống nhau. Giữa hai thanh là một đống mẩu ngắn, với các mũi tên đến cả hai văn bản và một dấu bằng. Bên dưới, một đoạn đọc dài đi từ B qua R vào C; nó có dấu móc cho văn bản thứ nhất và dấu chéo cho văn bản thứ hai."

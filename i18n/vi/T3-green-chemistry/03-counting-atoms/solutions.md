@@ -57,7 +57,7 @@ reviewed_by: ""
 - *(a)* Phần đi vào mà không trở lại là $50 + 30 + 0{,}1 = 80{,}1$ kg. Chất thải là 40,1 kg, nên $E = 1{,}0$.
 - *(b)* Thêm 20 kg dung môi: $60{,}1/40 = 1{,}5$.
 - *(c)* Thêm 600 kg nước: $660{,}1/40 = 16{,}5$. PMI là $700{,}1/40 = 17{,}5$, hơn E một đơn vị.
-- *(d)* Theo khối lượng, nước là phần lớn nhất, rồi đến chất phản ứng, rồi đến dung môi. Nếu đọc (c) thì bạn bắt tay vào phần nước. Nếu đọc (a) thì bạn không biết là có nước. Cả hai câu trả lời đều tốt, nhưng chúng trả lời hai câu hỏi. Chất xúc tác với 0,1 kg có thể bỏ qua trong bản tính này, trừ khi nó là một kim loại hiếm hoặc một chất độc.
+- *(d)* Theo khối lượng, nước là phần lớn nhất, rồi đến chất phản ứng, rồi đến dung môi. Nếu đọc (c) thì bạn bắt tay vào phần nước. Nếu đọc (a) thì bạn không biết là có nước. Cả hai câu trả lời đều tốt, nhưng chúng trả lời hai câu hỏi. Chất xúc tác với 0,1 kg có thể bỏ qua trong bảng cân đối này, trừ khi nó là một kim loại hiếm hoặc một chất độc.
 :::
 
 ::: solution exr:cta-back-and-forth

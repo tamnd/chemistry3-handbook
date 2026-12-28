@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p8-12-check-salt-and-coat from figs/P8/p8-12-coats.py, function check_salt; fig:fom-check-coat -->
-<metadata id="m3-figure">{"name": "p8-12-check-salt-and-coat", "source": "figs/P8/p8-12-coats.py", "function": "check_salt", "labels": ["fig:fom-check-coat"], "sha256": "f9b6b0d388fff1a476c566e118d2657b532c8e28ae475c30aee9528f3cc723ae", "kind": "drawing", "alt": "Three glasses with the same dark grains in water, each with a spoon of salt above it. In the first glass the grains have red minus signs, in the second long green chains, in the third chains so short that they are hardly seen."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-check-salt-and-coat", "source": "figs/P8/p8-12-coats.py", "function": "check_salt", "labels": ["fig:fom-check-coat"], "sha256": "0354c10060e6ce3270d3cdb4ce62ea6999d1b373ef484f66b66246ba59ec5a79", "kind": "drawing", "alt": "Three glasses with the same dark grains in water, each with a spoon of salt above it. In the first glass the grains have red minus signs, in the second long green chains, in the third chains so short that they are hardly seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

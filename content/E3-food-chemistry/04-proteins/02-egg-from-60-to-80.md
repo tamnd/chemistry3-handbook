@@ -67,7 +67,7 @@ An egg of 60 g is nearly a ball with a radius of 2.4 cm. How long does heat need
 
 *A scale first.* For a ball of radius $R$ the solution of the same equation has one time in it that rules everything after the first minutes:
 
-$$ \tau = \frac{R^2}{\pi^2 \alpha} = \frac{(0.024\ \text{m})^2}{\pi^2 \times 1.4 \times 10^{-7}\ \text{m}^2/\text{s}} = 420\ \text{s} $$
+$$ \tau = \frac{R^2}{\pi^2 \alpha} = \frac{(\qty{0.024}{}\ \text{m})^2}{\pi^2 \times \qty{1.4}{} \times 10^{-7}\ \text{m}^2/\text{s}} = 420\ \text{s} $$
 
 This is 7 minutes. In each $\tau$ the distance to the goal falls to about a third. So minutes are the right scale: not seconds, not hours.
 

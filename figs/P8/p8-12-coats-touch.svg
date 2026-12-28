@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.27pt" height="191.07pt" viewBox="0 0 364.27 191.07">
 <!-- figure p8-12-coats-touch from figs/P8/p8-12-coats.py, function coats_touch; fig:fom-coats-touch -->
-<metadata id="m3-figure">{"name": "p8-12-coats-touch", "source": "figs/P8/p8-12-coats.py", "function": "coats_touch", "labels": ["fig:fom-coats-touch"], "sha256": "f9b6b0d388fff1a476c566e118d2657b532c8e28ae475c30aee9528f3cc723ae", "kind": "particles", "alt": "The edges of two grey grains with long green chains that stand on them. In the middle the chains of both sides lie in one lens, which has a darker ground. Blue arrows go from above and below into the lens, and two orange arrows push the grains apart."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-coats-touch", "source": "figs/P8/p8-12-coats.py", "function": "coats_touch", "labels": ["fig:fom-coats-touch"], "sha256": "0354c10060e6ce3270d3cdb4ce62ea6999d1b373ef484f66b66246ba59ec5a79", "kind": "particles", "alt": "The edges of two grey grains with long green chains that stand on them. In the middle the chains of both sides lie in one lens, which has a darker ground. Blue arrows go from above and below into the lens, and two orange arrows push the grains apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

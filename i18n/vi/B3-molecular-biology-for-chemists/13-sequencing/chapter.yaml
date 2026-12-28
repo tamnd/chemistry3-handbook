@@ -1,0 +1,11 @@
+title: Giải trình tự
+budget: 40
+concepts: [dna-sequencing, sequencing-read, sequencing-coverage]
+figures: [b3-13-opening-snips-of-a-book, b3-13-three-views-reading, b3-13-one-oh-less, b3-13-stopped-at-each-letter, b3-13-ladder-to-text, b3-13-check-read-the-ladder, b3-13-how-far-it-reaches, b3-13-trace-in-four-colours, b3-13-stopper-that-can-be-undone, b3-13-dots-in-four-frames, b3-13-out-of-step, b3-13-quality-in-tens, b3-13-check-dots, b3-13-strand-in-a-hole, b3-13-turn-the-pore, b3-13-steps-in-a-current, b3-13-same-letter-ten-times, b3-13-two-traces-side-by-side, b3-13-check-pore, b3-13-rain-on-a-line, b3-13-unread-letters, b3-13-votes, b3-13-snips-to-text, b3-13-repeat-longer-than-a-read, b3-13-check-two-orders, b3-13-price-and-years, b3-13-paper-snips, b3-13-data-twelve-reads, b3-13-data-errors-of-a-pore, b3-13-error-from-first-to-last, b3-13-summary-sequencing, b3-13-problem-ladder, b3-13-problem-two-peaks, b3-13-problem-a-gap]
+sources: [bentley2008, blattner1997, delahaye2021, ena2020lambda, enalambda2026, goyal2014, haskelittah2020, ihgsc2001, jain2026, lander1988, li2018minimap, nurk2022, pdb4uv3, prober1987, sanger1977, sanger1977phix, sanger1982, teng2018, wikipediahumangenomeproject2026, wikipediaphix2026, wikipediaphred2026, wikipediasanger2026, wikipediasangersequencing2026]
+sims: []
+data: [insulin-gene, pore-reads]
+source: content/B3-molecular-biology-for-chemists/13-sequencing/chapter.yaml
+source_hash: 9a29b812
+translator: agent:vi-2026-12
+reviewed_by: ""

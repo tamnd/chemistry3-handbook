@@ -86,7 +86,7 @@ One answer scatters by 3.2 mg/L. *Is this a shame for five groups of students?* 
 
 F3 has a rule of thumb (@mod:man-horwitz). William Horwitz looked at trials in which many laboratories got the same sample. How far they differed hung mostly on the *mass fraction* $C$, and hardly on the substance or the method:
 
-$$ \frac{s_R}{\text{mean}} = 2^{\,1 - 0.5 \log_{10} C}\ \text{percent} . $$ {#eq:vad-horwitz}
+$$ \frac{s_R}{\text{mean}} = 2^{\,1 - \qty{0.5}{} \log_{10} C}\ \text{percent} . $$ {#eq:vad-horwitz}
 
 ::: figure fig:vad-horn {fig=a3-13-rule-of-the-horn width=1}
 The rule of thumb, drawn to both sides of the mean of all laboratories, so that it looks like a horn. The green dot shows how far one group scatters for the tonic water.

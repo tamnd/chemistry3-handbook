@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p9-06-warm-tells-too from figs/P9/p9-06-pairs.py, function warm; fig:qch-warm -->
-<metadata id="m3-figure">{"name": "p9-06-warm-tells-too", "source": "figs/P9/p9-06-pairs.py", "function": "warm", "labels": ["fig:qch-warm"], "sha256": "b3dba20a196f10552a70075cb9cebc343cb8df910cc33f6c32ac5bbfc5a294e7", "kind": "graph", "alt": "Two sketches of the old glow divided by the new one against the partner. Left, collisions: the warm line is steeper than the cold one. Right, pairs: the warm line is flatter than the cold one."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-warm-tells-too", "source": "figs/P9/p9-06-pairs.py", "function": "warm", "labels": ["fig:qch-warm"], "sha256": "8f02c819ca2ab095b4e380d67aad3046c1f0c9819026c7d0f5f205e7d4308939", "kind": "graph", "alt": "Two sketches of the old glow divided by the new one against the partner. Left, collisions: the warm line is steeper than the cold one. Right, pairs: the warm line is flatter than the cold one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

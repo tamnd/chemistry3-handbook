@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.03pt" height="202.47pt" viewBox="0 0 365.03 202.47">
 <!-- figure t3-06-lamp-account from figs/T3/t3-06-lamp-account.py, function views; fig:nrj-lamp-account -->
-<metadata id="m3-figure">{"name": "t3-06-lamp-account", "source": "figs/T3/t3-06-lamp-account.py", "function": "views", "labels": ["fig:nrj-lamp-account"], "sha256": "d85bfe708f8f09e5f204d31c7fb9b443d6757e98a576ec531e3dc23e480fffc9", "kind": "graph", "alt": "Both axes go in steps of ten. Three straight parallel lines fall from the left to the right, for lamps with 10, 50 and 90 percent. On the line for 50 percent three points are marked: 98 kilowatt hours at 0.01, 9.8 at 0.1 and 0.98 at 1."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-lamp-account", "source": "figs/T3/t3-06-lamp-account.py", "function": "views", "labels": ["fig:nrj-lamp-account"], "sha256": "2aab3ab12ef98b422d95a0ad284227081b7998148afba0ea03c2d48444b205cb", "kind": "graph", "alt": "Both axes go in steps of ten. Three straight parallel lines fall from the left to the right, for lamps with 10, 50 and 90 percent. On the line for 50 percent three points are marked: 98 kilowatt hours at 0.01, 9.8 at 0.1 and 0.98 at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

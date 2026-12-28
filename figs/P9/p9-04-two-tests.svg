@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-04-two-tests from figs/P9/p9-04-traps.py, function tests; fig:aft-tests -->
-<metadata id="m3-figure">{"name": "p9-04-two-tests", "source": "figs/P9/p9-04-traps.py", "function": "tests", "labels": ["fig:aft-tests"], "sha256": "8ef99912bccf3064169109202f63b49e22511cfdbc8b8e6277f6de9291df382a", "kind": "drawing", "alt": "A table of two tests and two answers. Make it warmer: a triplet gets dimmer, a trap gets brighter and is dark sooner. Let air in: a triplet in a liquid is put out, a trap in a crystal shines as before. Beside each answer a small light before and after."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-two-tests", "source": "figs/P9/p9-04-traps.py", "function": "tests", "labels": ["fig:aft-tests"], "sha256": "d34946b63ccd5be7cd5773dadee4d53f28e5bc31c7f73284bb865397270b99ce", "kind": "drawing", "alt": "A table of two tests and two answers. Make it warmer: a triplet gets dimmer, a trap gets brighter and is dark sooner. Let air in: a triplet in a liquid is put out, a trap in a crystal shines as before. Beside each answer a small light before and after."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

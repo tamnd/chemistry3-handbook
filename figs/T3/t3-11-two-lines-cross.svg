@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.67pt" height="226.87pt" viewBox="0 0 374.67 226.87">
 <!-- figure t3-11-two-lines-cross from figs/T3/t3-11-two-lines-cross.py, function fig; fig:fpr-two-lines -->
-<metadata id="m3-figure">{"name": "t3-11-two-lines-cross", "source": "figs/T3/t3-11-two-lines-cross.py", "function": "fig", "labels": ["fig:fpr-two-lines"], "sha256": "7bd29aa0f1c34f104ff5f0bfa89514ecb8e5a7405f3ae4acf9373706de241210", "kind": "graph", "alt": "Two straight lines against the number of uses from 0 to 60. Paper cups: from zero to 1.8 kilograms. The china cup: from 0.30 to 1.5 kilograms, a flatter line. They cross after 30 uses at 0.90 kilograms."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-two-lines-cross", "source": "figs/T3/t3-11-two-lines-cross.py", "function": "fig", "labels": ["fig:fpr-two-lines"], "sha256": "5ab9bb94108f76b098b35475e84aade104df2ef2e81d4bd0da5ae85a144351f2", "kind": "graph", "alt": "Two straight lines against the number of uses from 0 to 60. Paper cups: from zero to 1.8 kilograms. The china cup: from 0.30 to 1.5 kilograms, a flatter line. They cross after 30 uses at 0.90 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

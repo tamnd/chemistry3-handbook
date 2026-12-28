@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-06-a-day-of-a-grid from figs/T3/t3-06-a-day-of-a-grid.py, function views; fig:nrj-a-day-of-a-grid -->
-<metadata id="m3-figure">{"name": "t3-06-a-day-of-a-grid", "source": "figs/T3/t3-06-a-day-of-a-grid.py", "function": "views", "labels": ["fig:nrj-a-day-of-a-grid"], "sha256": "172a142654b451327edd42598da57074bed3469cd5157bb1ecf6e15de7467e9c", "kind": "graph", "alt": "A line of steps over the 24 hours of a day. It stays near 75 grams after midnight, falls to 48 at four in the morning, climbs to 140 at eight, dips to 112 before noon, and reaches 215 at half past seven in the evening. A broken level line marks the mean, 141."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-a-day-of-a-grid", "source": "figs/T3/t3-06-a-day-of-a-grid.py", "function": "views", "labels": ["fig:nrj-a-day-of-a-grid"], "sha256": "55f470de0b42ee6c30b5f30de7d9ac880bde602917192b16f9d5f7887d11f1a3", "kind": "graph", "alt": "A line of steps over the 24 hours of a day. It stays near 75 grams after midnight, falls to 48 at four in the morning, climbs to 140 at eight, dips to 112 before noon, and reaches 215 at half past seven in the evening. A broken level line marks the mean, 141."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

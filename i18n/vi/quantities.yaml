@@ -1153,7 +1153,7 @@ twist: số vòng xoắn quanh trục
 writhe: số vòng uốn của trục
 share of missing or added turns: tỉ lệ số vòng thiếu hoặc thừa
 mutations for a letter and a copying: số đột biến trên một chữ cái và một lần sao chép
-speed of a machine: tốc độ của một bộ máy phân tử
+speed of a machine: tốc độ của một cỗ máy phân tử
 dissociation constant of a repressor from its place: hằng số phân li của protein ức chế khỏi vị trí gắn
 weight of a state: trọng số của một trạng thái
 share of the time in a state: tỉ lệ thời gian ở một trạng thái
@@ -1396,8 +1396,8 @@ computed value minus reference: giá trị tính trừ giá trị tham chiếu
 mean error: sai số trung bình
 mean absolute error: sai số tuyệt đối trung bình
 root of the mean square of the errors: căn của trung bình bình phương sai số
-persistence length: độ dài bền
-share of wrong letters, or of the errors that pass a test: phần chữ sai, hoặc phần lỗi lọt qua một lần kiểm tra
+persistence length: độ dài giữ hướng
+share of wrong letters, or of the errors that pass a test: tỉ lệ chữ sai, hoặc tỉ lệ lỗi lọt qua một phép thử
 chance that a letter of a read is wrong: xác suất để một chữ của một đoạn đọc bị sai
 
 # T6 Chemical Reaction Engineering
@@ -1436,7 +1436,7 @@ binding constant of a wrong partner: hằng số liên kết của phân tử sa
 rate constant at a second temperature: hằng số tốc độ ở nhiệt độ thứ hai
 chance that a new cell has a change: xác suất một tế bào mới mang một thay đổi
 how many times faster a wrong partner falls off: số lần phân tử sai rời ra nhanh hơn phân tử đúng
-chance that a word is a stop word: xác suất một bộ ba là bộ ba kết thúc
+chance that a word is a stop word: xác suất một từ là từ kết thúc
 radius of a circle of the strand: bán kính một vòng của sợi
 rate constant at a first temperature: hằng số tốc độ ở nhiệt độ thứ nhất
 chance that a chain ends at a letter: xác suất một chuỗi dừng lại ở một chữ
@@ -1594,6 +1594,8 @@ cross-section of a nucleus for one reaction: tiết diện của hạt nhân đ�
 particles that cross an area in each second: số hạt đi qua một đơn vị diện tích trong mỗi giây
 yield of a fission product: hiệu suất của một sản phẩm phân hạch
 enthalpy of adsorption: enthalpy hấp phụ
+dead time of a counter: thời gian chết của máy đếm
+counts that the background gives on the average: số đếm trung bình do nền gây ra
 amount of a substance in a pool: lượng chất trong một bể
 amount that runs through a pool in each second: lượng chất chảy qua một bể trong mỗi giây
 time of a pool, its amount divided by the stream through it: thời gian của một bể, bằng lượng chất chia cho dòng chảy qua

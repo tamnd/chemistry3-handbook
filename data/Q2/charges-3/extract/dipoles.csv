@@ -1,0 +1,3 @@
+set,structure,functions,energy_Eh,x_D,y_D,z_D
+sto-3g,water,7,-75.31540345,-0.0000,-0.0000,1.6636
+6-31g*,water,18,-76.40702405,0.0000,-0.0000,2.0871

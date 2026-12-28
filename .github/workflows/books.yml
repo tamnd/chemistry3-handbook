@@ -49,6 +49,12 @@ jobs:
           ref: ${{ inputs.tag && format('refs/tags/{0}', inputs.tag) || '' }} # empty: the commit of the run
           persist-credentials: false
           fetch-depth: 0 # the version comes from the tags
+      - name: Let gh try again while the network fails (scripts/gh-again.sh)
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin"
+          git show "$GITHUB_SHA:scripts/gh-again.sh" >"$RUNNER_TEMP/bin/gh" # from the commit of this run: an old tag does not have it
+          chmod +x "$RUNNER_TEMP/bin/gh"
+          echo "$RUNNER_TEMP/bin" >>"$GITHUB_PATH"
       - name: Look for a written chapter
         id: look
         run: |
@@ -98,6 +104,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: chb release "$TAG" --repo "$GITHUB_REPOSITORY"
+      - name: Keep the built books when the release failed
+        if: failure() && steps.look.outputs.chapter == 'yes' && env.TAG != ''
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: books-${{ env.TAG }}
+          path: .cache/release # the PDF and EPUB files and the notes of the release
+          include-hidden-files: true
+          if-no-files-found: ignore # the check stopped the run before the first book
+          compression-level: 0
+          retention-days: 3
       - name: Add the programs of the books and their data to the release
         if: steps.look.outputs.chapter == 'yes' && env.TAG != ''
         env:

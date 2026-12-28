@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i3-11-crowd-makes-it-straight from figs/I3/i3-11-curves.py, function crowd; fig:cbn-crowd -->
-<metadata id="m3-figure">{"name": "i3-11-crowd-makes-it-straight", "source": "figs/I3/i3-11-curves.py", "function": "crowd", "labels": ["fig:cbn-crowd"], "sha256": "f90f384b502144b4eb39a016b57b4424ecb0830a1b24a3d1d284d920ab66d32c", "kind": "graph", "alt": "The share of the straight aldehyde in percent against the difference of two passes in kJ per mol, computed for 25 degrees Celsius. Points: ratio 1.8 at 1.5 and 64 percent, 4.2 at 3.6 and 81 percent, 10 at 5.7 and 91 percent, 24 at 7.9 and 96 percent, 60 at 10.1 and 98.4 percent."}</metadata>
+<metadata id="m3-figure">{"name": "i3-11-crowd-makes-it-straight", "source": "figs/I3/i3-11-curves.py", "function": "crowd", "labels": ["fig:cbn-crowd"], "sha256": "2735c9fc700a9fc5b72ca6edc481aa2f6de62ff88f7c48d4211fec81e5262184", "kind": "graph", "alt": "The share of the straight aldehyde in percent against the difference of two passes in kJ per mol, computed for 25 degrees Celsius. Points: ratio 1.8 at 1.5 and 64 percent, 4.2 at 3.6 and 81 percent, 10 at 5.7 and 91 percent, 24 at 7.9 and 96 percent, 60 at 10.1 and 98.4 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

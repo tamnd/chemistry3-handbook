@@ -1,0 +1,58 @@
+program,place_in_file,label,crystals,mean_meV,median_meV,largest_meV
+ABINIT,1,Abinit version 7.11.8 with norm-conserving pseudo_dojo_ONCVPSP 0.1,70,0.66,0.47,2.01
+ABINIT,2,Abinit version 7.10.2 with PAW GPAW 0.9 (ecut = 80 Ha),68,1.28,0.71,6.65
+ABINIT,3,Abinit version 7.10.2 with JTH PAW potentials v0.2,71,0.58,0.29,4.86
+ABINIT,4,Abinit version 7.10.2 with HGHk pseudopotentials (semicore if available),70,2.18,0.92,15.68
+ABINIT,5,Abinit version 7.10.2 with HGHk pseudopotentials,70,6.36,1.29,55.71
+ABINIT,6,Abinit version 7.10.2 with PAW GBRV 1.2,63,0.83,0.49,3.84
+ABINIT,7,Abinit version 7.7.3 with JTH PAW potentials v0.2,71,0.56,0.34,2.10
+ABINIT,8,Abinit version 7.5.3 with JTH PAW potentials v0.1,71,1.19,0.60,4.76
+ABINIT,9,Abinit version 7.2.0 with PAW GBRV 1.0,63,0.97,0.49,6.78
+ABINIT,10,Abinit version 7.1.2 PAW potentials GPAW 0.9 (ecut = 40 Ha),68,1.30,0.71,6.89
+ABINIT,11,Abinit version 7.1.2 PAW potentials GPAW 0.9 (ecut = 20 Ha),68,1.31,0.71,6.79
+ABINIT,12,Abinit version 7.6.4 potentials GGA_FHI,69,13.46,5.84,310.94
+ABINIT,13,Abinit version 5.4.4p potentials GGA_FHI,70,14.49,6.27,239.34
+BigDFT,1,"BigDFT with HGHk, HGHk-semicore and NLCC pseudopotentials",57,1.04,0.41,4.42
+BigDFT,2,"BigDFT with HGHk, HGHk-semicore and NLCC pseudopotentials",57,1.20,0.67,4.42
+CASTEP,1,CASTEP with norm-conserving Schlipf-Gygi ONCVPSP pseudopotentials 2015-05-20,68,1.44,0.69,20.79
+CASTEP,2,CASTEP with norm-conserving Schlipf-Gygi ONCVPSP pseudopotentials 2015-01-24,68,1.46,0.68,20.79
+CASTEP,3,CASTEP with GBRV 1.4 ultrasoft pseudopotentials,63,1.06,0.63,5.51
+CASTEP,4,CASTEP with set of OTFG pseudopotentials of version 9.0,71,0.47,0.35,2.42
+CASTEP,5,CASTEP with OTFG pseudopotentials of version 8.0,68,0.47,0.40,1.64
+CASTEP,6,CASTEP with OTFG pseudopotentials of version 7.0,67,2.45,1.23,47.18
+CASTEP,7,CASTEP with Materials Studio OTFG pseudopotentials,68,3.44,1.55,24.83
+CASTEP,8,CASTEP with ultrasoft Vanderbilt pseudopotentials,62,6.45,2.56,50.65
+DACAPO,1,DACAPO version 2.7.16,51,6.24,2.80,33.64
+Elk,1,ELK-3.1.5,71,0.26,0.21,1.11
+exciting,1,Exciting development version,71,0.21,0.13,2.10
+FHI-aims,1,FHI-aims with tier2 basis (relativistic zora scalar 1e-12),71,0.36,0.19,2.02
+FHI-aims,2,FHI-aims with tier2 basis (relativistic atomic_zora scalar),71,0.22,0.14,2.05
+FHI-aims,3,FHI-aims with really tight basis (relativistic atomic_zora scalar),71,0.55,0.45,2.34
+FHI-aims,4,FHI-aims with tight basis (relativistic atomic_zora scalar),71,0.55,0.42,2.34
+FHI-aims,5,FHI-aims with light basis (relativistic atomic_zora scalar),71,2.40,1.29,13.88
+FLEUR,1,FLEUR 0.26,71,0.49,0.23,2.60
+FPLO,1,"FPLO 14.00 default generic triple valence double polarization + f, fixed cutoff (good for ultra soft lattices)",71,0.90,0.48,4.73
+FPLO,2,FPLO 14.00 generic triple valence double polarization + f,68,0.98,0.81,2.96
+FPLO,3,FPLO 14.00 default,68,3.92,3.37,13.93
+GPAW,1,GPAW version 0.10.0 setups 0.9 plane-wave-based,68,1.46,0.91,7.44
+GPAW,2,GPAW version 0.10.0 setups 0.9 grid-based,68,1.45,0.85,7.36
+GPAW,3,GPAW version 0.9.0 setups 0.9 plane-wave-based,68,1.48,0.92,7.51
+GPAW,4,grid-based GPAW version 0.8.0 setups 0.6,60,3.80,1.19,22.41
+OpenMX,1,OpenMX version 3.7 database 2013,71,2.03,1.28,7.63
+Quantum ESPRESSO,1,QE with 1.0.0 PAW PSlibrary potentials,69,0.83,0.43,11.00
+Quantum ESPRESSO,2,QE with SSSP Accuracy mixed potential library,70,0.31,0.18,2.46
+Quantum ESPRESSO,3,QE with SSSP Efficiency mixed potential library,70,0.46,0.23,3.62
+Quantum ESPRESSO,4,Quantum ESPRESSO with GBRV 1.4 pseudopotentials,62,0.99,0.52,6.06
+Quantum ESPRESSO,5,Quantum ESPRESSO with SG15_ONCV pseudopotentials,67,1.35,0.49,21.08
+Quantum ESPRESSO,6,Quantum ESPRESSO with 0.3.1 PAW potentials,68,1.79,0.99,11.01
+Quantum ESPRESSO,7,Quantum ESPRESSO with GBRV 1.2 pseudopotentials,62,0.99,0.54,6.07
+RSPt,1,RSPt version 1904,71,0.79,0.64,2.44
+RSPt,2,RSPt version 1672,71,0.84,0.74,2.44
+VASP,1,VASP calculations with GW potentials released in 2015 (5.4),66,0.38,0.26,2.30
+VASP,2,VASP version 5.4 potentials 2015,71,0.71,0.45,3.48
+VASP,3,VASP version 5.2.12 GW potentials 2012 (hard potential for H),66,0.76,0.47,3.88
+VASP,4,"VASP version 5.2.12 potentials 2012 (hard potentials for molecular crystals, P and Si)",71,0.68,0.45,3.48
+VASP,5,VASP version 5.2.2 potentials 2010,71,2.08,0.77,10.45
+WIEN2k,1,WIEN2k version 13.1 (reduced RMT) calcDelta package version 3.0,71,0.00,0.00,0.00
+WIEN2k,2,WIEN2k version 11.1 (increased accuracy),71,1.19,0.45,5.65
+WIEN2k,3,WIEN2k version 11.1,71,1.25,0.61,5.65

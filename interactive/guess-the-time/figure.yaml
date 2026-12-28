@@ -1,0 +1,59 @@
+# Q2, chapter 2. The time of a larger job by the law t = c K^p, from a small run of one minute. The powers are 3 for PBE, 4 for a hybrid, 5 for MP2 and 7 for CCSD(T).
+# There is no measured time in it. The checks are powers divided by 60, computed by an own program with exact fractions. The still picture is figs/Q2/q2-02-guess-the-time.py.
+inputs:
+  - key: method
+    label: {en: "Method (1 PBE, 2 B3LYP, 3 MP2, 4 CCSD(T))", vi: "Phương pháp (1 PBE, 2 B3LYP, 3 MP2, 4 CCSD(T))"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: size
+    label: {en: "How many times as large", vi: "Lớn gấp mấy lần"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 2
+readout:
+  - key: power
+    label: {en: "Power", vi: "Lũy thừa"}
+    unit: ""
+    digits: 0
+  - key: hours
+    label: {en: "Time of one energy", vi: "Thời gian tính một năng lượng"}
+    unit: "h"
+    digits: 2
+say:
+  hour:
+    en: "Not more than an hour. You can wait for it."
+    vi: "Không quá một giờ. Ta có thể ngồi chờ."
+  day:
+    en: "Not more than a day. Start it in the evening."
+    vi: "Không quá một ngày. Hãy cho chạy vào buổi tối."
+  month:
+    en: "Days or weeks for one energy. Ask first whether a cheaper method answers the question."
+    vi: "Nhiều ngày hoặc nhiều tuần cho một năng lượng. Trước hết hãy hỏi liệu một phương pháp rẻ hơn có trả lời được không."
+  year:
+    en: "Months. Nobody waits so long for one number. Take a cheaper method or a smaller model of the molecule."
+    vi: "Nhiều tháng. Không ai chờ lâu như vậy cho một con số. Hãy chọn phương pháp rẻ hơn hoặc mô hình phân tử nhỏ hơn."
+  never:
+    en: "More than a year. A faster computer helps little here. Take another method."
+    vi: "Hơn một năm. Máy tính nhanh hơn giúp được rất ít. Hãy chọn phương pháp khác."
+checks:
+  - in: {method: 1, size: 1}
+    out: {power: 3, hours: 0.0166666666667, say: hour}
+  - in: {method: 2, size: 2}
+    out: {power: 4, hours: 0.266666666667, say: hour}
+  - in: {method: 4, size: 2}
+    out: {power: 7, hours: 2.13333333333, say: day}
+  - in: {method: 3, size: 2.5}
+    out: {power: 5, hours: 1.62760416667, say: day}
+  - in: {method: 1, size: 10}
+    out: {power: 3, hours: 16.6666666667, say: day}
+  - in: {method: 4, size: 4.5}
+    out: {power: 7, hours: 622.782421875, say: month}
+  - in: {method: 3, size: 10}
+    out: {power: 5, hours: 1666.66666667, say: year}
+  - in: {method: 4, size: 7.5}
+    out: {power: 7, hours: 22247.3144531, say: never}
+  - in: {method: 4, size: 10}
+    out: {power: 7, hours: 166666.666667, say: never}

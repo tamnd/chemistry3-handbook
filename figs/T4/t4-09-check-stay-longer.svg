@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="162.07pt" viewBox="0 0 339.92 162.07">
 <!-- figure t4-09-check-stay-longer from figs/T4/t4-09-check-stay-longer.py, function views; fig:crk-check-stay-longer -->
-<metadata id="m3-figure">{"name": "t4-09-check-stay-longer", "source": "figs/T4/t4-09-check-stay-longer.py", "function": "views", "labels": ["fig:crk-check-stay-longer"], "sha256": "450f60ee41135d478f484a079758f73f60d75e7be4927755008e8ff07402526d", "kind": "graph", "alt": "A curve of the ethene from one tube against the time. It climbs, has a top and falls slowly. A lies on the climb, B on the top and C on the falling part."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-check-stay-longer", "source": "figs/T4/t4-09-check-stay-longer.py", "function": "views", "labels": ["fig:crk-check-stay-longer"], "sha256": "fcfa51afb6b544c293bf923167fcc2ab78a677244efef9505df99e1d798e5680", "kind": "graph", "alt": "A curve of the ethene from one tube against the time. It climbs, has a top and falls slowly. A lies on the climb, B on the top and C on the falling part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

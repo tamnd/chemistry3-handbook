@@ -1,0 +1,11 @@
+key: xtbprogram2026
+type: web
+title: "xtb: Semiempirical extended tight-binding program package, licence file"
+publisher: Grimme group, University of Bonn
+year: 2026
+url: https://github.com/grimme-lab/xtb/blob/main/COPYING.LESSER
+accessed: 2026-12-28
+open: true
+note: "GNU Lesser General Public License, version 3."
+uses:
+  Q2/01: "The licence of a program that the box on installing names."

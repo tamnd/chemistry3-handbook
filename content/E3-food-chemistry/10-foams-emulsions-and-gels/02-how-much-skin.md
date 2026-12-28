@@ -34,7 +34,7 @@ If the drops are not alike, one takes a mean that gives a large drop its proper 
 *A guess first.* As large as a table, a room, or a sports hall?
 
 *The area.* 100 mL are $1.0\times10^{-4}$ m³. For $d = 3$ µm
-$$ A = \frac{6V}{d} = \frac{6\times1.0\times10^{-4}\ \text{m}^3}{3\times10^{-6}\ \text{m}} = 200\ \text{m}^2 . $$
+$$ A = \frac{6V}{d} = \frac{6\times\qty{1.0e-4}{}\ \text{m}^3}{3\times10^{-6}\ \text{m}} = 200\ \text{m}^2 . $$
 
 *The skin.* Take a skin that is 2 nm thick, made from something with about 1 g/mL. One square metre of it has $1\ \text{m}^2 \times 2\times10^{-9}\ \text{m} = 2\times10^{-9}$ m³, which is 0.002 mL and weighs 2 mg. So 200 m² need 0.4 g.
 
@@ -57,7 +57,7 @@ The area of 100 mL of oil against the diameter of the drops, computed with @eq:y
 How many drops of 3 µm are there in 100 mL?
 
 One drop has the volume $\pi d^3/6 = \pi (3\times10^{-6}\ \text{m})^3/6 = 1.4\times10^{-17}$ m³. So there are
-$$ \frac{1.0\times10^{-4}}{1.4\times10^{-17}} = 7\times10^{12} $$
+$$ \frac{\qty{1.0e-4}{}}{\qty{1.4e-17}{}} = 7\times10^{12} $$
 of them. This is about nine hundred drops for each person on earth, in half a glass of oil.
 :::
 

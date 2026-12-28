@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p8-12-little-is-enough from figs/P8/p8-12-gels.py, function little; fig:fom-little-is-enough -->
-<metadata id="m3-figure">{"name": "p8-12-little-is-enough", "source": "figs/P8/p8-12-gels.py", "function": "little", "labels": ["fig:fom-little-is-enough"], "sha256": "a0391a9c203ab69c35ebe64a3e577fdeb2bd55d01bd9c5e7140b6dfbb24d7e39", "kind": "graph", "alt": "A graph with both scales in steps of ten: stiffness in pascal against the share of gelatine in percent. Three points: 2.5 Pa at 1 percent, 210 at 3, and 830 at 5. A dashed line from the first point, twice as much and twice as stiff, stays far below the other two."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-little-is-enough", "source": "figs/P8/p8-12-gels.py", "function": "little", "labels": ["fig:fom-little-is-enough"], "sha256": "578761e24fdaf5dfe21e4402b1595d9d2285a500642ca6797ad5460ed4f8a1ac", "kind": "graph", "alt": "A graph with both scales in steps of ten: stiffness in pascal against the share of gelatine in percent. Three points: 2.5 Pa at 1 percent, 210 at 3, and 830 at 5. A dashed line from the first point, twice as much and twice as stiff, stays far below the other two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

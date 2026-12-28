@@ -1,0 +1,11 @@
+key: cccbdbpropene2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental data for CH2CHCH3, propene"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/exp2x.asp?casno=115071&charge=0
+accessed: 2026-12-28
+open: true
+note: "The measured vibrations of propene, taken there from Sverdlov and others, 1974."
+uses:
+  Q2/10: "The bands of propene in the gas."

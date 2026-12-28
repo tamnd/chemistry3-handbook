@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.85pt" height="190.87pt" viewBox="0 0 369.85 190.87">
 <!-- figure p8-12-foam-over-an-hour from figs/P8/p8-12-foam.py, function over_an_hour; fig:fom-foam-over-an-hour -->
-<metadata id="m3-figure">{"name": "p8-12-foam-over-an-hour", "source": "figs/P8/p8-12-foam.py", "function": "over_an_hour", "labels": ["fig:fom-foam-over-an-hour"], "sha256": "a3214753c85c540fe9a5d5054784d79c63e50d08ba699cb1037781bc12916422", "kind": "graph", "alt": "A graph of height in millimetres against time from 0 to 30 minutes. Two upper lines, the tops of the foams, sink slowly from 79 and 74 to 68 and 66. Two lower lines, the liquids, rise fast from 6 and 5 and flatten at 25. The half times 3.8 and 7.6 minutes are marked."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-foam-over-an-hour", "source": "figs/P8/p8-12-foam.py", "function": "over_an_hour", "labels": ["fig:fom-foam-over-an-hour"], "sha256": "bf8514fcfb098c9d5d229a018da99827c15daa1dfa55b58caa0cf3b1d3730b6f", "kind": "graph", "alt": "A graph of height in millimetres against time from 0 to 30 minutes. Two upper lines, the tops of the foams, sink slowly from 79 and 74 to 68 and 66. Two lower lines, the liquids, rise fast from 6 and 5 and flatten at 25. The half times 3.8 and 7.6 minutes are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -74,6 +74,6 @@ Ba công việc từ ba nhà máy tự nghĩ ra.
 ::: check chk:cbr-family (Tự kiểm tra)
 1. Với mỗi công việc trong @fig:cbr-check-family, bạn sẽ xem gia đình nào trước? Hãy nêu lí do, mỗi việc một câu.
 2. Một chất xúc tác rắn làm việc, và cái lọc thì sạch. Nhưng chất lỏng *phía sau* cái lọc vẫn phản ứng tiếp trong một giờ. Điều này cho bạn biết gì?
-3. "Quy trình của chúng tôi dùng enzyme, nên không sinh chất thải." Hãy gọi tên hai dòng còn thiếu trong bản tính này.
+3. "Quy trình của chúng tôi dùng enzyme, nên không sinh chất thải." Hãy gọi tên hai dòng còn thiếu trong bảng cân đối này.
 4. Vì sao việc một phức chỉ có một loại chỗ, còn một hạt kim loại có nhiều loại, lại đáng kể?
 :::

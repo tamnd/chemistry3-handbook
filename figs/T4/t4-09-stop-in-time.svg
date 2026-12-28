@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure t4-09-stop-in-time from figs/T4/t4-09-stop-in-time.py, function views; fig:crk-stop-in-time -->
-<metadata id="m3-figure">{"name": "t4-09-stop-in-time", "source": "figs/T4/t4-09-stop-in-time.py", "function": "views", "labels": ["fig:crk-stop-in-time"], "sha256": "9ca985d33dbe076012dcd7736dbd192b90b8d0dc760db355381967e073e74821", "kind": "graph", "alt": "Three curves against the time in the tube, from 0 to 1 second. Ethane falls steeply. Ethene climbs to 65 of 100 at about a fifth of a second and then falls, to 54 after half a second. Soot climbs slowly and all the time. A dotted line at a quarter of a second is the end of the tube."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-stop-in-time", "source": "figs/T4/t4-09-stop-in-time.py", "function": "views", "labels": ["fig:crk-stop-in-time"], "sha256": "0b1b1d2c95b7ae0bf6da64dc1088110468223eebcc01d365a330ffeabf338c48", "kind": "graph", "alt": "Three curves against the time in the tube, from 0 to 1 second. Ethane falls steeply. Ethene climbs to 65 of 100 at about a fifth of a second and then falls, to 54 after half a second. Soot climbs slowly and all the time. A dotted line at a quarter of a second is the end of the tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

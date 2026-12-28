@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.35pt" height="162.07pt" viewBox="0 0 346.35 162.07">
 <!-- figure b2-05-problem-one-wrong-arrow from figs/B2/b2-05-arrows.py, function wrong_arrow; fig:gly-one-wrong-arrow -->
-<metadata id="m3-figure">{"name": "b2-05-problem-one-wrong-arrow", "source": "figs/B2/b2-05-arrows.py", "function": "wrong_arrow", "labels": ["fig:gly-one-wrong-arrow"], "sha256": "3ccdd6530b610ab398a6864b5e620911ad301563ce011adbf801ce29677f1444", "kind": "mechanism", "sidecar": "0110275aa9ad350f2271ee59456f85f12748de1972b33eadbe08e22a15341ce4", "alt": "The chain of six with a base B and four arrows with numbers. 1 goes from B to the H on the O of carbon 4. 2 goes from the bond between this O and H to the bond between O and carbon 4. 3 goes from the C=O of carbon 2 to the bond between carbon 3 and carbon 4. 4 goes from the C=O of carbon 2 to its O."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-problem-one-wrong-arrow", "source": "figs/B2/b2-05-arrows.py", "function": "wrong_arrow", "labels": ["fig:gly-one-wrong-arrow"], "sha256": "9766dbf32a2d01f846b0f84d957eebd0812c106c8b05800f6d6af4bbcc977d7b", "kind": "mechanism", "sidecar": "8462896519e1e755779b10286c4f4025f589b864bdef418525f2652b7f3a504b", "alt": "The chain of six with a base B and four arrows with numbers. 1 goes from B to the H on the O of carbon 4. 2 goes from the bond between this O and H to the bond between O and carbon 4. 3 goes from the C=O of carbon 2 to the bond between carbon 3 and carbon 4. 4 goes from the C=O of carbon 2 to its O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -48,12 +48,12 @@
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -22.62 L 132.98 -35.52 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -46.26 L 132.98 -59.16 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -69.9 L 132.98 -82.8 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -106.44 L 132.98 -93.54 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -93.54 L 132.98 -106.44 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 132.98 -117.19 L 132.98 -130.08 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 138.36 -42.24 L 155.28 -42.24 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 138.36 -39.54 L 155.28 -39.54 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 155.28 -88.19 L 138.36 -88.19 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 164.41 -88.19 L 174.08 -88.19 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 138.36 -88.19 L 155.28 -88.19 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 174.08 -88.19 L 164.41 -88.19 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>
 <path fill="#ffffff" d="M 131.45 19.68 C 131.45 16.72 129.05 14.32 126.1 14.32 C 123.14 14.32 120.74 16.72 120.74 19.68 C 120.74 22.64 123.14 25.04 126.1 25.04 C 129.05 25.04 131.45 22.64 131.45 19.68 Z M 131.45 19.68 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.996" stroke="#1f2937" stroke-miterlimit="10" d="M 138.36 -17.24 C 138.36 -14.26 135.95 -11.85 132.98 -11.85 C 130 -11.85 127.59 -14.26 127.59 -17.24 C 127.59 -20.21 130 -22.62 132.98 -22.62 C 135.95 -22.62 138.36 -20.21 138.36 -17.24 Z M 138.36 -17.24 " transform="matrix(0.994, 0, 0, -0.994, -6.12, 2.542)"/>

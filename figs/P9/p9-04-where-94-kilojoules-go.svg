@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.58pt" height="205.27pt" viewBox="0 0 364.58 205.27">
 <!-- figure p9-04-where-94-kilojoules-go from figs/P9/p9-04-maps.py, function account; fig:aft-where-94 -->
-<metadata id="m3-figure">{"name": "p9-04-where-94-kilojoules-go", "source": "figs/P9/p9-04-maps.py", "function": "account", "labels": ["fig:aft-where-94"], "sha256": "3f283d4ea419ee094d3c31d6e08481c699dedeff02de8a16467e320b2e391141", "kind": "drawing", "alt": "A stream of 180 kilojoules per mole from the triplet parts in two. 94.3 go into the electrons of oxygen, 85.7 become heat at once. The stream of 94.3 goes on and parts later into heat, in most cases, and a reaction."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-where-94-kilojoules-go", "source": "figs/P9/p9-04-maps.py", "function": "account", "labels": ["fig:aft-where-94"], "sha256": "42b6d6d4b28d7d49d90115bd7d081c7fb971dd7ccc8716c7c3b6633d1e5d3782", "kind": "drawing", "alt": "A stream of 180 kilojoules per mole from the triplet parts in two. 94.3 go into the electrons of oxygen, 85.7 become heat at once. The stream of 94.3 goes on and parts later into heat, in most cases, and a reaction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

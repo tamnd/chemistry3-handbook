@@ -16,7 +16,7 @@ A place in a crystal is not a place in a muscle. Potassium flows in and out of t
 
 A reindeer shows the difference between the two in one animal. The caesium of the lichen goes into its meat, and the strontium into its bones. People eat the meat. So the chain has a break at this link, and the strontium stays behind [@soininen2021]. With milk there is no such break, for milk is made to carry calcium.
 
-In the soil the roles are changed as well. Calcium with its two charges is held by the plain places of the clay, and strontium with it, but it does not go into the narrow wedge. Water with calcium pushes it on. It moves more freely than caesium, by some centimetres in a year [@meusburger2020].
+In the soil the roles are changed as well. Calcium with its two charges is held by the plain places of the clay, and strontium with it, but it does not go into the narrow wedge. Water with calcium pushes it on. It moves more freely than caesium. Estimates speak of 5 to 25 centimetres in a year [@meusburger2020].
 
 ::: example ex:fal-lost-in-calcium (Lost among its kind)
 *Given.* One becquerel of strontium-90, half-life 28.91 years, and beside it one gram of ordinary calcium. *How many calcium atoms come to one atom of strontium-90?*

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="253.52pt" viewBox="0 0 386.72 253.52">
 <!-- figure o2-03-error-iminium-with-minus from figs/O2/o2-03-error-iminium-with-minus.py, function judge; fig:imi-problem-judge -->
-<metadata id="m3-figure">{"name": "o2-03-error-iminium-with-minus", "source": "figs/O2/o2-03-error-iminium-with-minus.py", "function": "judge", "labels": ["fig:imi-problem-judge"], "sha256": "94f4127b6bedc7d29977af07f9d461296d4c9dfca0e5b1618435aaf927942083", "kind": "mechanism", "alt": "Three rows A, B and C. In each row an ion with a double bond between carbon and nitrogen, a hydrogen atom on nitrogen and a water molecule beside it goes to the imine and H3O plus. In A nitrogen has a minus sign in the first frame, in B a plus sign, and in C no sign. The second frame is the same in all rows."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-error-iminium-with-minus", "source": "figs/O2/o2-03-error-iminium-with-minus.py", "function": "judge", "labels": ["fig:imi-problem-judge"], "sha256": "49df6c4886e7395ab14dfeb2ae93c32c522102b0f840fe5bdecf54f5be13a027", "kind": "mechanism", "alt": "Three rows A, B and C. In each row an ion with a double bond between carbon and nitrogen, a hydrogen atom on nitrogen and a water molecule beside it goes to the imine and H3O plus. In A nitrogen has a minus sign in the first frame, in B a plus sign, and in C no sign. The second frame is the same in all rows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

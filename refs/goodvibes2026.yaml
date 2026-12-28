@@ -1,0 +1,12 @@
+key: goodvibes2026
+type: web
+authors: [Paton group]
+title: "GoodVibes: page and program text"
+publisher: GitHub
+year: 2026
+url: https://github.com/patonlab/GoodVibes
+accessed: 2026-12-28
+open: true
+note: "The page README.md and the file goodvibes/thermo.py were read. The program is under the MIT licence. Nothing of its text stands in the handbook."
+uses:
+  Q2/06: "The mixing rule with its fourth power and the largest moment, the usual limit of 100 per centimetre, the rule that lifts low waves, and 1.89 kcal/mol from 1 atm to 1 mol/L."

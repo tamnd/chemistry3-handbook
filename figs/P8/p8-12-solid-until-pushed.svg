@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p8-12-solid-until-pushed from figs/P8/p8-12-gels.py, function until; fig:fom-solid-until -->
-<metadata id="m3-figure">{"name": "p8-12-solid-until-pushed", "source": "figs/P8/p8-12-gels.py", "function": "until", "labels": ["fig:fom-solid-until"], "sha256": "a0391a9c203ab69c35ebe64a3e577fdeb2bd55d01bd9c5e7140b6dfbb24d7e39", "kind": "graph", "alt": "Two graphs. Left, the stress of ketchup against the shear rate from 0 to 100 per second: the line starts at 17.4 Pa and rises to 77 Pa in a bend. Right, the viscosity with both scales in steps of ten: it falls from 1800 Pa s at 0.01 per second to 0.8 at 100."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-solid-until-pushed", "source": "figs/P8/p8-12-gels.py", "function": "until", "labels": ["fig:fom-solid-until"], "sha256": "578761e24fdaf5dfe21e4402b1595d9d2285a500642ca6797ad5460ed4f8a1ac", "kind": "graph", "alt": "Two graphs. Left, the stress of ketchup against the shear rate from 0 to 100 per second: the line starts at 17.4 Pa and rises to 77 Pa in a bend. Right, the viscosity with both scales in steps of ten: it falls from 1800 Pa s at 0.01 per second to 0.8 at 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

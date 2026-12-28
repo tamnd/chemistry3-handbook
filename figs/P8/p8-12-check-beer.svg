@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.05pt" height="180.27pt" viewBox="0 0 367.05 180.27">
 <!-- figure p8-12-check-beer from figs/P8/p8-12-foam.py, function check_beer; fig:fom-check-beer -->
-<metadata id="m3-figure">{"name": "p8-12-check-beer", "source": "figs/P8/p8-12-foam.py", "function": "check_beer", "labels": ["fig:fom-check-beer"], "sha256": "a3214753c85c540fe9a5d5054784d79c63e50d08ba699cb1037781bc12916422", "kind": "drawing", "alt": "Three glasses. In the left one the liquid is high, the top of the foam is at the dashed line, and the bubbles have thin walls and corners. In the middle one some large bubbles stand among many small ones, with the top near the dashed line. In the right one the top has fallen and is torn."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-check-beer", "source": "figs/P8/p8-12-foam.py", "function": "check_beer", "labels": ["fig:fom-check-beer"], "sha256": "bf8514fcfb098c9d5d229a018da99827c15daa1dfa55b58caa0cf3b1d3730b6f", "kind": "drawing", "alt": "Three glasses. In the left one the liquid is high, the top of the foam is at the dashed line, and the bubbles have thin walls and corners. In the middle one some large bubbles stand among many small ones, with the top near the dashed line. In the right one the top has fallen and is torn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

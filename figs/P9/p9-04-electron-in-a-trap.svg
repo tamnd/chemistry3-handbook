@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p9-04-electron-in-a-trap from figs/P9/p9-04-traps.py, function trap; fig:aft-trap -->
-<metadata id="m3-figure">{"name": "p9-04-electron-in-a-trap", "source": "figs/P9/p9-04-traps.py", "function": "trap", "labels": ["fig:aft-trap"], "sha256": "8ef99912bccf3064169109202f63b49e22511cfdbc8b8e6277f6de9291df382a", "kind": "energy-profile", "alt": "A band at the top and two centres near the bottom, with a trap under the band in the middle. 1: a straight arrow goes up from the left centre to the band. 2: an electron moves in the band and falls into the trap. 3: it lies in the trap beside a clock. 4: a wavy arrow goes up from the trap to the band. 5: from the band it goes down to the right centre, and a straight blue arrow shows the light."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-electron-in-a-trap", "source": "figs/P9/p9-04-traps.py", "function": "trap", "labels": ["fig:aft-trap"], "sha256": "d34946b63ccd5be7cd5773dadee4d53f28e5bc31c7f73284bb865397270b99ce", "kind": "energy-profile", "alt": "A band at the top and two centres near the bottom, with a trap under the band in the middle. 1: a straight arrow goes up from the left centre to the band. 2: an electron moves in the band and falls into the trap. 3: it lies in the trap beside a clock. 4: a wavy arrow goes up from the trap to the band. 5: from the band it goes down to the right centre, and a straight blue arrow shows the light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

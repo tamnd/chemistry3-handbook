@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.52pt" height="183.67pt" viewBox="0 0 314.52 183.67">
 <!-- figure i1-13-problem-cycle-of-thallium from figs/I1/i1-13-map.py, function cycle; fig:ine-problem-cycle -->
-<metadata id="m3-figure">{"name": "i1-13-problem-cycle-of-thallium", "source": "figs/I1/i1-13-map.py", "function": "cycle", "labels": ["fig:ine-problem-cycle"], "sha256": "0a5386d9d50ae20f795042cb68055330b601a0c1cf9c11306fee012b8c76815e", "kind": "energy-profile", "sidecar": "b45753725b7d2aada8bc2817998ef66333f223c59279ef0f881181a3259b5df4", "alt": "Three levels. The first is TlCl and Cl2. A blue arrow goes up from it to TlCl and two chlorine atoms, 243.4. A brown arrow goes down to TlCl3, with an empty box beside it. A third arrow shows that TlCl3 lies 110.9 below the first level."}</metadata>
+<metadata id="m3-figure">{"name": "i1-13-problem-cycle-of-thallium", "source": "figs/I1/i1-13-map.py", "function": "cycle", "labels": ["fig:ine-problem-cycle"], "sha256": "0a5386d9d50ae20f795042cb68055330b601a0c1cf9c11306fee012b8c76815e", "kind": "energy-profile", "sidecar": "c2baa9c68bfa376f8954943eca061bbafc95004998543750b09f5834f7fb6faa", "alt": "Three levels. The first is TlCl and Cl2. A blue arrow goes up from it to TlCl and two chlorine atoms, 243.4. A brown arrow goes down to TlCl3, with an empty box beside it. A third arrow shows that TlCl3 lies 110.9 below the first level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

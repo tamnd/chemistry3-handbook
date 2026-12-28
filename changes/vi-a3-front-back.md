@@ -1,0 +1,2 @@
+- Added: The front and back pages of A3, Instrumental Analysis, in Vietnamese, with their six figures.
+- Changed: The label on the cup in the safety figure of A3 is a little larger.

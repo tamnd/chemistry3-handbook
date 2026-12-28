@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.58pt" height="183.87pt" viewBox="0 0 368.58 183.87">
 <!-- figure p8-12-look-here-first from figs/P8/p8-12-coats.py, function look_here; fig:fom-look-here -->
-<metadata id="m3-figure">{"name": "p8-12-look-here-first", "source": "figs/P8/p8-12-coats.py", "function": "look_here", "labels": ["fig:fom-look-here"], "sha256": "f9b6b0d388fff1a476c566e118d2657b532c8e28ae475c30aee9528f3cc723ae", "kind": "particles", "alt": "Two large grey grains side by side, each with a thin fur of green chains. Where they come nearest, the two furs touch. The radius of 100 nm and the coat of 10 nm are marked."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-look-here-first", "source": "figs/P8/p8-12-coats.py", "function": "look_here", "labels": ["fig:fom-look-here"], "sha256": "0354c10060e6ce3270d3cdb4ce62ea6999d1b373ef484f66b66246ba59ec5a79", "kind": "particles", "alt": "Two large grey grains side by side, each with a thin fur of green chains. Where they come nearest, the two furs touch. The radius of 100 nm and the coat of 10 nm are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

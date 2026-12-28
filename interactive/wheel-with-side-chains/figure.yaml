@@ -23,7 +23,7 @@ readout:
     label: {en: "Words that are still possible", vi: "Số từ còn có thể"}
     digits: 0
   - key: meanings
-    label: {en: "Meanings that are still possible, with stop", vi: "Số nghĩa còn có thể, kể cả dừng"}
+    label: {en: "Meanings that are still possible, with stop", vi: "Số nghĩa còn có thể, kể cả nghĩa kết thúc"}
     digits: 0
 say:
   start:
@@ -34,7 +34,7 @@ say:
     vi: "Hãy nhìn các màu còn lại. Các mạch bên có cùng một loại không?"
   oily:
     en: "U stands in the middle. All side chains that are left are oily."
-    vi: "U đứng ở giữa. Mọi mạch bên còn lại đều kỵ nước."
+    vi: "U đứng ở giữa. Mọi mạch bên còn lại đều như dầu."
   enough:
     en: "Two letters are enough here. The third one may be what it likes."
     vi: "Ở đây hai chữ là đủ. Chữ thứ ba là gì cũng được."
@@ -46,7 +46,7 @@ say:
     vi: "Một từ và một nghĩa. Giờ hãy chỉ đổi chữ thứ ba. Nghĩa có đổi không?"
   stop:
     en: "This is a stop word. No amino acid belongs to it, and the chain ends."
-    vi: "Đây là một từ dừng. Không có amino acid nào ứng với nó, và chuỗi kết thúc."
+    vi: "Đây là một từ kết thúc. Không có amino acid nào ứng với nó, và chuỗi kết thúc."
 # Counted by hand in the square of the chapter.
 checks:
   - in: {first: 0, second: 0, third: 0}

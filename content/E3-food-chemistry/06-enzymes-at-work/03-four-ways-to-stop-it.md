@@ -56,7 +56,7 @@ So vitamin C does *not* stop the enzyme. The enzyme goes on at full speed, and s
 *Plan.* One molecule of vitamin C turns one quinone back. So it is used up at the same rate at which the quinone is made. Divide.
 
 *Work.*
-$$ t = \frac{0.10\ \mathrm{mmol/L}}{0.020\ \mathrm{mmol/(L\,min)}} = 5.0\ \mathrm{min}. $$
+$$ t = \frac{\qty{0.10}{}\ \mathrm{mmol/L}}{\qty{0.020}{}\ \mathrm{mmol/(L\,min)}} = \qty{5.0}{}\ \mathrm{min}. $$
 With 0.20 mmol/L it is 10 min.
 
 *Check.* The unit is a minute. Twice the store and the same use give twice the time.

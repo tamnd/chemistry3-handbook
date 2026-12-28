@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure p10-14-three-elements-three-roads from figs/P10/p10-14-field.py, function roads; fig:fal-three-roads -->
-<metadata id="m3-figure">{"name": "p10-14-three-elements-three-roads", "source": "figs/P10/p10-14-field.py", "function": "roads", "labels": ["fig:fal-three-roads"], "sha256": "a50aee2e2cc262155eb99aff4f45a957c53045ace7dde276a928233bd8063a97", "kind": "drawing", "alt": "Three rows under one cloud. Iodine: grass, milk, thyroid; half of it is gone after 8 days. Caesium: soil and clay, plants, muscle; half after 30 years. Strontium: soil, milk, bone; half after 29 years."}</metadata>
+<metadata id="m3-figure">{"name": "p10-14-three-elements-three-roads", "source": "figs/P10/p10-14-field.py", "function": "roads", "labels": ["fig:fal-three-roads"], "sha256": "692208249f5cf1e9a085bdc5b4152d2095b5d201bee820295320b120226c3ea7", "kind": "drawing", "alt": "Three rows under one cloud. Iodine: grass, milk, thyroid; half of it is gone after 8 days. Caesium: soil and clay, plants, muscle; half after 30 years. Strontium: soil, milk, bone; half after 29 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

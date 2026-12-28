@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p8-12-two-crossings from figs/P8/p8-12-end.py, function crossings; fig:fom-two-crossings -->
-<metadata id="m3-figure">{"name": "p8-12-two-crossings", "source": "figs/P8/p8-12-end.py", "function": "crossings", "labels": ["fig:fom-two-crossings"], "sha256": "5641c53007527b7b89592fa93ac998c91cc30ca02f4206918d4867a91ca54816", "kind": "graph", "alt": "A graph with both scales in steps of ten: needed salt against the salt in the glass. A straight rising line means needed is equal to there. The orange points of the amidine balls fall across it at 0.24 mol/L, the blue points of the sulfate balls at 0.50. Below, bars mark the measured salts 0.21 and 0.39 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-two-crossings", "source": "figs/P8/p8-12-end.py", "function": "crossings", "labels": ["fig:fom-two-crossings"], "sha256": "8ae006f0176baa9ea4134cc6d91c756e1884cff3238550a72ca233331b9f4001", "kind": "graph", "alt": "A graph with both scales in steps of ten: needed salt against the salt in the glass. A straight rising line means needed is equal to there. The orange points of the amidine balls fall across it at 0.24 mol/L, the blue points of the sulfate balls at 0.50. Below, bars mark the measured salts 0.21 and 0.39 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

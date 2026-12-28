@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure p10-05-alpha-against-the-crowd from figs/P10/p10-05-heavy.py, function crowd; fig:rys-crowd -->
-<metadata id="m3-figure">{"name": "p10-05-alpha-against-the-crowd", "source": "figs/P10/p10-05-heavy.py", "function": "crowd", "labels": ["fig:rys-crowd"], "sha256": "f560e17763ba2cd76f518ed55f1148f018ba4b7269f37d6be08305a2331bde35", "kind": "particles", "alt": "A heavy ball with the letter alpha flies in a straight line to the right through many small rings with a minus sign. Behind it eight of the rings have been thrown aside, up and down, each with an arrow. In front of it they are still in their places."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-alpha-against-the-crowd", "source": "figs/P10/p10-05-heavy.py", "function": "crowd", "labels": ["fig:rys-crowd"], "sha256": "5f5a5a3e822d485de03a81a294b9803efe42a900f128fd81096935159d6409b4", "kind": "particles", "alt": "A heavy ball with the letter alpha flies in a straight line to the right through many small rings with a minus sign. Behind it eight of the rings have been thrown aside, up and down, each with an arrow. In front of it they are still in their places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-05-check-how-much-passes from figs/P10/p10-05-layers.py, function check; fig:rys-check-share -->
-<metadata id="m3-figure">{"name": "p10-05-check-how-much-passes", "source": "figs/P10/p10-05-layers.py", "function": "check", "labels": ["fig:rys-check-share"], "sha256": "c72e9dd594fee462e126bb2143cd9ce6d58453591d9e65617807e7bdccc81317", "kind": "graph", "alt": "Two straight lines on an upright scale in steps of ten, over a thickness from 0 to 20 centimetres. Both begin at 100 percent. Line A falls to 50 percent at 2 centimetres and to 0.1 percent at 20. Line B falls to 50 percent at 5 centimetres and to 6 percent at 20."}</metadata>
+<metadata id="m3-figure">{"name": "p10-05-check-how-much-passes", "source": "figs/P10/p10-05-layers.py", "function": "check", "labels": ["fig:rys-check-share"], "sha256": "f7578bd1786f09b2cd8fb7ff1cde79f441fd67017f6548c0384a82a04f039a7c", "kind": "graph", "alt": "Two straight lines on an upright scale in steps of ten, over a thickness from 0 to 20 centimetres. Both begin at 100 percent. Line A falls to 50 percent at 2 centimetres and to 0.1 percent at 20. Line B falls to 50 percent at 5 centimetres and to 6 percent at 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

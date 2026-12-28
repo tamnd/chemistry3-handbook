@@ -30,7 +30,7 @@ Không, như @fig:ppr-bend cho thấy. Chút màu đầu tiên lấy đi nhiều
 
 Bạn đã gặp chỗ cong như thế ở Chương 3 và ở định luật Beer và Lambert (@law:bee-beer-lambert). Nhưng một vết không phải là một cuvette. Trong chất lỏng trong suốt, ánh sáng đi thẳng qua. Trong bột trắng, nó bị hắt từ hạt này sang hạt khác, đi vào ở một chỗ và ra ở chỗ khác. Paul Kubelka và Franz Munk đã mô tả điều này năm 1931, cho sơn [@wikipediakubelkamunk2026]. Nếu $R$ là phần ánh sáng quay về thì
 $$ \frac{K}{S} = \frac{(1 - R)^2}{2R} , $$ {#eq:ppr-kubelka}
-và $K/S$ tăng theo đường thẳng cùng với lượng chất: $K$ chỉ việc lấy ánh sáng đi, còn $S$ chỉ việc hắt ánh sáng tứ phía.
+và $K/S$ tăng theo đường thẳng cùng với lượng chất: $K$ là phần lấy ánh sáng đi, còn $S$ là phần hắt ánh sáng tứ phía.
 
 ::: example ex:ppr-straight (Từ đường cong thành đường thẳng)
 *Ba vết hắt về 0,54; 0,42 và 0,30 ánh sáng. Các lượng là 1, 2 và 4. Hãy cho thấy @eq:ppr-kubelka biến chúng thành một đường thẳng.*

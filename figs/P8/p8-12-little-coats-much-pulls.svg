@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-12-little-coats-much-pulls from figs/P8/p8-12-coats.py, function little_much; fig:fom-little-much -->
-<metadata id="m3-figure">{"name": "p8-12-little-coats-much-pulls", "source": "figs/P8/p8-12-coats.py", "function": "little_much", "labels": ["fig:fom-little-much"], "sha256": "f9b6b0d388fff1a476c566e118d2657b532c8e28ae475c30aee9528f3cc723ae", "kind": "graph", "alt": "A sketched curve of the time that grains stay apart against the amount of chains. It starts low, falls a little more with few chains, rises to a high flat top with full coats, and falls again with many free coils. Four small pictures below show touching grains, grains tied by a chain, grains with full coats, and grains pushed together by coils."}</metadata>
+<metadata id="m3-figure">{"name": "p8-12-little-coats-much-pulls", "source": "figs/P8/p8-12-coats.py", "function": "little_much", "labels": ["fig:fom-little-much"], "sha256": "0354c10060e6ce3270d3cdb4ce62ea6999d1b373ef484f66b66246ba59ec5a79", "kind": "graph", "alt": "A sketched curve of the time that grains stay apart against the amount of chains. It starts low, falls a little more with few chains, rises to a high flat top with full coats, and falls again with many free coils. Four small pictures below show touching grains, grains tied by a chain, grains with full coats, and grains pushed together by coils."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

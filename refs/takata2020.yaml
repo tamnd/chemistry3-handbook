@@ -12,4 +12,5 @@ accessed: 2026-12-28
 open: false
 note: "We read the abstract: aluminium-doped strontium titanate with two helpers on its faces, and an external quantum efficiency of up to 96 percent between 350 and 360 nm."
 uses:
+  P9/99: "Numbers in the tables at the end."
   P9/13: "The share 96 percent of the photons of one colour."

@@ -53,7 +53,7 @@ Con đường của ví dụ, cộng ở các cửa. 1,2 kg sản phẩm thứ n
 
 Bước thứ nhất lấy vào 7,2 kg, bước thứ hai 6 kg. Tổng là 13,2 kg. Nhưng người ta chỉ mua 12 kg. 1,2 kg ở giữa bị tính hai lần: một lần trong 7,2 kg, là những nguyên tử có người đã mua, và một lần nữa làm chất phản ứng của bước 2. Thùng rác thì không thể mắc lỗi này, vì một kilôgam chỉ nằm trong một thùng. Vậy hãy cộng chất thải, và cuối cùng tìm PMI từ $E + 1$.
 
-Có một cách làm E nhỏ đi mà chất thải không bớt một gam nào. Hãy *mua* sản phẩm thứ nhất của một hãng khác. Khi ấy cổng của bạn chỉ thấy bước thứ hai, và E giảm từ 11 xuống 5. 6 kg kia vẫn còn đó. Chúng nằm sau một hàng rào khác. Vì lí do ấy, Sheldon đòi hỏi một con đường phải bắt đầu từ những thứ mua được với giá rẻ ở khắp nơi, và chất thải của một sản phẩm trung gian mua về phải được cộng vào bản tính [@sheldon2018]. Chương 10 làm cả một phương pháp từ câu hỏi này: bản tính bắt đầu ở đâu?
+Có một cách làm E nhỏ đi mà chất thải không bớt một gam nào. Hãy *mua* sản phẩm thứ nhất của một hãng khác. Khi ấy cổng của bạn chỉ thấy bước thứ hai, và E giảm từ 11 xuống 5. 6 kg kia vẫn còn đó. Chúng nằm sau một hàng rào khác. Vì lí do ấy, Sheldon đòi hỏi một con đường phải bắt đầu từ những thứ mua được với giá rẻ ở khắp nơi, và chất thải của một sản phẩm trung gian mua về phải được cộng vào bảng cân đối [@sheldon2018]. Chương 10 làm cả một phương pháp từ câu hỏi này: bảng cân đối bắt đầu ở đâu?
 
 ## Hai con đường đến một viên thuốc {#sec:cta-two-roads}
 

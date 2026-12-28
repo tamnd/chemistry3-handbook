@@ -9,6 +9,7 @@ accessed: 2026-12-22
 open: true
 note: The constants of molecules of two atoms by K. P. Huber and G. Herzberg, heats of formation, temperatures and heats of melting and boiling, equations of Antoine, ionization energies and electron affinities, each with its source.
 uses:
+  P9/99: "A line in the list of the data, on the page of credits."
   A2/04: "Single peaks of the mass spectra of 22 substances from butanal to the xylenes, the ionization energies of nine pieces, and the appearance energies of the ions of hexane, toluene and butanal. Read on 2026-12-23."
   F2/10: Benzoic acid with four values of the triple point from 1951 to 1987 (395.52 K), its heat of melting (18.0 kJ/mol) and the heat capacity of the solid, and the melting temperatures and heats of urea, cinnamic acid, salicylic acid and aspirin. Read on 2026-12-23.
   F7/10: "The price at which the first electrons leave methane, 12.61 eV, and its vertical value, 13.6 eV."
@@ -56,3 +57,4 @@ uses:
   T4/11: "The heats and the entropies of the three xylenes, their heats of melting, and the boiling and melting points of the data lab, read on 2026-12-28."
   T4/99: "The heat capacities of ethane, ethene and hydrogen up to 1500 K, for the tables."
   P9/11: "The heats of formation of ethene, butadiene and cyclobutene as gases, and of cyclobutane from its liquid. Read on 2026-12-28."
+  Q2/11: "The price of the first electron of water, 12.62 eV. Read on 2026-12-28."

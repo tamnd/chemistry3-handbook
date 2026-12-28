@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="218.2pt" viewBox="0 0 369.43 218.2">
 <!-- figure e3-02-pectin-with-acid-and-sugar from figs/E3/e3-02-chains.py, function with_acid; fig:sta-pectin-acid -->
-<metadata id="m3-figure">{"name": "e3-02-pectin-with-acid-and-sugar", "source": "figs/E3/e3-02-chains.py", "function": "with_acid", "labels": ["fig:sta-pectin-acid"], "sha256": "0741cdd8d978ea463a07a3e609d0c12b9e30f9f7e7bce70f54ea36adb878e62b", "kind": "particles", "sidecar": "3887c4d4203077009a02a2bdd266fc10b280fa9d646459ee513d004fcfb8d4be", "alt": "Two pictures. Left, fruit juice: two chains of green rings far apart, many of their side groups carry a minus sign, and drops of water lie all round. Right, after acid and much sugar: the minus signs are gone, the two chains touch, dotted lines join them, and the water lies round ochre hexagons of sugar."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-pectin-with-acid-and-sugar", "source": "figs/E3/e3-02-chains.py", "function": "with_acid", "labels": ["fig:sta-pectin-acid"], "sha256": "0741cdd8d978ea463a07a3e609d0c12b9e30f9f7e7bce70f54ea36adb878e62b", "kind": "particles", "sidecar": "160976dbba731be7843034b870e683a32934d154969ad166f68a75992ce5b0b7", "alt": "Two pictures. Left, fruit juice: two chains of green rings far apart, many of their side groups carry a minus sign, and drops of water lie all round. Right, after acid and much sugar: the minus signs are gone, the two chains touch, dotted lines join them, and the water lies round ochre hexagons of sugar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

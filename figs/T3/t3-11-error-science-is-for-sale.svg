@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.01pt" height="198.07pt" viewBox="0 0 375.01 198.07">
 <!-- figure t3-11-error-science-is-for-sale from figs/T3/t3-11-error-science-is-for-sale.py, function fig; fig:fpr-wrong-science -->
-<metadata id="m3-figure">{"name": "t3-11-error-science-is-for-sale", "source": "figs/T3/t3-11-error-science-is-for-sale.py", "function": "fig", "labels": ["fig:fpr-wrong-science"], "sha256": "f7664addd86f0548aa0577547175079d4a37729a58c62eb8d7354792105d0beb", "kind": "graph", "alt": "Two small graphs. Account A, from cradle to shop: glass bottle 55 grams, carton 50 grams, the carton is ahead. Account B, from cradle to the end: glass bottle 63, carton 70, the glass bottle is ahead. The last pieces of the bars in B are hatched: the end."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-error-science-is-for-sale", "source": "figs/T3/t3-11-error-science-is-for-sale.py", "function": "fig", "labels": ["fig:fpr-wrong-science"], "sha256": "c187dcfa6907a37a208d1abe94b795457eefd96bc28dd2870e1cd65894d413e5", "kind": "graph", "alt": "Two small graphs. Account A, from cradle to shop: glass bottle 55 grams, carton 50 grams, the carton is ahead. Account B, from cradle to the end: glass bottle 63, carton 70, the glass bottle is ahead. The last pieces of the bars in B are hatched: the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

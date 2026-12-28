@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure t3-06-two-recipes from figs/T3/t3-06-two-recipes.py, function views; fig:nrj-two-recipes -->
-<metadata id="m3-figure">{"name": "t3-06-two-recipes", "source": "figs/T3/t3-06-two-recipes.py", "function": "views", "labels": ["fig:nrj-two-recipes"], "sha256": "f314d10de3533dcdb6ffe2f0558323363d94c7f944d3f7356f4a1a778faa832d", "kind": "drawing", "alt": "Two lying bars to one scale. The cold way is 136 megajoules long: 8.6 for the stirrer and 127 for the drying. The hot way is 13.1 long, a tenth: 2.7 to warm, 10.4 to dry, and 0.009 for the stirrer, too little to be seen."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-two-recipes", "source": "figs/T3/t3-06-two-recipes.py", "function": "views", "labels": ["fig:nrj-two-recipes"], "sha256": "cf1d146a7b11a7e4ec2f1056a631e29691dd7df8ecb6b863a9fe7fe7367a31aa", "kind": "drawing", "alt": "Two lying bars to one scale. The cold way is 136 megajoules long: 8.6 for the stirrer and 127 for the drying. The hot way is 13.1 long, a tenth: 2.7 to warm, 10.4 to dry, and 0.009 for the stirrer, too little to be seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

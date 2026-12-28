@@ -1,0 +1,12 @@
+key: pyscfhelium2026
+type: web
+authors: [PySCF Developers]
+title: "PySCF: the test test_he.py of the density functionals"
+publisher: "GitHub, pyscf"
+year: 2026
+url: https://github.com/pyscf/pyscf/blob/v2.15.1/pyscf/dft/test/test_he.py
+accessed: 2026-12-28
+open: true
+note: "A test of version 2.15.1, Apache 2.0, with energies of a helium atom in the basis cc-pVDZ for many functionals."
+uses:
+  Q2/13: "The energy of helium with the two forms of B3LYP."

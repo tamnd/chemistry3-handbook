@@ -1,0 +1,2 @@
+version   go1.27.5 linux/amd64
+version   examples/Q2/balls of 28 December 2026

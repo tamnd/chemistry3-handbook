@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure t3-11-price-moves-the-share from figs/T3/t3-11-price-moves-the-share.py, function fig; fig:fpr-price -->
-<metadata id="m3-figure">{"name": "t3-11-price-moves-the-share", "source": "figs/T3/t3-11-price-moves-the-share.py", "function": "fig", "labels": ["fig:fpr-price"], "sha256": "9b263da37607d072cf7f3965553475cc0e0f5d459599e314b83dcedf1ae8d003", "kind": "graph", "alt": "Three bars of the same length with the shares by money. Chlorine at half the price: chlorine 22 percent, sodium hydroxide 66, hydrogen 12. At the mean price: 36, 54 and 10. At twice the price: 52, 40 and 7."}</metadata>
+<metadata id="m3-figure">{"name": "t3-11-price-moves-the-share", "source": "figs/T3/t3-11-price-moves-the-share.py", "function": "fig", "labels": ["fig:fpr-price"], "sha256": "7378aa36324752c28acbbb0871d49712fe3344f290428c30f36e6ad3c689c8a9", "kind": "graph", "alt": "Three bars of the same length with the shares by money. Chlorine at half the price: chlorine 22 percent, sodium hydroxide 66, hydrogen 12. At the mean price: 36, 54 and 10. At twice the price: 52, 40 and 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

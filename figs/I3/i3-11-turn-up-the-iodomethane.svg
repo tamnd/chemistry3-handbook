@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i3-11-turn-up-the-iodomethane from figs/I3/i3-11-curves.py, function sliders; fig:cbn-slide -->
-<metadata id="m3-figure">{"name": "i3-11-turn-up-the-iodomethane", "source": "figs/I3/i3-11-curves.py", "function": "sliders", "labels": ["fig:cbn-slide"], "sha256": "f90f384b502144b4eb39a016b57b4424ecb0830a1b24a3d1d284d920ab66d32c", "kind": "graph", "alt": "Four sliders from 0 to 3 and one bar for the speed. Rhodium stands at 1, iodomethane at 2, methanol at 1 and carbon monoxide at 1. The speed is 2."}</metadata>
+<metadata id="m3-figure">{"name": "i3-11-turn-up-the-iodomethane", "source": "figs/I3/i3-11-curves.py", "function": "sliders", "labels": ["fig:cbn-slide"], "sha256": "2735c9fc700a9fc5b72ca6edc481aa2f6de62ff88f7c48d4211fec81e5262184", "kind": "graph", "alt": "Four sliders from 0 to 3 and one bar for the speed. Rhodium stands at 1, iodomethane at 2, methanol at 1 and carbon monoxide at 1. The speed is 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

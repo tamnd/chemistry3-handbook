@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-04-summary-spin-keeps-time from figs/P9/p9-04-spins.py, function four; fig:aft-summary -->
-<metadata id="m3-figure">{"name": "p9-04-summary-spin-keeps-time", "source": "figs/P9/p9-04-spins.py", "function": "four", "labels": ["fig:aft-summary"], "sha256": "daab64706ac787f02d466fa4e6ce7ee91e793c184bcd92ca57862f31f00bed01", "kind": "drawing", "alt": "Four fields. The other order: two boxes with opposite arrows for S1 and two boxes with equal arrows for T1, which stands lower. A door with a gap: a door that is open by a small slit with light in it. A wait: a clock face, with the words air and warmth end it. A trap: an electron in a hole under a band."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-summary-spin-keeps-time", "source": "figs/P9/p9-04-spins.py", "function": "four", "labels": ["fig:aft-summary"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "drawing", "alt": "Four fields. The other order: two boxes with opposite arrows for S1 and two boxes with equal arrows for T1, which stands lower. A door with a gap: a door that is open by a small slit with light in it. A wait: a clock face, with the words air and warmth end it. A trap: an electron in a hole under a band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

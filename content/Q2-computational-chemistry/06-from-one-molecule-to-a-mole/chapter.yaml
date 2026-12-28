@@ -1,0 +1,39 @@
+title: From One Molecule to a Mole
+budget: 42
+concepts: [quasi-harmonic-correction]
+figures:
+  - q2-06-opening-one-row-is-wrong
+  - q2-06-three-views-nitrogen
+  - q2-06-staircase-from-e-to-g
+  - q2-06-same-staircase-two-reactions
+  - q2-06-check-name-the-step
+  - q2-06-from-bend-to-wave
+  - q2-06-six-that-are-not-waves
+  - q2-06-check-count-the-modes
+  - q2-06-the-gap-of-the-curve
+  - q2-06-flight-from-a-mass
+  - q2-06-turn-from-a-shape
+  - q2-06-count-equal-turns
+  - q2-06-shake-from-a-wave
+  - q2-06-heat-the-spring
+  - q2-06-sum-for-water
+  - q2-06-shares-of-entropy
+  - q2-06-check-which-gas
+  - q2-06-gases-of-the-shift
+  - q2-06-constant-against-temperature
+  - q2-06-misfit-in-two-parts
+  - q2-06-check-sign-of-the-misfit
+  - q2-06-twist-is-not-a-spring
+  - q2-06-entropy-runs-away
+  - q2-06-the-row-explained
+  - q2-06-a-mole-in-two-rooms
+  - q2-06-two-become-one
+  - q2-06-check-sign-of-seven
+  - q2-06-gas-to-water-arrow
+  - q2-06-lab-sum-sheet
+  - q2-06-lab-measured-entropies
+  - q2-06-problem-heavy-hydrogen
+  - q2-06-summary-staircase
+sims: []
+data: [P3/water-gas]
+sources: [cccbdb2022, cccbdbfundamentals2022, cccbdbrotation2022, cox1989, epaco2026, goodvibes2026, grimme2012, huberherzberg2026, janaf1998, ribeiro2011, wagman1945, xtbhessian2026]

@@ -35,7 +35,7 @@ Three flat pieces of meat are 1, 2 and 4 cm thick. They have the same temperatur
 
 *Work it out.* Meat is mostly water, so $\alpha$ is about $1.4 \times 10^{-7}$ m²/s. With @eq:egg-square, for 1 cm:
 
-$$ t = \frac{(0.01\ \text{m})^2}{4 \times 1.4 \times 10^{-7}\ \text{m}^2/\text{s}} = 180\ \text{s} = 3\ \text{min} $$
+$$ t = \frac{(\qty{0.01}{}\ \text{m})^2}{4 \times \qty{1.4}{} \times 10^{-7}\ \text{m}^2/\text{s}} = 180\ \text{s} = 3\ \text{min} $$
 
 For 2 cm it is four times this, 12 minutes. For 4 cm it is sixteen times this, 48 minutes.
 

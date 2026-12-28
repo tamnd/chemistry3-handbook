@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o2-08-who-goes-where from figs/O2/o2-08-who-goes-where.py, function where; fig:mic-who-goes-where -->
-<metadata id="m3-figure">{"name": "o2-08-who-goes-where", "source": "figs/O2/o2-08-who-goes-where.py", "function": "where", "labels": ["fig:mic-who-goes-where"], "sha256": "a8cea59c4b2c420b64eb8b84870ee05a9629453fc5377058b66beb92bd03922a", "kind": "mechanism", "alt": "In the middle an enone with an orange ring round the C=O carbon and a blue dashed ring round the beta carbon. Left, below the word near, two orange cards: R-Li, nearly always, and R-Mg-X, often. Right, below the word far, five blue cards: R2Cu minus, RS minus, R-NH2, the enolate of a 1,3-diester, and water in a cell. Below the enone a grey card with arrows to both sides: hydride, either way."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-who-goes-where", "source": "figs/O2/o2-08-who-goes-where.py", "function": "where", "labels": ["fig:mic-who-goes-where"], "sha256": "a8a8c719e10de95194c35deea8754f4f835fab6b6131c918bee83c6336ce7d88", "kind": "mechanism", "alt": "In the middle an enone with an orange ring round the C=O carbon and a blue dashed ring round the beta carbon. Left, below the word near, two orange cards: R-Li, nearly always, and R-Mg-X, often. Right, below the word far, five blue cards: R2Cu minus, RS minus, R-NH2, the enolate of a 1,3-diester, and water in a cell. Below the enone a grey card with arrows to both sides: hydride, either way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

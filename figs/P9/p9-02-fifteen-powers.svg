@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p9-02-fifteen-powers from figs/P9/p9-02-times.py, function fifteen; fig:jab-fifteen -->
-<metadata id="m3-figure">{"name": "p9-02-fifteen-powers", "source": "figs/P9/p9-02-times.py", "function": "fifteen", "labels": ["fig:jab-fifteen"], "sha256": "88535dee187a8b1a88ade8a27b53b4da1ed2498e88ab9dede2d271afbed18fd2", "kind": "graph", "alt": "A line of time from one femtosecond to some seconds in powers of ten. Grey and orange dots on the left are steps without light: 40 femtoseconds for the spin of the ruthenium complex, 180 femtoseconds for beta-carotene from S2 to S1, and 5, 6 and 9 picoseconds for cooling and for beta-carotene from S1 to S0. After an empty gap come glows: 2.6 nanoseconds for EGFP, 19.2 for quinine, 650 for the ruthenium complex, and 2 seconds for an afterglow."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-fifteen-powers", "source": "figs/P9/p9-02-times.py", "function": "fifteen", "labels": ["fig:jab-fifteen"], "sha256": "6d2306438dfe99d08f7fc5f8c7a5e2d8a371658c1d90cd0c38c1f5eb0b39abff", "kind": "graph", "alt": "A line of time from one femtosecond to some seconds in powers of ten. Grey and orange dots on the left are steps without light: 40 femtoseconds for the spin of the ruthenium complex, 180 femtoseconds for beta-carotene from S2 to S1, and 5, 6 and 9 picoseconds for cooling and for beta-carotene from S1 to S0. After an empty gap come glows: 2.6 nanoseconds for EGFP, 19.2 for quinine, 650 for the ruthenium complex, and 2 seconds for an afterglow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
